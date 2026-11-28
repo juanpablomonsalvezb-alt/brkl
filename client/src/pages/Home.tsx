@@ -43,6 +43,7 @@ import { useIsMobile } from "@/hooks/use-mobile";
 const BarkleyTVSection = lazy(() => import("@/components/BarkleyTVSection"));
 import PorDentroHub from "@/components/PorDentroHub";
 import { MetodoHerramientas } from "@/components/MetodoHerramientas";
+import PreguntasQueImportan from "@/components/PreguntasQueImportan";
 import { SiteHeader } from "@/components/SiteHeader";
 import { useIdioma } from "@/lib/useIdioma";
 
@@ -183,7 +184,7 @@ const PURPLE = "#861fce";
 const GREEN = "#00b273";
 const PINK = "#fe76b4";
 const TEXT = "#525252";
-const FONT = "'Poppins', sans-serif";
+const FONT = "'Instrument Sans', system-ui, sans-serif";
 // Azul apagado real usado en titulares grandes e intro (no el navy puro de marca)
 const SLATE = "#5b7ba3";
 // Paneles de color sólido reales del hero (más claros que navy/morado de marca)
@@ -246,7 +247,7 @@ const INCLUSIVOS = [
 // metodología, plataforma y acompañamiento se explican una sola vez, ahí.
 // Acá solo lo que es genuinamente nuevo en esta sección.
 const PROGRAMAS = [
-  { title: "Certificación", sub: "Exámenes libres MINEDUC", text: "Validación oficial ante el Ministerio de Educación de Chile, desde 1° básico a 4° medio.", img: "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=700&q=75", href: "#metodo" },
+  { title: "Certificación", sub: "Exámenes libres MINEDUC", text: "Validación oficial ante el Ministerio de Educación de Chile, desde 1° básico a 4° medio.", img: "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=700&q=75", href: "https://www.ayudamineduc.cl/ficha/examenes-libres-menores-de-18-anos-11" },
   { title: "Familias", sub: "Portal Familia", text: "Transparencia total, sin preguntar cómo le fue: promedio general, avance por asignatura, días de estudio del mes y tutorías tomadas, en un panel que se actualiza solo. Lee los mensajes del asesor y ve qué entregas están en revisión — todo en modo observador, sin interferir en su proceso.", img: "/images/portal-familia.webp", href: "#inscripcion" },
 ];
 
@@ -436,7 +437,7 @@ function InscripcionForm() {
           </label>
 
           {stepId === "name" && (
-            <input autoFocus value={name} onChange={e=>setName(e.target.value)} placeholder="Nombre completo" style={inp} data-testid="input-name" />
+            <input autoFocus={step > 0} value={name} onChange={e=>setName(e.target.value)} placeholder="Nombre completo" style={inp} data-testid="input-name" />
           )}
           {stepId === "email" && (
             <input autoFocus type="email" value={email} onChange={e=>setEmail(e.target.value)} placeholder="tu@correo.com" style={inp} data-testid="input-email" />
@@ -995,6 +996,12 @@ export default function Home() {
         </Reveal>
       </section>
 
+      {/* === LAS PREGUNTAS QUE IMPORTAN — ocho preguntas para familias, respuesta en panel integrado === */}
+      <PreguntasQueImportan />
+
+      {/* === INSCRIPCIÓN (1 de 3) — arriba, después de las preguntas === */}
+      <AdmisionSection />
+
       {/* === EL MÉTODO — módulo dedicado, el gancho central === */}
       <MetodoModule />
 
@@ -1087,6 +1094,9 @@ export default function Home() {
         </div>
       </section>
 
+      {/* === INSCRIPCIÓN (2 de 3) — a mitad de página; la última va al final con el ancla #inscripcion === */}
+      <AdmisionSection />
+
       {/* === INCLUSIVO — Para todos, adaptado a cada uno === */}
       <section style={{ padding: "64px 24px", background: "#f5f5f5" }}>
         <div style={{ maxWidth: 1280, margin: "0 auto" }}>
@@ -1169,7 +1179,7 @@ export default function Home() {
           <div style={{ display: "flex", flexDirection: "column", gap: 56 }}>
             {PROGRAMAS.map((p, i) => (
               <Reveal key={p.title} delay={i * 0.05}>
-                <a href={p.href} style={{ textDecoration: "none", color: TEXT, display: "flex", flexDirection: i % 2 === 0 ? "row" : "row-reverse", flexWrap: "wrap", gap: 40, alignItems: "center" }}>
+                <a href={p.href} {...(p.href.startsWith("http") ? { target: "_blank", rel: "noopener noreferrer" } : {})} style={{ textDecoration: "none", color: TEXT, display: "flex", flexDirection: i % 2 === 0 ? "row" : "row-reverse", flexWrap: "wrap", gap: 40, alignItems: "center" }}>
                   <div style={{ flex: "1 1 420px", minWidth: 280, overflow: "hidden", borderRadius: 12 }}>
                     <motion.img src={p.img} alt={p.title} loading="lazy" whileHover={{ scale: 1.05 }} transition={{ duration: 0.4, ease: "easeInOut" }}
                       style={{ width: "100%", aspectRatio: "16/10", objectFit: "cover", display: "block" }} />
@@ -1231,7 +1241,7 @@ export default function Home() {
               { fecha: "Enero 2027", titulo: "Primer pago", texto: "Confirmas tu plan (mensual o anual con 15% dcto) y activas la cuenta. El arancel se paga a partir de enero 2027." },
               { fecha: "Marzo 2027", titulo: "Inicio del año de preparación", texto: "Acceso completo a la plataforma: video, pódcast, tutor y asesor." },
               { fecha: "Marzo – octubre", texto: "8 meses de avance a tu ritmo con Aprendizaje por Dominio, acompañado por tu tutor y monitoreado por tu asesor.", titulo: "Año lectivo" },
-              { fecha: "31 de octubre 2027", titulo: "Exámenes libres MINEDUC", texto: "Rindes tus exámenes libres ante el Ministerio de Educación de Chile." },
+              { fecha: "31 de octubre 2027", titulo: "Exámenes libres MINEDUC", texto: <>Rindes tus exámenes libres ante el Ministerio de Educación de Chile. <a href="https://www.ayudamineduc.cl/ficha/examenes-libres-menores-de-18-anos-11" target="_blank" rel="noopener noreferrer" style={{ color: NAVY, fontWeight: 700 }}>Ver cómo inscribirte en Ayuda Mineduc</a>.</> },
             ].map((h, i) => (
               <Reveal key={h.titulo} delay={i * 0.06}>
                 <div style={{ display: "flex", gap: 24, marginBottom: 36, position: "relative" }}>
@@ -1272,7 +1282,7 @@ export default function Home() {
                 </div>
               </div>
               <p style={{ fontSize: 14, color: TEXT, margin: "0 0 18px" }}>
-                Inscripción gratuita a través del Portal de Ayuda Mineduc. Quien necesite validar 4° medio o presente NEE solo puede inscribirse en el primer o segundo período (junio o septiembre) para asegurar la certificación a tiempo. <a href="/blog/como-inscribirse-examenes-libres-mineduc/" style={{ color: NAVY, fontWeight: 700 }}>Ver guía paso a paso →</a>
+                Inscripción gratuita a través del <a href="https://www.ayudamineduc.cl/ficha/examenes-libres-menores-de-18-anos-11" target="_blank" rel="noopener noreferrer" style={{ color: NAVY, fontWeight: 700 }}>Portal de Ayuda Mineduc</a>. Quien necesite validar 4° medio o presente NEE solo puede inscribirse en el primer o segundo período (junio o septiembre) para asegurar la certificación a tiempo. <a href="/blog/como-inscribirse-examenes-libres-mineduc/" style={{ color: NAVY, fontWeight: 700 }}>Ver guía paso a paso →</a>
               </p>
               <a href="https://epja.mineduc.cl/wp-content/uploads/sites/43/2026/03/plazos-oficiales-2026-menores.pdf"
                 target="_blank" rel="noopener noreferrer"
@@ -1473,7 +1483,7 @@ export default function Home() {
         </div>
       </section>
 
-      {/* === INSCRIPCIÓN === */}
+      {/* === INSCRIPCIÓN (3 de 3) === */}
       <AdmisionSection anchorId="inscripcion" />
 
       <ReaccionEnLinea />
