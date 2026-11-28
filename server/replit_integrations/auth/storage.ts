@@ -1,4 +1,5 @@
 import { users, type User, type UpsertUser } from "@shared/models/auth";
+import { userProfiles } from "@shared/schema";
 import { db } from "../../db";
 import { eq } from "drizzle-orm";
 
@@ -24,6 +25,7 @@ export interface IAuthStorage {
   getUser(id: string): Promise<User | undefined>;
   upsertUser(user: UpsertUser): Promise<User>;
   upsertGoogleUser(profile: GoogleProfileInput): Promise<User>;
+  ensureAdminRole(userId: string): Promise<void>;
 }
 
 class AuthStorage implements IAuthStorage {
@@ -117,6 +119,33 @@ class AuthStorage implements IAuthStorage {
         })
         .returning();
       return creado;
+    });
+  }
+
+  /**
+   * Persiste role="admin" en user_profiles para una cuenta cuya identidad Google verificada
+   * coincide con ADMIN_EMAILS en el backend. Preserva campos existentes del perfil si ya existía.
+   */
+  async ensureAdminRole(userId: string): Promise<void> {
+    const [existente] = await db
+      .select({ id: userProfiles.id, role: userProfiles.role })
+      .from(userProfiles)
+      .where(eq(userProfiles.userId, userId))
+      .limit(1);
+
+    if (existente) {
+      if (existente.role !== "admin") {
+        await db
+          .update(userProfiles)
+          .set({ role: "admin" })
+          .where(eq(userProfiles.id, existente.id));
+      }
+      return;
+    }
+
+    await db.insert(userProfiles).values({
+      userId,
+      role: "admin",
     });
   }
 }

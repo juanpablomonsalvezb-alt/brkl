@@ -61,6 +61,11 @@ export async function verificarAccesoEstudiantePiloto(
     .where(eq(userProfiles.userId, userId))
     .limit(1);
 
+  // Rol administrativo máximo (backend): permite acceder a pilotos y herramientas sin matrícula de estudiante.
+  if (perfil?.role === "admin") {
+    return { ok: true };
+  }
+
   if (!perfil || perfil.role !== "student") {
     return {
       ok: false,

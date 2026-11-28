@@ -42,9 +42,22 @@ export interface GoogleUserClaims {
 export interface GoogleAuthOptions {
   env?: NodeJS.ProcessEnv;
   sessionClient?: Client;
-  storage?: Pick<IAuthStorage, "getUser" | "upsertGoogleUser">;
+  storage?: Pick<IAuthStorage, "getUser" | "upsertGoogleUser"> & Partial<Pick<IAuthStorage, "ensureAdminRole">>;
   fetchImpl?: typeof fetch;
   now?: () => number;
+}
+
+/** Verifica en backend si un correo Google verificado está autorizado en ADMIN_EMAILS. Falla cerrado. */
+export function esCorreoAdminAutorizado(email: string, env: NodeJS.ProcessEnv = process.env): boolean {
+  const raw = env.ADMIN_EMAILS?.trim();
+  if (!raw) return false;
+  const emailNorm = email.trim().toLowerCase();
+  if (!emailNorm || !emailNorm.includes("@")) return false;
+  const permitidos = raw
+    .split(",")
+    .map((e) => e.trim().toLowerCase())
+    .filter((e) => e.length > 0 && e.includes("@"));
+  return permitidos.some((permitido) => safeEqual(emailNorm, permitido));
 }
 
 interface PendingOAuthState {
@@ -480,6 +493,14 @@ export async function setupGoogleAuth(app: Express, options: GoogleAuthOptions =
           return responderErrorOAuth(req, res, 409, "account_conflict", err.message);
         }
         throw err;
+      }
+
+      if (
+        validacion.claims.email_verified === true &&
+        esCorreoAdminAutorizado(validacion.claims.email, env) &&
+        typeof store.ensureAdminRole === "function"
+      ) {
+        await store.ensureAdminRole(usuario.id);
       }
 
       const returnTo = sanitizarReturnTo(pending.returnTo, "/vortice");
