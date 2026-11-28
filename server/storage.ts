@@ -410,10 +410,32 @@ export class DatabaseStorage implements IStorage {
     return created;
   }
 
-  // User Profiles
+  // User Profiles (tolera ausencia de columnas nuevas en entornos con tabla user_profiles previa)
   async getUserProfile(userId: string): Promise<UserProfile | undefined> {
-    const [profile] = await db.select().from(userProfiles).where(eq(userProfiles.userId, userId));
-    return profile;
+    try {
+      const [profile] = await db.select().from(userProfiles).where(eq(userProfiles.userId, userId));
+      return profile;
+    } catch (error) {
+      if (!/no such column/i.test((error as Error)?.message ?? "")) throw error;
+      const [base] = await db
+        .select({
+          id: userProfiles.id,
+          userId: userProfiles.userId,
+          role: userProfiles.role,
+          levelId: userProfiles.levelId,
+          createdAt: userProfiles.createdAt,
+        })
+        .from(userProfiles)
+        .where(eq(userProfiles.userId, userId));
+      if (!base) return undefined;
+      return {
+        ...base,
+        tutorUserId: null,
+        evaluationProfile: "regular",
+        evaluationProfileSetBy: null,
+        evaluationProfileSetAt: null,
+      };
+    }
   }
 
   async createOrUpdateUserProfile(profile: InsertUserProfile): Promise<UserProfile> {

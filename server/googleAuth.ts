@@ -526,8 +526,10 @@ export async function setupGoogleAuth(app: Express, options: GoogleAuthOptions =
           res.redirect(302, returnTo);
         });
       });
-    } catch {
-      console.error("[auth:google] Excepción controlada procesando callback OAuth");
+    } catch (err) {
+      const code = (err as any)?.code ?? (err as any)?.name ?? "unknown";
+      const msg = typeof (err as any)?.message === "string" ? (err as any).message.slice(0, 160) : "";
+      console.error("[auth:google] Excepción controlada procesando callback OAuth:", code, msg);
       return responderErrorOAuth(req, res, 502, "oauth_exchange_error", "Error comunicándose con el proveedor de identidad");
     }
   });

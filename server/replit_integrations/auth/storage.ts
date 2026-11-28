@@ -1,6 +1,6 @@
+import { randomUUID } from "node:crypto";
 import { users, type User, type UpsertUser } from "@shared/models/auth";
-import { userProfiles } from "@shared/schema";
-import { db } from "../../db";
+import { client, db } from "../../db";
 import { eq } from "drizzle-orm";
 
 export class GoogleAccountConflictError extends Error {
@@ -124,28 +124,29 @@ class AuthStorage implements IAuthStorage {
 
   /**
    * Persiste role="admin" en user_profiles para una cuenta cuya identidad Google verificada
-   * coincide con ADMIN_EMAILS en el backend. Preserva campos existentes del perfil si ya existía.
+   * coincide con ADMIN_EMAILS en el backend. Usa solo columnas base (id, user_id, role) para
+   * ser compatible con esquemas de user_profiles sin columnas posteriores.
    */
   async ensureAdminRole(userId: string): Promise<void> {
-    const [existente] = await db
-      .select({ id: userProfiles.id, role: userProfiles.role })
-      .from(userProfiles)
-      .where(eq(userProfiles.userId, userId))
-      .limit(1);
+    const res = await client.execute({
+      sql: "SELECT id, role FROM user_profiles WHERE user_id = ? LIMIT 1",
+      args: [userId],
+    });
+    const existente = res.rows[0];
 
     if (existente) {
-      if (existente.role !== "admin") {
-        await db
-          .update(userProfiles)
-          .set({ role: "admin" })
-          .where(eq(userProfiles.id, existente.id));
+      if (String(existente.role) !== "admin") {
+        await client.execute({
+          sql: "UPDATE user_profiles SET role = 'admin' WHERE id = ?",
+          args: [String(existente.id)],
+        });
       }
       return;
     }
 
-    await db.insert(userProfiles).values({
-      userId,
-      role: "admin",
+    await client.execute({
+      sql: "INSERT INTO user_profiles (id, user_id, role) VALUES (?, ?, 'admin')",
+      args: [randomUUID(), userId],
     });
   }
 }
