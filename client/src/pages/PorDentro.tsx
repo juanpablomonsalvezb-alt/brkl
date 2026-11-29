@@ -111,7 +111,7 @@ export default function PorDentro({ ruta }: { ruta: keyof typeof PAGINAS }) {
       <section style={{ padding: "80px 24px", background: NAVY, textAlign: "center" }}>
         <div style={{ maxWidth: 640, margin: "0 auto" }}>
           <h2 style={{ fontSize: "clamp(26px,4vw,40px)", fontWeight: 800, color: "#fff", margin: "0 0 14px", lineHeight: 1.2 }}>Admisión 2027 abierta</h2>
-          <p style={{ fontSize: 16.5, color: "#cfe0f5", margin: "0 0 28px" }}>Reserva tu cupo sin costo hoy. Pagas recién en enero de 2027.</p>
+          <p style={{ fontSize: 16.5, color: "#cfe0f5", margin: "0 0 28px" }}>Reserva tu cupo sin costo hoy. Pagas a partir de enero 2027.</p>
           <a href="/#inscripcion" style={{ display: "inline-flex", alignItems: "center", gap: 8, background: GOLD, color: NAVY, textDecoration: "none", fontWeight: 700, fontSize: 15, borderRadius: 999, padding: "16px 32px" }}>
             Reservar cupo <ArrowUpRight size={18} />
           </a>
