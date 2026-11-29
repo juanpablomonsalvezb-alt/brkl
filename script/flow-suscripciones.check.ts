@@ -249,6 +249,12 @@ const regIdem = await completarRegistroTarjeta(db, flowService, cs1.json.token);
 assert.equal(regIdem.alreadyActive, true);
 assert.equal(suscripcionesCreadas.length, 1, "no debe crear suscripción duplicada");
 
+// Otra instancia ya reclamó el registro (card_registered): no se crea una segunda suscripción.
+await db.update(S.flowSubscriptions).set({ status: "card_registered" }).where(eq(S.flowSubscriptions.flowSubscriptionId, "fsub-1"));
+await completarRegistroTarjeta(db, flowService, cs1.json.token);
+assert.equal(suscripcionesCreadas.length, 1, "una suscripción reclamada no se vuelve a crear");
+await db.update(S.flowSubscriptions).set({ status: "active" }).where(eq(S.flowSubscriptions.flowSubscriptionId, "fsub-1"));
+
 // 7. Webhook: firma, validación de monto, deduplicación y 7 cuotas hasta completed
 const noSig = await call("POST", "/api/flow/subscription-webhook", { invoiceId: "inv-1" });
 assert.equal(noSig.status, 401);
@@ -264,6 +270,11 @@ const whBadAmt = await call("POST", "/api/flow/subscription-webhook", {
 assert.equal(whBadAmt.status, 200);
 assert.equal(whBadAmt.json.status, "past_due");
 assert.equal(whBadAmt.json.periodsPaid, 0);
+
+// Factura primero pendiente y luego pagada: la pendiente no la marca como procesada.
+facturasMock.set("inv-1", { id: "inv-1", subscriptionId: "fsub-1", amount: 59990, status: 0 });
+const whPend = await call("POST", "/api/flow/subscription-webhook", { invoiceId: "inv-1", s: firmar({ invoiceId: "inv-1" }) });
+assert.equal(whPend.json.periodsPaid, 0);
 
 // Cuota 1 correcta + deduplicación
 facturasMock.set("inv-1", { id: "inv-1", subscriptionId: "fsub-1", amount: 59990, status: 1, paidDate: "2027-03-05" });

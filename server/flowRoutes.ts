@@ -394,16 +394,8 @@ export function registerFlowRoutes(app: Express, options: FlowRoutesOptions = {}
 
       const paymentStatus = await flowService.getPaymentStatus(token);
 
-      const [reservation] = await db
-        .select()
-        .from(reservations)
-        .where(eq(reservations.flowToken, token));
-
-      res.json({
-        success: true,
-        payment: paymentStatus,
-        reservation: reservation || null,
-      });
+      // Ruta sin sesión: solo el estado. La reserva trae datos del estudiante y su familia.
+      res.json({ success: true, payment: { status: paymentStatus.status } });
     } catch (error: any) {
       console.error("Error getting Flow payment status:", error);
       res.status(500).json({

@@ -15,6 +15,8 @@
 
 - Rama local `vortice/integra-main`: une `origin/main` (`ebde43c`). Resuelve 31 conflictos. Precios según `main` con fuente única en `shared/precios.ts` (también el cobro Flow; el id del plan mensual ahora lleva el monto). Fecha de cobro «enero de 2027» en páginas y correo (`main` aún dice «febrero» en varias).
 - Verificado: `tsc`, `build`, `check:vortice` (92), recorrido de estudiante, administración; 68 rutas de administración dan 401 sin sesión; no falta ninguna ruta HTTP de `main`.
+- **Revisiones independientes (29-nov):** corregido en la rama: factura Flow pendiente que luego se paga, doble suscripción, HTML en el correo de confirmación, estado de pago que devolvía la reserva y plan mensual visible sin poder cobrarse (se muestra con `VITE_FLOW_SUSCRIPCIONES=1`). Sin corregir: segundo ingreso de cuentas previas (409), entrega antigua de evaluaciones sin límite, revocación de administrador, estado y precio PAES elegidos por el cliente, URLs de textos sin sesión, `db.sqlite` versionado, firma de callbacks de Flow sin probar.
+- **Riesgos al publicar:** con credenciales OAuth incompletas todo el sitio responde 500 (decisión de diseño por confirmar); la base necesita las columnas nuevas y quitar `together_presence.email`; rutas hoy anónimas pasan a exigir sesión.
 - **Antes de publicar:** `/code-review` y `/security-review`; revisar en pantalla; decidir si «Portal Alumno» público lleva a `/vortice` y si se muestra el plan mensual con Flow; aplicar o comprobar migraciones en la base de destino.
 
 ## Matemática 5.º Básico · 2026-11-29

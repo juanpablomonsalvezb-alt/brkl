@@ -268,51 +268,24 @@ export async function completarRegistroTarjeta(
     };
   }
 
-  // F4: transición atómica — solo una llamada concurrente avanza.
-  // Paso 1: intentar mover pending_card → card_registered (solo uno lo logra)
-  await db
+  // F4: solo la llamada que cambia pending_card → card_registered crea la suscripción en Flow.
+  // La condición vive en la base, así que vale entre instancias serverless. Si Flow falla después,
+  // queda en card_registered a propósito: reintentar a ciegas podría cobrar dos veces.
+  const reclamada = await db
     .update(flowSubscriptions)
     .set({ status: "card_registered", updatedAt: now })
-    .where(and(eq(flowSubscriptions.id, sub.id), eq(flowSubscriptions.status, "pending_card")));
+    .where(and(eq(flowSubscriptions.id, sub.id), eq(flowSubscriptions.status, "pending_card")))
+    .returning();
 
-  // Paso 2: leer de nuevo — si el estado no es card_registered, otra llamada ya lo procesó
-  const [subAfter] = await db
-    .select()
-    .from(flowSubscriptions)
-    .where(eq(flowSubscriptions.id, sub.id));
-
-  if (subAfter.status !== "card_registered") {
-    // Otra llamada concurrente ya procesó esto
+  if (reclamada.length === 0) {
+    const [actual] = await db.select().from(flowSubscriptions).where(eq(flowSubscriptions.id, sub.id));
     return {
-      status: subAfter.status as FlowSubscription["status"],
-      flowSubscriptionId: subAfter.flowSubscriptionId,
-      amount: subAfter.amount,
-      periodsTotal: subAfter.periodsTotal,
-      periodsPaid: subAfter.periodsPaid,
-      reservationId: subAfter.reservationId,
-      alreadyActive: true,
-    };
-  }
-
-  // Paso 3: ahora card_registered → active (solo el ganador avanza)
-  const [subBeforeCreate] = await db
-    .select()
-    .from(flowSubscriptions)
-    .where(and(eq(flowSubscriptions.id, sub.id), eq(flowSubscriptions.status, "card_registered")));
-
-  if (!subBeforeCreate) {
-    // Edge case: otra llamada ya pasó de card_registered a active
-    const [subFinal] = await db
-      .select()
-      .from(flowSubscriptions)
-      .where(eq(flowSubscriptions.id, sub.id));
-    return {
-      status: subFinal.status as FlowSubscription["status"],
-      flowSubscriptionId: subFinal.flowSubscriptionId,
-      amount: subFinal.amount,
-      periodsTotal: subFinal.periodsTotal,
-      periodsPaid: subFinal.periodsPaid,
-      reservationId: subFinal.reservationId,
+      status: actual.status as FlowSubscription["status"],
+      flowSubscriptionId: actual.flowSubscriptionId,
+      amount: actual.amount,
+      periodsTotal: actual.periodsTotal,
+      periodsPaid: actual.periodsPaid,
+      reservationId: actual.reservationId,
       alreadyActive: true,
     };
   }
@@ -466,23 +439,6 @@ export async function procesarWebhookSuscripcion(
       };
     }
 
-    // F5: registrar la factura como procesada (idempotente por unique invoice_id)
-    try {
-      await db.insert(flowSubscriptionInvoices).values({
-        invoiceId: String(invoice.id),
-        subscriptionId: String(invoice.subscriptionId),
-        processedAt: now,
-      });
-    } catch {
-      // UNIQUE constraint violation → ya estaba procesada
-      return {
-        ok: true,
-        deduplicated: true,
-        status: sub.status,
-        periodsPaid: sub.periodsPaid,
-      };
-    }
-
     // F5: factura pendiente (status === 0) NO cambia el estado
     if (invoice.status === 0) {
       return {
@@ -525,16 +481,30 @@ export async function procesarWebhookSuscripcion(
       const nextStatus: FlowSubscription["status"] = nextPaid >= sub.periodsTotal ? "completed" : "active";
       const paidAt = invoice.paidDate ?? now.toISOString();
 
-      await db
-        .update(flowSubscriptions)
-        .set({
-          periodsPaid: nextPaid,
-          lastInvoiceId: String(invoice.id),
-          lastPaidAt: paidAt,
-          status: nextStatus,
-          updatedAt: now,
-        })
-        .where(eq(flowSubscriptions.id, sub.id));
+      // F5: registro de la factura y avance de cuota van juntos; la clave única de invoice_id
+      // impide contarla dos veces. Las facturas pendientes o rechazadas no se registran.
+      try {
+        await db.batch([
+          db.insert(flowSubscriptionInvoices).values({
+            invoiceId: String(invoice.id),
+            subscriptionId: String(invoice.subscriptionId),
+            processedAt: now,
+          }),
+          db
+            .update(flowSubscriptions)
+            .set({
+              periodsPaid: nextPaid,
+              lastInvoiceId: String(invoice.id),
+              lastPaidAt: paidAt,
+              status: nextStatus,
+              updatedAt: now,
+            })
+            .where(eq(flowSubscriptions.id, sub.id)),
+        ]);
+      } catch (error: any) {
+        if (!/UNIQUE/i.test(`${error?.message} ${error?.cause?.message}`)) throw error;
+        return { ok: true, deduplicated: true, status: sub.status, periodsPaid: sub.periodsPaid };
+      }
 
       // F3: pagar y matricular al confirmarse la primera factura
       const [reservation] = await db.select().from(reservations).where(eq(reservations.id, sub.reservationId));

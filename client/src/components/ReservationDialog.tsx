@@ -1,4 +1,4 @@
-import { detalleCobroPlan, plansByGroup } from "@shared/planPrices";
+import { detalleCobroPlan, plansByGroup, planesVisibles } from "@shared/planPrices";
 import { useState, useEffect } from "react";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
@@ -121,7 +121,7 @@ export function ReservationDialog({ open, onOpenChange }: ReservationDialogProps
     if (courseOfInterest) {
       const selectedCourse = courseOptions.find(c => c.value === courseOfInterest);
       if (selectedCourse) {
-        const plans = plansByGroup[selectedCourse.planGroup] || [];
+        const plans = planesVisibles(selectedCourse.planGroup, import.meta.env.VITE_FLOW_SUSCRIPCIONES === "1");
         setAvailablePlans(plans);
         form.setValue("selectedPlan", ""); // Reset plan selection
         

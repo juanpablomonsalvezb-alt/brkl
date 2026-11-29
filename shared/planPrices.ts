@@ -64,6 +64,14 @@ export const plansByGroup: Record<string, PlanCatalogOption[]> = {
   ],
 };
 
+/**
+ * Opciones que ve la familia. El cobro mensual por Flow solo se ofrece donde está habilitado
+ * (hoy, entorno de pruebas): sin eso, el botón de suscripción no tiene a quién llamar.
+ */
+export function planesVisibles(grupo: string, mensualHabilitado: boolean): PlanCatalogOption[] {
+  return (plansByGroup[grupo] ?? []).filter((p) => mensualHabilitado || p.billingType !== "monthly");
+}
+
 const precio = (p: string) => parseInt(p.replace(/\D/g, ""), 10);
 const PRECIO_POR_PLAN = new Map(Object.values(plansByGroup).flat().map((p) => [p.value, precio(p.price)]));
 const PLANES_MENSUALES = new Set(["basica_plan_mensual", "media1_plan_mensual", "media2_plan_mensual"]);

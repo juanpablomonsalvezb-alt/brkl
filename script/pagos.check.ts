@@ -30,6 +30,9 @@ assert.equal(PE.listaAnual * PE.descuentoPct / 100, PE.ahorro);
 assert.equal(PE.listaAnual - PE.ahorro, PE.pagoUnico);
 assert.equal(montoDelPlan("paes_lenguaje, paes_ciencias"), 360000, "PAES suma asignaturas");
 assert.equal(montoDelPlan("plan_inventado"), null);
+const { planesVisibles } = await import("../shared/planPrices");
+assert.deepEqual(planesVisibles("basica", false).map((p) => p.value), ["basica_plan"], "sin Flow mensual no se ofrece");
+assert.equal(planesVisibles("basica", true).length, 2);
 assert.equal(montoDelPlan("paes_lenguaje, inventado"), null, "un plan inválido invalida todo");
 assert.equal(montoDelPlan(""), null);
 
@@ -88,6 +91,11 @@ await db.update(S.reservations).set({ paymentStatus: "pending" }).where(eq(S.res
 estadoFlow = { flowOrder: Number(orden), status: 2, amount: 377937 };
 await post("/api/flow/confirm", { token: "t", s: "firma" });
 assert.deepEqual([(await fila("res-1")).paymentStatus, (await fila("res-1")).status], ["completed", "confirmed"]);
+
+// El estado de pago es público: no puede devolver la reserva.
+const estado = await (await fetch(`${base}/api/flow/payment-status/t`)).json();
+assert.deepEqual(Object.keys(estado).sort(), ["payment", "success"]);
+assert.deepEqual(Object.keys(estado.payment), ["status"]);
 
 server.close();
 console.log("pagos: ok");
