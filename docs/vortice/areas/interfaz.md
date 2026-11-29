@@ -26,7 +26,7 @@ Actualizado 2026-11-26. Último commit de la serie: `819764b`. Especificación: 
 Todo se vio con datos simulados. Sin probar: vista de administrador de `/course`, evaluación formativa, revisión y resultado de la evaluación, últimos 5 minutos del reloj, repaso breve con preguntas pendientes, tablet, estados sin sesión.
 
 ## Para publicar
-Nada de Vórtice está en producción. `/course/:id` lo usan también los estudiantes de la intranet antigua: verán el estilo nuevo. El cambio de «Volver» debe publicarse junto con Vórtice.
+Al 29-nov-2026, `1ae023a` está en producción y contiene UI-01. `/course/:id` lo usan también los estudiantes de la intranet antigua, así que según el código ven el estilo nuevo y el cambio de «Volver». Falta comprobarlo en el sitio.
 
 ## Cómo trabajar aquí
 - Si hay trabajo ajeno sin confirmar que rompe `check:vortice`, delegar sobre `git archive HEAD` en una copia temporal (sin videos) y aplicar solo el diff.
