@@ -180,7 +180,7 @@ export function registerFlowRoutes(app: Express, options: FlowRoutesOptions = {}
     const subFlow = subscriptionGateway;
 
     /**
-     * Inicia suscripción mensual recurrente en Flow (7 pagos de $70.000, marzo a septiembre)
+     * Inicia suscripción mensual recurrente en Flow (7 pagos de $59.990, marzo a septiembre)
      * F6: sin respaldo al encabezado Host; F7: rate limit por IP
      */
     app.post("/api/flow/create-subscription", async (req, res) => {

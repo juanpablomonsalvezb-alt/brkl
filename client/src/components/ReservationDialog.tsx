@@ -10,6 +10,7 @@ import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { useToast } from "@/hooks/use-toast";
+import { PRECIOS } from "@shared/precios";
 import { Loader2, CheckCircle2, Check } from "lucide-react";
 
 const reservationSchema = z.object({
@@ -328,7 +329,7 @@ export function ReservationDialog({ open, onOpenChange }: ReservationDialogProps
               <>
                 <p className="text-[#002147]/70 text-center mb-6">
                   {esPlanMensual
-                    ? "Tu inscripción ha sido registrada. Ahora puedes suscribir tu tarjeta en Flow.cl para los 7 pagos mensuales de $70.000."
+                    ? `Tu inscripción ha sido registrada. Ahora puedes suscribir tu tarjeta en Flow.cl para los 7 pagos mensuales de ${PRECIOS.escolar}.`
                     : "Tu inscripción ha sido registrada. Ahora puedes proceder con el pago a través de Flow.cl"}
                 </p>
                 
@@ -356,7 +357,7 @@ export function ReservationDialog({ open, onOpenChange }: ReservationDialogProps
                         Procesando...
                       </>
                     ) : esPlanMensual ? (
-                      "Suscribir plan mensual en Flow ($70.000 × 7)"
+                      `Suscribir plan mensual en Flow (${PRECIOS.escolar} × 7)`
                     ) : (
                       "Pagar Ahora con Flow"
                     )}

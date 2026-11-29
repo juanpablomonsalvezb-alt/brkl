@@ -39,7 +39,7 @@ const facturasMock = new Map<string, any>();
 
 (flowService as any).getPlan = async (planId: string) => {
   if (!planExiste) throw new Error("Plan no existe");
-  return { planId, name: "Barkley", currency: "CLP", amount: 70000, interval: 3, periods_number: 7, status: 1 };
+  return { planId, name: "Barkley", currency: "CLP", amount: 59990, interval: 3, periods_number: 7, status: 1 };
 };
 (flowService as any).createPlan = async (p: any) => {
   planExiste = true;
@@ -127,7 +127,7 @@ const subRow = (await db.select().from(S.flowSubscriptions).where(eq(S.flowSubsc
 facturasMock.set("inv-1", {
   id: "inv-1",
   subscriptionId: subRow.flowSubscriptionId,
-  amount: 70000,
+  amount: 59990,
   status: 1,
   paidDate: "2027-03-05",
 });
@@ -147,7 +147,7 @@ assert.equal(resDespuesFactura.status, "confirmed" || resDespuesFactura.status =
 facturasMock.set("inv-2", {
   id: "inv-2",
   subscriptionId: subRow.flowSubscriptionId,
-  amount: 70000,
+  amount: 59990,
   status: 1,
   paidDate: "2027-04-05",
 });
@@ -170,7 +170,7 @@ assert.equal(subDespuesDup.periodsPaid, 2, "deduplicación no debe sumar cuota e
 facturasMock.set("inv-pendiente", {
   id: "inv-pendiente",
   subscriptionId: subRow.flowSubscriptionId,
-  amount: 70000,
+  amount: 59990,
   status: 0, // pendiente
 });
 const whPendiente = await procesarWebhookSuscripcion(db, flowService, {

@@ -11,6 +11,12 @@
 - **Pruebas aparte de `check:vortice`** (con `NODE_ENV=test`): `vortice-admin-http.integration.ts` (`--solo-http`, o completa tras `npm run build`) y `vortice-recorrido-estudiante.integration.ts` (tras `npm run build`).
 - **Sin verificar:** recorrido con cuenta real en el dominio oficial; pantalla de revisión de OA 26 en navegador; `/security-review` sobre los commits de hoy.
 
+## Unión con `main` (29 de noviembre, sin publicar)
+
+- Rama local `vortice/integra-main`: une `origin/main` (`ebde43c`). Resuelve 31 conflictos. Precios según `main` con fuente única en `shared/precios.ts` (también el cobro Flow; el id del plan mensual ahora lleva el monto). Fecha de cobro «enero de 2027» en páginas y correo (`main` aún dice «febrero» en varias).
+- Verificado: `tsc`, `build`, `check:vortice` (92), recorrido de estudiante, administración; 68 rutas de administración dan 401 sin sesión; no falta ninguna ruta HTTP de `main`.
+- **Antes de publicar:** `/code-review` y `/security-review`; revisar en pantalla; decidir si «Portal Alumno» público lleva a `/vortice` y si se muestra el plan mensual con Flow; aplicar o comprobar migraciones en la base de destino.
+
 ## Matemática 5.º Básico · 2026-11-29
 
 - La comprobación de autonomía del piloto de la Unidad 3 está publicada. Tiene diez ejercicios por tema y umbrales de siete aciertos para el recorrido regular y seis para el neurodivergente.

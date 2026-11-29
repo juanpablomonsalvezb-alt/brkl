@@ -1,22 +1,27 @@
 // Aviso por correo cuando alguien completa un formulario del sitio (inscripción o reserva).
 // No bloquea la respuesta al usuario: se dispara y se ignoran errores de envío.
-export async function notifyByEmail(subject: string, rows: Record<string, string | undefined>) {
+const esc = (v: string) => v.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+
+export async function notifyByEmail(subject: string, rows: Record<string, string | undefined>): Promise<boolean> {
   // .trim(): un salto de línea invisible al final de la variable de entorno
   // (típico de `echo` al cargarlas en Vercel) rompe el header Authorization y
   // la dirección del destinatario — Resend rechaza el envío sin explicación.
   const apiKey = process.env.RESEND_API_KEY?.trim();
   const to = process.env.NOTIFY_EMAIL?.trim();
-  if (!apiKey || !to) return;
+  if (!apiKey || !to) {
+    console.error("Aviso no enviado: falta RESEND_API_KEY o NOTIFY_EMAIL");
+    return false;
+  }
 
   const html = `
     <div style="font-family: sans-serif; max-width: 600px; margin: 0 auto;">
-      <h2 style="color: #003366;">${subject}</h2>
+      <h2 style="color: #003366;">${esc(subject)}</h2>
       <table style="width: 100%; border-collapse: collapse;">
         ${Object.entries(rows)
           .filter(([, v]) => v)
           .map(
             ([k, v]) =>
-              `<tr><td style="padding:8px;border-bottom:1px solid #eee;font-weight:bold;">${k}</td><td style="padding:8px;border-bottom:1px solid #eee;">${v}</td></tr>`,
+              `<tr><td style="padding:8px;border-bottom:1px solid #eee;font-weight:bold;">${esc(k)}</td><td style="padding:8px;border-bottom:1px solid #eee;white-space:pre-wrap;">${esc(String(v))}</td></tr>`,
           )
           .join("")}
       </table>
@@ -26,6 +31,7 @@ export async function notifyByEmail(subject: string, rows: Record<string, string
   try {
     const res = await fetch("https://api.resend.com/emails", {
       method: "POST",
+      signal: AbortSignal.timeout(8000),
       headers: { Authorization: `Bearer ${apiKey}`, "Content-Type": "application/json" },
       body: JSON.stringify({
         from: "Barkley Online <notificaciones@barkleyinstituto.cl>",
@@ -36,9 +42,13 @@ export async function notifyByEmail(subject: string, rows: Record<string, string
     });
     if (!res.ok) {
       console.error("Resend rechazó el envío:", res.status, await res.text());
+    } else {
+      console.log("Resend aceptó el aviso interno");
     }
+    return res.ok;
   } catch (err) {
     console.error("No se pudo enviar la notificación por correo:", err);
+    return false;
   }
 }
 
@@ -48,12 +58,13 @@ export async function notifyByEmail(subject: string, rows: Record<string, string
 export async function sendConfirmationEmail(to: string, name: string) {
   const apiKey = process.env.RESEND_API_KEY?.trim();
   if (!apiKey || !to) return;
+  const matriculaGratis = Date.now() < Date.parse("2027-01-01T00:00:00-03:00");
 
   const html = `
     <div style="font-family: sans-serif; max-width: 600px; margin: 0 auto; color: #3a3a3a; line-height: 1.6;">
       <h2 style="color: #003366;">¡Hola${name ? `, ${name}` : ""}!</h2>
       <p>Qué alegría tenerte con nosotros. Tu inscripción a Barkley Online quedó <strong>confirmada</strong> — diste el primer paso hacia un año escolar distinto, a tu propio ritmo, sin clases en vivo, sin horarios que te aprieten.</p>
-      <p>Y tenemos una buena noticia: como te inscribiste antes del 30 de noviembre, <strong>tu matrícula es completamente gratuita</strong>. No necesitas pagar nada hoy — el arancel se paga a partir de <strong>enero de 2027</strong>, con tiempo de sobra para organizarte.</p>
+      ${matriculaGratis ? `<p>Y tenemos una buena noticia: como te inscribiste hasta el 31 de diciembre, <strong>tu matrícula es completamente gratuita</strong>. No necesitas pagar nada hoy — el arancel se paga a partir de <strong>enero de 2027</strong>, con tiempo de sobra para organizarte.</p>` : ""}
       <p>Mientras se acerca el inicio, queremos que estés cerca de nosotros. Síguenos en <a href="https://www.instagram.com/ibarkley.cl" style="color: #003366;">Instagram</a> y <a href="https://www.tiktok.com/@barkleyonline" style="color: #003366;">TikTok</a> — ahí vamos a ir compartiendo novedades, contenido y todo lo que necesitas saber antes de que arranque el año. Revísalas seguido, así no te pierdes nada.</p>
       <p>Si tienes cualquier duda o consulta en el camino, escríbenos directo a <a href="mailto:admisiones@barkleyinstituto.cl" style="color: #003366;">admisiones@barkleyinstituto.cl</a> — estamos para ayudarte.</p>
       <p><strong>Bienvenido a Barkley. Esto recién empieza.</strong></p>
@@ -64,6 +75,7 @@ export async function sendConfirmationEmail(to: string, name: string) {
   try {
     const res = await fetch("https://api.resend.com/emails", {
       method: "POST",
+      signal: AbortSignal.timeout(8000),
       headers: { Authorization: `Bearer ${apiKey}`, "Content-Type": "application/json" },
       body: JSON.stringify({
         from: "Barkley Online <notificaciones@barkleyinstituto.cl>",
@@ -74,6 +86,8 @@ export async function sendConfirmationEmail(to: string, name: string) {
     });
     if (!res.ok) {
       console.error("Resend rechazó la confirmación al usuario:", res.status, await res.text());
+    } else {
+      console.log("Resend aceptó la confirmación al usuario");
     }
   } catch (err) {
     console.error("No se pudo enviar la confirmación al usuario:", err);

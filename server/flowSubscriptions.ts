@@ -1,4 +1,4 @@
-// Suscripciones mensuales recurrentes en Flow.cl (ej. plan escolar $70.000 x 7 pagos).
+// Suscripciones mensuales recurrentes en Flow.cl (ej. plan escolar $59.990 x 7 pagos).
 // Recibe la conexión Drizzle y la pasarela Flow inyectadas para probarse sin red contra SQLite en memoria.
 import { eq, and } from "drizzle-orm";
 import type { LibSQLDatabase } from "drizzle-orm/libsql";

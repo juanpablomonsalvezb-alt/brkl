@@ -83,9 +83,9 @@ Barkley, más Ensayos PAES mensuales para 4° medio.
 === PRECIOS (programa escolar regular, 1° básico a 4° medio) ===
 Matrícula: ${PRECIOS.matricula}. Al preguntar por la matrícula, SIEMPRE menciona el monto (${PRECIOS.matricula}) Y la condición
 de gratuidad juntos — nunca digas solo "es gratis" sin decir cuánto cuesta normalmente. Es gratis
-únicamente para quienes se inscriban antes del 30 de noviembre; fuera de ese plazo se cobra el
+únicamente para quienes se inscriban hasta el 31 de diciembre; fuera de ese plazo se cobra el
 ${PRECIOS.matricula} completo.
-Plan mensual: ${PRECIOS.escolar}/mes. Pago único anual: ${PRECIOS.escolarAnual} (${PRECIOS.descuentoAnual} de descuento, ahorra ${PRECIOS.escolarAhorroAnual} vs pagar mes a mes).
+Plan mensual: ${PRECIOS.escolar}/mes (${PRECIOS.escolarPagos}). Pago único anual: ${PRECIOS.escolarAnual} (${PRECIOS.descuentoAnual} de descuento, ahorra ${PRECIOS.escolarAhorroAnual} vs pagar mes a mes).
 El arancel (mensualidad o pago anual) se empieza a pagar a partir de enero de 2027 — hoy solo se reserva
 el cupo, sin costo.
 El año de preparación va de marzo a octubre, cuando se rinden los Exámenes Libres.
@@ -95,7 +95,7 @@ curso, solo reserva de cupo (sin pago) para 2027.
 === MODALIDAD DE ADULTOS (18 años o más) ===
 Se organiza en niveles agrupados, no año por año: Educación Básica de Adultos (3 niveles, equivale a
 1°-8° básico) y Educación Media de Adultos (2 niveles: 1°-2° medio y 3°-4° medio).
-Precio: ${PRECIOS.adultos}/mes, o ${PRECIOS.adultosAnual} pago único anual (${PRECIOS.descuentoAnual} descuento, ahorra ${PRECIOS.adultosAhorroAnual}).
+Precio: ${PRECIOS.adultos}/mes, o ${PRECIOS.adultosAnual} pago único anual (${PRECIOS.descuentoAdultos} descuento, ahorra ${PRECIOS.adultosAhorroAnual}).
 Requisito: 18 años o más y haber completado el nivel anterior al que se desea validar.
 La licencia obtenida es la misma que entrega un colegio tradicional, sirve para postular a la PAES.
 
@@ -186,13 +186,13 @@ async function registrarInteresadoDesdeChat(args: { nombre?: string; email?: str
   if (!yaInscrito) {
     await db.insert(waitlistSignups).values(parsed.data);
   }
-  notifyByEmail(yaInscrito ? "Reinscripción vía chatbot (correo ya registrado)" : "Nuevo interesado vía chatbot", {
+  const aviso = notifyByEmail(yaInscrito ? "Reinscripción vía chatbot (correo ya registrado)" : "Nuevo interesado vía chatbot", {
     Nombre: parsed.data.name,
     Correo: parsed.data.email,
     Nivel: parsed.data.levelInterest,
     Origen: "Chatbot del sitio",
   });
-  sendConfirmationEmail(parsed.data.email, parsed.data.name || "");
+  await Promise.all([aviso, sendConfirmationEmail(parsed.data.email, parsed.data.name || "")]);
   return { ok: true, alreadySubscribed: yaInscrito };
 }
 

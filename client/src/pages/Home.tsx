@@ -12,6 +12,7 @@
  * glifo grande de color, programa highlights, footer navy con formas orgánicas.
  */
 import { PRECIOS } from "@shared/precios";
+import BloqueValor from "@/components/BloqueValor";
 import { useState, useEffect, useRef, lazy, Suspense } from "react";
 import {
   Loader2, Check, ArrowUpRight, Menu, Search, Play, Download,
@@ -226,9 +227,9 @@ const HERO_PHOTO = "/images/hero-estudiante.webp";
 // aspiracional para su hijo. Los competidores (Colegio Online LAT, Instituto Virtual de Chile)
 // separan la marca de adultos de la marca K-12 por la misma razón.
 const NIVELES = [
-  { title: "Enseñanza Básica", sub: "1° a 4° Básico", img: "/images/portada-basica-1-4.webp", href: "/plataforma/basica-1-4" },
-  { title: "Enseñanza Básica", sub: "5° a 8° Básico", img: "/images/portada-basica-5-8.webp", href: "/plataforma/basica-5-8" },
-  { title: "Enseñanza Media", sub: "1° a 4° Medio", img: "/images/portada-media.webp", href: "/plataforma/media" },
+  { title: "Enseñanza Básica", sub: "1° a 4° Básico", img: "/images/camino-basica-1-4.webp", href: "/plataforma/basica-1-4" },
+  { title: "Enseñanza Básica", sub: "5° a 8° Básico", img: "/images/camino-basica-5-8.webp", href: "/plataforma/basica-5-8" },
+  { title: "Enseñanza Media", sub: "1° a 4° Medio", img: "/images/camino-media.webp", href: "/plataforma/media" },
 ];
 
 // Inclusión: el mismo colegio, adaptado a necesidades específicas (sin ser "especializado")
@@ -285,6 +286,61 @@ function AdmisionSection({ anchorId }: { anchorId?: string }) {
   );
 }
 
+// Consultas: para quien solo quiere preguntar (no postular). Llega al equipo con
+// otro asunto de correo, así se distingue de una inscripción.
+function ConsultaSection() {
+  const [f, setF] = useState({ name: "", email: "", level: "", message: "" });
+  const [st, setSt] = useState<"idle" | "loading" | "ok" | "error">("idle");
+  const [err, setErr] = useState("");
+  const inp: React.CSSProperties = { border: "1px solid #d5dbe3", borderRadius: 8, background: "#fff", fontSize: 16, padding: "13px 15px", outline: "none", width: "100%", fontFamily: FONT, color: TEXT, boxSizing: "border-box" };
+  const valido = f.name.trim() && /\S+@\S+\.\S+/.test(f.email) && f.message.trim().length >= 5;
+  const enviar = async (e: React.FormEvent) => {
+    e.preventDefault();
+    if (!valido || st === "loading") return;
+    setSt("loading"); setErr("");
+    try {
+      const res = await fetch("/api/consultas", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ ...f, level: f.level || undefined }) });
+      const d = await res.json().catch(() => ({}));
+      if (!res.ok) { setErr(d.message || "No se pudo enviar. Intenta de nuevo."); setSt("error"); return; }
+      setSt("ok");
+    } catch { setErr("Sin conexión. Intenta de nuevo."); setSt("error"); }
+  };
+  return (
+    <section id="consultas" style={{ background: "#eaf2ff", padding: "72px 24px" }}>
+      <div style={{ maxWidth: 1100, margin: "0 auto", display: "flex", flexWrap: "wrap", gap: 44, alignItems: "flex-start" }}>
+        <div style={{ flex: "1 1 340px", minWidth: 280 }}>
+          <span style={{ display: "inline-block", background: NAVY, color: "#fff", fontSize: 13, fontWeight: 800, letterSpacing: "0.06em", textTransform: "uppercase", padding: "7px 18px", borderRadius: 999, marginBottom: 20 }}>Consultas</span>
+          <h2 style={{ fontSize: "clamp(32px,5vw,52px)", fontWeight: 800, color: NAVY, margin: "0 0 14px", lineHeight: 1.08 }}>¿Tienes una pregunta?</h2>
+          <p style={{ fontSize: 18, lineHeight: 1.6, color: TEXT, margin: 0 }}>Escríbenos sin compromiso. Esto es solo una consulta: no te inscribe en Barkley.</p>
+        </div>
+        <div style={{ flex: "1 1 460px", minWidth: 300, maxWidth: 560, background: "#fff", borderRadius: 24, padding: "36px 32px", boxShadow: "0 24px 60px rgba(0,51,102,0.15)" }}>
+          {st === "ok" ? (
+            <div style={{ display: "flex", flexDirection: "column", gap: 12, padding: "24px 0" }}>
+              <Check style={{ width: 32, height: 32, color: NAVY }} />
+              <p style={{ fontSize: 24, fontWeight: 700, margin: 0, color: NAVY }}>Consulta recibida.</p>
+              <p style={{ fontSize: 16, opacity: 0.7, margin: 0 }}>Te responderemos al correo que indicaste.</p>
+            </div>
+          ) : (
+            <form onSubmit={enviar} style={{ display: "flex", flexDirection: "column", gap: 14 }}>
+              <input value={f.name} onChange={(e) => setF({ ...f, name: e.target.value })} placeholder="Nombre" aria-label="Nombre" maxLength={120} style={inp} data-testid="consulta-name" />
+              <input type="email" value={f.email} onChange={(e) => setF({ ...f, email: e.target.value })} placeholder="Correo electrónico" aria-label="Correo electrónico" maxLength={200} style={inp} data-testid="consulta-email" />
+              <select value={f.level} onChange={(e) => setF({ ...f, level: e.target.value })} aria-label="Curso" style={{ ...inp, cursor: "pointer" }} data-testid="consulta-level">
+                <option value="">Curso (opcional)</option>
+                {["1° Básico","2° Básico","3° Básico","4° Básico","5° Básico","6° Básico","7° Básico","8° Básico","1° Medio","2° Medio","3° Medio","4° Medio","Validación adulto"].map((l) => <option key={l} value={l}>{l}</option>)}
+              </select>
+              <textarea value={f.message} onChange={(e) => setF({ ...f, message: e.target.value })} placeholder="Tu consulta" aria-label="Tu consulta" rows={4} maxLength={2000} style={{ ...inp, resize: "vertical" }} data-testid="consulta-message" />
+              {st === "error" && <p role="alert" style={{ color: RED, fontSize: 14, margin: 0 }}>{err}</p>}
+              <button type="submit" disabled={!valido || st === "loading"} style={{ display: "inline-flex", alignItems: "center", justifyContent: "center", gap: 8, fontSize: 16, fontWeight: 600, background: NAVY, color: "#fff", border: "none", borderRadius: 999, padding: "14px 28px", cursor: valido ? "pointer" : "not-allowed", opacity: valido ? 1 : 0.5, fontFamily: FONT }}>
+                {st === "loading" ? <Loader2 style={{ width: 18, height: 18 }} className="animate-spin" /> : "Enviar consulta"}
+              </button>
+            </form>
+          )}
+        </div>
+      </div>
+    </section>
+  );
+}
+
 /**
  * Medición del embudo. Anónima: el id vive en sessionStorage (se borra al cerrar
  * la pestaña), no hay cookies ni datos personales, así que no requiere banner de
@@ -317,8 +373,8 @@ function medir(step: "llega_pagina" | "ve_formulario" | "empieza_formulario" | "
 // un formulario largo tradicional. El apoderado/estudiante avanza con Enter o
 // clic, ve su progreso, y puede volver atrás. Los campos opcionales (perfil de
 // aprendizaje, consultas) se agrupan al final para no interrumpir el impulso inicial.
-type StepId = "name" | "email" | "level" | "learningProfile" | "confirmYear" | "notes";
-const STEPS: StepId[] = ["name", "email", "level", "learningProfile", "confirmYear", "notes"];
+type StepId = "name" | "email" | "level" | "learningProfile" | "confirmYear";
+const STEPS: StepId[] = ["name", "email", "level", "learningProfile", "confirmYear"];
 
 function InscripcionForm() {
   const [step, setStep] = useState(0);
@@ -327,7 +383,6 @@ function InscripcionForm() {
   const [level, setLevel] = useState("");
   const [learningProfile, setLearningProfile] = useState("");
   const [confirmedYear, setConfirmedYear] = useState(false);
-  const [notes, setNotes] = useState("");
   const [st, setSt] = useState<"idle"|"loading"|"success"|"error"|"duplicate">("idle");
   const [err, setErr] = useState("");
   const wrapRef = useRef<HTMLDivElement>(null);
@@ -360,7 +415,7 @@ function InscripcionForm() {
   const submit = async () => {
     setSt("loading"); setErr("");
     try {
-      const res = await fetch("/api/waitlist", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ email, name: name||undefined, levelInterest: level||undefined, learningProfileInterest: learningProfile||undefined, notes: notes||undefined, cohortYear: "2027" }) });
+      const res = await fetch("/api/waitlist", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ email, name: name||undefined, levelInterest: level||undefined, learningProfileInterest: learningProfile||undefined, cohortYear: "2027" }) });
       const d = await res.json();
       if (!res.ok) { setErr(d.message||"Error"); setSt("error"); return; }
       setSt(d.alreadySubscribed ? "duplicate" : "success");
@@ -389,7 +444,7 @@ function InscripcionForm() {
   };
   const goBack = () => step > 0 && setStep((s) => s - 1);
   const onKeyDown = (e: React.KeyboardEvent) => {
-    if (e.key === "Enter" && stepId !== "notes") { e.preventDefault(); goNext(); }
+    if (e.key === "Enter") { e.preventDefault(); goNext(); }
   };
 
   const QUESTION: Record<StepId, string> = {
@@ -398,7 +453,6 @@ function InscripcionForm() {
     level: "¿Qué nivel te interesa?",
     learningProfile: "¿Tiene TDAH o dislexia?",
     confirmYear: "Antes de continuar",
-    notes: "¿Alguna pregunta para nuestro equipo?",
   };
 
   return (
@@ -429,9 +483,9 @@ function InscripcionForm() {
         >
           <label style={{ fontSize: 30, fontWeight: 800, color: NAVY, lineHeight: 1.2, letterSpacing: "-0.01em" }}>
             {QUESTION[stepId]}
-            {(stepId === "learningProfile" || stepId === "notes") && (
+            {stepId === "learningProfile" && (
               <span style={{ display: "block", fontSize: 15, fontWeight: 400, opacity: 0.6, marginTop: 6 }}>
-                {stepId === "learningProfile" ? "Opcional — apoyos para tu hijo" : "Opcional"}
+                Opcional — apoyos para tu hijo
               </span>
             )}
           </label>
@@ -476,10 +530,6 @@ function InscripcionForm() {
                 <span>Entiendo y confirmo que esta postulación es para <strong>Admisión 2027</strong>, no para el año en curso.</span>
               </label>
             </div>
-          )}
-          {stepId === "notes" && (
-            <textarea autoFocus value={notes} onChange={e=>setNotes(e.target.value)} placeholder="¿Tienes alguna pregunta para nuestro equipo?" rows={3}
-              style={{ ...inp, resize: "vertical", fontFamily: FONT }} data-testid="input-notes" />
           )}
         </motion.div>
       </AnimatePresence>
@@ -708,6 +758,31 @@ function MetodoModule() {
    formulario queda a mitad de camino. Aparece tras el hero y se esconde
    mientras hay un formulario de admisión a la vista. Mientras está visible,
    --cta-bar sube los flotantes de abajo (volver arriba, chat) para no taparlos. */
+function ResultadosModule() {
+  const dato = { fontFamily: "'Newsreader', Georgia, serif", fontSize: "clamp(52px,8vw,84px)", lineHeight: 1, color: "#fff", fontWeight: 500, letterSpacing: "-0.03em", fontVariantNumeric: "tabular-nums lining-nums" } as const;
+  const rotulo = { fontFamily: FONT, fontSize: 15, lineHeight: 1.5, color: "#cfe0f5", margin: "10px 0 0", maxWidth: 300 } as const;
+  return (
+    <section id="resultados-modulo" style={{ background: NAVY, padding: "clamp(48px,6vw,72px) 24px" }}>
+      <a href="/examenes-libres-y-resultados" data-testid="modulo-resultados"
+        style={{ display: "grid", gap: 28, maxWidth: 1080, margin: "0 auto", textDecoration: "none", gridTemplateColumns: "repeat(auto-fit, minmax(240px, 1fr))", alignItems: "end" }}>
+        <div style={{ gridColumn: "1 / -1" }}>
+          <p style={{ fontFamily: FONT, fontSize: 13, fontWeight: 700, letterSpacing: "0.08em", textTransform: "uppercase", color: GOLD, margin: "0 0 8px" }}>Cero sorpresas</p>
+          <h2 style={{ fontFamily: "'Newsreader', Georgia, serif", fontSize: "clamp(24px,3.6vw,36px)", fontWeight: 500, color: "#fff", margin: 0, lineHeight: 1.15 }}>Resultados y temario, a la vista</h2>
+        </div>
+        <div>
+          <div style={dato}>92%</div>
+          <p style={rotulo}>de los inscritos aprueba sus Exámenes Libres (promedio 2023–2025).</p>
+        </div>
+        <div>
+          <div style={dato}>100%</div>
+          <p style={rotulo}>alineado a los temarios oficiales del MINEDUC, de 1° Básico a 4° Medio.</p>
+        </div>
+        <span style={{ fontFamily: FONT, fontWeight: 700, fontSize: 15, color: NAVY, background: GOLD, padding: "13px 20px", borderRadius: 10, justifySelf: "start", minHeight: 46, display: "inline-flex", alignItems: "center" }}>Ver el detalle →</span>
+      </a>
+    </section>
+  );
+}
+
 function BarraInscripcion() {
   const [pasoHero, setPasoHero] = useState(false);
   const [formVisible, setFormVisible] = useState(false);
@@ -947,6 +1022,9 @@ export default function Home() {
         </div>
       </section>
 
+      {/* === VALOR — inmediatamente bajo el hero === */}
+      <BloqueValor />
+
       {/* Pestaña vertical fija al borde derecho, siempre visible — patrón real .sticky--cta--nav */}
       {/* Sin `display` inline: lo define la clase (hidden md:flex). Con el inline
           puesto, `hidden` nunca ganaba y la pestaña asomaba en móvil, sobresaliendo
@@ -1146,6 +1224,8 @@ export default function Home() {
         </div>
       </section>
 
+      <ResultadosModule />
+
       {/* === PROGRAMAS === */}
       <section id="plataforma" style={{ background: "#f5f5f5", padding: "64px 24px" }}>
         <div style={{ maxWidth: 1280, margin: "0 auto" }}>
@@ -1237,11 +1317,11 @@ export default function Home() {
           <div style={{ position: "relative" }}>
             <div style={{ position: "absolute", left: 21, top: 8, bottom: 8, width: 2, background: "#e3e8ef" }} className="hidden md:block" />
             {[
-              { fecha: "Ahora", titulo: "Reserva tu cupo", texto: `Sin pago hoy. Solo completas tus datos y aseguras el lugar. Matrícula ${PRECIOS.matricula} — gratis si te inscribes antes del 30 de noviembre.` },
-              { fecha: "Enero 2027", titulo: "Primer pago", texto: "Confirmas tu plan (mensual o anual con 15% dcto) y activas la cuenta. El arancel se paga a partir de enero 2027." },
+              { fecha: "Ahora", titulo: "Reserva tu cupo", texto: `Sin pago hoy. Solo completas tus datos y aseguras el lugar. Matrícula ${PRECIOS.matricula} — gratis si te inscribes hasta el 31 de diciembre.` },
+              { fecha: "Enero 2027", titulo: "Primer pago", texto: `Confirmas tu plan (en cuotas o anual con ${PRECIOS.descuentoAnual} dcto) y activas la cuenta. El arancel se paga a partir de enero 2027.` },
               { fecha: "Marzo 2027", titulo: "Inicio del año de preparación", texto: "Acceso completo a la plataforma: video, pódcast, tutor y asesor." },
               { fecha: "Marzo – octubre", texto: "8 meses de avance a tu ritmo con Aprendizaje por Dominio, acompañado por tu tutor y monitoreado por tu asesor.", titulo: "Año lectivo" },
-              { fecha: "31 de octubre 2027", titulo: "Exámenes libres MINEDUC", texto: <>Rindes tus exámenes libres ante el Ministerio de Educación de Chile. <a href="https://www.ayudamineduc.cl/ficha/examenes-libres-menores-de-18-anos-11" target="_blank" rel="noopener noreferrer" style={{ color: NAVY, fontWeight: 700 }}>Ver cómo inscribirte en Ayuda Mineduc</a>.</> },
+              { fecha: "Octubre 2027", titulo: "Exámenes libres MINEDUC", texto: <>Rindes tus exámenes libres ante el Ministerio de Educación de Chile. <a href="https://www.ayudamineduc.cl/ficha/examenes-libres-menores-de-18-anos-11" target="_blank" rel="noopener noreferrer" style={{ color: NAVY, fontWeight: 700 }}>Ver cómo inscribirte en Ayuda Mineduc</a>.</> },
             ].map((h, i) => (
               <Reveal key={h.titulo} delay={i * 0.06}>
                 <div style={{ display: "flex", gap: 24, marginBottom: 36, position: "relative" }}>
@@ -1321,59 +1401,6 @@ export default function Home() {
             style={{ flexShrink: 0, fontSize: 15, fontWeight: 700, color: NAVY, background: GOLD, textDecoration: "none", borderRadius: 999, padding: "13px 28px", display: "inline-flex", alignItems: "center", gap: 8 }}>
             Reservar mi cupo <ArrowUpRight style={{ width: 17, height: 17 }} />
           </motion.a>
-        </div>
-      </section>
-
-      {/* === PRECIO — un solo valor, sin matrícula, con descuento anual === */}
-      <section id="precio" style={{ background: "#f5f5f5", padding: "80px 24px" }}>
-        <div style={{ maxWidth: 1000, margin: "0 auto", textAlign: "center" }}>
-          <Reveal>
-            <p style={{ fontSize: 13, fontWeight: 700, color: RED, textTransform: "uppercase", letterSpacing: "0.1em", margin: "0 0 8px" }}>Precio transparente</p>
-            <h2 style={{ fontSize: "clamp(30px,4.6vw,48px)", fontWeight: 700, lineHeight: 1.15, color: NAVY, margin: "0 0 12px" }}>Un solo valor, sin letra chica</h2>
-            <p style={{ fontSize: 16, color: TEXT, margin: "0 auto 20px", maxWidth: 640 }}>
-              Sin costos ocultos. El año de preparación va de <strong style={{ color: NAVY }}>marzo al 31 de octubre</strong>, cuando rindes tus exámenes libres. Todo incluido — 2 a 3 videos y pódcasts por lección, un tutor asignado a tu hijo (no un pool genérico de soporte) que te acompaña en todo, no solo lo académico, asesor que sigue tu progreso y portal para tu familia.
-            </p>
-            <p style={{ display: "inline-block", background: "#fff8ea", border: `1px solid ${GOLD}`, borderRadius: 999, padding: "8px 20px", fontSize: 14.5, fontWeight: 700, color: NAVY, margin: "0 0 40px" }}>
-              🎁 Matrícula {PRECIOS.matricula} — gratis para quienes se inscriban antes del 30 de noviembre
-            </p>
-          </Reveal>
-          <Reveal delay={0.1}>
-            <div style={{ display: "flex", flexWrap: "wrap", gap: 24, justifyContent: "center", alignItems: "stretch" }}>
-              {/* Card mensual */}
-              <div style={{ flex: "1 1 320px", maxWidth: 380, background: "#fff", borderRadius: 18, padding: "36px 32px", boxShadow: "0 6px 24px rgba(0,20,60,0.08)", textAlign: "left" }}>
-                <p style={{ fontSize: 13, fontWeight: 700, color: SLATE, textTransform: "uppercase", letterSpacing: "0.06em", margin: 0 }}>Plan mensual</p>
-                <div style={{ display: "flex", alignItems: "baseline", gap: 6, margin: "10px 0 4px" }}>
-                  <span style={{ fontSize: 48, fontWeight: 700, color: NAVY }}>{PRECIOS.escolar}</span>
-                  <span style={{ fontSize: 16, color: TEXT }}>/ mes</span>
-                </div>
-                <p style={{ fontSize: 14, color: TEXT, margin: "0 0 22px" }}>Matrícula {PRECIOS.matricula} (gratis si te inscribes antes del 30 de noviembre). Arancel desde enero 2027, cancela cuando quieras.</p>
-                {["Todas las asignaturas de tu nivel", "2 a 3 videos y pódcasts en cada lección", "Un tutor general que te acompaña integralmente", "Asesor que sigue tu progreso", "Portal Familia con avance en tiempo real", "Preparación para exámenes libres MINEDUC"].map((f) => (
-                  <div key={f} style={{ display: "flex", alignItems: "flex-start", gap: 10, marginBottom: 10 }}>
-                    <Check style={{ width: 18, height: 18, color: GREEN, flexShrink: 0, marginTop: 2 }} strokeWidth={3} />
-                    <span style={{ fontSize: 15, color: TEXT }}>{f}</span>
-                  </div>
-                ))}
-                <a href="#inscripcion" style={{ display: "block", textAlign: "center", marginTop: 26, background: RED, color: "#fff", textDecoration: "none", fontWeight: 600, fontSize: 16, borderRadius: 999, padding: "14px 0" }}>Inscribirme →</a>
-              </div>
-              {/* Card anual destacada */}
-              <div style={{ flex: "1 1 320px", maxWidth: 380, background: NAVY, color: "#fff", borderRadius: 18, padding: "36px 32px", boxShadow: "0 10px 30px rgba(0,20,60,0.25)", textAlign: "left", position: "relative", overflow: "hidden" }}>
-                <span style={{ position: "absolute", top: 20, right: -34, background: GOLD, color: NAVY, fontSize: 12, fontWeight: 700, padding: "5px 40px", transform: "rotate(45deg)" }}>15% dcto</span>
-                <p style={{ fontSize: 13, fontWeight: 700, color: GOLD, textTransform: "uppercase", letterSpacing: "0.06em", margin: 0 }}>Pago único del año</p>
-                <div style={{ display: "flex", alignItems: "baseline", gap: 6, margin: "10px 0 4px" }}>
-                  <span style={{ fontSize: 48, fontWeight: 700 }}>{PRECIOS.escolarAnual}</span>
-                  <span style={{ fontSize: 16, opacity: 0.8, textDecoration: "line-through" }}>{PRECIOS.escolarAnualLista}</span>
-                </div>
-                <p style={{ fontSize: 14, opacity: 0.85, margin: "0 0 22px" }}>{PRECIOS.descuentoAnual} de descuento por pagar todo el año de una vez. Ahorras {PRECIOS.escolarAhorroAnual}.</p>
-                {["Todo lo del plan mensual", "15% de descuento", "Precio congelado todo el año", "Un solo pago, cero preocupaciones"].map((f) => (
-                  <div key={f} style={{ display: "flex", alignItems: "flex-start", gap: 10, marginBottom: 10 }}>
-                    <Check style={{ width: 18, height: 18, color: GOLD, flexShrink: 0, marginTop: 2 }} strokeWidth={3} />
-                    <span style={{ fontSize: 15 }}>{f}</span>
-                  </div>
-                ))}
-                <a href="#inscripcion" style={{ display: "block", textAlign: "center", marginTop: 26, background: GOLD, color: NAVY, textDecoration: "none", fontWeight: 700, fontSize: 16, borderRadius: 999, padding: "14px 0" }}>Quiero el pago único →</a>
-              </div>
-            </div>
-          </Reveal>
         </div>
       </section>
 
@@ -1485,6 +1512,9 @@ export default function Home() {
 
       {/* === INSCRIPCIÓN (3 de 3) === */}
       <AdmisionSection anchorId="inscripcion" />
+
+      {/* === CONSULTAS — separado de la inscripción === */}
+      <ConsultaSection />
 
       <ReaccionEnLinea />
 

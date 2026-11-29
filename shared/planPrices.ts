@@ -1,18 +1,13 @@
 // Catálogo de planes y precios (CLP, IVA incluido). Única fuente para el formulario de reserva
 // y para el servidor, que calcula el monto del pago desde aquí y nunca desde el cliente.
-// Plan escolar (Básica, Media I y Media II): decisión del sostenedor 2026-11-21. Un mismo precio para los tres.
-// Lista anual tachada $490.000; pago único del año con 15 % de descuento ($416.500);
-// o plan mensual de 7 pagos de $70.000 de marzo a septiembre (octubre sin cobro mensual es intencional).
-export const PLAN_ESCOLAR = {
-  mensual: 70_000,
-  mesesMensual: 7,
-  listaAnual: 490_000,
-  descuentoPct: 15,
-  pagoUnico: 416_500,
-  ahorro: 73_500,
-} as const;
+// Plan escolar (Básica, Media I y Media II): un mismo precio para los tres. Los montos salen de
+// precios.ts; octubre sin cobro mensual es intencional.
+import { ESCOLAR_NUMEROS } from "./precios";
 
-export const FLOW_PLAN_ESCOLAR_MENSUAL_ID = "brkl_escolar_2027_mensual_7" as const;
+export const PLAN_ESCOLAR = ESCOLAR_NUMEROS;
+
+// El monto va en el id: Flow no cambia el valor de un plan ya creado, así que otro precio es otro plan.
+export const FLOW_PLAN_ESCOLAR_MENSUAL_ID = `brkl_escolar_2027_mensual_7_${PLAN_ESCOLAR.mensual}`;
 
 export type ModalidadCobro = "unico" | "mensual";
 

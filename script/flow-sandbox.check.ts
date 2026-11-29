@@ -1,5 +1,5 @@
 // Pruebas del Bloque C: guardia de URL Flow Sandbox (nunca www.flow.cl) + ciclo HTTP
-// completo con validación real de firmas HMAC para suscripción mensual ($70.000 x 7).
+// completo con validación real de firmas HMAC para suscripción mensual ($59.990 x 7).
 // Ejecutar: npm run check:vortice
 import assert from "node:assert/strict";
 import { assertFlowSandboxUrl, FLOW_SANDBOX_API_URL } from "../shared/flowSandbox";

@@ -693,7 +693,7 @@ export const insertReservationSchema = z.object({
 export type Reservation = typeof reservations.$inferSelect;
 export type InsertReservation = z.infer<typeof insertReservationSchema>;
 
-// Suscripciones recurrentes Flow.cl (ej. plan escolar mensual $70.000 x 7 pagos marzo-septiembre)
+// Suscripciones recurrentes Flow.cl (ej. plan escolar mensual $59.990 x 7 pagos marzo-septiembre)
 export const flowSubscriptions = sqliteTable("flow_subscriptions", {
   id: text("id").primaryKey().$defaultFn(() => randomUUID()),
   reservationId: text("reservation_id").notNull().references(() => reservations.id),

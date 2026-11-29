@@ -1,6 +1,6 @@
 #!/usr/bin/env tsx
 /**
- * Prueba de suscripción mensual recurrente en Flow.cl ($70.000 x 7 pagos, marzo a septiembre).
+ * Prueba de suscripción mensual recurrente en Flow.cl ($59.990 x 7 pagos, marzo a septiembre).
  * Uso:
  *   npx tsx scripts/probar-flow-sandbox.ts --simulado   (levanta servidor HTTP local con validación HMAC real)
  *   npx tsx scripts/probar-flow-sandbox.ts              (ejecuta en https://sandbox.flow.cl/api; bloquea producción)
@@ -206,9 +206,9 @@ export async function ejecutarCicloFlowHttpSimulado() {
       payerName: "Apoderado Demo",
       baseUrl: "http://127.0.0.1:3002",
     });
-    assert.equal(inicio.amount, 70000);
+    assert.equal(inicio.amount, 59990);
     assert.equal(inicio.periodsTotal, 7);
-    assert.equal(planes.get(FLOW_PLAN_ESCOLAR_MENSUAL_ID)?.amount, 70000);
+    assert.equal(planes.get(FLOW_PLAN_ESCOLAR_MENSUAL_ID)?.amount, 59990);
 
     const regRes = await completarRegistroTarjeta(localDb.db, flow, inicio.token);
     assert.equal(regRes.status, "active");
@@ -223,7 +223,7 @@ export async function ejecutarCicloFlowHttpSimulado() {
       (e: any) => e instanceof FlowSubscriptionError && e.status === 401,
     );
 
-    // Factura con monto adulterado ($10.000 != $70.000) marca amountMismatch/past_due sin acreditar cuota.
+    // Factura con monto adulterado ($10.000 != $59.990) marca amountMismatch/past_due sin acreditar cuota.
     facturas.set("inv-monto-malo", {
       id: "inv-monto-malo",
       subscriptionId: regRes.flowSubscriptionId,
@@ -239,11 +239,11 @@ export async function ejecutarCicloFlowHttpSimulado() {
     assert.equal(wm.status, "past_due");
     assert.equal(wm.periodsPaid, 0);
 
-    // Factura válida pagada ($70.000) + idempotencia en repetición.
+    // Factura válida pagada ($59.990) + idempotencia en repetición.
     facturas.set("inv-ok-1", {
       id: "inv-ok-1",
       subscriptionId: regRes.flowSubscriptionId,
-      amount: 70000,
+      amount: 59990,
       status: 1,
       paidDate: "2027-03-05",
     });

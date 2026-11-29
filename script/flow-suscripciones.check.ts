@@ -1,4 +1,4 @@
-// Suscripciones mensuales recurrentes (Flow): $70.000 x 7 pagos (marzo a septiembre).
+// Suscripciones mensuales recurrentes (Flow): $59.990 x 7 pagos (marzo a septiembre).
 // Base SQLite EN MEMORIA y pasarela Flow simulada (sin red). Ejecutar: npm run check:vortice
 import assert from "node:assert/strict";
 import crypto from "node:crypto";
@@ -39,15 +39,15 @@ const { registerRoutes } = await import("../server/routes");
 for (const codigo of ["basica_plan_mensual", "media1_plan_mensual", "media2_plan_mensual"]) {
   assert.deepEqual(detalleCobroPlan(codigo), {
     modalidad: "mensual",
-    monto: 70000,
+    monto: 59990,
     cuotas: 7,
     flowPlanId: FLOW_PLAN_ESCOLAR_MENSUAL_ID,
   });
-  assert.equal(montoDelPlan(codigo), 70000);
+  assert.equal(montoDelPlan(codigo), 59990);
 }
 assert.deepEqual(detalleCobroPlan("media1_plan"), {
   modalidad: "unico",
-  monto: 416500,
+  monto: 377937,
   cuotas: 1,
   flowPlanId: null,
 });
@@ -89,7 +89,7 @@ const facturasMock = new Map<string, { id: string; subscriptionId: string; amoun
 const mockMethods = {
   getPlan: async (planId: string) => {
     if (!planExiste) throw new Error("Plan no existe");
-    return { planId, name: "Barkley", currency: "CLP", amount: 70000, interval: 3, periods_number: 7, status: 1 };
+    return { planId, name: "Barkley", currency: "CLP", amount: 59990, interval: 3, periods_number: 7, status: 1 };
   },
   createPlan: async (p: any) => {
     planExiste = true;
@@ -203,11 +203,11 @@ const cs1 = await call("POST", "/api/flow/create-subscription", {
 });
 assert.equal(cs1.status, 200, JSON.stringify(cs1.json));
 assert.equal(planesCreados.length, 1);
-assert.equal(planesCreados[0].amount, 70000);
+assert.equal(planesCreados[0].amount, 59990);
 assert.equal(planesCreados[0].interval, 3);
 assert.equal(planesCreados[0].periods_number, 7);
 assert.equal(clientesCreados.length, 1);
-assert.equal(cs1.json.amount, 70000);
+assert.equal(cs1.json.amount, 59990);
 assert.equal(cs1.json.periodsTotal, 7);
 assert.equal(cs1.json.reused, false);
 
@@ -255,7 +255,7 @@ assert.equal(noSig.status, 401);
 const badSig = await call("POST", "/api/flow/subscription-webhook", { invoiceId: "inv-1", s: "firma-mala" });
 assert.equal(badSig.status, 401);
 
-// Monto incorrecto ($1 != $70.000)
+// Monto incorrecto ($1 != $59.990)
 facturasMock.set("inv-bad", { id: "inv-bad", subscriptionId: "fsub-1", amount: 1, status: 1 });
 const whBadAmt = await call("POST", "/api/flow/subscription-webhook", {
   invoiceId: "inv-bad",
@@ -266,7 +266,7 @@ assert.equal(whBadAmt.json.status, "past_due");
 assert.equal(whBadAmt.json.periodsPaid, 0);
 
 // Cuota 1 correcta + deduplicación
-facturasMock.set("inv-1", { id: "inv-1", subscriptionId: "fsub-1", amount: 70000, status: 1, paidDate: "2027-03-05" });
+facturasMock.set("inv-1", { id: "inv-1", subscriptionId: "fsub-1", amount: 59990, status: 1, paidDate: "2027-03-05" });
 const wh1 = await call("POST", "/api/flow/subscription-webhook", {
   invoiceId: "inv-1",
   s: firmar({ invoiceId: "inv-1" }),
@@ -286,7 +286,7 @@ assert.equal(wh1Dup.json.periodsPaid, 1, "factura repetida no debe sumar cuota")
 // Cuotas 2..7 -> completed
 for (let i = 2; i <= 7; i++) {
   const id = `inv-${i}`;
-  facturasMock.set(id, { id, subscriptionId: "fsub-1", amount: 70000, status: 1, paidDate: `2027-0${i}-05` });
+  facturasMock.set(id, { id, subscriptionId: "fsub-1", amount: 59990, status: 1, paidDate: `2027-0${i}-05` });
   const wh = await call("POST", "/api/flow/subscription-webhook", { invoiceId: id, s: firmar({ invoiceId: id }) });
   assert.equal(wh.status, 200);
   assert.equal(wh.json.periodsPaid, i);

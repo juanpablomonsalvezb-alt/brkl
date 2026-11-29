@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { Link, useLocation } from "wouter";
 import { CheckCircle2, XCircle, Loader2 } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { PRECIOS } from "@shared/precios";
 
 export default function PaymentResult() {
   const [location] = useLocation();
@@ -38,7 +39,7 @@ export default function PaymentResult() {
           if (res.ok && data.success) {
             if (data.status === "active" || data.status === "completed") {
               setStatus("success");
-              setMessage("Tu suscripción mensual en Flow quedó activa (7 pagos de $70.000, de marzo a septiembre).");
+              setMessage(`Tu suscripción mensual en Flow quedó activa (7 pagos de ${PRECIOS.escolar}, de marzo a septiembre).`);
               clearInterval(pollInterval);
             } else if (data.status === "failed" || data.status === "cancelled") {
               setStatus("error");
