@@ -5,7 +5,7 @@
 // - Botón opcional «Escuchar enunciado» (Web Speech API, costo $0).
 // - Diagnóstico 0 orientador sin nota ni bloqueo; comprobación 1..3 sin reloj ni porcentaje.
 // - Pistas deterministas en 3 niveles (sin IA) en «Inténtalo tú».
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState, type ReactNode } from "react";
 import { Link, useRoute } from "wouter";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import {
@@ -17,6 +17,7 @@ import {
   ChevronUp,
   Compass,
   HelpCircle,
+  LayoutGrid,
   Lightbulb,
   Sparkles,
   Volume2,
@@ -41,7 +42,9 @@ import {
   type PuertaAprendizaje,
 } from "@shared/aulaUniversal";
 import GuiaEstudioModulo from "@/components/vortice/GuiaEstudioModulo";
+import ComprobacionAutonomia from "./ComprobacionAutonomia";
 import "./vortice-editorial.css";
+import "./aulaMiniaturas.css";
 
 interface ProgresoLeccionDTO extends GuardarProgresoLeccionInput {
   oaId: string;
@@ -84,6 +87,18 @@ const ETIQUETA_PASO: Record<PasoLeccion, string> = {
   aprende: "2. Aprende",
   intentalo: "3. Inténtalo tú",
   comprueba: "4. Comprueba",
+};
+
+function Fraccion({ numerador, denominador }: { numerador: number; denominador: number }) {
+  return <span className="vx-aula-fraccion"><span>{numerador}</span><span>{denominador}</span></span>;
+}
+
+const MINIATURAS: Partial<Record<string, ReactNode>> = {
+  oa7: <><Fraccion numerador={2} denominador={3} /><span>&lt;</span><Fraccion numerador={3} denominador={4} /></>,
+  oa8: <><Fraccion numerador={11} denominador={4} /><span>=</span><span className="vx-aula-mixto">2<Fraccion numerador={3} denominador={4} /></span></>,
+  oa10: <><Fraccion numerador={3} denominador={5} /><span>=</span><span>0,6</span></>,
+  oa11: <><span>0,45</span><span>&lt;</span><span>0,50</span></>,
+  oa13: <><Fraccion numerador={1} denominador={4} /><span>+</span><Fraccion numerador={1} denominador={3} /><span>=</span><Fraccion numerador={7} denominador={12} /></>,
 };
 
 function useLecturaVozAlta() {
@@ -185,16 +200,13 @@ export default function VorticeAula() {
   const oaInicial = params?.oaId ?? "oa7";
 
   const [oaSeleccionado, setOaSeleccionado] = useState<string>(oaInicial);
+  const [verMiniaturas, setVerMiniaturas] = useState(false);
   const [modoGuia, setModoGuia] = useState<boolean>(
     () => typeof window !== "undefined" && new URLSearchParams(window.location.search).get("vista") === "guia",
   );
   useEffect(() => {
-    if (params?.oaId && lecciones.some((l) => l.oaId === params.oaId)) {
-      setOaSeleccionado(params.oaId);
-    } else if (lecciones.length > 0 && !lecciones.some((l) => l.oaId === oaSeleccionado)) {
-      setOaSeleccionado(lecciones[0].oaId);
-    }
-  }, [params?.oaId, lecciones, oaSeleccionado]);
+    if (params?.oaId) setOaSeleccionado(params.oaId);
+  }, [params?.oaId]);
 
   const leccion = lecciones.find((l) => l.oaId === oaSeleccionado) ?? lecciones[0] ?? null;
   const progresoActual = leccion ? pilotoQuery.data?.progreso?.[leccion.oaId] ?? null : null;
@@ -528,14 +540,23 @@ export default function VorticeAula() {
             <span className="vx-kicker">5.º Básico · Matemática · {leccion.modulo}</span>
             <h1 className="text-3xl sm:text-[2.35rem] leading-[1.12] text-[#141413]">Aula Universal del Piloto</h1>
           </div>
-          <Button type="button" variant="outline" size="sm" onClick={() => setModoGuia(true)}>
-            <BookOpen className="w-4 h-4" />
-            Abrir Guía de estudio (PDF)
-          </Button>
+          <div className="flex flex-wrap gap-2">
+            <Button type="button" variant="outline" size="sm" aria-pressed={verMiniaturas}
+              aria-controls="vx-aula-objetivos" onClick={() => setVerMiniaturas((visible) => !visible)}
+              className="aria-pressed:bg-(--vx-acento-soft) aria-pressed:text-(--vx-primary)">
+              <LayoutGrid aria-hidden="true" className="w-4 h-4" />
+              Ver miniaturas
+            </Button>
+            <Button type="button" variant="outline" size="sm" onClick={() => setModoGuia(true)}>
+              <BookOpen className="w-4 h-4" />
+              Abrir Guía de estudio (PDF)
+            </Button>
+          </div>
         </div>
 
         {/* Selector de los 5 OA del piloto con código y título corto */}
-        <div className="grid grid-cols-1 sm:grid-cols-5 gap-2" role="tablist" aria-label="Objetivos del módulo">
+        <div id="vx-aula-objetivos" className="vx-aula-selector grid grid-cols-1 sm:grid-cols-5 gap-2"
+          data-miniaturas={verMiniaturas} role="tablist" aria-label="Objetivos del módulo">
           {lecciones.map((item) => {
             const p = pilotoQuery.data?.progreso?.[item.oaId];
             const activo = item.oaId === leccion.oaId;
@@ -558,7 +579,12 @@ export default function VorticeAula() {
                   </span>
                   {p?.practicaLograda && <CheckCircle2 className="w-3.5 h-3.5 shrink-0" />}
                 </div>
-                <span className={`text-xs font-medium leading-tight line-clamp-1 ${activo ? "text-white" : "text-[#141413]"}`}>
+                {verMiniaturas && MINIATURAS[item.oaId] && (
+                  <span className="vx-aula-miniatura" data-oa={item.oaId} aria-hidden="true">
+                    {MINIATURAS[item.oaId]}
+                  </span>
+                )}
+                <span className={`text-xs font-medium leading-tight ${verMiniaturas ? "" : "line-clamp-1"} ${activo ? "text-white" : "text-[#141413]"}`}>
                   {item.titulo}
                 </span>
               </button>
@@ -1390,6 +1416,20 @@ export default function VorticeAula() {
                     )}
                   </div>
                 </div>
+                <ComprobacionAutonomia
+                  key={leccion.oaId}
+                  oaId={leccion.oaId}
+                  lecciones={lecciones}
+                  onContinuar={setOaSeleccionado}
+                  onRepasar={() => actualizarYGuardar({ pasoActual: "aprende" })}
+                  lectura={(ej) => (
+                    <BotonVoz
+                      id={`autonomia-${ej.id}`}
+                      texto={`${ej.enunciado}. ${ej.alternativas.map((a) => `${a.id}: ${a.texto}`).join(". ")}`}
+                      voz={voz}
+                    />
+                  )}
+                />
               </TabsContent>
             </Tabs>
           </CardContent>

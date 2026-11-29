@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useId, useState } from "react";
 import { Type } from "lucide-react";
 import {
   CONTRASTES,
@@ -28,6 +28,7 @@ const ETIQUETAS_CONTRASTE: Record<TipoPreferenciasLectura["contraste"], string> 
 export function PreferenciasLectura() {
   const [preferencias, cambiar] = useLectura();
   const [abierto, setAbierto] = useState(false);
+  const panelId = useId();
 
   return (
     <section className="vx-lectura">
@@ -35,21 +36,21 @@ export function PreferenciasLectura() {
         className="vx-lectura-toggle"
         type="button"
         aria-expanded={abierto}
-        aria-controls="vx-lectura-panel"
+        aria-controls={panelId}
         onClick={() => setAbierto((actual) => !actual)}
       >
         <Type aria-hidden="true" size={18} />
         Preferencias de lectura
       </button>
       {abierto && (
-        <div className="vx-lectura-panel" id="vx-lectura-panel">
+        <div className="vx-lectura-panel" id={panelId}>
           <fieldset>
             <legend>Tamaño del texto</legend>
             {TAMANOS.map((tamano) => (
               <label key={tamano}>
                 <input
                   type="radio"
-                  name="vx-lectura-tamano"
+                  name={`${panelId}-tamano`}
                   value={tamano}
                   checked={preferencias.tamano === tamano}
                   onChange={() => cambiar({ tamano })}
@@ -65,7 +66,7 @@ export function PreferenciasLectura() {
               <label key={fuente}>
                 <input
                   type="radio"
-                  name="vx-lectura-fuente"
+                  name={`${panelId}-fuente`}
                   value={fuente}
                   checked={preferencias.fuente === fuente}
                   onChange={() => cambiar({ fuente })}
@@ -81,7 +82,7 @@ export function PreferenciasLectura() {
               <label key={contraste}>
                 <input
                   type="radio"
-                  name="vx-lectura-contraste"
+                  name={`${panelId}-contraste`}
                   value={contraste}
                   checked={preferencias.contraste === contraste}
                   onChange={() => cambiar({ contraste })}

@@ -6,6 +6,32 @@
 .vx-flota-marca, .vx-flota-yo { display: inline-flex; align-items: center; justify-content: center; min-height: 46px; border: 0; border-radius: 999px; background: #fff; color: var(--vx-ink); font-weight: 700; text-decoration: none; cursor: pointer; }
 .vx-flota-marca { padding: 0 18px; font-family: var(--vx-serif); font-size: 22px; font-weight: 600; }
 .vx-flota-yo { width: 46px; flex: none; font-size: 16px; }
+.vx-cuenta.vx-editorial {
+  width: min(18rem, var(--radix-popover-content-available-width), calc(100vw - 24px));
+  max-height: min(26rem, var(--radix-popover-content-available-height), 68dvh);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 12px;
+  border-color: var(--vx-line);
+  border-radius: 16px;
+  background: var(--vx-card);
+  font-size: 14px;
+}
+.vx-cuenta-nombre { display: block; padding: 6px 8px 9px; overflow-wrap: anywhere; }
+.vx-cuenta-links { display: grid; gap: 2px; }
+.vx-cuenta-links .vx-enlace-nav {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  min-height: 44px;
+  padding: 6px 8px;
+  border-radius: 8px;
+  color: var(--vx-ink-soft);
+  text-decoration: none;
+}
+.vx-cuenta-links .vx-enlace-nav:hover,
+.vx-cuenta-links .vx-enlace-nav[aria-current="page"] { background: var(--vx-primary-soft); color: var(--vx-primary); }
+.vx-cuenta .vx-lectura { margin-top: 8px; }
 .vx-flota-nav { display: flex; gap: 2px; padding: 5px; border-radius: 999px; background: color-mix(in srgb, var(--vx-card) 90%, transparent); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); box-shadow: 0 10px 30px -14px rgb(14 26 58 / .45); }
 .vx-flota-nav .vx-enlace-nav { display: flex; align-items: center; gap: 7px; min-height: 40px; padding: 0 13px; border-radius: 999px; color: var(--vx-ink); font-size: 14px; font-weight: 600; text-decoration: none; white-space: nowrap; }
 .vx-flota-nav .vx-enlace-nav:hover { background: var(--vx-primary-soft); }
