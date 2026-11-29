@@ -543,6 +543,11 @@ export default function VorticeAula() {
             <h1 className="text-3xl sm:text-[2.35rem] leading-[1.12] text-[#141413]">Aula Universal del Piloto</h1>
           </div>
           <div className="flex flex-wrap gap-2">
+            {import.meta.env.DEV && (
+              <Button asChild variant="outline" size="sm">
+                <Link href="/vortice/aula/revision/oa26">Revisar gráfico de OA 26</Link>
+              </Button>
+            )}
             <Button type="button" variant="outline" size="sm" aria-pressed={verMiniaturas}
               aria-controls="vx-aula-objetivos" onClick={() => setVerMiniaturas((visible) => !visible)}
               className="aria-pressed:bg-(--vx-acento-soft) aria-pressed:text-(--vx-primary)">

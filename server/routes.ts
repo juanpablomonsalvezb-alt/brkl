@@ -1059,6 +1059,30 @@ export async function registerRoutes(
     return userId;
   };
 
+  if (process.env.NODE_ENV === "development" && !process.env.VERCEL) {
+    app.route("/api/vortice/aula/revision/oa26")
+      .get(async (req, res, next) => {
+        try {
+          if (!await exigirAccesoPiloto(req, res)) return;
+          const { ejercicioOa26 } = await import("./aulaRevisionOa26");
+          res.set("Cache-Control", "no-store").json(ejercicioOa26);
+        } catch (error) {
+          next(error);
+        }
+      })
+      .post(async (req, res, next) => {
+        try {
+          if (!await exigirAccesoPiloto(req, res)) return;
+          const { corregirEjercicioOa26 } = await import("./aulaRevisionOa26");
+          const resultado = corregirEjercicioOa26(req.body);
+          if (!resultado) return res.status(400).json({ message: "Selecciona una alternativa del ejercicio." });
+          res.set("Cache-Control", "no-store").json(resultado);
+        } catch (error) {
+          next(error);
+        }
+      });
+  }
+
   // Aula Universal UDL del piloto (Bloque A + M-R06): lee catálogo desde BD (`universal_lessons`) sin pauta en cliente.
   app.get("/api/vortice/aula/piloto", async (req: any, res) => {
     try {

@@ -160,6 +160,7 @@ try {
     next();
   });
   server = createServer(app);
+  process.env.NODE_ENV = "development";
   await registerRoutes(server, app);
   await new Promise<void>((resolve) => server!.listen(0, "127.0.0.1", () => resolve()));
   const base = `http://127.0.0.1:${(server.address() as AddressInfo).port}`;
@@ -195,6 +196,28 @@ try {
     await client.execute("ALTER TABLE universal_lessons_fixture RENAME TO universal_lessons");
   }
   assert.equal((await sembrarLeccionesAulaUniversalSql(client)).sembradas, 5);
+
+  const revision = base + "/api/vortice/aula/revision/oa26";
+  assert.equal((await fetch(revision)).status, 401);
+  assert.equal((await fetch(revision, { headers: { "x-test-user": "est-ajeno" } })).status, 403);
+  const cabeceras = { "x-test-user": "est-aula", "Content-Type": "application/json" };
+  const respuestaRevision = await fetch(revision, { headers: cabeceras });
+  assert.equal(respuestaRevision.status, 200);
+  const ejercicioRevision = await respuestaRevision.json();
+  assert.equal(ejercicioRevision.id, "mat5r-oa26-02");
+  assert.equal(ejercicioRevision.grafico.filas.length, 5);
+  assert.deepEqual(Object.keys(ejercicioRevision).sort(), ["alternativas", "enunciado", "grafico", "id"]);
+  const corregirRevision = (alternativaId: string, headers: Record<string, string> = cabeceras) =>
+    fetch(revision, { method: "POST", headers, body: JSON.stringify({ alternativaId }) });
+  assert.equal((await corregirRevision("D", { "Content-Type": "application/json" })).status, 401);
+  assert.equal((await corregirRevision("D", { ...cabeceras, "x-test-user": "est-ajeno" })).status, 403);
+  assert.equal((await corregirRevision("Z")).status, 400);
+  const fallo = await corregirRevision("A");
+  assert.equal(fallo.status, 200);
+  assert.equal((await fallo.json()).correcta, false);
+  const acierto = await corregirRevision("D");
+  assert.equal(acierto.status, 200);
+  assert.deepEqual(await acierto.json(), { correcta: true, explicacion: "La barra de Gimnasio llega a 7 y es la más larga del gráfico." });
 
   // OA inexistente -> 404.
   const notFound = await fetch(`${base}/api/vortice/aula/lecciones/oa99`, {
