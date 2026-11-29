@@ -10,6 +10,8 @@
 import { readFileSync, existsSync, readdirSync } from "node:fs";
 import { resolve, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
+import { isDeepStrictEqual } from "node:util";
+import { fuenteCompleta, preguntaPublicable } from "../shared/banco";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(__dirname, "..");
@@ -143,12 +145,30 @@ for (const oaDir of oas) {
       if (new Set(textos).size !== 4) falla("alternativas repetidas");
     });
 
-    caso(p.id, "respuesta correcta en alternativas", () => {
-      const ids = p.alternativas.map((a: any) => a.id);
+    caso(p.id, "clave y explicaciones de los distractores", () => {
+      const ids: string[] = p.alternativas.map((a: any) => a.id);
       if (!ids.includes(p.respuesta_correcta)) {
         falla(`respuesta_correcta "${p.respuesta_correcta}" no está en alternativas`);
       }
+      const distractores = ids.filter((id) => id !== p.respuesta_correcta).sort();
+      if (!isDeepStrictEqual(Object.keys(p.explicacion_distractores).sort(), distractores)) {
+        falla("las explicaciones deben corresponder a las tres alternativas incorrectas");
+      }
     });
+
+    if (oaNum === "4") {
+      caso(p.id, "dividendo de tres cifras y divisor de una cifra", () => {
+        const [dividendo, divisor] = p.numeros;
+        if (!/^[1-9]\d{2}$/.test(dividendo) || !/^[1-9]$/.test(divisor)) falla("división fuera del alcance del temario");
+      });
+    }
+    if (oaNum === "19") {
+      caso(p.id, "problema de longitud expresado en mm, cm o m", () => {
+        const textos: string[] = [p.enunciado, ...p.alternativas.map((a: { texto: string }) => a.texto), ...Object.values<string>(p.explicacion_distractores)];
+        if (/\b(?:mm|cm|m|(?:milí|centí)?metros?)\b/i.test(p.enunciado) && !textos.some((texto) => /\b(?:km|kil[oó]metros?)\b/i.test(texto))) return;
+        falla("problema fuera de las unidades del temario");
+      });
+    }
 
     caso(p.id, "base_libro presente", () => {
       if (!p.base_libro || !p.base_libro.archivo || !p.base_libro.texto) {
@@ -259,25 +279,97 @@ for (const oaDir of oas) {
 }
 
 
+// Cada pregunta ocupa una línea; los campos entre comillas pueden contener comas.
+function parsearFilaCsv(linea: string): string[] {
+  const campos = linea.split(/,(?=(?:[^"]*"[^"]*")*[^"]*$)/);
+  return campos.map((campo) => campo.startsWith('"') && campo.endsWith('"')
+    ? campo.slice(1, -1).replace(/""/g, '"')
+    : campo);
+}
+
+type Estimulo = {
+  tipo: "tabla" | "barras" | "lineas";
+  titulo: string;
+  columnas: [string, string];
+  filas: [string, number | null][];
+  escala?: { min: number; max: number; paso: number };
+};
+
+const estimulosOA26: Record<string, Estimulo> = JSON.parse(
+  readFileSync(resolve(OA_RESTO_DIR, "oa26/estimulos.json"), "utf-8"),
+);
+
+caso("OA26-ESTIMULOS", "tablas y gráficos válidos y referenciados", () => {
+  const preguntas = JSON.parse(readFileSync(resolve(OA_RESTO_DIR, "oa26/preguntas.json"), "utf-8"));
+  const usados = new Set<string>();
+  const formatos: Record<string, Estimulo["tipo"][]> = {
+    tabla: ["tabla"], grafico_barras: ["barras"], grafico_lineas: ["lineas"], completa_grafico: ["tabla", "barras"],
+  };
+  for (const p of preguntas) {
+    if (!Array.isArray(p.estimulos) || !formatos[p.tipo]) falla(`${p.id}: faltan estímulos o el tipo no existe`);
+    const tipos = p.estimulos.map((id: string) => {
+      if (!Object.hasOwn(estimulosOA26, id)) falla(`${p.id}: estímulo ${id} no encontrado`);
+      usados.add(id);
+      return estimulosOA26[id].tipo;
+    });
+    if (!isDeepStrictEqual(tipos, formatos[p.tipo])) falla(`${p.id}: no tiene las representaciones requeridas`);
+    if (p.tipo === "completa_grafico") {
+      const [tabla, grafico] = p.estimulos.map((id: string) => estimulosOA26[id]);
+      const incompletos = tabla.filas.filter(([, valor], i) => valor !== grafico.filas[i]?.[1]);
+      const mismosRotulos = isDeepStrictEqual(tabla.filas.map(([rotulo]) => rotulo), grafico.filas.map(([rotulo]) => rotulo));
+      const opcionCorrecta = p.alternativas.find((a: { id: string }) => a.id === p.respuesta_correcta);
+      if (!mismosRotulos || incompletos.length !== 1 || grafico.filas.filter(([, valor]: Estimulo["filas"][number]) => valor === null).length !== 1 || Number(opcionCorrecta.texto) !== incompletos[0][1]) {
+        falla(`${p.id}: el gráfico incompleto, su tabla y la respuesta no coinciden`);
+      }
+    }
+  }
+  for (const [id, estimulo] of Object.entries(estimulosOA26)) {
+    if (!usados.has(id) || !estimulo.titulo.trim() || estimulo.columnas.length !== 2 || estimulo.columnas.some((columna) => !columna.trim())) falla(`${id}: título, columnas o referencia ausente`);
+    const etiquetas = estimulo.filas.map(([etiqueta]) => etiqueta);
+    if (etiquetas.length < 2 || new Set(etiquetas).size !== etiquetas.length || etiquetas.some((etiqueta) => !etiqueta.trim())) falla(`${id}: etiquetas incompletas o repetidas`);
+    const datos = estimulo.filas.map(([, valor]) => valor);
+    if (datos.some((valor) => valor === null ? estimulo.tipo !== "barras" : !Number.isFinite(valor))) falla(`${id}: datos inválidos`);
+    if (estimulo.tipo === "tabla") continue;
+    const escala = estimulo.escala;
+    if (!escala || !Number.isFinite(escala.min) || !Number.isFinite(escala.max) || !Number.isFinite(escala.paso) || escala.paso <= 0 || escala.max <= escala.min) {
+      throw new Error(`${id}: escala inválida`);
+    }
+    if ((estimulo.tipo === "barras" && escala.min !== 0) || (escala.max - escala.min) % escala.paso !== 0 || datos.some((valor) => valor !== null && (valor < escala.min || valor > escala.max))) falla(`${id}: datos fuera de escala o graduación inválida`);
+  }
+});
+
 // ——— Banco: plantilla CSV de los 9 OA (81 preguntas) ———
-import { preguntaPublicable } from "../shared/banco";
 const csvResto = resolve(ROOT, "docs/vortice/piloto/plantilla_banco_mat5_resto.csv");
-caso("CSV-R", "plantilla_banco_mat5_resto.csv: 81 filas coherentes con los JSON y todas publicables", () => {
+caso("CSV-R", "81 filas coherentes con los JSON y con estados de revisión válidos", () => {
   if (!existsSync(csvResto)) falla("no existe plantilla_banco_mat5_resto.csv");
-  const filas = readFileSync(csvResto, "utf-8").split("\n").filter((l) => l.trim() !== "");
-  if (filas[0].split(",").length !== 16) falla("cabecera: se esperan 16 columnas");
+  const filas = readFileSync(csvResto, "utf-8").split(/\r?\n/).filter((l) => l.trim() !== "").map(parsearFilaCsv);
+  if (filas[0].at(-1) !== "estimulos" || filas.some((fila) => fila.length !== 17)) falla("se esperan 17 columnas por fila, con estímulos al final");
   const datos = filas.slice(1);
   if (datos.length !== 81) falla(`se esperan 81 filas, hay ${datos.length}`);
+  const porId = new Map(datos.map((fila) => [fila[0], fila]));
+  if (porId.size !== datos.length) falla("hay IDs repetidos en el CSV");
   const oaOficiales = new Set([1, 3, 4, 6, 15, 17, 18, 19, 26]);
   for (const d of oas) {
     const n = Number(d.slice(2));
     const q = JSON.parse(readFileSync(resolve(OA_RESTO_DIR, d, "preguntas.json"), "utf-8"));
     for (const p of q) {
-      const fila = datos.find((l) => l.startsWith(p.id + ","));
-      if (!fila) falla(`${p.id}: sin fila en el CSV`);
-      if (!fila.includes(p.enunciado.replace(/"/g, '""'))) falla(`${p.id}: enunciado CSV ≠ JSON`);
-      if (!fila.endsWith(",junie,verificador-libro,verificador-mat5-resto,validada")) falla(`${p.id}: autor/validadores/estado inesperados`);
-      const r = preguntaPublicable({ id: p.id, subtemaId: `mat5-r-oa${n}`, oa: n, fuente: p.fuente, autorId: "junie", validadoPor: ["verificador-libro", "verificador-mat5-resto"] as readonly string[] }, oaOficiales);
+      const fila = porId.get(p.id);
+      if (!fila) throw new Error(`${p.id}: sin fila en el CSV`);
+      const [, subtemaId, oa, , , enunciado, alternativas, clave, tipo, referencia, edicion, ubicacion, autorId, validador1, validador2, estado, estimulos] = fila;
+      if (subtemaId !== `mat5-r-oa${n}` || Number(oa) !== n) falla(`${p.id}: objetivo CSV ≠ JSON`);
+      if (enunciado !== p.enunciado) falla(`${p.id}: enunciado CSV ≠ JSON`);
+      if (!isDeepStrictEqual(JSON.parse(alternativas), p.alternativas)) falla(`${p.id}: alternativas CSV ≠ JSON`);
+      if (clave !== p.respuesta_correcta) falla(`${p.id}: clave CSV ≠ JSON`);
+      const fuente = { tipo, referencia, edicion, ubicacion };
+      if (!isDeepStrictEqual(fuente, p.fuente)) falla(`${p.id}: fuente CSV ≠ JSON`);
+      if (estimulos !== (p.estimulos ?? []).join("|")) falla(`${p.id}: estímulos CSV ≠ JSON`);
+      if (!autorId || fuenteCompleta(p.fuente).length) falla(`${p.id}: falta autor o fuente completa`);
+      if (estado === "borrador") {
+        if (validador1 || validador2) falla(`${p.id}: borrador con validaciones anteriores`);
+        continue;
+      }
+      if (estado !== "validada") falla(`${p.id}: estado inesperado`);
+      const r = preguntaPublicable({ id: p.id, subtemaId, oa: n, fuente: p.fuente, autorId, validadoPor: [validador1, validador2] }, oaOficiales);
       if (!r.ok) falla(`${p.id}: no publicable: ${r.motivos.join("; ")}`);
     }
   }

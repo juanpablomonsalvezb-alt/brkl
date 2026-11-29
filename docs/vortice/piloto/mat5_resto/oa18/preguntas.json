@@ -296,7 +296,7 @@
     "id": "mat5r-oa18-08",
     "tipo": "error",
     "numeros": [],
-    "enunciado": "Sofía dice: «Si dos figuras tienen el mismo área, entonces son congruentes». ¿Tiene razón?",
+    "enunciado": "Sofía dice: «Si dos figuras tienen la misma área, entonces son congruentes». ¿Tiene razón?",
     "alternativas": [
       {
         "id": "A",
@@ -304,7 +304,7 @@
       },
       {
         "id": "B",
-        "texto": "No, dos figuras pueden tener el mismo área pero diferente forma"
+        "texto": "No, dos figuras pueden tener la misma área y formas diferentes."
       },
       {
         "id": "C",
@@ -312,14 +312,14 @@
       },
       {
         "id": "D",
-        "texto": "Sí, mismo área implica congruencia"
+        "texto": "Sí, tener la misma área implica que son congruentes."
       }
     ],
     "respuesta_correcta": "B",
     "explicacion_distractores": {
-      "D": "Mismo área no implica misma forma ni tamaño de lados.",
+      "D": "La misma área no garantiza que coincidan al superponerlas.",
       "A": "Incluso del mismo tipo, pueden tener diferente forma (p. ej., rectángulos 2×8 y 4×4).",
-      "C": "Mismo área y perímetro tampoco garantiza congruencia."
+      "C": "Tener la misma área y el mismo perímetro no garantiza la congruencia."
     },
     "nivel": "basico",
     "base_libro": {
@@ -340,7 +340,7 @@
       "90",
       "4"
     ],
-    "enunciado": "Si se rota un cuadrado 90° en torno a su centro, ¿cuántas veces hay que rotarlo para volver a la posición original?",
+    "enunciado": "Marca una esquina de un cuadrado. Gíralo en pasos de 90° en el mismo sentido y alrededor de su centro. ¿Cuántos giros necesita la esquina marcada para volver por primera vez a su lugar inicial?",
     "alternativas": [
       {
         "id": "A",
@@ -361,9 +361,9 @@
     ],
     "respuesta_correcta": "B",
     "explicacion_distractores": {
-      "C": "2 × 90° = 180°, no vuelve a la posición original.",
-      "D": "3 × 90° = 270°, no vuelve a la posición original.",
-      "A": "1 × 90° = 90°, no vuelve a la posición original."
+      "C": "Tras 180°, la esquina marcada queda en el extremo opuesto.",
+      "D": "Tras 270°, falta otro giro de 90° para que la esquina marcada vuelva a su lugar.",
+      "A": "Tras 90°, la esquina marcada ocupa el lugar de la esquina vecina."
     },
     "nivel": "reto",
     "base_libro": {

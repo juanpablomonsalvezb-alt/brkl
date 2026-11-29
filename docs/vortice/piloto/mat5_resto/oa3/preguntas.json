@@ -99,7 +99,7 @@
     "alternativas": [
       {
         "id": "A",
-        "texto": "Sí, 273 es correcto, pero usó la descomposición de 21, no de 13"
+        "texto": "Sí, descompuso 21 en 20 + 1 y sumó los dos productos parciales."
       },
       {
         "id": "B",
@@ -140,7 +140,7 @@
       "4",
       "25"
     ],
-    "enunciado": "Para calcular 9 × 4 × 25 de forma más fácil, ¿qué propiedad de la multiplicación se puede usar?",
+    "enunciado": "Para calcular 9 × 4 × 25 de forma más fácil, ¿qué propiedad permite agrupar 4 y 25 sin cambiar el orden de los factores?",
     "alternativas": [
       {
         "id": "A",
@@ -225,26 +225,26 @@
     "id": "mat5r-oa3-06",
     "tipo": "multiplicar",
     "numeros": [
-      "254",
-      "7"
+      "27",
+      "32"
     ],
-    "enunciado": "Un avión recorre 254 km por viaje. Si hace 7 viajes, ¿cuántos km recorre en total?",
+    "enunciado": "Un equipo recorre 27 km al día durante 32 días. ¿Cuántos kilómetros recorre en total?",
     "alternativas": [
       {
         "id": "A",
-        "texto": "1.768 km"
+        "texto": "854 km"
       },
       {
         "id": "B",
-        "texto": "1.878 km"
+        "texto": "964 km"
       },
       {
         "id": "C",
-        "texto": "1.678 km"
+        "texto": "764 km"
       },
       {
         "id": "D",
-        "texto": "1.778 km"
+        "texto": "864 km"
       }
     ],
     "respuesta_correcta": "D",
@@ -255,14 +255,14 @@
     },
     "nivel": "basico",
     "base_libro": {
-      "archivo": "matematica5.md",
-      "texto": "a. 254 • 7 ="
+      "archivo": "MATME26E5B.md",
+      "texto": "c) 27 • 32"
     },
     "fuente": {
       "tipo": "texto_escolar",
-      "referencia": "Matemática 5.º, Casa del Saber, Santillana, Tomo I",
-      "edicion": "Santillana",
-      "ubicacion": "Unidad 2, Módulo 1 «Multiplicación», Practica actividad 1a"
+      "referencia": "Sumo Primero 5.º básico, Texto del Estudiante Tomo 1",
+      "edicion": "Sexta Edición, 2025",
+      "ubicacion": "Capítulo 2 «Multiplicación», ejercicios de productos parciales"
     }
   },
   {
@@ -357,44 +357,44 @@
     "id": "mat5r-oa3-09",
     "tipo": "multiplicar",
     "numeros": [
-      "858",
-      "14"
+      "38",
+      "40"
     ],
-    "enunciado": "Un avión recorre 858 km en cada viaje de ida y vuelta. ¿Cuántos km recorrerá en 14 viajes?",
+    "enunciado": "Un teatro tiene 38 filas con 40 asientos en cada una. ¿Cuántos asientos tiene en total?",
     "alternativas": [
       {
         "id": "A",
-        "texto": "12.112 km"
+        "texto": "1 620 asientos"
       },
       {
         "id": "B",
-        "texto": "11.012 km"
+        "texto": "1 420 asientos"
       },
       {
         "id": "C",
-        "texto": "11.912 km"
+        "texto": "152 asientos"
       },
       {
         "id": "D",
-        "texto": "12.012 km"
+        "texto": "1 520 asientos"
       }
     ],
     "respuesta_correcta": "D",
     "explicacion_distractores": {
-      "B": "Resta 1.000 al producto correcto.",
-      "A": "Error de 100 en el cálculo.",
-      "C": "Error de 100 en el cálculo."
+      "B": "1 420 es 100 menos que el resultado de 38 × 40.",
+      "A": "1 620 supera en 100 el resultado de 38 × 40.",
+      "C": "152 es el resultado de 38 × 4. Falta multiplicar por 10."
     },
     "nivel": "reto",
     "base_libro": {
-      "archivo": "matematica5.md",
-      "texto": "858 • 14"
+      "archivo": "MATME26E5B.md",
+      "texto": "c) 38 • 40"
     },
     "fuente": {
       "tipo": "texto_escolar",
-      "referencia": "Matemática 5.º, Casa del Saber, Santillana, Tomo I",
-      "edicion": "Santillana",
-      "ubicacion": "Unidad 2, Módulo 1 «Multiplicación», ejemplo avión Santiago-Concepción"
+      "referencia": "Sumo Primero 5.º básico, Texto del Estudiante Tomo 1",
+      "edicion": "Sexta Edición, 2025",
+      "ubicacion": "Capítulo 2 «Multiplicación», práctica del algoritmo"
     }
   }
 ]

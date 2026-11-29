@@ -106,7 +106,7 @@
       },
       {
         "id": "D",
-        "texto": "No, solo las aristas opuestas de cada cara son paralelas; otras son perpendiculares"
+        "texto": "No. Por ejemplo, dos aristas opuestas de una misma cara son paralelas, y dos aristas que se encuentran en un vértice son perpendiculares."
       }
     ],
     "respuesta_correcta": "D",
@@ -176,7 +176,7 @@
     "numeros": [
       "6"
     ],
-    "enunciado": "Un cubo tiene 6 caras. ¿Cuántas caras paralelas tiene en total (contando pares)?",
+    "enunciado": "¿Cuántos pares de caras paralelas hay en un cubo?",
     "alternativas": [
       {
         "id": "A",
@@ -219,7 +219,7 @@
     "numeros": [
       "12"
     ],
-    "enunciado": "Un cubo tiene 12 aristas. ¿Cuántas aristas perpendiculares se encuentran en cada vértice?",
+    "enunciado": "¿Cuántas aristas se encuentran en un mismo vértice de un cubo y son perpendiculares entre sí?",
     "alternativas": [
       {
         "id": "A",

@@ -52,7 +52,7 @@
     "alternativas": [
       {
         "id": "A",
-        "texto": "7 × 100 000 + 3 × 10 000 + 0 × 1 000 + 5 × 100 + 9 × 10"
+        "texto": "7 × 100 000 + 3 × 10 000 + 5 × 1 000 + 9 × 10"
       },
       {
         "id": "B",
@@ -64,14 +64,14 @@
       },
       {
         "id": "D",
-        "texto": "7 × 100 000 + 3 × 10 000 + 5 × 1000 + 9 × 10"
+        "texto": "7 × 100 000 + 3 × 10 000 + 5 × 100 + 9 × 1"
       }
     ],
     "respuesta_correcta": "B",
     "explicacion_distractores": {
-      "D": "Pone 5 × 1000 en vez de 5 × 100.",
+      "D": "Le da al 9 el valor de las unidades. Está en las decenas.",
       "C": "Desplaza todos los valores posicionales un orden hacia la derecha.",
-      "A": "Incluye el cero explícitamente, lo cual es correcto pero no es la forma más común; la A es la respuesta esperada."
+      "A": "Le da al 5 el valor de las unidades de mil. Está en las centenas."
     },
     "nivel": "medio",
     "base_libro": {
@@ -91,7 +91,7 @@
     "numeros": [
       "24570000"
     ],
-    "enunciado": "Diego escribe: «24 570 000 = 2 × 1 000 000 + 4 × 100 000 + 5 × 10 000 + 7 × 1 000». ¿Es correcta su descomposición expandida?",
+    "enunciado": "Diego escribe: «24 570 000 = 2 × 1 000 000 + 4 × 1 000 000 + 5 × 100 000 + 7 × 10 000». ¿Es correcta su descomposición expandida?",
     "alternativas": [
       {
         "id": "A",
@@ -112,9 +112,9 @@
     ],
     "respuesta_correcta": "B",
     "explicacion_distractores": {
-      "A": "La descomposición de Diego da 2 457 000, no 24 570 000.",
-      "D": "El dígito 7 sí está presente, pero con el valor posicional incorrecto.",
-      "C": "El formato es expandido, pero los valores posicionales están mal."
+      "A": "La expresión escrita por Diego da 6 570 000.",
+      "D": "El 7 sí aparece y su valor es 70 000.",
+      "C": "La forma es expandida. El problema está en el valor posicional del 2."
     },
     "nivel": "reto",
     "base_libro": {
@@ -272,7 +272,7 @@
     "alternativas": [
       {
         "id": "A",
-        "texto": "12 000 000 + 65 000 + 4 000"
+        "texto": "12 000 000 + 60 000 + 5 000 + 4 000"
       },
       {
         "id": "B",
@@ -290,7 +290,7 @@
     "respuesta_correcta": "C",
     "explicacion_distractores": {
       "D": "Confunde 600 000 con 60 000 y 50 000 con 5 000.",
-      "A": "Agrupa 65 000 en vez de separar 600 000 + 50 000.",
+      "A": "Ubica el 6 y el 5 una posición a la derecha de la que les corresponde.",
       "B": "Confunde 50 000 con 5 000 y 4 000 con 400."
     },
     "nivel": "reto",
@@ -327,14 +327,14 @@
       },
       {
         "id": "D",
-        "texto": "Sí, pero también se puede decir que son 10 grupos de 10 millones"
+        "texto": "Sí, porque 100 × 100 000 = 100 000 000"
       }
     ],
-    "respuesta_correcta": "D",
+    "respuesta_correcta": "B",
     "explicacion_distractores": {
-      "B": "Aunque 100 × 1 000 000 = 100 000 000 es cierto, la D es más completa.",
-      "A": "10 × 1 000 000 = 10 000 000, no 100 000 000.",
-      "C": "10 × 10 000 000 = 100 000 000 es cierto, pero Catalina también tiene razón con 100 × 1 000 000."
+      "A": "10 grupos de un millón son solamente 10 000 000.",
+      "C": "Diez grupos de diez millones también forman 100 000 000, y eso no invalida el cálculo de Catalina.",
+      "D": "100 × 100 000 es 10 000 000."
     },
     "nivel": "basico",
     "base_libro": {
@@ -354,7 +354,7 @@
     "numeros": [
       "65009000"
     ],
-    "enunciado": "¿Cuál es la descomposición expandida de 65 009 000?",
+    "enunciado": "¿Cuál es la descomposición expandida de 65 009 000 usando cada dígito distinto de cero y su valor posicional?",
     "alternativas": [
       {
         "id": "A",
@@ -366,7 +366,7 @@
       },
       {
         "id": "C",
-        "texto": "65 × 1 000 000 + 9 × 1 000"
+        "texto": "65 × 100 000 + 9 × 1 000"
       },
       {
         "id": "D",
@@ -376,7 +376,7 @@
     "respuesta_correcta": "B",
     "explicacion_distractores": {
       "A": "Confunde 5 × 1 000 000 con 5 × 100 000.",
-      "C": "Agrupa 65 × 1 000 000, lo cual no es descomposición expandida estándar.",
+      "C": "65 × 100 000 da 6 500 000. El 6 corresponde a decenas de millón y el 5 a unidades de millón.",
       "D": "Desplaza todos los valores un orden hacia la derecha."
     },
     "nivel": "reto",

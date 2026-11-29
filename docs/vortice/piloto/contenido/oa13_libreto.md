@@ -97,4 +97,4 @@ Vas a sumar y restar fracciones y decimales para resolver problemas. [PROPIO, un
 
 ## 9. Trazabilidad interna (no se muestra al estudiante)
 
-Libreto v2: citas verificadas contra MATME26E5B.md, MATME26E5B_1.md y matematica5.md. La sección 7 se conserva de la versión validada. Nota: la referencia anterior «Cap. 16, p. 144–153» corresponde en realidad al Cap. 15 del Tomo 2.
+Libreto v2: citas verificadas contra MATME26E5B.md, MATME26E5B_1.md y matematica5.md. La sección 7 se conserva de la versión validada. En el Texto del Estudiante de Sumo Primero, la adición y sustracción de fracciones está en el capítulo 16 del Tomo 2, páginas 144–153.

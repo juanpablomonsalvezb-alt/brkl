@@ -91,3 +91,39 @@ Fuente: tablas «Planificación de Unidad» del texto «Sumo Primero 5.º básic
 | 8. Fracciones | **142 a 170** | Tomo 1 `MATME26G5B.md` | Fracciones mayores que 1; fracciones equivalentes; relación entre fracciones y decimales; etc. | Basales OA 7, 13; complementario OA 8 |
 | 16. Adición y sustracción de fracciones | **144 a 153** | Tomo 2 `MATME26G5B_1.md` | Adición de fracciones; Sustracción de fracciones; Ejercicios | Basal OA 13; complementario OA 9 (la tabla de clases marca OA 9) |
 **Corrección:** una versión anterior de este documento (hecha por Junie) citaba el Capítulo 8 como «p. 122–141 aprox.» y el Capítulo 6 como «112–114». Eso era una estimación incorrecta y se reemplazó por los rangos reales de arriba. Los rangos de los capítulos 6 y 8 se verificaron contra la «Planificación de Unidad 2» (Tomo 1) y el del 16 contra la «Planificación de Unidad 4» (Tomo 2).
+
+## Revisión final del mapa «Lo que sé»
+
+Codex preparó este borrador a partir de los cinco objetivos del piloto, el temario y los textos disponibles. El sostenedor hará la revisión final.
+
+| Objetivo | Qué puede demostrar el estudiante | Base para la recomendación |
+|---|---|---|
+| OA 7 · Fracciones propias | Construye equivalencias, simplifica y compara fracciones. | Punto de partida |
+| OA 8 · Fracciones impropias y números mixtos | Convierte entre ambas representaciones y ubica fracciones impropias en una recta. | OA 7 |
+| OA 10 · Fracciones y decimales | Encuentra el decimal equivalente de una fracción de denominador 2, 4, 5 o 10. | OA 7 |
+| OA 11 · Comparar y ordenar decimales | Compara y ordena números hasta la milésima usando su valor posicional. | OA 10 |
+| OA 13 · Problemas con fracciones y decimales | Elige y aplica una suma o resta adecuada al contexto del problema. | OA 10 y OA 11 |
+
+El sostenedor confirmó que el mapa recomendará OA 13 después de OA 10 y OA 11. OA 8 amplía el aprendizaje del nivel. Los objetivos del temario usados por este piloto son OA 7, OA 10, OA 11 y OA 13.
+
+### Borrador para vincular aprobación y autonomía
+
+El banco independiente tiene diez ejercicios para cada OA, cincuenta en total. Las nuevas preguntas amplían las tres familias que ya existían por tema.
+
+El sostenedor indicó dos umbrales para esta comprobación de diez ejercicios por tema. En el recorrido regular se aprueba con **siete aciertos (70 %)** y en el recorrido neurodivergente con **seis aciertos (60 %)**.
+
+| Aciertos de 10 | Recorrido regular | Recorrido neurodivergente |
+|---|---|---|
+| 0 a 5 | Aprobación pendiente | Aprobación pendiente |
+| 6 | Aprobación pendiente | Aprobado |
+| 7 a 10 | Aprobado | Aprobado |
+
+**Flujo aprobado e implementado en local.** La comprobación de autonomía se ofrece en «Comprueba», después de estudiar el tema. El estudiante responde los diez ejercicios y recibe el resultado al terminar.
+
+- Si alcanza el umbral de su perfil, el tema queda **Aprobado** en este recorrido. El Aula ofrece **Continuar** con los temas cuyos prerrequisitos ya estén aprobados. Después de OA 7, por ejemplo, el estudiante puede elegir OA 8 u OA 10.
+- Si queda bajo el umbral, el Aula recomienda repasar el tema antes de volver a comprobar. El estudiante conserva acceso directo a las cinco lecciones.
+- OA 13 se recomienda después de aprobar OA 10 y OA 11. Cuando estén aprobados los cinco temas, el Aula muestra que terminó la unidad del piloto.
+
+La aprobación orienta el recorrido autónomo. El estado «Dominado» sigue el criterio vigente de evidencia de práctica en familias distintas, sin pistas y en días diferentes. La finalización de la lección se registra como avance del Aula.
+
+Antes de publicar, aplicar la migración aditiva `0007_aula_autonomia.sql` que crea la tabla de intentos. Cada intento guarda los aciertos y el umbral aplicado. Una aprobación anterior se conserva al volver a consultar el tema.

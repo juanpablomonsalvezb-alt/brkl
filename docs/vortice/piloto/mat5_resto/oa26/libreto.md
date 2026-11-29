@@ -24,6 +24,12 @@ Vas a leer, interpretar y completar tablas, gráficos de barra simple y gráfico
 - «Dibuja un gráfico de líneas a partir de la tabla.» [E:8250]
 - «Construye un gráfico de líneas a partir de los datos de la tabla.» [E:8287]
 
+### Ejercicios del banco
+
+Las nueve preguntas referencian sus tablas o gráficos en [estimulos.json](estimulos.json). El enunciado orienta la lectura del dato en su representación. El ejercicio 09 muestra una tabla y un gráfico con una barra por completar. La vista de revisión ofrece también los datos de los gráficos en tablas navegables.
+
+Para generar la vista local de OA 4, OA 6, OA 19 y OA 26, ejecuta `node script/mat5-resto-vista.mjs` desde la raíz del repositorio. El archivo resultante se puede abrir directamente en el navegador.
+
 ## 5. Para recordar
 
 - Las tablas organizan datos en filas y columnas.
@@ -33,12 +39,7 @@ Vas a leer, interpretar y completar tablas, gráficos de barra simple y gráfico
 ## 6. Hechos verificables
 
 1. 6 + 3 + 5 + 7 + 1 = 22
-2. 22 : 11 = 2
-3. 7 - 1 = 6
-4. 3 × 4 = 12
-5. 10 + 10 = 20
-6. 24 - 18 = 6
-7. 5 × 5 = 25
-8. 100 : 4 = 25
-9. 15 + 15 = 30
-10. 8 × 3 = 24
+2. 7 - 1 = 6
+3. 24 - 20 = 4
+4. 120 + 135 + 110 = 365
+5. 24 - 18 = 6

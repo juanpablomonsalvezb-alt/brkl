@@ -14,7 +14,7 @@
       },
       {
         "id": "B",
-        "texto": "2000 mm"
+        "texto": "200 mm"
       },
       {
         "id": "C",
@@ -29,7 +29,7 @@
     "explicacion_distractores": {
       "D": "Multiplica por 10 en vez de 100.",
       "A": "Multiplica por 1000 en vez de 100.",
-      "B": "Da el resultado en mm, no en cm."
+      "B": "200 mm equivalen a 20 cm. Dos metros equivalen a 200 cm."
     },
     "nivel": "basico",
     "base_libro": {
@@ -94,41 +94,41 @@
       "3",
       "1000"
     ],
-    "enunciado": "Camila dice: «3 kilómetros son 300 metros». ¿Tiene razón?",
+    "enunciado": "Camila dice que una cinta de 3 m mide 300 mm. ¿Qué explicación es correcta?",
     "alternativas": [
       {
         "id": "A",
-        "texto": "No, porque 3 km = 30 m"
+        "texto": "Sí, porque 1 m mide 100 mm."
       },
       {
         "id": "B",
-        "texto": "Sí, porque 3 km = 300 m"
+        "texto": "No, porque 3 m miden 30 mm."
       },
       {
         "id": "C",
-        "texto": "No, porque 3 km = 3 000 m"
+        "texto": "No, porque 1 m mide 1 000 mm y 3 m miden 3 000 mm."
       },
       {
         "id": "D",
-        "texto": "Sí, porque 1 km = 100 m"
+        "texto": "Sí, porque 1 cm mide 100 mm."
       }
     ],
     "respuesta_correcta": "C",
     "explicacion_distractores": {
-      "B": "Calcula mal: 3 × 1000 = 3000, no 300.",
-      "A": "También incorrecto: 3 km = 3000 m.",
-      "D": "1 km = 1000 m, no 100 m."
+      "A": "100 es la cantidad de centímetros en un metro.",
+      "B": "Cada metro ya mide 1 000 mm.",
+      "D": "Un centímetro mide 10 mm."
     },
     "nivel": "reto",
     "base_libro": {
-      "archivo": "MATME26E5B.md",
-      "texto": "1 000 metros es un kilómetro"
+      "archivo": "temario-5-basico.md",
+      "texto": "Resuelven problemas que involucran longitudes y sus<br>transformaciones."
     },
     "fuente": {
-      "tipo": "texto_escolar",
-      "referencia": "Sumo Primero 5.º básico, Texto del Estudiante Tomo 1",
-      "edicion": "Sexta Edición, 2025",
-      "ubicacion": "Repaso: Longitud"
+      "tipo": "plan_programa",
+      "referencia": "MINEDUC, Temario de Exámenes Libres, 5.º Básico",
+      "edicion": "2026",
+      "ubicacion": "Matemática, OA 19. Ejercicio original."
     }
   },
   {
@@ -203,8 +203,8 @@
     ],
     "respuesta_correcta": "C",
     "explicacion_distractores": {
-      "D": "Multiplica por 10 en vez de dividir por 100.",
-      "A": "Divide por 1000 en vez de 100.",
+      "D": "Divide por 10 en vez de 100.",
+      "A": "Divide por 1 000 en vez de 100.",
       "B": "No convierte."
     },
     "nivel": "intermedio",
@@ -221,90 +221,91 @@
   },
   {
     "id": "mat5r-oa19-06",
-    "tipo": "convertir",
+    "tipo": "problema_longitud",
     "numeros": [
-      "3",
-      "1000"
+      "2",
+      "35"
     ],
-    "enunciado": "Un camino rural mide 3 kilómetros. ¿Cuántos metros mide?",
+    "enunciado": "Una tira de papel mide 2 m. Si cortas 35 cm de la tira, ¿cuántos centímetros de papel quedan?",
     "alternativas": [
       {
         "id": "A",
-        "texto": "300 m"
+        "texto": "165 cm"
       },
       {
         "id": "B",
-        "texto": "30 m"
+        "texto": "200 cm"
       },
       {
         "id": "C",
-        "texto": "30 000 m"
+        "texto": "35 cm"
       },
       {
         "id": "D",
-        "texto": "3 000 m"
+        "texto": "235 cm"
       }
     ],
-    "respuesta_correcta": "D",
+    "respuesta_correcta": "A",
     "explicacion_distractores": {
-      "A": "Multiplica por 100 en vez de 1000.",
-      "C": "Multiplica por 10000 en vez de 1000.",
-      "B": "Multiplica por 10 en vez de 1000."
+      "B": "200 cm es la longitud inicial. Todavía hay que descontar el recorte.",
+      "C": "35 cm es la parte cortada. Se pregunta por el resto.",
+      "D": "El recorte acorta la tira. Hay que restar 35 cm."
     },
     "nivel": "basico",
     "base_libro": {
-      "archivo": "MATME26E5B.md",
-      "texto": "El kilómetro es una unidad de longitud."
+      "archivo": "temario-5-basico.md",
+      "texto": "Resuelven problemas que involucran longitudes y sus<br>transformaciones."
     },
     "fuente": {
-      "tipo": "texto_escolar",
-      "referencia": "Sumo Primero 5.º básico, Texto del Estudiante Tomo 1",
-      "edicion": "Sexta Edición, 2025",
-      "ubicacion": "Glosario: unidades de medida"
+      "tipo": "plan_programa",
+      "referencia": "MINEDUC, Temario de Exámenes Libres, 5.º Básico",
+      "edicion": "2026",
+      "ubicacion": "Matemática, OA 19. Ejercicio original."
     }
   },
   {
     "id": "mat5r-oa19-07",
-    "tipo": "convertir",
+    "tipo": "problema_longitud",
     "numeros": [
-      "2000",
-      "1000"
+      "90",
+      "450",
+      "38"
     ],
-    "enunciado": "Una pista de atletismo mide 2 000 metros. ¿Cuántos kilómetros mide?",
+    "enunciado": "Una canaleta debe medir 90 cm. Hay dos tramos de 450 mm y 38 cm. Si se unen por sus extremos sin superponerlos, ¿cuántos centímetros faltan para llegar a 90 cm?",
     "alternativas": [
       {
         "id": "A",
-        "texto": "200 km"
+        "texto": "83 cm"
       },
       {
         "id": "B",
-        "texto": "20 km"
+        "texto": "45 cm"
       },
       {
         "id": "C",
-        "texto": "2 km"
+        "texto": "7 cm"
       },
       {
         "id": "D",
-        "texto": "0,2 km"
+        "texto": "52 cm"
       }
     ],
     "respuesta_correcta": "C",
     "explicacion_distractores": {
-      "B": "Multiplica por 10 en vez de dividir por 1000.",
-      "D": "Divide por 10000 en vez de 1000.",
-      "A": "Multiplica por 10 en vez de dividir."
+      "A": "83 cm es lo que suman los dos tramos. Falta comparar esa medida con los 90 cm.",
+      "B": "45 cm es la longitud de un tramo. Hay que contar también el de 38 cm.",
+      "D": "52 cm es 90 cm menos 38 cm. Falta sumar primero el tramo de 450 mm."
     },
     "nivel": "reto",
     "base_libro": {
-      "archivo": "MATME26E5B.md",
-      "texto": "1 000 metros es un kilómetro"
+      "archivo": "temario-5-basico.md",
+      "texto": "Resuelven problemas que involucran longitudes y sus<br>transformaciones."
     },
     "fuente": {
-      "tipo": "texto_escolar",
-      "referencia": "Sumo Primero 5.º básico, Texto del Estudiante Tomo 1",
-      "edicion": "Sexta Edición, 2025",
-      "ubicacion": "Repaso: Longitud"
+      "tipo": "plan_programa",
+      "referencia": "MINEDUC, Temario de Exámenes Libres, 5.º Básico",
+      "edicion": "2026",
+      "ubicacion": "Matemática, OA 19. Ejercicio original."
     }
   },
   {

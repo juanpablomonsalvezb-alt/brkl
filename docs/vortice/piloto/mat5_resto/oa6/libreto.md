@@ -3,7 +3,7 @@
 Fuentes oficiales (se consultan siempre ambas): (E) «Sumo Primero 5.º básico», Texto del Estudiante Tomo 1, Cap. 5 «Resolviendo problemas»; (S) «Matemática 5.º, Casa del Saber», Santillana, Tomo I, sección «Pasos para resolver problemas».
 
 ## 1. Qué vas a aprender
-Vas a resolver problemas rutinarios y no rutinarios que involucren las cuatro operaciones y combinaciones de ellas.
+Vas a resolver problemas rutinarios y no rutinarios que involucren las cuatro operaciones y combinaciones de ellas, incluyendo situaciones con dinero. Si los números superan 10 000, puedes comprobar el resultado con la calculadora del computador.
 
 ## 2. Pasos para resolver problemas
 
@@ -30,6 +30,14 @@ Vas a resolver problemas rutinarios y no rutinarios que involucren las cuatro op
 - «Hay 4 cajas. En cada caja hay 38 limones. ¿Cuántos limones hay en total?» [E:4026-4027]
 - «Si repartimos 64 flores en 8 ramos por igual, ¿cuántas flores tendrá cada uno?» [E:4030]
 
+### Ejercicios del banco
+
+- 04 y 05. Suma lo reunido en dos jornadas y calcula el vuelto de una compra.
+- 06. Calcula el total de panes y descuenta los que se retiran.
+- 07. Multiplica los aportes del curso, suma la donación, descuenta el gasto y divide el saldo. Comprueba el resultado con la calculadora del computador.
+- 08. Elige la expresión que agrupa todas las naranjas que quedan antes de repartir.
+- 09. Trabaja hacia atrás para averiguar un aporte individual. Comprueba tu resultado con la calculadora del computador.
+
 ## 5. Para recordar
 
 - Leer y comprender el problema antes de resolverlo.
@@ -45,7 +53,9 @@ Vas a resolver problemas rutinarios y no rutinarios que involucren las cuatro op
 4. 47 × 4 = 188
 5. 38 × 4 = 152
 6. 64 : 8 = 8
-7. 160 : 8 = 20
-8. 160 × 8 = 1280
-9. 380 × 3 = 1140
-10. 10 × 10 = 100
+7. 2350 + 1800 = 4150
+8. 5000 - 3250 = 1750
+9. 8 × 6 - 11 = 37
+10. (6 × 12500 + 18000 - 33000) : 4 = 15000
+11. (3 × 18 + 6 - 12) : 8 = 6
+12. (28500 - 4500) : 3 = 8000

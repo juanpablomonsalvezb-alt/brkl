@@ -111,7 +111,7 @@
       },
       {
         "id": "D",
-        "texto": "No, porque 48 × 4 = 192"
+        "texto": "No, porque 48 × 4 = 192 equipos"
       }
     ],
     "respuesta_correcta": "C",
@@ -134,266 +134,274 @@
   },
   {
     "id": "mat5r-oa6-04",
-    "tipo": "problema_multiplicacion",
+    "tipo": "problema_adicion",
     "numeros": [
-      "47",
-      "4"
+      "2350",
+      "1800"
     ],
-    "enunciado": "En una verdulería hay 4 cajones con 47 papas cada uno. ¿Cuántas papas hay en total?",
+    "enunciado": "El puesto del curso juntó $2.350 el jueves y $1.800 el viernes. ¿Cuánto dinero juntó en total?",
     "alternativas": [
       {
         "id": "A",
-        "texto": "184 papas"
+        "texto": "$3.150"
       },
       {
         "id": "B",
-        "texto": "178 papas"
+        "texto": "$4.150"
       },
       {
         "id": "C",
-        "texto": "188 papas"
+        "texto": "$4.050"
       },
       {
         "id": "D",
-        "texto": "198 papas"
-      }
-    ],
-    "respuesta_correcta": "C",
-    "explicacion_distractores": {
-      "B": "Calcula 47 × 4 = 178, error de 10.",
-      "D": "Calcula 47 × 4 = 198, error de 10.",
-      "A": "Calcula 47 × 4 = 184, error de 4."
-    },
-    "nivel": "basico",
-    "base_libro": {
-      "archivo": "MATME26E5B.md",
-      "texto": "Cada cajón contiene 47 papas."
-    },
-    "fuente": {
-      "tipo": "texto_escolar",
-      "referencia": "Sumo Primero 5.º básico, Texto del Estudiante Tomo 1",
-      "edicion": "Sexta Edición, 2025",
-      "ubicacion": "Capítulo 5, Resolviendo problemas actividad 4"
-    }
-  },
-  {
-    "id": "mat5r-oa6-05",
-    "tipo": "problema_multiplicacion",
-    "numeros": [
-      "38",
-      "4"
-    ],
-    "enunciado": "Hay 4 cajas con 38 limones cada una. ¿Cuántos limones hay en total?",
-    "alternativas": [
-      {
-        "id": "A",
-        "texto": "148 limones"
-      },
-      {
-        "id": "B",
-        "texto": "142 limones"
-      },
-      {
-        "id": "C",
-        "texto": "162 limones"
-      },
-      {
-        "id": "D",
-        "texto": "152 limones"
-      }
-    ],
-    "respuesta_correcta": "D",
-    "explicacion_distractores": {
-      "B": "Calcula 38 × 4 = 142, error de 10.",
-      "C": "Calcula 38 × 4 = 162, error de 10.",
-      "A": "Calcula 38 × 4 = 148, error de 4."
-    },
-    "nivel": "intermedio",
-    "base_libro": {
-      "archivo": "MATME26E5B.md",
-      "texto": "Hay 4 cajas. En cada caja hay"
-    },
-    "fuente": {
-      "tipo": "texto_escolar",
-      "referencia": "Sumo Primero 5.º básico, Texto del Estudiante Tomo 1",
-      "edicion": "Sexta Edición, 2025",
-      "ubicacion": "Capítulo 5, Practica actividad 1"
-    }
-  },
-  {
-    "id": "mat5r-oa6-06",
-    "tipo": "problema_division",
-    "numeros": [
-      "64",
-      "8"
-    ],
-    "enunciado": "Si repartimos 64 flores en 8 ramos por igual, ¿cuántas flores tendrá cada ramo?",
-    "alternativas": [
-      {
-        "id": "A",
-        "texto": "9 flores"
-      },
-      {
-        "id": "B",
-        "texto": "7 flores"
-      },
-      {
-        "id": "C",
-        "texto": "8 flores"
-      },
-      {
-        "id": "D",
-        "texto": "6 flores"
-      }
-    ],
-    "respuesta_correcta": "C",
-    "explicacion_distractores": {
-      "B": "Calcula 64 : 8 = 7, error de 1.",
-      "A": "Calcula 64 : 8 = 9, error de 1.",
-      "D": "Calcula 64 : 8 = 6, error de 2."
-    },
-    "nivel": "basico",
-    "base_libro": {
-      "archivo": "MATME26E5B.md",
-      "texto": "Si repartimos 64 flores en 8 ramos por"
-    },
-    "fuente": {
-      "tipo": "texto_escolar",
-      "referencia": "Sumo Primero 5.º básico, Texto del Estudiante Tomo 1",
-      "edicion": "Sexta Edición, 2025",
-      "ubicacion": "Capítulo 5, Practica actividad 2"
-    }
-  },
-  {
-    "id": "mat5r-oa6-07",
-    "tipo": "problema_multiplicacion",
-    "numeros": [
-      "160",
-      "8"
-    ],
-    "enunciado": "Una fábrica empaca 160 productos en 8 cajas iguales. ¿Cuántos productos hay en cada caja?",
-    "alternativas": [
-      {
-        "id": "A",
-        "texto": "18 productos"
-      },
-      {
-        "id": "B",
-        "texto": "20 productos"
-      },
-      {
-        "id": "C",
-        "texto": "25 productos"
-      },
-      {
-        "id": "D",
-        "texto": "22 productos"
+        "texto": "$4.250"
       }
     ],
     "respuesta_correcta": "B",
     "explicacion_distractores": {
-      "A": "Calcula 160 : 8 = 18, error de 2.",
-      "D": "Calcula 160 : 8 = 22, error de 2.",
-      "C": "Calcula 160 : 8 = 25, error de 5."
+      "A": "Queda $1.000 por debajo de la suma. Agrupa los miles y luego las centenas.",
+      "C": "Al sumar, quedaron $100 fuera del total.",
+      "D": "Revisa las centenas. $350 + $800 son $1.150."
     },
-    "nivel": "reto",
+    "nivel": "basico",
     "base_libro": {
-      "archivo": "MATME26E5B.md",
-      "texto": "¿Qué problemas se resuelven con la expresión matemática 160 : 8?"
+      "archivo": "temario-5-basico.md",
+      "texto": "Resuelven problemas de situaciones de dinero que<br>involucran las cuatro operaciones y combinaciones de ellas."
     },
     "fuente": {
-      "tipo": "texto_escolar",
-      "referencia": "Sumo Primero 5.º básico, Texto del Estudiante Tomo 1",
-      "edicion": "Sexta Edición, 2025",
-      "ubicacion": "Capítulo 5, Problemas 2 actividad 1a"
+      "tipo": "plan_programa",
+      "referencia": "MINEDUC, Temario de Exámenes Libres, 5.º Básico",
+      "edicion": "2026",
+      "ubicacion": "Matemática, OA 6. Ejercicio original."
     }
   },
   {
-    "id": "mat5r-oa6-08",
-    "tipo": "error",
+    "id": "mat5r-oa6-05",
+    "tipo": "problema_sustraccion",
     "numeros": [
-      "160",
-      "8"
+      "5000",
+      "3250"
     ],
-    "enunciado": "Un problema dice: «160 estudiantes se reparten en 8 buses iguales». ¿Qué expresión resuelve el problema?",
+    "enunciado": "Pagas con $5.000 por materiales que cuestan $3.250. ¿Cuánto vuelto te corresponde?",
     "alternativas": [
       {
         "id": "A",
-        "texto": "160 × 8"
+        "texto": "$2.750"
       },
       {
         "id": "B",
-        "texto": "160 + 8"
+        "texto": "$2.250"
       },
       {
         "id": "C",
-        "texto": "160 : 8"
+        "texto": "$1.250"
       },
       {
         "id": "D",
-        "texto": "160 – 8"
+        "texto": "$1.750"
+      }
+    ],
+    "respuesta_correcta": "D",
+    "explicacion_distractores": {
+      "A": "Si agregas $2.750 al precio, llegas a $6.000.",
+      "B": "Si agregas $2.250 al precio, llegas a $5.500.",
+      "C": "Si agregas $1.250 al precio, llegas a $4.500."
+    },
+    "nivel": "basico",
+    "base_libro": {
+      "archivo": "temario-5-basico.md",
+      "texto": "Resuelven problemas de situaciones de dinero que<br>involucran las cuatro operaciones y combinaciones de ellas."
+    },
+    "fuente": {
+      "tipo": "plan_programa",
+      "referencia": "MINEDUC, Temario de Exámenes Libres, 5.º Básico",
+      "edicion": "2026",
+      "ubicacion": "Matemática, OA 6. Ejercicio original."
+    }
+  },
+  {
+    "id": "mat5r-oa6-06",
+    "tipo": "problema_combinado",
+    "numeros": [
+      "8",
+      "6",
+      "11"
+    ],
+    "enunciado": "Para una feria, un curso prepara 8 bandejas con 6 panes cada una. Antes de abrir, retira 11 panes quemados. ¿Cuántos panes quedan para vender?",
+    "alternativas": [
+      {
+        "id": "A",
+        "texto": "48 panes"
+      },
+      {
+        "id": "B",
+        "texto": "59 panes"
+      },
+      {
+        "id": "C",
+        "texto": "37 panes"
+      },
+      {
+        "id": "D",
+        "texto": "3 panes"
       }
     ],
     "respuesta_correcta": "C",
     "explicacion_distractores": {
-      "A": "Multiplicaría si se preguntara el total con 160 por bus.",
-      "B": "Sumar no tiene sentido para repartir en grupos iguales.",
-      "D": "Restar no tiene sentido para repartir en grupos iguales."
+      "A": "48 es el total antes de retirar los panes quemados.",
+      "B": "Los panes quemados se restan del total de 48.",
+      "D": "Sumar 8 y 6 no cuenta todos los panes. Cada bandeja aporta 6."
     },
-    "nivel": "basico",
+    "nivel": "medio",
     "base_libro": {
-      "archivo": "MATME26E5B.md",
-      "texto": "¿Qué problemas se resuelven con la expresión matemática 160 : 8?"
+      "archivo": "temario-5-basico.md",
+      "texto": "Resuelven problemas de situaciones de dinero que<br>involucran las cuatro operaciones y combinaciones de ellas."
     },
     "fuente": {
-      "tipo": "texto_escolar",
-      "referencia": "Sumo Primero 5.º básico, Texto del Estudiante Tomo 1",
-      "edicion": "Sexta Edición, 2025",
-      "ubicacion": "Capítulo 5, Problemas 2 actividad 1a"
+      "tipo": "plan_programa",
+      "referencia": "MINEDUC, Temario de Exámenes Libres, 5.º Básico",
+      "edicion": "2026",
+      "ubicacion": "Matemática, OA 6. Ejercicio original."
+    }
+  },
+  {
+    "id": "mat5r-oa6-07",
+    "tipo": "problema_combinado_calculadora",
+    "numeros": [
+      "6",
+      "12500",
+      "18000",
+      "33000",
+      "4"
+    ],
+    "enunciado": "Seis cursos aportan $12.500 cada uno para una feria. Además, reciben una donación de $18.000. Gastan $33.000 en materiales y reparten el saldo por igual entre 4 puestos. Usa la calculadora del computador para comprobar cuánto recibe cada puesto.",
+    "alternativas": [
+      {
+        "id": "A",
+        "texto": "$23.250"
+      },
+      {
+        "id": "B",
+        "texto": "$15.000"
+      },
+      {
+        "id": "C",
+        "texto": "$10.500"
+      },
+      {
+        "id": "D",
+        "texto": "$60.000"
+      }
+    ],
+    "respuesta_correcta": "B",
+    "explicacion_distractores": {
+      "A": "$23.250 es lo que recibiría cada puesto si no se descontara el gasto.",
+      "C": "Falta sumar la donación de $18.000 antes de repartir.",
+      "D": "$60.000 es el saldo entre todos los puestos. Falta dividir por 4."
+    },
+    "nivel": "reto",
+    "base_libro": {
+      "archivo": "temario-5-basico.md",
+      "texto": "Resuelven problemas de situaciones de dinero que<br>involucran las cuatro operaciones y combinaciones de ellas."
+    },
+    "fuente": {
+      "tipo": "plan_programa",
+      "referencia": "MINEDUC, Temario de Exámenes Libres, 5.º Básico",
+      "edicion": "2026",
+      "ubicacion": "Matemática, OA 6. Ejercicio original."
+    }
+  },
+  {
+    "id": "mat5r-oa6-08",
+    "tipo": "expresion_combinada",
+    "numeros": [
+      "3",
+      "18",
+      "6",
+      "12",
+      "8"
+    ],
+    "enunciado": "Hay 3 cajas con 18 naranjas cada una y 6 naranjas sueltas. Se apartan 12 y el resto se reparte por igual en 8 bolsas. ¿Qué expresión calcula cuántas naranjas van en cada bolsa?",
+    "alternativas": [
+      {
+        "id": "A",
+        "texto": "(3 × 18 − 12) ÷ 8"
+      },
+      {
+        "id": "B",
+        "texto": "(3 × 18 + 6) ÷ 8"
+      },
+      {
+        "id": "C",
+        "texto": "(3 × 18 + 6 − 12) ÷ 8"
+      },
+      {
+        "id": "D",
+        "texto": "3 × 18 + 6 − (12 ÷ 8)"
+      }
+    ],
+    "respuesta_correcta": "C",
+    "explicacion_distractores": {
+      "A": "Faltan las 6 naranjas sueltas.",
+      "B": "Falta apartar 12 antes de repartir.",
+      "D": "Divide solo las 12 apartadas. Se reparte el total que queda."
+    },
+    "nivel": "medio",
+    "base_libro": {
+      "archivo": "temario-5-basico.md",
+      "texto": "Resuelven problemas de situaciones de dinero que<br>involucran las cuatro operaciones y combinaciones de ellas."
+    },
+    "fuente": {
+      "tipo": "plan_programa",
+      "referencia": "MINEDUC, Temario de Exámenes Libres, 5.º Básico",
+      "edicion": "2026",
+      "ubicacion": "Matemática, OA 6. Ejercicio original."
     }
   },
   {
     "id": "mat5r-oa6-09",
-    "tipo": "problema_division",
+    "tipo": "problema_inverso_calculadora",
     "numeros": [
-      "1260",
-      "12"
+      "3",
+      "4500",
+      "28500"
     ],
-    "enunciado": "Se plantarán 1.260 árboles en 12 avenidas iguales. ¿Cuántos árboles se plantarán en cada avenida?",
+    "enunciado": "Tres grupos aportaron la misma cantidad para una actividad. Luego otro grupo aportó $4.500. Entre todos reunieron $28.500. Usa la calculadora del computador para comprobar cuánto aportó cada uno de los tres primeros grupos.",
     "alternativas": [
       {
         "id": "A",
-        "texto": "105 árboles"
+        "texto": "$8.000"
       },
       {
         "id": "B",
-        "texto": "95 árboles"
+        "texto": "$9.500"
       },
       {
         "id": "C",
-        "texto": "100 árboles"
+        "texto": "$11.000"
       },
       {
         "id": "D",
-        "texto": "115 árboles"
+        "texto": "$24.000"
       }
     ],
     "respuesta_correcta": "A",
     "explicacion_distractores": {
-      "D": "Calcula 1260 : 12 = 115, error de 10.",
-      "B": "Calcula 1260 : 12 = 95, error de 10.",
-      "C": "Calcula 1260 : 12 = 100, error de 5."
+      "B": "Quitando primero el último aporte puedes recuperar lo que sumaron los tres primeros grupos.",
+      "C": "El aporte de $4.500 ya está incluido en $28.500. Se resta antes de dividir.",
+      "D": "$24.000 corresponde a los tres primeros grupos juntos. Falta dividir por 3."
     },
     "nivel": "reto",
     "base_libro": {
-      "archivo": "matematica5.md",
-      "texto": "Si en una comuna se plantarán 1.260 árboles en 12 avenidas"
+      "archivo": "temario-5-basico.md",
+      "texto": "Resuelven problemas de situaciones de dinero que<br>involucran las cuatro operaciones y combinaciones de ellas."
     },
     "fuente": {
-      "tipo": "texto_escolar",
-      "referencia": "Matemática 5.º, Casa del Saber, Santillana, Tomo I",
-      "edicion": "Santillana",
-      "ubicacion": "Unidad 2, Módulo 2 «División», ejemplo árboles en avenidas"
+      "tipo": "plan_programa",
+      "referencia": "MINEDUC, Temario de Exámenes Libres, 5.º Básico",
+      "edicion": "2026",
+      "ubicacion": "Matemática, OA 6. Ejercicio original."
     }
   }
 ]

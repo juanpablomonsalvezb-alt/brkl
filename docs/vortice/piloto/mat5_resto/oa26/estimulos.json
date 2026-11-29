@@ -1,0 +1,190 @@
+{
+  "lesiones-tabla": {
+    "tipo": "tabla",
+    "titulo": "Lesiones registradas por lugar",
+    "columnas": [
+      "Lugar",
+      "Cantidad de lesiones"
+    ],
+    "filas": [
+      [
+        "Patio",
+        6
+      ],
+      [
+        "Pasillo",
+        3
+      ],
+      [
+        "Sala de clases",
+        5
+      ],
+      [
+        "Gimnasio",
+        7
+      ],
+      [
+        "Escaleras",
+        1
+      ]
+    ]
+  },
+  "biblioteca": {
+    "tipo": "tabla",
+    "titulo": "Libros prestados por mes",
+    "columnas": [
+      "Mes",
+      "Libros prestados"
+    ],
+    "filas": [
+      [
+        "Abril",
+        120
+      ],
+      [
+        "Mayo",
+        135
+      ],
+      [
+        "Junio",
+        110
+      ]
+    ]
+  },
+  "lesiones-barras": {
+    "tipo": "barras",
+    "titulo": "Lesiones registradas por lugar",
+    "columnas": [
+      "Lugar",
+      "Cantidad de lesiones"
+    ],
+    "filas": [
+      [
+        "Patio",
+        6
+      ],
+      [
+        "Pasillo",
+        3
+      ],
+      [
+        "Sala de clases",
+        5
+      ],
+      [
+        "Gimnasio",
+        7
+      ],
+      [
+        "Escaleras",
+        1
+      ]
+    ],
+    "escala": {
+      "min": 0,
+      "max": 8,
+      "paso": 1
+    }
+  },
+  "temperatura-mensual": {
+    "tipo": "lineas",
+    "titulo": "Temperatura media por mes",
+    "columnas": [
+      "Mes",
+      "Temperatura (°C)"
+    ],
+    "filas": [
+      [
+        "Febrero",
+        22
+      ],
+      [
+        "Marzo",
+        24
+      ],
+      [
+        "Abril",
+        20
+      ],
+      [
+        "Mayo",
+        18
+      ]
+    ],
+    "escala": {
+      "min": 16,
+      "max": 26,
+      "paso": 2
+    }
+  },
+  "temperatura-dia": {
+    "tipo": "lineas",
+    "titulo": "Temperatura durante el día",
+    "columnas": [
+      "Hora",
+      "Temperatura (°C)"
+    ],
+    "filas": [
+      [
+        "6:00",
+        18
+      ],
+      [
+        "9:00",
+        21
+      ],
+      [
+        "12:00",
+        24
+      ],
+      [
+        "15:00",
+        22
+      ],
+      [
+        "18:00",
+        20
+      ]
+    ],
+    "escala": {
+      "min": 16,
+      "max": 26,
+      "paso": 1
+    }
+  },
+  "lesiones-incompleto": {
+    "tipo": "barras",
+    "titulo": "Lesiones registradas por lugar · gráfico incompleto",
+    "columnas": [
+      "Lugar",
+      "Cantidad de lesiones"
+    ],
+    "filas": [
+      [
+        "Patio",
+        6
+      ],
+      [
+        "Pasillo",
+        null
+      ],
+      [
+        "Sala de clases",
+        5
+      ],
+      [
+        "Gimnasio",
+        7
+      ],
+      [
+        "Escaleras",
+        1
+      ]
+    ],
+    "escala": {
+      "min": 0,
+      "max": 8,
+      "paso": 1
+    }
+  }
+}
