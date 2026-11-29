@@ -142,6 +142,12 @@ import { cargarAgendaRetencion, registrarComprobacionRetencion } from "./retenci
 import { PracticaError } from "./practica";
 import { registrarPracticaInputSchema } from "@shared/mapaConocimiento";
 import { registrarRetencionInputSchema } from "@shared/retencionMapa";
+import {
+  cargarContenidoObjetivoInstitucional,
+  cargarResumenInstitucionalVortice,
+  listarAsignaturasInstitucionales,
+  listarObjetivosInstitucionales,
+} from "./vorticeAdmin";
 
 // Helper to ensure string params (not arrays)
 function getStringParam(param: string | string[]): string {
@@ -984,6 +990,56 @@ export async function registerRoutes(
     } catch (error) {
       console.error("Error building learning analytics summary:", error);
       res.status(500).json({ message: "Failed to build summary" });
+    }
+  });
+
+  // Vista institucional de Vórtice: solo agregados y catálogo académico. Estas
+  // rutas no consultan matrículas del administrador ni devuelven identidad de
+  // estudiantes; la protección se verifica otra vez por ruta además del prefijo.
+  app.get("/api/admin/vortice/institucional/resumen", isAdmin, async (_req, res) => {
+    try {
+      res.json(await cargarResumenInstitucionalVortice(db));
+    } catch (error) {
+      console.error("Error loading institutional Vortice summary:", error);
+      res.status(500).json({ message: "Failed to load institutional Vortice summary" });
+    }
+  });
+
+  app.get("/api/admin/vortice/institucional/niveles/:levelId/asignaturas", isAdmin, async (req, res) => {
+    try {
+      const asignaturas = await listarAsignaturasInstitucionales(db, getStringParam(req.params.levelId));
+      if (asignaturas === null) return res.status(404).json({ message: "Level not found" });
+      res.json(asignaturas);
+    } catch (error) {
+      console.error("Error loading institutional Vortice subjects:", error);
+      res.status(500).json({ message: "Failed to load institutional Vortice subjects" });
+    }
+  });
+
+  app.get("/api/admin/vortice/institucional/asignaturas/:levelSubjectId/objetivos", isAdmin, async (req, res) => {
+    const pagina = z.coerce.number().int().min(1).default(1).safeParse(req.query.pagina);
+    const tamanoPagina = z.coerce.number().int().min(1).max(50).default(12).safeParse(req.query.tamanoPagina);
+    if (!pagina.success || !tamanoPagina.success) {
+      return res.status(400).json({ message: "Invalid pagination" });
+    }
+    try {
+      const objetivos = await listarObjetivosInstitucionales(db, getStringParam(req.params.levelSubjectId), pagina.data, tamanoPagina.data);
+      if (objetivos === null) return res.status(404).json({ message: "Level subject not found" });
+      res.json(objetivos);
+    } catch (error) {
+      console.error("Error loading institutional Vortice objectives:", error);
+      res.status(500).json({ message: "Failed to load institutional Vortice objectives" });
+    }
+  });
+
+  app.get("/api/admin/vortice/institucional/objetivos/:objectiveId/contenido", isAdmin, async (req, res) => {
+    try {
+      const contenido = await cargarContenidoObjetivoInstitucional(db, getStringParam(req.params.objectiveId));
+      if (contenido === null) return res.status(404).json({ message: "Learning objective not found" });
+      res.json(contenido);
+    } catch (error) {
+      console.error("Error loading institutional Vortice objective content:", error);
+      res.status(500).json({ message: "Failed to load institutional Vortice objective content" });
     }
   });
 
