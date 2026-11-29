@@ -182,19 +182,17 @@ export default function VorticeAula() {
   });
 
   const lecciones = pilotoQuery.data?.lecciones ?? [];
-  const oaInicial = params?.oaId ?? "oa7";
-
-  const [oaSeleccionado, setOaSeleccionado] = useState<string>(oaInicial);
+  const [oaElegido, setOaSeleccionado] = useState<string | null>(params?.oaId ?? null);
+  // Sin tema en la URL ni elegido en pantalla, se retoma el último con avance guardado.
+  const oaReciente = Object.values(pilotoQuery.data?.progreso ?? {})
+    .sort((a, b) => String(b.updatedAt).localeCompare(String(a.updatedAt)))[0]?.oaId;
+  const oaSeleccionado: string = oaElegido ?? oaReciente ?? "oa7";
   const [modoGuia, setModoGuia] = useState<boolean>(
     () => typeof window !== "undefined" && new URLSearchParams(window.location.search).get("vista") === "guia",
   );
   useEffect(() => {
-    if (params?.oaId && lecciones.some((l) => l.oaId === params.oaId)) {
-      setOaSeleccionado(params.oaId);
-    } else if (lecciones.length > 0 && !lecciones.some((l) => l.oaId === oaSeleccionado)) {
-      setOaSeleccionado(lecciones[0].oaId);
-    }
-  }, [params?.oaId, lecciones, oaSeleccionado]);
+    if (params?.oaId) setOaSeleccionado(params.oaId);
+  }, [params?.oaId]);
 
   const leccion = lecciones.find((l) => l.oaId === oaSeleccionado) ?? lecciones[0] ?? null;
   const progresoActual = leccion ? pilotoQuery.data?.progreso?.[leccion.oaId] ?? null : null;

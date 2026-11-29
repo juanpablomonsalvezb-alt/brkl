@@ -273,6 +273,8 @@ try {
   assert.equal(simRes.status, 200);
   const simJson = await simRes.json();
   assert.ok(Array.isArray(simJson.bloques) && simJson.bloques.length > 0);
+  const enlaces = JSON.stringify([calJson, simJson]).match(/"\/vortice\/aula[^"]+"/g) ?? [];
+  assert.ok(enlaces.length > 0 && enlaces.every((e) => /^"\/vortice\/aula\/oa\d+"$/.test(e)), "Cada lección enlaza a la ruta que el Aula lee");
   assert.equal(simJson.proyeccion.esEstimacion, true);
   assert.equal(await huellaTablasOficiales(), huellaAntes, "POST /simular nunca debe modificar tablas oficiales ni bloques guardados");
 

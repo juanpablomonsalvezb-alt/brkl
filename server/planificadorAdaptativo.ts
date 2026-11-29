@@ -397,7 +397,7 @@ async function construirContextoPlanificador(
             moduleNumber: oa.weekNumber,
             moduleOpen: oa.available !== false,
             completada: l.lograda,
-            href: `/vortice/aula?oa=${encodeURIComponent(l.oaId)}`,
+            href: `/vortice/aula/${encodeURIComponent(l.oaId)}`,
           });
         }
       } else {
