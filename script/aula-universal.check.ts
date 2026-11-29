@@ -3,6 +3,7 @@
 // y guardado idempotente por tramo (pausar y retomar real) vía HTTP.
 // Ejecutar: npm run check:vortice
 import assert from "node:assert/strict";
+import { randomUUID } from "node:crypto";
 import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
@@ -23,6 +24,9 @@ import {
   obtenerLeccionesPilotoPrivadas,
   obtenerLeccionesPilotoPublicas,
 } from "../server/aulaUniversalCatalogo";
+import { BANCO_PRACTICA_INDEPENDIENTE_PILOTO } from "../server/bancoPracticaPiloto";
+import { migrar } from "../server/migrar";
+import type { EstadoAutonomia } from "../shared/aulaAutonomia";
 
 if (process.env.NODE_ENV === "production") {
   throw new Error("aula-universal.check no debe correr en producción");
@@ -35,8 +39,9 @@ const { sql } = await import("drizzle-orm");
 const { generateSQLiteDrizzleJson, generateSQLiteMigration } = await import("drizzle-kit/api");
 const schema = await import("../shared/schema");
 const { users } = await import("../shared/models/auth");
-const { db } = await import("../server/db");
+const { db, client } = await import("../server/db");
 const { saveProgresoLeccion } = await import("../server/aulaUniversal");
+const { sembrarLeccionesAulaUniversalSql } = await import("../server/aulaUniversalDb");
 
 let server: ReturnType<typeof createServer> | null = null;
 try {
@@ -167,6 +172,30 @@ try {
   });
   assert.equal(noEnroll.status, 403);
 
+  // Consultar el Aula antes de la preparación explícita no carga contenido ni cambia la asignatura.
+  const accesoAula = { headers: { "x-test-user": "est-aula" } };
+  const pilotoVacio = await fetch(`${base}/api/vortice/aula/piloto`, accesoAula);
+  assert.equal(pilotoVacio.status, 200);
+  assert.deepEqual((await pilotoVacio.json()).lecciones, []);
+  assert.equal((await fetch(`${base}/api/vortice/aula/lecciones/oa7`, accesoAula)).status, 404);
+  assert.deepEqual(await db.select().from(schema.universalLessons), []);
+  const [asignaturaSinPreparar] = await db.select().from(schema.levelSubjects);
+  assert.equal(asignaturaSinPreparar.deliveryMode, "legacy");
+
+  await client.execute("ALTER TABLE universal_lessons RENAME TO universal_lessons_fixture");
+  try {
+    assert.equal((await fetch(`${base}/api/vortice/aula/piloto`, accesoAula)).status, 500);
+    assert.equal((await fetch(`${base}/api/vortice/aula/lecciones/oa7`, accesoAula)).status, 500);
+    const salud = await fetch(`${base}/api/health/vortice`);
+    assert.equal(salud.status, 503);
+    assert.ok((await salud.json()).tablasFaltantes.includes("universal_lessons"));
+    const recreada = await client.execute("SELECT name FROM sqlite_master WHERE type = 'table' AND name = 'universal_lessons'");
+    assert.equal(recreada.rows.length, 0);
+  } finally {
+    await client.execute("ALTER TABLE universal_lessons_fixture RENAME TO universal_lessons");
+  }
+  assert.equal((await sembrarLeccionesAulaUniversalSql(client)).sembradas, 5);
+
   // OA inexistente -> 404.
   const notFound = await fetch(`${base}/api/vortice/aula/lecciones/oa99`, {
     headers: { "x-test-user": "est-aula" },
@@ -249,6 +278,89 @@ try {
   assert.equal("porcentaje" in compOkJson, false);
   assert.equal(compOkJson.progreso.practicaLograda, true);
   assert.equal(compOkJson.progreso.completadaPorYaLoSe, true);
+
+  // La migración se aplica sobre el esquema previo y conserva el avance del Aula.
+  const migracion = await migrar(client);
+  assert.ok(migracion.aplicadas.includes("0007_aula_autonomia.sql"));
+  await db.insert(users).values([{ id: "est-autonomia-nd" }, { id: "admin-aula" }]);
+  await db.insert(schema.userProfiles).values([
+    { userId: "est-autonomia-nd", role: "student", evaluationProfile: "neurodivergente" },
+    { userId: "admin-aula", role: "admin" },
+  ]);
+  await db.insert(schema.enrollments).values({ userId: "est-autonomia-nd", levelSubjectId: "ls-mat-5b", isActive: true });
+
+  const ruta = (oaId = "oa7") => `${base}/api/vortice/aula/lecciones/${oaId}/autonomia`;
+  const regular = "est-aula";
+  const adaptado = "est-autonomia-nd";
+  const headers = (user: string) => ({ "x-test-user": user, "Content-Type": "application/json" });
+  const preparar = (oaId: string, n: number, envioId = randomUUID()) => ({
+    envioId,
+    respuestas: Object.fromEntries(BANCO_PRACTICA_INDEPENDIENTE_PILOTO
+      .filter((p) => p.oaId === oaId)
+      .map((p, i) => [p.id, i < n ? p.respuestaCorrecta : p.alternativas.find((a) => a.id !== p.respuestaCorrecta)!.id])),
+  });
+  const post = (user: string, oaId: string, body: object) =>
+    fetch(ruta(oaId), { method: "POST", headers: headers(user), body: JSON.stringify(body) });
+  const get = async (user: string, oaId = "oa7"): Promise<EstadoAutonomia> => {
+    const r = await fetch(ruta(oaId), { headers: headers(user) });
+    assert.equal(r.status, 200);
+    assert.equal(r.headers.get("Cache-Control"), "no-store");
+    return r.json();
+  };
+  const terminar = async (user: string, oaId: string, n: number): Promise<EstadoAutonomia> => {
+    const r = await post(user, oaId, preparar(oaId, n));
+    assert.equal(r.status, 200);
+    return r.json();
+  };
+
+  assert.equal((await fetch(ruta())).status, 401);
+  assert.equal((await post("est-ajeno", "oa7", preparar("oa7", 10))).status, 403);
+  assert.equal((await fetch(ruta(), { headers: headers("admin-aula") })).status, 403);
+  assert.equal((await fetch(ruta("oa99"), { headers: headers(regular) })).status, 404);
+  const inicial = await get(regular);
+  assert.equal(inicial.preguntas.length, 10);
+  assert.deepEqual(Object.keys(inicial.preguntas[0]).sort(), ["alternativas", "enunciado", "id"]);
+  assert.equal(inicial.minimo, 7);
+  assert.equal(inicial.resultado, null);
+  assert.equal((await get(adaptado)).minimo, 6);
+  assert.equal((await post(regular, "oa7", { ...preparar("oa7", 10), perfil: "neurodivergente" })).status, 400);
+  assert.equal((await post(regular, "oa7", preparar("oa8", 10))).status, 400);
+  assert.equal((await post(regular, "oa7", { envioId: randomUUID(), respuestas: {} })).status, 400);
+
+  assert.deepEqual((await terminar(regular, "oa7", 6)).resultado, { aciertos: 6, minimo: 7, aprobado: false });
+  assert.deepEqual((await terminar(adaptado, "oa7", 5)).resultado, { aciertos: 5, minimo: 6, aprobado: false });
+  const aprobadoNd = await terminar(adaptado, "oa7", 6);
+  assert.deepEqual(aprobadoNd.resultado, { aciertos: 6, minimo: 6, aprobado: true });
+  assert.deepEqual(aprobadoNd.siguientes, ["oa8", "oa10"]);
+  assert.deepEqual((await get(regular)).siguientes, []);
+
+  const intento = preparar("oa7", 7);
+  for (const r of await Promise.all([post(regular, "oa7", intento), post(regular, "oa7", intento)])) {
+    assert.equal(r.status, 200);
+    const data: EstadoAutonomia = await r.json();
+    assert.deepEqual(data.resultado, { aciertos: 7, minimo: 7, aprobado: true });
+    assert.deepEqual(data.siguientes, ["oa8", "oa10"]);
+  }
+  assert.equal((await post(regular, "oa7", preparar("oa7", 8, intento.envioId))).status, 409);
+  const guardados = await client.execute({
+    sql: "SELECT COUNT(*) AS n FROM aula_autonomia_intentos WHERE user_id = ? AND envio_id = ?",
+    args: [regular, intento.envioId],
+  });
+  assert.equal(Number(guardados.rows[0].n), 1);
+  assert.equal((await terminar(regular, "oa7", 1)).resultado?.aprobado, true);
+  assert.deepEqual((await get(regular)).resultado, { aciertos: 7, minimo: 7, aprobado: true });
+
+  assert.deepEqual((await terminar(regular, "oa10", 7)).siguientes, ["oa8", "oa11"]);
+  assert.deepEqual((await terminar(regular, "oa11", 7)).siguientes, ["oa8", "oa13"]);
+  assert.equal((await terminar(regular, "oa13", 7)).unidadTerminada, false);
+  const final = await terminar(regular, "oa8", 7);
+  assert.equal(final.unidadTerminada, true);
+  assert.deepEqual(final.siguientes, []);
+
+  const aulaNd = await fetch(`${base}/api/vortice/aula/lecciones/oa7`, { headers: headers(adaptado) });
+  assert.equal((await aulaNd.json()).progreso, null, "Aprobar autonomía no cambia el progreso de la lección");
+  const evidencia = await client.execute("SELECT COUNT(*) AS n FROM practice_answers");
+  assert.equal(Number(evidencia.rows[0].n), 0, "Autonomía no registra evidencia de dominio");
 } finally {
   if (server) await new Promise<void>((r) => server!.close(() => r()));
   fs.rmSync(dir, { recursive: true, force: true });

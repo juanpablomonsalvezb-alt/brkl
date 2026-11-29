@@ -231,7 +231,7 @@ export async function sembrarDominioYPracticaX(
     }
   }
 
-  // Asegurar idempotentemente las 30 preguntas del banco independiente de práctica (M-R04: 3 familias × 2 variantes por OA).
+  // Asegurar idempotentemente las 50 preguntas del banco independiente de práctica (10 por OA).
   for (const q of BANCO_PRACTICA_INDEPENDIENTE_PILOTO) {
     const itemId = itemsPorOa[q.oaId];
     if (!itemId) continue;

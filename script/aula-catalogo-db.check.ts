@@ -102,7 +102,7 @@ try {
   assert.equal(seedAula.sembradas, 5);
   assert.equal(seedAula.levelSubjectId, "5b-matematica");
 
-  const leccionesDb = await obtenerLeccionesAulaDesdeDb(db, client as any);
+  const leccionesDb = await obtenerLeccionesAulaDesdeDb(db);
   assert.equal(leccionesDb.length, 5);
 
   // Puertas multimedia sin mediaUrl real quedan ocultas (solo queda `explorar`).
@@ -124,7 +124,7 @@ try {
   assert.equal(seleccionarPuertaPrincipal(conVideo, "video").principal.tipo, "video");
   assert.equal(seleccionarPuertaPrincipal(conVideo, "video").secundarias.length, 1);
 
-  // Verificar 0 solapamiento de enunciados entre TODOS los 55 ítems de práctica y los 45 de evaluación.
+  // Verificar que los bancos de práctica y evaluación no comparten enunciados.
   await sembrarPilotoPractica(client as any, { levelSubjectId: "5b-matematica" });
   await sembrarEvaluacionPiloto(x, { levelSubjectId: "5b-matematica", evaluacionId: "me-ola3-e2", versionId: "ev-ola3-1" });
   const solapeTotal = (
@@ -135,7 +135,7 @@ try {
        WHERE p.bank = 'practica'`,
     )
   ).rows[0];
-  assert.equal(Number(solapeTotal.n), 0, "M-R06: cero solapamiento total entre práctica (55) y evaluación (45)");
+  assert.equal(Number(solapeTotal.n), 0, "M-R06: cero solapamiento total entre práctica y evaluación");
 
   // 4. M-R07: Actividad exclusivamente del nuevo circuito (Aula Universal + Práctica, sin student_progress legado).
   const ahora = new Date("2026-04-10T15:00:00Z");

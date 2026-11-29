@@ -32,6 +32,9 @@ const tinte = (nombre: string, i: number) => {
 export function InicioPanoramico({ datos, nombre, linkSiguiente, aEvaluacion, repasosTotal, hrefAsignatura, miniatura }: Props) {
   const ov = datos.overview.data;
   const siguiente = ov?.nextStep;
+  const asignaturaAula = ov?.subjects.find((s) =>
+    s.deliveryMode === "aula_universal" && (s.aulaProgreso?.total ?? 0) > 0,
+  );
   const mapa = datos.mapa.data?.disponible ? datos.mapa.data.resumen : null;
   const bloques = datos.bloques.data?.bloques ?? [];
   const hechos = bloques.filter((b) => b.completado).length;
@@ -60,6 +63,11 @@ export function InicioPanoramico({ datos, nombre, linkSiguiente, aEvaluacion, re
               <h2 id="ini-paso" className="ini-titulo">{siguiente.subjectName}</h2>
               <p className="ini-item">{siguiente.itemTitle}</p>
               <Link className="ini-cta" href={linkSiguiente}><Play aria-hidden="true" />{aEvaluacion ? "Rendir mi evaluación" : "Continuar"}</Link>
+            </>
+          ) : asignaturaAula ? (
+            <>
+              <h2 id="ini-paso" className="ini-titulo">{asignaturaAula.subjectName}</h2>
+              <Link className="ini-cta" href={hrefAsignatura(asignaturaAula)}><Play aria-hidden="true" />Abrir Aula Universal</Link>
             </>
           ) : (
             <>

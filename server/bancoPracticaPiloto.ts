@@ -1,5 +1,5 @@
 // Banco de práctica independiente del Aula Universal (M-R04 · D1).
-// Exclusivo del servidor: 3 familias independientes × 2 variantes por cada OA del piloto (30 ítems),
+// Exclusivo del servidor: 10 ejercicios en las 3 familias existentes de cada OA del piloto (50 ítems),
 // totalmente separado de los ejemplos guiados del Aula y del banco `evaluacion` (docs/vortice/piloto/contenido).
 // Trazado al Curriculum Nacional MINEDUC · Matemática 5.º Básico Unidad 3.
 
@@ -7,7 +7,7 @@ export interface PreguntaBancoPracticaIndependiente {
   id: string;
   oaId: "oa7" | "oa8" | "oa10" | "oa11" | "oa13";
   familyKey: string;
-  variante: 1 | 2;
+  variante: 1 | 2 | 3 | 4;
   fuenteOficial: string;
   enunciado: string;
   alternativas: Array<{ id: "A" | "B" | "C" | "D"; texto: string }>;
@@ -116,6 +116,71 @@ export const BANCO_PRACTICA_INDEPENDIENTE_PILOTO: readonly PreguntaBancoPractica
     explicacionCorrecta: "Con denominador 6: 1/3 = 2/6, 1/2 = 3/6, 2/3 = 4/6 y 5/6 = 5/6. La menor es 1/3.",
   },
 
+  {
+    id: "oa7-ind-f1-v3",
+    oaId: "oa7",
+    familyKey: "oa7-ind-f1",
+    variante: 3,
+    fuenteOficial: `${FUENTE_MINEDUC_U3} · OA7 (Equivalencia por amplificación)`,
+    enunciado: "Una cinta tiene pintados 3/8 de su largo. Si se divide en 24 partes iguales, ¿qué fracción representa la misma porción pintada?",
+    alternativas: [
+      { id: "A", texto: "6/24" },
+      { id: "B", texto: "8/24" },
+      { id: "C", texto: "9/24" },
+      { id: "D", texto: "12/24" },
+    ],
+    respuestaCorrecta: "C",
+    explicacionCorrecta: "Como 8 × 3 = 24, multiplicamos también el numerador por 3: 3/8 = 9/24.",
+  },
+  {
+    id: "oa7-ind-f2-v3",
+    oaId: "oa7",
+    familyKey: "oa7-ind-f2",
+    variante: 3,
+    fuenteOficial: `${FUENTE_MINEDUC_U3} · OA7 (Simplificación de fracciones propias)`,
+    enunciado: "De 21 casillas de una cuadrícula, 14 están coloreadas. ¿Cuál es la fracción irreductible de casillas coloreadas?",
+    alternativas: [
+      { id: "A", texto: "2/3" },
+      { id: "B", texto: "1/3" },
+      { id: "C", texto: "3/7" },
+      { id: "D", texto: "2/7" },
+    ],
+    respuestaCorrecta: "A",
+    explicacionCorrecta: "Dividimos numerador y denominador por 7: 14/21 = 2/3.",
+  },
+  {
+    id: "oa7-ind-f2-v4",
+    oaId: "oa7",
+    familyKey: "oa7-ind-f2",
+    variante: 4,
+    fuenteOficial: `${FUENTE_MINEDUC_U3} · OA7 (Simplificación de fracciones propias)`,
+    enunciado: "Luisa avanzó 18/30 de un recorrido. ¿Cómo se escribe esa fracción en su forma irreductible?",
+    alternativas: [
+      { id: "A", texto: "6/10" },
+      { id: "B", texto: "3/5" },
+      { id: "C", texto: "3/10" },
+      { id: "D", texto: "2/3" },
+    ],
+    respuestaCorrecta: "B",
+    explicacionCorrecta: "Dividir por 6 da 18/30 = 3/5. La alternativa 6/10 representa lo mismo y todavía se puede simplificar por 2.",
+  },
+  {
+    id: "oa7-ind-f3-v3",
+    oaId: "oa7",
+    familyKey: "oa7-ind-f3",
+    variante: 3,
+    fuenteOficial: `${FUENTE_MINEDUC_U3} · OA7 (Comparación de fracciones propias)`,
+    enunciado: "Dos botellas tienen la misma capacidad. ¿Cuál contiene más agua si una está llena hasta 5/6 y la otra hasta 7/9?",
+    alternativas: [
+      { id: "A", texto: "La de 7/9, porque tiene mayor numerador." },
+      { id: "B", texto: "Las dos contienen lo mismo." },
+      { id: "C", texto: "Falta conocer la capacidad de las botellas." },
+      { id: "D", texto: "La de 5/6, porque 15/18 es mayor que 14/18." },
+    ],
+    respuestaCorrecta: "D",
+    explicacionCorrecta: "En dieciochoavos, 5/6 = 15/18 y 7/9 = 14/18. La botella con 5/6 contiene más.",
+  },
+
   // ── OA8: Fracciones impropias y números mixtos ──────────────────────────────
   {
     id: "oa8-ind-f1-v1",
@@ -212,6 +277,71 @@ export const BANCO_PRACTICA_INDEPENDIENTE_PILOTO: readonly PreguntaBancoPractica
     ],
     respuestaCorrecta: "A",
     explicacionCorrecta: "12 ÷ 4 = 3 exactos.",
+  },
+
+  {
+    id: "oa8-ind-f1-v3",
+    oaId: "oa8",
+    familyKey: "oa8-ind-f1",
+    variante: 3,
+    fuenteOficial: `${FUENTE_MINEDUC_U3} · OA8 (Impropia a número mixto)`,
+    enunciado: "¿Qué número mixto equivale a 23/8?",
+    alternativas: [
+      { id: "A", texto: "3 1/8" },
+      { id: "B", texto: "2 7/8" },
+      { id: "C", texto: "2 3/8" },
+      { id: "D", texto: "3 7/8" },
+    ],
+    respuestaCorrecta: "B",
+    explicacionCorrecta: "23 = 2 × 8 + 7. Son 2 enteros y 7/8.",
+  },
+  {
+    id: "oa8-ind-f2-v3",
+    oaId: "oa8",
+    familyKey: "oa8-ind-f2",
+    variante: 3,
+    fuenteOficial: `${FUENTE_MINEDUC_U3} · OA8 (Número mixto a impropia)`,
+    enunciado: "Un cordón mide 5 2/3 metros. ¿Qué fracción impropia expresa esa misma longitud?",
+    alternativas: [
+      { id: "A", texto: "7/3" },
+      { id: "B", texto: "15/3" },
+      { id: "C", texto: "17/3" },
+      { id: "D", texto: "19/3" },
+    ],
+    respuestaCorrecta: "C",
+    explicacionCorrecta: "Los cinco enteros son 15 tercios. Al agregar dos tercios obtenemos 17/3.",
+  },
+  {
+    id: "oa8-ind-f2-v4",
+    oaId: "oa8",
+    familyKey: "oa8-ind-f2",
+    variante: 4,
+    fuenteOficial: `${FUENTE_MINEDUC_U3} · OA8 (Número mixto a impropia)`,
+    enunciado: "Un recipiente contiene 4 5/6 litros. ¿Cuántos sextos de litro contiene?",
+    alternativas: [
+      { id: "A", texto: "29/6" },
+      { id: "B", texto: "24/6" },
+      { id: "C", texto: "25/6" },
+      { id: "D", texto: "35/6" },
+    ],
+    respuestaCorrecta: "A",
+    explicacionCorrecta: "Cuatro litros son 24 sextos. Sumamos los cinco sextos restantes: 24/6 + 5/6 = 29/6.",
+  },
+  {
+    id: "oa8-ind-f3-v3",
+    oaId: "oa8",
+    familyKey: "oa8-ind-f3",
+    variante: 3,
+    fuenteOficial: `${FUENTE_MINEDUC_U3} · OA8 (Ubicación en la recta numérica)`,
+    enunciado: "En una recta numérica, el intervalo entre 1 y 2 está dividido en cuatro partes iguales. ¿Qué fracción señala la tercera marca después de 1?",
+    alternativas: [
+      { id: "A", texto: "3/4" },
+      { id: "B", texto: "5/4" },
+      { id: "C", texto: "6/4" },
+      { id: "D", texto: "7/4" },
+    ],
+    respuestaCorrecta: "D",
+    explicacionCorrecta: "En 1 estamos en 4/4. Tres marcas a la derecha suman 3/4, así que llegamos a 7/4.",
   },
 
   // ── OA10: Fracciones y decimales hasta la milésima ──────────────────────────
@@ -312,6 +442,71 @@ export const BANCO_PRACTICA_INDEPENDIENTE_PILOTO: readonly PreguntaBancoPractica
     explicacionCorrecta: "0,25 = 25/100 y al simplificar por 25 queda 1/4.",
   },
 
+  {
+    id: "oa10-ind-f1-v3",
+    oaId: "oa10",
+    familyKey: "oa10-ind-f1",
+    variante: 3,
+    fuenteOficial: `${FUENTE_MINEDUC_U3} · OA10 (Fracción decimal a número decimal)`,
+    enunciado: "Un recipiente contiene 8/10 de litro de agua. ¿Cómo se escribe esa medida como número decimal?",
+    alternativas: [
+      { id: "A", texto: "0,08 L" },
+      { id: "B", texto: "0,18 L" },
+      { id: "C", texto: "0,8 L" },
+      { id: "D", texto: "8,0 L" },
+    ],
+    respuestaCorrecta: "C",
+    explicacionCorrecta: "Ocho décimos se escriben con un 8 en la primera posición después de la coma: 0,8.",
+  },
+  {
+    id: "oa10-ind-f2-v3",
+    oaId: "oa10",
+    familyKey: "oa10-ind-f2",
+    variante: 3,
+    fuenteOficial: `${FUENTE_MINEDUC_U3} · OA10 (Conversión de fracción común a decimal)`,
+    enunciado: "Una jarra contiene 9/4 de litro. ¿Qué número decimal expresa la misma cantidad?",
+    alternativas: [
+      { id: "A", texto: "0,225" },
+      { id: "B", texto: "2,025" },
+      { id: "C", texto: "2,5" },
+      { id: "D", texto: "2,25" },
+    ],
+    respuestaCorrecta: "D",
+    explicacionCorrecta: "Multiplicamos numerador y denominador por 25: 9/4 = 225/100 = 2,25.",
+  },
+  {
+    id: "oa10-ind-f2-v4",
+    oaId: "oa10",
+    familyKey: "oa10-ind-f2",
+    variante: 4,
+    fuenteOficial: `${FUENTE_MINEDUC_U3} · OA10 (Conversión de fracción común a decimal)`,
+    enunciado: "Una cinta mide 7/2 metros. ¿Cuánto mide en metros expresado como número decimal?",
+    alternativas: [
+      { id: "A", texto: "3,5 m" },
+      { id: "B", texto: "0,35 m" },
+      { id: "C", texto: "3,05 m" },
+      { id: "D", texto: "7,2 m" },
+    ],
+    respuestaCorrecta: "A",
+    explicacionCorrecta: "Al amplificar por 5 obtenemos 7/2 = 35/10. Son tres enteros y cinco décimos: 3,5 metros.",
+  },
+  {
+    id: "oa10-ind-f3-v3",
+    oaId: "oa10",
+    familyKey: "oa10-ind-f3",
+    variante: 3,
+    fuenteOficial: `${FUENTE_MINEDUC_U3} · OA10 (Decimal a fracción equivalente)`,
+    enunciado: "¿Cuál de las siguientes fracciones irreductibles equivale a 0,2?",
+    alternativas: [
+      { id: "A", texto: "1/2" },
+      { id: "B", texto: "1/5" },
+      { id: "C", texto: "2/5" },
+      { id: "D", texto: "1/10" },
+    ],
+    respuestaCorrecta: "B",
+    explicacionCorrecta: "0,2 son dos décimos. Al dividir numerador y denominador por 2, obtenemos 2/10 = 1/5.",
+  },
+
   // ── OA11: Comparar y ordenar decimales hasta la milésima ────────────────────
   {
     id: "oa11-ind-f1-v1",
@@ -410,6 +605,71 @@ export const BANCO_PRACTICA_INDEPENDIENTE_PILOTO: readonly PreguntaBancoPractica
     explicacionCorrecta: "2,40 < 2,46 < 2,50.",
   },
 
+  {
+    id: "oa11-ind-f1-v3",
+    oaId: "oa11",
+    familyKey: "oa11-ind-f1",
+    variante: 3,
+    fuenteOficial: `${FUENTE_MINEDUC_U3} · OA11 (Comparación con distinta cantidad de cifras)`,
+    enunciado: "¿Cuál de estos decimales es el menor?",
+    alternativas: [
+      { id: "A", texto: "2,107" },
+      { id: "B", texto: "2,071" },
+      { id: "C", texto: "2,17" },
+      { id: "D", texto: "2,71" },
+    ],
+    respuestaCorrecta: "B",
+    explicacionCorrecta: "Todos tienen dos enteros. Al comparar décimos, 2,071 tiene cero y los demás tienen al menos uno.",
+  },
+  {
+    id: "oa11-ind-f2-v3",
+    oaId: "oa11",
+    familyKey: "oa11-ind-f2",
+    variante: 3,
+    fuenteOficial: `${FUENTE_MINEDUC_U3} · OA11 (Ordenamiento creciente)`,
+    enunciado: "¿En qué lista están ordenados de menor a mayor 0,8, 0,08 y 0,105?",
+    alternativas: [
+      { id: "A", texto: "0,105 < 0,08 < 0,8" },
+      { id: "B", texto: "0,08 < 0,8 < 0,105" },
+      { id: "C", texto: "0,08 < 0,105 < 0,8" },
+      { id: "D", texto: "0,8 < 0,105 < 0,08" },
+    ],
+    respuestaCorrecta: "C",
+    explicacionCorrecta: "Escritos en milésimos se ordenan así: 0,080 < 0,105 < 0,800.",
+  },
+  {
+    id: "oa11-ind-f2-v4",
+    oaId: "oa11",
+    familyKey: "oa11-ind-f2",
+    variante: 4,
+    fuenteOficial: `${FUENTE_MINEDUC_U3} · OA11 (Ordenamiento creciente)`,
+    enunciado: "Tres varillas miden 3,05 m, 2,995 m y 3,005 m. ¿Cuál es el orden de sus longitudes de menor a mayor?",
+    alternativas: [
+      { id: "A", texto: "2,995 < 3,05 < 3,005" },
+      { id: "B", texto: "3,005 < 2,995 < 3,05" },
+      { id: "C", texto: "3,05 < 3,005 < 2,995" },
+      { id: "D", texto: "2,995 < 3,005 < 3,05" },
+    ],
+    respuestaCorrecta: "D",
+    explicacionCorrecta: "2,995 tiene menos enteros. Entre las medidas de tres enteros se cumple 3,005 < 3,050.",
+  },
+  {
+    id: "oa11-ind-f3-v3",
+    oaId: "oa11",
+    familyKey: "oa11-ind-f3",
+    variante: 3,
+    fuenteOficial: `${FUENTE_MINEDUC_U3} · OA11 (Equivalencia de ceros finales)`,
+    enunciado: "Una balanza marca 4,36 kg. ¿Cuál lectura corresponde exactamente al mismo peso?",
+    alternativas: [
+      { id: "A", texto: "4,360 kg" },
+      { id: "B", texto: "4,306 kg" },
+      { id: "C", texto: "4,036 kg" },
+      { id: "D", texto: "4,63 kg" },
+    ],
+    respuestaCorrecta: "A",
+    explicacionCorrecta: "Agregar un cero al final de 4,36 mantiene las mismas unidades, décimos y centésimos: 4,360.",
+  },
+
   // ── OA13: Problemas de adición y sustracción de fracciones y decimales ──────
   {
     id: "oa13-ind-f1-v1",
@@ -506,6 +766,70 @@ export const BANCO_PRACTICA_INDEPENDIENTE_PILOTO: readonly PreguntaBancoPractica
     ],
     respuestaCorrecta: "B",
     explicacionCorrecta: "1/3 = 2/6; entonces 5/6 − 2/6 = 3/6 = 1/2.",
+  },
+  {
+    id: "oa13-ind-f1-v3",
+    oaId: "oa13",
+    familyKey: "oa13-ind-f1",
+    variante: 3,
+    fuenteOficial: `${FUENTE_MINEDUC_U3} · OA13 (Adición de decimales en contexto)`,
+    enunciado: "Para decorar una tarjeta se juntan dos tiras de 0,625 m y 0,48 m. ¿Cuántos metros miden en total?",
+    alternativas: [
+      { id: "A", texto: "0,673 m" },
+      { id: "B", texto: "1,105 m" },
+      { id: "C", texto: "1,015 m" },
+      { id: "D", texto: "1,125 m" },
+    ],
+    respuestaCorrecta: "B",
+    explicacionCorrecta: "Alineamos las comas y escribimos 0,48 como 0,480. Así, 0,625 + 0,480 = 1,105.",
+  },
+  {
+    id: "oa13-ind-f2-v3",
+    oaId: "oa13",
+    familyKey: "oa13-ind-f2",
+    variante: 3,
+    fuenteOficial: `${FUENTE_MINEDUC_U3} · OA13 (Sustracción de decimales en contexto)`,
+    enunciado: "Hay 3,275 litros de agua en un bidón. Por la mañana se usan 0,850 litros y por la tarde 0,925. ¿Cuánto queda?",
+    alternativas: [
+      { id: "A", texto: "2,425 L" },
+      { id: "B", texto: "2,350 L" },
+      { id: "C", texto: "1,500 L" },
+      { id: "D", texto: "1,775 L" },
+    ],
+    respuestaCorrecta: "C",
+    explicacionCorrecta: "Después del primer uso quedan 3,275 − 0,850 = 2,425 L. Luego, 2,425 − 0,925 = 1,500 L.",
+  },
+  {
+    id: "oa13-ind-f3-v3",
+    oaId: "oa13",
+    familyKey: "oa13-ind-f3",
+    variante: 3,
+    fuenteOficial: `${FUENTE_MINEDUC_U3} · OA13 (Resta de fracciones con distinto denominador)`,
+    enunciado: "Quedan 5/8 de una torta. Se sirve una porción que equivale a 1/4 de la torta entera. ¿Qué fracción de la torta queda?",
+    alternativas: [
+      { id: "A", texto: "1/8" },
+      { id: "B", texto: "1/4" },
+      { id: "C", texto: "1/2" },
+      { id: "D", texto: "3/8" },
+    ],
+    respuestaCorrecta: "D",
+    explicacionCorrecta: "Un cuarto de la torta entera equivale a 2/8. Restamos 5/8 − 2/8 = 3/8.",
+  },
+  {
+    id: "oa13-ind-f3-v4",
+    oaId: "oa13",
+    familyKey: "oa13-ind-f3",
+    variante: 4,
+    fuenteOficial: `${FUENTE_MINEDUC_U3} · OA13 (Suma de fracciones con distinto denominador)`,
+    enunciado: "Un equipo limpió 1/6 de un mural por la mañana. Por la tarde limpió otra parte, equivalente a 3/8 del mural completo. ¿Qué fracción limpió en total?",
+    alternativas: [
+      { id: "A", texto: "13/24" },
+      { id: "B", texto: "4/14" },
+      { id: "C", texto: "7/24" },
+      { id: "D", texto: "11/24" },
+    ],
+    respuestaCorrecta: "A",
+    explicacionCorrecta: "En veinticuatroavos tenemos 1/6 = 4/24 y 3/8 = 9/24. En total limpiaron 13/24.",
   },
 ] as const;
 

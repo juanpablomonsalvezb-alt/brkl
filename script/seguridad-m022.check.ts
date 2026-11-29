@@ -166,6 +166,7 @@ try {
   assert.equal(leccionAdmin.status, 200);
   assert.equal(leccionAdmin.json.progreso, null);
   assert.equal(/respuestaCorrecta|explicacionCorrecta|correct_option_id/.test(pilotoAdmin.text + leccionAdmin.text), false);
+  assert.equal((await reqHttp("GET", "/api/vortice/aula/lecciones/oa7/autonomia", "ficticio-admin")).status, 403);
 
   // ── 3. H-01: Cero filtración de pauta en GET y en respuestas incorrectas ──
   const pilotoGet = await reqHttp("GET", "/api/vortice/aula/piloto", "ficticio-estudiante");

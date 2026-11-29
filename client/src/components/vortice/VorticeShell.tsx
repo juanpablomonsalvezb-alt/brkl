@@ -14,6 +14,7 @@ import {
 } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 import { Link } from "wouter";
+import { Popover, PopoverContent, PopoverTrigger } from "@/components/ui/popover";
 import {
   Sheet,
   SheetContent,
@@ -87,6 +88,7 @@ export function VorticeShell({
   children,
 }: VorticeShellProps) {
   const [masAbierto, setMasAbierto] = useState(false);
+  const [cuentaAbierta, setCuentaAbierta] = useState(false);
   const esEstudiante = variante === "estudiante";
   const items = esEstudiante ? NAV_ESTUDIANTE : NAV_FAMILIA;
   const idsBarra = esEstudiante ? BARRA_ESTUDIANTE : items.map(({ id }) => id);
@@ -108,7 +110,26 @@ export function VorticeShell({
           <nav className="vx-flota-nav" aria-label="Secciones">
             {items.map((item) => <EnlaceNav key={item.id} item={item} activo={item.id === activo} />)}
           </nav>
-          <button type="button" className="vx-flota-yo" aria-haspopup="dialog" aria-label={`Mi cuenta y preferencias${nombre ? `, ${nombre}` : ""}`} onClick={() => setMasAbierto(true)}>{inicial}</button>
+          <Popover open={cuentaAbierta} onOpenChange={setCuentaAbierta}>
+            <PopoverTrigger asChild>
+              <button type="button" className="vx-flota-yo" aria-label={`Mi cuenta y preferencias${nombre ? `, ${nombre}` : ""}`}>{inicial}</button>
+            </PopoverTrigger>
+            <PopoverContent className="vx-editorial vx-cuenta" align="end" sideOffset={8} collisionPadding={12} aria-label="Mi cuenta">
+              <b className="vx-cuenta-nombre">{nombre ?? (esEstudiante ? "Estudiante" : "Apoderado")}</b>
+              <nav className="vx-cuenta-links" aria-label="Más secciones">
+                {itemsMas.map((item) => (
+                  <EnlaceNav key={item.id} item={item} activo={item.id === activo} alNavegar={() => setCuentaAbierta(false)} />
+                ))}
+                {salirHref && (
+                  <a className="vx-enlace-nav" href={salirHref}>
+                    <LogOut aria-hidden="true" size={20} />
+                    <span>Salir</span>
+                  </a>
+                )}
+              </nav>
+              {esEstudiante && <PreferenciasLectura />}
+            </PopoverContent>
+          </Popover>
         </header>
       )}
       <aside className="vx-side" aria-label="Menú principal">

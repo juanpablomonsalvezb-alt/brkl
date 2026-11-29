@@ -14,7 +14,7 @@ import {
   insertFunnelEventSchema, funnelEvents,
   insertTogetherHeartbeatSchema, togetherPresence, togetherRoomSchema,
   calendarConfigInputSchema, programCalendar, levels,
-  evaluationProgress,
+  evaluationProgress, userProfiles,
 } from "@shared/schema";
 import {
   cargarContinuacionesPendientes,
@@ -111,6 +111,7 @@ import {
   registrarComprobacionProceso,
   saveProgresoLeccion,
 } from "./aulaUniversal";
+import { cargarAutonomia, registrarAutonomia } from "./aulaAutonomia";
 import {
   diagnosticoRespuestasSchema,
   practicaAulaRespuestaSchema,
@@ -1064,7 +1065,7 @@ export async function registerRoutes(
       const userId = await exigirAccesoPiloto(req, res);
       if (!userId) return;
       const [lecciones, progreso] = await Promise.all([
-        obtenerLeccionesAulaDesdeDb(db, dbClient),
+        obtenerLeccionesAulaDesdeDb(db),
         getProgresoLecciones(db, userId),
       ]);
       res.json({ lecciones, progreso });
@@ -1079,7 +1080,7 @@ export async function registerRoutes(
       const userId = await exigirAccesoPiloto(req, res);
       if (!userId) return;
       const oaId = getStringParam(req.params.oaId);
-      const leccion = await obtenerLeccionAulaDesdeDb(db, oaId, dbClient);
+      const leccion = await obtenerLeccionAulaDesdeDb(db, oaId);
       if (!leccion) return res.status(404).json({ message: "Lección no encontrada" });
       const progreso = await getProgresoLeccion(db, userId, oaId);
       res.json({ leccion, progreso });
@@ -1175,6 +1176,31 @@ export async function registerRoutes(
       res.status(500).json({ message: "Failed to check comprehension" });
     }
   });
+
+  const responderAutonomia = async (req: any, res: any, guardar: boolean) => {
+    res.set("Cache-Control", "no-store");
+    try {
+      const userId = await exigirAccesoPiloto(req, res);
+      if (!userId) return;
+      const [perfil] = await db.select({ rol: userProfiles.role, evaluacion: userProfiles.evaluationProfile })
+        .from(userProfiles).where(eq(userProfiles.userId, userId)).limit(1);
+      if (perfil?.rol !== "student") {
+        return res.status(403).json({ message: "La comprobación está disponible para estudiantes matriculados." });
+      }
+      const contexto = { userId, oaId: getStringParam(req.params.oaId), perfil: perfil.evaluacion };
+      const resultado = guardar
+        ? await registrarAutonomia(dbClient, contexto, req.body, new Date())
+        : await cargarAutonomia(dbClient, contexto);
+      if (!resultado.ok) return res.status(resultado.status).json({ message: resultado.reason });
+      res.json(resultado.value);
+    } catch (error) {
+      console.error("Error en la comprobación de autonomía:", error);
+      res.status(500).json({ message: "No pudimos cargar o guardar la comprobación de autonomía." });
+    }
+  };
+  app.route("/api/vortice/aula/lecciones/:oaId/autonomia")
+    .get((req, res) => responderAutonomia(req, res, false))
+    .post((req, res) => responderAutonomia(req, res, true));
 
   // Planificador Adaptativo («Mi calendario», solo lectura, nunca modifica calendario oficial).
   const exigirEstudianteCalendario = async (req: any, res: any): Promise<string | null> => {
