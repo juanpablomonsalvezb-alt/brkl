@@ -24,3 +24,8 @@ video/intro/out/
 video/trailer/out/
 video/javiera/out/
 __pycache__/
+
+# Base local de desarrollo: puede contener datos de personas, nunca se versiona.
+db.sqlite
+db.sqlite-*
+*.db
