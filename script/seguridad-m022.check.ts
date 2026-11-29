@@ -31,6 +31,7 @@ const { users } = await import("../shared/models/auth");
 const { db, client } = await import("../server/db");
 const { migrar } = await import("../server/migrar");
 const { sembrarPilotoPractica } = await import("../server/sembrarPilotoPractica");
+const { sembrarLeccionesAulaUniversalSql } = await import("../server/aulaUniversalDb");
 const { weekStartOf } = await import("../shared/brujula");
 
 let server: ReturnType<typeof createServer> | null = null;
@@ -95,6 +96,7 @@ try {
   });
 
   await sembrarPilotoPractica(client as any, { levelSubjectId: "ls-mat-5b" });
+  await sembrarLeccionesAulaUniversalSql(client, { levelSubjectId: "ls-mat-5b" });
 
   const { registerRoutes } = await import("../server/routes");
   const app = express();
@@ -141,7 +143,7 @@ try {
 
   for (const [m, p, b] of rutasEstudianteMatriculado) {
     assert.equal((await reqHttp(m, p, undefined, b)).status, 401, `Anónimo 401 en ${m} ${p}`);
-    for (const rolNoAutorizado of ["ficticio-ajeno", "ficticio-apoderado", "ficticio-tutor", "ficticio-admin"]) {
+    for (const rolNoAutorizado of ["ficticio-ajeno", "ficticio-apoderado", "ficticio-tutor"]) {
       assert.equal(
         (await reqHttp(m, p, rolNoAutorizado, b)).status,
         403,
@@ -154,6 +156,17 @@ try {
       `ficticio-estudiante matriculado debe recibir 200 en ${m} ${p}`,
     );
   }
+
+  // El acceso administrativo al piloto se autorizó sin matrícula para revisar el catálogo.
+  const pilotoAdmin = await reqHttp("GET", "/api/vortice/aula/piloto", "ficticio-admin");
+  assert.equal(pilotoAdmin.status, 200);
+  assert.equal(pilotoAdmin.json.lecciones.length, 5);
+  assert.deepEqual(pilotoAdmin.json.progreso, {}, "Administración no recibe el progreso de un estudiante");
+  const leccionAdmin = await reqHttp("GET", "/api/vortice/aula/lecciones/oa7", "ficticio-admin");
+  assert.equal(leccionAdmin.status, 200);
+  assert.equal(leccionAdmin.json.progreso, null);
+  assert.equal(/respuestaCorrecta|explicacionCorrecta|correct_option_id/.test(pilotoAdmin.text + leccionAdmin.text), false);
+  assert.equal((await reqHttp("GET", "/api/vortice/aula/lecciones/oa7/autonomia", "ficticio-admin")).status, 403);
 
   // ── 3. H-01: Cero filtración de pauta en GET y en respuestas incorrectas ──
   const pilotoGet = await reqHttp("GET", "/api/vortice/aula/piloto", "ficticio-estudiante");

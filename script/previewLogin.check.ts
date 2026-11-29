@@ -28,12 +28,20 @@ assert.equal(run(preview, { ...ok, "x-preview-user": "ficticio-x; drop" }), null
 
 // Cookie firmada (navegador): válida solo con la firma del secreto y cuenta ficticia.
 const { createHmac } = await import("node:crypto");
-const firma = (u: string, s = secret) => createHmac("sha256", s).update(u).digest("hex");
+const firma = (contenido: string, s = secret) => createHmac("sha256", s).update(contenido).digest("hex");
 const conCookie = (valor: string) => run(preview, { cookie: `otra=1; brkl_preview=${encodeURIComponent(valor)}` });
-assert.equal(conCookie(`ficticio-tutor.${firma("ficticio-tutor")}`), "ficticio-tutor");
-assert.equal(conCookie(`ficticio-tutor.${firma("ficticio-tutor", "x".repeat(40))}`), null, "firma con otro secreto");
-assert.equal(conCookie(`ficticio-admin.${firma("ficticio-tutor")}`), null, "firma de otra cuenta");
-assert.equal(conCookie(`admin.${firma("admin")}`), null, "cuenta no ficticia");
-assert.equal(run({ VERCEL_ENV: "production", PREVIEW_TEST_LOGIN_SECRET: secret }, { cookie: `brkl_preview=ficticio-tutor.${firma("ficticio-tutor")}` }), "sin middleware");
+const ahora = Math.floor(Date.now() / 1000);
+const expira = ahora + 3600;
+const contenido = `ficticio-tutor.${expira}`;
+const vigente = `${contenido}.${firma(contenido)}`;
+assert.equal(conCookie(vigente), "ficticio-tutor");
+assert.equal(conCookie(`${contenido}.${firma(contenido, "x".repeat(40))}`), null, "firma con otro secreto");
+assert.equal(conCookie(`ficticio-admin.${expira}.${firma(contenido)}`), null, "firma de otra cuenta");
+assert.equal(conCookie(`admin.${expira}.${firma(`admin.${expira}`)}`), null, "cuenta no ficticia");
+const vencido = `ficticio-tutor.${ahora - 60}`;
+assert.equal(conCookie(`${vencido}.${firma(vencido)}`), null, "cookie vencida");
+assert.equal(conCookie(`ficticio-tutor.${expira + 60}.${firma(contenido)}`), null, "vigencia alterada");
+assert.equal(conCookie(`ficticio-tutor.${firma("ficticio-tutor")}`), null, "formato anterior sin vigencia");
+assert.equal(run({ VERCEL_ENV: "production", PREVIEW_TEST_LOGIN_SECRET: secret }, { cookie: `brkl_preview=${vigente}` }), "sin middleware");
 
 console.log("previewLogin: ok");
