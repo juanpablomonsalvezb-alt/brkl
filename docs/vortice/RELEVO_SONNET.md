@@ -5,6 +5,8 @@
 
 La propietaria pidió pausar el trabajo de Codex y continuar con Sonnet. Este documento registra el último estado verificado y el siguiente paso propuesto. La [memoria técnica](MEMORIA.md) conserva el contexto por área. Su nota que deja pendiente el candidato `1ae023a` quedó superada por la promoción descrita aquí. El `HANDOFF.md` de la raíz es histórico.
 
+> **Actualización del 29-nov, 18:40:** esta sección quedó superada. Producción volvió a `main` (`ebde43c`). **No publicar desde `vortice/h1b1-p0e-puro` ni desde `1ae023a` sin integrar antes `origin/main`.** Tampoco restaurar los despliegues listados abajo. Ver `MEMORIA.md`.
+
 ## Producción y punto de recuperación
 
 | Dato | Último estado comprobado |

@@ -17,6 +17,7 @@ Sirve para no releer lo que no cambió: `git diff --stat <commit> -- <rutas del 
 | interfaz | `client/src/pages/vortice/`, `client/src/components/vortice/`, `CoursePlayer.tsx`, `AcademicCopilot.tsx` | `819764b` (2026-11-26) | visto en pantalla con datos simulados; ver límites en `areas/interfaz.md` |
 
 ## Registro reciente
+- 2026-11-29: producción restaurada a `main` (`ebde43c`) tras comprobar que la publicación de Vórtice sin `main` había revertido el sitio. Pendiente integrar `main` antes de volver a publicar.
 - 2026-11-29: integrado lo publicado (`bcb7df2`) y commiteado por bloques el trabajo local: Aula y calendario (`9b69a45`), banco en borrador (`0f0380c`), revisión de OA 26 (`986b5ba`), recorrido de estudiante (`4d6274f`). Sin push ni publicación. Estado en `MEMORIA.md`.
 - 2026-11-26: UI-01 pasos 1, 2, 4, 5, 6 (solo «Lo que sé»), 7 y 8 (`945dd30` a `819764b`). Antes: `98c5f43` (preferencias de lectura), SEO del blog (`b9c36ea`, `5060b47`) y blueprint (`ca83df7`). Reemplaza el diseño de la fila `diseno-inicio`.
 - 2026-11-24: alertas de atraso cerradas (reglas puras `0367061`, cálculo y avisos `6686211`, lista del tutor `02a77ef`). Junie requirió `junie update` a 26.11.3 (la 26.11.2 ya no soportaba el modelo gratuito). Antes, entre el 2026-11-23 y hoy: rediseño del Inicio (`4724ac2` a `d8ccd25`), «Pedir ayuda» (`a50c4f9`) y bandeja del tutor (`fac7bb3`, `0d70807`). Ver `areas/tutoria-atencion.md`.

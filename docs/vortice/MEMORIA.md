@@ -4,7 +4,8 @@
 
 ## Estado al cierre del 2026-11-29
 
-- **En producción:** `1ae023a` (rama `codex/vortice-estabilizacion-piloto`, despliegue `dpl_CWPcnisPqbHrJixSe3HXJJPHyQMi`, autorizado por la propietaria). Detalle y punto de recuperación en `RELEVO_SONNET.md`.
+- **En producción:** `main` (`ebde43c`), restaurado el 29-nov a las 18:40 con Instant Rollback y la orden «PRODUCCION». Vórtice salió del sitio. Vercel no promueve solo nuevos despliegues hasta deshacer el rollback.
+- **Incidente:** `1ae023a` y los despliegues de Vórtice anteriores se publicaron sin los cambios de `main`: precios y plazo de matrícula antiguos, dos páginas en 404, y en el código sin la espera del envío de correos ni el respaldo de inscripción. **No publicar desde `vortice/h1b1-p0e-puro` ni desde `1ae023a` sin integrar antes `origin/main`.** El ensayo de unión dio 31 conflictos. Los puntos de recuperación anotados en `RELEVO_SONNET.md` no deben usarse.
 - **En `vortice/h1b1-p0e-puro`, local y sin push:** `9b69a45` (el Aula retoma el último tema y el calendario enlaza al correcto; sin publicar), `59e241b` (pruebas atrasadas y fecha de cobro), `bcb7df2` (integra `1ae023a`), `4d6274f` (recorrido de estudiante y relevo), `0f0380c` (banco como borrador), `986b5ba` (revisión de OA 26, solo desarrollo) y el commit de esta nota con la prueba de administración. Esto cierra el trabajo sin commitear que venía de antes.
 - **Banco:** frente a la versión anterior cambiaron enunciado, alternativas o clave 40 preguntas; 24 quedaron en `borrador` y 16 siguen como `validada` (OA 1, 3, 6, 17, 18 y 19). La revisión pedagógica de las 81 sigue abierta.
 - **Pruebas aparte de `check:vortice`** (con `NODE_ENV=test`): `vortice-admin-http.integration.ts` (`--solo-http`, o completa tras `npm run build`) y `vortice-recorrido-estudiante.integration.ts` (tras `npm run build`).
