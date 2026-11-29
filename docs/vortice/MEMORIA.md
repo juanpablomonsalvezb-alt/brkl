@@ -1,6 +1,26 @@
 # Memoria técnica viva de Vórtice
 
-**Actualizar al cerrar cada tarea importante. Es la única fuente del estado actual.** (El `HANDOFF.md` del 2026-11-21 es histórico.) Última actualización: 2026-11-26.
+**Actualizar al cerrar cada tarea importante. Es la única fuente del estado actual.** (El `HANDOFF.md` del 2026-11-21 es histórico.) Última actualización: 2026-11-29.
+
+## Estado al cierre del 2026-11-29
+
+- **En producción:** `1ae023a` (rama `codex/vortice-estabilizacion-piloto`, despliegue `dpl_CWPcnisPqbHrJixSe3HXJJPHyQMi`, autorizado por la propietaria). Detalle y punto de recuperación en `RELEVO_SONNET.md`.
+- **En `vortice/h1b1-p0e-puro`, local y sin push:** `9b69a45` (el Aula retoma el último tema y el calendario enlaza al correcto; sin publicar), `59e241b` (pruebas atrasadas y fecha de cobro), `bcb7df2` (integra `1ae023a`), `4d6274f` (recorrido de estudiante y relevo), `0f0380c` (banco como borrador), `986b5ba` (revisión de OA 26, solo desarrollo) y el commit de esta nota con la prueba de administración. Esto cierra el trabajo sin commitear que venía de antes.
+- **Banco:** frente a la versión anterior cambiaron enunciado, alternativas o clave 40 preguntas; 24 quedaron en `borrador` y 16 siguen como `validada` (OA 1, 3, 6, 17, 18 y 19). La revisión pedagógica de las 81 sigue abierta.
+- **Pruebas aparte de `check:vortice`** (con `NODE_ENV=test`): `vortice-admin-http.integration.ts` (`--solo-http`, o completa tras `npm run build`) y `vortice-recorrido-estudiante.integration.ts` (tras `npm run build`).
+- **Sin verificar:** recorrido con cuenta real en el dominio oficial; pantalla de revisión de OA 26 en navegador; `/security-review` sobre los commits de hoy.
+
+## Matemática 5.º Básico · 2026-11-29
+
+- La comprobación de autonomía del piloto de la Unidad 3 está publicada. Tiene diez ejercicios por tema y umbrales de siete aciertos para el recorrido regular y seis para el neurodivergente.
+- Banco restante en preparación. Se revisaron los enunciados y las claves de 81 preguntas y se ajustaron 21. El verificador compara enunciados, alternativas, claves y fuentes entre JSON y CSV. El estado `validada` del CSV refleja la clasificación técnica previa del banco. La revisión pedagógica final sigue abierta.
+- OA 6 incluye problemas de adición, sustracción y operaciones combinadas, con dinero y comprobación en calculadora. OA 26 tiene tablas y gráficos consultables desde la vista de revisión, incluida una barra por completar. Las 15 preguntas editadas quedan como `borrador`, sin validaciones heredadas. La columna final `estimulos` del CSV referencia los recursos de OA 26.
+- OA 4 usa dividendos de tres cifras y divisores de una cifra en sus nueve preguntas, con práctica inicial de dos cifras en el libreto. OA 19 usa milímetros, centímetros y metros, con problemas de conversión y comparación. Las nueve preguntas editadas de ambos objetivos quedan como `borrador`. La vista local reúne OA 4, OA 6, OA 19 y OA 26 para la revisión pedagógica.
+- El Aula incluye una revisión local de un ejercicio del OA 26 en `/vortice/aula/revision/oa26`, habilitada en desarrollo. Usa el banco de borradores, un gráfico de barras con tabla accesible y corrección de servidor con sesión y matrícula del piloto. La prueba no registra avance. La revisión pedagógica del ejercicio sigue pendiente.
+- La rama local `codex/vortice-autonomia-publicada` registra los 14 cambios de código del despliegue `dpl_HkZfz3z9FKWxwK3xjLxfEAZ1D2PH` en el commit `3f324ab0500a5dcb2dab3ada330a11d34c16f26c`. Cada archivo del commit se cotejó por SHA-1 contra el archivo subido a Vercel. La copia de publicación excluyó `db.sqlite`.
+- En local, las consultas de Aula leen el catálogo persistido y nunca siembran lecciones. El flujo explícito de preparación de Preview ya siembra el catálogo. Antes de desplegar el cambio, verificar en la base de destino que existe `universal_lessons`, que contiene las cinco lecciones y que la asignatura piloto tiene `delivery_mode = 'aula_universal'`.
+- Candidato local `2454bc11718f9c5a12a107353f9e5a729cc90a8c` en `codex/vortice-aula-solo-lectura`. Turso del entorno Production del proyecto `brkl` confirmó cinco lecciones con payload JSON válido y `delivery_mode = 'aula_universal'`, mediante transacción de solo lectura. Typecheck y build pasaron. La suite arrojó 89 de 92 scripts aprobados. Las tres fallas se reprodujeron en el commit publicado: fecha antigua en la página de reembolsos, fixture de cookie Preview con formato anterior y expectativa `403` para administración en el Aula cuando el código vigente responde `200`. Quedó incluido en `1ae023a`.
+- Candidato de estabilización `1ae023a8a7933889fad9ee1320ec14f31821b1aa` en `codex/vortice-estabilizacion-piloto`. Resuelve esas tres fallas al sincronizar el HTML de reembolsos con su fuente, actualizar la prueba de vigencia de la cookie Preview y comprobar el acceso administrativo autorizado a las lecciones y el rechazo en autonomía. Typecheck, build y los 92 scripts de `check:vortice` pasaron en la copia aislada. La propietaria autorizó su promoción y es la versión en producción.
 
 ## Estado
 - Verificado el 2026-11-22: `tsc` limpio y `check:vortice` en 0 tras fusionar T40; los 5 archivos protegidos intactos.
