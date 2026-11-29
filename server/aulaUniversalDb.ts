@@ -2,14 +2,13 @@
 // Migra las lecciones del piloto desde memoria (`aulaUniversalCatalogo.ts`) a la tabla
 // `universal_lessons` y marca `level_subjects.delivery_mode = 'aula_universal'` en las unidades migradas.
 // Nunca expone claves de respuesta (`respuestaCorrecta`) ni `explicacionCorrecta` al cliente.
-import { asc, eq, sql } from "drizzle-orm";
+import { asc, eq } from "drizzle-orm";
 import type { LibSQLDatabase } from "drizzle-orm/libsql";
 import type { Client } from "@libsql/client";
 import * as schema from "@shared/schema";
 import { universalLessons } from "@shared/schema";
 import type { LeccionUniversalPublica, PuertaAprendizaje } from "@shared/aulaUniversal";
 import { obtenerLeccionesPilotoPublicas } from "./aulaUniversalCatalogo";
-import { esEntornoEstrictoEsquema } from "./saludEsquema";
 import { DOMINIO_PILOTO_PRACTICA_ID } from "./sembrarPilotoPractica";
 
 export const VERSION_CATALOGO_AULA_PILOTO = 2;
@@ -118,64 +117,16 @@ export async function sembrarLeccionesAulaUniversalSql(
 
 export async function obtenerLeccionesAulaDesdeDb(
   db: LibSQLDatabase<typeof schema>,
-  c?: Pick<Client, "execute">,
 ): Promise<LeccionUniversalPublica[]> {
-  try {
-    let rows = await db.select().from(universalLessons).orderBy(asc(universalLessons.sortOrder));
-    if (rows.length === 0 && c) {
-      await sembrarLeccionesAulaUniversalSql(c);
-      rows = await db.select().from(universalLessons).orderBy(asc(universalLessons.sortOrder));
-    }
-    if (rows.length > 0) {
-      return rows.map((r) => normalizarPuertasPublicas(JSON.parse(r.payloadJson) as LeccionUniversalPublica));
-    }
-  } catch (err) {
-    const esTablaFaltante = /no such table/i.test((err as Error)?.message ?? "");
-    if (esTablaFaltante && c) {
-      await sembrarLeccionesAulaUniversalSql(c);
-      const rows = await db.select().from(universalLessons).orderBy(asc(universalLessons.sortOrder));
-      if (rows.length > 0) {
-        return rows.map((r) => normalizarPuertasPublicas(JSON.parse(r.payloadJson) as LeccionUniversalPublica));
-      }
-    }
-    if (esEntornoEstrictoEsquema() || !esTablaFaltante) {
-      throw err;
-    }
-  }
-  return obtenerLeccionesPilotoPublicas().map(normalizarPuertasPublicas);
+  const rows = await db.select().from(universalLessons).orderBy(asc(universalLessons.sortOrder));
+  return rows.map((r) => normalizarPuertasPublicas(JSON.parse(r.payloadJson) as LeccionUniversalPublica));
 }
 
 export async function obtenerLeccionAulaDesdeDb(
   db: LibSQLDatabase<typeof schema>,
   oaId: string,
-  c?: Pick<Client, "execute">,
 ): Promise<LeccionUniversalPublica | null> {
   const norm = oaId.trim().toLowerCase();
-  try {
-    const [row] = await db.select().from(universalLessons).where(eq(universalLessons.oaId, norm));
-    if (row) {
-      return normalizarPuertasPublicas(JSON.parse(row.payloadJson) as LeccionUniversalPublica);
-    }
-    if (c) {
-      const total = await db.select({ n: sql<number>`count(*)` }).from(universalLessons);
-      if (Number(total[0]?.n ?? 0) === 0) {
-        await sembrarLeccionesAulaUniversalSql(c);
-        const [seeded] = await db.select().from(universalLessons).where(eq(universalLessons.oaId, norm));
-        if (seeded) return normalizarPuertasPublicas(JSON.parse(seeded.payloadJson) as LeccionUniversalPublica);
-      }
-    }
-    return null;
-  } catch (err) {
-    const esTablaFaltante = /no such table/i.test((err as Error)?.message ?? "");
-    if (esTablaFaltante && c) {
-      await sembrarLeccionesAulaUniversalSql(c);
-      const [seeded] = await db.select().from(universalLessons).where(eq(universalLessons.oaId, norm));
-      if (seeded) return normalizarPuertasPublicas(JSON.parse(seeded.payloadJson) as LeccionUniversalPublica);
-    }
-    if (esEntornoEstrictoEsquema() || !esTablaFaltante) {
-      throw err;
-    }
-  }
-  const fallback = obtenerLeccionesPilotoPublicas().find((l) => l.oaId === norm);
-  return fallback ? normalizarPuertasPublicas(fallback) : null;
+  const [row] = await db.select().from(universalLessons).where(eq(universalLessons.oaId, norm));
+  return row ? normalizarPuertasPublicas(JSON.parse(row.payloadJson) as LeccionUniversalPublica) : null;
 }

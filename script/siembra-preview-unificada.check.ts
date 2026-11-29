@@ -83,7 +83,7 @@ try {
   });
   assert.deepEqual(clave2, clave1);
 
-  // Verificar un único dominio publicado y que práctica (25) + evaluación (45) comparten exactamente los mismos 5 item_id.
+  // Verificar que práctica y evaluación comparten un único dominio y los mismos cinco contenidos.
   const doms = await x("SELECT id, level_subject_id FROM knowledge_domains");
   assert.equal(doms.rows.length, 1);
   assert.equal(String(doms.rows[0].id), DOMINIO_PILOTO_PRACTICA_ID);
@@ -99,12 +99,23 @@ try {
   assert.deepEqual(evalItems, pracItems, "Práctica y Evaluación E2 deben compartir los mismos 5 item_id");
 
   const conteos = (await x("SELECT (SELECT COUNT(*) FROM question_versions WHERE bank = 'practica') AS qp, (SELECT COUNT(*) FROM question_versions WHERE bank = 'evaluacion') AS qe")).rows[0];
-  // 25 del aula + 30 del banco independiente de práctica (M-R04) = 55 en `bank = 'practica'`; 45 en `bank = 'evaluacion'`.
-  assert.equal(Number(conteos.qp), 55);
+  // 25 del Aula y 50 del banco independiente.
+  assert.equal(Number(conteos.qp), 75);
   assert.equal(Number(conteos.qe), 45);
 
-  // Separación estricta de bancos (M-R04 + M-R06): cero solapamiento de IDs o enunciados entre
-  // TODOS los 55 ítems de `bank = 'practica'` (25 aula depurados + 30 independientes) y los 45 de `bank = 'evaluacion'`.
+  const independientes = await x(
+    `SELECT item_id, COUNT(*) AS total, COUNT(DISTINCT family_id) AS familias
+     FROM question_versions
+     WHERE bank = 'practica' AND id GLOB 'qv-prac-*-ind-*'
+     GROUP BY item_id ORDER BY item_id`,
+  );
+  assert.deepEqual(
+    independientes.rows.map((r) => [String(r.item_id), Number(r.total), Number(r.familias)]),
+    pracItems.map((id) => [id, 10, 3]),
+    "Cada OA tiene diez ejercicios independientes en sus tres familias existentes",
+  );
+
+  // Separación estricta de bancos: cero solapamiento de IDs o enunciados entre práctica y E2.
   const solapeTotal = (
     await x(
       `SELECT COUNT(*) AS n
@@ -113,7 +124,7 @@ try {
        WHERE p.bank = 'practica'`,
     )
   ).rows[0];
-  assert.equal(Number(solapeTotal.n), 0, "Cero solapamiento de IDs o enunciados entre práctica (55) y evaluación (45)");
+  assert.equal(Number(solapeTotal.n), 0, "Cero solapamiento de IDs o enunciados entre práctica y evaluación");
 
   // Política vigente con D1 (`k6_separation: "dia"`).
   const polRow = (await x("SELECT rules_json FROM mastery_policies WHERE status = 'aprobada' ORDER BY version DESC LIMIT 1")).rows[0];

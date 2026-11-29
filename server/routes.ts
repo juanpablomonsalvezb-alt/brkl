@@ -1065,7 +1065,7 @@ export async function registerRoutes(
       const userId = await exigirAccesoPiloto(req, res);
       if (!userId) return;
       const [lecciones, progreso] = await Promise.all([
-        obtenerLeccionesAulaDesdeDb(db, dbClient),
+        obtenerLeccionesAulaDesdeDb(db),
         getProgresoLecciones(db, userId),
       ]);
       res.json({ lecciones, progreso });
@@ -1080,7 +1080,7 @@ export async function registerRoutes(
       const userId = await exigirAccesoPiloto(req, res);
       if (!userId) return;
       const oaId = getStringParam(req.params.oaId);
-      const leccion = await obtenerLeccionAulaDesdeDb(db, oaId, dbClient);
+      const leccion = await obtenerLeccionAulaDesdeDb(db, oaId);
       if (!leccion) return res.status(404).json({ message: "Lección no encontrada" });
       const progreso = await getProgresoLeccion(db, userId, oaId);
       res.json({ leccion, progreso });

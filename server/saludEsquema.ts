@@ -8,7 +8,7 @@ export function esEntornoEstrictoEsquema(env: NodeJS.ProcessEnv = process.env): 
 }
 
 export const TABLAS_NUCLEO_VORTICE = [
-  "sessions", "users", "user_profiles", "enrollments", "lesson_study_progress", "aula_autonomia_intentos",
+  "sessions", "users", "user_profiles", "enrollments", "lesson_study_progress", "universal_lessons", "aula_autonomia_intentos",
   "knowledge_domains", "knowledge_domain_versions", "knowledge_items", "question_versions",
   "practice_sessions", "evaluation_processes", "evaluation_instances", "evaluation_attempts",
 ] as const;
