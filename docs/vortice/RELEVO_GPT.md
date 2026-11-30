@@ -2,7 +2,7 @@
 
 **Fecha:** 29 de noviembre de 2026, cierre de la jornada.
 **Escrito por:** Claude (sesión del 29-nov), para que otro modelo continúe sin perder contexto.
-**Repositorio:** `juanpablomonsalvezb-alt/brkl` (público). Copia de trabajo principal: `~/Downloads/brkl-motor`.
+**Repositorio:** `juanpablomonsalvezb-alt/brkl` (público). Carpeta con esta rama: `~/Downloads/brkl-vortice-gpt` (`~/Downloads/brkl-motor` tiene la rama anterior `vortice/h1b1-p0e-puro`).
 
 Leer primero `CLAUDE.md` de la raíz (reglas que mandan) y después este documento. `RELEVO_SONNET.md` y `MEMORIA.md` tienen contexto anterior; este documento manda sobre ellos donde difieran.
 
@@ -57,7 +57,7 @@ Es la rama candidata para publicar Vórtice. Contiene todo `main` al día más V
 | `10c599e` | Segunda unión con `main` (PR 12 a 15). Login de Google mal configurado ya no tumba el sitio (prueba `login-incompleto`). `together_presence.email` se conserva (NOT NULL en producción). «Portal Alumno» lleva a `/#inscripcion` mientras no haya login. Sin planes PAES. |
 | `a511117` | Cuentas creadas antes de Google pueden volver a entrar (identidad en `provider = "google:<sub>"`). Quien sale de `ADMIN_EMAILS` pierde el rol admin al arrancar y en cada ingreso (prueba `login-cuenta-previa`). |
 
-Verificación en `10c599e`: `tsc` 0, `build` 0, 94 pruebas y los dos recorridos (`vortice-recorrido-estudiante`, `vortice-admin-http`) pasan. En `a511117` se repitió la batería: 94 de 95 pasaron, el fallo era `google-auth.check.ts` esperando el valor antiguo de `provider`; se corrigió en el mismo commit y pasa, pero la batería completa no se volvió a correr entera después.
+Verificación en `10c599e`: `tsc` 0, `build` 0, 94 pruebas y los dos recorridos (`vortice-recorrido-estudiante`, `vortice-admin-http`) pasan. En `a511117` se repitió la batería: 94 de 95 pasaron, el fallo era `google-auth.check.ts` esperando el valor antiguo de `provider`; se corrigió en el mismo commit. Batería final sobre `3e69c57`: 95 pruebas y el recorrido de estudiante pasan.
 
 Rama `vortice/h1b1-p0e-puro` (`e3abb59`): rama de trabajo anterior, limpia, ya contenida en `vortice/integra-main`.
 
@@ -98,4 +98,4 @@ env -u TURSO_DATABASE_URL -u TURSO_AUTH_TOKEN NODE_ENV=test node --import tsx sc
 
 ## 8. Mensaje de arranque sugerido
 
-«Lee `CLAUDE.md` y `docs/vortice/RELEVO_GPT.md` en la rama local `vortice/integra-main` de `~/Downloads/brkl-motor`. Corre la batería completa de pruebas y confirma que todo pasa. Luego pregúntame cuántos intentos por día permito en la entrega antigua de evaluaciones antes de seguir con la sección 5. No publiques nada sin que escriba PRODUCCION.»
+«Lee `CLAUDE.md` y `docs/vortice/RELEVO_GPT.md` en `~/Downloads/brkl-vortice-gpt` (rama local `vortice/integra-main`). Corre la batería completa de pruebas y confirma que todo pasa. Luego pregúntame cuántos intentos por día permito en la entrega antigua de evaluaciones antes de seguir con la sección 5. No publiques nada sin que escriba PRODUCCION.»
