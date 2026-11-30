@@ -16,6 +16,10 @@ export const CONFIG_POR_DEFECTO: CalendarConfig = {
   programStartDate: midnightIn(CHILE_TZ, ymdIn(undefined, DEFAULT_CONFIG.programStartDate)),
 };
 
+// Año académico de una configuración: el de su fecha de inicio en Chile.
+export const anioAcademico = (config: CalendarConfig): number =>
+  Number(ymdIn(CHILE_TZ, config.programStartDate).slice(0, 4));
+
 export function rowToCalendarConfig(row: ProgramCalendar): CalendarConfig {
   return {
     programStartDate: row.startDate,

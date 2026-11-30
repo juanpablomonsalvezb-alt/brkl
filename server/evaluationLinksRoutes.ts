@@ -5,6 +5,7 @@ import { eq, and } from "drizzle-orm";
 import { checkModuleAccess, hasActiveEnrollment } from "./vortice";
 import { resolveCalendarConfigForLevelSubject } from "./calendarConfig";
 import { CHILE_TZ, isEvaluationAvailable, midnightIn } from "./calendarUtils";
+import { diaLiberacion } from "@shared/fechaLiberacion";
 
 type EvaluationLink = typeof evaluationLinks.$inferSelect;
 
@@ -78,21 +79,6 @@ export function registerEvaluationLinksRoutes(app: Express) {
     }
   });
 
-  // Helper function to calculate release dates
-  function calculateReleaseDate(moduleNumber: number, evaluationNumber: number): Date {
-    const moduleDurationWeeks = 2;
-    
-    // Calculate module start (accounting for eval weeks after modules 7 and 15)
-    let weeksOffset = (moduleNumber - 1) * moduleDurationWeeks;
-    if (moduleNumber > 7) weeksOffset += 1; // Add eval week after module 7
-    if (moduleNumber > 15) weeksOffset += 1; // Add eval week after module 15
-    
-    // Semana 1 miércoles y viernes (días 2 y 4 del módulo), semana 2 miércoles y viernes (9 y 11).
-    const dia = [2, 4, 9][evaluationNumber - 1] ?? 11;
-    // Fecha civil del programa (inicio lunes 9 de marzo de 2026), a medianoche de Chile.
-    return midnightIn(CHILE_TZ, new Date(Date.UTC(2026, 2, 9 + weeksOffset * 7 + dia)).toISOString().slice(0, 10));
-  }
-
   // POST: Guardar múltiples links de evaluación
   app.post("/api/evaluation-links", async (req: Request, res: Response) => {
     try {
@@ -110,7 +96,7 @@ export function registerEvaluationLinksRoutes(app: Express) {
         }
         
         // Calculate and add release date
-        const releaseDate = calculateReleaseDate(link.moduleNumber, link.evaluationNumber);
+        const releaseDate = midnightIn(CHILE_TZ, diaLiberacion(link.moduleNumber, link.evaluationNumber));
         
         return {
           ...result.data,

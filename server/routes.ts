@@ -86,7 +86,7 @@ import {
 } from "./calendarUtils";
 import { ventanaIntentoDiario } from "./intentoDiarioEvaluacion";
 import {
-  resolveCalendarConfig, resolveCalendarConfigForLevelSubject, rowToCalendarInput, calendarInputToRow,
+  anioAcademico, resolveCalendarConfig, resolveCalendarConfigForLevelSubject, rowToCalendarInput, calendarInputToRow,
 } from "./calendarConfig";
 import mammoth from "mammoth";
 import multer from "multer";
@@ -2009,6 +2009,7 @@ h1{font-size:2rem;line-height:1.2}a{color:#173a83}
 
       res.json({
         levelSubjectId,
+        academicYear: anioAcademico(config),
         modules: modulesWithDetails,
         summary: getCalendarSummary(config),
       });
