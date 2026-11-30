@@ -20,6 +20,13 @@ for (const nombre of ["GOOGLE_CLIENT_ID", "GOOGLE_CLIENT_SECRET", "REPLIT_DEPLOY
   delete process.env[nombre];
 }
 
+// Promise.withResolvers no existe en Node 20.
+const conResolver = () => {
+  let resolve!: () => void;
+  const promise = new Promise<void>(r => { resolve = r; });
+  return { promise, resolve };
+};
+
 const fetchLocal = globalThis.fetch;
 const correos: Array<{ to: string[]; subject: string; html: string }> = [];
 let bloqueos = new Map<string, Promise<void>>();
@@ -54,7 +61,7 @@ try {
 
   const comprobarEspera = async (primero: string) => {
     const destinatarios = [email, "admisiones@example.test"];
-    const barreras = new Map(destinatarios.map(to => [to, Promise.withResolvers<void>()]));
+    const barreras = new Map(destinatarios.map(to => [to, conResolver()]));
     bloqueos = new Map([...barreras].map(([to, barrera]) => [to, barrera.promise]));
     const antes = correos.length;
     const respuesta = post();
