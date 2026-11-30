@@ -6,7 +6,7 @@
 -- NO APLICADA EN NINGUNA BASE. Aplicar en producción requiere autorización explícita y respaldo previo.
 -- Supone que producción coincide con shared/schema.ts de main (creada con db:push); verificarlo antes.
 -- program_calendar: el INSERT fue corregido a mano (el generado leía columnas que la tabla antigua no tiene).
--- together_presence.email se conserva (NOT NULL en producción) y siempre queda vacío: el servidor nunca guarda un correo.
+-- together_presence.email se conserva (en producción es TEXT y admite NULL) y siempre queda vacío: el servidor nunca guarda un correo.
 
 CREATE TABLE `brujula_weeks` (
 	`id` text PRIMARY KEY NOT NULL,

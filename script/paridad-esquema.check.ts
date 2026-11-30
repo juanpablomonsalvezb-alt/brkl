@@ -80,8 +80,14 @@ try {
           \`updated_at\` integer
         )`);
       }
+      if (entorno === "production") {
+        // En producción together_presence.email es TEXT y admite NULL.
+        await c.execute("ALTER TABLE together_presence DROP COLUMN email");
+        await c.execute("ALTER TABLE together_presence ADD email text");
+        await c.execute("INSERT INTO together_presence (client_id, display_name, last_seen, email) VALUES ('p-1', 'F', 1, NULL)");
+      }
       await c.execute("INSERT INTO levels (id, name, program_type) VALUES ('5b', '5° Básico', 'menores')");
-      await c.execute(`INSERT INTO program_calendar (${CAL}) VALUES ('cal-1', 2027, '5b', 1804464000, 3, 14, '[]', '[]', '["2027-05-21"]', 1700000000000, 1800000000)`);
+      await c.execute(`INSERT INTO program_calendar (${CAL}) VALUES ('cal-1', 2027, '5b', 1804464000, 3, 14, '[]', '[]', '["2027-05-21"]', 1700000000, 1800000000)`);
       await c.execute("INSERT INTO reservations (id, full_name, rut, email, phone, date_of_birth, program_type) VALUES ('r-1', 'Ficticia', '1-9', 'f@example.test', '0', '2012-01-01', 'focus')");
       const calAntes = JSON.stringify(await q(c, `SELECT ${CAL} FROM program_calendar`));
 
@@ -97,7 +103,12 @@ try {
       assert.deepEqual(await listarDdlPendiente(c), [], `${entorno}: no queda DDL pendiente`);
 
       for (const t of await tablas(modelo.client)) {
-        assert.deepEqual(await columnas(c, t), await columnas(modelo.client, t), `${entorno}: columnas de ${t}`);
+        let esperadas = await columnas(modelo.client, t);
+        // Diferencia conocida y conservada: no se reconstruye la tabla para exigir NOT NULL.
+        if (entorno === "production" && t === "together_presence") {
+          esperadas = esperadas.map((x) => (x.startsWith("email ") ? "email text notnull=0 pk=0 default=null" : x)).sort();
+        }
+        assert.deepEqual(await columnas(c, t), esperadas, `${entorno}: columnas de ${t}`);
         const reales = await indices(c, t);
         for (const i of await indices(modelo.client, t)) assert.ok(reales.includes(i), `${entorno}: falta el índice ${i} en ${t}`);
       }
@@ -106,6 +117,32 @@ try {
       assert.equal((await q(c, "PRAGMA foreign_key_check")).length, 0, `${entorno}: 0 FK rotas`);
       assert.equal((await verificarDeriva(c)).ok, true);
       await c.execute("INSERT INTO program_calendar (id, academic_year, level_id, start_date) VALUES ('cal-todos', 2027, NULL, 1)");
+    } finally {
+      await b.cerrar();
+    }
+  }
+
+  // Duplicadas o huérfanas: se informa y la base queda intacta, en seco y al aplicar.
+  const CASOS = [
+    { nombre: "duplicadas", filas: ["('a', 2027, '5b', 1)", "('b', 2027, '5b', 2)"], error: /año 2027 nivel 5b: 2 filas/ },
+    { nombre: "huérfanas", filas: ["('a', 2027, 'no-existe', 1)"], error: /sin referencia en levels/ },
+  ];
+  for (const caso of CASOS) {
+    const b = baseArchivo();
+    const c = b.client;
+    try {
+      // Sin registro de migraciones: cualquier escritura se notaría.
+      for (const s of ddl) await c.execute(s);
+      await c.execute("DROP INDEX program_calendar_year_level_unique");
+      await c.execute("INSERT INTO levels (id, name, program_type) VALUES ('5b', '5° Básico', 'menores')");
+      await c.execute("PRAGMA foreign_keys = OFF");
+      for (const f of caso.filas) await c.execute(`INSERT INTO program_calendar (id, academic_year, level_id, start_date) VALUES ${f}`);
+      await c.execute("PRAGMA foreign_keys = ON");
+      const estado = async () => (await foto(c)) + JSON.stringify(await q(c, "SELECT * FROM program_calendar ORDER BY id"));
+      const antes = await estado();
+      await assert.rejects(listarDdlPendiente(c), caso.error, `${caso.nombre}: en seco`);
+      await assert.rejects(aplicarMigracionesUnificadas(c), caso.error, `${caso.nombre}: al aplicar`);
+      assert.equal(await estado(), antes, `${caso.nombre}: la base queda intacta`);
     } finally {
       await b.cerrar();
     }
