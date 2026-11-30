@@ -430,7 +430,7 @@ export async function registerRoutes(
     const parsed = consultaSchema.safeParse(req.body);
     if (!parsed.success) return res.status(400).json({ message: "Revisa los datos de tu consulta" });
     // La consulta solo llega por correo: si se supera el tope se dice, no se descarta en silencio.
-    if (!(await permitido(dbClient, LIMITES.aviso, parsed.data.email))) {
+    if (!(await permitido(dbClient, LIMITES.consulta, parsed.data.email))) {
       return res.status(429).json({ message: "Ya recibimos varias consultas tuyas hoy. Escríbenos a admisiones@barkleyinstituto.cl" });
     }
     const enviada = await notifyByEmail("Nueva CONSULTA en Barkley (no es una inscripción)", {

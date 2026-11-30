@@ -416,7 +416,7 @@ function InscripcionForm() {
     setSt("loading"); setErr("");
     try {
       const res = await fetch("/api/waitlist", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ email, name: name||undefined, levelInterest: level||undefined, learningProfileInterest: learningProfile||undefined, cohortYear: "2027" }) });
-      const d = await res.json();
+      const d = await res.json().catch(() => ({}));
       if (!res.ok) { setErr(d.message||"Error"); setSt("error"); return; }
       setSt(d.alreadySubscribed ? "duplicate" : "success");
       medir("envia_formulario");

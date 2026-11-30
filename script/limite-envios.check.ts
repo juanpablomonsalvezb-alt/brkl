@@ -10,9 +10,18 @@ import express from "express";
 import { generateSQLiteDrizzleJson, generateSQLiteMigration } from "drizzle-kit/api";
 import * as schema from "../shared/schema";
 import { DIR_MIGRACIONES, asegurarIntegridad, migrar } from "../server/migrar";
-import { LIMITES, permitido } from "../server/limiteEnvios";
+import { LIMITES, permitido, sujetoIp } from "../server/limiteEnvios";
 import { verificarSaludEsquemaVortice } from "../server/saludEsquema";
 import { baseArchivo } from "./lib/basePrueba";
+
+// IPv6 por prefijo /64; IPv4 y mapeadas quedan como IPv4.
+assert.equal(sujetoIp("2001:db8:1:2:aaaa::1"), sujetoIp("2001:0DB8:0001:0002:ffff:ffff:ffff:ffff"));
+assert.equal(sujetoIp("2001:db8:1:2::9"), "2001:db8:1:2::/64");
+assert.notEqual(sujetoIp("2001:db8:1:3::1"), sujetoIp("2001:db8:1:2::1"));
+assert.equal(sujetoIp("fe80::1%en0"), "fe80:0:0:0::/64");
+assert.equal(sujetoIp("::1"), "0:0:0:0::/64");
+for (const ip of ["203.0.113.7", "::ffff:203.0.113.7", "::FFFF:cb00:7107"]) assert.equal(sujetoIp(ip), "203.0.113.7", ip);
+assert.equal(sujetoIp(""), "");
 
 const avisos: string[] = [];
 const warn = console.warn;
@@ -105,10 +114,15 @@ try {
   assert.equal(correos.filter((m) => m.to.includes(inscripcion.email)).length, 1);
   assert.equal(correos.filter((m) => m.to.includes("admisiones@example.test")).length, 3);
 
-  for (let i = 0; i < 3; i++) assert.equal((await post("/api/consultas", consulta, "10.0.0.2")).status, 201);
-  const cuarta = await post("/api/consultas", consulta, "10.0.0.2");
-  assert.equal(cuarta.status, 429);
-  assert.match((await cuarta.json()).message, /admisiones@barkleyinstituto\.cl/);
+  // Las consultas tienen su propio cupo (5 al día): no las agotan los avisos de inscripción del mismo correo.
+  const mismaFamilia = { ...consulta, email: inscripcion.email };
+  for (let i = 0; i < 5; i++) assert.equal((await post("/api/consultas", mismaFamilia, "10.0.0.2")).status, 201);
+  const sexta = await post("/api/consultas", mismaFamilia, "10.0.0.2");
+  assert.equal(sexta.status, 429);
+  assert.match((await sexta.json()).message, /admisiones@barkleyinstituto\.cl/);
+  // Y por /64: otra dirección del mismo prefijo comparte el cupo por IP.
+  for (let i = 0; i < 20; i++) assert.equal((await post("/api/waitlist", { email: "mal" }, `2001:db8:9:9::${i + 1}`)).status, 400);
+  assert.equal((await post("/api/waitlist", { email: "mal" }, "2001:db8:9:9:ffff::1")).status, 429);
 
   // 20 por hora y por IP, compartidos entre los formularios.
   for (let i = 0; i < 20; i++) assert.equal((await post("/api/waitlist", { email: "mal" }, "10.0.0.3")).status, 400);

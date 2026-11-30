@@ -1,6 +1,7 @@
 // Límite de envíos de los formularios públicos (tabla limite_envios, migración 0008).
 // Falla abierto: sin secreto, sin tabla o sin base, se deja pasar y se avisa en el log. Nunca tumba el sitio.
 import { createHmac } from "node:crypto";
+import { isIPv6 } from "node:net";
 import type { Client } from "@libsql/client";
 import type { RequestHandler } from "express";
 
@@ -11,6 +12,7 @@ export const LIMITES = {
   chat: { ambito: "chat", max: 40, ventanaSeg: 600 }, // por IP
   confirmacion: { ambito: "confirmacion", max: 1, ventanaSeg: 86_400 }, // por correo del interesado
   aviso: { ambito: "aviso", max: 3, ventanaSeg: 86_400 }, // por correo del interesado
+  consulta: { ambito: "consulta", max: 5, ventanaSeg: 86_400 }, // por correo; no gasta el cupo de avisos
 } satisfies Record<string, Limite>;
 
 export const MENSAJE_LIMITE = "Recibimos demasiados envíos desde tu conexión. Espera un momento e intenta de nuevo.";
@@ -50,10 +52,21 @@ export async function permitido(
   }
 }
 
+// En IPv6 cada conexión tiene todo un /64: se cuenta el prefijo. IPv4 y ::ffff: mapeadas, la dirección IPv4.
+export function sujetoIp(ip: string): string {
+  const sinZona = ip.split("%")[0];
+  if (!isIPv6(sinZona)) return sinZona;
+  const [izq, der] = new URL(`http://[${sinZona}]`).hostname.slice(1, -1) // forma canónica, solo hexadecimal
+    .split("::").map((parte) => (parte ? parte.split(":").map((g) => parseInt(g, 16)) : []));
+  const g = der ? [...izq, ...Array(8 - izq.length - der.length).fill(0), ...der] : izq;
+  if (g[5] === 0xffff && g.slice(0, 5).every((x) => x === 0)) return [g[6] >> 8, g[6] & 255, g[7] >> 8, g[7] & 255].join(".");
+  return `${g.slice(0, 4).map((x) => x.toString(16)).join(":")}::/64`;
+}
+
 // 429 por IP. `response` repite el texto porque el chat muestra ese campo.
 export function limitarPorIp(c: Pick<Client, "batch">, limite: Limite): RequestHandler {
   return async (req, res, next) => {
-    if (await permitido(c, limite, req.ip ?? "")) return next();
+    if (await permitido(c, limite, sujetoIp(req.ip ?? ""))) return next();
     res.status(429).json({ message: MENSAJE_LIMITE, response: MENSAJE_LIMITE });
   };
 }

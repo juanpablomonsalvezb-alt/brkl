@@ -48,5 +48,7 @@ for (const ruta of Object.keys(ESTATICOS_CON_VIGENCIA)) {
   assert.ok(rewrites.some((r) => r.source.replace("{/}?", "") === ruta && r.destination === "/api/handler.js"), `rewrite de ${ruta}`);
 }
 assert.match(readFileSync("script/build.ts", "utf8"), /process\.env\.VERCEL\) \{\s+for \(const archivo of Object\.values\(ESTATICOS_CON_VIGENCIA\)\) await rm\(`dist\/public\/\$\{archivo\}`\);/);
+// El shell app.html es estático: el build le quita el plazo.
+assert.match(readFileSync("script/build.ts", "utf8"), /\.replace\(\/ \\\(gratis hasta el 31 de diciembre\\\)\/g, ""\)/);
 console.log("matricula-gratis: ok");
 process.exit(0);
