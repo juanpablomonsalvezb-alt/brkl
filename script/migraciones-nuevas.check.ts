@@ -123,6 +123,7 @@ try {
     "0005_evaluacion.sql",
     "0006_reapertura_administrativa.sql",
     "0007_aula_autonomia.sql",
+    "0008_limite_envios.sql",
   ]);
   assert.equal((await verificarDeriva(cMain)).ok, true);
   assert.deepEqual((await migrar(cMain, "migrations/vortice")).aplicadas, []);

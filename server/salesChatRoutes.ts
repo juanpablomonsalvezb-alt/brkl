@@ -1,7 +1,8 @@
 import { PRECIOS } from "../shared/precios";
 import type { Express, Request, Response } from "express";
 import { eq } from "drizzle-orm";
-import { db } from "./db";
+import { client as dbClient, db } from "./db";
+import { LIMITES, limitarPorIp, permitido } from "./limiteEnvios";
 import { insertWaitlistSchema, waitlistSignups } from "@shared/schema";
 import { notifyByEmail, sendConfirmationEmail } from "./notify";
 
@@ -186,18 +187,22 @@ async function registrarInteresadoDesdeChat(args: { nombre?: string; email?: str
   if (!yaInscrito) {
     await db.insert(waitlistSignups).values(parsed.data);
   }
-  const aviso = notifyByEmail(yaInscrito ? "Reinscripción vía chatbot (correo ya registrado)" : "Nuevo interesado vía chatbot", {
+  const [puedeAvisar, puedeConfirmar] = await Promise.all([
+    permitido(dbClient, LIMITES.aviso, parsed.data.email),
+    permitido(dbClient, LIMITES.confirmacion, parsed.data.email),
+  ]);
+  const aviso = puedeAvisar && notifyByEmail(yaInscrito ? "Reinscripción vía chatbot (correo ya registrado)" : "Nuevo interesado vía chatbot", {
     Nombre: parsed.data.name,
     Correo: parsed.data.email,
     Nivel: parsed.data.levelInterest,
     Origen: "Chatbot del sitio",
   });
-  await Promise.all([aviso, sendConfirmationEmail(parsed.data.email, parsed.data.name || "")]);
+  await Promise.all([aviso, puedeConfirmar && sendConfirmationEmail(parsed.data.email, parsed.data.name || "")]);
   return { ok: true, alreadySubscribed: yaInscrito };
 }
 
 export function registerSalesChatRoutes(app: Express) {
-  app.post("/api/chat/sales", async (req: Request, res: Response) => {
+  app.post("/api/chat/sales", limitarPorIp(dbClient, LIMITES.chat), async (req: Request, res: Response) => {
     try {
       const { message, history } = req.body as { message?: unknown; history?: unknown };
 
