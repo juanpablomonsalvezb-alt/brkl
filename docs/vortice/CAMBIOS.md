@@ -17,6 +17,7 @@ Sirve para no releer lo que no cambió: `git diff --stat <commit> -- <rutas del 
 | interfaz | `client/src/pages/vortice/`, `client/src/components/vortice/`, `CoursePlayer.tsx`, `AcademicCopilot.tsx` | `819764b` (2026-11-26) | visto en pantalla con datos simulados; ver límites en `areas/interfaz.md` |
 
 ## Registro reciente
+- 2026-11-30: Vórtice en producción (`main` `ec620c3`, PR 16). En `mejoras/dic`, local y sin revisión del arquitecto: límite de envíos (`0008`), matrícula gratis con vencimiento y año académico con fecha de liberación en `shared/`.
 - 2026-11-29, rama integrada local: paridad de esquema idempotente (`server/migrarTodo.ts`, `script/migrar-todo.ts`), fechas por defecto en segundos, 429 sin JSON y portales en la rama Replit. Sin aplicar a ninguna base real. Pendiente de revisión del arquitecto.
 - 2026-11-29, rama integrada local: se comprobó que el `main` activo y remoto (`81751b5`) es ancestro de la rama. Se verificaron 19 rutas públicas y precios en Preview protegido. Se agregó una regresión de inscripción con SQLite desechable y correo simulado. La prueba no valida entrega real desde Resend.
 - 2026-11-29, rama integrada local: accesos de alumno y familia desde portada, con retorno al destino correcto y aviso si el login está deshabilitado.

@@ -18,10 +18,12 @@ Leer primero `CLAUDE.md` de la raíz (reglas que mandan) y después este documen
 
 ## 2. Estado de producción al cierre
 
+**Actualización 30-nov-2026:** Vórtice está en producción (`main` en `ec620c3`, PR 16). Lo que sigue en esta sección y en las secciones 4 y 5 describe el 29-nov. La regla «PRODUCCION» de la sección 1 no cambia.
+
 - Sitio: `www.barkleyinstituto.cl`, proyecto Vercel `brkl`, plan Pro.
 - **En producción está `main` en `81751b5`** (PR 15). Vercel publica solo cada merge a `main` (el rollback del incidente se deshizo).
 - Verificado en vivo: matrícula $30.000 gratis hasta el 31 de diciembre de 2026, 7 cuotas de $59.990, pago anual $377.937, frase de cobro «a partir de enero 2027», rutas `/api/admin/*` en 401, sin login configurado en producción.
-- Vórtice (plataforma de estudiantes) **no está en producción**.
+- Al 29-nov, Vórtice (plataforma de estudiantes) todavía no estaba en producción.
 
 ### PR publicados hoy (todos en `main`)
 

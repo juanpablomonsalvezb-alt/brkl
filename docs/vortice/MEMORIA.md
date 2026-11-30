@@ -1,6 +1,13 @@
 # Memoria técnica viva de Vórtice
 
-**Actualizar al cerrar cada tarea importante. Es la única fuente del estado actual.** (El `HANDOFF.md` del 2026-11-21 es histórico.) Última actualización: 2026-11-29.
+**Actualizar al cerrar cada tarea importante. Es la única fuente del estado actual.** (El `HANDOFF.md` del 2026-11-21 es histórico.) Última actualización: 2026-11-30.
+
+## Estado actual · 2026-11-30
+
+- **Vórtice está en producción desde el 30-nov-2026** (`main` en `ec620c3`, PR 16). Las notas del 29-nov que dicen lo contrario son historia.
+- Cada publicación sigue pidiendo la orden «PRODUCCION».
+- Rama local `mejoras/dic`, sin publicar: límite de envíos (migración `0008`), matrícula gratis que vence sola el 1-ene-2027 y año académico en el curso.
+- Para que el límite funcione en producción: aplicar la `0008` (con respaldo y «PRODUCCION») y tener `LIMITE_SECRETO` o `SESSION_SECRET`. Sin ellos el sitio funciona sin limitar y lo avisa en el log.
 
 ## Estado al cierre del 2026-11-29
 
