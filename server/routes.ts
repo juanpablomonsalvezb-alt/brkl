@@ -5,7 +5,8 @@ import { and, eq, gte, isNull } from "drizzle-orm";
 import { storage } from "./storage";
 import { previewTestLogin, registerPreviewLoginPages } from "./previewLogin";
 import { setupAuth, registerAuthRoutes, isAuthenticated } from "./replit_integrations/auth";
-import { setupGoogleAuth } from "./googleAuth";
+import { setupGoogleAuth, correosAdmin } from "./googleAuth";
+import { authStorage } from "./replit_integrations/auth/storage";
 import {
   insertLevelSchema, insertSubjectSchema, insertLevelSubjectSchema,
   insertLearningObjectiveSchema, insertWeeklyResourceSchema, updateWeeklyResourceSchema, insertStudentProgressSchema,
@@ -485,6 +486,13 @@ export async function registerRoutes(
     await setupAuth(app);
   } else {
     console.log("⚠️  Running in development mode without authentication");
+  }
+  // Al arrancar (cada despliegue), quien salió de ADMIN_EMAILS deja de ser admin aunque no vuelva a entrar.
+  try {
+    const revocados = await authStorage.revocarAdminsFueraDeLista(correosAdmin(process.env));
+    if (revocados > 0) console.warn(`[auth] Rol admin retirado a ${revocados} cuenta(s) fuera de ADMIN_EMAILS`);
+  } catch (error) {
+    console.error("[auth] No se pudo revisar ADMIN_EMAILS:", (error as Error).message);
   }
   // Solo Vercel Preview con secreto propio y cuentas ficticias (ver previewLogin.ts).
   const previewLogin = previewTestLogin(process.env);

@@ -42,21 +42,25 @@ export interface GoogleUserClaims {
 export interface GoogleAuthOptions {
   env?: NodeJS.ProcessEnv;
   sessionClient?: Client;
-  storage?: Pick<IAuthStorage, "getUser" | "upsertGoogleUser"> & Partial<Pick<IAuthStorage, "ensureAdminRole">>;
+  storage?: Pick<IAuthStorage, "getUser" | "upsertGoogleUser"> & Partial<Pick<IAuthStorage, "ensureAdminRole" | "revocarAdminsFueraDeLista">>;
   fetchImpl?: typeof fetch;
   now?: () => number;
 }
 
-/** Verifica en backend si un correo Google verificado está autorizado en ADMIN_EMAILS. Falla cerrado. */
-export function esCorreoAdminAutorizado(email: string, env: NodeJS.ProcessEnv = process.env): boolean {
-  const raw = env.ADMIN_EMAILS?.trim();
-  if (!raw) return false;
-  const emailNorm = email.trim().toLowerCase();
-  if (!emailNorm || !emailNorm.includes("@")) return false;
-  const permitidos = raw
+/** Correos de ADMIN_EMAILS normalizados; vacío si no está configurado. */
+export function correosAdmin(env: NodeJS.ProcessEnv = process.env): string[] {
+  return (env.ADMIN_EMAILS ?? "")
     .split(",")
     .map((e) => e.trim().toLowerCase())
     .filter((e) => e.length > 0 && e.includes("@"));
+}
+
+/** Verifica en backend si un correo Google verificado está autorizado en ADMIN_EMAILS. Falla cerrado. */
+export function esCorreoAdminAutorizado(email: string, env: NodeJS.ProcessEnv = process.env): boolean {
+  const permitidos = correosAdmin(env);
+  if (permitidos.length === 0) return false;
+  const emailNorm = email.trim().toLowerCase();
+  if (!emailNorm || !emailNorm.includes("@")) return false;
   return permitidos.some((permitido) => safeEqual(emailNorm, permitido));
 }
 
@@ -501,6 +505,8 @@ export async function setupGoogleAuth(app: Express, options: GoogleAuthOptions =
         typeof store.ensureAdminRole === "function"
       ) {
         await store.ensureAdminRole(usuario.id);
+      } else if (typeof store.revocarAdminsFueraDeLista === "function") {
+        await store.revocarAdminsFueraDeLista(correosAdmin(env));
       }
 
       const returnTo = sanitizarReturnTo(pending.returnTo, "/vortice");

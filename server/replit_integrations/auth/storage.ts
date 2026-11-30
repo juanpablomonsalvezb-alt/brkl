@@ -26,6 +26,7 @@ export interface IAuthStorage {
   upsertUser(user: UpsertUser): Promise<User>;
   upsertGoogleUser(profile: GoogleProfileInput): Promise<User>;
   ensureAdminRole(userId: string): Promise<void>;
+  revocarAdminsFueraDeLista(permitidos: string[]): Promise<number>;
 }
 
 class AuthStorage implements IAuthStorage {
@@ -86,8 +87,13 @@ class AuthStorage implements IAuthStorage {
 
       const [porEmail] = await tx.select().from(users).where(eq(users.email, emailNorm));
       if (porEmail) {
-        // Si la cuenta ya estaba vinculada a otra identidad Google distinta, rechazar conflicto.
-        if (porEmail.provider === "google" && porEmail.id !== profile.sub) {
+        // Una cuenta previa conserva su id; la identidad Google vinculada queda en provider
+        // ("google:<sub>"). Conflicto solo si el correo ya está ligado a otra identidad Google.
+        const subVinculado =
+          porEmail.provider === "google" ? porEmail.id
+          : porEmail.provider?.startsWith("google:") ? porEmail.provider.slice("google:".length)
+          : null;
+        if (subVinculado !== null && subVinculado !== profile.sub) {
           throw new GoogleAccountConflictError();
         }
         const [actualizado] = await tx
@@ -98,7 +104,7 @@ class AuthStorage implements IAuthStorage {
             firstName: profile.givenName ?? porEmail.firstName,
             lastName: profile.familyName ?? porEmail.lastName,
             profileImageUrl: profile.picture ?? porEmail.profileImageUrl,
-            provider: "google",
+            provider: `google:${profile.sub}`,
             updatedAt: new Date(),
           })
           .where(eq(users.id, porEmail.id))
@@ -120,6 +126,24 @@ class AuthStorage implements IAuthStorage {
         .returning();
       return creado;
     });
+  }
+
+  /**
+   * Quita el rol admin a las cuentas Google cuyo correo ya no está en ADMIN_EMAILS. Con la lista
+   * vacía no hace nada, para que una variable ausente por error no deje el sitio sin administración.
+   * Las demás comprobaciones leen el rol de la base, así que el efecto es inmediato en sesiones abiertas.
+   */
+  async revocarAdminsFueraDeLista(permitidos: string[]): Promise<number> {
+    if (permitidos.length === 0) return 0;
+    const res = await client.execute({
+      sql: `UPDATE user_profiles SET role = 'student'
+            WHERE role = 'admin' AND user_id IN (
+              SELECT id FROM users
+              WHERE (provider = 'google' OR provider LIKE 'google:%')
+                AND lower(coalesce(email, '')) NOT IN (${permitidos.map(() => "?").join(", ")}))`,
+      args: permitidos,
+    });
+    return res.rowsAffected;
   }
 
   /**

@@ -400,7 +400,7 @@ try {
   // Verificar preservación de ID preexistente
   const me = await (await fetch(`${base}/api/auth/user`, { headers: { cookie: cookieAuth } })).json();
   assert.equal(me.id, "est-preexistente-id");
-  assert.equal(me.provider, "google");
+  assert.equal(me.provider, "google:google-sub-sofia-999", "la cuenta previa guarda la identidad Google vinculada");
 
   // Conflicto de identidad Google (MR12-H05): otro sub intenta reclamar el mismo email ya vinculado a provider="google" -> 409 account_conflict
   {
