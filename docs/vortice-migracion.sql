@@ -1,3 +1,5 @@
+-- SOLO PARA BASE VACÍA O DE PRUEBA. NO APLICAR sobre production ni preview: reconstruye program_calendar
+-- y pierde columnas y datos. Para bases existentes usar script/migrar-todo.ts (server/migrarTodo.ts).
 -- Vórtice: migración consolidada de todas las ramas vortice/* (incluye T37 Flow recurrente, T38 Brújula parte 2 y T39 perfil/evaluaciones).
 -- Generada a partir de drizzle-kit/api + adición SQLite de flow_subscriptions, brujula_preferences, brujula_study_blocks,
 -- perfil de evaluación en user_profiles y función de evaluación en module_evaluations.
