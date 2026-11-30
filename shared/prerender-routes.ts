@@ -29,3 +29,10 @@ export const SITE_URL = "https://www.barkleyinstituto.cl";
 export function snapshotFile(route: string): string {
   return route === "/" ? "index.html" : `${route.slice(1)}.html`;
 }
+
+// Archivos estáticos que sirve la función para que su texto pueda vencer (ruta → archivo en dist/public).
+// En Vercel se borran de dist/public: un estático tiene prioridad sobre el rewrite de vercel.json.
+export const ESTATICOS_CON_VIGENCIA: Record<string, string> = {
+  "/llms.txt": "llms.txt",
+  "/blog/terminar-el-colegio-siendo-adulto": "blog/terminar-el-colegio-siendo-adulto/index.html",
+};

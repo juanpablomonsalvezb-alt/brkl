@@ -1,4 +1,4 @@
-import { PRECIOS } from "../shared/precios";
+import { matriculaGratisVigente, PRECIOS } from "../shared/precios";
 import type { Express, Request, Response } from "express";
 import { eq } from "drizzle-orm";
 import { client as dbClient, db } from "./db";
@@ -15,6 +15,15 @@ const MODEL = "openai/gpt-oss-20b";
 // Base de conocimiento curada — solo hechos reales verificados contra el código
 // del producto y las landings publicadas. Nunca inventar mecanismos, precios o
 // plazos que no estén acá.
+// La gratuidad vence sola (shared/precios.ts): la regla se elige en cada conversación.
+export const reglaMatricula = (ahora = Date.now()) => matriculaGratisVigente(ahora)
+  ? `Matrícula: ${PRECIOS.matricula}. Al preguntar por la matrícula, SIEMPRE menciona el monto (${PRECIOS.matricula}) Y la condición
+de gratuidad juntos — nunca digas solo "es gratis" sin decir cuánto cuesta normalmente. Es gratis
+únicamente para quienes se inscriban hasta el 31 de diciembre; fuera de ese plazo se cobra el
+${PRECIOS.matricula} completo.`
+  : `Matrícula ${PRECIOS.matricula}. Quienes se inscribieron hasta el 31 de diciembre de 2026 no pagan matrícula;
+no ofrezcas matrícula gratis a nadie más.`;
+
 const BARKLEY_CONTEXT = `
 Eres el asistente virtual de Barkley Online, colegio 100% asincrónico en Chile (1° básico a 4° medio),
 que prepara a los estudiantes para rendir sus Exámenes Libres ante el MINEDUC.
@@ -82,10 +91,7 @@ Orientación a Educación Superior, Certificados de Avance, Barkley En Vivo, Ver
 Barkley, más Ensayos PAES mensuales para 4° medio.
 
 === PRECIOS (programa escolar regular, 1° básico a 4° medio) ===
-Matrícula: ${PRECIOS.matricula}. Al preguntar por la matrícula, SIEMPRE menciona el monto (${PRECIOS.matricula}) Y la condición
-de gratuidad juntos — nunca digas solo "es gratis" sin decir cuánto cuesta normalmente. Es gratis
-únicamente para quienes se inscriban hasta el 31 de diciembre; fuera de ese plazo se cobra el
-${PRECIOS.matricula} completo.
+{{regla_matricula}}
 Plan mensual: ${PRECIOS.escolar}/mes (${PRECIOS.escolarPagos}). Pago único anual: ${PRECIOS.escolarAnual} (${PRECIOS.descuentoAnual} de descuento, ahorra ${PRECIOS.escolarAhorroAnual} vs pagar mes a mes).
 El arancel (mensualidad o pago anual) se empieza a pagar a partir de enero 2027 — hoy solo se reserva
 el cupo, sin costo.
@@ -231,7 +237,7 @@ export function registerSalesChatRoutes(app: Express) {
         : [];
 
       const conversation: unknown[] = [
-        { role: "system", content: BARKLEY_CONTEXT },
+        { role: "system", content: BARKLEY_CONTEXT.replace("{{regla_matricula}}", () => reglaMatricula()) },
         ...priorTurns,
         { role: "user", content: message.trim() },
       ];

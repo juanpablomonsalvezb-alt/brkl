@@ -3,7 +3,7 @@ import { build as viteBuild } from "vite";
 import { rm, readFile, rename, writeFile, copyFile } from "fs/promises";
 import { existsSync, readFileSync } from "fs";
 import type { Plugin } from "esbuild";
-import { PRERENDER_ROUTES, snapshotFile } from "../shared/prerender-routes";
+import { ESTATICOS_CON_VIGENCIA, PRERENDER_ROUTES, snapshotFile } from "../shared/prerender-routes";
 import { aplicarPrecios, marcadoresDesconocidos } from "../shared/precios";
 import { readdir } from "fs/promises";
 import { join } from "path";
@@ -40,6 +40,19 @@ const snapshotsPlugin: Plugin = {
         if (existsSync(archivo)) mapa[ruta] = readFileSync(archivo, "utf-8");
         else console.warn(`sin snapshot para ${ruta} (correr npm run prerender)`);
       }
+      return { contents: `export default ${JSON.stringify(mapa)};`, loader: "js" };
+    });
+  },
+};
+
+// Módulo virtual "virtual:estaticos": contenido (ya con precios) de ESTATICOS_CON_VIGENCIA.
+const estaticosPlugin: Plugin = {
+  name: "estaticos-con-vigencia",
+  setup(build) {
+    build.onResolve({ filter: /^virtual:estaticos$/ }, (args) => ({ path: args.path, namespace: "estaticos" }));
+    build.onLoad({ filter: /.*/, namespace: "estaticos" }, () => {
+      const mapa = Object.fromEntries(Object.entries(ESTATICOS_CON_VIGENCIA)
+        .map(([ruta, archivo]) => [ruta, readFileSync(`dist/public/${archivo}`, "utf-8")]));
       return { contents: `export default ${JSON.stringify(mapa)};`, loader: "js" };
     });
   },
@@ -133,7 +146,7 @@ async function buildAll() {
     // El shell SPA y el snapshot prerenderizado para bots se inlinean como texto
     // en el bundle — así la función no depende de rutas de filesystem en runtime.
     loader: { ".html": "text" },
-    plugins: [snapshotsPlugin],
+    plugins: [snapshotsPlugin, estaticosPlugin],
     logLevel: "info",
   });
 
@@ -144,6 +157,7 @@ async function buildAll() {
   // como asset estático en cada build sin ejecutar nada adicional.
 
   if (process.env.VERCEL) {
+    for (const archivo of Object.values(ESTATICOS_CON_VIGENCIA)) await rm(`dist/public/${archivo}`);
     // Vercel prioriza un archivo estático que exista en la ruta exacta por sobre
     // cualquier rewrite — con dist/public/index.html presente, "/" nunca llega a
     // /api/handler.js y el bot-detection en código nunca se ejecuta.

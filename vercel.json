@@ -287,6 +287,14 @@
       "destination": "/api/handler.js"
     },
     {
+      "source": "/llms.txt",
+      "destination": "/api/handler.js"
+    },
+    {
+      "source": "/blog/terminar-el-colegio-siendo-adulto{/}?",
+      "destination": "/api/handler.js"
+    },
+    {
       "source": "/(familia|tutor|admin/evaluaciones-perfil)",
       "destination": "/app.html"
     },
