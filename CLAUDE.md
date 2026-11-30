@@ -9,7 +9,7 @@ Carpeta raíz: `~/Downloads/brkl-motor`, rama `vortice/h1b1-p0e-puro` (worktree 
 - **Junie** deja de ser el programador por defecto; solo se usa si el sostenedor lo pide.
 
 ## Reglas inamovibles
-1. **Producción solo con la orden «PRODUCCION».** Se publica desde una rama limpia a partir de `main` con solo lo pedido. Vórtice no está en producción desde el 29-nov-2026: se volvió a `main` (`ebde43c`) porque la publicación sin `main` revirtió el sitio. **No publicar desde `vortice/h1b1-p0e-puro` ni desde `1ae023a` sin integrar antes `origin/main`.** Detalle en `docs/vortice/MEMORIA.md`. Cada nueva publicación pide su propia orden. Sin push a `main`, migraciones reales, Turso real ni uso de credenciales de producción sin autorización por etapa.
+1. **Producción solo con la orden «PRODUCCION».** Se publica desde una rama limpia a partir de `main` con solo lo pedido. Vórtice está en producción desde el 30-nov-2026 (`main` `ec620c3`, PR 16). Se publica siempre desde `main`. Detalle en `docs/vortice/MEMORIA.md`. Cada nueva publicación pide su propia orden. Sin push a `main`, migraciones reales, Turso real ni uso de credenciales de producción sin autorización por etapa.
 2. **Archivos protegidos (no modificar):** `shared/p0e.ts`, `script/p0e.check.ts`, `script/mutar.ts`, `script/ventanas.check.ts`, `server/calendarUtils.ts`. Verificar sus hashes al iniciar y al cerrar.
 3. **Turso:** nunca la cuenta real para pruebas de carga. El Preview solo acepta `brkl-preview-*` (`server/dbGuard.ts`).
 4. Respuestas de la evaluación: solo inserción. Porcentajes sin redondeo (truncados). Brújula sin castigos ni puntajes.
