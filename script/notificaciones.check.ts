@@ -12,6 +12,7 @@ import {
 } from "../shared/notificaciones";
 import { buildOverview } from "../shared/vortice";
 import { aCorreo, cronAutorizado, despacharNotificaciones, guardarPreferencias, leerPreferencias, type Correo } from "../server/notificaciones";
+import { insertarCalendario2026 } from "./lib/calendario2026";
 
 // --- Hora de Chile y semanas ---
 assert.deepEqual(momentoChile(new Date("2026-10-15T12:00:00Z")), { fecha: "2026-10-15", hora: 9, diaSemana: 4 }); // UTC-3 (verano)
@@ -245,6 +246,7 @@ const client = createClient({ url: ":memory:" });
 const ddl = await generateSQLiteMigration(await generateSQLiteDrizzleJson({}), await generateSQLiteDrizzleJson(schema as any));
 for (const stmt of ddl) await client.execute(stmt);
 const db = drizzle(client, { schema });
+await insertarCalendario2026(db);
 const { levels, subjects, levelSubjects, enrollments, learningObjectives, weeklyResources, moduleEvaluations, evaluationProgress, notificationLog } = schema;
 
 await db.insert(users).values([

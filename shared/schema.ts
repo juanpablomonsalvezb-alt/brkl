@@ -134,8 +134,8 @@ export const learningObjectives = sqliteTable("learning_objectives", {
   wordDocUrl: text("word_doc_url"), // URL del documento Word original
 });
 
-// Calendario por año académico y nivel (opcional). Sin fila aplicable rige DEFAULT_CONFIG
-// (server/calendarUtils.ts). Prioridad: nivel + año > año (level_id NULL) > DEFAULT_CONFIG.
+// Calendario por año académico y nivel (opcional). Sin fila aplicable rige el plan 2027
+// (server/calendarConfig.ts). Prioridad: nivel + año > año (level_id NULL) > plan 2027.
 export const programCalendar = sqliteTable("program_calendar", {
   id: text("id").primaryKey().$defaultFn(() => randomUUID()),
   academicYear: integer("academic_year").notNull(),

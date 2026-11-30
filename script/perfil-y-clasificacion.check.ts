@@ -89,6 +89,7 @@ try {
   // registerRoutes se importa después de crear las tablas (replitAuth crea "sessions" al cargarse).
   const ddl = await generateSQLiteMigration(await generateSQLiteDrizzleJson({}), await generateSQLiteDrizzleJson(schema as any));
   for (const s of ddl) await db.run(sql.raw(s));
+  await (await import("./lib/calendario2026")).insertarCalendario2026(db);
   const { registerRoutes } = await import("../server/routes");
   await migrar(client as any, "migrations/vortice");
   await sembrarFicticios(client as any);

@@ -9,6 +9,7 @@ import { users } from "../shared/models/auth";
 import { buildOverview, type OverviewSubjectInput } from "../shared/vortice";
 import { proposeWeeklyPlan, weekStartOf, previousWeekStart, saveWeekSchema, closeWeekSchema } from "../shared/brujula";
 import { getBrujulaWeek, getBrujulaPanel, saveBrujulaWeek, closeBrujulaWeek } from "../server/brujula";
+import { insertarCalendario2026 } from "./lib/calendario2026";
 
 // --- Semana: lunes local.
 assert.equal(weekStartOf(new Date("2026-06-03T12:00:00Z")), "2026-06-01"); // miércoles
@@ -43,6 +44,7 @@ const client = createClient({ url: ":memory:" });
 const ddl = await generateSQLiteMigration(await generateSQLiteDrizzleJson({}), await generateSQLiteDrizzleJson(schema as any));
 for (const stmt of ddl) await client.execute(stmt);
 const db = drizzle(client, { schema });
+await insertarCalendario2026(db);
 const { levels, subjects: subjectsT, levelSubjects, enrollments, learningObjectives, weeklyResources, moduleEvaluations } = schema;
 
 await db.insert(users).values([{ id: "u1" }, { id: "u2" }]);

@@ -1,6 +1,7 @@
 // Pruebas P0 (autorización, claves de evaluación, formularios externos, logs y build).
 // Corre contra una base SQLite EN MEMORIA creada desde el schema: nunca toca producción ni db.sqlite.
 // Ejecutar: npm run check:vortice  (o: npx tsx script/p0.check.ts)
+import "./lib/relojAbril2027";
 import assert from "node:assert/strict";
 import fs from "node:fs";
 import express from "express";

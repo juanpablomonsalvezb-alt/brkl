@@ -11,7 +11,6 @@ import { Link, Save, ExternalLink, CheckCircle, AlertCircle, Loader2, Calendar, 
 import { useToast } from "@/hooks/use-toast";
 import { format } from "date-fns";
 import { es } from "date-fns/locale";
-import { diaLiberacion } from "@shared/fechaLiberacion";
 
 interface EvaluationLink {
   id?: string;
@@ -33,10 +32,15 @@ interface LevelSubject {
 
 interface EvaluationSchedule {
   evaluationNumber: 1 | 2 | 3 | 4;
-  releaseDate: Date;
   releaseDateFormatted: string;
   weekLabel: string;
   dayLabel: string;
+}
+
+// Fecha civil "YYYY-MM-DD" a texto, a mediodía local: el día no cambia con la zona del navegador.
+function formatCivil(ymd: string, patron: string): string {
+  const [y, m, d] = ymd.split("-").map(Number);
+  return format(new Date(y, m - 1, d, 12), patron, { locale: es });
 }
 
 export default function EvaluationLinksAdmin() {
@@ -64,44 +68,23 @@ export default function EvaluationLinksAdmin() {
     enabled: selectedCourse !== null,
   });
 
-  // Fetch evaluation schedules for the selected module
-  const { data: evaluationSchedules } = useQuery<EvaluationSchedule[]>({
-    queryKey: [`/api/evaluation-schedules/${selectedModule}`],
+  // Las fechas las calcula el servidor con el calendario de la asignatura (días civiles de Chile).
+  const { data: fechas, isError: fechasError } = useQuery<{ inicio: string; fechas: string[] }>({
+    queryKey: ["/api/evaluation-links/fechas", selectedCourse, selectedModule],
     queryFn: async () => {
-      // Calculate release dates based on module number
-      const evaluations: EvaluationSchedule[] = [
-        {
-          evaluationNumber: 1,
-          releaseDate: getEvaluationReleaseDate(selectedModule, 1),
-          releaseDateFormatted: formatReleaseDate(getEvaluationReleaseDate(selectedModule, 1)),
-          weekLabel: "Semana 1",
-          dayLabel: "Miércoles"
-        },
-        {
-          evaluationNumber: 2,
-          releaseDate: getEvaluationReleaseDate(selectedModule, 2),
-          releaseDateFormatted: formatReleaseDate(getEvaluationReleaseDate(selectedModule, 2)),
-          weekLabel: "Semana 1",
-          dayLabel: "Viernes"
-        },
-        {
-          evaluationNumber: 3,
-          releaseDate: getEvaluationReleaseDate(selectedModule, 3),
-          releaseDateFormatted: formatReleaseDate(getEvaluationReleaseDate(selectedModule, 3)),
-          weekLabel: "Semana 2",
-          dayLabel: "Miércoles"
-        },
-        {
-          evaluationNumber: 4,
-          releaseDate: getEvaluationReleaseDate(selectedModule, 4),
-          releaseDateFormatted: formatReleaseDate(getEvaluationReleaseDate(selectedModule, 4)),
-          weekLabel: "Semana 2",
-          dayLabel: "Viernes"
-        }
-      ];
-      return evaluations;
-    }
+      const params = new URLSearchParams({ courseId: selectedCourse ?? "", module: String(selectedModule) });
+      const res = await fetch(`/api/evaluation-links/fechas?${params}`, { credentials: "include" });
+      if (!res.ok) throw new Error("No se pudieron obtener las fechas");
+      return res.json();
+    },
   });
+  const evaluationSchedules: EvaluationSchedule[] = ([1, 2, 3, 4] as const).map((n) => ({
+    evaluationNumber: n,
+    releaseDateFormatted: fechas ? formatCivil(fechas.fechas[n - 1], "EEEE d 'de' MMMM, yyyy")
+      : fechasError ? "fecha no disponible" : "calculando...",
+    weekLabel: n <= 2 ? "Semana 1" : "Semana 2",
+    dayLabel: n % 2 ? "Miércoles" : "Viernes",
+  }));
 
   // Load existing links when they change
   useEffect(() => {
@@ -115,16 +98,6 @@ export default function EvaluationLinksAdmin() {
       setLinks({ 1: "", 2: "", 3: "", 4: "" });
     }
   }, [existingLinks]);
-
-  // Fecha civil del programa, mostrada como el mismo día en la zona del navegador.
-  const getEvaluationReleaseDate = (moduleNumber: number, evaluationNumber: number): Date => {
-    const [y, m, d] = diaLiberacion(moduleNumber, evaluationNumber).split("-").map(Number);
-    return new Date(y, m - 1, d);
-  };
-
-  const formatReleaseDate = (date: Date): string => {
-    return format(date, "EEEE d 'de' MMMM, yyyy", { locale: es });
-  };
 
   // Mutation to save links
   const saveLinksMutation = useMutation({
@@ -225,7 +198,7 @@ export default function EvaluationLinksAdmin() {
           <Info className="h-4 w-4 text-blue-600" />
           <AlertDescription className="text-blue-900">
             <strong>Sistema de evaluaciones:</strong> Cada módulo dura 2 semanas y tiene 4 evaluaciones programadas.
-            Las fechas se calculan automáticamente según el calendario del programa que inicia el 9 de marzo, 2026.
+            Las fechas se calculan automáticamente según el calendario del programa{fechas ? ` que inicia el ${formatCivil(fechas.inicio, "d 'de' MMMM, yyyy")}` : ""}.
           </AlertDescription>
         </Alert>
 
@@ -326,7 +299,7 @@ export default function EvaluationLinksAdmin() {
               ) : (
                 <>
                   {/* Evaluación 1 - Miércoles Semana 1 */}
-                  {evaluationSchedules?.map((schedule) => (
+                  {evaluationSchedules.map((schedule) => (
                     <div key={schedule.evaluationNumber} className="space-y-3 p-4 rounded-lg border bg-white">
                       <div className="flex items-center justify-between">
                         <Label htmlFor={`eval${schedule.evaluationNumber}`} className="text-base font-semibold flex items-center gap-2">

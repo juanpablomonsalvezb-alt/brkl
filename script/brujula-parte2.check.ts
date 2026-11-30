@@ -18,6 +18,7 @@ const { db } = await import("../server/db");
 for (const stmt of await generateSQLiteMigration(await generateSQLiteDrizzleJson({}), await generateSQLiteDrizzleJson(S as any))) {
   await db.run(sql.raw(stmt));
 }
+await (await import("./lib/calendario2026")).insertarCalendario2026(db);
 
 const { buildOverview } = await import("../shared/vortice");
 const {

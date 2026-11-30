@@ -4,10 +4,16 @@ import { evaluationLinks, insertEvaluationLinkSchema, userProfiles } from "@shar
 import { eq, and } from "drizzle-orm";
 import { checkModuleAccess, hasActiveEnrollment } from "./vortice";
 import { resolveCalendarConfigForLevelSubject } from "./calendarConfig";
-import { CHILE_TZ, isEvaluationAvailable, midnightIn } from "./calendarUtils";
-import { diaLiberacion } from "@shared/fechaLiberacion";
+import {
+  CHILE_TZ, getEvaluation1ReleaseDate, getEvaluation2ReleaseDate, getEvaluation3ReleaseDate,
+  getEvaluation4ReleaseDate, isEvaluationAvailable, ymdIn, type CalendarConfig,
+} from "./calendarUtils";
 
 type EvaluationLink = typeof evaluationLinks.$inferSelect;
+
+// Liberación de las 4 evaluaciones según el calendario de la asignatura (medianoche de Chile).
+const LIBERACION = [getEvaluation1ReleaseDate, getEvaluation2ReleaseDate, getEvaluation3ReleaseDate, getEvaluation4ReleaseDate];
+const fechasDeModulo = (moduleNumber: number, config: CalendarConfig) => LIBERACION.map((fecha) => fecha(moduleNumber, config));
 
 // Los enlaces de evaluación (Gemini) son privados: se exige sesión; el admin real ve todos;
 // el estudiante solo los de su asignatura matriculada, de módulos abiertos y ya liberados.
@@ -47,6 +53,26 @@ async function visibleLinks(
 }
 
 export function registerEvaluationLinksRoutes(app: Express) {
+  // GET (solo admin, ver routes.ts): días civiles de Chile en que se liberan las 4 evaluaciones.
+  // Va antes de /:courseId para que esa ruta no la capture. Sin courseId usa el calendario general.
+  app.get("/api/evaluation-links/fechas", async (req: Request, res: Response) => {
+    res.set("Cache-Control", "no-store");
+    try {
+      const courseId = typeof req.query.courseId === "string" ? req.query.courseId : "";
+      const moduleNumber = Number(req.query.module);
+      const config = await resolveCalendarConfigForLevelSubject(db, courseId, new Date());
+      if (!Number.isInteger(moduleNumber) || moduleNumber < 1 || moduleNumber > config.totalModules) {
+        return res.status(400).json({ error: `El módulo debe estar entre 1 y ${config.totalModules}` });
+      }
+      return res.json({
+        inicio: ymdIn(CHILE_TZ, config.programStartDate),
+        fechas: fechasDeModulo(moduleNumber, config).map((d) => ymdIn(CHILE_TZ, d)),
+      });
+    } catch (error) {
+      console.error("Error calculating release dates:", error);
+      return res.status(500).json({ error: "Error al calcular las fechas" });
+    }
+  });
   
   // GET: Obtener links de evaluaciones por curso y módulo
   app.get("/api/evaluation-links/:courseId/:moduleNumber", async (req: Request, res: Response) => {
@@ -89,20 +115,21 @@ export function registerEvaluationLinksRoutes(app: Express) {
       }
 
       // Validar cada link y calcular fecha de liberación
-      const validatedLinks = linksData.map((link) => {
+      const validatedLinks = await Promise.all(linksData.map(async (link) => {
         const result = insertEvaluationLinkSchema.safeParse(link);
         if (!result.success) {
           throw new Error(`Validación fallida: ${result.error.message}`);
         }
         
         // Calculate and add release date
-        const releaseDate = midnightIn(CHILE_TZ, diaLiberacion(link.moduleNumber, link.evaluationNumber));
+        const config = await resolveCalendarConfigForLevelSubject(db, result.data.courseId, new Date());
+        const releaseDate = fechasDeModulo(result.data.moduleNumber, config)[result.data.evaluationNumber - 1];
         
         return {
           ...result.data,
           releaseDate
         };
-      });
+      }));
 
       // Eliminar links existentes para este curso/módulo
       const firstLink = validatedLinks[0];
