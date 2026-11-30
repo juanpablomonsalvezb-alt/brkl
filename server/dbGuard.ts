@@ -48,3 +48,25 @@ export function assertBaseLocal(env: NodeJS.ProcessEnv, url: string): void {
   const local = (u.protocol === "http:" || u.protocol === "ws:") && u.hostname === "127.0.0.1";
   if (!local || u.username || u.password || u.search) fail("solo se admiten :memory:, file: o http://127.0.0.1 sin credenciales");
 }
+
+// Escritura de herramientas de migración: libre en una base local; en cualquier otra exige confirmar
+// escribiendo el host efectivo en CONFIRMO_ESCRITURA_PRODUCCION (solo tras respaldo y aprobación).
+export function assertEscrituraAutorizada(env: NodeJS.ProcessEnv, url: string): void {
+  try {
+    return assertBaseLocal(env, url);
+  } catch {
+    // no es local: exige el host
+  }
+  const host = hostDeUrl(url);
+  if (!host || env.CONFIRMO_ESCRITURA_PRODUCCION !== host) {
+    throw new Error(`Escritura bloqueada: la base no es local. CONFIRMO_ESCRITURA_PRODUCCION debe ser igual a su host (${host || "sin host"}).`);
+  }
+}
+
+export function hostDeUrl(url: string): string {
+  try {
+    return new URL(url).hostname;
+  } catch {
+    return "";
+  }
+}
