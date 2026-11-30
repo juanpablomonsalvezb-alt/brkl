@@ -4,6 +4,8 @@
 
 ## Estado actual · 2026-11-30
 
+- Rama local `fix/fechas-evaluaciones-2027`: calendario 2027 y fechas de evaluación resueltas por el servidor. El reemplazo de enlaces guarda en una transacción y la edición individual recalcula la fecha. Ver [calendario](areas/calendario.md).
+
 - **Vórtice está en producción desde el 30-nov-2026** (`main` en `ec620c3`, PR 16). Las notas del 29-nov que dicen lo contrario son historia.
 - Cada publicación sigue pidiendo la orden «PRODUCCION».
 - Rama local `mejoras/dic`, sin publicar: límite de envíos (migración `0008`), matrícula gratis que vence sola el 1-ene-2027 y año académico en el curso.

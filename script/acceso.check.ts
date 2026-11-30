@@ -1,5 +1,6 @@
 // Matriz de acceso por rol contra el servidor real (registerRoutes) y una base SQLite EN MEMORIA.
 // Nunca toca producción ni db.sqlite. Ejecutar: npm run check:vortice
+import "./lib/relojAbril2027";
 import assert from "node:assert/strict";
 import express from "express";
 import { createServer } from "node:http";

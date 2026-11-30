@@ -6,6 +6,7 @@ import { drizzle } from "drizzle-orm/libsql";
 import { generateSQLiteDrizzleJson, generateSQLiteMigration } from "drizzle-kit/api";
 import express from "express";
 import * as schema from "../shared/schema";
+import { insertarCalendario2026 } from "./lib/calendario2026";
 import {
   crearCaso, casosDelEstudiante, casosDelTutor, casosParaAdmin, asignarCaso, responderCaso, cerrarCaso, MAX_OPEN_CASES,
   bandejaTutor, tomarCaso, estudiantesQueNecesitanAtencion,
@@ -30,6 +31,7 @@ const client = createClient({ url: ":memory:" });
 const ddl = await generateSQLiteMigration(await generateSQLiteDrizzleJson({}), await generateSQLiteDrizzleJson(schema as any));
 for (const stmt of ddl) await client.execute(stmt);
 const db = drizzle(client, { schema });
+await insertarCalendario2026(db);
 const { users, levels, subjects, levelSubjects, enrollments, learningObjectives, weeklyResources, userProfiles } = schema;
 
 await db.insert(users).values(["est", "est2", "sinperfil", "tut", "tut2", "adm"].map((id) => ({ id })));

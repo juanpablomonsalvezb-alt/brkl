@@ -11,7 +11,6 @@ import { Link, Save, ExternalLink, CheckCircle, AlertCircle, Loader2, Calendar, 
 import { useToast } from "@/hooks/use-toast";
 import { format } from "date-fns";
 import { es } from "date-fns/locale";
-import { diaLiberacion } from "@shared/fechaLiberacion";
 
 interface EvaluationLink {
   id?: string;
@@ -31,12 +30,35 @@ interface LevelSubject {
   subject?: { id: string; name: string; slug: string };
 }
 
+interface FechasDeModulo {
+  inicio: string;
+  totalModules: number;
+  fechas: string[];
+}
+
+function fechasQuery(courseId: string | null, module: number) {
+  return {
+    queryKey: ["/api/evaluation-links/fechas", courseId, module],
+    queryFn: async (): Promise<FechasDeModulo> => {
+      const params = new URLSearchParams({ courseId: courseId ?? "", module: String(module) });
+      const res = await fetch(`/api/evaluation-links/fechas?${params}`, { credentials: "include" });
+      if (!res.ok) throw new Error("No se pudieron obtener las fechas");
+      return res.json();
+    },
+  };
+}
+
 interface EvaluationSchedule {
   evaluationNumber: 1 | 2 | 3 | 4;
-  releaseDate: Date;
   releaseDateFormatted: string;
   weekLabel: string;
   dayLabel: string;
+}
+
+// Fecha civil "YYYY-MM-DD" a texto, a mediodía local: el día no cambia con la zona del navegador.
+function formatCivil(ymd: string, patron: string): string {
+  const [y, m, d] = ymd.split("-").map(Number);
+  return format(new Date(y, m - 1, d, 12), patron, { locale: es });
 }
 
 export default function EvaluationLinksAdmin() {
@@ -64,44 +86,21 @@ export default function EvaluationLinksAdmin() {
     enabled: selectedCourse !== null,
   });
 
-  // Fetch evaluation schedules for the selected module
-  const { data: evaluationSchedules } = useQuery<EvaluationSchedule[]>({
-    queryKey: [`/api/evaluation-schedules/${selectedModule}`],
-    queryFn: async () => {
-      // Calculate release dates based on module number
-      const evaluations: EvaluationSchedule[] = [
-        {
-          evaluationNumber: 1,
-          releaseDate: getEvaluationReleaseDate(selectedModule, 1),
-          releaseDateFormatted: formatReleaseDate(getEvaluationReleaseDate(selectedModule, 1)),
-          weekLabel: "Semana 1",
-          dayLabel: "Miércoles"
-        },
-        {
-          evaluationNumber: 2,
-          releaseDate: getEvaluationReleaseDate(selectedModule, 2),
-          releaseDateFormatted: formatReleaseDate(getEvaluationReleaseDate(selectedModule, 2)),
-          weekLabel: "Semana 1",
-          dayLabel: "Viernes"
-        },
-        {
-          evaluationNumber: 3,
-          releaseDate: getEvaluationReleaseDate(selectedModule, 3),
-          releaseDateFormatted: formatReleaseDate(getEvaluationReleaseDate(selectedModule, 3)),
-          weekLabel: "Semana 2",
-          dayLabel: "Miércoles"
-        },
-        {
-          evaluationNumber: 4,
-          releaseDate: getEvaluationReleaseDate(selectedModule, 4),
-          releaseDateFormatted: formatReleaseDate(getEvaluationReleaseDate(selectedModule, 4)),
-          weekLabel: "Semana 2",
-          dayLabel: "Viernes"
-        }
-      ];
-      return evaluations;
-    }
+  // Las fechas las calcula el servidor con el calendario de la asignatura (días civiles de Chile).
+  const calendario = useQuery(fechasQuery(selectedCourse, 1));
+  const modulo = useQuery({
+    ...fechasQuery(selectedCourse, selectedModule),
+    enabled: selectedModule !== 1,
   });
+  const { data: fechas, isError: fechasError } = selectedModule === 1 ? calendario : modulo;
+  const totalModules = calendario.data?.totalModules ?? 0;
+  const evaluationSchedules: EvaluationSchedule[] = ([1, 2, 3, 4] as const).map((n) => ({
+    evaluationNumber: n,
+    releaseDateFormatted: fechas ? formatCivil(fechas.fechas[n - 1], "EEEE d 'de' MMMM, yyyy")
+      : fechasError ? "fecha no disponible" : "calculando...",
+    weekLabel: n <= 2 ? "Semana 1" : "Semana 2",
+    dayLabel: n % 2 ? "Miércoles" : "Viernes",
+  }));
 
   // Load existing links when they change
   useEffect(() => {
@@ -115,16 +114,6 @@ export default function EvaluationLinksAdmin() {
       setLinks({ 1: "", 2: "", 3: "", 4: "" });
     }
   }, [existingLinks]);
-
-  // Fecha civil del programa, mostrada como el mismo día en la zona del navegador.
-  const getEvaluationReleaseDate = (moduleNumber: number, evaluationNumber: number): Date => {
-    const [y, m, d] = diaLiberacion(moduleNumber, evaluationNumber).split("-").map(Number);
-    return new Date(y, m - 1, d);
-  };
-
-  const formatReleaseDate = (date: Date): string => {
-    return format(date, "EEEE d 'de' MMMM, yyyy", { locale: es });
-  };
 
   // Mutation to save links
   const saveLinksMutation = useMutation({
@@ -216,7 +205,7 @@ export default function EvaluationLinksAdmin() {
             📝 Configuración de Evaluaciones Gemini
           </h1>
           <p className="text-slate-600">
-            Gestiona los links de evaluaciones generadas por Gemini. Cada módulo tiene 4 evaluaciones que se liberan los martes y viernes.
+            Gestiona los links de evaluaciones generadas por Gemini. Cada módulo tiene 4 evaluaciones que se liberan los miércoles y viernes.
           </p>
         </div>
 
@@ -225,7 +214,7 @@ export default function EvaluationLinksAdmin() {
           <Info className="h-4 w-4 text-blue-600" />
           <AlertDescription className="text-blue-900">
             <strong>Sistema de evaluaciones:</strong> Cada módulo dura 2 semanas y tiene 4 evaluaciones programadas.
-            Las fechas se calculan automáticamente según el calendario del programa que inicia el 9 de marzo, 2026.
+            Las fechas se calculan automáticamente según el calendario del programa{calendario.data ? ` que inicia el ${formatCivil(calendario.data.inicio, "d 'de' MMMM, yyyy")}` : ""}.
           </AlertDescription>
         </Alert>
 
@@ -251,7 +240,11 @@ export default function EvaluationLinksAdmin() {
                 {levelSubjects?.map((ls: LevelSubject) => (
                   <button
                     key={ls.id}
-                    onClick={() => setSelectedCourse(ls.id)}
+                    onClick={() => {
+                      if (selectedCourse === ls.id) return;
+                      setSelectedCourse(ls.id);
+                      setSelectedModule(1);
+                    }}
                     className={`p-4 rounded-xl border-2 transition-all text-left ${
                       selectedCourse === ls.id
                         ? "border-primary bg-primary/5 shadow-md"
@@ -259,9 +252,11 @@ export default function EvaluationLinksAdmin() {
                     }`}
                   >
                     <h3 className="font-bold text-slate-900 mb-1">{getCourseDisplayName(ls)}</h3>
-                    <p className="text-sm text-slate-600">
-                      15 módulos · 60 evaluaciones
-                    </p>
+                    {selectedCourse === ls.id && totalModules > 0 && (
+                      <p className="text-sm text-slate-600">
+                        {totalModules} {totalModules === 1 ? "módulo" : "módulos"} · {totalModules * 4} evaluaciones
+                      </p>
+                    )}
                   </button>
                 ))}
               </div>
@@ -282,9 +277,11 @@ export default function EvaluationLinksAdmin() {
               </CardDescription>
             </CardHeader>
             <CardContent>
+              {calendario.isError && <p role="alert">No se pudo cargar el calendario de la asignatura.</p>}
+              {calendario.isPending && <p role="status">Cargando módulos…</p>}
               <Tabs value={selectedModule.toString()} onValueChange={(v) => setSelectedModule(parseInt(v))}>
                 <TabsList className="grid grid-cols-3 md:grid-cols-5 lg:grid-cols-8 gap-2 h-auto">
-                  {[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15].map((num) => (
+                  {Array.from({ length: totalModules }, (_, index) => index + 1).map((num) => (
                     <TabsTrigger key={num} value={num.toString()} className="data-[state=active]:bg-primary data-[state=active]:text-white">
                       Módulo {num}
                     </TabsTrigger>
@@ -326,7 +323,7 @@ export default function EvaluationLinksAdmin() {
               ) : (
                 <>
                   {/* Evaluación 1 - Miércoles Semana 1 */}
-                  {evaluationSchedules?.map((schedule) => (
+                  {evaluationSchedules.map((schedule) => (
                     <div key={schedule.evaluationNumber} className="space-y-3 p-4 rounded-lg border bg-white">
                       <div className="flex items-center justify-between">
                         <Label htmlFor={`eval${schedule.evaluationNumber}`} className="text-base font-semibold flex items-center gap-2">
@@ -392,7 +389,7 @@ export default function EvaluationLinksAdmin() {
                 </Button>
                 <Button
                   onClick={handleSave}
-                  disabled={saveLinksMutation.isPending}
+                  disabled={!fechas || fechasError || isLoadingLinks || saveLinksMutation.isPending}
                   className="gap-2"
                 >
                   {saveLinksMutation.isPending ? (

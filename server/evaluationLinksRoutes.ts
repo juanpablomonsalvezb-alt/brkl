@@ -2,12 +2,19 @@ import { Express, Request, Response } from "express";
 import { db } from "./db";
 import { evaluationLinks, insertEvaluationLinkSchema, userProfiles } from "@shared/schema";
 import { eq, and } from "drizzle-orm";
+import { z } from "zod";
 import { checkModuleAccess, hasActiveEnrollment } from "./vortice";
 import { resolveCalendarConfigForLevelSubject } from "./calendarConfig";
-import { CHILE_TZ, isEvaluationAvailable, midnightIn } from "./calendarUtils";
-import { diaLiberacion } from "@shared/fechaLiberacion";
+import {
+  CHILE_TZ, getEvaluation1ReleaseDate, getEvaluation2ReleaseDate, getEvaluation3ReleaseDate,
+  getEvaluation4ReleaseDate, isEvaluationAvailable, ymdIn, type CalendarConfig,
+} from "./calendarUtils";
 
 type EvaluationLink = typeof evaluationLinks.$inferSelect;
+
+// Liberación de las 4 evaluaciones según el calendario de la asignatura (medianoche de Chile).
+const LIBERACION = [getEvaluation1ReleaseDate, getEvaluation2ReleaseDate, getEvaluation3ReleaseDate, getEvaluation4ReleaseDate];
+const fechasDeModulo = (moduleNumber: number, config: CalendarConfig) => LIBERACION.map((fecha) => fecha(moduleNumber, config));
 
 // Los enlaces de evaluación (Gemini) son privados: se exige sesión; el admin real ve todos;
 // el estudiante solo los de su asignatura matriculada, de módulos abiertos y ya liberados.
@@ -47,6 +54,27 @@ async function visibleLinks(
 }
 
 export function registerEvaluationLinksRoutes(app: Express) {
+  // GET (solo admin, ver routes.ts): días civiles de Chile en que se liberan las 4 evaluaciones.
+  // Va antes de /:courseId para que esa ruta no la capture. Sin courseId usa el calendario general.
+  app.get("/api/evaluation-links/fechas", async (req: Request, res: Response) => {
+    res.set("Cache-Control", "no-store");
+    try {
+      const courseId = typeof req.query.courseId === "string" ? req.query.courseId : "";
+      const moduleNumber = Number(req.query.module);
+      const config = await resolveCalendarConfigForLevelSubject(db, courseId, new Date());
+      if (!Number.isInteger(moduleNumber) || moduleNumber < 1 || moduleNumber > config.totalModules) {
+        return res.status(400).json({ error: `El módulo debe estar entre 1 y ${config.totalModules}` });
+      }
+      return res.json({
+        inicio: ymdIn(CHILE_TZ, config.programStartDate),
+        totalModules: config.totalModules,
+        fechas: fechasDeModulo(moduleNumber, config).map((d) => ymdIn(CHILE_TZ, d)),
+      });
+    } catch (error) {
+      console.error("Error calculating release dates:", error);
+      return res.status(500).json({ error: "Error al calcular las fechas" });
+    }
+  });
   
   // GET: Obtener links de evaluaciones por curso y módulo
   app.get("/api/evaluation-links/:courseId/:moduleNumber", async (req: Request, res: Response) => {
@@ -82,55 +110,38 @@ export function registerEvaluationLinksRoutes(app: Express) {
   // POST: Guardar múltiples links de evaluación
   app.post("/api/evaluation-links", async (req: Request, res: Response) => {
     try {
-      const linksData = req.body;
-
-      if (!Array.isArray(linksData)) {
-        return res.status(400).json({ error: "Se esperaba un array de links" });
+      const parsed = z.array(insertEvaluationLinkSchema).nonempty().safeParse(req.body);
+      if (!parsed.success) {
+        return res.status(400).json({ error: "Envía al menos un enlace válido", details: parsed.error.flatten() });
       }
 
-      // Validar cada link y calcular fecha de liberación
-      const validatedLinks = linksData.map((link) => {
-        const result = insertEvaluationLinkSchema.safeParse(link);
-        if (!result.success) {
-          throw new Error(`Validación fallida: ${result.error.message}`);
-        }
-        
-        // Calculate and add release date
-        const releaseDate = midnightIn(CHILE_TZ, diaLiberacion(link.moduleNumber, link.evaluationNumber));
-        
-        return {
-          ...result.data,
-          releaseDate
-        };
-      });
+      const links = parsed.data;
+      const [{ courseId, moduleNumber }] = links;
+      const numeros = new Set(links.map(link => link.evaluationNumber));
+      if (links.some(link => link.courseId !== courseId || link.moduleNumber !== moduleNumber) || numeros.size !== links.length) {
+        return res.status(400).json({ error: "Los enlaces deben ser de un mismo curso y módulo, sin evaluaciones repetidas" });
+      }
 
-      // Eliminar links existentes para este curso/módulo
-      const firstLink = validatedLinks[0];
-      await db
-        .delete(evaluationLinks)
-        .where(
-          and(
-            eq(evaluationLinks.courseId, firstLink.courseId),
-            eq(evaluationLinks.moduleNumber, firstLink.moduleNumber)
-          )
-        );
+      const config = await resolveCalendarConfigForLevelSubject(db, courseId, new Date());
+      if (moduleNumber > config.totalModules) {
+        return res.status(400).json({ error: `El módulo debe estar entre 1 y ${config.totalModules}` });
+      }
+      const fechas = fechasDeModulo(moduleNumber, config);
+      const paraGuardar = links.map(link => ({ ...link, releaseDate: fechas[link.evaluationNumber - 1] }));
 
-      // Insertar nuevos links
-      const inserted = await db
-        .insert(evaluationLinks)
-        .values(validatedLinks)
-        .returning();
+      // Un solo batch transaccional conserva los enlaces anteriores si falla la inserción.
+      const [, inserted] = await db.batch([
+        db.delete(evaluationLinks).where(and(eq(evaluationLinks.courseId, courseId), eq(evaluationLinks.moduleNumber, moduleNumber))),
+        db.insert(evaluationLinks).values(paraGuardar).returning(),
+      ]);
 
       return res.status(201).json({
         message: "Links guardados exitosamente",
         data: inserted,
       });
-    } catch (error: any) {
+    } catch (error) {
       console.error("Error saving evaluation links:", error);
-      return res.status(500).json({ 
-        error: "Error al guardar links",
-        details: error.message 
-      });
+      return res.status(500).json({ error: "Error al guardar links" });
     }
   });
 
@@ -187,11 +198,20 @@ export function registerEvaluationLinksRoutes(app: Express) {
         });
       }
 
+      const { courseId, moduleNumber, evaluationNumber } = validated.data;
+      const ahora = new Date();
+      const config = await resolveCalendarConfigForLevelSubject(db, courseId, ahora);
+      if (moduleNumber > config.totalModules) {
+        return res.status(400).json({ error: `El módulo debe estar entre 1 y ${config.totalModules}` });
+      }
+      const releaseDate = fechasDeModulo(moduleNumber, config)[evaluationNumber - 1];
+
       const updated = await db
         .update(evaluationLinks)
         .set({
           ...validated.data,
-          updatedAt: new Date(),
+          releaseDate,
+          updatedAt: ahora,
         })
         .where(eq(evaluationLinks.id, id as string))
         .returning();

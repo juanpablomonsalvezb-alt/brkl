@@ -4,17 +4,10 @@ import { and, eq, isNull, or } from "drizzle-orm";
 import type { LibSQLDatabase } from "drizzle-orm/libsql";
 import * as schema from "@shared/schema";
 import { programCalendar, levelSubjects, type ProgramCalendar, type CalendarConfigInput } from "@shared/schema";
-import { CHILE_TZ, DEFAULT_CONFIG, midnightIn, ymdIn, type CalendarConfig } from "./calendarUtils";
+import { CHILE_TZ, midnightIn, ymdIn, type CalendarConfig } from "./calendarUtils";
+import { planCalendario2027PorNivel } from "@shared/calendario2027";
 
 type Db = LibSQLDatabase<typeof schema>;
-
-// DEFAULT_CONFIG fija el inicio a medianoche de la zona del proceso (calendarUtils está protegido): en UTC
-// eso es el día anterior en Chile. Aquí se ancla al mismo día civil, a medianoche de Chile.
-export const CONFIG_POR_DEFECTO: CalendarConfig = {
-  ...DEFAULT_CONFIG,
-  timeZone: CHILE_TZ,
-  programStartDate: midnightIn(CHILE_TZ, ymdIn(undefined, DEFAULT_CONFIG.programStartDate)),
-};
 
 // Año académico de una configuración: el de su fecha de inicio en Chile.
 export const anioAcademico = (config: CalendarConfig): number =>
@@ -50,7 +43,14 @@ export function calendarInputToRow(input: CalendarConfigInput) {
   return { ...input, startDate: midnightIn(CHILE_TZ, input.startDate) };
 }
 
-// Config aplicable: nivel + año > año (level_id NULL) > DEFAULT_CONFIG.
+// Sin fila en program_calendar rige el plan 2027 (shared/calendario2027.ts): los módulos abren desde el
+// lunes 8-mar-2027. Adultos, nivel nulo o desconocido usan el general (15 módulos) mientras no haya otro.
+const PLAN_2027 = new Map(planCalendario2027PorNivel().map(
+  (entrada) => [entrada.levelId, rowToCalendarConfig(calendarInputToRow(entrada) as ProgramCalendar)],
+));
+export const CONFIG_POR_DEFECTO: CalendarConfig = PLAN_2027.get("1b")!;
+
+// Config aplicable: nivel + año > año (level_id NULL) > plan 2027.
 // El año académico es el año calendario de `date` en hora de Chile (el año escolar va de marzo a diciembre).
 export async function resolveCalendarConfig(db: Db, levelId: string | null | undefined, date: Date): Promise<CalendarConfig> {
   const academicYear = Number(ymdIn(CHILE_TZ, date).slice(0, 4));
@@ -59,7 +59,7 @@ export async function resolveCalendarConfig(db: Db, levelId: string | null | und
     levelId ? or(eq(programCalendar.levelId, levelId), isNull(programCalendar.levelId)) : isNull(programCalendar.levelId),
   ));
   const row = rows.find((r) => r.levelId) ?? rows[0];
-  return row ? rowToCalendarConfig(row) : CONFIG_POR_DEFECTO;
+  return row ? rowToCalendarConfig(row) : PLAN_2027.get(levelId ?? "") ?? CONFIG_POR_DEFECTO;
 }
 
 export async function resolveCalendarConfigForLevelSubject(db: Db, levelSubjectId: string, date: Date): Promise<CalendarConfig> {

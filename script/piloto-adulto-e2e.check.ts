@@ -3,6 +3,7 @@
 // sobre una base SQLite local sembrada idénticamente a `scripts/preparar-preview.ts`,
 // ejercitando las 5 cuentas ficticias oficiales y el circuito completo de D5 sin mocks de resultado.
 // Ejecutar: npx tsx script/piloto-adulto-e2e.check.ts (incluido en npm run check:vortice)
+import "./lib/relojAbril2027";
 import assert from "node:assert/strict";
 import fs from "node:fs";
 import os from "node:os";

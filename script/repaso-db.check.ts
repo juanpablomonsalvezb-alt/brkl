@@ -7,11 +7,13 @@ import { generateSQLiteDrizzleJson, generateSQLiteMigration } from "drizzle-kit/
 import * as schema from "../shared/schema";
 import { users } from "../shared/models/auth";
 import { answerReviewItem, loadDueReview } from "../server/repaso";
+import { insertarCalendario2026 } from "./lib/calendario2026";
 
 const client = createClient({ url: ":memory:" });
 const ddl = await generateSQLiteMigration(await generateSQLiteDrizzleJson({}), await generateSQLiteDrizzleJson(schema as any));
 for (const stmt of ddl) await client.execute(stmt);
 const db = drizzle(client, { schema });
+await insertarCalendario2026(db);
 const { levels, subjects, levelSubjects, enrollments, learningObjectives, moduleEvaluations, evaluationProgress, reviewItems } = schema;
 
 const q = (id: number, correctAnswer: number) => ({ id, question: `P${id}`, options: ["a", "b", "c"], correctAnswer, explanation: `E${id}` });

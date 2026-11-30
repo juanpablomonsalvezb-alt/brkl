@@ -224,7 +224,7 @@ async function insertarNivelesAdultos(db: Db) {
 
   const abril2026 = new Date("2026-04-01T15:00:00Z");
   const cfg = await resolveCalendarConfig(db, "5b", abril2026);
-  assert.strictEqual(cfg, CONFIG_POR_DEFECTO, "2026: debe devolver DEFAULT_CONFIG");
+  assert.deepStrictEqual(cfg, CONFIG_POR_DEFECTO, "2026 sin fila: plan 2027 general");
 
   await client.close();
   console.log("✓ Test 8: año 2026 devuelve DEFAULT_CONFIG");

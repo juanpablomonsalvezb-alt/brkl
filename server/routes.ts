@@ -553,6 +553,7 @@ h1{font-size:2rem;line-height:1.2}a{color:#173a83}
     req.method === "GET" || req.method === "HEAD" ? next() : isAdmin(req, res, next),
   );
   app.use("/api/textbooks/auto-match", isAdmin); // también las lecturas, como en main
+  app.use("/api/evaluation-links/fechas", isAdmin); // lectura solo admin: el prefijo anterior deja pasar los GET
 
   // === PUBLIC ROUTES ===
 

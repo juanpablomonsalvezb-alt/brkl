@@ -47,6 +47,7 @@ try {
   // 1. M-R08: Esquema base + runner unificado en 2 corridas consecutivas idempotentes + verificarDeriva.
   const ddl = await generateSQLiteMigration(await generateSQLiteDrizzleJson({}), await generateSQLiteDrizzleJson(S as any));
   for (const stmt of ddl) await db.run(sql.raw(stmt));
+  await (await import("./lib/calendario2026")).insertarCalendario2026(db);
 
   const m1 = await aplicarMigracionesUnificadas(client as any);
   assert.equal(m1.deriva.ok, true);

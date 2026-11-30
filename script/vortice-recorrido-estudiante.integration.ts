@@ -1,6 +1,7 @@
 // Recorrido de estudiante con navegador, OAuth de prueba y base temporal local:
 // portal, permisos, lección, retomar avance, autonomía 7/10 y 6/10.
 // Tras npm run build: env -u TURSO_DATABASE_URL -u TURSO_AUTH_TOKEN NODE_ENV=test node_modules/.bin/tsx script/vortice-recorrido-estudiante.integration.ts
+import "./lib/relojAbril2027";
 import assert from "node:assert/strict";
 import { generateKeyPairSync, randomBytes, sign } from "node:crypto";
 import { createServer } from "node:http";

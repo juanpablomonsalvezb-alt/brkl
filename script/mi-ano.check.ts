@@ -31,16 +31,16 @@ await db.insert(levelSubjects).values([{ id: "ls-mat", levelId: "7b", subjectId:
 await db.insert(enrollments).values([{ userId: "matriculado", levelSubjectId: "ls-mat" }]);
 
 // Sin matrícula ni nivel: calendario vacío, sin datos personales.
-const sinNivel = await construirMiAno(db, "sin-nivel", instant("2026-03-08"));
+const sinNivel = await construirMiAno(db, "sin-nivel", instant("2027-03-07"));
 assert.deepEqual(sinNivel, { nivel: null, inicio: null, fin: null, modulos: [], semanasEvaluacion: [] });
 assert.deepEqual(Object.keys(sinNivel).sort(), ["fin", "inicio", "modulos", "nivel", "semanasEvaluacion"]);
 
-const ahora = instant("2026-03-08");
+const ahora = instant("2027-03-07");
 const config = await resolveCalendarConfig(db, "7b", ahora);
 const calendario = await construirMiAno(db, "matriculado", ahora);
 assert.equal(calendario.nivel, "5.º Básico");
 assert.equal(calendario.modulos.length, 15);
-assert.equal(calendario.modulos[0].inicio, "2026-03-09");
+assert.equal(calendario.modulos[0].inicio, "2027-03-08");
 assert.match(calendario.inicio!, /^\d{4}-\d{2}-\d{2}$/);
 assert.match(calendario.fin!, /^\d{4}-\d{2}-\d{2}$/);
 assert.deepEqual(calendario.modulos.map((modulo) => modulo.numero), Array.from({ length: 15 }, (_, i) => i + 1));
@@ -65,7 +65,7 @@ assert.deepEqual(calendario.semanasEvaluacion.map(({ nombre, despuesDelModulo, i
 })));
 
 // Los estados usan límites inclusivos para cada día calendario de Chile.
-const antesDeInicio = await construirMiAno(db, "matriculado", instant("2026-03-08"));
+const antesDeInicio = await construirMiAno(db, "matriculado", instant("2027-03-07"));
 assert.ok(antesDeInicio.modulos.every((modulo) => modulo.estado === "proximo"));
 assert.ok(antesDeInicio.semanasEvaluacion.every((semana) => semana.estado === "proximo"));
 const inicioModulo3 = ymdIn(CHILE_TZ, getModuleStartDate(3, config));
@@ -87,9 +87,9 @@ assert.equal(diaDespuesDelFin.modulos[0].estado, "pasado");
 
 // Una configuración explícita del nivel desplaza el inicio del módulo 1.
 await db.insert(programCalendar).values({
-  academicYear: 2026,
+  academicYear: 2027,
   levelId: "7b",
-  startDate: instant("2026-03-16"),
+  startDate: instant("2027-03-15"),
   moduleDurationWeeks: 2,
   totalModules: 15,
   generalEvaluationWeeks: DEFAULT_CONFIG.generalEvaluationWeeks,
@@ -97,7 +97,7 @@ await db.insert(programCalendar).values({
   holidays: [],
 });
 const calendarioConfigurado = await construirMiAno(db, "matriculado", ahora);
-assert.equal(calendarioConfigurado.modulos[0].inicio, "2026-03-16");
+assert.equal(calendarioConfigurado.modulos[0].inicio, "2027-03-15");
 
 // El payload incluye solo calendario y no contiene nombre ni correo del estudiante.
 assert.deepEqual(Object.keys(calendario).sort(), ["fin", "inicio", "modulos", "nivel", "semanasEvaluacion"]);
