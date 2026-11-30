@@ -5,6 +5,7 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Progress } from "@/components/ui/progress";
 import { cn } from "@/lib/utils";
 import { ChevronLeft, ChevronRight, Check, X, Loader2 } from "lucide-react";
+import { mensajeLimite } from "@/lib/mensajeLimite";
 
 interface Question {
   id: number;
@@ -48,8 +49,7 @@ export function EvaluationQuiz({
         body: JSON.stringify({ answers: submittedAnswers })
       });
       if (res.status === 429) {
-        const { message } = await res.json();
-        throw new Error(message);
+        throw new Error(await mensajeLimite(res));
       }
       if (!res.ok) throw new Error("No se pudo enviar la evaluación. Inténtalo nuevamente.");
       return res.json();

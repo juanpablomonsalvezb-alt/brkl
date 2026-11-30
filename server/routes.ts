@@ -485,6 +485,7 @@ export async function registerRoutes(
     }
   } else if (process.env.REPLIT_DEPLOYMENT) {
     await setupAuth(app);
+    app.set("googleOAuthDisponible", true); // /api/login existe: los portales redirigen ahí
   } else {
     console.log("⚠️  Running in development mode without authentication");
   }

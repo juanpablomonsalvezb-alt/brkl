@@ -41,6 +41,7 @@ import type { LeccionUniversalPiloto } from "@shared/aulaUniversal";
 import GuiaEstudioModulo from "@/components/vortice/GuiaEstudioModulo";
 import "./vortice/curso.css";
 import { PieChart, Pie, Cell, ResponsiveContainer } from "recharts";
+import { mensajeLimite } from "@/lib/mensajeLimite";
 
 // Título que sirve para mostrar; genérico ("Módulo 3") o vacío => null (la UI cae al texto de siempre).
 function tituloEspecifico(titulo: string | null | undefined): string | null {
@@ -511,8 +512,7 @@ export default function CoursePlayer() {
     try {
       const res = await fetch(`/api/evaluations/${evaluationId}`, { credentials: 'include' });
       if (res.status === 429) {
-        const { message } = await res.json();
-        toast({ title: "Intento de hoy utilizado", description: message });
+        toast({ title: "Intento de hoy utilizado", description: await mensajeLimite(res) });
         return;
       }
       if (!res.ok) throw new Error('Failed to load evaluation');
