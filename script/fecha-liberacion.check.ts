@@ -103,8 +103,8 @@ await registerRoutes(server, app);
 console.log = log;
 await new Promise<void>((r) => server.listen(0, "127.0.0.1", r));
 const base = `http://127.0.0.1:${(server.address() as AddressInfo).port}`;
-const pedir = (ruta: string, usuario?: string, cuerpo?: unknown) => fetch(base + ruta, {
-  method: cuerpo ? "POST" : "GET",
+const pedir = (ruta: string, usuario?: string, cuerpo?: unknown, metodo = cuerpo ? "POST" : "GET") => fetch(base + ruta, {
+  method: metodo,
   headers: { "Content-Type": "application/json", ...(usuario ? { "x-test-user": usuario } : {}) },
   body: cuerpo ? JSON.stringify(cuerpo) : undefined,
 });
@@ -115,9 +115,10 @@ try {
   }
   const fechas = async (q: string) => (await pedir(`/api/evaluation-links/fechas?${q}`, "admin")).json();
   assert.deepEqual(await fechas("courseId=ls5&module=1"),
-    { inicio: "2027-03-08", fechas: ["2027-03-10", "2027-03-12", "2027-03-17", "2027-03-19"] });
+    { inicio: "2027-03-08", totalModules: 15, fechas: ["2027-03-10", "2027-03-12", "2027-03-17", "2027-03-19"] });
   assert.equal((await fechas("module=1")).inicio, "2027-03-08", "sin asignatura: calendario general");
   assert.equal((await fechas("courseId=ls5&module=8")).fechas[0], "2027-06-23", "tras la semana general");
+  assert.equal((await fechas("courseId=ls4m&module=1")).totalModules, 12);
   assert.equal((await pedir("/api/evaluation-links/fechas?courseId=ls4m&module=13", "admin")).status, 400);
   assert.equal((await pedir("/api/evaluation-links/fechas?module=x", "admin")).status, 400);
 
@@ -127,9 +128,58 @@ try {
   assert.deepEqual(guardadas.map((l) => l.releaseDate?.getTime()),
     ["2027-03-10", "2027-03-19"].map((d) => midnightIn(CHILE_TZ, d).getTime()));
 
+  // La misma cuenta ve solo lo liberado al cruzar la medianoche chilena.
+  const FechaReal = Date;
+  let reloj = FechaReal.parse("2027-03-10T02:59:59Z");
+  globalThis.Date = class extends FechaReal {
+    constructor(...args: [number?]) { super(...((args.length ? args : [reloj]) as [number])); }
+    static now() { return reloj; }
+  } as DateConstructor;
+  try {
+    const ruta = "/api/evaluation-links/ls5/1";
+    const antes = await pedir(ruta, "alumno");
+    assert.equal(antes.status, 200);
+    assert.deepEqual(await antes.json(), [], "un segundo antes del primer enlace");
+    reloj = FechaReal.parse("2027-03-10T03:00:00Z");
+    const primera = await pedir(ruta, "alumno");
+    assert.equal(primera.status, 200);
+    assert.deepEqual((await primera.json()).map((e: { evaluationNumber: number }) => e.evaluationNumber), [1]);
+    reloj = FechaReal.parse("2027-03-19T03:00:00Z");
+    const ultima = await pedir(ruta, "alumno");
+    assert.equal(ultima.status, 200);
+    assert.deepEqual((await ultima.json()).map((e: { evaluationNumber: number }) => e.evaluationNumber), [1, 4]);
+  } finally {
+    globalThis.Date = FechaReal;
+  }
+
   const fuera = await pedir("/api/evaluation-links", "admin", [{ ...enlaces[0], courseId: "ls4m", moduleNumber: 13 }]);
   assert.equal(fuera.status, 400, "4.º medio tiene 12 módulos");
   assert.equal((await db.select().from(schema.evaluationLinks)).length, 2, "no guarda ni borra nada");
+
+  for (const lote of [
+    [],
+    [{ ...enlaces[0], evaluationNumber: 5 }],
+    [enlaces[0], { ...enlaces[1], moduleNumber: 2 }],
+    [enlaces[0], { ...enlaces[1], courseId: "ls4m" }],
+    [enlaces[0], enlaces[0]],
+  ]) {
+    assert.equal((await pedir("/api/evaluation-links", "admin", lote)).status, 400);
+  }
+  assert.deepEqual((await db.select().from(schema.evaluationLinks)).map(l => l.id).sort(), guardadas.map(l => l.id).sort());
+
+  // Una inserción rechazada dentro del batch tampoco puede borrar los enlaces anteriores.
+  await client.execute(`CREATE TRIGGER links_prueba_rechazo BEFORE INSERT ON evaluation_links
+    WHEN NEW.title = 'rechazar' BEGIN SELECT RAISE(ABORT, 'fallo simulado'); END`);
+  assert.equal((await pedir("/api/evaluation-links", "admin", [{ ...enlaces[0], title: "rechazar" }])).status, 500);
+  assert.deepEqual((await db.select().from(schema.evaluationLinks)).map(l => l.id).sort(), guardadas.map(l => l.id).sort());
+
+  // La edición individual usa el mismo calendario al cambiar el módulo.
+  const rutaEdicion = `/api/evaluation-links/${guardadas[0].id}`;
+  assert.equal((await pedir(rutaEdicion, "alumno", { ...enlaces[0], moduleNumber: 2 }, "PUT")).status, 403);
+  assert.equal((await pedir(rutaEdicion, "admin", { ...enlaces[0], courseId: "ls4m", moduleNumber: 13 }, "PUT")).status, 400);
+  const editada = await pedir(rutaEdicion, "admin", { ...enlaces[0], moduleNumber: 2 }, "PUT");
+  assert.equal(editada.status, 200);
+  assert.equal((await editada.json()).data.releaseDate, midnightIn(CHILE_TZ, "2027-03-24").toISOString());
 
   // La fila de la base tiene prioridad sobre el plan (se consulta el año académico de la fecha).
   await db.insert(schema.programCalendar).values(calendarInputToRow(schema.calendarConfigInputSchema.parse(

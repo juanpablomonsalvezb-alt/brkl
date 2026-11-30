@@ -30,6 +30,24 @@ interface LevelSubject {
   subject?: { id: string; name: string; slug: string };
 }
 
+interface FechasDeModulo {
+  inicio: string;
+  totalModules: number;
+  fechas: string[];
+}
+
+function fechasQuery(courseId: string | null, module: number) {
+  return {
+    queryKey: ["/api/evaluation-links/fechas", courseId, module],
+    queryFn: async (): Promise<FechasDeModulo> => {
+      const params = new URLSearchParams({ courseId: courseId ?? "", module: String(module) });
+      const res = await fetch(`/api/evaluation-links/fechas?${params}`, { credentials: "include" });
+      if (!res.ok) throw new Error("No se pudieron obtener las fechas");
+      return res.json();
+    },
+  };
+}
+
 interface EvaluationSchedule {
   evaluationNumber: 1 | 2 | 3 | 4;
   releaseDateFormatted: string;
@@ -69,15 +87,13 @@ export default function EvaluationLinksAdmin() {
   });
 
   // Las fechas las calcula el servidor con el calendario de la asignatura (días civiles de Chile).
-  const { data: fechas, isError: fechasError } = useQuery<{ inicio: string; fechas: string[] }>({
-    queryKey: ["/api/evaluation-links/fechas", selectedCourse, selectedModule],
-    queryFn: async () => {
-      const params = new URLSearchParams({ courseId: selectedCourse ?? "", module: String(selectedModule) });
-      const res = await fetch(`/api/evaluation-links/fechas?${params}`, { credentials: "include" });
-      if (!res.ok) throw new Error("No se pudieron obtener las fechas");
-      return res.json();
-    },
+  const calendario = useQuery(fechasQuery(selectedCourse, 1));
+  const modulo = useQuery({
+    ...fechasQuery(selectedCourse, selectedModule),
+    enabled: selectedModule !== 1,
   });
+  const { data: fechas, isError: fechasError } = selectedModule === 1 ? calendario : modulo;
+  const totalModules = calendario.data?.totalModules ?? 0;
   const evaluationSchedules: EvaluationSchedule[] = ([1, 2, 3, 4] as const).map((n) => ({
     evaluationNumber: n,
     releaseDateFormatted: fechas ? formatCivil(fechas.fechas[n - 1], "EEEE d 'de' MMMM, yyyy")
@@ -189,7 +205,7 @@ export default function EvaluationLinksAdmin() {
             📝 Configuración de Evaluaciones Gemini
           </h1>
           <p className="text-slate-600">
-            Gestiona los links de evaluaciones generadas por Gemini. Cada módulo tiene 4 evaluaciones que se liberan los martes y viernes.
+            Gestiona los links de evaluaciones generadas por Gemini. Cada módulo tiene 4 evaluaciones que se liberan los miércoles y viernes.
           </p>
         </div>
 
@@ -198,7 +214,7 @@ export default function EvaluationLinksAdmin() {
           <Info className="h-4 w-4 text-blue-600" />
           <AlertDescription className="text-blue-900">
             <strong>Sistema de evaluaciones:</strong> Cada módulo dura 2 semanas y tiene 4 evaluaciones programadas.
-            Las fechas se calculan automáticamente según el calendario del programa{fechas ? ` que inicia el ${formatCivil(fechas.inicio, "d 'de' MMMM, yyyy")}` : ""}.
+            Las fechas se calculan automáticamente según el calendario del programa{calendario.data ? ` que inicia el ${formatCivil(calendario.data.inicio, "d 'de' MMMM, yyyy")}` : ""}.
           </AlertDescription>
         </Alert>
 
@@ -224,7 +240,11 @@ export default function EvaluationLinksAdmin() {
                 {levelSubjects?.map((ls: LevelSubject) => (
                   <button
                     key={ls.id}
-                    onClick={() => setSelectedCourse(ls.id)}
+                    onClick={() => {
+                      if (selectedCourse === ls.id) return;
+                      setSelectedCourse(ls.id);
+                      setSelectedModule(1);
+                    }}
                     className={`p-4 rounded-xl border-2 transition-all text-left ${
                       selectedCourse === ls.id
                         ? "border-primary bg-primary/5 shadow-md"
@@ -232,9 +252,11 @@ export default function EvaluationLinksAdmin() {
                     }`}
                   >
                     <h3 className="font-bold text-slate-900 mb-1">{getCourseDisplayName(ls)}</h3>
-                    <p className="text-sm text-slate-600">
-                      15 módulos · 60 evaluaciones
-                    </p>
+                    {selectedCourse === ls.id && totalModules > 0 && (
+                      <p className="text-sm text-slate-600">
+                        {totalModules} {totalModules === 1 ? "módulo" : "módulos"} · {totalModules * 4} evaluaciones
+                      </p>
+                    )}
                   </button>
                 ))}
               </div>
@@ -255,9 +277,11 @@ export default function EvaluationLinksAdmin() {
               </CardDescription>
             </CardHeader>
             <CardContent>
+              {calendario.isError && <p role="alert">No se pudo cargar el calendario de la asignatura.</p>}
+              {calendario.isPending && <p role="status">Cargando módulos…</p>}
               <Tabs value={selectedModule.toString()} onValueChange={(v) => setSelectedModule(parseInt(v))}>
                 <TabsList className="grid grid-cols-3 md:grid-cols-5 lg:grid-cols-8 gap-2 h-auto">
-                  {[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15].map((num) => (
+                  {Array.from({ length: totalModules }, (_, index) => index + 1).map((num) => (
                     <TabsTrigger key={num} value={num.toString()} className="data-[state=active]:bg-primary data-[state=active]:text-white">
                       Módulo {num}
                     </TabsTrigger>
@@ -365,7 +389,7 @@ export default function EvaluationLinksAdmin() {
                 </Button>
                 <Button
                   onClick={handleSave}
-                  disabled={saveLinksMutation.isPending}
+                  disabled={!fechas || fechasError || isLoadingLinks || saveLinksMutation.isPending}
                   className="gap-2"
                 >
                   {saveLinksMutation.isPending ? (
