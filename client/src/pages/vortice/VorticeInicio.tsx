@@ -67,7 +67,7 @@ export default function VorticeInicio() {
     }
   }, [location, ov, setLocation, datos.sesion]);
 
-  if (!datos.sesion) return <SinSesion cargando={datos.usuario.isLoading} enPreview={datos.enPreview} />;
+  if (!datos.sesion) return <SinSesion cargando={datos.usuario.isLoading} />;
 
   return (
     <VorticeShell variante="estudiante" activo="inicio" nombre={nombre} detalle={nivel?.name ?? "Sin curso asignado"} tramo={ov?.track} salirHref={datos.salir} flotante>

@@ -1,6 +1,9 @@
 // Chequeo del acceso de prueba de Preview. Ejecutar: npm run check:vortice
 import assert from "node:assert/strict";
-import { previewTestLogin } from "../server/previewLogin";
+import express from "express";
+import { createServer } from "node:http";
+import type { AddressInfo } from "node:net";
+import { previewTestLogin, registerPreviewLoginPages } from "../server/previewLogin";
 
 const secret = "s".repeat(40);
 const run = (env: Record<string, string>, headers: Record<string, string>) => {
@@ -44,4 +47,26 @@ assert.equal(conCookie(`ficticio-tutor.${expira + 60}.${firma(contenido)}`), nul
 assert.equal(conCookie(`ficticio-tutor.${firma("ficticio-tutor")}`), null, "formato anterior sin vigencia");
 assert.equal(run({ VERCEL_ENV: "production", PREVIEW_TEST_LOGIN_SECRET: secret }, { cookie: `brkl_preview=${vigente}` }), "sin middleware");
 
+const app = express();
+app.use(express.urlencoded({ extended: false }));
+registerPreviewLoginPages(app, preview);
+const server = createServer(app);
+await new Promise<void>(resolve => server.listen(0, "127.0.0.1", resolve));
+const base = `http://127.0.0.1:${(server.address() as AddressInfo).port}`;
+try {
+  const html = await (await fetch(`${base}/api/preview/entrar?returnTo=%2Ffamilia`)).text();
+  assert.match(html, /name="returnTo" value="\/familia"/);
+  const entrar = (cuenta: string, returnTo = "") => fetch(`${base}/api/preview/entrar`, {
+    method: "POST", body: new URLSearchParams({ cuenta, returnTo }), redirect: "manual",
+  });
+  const familia = await entrar("ficticio-apoderado", "/familia");
+  assert.equal(familia.status, 303);
+  assert.equal(familia.headers.get("location"), "/familia");
+  assert.equal((await entrar("ficticio-estudiante", "/vortice")).headers.get("location"), "/vortice");
+  assert.equal((await entrar("ficticio-apoderado", "//example.test")).headers.get("location"), "/vortice");
+  assert.equal((await entrar("ficticio-admin")).headers.get("location"), "/barkley-admin");
+  assert.equal((await entrar("cuenta-real", "/familia")).status, 400);
+} finally {
+  server.close();
+}
 console.log("previewLogin: ok");

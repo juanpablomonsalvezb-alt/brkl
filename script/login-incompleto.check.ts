@@ -27,6 +27,15 @@ try {
   const base = `http://127.0.0.1:${(server.address() as AddressInfo).port}`;
   assert.equal((await fetch(`${base}/api/health`)).status, 200, "el sitio sigue arriba");
   assert.equal((await fetch(`${base}/api/admin/users`)).status, 401, "lo protegido sigue cerrado");
+  for (const [portal, titulo] of [["alumno", "Portal Alumno"], ["familia", "Portal Familia"]]) {
+    const res = await fetch(`${base}/api/portal/${portal}`, { redirect: "manual" });
+    assert.equal(res.status, 200);
+    assert.equal(res.headers.get("cache-control"), "private, no-store");
+    const pagina = await res.text();
+    assert.ok(pagina.includes(`${titulo} aún no está disponible`));
+    assert.match(pagina, /href="\/#inscripcion"/);
+  }
+
   assert.ok(errores.some((e) => e.includes("Login deshabilitado")), "el error queda registrado");
 } finally {
   console.error = original;

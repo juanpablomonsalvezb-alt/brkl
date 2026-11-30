@@ -564,5 +564,6 @@ export async function setupGoogleAuth(app: Express, options: GoogleAuthOptions =
     }
   });
 
+  app.set("googleOAuthDisponible", true);
   return config;
 }

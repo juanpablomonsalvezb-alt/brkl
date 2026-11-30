@@ -19,7 +19,7 @@ const mismoDia = (a: Date, b: Date) => a.toDateString() === b.toDateString();
 
 export default function VorticeSemana() {
   const datos = useInicioDatos({ brujula: true, mapa: true });
-  if (!datos.sesion) return <SinSesion cargando={datos.usuario.isLoading} enPreview={datos.enPreview} />;
+  if (!datos.sesion) return <SinSesion cargando={datos.usuario.isLoading} />;
 
   const nombre = datos.usuario.data?.firstName || datos.usuario.data?.name?.split(" ")[0] || null;
   const ov = datos.overview.data;

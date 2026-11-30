@@ -85,7 +85,7 @@ export default function VorticeCurriculo() {
     return () => { vigente = false; };
   }, [gradoSeleccionado]);
 
-  if (!datos.sesion) return <SinSesion cargando={datos.usuario.isLoading} enPreview={datos.enPreview} />;
+  if (!datos.sesion) return <SinSesion cargando={datos.usuario.isLoading} />;
 
   const nombre = datos.usuario.data?.firstName || datos.usuario.data?.name?.split(" ")[0] || null;
   const nivel = datos.overview.data?.level;

@@ -40,12 +40,7 @@ import { etiquetaEvaluacion, type EvaluationFunction } from "@shared/clasificaci
 import type { LeccionUniversalPiloto } from "@shared/aulaUniversal";
 import GuiaEstudioModulo from "@/components/vortice/GuiaEstudioModulo";
 import "./vortice/curso.css";
-import {
-  AreaChart, Area,
-  PieChart, Pie, Cell,
-  ResponsiveContainer,
-  XAxis, YAxis, Tooltip
-} from "recharts";
+import { PieChart, Pie, Cell, ResponsiveContainer } from "recharts";
 
 // Título que sirve para mostrar; genérico ("Módulo 3") o vacío => null (la UI cae al texto de siempre).
 function tituloEspecifico(titulo: string | null | undefined): string | null {
@@ -141,7 +136,7 @@ export default function CoursePlayer() {
     enabled: !!courseId
   });
 
-  const { data: calendarData } = useQuery<{
+  const { data: calendarData, isPending: calendarPending, isError: calendarError } = useQuery<{
     modules: Array<{
       moduleNumber: number;
       startDate: string;
@@ -163,6 +158,10 @@ export default function CoursePlayer() {
     enabled: !!courseId
   });
 
+  const modules = calendarData?.modules ?? [];
+  const completedModules = modules.filter(module => module.status === "completed").length;
+  const totalModules = modules.length;
+  const progressPercent = totalModules > 0 ? Math.round(completedModules / totalModules * 100) : 0;
   const currentModuleData = calendarData?.modules?.find(m => m.moduleNumber === currentModule);
   const currentObjectiveId = (currentModuleData as any)?.objective?.id || "";
   const tituloCuadro = tituloEspecifico(currentModuleData?.objective?.title);
@@ -511,6 +510,11 @@ export default function CoursePlayer() {
     setLoadingQuiz(true);
     try {
       const res = await fetch(`/api/evaluations/${evaluationId}`, { credentials: 'include' });
+      if (res.status === 429) {
+        const { message } = await res.json();
+        toast({ title: "Intento de hoy utilizado", description: message });
+        return;
+      }
       if (!res.ok) throw new Error('Failed to load evaluation');
       const data = await res.json();
 
@@ -1027,71 +1031,46 @@ export default function CoursePlayer() {
                   <GeminiCopilotButton levelId={levelCode} variant="sidebar" />
                 </div>
 
-                {/* Progress Chart */}
-                <div className="bg-(--vx-card) border border-(--vx-line) rounded-xl p-4 shadow-sm">
-                  <h4 className="text-xs font-bold text-(--vx-muted) mb-4">Avance Total</h4>
-                  <div className="flex items-center justify-center">
-                    <ResponsiveContainer width={130} height={130}>
-                      <PieChart>
-                        <Pie
-                          data={[
-                            { name: 'Completado', value: Math.round((calendarData?.modules?.filter((m: any) => m.status === 'completed').length || 0) / 15 * 100) || 7 },
-                            { name: 'Pendiente', value: 100 - (Math.round((calendarData?.modules?.filter((m: any) => m.status === 'completed').length || 0) / 15 * 100) || 7) }
-                          ]}
-                          cx="50%"
-                          cy="50%"
-                          innerRadius={40}
-                          outerRadius={55}
-                          paddingAngle={3}
-                          dataKey="value"
-                        >
-                          <Cell fill="var(--vx-primary)" />
-                          <Cell fill="var(--vx-line)" />
-                        </Pie>
-                      </PieChart>
-                    </ResponsiveContainer>
-                  </div>
-                  <div className="text-center -mt-2">
-                    <span className="text-3xl font-bold text-(--vx-primary)">
-                      {Math.round((calendarData?.modules?.filter((m: any) => m.status === 'completed').length || 0) / 15 * 100) || 7}%
-                    </span>
-                    <p className="text-xs text-(--vx-muted)">de la asignatura</p>
-                  </div>
-                </div>
-
-                {/* Connection Time Chart */}
-                <div className="bg-(--vx-card) border border-(--vx-line) rounded-xl p-4 shadow-sm">
-                  <h4 className="text-xs font-bold text-(--vx-muted) mb-3">Tiempo de Conexión</h4>
-                  <ResponsiveContainer width="100%" height={90}>
-                    <AreaChart data={[
-                      { day: 'L', hours: 2.5 },
-                      { day: 'M', hours: 1.8 },
-                      { day: 'X', hours: 3.2 },
-                      { day: 'J', hours: 2.1 },
-                      { day: 'V', hours: 4.5 },
-                      { day: 'S', hours: 1.2 },
-                      { day: 'D', hours: 0.5 },
-                    ]}>
-                      <defs>
-                        <linearGradient id="colorHours" x1="0" y1="0" x2="0" y2="1">
-                          <stop offset="5%" stopColor="var(--vx-primary)" stopOpacity={0.3} />
-                          <stop offset="95%" stopColor="var(--vx-primary)" stopOpacity={0} />
-                        </linearGradient>
-                      </defs>
-                      <XAxis dataKey="day" axisLine={false} tickLine={false} tick={{ fontSize: 10, fill: 'var(--vx-muted)' }} />
-                      <Tooltip
-                        contentStyle={{ background: 'var(--vx-night)', border: 'none', borderRadius: '8px', fontSize: '12px', color: 'var(--vx-card)' }}
-                        labelStyle={{ color: 'var(--vx-card)' }}
-                        formatter={(value: number) => [`${value}h`, 'Tiempo']}
-                      />
-                      <Area type="monotone" dataKey="hours" stroke="var(--vx-primary)" strokeWidth={2} fill="url(#colorHours)" />
-                    </AreaChart>
-                  </ResponsiveContainer>
-                  <div className="text-center mt-2">
-                    <span className="text-2xl font-bold text-(--vx-ink-soft)">15.8h</span>
-                    <p className="text-xs text-(--vx-muted)">esta semana</p>
-                  </div>
-                </div>
+                <section className="bg-(--vx-card) border border-(--vx-line) rounded-xl p-4 shadow-sm" aria-labelledby="course-progress-title">
+                  <h4 id="course-progress-title" className="text-xs font-bold text-(--vx-muted) mb-4">Avance de la asignatura</h4>
+                  {totalModules > 0 ? (
+                    <>
+                      <div className="flex items-center justify-center" aria-hidden="true">
+                        <ResponsiveContainer width={130} height={130}>
+                          <PieChart>
+                            <Pie
+                              data={[
+                                { name: "Completados", value: completedModules },
+                                { name: "Pendientes", value: totalModules - completedModules },
+                              ]}
+                              cx="50%"
+                              cy="50%"
+                              innerRadius={40}
+                              outerRadius={55}
+                              paddingAngle={3}
+                              dataKey="value"
+                            >
+                              <Cell fill="var(--vx-primary)" />
+                              <Cell fill="var(--vx-line)" />
+                            </Pie>
+                          </PieChart>
+                        </ResponsiveContainer>
+                      </div>
+                      <div className="text-center -mt-2">
+                        <span className="text-3xl font-bold text-(--vx-primary)">{progressPercent}%</span>
+                        <p className="text-xs text-(--vx-muted)">{completedModules} de {totalModules} módulos completados</p>
+                      </div>
+                    </>
+                  ) : (
+                    <p className="text-sm text-(--vx-muted)">
+                      {calendarPending
+                        ? "Cargando avance…"
+                        : calendarError
+                          ? "No se pudo cargar el avance."
+                          : "Aún no hay módulos programados."}
+                    </p>
+                  )}
+                </section>
 
                 {/* Estado de evaluaciones del módulo: datos reales, sin puntajes. */}
                 <div className="bg-(--vx-card) border border-(--vx-line) rounded-xl p-4 shadow-sm">

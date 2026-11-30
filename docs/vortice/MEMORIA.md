@@ -19,6 +19,14 @@
 - **Riesgos al publicar:** con credenciales OAuth incompletas todo el sitio responde 500 (decisión de diseño por confirmar); la base necesita las columnas nuevas y quitar `together_presence.email`; rutas hoy anónimas pasan a exigir sesión.
 - **Antes de publicar:** `/code-review` y `/security-review`; revisar en pantalla; decidir si «Portal Alumno» público lleva a `/vortice` y si se muestra el plan mensual con Flow; aplicar o comprobar migraciones en la base de destino.
 
+## Programación en la rama integrada · 2026-11-29
+
+- Integración con el sitio público verificada en Preview. Las 19 rutas prerenderizadas sirven HTML con contenido y mantienen precios y fechas. La inscripción tiene [una prueba automática](../../script/inscripcion-publica.check.ts) con los dos envíos, reinscripción sin duplicados y respaldo cuando falla la base.
+- Portal Alumno y Portal Familia resuelven su destino en el servidor. Preview conserva el destino elegido al entrar con una cuenta ficticia y Google OAuth devuelve a su portal. Con el acceso desactivado se muestra un aviso y el enlace a inscripción.
+- En `vortice/integra-main`, la vista de asignatura usa el avance informado por el calendario y se retiró el gráfico que mostraba horas ficticias.
+- Dirección definió un intento por evaluación y día para las primeras evaluaciones del portal. Se aplica en local con la hora de Chile continental. Ver alcance y pruebas en [evaluación](areas/evaluacion.md#primeras-evaluaciones-del-portal).
+- Estos cambios siguen en la rama local. Para el estado publicado después de recuperar `main`, consultar [relevo GPT](RELEVO_GPT.md).
+
 ## Matemática 5.º Básico · 2026-11-29
 
 - La comprobación de autonomía del piloto de la Unidad 3 está publicada. Tiene diez ejercicios por tema y umbrales de siete aciertos para el recorrido regular y seis para el neurodivergente.

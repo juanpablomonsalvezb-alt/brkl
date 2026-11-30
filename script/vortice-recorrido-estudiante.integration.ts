@@ -10,7 +10,7 @@ import { tmpdir } from "node:os";
 import path from "node:path";
 import express from "express";
 import puppeteer, { type Page } from "puppeteer";
-import { eq } from "drizzle-orm";
+import { eq, inArray } from "drizzle-orm";
 import { generateSQLiteDrizzleJson, generateSQLiteMigration } from "drizzle-kit/api";
 import * as schema from "../shared/schema";
 import { users } from "../shared/models/auth";
@@ -80,7 +80,7 @@ try {
     await new Promise((r) => setTimeout(r, 350));
   };
   const estado = (p: Page, url: string) => p.evaluate(async (u) => (await fetch(u)).status, url);
-  const login = async (p: Page) => {
+  const login = async (p: Page, portal?: "alumno" | "familia") => {
     let destino = "";
     await p.setRequestInterception(true);
     const interceptar = (r: any) => {
@@ -88,12 +88,26 @@ try {
       else void r.continue();
     };
     p.on("request", interceptar);
-    await p.goto(`${base}/api/login`);
+    try {
+      if (portal) {
+        await p.goto(`${base}/`, { waitUntil: "domcontentloaded" });
+        const enlace = `a[href="/api/portal/${portal}"]`;
+        await p.waitForSelector(enlace, { visible: true });
+        await Promise.all([p.waitForNavigation(), p.click(enlace)]);
+      } else {
+        await p.goto(`${base}/api/login`);
+      }
+    } catch (error) {
+      p.off("request", interceptar);
+      await p.setRequestInterception(false);
+      throw error;
+    }
     const u = new URL(destino);
     nonce = u.searchParams.get("nonce")!;
     await p.goto(`${base}/api/callback?${new URLSearchParams({ state: u.searchParams.get("state")!, code: "f" })}`);
     p.off("request", interceptar);
     await p.setRequestInterception(false);
+    if (portal) assert.equal(new URL(p.url()).pathname, portal === "familia" ? "/familia" : "/vortice");
   };
   const errores: string[] = [];
   const nueva = async () => {
@@ -109,13 +123,14 @@ try {
   let p = await nueva();
   await p.goto(`${base}/`, { waitUntil: "domcontentloaded" });
   await espera(p, "PORTAL ALUMNO");
-  log("1 portal href:", await p.evaluate(() => [...document.querySelectorAll("a")].find((a) => a.textContent?.includes("PORTAL ALUMNO"))?.getAttribute("href")));
+  assert.equal(await p.$eval('a[href="/api/portal/alumno"]', a => a.textContent?.trim()), "PORTAL ALUMNO");
+  assert.equal(await p.$eval('a[href="/api/portal/familia"]', a => a.textContent?.trim()), "PORTAL FAMILIA");
   await p.goto(`${base}/vortice`, { waitUntil: "domcontentloaded" });
   await espera(p, "Iniciar sesión");
   assert.deepEqual([await estado(p, "/api/vortice/aula/piloto"), await estado(p, "/api/admin/vortice/institucional/resumen")], [401, 401]);
 
   // 2. Alumno sin matrícula, luego matriculado
-  await login(p);
+  await login(p, "alumno");
   assert.equal(await estado(p, "/api/vortice/aula/piloto"), 403);
   const [u] = await db.select().from(users).where(eq(users.email, "alumno@example.test"));
   await enrollStudentInLevel(db, u.id, "5b");
@@ -123,6 +138,64 @@ try {
   log("2 rol:", perfil.role, "aula:", await estado(p, "/api/vortice/aula/piloto"), "admin:", await estado(p, "/api/admin/vortice/institucional/resumen"));
   assert.equal(perfil.role, "student");
   assert.deepEqual([await estado(p, "/api/vortice/aula/piloto"), await estado(p, "/api/admin/vortice/institucional/resumen")], [200, 403]);
+  // Avance de la asignatura con calendario y evaluación de cierre reales.
+  await p.setViewport({ width: 1440, height: 900 });
+  const curso = `${base}/course/5b-matematica`;
+  await p.goto(curso, { waitUntil: "domcontentloaded" });
+  const avance = 'section[aria-labelledby="course-progress-title"]';
+  const calendario = await p.evaluate(async () => {
+    const res = await fetch("/api/level-subjects/5b-matematica/calendar");
+    if (!res.ok) throw new Error(`Calendario HTTP ${res.status}`);
+    return res.json() as Promise<{ modules: unknown[] }>;
+  });
+  const total = calendario.modules.length;
+  assert.ok(total > 0, "la base de prueba debe devolver módulos");
+  await espera(p, `0 de ${total} módulos completados`);
+  assert.match(await p.$eval(avance, (e) => e.textContent ?? ""), /0%/);
+  assert.doesNotMatch(await texto(p), /Tiempo de Conexión|15\.8h/i);
+
+  const [objetivo] = await db.insert(schema.learningObjectives).values({
+    levelSubjectId: "ls-mat-5b", code: "FIXTURE", title: "Objetivo de prueba", weekNumber: 1,
+  }).returning();
+  const [evaluacionProceso] = await db.insert(schema.moduleEvaluations).values({
+    learningObjectiveId: objetivo.id, evaluationNumber: 1, evaluationFunction: "proceso",
+    title: "Evaluación de prueba", releaseWeek: 1,
+    questionsJson: JSON.stringify([{ id: 1, question: "¿Cuánto es 2 + 2?", options: ["3", "4"], correctAnswer: 1 }]),
+  }).returning();
+  const [cierre] = await db.insert(schema.moduleEvaluations).values({
+    learningObjectiveId: objetivo.id, evaluationNumber: 4, evaluationFunction: "modulo",
+    title: "Cierre de prueba", releaseWeek: 2,
+  }).returning();
+  await db.insert(schema.evaluationProgress).values({
+    userId: u.id, evaluationId: cierre.id, completedAt: new Date(), passed: true,
+  });
+  await p.reload({ waitUntil: "domcontentloaded" });
+  await espera(p, `1 de ${total} módulos completados`);
+  assert.ok((await p.$eval(avance, (e) => e.textContent ?? "")).includes(`${Math.round(100 / total)}%`));
+  const avanzarEvaluacion = '[data-testid="next-evaluation"]';
+  await p.waitForSelector('[data-testid="evaluation-carousel-0"]', { visible: true });
+  await p.click(avanzarEvaluacion);
+  const abrirEvaluacion = '[data-testid="evaluation-carousel-1"]';
+  await p.waitForSelector(abrirEvaluacion, { visible: true });
+  await p.click(abrirEvaluacion);
+  await p.waitForSelector('[data-testid="question-text"]');
+  await p.click('[data-testid="option-0"]');
+  await p.click('[data-testid="submit-evaluation-button"]');
+  await espera(p, "No aprobado");
+  await p.click('[data-testid="close-results-button"]');
+  await p.click(abrirEvaluacion);
+  await espera(p, "Intento de hoy utilizado");
+  assert.equal(await p.$('[data-testid="question-text"]'), null);
+  log("2 avance de asignatura y aviso de intento diario: ok");
+
+  // Separar la evaluación de prueba del recorrido original de Aula.
+  const evaluacionesDePrueba = [evaluacionProceso.id, cierre.id];
+  await db.delete(schema.learningEvents).where(inArray(schema.learningEvents.referencia, evaluacionesDePrueba));
+  await db.delete(schema.evaluationProgress).where(inArray(schema.evaluationProgress.evaluationId, evaluacionesDePrueba));
+  await db.delete(schema.moduleEvaluations).where(inArray(schema.moduleEvaluations.id, evaluacionesDePrueba));
+  await db.delete(schema.learningObjectives).where(eq(schema.learningObjectives.id, objetivo.id));
+  await p.setViewport({ width: 1280, height: 900 });
+
   await p.goto(`${base}/vortice`, { waitUntil: "domcontentloaded" });
   await shot(p, "01-inicio");
   await clic(p, "Abrir Aula Universal");
@@ -221,6 +294,24 @@ try {
   await espera(p, "Comprobación de autonomía").catch(() => {});
   log("8 desborde movil:", await p.evaluate(() => document.documentElement.scrollWidth > window.innerWidth));
   await shot(p, "08-movil");
+  // 9. Familia entra desde portada, conserva el destino OAuth y ve solo sus vínculos.
+  await p.browserContext().close();
+  identidad = "apoderada";
+  p = await nueva();
+  await login(p, "familia");
+  const [apoderada] = await db.select().from(users).where(eq(users.email, "apoderada@example.test"));
+  await db.update(schema.userProfiles).set({ role: "guardian" }).where(eq(schema.userProfiles.userId, apoderada.id));
+  await db.insert(schema.guardianLinks).values({ guardianUserId: apoderada.id, studentUserId: u.id, status: "activo" });
+  await p.goto(`${base}/`, { waitUntil: "domcontentloaded" });
+  await p.waitForSelector('a[href="/api/portal/familia"]', { visible: true });
+  await Promise.all([p.waitForNavigation(), p.click('a[href="/api/portal/familia"]')]);
+  assert.equal(new URL(p.url()).pathname, "/familia");
+  await espera(p, "Acompañamiento semanal");
+  const idsFamilia = await p.evaluate(async () => (await fetch("/api/familia/estudiantes")).json());
+  assert.deepEqual(idsFamilia.map((v: { studentUserId: string }) => v.studentUserId), [u.id]);
+  assert.equal(await estado(p, "/api/admin/vortice/institucional/resumen"), 403);
+  log("9 portales: alumno y familia entran desde la portada; familia ve solo su vínculo");
+
   assert.deepEqual(errores, []);
   log("recorrido estudiante: ok");
 } finally {

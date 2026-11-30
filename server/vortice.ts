@@ -417,8 +417,8 @@ export async function checkEvaluationAccess(
 
 // Evaluaciones abiertas del estudiante (para bloquear el copiloto sin depender del cliente):
 // matrícula activa, liberada, módulo abierto (misma regla que checkEvaluationAccess) y sin
-// intento aprobado. Sin fin de ventana ni límite de intentos (núcleo P0-E pendiente), una
-// evaluación sigue abierta hasta aprobarla: el bloqueo peca por exceso, no por defecto.
+// intento aprobado. El límite diario de entrega no cierra la evaluación: el estudiante puede
+// volver a rendirla otro día y el copiloto sigue bloqueado hasta que apruebe.
 // ponytail: recorre todas las evaluaciones matriculadas en cada mensaje; cachear si pesa.
 export async function openEvaluationsForStudent(
   db: LibSQLDatabase<typeof schema>, userId: string, now: Date,

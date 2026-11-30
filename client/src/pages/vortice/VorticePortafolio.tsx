@@ -15,7 +15,7 @@ const VISIBILIDAD = { privada: ["Privada", "var(--vx-surface)", "var(--vx-ink-so
 export default function VorticePortafolio() {
   const [pestana, setPestana] = useState<"producciones" | "evaluaciones">("producciones");
   const datos = useInicioDatos({ portafolio: true });
-  if (!datos.sesion) return <SinSesion cargando={datos.usuario.isLoading} enPreview={datos.enPreview} />;
+  if (!datos.sesion) return <SinSesion cargando={datos.usuario.isLoading} />;
 
   const nombre = datos.usuario.data?.firstName || datos.usuario.data?.name?.split(" ")[0] || null;
   const ov = datos.overview.data;

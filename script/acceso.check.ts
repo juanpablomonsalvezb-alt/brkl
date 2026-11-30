@@ -9,6 +9,7 @@ if (process.env.NODE_ENV === "production") throw new Error("acceso.check no debe
 process.env.TEST_DATABASE_URL = ":memory:";
 
 const { sql } = await import("drizzle-orm");
+const { ventanaIntentoDiario } = await import("../server/intentoDiarioEvaluacion");
 const { generateSQLiteDrizzleJson, generateSQLiteMigration } = await import("drizzle-kit/api");
 const S = await import("../shared/schema");
 const { db } = await import("../server/db");
@@ -59,7 +60,7 @@ const call = async (method: string, path: string, user?: string, body?: unknown)
     body: body === undefined ? undefined : JSON.stringify(body),
   });
   const text = await res.text();
-  return { status: res.status, text };
+  return { status: res.status, text, headers: res.headers };
 };
 const espera = async (method: string, path: string, user: string | undefined, status: number, nota: string, body?: unknown) =>
   assert.equal((await call(method, path, user, body)).status, status, `${nota}: ${method} ${path} como ${user ?? "anónimo"}`);
@@ -114,7 +115,45 @@ await espera("GET", "/api/admin/tutoria/casos", "admin", 200, "admin autorizado"
 // Evaluación: la pauta no sale antes de tiempo (consulta, envío, metadatos).
 for (const [m, p, b] of [["GET", "/api/evaluations/e1"], ["POST", "/api/evaluations/e1/submit", { answers: [{ questionId: 1, answer: 0 }] }], ["GET", "/api/learning-objectives/oa1/evaluations"], ["GET", "/api/modules/1/evaluations?levelSubjectId=ls1"]] as [string, string, unknown?][]) {
   const r = await call(m, p, "est", b);
+  assert.equal(r.status, 200, `respuesta válida: ${m} ${p}`);
   assert.ok(!/PAUTA_SECRETA|correctAnswer|explanation/.test(r.text), `sin pauta: ${p}`);
+}
+
+// Límite diario: primer envío ya efectuado por est, sin compartir cupo con otro estudiante.
+const envio = { answers: [{ questionId: 1, answer: 1 }] };
+const aviso = await call("GET", "/api/evaluations/e1", "est");
+assert.equal(aviso.status, 429, "el aviso aparece antes de responder");
+assert.ok(Number(aviso.headers.get("retry-after")) > 0);
+assert.match(JSON.parse(aviso.text).message, /mañana/);
+await espera("POST", "/api/evaluations/e1/submit", "est", 429, "segundo envío del día", envio);
+await espera("GET", "/api/evaluations/e1", "otro", 200, "otro estudiante conserva su intento");
+const envios = await Promise.all([
+  call("POST", "/api/evaluations/e1/submit", "otro", envio),
+  call("POST", "/api/evaluations/e1/submit", "otro", envio),
+]);
+assert.deepEqual(envios.map(r => r.status).sort(), [200, 429], "solo un envío simultáneo consume el intento");
+const guardados = await db.select().from(S.evaluationProgress);
+assert.equal(guardados.filter(a => a.userId === "otro" && a.evaluationId === "e1").length, 1);
+
+await db.insert(S.moduleEvaluations).values({
+  id: "e-dia", learningObjectiveId: "oa1", evaluationNumber: 2, title: "Otra evaluación", releaseWeek: 1,
+  questionsJson: JSON.stringify([{ id: 1, question: "¿2+2?", options: ["3", "4"], correctAnswer: 1 }]),
+});
+const { inicio } = ventanaIntentoDiario(new Date());
+await db.insert(S.evaluationProgress).values({
+  userId: "est", evaluationId: "e-dia", completedAt: new Date(inicio.getTime() - 1000), passed: false,
+});
+await espera("POST", "/api/evaluations/e-dia/submit", "est", 200, "intento anterior no cuenta y otra evaluación conserva cupo", envio);
+await espera("POST", "/api/evaluations/e-dia/submit", "est", 429, "un intento aprobado también consume cupo", envio);
+
+for (const [momento, inicioEsperado, finEsperado] of [
+  ["2026-09-06T03:59:59Z", "2026-09-05T04:00:00.000Z", "2026-09-06T04:00:00.000Z"],
+  ["2026-09-06T04:00:00Z", "2026-09-06T04:00:00.000Z", "2026-09-07T03:00:00.000Z"],
+  ["2026-04-04T23:00:00Z", "2026-04-04T03:00:00.000Z", "2026-04-05T04:00:00.000Z"],
+]) {
+  const ventana = ventanaIntentoDiario(new Date(momento));
+  assert.equal(ventana.inicio.toISOString(), inicioEsperado);
+  assert.equal(ventana.fin.toISOString(), finEsperado);
 }
 
 // Evaluación aún no liberada por calendario: denegada antes de servir preguntas o aceptar envíos.

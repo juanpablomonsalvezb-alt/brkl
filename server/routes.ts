@@ -1,4 +1,4 @@
-import type { Express, RequestHandler } from "express";
+import type { Express, RequestHandler, Response } from "express";
 import { createServer, type Server } from "http";
 import { z } from "zod";
 import { and, eq, gte, isNull } from "drizzle-orm";
@@ -83,6 +83,7 @@ import {
   getAllModulesSchedule, getModuleSchedule, getCalendarSummary,
   isEvaluationAvailable, isModuleAvailable, formatModuleDates
 } from "./calendarUtils";
+import { ventanaIntentoDiario } from "./intentoDiarioEvaluacion";
 import {
   resolveCalendarConfig, resolveCalendarConfigForLevelSubject, rowToCalendarInput, calendarInputToRow,
 } from "./calendarConfig";
@@ -499,6 +500,36 @@ export async function registerRoutes(
   if (previewLogin) app.use(previewLogin);
   registerPreviewLoginPages(app, process.env);
   registerAuthRoutes(app);
+
+  app.get(["/api/portal/alumno", "/api/portal/familia"], (req, res) => {
+    res.set("Cache-Control", "private, no-store");
+    const familia = /^\/api\/portal\/familia\/?$/i.test(req.path);
+    const destino = familia ? "/familia" : "/vortice";
+    if (currentUserId(req)) return res.redirect(302, destino);
+
+    const retorno = new URLSearchParams({ returnTo: destino });
+    if (previewLogin) return res.redirect(302, `/api/preview/entrar?${retorno}`);
+    if (app.enabled("googleOAuthDisponible")) return res.redirect(302, `/api/login?${retorno}`);
+
+    const titulo = familia ? "Portal Familia" : "Portal Alumno";
+    return res.type("html").send(`<!doctype html>
+<html lang="es-CL">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>${titulo} · Barkley Instituto</title>
+<style>
+body{margin:0;background:#f5f4ef;color:#14283e;font:1rem/1.6 system-ui,sans-serif}
+main{max-width:34rem;margin:12vh auto;padding:2rem}
+h1{font-size:2rem;line-height:1.2}a{color:#173a83}
+</style>
+<main>
+<h1>${titulo} aún no está disponible</h1>
+<p>El acceso con cuenta todavía no está habilitado. Puedes volver al sitio o consultar el formulario de inscripción.</p>
+<p><a href="/">Volver al inicio</a> · <a href="/#inscripcion">Ir a inscripción</a></p>
+</main>
+</html>`);
+  });
 
   // Protección por prefijo: cubre toda ruta /api/admin/* (también las de faqRoutes, paesRoutes
   // y las que no declaran middleware propio) y las escrituras administrativas sueltas.
@@ -2756,13 +2787,22 @@ export async function registerRoutes(
     }
   });
 
+  const responderLimiteDiario = (res: Response, ahora: Date, fin: Date) => {
+    res.set("Retry-After", String(Math.max(1, Math.ceil((fin.getTime() - ahora.getTime()) / 1000))));
+    return res.status(429).json({
+      message: "Ya rendiste esta evaluación hoy. Puedes volver a rendirla mañana, según la hora de Chile continental.",
+    });
+  };
+
   // Get evaluation with questions for a student
   app.get("/api/evaluations/:id", async (req: any, res) => {
+    res.set("Cache-Control", "no-store");
     try {
       const { id } = req.params;
       const userId = currentUserId(req);
       if (!userId) return res.status(401).json({ message: "Unauthorized" });
-      const access = await checkEvaluationAccess(db, userId, id, new Date());
+      const ahora = new Date();
+      const access = await checkEvaluationAccess(db, userId, id, ahora);
       if (!access.ok) return res.status(access.status).json({ message: access.reason });
       const evaluation = await storage.getModuleEvaluationById(id);
       if (!evaluation) {
@@ -2774,6 +2814,10 @@ export async function registerRoutes(
         return res.status(404).json({ message: "No questions available for this evaluation" });
       }
 
+      const ventana = ventanaIntentoDiario(ahora);
+      if (await storage.hasEvaluationAttemptInWindow(userId, id, ventana)) {
+        return responderLimiteDiario(res, ahora, ventana.fin);
+      }
       const questionsWithoutAnswers = toStudentQuestions(JSON.stringify(gradable));
 
       res.json({
@@ -2791,6 +2835,7 @@ export async function registerRoutes(
 
   // Submit evaluation answers
   app.post("/api/evaluations/:id/submit", async (req: any, res) => {
+    res.set("Cache-Control", "no-store");
     try {
       const { id } = req.params;
       const userId = currentUserId(req);
@@ -2801,7 +2846,8 @@ export async function registerRoutes(
         return res.status(400).json({ message: "Answers must be an array" });
       }
 
-      const access = await checkEvaluationAccess(db, userId, id, new Date());
+      const ahora = new Date();
+      const access = await checkEvaluationAccess(db, userId, id, ahora);
       if (!access.ok) return res.status(access.status).json({ message: access.reason });
 
       const evaluation = await storage.getModuleEvaluationById(id);
@@ -2818,14 +2864,21 @@ export async function registerRoutes(
       const score = Math.round((correctCount / questions.length) * 100);
       const passed = score >= (evaluation.passingScore ?? 60);
 
-      await storage.saveEvaluationAttempt(
-        userId,
-        id,
-        correctCount,
-        questions.length,
-        JSON.stringify(answers),
-        passed
+      const ventana = ventanaIntentoDiario(ahora);
+      const intentoGuardado = await storage.saveEvaluationAttempt(
+        {
+          userId,
+          evaluationId: id,
+          score,
+          totalCorrect: correctCount,
+          totalQuestions: questions.length,
+          answersJson: JSON.stringify(answers),
+          passed,
+        },
+        ahora,
+        ventana,
       );
+      if (!intentoGuardado) return responderLimiteDiario(res, ahora, ventana.fin);
       const evento = { userId, referencia: id, levelSubjectId: access.levelSubjectId };
       await recordEvent(db, { ...evento, tipo: "evaluacion_enviada" });
       if (passed) await recordEvent(db, { ...evento, tipo: "evaluacion_aprobada" });

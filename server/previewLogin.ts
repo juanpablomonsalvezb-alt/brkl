@@ -61,11 +61,17 @@ export function previewTestLogin(env: NodeJS.ProcessEnv): RequestHandler | null 
   };
 }
 
+function retornoPortal(raw: unknown): "/familia" | "/vortice" | undefined {
+  return raw === "/familia" || raw === "/vortice" ? raw : undefined;
+}
+
 // Página para elegir una cuenta ficticia desde el navegador (solo Preview).
 export function registerPreviewLoginPages(app: Express, env: NodeJS.ProcessEnv): void {
   const secret = enabledSecret(env);
   if (!secret) return;
-  app.get("/api/preview/entrar", (_req, res) => {
+  app.get("/api/preview/entrar", (req, res) => {
+    const destino = retornoPortal(req.query.returnTo);
+    const campoRetorno = destino ? `<input type="hidden" name="returnTo" value="${destino}">` : "";
     const botones = CUENTAS_FICTICIAS.map(([id, rol]) =>
       `<button name="cuenta" value="${id}">${rol}<small>${id}</small></button>`).join("");
     res.type("html").send(`<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -76,7 +82,7 @@ h1{font-family:Georgia,serif;font-size:26px;margin:0 0 6px}p{color:#587078;margi
 form{display:grid;gap:10px}button{display:flex;justify-content:space-between;align-items:center;padding:14px 16px;border:1px solid #dfe8e3;border-radius:12px;background:#fbfcfa;color:#173047;font:600 15px Inter,system-ui,sans-serif;cursor:pointer}
 button:hover,button:focus-visible{border-color:#237b72;outline:2px solid #237b72;outline-offset:1px}small{color:#6c7d80;font-weight:400}</style>
 <main><h1>Vista previa de Vórtice</h1><p>Elige una cuenta ficticia. Solo existe en este entorno de pruebas, con datos inventados.</p>
-<form method="post" action="/api/preview/entrar">${botones}</form></main>`);
+<form method="post" action="/api/preview/entrar">${campoRetorno}${botones}</form></main>`);
   });
   // El formulario llega ya interpretado por express.urlencoded (server/index.ts, api/index.ts).
   app.post("/api/preview/entrar", (req, res) => {
@@ -85,7 +91,8 @@ button:hover,button:focus-visible{border-color:#237b72;outline:2px solid #237b72
     const exp = String(Math.floor(Date.now() / 1000) + PREVIEW_TTL_SEC);
     const payload = `${cuenta}.${exp}`;
     res.setHeader("Set-Cookie", `${COOKIE}=${encodeURIComponent(`${payload}.${firmar(secret, payload)}`)}; Path=/; HttpOnly; Secure; SameSite=Lax; Max-Age=${PREVIEW_TTL_SEC}`);
-    res.redirect(303, cuenta === "ficticio-admin" ? "/barkley-admin" : "/vortice");
+    const destino = retornoPortal(req.body?.returnTo) ?? (cuenta === "ficticio-admin" ? "/barkley-admin" : "/vortice");
+    res.redirect(303, destino);
   });
   app.get("/api/preview/salir", (_req, res) => {
     res.setHeader("Set-Cookie", `${COOKIE}=; Path=/; HttpOnly; Secure; SameSite=Lax; Max-Age=0`);

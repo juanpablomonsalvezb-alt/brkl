@@ -9,7 +9,7 @@ import "./vortice.css";
 
 export default function VorticeApoyo() {
   const datos = useInicioDatos();
-  if (!datos.sesion) return <SinSesion cargando={datos.usuario.isLoading} enPreview={datos.enPreview} />;
+  if (!datos.sesion) return <SinSesion cargando={datos.usuario.isLoading} />;
 
   const nombre = datos.usuario.data?.firstName || datos.usuario.data?.name?.split(" ")[0] || null;
   const ov = datos.overview.data;

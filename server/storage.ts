@@ -1,3 +1,4 @@
+import { randomUUID } from "node:crypto";
 import { 
   levels, subjects, levelSubjects, learningObjectives, weeklyResources,
   enrollments, studentProgress, weeklyCompletion, userProfiles,
@@ -16,7 +17,8 @@ type ModuleEvaluation, type InsertModuleEvaluation,
   insertLevelPlanConfigurationSchema
 } from "@shared/schema";
 import { db } from "./db";
-import { eq, and, inArray, desc, getTableColumns, sql } from "drizzle-orm";
+import type { ventanaIntentoDiario } from "./intentoDiarioEvaluacion";
+import { eq, and, inArray, desc, getTableColumns, gte, lt, sql } from "drizzle-orm";
 import {
   etiquetaEvaluacion,
   funcionPorNumero,
@@ -27,6 +29,19 @@ import {
 export type ResultadoActualizarRecurso =
   | { ok: true; resource: WeeklyResource }
   | { ok: false; motivo: "no_encontrado" | "reflexion" };
+
+type VentanaIntento = ReturnType<typeof ventanaIntentoDiario>;
+type DatosIntento = Required<Pick<InsertEvaluationProgress,
+  "userId" | "evaluationId" | "score" | "totalCorrect" | "totalQuestions" | "answersJson" | "passed">>;
+
+function intentoEnVentana(userId: string, evaluationId: string, { inicio, fin }: VentanaIntento) {
+  return and(
+    eq(evaluationProgress.userId, userId),
+    eq(evaluationProgress.evaluationId, evaluationId),
+    gte(evaluationProgress.completedAt, inicio),
+    lt(evaluationProgress.completedAt, fin),
+  );
+}
 
 export interface IStorage {
   // Levels
@@ -89,14 +104,8 @@ export interface IStorage {
   getEvaluationProgressByUser(userId: string, evaluationIds?: string[]): Promise<EvaluationProgress[]>;
   getUserCompletedModules(userId: string, levelSubjectId: string): Promise<number[]>;
   markEvaluationComplete(progress: InsertEvaluationProgress): Promise<EvaluationProgress>;
-  saveEvaluationAttempt(
-    userId: string,
-    evaluationId: string,
-    totalCorrect: number,
-    totalQuestions: number,
-    answersJson: string,
-    passed: boolean
-  ): Promise<EvaluationProgress>;
+  hasEvaluationAttemptInWindow(userId: string, evaluationId: string, ventana: VentanaIntento): Promise<boolean>;
+  saveEvaluationAttempt(datos: DatosIntento, ahora: Date, ventana: VentanaIntento): Promise<boolean>;
   
   // Reservations
   getAllReservations(): Promise<Reservation[]>;
@@ -625,27 +634,27 @@ export class DatabaseStorage implements IStorage {
     return created;
   }
 
-  async saveEvaluationAttempt(
-    userId: string,
-    evaluationId: string,
-    totalCorrect: number,
-    totalQuestions: number,
-    answersJson: string,
-    passed: boolean
-  ): Promise<EvaluationProgress> {
-    const score = Math.round((totalCorrect / totalQuestions) * 100);
-    
-    const [created] = await db.insert(evaluationProgress).values({
-      userId,
-      evaluationId,
-      completedAt: new Date(),
-      score,
-      totalCorrect,
-      totalQuestions,
-      answersJson,
-      passed,
-    }).returning();
-    return created;
+  async hasEvaluationAttemptInWindow(userId: string, evaluationId: string, ventana: VentanaIntento): Promise<boolean> {
+    const [attempt] = await db.select({ id: evaluationProgress.id }).from(evaluationProgress)
+      .where(intentoEnVentana(userId, evaluationId, ventana)).limit(1);
+    return Boolean(attempt);
+  }
+
+  async saveEvaluationAttempt(datos: DatosIntento, ahora: Date, ventana: VentanaIntento): Promise<boolean> {
+    const { userId, evaluationId, score, totalCorrect, totalQuestions, answersJson, passed } = datos;
+    const completedAt = Math.floor(ahora.getTime() / 1000);
+
+    // Una sola sentencia de escritura evita que dos envíos concurrentes registren dos intentos.
+    const result = await db.run(sql`
+      INSERT INTO ${evaluationProgress}
+        (id, user_id, evaluation_id, completed_at, score, total_correct, total_questions, answers_json, passed)
+      SELECT ${randomUUID()}, ${userId}, ${evaluationId}, ${completedAt}, ${score},
+        ${totalCorrect}, ${totalQuestions}, ${answersJson}, ${Number(passed)}
+      WHERE NOT EXISTS (
+        SELECT 1 FROM ${evaluationProgress} WHERE ${intentoEnVentana(userId, evaluationId, ventana)}
+      )
+    `);
+    return result.rowsAffected === 1;
   }
 
   async updateLearningObjectiveModuleInfo(

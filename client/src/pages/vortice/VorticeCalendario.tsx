@@ -225,7 +225,7 @@ export default function VorticeCalendario() {
     simularMutation.mutate({ intensidad: nuevaInt, horizonteSemanas: nuevoHor });
   };
 
-  if (!datos.sesion) return <SinSesion cargando={datos.usuario.isLoading} enPreview={datos.enPreview} />;
+  if (!datos.sesion) return <SinSesion cargando={datos.usuario.isLoading} />;
 
   return (
     <VorticeShell

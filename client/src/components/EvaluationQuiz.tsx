@@ -47,7 +47,11 @@ export function EvaluationQuiz({
         credentials: 'include',
         body: JSON.stringify({ answers: submittedAnswers })
       });
-      if (!res.ok) throw new Error('Failed to submit evaluation');
+      if (res.status === 429) {
+        const { message } = await res.json();
+        throw new Error(message);
+      }
+      if (!res.ok) throw new Error("No se pudo enviar la evaluación. Inténtalo nuevamente.");
       return res.json();
     },
     onSuccess: (data) => {
@@ -197,6 +201,10 @@ export function EvaluationQuiz({
               ))}
             </div>
           </div>
+
+          {submitMutation.isError && (
+            <p role="alert" className="text-sm text-(--vx-rojo)">{submitMutation.error.message}</p>
+          )}
 
           <div className="flex items-center justify-between pt-4 border-t">
             <Button

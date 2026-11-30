@@ -68,7 +68,7 @@ export default function FamiliaVista() {
         <div className="vx-state">
           <h1>Portal Familia</h1>
           <p>Inicia sesión con tu cuenta de apoderado para ver el ritmo de estudio y la orientación semanal.</p>
-          <a className="vx-cta" href={enPreview ? "/api/preview/entrar" : "/api/login"}>Iniciar sesión</a>
+          <a className="vx-cta" href="/api/portal/familia">Iniciar sesión</a>
         </div>
       </div>
     );

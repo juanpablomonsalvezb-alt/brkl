@@ -17,6 +17,9 @@ Sirve para no releer lo que no cambió: `git diff --stat <commit> -- <rutas del 
 | interfaz | `client/src/pages/vortice/`, `client/src/components/vortice/`, `CoursePlayer.tsx`, `AcademicCopilot.tsx` | `819764b` (2026-11-26) | visto en pantalla con datos simulados; ver límites en `areas/interfaz.md` |
 
 ## Registro reciente
+- 2026-11-29, rama integrada local: se comprobó que el `main` activo y remoto (`81751b5`) es ancestro de la rama. Se verificaron 19 rutas públicas y precios en Preview protegido. Se agregó una regresión de inscripción con SQLite desechable y correo simulado. La prueba no valida entrega real desde Resend.
+- 2026-11-29, rama integrada local: accesos de alumno y familia desde portada, con retorno al destino correcto y aviso si el login está deshabilitado.
+- 2026-11-29, rama integrada local: avance de asignatura con datos del calendario y límite diario aprobado para el cuestionario del portal. Ver [evaluación](areas/evaluacion.md#primeras-evaluaciones-del-portal).
 - 2026-11-29: producción restaurada a `main` (`ebde43c`) tras comprobar que la publicación de Vórtice sin `main` había revertido el sitio. Pendiente integrar `main` antes de volver a publicar.
 - 2026-11-29: integrado lo publicado (`bcb7df2`) y commiteado por bloques el trabajo local: Aula y calendario (`9b69a45`), banco en borrador (`0f0380c`), revisión de OA 26 (`986b5ba`), recorrido de estudiante (`4d6274f`). Sin push ni publicación. Estado en `MEMORIA.md`.
 - 2026-11-26: UI-01 pasos 1, 2, 4, 5, 6 (solo «Lo que sé»), 7 y 8 (`945dd30` a `819764b`). Antes: `98c5f43` (preferencias de lectura), SEO del blog (`b9c36ea`, `5060b47`) y blueprint (`ca83df7`). Reemplaza el diseño de la fila `diseno-inicio`.
