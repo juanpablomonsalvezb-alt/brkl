@@ -2,10 +2,11 @@
 
 Carpeta raíz: `~/Downloads/brkl-motor`, rama `vortice/h1b1-p0e-puro` (worktree de `~/Downloads/Moodle-Theme-Creator`). Remoto: `juanpablomonsalvezb-alt/brkl`.
 
-## Roles
-- **Claude = arquitecto.** Diseña, escribe el brief, verifica por su cuenta y puede corregir lo que Junie ya hizo. **No escribe features nuevas desde cero.**
-- **Junie = programador (CLI).** Trabaja en copia aislada: `junie -p . --max-steps=150 "Lee .junie/INSTRUCCIONES_ACTUALES.md y .junie/REGLAS_FIJAS.md y ejecuta la tarea Txx"`. Sin `timeout` en este Mac: usar `perl -e 'alarm shift; exec @ARGV' 3300 <cmd>`. Copias con `git archive HEAD` **más `cp -r .junie`** (en el repo público solo están 3 archivos de `.junie/`) o `rsync --exclude .git --exclude node_modules`, más `git init` propio y `ln -s` a los `node_modules` reales. Nunca copiar el `.git` del worktree.
-- **Junie se equivoca sin verlo** (T30, T33, T34, T35): verificar siempre código de salida real, mutaciones y diff antes de fusionar.
+## Roles (decisión del sostenedor, 29-nov-2026)
+- **Arquitectura: Opus 5.5, esfuerzo medio.** Todo diseño, plan, decisión técnica, modelo de datos, seguridad y revisión se delega al agente `arquitecto` (`.claude/agents/arquitecto.md`).
+- **Programación: Sonnet 5.5, esfuerzo medio.** Todo código, corrección y prueba se delega al agente `programador` (`.claude/agents/programador.md`).
+- Flujo: arquitecto entrega brief, programador implementa, arquitecto revisa el diff. La sesión principal coordina y verifica; no hace por su cuenta lo que corresponde a un agente. Esta instrucción autoriza lanzar esos dos agentes sin preguntar.
+- **Junie** deja de ser el programador por defecto; solo se usa si el sostenedor lo pide.
 
 ## Reglas inamovibles
 1. **Producción solo con la orden «PRODUCCION».** Se publica desde una rama limpia a partir de `main` con solo lo pedido. Vórtice no está en producción desde el 29-nov-2026: se volvió a `main` (`ebde43c`) porque la publicación sin `main` revirtió el sitio. **No publicar desde `vortice/h1b1-p0e-puro` ni desde `1ae023a` sin integrar antes `origin/main`.** Detalle en `docs/vortice/MEMORIA.md`. Cada nueva publicación pide su propia orden. Sin push a `main`, migraciones reales, Turso real ni uso de credenciales de producción sin autorización por etapa.
