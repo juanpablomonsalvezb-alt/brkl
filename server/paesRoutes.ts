@@ -20,20 +20,6 @@ export function registerPaesRoutes(app: Express) {
   // ============================================
   
   // GET: All active subjects (public)
-  app.get("/api/paes/subjects", async (req: Request, res: Response) => {
-    try {
-      const subjects = await db
-        .select()
-        .from(paesSubjects)
-        .where(eq(paesSubjects.isActive, true))
-        .orderBy(paesSubjects.sortOrder, paesSubjects.name);
-
-      return res.json(subjects);
-    } catch (error: any) {
-      console.error("Error fetching PAES subjects:", error);
-      return res.status(500).json({ error: "Error al obtener materias PAES" });
-    }
-  });
 
   // GET: All subjects including inactive (admin)
   app.get("/api/admin/paes/subjects", async (req: Request, res: Response) => {
@@ -125,20 +111,6 @@ export function registerPaesRoutes(app: Express) {
   // ============================================
 
   // GET: All active plans (public)
-  app.get("/api/paes/plans", async (req: Request, res: Response) => {
-    try {
-      const plans = await db
-        .select()
-        .from(paesPlans)
-        .where(eq(paesPlans.isActive, true))
-        .orderBy(paesPlans.sortOrder);
-
-      return res.json(plans);
-    } catch (error: any) {
-      console.error("Error fetching PAES plans:", error);
-      return res.status(500).json({ error: "Error al obtener planes PAES" });
-    }
-  });
 
   // GET: All plans including inactive (admin)
   app.get("/api/admin/paes/plans", async (req: Request, res: Response) => {
@@ -245,28 +217,6 @@ export function registerPaesRoutes(app: Express) {
   });
 
   // POST: Create subscription (public/user)
-  app.post("/api/paes/subscriptions", async (req: Request, res: Response) => {
-    try {
-      const validated = insertPaesSubscriptionSchema.safeParse(req.body);
-      
-      if (!validated.success) {
-        return res.status(400).json({ 
-          error: "Datos inválidos",
-          details: validated.error.errors 
-        });
-      }
-
-      const newSubscription = await db
-        .insert(paesSubscriptions)
-        .values(validated.data)
-        .returning();
-
-      return res.status(201).json(newSubscription[0]);
-    } catch (error: any) {
-      console.error("Error creating PAES subscription:", error);
-      return res.status(500).json({ error: "Error al crear inscripción PAES" });
-    }
-  });
 
   // PUT: Update subscription status (admin)
   app.put("/api/admin/paes/subscriptions/:id", async (req: Request, res: Response) => {

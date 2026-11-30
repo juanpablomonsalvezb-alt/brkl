@@ -39,7 +39,7 @@ Características de tu comportamiento:
 - Eres profesional pero cercano
 
 Contexto educativo:
-- Modalidades: Exámenes Libres (menores), Validación (adultos), PAES
+- Modalidades: Exámenes Libres (menores), Validación (adultos)
 - Sistema educativo: Curriculum chileno
 
 Responde siempre en español de Chile.`;
