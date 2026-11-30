@@ -28,7 +28,7 @@ const { PLAN_ESCOLAR: PE } = await import("../shared/planPrices");
 assert.equal(PE.mensual * PE.mesesMensual, PE.listaAnual);
 assert.equal(PE.listaAnual * PE.descuentoPct / 100, PE.ahorro);
 assert.equal(PE.listaAnual - PE.ahorro, PE.pagoUnico);
-assert.equal(montoDelPlan("paes_lenguaje, paes_ciencias"), 360000, "PAES suma asignaturas");
+assert.equal(montoDelPlan("paes_lenguaje"), null, "PAES ya no se ofrece");
 assert.equal(montoDelPlan("plan_inventado"), null);
 const { planesVisibles } = await import("../shared/planPrices");
 assert.deepEqual(planesVisibles("basica", false).map((p) => p.value), ["basica_plan"], "sin Flow mensual no se ofrece");

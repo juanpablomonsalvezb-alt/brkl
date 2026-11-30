@@ -121,7 +121,7 @@ function PortalBar({ idioma }: { idioma: Idioma }) {
           <a href="/en/support"><User size={15} /> SUPPORT OUR MISSION</a>
         ) : (
           <>
-            <a href="/vortice"><User size={15} /> PORTAL ALUMNO</a>
+            <a href="/#inscripcion"><User size={15} /> PORTAL ALUMNO</a>
             <span style={{ width: 1, height: 16, background: "rgba(255,255,255,0.25)" }} />
             <a href="/#inscripcion"><User size={15} /> PORTAL FAMILIA</a>
           </>

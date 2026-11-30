@@ -55,13 +55,6 @@ export const plansByGroup: Record<string, PlanCatalogOption[]> = {
     { value: "adultos_media2", label: "Plan Media II (3° y 4° Medio) - $440.000", price: "$440.000" },
     { value: "adultos_media2_mentor", label: "Plan Media II (3° y 4° Medio) + Mentor - $668.480", price: "$668.480" },
   ],
-  paes: [
-    { value: "paes_lenguaje", label: "Lenguaje - $200.000", price: "$200.000" },
-    { value: "paes_matematica", label: "Matemática (M1) - $200.000", price: "$200.000" },
-    { value: "paes_matematica2", label: "Matemática 2 (M2) - $240.000", price: "$240.000" },
-    { value: "paes_historia", label: "Historia y Ciencias Sociales - $160.000", price: "$160.000" },
-    { value: "paes_ciencias", label: "Ciencias - $160.000", price: "$160.000" },
-  ],
 };
 
 /**
@@ -78,7 +71,7 @@ const PLANES_MENSUALES = new Set(["basica_plan_mensual", "media1_plan_mensual", 
 
 /**
  * Resuelve la modalidad de cobro, monto por cuota, cantidad de cuotas y plan en Flow.
- * Los planes mensuales no se mezclan con otros planes; PAES admite múltiples asignaturas separadas por coma.
+ * Los planes mensuales no se mezclan con otros planes.
  */
 export function detalleCobroPlan(selectedPlan: string | null | undefined): DetalleCobroPlan | null {
   const planes = (selectedPlan ?? "").split(",").map((p) => p.trim()).filter(Boolean);
@@ -109,8 +102,7 @@ export function detalleCobroPlan(selectedPlan: string | null | undefined): Detal
 }
 
 /**
- * Monto a cobrar por el plan guardado en la reserva. PAES admite varias asignaturas separadas por
- * coma (se suman). Devuelve null si algún plan no existe: el pago no debe crearse.
+ * Monto a cobrar por el plan guardado en la reserva. Varias opciones separadas por coma se suman. Devuelve null si algún plan no existe: el pago no debe crearse.
  */
 export function montoDelPlan(selectedPlan: string | null | undefined): number | null {
   return detalleCobroPlan(selectedPlan)?.monto ?? null;

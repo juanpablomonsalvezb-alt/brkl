@@ -1,4 +1,4 @@
-// Verifica que todos los textos de inicio de cobro estén unificados a enero de 2027 (Tarea 8).
+// Verifica que todos los textos de inicio de cobro estén unificados a «a partir de enero 2027» (Tarea 8).
 // No toca ni prohíbe las menciones legítimas a «Verano Barkley» en enero y febrero.
 // Ejecutar: npm run check:vortice
 import assert from "node:assert/strict";
@@ -35,25 +35,25 @@ for (const ruta of ARCHIVOS_COBRO) {
 }
 
 const ARCHIVOS_ENERO_OBLIGATORIO: Array<[string, RegExp]> = [
-  ["scripts/generate-landings.mjs", /pagas recién en enero de 2027/],
+  ["scripts/generate-landings.mjs", /pagas a partir de enero 2027/],
   ...NIVELES_LANDING.map((s): [string, RegExp] => [
     `client/public/examenes-libres-${s}/index.html`,
-    /pagas recién en enero de 2027/,
+    /pagas a partir de enero 2027/,
   ]),
-  ["client/public/guia-examenes-libres/index.html", /pagas recién en enero de 2027/],
-  ["client/src/pages/Legal.tsx", /sin pagar hasta enero de 2027/],
-  ["client/public/prerendered/reembolso.html", /sin pagar hasta enero de 2027/],
-  ["server/notify.ts", /a partir de <strong>enero de 2027<\/strong>/],
-  ["client/src/pages/Home.tsx", /pagas recién en enero de 2027/],
-  ["client/src/pages/Electivos.tsx", /pagas recién en enero de 2027/],
-  ["client/src/pages/TourPlataforma.tsx", /pagas recién en enero de 2027/],
-  ["client/src/pages/PorDentro.tsx", /Pagas recién en enero de 2027/],
-  ["server/salesChatRoutes.ts", /a partir de enero de 2027/],
+  ["client/public/guia-examenes-libres/index.html", /pagas a partir de enero 2027/],
+  ["client/src/pages/Legal.tsx", /y pagar a partir de enero 2027/],
+  ["client/public/prerendered/reembolso.html", /y pagar a partir de enero 2027/],
+  ["server/notify.ts", /a partir de <strong>enero 2027<\/strong>/],
+  ["client/src/pages/Home.tsx", /pagas a partir de enero 2027/],
+  ["client/src/pages/Electivos.tsx", /pagas a partir de enero 2027/],
+  ["client/src/pages/TourPlataforma.tsx", /pagas a partir de enero 2027/],
+  ["client/src/pages/PorDentro.tsx", /Pagas a partir de enero 2027/],
+  ["server/salesChatRoutes.ts", /a partir de enero 2027/],
 ];
 
 for (const [ruta, re] of ARCHIVOS_ENERO_OBLIGATORIO) {
   const texto = fs.readFileSync(ruta, "utf8");
-  assert.match(texto, re, `${ruta}: falta la fecha unificada de cobro en enero de 2027`);
+  assert.match(texto, re, `${ruta}: falta la fecha unificada de cobro «a partir de enero 2027»`);
 }
 
 console.log(`fechas-cobro: ok (${ARCHIVOS_COBRO.length} archivos revisados)`);

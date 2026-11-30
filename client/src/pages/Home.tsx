@@ -271,7 +271,7 @@ function AdmisionSection({ anchorId }: { anchorId?: string }) {
             Inscríbete ahora.
           </h2>
           <p style={{ fontSize: "clamp(18px,2.4vw,23px)", fontWeight: 600, color: "#cfe0f5", margin: "0 0 6px", lineHeight: 1.4 }}>
-            Sin compromiso, sin costo hoy — <span style={{ color: GOLD }}>pagas recién en enero de 2027</span>.
+            Sin compromiso, sin costo hoy — <span style={{ color: GOLD }}>pagas a partir de enero 2027</span>.
           </p>
           <p style={{ fontSize: 15, color: "#9db3cf", margin: 0 }}>Cupos limitados para el año académico 2027. No hay matrícula disponible para el año en curso.</p>
           <a href="/neurodivergentes" style={{ display: "inline-flex", alignItems: "center", gap: 8, marginTop: 22, color: GOLD, fontWeight: 700, fontSize: 15, textDecoration: "underline", textUnderlineOffset: 4 }}>
@@ -551,7 +551,7 @@ function InscripcionForm() {
           {st==="loading" ? <Loader2 style={{ width: 18, height: 18 }} className="animate-spin" /> : isLast ? <>Quiero inscribirme <ArrowUpRight style={{ width: 18, height: 18 }} /></> : <>Siguiente <ArrowUpRight style={{ width: 18, height: 18 }} /></>}
         </button>
       </div>
-      <p style={{ fontSize: 13, opacity: 0.6, margin: 0 }}>Reserva ahora, sin costo — pagas recién en enero de 2027</p>
+      <p style={{ fontSize: 13, opacity: 0.6, margin: 0 }}>Reserva ahora, sin costo — pagas a partir de enero 2027</p>
     </div>
   );
 }
@@ -1393,7 +1393,7 @@ export default function Home() {
             <div style={{ textAlign: "left" }}>
               <p style={{ fontSize: 13, fontWeight: 700, color: GOLD, textTransform: "uppercase", letterSpacing: "0.08em", margin: "0 0 2px" }}>Cupos limitados — proceso 2027</p>
               <p style={{ fontSize: "clamp(17px,2.4vw,22px)", fontWeight: 700, color: "#fff", margin: 0, lineHeight: 1.3 }}>
-                Reserva tu cupo ahora. <span style={{ color: GOLD }}>Pagas recién en enero de 2027.</span>
+                Reserva tu cupo ahora. <span style={{ color: GOLD }}>Pagas a partir de enero 2027.</span>
               </p>
             </div>
           </div>

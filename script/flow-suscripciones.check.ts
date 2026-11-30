@@ -51,13 +51,14 @@ assert.deepEqual(detalleCobroPlan("media1_plan"), {
   cuotas: 1,
   flowPlanId: null,
 });
-assert.deepEqual(detalleCobroPlan("paes_lenguaje, paes_ciencias"), {
+assert.deepEqual(detalleCobroPlan("adultos_basica, adultos_media1"), {
   modalidad: "unico",
-  monto: 360000,
+  monto: 760000,
   cuotas: 1,
   flowPlanId: null,
 });
-assert.equal(detalleCobroPlan("media1_plan_mensual, paes_lenguaje"), null);
+assert.equal(detalleCobroPlan("paes_lenguaje"), null, "PAES ya no se ofrece");
+assert.equal(detalleCobroPlan("media1_plan_mensual, adultos_basica"), null);
 assert.equal(detalleCobroPlan("plan_inventado"), null);
 assert.equal(detalleCobroPlan(""), null);
 

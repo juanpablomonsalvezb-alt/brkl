@@ -31,3 +31,7 @@ __pycache__/
 !/.junie/REGLAS_FIJAS.md
 !/.junie/PLANTILLA_INFORME.md
 !/.junie/PLANTILLA_TAREA.md
+# Base local de desarrollo: puede contener datos de personas, nunca se versiona.
+db.sqlite
+db.sqlite-*
+*.db

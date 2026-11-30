@@ -86,7 +86,7 @@ de gratuidad juntos — nunca digas solo "es gratis" sin decir cuánto cuesta no
 únicamente para quienes se inscriban hasta el 31 de diciembre; fuera de ese plazo se cobra el
 ${PRECIOS.matricula} completo.
 Plan mensual: ${PRECIOS.escolar}/mes (${PRECIOS.escolarPagos}). Pago único anual: ${PRECIOS.escolarAnual} (${PRECIOS.descuentoAnual} de descuento, ahorra ${PRECIOS.escolarAhorroAnual} vs pagar mes a mes).
-El arancel (mensualidad o pago anual) se empieza a pagar a partir de enero de 2027 — hoy solo se reserva
+El arancel (mensualidad o pago anual) se empieza a pagar a partir de enero 2027 — hoy solo se reserva
 el cupo, sin costo.
 El año de preparación va de marzo a octubre, cuando se rinden los Exámenes Libres.
 Cupos limitados para el ciclo académico 2027 — actualmente NO hay matrícula disponible para el año en

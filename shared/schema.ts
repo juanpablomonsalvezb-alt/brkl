@@ -1072,6 +1072,8 @@ export type InsertPaesSubscription = z.infer<typeof insertPaesSubscriptionSchema
 export const togetherPresence = sqliteTable("together_presence", {
   clientId: text("client_id").primaryKey(),
   displayName: text("display_name").notNull(),
+  // Se conserva vacío: la tabla de producción lo exige NOT NULL y el servidor nunca guarda un correo.
+  email: text("email").notNull().default(""),
   subject: text("subject"),
   lastSeen: integer("last_seen", { mode: "timestamp" }).notNull(),
   // Sala privada (/together/<sala>). null = sala general.

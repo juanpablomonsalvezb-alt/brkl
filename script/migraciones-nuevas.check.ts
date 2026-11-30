@@ -102,7 +102,7 @@ try {
   assert.equal(Number((calMigrado.rows[0] as any).total_modules), 15);
 
   const tpCols = await cMain.execute("PRAGMA table_info(together_presence)");
-  assert.ok(!tpCols.rows.some((r: any) => String(r.name) === "email"), "together_presence.email debe quedar eliminada");
+  assert.ok(tpCols.rows.some((r: any) => String(r.name) === "email"), "together_presence.email se conserva por compatibilidad con producción");
 
   // Columnas T39 y sus CHECK en la consolidada.
   await assert.rejects(

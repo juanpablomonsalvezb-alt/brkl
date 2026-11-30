@@ -123,7 +123,7 @@ export default function TourPlataforma() {
               ¿Listo para verlo funcionando de verdad?
             </h2>
             <p style={{ fontSize: 17, color: "#cfe0f5", margin: "0 0 32px" }}>
-              Reserva tu cupo — sin costo hoy, pagas recién en enero de 2027.
+              Reserva tu cupo — sin costo hoy, pagas a partir de enero 2027.
             </p>
             <motion.a
               href="/#inscripcion"

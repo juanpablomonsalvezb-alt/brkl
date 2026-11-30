@@ -4,7 +4,7 @@
 -- NO APLICADA EN NINGUNA BASE. Aplicar en producción requiere autorización explícita y respaldo previo.
 -- Supone que producción coincide con shared/schema.ts de main (creada con db:push); verificarlo antes.
 -- program_calendar: el INSERT fue corregido a mano (el generado leía columnas que la tabla antigua no tiene).
--- together_presence.email se elimina: el servidor nunca guardaba un valor real (ver docs/privacidad-datos.md).
+-- together_presence.email se conserva (NOT NULL en producción) y siempre queda vacío: el servidor nunca guarda un correo.
 
 CREATE TABLE `brujula_weeks` (
 	`id` text PRIMARY KEY NOT NULL,
@@ -229,7 +229,6 @@ ALTER TABLE `weekly_resources` ADD `pedagogical_step` text;;
 
 ALTER TABLE `weekly_resources` ADD `reflection_prompts` text;;
 
-ALTER TABLE `together_presence` DROP COLUMN `email`;;
 
 -- T37 (Flow recurrente) y T38 (Brújula parte 2): tablas agregadas tras vortice/integracion.
 CREATE TABLE `flow_subscriptions` (

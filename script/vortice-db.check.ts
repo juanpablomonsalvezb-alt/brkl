@@ -178,7 +178,7 @@ console.log("umbral-rubricas: ok");
 const { purgarPresenciaVieja, purgarEventosEmbudoViejos } = await import("../server/retencion");
 const { togetherPresence, funnelEvents } = schema;
 const ahora = new Date(2026, 9, 15, 12, 0, 0);
-assert.ok(!("email" in togetherPresence), "together_presence no debe guardar email");
+assert.equal(togetherPresence.email.default, "", "together_presence.email queda vacío: nunca se guarda un correo");
 await db.insert(togetherPresence).values([
   { clientId: "activo-1", displayName: "Ana", lastSeen: new Date(ahora.getTime() - 20_000) },
   { clientId: "reciente", displayName: "Beto", lastSeen: new Date(ahora.getTime() - 59 * 60_000) },

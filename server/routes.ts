@@ -472,11 +472,15 @@ export async function registerRoutes(
   });
 
   // Setup authentication (BEFORE registering other routes).
-  // Fail-fast: si se declararon credenciales OAuth/OIDC, un fallo de inicialización debe abortar
-  // el arranque en lugar de dejar la aplicación corriendo silenciosamente sin autenticación.
   app.set("trust proxy", 1);
   if (process.env.GOOGLE_CLIENT_ID || process.env.GOOGLE_CLIENT_SECRET) {
-    await setupGoogleAuth(app);
+    try {
+      await setupGoogleAuth(app);
+    } catch (error) {
+      // Falla cerrada para la sesión, no para el sitio: sin login nadie obtiene sesión y las rutas
+      // protegidas responden 401, pero la portada, inscripción y páginas públicas siguen arriba.
+      console.error("[auth] Login deshabilitado: configuración de Google OAuth inválida:", (error as Error).message);
+    }
   } else if (process.env.REPLIT_DEPLOYMENT) {
     await setupAuth(app);
   } else {
