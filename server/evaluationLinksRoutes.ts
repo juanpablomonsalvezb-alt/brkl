@@ -123,6 +123,9 @@ export function registerEvaluationLinksRoutes(app: Express) {
         
         // Calculate and add release date
         const config = await resolveCalendarConfigForLevelSubject(db, result.data.courseId, new Date());
+        if (result.data.moduleNumber > config.totalModules) {
+          throw Object.assign(new Error(`El módulo debe estar entre 1 y ${config.totalModules}`), { status: 400 });
+        }
         const releaseDate = fechasDeModulo(result.data.moduleNumber, config)[result.data.evaluationNumber - 1];
         
         return {
@@ -153,6 +156,7 @@ export function registerEvaluationLinksRoutes(app: Express) {
         data: inserted,
       });
     } catch (error: any) {
+      if (error.status === 400) return res.status(400).json({ error: error.message });
       console.error("Error saving evaluation links:", error);
       return res.status(500).json({ 
         error: "Error al guardar links",

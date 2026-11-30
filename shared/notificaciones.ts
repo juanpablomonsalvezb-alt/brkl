@@ -204,8 +204,9 @@ export function planificarNotificaciones(e: EntradaNotificaciones): Notificacion
   }
 
   // Resumen: de viernes a domingo (si el viernes no se pudo, sale el sábado), una vez por semana.
+  // Antes de que se abra el primer módulo no hay semana que resumir.
   const hayCursos = e.resumen.subjects.length > 0;
-  if (diaSemana >= 5 && hayCursos) {
+  if (diaSemana >= 5 && hayCursos && e.modulos.some((m) => m.abierto)) {
     if (corresponde("resumenSemanal")) {
       agregar("resumenSemanal", e.estudiante, "Tu semana en Barkley", lineasResumen(e, "tu"));
     }

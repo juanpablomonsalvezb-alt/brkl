@@ -127,6 +127,10 @@ try {
   assert.deepEqual(guardadas.map((l) => l.releaseDate?.getTime()),
     ["2027-03-10", "2027-03-19"].map((d) => midnightIn(CHILE_TZ, d).getTime()));
 
+  const fuera = await pedir("/api/evaluation-links", "admin", [{ ...enlaces[0], courseId: "ls4m", moduleNumber: 13 }]);
+  assert.equal(fuera.status, 400, "4.º medio tiene 12 módulos");
+  assert.equal((await db.select().from(schema.evaluationLinks)).length, 2, "no guarda ni borra nada");
+
   // La fila de la base tiene prioridad sobre el plan (se consulta el año académico de la fecha).
   await db.insert(schema.programCalendar).values(calendarInputToRow(schema.calendarConfigInputSchema.parse(
     { academicYear: 2027, levelId: "5b", startDate: "2027-03-15" })));
