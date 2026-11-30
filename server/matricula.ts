@@ -53,14 +53,14 @@ export async function enrollStudentInLevel(db: Db, userId: string, levelId: stri
 
   const levelSubjectIds = db.select({ id: levelSubjects.id }).from(levelSubjects).where(eq(levelSubjects.levelId, levelId));
   await db.batch([
-    db.run(sql`insert into user_profiles (id, user_id, level_id) select ${randomUUID()}, ${userId}, ${levelId}
+    db.run(sql`insert into user_profiles (id, user_id, level_id, created_at) select ${randomUUID()}, ${userId}, ${levelId}, unixepoch()
       where not exists (select 1 from user_profiles where user_id = ${userId})`),
     db.update(userProfiles).set({ levelId }).where(eq(userProfiles.userId, userId)),
     db.update(enrollments).set({ isActive: true })
       .where(and(eq(enrollments.userId, userId), inArray(enrollments.levelSubjectId, levelSubjectIds))),
     db.update(enrollments).set({ isActive: false })
       .where(and(eq(enrollments.userId, userId), eq(enrollments.isActive, true), notInArray(enrollments.levelSubjectId, levelSubjectIds))),
-    ...target.map((lsId) => db.run(sql`insert into enrollments (id, user_id, level_subject_id) select ${randomUUID()}, ${userId}, ${lsId}
+    ...target.map((lsId) => db.run(sql`insert into enrollments (id, user_id, level_subject_id, enrolled_at) select ${randomUUID()}, ${userId}, ${lsId}, unixepoch()
       where not exists (select 1 from enrollments where user_id = ${userId} and level_subject_id = ${lsId})`)),
   ]);
   return result;

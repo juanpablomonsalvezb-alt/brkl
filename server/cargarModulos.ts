@@ -123,7 +123,7 @@ export async function cargarModulos(
       if (escribir) {
         subjectId = randomUUID();
         await client.execute({
-          sql: "INSERT INTO subjects (id, name, slug, description) VALUES (?, ?, ?, ?)",
+          sql: "INSERT INTO subjects (id, name, slug, description, created_at) VALUES (?, ?, ?, ?, unixepoch())",
           args: [subjectId, asig.name, asig.slug, asig.description],
         });
       }

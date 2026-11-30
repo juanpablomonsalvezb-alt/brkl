@@ -73,7 +73,7 @@ async function asegurarActoresX(x: EjecutorSql): Promise<void> {
   ] as const) {
     const existe = (await x("SELECT 1 FROM users WHERE id = ? LIMIT 1", [uid])).rows.length > 0;
     if (!existe) {
-      await x("INSERT INTO users (id, email) VALUES (?, ?)", [uid, email]);
+      await x("INSERT INTO users (id, email, created_at, updated_at) VALUES (?, ?, unixepoch(), unixepoch())", [uid, email]);
     }
   }
 }

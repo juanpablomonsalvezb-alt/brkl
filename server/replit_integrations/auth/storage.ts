@@ -169,7 +169,7 @@ class AuthStorage implements IAuthStorage {
     }
 
     await client.execute({
-      sql: "INSERT INTO user_profiles (id, user_id, role) VALUES (?, ?, 'admin')",
+      sql: "INSERT INTO user_profiles (id, user_id, role, created_at) VALUES (?, ?, 'admin', unixepoch())",
       args: [randomUUID(), userId],
     });
   }
