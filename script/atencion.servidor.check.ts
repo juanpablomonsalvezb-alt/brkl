@@ -8,6 +8,7 @@ import { users } from "../shared/models/auth";
 import { despacharNotificaciones, type Correo } from "../server/notificaciones";
 import { diasSinActividadDe, inicioMedicion, ultimaActividad } from "../server/atencion";
 import { getModuleStartDate } from "../server/calendarUtils";
+import { CONFIG_POR_DEFECTO } from "../server/calendarConfig";
 
 const client = createClient({ url: ":memory:" });
 const ddl = await generateSQLiteMigration(await generateSQLiteDrizzleJson({}), await generateSQLiteDrizzleJson(schema as any));
@@ -105,7 +106,7 @@ await db.insert(programCalendar).values({
 });
 const abril = new Date("2026-04-10T15:00:00Z");
 assert.equal((await inicioMedicion(db, "matricula-tardia", abril))?.toISOString(), "2026-03-12T15:00:00.000Z", "la matrícula posterior gana");
-assert.equal((await inicioMedicion(db, "calendario-tarde", abril))?.getTime(), getModuleStartDate(1).getTime(), "el calendario posterior gana");
+assert.equal((await inicioMedicion(db, "calendario-tarde", abril))?.getTime(), getModuleStartDate(1, CONFIG_POR_DEFECTO).getTime(), "el calendario posterior gana");
 assert.equal((await inicioMedicion(db, "matricula-inactiva", new Date("2026-05-10T15:00:00Z")))?.getTime(), new Date("2026-04-20T04:00:00Z").getTime(), "la matrícula inactiva no cuenta");
 assert.equal(await inicioMedicion(db, "inicio-futuro", abril), null, "no se mide antes del inicio futuro");
 

@@ -4,7 +4,7 @@ import { evaluationLinks, insertEvaluationLinkSchema, userProfiles } from "@shar
 import { eq, and } from "drizzle-orm";
 import { checkModuleAccess, hasActiveEnrollment } from "./vortice";
 import { resolveCalendarConfigForLevelSubject } from "./calendarConfig";
-import { isEvaluationAvailable } from "./calendarUtils";
+import { CHILE_TZ, isEvaluationAvailable, midnightIn } from "./calendarUtils";
 
 type EvaluationLink = typeof evaluationLinks.$inferSelect;
 
@@ -80,7 +80,6 @@ export function registerEvaluationLinksRoutes(app: Express) {
 
   // Helper function to calculate release dates
   function calculateReleaseDate(moduleNumber: number, evaluationNumber: number): Date {
-    const programStartDate = new Date(2026, 2, 9); // Monday, March 9, 2026
     const moduleDurationWeeks = 2;
     
     // Calculate module start (accounting for eval weeks after modules 7 and 15)
@@ -88,23 +87,10 @@ export function registerEvaluationLinksRoutes(app: Express) {
     if (moduleNumber > 7) weeksOffset += 1; // Add eval week after module 7
     if (moduleNumber > 15) weeksOffset += 1; // Add eval week after module 15
     
-    const moduleStart = new Date(programStartDate);
-    moduleStart.setDate(moduleStart.getDate() + (weeksOffset * 7));
-    
-    // Calculate specific evaluation date
-    if (evaluationNumber === 1) {
-      // Week 1 Wednesday (day 2 of module)
-      return new Date(moduleStart.getTime() + (2 * 24 * 60 * 60 * 1000));
-    } else if (evaluationNumber === 2) {
-      // Week 1 Friday (day 4 of module)
-      return new Date(moduleStart.getTime() + (4 * 24 * 60 * 60 * 1000));
-    } else if (evaluationNumber === 3) {
-      // Week 2 Wednesday (day 9 of module)
-      return new Date(moduleStart.getTime() + (9 * 24 * 60 * 60 * 1000));
-    } else {
-      // Week 2 Friday (day 11 of module)
-      return new Date(moduleStart.getTime() + (11 * 24 * 60 * 60 * 1000));
-    }
+    // Semana 1 miércoles y viernes (días 2 y 4 del módulo), semana 2 miércoles y viernes (9 y 11).
+    const dia = [2, 4, 9][evaluationNumber - 1] ?? 11;
+    // Fecha civil del programa (inicio lunes 9 de marzo de 2026), a medianoche de Chile.
+    return midnightIn(CHILE_TZ, new Date(Date.UTC(2026, 2, 9 + weeksOffset * 7 + dia)).toISOString().slice(0, 10));
   }
 
   // POST: Guardar múltiples links de evaluación

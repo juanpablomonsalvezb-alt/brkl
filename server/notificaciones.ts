@@ -19,6 +19,7 @@ import { loadVorticeInput } from "./vortice";
 import { getBrujulaBlocks, getBrujulaPanel } from "./brujula";
 import { diasSinActividadDe } from "./atencion";
 import {
+  CHILE_TZ, ymdIn,
   getModuleStartDate, getEvaluation1ReleaseDate, getEvaluation2ReleaseDate, getEvaluation3ReleaseDate, getEvaluation4ReleaseDate,
 } from "./calendarUtils";
 import { resolveCalendarConfig } from "./calendarConfig";
@@ -35,8 +36,7 @@ export interface Correo {
 export type Transporte = (correo: Correo) => Promise<void>;
 
 // calendarUtils arma las fechas en la hora local del servidor; sus componentes locales son el día del calendario.
-const diaCalendario = (d: Date) =>
-  `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+const diaCalendario = (d: Date) => ymdIn(CHILE_TZ, d);
 const LIBERACION = [getEvaluation1ReleaseDate, getEvaluation2ReleaseDate, getEvaluation3ReleaseDate, getEvaluation4ReleaseDate];
 
 export async function leerPreferencias(db: Db, userId: string): Promise<Preferencias> {

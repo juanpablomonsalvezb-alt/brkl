@@ -46,17 +46,16 @@ export function maxGoalsFor(track: VorticeTrack | null, intensidad: IntensidadBr
   return base;
 }
 
-// Lunes de la semana de `now` (hora local), como "YYYY-MM-DD". Identifica la semana del plan.
+const DIA_CHILE = new Intl.DateTimeFormat("en-CA", { timeZone: "America/Santiago", year: "numeric", month: "2-digit", day: "2-digit" });
+const lunesDe = (ymd: string) => ymdMasDiasCivil(ymd, -((new Date(`${ymd}T12:00:00Z`).getUTCDay() + 6) % 7));
+
+// Lunes de la semana de `now` en Chile, como "YYYY-MM-DD". Identifica la semana del plan; no depende de la zona del proceso.
 export function weekStartOf(now: Date): string {
-  const d = new Date(now.getFullYear(), now.getMonth(), now.getDate());
-  d.setDate(d.getDate() - ((d.getDay() + 6) % 7));
-  const p = (n: number) => String(n).padStart(2, "0");
-  return `${d.getFullYear()}-${p(d.getMonth() + 1)}-${p(d.getDate())}`;
+  return lunesDe(DIA_CHILE.format(now));
 }
 
 export function previousWeekStart(weekStart: string): string {
-  const [y, m, d] = weekStart.split("-").map(Number);
-  return weekStartOf(new Date(y, m - 1, d - 7));
+  return lunesDe(ymdMasDiasCivil(weekStart, -7));
 }
 
 /** Suma `delta` días a una fecha civil "YYYY-MM-DD" en UTC puro (sin deriva por cambio de horario). */

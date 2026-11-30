@@ -12,7 +12,7 @@ import {
   getEvaluation2ReleaseDate, getEvaluation3ReleaseDate, getEvaluation4ReleaseDate, getGeneralEvaluationWeeks,
   type CalendarConfig,
 } from "../server/calendarUtils";
-import { resolveCalendarConfig, calendarInputToRow } from "../server/calendarConfig";
+import { CONFIG_POR_DEFECTO, resolveCalendarConfig, calendarInputToRow } from "../server/calendarConfig";
 import { checkResourceAccess, checkEvaluationAccess, loadVorticeOverview } from "../server/vortice";
 
 const ymd = (d: Date) => ymdIn(CHILE_TZ, d);
@@ -88,7 +88,8 @@ await db.insert(weeklyResources).values([{ id: "r1", learningObjectiveId: "oa1",
 await db.insert(moduleEvaluations).values([{ id: "e1", learningObjectiveId: "oa1", evaluationNumber: 1, title: "Mini 1", releaseWeek: 1 }]);
 
 const abril = new Date("2026-04-01T15:00:00Z");
-assert.equal(await resolveCalendarConfig(db, "7b", abril), DEFAULT_CONFIG); // base vacía
+assert.equal(await resolveCalendarConfig(db, "7b", abril), CONFIG_POR_DEFECTO); // base vacía
+assert.equal(ymdIn(CHILE_TZ, CONFIG_POR_DEFECTO.programStartDate), "2026-03-09"); // mismo día en cualquier zona del proceso
 assert.equal((await checkResourceAccess(db, "u1", "r1", abril)).ok, true);
 
 const input = (x: object) => calendarInputToRow(schema.calendarConfigInputSchema.parse(x));
@@ -98,7 +99,7 @@ await db.insert(programCalendar).values(input({ academicYear: 2026, levelId: "7b
 assert.equal(ymd((await resolveCalendarConfig(db, "7b", abril)).programStartDate), "2026-04-06"); // nivel + año
 assert.equal(ymd((await resolveCalendarConfig(db, "1m", abril)).programStartDate), "2026-03-16"); // otro nivel: la del año
 assert.equal(ymd((await resolveCalendarConfig(db, null, abril)).programStartDate), "2026-03-16");
-assert.equal(await resolveCalendarConfig(db, "7b", new Date("2027-04-01T15:00:00Z")), DEFAULT_CONFIG); // otro año
+assert.equal(await resolveCalendarConfig(db, "7b", new Date("2027-04-01T15:00:00Z")), CONFIG_POR_DEFECTO); // otro año
 // Una sola config por (año, nivel), también para la de todo el año (level_id NULL).
 await assert.rejects(db.insert(programCalendar).values(input({ academicYear: 2026, startDate: "2026-03-02" })));
 await assert.rejects(db.insert(programCalendar).values(input({ academicYear: 2026, levelId: "7b", startDate: "2026-03-02" })));

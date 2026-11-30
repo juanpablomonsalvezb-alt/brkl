@@ -9,7 +9,7 @@ import * as schema from "../shared/schema";
 import { users } from "../shared/models/auth";
 import { levels, programCalendar, levelSubjects } from "../shared/schema";
 import { applyCalendario2027 } from "../server/calendario2027Db";
-import { resolveCalendarConfig, calendarInputToRow } from "../server/calendarConfig";
+import { CONFIG_POR_DEFECTO, resolveCalendarConfig, calendarInputToRow } from "../server/calendarConfig";
 import { checkResourceAccess } from "../server/vortice";
 import {
   DEFAULT_CONFIG, CHILE_TZ, ymdIn, getModuleEndDate, getGeneralEvaluationWeeks,
@@ -188,11 +188,11 @@ async function insertarNivelesAdultos(db: Db) {
 
   for (const adulto of ["nb1", "nb2", "nb3", "nm1", "nm2"]) {
     const cfg = await resolveCalendarConfig(db, adulto, abril2027);
-    assert.strictEqual(cfg, DEFAULT_CONFIG, `${adulto}: debe devolver DEFAULT_CONFIG`);
+    assert.strictEqual(cfg, CONFIG_POR_DEFECTO, `${adulto}: debe devolver DEFAULT_CONFIG`);
   }
 
   const cfgNull = await resolveCalendarConfig(db, null, abril2027);
-  assert.strictEqual(cfgNull, DEFAULT_CONFIG, "null: debe devolver DEFAULT_CONFIG");
+  assert.strictEqual(cfgNull, CONFIG_POR_DEFECTO, "null: debe devolver DEFAULT_CONFIG");
 
   await client.close();
   console.log("✓ Test 6: adultos y null devuelven DEFAULT_CONFIG");
@@ -224,7 +224,7 @@ async function insertarNivelesAdultos(db: Db) {
 
   const abril2026 = new Date("2026-04-01T15:00:00Z");
   const cfg = await resolveCalendarConfig(db, "5b", abril2026);
-  assert.strictEqual(cfg, DEFAULT_CONFIG, "2026: debe devolver DEFAULT_CONFIG");
+  assert.strictEqual(cfg, CONFIG_POR_DEFECTO, "2026: debe devolver DEFAULT_CONFIG");
 
   await client.close();
   console.log("✓ Test 8: año 2026 devuelve DEFAULT_CONFIG");

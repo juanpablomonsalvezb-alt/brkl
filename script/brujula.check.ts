@@ -11,9 +11,9 @@ import { proposeWeeklyPlan, weekStartOf, previousWeekStart, saveWeekSchema, clos
 import { getBrujulaWeek, getBrujulaPanel, saveBrujulaWeek, closeBrujulaWeek } from "../server/brujula";
 
 // --- Semana: lunes local.
-assert.equal(weekStartOf(new Date(2026, 5, 3)), "2026-06-01"); // miércoles
-assert.equal(weekStartOf(new Date(2026, 5, 1)), "2026-06-01"); // lunes
-assert.equal(weekStartOf(new Date(2026, 5, 7, 23, 59)), "2026-06-01"); // domingo
+assert.equal(weekStartOf(new Date("2026-06-03T12:00:00Z")), "2026-06-01"); // miércoles
+assert.equal(weekStartOf(new Date("2026-06-01T04:00:00Z")), "2026-06-01"); // lunes 00:00 en Chile
+assert.equal(weekStartOf(new Date("2026-06-08T03:59:00Z")), "2026-06-01"); // domingo 23:59 en Chile, ya lunes en UTC
 assert.equal(previousWeekStart("2026-03-02"), "2026-02-23");
 
 // --- Propuesta pura: menos avanzadas primero, solo con pendiente abierto, tope por tramo.
@@ -76,7 +76,7 @@ await db.insert(moduleEvaluations).values([
   { id: "e-m1", learningObjectiveId: "oa-m1", evaluationNumber: 2, title: "Cierre", releaseWeek: 1 },
 ]);
 
-const now = new Date(2026, 5, 3); // miércoles 3 de junio de 2026
+const now = new Date(Date.UTC(2026, 5, 3, 12)); // miércoles 3 de junio de 2026
 
 // Sin plan guardado: propuesta sin guardar, máximo 2 metas (básica 1-4).
 const inicial = await getBrujulaWeek(db, "u1", now);
@@ -113,7 +113,7 @@ assert.equal(cierre.data.note, null);
 assert.equal((await getBrujulaWeek(db, "u1", now)).reflection?.difficulty, "concentrarme");
 assert.equal((await saveBrujulaWeek(db, "u1", now, [otro]) as any).status, 409);
 // El lunes siguiente se puede cerrar (o rehacer) la semana anterior, pero no una más antigua.
-const lunes = new Date(2026, 5, 8);
+const lunes = new Date(Date.UTC(2026, 5, 8, 12));
 assert.ok((await closeBrujulaWeek(db, "u1", lunes, { difficulty: "entender", note: "fracciones", weekStart: "2026-06-01" })).ok);
 assert.equal((await closeBrujulaWeek(db, "u1", lunes, { difficulty: "nada", weekStart: "2026-05-25" }) as any).status, 400);
 // Semana nueva: vuelve a proponer, sin arrastre ni castigo.

@@ -8,6 +8,14 @@ import { CHILE_TZ, DEFAULT_CONFIG, midnightIn, ymdIn, type CalendarConfig } from
 
 type Db = LibSQLDatabase<typeof schema>;
 
+// DEFAULT_CONFIG fija el inicio a medianoche de la zona del proceso (calendarUtils está protegido): en UTC
+// eso es el día anterior en Chile. Aquí se ancla al mismo día civil, a medianoche de Chile.
+export const CONFIG_POR_DEFECTO: CalendarConfig = {
+  ...DEFAULT_CONFIG,
+  timeZone: CHILE_TZ,
+  programStartDate: midnightIn(CHILE_TZ, ymdIn(undefined, DEFAULT_CONFIG.programStartDate)),
+};
+
 export function rowToCalendarConfig(row: ProgramCalendar): CalendarConfig {
   return {
     programStartDate: row.startDate,
@@ -47,7 +55,7 @@ export async function resolveCalendarConfig(db: Db, levelId: string | null | und
     levelId ? or(eq(programCalendar.levelId, levelId), isNull(programCalendar.levelId)) : isNull(programCalendar.levelId),
   ));
   const row = rows.find((r) => r.levelId) ?? rows[0];
-  return row ? rowToCalendarConfig(row) : DEFAULT_CONFIG;
+  return row ? rowToCalendarConfig(row) : CONFIG_POR_DEFECTO;
 }
 
 export async function resolveCalendarConfigForLevelSubject(db: Db, levelSubjectId: string, date: Date): Promise<CalendarConfig> {
