@@ -1,8 +1,11 @@
-import { relations } from "drizzle-orm";
-import { sqliteTable, text, integer } from "drizzle-orm/sqlite-core";
+import { relations, sql } from "drizzle-orm";
+import { sqliteTable, text, integer, uniqueIndex, index, check, primaryKey } from "drizzle-orm/sqlite-core";
 import { createInsertSchema } from "drizzle-zod";
 import { z } from "zod";
 import { randomUUID } from "crypto";
+import {
+  PEDAGOGICAL_STEPS, REFLECTION_MAX_PROMPTS, REFLECTION_PROMPT_MAX, REFLECTION_ANSWER_MAX,
+} from "./vortice";
 
 // Re-export auth models (users and sessions tables)
 export * from "./models/auth";
@@ -21,7 +24,7 @@ export const waitlistSignups = sqliteTable("waitlist_signups", {
   // humano para conversarlo en la matrícula real.
   learningProfileInterest: text("learning_profile_interest"),
   notes: text("notes"),
-  createdAt: integer("created_at", { mode: "timestamp" }).defaultNow(),
+  createdAt: integer("created_at", { mode: "timestamp" }).$defaultFn(() => new Date()),
 });
 
 /**
@@ -41,7 +44,7 @@ export const funnelEvents = sqliteTable("funnel_events", {
   source: text("source"),
   // Aleatorio por pestaña: permite contar personas distintas sin identificar a nadie.
   sessionId: text("session_id"),
-  createdAt: integer("created_at", { mode: "timestamp" }).defaultNow(),
+  createdAt: integer("created_at", { mode: "timestamp" }).$defaultFn(() => new Date()),
 });
 
 export const insertFunnelEventSchema = z.object({
@@ -69,9 +72,15 @@ export type InsertWaitlistSignup = z.infer<typeof insertWaitlistSchema>;
 export const userProfiles = sqliteTable("user_profiles", {
   id: text("id").primaryKey().$defaultFn(() => randomUUID()),
   userId: text("user_id").notNull(),
-  role: text("role", { enum: ["admin", "student", "tutor"] }).default("student").notNull(),
+  role: text("role", { enum: ["admin", "student", "tutor", "guardian"] }).default("student").notNull(),
   levelId: text("level_id"),
-  createdAt: integer("created_at", { mode: "timestamp" }).defaultNow(),
+  // Tutor asignado al estudiante (puede ver sus reflexiones). Opcional.
+  tutorUserId: text("tutor_user_id"),
+  // Perfil de evaluación declarado por administración (sin guardar diagnóstico médico).
+  evaluationProfile: text("evaluation_profile", { enum: ["regular", "neurodivergente"] }).default("regular").notNull(),
+  evaluationProfileSetBy: text("evaluation_profile_set_by"),
+  evaluationProfileSetAt: integer("evaluation_profile_set_at", { mode: "timestamp" }),
+  createdAt: integer("created_at", { mode: "timestamp" }).$defaultFn(() => new Date()),
 });
 
 // Import users from auth for foreign key references
@@ -93,7 +102,7 @@ export const subjects = sqliteTable("subjects", {
   name: text("name").notNull(),
   slug: text("slug").notNull().unique(),
   description: text("description"),
-  createdAt: integer("created_at", { mode: "timestamp" }).defaultNow(),
+  createdAt: integer("created_at", { mode: "timestamp" }).$defaultFn(() => new Date()),
 });
 
 // Level-Subject association (which subjects are in which levels)
@@ -104,6 +113,8 @@ export const levelSubjects = sqliteTable("level_subjects", {
   totalOAs: integer("total_oas").default(0),
   textbookPdfUrl: text("textbook_pdf_url"),
   textbookTitle: text("textbook_title"),
+  // M-R06 (D3): bandera de entrega gradual por asignatura (`aula_universal` | `legacy`).
+  deliveryMode: text("delivery_mode", { enum: ["legacy", "aula_universal"] }).default("legacy").notNull(),
 });
 
 // Learning Objectives (OAs - Objetivos de Aprendizaje) / Módulos
@@ -123,20 +134,64 @@ export const learningObjectives = sqliteTable("learning_objectives", {
   wordDocUrl: text("word_doc_url"), // URL del documento Word original
 });
 
-// Program Calendar Configuration
+// Calendario por año académico y nivel (opcional). Sin fila aplicable rige DEFAULT_CONFIG
+// (server/calendarUtils.ts). Prioridad: nivel + año > año (level_id NULL) > DEFAULT_CONFIG.
 export const programCalendar = sqliteTable("program_calendar", {
   id: text("id").primaryKey().$defaultFn(() => randomUUID()),
-  levelId: text("level_id").notNull().references(() => levels.id),
-  startDate: integer("start_date", { mode: "timestamp" }).notNull(), // March 9, 2026
+  academicYear: integer("academic_year").notNull(),
+  levelId: text("level_id").references(() => levels.id), // NULL = todo el año, cualquier nivel
+  startDate: integer("start_date", { mode: "timestamp" }).notNull(), // lunes, 00:00 hora de Chile
   moduleDurationWeeks: integer("module_duration_weeks").default(2).notNull(),
-  createdAt: integer("created_at", { mode: "timestamp" }).defaultNow(),
-});
+  totalModules: integer("total_modules").default(15).notNull(),
+  generalEvaluationWeeks: text("general_evaluation_weeks", { mode: "json" })
+    .$type<{ afterModule: number; name: string }[]>().default(sql`'[]'`).notNull(),
+  breaks: text("breaks", { mode: "json" }).$type<{ start: string; end: string; name?: string }[]>().default(sql`'[]'`).notNull(),
+  holidays: text("holidays", { mode: "json" }).$type<string[]>().default(sql`'[]'`).notNull(),
+  createdAt: integer("created_at", { mode: "timestamp" }).$defaultFn(() => new Date()),
+  updatedAt: integer("updated_at", { mode: "timestamp" }),
+}, (table) => [
+  // Una config por (año, nivel). En SQLite dos NULL no chocan en un índice único: la de todo el año
+  // (level_id NULL) necesita su propio índice parcial.
+  uniqueIndex("program_calendar_year_level_unique").on(table.academicYear, table.levelId),
+  uniqueIndex("program_calendar_year_all_levels_unique").on(table.academicYear).where(sql`${table.levelId} IS NULL`),
+]);
 
-// Module Evaluations (4 per module - Wed/Fri for 2 weeks)
+const ymdDate = z.string().regex(/^\d{4}-\d{2}-\d{2}$/, "Formato YYYY-MM-DD")
+  .refine((v) => !Number.isNaN(Date.parse(`${v}T00:00:00Z`)) && new Date(`${v}T00:00:00Z`).toISOString().startsWith(v), "Fecha inválida");
+
+// Entrada de los endpoints admin de calendario. Fechas como día calendario de Chile.
+export const calendarConfigInputSchema = z.object({
+  academicYear: z.number().int().min(2020).max(2100),
+  levelId: z.string().trim().min(1).max(20).nullable().default(null),
+  startDate: ymdDate.refine((v) => new Date(`${v}T12:00:00Z`).getUTCDay() === 1, "La fecha de inicio debe ser lunes"),
+  moduleDurationWeeks: z.number().int().min(1).max(8).default(2),
+  totalModules: z.number().int().min(1).max(40).default(15),
+  generalEvaluationWeeks: z.array(z.object({
+    afterModule: z.number().int().min(1),
+    name: z.string().trim().min(1).max(120),
+  })).max(10).default([
+    { afterModule: 7, name: "Semana de Evaluaciones Generales (Primer Semestre)" },
+    { afterModule: 15, name: "Semana de Evaluaciones Finales" },
+  ]),
+  breaks: z.array(z.object({
+    start: ymdDate,
+    end: ymdDate,
+    name: z.string().trim().max(120).optional(),
+  }).refine((b) => b.start <= b.end, "El receso termina antes de empezar")).max(20).default([]),
+  holidays: z.array(ymdDate).max(60).default([]),
+}).strict()
+  .refine((c) => c.startDate.startsWith(`${c.academicYear}-`), { message: "La fecha de inicio debe caer en el año académico", path: ["startDate"] })
+  .refine((c) => c.generalEvaluationWeeks.every((w) => w.afterModule <= c.totalModules), {
+    message: "Semana de evaluación general después de un módulo inexistente", path: ["generalEvaluationWeeks"],
+  });
+export type CalendarConfigInput = z.infer<typeof calendarConfigInputSchema>;
+
+// Module Evaluations (0 = diagnóstico, 1-3 = proceso, 4 = evaluación del módulo)
 export const moduleEvaluations = sqliteTable("module_evaluations", {
   id: text("id").primaryKey().$defaultFn(() => randomUUID()),
   learningObjectiveId: text("learning_objective_id").notNull().references(() => learningObjectives.id),
-  evaluationNumber: integer("evaluation_number").notNull(), // 1, 2, 3, or 4
+  evaluationNumber: integer("evaluation_number").notNull(), // 0 = diagnóstico, 1-3 = proceso, 4 = evaluación del módulo
+  evaluationFunction: text("evaluation_function", { enum: ["diagnostico", "proceso", "modulo"] }),
   title: text("title").notNull(),
   description: text("description"),
   releaseDay: integer("release_day").default(5).notNull(), // Day of week (3 = Wed, 5 = Fri)
@@ -148,7 +203,7 @@ export const moduleEvaluations = sqliteTable("module_evaluations", {
   passingScore: integer("passing_score").default(60), // Passing percentage (60%)
   generatedAt: integer("generated_at", { mode: "timestamp" }), // When questions were generated by AI
   isRequired: integer("is_required", { mode: "boolean" }).default(true),
-  createdAt: integer("created_at", { mode: "timestamp" }).defaultNow(),
+  createdAt: integer("created_at", { mode: "timestamp" }).$defaultFn(() => new Date()),
 });
 
 // Student Evaluation Progress
@@ -164,20 +219,36 @@ export const evaluationProgress = sqliteTable("evaluation_progress", {
   passed: integer("passed", { mode: "boolean" }).default(false),
 });
 
+// Vórtice familia: vínculo apoderado ↔ estudiante, creado por admin. Solo "activo" da acceso (lectura).
+export const guardianLinks = sqliteTable("guardian_links", {
+  id: text("id").primaryKey().$defaultFn(() => randomUUID()),
+  guardianUserId: text("guardian_user_id").notNull().references(() => users.id),
+  studentUserId: text("student_user_id").notNull().references(() => users.id),
+  status: text("status", { enum: ["pendiente", "activo"] }).default("pendiente").notNull(),
+  createdBy: text("created_by"),
+  createdAt: integer("created_at", { mode: "timestamp" }).$defaultFn(() => new Date()),
+}, (t) => [uniqueIndex("guardian_links_pair_idx").on(t.guardianUserId, t.studentUserId)]);
+
+export type GuardianLink = typeof guardianLinks.$inferSelect;
+
 // Weekly Resources (7 tipos por semana)
 export const weeklyResources = sqliteTable("weekly_resources", {
   id: text("id").primaryKey().$defaultFn(() => randomUUID()),
   learningObjectiveId: text("learning_objective_id").notNull().references(() => learningObjectives.id),
-  resourceType: text("resource_type", { enum: ["video", "infografia", "audio", "presentacion"] }).notNull(),
+  resourceType: text("resource_type", { enum: ["video", "infografia", "audio", "presentacion", "reflexion"] }).notNull(),
   title: text("title").notNull(),
   notebookLmUrl: text("notebook_lm_url"),
   barkleyFoundation: text("barkley_foundation"), // "Activación Atencional (Barkley)"
   studentHelp: text("student_help"), // "Voz al alumno" text
   pedagogicalObjective: text("pedagogical_objective"),
+  // Paso de la secuencia pedagógica del objetivo; null = sin asignar (orden por sortOrder).
+  pedagogicalStep: text("pedagogical_step", { enum: PEDAGOGICAL_STEPS }),
+  // Solo recursos "reflexion": JSON con las preguntas breves (string[]).
+  reflectionPrompts: text("reflection_prompts"),
   sortOrder: integer("sort_order").default(0).notNull(),
   isActive: integer("is_active", { mode: "boolean" }).default(true),
-  createdAt: integer("created_at", { mode: "timestamp" }).defaultNow(),
-  updatedAt: integer("updated_at", { mode: "timestamp" }).defaultNow(),
+  createdAt: integer("created_at", { mode: "timestamp" }).$defaultFn(() => new Date()),
+  updatedAt: integer("updated_at", { mode: "timestamp" }).$defaultFn(() => new Date()),
 });
 
 // Student Enrollments
@@ -185,7 +256,7 @@ export const enrollments = sqliteTable("enrollments", {
   id: text("id").primaryKey().$defaultFn(() => randomUUID()),
   userId: text("user_id").notNull().references(() => users.id),
   levelSubjectId: text("level_subject_id").notNull().references(() => levelSubjects.id),
-  enrolledAt: integer("enrolled_at", { mode: "timestamp" }).defaultNow(),
+  enrolledAt: integer("enrolled_at", { mode: "timestamp" }).$defaultFn(() => new Date()),
   isActive: integer("is_active", { mode: "boolean" }).default(true),
 });
 
@@ -194,9 +265,97 @@ export const studentProgress = sqliteTable("student_progress", {
   id: text("id").primaryKey().$defaultFn(() => randomUUID()),
   userId: text("user_id").notNull().references(() => users.id),
   resourceId: text("resource_id").notNull().references(() => weeklyResources.id),
-  completedAt: integer("completed_at", { mode: "timestamp" }).defaultNow(),
+  completedAt: integer("completed_at", { mode: "timestamp" }).$defaultFn(() => new Date()),
   score: integer("score"), // For cuestionario
 });
+
+// Vórtice: repaso espaciado. Una fila por pregunta de evaluación ya respondida por el estudiante.
+// box = caja Leitner (0..3, ver shared/repaso.ts); dueDay = próximo repaso, "YYYY-MM-DD" hora de Chile.
+export const reviewItems = sqliteTable("review_items", {
+  id: text("id").primaryKey().$defaultFn(() => randomUUID()),
+  userId: text("user_id").notNull().references(() => users.id),
+  evaluationId: text("evaluation_id").notNull().references(() => moduleEvaluations.id),
+  questionId: integer("question_id").notNull(),
+  box: integer("box").default(0).notNull(),
+  dueDay: text("due_day").notNull(),
+  reviews: integer("reviews").default(0).notNull(),
+  lastReviewedAt: integer("last_reviewed_at", { mode: "timestamp" }),
+  createdAt: integer("created_at", { mode: "timestamp" }).$defaultFn(() => new Date()),
+}, (t) => [
+  uniqueIndex("review_items_user_question_idx").on(t.userId, t.evaluationId, t.questionId),
+]);
+
+/**
+ * Analítica de aprendizaje, capa mínima: qué pasó, con qué recurso o evaluación y cuándo.
+ * Sin texto libre, sin IP, sin user agent ni duración: solo lo necesario para ver si un
+ * objetivo se está logrando. Se registra desde el servidor (server/analitica.ts) y se
+ * borra pasados RETENCION_MESES.
+ */
+export const LEARNING_EVENT_TYPES = [
+  "recurso_abierto", "recurso_completado", "evaluacion_enviada",
+  "evaluacion_aprobada", "ayuda_solicitada", "repaso_respondido",
+] as const;
+export type LearningEventType = (typeof LEARNING_EVENT_TYPES)[number];
+
+export const learningEvents = sqliteTable("learning_events", {
+  id: text("id").primaryKey().$defaultFn(() => randomUUID()),
+  userId: text("user_id").notNull().references(() => users.id),
+  tipo: text("tipo", { enum: LEARNING_EVENT_TYPES }).notNull(),
+  // Id del recurso o la evaluación; nunca contenido.
+  referencia: text("referencia").notNull(),
+  levelSubjectId: text("level_subject_id").notNull().references(() => levelSubjects.id),
+  createdAt: integer("created_at", { mode: "timestamp" }).notNull(),
+}, (t) => [
+  index("idx_learning_events_ls_fecha").on(t.levelSubjectId, t.createdAt),
+  index("idx_learning_events_user_fecha").on(t.userId, t.createdAt),
+]);
+
+// Vórtice · Portafolio: evidencias que el estudiante elige de su trabajo, vinculadas a un objetivo.
+// Nunca públicas: privada (solo el estudiante) < tutor < familia (tutor y familia).
+// ponytail: sin almacenamiento binario; un archivo futuro se guardaría fuera (p. ej. Vercel Blob/S3) y aquí solo su URL https.
+export const portfolioEvidences = sqliteTable("portfolio_evidences", {
+  id: text("id").primaryKey().$defaultFn(() => randomUUID()),
+  userId: text("user_id").notNull().references(() => users.id),
+  learningObjectiveId: text("learning_objective_id").notNull().references(() => learningObjectives.id),
+  kind: text("kind", { enum: ["texto", "enlace", "evaluacion"] }).notNull(),
+  title: text("title").notNull(),
+  reflection: text("reflection").notNull().default(""),
+  content: text("content"), // kind = texto
+  url: text("url"), // kind = enlace (solo https)
+  evaluationProgressId: text("evaluation_progress_id").references(() => evaluationProgress.id), // kind = evaluacion, propia
+  visibility: text("visibility", { enum: ["privada", "tutor", "familia"] }).default("privada").notNull(),
+  createdAt: integer("created_at", { mode: "timestamp" }).$defaultFn(() => new Date()),
+  updatedAt: integer("updated_at", { mode: "timestamp" }).$defaultFn(() => new Date()),
+}, (t) => [index("portfolio_evidences_user_idx").on(t.userId)]);
+
+// Historial de mejora: una fila por cada versión del contenido (la 1 es la creación).
+export const portfolioEvidenceVersions = sqliteTable("portfolio_evidence_versions", {
+  id: text("id").primaryKey().$defaultFn(() => randomUUID()),
+  evidenceId: text("evidence_id").notNull().references(() => portfolioEvidences.id, { onDelete: "cascade" }),
+  version: integer("version").notNull(),
+  kind: text("kind", { enum: ["texto", "enlace", "evaluacion"] }).notNull(),
+  title: text("title").notNull(),
+  reflection: text("reflection").notNull().default(""),
+  content: text("content"),
+  url: text("url"),
+  evaluationProgressId: text("evaluation_progress_id"),
+  createdAt: integer("created_at", { mode: "timestamp" }).$defaultFn(() => new Date()),
+}, (t) => [uniqueIndex("portfolio_evidence_versions_uq").on(t.evidenceId, t.version)]);
+
+// Respuestas de reflexión: una fila por estudiante y recurso (se sobrescribe al reenviar).
+// Visibles solo para el estudiante, su tutor asignado o un admin (canViewReflection).
+export const reflectionResponses = sqliteTable("reflection_responses", {
+  id: text("id").primaryKey().$defaultFn(() => randomUUID()),
+  userId: text("user_id").notNull().references(() => users.id),
+  resourceId: text("resource_id").notNull().references(() => weeklyResources.id),
+  answersJson: text("answers_json").notNull(), // JSON string[]
+  createdAt: integer("created_at", { mode: "timestamp" }).$defaultFn(() => new Date()),
+  updatedAt: integer("updated_at", { mode: "timestamp" }).$defaultFn(() => new Date()),
+}, (t) => [
+  uniqueIndex("reflection_responses_user_resource_idx").on(t.userId, t.resourceId),
+  // Tope duro en la base además de zod: 5 × 500 caracteres aun con escapes JSON (peor caso \uXXXX = 6×).
+  check("reflection_answers_len", sql`length(${t.answersJson}) <= 16000`),
+]);
 
 // Weekly completion status
 export const weeklyCompletion = sqliteTable("weekly_completion", {
@@ -206,6 +365,26 @@ export const weeklyCompletion = sqliteTable("weekly_completion", {
   isComplete: integer("is_complete", { mode: "boolean" }).default(false),
   completedAt: integer("completed_at", { mode: "timestamp" }),
   examScore: integer("exam_score"),
+});
+
+// Umbral™: rúbrica por objetivo de aprendizaje, visible antes de evaluar.
+// Cada edición publicada es una versión nueva; las anteriores se conservan (trazabilidad).
+export const rubrics = sqliteTable("rubrics", {
+  id: text("id").primaryKey().$defaultFn(() => randomUUID()),
+  learningObjectiveId: text("learning_objective_id").notNull().references(() => learningObjectives.id),
+  title: text("title").notNull(),
+  version: integer("version").notNull(),
+  isPublished: integer("is_published", { mode: "boolean" }).default(false).notNull(),
+  createdAt: integer("created_at", { mode: "timestamp" }).$defaultFn(() => new Date()),
+}, (t) => [uniqueIndex("rubrics_objective_version_uq").on(t.learningObjectiveId, t.version)]);
+
+// Criterio de una rúbrica. performanceLevels: JSON [{ label: "Inicial", description: "..." }, ...]
+export const rubricCriteria = sqliteTable("rubric_criteria", {
+  id: text("id").primaryKey().$defaultFn(() => randomUUID()),
+  rubricId: text("rubric_id").notNull().references(() => rubrics.id),
+  description: text("description").notNull(),
+  performanceLevels: text("performance_levels", { mode: "json" }).$type<{ label: string; description: string }[]>().notNull(),
+  sortOrder: integer("sort_order").default(0).notNull(),
 });
 
 // Relations
@@ -277,12 +456,38 @@ export const insertSubjectSchema = createInsertSchema(subjects).omit({ id: true,
 export const insertLevelSubjectSchema = createInsertSchema(levelSubjects).omit({ id: true });
 export const insertLearningObjectiveSchema = createInsertSchema(learningObjectives).omit({ id: true });
 export const insertWeeklyResourceSchema = createInsertSchema(weeklyResources).omit({ id: true, createdAt: true, updatedAt: true });
+// R1: PATCH general de un recurso. Lista blanca estricta de metadatos: cualquier otra propiedad (id,
+// learningObjectiveId, createdAt, updatedAt, pedagogicalStep, reflectionPrompts o desconocida) rechaza el
+// cuerpo completo. El módulo no se mueve por aquí; el paso pedagógico y las preguntas de reflexión tienen su
+// ruta propia (updatePedagogicalStepSchema). `title` conserva la exigencia del esquema de creación; no se
+// agrega validación de formato a `notebookLmUrl`.
+export const updateWeeklyResourceSchema = z.object({
+  title: z.string(),
+  notebookLmUrl: z.string().nullable(),
+  barkleyFoundation: z.string().nullable(),
+  studentHelp: z.string().nullable(),
+  pedagogicalObjective: z.string().nullable(),
+  sortOrder: z.number().int(),
+  isActive: z.boolean(),
+  resourceType: z.enum(weeklyResources.resourceType.enumValues),
+}).partial().strict().refine((v) => Object.keys(v).length > 0, { message: "Sin campos para actualizar" });
 export const insertEnrollmentSchema = createInsertSchema(enrollments).omit({ id: true, enrolledAt: true });
 export const insertStudentProgressSchema = createInsertSchema(studentProgress).omit({ id: true, completedAt: true });
 export const insertUserProfileSchema = createInsertSchema(userProfiles).omit({ id: true, createdAt: true });
 export const insertProgramCalendarSchema = createInsertSchema(programCalendar).omit({ id: true, createdAt: true });
 export const insertModuleEvaluationSchema = createInsertSchema(moduleEvaluations).omit({ id: true, createdAt: true });
 export const insertEvaluationProgressSchema = createInsertSchema(evaluationProgress).omit({ id: true });
+
+// Vórtice: secuencia pedagógica y reflexión.
+export const pedagogicalStepSchema = z.enum(PEDAGOGICAL_STEPS);
+export const reflectionPromptsSchema = z.array(z.string().trim().min(1).max(REFLECTION_PROMPT_MAX)).min(1).max(REFLECTION_MAX_PROMPTS);
+export const updatePedagogicalStepSchema = z.object({
+  pedagogicalStep: pedagogicalStepSchema.nullable(),
+  reflectionPrompts: reflectionPromptsSchema.nullable().optional(),
+}).strict();
+export const reflectionAnswersSchema = z.object({
+  answers: z.array(z.string().trim().min(1).max(REFLECTION_ANSWER_MAX)).min(1).max(REFLECTION_MAX_PROMPTS),
+}).strict();
 
 const baseLevelSubjectTextbookSchema = createInsertSchema(levelSubjects, {
   textbookPdfUrl: z.preprocess(
@@ -345,6 +550,7 @@ export type LearningObjective = typeof learningObjectives.$inferSelect;
 export type InsertLearningObjective = z.infer<typeof insertLearningObjectiveSchema>;
 export type WeeklyResource = typeof weeklyResources.$inferSelect;
 export type InsertWeeklyResource = z.infer<typeof insertWeeklyResourceSchema>;
+export type UpdateWeeklyResource = z.infer<typeof updateWeeklyResourceSchema>;
 export type Enrollment = typeof enrollments.$inferSelect;
 export type InsertEnrollment = z.infer<typeof insertEnrollmentSchema>;
 export type StudentProgress = typeof studentProgress.$inferSelect;
@@ -435,8 +641,8 @@ export const reservations = sqliteTable("reservations", {
   
   // Metadata
   status: text("status", { enum: ["pending", "contacted", "enrolled", "rejected", "confirmed", "cancelled"] }).default("pending").notNull(),
-  createdAt: integer("created_at", { mode: "timestamp" }).defaultNow(),
-  updatedAt: integer("updated_at", { mode: "timestamp" }).defaultNow(),
+  createdAt: integer("created_at", { mode: "timestamp" }).$defaultFn(() => new Date()),
+  updatedAt: integer("updated_at", { mode: "timestamp" }).$defaultFn(() => new Date()),
 });
 
 // Schema base sin validación de Gmail personalizada
@@ -487,6 +693,42 @@ export const insertReservationSchema = z.object({
 export type Reservation = typeof reservations.$inferSelect;
 export type InsertReservation = z.infer<typeof insertReservationSchema>;
 
+// Suscripciones recurrentes Flow.cl (ej. plan escolar mensual $59.990 x 7 pagos marzo-septiembre)
+export const flowSubscriptions = sqliteTable("flow_subscriptions", {
+  id: text("id").primaryKey().$defaultFn(() => randomUUID()),
+  reservationId: text("reservation_id").notNull().references(() => reservations.id),
+  flowPlanId: text("flow_plan_id").notNull(),
+  flowCustomerId: text("flow_customer_id").notNull(),
+  registerToken: text("register_token"),
+  flowSubscriptionId: text("flow_subscription_id"),
+  amount: integer("amount").notNull(),
+  periodsTotal: integer("periods_total").notNull(),
+  periodsPaid: integer("periods_paid").default(0).notNull(),
+  status: text("status", {
+    enum: ["pending_card", "card_registered", "active", "past_due", "completed", "cancelled", "failed"],
+  }).default("pending_card").notNull(),
+  lastInvoiceId: text("last_invoice_id"),
+  lastPaidAt: text("last_paid_at"),
+  createdAt: integer("created_at", { mode: "timestamp" }).$defaultFn(() => new Date()),
+  updatedAt: integer("updated_at", { mode: "timestamp" }).$defaultFn(() => new Date()),
+}, (t) => [
+  uniqueIndex("flow_subscriptions_reservation_uq").on(t.reservationId),
+  uniqueIndex("flow_subscriptions_register_token_uq").on(t.registerToken),
+  uniqueIndex("flow_subscriptions_flow_sub_uq").on(t.flowSubscriptionId),
+]);
+
+export type FlowSubscription = typeof flowSubscriptions.$inferSelect;
+
+// ─── F5: Tabla de facturas procesadas (deduplicación por tabla, no por lastInvoiceId) ──
+export const flowSubscriptionInvoices = sqliteTable("flow_subscription_invoices", {
+  id: text("id").primaryKey().$defaultFn(() => randomUUID()),
+  invoiceId: text("invoice_id").notNull().unique(),
+  subscriptionId: text("subscription_id").notNull(),
+  processedAt: integer("processed_at", { mode: "timestamp" }).$defaultFn(() => new Date()).notNull(),
+});
+
+export type FlowSubscriptionInvoice = typeof flowSubscriptionInvoices.$inferSelect;
+
 // Barkley Institute Plans Configuration - OLD (mantener por compatibilidad)
 export const planConfigurations = sqliteTable("plan_configurations", {
   id: text("id").primaryKey().$defaultFn(() => randomUUID()),
@@ -504,8 +746,8 @@ export const planConfigurations = sqliteTable("plan_configurations", {
   linkText: text("link_text"),
   isActive: integer("is_active", { mode: "boolean" }).default(true).notNull(),
   sortOrder: integer("sort_order").default(0).notNull(),
-  createdAt: integer("created_at", { mode: "timestamp" }).defaultNow(),
-  updatedAt: integer("updated_at", { mode: "timestamp" }).defaultNow(),
+  createdAt: integer("created_at", { mode: "timestamp" }).$defaultFn(() => new Date()),
+  updatedAt: integer("updated_at", { mode: "timestamp" }).$defaultFn(() => new Date()),
 });
 
 export const insertPlanConfigurationSchema = createInsertSchema(planConfigurations, {
@@ -554,8 +796,8 @@ export const levelPlanConfigurations = sqliteTable("level_plan_configurations", 
   sortOrder: integer("sort_order").default(0).notNull(),
   
   // Metadata
-  createdAt: integer("created_at", { mode: "timestamp" }).defaultNow(),
-  updatedAt: integer("updated_at", { mode: "timestamp" }).defaultNow(),
+  createdAt: integer("created_at", { mode: "timestamp" }).$defaultFn(() => new Date()),
+  updatedAt: integer("updated_at", { mode: "timestamp" }).$defaultFn(() => new Date()),
 });
 
 export const insertLevelPlanConfigurationSchema = createInsertSchema(levelPlanConfigurations, {
@@ -580,7 +822,7 @@ export const siteConfiguration = sqliteTable("site_configuration", {
   configValue: text("config_value").notNull(),
   configType: text("config_type").default("text").notNull(), // "text", "html", "json"
   description: text("description"),
-  updatedAt: integer("updated_at", { mode: "timestamp" }).defaultNow(),
+  updatedAt: integer("updated_at", { mode: "timestamp" }).$defaultFn(() => new Date()),
 });
 
 // Adult Education Cycles Configuration
@@ -611,7 +853,7 @@ export const adultCycleConfigurations = sqliteTable("adult_cycle_configurations"
   isActive: integer("is_active", { mode: "boolean" }).default(true).notNull(),
   sortOrder: integer("sort_order").default(0).notNull(),
   
-  updatedAt: integer("updated_at", { mode: "timestamp" }).defaultNow(),
+  updatedAt: integer("updated_at", { mode: "timestamp" }).$defaultFn(() => new Date()),
 });
 
 export const insertSiteConfigurationSchema = createInsertSchema(siteConfiguration).omit({ 
@@ -648,8 +890,8 @@ export const evaluationLinks = sqliteTable("evaluation_links", {
   geminiLink: text("gemini_link").notNull(),
   title: text("title"),
   releaseDate: integer("release_date", { mode: "timestamp" }), // Fecha calculada de liberación
-  createdAt: integer("created_at", { mode: "timestamp" }).defaultNow(),
-  updatedAt: integer("updated_at", { mode: "timestamp" }).defaultNow(),
+  createdAt: integer("created_at", { mode: "timestamp" }).$defaultFn(() => new Date()),
+  updatedAt: integer("updated_at", { mode: "timestamp" }).$defaultFn(() => new Date()),
 });
 
 export const insertEvaluationLinkSchema = createInsertSchema(evaluationLinks, {
@@ -676,8 +918,8 @@ export const geminiCopilots = sqliteTable("gemini_copilots", {
   // JSON array of level IDs this copilot serves: ["3m", "4m"]
   levelIds: text("level_ids").notNull().default("[]"),
   isActive: integer("is_active", { mode: "boolean" }).default(true),
-  createdAt: integer("created_at", { mode: "timestamp" }).defaultNow(),
-  updatedAt: integer("updated_at", { mode: "timestamp" }).defaultNow(),
+  createdAt: integer("created_at", { mode: "timestamp" }).$defaultFn(() => new Date()),
+  updatedAt: integer("updated_at", { mode: "timestamp" }).$defaultFn(() => new Date()),
 });
 
 export const insertGeminiCopilotSchema = createInsertSchema(geminiCopilots, {
@@ -702,8 +944,8 @@ export const faqs = sqliteTable("faqs", {
   category: text("category"), // Optional: "planes", "academico", "certificacion", etc.
   sortOrder: integer("sort_order").default(0).notNull(),
   isActive: integer("is_active", { mode: "boolean" }).default(true).notNull(),
-  createdAt: integer("created_at", { mode: "timestamp" }).defaultNow(),
-  updatedAt: integer("updated_at", { mode: "timestamp" }).defaultNow(),
+  createdAt: integer("created_at", { mode: "timestamp" }).$defaultFn(() => new Date()),
+  updatedAt: integer("updated_at", { mode: "timestamp" }).$defaultFn(() => new Date()),
 });
 
 export const insertFaqSchema = createInsertSchema(faqs, {
@@ -729,8 +971,8 @@ export const paesSubjects = sqliteTable("paes_subjects", {
   basePrice: integer("base_price").notNull(), // Precio base del servicio (IA + Ensayos)
   sortOrder: integer("sort_order").default(0).notNull(),
   isActive: integer("is_active", { mode: "boolean" }).default(true).notNull(),
-  createdAt: integer("created_at", { mode: "timestamp" }).defaultNow(),
-  updatedAt: integer("updated_at", { mode: "timestamp" }).defaultNow(),
+  createdAt: integer("created_at", { mode: "timestamp" }).$defaultFn(() => new Date()),
+  updatedAt: integer("updated_at", { mode: "timestamp" }).$defaultFn(() => new Date()),
 });
 
 export const insertPaesSubjectSchema = createInsertSchema(paesSubjects, {
@@ -759,8 +1001,8 @@ export const paesPlans = sqliteTable("paes_plans", {
   features: text("features"), // JSON array de características
   sortOrder: integer("sort_order").default(0).notNull(),
   isActive: integer("is_active", { mode: "boolean" }).default(true).notNull(),
-  createdAt: integer("created_at", { mode: "timestamp" }).defaultNow(),
-  updatedAt: integer("updated_at", { mode: "timestamp" }).defaultNow(),
+  createdAt: integer("created_at", { mode: "timestamp" }).$defaultFn(() => new Date()),
+  updatedAt: integer("updated_at", { mode: "timestamp" }).$defaultFn(() => new Date()),
 });
 
 export const insertPaesPlanSchema = createInsertSchema(paesPlans, {
@@ -798,8 +1040,8 @@ export const paesSubscriptions = sqliteTable("paes_subscriptions", {
   endDate: integer("end_date", { mode: "timestamp" }),
   // Metadata
   notes: text("notes"),
-  createdAt: integer("created_at", { mode: "timestamp" }).defaultNow(),
-  updatedAt: integer("updated_at", { mode: "timestamp" }).defaultNow(),
+  createdAt: integer("created_at", { mode: "timestamp" }).$defaultFn(() => new Date()),
+  updatedAt: integer("updated_at", { mode: "timestamp" }).$defaultFn(() => new Date()),
 });
 
 export const insertPaesSubscriptionSchema = createInsertSchema(paesSubscriptions, {
@@ -821,17 +1063,17 @@ export type InsertPaesSubscription = z.infer<typeof insertPaesSubscriptionSchema
 
 // ============================================
 // Together — sala de estudio en silencio (body doubling).
-// Acceso solo con nombre — sin correo, sin login, sin contraseña. El campo
-// email se mantiene NOT NULL por compatibilidad con filas existentes, pero
-// ya no se pide ni se usa (siempre se guarda como cadena vacía). El clientId
+// Acceso solo con nombre — sin correo, sin login, sin contraseña. La columna
+// email se eliminó (migración 0001): nunca se pidió ni se usó. El clientId
 // sigue siendo anónimo en localStorage y es lo único que identifica la
-// pestaña frente al servidor. Filas con lastSeen viejo (>30s) se tratan
-// como desconectadas y se limpian solas.
+// pestaña frente al servidor. Filas con lastSeen > 30s se tratan como
+// desconectadas; las de más de 1 hora se borran (server/retencion.ts).
 // ============================================
 export const togetherPresence = sqliteTable("together_presence", {
   clientId: text("client_id").primaryKey(),
   displayName: text("display_name").notNull(),
-  email: text("email").notNull(),
+  // Se conserva vacío por compatibilidad (en producción admite NULL); el servidor nunca guarda un correo.
+  email: text("email").notNull().default(""),
   subject: text("subject"),
   lastSeen: integer("last_seen", { mode: "timestamp" }).notNull(),
   // Sala privada (/together/<sala>). null = sala general.
@@ -848,3 +1090,129 @@ export const insertTogetherHeartbeatSchema = z.object({
 });
 
 export type TogetherPresence = typeof togetherPresence.$inferSelect;
+
+// ============================================
+// Brújula™ (Vórtice): plan semanal del estudiante y autoevaluación de cierre.
+// Una fila por estudiante y semana (lunes "YYYY-MM-DD"). Las metas se guardan como
+// JSON (BrujulaGoal[] de shared/brujula.ts) porque siempre se leen y escriben juntas.
+// ============================================
+export const brujulaWeeks = sqliteTable("brujula_weeks", {
+  id: text("id").primaryKey().$defaultFn(() => randomUUID()),
+  userId: text("user_id").notNull().references(() => users.id),
+  weekStart: text("week_start").notNull(),
+  goalsJson: text("goals_json").notNull(),
+  // Autoevaluación: null hasta que el estudiante cierra la semana.
+  difficulty: text("difficulty"),
+  note: text("note"),
+  closedAt: integer("closed_at", { mode: "timestamp" }),
+  createdAt: integer("created_at", { mode: "timestamp" }).$defaultFn(() => new Date()),
+  updatedAt: integer("updated_at", { mode: "timestamp" }).$defaultFn(() => new Date()),
+}, (t) => [uniqueIndex("brujula_weeks_user_week").on(t.userId, t.weekStart)]);
+
+export type BrujulaWeek = typeof brujulaWeeks.$inferSelect;
+
+// Brújula™ parte 2: preferencias de intensidad/días/franja y bloques semanales de estudio.
+export const brujulaPreferences = sqliteTable("brujula_preferences", {
+  userId: text("user_id").primaryKey().references(() => users.id),
+  intensidad: text("intensidad", { enum: ["suave", "normal", "intensivo"] }).default("normal").notNull(),
+  diasPreferidosJson: text("dias_preferidos_json").default("[1,2,3,4,5]").notNull(),
+  franja: text("franja", { enum: ["manana", "tarde", "noche"] }).default("tarde").notNull(),
+  updatedAt: integer("updated_at", { mode: "timestamp" }).$defaultFn(() => new Date()),
+});
+
+export const brujulaStudyBlocks = sqliteTable("brujula_study_blocks", {
+  id: text("id").primaryKey().$defaultFn(() => randomUUID()),
+  userId: text("user_id").notNull().references(() => users.id),
+  weekStart: text("week_start").notNull(),
+  blocksJson: text("blocks_json").notNull(),
+  createdAt: integer("created_at", { mode: "timestamp" }).$defaultFn(() => new Date()),
+  updatedAt: integer("updated_at", { mode: "timestamp" }).$defaultFn(() => new Date()),
+}, (t) => [uniqueIndex("brujula_blocks_user_week").on(t.userId, t.weekStart)]);
+
+export type BrujulaPreferenceRow = typeof brujulaPreferences.$inferSelect;
+export type BrujulaStudyBlockRow = typeof brujulaStudyBlocks.$inferSelect;
+
+// ============================================
+// Tutoría humana como caso (Atlas #006): el estudiante pide ayuda asincrónica
+// sobre un OA (y opcionalmente un recurso de ese OA), un admin asigna un tutor,
+// el tutor responde y luego cierra documentando. Las fechas permiten medir el
+// tiempo de respuesta real. Estados: abierto → asignado → respondido → cerrado.
+// ============================================
+export const tutoringCaseStatuses = ["abierto", "asignado", "respondido", "cerrado"] as const;
+
+export const tutoringCases = sqliteTable("tutoring_cases", {
+  id: text("id").primaryKey().$defaultFn(() => randomUUID()),
+  studentId: text("student_id").notNull().references(() => users.id),
+  tutorId: text("tutor_id").references(() => users.id),
+  learningObjectiveId: text("learning_objective_id").notNull().references(() => learningObjectives.id),
+  resourceId: text("resource_id").references(() => weeklyResources.id),
+  question: text("question").notNull(),
+  response: text("response"),
+  closingNote: text("closing_note"),
+  status: text("status", { enum: tutoringCaseStatuses }).default("abierto").notNull(),
+  createdAt: integer("created_at", { mode: "timestamp" }).notNull().$defaultFn(() => new Date()),
+  assignedAt: integer("assigned_at", { mode: "timestamp" }),
+  respondedAt: integer("responded_at", { mode: "timestamp" }),
+  closedAt: integer("closed_at", { mode: "timestamp" }),
+}, (t) => [
+  index("idx_tutoring_cases_student").on(t.studentId),
+  index("idx_tutoring_cases_tutor_status").on(t.tutorId, t.status),
+]);
+
+export type TutoringCase = typeof tutoringCases.$inferSelect;
+
+// ============================================
+// Vórtice: notificaciones de aprendizaje
+// Sin fila = preferencias por defecto (PREFERENCIAS_POR_DEFECTO en shared/notificaciones.ts).
+// ============================================
+export const notificationPreferences = sqliteTable("notification_preferences", {
+  userId: text("user_id").primaryKey().references(() => users.id),
+  evaluacionLiberada: integer("evaluacion_liberada", { mode: "boolean" }).notNull(),
+  moduloAbierto: integer("modulo_abierto", { mode: "boolean" }).notNull(),
+  resumenSemanal: integer("resumen_semanal", { mode: "boolean" }).notNull(),
+  resumenSemanalApoderado: integer("resumen_semanal_apoderado", { mode: "boolean" }).notNull(),
+  // Nuevos campos de inactividad (tarea A1, 2026-11-23). La migración DB se hace en tarea separada.
+  recordatorioInactividad: integer("recordatorio_inactividad", { mode: "boolean" }).default(true).notNull(),
+  avisoInactividadApoderado: integer("aviso_inactividad_apoderado", { mode: "boolean" }).default(true).notNull(),
+  updatedAt: integer("updated_at", { mode: "timestamp" }).$defaultFn(() => new Date()),
+});
+
+// Registro de envíos. La clave primaria compuesta es la idempotencia:
+// un mismo tipo no se envía dos veces al mismo usuario en el mismo día/semana.
+export const notificationLog = sqliteTable("notification_log", {
+  userId: text("user_id").notNull().references(() => users.id),
+  type: text("type").notNull(),
+  periodKey: text("period_key").notNull(), // "2026-10-15" (diaria) o "2026-W42" (semanal)
+  sentAt: integer("sent_at", { mode: "timestamp" }).notNull(),
+}, (t) => [primaryKey({ columns: [t.userId, t.type, t.periodKey] })]);
+
+// Progreso guardado por tramo en el Aula Universal (pausar y retomar real).
+export const lessonStudyProgress = sqliteTable("lesson_study_progress", {
+  id: text("id").primaryKey().$defaultFn(() => randomUUID()),
+  userId: text("user_id").notNull().references(() => users.id, { onDelete: "cascade" }),
+  oaId: text("oa_id").notNull(),
+  pasoActual: text("paso_actual", { enum: ["me_ubico", "aprende", "intentalo", "comprueba"] }).default("me_ubico").notNull(),
+  tramoActual: integer("tramo_actual").default(0).notNull(),
+  puertaPreferida: text("puerta_preferida", { enum: ["video", "podcast", "presentacion", "explorar"] }).default("video").notNull(),
+  pasoEjemploVisto: integer("paso_ejemplo_visto").default(0).notNull(),
+  completadaPorYaLoSe: integer("completada_por_ya_lo_se", { mode: "boolean" }).default(false).notNull(),
+  practicaLograda: integer("practica_lograda", { mode: "boolean" }).default(false).notNull(),
+  updatedAt: integer("updated_at", { mode: "timestamp" }).$defaultFn(() => new Date()).notNull(),
+}, (t) => [uniqueIndex("lesson_study_progress_user_oa_uidx").on(t.userId, t.oaId)]);
+
+export type LessonStudyProgressRow = typeof lessonStudyProgress.$inferSelect;
+
+// M-R06 (D3): catálogo persistido en base de datos para lecciones de Aula Universal.
+export const universalLessons = sqliteTable("universal_lessons", {
+  id: text("id").primaryKey(),
+  oaId: text("oa_id").notNull().unique(),
+  levelSubjectId: text("level_subject_id").notNull(),
+  learningObjectiveId: text("learning_objective_id"),
+  knowledgeItemId: text("knowledge_item_id"),
+  version: integer("version").default(1).notNull(),
+  sortOrder: integer("sort_order").default(0).notNull(),
+  payloadJson: text("payload_json").notNull(),
+  updatedAt: integer("updated_at", { mode: "timestamp" }).$defaultFn(() => new Date()).notNull(),
+});
+
+export type UniversalLessonRow = typeof universalLessons.$inferSelect;

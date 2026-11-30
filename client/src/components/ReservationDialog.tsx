@@ -1,3 +1,4 @@
+import { detalleCobroPlan, plansByGroup, planesVisibles } from "@shared/planPrices";
 import { useState, useEffect } from "react";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
@@ -52,30 +53,6 @@ const courseOptions = [
   { value: "adultos_nivel2_media", label: "Nivel 2 Media (3° y 4° Medio)", type: "adultos", planGroup: "adultos_media2" },
 ];
 
-// Planes disponibles según el grupo (precio incluye IVA 19% y Mentor GRATIS)
-const plansByGroup: Record<string, Array<{ value: string; label: string; price: string }>> = {
-  basica: [
-    { value: "basica_plan", label: `Plan Completo (Plataforma + IA + Mentor), pago único del año: ${PRECIOS.escolarAnual} (lista ${PRECIOS.escolarAnualLista}, ahorras ${PRECIOS.escolarAhorroAnual})`, price: PRECIOS.escolarAnual },
-  ],
-  media1: [
-    { value: "media1_plan", label: `Plan Completo (Plataforma + IA + Mentor), pago único del año: ${PRECIOS.escolarAnual} (lista ${PRECIOS.escolarAnualLista}, ahorras ${PRECIOS.escolarAhorroAnual})`, price: PRECIOS.escolarAnual },
-  ],
-  media2: [
-    { value: "media2_plan", label: `Plan Completo (Plataforma + IA + Mentor), pago único del año: ${PRECIOS.escolarAnual} (lista ${PRECIOS.escolarAnualLista}, ahorras ${PRECIOS.escolarAhorroAnual})`, price: PRECIOS.escolarAnual },
-  ],
-  adultos_basica: [
-    { value: "adultos_basica", label: "Plan Básica (1° a 8° Básico) - $360.000", price: "$360.000" },
-    { value: "adultos_basica_mentor", label: "Plan Básica (1° a 8° Básico) + Mentor - $588.480", price: "$588.480" },
-  ],
-  adultos_media1: [
-    { value: "adultos_media1", label: "Plan Media I (1° y 2° Medio) - $400.000", price: "$400.000" },
-    { value: "adultos_media1_mentor", label: "Plan Media I (1° y 2° Medio) + Mentor - $628.480", price: "$628.480" },
-  ],
-  adultos_media2: [
-    { value: "adultos_media2", label: "Plan Media II (3° y 4° Medio) - $440.000", price: "$440.000" },
-    { value: "adultos_media2_mentor", label: "Plan Media II (3° y 4° Medio) + Mentor - $668.480", price: "$668.480" },
-  ],
-};
 
 function calculateAge(birthDate: string): { years: number; months: number } {
   if (!birthDate) return { years: 0, months: 0 };
@@ -140,7 +117,7 @@ export function ReservationDialog({ open, onOpenChange }: ReservationDialogProps
     if (courseOfInterest) {
       const selectedCourse = courseOptions.find(c => c.value === courseOfInterest);
       if (selectedCourse) {
-        const plans = plansByGroup[selectedCourse.planGroup] || [];
+        const plans = planesVisibles(selectedCourse.planGroup, import.meta.env.VITE_FLOW_SUSCRIPCIONES === "1");
         setAvailablePlans(plans);
         form.setValue("selectedPlan", ""); // Reset plan selection
       }
@@ -220,13 +197,36 @@ export function ReservationDialog({ open, onOpenChange }: ReservationDialogProps
     },
   });
 
+  const esPlanMensual = detalleCobroPlan(form.watch("selectedPlan"))?.modalidad === "mensual";
+
   const paymentMutation = useMutation({
     mutationFn: async () => {
       if (!reservationId) throw new Error("No reservation ID");
-      
+
       const formData = form.getValues();
+      const mensual = detalleCobroPlan(formData.selectedPlan)?.modalidad === "mensual";
+      if (mensual) {
+        const response = await fetch("/api/flow/create-subscription", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            reservationId,
+            payerEmail: formData.guardianEmail || formData.studentEmail,
+            payerName: formData.guardianFullName || formData.studentFullName,
+          }),
+          credentials: "include",
+        });
+
+        if (!response.ok) {
+          const error = await response.json();
+          throw new Error(error.message || "Error al iniciar la suscripción");
+        }
+
+        return response.json();
+      }
+
       const selectedPlanData = availablePlans.find(p => p.value === formData.selectedPlan);
-      
+
       const response = await fetch("/api/flow/create-payment", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
@@ -247,8 +247,8 @@ export function ReservationDialog({ open, onOpenChange }: ReservationDialogProps
       return response.json();
     },
     onSuccess: (data) => {
-      // Redirigir a Flow.cl para completar el pago
-      window.location.href = data.paymentUrl;
+      // Redirigir a Flow.cl para completar el pago o el registro de tarjeta
+      window.location.href = data.registerUrl || data.paymentUrl;
     },
     onError: (error: Error) => {
       toast({
@@ -290,7 +290,9 @@ export function ReservationDialog({ open, onOpenChange }: ReservationDialogProps
             {showPaymentOption ? (
               <>
                 <p className="text-[#002147]/70 text-center mb-6">
-                  Tu inscripción ha sido registrada. Ahora puedes proceder con el pago a través de Flow.cl
+                  {esPlanMensual
+                    ? `Tu inscripción ha sido registrada. Ahora puedes suscribir tu tarjeta en Flow.cl para los 7 pagos mensuales de ${PRECIOS.escolar}.`
+                    : "Tu inscripción ha sido registrada. Ahora puedes proceder con el pago a través de Flow.cl"}
                 </p>
                 
                 <div className="flex gap-3">
@@ -316,6 +318,8 @@ export function ReservationDialog({ open, onOpenChange }: ReservationDialogProps
                         <Loader2 className="mr-2 h-4 w-4 animate-spin" />
                         Procesando...
                       </>
+                    ) : esPlanMensual ? (
+                      `Suscribir plan mensual en Flow (${PRECIOS.escolar} × 7)`
                     ) : (
                       "Pagar Ahora con Flow"
                     )}

@@ -8,6 +8,7 @@ import Home from "@/pages/Home";
 import { lazyRoute } from "@/lib/lazyRoute";
 import Lenis from 'lenis';
 import { useEffect, lazy, Suspense } from "react";
+import { aplicarLectura, cargarLectura } from "@/lib/lectura";
 
 // Code-splitting: solo Home va en el bundle inicial (es la landing pública y
 // define el LCP). Todo lo demás — dashboards, admin, course player — se carga
@@ -18,6 +19,7 @@ const PreparaTusExamenes = lazyRoute(() => import("@/pages/PreparaTusExamenes"))
 const Together = lazyRoute(() => import("@/pages/Together"));
 const SinLimites = lazyRoute(() => import("@/pages/SinLimites"));
 const Neurodivergentes = lazyRoute(() => import("@/pages/Neurodivergentes"));
+const AsiTrabajamos = lazyRoute(() => import("@/pages/AsiTrabajamos"));
 const PorDentro = lazyRoute(() => import("@/pages/PorDentro"));
 const TourPlataforma = lazyRoute(() => import("@/pages/TourPlataforma"));
 const PreguntasFrecuentes = lazyRoute(() => import("@/pages/PreguntasFrecuentes"));
@@ -27,8 +29,14 @@ const Electivos = lazyRoute(() => import("@/pages/Electivos"));
 const PlataformaNivel = lazyRoute(() => import("@/pages/PlataformaNivel"));
 const HomeEn = lazyRoute(() => import("@/pages/en/HomeEn"));
 const SupportEn = lazyRoute(() => import("@/pages/en/SupportEn"));
-const PlanSelector2026 = lazyRoute(() => import("@/pages/PlanSelector2026"));
 const PrivacyPolicy = lazyRoute(() => import("@/pages/Legal").then((m) => ({ default: m.PrivacyPolicy })));
+
+function RedirectPlanes2026() {
+  useEffect(() => {
+    window.location.replace("/#precio");
+  }, []);
+  return null;
+}
 const TermsOfUse = lazyRoute(() => import("@/pages/Legal").then((m) => ({ default: m.TermsOfUse })));
 const RefundPolicy = lazyRoute(() => import("@/pages/Legal").then((m) => ({ default: m.RefundPolicy })));
 
@@ -37,6 +45,7 @@ const PRECARGA: Record<string, () => Promise<void>> = {
   "/together": Together.preload,
   "/sin-limites": SinLimites.preload,
   "/neurodivergentes": Neurodivergentes.preload,
+  "/asi-trabajamos": AsiTrabajamos.preload,
   "/adulto-acompanante": PorDentro.preload,
   "/asi-esta-construido": PorDentro.preload,
   "/todo-incluido": PorDentro.preload,
@@ -61,6 +70,20 @@ export function preloadRoute(pathname: string): Promise<void> {
 
 const NotFound = lazy(() => import("@/pages/not-found"));
 const Dashboard = lazy(() => import("@/pages/Dashboard"));
+const VorticeInicio = lazy(() => import("@/pages/vortice/VorticeInicio"));
+const VorticeAdmin = lazy(() => import("@/pages/vortice/VorticeAdmin"));
+const VorticeSemana = lazy(() => import("@/pages/vortice/VorticeSemana"));
+const VorticeCurriculo = lazy(() => import("@/pages/vortice/VorticeCurriculo"));
+const VorticeCalendario = lazy(() => import("@/pages/vortice/VorticeCalendario"));
+const VorticePortafolio = lazy(() => import("@/pages/vortice/VorticePortafolio"));
+const VorticeApoyo = lazy(() => import("@/pages/vortice/VorticeApoyo"));
+const VorticeAula = lazy(() => import("@/pages/vortice/VorticeAula"));
+const AulaRevisionOa26 = import.meta.env.DEV ? lazy(() => import("@/pages/vortice/AulaRevisionOa26")) : null;
+const VorticeMapa = lazy(() => import("@/pages/vortice/VorticeMapa"));
+const VorticeMiAno = lazy(() => import("@/pages/vortice/VorticeMiAno"));
+const VorticeEvaluacion = lazy(() => import("@/pages/vortice/VorticeEvaluacion"));
+const FamiliaVista = lazy(() => import("@/pages/vortice/FamiliaVista"));
+const TutorBandeja = lazy(() => import("@/pages/vortice/TutorBandeja"));
 const CoursePlayer = lazy(() => import("@/pages/CoursePlayer"));
 const DriveSync = lazy(() => import("@/pages/DriveSync"));
 const TextbookConfig = lazy(() => import("@/pages/TextbookConfig"));
@@ -68,6 +91,7 @@ const Reservations = lazy(() => import("@/pages/Reservations"));
 const PlanSettings = lazy(() => import("@/pages/PlanSettings"));
 const LevelPlanSettings = lazy(() => import("@/pages/LevelPlanSettings"));
 const BarkleyAdmin = lazy(() => import("@/pages/BarkleyAdmin"));
+const EvaluacionesPerfilAdmin = lazy(() => import("@/pages/EvaluacionesPerfilAdmin"));
 const EvaluationLinksAdmin = lazy(() => import("@/pages/EvaluationLinksAdmin"));
 const GeminiCopilotsAdmin = lazy(() => import("@/pages/GeminiCopilotsAdmin"));
 const FaqAdmin = lazy(() => import("@/pages/FaqAdmin"));
@@ -113,6 +137,7 @@ function Router() {
       <Route path="/together/:sala?" component={Together} />
       <Route path="/sin-limites" component={SinLimites} />
       <Route path="/neurodivergentes" component={Neurodivergentes} />
+      <Route path="/asi-trabajamos" component={AsiTrabajamos} />
       <Route path="/adulto-acompanante">{() => <PorDentro ruta="/adulto-acompanante" />}</Route>
       <Route path="/asi-esta-construido">{() => <PorDentro ruta="/asi-esta-construido" />}</Route>
       <Route path="/todo-incluido">{() => <PorDentro ruta="/todo-incluido" />}</Route>
@@ -123,15 +148,30 @@ function Router() {
       <Route path="/por-que-barkley" component={PorQueBarkley} />
       <Route path="/electivos" component={Electivos} />
       <Route path="/dashboard" component={Dashboard} />
+      <Route path="/vortice/admin" component={VorticeAdmin} />
+      <Route path="/vortice" component={VorticeInicio} />
+      <Route path="/vortice/semana" component={VorticeSemana} />
+      <Route path="/vortice/curriculo" component={VorticeCurriculo} />
+      <Route path="/vortice/calendario" component={VorticeCalendario} />
+      <Route path="/vortice/portafolio" component={VorticePortafolio} />
+      <Route path="/vortice/apoyo" component={VorticeApoyo} />
+      {AulaRevisionOa26 && <Route path="/vortice/aula/revision/oa26" component={AulaRevisionOa26} />}
+      <Route path="/vortice/aula" component={VorticeAula} />
+      <Route path="/vortice/aula/:oaId" component={VorticeAula} />
+      <Route path="/vortice/conocimientos" component={VorticeMapa} />
+      <Route path="/vortice/mi-ano" component={VorticeMiAno} />
+      <Route path="/vortice/evaluacion/:evaluacionId" component={VorticeEvaluacion} />
+      <Route path="/tutor" component={TutorBandeja} />
+      <Route path="/familia" component={FamiliaVista} />
       <Route path="/course/:id" component={CoursePlayer} />
       <Route path="/drive-sync" component={DriveSync} />
       <Route path="/textbook-config" component={TextbookConfig} />
-      {/* <Route path="/textbook-config-new" component={TextbookConfigNew} /> */}
       <Route path="/reservations" component={Reservations} />
       <Route path="/plan-settings" component={PlanSettings} />
       <Route path="/level-plan-settings" component={LevelPlanSettings} />
-      <Route path="/planes-2026" component={PlanSelector2026} />
+      <Route path="/planes-2026" component={RedirectPlanes2026} />
       <Route path="/barkley-admin" component={BarkleyAdmin} />
+      <Route path="/admin/evaluaciones-perfil" component={EvaluacionesPerfilAdmin} />
       <Route path="/evaluation-links-admin" component={EvaluationLinksAdmin} />
       <Route path="/gemini-copilots-admin" component={GeminiCopilotsAdmin} />
       <Route path="/faq-admin" component={FaqAdmin} />
@@ -149,6 +189,10 @@ function Router() {
 }
 
 function App() {
+  useEffect(() => {
+    aplicarLectura(cargarLectura());
+  }, []);
+
   return (
     <ErrorBoundary>
       <QueryClientProvider client={queryClient}>

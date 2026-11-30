@@ -22,7 +22,9 @@
     "seo:build": "node scripts/generate-landings.mjs && node scripts/generate-blog.mjs && node scripts/generate-llms.mjs",
     "publicar": "npm run seo:build && npm run prerender && vercel --prod && sleep 20 && npm run seo:loop",
     "seo:gsc": "node scripts/gsc-report.mjs --save",
-    "embudo": "node scripts/embudo.mjs"
+    "embudo": "node scripts/embudo.mjs",
+    "check:vortice": "for f in script/*.check.ts; do tsx \"$f\" || exit 1; done",
+    "seed:basica": "tsx script/seed-basica.ts"
   },
   "dependencies": {
     "@google/genai": "^1.38.0",

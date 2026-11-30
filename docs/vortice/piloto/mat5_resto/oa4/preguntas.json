@@ -1,0 +1,404 @@
+[
+  {
+    "id": "mat5r-oa4-01",
+    "tipo": "dividir",
+    "numeros": [
+      "198",
+      "2"
+    ],
+    "enunciado": "Una escuela reparte 198 cuadernos por igual entre 2 cursos. ¿Cuántos cuadernos recibe cada curso?",
+    "alternativas": [
+      {
+        "id": "A",
+        "texto": "89 cuadernos"
+      },
+      {
+        "id": "B",
+        "texto": "98 cuadernos"
+      },
+      {
+        "id": "C",
+        "texto": "99 cuadernos"
+      },
+      {
+        "id": "D",
+        "texto": "100 cuadernos"
+      }
+    ],
+    "respuesta_correcta": "C",
+    "explicacion_distractores": {
+      "A": "Dos grupos de 89 sumarían 178 cuadernos.",
+      "B": "Dos grupos de 98 sumarían 196 cuadernos.",
+      "D": "Dos grupos de 100 necesitarían 200 cuadernos."
+    },
+    "nivel": "basico",
+    "base_libro": {
+      "archivo": "temario-5-basico.md",
+      "texto": "dividendos de tres dígitos y divisores de un dígito"
+    },
+    "fuente": {
+      "tipo": "plan_programa",
+      "referencia": "MINEDUC, Temario de Exámenes Libres, 5.º Básico",
+      "edicion": "2026",
+      "ubicacion": "Matemática, OA 4. Ejercicio original."
+    }
+  },
+  {
+    "id": "mat5r-oa4-02",
+    "tipo": "dividir_resto",
+    "numeros": [
+      "147",
+      "4"
+    ],
+    "enunciado": "Un panadero reparte 147 panes por igual en 4 bandejas y coloca tantos como puede en cada una. ¿Cuántos panes van en cada bandeja y cuántos sobran?",
+    "alternativas": [
+      {
+        "id": "A",
+        "texto": "36 panes por bandeja, sobran 3"
+      },
+      {
+        "id": "B",
+        "texto": "35 panes por bandeja, sobran 7"
+      },
+      {
+        "id": "C",
+        "texto": "37 panes por bandeja, no sobra ninguno"
+      },
+      {
+        "id": "D",
+        "texto": "36 panes por bandeja, sobra 1"
+      }
+    ],
+    "respuesta_correcta": "A",
+    "explicacion_distractores": {
+      "B": "Aunque 35 × 4 + 7 = 147, con 7 panes aún puedes poner uno más en cada bandeja.",
+      "C": "Poner 37 panes en cada bandeja exigiría 148 panes.",
+      "D": "36 × 4 = 144. Quedan 3 panes, no 1."
+    },
+    "nivel": "medio",
+    "base_libro": {
+      "archivo": "temario-5-basico.md",
+      "texto": "dividendos de tres dígitos y divisores de un dígito"
+    },
+    "fuente": {
+      "tipo": "plan_programa",
+      "referencia": "MINEDUC, Temario de Exámenes Libres, 5.º Básico",
+      "edicion": "2026",
+      "ubicacion": "Matemática, OA 4. Ejercicio original."
+    }
+  },
+  {
+    "id": "mat5r-oa4-03",
+    "tipo": "error",
+    "numeros": [
+      "278",
+      "4",
+      "69",
+      "2"
+    ],
+    "enunciado": "Andrés calcula 278 ÷ 4 y propone un cociente de 69 con resto 3. ¿Tiene razón?",
+    "alternativas": [
+      {
+        "id": "A",
+        "texto": "Sí, porque el resto 3 es menor que 4."
+      },
+      {
+        "id": "B",
+        "texto": "Sí, porque 69 × 4 + 3 = 278."
+      },
+      {
+        "id": "C",
+        "texto": "No. 69 × 4 + 3 = 279. Deben sobrar 2."
+      },
+      {
+        "id": "D",
+        "texto": "No. El cociente debería ser 70."
+      }
+    ],
+    "respuesta_correcta": "C",
+    "explicacion_distractores": {
+      "A": "El resto debe ser menor que el divisor y, además, el cociente por el divisor más el resto debe dar 278.",
+      "B": "69 × 4 = 276 y 276 + 3 = 279.",
+      "D": "70 × 4 = 280, que supera a 278."
+    },
+    "nivel": "reto",
+    "base_libro": {
+      "archivo": "temario-5-basico.md",
+      "texto": "dividendos de tres dígitos y divisores de un dígito"
+    },
+    "fuente": {
+      "tipo": "plan_programa",
+      "referencia": "MINEDUC, Temario de Exámenes Libres, 5.º Básico",
+      "edicion": "2026",
+      "ubicacion": "Matemática, OA 4. Ejercicio original."
+    }
+  },
+  {
+    "id": "mat5r-oa4-04",
+    "tipo": "comprobar",
+    "numeros": [
+      "254",
+      "3",
+      "84",
+      "2"
+    ],
+    "enunciado": "Para comprobar que 254 : 3 = 84 con resto 2, ¿qué expresión se debe verificar?",
+    "alternativas": [
+      {
+        "id": "A",
+        "texto": "84 × 2 + 3 = 254"
+      },
+      {
+        "id": "B",
+        "texto": "84 × 3 + 2 = 254"
+      },
+      {
+        "id": "C",
+        "texto": "84 + 3 + 2 = 254"
+      },
+      {
+        "id": "D",
+        "texto": "254 × 3 + 2 = 84"
+      }
+    ],
+    "respuesta_correcta": "B",
+    "explicacion_distractores": {
+      "A": "Confunde divisor y resto en la fórmula de comprobación.",
+      "C": "Suma en vez de multiplicar cociente por divisor.",
+      "D": "Invierte dividendo y cociente en la fórmula."
+    },
+    "nivel": "basico",
+    "base_libro": {
+      "archivo": "MATME26E5B.md",
+      "texto": "84 • 3 + 2 = 254"
+    },
+    "fuente": {
+      "tipo": "texto_escolar",
+      "referencia": "Sumo Primero 5.º básico, Texto del Estudiante Tomo 1",
+      "edicion": "Sexta Edición, 2025",
+      "ubicacion": "Glosario: Comprobación del resultado de una división"
+    }
+  },
+  {
+    "id": "mat5r-oa4-05",
+    "tipo": "dividir",
+    "numeros": [
+      "160",
+      "2"
+    ],
+    "enunciado": "En una biblioteca hay 160 libros que se distribuyen en 2 estantes iguales. ¿Cuántos libros hay en cada estante?",
+    "alternativas": [
+      {
+        "id": "A",
+        "texto": "80 libros"
+      },
+      {
+        "id": "B",
+        "texto": "70 libros"
+      },
+      {
+        "id": "C",
+        "texto": "75 libros"
+      },
+      {
+        "id": "D",
+        "texto": "90 libros"
+      }
+    ],
+    "respuesta_correcta": "A",
+    "explicacion_distractores": {
+      "B": "Resta 10 al cociente correcto.",
+      "D": "Suma 10 al cociente correcto.",
+      "C": "Confunde 160 : 2 con 150 : 2."
+    },
+    "nivel": "intermedio",
+    "base_libro": {
+      "archivo": "MATME26E5B.md",
+      "texto": "a) 160 : 2 ="
+    },
+    "fuente": {
+      "tipo": "texto_escolar",
+      "referencia": "Sumo Primero 5.º básico, Texto del Estudiante Tomo 1",
+      "edicion": "Sexta Edición, 2025",
+      "ubicacion": "Capítulo 5 «División», Practica actividad 11a"
+    }
+  },
+  {
+    "id": "mat5r-oa4-06",
+    "tipo": "exacta_inexacta",
+    "numeros": [
+      "208",
+      "4"
+    ],
+    "enunciado": "¿La división 208 ÷ 4 es exacta o inexacta?",
+    "alternativas": [
+      {
+        "id": "A",
+        "texto": "Es exacta porque el resto es 4."
+      },
+      {
+        "id": "B",
+        "texto": "Es inexacta porque 208 no es múltiplo de 4."
+      },
+      {
+        "id": "C",
+        "texto": "Es inexacta porque el cociente tiene dos cifras."
+      },
+      {
+        "id": "D",
+        "texto": "Es exacta porque el resto es 0."
+      }
+    ],
+    "respuesta_correcta": "D",
+    "explicacion_distractores": {
+      "A": "Una división exacta tiene resto 0.",
+      "B": "208 = 4 × 52, por lo que sí es múltiplo de 4.",
+      "C": "La cantidad de cifras del cociente no determina si sobran unidades."
+    },
+    "nivel": "basico",
+    "base_libro": {
+      "archivo": "temario-5-basico.md",
+      "texto": "dividendos de tres dígitos y divisores de un dígito"
+    },
+    "fuente": {
+      "tipo": "plan_programa",
+      "referencia": "MINEDUC, Temario de Exámenes Libres, 5.º Básico",
+      "edicion": "2026",
+      "ubicacion": "Matemática, OA 4. Ejercicio original."
+    }
+  },
+  {
+    "id": "mat5r-oa4-07",
+    "tipo": "dividir_resto",
+    "numeros": [
+      "220",
+      "3"
+    ],
+    "enunciado": "Un granjero cosechó 220 kg de trigo y los empaca en sacos de 3 kg cada uno. ¿Cuántos sacos llena y cuántos kg sobran?",
+    "alternativas": [
+      {
+        "id": "A",
+        "texto": "73 sacos, sobran 2 kg"
+      },
+      {
+        "id": "B",
+        "texto": "74 sacos, sobran 0 kg"
+      },
+      {
+        "id": "C",
+        "texto": "73 sacos, sobran 1 kg"
+      },
+      {
+        "id": "D",
+        "texto": "72 sacos, sobran 2 kg"
+      }
+    ],
+    "respuesta_correcta": "C",
+    "explicacion_distractores": {
+      "B": "Calcula 74 × 3 = 222, que es mayor que 220.",
+      "D": "Calcula 72 × 3 = 216, dejando 4 kg de resto, mayor que el divisor.",
+      "A": "Calcula 73 × 3 = 219, el resto es 1, no 2."
+    },
+    "nivel": "reto",
+    "base_libro": {
+      "archivo": "MATME26E5B.md",
+      "texto": "b) 220 : 3 ="
+    },
+    "fuente": {
+      "tipo": "texto_escolar",
+      "referencia": "Sumo Primero 5.º básico, Texto del Estudiante Tomo 1",
+      "edicion": "Sexta Edición, 2025",
+      "ubicacion": "Capítulo 5 «División», Practica actividad 11b"
+    }
+  },
+  {
+    "id": "mat5r-oa4-08",
+    "tipo": "error",
+    "numeros": [
+      "123",
+      "4",
+      "29",
+      "7"
+    ],
+    "enunciado": "María escribe 29 × 4 + 7 = 123 y dice que 123 ÷ 4 tiene cociente 29 y resto 7. ¿Es válida su respuesta?",
+    "alternativas": [
+      {
+        "id": "A",
+        "texto": "No. La igualdad es falsa."
+      },
+      {
+        "id": "B",
+        "texto": "Sí. Un resto puede ser mayor que el divisor."
+      },
+      {
+        "id": "C",
+        "texto": "No. La igualdad es verdadera, pero 7 permite formar otro grupo de 4. El resultado es 30 con resto 3."
+      },
+      {
+        "id": "D",
+        "texto": "Sí. Basta que el cociente por el divisor más el resto dé 123."
+      }
+    ],
+    "respuesta_correcta": "C",
+    "explicacion_distractores": {
+      "A": "29 × 4 = 116 y 116 + 7 = 123. El problema está en el tamaño del resto.",
+      "B": "En una división, el resto debe ser menor que el divisor.",
+      "D": "También debe cumplirse que el resto sea menor que 4."
+    },
+    "nivel": "basico",
+    "base_libro": {
+      "archivo": "temario-5-basico.md",
+      "texto": "dividendos de tres dígitos y divisores de un dígito"
+    },
+    "fuente": {
+      "tipo": "plan_programa",
+      "referencia": "MINEDUC, Temario de Exámenes Libres, 5.º Básico",
+      "edicion": "2026",
+      "ubicacion": "Matemática, OA 4. Ejercicio original."
+    }
+  },
+  {
+    "id": "mat5r-oa4-09",
+    "tipo": "interpretar_resto",
+    "numeros": [
+      "950",
+      "4"
+    ],
+    "enunciado": "Una fábrica debe empacar 950 botellas. Puede guardar hasta 4 botellas en cada caja. ¿Cuántas cajas necesita como mínimo para guardar todas las botellas?",
+    "alternativas": [
+      {
+        "id": "A",
+        "texto": "236 cajas"
+      },
+      {
+        "id": "B",
+        "texto": "237 cajas"
+      },
+      {
+        "id": "C",
+        "texto": "239 cajas"
+      },
+      {
+        "id": "D",
+        "texto": "238 cajas"
+      }
+    ],
+    "respuesta_correcta": "D",
+    "explicacion_distractores": {
+      "A": "236 cajas solo pueden guardar 944 botellas.",
+      "B": "237 cajas guardan 948 botellas. Quedan 2 botellas que necesitan otra caja.",
+      "C": "Con 238 cajas ya caben las 950 botellas."
+    },
+    "nivel": "reto",
+    "base_libro": {
+      "archivo": "temario-5-basico.md",
+      "texto": "dividendos de tres dígitos y divisores de un dígito"
+    },
+    "fuente": {
+      "tipo": "plan_programa",
+      "referencia": "MINEDUC, Temario de Exámenes Libres, 5.º Básico",
+      "edicion": "2026",
+      "ubicacion": "Matemática, OA 4. Ejercicio original."
+    }
+  }
+]

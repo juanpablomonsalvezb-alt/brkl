@@ -41,6 +41,7 @@ const NAV_LINKS = [
   { label: "Cómo Funciona (Tour)", href: "/tour-plataforma" },
   { label: "Preguntas", href: "/preguntas-frecuentes" },
   { label: "Por qué somos distintos", href: "/sin-limites" },
+  { label: "Así trabajamos", href: "/asi-trabajamos" },
   { label: "Por qué Barkley", href: "/por-que-barkley" },
   { label: "Resultados y temarios", href: "/examenes-libres-y-resultados" },
   { label: "Consultas", href: "/#consultas" },
@@ -120,9 +121,9 @@ function PortalBar({ idioma }: { idioma: Idioma }) {
           <a href="/en/support"><User size={15} /> SUPPORT OUR MISSION</a>
         ) : (
           <>
-            <a href="/#inscripcion"><User size={15} /> PORTAL ALUMNO</a>
+            <a href="/api/portal/alumno"><User size={15} /> PORTAL ALUMNO</a>
             <span style={{ width: 1, height: 16, background: "rgba(255,255,255,0.25)" }} />
-            <a href="/#inscripcion"><User size={15} /> PORTAL FAMILIA</a>
+            <a href="/api/portal/familia"><User size={15} /> PORTAL FAMILIA</a>
           </>
         )}
       </div>

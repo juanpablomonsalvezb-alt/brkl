@@ -1,0 +1,436 @@
+[
+  {
+    "id": "mat5r-oa26-01",
+    "tipo": "tabla",
+    "numeros": [
+      "6",
+      "3",
+      "5",
+      "7",
+      "1"
+    ],
+    "enunciado": "Según la tabla, ¿cuántas lesiones se registraron en total?",
+    "alternativas": [
+      {
+        "id": "A",
+        "texto": "20"
+      },
+      {
+        "id": "B",
+        "texto": "24"
+      },
+      {
+        "id": "C",
+        "texto": "22"
+      },
+      {
+        "id": "D",
+        "texto": "18"
+      }
+    ],
+    "respuesta_correcta": "C",
+    "explicacion_distractores": {
+      "A": "Resta 2 en vez de sumar correctamente.",
+      "B": "Suma mal: 6+3+5+7+1 = 22, no 24.",
+      "D": "18 no es el total. Al sumar las cinco categorías se obtiene 22."
+    },
+    "nivel": "basico",
+    "base_libro": {
+      "archivo": "MATME26E5B.md",
+      "texto": "Total 22"
+    },
+    "fuente": {
+      "tipo": "texto_escolar",
+      "referencia": "Sumo Primero 5.º básico, Texto del Estudiante Tomo 2",
+      "edicion": "Sexta Edición, 2025",
+      "ubicacion": "Capítulo 9, Gráficos de barras actividad 1"
+    },
+    "estimulos": [
+      "lesiones-tabla"
+    ]
+  },
+  {
+    "id": "mat5r-oa26-02",
+    "tipo": "grafico_barras",
+    "numeros": [
+      "7"
+    ],
+    "enunciado": "Según el gráfico de barras, ¿en qué lugar se registró la mayor cantidad de lesiones?",
+    "alternativas": [
+      {
+        "id": "A",
+        "texto": "Pasillo"
+      },
+      {
+        "id": "B",
+        "texto": "Sala de clases"
+      },
+      {
+        "id": "C",
+        "texto": "Patio"
+      },
+      {
+        "id": "D",
+        "texto": "Gimnasio"
+      }
+    ],
+    "respuesta_correcta": "D",
+    "explicacion_distractores": {
+      "C": "El Patio tiene 6, menos que el Gimnasio con 7.",
+      "B": "La Sala de clases tiene 5, menos que el Gimnasio.",
+      "A": "El Pasillo tiene 3, cuatro menos que el Gimnasio."
+    },
+    "nivel": "medio",
+    "base_libro": {
+      "archivo": "MATME26E5B.md",
+      "texto": "Gimnasio 7"
+    },
+    "fuente": {
+      "tipo": "texto_escolar",
+      "referencia": "Sumo Primero 5.º básico, Texto del Estudiante Tomo 2",
+      "edicion": "Sexta Edición, 2025",
+      "ubicacion": "Capítulo 9, Gráficos de barras"
+    },
+    "estimulos": [
+      "lesiones-barras"
+    ]
+  },
+  {
+    "id": "mat5r-oa26-03",
+    "tipo": "grafico_lineas",
+    "numeros": [
+      "24"
+    ],
+    "enunciado": "Según el gráfico de líneas, ¿cuántos grados bajó la temperatura media entre marzo y abril?",
+    "alternativas": [
+      {
+        "id": "A",
+        "texto": "2 °C"
+      },
+      {
+        "id": "B",
+        "texto": "6 °C"
+      },
+      {
+        "id": "C",
+        "texto": "4 °C"
+      },
+      {
+        "id": "D",
+        "texto": "8 °C"
+      }
+    ],
+    "respuesta_correcta": "C",
+    "explicacion_distractores": {
+      "B": "Calcula 24 - 20 = 4, no 6.",
+      "A": "Calcula 24 - 20 = 4, no 2.",
+      "D": "Calcula 24 - 20 = 4, no 8."
+    },
+    "nivel": "reto",
+    "base_libro": {
+      "archivo": "MATME26E5B.md",
+      "texto": "cantidades que varían en el tiempo se llama gráfico de líneas."
+    },
+    "fuente": {
+      "tipo": "texto_escolar",
+      "referencia": "Sumo Primero 5.º básico, Texto del Estudiante Tomo 2",
+      "edicion": "Sexta Edición, 2025",
+      "ubicacion": "Capítulo 9, Gráficos de líneas"
+    },
+    "estimulos": [
+      "temperatura-mensual"
+    ]
+  },
+  {
+    "id": "mat5r-oa26-04",
+    "tipo": "tabla",
+    "numeros": [
+      "120",
+      "135",
+      "110"
+    ],
+    "enunciado": "Según la tabla, ¿en qué mes se prestó la mayor cantidad de libros?",
+    "alternativas": [
+      {
+        "id": "A",
+        "texto": "Abril"
+      },
+      {
+        "id": "B",
+        "texto": "Abril y junio por igual"
+      },
+      {
+        "id": "C",
+        "texto": "Mayo"
+      },
+      {
+        "id": "D",
+        "texto": "Junio"
+      }
+    ],
+    "respuesta_correcta": "C",
+    "explicacion_distractores": {
+      "A": "Abril tiene 120, menos que mayo con 135.",
+      "D": "Junio tiene 110, el valor más bajo.",
+      "B": "Abril (120) y Junio (110) no son iguales."
+    },
+    "nivel": "basico",
+    "base_libro": {
+      "archivo": "MATME26E5B.md",
+      "texto": "Juntando tablas"
+    },
+    "fuente": {
+      "tipo": "texto_escolar",
+      "referencia": "Sumo Primero 5.º básico, Texto del Estudiante Tomo 2",
+      "edicion": "Sexta Edición, 2025",
+      "ubicacion": "Capítulo 9, Juntando tablas"
+    },
+    "estimulos": [
+      "biblioteca"
+    ]
+  },
+  {
+    "id": "mat5r-oa26-05",
+    "tipo": "grafico_lineas",
+    "numeros": [
+      "18",
+      "20",
+      "24"
+    ],
+    "enunciado": "Según el gráfico de líneas, ¿a qué hora se registró la temperatura más alta?",
+    "alternativas": [
+      {
+        "id": "A",
+        "texto": "9:00"
+      },
+      {
+        "id": "B",
+        "texto": "18:00"
+      },
+      {
+        "id": "C",
+        "texto": "6:00"
+      },
+      {
+        "id": "D",
+        "texto": "12:00"
+      }
+    ],
+    "respuesta_correcta": "D",
+    "explicacion_distractores": {
+      "A": "A las 9:00 la temperatura es de 21 °C. El gráfico tiene un punto más alto.",
+      "B": "A las 18:00 la temperatura es de 20 °C. El gráfico tiene un punto más alto.",
+      "C": "A las 6:00 la temperatura es de 18 °C. Es el punto más bajo del gráfico."
+    },
+    "nivel": "medio",
+    "base_libro": {
+      "archivo": "MATME26E5B.md",
+      "texto": "Dibuja un gráfico de líneas a partir de la tabla."
+    },
+    "fuente": {
+      "tipo": "texto_escolar",
+      "referencia": "Sumo Primero 5.º básico, Texto del Estudiante Tomo 2",
+      "edicion": "Sexta Edición, 2025",
+      "ubicacion": "Capítulo 9, Cómo dibujar un gráfico de líneas"
+    },
+    "estimulos": [
+      "temperatura-dia"
+    ]
+  },
+  {
+    "id": "mat5r-oa26-06",
+    "tipo": "tabla",
+    "numeros": [
+      "120",
+      "135",
+      "110"
+    ],
+    "enunciado": "Según la tabla, ¿cuántos libros se prestaron en total entre abril y junio, incluidos ambos meses?",
+    "alternativas": [
+      {
+        "id": "A",
+        "texto": "365"
+      },
+      {
+        "id": "B",
+        "texto": "345"
+      },
+      {
+        "id": "C",
+        "texto": "375"
+      },
+      {
+        "id": "D",
+        "texto": "355"
+      }
+    ],
+    "respuesta_correcta": "A",
+    "explicacion_distractores": {
+      "D": "120+135+110 = 365, no 355.",
+      "C": "120+135+110 = 365, no 375.",
+      "B": "120+135+110 = 365, no 345."
+    },
+    "nivel": "medio",
+    "base_libro": {
+      "archivo": "MATME26E5B.md",
+      "texto": "Organización de datos en tablas"
+    },
+    "fuente": {
+      "tipo": "texto_escolar",
+      "referencia": "Sumo Primero 5.º básico, Texto del Estudiante Tomo 2",
+      "edicion": "Sexta Edición, 2025",
+      "ubicacion": "Capítulo 9, Organización de datos en tablas"
+    },
+    "estimulos": [
+      "biblioteca"
+    ]
+  },
+  {
+    "id": "mat5r-oa26-07",
+    "tipo": "grafico_barras",
+    "numeros": [
+      "6",
+      "3",
+      "5",
+      "7",
+      "1"
+    ],
+    "enunciado": "Según el gráfico de barras, ¿cuántas lesiones más se registraron en el gimnasio que en las escaleras?",
+    "alternativas": [
+      {
+        "id": "A",
+        "texto": "7 más"
+      },
+      {
+        "id": "B",
+        "texto": "5 más"
+      },
+      {
+        "id": "C",
+        "texto": "4 más"
+      },
+      {
+        "id": "D",
+        "texto": "6 más"
+      }
+    ],
+    "respuesta_correcta": "D",
+    "explicacion_distractores": {
+      "B": "7 - 1 = 6, no 5.",
+      "C": "7 - 1 = 6, no 4.",
+      "A": "7 - 1 = 6, no 7."
+    },
+    "nivel": "medio",
+    "base_libro": {
+      "archivo": "MATME26E5B.md",
+      "texto": "Hizo un gráfico de barras para mostrarles a sus compañeros."
+    },
+    "fuente": {
+      "tipo": "texto_escolar",
+      "referencia": "Sumo Primero 5.º básico, Texto del Estudiante Tomo 2",
+      "edicion": "Sexta Edición, 2025",
+      "ubicacion": "Capítulo 9, Gráficos de barras"
+    },
+    "estimulos": [
+      "lesiones-barras"
+    ]
+  },
+  {
+    "id": "mat5r-oa26-08",
+    "tipo": "grafico_lineas",
+    "numeros": [
+      "18",
+      "24"
+    ],
+    "enunciado": "Según el gráfico de líneas, ¿cuántos grados subió la temperatura entre las 6:00 y las 12:00?",
+    "alternativas": [
+      {
+        "id": "A",
+        "texto": "6 °C"
+      },
+      {
+        "id": "B",
+        "texto": "4 °C"
+      },
+      {
+        "id": "C",
+        "texto": "10 °C"
+      },
+      {
+        "id": "D",
+        "texto": "8 °C"
+      }
+    ],
+    "respuesta_correcta": "A",
+    "explicacion_distractores": {
+      "B": "24 - 18 = 6, no 4.",
+      "D": "24 - 18 = 6, no 8.",
+      "C": "24 - 18 = 6, no 10."
+    },
+    "nivel": "medio",
+    "base_libro": {
+      "archivo": "MATME26E5B.md",
+      "texto": "Cómo dibujar un gráfico de líneas"
+    },
+    "fuente": {
+      "tipo": "texto_escolar",
+      "referencia": "Sumo Primero 5.º básico, Texto del Estudiante Tomo 2",
+      "edicion": "Sexta Edición, 2025",
+      "ubicacion": "Capítulo 9, Cómo dibujar un gráfico de líneas"
+    },
+    "estimulos": [
+      "temperatura-dia"
+    ]
+  },
+  {
+    "id": "mat5r-oa26-09",
+    "tipo": "completa_grafico",
+    "numeros": [
+      "6",
+      "3",
+      "5",
+      "7",
+      "1"
+    ],
+    "enunciado": "Usa la tabla para completar el gráfico. ¿Qué valor debe alcanzar la barra del pasillo en el eje vertical?",
+    "alternativas": [
+      {
+        "id": "A",
+        "texto": "7"
+      },
+      {
+        "id": "B",
+        "texto": "6"
+      },
+      {
+        "id": "C",
+        "texto": "3"
+      },
+      {
+        "id": "D",
+        "texto": "5"
+      }
+    ],
+    "respuesta_correcta": "C",
+    "explicacion_distractores": {
+      "D": "5 corresponde a la Sala de clases, no al Pasillo.",
+      "B": "6 corresponde al Patio, no al Pasillo.",
+      "A": "7 corresponde al Gimnasio, no al Pasillo."
+    },
+    "nivel": "reto",
+    "base_libro": {
+      "archivo": "MATME26E5B.md",
+      "texto": "Completa el gráfico."
+    },
+    "fuente": {
+      "tipo": "texto_escolar",
+      "referencia": "Sumo Primero 5.º básico, Texto del Estudiante Tomo 2",
+      "edicion": "Sexta Edición, 2025",
+      "ubicacion": "Capítulo 9, Gráficos de barras actividad 1a"
+    },
+    "estimulos": [
+      "lesiones-tabla",
+      "lesiones-incompleto"
+    ]
+  }
+]

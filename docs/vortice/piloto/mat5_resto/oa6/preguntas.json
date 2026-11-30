@@ -1,0 +1,407 @@
+[
+  {
+    "id": "mat5r-oa6-01",
+    "tipo": "problema_multiplicacion",
+    "numeros": [
+      "38",
+      "3"
+    ],
+    "enunciado": "Los quintos básicos de un colegio fueron a un paseo en 3 buses. Había 38 niños en cada bus. ¿Cuántos niños fueron en total al paseo?",
+    "alternativas": [
+      {
+        "id": "A",
+        "texto": "118 niños"
+      },
+      {
+        "id": "B",
+        "texto": "104 niños"
+      },
+      {
+        "id": "C",
+        "texto": "124 niños"
+      },
+      {
+        "id": "D",
+        "texto": "114 niños"
+      }
+    ],
+    "respuesta_correcta": "D",
+    "explicacion_distractores": {
+      "B": "Calcula 38 × 3 = 104, error de 10 en el producto.",
+      "C": "Calcula 38 × 3 = 124, error de 10 en el producto.",
+      "A": "Calcula 38 × 3 = 118, error de 4 en el producto."
+    },
+    "nivel": "basico",
+    "base_libro": {
+      "archivo": "MATME26E5B.md",
+      "texto": "Había 38 niños en cada bus."
+    },
+    "fuente": {
+      "tipo": "texto_escolar",
+      "referencia": "Sumo Primero 5.º básico, Texto del Estudiante Tomo 1",
+      "edicion": "Sexta Edición, 2025",
+      "ubicacion": "Capítulo 5, Resolviendo problemas actividad 1"
+    }
+  },
+  {
+    "id": "mat5r-oa6-02",
+    "tipo": "problema_division",
+    "numeros": [
+      "56",
+      "7"
+    ],
+    "enunciado": "Hay 56 litros de jugo de naranja que se reparten entre 7 grupos. ¿Cuántos litros recibirá cada grupo?",
+    "alternativas": [
+      {
+        "id": "A",
+        "texto": "6 litros"
+      },
+      {
+        "id": "B",
+        "texto": "7 litros"
+      },
+      {
+        "id": "C",
+        "texto": "8 litros"
+      },
+      {
+        "id": "D",
+        "texto": "9 litros"
+      }
+    ],
+    "respuesta_correcta": "C",
+    "explicacion_distractores": {
+      "B": "Confunde el divisor con el cociente.",
+      "D": "Calcula 56 : 7 = 9, error de 1.",
+      "A": "Calcula 56 : 7 = 6, error de 2."
+    },
+    "nivel": "medio",
+    "base_libro": {
+      "archivo": "MATME26E5B.md",
+      "texto": "Hay 56 L de jugo de naranja."
+    },
+    "fuente": {
+      "tipo": "texto_escolar",
+      "referencia": "Sumo Primero 5.º básico, Texto del Estudiante Tomo 1",
+      "edicion": "Sexta Edición, 2025",
+      "ubicacion": "Capítulo 5, Resolviendo problemas actividad 2"
+    }
+  },
+  {
+    "id": "mat5r-oa6-03",
+    "tipo": "error",
+    "numeros": [
+      "48",
+      "4",
+      "12"
+    ],
+    "enunciado": "48 estudiantes participan en una competencia por equipos de 4. Sofía dice: «Hay 14 equipos». ¿Tiene razón?",
+    "alternativas": [
+      {
+        "id": "A",
+        "texto": "Sí, porque 14 × 4 = 48"
+      },
+      {
+        "id": "B",
+        "texto": "Sí, porque 48 : 4 = 14"
+      },
+      {
+        "id": "C",
+        "texto": "No, porque 48 : 4 = 12 equipos"
+      },
+      {
+        "id": "D",
+        "texto": "No, porque 48 × 4 = 192 equipos"
+      }
+    ],
+    "respuesta_correcta": "C",
+    "explicacion_distractores": {
+      "B": "Calcula mal: 48 : 4 = 12, no 14.",
+      "D": "Multiplica en vez de dividir; la operación correcta es 48 : 4.",
+      "A": "14 × 4 = 56, no 48."
+    },
+    "nivel": "reto",
+    "base_libro": {
+      "archivo": "MATME26E5B.md",
+      "texto": "48 estudiantes están participando en una competencia por equipos."
+    },
+    "fuente": {
+      "tipo": "texto_escolar",
+      "referencia": "Sumo Primero 5.º básico, Texto del Estudiante Tomo 1",
+      "edicion": "Sexta Edición, 2025",
+      "ubicacion": "Capítulo 5, Resolviendo problemas actividad 3"
+    }
+  },
+  {
+    "id": "mat5r-oa6-04",
+    "tipo": "problema_adicion",
+    "numeros": [
+      "2350",
+      "1800"
+    ],
+    "enunciado": "El puesto del curso juntó $2.350 el jueves y $1.800 el viernes. ¿Cuánto dinero juntó en total?",
+    "alternativas": [
+      {
+        "id": "A",
+        "texto": "$3.150"
+      },
+      {
+        "id": "B",
+        "texto": "$4.150"
+      },
+      {
+        "id": "C",
+        "texto": "$4.050"
+      },
+      {
+        "id": "D",
+        "texto": "$4.250"
+      }
+    ],
+    "respuesta_correcta": "B",
+    "explicacion_distractores": {
+      "A": "Queda $1.000 por debajo de la suma. Agrupa los miles y luego las centenas.",
+      "C": "Al sumar, quedaron $100 fuera del total.",
+      "D": "Revisa las centenas. $350 + $800 son $1.150."
+    },
+    "nivel": "basico",
+    "base_libro": {
+      "archivo": "temario-5-basico.md",
+      "texto": "Resuelven problemas de situaciones de dinero que<br>involucran las cuatro operaciones y combinaciones de ellas."
+    },
+    "fuente": {
+      "tipo": "plan_programa",
+      "referencia": "MINEDUC, Temario de Exámenes Libres, 5.º Básico",
+      "edicion": "2026",
+      "ubicacion": "Matemática, OA 6. Ejercicio original."
+    }
+  },
+  {
+    "id": "mat5r-oa6-05",
+    "tipo": "problema_sustraccion",
+    "numeros": [
+      "5000",
+      "3250"
+    ],
+    "enunciado": "Pagas con $5.000 por materiales que cuestan $3.250. ¿Cuánto vuelto te corresponde?",
+    "alternativas": [
+      {
+        "id": "A",
+        "texto": "$2.750"
+      },
+      {
+        "id": "B",
+        "texto": "$2.250"
+      },
+      {
+        "id": "C",
+        "texto": "$1.250"
+      },
+      {
+        "id": "D",
+        "texto": "$1.750"
+      }
+    ],
+    "respuesta_correcta": "D",
+    "explicacion_distractores": {
+      "A": "Si agregas $2.750 al precio, llegas a $6.000.",
+      "B": "Si agregas $2.250 al precio, llegas a $5.500.",
+      "C": "Si agregas $1.250 al precio, llegas a $4.500."
+    },
+    "nivel": "basico",
+    "base_libro": {
+      "archivo": "temario-5-basico.md",
+      "texto": "Resuelven problemas de situaciones de dinero que<br>involucran las cuatro operaciones y combinaciones de ellas."
+    },
+    "fuente": {
+      "tipo": "plan_programa",
+      "referencia": "MINEDUC, Temario de Exámenes Libres, 5.º Básico",
+      "edicion": "2026",
+      "ubicacion": "Matemática, OA 6. Ejercicio original."
+    }
+  },
+  {
+    "id": "mat5r-oa6-06",
+    "tipo": "problema_combinado",
+    "numeros": [
+      "8",
+      "6",
+      "11"
+    ],
+    "enunciado": "Para una feria, un curso prepara 8 bandejas con 6 panes cada una. Antes de abrir, retira 11 panes quemados. ¿Cuántos panes quedan para vender?",
+    "alternativas": [
+      {
+        "id": "A",
+        "texto": "48 panes"
+      },
+      {
+        "id": "B",
+        "texto": "59 panes"
+      },
+      {
+        "id": "C",
+        "texto": "37 panes"
+      },
+      {
+        "id": "D",
+        "texto": "3 panes"
+      }
+    ],
+    "respuesta_correcta": "C",
+    "explicacion_distractores": {
+      "A": "48 es el total antes de retirar los panes quemados.",
+      "B": "Los panes quemados se restan del total de 48.",
+      "D": "Sumar 8 y 6 no cuenta todos los panes. Cada bandeja aporta 6."
+    },
+    "nivel": "medio",
+    "base_libro": {
+      "archivo": "temario-5-basico.md",
+      "texto": "Resuelven problemas de situaciones de dinero que<br>involucran las cuatro operaciones y combinaciones de ellas."
+    },
+    "fuente": {
+      "tipo": "plan_programa",
+      "referencia": "MINEDUC, Temario de Exámenes Libres, 5.º Básico",
+      "edicion": "2026",
+      "ubicacion": "Matemática, OA 6. Ejercicio original."
+    }
+  },
+  {
+    "id": "mat5r-oa6-07",
+    "tipo": "problema_combinado_calculadora",
+    "numeros": [
+      "6",
+      "12500",
+      "18000",
+      "33000",
+      "4"
+    ],
+    "enunciado": "Seis cursos aportan $12.500 cada uno para una feria. Además, reciben una donación de $18.000. Gastan $33.000 en materiales y reparten el saldo por igual entre 4 puestos. Usa la calculadora del computador para comprobar cuánto recibe cada puesto.",
+    "alternativas": [
+      {
+        "id": "A",
+        "texto": "$23.250"
+      },
+      {
+        "id": "B",
+        "texto": "$15.000"
+      },
+      {
+        "id": "C",
+        "texto": "$10.500"
+      },
+      {
+        "id": "D",
+        "texto": "$60.000"
+      }
+    ],
+    "respuesta_correcta": "B",
+    "explicacion_distractores": {
+      "A": "$23.250 es lo que recibiría cada puesto si no se descontara el gasto.",
+      "C": "Falta sumar la donación de $18.000 antes de repartir.",
+      "D": "$60.000 es el saldo entre todos los puestos. Falta dividir por 4."
+    },
+    "nivel": "reto",
+    "base_libro": {
+      "archivo": "temario-5-basico.md",
+      "texto": "Resuelven problemas de situaciones de dinero que<br>involucran las cuatro operaciones y combinaciones de ellas."
+    },
+    "fuente": {
+      "tipo": "plan_programa",
+      "referencia": "MINEDUC, Temario de Exámenes Libres, 5.º Básico",
+      "edicion": "2026",
+      "ubicacion": "Matemática, OA 6. Ejercicio original."
+    }
+  },
+  {
+    "id": "mat5r-oa6-08",
+    "tipo": "expresion_combinada",
+    "numeros": [
+      "3",
+      "18",
+      "6",
+      "12",
+      "8"
+    ],
+    "enunciado": "Hay 3 cajas con 18 naranjas cada una y 6 naranjas sueltas. Se apartan 12 y el resto se reparte por igual en 8 bolsas. ¿Qué expresión calcula cuántas naranjas van en cada bolsa?",
+    "alternativas": [
+      {
+        "id": "A",
+        "texto": "(3 × 18 − 12) ÷ 8"
+      },
+      {
+        "id": "B",
+        "texto": "(3 × 18 + 6) ÷ 8"
+      },
+      {
+        "id": "C",
+        "texto": "(3 × 18 + 6 − 12) ÷ 8"
+      },
+      {
+        "id": "D",
+        "texto": "3 × 18 + 6 − (12 ÷ 8)"
+      }
+    ],
+    "respuesta_correcta": "C",
+    "explicacion_distractores": {
+      "A": "Faltan las 6 naranjas sueltas.",
+      "B": "Falta apartar 12 antes de repartir.",
+      "D": "Divide solo las 12 apartadas. Se reparte el total que queda."
+    },
+    "nivel": "medio",
+    "base_libro": {
+      "archivo": "temario-5-basico.md",
+      "texto": "Resuelven problemas de situaciones de dinero que<br>involucran las cuatro operaciones y combinaciones de ellas."
+    },
+    "fuente": {
+      "tipo": "plan_programa",
+      "referencia": "MINEDUC, Temario de Exámenes Libres, 5.º Básico",
+      "edicion": "2026",
+      "ubicacion": "Matemática, OA 6. Ejercicio original."
+    }
+  },
+  {
+    "id": "mat5r-oa6-09",
+    "tipo": "problema_inverso_calculadora",
+    "numeros": [
+      "3",
+      "4500",
+      "28500"
+    ],
+    "enunciado": "Tres grupos aportaron la misma cantidad para una actividad. Luego otro grupo aportó $4.500. Entre todos reunieron $28.500. Usa la calculadora del computador para comprobar cuánto aportó cada uno de los tres primeros grupos.",
+    "alternativas": [
+      {
+        "id": "A",
+        "texto": "$8.000"
+      },
+      {
+        "id": "B",
+        "texto": "$9.500"
+      },
+      {
+        "id": "C",
+        "texto": "$11.000"
+      },
+      {
+        "id": "D",
+        "texto": "$24.000"
+      }
+    ],
+    "respuesta_correcta": "A",
+    "explicacion_distractores": {
+      "B": "Quitando primero el último aporte puedes recuperar lo que sumaron los tres primeros grupos.",
+      "C": "El aporte de $4.500 ya está incluido en $28.500. Se resta antes de dividir.",
+      "D": "$24.000 corresponde a los tres primeros grupos juntos. Falta dividir por 3."
+    },
+    "nivel": "reto",
+    "base_libro": {
+      "archivo": "temario-5-basico.md",
+      "texto": "Resuelven problemas de situaciones de dinero que<br>involucran las cuatro operaciones y combinaciones de ellas."
+    },
+    "fuente": {
+      "tipo": "plan_programa",
+      "referencia": "MINEDUC, Temario de Exámenes Libres, 5.º Básico",
+      "edicion": "2026",
+      "ubicacion": "Matemática, OA 6. Ejercicio original."
+    }
+  }
+]

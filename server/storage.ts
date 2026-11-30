@@ -1,13 +1,15 @@
+import { randomUUID } from "node:crypto";
 import { 
   levels, subjects, levelSubjects, learningObjectives, weeklyResources,
   enrollments, studentProgress, weeklyCompletion, userProfiles,
-  programCalendar, moduleEvaluations, evaluationProgress, textbookConfigs, reservations, planConfigurations,
+  reflectionResponses,
+moduleEvaluations, evaluationProgress, textbookConfigs, reservations, planConfigurations,
   siteConfiguration, adultCycleConfigurations, geminiCopilots, levelPlanConfigurations,
   type Level, type InsertLevel, type Subject, type InsertSubject,
   type LevelSubject, type InsertLevelSubject, type LearningObjective, type InsertLearningObjective,
-  type WeeklyResource, type InsertWeeklyResource, type Enrollment, type InsertEnrollment,
+  type WeeklyResource, type InsertWeeklyResource, type UpdateWeeklyResource, type Enrollment, type InsertEnrollment,
   type StudentProgress, type InsertStudentProgress, type UserProfile, type InsertUserProfile,
-  type ProgramCalendar, type InsertProgramCalendar, type ModuleEvaluation, type InsertModuleEvaluation,
+type ModuleEvaluation, type InsertModuleEvaluation,
   type EvaluationProgress, type InsertEvaluationProgress, type TextbookConfig, type InsertTextbookConfig,
   type Reservation, type InsertReservation, type PlanConfiguration, type InsertPlanConfiguration,
   type SiteConfiguration, type InsertSiteConfiguration, type AdultCycleConfiguration, type InsertAdultCycleConfiguration,
@@ -15,7 +17,31 @@ import {
   insertLevelPlanConfigurationSchema
 } from "@shared/schema";
 import { db } from "./db";
-import { eq, and, inArray, desc, getTableColumns } from "drizzle-orm";
+import type { ventanaIntentoDiario } from "./intentoDiarioEvaluacion";
+import { eq, and, inArray, desc, getTableColumns, gte, lt, sql } from "drizzle-orm";
+import {
+  etiquetaEvaluacion,
+  funcionPorNumero,
+  obtenerEvaluacionesDeCierre,
+} from "@shared/clasificacionEvaluacion";
+
+// R1: `reflexion` si el cambio de tipo desde o hacia `reflexion` toparía con preguntas o respuestas de reflexión.
+export type ResultadoActualizarRecurso =
+  | { ok: true; resource: WeeklyResource }
+  | { ok: false; motivo: "no_encontrado" | "reflexion" };
+
+type VentanaIntento = ReturnType<typeof ventanaIntentoDiario>;
+type DatosIntento = Required<Pick<InsertEvaluationProgress,
+  "userId" | "evaluationId" | "score" | "totalCorrect" | "totalQuestions" | "answersJson" | "passed">>;
+
+function intentoEnVentana(userId: string, evaluationId: string, { inicio, fin }: VentanaIntento) {
+  return and(
+    eq(evaluationProgress.userId, userId),
+    eq(evaluationProgress.evaluationId, evaluationId),
+    gte(evaluationProgress.completedAt, inicio),
+    lt(evaluationProgress.completedAt, fin),
+  );
+}
 
 export interface IStorage {
   // Levels
@@ -45,7 +71,7 @@ export interface IStorage {
   getResourcesByObjective(learningObjectiveId: string): Promise<WeeklyResource[]>;
   getResourceById(id: string): Promise<WeeklyResource | undefined>;
   createResource(resource: InsertWeeklyResource): Promise<WeeklyResource>;
-  updateResource(id: string, resource: Partial<InsertWeeklyResource>): Promise<WeeklyResource | undefined>;
+  updateResource(id: string, data: UpdateWeeklyResource): Promise<ResultadoActualizarRecurso>;
   deleteResourcesByObjective(learningObjectiveId: string): Promise<void>;
   
   // Enrollments
@@ -60,9 +86,6 @@ export interface IStorage {
   getUserProfile(userId: string): Promise<UserProfile | undefined>;
   createOrUpdateUserProfile(profile: InsertUserProfile): Promise<UserProfile>;
   
-  // Program Calendar
-  getProgramCalendar(levelId: string): Promise<ProgramCalendar | undefined>;
-  createProgramCalendar(calendar: InsertProgramCalendar): Promise<ProgramCalendar>;
   
   // Module Evaluations
   getModuleEvaluations(learningObjectiveId: string): Promise<ModuleEvaluation[]>;
@@ -81,14 +104,8 @@ export interface IStorage {
   getEvaluationProgressByUser(userId: string, evaluationIds?: string[]): Promise<EvaluationProgress[]>;
   getUserCompletedModules(userId: string, levelSubjectId: string): Promise<number[]>;
   markEvaluationComplete(progress: InsertEvaluationProgress): Promise<EvaluationProgress>;
-  saveEvaluationAttempt(
-    userId: string,
-    evaluationId: string,
-    totalCorrect: number,
-    totalQuestions: number,
-    answersJson: string,
-    passed: boolean
-  ): Promise<EvaluationProgress>;
+  hasEvaluationAttemptInWindow(userId: string, evaluationId: string, ventana: VentanaIntento): Promise<boolean>;
+  saveEvaluationAttempt(datos: DatosIntento, ahora: Date, ventana: VentanaIntento): Promise<boolean>;
   
   // Reservations
   getAllReservations(): Promise<Reservation[]>;
@@ -151,8 +168,44 @@ export class DatabaseStorage implements IStorage {
     return created;
   }
 
-  // Level-Subjects
+  // Level-Subjects (tolerante a bases Preview sin columna delivery_mode)
+  private tieneDeliveryModeCache: boolean | null = null;
+  private async tieneColumnaDeliveryMode(): Promise<boolean> {
+    if (this.tieneDeliveryModeCache !== null) return this.tieneDeliveryModeCache;
+    try {
+      const cols = await db.all<{ name: string }>(sql`PRAGMA table_info(level_subjects)`);
+      this.tieneDeliveryModeCache = cols.some((c) => c.name === "delivery_mode");
+    } catch {
+      this.tieneDeliveryModeCache = false;
+    }
+    return this.tieneDeliveryModeCache;
+  }
+
   async getAllLevelSubjects(): Promise<(LevelSubject & { level: Level; subject: Subject })[]> {
+    const conDelivery = await this.tieneColumnaDeliveryMode();
+    if (!conDelivery) {
+      const result = await db
+        .select({
+          id: levelSubjects.id,
+          levelId: levelSubjects.levelId,
+          subjectId: levelSubjects.subjectId,
+          totalOAs: levelSubjects.totalOAs,
+          textbookPdfUrl: levelSubjects.textbookPdfUrl,
+          textbookTitle: levelSubjects.textbookTitle,
+          level: levels,
+          subject: subjects,
+        })
+        .from(levelSubjects)
+        .innerJoin(levels, eq(levelSubjects.levelId, levels.id))
+        .innerJoin(subjects, eq(levelSubjects.subjectId, subjects.id))
+        .orderBy(levels.sortOrder, subjects.name);
+
+      return result.map(r => ({
+        ...r,
+        deliveryMode: "legacy" as const,
+      }));
+    }
+
     const result = await db
       .select({
         id: levelSubjects.id,
@@ -161,6 +214,7 @@ export class DatabaseStorage implements IStorage {
         totalOAs: levelSubjects.totalOAs,
         textbookPdfUrl: levelSubjects.textbookPdfUrl,
         textbookTitle: levelSubjects.textbookTitle,
+        deliveryMode: levelSubjects.deliveryMode,
         level: levels,
         subject: subjects,
       })
@@ -176,12 +230,35 @@ export class DatabaseStorage implements IStorage {
       totalOAs: r.totalOAs,
       textbookPdfUrl: r.textbookPdfUrl,
       textbookTitle: r.textbookTitle,
+      deliveryMode: r.deliveryMode,
       level: r.level,
       subject: r.subject,
     }));
   }
 
   async getLevelSubjects(levelId: string): Promise<(LevelSubject & { subject: Subject })[]> {
+    const conDelivery = await this.tieneColumnaDeliveryMode();
+    if (!conDelivery) {
+      const result = await db
+        .select({
+          id: levelSubjects.id,
+          levelId: levelSubjects.levelId,
+          subjectId: levelSubjects.subjectId,
+          totalOAs: levelSubjects.totalOAs,
+          textbookPdfUrl: levelSubjects.textbookPdfUrl,
+          textbookTitle: levelSubjects.textbookTitle,
+          subject: subjects,
+        })
+        .from(levelSubjects)
+        .innerJoin(subjects, eq(levelSubjects.subjectId, subjects.id))
+        .where(eq(levelSubjects.levelId, levelId));
+
+      return result.map(r => ({
+        ...r,
+        deliveryMode: "legacy" as const,
+      }));
+    }
+
     const result = await db
       .select({
         id: levelSubjects.id,
@@ -190,6 +267,7 @@ export class DatabaseStorage implements IStorage {
         totalOAs: levelSubjects.totalOAs,
         textbookPdfUrl: levelSubjects.textbookPdfUrl,
         textbookTitle: levelSubjects.textbookTitle,
+        deliveryMode: levelSubjects.deliveryMode,
         subject: subjects,
       })
       .from(levelSubjects)
@@ -203,11 +281,27 @@ export class DatabaseStorage implements IStorage {
       totalOAs: r.totalOAs,
       textbookPdfUrl: r.textbookPdfUrl,
       textbookTitle: r.textbookTitle,
+      deliveryMode: r.deliveryMode,
       subject: r.subject,
     }));
   }
 
   async getLevelSubjectById(id: string): Promise<LevelSubject | undefined> {
+    const conDelivery = await this.tieneColumnaDeliveryMode();
+    if (!conDelivery) {
+      const [ls] = await db
+        .select({
+          id: levelSubjects.id,
+          levelId: levelSubjects.levelId,
+          subjectId: levelSubjects.subjectId,
+          totalOAs: levelSubjects.totalOAs,
+          textbookPdfUrl: levelSubjects.textbookPdfUrl,
+          textbookTitle: levelSubjects.textbookTitle,
+        })
+        .from(levelSubjects)
+        .where(eq(levelSubjects.id, id));
+      return ls ? { ...ls, deliveryMode: "legacy" as const } : undefined;
+    }
     const [ls] = await db.select().from(levelSubjects).where(eq(levelSubjects.id, id));
     return ls;
   }
@@ -280,13 +374,25 @@ export class DatabaseStorage implements IStorage {
     return created;
   }
 
-  async updateResource(id: string, resource: Partial<InsertWeeklyResource>): Promise<WeeklyResource | undefined> {
-    const [updated] = await db
-      .update(weeklyResources)
-      .set({ ...resource, updatedAt: new Date() })
-      .where(eq(weeklyResources.id, id))
-      .returning();
-    return updated;
+  // `data` ya viene validado por updateWeeklyResourceSchema (solo metadatos; el módulo no se mueve).
+  // D-3: cambiar el tipo desde o hacia `reflexion` solo si el recurso no tiene preguntas ni respuestas de
+  // reflexión. La condición, incluida la comparación con el tipo ACTUAL, va dentro del propio UPDATE: una
+  // sola sentencia, sin ventana entre leer el tipo, comprobar y escribir. Unas preguntas vacías (NULL, texto
+  // en blanco, `[]` o `null`) no cuentan como preguntas existentes.
+  async updateResource(id: string, data: UpdateWeeklyResource): Promise<ResultadoActualizarRecurso> {
+    let condicion = eq(weeklyResources.id, id);
+    if (data.resourceType !== undefined) {
+      const nuevo = data.resourceType;
+      const cambiaReflexion = sql`(${weeklyResources.resourceType} <> ${nuevo} AND (${weeklyResources.resourceType} = 'reflexion' OR ${nuevo} = 'reflexion'))`;
+      const sinReflexion = sql`((${weeklyResources.reflectionPrompts} IS NULL OR trim(${weeklyResources.reflectionPrompts}) IN ('', '[]', 'null'))
+        AND NOT EXISTS (SELECT 1 FROM ${reflectionResponses} WHERE ${reflectionResponses.resourceId} = ${weeklyResources.id}))`;
+      condicion = and(condicion, sql`(NOT ${cambiaReflexion} OR ${sinReflexion})`)!;
+    }
+    const [updated] = await db.update(weeklyResources).set({ ...data, updatedAt: new Date() }).where(condicion).returning();
+    if (updated) return { ok: true, resource: updated };
+    // Sin fila actualizada: o no existe (404) o la condición de reflexión lo impidió (409).
+    const [existe] = await db.select({ id: weeklyResources.id }).from(weeklyResources).where(eq(weeklyResources.id, id));
+    return { ok: false, motivo: existe ? "reflexion" : "no_encontrado" };
   }
 
   async deleteResourcesByObjective(learningObjectiveId: string): Promise<void> {
@@ -313,10 +419,32 @@ export class DatabaseStorage implements IStorage {
     return created;
   }
 
-  // User Profiles
+  // User Profiles (tolera ausencia de columnas nuevas en entornos con tabla user_profiles previa)
   async getUserProfile(userId: string): Promise<UserProfile | undefined> {
-    const [profile] = await db.select().from(userProfiles).where(eq(userProfiles.userId, userId));
-    return profile;
+    try {
+      const [profile] = await db.select().from(userProfiles).where(eq(userProfiles.userId, userId));
+      return profile;
+    } catch (error) {
+      if (!/no such column/i.test((error as Error)?.message ?? "")) throw error;
+      const [base] = await db
+        .select({
+          id: userProfiles.id,
+          userId: userProfiles.userId,
+          role: userProfiles.role,
+          levelId: userProfiles.levelId,
+          createdAt: userProfiles.createdAt,
+        })
+        .from(userProfiles)
+        .where(eq(userProfiles.userId, userId));
+      if (!base) return undefined;
+      return {
+        ...base,
+        tutorUserId: null,
+        evaluationProfile: "regular",
+        evaluationProfileSetBy: null,
+        evaluationProfileSetAt: null,
+      };
+    }
   }
 
   async createOrUpdateUserProfile(profile: InsertUserProfile): Promise<UserProfile> {
@@ -330,17 +458,6 @@ export class DatabaseStorage implements IStorage {
       return updated;
     }
     const [created] = await db.insert(userProfiles).values(profile).returning();
-    return created;
-  }
-
-  // Program Calendar
-  async getProgramCalendar(levelId: string): Promise<ProgramCalendar | undefined> {
-    const [calendar] = await db.select().from(programCalendar).where(eq(programCalendar.levelId, levelId));
-    return calendar;
-  }
-
-  async createProgramCalendar(calendar: InsertProgramCalendar): Promise<ProgramCalendar> {
-    const [created] = await db.insert(programCalendar).values(calendar).returning();
     return created;
   }
 
@@ -371,15 +488,18 @@ export class DatabaseStorage implements IStorage {
         .returning();
       return updated;
     } else {
-      const releaseDay = evaluationNumber % 2 === 1 ? 3 : 5;
+      const fn = funcionPorNumero(evaluationNumber);
+      const releaseDay = evaluationNumber === 0 ? 1 : (evaluationNumber % 2 === 1 ? 3 : 5);
       const releaseWeek = evaluationNumber <= 2 ? 1 : 2;
       
       const [created] = await db.insert(moduleEvaluations).values({
         learningObjectiveId: objectiveId,
         evaluationNumber,
-        title: `Evaluación Formativa ${evaluationNumber}`,
+        evaluationFunction: fn,
+        title: etiquetaEvaluacion(fn, evaluationNumber),
         releaseDay,
         releaseWeek,
+        isRequired: evaluationNumber !== 0,
         htmlContent,
       }).returning();
       return created;
@@ -428,18 +548,21 @@ export class DatabaseStorage implements IStorage {
         .returning();
       return updated;
     } else {
-      const releaseDay = evaluationNumber % 2 === 1 ? 3 : 5;
+      const fn = funcionPorNumero(evaluationNumber);
+      const releaseDay = evaluationNumber === 0 ? 1 : (evaluationNumber % 2 === 1 ? 3 : 5);
       const releaseWeek = evaluationNumber <= 2 ? 1 : 2;
       
       const [created] = await db.insert(moduleEvaluations).values({
         learningObjectiveId: objectiveId,
         evaluationNumber,
-        title: `Evaluación Formativa ${evaluationNumber}`,
+        evaluationFunction: fn,
+        title: etiquetaEvaluacion(fn, evaluationNumber),
         releaseDay,
         releaseWeek,
         questionsJson,
         totalQuestions,
         passingScore: 60,
+        isRequired: evaluationNumber !== 0,
         generatedAt: new Date(),
       }).returning();
       return created;
@@ -468,12 +591,16 @@ export class DatabaseStorage implements IStorage {
     
     const objectiveIds = objectivesForSubject.map(o => o.id);
     
-    const eval2s = await db.select()
+    const allEvals = await db.select()
       .from(moduleEvaluations)
-      .where(and(
-        inArray(moduleEvaluations.learningObjectiveId, objectiveIds),
-        eq(moduleEvaluations.evaluationNumber, 2)
-      ));
+      .where(inArray(moduleEvaluations.learningObjectiveId, objectiveIds));
+    const porOa = new Map<string, typeof allEvals>();
+    for (const e of allEvals) {
+      const lista = porOa.get(e.learningObjectiveId) ?? [];
+      lista.push(e);
+      porOa.set(e.learningObjectiveId, lista);
+    }
+    const eval2s = [...porOa.values()].flatMap((lista) => obtenerEvaluacionesDeCierre(lista));
     
     if (eval2s.length === 0) return [];
     
@@ -507,27 +634,27 @@ export class DatabaseStorage implements IStorage {
     return created;
   }
 
-  async saveEvaluationAttempt(
-    userId: string,
-    evaluationId: string,
-    totalCorrect: number,
-    totalQuestions: number,
-    answersJson: string,
-    passed: boolean
-  ): Promise<EvaluationProgress> {
-    const score = Math.round((totalCorrect / totalQuestions) * 100);
-    
-    const [created] = await db.insert(evaluationProgress).values({
-      userId,
-      evaluationId,
-      completedAt: new Date(),
-      score,
-      totalCorrect,
-      totalQuestions,
-      answersJson,
-      passed,
-    }).returning();
-    return created;
+  async hasEvaluationAttemptInWindow(userId: string, evaluationId: string, ventana: VentanaIntento): Promise<boolean> {
+    const [attempt] = await db.select({ id: evaluationProgress.id }).from(evaluationProgress)
+      .where(intentoEnVentana(userId, evaluationId, ventana)).limit(1);
+    return Boolean(attempt);
+  }
+
+  async saveEvaluationAttempt(datos: DatosIntento, ahora: Date, ventana: VentanaIntento): Promise<boolean> {
+    const { userId, evaluationId, score, totalCorrect, totalQuestions, answersJson, passed } = datos;
+    const completedAt = Math.floor(ahora.getTime() / 1000);
+
+    // Una sola sentencia de escritura evita que dos envíos concurrentes registren dos intentos.
+    const result = await db.run(sql`
+      INSERT INTO ${evaluationProgress}
+        (id, user_id, evaluation_id, completed_at, score, total_correct, total_questions, answers_json, passed)
+      SELECT ${randomUUID()}, ${userId}, ${evaluationId}, ${completedAt}, ${score},
+        ${totalCorrect}, ${totalQuestions}, ${answersJson}, ${Number(passed)}
+      WHERE NOT EXISTS (
+        SELECT 1 FROM ${evaluationProgress} WHERE ${intentoEnVentana(userId, evaluationId, ventana)}
+      )
+    `);
+    return result.rowsAffected === 1;
   }
 
   async updateLearningObjectiveModuleInfo(

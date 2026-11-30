@@ -25,6 +25,16 @@ function anual(mensual: number, meses: number, descuento: number) {
 const escolar = anual(BASE.escolarMensual, BASE.mesesEscolar, BASE.descuentoAnual);
 const adultos = anual(BASE.adultosMensual, BASE.mesesAdultos, BASE.descuentoAdultos);
 
+/** Montos numéricos del plan escolar para el catálogo de cobro (shared/planPrices.ts). */
+export const ESCOLAR_NUMEROS = {
+  mensual: BASE.escolarMensual,
+  mesesMensual: BASE.mesesEscolar,
+  listaAnual: escolar.lista,
+  descuentoPct: Math.round(BASE.descuentoAnual * 100),
+  pagoUnico: escolar.conDescuento,
+  ahorro: escolar.ahorro,
+};
+
 export const PRECIOS = {
   escolar: clp(BASE.escolarMensual),
   escolarAnual: clp(escolar.conDescuento),

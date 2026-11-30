@@ -1,10 +1,13 @@
 import "dotenv/config";
+import { requestLogger } from "./requestLog";
 import express, { type Request, Response, NextFunction } from "express";
 import { registerRoutes } from "./routes";
 import { serveStatic } from "./static";
 import { createServer } from "http";
 import { startKeepAlive } from "./keepAlive";
 import { initializeDatabase } from "./initDatabase";
+import { client } from "./db";
+import { asegurarIntegridad } from "./migrar";
 
 const app = express();
 const httpServer = createServer(app);
@@ -36,33 +39,13 @@ export function log(message: string, source = "express") {
   console.log(`${formattedTime} [${source}] ${message}`);
 }
 
-app.use((req, res, next) => {
-  const start = Date.now();
-  const path = req.path;
-  let capturedJsonResponse: Record<string, any> | undefined = undefined;
-
-  const originalResJson = res.json;
-  res.json = function (bodyJson, ...args) {
-    capturedJsonResponse = bodyJson;
-    return originalResJson.apply(res, [bodyJson, ...args]);
-  };
-
-  res.on("finish", () => {
-    const duration = Date.now() - start;
-    if (path.startsWith("/api")) {
-      let logLine = `${req.method} ${path} ${res.statusCode} in ${duration}ms`;
-      if (capturedJsonResponse) {
-        logLine += ` :: ${JSON.stringify(capturedJsonResponse)}`;
-      }
-
-      log(logLine);
-    }
-  });
-
-  next();
-});
+app.use(requestLogger((line) => log(line)));
 
 (async () => {
+  // Integridad antes de escribir nada: claves foráneas activas y sin deriva del esquema del motor
+  // (IMP-001, IMP-003). Solo lee. En producción solo registra, hasta verificar Turso (A1).
+  await asegurarIntegridad(client, { estricto: process.env.NODE_ENV !== "production" });
+
   // Initialize database with default data
   await initializeDatabase();
   

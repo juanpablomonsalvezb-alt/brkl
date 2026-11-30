@@ -1,32 +1,156 @@
-import type { Express, RequestHandler } from "express";
+import type { Express, RequestHandler, Response } from "express";
 import { createServer, type Server } from "http";
 import { z } from "zod";
 import { and, eq, gte, isNull } from "drizzle-orm";
 import { storage } from "./storage";
+import { previewTestLogin, registerPreviewLoginPages } from "./previewLogin";
 import { setupAuth, registerAuthRoutes, isAuthenticated } from "./replit_integrations/auth";
+import { setupGoogleAuth, correosAdmin } from "./googleAuth";
+import { authStorage } from "./replit_integrations/auth/storage";
 import {
   insertLevelSchema, insertSubjectSchema, insertLevelSubjectSchema,
-  insertLearningObjectiveSchema, insertWeeklyResourceSchema, insertStudentProgressSchema,
+  insertLearningObjectiveSchema, insertWeeklyResourceSchema, updateWeeklyResourceSchema, insertStudentProgressSchema,
   insertEvaluationProgressSchema, updateLevelSubjectTextbookSchema, updateLearningObjectivePagesSchema,
   insertReservationSchema, insertWaitlistSchema, waitlistSignups,
   insertFunnelEventSchema, funnelEvents,
-  insertTogetherHeartbeatSchema, togetherPresence, togetherRoomSchema
+  insertTogetherHeartbeatSchema, togetherPresence, togetherRoomSchema,
+  calendarConfigInputSchema, programCalendar, levels,
+  evaluationProgress, userProfiles,
 } from "@shared/schema";
-import { db } from "./db";
-import { notifyByEmail, sendConfirmationEmail } from "./notify";
+import {
+  cargarContinuacionesPendientes,
+  loadVorticeOverview,
+  checkResourceAccess,
+  checkEvaluationAccess,
+  markResourceCompleteOnce,
+  saveReflection,
+  getReflection,
+  setPedagogicalStep,
+  hasActiveEnrollment,
+  openEvaluationsForStudent,
+} from "./vortice";
+import { loadDueReview, answerReviewItem } from "./repaso";
+import { getStudentRubric, createRubricVersion, updateDraftRubric, rubricInputSchema } from "./rubricas";
+import {
+  getBrujulaWeek, getBrujulaPanel, saveBrujulaWeek, closeBrujulaWeek,
+  getBrujulaPreferences, saveBrujulaPreferences, getBrujulaBlocks, saveBrujulaBlocks, toggleBrujulaBlock,
+} from "./brujula";
+import {
+  saveWeekSchema, closeWeekSchema, preferenciasBrujulaSchema, guardarBloquesSchema, toggleBloqueSchema,
+} from "@shared/brujula";
+import {
+  crearCaso,
+  casosDelEstudiante,
+  casosDelTutor,
+  casosParaAdmin,
+  asignarCaso,
+  responderCaso,
+  cerrarCaso,
+  bandejaTutor,
+  estudiantesQueNecesitanAtencion,
+  tomarCaso,
+  type TutoriaResult,
+} from "./tutoria";
+import {
+  listLinkedStudents,
+  loadFamiliaResumen,
+  getFamiliaBrujula,
+  guardianLinkInput,
+  upsertGuardianLink,
+  listAllGuardianLinks,
+  revokeGuardianLink,
+} from "./familia";
+import { recordEvent, recordResourceOpened, loadAnaliticaResumen } from "./analitica";
+import { enrollStudentInLevel, listEnrollments, findUserIdByEmail, MatriculaError } from "./matricula";
+import { db, client as dbClient } from "./db";
+import { registrarRutasEvaluacion, rutasEvaluacionHabilitadas } from "./evaluacionRoutes";
+import { seedBase, BASE_LEVELS, BASE_SUBJECTS } from "./seedBase";
+import { purgarPresenciaVieja } from "./retencion";
+import {
+  listMyEvidences,
+  createEvidence,
+  updateEvidence,
+  deleteEvidence,
+  listEvidenceVersions,
+  listStudentEvidences,
+} from "./portafolio";
+import { notifyByEmail, sendConfirmationEmail, sendLearningEmail } from "./notify";
+import { cronAutorizado, despacharNotificaciones, guardarPreferencias, leerPreferencias } from "./notificaciones";
+import { construirMiAno } from "./miAno";
+import { HORARIO, actualizarPreferenciasSchema } from "@shared/notificaciones";
 import { listRootFolders, listModuleFolders, getModuleResources, searchFolderByName } from "./googleDrive";
 import {
   getAllModulesSchedule, getModuleSchedule, getCalendarSummary,
-  isModuleAvailable, isEvaluationAvailable, DEFAULT_CONFIG, formatModuleDates
+  isEvaluationAvailable, isModuleAvailable, formatModuleDates
 } from "./calendarUtils";
+import { ventanaIntentoDiario } from "./intentoDiarioEvaluacion";
+import {
+  resolveCalendarConfig, resolveCalendarConfigForLevelSubject, rowToCalendarInput, calendarInputToRow,
+} from "./calendarConfig";
 import mammoth from "mammoth";
 import multer from "multer";
 import { generateEvaluationQuestions } from "./aiEvaluationGenerator";
+import { htmlToQuestions } from "@shared/evaluationHtml";
 import { registerEvaluationLinksRoutes } from "./evaluationLinksRoutes";
+import { gradableQuestions, toStudentQuestions, toPublicEvaluation } from "@shared/evaluations";
 import { registerFaqRoutes } from "./faqRoutes";
 import { registerPaesRoutes } from "./paesRoutes";
 import { registerSalesChatRoutes } from "./salesChatRoutes";
 import { registerFlowRoutes } from "./flowRoutes";
+import { planCopilotTurn, evaluationQuestionTexts, takeRateToken } from "@shared/iaPolicy";
+import { trackForLevel } from "@shared/vortice";
+import {
+  getPerfilEvaluacion,
+  listarClasificacionEvaluaciones,
+  listarPerfilesEvaluacion,
+  setFuncionEvaluacion,
+  setPerfilEvaluacion,
+} from "./perfilEvaluacion";
+import { etiquetaEvaluacion, obtenerEvaluacionesDeCierre } from "@shared/clasificacionEvaluacion";
+import {
+  getProgresoLeccion,
+  getProgresoLecciones,
+  registrarComprobacionProceso,
+  saveProgresoLeccion,
+} from "./aulaUniversal";
+import { cargarAutonomia, registrarAutonomia } from "./aulaAutonomia";
+import {
+  diagnosticoRespuestasSchema,
+  practicaAulaRespuestaSchema,
+} from "@shared/aulaUniversal";
+import {
+  evaluarDiagnosticoCero,
+  evaluarEjercicioPractica,
+  obtenerLeccionPublicaPorOa,
+  obtenerLeccionesPilotoPublicas,
+} from "./aulaUniversalCatalogo";
+import {
+  obtenerLeccionAulaDesdeDb,
+  obtenerLeccionesAulaDesdeDb,
+} from "./aulaUniversalDb";
+import {
+  cargarPlanificadorAdaptativo,
+  simularPlanificadorAdaptativo,
+} from "./planificadorAdaptativo";
+import { simularPlanificadorInputSchema } from "@shared/planificadorAdaptativo";
+import { verificarAccesoEstudiantePiloto } from "./accesoAulaMapa";
+import { verificarSaludEsquemaVortice } from "./saludEsquema";
+import {
+  cargarMapaConocimiento,
+  DOMINIO_PILOTO_PRACTICA_ID,
+  registrarComprobacionEnMotorSombra,
+  registrarPracticaEnMotor,
+} from "./mapaConocimiento";
+import { cargarAgendaRetencion, registrarComprobacionRetencion } from "./retencionMapa";
+import { PracticaError } from "./practica";
+import { registrarPracticaInputSchema } from "@shared/mapaConocimiento";
+import { registrarRetencionInputSchema } from "@shared/retencionMapa";
+import {
+  cargarContenidoObjetivoInstitucional,
+  cargarResumenInstitucionalVortice,
+  listarAsignaturasInstitucionales,
+  listarObjetivosInstitucionales,
+} from "./vorticeAdmin";
 
 // Helper to ensure string params (not arrays)
 function getStringParam(param: string | string[]): string {
@@ -100,26 +224,38 @@ function parseAllModulesFromText(text: string): ModuleInfo[] {
   return modules;
 }
 
+// Id del usuario en sesión: Google OAuth guarda req.user.id; Replit Auth, req.user.claims.sub.
+function currentUserId(req: any): string | undefined {
+  return req.user?.id || req.user?.claims?.sub || undefined;
+}
+
 // Admin authorization middleware - must be used after isAuthenticated
+// Autorización administrativa real: sesión válida + perfil con role "admin" leído del servidor.
+// Sin login configurado no hay sesión, así que se deniega (falla cerrado), nunca se deja pasar.
 const isAdmin: RequestHandler = async (req: any, res, next) => {
   try {
-    // Support both Google OAuth (req.user.id) and Replit Auth (req.user.claims.sub)
-    const userId = req.user?.id || req.user?.claims?.sub;
-    if (!userId) {
-      return res.status(401).json({ message: "Unauthorized" });
-    }
-
+    const userId = currentUserId(req);
+    if (!userId) return res.status(401).json({ message: "Unauthorized" });
     const profile = await storage.getUserProfile(userId);
     if (!profile || profile.role !== "admin") {
       return res.status(403).json({ message: "Forbidden: Admin access required" });
     }
-
     next();
   } catch (error) {
-    console.error("Error checking admin status:", error);
+    console.error("Error checking admin status");
     res.status(500).json({ message: "Failed to verify admin status" });
   }
 };
+
+// Lectura de metadatos de una asignatura: admin real o estudiante con matrícula activa.
+async function levelSubjectReader(userId: string, levelSubjectId: string): Promise<"admin" | "estudiante" | null> {
+  const profile = await storage.getUserProfile(userId);
+  if (profile?.role === "admin") return "admin";
+  return (await hasActiveEnrollment(db, userId, levelSubjectId)) ? "estudiante" : null;
+}
+
+// Escrituras administrativas que no viven bajo /api/admin.
+const ADMIN_WRITE_PREFIXES = ["/api/evaluation-links", "/api/textbooks/auto-match"];
 
 export async function registerRoutes(
   httpServer: Server,
@@ -139,16 +275,10 @@ export async function registerRoutes(
     const levelCode = parts[0];
     const subjectSlug = parts.slice(1).join("-").toLowerCase();
 
-    // Map level codes to database level IDs
-    const levelMap: Record<string, string> = {
-      "7b": "7b", "8b": "8b",
-      "1m": "1m", "2m": "2m", "3m": "3m", "4m": "4m",
-      "nb1": "nb1", "nb2": "nb2", "nb3": "nb3",
-      "nm1": "nm1", "nm2": "nm2"
-    };
-
-    const levelId = levelMap[levelCode];
-    if (!levelId) return null;
+    // El código de nivel es el id de la tabla levels (1b–8b, 1m–4m, niveles de adultos). Sin mapa
+    // fijo: antes faltaban 1b–6b. Si el nivel no existe, no habrá asignatura que coincida.
+    const levelId = levelCode;
+    if (!/^[a-z0-9]{2,6}$/.test(levelId)) return null;
 
     // Get all level-subjects for this level and find matching subject
     try {
@@ -173,6 +303,29 @@ export async function registerRoutes(
       return null;
     }
   };
+  // Lectura académica: sesión + (admin o matrícula activa) en la asignatura del recurso pedido.
+  // Responde el error y devuelve null si no corresponde.
+  const readerFor = async (req: any, res: any, levelSubjectId: string | null | undefined) => {
+    const userId = currentUserId(req);
+    if (!userId) { res.status(401).json({ message: "Unauthorized" }); return null; }
+    if (!levelSubjectId) { res.status(404).json({ message: "Not found" }); return null; }
+    const reader = await levelSubjectReader(userId, levelSubjectId);
+    if (!reader) { res.status(403).json({ message: "No tienes matrícula activa en esta asignatura" }); return null; }
+    return { userId, reader, levelSubjectId };
+  };
+  const readerForObjective = async (req: any, res: any, objectiveId: string) => {
+    if (!currentUserId(req)) { res.status(401).json({ message: "Unauthorized" }); return null; }
+    const objective = await storage.getLearningObjectiveById(objectiveId);
+    if (!objective) { res.status(404).json({ message: "Learning objective not found" }); return null; }
+    const r = await readerFor(req, res, objective.levelSubjectId);
+    return r && { ...r, objective };
+  };
+  const requireSession: RequestHandler = (req: any, res, next) =>
+    currentUserId(req) ? next() : void res.status(401).json({ message: "Unauthorized" });
+
+
+  // Redirección permanente desde la ruta obsoleta 2026 a las tarjetas de precios 2027.
+  app.get("/planes-2026", (_req, res) => res.redirect(301, "/#precio"));
 
   // Health check endpoint for keep-alive service
   app.get("/api/health", (req, res) => {
@@ -290,11 +443,13 @@ export async function registerRoutes(
       const now = new Date();
       await db
         .insert(togetherPresence)
-        .values({ ...parsed.data, email: "", lastSeen: now })
+        .values({ ...parsed.data, lastSeen: now })
         .onConflictDoUpdate({
           target: togetherPresence.clientId,
-          set: { displayName: parsed.data.displayName, email: "", subject: parsed.data.subject, room: parsed.data.room ?? null, lastSeen: now },
+          set: { displayName: parsed.data.displayName, subject: parsed.data.subject, room: parsed.data.room ?? null, lastSeen: now },
         });
+      // ponytail: limpieza en el propio latido (un DELETE sobre tabla chica); cron si la tabla crece.
+      await purgarPresenciaVieja(db, now);
       res.status(204).end();
     } catch {
       res.status(204).end();
@@ -318,23 +473,73 @@ export async function registerRoutes(
     }
   });
 
-  // Setup authentication (BEFORE registering other routes)
-  // Only enable auth if OAuth credentials are configured
-  if (process.env.REPLIT_DEPLOYMENT || (process.env.GOOGLE_CLIENT_ID && process.env.GOOGLE_CLIENT_SECRET)) {
+  // Setup authentication (BEFORE registering other routes).
+  app.set("trust proxy", 1);
+  if (process.env.GOOGLE_CLIENT_ID || process.env.GOOGLE_CLIENT_SECRET) {
     try {
-      await setupAuth(app);
+      await setupGoogleAuth(app);
     } catch (error) {
-      console.warn("Authentication setup failed, continuing without auth:", error);
+      // Falla cerrada para la sesión, no para el sitio: sin login nadie obtiene sesión y las rutas
+      // protegidas responden 401, pero la portada, inscripción y páginas públicas siguen arriba.
+      console.error("[auth] Login deshabilitado: configuración de Google OAuth inválida:", (error as Error).message);
     }
+  } else if (process.env.REPLIT_DEPLOYMENT) {
+    await setupAuth(app);
+    app.set("googleOAuthDisponible", true); // /api/login existe: los portales redirigen ahí
   } else {
     console.log("⚠️  Running in development mode without authentication");
   }
+  // Al arrancar (cada despliegue), quien salió de ADMIN_EMAILS deja de ser admin aunque no vuelva a entrar.
+  try {
+    const revocados = await authStorage.revocarAdminsFueraDeLista(correosAdmin(process.env));
+    if (revocados > 0) console.warn(`[auth] Rol admin retirado a ${revocados} cuenta(s) fuera de ADMIN_EMAILS`);
+  } catch (error) {
+    console.error("[auth] No se pudo revisar ADMIN_EMAILS:", (error as Error).message);
+  }
+  // Solo Vercel Preview con secreto propio y cuentas ficticias (ver previewLogin.ts).
+  const previewLogin = previewTestLogin(process.env);
+  if (previewLogin) app.use(previewLogin);
+  registerPreviewLoginPages(app, process.env);
   registerAuthRoutes(app);
 
-  // Cierre por prefijo: cubre también las rutas que se registren sin middleware propio.
+  app.get(["/api/portal/alumno", "/api/portal/familia"], (req, res) => {
+    res.set("Cache-Control", "private, no-store");
+    const familia = /^\/api\/portal\/familia\/?$/i.test(req.path);
+    const destino = familia ? "/familia" : "/vortice";
+    if (currentUserId(req)) return res.redirect(302, destino);
+
+    const retorno = new URLSearchParams({ returnTo: destino });
+    if (previewLogin) return res.redirect(302, `/api/preview/entrar?${retorno}`);
+    if (app.enabled("googleOAuthDisponible")) return res.redirect(302, `/api/login?${retorno}`);
+
+    const titulo = familia ? "Portal Familia" : "Portal Alumno";
+    return res.type("html").send(`<!doctype html>
+<html lang="es-CL">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>${titulo} · Barkley Instituto</title>
+<style>
+body{margin:0;background:#f5f4ef;color:#14283e;font:1rem/1.6 system-ui,sans-serif}
+main{max-width:34rem;margin:12vh auto;padding:2rem}
+h1{font-size:2rem;line-height:1.2}a{color:#173a83}
+</style>
+<main>
+<h1>${titulo} aún no está disponible</h1>
+<p>El acceso con cuenta todavía no está habilitado. Puedes volver al sitio o consultar el formulario de inscripción.</p>
+<p><a href="/">Volver al inicio</a> · <a href="/#inscripcion">Ir a inscripción</a></p>
+</main>
+</html>`);
+  });
+
+  // Protección por prefijo: cubre toda ruta /api/admin/* (también las de faqRoutes, paesRoutes
+  // y las que no declaran middleware propio) y las escrituras administrativas sueltas.
+  // Se registra antes que cualquier ruta para que ninguna quede fuera.
   app.use("/api/admin", isAdmin);
-  app.use("/api/textbooks/auto-match", isAdmin);
-  app.use("/api/evaluation-links", (req, res, next) => (req.method === "GET" ? next() : isAdmin(req, res, next)));
+  app.use(ADMIN_WRITE_PREFIXES, (req, res, next) =>
+    req.method === "GET" || req.method === "HEAD" ? next() : isAdmin(req, res, next),
+  );
+  app.use("/api/textbooks/auto-match", isAdmin); // también las lecturas, como en main
 
   // === PUBLIC ROUTES ===
 
@@ -399,7 +604,9 @@ export async function registerRoutes(
   // Get learning objectives for a level-subject combination
   app.get("/api/level-subjects/:id/objectives", async (req, res) => {
     try {
-      const objectives = await storage.getLearningObjectives(req.params.id);
+      const r = await readerFor(req, res, (await resolveLevelSubjectId(req.params.id)) ?? req.params.id);
+      if (!r) return;
+      const objectives = await storage.getLearningObjectives(r.levelSubjectId);
       res.json(objectives);
     } catch (error) {
       console.error("Error fetching objectives:", error);
@@ -410,6 +617,7 @@ export async function registerRoutes(
   // Get resources for a learning objective
   app.get("/api/objectives/:id/resources", async (req, res) => {
     try {
+      if (!(await readerForObjective(req, res, req.params.id))) return;
       const resources = await storage.getResourcesByObjective(req.params.id);
       res.json(resources);
     } catch (error) {
@@ -424,17 +632,9 @@ export async function registerRoutes(
   app.get("/api/profile", async (req: any, res) => {
     try {
       // Check if user is authenticated
-      if (!req.user || !req.user.claims || !req.user.claims.sub) {
-        // In development, return a default profile
-        return res.json({ 
-          id: "dev-user",
-          name: "Usuario de Desarrollo",
-          role: "admin",
-          email: "dev@barkley.edu"
-        });
-      }
+      const userId = currentUserId(req);
+      if (!userId) return res.status(401).json({ message: "Unauthorized" });
       
-      const userId = req.user.claims.sub;
       const profile = await storage.getUserProfile(userId);
       res.json(profile || { role: "student" });
     } catch (error) {
@@ -446,7 +646,8 @@ export async function registerRoutes(
   // Get user's enrollments
   app.get("/api/enrollments", async (req: any, res) => {
     try {
-      const userId = req.user.claims.sub;
+      const userId = currentUserId(req);
+      if (!userId) return res.status(401).json({ message: "Unauthorized" });
       const userEnrollments = await storage.getEnrollmentsByUser(userId);
       res.json(userEnrollments);
     } catch (error) {
@@ -458,7 +659,8 @@ export async function registerRoutes(
   // Get user's progress
   app.get("/api/progress", async (req: any, res) => {
     try {
-      const userId = req.user.claims.sub;
+      const userId = currentUserId(req);
+      if (!userId) return res.status(401).json({ message: "Unauthorized" });
       const progress = await storage.getProgressByUser(userId);
       res.json(progress);
     } catch (error) {
@@ -467,15 +669,333 @@ export async function registerRoutes(
     }
   });
 
+  // Vórtice: evaluación de cierre E2 (P21 v2). Apagada salvo VORTICE_EVALUACION_RUTAS=1: depende de la
+  // migración 0005, que aún no se aplica a una base real.
+  if (rutasEvaluacionHabilitadas()) {
+    registrarRutasEvaluacion(app, {
+      client: dbClient,
+      userId: currentUserId,
+      esAdmin: async (userId) => (await storage.getUserProfile(userId))?.role === "admin",
+      acceso: (userId, evaluacionId) => checkEvaluationAccess(db, userId, evaluacionId, new Date()),
+    });
+  }
+
+  // Vórtice: resumen del estudiante (tramo de dashboard, avance por asignatura, siguiente paso).
+  app.get("/api/vortice/overview", async (req: any, res) => {
+    try {
+      const userId = currentUserId(req);
+      if (!userId) return res.status(401).json({ message: "Unauthorized" });
+
+      // evaluacionE2: la pantalla de evaluación solo se enlaza si sus rutas están encendidas.
+      res.json({ ...(await loadVorticeOverview(db, userId, new Date())), evaluacionE2: rutasEvaluacionHabilitadas() });
+    } catch (error) {
+      console.error("Error building Vórtice overview:", error);
+      res.status(500).json({ message: "Failed to build overview" });
+    }
+  });
+
+  app.get("/api/vortice/mi-ano", async (req: any, res) => {
+    try {
+      const userId = currentUserId(req);
+      if (!userId) return res.status(401).json({ message: "Unauthorized" });
+      res.json(await construirMiAno(db, userId, new Date()));
+    } catch (error) {
+      console.error("Error building Mi año:", error);
+      res.status(500).json({ message: "Failed to build Mi año" });
+    }
+  });
+
+  // Vórtice: repaso espaciado. Ítems vencidos hoy (máx. 8), sin respuestas correctas en el payload.
+  // ?asignatura=<levelSubjectId> limita el repaso a un dominio.
+  app.get("/api/vortice/repaso", async (req: any, res) => {
+    try {
+      const userId = currentUserId(req);
+      if (!userId) return res.status(401).json({ message: "Unauthorized" });
+      const asignatura = typeof req.query?.asignatura === "string" ? req.query.asignatura : undefined;
+      res.json(await loadDueReview(db, userId, new Date(), asignatura));
+    } catch (error) {
+      console.error("Error loading Vórtice review:", error);
+      res.status(500).json({ message: "Failed to load review" });
+    }
+  });
+
+  app.post("/api/vortice/repaso/:itemId/responder", async (req: any, res) => {
+    try {
+      const userId = currentUserId(req);
+      if (!userId) return res.status(401).json({ message: "Unauthorized" });
+      const answer = req.body?.answer;
+      if (!Number.isInteger(answer)) return res.status(400).json({ message: "answer must be an integer" });
+      const result = await answerReviewItem(db, userId, req.params.itemId, answer, new Date());
+      if (!result.ok) return res.status(result.status).json({ message: result.reason });
+      const { ok, ...body } = result;
+      res.json(body);
+    } catch (error) {
+      console.error("Error answering Vórtice review item:", error);
+      res.status(500).json({ message: "Failed to answer review item" });
+    }
+  });
+
+  // Brújula™: panel de métricas y mensajes de orientación (solo lectura).
+  app.get("/api/vortice/brujula/panel", async (req: any, res) => {
+    try {
+      const userId = currentUserId(req);
+      if (!userId) return res.status(401).json({ message: "Unauthorized" });
+      res.json(await getBrujulaPanel(db, userId, new Date()));
+    } catch (error) {
+      console.error("Error building Brújula panel:", error);
+      res.status(500).json({ message: "Failed to load panel" });
+    }
+  });
+
+  // Brújula™: plan semanal (si no hay uno guardado, propuesta sin guardar).
+  app.get("/api/vortice/brujula/semana", async (req: any, res) => {
+    try {
+      const userId = currentUserId(req);
+      if (!userId) return res.status(401).json({ message: "Unauthorized" });
+      res.json(await getBrujulaWeek(db, userId, new Date()));
+    } catch (error) {
+      console.error("Error loading Brújula week:", error);
+      res.status(500).json({ message: "Failed to load weekly plan" });
+    }
+  });
+
+  // Brújula™: aceptar o ajustar el plan de la semana actual.
+  app.post("/api/vortice/brujula/semana", async (req: any, res) => {
+    try {
+      const userId = currentUserId(req);
+      if (!userId) return res.status(401).json({ message: "Unauthorized" });
+      const parsed = saveWeekSchema.safeParse(req.body);
+      if (!parsed.success) return res.status(400).json({ message: "Invalid data", errors: parsed.error.errors });
+      const result = await saveBrujulaWeek(db, userId, new Date(), parsed.data.objectiveIds);
+      if (!result.ok) return res.status(result.status).json({ message: result.reason });
+      res.json(result.data);
+    } catch (error) {
+      console.error("Error saving Brújula week:", error);
+      res.status(500).json({ message: "Failed to save weekly plan" });
+    }
+  });
+
+  // Brújula™: autoevaluación de cierre de semana.
+  app.post("/api/vortice/brujula/semana/cierre", async (req: any, res) => {
+    try {
+      const userId = currentUserId(req);
+      if (!userId) return res.status(401).json({ message: "Unauthorized" });
+      const parsed = closeWeekSchema.safeParse(req.body);
+      if (!parsed.success) return res.status(400).json({ message: "Invalid data", errors: parsed.error.errors });
+      const result = await closeBrujulaWeek(db, userId, new Date(), parsed.data);
+      if (!result.ok) return res.status(result.status).json({ message: result.reason });
+      res.json(result.data);
+    } catch (error) {
+      console.error("Error closing Brújula week:", error);
+      res.status(500).json({ message: "Failed to close week" });
+    }
+  });
+
+  // Brújula™ parte 2: preferencias de intensidad, días preferidos y franja horaria.
+  app.get("/api/vortice/brujula/preferencias", async (req: any, res) => {
+    try {
+      const userId = currentUserId(req);
+      if (!userId) return res.status(401).json({ message: "Unauthorized" });
+      res.json(await getBrujulaPreferences(db, userId));
+    } catch (error) {
+      console.error("Error loading Brújula preferences:", error);
+      res.status(500).json({ message: "Failed to load preferences" });
+    }
+  });
+
+  app.put("/api/vortice/brujula/preferencias", async (req: any, res) => {
+    try {
+      const userId = currentUserId(req);
+      if (!userId) return res.status(401).json({ message: "Unauthorized" });
+      const parsed = preferenciasBrujulaSchema.safeParse(req.body);
+      if (!parsed.success) return res.status(400).json({ message: "Invalid data", errors: parsed.error.errors });
+      res.json(await saveBrujulaPreferences(db, userId, parsed.data));
+    } catch (error) {
+      console.error("Error saving Brújula preferences:", error);
+      res.status(500).json({ message: "Failed to save preferences" });
+    }
+  });
+
+  // Brújula™ parte 2: bloques semanales de estudio (propuestos o guardados).
+  app.get("/api/vortice/brujula/bloques", async (req: any, res) => {
+    try {
+      const userId = currentUserId(req);
+      if (!userId) return res.status(401).json({ message: "Unauthorized" });
+      res.json(await getBrujulaBlocks(db, userId, new Date()));
+    } catch (error) {
+      console.error("Error loading Brújula blocks:", error);
+      res.status(500).json({ message: "Failed to load study blocks" });
+    }
+  });
+
+  app.post("/api/vortice/brujula/bloques", async (req: any, res) => {
+    try {
+      const userId = currentUserId(req);
+      if (!userId) return res.status(401).json({ message: "Unauthorized" });
+      const parsed = guardarBloquesSchema.safeParse(req.body);
+      if (!parsed.success) return res.status(400).json({ message: "Invalid data", errors: parsed.error.errors });
+      const result = await saveBrujulaBlocks(db, userId, new Date(), parsed.data.bloques);
+      if (!result.ok) return res.status(result.status).json({ message: result.reason });
+      res.json(result.data);
+    } catch (error) {
+      console.error("Error saving Brújula blocks:", error);
+      res.status(500).json({ message: "Failed to save study blocks" });
+    }
+  });
+
+  app.patch("/api/vortice/brujula/bloques/:blockId", async (req: any, res) => {
+    try {
+      const userId = currentUserId(req);
+      if (!userId) return res.status(401).json({ message: "Unauthorized" });
+      const parsed = toggleBloqueSchema.safeParse(req.body);
+      if (!parsed.success) return res.status(400).json({ message: "Invalid data", errors: parsed.error.errors });
+      const result = await toggleBrujulaBlock(db, userId, new Date(), getStringParam(req.params.blockId), parsed.data.completado);
+      if (!result.ok) return res.status(result.status).json({ message: result.reason });
+      res.json(result.data);
+    } catch (error) {
+      console.error("Error updating Brújula block:", error);
+      res.status(500).json({ message: "Failed to update study block" });
+    }
+  });
+
+  // Vórtice familia (solo lectura): estudiantes con vínculo activo al apoderado en sesión.
+  app.get("/api/familia/estudiantes", async (req: any, res) => {
+    try {
+      const userId = currentUserId(req);
+      if (!userId) return res.status(401).json({ message: "Unauthorized" });
+      res.json(await listLinkedStudents(db, userId));
+    } catch (error) {
+      console.error("Error listing familia students:", error);
+      res.status(500).json({ message: "Failed to list students" });
+    }
+  });
+
+  // Sin vínculo activo responde 404, igual que si el estudiante no existiera.
+  app.get("/api/familia/estudiantes/:studentId/resumen", async (req: any, res) => {
+    try {
+      const userId = currentUserId(req);
+      if (!userId) return res.status(401).json({ message: "Unauthorized" });
+      const resumen = await loadFamiliaResumen(db, userId, String(req.params.studentId), new Date());
+      if (!resumen) return res.status(404).json({ message: "Estudiante no encontrado" });
+      res.json(resumen);
+    } catch (error) {
+      console.error("Error building familia resumen:", error);
+      res.status(500).json({ message: "Failed to build resumen" });
+    }
+  });
+
+  app.get("/api/familia/estudiantes/:studentId/brujula", async (req: any, res) => {
+    try {
+      const userId = currentUserId(req);
+      if (!userId) return res.status(401).json({ message: "Unauthorized" });
+      const brujula = await getFamiliaBrujula(db, userId, String(req.params.studentId), new Date());
+      if (!brujula) return res.status(404).json({ message: "Estudiante no encontrado" });
+      res.json(brujula);
+    } catch (error) {
+      console.error("Error building familia brujula:", error);
+      res.status(500).json({ message: "Failed to build brujula" });
+    }
+  });
+
+  // Vórtice · Portafolio: evidencias del estudiante (permisos y validación en server/portafolio.ts).
+  const portafolio = (fn: (userId: string, req: any) => Promise<any>) => async (req: any, res: any) => {
+    try {
+      const userId = currentUserId(req);
+      if (!userId) return res.status(401).json({ message: "Unauthorized" });
+      const r = await fn(userId, req);
+      if (r && r.ok === false) return res.status(r.status).json({ message: r.reason });
+      res.json(r && r.ok === true ? r.value : r);
+    } catch (error) {
+      console.error("Error en portafolio:", error);
+      res.status(500).json({ message: "Error en portafolio" });
+    }
+  };
+  app.get("/api/vortice/portafolio", portafolio((u) => listMyEvidences(db, u)));
+  app.post("/api/vortice/portafolio", portafolio((u, req) => createEvidence(db, u, req.body)));
+  app.put("/api/vortice/portafolio/:id", portafolio((u, req) => updateEvidence(db, u, req.params.id, req.body)));
+  app.delete("/api/vortice/portafolio/:id", portafolio((u, req) => deleteEvidence(db, u, req.params.id)));
+  app.get("/api/vortice/portafolio/estudiante/:studentId", portafolio((u, req) => listStudentEvidences(db, u, req.params.studentId)));
+  app.get("/api/vortice/portafolio/:id/versiones", portafolio((u, req) => listEvidenceVersions(db, u, req.params.id)));
+
+  // Vórtice: el estudiante guarda su reflexión breve del objetivo (completa el recurso).
+  app.post("/api/vortice/reflexion/:resourceId", async (req: any, res) => {
+    try {
+      const userId = currentUserId(req);
+      if (!userId) return res.status(401).json({ message: "Unauthorized" });
+      const result = await saveReflection(db, userId, getStringParam(req.params.resourceId), req.body, new Date());
+      if (!result.ok) return res.status(result.status).json({ message: result.reason });
+      res.json(result);
+    } catch (error) {
+      console.error("Error saving reflection:", error);
+      res.status(500).json({ message: "Failed to save reflection" });
+    }
+  });
+
+  // Vórtice: leer una reflexión (propia por defecto; ?userId= para tutor asignado o admin).
+  app.get("/api/vortice/reflexion/:resourceId", async (req: any, res) => {
+    try {
+      const viewerId = currentUserId(req);
+      if (!viewerId) return res.status(401).json({ message: "Unauthorized" });
+      const studentId = typeof req.query.userId === "string" && req.query.userId ? req.query.userId : viewerId;
+      const result = await getReflection(db, viewerId, studentId, getStringParam(req.params.resourceId));
+      if (!result.ok) return res.status(result.status).json({ message: result.reason });
+      res.json(result);
+    } catch (error) {
+      console.error("Error fetching reflection:", error);
+      res.status(500).json({ message: "Failed to fetch reflection" });
+    }
+  });
+
+  // Vórtice: preferencias de notificaciones del usuario en sesión.
+  app.get("/api/notificaciones/preferencias", async (req: any, res) => {
+    try {
+      const userId = currentUserId(req);
+      if (!userId) return res.status(401).json({ message: "Unauthorized" });
+      res.json({ preferencias: await leerPreferencias(db, userId), horario: HORARIO });
+    } catch (error) {
+      console.error("Error reading notification preferences:", error);
+      res.status(500).json({ message: "Failed to read preferences" });
+    }
+  });
+
+  app.put("/api/notificaciones/preferencias", async (req: any, res) => {
+    try {
+      const userId = currentUserId(req);
+      if (!userId) return res.status(401).json({ message: "Unauthorized" });
+      const parsed = actualizarPreferenciasSchema.safeParse(req.body);
+      if (!parsed.success) return res.status(400).json({ message: "Preferencias inválidas" });
+      res.json({ preferencias: await guardarPreferencias(db, userId, parsed.data), horario: HORARIO });
+    } catch (error) {
+      console.error("Error saving notification preferences:", error);
+      res.status(500).json({ message: "Failed to save preferences" });
+    }
+  });
+
+  // Vórtice: despacho de notificaciones para un cron externo. Header `Authorization: Bearer <CRON_SECRET>`.
+  // Idempotente: se puede invocar cada hora; fuera del horario (hora Chile) no envía nada.
+  app.post("/api/cron/notificaciones", async (req, res) => {
+    const secreto = process.env.CRON_SECRET?.trim();
+    if (!secreto) return res.status(503).json({ message: "Notificaciones no configuradas" });
+    if (!cronAutorizado(req.headers.authorization, secreto)) return res.status(401).json({ message: "Unauthorized" });
+    try {
+      res.json(await despacharNotificaciones(db, sendLearningEmail, new Date()));
+    } catch (error) {
+      console.error("Error dispatching notifications:", error);
+      res.status(500).json({ message: "Failed to dispatch notifications" });
+    }
+  });
+
   // Mark resource as complete
   app.post("/api/progress", async (req: any, res) => {
     try {
-      const userId = req.user.claims.sub;
-      const parsed = insertStudentProgressSchema.safeParse({ ...req.body, userId });
-      if (!parsed.success) {
-        return res.status(400).json({ message: "Invalid data", errors: parsed.error.errors });
-      }
-      const progress = await storage.markResourceComplete(parsed.data);
+      const userId = currentUserId(req);
+      if (!userId) return res.status(401).json({ message: "Unauthorized" });
+      const resourceId = typeof req.body?.resourceId === "string" ? req.body.resourceId : "";
+      if (!resourceId) return res.status(400).json({ message: "resourceId is required" });
+      const access = await checkResourceAccess(db, userId, resourceId, new Date());
+      if (!access.ok) return res.status(access.status).json({ message: access.reason });
+      const { progress, created } = await markResourceCompleteOnce(db, userId, resourceId);
+      if (created) await recordEvent(db, { userId, tipo: "recurso_completado", referencia: resourceId, levelSubjectId: access.levelSubjectId });
       res.json(progress);
     } catch (error) {
       console.error("Error saving progress:", error);
@@ -483,7 +1003,618 @@ export async function registerRoutes(
     }
   });
 
+  // Umbral™: rúbrica publicada del objetivo (criterios de logro antes de evaluar).
+  app.get("/api/objectives/:id/rubrica", async (req: any, res) => {
+    try {
+      const userId = currentUserId(req);
+      if (!userId) return res.status(401).json({ message: "Unauthorized" });
+      const r = await getStudentRubric(db, userId, req.params.id);
+      if (!r.ok) return res.status(r.status).json({ message: r.reason });
+      res.json(r.value);
+    } catch (error) {
+      console.error("Error loading rubric:", error);
+      res.status(500).json({ message: "Failed to load rubric" });
+    }
+  });
+  // Tutoría humana como caso. Los permisos por rol (user_profiles) se validan en server/tutoria.ts.
+  const tutoriaRoute = (run: (userId: string, req: any) => Promise<TutoriaResult<unknown>>, created = false) =>
+    async (req: any, res: any) => {
+      try {
+        const userId = currentUserId(req);
+        if (!userId) return res.status(401).json({ message: "Unauthorized" });
+        const r = await run(userId, req);
+        if (!r.ok) return res.status(r.status).json({ message: r.reason });
+        res.status(created ? 201 : 200).json(r.value);
+      } catch (error) {
+        console.error("Error en tutoría:", error);
+        res.status(500).json({ message: "Error en tutoría" });
+      }
+    };
+  app.post("/api/vortice/ayuda", tutoriaRoute((u, req) => crearCaso(db, u, req.body, new Date()), true));
+  app.get("/api/vortice/ayuda", tutoriaRoute((u) => casosDelEstudiante(db, u)));
+  app.get("/api/tutoria/casos", tutoriaRoute((u) => casosDelTutor(db, u)));
+  app.get("/api/tutoria/bandeja", tutoriaRoute((u) => bandejaTutor(db, u)));
+  app.get("/api/tutoria/atencion", tutoriaRoute((u) => estudiantesQueNecesitanAtencion(db, u, new Date())));
+  app.post("/api/tutoria/casos/:id/tomar", tutoriaRoute((u, req) => tomarCaso(db, u, getStringParam(req.params.id), new Date())));
+  app.post("/api/tutoria/casos/:id/responder", tutoriaRoute((u, req) => responderCaso(db, u, getStringParam(req.params.id), req.body, new Date())));
+  app.post("/api/tutoria/casos/:id/cerrar", tutoriaRoute((u, req) => cerrarCaso(db, u, getStringParam(req.params.id), req.body, new Date())));
+  app.get("/api/admin/tutoria/casos", isAdmin, tutoriaRoute((u, req) => casosParaAdmin(db, u, req.query.estado)));
+  app.post("/api/admin/tutoria/casos/:id/asignar", isAdmin, tutoriaRoute((u, req) => asignarCaso(db, u, getStringParam(req.params.id), req.body, new Date())));
+
+  // Vórtice: el cliente avisa que abrió un recurso. Solo este tipo entra por aquí; el resto
+  // se registra en el servidor donde ocurre. Mismo acceso que marcar el recurso como visto.
+  app.post("/api/vortice/eventos", async (req: any, res) => {
+    try {
+      const userId = currentUserId(req);
+      if (!userId) return res.status(401).json({ message: "Unauthorized" });
+      const parsed = z.object({ tipo: z.literal("recurso_abierto"), referencia: z.string().min(1).max(64) }).safeParse(req.body);
+      if (!parsed.success) return res.status(400).json({ message: "Evento no válido" });
+      const access = await checkResourceAccess(db, userId, parsed.data.referencia, new Date());
+      if (!access.ok) return res.status(access.status).json({ message: access.reason });
+      const resultado = await recordResourceOpened(db, userId, parsed.data.referencia, access.levelSubjectId);
+      if (resultado === "limite") return res.status(429).json({ message: "Demasiados eventos, intenta más tarde" });
+      res.json({ registrado: resultado === "registrado" });
+    } catch (error) {
+      console.error("Error registrando evento de aprendizaje:", error);
+      res.status(500).json({ message: "Failed to record event" });
+    }
+  });
+
+  // Analítica agregada por asignatura de un nivel: conteos por semana y tasas por objetivo.
+  // Nunca lista estudiantes. Exige sesión válida y rol admin verificado en servidor.
+  app.get("/api/admin/analitica/resumen", isAdmin, async (req: any, res) => {
+    try {
+      const userId = currentUserId(req);
+      if (!userId) return res.status(401).json({ message: "Unauthorized" });
+      const profile = await storage.getUserProfile(userId);
+      if (profile?.role !== "admin") return res.status(403).json({ message: "Forbidden: Admin access required" });
+      const levelSubjectId = typeof req.query.levelSubjectId === "string" ? req.query.levelSubjectId : "";
+      if (!levelSubjectId) return res.status(400).json({ message: "levelSubjectId is required" });
+      res.json(await loadAnaliticaResumen(db, levelSubjectId));
+    } catch (error) {
+      console.error("Error building learning analytics summary:", error);
+      res.status(500).json({ message: "Failed to build summary" });
+    }
+  });
+
+  // Vista institucional de Vórtice: solo agregados y catálogo académico. Estas
+  // rutas no consultan matrículas del administrador ni devuelven identidad de
+  // estudiantes; la protección se verifica otra vez por ruta además del prefijo.
+  app.get("/api/admin/vortice/institucional/resumen", isAdmin, async (_req, res) => {
+    try {
+      res.json(await cargarResumenInstitucionalVortice(db));
+    } catch (error) {
+      console.error("Error loading institutional Vortice summary:", error);
+      res.status(500).json({ message: "Failed to load institutional Vortice summary" });
+    }
+  });
+
+  app.get("/api/admin/vortice/institucional/niveles/:levelId/asignaturas", isAdmin, async (req, res) => {
+    try {
+      const asignaturas = await listarAsignaturasInstitucionales(db, getStringParam(req.params.levelId));
+      if (asignaturas === null) return res.status(404).json({ message: "Level not found" });
+      res.json(asignaturas);
+    } catch (error) {
+      console.error("Error loading institutional Vortice subjects:", error);
+      res.status(500).json({ message: "Failed to load institutional Vortice subjects" });
+    }
+  });
+
+  app.get("/api/admin/vortice/institucional/asignaturas/:levelSubjectId/objetivos", isAdmin, async (req, res) => {
+    const pagina = z.coerce.number().int().min(1).default(1).safeParse(req.query.pagina);
+    const tamanoPagina = z.coerce.number().int().min(1).max(50).default(12).safeParse(req.query.tamanoPagina);
+    if (!pagina.success || !tamanoPagina.success) {
+      return res.status(400).json({ message: "Invalid pagination" });
+    }
+    try {
+      const objetivos = await listarObjetivosInstitucionales(db, getStringParam(req.params.levelSubjectId), pagina.data, tamanoPagina.data);
+      if (objetivos === null) return res.status(404).json({ message: "Level subject not found" });
+      res.json(objetivos);
+    } catch (error) {
+      console.error("Error loading institutional Vortice objectives:", error);
+      res.status(500).json({ message: "Failed to load institutional Vortice objectives" });
+    }
+  });
+
+  app.get("/api/admin/vortice/institucional/objetivos/:objectiveId/contenido", isAdmin, async (req, res) => {
+    try {
+      const contenido = await cargarContenidoObjetivoInstitucional(db, getStringParam(req.params.objectiveId));
+      if (contenido === null) return res.status(404).json({ message: "Learning objective not found" });
+      res.json(contenido);
+    } catch (error) {
+      console.error("Error loading institutional Vortice objective content:", error);
+      res.status(500).json({ message: "Failed to load institutional Vortice objective content" });
+    }
+  });
+
+  // Verificación obligatoria de sesión + rol student + matrícula activa para Aula Universal y Mapa (M-R01).
+  const exigirAccesoPiloto = async (req: any, res: any, dominioId?: string): Promise<string | null> => {
+    const userId = currentUserId(req);
+    if (!userId) {
+      res.status(401).json({ message: "Unauthorized" });
+      return null;
+    }
+    const acceso = await verificarAccesoEstudiantePiloto(db, dbClient, userId, dominioId);
+    if (!acceso.ok) {
+      res.status(acceso.status).json({ message: acceso.reason });
+      return null;
+    }
+    return userId;
+  };
+
+  if (process.env.NODE_ENV === "development" && !process.env.VERCEL) {
+    app.route("/api/vortice/aula/revision/oa26")
+      .get(async (req, res, next) => {
+        try {
+          if (!await exigirAccesoPiloto(req, res)) return;
+          const { ejercicioOa26 } = await import("./aulaRevisionOa26");
+          res.set("Cache-Control", "no-store").json(ejercicioOa26);
+        } catch (error) {
+          next(error);
+        }
+      })
+      .post(async (req, res, next) => {
+        try {
+          if (!await exigirAccesoPiloto(req, res)) return;
+          const { corregirEjercicioOa26 } = await import("./aulaRevisionOa26");
+          const resultado = corregirEjercicioOa26(req.body);
+          if (!resultado) return res.status(400).json({ message: "Selecciona una alternativa del ejercicio." });
+          res.set("Cache-Control", "no-store").json(resultado);
+        } catch (error) {
+          next(error);
+        }
+      });
+  }
+
+  // Aula Universal UDL del piloto (Bloque A + M-R06): lee catálogo desde BD (`universal_lessons`) sin pauta en cliente.
+  app.get("/api/vortice/aula/piloto", async (req: any, res) => {
+    try {
+      const userId = await exigirAccesoPiloto(req, res);
+      if (!userId) return;
+      const [lecciones, progreso] = await Promise.all([
+        obtenerLeccionesAulaDesdeDb(db),
+        getProgresoLecciones(db, userId),
+      ]);
+      res.json({ lecciones, progreso });
+    } catch (error) {
+      console.error("Error loading Aula Universal pilot:", error);
+      res.status(500).json({ message: "Failed to load Aula Universal pilot" });
+    }
+  });
+
+  app.get("/api/vortice/aula/lecciones/:oaId", async (req: any, res) => {
+    try {
+      const userId = await exigirAccesoPiloto(req, res);
+      if (!userId) return;
+      const oaId = getStringParam(req.params.oaId);
+      const leccion = await obtenerLeccionAulaDesdeDb(db, oaId);
+      if (!leccion) return res.status(404).json({ message: "Lección no encontrada" });
+      const progreso = await getProgresoLeccion(db, userId, oaId);
+      res.json({ leccion, progreso });
+    } catch (error) {
+      console.error("Error loading Aula Universal lesson:", error);
+      res.status(500).json({ message: "Failed to load lesson" });
+    }
+  });
+
+  app.put("/api/vortice/aula/lecciones/:oaId/progreso", async (req: any, res) => {
+    try {
+      const userId = await exigirAccesoPiloto(req, res);
+      if (!userId) return;
+      const r = await saveProgresoLeccion(db, {
+        userId,
+        oaId: getStringParam(req.params.oaId),
+        body: req.body,
+        now: new Date(),
+      });
+      if (!r.ok) return res.status(r.status).json({ message: r.reason });
+      res.json(r.value);
+    } catch (error) {
+      console.error("Error saving Aula Universal progress:", error);
+      res.status(500).json({ message: "Failed to save lesson progress" });
+    }
+  });
+
+  app.post("/api/vortice/aula/diagnostico", async (req: any, res) => {
+    try {
+      const userId = await exigirAccesoPiloto(req, res);
+      if (!userId) return;
+      const parsed = diagnosticoRespuestasSchema.safeParse(req.body);
+      if (!parsed.success) return res.status(400).json({ message: "Respuestas de diagnóstico inválidas" });
+      res.json(evaluarDiagnosticoCero(parsed.data.respuestas));
+    } catch (error) {
+      console.error("Error evaluating Aula Universal diagnostic:", error);
+      res.status(500).json({ message: "Failed to evaluate diagnostic" });
+    }
+  });
+
+  app.post("/api/vortice/aula/lecciones/:oaId/practica", async (req: any, res) => {
+    try {
+      const userId = await exigirAccesoPiloto(req, res);
+      if (!userId) return;
+      const oaId = getStringParam(req.params.oaId);
+      const parsed = practicaAulaRespuestaSchema.safeParse(req.body);
+      if (!parsed.success) return res.status(400).json({ message: "Práctica inválida" });
+      const evalRes = evaluarEjercicioPractica(oaId, parsed.data.preguntaId, parsed.data.opcionId);
+      if (!evalRes.ok) return res.status(evalRes.status).json({ message: evalRes.reason });
+      if (parsed.data.clientSubmissionId) {
+        try {
+          await registrarPracticaEnMotor(dbClient, {
+            estudianteId: userId,
+            oaId,
+            preguntaId: parsed.data.preguntaId,
+            opcionId: parsed.data.opcionId,
+            usoPista: parsed.data.usoPista,
+            clientSubmissionId: parsed.data.clientSubmissionId,
+          });
+        } catch (err) {
+          if (err instanceof PracticaError && err.codigo === "conflicto_idempotencia") {
+            return res.status(409).json({ message: err.message });
+          }
+        }
+      }
+      res.json({ correcta: evalRes.correcta, explicacion: evalRes.explicacion });
+    } catch (error) {
+      console.error("Error evaluating Aula Universal practice:", error);
+      res.status(500).json({ message: "Failed to evaluate practice" });
+    }
+  });
+
+  app.post("/api/vortice/aula/lecciones/:oaId/comprobar", async (req: any, res) => {
+    try {
+      const userId = await exigirAccesoPiloto(req, res);
+      if (!userId) return;
+      const oaId = getStringParam(req.params.oaId);
+      const r = await registrarComprobacionProceso(db, {
+        userId,
+        oaId,
+        body: req.body,
+        now: new Date(),
+      });
+      if (!r.ok) return res.status(r.status).json({ message: r.reason });
+      await registrarComprobacionEnMotorSombra(dbClient, {
+        estudianteId: userId,
+        oaId,
+        respuestas: req.body?.respuestas ?? {},
+      });
+      res.json(r.value);
+    } catch (error) {
+      console.error("Error checking Aula Universal comprehension:", error);
+      res.status(500).json({ message: "Failed to check comprehension" });
+    }
+  });
+
+  const responderAutonomia = async (req: any, res: any, guardar: boolean) => {
+    res.set("Cache-Control", "no-store");
+    try {
+      const userId = await exigirAccesoPiloto(req, res);
+      if (!userId) return;
+      const [perfil] = await db.select({ rol: userProfiles.role, evaluacion: userProfiles.evaluationProfile })
+        .from(userProfiles).where(eq(userProfiles.userId, userId)).limit(1);
+      if (perfil?.rol !== "student") {
+        return res.status(403).json({ message: "La comprobación está disponible para estudiantes matriculados." });
+      }
+      const contexto = { userId, oaId: getStringParam(req.params.oaId), perfil: perfil.evaluacion };
+      const resultado = guardar
+        ? await registrarAutonomia(dbClient, contexto, req.body, new Date())
+        : await cargarAutonomia(dbClient, contexto);
+      if (!resultado.ok) return res.status(resultado.status).json({ message: resultado.reason });
+      res.json(resultado.value);
+    } catch (error) {
+      console.error("Error en la comprobación de autonomía:", error);
+      res.status(500).json({ message: "No pudimos cargar o guardar la comprobación de autonomía." });
+    }
+  };
+  app.route("/api/vortice/aula/lecciones/:oaId/autonomia")
+    .get((req, res) => responderAutonomia(req, res, false))
+    .post((req, res) => responderAutonomia(req, res, true));
+
+  // Planificador Adaptativo («Mi calendario», solo lectura, nunca modifica calendario oficial).
+  const exigirEstudianteCalendario = async (req: any, res: any): Promise<string | null> => {
+    const userId = currentUserId(req);
+    if (!userId) {
+      res.status(401).json({ message: "Unauthorized" });
+      return null;
+    }
+    const perfil = await storage.getUserProfile(userId);
+    if (perfil && perfil.role !== "student") {
+      res.status(403).json({ message: "Solo los estudiantes pueden acceder a Mi calendario" });
+      return null;
+    }
+    return userId;
+  };
+
+  app.get("/api/vortice/calendario", async (req: any, res) => {
+    res.set("Cache-Control", "no-store");
+    try {
+      const userId = await exigirEstudianteCalendario(req, res);
+      if (!userId) return;
+      res.json(await cargarPlanificadorAdaptativo(db, dbClient, userId, new Date()));
+    } catch (error) {
+      console.error("Error loading adaptive planner:", error);
+      res.status(500).json({ message: "Failed to load adaptive calendar" });
+    }
+  });
+
+  app.post("/api/vortice/calendario/simular", async (req: any, res) => {
+    res.set("Cache-Control", "no-store");
+    try {
+      const userId = await exigirEstudianteCalendario(req, res);
+      if (!userId) return;
+      const parsed = simularPlanificadorInputSchema.safeParse(req.body);
+      if (!parsed.success) return res.status(400).json({ message: "Parámetros de simulación inválidos" });
+      res.json(await simularPlanificadorAdaptativo(db, dbClient, userId, parsed.data, new Date()));
+    } catch (error) {
+      console.error("Error simulating adaptive planner:", error);
+      res.status(500).json({ message: "Failed to simulate adaptive calendar" });
+    }
+  });
+
+  // M-R05: continuaciones pendientes (`progression_continuations`) para el módulo siguiente.
+  app.get("/api/vortice/continuaciones", async (req: any, res) => {
+    try {
+      const userId = currentUserId(req);
+      if (!userId) return res.status(401).json({ message: "Unauthorized" });
+      res.set("Cache-Control", "no-store");
+      res.json(await cargarContinuacionesPendientes(db, userId));
+    } catch (error) {
+      console.error("Error loading progression continuations:", error);
+      res.status(500).json({ message: "Failed to load progression continuations" });
+    }
+  });
+
+  // Salud del esquema Vórtice (M-R02): 200 solo si existen tablas núcleo y no hay deriva en migraciones.
+  app.get("/api/health/vortice", async (_req, res) => {
+    res.set("Cache-Control", "no-store");
+    try {
+      const salud = await verificarSaludEsquemaVortice(dbClient);
+      res.status(salud.ok ? 200 : 503).json(salud);
+    } catch (error) {
+      console.error("Error checking Vortice schema health:", error);
+      res.status(503).json({ ok: false, message: "Schema health check failed" });
+    }
+  });
+
+  // Motor en sombra M2 + Mapa «Mis conocimientos» M3 + Retención M4 + Cruce M5 (nunca altera checkModuleAccess ni checkEvaluationAccess).
+  app.get("/api/vortice/conocimiento/mapa", async (req: any, res) => {
+    res.set("Cache-Control", "no-store");
+    const dominioId = typeof req.query.dominio === "string" && req.query.dominio.trim()
+      ? req.query.dominio.trim()
+      : DOMINIO_PILOTO_PRACTICA_ID;
+    try {
+      const userId = await exigirAccesoPiloto(req, res, dominioId);
+      if (!userId) return;
+      res.json(await cargarMapaConocimiento(dbClient, { estudianteId: userId, dominioId }));
+    } catch (error) {
+      console.error("Error loading knowledge map:", error);
+      res.status(500).json({ message: "Failed to load knowledge map" });
+    }
+  });
+
+  app.get("/api/vortice/conocimiento/retencion", async (req: any, res) => {
+    res.set("Cache-Control", "no-store");
+    const dominioId = typeof req.query.dominio === "string" && req.query.dominio.trim()
+      ? req.query.dominio.trim()
+      : DOMINIO_PILOTO_PRACTICA_ID;
+    try {
+      const userId = await exigirAccesoPiloto(req, res, dominioId);
+      if (!userId) return;
+      res.json(await cargarAgendaRetencion(dbClient, { estudianteId: userId, dominioId }));
+    } catch (error) {
+      console.error("Error loading retention agenda:", error);
+      res.status(500).json({ message: "Failed to load retention agenda" });
+    }
+  });
+
+  app.post("/api/vortice/conocimiento/retencion", async (req: any, res) => {
+    res.set("Cache-Control", "no-store");
+    const domReq = typeof req.body?.dominioId === "string" && req.body.dominioId.trim()
+      ? req.body.dominioId.trim()
+      : DOMINIO_PILOTO_PRACTICA_ID;
+    try {
+      const userId = await exigirAccesoPiloto(req, res, domReq);
+      if (!userId) return;
+      const parsed = registrarRetencionInputSchema.safeParse(req.body);
+      if (!parsed.success) return res.status(400).json({ message: "Comprobación de retención inválida" });
+      res.json(await registrarComprobacionRetencion(dbClient, { estudianteId: userId, ...parsed.data }));
+    } catch (error) {
+      if (error instanceof PracticaError) {
+        const status = error.codigo === "conflicto_idempotencia" ? 409 : 400;
+        return res.status(status).json({ message: error.message });
+      }
+      console.error("Error recording retention check:", error);
+      res.status(500).json({ message: "Failed to record retention check" });
+    }
+  });
+
+  app.post("/api/vortice/conocimiento/practica", async (req: any, res) => {
+    const domReq = typeof req.body?.dominioId === "string" && req.body.dominioId.trim()
+      ? req.body.dominioId.trim()
+      : DOMINIO_PILOTO_PRACTICA_ID;
+    try {
+      const userId = await exigirAccesoPiloto(req, res, domReq);
+      if (!userId) return;
+      const parsed = registrarPracticaInputSchema.safeParse(req.body);
+      if (!parsed.success) return res.status(400).json({ message: "Práctica inválida" });
+      const result = await registrarPracticaEnMotor(dbClient, {
+        estudianteId: userId,
+        ...parsed.data,
+      });
+      res.json(result);
+    } catch (error) {
+      if (error instanceof PracticaError) {
+        const status = error.codigo === "conflicto_idempotencia" ? 409 : 400;
+        return res.status(status).json({ message: error.message });
+      }
+      console.error("Error recording practice in knowledge engine:", error);
+      res.status(500).json({ message: "Failed to record practice" });
+    }
+  });
+
   // === ADMIN ROUTES (require admin role) ===
+
+  // Listados e interfaz de perfil de evaluación del estudiante (regular / neurodivergente) y clasificación 0..4 (T39 / Bloque B).
+  app.get("/api/admin/evaluation-profiles", isAdmin, async (req: any, res) => {
+    try {
+      const adminId = currentUserId(req);
+      if (!adminId) return res.status(401).json({ message: "Unauthorized" });
+      const r = await listarPerfilesEvaluacion(db, adminId);
+      if (!r.ok) return res.status(r.status).json({ message: r.reason });
+      res.json(r.value);
+    } catch (error) {
+      console.error("Error listing evaluation profiles:", error);
+      res.status(500).json({ message: "Failed to list evaluation profiles" });
+    }
+  });
+
+  app.get("/api/admin/evaluations/classification", isAdmin, async (req: any, res) => {
+    try {
+      const adminId = currentUserId(req);
+      if (!adminId) return res.status(401).json({ message: "Unauthorized" });
+      const r = await listarClasificacionEvaluaciones(db, adminId);
+      if (!r.ok) return res.status(r.status).json({ message: r.reason });
+      res.json(r.value);
+    } catch (error) {
+      console.error("Error listing evaluation classifications:", error);
+      res.status(500).json({ message: "Failed to list evaluation classifications" });
+    }
+  });
+
+  // Perfil de evaluación del estudiante (regular / neurodivergente) y clasificación funcional por evaluación (T39).
+  app.get("/api/admin/students/:userId/evaluation-profile", isAdmin, async (req: any, res) => {
+    try {
+      const adminId = currentUserId(req);
+      if (!adminId) return res.status(401).json({ message: "Unauthorized" });
+      const perfilAdmin = await storage.getUserProfile(adminId);
+      if (perfilAdmin?.role !== "admin") return res.status(403).json({ message: "Forbidden: Admin access required" });
+      res.json(await getPerfilEvaluacion(db, getStringParam(req.params.userId)));
+    } catch (error) {
+      console.error("Error loading evaluation profile:", error);
+      res.status(500).json({ message: "Failed to load evaluation profile" });
+    }
+  });
+
+  app.put("/api/admin/students/:userId/evaluation-profile", isAdmin, async (req: any, res) => {
+    try {
+      const adminId = currentUserId(req);
+      if (!adminId) return res.status(401).json({ message: "Unauthorized" });
+      const r = await setPerfilEvaluacion(db, {
+        adminUserId: adminId,
+        studentUserId: getStringParam(req.params.userId),
+        body: req.body,
+        now: new Date(),
+      });
+      if (!r.ok) return res.status(r.status).json({ message: r.reason });
+      res.json(r.value);
+    } catch (error) {
+      console.error("Error updating evaluation profile:", error);
+      res.status(500).json({ message: "Failed to update evaluation profile" });
+    }
+  });
+
+  app.patch("/api/admin/evaluations/:id/function", isAdmin, async (req: any, res) => {
+    try {
+      const adminId = currentUserId(req);
+      if (!adminId) return res.status(401).json({ message: "Unauthorized" });
+      const r = await setFuncionEvaluacion(db, {
+        adminUserId: adminId,
+        evaluationId: getStringParam(req.params.id),
+        body: req.body,
+      });
+      if (!r.ok) return res.status(r.status).json({ message: r.reason });
+      res.json(r.value);
+    } catch (error) {
+      console.error("Error updating evaluation function:", error);
+      res.status(500).json({ message: "Failed to update evaluation function" });
+    }
+  });
+
+  // Umbral™: POST crea una versión nueva de la rúbrica; PUT edita la última si sigue en borrador.
+  for (const [method, write] of [["post", createRubricVersion], ["put", updateDraftRubric]] as const) {
+    app[method]("/api/admin/objectives/:id/rubrica", isAdmin, async (req: any, res) => {
+      try {
+        const parsed = rubricInputSchema.safeParse(req.body);
+        if (!parsed.success) return res.status(400).json({ message: "Invalid data", errors: parsed.error.errors });
+        const r = await write(db, req.params.id, parsed.data);
+        if (!r.ok) return res.status(r.status).json({ message: r.reason });
+        res.status(method === "post" ? 201 : 200).json(r.value);
+      } catch (error) {
+        console.error("Error saving rubric:", error);
+        res.status(500).json({ message: "Failed to save rubric" });
+      }
+    });
+  }
+
+  // Vórtice familia: listar, crear/activar y revocar vínculos apoderado ↔ estudiante (solo admin verificado).
+  app.get("/api/admin/familia/vinculos", isAdmin, async (_req: any, res) => {
+    try {
+      res.json(await listAllGuardianLinks(db));
+    } catch (error) {
+      console.error("Error listing guardian links:", error);
+      res.status(500).json({ message: "Failed to list guardian links" });
+    }
+  });
+
+  app.post("/api/admin/familia/vinculos", isAdmin, async (req: any, res) => {
+    try {
+      const adminId = currentUserId(req);
+      if (!adminId) return res.status(401).json({ message: "Unauthorized" });
+      if ((await storage.getUserProfile(adminId))?.role !== "admin") return res.status(403).json({ message: "Forbidden: Admin access required" });
+      const parsed = guardianLinkInput.safeParse(req.body);
+      if (!parsed.success) return res.status(400).json({ message: "Datos inválidos", errors: parsed.error.flatten() });
+      const result = await upsertGuardianLink(db, parsed.data, adminId);
+      if (!result.ok) return res.status(result.status).json({ message: result.reason });
+      res.json(result.link);
+    } catch (error) {
+      console.error("Error saving guardian link:", error);
+      res.status(500).json({ message: "Failed to save link" });
+    }
+  });
+
+  app.delete("/api/admin/familia/vinculos/:id", isAdmin, async (req: any, res) => {
+    try {
+      const result = await revokeGuardianLink(db, getStringParam(req.params.id));
+      if (!result.ok) return res.status(result.status).json({ message: result.reason });
+      res.json(result);
+    } catch (error) {
+      console.error("Error revoking guardian link:", error);
+      res.status(500).json({ message: "Failed to revoke link" });
+    }
+  });
+
+  // Matrícula: deja al usuario con matrícula activa en todas las asignaturas del nivel (idempotente).
+  const matriculaSchema = z.object({
+    userId: z.string().min(1).optional(),
+    email: z.string().email().optional(),
+    levelId: z.string().min(1),
+  }).refine((b) => !!b.userId !== !!b.email, { message: "Indica userId o email (solo uno)" });
+
+  app.post("/api/admin/matriculas", isAuthenticated, isAdmin, async (req: any, res) => {
+    try {
+      const parsed = matriculaSchema.safeParse(req.body);
+      if (!parsed.success) {
+        return res.status(400).json({ message: "Datos inválidos", errors: parsed.error.flatten() });
+      }
+      const userId = parsed.data.userId ?? await findUserIdByEmail(db, parsed.data.email!);
+      if (!userId) return res.status(404).json({ message: "Usuario no encontrado" });
+      res.json(await enrollStudentInLevel(db, userId, parsed.data.levelId));
+    } catch (error) {
+      if (error instanceof MatriculaError) return res.status(error.status).json({ message: error.message });
+      console.error("Error enrolling student:", error);
+      res.status(500).json({ message: "Failed to enroll student" });
+    }
+  });
+
+  app.get("/api/admin/matriculas", isAuthenticated, isAdmin, async (req: any, res) => {
+    try {
+      const levelId = z.string().min(1).optional().safeParse(req.query.levelId);
+      if (!levelId.success) return res.status(400).json({ message: "levelId inválido" });
+      res.json(await listEnrollments(db, levelId.data));
+    } catch (error) {
+      console.error("Error listing enrollments:", error);
+      res.status(500).json({ message: "Failed to list enrollments" });
+    }
+  });
 
   // Create level (admin only)
   app.post("/api/admin/levels", isAdmin, async (req: any, res) => {
@@ -607,85 +1738,42 @@ export async function registerRoutes(
   // Update resource (admin only)
   app.patch("/api/admin/resources/:id", isAdmin, async (req: any, res) => {
     try {
-      const resource = await storage.updateResource(req.params.id, req.body);
-      if (!resource) {
+      // Todo el cuerpo se valida antes de escribir: una propiedad no permitida lo rechaza entero (400).
+      const parsed = updateWeeklyResourceSchema.safeParse(req.body);
+      if (!parsed.success) {
+        return res.status(400).json({ message: "Datos inválidos", errors: parsed.error.flatten() });
+      }
+      const result = await storage.updateResource(getStringParam(req.params.id), parsed.data);
+      if (!result.ok) {
+        if (result.motivo === "reflexion") {
+          return res.status(409).json({ message: "El recurso tiene preguntas o respuestas de reflexión: no se puede cambiar su tipo desde o hacia reflexión" });
+        }
         return res.status(404).json({ message: "Resource not found" });
       }
-      res.json(resource);
+      res.json(result.resource);
     } catch (error) {
       console.error("Error updating resource:", error);
       res.status(500).json({ message: "Failed to update resource" });
     }
   });
 
+  // Asignar paso pedagógico (y preguntas de reflexión) a un recurso (admin only)
+  app.patch("/api/admin/resources/:id/pedagogical-step", isAdmin, async (req: any, res) => {
+    try {
+      const result = await setPedagogicalStep(db, getStringParam(req.params.id), req.body);
+      if (!result.ok) return res.status(result.status).json({ message: result.reason });
+      res.json(result.resource);
+    } catch (error) {
+      console.error("Error setting pedagogical step:", error);
+      res.status(500).json({ message: "Failed to set pedagogical step" });
+    }
+  });
+
   // Seed initial data endpoint (temporary public for development)
   app.post("/api/admin/seed", async (req: any, res) => {
     try {
-      // Seed levels (15 sesiones, cada sesión planificada para 2 semanas)
-      const levelsData = [
-        { id: "7b", name: "7° Básico", programType: "menores" as const, totalWeeks: 15, cadencePerOA: "2 sem/sesión", sortOrder: 1 },
-        { id: "8b", name: "8° Básico", programType: "menores" as const, totalWeeks: 15, cadencePerOA: "2 sem/sesión", sortOrder: 2 },
-        { id: "1m", name: "1° Medio", programType: "menores" as const, totalWeeks: 15, cadencePerOA: "2 sem/sesión", sortOrder: 3 },
-        { id: "2m", name: "2° Medio", programType: "menores" as const, totalWeeks: 15, cadencePerOA: "2 sem/sesión", sortOrder: 4 },
-        { id: "3m", name: "3° Medio", programType: "menores" as const, totalWeeks: 15, cadencePerOA: "2 sem/sesión", sortOrder: 5 },
-        { id: "4m", name: "4° Medio", programType: "menores" as const, totalWeeks: 15, cadencePerOA: "2 sem/sesión", sortOrder: 6 },
-        { id: "nb1", name: "NB1 (1-4)", programType: "adultos" as const, totalWeeks: 15, cadencePerOA: "2 sem/sesión", sortOrder: 7 },
-        { id: "nb2", name: "NB2 (5-6)", programType: "adultos" as const, totalWeeks: 15, cadencePerOA: "2 sem/sesión", sortOrder: 8 },
-        { id: "nb3", name: "NB3 (7-8)", programType: "adultos" as const, totalWeeks: 15, cadencePerOA: "2 sem/sesión", sortOrder: 9 },
-        { id: "nm1", name: "NM1 (1-2 Media)", programType: "adultos" as const, totalWeeks: 15, cadencePerOA: "2 sem/sesión", sortOrder: 10 },
-        { id: "nm2", name: "NM2 (3-4 Media)", programType: "adultos" as const, totalWeeks: 15, cadencePerOA: "2 sem/sesión", sortOrder: 11 },
-      ];
-
-      for (const level of levelsData) {
-        try {
-          await storage.createLevel(level);
-        } catch (e) {
-          // Ignore duplicate key errors
-        }
-      }
-
-      // Seed subjects
-      const subjectsData = [
-        { name: "Lengua y Literatura", slug: "lengua-y-literatura", description: "Comunicación, lectura y escritura" },
-        { name: "Matemática", slug: "matematica", description: "Álgebra, geometría y estadística" },
-        { name: "Ciencias Naturales", slug: "ciencias-naturales", description: "Física, química y biología" },
-        { name: "Historia", slug: "historia", description: "Historia, geografía y ciencias sociales" },
-        { name: "Inglés", slug: "ingles", description: "Idioma inglés" },
-        { name: "Educación Ciudadana", slug: "educacion-ciudadana", description: "Formación ciudadana" },
-        { name: "Filosofía", slug: "filosofia", description: "Pensamiento crítico y ética" },
-      ];
-
-      const createdSubjects: any[] = [];
-      for (const subject of subjectsData) {
-        try {
-          const created = await storage.createSubject(subject);
-          createdSubjects.push(created);
-        } catch (e) {
-          // Ignore duplicate key errors
-        }
-      }
-
-      // Create LevelSubject combinations
-      const allLevels = await storage.getLevels();
-      const allSubjects = await storage.getSubjects();
-      let levelSubjectsCreated = 0;
-
-      for (const level of allLevels) {
-        for (const subject of allSubjects) {
-          try {
-            await storage.createLevelSubject({
-              levelId: level.id,
-              subjectId: subject.id,
-              totalOAs: 15
-            });
-            levelSubjectsCreated++;
-          } catch (e) {
-            // Ignore duplicate key errors
-          }
-        }
-      }
-
-      res.json({ message: "Seed completed", levels: levelsData.length, subjects: subjectsData.length, levelSubjects: levelSubjectsCreated });
+      const r = await seedBase(db);
+      res.json({ message: "Seed completed", levels: BASE_LEVELS.length, subjects: BASE_SUBJECTS.length, levelSubjects: r.levelSubjectsAdded.length });
     } catch (error) {
       console.error("Error seeding data:", error);
       res.status(500).json({ message: "Failed to seed data" });
@@ -792,12 +1880,81 @@ export async function registerRoutes(
     }
   });
 
+  // === CALENDARIO CONFIGURABLE (admin) ===
+  // Config por año académico y nivel opcional. Fechas "YYYY-MM-DD" interpretadas como día calendario de Chile.
+  app.get("/api/admin/calendar-configs", isAuthenticated, isAdmin, async (_req, res) => {
+    try {
+      const rows = await db.select().from(programCalendar);
+      res.json(rows.map((r) => ({ id: r.id, ...rowToCalendarInput(r), updatedAt: r.updatedAt })));
+    } catch (error) {
+      console.error("Error listing calendar configs:", error);
+      res.status(500).json({ message: "Failed to list calendar configs" });
+    }
+  });
+
+  const saveCalendarConfig = async (res: any, input: unknown, id?: string) => {
+    const parsed = calendarConfigInputSchema.safeParse(input);
+    if (!parsed.success) return res.status(400).json({ message: "Configuración inválida", errors: parsed.error.flatten() });
+    const data = parsed.data;
+    if (data.levelId) {
+      const [lvl] = await db.select({ id: levels.id }).from(levels).where(eq(levels.id, data.levelId));
+      if (!lvl) return res.status(400).json({ message: "Nivel inexistente" });
+    } else {
+      // En SQLite UNIQUE(academic_year, level_id) no colisiona cuando level_id es NULL: impedir duplicado global.
+      const existentes = await db
+        .select({ id: programCalendar.id })
+        .from(programCalendar)
+        .where(and(eq(programCalendar.academicYear, data.academicYear), isNull(programCalendar.levelId)));
+      if (existentes.some((r) => r.id !== id)) {
+        return res.status(409).json({ message: "Ya existe una configuración global para ese año académico" });
+      }
+    }
+    try {
+      const values = { ...calendarInputToRow(data), updatedAt: new Date() };
+      const [row] = id
+        ? await db.update(programCalendar).set(values).where(eq(programCalendar.id, id)).returning()
+        : await db.insert(programCalendar).values(values).returning();
+      res.status(id ? 200 : 201).json({ id: row.id, ...rowToCalendarInput(row), updatedAt: row.updatedAt });
+    } catch (error: any) {
+      if (/UNIQUE/i.test(String(error?.message ?? error?.cause?.message))) {
+        return res.status(409).json({ message: "Ya existe una configuración para ese año y nivel" });
+      }
+      throw error;
+    }
+  };
+
+  app.post("/api/admin/calendar-configs", isAuthenticated, isAdmin, async (req, res) => {
+    try {
+      await saveCalendarConfig(res, req.body);
+    } catch (error) {
+      console.error("Error creating calendar config:", error);
+      res.status(500).json({ message: "Failed to create calendar config" });
+    }
+  });
+
+  // Edición parcial: se mezcla con la config guardada y se valida completa.
+  app.patch("/api/admin/calendar-configs/:id", isAuthenticated, isAdmin, async (req, res) => {
+    try {
+      const id = getStringParam(req.params.id);
+      const [existing] = await db.select().from(programCalendar).where(eq(programCalendar.id, id));
+      if (!existing) return res.status(404).json({ message: "Configuración no encontrada" });
+      if (!req.body || typeof req.body !== "object" || Array.isArray(req.body)) {
+        return res.status(400).json({ message: "Cuerpo inválido" });
+      }
+      await saveCalendarConfig(res, { ...rowToCalendarInput(existing), ...req.body }, id);
+    } catch (error) {
+      console.error("Error updating calendar config:", error);
+      res.status(500).json({ message: "Failed to update calendar config" });
+    }
+  });
+
   // === CALENDAR AND MODULE ACCESS ROUTES ===
 
   // Get calendar summary
   app.get("/api/calendar/summary", async (req, res) => {
     try {
-      const summary = getCalendarSummary();
+      const levelId = typeof req.query.levelId === "string" ? req.query.levelId : null;
+      const summary = getCalendarSummary(await resolveCalendarConfig(db, levelId, new Date()));
       res.json(summary);
     } catch (error) {
       console.error("Error getting calendar summary:", error);
@@ -808,22 +1965,18 @@ export async function registerRoutes(
   // Get all modules schedule for a level-subject (public for development)
   app.get("/api/level-subjects/:id/calendar", async (req: any, res) => {
     try {
-      const userId = req.user?.claims?.sub || "dev-user";
-      const idOrSlug = req.params.id;
       const currentDate = new Date();
-
-      // Resolve slug to UUID if needed
-      const levelSubjectId = await resolveLevelSubjectId(idOrSlug);
-      if (!levelSubjectId) {
-        return res.status(404).json({ message: "Course not found" });
-      }
+      const r = await readerFor(req, res, await resolveLevelSubjectId(req.params.id));
+      if (!r) return;
+      const { userId, levelSubjectId } = r;
 
       const completedModules = await storage.getUserCompletedModules(userId, levelSubjectId);
       const objectives = await storage.getLearningObjectives(levelSubjectId);
 
-      // Admin bypass mode: unlock all modules for development/testing
-      const adminBypass = true;
-      const modulesSchedule = getAllModulesSchedule(currentDate, completedModules, DEFAULT_CONFIG, adminBypass);
+      // Solo un admin real ve todos los módulos desbloqueados; el estudiante, su calendario.
+      const adminBypass = r.reader === "admin";
+      const config = await resolveCalendarConfigForLevelSubject(db, levelSubjectId, currentDate);
+      const modulesSchedule = getAllModulesSchedule(currentDate, completedModules, config, adminBypass);
 
       const modulesWithDetails = modulesSchedule.map(schedule => {
         const objective = objectives.find(o => o.weekNumber === schedule.moduleNumber);
@@ -844,7 +1997,7 @@ export async function registerRoutes(
       res.json({
         levelSubjectId,
         modules: modulesWithDetails,
-        summary: getCalendarSummary(),
+        summary: getCalendarSummary(config),
       });
     } catch (error) {
       console.error("Error getting calendar:", error);
@@ -855,21 +2008,23 @@ export async function registerRoutes(
   // Check if a specific module is accessible
   app.get("/api/modules/:moduleNumber/access", async (req: any, res) => {
     try {
-      const userId = req.user.claims.sub;
+      const userId = currentUserId(req);
+      if (!userId) return res.status(401).json({ message: "Unauthorized" });
       const moduleNumber = parseInt(req.params.moduleNumber);
       const levelSubjectId = req.query.levelSubjectId as string;
 
       if (!levelSubjectId) {
         return res.status(400).json({ message: "levelSubjectId is required" });
       }
+      if (!(await readerFor(req, res, levelSubjectId))) return;
 
       const currentDate = new Date();
       const completedModules = await storage.getUserCompletedModules(userId, levelSubjectId);
 
       const previousCompleted = moduleNumber === 1 || completedModules.includes(moduleNumber - 1);
-      const isAvailable = isModuleAvailable(moduleNumber, currentDate, previousCompleted);
+      const config = await resolveCalendarConfigForLevelSubject(db, levelSubjectId, currentDate);
 
-      const schedule = getModuleSchedule(moduleNumber, currentDate, previousCompleted, completedModules.includes(moduleNumber));
+      const schedule = getModuleSchedule(moduleNumber, currentDate, previousCompleted, completedModules.includes(moduleNumber), config);
       const dates = formatModuleDates(schedule);
 
       res.json({
@@ -890,7 +2045,8 @@ export async function registerRoutes(
   // Check evaluation availability
   app.get("/api/modules/:moduleNumber/evaluations", async (req: any, res) => {
     try {
-      const userId = req.user.claims.sub;
+      const userId = currentUserId(req);
+      if (!userId) return res.status(401).json({ message: "Unauthorized" });
       const moduleNumber = parseInt(req.params.moduleNumber);
       const levelSubjectId = req.query.levelSubjectId as string;
       const currentDate = new Date();
@@ -899,6 +2055,9 @@ export async function registerRoutes(
         return res.status(400).json({ message: "levelSubjectId is required" });
       }
 
+      const reader = await levelSubjectReader(userId, levelSubjectId);
+      if (!reader) return res.status(403).json({ message: "No tienes matrícula activa en esta asignatura" });
+
       const objectives = await storage.getLearningObjectives(levelSubjectId);
       const objective = objectives.find(o => o.weekNumber === moduleNumber);
 
@@ -906,31 +2065,80 @@ export async function registerRoutes(
         return res.status(404).json({ message: "Module not found" });
       }
 
-      const evaluations = await storage.getModuleEvaluations(objective.id);
+      // Saneadas: la fila completa traía questionsJson (con correctAnswer/explanation) y htmlContent.
+      // formUrl solo cuando el estudiante ya puede rendirla (liberada y módulo abierto).
+      const evaluations = await Promise.all((await storage.getModuleEvaluations(objective.id)).map(async (e) => {
+        const pub = toPublicEvaluation(e);
+        if (reader === "admin" || !pub.formUrl) return pub;
+        const access = await checkEvaluationAccess(db, userId, e.id, currentDate);
+        return access.ok ? pub : { ...pub, formUrl: null };
+      }));
       const userProgress = await storage.getEvaluationProgressByUser(userId, evaluations.map(e => e.id));
 
-      const schedule = getModuleSchedule(moduleNumber, currentDate, true, false);
+      const config = await resolveCalendarConfigForLevelSubject(db, levelSubjectId, currentDate);
+      const schedule = getModuleSchedule(moduleNumber, currentDate, true, false, config);
 
-      const evaluationsWithStatus = [
+      const formatted = formatModuleDates(schedule);
+      const cierreIds = new Set(obtenerEvaluacionesDeCierre(evaluations).map((c) => c.id));
+      const tramos: Array<{
+        number: 0 | 1 | 2 | 3 | 4;
+        funcion: "diagnostico" | "proceso" | "modulo";
+        releaseDate: Date;
+        releaseDateFormatted: string;
+        isAvailable: boolean;
+      }> = [
+        {
+          number: 0,
+          funcion: "diagnostico",
+          releaseDate: schedule.startDate,
+          releaseDateFormatted: formatted.startFormatted,
+          isAvailable: isModuleAvailable(moduleNumber, currentDate, true, config),
+        },
         {
           number: 1,
-          title: "Evaluación Formativa 1",
+          funcion: "proceso",
           releaseDate: schedule.evaluation1ReleaseDate,
-          releaseDateFormatted: formatModuleDates(schedule).eval1Formatted,
-          isAvailable: isEvaluationAvailable(moduleNumber, 1, currentDate),
-          evaluation: evaluations.find(e => e.evaluationNumber === 1),
-          completed: userProgress.some(p => evaluations.find(e => e.evaluationNumber === 1 && e.id === p.evaluationId)),
+          releaseDateFormatted: formatted.eval1Formatted,
+          isAvailable: isEvaluationAvailable(moduleNumber, 1, currentDate, config),
         },
         {
           number: 2,
-          title: "Evaluación Formativa 2",
+          funcion: "proceso",
           releaseDate: schedule.evaluation2ReleaseDate,
-          releaseDateFormatted: formatModuleDates(schedule).eval2Formatted,
-          isAvailable: isEvaluationAvailable(moduleNumber, 2, currentDate),
-          evaluation: evaluations.find(e => e.evaluationNumber === 2),
-          completed: userProgress.some(p => evaluations.find(e => e.evaluationNumber === 2 && e.id === p.evaluationId) && p.passed),
+          releaseDateFormatted: formatted.eval2Formatted,
+          isAvailable: isEvaluationAvailable(moduleNumber, 2, currentDate, config),
+        },
+        {
+          number: 3,
+          funcion: "proceso",
+          releaseDate: schedule.evaluation3ReleaseDate,
+          releaseDateFormatted: formatted.eval3Formatted,
+          isAvailable: isEvaluationAvailable(moduleNumber, 3, currentDate, config),
+        },
+        {
+          number: 4,
+          funcion: "modulo",
+          releaseDate: schedule.evaluation4ReleaseDate,
+          releaseDateFormatted: formatted.eval4Formatted,
+          isAvailable: isEvaluationAvailable(moduleNumber, 4, currentDate, config),
         },
       ];
+
+      const evaluationsWithStatus = tramos.map((t) => {
+        const ev = evaluations.find((e) => e.evaluationNumber === t.number);
+        const fn = (ev?.evaluationFunction ?? t.funcion) as "diagnostico" | "proceso" | "modulo";
+        const esCierre = ev ? cierreIds.has(ev.id) : fn === "modulo";
+        return {
+          number: t.number,
+          evaluationFunction: ev?.evaluationFunction ?? null,
+          title: ev?.title ?? etiquetaEvaluacion(fn, t.number),
+          releaseDate: t.releaseDate,
+          releaseDateFormatted: t.releaseDateFormatted,
+          isAvailable: t.isAvailable,
+          evaluation: ev,
+          completed: userProgress.some((p) => ev && ev.id === p.evaluationId && (!esCierre || p.passed)),
+        };
+      });
 
       res.json({
         moduleNumber,
@@ -946,22 +2154,80 @@ export async function registerRoutes(
   // Mark evaluation as complete
   app.post("/api/evaluations/:id/complete", async (req: any, res) => {
     try {
-      const userId = req.user.claims.sub;
+      const userId = currentUserId(req);
+      if (!userId) return res.status(401).json({ message: "Unauthorized" });
       const evaluationId = req.params.id;
-      const { score, passed } = req.body;
+      // Las evaluaciones con preguntas se corrigen en el servidor (/submit): el resultado
+      // nunca lo informa el cliente. Este endpoint queda solo para las de formulario externo.
+      // ponytail: en formularios externos el resultado sigue siendo autodeclarado; verificarlo
+      // requiere leer las respuestas del formulario.
+      const evaluation = await storage.getModuleEvaluationById(evaluationId);
+      if (!evaluation) return res.status(404).json({ message: "Evaluation not found" });
+      // Solo formularios externos: con preguntas propias (válidas o no) o HTML corregible, nunca.
+      if (evaluation.questionsJson || gradableQuestions(evaluation)) {
+        return res.status(409).json({ message: "Esta evaluación se responde y corrige en la plataforma" });
+      }
+      if (!evaluation.formUrl) return res.status(409).json({ message: "Esta evaluación no tiene formulario externo" });
+      const access = await checkEvaluationAccess(db, userId, evaluationId, new Date());
+      if (!access.ok) return res.status(access.status).json({ message: access.reason });
 
+      // Formulario externo: el cliente no puede declarar puntaje ni aprobación. La entrega queda
+      // "pendiente_revision" (passed=false, score=null) hasta que un admin la valide. Sin cambio
+      // de esquema, el estado se guarda en answersJson (las entregas de formulario no tienen
+      // respuestas propias). Mientras passed=false no habilita el módulo siguiente.
       const progress = await storage.markEvaluationComplete({
         userId,
         evaluationId,
         completedAt: new Date(),
-        score: score || null,
-        passed: passed !== undefined ? passed : true,
+        score: null,
+        passed: false,
+        answersJson: JSON.stringify({ estado: "pendiente_revision" }),
       });
 
-      res.json(progress);
+      res.status(202).json({ id: progress.id, estado: "pendiente_revision" });
     } catch (error) {
       console.error("Error completing evaluation:", error);
       res.status(500).json({ message: "Failed to complete evaluation" });
+    }
+  });
+
+  // Validación humana de una entrega de formulario externo (solo admin real, vía /api/admin).
+  // Registra quién, cuándo, decisión y motivo dentro de answersJson (sin cambio de esquema).
+  app.post("/api/admin/evaluation-progress/:id/validar", async (req: any, res) => {
+    try {
+      const parsed = z.object({
+        decision: z.enum(["aprobada_validada", "rechazada_requiere_correccion"]),
+        motivo: z.string().trim().max(500).optional(),
+      }).strict().safeParse(req.body);
+      if (!parsed.success) return res.status(400).json({ message: "Datos inválidos" });
+      const [row] = await db.select().from(evaluationProgress).where(eq(evaluationProgress.id, req.params.id));
+      if (!row) return res.status(404).json({ message: "Entrega no encontrada" });
+      // isAdmin ya verificó sesión y rol en el servidor; además nadie valida su propia entrega.
+      if (row.userId === currentUserId(req)) {
+        return res.status(403).json({ message: "No puedes validar tu propia entrega" });
+      }
+      let estadoActual: unknown;
+      try { estadoActual = JSON.parse(row.answersJson ?? "null")?.estado; } catch { estadoActual = undefined; }
+      if (estadoActual !== "pendiente_revision") {
+        return res.status(409).json({ message: "La entrega no está pendiente de revisión" });
+      }
+      const aprobada = parsed.data.decision === "aprobada_validada";
+      const registro = {
+        estado: parsed.data.decision,
+        validadoPor: currentUserId(req),
+        validadoEn: new Date().toISOString(),
+        motivo: parsed.data.motivo ?? null,
+      };
+      // Condicionado a seguir pendiente: dos validaciones simultáneas no se pisan.
+      const updated = await db.update(evaluationProgress)
+        .set({ passed: aprobada, answersJson: JSON.stringify(registro) })
+        .where(and(eq(evaluationProgress.id, row.id), eq(evaluationProgress.answersJson, row.answersJson!)))
+        .returning({ id: evaluationProgress.id });
+      if (updated.length === 0) return res.status(409).json({ message: "La entrega cambió; vuelve a cargarla" });
+      res.json({ id: row.id, ...registro, passed: aprobada });
+    } catch (error) {
+      console.error("Error validating evaluation submission");
+      res.status(500).json({ message: "Failed to validate submission" });
     }
   });
 
@@ -976,8 +2242,8 @@ export async function registerRoutes(
       }
 
       const evalNum = parseInt(evaluationNumber);
-      if (isNaN(evalNum) || evalNum < 1 || evalNum > 4) {
-        return res.status(400).json({ message: "evaluationNumber must be 1, 2, 3, or 4" });
+      if (isNaN(evalNum) || evalNum < 0 || evalNum > 4) {
+        return res.status(400).json({ message: "evaluationNumber must be 0, 1, 2, 3, or 4" });
       }
 
       const evaluation = await storage.upsertEvaluationHtml(objectiveId, evalNum, htmlContent);
@@ -988,14 +2254,47 @@ export async function registerRoutes(
     }
   });
 
+  // Previsualizar la conversión HTML → questionsJson (no escribe). Protegido por isAdmin (rol verificado en BD).
+  app.get("/api/admin/evaluations/:id/html-preview", isAdmin, async (req: any, res) => {
+    try {
+      if (!currentUserId(req)) return res.status(401).json({ message: "Unauthorized" });
+      const evaluation = await storage.getModuleEvaluationById(req.params.id);
+      if (!evaluation) return res.status(404).json({ message: "Evaluation not found" });
+      res.json({
+        id: evaluation.id,
+        title: evaluation.title,
+        hasQuestionsJson: !!evaluation.questionsJson,
+        ...htmlToQuestions(evaluation.htmlContent),
+      });
+    } catch (error) {
+      console.error("Error previewing evaluation HTML conversion:", error);
+      res.status(500).json({ message: "Failed to preview conversion" });
+    }
+  });
+
   // Get evaluation HTML content
   app.get("/api/evaluations/:objectiveId/:evaluationNumber/html", async (req: any, res) => {
     try {
+      if (!currentUserId(req)) return res.status(401).json({ message: "Unauthorized" });
       const { objectiveId, evaluationNumber } = req.params;
       const evalNum = parseInt(evaluationNumber);
 
+      // ponytail: el HTML lo pega un admin (generado por Gemini) y se renderiza tal cual;
+      // si trae las respuestas incrustadas, el estudiante las ve igual en el DOM. Sanearlo
+      // exige migrar esas evaluaciones a questionsJson (corregidas en /submit).
       const evaluation = await storage.getEvaluationHtml(objectiveId, evalNum);
-      res.json({ htmlContent: evaluation?.htmlContent || null });
+      if (!evaluation) return res.json({ htmlContent: null });
+      const access = await checkEvaluationAccess(db, currentUserId(req)!, evaluation.id, new Date());
+      if (!access.ok) return res.status(access.status).json({ message: access.reason });
+      // El HTML original NUNCA se entrega al estudiante: puede traer la clave en formatos que no se
+      // pueden detectar (negrita, comentarios, estilos, JS ofuscado o externo). Si se convierte de
+      // forma segura a preguntas corregidas en el servidor, el cliente las pide en
+      // GET /api/evaluations/:id (sin clave). Si no, la evaluación queda bloqueada.
+      if (!evaluation.htmlContent) return res.json({ htmlContent: null });
+      if (gradableQuestions(evaluation)) {
+        return res.json({ htmlContent: null, structured: true, evaluationId: evaluation.id });
+      }
+      return res.status(409).json({ message: "Esta evaluación está en revisión y no está disponible todavía" });
     } catch (error) {
       console.error("Error getting evaluation HTML:", error);
       res.status(500).json({ message: "Failed to get evaluation HTML" });
@@ -1057,11 +2356,9 @@ export async function registerRoutes(
   // Get module info for a learning objective
   app.get("/api/objectives/:objectiveId/module-info", async (req: any, res) => {
     try {
-      const { objectiveId } = req.params;
-      const objective = await storage.getLearningObjectiveById(objectiveId);
-      if (!objective) {
-        return res.status(404).json({ message: "Learning objective not found" });
-      }
+      const r = await readerForObjective(req, res, req.params.objectiveId);
+      if (!r) return;
+      const { objective } = r;
       res.json({
         moduleOAs: objective.moduleOAs,
         moduleContents: objective.moduleContents,
@@ -1129,14 +2426,10 @@ export async function registerRoutes(
   // Get textbook info for a module (public for development)
   app.get("/api/level-subjects/:id/textbook", async (req: any, res) => {
     try {
-      const idOrSlug = req.params.id;
       const { moduleNumber } = req.query;
-
-      // Resolve slug to UUID if needed
-      const resolvedId = await resolveLevelSubjectId(idOrSlug);
-      if (!resolvedId) {
-        return res.status(404).json({ message: "Course not found" });
-      }
+      const r = await readerFor(req, res, await resolveLevelSubjectId(req.params.id));
+      if (!r) return;
+      const resolvedId = r.levelSubjectId;
 
       const levelSubject = await storage.getLevelSubjectById(resolvedId);
       if (!levelSubject) {
@@ -1202,7 +2495,7 @@ export async function registerRoutes(
 
   // PDF Proxy - fetches PDF from Google Drive to bypass CORS with page range support
   // Note: Authentication relaxed for iframe embedding
-  app.get("/api/pdf-proxy", async (req: any, res) => {
+  app.get("/api/pdf-proxy", isAdmin, async (req: any, res) => {
     try {
       const { url, startPage, endPage } = req.query;
       console.log(`[PDF-PROXY] Request: url=${url}, startPage=${startPage}, endPage=${endPage}`);
@@ -1495,30 +2788,43 @@ export async function registerRoutes(
     }
   });
 
+  const responderLimiteDiario = (res: Response, ahora: Date, fin: Date) => {
+    res.set("Retry-After", String(Math.max(1, Math.ceil((fin.getTime() - ahora.getTime()) / 1000))));
+    return res.status(429).json({
+      message: "Ya rendiste esta evaluación hoy. Puedes volver a rendirla mañana, según la hora de Chile continental.",
+    });
+  };
+
   // Get evaluation with questions for a student
   app.get("/api/evaluations/:id", async (req: any, res) => {
+    res.set("Cache-Control", "no-store");
     try {
       const { id } = req.params;
+      const userId = currentUserId(req);
+      if (!userId) return res.status(401).json({ message: "Unauthorized" });
+      const ahora = new Date();
+      const access = await checkEvaluationAccess(db, userId, id, ahora);
+      if (!access.ok) return res.status(access.status).json({ message: access.reason });
       const evaluation = await storage.getModuleEvaluationById(id);
       if (!evaluation) {
         return res.status(404).json({ message: "Evaluation not found" });
       }
 
-      if (!evaluation.questionsJson) {
+      const gradable = gradableQuestions(evaluation);
+      if (!gradable) {
         return res.status(404).json({ message: "No questions available for this evaluation" });
       }
 
-      const questions = JSON.parse(evaluation.questionsJson);
-      const questionsWithoutAnswers = questions.map((q: any) => ({
-        id: q.id,
-        question: q.question,
-        options: q.options
-      }));
+      const ventana = ventanaIntentoDiario(ahora);
+      if (await storage.hasEvaluationAttemptInWindow(userId, id, ventana)) {
+        return responderLimiteDiario(res, ahora, ventana.fin);
+      }
+      const questionsWithoutAnswers = toStudentQuestions(JSON.stringify(gradable));
 
       res.json({
         id: evaluation.id,
         title: evaluation.title,
-        totalQuestions: evaluation.totalQuestions,
+        totalQuestions: gradable.length,
         passingScore: evaluation.passingScore,
         questions: questionsWithoutAnswers
       });
@@ -1530,57 +2836,58 @@ export async function registerRoutes(
 
   // Submit evaluation answers
   app.post("/api/evaluations/:id/submit", async (req: any, res) => {
+    res.set("Cache-Control", "no-store");
     try {
       const { id } = req.params;
-      const userId = req.user?.claims?.sub;
+      const userId = currentUserId(req);
+      if (!userId) return res.status(401).json({ message: "Unauthorized" });
       const { answers } = req.body;
 
       if (!Array.isArray(answers)) {
         return res.status(400).json({ message: "Answers must be an array" });
       }
 
+      const ahora = new Date();
+      const access = await checkEvaluationAccess(db, userId, id, ahora);
+      if (!access.ok) return res.status(access.status).json({ message: access.reason });
+
       const evaluation = await storage.getModuleEvaluationById(id);
-      if (!evaluation || !evaluation.questionsJson) {
+      const questions = evaluation ? gradableQuestions(evaluation) : null;
+      if (!evaluation || !questions) {
         return res.status(404).json({ message: "Evaluation not found" });
       }
-
-      const questions = JSON.parse(evaluation.questionsJson);
       let correctCount = 0;
-      const results: { questionId: number; correct: boolean; correctAnswer: number; explanation: string }[] = [];
-
       for (const question of questions) {
         const userAnswer = answers.find((a: { questionId: number }) => a.questionId === question.id);
-        const isCorrect = userAnswer && userAnswer.answer === question.correctAnswer;
-        if (isCorrect) correctCount++;
-
-        results.push({
-          questionId: question.id,
-          correct: isCorrect,
-          correctAnswer: question.correctAnswer,
-          explanation: question.explanation
-        });
+        if (userAnswer && userAnswer.answer === question.correctAnswer) correctCount++;
       }
 
       const score = Math.round((correctCount / questions.length) * 100);
-      const passed = score >= (evaluation.passingScore || 60);
+      const passed = score >= (evaluation.passingScore ?? 60);
 
-      await storage.saveEvaluationAttempt(
-        userId,
-        id,
-        correctCount,
-        questions.length,
-        JSON.stringify(answers),
-        passed
+      const ventana = ventanaIntentoDiario(ahora);
+      const intentoGuardado = await storage.saveEvaluationAttempt(
+        {
+          userId,
+          evaluationId: id,
+          score,
+          totalCorrect: correctCount,
+          totalQuestions: questions.length,
+          answersJson: JSON.stringify(answers),
+          passed,
+        },
+        ahora,
+        ventana,
       );
+      if (!intentoGuardado) return responderLimiteDiario(res, ahora, ventana.fin);
+      const evento = { userId, referencia: id, levelSubjectId: access.levelSubjectId };
+      await recordEvent(db, { ...evento, tipo: "evaluacion_enviada" });
+      if (passed) await recordEvent(db, { ...evento, tipo: "evaluacion_aprobada" });
 
-      res.json({
-        score,
-        totalCorrect: correctCount,
-        totalQuestions: questions.length,
-        passed,
-        passingScore: evaluation.passingScore || 60,
-        results
-      });
+      // Resultado inmediato: solo aprobado / no aprobado. El puntaje, el número de correctas y la
+      // pauta quedan en el servidor: con intentos repetidos, el puntaje exacto permite deducir la
+      // clave. La revisión diferida (review_at) depende del núcleo P0-E, pendiente.
+      res.json({ resultado: passed ? "aprobado" : "no_aprobado" });
     } catch (error) {
       console.error("Error submitting evaluation:", error);
       res.status(500).json({ message: "Failed to submit evaluation" });
@@ -1590,19 +2897,31 @@ export async function registerRoutes(
   // Get module evaluations with generation status
   app.get("/api/learning-objectives/:id/evaluations", async (req: any, res) => {
     try {
+      const userId = currentUserId(req);
+      if (!userId) return res.status(401).json({ message: "Unauthorized" });
       const { id } = req.params;
+      const objective = await storage.getLearningObjectiveById(id);
+      if (!objective) return res.status(404).json({ message: "Learning objective not found" });
+      if (!(await levelSubjectReader(userId, objective.levelSubjectId))) {
+        return res.status(403).json({ message: "No tienes matrícula activa en esta asignatura" });
+      }
       const evaluations = await storage.getModuleEvaluations(id);
+      // Estado del estudiante: solo si tiene un intento aprobado; nunca puntaje.
+      const aprobadas = new Set((await storage.getEvaluationProgressByUser(userId, evaluations.map(e => e.id)))
+        .filter(p => p.passed).map(p => p.evaluationId));
 
-      const evaluationsWithStatus = evaluations.map(e => ({
+      const evaluationsWithStatus = evaluations.map(e => { const g = gradableQuestions(e); return {
         id: e.id,
         evaluationNumber: e.evaluationNumber,
+        evaluationFunction: e.evaluationFunction ?? null,
         title: e.title,
         releaseDay: e.releaseDay,
         releaseWeek: e.releaseWeek,
-        hasQuestions: !!e.questionsJson,
-        totalQuestions: e.totalQuestions,
-        generatedAt: e.generatedAt
-      }));
+        hasQuestions: g !== null,
+        totalQuestions: g?.length ?? null,
+        generatedAt: e.generatedAt,
+        aprobada: aprobadas.has(e.id),
+      }; });
 
       res.json(evaluationsWithStatus);
     } catch (error) {
@@ -1614,7 +2933,7 @@ export async function registerRoutes(
   // ===== TEXTBOOK CONFIGURATION ENDPOINTS =====
   
   // List PDF files from a Google Drive folder
-  app.get("/api/drive/folder/:folderId/pdfs", async (req, res) => {
+  app.get("/api/drive/folder/:folderId/pdfs", isAdmin, async (req: any, res) => {
     try {
       const { folderId } = req.params;
       const { listPDFsFromFolder, extractPageRangeFromFilename } = await import("./googleDrive");
@@ -1656,7 +2975,7 @@ export async function registerRoutes(
   });
   
   // Get all textbook configs
-  app.get("/api/textbooks", async (req, res) => {
+  app.get("/api/textbooks", requireSession, async (req: any, res) => {
     try {
       const textbooks = await storage.getAllTextbookConfigs();
       res.json(textbooks);
@@ -1667,7 +2986,7 @@ export async function registerRoutes(
   });
 
   // Get textbook config for a specific subject
-  app.get("/api/textbooks/subject/:subjectId", async (req, res) => {
+  app.get("/api/textbooks/subject/:subjectId", requireSession, async (req: any, res) => {
     try {
       const textbook = await storage.getTextbookConfigBySubject(req.params.subjectId);
       if (!textbook) {
@@ -1684,6 +3003,7 @@ export async function registerRoutes(
   app.get("/api/textbooks/module/:levelSubjectId/:moduleNumber", async (req, res) => {
     try {
       const { levelSubjectId, moduleNumber } = req.params;
+      if (!(await readerFor(req, res, levelSubjectId))) return;
       
       // Get the level-subject to find the subject
       const levelSubject = await storage.getLevelSubjectById(levelSubjectId);
@@ -1819,6 +3139,10 @@ export async function registerRoutes(
   app.post("/api/reservations", uploadAttachment.single("attachment"), async (req, res) => {
     try {
       const body: Record<string, unknown> = { ...req.body };
+      // Los campos de pago solo los escribe el servidor (create-payment y el webhook de Flow).
+      // Si el cliente pudiera fijarlos, marcaría una reserva como pagada o tomaría el flowOrder
+      // de un pago ajeno y el webhook confirmaría (y matricularía) su reserva.
+      for (const campo of ["paymentStatus", "flowOrder", "flowToken", "paymentDate", "paymentAmount", "status"]) delete body[campo];
       if (req.file) {
         body.attachmentName = req.file.originalname;
         body.attachmentMimeType = req.file.mimetype;
@@ -2126,30 +3450,62 @@ export async function registerRoutes(
   // Gemini Copilots Routes
   // ============================================
 
-  // POST: Send chat message to Gemini
-  app.post("/api/academic-copilot/chat", async (req, res) => {
+  // M-R08 (C19): Copiloto IA desactivado por defecto durante el piloto (`ENABLE_AI_COPILOT=false`).
+  const aiCopilotHabilitado = () =>
+    process.env.ENABLE_AI_COPILOT === "true" || process.env.ENABLE_AI_COPILOT === "1";
+
+  // POST: copiloto académico (IA Barkley). Política en shared/iaPolicy.ts.
+  // ponytail: límite de frecuencia en memoria = por instancia (cada lambda serverless tiene el suyo);
+  // pasar a Redis/Upstash si se necesita un tope global.
+  const copilotRate = new Map<string, number[]>();
+  app.post("/api/academic-copilot/chat", async (req: any, res) => {
     try {
-      const { message, conversationHistory } = req.body;
-      
-      if (!message) {
-        return res.status(400).json({ message: "Message is required" });
+      if (!aiCopilotHabilitado()) {
+        return res.status(403).json({ message: "El copiloto IA está desactivado en este entorno (C19)." });
+      }
+      const userId = currentUserId(req);
+      if (!userId) return res.status(401).json({ message: "Debes iniciar sesión" });
+      if (!takeRateToken(copilotRate, userId, Date.now())) {
+        return res.status(429).json({ message: "Demasiados mensajes seguidos. Espera unos minutos." });
       }
 
+      const { message, conversationHistory, evaluationId } = req.body ?? {};
+      // Evaluaciones abiertas: sus preguntas no pueden salir hacia el proveedor. El servidor las
+      // determina (openEvaluationsForStudent); evaluationId del cliente solo agrega, nunca quita.
+      const bloqueadas = await openEvaluationsForStudent(db, userId, new Date());
+      if (typeof evaluationId === "string" && evaluationId && !bloqueadas.some((e) => e.id === evaluationId)) {
+        const evaluation = await storage.getModuleEvaluationById(evaluationId);
+        if (evaluation) bloqueadas.push(evaluation);
+      }
+      // questionsJson tal cual (aunque esté bloqueada por clave inválida) o el HTML convertido.
+      const textos = bloqueadas.flatMap((e) => evaluationQuestionTexts(e.questionsJson ?? JSON.stringify(gradableQuestions(e) ?? [])));
+      const evaluationQuestions: string[] | null = textos.length ? textos : null;
+      // Tramo desde el perfil en servidor (no desde el cliente); sin nivel, tono intermedio.
+      const profile = await storage.getUserProfile(userId);
+
+      const plan = planCopilotTurn({
+        message, history: conversationHistory, track: trackForLevel(profile?.levelId), evaluationQuestions,
+        // El bloqueo por texto cubre todas las abiertas; el modo estricto, solo el cuestionario en pantalla.
+        evaluationInProgress: typeof evaluationId === "string" && evaluationId !== "",
+      });
+      if (plan.kind === "invalid") return res.status(400).json({ message: "Message is required" });
+      if (plan.kind === "reply") return res.json({ response: plan.response, notice: plan.reason });
+
       const { sendChatMessage } = await import('./geminiChat');
-      const response = await sendChatMessage(message, conversationHistory || []);
-      
+      const response = await sendChatMessage(plan.systemPrompt, plan.message, plan.history);
       res.json({ response });
     } catch (error) {
-      console.error("Error in chat:", error);
-      res.status(500).json({ 
-        message: error instanceof Error ? error.message : "Failed to process chat message" 
-      });
+      console.error("Error in chat:", error instanceof Error ? error.message : "desconocido");
+      res.status(500).json({ message: "No se pudo procesar el mensaje. Intenta nuevamente." });
     }
   });
 
   // GET: Get all copilots
-  app.get("/api/gemini-copilots", async (req, res) => {
+  app.get("/api/gemini-copilots", requireSession, async (req: any, res) => {
     try {
+      if (!aiCopilotHabilitado()) {
+        return res.status(403).json({ message: "El copiloto IA está desactivado en este entorno (C19)." });
+      }
       const copilots = await storage.getAllGeminiCopilots();
       res.json(copilots);
     } catch (error) {
@@ -2159,8 +3515,11 @@ export async function registerRoutes(
   });
 
   // GET: Get copilot by level ID
-  app.get("/api/gemini-copilots/by-level/:levelId", async (req, res) => {
+  app.get("/api/gemini-copilots/by-level/:levelId", requireSession, async (req: any, res) => {
     try {
+      if (!aiCopilotHabilitado()) {
+        return res.status(403).json({ message: "El copiloto IA está desactivado en este entorno (C19)." });
+      }
       const copilot = await storage.getGeminiCopilotByLevel(req.params.levelId);
       if (!copilot) {
         return res.status(404).json({ message: "No copilot found for this level" });
@@ -2173,8 +3532,11 @@ export async function registerRoutes(
   });
 
   // GET: Get copilot by ID
-  app.get("/api/gemini-copilots/:id", async (req, res) => {
+  app.get("/api/gemini-copilots/:id", requireSession, async (req: any, res) => {
     try {
+      if (!aiCopilotHabilitado()) {
+        return res.status(403).json({ message: "El copiloto IA está desactivado en este entorno (C19)." });
+      }
       const copilot = await storage.getGeminiCopilotById(req.params.id);
       if (!copilot) {
         return res.status(404).json({ message: "Copilot not found" });
@@ -2339,7 +3701,7 @@ export async function registerRoutes(
   registerSalesChatRoutes(app);
 
   // Register Flow.cl payment routes
-  registerFlowRoutes(app);
+  registerFlowRoutes(app, { isAdmin });
 
   return httpServer;
 }

@@ -1,7 +1,49 @@
 import { Express, Request, Response } from "express";
 import { db } from "./db";
-import { evaluationLinks, insertEvaluationLinkSchema } from "@shared/schema";
+import { evaluationLinks, insertEvaluationLinkSchema, userProfiles } from "@shared/schema";
 import { eq, and } from "drizzle-orm";
+import { checkModuleAccess, hasActiveEnrollment } from "./vortice";
+import { resolveCalendarConfigForLevelSubject } from "./calendarConfig";
+import { CHILE_TZ, isEvaluationAvailable, midnightIn } from "./calendarUtils";
+
+type EvaluationLink = typeof evaluationLinks.$inferSelect;
+
+// Los enlaces de evaluación (Gemini) son privados: se exige sesión; el admin real ve todos;
+// el estudiante solo los de su asignatura matriculada, de módulos abiertos y ya liberados.
+async function visibleLinks(
+  req: Request, res: Response, courseId: string, links: EvaluationLink[], moduleNumber?: number,
+): Promise<EvaluationLink[] | null> {
+  const user = (req as any).user;
+  const userId: string | undefined = user?.id || user?.claims?.sub;
+  if (!userId) { res.status(401).json({ error: "No autorizado" }); return null; }
+  const [profile] = await db.select({ role: userProfiles.role }).from(userProfiles).where(eq(userProfiles.userId, userId));
+  if (profile?.role === "admin") return links;
+  if (!(await hasActiveEnrollment(db, userId, courseId))) {
+    res.status(403).json({ error: "No tienes matrícula activa en esta asignatura" });
+    return null;
+  }
+  const now = new Date();
+  const config = await resolveCalendarConfigForLevelSubject(db, courseId, now);
+  const openModules = new Map<number, boolean>();
+  const isOpen = async (m: number) => {
+    if (!openModules.has(m)) openModules.set(m, (await checkModuleAccess(db, userId, courseId, m, now, config)).ok);
+    return openModules.get(m)!;
+  };
+  if (moduleNumber !== undefined && !(await isOpen(moduleNumber))) {
+    res.status(403).json({ error: "El módulo aún no está disponible" });
+    return null;
+  }
+  const visible: EvaluationLink[] = [];
+  for (const l of links) {
+    if (!(await isOpen(l.moduleNumber))) continue;
+    const n = l.evaluationNumber;
+    const released = l.releaseDate
+      ? l.releaseDate.getTime() <= now.getTime()
+      : n >= 1 && n <= 4 && isEvaluationAvailable(l.moduleNumber, n as 1 | 2 | 3 | 4, now, config);
+    if (released) visible.push(l);
+  }
+  return visible;
+}
 
 export function registerEvaluationLinksRoutes(app: Express) {
   
@@ -27,7 +69,9 @@ export function registerEvaluationLinksRoutes(app: Express) {
         )
         .orderBy(evaluationLinks.evaluationNumber);
 
-      return res.json(links);
+      const visible = await visibleLinks(req, res, courseId.toString(), links, moduleNumber);
+      if (!visible) return;
+      return res.json(visible);
     } catch (error: any) {
       console.error("Error fetching evaluation links:", error);
       return res.status(500).json({ error: "Error al obtener links" });
@@ -36,7 +80,6 @@ export function registerEvaluationLinksRoutes(app: Express) {
 
   // Helper function to calculate release dates
   function calculateReleaseDate(moduleNumber: number, evaluationNumber: number): Date {
-    const programStartDate = new Date(2026, 2, 9); // Monday, March 9, 2026
     const moduleDurationWeeks = 2;
     
     // Calculate module start (accounting for eval weeks after modules 7 and 15)
@@ -44,23 +87,10 @@ export function registerEvaluationLinksRoutes(app: Express) {
     if (moduleNumber > 7) weeksOffset += 1; // Add eval week after module 7
     if (moduleNumber > 15) weeksOffset += 1; // Add eval week after module 15
     
-    const moduleStart = new Date(programStartDate);
-    moduleStart.setDate(moduleStart.getDate() + (weeksOffset * 7));
-    
-    // Calculate specific evaluation date
-    if (evaluationNumber === 1) {
-      // Week 1 Wednesday (day 2 of module)
-      return new Date(moduleStart.getTime() + (2 * 24 * 60 * 60 * 1000));
-    } else if (evaluationNumber === 2) {
-      // Week 1 Friday (day 4 of module)
-      return new Date(moduleStart.getTime() + (4 * 24 * 60 * 60 * 1000));
-    } else if (evaluationNumber === 3) {
-      // Week 2 Wednesday (day 9 of module)
-      return new Date(moduleStart.getTime() + (9 * 24 * 60 * 60 * 1000));
-    } else {
-      // Week 2 Friday (day 11 of module)
-      return new Date(moduleStart.getTime() + (11 * 24 * 60 * 60 * 1000));
-    }
+    // Semana 1 miércoles y viernes (días 2 y 4 del módulo), semana 2 miércoles y viernes (9 y 11).
+    const dia = [2, 4, 9][evaluationNumber - 1] ?? 11;
+    // Fecha civil del programa (inicio lunes 9 de marzo de 2026), a medianoche de Chile.
+    return midnightIn(CHILE_TZ, new Date(Date.UTC(2026, 2, 9 + weeksOffset * 7 + dia)).toISOString().slice(0, 10));
   }
 
   // POST: Guardar múltiples links de evaluación
@@ -132,7 +162,9 @@ export function registerEvaluationLinksRoutes(app: Express) {
         .from(evaluationLinks)
         .where(eq(evaluationLinks.courseId, courseId as string));
 
-      return res.json(links);
+      const visible = await visibleLinks(req, res, courseId as string, links);
+      if (!visible) return;
+      return res.json(visible);
     } catch (error: any) {
       console.error("Error fetching course evaluation links:", error);
       return res.status(500).json({ error: "Error al obtener links del curso" });
