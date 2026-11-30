@@ -2,7 +2,7 @@ import {
   Bot, ClipboardCheck, DoorOpen, Gift, LayoutDashboard, Lightbulb,
   LineChart, Route, UserRound, Users,
 } from "lucide-react";
-import { PRECIOS } from "@shared/precios";
+import { PRECIOS, matriculaGratisVigente } from "@shared/precios";
 
 const CUOTAS = ["Mar", "Abr", "May", "Jun", "Jul", "Ago", "Sep"];
 
@@ -118,8 +118,14 @@ export default function BloqueValor() {
           </div>
 
           <p className="bv-matricula">
-            <strong>MATRÍCULA GRATIS</strong>
-            <span>Matrícula {PRECIOS.matricula}, gratis para quienes se inscriban hasta el 31 de diciembre.</span>
+            {matriculaGratisVigente() ? (
+              <>
+                <strong>MATRÍCULA GRATIS</strong>
+                <span>Matrícula {PRECIOS.matricula}, gratis para quienes se inscriban hasta el 31 de diciembre.</span>
+              </>
+            ) : (
+              <strong>Matrícula {PRECIOS.matricula}</strong>
+            )}
           </p>
 
           <div className="bv-cta-caja">

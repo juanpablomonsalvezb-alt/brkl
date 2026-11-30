@@ -1,6 +1,6 @@
 // Runner unificado e idempotente de migraciones de Vórtice (M-R08).
 // Aplica en una sola operación verificada:
-// 1. Migraciones SQL protegidas `migrations/vortice/0001..0007` con registro `vortice_migraciones`.
+// 1. Migraciones SQL protegidas `migrations/vortice/0001..0008` con registro `vortice_migraciones`.
 // 2. Migraciones incrementales (`flow-brujula2`, `aula-universal`, `flow-facturas`) + tabla `universal_lessons`.
 // 3. Paridad con shared/schema.ts en bases antiguas: columnas aditivas (solo si faltan), índices únicos de
 //    `program_calendar` y reconstrucción de esa tabla solo si `level_id` sigue siendo NOT NULL.

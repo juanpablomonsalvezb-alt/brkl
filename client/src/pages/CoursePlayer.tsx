@@ -138,6 +138,7 @@ export default function CoursePlayer() {
   });
 
   const { data: calendarData, isPending: calendarPending, isError: calendarError } = useQuery<{
+    academicYear: number;
     modules: Array<{
       moduleNumber: number;
       startDate: string;
@@ -599,7 +600,7 @@ export default function CoursePlayer() {
             <div className="mb-8">
               <div className="flex items-center gap-3 mb-2">
                 <Badge className="bg-(--vx-primary)/10 text-(--vx-primary) hover:bg-(--vx-primary)/20 border-(--vx-primary)/20 px-3 py-1 text-[13px] font-bold rounded-md">{levelName}</Badge>
-                <span className="text-sm text-(--vx-muted) font-medium">Programa 2026</span>
+                {calendarData?.academicYear && <span className="text-sm text-(--vx-muted) font-medium">Programa {calendarData.academicYear}</span>}
               </div>
               <h1 className="text-4xl font-serif font-bold text-(--vx-ink) tracking-tight">{subjectLabel}</h1>
             </div>

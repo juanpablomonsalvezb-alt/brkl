@@ -76,3 +76,26 @@ export function aplicarPrecios(texto: string): string {
 export function marcadoresDesconocidos(texto: string): string[] {
   return [...texto.matchAll(MARCADOR)].map((m) => m[1]).filter((c) => !(c in MARCADORES));
 }
+
+// Matrícula gratis para quienes se inscriban hasta el 31 de diciembre de 2026 (hora de Chile). Vence sola.
+export const FIN_MATRICULA_GRATIS = Date.parse("2027-01-01T00:00:00-03:00");
+
+export const matriculaGratisVigente = (ahora = Date.now()): boolean => ahora < FIN_MATRICULA_GRATIS;
+
+// Textos estáticos (snapshots, llms.txt, blog): qué dice cada frase una vez vencido el plazo.
+// Reemplazo con función: el precio lleva "$".
+const FRASES_VENCIDAS: ReadonlyArray<readonly [RegExp, string]> = [
+  [/<strong>MATRÍCULA GRATIS<\/strong><span>[^<]*<\/span>/g, `<strong>Matrícula ${PRECIOS.matricula}</strong>`],
+  [/ \(gratis hasta el 31 de diciembre\)/g, ""],
+  [/, gratis para quienes se inscriban hasta el 31 de diciembre/g, ""],
+  // Reembolso: se conserva el derecho de quien se inscribió dentro del plazo.
+  [/, gratis si se inscriben hasta el 31 de diciembre del 2026\./g, ". Quienes se inscribieron hasta el 31 de diciembre de 2026 no pagan matrícula."],
+  [/ — gratis si te inscribes hasta el 31 de diciembre/g, ""],
+  [/Sin matrícula si postulas hasta el 31 de diciembre/g, `Matrícula ${PRECIOS.matricula}`],
+  [/(?:🎁 )?Matrícula gratis si postulas hasta el 31 de diciembre/g, `Matrícula ${PRECIOS.matricula}`],
+];
+
+export function vencerMatriculaGratis(texto: string, ahora = Date.now()): string {
+  if (matriculaGratisVigente(ahora)) return texto;
+  return FRASES_VENCIDAS.reduce((t, [frase, nueva]) => t.replace(frase, () => nueva), texto);
+}

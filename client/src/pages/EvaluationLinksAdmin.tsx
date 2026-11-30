@@ -11,6 +11,7 @@ import { Link, Save, ExternalLink, CheckCircle, AlertCircle, Loader2, Calendar, 
 import { useToast } from "@/hooks/use-toast";
 import { format } from "date-fns";
 import { es } from "date-fns/locale";
+import { diaLiberacion } from "@shared/fechaLiberacion";
 
 interface EvaluationLink {
   id?: string;
@@ -115,33 +116,10 @@ export default function EvaluationLinksAdmin() {
     }
   }, [existingLinks]);
 
-  // Helper functions for date calculations
+  // Fecha civil del programa, mostrada como el mismo día en la zona del navegador.
   const getEvaluationReleaseDate = (moduleNumber: number, evaluationNumber: number): Date => {
-    const programStartDate = new Date(2026, 2, 9); // Monday, March 9, 2026
-    const moduleDurationWeeks = 2;
-    
-    // Calculate module start (accounting for eval weeks after modules 7 and 15)
-    let weeksOffset = (moduleNumber - 1) * moduleDurationWeeks;
-    if (moduleNumber > 7) weeksOffset += 1; // Add eval week after module 7
-    if (moduleNumber > 15) weeksOffset += 1; // Add eval week after module 15
-    
-    const moduleStart = new Date(programStartDate);
-    moduleStart.setDate(moduleStart.getDate() + (weeksOffset * 7));
-    
-    // Calculate specific evaluation date
-    if (evaluationNumber === 1) {
-      // Week 1 Wednesday (day 2 of module)
-      return new Date(moduleStart.getTime() + (2 * 24 * 60 * 60 * 1000));
-    } else if (evaluationNumber === 2) {
-      // Week 1 Friday (day 4 of module)
-      return new Date(moduleStart.getTime() + (4 * 24 * 60 * 60 * 1000));
-    } else if (evaluationNumber === 3) {
-      // Week 2 Wednesday (day 9 of module)
-      return new Date(moduleStart.getTime() + (9 * 24 * 60 * 60 * 1000));
-    } else {
-      // Week 2 Friday (day 11 of module)
-      return new Date(moduleStart.getTime() + (11 * 24 * 60 * 60 * 1000));
-    }
+    const [y, m, d] = diaLiberacion(moduleNumber, evaluationNumber).split("-").map(Number);
+    return new Date(y, m - 1, d);
   };
 
   const formatReleaseDate = (date: Date): string => {

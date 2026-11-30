@@ -11,7 +11,7 @@
  * panel "Cuatro pilares" con bloque de color sólido + foto, fact-boxes negros con
  * glifo grande de color, programa highlights, footer navy con formas orgánicas.
  */
-import { PRECIOS } from "@shared/precios";
+import { PRECIOS, matriculaGratisVigente } from "@shared/precios";
 import BloqueValor from "@/components/BloqueValor";
 import { useState, useEffect, useRef, lazy, Suspense } from "react";
 import {
@@ -416,7 +416,7 @@ function InscripcionForm() {
     setSt("loading"); setErr("");
     try {
       const res = await fetch("/api/waitlist", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ email, name: name||undefined, levelInterest: level||undefined, learningProfileInterest: learningProfile||undefined, cohortYear: "2027" }) });
-      const d = await res.json();
+      const d = await res.json().catch(() => ({}));
       if (!res.ok) { setErr(d.message||"Error"); setSt("error"); return; }
       setSt(d.alreadySubscribed ? "duplicate" : "success");
       medir("envia_formulario");
@@ -1317,7 +1317,7 @@ export default function Home() {
           <div style={{ position: "relative" }}>
             <div style={{ position: "absolute", left: 21, top: 8, bottom: 8, width: 2, background: "#e3e8ef" }} className="hidden md:block" />
             {[
-              { fecha: "Ahora", titulo: "Reserva tu cupo", texto: `Sin pago hoy. Solo completas tus datos y aseguras el lugar. Matrícula ${PRECIOS.matricula} — gratis si te inscribes hasta el 31 de diciembre.` },
+              { fecha: "Ahora", titulo: "Reserva tu cupo", texto: `Sin pago hoy. Solo completas tus datos y aseguras el lugar. Matrícula ${PRECIOS.matricula}${matriculaGratisVigente() ? " — gratis si te inscribes hasta el 31 de diciembre" : ""}.` },
               { fecha: "Enero 2027", titulo: "Primer pago", texto: `Confirmas tu plan (en cuotas o anual con ${PRECIOS.descuentoAnual} dcto) y activas la cuenta. El arancel se paga a partir de enero 2027.` },
               { fecha: "Marzo 2027", titulo: "Inicio del año de preparación", texto: "Acceso completo a la plataforma: video, pódcast, tutor y asesor." },
               { fecha: "Marzo – octubre", texto: "8 meses de avance a tu ritmo con Aprendizaje por Dominio, acompañado por tu tutor y monitoreado por tu asesor.", titulo: "Año lectivo" },

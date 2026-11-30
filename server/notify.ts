@@ -1,5 +1,7 @@
 // Aviso por correo cuando alguien completa un formulario del sitio (inscripción o reserva).
 // No bloquea la respuesta al usuario: se dispara y se ignoran errores de envío.
+import { matriculaGratisVigente } from "../shared/precios";
+
 const esc = (v: string) => v.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 
 export async function notifyByEmail(subject: string, rows: Record<string, string | undefined>): Promise<boolean> {
@@ -58,7 +60,7 @@ export async function notifyByEmail(subject: string, rows: Record<string, string
 export async function sendConfirmationEmail(to: string, name: string) {
   const apiKey = process.env.RESEND_API_KEY?.trim();
   if (!apiKey || !to) return;
-  const matriculaGratis = Date.now() < Date.parse("2027-01-01T00:00:00-03:00");
+  const matriculaGratis = matriculaGratisVigente();
 
   const html = `
     <div style="font-family: sans-serif; max-width: 600px; margin: 0 auto; color: #3a3a3a; line-height: 1.6;">

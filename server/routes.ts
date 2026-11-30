@@ -75,6 +75,7 @@ import {
   listStudentEvidences,
 } from "./portafolio";
 import { notifyByEmail, sendConfirmationEmail, sendLearningEmail } from "./notify";
+import { LIMITES, limitarPorIp, permitido } from "./limiteEnvios";
 import { cronAutorizado, despacharNotificaciones, guardarPreferencias, leerPreferencias } from "./notificaciones";
 import { construirMiAno } from "./miAno";
 import { HORARIO, actualizarPreferenciasSchema } from "@shared/notificaciones";
@@ -85,7 +86,7 @@ import {
 } from "./calendarUtils";
 import { ventanaIntentoDiario } from "./intentoDiarioEvaluacion";
 import {
-  resolveCalendarConfig, resolveCalendarConfigForLevelSubject, rowToCalendarInput, calendarInputToRow,
+  anioAcademico, resolveCalendarConfig, resolveCalendarConfigForLevelSubject, rowToCalendarInput, calendarInputToRow,
 } from "./calendarConfig";
 import mammoth from "mammoth";
 import multer from "multer";
@@ -352,7 +353,10 @@ export async function registerRoutes(
     }
   });
 
-  app.post("/api/waitlist", async (req, res) => {
+  // Un solo cupo por IP para los tres formularios (inscripción, consulta y reserva).
+  const limiteFormulario = limitarPorIp(dbClient, LIMITES.formulario);
+
+  app.post("/api/waitlist", limiteFormulario, async (req, res) => {
     try {
       const parsed = insertWaitlistSchema.safeParse(req.body);
       if (!parsed.success) {
@@ -389,13 +393,18 @@ export async function registerRoutes(
         }
       }
       // Hay que esperar los envíos: en Vercel la función se congela al responder.
-      const aviso = notifyByEmail(!bdDisponible ? "Nueva inscripción en Barkley (SIN GUARDAR EN LA BASE: anotar a mano)" : yaInscrito ? "Reinscripción en Barkley (correo ya registrado)" : "Nueva inscripción en Barkley", {
+      // Sin base, el aviso es el único registro: nunca se omite.
+      const [puedeAvisar, puedeConfirmar] = await Promise.all([
+        !bdDisponible || permitido(dbClient, LIMITES.aviso, parsed.data.email),
+        permitido(dbClient, LIMITES.confirmacion, parsed.data.email),
+      ]);
+      const aviso = puedeAvisar && notifyByEmail(!bdDisponible ? "Nueva inscripción en Barkley (SIN GUARDAR EN LA BASE: anotar a mano)" : yaInscrito ? "Reinscripción en Barkley (correo ya registrado)" : "Nueva inscripción en Barkley", {
         Nombre: parsed.data.name,
         Correo: parsed.data.email,
         Nivel: parsed.data.levelInterest,
         "Perfil Adaptativo": parsed.data.learningProfileInterest,
       });
-      await Promise.all([aviso, sendConfirmationEmail(parsed.data.email, parsed.data.name || "")]);
+      await Promise.all([aviso, puedeConfirmar && sendConfirmationEmail(parsed.data.email, parsed.data.name || "")]);
       if (yaInscrito) {
         return res.status(200).json({ message: "Ya estabas en la lista", alreadySubscribed: true });
       }
@@ -417,9 +426,13 @@ export async function registerRoutes(
     level: z.string().trim().max(60).optional(),
     message: z.string().trim().min(5).max(2000),
   });
-  app.post("/api/consultas", async (req, res) => {
+  app.post("/api/consultas", limiteFormulario, async (req, res) => {
     const parsed = consultaSchema.safeParse(req.body);
     if (!parsed.success) return res.status(400).json({ message: "Revisa los datos de tu consulta" });
+    // La consulta solo llega por correo: si se supera el tope se dice, no se descarta en silencio.
+    if (!(await permitido(dbClient, LIMITES.consulta, parsed.data.email))) {
+      return res.status(429).json({ message: "Ya recibimos varias consultas tuyas hoy. Escríbenos a admisiones@barkleyinstituto.cl" });
+    }
     const enviada = await notifyByEmail("Nueva CONSULTA en Barkley (no es una inscripción)", {
       Nombre: parsed.data.name,
       Correo: parsed.data.email,
@@ -1996,6 +2009,7 @@ h1{font-size:2rem;line-height:1.2}a{color:#173a83}
 
       res.json({
         levelSubjectId,
+        academicYear: anioAcademico(config),
         modules: modulesWithDetails,
         summary: getCalendarSummary(config),
       });
@@ -3136,7 +3150,7 @@ h1{font-size:2rem;line-height:1.2}a{color:#173a83}
   });
 
   // Create a new reservation (Public endpoint - no auth required)
-  app.post("/api/reservations", uploadAttachment.single("attachment"), async (req, res) => {
+  app.post("/api/reservations", limiteFormulario, uploadAttachment.single("attachment"), async (req, res) => {
     try {
       const body: Record<string, unknown> = { ...req.body };
       // Los campos de pago solo los escribe el servidor (create-payment y el webhook de Flow).
@@ -3165,7 +3179,8 @@ h1{font-size:2rem;line-height:1.2}a{color:#173a83}
       // Create reservation
       const reservation = await storage.createReservation(result.data);
 
-      await notifyByEmail("Nueva reserva/llamada en Barkley", {
+      const correo = result.data.email;
+      if (!correo || (await permitido(dbClient, LIMITES.aviso, correo))) await notifyByEmail("Nueva reserva/llamada en Barkley", {
         Nombre: result.data.fullName,
         Correo: result.data.email,
         Teléfono: result.data.phone,

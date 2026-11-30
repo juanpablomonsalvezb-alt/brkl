@@ -1,10 +1,13 @@
 // Paridad de esquema: bases con las brechas reales de "production" y "preview" quedan iguales al modelo,
 // sin perder filas, y una segunda corrida no cambia nada. Solo bases locales desechables.
 import assert from "node:assert/strict";
+import fs from "node:fs";
+import os from "node:os";
+import path from "node:path";
 import type { Client } from "@libsql/client";
 import { generateSQLiteDrizzleJson, generateSQLiteMigration } from "drizzle-kit/api";
 import * as schema from "../shared/schema";
-import { migrar, verificarDeriva } from "../server/migrar";
+import { DIR_MIGRACIONES, migrar, verificarDeriva } from "../server/migrar";
 import { aplicarMigracionesUnificadas, listarDdlPendiente } from "../server/migrarTodo";
 import { baseArchivo } from "./lib/basePrueba";
 
@@ -14,9 +17,15 @@ const tablas = async (c: Client) =>
   (await q(c, "SELECT name FROM sqlite_master WHERE type = 'table' AND name NOT LIKE 'sqlite_%' ORDER BY name")).map((r) => String(r.name));
 const foto = async (c: Client) => JSON.stringify(await q(c, "SELECT type, name, sql FROM sqlite_master ORDER BY type, name"));
 
-async function crearModelo(c: Client) {
+// Las bases reales tienen registradas 0001..0007; la 0008 la debe aplicar el runner unificado.
+const dirReal = fs.mkdtempSync(path.join(os.tmpdir(), "paridad-mig-"));
+for (const f of fs.readdirSync(DIR_MIGRACIONES).filter((f) => f < "0008")) {
+  fs.copyFileSync(path.join(DIR_MIGRACIONES, f), path.join(dirReal, f));
+}
+
+async function crearModelo(c: Client, dir?: string) {
   for (const s of ddl) await c.execute(s);
-  await migrar(c);
+  await migrar(c, dir);
 }
 
 const AGREGADAS = ["reservations.payment_amount", "user_profiles.tutor_user_id", "notification_preferences.recordatorio_inactividad",
@@ -60,7 +69,7 @@ try {
     const b = baseArchivo();
     const c = b.client;
     try {
-      await crearModelo(c);
+      await crearModelo(c, dirReal);
       await c.execute("DROP TABLE flow_subscription_invoices");
       for (const [t, cols] of Object.entries(brechas)) for (const col of cols) await c.execute(`ALTER TABLE ${t} DROP COLUMN ${col}`);
       if (entorno === "production") {
@@ -149,5 +158,6 @@ try {
   }
 } finally {
   await modelo.cerrar();
+  fs.rmSync(dirReal, { recursive: true, force: true });
 }
 console.log("paridad-esquema: ok");
