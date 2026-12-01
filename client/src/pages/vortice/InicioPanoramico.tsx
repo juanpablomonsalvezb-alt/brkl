@@ -6,6 +6,7 @@ import { Skeleton } from "@/components/ui/skeleton";
 import StateBlock from "@/components/vortice/StateBlock";
 import type { VorticeOverview } from "@shared/vortice";
 import type { useInicioDatos } from "./useInicioDatos";
+import { saludoEstudiante } from "./saludo";
 import "./inicio.css";
 
 type Asignatura = VorticeOverview["subjects"][number];
@@ -54,7 +55,7 @@ export function InicioPanoramico({ datos, nombre, linkSiguiente, aEvaluacion, re
           />
         )}
         <div className="ini-saludo">
-          <h1 id="ini-saludo" className="ini-hola">{nombre ? `Hola, ${nombre}` : "Hola"}. Tu siguiente paso</h1>
+          <h1 id="ini-saludo" className="ini-hola">{saludoEstudiante(new Date().getHours(), nombre)}. Tu siguiente paso</h1>
           {datos.overview.isLoading ? (
             <div aria-busy="true"><Skeleton className="h-32 w-80 max-w-full rounded-2xl bg-white/20" /></div>
           ) : datos.overview.isError ? (

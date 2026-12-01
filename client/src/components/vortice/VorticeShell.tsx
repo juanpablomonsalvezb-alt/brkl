@@ -20,9 +20,10 @@ import {
   SheetContent,
   SheetHeader,
   SheetTitle,
+  SheetTrigger,
 } from "@/components/ui/sheet";
 import { PreferenciasLectura } from "@/pages/vortice/PreferenciasLectura";
-import { BARRA_ESTUDIANTE, NAV_ESTUDIANTE, NAV_FAMILIA, type ItemNav } from "./navegacion";
+import { BARRA_ESTUDIANTE, GRUPOS_NAVEGACION_ESTUDIANTE, NAV_ESTUDIANTE, NAV_FAMILIA, type ItemNav } from "./navegacion";
 
 interface VorticeShellProps {
   variante: "estudiante" | "familia";
@@ -56,15 +57,13 @@ function EnlaceNav({
   item,
   activo,
   alNavegar,
-  texto,
 }: {
   item: ItemNav;
   activo: boolean;
   alNavegar?: () => void;
-  texto?: string;
 }) {
   const Icono = ICONOS_NAV[item.id];
-  const contenido = <><Icono aria-hidden="true" size={20} /><span>{texto ?? item.texto}</span></>;
+  const contenido = <><Icono aria-hidden="true" size={20} /><span>{item.texto}</span></>;
   const props = {
     className: "vx-enlace-nav",
     "aria-current": activo ? "page" as const : undefined,
@@ -74,6 +73,51 @@ function EnlaceNav({
   return item.href.includes("#")
     ? <a href={item.href} {...props}>{contenido}</a>
     : <Link href={item.href} {...props}>{contenido}</Link>;
+}
+
+export function VorticeNavegacionMovil({ variante, activo, salirHref }: Pick<VorticeShellProps, "variante" | "activo" | "salirHref">) {
+  const [masAbierto, setMasAbierto] = useState(false);
+  const esEstudiante = variante === "estudiante";
+  const items = esEstudiante ? NAV_ESTUDIANTE : NAV_FAMILIA;
+  const itemsBarra = esEstudiante ? items.filter(({ id }) => BARRA_ESTUDIANTE.includes(id)) : items;
+  const itemsMas = esEstudiante ? items.filter(({ id }) => !BARRA_ESTUDIANTE.includes(id)) : [];
+  const enlaceMas = (item: ItemNav) => (
+    <EnlaceNav key={item.id} item={item} activo={item.id === activo} alNavegar={() => setMasAbierto(false)} />
+  );
+  return (
+    <Sheet open={masAbierto} onOpenChange={setMasAbierto}>
+      <nav className="vx-barra no-print" aria-label="Secciones" data-variante={variante}>
+        {itemsBarra.map((item) => <EnlaceNav key={item.id} item={item} activo={item.id === activo} />)}
+        <SheetTrigger asChild>
+          <button className="vx-enlace-nav" type="button" aria-current={itemsMas.some((item) => item.id === activo) ? "page" : undefined}>
+            <MoreHorizontal aria-hidden="true" size={20} />
+            <span>Más</span>
+          </button>
+        </SheetTrigger>
+      </nav>
+
+      <SheetContent side="bottom" className="vx-editorial vx-hoja-mas" data-variante={variante} aria-describedby={undefined}>
+        <SheetHeader>
+          <SheetTitle>Más</SheetTitle>
+        </SheetHeader>
+        <nav className="vx-hoja-mas-nav" aria-label="Más secciones">
+          {esEstudiante ? GRUPOS_NAVEGACION_ESTUDIANTE.map(({ titulo, secciones }) => (
+            <section className="vx-mas-grupo" key={titulo}>
+              <h3>{titulo}</h3>
+              <div>{itemsMas.filter(({ id }) => secciones.includes(id)).map(enlaceMas)}</div>
+            </section>
+          )) : itemsMas.map(enlaceMas)}
+          {salirHref && (
+            <a className="vx-enlace-nav" href={salirHref} onClick={() => setMasAbierto(false)}>
+              <LogOut aria-hidden="true" size={20} />
+              <span>Salir</span>
+            </a>
+          )}
+        </nav>
+        {esEstudiante && <PreferenciasLectura />}
+      </SheetContent>
+    </Sheet>
+  );
 }
 
 export function VorticeShell({
@@ -87,19 +131,14 @@ export function VorticeShell({
   flotante,
   children,
 }: VorticeShellProps) {
-  const [masAbierto, setMasAbierto] = useState(false);
   const [cuentaAbierta, setCuentaAbierta] = useState(false);
   const esEstudiante = variante === "estudiante";
   const items = esEstudiante ? NAV_ESTUDIANTE : NAV_FAMILIA;
-  const idsBarra = esEstudiante ? BARRA_ESTUDIANTE : items.map(({ id }) => id);
-  const itemsBarra = items.filter(({ id }) => idsBarra.includes(id));
-  const itemsMas = items.filter(({ id }) => !idsBarra.includes(id));
   const raiz = claseRaiz
     ? claseRaiz.split(/\s+/).includes("vx") ? claseRaiz : `vx ${claseRaiz}`
     : "vx";
   const inicial = nombre?.trim().charAt(0).toLocaleUpperCase() || (esEstudiante ? "E" : "A");
   const hrefMarca = esEstudiante ? "/vortice" : "/familia";
-  const visibleEnBarra = new Set(idsBarra);
 
   return (
     <div className={flotante ? `${raiz} vx-flotante` : raiz} data-tramo={tramo ?? undefined}>
@@ -144,54 +183,8 @@ export function VorticeShell({
         </div>
       </aside>
 
-      <nav className="vx-barra" aria-label="Secciones" data-variante={variante}>
-        {itemsBarra.map((item) => (
-          <EnlaceNav
-            key={item.id}
-            item={item}
-            activo={item.id === activo}
-            texto={esEstudiante && item.id === "semana" ? "Semana" : item.texto}
-          />
-        ))}
-        <button
-          className="vx-enlace-nav"
-          type="button"
-          aria-expanded={masAbierto}
-          aria-haspopup="dialog"
-          aria-current={!visibleEnBarra.has(activo) ? "page" : undefined}
-          onClick={() => setMasAbierto(true)}
-        >
-          <MoreHorizontal aria-hidden="true" size={20} />
-          <span>Más</span>
-        </button>
-      </nav>
-
+      <VorticeNavegacionMovil variante={variante} activo={activo} salirHref={salirHref} />
       <main id="contenido" tabIndex={-1} className="vx-main">{children}</main>
-
-      <Sheet open={masAbierto} onOpenChange={setMasAbierto}>
-        <SheetContent side="bottom" className="vx-editorial vx-hoja-mas">
-          <SheetHeader>
-            <SheetTitle>Más</SheetTitle>
-          </SheetHeader>
-          <nav className="vx-hoja-mas-nav" aria-label="Más secciones">
-            {itemsMas.map((item) => (
-              <EnlaceNav
-                key={item.id}
-                item={item}
-                activo={item.id === activo}
-                alNavegar={() => setMasAbierto(false)}
-              />
-            ))}
-            {salirHref && (
-              <a className="vx-enlace-nav" href={salirHref} onClick={() => setMasAbierto(false)}>
-                <LogOut aria-hidden="true" size={20} />
-                <span>Salir</span>
-              </a>
-            )}
-          </nav>
-          {esEstudiante && <PreferenciasLectura />}
-        </SheetContent>
-      </Sheet>
     </div>
   );
 }

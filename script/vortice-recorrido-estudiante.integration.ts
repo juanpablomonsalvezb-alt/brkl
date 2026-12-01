@@ -393,6 +393,52 @@ try {
   await espera(p, "Comprobación de autonomía").catch(() => {});
   log("8 desborde movil:", await p.evaluate(() => document.documentElement.scrollWidth > window.innerWidth));
   await shot(p, "08-movil");
+  await p.goto(`${base}/vortice`, { waitUntil: "domcontentloaded" });
+  const barra = '.vx-barra[data-variante="estudiante"]';
+  const mas = `${barra} button`;
+  const panelMas = '.vx-hoja-mas[data-variante="estudiante"]';
+  await p.waitForSelector(barra, { visible: true });
+  assert.match(await p.$eval("#ini-saludo", (titulo) => titulo.textContent ?? ""),
+    /^(Buenos días|Buenas tardes|Buenas noches|Ya está amaneciendo), Prueba\. Tu siguiente paso$/);
+  assert.deepEqual(await p.$$eval(`${barra} .vx-enlace-nav`, (items) => items.map((item) => item.textContent?.trim())),
+    ["Inicio", "Aula", "Mi semana", "Más"]);
+  await p.click(`${barra} a[href="/vortice/aula"]`);
+  await p.waitForSelector(`${barra} a[href="/vortice/aula"][aria-current="page"]`);
+  await p.click(`${barra} a[href="/vortice/semana"]`);
+  await p.waitForSelector(`${barra} a[href="/vortice/semana"][aria-current="page"]`);
+  for (const ancho of [320, 390]) {
+    await p.setViewport({ width: ancho, height: 740 });
+    await p.click(mas);
+    await p.waitForSelector(panelMas, { visible: true });
+    assert.deepEqual(await p.$$eval(`${panelMas} .vx-mas-grupo`, (grupos) => grupos.map((grupo) => ({
+      titulo: grupo.querySelector("h3")?.textContent,
+      enlaces: Array.from(grupo.querySelectorAll("a"), (enlace) => enlace.textContent?.trim()),
+    }))), [
+      { titulo: "Aprendizaje", enlaces: ["Currículo", "Lo que sé", "Portafolio"] },
+      { titulo: "Planificación", enlaces: ["Mi calendario", "Mi año"] },
+      { titulo: "Ayuda", enlaces: ["Apoyo"] },
+    ]);
+    assert.ok(await p.$eval(panelMas, (panel) => panel.scrollWidth <= panel.clientWidth && panel.getBoundingClientRect().height <= window.innerHeight * 0.75));
+    await p.keyboard.press("Escape");
+    await p.waitForSelector(panelMas, { hidden: true });
+    assert.ok(await p.$eval(mas, (boton) => boton === document.activeElement));
+  }
+  await p.click(mas);
+  const portafolio = `${panelMas} a[href="/vortice/portafolio"]`;
+  await p.waitForFunction((selector) => {
+    const enlace = document.querySelector(selector);
+    if (!enlace) return false;
+    const { x, y, width, height } = enlace.getBoundingClientRect();
+    return enlace.contains(document.elementFromPoint(x + width / 2, y + height / 2));
+  }, {}, portafolio);
+  await p.click(portafolio);
+  await p.waitForSelector(`${mas}[aria-current="page"]`);
+  await p.waitForSelector(panelMas, { hidden: true });
+  assert.equal(new URL(p.url()).pathname, "/vortice/portafolio");
+  await p.setViewport({ width: 1280, height: 900 });
+  await p.waitForSelector(barra, { hidden: true });
+  await p.waitForSelector('.vx-side a[href="/vortice/portafolio"][aria-current="page"]', { visible: true });
+  log("Navegación móvil: Inicio, Aula, Mi semana y Más; grupos, Escape, foco y Portafolio");
   // 9. Familia entra desde portada, conserva el destino OAuth y ve solo sus vínculos.
   await p.browserContext().close();
   identidad = "apoderada";

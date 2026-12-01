@@ -204,6 +204,35 @@
 .vx-hoja-mas-nav .vx-enlace-nav:hover,
 .vx-hoja-mas-nav .vx-enlace-nav[aria-current="page"] { background: var(--vx-acento-soft); color: var(--vx-primary); }
 .vx-hoja-mas > .vx-lectura { margin-top: 12px; }
+.vx-hoja-mas[data-variante="estudiante"] {
+  max-height: 74vh;
+  max-height: 74dvh;
+  overscroll-behavior: contain;
+  padding: 16px 16px calc(12px + env(safe-area-inset-bottom));
+}
+.vx-hoja-mas[data-variante="estudiante"] .vx-hoja-mas-nav { gap: 10px; margin-top: 10px; }
+.vx-mas-grupo h3 {
+  margin: 0 0 4px;
+  color: var(--vx-ink-soft);
+  font-size: 13px;
+  font-weight: 700;
+}
+.vx-mas-grupo > div { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4px; }
+.vx-mas-grupo .vx-enlace-nav {
+  gap: 8px;
+  min-height: 44px;
+  padding: 4px 8px;
+  border: 0;
+  border-radius: 10px;
+  font-size: 14px;
+  line-height: 1.2;
+}
+.vx-mas-grupo .vx-enlace-nav svg { flex: none; width: 18px; height: 18px; }
+.vx-mas-grupo .vx-enlace-nav[aria-current="page"] { font-weight: 700; }
+.vx-hoja-mas :focus-visible { outline: 2px solid var(--vx-primary); outline-offset: -2px; }
+@media (max-width: 359px) {
+  .vx-mas-grupo > div { grid-template-columns: minmax(0, 1fr); }
+}
 
 .vx-cta {
   display: inline-flex; align-items: center; justify-content: center; gap: 8px;
@@ -480,12 +509,11 @@
     inset: auto 0 0;
     z-index: 30;
     display: grid;
-    grid-template-columns: repeat(5, minmax(0, 1fr));
+    grid-template-columns: repeat(4, minmax(0, 1fr));
     background: var(--vx-card);
     border-top: 1px solid var(--vx-line);
     padding-bottom: env(safe-area-inset-bottom);
   }
-  .vx-barra[data-variante="familia"] { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   .vx-barra .vx-enlace-nav {
     display: grid;
     grid-template-rows: 20px auto;
@@ -505,8 +533,15 @@
   }
   .vx-barra .vx-enlace-nav span { max-width: 100%; text-align: center; overflow-wrap: anywhere; }
   .vx-barra .vx-enlace-nav[aria-current="page"] { color: var(--vx-primary); }
+  .vx-barra[data-variante="estudiante"] { gap: 4px; padding-inline: 8px; padding-top: 4px; }
+  .vx-barra[data-variante="estudiante"] .vx-enlace-nav { border-radius: 12px; }
+  .vx-barra[data-variante="estudiante"] .vx-enlace-nav[aria-current="page"] {
+    background: var(--vx-primary-soft);
+    font-weight: 700;
+  }
   .vx-barra .vx-enlace-nav svg { width: 20px; height: 20px; }
   .vx-main { padding-bottom: calc(88px + env(safe-area-inset-bottom)); }
+  .vx-aula-con-barra { padding-bottom: calc(72px + env(safe-area-inset-bottom)); }
 }
 
 @media (min-width: 1024px) {
