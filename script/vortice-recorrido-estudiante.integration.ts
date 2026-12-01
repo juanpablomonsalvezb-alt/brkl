@@ -424,8 +424,14 @@ try {
     assert.ok(await p.$eval(mas, (boton) => boton === document.activeElement));
   }
   await p.click(mas);
-  await p.waitForSelector(`${panelMas} a[href="/vortice/portafolio"]`, { visible: true });
-  await p.click(`${panelMas} a[href="/vortice/portafolio"]`);
+  const portafolio = `${panelMas} a[href="/vortice/portafolio"]`;
+  await p.waitForFunction((selector) => {
+    const enlace = document.querySelector(selector);
+    if (!enlace) return false;
+    const { x, y, width, height } = enlace.getBoundingClientRect();
+    return enlace.contains(document.elementFromPoint(x + width / 2, y + height / 2));
+  }, {}, portafolio);
+  await p.click(portafolio);
   await p.waitForSelector(`${mas}[aria-current="page"]`);
   await p.waitForSelector(panelMas, { hidden: true });
   assert.equal(new URL(p.url()).pathname, "/vortice/portafolio");
