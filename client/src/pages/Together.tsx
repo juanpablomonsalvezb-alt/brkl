@@ -584,6 +584,11 @@ export default function Together() {
               <span style={{ fontWeight: 500, color: PAPER, fontSize: 13, whiteSpace: "nowrap", textShadow: "0 1px 4px rgba(0,0,0,.5)" }}>Barkley Online</span>
             </a>
             <div className="flex flex-wrap gap-2">
+              {oaId && !unido && (
+                <Link href={aulaStudyHref(oaId)} className="inline-flex items-center gap-2 rounded-full border border-white/25 bg-[#0B1526]/70 px-3 py-2 text-xs font-semibold">
+                  <ArrowLeft size={14} aria-hidden="true" /> Volver a mi lección
+                </Link>
+              )}
               {!modoSimple && <button type="button" aria-pressed={!movimiento} onClick={() => setMovimiento((activo) => !activo)}
                 className="rounded-full border border-white/25 bg-[#0B1526]/70 px-3 py-2 text-xs font-semibold">
                 Fondo quieto
@@ -815,7 +820,7 @@ export default function Together() {
                     <button type="button" className="rounded-lg border px-4 py-2 text-left" onClick={() => cerrarBloque("ayuda")}>Guardar que necesito ayuda</button>
                   </>
                 )}
-                <Link className="rounded-lg border px-4 py-2" href={aulaStudyHref(oaId)}>Volver al Aula sin guardar</Link>
+                <Link className="rounded-lg border px-4 py-2" href={aulaStudyHref(oaId)}>Volver a mi lección sin guardar</Link>
               </div>
               {errorCierre && <p role="alert">No pudimos actualizar el recordatorio en este navegador.</p>}
             </DialogContent>

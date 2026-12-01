@@ -1,7 +1,7 @@
 // Persistencia por tramo y comprobación cualitativa para el Aula Universal UDL (Bloque A).
 // Respeta el estándar universal: sin cronómetro ni porcentaje numérico en práctica/proceso,
 // con guardado idempotente por (user_id, oa_id) para pausar y retomar real.
-import { and, eq } from "drizzle-orm";
+import { and, desc, eq } from "drizzle-orm";
 import type { LibSQLDatabase } from "drizzle-orm/libsql";
 import * as schema from "@shared/schema";
 import { lessonStudyProgress, type LessonStudyProgressRow } from "@shared/schema";
@@ -68,6 +68,17 @@ export async function getProgresoLeccion(
     .from(lessonStudyProgress)
     .where(and(eq(lessonStudyProgress.userId, userId), eq(lessonStudyProgress.oaId, oaId)));
   return row ? serializeProgreso(row) : null;
+}
+
+export async function getUltimaLeccionEstudiada(db: LibSQLDatabase<typeof schema>, userId: string) {
+  const [ultima] = await db
+    .select({ oaId: lessonStudyProgress.oaId })
+    .from(lessonStudyProgress)
+    .innerJoin(schema.universalLessons, eq(schema.universalLessons.oaId, lessonStudyProgress.oaId))
+    .where(eq(lessonStudyProgress.userId, userId))
+    .orderBy(desc(lessonStudyProgress.updatedAt), lessonStudyProgress.oaId)
+    .limit(1);
+  return ultima?.oaId ?? null;
 }
 
 export async function saveProgresoLeccion(

@@ -129,10 +129,12 @@ try {
   await p.goto(`${base}/vortice`, { waitUntil: "domcontentloaded" });
   await espera(p, "Iniciar sesión");
   assert.deepEqual([await estado(p, "/api/vortice/aula/piloto"), await estado(p, "/api/admin/vortice/institucional/resumen")], [401, 401]);
+  assert.equal(await estado(p, "/api/vortice/aula/retomar"), 401);
 
   // 2. Alumno sin matrícula, luego matriculado
   await login(p, "alumno");
   assert.equal(await estado(p, "/api/vortice/aula/piloto"), 403);
+  assert.equal(await estado(p, "/api/vortice/aula/retomar"), 403);
   await p.goto(`${base}/vortice`, { waitUntil: "domcontentloaded" });
   await espera(p, "Aún no tienes asignaturas");
   const [u] = await db.select().from(users).where(eq(users.email, "alumno@example.test"));
@@ -214,6 +216,25 @@ try {
   await db.update(schema.levelSubjects).set({ deliveryMode: "aula_universal" }).where(eq(schema.levelSubjects.id, "ls-mat-5b"));
   await p.goto(`${base}/vortice`, { waitUntil: "domcontentloaded" });
   await shot(p, "01-inicio");
+  const cuenta = 'button[aria-label^="Mi cuenta y preferencias"]';
+  for (const width of [1280, 390]) {
+    await p.setViewport({ width, height: 844 });
+    await p.waitForSelector(cuenta, { visible: true });
+    await p.click(cuenta);
+    await p.waitForSelector('[aria-label="Mi cuenta"]', { visible: true });
+    const menu = await p.$eval('[aria-label="Mi cuenta"]', (el) => {
+      const box = el.getBoundingClientRect();
+      return { width: box.width, height: box.height, right: box.right, text: el.textContent ?? "" };
+    });
+    assert.ok(menu.width <= 290 && menu.height < 240 && menu.right <= width);
+    assert.match(menu.text, /Preferencias de lectura/);
+    assert.doesNotMatch(menu.text, /Calendario|Portafolio/);
+    await p.keyboard.press("Escape");
+    await p.waitForSelector('[aria-label="Mi cuenta"]', { hidden: true });
+    assert.ok(await p.$eval(cuenta, (el) => el === document.activeElement));
+  }
+  await p.setViewport({ width: 1280, height: 900 });
+  assert.deepEqual(await p.evaluate(async () => (await fetch("/api/vortice/aula/retomar")).json()), { oaId: null });
   await clic(p, "Abrir Aula Universal");
   await espera(p, "Empezar en Aprende");
   const codigos = (await (await p.evaluate(async () => (await fetch("/api/vortice/aula/piloto")).json()) as any)).lecciones.map((l: any) => l.oaId);
@@ -258,6 +279,10 @@ try {
   await clic(p, "Salir");
   await clic(p, "Guardar que necesito ayuda");
   await espera(p, "Ver opciones de apoyo");
+  await clic(p, "Ver opciones de apoyo");
+  await clic(p, "Volver a mi lección");
+  assert.match(new URL(p.url()).pathname, /^\/vortice\/aula\/oa7$/);
+  await p.goto(`${base}/vortice/semana`, { waitUntil: "domcontentloaded" });
   await clic(p, "Retomar en Together");
   await clic(p, "Entrar a la sala");
   await clic(p, "Salir");
@@ -274,6 +299,14 @@ try {
   await clic(p, "Empezar en Aprende");
   await clic(p, "Siguiente tramo");
   await clic(p, "Mostrar paso 2");
+  for (const seccion of ["semana", "apoyo"]) {
+    await p.goto(`${base}/vortice/${seccion}`, { waitUntil: "domcontentloaded" });
+    await clic(p, "Volver a mi lección");
+    assert.equal(new URL(p.url()).pathname, "/vortice/aula/oa7");
+    await espera(p, "Retomaste donde quedaste");
+    await espera(p, "tramo 2");
+  }
+  log("Navegación: menú compacto en escritorio y móvil; Mi semana y Apoyo retoman OA 7, tramo 2");
   await p.goto(`${base}/vortice`, { waitUntil: "domcontentloaded" });
   await clic(p, "Abrir Aula Universal");
   await espera(p, "Retomaste donde quedaste");

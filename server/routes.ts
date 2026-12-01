@@ -111,6 +111,7 @@ import { etiquetaEvaluacion, obtenerEvaluacionesDeCierre } from "@shared/clasifi
 import {
   getProgresoLeccion,
   getProgresoLecciones,
+  getUltimaLeccionEstudiada,
   registrarComprobacionProceso,
   saveProgresoLeccion,
 } from "./aulaUniversal";
@@ -1198,6 +1199,18 @@ h1{font-size:2rem;line-height:1.2}a{color:#173a83}
     } catch (error) {
       console.error("Error loading Aula Universal pilot:", error);
       res.status(500).json({ message: "Failed to load Aula Universal pilot" });
+    }
+  });
+
+  app.get("/api/vortice/aula/retomar", async (req: any, res) => {
+    res.set("Cache-Control", "private, no-store");
+    try {
+      const userId = await exigirAccesoPiloto(req, res);
+      if (!userId) return;
+      res.json({ oaId: await getUltimaLeccionEstudiada(db, userId) });
+    } catch (error) {
+      console.error("Error loading last Aula Universal lesson:", error);
+      res.status(500).json({ message: "No se pudo recuperar la última lección" });
     }
   });
 
