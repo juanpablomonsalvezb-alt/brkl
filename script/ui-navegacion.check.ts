@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { existsSync, readFileSync } from "node:fs";
-import { BARRA_ESTUDIANTE, NAV_ESTUDIANTE, NAV_FAMILIA } from "../client/src/components/vortice/navegacion";
+import { BARRA_ESTUDIANTE, GRUPOS_NAVEGACION_ESTUDIANTE, NAV_ESTUDIANTE, NAV_FAMILIA } from "../client/src/components/vortice/navegacion";
 
 const app = readFileSync("client/src/App.tsx", "utf8");
 const rutas = [...app.matchAll(/<Route\s+path="([^"]+)"/g)].map(([, path]) => path);
@@ -34,7 +34,12 @@ assert.deepEqual(
   ],
   "NAV_ESTUDIANTE debe conservar los destinos y el orden definidos",
 );
-assert.deepEqual(BARRA_ESTUDIANTE, ["inicio", "aula", "saber", "semana"]);
+assert.deepEqual(BARRA_ESTUDIANTE, ["inicio", "aula", "semana"]);
+assert.deepEqual(
+  [...BARRA_ESTUDIANTE, ...GRUPOS_NAVEGACION_ESTUDIANTE.flatMap(({ secciones }) => secciones)].sort(),
+  NAV_ESTUDIANTE.map(({ id }) => id).sort(),
+  "La barra y Más deben contener cada destino del estudiante una sola vez",
+);
 
 for (const item of [...NAV_ESTUDIANTE, ...NAV_FAMILIA]) {
   const [ruta, ancla] = item.href.split("#");
@@ -46,7 +51,6 @@ for (const item of [...NAV_ESTUDIANTE, ...NAV_FAMILIA]) {
   }
 }
 
-assert.equal(BARRA_ESTUDIANTE.length, 4, "la barra de estudiante debe tener cuatro destinos");
 assert.equal(new Set(NAV_ESTUDIANTE.map(({ id }) => id)).size, NAV_ESTUDIANTE.length, "hay ids repetidos en NAV_ESTUDIANTE");
 assert.equal(new Set(NAV_FAMILIA.map(({ id }) => id)).size, NAV_FAMILIA.length, "hay ids repetidos en NAV_FAMILIA");
 assert.equal(new Set(BARRA_ESTUDIANTE).size, BARRA_ESTUDIANTE.length, "hay ids repetidos en BARRA_ESTUDIANTE");
