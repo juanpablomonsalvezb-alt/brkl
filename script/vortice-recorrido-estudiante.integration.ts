@@ -62,7 +62,7 @@ try {
   app.use(express.static(assets, { redirect: false }));
   app.use((req, res, next) => req.method === "GET" && !req.path.startsWith("/api") ? res.sendFile(path.join(assets, "index.html")) : next());
 
-  browser = await puppeteer.launch({ headless: true, args: ["--host-resolver-rules=MAP * ~NOTFOUND, EXCLUDE 127.0.0.1", "--no-proxy-server"] });
+  browser = await puppeteer.launch({ headless: true, pipe: true, args: ["--host-resolver-rules=MAP * ~NOTFOUND, EXCLUDE 127.0.0.1", "--no-proxy-server"] });
   const caps = process.env.CAPS ?? dir;
   const shot = (p: Page, n: string) => p.screenshot({ path: path.join(caps, `${n}.png`) as `${string}.png` });
   const texto = (p: Page) => p.evaluate(() => document.body.innerText);
@@ -129,10 +129,14 @@ try {
   await p.goto(`${base}/vortice`, { waitUntil: "domcontentloaded" });
   await espera(p, "Iniciar sesión");
   assert.deepEqual([await estado(p, "/api/vortice/aula/piloto"), await estado(p, "/api/admin/vortice/institucional/resumen")], [401, 401]);
+  assert.equal(await estado(p, "/api/vortice/aula/retomar"), 401);
 
   // 2. Alumno sin matrícula, luego matriculado
   await login(p, "alumno");
   assert.equal(await estado(p, "/api/vortice/aula/piloto"), 403);
+  assert.equal(await estado(p, "/api/vortice/aula/retomar"), 403);
+  await p.goto(`${base}/vortice`, { waitUntil: "domcontentloaded" });
+  await espera(p, "Aún no tienes asignaturas");
   const [u] = await db.select().from(users).where(eq(users.email, "alumno@example.test"));
   await enrollStudentInLevel(db, u.id, "5b");
   const [perfil] = await db.select().from(schema.userProfiles).where(eq(schema.userProfiles.userId, u.id));
@@ -197,18 +201,112 @@ try {
   await db.delete(schema.learningObjectives).where(eq(schema.learningObjectives.id, objetivo.id));
   await p.setViewport({ width: 1280, height: 900 });
 
+  await db.update(schema.levelSubjects).set({ deliveryMode: "legacy" }).where(eq(schema.levelSubjects.id, "ls-mat-5b"));
+  await p.goto(`${base}/vortice`, { waitUntil: "domcontentloaded" });
+  await clic(p, "Ver mis asignaturas");
+  await espera(p, "Sin contenido aún");
+  assert.equal(new URL(p.url()).hash, "#asignaturas");
+  await p.waitForFunction(() => {
+    const image = document.querySelector<HTMLImageElement>(".ini-card img");
+    return image?.complete && image.naturalWidth > 0;
+  });
+  await p.setViewport({ width: 390, height: 844 });
+  assert.ok(await p.evaluate(() => document.documentElement.scrollWidth === window.innerWidth));
+  await p.setViewport({ width: 1280, height: 900 });
+  await db.update(schema.levelSubjects).set({ deliveryMode: "aula_universal" }).where(eq(schema.levelSubjects.id, "ls-mat-5b"));
   await p.goto(`${base}/vortice`, { waitUntil: "domcontentloaded" });
   await shot(p, "01-inicio");
+  const cuenta = 'button[aria-label^="Mi cuenta y preferencias"]';
+  for (const width of [1280, 390]) {
+    await p.setViewport({ width, height: 844 });
+    await p.waitForSelector(cuenta, { visible: true });
+    await p.click(cuenta);
+    await p.waitForSelector('[aria-label="Mi cuenta"]', { visible: true });
+    const menu = await p.$eval('[aria-label="Mi cuenta"]', (el) => {
+      const box = el.getBoundingClientRect();
+      return { width: box.width, height: box.height, right: box.right, text: el.textContent ?? "" };
+    });
+    assert.ok(menu.width <= 290 && menu.height < 240 && menu.right <= width);
+    assert.match(menu.text, /Preferencias de lectura/);
+    assert.doesNotMatch(menu.text, /Calendario|Portafolio/);
+    await p.keyboard.press("Escape");
+    await p.waitForSelector('[aria-label="Mi cuenta"]', { hidden: true });
+    assert.ok(await p.$eval(cuenta, (el) => el === document.activeElement));
+  }
+  await p.setViewport({ width: 1280, height: 900 });
+  assert.deepEqual(await p.evaluate(async () => (await fetch("/api/vortice/aula/retomar")).json()), { oaId: null });
   await clic(p, "Abrir Aula Universal");
   await espera(p, "Empezar en Aprende");
   const codigos = (await (await p.evaluate(async () => (await fetch("/api/vortice/aula/piloto")).json()) as any)).lecciones.map((l: any) => l.oaId);
   log("2 url:", p.url().replace(base, ""), "objetivos:", codigos.join(","));
   await shot(p, "02-aula");
 
+  await clic(p, "Estudiar esto en Together");
+  const meta = await p.$eval<HTMLInputElement>("#together-meta", (input) => input.value);
+  assert.ok(meta.trim(), "Together recibe el título de la lección");
+  await p.locator("#together-meta").fill("Resolver los primeros tres ejercicios");
+  await clic(p, "Fondo quieto");
+  assert.equal(await p.$("video"), null);
+  await clic(p, "Entrar a la sala");
+  await espera(p, "1 conexión activa");
+  const [pulso] = await db.select().from(schema.togetherPresence);
+  assert.equal(pulso.displayName, "Anónimo");
+  assert.equal(pulso.subject, null);
+  assert.equal(await p.$eval('button[aria-label="10 minutos"]', (button) => button.getAttribute("aria-pressed")), "true");
+  await clic(p, "Empezar");
+  await espera(p, "Pausar");
+  await p.waitForFunction(() => document.querySelector('[role="timer"] text')?.textContent === "09:59");
+  await clic(p, "Modo simple");
+  await espera(p, "Resolver los primeros tres ejercicios");
+  assert.ok(!(await texto(p)).includes("conexión activa"));
+  assert.equal(await p.$('button[aria-label="10 minutos"]'), null);
+  assert.equal(await p.$("video"), null);
+  await clic(p, "Pausar");
+  const pausado = await p.$eval('[role="timer"] text', (el) => el.textContent);
+  assert.ok(pausado?.startsWith("09:"), "Activar Modo simple conserva el tiempo transcurrido");
+  await clic(p, "Modo simple");
+  await espera(p, "1 conexión activa");
+  assert.equal(await p.$eval('[role="timer"] text', (el) => el.textContent), pausado);
+  await clic(p, "Salir");
+  await clic(p, "Guardar para seguir después");
+  await espera(p, "Siguiente paso de Together");
+  await p.reload({ waitUntil: "domcontentloaded" });
+  await espera(p, "Resolver los primeros tres ejercicios");
+  await clic(p, "Retomar en Together");
+  await p.waitForFunction(() => (document.querySelector("#together-meta") as HTMLInputElement)?.value === "Resolver los primeros tres ejercicios");
+  assert.ok(!p.url().includes("ejercicios"), "La meta personal no aparece en la URL");
+  await clic(p, "Entrar a la sala");
+  await clic(p, "Salir");
+  await clic(p, "Guardar que necesito ayuda");
+  await espera(p, "Ver opciones de apoyo");
+  await clic(p, "Ver opciones de apoyo");
+  await clic(p, "Volver a mi lección");
+  assert.match(new URL(p.url()).pathname, /^\/vortice\/aula\/oa7$/);
+  await p.goto(`${base}/vortice/semana`, { waitUntil: "domcontentloaded" });
+  await clic(p, "Retomar en Together");
+  await clic(p, "Entrar a la sala");
+  await clic(p, "Salir");
+  await clic(p, "Lo terminé");
+  await espera(p, "Empezar en Aprende");
+  assert.match(new URL(p.url()).pathname, /^\/vortice\/aula\/[\w-]+$/);
+  await p.goto(`${base}/vortice/semana`, { waitUntil: "domcontentloaded" });
+  await espera(p, "Mis números");
+  assert.ok(!(await texto(p)).includes("Siguiente paso de Together"));
+  await p.goto(`${base}/vortice/aula`, { waitUntil: "domcontentloaded" });
+  log("Together: modo simple conserva la meta y el cronómetro; presencia anónima, retomar y ayuda en Mi semana");
+
   // 3. Lección: avanzar, salir, volver
   await clic(p, "Empezar en Aprende");
   await clic(p, "Siguiente tramo");
   await clic(p, "Mostrar paso 2");
+  for (const seccion of ["semana", "apoyo"]) {
+    await p.goto(`${base}/vortice/${seccion}`, { waitUntil: "domcontentloaded" });
+    await clic(p, "Volver a mi lección");
+    assert.equal(new URL(p.url()).pathname, "/vortice/aula/oa7");
+    await espera(p, "Retomaste donde quedaste");
+    await espera(p, "tramo 2");
+  }
+  log("Navegación: menú compacto en escritorio y móvil; Mi semana y Apoyo retoman OA 7, tramo 2");
   await p.goto(`${base}/vortice`, { waitUntil: "domcontentloaded" });
   await clic(p, "Abrir Aula Universal");
   await espera(p, "Retomaste donde quedaste");

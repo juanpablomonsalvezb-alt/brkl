@@ -7,6 +7,7 @@
 // - Pistas deterministas en 3 niveles (sin IA) en «Inténtalo tú».
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { Link, useRoute } from "wouter";
+import { togetherStudyHref } from "@/lib/togetherStudy";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import {
   ArrowLeft,
@@ -771,6 +772,9 @@ export default function VorticeAula() {
             <CardTitle className="vx-serif font-medium text-2xl sm:text-[1.65rem] leading-snug pt-1 text-[#141413]">
               {leccion.titulo}
             </CardTitle>
+            <Link className="vx-link self-start" href={togetherStudyHref(leccion.oaId, leccion.titulo)}>
+              Estudiar esto en Together
+            </Link>
             <div className="space-y-1.5 pt-2">
               <div className="flex items-center justify-between text-xs text-[#5E5D59]">
                 <span className="vx-mono">

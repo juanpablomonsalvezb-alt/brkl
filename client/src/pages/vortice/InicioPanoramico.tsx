@@ -35,6 +35,7 @@ export function InicioPanoramico({ datos, nombre, linkSiguiente, aEvaluacion, re
   const asignaturaAula = ov?.subjects.find((s) =>
     s.deliveryMode === "aula_universal" && (s.aulaProgreso?.total ?? 0) > 0,
   );
+  const tieneAsignaturas = !!ov?.subjects.length;
   const mapa = datos.mapa.data?.disponible ? datos.mapa.data.resumen : null;
   const bloques = datos.bloques.data?.bloques ?? [];
   const hechos = bloques.filter((b) => b.completado).length;
@@ -43,7 +44,7 @@ export function InicioPanoramico({ datos, nombre, linkSiguiente, aEvaluacion, re
 
   return (
     <div className="ini">
-      <section className="ini-hero" aria-labelledby="ini-paso">
+      <section className="ini-hero" aria-labelledby="ini-saludo">
         {ov?.track && (
           <img
             className="ini-escena" data-tramo={ov.track}
@@ -53,7 +54,7 @@ export function InicioPanoramico({ datos, nombre, linkSiguiente, aEvaluacion, re
           />
         )}
         <div className="ini-saludo">
-          <h1 className="ini-hola">{nombre ? `Hola, ${nombre}` : "Hola"}. Tu siguiente paso</h1>
+          <h1 id="ini-saludo" className="ini-hola">{nombre ? `Hola, ${nombre}` : "Hola"}. Tu siguiente paso</h1>
           {datos.overview.isLoading ? (
             <div aria-busy="true"><Skeleton className="h-32 w-80 max-w-full rounded-2xl bg-white/20" /></div>
           ) : datos.overview.isError ? (
@@ -62,25 +63,32 @@ export function InicioPanoramico({ datos, nombre, linkSiguiente, aEvaluacion, re
             <>
               <h2 id="ini-paso" className="ini-titulo">{siguiente.subjectName}</h2>
               <p className="ini-item">{siguiente.itemTitle}</p>
-              <Link className="ini-cta" href={linkSiguiente}><Play aria-hidden="true" />{aEvaluacion ? "Rendir mi evaluación" : "Continuar"}</Link>
+              <Link className="ini-cta" href={linkSiguiente}><Play aria-hidden="true" />{aEvaluacion ? "Rendir mi evaluación" : `Continuar en ${siguiente.subjectName}`}</Link>
             </>
           ) : asignaturaAula ? (
             <>
               <h2 id="ini-paso" className="ini-titulo">{asignaturaAula.subjectName}</h2>
+              <p className="ini-item">Elige una lección o retoma donde quedaste.</p>
               <Link className="ini-cta" href={hrefAsignatura(asignaturaAula)}><Play aria-hidden="true" />Abrir Aula Universal</Link>
+            </>
+          ) : tieneAsignaturas ? (
+            <>
+              <h2 id="ini-paso" className="ini-titulo ini-titulo-largo">Elige qué estudiar</h2>
+              <p className="ini-item">Abre una asignatura para revisar su contenido y tu avance.</p>
+              <a className="ini-cta" href="#asignaturas">Ver mis asignaturas</a>
             </>
           ) : (
             <>
-              <h2 id="ini-paso" className="ini-titulo ini-titulo-largo">Aún no tienes contenido asignado</h2>
-              <p className="ini-item">Cuando lo tengas, tu próximo paso aparecerá aquí.</p>
-              <a className="ini-cta" href="#asignaturas">Ver mis asignaturas</a>
+              <h2 id="ini-paso" className="ini-titulo ini-titulo-largo">Aún no tienes asignaturas</h2>
+              <p className="ini-item">Aparecerán aquí cuando estén disponibles para tu curso.</p>
             </>
           )}
         </div>
       </section>
 
       <div className="ini-cuerpo">
-        <section id="asignaturas" aria-label="Lo que estoy aprendiendo">
+        <section id="asignaturas" aria-labelledby="ini-asignaturas">
+          <h2 id="ini-asignaturas" className="ini-seccion">Mis asignaturas</h2>
           {datos.overview.isLoading ? (
             <div className="ini-grid" aria-busy="true">{[0, 1, 2, 3].map((i) => <Skeleton key={i} className="aspect-[3/4] w-full rounded-[26px] bg-white" />)}</div>
           ) : datos.overview.isError ? (
@@ -97,14 +105,20 @@ export function InicioPanoramico({ datos, nombre, linkSiguiente, aEvaluacion, re
                       <span className="ini-arte">
                         {arte ? (
                           <img src={`/images/vortice/asignaturas/${arte}-400.webp`} srcSet={`/images/vortice/asignaturas/${arte}-400.webp 400w, /images/vortice/asignaturas/${arte}-800.webp 800w`}
-                            sizes="(max-width: 900px) 45vw, 290px" width={400} height={300} alt="" aria-hidden="true" decoding="async" />
+                            sizes="(max-width: 540px) 45vw, 290px" width={400} height={300} alt="" decoding="async" loading="lazy" />
                         ) : <span className="ini-letras" aria-hidden="true">{s.subjectName.slice(0, 2)}</span>}
                       </span>
                       <span className="ini-pie">
                         <b>{s.subjectName}</b>
-                        {s.percent === null ? <small>Sin contenido aún</small> : <span className="ini-pct">{s.percent}%</span>}
                       </span>
-                      <span className="ini-barra" aria-hidden="true">{s.percent !== null && <i style={{ width: `${Math.max(s.percent, 2)}%` }} />}</span>
+                      <span className="ini-avance">
+                        {s.percent === null ? <small>Sin contenido aún</small> : (
+                          <>
+                            <span className="ini-barra" aria-hidden="true"><i style={{ width: `${s.percent}%` }} /></span>
+                            <small className="ini-pct">{s.percent}% <span className="sr-only">de avance</span></small>
+                          </>
+                        )}
+                      </span>
                     </Link>
                   </li>
                 );

@@ -114,20 +114,15 @@ export function VorticeShell({
             <PopoverTrigger asChild>
               <button type="button" className="vx-flota-yo" aria-label={`Mi cuenta y preferencias${nombre ? `, ${nombre}` : ""}`}>{inicial}</button>
             </PopoverTrigger>
-            <PopoverContent className="vx-editorial vx-cuenta" align="end" sideOffset={8} collisionPadding={12} aria-label="Mi cuenta">
+            <PopoverContent className="vx-editorial vx-cuenta" side="bottom" align="end" sideOffset={8} collisionPadding={12} aria-label="Mi cuenta">
               <b className="vx-cuenta-nombre">{nombre ?? (esEstudiante ? "Estudiante" : "Apoderado")}</b>
-              <nav className="vx-cuenta-links" aria-label="Más secciones">
-                {itemsMas.map((item) => (
-                  <EnlaceNav key={item.id} item={item} activo={item.id === activo} alNavegar={() => setCuentaAbierta(false)} />
-                ))}
-                {salirHref && (
-                  <a className="vx-enlace-nav" href={salirHref}>
-                    <LogOut aria-hidden="true" size={20} />
-                    <span>Salir</span>
-                  </a>
-                )}
-              </nav>
               {esEstudiante && <PreferenciasLectura />}
+              {salirHref && (
+                <a className="vx-cuenta-salir" href={salirHref}>
+                  <LogOut aria-hidden="true" size={18} />
+                  Salir
+                </a>
+              )}
             </PopoverContent>
           </Popover>
         </header>

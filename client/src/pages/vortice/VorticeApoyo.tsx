@@ -1,6 +1,8 @@
 import { MessageCircle } from "lucide-react";
-import { Link } from "wouter";
+import { Link, useSearch } from "wouter";
 import { VorticeShell } from "@/components/vortice/VorticeShell";
+import { VolverALeccion } from "@/components/vortice/VolverALeccion";
+import { validStudyObjective } from "@/lib/togetherStudy";
 import { AyudaTutor } from "./AyudaTutor";
 import { RobotTutor } from "./RobotTutor";
 import { SinSesion } from "./SinSesion";
@@ -9,6 +11,7 @@ import "./vortice.css";
 
 export default function VorticeApoyo() {
   const datos = useInicioDatos();
+  const oaId = new URLSearchParams(useSearch()).get("oa");
   if (!datos.sesion) return <SinSesion cargando={datos.usuario.isLoading} />;
 
   const nombre = datos.usuario.data?.firstName || datos.usuario.data?.name?.split(" ")[0] || null;
@@ -19,6 +22,7 @@ export default function VorticeApoyo() {
     <VorticeShell variante="estudiante" activo="apoyo" nombre={nombre} detalle={nivel?.name ?? "Sin curso asignado"} tramo={ov?.track} salirHref={datos.salir}>
       <div className="vx-pagina">
         <h1 className="vx-titulo">Apoyo</h1>
+        {datos.usuario.data?.id && <VolverALeccion userId={datos.usuario.data.id} oaId={validStudyObjective(oaId) ? oaId : undefined} />}
         <section className="vx-card" aria-labelledby="vx-ayuda-tutor-titulo">
           <header><h2 id="vx-ayuda-tutor-titulo">Pregúntale a tu tutor</h2></header>
           <AyudaTutor asignaturas={ov?.subjects ?? []} />
