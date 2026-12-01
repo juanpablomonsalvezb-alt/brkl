@@ -1,27 +1,16 @@
-// Guía de Estudio Integral del Módulo (lectura autónoma, índice navegable, tamaño de texto,
-// integración multimodal con el Aula e impresión / exportación a PDF limpia).
-import { useState } from "react";
-import {
-  ArrowLeft,
-  BookOpen,
-  Compass,
-  Download,
-  ExternalLink,
-  Lightbulb,
-  Printer,
-} from "lucide-react";
-import { Button } from "@/components/ui/button";
-import {
-  puertasDisponibles,
-  type LeccionUniversalPiloto,
-  type OaLeccionId,
-  type PasoLeccion,
-} from "@shared/aulaUniversal";
+// Guía de Estudio Teórica Oficial de Vórtice en Modo Libro Editorial Paginado.
+// Usa capítulos editoriales MINEDUC 2026 cuando existen (ej. OA 7 Fracciones equivalentes)
+// y formatea automáticamente cualquier lección de cualquier curso con el mismo estándar libro:
+// párrafos justificados, índice colapsable, lectura en voz alta y exportación limpia a PDF.
+import { useEffect, useMemo, useState } from "react";
+import { ArrowLeft, ArrowRight, BookOpen, Download, List, Volume2, VolumeX, X } from "lucide-react";
+import type { LeccionUniversalPiloto, OaLeccionId, PasoLeccion } from "@shared/aulaUniversal";
 import { ENRIQUECIMIENTO_MATEMATICA_M1, type EnriquecimientoGuiaOA } from "@/data/iabarkley/matematica-m1";
-import "../../pages/vortice/guia-estudio.css";
+import { LIBROS_EDITORIALES_POR_OA, type PaginaEditorialLibro } from "@/data/libros/matematica-5b-oa7";
+import "../../pages/vortice/vortice.css";
+import "../../pages/vortice/libro-guia.css";
 
-type EscalaTexto = "normal" | "grande" | "xl";
-type AlcanceGuia = "modulo" | "oa_actual";
+type EscalaLibro = "normal" | "grande" | "xl";
 
 interface Props {
   curso: string;
@@ -33,6 +22,211 @@ interface Props {
   onIrAlAula: (oaId: OaLeccionId, paso: PasoLeccion) => void;
 }
 
+function construirPaginasGenericas(
+  leccion: LeccionUniversalPiloto,
+  numeroCapitulo: number,
+  modulo: string,
+  ia?: EnriquecimientoGuiaOA,
+): PaginaEditorialLibro[] {
+  const numFormateado = String(numeroCapitulo).padStart(2, "0");
+  const paginas: PaginaEditorialLibro[] = [
+    {
+      numero: 1,
+      tituloCorto: "Apertura y conceptos clave",
+      subtituloIndice: "Qué aprenderás y vocabulario fundamental",
+      textoVoz: `${leccion.codigo}. ${leccion.titulo}. ${leccion.objetivo}. ${leccion.vocabulario.map((v) => `${v.termino}: ${v.definicion}`).join(". ")}`,
+      render: () => (
+        <>
+          <header className="vx-libro-apertura">
+            <div className="vx-libro-num-grande" aria-hidden="true">{numFormateado}</div>
+            <div>
+              <p className="vx-libro-etiqueta-cap">{modulo} · {leccion.codigo}</p>
+              <h1 className="vx-libro-h1">{leccion.titulo}</h1>
+            </div>
+          </header>
+
+          <p className="vx-libro-bajada">{leccion.objetivo}</p>
+
+          {ia && ia.conocimientosPrevios.length > 0 && (
+            <div className="vx-libro-puente-grid">
+              <section className="vx-libro-puente-box" aria-label="Antes de empezar">
+                <p className="vx-libro-puente-kicker">Antes de empezar, recuerda</p>
+                <ul className="vx-libro-puente-lista">
+                  {ia.conocimientosPrevios.map((idea, idx) => (
+                    <li key={idx}>{idea}</li>
+                  ))}
+                </ul>
+              </section>
+              <section className="vx-libro-puente-box" aria-label="Meta de lectura">
+                <p className="vx-libro-puente-kicker">Enfoque de estudio</p>
+                <ul className="vx-libro-puente-lista">
+                  <li>Tiempo estimado de lectura tranquila: {leccion.tiempoEstimadoMin} minutos.</li>
+                  {leccion.prioridad === "nucleo_examen" && (
+                    <li>Tema prioritario para los Exámenes Libres MINEDUC.</li>
+                  )}
+                  <li>Avanza página a página y luego pasa al Cuaderno de Práctica.</li>
+                </ul>
+              </section>
+            </div>
+          )}
+
+          {leccion.vocabulario.length > 0 && (
+            <>
+              <h2 className="vx-libro-h2">Conceptos fundamentales</h2>
+              <table className="vx-libro-tabla">
+                <thead>
+                  <tr>
+                    <th>Concepto</th>
+                    <th>Explicación</th>
+                    <th>Ejemplo</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {leccion.vocabulario.map((v) => (
+                    <tr key={v.termino}>
+                      <td><strong>{v.termino}</strong></td>
+                      <td>{v.definicion}</td>
+                      <td><span className="font-mono text-sm">{v.ejemplo}</span></td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </>
+          )}
+        </>
+      ),
+    },
+    {
+      numero: 2,
+      tituloCorto: "Desarrollo de la materia",
+      subtituloIndice: "Explicación secuencial y comprensión profunda",
+      textoVoz: leccion.microTramos.map((t) => `${t.titulo}. ${t.consigna}. ${t.contenido}`).join(". "),
+      render: () => (
+        <>
+          <h2 className="vx-libro-h2">Desarrollo de la materia</h2>
+          {leccion.microTramos.map((tramo) => (
+            <section key={tramo.titulo} style={{ marginBottom: 20 }}>
+              <h3 className="vx-libro-h3">{tramo.titulo}</h3>
+              <p><strong>{tramo.consigna}</strong></p>
+              <p>{tramo.contenido}</p>
+            </section>
+          ))}
+
+          {ia && (
+            <>
+              <div className="vx-libro-recuadro">
+                <p className="vx-libro-recuadro-titulo">Para entenderlo mejor: {ia.analogia.titulo}</p>
+                <p>{ia.analogia.explicacion}</p>
+                <p><strong>Límite de la comparación:</strong> {ia.analogia.limite}</p>
+              </div>
+              <div className="vx-libro-alerta">
+                <p className="vx-libro-alerta-titulo">Qué no funciona (contraejemplo)</p>
+                <p><strong>{ia.contraejemplo.enunciado}</strong></p>
+                <p>{ia.contraejemplo.porQueNoSirve}</p>
+              </div>
+            </>
+          )}
+        </>
+      ),
+    },
+    {
+      numero: 3,
+      tituloCorto: "Ejemplo desarrollado y trampa típica",
+      subtituloIndice: "Resolución paso a paso y cómo evitar errores",
+      textoVoz: `Ejemplo desarrollado: ${leccion.ejemploResuelto.titulo}. ${leccion.ejemploResuelto.pasos.join(". ")}. Error frecuente: ${leccion.ejemploResuelto.errorFrecuente}`,
+      render: () => (
+        <>
+          <h2 className="vx-libro-h2">Ejemplo desarrollado paso a paso</h2>
+          <div className="vx-libro-ejemplo">
+            <p className="vx-libro-ejemplo-kicker">Modelo resuelto · {leccion.codigo}</p>
+            <p className="vx-libro-ejemplo-enunciado">{leccion.ejemploResuelto.titulo}</p>
+            <ol className="vx-libro-pasos">
+              {leccion.ejemploResuelto.pasos.map((paso, idx) => (
+                <li key={idx}>
+                  <span className="vx-libro-paso-num">{idx + 1}.</span>
+                  <span>{paso}</span>
+                </li>
+              ))}
+            </ol>
+          </div>
+
+          {ia && (
+            <div className="vx-libro-recuadro">
+              <p className="vx-libro-recuadro-titulo">Por qué funciona y cómo verificarlo</p>
+              <p>{ia.modeladoPorque.porqueFunciona}</p>
+              <p><strong>Cómo comprobar tu resultado:</strong> {ia.modeladoPorque.comoVerificar}</p>
+            </div>
+          )}
+
+          <div className="vx-libro-alerta">
+            <p className="vx-libro-alerta-titulo">Cuidado con esta trampa frecuente</p>
+            <p>{leccion.ejemploResuelto.errorFrecuente}</p>
+            {ia && (
+              <>
+                <p><strong>Por qué ocurre:</strong> {ia.errorFrecuenteCausa.porqueOcurre}</p>
+                <p><strong>Cómo evitarlo:</strong> {ia.errorFrecuenteCausa.comoEvitarlo}</p>
+              </>
+            )}
+          </div>
+        </>
+      ),
+    },
+    {
+      numero: 4,
+      tituloCorto: "Síntesis y reflexión",
+      subtituloIndice: "Ideas clave y preguntas para pensar sin nota",
+      textoVoz: `Síntesis de ${leccion.titulo}. ${leccion.apoyos.infografiaResumen.join(". ")}`,
+      render: () => (
+        <>
+          <h2 className="vx-libro-h2">Síntesis del capítulo</h2>
+          <p>
+            Antes de pasar a ejercitar en el Cuaderno de Práctica, repasa los puntos centrales de {leccion.titulo}:
+          </p>
+
+          {leccion.apoyos.infografiaResumen.length > 0 && (
+            <ol className="vx-libro-pasos" style={{ marginBottom: 22 }}>
+              {leccion.apoyos.infografiaResumen.map((linea, idx) => (
+                <li key={idx}>
+                  <span className="vx-libro-paso-num">{String(idx + 1).padStart(2, "0")}</span>
+                  <span>{linea}</span>
+                </li>
+              ))}
+            </ol>
+          )}
+
+          {ia && (
+            <div className="vx-libro-recuadro">
+              <p className="vx-libro-recuadro-titulo">Otra forma de verlo</p>
+              <p>{ia.guiaLecturaVisual.queObservar}</p>
+              <p>{ia.guiaLecturaVisual.otraForma}</p>
+            </div>
+          )}
+
+          {ia && ia.reflexionMetacognitiva.length > 0 && (
+            <aside className="vx-libro-pausa" aria-label="Reflexión personal">
+              <p className="vx-libro-pausa-kicker">Sin nota · solo para reflexionar</p>
+              <ol className="vx-libro-pasos">
+                {ia.reflexionMetacognitiva.map((preg, idx) => (
+                  <li key={idx}>
+                    <span className="vx-libro-paso-num">{idx + 1}.</span>
+                    <span>{preg}</span>
+                  </li>
+                ))}
+              </ol>
+            </aside>
+          )}
+
+          <p className="vx-libro-fuente">
+            Guía de Estudio Teórica · Instituto Barkley · {modulo} · {leccion.codigo}.
+          </p>
+        </>
+      ),
+    },
+  ];
+
+  return paginas;
+}
+
 export default function GuiaEstudioModulo({
   curso,
   asignatura,
@@ -42,457 +236,303 @@ export default function GuiaEstudioModulo({
   onVolverAula,
   onIrAlAula,
 }: Props) {
-  const [escala, setEscala] = useState<EscalaTexto>("normal");
-  const [alcance, setAlcance] = useState<AlcanceGuia>("modulo");
+  const [oaSeleccionado, setOaSeleccionado] = useState<OaLeccionId>(oaActualId);
+  const [paginaIdx, setPaginaIdx] = useState(0);
+  const [escala, setEscala] = useState<EscalaLibro>("normal");
+  const [indiceAbierto, setIndiceAbierto] = useState(false);
+  const [leyendo, setLeyendo] = useState(false);
 
-  const leccionesVisibles =
-    alcance === "oa_actual"
-      ? lecciones.filter((l) => l.oaId === oaActualId)
-      : lecciones;
+  useEffect(() => {
+    setOaSeleccionado(oaActualId);
+    setPaginaIdx(0);
+  }, [oaActualId]);
 
-  const fechaHoy = new Intl.DateTimeFormat("es-CL", {
-    day: "numeric",
-    month: "long",
-    year: "numeric",
-  }).format(new Date());
-
-  const tiempoTotalMin = leccionesVisibles.reduce(
-    (acc, l) => acc + l.tiempoEstimadoMin,
+  const indiceLeccion = Math.max(
     0,
+    lecciones.findIndex((l) => l.oaId === oaSeleccionado),
   );
+  const leccionActiva = lecciones[indiceLeccion] ?? lecciones[0];
 
-  const imprimirDocumento = () => {
+  const { capituloEtiqueta, paginas } = useMemo(() => {
+    if (!leccionActiva) {
+      return { capituloEtiqueta: modulo, paginas: [] as PaginaEditorialLibro[] };
+    }
+    const editorial = LIBROS_EDITORIALES_POR_OA[leccionActiva.oaId];
+    if (editorial) {
+      return editorial;
+    }
+    const ia = (ENRIQUECIMIENTO_MATEMATICA_M1 as Record<string, EnriquecimientoGuiaOA | undefined>)[leccionActiva.oaId];
+    return {
+      capituloEtiqueta: `${leccionActiva.codigo} · ${leccionActiva.titulo}`,
+      paginas: construirPaginasGenericas(leccionActiva, indiceLeccion + 1, modulo, ia),
+    };
+  }, [leccionActiva, indiceLeccion, modulo]);
+
+  const total = paginas.length;
+  const paginaSeguraIdx = Math.min(paginaIdx, Math.max(0, total - 1));
+  const pagina = paginas[paginaSeguraIdx];
+  const porcentaje = total > 0 ? Math.round(((paginaSeguraIdx + 1) / total) * 100) : 100;
+
+  const detenerVoz = () => {
+    if (typeof window !== "undefined" && "speechSynthesis" in window) {
+      window.speechSynthesis.cancel();
+      setLeyendo(false);
+    }
+  };
+
+  const irAPagina = (idx: number) => {
+    const limpio = Math.max(0, Math.min(total - 1, idx));
+    detenerVoz();
+    setPaginaIdx(limpio);
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  };
+
+  const cambiarCapitulo = (oaId: OaLeccionId) => {
+    detenerVoz();
+    setOaSeleccionado(oaId);
+    setPaginaIdx(0);
+    setIndiceAbierto(false);
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  };
+
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if (e.target instanceof HTMLInputElement || e.target instanceof HTMLTextAreaElement) return;
+      if (e.key === "ArrowRight" && paginaSeguraIdx < total - 1) irAPagina(paginaSeguraIdx + 1);
+      if (e.key === "ArrowLeft" && paginaSeguraIdx > 0) irAPagina(paginaSeguraIdx - 1);
+      if (e.key === "Escape") setIndiceAbierto(false);
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [paginaSeguraIdx, total]);
+
+  const alternarLecturaVoz = () => {
+    if (!pagina || typeof window === "undefined" || !("speechSynthesis" in window)) return;
+    if (leyendo) {
+      detenerVoz();
+      return;
+    }
+    window.speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance(pagina.textoVoz);
+    u.lang = "es-CL";
+    u.rate = 0.96;
+    u.onend = () => setLeyendo(false);
+    u.onerror = () => setLeyendo(false);
+    setLeyendo(true);
+    window.speechSynthesis.speak(u);
+  };
+
+  const imprimirPdf = () => {
     const tituloPrevio = document.title;
-    const sufijo =
-      alcance === "oa_actual" && leccionesVisibles[0]
-        ? `_${leccionesVisibles[0].codigo.replace(/\s+/g, "")}`
-        : "_Modulo_Completo";
-    document.title = `Guia_de_Estudio_${asignatura}_${modulo.replace(/\s+/g, "_")}${sufijo}`;
+    const codigo = leccionActiva ? leccionActiva.codigo.replace(/\s+/g, "") : "Modulo";
+    document.title = `Guia_Libro_${asignatura}_${curso.replace(/\s+/g, "_")}_${codigo}`;
     window.print();
     window.setTimeout(() => {
       document.title = tituloPrevio;
     }, 500);
   };
 
+  if (!leccionActiva || !pagina) return null;
+
   return (
-    <div className="vx-guia-wrap">
-      {/* Barra de controles de lectura, alcance e impresión/PDF (se oculta al imprimir) */}
-      <div className="vx-guia-toolbar no-print" role="region" aria-label="Controles de la Guía de Estudio">
-        <div className="vx-guia-toolbar-grupo">
-          <Button type="button" variant="outline" size="sm" onClick={onVolverAula}>
-            <ArrowLeft size={15} aria-hidden="true" />
-            Volver al Aula interactiva
-          </Button>
-
-          <div className="vx-guia-seg" role="group" aria-label="Alcance de la guía">
-            <button
-              type="button"
-              className="vx-guia-seg-btn"
-              aria-pressed={alcance === "modulo"}
-              onClick={() => setAlcance("modulo")}
-            >
-              Módulo completo ({lecciones.length} OA)
+    <div className="vx-editorial vx-libro-entorno" lang="es">
+      <header className="vx-libro-barra vx-libro-no-print">
+        <div className="vx-libro-barra-inner">
+          <div className="vx-libro-barra-izq">
+            <button type="button" className="vx-libro-btn" onClick={() => { detenerVoz(); onVolverAula(); }}>
+              <ArrowLeft size={14} aria-hidden="true" />
+              Volver al Aula
             </button>
             <button
               type="button"
-              className="vx-guia-seg-btn"
-              aria-pressed={alcance === "oa_actual"}
-              onClick={() => setAlcance("oa_actual")}
+              className="vx-libro-btn"
+              aria-expanded={indiceAbierto}
+              onClick={() => setIndiceAbierto(true)}
             >
-              Solo OA actual
+              <List size={14} aria-hidden="true" />
+              Índice
             </button>
-          </div>
-        </div>
-
-        <div className="vx-guia-toolbar-grupo">
-          <div className="vx-guia-seg" role="group" aria-label="Tamaño de letra">
-            <button
-              type="button"
-              className="vx-guia-seg-btn"
-              aria-pressed={escala === "normal"}
-              onClick={() => setEscala("normal")}
-              title="Letra tamaño normal"
-            >
-              A
-            </button>
-            <button
-              type="button"
-              className="vx-guia-seg-btn"
-              aria-pressed={escala === "grande"}
-              onClick={() => setEscala("grande")}
-              title="Letra tamaño grande"
-            >
-              A+
-            </button>
-            <button
-              type="button"
-              className="vx-guia-seg-btn"
-              aria-pressed={escala === "xl"}
-              onClick={() => setEscala("xl")}
-              title="Letra tamaño muy grande"
-            >
-              A++
-            </button>
-          </div>
-
-          <Button type="button" variant="outline" size="sm" onClick={imprimirDocumento}>
-            <Printer size={15} aria-hidden="true" />
-            Imprimir
-          </Button>
-          <Button type="button" size="sm" onClick={imprimirDocumento}>
-            <Download size={15} aria-hidden="true" />
-            Guardar en PDF
-          </Button>
-        </div>
-      </div>
-
-      <div className="vx-guia-layout">
-        {/* Índice navegable (se oculta al imprimir) */}
-        <aside className="vx-guia-indice no-print" aria-label="Índice de la Guía de Estudio">
-          <p className="vx-guia-indice-titulo">Índice del módulo</p>
-          <ul className="vx-guia-indice-lista">
-            {leccionesVisibles.map((item) => (
-              <li key={item.oaId}>
-                <a className="vx-guia-indice-link" href={`#guia-${item.oaId}`}>
-                  <span className="vx-guia-indice-codigo">{item.codigo}</span>
-                  <span>{item.titulo}</span>
-                </a>
-              </li>
-            ))}
-          </ul>
-        </aside>
-
-        {/* Documento académico principal */}
-        <article className="vx-guia-doc" data-escala={escala} aria-label={`Guía de Estudio: ${modulo}`}>
-          <header className="vx-guia-portada">
-            <span className="vx-guia-kicker">
-              Instituto Barkley · Vórtice · Guía de Estudio
+            <span className="vx-libro-miga hidden sm:inline">
+              {asignatura} · {curso} · {leccionActiva.codigo}
             </span>
-            <h1 className="vx-guia-titulo-modulo">{modulo}</h1>
-            <div className="vx-guia-meta">
-              <span><strong>Asignatura:</strong> {asignatura}</span>
-              <span><strong>Curso:</strong> {curso}</span>
-              <span>
-                <strong>Cobertura:</strong>{" "}
-                {alcance === "modulo"
-                  ? `${leccionesVisibles.length} objetivos de aprendizaje`
-                  : leccionesVisibles[0]?.codigo ?? "OA"}
-              </span>
-              <span><strong>Tiempo estimado de estudio:</strong> {tiempoTotalMin} min</span>
-              <span><strong>Fecha:</strong> {fechaHoy}</span>
-            </div>
-          </header>
+          </div>
 
-          {leccionesVisibles.map((leccion) => {
-            const puertasActivas = puertasDisponibles(leccion);
-            const explorar = leccion.puertas.explorar?.explorarConfig;
-            const ia: EnriquecimientoGuiaOA | undefined = (
-              ENRIQUECIMIENTO_MATEMATICA_M1 as Record<string, EnriquecimientoGuiaOA | undefined>
-            )[leccion.oaId];
-            return (
-              <section
-                key={leccion.oaId}
-                id={`guia-${leccion.oaId}`}
-                className="vx-guia-capitulo"
-                aria-labelledby={`guia-titulo-${leccion.oaId}`}
+          <div className="vx-libro-barra-der">
+            <button
+              type="button"
+              className="vx-libro-btn"
+              aria-pressed={leyendo}
+              onClick={alternarLecturaVoz}
+              title="Escuchar esta página en voz alta"
+            >
+              {leyendo ? <VolumeX size={14} aria-hidden="true" /> : <Volume2 size={14} aria-hidden="true" />}
+              {leyendo ? "Detener voz" : "Escuchar"}
+            </button>
+
+            <button
+              type="button"
+              className="vx-libro-btn"
+              onClick={() => setEscala((e) => (e === "normal" ? "grande" : e === "grande" ? "xl" : "normal"))}
+              title="Cambiar tamaño de letra"
+            >
+              {escala === "normal" ? "A" : escala === "grande" ? "A+" : "A++"}
+            </button>
+
+            <button type="button" className="vx-libro-btn vx-libro-btn-primario" onClick={imprimirPdf}>
+              <Download size={14} aria-hidden="true" />
+              Guardar PDF
+            </button>
+          </div>
+        </div>
+        <div className="vx-libro-progreso-track" aria-hidden="true">
+          <div className="vx-libro-progreso-fill" style={{ width: `${porcentaje}%` }} />
+        </div>
+      </header>
+
+      {indiceAbierto && (
+        <div
+          className="vx-libro-overlay vx-libro-no-print"
+          role="dialog"
+          aria-modal="true"
+          aria-label="Índice del libro"
+          onClick={() => setIndiceAbierto(false)}
+        >
+          <aside className="vx-libro-drawer" onClick={(e) => e.stopPropagation()}>
+            <div className="vx-libro-drawer-head">
+              <div>
+                <p className="vx-libro-drawer-kicker">Guía de estudio · Modo Libro</p>
+                <strong style={{ fontSize: 16 }}>{leccionActiva.codigo} · {leccionActiva.titulo}</strong>
+              </div>
+              <button
+                type="button"
+                className="vx-libro-btn"
+                aria-label="Cerrar índice"
+                onClick={() => setIndiceAbierto(false)}
               >
-                <div className="vx-guia-cap-header">
-                  <div className="vx-guia-cap-badges">
-                    <span className="vx-guia-badge vx-guia-badge-oa">{leccion.codigo}</span>
-                    {leccion.prioridad === "nucleo_examen" && (
-                      <span className="vx-guia-badge vx-guia-badge-prioridad">
-                        Prioridad de examen
-                      </span>
-                    )}
-                    <span className="vx-guia-badge vx-guia-badge-tiempo">
-                      {leccion.tiempoEstimadoMin} min aprox.
+                <X size={15} aria-hidden="true" />
+              </button>
+            </div>
+
+            <nav aria-label="Páginas del capítulo actual">
+              <p className="vx-libro-drawer-kicker" style={{ marginBottom: 6 }}>Páginas de este capítulo</p>
+              {paginas.map((p, idx) => (
+                <button
+                  key={p.numero}
+                  type="button"
+                  className="vx-libro-indice-item"
+                  aria-current={idx === paginaSeguraIdx ? "page" : undefined}
+                  onClick={() => {
+                    irAPagina(idx);
+                    setIndiceAbierto(false);
+                  }}
+                >
+                  <span className="vx-libro-indice-num">p.{p.numero}</span>
+                  <span>
+                    <span className="vx-libro-indice-titulo">{p.tituloCorto}</span>
+                    <span className="vx-libro-indice-sub">{p.subtituloIndice}</span>
+                  </span>
+                </button>
+              ))}
+            </nav>
+
+            {lecciones.length > 1 && (
+              <nav aria-label="Otros capítulos del módulo" style={{ borderTop: "1px solid var(--vx-line)", paddingTop: 14 }}>
+                <p className="vx-libro-drawer-kicker" style={{ marginBottom: 6 }}>Capítulos del módulo</p>
+                {lecciones.map((item) => (
+                  <button
+                    key={item.oaId}
+                    type="button"
+                    className="vx-libro-indice-item"
+                    aria-current={item.oaId === leccionActiva.oaId ? "page" : undefined}
+                    onClick={() => cambiarCapitulo(item.oaId)}
+                  >
+                    <span className="vx-libro-indice-num">{item.codigo}</span>
+                    <span>
+                      <span className="vx-libro-indice-titulo">{item.titulo}</span>
                     </span>
-                  </div>
-                  <h2 id={`guia-titulo-${leccion.oaId}`} className="vx-guia-cap-titulo">
-                    {leccion.titulo}
-                  </h2>
-                </div>
+                  </button>
+                ))}
+              </nav>
+            )}
+          </aside>
+        </div>
+      )}
 
-                {/* 1. Qué aprenderás */}
-                <div className="vx-guia-seccion">
-                  <h3 className="vx-guia-subtitulo">Qué aprenderás</h3>
-                  <div className="vx-guia-caja-objetivo">{leccion.objetivo}</div>
-                </div>
+      <main className="vx-libro-escenario vx-libro-pantalla-activa">
+        <article className="vx-libro-hoja" data-escala={escala} aria-label={`Página ${pagina.numero} de ${total}`}>
+          <div className="vx-libro-cornisa">
+            <span className="inline-flex items-center gap-1.5">
+              <BookOpen size={13} aria-hidden="true" />
+              Instituto Barkley · {asignatura} {curso}
+            </span>
+            <span className="vx-libro-cornisa-cap">{capituloEtiqueta}</span>
+          </div>
 
-                {/* 1b. Activación de conocimientos previos (IABARKLEY) */}
-                {ia && ia.conocimientosPrevios.length > 0 && (
-                  <div className="vx-guia-seccion">
-                    <h3 className="vx-guia-subtitulo">Antes de empezar: qué conviene recordar</h3>
-                    <div className="vx-guia-previos">
-                      <ul className="vx-guia-previos-lista">
-                        {ia.conocimientosPrevios.map((idea, idx) => (
-                          <li key={idx}>{idea}</li>
-                        ))}
-                      </ul>
-                    </div>
-                  </div>
-                )}
+          <div className="vx-libro-cuerpo">{pagina.render()}</div>
 
-                {/* 2. Conceptos fundamentales */}
-                {leccion.vocabulario.length > 0 && (
-                  <div className="vx-guia-seccion">
-                    <h3 className="vx-guia-subtitulo">Conceptos fundamentales</h3>
-                    <div className="vx-guia-tabla-wrap">
-                      <table className="vx-guia-tabla">
-                        <thead>
-                          <tr>
-                            <th>Concepto</th>
-                            <th>Explicación</th>
-                            <th>Ejemplo</th>
-                          </tr>
-                        </thead>
-                        <tbody>
-                          {leccion.vocabulario.map((v) => (
-                            <tr key={v.termino}>
-                              <td><strong>{v.termino}</strong></td>
-                              <td>{v.definicion}</td>
-                              <td><span className="vx-guia-ejemplo-mono">{v.ejemplo}</span></td>
-                            </tr>
-                          ))}
-                        </tbody>
-                      </table>
-                    </div>
-                  </div>
-                )}
+          <footer className="vx-libro-pie vx-libro-no-print">
+            <button
+              type="button"
+              className="vx-libro-btn"
+              disabled={paginaSeguraIdx === 0}
+              onClick={() => irAPagina(paginaSeguraIdx - 1)}
+            >
+              <ArrowLeft size={14} aria-hidden="true" />
+              Página anterior
+            </button>
 
-                {/* 3. Desarrollo secuencial de la materia */}
-                <div className="vx-guia-seccion">
-                  <h3 className="vx-guia-subtitulo">Desarrollo de la materia</h3>
-                  {leccion.microTramos.map((tramo) => (
-                    <div key={tramo.titulo} className="vx-guia-tramo">
-                      <h4 className="vx-guia-tramo-titulo">{tramo.titulo}</h4>
-                      <p className="vx-guia-tramo-consigna">{tramo.consigna}</p>
-                      <p style={{ margin: 0 }}>{tramo.contenido}</p>
-                    </div>
-                  ))}
-                  {ia && (
-                    <div className="vx-guia-apoyo-grid">
-                      <div className="vx-guia-analogia">
-                        <span className="vx-guia-etiqueta-mini">Para entenderlo mejor (analogía)</span>
-                        <strong>{ia.analogia.titulo}</strong>
-                        <p style={{ margin: 0 }}>{ia.analogia.explicacion}</p>
-                        <p className="vx-guia-analogia-limite">
-                          <strong>Límite de la comparación:</strong> {ia.analogia.limite}
-                        </p>
-                      </div>
-                      <div className="vx-guia-contraejemplo">
-                        <span className="vx-guia-etiqueta-mini">Qué NO funciona (contraejemplo)</span>
-                        <strong>{ia.contraejemplo.enunciado}</strong>
-                        <p style={{ margin: 0 }}>{ia.contraejemplo.porQueNoSirve}</p>
-                      </div>
-                    </div>
-                  )}
-                </div>
+            <div className="vx-libro-folio">
+              <span>Página {pagina.numero} de {total}</span>
+              <span className="vx-libro-puntos" role="tablist" aria-label="Cambiar de página">
+                {paginas.map((p, idx) => (
+                  <button
+                    key={p.numero}
+                    type="button"
+                    className="vx-libro-punto"
+                    aria-label={`Ir a página ${p.numero}`}
+                    aria-current={idx === paginaSeguraIdx ? "page" : undefined}
+                    onClick={() => irAPagina(idx)}
+                  />
+                ))}
+              </span>
+            </div>
 
-                {/* 4. Ejemplo desarrollado paso a paso */}
-                <div className="vx-guia-seccion">
-                  <h3 className="vx-guia-subtitulo">Ejemplo desarrollado paso a paso</h3>
-                  <div className="vx-guia-ejemplo">
-                    <strong>{leccion.ejemploResuelto.titulo}</strong>
-                    <ol className="vx-guia-pasos">
-                      {leccion.ejemploResuelto.pasos.map((paso, idx) => (
-                        <li key={idx}>{paso}</li>
-                      ))}
-                    </ol>
-                    {ia && (
-                      <div className="vx-guia-modelado-nota">
-                        <p>
-                          <strong>Por qué funciona este procedimiento:</strong>{" "}
-                          {ia.modeladoPorque.porqueFunciona}
-                        </p>
-                        <p>
-                          <strong>Cómo verificar tu resultado:</strong>{" "}
-                          {ia.modeladoPorque.comoVerificar}
-                        </p>
-                      </div>
-                    )}
-                  </div>
-                </div>
-
-                {/* 5. Diagrama visual comparativo (si el OA incluye configuración visual) */}
-                {explorar && (
-                  <div className="vx-guia-seccion">
-                    <h3 className="vx-guia-subtitulo">Representación visual</h3>
-                    <div className="vx-guia-diagrama">
-                      <strong>{explorar.titulo}</strong>
-                      <p style={{ margin: 0, fontSize: "0.92em" }}>{explorar.descripcion}</p>
-                      <div className="vx-guia-barra-fila">
-                        <span>{explorar.izqEtiqueta}</span>
-                        <div className="vx-guia-barra-track" aria-hidden="true">
-                          <div
-                            className="vx-guia-barra-fill-a"
-                            style={{ width: `${Math.min(100, Math.max(8, Math.round(explorar.izqValor <= 1 ? explorar.izqValor * 100 : explorar.izqValor)))}%` }}
-                          />
-                        </div>
-                      </div>
-                      <div className="vx-guia-barra-fila">
-                        <span>{explorar.derEtiqueta}</span>
-                        <div className="vx-guia-barra-track" aria-hidden="true">
-                          <div
-                            className="vx-guia-barra-fill-b"
-                            style={{ width: `${Math.min(100, Math.max(8, Math.round(explorar.derValor <= 1 ? explorar.derValor * 100 : explorar.derValor)))}%` }}
-                          />
-                        </div>
-                      </div>
-                      {ia && (
-                        <div className="vx-guia-visual-guia">
-                          <p>
-                            <strong>Qué observar en las barras:</strong>{" "}
-                            {ia.guiaLecturaVisual.queObservar}
-                          </p>
-                          <p>
-                            <strong>Otra forma de verlo:</strong>{" "}
-                            {ia.guiaLecturaVisual.otraForma}
-                          </p>
-                        </div>
-                      )}
-                    </div>
-                  </div>
-                )}
-
-                {/* 6. Error frecuente y aclaración */}
-                <div className="vx-guia-error" role="note" aria-label="Error frecuente">
-                  <strong>Error frecuente a evitar</strong>
-                  <span>{leccion.ejemploResuelto.errorFrecuente}</span>
-                  {ia && (
-                    <div className="vx-guia-error-detalle">
-                      <p>
-                        <strong>Por qué suele ocurrir:</strong> {ia.errorFrecuenteCausa.porqueOcurre}
-                      </p>
-                      <p>
-                        <strong>Cómo evitarlo:</strong> {ia.errorFrecuenteCausa.comoEvitarlo}
-                      </p>
-                    </div>
-                  )}
-                </div>
-
-                {/* 7. Síntesis de conceptos clave */}
-                {(leccion.apoyos.infografiaResumen.length > 0 || leccion.apoyos.mapaMental.length > 0) && (
-                  <div className="vx-guia-seccion">
-                    <h3 className="vx-guia-subtitulo">Síntesis de conceptos clave</h3>
-                    <div className="vx-guia-sintesis">
-                      {leccion.apoyos.infografiaResumen.length > 0 && (
-                        <ul>
-                          {leccion.apoyos.infografiaResumen.map((punto, idx) => (
-                            <li key={idx}>{punto}</li>
-                          ))}
-                        </ul>
-                      )}
-                      {leccion.apoyos.mapaMental.length > 0 && (
-                        <div className="vx-guia-mapa-nodos">
-                          {leccion.apoyos.mapaMental.map((n) => (
-                            <div key={n.nodo} className="vx-guia-nodo">
-                              <strong>{n.nodo}</strong>
-                              <span>{n.detalle}</span>
-                            </div>
-                          ))}
-                        </div>
-                      )}
-                    </div>
-                  </div>
-                )}
-
-                {/* 7b. Reflexión metacognitiva no evaluativa (IABARKLEY) */}
-                {ia && ia.reflexionMetacognitiva.length > 0 && (
-                  <div className="vx-guia-seccion">
-                    <h3 className="vx-guia-subtitulo">Pausa para comprobar tu comprensión</h3>
-                    <div className="vx-guia-reflexion" role="note" aria-label="Reflexión metacognitiva sin nota">
-                      <div className="vx-guia-reflexion-head">
-                        <p className="vx-guia-reflexion-nota">
-                          Preguntas personales para ordenar tus ideas antes de practicar.
-                        </p>
-                        <span className="vx-guia-badge vx-guia-badge-tiempo">
-                          Sin nota · solo para reflexionar
-                        </span>
-                      </div>
-                      <ul className="vx-guia-reflexion-lista">
-                        {ia.reflexionMetacognitiva.map((pregunta, idx) => (
-                          <li key={idx}>{pregunta}</li>
-                        ))}
-                      </ul>
-                    </div>
-                  </div>
-                )}
-
-                {/* 8. Recursos complementarios en el Aula (solo interactivo, oculto al imprimir) */}
-                <div className="vx-guia-recursos no-print">
-                  <div style={{ display: "flex", alignItems: "center", gap: 8 }}>
-                    <Compass size={16} aria-hidden="true" />
-                    <strong>Recursos complementarios de {leccion.codigo}</strong>
-                  </div>
-                  <p style={{ margin: 0, fontSize: "0.9em" }}>
-                    Si prefieres reforzar este tema de forma interactiva, puedes abrir directamente las actividades del Aula (no es obligatorio usar todos los formatos).
-                  </p>
-                  <div className="vx-guia-recursos-acciones">
-                    {puertasActivas.includes("explorar") && (
-                      <Button
-                        type="button"
-                        variant="outline"
-                        size="sm"
-                        onClick={() => onIrAlAula(leccion.oaId, "aprende")}
-                      >
-                        <BookOpen size={14} aria-hidden="true" />
-                        Abrir Laboratorio visual
-                      </Button>
-                    )}
-                    <Button
-                      type="button"
-                      variant="outline"
-                      size="sm"
-                      onClick={() => onIrAlAula(leccion.oaId, "intentalo")}
-                    >
-                      <Lightbulb size={14} aria-hidden="true" />
-                      Practicar {leccion.codigo} con pistas
-                    </Button>
-                    <Button
-                      type="button"
-                      variant="outline"
-                      size="sm"
-                      onClick={() => onIrAlAula(leccion.oaId, "comprueba")}
-                    >
-                      <ExternalLink size={14} aria-hidden="true" />
-                      Ir a Comprueba
-                    </Button>
-                  </div>
-                </div>
-
-                {/* 9. Autoevaluación de repaso (enunciados públicos sin filtrar respuestas correctas) */}
-                <div className="vx-guia-seccion">
-                  <h3 className="vx-guia-subtitulo">Autoevaluación de repaso</h3>
-                  <div className="vx-guia-auto-lista">
-                    {leccion.ejerciciosPractica.map((ej, idx) => (
-                      <div key={ej.id} className="vx-guia-auto-item">
-                        <strong>Pregunta {idx + 1}. {ej.enunciado}</strong>
-                        <ul className="vx-guia-auto-opts">
-                          {ej.alternativas.map((alt) => (
-                            <li key={alt.id}>
-                              <strong>{alt.id}.</strong> {alt.texto}
-                            </li>
-                          ))}
-                        </ul>
-                      </div>
-                    ))}
-                  </div>
-                  <div className="vx-guia-btn-practica no-print">
-                    <Button
-                      type="button"
-                      size="sm"
-                      variant="outline"
-                      onClick={() => onIrAlAula(leccion.oaId, "intentalo")}
-                    >
-                      Verificar mis respuestas en el Aula interactiva
-                    </Button>
-                  </div>
-                </div>
-              </section>
-            );
-          })}
+            {paginaSeguraIdx < total - 1 ? (
+              <button
+                type="button"
+                className="vx-libro-btn vx-libro-btn-primario"
+                onClick={() => irAPagina(paginaSeguraIdx + 1)}
+              >
+                Siguiente página
+                <ArrowRight size={14} aria-hidden="true" />
+              </button>
+            ) : (
+              <button
+                type="button"
+                className="vx-libro-btn vx-libro-btn-primario"
+                onClick={() => {
+                  detenerVoz();
+                  onIrAlAula(leccionActiva.oaId, "intentalo");
+                }}
+              >
+                Ir a practicar este tema
+                <ArrowRight size={14} aria-hidden="true" />
+              </button>
+            )}
+          </footer>
         </article>
+      </main>
+
+      <div className="vx-libro-solo-print" aria-hidden="true">
+        {paginas.map((p) => (
+          <article key={p.numero} className="vx-libro-hoja" data-escala="normal">
+            <div className="vx-libro-cornisa">
+              <span>Instituto Barkley · {asignatura} {curso}</span>
+              <span className="vx-libro-cornisa-cap">{capituloEtiqueta} · Página {p.numero}/{total}</span>
+            </div>
+            <div className="vx-libro-cuerpo">{p.render()}</div>
+          </article>
+        ))}
       </div>
     </div>
   );

@@ -682,7 +682,7 @@ export default function VorticeAula() {
             </Button>
             <Button type="button" variant="outline" size="sm" onClick={() => setModoGuia(true)}>
               <BookOpen className="w-4 h-4" />
-              Abrir Guía de estudio (PDF)
+              Guía teórica (Modo Libro)
             </Button>
             <Button
               type="button"
