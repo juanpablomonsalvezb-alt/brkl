@@ -91,6 +91,11 @@ export default function VorticeSimulador() {
   const corregirMutation = useMutation({
     mutationFn: async () => {
       if (!sesion) throw new Error("No hay ensayo activo.");
+      const respuestasLimpias = Object.fromEntries(
+        Object.entries(respuestas).filter(([, val]) =>
+          Array.isArray(val) ? val.length >= 2 : typeof val === "string" && val.trim().length > 0,
+        ),
+      ) as Record<string, RespuestaInteractiva>;
       const res = await fetch("/api/vortice/simulador/corregir", {
         method: "POST",
         credentials: "include",
@@ -98,7 +103,7 @@ export default function VorticeSimulador() {
         body: JSON.stringify({
           dominioId: sesion.dominioId,
           preguntaIds: sesion.preguntas.map((p) => p.preguntaId),
-          respuestas,
+          respuestas: respuestasLimpias,
         }),
       });
       const json = await res.json().catch(() => ({}));
@@ -232,7 +237,15 @@ export default function VorticeSimulador() {
                   <EjercicioInteractivo
                     ejercicio={actual.ejercicio}
                     valor={respuestas[actual.preguntaId]}
-                    onChange={(val) => setRespuestas((prev) => ({ ...prev, [actual.preguntaId]: val }))}
+                    onChange={(val) =>
+                      setRespuestas((prev) => {
+                        if (typeof val === "string" && val.trim() === "") {
+                          const { [actual.preguntaId]: _, ...rest } = prev;
+                          return rest;
+                        }
+                        return { ...prev, [actual.preguntaId]: val };
+                      })
+                    }
                   />
                 </div>
 

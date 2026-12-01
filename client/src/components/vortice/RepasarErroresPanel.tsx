@@ -94,6 +94,9 @@ export default function RepasarErroresPanel({ dominioId }: { dominioId?: string 
   }
 
   const actual = items[indice % items.length];
+  const tieneRespuesta = Array.isArray(respuesta)
+    ? respuesta.length >= 2
+    : typeof respuesta === "string" && respuesta.trim().length > 0;
 
   return (
     <div className="space-y-4">
@@ -144,8 +147,8 @@ export default function RepasarErroresPanel({ dominioId }: { dominioId?: string 
       <div className="flex flex-wrap items-center gap-2">
         <Button
           type="button"
-          disabled={!respuesta || responderMutation.isPending}
-          onClick={() => respuesta && responderMutation.mutate({ item: actual, resp: respuesta })}
+          disabled={!tieneRespuesta || responderMutation.isPending}
+          onClick={() => tieneRespuesta && respuesta && responderMutation.mutate({ item: actual, resp: respuesta })}
         >
           <RotateCcw className="w-3.5 h-3.5 mr-1.5" aria-hidden="true" />
           {responderMutation.isPending ? "Revisando…" : "Comprobar variante"}

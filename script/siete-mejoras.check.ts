@@ -171,7 +171,7 @@ async function main() {
         oaId: "1m-oa1",
         familia: "rac-num-1",
         variante: 1,
-        banco: "evaluacion",
+        banco: "practica",
         tipo: "numerica",
         dificultad: "intermedio",
         enunciado: "Escribe como decimal o fracción el resultado de 1/4 + 1/2.",
@@ -185,7 +185,7 @@ async function main() {
         oaId: "1m-oa3",
         familia: "alg-corta-1",
         variante: 1,
-        banco: "evaluacion",
+        banco: "practica",
         tipo: "respuesta_corta",
         dificultad: "basico",
         enunciado: "¿Cómo se llama la expresión (a + b)(a - b) = a^2 - b^2?",
@@ -199,7 +199,7 @@ async function main() {
         oaId: "1m-oa3",
         familia: "alg-pasos-1",
         variante: 1,
-        banco: "evaluacion",
+        banco: "practica",
         tipo: "ordenar_pasos",
         dificultad: "avanzado",
         enunciado: "Ordena los pasos para desarrollar (x + 3)^2.",
@@ -212,6 +212,24 @@ async function main() {
         respuestaCorrecta: "p1,p2,p3",
         explicacion: "(x + 3)^2 = x^2 + 6x + 9.",
         fuenteMineduc: "GDD 1.º Medio",
+      },
+      {
+        id: "m3-eval-secreta",
+        oaId: "1m-oa3",
+        familia: "alg-eval-secreta",
+        variante: 1,
+        banco: "evaluacion",
+        tipo: "alternativas",
+        dificultad: "avanzado",
+        enunciado: "Pregunta oficial sellada de evaluación (no debe filtrarse al simulador ni al repaso).",
+        alternativas: [
+          { id: "A", texto: "Respuesta secreta correcta" },
+          { id: "B", texto: "Distractor 1" },
+          { id: "C", texto: "Distractor 2" },
+        ],
+        respuestaCorrecta: "A",
+        explicacion: "Explicación sellada hasta review_at.",
+        fuenteMineduc: "Evaluación oficial",
       },
     ],
     leccionesAula: [
@@ -241,14 +259,28 @@ async function main() {
   // === P1: Simulador de Examen Libre + Ruta de rescate ===
   const disponibles = await listarEnsayosDisponibles(db, client, "est-7");
   assert.equal(disponibles.length, 1);
-  assert.equal(disponibles[0].totalPreguntasDisponibles, 5);
+  assert.equal(disponibles[0].totalPreguntasDisponibles, 5, "Solo debe contar preguntas de bank='practica'");
 
-  const sesionRes = await iniciarSimuladorExamen(db, client, "est-7", "d-1m-mat-siete", 5);
+  // Incluso pidiendo cantidad > banco práctica, nunca debe filtrar preguntas de bank='evaluacion'
+  const sesionRes = await iniciarSimuladorExamen(db, client, "est-7", "d-1m-mat-siete", 10);
   assert.equal(sesionRes.ok, true);
   if (!sesionRes.ok) throw new Error(sesionRes.reason);
   assert.equal(sesionRes.value.preguntas.length, 5);
+  assert.ok(!sesionRes.value.preguntas.some((p) => p.preguntaId.includes("m3-eval-secreta")));
   // Verificar que ninguna pregunta filtra respuestaCorrecta al cliente
   assert.ok(!JSON.stringify(sesionRes.value).includes("respuestaCorrecta"));
+
+  // Corregir una pregunta de bank='evaluacion' en el simulador debe rechazarse
+  const evalIdRow = await client.execute({
+    sql: "SELECT id FROM question_versions WHERE bank = 'evaluacion' LIMIT 1",
+  });
+  const evalQuestionId = String(evalIdRow.rows[0].id);
+  const corrEvalBloqueado = await corregirSimuladorExamen(db, client, "est-7", {
+    dominioId: "d-1m-mat-siete",
+    preguntaIds: [evalQuestionId],
+    respuestas: { [evalQuestionId]: "A" },
+  });
+  assert.equal(corrEvalBloqueado.ok, false, "El simulador no puede actuar como oráculo de bank='evaluacion'");
 
   const corrRes = await corregirSimuladorExamen(db, client, "est-7", {
     dominioId: "d-1m-mat-siete",
@@ -270,6 +302,26 @@ async function main() {
   assert.equal(corrRes.value.rutaRescate[0].oaCodigo, "OA 3");
 
   // === P2: Modo Repasar mis errores ===
+  // Regresión de seguridad: responderRepasoError no puede corregir bank='evaluacion' ni otro dominio
+  const repasoEvalBloqueado = await responderRepasoError(client, {
+    userId: "est-7",
+    dominioId: "d-1m-mat-siete",
+    oaId: "1m-oa3",
+    preguntaId: evalQuestionId,
+    respuesta: "A",
+    clientSubmissionId: crypto.randomUUID(),
+  });
+  assert.equal(repasoEvalBloqueado.ok, false, "Repaso no debe responder preguntas de bank='evaluacion'");
+  const repasoOtroDominio = await responderRepasoError(client, {
+    userId: "est-7",
+    dominioId: "d-ajeno",
+    oaId: "1m-oa1",
+    preguntaId: "qv-prac-m1-a1",
+    respuesta: "A",
+    clientSubmissionId: crypto.randomUUID(),
+  });
+  assert.equal(repasoOtroDominio.ok, false, "Repaso debe rechazar preguntas de otro dominio");
+
   await registrarPracticaEnMotor(client, {
     estudianteId: "est-7",
     dominioId: "d-1m-mat-siete",
@@ -284,8 +336,17 @@ async function main() {
   assert.equal(err1.items[0].pregunta.id, "qv-prac-m1-a2", "Debe ofrecer una variante distinta a la fallada");
   assert.equal(err1.items[0].errorFrecuente, "Sumar denominadores directamente.");
 
-  // Responder 2 veces correctamente para superar el error
+  // Responder 2 veces correctamente (incluyendo una variante numérica multi-formato!) para superar el error
   const r1 = await responderRepasoError(client, {
+    userId: "est-7",
+    dominioId: "d-1m-mat-siete",
+    oaId: "1m-oa1",
+    preguntaId: "qv-prac-m1-num",
+    respuesta: "3/4",
+    clientSubmissionId: crypto.randomUUID(),
+  });
+  assert.equal(r1.ok && r1.correcta && r1.registradoEnMotor, true, "Variante numérica debe registrarse en motor");
+  const r2 = await responderRepasoError(client, {
     userId: "est-7",
     dominioId: "d-1m-mat-siete",
     oaId: "1m-oa1",
@@ -293,16 +354,7 @@ async function main() {
     respuesta: "A",
     clientSubmissionId: crypto.randomUUID(),
   });
-  assert.equal(r1.ok && r1.correcta, true);
-  const r2 = await responderRepasoError(client, {
-    userId: "est-7",
-    dominioId: "d-1m-mat-siete",
-    oaId: "1m-oa1",
-    preguntaId: "qv-prac-m1-a1",
-    respuesta: "A",
-    clientSubmissionId: crypto.randomUUID(),
-  });
-  assert.equal(r2.ok && r2.correcta, true);
+  assert.equal(r2.ok && r2.correcta && r2.registradoEnMotor, true);
   const err2 = await cargarErroresPendientes(client, "est-7", { dominioId: "d-1m-mat-siete" });
   assert.equal(err2.totalPendientes, 0, "Tras 2 aciertos posteriores el error queda superado");
 

@@ -1490,8 +1490,7 @@ h1{font-size:2rem;line-height:1.2}a{color:#173a83}
   app.post("/api/vortice/errores-pendientes/responder", async (req: any, res) => {
     res.set("Cache-Control", "private, no-store");
     try {
-      const userId = currentUserId(req);
-      if (!userId) return res.status(401).json({ message: "Unauthorized" });
+      if (!currentUserId(req)) return res.status(401).json({ message: "Unauthorized" });
       const { respuestaInteractivaSchema } = await import("@shared/ejerciciosInteractivos");
       const schemaBody = z.object({
         dominioId: z.string().trim().min(2).max(96),
@@ -1502,6 +1501,8 @@ h1{font-size:2rem;line-height:1.2}a{color:#173a83}
       }).strict();
       const parsed = schemaBody.safeParse(req.body);
       if (!parsed.success) return res.status(400).json({ message: "Respuesta de repaso inválida." });
+      const userId = await exigirAccesoPiloto(req, res, parsed.data.dominioId);
+      if (!userId) return;
       const { responderRepasoError } = await import("./erroresRepaso");
       const r = await responderRepasoError(dbClient, { userId, ...parsed.data });
       if (!r.ok) return res.status(r.status).json({ message: r.reason });

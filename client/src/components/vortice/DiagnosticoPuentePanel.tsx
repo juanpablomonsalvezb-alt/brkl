@@ -28,13 +28,19 @@ export default function DiagnosticoPuentePanel({ levelId }: { levelId?: string }
     retry: false,
   });
 
+  const respuestasLimpias = Object.fromEntries(
+    Object.entries(respuestas).filter(([, val]) =>
+      Array.isArray(val) ? val.length >= 2 : typeof val === "string" && val.trim().length > 0,
+    ),
+  ) as Record<string, RespuestaInteractiva>;
+
   const evaluarMutation = useMutation({
     mutationFn: async () => {
       const res = await fetch("/api/vortice/diagnostico-puente/evaluar", {
         method: "POST",
         credentials: "include",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ levelId: levelEfectivo, asignaturaSlug: asignatura, respuestas }),
+        body: JSON.stringify({ levelId: levelEfectivo, asignaturaSlug: asignatura, respuestas: respuestasLimpias }),
       });
       const json = await res.json().catch(() => ({}));
       if (!res.ok) throw new Error(json?.message ?? "No pudimos evaluar tu diagnóstico.");
@@ -126,14 +132,22 @@ export default function DiagnosticoPuentePanel({ levelId }: { levelId?: string }
               <EjercicioInteractivo
                 ejercicio={p.ejercicio}
                 valor={respuestas[p.id]}
-                onChange={(val) => setRespuestas((prev) => ({ ...prev, [p.id]: val }))}
+                onChange={(val) =>
+                  setRespuestas((prev) => {
+                    if (typeof val === "string" && val.trim() === "") {
+                      const { [p.id]: _, ...rest } = prev;
+                      return rest;
+                    }
+                    return { ...prev, [p.id]: val };
+                  })
+                }
               />
             </div>
           ))}
           {errorMsg && <p role="alert" className="text-xs font-medium text-(--vx-rojo)">{errorMsg}</p>}
           <Button
             type="button"
-            disabled={evaluarMutation.isPending || Object.keys(respuestas).length === 0}
+            disabled={evaluarMutation.isPending || Object.keys(respuestasLimpias).length === 0}
             onClick={() => evaluarMutation.mutate()}
           >
             {evaluarMutation.isPending ? "Analizando bases…" : "Ver cápsulas recomendadas"}

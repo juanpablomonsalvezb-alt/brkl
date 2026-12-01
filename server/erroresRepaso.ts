@@ -108,6 +108,7 @@ export async function cargarErroresPendientes(
       sql: `SELECT id, stem, options_json, correct_option_id
             FROM question_versions
             WHERE item_id = ? AND bank = 'practica' AND status = 'aprobada'
+              AND NOT EXISTS (SELECT 1 FROM question_voids v WHERE v.question_version_id = question_versions.id)
             ORDER BY id ASC`,
       args: [itemId],
     });
@@ -174,10 +175,13 @@ export async function responderRepasoError(
   | { ok: false; status: 400 | 404; reason: string }
 > {
   const qRes = await client.execute({
-    sql: `SELECT id, stem, options_json, correct_option_id, explanation
-          FROM question_versions
-          WHERE id = ? AND status = 'aprobada' LIMIT 1`,
-    args: [params.preguntaId],
+    sql: `SELECT qv.id, qv.stem, qv.options_json, qv.correct_option_id, qv.explanation
+          FROM question_versions qv
+          INNER JOIN knowledge_items ki ON ki.id = qv.item_id
+          WHERE qv.id = ? AND ki.domain_id = ? AND qv.bank = 'practica' AND qv.status = 'aprobada'
+            AND NOT EXISTS (SELECT 1 FROM question_voids v WHERE v.question_version_id = qv.id)
+          LIMIT 1`,
+    args: [params.preguntaId, params.dominioId],
   });
   const row = qRes.rows[0];
   if (!row) return { ok: false, status: 404, reason: "Ejercicio no encontrado" };
@@ -190,15 +194,25 @@ export async function responderRepasoError(
   });
   const correcta = evaluarRespuestaInteractiva(spec, params.respuesta);
 
+  let opcionParaMotor: string | null = null;
+  if (spec.tipo === "alternativas") {
+    opcionParaMotor = typeof params.respuesta === "string" ? params.respuesta.trim() : null;
+  } else {
+    const controlId = spec.correctOptionId === "__vortice_control__"
+      ? "__vortice_control_2__"
+      : "__vortice_control__";
+    opcionParaMotor = correcta ? spec.correctOptionId : controlId;
+  }
+
   let registradoEnMotor = false;
-  if (spec.tipo === "alternativas" && typeof params.respuesta === "string") {
+  if (opcionParaMotor) {
     try {
       const m = await registrarPracticaEnMotor(client, {
         estudianteId: params.userId,
         dominioId: params.dominioId,
         oaId: params.oaId,
         preguntaId: params.preguntaId.replace(/^qv-prac-/, ""),
-        opcionId: params.respuesta,
+        opcionId: opcionParaMotor,
         usoPista: false,
         clientSubmissionId: params.clientSubmissionId,
       });

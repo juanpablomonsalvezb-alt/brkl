@@ -67,7 +67,8 @@ export async function listarEnsayosDisponibles(
       sql: `SELECT COUNT(*) AS total
             FROM question_versions qv
             INNER JOIN knowledge_items ki ON ki.id = qv.item_id
-            WHERE ki.domain_id = ? AND qv.status = 'aprobada'`,
+            WHERE ki.domain_id = ? AND qv.bank = 'practica' AND qv.status = 'aprobada'
+              AND NOT EXISTS (SELECT 1 FROM question_voids v WHERE v.question_version_id = qv.id)`,
       args: [dom.dominioId],
     });
     const totalPreguntasDisponibles = Number(qCountRes.rows[0]?.total ?? 0);
@@ -119,8 +120,9 @@ export async function iniciarSimuladorExamen(
           INNER JOIN knowledge_domain_versions dv ON dv.domain_id = ki.domain_id AND dv.status = 'publicada'
           LEFT JOIN knowledge_item_versions kiv ON kiv.item_id = ki.id AND kiv.domain_version_id = dv.id
           LEFT JOIN universal_lessons ul ON ul.knowledge_item_id = ki.id
-          WHERE ki.domain_id = ? AND qv.status = 'aprobada'
-          ORDER BY qv.bank DESC, qv.id ASC`,
+          WHERE ki.domain_id = ? AND qv.bank = 'practica' AND qv.status = 'aprobada'
+            AND NOT EXISTS (SELECT 1 FROM question_voids v WHERE v.question_version_id = qv.id)
+          ORDER BY qv.id ASC`,
     args: [dominioId],
   });
   if (qRes.rows.length === 0) {
@@ -207,7 +209,9 @@ export async function corregirSimuladorExamen(
           INNER JOIN knowledge_domain_versions dv ON dv.domain_id = ki.domain_id AND dv.status = 'publicada'
           LEFT JOIN knowledge_item_versions kiv ON kiv.item_id = ki.id AND kiv.domain_version_id = dv.id
           LEFT JOIN universal_lessons ul ON ul.knowledge_item_id = ki.id
-          WHERE ki.domain_id = ? AND qv.id IN (${placeholders})`,
+          WHERE ki.domain_id = ? AND qv.bank = 'practica' AND qv.status = 'aprobada'
+            AND NOT EXISTS (SELECT 1 FROM question_voids v WHERE v.question_version_id = qv.id)
+            AND qv.id IN (${placeholders})`,
     args: [params.dominioId, ...params.preguntaIds],
   });
 
