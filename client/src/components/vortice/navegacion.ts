@@ -10,7 +10,12 @@ export const NAV_ESTUDIANTE: ItemNav[] = [
   { id: "portafolio", texto: "Portafolio", href: "/vortice/portafolio" },
   { id: "apoyo", texto: "Apoyo", href: "/vortice/apoyo" },
 ];
-export const BARRA_ESTUDIANTE = ["inicio", "aula", "saber", "semana"];
+export const BARRA_ESTUDIANTE = ["inicio", "aula", "semana"];
+export const GRUPOS_NAVEGACION_ESTUDIANTE = [
+  { titulo: "Aprendizaje", secciones: ["curriculo", "saber", "portafolio"] },
+  { titulo: "Planificación", secciones: ["calendario", "ano"] },
+  { titulo: "Ayuda", secciones: ["apoyo"] },
+];
 export const NAV_FAMILIA: ItemNav[] = [
   { id: "resumen", texto: "Resumen", href: "/familia#resumen" },
   { id: "asignaturas", texto: "Asignaturas", href: "/familia#asignaturas" },
