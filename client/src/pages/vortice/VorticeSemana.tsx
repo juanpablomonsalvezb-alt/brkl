@@ -1,6 +1,9 @@
 import { CalendarDays } from "lucide-react";
+import { useState } from "react";
+import { Link } from "wouter";
 import { Skeleton } from "@/components/ui/skeleton";
 import { VorticeShell } from "@/components/vortice/VorticeShell";
+import { readStudyReminder, saveStudyReminder } from "@/lib/togetherStudy";
 import { BrujulaPanel } from "./BrujulaPanel";
 import { SinSesion } from "./SinSesion";
 import { useInicioDatos } from "./useInicioDatos";
@@ -16,6 +19,31 @@ function semanaActual(hoy: Date) {
   });
 }
 const mismoDia = (a: Date, b: Date) => a.toDateString() === b.toDateString();
+
+function SiguientePasoTogether({ userId }: { userId: string }) {
+  const [recordatorio, setRecordatorio] = useState(() => readStudyReminder(userId));
+  const [error, setError] = useState(false);
+  if (!recordatorio) return null;
+
+  return (
+    <section className="vx-card" aria-labelledby="vx-together-meta">
+      <header><h2 id="vx-together-meta">Siguiente paso de Together</h2></header>
+      <p className="vx-text break-words">{recordatorio.goal}</p>
+      <p className="vx-empty">
+        {recordatorio.next === "ayuda" ? "Marcaste que necesitas ayuda. Puedes consultar las opciones de Apoyo." : "Guardado en este navegador."}
+      </p>
+      <div className="flex flex-wrap gap-4">
+        <Link className="vx-link" href={`/together?${new URLSearchParams({ oa: recordatorio.oaId, retomar: "1" })}`}>Retomar en Together</Link>
+        {recordatorio.next === "ayuda" && <Link className="vx-link" href="/vortice/apoyo">Ver opciones de apoyo</Link>}
+        <button type="button" className="vx-link" onClick={() => {
+          if (saveStudyReminder(userId, null)) setRecordatorio(null);
+          else setError(true);
+        }}>Quitar recordatorio</button>
+      </div>
+      {error && <p role="alert">No pudimos quitar el recordatorio. Inténtalo de nuevo.</p>}
+    </section>
+  );
+}
 
 export default function VorticeSemana() {
   const datos = useInicioDatos({ brujula: true, mapa: true });
@@ -41,6 +69,7 @@ export default function VorticeSemana() {
     <VorticeShell variante="estudiante" activo="semana" nombre={nombre} detalle={nivel?.name ?? "Sin curso asignado"} tramo={ov?.track} salirHref={datos.salir}>
       <div className="vx-pagina">
         <h1 className="vx-titulo">Mi semana</h1>
+        {datos.usuario.data?.id && <SiguientePasoTogether key={datos.usuario.data.id} userId={datos.usuario.data.id} />}
         <BrujulaPanel
           panel={datos.panel.data ?? undefined}
           cargando={datos.panel.isLoading}

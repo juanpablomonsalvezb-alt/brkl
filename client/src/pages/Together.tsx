@@ -1,39 +1,12 @@
-/**
- * Together — sala de estudio en silencio (body doubling). Video real en loop
- * de fondo (generado, sin audio) — el usuario elige entre 4 escritorios
- * (ESCENAS) antes de entrar, guardado en localStorage. Widgets a los
- * costados para dejar el centro despejado (el video es el protagonista, no
- * el UI). Al entrar, el video hace fade-in — nunca aparece de golpe.
- *
- * Solo nombre para entrar, sin correo ni login (se quitó el correo obligatorio
- * a pedido — ya no hay captación de lead acá). El clientId sigue siendo el
- * único identificador anónimo en localStorage frente al servidor.
- *
- * Duración: 30/60/90/120 min, sin ciclo de pausa automática — sesión única
- * que cuenta hacia atrás, coherente con "cuánto voy a estudiar hoy" en vez
- * de forzar el ritmo Pomodoro de 25/5 a todo el mundo.
- *
- * Presencia: la real (heartbeat/DB) se completa con nombres y materias
- * FICTICIOS cuando hay poca gente real conectada, para que la sala nunca
- * se sienta vacía — mismo patrón de "actividad ambiental" que usan varias
- * plataformas de este tipo. Se regenera cada ~40s con una semilla por
- * bloque de tiempo (no random puro), así no cambia de golpe en cada poll.
- * Marcado explícito acá para que quede claro qué es real y qué no.
- *
- * Salas privadas: /together/<sala> es una sala aparte para estudiar con
- * amigos (el link se comparte desde "Invitar"). Ahí solo se ve presencia
- * real — nombres ficticios en una sala de amigos no tendrían sentido.
- *
- * Tarjeta para compartir: al terminar el tiempo o al salir con ≥1 min
- * estudiado se genera una imagen vertical (canvas, 1080×1920) para
- * historias de Instagram/TikTok.
- */
+// Together — sala silenciosa con ambientes grabados y presencia anónima.
 import { useEffect, useMemo, useRef, useState } from "react";
-import { useLocation, useRoute } from "wouter";
+import { Link, useLocation, useRoute, useSearch } from "wouter";
+import { useAuth } from "@/hooks/use-auth";
+import { Dialog, DialogContent, DialogDescription, DialogTitle } from "@/components/ui/dialog";
+import { aulaStudyHref, readStudyReminder, saveStudyReminder, validStudyObjective } from "@/lib/togetherStudy";
 import { Play, Pause, RotateCcw, Music, VolumeX, ArrowLeft, Plus, X, Check, Users, Volume2, Image, UserPlus, Share2, Download } from "lucide-react";
 
 const LAMP = "#F2B84B";
-const LAMP_SOFT = "#E0A02E";
 const PAPER = "#FBF6EC";
 const INK_SOFT_LIGHT = "rgba(251,246,236,.7)";
 const SAGE = "#7FCB9E";
@@ -43,7 +16,7 @@ const GLASS = "rgba(11,21,38,.6)";
 const DISPLAY = "'Fraunces', Georgia, serif";
 const BODY = "'Lexend', system-ui, sans-serif";
 
-const DURACIONES = [30, 60, 90, 120]; // minutos
+const DURACIONES = [5, 10, 15, 30, 60, 90, 120]; // minutos
 
 const SONIDOS = [
   { id: "lofi", label: "Lofi", src: "/together/lofi-ambiente.mp3" },
@@ -68,8 +41,9 @@ const SITIO = "https://www.barkleyinstituto.cl";
 const SALA_VALIDA = /^[a-z0-9-]{3,24}$/; // mismo formato que valida el servidor
 
 function nuevaSala() {
+  const caracteres = "abcdefghjkmnpqrstuvwxyz23456789";
   const bytes = crypto.getRandomValues(new Uint8Array(6));
-  return Array.from(bytes, (b) => "abcdefghjkmnpqrstuvwxyz23456789"[b % 31]).join("");
+  return Array.from(bytes, (b) => caracteres[b % caracteres.length]).join("");
 }
 
 function formatoDuracion(seg: number) {
@@ -235,7 +209,6 @@ function getClientId() {
   return id;
 }
 
-type Presencia = { displayName: string; subject?: string };
 type Tarea = { id: string; texto: string; hecha: boolean };
 
 function useTareas() {
@@ -253,19 +226,6 @@ function useTareas() {
   return { tareas, setTareas };
 }
 
-/* Presencia simulada — nombres y materias ficticios para que la sala nunca
-   se sienta vacía. PRNG con semilla (LCG simple) en vez de Math.random()
-   puro: así la composición solo cambia cada ~40s, no en cada re-render. */
-const NOMBRES_FICTICIOS = [
-  "Martina", "Benjamín", "Antonia", "Vicente", "Isidora", "Matías", "Florencia",
-  "Joaquín", "Catalina", "Agustín", "Josefa", "Tomás", "Constanza", "Diego",
-  "Valentina", "Cristóbal", "Emilia", "Sebastián", "Amanda", "Nicolás",
-];
-const MATERIAS_FICTICIAS = [
-  "Matemáticas", "Lenguaje", "Historia", "Ciencias", "Inglés", "PAES",
-  "Física", "Química", "Biología", "Filosofía",
-];
-
 const FRASES_MOTIVACIONALES = [
   "El progreso no se nota día a día, se nota mes a mes.",
   "No necesitas motivación, necesitas un plan y 25 minutos.",
@@ -281,23 +241,6 @@ const FRASES_MOTIVACIONALES = [
   "Lo que haces en silencio, hoy, se nota después.",
 ];
 
-function seedRandom(seed: number) {
-  let s = seed % 2147483647;
-  if (s <= 0) s += 2147483646;
-  return () => (s = (s * 16807) % 2147483647) / 2147483647;
-}
-
-function presenciaSimulada(): Presencia[] {
-  const bloque = Math.floor(Date.now() / 40_000); // cambia cada ~40s
-  const rand = seedRandom(bloque);
-  const cantidad = 2 + Math.floor(rand() * 4); // 2 a 5
-  const nombres = [...NOMBRES_FICTICIOS].sort(() => rand() - 0.5).slice(0, cantidad);
-  return nombres.map((n) => ({
-    displayName: n,
-    subject: rand() > 0.15 ? MATERIAS_FICTICIAS[Math.floor(rand() * MATERIAS_FICTICIAS.length)] : undefined,
-  }));
-}
-
 function Anillo({ segundos, total }: { segundos: number; total: number }) {
   const r = 46;
   const c = 2 * Math.PI * r;
@@ -305,7 +248,7 @@ function Anillo({ segundos, total }: { segundos: number; total: number }) {
   const mm = String(Math.floor(segundos / 60)).padStart(2, "0");
   const ss = String(segundos % 60).padStart(2, "0");
   return (
-    <svg width={110} height={110} viewBox="0 0 110 110" style={{ filter: `drop-shadow(0 0 14px ${LAMP}55)`, flexShrink: 0 }}>
+    <svg role="timer" aria-label="Tiempo restante" width={110} height={110} viewBox="0 0 110 110" style={{ filter: `drop-shadow(0 0 14px ${LAMP}55)`, flexShrink: 0 }}>
       <circle cx={55} cy={55} r={r} fill="none" stroke="rgba(251,246,236,.12)" strokeWidth={6} />
       <circle
         cx={55} cy={55} r={r} fill="none" stroke={LAMP} strokeWidth={6} strokeLinecap="round"
@@ -381,7 +324,7 @@ export default function Together() {
   useEffect(() => {
     document.title = "Together — Sala de estudio en silencio | Barkley";
     const desc = document.querySelector('meta[name="description"]');
-    if (desc) desc.setAttribute("content", "Estudia acompañado sin clases en vivo. Video ambiental, cronómetro, lista de tareas y presencia real de otros estudiantes — el mismo principio de body doubling que ayuda a sostener el foco en TDAH.");
+    if (desc) desc.setAttribute("content", "Estudia en silencio con video ambiental, cronómetro, lista de tareas y un contador anónimo de la sala.");
     const canonical = document.querySelector('link[rel="canonical"]');
     if (canonical) canonical.setAttribute("href", "https://www.barkleyinstituto.cl/together");
     const id = "together-fonts";
@@ -395,6 +338,16 @@ export default function Together() {
 
   const [, params] = useRoute("/together/:sala");
   const [, navegar] = useLocation();
+  const query = new URLSearchParams(useSearch());
+  const objetivo = query.get("oa");
+  const oaId = validStudyObjective(objetivo) ? objetivo : null;
+  const { user } = useAuth();
+  const userId = user?.id;
+  const retomar = query.get("retomar") === "1";
+  const metaGuardada = useMemo(() => {
+    const recordatorio = userId && retomar ? readStudyReminder(userId) : null;
+    return recordatorio?.oaId === oaId ? recordatorio?.goal : undefined;
+  }, [userId, retomar, oaId]);
   const sala = params?.sala && SALA_VALIDA.test(params.sala) ? params.sala : null;
   const [aviso, setAviso] = useState<string | null>(null);
   useEffect(() => {
@@ -411,12 +364,15 @@ export default function Together() {
     else if (r === "fallo") setAviso(`Comparte este link: ${SITIO}/together/${codigo}`);
   };
 
-  const [nombre, setNombre] = useState("");
-  const [materia, setMateria] = useState("");
+  const [metaEditada, setMetaEditada] = useState<string | null>(null);
+  const materia = metaEditada ?? metaGuardada ?? (oaId ? (query.get("meta") ?? "").slice(0, 120) : "");
+  const [movimiento, setMovimiento] = useState(() => !window.matchMedia("(prefers-reduced-motion: reduce)").matches);
+  const [modoSimple, setModoSimple] = useState(false);
+  const [cierre, setCierre] = useState(false);
+  const [errorCierre, setErrorCierre] = useState(false);
   const [unido, setUnido] = useState(false);
   const [videoVisible, setVideoVisible] = useState(false);
-  const [presentesReal, setPresentesReal] = useState<Presencia[]>([]);
-  const [presentesFicticios, setPresentesFicticios] = useState<Presencia[]>(presenciaSimulada());
+  const [presencia, setPresencia] = useState<{ sala: string | null; activos: number } | null>(null);
   const [frase] = useState(() => FRASES_MOTIVACIONALES[Math.floor(Math.random() * FRASES_MOTIVACIONALES.length)]);
 
   const [escenaId, setEscenaId] = useState<EscenaId>(() => {
@@ -472,18 +428,11 @@ export default function Together() {
     setSonidosActivos(new Set());
   };
 
-  const portadaRef = useRef<HTMLVideoElement>(null);
   const salaVideoRef = useRef<HTMLVideoElement>(null);
-  useEffect(() => {
-    if (unido) salaVideoRef.current?.play().catch(() => {});
-    else portadaRef.current?.play().catch(() => {});
-  }, [unido]);
-
-  const puedeUnirse = nombre.trim().length > 0;
-
-  const [duracionMin, setDuracionMin] = useState(30);
+  const duracionInicial = oaId ? 10 : 30;
+  const [duracionMin, setDuracionMin] = useState(duracionInicial);
   const total = duracionMin * 60;
-  const [segundos, setSegundos] = useState(30 * 60);
+  const [segundos, setSegundos] = useState(duracionInicial * 60);
   const [corriendo, setCorriendo] = useState(false);
   const [estudiado, setEstudiado] = useState(0); // segundos reales con el timer corriendo
   const [tarjeta, setTarjeta] = useState<null | "fin" | "salida">(null);
@@ -504,16 +453,42 @@ export default function Together() {
 
   const salir = () => {
     setTarjeta(null);
+    setModoSimple(false);
+    setPresencia(null);
+    detenerTodo();
     setCorriendo(false);
     setEstudiado(0);
     setSegundos(duracionMin * 60);
     setUnido(false);
   };
-  const pedirSalida = () => (estudiado >= 60 ? abrirTarjeta("salida") : salir());
+  const abrirCierre = () => {
+    setCorriendo(false);
+    setErrorCierre(false);
+    setCierre(true);
+  };
 
-  const heartbeatRef = useRef<ReturnType<typeof setInterval> | null>(null);
-  const pollRef = useRef<ReturnType<typeof setInterval> | null>(null);
-  const ficticiosRef = useRef<ReturnType<typeof setInterval> | null>(null);
+  const pedirSalida = () => {
+    if (oaId) abrirCierre();
+    else if (estudiado >= 60) abrirTarjeta("salida");
+    else salir();
+  };
+
+  const cerrarBloque = (next: "listo" | "seguir" | "ayuda") => {
+    if (!oaId) return;
+    if (next !== "listo") {
+      if (!user || !saveStudyReminder(user.id, { oaId, goal: materia.trim() || "Retomar la lección", next })) {
+        setErrorCierre(true);
+        return;
+      }
+      navegar("/vortice/semana");
+      return;
+    }
+    if (user && readStudyReminder(user.id)?.oaId === oaId && !saveStudyReminder(user.id, null)) {
+      setErrorCierre(true);
+      return;
+    }
+    navegar(aulaStudyHref(oaId));
+  };
 
   useEffect(() => {
     if (!corriendo) return;
@@ -527,7 +502,8 @@ export default function Together() {
   useEffect(() => {
     if (segundos !== 0) return;
     setCorriendo(false);
-    if (estudiado >= 60) abrirTarjeta("fin");
+    if (oaId) abrirCierre();
+    else if (estudiado >= 60) abrirTarjeta("fin");
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [segundos]);
 
@@ -541,67 +517,57 @@ export default function Together() {
   useEffect(() => {
     if (!unido) return;
     const clientId = getClientId();
+    const controller = new AbortController();
+    const consulta = new URLSearchParams({ conteo: "1" });
+    if (sala) consulta.set("sala", sala);
 
-    const latir = () => {
-      fetch("/api/together/heartbeat", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ clientId, displayName: nombre || "Anónimo", subject: materia || undefined, room: sala ?? undefined }),
-      }).catch(() => {});
+    const latir = () => fetch("/api/together/heartbeat", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ clientId, room: sala ?? undefined }),
+      signal: controller.signal,
+    }).catch(() => {});
+
+    const consultar = async () => {
+      try {
+        const respuesta = await fetch(`/api/together/presence?${consulta}`, { signal: controller.signal });
+        if (!respuesta.ok) throw new Error("Presencia no disponible");
+        const { activos } = await respuesta.json();
+        if (!controller.signal.aborted) setPresencia({ sala, activos });
+      } catch {
+        if (!controller.signal.aborted) setPresencia(null);
+      }
     };
-    const consultar = () => {
-      fetch(sala ? `/api/together/presence?sala=${sala}` : "/api/together/presence")
-        .then((r) => r.json())
-        .then(setPresentesReal)
-        .catch(() => {});
-    };
 
-    latir();
-    consultar();
-    setPresentesFicticios(presenciaSimulada());
-    heartbeatRef.current = setInterval(latir, 15_000);
-    pollRef.current = setInterval(consultar, 5_000);
-    ficticiosRef.current = setInterval(() => setPresentesFicticios(presenciaSimulada()), 40_000);
-
+    void latir().then(consultar);
+    const heartbeat = setInterval(latir, 15_000);
+    const poll = setInterval(consultar, 5_000);
     return () => {
-      if (heartbeatRef.current) clearInterval(heartbeatRef.current);
-      if (pollRef.current) clearInterval(pollRef.current);
-      if (ficticiosRef.current) clearInterval(ficticiosRef.current);
+      controller.abort();
+      clearInterval(heartbeat);
+      clearInterval(poll);
     };
-  }, [unido, nombre, materia, sala]);
+  }, [unido, sala]);
 
-  const presentes = useMemo(
-    () => (sala ? presentesReal : [...presentesReal, ...presentesFicticios]),
-    [sala, presentesReal, presentesFicticios],
-  );
+  const activos = presencia?.sala === sala ? presencia.activos : null;
 
   return (
     <div style={{ position: "relative", height: "100vh", overflow: "hidden", background: "#0B1526", color: PAPER, fontFamily: BODY }}>
-      {/* Video ambiental en loop, de fondo, sin audio — hace fade-in al entrar a la sala.
-          autoPlay solo no dispara el play() de forma confiable en todos los
-          navegadores (visto en móvil), por eso se fuerza vía ref + onCanPlay. */}
-      <video
-        key={escenaId}
-        ref={salaVideoRef}
-        src={escena.src}
-        autoPlay loop muted playsInline
-        onCanPlay={(e) => e.currentTarget.play().catch(() => {})}
-        style={{
-          position: "absolute", inset: 0, width: "100%", height: "100%", objectFit: "cover", zIndex: 0,
-          opacity: unido && videoVisible ? 1 : 0, transition: "opacity 1.4s ease",
-        }}
-      />
-      {/* Video de portada para la pantalla de ingreso — se detiene al unirse
-          para no competir con el fade-in del video de la sala. autoPlay solo
-          no siempre dispara el play() real, por eso se fuerza en el ref. */}
-      {!unido && (
+      {movimiento && !modoSimple ? (
         <video
-          ref={portadaRef}
-          src="/together/portada.mp4"
+          key={unido ? escenaId : "portada"}
+          ref={salaVideoRef}
+          src={unido ? escena.src : ESCENAS[0].src}
           autoPlay loop muted playsInline
-          onCanPlay={(e) => e.currentTarget.play().catch(() => {})}
-          style={{ position: "absolute", inset: 0, width: "100%", height: "100%", objectFit: "cover", zIndex: 0 }}
+          onCanPlay={(event) => event.currentTarget.play().catch(() => {})}
+          aria-hidden="true"
+          style={{
+            position: "absolute", inset: 0, width: "100%", height: "100%", objectFit: "cover",
+            opacity: unido && !videoVisible ? 0 : 1, transition: "opacity 1.4s ease",
+          }}
         />
+      ) : (
+        <img src={unido ? escena.thumb : ESCENAS[0].thumb} alt="" style={{ position: "absolute", inset: 0, width: "100%", height: "100%", objectFit: "cover" }} />
       )}
       <div style={{ position: "absolute", inset: 0, background: "linear-gradient(180deg, rgba(11,21,38,.55) 0%, rgba(11,21,38,.3) 45%, rgba(11,21,38,.8) 100%)", zIndex: 1 }} />
 
@@ -617,7 +583,22 @@ export default function Together() {
               <div style={{ width: 34, height: 34, background: PAPER, borderRadius: 5, color: "#0B1526", fontWeight: 700, fontSize: 13, display: "flex", alignItems: "center", justifyContent: "center", fontFamily: DISPLAY, flexShrink: 0 }}>BK</div>
               <span style={{ fontWeight: 500, color: PAPER, fontSize: 13, whiteSpace: "nowrap", textShadow: "0 1px 4px rgba(0,0,0,.5)" }}>Barkley Online</span>
             </a>
-            <div style={{ display: "flex", gap: 8 }}>
+            <div className="flex flex-wrap gap-2">
+              {!modoSimple && <button type="button" aria-pressed={!movimiento} onClick={() => setMovimiento((activo) => !activo)}
+                className="rounded-full border border-white/25 bg-[#0B1526]/70 px-3 py-2 text-xs font-semibold">
+                Fondo quieto
+              </button>}
+              {unido && (
+                <button type="button" aria-pressed={modoSimple}
+                  className="rounded-full border border-white/25 bg-[#0B1526]/70 px-3 py-2 text-xs font-semibold aria-pressed:bg-[#F2B84B] aria-pressed:text-[#0B1526]"
+                  onClick={() => {
+                    setModoSimple((activo) => !activo);
+                    setEscenaAbierta(false);
+                    setMezcladorAbierto(false);
+                  }}>
+                  Modo simple
+                </button>
+              )}
               {unido && (
                 <button
                   onClick={pedirSalida}
@@ -626,7 +607,7 @@ export default function Together() {
                   <ArrowLeft style={{ width: 13, height: 13 }} /> Salir
                 </button>
               )}
-              {unido && (
+              {unido && !oaId && !modoSimple && (
                 <button
                   onClick={invitar}
                   style={{ display: "flex", alignItems: "center", gap: 6, background: LAMP, color: "#0B1526", border: "none", borderRadius: 999, padding: "8px 13px", fontSize: 12.5, fontWeight: 700, cursor: "pointer", whiteSpace: "nowrap" }}
@@ -634,7 +615,7 @@ export default function Together() {
                   <UserPlus style={{ width: 13, height: 13 }} /> Invitar
                 </button>
               )}
-              {unido && (
+              {unido && !modoSimple && (
                 <div ref={escenaMenuRef} style={{ position: "relative" }}>
                   <button
                     onClick={() => setEscenaAbierta((m) => !m)}
@@ -663,7 +644,7 @@ export default function Together() {
                   )}
                 </div>
               )}
-              <div ref={mezcladorRef} style={{ position: "relative" }}>
+              {!modoSimple && <div ref={mezcladorRef} style={{ position: "relative" }}>
                 <button
                   onClick={() => setMezcladorAbierto((m) => !m)}
                   style={{ display: "flex", alignItems: "center", gap: 6, background: GLASS, backdropFilter: "blur(6px)", color: PAPER, border: `1px solid ${RULE_DARK}`, borderRadius: 999, padding: "8px 13px", fontSize: 12.5, fontWeight: 600, cursor: "pointer", whiteSpace: "nowrap" }}
@@ -702,7 +683,7 @@ export default function Together() {
                     )}
                   </div>
                 )}
-              </div>
+              </div>}
             </div>
           </div>
         </header>
@@ -722,33 +703,22 @@ export default function Together() {
               </p>
 
               <div style={{ background: GLASS, borderRadius: 16, padding: "clamp(24px,5vw,32px)", border: `1px solid ${RULE_DARK}`, textAlign: "left", backdropFilter: "blur(10px)" }}>
+                <label htmlFor="together-meta" className="mb-2 block text-sm font-semibold">Meta del bloque (opcional)</label>
                 <input
-                  value={nombre}
-                  onChange={(e) => setNombre(e.target.value)}
-                  placeholder="Tu nombre o apodo"
-                  maxLength={40}
-                  style={{ width: "100%", padding: "12px 14px", borderRadius: 8, border: `1.5px solid ${RULE_DARK}`, fontFamily: BODY, fontSize: 15, marginBottom: 18, background: "rgba(0,0,0,.3)", color: PAPER }}
-                />
-                <input
+                  id="together-meta"
                   value={materia}
-                  onChange={(e) => setMateria(e.target.value)}
-                  placeholder="¿Qué vas a estudiar? (opcional)"
-                  maxLength={60}
+                  onChange={(e) => setMetaEditada(e.target.value)}
+                  placeholder="¿Qué quieres avanzar?"
+                  maxLength={120}
                   style={{ width: "100%", padding: "12px 14px", borderRadius: 8, border: `1.5px solid ${RULE_DARK}`, fontFamily: BODY, fontSize: 15, marginBottom: 18, background: "rgba(0,0,0,.3)", color: PAPER }}
                 />
-
                 <button
-                  onClick={() => puedeUnirse && setUnido(true)}
-                  disabled={!puedeUnirse}
-                  style={{
-                    width: "100%", background: puedeUnirse ? LAMP : "rgba(251,246,236,.15)", color: puedeUnirse ? "#0B1526" : INK_SOFT_LIGHT,
-                    border: "none", borderRadius: 999, padding: "13px 20px", fontSize: 15, fontWeight: 700,
-                    cursor: puedeUnirse ? "pointer" : "not-allowed",
-                  }}
+                  onClick={() => setUnido(true)}
+                  style={{ width: "100%", background: LAMP, color: "#0B1526", border: "none", borderRadius: 999, padding: "13px 20px", fontSize: 15, fontWeight: 700, cursor: "pointer" }}
                 >
-                  {sala ? "Entrar a la sala de mis amigos" : "Entrar a la sala"}
+                  {sala ? "Entrar a la sala por enlace" : "Entrar a la sala"}
                 </button>
-                {!sala && (
+                {!sala && !oaId && (
                   <button
                     onClick={() => navegar(`/together/${nuevaSala()}`)}
                     style={{ width: "100%", marginTop: 10, background: "none", color: PAPER, border: `1px solid ${RULE_DARK}`, borderRadius: 999, padding: "11px 20px", fontSize: 14, fontWeight: 600, cursor: "pointer", display: "flex", alignItems: "center", justifyContent: "center", gap: 7 }}
@@ -762,16 +732,19 @@ export default function Together() {
         ) : (
           <>
             {/* Widgets por los costados — el centro del video queda libre */}
-            <div style={{ flex: 1, display: "flex", alignItems: "center", justifyContent: "space-between", padding: "0 clamp(16px,4vw,40px)", gap: 16 }}>
+            <div className={`flex flex-1 flex-wrap items-center justify-center gap-4 px-4 py-4 sm:px-8 ${modoSimple ? "" : "sm:justify-between"}`}>
               {/* Izquierda: timer */}
               <div style={{ background: GLASS, backdropFilter: "blur(10px)", border: `1px solid ${RULE_DARK}`, borderRadius: 14, padding: "16px 18px", display: "flex", flexDirection: "column", alignItems: "center", gap: 12, flexShrink: 0 }}>
+                {modoSimple && materia.trim() && <h2 className="max-w-[min(30rem,75vw)] break-words text-center text-lg font-semibold">{materia.trim()}</h2>}
                 <Anillo segundos={segundos} total={total} />
-                <div style={{ display: "flex", gap: 4 }}>
+                {!modoSimple && <div className="flex max-w-[260px] flex-wrap justify-center gap-1">
                   {DURACIONES.map((d) => (
                     <button
                       key={d}
                       onClick={() => { if (corriendo) return; setDuracionMin(d); setSegundos(d * 60); }}
                       disabled={corriendo}
+                      aria-label={`${d} minutos`}
+                      aria-pressed={duracionMin === d}
                       style={{
                         padding: "4px 8px", borderRadius: 6, fontSize: 11, fontWeight: 700,
                         background: duracionMin === d ? LAMP : "rgba(251,246,236,.1)",
@@ -782,55 +755,71 @@ export default function Together() {
                       {d < 60 ? `${d}m` : `${Math.floor(d / 60)}h${d % 60 ? "30" : ""}`}
                     </button>
                   ))}
-                </div>
+                </div>}
                 <div style={{ display: "flex", gap: 6 }}>
                   <button
-                    onClick={() => setCorriendo((c) => !c)}
+                    onClick={() => {
+                      if (segundos === 0) setSegundos(duracionMin * 60);
+                      setCorriendo((c) => !c);
+                    }}
                     style={{ display: "flex", alignItems: "center", gap: 6, background: LAMP, color: "#0B1526", border: "none", borderRadius: 999, padding: "6px 14px", fontSize: 12, fontWeight: 700, cursor: "pointer" }}
                   >
                     {corriendo ? <Pause style={{ width: 12, height: 12 }} /> : <Play style={{ width: 12, height: 12 }} />}
                     {corriendo ? "Pausar" : "Empezar"}
                   </button>
-                  <button
+                  {!modoSimple && <button
                     onClick={() => { setCorriendo(false); setSegundos(duracionMin * 60); }}
+                    aria-label="Reiniciar temporizador"
                     style={{ display: "flex", alignItems: "center", gap: 6, background: "rgba(251,246,236,.1)", color: PAPER, border: "none", borderRadius: 999, padding: "6px 10px", fontSize: 12, fontWeight: 600, cursor: "pointer" }}
                   >
                     <RotateCcw style={{ width: 12, height: 12 }} />
-                  </button>
+                  </button>}
                 </div>
               </div>
 
               {/* Derecha: tareas + presencia apiladas */}
-              <div style={{ display: "flex", flexDirection: "column", gap: 12, flexShrink: 0 }}>
+              <div className={modoSimple ? "hidden" : "flex shrink-0 flex-col gap-3"}>
                 <ListaTareas />
                 <div style={{ background: GLASS, backdropFilter: "blur(10px)", border: `1px solid ${RULE_DARK}`, borderRadius: 14, padding: "12px 16px", width: 260 }}>
-                  <p style={{ fontSize: 11, fontWeight: 700, letterSpacing: "0.06em", textTransform: "uppercase", color: LAMP, margin: "0 0 8px", display: "flex", alignItems: "center", gap: 6 }}>
-                    <Users style={{ width: 12, height: 12 }} /> {presentes.length} estudiando{sala ? " · tu sala" : ""}
+                  <p className="flex items-center gap-2 text-xs font-semibold text-[#F2B84B]">
+                    <Users aria-hidden="true" className="size-3" />
+                    {activos === null ? "Presencia no disponible" : `${activos} ${activos === 1 ? "conexión activa" : "conexiones activas"}`}
                   </p>
-                  <div style={{ display: "flex", flexDirection: "column", gap: 5, maxHeight: 90, overflowY: "auto" }}>
-                    {presentes.map((p, i) => (
-                      <div key={i} style={{ display: "flex", alignItems: "center", gap: 7 }}>
-                        <span style={{
-                          width: 16, height: 16, borderRadius: "50%", background: LAMP_SOFT, color: "#0B1526",
-                          fontSize: 9, fontWeight: 700, display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0,
-                        }}>
-                          {p.displayName.trim().charAt(0).toUpperCase() || "?"}
-                        </span>
-                        <span style={{ fontSize: 12, fontWeight: 600, flex: 1, overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap" }}>{p.displayName}</span>
-                      </div>
-                    ))}
-                  </div>
+                  <p className="mt-1 text-xs text-white/75">Los ambientes son grabados.</p>
+                  {materia.trim() && <p className="mt-2 break-words text-sm">Mi meta: {materia.trim()}</p>}
                 </div>
               </div>
             </div>
 
             {/* Frase motivacional — abajo al centro, discreta */}
-            <div style={{ padding: "0 24px 24px", textAlign: "center" }}>
+            {!modoSimple && <div style={{ padding: "0 24px 24px", textAlign: "center" }}>
               <p style={{ fontFamily: DISPLAY, fontSize: "clamp(14px,2vw,17px)", fontStyle: "italic", color: "rgba(251,246,236,.75)", margin: 0, textShadow: "0 1px 8px rgba(0,0,0,.6)" }}>
                 "{frase}"
               </p>
-            </div>
+            </div>}
           </>
+        )}
+
+        {oaId && (
+          <Dialog open={cierre} onOpenChange={setCierre}>
+            <DialogContent>
+              <DialogTitle>¿Cómo te fue con tu meta?</DialogTitle>
+              <DialogDescription>
+                Puedes guardar un siguiente paso en Mi semana en este navegador.
+              </DialogDescription>
+              <div className="grid gap-2">
+                <button type="button" className="rounded-lg border px-4 py-2 text-left" onClick={() => cerrarBloque("listo")}>Lo terminé</button>
+                {user && (
+                  <>
+                    <button type="button" className="rounded-lg border px-4 py-2 text-left" onClick={() => cerrarBloque("seguir")}>Guardar para seguir después</button>
+                    <button type="button" className="rounded-lg border px-4 py-2 text-left" onClick={() => cerrarBloque("ayuda")}>Guardar que necesito ayuda</button>
+                  </>
+                )}
+                <Link className="rounded-lg border px-4 py-2" href={aulaStudyHref(oaId)}>Volver al Aula sin guardar</Link>
+              </div>
+              {errorCierre && <p role="alert">No pudimos actualizar el recordatorio en este navegador.</p>}
+            </DialogContent>
+          </Dialog>
         )}
 
         {tarjeta && (

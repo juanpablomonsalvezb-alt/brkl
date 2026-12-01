@@ -4,7 +4,7 @@ import type { VorticeOverview } from "@shared/vortice";
 import type { BloqueEstudio, BrujulaGoal, PreferenciasBrujula } from "@shared/brujula";
 import type { PanelBrujula } from "@shared/brujulaPanel";
 
-interface Usuario { firstName: string | null; name: string | null }
+interface Usuario { id: string; firstName: string | null; name: string | null }
 interface Semana { saved: boolean; goals: BrujulaGoal[] }
 interface BloquesRes { weekStart: string; preferencias: PreferenciasBrujula; saved: boolean; bloques: BloqueEstudio[] }
 interface Repaso { domains: { due: number }[] }

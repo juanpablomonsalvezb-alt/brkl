@@ -1063,10 +1063,9 @@ export type InsertPaesSubscription = z.infer<typeof insertPaesSubscriptionSchema
 
 // ============================================
 // Together — sala de estudio en silencio (body doubling).
-// Acceso solo con nombre — sin correo, sin login, sin contraseña. La columna
-// email se eliminó (migración 0001): nunca se pidió ni se usó. El clientId
-// sigue siendo anónimo en localStorage y es lo único que identifica la
-// pestaña frente al servidor. Filas con lastSeen > 30s se tratan como
+// La sala registra solo un identificador aleatorio y un código de sala.
+// Las columnas de nombre y materia se conservan por compatibilidad.
+// Filas con lastSeen > 30s se tratan como
 // desconectadas; las de más de 1 hora se borran (server/retencion.ts).
 // ============================================
 export const togetherPresence = sqliteTable("together_presence", {
@@ -1076,7 +1075,7 @@ export const togetherPresence = sqliteTable("together_presence", {
   email: text("email").notNull().default(""),
   subject: text("subject"),
   lastSeen: integer("last_seen", { mode: "timestamp" }).notNull(),
-  // Sala privada (/together/<sala>). null = sala general.
+  // Sala por enlace (/together/<sala>). null = sala general.
   room: text("room"),
 });
 
@@ -1084,8 +1083,6 @@ export const togetherRoomSchema = z.string().regex(/^[a-z0-9-]{3,24}$/);
 
 export const insertTogetherHeartbeatSchema = z.object({
   clientId: z.string().trim().min(6).max(60),
-  displayName: z.string().trim().min(1).max(40),
-  subject: z.string().trim().max(60).optional(),
   room: togetherRoomSchema.optional(),
 });
 

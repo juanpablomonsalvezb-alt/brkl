@@ -1,7 +1,7 @@
 import type { Express, RequestHandler, Response } from "express";
 import { createServer, type Server } from "http";
 import { z } from "zod";
-import { and, eq, gte, isNull } from "drizzle-orm";
+import { and, count, eq, gte, isNull } from "drizzle-orm";
 import { storage } from "./storage";
 import { previewTestLogin, registerPreviewLoginPages } from "./previewLogin";
 import { setupAuth, registerAuthRoutes, isAuthenticated } from "./replit_integrations/auth";
@@ -450,16 +450,16 @@ export async function registerRoutes(
   app.post("/api/together/heartbeat", async (req, res) => {
     const parsed = insertTogetherHeartbeatSchema.safeParse(req.body);
     if (!parsed.success) {
-      return res.status(400).json({ message: "Nombre requerido para entrar a la sala" });
+      return res.status(400).json({ message: "Presencia inválida" });
     }
     try {
       const now = new Date();
       await db
         .insert(togetherPresence)
-        .values({ ...parsed.data, lastSeen: now })
+        .values({ clientId: parsed.data.clientId, displayName: "Anónimo", room: parsed.data.room ?? null, lastSeen: now })
         .onConflictDoUpdate({
           target: togetherPresence.clientId,
-          set: { displayName: parsed.data.displayName, subject: parsed.data.subject, room: parsed.data.room ?? null, lastSeen: now },
+          set: { displayName: "Anónimo", subject: null, room: parsed.data.room ?? null, lastSeen: now },
         });
       // ponytail: limpieza en el propio latido (un DELETE sobre tabla chica); cron si la tabla crece.
       await purgarPresenciaVieja(db, now);
@@ -470,18 +470,23 @@ export async function registerRoutes(
   });
 
   app.get("/api/together/presence", async (req, res) => {
+    res.setHeader("Cache-Control", "no-store");
+    const soloConteo = req.query.conteo === "1";
+    const sala = togetherRoomSchema.safeParse(req.query.sala);
+    if (req.query.sala !== undefined && !sala.success) return res.status(400).json({ message: "Sala inválida" });
     try {
       const cutoff = new Date(Date.now() - 30_000);
-      const sala = togetherRoomSchema.safeParse(req.query.sala);
-      const activos = await db
-        .select()
+      const [presencia] = await db
+        .select({ activos: count() })
         .from(togetherPresence)
         .where(and(
           gte(togetherPresence.lastSeen, cutoff),
           sala.success ? eq(togetherPresence.room, sala.data) : isNull(togetherPresence.room),
         ));
-      res.json(activos.map((r) => ({ displayName: r.displayName, subject: r.subject })));
+      // Mantiene la forma de respuesta para pestañas abiertas con el frontend anterior.
+      res.json(soloConteo ? presencia : Array.from({ length: presencia.activos }, () => ({ displayName: "Anónimo", subject: null })));
     } catch {
+      if (soloConteo) return res.status(503).json({ message: "Presencia no disponible" });
       res.json([]);
     }
   });
