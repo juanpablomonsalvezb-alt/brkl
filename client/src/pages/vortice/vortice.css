@@ -541,6 +541,7 @@
   }
   .vx-barra .vx-enlace-nav svg { width: 20px; height: 20px; }
   .vx-main { padding-bottom: calc(88px + env(safe-area-inset-bottom)); }
+  .vx-aula-con-barra { padding-bottom: calc(72px + env(safe-area-inset-bottom)); }
 }
 
 @media (min-width: 1024px) {

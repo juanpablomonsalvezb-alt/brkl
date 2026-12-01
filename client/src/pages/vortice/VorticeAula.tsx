@@ -8,6 +8,7 @@
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { Link, useRoute } from "wouter";
 import { togetherStudyHref } from "@/lib/togetherStudy";
+import { VorticeNavegacionMovil } from "@/components/vortice/VorticeShell";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import {
   ArrowLeft,
@@ -44,7 +45,7 @@ import {
 } from "@shared/aulaUniversal";
 import GuiaEstudioModulo from "@/components/vortice/GuiaEstudioModulo";
 import ComprobacionAutonomia from "./ComprobacionAutonomia";
-import "./vortice-editorial.css";
+import "./vortice.css";
 import "./aulaMiniaturas.css";
 
 interface ProgresoLeccionDTO extends GuardarProgresoLeccionInput {
@@ -482,7 +483,8 @@ export default function VorticeAula() {
   const diagLeccion = lecciones[idxDiag] ?? lecciones[0];
 
   return (
-    <div className="vx-editorial min-h-screen">
+    <div className="vx-editorial vx-aula-con-barra min-h-screen">
+      <VorticeNavegacionMovil variante="estudiante" activo="aula" />
       <header className="vx-topbar no-print">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 min-h-14 py-2 flex items-center justify-between flex-wrap gap-2">
           <Link href="/vortice" className="vx-pill-nav">

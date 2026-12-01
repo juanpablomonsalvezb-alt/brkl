@@ -398,6 +398,8 @@ try {
   const mas = `${barra} button`;
   const panelMas = '.vx-hoja-mas[data-variante="estudiante"]';
   await p.waitForSelector(barra, { visible: true });
+  assert.match(await p.$eval("#ini-saludo", (titulo) => titulo.textContent ?? ""),
+    /^(Buenos días|Buenas tardes|Buenas noches|Ya está amaneciendo), Prueba\. Tu siguiente paso$/);
   assert.deepEqual(await p.$$eval(`${barra} .vx-enlace-nav`, (items) => items.map((item) => item.textContent?.trim())),
     ["Inicio", "Aula", "Mi semana", "Más"]);
   await p.click(`${barra} a[href="/vortice/aula"]`);
