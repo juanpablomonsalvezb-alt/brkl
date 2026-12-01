@@ -299,7 +299,7 @@
       "destination": "/app.html"
     },
     {
-      "source": "/(dashboard|course|drive-sync|textbook-config|textbook-config-new|reservations|plan-settings|level-plan-settings|planes-2026|barkley-admin|evaluation-links-admin|gemini-copilots-admin|faq-admin|paes-admin|reservations-admin|academic-copilot|payment-result|plataforma|together|asi-trabajamos|vortice)(/.*)?",
+      "source": "/(dashboard|course|drive-sync|textbook-config|textbook-config-new|reservations|plan-settings|level-plan-settings|planes-2026|barkley-admin|evaluation-links-admin|gemini-copilots-admin|faq-admin|paes-admin|reservations-admin|academic-copilot|payment-result|plataforma|together|asi-trabajamos|vortice|mallas)(/.*)?",
       "destination": "/app.html"
     }
   ]
