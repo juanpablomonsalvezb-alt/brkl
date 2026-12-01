@@ -141,10 +141,15 @@ export async function loadVorticeOverview(
 }
 
 // Datos crudos del resumen (también los usan las notificaciones, que necesitan el detalle por módulo).
+const cacheDeliveryMode = new WeakMap<object, boolean>();
 async function tieneColumnaDeliveryMode(db: LibSQLDatabase<typeof schema>): Promise<boolean> {
+  const cached = cacheDeliveryMode.get(db);
+  if (cached !== undefined) return cached;
   try {
     const cols = await db.all<{ name: string }>(sql`PRAGMA table_info(level_subjects)`);
-    return cols.some((c) => String(c.name) === "delivery_mode");
+    const existe = cols.some((c) => String(c.name) === "delivery_mode");
+    cacheDeliveryMode.set(db, existe);
+    return existe;
   } catch {
     return false;
   }

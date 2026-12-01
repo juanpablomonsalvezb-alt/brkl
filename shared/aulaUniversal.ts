@@ -11,6 +11,18 @@ export const PASOS_LECCION = ["me_ubico", "aprende", "intentalo", "comprueba"] a
 export type PasoLeccion = (typeof PASOS_LECCION)[number];
 
 export type OaPilotoId = "oa7" | "oa8" | "oa10" | "oa11" | "oa13";
+export type OaLeccionId = string;
+
+export interface AsignaturaAulaResumen {
+  levelSubjectId: string;
+  levelId: string;
+  nivel: string;
+  asignatura: string;
+  slug: string;
+  dominioId: string | null;
+  totalLecciones: number;
+  evaluacionHref: string | null;
+}
 
 export const guardarProgresoLeccionSchema = z.object({
   pasoActual: z.enum(PASOS_LECCION),
@@ -105,10 +117,13 @@ export interface EjercicioSimplePublico {
 }
 
 export interface LeccionUniversalPublica {
-  oaId: OaPilotoId;
+  oaId: OaLeccionId;
   codigo: string;
   titulo: string;
   modulo: string;
+  curso?: string;
+  asignatura?: string;
+  evaluacionHref?: string | null;
   prioridad: "nucleo_examen" | "solo_nivel";
   objetivo: string;
   tiempoEstimadoMin: number;

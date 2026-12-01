@@ -1,10 +1,9 @@
-import { MessageCircle } from "lucide-react";
 import { Link, useSearch } from "wouter";
+import TutorVirtualPanel from "@/components/vortice/TutorVirtualPanel";
 import { VorticeShell } from "@/components/vortice/VorticeShell";
 import { VolverALeccion } from "@/components/vortice/VolverALeccion";
 import { validStudyObjective } from "@/lib/togetherStudy";
 import { AyudaTutor } from "./AyudaTutor";
-import { RobotTutor } from "./RobotTutor";
 import { SinSesion } from "./SinSesion";
 import { useInicioDatos } from "./useInicioDatos";
 import "./vortice.css";
@@ -29,11 +28,7 @@ export default function VorticeApoyo() {
         </section>
         <section className="vx-card" aria-labelledby="vx-tutor-virtual-titulo">
           <header><h2 id="vx-tutor-virtual-titulo">Tutor virtual</h2></header>
-          <div className="vx-help-compact">
-            <RobotTutor className="vx-help-robot-sm" />
-            <p>Te explico con otras palabras o te doy pistas paso a paso.</p>
-            <Link href="/academic-copilot"><MessageCircle aria-hidden="true" />Tutor virtual</Link>
-          </div>
+          <TutorVirtualPanel oaId={oaId} />
         </section>
         <Link className="vx-link" href="/together">Together</Link>
       </div>

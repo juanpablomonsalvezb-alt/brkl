@@ -14,10 +14,10 @@ import { Button } from "@/components/ui/button";
 import {
   puertasDisponibles,
   type LeccionUniversalPiloto,
-  type OaPilotoId,
+  type OaLeccionId,
   type PasoLeccion,
 } from "@shared/aulaUniversal";
-import { ENRIQUECIMIENTO_MATEMATICA_M1 } from "@/data/iabarkley/matematica-m1";
+import { ENRIQUECIMIENTO_MATEMATICA_M1, type EnriquecimientoGuiaOA } from "@/data/iabarkley/matematica-m1";
 import "../../pages/vortice/guia-estudio.css";
 
 type EscalaTexto = "normal" | "grande" | "xl";
@@ -28,9 +28,9 @@ interface Props {
   asignatura: string;
   modulo: string;
   lecciones: readonly LeccionUniversalPiloto[];
-  oaActualId: OaPilotoId;
+  oaActualId: OaLeccionId;
   onVolverAula: () => void;
-  onIrAlAula: (oaId: OaPilotoId, paso: PasoLeccion) => void;
+  onIrAlAula: (oaId: OaLeccionId, paso: PasoLeccion) => void;
 }
 
 export default function GuiaEstudioModulo({
@@ -186,7 +186,9 @@ export default function GuiaEstudioModulo({
           {leccionesVisibles.map((leccion) => {
             const puertasActivas = puertasDisponibles(leccion);
             const explorar = leccion.puertas.explorar?.explorarConfig;
-            const ia = ENRIQUECIMIENTO_MATEMATICA_M1[leccion.oaId];
+            const ia: EnriquecimientoGuiaOA | undefined = (
+              ENRIQUECIMIENTO_MATEMATICA_M1 as Record<string, EnriquecimientoGuiaOA | undefined>
+            )[leccion.oaId];
             return (
               <section
                 key={leccion.oaId}

@@ -47,13 +47,14 @@ async function tieneAlgunaMatriculaDemoPreview(db: Db, userId: string): Promise<
 
 /**
  * Exige rol `student` en `user_profiles` y matrícula activa en la asignatura asociada al dominio
- * (o en Matemática 5.º Básico para el Aula Universal del piloto y dominios aún no sembrados).
+ * o a `levelSubjectId` (con fallback a Matemática 5.º Básico para el Aula Universal del piloto).
  */
 export async function verificarAccesoEstudiantePiloto(
   db: Db,
   client: Client,
   userId: string,
   dominioId?: string,
+  levelSubjectId?: string,
 ): Promise<AccesoEstudianteRes> {
   const [perfil] = await db
     .select({ role: userProfiles.role })
@@ -72,6 +73,14 @@ export async function verificarAccesoEstudiantePiloto(
       status: 403,
       reason: "Acceso exclusivo para estudiantes con matrícula activa",
     };
+  }
+
+  if (levelSubjectId) {
+    const matriculado = await hasActiveEnrollment(db, userId, levelSubjectId);
+    if (!matriculado && !(await tieneAlgunaMatriculaDemoPreview(db, userId))) {
+      return { ok: false, status: 403, reason: "No tienes matrícula activa en esta asignatura" };
+    }
+    return { ok: true };
   }
 
   if (dominioId) {

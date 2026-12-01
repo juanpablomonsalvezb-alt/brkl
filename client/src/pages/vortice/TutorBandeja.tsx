@@ -287,13 +287,30 @@ export default function TutorBandeja() {
 
   if (bandejaQuery.isError) {
     const msg = (bandejaQuery.error as Error).message;
-    if (msg === "UNAUTHORIZED" || msg === "FORBIDDEN") {
+    if (msg === "UNAUTHORIZED") {
       return (
         <div className="vx-editorial min-h-screen flex items-center justify-center p-6">
-          <div className="vx-tutor-unauthorized">
+          <div className="vx-tutor-unauthorized space-y-4 text-center">
+            <p className="vx-tutor-unauthorized-text">
+              Inicia sesión con tu cuenta de tutor para ver la bandeja.
+            </p>
+            <a href="/api/login?next=/tutor" className="vx-btn-primary inline-flex items-center justify-center">
+              Iniciar sesión
+            </a>
+          </div>
+        </div>
+      );
+    }
+    if (msg === "FORBIDDEN") {
+      return (
+        <div className="vx-editorial min-h-screen flex items-center justify-center p-6">
+          <div className="vx-tutor-unauthorized space-y-4 text-center">
             <p className="vx-tutor-unauthorized-text">
               Esta pantalla es solo para tutores.
             </p>
+            <Link href="/vortice" className="vx-pill-nav inline-flex items-center justify-center">
+              Volver a Vórtice
+            </Link>
           </div>
         </div>
       );
@@ -312,18 +329,23 @@ export default function TutorBandeja() {
             <ArrowLeft className="w-4 h-4" />
             Volver a Vórtice
           </Link>
-          <button
-            type="button"
-            className="vx-btn-ghost !min-h-0 h-9 px-4 text-sm"
-            onClick={() => {
-              void bandejaQuery.refetch();
-              void atencionQuery.refetch();
-            }}
-            disabled={bandejaQuery.isFetching || atencionQuery.isFetching}
-          >
-            <RefreshCw className={`w-4 h-4 ${bandejaQuery.isFetching || atencionQuery.isFetching ? "animate-spin" : ""}`} />
-            Actualizar
-          </button>
+          <div className="flex items-center gap-2">
+            <button
+              type="button"
+              className="vx-btn-ghost !min-h-0 h-9 px-4 text-sm"
+              onClick={() => {
+                void bandejaQuery.refetch();
+                void atencionQuery.refetch();
+              }}
+              disabled={bandejaQuery.isFetching || atencionQuery.isFetching}
+            >
+              <RefreshCw className={`w-4 h-4 ${bandejaQuery.isFetching || atencionQuery.isFetching ? "animate-spin" : ""}`} />
+              Actualizar
+            </button>
+            <a href="/api/logout" className="vx-btn-ghost !min-h-0 h-9 px-4 text-sm">
+              Salir
+            </a>
+          </div>
         </div>
       </header>
 

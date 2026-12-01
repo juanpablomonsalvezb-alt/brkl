@@ -211,8 +211,11 @@ export default function VorticeCalendario() {
     const year = ref.getUTCFullYear();
     const monthIdx = ref.getUTCMonth();
     const primeroYmd = `${year}-${String(monthIdx + 1).padStart(2, "0")}-01`;
+    const ultimoDiaMes = new Date(Date.UTC(year, monthIdx + 1, 0)).getUTCDate();
+    const ultimoYmd = `${year}-${String(monthIdx + 1).padStart(2, "0")}-${String(ultimoDiaMes).padStart(2, "0")}`;
     const inicioGrilla = inicioSemanaYmd(primeroYmd);
-    const celdas = Array.from({ length: 35 }, (_, i) => {
+    const totalCeldas = sumarDiasYmd(inicioGrilla, 34) < ultimoYmd ? 42 : 35;
+    const celdas = Array.from({ length: totalCeldas }, (_, i) => {
       const ymd = sumarDiasYmd(inicioGrilla, i);
       return { ymd, enMes: Number(ymd.slice(5, 7)) === monthIdx + 1 };
     });
@@ -433,17 +436,20 @@ export default function VorticeCalendario() {
                           {evs.length === 0 ? (
                             <span className="text-xs text-(--vx-muted)">Sin hitos</span>
                           ) : (
-                            evs.slice(0, 4).map((ev) =>
-                              ev.href ? (
-                                <Link key={ev.id} href={ev.href} className={`vx-cal-chip vx-cal-chip-${ev.capa}`}>
-                                  <strong>{ev.titulo}</strong>
-                                </Link>
-                              ) : (
-                                <span key={ev.id} className={`vx-cal-chip vx-cal-chip-${ev.capa}`}>
-                                  <strong>{ev.titulo}</strong>
-                                </span>
-                              ),
-                            )
+                            <>
+                              {evs.slice(0, 4).map((ev) =>
+                                ev.href ? (
+                                  <Link key={ev.id} href={ev.href} className={`vx-cal-chip vx-cal-chip-${ev.capa}`}>
+                                    <strong>{ev.titulo}</strong>
+                                  </Link>
+                                ) : (
+                                  <span key={ev.id} className={`vx-cal-chip vx-cal-chip-${ev.capa}`}>
+                                    <strong>{ev.titulo}</strong>
+                                  </span>
+                                ),
+                              )}
+                              {evs.length > 4 && <span className="text-[11px] text-(--vx-muted)">+{evs.length - 4} más</span>}
+                            </>
                           )}
                         </div>
                       );
@@ -480,11 +486,17 @@ export default function VorticeCalendario() {
                           className={`vx-cal-mes-celda ${celda.enMes ? "" : "vx-cal-mes-fuera"} ${esHoy ? "vx-cal-dia-hoy" : ""}`}
                         >
                           <span className="text-xs font-mono text-(--vx-muted)">{celda.ymd.slice(8)}</span>
-                          {evs.slice(0, 2).map((ev) => (
-                            <span key={ev.id} className={`vx-cal-chip vx-cal-chip-${ev.capa}`}>
-                              {ev.titulo}
-                            </span>
-                          ))}
+                          {evs.slice(0, 2).map((ev) =>
+                            ev.href ? (
+                              <Link key={ev.id} href={ev.href} className={`vx-cal-chip vx-cal-chip-${ev.capa}`}>
+                                {ev.titulo}
+                              </Link>
+                            ) : (
+                              <span key={ev.id} className={`vx-cal-chip vx-cal-chip-${ev.capa}`}>
+                                {ev.titulo}
+                              </span>
+                            ),
+                          )}
                           {evs.length > 2 && <span className="text-[11px] text-(--vx-muted)">+{evs.length - 2} más</span>}
                         </div>
                       );
@@ -502,11 +514,17 @@ export default function VorticeCalendario() {
                       <div key={fecha} className="vx-cal-asig-row">
                         <strong className="text-sm text-(--vx-ink)">{formatoDiaCorto(fecha)}</strong>
                         <div className="flex flex-wrap gap-2">
-                          {evs.map((ev) => (
-                            <span key={ev.id} className={`vx-cal-chip vx-cal-chip-${ev.capa}`}>
-                              {ev.titulo} · {ev.detalle}
-                            </span>
-                          ))}
+                          {evs.map((ev) =>
+                            ev.href ? (
+                              <Link key={ev.id} href={ev.href} className={`vx-cal-chip vx-cal-chip-${ev.capa}`}>
+                                {ev.titulo} · {ev.detalle}
+                              </Link>
+                            ) : (
+                              <span key={ev.id} className={`vx-cal-chip vx-cal-chip-${ev.capa}`}>
+                                {ev.titulo} · {ev.detalle}
+                              </span>
+                            ),
+                          )}
                         </div>
                       </div>
                     ))}

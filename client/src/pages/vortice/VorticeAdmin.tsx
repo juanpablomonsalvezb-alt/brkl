@@ -445,7 +445,15 @@ function Escritorio({ data }: { data: ResumenInstitucionalVortice }) {
             </div>;
           })}
         </nav>
-        <div className="vxa-sidebar-foot"><ShieldCheck size={16} aria-hidden="true" /> Acceso administrativo</div>
+        <div className="vxa-sidebar-foot space-y-2">
+          <div className="flex items-center gap-1.5">
+            <ShieldCheck size={16} aria-hidden="true" /> Acceso administrativo
+          </div>
+          <div className="flex flex-wrap gap-3 text-xs">
+            <Link href="/barkley-admin" className="underline hover:no-underline">Panel Barkley</Link>
+            <a href="/api/logout" className="underline hover:no-underline">Salir</a>
+          </div>
+        </div>
       </aside>
       <header className="vxa-header">
         <div className="vxa-header-location">
@@ -479,6 +487,7 @@ export default function VorticeAdmin() {
   const resumen = useQuery({
     queryKey: [API, "resumen"],
     queryFn: () => getJson<ResumenInstitucionalVortice>(`${API}/resumen`),
+    retry: false,
   });
   if (resumen.isLoading) return <main className="vxa-access vx-editorial"><Cargando /></main>;
   if (resumen.isError || !resumen.data) {

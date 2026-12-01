@@ -20,8 +20,16 @@ interface MapaResumenInicio {
   retencion?: { pendientesCount: number };
 }
 interface Evidencia {
-  id: string; kind: "texto" | "enlace" | "evaluacion"; title: string;
-  visibility: "privada" | "tutor" | "familia"; createdAt: string; evaluationTitle: string | null;
+  id: string;
+  kind: "texto" | "enlace" | "evaluacion";
+  title: string;
+  content?: string | null;
+  url?: string | null;
+  reflection?: string | null;
+  learningObjectiveId?: string;
+  visibility: "privada" | "tutor" | "familia";
+  createdAt: string;
+  evaluationTitle: string | null;
 }
 
 async function getJson<T>(url: string): Promise<T | null> {

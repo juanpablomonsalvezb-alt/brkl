@@ -1,7 +1,7 @@
 // Vórtice familia: portal de solo lectura para apoderados (modo observador).
 // Toda consulta parte del vínculo activo apoderado ↔ estudiante; sin vínculo, el estudiante "no existe" (null → 404).
 // Recibe la conexión como parámetro para poder probarse contra una base en memoria.
-import { and, eq, or, sql } from "drizzle-orm";
+import { and, eq, inArray, or, sql } from "drizzle-orm";
 import type { LibSQLDatabase } from "drizzle-orm/libsql";
 import { z } from "zod";
 import * as schema from "@shared/schema";
@@ -198,14 +198,15 @@ export interface GuardianLinkListado {
 export async function listAllGuardianLinks(db: Db): Promise<GuardianLinkListado[]> {
   const links = await db.select().from(guardianLinks);
   if (links.length === 0) return [];
-  const allUsers = await db.select({
+  const userIds = Array.from(new Set(links.flatMap((l) => [l.guardianUserId, l.studentUserId])));
+  const linkedUsers = await db.select({
     id: users.id,
     email: users.email,
     name: users.name,
     firstName: users.firstName,
     lastName: users.lastName,
-  }).from(users);
-  const userMap = new Map(allUsers.map((u) => [u.id, u]));
+  }).from(users).where(inArray(users.id, userIds));
+  const userMap = new Map(linkedUsers.map((u) => [u.id, u]));
   return links.map((l) => {
     const g = userMap.get(l.guardianUserId);
     const s = userMap.get(l.studentUserId);

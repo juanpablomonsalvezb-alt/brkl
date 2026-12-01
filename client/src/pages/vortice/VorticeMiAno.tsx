@@ -1,6 +1,7 @@
 import { useQuery } from "@tanstack/react-query";
-import { ArrowLeft } from "lucide-react";
 import { Link } from "wouter";
+import { VorticeShell } from "@/components/vortice/VorticeShell";
+import { useInicioDatos } from "./useInicioDatos";
 import "./vortice.css";
 
 type EstadoPeriodo = "pasado" | "actual" | "proximo";
@@ -65,6 +66,7 @@ function rango(inicio: string, fin: string): string {
 }
 
 export default function VorticeMiAno() {
+  const inicio = useInicioDatos();
   const ano = useQuery<MiAno>({
     queryKey: ["/api/vortice/mi-ano"],
     queryFn: async () => {
@@ -84,18 +86,20 @@ export default function VorticeMiAno() {
       .map((semana, index) => ({ tipo: "semana" as const, clave: `semana-${modulo.numero}-${index}`, semana })),
   ]) : [];
 
-  return (
-    <div className="vx-editorial vx-ano min-h-screen">
-      <header className="vx-topbar">
-        <div className="max-w-5xl mx-auto px-4 sm:px-6 h-14 flex items-center justify-between gap-3">
-          <Link href="/vortice" className="vx-pill-nav">
-            <ArrowLeft className="w-4 h-4" />
-            Volver a Vórtice
-          </Link>
-        </div>
-      </header>
+  const nombreUsuario = inicio.usuario.data?.firstName || inicio.usuario.data?.name?.split(" ")[0] || null;
+  const nivelUsuario = data?.nivel ?? inicio.overview.data?.level?.name ?? "Mi año";
 
-      <main className="vx-ano-content">
+  return (
+    <VorticeShell
+      variante="estudiante"
+      activo="calendario"
+      nombre={nombreUsuario}
+      detalle={nivelUsuario}
+      tramo={inicio.overview.data?.track}
+      salirHref={inicio.salir}
+      claseRaiz="vx vx-editorial vx-ano"
+    >
+      <div className="vx-ano-content">
         <h1 className="vx-ano-title">Mi año</h1>
 
         {ano.isLoading ? (
@@ -148,7 +152,7 @@ export default function VorticeMiAno() {
             </ol>
           </>
         ) : null}
-      </main>
-    </div>
+      </div>
+    </VorticeShell>
   );
 }

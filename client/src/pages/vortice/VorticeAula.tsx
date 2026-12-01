@@ -6,7 +6,7 @@
 // - Diagnóstico 0 orientador sin nota ni bloqueo; comprobación 1..3 sin reloj ni porcentaje.
 // - Pistas deterministas en 3 niveles (sin IA) en «Inténtalo tú».
 import { useEffect, useRef, useState, type ReactNode } from "react";
-import { Link, useRoute } from "wouter";
+import { Link, useLocation, useRoute } from "wouter";
 import { togetherStudyHref } from "@/lib/togetherStudy";
 import { VorticeNavegacionMovil } from "@/components/vortice/VorticeShell";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
@@ -44,6 +44,7 @@ import {
   type PuertaAprendizaje,
 } from "@shared/aulaUniversal";
 import GuiaEstudioModulo from "@/components/vortice/GuiaEstudioModulo";
+import TutorVirtualPanel from "@/components/vortice/TutorVirtualPanel";
 import ComprobacionAutonomia from "./ComprobacionAutonomia";
 import "./vortice.css";
 import "./aulaMiniaturas.css";
@@ -58,6 +59,26 @@ interface ProgresoLeccionDTO extends GuardarProgresoLeccionInput {
 interface PilotoResponse {
   lecciones: LeccionUniversalPiloto[];
   progreso: Record<string, ProgresoLeccionDTO>;
+  asignatura?: {
+    levelSubjectId: string;
+    levelId: string;
+    nivel: string;
+    asignatura: string;
+    slug: string;
+    dominioId: string | null;
+    totalLecciones: number;
+    evaluacionHref: string | null;
+  } | null;
+  asignaturasDisponibles?: Array<{
+    levelSubjectId: string;
+    levelId: string;
+    nivel: string;
+    asignatura: string;
+    slug: string;
+    dominioId: string | null;
+    totalLecciones: number;
+    evaluacionHref: string | null;
+  }>;
 }
 
 interface DiagnosticoResult {
@@ -183,13 +204,25 @@ function BotonVoz({
 
 export default function VorticeAula() {
   const [, params] = useRoute("/vortice/aula/:oaId");
+  const [, setLocation] = useLocation();
   const queryClient = useQueryClient();
   const voz = useLecturaVozAlta();
 
+  const [levelSubjectSeleccionado, setLevelSubjectSeleccionado] = useState<string | null>(
+    () => (typeof window !== "undefined" ? new URLSearchParams(window.location.search).get("levelSubjectId") : null),
+  );
+
+  const pilotoQueryKey = levelSubjectSeleccionado
+    ? ["/api/vortice/aula/piloto", levelSubjectSeleccionado]
+    : ["/api/vortice/aula/piloto"];
+
   const pilotoQuery = useQuery<PilotoResponse>({
-    queryKey: ["/api/vortice/aula/piloto"],
+    queryKey: pilotoQueryKey,
     queryFn: async () => {
-      const res = await fetch("/api/vortice/aula/piloto", { credentials: "include" });
+      const qs = levelSubjectSeleccionado
+        ? `?levelSubjectId=${encodeURIComponent(levelSubjectSeleccionado)}`
+        : "";
+      const res = await fetch(`/api/vortice/aula/piloto${qs}`, { credentials: "include" });
       if (res.status === 401) throw new Error("UNAUTHORIZED");
       if (res.status === 403) throw new Error("FORBIDDEN");
       if (!res.ok) throw new Error("Error cargando Aula Universal");
@@ -199,12 +232,25 @@ export default function VorticeAula() {
   });
 
   const lecciones = pilotoQuery.data?.lecciones ?? [];
+  const asignaturaActiva = pilotoQuery.data?.asignatura ?? null;
+  const asignaturasDisponibles = pilotoQuery.data?.asignaturasDisponibles ?? [];
   const [oaElegido, setOaSeleccionado] = useState<string | null>(params?.oaId ?? null);
   // Sin tema en la URL ni elegido en pantalla, se retoma el último con avance guardado.
   const oaReciente = Object.values(pilotoQuery.data?.progreso ?? {})
+    .filter((p) => lecciones.some((l) => l.oaId === p.oaId))
     .sort((a, b) => String(b.updatedAt).localeCompare(String(a.updatedAt)))[0]?.oaId;
-  const oaSeleccionado: string = oaElegido ?? oaReciente ?? "oa7";
+  const oaSeleccionado: string = oaElegido ?? oaReciente ?? lecciones[0]?.oaId ?? "oa7";
+
+  const navegarAOa = (nuevoOaId: string, nuevoLs?: string | null) => {
+    setOaSeleccionado(nuevoOaId);
+    const lsEfectivo = nuevoLs !== undefined ? nuevoLs : levelSubjectSeleccionado;
+    const qs = lsEfectivo ? `?levelSubjectId=${encodeURIComponent(lsEfectivo)}` : "";
+    setLocation(`/vortice/aula/${encodeURIComponent(nuevoOaId)}${qs}`);
+  };
   const [verMiniaturas, setVerMiniaturas] = useState(false);
+  const [verTutorIa, setVerTutorIa] = useState(false);
+  const [errorAccion, setErrorAccion] = useState<string | null>(null);
+  const progresoAnteriorRef = useRef<GuardarProgresoLeccionInput | null>(null);
   const [modoGuia, setModoGuia] = useState<boolean>(
     () => typeof window !== "undefined" && new URLSearchParams(window.location.search).get("vista") === "guia",
   );
@@ -307,13 +353,26 @@ export default function VorticeAula() {
         credentials: "include",
         body: JSON.stringify(input),
       });
-      if (!res.ok) throw new Error("No se pudo guardar el progreso");
+      if (!res.ok) throw new Error("No pudimos guardar tu avance. Revisa tu conexión e inténtalo de nuevo.");
       return res.json() as Promise<ProgresoLeccionDTO>;
     },
     onSuccess: (updated) => {
-      queryClient.setQueryData<PilotoResponse>(["/api/vortice/aula/piloto"], (prev) =>
+      setErrorAccion(null);
+      progresoAnteriorRef.current = null;
+      queryClient.setQueryData<PilotoResponse>(pilotoQueryKey, (prev) =>
         prev ? { ...prev, progreso: { ...prev.progreso, [updated.oaId]: updated } } : prev,
       );
+    },
+    onError: (err) => {
+      const prev = progresoAnteriorRef.current;
+      if (prev) {
+        setPasoActual(prev.pasoActual);
+        setTramoActual(prev.tramoActual);
+        setPuertaPreferida(prev.puertaPreferida);
+        setPasoEjemploVisto(prev.pasoEjemploVisto);
+        progresoAnteriorRef.current = null;
+      }
+      setErrorAccion((err as Error).message || "No pudimos guardar tu avance. Inténtalo de nuevo.");
     },
   });
 
@@ -325,10 +384,14 @@ export default function VorticeAula() {
         credentials: "include",
         body: JSON.stringify({ respuestas }),
       });
-      if (!res.ok) throw new Error("Error evaluando diagnóstico");
+      if (!res.ok) throw new Error("No pudimos evaluar tu diagnóstico. Inténtalo de nuevo.");
       return res.json() as Promise<DiagnosticoResult>;
     },
-    onSuccess: (data) => setResDiag(data),
+    onSuccess: (data) => {
+      setErrorAccion(null);
+      setResDiag(data);
+    },
+    onError: (err) => setErrorAccion((err as Error).message || "No pudimos evaluar tu diagnóstico."),
   });
 
   const comprobarMutation = useMutation({
@@ -340,18 +403,20 @@ export default function VorticeAula() {
         credentials: "include",
         body: JSON.stringify(payload),
       });
-      if (!res.ok) throw new Error("Error registrando comprobación");
+      if (!res.ok) throw new Error("No pudimos registrar tu comprobación. Inténtalo de nuevo.");
       return res.json() as Promise<ComprobacionResult>;
     },
     onSuccess: (data) => {
+      setErrorAccion(null);
       setResComprueba(data);
       if (data.progreso) {
-        queryClient.setQueryData<PilotoResponse>(["/api/vortice/aula/piloto"], (prev) =>
+        queryClient.setQueryData<PilotoResponse>(pilotoQueryKey, (prev) =>
           prev ? { ...prev, progreso: { ...prev.progreso, [data.progreso!.oaId]: data.progreso! } } : prev,
         );
       }
       queryClient.invalidateQueries({ queryKey: ["/api/vortice/conocimiento/mapa"] });
     },
+    onError: (err) => setErrorAccion((err as Error).message || "No pudimos registrar tu comprobación."),
   });
 
   const registrarPracticaMutation = useMutation({
@@ -373,10 +438,11 @@ export default function VorticeAula() {
           clientSubmissionId: payload.clientSubmissionId,
         }),
       });
-      if (!res.ok) throw new Error("Error corrigiendo práctica");
+      if (!res.ok) throw new Error("No pudimos corregir tu respuesta de práctica. Inténtalo de nuevo.");
       return res.json() as Promise<{ correcta: boolean; explicacion: string | null }>;
     },
     onSuccess: (data, variables) => {
+      setErrorAccion(null);
       setRespPractica((prev) => ({
         ...prev,
         [variables.preguntaId]: {
@@ -387,15 +453,24 @@ export default function VorticeAula() {
       }));
       queryClient.invalidateQueries({ queryKey: ["/api/vortice/conocimiento/mapa"] });
     },
+    onError: (err) => setErrorAccion((err as Error).message || "No pudimos corregir tu práctica."),
   });
 
   const actualizarYGuardar = (patch: Partial<GuardarProgresoLeccionInput>) => {
+    const anterior: GuardarProgresoLeccionInput = {
+      pasoActual,
+      tramoActual,
+      puertaPreferida,
+      pasoEjemploVisto,
+    };
     const siguiente: GuardarProgresoLeccionInput = {
       pasoActual: patch.pasoActual ?? pasoActual,
       tramoActual: patch.tramoActual ?? tramoActual,
       puertaPreferida: patch.puertaPreferida ?? puertaPreferida,
       pasoEjemploVisto: patch.pasoEjemploVisto ?? pasoEjemploVisto,
     };
+    progresoAnteriorRef.current = anterior;
+    setErrorAccion(null);
     setPasoActual(siguiente.pasoActual);
     setTramoActual(siguiente.tramoActual);
     setPuertaPreferida(siguiente.puertaPreferida);
@@ -526,24 +601,68 @@ export default function VorticeAula() {
 
       {modoGuia ? (
         <GuiaEstudioModulo
-          curso="5.º Básico"
-          asignatura="Matemática"
+          curso={leccion.curso ?? asignaturaActiva?.nivel ?? "5.º Básico"}
+          asignatura={leccion.asignatura ?? asignaturaActiva?.asignatura ?? "Matemática"}
           modulo={leccion.modulo}
           lecciones={lecciones}
           oaActualId={leccion.oaId}
           onVolverAula={() => setModoGuia(false)}
           onIrAlAula={(oaId, paso) => {
-            setOaSeleccionado(oaId);
+            navegarAOa(oaId);
             setPasoActual(paso);
             setModoGuia(false);
           }}
         />
       ) : (
       <div className="max-w-4xl mx-auto px-4 sm:px-6 py-8 space-y-6">
+        {errorAccion && (
+          <div
+            role="alert"
+            className="flex items-center justify-between gap-3 rounded-2xl border border-red-300 bg-red-50 px-4 py-3 text-sm text-red-900"
+          >
+            <span>{errorAccion}</span>
+            <button
+              type="button"
+              onClick={() => setErrorAccion(null)}
+              className="shrink-0 font-medium underline hover:no-underline"
+            >
+              Cerrar
+            </button>
+          </div>
+        )}
+        {asignaturasDisponibles.length > 1 && (
+          <div className="flex flex-wrap items-center gap-2" role="navigation" aria-label="Cambiar asignatura">
+            {asignaturasDisponibles.map((asig) => {
+              const esActiva = asig.levelSubjectId === asignaturaActiva?.levelSubjectId;
+              return (
+                <button
+                  key={asig.levelSubjectId}
+                  type="button"
+                  onClick={() => {
+                    setLevelSubjectSeleccionado(asig.levelSubjectId);
+                    setOaSeleccionado(null);
+                    setLocation(`/vortice/aula?levelSubjectId=${encodeURIComponent(asig.levelSubjectId)}`);
+                  }}
+                  className={`px-3 py-1.5 rounded-full text-xs font-medium border transition ${
+                    esActiva
+                      ? "bg-(--vx-primary) text-white border-(--vx-primary)"
+                      : "bg-white text-[#141413] border-[#E6E2D8] hover:border-(--vx-primary)"
+                  }`}
+                >
+                  {asig.nivel} · {asig.asignatura}
+                </button>
+              );
+            })}
+          </div>
+        )}
         <div className="flex flex-wrap items-end justify-between gap-3">
           <div className="space-y-1.5">
-            <span className="vx-kicker">5.º Básico · Matemática · {leccion.modulo}</span>
-            <h1 className="text-3xl sm:text-[2.35rem] leading-[1.12] text-[#141413]">Aula Universal del Piloto</h1>
+            <span className="vx-kicker">
+              {leccion.curso ?? asignaturaActiva?.nivel ?? "5.º Básico"} · {leccion.asignatura ?? asignaturaActiva?.asignatura ?? "Matemática"} · {leccion.modulo}
+            </span>
+            <h1 className="text-3xl sm:text-[2.35rem] leading-[1.12] text-[#141413]">
+              Aula Universal · {leccion.asignatura ?? asignaturaActiva?.asignatura ?? "Matemática"}
+            </h1>
           </div>
           <div className="flex flex-wrap gap-2">
             {import.meta.env.DEV && (
@@ -561,11 +680,25 @@ export default function VorticeAula() {
               <BookOpen className="w-4 h-4" />
               Abrir Guía de estudio (PDF)
             </Button>
+            <Button
+              type="button"
+              variant="outline"
+              size="sm"
+              aria-expanded={verTutorIa}
+              onClick={() => setVerTutorIa((v) => !v)}
+            >
+              <Sparkles className="w-4 h-4" aria-hidden="true" />
+              {verTutorIa ? "Ocultar Tutor IA" : "Tutor IA"}
+            </Button>
           </div>
         </div>
 
-        {/* Selector de los 5 OA del piloto con código y título corto */}
-        <div id="vx-aula-objetivos" className="vx-aula-selector grid grid-cols-1 sm:grid-cols-5 gap-2"
+        {verTutorIa && (
+          <TutorVirtualPanel oaId={leccion.oaId} pasoActual={pasoActual} compacto />
+        )}
+
+        {/* Selector adaptable de OAs del módulo */}
+        <div id="vx-aula-objetivos" className="vx-aula-selector grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-2"
           data-miniaturas={verMiniaturas} role="tablist" aria-label="Objetivos del módulo">
           {lecciones.map((item) => {
             const p = pilotoQuery.data?.progreso?.[item.oaId];
@@ -576,7 +709,7 @@ export default function VorticeAula() {
                 type="button"
                 role="tab"
                 aria-selected={activo}
-                onClick={() => setOaSeleccionado(item.oaId)}
+                onClick={() => navegarAOa(item.oaId)}
                 className={`min-h-[56px] px-3.5 py-2.5 rounded-2xl border text-left transition flex flex-col justify-between gap-1 ${
                   activo
                     ? "bg-(--vx-primary) text-white border-(--vx-primary) shadow-sm"
@@ -1418,13 +1551,17 @@ export default function VorticeAula() {
                         type="button"
                         variant="outline"
                         className="rounded-full border-[#D5CFC2]"
-                        onClick={() => setOaSeleccionado(siguienteOa.oaId)}
+                        onClick={() => navegarAOa(siguienteOa.oaId)}
                       >
                         Ir al siguiente tema ({siguienteOa.codigo})
                       </Button>
-                    ) : (
-                      <Link href="/vortice/evaluacion/me-e2" className="vx-btn-ghost">
+                    ) : (leccion.evaluacionHref ?? asignaturaActiva?.evaluacionHref) ? (
+                      <Link href={(leccion.evaluacionHref ?? asignaturaActiva?.evaluacionHref)!} className="vx-btn-ghost">
                         Ir a Evaluación del módulo (4)
+                      </Link>
+                    ) : (
+                      <Link href="/vortice/conocimientos" className="vx-btn-ghost">
+                        Ver mi mapa de conocimientos
                       </Link>
                     )}
                   </div>
@@ -1433,7 +1570,8 @@ export default function VorticeAula() {
                   key={leccion.oaId}
                   oaId={leccion.oaId}
                   lecciones={lecciones}
-                  onContinuar={setOaSeleccionado}
+                  tituloUnidad={leccion.modulo}
+                  onContinuar={(nextId) => navegarAOa(nextId)}
                   onRepasar={() => actualizarYGuardar({ pasoActual: "aprende" })}
                   lectura={(ej) => (
                     <BotonVoz

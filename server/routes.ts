@@ -109,6 +109,7 @@ import {
 } from "./perfilEvaluacion";
 import { etiquetaEvaluacion, obtenerEvaluacionesDeCierre } from "@shared/clasificacionEvaluacion";
 import {
+  evaluarEjercicioPracticaMultiCurso,
   getProgresoLeccion,
   getProgresoLecciones,
   getUltimaLeccionEstudiada,
@@ -122,13 +123,15 @@ import {
 } from "@shared/aulaUniversal";
 import {
   evaluarDiagnosticoCero,
-  evaluarEjercicioPractica,
   obtenerLeccionPublicaPorOa,
   obtenerLeccionesPilotoPublicas,
 } from "./aulaUniversalCatalogo";
 import {
+  listarAsignaturasAulaParaUsuario,
+  listarDominiosConocimientoParaUsuario,
   obtenerLeccionAulaDesdeDb,
   obtenerLeccionesAulaDesdeDb,
+  obtenerMetaLeccionAulaDesdeDb,
 } from "./aulaUniversalDb";
 import {
   cargarPlanificadorAdaptativo,
@@ -1148,13 +1151,18 @@ h1{font-size:2rem;line-height:1.2}a{color:#173a83}
   });
 
   // Verificación obligatoria de sesión + rol student + matrícula activa para Aula Universal y Mapa (M-R01).
-  const exigirAccesoPiloto = async (req: any, res: any, dominioId?: string): Promise<string | null> => {
+  const exigirAccesoPiloto = async (
+    req: any,
+    res: any,
+    dominioId?: string,
+    levelSubjectId?: string,
+  ): Promise<string | null> => {
     const userId = currentUserId(req);
     if (!userId) {
       res.status(401).json({ message: "Unauthorized" });
       return null;
     }
-    const acceso = await verificarAccesoEstudiantePiloto(db, dbClient, userId, dominioId);
+    const acceso = await verificarAccesoEstudiantePiloto(db, dbClient, userId, dominioId, levelSubjectId);
     if (!acceso.ok) {
       res.status(acceso.status).json({ message: acceso.reason });
       return null;
@@ -1186,21 +1194,50 @@ h1{font-size:2rem;line-height:1.2}a{color:#173a83}
       });
   }
 
-  // Aula Universal UDL del piloto (Bloque A + M-R06): lee catálogo desde BD (`universal_lessons`) sin pauta en cliente.
-  app.get("/api/vortice/aula/piloto", async (req: any, res) => {
+  // Listado multi-curso de asignaturas con Aula Universal disponibles para el usuario autenticado.
+  app.get("/api/vortice/aula/asignaturas", async (req: any, res) => {
+    res.set("Cache-Control", "private, no-store");
     try {
-      const userId = await exigirAccesoPiloto(req, res);
-      if (!userId) return;
-      const [lecciones, progreso] = await Promise.all([
-        obtenerLeccionesAulaDesdeDb(db),
-        getProgresoLecciones(db, userId),
-      ]);
-      res.json({ lecciones, progreso });
+      const userId = currentUserId(req);
+      if (!userId) return res.status(401).json({ message: "Unauthorized" });
+      const asignaturas = await listarAsignaturasAulaParaUsuario(db, dbClient, userId);
+      res.json({ asignaturas });
     } catch (error) {
-      console.error("Error loading Aula Universal pilot:", error);
-      res.status(500).json({ message: "Failed to load Aula Universal pilot" });
+      console.error("Error listing Aula Universal subjects:", error);
+      res.status(500).json({ message: "Failed to list Aula Universal subjects" });
     }
   });
+
+  // Aula Universal UDL (multi-curso + compatibilidad piloto): lee catálogo desde BD (`universal_lessons`) sin pauta en cliente.
+  const responderCatalogoAula = async (req: any, res: any) => {
+    try {
+      const requestedLs = typeof req.query.levelSubjectId === "string" && req.query.levelSubjectId.trim()
+        ? req.query.levelSubjectId.trim()
+        : undefined;
+      const userId = await exigirAccesoPiloto(req, res, undefined, requestedLs);
+      if (!userId) return;
+      const asignaturasDisponibles = await listarAsignaturasAulaParaUsuario(db, dbClient, userId);
+      const asignaturaActiva = requestedLs
+        ? asignaturasDisponibles.find((a) => a.levelSubjectId === requestedLs) ?? null
+        : asignaturasDisponibles[0] ?? null;
+      const lsFiltro = requestedLs ?? asignaturaActiva?.levelSubjectId;
+      const [lecciones, progreso] = await Promise.all([
+        obtenerLeccionesAulaDesdeDb(db, lsFiltro ? { levelSubjectId: lsFiltro } : {}),
+        getProgresoLecciones(db, userId),
+      ]);
+      res.json({
+        lecciones,
+        progreso,
+        asignatura: asignaturaActiva,
+        asignaturasDisponibles,
+      });
+    } catch (error) {
+      console.error("Error loading Aula Universal catalog:", error);
+      res.status(500).json({ message: "Failed to load Aula Universal pilot" });
+    }
+  };
+  app.get("/api/vortice/aula/piloto", responderCatalogoAula);
+  app.get("/api/vortice/aula/catalogo", responderCatalogoAula);
 
   app.get("/api/vortice/aula/retomar", async (req: any, res) => {
     res.set("Cache-Control", "private, no-store");
@@ -1216,13 +1253,13 @@ h1{font-size:2rem;line-height:1.2}a{color:#173a83}
 
   app.get("/api/vortice/aula/lecciones/:oaId", async (req: any, res) => {
     try {
-      const userId = await exigirAccesoPiloto(req, res);
-      if (!userId) return;
       const oaId = getStringParam(req.params.oaId);
-      const leccion = await obtenerLeccionAulaDesdeDb(db, oaId);
-      if (!leccion) return res.status(404).json({ message: "Lección no encontrada" });
+      const meta = await obtenerMetaLeccionAulaDesdeDb(db, oaId);
+      const userId = await exigirAccesoPiloto(req, res, undefined, meta?.levelSubjectId);
+      if (!userId) return;
+      if (!meta) return res.status(404).json({ message: "Lección no encontrada" });
       const progreso = await getProgresoLeccion(db, userId, oaId);
-      res.json({ leccion, progreso });
+      res.json({ leccion: meta.leccion, progreso });
     } catch (error) {
       console.error("Error loading Aula Universal lesson:", error);
       res.status(500).json({ message: "Failed to load lesson" });
@@ -1231,11 +1268,13 @@ h1{font-size:2rem;line-height:1.2}a{color:#173a83}
 
   app.put("/api/vortice/aula/lecciones/:oaId/progreso", async (req: any, res) => {
     try {
-      const userId = await exigirAccesoPiloto(req, res);
+      const oaId = getStringParam(req.params.oaId);
+      const meta = await obtenerMetaLeccionAulaDesdeDb(db, oaId);
+      const userId = await exigirAccesoPiloto(req, res, undefined, meta?.levelSubjectId);
       if (!userId) return;
       const r = await saveProgresoLeccion(db, {
         userId,
-        oaId: getStringParam(req.params.oaId),
+        oaId,
         body: req.body,
         now: new Date(),
       });
@@ -1262,12 +1301,18 @@ h1{font-size:2rem;line-height:1.2}a{color:#173a83}
 
   app.post("/api/vortice/aula/lecciones/:oaId/practica", async (req: any, res) => {
     try {
-      const userId = await exigirAccesoPiloto(req, res);
-      if (!userId) return;
       const oaId = getStringParam(req.params.oaId);
+      const meta = await obtenerMetaLeccionAulaDesdeDb(db, oaId);
+      const userId = await exigirAccesoPiloto(req, res, undefined, meta?.levelSubjectId);
+      if (!userId) return;
       const parsed = practicaAulaRespuestaSchema.safeParse(req.body);
       if (!parsed.success) return res.status(400).json({ message: "Práctica inválida" });
-      const evalRes = evaluarEjercicioPractica(oaId, parsed.data.preguntaId, parsed.data.opcionId);
+      const evalRes = await evaluarEjercicioPracticaMultiCurso(
+        dbClient,
+        oaId,
+        parsed.data.preguntaId,
+        parsed.data.opcionId,
+      );
       if (!evalRes.ok) return res.status(evalRes.status).json({ message: evalRes.reason });
       if (parsed.data.clientSubmissionId) {
         try {
@@ -1294,14 +1339,16 @@ h1{font-size:2rem;line-height:1.2}a{color:#173a83}
 
   app.post("/api/vortice/aula/lecciones/:oaId/comprobar", async (req: any, res) => {
     try {
-      const userId = await exigirAccesoPiloto(req, res);
-      if (!userId) return;
       const oaId = getStringParam(req.params.oaId);
+      const meta = await obtenerMetaLeccionAulaDesdeDb(db, oaId);
+      const userId = await exigirAccesoPiloto(req, res, undefined, meta?.levelSubjectId);
+      if (!userId) return;
       const r = await registrarComprobacionProceso(db, {
         userId,
         oaId,
         body: req.body,
         now: new Date(),
+        client: dbClient,
       });
       if (!r.ok) return res.status(r.status).json({ message: r.reason });
       await registrarComprobacionEnMotorSombra(dbClient, {
@@ -1319,14 +1366,16 @@ h1{font-size:2rem;line-height:1.2}a{color:#173a83}
   const responderAutonomia = async (req: any, res: any, guardar: boolean) => {
     res.set("Cache-Control", "no-store");
     try {
-      const userId = await exigirAccesoPiloto(req, res);
+      const oaId = getStringParam(req.params.oaId);
+      const meta = await obtenerMetaLeccionAulaDesdeDb(db, oaId);
+      const userId = await exigirAccesoPiloto(req, res, undefined, meta?.levelSubjectId);
       if (!userId) return;
       const [perfil] = await db.select({ rol: userProfiles.role, evaluacion: userProfiles.evaluationProfile })
         .from(userProfiles).where(eq(userProfiles.userId, userId)).limit(1);
       if (perfil?.rol !== "student") {
         return res.status(403).json({ message: "La comprobación está disponible para estudiantes matriculados." });
       }
-      const contexto = { userId, oaId: getStringParam(req.params.oaId), perfil: perfil.evaluacion };
+      const contexto = { userId, oaId, perfil: perfil.evaluacion };
       const resultado = guardar
         ? await registrarAutonomia(dbClient, contexto, req.body, new Date())
         : await cargarAutonomia(dbClient, contexto);
@@ -1404,6 +1453,20 @@ h1{font-size:2rem;line-height:1.2}a{color:#173a83}
     } catch (error) {
       console.error("Error checking Vortice schema health:", error);
       res.status(503).json({ ok: false, message: "Schema health check failed" });
+    }
+  });
+
+  // Listado multi-curso de dominios de conocimiento publicados disponibles para el usuario.
+  app.get("/api/vortice/conocimiento/dominios", async (req: any, res) => {
+    res.set("Cache-Control", "private, no-store");
+    try {
+      const userId = currentUserId(req);
+      if (!userId) return res.status(401).json({ message: "Unauthorized" });
+      const dominios = await listarDominiosConocimientoParaUsuario(db, dbClient, userId);
+      res.json({ dominios });
+    } catch (error) {
+      console.error("Error listing knowledge domains:", error);
+      res.status(500).json({ message: "Failed to list knowledge domains" });
     }
   });
 
@@ -3488,9 +3551,34 @@ h1{font-size:2rem;line-height:1.2}a{color:#173a83}
   const aiCopilotHabilitado = () =>
     process.env.ENABLE_AI_COPILOT === "true" || process.env.ENABLE_AI_COPILOT === "1";
 
-  // POST: copiloto académico (IA Barkley). Política en shared/iaPolicy.ts.
-  // ponytail: límite de frecuencia en memoria = por instancia (cada lambda serverless tiene el suyo);
-  // pasar a Redis/Upstash si se necesita un tope global.
+  // Estado y contexto pedagógico actual del Tutor IA dentro de Vórtice (sin exponer respuestas).
+  app.get("/api/vortice/tutor-ia/estado", async (req: any, res) => {
+    res.set("Cache-Control", "private, no-store");
+    const userId = currentUserId(req);
+    if (!userId) return res.status(401).json({ message: "Unauthorized" });
+    const habilitado = aiCopilotHabilitado();
+    const oaIdParam = typeof req.query.oaId === "string" ? req.query.oaId : null;
+    try {
+      const { resolverContextoTutorIa } = await import("./tutorIaContexto");
+      const resuelto = await resolverContextoTutorIa(db, userId, { oaId: oaIdParam });
+      res.json({
+        habilitado,
+        contexto: resuelto
+          ? {
+              oaId: resuelto.oaId,
+              curso: resuelto.tutorContext.curso ?? null,
+              asignatura: resuelto.tutorContext.asignatura ?? null,
+              oaCodigo: resuelto.tutorContext.oaCodigo ?? null,
+              oaTitulo: resuelto.tutorContext.oaTitulo ?? null,
+            }
+          : null,
+      });
+    } catch {
+      res.json({ habilitado, contexto: null });
+    }
+  });
+
+  // POST: Tutor IA (IA Barkley). Política en shared/iaPolicy.ts + límite distribuido en DB (`limite_envios`).
   const copilotRate = new Map<string, number[]>();
   app.post("/api/academic-copilot/chat", async (req: any, res) => {
     try {
@@ -3499,11 +3587,15 @@ h1{font-size:2rem;line-height:1.2}a{color:#173a83}
       }
       const userId = currentUserId(req);
       if (!userId) return res.status(401).json({ message: "Debes iniciar sesión" });
-      if (!takeRateToken(copilotRate, userId, Date.now())) {
+      const [dbOk, memOk] = [
+        await permitido(dbClient, LIMITES.tutorIa, userId),
+        takeRateToken(copilotRate, userId, Date.now()),
+      ];
+      if (!dbOk || !memOk) {
         return res.status(429).json({ message: "Demasiados mensajes seguidos. Espera unos minutos." });
       }
 
-      const { message, conversationHistory, evaluationId } = req.body ?? {};
+      const { message, conversationHistory, evaluationId, oaId, pasoActual } = req.body ?? {};
       // Evaluaciones abiertas: sus preguntas no pueden salir hacia el proveedor. El servidor las
       // determina (openEvaluationsForStudent); evaluationId del cliente solo agrega, nunca quita.
       const bloqueadas = await openEvaluationsForStudent(db, userId, new Date());
@@ -3516,11 +3608,17 @@ h1{font-size:2rem;line-height:1.2}a{color:#173a83}
       const evaluationQuestions: string[] | null = textos.length ? textos : null;
       // Tramo desde el perfil en servidor (no desde el cliente); sin nivel, tono intermedio.
       const profile = await storage.getUserProfile(userId);
+      const { resolverContextoTutorIa } = await import("./tutorIaContexto");
+      const resuelto = await resolverContextoTutorIa(db, userId, {
+        oaId: typeof oaId === "string" ? oaId : null,
+        pasoActual: typeof pasoActual === "string" ? pasoActual : null,
+      });
 
       const plan = planCopilotTurn({
         message, history: conversationHistory, track: trackForLevel(profile?.levelId), evaluationQuestions,
         // El bloqueo por texto cubre todas las abiertas; el modo estricto, solo el cuestionario en pantalla.
         evaluationInProgress: typeof evaluationId === "string" && evaluationId !== "",
+        tutorContext: resuelto?.tutorContext ?? null,
       });
       if (plan.kind === "invalid") return res.status(400).json({ message: "Message is required" });
       if (plan.kind === "reply") return res.json({ response: plan.response, notice: plan.reason });

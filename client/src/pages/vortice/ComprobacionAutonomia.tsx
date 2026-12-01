@@ -1,20 +1,21 @@
 import { useState, type ReactNode } from "react";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import type { EstadoAutonomia } from "@shared/aulaAutonomia";
-import type { EjercicioSimplePublico, LeccionUniversalPiloto, OaPilotoId } from "@shared/aulaUniversal";
+import type { EjercicioSimplePublico, LeccionUniversalPiloto, OaLeccionId } from "@shared/aulaUniversal";
 import { Button } from "@/components/ui/button";
 import { apiRequest } from "@/lib/queryClient";
 
 interface Props {
-  oaId: OaPilotoId;
+  oaId: OaLeccionId;
   lecciones: readonly LeccionUniversalPiloto[];
-  onContinuar: (oaId: OaPilotoId) => void;
+  tituloUnidad?: string;
+  onContinuar: (oaId: OaLeccionId) => void;
   onRepasar: () => void;
   lectura: (pregunta: EjercicioSimplePublico) => ReactNode;
 }
 
-export default function ComprobacionAutonomia({ oaId, lecciones, onContinuar, onRepasar, lectura }: Props) {
-  const ruta = `/api/vortice/aula/lecciones/${oaId}/autonomia`;
+export default function ComprobacionAutonomia({ oaId, lecciones, tituloUnidad, onContinuar, onRepasar, lectura }: Props) {
+  const ruta = `/api/vortice/aula/lecciones/${encodeURIComponent(oaId)}/autonomia`;
   const queryKey = ["aula-autonomia", oaId];
   const queryClient = useQueryClient();
   const estadoQuery = useQuery<EstadoAutonomia>({
@@ -107,7 +108,9 @@ export default function ComprobacionAutonomia({ oaId, lecciones, onContinuar, on
             <div role="status" className="space-y-1">
               <p className="font-semibold">{resultado.aprobado ? "Aprobado" : "Aprobación pendiente"}</p>
               <p>{resultado.aciertos} de {estado.preguntas.length} aciertos · Umbral: {resultado.minimo}</p>
-              {estado.unidadTerminada && <p>Terminaste la unidad Fracciones y decimales.</p>}
+              {estado.unidadTerminada && (
+                <p>{tituloUnidad ? `Terminaste la unidad ${tituloUnidad}.` : "Terminaste todos los temas de esta unidad."}</p>
+              )}
               {!resultado.aprobado && <p>Repasa el tema antes de volver a comprobar.</p>}
             </div>
           ) : (

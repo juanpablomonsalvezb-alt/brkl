@@ -1,5 +1,5 @@
 import { z } from "zod";
-import type { EjercicioSimplePublico, OaPilotoId } from "./aulaUniversal";
+import type { EjercicioSimplePublico, OaLeccionId } from "./aulaUniversal";
 import type { PerfilEstudiante } from "./perfiles";
 
 export const TOTAL_AUTONOMIA = 10;
@@ -23,6 +23,6 @@ export interface EstadoAutonomia {
   preguntas: EjercicioSimplePublico[];
   minimo: number;
   resultado: ResultadoAutonomia | null;
-  siguientes: OaPilotoId[];
+  siguientes: OaLeccionId[];
   unidadTerminada: boolean;
 }

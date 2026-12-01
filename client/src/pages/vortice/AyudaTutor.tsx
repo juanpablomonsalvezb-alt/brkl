@@ -56,7 +56,7 @@ export function AyudaTutor({ asignaturas }: AyudaTutorProps) {
   const [objetivoId, setObjetivoId] = useState("");
   const [verTodas, setVerTodas] = useState(false);
 
-  const { data: consultas, isLoading } = useQuery({
+  const { data: consultas, isLoading, isError, refetch } = useQuery({
     queryKey: ["/api/vortice/ayuda"],
     queryFn: getConsultas,
     retry: false,
@@ -75,21 +75,35 @@ export function AyudaTutor({ asignaturas }: AyudaTutorProps) {
     },
   });
 
-  // Si la consulta falla (401, 403 u otro error), no se muestra nada. Va después de TODOS los hooks.
-  if (consultas === undefined && !isLoading) {
-    return null;
+  if (isLoading) {
+    return <p className="text-sm text-(--vx-ink-soft)" role="status">Cargando tus consultas…</p>;
+  }
+
+  if (isError) {
+    return (
+      <div className="space-y-2" role="alert">
+        <p className="text-sm text-(--vx-ink-soft)">No pudimos cargar tus consultas al tutor.</p>
+        <button type="button" className="vx-ayuda-toggle" onClick={() => refetch()}>
+          Reintentar
+        </button>
+      </div>
+    );
   }
 
   // Filtrar asignaturas con currentObjective no nulo
   const asignaturasValidas = asignaturas.filter((a) => a.currentObjective != null);
 
-  // Si no hay asignaturas válidas y no hay consultas, no hay nada que mostrar
   const hayAlgo = asignaturasValidas.length > 0 || (consultas != null && consultas.length > 0);
   if (!hayAlgo && !formOpen) {
-    return null;
+    return (
+      <p className="text-sm text-(--vx-ink-soft)">
+        Cuando tengas un objetivo activo en tus asignaturas, podrás enviarle consultas directas a tu tutor desde aquí.
+      </p>
+    );
   }
 
   const preguntaTrim = pregunta.trim();
+  const faltanChars = Math.max(0, 10 - preguntaTrim.length);
   const puedeEnviar = preguntaTrim.length >= 10 && !mutation.isPending && objetivoId !== "";
 
   function handleSubmit(e: React.FormEvent) {
@@ -143,7 +157,9 @@ export function AyudaTutor({ asignaturas }: AyudaTutorProps) {
               rows={4}
               required
             />
-            <span className="vx-ayuda-counter">{pregunta.length} / 2000</span>
+            <span className="vx-ayuda-counter">
+              {pregunta.length} / 2000{faltanChars > 0 ? ` (escribe al menos ${faltanChars} caracteres más)` : ""}
+            </span>
           </div>
 
           <button type="submit" className="vx-cta" disabled={!puedeEnviar}>

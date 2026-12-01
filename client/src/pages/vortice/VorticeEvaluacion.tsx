@@ -64,9 +64,9 @@ export default function VorticeEvaluacion() {
   }, [evaluacionId]);
   useEffect(() => { if (evaluacionId) void cargar(); }, [cargar, evaluacionId]);
 
-  const accion = async (f: () => Promise<unknown>) => {
+  const accion = async (f: () => Promise<unknown>): Promise<boolean> => {
     setOcupado(true); setError(null);
-    try { await f(); await cargar(); } catch (e) { setError((e as Error).message); await cargar(); } finally { setOcupado(false); }
+    try { await f(); await cargar(); return true; } catch (e) { setError((e as Error).message); await cargar(); return false; } finally { setOcupado(false); }
   };
 
   if (sinSesion) return <RequiereSesion titulo="Inicia sesión para rendir tu evaluación" />;
@@ -156,14 +156,17 @@ function Rendir({ intento, proceso, offset, onTerminar, setError }: {
   }, [intento.id, setError]);
 
   const duracion = proceso.duracionMin * 60;
+  const [enviando, setEnviando] = useState(false);
   const enviar = useCallback(async (porTiempo: boolean) => {
     if (terminado.current) return;
     terminado.current = true;
+    setEnviando(true);
     try {
       if (porTiempo) await api("POST", `/api/vortice/evaluaciones/intentos/${intento.id}/verificar-tiempo`);
       else await api("POST", `/api/vortice/evaluaciones/intentos/${intento.id}/enviar`, { envioId: envioId.current });
-    } catch (e) { terminado.current = false; setError((e as Error).message); return; }
+    } catch (e) { terminado.current = false; setEnviando(false); setError((e as Error).message); return; }
     await onTerminar();
+    setEnviando(false);
   }, [intento.id, onTerminar, setError]);
 
   useEffect(() => {
@@ -198,6 +201,9 @@ function Rendir({ intento, proceso, offset, onTerminar, setError }: {
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       if (!p || yaGuardada || revisando) return;
+      if (e.ctrlKey || e.metaKey || e.altKey) return;
+      const tag = (e.target as HTMLElement | null)?.tagName;
+      if (tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT") return;
       const n = LETRAS.indexOf(e.key.toUpperCase());
       if (n >= 0 && n < p.opciones.length && e.key.length === 1) setBorrador(p.opciones[n].id);
     };
@@ -238,8 +244,10 @@ function Rendir({ intento, proceso, offset, onTerminar, setError }: {
           ))}
         </ol>
         <div className="ve-acciones">
-          <button className="ve-btn" onClick={() => setRevisando(false)}><ArrowLeft size={18} aria-hidden /> Volver</button>
-          <button className="ve-btn ve-btn-primario" onClick={() => void enviar(false)}>Enviar evaluación <CheckCircle2 size={18} aria-hidden /></button>
+          <button className="ve-btn" disabled={enviando} onClick={() => setRevisando(false)}><ArrowLeft size={18} aria-hidden /> Volver</button>
+          <button className="ve-btn ve-btn-primario" disabled={enviando} onClick={() => void enviar(false)}>
+            {enviando ? "Enviando…" : "Enviar evaluación"} <CheckCircle2 size={18} aria-hidden />
+          </button>
         </div>
       </section>
     );
@@ -303,7 +311,7 @@ function Rendir({ intento, proceso, offset, onTerminar, setError }: {
 
 // ——— Resultado y extra ———
 function Resultado({ estado, ocupado, onIniciarNormal, onIniciarExtra, onCerrar }: {
-  estado: Estado; ocupado: boolean; onIniciarNormal: () => void; onIniciarExtra: () => void; onCerrar: () => void;
+  estado: Estado; ocupado: boolean; onIniciarNormal: () => void; onIniciarExtra: () => void; onCerrar: () => Promise<boolean>;
 }) {
   const pr = estado.proceso!;
   const normal = pr.intentos.find((x) => x.tipo === "normal" && x.estado === "enviado");
@@ -314,11 +322,26 @@ function Resultado({ estado, ocupado, onIniciarNormal, onIniciarExtra, onCerrar 
   const cerrado = pr.estado === "aprobado" || pr.estado === "reprobado";
   const cierraEn = pr.extraCierraAt != null ? pr.extraCierraAt - estado.ahora : null;
   const cerrando = useRef(false);
+  const [falloCierre, setFalloCierre] = useState(false);
+
+  const intentarCerrar = useCallback(async () => {
+    if (cerrando.current) return;
+    cerrando.current = true;
+    setFalloCierre(false);
+    const ok = await onCerrar();
+    if (!ok) {
+      cerrando.current = false;
+      setFalloCierre(true);
+    }
+  }, [onCerrar]);
+
   useEffect(() => {
     // Con el proceso abierto y nada pendiente, se cierra para que el servidor registre el resultado.
-    if (cerrando.current || cerrado || !mejor) return;
-    if (aprobado || extra || pr.extraEstado === "no_rendido") { cerrando.current = true; onCerrar(); }
-  }, [aprobado, cerrado, extra, mejor, onCerrar, pr.extraEstado]);
+    if (cerrando.current || cerrado || !mejor || falloCierre) return;
+    if (aprobado || extra || pr.extraEstado === "no_rendido") {
+      void intentarCerrar();
+    }
+  }, [aprobado, cerrado, extra, falloCierre, intentarCerrar, mejor, pr.extraEstado]);
 
   if (sinIntentos) {
     return (
@@ -359,6 +382,14 @@ function Resultado({ estado, ocupado, onIniciarNormal, onIniciarExtra, onCerrar 
           <p>Es obligatorio para avanzar y se arma con foco en los temas que faltaron. {cierraEn != null && cierraEn > 0 && <>Te quedan <b>{horas(cierraEn)}</b> para rendirlo.</>}</p>
           <button className="ve-btn ve-btn-primario" disabled={ocupado || pr.extraEstado === "no_rendido"} onClick={onIniciarExtra}>
             Rendir intento extra <ArrowRight size={18} aria-hidden />
+          </button>
+        </div>
+      )}
+      {falloCierre && !cerrado && (
+        <div className="ve-extra" role="alert">
+          <p>No pudimos registrar el cierre de tu evaluación por un problema de conexión.</p>
+          <button className="ve-btn ve-btn-primario" disabled={ocupado} onClick={() => void intentarCerrar()}>
+            <RotateCcw size={16} aria-hidden /> Reintentar registro de resultado
           </button>
         </div>
       )}

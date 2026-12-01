@@ -10,6 +10,7 @@ export interface Limite { ambito: string; max: number; ventanaSeg: number }
 export const LIMITES = {
   formulario: { ambito: "formulario", max: 20, ventanaSeg: 3600 }, // por IP
   chat: { ambito: "chat", max: 40, ventanaSeg: 600 }, // por IP
+  tutorIa: { ambito: "tutor_ia", max: 20, ventanaSeg: 600 }, // por usuario autenticado (serverless-safe)
   confirmacion: { ambito: "confirmacion", max: 1, ventanaSeg: 86_400 }, // por correo del interesado
   aviso: { ambito: "aviso", max: 3, ventanaSeg: 86_400 }, // por correo del interesado
   consulta: { ambito: "consulta", max: 5, ventanaSeg: 86_400 }, // por correo; no gasta el cupo de avisos

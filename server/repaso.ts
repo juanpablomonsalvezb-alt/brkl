@@ -6,6 +6,7 @@
 // questions_json; no se implementa sin especificación y migración aprobadas.
 // Recibe la conexión como parámetro para poder probarse contra una base en memoria.
 import { and, desc, eq, isNotNull, lte } from "drizzle-orm";
+import type { Client } from "@libsql/client";
 import type { LibSQLDatabase } from "drizzle-orm/libsql";
 import * as schema from "@shared/schema";
 import {
@@ -13,6 +14,8 @@ import {
 } from "@shared/schema";
 import { dayKey, initialSchedule, isDue, pickDue, reschedule } from "@shared/repaso";
 import { gradableQuestions } from "@shared/evaluations";
+import { listarDominiosConocimientoParaUsuario } from "./aulaUniversalDb";
+import { cargarAgendaRetencion } from "./retencionMapa";
 import { checkEvaluationAccess } from "./vortice";
 
 type Db = LibSQLDatabase<typeof schema>;
@@ -158,4 +161,66 @@ export async function answerReviewItem(db: Db, userId: string, itemId: string, a
   // respuesta y volver a rendir con ella. Solo se confirma el registro. La política completa de
   // revelación depende del límite de intentos (P0-E, pendiente).
   return { ok: true, registrado: true };
+}
+
+export interface ResumenRepasoUnificado {
+  today: string;
+  totalPendientes: number;
+  porDominioMapa: Array<{
+    dominioId: string;
+    nombre: string;
+    levelSubjectId: string;
+    pendientesCount: number;
+  }>;
+  pendientesHeredado: number;
+}
+
+/**
+ * Resume sin doble conteo (M-R08) los repasos pendientes del estudiante en todos sus dominios
+ * publicados (retención del motor de conocimiento M4) o, si aún no tiene dominios activos,
+ * en el motor heredado de repaso.
+ */
+export async function cargarResumenRepasoUnificado(
+  db: Db,
+  client: Client,
+  userId: string,
+  now: Date,
+): Promise<ResumenRepasoUnificado> {
+  const dominios = await listarDominiosConocimientoParaUsuario(db, client, userId);
+  const porDominioMapa: ResumenRepasoUnificado["porDominioMapa"] = [];
+  let totalMapa = 0;
+
+  for (const dom of dominios) {
+    try {
+      const agenda = await cargarAgendaRetencion(client, { estudianteId: userId, dominioId: dom.dominioId });
+      const count = agenda.pendientesCount ?? 0;
+      totalMapa += count;
+      porDominioMapa.push({
+        dominioId: dom.dominioId,
+        nombre: dom.nombre,
+        levelSubjectId: dom.levelSubjectId,
+        pendientesCount: count,
+      });
+    } catch {
+      // Tolerar dominios sin agenda de retención inicializada
+    }
+  }
+
+  if (porDominioMapa.length > 0) {
+    return {
+      today: dayKey(now),
+      totalPendientes: totalMapa,
+      porDominioMapa,
+      pendientesHeredado: 0,
+    };
+  }
+
+  const heredado = await loadDueReview(db, userId, now);
+  const pendientesHeredado = heredado.domains.reduce((acc, d) => acc + d.due, 0);
+  return {
+    today: heredado.today,
+    totalPendientes: pendientesHeredado,
+    porDominioMapa: [],
+    pendientesHeredado,
+  };
 }

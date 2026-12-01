@@ -77,9 +77,19 @@ export default function FamiliaVista() {
   const lista = estudiantes.data ?? [];
   const data = resumen.data;
   const b = data?.brujula;
+  const nombreApoderado = usuario.data.firstName || usuario.data.name?.split(" ")[0] || "Apoderado";
+  const formatoMesLegible = (ym: string) => {
+    const m = /^(\d{4})-(\d{2})$/.exec(ym.trim());
+    if (!m) return ym;
+    return new Date(Date.UTC(Number(m[1]), Number(m[2]) - 1, 15)).toLocaleDateString("es-CL", {
+      month: "long",
+      year: "numeric",
+      timeZone: "UTC",
+    });
+  };
 
   return (
-    <VorticeShell variante="familia" activo="resumen" nombre="Apoderado" detalle="Solo lectura" salirHref={salir}>
+    <VorticeShell variante="familia" activo="resumen" nombre={nombreApoderado} detalle="Solo lectura" salirHref={salir}>
         <section className="vx-card" id="resumen" style={{ marginBottom: 16 }}>
           <header>
             <div>
@@ -129,7 +139,7 @@ export default function FamiliaVista() {
                     {data.student.name ?? "Estudiante"}
                   </h3>
                   <div style={{ color: "var(--vx-ink-soft)", fontSize: 13.5 }}>
-                    {data.overview.level?.name ?? "Curso escolar"} · {data.studyDays} {data.studyDays === 1 ? "día" : "días"} de estudio en {data.month}
+                    {data.overview.level?.name ?? "Curso escolar"} · {data.studyDays} {data.studyDays === 1 ? "día" : "días"} de estudio en {formatoMesLegible(data.month)}
                   </div>
                 </div>
                 <span className="vb-chip" data-ritmo={RITMO_CLASE[b.estadoGeneral]}>{b.etiquetaEstado}</span>

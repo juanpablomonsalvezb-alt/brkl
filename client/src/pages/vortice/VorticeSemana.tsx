@@ -60,7 +60,7 @@ export default function VorticeSemana() {
   };
   const pendientesRepaso = datos.repaso.data?.domains.reduce((total, domain) => total + domain.due, 0) ?? 0;
   const repasosMapa = datos.mapa.data?.disponible ? (datos.mapa.data.retencion?.pendientesCount ?? 0) : 0;
-  const repasosTotal = repasosMapa + pendientesRepaso;
+  const repasosTotal = datos.mapa.data?.disponible ? repasosMapa : pendientesRepaso;
   const hoy = new Date();
   const dias = semanaActual(hoy);
   const mesNombre = hoy.toLocaleDateString("es-CL", { month: "long" });

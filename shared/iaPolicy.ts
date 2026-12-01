@@ -84,7 +84,20 @@ const TRACK_STYLE: Record<VorticeTrack, string> = {
   media: "El estudiante tiene entre 14 y 18 años (1° a 4° Medio). Usa lenguaje preciso y vocabulario disciplinar, promoviendo argumentación y pensamiento crítico.",
 };
 
-export function buildSystemPrompt(track: VorticeTrack | null, opts: { evaluationInProgress?: boolean } = {}): string {
+export interface TutorContext {
+  curso?: string | null;
+  asignatura?: string | null;
+  oaCodigo?: string | null;
+  oaTitulo?: string | null;
+  objetivo?: string | null;
+  errorFrecuente?: string | null;
+  pasoActual?: string | null;
+}
+
+export function buildSystemPrompt(
+  track: VorticeTrack | null,
+  opts: { evaluationInProgress?: boolean; tutorContext?: TutorContext | null } = {},
+): string {
   const lines = [
     "Eres IA Barkley, tutor de apoyo de Barkley Instituto (colegio online chileno, 1° Básico a 4° Medio, currículum MINEDUC). Hablas con estudiantes menores de edad.",
     TRACK_STYLE[track ?? "basica-5-8"],
@@ -104,6 +117,21 @@ export function buildSystemPrompt(track: VorticeTrack | null, opts: { evaluation
     "",
     "Responde siempre en español de Chile, con tono amable y motivador, y en mensajes breves.",
   ];
+  const ctx = opts.tutorContext;
+  if (ctx && (ctx.oaTitulo || ctx.asignatura || ctx.objetivo)) {
+    const clean = (v?: string | null) => (v ? redactPII(v.trim()).slice(0, 260) : "");
+    const bloqueCtx = [
+      "",
+      "Contexto actual de estudio del estudiante (úsalo solo para dar mejores pistas, sin resolver sus ejercicios):",
+      ctx.curso ? `- Curso: ${clean(ctx.curso)}` : null,
+      ctx.asignatura ? `- Asignatura: ${clean(ctx.asignatura)}` : null,
+      ctx.oaCodigo || ctx.oaTitulo ? `- Tema/OA: ${clean([ctx.oaCodigo, ctx.oaTitulo].filter(Boolean).join(" · "))}` : null,
+      ctx.objetivo ? `- Objetivo de aprendizaje: ${clean(ctx.objetivo)}` : null,
+      ctx.pasoActual ? `- Paso actual en el Aula: ${clean(ctx.pasoActual)}` : null,
+      ctx.errorFrecuente ? `- Error frecuente a vigilar (guía docente): ${clean(ctx.errorFrecuente)}` : null,
+    ].filter((x): x is string => Boolean(x));
+    lines.push(...bloqueCtx);
+  }
   if (opts.evaluationInProgress) {
     lines.push(
       "",
@@ -160,6 +188,7 @@ export function planCopilotTurn(input: {
   // Cuestionario activo en pantalla: además del bloqueo por texto, el prompt pasa a modo estricto.
   // Por defecto, hay modo estricto si hay preguntas bloqueadas (comportamiento anterior).
   evaluationInProgress?: boolean;
+  tutorContext?: TutorContext | null;
 }): CopilotPlan {
   const message = sanitizeMessage(input.message);
   if (!message) return { kind: "invalid" };
@@ -171,7 +200,15 @@ export function planCopilotTurn(input: {
     if (matchesEvaluationQuestion(message, evalQs)) return { kind: "reply", response: EVALUATION_BLOCK_RESPONSE, reason: "evaluation" };
     history = sanitizeHistory(history.filter((t) => !matchesEvaluationQuestion(t.parts, evalQs)));
   }
-  return { kind: "ask", systemPrompt: buildSystemPrompt(input.track, { evaluationInProgress: input.evaluationInProgress ?? !!evalQs }), message, history };
+  return {
+    kind: "ask",
+    systemPrompt: buildSystemPrompt(input.track, {
+      evaluationInProgress: input.evaluationInProgress ?? !!evalQs,
+      tutorContext: input.tutorContext,
+    }),
+    message,
+    history,
+  };
 }
 
 // Ventana deslizante en memoria. Muta `store`; devuelve false si se excede el límite.

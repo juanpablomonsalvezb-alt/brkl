@@ -3,6 +3,7 @@
 // con guardado idempotente por (user_id, oa_id) para pausar y retomar real.
 import { and, desc, eq } from "drizzle-orm";
 import type { LibSQLDatabase } from "drizzle-orm/libsql";
+import type { Client } from "@libsql/client";
 import * as schema from "@shared/schema";
 import { lessonStudyProgress, type LessonStudyProgressRow } from "@shared/schema";
 import {
@@ -12,10 +13,12 @@ import {
   type PuertaAprendizaje,
 } from "@shared/aulaUniversal";
 import {
+  evaluarEjercicioPractica,
   evaluarProcesoSinPorcentaje,
   explicacionesAcertadasProceso,
   obtenerLeccionPrivadaPorOa,
 } from "./aulaUniversalCatalogo";
+import { obtenerLeccionAulaDesdeDb, obtenerMetaLeccionAulaDesdeDb } from "./aulaUniversalDb";
 
 export interface ProgresoLeccionDTO {
   oaId: string;
@@ -85,7 +88,7 @@ export async function saveProgresoLeccion(
   db: LibSQLDatabase<typeof schema>,
   params: { userId: string; oaId: string; body: unknown; now: Date },
 ): Promise<Res<ProgresoLeccionDTO>> {
-  const leccion = obtenerLeccionPrivadaPorOa(params.oaId);
+  const leccion = obtenerLeccionPrivadaPorOa(params.oaId) ?? (await obtenerLeccionAulaDesdeDb(db, params.oaId));
   if (!leccion) {
     return { ok: false, status: 404, reason: "Lección no encontrada" };
   }
@@ -137,9 +140,35 @@ export async function saveProgresoLeccion(
   return { ok: true, value: serializeProgreso(inserted) };
 }
 
+export async function evaluarEjercicioPracticaMultiCurso(
+  client: Pick<Client, "execute">,
+  oaId: string,
+  preguntaId: string,
+  opcionId: string,
+): Promise<{ ok: true; correcta: boolean; explicacion: string | null } | { ok: false; status: 400 | 404; reason: string }> {
+  const piloto = evaluarEjercicioPractica(oaId, preguntaId, opcionId);
+  if (piloto.ok || piloto.status === 400) return piloto;
+
+  const qRes = await client.execute({
+    sql: `SELECT correct_option_id, explanation
+          FROM question_versions
+          WHERE status = 'aprobada' AND bank = 'practica' AND id IN (?, ?)
+          ORDER BY version DESC LIMIT 1`,
+    args: [preguntaId, `qv-prac-${preguntaId}`],
+  });
+  const row = qRes.rows[0];
+  if (!row) return { ok: false, status: 404, reason: "Ejercicio no encontrado" };
+  const correcta = String(row.correct_option_id) === opcionId;
+  return {
+    ok: true,
+    correcta,
+    explicacion: correcta && row.explanation ? String(row.explanation) : null,
+  };
+}
+
 export async function registrarComprobacionProceso(
   db: LibSQLDatabase<typeof schema>,
-  params: { userId: string; oaId: string; body: unknown; now: Date },
+  params: { userId: string; oaId: string; body: unknown; now: Date; client?: Pick<Client, "execute"> },
 ): Promise<
   Res<{
     estado: "logrado" | "sigue_practicando";
@@ -148,7 +177,9 @@ export async function registrarComprobacionProceso(
     progreso: ProgresoLeccionDTO | null;
   }>
 > {
-  const leccion = obtenerLeccionPrivadaPorOa(params.oaId);
+  const leccionPrivada = obtenerLeccionPrivadaPorOa(params.oaId);
+  const metaDb = leccionPrivada ? null : await obtenerMetaLeccionAulaDesdeDb(db, params.oaId);
+  const leccion = leccionPrivada ?? metaDb?.leccion ?? null;
   if (!leccion) {
     return { ok: false, status: 404, reason: "Lección no encontrada" };
   }
@@ -157,7 +188,41 @@ export async function registrarComprobacionProceso(
     return { ok: false, status: 400, reason: "Respuestas de comprobación inválidas" };
   }
 
-  const evaluacion = evaluarProcesoSinPorcentaje(leccion.oaId, parsed.data.respuestas);
+  let evaluacion: { estado: "logrado" | "sigue_practicando"; detalle: Record<string, boolean> };
+  let explicaciones: Record<string, string> = {};
+
+  if (leccionPrivada) {
+    evaluacion = evaluarProcesoSinPorcentaje(leccionPrivada.oaId, parsed.data.respuestas);
+    explicaciones = explicacionesAcertadasProceso(leccionPrivada.oaId, evaluacion.detalle);
+  } else {
+    if (!params.client) {
+      return { ok: false, status: 404, reason: "Banco de comprobación no disponible" };
+    }
+    const detalle: Record<string, boolean> = {};
+    let aciertos = 0;
+    for (const ej of leccion.ejerciciosComprobacion) {
+      const qRes = await params.client.execute({
+        sql: `SELECT correct_option_id, explanation
+              FROM question_versions
+              WHERE status = 'aprobada' AND id IN (?, ?)
+              ORDER BY version DESC LIMIT 1`,
+        args: [ej.id, `qv-prac-${ej.id}`],
+      });
+      const row = qRes.rows[0];
+      const ok = Boolean(row && parsed.data.respuestas[ej.id] === String(row.correct_option_id));
+      detalle[ej.id] = ok;
+      if (ok) {
+        aciertos++;
+        if (row?.explanation) explicaciones[ej.id] = String(row.explanation);
+      }
+    }
+    const umbral = Math.min(2, leccion.ejerciciosComprobacion.length);
+    evaluacion = {
+      estado: aciertos >= umbral ? "logrado" : "sigue_practicando",
+      detalle,
+    };
+  }
+
   const [existing] = await db
     .select()
     .from(lessonStudyProgress)
@@ -203,7 +268,7 @@ export async function registrarComprobacionProceso(
     value: {
       estado: evaluacion.estado,
       detalle: evaluacion.detalle,
-      explicaciones: explicacionesAcertadasProceso(leccion.oaId, evaluacion.detalle),
+      explicaciones,
       progreso,
     },
   };

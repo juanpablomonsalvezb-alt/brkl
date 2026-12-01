@@ -35,3 +35,6 @@ __pycache__/
 db.sqlite
 db.sqlite-*
 *.db
+
+# Guías Didácticas MINEDUC locales (material editorial de referencia, nunca se sube al repo público)
+docs/guias-mineduc-2026/

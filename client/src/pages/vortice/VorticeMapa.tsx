@@ -1,9 +1,10 @@
 // Vista «Mis conocimientos» (M3): constelación conectada de los contenidos del piloto
 // + alternativa accesible en lista + sugerencia determinista («Te sugerimos…», sin IA ni candados).
 // Nunca mezcla lentes: completar un video/lectura no enciende una estrella; solo practicar y comprobar sin pistas.
-import { useEffect, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { Link } from "wouter";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
+import { useInicioDatos } from "./useInicioDatos";
 import {
   ArrowRight,
   CheckCircle2,
@@ -67,13 +68,114 @@ interface MapaConocimientoResponse {
 const truncPct = (n: number) =>
   (Math.floor(n * 100) / 100).toLocaleString("es-CL", { minimumFractionDigits: 0, maximumFractionDigits: 2 });
 
-const POSICION_NODO: Record<string, { x: number; y: number }> = {
-  oa7: { x: 80, y: 120 },
-  oa8: { x: 215, y: 55 },
-  oa10: { x: 215, y: 185 },
-  oa11: { x: 350, y: 185 },
-  oa13: { x: 470, y: 120 },
+const POSICION_NODO_PILOTO: Record<string, { x: number; y: number; textoDebajo: boolean }> = {
+  oa7: { x: 80, y: 120, textoDebajo: false },
+  oa8: { x: 215, y: 55, textoDebajo: false },
+  oa10: { x: 215, y: 185, textoDebajo: true },
+  oa11: { x: 350, y: 185, textoDebajo: true },
+  oa13: { x: 470, y: 120, textoDebajo: false },
 };
+
+interface DominioDisponibleItem {
+  dominioId: string;
+  nombre: string;
+  levelSubjectId: string;
+  levelId: string | null;
+  nivel: string | null;
+  asignatura: string | null;
+}
+
+function calcularLayoutGrafo(
+  nodos: readonly NodoMapa[],
+  aristas: readonly AristaMapa[],
+): {
+  posiciones: Map<string, { x: number; y: number; textoDebajo: boolean }>;
+  width: number;
+  height: number;
+} {
+  const posiciones = new Map<string, { x: number; y: number; textoDebajo: boolean }>();
+  if (nodos.length === 0) return { posiciones, width: 550, height: 245 };
+
+  // Conserva el trazado clásico del piloto de 5 OAs cuando todos los nodos pertenecen al conjunto piloto.
+  const esPilotoClasico = nodos.length <= 5 && nodos.every((n) => Object.hasOwn(POSICION_NODO_PILOTO, n.oaId));
+  if (esPilotoClasico) {
+    for (const n of nodos) {
+      posiciones.set(n.itemId, POSICION_NODO_PILOTO[n.oaId]);
+    }
+    return { posiciones, width: 550, height: 245 };
+  }
+
+  // Layout topológico dinámico por capas de prerrequisitos para cualquier dominio multi-curso (1 a N OAs).
+  const prereqsDe = new Map<string, string[]>();
+  const hijosDe = new Map<string, string[]>();
+  const idsValidos = new Set(nodos.map((n) => n.itemId));
+  for (const n of nodos) {
+    prereqsDe.set(n.itemId, []);
+    hijosDe.set(n.itemId, []);
+  }
+  for (const a of aristas) {
+    if (!idsValidos.has(a.itemId) || !idsValidos.has(a.prerequisiteItemId)) continue;
+    prereqsDe.get(a.itemId)!.push(a.prerequisiteItemId);
+    hijosDe.get(a.prerequisiteItemId)!.push(a.itemId);
+  }
+
+  const capa = new Map<string, number>();
+  const grado = new Map<string, number>();
+  const cola: string[] = [];
+  for (const n of nodos) {
+    const g = prereqsDe.get(n.itemId)!.length;
+    grado.set(n.itemId, g);
+    if (g === 0) {
+      capa.set(n.itemId, 0);
+      cola.push(n.itemId);
+    }
+  }
+  while (cola.length > 0) {
+    const actual = cola.shift()!;
+    const cActual = capa.get(actual) ?? 0;
+    for (const hijo of hijosDe.get(actual) ?? []) {
+      capa.set(hijo, Math.max(capa.get(hijo) ?? 0, cActual + 1));
+      const nextG = (grado.get(hijo) ?? 1) - 1;
+      grado.set(hijo, nextG);
+      if (nextG === 0) cola.push(hijo);
+    }
+  }
+  for (const n of nodos) {
+    if (!capa.has(n.itemId)) capa.set(n.itemId, 0);
+  }
+
+  const columnas = new Map<number, NodoMapa[]>();
+  for (const n of nodos) {
+    const c = capa.get(n.itemId) ?? 0;
+    const lista = columnas.get(c) ?? [];
+    lista.push(n);
+    columnas.set(c, lista);
+  }
+
+  const numCols = Math.max(1, ...Array.from(columnas.keys()).map((k) => k + 1));
+  const maxPorCol = Math.max(1, ...Array.from(columnas.values()).map((arr) => arr.length));
+  const stepX = 145;
+  const stepY = 92;
+  const padX = 80;
+  const padY = 64;
+  const width = Math.max(550, padX * 2 + Math.max(0, numCols - 1) * stepX);
+  const height = Math.max(245, padY * 2 + Math.max(0, maxPorCol - 1) * stepY);
+
+  for (const [colIdx, grupo] of Array.from(columnas.entries())) {
+    const x = numCols === 1 ? width / 2 : padX + colIdx * ((width - padX * 2) / (numCols - 1));
+    const totalAltoGrupo = (grupo.length - 1) * stepY;
+    const startY = height / 2 - totalAltoGrupo / 2;
+    grupo.forEach((nodo, idx) => {
+      posiciones.set(nodo.itemId, {
+        x,
+        y: startY + idx * stepY,
+        textoDebajo: idx >= grupo.length / 2 && grupo.length > 1,
+      });
+    });
+  }
+
+  return { posiciones, width, height };
+}
 
 const ESTILO_ESTADO: Record<
   EstadoVisualMapa,
@@ -127,10 +229,30 @@ function IconoEstado({ estadoVisual }: { estadoVisual: EstadoVisualMapa }) {
 
 export default function VorticeMapa() {
   const queryClient = useQueryClient();
-  const mapaQuery = useQuery<MapaConocimientoResponse>({
-    queryKey: ["/api/vortice/conocimiento/mapa"],
+  const inicio = useInicioDatos();
+  const [dominioSeleccionado, setDominioSeleccionado] = useState<string | null>(
+    () => (typeof window !== "undefined" ? new URLSearchParams(window.location.search).get("dominio") : null),
+  );
+
+  const dominiosQuery = useQuery<{ dominios: DominioDisponibleItem[] }>({
+    queryKey: ["/api/vortice/conocimiento/dominios"],
     queryFn: async () => {
-      const res = await fetch("/api/vortice/conocimiento/mapa", { credentials: "include" });
+      const res = await fetch("/api/vortice/conocimiento/dominios", { credentials: "include" });
+      if (!res.ok) return { dominios: [] };
+      return res.json();
+    },
+    retry: false,
+  });
+
+  const mapaQueryKey = dominioSeleccionado
+    ? ["/api/vortice/conocimiento/mapa", dominioSeleccionado]
+    : ["/api/vortice/conocimiento/mapa"];
+
+  const mapaQuery = useQuery<MapaConocimientoResponse>({
+    queryKey: mapaQueryKey,
+    queryFn: async () => {
+      const qs = dominioSeleccionado ? `?dominio=${encodeURIComponent(dominioSeleccionado)}` : "";
+      const res = await fetch(`/api/vortice/conocimiento/mapa${qs}`, { credentials: "include" });
       if (res.status === 401) throw new Error("UNAUTHORIZED");
       if (!res.ok) throw new Error("No pudimos cargar el mapa");
       return res.json();
@@ -140,6 +262,8 @@ export default function VorticeMapa() {
 
   const data = mapaQuery.data;
   const nodos = data?.nodos ?? [];
+  const dominiosDisponibles = dominiosQuery.data?.dominios ?? [];
+  const layoutGrafo = useMemo(() => calcularLayoutGrafo(nodos, data?.aristas ?? []), [nodos, data?.aristas]);
   const [seleccionadoId, setSeleccionadoId] = useState<string | null>(null);
   // Solo bajo 1024 px: en escritorio el grafo se ve siempre (CSS).
   const [verGrafo, setVerGrafo] = useState(false);
@@ -234,8 +358,19 @@ export default function VorticeMapa() {
       : `/vortice/aula/${encodeURIComponent(seleccionado.oaId)}`
     : "/vortice/aula";
 
+  const nombreUsuario = inicio.usuario.data?.firstName || inicio.usuario.data?.name?.split(" ")[0] || null;
+  const nivelUsuario = inicio.overview.data?.level?.name ?? "Lo que sé";
+
   return (
-    <VorticeShell variante="estudiante" activo="saber" claseRaiz="vx vx-editorial">
+    <VorticeShell
+      variante="estudiante"
+      activo="saber"
+      nombre={nombreUsuario}
+      detalle={nivelUsuario}
+      tramo={inicio.overview.data?.track}
+      salirHref={inicio.salir}
+      claseRaiz="vx vx-editorial"
+    >
       <div className="max-w-5xl mx-auto px-4 sm:px-6 py-8 space-y-6">
         <div className="space-y-1">
           <h1 className="vx-titulo">Lo que sé</h1>
@@ -245,8 +380,32 @@ export default function VorticeMapa() {
             {!data?.tieneEvidencia && " Tu mapa se irá encendiendo desde tu primera práctica o comprobación."}
           </p>
         </div>
+        {dominiosDisponibles.length > 1 && (
+          <div className="flex flex-wrap items-center gap-2" role="navigation" aria-label="Elegir asignatura en el mapa">
+            {dominiosDisponibles.map((dom) => {
+              const activoDom = (dominioSeleccionado ?? data?.dominioId) === dom.dominioId;
+              return (
+                <button
+                  key={dom.dominioId}
+                  type="button"
+                  onClick={() => {
+                    setDominioSeleccionado(dom.dominioId);
+                    setSeleccionadoId(null);
+                  }}
+                  className={`px-3 py-1.5 rounded-full text-xs font-medium border transition ${
+                    activoDom
+                      ? "bg-(--vx-primary) text-white border-(--vx-primary)"
+                      : "bg-(--vx-card) text-(--vx-ink) border-(--vx-line) hover:border-(--vx-primary)"
+                  }`}
+                >
+                  {dom.nivel && dom.asignatura ? `${dom.nivel} · ${dom.asignatura}` : dom.nombre}
+                </button>
+              );
+            })}
+          </div>
+        )}
         <div className="vx-pagina-acciones">
-          <span className="vx-kicker">Matemática · 5.º Básico</span>
+          <span className="vx-kicker">{data?.dominioNombre ?? "Mapa de conocimientos"}</span>
           <Link href="/vortice/aula" className="vx-btn-ghost">
             Ir al Aula
             <ArrowRight className="w-4 h-4" />
@@ -582,7 +741,7 @@ export default function VorticeMapa() {
                 <CardContent className="space-y-3">
                   <div className="vx-mapa-svg-scroll rounded-2xl bg-(--vx-surface) p-3.5 border border-(--vx-line)">
                     <svg
-                      viewBox="0 0 550 245"
+                      viewBox={`0 0 ${layoutGrafo.width} ${layoutGrafo.height}`}
                       className="w-full h-auto block"
                       role="img"
                       aria-label="Constelación de contenidos del módulo conectados por prerrequisitos"
@@ -596,14 +755,14 @@ export default function VorticeMapa() {
                           <path d="M 0 1.5 L 8 5 L 0 8.5 z" fill="var(--vx-primary)" opacity="0.65" />
                         </marker>
                       </defs>
-                      <rect x="0" y="0" width="550" height="245" rx="12" fill="url(#vx-sky-glow)" />
+                      <rect x="0" y="0" width={layoutGrafo.width} height={layoutGrafo.height} rx="12" fill="url(#vx-sky-glow)" />
 
                       {data.aristas.map((arista) => {
                         const dest = nodoPorId.get(arista.itemId);
                         const orig = nodoPorId.get(arista.prerequisiteItemId);
                         if (!dest || !orig) return null;
-                        const pOrig = POSICION_NODO[orig.oaId] ?? { x: 80, y: 120 };
-                        const pDest = POSICION_NODO[dest.oaId] ?? { x: 470, y: 120 };
+                        const pOrig = layoutGrafo.posiciones.get(orig.itemId) ?? { x: 80, y: 120, textoDebajo: false };
+                        const pDest = layoutGrafo.posiciones.get(dest.itemId) ?? { x: 470, y: 120, textoDebajo: false };
                         const punteada = dest.estadoVisual === "bloqueado";
                         const mx = (pOrig.x + pDest.x) / 2;
                         const my = (pOrig.y + pDest.y) / 2;
@@ -627,10 +786,10 @@ export default function VorticeMapa() {
                       })}
 
                       {nodos.map((n, idx) => {
-                        const pos = POSICION_NODO[n.oaId] ?? { x: 90 + idx * 95, y: 120 };
+                        const pos = layoutGrafo.posiciones.get(n.itemId) ?? { x: 90 + idx * 95, y: 120, textoDebajo: false };
                         const est = ESTILO_ESTADO[n.estadoVisual];
                         const activo = seleccionado?.itemId === n.itemId;
-                        const textoDebajo = n.oaId === "oa10" || n.oaId === "oa11";
+                        const textoDebajo = pos.textoDebajo;
                         return (
                           <g
                             key={n.itemId}

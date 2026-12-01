@@ -6,8 +6,8 @@ import { asc, eq } from "drizzle-orm";
 import type { LibSQLDatabase } from "drizzle-orm/libsql";
 import type { Client } from "@libsql/client";
 import * as schema from "@shared/schema";
-import { universalLessons } from "@shared/schema";
-import type { LeccionUniversalPublica, PuertaAprendizaje } from "@shared/aulaUniversal";
+import { enrollments, levels, levelSubjects, subjects, universalLessons, userProfiles } from "@shared/schema";
+import type { AsignaturaAulaResumen, LeccionUniversalPublica, PuertaAprendizaje } from "@shared/aulaUniversal";
 import { obtenerLeccionesPilotoPublicas } from "./aulaUniversalCatalogo";
 import { DOMINIO_PILOTO_PRACTICA_ID } from "./sembrarPilotoPractica";
 
@@ -117,16 +117,190 @@ export async function sembrarLeccionesAulaUniversalSql(
 
 export async function obtenerLeccionesAulaDesdeDb(
   db: LibSQLDatabase<typeof schema>,
+  opts: { levelSubjectId?: string } = {},
 ): Promise<LeccionUniversalPublica[]> {
-  const rows = await db.select().from(universalLessons).orderBy(asc(universalLessons.sortOrder));
+  const query = db.select().from(universalLessons);
+  const rows = opts.levelSubjectId
+    ? await query.where(eq(universalLessons.levelSubjectId, opts.levelSubjectId)).orderBy(asc(universalLessons.sortOrder))
+    : await query.orderBy(asc(universalLessons.sortOrder));
   return rows.map((r) => normalizarPuertasPublicas(JSON.parse(r.payloadJson) as LeccionUniversalPublica));
+}
+
+export async function obtenerMetaLeccionAulaDesdeDb(
+  db: LibSQLDatabase<typeof schema>,
+  oaId: string,
+): Promise<{
+  leccion: LeccionUniversalPublica;
+  levelSubjectId: string;
+  knowledgeItemId: string | null;
+} | null> {
+  const norm = oaId.trim().toLowerCase();
+  const [row] = await db.select().from(universalLessons).where(eq(universalLessons.oaId, norm));
+  if (!row) return null;
+  return {
+    leccion: normalizarPuertasPublicas(JSON.parse(row.payloadJson) as LeccionUniversalPublica),
+    levelSubjectId: row.levelSubjectId,
+    knowledgeItemId: row.knowledgeItemId ?? null,
+  };
 }
 
 export async function obtenerLeccionAulaDesdeDb(
   db: LibSQLDatabase<typeof schema>,
   oaId: string,
 ): Promise<LeccionUniversalPublica | null> {
-  const norm = oaId.trim().toLowerCase();
-  const [row] = await db.select().from(universalLessons).where(eq(universalLessons.oaId, norm));
-  return row ? normalizarPuertasPublicas(JSON.parse(row.payloadJson) as LeccionUniversalPublica) : null;
+  const meta = await obtenerMetaLeccionAulaDesdeDb(db, oaId);
+  return meta ? meta.leccion : null;
+}
+
+export interface DominioResumenUsuario {
+  dominioId: string;
+  nombre: string;
+  levelSubjectId: string;
+  levelId: string | null;
+  nivel: string | null;
+  asignatura: string | null;
+}
+
+export async function listarAsignaturasAulaParaUsuario(
+  db: LibSQLDatabase<typeof schema>,
+  client: Pick<Client, "execute">,
+  userId: string,
+): Promise<AsignaturaAulaResumen[]> {
+  const [perfil] = await db
+    .select({ role: userProfiles.role })
+    .from(userProfiles)
+    .where(eq(userProfiles.userId, userId))
+    .limit(1);
+  const esAdmin = perfil?.role === "admin";
+
+  const enrolledIds = new Set<string>();
+  if (!esAdmin) {
+    const enr = await db
+      .select({ levelSubjectId: enrollments.levelSubjectId })
+      .from(enrollments)
+      .where(eq(enrollments.userId, userId));
+    for (const row of enr) enrolledIds.add(row.levelSubjectId);
+  }
+
+  const lessonRows = await db
+    .select({ levelSubjectId: universalLessons.levelSubjectId })
+    .from(universalLessons);
+  const conteoPorLs = new Map<string, number>();
+  for (const r of lessonRows) {
+    conteoPorLs.set(r.levelSubjectId, (conteoPorLs.get(r.levelSubjectId) ?? 0) + 1);
+  }
+  if (conteoPorLs.size === 0) return [];
+
+  const lsRows = await db
+    .select({
+      levelSubjectId: levelSubjects.id,
+      levelId: levelSubjects.levelId,
+      nivel: levels.name,
+      asignatura: subjects.name,
+      slug: subjects.slug,
+      sortOrder: levels.sortOrder,
+    })
+    .from(levelSubjects)
+    .innerJoin(levels, eq(levelSubjects.levelId, levels.id))
+    .innerJoin(subjects, eq(levelSubjects.subjectId, subjects.id));
+
+  const domPorLs = new Map<string, string>();
+  try {
+    const domRes = await client.execute(
+      `SELECT d.id, d.level_subject_id
+       FROM knowledge_domains d
+       WHERE EXISTS (
+         SELECT 1 FROM knowledge_domain_versions v
+         WHERE v.domain_id = d.id AND v.status = 'publicada'
+       )`,
+    );
+    for (const r of domRes.rows) {
+      if (r.level_subject_id && !domPorLs.has(String(r.level_subject_id))) {
+        domPorLs.set(String(r.level_subject_id), String(r.id));
+      }
+    }
+  } catch {
+    // Tolerar entornos de prueba sin tabla knowledge_domains
+  }
+
+  const out: AsignaturaAulaResumen[] = [];
+  for (const row of lsRows.sort((a, b) => a.sortOrder - b.sortOrder || a.asignatura.localeCompare(b.asignatura))) {
+    const total = conteoPorLs.get(row.levelSubjectId) ?? 0;
+    if (total === 0) continue;
+    if (!esAdmin && !enrolledIds.has(row.levelSubjectId)) {
+      if (!(process.env.VERCEL_ENV === "preview" && userId === "ficticio-estudiante" && enrolledIds.size > 0)) {
+        continue;
+      }
+    }
+    const esPilotoMat5 = row.levelSubjectId === "5b-matematica" || row.levelSubjectId === "ls-mat-5b"
+      || (row.levelId === "5b" && row.slug === "matematica");
+    out.push({
+      levelSubjectId: row.levelSubjectId,
+      levelId: row.levelId,
+      nivel: row.nivel,
+      asignatura: row.asignatura,
+      slug: row.slug,
+      dominioId: domPorLs.get(row.levelSubjectId) ?? (esPilotoMat5 ? DOMINIO_PILOTO_PRACTICA_ID : null),
+      totalLecciones: total,
+      evaluacionHref: esPilotoMat5 ? "/vortice/evaluacion/me-e2" : null,
+    });
+  }
+  return out;
+}
+
+export async function listarDominiosConocimientoParaUsuario(
+  db: LibSQLDatabase<typeof schema>,
+  client: Pick<Client, "execute">,
+  userId: string,
+): Promise<DominioResumenUsuario[]> {
+  const [perfil] = await db
+    .select({ role: userProfiles.role })
+    .from(userProfiles)
+    .where(eq(userProfiles.userId, userId))
+    .limit(1);
+  const esAdmin = perfil?.role === "admin";
+
+  const enrolledIds = new Set<string>();
+  if (!esAdmin) {
+    const enr = await db
+      .select({ levelSubjectId: enrollments.levelSubjectId })
+      .from(enrollments)
+      .where(eq(enrollments.userId, userId));
+    for (const row of enr) enrolledIds.add(row.levelSubjectId);
+  }
+
+  try {
+    const res = await client.execute(
+      `SELECT d.id, d.name, d.level_subject_id, ls.level_id, l.name AS level_name, s.name AS subject_name
+       FROM knowledge_domains d
+       LEFT JOIN level_subjects ls ON ls.id = d.level_subject_id
+       LEFT JOIN levels l ON l.id = ls.level_id
+       LEFT JOIN subjects s ON s.id = ls.subject_id
+       WHERE EXISTS (
+         SELECT 1 FROM knowledge_domain_versions v
+         WHERE v.domain_id = d.id AND v.status = 'publicada'
+       )
+       ORDER BY COALESCE(l.sort_order, 999), d.name`,
+    );
+    const out: DominioResumenUsuario[] = [];
+    for (const r of res.rows) {
+      const lsId = r.level_subject_id ? String(r.level_subject_id) : "";
+      if (!esAdmin && lsId && !enrolledIds.has(lsId)) {
+        if (!(process.env.VERCEL_ENV === "preview" && userId === "ficticio-estudiante" && enrolledIds.size > 0)) {
+          continue;
+        }
+      }
+      out.push({
+        dominioId: String(r.id),
+        nombre: String(r.name),
+        levelSubjectId: lsId,
+        levelId: r.level_id ? String(r.level_id) : null,
+        nivel: r.level_name ? String(r.level_name) : null,
+        asignatura: r.subject_name ? String(r.subject_name) : null,
+      });
+    }
+    return out;
+  } catch {
+    return [];
+  }
 }
