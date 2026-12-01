@@ -16,21 +16,38 @@ export const ejercicioRepositorioSchema = z.object({
   familia: z.string().trim().min(2).max(96),
   variante: z.number().int().min(1).default(1),
   banco: z.enum(["practica", "evaluacion"]).default("practica"),
+  tipo: z.enum(["alternativas", "numerica", "respuesta_corta", "ordenar_pasos"]).default("alternativas"),
   dificultad: z.enum(["basico", "intermedio", "avanzado"]).default("intermedio"),
   enunciado: z.string().trim().min(5),
-  alternativas: z.array(alternativaRepositorioSchema).min(3).max(4),
-  respuestaCorrecta: z.enum(["A", "B", "C", "D"]),
+  alternativas: z.array(alternativaRepositorioSchema).min(3).max(4).optional(),
+  respuestaCorrecta: z.string().trim().min(1).max(200),
+  unidad: z.string().trim().max(32).optional(),
+  placeholder: z.string().trim().max(80).optional(),
+  tolerancia: z.number().min(0).max(10).optional(),
+  respuestasAceptadas: z.array(z.string().trim().min(1).max(200)).optional(),
+  pasos: z.array(z.object({ id: z.string().trim().min(1).max(32), texto: z.string().trim().min(1) })).min(2).max(8).optional(),
+  ordenCorrecto: z.array(z.string().trim().min(1).max(32)).min(2).max(8).optional(),
   explicacion: z.string().trim().min(3),
   pistas: z.tuple([z.string().trim().min(1), z.string().trim().min(1), z.string().trim().min(1)]).optional(),
   errorFrecuente: z.string().trim().optional(),
   fuenteMineduc: z.string().trim().min(2),
 }).superRefine((ej, ctx) => {
-  const ids = new Set(ej.alternativas.map((a) => a.id));
-  if (ids.size !== ej.alternativas.length) {
-    ctx.addIssue({ code: z.ZodIssueCode.custom, message: `Alternativas duplicadas en ${ej.id}` });
-  }
-  if (!ids.has(ej.respuestaCorrecta)) {
-    ctx.addIssue({ code: z.ZodIssueCode.custom, message: `respuestaCorrecta '${ej.respuestaCorrecta}' no existe en ${ej.id}` });
+  if (ej.tipo === "alternativas") {
+    if (!ej.alternativas || ej.alternativas.length < 3) {
+      ctx.addIssue({ code: z.ZodIssueCode.custom, message: `Ejercicio de alternativas '${ej.id}' requiere al menos 3 alternativas` });
+      return;
+    }
+    const ids = new Set(ej.alternativas.map((a) => a.id));
+    if (ids.size !== ej.alternativas.length) {
+      ctx.addIssue({ code: z.ZodIssueCode.custom, message: `Alternativas duplicadas en ${ej.id}` });
+    }
+    if (!ids.has(ej.respuestaCorrecta as "A" | "B" | "C" | "D")) {
+      ctx.addIssue({ code: z.ZodIssueCode.custom, message: `respuestaCorrecta '${ej.respuestaCorrecta}' no existe en ${ej.id}` });
+    }
+  } else if (ej.tipo === "ordenar_pasos") {
+    if (!ej.pasos || !ej.ordenCorrecto || ej.pasos.length !== ej.ordenCorrecto.length) {
+      ctx.addIssue({ code: z.ZodIssueCode.custom, message: `Ejercicio ordenar_pasos '${ej.id}' requiere pasos y ordenCorrecto del mismo largo` });
+    }
   }
 });
 

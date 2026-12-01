@@ -1470,6 +1470,181 @@ h1{font-size:2rem;line-height:1.2}a{color:#173a83}
     }
   });
 
+  // Punto 2: Modo "Repasar mis errores" (Wrong Answer Mode).
+  app.get("/api/vortice/errores-pendientes", async (req: any, res) => {
+    res.set("Cache-Control", "private, no-store");
+    try {
+      const userId = currentUserId(req);
+      if (!userId) return res.status(401).json({ message: "Unauthorized" });
+      const dominioId = typeof req.query.dominio === "string" && req.query.dominio.trim()
+        ? req.query.dominio.trim()
+        : undefined;
+      const { cargarErroresPendientes } = await import("./erroresRepaso");
+      res.json(await cargarErroresPendientes(dbClient, userId, { dominioId }));
+    } catch (error) {
+      console.error("Error loading wrong answer review queue:", error);
+      res.status(500).json({ message: "No pudimos cargar tus errores pendientes." });
+    }
+  });
+
+  app.post("/api/vortice/errores-pendientes/responder", async (req: any, res) => {
+    res.set("Cache-Control", "private, no-store");
+    try {
+      const userId = currentUserId(req);
+      if (!userId) return res.status(401).json({ message: "Unauthorized" });
+      const { respuestaInteractivaSchema } = await import("@shared/ejerciciosInteractivos");
+      const schemaBody = z.object({
+        dominioId: z.string().trim().min(2).max(96),
+        oaId: z.string().trim().min(2).max(64),
+        preguntaId: z.string().trim().min(2).max(96),
+        respuesta: respuestaInteractivaSchema,
+        clientSubmissionId: z.string().trim().min(4).max(128),
+      }).strict();
+      const parsed = schemaBody.safeParse(req.body);
+      if (!parsed.success) return res.status(400).json({ message: "Respuesta de repaso inválida." });
+      const { responderRepasoError } = await import("./erroresRepaso");
+      const r = await responderRepasoError(dbClient, { userId, ...parsed.data });
+      if (!r.ok) return res.status(r.status).json({ message: r.reason });
+      res.json(r);
+    } catch (error) {
+      console.error("Error answering wrong answer review:", error);
+      res.status(500).json({ message: "No pudimos corregir tu repaso." });
+    }
+  });
+
+  // Punto 1: Simulador de Examen Libre MINEDUC + Ruta de rescate automática (Fix-It Playlist).
+  app.get("/api/vortice/simulador/disponibles", async (req: any, res) => {
+    res.set("Cache-Control", "private, no-store");
+    try {
+      const userId = currentUserId(req);
+      if (!userId) return res.status(401).json({ message: "Unauthorized" });
+      const { listarEnsayosDisponibles } = await import("./simuladorExamen");
+      res.json({ ensayos: await listarEnsayosDisponibles(db, dbClient, userId) });
+    } catch (error) {
+      console.error("Error listing exam simulator domains:", error);
+      res.status(500).json({ message: "No pudimos cargar los ensayos disponibles." });
+    }
+  });
+
+  app.post("/api/vortice/simulador/iniciar", async (req: any, res) => {
+    res.set("Cache-Control", "private, no-store");
+    try {
+      const { iniciarSimuladorSchema } = await import("@shared/simuladorExamen");
+      const parsed = iniciarSimuladorSchema.safeParse(req.body);
+      if (!parsed.success) return res.status(400).json({ message: "Parámetros de ensayo inválidos." });
+      const userId = await exigirAccesoPiloto(req, res, parsed.data.dominioId);
+      if (!userId) return;
+      const { iniciarSimuladorExamen } = await import("./simuladorExamen");
+      const r = await iniciarSimuladorExamen(db, dbClient, userId, parsed.data.dominioId, parsed.data.cantidad);
+      if (!r.ok) return res.status(r.status).json({ message: r.reason });
+      res.json(r.value);
+    } catch (error) {
+      console.error("Error starting exam simulator:", error);
+      res.status(500).json({ message: "No pudimos iniciar el ensayo." });
+    }
+  });
+
+  app.post("/api/vortice/simulador/corregir", async (req: any, res) => {
+    res.set("Cache-Control", "private, no-store");
+    try {
+      const { corregirSimuladorSchema } = await import("@shared/simuladorExamen");
+      const parsed = corregirSimuladorSchema.safeParse(req.body);
+      if (!parsed.success) return res.status(400).json({ message: "Respuestas de ensayo inválidas." });
+      const userId = await exigirAccesoPiloto(req, res, parsed.data.dominioId);
+      if (!userId) return;
+      const { corregirSimuladorExamen } = await import("./simuladorExamen");
+      const r = await corregirSimuladorExamen(db, dbClient, userId, parsed.data);
+      if (!r.ok) return res.status(r.status).json({ message: r.reason });
+      res.json(r.value);
+    } catch (error) {
+      console.error("Error grading exam simulator:", error);
+      res.status(500).json({ message: "No pudimos corregir tu ensayo." });
+    }
+  });
+
+  // Punto 5: Diagnóstico puente entre cursos (Diagnostic Placement + cápsulas de nivelación).
+  app.get("/api/vortice/diagnostico-puente", async (req: any, res) => {
+    res.set("Cache-Control", "private, no-store");
+    try {
+      const userId = currentUserId(req);
+      if (!userId) return res.status(401).json({ message: "Unauthorized" });
+      const profile = await storage.getUserProfile(userId);
+      const levelId = typeof req.query.levelId === "string" && req.query.levelId.trim()
+        ? req.query.levelId.trim()
+        : (profile?.levelId ?? "1m");
+      const asignatura = typeof req.query.asignatura === "string" && req.query.asignatura.trim()
+        ? req.query.asignatura.trim()
+        : "matematica";
+      const { cargarDiagnosticoPuente } = await import("./diagnosticoPuente");
+      res.json(cargarDiagnosticoPuente(levelId, asignatura));
+    } catch (error) {
+      console.error("Error loading bridge diagnostic:", error);
+      res.status(500).json({ message: "No pudimos cargar el diagnóstico puente." });
+    }
+  });
+
+  app.post("/api/vortice/diagnostico-puente/evaluar", async (req: any, res) => {
+    res.set("Cache-Control", "private, no-store");
+    try {
+      const userId = currentUserId(req);
+      if (!userId) return res.status(401).json({ message: "Unauthorized" });
+      const { evaluarPuenteSchema } = await import("@shared/diagnosticoPuente");
+      const parsed = evaluarPuenteSchema.safeParse(req.body);
+      if (!parsed.success) return res.status(400).json({ message: "Respuestas del diagnóstico puente inválidas." });
+      const { evaluarDiagnosticoPuente } = await import("./diagnosticoPuente");
+      res.json(evaluarDiagnosticoPuente(parsed.data.levelId, parsed.data.asignaturaSlug, parsed.data.respuestas));
+    } catch (error) {
+      console.error("Error evaluating bridge diagnostic:", error);
+      res.status(500).json({ message: "No pudimos evaluar el diagnóstico puente." });
+    }
+  });
+
+  // Punto 4: Resumen semanal accionable para el apoderado + opt-in/out de correo semanal.
+  app.get("/api/familia/estudiantes/:studentId/digest-semanal", async (req: any, res) => {
+    res.set("Cache-Control", "private, no-store");
+    try {
+      const guardianId = currentUserId(req);
+      if (!guardianId) return res.status(401).json({ message: "Unauthorized" });
+      const { cargarDigestSemanalApoderado } = await import("./familiaDigest");
+      const digest = await cargarDigestSemanalApoderado(
+        db,
+        dbClient,
+        guardianId,
+        getStringParam(req.params.studentId),
+        new Date(),
+      );
+      if (!digest) return res.status(404).json({ message: "Estudiante no vinculado" });
+      res.json(digest);
+    } catch (error) {
+      console.error("Error loading guardian weekly digest:", error);
+      res.status(500).json({ message: "No pudimos preparar el resumen semanal." });
+    }
+  });
+
+  app.put("/api/familia/estudiantes/:studentId/resumen-semanal", async (req: any, res) => {
+    res.set("Cache-Control", "private, no-store");
+    try {
+      const guardianId = currentUserId(req);
+      if (!guardianId) return res.status(401).json({ message: "Unauthorized" });
+      const parsed = z.object({ activo: z.boolean() }).strict().safeParse(req.body);
+      if (!parsed.success) return res.status(400).json({ message: "Preferencia inválida" });
+      const { actualizarOptInResumenSemanalApoderado } = await import("./familiaDigest");
+      const r = await actualizarOptInResumenSemanalApoderado(
+        db,
+        dbClient,
+        guardianId,
+        getStringParam(req.params.studentId),
+        parsed.data.activo,
+        new Date(),
+      );
+      if (!r.ok) return res.status(r.status).json({ message: "Estudiante no vinculado" });
+      res.json(r);
+    } catch (error) {
+      console.error("Error toggling guardian weekly digest:", error);
+      res.status(500).json({ message: "No pudimos actualizar la preferencia." });
+    }
+  });
+
   // Motor en sombra M2 + Mapa «Mis conocimientos» M3 + Retención M4 + Cruce M5 (nunca altera checkModuleAccess ni checkEvaluationAccess).
   app.get("/api/vortice/conocimiento/mapa", async (req: any, res) => {
     res.set("Cache-Control", "no-store");

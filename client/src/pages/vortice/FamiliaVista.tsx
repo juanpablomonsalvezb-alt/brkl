@@ -6,6 +6,7 @@ import { BookOpen, CalendarDays, Compass } from "lucide-react";
 import { CONFIG_INTENSIDAD } from "@shared/brujula";
 import type { EstadoRitmoApoderado, ResumenBrujulaApoderado } from "@shared/brujulaPanel";
 import StateBlock from "@/components/vortice/StateBlock";
+import InformeFamiliaImprimible from "@/components/vortice/InformeFamiliaImprimible";
 import { VorticeShell } from "@/components/vortice/VorticeShell";
 import "./vortice.css";
 import "./brujula.css";
@@ -209,6 +210,16 @@ export default function FamiliaVista() {
               </ul>
             )}
           </section>
+        )}
+        {data && b && (
+          <InformeFamiliaImprimible
+            studentUserId={data.student.studentUserId}
+            asignaturas={b.asignaturas.map((a) => ({
+              subjectName: a.subjectName,
+              etiquetaEstado: a.etiquetaEstado,
+            }))}
+            orientacion={b.orientacionSinProximaEvaluacion}
+          />
         )}
     </VorticeShell>
   );

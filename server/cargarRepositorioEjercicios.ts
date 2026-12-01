@@ -19,6 +19,7 @@ import {
   type EjercicioRepositorio,
   type RepositorioAsignatura,
 } from "../shared/repositorioEjercicios";
+import { serializarOpcionesBd } from "../shared/ejerciciosInteractivos";
 import { POLITICA_PILOTO_DEMO } from "./sembrarPilotoPractica";
 
 export type EjecutorRepositorioSql = (sql: string, args?: InArgs) => Promise<ResultSet>;
@@ -96,16 +97,18 @@ function construirPayloadLeccionPublica(
   ejerciciosPorId: Map<string, EjercicioRepositorio>,
   ejerciciosPorOa: Map<string, EjercicioRepositorio[]>,
 ): LeccionUniversalPublica {
-  const delOa = ejerciciosPorOa.get(leccion.oaId) ?? [];
+  const delOa = (ejerciciosPorOa.get(leccion.oaId) ?? []).filter(
+    (e) => e.tipo === "alternativas" && Array.isArray(e.alternativas) && e.alternativas.length >= 3,
+  );
   const toSimple = (ej: EjercicioRepositorio): EjercicioSimplePublico => ({
     id: ej.id,
     enunciado: ej.enunciado,
-    alternativas: ej.alternativas,
+    alternativas: ej.alternativas ?? [],
   });
   const toConPistas = (ej: EjercicioRepositorio): EjercicioConPistasPublico => ({
     id: ej.id,
     enunciado: ej.enunciado,
-    alternativas: ej.alternativas,
+    alternativas: ej.alternativas ?? [],
     pistas: ej.pistas ?? [
       "Relee el enunciado e identifica los datos clave antes de calcular.",
       "Revisa el ejemplo resuelto de esta lección y compáralo paso a paso.",
@@ -334,6 +337,20 @@ export async function cargarRepositorioAsignaturaX(
       preguntasOmitidas++;
       continue;
     }
+    const correctOptionId = ej.tipo === "ordenar_pasos" && ej.ordenCorrecto
+      ? ej.ordenCorrecto.join(",")
+      : ej.respuestaCorrecta;
+    const optionsJson = serializarOpcionesBd({
+      tipo: ej.tipo,
+      correctOptionId,
+      alternativas: ej.alternativas,
+      unidad: ej.unidad,
+      placeholder: ej.placeholder,
+      tolerancia: ej.tolerancia,
+      respuestasAceptadas: ej.respuestasAceptadas,
+      pasos: ej.pasos,
+      ordenCorrecto: ej.ordenCorrecto,
+    });
     await x(
       `INSERT INTO question_versions
          (id, family_id, item_id, bank, version, status, stem, options_json, correct_option_id, explanation, origin, content_hash, authored_by)
@@ -345,8 +362,8 @@ export async function cargarRepositorioAsignaturaX(
         ej.banco,
         ej.variante,
         ej.enunciado,
-        JSON.stringify(ej.alternativas),
-        ej.respuestaCorrecta,
+        optionsJson,
+        correctOptionId,
         ej.explicacion,
         hashContenidoEjercicio(ej),
         autorId,

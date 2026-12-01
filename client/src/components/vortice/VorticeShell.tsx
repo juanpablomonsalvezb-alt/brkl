@@ -5,6 +5,7 @@ import {
   CalendarClock,
   CalendarDays,
   CalendarRange,
+  ClipboardCheck,
   Compass,
   Home,
   LogOut,
@@ -41,6 +42,7 @@ interface VorticeShellProps {
 const ICONOS_NAV: Record<string, LucideIcon> = {
   inicio: Home,
   aula: BookOpen,
+  simulador: ClipboardCheck,
   curriculo: BookOpen,
   saber: Target,
   semana: CalendarDays,

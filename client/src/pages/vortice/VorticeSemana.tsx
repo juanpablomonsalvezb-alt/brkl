@@ -3,6 +3,7 @@ import { useState } from "react";
 import { Link } from "wouter";
 import { Skeleton } from "@/components/ui/skeleton";
 import { VorticeShell } from "@/components/vortice/VorticeShell";
+import RepasarErroresPanel from "@/components/vortice/RepasarErroresPanel";
 import { VolverALeccion } from "@/components/vortice/VolverALeccion";
 import { readStudyReminder, saveStudyReminder } from "@/lib/togetherStudy";
 import { BrujulaPanel } from "./BrujulaPanel";
@@ -128,6 +129,12 @@ export default function VorticeSemana() {
               <li><i style={{ background: "var(--vx-primary)" }} />Repasos hoy <b>{repasosTotal}</b></li>
             </ul>
           ) : <p className="vx-empty">Aún no hay números disponibles.</p>}
+        </section>
+        <section className="vx-card" aria-labelledby="vx-repasar-errores-semana">
+          <header>
+            <h2 id="vx-repasar-errores-semana">Repasar mis errores</h2>
+          </header>
+          <RepasarErroresPanel />
         </section>
       </div>
     </VorticeShell>

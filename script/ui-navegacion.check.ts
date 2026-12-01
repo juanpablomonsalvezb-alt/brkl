@@ -9,6 +9,7 @@ const brujula = readFileSync("client/src/pages/vortice/BrujulaPanel.tsx", "utf8"
 const familia = readFileSync("client/src/pages/vortice/FamiliaVista.tsx", "utf8");
 
 for (const [ruta, pagina] of [
+  ["/vortice/simulador", "client/src/pages/vortice/VorticeSimulador.tsx"],
   ["/vortice/semana", "client/src/pages/vortice/VorticeSemana.tsx"],
   ["/vortice/curriculo", "client/src/pages/vortice/VorticeCurriculo.tsx"],
   ["/vortice/calendario", "client/src/pages/vortice/VorticeCalendario.tsx"],
@@ -24,6 +25,7 @@ assert.deepEqual(
   [
     ["inicio", "/vortice"],
     ["aula", "/vortice/aula"],
+    ["simulador", "/vortice/simulador"],
     ["curriculo", "/vortice/curriculo"],
     ["saber", "/vortice/conocimientos"],
     ["semana", "/vortice/semana"],

@@ -238,7 +238,7 @@ export async function registrarPracticaEnMotor(
 
   const qRow = (
     await c.execute({
-      sql: `SELECT q.id, i.code
+      sql: `SELECT q.id, i.id AS item_id, i.code
             FROM question_versions q
             JOIN knowledge_items i ON i.id = q.item_id
             JOIN knowledge_item_versions v ON v.item_id = q.item_id AND v.domain_version_id = ?
@@ -253,7 +253,13 @@ export async function registrarPracticaEnMotor(
     return { registrado: false, motivo: "pregunta_no_sembrada" };
   }
   const preguntaVersionId = String(qRow.id);
-  if (oaIdDesdeCodigo(String(qRow.code)) !== params.oaId) {
+  const itemIdStr = String(qRow.item_id).toLowerCase();
+  const oaParamNorm = params.oaId.trim().toLowerCase();
+  const coincideOa =
+    oaIdDesdeCodigo(String(qRow.code)) === oaParamNorm ||
+    itemIdStr === oaParamNorm ||
+    itemIdStr.endsWith(`-${oaParamNorm}`);
+  if (!coincideOa) {
     throw new PracticaError("pregunta_no_disponible", "La pregunta no pertenece al objetivo indicado");
   }
 

@@ -38,3 +38,4 @@ db.sqlite-*
 
 # Guías Didácticas MINEDUC locales (material editorial de referencia, nunca se sube al repo público)
 docs/guias-mineduc-2026/
+docs/complementos-oficiales-2026/

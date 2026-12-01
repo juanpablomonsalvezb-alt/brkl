@@ -44,6 +44,8 @@ import {
   type PuertaAprendizaje,
 } from "@shared/aulaUniversal";
 import GuiaEstudioModulo from "@/components/vortice/GuiaEstudioModulo";
+import BorradorDigital from "@/components/vortice/BorradorDigital";
+import LaboratorioVisualSvg from "@/components/vortice/LaboratorioVisualSvg";
 import TutorVirtualPanel from "@/components/vortice/TutorVirtualPanel";
 import ComprobacionAutonomia from "./ComprobacionAutonomia";
 import "./vortice.css";
@@ -249,6 +251,8 @@ export default function VorticeAula() {
   };
   const [verMiniaturas, setVerMiniaturas] = useState(false);
   const [verTutorIa, setVerTutorIa] = useState(false);
+  const [verBorrador, setVerBorrador] = useState(false);
+  const [verLaboratorio, setVerLaboratorio] = useState(false);
   const [errorAccion, setErrorAccion] = useState<string | null>(null);
   const progresoAnteriorRef = useRef<GuardarProgresoLeccionInput | null>(null);
   const [modoGuia, setModoGuia] = useState<boolean>(
@@ -684,6 +688,24 @@ export default function VorticeAula() {
               type="button"
               variant="outline"
               size="sm"
+              aria-expanded={verBorrador}
+              onClick={() => setVerBorrador((v) => !v)}
+            >
+              {verBorrador ? "Ocultar borrador" : "Borrador"}
+            </Button>
+            <Button
+              type="button"
+              variant="outline"
+              size="sm"
+              aria-expanded={verLaboratorio}
+              onClick={() => setVerLaboratorio((v) => !v)}
+            >
+              {verLaboratorio ? "Ocultar laboratorio" : "Lab visual"}
+            </Button>
+            <Button
+              type="button"
+              variant="outline"
+              size="sm"
               aria-expanded={verTutorIa}
               onClick={() => setVerTutorIa((v) => !v)}
             >
@@ -693,6 +715,8 @@ export default function VorticeAula() {
           </div>
         </div>
 
+        {verBorrador && <BorradorDigital titulo="Hoja de borrador del Aula" />}
+        {verLaboratorio && <LaboratorioVisualSvg />}
         {verTutorIa && (
           <TutorVirtualPanel oaId={leccion.oaId} pasoActual={pasoActual} compacto />
         )}
