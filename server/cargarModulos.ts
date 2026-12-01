@@ -190,5 +190,41 @@ export async function cargarModulos(
     }
   }
 
+  if (escribir && resumen.levelSubjectsCreados > 0) {
+    const tieneEnrollments = (
+      await client.execute("SELECT 1 FROM sqlite_master WHERE type = 'table' AND name = 'enrollments' LIMIT 1")
+    ).rows.length > 0;
+    if (tieneEnrollments) {
+      const usuariosActivos = await client.execute({
+        sql: `SELECT DISTINCT e.user_id
+              FROM enrollments e
+              INNER JOIN level_subjects ls ON ls.id = e.level_subject_id
+              WHERE ls.level_id = ? AND e.is_active = 1`,
+        args: [nivelId],
+      });
+      const asignaturasNivel = await client.execute({
+        sql: "SELECT id FROM level_subjects WHERE level_id = ?",
+        args: [nivelId],
+      });
+      for (const u of usuariosActivos.rows) {
+        const userId = String(u.user_id);
+        for (const a of asignaturasNivel.rows) {
+          const lsId = String(a.id);
+          await client.execute({
+            sql: `UPDATE enrollments SET is_active = 1
+                  WHERE user_id = ? AND level_subject_id = ? AND is_active = 0`,
+            args: [userId, lsId],
+          });
+          await client.execute({
+            sql: `INSERT INTO enrollments (id, user_id, level_subject_id, is_active, enrolled_at)
+                  SELECT ?, ?, ?, 1, unixepoch()
+                  WHERE NOT EXISTS (SELECT 1 FROM enrollments WHERE user_id = ? AND level_subject_id = ?)`,
+            args: [randomUUID(), userId, lsId, userId, lsId],
+          });
+        }
+      }
+    }
+  }
+
   return resumen;
 }

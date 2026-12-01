@@ -61,7 +61,7 @@ import {
   revokeGuardianLink,
 } from "./familia";
 import { recordEvent, recordResourceOpened, loadAnaliticaResumen } from "./analitica";
-import { enrollStudentInLevel, listEnrollments, findUserIdByEmail, MatriculaError } from "./matricula";
+import { enrollStudentInLevel, listEnrollments, findUserIdByEmail, sincronizarMatriculasDelNivel, MatriculaError } from "./matricula";
 import { db, client as dbClient } from "./db";
 import { registrarRutasEvaluacion, rutasEvaluacionHabilitadas } from "./evaluacionRoutes";
 import { seedBase, BASE_LEVELS, BASE_SUBJECTS } from "./seedBase";
@@ -1925,6 +1925,7 @@ h1{font-size:2rem;line-height:1.2}a{color:#173a83}
         return res.status(400).json({ message: "Invalid data", errors: parsed.error.errors });
       }
       const ls = await storage.createLevelSubject(parsed.data);
+      await sincronizarMatriculasDelNivel(db, ls.levelId);
       res.json(ls);
     } catch (error) {
       console.error("Error creating level-subject:", error);

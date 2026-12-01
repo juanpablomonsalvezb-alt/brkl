@@ -7,7 +7,7 @@ import { eq } from "drizzle-orm";
 import { generateSQLiteDrizzleJson, generateSQLiteMigration } from "drizzle-kit/api";
 import * as schema from "../shared/schema";
 import { users } from "../shared/models/auth";
-import { enrollStudentInLevel, listEnrollments, levelIdFromCourse, enrollFromPaidReservation, MatriculaError } from "../server/matricula";
+import { enrollStudentInLevel, listEnrollments, levelIdFromCourse, enrollFromPaidReservation, sincronizarMatriculasDelNivel, MatriculaError } from "../server/matricula";
 import { loadVorticeOverview } from "../server/vortice";
 
 const client = createClient({ url: ":memory:" });
@@ -113,5 +113,17 @@ assert.deepEqual(await rowsOf("u4"), ["7-len:on", "7-mat:on"]);
 // Un pago no cambia de curso a quien ya está matriculado en otro nivel.
 assert.equal((await enrollFromPaidReservation(db, "cambio")).ok, false);
 assert.deepEqual(await rowsOf("u4"), ["7-len:on", "7-mat:on"]);
+
+// Al agregar una nueva asignatura a un curso, todos los matriculados activos del curso la reciben automáticamente.
+await db.insert(subjects).values([{ id: "s-his", name: "Historia", slug: "historia" }]);
+await db.insert(levelSubjects).values([{ id: "7-his", levelId: "7b", subjectId: "s-his" }]);
+const sync7 = await sincronizarMatriculasDelNivel(db, "7b");
+assert.equal(sync7.estudiantes, 3); // u1, u3, u4 activos en 7b (u2 está en 8b)
+assert.equal(sync7.matriculasCreadas, 3);
+assert.deepEqual(await rowsOf("u1"), ["7-his:on", "7-len:on", "7-mat:on", "8-mat:off"]);
+assert.deepEqual(await rowsOf("u3"), ["7-his:on", "7-len:on", "7-mat:on"]);
+assert.deepEqual(await rowsOf("u4"), ["7-his:on", "7-len:on", "7-mat:on"]);
+assert.deepEqual(await rowsOf("u2"), ["8-mat:on"]); // u2 de 8b intacto
+assert.equal((await loadVorticeOverview(db, "u1", new Date(2026, 5, 1))).subjects.length, 3);
 
 console.log("matricula: ok");

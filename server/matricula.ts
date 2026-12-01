@@ -66,6 +66,90 @@ export async function enrollStudentInLevel(db: Db, userId: string, levelId: stri
   return result;
 }
 
+export interface SyncLevelEnrollmentsResult {
+  levelId: string;
+  estudiantes: number;
+  matriculasCreadas: number;
+  reactivadas: number;
+}
+
+// Sincroniza todas las asignaturas de un curso (`levelId`) hacia los estudiantes que ya
+// tienen matrícula activa en ese curso. Si se agrega una asignatura nueva a un nivel,
+// nadie queda con ramos faltantes y nunca desactiva matrículas de otros niveles.
+export async function sincronizarMatriculasDelNivel(
+  db: Db,
+  levelId: string,
+): Promise<SyncLevelEnrollmentsResult> {
+  const target = (
+    await db.select({ id: levelSubjects.id }).from(levelSubjects).where(eq(levelSubjects.levelId, levelId))
+  ).map((r) => r.id);
+  if (target.length === 0) {
+    return { levelId, estudiantes: 0, matriculasCreadas: 0, reactivadas: 0 };
+  }
+
+  const activosEnNivel = await db
+    .selectDistinct({ userId: enrollments.userId })
+    .from(enrollments)
+    .innerJoin(levelSubjects, eq(enrollments.levelSubjectId, levelSubjects.id))
+    .where(and(eq(levelSubjects.levelId, levelId), eq(enrollments.isActive, true)));
+
+  if (activosEnNivel.length === 0) {
+    return { levelId, estudiantes: 0, matriculasCreadas: 0, reactivadas: 0 };
+  }
+
+  const userIds = activosEnNivel.map((r) => r.userId);
+  const existentes = await db
+    .select({
+      userId: enrollments.userId,
+      levelSubjectId: enrollments.levelSubjectId,
+      isActive: enrollments.isActive,
+    })
+    .from(enrollments)
+    .where(and(inArray(enrollments.userId, userIds), inArray(enrollments.levelSubjectId, target)));
+
+  const porClave = new Map<string, boolean>();
+  for (const e of existentes) {
+    porClave.set(`${e.userId}::${e.levelSubjectId}`, Boolean(e.isActive));
+  }
+
+  let matriculasCreadas = 0;
+  let reactivadas = 0;
+  const stmts: any[] = [];
+
+  for (const userId of userIds) {
+    for (const lsId of target) {
+      const estado = porClave.get(`${userId}::${lsId}`);
+      if (estado === true) continue;
+      if (estado === false) {
+        reactivadas++;
+        stmts.push(
+          db.update(enrollments)
+            .set({ isActive: true })
+            .where(and(eq(enrollments.userId, userId), eq(enrollments.levelSubjectId, lsId))),
+        );
+      } else {
+        matriculasCreadas++;
+        stmts.push(
+          db.run(sql`insert into enrollments (id, user_id, level_subject_id, is_active, enrolled_at)
+            select ${randomUUID()}, ${userId}, ${lsId}, 1, unixepoch()
+            where not exists (select 1 from enrollments where user_id = ${userId} and level_subject_id = ${lsId})`),
+        );
+      }
+    }
+  }
+
+  if (stmts.length > 0) {
+    await db.batch(stmts as [any, ...any[]]);
+  }
+
+  return {
+    levelId,
+    estudiantes: userIds.length,
+    matriculasCreadas,
+    reactivadas,
+  };
+}
+
 export async function listEnrollments(db: Db, levelId?: string) {
   return db.select({
     enrollmentId: enrollments.id,
