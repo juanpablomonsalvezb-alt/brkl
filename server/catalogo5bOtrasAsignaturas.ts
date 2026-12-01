@@ -1,0 +1,673 @@
+// Catálogo de Aula Universal + Modo Libro Editorial para las 4 asignaturas
+// complementarias de 5.º Básico: Lenguaje, Ciencias Naturales, Historia e Inglés.
+// Se siembra en `universal_lessons` y activa `level_subjects.delivery_mode = 'aula_universal'`.
+import type { Client } from "@libsql/client";
+import type { LeccionUniversalPublica, PuertaDetalle } from "@shared/aulaUniversal";
+
+interface DefinicionLeccion5b {
+  subjectSlug: string;
+  oaId: string;
+  codigo: string;
+  titulo: string;
+  modulo: string;
+  asignatura: string;
+  objetivo: string;
+  vocabulario: { termino: string; definicion: string; ejemplo: string }[];
+  microTramo: { titulo: string; consigna: string; contenido: string };
+  ejemplo: { titulo: string; pasos: string[]; errorFrecuente: string };
+  tarjetas: { frente: string; reverso: string }[];
+  diagnostico: { id: string; enunciado: string; alternativas: { id: string; texto: string }[] };
+  practica: [
+    { id: string; enunciado: string; alternativas: { id: string; texto: string }[]; pistas: [string, string, string] },
+    { id: string; enunciado: string; alternativas: { id: string; texto: string }[]; pistas: [string, string, string] },
+  ];
+  comprobacion: [
+    { id: string; enunciado: string; alternativas: { id: string; texto: string }[] },
+    { id: string; enunciado: string; alternativas: { id: string; texto: string }[] },
+    { id: string; enunciado: string; alternativas: { id: string; texto: string }[] },
+  ];
+}
+
+function construirPuertas(titulo: string, objetivo: string): Record<"video" | "podcast" | "presentacion" | "explorar", PuertaDetalle> {
+  return {
+    video: { tipo: "video", etiqueta: "Video", duracion: "4 min", descripcion: titulo, transcripcion: objetivo, mediaUrl: null },
+    podcast: { tipo: "podcast", etiqueta: "Audio", duracion: "4 min", descripcion: titulo, transcripcion: objetivo, mediaUrl: null },
+    presentacion: { tipo: "presentacion", etiqueta: "Guía visual", duracion: "5 min", descripcion: titulo, transcripcion: objetivo, mediaUrl: null },
+    explorar: {
+      tipo: "explorar",
+      etiqueta: "Explorar",
+      duracion: "6 min",
+      descripcion: `Explora los conceptos centrales de ${titulo} en el Modo Libro Editorial.`,
+      transcripcion: objetivo,
+    },
+  };
+}
+
+function aLeccionPublica(def: DefinicionLeccion5b): LeccionUniversalPublica {
+  return {
+    oaId: def.oaId,
+    codigo: def.codigo,
+    titulo: def.titulo,
+    modulo: def.modulo,
+    curso: "5.º Básico",
+    asignatura: def.asignatura,
+    prioridad: "nucleo_examen",
+    objetivo: def.objetivo,
+    tiempoEstimadoMin: 20,
+    vocabulario: def.vocabulario,
+    microTramos: [def.microTramo],
+    ejemploResuelto: def.ejemplo,
+    puertaSugerida: "explorar",
+    puertas: construirPuertas(def.titulo, def.objetivo),
+    apoyos: {
+      mapaMental: def.vocabulario.map((v) => ({ nodo: v.termino, detalle: v.definicion })),
+      infografiaResumen: [def.objetivo, def.ejemplo.errorFrecuente],
+      tarjetas: def.tarjetas,
+    },
+    preguntaDiagnostico: def.diagnostico,
+    ejerciciosPractica: def.practica,
+    ejerciciosComprobacion: def.comprobacion,
+  };
+}
+
+export const DEFINICIONES_5B_OTRAS_ASIGNATURAS: readonly DefinicionLeccion5b[] = [
+  // ================= LENGUAJE Y COMUNICACIÓN =================
+  {
+    subjectSlug: "lenguaje",
+    oaId: "len-5b-oa3",
+    codigo: "OA 3",
+    titulo: "Comprensión de narraciones",
+    modulo: "Unidad 1 · La unión hace la fuerza",
+    asignatura: "Lenguaje y Comunicación",
+    objetivo: "Analizar personajes, ambiente, conflicto y secuencia en cuentos, leyendas y mitos.",
+    vocabulario: [
+      { termino: "Narrador", definicion: "Voz ficticia que relata los hechos de la historia.", ejemplo: "No debe confundirse con el autor real." },
+      { termino: "Conflicto", definicion: "Problema central que impulsa las acciones de los personajes.", ejemplo: "Una sequía que amenaza a todo un pueblo." },
+    ],
+    microTramo: {
+      titulo: "Personajes y conflicto",
+      consigna: "Identifica las motivaciones del personaje principal con evidencia del texto.",
+      contenido: "Las características psicológicas se infieren a partir de las acciones y diálogos de cada personaje frente al conflicto.",
+    },
+    ejemplo: {
+      titulo: "Inferir rasgos psicológicos con evidencia",
+      pasos: ["Subraya la acción clave del personaje.", "Relaciona esa acción con una cualidad (valiente, solidario, perseverante)."],
+      errorFrecuente: "Confundir un detalle secundario con el conflicto principal de la historia.",
+    },
+    tarjetas: [
+      { frente: "¿Qué es el ambiente psicológico?", reverso: "El clima emocional que domina una escena (tensión, alegría, miedo)." },
+      { frente: "¿Qué diferencia al autor del narrador?", reverso: "El autor es la persona real; el narrador es la voz dentro del relato." },
+    ],
+    diagnostico: {
+      id: "len3-d1",
+      enunciado: "¿Cuál de los siguientes elementos corresponde al problema central que mueve una narración?",
+      alternativas: [
+        { id: "a", texto: "El conflicto" },
+        { id: "b", texto: "El índice" },
+        { id: "c", texto: "La portada" },
+      ],
+    },
+    practica: [
+      {
+        id: "len3-p1",
+        enunciado: "Si un personaje comparte su abrigo en medio de una tormenta, ¿qué rasgo psicológico se infiere?",
+        alternativas: [
+          { id: "a", texto: "Solidario" },
+          { id: "b", texto: "Egoísta" },
+          { id: "c", texto: "Distraído" },
+        ],
+        pistas: ["Observa la acción concreta: compartir algo necesario.", "Piensa en una cualidad positiva hacia los demás.", "Quien ayuda a otro en necesidad es solidario."],
+      },
+      {
+        id: "len3-p2",
+        enunciado: "¿En qué etapa de la secuencia narrativa se resuelve el conflicto principal?",
+        alternativas: [
+          { id: "a", texto: "En el inicio" },
+          { id: "b", texto: "En el desenlace" },
+          { id: "c", texto: "En el título" },
+        ],
+        pistas: ["Recuerda el orden: inicio, quiebre, desarrollo y desenlace.", "El conflicto se presenta al inicio y se enfrenta en el desarrollo.", "La resolución ocurre en el desenlace."],
+      },
+    ],
+    comprobacion: [
+      { id: "len3-c1", enunciado: "¿Qué describe el ambiente físico de un cuento?", alternativas: [{ id: "a", texto: "El lugar y el tiempo donde ocurren los hechos" }, { id: "b", texto: "La biografía del autor" }, { id: "c", texto: "El número de páginas" }] },
+      { id: "len3-c2", enunciado: "¿Cómo se fundamenta mejor una característica psicológica?", alternativas: [{ id: "a", texto: "Con una acción o diálogo concreto del texto" }, { id: "b", texto: "Adivinando sin releer" }, { id: "c", texto: "Mirando solo el dibujo" }] },
+      { id: "len3-c3", enunciado: "¿Quién cuenta los hechos dentro de un relato?", alternativas: [{ id: "a", texto: "El narrador" }, { id: "b", texto: "El editor" }, { id: "c", texto: "El librero" }] },
+    ],
+  },
+  {
+    subjectSlug: "lenguaje",
+    oaId: "len-5b-oa6",
+    codigo: "OA 6",
+    titulo: "Lectura de textos informativos",
+    modulo: "Unidad 1 · La unión hace la fuerza",
+    asignatura: "Lenguaje y Comunicación",
+    objetivo: "Comprender textos no literarios identificando idea principal, hechos y opiniones.",
+    vocabulario: [
+      { termino: "Hecho", definicion: "Afirmación comprobable con datos o fuentes.", ejemplo: "El pudú mide cerca de 40 cm de altura." },
+      { termino: "Opinión", definicion: "Valoración o punto de vista personal.", ejemplo: "El pudú es el animal más tierno." },
+    ],
+    microTramo: {
+      titulo: "Idea principal y evidencia",
+      consigna: "Distingue lo más importante del párrafo frente a los detalles secundarios.",
+      contenido: "La idea principal resume en una oración el mensaje central del párrafo; los detalles entregan ejemplos o datos que la apoyan.",
+    },
+    ejemplo: {
+      titulo: "Separar hechos de opiniones",
+      pasos: ["Pregunta si el enunciado puede verificarse con una medición o fuente.", "Si depende del gusto personal, es una opinión."],
+      errorFrecuente: "Confundir un detalle verdadero del texto con la idea principal del párrafo.",
+    },
+    tarjetas: [
+      { frente: "¿Para qué sirven los subtítulos en un artículo informativo?", reverso: "Para organizar el texto en subtemas y ubicar información rápidamente." },
+      { frente: "¿Cuál es la diferencia entre hecho y opinión?", reverso: "El hecho es comprobable; la opinión expresa un juicio personal." },
+    ],
+    diagnostico: {
+      id: "len6-d1",
+      enunciado: "¿Cuál de estas frases expresa un hecho comprobable?",
+      alternativas: [
+        { id: "a", texto: "El desierto de Atacama se ubica en el norte de Chile." },
+        { id: "b", texto: "El desierto es el lugar más entretenido del mundo." },
+        { id: "c", texto: "Me parece que el verano es mejor que el invierno." },
+      ],
+    },
+    practica: [
+      {
+        id: "len6-p1",
+        enunciado: "¿Qué enunciado corresponde a una opinión?",
+        alternativas: [
+          { id: "a", texto: "La escuela recicló 120 kg de papel." },
+          { id: "b", texto: "Reciclar es la actividad más divertida del año." },
+          { id: "c", texto: "El agua hierve a 100 grados Celsius al nivel del mar." },
+        ],
+        pistas: ["Busca palabras valorativas como 'más divertida'.", "Un dato con cantidad medible es un hecho.", "La alternativa B expresa un gusto personal."],
+      },
+      {
+        id: "len6-p2",
+        enunciado: "¿Cuál es el propósito principal de un artículo informativo?",
+        alternativas: [
+          { id: "a", texto: "Informar y explicar un tema real con claridad" },
+          { id: "b", texto: "Crear un mundo mágico de ficción" },
+          { id: "c", texto: "Escribir versos con rima" },
+        ],
+        pistas: ["Recuerda que es un texto no literario.", "Su objetivo es entregar conocimiento verificable.", "Informar y explicar hechos reales es su propósito."],
+      },
+    ],
+    comprobacion: [
+      { id: "len6-c1", enunciado: "¿Para qué se incluye una tabla comparativa en un artículo?", alternativas: [{ id: "a", texto: "Para comparar datos de manera rápida y visual" }, { id: "b", texto: "Para decorar sin aportar información" }, { id: "c", texto: "Para reemplazar el título" }] },
+      { id: "len6-c2", enunciado: "La información que aparece escrita literalmente en el texto se llama:", alternativas: [{ id: "a", texto: "Explícita" }, { id: "b", texto: "Ficticia" }, { id: "c", texto: "Poética" }] },
+      { id: "len6-c3", enunciado: "Al responder 'Según el texto...', ¿en qué debes basarte?", alternativas: [{ id: "a", texto: "En lo que dice el texto leído" }, { id: "b", texto: "Solo en tus gustos personales" }, { id: "c", texto: "En el largo de las alternativas" }] },
+    ],
+  },
+
+  // ================= CIENCIAS NATURALES =================
+  {
+    subjectSlug: "ciencias",
+    oaId: "cie-5b-oa12",
+    codigo: "OA 12",
+    titulo: "El agua en la Tierra y sus reservas",
+    modulo: "Unidad 1 · El agua en el planeta",
+    asignatura: "Ciencias Naturales",
+    objetivo: "Describir la distribución del agua dulce y salada en la Tierra y comparar sus reservas.",
+    vocabulario: [
+      { termino: "Hidrósfera", definicion: "Conjunto de toda el agua presente en el planeta Tierra.", ejemplo: "Incluye océanos, glaciares, ríos, lagos y vapor." },
+      { termino: "Glaciar", definicion: "Gran masa de hielo que forma la mayor reserva de agua dulce.", ejemplo: "Alimenta ríos durante el verano." },
+    ],
+    microTramo: {
+      titulo: "Proporción 97 % salada y 3 % dulce",
+      consigna: "Compara el tamaño relativo de las reservas de agua dulce.",
+      contenido: "Casi toda el agua del planeta es salada (97 %). Del 3 % de agua dulce, cerca del 70 % está en glaciares y menos del 1 % en ríos y lagos.",
+    },
+    ejemplo: {
+      titulo: "Analizar la escasez de agua dulce",
+      pasos: ["Distingue agua total (97 % salada) de agua dulce (3 %).", "Recuerda que la mayor parte del agua dulce está congelada en glaciares."],
+      errorFrecuente: "Creer que los ríos y lagos contienen la mayor parte del agua dulce del planeta.",
+    },
+    tarjetas: [
+      { frente: "¿Qué porcentaje del agua del planeta es dulce?", reverso: "Aproximadamente el 3 %." },
+      { frente: "¿Cuál es la mayor reserva de agua dulce?", reverso: "Los glaciares y casquetes polares." },
+    ],
+    diagnostico: {
+      id: "cie12-d1",
+      enunciado: "¿Qué porcentaje aproximado del agua de la Tierra corresponde a agua salada?",
+      alternativas: [
+        { id: "a", texto: "97 %" },
+        { id: "b", texto: "50 %" },
+        { id: "c", texto: "3 %" },
+      ],
+    },
+    practica: [
+      {
+        id: "cie12-p1",
+        enunciado: "¿Dónde se concentra la mayor reserva de agua dulce del planeta?",
+        alternativas: [
+          { id: "a", texto: "En glaciares y casquetes polares" },
+          { id: "b", texto: "En ríos y lagos superficiales" },
+          { id: "c", texto: "En las nubes" },
+        ],
+        pistas: ["La mayor parte del agua dulce está en estado sólido.", "Ríos y lagos son menos del 1 % del agua dulce.", "Son los glaciares y casquetes polares."],
+      },
+      {
+        id: "cie12-p2",
+        enunciado: "Si nieva muy poco en la cordillera en invierno, ¿qué ocurre con los ríos en verano?",
+        alternativas: [
+          { id: "a", texto: "Disminuye su caudal" },
+          { id: "b", texto: "Aumenta su salinidad" },
+          { id: "c", texto: "No cambia nada" },
+        ],
+        pistas: ["Los ríos de Chile se alimentan del deshielo cordillerano.", "Menos nieve significa menos agua disponible al derretirse.", "Por eso disminuye el caudal de los ríos."],
+      },
+    ],
+    comprobacion: [
+      { id: "cie12-c1", enunciado: "¿Cómo se llama el conjunto de toda el agua de la Tierra?", alternativas: [{ id: "a", texto: "Hidrósfera" }, { id: "b", texto: "Litósfera" }, { id: "c", texto: "Atmósfera" }] },
+      { id: "cie12-c2", enunciado: "¿Qué porcentaje del agua dulce está en ríos y lagos?", alternativas: [{ id: "a", texto: "Menos del 1 %" }, { id: "b", texto: "Más del 80 %" }, { id: "c", texto: "50 %" }] },
+      { id: "cie12-c3", enunciado: "¿Por qué no podemos beber agua de mar directamente?", alternativas: [{ id: "a", texto: "Por su alta concentración de sales minerales" }, { id: "b", texto: "Porque está siempre congelada" }, { id: "c", texto: "Porque no tiene oxígeno" }] },
+    ],
+  },
+  {
+    subjectSlug: "ciencias",
+    oaId: "cie-5b-oa14",
+    codigo: "OA 14",
+    titulo: "Actividad humana y cuidado del agua",
+    modulo: "Unidad 1 · El agua en el planeta",
+    asignatura: "Ciencias Naturales",
+    objetivo: "Explicar efectos positivos y negativos de la actividad humana en los cuerpos de agua y proponer medidas de cuidado.",
+    vocabulario: [
+      { termino: "Sobreexplotación", definicion: "Extraer más agua de la que el ciclo natural logra reponer.", ejemplo: "Secado de humedales y napas subterráneas." },
+      { termino: "Riego tecnificado", definicion: "Sistema como el riego por goteo que entrega solo el agua justa.", ejemplo: "Reduce pérdidas por evaporación." },
+    ],
+    microTramo: {
+      titulo: "Impactos y soluciones",
+      consigna: "Contrasta prácticas contaminantes con soluciones científicas y cotidianas.",
+      contenido: "Las plantas de tratamiento, el riego por goteo y el ahorro doméstico protegen la calidad y cantidad del agua disponible.",
+    },
+    ejemplo: {
+      titulo: "Evaluar una planta de tratamiento",
+      pasos: ["Identifica que depura aguas servidas antes de devolverlas al ambiente.", "Concluye que es un efecto humano positivo."],
+      errorFrecuente: "Pensar que toda actividad humana sobre el agua es siempre negativa.",
+    },
+    tarjetas: [
+      { frente: "¿Por qué no debe botarse aceite de cocina por el lavaplatos?", reverso: "Porque 1 litro de aceite puede contaminar hasta 1000 litros de agua." },
+      { frente: "¿Qué ventaja tiene el riego por goteo?", reverso: "Entrega el agua directo a la raíz evitando desperdicio." },
+    ],
+    diagnostico: {
+      id: "cie14-d1",
+      enunciado: "¿Cuál de las siguientes acciones representa un efecto positivo humano sobre el agua?",
+      alternativas: [
+        { id: "a", texto: "Construir plantas de tratamiento de aguas servidas" },
+        { id: "b", texto: "Verter desechos industriales al río" },
+        { id: "c", texto: "Dejar plásticos en la playa" },
+      ],
+    },
+    practica: [
+      {
+        id: "cie14-p1",
+        enunciado: "¿Cuál es una medida directa de ahorro de agua en el hogar?",
+        alternativas: [
+          { id: "a", texto: "Reparar llaves que gotean y tomar duchas cortas" },
+          { id: "b", texto: "Lavar la vereda con manguera abierta" },
+          { id: "c", texto: "Botar aceite por el desagüe" },
+        ],
+        pistas: ["Busca una acción que reduzca litros desperdiciados.", "Las llaves goteando pierden cientos de litros al mes.", "Reparar filtraciones y duchas cortas ahorran agua."],
+      },
+      {
+        id: "cie14-p2",
+        enunciado: "¿Cómo afectan los plásticos en el océano a los animales marinos?",
+        alternativas: [
+          { id: "a", texto: "Los confunden con alimento o quedan enredados" },
+          { id: "b", texto: "Los ayudan a nadar más rápido" },
+          { id: "c", texto: "Aumentan el oxígeno del agua" },
+        ],
+        pistas: ["Los plásticos no son biodegradables.", "Tortugas y aves suelen ingerir bolsas pensando que son alimento.", "Causan asfixia, enredos y daño grave."],
+      },
+    ],
+    comprobacion: [
+      { id: "cie14-c1", enunciado: "¿Qué sistema agrícola ahorra más agua?", alternativas: [{ id: "a", texto: "Riego por goteo" }, { id: "b", texto: "Riego por inundación" }, { id: "c", texto: "Riego a mediodía con manguera" }] },
+      { id: "cie14-c2", enunciado: "Reutilizar agua tratada para regar parques es un efecto:", alternativas: [{ id: "a", texto: "Positivo" }, { id: "b", texto: "Negativo" }, { id: "c", texto: "Irrelevante" }] },
+      { id: "cie14-c3", enunciado: "¿Qué amenaza ocurre al extraer más agua de una napa de la que se recarga?", alternativas: [{ id: "a", texto: "Sobreexplotación" }, { id: "b", texto: "Condensación" }, { id: "c", texto: "Precipitación" }] },
+    ],
+  },
+
+  // ================= HISTORIA, GEOGRAFÍA Y CIENCIAS SOCIALES =================
+  {
+    subjectSlug: "historia",
+    oaId: "his-5b-oa9",
+    codigo: "OA 9",
+    titulo: "Las grandes zonas naturales de Chile",
+    modulo: "Unidad 1 · El territorio chileno",
+    asignatura: "Historia, Geografía y Ciencias Sociales",
+    objetivo: "Caracterizar las cinco grandes zonas naturales de Chile y sus cuatro macroformas de relieve.",
+    vocabulario: [
+      { termino: "Macroformas del relieve", definicion: "Grandes unidades del terreno chileno de oeste a este.", ejemplo: "Planicies litorales, Cordillera de la Costa, Depresión Intermedia y Cordillera de los Andes." },
+      { termino: "Valles transversales", definicion: "Cordones montañosos y valles que cruzan de cordillera a mar en el Norte Chico.", ejemplo: "Valle del Elqui y Valle del Limarí." },
+    ],
+    microTramo: {
+      titulo: "De Norte Grande a Zona Austral",
+      consigna: "Relaciona latitud con temperatura y precipitaciones en Chile.",
+      contenido: "De norte a sur disminuyen las temperaturas promedio y aumentan las lluvias, dando origen a cinco zonas naturales distintas.",
+    },
+    ejemplo: {
+      titulo: "Identificar una zona por sus rasgos",
+      pasos: ["Observa pistas de relieve (altiplano, valles transversales, lagos o fiordos).", "Cruza esas pistas con el clima dominante."],
+      errorFrecuente: "Confundir la Zona Sur (lagos y volcanes continuos) con la Zona Austral (fiordos, islas y glaciares).",
+    },
+    tarjetas: [
+      { frente: "¿Cuáles son las cinco zonas naturales de Chile?", reverso: "Norte Grande, Norte Chico, Zona Central, Zona Sur y Zona Austral." },
+      { frente: "¿Qué clima predomina en la Zona Central?", reverso: "Templado mediterráneo con estaciones bien marcadas." },
+    ],
+    diagnostico: {
+      id: "his9-d1",
+      enunciado: "¿En qué zona natural de Chile predominan los valles transversales?",
+      alternativas: [
+        { id: "a", texto: "Norte Chico" },
+        { id: "b", texto: "Zona Austral" },
+        { id: "c", texto: "Zona Sur" },
+      ],
+    },
+    practica: [
+      {
+        id: "his9-p1",
+        enunciado: "¿Cuál de estas macroformas se ubica junto al Océano Pacífico?",
+        alternativas: [
+          { id: "a", texto: "Planicies litorales" },
+          { id: "b", texto: "Cordillera de los Andes" },
+          { id: "c", texto: "Altiplano" },
+        ],
+        pistas: ["Ordena de oeste (mar) a este (frontera).", "La palabra litoral se refiere a la costa.", "Son las planicies litorales."],
+      },
+      {
+        id: "his9-p2",
+        enunciado: "¿Qué zona natural concentra la mayor parte de la población de Chile?",
+        alternativas: [
+          { id: "a", texto: "Zona Central" },
+          { id: "b", texto: "Zona Austral" },
+          { id: "c", texto: "Norte Grande" },
+        ],
+        pistas: ["Tiene clima templado mediterráneo y suelos fértiles.", "Allí se ubican Santiago, Valparaíso y Concepción.", "Es la Zona Central."],
+      },
+    ],
+    comprobacion: [
+      { id: "his9-c1", enunciado: "¿Qué rasgo distingue a la Zona Austral?", alternativas: [{ id: "a", texto: "Fiordos, islas, canales y glaciares" }, { id: "b", texto: "Desierto absoluto" }, { id: "c", texto: "Valles transversales semiáridos" }] },
+      { id: "his9-c2", enunciado: "Al avanzar de norte a sur en Chile, en general:", alternativas: [{ id: "a", texto: "Aumentan las lluvias y bajan las temperaturas" }, { id: "b", texto: "Desaparecen los ríos" }, { id: "c", texto: "Sube la aridez" }] },
+      { id: "his9-c3", enunciado: "¿Qué macroforma se encuentra al extremo este del país?", alternativas: [{ id: "a", texto: "Cordillera de los Andes" }, { id: "b", texto: "Planicies litorales" }, { id: "c", texto: "Cordillera de la Costa" }] },
+    ],
+  },
+  {
+    subjectSlug: "historia",
+    oaId: "his-5b-oa10",
+    codigo: "OA 10",
+    titulo: "Recursos naturales y desarrollo sustentable",
+    modulo: "Unidad 1 · El territorio chileno",
+    asignatura: "Historia, Geografía y Ciencias Sociales",
+    objetivo: "Reconocer recursos renovables y no renovables de Chile y comprender el desarrollo sustentable.",
+    vocabulario: [
+      { termino: "Recurso renovable", definicion: "Se regenera en tiempos cortos si se usa responsablemente.", ejemplo: "Bosques, peces, energía solar." },
+      { termino: "Recurso no renovable", definicion: "Existe en cantidad limitada y tarda millones de años en formarse.", ejemplo: "Cobre, litio, carbón." },
+    ],
+    microTramo: {
+      titulo: "Renovables, no renovables y sustentabilidad",
+      consigna: "Clasifica los recursos principales de cada zona natural de Chile.",
+      contenido: "El desarrollo sustentable permite aprovechar los recursos hoy sin agotarlos para las generaciones futuras.",
+    },
+    ejemplo: {
+      titulo: "Clasificar litio y energía solar",
+      pasos: ["El litio es un mineral finito: no renovable.", "La energía solar se renueva cada día: renovable."],
+      errorFrecuente: "Creer que un recurso renovable nunca puede agotarse aunque se sobreexplote.",
+    },
+    tarjetas: [
+      { frente: "¿Qué es el desarrollo sustentable?", reverso: "Satisfacer las necesidades actuales sin comprometer los recursos de las futuras generaciones." },
+      { frente: "¿El cobre es renovable o no renovable?", reverso: "Es un recurso no renovable." },
+    ],
+    diagnostico: {
+      id: "his10-d1",
+      enunciado: "¿Cuál de los siguientes recursos es NO renovable?",
+      alternativas: [
+        { id: "a", texto: "Cobre" },
+        { id: "b", texto: "Energía solar" },
+        { id: "c", texto: "Bosque nativo" },
+      ],
+    },
+    practica: [
+      {
+        id: "his10-p1",
+        enunciado: "¿En qué zona natural de Chile destaca la extracción de cobre y litio junto a la energía solar?",
+        alternativas: [
+          { id: "a", texto: "Norte Grande" },
+          { id: "b", texto: "Zona Sur" },
+          { id: "c", texto: "Zona Austral" },
+        ],
+        pistas: ["Piensa en el desierto de Atacama y los salares.", "Allí hay alta radiación solar y grandes yacimientos mineros.", "Es el Norte Grande."],
+      },
+      {
+        id: "his10-p2",
+        enunciado: "¿Para qué existen las vedas en la pesca?",
+        alternativas: [
+          { id: "a", texto: "Para permitir que los peces se reproduzcan y no se agoten" },
+          { id: "b", texto: "Para aumentar la contaminación marina" },
+          { id: "c", texto: "Para impedir que los barcos naveguen" },
+        ],
+        pistas: ["Los peces son renovables, pero pueden sobreexplotarse.", "Una veda suspende temporalmente la captura.", "Protege la reproducción de la especie."],
+      },
+    ],
+    comprobacion: [
+      { id: "his10-c1", enunciado: "¿Cuál de estos es un recurso renovable?", alternativas: [{ id: "a", texto: "Energía eólica" }, { id: "b", texto: "Litio" }, { id: "c", texto: "Petróleo" }] },
+      { id: "his10-c2", enunciado: "¿Qué actividad destaca especialmente en la Zona Sur?", alternativas: [{ id: "a", texto: "Silvicultura y ganadería bovina" }, { id: "b", texto: "Extracción de salitre" }, { id: "c", texto: "Minería de litio en salares" }] },
+      { id: "his10-c3", enunciado: "Usar recursos hoy sin destruirlos para el futuro se llama:", alternativas: [{ id: "a", texto: "Desarrollo sustentable" }, { id: "b", texto: "Sobreexplotación" }, { id: "c", texto: "Deforestación" }] },
+    ],
+  },
+
+  // ================= INGLÉS =================
+  {
+    subjectSlug: "ingles",
+    oaId: "ing-5b-oa1",
+    codigo: "OA 1",
+    titulo: "Traveling, Transport and Places",
+    modulo: "Unit 1 · Traveling",
+    asignatura: "Inglés",
+    objetivo: "Comprender y usar vocabulario de viajes, medios de transporte y lugares de la ciudad en inglés.",
+    vocabulario: [
+      { termino: "by bus / by train", definicion: "Preposición usada antes de medios de transporte.", ejemplo: "I travel to Valdivia by bus." },
+      { termino: "on foot", definicion: "Expresión fija para decir 'a pie'.", ejemplo: "She goes to school on foot." },
+    ],
+    microTramo: {
+      titulo: "Preposiciones de transporte",
+      consigna: "Usa by + transporte sin artículo y on foot para caminar.",
+      contenido: "En inglés decimos by bus, by plane, by car, by bike, pero siempre on foot para caminar.",
+    },
+    ejemplo: {
+      titulo: "Comprender un diálogo breve de viaje",
+      pasos: ["Identifica el destino después de 'going to'.", "Identifica el transporte después de 'by'."],
+      errorFrecuente: "Decir 'by foot' o 'by the bus' en lugar de 'on foot' y 'by bus'.",
+    },
+    tarjetas: [
+      { frente: "¿Cómo se dice 'a pie' en inglés?", reverso: "On foot." },
+      { frente: "¿Qué significa 'Airport'?", reverso: "Aeropuerto." },
+    ],
+    diagnostico: {
+      id: "ing1-d1",
+      enunciado: "Completa la oración: «I go to school ___ foot.»",
+      alternativas: [
+        { id: "a", texto: "on" },
+        { id: "b", texto: "by" },
+        { id: "c", texto: "in" },
+      ],
+    },
+    practica: [
+      {
+        id: "ing1-p1",
+        enunciado: "¿Cuál oración está escrita correctamente en inglés?",
+        alternativas: [
+          { id: "a", texto: "We travel by plane." },
+          { id: "b", texto: "We travel by the plane." },
+          { id: "c", texto: "We travel on plane." },
+        ],
+        pistas: ["Con transportes usamos 'by'.", "No se agrega 'the' después de 'by'.", "La forma correcta es 'We travel by plane.'."],
+      },
+      {
+        id: "ing1-p2",
+        enunciado: "¿Qué significa la pregunta «Where are you going?»?",
+        alternativas: [
+          { id: "a", texto: "¿A dónde vas?" },
+          { id: "b", texto: "¿Qué hora es?" },
+          { id: "c", texto: "¿Cómo te llamas?" },
+        ],
+        pistas: ["'Where' pregunta por un lugar.", "'Going' viene del verbo go (ir).", "Significa '¿A dónde vas?'."],
+      },
+    ],
+    comprobacion: [
+      { id: "ing1-c1", enunciado: "¿Qué significa 'Train station'?", alternativas: [{ id: "a", texto: "Estación de tren" }, { id: "b", texto: "Aeropuerto" }, { id: "c", texto: "Museo" }] },
+      { id: "ing1-c2", enunciado: "Completa: «She travels ___ bus.»", alternativas: [{ id: "a", texto: "by" }, { id: "b", texto: "on" }, { id: "c", texto: "at" }] },
+      { id: "ing1-c3", enunciado: "¿Cuál palabra es un medio de transporte?", alternativas: [{ id: "a", texto: "Bicycle" }, { id: "b", texto: "Museum" }, { id: "c", texto: "Beach" }] },
+    ],
+  },
+  {
+    subjectSlug: "ingles",
+    oaId: "ing-5b-oa12",
+    codigo: "OA 12",
+    titulo: "Describing Places with There is / There are",
+    modulo: "Unit 1 · Traveling",
+    asignatura: "Inglés",
+    objetivo: "Describir lugares usando correctamente There is (singular) y There are (plural).",
+    vocabulario: [
+      { termino: "There is", definicion: "Significa 'hay' para un solo elemento (singular).", ejemplo: "There is a museum in my city." },
+      { termino: "There are", definicion: "Significa 'hay' para dos o más elementos (plural).", ejemplo: "There are two parks near my house." },
+    ],
+    microTramo: {
+      titulo: "Singular vs. Plural",
+      consigna: "Observa si el sustantivo siguiente es singular o plural antes de elegir.",
+      contenido: "Usa There is / There isn't para singular y There are / There aren't para plural.",
+    },
+    ejemplo: {
+      titulo: "Elegir entre There is y There are",
+      pasos: ["Mira el sustantivo después del espacio.", "Si es singular (a park), usa There is; si es plural (three buses), usa There are."],
+      errorFrecuente: "Usar el verbo 'have' en lugar de 'There is / There are' para decir 'hay'.",
+    },
+    tarjetas: [
+      { frente: "¿Cuándo usamos 'There are'?", reverso: "Cuando hablamos de dos o más elementos (plural)." },
+      { frente: "¿Cómo se forma la pregunta singular con There is?", reverso: "Is there...?" },
+    ],
+    diagnostico: {
+      id: "ing12-d1",
+      enunciado: "Completa: «___ three parks in my town.»",
+      alternativas: [
+        { id: "a", texto: "There are" },
+        { id: "b", texto: "There is" },
+        { id: "c", texto: "Have" },
+      ],
+    },
+    practica: [
+      {
+        id: "ing12-p1",
+        enunciado: "Completa: «___ an airport near the city.»",
+        alternativas: [
+          { id: "a", texto: "There is" },
+          { id: "b", texto: "There are" },
+          { id: "c", texto: "Are there" },
+        ],
+        pistas: ["'An airport' es singular (un aeropuerto).", "Para singular usamos 'There is'.", "La respuesta correcta es 'There is'."],
+      },
+      {
+        id: "ing12-p2",
+        enunciado: "¿Cuál es la forma negativa plural correcta?",
+        alternativas: [
+          { id: "a", texto: "There aren't any trains." },
+          { id: "b", texto: "There isn't any trains." },
+          { id: "c", texto: "No have trains." },
+        ],
+        pistas: ["'Trains' es plural.", "El negativo de 'There are' es 'There aren't'.", "La alternativa A es correcta."],
+      },
+    ],
+    comprobacion: [
+      { id: "ing12-c1", enunciado: "Completa: «___ a museum on Main Street.»", alternativas: [{ id: "a", texto: "There is" }, { id: "b", texto: "There are" }, { id: "c", texto: "Are" }] },
+      { id: "ing12-c2", enunciado: "¿Cómo preguntas si hay una playa?", alternativas: [{ id: "a", texto: "Is there a beach?" }, { id: "b", texto: "Are there a beach?" }, { id: "c", texto: "Have a beach?" }] },
+      { id: "ing12-c3", enunciado: "¿Por qué decimos 'an airport'?", alternativas: [{ id: "a", texto: "Porque airport comienza con sonido vocálico" }, { id: "b", texto: "Porque es plural" }, { id: "c", texto: "Porque es un verbo" }] },
+    ],
+  },
+];
+
+export const VERSION_CATALOGO_5B_OTRAS = 1;
+
+export async function sembrarOtrasAsignaturas5bSql(
+  c: Pick<Client, "execute">,
+): Promise<{ sembradas: number; asignaturasActivadas: string[] }> {
+  await c.execute(`
+    CREATE TABLE IF NOT EXISTS universal_lessons (
+      id TEXT PRIMARY KEY,
+      oa_id TEXT NOT NULL UNIQUE,
+      level_subject_id TEXT NOT NULL,
+      learning_objective_id TEXT,
+      knowledge_item_id TEXT,
+      version INTEGER NOT NULL DEFAULT 1,
+      sort_order INTEGER NOT NULL DEFAULT 0,
+      payload_json TEXT NOT NULL,
+      updated_at INTEGER
+    )
+  `);
+
+  const lsRows = (
+    await c.execute(
+      `SELECT ls.id, s.slug
+       FROM level_subjects ls
+       JOIN subjects s ON s.id = ls.subject_id
+       WHERE ls.level_id = '5b'`,
+    )
+  ).rows;
+
+  const lsBySlug = new Map<string, string>();
+  for (const r of lsRows) {
+    lsBySlug.set(String(r.slug).toLowerCase(), String(r.id));
+  }
+
+  const ahora = Math.floor(Date.now() / 1000);
+  let sembradas = 0;
+  const activadas = new Set<string>();
+  const ordenPorLs = new Map<string, number>();
+
+  const resolverLs = (clave: string): string | undefined => {
+    const directo = lsBySlug.get(clave);
+    if (directo) return directo;
+    for (const [slug, id] of lsBySlug.entries()) {
+      if (slug.startsWith(`${clave}-`)) return id;
+    }
+    return undefined;
+  };
+
+  for (const def of DEFINICIONES_5B_OTRAS_ASIGNATURAS) {
+    const lsId = resolverLs(def.subjectSlug);
+    if (!lsId) continue;
+    const sortOrder = (ordenPorLs.get(lsId) ?? 0) + 1;
+    ordenPorLs.set(lsId, sortOrder);
+
+    const leccion = aLeccionPublica(def);
+    const payload = JSON.stringify(leccion);
+    const id = `ul-${def.oaId}`;
+    const existente = (
+      await c.execute({ sql: "SELECT version FROM universal_lessons WHERE oa_id = ? LIMIT 1", args: [def.oaId] })
+    ).rows[0];
+
+    if (!existente) {
+      await c.execute({
+        sql: `INSERT INTO universal_lessons
+                (id, oa_id, level_subject_id, learning_objective_id, knowledge_item_id, version, sort_order, payload_json, updated_at)
+              VALUES (?, ?, ?, NULL, NULL, ?, ?, ?, ?)`,
+        args: [id, def.oaId, lsId, VERSION_CATALOGO_5B_OTRAS, sortOrder, payload, ahora],
+      });
+      sembradas++;
+    } else {
+      await c.execute({
+        sql: `UPDATE universal_lessons
+              SET level_subject_id = ?, version = ?, sort_order = ?, payload_json = ?, updated_at = ?
+              WHERE oa_id = ?`,
+        args: [lsId, VERSION_CATALOGO_5B_OTRAS, sortOrder, payload, ahora, def.oaId],
+      });
+      sembradas++;
+    }
+
+    await c.execute({
+      sql: "UPDATE level_subjects SET delivery_mode = 'aula_universal' WHERE id = ?",
+      args: [lsId],
+    });
+    activadas.add(lsId);
+  }
+
+  return { sembradas, asignaturasActivadas: Array.from(activadas) };
+}

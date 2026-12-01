@@ -1,0 +1,258 @@
+{
+  "id": "mat-5b-oa13",
+  "oaId": "oa13",
+  "curso": "5.º Básico",
+  "asignatura": "Matemática",
+  "capituloEtiqueta": "Capítulo 5 · Problemas con sumas y restas de fracciones y decimales",
+  "fuenteMineduc": "Ministerio de Educación de Chile (2026). Matemática 5.º Básico, Guía Digital del Docente Tomo 1, Capítulos 6 y 8: Adición y sustracción de decimales y fracciones propias (págs. 149 a 165 y 183 a 195). Objetivo de Aprendizaje OA 13.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Resolver problemas con fracciones y decimales",
+      "subtituloIndice": "Cómo elegir la operación y alinear correctamente los números",
+      "textoVoz": "Capítulo cinco. Problemas con sumas y restas de fracciones y decimales. Todo lo que aprendiste en los cuatro capítulos anteriores cobra sentido aquí: calcular cuánto dinero sobra en una compra, cuánta distancia falta por recorrer o cuánta tela queda después de cortar dos trozos. En este capítulo dominarás las reglas para sumar y restar decimales hasta la milésima y fracciones propias, aplicadas a problemas reales.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "05",
+          "etiquetaUnidad": "Unidad 2 · Números y operaciones · OA 13",
+          "titulo": "Problemas con sumas y restas de fracciones y decimales"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Para sumar o restar cantidades que no son enteras existe una regla universal: solo puedes juntar o quitar partes del mismo tamaño. En decimales eso significa alinear la coma; en fracciones, igualar el denominador."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya traes contigo",
+          "izquierdaItems": [
+            "Amplificar y simplificar fracciones para obtener equivalentes (OA 7).",
+            "Comprender décimas, centésimas y milésimas (OA 10 y OA 11).",
+            "Sumar y restar números naturales con reserva y canje."
+          ],
+          "derechaTitulo": "Lo que dominarás en este capítulo",
+          "derechaItems": [
+            "Sumar y restar decimales hasta la milésima alineando la coma.",
+            "Sumar y restar fracciones propias de igual y distinto denominador.",
+            "Resolver problemas de dos pasos con estrategia ordenada."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "4.1 La regla de la coma en sumas y restas de decimales"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Al sumar o restar números decimales, el paso más importante ocurre antes de calcular: **alinear las comas en una misma columna vertical**. Así te aseguras de sumar enteros con enteros, décimas con décimas, centésimas con centésimas y milésimas con milésimas. Si un número tiene menos cifras decimales que el otro, completas los espacios vacíos con **ceros a la derecha**, especialmente en las restas."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": ["Operación", "Enteros (U)", "Coma", "Décimas (d)", "Centésimas (c)"],
+          "filas": [
+            ["Primer número (4,5)", "4", ",", "5", "0"],
+            ["Menos (1,75)", "- 1", ",", "7", "5"],
+            ["Resultado", "2", ",", "7", "5"]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea clave del capítulo",
+          "parrafos": [
+            "En una resta como **4,5 - 1,75**, escribir el cero en la centésima (**4,50 - 1,75**) evita el error de bajar el 5 directamente. Con el cero visible, haces el canje normal (10 - 5 = 5) y obtienes **2,75**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Sumar y restar fracciones propias",
+      "subtituloIndice": "Igual denominador y distinto denominador",
+      "textoVoz": "Con las fracciones ocurre exactamente la misma lógica: para sumar o restar, las partes deben tener el mismo tamaño, es decir, el mismo denominador. Si ya tienen igual denominador, solo sumas o restas los numeradores y conservas el denominador. Si tienen distinto denominador, amplificas una o ambas fracciones para encontrar un denominador común.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "4.2 Dos casos para operar fracciones propias"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Si quieres calcular **[[1/4]] + [[2/4]]**, ambos términos están expresados en cuartos, así que simplemente sumas los numeradores: **[[1/4]] + [[2/4]] = [[3/4]]**. En cambio, si debes calcular **[[1/2]] + [[1/6]]**, los medios y los sextos tienen tamaños distintos. Usamos lo aprendido en el OA 7 y amplificamos [[1/2]] por 3 para transformarlo en [[3/6]]. Ahora sí sumamos partes iguales: **[[3/6]] + [[1/6]] = [[4/6]]**, que al simplificar por 2 entrega **[[2/3]]**."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "barras_comparacion",
+            "rotulo": "Figura 5.1 · Suma de 1/2 + 1/6 igualando denominadores a sextos",
+            "pie": "Al transformar 1/2 en 3/6, ambas fracciones se expresan en sextos y se suman directamente: 3/6 + 1/6 = 4/6 (equivalente a 2/3).",
+            "totalPartes": 6,
+            "barras": [
+              {
+                "etiqueta": "1/2 = 3/6",
+                "pintadas": 3,
+                "color": "primario"
+              },
+              {
+                "etiqueta": "1/6",
+                "pintadas": 1,
+                "color": "naranja"
+              },
+              {
+                "etiqueta": "Total: 4/6 = 2/3",
+                "pintadas": 4,
+                "color": "primario"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ecuacion",
+          "ariaLabel": "Un medio más un sexto es igual a tres sextos más un sexto, que es cuatro sextos, simplificado a dos tercios",
+          "elementos": ["[[1/2]]", "+", "[[1/6]]", "=", "[[3/6]]", "+", "[[1/6]]", "=", "[[4/6]]", "=", "[[2/3]]"]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué no es correcto decir que [[1/2]] + [[1/3]] = [[2/5]]?",
+          "respuesta": "Porque [[2/5]] es menor que [[1/2]], y al sumar dos cantidades positivas el resultado tiene que ser mayor que cada una por separado. Sumar los denominadores cambia el tamaño de las partes; lo correcto es llevar ambos a sextos: [[3/6]] + [[2/6]] = [[5/6]]."
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Estrategia de 4 pasos para problemas",
+      "subtituloIndice": "Cómo leer, planificar, calcular y comprobar",
+      "textoVoz": "Los problemas rutinarios y no rutinarios no se resuelven adivinando la operación por una palabra suelta. Se resuelven en cuatro pasos claros: identificar los datos y la pregunta, elegir el modelo o plan de operaciones, ejecutar los cálculos ordenadamente y comprobar si la respuesta tiene sentido en el contexto del problema.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "4.3 El método de 4 pasos ante cualquier problema"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 5.2 · Ruta de resolución de problemas matemáticos",
+            "pie": "Dedicar 20 segundos a comprender y estimar antes de calcular previene la mayoría de los errores en evaluaciones.",
+            "nodos": [
+              {
+                "titulo": "1. Comprender",
+                "detalle": "Subraya los datos, las unidades (kg, m, L) y exactamente qué te preguntan.",
+                "destacado": true
+              },
+              {
+                "titulo": "2. Planificar",
+                "detalle": "Decide si necesitas sumar, restar o combinar dos pasos (por ejemplo, sumar gastos y restar del total)."
+              },
+              {
+                "titulo": "3. Ejecutar",
+                "detalle": "Alinea las comas o iguala los denominadores y realiza el cálculo limpio."
+              },
+              {
+                "titulo": "4. Comprobar",
+                "detalle": "Verifica si el resultado es razonable y responde con unidad de medida.",
+                "destacado": true
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Problema con decimales (nivel directo)",
+          "enunciado": "Una botella contiene **1,5 litros** de agua. Durante el recreo, Camila bebe **0,375 litros**. ¿Cuánta agua queda en la botella?",
+          "pasos": [
+            "Identificamos la operación: al total inicial (1,5 L) le quitamos lo bebido (0,375 L), por lo tanto es una **resta**.",
+            "Alineamos la coma y completamos 1,5 hasta la milésima: **1,500 - 0,375**.",
+            "Restamos con canje desde las milésimas: 1,500 - 0,375 = **1,125**.",
+            "Comprobamos sumando: 1,125 + 0,375 = 1,500. Respuesta: quedan **1,125 litros** de agua."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente que conviene evitar",
+          "parrafos": [
+            "Al restar un decimal a un número entero, como **5 - 1,42**, nunca alinees el 5 debajo del 2. Todo número entero tiene una coma invisible al final: **5 = 5,00**.",
+            "Escribe **5,00 - 1,42** con las comas en la misma columna y obtendrás el resultado correcto: **3,58**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Problemas de dos pasos resueltos",
+      "subtituloIndice": "Casos de nivel intermedio y Examen Libre MINEDUC",
+      "textoVoz": "Los problemas más interesantes de quinto básico combinan dos pasos: primero juntar dos cantidades y luego calcular cuánto falta para completar un entero o un presupuesto. Analicemos dos problemas completos, uno con fracciones propias y otro con decimales hasta la milésima.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "4.4 Problemas combinados de fracciones y decimales"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Problema con fracciones propias",
+          "enunciado": "Para pintar un mural escolar, el curso usó [[1/3]] de un tarro de pintura en la mañana y [[2/9]] del mismo tarro en la tarde. ¿Qué fracción del tarro usaron en total y qué fracción les sobró?",
+          "pasos": [
+            "Paso 1 (total usado): debemos sumar [[1/3]] + [[2/9]]. Amplificamos [[1/3]] por 3 para igualar denominadores: [[1/3]] = [[3/9]].",
+            "Sumamos: **[[3/9]] + [[2/9]] = [[5/9]]** del tarro usado en total.",
+            "Paso 2 (lo que sobró): el tarro completo es 1 entero = [[9/9]]. Restamos lo usado: **[[9/9]] - [[5/9]] = [[4/9]]**.",
+            "Respuesta: usaron **[[5/9]]** del tarro y les sobraron **[[4/9]]**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Estilo Examen Libre MINEDUC (dos pasos con decimales)",
+          "enunciado": "Un sendero de montaña mide **6,5 km** en total. Un grupo de excursionistas caminó **2,35 km** antes de almorzar y **1,875 km** después de almorzar. ¿Cuántos kilómetros les faltan todavía para llegar a la meta?",
+          "pasos": [
+            "Paso 1 (distancia ya recorrida): sumamos 2,35 + 1,875 completando a milésimas: **2,350 + 1,875 = 4,225 km**.",
+            "Paso 2 (distancia faltante): restamos lo recorrido al largo total del sendero: **6,500 - 4,225**.",
+            "Ejecutamos la resta con canje: 6,500 - 4,225 = **2,275 km**.",
+            "Comprobamos: 4,225 + 2,275 = 6,500 km. Respuesta: les faltan **2,275 km** para llegar a la meta."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Síntesis y lista de verificación",
+      "subtituloIndice": "Resumen final del Módulo 1 de Matemática 5.º Básico",
+      "textoVoz": "Con este capítulo completas la guía teórica del Módulo 1 de Matemática de quinto básico. Revisa esta tabla de control antes de pasar a tus ejercicios de práctica: resume cuándo usar cada técnica y cómo comprobar que tu respuesta sea correcta.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "4.5 Cuadro comparativo de operaciones"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": ["Tipo de operación", "Condición obligatoria", "Ejemplo correcto", "Comprobación"],
+          "filas": [
+            ["Suma de decimales", "Alinear la coma", "1,40 + 0,25 = 1,65", "Estimar: 1,4 + 0,3 ≈ 1,7"],
+            ["Resta de decimales", "Alinear coma y rellenar ceros", "3,00 - 1,45 = 1,55", "1,55 + 1,45 = 3,00"],
+            ["Fracciones igual denom.", "Conservar denominador", "[[2/7]] + [[3/7]] = [[5/7]]", "Solo sumar numeradores"],
+            ["Fracciones distinto denom.", "Igualar denominador (OA 7)", "[[1/4]] + [[3/8]] = [[2/8]] + [[3/8]] = [[5/8]]", "Verificar si se simplifica"]
+          ]
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Lo esencial para recordar"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "En sumas y restas de decimales, las comas siempre van alineadas en columna vertical.",
+            "Si operas un entero con un decimal, escribe la coma y los ceros al final del entero (ejemplo: 4 = 4,00).",
+            "En fracciones propias, jamás sumes ni restes los denominadores; primero iguala denominadores amplificando.",
+            "En problemas de dos pasos, comprueba siempre al final que tu respuesta responda la pregunta exacta y tenga unidad de medida."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Estrategia para el Examen Libre",
+          "parrafos": [
+            "Cuando un problema te dé una suma o resta con decimales, haz primero una **estimación mental** redondeando a enteros (por ejemplo, 2,35 + 1,875 está cerca de 2 + 2 = 4). Así detectarás al instante si se te corrió una coma decimal."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Fuente curricular: Ministerio de Educación de Chile (2026). Matemática 5.º Básico, Guía Digital del Docente Tomo 1, Capítulos 6 y 8 (págs. 149 a 165 y 183 a 195). Objetivo de Aprendizaje OA 13."
+        }
+      ]
+    }
+  ]
+}

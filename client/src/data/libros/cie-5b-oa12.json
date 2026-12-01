@@ -1,0 +1,171 @@
+{
+  "id": "cie-5b-oa12",
+  "oaId": "cie-5b-oa12",
+  "curso": "5.º Básico",
+  "asignatura": "Ciencias Naturales",
+  "capituloEtiqueta": "Capítulo 1 · El agua en la Tierra y sus reservas",
+  "fuenteMineduc": "Ministerio de Educación de Chile (2026). Ciencias Naturales 5.º Básico, Guía Digital del Docente Tomo 1, Unidad 1: El agua en el planeta. Objetivo de Aprendizaje OA 12.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "La hidrósfera: agua salada y agua dulce",
+      "subtituloIndice": "Cómo se distribuye el agua en nuestro planeta",
+      "textoVoz": "Capítulo uno de Ciencias Naturales. El agua en la Tierra y sus reservas. Aunque la Tierra se conoce como el planeta azul porque casi tres cuartos de su superficie están cubiertos de agua, solo una fracción muy pequeña es agua dulce disponible para el consumo humano. En este capítulo conocerás la proporción exacta entre agua salada y agua dulce y dónde se concentran nuestras principales reservas.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "01",
+          "etiquetaUnidad": "Unidad 1 · El agua en el planeta · OA 12",
+          "titulo": "El agua en la Tierra y sus reservas"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Cerca del 97 % del agua del planeta es salada y se encuentra en mares y océanos. Solo alrededor del 3 % es agua dulce, y la mayor parte de ella está congelada en glaciares y casquetes polares."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya traes contigo",
+          "izquierdaItems": [
+            "Reconocer los tres estados del agua: sólido, líquido y gaseoso.",
+            "Comprender el ciclo del agua (evaporación, condensación y precipitación).",
+            "Distinguir paisajes con ríos, lagos, nieve y mar."
+          ],
+          "derechaTitulo": "Lo que dominarás en este capítulo",
+          "derechaItems": [
+            "Comparar la proporción de agua salada (97 %) y agua dulce (3 %) en la hidrósfera.",
+            "Identificar las principales reservas de agua dulce: glaciares, aguas subterráneas, ríos y lagos.",
+            "Explicar por qué el agua dulce accesible es un recurso escaso y valioso."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "1.1 ¿Cuánta agua dulce existe realmente?"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El conjunto de toda el agua que existe en la Tierra se llama **hidrósfera**. Si reuniéramos toda el agua del planeta en 100 vasos iguales, **97 vasos** serían de agua salada (océanos y mares) y apenas **3 vasos** serían de agua dulce. Y aún más sorprendente: de esos 3 vasos de agua dulce, más de dos tercios están congelados en los polos y glaciares cordilleranos, y casi el resto está bajo tierra como aguas subterráneas."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "barras_comparacion",
+            "rotulo": "Figura 1.1 · Proporción aproximada de reservas de agua dulce",
+            "pie": "De cada 10 partes de agua dulce en el planeta, cerca de 7 corresponden a glaciares y nieve, casi 3 a aguas subterráneas y menos de 1 a ríos y lagos superficiales.",
+            "totalPartes": 10,
+            "barras": [
+              {
+                "etiqueta": "Glaciares y polos (~70 %)",
+                "pintadas": 7,
+                "color": "primario"
+              },
+              {
+                "etiqueta": "Aguas subterráneas (~29 %)",
+                "pintadas": 3,
+                "color": "naranja"
+              },
+              {
+                "etiqueta": "Ríos y lagos (< 1 %)",
+                "pintadas": 1,
+                "color": "primario"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea clave del capítulo",
+          "parrafos": [
+            "Los **glaciares** son la mayor reserva de agua dulce de la Tierra y de Chile. En verano se derriten lentamente y alimentan los ríos que abastecen a las ciudades y a la agricultura."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Tipos de reservas de agua en Chile",
+      "subtituloIndice": "Océanos, glaciares, ríos, lagos y napas subterráneas",
+      "textoVoz": "Cada reserva de agua cumple una función distinta en los ecosistemas y en la vida humana. Conocer sus diferencias de salinidad, estado físico y ubicación te permitirá analizar situaciones ambientales reales de nuestro país.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "1.2 Comparación de las grandes reservas hídricas"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": ["Reserva", "Tipo de agua", "Estado principal", "Importancia"],
+          "filas": [
+            ["Océanos y mares", "Salada (97 %)", "Líquido", "Regulan el clima y albergan gran biodiversidad"],
+            ["Glaciares", "Dulce", "Sólido (hielo)", "Mayor reserva de agua dulce del planeta"],
+            ["Aguas subterráneas", "Dulce", "Líquido (napas)", "Abastecen pozos y mantienen humedad del suelo"],
+            ["Ríos y lagos", "Dulce (< 1 %)", "Líquido", "Fuente directa de agua potable y riego"]
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué no podemos beber directamente el agua del océano aunque sea la reserva más abundante?",
+          "respuesta": "Porque contiene una alta concentración de sales minerales disueltas (cerca de 35 gramos por litro), lo que deshidrata al organismo en lugar de hidratarlo."
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Análisis de gráficos y casos",
+      "subtituloIndice": "Ejemplos resueltos estilo Examen Libre MINEDUC",
+      "textoVoz": "En ciencias, los datos sobre el agua suelen presentarse en tablas o situaciones cotidianas. Practiquemos cómo interpretar esa información con rigor científico.",
+      "bloques": [
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Interpretación de proporciones",
+          "enunciado": "Un estudiante afirma: «Como la Tierra tiene un 70 % de su superficie cubierta de agua, nunca nos faltará agua para beber». ¿Qué error científico tiene esta afirmación?",
+          "pasos": [
+            "Identificamos el dato real: efectivamente cerca del 70 % de la superficie terrestre tiene agua.",
+            "Contrastamos con la distribución de la hidrósfera: el **97 % de esa agua es salada** y no es apta para el consumo humano directo.",
+            "Además, de ese 3 % de agua dulce, menos del 1 % está disponible en ríos y lagos superficiales. Por eso el agua potable es un recurso limitado."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente que conviene evitar",
+          "parrafos": [
+            "Muchos estudiantes creen que la mayor reserva de agua dulce del planeta está en los **ríos y lagos** porque es el agua que vemos correr a diario. En realidad, la mayor reserva de agua dulce está en los **glaciares y casquetes polares** (cerca del 70 % del total de agua dulce)."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Estilo Examen Libre MINEDUC",
+          "enunciado": "En una zona agrícola del centro de Chile hubo muy poca nieve en la cordillera durante el invierno. ¿Qué consecuencia directa tendrá este fenómeno en los ríos durante el verano siguiente?",
+          "pasos": [
+            "Recordamos que los ríos de la zona central se alimentan principalmente del deshielo de la nieve y glaciares cordilleranos.",
+            "Al acumularse menos nieve en invierno, habrá menor volumen de agua en el deshielo estival.",
+            "Conclusión: **disminuirá el caudal de los ríos**, afectando el riego y la disponibilidad de agua dulce."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Síntesis del capítulo",
+      "subtituloIndice": "Conceptos clave de la hidrósfera",
+      "textoVoz": "Para cerrar este capítulo, repasa los cuatro puntos esenciales sobre la distribución del agua en la Tierra.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "1.3 Lo esencial para recordar"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "La hidrósfera reúne toda el agua del planeta en estado líquido, sólido y gaseoso.",
+            "Aproximadamente el 97 % del agua terrestre es salada y solo el 3 % es agua dulce.",
+            "La mayor reserva de agua dulce corresponde a glaciares y casquetes polares, seguida por las aguas subterráneas.",
+            "Los ríos y lagos representan menos del 1 % del agua dulce, pero son la fuente más accesible para los seres vivos."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Fuente curricular: Ministerio de Educación de Chile (2026). Ciencias Naturales 5.º Básico, Guía Digital del Docente Tomo 1, Unidad 1: El agua en el planeta. Objetivo de Aprendizaje OA 12."
+        }
+      ]
+    }
+  ]
+}

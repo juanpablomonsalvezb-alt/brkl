@@ -7,6 +7,18 @@ type CargadorCapitulo = () => Promise<{ default: unknown }>;
 
 export const CARGADORES_LIBROS_POR_OA: Record<string, CargadorCapitulo> = {
   oa7: () => import("./mat-5b-oa7.json"),
+  oa8: () => import("./mat-5b-oa8.json"),
+  oa10: () => import("./mat-5b-oa10.json"),
+  oa11: () => import("./mat-5b-oa11.json"),
+  oa13: () => import("./mat-5b-oa13.json"),
+  "len-5b-oa3": () => import("./len-5b-oa3.json"),
+  "len-5b-oa6": () => import("./len-5b-oa6.json"),
+  "cie-5b-oa12": () => import("./cie-5b-oa12.json"),
+  "cie-5b-oa14": () => import("./cie-5b-oa14.json"),
+  "his-5b-oa9": () => import("./his-5b-oa9.json"),
+  "his-5b-oa10": () => import("./his-5b-oa10.json"),
+  "ing-5b-oa1": () => import("./ing-5b-oa1.json"),
+  "ing-5b-oa12": () => import("./ing-5b-oa12.json"),
 };
 
 const cacheCapitulos = new Map<string, CapituloLibroJson>();

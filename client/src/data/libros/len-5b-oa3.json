@@ -1,0 +1,208 @@
+{
+  "id": "len-5b-oa3",
+  "oaId": "len-5b-oa3",
+  "curso": "5.º Básico",
+  "asignatura": "Lenguaje y Comunicación",
+  "capituloEtiqueta": "Capítulo 1 · Comprensión de narraciones",
+  "fuenteMineduc": "Ministerio de Educación de Chile (2026). Lenguaje y Comunicación 5.º Básico, Guía Digital del Docente Tomo 1, Unidad 1: La unión hace la fuerza. Objetivo de Aprendizaje OA 3.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Cómo se construye una narración",
+      "subtituloIndice": "Personajes, ambiente, conflicto y secuencia narrativa",
+      "textoVoz": "Capítulo uno de Lenguaje y Comunicación. Comprensión de narraciones. Leer un cuento, una leyenda o un mito es entrar en un mundo construido con palabras. Para comprender una historia en profundidad, no basta con recordar qué pasó al final: debemos observar quiénes actúan, qué los motiva, dónde y cuándo ocurren los hechos y cómo un conflicto transforma la situación inicial.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "01",
+          "etiquetaUnidad": "Unidad 1 · La unión hace la fuerza · OA 3",
+          "titulo": "Comprensión de narraciones"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Toda narración literaria combina personajes con motivaciones claras, un ambiente que condiciona sus decisiones y una secuencia de acciones que avanza desde un equilibrio inicial hasta un desenlace."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya traes contigo",
+          "izquierdaItems": [
+            "Distinguir inicio, desarrollo y desenlace en un relato breve.",
+            "Reconocer personajes principales y secundarios en un cuento.",
+            "Diferenciar entre un texto literario y uno informativo."
+          ],
+          "derechaTitulo": "Lo que dominarás en este capítulo",
+          "derechaItems": [
+            "Analizar las acciones y motivaciones de los personajes con evidencia del texto.",
+            "Distinguir ambiente físico y ambiente psicológico en una narración.",
+            "Explicar las consecuencias de las decisiones de un personaje en la trama."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "1.1 Los cuatro pilares del relato"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Cuando lees una narración como los relatos de la Unidad 1 del MINEDUC, cuatro elementos trabajan juntos para dar sentido a la historia. El **narrador** es la voz que cuenta los hechos (no debe confundirse con el autor real). Los **personajes** son quienes viven la historia y cambian a través de sus decisiones. El **ambiente** abarca el lugar y el tiempo físico, pero también el clima emocional (tensión, alegría, miedo). Finalmente, el **conflicto** es el problema central que obliga a los personajes a actuar."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 1.1 · Elementos fundamentales de toda narración",
+            "pie": "En un análisis completo, cada elemento se apoya en los demás: el ambiente influye en el conflicto y el conflicto revela el carácter de los personajes.",
+            "nodos": [
+              {
+                "titulo": "Personajes",
+                "detalle": "Principales y secundarios. Se caracterizan por sus acciones, diálogos y motivaciones.",
+                "destacado": true
+              },
+              {
+                "titulo": "Ambiente",
+                "detalle": "Espacio físico (dónde y cuándo) y ambiente psicológico (atmósfera emocional)."
+              },
+              {
+                "titulo": "Conflicto y secuencia",
+                "detalle": "Inicio, quiebre o problema central, desarrollo de acciones y desenlace.",
+                "destacado": true
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea clave del capítulo",
+          "parrafos": [
+            "Para fundamentar una opinión sobre un personaje en el Examen Libre, cita siempre **una acción concreta del texto** que demuestre esa característica (por ejemplo, decir que es solidario porque compartió su abrigo en medio de la tormenta)."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Características físicas y psicológicas",
+      "subtituloIndice": "Inferir cómo es un personaje a partir de lo que hace y dice",
+      "textoVoz": "Los autores rara vez enumeran todas las cualidades de un personaje en una lista. Muchas veces debemos inferir cómo es a partir de sus actos, sus gestos y la forma en que trata a los demás. Distinguir entre descripción física y rasgo psicológico te permitirá responder preguntas de comprensión profunda con precisión.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "1.2 Lo explícito y lo inferido en un personaje"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Las **características físicas** describen el aspecto externo de un personaje (estatura, ropa, edad, voz) y suelen aparecer de forma explícita. Las **características psicológicas** describen su forma de ser, pensar y sentir (valiente, perseverante, egoísta, astuto). A menudo el texto no usa la palabra exacta, sino que muestra una conducta para que tú la deduzcas."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Análisis de un fragmento narrativo",
+          "enunciado": "Lee: «Aunque el puente colgante crujía bajo la lluvia, Mateo sujetó con firmeza la mochila de su hermana pequeña y le dijo con voz serena: camina detrás de mí, yo revisaré cada tabla». ¿Qué rasgo psicológico demuestra Mateo y qué evidencia lo respalda?",
+          "pasos": [
+            "Observamos la situación de peligro: un puente colgante bajo la lluvia.",
+            "Identificamos dos acciones concretas de Mateo: carga la mochila de su hermana y se ofrece a revisar cada tabla hablando con voz serena.",
+            "Inferimos el rasgo psicológico: Mateo es **protector y valiente** (o sereno ante el peligro).",
+            "Redactamos la respuesta uniendo el rasgo con la cita de la acción que lo prueba."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Cuál es la diferencia entre el autor de un cuento y el narrador?",
+          "respuesta": "El autor es la persona real que escribió el libro; el narrador es la voz ficticia creada dentro del relato para contar los acontecimientos."
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Secuencia narrativa y causa-efecto",
+      "subtituloIndice": "Cómo cada decisión empuja la historia hacia el desenlace",
+      "textoVoz": "Una buena historia no es una lista de hechos sueltos, sino una cadena de causas y consecuencias. Cuando ordenas los hechos principales de una narración, pregúntate siempre qué provocó cada cambio importante en la trama.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "1.3 Cadena de acontecimientos en el relato"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "linea_tiempo",
+            "rotulo": "Figura 1.2 · Estructura clásica de la secuencia narrativa",
+            "pie": "Cada etapa prepara la siguiente: sin el quiebre inicial no habría conflicto que resolver.",
+            "hitos": [
+              {
+                "fecha": "1. Inicio",
+                "titulo": "Situación de equilibrio",
+                "detalle": "Se presentan los personajes, el lugar y la rutina antes del problema."
+              },
+              {
+                "fecha": "2. Quiebre",
+                "titulo": "Aparición del conflicto",
+                "detalle": "Un suceso inesperado rompe la calma y plantea un desafío."
+              },
+              {
+                "fecha": "3. Desarrollo",
+                "titulo": "Acciones y obstáculos",
+                "detalle": "Los personajes toman decisiones para enfrentar el problema."
+              },
+              {
+                "fecha": "4. Desenlace",
+                "titulo": "Resolución y cambio",
+                "detalle": "El conflicto se resuelve y se muestra cómo cambiaron los personajes."
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente que conviene evitar",
+          "parrafos": [
+            "En preguntas de alternativas sobre el **conflicto central**, muchos estudiantes eligen un detalle secundario que ocurre al principio. El conflicto central es siempre el problema que atraviesa toda la historia y que recién se resuelve en el desenlace."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Estilo Examen Libre MINEDUC",
+          "enunciado": "En una leyenda tradicional, un pueblo sufre una larga sequía porque nadie recuerda agradecer al río. Una niña decide limpiar la ribera junto a sus vecinos y, al día siguiente, el agua vuelve a correr. ¿Cuál es la causa principal del desenlace?",
+          "pasos": [
+            "Identificamos el conflicto: la sequía provocada por el descuido del río.",
+            "Observamos la acción decisiva del desarrollo: la niña organiza a sus vecinos para limpiar la ribera en comunidad.",
+            "Relacionamos causa y efecto: el trabajo unido y el respeto por la naturaleza devuelven el agua al pueblo."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Síntesis para el Examen Libre",
+      "subtituloIndice": "Guía rápida de comprensión narrativa",
+      "textoVoz": "Para cerrar este capítulo, revisa el cuadro resumen de los elementos narrativos y los cuatro pasos clave para enfrentar cualquier lectura literaria en tu evaluación.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "1.4 Resumen de consulta rápida"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": ["Elemento", "Qué pregunta responde", "Ejemplo"],
+          "filas": [
+            ["Personaje principal", "¿En torno a quién gira el conflicto?", "La niña que organiza la limpieza del río"],
+            ["Ambiente físico", "¿Dónde y cuándo ocurren los hechos?", "Un pueblo cordillerano en verano"],
+            ["Ambiente psicológico", "¿Qué emoción domina la escena?", "Preocupación inicial y esperanza final"],
+            ["Conflicto", "¿Qué problema debe resolverse?", "La sequía que amenaza a la comunidad"]
+          ]
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Lee primero el texto completo sin detenerte y luego vuelve a subrayar personajes, lugar y problema.",
+            "Distingue siempre entre lo que el texto dice directamente (explícito) y lo que deduces por pistas (implícito).",
+            "Respalda toda descripción psicológica con una acción o diálogo concreto del personaje.",
+            "Comprueba que el desenlace elegido responda realmente al conflicto principal."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Fuente curricular: Ministerio de Educación de Chile (2026). Lenguaje y Comunicación 5.º Básico, Guía Digital del Docente Tomo 1, Unidad 1: La unión hace la fuerza. Objetivo de Aprendizaje OA 3."
+        }
+      ]
+    }
+  ]
+}

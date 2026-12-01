@@ -1,0 +1,164 @@
+{
+  "id": "his-5b-oa9",
+  "oaId": "his-5b-oa9",
+  "curso": "5.º Básico",
+  "asignatura": "Historia, Geografía y Ciencias Sociales",
+  "capituloEtiqueta": "Capítulo 1 · Las grandes zonas naturales de Chile",
+  "fuenteMineduc": "Ministerio de Educación de Chile (2026). Historia, Geografía y Ciencias Sociales 5.º Básico, Guía Digital del Docente Tomo 1, Unidad 1: El territorio chileno y sus características. Objetivo de Aprendizaje OA 9.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Un país largo y diverso en paisajes",
+      "subtituloIndice": "Cómo se dividen las cinco grandes zonas naturales de Chile",
+      "textoVoz": "Capítulo uno de Historia, Geografía y Ciencias Sociales. Las grandes zonas naturales de Chile. Por su extraordinaria extensión de norte a sur, Chile presenta casi todos los climas y paisajes del mundo: desde el desierto más árido del planeta hasta bosques lluviosos y glaciares australes. En este capítulo conocerás las cinco grandes zonas naturales y los cuatro rasgos que permiten compararlas: relieve, clima, aguas superficiales y biodiversidad.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "01",
+          "etiquetaUnidad": "Unidad 1 · El territorio chileno y sus características · OA 9",
+          "titulo": "Las grandes zonas naturales de Chile"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "De norte a sur, el territorio continental chileno se organiza en cinco zonas naturales: Norte Grande, Norte Chico, Zona Central, Zona Sur y Zona Austral. Cada una combina un relieve, un clima y una vegetación propios."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya traes contigo",
+          "izquierdaItems": [
+            "Ubicar Chile en América del Sur y reconocer los puntos cardinales.",
+            "Distinguir paisajes áridos, templados y fríos.",
+            "Reconocer la Cordillera de los Andes y el Océano Pacífico."
+          ],
+          "derechaTitulo": "Lo que dominarás en este capítulo",
+          "derechaItems": [
+            "Caracterizar las cinco zonas naturales de Chile de norte a sur.",
+            "Identificar las cuatro macroformas del relieve chileno.",
+            "Relacionar el clima y las aguas superficiales con la vida humana en cada zona."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "1.1 Las cuatro macroformas del relieve"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Si cruzas Chile de oeste a este (desde el mar hacia la frontera con Argentina), encontrarás cuatro grandes unidades de relieve: las **planicies litorales** junto al mar, la **Cordillera de la Costa**, la **Depresión Intermedia** (donde se ubican muchos valles y ciudades) y la imponente **Cordillera de los Andes**. Estas macroformas cambian de altura y forma a lo largo del país."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 1.1 · Las cuatro macroformas del relieve de oeste a este",
+            "pie": "En el Norte Chico los valles transversales reemplazan a la Depresión Intermedia, y en la Zona Austral el relieve se desmembra en islas, fiordos y canales.",
+            "nodos": [
+              {
+                "titulo": "Planicies litorales",
+                "detalle": "Franja costera junto al Océano Pacífico donde se ubican puertos y balnearios."
+              },
+              {
+                "titulo": "Cordillera de la Costa",
+                "detalle": "Cadena montañosa más baja y antigua que actúa como biombo climático.",
+                "destacado": true
+              },
+              {
+                "titulo": "Depresión Intermedia",
+                "detalle": "Terreno plano o de valles entre ambas cordilleras, clave para la agricultura."
+              },
+              {
+                "titulo": "Cordillera de los Andes",
+                "detalle": "Columna vertebral montañosa al este, fuente de nieve y ríos.",
+                "destacado": true
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea clave del capítulo",
+          "parrafos": [
+            "Al avanzar de norte a sur en Chile, **las temperaturas disminuyen y las precipitaciones aumentan** de forma general, transformando el desierto en valles templados y luego en bosques siempreverdes y campos de hielo."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Cuadro comparativo de las cinco zonas",
+      "subtituloIndice": "Clima, relieve y paisajes de Norte Grande a Zona Austral",
+      "textoVoz": "Para dominar este objetivo, conviene comparar las cinco zonas naturales lado a lado. Observa cómo cambia la aridez del Norte Grande hacia los valles transversales del Norte Chico, el clima mediterráneo de la Zona Central, los lagos y volcanes de la Zona Sur y los fiordos y glaciares de la Zona Austral.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "1.2 Síntesis geográfica de norte a sur"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": ["Zona natural", "Límites aproximados", "Clima dominante", "Rasgo distintivo"],
+          "filas": [
+            ["Norte Grande", "Límite norte a río Copiapó", "Desértico (muy árido)", "Farellón costero, altiplano y salares"],
+            ["Norte Chico", "Río Copiapó a río Aconcagua", "Semiárido", "Valles transversales y cielos despejados"],
+            ["Zona Central", "Río Aconcagua a río Biobío", "Templado mediterráneo", "Mayor concentración de población y agricultura"],
+            ["Zona Sur", "Río Biobío a golfo de Corcovado", "Templado lluvioso", "Lagos, volcanes y bosques nativos"],
+            ["Zona Austral", "Golfo de Corcovado a Polo Sur", "Frío, estepárico y polar", "Fiordos, islas, canales y glaciares"]
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué la Zona Central concentra la mayor parte de la población de Chile?",
+          "respuesta": "Porque combina un clima templado mediterráneo con estaciones bien marcadas, suelos fértiles en la Depresión Intermedia y ríos con caudal permanente que facilitan la agricultura y el asentamiento urbano."
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Casos resueltos estilo Examen Libre",
+      "subtituloIndice": "Reconocer una zona natural a partir de pistas geográficas",
+      "textoVoz": "En las evaluaciones de Historia es muy frecuente recibir una descripción de un paisaje y tener que identificar a qué zona natural corresponde. Practiquemos con dos casos claros.",
+      "bloques": [
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Identificar zona por relieve y clima",
+          "enunciado": "Una región presenta escasas lluvias, cordones montañosos que cruzan de cordillera a mar formando valles transversales y producción de uvas y paltas. ¿A qué zona natural de Chile corresponde?",
+          "pasos": [
+            "Subrayamos las pistas clave: **valles transversales**, clima semiárido y agricultura en valles (uvas, paltas).",
+            "Descartamos Norte Grande (tiene pampa y altiplano) y Zona Central (tiene Depresión Intermedia continua).",
+            "Respuesta: corresponde al **Norte Chico**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente que conviene evitar",
+          "parrafos": [
+            "No confundas la **Zona Sur** con la **Zona Austral**. En la Zona Sur el territorio continental sigue siendo continuo con grandes lagos y volcanes (como Villarrica o Llanquihue), mientras que en la Zona Austral el continente se fragmenta en archipiélagos, canales, fiordos y campos de hielo."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Síntesis del capítulo",
+      "subtituloIndice": "Claves para recordar el territorio chileno",
+      "textoVoz": "Para cerrar este capítulo, repasa los cuatro puntos fundamentales sobre las zonas naturales de Chile.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "1.3 Lo esencial para recordar"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Chile se divide en cinco zonas naturales: Norte Grande, Norte Chico, Zona Central, Zona Sur y Zona Austral.",
+            "Las cuatro macroformas del relieve de oeste a este son: Planicies Litorales, Cordillera de la Costa, Depresión Intermedia y Cordillera de los Andes.",
+            "De norte a sur aumentan las lluvias y disminuyen las temperaturas promedio.",
+            "Cada zona ofrece distintas condiciones para la vivienda, la agricultura, la minería y la vida cotidiana."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Fuente curricular: Ministerio de Educación de Chile (2026). Historia, Geografía y Ciencias Sociales 5.º Básico, Guía Digital del Docente Tomo 1, Unidad 1. Objetivo de Aprendizaje OA 9."
+        }
+      ]
+    }
+  ]
+}

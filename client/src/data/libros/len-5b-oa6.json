@@ -1,0 +1,179 @@
+{
+  "id": "len-5b-oa6",
+  "oaId": "len-5b-oa6",
+  "curso": "5.º Básico",
+  "asignatura": "Lenguaje y Comunicación",
+  "capituloEtiqueta": "Capítulo 2 · Lectura de textos informativos",
+  "fuenteMineduc": "Ministerio de Educación de Chile (2026). Lenguaje y Comunicación 5.º Básico, Guía Digital del Docente Tomo 1, Unidad 1: La unión hace la fuerza. Objetivo de Aprendizaje OA 6.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "El propósito de los textos no literarios",
+      "subtituloIndice": "Cómo leer artículos informativos y noticias con método",
+      "textoVoz": "Capítulo dos de Lenguaje y Comunicación. Lectura de textos informativos. A diferencia de los cuentos, los textos no literarios no buscan inventar un mundo ficticio, sino informar, explicar hechos reales o enseñar cómo funciona algo. En este capítulo aprenderás a identificar la idea principal, distinguir hechos de opiniones y aprovechar títulos, subtítulos e infografías.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "02",
+          "etiquetaUnidad": "Unidad 1 · La unión hace la fuerza · OA 6",
+          "titulo": "Lectura de textos informativos"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Leer un artículo informativo con eficacia significa reconocer su estructura, separar los datos verificables de las opiniones y sintetizar la idea central de cada párrafo."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya traes contigo",
+          "izquierdaItems": [
+            "Reconocer que una noticia o enciclopedia entrega información real.",
+            "Localizar datos explícitos como fechas, lugares y nombres.",
+            "Usar el título para anticipar de qué trata un texto."
+          ],
+          "derechaTitulo": "Lo que dominarás en este capítulo",
+          "derechaItems": [
+            "Identificar el propósito comunicativo y la idea principal de un texto.",
+            "Extraer información explícita e implícita apoyándote en pistas.",
+            "Diferenciar con claridad un hecho comprobable de una opinión personal."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "2.1 Estructura de un artículo informativo"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los artículos informativos organizan el conocimiento para que el lector encuentre datos con rapidez. El **título** anuncia el tema general; la **introducción** presenta por qué es relevante; los **subtítulos** dividen el tema en subtemas ordenados; y los **recursos gráficos** (mapas, tablas, fotografías con pie de foto) complementan o resumen la explicación sin repetir todo con palabras."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 2.1 · Niveles de lectura en un texto informativo",
+            "pie": "Una lectura completa combina localizar datos directos, conectar pistas entre párrafos y evaluar el propósito del texto.",
+            "nodos": [
+              {
+                "titulo": "Información explícita",
+                "detalle": "Aparece escrita literalmente en el texto (fechas, cifras, nombres).",
+                "destacado": true
+              },
+              {
+                "titulo": "Información implícita",
+                "detalle": "Se deduce combinando dos pistas del texto con tus conocimientos."
+              },
+              {
+                "titulo": "Idea principal",
+                "detalle": "Resume lo más importante que el texto explica sobre el tema.",
+                "destacado": true
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea clave del capítulo",
+          "parrafos": [
+            "Para hallar la **idea principal** de un párrafo, pregúntate: «¿De qué habla este párrafo y qué es lo más importante que dice sobre eso?». Si puedes resumirlo en una sola oración clara, encontraste la idea principal."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Hechos versus opiniones",
+      "subtituloIndice": "Cómo distinguir un dato comprobable de un punto de vista",
+      "textoVoz": "Una habilidad esencial en quinto básico y en la vida diaria es distinguir entre un hecho y una opinión. Un hecho puede comprobarse como verdadero o falso mediante evidencia, mediciones o documentos. Una opinión, en cambio, expresa una valoración, gusto o creencia personal que puede variar de una persona a otra.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "2.2 Señales lingüísticas de hechos y opiniones"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los **hechos** suelen presentarse con datos concretos, fechas, cantidades o descripciones objetivas: «El desierto de Atacama se ubica en el norte de Chile». Las **opiniones** suelen incluir adjetivos valorativos o expresiones de juicio: «El desierto de Atacama es el paisaje más hermoso del planeta» o «Creo que deberíamos visitarlo»."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": ["Tipo de enunciado", "Cómo se reconoce", "Ejemplo claro"],
+          "filas": [
+            ["Hecho", "Se puede verificar con datos o fuentes", "El pudú mide alrededor de 40 cm de altura."],
+            ["Opinión", "Expresa juicio, gusto o valoración", "El pudú es el animal más tierno del sur de Chile."],
+            ["Hecho", "Describe un evento comprobable", "La escuela recicló 120 kg de papel en mayo."],
+            ["Opinión", "Propone una valoración personal", "Reciclar papel es la mejor actividad del año."]
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Si un artículo dice «El 70 % de la superficie terrestre está cubierta de agua», ¿es un hecho o una opinión?",
+          "respuesta": "Es un hecho, porque corresponde a una medición científica comprobable y no depende del gusto personal de quien escribe."
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Estrategias para preguntas de comprensión",
+      "subtituloIndice": "Ejemplos resueltos estilo Examen Libre MINEDUC",
+      "textoVoz": "Al responder preguntas sobre un texto informativo, vuelve siempre al párrafo exacto donde aparece el subtema. Evita responder solo de memoria, porque las alternativas suelen incluir datos verdaderos del texto pero que no responden lo que se preguntó.",
+      "bloques": [
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Extraer idea principal",
+          "enunciado": "Lee: «Las abejas melíferas viven en colonias organizadas. La reina pone los huevos, los zánganos fecundan a la reina y las obreras limpian la colmena, cuidan las larvas y recolectan néctar. Sin esta división de tareas, la colmena no sobreviviría». ¿Cuál es la idea principal del párrafo?",
+          "pasos": [
+            "Identificamos el tema: las abejas melíferas y su colmena.",
+            "Notamos que los roles de la reina, zánganos y obreras son **detalles** que apoyan una idea mayor.",
+            "Formulamos la idea principal: **las abejas sobreviven gracias a una estricta organización y división de tareas en la colmena**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente que conviene evitar",
+          "parrafos": [
+            "No confundas un **detalle interesante** con la idea principal. En el ejemplo anterior, decir «las obreras recolectan néctar» es verdadero, pero solo cubre una parte del párrafo y deja fuera a la reina y a los zánganos."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Propósito de un recurso gráfico",
+          "enunciado": "Un artículo sobre energías renovables incluye una tabla que compara el costo y la contaminación de la energía solar, eólica y del carbón. ¿Para qué incluyó el autor esa tabla?",
+          "pasos": [
+            "Observamos qué contiene la tabla: tres fuentes de energía evaluadas bajo dos criterios.",
+            "Determinamos su función comunicativa: **comparar de manera rápida y visual las ventajas y desventajas de cada tipo de energía**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Síntesis y lista de control",
+      "subtituloIndice": "Pasos para leer cualquier texto informativo",
+      "textoVoz": "Para cerrar el capítulo dos, guarda estos cuatro pasos de lectura activa. Te servirán tanto en Lenguaje como en Ciencias Naturales e Historia.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "2.3 Lista de verificación lectora"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Explora primero título, subtítulos, negritas y gráficos para armar un mapa mental del texto.",
+            "Resume mentalmente la idea principal de cada párrafo al terminar de leerlo.",
+            "Verifica si cada afirmación es un hecho comprobable o una opinión del autor.",
+            "En preguntas de evaluación, vuelve siempre al párrafo correspondiente antes de marcar tu alternativa."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Estrategia para el Examen Libre",
+          "parrafos": [
+            "Cuando una pregunta diga «Según el texto...», la respuesta correcta siempre se apoya en lo que dice el texto leído, incluso si tú ya sabías otros datos externos sobre el tema."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Fuente curricular: Ministerio de Educación de Chile (2026). Lenguaje y Comunicación 5.º Básico, Guía Digital del Docente Tomo 1, Unidad 1: La unión hace la fuerza. Objetivo de Aprendizaje OA 6."
+        }
+      ]
+    }
+  ]
+}

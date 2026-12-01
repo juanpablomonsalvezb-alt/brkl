@@ -1,0 +1,117 @@
+{
+  "id": "ing-5b-oa12",
+  "oaId": "ing-5b-oa12",
+  "curso": "5.º Básico",
+  "asignatura": "Inglés",
+  "capituloEtiqueta": "Chapter 2 · Describing Places with There is / There are",
+  "fuenteMineduc": "Ministerio de Educación de Chile (2026). Inglés 5.º Básico, Guía Digital del Docente, Unit 1: Traveling. Objetivo de Aprendizaje OA 12.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "There is vs. There are",
+      "subtituloIndice": "Cómo describir lo que hay en una ciudad o lugar de viaje",
+      "textoVoz": "Chapter two of English. Describing places with There is and There are. En español usamos una sola palabra, hay, tanto para uno como para muchos elementos. En inglés debemos elegir entre There is para singular y There are para plural. En este capítulo aprenderás a construir oraciones afirmativas, negativas y preguntas claras.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "02",
+          "etiquetaUnidad": "Unit 1 · Traveling · OA 12",
+          "titulo": "Describing Places with There is / There are"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Para describir un barrio, una ciudad o un destino turístico en inglés, usamos There is cuando hablamos de un solo lugar u objeto y There are cuando hablamos de dos o más."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya traes contigo",
+          "izquierdaItems": [
+            "Vocabulario de lugares y transportes de la Unit 1 (OA 1).",
+            "Distinguir sustantivos en singular y plural (park / parks).",
+            "Usar los artículos a / an con sustantivos en singular."
+          ],
+          "derechaTitulo": "Lo que dominarás en este capítulo",
+          "derechaItems": [
+            "Usar correctamente There is (singular) y There are (plural).",
+            "Formar negaciones con There isn't y There aren't.",
+            "Escribir descripciones breves y claras de tu ciudad en inglés."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "2.1 Estructura básica en singular y plural"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": ["Forma", "Singular (1 elemento)", "Plural (2 o más elementos)"],
+          "filas": [
+            ["Afirmativa", "There is a museum.", "There are two parks."],
+            ["Negativa", "There isn't an airport.", "There aren't any trains."],
+            ["Pregunta", "Is there a beach?", "Are there hotels?"]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea clave del capítulo",
+          "parrafos": [
+            "Mira siempre el sustantivo que viene **después**: si empieza con *a / an* o *one* (singular), usa **There is**; si termina en *-s* o lleva un número mayor que 1 (plural), usa **There are**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Writing Clear Descriptions",
+      "subtituloIndice": "Ejemplos resueltos y errores frecuentes",
+      "textoVoz": "Veamos cómo escribir un párrafo breve describiendo una ciudad usando There is, There are y el vocabulario de viajes.",
+      "bloques": [
+        {
+          "tipo": "ejemplo",
+          "kicker": "Example 1 · Completing sentences",
+          "enunciado": "Completa con *There is* o *There are*: (a) ___ a big park near my house. (b) ___ three buses at the station.",
+          "pasos": [
+            "En (a), *a big park* es singular (un parque grande), por lo tanto usamos **There is**.",
+            "En (b), *three buses* es plural (tres buses), por lo tanto usamos **There are**."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué decimos «There is an airport» con an y no con a?",
+          "respuesta": "Porque la palabra airport comienza con sonido vocálico; en inglés usamos an antes de sonido de vocal y a antes de sonido consonántico."
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente que conviene evitar",
+          "parrafos": [
+            "No traduzcas «hay» como *have* (*In my city have a park* es incorrecto). Para decir que algo existe en un lugar siempre debes usar ***There is*** o ***There are***."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Summary for the Exam",
+      "subtituloIndice": "Lista de control para escribir en inglés",
+      "textoVoz": "Para cerrar el capítulo dos de Inglés, revisa estas cuatro reglas prácticas antes de pasar a tus ejercicios.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "2.2 Key Takeaways"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Usa *There is* + singular (*a / an*) y *There are* + plural.",
+            "En negativo usa *There isn't* (singular) y *There aren't* (plural).",
+            "En preguntas invierte el orden: *Is there...?* / *Are there...?*.",
+            "Nunca uses *have* para traducir «hay» al describir lugares."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Fuente curricular: Ministerio de Educación de Chile (2026). Inglés 5.º Básico, Guía Digital del Docente, Unit 1: Traveling. Objetivo de Aprendizaje OA 12."
+        }
+      ]
+    }
+  ]
+}

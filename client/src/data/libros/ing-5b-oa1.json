@@ -1,0 +1,123 @@
+{
+  "id": "ing-5b-oa1",
+  "oaId": "ing-5b-oa1",
+  "curso": "5.º Básico",
+  "asignatura": "Inglés",
+  "capituloEtiqueta": "Chapter 1 · Traveling, Transport and Places",
+  "fuenteMineduc": "Ministerio de Educación de Chile (2026). Inglés 5.º Básico, Guía Digital del Docente, Unit 1: Traveling. Objetivo de Aprendizaje OA 1.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Vocabulary for Traveling",
+      "subtituloIndice": "Medios de transporte y lugares de la ciudad en inglés",
+      "textoVoz": "Chapter one of English. Traveling, transport and places. En esta primera unidad del currículo oficial aprenderás a comprender y usar vocabulario esencial sobre viajes, medios de transporte y lugares cotidianos de una ciudad para entender diálogos breves y dar direcciones simples.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "01",
+          "etiquetaUnidad": "Unit 1 · Traveling · OA 1",
+          "titulo": "Traveling, Transport and Places"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Aprender vocabulario agrupado por temas y conectado con frases reales te permite comprender textos y conversaciones en inglés sin traducir palabra por palabra."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya traes contigo",
+          "izquierdaItems": [
+            "Saludos básicos: Hello, Good morning, How are you?",
+            "Números, colores y días de la semana en inglés.",
+            "Reconocer palabras transparentes como bus, hotel o park."
+          ],
+          "derechaTitulo": "Lo que dominarás en este capítulo",
+          "derechaItems": [
+            "Nombrar los principales medios de transporte y lugares de la ciudad.",
+            "Usar la preposición correcta con transportes (by bus, by train, on foot).",
+            "Comprender diálogos breves sobre cómo llegar a un lugar."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "1.1 Means of Transport and City Places"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": ["Transport (Transporte)", "Español", "Place (Lugar)", "Español"],
+          "filas": [
+            ["Bus / Train", "Bus / Tren", "Airport", "Aeropuerto"],
+            ["Plane / Ship", "Avión / Barco", "Train station", "Estación de tren"],
+            ["Bicycle / Bike", "Bicicleta", "Museum", "Museo"],
+            ["Car / Subway", "Auto / Metro", "Park / Beach", "Parque / Playa"]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Regla clave: by vs. on foot",
+          "parrafos": [
+            "En inglés usamos **by** antes de casi todos los medios de transporte: *I go to school **by bus***, *We travel **by plane***. La única excepción frecuente es caminar, donde se dice ***on foot*** (a pie)."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Understanding Short Dialogues",
+      "subtituloIndice": "Cómo extraer información clave en diálogos de viaje",
+      "textoVoz": "Cuando escuchas o lees un diálogo en inglés sobre un viaje, concéntrate en tres preguntas: quién viaja, a dónde va y en qué transporte. No necesitas entender cada palabra para comprender el mensaje principal.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "1.2 Estrategia de lectura y escucha activa"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Example 1 · Reading a short dialogue",
+          "enunciado": "Lee el diálogo: Sofia: «Where are you going on vacation, Lucas?» Lucas: «I am going to Valdivia with my family. We are traveling by bus on Friday.» ¿A dónde va Lucas y en qué transporte?",
+          "pasos": [
+            "Buscamos el lugar después de *going to*: **Valdivia**.",
+            "Buscamos el medio de transporte después de *by*: **by bus** (en bus).",
+            "Identificamos el día: **on Friday** (el viernes)."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Cuál es la forma correcta en inglés: «I go to the park by foot» o «I go to the park on foot»?",
+          "respuesta": "La forma correcta es «I go to the park on foot», porque caminar siempre usa la expresión on foot."
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente que conviene evitar",
+          "parrafos": [
+            "No agregues el artículo *the* después de *by* con transportes: se dice ***by train*** o ***by car***, nunca *by the train*."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Summary and Quick Reference",
+      "subtituloIndice": "Resumen de Unit 1 para el Examen Libre",
+      "textoVoz": "Para cerrar el capítulo uno de Inglés, repasa estas cuatro ideas clave que te ayudarán a responder preguntas de comprensión lectora sobre viajes.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "1.3 Key Takeaways"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Usa *by* + transporte sin artículo: *by bus, by plane, by bike, by train*.",
+            "Para ir caminando usa siempre *on foot*.",
+            "Busca palabras clave en preguntas: *Where* (dónde), *When* (cuándo) y *How* (cómo).",
+            "Apóyate en cognados (palabras parecidas al español como *hotel, museum, park, station*) para entender el contexto."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Fuente curricular: Ministerio de Educación de Chile (2026). Inglés 5.º Básico, Guía Digital del Docente, Unit 1: Traveling. Objetivo de Aprendizaje OA 1."
+        }
+      ]
+    }
+  ]
+}

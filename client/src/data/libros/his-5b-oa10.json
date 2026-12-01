@@ -1,0 +1,153 @@
+{
+  "id": "his-5b-oa10",
+  "oaId": "his-5b-oa10",
+  "curso": "5.º Básico",
+  "asignatura": "Historia, Geografía y Ciencias Sociales",
+  "capituloEtiqueta": "Capítulo 2 · Recursos naturales de Chile y desarrollo sustentable",
+  "fuenteMineduc": "Ministerio de Educación de Chile (2026). Historia, Geografía y Ciencias Sociales 5.º Básico, Guía Digital del Docente Tomo 1, Unidad 1: El territorio chileno y sus características. Objetivo de Aprendizaje OA 10.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Recursos renovables y no renovables",
+      "subtituloIndice": "Qué nos entrega la naturaleza y cómo cuidarlo",
+      "textoVoz": "Capítulo dos de Historia, Geografía y Ciencias Sociales. Recursos naturales de Chile y desarrollo sustentable. Los paisajes de Chile no solo son diversos: también concentran recursos valiosos como el cobre, el litio, la fruta, la pesca y la madera. En este capítulo aprenderás a clasificar los recursos en renovables y no renovables, ubicarlos por zona natural y comprender por qué debemos usarlos de manera sustentable.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "02",
+          "etiquetaUnidad": "Unidad 1 · El territorio chileno y sus características · OA 10",
+          "titulo": "Recursos naturales de Chile y desarrollo sustentable"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Los recursos naturales son bienes que la naturaleza ofrece y que las sociedades utilizan para satisfacer sus necesidades. Distinguir si se renuevan en tiempos humanos o si son finitos es clave para cuidarlos."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya traes contigo",
+          "izquierdaItems": [
+            "Conocer las cinco zonas naturales de Chile (OA 9).",
+            "Reconocer actividades productivas como la minería, agricultura y pesca.",
+            "Comprender la importancia de cuidar el agua y el medio ambiente."
+          ],
+          "derechaTitulo": "Lo que dominarás en este capítulo",
+          "derechaItems": [
+            "Clasificar recursos naturales en renovables y no renovables.",
+            "Asociar los principales recursos de Chile con su zona natural.",
+            "Explicar qué significa el desarrollo sustentable en la vida cotidiana."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "2.1 Dos grandes familias de recursos"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los **recursos renovables** son aquellos que la naturaleza puede regenerar en un tiempo corto si se usan con responsabilidad, como los peces, los bosques, el suelo agrícola y la energía del sol o del viento. Los **recursos no renovables**, en cambio, existen en cantidades limitadas y tardan millones de años en formarse, por lo que al extraerlos se van agotando: en Chile destacan el **cobre**, el **litio**, el hierro y el carbón."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 2.1 · Clasificación de recursos naturales y desarrollo sustentable",
+            "pie": "Incluso un recurso renovable puede agotarse si se sobreexplota más rápido de lo que logra recuperarse.",
+            "nodos": [
+              {
+                "titulo": "Renovables",
+                "detalle": "Bosques, pesca, agricultura, agua, energía solar y eólica.",
+                "destacado": true
+              },
+              {
+                "titulo": "No renovables",
+                "detalle": "Cobre, litio, plata, oro, petróleo y carbón mineral."
+              },
+              {
+                "titulo": "Desarrollo sustentable",
+                "detalle": "Satisfacer las necesidades actuales sin comprometer los recursos de las futuras generaciones.",
+                "destacado": true
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Distribución de recursos por zona natural",
+      "subtituloIndice": "Dónde se concentran los principales recursos de Chile",
+      "textoVoz": "Cada zona natural de Chile destaca por recursos ligados a su clima y relieve. Observa en la tabla cómo la minería predomina en el norte, la agricultura en el centro y la silvicultura y ganadería en el sur y extremo austral.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "2.2 Mapa conceptual de recursos de norte a sur"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": ["Zona natural", "Recursos principales", "Tipo de recurso"],
+          "filas": [
+            ["Norte Grande", "Cobre, litio, salitre, energía solar y pesca", "No renovables y renovables"],
+            ["Norte Chico", "Cobre, hierro, uvas, paltas y cabras", "No renovables y renovables"],
+            ["Zona Central", "Frutas, vinos, cereales, cobre y puertos", "Renovables y no renovables"],
+            ["Zona Sur", "Bosques (silvicultura), ganadería bovina y leche", "Renovables"],
+            ["Zona Austral", "Ganadería ovina, pesca, salmones, petróleo y gas", "Renovables y no renovables"]
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué la pesca de merluza puede agotarse si se trata de un recurso renovable?",
+          "respuesta": "Porque si se capturan más peces de los que alcanzan a nacer y crecer (sobreexplotación), la población disminuye hasta ponerse en peligro. Por eso existen las vedas pesqueras."
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Casos resueltos paso a paso",
+      "subtituloIndice": "Aplicaciones sobre sustentabilidad y economía",
+      "textoVoz": "Analicemos dos situaciones típicas del Examen Libre sobre clasificación de recursos y cuidado ambiental.",
+      "bloques": [
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Clasificación y zona natural",
+          "enunciado": "En el salar de Atacama se extrae litio para fabricar baterías y también se instalan grandes parques de paneles solares. Clasifica ambos recursos en renovable o no renovable.",
+          "pasos": [
+            "Analizamos el **litio**: es un mineral que no se regenera en escala humana, por lo tanto es **no renovable**.",
+            "Analizamos la **energía solar**: el sol entrega radiación continua cada día, por lo tanto es **renovable**.",
+            "Ambos se ubican en el **Norte Grande** de Chile."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente que conviene evitar",
+          "parrafos": [
+            "No confundas «renovable» con «inagotable sin cuidado». Los bosques nativos y los peces son renovables, pero exigen reforestación y respeto a las vedas para no desaparecer."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Síntesis del capítulo",
+      "subtituloIndice": "Resumen de recursos naturales de Chile",
+      "textoVoz": "Para cerrar este capítulo, repasa las cuatro ideas esenciales sobre los recursos naturales y el desarrollo sustentable.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "2.3 Lo esencial para recordar"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Los recursos renovables se regeneran en tiempos cortos si se cuidan; los no renovables existen en cantidad limitada.",
+            "El Norte Grande y Norte Chico destacan por la minería (cobre y litio) y la energía solar.",
+            "La Zona Central lidera la agricultura de frutas y cultivos; la Zona Sur y Austral destacan en bosques, ganadería y pesca.",
+            "El desarrollo sustentable busca usar los recursos hoy sin destruirlos para las generaciones futuras."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Fuente curricular: Ministerio de Educación de Chile (2026). Historia, Geografía y Ciencias Sociales 5.º Básico, Guía Digital del Docente Tomo 1, Unidad 1. Objetivo de Aprendizaje OA 10."
+        }
+      ]
+    }
+  ]
+}

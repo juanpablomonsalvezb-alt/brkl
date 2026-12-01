@@ -1,0 +1,161 @@
+{
+  "id": "cie-5b-oa14",
+  "oaId": "cie-5b-oa14",
+  "curso": "5.º Básico",
+  "asignatura": "Ciencias Naturales",
+  "capituloEtiqueta": "Capítulo 2 · Actividad humana y cuidado del agua",
+  "fuenteMineduc": "Ministerio de Educación de Chile (2026). Ciencias Naturales 5.º Básico, Guía Digital del Docente Tomo 1, Unidad 1: El agua en el planeta. Objetivo de Aprendizaje OA 14.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Impacto humano en las reservas de agua",
+      "subtituloIndice": "Efectos negativos y acciones positivas de protección",
+      "textoVoz": "Capítulo dos de Ciencias Naturales. Actividad humana y cuidado del agua. Como el agua dulce accesible es escasa, las decisiones que tomamos como sociedad impactan directamente en ríos, lagos, glaciares y océanos. En este capítulo analizarás las principales fuentes de contaminación y sobreexplotación, junto con medidas concretas para proteger el recurso hídrico.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "02",
+          "etiquetaUnidad": "Unidad 1 · El agua en el planeta · OA 14",
+          "titulo": "Actividad humana y cuidado del agua"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Las actividades industriales, agrícolas y domésticas pueden dañar los ecosistemas acuáticos si no se gestionan responsablemente, pero también existen tecnologías y hábitos cotidianos que permiten conservar y recuperar el agua."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya traes contigo",
+          "izquierdaItems": [
+            "Saber que solo el 3 % del agua de la Tierra es dulce (OA 12).",
+            "Reconocer que seres vivos y comunidades dependen del agua limpia.",
+            "Identificar acciones cotidianas de ahorro en el hogar."
+          ],
+          "derechaTitulo": "Lo que dominarás en este capítulo",
+          "derechaItems": [
+            "Explicar efectos negativos de la contaminación y la sobreexplotación hídrica.",
+            "Distinguir acciones positivas de conservación y tratamiento de aguas.",
+            "Proponer medidas fundamentadas para cuidar el agua en tu entorno."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "2.1 Principales amenazas a los cuerpos de agua"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Cuando se vierten **desechos industriales**, **aguas servidas sin tratar** o **plásticos** en ríos y mares, se altera la calidad del agua y se pone en peligro a peces, aves y plantas acuáticas. A esto se suma la **sobreexplotación** de ríos y napas subterráneas para riego o minería, y el aumento de la temperatura global que acelera el retroceso de los glaciares."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 2.1 · Tres impactos críticos sobre el agua y cómo contrarrestarlos",
+            "pie": "Cuidar el agua exige combinar políticas públicas (plantas de tratamiento) con hábitos diarios responsables.",
+            "nodos": [
+              {
+                "titulo": "Contaminación",
+                "detalle": "Plásticos, aceites y químicos dañan la fauna marina y contaminan el agua potable.",
+                "destacado": true
+              },
+              {
+                "titulo": "Sobreconsumo",
+                "detalle": "Extraer más agua de la que el ciclo natural repone seca humedales y napas."
+              },
+              {
+                "titulo": "Protección activa",
+                "detalle": "Plantas de tratamiento, riego tecnificado y ahorro doméstico reducen la huella hídrica.",
+                "destacado": true
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea clave del capítulo",
+          "parrafos": [
+            "Nunca botes **aceite de cocina** por el lavaplatos: un solo litro de aceite usado puede contaminar hasta **1000 litros de agua**, formando una película que impide el paso del oxígeno."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Acciones positivas y uso responsable",
+      "subtituloIndice": "Soluciones desde la ciencia y la vida cotidiana",
+      "textoVoz": "La actividad humana también puede tener efectos positivos sobre el agua cuando aplicamos ciencia y responsabilidad: plantas de tratamiento de aguas servidas, áreas marinas protegidas, riego por goteo y hábitos de ahorro diario en casa y en la escuela.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "2.2 Contraste entre prácticas dañinas y soluciones"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": ["Ámbito", "Efecto negativo", "Medida positiva de cuidado"],
+          "filas": [
+            ["Hogar", "Duchas largas y llaves goteando", "Duchas de 5 minutos y reparar filtraciones"],
+            ["Agricultura", "Riego por inundación con alta pérdida", "Riego tecnificado por goteo"],
+            ["Ciudades", "Aguas servidas descargadas al río", "Plantas de tratamiento y reutilización"],
+            ["Costas y mar", "Desechos plásticos en playas", "Áreas marinas protegidas y reciclaje"]
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué el riego por goteo es una acción positiva para el cuidado del agua?",
+          "respuesta": "Porque entrega el agua directamente en la raíz de cada planta en la cantidad justa, evitando que se desperdicie por evaporación o escurrimiento."
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Casos resueltos paso a paso",
+      "subtituloIndice": "Evaluación de situaciones ambientales reales",
+      "textoVoz": "Veamos cómo analizar un problema ambiental y proponer soluciones concretas, tal como se evalúa en el Examen Libre de Ciencias Naturales.",
+      "bloques": [
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Efecto de los plásticos en el océano",
+          "enunciado": "En una playa del litoral central se acumulan bolsas plásticas y tapas de botella arrastradas por el viento hacia el mar. ¿Qué efecto negativo produce esto en los seres vivos marinos?",
+          "pasos": [
+            "Identificamos el contaminante: residuos plásticos no biodegradables.",
+            "Explicamos el daño biológico: tortugas, aves y peces confunden los plásticos con alimento o quedan enredados en ellos, lo que puede provocarles asfixia o muerte.",
+            "Proponemos una medida: retirar los residuos, reducir plásticos de un solo uso y disponer contenedores cerrados."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Estilo Examen Libre MINEDUC",
+          "enunciado": "Una municipalidad construye una planta de tratamiento de aguas servidas y usa el agua depurada para regar los parques públicos. ¿Esta actividad humana tiene un efecto positivo o negativo? Fundamenta.",
+          "pasos": [
+            "Clasificamos el efecto: es un **efecto positivo**.",
+            "Fundamentamos con dos razones: primero, evita que aguas contaminadas lleguen a ríos o al mar; segundo, reduce el uso de agua potable en el riego de áreas verdes."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Síntesis del capítulo",
+      "subtituloIndice": "Compromisos clave para proteger la hidrósfera",
+      "textoVoz": "Para cerrar este capítulo, repasa los cuatro principios esenciales sobre la relación entre actividad humana y cuidado del agua.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "2.3 Lo esencial para recordar"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "La contaminación química, los plásticos y la sobreexplotación amenazan tanto el agua dulce como los océanos.",
+            "Existen acciones humanas positivas como el tratamiento de aguas, el riego por goteo y la creación de reservas marinas.",
+            "Cada litro ahorrado en el hogar ayuda a preservar las reservas disponibles en períodos de sequía.",
+            "Proteger humedales y glaciares es clave para asegurar el agua de las futuras generaciones."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Fuente curricular: Ministerio de Educación de Chile (2026). Ciencias Naturales 5.º Básico, Guía Digital del Docente Tomo 1, Unidad 1: El agua en el planeta. Objetivo de Aprendizaje OA 14."
+        }
+      ]
+    }
+  ]
+}
