@@ -31,9 +31,11 @@ export default function VorticeInicio() {
   const nivel = ov?.level;
   const siguiente = ov?.nextStep;
   const aEvaluacion = siguiente?.kind === "evaluation" && ov?.evaluacionE2 === true;
-  const linkAsignatura = (subject: { subjectSlug: string; deliveryMode?: "legacy" | "aula_universal" }) =>
+  const linkAsignatura = (subject: { levelSubjectId?: string; subjectSlug: string; deliveryMode?: "legacy" | "aula_universal" }) =>
     subject.deliveryMode === "aula_universal"
-      ? "/vortice/aula"
+      ? subject.levelSubjectId
+        ? `/vortice/aula?levelSubjectId=${encodeURIComponent(subject.levelSubjectId)}`
+        : "/vortice/aula"
       : nivel
         ? `/course/${nivel.id}-${subject.subjectSlug}`
         : "#";

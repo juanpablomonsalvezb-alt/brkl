@@ -206,13 +206,25 @@ function BotonVoz({
 
 export default function VorticeAula() {
   const [, params] = useRoute("/vortice/aula/:oaId");
-  const [, setLocation] = useLocation();
+  const [location, setLocation] = useLocation();
   const queryClient = useQueryClient();
   const voz = useLecturaVozAlta();
 
-  const [levelSubjectSeleccionado, setLevelSubjectSeleccionado] = useState<string | null>(
-    () => (typeof window !== "undefined" ? new URLSearchParams(window.location.search).get("levelSubjectId") : null),
-  );
+  const leerLevelSubjectDesdeUrl = () => {
+    if (typeof window === "undefined") return null;
+    const sp = new URLSearchParams(window.location.search);
+    return sp.get("levelSubjectId") ?? sp.get("asignatura");
+  };
+
+  const [levelSubjectSeleccionado, setLevelSubjectSeleccionado] = useState<string | null>(leerLevelSubjectDesdeUrl);
+
+  useEffect(() => {
+    const desdeUrl = leerLevelSubjectDesdeUrl();
+    if (desdeUrl && desdeUrl !== levelSubjectSeleccionado) {
+      setLevelSubjectSeleccionado(desdeUrl);
+      setOaSeleccionado(null);
+    }
+  }, [location]);
 
   const pilotoQueryKey = levelSubjectSeleccionado
     ? ["/api/vortice/aula/piloto", levelSubjectSeleccionado]

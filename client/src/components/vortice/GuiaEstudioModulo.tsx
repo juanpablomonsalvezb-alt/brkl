@@ -5,8 +5,13 @@
 import { useEffect, useMemo, useState } from "react";
 import { ArrowLeft, ArrowRight, BookOpen, Download, List, Volume2, VolumeX, X } from "lucide-react";
 import type { LeccionUniversalPiloto, OaLeccionId, PasoLeccion } from "@shared/aulaUniversal";
+import type { CapituloLibroJson } from "@shared/libroEditorial";
 import { ENRIQUECIMIENTO_MATEMATICA_M1, type EnriquecimientoGuiaOA } from "@/data/iabarkley/matematica-m1";
-import { LIBROS_EDITORIALES_POR_OA, type PaginaEditorialLibro } from "@/data/libros/matematica-5b-oa7";
+import { cargarCapituloEditorial, tieneCapituloEditorial } from "@/data/libros/registroLibros";
+import {
+  renderizarCapituloLibro,
+  type PaginaEditorialRenderizable,
+} from "./RenderizadorLibroJson";
 import "../../pages/vortice/vortice.css";
 import "../../pages/vortice/libro-guia.css";
 
@@ -27,9 +32,9 @@ function construirPaginasGenericas(
   numeroCapitulo: number,
   modulo: string,
   ia?: EnriquecimientoGuiaOA,
-): PaginaEditorialLibro[] {
+): PaginaEditorialRenderizable[] {
   const numFormateado = String(numeroCapitulo).padStart(2, "0");
-  const paginas: PaginaEditorialLibro[] = [
+  const paginas: PaginaEditorialRenderizable[] = [
     {
       numero: 1,
       tituloCorto: "Apertura y conceptos clave",
@@ -241,6 +246,8 @@ export default function GuiaEstudioModulo({
   const [escala, setEscala] = useState<EscalaLibro>("normal");
   const [indiceAbierto, setIndiceAbierto] = useState(false);
   const [leyendo, setLeyendo] = useState(false);
+  const [capituloEditorial, setCapituloEditorial] = useState<CapituloLibroJson | null>(null);
+  const [cargandoEditorial, setCargandoEditorial] = useState<boolean>(() => tieneCapituloEditorial(oaActualId));
 
   useEffect(() => {
     setOaSeleccionado(oaActualId);
@@ -253,20 +260,49 @@ export default function GuiaEstudioModulo({
   );
   const leccionActiva = lecciones[indiceLeccion] ?? lecciones[0];
 
+  useEffect(() => {
+    let cancelado = false;
+    const oaId = leccionActiva?.oaId;
+    if (!oaId || !tieneCapituloEditorial(oaId)) {
+      setCapituloEditorial(null);
+      setCargandoEditorial(false);
+      return;
+    }
+    setCargandoEditorial(true);
+    cargarCapituloEditorial(oaId)
+      .then((cap) => {
+        if (!cancelado) {
+          setCapituloEditorial(cap);
+          setCargandoEditorial(false);
+        }
+      })
+      .catch(() => {
+        if (!cancelado) {
+          setCapituloEditorial(null);
+          setCargandoEditorial(false);
+        }
+      });
+    return () => {
+      cancelado = true;
+    };
+  }, [leccionActiva?.oaId]);
+
   const { capituloEtiqueta, paginas } = useMemo(() => {
     if (!leccionActiva) {
-      return { capituloEtiqueta: modulo, paginas: [] as PaginaEditorialLibro[] };
+      return { capituloEtiqueta: modulo, paginas: [] as PaginaEditorialRenderizable[] };
     }
-    const editorial = LIBROS_EDITORIALES_POR_OA[leccionActiva.oaId];
-    if (editorial) {
-      return editorial;
+    if (capituloEditorial && capituloEditorial.oaId === leccionActiva.oaId) {
+      return {
+        capituloEtiqueta: capituloEditorial.capituloEtiqueta,
+        paginas: renderizarCapituloLibro(capituloEditorial),
+      };
     }
     const ia = (ENRIQUECIMIENTO_MATEMATICA_M1 as Record<string, EnriquecimientoGuiaOA | undefined>)[leccionActiva.oaId];
     return {
       capituloEtiqueta: `${leccionActiva.codigo} · ${leccionActiva.titulo}`,
       paginas: construirPaginasGenericas(leccionActiva, indiceLeccion + 1, modulo, ia),
     };
-  }, [leccionActiva, indiceLeccion, modulo]);
+  }, [leccionActiva, indiceLeccion, modulo, capituloEditorial]);
 
   const total = paginas.length;
   const paginaSeguraIdx = Math.min(paginaIdx, Math.max(0, total - 1));
@@ -333,6 +369,18 @@ export default function GuiaEstudioModulo({
   };
 
   if (!leccionActiva || !pagina) return null;
+
+  if (cargandoEditorial) {
+    return (
+      <div className="vx-editorial vx-libro-entorno" lang="es">
+        <main className="vx-libro-escenario">
+          <article className="vx-libro-hoja" aria-busy="true">
+            <p className="text-sm" style={{ color: "var(--vx-ink-soft)" }}>Abriendo capítulo en Modo Libro…</p>
+          </article>
+        </main>
+      </div>
+    );
+  }
 
   return (
     <div className="vx-editorial vx-libro-entorno" lang="es">
