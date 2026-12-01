@@ -69,6 +69,7 @@ export function preloadRoute(pathname: string): Promise<void> {
 }
 
 const NotFound = lazy(() => import("@/pages/not-found"));
+const MallasCurriculares = lazy(() => import("@/pages/MallasCurriculares"));
 const Dashboard = lazy(() => import("@/pages/Dashboard"));
 const VorticeInicio = lazy(() => import("@/pages/vortice/VorticeInicio"));
 const VorticeAdmin = lazy(() => import("@/pages/vortice/VorticeAdmin"));
@@ -158,6 +159,8 @@ function Router() {
       <Route path="/vortice/apoyo" component={VorticeApoyo} />
       <Route path="/vortice/simulador" component={VorticeSimulador} />
       {AulaRevisionOa26 && <Route path="/vortice/aula/revision/oa26" component={AulaRevisionOa26} />}
+      <Route path="/mallas" component={MallasCurriculares} />
+      <Route path="/vortice/mallas" component={MallasCurriculares} />
       <Route path="/vortice/aula" component={VorticeAula} />
       <Route path="/vortice/aula/:oaId" component={VorticeAula} />
       <Route path="/vortice/conocimientos" component={VorticeMapa} />
