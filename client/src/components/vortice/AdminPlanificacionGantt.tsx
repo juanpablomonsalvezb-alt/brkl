@@ -75,14 +75,40 @@ const OAS_DENSOS = new Set([
 ]);
 
 export default function AdminPlanificacionGantt() {
+  const [nivelDetalle, setNivelDetalle] = useState<string>("5b");
   const [asignaturaDetalle, setAsignaturaDetalle] = useState<string>("matematica");
-  const malla5b = useMemo(() => MALLAS_CURRICULARES.find((m) => m.nivelId === "5b")!, []);
+
+  const mallaSeleccionada = useMemo(
+    () => MALLAS_CURRICULARES.find((m) => m.nivelId === nivelDetalle) ?? MALLAS_CURRICULARES[4],
+    [nivelDetalle],
+  );
   const asigSeleccionada = useMemo(
-    () => malla5b.asignaturas.find((a) => a.slug === asignaturaDetalle) ?? malla5b.asignaturas[0],
-    [malla5b, asignaturaDetalle],
+    () => mallaSeleccionada.asignaturas.find((a) => a.slug === asignaturaDetalle) ?? mallaSeleccionada.asignaturas[0],
+    [mallaSeleccionada, asignaturaDetalle],
   );
 
+  const coberturaDinamica = useMemo(() => {
+    return MALLAS_CURRICULARES.map((m) => {
+      const todos = m.asignaturas.flatMap((a) => a.oas);
+      const modulosSet = new Set(m.asignaturas.flatMap((a) => a.oas.map((o) => `${a.slug}-${o.unidad}`)));
+      const guiasListas = todos.filter((o) => o.estado === "listo").length;
+      return {
+        nivelId: m.nivelId,
+        curso: m.nombre,
+        ciclo: m.ciclo === "Educación Media" ? "Media" : Number(m.nivelId[0]) <= 4 ? "1.º Ciclo" : "2.º Ciclo",
+        asignaturas: m.asignaturas.length,
+        oasUce: todos.length,
+        modulosEstimados: modulosSet.size,
+        guiasListas,
+        ilustracionesListas: m.nivelId === "5b" ? 6 : 0,
+        rendicion: m.nivelId === "4m" ? "21 sep–2 oct" : "19–30 oct",
+        estado: guiasListas > 0 ? "Semestre 1 listo" : "Malla completa",
+      };
+    });
+  }, []);
+
   const modulosDetalle = useMemo(() => {
+    if (!asigSeleccionada) return [];
     const mapa = new Map<string, { nombre: string; semestre: string; contenidos: typeof asigSeleccionada.oas[number][] }>();
     for (const item of asigSeleccionada.oas) {
       const clave = `${item.semestre} · ${item.unidad}`;
@@ -106,10 +132,10 @@ export default function AdminPlanificacionGantt() {
     });
   }, [asigSeleccionada]);
 
-  const totalOas = COBERTURA_12_CURSOS.reduce((s, c) => s + c.oasUce, 0);
-  const totalModulos = COBERTURA_12_CURSOS.reduce((s, c) => s + c.modulosEstimados, 0);
-  const totalGuias = COBERTURA_12_CURSOS.reduce((s, c) => s + c.guiasListas, 0);
-  const totalIlustraciones = COBERTURA_12_CURSOS.reduce((s, c) => s + c.ilustracionesListas, 0);
+  const totalOas = coberturaDinamica.reduce((s, c) => s + c.oasUce, 0);
+  const totalModulos = coberturaDinamica.reduce((s, c) => s + c.modulosEstimados, 0);
+  const totalGuias = coberturaDinamica.reduce((s, c) => s + c.guiasListas, 0);
+  const totalIlustraciones = coberturaDinamica.reduce((s, c) => s + c.ilustracionesListas, 0);
 
   return (
     <div style={{ display: "flex", flexDirection: "column", gap: 22 }}>
@@ -292,15 +318,43 @@ export default function AdminPlanificacionGantt() {
 
       <section className="vxa-card">
         <h2 style={{ margin: "0 0 6px", fontSize: 18, fontWeight: 600 }}>
-          Desglose Operativo por Módulo y Recursos · 5.º Básico
+          Desglose Operativo por Curso, Módulo y Recursos ({mallaSeleccionada.nombre})
         </h2>
         <p style={{ margin: "0 0 14px", fontSize: 13.5, color: "var(--vx-muted)" }}>
-          Selecciona una asignatura para ver cuántos contenidos tiene cada módulo, cuáles son sus títulos visibles para el estudiante y cuántos videos, presentaciones, podcasts e infografías requiere producir según su densidad.
+          Elige cualquier curso de 1.º Básico a 4.º Medio y su asignatura para ver los módulos, contenidos exactos y la cantidad de videos, presentaciones, podcasts e infografías a producir.
         </p>
 
+        <div style={{ display: "flex", flexWrap: "wrap", gap: 6, marginBottom: 12 }}>
+          {MALLAS_CURRICULARES.map((m) => {
+            const activo = m.nivelId === mallaSeleccionada.nivelId;
+            return (
+              <button
+                key={m.nivelId}
+                type="button"
+                onClick={() => {
+                  setNivelDetalle(m.nivelId);
+                  setAsignaturaDetalle(m.asignaturas[0]?.slug ?? "matematica");
+                }}
+                style={{
+                  padding: "6px 12px",
+                  borderRadius: 999,
+                  border: `1px solid ${activo ? "#B8531E" : "var(--vx-line)"}`,
+                  background: activo ? "#B8531E" : "#FAF8F5",
+                  color: activo ? "#FFFFFF" : "var(--vx-ink)",
+                  fontSize: 12.5,
+                  fontWeight: 600,
+                  cursor: "pointer",
+                }}
+              >
+                {m.nombre}
+              </button>
+            );
+          })}
+        </div>
+
         <div style={{ display: "flex", flexWrap: "wrap", gap: 8, marginBottom: 18 }}>
-          {malla5b.asignaturas.map((a) => {
-            const activa = a.slug === asigSeleccionada.slug;
+          {mallaSeleccionada.asignaturas.map((a) => {
+            const activa = a.slug === asigSeleccionada?.slug;
             return (
               <button
                 key={a.slug}
@@ -408,7 +462,7 @@ export default function AdminPlanificacionGantt() {
               </tr>
             </thead>
             <tbody>
-              {COBERTURA_12_CURSOS.map((c) => (
+              {coberturaDinamica.map((c) => (
                 <tr key={c.nivelId} style={{ borderBottom: "1px solid #F1ECE3" }}>
                   <td style={{ padding: "10px", fontWeight: 600 }}>{c.curso}</td>
                   <td style={{ padding: "10px", color: "var(--vx-muted)" }}>{c.ciclo}</td>

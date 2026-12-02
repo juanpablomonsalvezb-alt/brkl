@@ -1,0 +1,4047 @@
+{
+  "1b": [
+    {
+      "slug": "lenguaje-y-comunicacion",
+      "nombre": "Lenguaje y Comunicación",
+      "oas": [
+        {
+          "oaCodigo": "OA 3",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Identificar los sonidos que componen las palabras (conciencia fonológica), reconociendo, separando y",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 4",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Leer palabras aisladas y en contexto, aplicando su conocimiento de la correspondencia letra-sonido en",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 8",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Demostrar comprensión de narraciones que aborden temas que les sean familiares",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 10",
+          "semestre": "S2",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Leer independientemente y comprender textos no literarios escritos con oraciones simples (cartas, notas",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 13",
+          "semestre": "S2",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Experimentar con la escritura para comunicar hechos, ideas y sentimientos, entre otros",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        }
+      ]
+    },
+    {
+      "slug": "matematica",
+      "nombre": "Matemática",
+      "oas": [
+        {
+          "oaCodigo": "OA 3",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Leer números del 0 al 20 y representarlos en forma concreta, pictórica y simbólica",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 4",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Comparar y ordenar números del 0 al 20 de menor a mayor y/o viceversa, utilizando material concreto y/o",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 6",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Componer y descomponer números del 0 al 20 de manera aditiva de forma concreta, pictórica y simbólica",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 8",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Determinar las unidades y decenas en números del 0 al 20, agrupando de a 10 de manera concreta",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 9",
+          "semestre": "S1",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Demostrar que comprenden la adición y la sustracción de números del 0 a 20, progresivamente de 0 a 5, de",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 11",
+          "semestre": "S1",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Reconocer, describir, crear y continuar patrones repetitivos (sonidos, figuras, ritmos…) y patrones",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 13",
+          "semestre": "S1",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Describir la posición de objetos y personas en relación a sí mismos y a otros objetos y personas, usando",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 18",
+          "semestre": "S2",
+          "unidad": "Módulo 3",
+          "semanas": "Sem. 16–21",
+          "titulo": "Identificar y comparar la longitud de objetos, usando palabras como largo y corto",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 19",
+          "semestre": "S2",
+          "unidad": "Módulo 3",
+          "semanas": "Sem. 16–21",
+          "titulo": "Recolectar y registrar datos para responder preguntas estadísticas sobre sí mismo y el entorno, usando",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 20",
+          "semestre": "S2",
+          "unidad": "Módulo 3",
+          "semanas": "Sem. 16–21",
+          "titulo": "Construir, leer e interpretar pictogramas",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        }
+      ]
+    },
+    {
+      "slug": "ciencias-naturales",
+      "nombre": "Ciencias Naturales",
+      "oas": [
+        {
+          "oaCodigo": "OA 1",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Reconocer y observar, por medio de la exploración, que los seres vivos crecen, responden a estímulos del",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 5",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Reconocer y comparar diversas plantas y animales de nuestro país, considerando las características",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 6",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Identificar y describir la ubicación y la función de los sentidos, proponiendo medidas para protegerlos",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 8",
+          "semestre": "S2",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Explorar y describir diferentes tipos de materiales en diversos objetos, clasificándolos según sus",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 9",
+          "semestre": "S2",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Observar y describir los cambios que se producen en los materiales al aplicarles fuerza, luz, calor y",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 11",
+          "semestre": "S2",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Describir y registrar el ciclo diario y las diferencias entre el día y la noche, a partir de la",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        }
+      ]
+    },
+    {
+      "slug": "historia",
+      "nombre": "Historia, Geografía y Ciencias Sociales",
+      "oas": [
+        {
+          "oaCodigo": "OA 2",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Secuenciar acontecimientos y actividades de la vida cotidiana, personal y familiar, utilizando",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 6",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Conocer expresiones culturales locales y nacionales (como comidas, flores y animales típicos, música y",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 9",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Identificar a Chile en mapas, incluyendo la Cordillera de los Andes, el océano Pacífico, la ciudad de",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 10",
+          "semestre": "S2",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Observar y describir paisajes de su entorno local, utilizando vocabulario geográfico adecuado (país",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 14",
+          "semestre": "S2",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Explicar y aplicar algunas normas para la buena convivencia y para la seguridad y el autocuidado en su",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 15",
+          "semestre": "S2",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Identificar la labor que cumplen, en beneficio de la comunidad, instituciones como la escuela, la",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        }
+      ]
+    }
+  ],
+  "2b": [
+    {
+      "slug": "lenguaje-y-comunicacion",
+      "nombre": "Lenguaje y Comunicación",
+      "oas": [
+        {
+          "oaCodigo": "OA 1",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Leer textos significativos que incluyan palabras con hiatos y diptongos, con grupos consonánticos y con",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 5",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Demostrar comprensión de las narraciones leídas",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 7",
+          "semestre": "S2",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Leer y comprender textos no literarios (cartas, notas, instrucciones y artículos informativos) para",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 17",
+          "semestre": "S2",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Escribir, revisar y editar sus textos para satisfacer un propósito y transmitir sus ideas con claridad",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        }
+      ]
+    },
+    {
+      "slug": "matematica",
+      "nombre": "Matemática",
+      "oas": [
+        {
+          "oaCodigo": "OA 2",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Leer números del 0 al 100 y representarlos en forma concreta, pictórica y simbólica",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 3",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Comparar y ordenar números del 0 al 100 de menor a mayor y viceversa, usando material concreto y monedas",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 5",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Componer y descomponer números del 0 a 100 de manera aditiva, en forma concreta, pictórica y simbólica",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 7",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Identificar las unidades y decenas en números del 0 al 100, representando las cantidades de acuerdo a su",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 9",
+          "semestre": "S1",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Demostrar que comprende la adición y la sustracción en el ámbito del 0 al 100",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 11",
+          "semestre": "S1",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Demostrar que comprende la multiplicación",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 12",
+          "semestre": "S1",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Crear, representar y continuar una variedad de patrones numéricos y completar los elementos faltantes",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 13",
+          "semestre": "S2",
+          "unidad": "Módulo 3",
+          "semanas": "Sem. 16–21",
+          "titulo": "Demostrar, explicar y registrar la igualdad y desigualdad en forma concreta y pictórica del 0 al 20",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 15",
+          "semestre": "S2",
+          "unidad": "Módulo 3",
+          "semanas": "Sem. 16–21",
+          "titulo": "Describir, comparar y construir figuras 2D (triángulos, cuadrados, rectángulos y círculos) con material",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 16",
+          "semestre": "S2",
+          "unidad": "Módulo 3",
+          "semanas": "Sem. 16–21",
+          "titulo": "Describir, comparar y construir figuras 3D (cubos, paralelepípedos, esferas y conos) con diversos",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 19",
+          "semestre": "S2",
+          "unidad": "Módulo 4",
+          "semanas": "Sem. 22–27",
+          "titulo": "Determinar la longitud de objetos, usando unidades de medidas no estandarizadas y unidades",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 20",
+          "semestre": "S2",
+          "unidad": "Módulo 4",
+          "semanas": "Sem. 22–27",
+          "titulo": "Recolectar y registrar datos para responder preguntas estadísticas sobre juegos con monedas y dados",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 22",
+          "semestre": "S2",
+          "unidad": "Módulo 4",
+          "semanas": "Sem. 22–27",
+          "titulo": "Construir, leer e interpretar pictogramas con escala y gráficos de barra simple",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        }
+      ]
+    },
+    {
+      "slug": "ciencias-naturales",
+      "nombre": "Ciencias Naturales",
+      "oas": [
+        {
+          "oaCodigo": "OA 3",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Observar y comparar las características de las etapas del ciclo de vida de distintos animales",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 5",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Observar e identificar algunos animales nativos que se encuentran en peligro de extinción, así como el",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 7",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Identificar la ubicación y explicar la función de algunas partes del cuerpo que son fundamentales para",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 8",
+          "semestre": "S1",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Explicar la importancia de la actividad física para el desarrollo de los músculos y el fortalecimiento",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 9",
+          "semestre": "S1",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Observar y describir, por medio de la investigación experimental, algunas características del agua, como",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 11",
+          "semestre": "S1",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Describir el ciclo del agua en la naturaleza, reconociendo que el agua es un recurso preciado y",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 12",
+          "semestre": "S2",
+          "unidad": "Módulo 3",
+          "semanas": "Sem. 16–21",
+          "titulo": "Reconocer y describir algunas características del tiempo atmosférico, como precipitaciones (lluvia",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 14",
+          "semestre": "S2",
+          "unidad": "Módulo 3",
+          "semanas": "Sem. 16–21",
+          "titulo": "Describir la relación de los cambios del tiempo atmosférico con las estaciones del año y sus efectos",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        }
+      ]
+    },
+    {
+      "slug": "historia",
+      "nombre": "Historia, Geografía y Ciencias Sociales",
+      "oas": [
+        {
+          "oaCodigo": "OA 1",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Describir los modos de vida de algunos pueblos originarios de Chile en el período precolombino",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 2",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Comparar el modo de vida y expresiones culturales de pueblos indígenas presentes en Chile actual (como",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 3",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Distinguir los diversos aportes a la sociedad chilena proveniente de los pueblos originarios (palabras",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 4",
+          "semestre": "S1",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Reconocer y dar ejemplos de la influencia y los aportes de inmigrantes de distintas naciones europeas",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 7",
+          "semestre": "S1",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Ubicar Chile, Santiago, la propia región y su capital en el globo terráqueo o en mapas, y describir la",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 8",
+          "semestre": "S1",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Clasificar y caracterizar algunos paisajes de Chile según su ubicación en la zona norte, centro y sur",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 14",
+          "semestre": "S2",
+          "unidad": "Módulo 3",
+          "semanas": "Sem. 16–21",
+          "titulo": "Conocer, proponer, aplicar y explicar la importancia de algunas normas necesarias para: cuidarse, cuidar",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 15",
+          "semestre": "S2",
+          "unidad": "Módulo 3",
+          "semanas": "Sem. 16–21",
+          "titulo": "Identificar la labor que cumplen en beneficio de la comunidad servicios como los medios de transporte y",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        }
+      ]
+    }
+  ],
+  "3b": [
+    {
+      "slug": "lenguaje-y-comunicacion",
+      "nombre": "Lenguaje y Comunicación",
+      "oas": [
+        {
+          "oaCodigo": "OA 4",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Profundizar su comprensión de las narraciones leídas",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 5",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Comprender poemas adecuados al nivel e interpretar el lenguaje figurado presente en ellos",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 6",
+          "semestre": "S2",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Leer independientemente y comprender textos no literarios (cartas, biografías, relatos históricos",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 17",
+          "semestre": "S2",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Escribir, revisar y editar sus textos para satisfacer un propósito y transmitir sus ideas con claridad",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        }
+      ]
+    },
+    {
+      "slug": "matematica",
+      "nombre": "Matemática",
+      "oas": [
+        {
+          "oaCodigo": "OA 2",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Leer números hasta 1 000 y representarlos en forma concreta, pictórica y simbólica",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 3",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Comparar y ordenar números naturales hasta 1 000, utilizando la recta numérica o la tabla posicional de",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 5",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Identificar y describir las unidades, decenas y centenas en números del 0 al 1 000, representando las",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 6",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Demostrar que comprenden la adición y la sustracción de números del 0 al 1 000",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 8",
+          "semestre": "S1",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Demostrar que comprenden las tablas de multiplicar hasta 10 de manera progresiva",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 9",
+          "semestre": "S1",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Demostrar que comprenden la división en el contexto de las tablas de hasta 10 · 10",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 10",
+          "semestre": "S1",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Resolver problemas rutinarios en contextos cotidianos, que incluyan dinero e involucren las cuatro",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 11",
+          "semestre": "S2",
+          "unidad": "Módulo 3",
+          "semanas": "Sem. 16–21",
+          "titulo": "Demostrar que comprenden las fracciones de uso común: 1 4 , 1 3 , 1 2 , 2",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 12",
+          "semestre": "S2",
+          "unidad": "Módulo 3",
+          "semanas": "Sem. 16–21",
+          "titulo": "Generar, describir y registrar patrones numéricos, usando una variedad de estrategias en tablas del 100",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 15",
+          "semestre": "S2",
+          "unidad": "Módulo 3",
+          "semanas": "Sem. 16–21",
+          "titulo": "Demostrar que comprenden la relación que existe entre figuras 3D y figuras 2D",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 21",
+          "semestre": "S2",
+          "unidad": "Módulo 4",
+          "semanas": "Sem. 22–27",
+          "titulo": "Demostrar que comprenden el perímetro de una figura regular e irregular",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 22",
+          "semestre": "S2",
+          "unidad": "Módulo 4",
+          "semanas": "Sem. 22–27",
+          "titulo": "Demostrar que comprende la medición del peso (g y kg)",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 25",
+          "semestre": "S2",
+          "unidad": "Módulo 4",
+          "semanas": "Sem. 22–27",
+          "titulo": "Construir, leer e interpretar pictogramas y gráficos de barra simple con escala, en base a información",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        }
+      ]
+    },
+    {
+      "slug": "ciencias-naturales",
+      "nombre": "Ciencias Naturales",
+      "oas": [
+        {
+          "oaCodigo": "OA 2",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Observar, registrar e identificar variadas plantas de nuestro país, incluyendo vegetales autóctonos y",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 4",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Describir la importancia de las plantas para los seres vivos, el ser humano y el medio ambiente (por",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 5",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Explicar la importancia de usar adecuadamente los recursos, proponiendo acciones y construyendo",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 6",
+          "semestre": "S1",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Clasificar los alimentos, distinguiendo sus efectos sobre la salud y proponer hábitos alimenticios",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 10",
+          "semestre": "S1",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Investigar experimentalmente y explicar las características del sonido; por ejemplo: viaja en todas las",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 11",
+          "semestre": "S2",
+          "unidad": "Módulo 3",
+          "semanas": "Sem. 16–21",
+          "titulo": "Describir las características de algunos de los componentes del Sistema Solar (Sol, planetas, lunas",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 12",
+          "semestre": "S2",
+          "unidad": "Módulo 3",
+          "semanas": "Sem. 16–21",
+          "titulo": "Explicar, por medio de modelos, los movimientos de rotación y traslación, considerando sus efectos en la",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        }
+      ]
+    },
+    {
+      "slug": "historia",
+      "nombre": "Historia, Geografía y Ciencias Sociales",
+      "oas": [
+        {
+          "oaCodigo": "OA 3",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Explicar, a través de ejemplos concretos, cómo diferentes culturas y pueblos (como griegos y romanos de",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 4",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Comparar modos de vida de la Antigüedad con el propio, considerando costumbres, trabajos y oficios",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 7",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Distinguir hemisferios, círculo del Ecuador, trópicos, polos, continentes y océanos del planeta en mapas",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 8",
+          "semestre": "S2",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Identificar y ubicar en mapas las principales zonas climáticas del mundo, y dar ejemplos de distintos",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 14",
+          "semestre": "S2",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Reconocer que los niños tienen derechos que les permiten recibir un cuidado especial por parte de la",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        }
+      ]
+    }
+  ],
+  "4b": [
+    {
+      "slug": "lenguaje-y-comunicacion",
+      "nombre": "Lenguaje y Comunicación",
+      "oas": [
+        {
+          "oaCodigo": "OA 4",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Profundizar su comprensión de las narraciones leídas",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 5",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Comprender poemas adecuados al nivel e interpretar el lenguaje figurado presente en ellos",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 6",
+          "semestre": "S2",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Leer y comprender textos no literarios (cartas, biografías, relatos históricos, instrucciones, libros y",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 17",
+          "semestre": "S2",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Escribir, revisar y editar sus textos para satisfacer un propósito y transmitir sus ideas con claridad",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        }
+      ]
+    },
+    {
+      "slug": "matematica",
+      "nombre": "Matemática",
+      "oas": [
+        {
+          "oaCodigo": "OA 1",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Representar y describir números del 0 al 10 000",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 3",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Demostrar que comprenden la adición y la sustracción de números hasta 1 000",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 5",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Demostrar que comprenden la multiplicación de números de tres dígitos por números de un dígito",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 6",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Demostrar que comprenden la división con dividendos de dos dígitos y divisores de un dígito",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 7",
+          "semestre": "S1",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Resolver problemas rutinarios y no rutinarios en contextos cotidianos, que incluyan dinero",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 8",
+          "semestre": "S1",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Demostrar que comprende las fracciones con denominadores 100, 12, 10, 8, 6, 5, 4, 3, 2",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 9",
+          "semestre": "S1",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Resolver adiciones y sustracciones de fracciones con igual denominador (denominadores 100, 12, 10, 8, 6",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 13",
+          "semestre": "S1",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Identificar y describir patrones numéricos en tablas que involucren una operación, de manera manual y/o",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 14",
+          "semestre": "S2",
+          "unidad": "Módulo 3",
+          "semanas": "Sem. 16–21",
+          "titulo": "Resolver ecuaciones e inecuaciones de un paso que involucren adiciones y sustracciones, comprobando los",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 17",
+          "semestre": "S2",
+          "unidad": "Módulo 3",
+          "semanas": "Sem. 16–21",
+          "titulo": "Demostrar que comprenden una línea de simetría",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 18",
+          "semestre": "S2",
+          "unidad": "Módulo 3",
+          "semanas": "Sem. 16–21",
+          "titulo": "Trasladar, rotar y reflejar figuras 2D",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 22",
+          "semestre": "S2",
+          "unidad": "Módulo 4",
+          "semanas": "Sem. 22–27",
+          "titulo": "Medir longitudes con unidades estandarizadas (m, cm) y realizar transformaciones entre estas unidades (m",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 23",
+          "semestre": "S2",
+          "unidad": "Módulo 4",
+          "semanas": "Sem. 22–27",
+          "titulo": "Demostrar que comprenden el concepto de área de un rectángulo y de un cuadrado",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 27",
+          "semestre": "S2",
+          "unidad": "Módulo 4",
+          "semanas": "Sem. 22–27",
+          "titulo": "Leer e interpretar pictogramas y gráficos de barra simple con escala y comunicar sus conclusiones",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        }
+      ]
+    },
+    {
+      "slug": "ciencias-naturales",
+      "nombre": "Ciencias Naturales",
+      "oas": [
+        {
+          "oaCodigo": "OA 1",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Reconocer, por medio de la exploración, que un ecosistema está compuesto por elementos vivos (animales",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 2",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Observar y comparar adaptaciones de plantas y animales para sobrevivir en los ecosistemas en relación",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 3",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Dar ejemplos de cadenas alimentarias, identificando la función de los organismos productores",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 6",
+          "semestre": "S1",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Explicar, con apoyo de modelos, el movimiento del cuerpo, considerando la acción coordinada de músculos",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 7",
+          "semestre": "S1",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Identificar estructuras del sistema nervioso y describir algunas de sus funciones, como",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 10",
+          "semestre": "S1",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Comparar los tres estados de la materia (sólido, líquido y gaseoso) en relación con criterios como la",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 15",
+          "semestre": "S2",
+          "unidad": "Módulo 3",
+          "semanas": "Sem. 16–21",
+          "titulo": "Describir por medio de modelos, que la Tierra tiene una estructura de capas (corteza, manto y núcleo)",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 16",
+          "semestre": "S2",
+          "unidad": "Módulo 3",
+          "semanas": "Sem. 16–21",
+          "titulo": "Explicar los cambios de la superficie de la Tierra a partir de la interacción de sus capas y los",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        }
+      ]
+    },
+    {
+      "slug": "historia",
+      "nombre": "Historia, Geografía y Ciencias Sociales",
+      "oas": [
+        {
+          "oaCodigo": "OA 4",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Analizar y comparar las principales características de las civilizaciones americanas (mayas, aztecas e",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 8",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Describir distintos paisajes del continente americano, considerando climas, ríos, población, idiomas",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 9",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Reconocer y ubicar los principales recursos naturales de América, considerando su distribución",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 10",
+          "semestre": "S2",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Comparar, mediante la observación en imágenes, mapas y otras fuentes, paisajes de su región con paisajes",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 11",
+          "semestre": "S2",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Distinguir algunos actores de la organización política y democrática de Chile, como Presidente",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 12",
+          "semestre": "S2",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Reconocer sus principales derechos en situaciones de la vida cotidiana, como el derecho a la educación",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        }
+      ]
+    }
+  ],
+  "5b": [
+    {
+      "slug": "matematica",
+      "nombre": "Matemática",
+      "oas": [
+        {
+          "oaCodigo": "OA 1",
+          "oaId": "mat-5b-oa1",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–4",
+          "titulo": "Números naturales hasta la centena de millón y valor posicional",
+          "nucleoExamen": true,
+          "estado": "listo"
+        },
+        {
+          "oaCodigo": "OA 3",
+          "oaId": "mat-5b-oa3",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 5–6",
+          "titulo": "Multiplicación de números naturales (2 dígitos por 2 dígitos)",
+          "nucleoExamen": true,
+          "estado": "listo"
+        },
+        {
+          "oaCodigo": "OA 4",
+          "oaId": "mat-5b-oa4",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 7–8",
+          "titulo": "División con dividendos de 3 dígitos y divisores de 1 dígito",
+          "nucleoExamen": true,
+          "estado": "listo"
+        },
+        {
+          "oaCodigo": "OA 6",
+          "oaId": "mat-5b-oa6",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 9–10",
+          "titulo": "Resolución de problemas con las cuatro operaciones",
+          "nucleoExamen": true,
+          "estado": "listo"
+        },
+        {
+          "oaCodigo": "OA 7",
+          "oaId": "oa7",
+          "semestre": "S1",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 11–15",
+          "titulo": "Fracciones propias, equivalentes y comparación",
+          "nucleoExamen": true,
+          "estado": "listo"
+        },
+        {
+          "oaCodigo": "OA 8",
+          "oaId": "oa8",
+          "semestre": "S1",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 11–15",
+          "titulo": "Fracciones impropias y números mixtos",
+          "nucleoExamen": false,
+          "estado": "listo"
+        },
+        {
+          "oaCodigo": "OA 10",
+          "oaId": "oa10",
+          "semestre": "S1",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 11–15",
+          "titulo": "De fracciones (denom. 2, 4, 5 y 10) a números decimales",
+          "nucleoExamen": true,
+          "estado": "listo"
+        },
+        {
+          "oaCodigo": "OA 11",
+          "oaId": "oa11",
+          "semestre": "S1",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 11–15",
+          "titulo": "Comparar y ordenar decimales hasta la milésima",
+          "nucleoExamen": true,
+          "estado": "listo"
+        },
+        {
+          "oaCodigo": "OA 13",
+          "oaId": "oa13",
+          "semestre": "S1",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 11–15",
+          "titulo": "Problemas con sumas y restas de fracciones y decimales",
+          "nucleoExamen": true,
+          "estado": "listo"
+        },
+        {
+          "oaCodigo": "OA 14",
+          "semestre": "S2",
+          "unidad": "Módulo 3",
+          "semanas": "Sem. 16–17",
+          "titulo": "Patrones y reglas en sucesiones numéricas",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 15",
+          "semestre": "S2",
+          "unidad": "Módulo 3",
+          "semanas": "Sem. 18–19",
+          "titulo": "Ecuaciones e inecuaciones de un paso",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 17",
+          "semestre": "S2",
+          "unidad": "Módulo 3",
+          "semanas": "Sem. 20–21",
+          "titulo": "Figuras 2D y 3D: aristas, caras, paralelas y perpendiculares",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 18",
+          "semestre": "S2",
+          "unidad": "Módulo 3",
+          "semanas": "Sem. 22",
+          "titulo": "Congruencia y transformaciones isométricas",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 19",
+          "semestre": "S2",
+          "unidad": "Módulo 4",
+          "semanas": "Sem. 23",
+          "titulo": "Medición y conversión de longitudes (mm, cm, m, km)",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 22",
+          "semestre": "S2",
+          "unidad": "Módulo 4",
+          "semanas": "Sem. 24–25",
+          "titulo": "Áreas de triángulos, paralelogramos y trapecios",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 23",
+          "semestre": "S2",
+          "unidad": "Módulo 4",
+          "semanas": "Sem. 26",
+          "titulo": "Promedio aritmético de datos e interpretación",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 24 y 26",
+          "semestre": "S2",
+          "unidad": "Módulo 4",
+          "semanas": "Sem. 27",
+          "titulo": "Probabilidad de eventos, tablas y gráficos de barras/líneas",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        }
+      ]
+    },
+    {
+      "slug": "lenguaje-y-comunicacion",
+      "nombre": "Lenguaje y Comunicación",
+      "oas": [
+        {
+          "oaCodigo": "OA 3",
+          "oaId": "len-5b-oa3",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–4",
+          "titulo": "Comprensión de narraciones: personajes, ambiente y conflicto",
+          "nucleoExamen": false,
+          "estado": "listo"
+        },
+        {
+          "oaCodigo": "OA 4",
+          "oaId": "len-5b-oa4",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 5–7",
+          "titulo": "Análisis profundo de narraciones y lenguaje figurado",
+          "nucleoExamen": true,
+          "estado": "listo"
+        },
+        {
+          "oaCodigo": "OA 6",
+          "oaId": "len-5b-oa6",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 8–10",
+          "titulo": "Lectura de textos informativos: idea principal, hechos y opiniones",
+          "nucleoExamen": true,
+          "estado": "listo"
+        },
+        {
+          "oaCodigo": "OA 5",
+          "oaId": "len-5b-oa5",
+          "semestre": "S1",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 11–15",
+          "titulo": "Comprensión de poemas: verso, estrofa, rima y figuras literarias",
+          "nucleoExamen": true,
+          "estado": "listo"
+        },
+        {
+          "oaCodigo": "OA 7",
+          "semestre": "S2",
+          "unidad": "Módulo 3",
+          "semanas": "Sem. 16–20",
+          "titulo": "Evaluación crítica de información en diversos textos y fuentes",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 14",
+          "semestre": "S2",
+          "unidad": "Módulo 3",
+          "semanas": "Sem. 21–23",
+          "titulo": "Escritura creativa de narraciones con estructura y conectores",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 15",
+          "semestre": "S2",
+          "unidad": "Módulo 4",
+          "semanas": "Sem. 24–27",
+          "titulo": "Escritura de artículos informativos organizados por subtemas",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        }
+      ]
+    },
+    {
+      "slug": "ciencias-naturales",
+      "nombre": "Ciencias Naturales",
+      "oas": [
+        {
+          "oaCodigo": "OA 12",
+          "oaId": "cie-5b-oa12",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–4",
+          "titulo": "La hidrósfera: distribución del agua dulce y salada en la Tierra",
+          "nucleoExamen": true,
+          "estado": "listo"
+        },
+        {
+          "oaCodigo": "OA 14",
+          "oaId": "cie-5b-oa14",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 5–8",
+          "titulo": "Actividad humana y cuidado de las reservas de agua",
+          "nucleoExamen": true,
+          "estado": "listo"
+        },
+        {
+          "oaCodigo": "OA 1",
+          "oaId": "cie-5b-oa1",
+          "semestre": "S1",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 9–12",
+          "titulo": "Organización de los seres vivos: célula, tejidos, órganos y sistemas",
+          "nucleoExamen": true,
+          "estado": "listo"
+        },
+        {
+          "oaCodigo": "OA 5",
+          "oaId": "cie-5b-oa5",
+          "semestre": "S1",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 13–15",
+          "titulo": "Alimentación saludable, nutrientes y pirámide alimentaria",
+          "nucleoExamen": true,
+          "estado": "listo"
+        },
+        {
+          "oaCodigo": "OA 6",
+          "semestre": "S2",
+          "unidad": "Módulo 3",
+          "semanas": "Sem. 16–19",
+          "titulo": "Efectos nocivos del cigarrillo en el sistema respiratorio y circulatorio",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 7",
+          "semestre": "S2",
+          "unidad": "Módulo 3",
+          "semanas": "Sem. 20–23",
+          "titulo": "Microorganismos beneficiosos y dañinos (bacterias, hongos y virus)",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 10",
+          "semestre": "S2",
+          "unidad": "Módulo 4",
+          "semanas": "Sem. 24–27",
+          "titulo": "Electricidad, circuitos eléctricos simples, conductores y aislantes",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        }
+      ]
+    },
+    {
+      "slug": "historia",
+      "nombre": "Historia, Geografía y Ciencias Sociales",
+      "oas": [
+        {
+          "oaCodigo": "OA 9",
+          "oaId": "his-5b-oa9",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–4",
+          "titulo": "Las cinco grandes zonas naturales de Chile y su relieve",
+          "nucleoExamen": true,
+          "estado": "listo"
+        },
+        {
+          "oaCodigo": "OA 10",
+          "oaId": "his-5b-oa10",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 5–8",
+          "titulo": "Recursos naturales de Chile y desarrollo sustentable",
+          "nucleoExamen": true,
+          "estado": "listo"
+        },
+        {
+          "oaCodigo": "OA 2",
+          "oaId": "his-5b-oa2",
+          "semestre": "S1",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 9–12",
+          "titulo": "Proceso de conquista de América y Chile",
+          "nucleoExamen": true,
+          "estado": "listo"
+        },
+        {
+          "oaCodigo": "OA 3",
+          "oaId": "his-5b-oa3",
+          "semestre": "S1",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 13–15",
+          "titulo": "Impacto y consecuencias de la conquista para indígenas y europeos",
+          "nucleoExamen": true,
+          "estado": "listo"
+        },
+        {
+          "oaCodigo": "OA 6",
+          "semestre": "S2",
+          "unidad": "Módulo 3",
+          "semanas": "Sem. 16–19",
+          "titulo": "La Colonia en América y Chile: economía, sociedad y mestizaje",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 7",
+          "semestre": "S2",
+          "unidad": "Módulo 3",
+          "semanas": "Sem. 20–22",
+          "titulo": "Relaciones fronterizas, Parlamento y vida cotidiana colonial",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 13",
+          "semestre": "S2",
+          "unidad": "Módulo 4",
+          "semanas": "Sem. 23–25",
+          "titulo": "Derechos de las personas e instituciones que los resguardan",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 14",
+          "semestre": "S2",
+          "unidad": "Módulo 4",
+          "semanas": "Sem. 26–27",
+          "titulo": "Derechos, deberes ciudadanos y participación en comunidad",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        }
+      ]
+    },
+    {
+      "slug": "ingles",
+      "nombre": "Inglés",
+      "oas": [
+        {
+          "oaCodigo": "OA 1",
+          "oaId": "ing-5b-oa1",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–4",
+          "titulo": "Traveling: medios de transporte, lugares y by / on foot",
+          "nucleoExamen": true,
+          "estado": "listo"
+        },
+        {
+          "oaCodigo": "OA 12",
+          "oaId": "ing-5b-oa12",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 5–7",
+          "titulo": "Describing places: There is / There are (singular y plural)",
+          "nucleoExamen": true,
+          "estado": "listo"
+        },
+        {
+          "oaCodigo": "OA 5",
+          "oaId": "ing-5b-oa5",
+          "semestre": "S1",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–11",
+          "titulo": "The Place Where I Live: partes de la casa y preposiciones",
+          "nucleoExamen": true,
+          "estado": "listo"
+        },
+        {
+          "oaCodigo": "OA 13",
+          "oaId": "ing-5b-oa13",
+          "semestre": "S1",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 12–15",
+          "titulo": "Daily routines and neighborhood: presente simple y rutinas",
+          "nucleoExamen": true,
+          "estado": "listo"
+        },
+        {
+          "oaCodigo": "OA 6",
+          "semestre": "S2",
+          "unidad": "Módulo 3",
+          "semanas": "Sem. 16–19",
+          "titulo": "What We Eat: vocabulario de alimentos, likes / dislikes",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 14",
+          "semestre": "S2",
+          "unidad": "Módulo 3",
+          "semanas": "Sem. 20–22",
+          "titulo": "Healthy habits: countable / uncountable y some / any",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 7",
+          "semestre": "S2",
+          "unidad": "Módulo 4",
+          "semanas": "Sem. 23–25",
+          "titulo": "What's the Weather Like?: clima, estaciones y vestimenta",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 15",
+          "semestre": "S2",
+          "unidad": "Módulo 4",
+          "semanas": "Sem. 26–27",
+          "titulo": "Reading & Writing Review: comprensión lectora Examen Libre",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        }
+      ]
+    }
+  ],
+  "6b": [
+    {
+      "slug": "lenguaje-y-comunicacion",
+      "nombre": "Lenguaje y Comunicación",
+      "oas": [
+        {
+          "oaCodigo": "OA 4",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Analizar aspectos relevantes de las narraciones leídas para profundizar su comprensión",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 5",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Analizar aspectos relevantes de diversos poemas para profundizar su comprensión",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 6",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Leer y comprender textos no literarios (cartas, biografías, relatos históricos, libros y artículos",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 7",
+          "semestre": "S2",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Evaluar críticamente la información presente en textos de diversa procedencia",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 14",
+          "semestre": "S2",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Escribir creativamente narraciones (relatos de experiencias personales, noticias, cuentos, etc.) que",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 15",
+          "semestre": "S2",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Escribir artículos informativos para comunicar información sobre un tema",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        }
+      ]
+    },
+    {
+      "slug": "matematica",
+      "nombre": "Matemática",
+      "oas": [
+        {
+          "oaCodigo": "OA 2",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Realizar cálculos que involucren las cuatro operaciones en el contexto de la resolución de problemas",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 3",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Demostrar que comprenden el concepto de razón de manera concreta, pictórica y simbólica, en forma manual",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 4",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Demostrar que comprenden el concepto de porcentaje de manera concreta, pictórica y simbólica, de forma",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 5",
+          "semestre": "S1",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Demostrar que comprenden las fracciones y los números mixtos",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 8",
+          "semestre": "S1",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Resolver problemas rutinarios y no rutinarios que involucren adiciones y sustracciones de fracciones",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 11",
+          "semestre": "S1",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Resolver ecuaciones de primer grado con una incógnita, utilizando estrategias como",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 16",
+          "semestre": "S2",
+          "unidad": "Módulo 3",
+          "semanas": "Sem. 16–21",
+          "titulo": "Identificar los ángulos que se forman entre dos rectas que se cortan (pares de ángulos opuestos por el",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 18",
+          "semestre": "S2",
+          "unidad": "Módulo 3",
+          "semanas": "Sem. 16–21",
+          "titulo": "Calcular la superficie de cubos y paralelepípedos expresando el resultado en 𝑐𝑚2 𝑦 𝑚2",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 19",
+          "semestre": "S2",
+          "unidad": "Módulo 3",
+          "semanas": "Sem. 16–21",
+          "titulo": "Calcular el volumen de cubos y paralelepípedos, expresando el resultado en 𝑚𝑚3, 𝑐𝑚3 𝑦 𝑚3",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 23",
+          "semestre": "S2",
+          "unidad": "Módulo 4",
+          "semanas": "Sem. 22–27",
+          "titulo": "Conjeturar acerca de la tendencia de resultados obtenidos en repeticiones de un mismo experimento con",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 24",
+          "semestre": "S2",
+          "unidad": "Módulo 4",
+          "semanas": "Sem. 22–27",
+          "titulo": "Leer e interpretar gráficos de barra doble y circulares y comunicar sus conclusiones",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        }
+      ]
+    },
+    {
+      "slug": "ciencias-naturales",
+      "nombre": "Ciencias Naturales",
+      "oas": [
+        {
+          "oaCodigo": "OA 1",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Explicar, a partir de una investigación experimental, los requerimientos de agua, dióxido de carbono y",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 2",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Representar, por medio de modelos, la transferencia de energía y materia desde los organismos",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 5",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Describir y comparar los cambios que se producen en la pubertad en mujeres y hombres, reconociéndola",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 6",
+          "semestre": "S1",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Reconocer los beneficios de realizar actividad física en forma regular y de cuidar la higiene corporal",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 8",
+          "semestre": "S1",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Explicar que la energía es necesaria para que los objetos cambien y los seres vivos realicen sus",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 11",
+          "semestre": "S1",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Clasificar los recursos naturales energéticos en no renovables y renovables y proponer medidas para el",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 13",
+          "semestre": "S2",
+          "unidad": "Módulo 3",
+          "semanas": "Sem. 16–21",
+          "titulo": "Demostrar, mediante la investigación experimental, los cambios de estado de la materia, como fusión",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 16",
+          "semestre": "S2",
+          "unidad": "Módulo 3",
+          "semanas": "Sem. 16–21",
+          "titulo": "Describir las características de las capas de la Tierra (atmósfera, litósfera e hidrósfera) que",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 18",
+          "semestre": "S2",
+          "unidad": "Módulo 3",
+          "semanas": "Sem. 16–21",
+          "titulo": "Explicar las consecuencias de la erosión sobre la superficie de la Tierra, identificando los agentes que",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        }
+      ]
+    },
+    {
+      "slug": "historia",
+      "nombre": "Historia, Geografía y Ciencias Sociales",
+      "oas": [
+        {
+          "oaCodigo": "OA 1",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Explicar los múltiples antecedentes de la independencia de las colonias americanas y reconocer que la",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 2",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Explicar el desarrollo del proceso de independencia de Chile, considerando actores y bandos que se",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 3",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Describir algunos hitos y procesos de la organización de la república, incluyendo las dificultades y los",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 5",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Describir cómo se conformó el territorio de Chile durante el siglo XIX, considerando colonizaciones",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 7",
+          "semestre": "S1",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Explicar y dar ejemplos de la progresiva democratización de la sociedad durante el siglo XX",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 8",
+          "semestre": "S1",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Comparar diferentes visiones sobre el quiebre de la democracia en Chile, el régimen o dictadura militar",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 9",
+          "semestre": "S1",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Explicar y dar ejemplos de aspectos que se mantienen y aspectos que han cambiado o se han desarrollado",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 11",
+          "semestre": "S2",
+          "unidad": "Módulo 3",
+          "semanas": "Sem. 16–21",
+          "titulo": "Caracterizar geográficamente las regiones político- administrativas del país, destacando los rasgos",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 12",
+          "semestre": "S2",
+          "unidad": "Módulo 3",
+          "semanas": "Sem. 16–21",
+          "titulo": "Comparar diversos ambientes naturales en Chile (desértico, altiplánico, costero, mediterráneo, andino",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 15",
+          "semestre": "S2",
+          "unidad": "Módulo 3",
+          "semanas": "Sem. 16–21",
+          "titulo": "Explicar algunos elementos fundamentales de la organización democrática de Chile, incluyendo",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 16",
+          "semestre": "S2",
+          "unidad": "Módulo 4",
+          "semanas": "Sem. 22–27",
+          "titulo": "Reconocer que la Constitución Política de Chile establece la organización política del país y garantiza",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 17",
+          "semestre": "S2",
+          "unidad": "Módulo 4",
+          "semanas": "Sem. 22–27",
+          "titulo": "Comprender que todas las personas tienen derechos que deben ser respetados por los pares, la comunidad y",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 18",
+          "semestre": "S2",
+          "unidad": "Módulo 4",
+          "semanas": "Sem. 22–27",
+          "titulo": "Explicar que los derechos generan deberes y responsabilidades en las personas e instituciones, y lo",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        }
+      ]
+    },
+    {
+      "slug": "ingles",
+      "nombre": "Inglés",
+      "oas": [
+        {
+          "oaCodigo": "OA 5",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Leer y demostrar comprensión de textos adaptados y auténticos simples, no literarios, que contengan",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 6",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Leer comprensivamente textos no literarios, como notas, postales, invitaciones, tarjetas de saludo",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 8",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Reaccionar a los textos leídos, expresando opiniones y sentimientos o haciendo conexiones con",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 14",
+          "semestre": "S2",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Escribir, de acuerdo a un modelo y con apoyo de lenguaje visual, textos no literarios (como email",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 15",
+          "semestre": "S2",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Escribir para realizar las siguientes funciones",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        }
+      ]
+    }
+  ],
+  "7b": [
+    {
+      "slug": "lengua-y-literatura",
+      "nombre": "Lengua y Literatura",
+      "oas": [
+        {
+          "oaCodigo": "OA 3",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Analizar las narraciones leídas para enriquecer su comprensión, considerando, cuando sea pertinente",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 4",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Analizar los poemas leídos para enriquecer su comprensión, considerando, cuando sea pertinente",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 9",
+          "semestre": "S2",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Analizar y evaluar textos de los medios de comunicación, como noticias, reportajes, cartas al director",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 15",
+          "semestre": "S2",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Planificar, escribir, revisar, reescribir y editar sus textos en función del contexto, el destinatario y",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        }
+      ]
+    },
+    {
+      "slug": "matematica",
+      "nombre": "Matemática",
+      "oas": [
+        {
+          "oaCodigo": "OA 1",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Mostrar que comprenden la adición y la sustracción de números enteros",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 3",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Resolver problemas que involucren la multiplicación y la división de fracciones y de decimales positivos",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 4",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Mostrar que comprenden el concepto de porcentaje",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 6",
+          "semestre": "S1",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Utilizar el lenguaje algebraico para generalizar relaciones entre números, para establecer y formular",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 8",
+          "semestre": "S1",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Mostrar que comprenden las proporciones directas e inversas",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 11",
+          "semestre": "S1",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Mostrar que comprenden el círculo",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 14",
+          "semestre": "S2",
+          "unidad": "Módulo 3",
+          "semanas": "Sem. 16–21",
+          "titulo": "Identificar puntos en el plano cartesiano, usando pares ordenados y vectores de forma concreta (juegos)",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 16",
+          "semestre": "S2",
+          "unidad": "Módulo 3",
+          "semanas": "Sem. 16–21",
+          "titulo": "Representar datos obtenidos en una muestra mediante tablas de frecuencias absolutas y relativas",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 18",
+          "semestre": "S2",
+          "unidad": "Módulo 3",
+          "semanas": "Sem. 16–21",
+          "titulo": "Explicar las probabilidades de eventos obtenidos por medio de experimentos de manera manual y/o con",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        }
+      ]
+    },
+    {
+      "slug": "ciencias-naturales",
+      "nombre": "Ciencias Naturales",
+      "oas": [
+        {
+          "oaCodigo": "OA 1",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Explicar los aspectos biológicos, afectivos y sociales que se integran en la sexualidad, considerando",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 2",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Explicar la formación de un nuevo individuo, considerando",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 5",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Comparar, usando modelos, microorganismos como virus, bacterias y hongos, en relación con",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 7",
+          "semestre": "S1",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Planificar y conducir una investigación experimental para proveer evidencias que expliquen los efectos",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 9",
+          "semestre": "S1",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Explicar, con el modelo de la tectónica de placas, los patrones de distribución de la actividad",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 13",
+          "semestre": "S2",
+          "unidad": "Módulo 3",
+          "semanas": "Sem. 16–21",
+          "titulo": "Investigar experimentalmente y explicar el comportamiento de gases ideales en situaciones cotidianas",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 14",
+          "semestre": "S2",
+          "unidad": "Módulo 3",
+          "semanas": "Sem. 16–21",
+          "titulo": "Investigar experimentalmente y explicar la clasificación de la materia en sustancias puras y mezclas",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        }
+      ]
+    },
+    {
+      "slug": "historia",
+      "nombre": "Historia, Geografía y Ciencias Sociales",
+      "oas": [
+        {
+          "oaCodigo": "OA 2",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Explicar que el surgimiento de la agricultura, la domesticación",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 3",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Explicar que, en las primeras civilizaciones, la formación de estados organizados y el ejercicio del",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 6",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Analizar las principales características de la democracia en Atenas, considerando el contraste con otras",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 7",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Relacionar las principales características de la civilización romana (derecho, organización burocrática",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 9",
+          "semestre": "S1",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Explicar que la civilización europea se conforma a partir de la fragmentación de la unidad imperial de",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 12",
+          "semestre": "S1",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Analizar las transformaciones que se producen en Europa a partir del siglo XII, considerando el",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 13",
+          "semestre": "S1",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Identificar las principales características de las civilizaciones maya y azteca, considerando las",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 16",
+          "semestre": "S2",
+          "unidad": "Módulo 3",
+          "semanas": "Sem. 16–21",
+          "titulo": "Reconocer en expresiones culturales latinoamericanas del presente la confluencia del legado de múltiples",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 18",
+          "semestre": "S2",
+          "unidad": "Módulo 3",
+          "semanas": "Sem. 16–21",
+          "titulo": "Comparar los conceptos de ciudadanía, democracia, derecho, república, municipio y gremio del mundo",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 19",
+          "semestre": "S2",
+          "unidad": "Módulo 3",
+          "semanas": "Sem. 16–21",
+          "titulo": "Reconocer el valor de la diversidad como una forma de enriquecer culturalmente a las sociedades",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 20",
+          "semestre": "S2",
+          "unidad": "Módulo 4",
+          "semanas": "Sem. 22–27",
+          "titulo": "Reconocer distintas formas de convivencia y conflicto entre culturas en las civilizaciones estudiadas, y",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 21",
+          "semestre": "S2",
+          "unidad": "Módulo 4",
+          "semanas": "Sem. 22–27",
+          "titulo": "Reconocer procesos de adaptación y transformación que se derivan de la relación entre el ser humano y el",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 22",
+          "semestre": "S2",
+          "unidad": "Módulo 4",
+          "semanas": "Sem. 22–27",
+          "titulo": "Reconocer y explicar formas en que la acción humana genera impactos en el medio y formas en las que el",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        }
+      ]
+    },
+    {
+      "slug": "ingles",
+      "nombre": "Inglés",
+      "oas": [
+        {
+          "oaCodigo": "OA 9",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Demostrar comprensión de ideas generales e información explícita en textos adaptados y auténticos",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 10",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Demostrar comprensión de textos no literarios (como descripciones, instrucciones, procedimientos, avisos",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 13",
+          "semestre": "S2",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Escribir historias e información relevante, usando recursos multimodales que refuercen el mensaje en",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 16",
+          "semestre": "S2",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Demostrar conocimiento y uso del lenguaje en sus textos escritos por medio de las siguientes funciones",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        }
+      ]
+    }
+  ],
+  "8b": [
+    {
+      "slug": "lengua-y-literatura",
+      "nombre": "Lengua y Literatura",
+      "oas": [
+        {
+          "oaCodigo": "OA 3",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Analizar las narraciones leídas para enriquecer su comprensión, considerando, cuando sea pertinente",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 4",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Analizar los poemas leídos para enriquecer su comprensión, considerando, cuando sea pertinente",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 8",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Formular una interpretación de los textos literarios leídos o vistos, que sea coherente con su análisis",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 9",
+          "semestre": "S2",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Analizar y evaluar textos con finalidad argumentativa como columnas de opinión, cartas y discursos",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 10",
+          "semestre": "S2",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Analizar y evaluar textos de los medios de comunicación, como noticias, reportajes, cartas al director",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 16",
+          "semestre": "S2",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Planificar, escribir, revisar, reescribir y editar sus textos en función del contexto, el destinatario y",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        }
+      ]
+    },
+    {
+      "slug": "matematica",
+      "nombre": "Matemática",
+      "oas": [
+        {
+          "oaCodigo": "OA 1",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Mostrar que comprenden la multiplicación y la división de números enteros",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 2",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Utilizar las operaciones de multiplicación y división con los números racionales en el contexto de la",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 3",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Explicar la multiplicación y la división de potencias de base natural y exponente natural hasta 3, de",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 4",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Mostrar que comprenden las raíces cuadradas de números naturales",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 8",
+          "semestre": "S1",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Modelar situaciones de la vida diaria y de otras asignaturas, usando ecuaciones lineales de la forma",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 10",
+          "semestre": "S1",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Mostrar que comprenden la función afín",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 12",
+          "semestre": "S1",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Explicar, de manera concreta, pictórica y simbólica, la validez del teorema de Pitágoras y aplicar a la",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 13",
+          "semestre": "S2",
+          "unidad": "Módulo 3",
+          "semanas": "Sem. 16–21",
+          "titulo": "Describir la posición y el movimiento (traslaciones, rotaciones y reflexiones) de figuras 2D, de manera",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 15",
+          "semestre": "S2",
+          "unidad": "Módulo 3",
+          "semanas": "Sem. 16–21",
+          "titulo": "Mostrar que comprenden las medidas de posición, percentiles y cuartiles",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 16",
+          "semestre": "S2",
+          "unidad": "Módulo 3",
+          "semanas": "Sem. 16–21",
+          "titulo": "Evaluar la forma en que los datos están presentados",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        }
+      ]
+    },
+    {
+      "slug": "ciencias-naturales",
+      "nombre": "Ciencias Naturales",
+      "oas": [
+        {
+          "oaCodigo": "OA 2",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Desarrollar modelos que expliquen la relación entre la función de una célula y sus partes, considerando",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 4",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Crear modelos que expliquen que las plantas tienen estructuras especializadas para responder a estímulos",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 5",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Explicar, basándose en evidencias, la interacción de sistemas del cuerpo humano organizados por",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 7",
+          "semestre": "S1",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Analizar y evaluar, basados en evidencias los factores que contribuyen a mantener un cuerpo saludable",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 10",
+          "semestre": "S1",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Analizar un circuito eléctrico domiciliario y comparar experimentalmente los circuitos eléctricos, en",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 11",
+          "semestre": "S1",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Desarrollar modelos e investigaciones experimentales que expliquen el calor como un proceso de",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 12",
+          "semestre": "S2",
+          "unidad": "Módulo 3",
+          "semanas": "Sem. 16–21",
+          "titulo": "Investigar y analizar cómo ha evolucionado el conocimiento de la constitución de la materia",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 14",
+          "semestre": "S2",
+          "unidad": "Módulo 3",
+          "semanas": "Sem. 16–21",
+          "titulo": "Usar la tabla periódica como un modelo para predecir",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        }
+      ]
+    },
+    {
+      "slug": "historia",
+      "nombre": "Historia, Geografía y Ciencias Sociales",
+      "oas": [
+        {
+          "oaCodigo": "OA 2",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Comparar la sociedad medieval y moderna, considerando los cambios que implicó la ruptura de la unidad",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 3",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Caracterizar el Estado moderno considerando sus principales rasgos, como la concentración del poder en",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 4",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Caracterizar la economía mercantilista del siglo XVI, considerando fenómenos económicos como la",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 7",
+          "semestre": "S1",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Analizar y evaluar el impacto de la conquista de América en la cultura europea, considerando la",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 11",
+          "semestre": "S1",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Analizar el proceso de formación de la sociedad colonial americana considerando elementos como la",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 12",
+          "semestre": "S1",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Analizar y evaluar las formas de convivencia y los tipos de conflicto que surgen entre españoles",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 14",
+          "semestre": "S2",
+          "unidad": "Módulo 3",
+          "semanas": "Sem. 16–21",
+          "titulo": "Caracterizar la Ilustración como corriente de pensamiento basada en la razón, considerando sus",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 16",
+          "semestre": "S2",
+          "unidad": "Módulo 3",
+          "semanas": "Sem. 16–21",
+          "titulo": "Explicar la independencia de las colonias hispanoamericanas como un proceso",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 18",
+          "semestre": "S2",
+          "unidad": "Módulo 3",
+          "semanas": "Sem. 16–21",
+          "titulo": "Explicar el concepto de Derechos del Hombre y del Ciudadano difundido en el marco de la Ilustración y la",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 20",
+          "semestre": "S2",
+          "unidad": "Módulo 4",
+          "semanas": "Sem. 22–27",
+          "titulo": "Explicar los criterios que definen a una región, considerando factores físicos y humanos que la",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 21",
+          "semestre": "S2",
+          "unidad": "Módulo 4",
+          "semanas": "Sem. 22–27",
+          "titulo": "Analizar y evaluar problemáticas asociadas a la región en Chile -como los grados de conexión y de",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 22",
+          "semestre": "S2",
+          "unidad": "Módulo 4",
+          "semanas": "Sem. 22–27",
+          "titulo": "Aplicar el concepto de desarrollo para analizar diversos aspectos de las regiones en Chile, considerando",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        }
+      ]
+    },
+    {
+      "slug": "ingles",
+      "nombre": "Inglés",
+      "oas": [
+        {
+          "oaCodigo": "OA 9",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Demostrar comprensión de ideas generales e información explícita en textos adaptados y auténticos",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 10",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Demostrar comprensión de textos no literarios (como descripciones, artículos de revista, instrucciones",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 13",
+          "semestre": "S2",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Escribir historias e información relevante, usando recursos multimodales que refuercen el mensaje en",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 16",
+          "semestre": "S2",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Demostrar conocimiento y uso del lenguaje en sus textos escritos por medio de las siguientes funciones",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        }
+      ]
+    }
+  ],
+  "1m": [
+    {
+      "slug": "lengua-y-literatura",
+      "nombre": "Lengua y Literatura",
+      "oas": [
+        {
+          "oaCodigo": "OA 03",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Analizar las narraciones leídas para enriquecer su comprensión, considerando, cuando sea pertinente",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 05",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Analizar los textos dramáticos leídos o vistos, para enriquecer su comprensión, considerando, cuando sea",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 8",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Formular una interpretación de los textos literarios leídos o vistos, que sea coherente con su análisis",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 09",
+          "semestre": "S2",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Analizar y evaluar textos con finalidad argumentativa, como columnas de opinión, cartas, discursos y",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 10",
+          "semestre": "S2",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Analizar y evaluar textos de los medios de comunicación como noticias, reportajes, cartas al director",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 14",
+          "semestre": "S2",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Escribir, con el propósito de persuadir, textos de diversos géneros, en particular ensayos sobre los",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        }
+      ]
+    },
+    {
+      "slug": "matematica",
+      "nombre": "Matemática",
+      "oas": [
+        {
+          "oaCodigo": "OA 1",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Calcular operaciones con números racionales en forma simbólica",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 2",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Mostrar que comprenden las potencias de base racional y exponente entero",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 3",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Desarrollar los productos notables de manera concreta, pictórica y simbólica",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 4",
+          "semestre": "S1",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Resolver sistemas de ecuaciones lineales (2x2) relacionados con problemas de la vida diaria y de otras",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 8",
+          "semestre": "S1",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Mostrar que comprenden el concepto de homotecia",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 10",
+          "semestre": "S2",
+          "unidad": "Módulo 3",
+          "semanas": "Sem. 16–21",
+          "titulo": "Aplicar propiedades de semejanza y de proporcionalidad a modelos a escala y otras situaciones de la vida",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 14",
+          "semestre": "S2",
+          "unidad": "Módulo 3",
+          "semanas": "Sem. 16–21",
+          "titulo": "Desarrollar las reglas de las probabilidades, la regla aditiva, la regla multiplicativa y la combinación",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        }
+      ]
+    },
+    {
+      "slug": "ciencias-naturales",
+      "nombre": "Ciencias Naturales",
+      "oas": [
+        {
+          "oaCodigo": "OA 2",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Analizar e interpretar datos para proveer de evidencias que apoyen que la diversidad de organismos es el",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 4",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Investigar y explicar cómo se organizan e interactúan los seres vivos en diversos ecosistemas, a partir",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 6",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Desarrollar modelos que expliquen",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 8",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Explicar y evaluar los efectos de acciones humanas (conservación ambiental, cultivos, forestación y",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 10",
+          "semestre": "S1",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Explicar fenómenos del sonido perceptibles por las personas, como el eco, la resonancia y el efecto",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 11",
+          "semestre": "S1",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Explicar fenómenos luminosos, como la reflexión, la refracción, la interferencia y el efecto Doppler",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 14",
+          "semestre": "S1",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Crear modelos que expliquen los fenómenos astronómicos del sistema solar relacionados con",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 16",
+          "semestre": "S2",
+          "unidad": "Módulo 3",
+          "semanas": "Sem. 16–21",
+          "titulo": "Investigar y explicar sobre la investigación astronómica en Chile y el resto del mundo, considerando",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 17",
+          "semestre": "S2",
+          "unidad": "Módulo 3",
+          "semanas": "Sem. 16–21",
+          "titulo": "Investigar experimentalmente y explicar, usando evidencias, que la fermentación, la combustión provocada",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 20",
+          "semestre": "S2",
+          "unidad": "Módulo 3",
+          "semanas": "Sem. 16–21",
+          "titulo": "Establecer relaciones cuantitativas entre reactantes y productos en reacciones químicas (estequiometría)",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        }
+      ]
+    },
+    {
+      "slug": "historia",
+      "nombre": "Historia, Geografía y Ciencias Sociales",
+      "oas": [
+        {
+          "oaCodigo": "OA 01",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Explicar las ideas republicanas y liberales y su relación con las transformaciones políticas y",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 03",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Analizar cómo durante el siglo XIX la geografía política de América Latina y de Europa se reorganizó con",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 07",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Analizar el impacto de la Primera Guerra Mundial en la sociedad civil, considerando la movilización",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 08",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Analizar el período de formación de la República de Chile como un proceso que implicó el enfrentamiento",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 10",
+          "semestre": "S1",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Explicar que Chile durante el siglo XIX se insertó en los procesos de industrialización del mundo",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 12",
+          "semestre": "S1",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Describir los procesos de exploración y reconocimiento del territorio que impulsó el Estado para",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 14",
+          "semestre": "S1",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Explicar que la ocupación de la Araucanía fue una política de Estado que afectó profundamente a la",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 15",
+          "semestre": "S2",
+          "unidad": "Módulo 3",
+          "semanas": "Sem. 16–21",
+          "titulo": "Analizar la Guerra del Pacífico considerando el conflicto económico en torno al salitre, el impacto de",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 18",
+          "semestre": "S2",
+          "unidad": "Módulo 3",
+          "semanas": "Sem. 16–21",
+          "titulo": "Analizar las principales transformaciones de la sociedad en el cambio de siglo, considerando los",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 20",
+          "semestre": "S2",
+          "unidad": "Módulo 3",
+          "semanas": "Sem. 16–21",
+          "titulo": "Explicar el funcionamiento del mercado (cómo se determinan los precios y la relación entre oferta y",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 23",
+          "semestre": "S2",
+          "unidad": "Módulo 4",
+          "semanas": "Sem. 22–27",
+          "titulo": "Explicar que los problemas de una sociedad generan distintas respuestas políticas, ejemplificando a",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 24",
+          "semestre": "S2",
+          "unidad": "Módulo 4",
+          "semanas": "Sem. 22–27",
+          "titulo": "Evaluar, por medio del uso de fuentes, las relaciones de conflicto y convivencia con los pueblos",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 25",
+          "semestre": "S2",
+          "unidad": "Módulo 4",
+          "semanas": "Sem. 22–27",
+          "titulo": "Analizar el impacto del proceso de industrialización en el medio ambiente y su proyección en el",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        }
+      ]
+    },
+    {
+      "slug": "ingles",
+      "nombre": "Inglés",
+      "oas": [
+        {
+          "oaCodigo": "OA 9",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Demostrar comprensión de ideas generales e información explícita en textos adaptados y auténticos",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 10",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Demostrar comprensión de textos no literarios (como descripciones, artículos de revista, procedimientos",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 13",
+          "semestre": "S2",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Escribir historias e información relevante, usando recursos multimodales que refuercen el mensaje en",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 16",
+          "semestre": "S2",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Demostrar conocimiento y uso del lenguaje en sus textos escritos por medio de las siguientes funciones",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        }
+      ]
+    }
+  ],
+  "2m": [
+    {
+      "slug": "lengua-y-literatura",
+      "nombre": "Lengua y Literatura",
+      "oas": [
+        {
+          "oaCodigo": "OA 03",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Analizar las narraciones leídas para enriquecer su comprensión, considerando, cuando sea pertinente",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 05",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Analizar los textos dramáticos leídos o vistos, para enriquecer su comprensión, considerando, cuando sea",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 8",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Formular una interpretación de los textos literarios leídos o vistos, que sea coherente con su análisis",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 9",
+          "semestre": "S2",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Analizar y evaluar textos con finalidad argumentativa como columnas de opinión, cartas al director",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 10",
+          "semestre": "S2",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Analizar y evaluar textos de los medios de comunicación, como noticias, reportajes, cartas al director",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 14",
+          "semestre": "S2",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Escribir, con el propósito de persuadir, textos de diversos géneros, en particular ensayos sobre los",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        }
+      ]
+    },
+    {
+      "slug": "matematica",
+      "nombre": "Matemática",
+      "oas": [
+        {
+          "oaCodigo": "OA 1",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Realizar cálculos y estimaciones que involucren operaciones con números reales",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 2",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Mostrar que comprenden las relaciones entre potencias, raíces enésimas y logaritmos",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 3",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Objetivo curricular MINEDUC",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 5",
+          "semestre": "S2",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Mostrar que comprenden la inversa de una función",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 8",
+          "semestre": "S2",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Mostrar que comprenden las razones trigonométricas de seno, coseno y tangente en triángulos rectángulos",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 11",
+          "semestre": "S2",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Objetivo curricular MINEDUC",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        }
+      ]
+    },
+    {
+      "slug": "ciencias-naturales",
+      "nombre": "Ciencias Naturales",
+      "oas": [
+        {
+          "oaCodigo": "OA 3",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Explicar que la sexualidad humana y la reproducción son aspectos fundamentales de la vida del ser",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 6",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Investigar y argumentar, en base a evidencias, que el material genético se transmite de generación en",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 8",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Investigar y explicar las aplicaciones que han surgido a raíz de la manipulación genética para generar",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 10",
+          "semestre": "S2",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Explicar, por medio de investigaciones experimentales, los efectos que tiene una fuerza neta sobre un",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 13",
+          "semestre": "S2",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Demostrar que comprenden que el conocimiento del Universo cambia y aumenta a partir de nuevas",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 15",
+          "semestre": "S2",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Explicar, por medio de modelos y la experimentación, las propiedades de las soluciones en ejemplos",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        }
+      ]
+    },
+    {
+      "slug": "historia",
+      "nombre": "Historia, Geografía y Ciencias Sociales",
+      "oas": [
+        {
+          "oaCodigo": "OA 02",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Analizar la crisis del Estado liberal decimonónico a comienzos del siglo XX, considerando la Gran",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 04",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Evaluar las consecuencias de la Segunda Guerra Mundial, considerando el surgimiento de Estados Unidos y",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 07",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Evaluar cómo la participación de nuevos actores sociales y la expansión de la cultura de masas a",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 08",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Analizar la Guerra Fría como la confrontación ideológica de dos proyectos antagónicos que, bajo la",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 10",
+          "semestre": "S1",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Caracterizar el contexto de movilización social en América Latina como un escenario de tensión",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 11",
+          "semestre": "S1",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Analizar los principales procesos que marcaron el fin de la Guerra Fría, considerando la crisis de la",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 12",
+          "semestre": "S1",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Caracterizar la extendida pobreza y precariedad de la sociedad chilena de mediados de siglo (magros",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 15",
+          "semestre": "S1",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Analizar y comparar críticamente distintas interpretaciones historiográficas sobre el golpe de Estado de",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 16",
+          "semestre": "S2",
+          "unidad": "Módulo 3",
+          "semanas": "Sem. 16–21",
+          "titulo": "Explicar que durante la dictadura militar se suprimió́ el Estado de Derecho y se violaron",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 17",
+          "semestre": "S2",
+          "unidad": "Módulo 3",
+          "semanas": "Sem. 16–21",
+          "titulo": "Caracterizar el modelo económico neoliberal implementado en Chile durante el régimen o dictadura",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 19",
+          "semestre": "S2",
+          "unidad": "Módulo 3",
+          "semanas": "Sem. 16–21",
+          "titulo": "Explicar los factores que incidieron en el proceso de recuperación de la democracia durante la década de",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 20",
+          "semestre": "S2",
+          "unidad": "Módulo 4",
+          "semanas": "Sem. 22–27",
+          "titulo": "Analizar la transición a la democracia como un proceso marcado por el plebiscito de 1988, la búsqueda de",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 22",
+          "semestre": "S2",
+          "unidad": "Módulo 4",
+          "semanas": "Sem. 22–27",
+          "titulo": "Analizar el concepto de Derechos Humanos, considerando características como su universalidad",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 25",
+          "semestre": "S2",
+          "unidad": "Módulo 4",
+          "semanas": "Sem. 22–27",
+          "titulo": "Reconocer la diversidad inherente a las sociedades como manifestación de la libertad y de la dignidad",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        }
+      ]
+    },
+    {
+      "slug": "ingles",
+      "nombre": "Inglés",
+      "oas": [
+        {
+          "oaCodigo": "OA 9",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Demostrar comprensión de ideas generales e información explícita en textos adaptados y auténticos",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 10",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Demostrar comprensión de textos no literarios (como descripciones, artículos de revistas",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 13",
+          "semestre": "S2",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Escribir historias e información relevante, usando recursos multimodales que refuercen el mensaje en",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 16",
+          "semestre": "S2",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Demostrar conocimiento y uso del lenguaje en sus textos escritos por medio de las siguientes funciones",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        }
+      ]
+    }
+  ],
+  "3m": [
+    {
+      "slug": "lengua-y-literatura",
+      "nombre": "Lengua y Literatura",
+      "oas": [
+        {
+          "oaCodigo": "OA 1",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Formular interpretaciones surgidas de sus análisis literarios, considerando",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 3",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Analizar críticamente textos de diversos géneros discursivos no literarios orales, escritos y",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 4",
+          "semestre": "S2",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Analizar críticamente los géneros discursivos surgidos en diversas comunidades digitales (post, tweet",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 6",
+          "semestre": "S2",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Producir textos (orales, escritos o audiovisuales) coherentes y cohesionados, para comunicar sus",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        }
+      ]
+    },
+    {
+      "slug": "matematica",
+      "nombre": "Matemática",
+      "oas": [
+        {
+          "oaCodigo": "OA 2",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Tomar decisiones en situaciones de incerteza que involucren el análisis de datos estadísticos con",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 3",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Aplicar modelos matemáticos que describen fenómenos o situaciones de crecimiento y decrecimiento, que",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 4",
+          "semestre": "S2",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Resolver problemas de geometría euclidiana que involucran relaciones métricas entre ángulos, arcos",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 1",
+          "semestre": "S2",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Analizar, sobre la base de la investigación, factores biológicos, ambientales y sociales que influyen en",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        }
+      ]
+    },
+    {
+      "slug": "educacion-ciudadana",
+      "nombre": "Educación Ciudadana",
+      "oas": [
+        {
+          "oaCodigo": "OA 1",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Identificar los fundamentos, atributos y dimensiones de la democracia y la ciudadanía, considerando las",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 2",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Investigar, a partir de casos de interés público, los mecanismos de acceso a la justicia y las",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 4",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Evaluar las relaciones entre el Estado y el mercado, considerando temas como sueldos justos",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 5",
+          "semestre": "S2",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Promover el reconocimiento, la defensa y exigibilidad de los derechos humanos en la vida",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 6",
+          "semestre": "S2",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Reflexionar personal y grupalmente sobre diversas formas de participación y su aporte",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 7",
+          "semestre": "S2",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Distinguir relaciones políticas, económicas y socioculturales que configuran el territorio en distintas",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        }
+      ]
+    },
+    {
+      "slug": "filosofia",
+      "nombre": "Filosofía",
+      "oas": [
+        {
+          "oaCodigo": "OA 1",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Describir las características del quehacer filosófico, considerando el problema de su origen y sentido",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 3",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Formular preguntas filosóficas referidas al ser y la naturaleza de la realidad que sean significativas",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 4",
+          "semestre": "S2",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Formular preguntas filosóficas referidas al conocimiento, la ciencia y la verdad que sean significativas",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 6",
+          "semestre": "S2",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Aplicar principios y herramientas elementales de argumentación por escrito, considerando la consistencia",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        }
+      ]
+    },
+    {
+      "slug": "ingles",
+      "nombre": "Inglés",
+      "oas": [
+        {
+          "oaCodigo": "OA 1",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–15",
+          "titulo": "Comprender información central de textos escritos en contextos relacionados con sus intereses e",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 3",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–15",
+          "titulo": "Utilizar su conocimiento del inglés en la comprensión y producción de textos escritos breves y claros",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 4",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–15",
+          "titulo": "Producir y comprender con fluidez textos escritos breves y claros en situaciones comunicativas que",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        }
+      ]
+    }
+  ],
+  "4m": [
+    {
+      "slug": "lengua-y-literatura",
+      "nombre": "Lengua y Literatura",
+      "oas": [
+        {
+          "oaCodigo": "OA 1",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–15",
+          "titulo": "Formular interpretaciones de obras que aborden un mismo tema o problema, comparando",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 3",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–15",
+          "titulo": "Evaluar críticamente textos de diversos géneros no literarios (orales, escritos y audiovisuales)",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 5",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–15",
+          "titulo": "Producir textos (orales, escritos o audiovisuales) coherentes y cohesionados para comunicar sus análisis",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        }
+      ]
+    },
+    {
+      "slug": "matematica",
+      "nombre": "Matemática",
+      "oas": [
+        {
+          "oaCodigo": "OA 1",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–15",
+          "titulo": "Fundamentar decisiones en el ámbito financiero y económico personal o comunitario, a partir de modelos",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 2",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–15",
+          "titulo": "Fundamentar decisiones en situaciones de incerteza, a partir del análisis crítico de datos estadísticos",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 3",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–15",
+          "titulo": "Construir modelos de situaciones o fenómenos de crecimiento, decrecimiento y periódicos que involucren",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        }
+      ]
+    },
+    {
+      "slug": "ciencias-para-la-ciudadania",
+      "nombre": "Ciencias para la Ciudadanía",
+      "oas": [
+        {
+          "oaCodigo": "OA 2",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–15",
+          "titulo": "Diseñar proyectos locales, basados en evidencia científica, para la protección y utilización sostenible",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 3",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–15",
+          "titulo": "Modelar los efectos del cambio climático en diversos ecosistemas y sus componentes biológicos, físicos y",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        }
+      ]
+    },
+    {
+      "slug": "educacion-ciudadana",
+      "nombre": "Educación Ciudadana",
+      "oas": [
+        {
+          "oaCodigo": "OA 01",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Evaluar las características y funcionamiento de la institucionalidad democrática, las formas de",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 03",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Analizar el impacto de diversos modelos de desarrollo y las políticas económicas en la vida cotidiana y",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 04",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Comprender la importancia de los derechos laborales en Chile, considerando las principales tendencias",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 05",
+          "semestre": "S2",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Objetivo curricular MINEDUC",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 06",
+          "semestre": "S2",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Evaluar oportunidades y riesgos de los medios de comunicación masiva y del uso de las nuevas tecnologías",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        }
+      ]
+    },
+    {
+      "slug": "filosofia",
+      "nombre": "Filosofía",
+      "oas": [
+        {
+          "oaCodigo": "OA 1",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Explicar los alcances, límites y fines del quehacer filosófico, considerando sus aportes al conocimiento",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 2",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Formular preguntas filosóficas referidas a la praxis que sean significativas para su vida, considerando",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 4",
+          "semestre": "S2",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Evaluar diferentes tipos de argumentos presentes en textos filosóficos y fundamentar su validez o",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 5",
+          "semestre": "S2",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Evaluar el impacto de ideas filosóficas relacionadas con la ontología, la epistemología y la ética en",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        }
+      ]
+    },
+    {
+      "slug": "ingles",
+      "nombre": "Inglés",
+      "oas": [
+        {
+          "oaCodigo": "OA 1",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–15",
+          "titulo": "Comprender información relevante para un propósito específico en textos orales y escritos en contextos",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 3",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–15",
+          "titulo": "Utilizar su conocimiento del inglés en la comprensión y producción de textos orales y escritos claros",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "OA 4",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–15",
+          "titulo": "Producir y comprender con fluidez textos orales y escritos claros en situaciones comunicativas que",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        }
+      ]
+    }
+  ]
+}
