@@ -587,7 +587,36 @@
 
 .vx-aula-shell[data-tema-lectura="noche"] .vx-libro-entorno {
   background: #111827 !important;
-  color: #EAE6DF;
+  color: #EAE6DF !important;
+}
+
+.vx-aula-shell[data-tema-lectura="noche"] .vx-libro-barra {
+  background: #182235 !important;
+  border-color: #2A374E !important;
+  color: #EAE6DF !important;
+}
+
+.vx-aula-shell[data-tema-lectura="noche"] .vx-aula-step-btn {
+  color: #C4CEDF;
+}
+
+.vx-aula-shell[data-tema-lectura="noche"] .vx-libro-parrafo,
+.vx-aula-shell[data-tema-lectura="noche"] .vx-libro-bajada,
+.vx-aula-shell[data-tema-lectura="noche"] .vx-libro-puente-box li,
+.vx-aula-shell[data-tema-lectura="noche"] .vx-libro-lista li,
+.vx-aula-shell[data-tema-lectura="noche"] .vx-libro-ejemplo p,
+.vx-aula-shell[data-tema-lectura="noche"] .vx-libro-ejemplo li,
+.vx-aula-shell[data-tema-lectura="noche"] .vx-libro-pausa p,
+.vx-aula-shell[data-tema-lectura="noche"] .vx-libro-recuadro p {
+  color: #EAE6DF !important;
+}
+
+.vx-aula-shell[data-tema-lectura="noche"] .vx-libro-unidad,
+.vx-aula-shell[data-tema-lectura="noche"] .vx-libro-pie,
+.vx-aula-shell[data-tema-lectura="noche"] .vx-libro-meta,
+.vx-aula-shell[data-tema-lectura="noche"] .vx-libro-fuente,
+.vx-aula-shell[data-tema-lectura="noche"] .vx-libro-subindice {
+  color: #C4CEDF !important;
 }
 
 .vx-aula-shell[data-tema-lectura="noche"] .vx-aula-topbar {

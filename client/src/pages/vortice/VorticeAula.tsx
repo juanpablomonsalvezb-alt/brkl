@@ -696,14 +696,15 @@ export default function VorticeAula() {
                         setResPruebaMod(null);
                         setPruebaModuloIdx(idxMod);
                       }}
+                      className="vx-aula-prueba-mod-btn"
                       style={{
                         width: "100%",
                         marginTop: 6,
                         padding: "8px 10px",
                         borderRadius: 10,
-                        border: "1px dashed #1A4B8C",
-                        background: pruebaModuloIdx === idxMod ? "#EBF2FB" : "#FAF8F5",
-                        color: "#1A4B8C",
+                        border: "1px dashed var(--vx-primary, #1A4B8C)",
+                        background: pruebaModuloIdx === idxMod ? "var(--vx-primary-soft, #EBF2FB)" : "var(--vx-surface, #FAF8F5)",
+                        color: "var(--vx-primary, #1A4B8C)",
                         fontSize: 12,
                         fontWeight: 700,
                         textAlign: "left",
@@ -842,11 +843,13 @@ export default function VorticeAula() {
                 <h1 className="vx-aula-h1">{leccion.titulo}</h1>
                 <p className="vx-aula-objetivo">{leccion.objetivo}</p>
                 <div
+                  className="vx-aula-ahora-banner"
                   style={{
                     marginTop: 14,
                     padding: "11px 16px",
                     borderRadius: 12,
-                    background: "#FFFFFF",
+                    background: "var(--vx-card, #FFFFFF)",
+                    color: "var(--vx-ink, #14171F)",
                     border: "1px solid var(--vx-line, #E6E0D6)",
                     display: "flex",
                     flexWrap: "wrap",
@@ -865,7 +868,7 @@ export default function VorticeAula() {
                       onClick={() => navegarAOa(siguienteEnModulo.oaId)}
                       style={{
                         border: "none",
-                        background: "#F3EFE8",
+                        background: "var(--vx-surface, #F3EFE8)",
                         color: "var(--vx-ink, #14171F)",
                         padding: "5px 12px",
                         borderRadius: 999,
