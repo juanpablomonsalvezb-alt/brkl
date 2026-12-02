@@ -23,13 +23,21 @@
           "texto": "El Simple Present expresa hábitos y rutinas cotidianas: despertar, desayunar, estudiar y descansar. Solo cambia en tercera persona singular (he, she, it)."
         },
         {
+          "tipo": "subtitulo",
+          "texto": "4.1 Verbos esenciales de la rutina diaria"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Para describir tu día en inglés usamos verbos de acción muy frecuentes: *wake up* (despertar), *brush my teeth* (lavarse los dientes), *have breakfast* (tomar desayuno), *go to school / study* (estudiar), *have lunch* (almorzar), *do homework* (hacer tareas) y *go to bed* (acostarse). En **Simple Present**, estos verbos se mantienen iguales con *I, you, we, they*, y solo cambian con **he, she, it**."
+        },
+        {
           "tipo": "tabla",
-          "columnas": ["Pronombre", "Verbo base (play / study)", "Ejemplo diario"],
+          "columnas": ["Pronombre", "Regla del verbo", "Ejemplo diario"],
           "filas": [
-            ["I / You / We / They", "Verbo sin cambios", "I wake up at 7:00."],
-            ["He / She / It", "Agrega -s o -es", "She wakes up at 7:00."],
-            ["Negativo (I / We)", "don't + verbo base", "We don't watch TV at night."],
-            ["Negativo (He / She)", "doesn't + verbo base", "He doesn't play video games."]
+            ["I / You / We / They", "Verbo base sin cambios", "I wake up at 7:00."],
+            ["He / She / It", "Agrega -s o -es (have -> has)", "She wakes up at 7:00. / He has lunch at 1:00."],
+            ["Negativo (I / You / We / They)", "don't + verbo base", "We don't watch TV at night."],
+            ["Negativo (He / She / It)", "doesn't + verbo base (sin -s)", "He doesn't play video games."]
           ]
         },
         {
@@ -43,13 +51,67 @@
     },
     {
       "numero": 2,
-      "tituloCorto": "Examples and Summary",
-      "subtituloIndice": "Ejemplos resueltos de rutinas diarias",
-      "textoVoz": "Practiquemos eligiendo la forma verbal correcta según el pronombre de cada oración.",
+      "tituloCorto": "Spelling Rules for He / She / It",
+      "subtituloIndice": "Cuándo agregar -s, -es o cambiar -y por -ies",
+      "textoVoz": "Aunque la mayoría de los verbos solo agregan una s con he, she o it, existen tres reglas de ortografía sencillas que conviene conocer para escribir sin faltas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "4.2 Ortografía de la tercera persona singular"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En oraciones afirmativas con **he**, **she** o **it** (o nombres propios como *Tomás, Camila, my dog*), aplica esta tabla de ortografía para conjugar correctamente cualquier verbo de rutina:"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": ["Caso del verbo", "Regla", "Ejemplos"],
+          "filas": [
+            ["Caso general", "Agrega -s", "walk -> walks · play -> plays · wake -> wakes"],
+            ["Termina en -ch, -sh, -o, -x, -s", "Agrega -es", "watch -> watches · brush -> brushes · go -> goes · do -> does"],
+            ["Consonante + y", "Cambia -y por -ies", "study -> studies · tidy -> tidies"],
+            ["Irregular clave", "Forma especial", "have -> has (She has breakfast at 8:00)"]
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué «play» cambia a «plays» (solo -s), mientras que «study» cambia a «studies» (-ies)?",
+          "respuesta": "Porque antes de la y en play hay una vocal (a), mientras que antes de la y en study hay una consonante (d)."
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Time Expressions and Frequency",
+      "subtituloIndice": "Cómo indicar la hora y el momento del día en tus rutinas",
+      "textoVoz": "Una rutina diaria siempre incluye referencias de tiempo: a qué hora ocurre cada actividad y en qué momento del día.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "4.3 Preposiciones de tiempo: at, in y on"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Para ubicar tus actividades en el día, recuerda tres preposiciones clave: usa **at** con horas exactas y con *night* (*at 7:30, at noon, at night*); usa **in** con las partes del día (*in the morning, in the afternoon, in the evening*); y usa **on** con los días de la semana (*on Mondays, on weekends*)."
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente que conviene evitar",
+          "parrafos": [
+            "No dupliques la *-s* en oraciones negativas ni preguntas. Si ya usaste ***doesn't*** o ***Does***, el verbo principal va limpio: *Does she **study** English?* y *She doesn't **watch** TV* (nunca *doesn't watches*)."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Guided Examples (Exam Practice)",
+      "subtituloIndice": "Tres ejemplos graduados de Simple Present y rutinas diarias",
+      "textoVoz": "Practiquemos eligiendo la forma verbal correcta y analizando una rutina completa estilo Examen Libre.",
       "bloques": [
         {
           "tipo": "ejemplo",
-          "kicker": "Example 1 · Choosing the right verb form",
+          "kicker": "Example 1 · Choosing the right verb form (basic)",
           "enunciado": "Completa con *walk* o *walks*: (a) I ___ to school every day. (b) My sister ___ to the park.",
           "pasos": [
             "En (a), el sujeto es *I*: el verbo queda sin cambios -> **walk**.",
@@ -57,12 +119,48 @@
           ]
         },
         {
+          "tipo": "ejemplo",
+          "kicker": "Example 2 · Negative sentences (intermediate)",
+          "enunciado": "Pasa a negativo: (a) «They study in the afternoon.» (b) «Matías watches TV at night.»",
+          "pasos": [
+            "En (a), el sujeto es *They* -> usamos **don't**: *They **don't study** in the afternoon.*",
+            "En (b), *Matías* equivale a *He* -> usamos **doesn't** y quitamos *-es* al verbo: *Matías **doesn't watch** TV at night.*"
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Example 3 · Reading a daily routine (Examen Libre MINEDUC style)",
+          "enunciado": "Lee: «Sofía wakes up at 7:00 in the morning. She has breakfast at 7:30 and studies from 9:00 to 12:30. In the afternoon, she plays volleyball, but she doesn't watch TV on weekdays.» ¿Qué hace Sofía en la tarde y qué no hace los días de semana?",
+          "pasos": [
+            "Ubicamos *In the afternoon*: **she plays volleyball** (juega vóleibol).",
+            "Ubicamos la forma negativa *doesn't*: **she doesn't watch TV on weekdays** (no ve televisión los días de semana)."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Summary and Quick Reference",
+      "subtituloIndice": "Resumen de Simple Present para el Examen Libre",
+      "textoVoz": "Para cerrar el capítulo cuatro y el Semestre 1 de Inglés, repasa estas cinco reglas esenciales.",
+      "bloques": [
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Corrige el error en esta oración: «My brother don't has breakfast at 8:00.»",
+          "respuesta": "La forma correcta es «My brother doesn't have breakfast at 8:00», porque My brother equivale a He (usa doesn't) y después de doesn't el verbo vuelve a su forma base have."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "4.4 Key Takeaways"
+        },
+        {
           "tipo": "lista_numerada",
           "items": [
-            "Usa Simple Present para hábitos y rutinas diarias.",
-            "Con *he, she, it* agrega *-s* al verbo en oraciones afirmativas.",
-            "Usa *don't* (I/you/we/they) y *doesn't* (he/she/it) para formar negaciones.",
-            "Con horas exactas usa la preposición *at*: *at 8:00, at noon*."
+            "Usa **Simple Present** para hábitos y rutinas diarias.",
+            "Con *he, she, it* agrega *-s / -es / -ies* al verbo en afirmativo (*have -> has*).",
+            "Usa *don't* (I/you/we/they) y *doesn't* (he/she/it) + **verbo base** para negar.",
+            "Con horas exactas usa *at* (*at 7:00*), con partes del día usa *in* (*in the morning*) y con días usa *on* (*on Monday*).",
+            "Revisa siempre quién es el sujeto de la oración antes de conjugar el verbo."
           ]
         },
         {

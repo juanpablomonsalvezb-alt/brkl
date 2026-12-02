@@ -23,46 +23,150 @@
           "texto": "Profundizar en una narración implica ir más allá de lo literal: interpretar el lenguaje figurado, identificar costumbres del ambiente y explicar las consecuencias de cada decisión."
         },
         {
+          "tipo": "subtitulo",
+          "texto": "Más allá de las palabras al pie de la letra"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Cuando leemos un cuento o una novela, encontramos dos usos del lenguaje. El **lenguaje literal** expresa las ideas de forma exacta y directa, tal como aparecen en el diccionario (por ejemplo: «La mochila pesaba cinco kilos»). El **lenguaje figurado**, en cambio, usa imágenes, comparaciones o exageraciones para expresar emociones o sensaciones con mayor fuerza (por ejemplo: «Llevaba el mundo entero sobre sus hombros»)."
+        },
+        {
           "tipo": "tabla",
           "columnas": ["Expresión figurada", "Sentido literal (no real)", "Sentido figurado (real en el texto)"],
           "filas": [
-            ["«Tenía un nudo en la garganta»", "Una cuerda atada en el cuello", "Sentía angustia o ganas de llorar"],
-            ["«El tiempo voló aquella tarde»", "El reloj tenía alas", "La tarde pasó muy rápido porque era entretenida"],
-            ["«Es un corazón de piedra»", "Un órgano hecho de roca", "Es una persona fría o insensible"]
+            ["«Tenía un nudo en la garganta»", "Una cuerda atada en el cuello", "Sentía angustia, tristeza o ganas de llorar"],
+            ["«El tiempo voló aquella tarde»", "El reloj tenía alas y volaba", "La tarde pasó muy rápido porque era entretenida"],
+            ["«Es un corazón de piedra»", "Un órgano hecho de roca", "Es una persona fría, dura o insensible"],
+            ["«Se le cayó el alma a los pies»", "El alma bajó físicamente al suelo", "Sintió una decepción o susto muy grande"]
           ]
         },
         {
           "tipo": "recuadro",
           "titulo": "Idea clave del capítulo",
           "parrafos": [
-            "Para interpretar una expresión en **lenguaje figurado**, lee la oración completa y el contexto emocional de la escena: el contexto siempre revela qué emoción o situación real quiere transmitir el autor."
+            "Para interpretar una expresión en **lenguaje figurado**, lee siempre la oración completa y el **contexto emocional** de la escena: el contexto revela qué emoción o situación real quiere transmitir el autor."
           ]
         }
       ]
     },
     {
       "numero": 2,
-      "tituloCorto": "Costumbres, consecuencias y opinión fundada",
-      "subtituloIndice": "Ejemplos resueltos estilo Examen Libre MINEDUC",
-      "textoVoz": "En el Examen Libre es habitual que te pidan opinar sobre la actitud de un personaje o explicar las consecuencias de sus actos. Una opinión bien respondida siempre incluye tu postura clara más una evidencia concreta del relato.",
+      "tituloCorto": "Ambiente, costumbres y motivaciones de los personajes",
+      "subtituloIndice": "Cómo el lugar y la época explican la forma de actuar en un relato",
+      "textoVoz": "Los personajes no actúan en el vacío: sus decisiones dependen de dónde viven, de sus costumbres y de lo que sienten. Leer las pistas del ambiente te ayuda a comprender por qué toman ciertas decisiones.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Leer las costumbres y el ambiente narrativo"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En toda narración existen tres dimensiones del ambiente: el **ambiente físico** (el lugar geográfico, el clima, la casa o el pueblo), el **ambiente psicológico** (la atmósfera emocional de tensión, alegría o misterio) y el **ambiente social y cultural** (las costumbres, oficios, comidas, creencias y normas de la época)."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Fijarte en las costumbres del relato evita errores de interpretación. Por ejemplo, si un cuento transcurre en un pueblo pesquero del siglo XIX, es natural que la comunidad se reúna en la caleta al amanecer y dependa del clima para alimentarse. Esas pistas explican las **motivaciones** (razones internas) que impulsan a cada personaje."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Si en un cuento un personaje rechaza un regalo costoso diciendo «en mi casa el pan se gana con las manos», ¿qué costumbre o valor cultural refleja su frase?",
+          "respuesta": "Refleja el valor del esfuerzo propio y la dignidad del trabajo: para su familia y su comunidad, es más importante ganarse las cosas con trabajo honesto que recibir lujos sin esfuerzo."
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Consecuencias de los actos y opinión fundada",
+      "subtituloIndice": "Cómo construir una respuesta completa con postura y evidencia del texto",
+      "textoVoz": "En el Examen Libre es muy frecuente que te pidan opinar sobre la actitud de un personaje. Una opinión bien evaluada nunca dice solo 'estoy de acuerdo' o 'me cayó mal': siempre se respalda con evidencia del texto.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "La fórmula de los tres pasos para opinar con fundamento"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Cada decisión que toma un personaje genera una **consecuencia** que hace avanzar el conflicto del relato. Analizar esa cadena de causa y efecto te permite evaluar si una acción fue justa, valiente, egoísta o imprudente."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": ["Paso de la respuesta", "Qué debes escribir", "Ejemplo breve"],
+          "filas": [
+            ["1. Postura clara", "Indica si estás de acuerdo o no, o cómo evalúas la actitud", "Considero que la decisión de Mateo fue irresponsable..."],
+            ["2. Razón o consecuencia", "Explica qué provocó esa acción en otros personajes", "...porque puso en riesgo a todo su grupo al ocultar el problema..."],
+            ["3. Evidencia del texto", "Cita o menciona un hecho concreto ocurrido en el relato", "...como se ve cuando apagó la linterna y nadie supo volver al sendero."]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente en el Examen Libre",
+          "parrafos": [
+            "Nunca respondas una pregunta de opinión usando solo gustos personales («no me gustó porque sí»). En Lenguaje, toda opinión se evalúa por su **fundamento**: debes demostrar que leíste el texto apoyándote en un diálogo, acción o consecuencia concreta."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Ejemplos resueltos graduados",
+      "subtituloIndice": "Interpretación de lenguaje figurado, costumbres y opinión fundada",
+      "textoVoz": "Ahora aplicaremos lo aprendido en tres ejercicios graduados de comprensión lectora, desde lenguaje figurado hasta una pregunta abierta estilo Examen Libre.",
       "bloques": [
         {
           "tipo": "ejemplo",
-          "kicker": "Ejemplo 1 · Fundamentar una opinión con evidencia",
+          "kicker": "Ejemplo 1 · Interpretar lenguaje figurado en contexto (nivel básico)",
+          "enunciado": "Lee el fragmento: «Al escuchar su nombre en la premiación, Sofía sintió que las piernas se le volvían de gelatina, pero respiró hondo y subió al escenario». ¿Qué significa que sus piernas «se le volvían de gelatina»?",
+          "pasos": [
+            "Descartamos el sentido literal: sus piernas no se transformaron físicamente en postre.",
+            "Observamos el contexto: acaba de escuchar su nombre para subir a un escenario frente al público.",
+            "Interpretamos el sentido figurado: **sentía muchos nervios o emoción intensa**, tanto que casi le temblaban las piernas."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Relacionar decisión y consecuencia (nivel intermedio)",
+          "enunciado": "En un relato, un aprendiz olvida cerrar la compuerta del canal de riego por quedarse mirando una carrera de caballos. Al día siguiente, el huerto de su vecino amanece inundado. ¿Cuál es la relación entre su decisión y el conflicto?",
+          "pasos": [
+            "Identificamos la acción inicial (causa): distraerse y dejar abierta la compuerta del canal.",
+            "Identificamos la consecuencia directa: la inundación del huerto del vecino y la pérdida de la cosecha.",
+            "Concluimos: un descuido individual generó un problema comunitario que el aprendiz deberá reparar."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Fundamentar una opinión con evidencia (estilo Examen Libre MINEDUC)",
           "enunciado": "En un cuento, un joven guarda en secreto un mapa que podía salvar a su aldea porque teme equivocarse. ¿Qué consecuencia tuvo su silencio y cómo evaluarías su decisión?",
           "pasos": [
             "Identificamos la consecuencia directa: la aldea perdió tiempo valioso antes de encontrar agua.",
-            "Formulamos una opinión fundada: aunque su miedo es comprensible, **no fue una buena decisión** porque ocultó información que afectaba a toda su comunidad.",
-            "Respaldamos con evidencia del texto: si hubiera compartido el mapa, habrían trabajado juntos."
+            "Formulamos una postura clara: aunque su miedo es comprensible, **no fue una buena decisión** porque ocultó información vital para toda su comunidad.",
+            "Respaldamos con evidencia del texto: si hubiera compartido el mapa desde el inicio, los vecinos habrían revisado juntos la ruta y evitado el peligro."
           ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Síntesis final del capítulo",
+      "subtituloIndice": "Checklist de lectura profunda para el Examen Libre",
+      "textoVoz": "Para cerrar el capítulo tres, verifica estas cinco estrategias de lectura profunda.",
+      "bloques": [
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Cuando te encuentras con una expresión extraña en un cuento y no sabes si es literal o figurada, ¿qué pregunta debes hacerte?",
+          "respuesta": "Pregúntate: «¿Esto puede ocurrir físicamente en el mundo del relato o el autor está usando una imagen para expresar una emoción o exageración?»."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Ideas esenciales para el Examen Libre"
         },
         {
           "tipo": "lista_numerada",
           "items": [
-            "Distingue siempre entre sentido literal (al pie de la letra) y sentido figurado (simbólico).",
-            "Observa las costumbres del ambiente (comidas, oficios, celebraciones) para comprender la época del relato.",
-            "Conecta siempre cada decisión de un personaje con su consecuencia en la trama.",
-            "Toda opinión en una prueba debe apoyarse en un hecho o diálogo del texto."
+            "Distingue siempre entre **sentido literal** (al pie de la letra) y **sentido figurado** (simbólico o expresivo).",
+            "Usa el contexto de la escena para descifrar cualquier expresión figurada desconocida.",
+            "Observa las costumbres del ambiente (comidas, oficios, celebraciones) para comprender mejor a los personajes.",
+            "Conecta siempre cada decisión de un personaje con su **consecuencia** en la trama.",
+            "Toda opinión en una prueba debe tener **postura clara + razón + evidencia del texto**."
           ]
         },
         {

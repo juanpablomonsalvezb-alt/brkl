@@ -23,6 +23,14 @@
           "texto": "Combinar el vocabulario de la casa con las preposiciones de lugar te permite comprender textos breves y describir habitaciones con claridad."
         },
         {
+          "tipo": "subtitulo",
+          "texto": "3.1 Exploring the House"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Describir el lugar donde vives es una de las habilidades centrales de la Unidad 2 de quinto básico. Para hacerlo con precisión, necesitas dominar tres piezas: los **nombres de las habitaciones** (*bedroom, bathroom, kitchen, living room*), el **mobiliario cotidiano** (*bed, desk, sofa, table, lamp*) y las **preposiciones de lugar** que conectan cada objeto con su posición."
+        },
+        {
           "tipo": "figura",
           "figura": {
             "tipo": "ilustracion_anotada",
@@ -39,33 +47,78 @@
           }
         },
         {
-          "tipo": "tabla",
-          "columnas": ["Room (Habitación)", "Español", "Preposition", "Significado"],
-          "filas": [
-            ["Bedroom", "Dormitorio", "in", "dentro de"],
-            ["Kitchen", "Cocina", "on", "encima de (tocando)"],
-            ["Living room", "Living / Sala", "under", "debajo de"],
-            ["Bathroom", "Baño", "next to", "al lado de"]
-          ]
-        },
-        {
           "tipo": "recuadro",
           "titulo": "Idea clave del capítulo",
           "parrafos": [
-            "Para preguntar dónde está un objeto en singular usamos ***Where is the...?*** y respondemos con ***It is + preposición*** (ejemplo: *The book is **on** the table*)."
+            "Para preguntar dónde está un objeto en singular usamos ***Where is the...?*** y respondemos con ***It is + preposición*** (ejemplo: *The book is **on** the table*). Para plural usamos ***Where are the...? / They are...***."
           ]
         }
       ]
     },
     {
       "numero": 2,
-      "tituloCorto": "Reading Practice and Summary",
-      "subtituloIndice": "Ejemplo resuelto y resumen de Unit 2",
-      "textoVoz": "Practiquemos cómo ubicar objetos en una descripción breve de una habitación.",
+      "tituloCorto": "Prepositions of Place in Detail",
+      "subtituloIndice": "Cómo diferenciar in, on, under, next to, behind y between",
+      "textoVoz": "Las preposiciones de lugar en inglés son muy visuales. Cada una indica una relación espacial exacta entre dos objetos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "3.2 Vocabulario de habitaciones y preposiciones clave"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En español usamos «en» para muchas situaciones distintas («en la caja», «en la mesa»), pero en inglés debemos ser más específicos: **in** significa *dentro de* un espacio cerrado, mientras que **on** significa *sobre* una superficie tocándola."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": ["Room (Habitación)", "Español", "Preposition", "Significado exacto"],
+          "filas": [
+            ["Bedroom", "Dormitorio", "in", "dentro de (un espacio o recipiente)"],
+            ["Kitchen", "Cocina", "on", "encima de (tocando la superficie)"],
+            ["Living room", "Living / Sala", "under", "debajo de"],
+            ["Bathroom", "Baño", "next to", "al lado de"],
+            ["Dining room / Yard", "Comedor / Patio", "between / behind", "entre (dos cosas) / detrás de"]
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Si tus lápices están guardados dentro del estuche, ¿dices «The pencils are in the pencil case» o «on the pencil case»?",
+          "respuesta": "Dices «The pencils are in the pencil case», porque están dentro del estuche (in = dentro de)."
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Asking Where Things Are",
+      "subtituloIndice": "Preguntas con Where is / Where are y respuestas completas",
+      "textoVoz": "Aprender a formular preguntas con Where is y Where are te ayudará a responder ejercicios de ubicación en textos y dibujos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "3.3 Singular y plural al ubicar objetos"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Fíjate siempre si preguntas por **un objeto** o por **varios objetos**. Con un objeto usas **is** y respondes con **It is** (*Where is the cat? It is under the sofa*). Con dos o más objetos usas **are** y respondes con **They are** (*Where are the shoes? They are next to the bed*)."
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente que conviene evitar",
+          "parrafos": [
+            "No confundas ***in*** con ***on***. Si un vaso está apoyado encima de la mesa, siempre es ***on the table***, nunca *in the table*."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Guided Examples (Exam Practice)",
+      "subtituloIndice": "Tres ejemplos graduados de comprensión lectora sobre la casa",
+      "textoVoz": "Resolvamos tres ejemplos graduados para practicar lectura de habitaciones y preposiciones de lugar.",
       "bloques": [
         {
           "tipo": "ejemplo",
-          "kicker": "Example 1 · Reading comprehension",
+          "kicker": "Example 1 · Reading comprehension (basic)",
           "enunciado": "Lee: «My bedroom is small. My bed is next to the window. My backpack is under the desk, and my lamp is on the desk.» ¿Dónde está la mochila (backpack)?",
           "pasos": [
             "Buscamos la palabra *backpack* en el texto.",
@@ -73,11 +126,49 @@
           ]
         },
         {
+          "tipo": "ejemplo",
+          "kicker": "Example 2 · Choosing the right preposition (intermediate)",
+          "enunciado": "Observa la Figura 3.1 y completa con *in*, *on*, *under* o *next to*: (a) The lamp is ___ the desk. (b) The bookshelf is ___ the navy sofa. (c) The bathtub is ___ the bathroom.",
+          "pasos": [
+            "En (a), la lámpara está apoyada sobre el escritorio -> **on**.",
+            "En (b), el librero está justo al lado del sofá -> **next to**.",
+            "En (c), la tina está dentro del baño -> **in**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Example 3 · Singular vs. plural questions (Examen Libre MINEDUC style)",
+          "enunciado": "Lee el texto: «In our kitchen, the apples are in the basket and the milk is in the refrigerator. The cat is sleeping under the dining table.» Responde en inglés: (1) Where are the apples? (2) Where is the cat?",
+          "pasos": [
+            "Para (1), *apples* es plural -> respondemos con *They are*: ***They are in the basket.***",
+            "Para (2), *cat* es singular -> respondemos con *It is*: ***It is under the dining table.***"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Summary and Quick Reference",
+      "subtituloIndice": "Resumen de Unit 2 (OA 5) para el Examen Libre",
+      "textoVoz": "Para cerrar el capítulo tres, verifica estas cinco reglas clave de vocabulario de la casa y preposiciones.",
+      "bloques": [
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Si alguien pregunta «Where are my keys?», ¿por qué no debes responder «It is on the table»?",
+          "respuesta": "Porque keys (llaves) está en plural; la respuesta correcta es «They are on the table»."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "3.4 Key Takeaways"
+        },
+        {
           "tipo": "lista_numerada",
           "items": [
-            "Aprende las 4 habitaciones clave: *bedroom, kitchen, living room, bathroom*.",
-            "Usa *in* (dentro), *on* (sobre), *under* (debajo) y *next to* (al lado).",
-            "Para singular usa *Where is...? / It is...*; para plural usa *Where are...? / They are...*."
+            "Domina las habitaciones clave: *bedroom, kitchen, living room, bathroom, dining room*.",
+            "Usa *in* (dentro de), *on* (sobre/tocando), *under* (debajo de) y *next to* (al lado de).",
+            "Para singular usa *Where is...? / It is...*; para plural usa *Where are...? / They are...*.",
+            "Combina *There is / There are* con preposiciones para describir cualquier habitación.",
+            "Lee siempre el sustantivo antes de elegir entre *is* y *are*."
           ]
         },
         {

@@ -8,8 +8,8 @@
   "paginas": [
     {
       "numero": 1,
-      "tituloCorto": "Consecuencias para América y Europa",
-      "subtituloIndice": "Cambios demográficos, culturales, económicos y mestizaje",
+      "tituloCorto": "Un encuentro que transformó dos continentes",
+      "subtituloIndice": "Consecuencias inmediatas y de largo plazo para América y Europa",
       "textoVoz": "Capítulo cuatro de Historia. Impacto y consecuencias de la conquista. El encuentro entre Europa y América transformó profundamente a ambos continentes: provocó una drástica caída demográfica indígena, dio origen al mestizaje y generó un intercambio mundial de alimentos, animales, idiomas y creencias.",
       "bloques": [
         {
@@ -20,35 +20,96 @@
         },
         {
           "tipo": "bajada",
-          "texto": "La conquista tuvo efectos profundos y duraderos: cambió la población, el idioma, la religión, la economía y la alimentación tanto en América como en Europa."
+          "texto": "La conquista no solo cambió quién gobernaba el territorio: transformó la población, el idioma, la religión, la economía y la alimentación tanto en América como en Europa."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Consecuencias en múltiples dimensiones"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En Historia, un proceso tan grande como la conquista europea de América se analiza en distintos ámbitos: **demográfico** (cambios en la población), **cultural** (idioma, religión, costumbres), **económico** (comercio, trabajo y recursos) y **alimentario** (intercambio de cultivos y animales). Observar ambos lados del océano permite entender que Europa también cambió profundamente tras 1492."
         },
         {
           "tipo": "tabla",
           "columnas": ["Ámbito", "Impacto en América", "Impacto en Europa"],
           "filas": [
-            ["Demográfico", "Grave caída de la población indígena por epidemias y trabajo forzado", "Emigración hacia el Nuevo Mundo"],
-            ["Cultural", "Idioma español, religión católica y surgimiento del mestizaje", "Ampliación del conocimiento geográfico"],
-            ["Alimentario", "Llegada de trigo, vacas, caballos y ovejas", "Llegada de papa, maíz, tomate, cacao y palta"]
+            ["Demográfico", "Grave caída de la población indígena por epidemias y trabajo forzado", "Emigración constante de europeos hacia el Nuevo Mundo"],
+            ["Cultural", "Imposición del español y del catolicismo; surgimiento del mestizaje y sincretismo", "Ampliación del conocimiento geográfico y científico del planeta"],
+            ["Económico", "Explotación minera y agrícola mediante sistemas de trabajo como la encomienda", "Llegada masiva de oro y plata que impulsó el comercio europeo"],
+            ["Alimentario", "Llegada de trigo, arroz, vacas, caballos, cerdos y ovejas", "Llegada de papa, maíz, tomate, cacao, porotos y palta"]
           ]
         },
         {
           "tipo": "recuadro",
           "titulo": "Idea clave del capítulo",
           "parrafos": [
-            "El **sincretismo cultural** y el **mestizaje** combinaron elementos indígenas, europeos y africanos, formando la identidad cultural actual de Chile y América Latina."
+            "El **sincretismo cultural** y el **mestizaje** combinaron elementos indígenas, europeos y africanos, formando la base de la identidad cultural actual de Chile y América Latina."
           ]
         }
       ]
     },
     {
       "numero": 2,
-      "tituloCorto": "Análisis histórico y síntesis",
-      "subtituloIndice": "Claves para responder preguntas de causas y consecuencias",
-      "textoVoz": "Para cerrar la Unidad 2 de Historia, repasa cómo distinguir entre consecuencias demográficas, culturales y económicas de la conquista.",
+      "tituloCorto": "Colapso demográfico y sistemas de trabajo",
+      "subtituloIndice": "Por qué disminuyó tan bruscamente la población indígena en el siglo XVI",
+      "textoVoz": "Una de las consecuencias más graves de la conquista fue la drástica disminución de la población indígena. Comprender sus causas es fundamental para el Examen Libre.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Las tres causas de la caída demográfica indígena"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Durante el siglo XVI, la población originaria de América disminuyó dramáticamente. La causa principal fueron las **epidemias** traídas involuntariamente desde Europa, como la **viruela**, el **sarampión** y la gripe. Al haber estado aislados del resto del mundo por milenios, los pueblos indígenas carecían de defensas inmunológicas contra estos virus."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "A las enfermedades se sumaron las muertes en las guerras de conquista y las duras condiciones del **trabajo forzado**. En Chile y gran parte de América, los españoles instauraron la **encomienda**: un sistema donde la Corona entregaba un grupo de indígenas a un español (encomendero) para que trabajaran en minas o campos a cambio de protección y evangelización, lo que en la práctica derivó en graves abusos y agotamiento."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Si la población indígena disminuyó tanto durante el siglo XVI, ¿cómo afectó eso a la mano de obra en las colonias americanas?",
+          "respuesta": "Al escasear la mano de obra indígena, los colonizadores aumentaron la traída forzada de población africana esclavizada en varias zonas de América y, con el tiempo, dependieron cada vez más del trabajo de la creciente población mestiza."
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Mestizaje, sincretismo e intercambio alimentario",
+      "subtituloIndice": "Cómo nacieron nuevas costumbres, comidas y expresiones culturales",
+      "textoVoz": "Pese a la violencia de la conquista, la convivencia cotidiana entre indígenas, españoles y africanos generó mezclas biológicas y culturales que siguen vivas en el Chile de hoy.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Mestizaje y sincretismo en la vida cotidiana"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El **mestizaje** fue la mezcla biológica y cultural entre distintos grupos humanos, principalmente entre españoles e indígenas, dando origen a la mayoría de la población chilena y latinoamericana actual. Por su parte, el **sincretismo cultural** ocurre cuando dos tradiciones distintas se combinan para crear una expresión nueva: por ejemplo, fiestas religiosas católicas celebradas con danzas, instrumentos y símbolos indígenas (como la fiesta de La Tirana en el norte de Chile)."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El contacto también provocó el llamado **intercambio colombino** de productos agrícolas y animales. La papa y el maíz americanos ayudaron a combatir hambrunas en Europa, mientras que el trigo, el ganado vacuno y el caballo transformaron la dieta y la economía en América."
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente en el Examen Libre",
+          "parrafos": [
+            "No confundas **mestizaje** con **sincretismo cultural**. El mestizaje se refiere principalmente a la unión biológica y familiar entre personas de distintos orígenes; el sincretismo se refiere a la fusión de **creencias, fiestas, idiomas y tradiciones culturales**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Ejemplos resueltos graduados",
+      "subtituloIndice": "Cómo clasificar causas y consecuencias en preguntas tipo Examen Libre",
+      "textoVoz": "Resolvamos tres preguntas graduadas para entrenar el análisis de consecuencias demográficas, culturales y económicas de la conquista.",
       "bloques": [
         {
           "tipo": "ejemplo",
-          "kicker": "Ejemplo 1 · Estilo Examen Libre MINEDUC",
+          "kicker": "Ejemplo 1 · Causa principal del colapso demográfico (nivel básico)",
           "enunciado": "¿Cuál fue la principal causa de la drástica disminución de la población indígena durante el siglo XVI en América?",
           "pasos": [
             "Consideramos los factores históricos: guerras de conquista, trabajo forzado en la encomienda y **enfermedades traídas desde Europa** (como viruela y sarampión).",
@@ -56,12 +117,49 @@
           ]
         },
         {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Reconocer el intercambio alimentario (nivel intermedio)",
+          "enunciado": "Una empanada de pino chilena lleva masa de trigo, carne de vacuno, cebolla, aceitunas y a veces se acompaña de pebre con tomate y ají. ¿Por qué este plato refleja el encuentro entre América y Europa?",
+          "pasos": [
+            "Identificamos los ingredientes de origen **europeo**: trigo, carne de vacuno, cebolla y aceitunas.",
+            "Identificamos los ingredientes de origen **americano**: tomate y ají.",
+            "Conclusión: la gastronomía chilena es un ejemplo concreto de **mestizaje y sincretismo cultural**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Consecuencia para Europa (estilo Examen Libre MINEDUC)",
+          "enunciado": "Muchos estudiantes piensan que solo América cambió tras 1492. Menciona y explica dos consecuencias importantes que tuvo la conquista de América para Europa.",
+          "pasos": [
+            "1.º Consecuencia **alimentaria y demográfica**: la llegada de cultivos americanos como la **papa** y el **maíz** mejoró la alimentación europea y ayudó a reducir las hambrunas.",
+            "2.º Consecuencia **económica y geográfica**: la llegada de metales preciosos (oro y plata) impulsó el comercio mundial y los viajes demostraron la verdadera extensión de los continentes y océanos."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Síntesis final y verificación",
+      "subtituloIndice": "Resumen de los cuatro ámbitos de impacto para la evaluación",
+      "textoVoz": "Para cerrar la Unidad 2 de Historia, repasa cómo distinguir consecuencias demográficas, culturales, económicas y alimentarias.",
+      "bloques": [
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Qué palabras de origen indígena (como guagua, choclo, palta o pololo) usas en tu vida diaria en Chile y qué demuestran sobre nuestra historia?",
+          "respuesta": "Demuestran que el idioma español hablado en Chile incorporó vocabulario quechua y mapudungun, lo cual es una prueba viva del sincretismo cultural que sigue presente hoy."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Ideas esenciales para el Examen Libre"
+        },
+        {
           "tipo": "lista_numerada",
           "items": [
-            "Las epidemias europeas y el trabajo forzado provocaron una fuerte caída demográfica indígena.",
-            "El intercambio colombino transformó la alimentación mundial (papa y maíz a Europa; trigo y ganado a América).",
-            "La imposición del español y del catolicismo convivió con tradiciones indígenas creando sincretismo.",
-            "El mestizaje dio origen a la mayoría de la población latinoamericana actual."
+            "Las epidemias europeas, junto al trabajo forzado (encomienda) y las guerras, provocaron una fuerte caída demográfica indígena.",
+            "El intercambio colombino transformó la alimentación mundial: papa, maíz, tomate y cacao hacia Europa; trigo y ganado hacia América.",
+            "La imposición del español y del catolicismo convivió con tradiciones indígenas generando **sincretismo cultural**.",
+            "El **mestizaje** dio origen a la mayoría de la población chilena y latinoamericana actual.",
+            "Europa también se transformó económica, científica y alimentariamente gracias a los recursos y conocimientos de América."
           ]
         },
         {

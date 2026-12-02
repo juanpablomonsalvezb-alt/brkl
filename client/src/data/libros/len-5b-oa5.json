@@ -8,8 +8,8 @@
   "paginas": [
     {
       "numero": 1,
-      "tituloCorto": "Estructura del poema: verso, estrofa y rima",
-      "subtituloIndice": "Cómo está construido un poema y cómo crea emociones",
+      "tituloCorto": "Estructura del poema: verso, estrofa y hablante lírico",
+      "subtituloIndice": "Cómo está construido un poema y quién expresa las emociones en él",
       "textoVoz": "Capítulo cuatro de Lenguaje y Comunicación. Comprensión de poemas y figuras literarias. La poesía utiliza el ritmo, la musicalidad y las imágenes para expresar emociones e ideas de una manera única. En este capítulo aprenderás a distinguir verso, estrofa, rima consonante, rima asonante, personificación y comparación.",
       "bloques": [
         {
@@ -23,33 +23,102 @@
           "texto": "Un poema se organiza en líneas llamadas versos que se agrupan en estrofas. Su musicalidad nace de la rima y su fuerza expresiva surge de figuras literarias como la personificación y la comparación."
         },
         {
+          "tipo": "subtitulo",
+          "texto": "Anatomía básica de un poema"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "A diferencia de un cuento, que se escribe en párrafos de corrido (prosa), la poesía se escribe en **versos**: cada línea individual del poema. Cuando varios versos se agrupan y se separan del siguiente bloque por un espacio en blanco, forman una **estrofa**."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En todo poema existe una voz creada por el autor para expresar emociones, recuerdos o pensamientos. A esa voz se le llama **hablante lírico**. Así como en un cuento distinguimos al escritor del narrador, en un poema distinguimos al **poeta** (persona real) del **hablante lírico** (voz dentro del poema)."
+        },
+        {
           "tipo": "tabla",
           "columnas": ["Elemento poético", "Definición clara", "Ejemplo"],
           "filas": [
             ["Verso", "Cada línea individual de un poema", "«El viento canta en la rama»"],
             ["Estrofa", "Conjunto de versos separados por un espacio", "Un cuarteto de 4 versos"],
-            ["Rima consonante", "Coinciden vocales y consonantes desde la última vocal acentuada", "c**amin**o / dest**in**o"],
-            ["Rima asonante", "Coinciden solo las vocales desde la última vocal acentuada", "c**a**s**a** / m**a**ñ**a**n**a**"]
+            ["Hablante lírico", "Voz ficticia que expresa sus sentimientos en el poema", "Un niño que extraña el mar en invierno"],
+            ["Objeto lírico", "Persona, animal, lugar o tema que inspira el poema", "El mar, la lluvia, la madre o la infancia"]
           ]
         },
         {
           "tipo": "recuadro",
           "titulo": "Idea clave del capítulo",
           "parrafos": [
-            "Quien expresa sus sentimientos dentro de un poema se llama **hablante lírico** (no el poeta real). Identificar su estado de ánimo te ayuda a comprender el sentido global del poema."
+            "Identificar al **hablante lírico** y su **estado de ánimo** (alegría, nostalgia, asombro, tristeza) es el primer paso para comprender el sentido global de cualquier poema."
           ]
         }
       ]
     },
     {
       "numero": 2,
-      "tituloCorto": "Personificación y comparación",
-      "subtituloIndice": "Cómo reconocer y explicar las figuras literarias del Temario UCE",
+      "tituloCorto": "La musicalidad: rima consonante y rima asonante",
+      "subtituloIndice": "Cómo revisar el final de los versos para clasificar la rima sin errores",
+      "textoVoz": "La rima es la repetición de sonidos al final de dos o más versos a partir de la última vocal acentuada. Veamos cómo diferenciar con seguridad la rima consonante de la rima asonante.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Dos formas de crear musicalidad al final del verso"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Para saber qué tipo de rima tienen dos versos, debes mirar la última palabra de cada uno y ubicar su **última vocal acentuada** (la sílaba donde cargas la voz). Desde esa vocal hasta el final de la palabra, compara los sonidos:"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": ["Tipo de rima", "Qué sonidos coinciden", "Ejemplos"],
+          "filas": [
+            ["Rima consonante", "Coinciden **vocales y consonantes** desde la última vocal acentuada", "cam**ino** / dest**ino** · cant**ar** / soñ**ar**"],
+            ["Rima asonante", "Coinciden **solo las vocales** desde la última vocal acentuada", "c**a**s**a** / m**a**ñ**a**n**a** · v**ie**nt**o** / s**ue**ñ**o**"],
+            ["Verso libre (sin rima)", "No hay coincidencia sistemática de sonidos al final", "El poema mantiene ritmo sin rima fija"]
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Compara las palabras «luna» y «cuna» con las palabras «luna» y «lluvia». ¿Cuál par tiene rima consonante y cuál tiene rima asonante?",
+          "respuesta": "«Luna» y «cuna» tienen rima consonante (coinciden exactamente en -una: vocales y consonante). «Luna» y «lluvia» tienen rima asonante (coinciden solo en las vocales u - a)."
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Figuras literarias: personificación y comparación",
+      "subtituloIndice": "Cómo reconocer y explicar las figuras exigidas por el Temario UCE",
       "textoVoz": "Dos figuras literarias son fundamentales en quinto básico: la personificación, que atribuye cualidades humanas a objetos o elementos de la naturaleza, y la comparación, que relaciona dos elementos usando palabras como 'como', 'cual' o 'parece'.",
       "bloques": [
         {
+          "tipo": "subtitulo",
+          "texto": "Personificación y comparación paso a paso"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La **personificación** consiste en otorgar acciones, emociones o cualidades propias de los seres humanos a objetos inanimados, animales o fenómenos de la naturaleza (por ejemplo: «El río susurra secretos a las piedras» o «El reloj corre apurado»)."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La **comparación** (o símil) establece una relación de semejanza entre dos elementos diferentes utilizando siempre un **nexo comparativo** explícito, como **como**, **parece**, **cual** o **semejante a** (por ejemplo: «Sus manos estaban frías como la nieve»)."
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente en el Examen Libre",
+          "parrafos": [
+            "No confundas **comparación** con **personificación**. Si el verso contiene un nexo explícito («como», «parece», «cual») uniendo dos cosas distintas, es una **comparación**. Si el verso hace que un objeto o elemento natural sienta o actúe como persona («la noche llora», «el sol despierta»), es una **personificación**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Ejemplos resueltos graduados",
+      "subtituloIndice": "Análisis de estrofas, rimas y figuras literarias estilo Examen Libre",
+      "textoVoz": "Practiquemos con tres ejemplos graduados para dominar el análisis de poemas en el Examen Libre.",
+      "bloques": [
+        {
           "tipo": "ejemplo",
-          "kicker": "Ejemplo 1 · Reconocer figuras en versos",
+          "kicker": "Ejemplo 1 · Reconocer figuras en versos (nivel básico)",
           "enunciado": "Identifica la figura literaria en cada verso: (a) «La luna sonríe cansada sobre el mar». (b) «Tus ojos brillan como dos luceros».",
           "pasos": [
             "En (a), a la luna se le atribuyen acciones humanas (sonreír, estar cansada): es una **personificación**.",
@@ -57,12 +126,49 @@
           ]
         },
         {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Contar versos, estrofas y tipo de rima (nivel intermedio)",
+          "enunciado": "Lee la estrofa:\n«En el patio duerme el viento,\nla lluvia toca el cristal,\ny mi perro está contento\nesperando el vendaval.»\n¿Cuántos versos tiene y qué tipo de rima presenta?",
+          "pasos": [
+            "Contamos las líneas: tiene **4 versos** agrupados en **1 estrofa**.",
+            "Comparamos las terminaciones: **viento / contento** (-ento) y **cristal / vendaval** (-al).",
+            "Como coinciden tanto vocales como consonantes desde la última vocal acentuada, es **rima consonante**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Interpretar el sentido de un verso (estilo Examen Libre MINEDUC)",
+          "enunciado": "En un poema sobre el otoño, el hablante lírico dice: «Los árboles se quitan sus abrigos dorados y bostezan antes del invierno». ¿Qué figura literaria se usa y qué fenómeno real de la naturaleza describe?",
+          "pasos": [
+            "Identificamos la figura literaria: se atribuyen acciones humanas (quitarse abrigos, bostezar) a los árboles, por lo tanto es una **personificación**.",
+            "Interpretamos su sentido real: «quitarse los abrigos dorados» representa la **caída de las hojas amarillas en otoño**, y «bostezar antes del invierno» sugiere que los árboles entran en reposo durante el frío."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Síntesis final y verificación",
+      "subtituloIndice": "Resumen de poesía para repasar antes de la prueba",
+      "textoVoz": "Para cerrar el capítulo cuatro, repasa los cinco puntos esenciales sobre estructura del poema, rima y figuras literarias.",
+      "bloques": [
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué un poeta prefiere escribir «el viento silba triste en la ventana» en lugar de decir simplemente «hay mucho viento afuera»?",
+          "respuesta": "Porque la personificación transmite no solo un dato del clima, sino una emoción (soledad o melancolía) y crea una imagen sonora más viva en la mente del lector."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Ideas esenciales para el Examen Libre"
+        },
+        {
           "tipo": "lista_numerada",
           "items": [
-            "Cuenta los versos (líneas) y las estrofas (bloques) antes de analizar el poema.",
-            "Revisa la última sílaba acentuada de cada verso para distinguir rima consonante de asonante.",
-            "Si un objeto o animal habla, llora o ríe, estás frente a una personificación.",
-            "Si dos elementos se vinculan con «como», «parece» o «semejante a», es una comparación."
+            "Cuenta los **versos** (líneas) y las **estrofas** (bloques) antes de responder preguntas de estructura.",
+            "Distingue al **hablante lírico** (voz del poema) del poeta real.",
+            "Revisa la última vocal acentuada de cada verso: vocales + consonantes = **rima consonante**; solo vocales = **rima asonante**.",
+            "Si un objeto o elemento de la naturaleza habla, llora, ríe o duerme, es una **personificación**.",
+            "Si dos elementos se vinculan con «como», «parece» o «cual», es una **comparación**."
           ]
         },
         {

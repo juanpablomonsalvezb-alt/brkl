@@ -34,7 +34,7 @@
           "derechaItems": [
             "Usar correctamente There is (singular) y There are (plural).",
             "Formar negaciones con There isn't y There aren't.",
-            "Escribir descripciones breves y claras de tu ciudad en inglés."
+            "Hacer preguntas con Is there...? / Are there...? y describir tu ciudad."
           ]
         },
         {
@@ -47,7 +47,8 @@
           "filas": [
             ["Afirmativa", "There is a museum.", "There are two parks."],
             ["Negativa", "There isn't an airport.", "There aren't any trains."],
-            ["Pregunta", "Is there a beach?", "Are there hotels?"]
+            ["Pregunta", "Is there a beach?", "Are there hotels?"],
+            ["Respuesta corta", "Yes, there is. / No, there isn't.", "Yes, there are. / No, there aren't."]
           ]
         },
         {
@@ -61,23 +62,48 @@
     },
     {
       "numero": 2,
-      "tituloCorto": "Writing Clear Descriptions",
-      "subtituloIndice": "Ejemplos resueltos y errores frecuentes",
-      "textoVoz": "Veamos cómo escribir un párrafo breve describiendo una ciudad usando There is, There are y el vocabulario de viajes.",
+      "tituloCorto": "Using a / an, some and any",
+      "subtituloIndice": "Cómo elegir las palabras que acompañan a There is y There are",
+      "textoVoz": "Para que tus descripciones suenen naturales en inglés, conviene dominar cuándo usar a, an, some y any junto a There is y There are.",
       "bloques": [
         {
-          "tipo": "ejemplo",
-          "kicker": "Example 1 · Completing sentences",
-          "enunciado": "Completa con *There is* o *There are*: (a) ___ a big park near my house. (b) ___ three buses at the station.",
-          "pasos": [
-            "En (a), *a big park* es singular (un parque grande), por lo tanto usamos **There is**.",
-            "En (b), *three buses* es plural (tres buses), por lo tanto usamos **There are**."
+          "tipo": "subtitulo",
+          "texto": "2.2 Palabras compañeras: a / an, some y any"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Cuando hablas de un solo elemento con **There is**, usas **a** antes de sonido consonántico (*a park, a museum, a hotel*) y **an** antes de sonido vocálico (*an airport, an island, an old bridge*). Cuando hablas en plural con **There are**, puedes usar un número (*three beaches*), **some** en afirmativo (*There are some restaurants*) o **any** en negativo y preguntas (*There aren't any trains*, *Are there any buses?*)."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": ["Palabra", "Cuándo se usa", "Ejemplo"],
+          "filas": [
+            ["a", "Singular + sonido consonántico", "There is a big library."],
+            ["an", "Singular + sonido vocálico", "There is an airport near the city."],
+            ["some", "Plural en oraciones afirmativas", "There are some museums downtown."],
+            ["any", "Plural en negativas y preguntas", "There aren't any subways in my town."]
           ]
         },
         {
           "tipo": "pausa_reflexiva",
           "pregunta": "¿Por qué decimos «There is an airport» con an y no con a?",
           "respuesta": "Porque la palabra airport comienza con sonido vocálico; en inglés usamos an antes de sonido de vocal y a antes de sonido consonántico."
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Describing Your City or Town",
+      "subtituloIndice": "Cómo conectar oraciones con and, but y adjetivos simples",
+      "textoVoz": "Para escribir un párrafo completo sobre tu ciudad o un destino turístico, combina There is y There are con conectores simples como and y but.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "2.3 Del enunciado suelto al párrafo descriptivo"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un buen texto descriptivo en quinto básico no necesita oraciones muy largas. Basta con unir ideas claras usando **and** (y, para sumar) y **but** (pero, para contrastar). Por ejemplo: *«In my town, there is a beautiful beach and there are two parks, but there isn't a subway.»* Observa que los adjetivos en inglés (*beautiful, big, small, quiet*) siempre van **antes** del sustantivo."
         },
         {
           "tipo": "alerta",
@@ -89,14 +115,55 @@
       ]
     },
     {
-      "numero": 3,
-      "tituloCorto": "Summary for the Exam",
-      "subtituloIndice": "Lista de control para escribir en inglés",
-      "textoVoz": "Para cerrar el capítulo dos de Inglés, revisa estas cuatro reglas prácticas antes de pasar a tus ejercicios.",
+      "numero": 4,
+      "tituloCorto": "Guided Examples (Exam Practice)",
+      "subtituloIndice": "Tres ejercicios graduados de gramática y escritura descriptiva",
+      "textoVoz": "Practiquemos tres ejercicios graduados con There is y There are para asegurar cada detalle antes de la evaluación.",
       "bloques": [
         {
+          "tipo": "ejemplo",
+          "kicker": "Example 1 · Completing sentences (basic)",
+          "enunciado": "Completa con *There is* o *There are*: (a) ___ a big park near my house. (b) ___ three buses at the station.",
+          "pasos": [
+            "En (a), *a big park* es singular (un parque grande), por lo tanto usamos **There is**.",
+            "En (b), *three buses* es plural (tres buses), por lo tanto usamos **There are**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Example 2 · Turning sentences into questions (intermediate)",
+          "enunciado": "Transforma en pregunta y responde en forma negativa corta: (a) «There is a museum in your town.» (b) «There are trains in this city.»",
+          "pasos": [
+            "En (a), invertimos *There is* -> ***Is there a museum in your town?*** Respuesta negativa: ***No, there isn't.***",
+            "En (b), invertimos *There are* -> ***Are there any trains in this city?*** Respuesta negativa: ***No, there aren't.***"
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Example 3 · Reading a city description (Examen Libre MINEDUC style)",
+          "enunciado": "Lee: «Welcome to Puerto Varas! There is a big lake and there are many restaurants near the center. There isn't an airport in the town, but there is one in Puerto Montt.» Según el texto, ¿hay aeropuerto dentro de Puerto Varas?",
+          "pasos": [
+            "Buscamos la palabra *airport* en el texto.",
+            "Leemos la forma negativa: *«There isn't an airport in the town»*.",
+            "Respuesta: **No, there isn't.** (El aeropuerto está en Puerto Montt, no dentro de Puerto Varas)."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Summary for the Exam",
+      "subtituloIndice": "Lista de control para escribir y leer descripciones de lugares",
+      "textoVoz": "Para cerrar el capítulo dos de Inglés, revisa estas cinco reglas prácticas antes de pasar a tus ejercicios.",
+      "bloques": [
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Cuál de estas oraciones está escrita correctamente: «There are a nice hotel» o «There is a nice hotel»?",
+          "respuesta": "«There is a nice hotel», porque a nice hotel está en singular (un hotel agradable)."
+        },
+        {
           "tipo": "subtitulo",
-          "texto": "2.2 Key Takeaways"
+          "texto": "2.4 Key Takeaways"
         },
         {
           "tipo": "lista_numerada",
@@ -104,6 +171,7 @@
             "Usa *There is* + singular (*a / an*) y *There are* + plural.",
             "En negativo usa *There isn't* (singular) y *There aren't* (plural).",
             "En preguntas invierte el orden: *Is there...?* / *Are there...?*.",
+            "Usa *some* en plural afirmativo y *any* en plural negativo o preguntas.",
             "Nunca uses *have* para traducir «hay» al describir lugares."
           ]
         },

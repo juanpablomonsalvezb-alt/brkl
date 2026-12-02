@@ -4,42 +4,46 @@
   "curso": "5.º Básico",
   "asignatura": "Matemática",
   "capituloEtiqueta": "Capítulo 1 · Grandes números y valor posicional",
-  "fuenteMineduc": "Ministerio de Educación de Chile (2026). Matemática 5.º Básico, Guía Digital del Docente Tomo 1, Unidad 1: Grandes números. Objetivo de Aprendizaje OA 1.",
+  "fuenteMineduc": "Ministerio de Educación de Chile (2026). Matemática 5.º Básico, Guía Digital del Docente Tomo 1, Unidad 1: Grandes números (págs. 14 a 34). Objetivo de Aprendizaje OA 1.",
   "paginas": [
     {
       "numero": 1,
       "tituloCorto": "Números hasta la centena de millón",
-      "subtituloIndice": "Lectura, escritura y valor posicional de grandes números",
-      "textoVoz": "Capítulo uno de Matemática. Grandes números y valor posicional. Cuando hablamos de la población de Chile, el presupuesto de un municipio o la distancia entre planetas, necesitamos números de más de seis cifras. En este capítulo aprenderás a leer, escribir, descomponer y comparar números naturales hasta más de cien millones.",
+      "subtituloIndice": "Cómo leer y organizar cantidades mayores a un millón",
+      "textoVoz": "Capítulo uno de Matemática. Grandes números y valor posicional. Cuando observas la población total de Chile, el presupuesto anual de una ciudad o la distancia entre la Tierra y el Sol, necesitas números que superan el millón. En este capítulo aprenderás a leer, escribir, descomponer, comparar y redondear números naturales hasta la centena de millón con total seguridad.",
       "bloques": [
         {
           "tipo": "apertura",
           "numeroCapitulo": "01",
-          "etiquetaUnidad": "Unidad 1 · Grandes números · OA 1",
+          "etiquetaUnidad": "Módulo 1 · Grandes números y cuatro operaciones",
           "titulo": "Grandes números y valor posicional"
         },
         {
           "tipo": "bajada",
-          "texto": "Nuestro sistema de numeración es decimal y posicional: cada posición vale diez veces la posición a su derecha, y agrupamos las cifras de tres en tres (unidades, miles y millones) para leer cualquier número con facilidad."
+          "texto": "Nuestro sistema de numeración es decimal y posicional: cada posición a la izquierda vale diez veces más que la anterior, y agrupamos las cifras en períodos de tres en tres (unidades, miles y millones) para leer cualquier número grande sin perdernos."
         },
         {
           "tipo": "puente_doble",
           "izquierdaTitulo": "Lo que ya traes contigo",
           "izquierdaItems": [
-            "Leer y escribir números hasta 10 000.",
+            "Leer, escribir y ordenar números naturales hasta 10 000.",
             "Reconocer unidades, decenas, centenas y unidades de mil.",
             "Comparar números naturales usando los signos >, < e =."
           ],
           "derechaTitulo": "Lo que dominarás en este capítulo",
           "derechaItems": [
-            "Leer y escribir números hasta la centena de millón.",
-            "Descomponer grandes números en forma estándar y expandida.",
-            "Comparar, ordenar y redondear grandes números en contextos reales."
+            "Leer y escribir con cifras y palabras números hasta más de 100 millones.",
+            "Descomponer grandes números en forma estándar y forma expandida.",
+            "Comparar, ordenar en la recta numérica y redondear grandes números."
           ]
         },
         {
           "tipo": "subtitulo",
-          "texto": "1.1 Tabla de períodos y valor posicional"
+          "texto": "1.1 Los períodos de tres cifras: unidades, miles y millones"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Imagina que lees en un informe del Instituto Nacional de Estadísticas que Chile superó los **19 960 889 habitantes**. Si intentaras leer todos los dígitos juntos sin separarlos, sería muy fácil equivocarse. Por eso dividimos cualquier número en **períodos de tres cifras contados desde la derecha**: el primer período corresponde a las **unidades**, el segundo a los **miles** y el tercero a los **millones**."
         },
         {
           "tipo": "tabla",
@@ -54,23 +58,77 @@
           "tipo": "recuadro",
           "titulo": "Idea clave del capítulo",
           "parrafos": [
-            "Para leer un número grande como **19 458 310**, sepáralo en bloques de tres cifras desde la derecha: **19** (millones), **458** (mil) y **310**. Se lee: *diecinueve millones cuatrocientos cincuenta y ocho mil trescientos diez*."
+            "Para leer un número grande como **19 960 889**, léelo por bloques de izquierda a derecha nombrando el apellido de cada período: **diecinueve millones**, **novecientos sesenta mil**, **ochocientos ochenta y nueve**."
           ]
         }
       ]
     },
     {
       "numero": 2,
-      "tituloCorto": "Descomposición estándar y expandida",
-      "subtituloIndice": "Cómo expresar el valor real de cada dígito",
-      "textoVoz": "Un mismo dígito puede valer cantidades muy distintas según la posición que ocupa. En el número cinco millones quinientos mil, el primer cinco vale cinco millones y el segundo vale quinientos mil. Veamos cómo descomponer cualquier número.",
+      "tituloCorto": "Valor posicional y descomposición",
+      "subtituloIndice": "Forma estándar y forma expandida de un gran número",
+      "textoVoz": "En el sistema posicional, un mismo dígito puede representar valores completamente distintos según el lugar donde esté escrito. Descomponer un número nos permite ver el valor real que aporta cada cifra.",
       "bloques": [
         {
+          "tipo": "subtitulo",
+          "texto": "1.2 Un mismo dígito, distintos valores"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Observa el número **5 450 200**. El dígito **5** aparece dos veces, pero no vale lo mismo en ambas posiciones: el primer 5 está en la unidad de millón y vale **5 000 000**, mientras que el segundo 5 está en la decena de mil y vale **50 000**. Es decir, el primer 5 vale cien veces más que el segundo."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 1.1 · Dos formas oficiales de descomponer un gran número",
+            "pie": "En ambos métodos se omiten los términos cuyo dígito es cero, pero el cero sigue siendo indispensable al escribir el número completo.",
+            "nodos": [
+              {
+                "titulo": "Forma estándar",
+                "detalle": "Suma el valor posicional directo de cada dígito: 4 000 000 + 300 000 + 7 000 + 500 + 20.",
+                "destacado": true
+              },
+              {
+                "titulo": "Forma expandida",
+                "detalle": "Multiplica cada dígito por su potencia de 10: 4 × 1 000 000 + 3 × 100 000 + 7 × 1 000 + 5 × 100 + 2 × 10.",
+                "destacado": true
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "También puedes componer un número a partir de su descomposición. Si te entregan **6 × 10 000 000 + 2 × 100 000 + 8 × 1 000 + 4 × 10**, debes ubicar cada dígito en su columna exacta y rellenar con **ceros** las posiciones que no aparecieron: obtienes **60 208 040**."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Si al número 3 482 100 le sumas 100 000, ¿qué único dígito cambia y cuál es el nuevo número?",
+          "respuesta": "Solo cambia el dígito de la centena de mil (el 4 sube a 5). El nuevo número es 3 582 100."
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Escritura, comparación y errores típicos",
+      "subtituloIndice": "Cómo escribir al dictado y evitar omisiones de ceros",
+      "textoVoz": "Uno de los desafíos más frecuentes con grandes números es pasar correctamente desde palabras a cifras cuando hay posiciones vacías con ceros. Veamos un ejemplo directo y el error más común que conviene evitar.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "1.3 Comparar grandes números paso a paso"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Cuando comparas dos números naturales grandes, el primer criterio es **contar cuántas cifras tiene cada uno**: el que tiene más cifras siempre es mayor (por ejemplo, 1 000 000 > 999 999 porque tiene 7 cifras contra 6). Si ambos tienen la misma cantidad de cifras, comparas **dígito por dígito desde la izquierda** hasta encontrar la primera posición en que difieren."
+        },
+        {
           "tipo": "ejemplo",
-          "kicker": "Ejemplo 1 · Descomposición completa",
-          "enunciado": "Descompón el número **4 307 520** en forma estándar y en forma expandida.",
+          "kicker": "Ejemplo 1 · Nivel directo (descomposición completa)",
+          "enunciado": "Escribe en forma estándar y en forma expandida el número **4 307 520**, e indica cómo se lee con palabras.",
           "pasos": [
-            "Identificamos el valor de cada dígito distinto de cero: 4 UMi = 4 000 000; 3 CM = 300 000; 7 UM = 7 000; 5 C = 500; 2 D = 20.",
+            "Separamos por períodos desde la derecha: **4** (millones), **307** (miles) y **520** (unidades).",
+            "Lectura en palabras: *cuatro millones trescientos siete mil quinientos veinte*.",
             "**Forma estándar:** 4 000 000 + 300 000 + 7 000 + 500 + 20.",
             "**Forma expandida:** 4 × 1 000 000 + 3 × 100 000 + 7 × 1 000 + 5 × 100 + 2 × 10."
           ]
@@ -79,44 +137,96 @@
           "tipo": "alerta",
           "titulo": "Error frecuente que conviene evitar",
           "parrafos": [
-            "Al escribir con cifras un número dictado como «dos millones cinco mil treinta», nunca omitas los ceros de las posiciones vacías. Completa cada período de tres cifras: **2 005 030** (no 2 530)."
+            "Al escribir con cifras un número dictado como «dos millones cinco mil treinta», muchos estudiantes omiten los ceros intermedios y escriben 2 530 o 205 030.",
+            "Para evitarlo, dibuja siempre tres espacios para los miles y tres para las unidades: **2 | _ _ _ | _ _ _**. Luego completa «cinco» en los miles (**005**) y «treinta» en las unidades (**030**), obteniendo **2 005 030**."
           ]
-        },
-        {
-          "tipo": "pausa_reflexiva",
-          "pregunta": "¿Cuál es la diferencia de valor entre los dos dígitos 7 en el número 7 070 000?",
-          "respuesta": "El primero vale 7 000 000 (siete millones) y el segundo vale 70 000 (setenta mil); el primero es cien veces mayor que el segundo."
         }
       ]
     },
     {
-      "numero": 3,
-      "tituloCorto": "Comparación, orden y síntesis",
-      "subtituloIndice": "Reglas clave para el Examen Libre MINEDUC",
-      "textoVoz": "Para comparar grandes números, primero cuenta cuántas cifras tiene cada uno: el que tiene más cifras siempre es mayor. Si tienen la misma cantidad de cifras, compara dígito a dígito desde la izquierda.",
+      "numero": 4,
+      "tituloCorto": "Redondeo y problemas resueltos",
+      "subtituloIndice": "Estimar magnitudes y resolver contextos tipo Examen Libre",
+      "textoVoz": "En la vida diaria rara vez decimos que una ciudad tiene exactamente un millón doscientos cuarenta y cinco mil ochocientos habitantes; solemos redondear a la centena de mil o al millón más cercano. Practiquemos con dos problemas graduados.",
       "bloques": [
         {
+          "tipo": "subtitulo",
+          "texto": "1.4 Cómo redondear grandes números con precisión"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Para redondear un número a una posición dada (por ejemplo, a la **decena de mil**), subrayas esa posición y miras el **dígito inmediatamente a su derecha**. Si ese dígito es **0, 1, 2, 3 o 4**, la cifra subrayada se mantiene igual; si es **5, 6, 7, 8 o 9**, la cifra subrayada sube en 1. Todas las cifras a la derecha pasan a ser ceros."
+        },
+        {
           "tipo": "ejemplo",
-          "kicker": "Ejemplo 2 · Estilo Examen Libre MINEDUC",
-          "enunciado": "En un censo regional se registraron tres comunas: Comuna A = 1 245 800 hab., Comuna B = 985 400 hab. y Comuna C = 1 254 100 hab. Ordénalas de mayor a menor.",
+          "kicker": "Ejemplo 2 · Nivel intermedio (redondeo)",
+          "enunciado": "Redondea el número **6 478 210** a la **centena de mil** más cercana y luego a la **unidad de millón** más cercana.",
           "pasos": [
-            "Comparamos cantidad de cifras: A y C tienen 7 cifras; B tiene 6 cifras, por lo tanto B es la menor.",
-            "Comparamos A (1 245 800) y C (1 254 100) de izquierda a derecha: empatan en 1 y 2, pero en la decena de mil 5 > 4.",
-            "Orden de mayor a menor: **Comuna C (1 254 100) > Comuna A (1 245 800) > Comuna B (985 400)**."
+            "Para redondear a la **centena de mil**, ubicamos el dígito 4 (400 000) y miramos el dígito de su derecha: es **7** (mayor o igual que 5).",
+            "Como 7 ≥ 5, el 4 sube a 5 y el resto pasa a cero: **6 500 000**.",
+            "Para redondear a la **unidad de millón**, ubicamos el 6 y miramos el dígito de su derecha: es **4** (menor que 5).",
+            "Como 4 < 5, el 6 se mantiene y el resto pasa a cero: **6 000 000**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Estilo Examen Libre MINEDUC",
+          "enunciado": "En un censo regional se registraron tres comunas: Comuna A = **1 245 800** habitantes, Comuna B = **985 400** habitantes y Comuna C = **1 254 100** habitantes. Ordénalas de mayor a menor e indica cuál tiene aproximadamente un millón de habitantes.",
+          "pasos": [
+            "Comparamos la cantidad de cifras: A y C tienen 7 cifras; B tiene 6 cifras, por lo que **B es la menor**.",
+            "Comparamos A (1 245 800) y C (1 254 100) de izquierda a derecha: empatan en 1 UMi y 2 CM, pero en la decena de mil 5 > 4, por lo que **C > A**.",
+            "Orden de mayor a menor: **Comuna C (1 254 100) > Comuna A (1 245 800) > Comuna B (985 400)**.",
+            "Al redondear Comuna B (985 400) a la centena de mil o millón más cercano, resulta **1 000 000**: Comuna B tiene aproximadamente un millón de habitantes."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Cuál es el mayor número de 6 cifras que puedes escribir usando solo dígitos distintos?",
+          "respuesta": "Ordenando los dígitos más grandes de izquierda a derecha: 987 654."
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Síntesis y guía de referencia",
+      "subtituloIndice": "Tabla resumen y estrategia para el Examen Libre",
+      "textoVoz": "Para cerrar el capítulo uno, revisa esta tabla de equivalencias de potencias de diez y los cuatro pasos clave para no equivocarte nunca con grandes números.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "1.5 Equivalencias clave del sistema decimal"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": ["Nombre de la posición", "Abreviatura", "Valor en unidades", "Equivalencia"],
+          "filas": [
+            ["Unidad de mil", "UM", "1 000", "10 centenas"],
+            ["Decena de mil", "DM", "10 000", "10 unidades de mil"],
+            ["Centena de mil", "CM", "100 000", "10 decenas de mil"],
+            ["Unidad de millón", "UMi", "1 000 000", "10 centenas de mil"],
+            ["Decena de millón", "DMi", "10 000 000", "10 unidades de millón"],
+            ["Centena de millón", "CMi", "100 000 000", "10 decenas de millón"]
           ]
         },
         {
           "tipo": "lista_numerada",
           "items": [
-            "Agrupa siempre los dígitos de tres en tres desde la derecha para leer y escribir sin errores.",
-            "Cada período vacío debe completarse con ceros (ejemplo: 3 000 400).",
-            "Al comparar números naturales, primero cuenta cifras y luego compara de izquierda a derecha.",
-            "Para redondear a una posición, mira el dígito de su derecha: si es 5 o más, sube en 1; si es menor que 5, se mantiene."
+            "Separa siempre los grandes números en períodos de tres cifras desde la derecha.",
+            "Usa espacios vacíos con ceros al escribir números dictados para no saltar posiciones.",
+            "En forma estándar sumas valores (300 000); en forma expandida multiplicas por potencias de 10 (3 × 100 000).",
+            "Para redondear, mira solo el dígito inmediatamente a la derecha de la posición pedida (si es 5 o más, sube en 1)."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Estrategia para el Examen Libre",
+          "parrafos": [
+            "Si una pregunta te pide el **valor posicional** de un dígito (por ejemplo el 7 en 4 720 000), recuerda distinguir entre la **posición** (centena de mil) y el **valor** (700 000). Lee con cuidado cuál de los dos te preguntan."
           ]
         },
         {
           "tipo": "fuente",
-          "texto": "Fuente curricular: Ministerio de Educación de Chile (2026). Matemática 5.º Básico, Guía Digital del Docente Tomo 1, Unidad 1. Objetivo de Aprendizaje OA 1."
+          "texto": "Fuente curricular: Ministerio de Educación de Chile (2026). Matemática 5.º Básico, Guía Digital del Docente Tomo 1, Unidad 1: Grandes números (págs. 14 a 34). Objetivo de Aprendizaje OA 1."
         }
       ]
     }

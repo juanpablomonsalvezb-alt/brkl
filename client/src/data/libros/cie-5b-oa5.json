@@ -9,7 +9,7 @@
     {
       "numero": 1,
       "tituloCorto": "Nutrientes y su función en el organismo",
-      "subtituloIndice": "Proteínas, carbohidratos, lípidos, vitaminas y agua",
+      "subtituloIndice": "Por qué comer bien es mucho más que quitar el hambre",
       "textoVoz": "Capítulo cuatro de Ciencias Naturales. Alimentación saludable y nutrientes. Comer bien no significa solo quitar el hambre: significa entregarle al cuerpo los materiales y la energía que necesita para crecer, reparar tejidos y defenderse de enfermedades.",
       "bloques": [
         {
@@ -21,6 +21,18 @@
         {
           "tipo": "bajada",
           "texto": "Cada grupo de nutrientes cumple una función específica en tu cuerpo: energía inmediata, reserva energética, construcción de músculos y regulación de procesos vitales."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Alimento no es lo mismo que nutriente"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En la vida diaria solemos usar alimento y nutriente como sinónimos, pero en Ciencias tienen significados distintos. Un **alimento** es todo producto natural o elaborado que ingerimos (como una manzana, un plato de lentejas o un trozo de pan). Los **nutrientes**, en cambio, son las sustancias químicas útiles que el sistema digestivo extrae de esos alimentos para llevarlas a las células."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un mismo alimento suele contener varios nutrientes a la vez, pero casi siempre predomina uno o dos. Por ejemplo, las lentejas aportan principalmente proteínas y carbohidratos, mientras que la palta destaca por sus lípidos saludables y vitaminas."
         },
         {
           "tipo": "figura",
@@ -40,47 +52,148 @@
           }
         },
         {
-          "tipo": "tabla",
-          "columnas": ["Nutriente", "Función principal", "Alimentos fuente"],
-          "filas": [
-            ["Carbohidratos", "Energía inmediata para moverse y pensar", "Pan integral, arroz, fideos, avena, papas"],
-            ["Proteínas", "Construcción y reparación de tejidos y músculos", "Legumbres, huevos, pescado, carnes, lácteos"],
-            ["Lípidos (grasas)", "Reserva energética y protección de órganos", "Palta, aceite de oliva, frutos secos"],
-            ["Vitaminas y minerales", "Regulan funciones y fortalecen defensas", "Frutas, verduras frescas y agua"]
-          ]
-        },
-        {
           "tipo": "recuadro",
           "titulo": "Idea clave del capítulo",
           "parrafos": [
-            "Una **dieta equilibrada** combina todos los grupos de nutrientes en porciones adecuadas a la edad y actividad física, priorizando agua y alimentos naturales sobre ultraprocesados con sellos «Alto en»."
+            "Una **dieta equilibrada** combina todos los grupos de nutrientes en porciones adecuadas a la edad y actividad física, priorizando agua y alimentos naturales sobre productos ultraprocesados."
           ]
         }
       ]
     },
     {
       "numero": 2,
-      "tituloCorto": "Etiquetado nutricional y casos resueltos",
-      "subtituloIndice": "Cómo leer sellos y elegir colaciones saludables",
-      "textoVoz": "En Chile, los sellos negros «Alto en» advierten exceso de azúcares, grasas saturadas, sodio o calorías. Aprender a leerlos te ayuda a tomar decisiones saludables cada día.",
+      "tituloCorto": "Los cuatro grupos de nutrientes y el agua",
+      "subtituloIndice": "Función energética, constructora y reguladora en detalle",
+      "textoVoz": "Cada nutriente tiene una misión clara: los carbohidratos entregan energía rápida, los lípidos guardan energía de reserva, las proteínas construyen tejidos y las vitaminas con minerales regulan el organismo.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Clasificación según su función en el cuerpo"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los **carbohidratos** son el combustible rápido que usan tu cerebro y tus músculos para estudiar, caminar o jugar. Los **lípidos** (grasas y aceites) almacenan energía de reserva, protegen órganos internos y forman parte de las membranas celulares; conviene preferir grasas saludables (palta, aceite de oliva, frutos secos) por sobre las grasas saturadas."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Las **proteínas** actúan como los ladrillos del organismo: permiten crecer, formar músculos y reparar heridas. Por último, las **vitaminas y minerales** (como el calcio para los huesos o el hierro para la sangre) no entregan calorías, pero regulan reacciones vitales y fortalecen las defensas. Todo esto ocurre gracias al **agua**, que representa cerca del 60 % al 70 % de tu cuerpo."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": ["Nutriente", "Función principal", "Alimentos fuente"],
+          "filas": [
+            ["Carbohidratos", "Energía inmediata para moverse y pensar", "Pan integral, arroz, fideos, avena, papas, frutas"],
+            ["Proteínas", "Construcción y reparación de tejidos y músculos", "Legumbres, huevos, pescado, pollo, carnes magras, lácteos"],
+            ["Lípidos (grasas)", "Reserva energética y protección de órganos", "Palta, aceite de oliva, nueces, almendras, semillas"],
+            ["Vitaminas y minerales", "Regulan funciones y fortalecen defensas", "Frutas, verduras de distintos colores, lácteos"],
+            ["Agua", "Hidratación, transporte de nutrientes y regulación térmica", "Agua pura, infusiones sin azúcar, frutas frescas"]
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Si una persona deja de consumir frutas y verduras durante varias semanas, pero sigue comiendo pan y carne, ¿qué grupo de nutrientes le faltará principalmente?",
+          "respuesta": "Le faltarán vitaminas, minerales y fibra alimentaria, lo que puede debilitar sus defensas y afectar la regulación del organismo, aunque tenga suficiente energía y proteínas."
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Etiquetado nutricional y sellos en Chile",
+      "subtituloIndice": "Cómo leer la tabla nutricional y los sellos negros «Alto en»",
+      "textoVoz": "En Chile, la Ley de Etiquetado obliga a poner sellos negros en los envases que superan los límites saludables de azúcares, grasas saturadas, sodio o calorías. Aprender a leerlos te protege de enfermedades.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Los cuatro sellos de advertencia y las porciones"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En los supermercados chilenos verás octágonos negros con la frase **«Alto en»** para cuatro nutrientes críticos: **azúcares**, **grasas saturadas**, **sodio** y **calorías**. Mientras menos sellos tenga un alimento envasado, mejor opción suele ser para el consumo diario. Los alimentos naturales frescos (frutas, verduras, huevos, legumbres) no llevan sellos porque no tienen ingredientes críticos añadidos."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Al revisar una **información nutricional**, fíjate siempre en dos columnas: la columna **por 100 g** (útil para comparar dos productos distintos de forma justa) y la columna **por porción** (que indica cuánto comes realmente en una taza, vaso o unidad)."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": ["Sello «Alto en»", "Riesgo si se consume en exceso", "Alternativa saludable"],
+          "filas": [
+            ["Azúcares", "Caries, sobrepeso y riesgo de diabetes tipo 2", "Fruta fresca, agua saborizada con limón o menta"],
+            ["Grasas saturadas", "Acumulación de colesterol y problemas cardiovasculares", "Palta, frutos secos sin sal, aceite de oliva"],
+            ["Sodio", "Aumento de la presión arterial (hipertensión)", "Condimentar con orégano, ajo o limón en vez de sal extra"],
+            ["Calorías", "Desequilibrio energético y aumento de peso no saludable", "Porciones moderadas y actividad física diaria"]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente en el Examen Libre",
+          "parrafos": [
+            "Muchos estudiantes creen que los **lípidos** son «malos» y deben eliminarse por completo. Eso es falso: el cuerpo necesita grasas saludables en porciones moderadas. Lo dañino es el exceso de **grasas saturadas** y alimentos ultraprocesados."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Casos resueltos graduados",
+      "subtituloIndice": "Cómo elegir colaciones, interpretar tablas y responder preguntas tipo Examen Libre",
+      "textoVoz": "Resolvamos tres casos prácticos de alimentación saludable para entrenar el tipo de razonamiento que evalúa el Examen Libre.",
       "bloques": [
         {
           "tipo": "ejemplo",
-          "kicker": "Ejemplo 1 · Estilo Examen Libre MINEDUC",
+          "kicker": "Ejemplo 1 · Nutrientes según la actividad física (nivel básico)",
           "enunciado": "Un estudiante practica fútbol tres veces por semana y necesita energía rápida antes de entrenar y materiales para reparar sus músculos después. ¿Qué nutrientes cumplen cada función?",
           "pasos": [
-            "Para energía inmediata antes del ejercicio: **carbohidratos** (por ejemplo, fruta o avena).",
-            "Para reparar y construir tejido muscular después: **proteínas** (por ejemplo, huevo, yogur o legumbres).",
-            "Acompañar siempre con **agua** para reponer líquidos."
+            "Para energía inmediata antes del ejercicio: **carbohidratos** (por ejemplo, un plátano o avena).",
+            "Para reparar y construir tejido muscular después: **proteínas** (por ejemplo, huevo, yogur natural o legumbres).",
+            "Acompañar siempre con **agua** antes, durante y después para reponer los líquidos perdidos al sudar."
           ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Comparar dos colaciones escolares (nivel intermedio)",
+          "enunciado": "Colación A: galletas rellenas (3 sellos: Alto en calorías, azúcares y grasas saturadas) más jugo en caja azucarado. Colación B: yogur natural sin azúcar, una manzana y un puñado pequeño de nueces. ¿Cuál es más equilibrada y por qué?",
+          "pasos": [
+            "Analizamos la Colación A: aporta exceso de azúcares y grasas saturadas, pero casi nada de proteínas ni vitaminas.",
+            "Analizamos la Colación B: el yogur aporta **proteínas y calcio**, la manzana aporta **carbohidratos, vitaminas y fibra**, y las nueces entregan **lípidos saludables**.",
+            "Conclusión: la **Colación B** es mucho más saludable y equilibrada para una jornada de estudio."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Equilibrio energético (estilo Examen Libre MINEDUC)",
+          "enunciado": "Dos niños de 10 años comen exactamente la misma cantidad de calorías diarias. Sin embargo, el niño A realiza 1 hora diaria de deporte y el niño B pasa toda la tarde frente a pantallas. ¿Por qué el requerimiento calórico no es igual para ambos?",
+          "pasos": [
+            "El requerimiento energético depende de la edad, el crecimiento y el **nivel de actividad física**.",
+            "El niño A gasta más energía moviendo sus músculos, por lo que utiliza las calorías ingeridas.",
+            "El niño B gasta menos energía; si consume más calorías de las que gasta de forma sostenida, su cuerpo almacena el exceso como grasa corporal, aumentando el riesgo de sobrepeso."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Síntesis final y hábitos saludables",
+      "subtituloIndice": "Checklist esencial para el Examen Libre y la vida diaria",
+      "textoVoz": "Para terminar, repasa las cinco ideas clave sobre nutrientes, sellos y hábitos saludables.",
+      "bloques": [
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué las guías alimentarias recomiendan tomar agua en lugar de bebidas azucaradas aunque ambas sean líquidas?",
+          "respuesta": "Porque el agua hidrata sin aportar azúcares añadidos ni calorías vacías, mientras que las bebidas azucaradas elevan bruscamente el azúcar en sangre y favorecen caries y sobrepeso."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Ideas esenciales para el Examen Libre"
         },
         {
           "tipo": "lista_numerada",
           "items": [
             "Carbohidratos = energía rápida; Lípidos = energía de reserva; Proteínas = construcción y reparación.",
-            "Vitaminas y minerales no aportan calorías, pero son indispensables para las defensas.",
-            "Prefiere alimentos sin sellos «Alto en» y bebe agua a lo largo del día.",
-            "El exceso de azúcares y grasas saturadas favorece el sobrepeso y enfermedades cardiovasculares."
+            "Vitaminas y minerales no aportan calorías, pero son indispensables para las defensas y la regulación.",
+            "El agua es un nutriente esencial: transporta sustancias y regula la temperatura corporal.",
+            "Prefiere alimentos naturales y sin sellos «Alto en» (azúcares, grasas saturadas, sodio, calorías).",
+            "La alimentación saludable siempre se complementa con actividad física regular y buen descanso."
           ]
         },
         {
