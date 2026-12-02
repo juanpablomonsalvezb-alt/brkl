@@ -451,11 +451,13 @@ export default function VorticeAula() {
               </div>
             </div>
 
-            <p className="vx-aula-sidebar-label">Capítulos</p>
+            <p className="vx-aula-sidebar-label">Contenidos del curso</p>
             {leccionesAgrupadas.map(([nombreModulo, items]) => (
               <div key={nombreModulo} className="vx-aula-grupo">
-                <div className="vx-aula-grupo-titulo">{nombreModulo}</div>
-                {items.map((item) => {
+                <div className="vx-aula-grupo-titulo">
+                  {nombreModulo} ({items.length})
+                </div>
+                {items.map((item, idxItem) => {
                   const activo = item.oaId === leccion.oaId;
                   const lograda = Boolean(mapaProgreso[item.oaId]?.practicaLograda);
                   return (
@@ -471,7 +473,7 @@ export default function VorticeAula() {
                         <Circle size={15} style={{ color: "#9AA1AE", flexShrink: 0, marginTop: 2 }} />
                       )}
                       <span>
-                        <span className="vx-aula-item-codigo">{item.codigo}</span>
+                        <span className="vx-aula-item-codigo">Contenido {idxItem + 1} de {items.length}</span>
                         <span className="vx-aula-item-titulo">{item.titulo}</span>
                       </span>
                     </button>
@@ -483,13 +485,63 @@ export default function VorticeAula() {
         )}
 
         <main className="vx-aula-main">
-          <div className="vx-aula-cabecera">
-            <p className="vx-aula-kicker">
-              {leccion.modulo} · {leccion.codigo}
-            </p>
-            <h1 className="vx-aula-h1">{leccion.titulo}</h1>
-            <p className="vx-aula-objetivo">{leccion.objetivo}</p>
-          </div>
+          {(() => {
+            const contenidosDelModulo = lecciones.filter((l) => (l.modulo || "Unidad 1") === (leccion.modulo || "Unidad 1"));
+            const posEnModulo = contenidosDelModulo.findIndex((l) => l.oaId === leccion.oaId);
+            const siguienteEnModulo = posEnModulo >= 0 && posEnModulo + 1 < contenidosDelModulo.length
+              ? contenidosDelModulo[posEnModulo + 1]
+              : null;
+            return (
+              <div className="vx-aula-cabecera">
+                <p className="vx-aula-kicker">
+                  {leccion.modulo} · Contenido {posEnModulo >= 0 ? posEnModulo + 1 : 1} de {contenidosDelModulo.length || 1}
+                </p>
+                <h1 className="vx-aula-h1">{leccion.titulo}</h1>
+                <p className="vx-aula-objetivo">{leccion.objetivo}</p>
+                <div
+                  style={{
+                    marginTop: 14,
+                    padding: "11px 16px",
+                    borderRadius: 12,
+                    background: "#FFFFFF",
+                    border: "1px solid var(--vx-line, #E6E0D6)",
+                    display: "flex",
+                    flexWrap: "wrap",
+                    alignItems: "center",
+                    justifyContent: "space-between",
+                    gap: 10,
+                    fontSize: 13.5,
+                  }}
+                >
+                  <span>
+                    <strong style={{ color: "var(--vx-primary, #1A4B8C)" }}>Estás viendo ahora:</strong> {leccion.titulo}
+                  </span>
+                  {siguienteEnModulo ? (
+                    <button
+                      type="button"
+                      onClick={() => navegarAOa(siguienteEnModulo.oaId)}
+                      style={{
+                        border: "none",
+                        background: "#F3EFE8",
+                        color: "var(--vx-ink, #14171F)",
+                        padding: "5px 12px",
+                        borderRadius: 999,
+                        fontSize: 12.5,
+                        fontWeight: 600,
+                        cursor: "pointer",
+                      }}
+                    >
+                      Después verás: {siguienteEnModulo.titulo} →
+                    </button>
+                  ) : (
+                    <span style={{ fontSize: 12.5, fontWeight: 600, color: "#B8531E" }}>
+                      Último contenido de este módulo
+                    </span>
+                  )}
+                </div>
+              </div>
+            );
+          })()}
 
           <nav className="vx-aula-stepper" aria-label="Pasos del capítulo">
             <button
@@ -609,7 +661,7 @@ export default function VorticeAula() {
                       <Film size={36} style={{ color: "var(--vx-primary, #1A4B8C)", margin: "0 auto" }} />
                       <h3>Video explicativo en producción</h3>
                       <p>
-                        Aquí se mostrará la cápsula en video de <strong>{leccion.codigo} · {leccion.titulo}</strong> (3 a 5 minutos). Mientras tanto, ya tienes el capítulo completo listo en el Modo Libro Editorial.
+                        Aquí se mostrará la cápsula en video de <strong>{leccion.titulo}</strong> (3 a 5 minutos). Mientras tanto, ya tienes el contenido completo listo en el Modo Libro Editorial.
                       </p>
                       <button type="button" className="vx-aula-btn-primario" onClick={() => setFormatoEstudio("libro")}>
                         Volver al Libro Editorial
@@ -632,7 +684,7 @@ export default function VorticeAula() {
                       <Presentation size={36} style={{ color: "var(--vx-accent, #B8531E)", margin: "0 auto" }} />
                       <h3>Presentación visual en producción</h3>
                       <p>
-                        Aquí quedará disponible la presentación interactiva por diapositivas de <strong>{leccion.codigo} · {leccion.titulo}</strong>. Mientras tanto puedes estudiar el capítulo completo en el Libro Editorial.
+                        Aquí quedará disponible la presentación interactiva por diapositivas de <strong>{leccion.titulo}</strong>. Mientras tanto puedes estudiar el contenido completo en el Libro Editorial.
                       </p>
                       <button type="button" className="vx-aula-btn-primario" onClick={() => setFormatoEstudio("libro")}>
                         Volver al Libro Editorial
@@ -645,7 +697,7 @@ export default function VorticeAula() {
               {formatoEstudio === "infografia" && (
                 <div className="vx-aula-card">
                   <h2 style={{ fontFamily: "Newsreader, Georgia, serif", fontSize: 22, marginTop: 0 }}>
-                    Síntesis visual · {leccion.codigo}
+                    Síntesis visual · {leccion.titulo}
                   </h2>
                   <p style={{ fontSize: 14, color: "var(--vx-muted, #525A6B)", marginBottom: 18 }}>
                     Resumen de conceptos clave y mapa mental del capítulo (lámina ilustrada descargable en producción).
@@ -817,7 +869,7 @@ export default function VorticeAula() {
           {pasoSimple === "comprobar" && (
             <div className="vx-aula-card">
               <h2 style={{ fontFamily: "Newsreader, Georgia, serif", fontSize: 22, marginTop: 0 }}>
-                Comprobación del capítulo · {leccion.codigo}
+                Comprobación · {leccion.titulo}
               </h2>
               <p style={{ fontSize: 14.5, color: "var(--vx-muted, #525A6B)", marginBottom: 20 }}>
                 Responde estas 3 preguntas sin reloj para confirmar tu dominio antes de pasar al siguiente capítulo.

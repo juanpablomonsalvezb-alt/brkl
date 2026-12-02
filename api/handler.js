@@ -626,7 +626,7 @@ h1{font-size:2rem;line-height:1.2}a{color:#173a83}
     <link rel="preload" as="image" href="/images/hero-estudiante-900.webp"
           imagesrcset="/images/hero-estudiante-900.webp 900w, /images/hero-estudiante-1400.webp 1400w, /images/hero-estudiante.webp 1800w"
           imagesizes="(max-width: 760px) 100vw, 70vw" fetchpriority="high">
-    <script type="module" crossorigin src="/assets/index-CpDgJ7T9.js"></script>
+    <script type="module" crossorigin src="/assets/index-Dkx8RY4S.js"></script>
     <link rel="modulepreload" crossorigin href="/assets/icons-82IyDMBP.js">
     <link rel="modulepreload" crossorigin href="/assets/motion-ICdN4oaI.js">
     <link rel="modulepreload" crossorigin href="/assets/react-DFyZXE2f.js">

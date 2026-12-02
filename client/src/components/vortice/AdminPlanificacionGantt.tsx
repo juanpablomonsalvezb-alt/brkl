@@ -1,5 +1,6 @@
-// Panel administrativo de Carta Gantt Anual, Estándar Medible de Módulos y Cobertura
-// de Contenidos para los 12 cursos de Barkley Instituto (1.º Básico a 4.º Medio).
+// Panel administrativo de Carta Gantt Anual, Estándar Medible de Módulos, Desglose Operativo
+// por Módulo/Contenido y Cobertura de los 12 cursos de Barkley Instituto (1.º Básico a 4.º Medio).
+import { useMemo, useState } from "react";
 import { Link } from "wouter";
 import { BookOpen, Calendar, ExternalLink, Film, Headphones, Image as ImageIcon, Layers, Presentation } from "lucide-react";
 import { MALLAS_CURRICULARES } from "@/data/mallas/mallasCurriculares";
@@ -67,7 +68,44 @@ const ESTANDAR_MODULOS = [
   { recurso: "Práctica + Comprob.", icono: Layers, b14: "3–4 + 3", b56: "4–6 + 3–5", b78: "5–7 + 5", m14: "5–8 + 5", criterio: "Ciclo corto de dominio con pistas" },
 ] as const;
 
+const OAS_DENSOS = new Set([
+  "OA 4", "OA 6", "OA 7", "OA 13", "OA 22", // Matemática densos
+  "OA 1", "OA 5", "OA 10", // Ciencias densos
+  "OA 2", "OA 6", "OA 9", // Historia densos
+]);
+
 export default function AdminPlanificacionGantt() {
+  const [asignaturaDetalle, setAsignaturaDetalle] = useState<string>("matematica");
+  const malla5b = useMemo(() => MALLAS_CURRICULARES.find((m) => m.nivelId === "5b")!, []);
+  const asigSeleccionada = useMemo(
+    () => malla5b.asignaturas.find((a) => a.slug === asignaturaDetalle) ?? malla5b.asignaturas[0],
+    [malla5b, asignaturaDetalle],
+  );
+
+  const modulosDetalle = useMemo(() => {
+    const mapa = new Map<string, { nombre: string; semestre: string; contenidos: typeof asigSeleccionada.oas[number][] }>();
+    for (const item of asigSeleccionada.oas) {
+      const clave = `${item.semestre} · ${item.unidad}`;
+      const actual = mapa.get(clave) ?? { nombre: item.unidad, semestre: item.semestre, contenidos: [] };
+      actual.contenidos.push(item);
+      mapa.set(clave, actual);
+    }
+    return Array.from(mapa.values()).map((mod, idx) => {
+      const videos = mod.contenidos.reduce((s, c) => s + (OAS_DENSOS.has(c.oaCodigo) ? 2 : 1), 0);
+      const presentaciones = mod.contenidos.length;
+      const infografias = mod.contenidos.length;
+      const podcasts = mod.contenidos.length;
+      return {
+        numero: idx + 1,
+        ...mod,
+        videos,
+        presentaciones,
+        infografias,
+        podcasts,
+      };
+    });
+  }, [asigSeleccionada]);
+
   const totalOas = COBERTURA_12_CURSOS.reduce((s, c) => s + c.oasUce, 0);
   const totalModulos = COBERTURA_12_CURSOS.reduce((s, c) => s + c.modulosEstimados, 0);
   const totalGuias = COBERTURA_12_CURSOS.reduce((s, c) => s + c.guiasListas, 0);
@@ -249,6 +287,103 @@ export default function AdminPlanificacionGantt() {
               })}
             </tbody>
           </table>
+        </div>
+      </section>
+
+      <section className="vxa-card">
+        <h2 style={{ margin: "0 0 6px", fontSize: 18, fontWeight: 600 }}>
+          Desglose Operativo por Módulo y Recursos · 5.º Básico
+        </h2>
+        <p style={{ margin: "0 0 14px", fontSize: 13.5, color: "var(--vx-muted)" }}>
+          Selecciona una asignatura para ver cuántos contenidos tiene cada módulo, cuáles son sus títulos visibles para el estudiante y cuántos videos, presentaciones, podcasts e infografías requiere producir según su densidad.
+        </p>
+
+        <div style={{ display: "flex", flexWrap: "wrap", gap: 8, marginBottom: 18 }}>
+          {malla5b.asignaturas.map((a) => {
+            const activa = a.slug === asigSeleccionada.slug;
+            return (
+              <button
+                key={a.slug}
+                type="button"
+                onClick={() => setAsignaturaDetalle(a.slug)}
+                style={{
+                  padding: "7px 14px",
+                  borderRadius: 999,
+                  border: `1px solid ${activa ? "#1A4B8C" : "var(--vx-line)"}`,
+                  background: activa ? "#1A4B8C" : "#FFFFFF",
+                  color: activa ? "#FFFFFF" : "var(--vx-ink)",
+                  fontSize: 13,
+                  fontWeight: 600,
+                  cursor: "pointer",
+                }}
+              >
+                {a.nombre} ({a.oas.length} contenidos)
+              </button>
+            );
+          })}
+        </div>
+
+        <div style={{ display: "flex", flexDirection: "column", gap: 14 }}>
+          {modulosDetalle.map((mod) => (
+            <div
+              key={`${asigSeleccionada.slug}-${mod.numero}`}
+              style={{
+                border: "1px solid var(--vx-line)",
+                borderRadius: 14,
+                padding: "16px 18px",
+                background: "#FAF8F5",
+              }}
+            >
+              <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "space-between", alignItems: "center", gap: 10, marginBottom: 10 }}>
+                <div>
+                  <span style={{ fontSize: 11.5, fontWeight: 700, color: "#B8531E", textTransform: "uppercase", letterSpacing: "0.06em" }}>
+                    {mod.semestre === "S1" ? "Semestre 1" : "Semestre 2"} · Módulo {mod.numero} ({mod.nombre})
+                  </span>
+                  <h3 style={{ margin: "2px 0 0", fontSize: 16, fontWeight: 700, color: "var(--vx-ink)" }}>
+                    {mod.contenidos.length} contenido(s) en este módulo
+                  </h3>
+                </div>
+                <div style={{ display: "flex", flexWrap: "wrap", gap: 8, fontSize: 12, fontWeight: 600 }}>
+                  <span style={{ padding: "4px 10px", borderRadius: 999, background: "#EBF2FB", color: "#1A4B8C" }}>
+                    {mod.videos} videos
+                  </span>
+                  <span style={{ padding: "4px 10px", borderRadius: 999, background: "#FFFFFF", border: "1px solid var(--vx-line)", color: "var(--vx-ink)" }}>
+                    {mod.presentaciones} presentaciones
+                  </span>
+                  <span style={{ padding: "4px 10px", borderRadius: 999, background: "#FFFFFF", border: "1px solid var(--vx-line)", color: "var(--vx-ink)" }}>
+                    {mod.podcasts} podcasts
+                  </span>
+                  <span style={{ padding: "4px 10px", borderRadius: 999, background: "#FFFFFF", border: "1px solid var(--vx-line)", color: "var(--vx-ink)" }}>
+                    {mod.infografias} infografías
+                  </span>
+                </div>
+              </div>
+
+              <ol style={{ margin: 0, paddingLeft: 20, display: "flex", flexDirection: "column", gap: 6, fontSize: 13.5 }}>
+                {mod.contenidos.map((c) => {
+                  const esDenso = OAS_DENSOS.has(c.oaCodigo);
+                  return (
+                    <li key={c.oaCodigo} style={{ color: "var(--vx-ink)" }}>
+                      <strong>{c.titulo}</strong>{" "}
+                      <span style={{ color: "var(--vx-muted)", fontSize: 12 }}>
+                        (ref. interna {c.oaCodigo} · {c.semanas})
+                      </span>
+                      {esDenso && (
+                        <span style={{ marginLeft: 8, padding: "1px 7px", borderRadius: 999, background: "#FFF3EE", color: "#B8531E", fontSize: 11, fontWeight: 700 }}>
+                          Contenido denso · 2 videos cortos
+                        </span>
+                      )}
+                      {c.estado === "listo" && (
+                        <span style={{ marginLeft: 8, padding: "1px 7px", borderRadius: 999, background: "#EBF2FB", color: "#1A4B8C", fontSize: 11, fontWeight: 700 }}>
+                          Guía Libro lista
+                        </span>
+                      )}
+                    </li>
+                  );
+                })}
+              </ol>
+            </div>
+          ))}
         </div>
       </section>
 
