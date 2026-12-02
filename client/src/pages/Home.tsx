@@ -42,6 +42,7 @@ import { useIsMobile } from "@/hooks/use-mobile";
 // Code-splitting: sección debajo del hero, no aporta al LCP, sacada del
 // bundle inicial (ver client/src/components/BarkleyTVSection.tsx).
 const BarkleyTVSection = lazy(() => import("@/components/BarkleyTVSection"));
+import MallasPdfLandingSection from "@/components/MallasPdfLandingSection";
 import PorDentroHub from "@/components/PorDentroHub";
 import { MetodoHerramientas } from "@/components/MetodoHerramientas";
 import PreguntasQueImportan from "@/components/PreguntasQueImportan";
@@ -1509,6 +1510,9 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      {/* === MALLAS CURRICULARES 2027 (PDF POR CURSO) === */}
+      <MallasPdfLandingSection />
 
       {/* === INSCRIPCIÓN (3 de 3) === */}
       <AdmisionSection anchorId="inscripcion" />
