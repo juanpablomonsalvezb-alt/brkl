@@ -25,29 +25,46 @@
         {
           "tipo": "figura",
           "figura": {
-            "tipo": "linea_tiempo",
-            "rotulo": "Figura 3.1 · Niveles de organización desde el más simple al más complejo",
-            "pie": "Cada nivel integra al anterior: las células forman tejidos, los tejidos forman órganos, los órganos forman sistemas y los sistemas forman el organismo.",
-            "hitos": [
+            "tipo": "ilustracion_anotada",
+            "rotulo": "Figura 3.1 · Los cinco niveles de organización biológica en el cuerpo humano",
+            "pie": "Cada nivel integra al anterior: las células especializadas forman tejidos, los tejidos forman órganos como el estómago, los órganos trabajan coordinados en sistemas y el conjunto da vida al organismo completo.",
+            "imagenSrc": "/images/libros/cie-5b-oa1-niveles.jpg",
+            "imagenAlt": "Ilustración científica de los cinco niveles de organización biológica: célula animal en corte, tejido epitelial, estómago, sistema digestivo y organismo humano completo.",
+            "etiquetas": [
               {
-                "fecha": "Nivel 1",
+                "numero": 1,
                 "titulo": "Célula",
-                "detalle": "Unidad básica de la vida (ej. célula muscular o neurona)."
+                "detalle": "Unidad mínima estructural y funcional de todo ser vivo (con membrana, citoplasma y núcleo).",
+                "xPct": 12,
+                "yPct": 77
               },
               {
-                "fecha": "Nivel 2",
+                "numero": 2,
                 "titulo": "Tejido",
-                "detalle": "Grupo de células similares con una misma función (ej. tejido muscular)."
+                "detalle": "Conjunto de células semejantes unidas que cumplen una misma función (por ejemplo, tejido epitelial).",
+                "xPct": 32,
+                "yPct": 77
               },
               {
-                "fecha": "Nivel 3",
+                "numero": 3,
                 "titulo": "Órgano",
-                "detalle": "Varios tejidos que trabajan juntos (ej. corazón o estómago)."
+                "detalle": "Estructura formada por distintos tejidos que trabajan juntos, como el estómago o el corazón.",
+                "xPct": 50,
+                "yPct": 77
               },
               {
-                "fecha": "Nivel 4 y 5",
-                "titulo": "Sistema y Organismo",
-                "detalle": "Órganos coordinados (sistema circulatorio) que dan vida al ser completo."
+                "numero": 4,
+                "titulo": "Sistema",
+                "detalle": "Grupo de órganos coordinados para una gran función vital, como el sistema digestivo.",
+                "xPct": 70,
+                "yPct": 84
+              },
+              {
+                "numero": 5,
+                "titulo": "Organismo",
+                "detalle": "Ser vivo completo capaz de crecer, nutrirse, relacionarse y mantenerse en equilibrio.",
+                "xPct": 89,
+                "yPct": 88
               }
             ]
           }

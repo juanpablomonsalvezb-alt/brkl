@@ -25,25 +25,15 @@
         {
           "tipo": "figura",
           "figura": {
-            "tipo": "linea_tiempo",
-            "rotulo": "Figura 3.1 · Hitos clave de la conquista en América y Chile",
-            "pie": "La fundación de Santiago en 1541 marcó el inicio de la ocupación española permanente en el valle central.",
-            "hitos": [
-              {
-                "fecha": "1519–1533",
-                "titulo": "Conquista de imperios",
-                "detalle": "Hernán Cortés conquista el Imperio Azteca y Francisco Pizarro el Imperio Inca."
-              },
-              {
-                "fecha": "1536",
-                "titulo": "Expedición de Almagro",
-                "detalle": "Diego de Almagro cruza la cordillera hacia Chile, pero regresa al Perú sin fundar ciudades."
-              },
-              {
-                "fecha": "1541",
-                "titulo": "Fundación de Santiago",
-                "detalle": "Pedro de Valdivia llega por el desierto de Atacama y funda Santiago del Nuevo Extremo."
-              }
+            "tipo": "ilustracion_anotada",
+            "rotulo": "Figura 3.1 · Rutas de conquista y fundación de ciudades en Chile (siglo XVI)",
+            "pie": "Diego de Almagro (1536) cruzó por la Cordillera de los Andes y regresó sin fundar ciudades; Pedro de Valdivia (1541) avanzó por el desierto de Atacama y fundó Santiago con plano de damero.",
+            "imagenSrc": "/images/libros/his-5b-oa2-conquista.jpg",
+            "imagenAlt": "Ilustración histórica en tres escenas: mapa de rutas por la cordillera y el desierto, expedición española llegando al valle y plano colonial en damero con plaza central.",
+            "etiquetas": [
+              { "numero": 1, "titulo": "Rutas hacia Chile", "detalle": "Ruta cordillerana de Almagro (1536) y ruta del desierto de Atacama de Valdivia (1541).", "xPct": 18, "yPct": 42 },
+              { "numero": 2, "titulo": "Hueste de conquista", "detalle": "Expediciones privadas autorizadas por la Corona mediante capitulaciones.", "xPct": 52, "yPct": 58 },
+              { "numero": 3, "titulo": "Plano de damero", "detalle": "Trazado en cuadrícula alrededor de la Plaza de Armas usado al fundar Santiago en 1541.", "xPct": 84, "yPct": 50 }
             ]
           }
         },

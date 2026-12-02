@@ -48,26 +48,16 @@
         {
           "tipo": "figura",
           "figura": {
-            "tipo": "barras_comparacion",
-            "rotulo": "Figura 1.1 · Proporción aproximada de reservas de agua dulce",
-            "pie": "De cada 10 partes de agua dulce en el planeta, cerca de 7 corresponden a glaciares y nieve, casi 3 a aguas subterráneas y menos de 1 a ríos y lagos superficiales.",
-            "totalPartes": 10,
-            "barras": [
-              {
-                "etiqueta": "Glaciares y polos (~70 %)",
-                "pintadas": 7,
-                "color": "primario"
-              },
-              {
-                "etiqueta": "Aguas subterráneas (~29 %)",
-                "pintadas": 3,
-                "color": "naranja"
-              },
-              {
-                "etiqueta": "Ríos y lagos (< 1 %)",
-                "pintadas": 1,
-                "color": "primario"
-              }
+            "tipo": "ilustracion_anotada",
+            "rotulo": "Figura 1.1 · Las grandes reservas de agua en la hidrósfera",
+            "pie": "Cerca del 97 % del agua terrestre es salada en los océanos; del 3 % de agua dulce, la mayor reserva está congelada en glaciares, seguida por aguas subterráneas y finalmente ríos y lagos (< 1 %).",
+            "imagenSrc": "/images/libros/cie-5b-oa12-hidrosfera.jpg",
+            "imagenAlt": "Corte geográfico de la hidrósfera mostrando océano salado, glaciares en la cumbre, río y lago en superficie, y napa de agua subterránea.",
+            "etiquetas": [
+              { "numero": 1, "titulo": "Océanos (97 % salada)", "detalle": "Concentran casi toda el agua del planeta; regulan el clima pero no son aptos para beber directamente.", "xPct": 14, "yPct": 62 },
+              { "numero": 2, "titulo": "Glaciares (~70 % dulce)", "detalle": "Mayor reserva de agua dulce de la Tierra; su deshielo alimenta los ríos en verano.", "xPct": 78, "yPct": 22 },
+              { "numero": 3, "titulo": "Ríos y lagos (< 1 % dulce)", "detalle": "Fuente superficial más accesible para agua potable, ecosistemas y riego.", "xPct": 58, "yPct": 56 },
+              { "numero": 4, "titulo": "Aguas subterráneas (~29 %)", "detalle": "Agua dulce almacenada en napas bajo las capas de roca y suelo.", "xPct": 64, "yPct": 76 }
             ]
           }
         },

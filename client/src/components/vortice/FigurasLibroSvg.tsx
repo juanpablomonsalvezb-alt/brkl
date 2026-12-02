@@ -468,6 +468,128 @@ function EsquemaConceptosSvg({ spec }: { spec: Extract<FiguraLibroSpec, { tipo: 
   );
 }
 
+function IlustracionAnotadaFigura({ spec }: { spec: Extract<FiguraLibroSpec, { tipo: "ilustracion_anotada" }> }) {
+  const [activo, setActivo] = useState<number>(spec.etiquetas[0]?.numero ?? 1);
+
+  return (
+    <figure className="vx-libro-figura">
+      <div className="vx-libro-figura-head">
+        <span className="vx-libro-figura-rotulo">{spec.rotulo}</span>
+        <span style={{ fontSize: 12, color: "var(--vx-muted)" }}>Toca cada número para explorar</span>
+      </div>
+
+      <div
+        style={{
+          position: "relative",
+          width: "100%",
+          borderRadius: 14,
+          overflow: "hidden",
+          border: "1px solid var(--vx-line, #E6E0D6)",
+          background: "#FAF8F5",
+        }}
+      >
+        <img
+          src={spec.imagenSrc}
+          alt={spec.imagenAlt}
+          style={{ width: "100%", height: "auto", display: "block" }}
+          loading="lazy"
+        />
+        {spec.etiquetas.map((et) => {
+          const esActivo = activo === et.numero;
+          return (
+            <button
+              key={et.numero}
+              type="button"
+              onClick={() => setActivo(et.numero)}
+              aria-label={`${et.numero}. ${et.titulo}`}
+              aria-pressed={esActivo}
+              style={{
+                position: "absolute",
+                left: `${et.xPct}%`,
+                top: `${et.yPct}%`,
+                transform: "translate(-50%, -50%)",
+                width: esActivo ? 34 : 28,
+                height: esActivo ? 34 : 28,
+                borderRadius: "999px",
+                border: "2.5px solid #FFFFFF",
+                background: esActivo ? "var(--vx-accent, #C85A32)" : "var(--vx-primary, #1A4B8C)",
+                color: "#FFFFFF",
+                fontWeight: 700,
+                fontSize: esActivo ? 14 : 12.5,
+                cursor: "pointer",
+                boxShadow: esActivo
+                  ? "0 0 0 5px rgba(200, 90, 50, 0.28), 0 4px 12px rgba(20,23,31,0.22)"
+                  : "0 2px 8px rgba(20,23,31,0.24)",
+                transition: "all 150ms ease",
+                display: "flex",
+                alignItems: "center",
+                justifyContent: "center",
+              }}
+            >
+              {et.numero}
+            </button>
+          );
+        })}
+      </div>
+
+      <div
+        style={{
+          display: "grid",
+          gridTemplateColumns: "repeat(auto-fit, minmax(150px, 1fr))",
+          gap: 10,
+          marginTop: 14,
+        }}
+      >
+        {spec.etiquetas.map((et) => {
+          const esActivo = activo === et.numero;
+          return (
+            <button
+              key={et.numero}
+              type="button"
+              onClick={() => setActivo(et.numero)}
+              style={{
+                textAlign: "left",
+                padding: "10px 12px",
+                borderRadius: 10,
+                border: `1.5px solid ${esActivo ? "var(--vx-accent, #C85A32)" : "var(--vx-line, #E6E0D6)"}`,
+                background: esActivo ? "#FFF6F2" : "#FFFFFF",
+                cursor: "pointer",
+                transition: "border-color 140ms ease, background 140ms ease",
+              }}
+            >
+              <div style={{ display: "flex", alignItems: "center", gap: 6, marginBottom: 4 }}>
+                <span
+                  style={{
+                    width: 20,
+                    height: 20,
+                    borderRadius: "999px",
+                    background: esActivo ? "var(--vx-accent, #C85A32)" : "var(--vx-primary, #1A4B8C)",
+                    color: "#FFFFFF",
+                    fontSize: 11,
+                    fontWeight: 700,
+                    display: "inline-flex",
+                    alignItems: "center",
+                    justifyContent: "center",
+                    flexShrink: 0,
+                  }}
+                >
+                  {et.numero}
+                </span>
+                <strong style={{ fontSize: 13, color: "var(--vx-ink, #14171F)" }}>{et.titulo}</strong>
+              </div>
+              <p style={{ margin: 0, fontSize: 12.5, lineHeight: 1.45, color: "var(--vx-muted, #525A6B)", textAlign: "left" }}>
+                {et.detalle}
+              </p>
+            </button>
+          );
+        })}
+      </div>
+
+      <figcaption className="vx-libro-figura-pie">{spec.pie}</figcaption>
+    </figure>
+  );
+}
+
 export default function FigurasLibroSvg({ spec }: { spec: FiguraLibroSpec }) {
   switch (spec.tipo) {
     case "jarro_fraccion":
@@ -486,5 +608,7 @@ export default function FigurasLibroSvg({ spec }: { spec: FiguraLibroSpec }) {
       return <LineaTiempoSvg spec={spec} />;
     case "esquema_conceptos":
       return <EsquemaConceptosSvg spec={spec} />;
+    case "ilustracion_anotada":
+      return <IlustracionAnotadaFigura spec={spec} />;
   }
 }

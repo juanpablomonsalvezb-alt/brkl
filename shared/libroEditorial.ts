@@ -115,6 +115,21 @@ export const figuraEsquemaConceptosSchema = z.object({
   })).min(2).max(4),
 });
 
+export const figuraIlustracionAnotadaSchema = z.object({
+  tipo: z.literal("ilustracion_anotada"),
+  rotulo: z.string().trim().min(3),
+  pie: z.string().trim().min(5),
+  imagenSrc: z.string().trim().min(5),
+  imagenAlt: z.string().trim().min(5),
+  etiquetas: z.array(z.object({
+    numero: z.number().int().min(1).max(8),
+    titulo: z.string().trim().min(2),
+    detalle: z.string().trim().min(4),
+    xPct: z.number().min(2).max(98),
+    yPct: z.number().min(2).max(98),
+  })).min(2).max(8),
+});
+
 export const figuraLibroSchema = z.discriminatedUnion("tipo", [
   figuraJarroFraccionSchema,
   figuraRectasParalelasSchema,
@@ -124,6 +139,7 @@ export const figuraLibroSchema = z.discriminatedUnion("tipo", [
   figuraPlanoCartesianoSchema,
   figuraLineaTiempoSchema,
   figuraEsquemaConceptosSchema,
+  figuraIlustracionAnotadaSchema,
 ]);
 export type FiguraLibroSpec = z.infer<typeof figuraLibroSchema>;
 

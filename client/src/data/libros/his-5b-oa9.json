@@ -48,28 +48,17 @@
         {
           "tipo": "figura",
           "figura": {
-            "tipo": "esquema_conceptos",
-            "rotulo": "Figura 1.1 · Las cuatro macroformas del relieve de oeste a este",
-            "pie": "En el Norte Chico los valles transversales reemplazan a la Depresión Intermedia, y en la Zona Austral el relieve se desmembra en islas, fiordos y canales.",
-            "nodos": [
-              {
-                "titulo": "Planicies litorales",
-                "detalle": "Franja costera junto al Océano Pacífico donde se ubican puertos y balnearios."
-              },
-              {
-                "titulo": "Cordillera de la Costa",
-                "detalle": "Cadena montañosa más baja y antigua que actúa como biombo climático.",
-                "destacado": true
-              },
-              {
-                "titulo": "Depresión Intermedia",
-                "detalle": "Terreno plano o de valles entre ambas cordilleras, clave para la agricultura."
-              },
-              {
-                "titulo": "Cordillera de los Andes",
-                "detalle": "Columna vertebral montañosa al este, fuente de nieve y ríos.",
-                "destacado": true
-              }
+            "tipo": "ilustracion_anotada",
+            "rotulo": "Figura 1.1 · Corte transversal del relieve chileno de oeste a este",
+            "pie": "De oeste (mar) a este (frontera), el territorio chileno presenta cuatro grandes macroformas de relieve que moldean el clima y la vida en cada zona.",
+            "imagenSrc": "/images/libros/his-5b-oa9-relieve.jpg",
+            "imagenAlt": "Corte geográfico editorial de Chile de oeste a este mostrando el Océano Pacífico, las planicies litorales, la Cordillera de la Costa, la Depresión Intermedia y la Cordillera de los Andes.",
+            "etiquetas": [
+              { "numero": 1, "titulo": "Océano Pacífico", "detalle": "Borde occidental que modera las temperaturas costeras.", "xPct": 12, "yPct": 62 },
+              { "numero": 2, "titulo": "Planicies litorales", "detalle": "Franja costera donde se ubican puertos, faros y ciudades costeras.", "xPct": 28, "yPct": 56 },
+              { "numero": 3, "titulo": "Cordillera de la Costa", "detalle": "Cadena montañosa más baja y antigua que actúa como biombo climático.", "xPct": 44, "yPct": 48 },
+              { "numero": 4, "titulo": "Depresión Intermedia", "detalle": "Terreno plano y fértil entre cordilleras, clave para la agricultura y ciudades.", "xPct": 65, "yPct": 58 },
+              { "numero": 5, "titulo": "Cordillera de los Andes", "detalle": "Columna montañosa de gran altura al este, reserva de nieve y origen de ríos.", "xPct": 88, "yPct": 36 }
             ]
           }
         },

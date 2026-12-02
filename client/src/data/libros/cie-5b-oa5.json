@@ -23,6 +23,23 @@
           "texto": "Cada grupo de nutrientes cumple una función específica en tu cuerpo: energía inmediata, reserva energética, construcción de músculos y regulación de procesos vitales."
         },
         {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "ilustracion_anotada",
+            "rotulo": "Figura 4.1 · Los cuatro grupos de nutrientes y el agua",
+            "pie": "Una alimentación equilibrada combina energía inmediata, construcción de tejidos, reserva saludable, vitaminas y suficiente agua cada día.",
+            "imagenSrc": "/images/libros/cie-5b-oa5-nutrientes.jpg",
+            "imagenAlt": "Guía visual de nutrición en cuatro cuadrantes: carbohidratos, proteínas, lípidos saludables, vitaminas y minerales alrededor de un vaso de agua.",
+            "etiquetas": [
+              { "numero": 1, "titulo": "Carbohidratos", "detalle": "Pan integral, avena, pastas y papas: entregan energía inmediata.", "xPct": 24, "yPct": 24 },
+              { "numero": 2, "titulo": "Proteínas", "detalle": "Huevos, pescado, legumbres y queso: construyen y reparan músculos y tejidos.", "xPct": 76, "yPct": 24 },
+              { "numero": 3, "titulo": "Lípidos saludables", "detalle": "Nueces, almendras, semillas y aceite de oliva: reserva energética y protección celular.", "xPct": 24, "yPct": 76 },
+              { "numero": 4, "titulo": "Vitaminas y minerales", "detalle": "Frutas y verduras variadas: regulan funciones y fortalecen las defensas.", "xPct": 76, "yPct": 76 },
+              { "numero": 5, "titulo": "Agua pura", "detalle": "Indispensable para hidratar el cuerpo y transportar nutrientes.", "xPct": 50, "yPct": 50 }
+            ]
+          }
+        },
+        {
           "tipo": "tabla",
           "columnas": ["Nutriente", "Función principal", "Alimentos fuente"],
           "filas": [

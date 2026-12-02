@@ -23,6 +23,22 @@
           "texto": "Combinar el vocabulario de la casa con las preposiciones de lugar te permite comprender textos breves y describir habitaciones con claridad."
         },
         {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "ilustracion_anotada",
+            "rotulo": "Figure 3.1 · Rooms of the House and Prepositions of Place",
+            "pie": "Observa el dormitorio arriba a la izquierda: la lámpara está ON the desk y la mochila está UNDER the desk.",
+            "imagenSrc": "/images/libros/ing-5b-oa5-casa.jpg",
+            "imagenAlt": "Corte arquitectónico de una casa de dos pisos con cuatro habitaciones: bedroom, bathroom, kitchen y living room.",
+            "etiquetas": [
+              { "numero": 1, "titulo": "Bedroom (Dormitorio)", "detalle": "The lamp is ON the desk and the backpack is UNDER the desk.", "xPct": 28, "yPct": 34 },
+              { "numero": 2, "titulo": "Bathroom (Baño)", "detalle": "There is a bathtub, a sink and a mirror on the wall.", "xPct": 72, "yPct": 34 },
+              { "numero": 3, "titulo": "Kitchen (Cocina)", "detalle": "There is a stove, a refrigerator and a dining table.", "xPct": 28, "yPct": 72 },
+              { "numero": 4, "titulo": "Living room (Living)", "detalle": "There is a navy sofa, a bookshelf next to it and a rug on the floor.", "xPct": 72, "yPct": 72 }
+            ]
+          }
+        },
+        {
           "tipo": "tabla",
           "columnas": ["Room (Habitación)", "Español", "Preposition", "Significado"],
           "filas": [
