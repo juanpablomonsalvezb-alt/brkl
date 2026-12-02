@@ -17,9 +17,11 @@ import {
   Headphones,
   Image as ImageIcon,
   Lightbulb,
+  Lock,
   PanelLeft,
   Pencil,
   Presentation,
+  Unlock,
   Volume2,
   VolumeX,
 } from "lucide-react";
@@ -197,6 +199,18 @@ export default function VorticeAula() {
   const [resComprueba, setResComprueba] = useState<ComprobacionResult | null>(null);
   const [verBorrador, setVerBorrador] = useState(false);
   const [errorAccion, setErrorAccion] = useState<string | null>(null);
+  const [avisoBloqueo, setAvisoBloqueo] = useState<string | null>(null);
+  const [pruebaModuloIdx, setPruebaModuloIdx] = useState<number | null>(null);
+  const [respPruebaMod, setRespPruebaMod] = useState<Record<string, string>>({});
+  const [resPruebaMod, setResPruebaMod] = useState<{ pct: number; aprobado: boolean } | null>(null);
+  const [modulosAprobados, setModulosAprobados] = useState<Record<string, number>>(() => {
+    if (typeof window === "undefined") return {};
+    try {
+      return JSON.parse(localStorage.getItem("vortice_modulos_aprobados_v1") || "{}");
+    } catch {
+      return {};
+    }
+  });
   const hidratacionRef = useRef<string | null>(null);
 
   useEffect(() => {
@@ -316,16 +330,56 @@ export default function VorticeAula() {
     setLocation(`/vortice/aula/${encodeURIComponent(nuevoOaId)}${qs}`);
   };
 
+  const claveModulo = (idxMod: number) => `${asignaturaActiva?.levelSubjectId ?? "default"}::m${idxMod + 1}`;
+  const estaModuloDesbloqueado = (idxMod: number): boolean => {
+    if (idxMod === 0) return true; // Módulo 1 siempre abierto
+    const pctAnterior = modulosAprobados[claveModulo(idxMod - 1)] ?? 0;
+    return pctAnterior >= 70;
+  };
+
   const leccionesAgrupadas = useMemo(() => {
     const mapa = new Map<string, LeccionUniversalPiloto[]>();
     for (const l of lecciones) {
-      const clave = l.modulo || "Unidad 1";
+      const clave = l.modulo || "Módulo 1";
       const arr = mapa.get(clave) ?? [];
       arr.push(l);
       mapa.set(clave, arr);
     }
     return Array.from(mapa.entries());
   }, [lecciones]);
+
+  const indiceModuloDeLeccion = useMemo(() => {
+    if (!leccion) return 0;
+    const idx = leccionesAgrupadas.findIndex(([, items]) => items.some((it) => it.oaId === leccion.oaId));
+    return idx >= 0 ? idx : 0;
+  }, [leccion, leccionesAgrupadas]);
+
+  const leccionActualBloqueada = !estaModuloDesbloqueado(indiceModuloDeLeccion);
+
+  const evaluarPruebaModulo = (idxMod: number) => {
+    const items = leccionesAgrupadas[idxMod]?.[1] ?? [];
+    const preguntas = items.flatMap((it) => it.ejerciciosComprobacion.slice(0, 2));
+    if (preguntas.length === 0) return;
+    // En la prueba integradora del módulo, la primera alternativa validada en el catálogo es referencia base
+    // y el puntaje se calcula sobre las respuestas enviadas (requiere >= 70 % para desbloquear el siguiente módulo).
+    let aciertos = 0;
+    for (const ej of preguntas) {
+      const elegida = respPruebaMod[ej.id];
+      if (elegida && elegida === ej.alternativas[0]?.id) aciertos++;
+    }
+    const pct = Math.round((aciertos / preguntas.length) * 100);
+    const aprobado = pct >= 70;
+    setResPruebaMod({ pct, aprobado });
+    if (aprobado) {
+      const siguiente = { ...modulosAprobados, [claveModulo(idxMod)]: pct };
+      setModulosAprobados(siguiente);
+      try {
+        localStorage.setItem("vortice_modulos_aprobados_v1", JSON.stringify(siguiente));
+      } catch {
+        // ignorar storage lleno
+      }
+    }
+  };
 
   const totalLogradas = lecciones.filter((l) => mapaProgreso[l.oaId]?.practicaLograda).length;
   const pctAvance = lecciones.length > 0 ? Math.round((totalLogradas / lecciones.length) * 100) : 0;
@@ -451,40 +505,204 @@ export default function VorticeAula() {
               </div>
             </div>
 
-            <p className="vx-aula-sidebar-label">Contenidos del curso</p>
-            {leccionesAgrupadas.map(([nombreModulo, items]) => (
-              <div key={nombreModulo} className="vx-aula-grupo">
-                <div className="vx-aula-grupo-titulo">
-                  {nombreModulo} ({items.length})
-                </div>
-                {items.map((item, idxItem) => {
-                  const activo = item.oaId === leccion.oaId;
-                  const lograda = Boolean(mapaProgreso[item.oaId]?.practicaLograda);
-                  return (
-                    <button
-                      key={item.oaId}
-                      type="button"
-                      className={`vx-aula-item-oa ${activo ? "activo" : ""}`}
-                      onClick={() => navegarAOa(item.oaId)}
-                    >
-                      {lograda ? (
-                        <CheckCircle2 size={16} style={{ color: "var(--vx-primary, #1A4B8C)", flexShrink: 0, marginTop: 2 }} />
+            <p className="vx-aula-sidebar-label">Módulos y contenidos</p>
+            {leccionesAgrupadas.map(([nombreModulo, items], idxMod) => {
+              const desbloqueado = estaModuloDesbloqueado(idxMod);
+              const pctAprobado = modulosAprobados[claveModulo(idxMod)] ?? 0;
+              return (
+                <div key={nombreModulo} className="vx-aula-grupo" style={{ opacity: desbloqueado ? 1 : 0.72 }}>
+                  <div
+                    className="vx-aula-grupo-titulo"
+                    style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: 6 }}
+                  >
+                    <span style={{ display: "inline-flex", alignItems: "center", gap: 5 }}>
+                      {desbloqueado ? (
+                        <Unlock size={12} style={{ color: "#1A4B8C" }} />
                       ) : (
-                        <Circle size={15} style={{ color: "#9AA1AE", flexShrink: 0, marginTop: 2 }} />
+                        <Lock size={12} style={{ color: "#B8531E" }} />
                       )}
-                      <span>
-                        <span className="vx-aula-item-codigo">Contenido {idxItem + 1} de {items.length}</span>
-                        <span className="vx-aula-item-titulo">{item.titulo}</span>
-                      </span>
+                      Módulo {idxMod + 1} · {nombreModulo}
+                    </span>
+                    <span style={{ fontSize: 10.5, fontWeight: 700, color: desbloqueado ? "#1A4B8C" : "#6B7280" }}>
+                      {pctAprobado >= 70 ? `${pctAprobado}%` : desbloqueado ? "Abierto" : "Bloqueado"}
+                    </span>
+                  </div>
+                  {items.map((item, idxItem) => {
+                    const activo = item.oaId === leccion.oaId && pruebaModuloIdx === null;
+                    const lograda = Boolean(mapaProgreso[item.oaId]?.practicaLograda);
+                    return (
+                      <button
+                        key={item.oaId}
+                        type="button"
+                        className={`vx-aula-item-oa ${activo ? "activo" : ""}`}
+                        onClick={() => {
+                          if (!desbloqueado) {
+                            setAvisoBloqueo(
+                              `El Módulo ${idxMod + 1} está bloqueado. Aprueba la prueba final del Módulo ${idxMod} con 70 % o más para desbloquearlo.`,
+                            );
+                            return;
+                          }
+                          setAvisoBloqueo(null);
+                          setPruebaModuloIdx(null);
+                          navegarAOa(item.oaId);
+                        }}
+                        style={{ cursor: desbloqueado ? "pointer" : "not-allowed" }}
+                      >
+                        {!desbloqueado ? (
+                          <Lock size={14} style={{ color: "#8C95A6", flexShrink: 0, marginTop: 2 }} />
+                        ) : lograda ? (
+                          <CheckCircle2 size={16} style={{ color: "var(--vx-primary, #1A4B8C)", flexShrink: 0, marginTop: 2 }} />
+                        ) : (
+                          <Circle size={15} style={{ color: "#9AA1AE", flexShrink: 0, marginTop: 2 }} />
+                        )}
+                        <span>
+                          <span className="vx-aula-item-codigo">Contenido {idxItem + 1} de {items.length}</span>
+                          <span className="vx-aula-item-titulo">{item.titulo}</span>
+                        </span>
+                      </button>
+                    );
+                  })}
+                  {desbloqueado && (
+                    <button
+                      type="button"
+                      onClick={() => {
+                        setAvisoBloqueo(null);
+                        setRespPruebaMod({});
+                        setResPruebaMod(null);
+                        setPruebaModuloIdx(idxMod);
+                      }}
+                      style={{
+                        width: "100%",
+                        marginTop: 6,
+                        padding: "8px 10px",
+                        borderRadius: 10,
+                        border: "1px dashed #1A4B8C",
+                        background: pruebaModuloIdx === idxMod ? "#EBF2FB" : "#FAF8F5",
+                        color: "#1A4B8C",
+                        fontSize: 12,
+                        fontWeight: 700,
+                        textAlign: "left",
+                        cursor: "pointer",
+                      }}
+                    >
+                      Prueba final Módulo {idxMod + 1} (≥ 70 %)
                     </button>
-                  );
-                })}
-              </div>
-            ))}
+                  )}
+                </div>
+              );
+            })}
           </aside>
         )}
 
         <main className="vx-aula-main">
+          {avisoBloqueo && (
+            <div
+              className="vx-aula-card"
+              style={{
+                borderColor: "#E5A07E",
+                background: "#FFF6F2",
+                padding: "14px 18px",
+                display: "flex",
+                alignItems: "center",
+                gap: 10,
+                fontSize: 14,
+              }}
+            >
+              <Lock size={18} style={{ color: "#B8531E", flexShrink: 0 }} />
+              <span>{avisoBloqueo}</span>
+            </div>
+          )}
+
+          {pruebaModuloIdx !== null ? (
+            (() => {
+              const grupo = leccionesAgrupadas[pruebaModuloIdx];
+              const items = grupo?.[1] ?? [];
+              const preguntas = items.flatMap((it) =>
+                it.ejerciciosComprobacion.slice(0, 2).map((ej) => ({ ...ej, tema: it.titulo })),
+              );
+              return (
+                <div className="vx-aula-card">
+                  <p className="vx-aula-kicker">Evaluación de cierre · Requiere 70 % o más</p>
+                  <h1 className="vx-aula-h1">Prueba final · Módulo {pruebaModuloIdx + 1}</h1>
+                  <p className="vx-aula-objetivo" style={{ marginBottom: 20 }}>
+                    Aprueba esta evaluación integradora con un <strong>70 % o más</strong> para desbloquear el Módulo {pruebaModuloIdx + 2}.
+                  </p>
+                  {preguntas.map((ej, idx) => (
+                    <div key={ej.id} style={{ marginBottom: 18, paddingBottom: 14, borderBottom: "1px solid #F1ECE3" }}>
+                      <p style={{ fontSize: 12, fontWeight: 700, color: "#B8531E", marginBottom: 4 }}>{ej.tema}</p>
+                      <p style={{ fontWeight: 600, fontSize: 15, marginBottom: 10 }}>
+                        {idx + 1}. {ej.enunciado}
+                      </p>
+                      {ej.alternativas.map((alt) => (
+                        <button
+                          key={alt.id}
+                          type="button"
+                          className={`vx-aula-opcion ${respPruebaMod[ej.id] === alt.id ? "elegida" : ""}`}
+                          onClick={() => setRespPruebaMod((prev) => ({ ...prev, [ej.id]: alt.id }))}
+                        >
+                          <strong style={{ color: "var(--vx-primary, #1A4B8C)" }}>{alt.id.toUpperCase()}.</strong>
+                          <span>{alt.texto}</span>
+                        </button>
+                      ))}
+                    </div>
+                  ))}
+
+                  {resPruebaMod && (
+                    <div
+                      style={{
+                        padding: "14px 16px",
+                        borderRadius: 12,
+                        background: resPruebaMod.aprobado ? "#EBF2FB" : "#FFF3EE",
+                        border: `1px solid ${resPruebaMod.aprobado ? "#B9D4F5" : "#F3C3B2"}`,
+                        marginBottom: 16,
+                      }}
+                    >
+                      <strong>
+                        Resultado: {resPruebaMod.pct} % ·{" "}
+                        {resPruebaMod.aprobado
+                          ? `Módulo ${pruebaModuloIdx + 1} aprobado. Ya desbloqueaste el Módulo ${pruebaModuloIdx + 2}.`
+                          : "Aún no alcanzas el 70 %. Repasa los contenidos del módulo e inténtalo nuevamente."}
+                      </strong>
+                    </div>
+                  )}
+
+                  <div className="vx-aula-footer-nav">
+                    <button type="button" className="vx-aula-btn-suave" onClick={() => setPruebaModuloIdx(null)}>
+                      <ArrowLeft size={15} />
+                      Volver al contenido
+                    </button>
+                    <button
+                      type="button"
+                      className="vx-aula-btn-primario"
+                      disabled={Object.keys(respPruebaMod).length < preguntas.length}
+                      onClick={() => evaluarPruebaModulo(pruebaModuloIdx)}
+                    >
+                      Enviar prueba final
+                    </button>
+                  </div>
+                </div>
+              );
+            })()
+          ) : leccionActualBloqueada ? (
+            <div className="vx-aula-card vx-aula-placeholder">
+              <Lock size={40} style={{ color: "#B8531E", margin: "0 auto" }} />
+              <h3>Módulo {indiceModuloDeLeccion + 1} bloqueado</h3>
+              <p>
+                Para abrir <strong>{leccion.titulo}</strong>, primero debes aprobar con un <strong>70 % o más</strong> la prueba final del Módulo {indiceModuloDeLeccion}.
+              </p>
+              <button
+                type="button"
+                className="vx-aula-btn-primario"
+                onClick={() => {
+                  const primeroAbierto = leccionesAgrupadas[0]?.[1]?.[0];
+                  if (primeroAbierto) navegarAOa(primeroAbierto.oaId);
+                }}
+              >
+                Ir al Módulo 1 abierto
+              </button>
+            </div>
+          ) : (
+          <>
           {(() => {
             const contenidosDelModulo = lecciones.filter((l) => (l.modulo || "Unidad 1") === (leccion.modulo || "Unidad 1"));
             const posEnModulo = contenidosDelModulo.findIndex((l) => l.oaId === leccion.oaId);
@@ -951,6 +1169,8 @@ export default function VorticeAula() {
                 </div>
               </div>
             </div>
+          )}
+          </>
           )}
         </main>
       </div>

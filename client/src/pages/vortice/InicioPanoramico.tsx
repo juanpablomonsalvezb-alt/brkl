@@ -1,9 +1,11 @@
 // Inicio del estudiante, maqueta A «Panorámica» (elegida por el sostenedor, 2026-11-27).
 // Solo presentación: los datos y los enlaces los decide VorticeInicio.
+import { useMemo, useState } from "react";
 import { Link } from "wouter";
-import { ArrowRight, Play } from "lucide-react";
+import { ArrowRight, Lock, Play, Unlock } from "lucide-react";
 import { Skeleton } from "@/components/ui/skeleton";
 import StateBlock from "@/components/vortice/StateBlock";
+import { MALLAS_CURRICULARES } from "@/data/mallas/mallasCurriculares";
 import type { VorticeOverview } from "@shared/vortice";
 import type { useInicioDatos } from "./useInicioDatos";
 import { saludoEstudiante } from "./saludo";
@@ -33,6 +35,44 @@ const tinte = (nombre: string, i: number) => {
 export function InicioPanoramico({ datos, nombre, linkSiguiente, aEvaluacion, repasosTotal, hrefAsignatura, miniatura }: Props) {
   const ov = datos.overview.data;
   const siguiente = ov?.nextStep;
+  const [asigRutaId, setAsigRutaId] = useState<string | null>(null);
+  const modulosAprobados = useMemo<Record<string, number>>(() => {
+    if (typeof window === "undefined") return {};
+    try {
+      return JSON.parse(localStorage.getItem("vortice_modulos_aprobados_v1") || "{}");
+    } catch {
+      return {};
+    }
+  }, []);
+
+  const asigRutaActiva = useMemo(() => {
+    const lista = ov?.subjects ?? [];
+    if (!lista.length) return null;
+    return lista.find((s) => s.levelSubjectId === asigRutaId) ?? lista[0];
+  }, [ov?.subjects, asigRutaId]);
+
+  const modulosRuta = useMemo(() => {
+    if (!ov?.level?.id || !asigRutaActiva) return [];
+    const mallaNivel = MALLAS_CURRICULARES.find((m) => m.nivelId === ov.level!.id.toLowerCase());
+    if (!mallaNivel) return [];
+    const slug = asigRutaActiva.subjectSlug.toLowerCase();
+    const asigMalla = mallaNivel.asignaturas.find(
+      (a) => a.slug === slug || a.slug.startsWith(`${slug}-`) || slug.startsWith(`${a.slug}-`),
+    );
+    if (!asigMalla) return [];
+    const mapa = new Map<string, typeof asigMalla.oas[number][]>();
+    for (const oa of asigMalla.oas) {
+      const arr = mapa.get(oa.unidad) ?? [];
+      arr.push(oa);
+      mapa.set(oa.unidad, arr);
+    }
+    return Array.from(mapa.entries()).map(([nombreMod, contenidos], idx) => {
+      const pctAnterior = idx === 0 ? 100 : (modulosAprobados[`${asigRutaActiva.levelSubjectId}::m${idx}`] ?? 0);
+      const desbloqueado = idx === 0 || pctAnterior >= 70;
+      const pctPropio = modulosAprobados[`${asigRutaActiva.levelSubjectId}::m${idx + 1}`] ?? 0;
+      return { numero: idx + 1, nombreMod, contenidos, desbloqueado, pctPropio };
+    });
+  }, [ov?.level, asigRutaActiva, modulosAprobados]);
   const asignaturaAula = ov?.subjects.find((s) =>
     s.deliveryMode === "aula_universal" && (s.aulaProgreso?.total ?? 0) > 0,
   );
@@ -127,6 +167,116 @@ export function InicioPanoramico({ datos, nombre, linkSiguiente, aEvaluacion, re
             </ul>
           )}
         </section>
+
+        {asigRutaActiva && modulosRuta.length > 0 && (
+          <section aria-labelledby="ini-ruta-modulos" style={{ marginTop: 28 }}>
+            <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "space-between", alignItems: "baseline", gap: 10, marginBottom: 12 }}>
+              <h2 id="ini-ruta-modulos" className="ini-seccion" style={{ margin: 0 }}>
+                Módulos y contenidos de tu curso
+              </h2>
+              <span style={{ fontSize: 12.5, color: "#5A6273" }}>
+                Módulo 1 abierto · Aprueba cada prueba final con 70 % o más para desbloquear el siguiente
+              </span>
+            </div>
+
+            <div style={{ display: "flex", flexWrap: "wrap", gap: 8, marginBottom: 16 }}>
+              {(ov?.subjects ?? []).map((s) => {
+                const activa = s.levelSubjectId === asigRutaActiva.levelSubjectId;
+                return (
+                  <button
+                    key={s.levelSubjectId}
+                    type="button"
+                    onClick={() => setAsigRutaId(s.levelSubjectId)}
+                    style={{
+                      padding: "7px 14px",
+                      borderRadius: 999,
+                      border: `1px solid ${activa ? "#1A4B8C" : "#DDD7CC"}`,
+                      background: activa ? "#1A4B8C" : "#FFFFFF",
+                      color: activa ? "#FFFFFF" : "#1F2430",
+                      fontSize: 13,
+                      fontWeight: 600,
+                      cursor: "pointer",
+                    }}
+                  >
+                    {s.subjectName}
+                  </button>
+                );
+              })}
+            </div>
+
+            <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(260px, 1fr))", gap: 14 }}>
+              {modulosRuta.map((mod) => (
+                <div
+                  key={mod.nombreMod}
+                  style={{
+                    background: mod.desbloqueado ? "#FFFFFF" : "#F6F3ED",
+                    border: `1px solid ${mod.desbloqueado ? "#C7DBF5" : "#E6E0D6"}`,
+                    borderRadius: 18,
+                    padding: "18px 20px",
+                    opacity: mod.desbloqueado ? 1 : 0.82,
+                    display: "flex",
+                    flexDirection: "column",
+                    justifyContent: "space-between",
+                    gap: 12,
+                  }}
+                >
+                  <div>
+                    <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 8 }}>
+                      <span style={{ fontSize: 12, fontWeight: 700, color: mod.desbloqueado ? "#1A4B8C" : "#6B7280", display: "inline-flex", alignItems: "center", gap: 5 }}>
+                        {mod.desbloqueado ? <Unlock size={13} /> : <Lock size={13} />}
+                        Módulo {mod.numero}
+                      </span>
+                      <span
+                        style={{
+                          fontSize: 11,
+                          fontWeight: 700,
+                          padding: "2px 8px",
+                          borderRadius: 999,
+                          background: mod.desbloqueado ? "#EBF2FB" : "#EBE5DA",
+                          color: mod.desbloqueado ? "#1A4B8C" : "#6B7280",
+                        }}
+                      >
+                        {mod.pctPropio >= 70 ? `Aprobado (${mod.pctPropio}%)` : mod.desbloqueado ? "Abierto" : "Con candado"}
+                      </span>
+                    </div>
+                    <ol style={{ margin: 0, paddingLeft: 18, fontSize: 13.5, lineHeight: 1.5, color: mod.desbloqueado ? "#14171F" : "#5A6273" }}>
+                      {mod.contenidos.map((c) => (
+                        <li key={c.oaCodigo} style={{ marginBottom: 4 }}>{c.titulo}</li>
+                      ))}
+                    </ol>
+                  </div>
+
+                  {mod.desbloqueado ? (
+                    <Link
+                      href={hrefAsignatura(asigRutaActiva)}
+                      style={{
+                        display: "inline-flex",
+                        alignItems: "center",
+                        justifyContent: "center",
+                        gap: 6,
+                        padding: "9px 14px",
+                        borderRadius: 999,
+                        background: "#1A4B8C",
+                        color: "#FFFFFF",
+                        fontSize: 13,
+                        fontWeight: 600,
+                        textDecoration: "none",
+                      }}
+                    >
+                      Entrar al Módulo {mod.numero}
+                      <ArrowRight size={14} />
+                    </Link>
+                  ) : (
+                    <div style={{ fontSize: 12, color: "#6B7280", display: "flex", alignItems: "center", gap: 6 }}>
+                      <Lock size={13} />
+                      Aprueba la prueba final del Módulo {mod.numero - 1} con ≥ 70 %
+                    </div>
+                  )}
+                </div>
+              ))}
+            </div>
+          </section>
+        )}
 
         <div className="ini-dos">
           <section className="ini-panel ini-oscuro" aria-labelledby="ini-se">
