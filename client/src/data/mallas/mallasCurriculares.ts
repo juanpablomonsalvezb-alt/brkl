@@ -48,7 +48,7 @@ export interface MallaNivelAnual {
 const CALENDARIO_REGULAR_1B_3M: readonly BloqueCalendarioMalla[] = [
   {
     etiqueta: "Semestre 1",
-    fechas: "2 de marzo al 19 de junio",
+    fechas: "1 de marzo al 19 de junio",
     duracion: "15 semanas",
     foco: "Unidades 1 y 2 · Núcleo base de todas las asignaturas + cierre semestral",
   },
@@ -81,7 +81,7 @@ const CALENDARIO_REGULAR_1B_3M: readonly BloqueCalendarioMalla[] = [
 const CALENDARIO_4M_NEE: readonly BloqueCalendarioMalla[] = [
   {
     etiqueta: "Semestre 1",
-    fechas: "2 de marzo al 29 de mayo",
+    fechas: "1 de marzo al 29 de mayo",
     duracion: "13 semanas",
     foco: "Unidades 1 y 2 · Núcleo base prioritario para 4.º Medio y NEE",
   },

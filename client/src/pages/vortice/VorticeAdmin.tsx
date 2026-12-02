@@ -1,9 +1,10 @@
 import { useEffect, useRef, useState } from "react";
 import { useQuery } from "@tanstack/react-query";
 import {
-  Activity, ArrowLeft, ArrowRight, BookOpen, ChevronLeft, ChevronRight, CircleAlert,
+  Activity, ArrowLeft, ArrowRight, BookOpen, Calendar, ChevronLeft, ChevronRight, CircleAlert,
   ClipboardCheck, LayoutDashboard, Layers3, LoaderCircle, Menu, ShieldCheck, Users, X,
 } from "lucide-react";
+import AdminPlanificacionGantt from "@/components/vortice/AdminPlanificacionGantt";
 import { Link, useSearch } from "wouter";
 import { trackForLevel } from "@shared/vortice";
 import type {
@@ -19,6 +20,7 @@ const formato = new Intl.NumberFormat("es-CL");
 
 const SECCIONES = {
   inicio: { titulo: "Dirección académica", enlace: "Inicio", icono: LayoutDashboard },
+  planificacion: { titulo: "Carta Gantt y Mallas", enlace: "Carta Gantt y Mallas", icono: Calendar },
   estructura: { titulo: "Estructura académica", enlace: "Estructura académica", icono: Layers3 },
   actividad: { titulo: "Actividad estudiantil", enlace: "Actividad estudiantil", icono: Activity },
   preparacion: { titulo: "Preparación institucional", enlace: "Preparación institucional", icono: ClipboardCheck },
@@ -27,6 +29,7 @@ type Seccion = keyof typeof SECCIONES;
 
 const GRUPOS: { titulo: string; seccion: Seccion }[] = [
   { titulo: "Dirección institucional", seccion: "inicio" },
+  { titulo: "Planificación anual", seccion: "planificacion" },
   { titulo: "Gestión académica", seccion: "estructura" },
   { titulo: "Comunidad educativa", seccion: "actividad" },
   { titulo: "Sistema", seccion: "preparacion" },
@@ -475,6 +478,7 @@ function Escritorio({ data }: { data: ResumenInstitucionalVortice }) {
           {seccion === "inicio" && <p>Panorama institucional de Barkley Instituto</p>}
         </div>
         {seccion === "inicio" && <Inicio data={data} />}
+        {seccion === "planificacion" && <AdminPlanificacionGantt />}
         {seccion === "estructura" && <PanelExplorador data={data} />}
         {seccion === "preparacion" && <Preparacion data={data} />}
         {seccion === "actividad" && <Actividad data={data} />}
