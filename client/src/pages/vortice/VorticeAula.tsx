@@ -18,9 +18,13 @@ import {
   Image as ImageIcon,
   Lightbulb,
   Lock,
+  Maximize2,
+  Moon,
   PanelLeft,
   Pencil,
   Presentation,
+  Sun,
+  Type,
   Unlock,
   Volume2,
   VolumeX,
@@ -143,6 +147,42 @@ export default function VorticeAula() {
   const [sidebarAbierto, setSidebarAbierto] = useState<boolean>(() =>
     typeof window !== "undefined" ? window.innerWidth >= 900 : true,
   );
+  const [confortAbierto, setConfortAbierto] = useState(false);
+  const [temaLectura, setTemaLectura] = useState<"dia" | "sepia" | "noche">(() => {
+    if (typeof window === "undefined") return "dia";
+    try {
+      const raw = localStorage.getItem("vortice_confort_lectura_v1");
+      if (!raw) return "dia";
+      const parsed = JSON.parse(raw) as { tema?: string };
+      if (parsed.tema === "sepia" || parsed.tema === "noche") return parsed.tema;
+    } catch {
+      // ignorar storage inválido
+    }
+    return "dia";
+  });
+  const [escalaTexto, setEscalaTexto] = useState<"normal" | "grande" | "muy-grande">(() => {
+    if (typeof window === "undefined") return "normal";
+    try {
+      const raw = localStorage.getItem("vortice_confort_lectura_v1");
+      if (!raw) return "normal";
+      const parsed = JSON.parse(raw) as { escala?: string };
+      if (parsed.escala === "grande" || parsed.escala === "muy-grande") return parsed.escala;
+    } catch {
+      // ignorar storage inválido
+    }
+    return "normal";
+  });
+
+  useEffect(() => {
+    try {
+      localStorage.setItem(
+        "vortice_confort_lectura_v1",
+        JSON.stringify({ tema: temaLectura, escala: escalaTexto }),
+      );
+    } catch {
+      // ignorar storage lleno
+    }
+  }, [temaLectura, escalaTexto]);
 
   useEffect(() => {
     const desdeUrl = leerLevelSubjectDesdeUrl();
@@ -438,7 +478,11 @@ export default function VorticeAula() {
   const nivelPistaActual = ejercicioActual ? nivelPistaPorEj[ejercicioActual.id] : undefined;
 
   return (
-    <div className="vx-editorial vx-aula-shell">
+    <div
+      className="vx-editorial vx-aula-shell"
+      data-tema-lectura={temaLectura}
+      data-escala-texto={escalaTexto}
+    >
       <header className="vx-aula-topbar">
         <div className="vx-aula-topbar-izq">
           <Link href="/vortice" className="vx-aula-btn-suave">
@@ -460,6 +504,87 @@ export default function VorticeAula() {
         </div>
 
         <div className="vx-aula-topbar-der">
+          <div className="vx-confort-wrap">
+            <button
+              type="button"
+              className="vx-aula-btn-suave"
+              onClick={() => setConfortAbierto((v) => !v)}
+              aria-expanded={confortAbierto}
+              aria-label="Confort de lectura"
+            >
+              {temaLectura === "noche" ? <Moon size={14} /> : temaLectura === "sepia" ? <Type size={14} /> : <Sun size={14} />}
+              Confort
+            </button>
+            {confortAbierto && (
+              <div className="vx-confort-popover" role="dialog" aria-label="Opciones de confort de lectura">
+                <div>
+                  <p className="vx-confort-grupo-titulo">Tema visual</p>
+                  <div className="vx-confort-opciones">
+                    <button
+                      type="button"
+                      className={`vx-confort-opt ${temaLectura === "dia" ? "activa" : ""}`}
+                      onClick={() => setTemaLectura("dia")}
+                    >
+                      <Sun size={13} />
+                      Día
+                    </button>
+                    <button
+                      type="button"
+                      className={`vx-confort-opt ${temaLectura === "sepia" ? "activa" : ""}`}
+                      onClick={() => setTemaLectura("sepia")}
+                    >
+                      Sepia
+                    </button>
+                    <button
+                      type="button"
+                      className={`vx-confort-opt ${temaLectura === "noche" ? "activa" : ""}`}
+                      onClick={() => setTemaLectura("noche")}
+                    >
+                      <Moon size={13} />
+                      Noche
+                    </button>
+                  </div>
+                </div>
+                <div>
+                  <p className="vx-confort-grupo-titulo">Tamaño de letra</p>
+                  <div className="vx-confort-opciones">
+                    <button
+                      type="button"
+                      className={`vx-confort-opt ${escalaTexto === "normal" ? "activa" : ""}`}
+                      onClick={() => setEscalaTexto("normal")}
+                    >
+                      A
+                    </button>
+                    <button
+                      type="button"
+                      className={`vx-confort-opt ${escalaTexto === "grande" ? "activa" : ""}`}
+                      onClick={() => setEscalaTexto("grande")}
+                    >
+                      A+
+                    </button>
+                    <button
+                      type="button"
+                      className={`vx-confort-opt ${escalaTexto === "muy-grande" ? "activa" : ""}`}
+                      onClick={() => setEscalaTexto("muy-grande")}
+                    >
+                      A++
+                    </button>
+                  </div>
+                </div>
+                <button
+                  type="button"
+                  className={`vx-confort-enfoque-btn ${!sidebarAbierto ? "activa" : ""}`}
+                  onClick={() => {
+                    setSidebarAbierto((v) => !v);
+                    setConfortAbierto(false);
+                  }}
+                >
+                  <Maximize2 size={13} />
+                  {sidebarAbierto ? "Activar Modo Enfoque" : "Salir de Modo Enfoque"}
+                </button>
+              </div>
+            )}
+          </div>
           <Link href="/vortice/mallas" className="vx-aula-btn-suave">
             <Calendar size={14} />
             Malla anual

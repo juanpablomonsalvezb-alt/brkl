@@ -403,3 +403,229 @@
     padding: 18px 16px 84px;
   }
 }
+
+/* ═══════════════════════════════════════════════════════════════════════════
+ * Confort de lectura: Día · Sepia · Noche Barkley + Escala de texto
+ * Sin colores verdes. Sin inversión de láminas ilustradas ni gráficos.
+ * ═══════════════════════════════════════════════════════════════════════════ */
+
+.vx-confort-wrap {
+  position: relative;
+}
+
+.vx-confort-popover {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  width: 268px;
+  padding: 14px;
+  border-radius: 14px;
+  background: #FFFFFF;
+  border: 1px solid var(--vx-line, #E6E0D6);
+  box-shadow: 0 12px 32px rgba(20, 23, 31, 0.14);
+  z-index: 60;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.vx-confort-grupo-titulo {
+  margin: 0 0 6px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--vx-muted, #5A6273);
+}
+
+.vx-confort-opciones {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+}
+
+.vx-confort-opt {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  height: 34px;
+  padding: 0 8px;
+  border-radius: 9px;
+  border: 1px solid var(--vx-line, #E6E0D6);
+  background: #FAF8F5;
+  color: var(--vx-ink, #14171F);
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 140ms ease, border-color 140ms ease, color 140ms ease;
+}
+
+.vx-confort-opt.activa {
+  background: var(--vx-primary, #1A4B8C);
+  border-color: var(--vx-primary, #1A4B8C);
+  color: #FFFFFF;
+}
+
+.vx-confort-enfoque-btn {
+  width: 100%;
+  height: 36px;
+  border-radius: 9px;
+  border: 1px solid var(--vx-line, #E6E0D6);
+  background: #FAF8F5;
+  color: var(--vx-ink, #14171F);
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+.vx-confort-enfoque-btn.activa {
+  background: var(--vx-primary, #1A4B8C);
+  border-color: var(--vx-primary, #1A4B8C);
+  color: #FFFFFF;
+}
+
+/* ── Escala de texto en el escenario principal ── */
+.vx-aula-shell[data-escala-texto="grande"] .vx-aula-main {
+  font-size: 112%;
+}
+
+.vx-aula-shell[data-escala-texto="grande"] .vx-aula-main p,
+.vx-aula-shell[data-escala-texto="grande"] .vx-aula-main li {
+  font-size: 1.08rem;
+  line-height: 1.75;
+}
+
+.vx-aula-shell[data-escala-texto="muy-grande"] .vx-aula-main {
+  font-size: 124%;
+}
+
+.vx-aula-shell[data-escala-texto="muy-grande"] .vx-aula-main p,
+.vx-aula-shell[data-escala-texto="muy-grande"] .vx-aula-main li {
+  font-size: 1.2rem;
+  line-height: 1.82;
+}
+
+/* ── Tema SEPIA (papel cálido editorial, ideal para lectura larga y dislexia) ── */
+.vx-aula-shell[data-tema-lectura="sepia"] {
+  --vx-bg: #F4ECD8;
+  --vx-surface: #FBF5E6;
+  --vx-ink: #2C2418;
+  --vx-muted: #6B5B45;
+  --vx-line: #DFD2B5;
+  background: #F4ECD8;
+  color: #2C2418;
+}
+
+.vx-aula-shell[data-tema-lectura="sepia"] .vx-aula-topbar {
+  background: rgba(251, 245, 230, 0.96);
+  border-bottom-color: #DFD2B5;
+}
+
+.vx-aula-shell[data-tema-lectura="sepia"] .vx-aula-sidebar,
+.vx-aula-shell[data-tema-lectura="sepia"] .vx-aula-card,
+.vx-aula-shell[data-tema-lectura="sepia"] .vx-confort-popover,
+.vx-aula-shell[data-tema-lectura="sepia"] .vx-libro-hoja {
+  background: #FBF5E6;
+  border-color: #DFD2B5;
+  color: #2C2418;
+}
+
+.vx-aula-shell[data-tema-lectura="sepia"] .vx-aula-btn-suave,
+.vx-aula-shell[data-tema-lectura="sepia"] .vx-aula-asig-select,
+.vx-aula-shell[data-tema-lectura="sepia"] .vx-aula-progreso-box,
+.vx-aula-shell[data-tema-lectura="sepia"] .vx-confort-opt,
+.vx-aula-shell[data-tema-lectura="sepia"] .vx-confort-enfoque-btn {
+  background: #F4ECD8;
+  border-color: #DFD2B5;
+  color: #2C2418;
+}
+
+.vx-aula-shell[data-tema-lectura="sepia"] .vx-confort-opt.activa,
+.vx-aula-shell[data-tema-lectura="sepia"] .vx-confort-enfoque-btn.activa {
+  background: #1A4B8C;
+  border-color: #1A4B8C;
+  color: #FFFFFF;
+}
+
+/* ── Tema NOCHE BARKLEY (azul marino profundo, sin negro puro ni halación) ── */
+.vx-aula-shell[data-tema-lectura="noche"] {
+  --vx-bg: #111827;
+  --vx-surface: #182235;
+  --vx-ink: #EAE6DF;
+  --vx-muted: #9BA7BC;
+  --vx-line: #2A374E;
+  --vx-primary: #4B83D6;
+  background: #111827;
+  color: #EAE6DF;
+}
+
+.vx-aula-shell[data-tema-lectura="noche"] .vx-aula-topbar {
+  background: rgba(17, 24, 39, 0.96);
+  border-bottom-color: #2A374E;
+}
+
+.vx-aula-shell[data-tema-lectura="noche"] .vx-aula-sidebar,
+.vx-aula-shell[data-tema-lectura="noche"] .vx-aula-card,
+.vx-aula-shell[data-tema-lectura="noche"] .vx-confort-popover,
+.vx-aula-shell[data-tema-lectura="noche"] .vx-libro-hoja {
+  background: #182235;
+  border-color: #2A374E;
+  color: #EAE6DF;
+}
+
+.vx-aula-shell[data-tema-lectura="noche"] .vx-aula-btn-suave,
+.vx-aula-shell[data-tema-lectura="noche"] .vx-aula-asig-select,
+.vx-aula-shell[data-tema-lectura="noche"] .vx-aula-progreso-box,
+.vx-aula-shell[data-tema-lectura="noche"] .vx-confort-opt,
+.vx-aula-shell[data-tema-lectura="noche"] .vx-confort-enfoque-btn {
+  background: #1E2B42;
+  border-color: #2E3D57;
+  color: #EAE6DF;
+}
+
+.vx-aula-shell[data-tema-lectura="noche"] .vx-aula-btn-suave:hover {
+  background: #263550;
+}
+
+.vx-aula-shell[data-tema-lectura="noche"] .vx-confort-opt.activa,
+.vx-aula-shell[data-tema-lectura="noche"] .vx-confort-enfoque-btn.activa {
+  background: #4B83D6;
+  border-color: #4B83D6;
+  color: #FFFFFF;
+}
+
+.vx-aula-shell[data-tema-lectura="noche"] .vx-aula-titulo-top,
+.vx-aula-shell[data-tema-lectura="noche"] .vx-aula-h1,
+.vx-aula-shell[data-tema-lectura="noche"] h1,
+.vx-aula-shell[data-tema-lectura="noche"] h2,
+.vx-aula-shell[data-tema-lectura="noche"] h3,
+.vx-aula-shell[data-tema-lectura="noche"] h4,
+.vx-aula-shell[data-tema-lectura="noche"] strong {
+  color: #F4F1EA;
+}
+
+.vx-aula-shell[data-tema-lectura="noche"] p,
+.vx-aula-shell[data-tema-lectura="noche"] li,
+.vx-aula-shell[data-tema-lectura="noche"] td,
+.vx-aula-shell[data-tema-lectura="noche"] th {
+  color: #DCE2EC;
+}
+
+.vx-aula-shell[data-tema-lectura="noche"] .vx-aula-progreso-track {
+  background: #2A374E;
+}
+
+.vx-aula-shell[data-tema-lectura="noche"] table,
+.vx-aula-shell[data-tema-lectura="noche"] th,
+.vx-aula-shell[data-tema-lectura="noche"] td {
+  border-color: #2E3D57;
+}
+
+.vx-aula-shell[data-tema-lectura="noche"] th {
+  background: #1E2B42;
+}
