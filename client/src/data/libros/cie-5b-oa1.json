@@ -1,0 +1,97 @@
+{
+  "id": "cie-5b-oa1",
+  "oaId": "cie-5b-oa1",
+  "curso": "5.º Básico",
+  "asignatura": "Ciencias Naturales",
+  "capituloEtiqueta": "Capítulo 3 · Organización de los seres vivos",
+  "fuenteMineduc": "Ministerio de Educación de Chile (2026). Ciencias Naturales 5.º Básico, Guía Digital del Docente Tomo 1, Unidad 2: Los seres vivos. Objetivo de Aprendizaje OA 1.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "De la célula al organismo completo",
+      "subtituloIndice": "Los cinco niveles de organización biológica",
+      "textoVoz": "Capítulo tres de Ciencias Naturales. Organización de los seres vivos. Todos los seres vivos, desde una pequeña hoja hasta el cuerpo humano, están formados por unidades microscópicas llamadas células. En este capítulo aprenderás cómo las células se agrupan en tejidos, órganos y sistemas para formar un organismo completo.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "03",
+          "etiquetaUnidad": "Unidad 2 · Organización biológica · OA 1",
+          "titulo": "Organización de los seres vivos"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "La célula es la unidad básica estructural y funcional de todo ser vivo. En los organismos pluricelulares, las células se especializan y trabajan en niveles crecientes de organización."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "linea_tiempo",
+            "rotulo": "Figura 3.1 · Niveles de organización desde el más simple al más complejo",
+            "pie": "Cada nivel integra al anterior: las células forman tejidos, los tejidos forman órganos, los órganos forman sistemas y los sistemas forman el organismo.",
+            "hitos": [
+              {
+                "fecha": "Nivel 1",
+                "titulo": "Célula",
+                "detalle": "Unidad básica de la vida (ej. célula muscular o neurona)."
+              },
+              {
+                "fecha": "Nivel 2",
+                "titulo": "Tejido",
+                "detalle": "Grupo de células similares con una misma función (ej. tejido muscular)."
+              },
+              {
+                "fecha": "Nivel 3",
+                "titulo": "Órgano",
+                "detalle": "Varios tejidos que trabajan juntos (ej. corazón o estómago)."
+              },
+              {
+                "fecha": "Nivel 4 y 5",
+                "titulo": "Sistema y Organismo",
+                "detalle": "Órganos coordinados (sistema circulatorio) que dan vida al ser completo."
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea clave del capítulo",
+          "parrafos": [
+            "Un organismo **unicelular** (como una bacteria) está formado por una sola célula; un organismo **pluricelular** (como plantas y animales) está formado por millones de células organizadas en tejidos, órganos y sistemas."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Ejemplos resueltos y síntesis",
+      "subtituloIndice": "Cómo clasificar estructuras biológicas en el Examen Libre",
+      "textoVoz": "Veamos cómo ordenar correctamente ejemplos reales del cuerpo humano según su nivel de organización.",
+      "bloques": [
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Ordenar niveles biológicos",
+          "enunciado": "Ordena de menor a mayor complejidad: **sistema digestivo · estómago · célula epitelial · tejido epitelial · ser humano**.",
+          "pasos": [
+            "1.º Nivel más simple (célula): **célula epitelial**.",
+            "2.º Nivel (tejido): **tejido epitelial**.",
+            "3.º Nivel (órgano): **estómago**.",
+            "4.º y 5.º Niveles (sistema y organismo): **sistema digestivo** y **ser humano**."
+          ]
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Toda forma de vida está constituida por una o más células.",
+            "El orden creciente siempre es: Célula -> Tejido -> Órgano -> Sistema -> Organismo.",
+            "El corazón, los pulmones y el estómago son órganos; el conjunto que forman es un sistema.",
+            "Si falla un órgano clave, se afecta el funcionamiento de todo el sistema."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Fuente curricular: Ministerio de Educación de Chile (2026). Ciencias Naturales 5.º Básico, Guía Digital del Docente Tomo 1, Unidad 2. Objetivo de Aprendizaje OA 1."
+        }
+      ]
+    }
+  ]
+}

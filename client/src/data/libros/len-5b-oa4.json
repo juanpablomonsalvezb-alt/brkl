@@ -1,0 +1,75 @@
+{
+  "id": "len-5b-oa4",
+  "oaId": "len-5b-oa4",
+  "curso": "5.º Básico",
+  "asignatura": "Lenguaje y Comunicación",
+  "capituloEtiqueta": "Capítulo 3 · Análisis profundo de narraciones y lenguaje figurado",
+  "fuenteMineduc": "Ministerio de Educación de Chile (2026). Lenguaje y Comunicación 5.º Básico, Guía Digital del Docente Tomo 1, Unidad 1. Objetivo de Aprendizaje OA 4.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Lenguaje literal y lenguaje figurado",
+      "subtituloIndice": "Cómo interpretar expresiones con sentido profundo en cuentos y novelas",
+      "textoVoz": "Capítulo tres de Lenguaje y Comunicación. Análisis profundo de narraciones y lenguaje figurado. Muchas veces los relatos dicen una cosa con palabras que significan algo más profundo: cuando un personaje siente un nudo en la garganta o el tiempo vuela, no ocurre de manera física, sino figurada. En este capítulo aprenderás a interpretar esas expresiones y a fundamentar opiniones sobre los personajes.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "03",
+          "etiquetaUnidad": "Unidad 1 · La unión hace la fuerza · OA 4",
+          "titulo": "Análisis profundo de narraciones y lenguaje figurado"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Profundizar en una narración implica ir más allá de lo literal: interpretar el lenguaje figurado, identificar costumbres del ambiente y explicar las consecuencias de cada decisión."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": ["Expresión figurada", "Sentido literal (no real)", "Sentido figurado (real en el texto)"],
+          "filas": [
+            ["«Tenía un nudo en la garganta»", "Una cuerda atada en el cuello", "Sentía angustia o ganas de llorar"],
+            ["«El tiempo voló aquella tarde»", "El reloj tenía alas", "La tarde pasó muy rápido porque era entretenida"],
+            ["«Es un corazón de piedra»", "Un órgano hecho de roca", "Es una persona fría o insensible"]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea clave del capítulo",
+          "parrafos": [
+            "Para interpretar una expresión en **lenguaje figurado**, lee la oración completa y el contexto emocional de la escena: el contexto siempre revela qué emoción o situación real quiere transmitir el autor."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Costumbres, consecuencias y opinión fundada",
+      "subtituloIndice": "Ejemplos resueltos estilo Examen Libre MINEDUC",
+      "textoVoz": "En el Examen Libre es habitual que te pidan opinar sobre la actitud de un personaje o explicar las consecuencias de sus actos. Una opinión bien respondida siempre incluye tu postura clara más una evidencia concreta del relato.",
+      "bloques": [
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Fundamentar una opinión con evidencia",
+          "enunciado": "En un cuento, un joven guarda en secreto un mapa que podía salvar a su aldea porque teme equivocarse. ¿Qué consecuencia tuvo su silencio y cómo evaluarías su decisión?",
+          "pasos": [
+            "Identificamos la consecuencia directa: la aldea perdió tiempo valioso antes de encontrar agua.",
+            "Formulamos una opinión fundada: aunque su miedo es comprensible, **no fue una buena decisión** porque ocultó información que afectaba a toda su comunidad.",
+            "Respaldamos con evidencia del texto: si hubiera compartido el mapa, habrían trabajado juntos."
+          ]
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Distingue siempre entre sentido literal (al pie de la letra) y sentido figurado (simbólico).",
+            "Observa las costumbres del ambiente (comidas, oficios, celebraciones) para comprender la época del relato.",
+            "Conecta siempre cada decisión de un personaje con su consecuencia en la trama.",
+            "Toda opinión en una prueba debe apoyarse en un hecho o diálogo del texto."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Fuente curricular: Ministerio de Educación de Chile (2026). Lenguaje y Comunicación 5.º Básico, Guía Digital del Docente Tomo 1. Objetivo de Aprendizaje OA 4."
+        }
+      ]
+    }
+  ]
+}

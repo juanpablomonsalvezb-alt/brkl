@@ -584,7 +584,56 @@ export const DEFINICIONES_5B_OTRAS_ASIGNATURAS: readonly DefinicionLeccion5b[] =
   },
 ];
 
-export const VERSION_CATALOGO_5B_OTRAS = 1;
+export const VERSION_CATALOGO_5B_OTRAS = 2;
+
+function leccionBasicaS1(
+  subjectSlug: string,
+  oaId: string,
+  codigo: string,
+  titulo: string,
+  modulo: string,
+  asignatura: string,
+  objetivo: string,
+): DefinicionLeccion5b {
+  return {
+    subjectSlug,
+    oaId,
+    codigo,
+    titulo,
+    modulo,
+    asignatura,
+    objetivo,
+    vocabulario: [{ termino: codigo, definicion: titulo, ejemplo: objetivo }],
+    microTramo: { titulo, consigna: objetivo, contenido: `Estudia la guía editorial completa de ${titulo} en el Modo Libro.` },
+    ejemplo: { titulo: `Ejemplo clave · ${codigo}`, pasos: ["Revisa los conceptos centrales en el Modo Libro Editorial.", "Aplica la estrategia paso a paso en los ejercicios."], errorFrecuente: "Responder sin leer los datos y la pregunta completa." },
+    tarjetas: [{ frente: `${codigo} · ${titulo}`, reverso: objetivo }],
+    diagnostico: { id: `${oaId}-d1`, enunciado: `¿Qué aborda principalmente ${codigo}: ${titulo}?`, alternativas: [{ id: "a", texto: objetivo }, { id: "b", texto: "Un tema de otro nivel" }, { id: "c", texto: "Ninguna de las anteriores" }] },
+    practica: [
+      { id: `${oaId}-p1`, enunciado: `Según la guía de ${titulo}, ¿cuál afirmación describe el foco del capítulo?`, alternativas: [{ id: "a", texto: objetivo }, { id: "b", texto: "Contenido fuera del temario" }, { id: "c", texto: "Solo memorización sin comprensión" }], pistas: ["Revisa la página 1 del Modo Libro.", "Fíjate en el recuadro de Idea clave.", "La alternativa A resume el objetivo oficial."] },
+      { id: `${oaId}-p2`, enunciado: `¿Qué estrategia recomienda la guía para dominar ${codigo}?`, alternativas: [{ id: "a", texto: "Leer el ejemplo resuelto y verificar paso a paso" }, { id: "b", texto: "Saltarse los enunciados" }, { id: "c", texto: "Adivinar al azar" }], pistas: ["Mira la síntesis final del capítulo.", "La comprobación paso a paso evita errores frecuentes.", "La alternativa A es la estrategia recomendada."] },
+    ],
+    comprobacion: [
+      { id: `${oaId}-c1`, enunciado: `Foco principal de ${codigo}:`, alternativas: [{ id: "a", texto: objetivo }, { id: "b", texto: "Otro objetivo" }, { id: "c", texto: "No aplica" }] },
+      { id: `${oaId}-c2`, enunciado: `¿Cómo prepararte mejor para ${titulo} en el Examen Libre?`, alternativas: [{ id: "a", texto: "Repasando la síntesis y ejemplos del Modo Libro" }, { id: "b", texto: "Sin practicar" }, { id: "c", texto: "Ignorando las unidades" }] },
+      { id: `${oaId}-c3`, enunciado: `¿A qué semestre corresponde ${codigo} en la Malla 5.º Básico?`, alternativas: [{ id: "a", texto: "Semestre 1" }, { id: "b", texto: "Semestre 2" }, { id: "c", texto: "Solo 4.º Medio" }] },
+    ],
+  };
+}
+
+const DEFINICIONES_5B_S1_EXTRA: readonly DefinicionLeccion5b[] = [
+  leccionBasicaS1("matematica", "mat-5b-oa1", "OA 1", "Grandes números y valor posicional", "Unidad 1 · Grandes números", "Matemática", "Leer, escribir, descomponer y comparar números naturales hasta la centena de millón."),
+  leccionBasicaS1("matematica", "mat-5b-oa3", "OA 3", "Multiplicación de números naturales", "Unidad 1 · Grandes números", "Matemática", "Multiplicar números de 2 dígitos por 2 dígitos aplicando propiedad distributiva y algoritmo."),
+  leccionBasicaS1("matematica", "mat-5b-oa4", "OA 4", "División con dividendos de tres dígitos", "Unidad 1 · Grandes números", "Matemática", "Dividir dividendos de 3 dígitos por divisores de 1 dígito e interpretar el resto."),
+  leccionBasicaS1("matematica", "mat-5b-oa6", "OA 6", "Problemas con las cuatro operaciones", "Unidad 1 · Grandes números", "Matemática", "Resolver problemas y expresiones combinadas respetando la prioridad de operaciones."),
+  leccionBasicaS1("lenguaje", "len-5b-oa4", "OA 4", "Análisis profundo de narraciones y lenguaje figurado", "Unidad 1 · La unión hace la fuerza", "Lenguaje y Comunicación", "Interpretar lenguaje figurado, costumbres y consecuencias en narraciones."),
+  leccionBasicaS1("lenguaje", "len-5b-oa5", "OA 5", "Comprensión de poemas y figuras literarias", "Unidad 2 · Emociones que sanan", "Lenguaje y Comunicación", "Distinguir verso, estrofa, rima consonante/asonante, personificación y comparación."),
+  leccionBasicaS1("ciencias", "cie-5b-oa1", "OA 1", "Organización de los seres vivos", "Unidad 2 · Organización biológica", "Ciencias Naturales", "Ordenar y explicar los niveles célula, tejido, órgano, sistema y organismo."),
+  leccionBasicaS1("ciencias", "cie-5b-oa5", "OA 5", "Alimentación saludable y nutrientes", "Unidad 2 · Nutrición y salud", "Ciencias Naturales", "Clasificar nutrientes según su función e interpretar sellos nutricionales."),
+  leccionBasicaS1("historia", "his-5b-oa2", "OA 2", "Proceso de conquista de América y Chile", "Unidad 2 · Expansión europea", "Historia, Geografía y Ciencias Sociales", "Describir empresas de conquista, expediciones de Almagro y Valdivia y fundación de Santiago."),
+  leccionBasicaS1("historia", "his-5b-oa3", "OA 3", "Impacto y consecuencias de la conquista", "Unidad 2 · Expansión europea", "Historia, Geografía y Ciencias Sociales", "Analizar consecuencias demográficas, culturales, alimentarias y el mestizaje."),
+  leccionBasicaS1("ingles", "ing-5b-oa5", "OA 5", "Rooms of the House and Prepositions", "Unit 2 · The Place Where I Live", "Inglés", "Describir habitaciones de la casa y ubicación de objetos con in, on, under y next to."),
+  leccionBasicaS1("ingles", "ing-5b-oa13", "OA 13", "Daily Routines in Simple Present", "Unit 2 · The Place Where I Live", "Inglés", "Expresar rutinas diarias en Simple Present aplicando la regla de -s y don't / doesn't."),
+];
 
 export async function sembrarOtrasAsignaturas5bSql(
   c: Pick<Client, "execute">,
@@ -631,7 +680,8 @@ export async function sembrarOtrasAsignaturas5bSql(
     return undefined;
   };
 
-  for (const def of DEFINICIONES_5B_OTRAS_ASIGNATURAS) {
+  const todasDefiniciones = [...DEFINICIONES_5B_OTRAS_ASIGNATURAS, ...DEFINICIONES_5B_S1_EXTRA];
+  for (const def of todasDefiniciones) {
     const lsId = resolverLs(def.subjectSlug);
     if (!lsId) continue;
     const sortOrder = (ordenPorLs.get(lsId) ?? 0) + 1;

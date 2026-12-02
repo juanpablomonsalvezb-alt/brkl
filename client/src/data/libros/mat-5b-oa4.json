@@ -1,0 +1,107 @@
+{
+  "id": "mat-5b-oa4",
+  "oaId": "mat-5b-oa4",
+  "curso": "5.º Básico",
+  "asignatura": "Matemática",
+  "capituloEtiqueta": "Capítulo 3 · División con dividendos de tres dígitos",
+  "fuenteMineduc": "Ministerio de Educación de Chile (2026). Matemática 5.º Básico, Guía Digital del Docente Tomo 1, Unidad 1: División. Objetivo de Aprendizaje OA 4.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Repartir y agrupar en partes iguales",
+      "subtituloIndice": "Términos de la división y comprobación exacta",
+      "textoVoz": "Capítulo tres de Matemática. División con dividendos de tres dígitos. Dividir significa repartir una cantidad en partes iguales o averiguar cuántos grupos iguales caben en un total. En este capítulo aprenderás a dividir números de tres dígitos por un dígito y a interpretar el resto en problemas reales.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "03",
+          "etiquetaUnidad": "Unidad 1 · Números y operaciones · OA 4",
+          "titulo": "División con dividendos de tres dígitos"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Toda división relaciona cuatro elementos: dividendo, divisor, cociente y resto. Comprobar el resultado siempre es inmediato usando la relación inversa de la multiplicación."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya traes contigo",
+          "izquierdaItems": [
+            "Relación inversa entre multiplicación y división.",
+            "Divisiones exactas e inexactas con dividendos de 2 dígitos.",
+            "Tablas de multiplicar del 1 al 10."
+          ],
+          "derechaTitulo": "Lo que dominarás en este capítulo",
+          "derechaItems": [
+            "Dividir dividendos de 3 dígitos por divisores de 1 dígito.",
+            "Comprobar cualquier división con: divisor × cociente + resto = dividendo.",
+            "Interpretar qué significa el resto en problemas cotidianos."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Fórmula de comprobación infalible",
+          "parrafos": [
+            "En toda división correcta se cumplen dos reglas: **divisor × cociente + resto = dividendo**, y el **resto siempre es menor que el divisor**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Cómo interpretar el resto en problemas",
+      "subtituloIndice": "Ejemplos resueltos estilo Examen Libre MINEDUC",
+      "textoVoz": "En la vida real, el resto de una división cambia la respuesta según el contexto: a veces debes sumar un grupo adicional (como buses para una excursión) y otras veces el resto simplemente sobra.",
+      "bloques": [
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · División paso a paso y comprobación",
+          "enunciado": "Calcula **438 ÷ 6** y comprueba tu resultado.",
+          "pasos": [
+            "Como 6 no cabe en 4, tomamos **43 decenas**: 6 × 7 = 42, sobra 1 decena.",
+            "Bajamos el 8 formando **18 unidades**: 6 × 3 = 18, sobra **0**.",
+            "Cociente = **73**, resto = **0** (división exacta).",
+            "Comprobación: 6 × 73 + 0 = 438."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Estilo Examen Libre (interpretar el resto)",
+          "enunciado": "Un curso de **142 estudiantes** va de paseo en furgones con capacidad para **8 pasajeros** cada uno. ¿Cuántos furgones se necesitan como mínimo para que viajen todos?",
+          "pasos": [
+            "Dividimos **142 ÷ 8**: obtenemos cociente **17** y resto **6** (porque 17 × 8 = 136 y 142 - 136 = 6).",
+            "Interpretamos el resto: 17 furgones completos llevan a 136 estudiantes, pero quedarían **6 estudiantes sin asiento**.",
+            "Por lo tanto se necesita **1 furgón adicional**: respuesta final = **18 furgones**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente que conviene evitar",
+          "parrafos": [
+            "Si al dividir obtienes un **resto mayor o igual que el divisor**, significa que el cociente elegido era demasiado pequeño y debes aumentarlo."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Síntesis del capítulo",
+      "subtituloIndice": "Lista de control para dividir sin fallos",
+      "textoVoz": "Repasa estos cuatro puntos clave antes de pasar a problemas combinados.",
+      "bloques": [
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Divide de izquierda a derecha: centenas, decenas y luego unidades.",
+            "Verifica siempre que el resto sea estrictamente menor que el divisor.",
+            "Comprueba multiplicando: divisor × cociente + resto = dividendo.",
+            "Lee con atención si el resto obliga a agregar un grupo extra o si indica lo que sobra."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Fuente curricular: Ministerio de Educación de Chile (2026). Matemática 5.º Básico, Guía Digital del Docente Tomo 1, Unidad 1. Objetivo de Aprendizaje OA 4."
+        }
+      ]
+    }
+  ]
+}

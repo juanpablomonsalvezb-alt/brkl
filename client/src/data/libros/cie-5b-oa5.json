@@ -1,0 +1,76 @@
+{
+  "id": "cie-5b-oa5",
+  "oaId": "cie-5b-oa5",
+  "curso": "5.º Básico",
+  "asignatura": "Ciencias Naturales",
+  "capituloEtiqueta": "Capítulo 4 · Alimentación saludable y nutrientes",
+  "fuenteMineduc": "Ministerio de Educación de Chile (2026). Ciencias Naturales 5.º Básico, Guía Digital del Docente Tomo 1, Unidad 2: Nutrición y salud. Objetivo de Aprendizaje OA 5.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Nutrientes y su función en el organismo",
+      "subtituloIndice": "Proteínas, carbohidratos, lípidos, vitaminas y agua",
+      "textoVoz": "Capítulo cuatro de Ciencias Naturales. Alimentación saludable y nutrientes. Comer bien no significa solo quitar el hambre: significa entregarle al cuerpo los materiales y la energía que necesita para crecer, reparar tejidos y defenderse de enfermedades.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "04",
+          "etiquetaUnidad": "Unidad 2 · Nutrición y salud · OA 5",
+          "titulo": "Alimentación saludable y nutrientes"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Cada grupo de nutrientes cumple una función específica en tu cuerpo: energía inmediata, reserva energética, construcción de músculos y regulación de procesos vitales."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": ["Nutriente", "Función principal", "Alimentos fuente"],
+          "filas": [
+            ["Carbohidratos", "Energía inmediata para moverse y pensar", "Pan integral, arroz, fideos, avena, papas"],
+            ["Proteínas", "Construcción y reparación de tejidos y músculos", "Legumbres, huevos, pescado, carnes, lácteos"],
+            ["Lípidos (grasas)", "Reserva energética y protección de órganos", "Palta, aceite de oliva, frutos secos"],
+            ["Vitaminas y minerales", "Regulan funciones y fortalecen defensas", "Frutas, verduras frescas y agua"]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea clave del capítulo",
+          "parrafos": [
+            "Una **dieta equilibrada** combina todos los grupos de nutrientes en porciones adecuadas a la edad y actividad física, priorizando agua y alimentos naturales sobre ultraprocesados con sellos «Alto en»."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Etiquetado nutricional y casos resueltos",
+      "subtituloIndice": "Cómo leer sellos y elegir colaciones saludables",
+      "textoVoz": "En Chile, los sellos negros «Alto en» advierten exceso de azúcares, grasas saturadas, sodio o calorías. Aprender a leerlos te ayuda a tomar decisiones saludables cada día.",
+      "bloques": [
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Estilo Examen Libre MINEDUC",
+          "enunciado": "Un estudiante practica fútbol tres veces por semana y necesita energía rápida antes de entrenar y materiales para reparar sus músculos después. ¿Qué nutrientes cumplen cada función?",
+          "pasos": [
+            "Para energía inmediata antes del ejercicio: **carbohidratos** (por ejemplo, fruta o avena).",
+            "Para reparar y construir tejido muscular después: **proteínas** (por ejemplo, huevo, yogur o legumbres).",
+            "Acompañar siempre con **agua** para reponer líquidos."
+          ]
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Carbohidratos = energía rápida; Lípidos = energía de reserva; Proteínas = construcción y reparación.",
+            "Vitaminas y minerales no aportan calorías, pero son indispensables para las defensas.",
+            "Prefiere alimentos sin sellos «Alto en» y bebe agua a lo largo del día.",
+            "El exceso de azúcares y grasas saturadas favorece el sobrepeso y enfermedades cardiovasculares."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Fuente curricular: Ministerio de Educación de Chile (2026). Ciencias Naturales 5.º Básico, Guía Digital del Docente Tomo 1, Unidad 2. Objetivo de Aprendizaje OA 5."
+        }
+      ]
+    }
+  ]
+}

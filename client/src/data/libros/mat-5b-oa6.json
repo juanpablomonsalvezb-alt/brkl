@@ -1,0 +1,116 @@
+{
+  "id": "mat-5b-oa6",
+  "oaId": "mat-5b-oa6",
+  "curso": "5.º Básico",
+  "asignatura": "Matemática",
+  "capituloEtiqueta": "Capítulo 4 · Problemas con las cuatro operaciones",
+  "fuenteMineduc": "Ministerio de Educación de Chile (2026). Matemática 5.º Básico, Guía Digital del Docente Tomo 1, Unidad 1: Operatoria combinada. Objetivo de Aprendizaje OA 6.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Prioridad de las operaciones",
+      "subtituloIndice": "El orden universal para resolver expresiones combinadas",
+      "textoVoz": "Capítulo cuatro de Matemática. Problemas con las cuatro operaciones. Cuando una expresión combina paréntesis, multiplicaciones, divisiones, sumas y restas, todos debemos seguir exactamente el mismo orden para llegar al mismo resultado. En este capítulo dominarás la prioridad de operaciones y su uso en problemas de varios pasos.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "04",
+          "etiquetaUnidad": "Unidad 1 · Números y operaciones · OA 6",
+          "titulo": "Problemas con las cuatro operaciones"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "En matemática existe una jerarquía estricta para resolver operaciones combinadas: primero los paréntesis, luego multiplicaciones y divisiones de izquierda a derecha, y al final sumas y restas de izquierda a derecha."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 4.1 · Jerarquía oficial de operaciones combinadas",
+            "pie": "Respetar este orden garantiza que cualquier persona o calculadora obtenga exactamente el mismo resultado.",
+            "nodos": [
+              {
+                "titulo": "1. Paréntesis ( )",
+                "detalle": "Se resuelve siempre primero lo que está dentro de los paréntesis.",
+                "destacado": true
+              },
+              {
+                "titulo": "2. Multiplicación y División",
+                "detalle": "Tienen la misma prioridad: se resuelven de izquierda a derecha."
+              },
+              {
+                "titulo": "3. Suma y Resta",
+                "detalle": "Se resuelven al final, también de izquierda a derecha.",
+                "destacado": true
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea clave del capítulo",
+          "parrafos": [
+            "En **4 + 3 × 5**, primero se multiplica (3 × 5 = 15) y después se suma (4 + 15 = **19**). Si quisieras sumar primero, tendrías que escribir paréntesis: **(4 + 3) × 5 = 35**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Problemas de varios pasos resueltos",
+      "subtituloIndice": "Aplicaciones con presupuestos, compras y repartos",
+      "textoVoz": "Los problemas del Examen Libre suelen combinar una multiplicación con una suma o una resta. Veamos dos ejemplos resueltos con estrategia limpia.",
+      "bloques": [
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Expresión combinada",
+          "enunciado": "Resuelve paso a paso: **60 - (12 + 8) × 2 + 15 ÷ 3**.",
+          "pasos": [
+            "Paso 1 (paréntesis): 12 + 8 = 20. Queda: **60 - 20 × 2 + 15 ÷ 3**.",
+            "Paso 2 (multiplicación y división de izquierda a derecha): 20 × 2 = 40 y 15 ÷ 3 = 5. Queda: **60 - 40 + 5**.",
+            "Paso 3 (sumas y restas de izquierda a derecha): 60 - 40 = 20; luego 20 + 5 = **25**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Estilo Examen Libre MINEDUC",
+          "enunciado": "Javiera lleva **$10 000** a la librería. Compra **3 cuadernos** a **$1 450** cada uno y **2 lápices** a **$650** cada uno. ¿Cuánto dinero le sobra?",
+          "pasos": [
+            "Planteamos la expresión: **10 000 - (3 × 1 450 + 2 × 650)**.",
+            "Calculamos el costo de cuadernos (3 × 1 450 = 4 350) y de lápices (2 × 650 = 1 300).",
+            "Sumamos el gasto total: 4 350 + 1 300 = **$5 650**.",
+            "Restamos del dinero inicial: 10 000 - 5 650 = **$4 350**. Le sobran **$4 350**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente que conviene evitar",
+          "parrafos": [
+            "En **20 - 8 + 2**, nunca hagas 8 + 2 = 10 y luego 20 - 10 = 10. Sumas y restas se resuelven estrictamente de **izquierda a derecha**: 20 - 8 = 12, y 12 + 2 = **14**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Síntesis del capítulo",
+      "subtituloIndice": "Reglas clave de operatoria combinada",
+      "textoVoz": "Con este capítulo completas la Unidad 1 de Matemática de quinto básico.",
+      "bloques": [
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Resuelve siempre los paréntesis en primer lugar.",
+            "Luego resuelve multiplicaciones y divisiones de izquierda a derecha.",
+            "Al final resuelve sumas y restas de izquierda a derecha.",
+            "En problemas de compras o presupuestos, calcula primero los subtotales y luego resta del total disponible."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Fuente curricular: Ministerio de Educación de Chile (2026). Matemática 5.º Básico, Guía Digital del Docente Tomo 1, Unidad 1. Objetivo de Aprendizaje OA 6."
+        }
+      ]
+    }
+  ]
+}

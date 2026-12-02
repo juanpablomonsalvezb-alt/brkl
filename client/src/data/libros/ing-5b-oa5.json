@@ -1,0 +1,74 @@
+{
+  "id": "ing-5b-oa5",
+  "oaId": "ing-5b-oa5",
+  "curso": "5.º Básico",
+  "asignatura": "Inglés",
+  "capituloEtiqueta": "Chapter 3 · The Place Where I Live",
+  "fuenteMineduc": "Ministerio de Educación de Chile (2026). Inglés 5.º Básico, Guía Digital del Docente, Unit 2: The Place Where I Live. Objetivo de Aprendizaje OA 5.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Rooms of the House and Prepositions",
+      "subtituloIndice": "Partes de la casa y preposiciones de lugar (in, on, under, next to)",
+      "textoVoz": "Chapter three of English. The place where I live. En esta unidad aprenderás a describir las habitaciones de una casa y a indicar exactamente dónde están ubicados los objetos usando preposiciones de lugar como in, on, under y next to.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "03",
+          "etiquetaUnidad": "Unit 2 · The Place Where I Live · OA 5",
+          "titulo": "Rooms of the House and Prepositions"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Combinar el vocabulario de la casa con las preposiciones de lugar te permite comprender textos breves y describir habitaciones con claridad."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": ["Room (Habitación)", "Español", "Preposition", "Significado"],
+          "filas": [
+            ["Bedroom", "Dormitorio", "in", "dentro de"],
+            ["Kitchen", "Cocina", "on", "encima de (tocando)"],
+            ["Living room", "Living / Sala", "under", "debajo de"],
+            ["Bathroom", "Baño", "next to", "al lado de"]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea clave del capítulo",
+          "parrafos": [
+            "Para preguntar dónde está un objeto en singular usamos ***Where is the...?*** y respondemos con ***It is + preposición*** (ejemplo: *The book is **on** the table*)."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Reading Practice and Summary",
+      "subtituloIndice": "Ejemplo resuelto y resumen de Unit 2",
+      "textoVoz": "Practiquemos cómo ubicar objetos en una descripción breve de una habitación.",
+      "bloques": [
+        {
+          "tipo": "ejemplo",
+          "kicker": "Example 1 · Reading comprehension",
+          "enunciado": "Lee: «My bedroom is small. My bed is next to the window. My backpack is under the desk, and my lamp is on the desk.» ¿Dónde está la mochila (backpack)?",
+          "pasos": [
+            "Buscamos la palabra *backpack* en el texto.",
+            "Leemos la preposición que la acompaña: ***under the desk*** (debajo del escritorio)."
+          ]
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Aprende las 4 habitaciones clave: *bedroom, kitchen, living room, bathroom*.",
+            "Usa *in* (dentro), *on* (sobre), *under* (debajo) y *next to* (al lado).",
+            "Para singular usa *Where is...? / It is...*; para plural usa *Where are...? / They are...*."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Fuente curricular: Ministerio de Educación de Chile (2026). Inglés 5.º Básico, Guía Digital del Docente, Unit 2: The Place Where I Live. Objetivo de Aprendizaje OA 5."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "id": "len-5b-oa5",
+  "oaId": "len-5b-oa5",
+  "curso": "5.º Básico",
+  "asignatura": "Lenguaje y Comunicación",
+  "capituloEtiqueta": "Capítulo 4 · Comprensión de poemas y figuras literarias",
+  "fuenteMineduc": "Ministerio de Educación de Chile (2026). Lenguaje y Comunicación 5.º Básico, Guía Digital del Docente Tomo 1, Unidad 2: Emociones que sanan. Objetivo de Aprendizaje OA 5.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Estructura del poema: verso, estrofa y rima",
+      "subtituloIndice": "Cómo está construido un poema y cómo crea emociones",
+      "textoVoz": "Capítulo cuatro de Lenguaje y Comunicación. Comprensión de poemas y figuras literarias. La poesía utiliza el ritmo, la musicalidad y las imágenes para expresar emociones e ideas de una manera única. En este capítulo aprenderás a distinguir verso, estrofa, rima consonante, rima asonante, personificación y comparación.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "04",
+          "etiquetaUnidad": "Unidad 2 · Emociones que sanan · OA 5",
+          "titulo": "Comprensión de poemas y figuras literarias"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Un poema se organiza en líneas llamadas versos que se agrupan en estrofas. Su musicalidad nace de la rima y su fuerza expresiva surge de figuras literarias como la personificación y la comparación."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": ["Elemento poético", "Definición clara", "Ejemplo"],
+          "filas": [
+            ["Verso", "Cada línea individual de un poema", "«El viento canta en la rama»"],
+            ["Estrofa", "Conjunto de versos separados por un espacio", "Un cuarteto de 4 versos"],
+            ["Rima consonante", "Coinciden vocales y consonantes desde la última vocal acentuada", "c**amin**o / dest**in**o"],
+            ["Rima asonante", "Coinciden solo las vocales desde la última vocal acentuada", "c**a**s**a** / m**a**ñ**a**n**a**"]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea clave del capítulo",
+          "parrafos": [
+            "Quien expresa sus sentimientos dentro de un poema se llama **hablante lírico** (no el poeta real). Identificar su estado de ánimo te ayuda a comprender el sentido global del poema."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Personificación y comparación",
+      "subtituloIndice": "Cómo reconocer y explicar las figuras literarias del Temario UCE",
+      "textoVoz": "Dos figuras literarias son fundamentales en quinto básico: la personificación, que atribuye cualidades humanas a objetos o elementos de la naturaleza, y la comparación, que relaciona dos elementos usando palabras como 'como', 'cual' o 'parece'.",
+      "bloques": [
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Reconocer figuras en versos",
+          "enunciado": "Identifica la figura literaria en cada verso: (a) «La luna sonríe cansada sobre el mar». (b) «Tus ojos brillan como dos luceros».",
+          "pasos": [
+            "En (a), a la luna se le atribuyen acciones humanas (sonreír, estar cansada): es una **personificación**.",
+            "En (b), se relacionan dos elementos (ojos y luceros) usando el nexo «como»: es una **comparación**."
+          ]
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Cuenta los versos (líneas) y las estrofas (bloques) antes de analizar el poema.",
+            "Revisa la última sílaba acentuada de cada verso para distinguir rima consonante de asonante.",
+            "Si un objeto o animal habla, llora o ríe, estás frente a una personificación.",
+            "Si dos elementos se vinculan con «como», «parece» o «semejante a», es una comparación."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Fuente curricular: Ministerio de Educación de Chile (2026). Lenguaje y Comunicación 5.º Básico, Guía Digital del Docente Tomo 1, Unidad 2. Objetivo de Aprendizaje OA 5."
+        }
+      ]
+    }
+  ]
+}

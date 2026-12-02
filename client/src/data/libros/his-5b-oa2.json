@@ -1,0 +1,90 @@
+{
+  "id": "his-5b-oa2",
+  "oaId": "his-5b-oa2",
+  "curso": "5.º Básico",
+  "asignatura": "Historia, Geografía y Ciencias Sociales",
+  "capituloEtiqueta": "Capítulo 3 · Proceso de conquista de América y Chile",
+  "fuenteMineduc": "Ministerio de Educación de Chile (2026). Historia, Geografía y Ciencias Sociales 5.º Básico, Guía Digital del Docente Tomo 1, Unidad 2: Expansión y dominio europeo en América. Objetivo de Aprendizaje OA 2.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Las empresas de conquista en América y Chile",
+      "subtituloIndice": "Motivaciones, rutas y fundación de ciudades",
+      "textoVoz": "Capítulo tres de Historia. Proceso de conquista de América y Chile. Durante el siglo XVI, expediciones privadas autorizadas por la Corona española recorrieron América buscando riquezas, prestigio y expansión de la fe cristiana. En este capítulo conocerás cómo se organizaron las empresas de conquista y las expediciones de Diego de Almagro y Pedro de Valdivia hacia Chile.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "03",
+          "etiquetaUnidad": "Unidad 2 · Expansión europea · OA 2",
+          "titulo": "Proceso de conquista de América y Chile"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "La conquista de América se organizó mediante empresas privadas financiadas por capitanes de conquista que firmaban capitulaciones con la Corona española."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "linea_tiempo",
+            "rotulo": "Figura 3.1 · Hitos clave de la conquista en América y Chile",
+            "pie": "La fundación de Santiago en 1541 marcó el inicio de la ocupación española permanente en el valle central.",
+            "hitos": [
+              {
+                "fecha": "1519–1533",
+                "titulo": "Conquista de imperios",
+                "detalle": "Hernán Cortés conquista el Imperio Azteca y Francisco Pizarro el Imperio Inca."
+              },
+              {
+                "fecha": "1536",
+                "titulo": "Expedición de Almagro",
+                "detalle": "Diego de Almagro cruza la cordillera hacia Chile, pero regresa al Perú sin fundar ciudades."
+              },
+              {
+                "fecha": "1541",
+                "titulo": "Fundación de Santiago",
+                "detalle": "Pedro de Valdivia llega por el desierto de Atacama y funda Santiago del Nuevo Extremo."
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea clave del capítulo",
+          "parrafos": [
+            "Una **empresa de conquista** requería tres elementos: financiamiento privado, una hueste (grupo de soldados y acompañantes) y una **capitulación** (contrato legal con el rey de España)."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Factores de la conquista y síntesis",
+      "subtituloIndice": "Por qué cayeron grandes imperios y claves para el Examen Libre",
+      "textoVoz": "La caída de imperios tan grandes como el azteca y el inca no se explica solo por las armas, sino por una combinación de alianzas con pueblos rivales, epidemias desconocidas y conflictos internos.",
+      "bloques": [
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Comparar Almagro y Valdivia",
+          "enunciado": "¿Cuál fue la principal diferencia entre la expedición de Diego de Almagro (1536) y la de Pedro de Valdivia (1541) en Chile?",
+          "pasos": [
+            "Almagro vino por la Cordillera de los Andes buscando oro rápido y regresó al Perú sin fundar ciudades.",
+            "Valdivia vino por el desierto de Atacama con el objetivo de **fundar ciudades y establecerse** (fundó Santiago el 12 de febrero de 1541)."
+          ]
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Las empresas de conquista eran privadas, pero autorizadas por la Corona mediante capitulaciones.",
+            "Alianzas con pueblos enemigos, enfermedades epidémicas y superioridad armamentista explican la caída de imperios indígenas.",
+            "En Chile, la resistencia mapuche impidió el dominio español al sur del río Biobío.",
+            "Santiago fue fundada en 1541 con plano de damero (cuadrícula) alrededor de la Plaza de Armas."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Fuente curricular: Ministerio de Educación de Chile (2026). Historia, Geografía y Ciencias Sociales 5.º Básico, Guía Digital del Docente Tomo 1, Unidad 2. Objetivo de Aprendizaje OA 2."
+        }
+      ]
+    }
+  ]
+}

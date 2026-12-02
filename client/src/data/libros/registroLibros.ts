@@ -6,19 +6,31 @@ import { validarCapituloLibro, type CapituloLibroJson } from "@shared/libroEdito
 type CargadorCapitulo = () => Promise<{ default: unknown }>;
 
 export const CARGADORES_LIBROS_POR_OA: Record<string, CargadorCapitulo> = {
+  "mat-5b-oa1": () => import("./mat-5b-oa1.json"),
+  "mat-5b-oa3": () => import("./mat-5b-oa3.json"),
+  "mat-5b-oa4": () => import("./mat-5b-oa4.json"),
+  "mat-5b-oa6": () => import("./mat-5b-oa6.json"),
   oa7: () => import("./mat-5b-oa7.json"),
   oa8: () => import("./mat-5b-oa8.json"),
   oa10: () => import("./mat-5b-oa10.json"),
   oa11: () => import("./mat-5b-oa11.json"),
   oa13: () => import("./mat-5b-oa13.json"),
   "len-5b-oa3": () => import("./len-5b-oa3.json"),
+  "len-5b-oa4": () => import("./len-5b-oa4.json"),
+  "len-5b-oa5": () => import("./len-5b-oa5.json"),
   "len-5b-oa6": () => import("./len-5b-oa6.json"),
+  "cie-5b-oa1": () => import("./cie-5b-oa1.json"),
+  "cie-5b-oa5": () => import("./cie-5b-oa5.json"),
   "cie-5b-oa12": () => import("./cie-5b-oa12.json"),
   "cie-5b-oa14": () => import("./cie-5b-oa14.json"),
+  "his-5b-oa2": () => import("./his-5b-oa2.json"),
+  "his-5b-oa3": () => import("./his-5b-oa3.json"),
   "his-5b-oa9": () => import("./his-5b-oa9.json"),
   "his-5b-oa10": () => import("./his-5b-oa10.json"),
   "ing-5b-oa1": () => import("./ing-5b-oa1.json"),
+  "ing-5b-oa5": () => import("./ing-5b-oa5.json"),
   "ing-5b-oa12": () => import("./ing-5b-oa12.json"),
+  "ing-5b-oa13": () => import("./ing-5b-oa13.json"),
 };
 
 const cacheCapitulos = new Map<string, CapituloLibroJson>();

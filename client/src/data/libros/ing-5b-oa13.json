@@ -1,0 +1,75 @@
+{
+  "id": "ing-5b-oa13",
+  "oaId": "ing-5b-oa13",
+  "curso": "5.º Básico",
+  "asignatura": "Inglés",
+  "capituloEtiqueta": "Chapter 4 · Daily Routines in Simple Present",
+  "fuenteMineduc": "Ministerio de Educación de Chile (2026). Inglés 5.º Básico, Guía Digital del Docente, Unit 2: The Place Where I Live. Objetivo de Aprendizaje OA 13.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Talking About Daily Routines",
+      "subtituloIndice": "Presente simple para rutinas diarias y la regla de la -s",
+      "textoVoz": "Chapter four of English. Daily routines in Simple Present. Para contar qué haces todos los días en inglés usamos el presente simple. La regla más importante es recordar que con he, she e it el verbo agrega una s al final.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "04",
+          "etiquetaUnidad": "Unit 2 · The Place Where I Live · OA 13",
+          "titulo": "Daily Routines in Simple Present"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "El Simple Present expresa hábitos y rutinas cotidianas: despertar, desayunar, estudiar y descansar. Solo cambia en tercera persona singular (he, she, it)."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": ["Pronombre", "Verbo base (play / study)", "Ejemplo diario"],
+          "filas": [
+            ["I / You / We / They", "Verbo sin cambios", "I wake up at 7:00."],
+            ["He / She / It", "Agrega -s o -es", "She wakes up at 7:00."],
+            ["Negativo (I / We)", "don't + verbo base", "We don't watch TV at night."],
+            ["Negativo (He / She)", "doesn't + verbo base", "He doesn't play video games."]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Regla de oro del Simple Present",
+          "parrafos": [
+            "Cuando usas ***doesn't*** en negativo con *he / she / it*, el verbo vuelve a su forma base sin *-s*: *She **doesn't** walk* (nunca *doesn't walks*)."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Examples and Summary",
+      "subtituloIndice": "Ejemplos resueltos de rutinas diarias",
+      "textoVoz": "Practiquemos eligiendo la forma verbal correcta según el pronombre de cada oración.",
+      "bloques": [
+        {
+          "tipo": "ejemplo",
+          "kicker": "Example 1 · Choosing the right verb form",
+          "enunciado": "Completa con *walk* o *walks*: (a) I ___ to school every day. (b) My sister ___ to the park.",
+          "pasos": [
+            "En (a), el sujeto es *I*: el verbo queda sin cambios -> **walk**.",
+            "En (b), *My sister* equivale a *She* (tercera persona singular): agregamos *-s* -> **walks**."
+          ]
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Usa Simple Present para hábitos y rutinas diarias.",
+            "Con *he, she, it* agrega *-s* al verbo en oraciones afirmativas.",
+            "Usa *don't* (I/you/we/they) y *doesn't* (he/she/it) para formar negaciones.",
+            "Con horas exactas usa la preposición *at*: *at 8:00, at noon*."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Fuente curricular: Ministerio de Educación de Chile (2026). Inglés 5.º Básico, Guía Digital del Docente, Unit 2: The Place Where I Live. Objetivo de Aprendizaje OA 13."
+        }
+      ]
+    }
+  ]
+}
