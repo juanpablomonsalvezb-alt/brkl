@@ -1,55 +1,40 @@
-// Aula Universal UDL del piloto (Matemática 5.º Básico U3: OA 7, 8, 10, 11, 13).
-// Implementa el estándar universal cerrado el 2026-11-21:
-// - 4 pasos fijos (Me ubico -> Aprende -> Inténtalo tú -> Comprueba) con guardado real por tramo.
-// - 1 puerta principal en «Aprende» + desplegables para otras 3 puertas y apoyos.
-// - Botón opcional «Escuchar enunciado» (Web Speech API, costo $0).
-// - Diagnóstico 0 orientador sin nota ni bloqueo; comprobación 1..3 sin reloj ni porcentaje.
-// - Pistas deterministas en 3 niveles (sin IA) en «Inténtalo tú».
-import { useEffect, useRef, useState, type ReactNode } from "react";
+// Aula Universal Limpia de Vórtice (arquitectura Khan Academy + Coursera):
+// - Índice lateral plegable con selector de asignatura y lista de capítulos por unidad.
+// - Escenario central enfocado en 3 pasos claros: 1. Estudiar · 2. Practicar · 3. Comprobar.
+// - Dentro de "1. Estudiar", panorama completo UDL situado: Libro Editorial (activo por defecto),
+//   Video, Presentación, Infografía y Audio (mostrando recurso real cuando existe o tarjeta limpia en producción).
+import { useEffect, useMemo, useRef, useState } from "react";
 import { Link, useLocation, useRoute } from "wouter";
-import { togetherStudyHref } from "@/lib/togetherStudy";
-import { VorticeNavegacionMovil } from "@/components/vortice/VorticeShell";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import {
   ArrowLeft,
   ArrowRight,
   BookOpen,
+  Calendar,
   CheckCircle2,
-  ChevronDown,
-  ChevronUp,
-  Compass,
-  HelpCircle,
-  LayoutGrid,
+  Circle,
+  Film,
+  Headphones,
+  Image as ImageIcon,
   Lightbulb,
-  Sparkles,
+  PanelLeft,
+  Pencil,
+  Presentation,
   Volume2,
   VolumeX,
 } from "lucide-react";
-import { Alert, AlertDescription } from "@/components/ui/alert";
-import { Badge } from "@/components/ui/badge";
-import { Button } from "@/components/ui/button";
-import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
-import { Collapsible, CollapsibleContent, CollapsibleTrigger } from "@/components/ui/collapsible";
-import { Item, ItemActions, ItemContent, ItemGroup, ItemTitle } from "@/components/ui/item";
-import { Progress } from "@/components/ui/progress";
-import { Separator } from "@/components/ui/separator";
-import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import {
-  PASOS_LECCION,
   pistaPorNivel,
-  seleccionarPuertaPrincipal,
   type GuardarProgresoLeccionInput,
   type LeccionUniversalPiloto,
   type PasoLeccion,
   type PuertaAprendizaje,
 } from "@shared/aulaUniversal";
+import { VorticeNavegacionMovil } from "@/components/vortice/VorticeShell";
 import GuiaEstudioModulo from "@/components/vortice/GuiaEstudioModulo";
 import BorradorDigital from "@/components/vortice/BorradorDigital";
-import LaboratorioVisualSvg from "@/components/vortice/LaboratorioVisualSvg";
-import TutorVirtualPanel from "@/components/vortice/TutorVirtualPanel";
-import ComprobacionAutonomia from "./ComprobacionAutonomia";
 import "./vortice.css";
-import "./aulaMiniaturas.css";
+import "./aula-limpia.css";
 
 interface ProgresoLeccionDTO extends GuardarProgresoLeccionInput {
   oaId: string;
@@ -58,40 +43,22 @@ interface ProgresoLeccionDTO extends GuardarProgresoLeccionInput {
   updatedAt: string;
 }
 
+interface AsignaturaResumen {
+  levelSubjectId: string;
+  levelId: string;
+  nivel: string;
+  asignatura: string;
+  slug: string;
+  dominioId: string | null;
+  totalLecciones: number;
+  evaluacionHref: string | null;
+}
+
 interface PilotoResponse {
   lecciones: LeccionUniversalPiloto[];
   progreso: Record<string, ProgresoLeccionDTO>;
-  asignatura?: {
-    levelSubjectId: string;
-    levelId: string;
-    nivel: string;
-    asignatura: string;
-    slug: string;
-    dominioId: string | null;
-    totalLecciones: number;
-    evaluacionHref: string | null;
-  } | null;
-  asignaturasDisponibles?: Array<{
-    levelSubjectId: string;
-    levelId: string;
-    nivel: string;
-    asignatura: string;
-    slug: string;
-    dominioId: string | null;
-    totalLecciones: number;
-    evaluacionHref: string | null;
-  }>;
-}
-
-interface DiagnosticoResult {
-  porOa: Array<{
-    oaId: string;
-    codigo: string;
-    titulo: string;
-    recomendacion: "ya_lo_se_sugerido" | "conviene_estudiar";
-  }>;
-  sugeridosRepasar: string[];
-  sugeridosYaLoSe: string[];
+  asignatura?: AsignaturaResumen | null;
+  asignaturasDisponibles?: AsignaturaResumen[];
 }
 
 interface ComprobacionResult {
@@ -107,28 +74,24 @@ interface PracticaRespuestaEstado {
   explicacion: string | null;
 }
 
-const ETIQUETA_PASO: Record<PasoLeccion, string> = {
-  me_ubico: "1. Me ubico",
-  aprende: "2. Aprende",
-  intentalo: "3. Inténtalo tú",
-  comprueba: "4. Comprueba",
-};
+type PasoSimple = "estudiar" | "practicar" | "comprobar";
+type FormatoEstudio = "libro" | "video" | "presentacion" | "infografia" | "audio";
 
-function Fraccion({ numerador, denominador }: { numerador: number; denominador: number }) {
-  return <span className="vx-aula-fraccion"><span>{numerador}</span><span>{denominador}</span></span>;
+function pasoDbASimple(p: PasoLeccion): PasoSimple {
+  if (p === "intentalo") return "practicar";
+  if (p === "comprueba") return "comprobar";
+  return "estudiar";
 }
 
-const MINIATURAS: Partial<Record<string, ReactNode>> = {
-  oa7: <><Fraccion numerador={2} denominador={3} /><span>&lt;</span><Fraccion numerador={3} denominador={4} /></>,
-  oa8: <><Fraccion numerador={11} denominador={4} /><span>=</span><span className="vx-aula-mixto">2<Fraccion numerador={3} denominador={4} /></span></>,
-  oa10: <><Fraccion numerador={3} denominador={5} /><span>=</span><span>0,6</span></>,
-  oa11: <><span>0,45</span><span>&lt;</span><span>0,50</span></>,
-  oa13: <><Fraccion numerador={1} denominador={4} /><span>+</span><Fraccion numerador={1} denominador={3} /><span>=</span><Fraccion numerador={7} denominador={12} /></>,
-};
+function pasoSimpleADb(p: PasoSimple): PasoLeccion {
+  if (p === "practicar") return "intentalo";
+  if (p === "comprobar") return "comprueba";
+  return "aprende";
+}
 
-function useLecturaVozAlta() {
+function useLecturaVoz() {
   const soporta = typeof window !== "undefined" && "speechSynthesis" in window;
-  const [activoId, setActivoId] = useState<string | null>(null);
+  const [hablando, setHablando] = useState(false);
 
   useEffect(() => {
     return () => {
@@ -139,12 +102,12 @@ function useLecturaVozAlta() {
   const detener = () => {
     if (!soporta) return;
     window.speechSynthesis.cancel();
-    setActivoId(null);
+    setHablando(false);
   };
 
-  const alternar = (id: string, texto: string) => {
+  const alternar = (texto: string) => {
     if (!soporta) return;
-    if (activoId === id) {
+    if (hablando) {
       detener();
       return;
     }
@@ -152,63 +115,20 @@ function useLecturaVozAlta() {
     const u = new SpeechSynthesisUtterance(texto);
     u.lang = "es-CL";
     u.rate = 0.96;
-    u.onend = () => setActivoId((prev) => (prev === id ? null : prev));
-    u.onerror = () => setActivoId((prev) => (prev === id ? null : prev));
-    setActivoId(id);
+    u.onend = () => setHablando(false);
+    u.onerror = () => setHablando(false);
+    setHablando(true);
     window.speechSynthesis.speak(u);
   };
 
-  return { soporta, activoId, alternar, detener };
-}
-
-function BotonVoz({
-  id,
-  texto,
-  voz,
-}: {
-  id: string;
-  texto: string;
-  voz: ReturnType<typeof useLecturaVozAlta>;
-}) {
-  const leyendo = voz.activoId === id;
-  if (!voz.soporta) {
-    return (
-      <Button
-        type="button"
-        variant="outline"
-        size="sm"
-        className="rounded-full border-[#D5CFC2] text-[#87867F]"
-        disabled
-        title="Tu navegador no incluye síntesis de voz"
-      >
-        <VolumeX className="w-4 h-4 mr-1.5" />
-        Voz no disponible
-      </Button>
-    );
-  }
-  return (
-    <Button
-      type="button"
-      variant={leyendo ? "secondary" : "outline"}
-      size="sm"
-      className={
-        leyendo
-          ? "rounded-full bg-(--vx-acento-soft) text-(--vx-primary) border border-(--vx-primary)/40 hover:bg-(--vx-acento-soft)"
-          : "rounded-full border-[#D5CFC2] bg-white text-[#141413] hover:border-(--vx-primary) hover:bg-[#FAF9F5]"
-      }
-      onClick={() => voz.alternar(id, texto)}
-    >
-      {leyendo ? <VolumeX className="w-4 h-4 mr-1.5" /> : <Volume2 className="w-4 h-4 mr-1.5" />}
-      {leyendo ? "Detener lectura" : "Escuchar enunciado"}
-    </Button>
-  );
+  return { soporta, hablando, alternar, detener };
 }
 
 export default function VorticeAula() {
   const [, params] = useRoute("/vortice/aula/:oaId");
   const [location, setLocation] = useLocation();
   const queryClient = useQueryClient();
-  const voz = useLecturaVozAlta();
+  const voz = useLecturaVoz();
 
   const leerLevelSubjectDesdeUrl = () => {
     if (typeof window === "undefined") return null;
@@ -217,14 +137,22 @@ export default function VorticeAula() {
   };
 
   const [levelSubjectSeleccionado, setLevelSubjectSeleccionado] = useState<string | null>(leerLevelSubjectDesdeUrl);
+  const [oaElegido, setOaElegido] = useState<string | null>(params?.oaId ?? null);
+  const [sidebarAbierto, setSidebarAbierto] = useState<boolean>(() =>
+    typeof window !== "undefined" ? window.innerWidth >= 900 : true,
+  );
 
   useEffect(() => {
     const desdeUrl = leerLevelSubjectDesdeUrl();
     if (desdeUrl && desdeUrl !== levelSubjectSeleccionado) {
       setLevelSubjectSeleccionado(desdeUrl);
-      setOaSeleccionado(null);
+      setOaElegido(null);
     }
   }, [location]);
+
+  useEffect(() => {
+    if (params?.oaId) setOaElegido(params.oaId);
+  }, [params?.oaId]);
 
   const pilotoQueryKey = levelSubjectSeleccionado
     ? ["/api/vortice/aula/piloto", levelSubjectSeleccionado]
@@ -248,117 +176,43 @@ export default function VorticeAula() {
   const lecciones = pilotoQuery.data?.lecciones ?? [];
   const asignaturaActiva = pilotoQuery.data?.asignatura ?? null;
   const asignaturasDisponibles = pilotoQuery.data?.asignaturasDisponibles ?? [];
-  const [oaElegido, setOaSeleccionado] = useState<string | null>(params?.oaId ?? null);
-  // Sin tema en la URL ni elegido en pantalla, se retoma el último con avance guardado.
-  const oaReciente = Object.values(pilotoQuery.data?.progreso ?? {})
+  const mapaProgreso = pilotoQuery.data?.progreso ?? {};
+
+  const oaReciente = Object.values(mapaProgreso)
     .filter((p) => lecciones.some((l) => l.oaId === p.oaId))
     .sort((a, b) => String(b.updatedAt).localeCompare(String(a.updatedAt)))[0]?.oaId;
-  const oaSeleccionado: string = oaElegido ?? oaReciente ?? lecciones[0]?.oaId ?? "oa7";
 
-  const navegarAOa = (nuevoOaId: string, nuevoLs?: string | null) => {
-    setOaSeleccionado(nuevoOaId);
-    const lsEfectivo = nuevoLs !== undefined ? nuevoLs : levelSubjectSeleccionado;
-    const qs = lsEfectivo ? `?levelSubjectId=${encodeURIComponent(lsEfectivo)}` : "";
-    setLocation(`/vortice/aula/${encodeURIComponent(nuevoOaId)}${qs}`);
-  };
-  const [verMiniaturas, setVerMiniaturas] = useState(false);
-  const [verTutorIa, setVerTutorIa] = useState(false);
-  const [verBorrador, setVerBorrador] = useState(false);
-  const [verLaboratorio, setVerLaboratorio] = useState(false);
-  const [errorAccion, setErrorAccion] = useState<string | null>(null);
-  const progresoAnteriorRef = useRef<GuardarProgresoLeccionInput | null>(null);
-  const [modoGuia, setModoGuia] = useState<boolean>(
-    () => typeof window !== "undefined" && new URLSearchParams(window.location.search).get("vista") === "guia",
-  );
-  useEffect(() => {
-    if (params?.oaId) setOaSeleccionado(params.oaId);
-  }, [params?.oaId]);
-
+  const oaSeleccionado = oaElegido ?? oaReciente ?? lecciones[0]?.oaId ?? "oa7";
   const leccion = lecciones.find((l) => l.oaId === oaSeleccionado) ?? lecciones[0] ?? null;
-  const progresoActual = leccion ? pilotoQuery.data?.progreso?.[leccion.oaId] ?? null : null;
+  const indiceActual = leccion ? lecciones.findIndex((l) => l.oaId === leccion.oaId) : -1;
+  const siguienteLeccion = indiceActual >= 0 && indiceActual + 1 < lecciones.length ? lecciones[indiceActual + 1] : null;
+  const progresoActual = leccion ? mapaProgreso[leccion.oaId] ?? null : null;
 
-  const [pasoActual, setPasoActual] = useState<PasoLeccion>("me_ubico");
-  const [tramoActual, setTramoActual] = useState<number>(0);
-  const [puertaPreferida, setPuertaPreferida] = useState<PuertaAprendizaje>("video");
-  const [pasoEjemploVisto, setPasoEjemploVisto] = useState<number>(0);
-  const [retomadoBanner, setRetomadoBanner] = useState<string | null>(null);
-
-  // Desplegables en «Aprende» (solo 1 puerta principal visible por defecto).
-  const [verOtrasPuertas, setVerOtrasPuertas] = useState(false);
-  const [verApoyos, setVerApoyos] = useState(false);
-  const [apoyoActivo, setApoyoActivo] = useState<"mapa" | "infografia" | "tarjetas">("mapa");
-  const [tarjetaIdx, setTarjetaIdx] = useState(0);
-  const [tarjetaVolteada, setTarjetaVolteada] = useState(false);
-
-  // «Inténtalo tú»: 1 pregunta por pantalla y pistas en 3 niveles (corrección en servidor).
+  const [pasoSimple, setPasoSimple] = useState<PasoSimple>("estudiar");
+  const [formatoEstudio, setFormatoEstudio] = useState<FormatoEstudio>("libro");
   const [idxPractica, setIdxPractica] = useState(0);
   const [respPractica, setRespPractica] = useState<Record<string, PracticaRespuestaEstado>>({});
   const [nivelPistaPorEj, setNivelPistaPorEj] = useState<Record<string, 1 | 2 | 3>>({});
-
-  // «Comprueba» (proceso sin nota ni porcentaje).
   const [respComprueba, setRespComprueba] = useState<Record<string, string>>({});
-  const [origenYaLoSe, setOrigenYaLoSe] = useState(false);
   const [resComprueba, setResComprueba] = useState<ComprobacionResult | null>(null);
-
-  // Diagnóstico 0 orientador.
-  const [abiertoDiagnostico, setAbiertoDiagnostico] = useState(false);
-  const [idxDiag, setIdxDiag] = useState(0);
-  const [respDiag, setRespDiag] = useState<Record<string, string>>({});
-  const [resDiag, setResDiag] = useState<DiagnosticoResult | null>(null);
-  const hidratacionRef = useRef<{ oaId: string; cargadoServidor: boolean } | null>(null);
-  const saltoYaLoSeOaRef = useRef<string | null>(null);
+  const [verBorrador, setVerBorrador] = useState(false);
+  const [errorAccion, setErrorAccion] = useState<string | null>(null);
+  const hidratacionRef = useRef<string | null>(null);
 
   useEffect(() => {
     if (!leccion) return;
-    const cambioOa = hidratacionRef.current?.oaId !== leccion.oaId;
-    const primeraCargaServidor = Boolean(
-      pilotoQuery.isSuccess &&
-        hidratacionRef.current?.oaId === leccion.oaId &&
-        !hidratacionRef.current.cargadoServidor,
-    );
-    if (!cambioOa && !primeraCargaServidor) return;
-
-    hidratacionRef.current = { oaId: leccion.oaId, cargadoServidor: pilotoQuery.isSuccess };
-    const saltoYaLoSe = saltoYaLoSeOaRef.current === leccion.oaId;
-    if (saltoYaLoSe) saltoYaLoSeOaRef.current = null;
-
-    if (cambioOa) {
-      voz.detener();
-      setVerOtrasPuertas(false);
-      setVerApoyos(false);
-      setTarjetaIdx(0);
-      setTarjetaVolteada(false);
-      setIdxPractica(0);
-      setRespPractica({});
-      setNivelPistaPorEj({});
-      setRespComprueba({});
-      setResComprueba(null);
-    }
-
-    if (progresoActual) {
-      setPasoActual(saltoYaLoSe ? "comprueba" : progresoActual.pasoActual);
-      setOrigenYaLoSe(saltoYaLoSe);
-      setTramoActual(Math.min(progresoActual.tramoActual, Math.max(0, leccion.microTramos.length - 1)));
-      setPuertaPreferida(progresoActual.puertaPreferida);
-      setPasoEjemploVisto(Math.min(progresoActual.pasoEjemploVisto, Math.max(0, leccion.ejemploResuelto.pasos.length - 1)));
-      const hayAvance =
-        progresoActual.pasoActual !== "me_ubico" ||
-        progresoActual.tramoActual > 0 ||
-        progresoActual.practicaLograda;
-      setRetomadoBanner(
-        hayAvance
-          ? `Retomaste donde quedaste (${ETIQUETA_PASO[progresoActual.pasoActual]}, tramo ${progresoActual.tramoActual + 1}).`
-          : null,
-      );
-    } else {
-      setPasoActual(saltoYaLoSe ? "comprueba" : "me_ubico");
-      setOrigenYaLoSe(saltoYaLoSe);
-      setTramoActual(0);
-      setPuertaPreferida(leccion.puertaSugerida);
-      setPasoEjemploVisto(0);
-      setRetomadoBanner(null);
-    }
-  }, [leccion, pilotoQuery.isSuccess, progresoActual]);
+    if (hidratacionRef.current === leccion.oaId) return;
+    hidratacionRef.current = leccion.oaId;
+    voz.detener();
+    setFormatoEstudio("libro");
+    setIdxPractica(0);
+    setRespPractica({});
+    setNivelPistaPorEj({});
+    setRespComprueba({});
+    setResComprueba(null);
+    setErrorAccion(null);
+    setPasoSimple(progresoActual ? pasoDbASimple(progresoActual.pasoActual) : "estudiar");
+  }, [leccion, progresoActual]);
 
   const guardarProgresoMutation = useMutation({
     mutationFn: async (input: GuardarProgresoLeccionInput) => {
@@ -369,70 +223,14 @@ export default function VorticeAula() {
         credentials: "include",
         body: JSON.stringify(input),
       });
-      if (!res.ok) throw new Error("No pudimos guardar tu avance. Revisa tu conexión e inténtalo de nuevo.");
+      if (!res.ok) throw new Error("No pudimos guardar tu avance.");
       return res.json() as Promise<ProgresoLeccionDTO>;
     },
     onSuccess: (updated) => {
-      setErrorAccion(null);
-      progresoAnteriorRef.current = null;
       queryClient.setQueryData<PilotoResponse>(pilotoQueryKey, (prev) =>
         prev ? { ...prev, progreso: { ...prev.progreso, [updated.oaId]: updated } } : prev,
       );
     },
-    onError: (err) => {
-      const prev = progresoAnteriorRef.current;
-      if (prev) {
-        setPasoActual(prev.pasoActual);
-        setTramoActual(prev.tramoActual);
-        setPuertaPreferida(prev.puertaPreferida);
-        setPasoEjemploVisto(prev.pasoEjemploVisto);
-        progresoAnteriorRef.current = null;
-      }
-      setErrorAccion((err as Error).message || "No pudimos guardar tu avance. Inténtalo de nuevo.");
-    },
-  });
-
-  const diagMutation = useMutation({
-    mutationFn: async (respuestas: Record<string, string>) => {
-      const res = await fetch("/api/vortice/aula/diagnostico", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        credentials: "include",
-        body: JSON.stringify({ respuestas }),
-      });
-      if (!res.ok) throw new Error("No pudimos evaluar tu diagnóstico. Inténtalo de nuevo.");
-      return res.json() as Promise<DiagnosticoResult>;
-    },
-    onSuccess: (data) => {
-      setErrorAccion(null);
-      setResDiag(data);
-    },
-    onError: (err) => setErrorAccion((err as Error).message || "No pudimos evaluar tu diagnóstico."),
-  });
-
-  const comprobarMutation = useMutation({
-    mutationFn: async (payload: { respuestas: Record<string, string>; origen: "normal" | "ya_lo_se" }) => {
-      if (!leccion) throw new Error("Lección no cargada");
-      const res = await fetch(`/api/vortice/aula/lecciones/${encodeURIComponent(leccion.oaId)}/comprobar`, {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        credentials: "include",
-        body: JSON.stringify(payload),
-      });
-      if (!res.ok) throw new Error("No pudimos registrar tu comprobación. Inténtalo de nuevo.");
-      return res.json() as Promise<ComprobacionResult>;
-    },
-    onSuccess: (data) => {
-      setErrorAccion(null);
-      setResComprueba(data);
-      if (data.progreso) {
-        queryClient.setQueryData<PilotoResponse>(pilotoQueryKey, (prev) =>
-          prev ? { ...prev, progreso: { ...prev.progreso, [data.progreso!.oaId]: data.progreso! } } : prev,
-        );
-      }
-      queryClient.invalidateQueries({ queryKey: ["/api/vortice/conocimiento/mapa"] });
-    },
-    onError: (err) => setErrorAccion((err as Error).message || "No pudimos registrar tu comprobación."),
   });
 
   const registrarPracticaMutation = useMutation({
@@ -454,7 +252,7 @@ export default function VorticeAula() {
           clientSubmissionId: payload.clientSubmissionId,
         }),
       });
-      if (!res.ok) throw new Error("No pudimos corregir tu respuesta de práctica. Inténtalo de nuevo.");
+      if (!res.ok) throw new Error("No pudimos corregir tu respuesta en este momento.");
       return res.json() as Promise<{ correcta: boolean; explicacion: string | null }>;
     },
     onSuccess: (data, variables) => {
@@ -469,1160 +267,643 @@ export default function VorticeAula() {
       }));
       queryClient.invalidateQueries({ queryKey: ["/api/vortice/conocimiento/mapa"] });
     },
-    onError: (err) => setErrorAccion((err as Error).message || "No pudimos corregir tu práctica."),
+    onError: (err) => setErrorAccion((err as Error).message),
   });
 
-  const actualizarYGuardar = (patch: Partial<GuardarProgresoLeccionInput>) => {
-    const anterior: GuardarProgresoLeccionInput = {
-      pasoActual,
-      tramoActual,
-      puertaPreferida,
-      pasoEjemploVisto,
-    };
-    const siguiente: GuardarProgresoLeccionInput = {
-      pasoActual: patch.pasoActual ?? pasoActual,
-      tramoActual: patch.tramoActual ?? tramoActual,
-      puertaPreferida: patch.puertaPreferida ?? puertaPreferida,
-      pasoEjemploVisto: patch.pasoEjemploVisto ?? pasoEjemploVisto,
-    };
-    progresoAnteriorRef.current = anterior;
+  const comprobarMutation = useMutation({
+    mutationFn: async (payload: { respuestas: Record<string, string>; origen: "normal" | "ya_lo_se" }) => {
+      if (!leccion) throw new Error("Lección no cargada");
+      const res = await fetch(`/api/vortice/aula/lecciones/${encodeURIComponent(leccion.oaId)}/comprobar`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        credentials: "include",
+        body: JSON.stringify(payload),
+      });
+      if (!res.ok) throw new Error("No pudimos registrar tu comprobación en este momento.");
+      return res.json() as Promise<ComprobacionResult>;
+    },
+    onSuccess: (data) => {
+      setErrorAccion(null);
+      setResComprueba(data);
+      if (data.progreso) {
+        queryClient.setQueryData<PilotoResponse>(pilotoQueryKey, (prev) =>
+          prev ? { ...prev, progreso: { ...prev.progreso, [data.progreso!.oaId]: data.progreso! } } : prev,
+        );
+      }
+      queryClient.invalidateQueries({ queryKey: ["/api/vortice/conocimiento/mapa"] });
+    },
+    onError: (err) => setErrorAccion((err as Error).message),
+  });
+
+  const cambiarPaso = (nuevo: PasoSimple) => {
+    setPasoSimple(nuevo);
     setErrorAccion(null);
-    setPasoActual(siguiente.pasoActual);
-    setTramoActual(siguiente.tramoActual);
-    setPuertaPreferida(siguiente.puertaPreferida);
-    setPasoEjemploVisto(siguiente.pasoEjemploVisto);
-    guardarProgresoMutation.mutate(siguiente);
+    if (!leccion) return;
+    const puerta: PuertaAprendizaje = leccion.puertaSugerida ?? "explorar";
+    guardarProgresoMutation.mutate({
+      pasoActual: pasoSimpleADb(nuevo),
+      tramoActual: 0,
+      puertaPreferida: puerta,
+      pasoEjemploVisto: 0,
+    });
   };
 
-  if (pilotoQuery.isError && (pilotoQuery.error as Error).message === "UNAUTHORIZED") {
-    return (
-      <div className="vx-editorial min-h-screen flex items-center justify-center p-6">
-        <Card className="vx-paper max-w-md w-full border-[#E6E2D8] shadow-none">
-          <CardHeader>
-            <span className="vx-kicker">Sesión requerida</span>
-            <CardTitle className="vx-serif font-medium text-2xl mt-1">Inicia sesión para entrar al Aula</CardTitle>
-            <CardDescription className="text-[#5E5D59]">
-              Necesitas tu cuenta activa para guardar exactamente en qué tramo vas.
-            </CardDescription>
-          </CardHeader>
-          <CardContent>
-            <Link href="/vortice" className="vx-btn-primary">
-              Ir a Vórtice
-            </Link>
-          </CardContent>
-        </Card>
-      </div>
-    );
-  }
+  const navegarAOa = (nuevoOaId: string, nuevoLs?: string | null) => {
+    hidratacionRef.current = null;
+    setOaElegido(nuevoOaId);
+    const lsEfectivo = nuevoLs !== undefined ? nuevoLs : levelSubjectSeleccionado;
+    const qs = lsEfectivo ? `?levelSubjectId=${encodeURIComponent(lsEfectivo)}` : "";
+    setLocation(`/vortice/aula/${encodeURIComponent(nuevoOaId)}${qs}`);
+  };
 
-  if (pilotoQuery.isError && (pilotoQuery.error as Error).message === "FORBIDDEN") {
-    return (
-      <div className="vx-editorial min-h-screen flex items-center justify-center p-6">
-        <Card className="vx-paper max-w-md w-full border-[#E6E2D8] shadow-none">
-          <CardHeader>
-            <span className="vx-kicker">Acceso restringido</span>
-            <CardTitle className="vx-serif font-medium text-2xl mt-1">Sin matrícula activa en esta asignatura</CardTitle>
-            <CardDescription className="text-[#5E5D59]">
-              Esta unidad está disponible únicamente para estudiantes con matrícula activa en el curso correspondiente.
-            </CardDescription>
-          </CardHeader>
-          <CardContent>
-            <Link href="/vortice" className="vx-btn-primary">
-              Volver a Vórtice
-            </Link>
-          </CardContent>
-        </Card>
-      </div>
-    );
-  }
+  const leccionesAgrupadas = useMemo(() => {
+    const mapa = new Map<string, LeccionUniversalPiloto[]>();
+    for (const l of lecciones) {
+      const clave = l.modulo || "Unidad 1";
+      const arr = mapa.get(clave) ?? [];
+      arr.push(l);
+      mapa.set(clave, arr);
+    }
+    return Array.from(mapa.entries());
+  }, [lecciones]);
+
+  const totalLogradas = lecciones.filter((l) => mapaProgreso[l.oaId]?.practicaLograda).length;
+  const pctAvance = lecciones.length > 0 ? Math.round((totalLogradas / lecciones.length) * 100) : 0;
 
   if (pilotoQuery.isLoading) {
     return (
-      <div className="vx-editorial min-h-screen flex items-center justify-center p-6">
-        <p className="text-[#5E5D59]">Cargando Aula Universal…</p>
+      <div className="vx-aula-shell">
+        <div className="vx-aula-main">
+          <div className="vx-aula-card">Cargando tu Aula de Estudio...</div>
+        </div>
       </div>
     );
   }
 
-  if (pilotoQuery.isError || !leccion) {
+  if (pilotoQuery.isError) {
+    const msg = (pilotoQuery.error as Error)?.message;
     return (
-      <div className="vx-editorial min-h-screen flex items-center justify-center p-6">
-        <Card className="vx-paper max-w-md w-full border-[#E6E2D8] shadow-none">
-          <CardHeader>
-            <CardTitle className="vx-serif font-medium text-2xl">No pudimos abrir el Aula</CardTitle>
-            <CardDescription className="text-[#5E5D59]">
-              Intenta recargar en unos segundos o vuelve al inicio de Vórtice.
-            </CardDescription>
-          </CardHeader>
-          <CardContent>
-            <Link href="/vortice" className="vx-btn-primary">
+      <div className="vx-aula-shell">
+        <div className="vx-aula-main">
+          <div className="vx-aula-card">
+            <h2 className="vx-aula-h1">{msg === "UNAUTHORIZED" ? "Inicia sesión para entrar al Aula" : "No pudimos abrir el Aula"}</h2>
+            <p className="vx-aula-objetivo" style={{ marginBottom: 16 }}>
+              {msg === "UNAUTHORIZED"
+                ? "Tu sesión no está activa. Vuelve a Vórtice para ingresar con tu cuenta."
+                : "Revisa tu conexión o vuelve al inicio de Vórtice."}
+            </p>
+            <Link href="/vortice" className="vx-aula-btn-primario">
               Volver a Vórtice
             </Link>
-          </CardContent>
-        </Card>
+          </div>
+        </div>
       </div>
     );
   }
 
-  const { principal, secundarias } = seleccionarPuertaPrincipal(leccion, puertaPreferida);
-  const tramo = leccion.microTramos[tramoActual] ?? leccion.microTramos[0];
+  if (!leccion) {
+    return (
+      <div className="vx-aula-shell">
+        <div className="vx-aula-main">
+          <div className="vx-aula-card">
+            <h2 className="vx-aula-h1">Aún no hay capítulos cargados en esta asignatura</h2>
+            <Link href="/vortice" className="vx-aula-btn-primario">
+              Volver a Vórtice
+            </Link>
+          </div>
+        </div>
+      </div>
+    );
+  }
+
+  const videoUrl = leccion.puertas.video?.mediaUrl ?? null;
+  const presentacionUrl = leccion.puertas.presentacion?.mediaUrl ?? null;
+  const audioUrl = leccion.puertas.podcast?.mediaUrl ?? null;
   const ejercicioActual = leccion.ejerciciosPractica[idxPractica] ?? leccion.ejerciciosPractica[0];
-  const respActual = respPractica[ejercicioActual.id];
-  const nivelPistaActual = nivelPistaPorEj[ejercicioActual.id] ?? 0;
-  const idxOa = lecciones.findIndex((l) => l.oaId === leccion.oaId);
-  const siguienteOa = idxOa >= 0 && idxOa + 1 < lecciones.length ? lecciones[idxOa + 1] : null;
-  const diagLeccion = lecciones[idxDiag] ?? lecciones[0];
+  const respActual = ejercicioActual ? respPractica[ejercicioActual.id] : undefined;
+  const nivelPistaActual = ejercicioActual ? nivelPistaPorEj[ejercicioActual.id] : undefined;
 
   return (
-    <div className="vx-editorial vx-aula-con-barra min-h-screen">
-      <VorticeNavegacionMovil variante="estudiante" activo="aula" />
-      <header className="vx-topbar no-print">
-        <div className="max-w-4xl mx-auto px-4 sm:px-6 min-h-14 py-2 flex items-center justify-between flex-wrap gap-2">
-          <Link href="/vortice" className="vx-pill-nav">
-            <ArrowLeft className="w-4 h-4" />
-            <span className="sm:hidden">Volver</span><span className="hidden sm:inline">Volver a Vórtice</span>
+    <div className="vx-editorial vx-aula-shell">
+      <header className="vx-aula-topbar">
+        <div className="vx-aula-topbar-izq">
+          <Link href="/vortice" className="vx-aula-btn-suave">
+            <ArrowLeft size={15} />
+            Vórtice
           </Link>
+          <button
+            type="button"
+            className="vx-aula-btn-suave"
+            onClick={() => setSidebarAbierto((v) => !v)}
+            aria-expanded={sidebarAbierto}
+          >
+            <PanelLeft size={15} />
+            {sidebarAbierto ? "Ocultar índice" : "Índice"}
+          </button>
+          <span className="vx-aula-titulo-top">
+            {asignaturaActiva?.asignatura ?? leccion.asignatura ?? "Aula"} · {asignaturaActiva?.nivel ?? leccion.curso ?? "5.º Básico"}
+          </span>
+        </div>
 
-          <div className="flex flex-wrap items-center gap-2 min-w-0">
-            <button
-              type="button"
-              onClick={() => setModoGuia((v) => !v)}
-              aria-pressed={modoGuia}
-              className={`vx-pill-nav ${
-                modoGuia ? "!border-(--vx-primary) !bg-(--vx-acento-soft) !text-(--vx-primary)" : ""
-              }`}
-            >
-              <BookOpen className="w-4 h-4" />
-              <span>Guía de estudio</span>
-            </button>
-            <Link href="/vortice/conocimientos" className="vx-pill-nav">
-              <span className="sm:hidden">Conocimientos</span><span className="hidden sm:inline">Mis conocimientos</span>
-            </Link>
-            <button
-              type="button"
-              onClick={() => {
-                setModoGuia(false);
-                setAbiertoDiagnostico((v) => !v);
-              }}
-              className={`vx-pill-nav ${
-                abiertoDiagnostico && !modoGuia ? "!border-(--vx-primary) !bg-(--vx-acento-soft) !text-(--vx-primary)" : ""
-              }`}
-            >
-              <Compass className="w-4 h-4" />
-              <span className="sm:hidden">Diagnóstico (0)</span><span className="hidden sm:inline">Diagnóstico inicial (0)</span>
-            </button>
-          </div>
+        <div className="vx-aula-topbar-der">
+          <Link href="/vortice/mallas" className="vx-aula-btn-suave">
+            <Calendar size={14} />
+            Malla anual
+          </Link>
         </div>
       </header>
 
-      {modoGuia ? (
-        <GuiaEstudioModulo
-          curso={leccion.curso ?? asignaturaActiva?.nivel ?? "5.º Básico"}
-          asignatura={leccion.asignatura ?? asignaturaActiva?.asignatura ?? "Matemática"}
-          modulo={leccion.modulo}
-          lecciones={lecciones}
-          oaActualId={leccion.oaId}
-          onVolverAula={() => setModoGuia(false)}
-          onIrAlAula={(oaId, paso) => {
-            navegarAOa(oaId);
-            setPasoActual(paso);
-            setModoGuia(false);
-          }}
-        />
-      ) : (
-      <div className="max-w-4xl mx-auto px-4 sm:px-6 py-8 space-y-6">
-        {errorAccion && (
-          <div
-            role="alert"
-            className="flex items-center justify-between gap-3 rounded-2xl border border-red-300 bg-red-50 px-4 py-3 text-sm text-red-900"
-          >
-            <span>{errorAccion}</span>
+      <div className={`vx-aula-body ${sidebarAbierto ? "" : "sin-sidebar"}`}>
+        {sidebarAbierto && (
+          <aside className="vx-aula-sidebar" aria-label="Índice de capítulos">
+            {asignaturasDisponibles.length > 1 && (
+              <>
+                <p className="vx-aula-sidebar-label">Asignatura</p>
+                <select
+                  className="vx-aula-asig-select"
+                  value={asignaturaActiva?.levelSubjectId ?? levelSubjectSeleccionado ?? ""}
+                  onChange={(e) => {
+                    const nuevoLs = e.target.value;
+                    setLevelSubjectSeleccionado(nuevoLs);
+                    setOaElegido(null);
+                    hidratacionRef.current = null;
+                    setLocation(`/vortice/aula?levelSubjectId=${encodeURIComponent(nuevoLs)}`);
+                  }}
+                >
+                  {asignaturasDisponibles.map((asig) => (
+                    <option key={asig.levelSubjectId} value={asig.levelSubjectId}>
+                      {asig.asignatura} ({asig.totalLecciones})
+                    </option>
+                  ))}
+                </select>
+              </>
+            )}
+
+            <div className="vx-aula-progreso-box">
+              <div className="vx-aula-progreso-meta">
+                <span>Avance de la asignatura</span>
+                <strong>
+                  {totalLogradas}/{lecciones.length}
+                </strong>
+              </div>
+              <div className="vx-aula-progreso-track">
+                <div className="vx-aula-progreso-fill" style={{ width: `${pctAvance}%` }} />
+              </div>
+            </div>
+
+            <p className="vx-aula-sidebar-label">Capítulos</p>
+            {leccionesAgrupadas.map(([nombreModulo, items]) => (
+              <div key={nombreModulo} className="vx-aula-grupo">
+                <div className="vx-aula-grupo-titulo">{nombreModulo}</div>
+                {items.map((item) => {
+                  const activo = item.oaId === leccion.oaId;
+                  const lograda = Boolean(mapaProgreso[item.oaId]?.practicaLograda);
+                  return (
+                    <button
+                      key={item.oaId}
+                      type="button"
+                      className={`vx-aula-item-oa ${activo ? "activo" : ""}`}
+                      onClick={() => navegarAOa(item.oaId)}
+                    >
+                      {lograda ? (
+                        <CheckCircle2 size={16} style={{ color: "var(--vx-primary, #1A4B8C)", flexShrink: 0, marginTop: 2 }} />
+                      ) : (
+                        <Circle size={15} style={{ color: "#9AA1AE", flexShrink: 0, marginTop: 2 }} />
+                      )}
+                      <span>
+                        <span className="vx-aula-item-codigo">{item.codigo}</span>
+                        <span className="vx-aula-item-titulo">{item.titulo}</span>
+                      </span>
+                    </button>
+                  );
+                })}
+              </div>
+            ))}
+          </aside>
+        )}
+
+        <main className="vx-aula-main">
+          <div className="vx-aula-cabecera">
+            <p className="vx-aula-kicker">
+              {leccion.modulo} · {leccion.codigo}
+            </p>
+            <h1 className="vx-aula-h1">{leccion.titulo}</h1>
+            <p className="vx-aula-objetivo">{leccion.objetivo}</p>
+          </div>
+
+          <nav className="vx-aula-stepper" aria-label="Pasos del capítulo">
             <button
               type="button"
-              onClick={() => setErrorAccion(null)}
-              className="shrink-0 font-medium underline hover:no-underline"
+              className={`vx-aula-step-btn ${pasoSimple === "estudiar" ? "activo" : ""}`}
+              onClick={() => cambiarPaso("estudiar")}
             >
-              Cerrar
+              <BookOpen size={16} />
+              1. Estudiar
             </button>
-          </div>
-        )}
-        {asignaturasDisponibles.length > 1 && (
-          <div className="flex flex-wrap items-center gap-2" role="navigation" aria-label="Cambiar asignatura">
-            {asignaturasDisponibles.map((asig) => {
-              const esActiva = asig.levelSubjectId === asignaturaActiva?.levelSubjectId;
-              return (
+            <button
+              type="button"
+              className={`vx-aula-step-btn ${pasoSimple === "practicar" ? "activo" : ""}`}
+              onClick={() => cambiarPaso("practicar")}
+            >
+              <Pencil size={16} />
+              2. Practicar
+            </button>
+            <button
+              type="button"
+              className={`vx-aula-step-btn ${pasoSimple === "comprobar" ? "activo" : ""}`}
+              onClick={() => cambiarPaso("comprobar")}
+            >
+              <CheckCircle2 size={16} />
+              3. Comprobar
+            </button>
+          </nav>
+
+          {errorAccion && (
+            <div className="vx-aula-card" style={{ borderColor: "#C85A32", background: "#FFF6F2", padding: "14px 18px" }}>
+              <strong>Aviso:</strong> {errorAccion}
+            </div>
+          )}
+
+          {pasoSimple === "estudiar" && (
+            <>
+              <div className="vx-aula-formatos" role="tablist" aria-label="Formatos de estudio del capítulo">
                 <button
-                  key={asig.levelSubjectId}
                   type="button"
-                  onClick={() => {
-                    setLevelSubjectSeleccionado(asig.levelSubjectId);
-                    setOaSeleccionado(null);
-                    setLocation(`/vortice/aula?levelSubjectId=${encodeURIComponent(asig.levelSubjectId)}`);
-                  }}
-                  className={`px-3 py-1.5 rounded-full text-xs font-medium border transition ${
-                    esActiva
-                      ? "bg-(--vx-primary) text-white border-(--vx-primary)"
-                      : "bg-white text-[#141413] border-[#E6E2D8] hover:border-(--vx-primary)"
-                  }`}
+                  role="tab"
+                  aria-selected={formatoEstudio === "libro"}
+                  className={`vx-aula-formato-btn ${formatoEstudio === "libro" ? "activo" : ""}`}
+                  onClick={() => setFormatoEstudio("libro")}
                 >
-                  {asig.nivel} · {asig.asignatura}
+                  <BookOpen size={15} />
+                  Libro Editorial
                 </button>
-              );
-            })}
-          </div>
-        )}
-        <div className="flex flex-wrap items-end justify-between gap-3">
-          <div className="space-y-1.5">
-            <span className="vx-kicker">
-              {leccion.curso ?? asignaturaActiva?.nivel ?? "5.º Básico"} · {leccion.asignatura ?? asignaturaActiva?.asignatura ?? "Matemática"} · {leccion.modulo}
-            </span>
-            <h1 className="text-3xl sm:text-[2.35rem] leading-[1.12] text-[#141413]">
-              Aula Universal · {leccion.asignatura ?? asignaturaActiva?.asignatura ?? "Matemática"}
-            </h1>
-          </div>
-          <div className="flex flex-wrap gap-2">
-            {import.meta.env.DEV && (
-              <Button asChild variant="outline" size="sm">
-                <Link href="/vortice/aula/revision/oa26">Revisar gráfico de OA 26</Link>
-              </Button>
-            )}
-            <Button type="button" variant="outline" size="sm" aria-pressed={verMiniaturas}
-              aria-controls="vx-aula-objetivos" onClick={() => setVerMiniaturas((visible) => !visible)}
-              className="aria-pressed:bg-(--vx-acento-soft) aria-pressed:text-(--vx-primary)">
-              <LayoutGrid aria-hidden="true" className="w-4 h-4" />
-              Ver miniaturas
-            </Button>
-            <Button type="button" variant="outline" size="sm" onClick={() => setModoGuia(true)}>
-              <BookOpen className="w-4 h-4" />
-              Guía teórica (Modo Libro)
-            </Button>
-            <Button
-              type="button"
-              variant="outline"
-              size="sm"
-              aria-expanded={verBorrador}
-              onClick={() => setVerBorrador((v) => !v)}
-            >
-              {verBorrador ? "Ocultar borrador" : "Borrador"}
-            </Button>
-            <Button
-              type="button"
-              variant="outline"
-              size="sm"
-              aria-expanded={verLaboratorio}
-              onClick={() => setVerLaboratorio((v) => !v)}
-            >
-              {verLaboratorio ? "Ocultar laboratorio" : "Lab visual"}
-            </Button>
-            <Button
-              type="button"
-              variant="outline"
-              size="sm"
-              aria-expanded={verTutorIa}
-              onClick={() => setVerTutorIa((v) => !v)}
-            >
-              <Sparkles className="w-4 h-4" aria-hidden="true" />
-              {verTutorIa ? "Ocultar Tutor IA" : "Tutor IA"}
-            </Button>
-          </div>
-        </div>
-
-        {verBorrador && <BorradorDigital titulo="Hoja de borrador del Aula" />}
-        {verLaboratorio && <LaboratorioVisualSvg />}
-        {verTutorIa && (
-          <TutorVirtualPanel oaId={leccion.oaId} pasoActual={pasoActual} compacto />
-        )}
-
-        {/* Selector adaptable de OAs del módulo */}
-        <div id="vx-aula-objetivos" className="vx-aula-selector grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-2"
-          data-miniaturas={verMiniaturas} role="tablist" aria-label="Objetivos del módulo">
-          {lecciones.map((item) => {
-            const p = pilotoQuery.data?.progreso?.[item.oaId];
-            const activo = item.oaId === leccion.oaId;
-            return (
-              <button
-                key={item.oaId}
-                type="button"
-                role="tab"
-                aria-selected={activo}
-                onClick={() => navegarAOa(item.oaId)}
-                className={`min-h-[56px] px-3.5 py-2.5 rounded-2xl border text-left transition flex flex-col justify-between gap-1 ${
-                  activo
-                    ? "bg-(--vx-primary) text-white border-(--vx-primary) shadow-sm"
-                    : "bg-white text-[#141413] border-[#E6E2D8] hover:border-(--vx-primary) hover:bg-[#FAF9F5]"
-                }`}
-              >
-                <div className="flex items-center justify-between gap-1.5 w-full">
-                  <span className={`vx-mono font-medium text-xs ${activo ? "text-(--vx-acento)" : "text-[#C96442]"}`}>
-                    {item.codigo}
-                  </span>
-                  {p?.practicaLograda && <CheckCircle2 className="w-3.5 h-3.5 shrink-0" />}
-                </div>
-                {verMiniaturas && MINIATURAS[item.oaId] && (
-                  <span className="vx-aula-miniatura" data-oa={item.oaId} aria-hidden="true">
-                    {MINIATURAS[item.oaId]}
-                  </span>
-                )}
-                <span className={`text-xs font-medium leading-tight ${verMiniaturas ? "" : "line-clamp-1"} ${activo ? "text-white" : "text-[#141413]"}`}>
-                  {item.titulo}
-                </span>
-              </button>
-            );
-          })}
-        </div>
-
-        {/* Panel de Diagnóstico 0 orientador (una pregunta a la vez, sin nota ni reloj) */}
-        {abiertoDiagnostico && (
-          <Card className="vx-paper border-(--vx-primary)/35 shadow-none">
-            <CardHeader className="pb-3">
-              <CardTitle className="vx-serif font-medium text-xl">Evaluación de diagnóstico (0) · Orientación sin nota</CardTitle>
-              <CardDescription className="text-[#5E5D59]">
-                Responde una pregunta breve por tema para sugerir qué te conviene repasar y dónde puedes ir directo a comprobar.
-              </CardDescription>
-            </CardHeader>
-            <CardContent className="space-y-4">
-              {!resDiag ? (
-                <div className="space-y-4">
-                  <div className="flex flex-wrap items-center justify-between gap-2">
-                    <Badge variant="outline" className="vx-mono rounded-full border-[#D5CFC2] text-[#5E5D59] font-normal">
-                      Pregunta {idxDiag + 1} de {lecciones.length} · {diagLeccion.codigo}
-                    </Badge>
-                    <BotonVoz
-                      id={`diag-${diagLeccion.preguntaDiagnostico.id}`}
-                      texto={`${diagLeccion.preguntaDiagnostico.enunciado}. ${diagLeccion.preguntaDiagnostico.alternativas.map((a) => `${a.id}: ${a.texto}`).join(". ")}`}
-                      voz={voz}
-                    />
-                  </div>
-                  <p className="font-medium text-base text-[#141413] leading-relaxed">
-                    {diagLeccion.preguntaDiagnostico.enunciado}
-                  </p>
-                  <div className="grid gap-2">
-                    {diagLeccion.preguntaDiagnostico.alternativas.map((alt) => {
-                      const marcada = respDiag[diagLeccion.preguntaDiagnostico.id] === alt.id;
-                      return (
-                        <button
-                          key={alt.id}
-                          type="button"
-                          onClick={() =>
-                            setRespDiag((prev) => ({ ...prev, [diagLeccion.preguntaDiagnostico.id]: alt.id }))
-                          }
-                          className={`vx-option-card ${
-                            marcada ? "!bg-(--vx-acento-soft) !border-(--vx-primary) font-medium" : ""
-                          }`}
-                        >
-                          <span className="vx-mono text-xs font-medium text-(--vx-primary) mr-2.5">{alt.id}.</span>
-                          {alt.texto}
-                        </button>
-                      );
-                    })}
-                  </div>
-                  <div className="flex flex-wrap justify-between gap-2 pt-2">
-                    <Button
-                      type="button"
-                      variant="outline"
-                      className="rounded-full border-[#D5CFC2]"
-                      disabled={idxDiag === 0}
-                      onClick={() => setIdxDiag((i) => Math.max(0, i - 1))}
-                    >
-                      Anterior
-                    </Button>
-                    {idxDiag + 1 < lecciones.length ? (
-                      <Button
-                        type="button"
-                        className="rounded-full bg-(--vx-primary) hover:bg-(--vx-primary-hover) text-white"
-                        onClick={() => setIdxDiag((i) => i + 1)}
-                      >
-                        Siguiente tema
-                      </Button>
-                    ) : (
-                      <Button
-                        type="button"
-                        className="rounded-full bg-(--vx-primary) hover:bg-(--vx-primary-hover) text-white"
-                        onClick={() => diagMutation.mutate(respDiag)}
-                        disabled={diagMutation.isPending}
-                      >
-                        Ver sugerencia de ruta
-                      </Button>
-                    )}
-                  </div>
-                </div>
-              ) : (
-                <div className="space-y-3">
-                  <p className="text-sm text-[#5E5D59]">
-                    Diagnóstico completado (solo orientador; puedes recorrer igual todos los módulos):
-                  </p>
-                  <ItemGroup className="gap-2">
-                    {resDiag.porOa.map((item) => (
-                      <Item
-                        key={item.oaId}
-                        variant="outline"
-                        size="sm"
-                        className="rounded-xl border-[#E6E2D8] bg-[#FAF9F5]"
-                      >
-                        <ItemContent>
-                          <ItemTitle className="text-[#141413]">
-                            <span className="vx-mono text-sm text-(--vx-primary)">{item.codigo}</span>
-                            <span className="font-normal">{item.titulo}</span>
-                          </ItemTitle>
-                        </ItemContent>
-                        <ItemActions>
-                          <Badge
-                            variant="outline"
-                            className={`rounded-full font-normal ${
-                              item.recomendacion === "ya_lo_se_sugerido"
-                                ? "bg-(--vx-acento-soft) text-(--vx-primary) border-(--vx-primary)/30"
-                                : "bg-[#FBF0EB] text-[#9A4225] border-[#C96442]/30"
-                            }`}
-                          >
-                            {item.recomendacion === "ya_lo_se_sugerido" ? "Sugerido: Ya lo sé" : "Conviene estudiar"}
-                          </Badge>
-                          <Button
-                            type="button"
-                            size="sm"
-                            variant="outline"
-                            className="rounded-full border-[#D5CFC2] bg-white"
-                            onClick={() => {
-                              const yaLoSe = item.recomendacion === "ya_lo_se_sugerido";
-                              if (item.oaId === leccion.oaId) {
-                                setOrigenYaLoSe(yaLoSe);
-                                setPasoActual(yaLoSe ? "comprueba" : "me_ubico");
-                              } else {
-                                saltoYaLoSeOaRef.current = yaLoSe ? item.oaId : null;
-                                setOaSeleccionado(item.oaId);
-                              }
-                              setAbiertoDiagnostico(false);
-                            }}
-                          >
-                            Abrir
-                          </Button>
-                        </ItemActions>
-                      </Item>
-                    ))}
-                  </ItemGroup>
-                  <Button
-                    type="button"
-                    variant="outline"
-                    size="sm"
-                    className="rounded-full border-[#D5CFC2]"
-                    onClick={() => setResDiag(null)}
-                  >
-                    Responder de nuevo
-                  </Button>
-                </div>
-              )}
-            </CardContent>
-          </Card>
-        )}
-
-        {retomadoBanner && (
-          <Alert className="rounded-2xl border-(--vx-primary)/30 bg-(--vx-acento-soft) text-(--vx-primary)">
-            <AlertDescription className="flex flex-wrap items-center justify-between gap-2 text-[14.5px]">
-              <span>{retomadoBanner}</span>
-              {progresoActual?.practicaLograda && (
-                <Badge className="rounded-full bg-(--vx-primary) text-white font-normal">Comprobación lograda</Badge>
-              )}
-            </AlertDescription>
-          </Alert>
-        )}
-
-        {/* Cabecera de la lección actual */}
-        <Card className="vx-paper border-[#E6E2D8] shadow-none">
-          <CardHeader className="pb-4 space-y-2">
-            <div className="flex flex-wrap items-center justify-between gap-2">
-              <div className="flex flex-wrap items-center gap-2">
-                <Badge className="vx-mono rounded-full bg-(--vx-primary) text-white font-normal">{leccion.codigo}</Badge>
-                <Badge variant="outline" className="rounded-full border-[#D5CFC2] text-[#5E5D59] font-normal">
-                  {leccion.prioridad === "nucleo_examen" ? "Prioridad de examen" : "Del nivel"}
-                </Badge>
-                <span className="vx-mono text-xs text-[#87867F]">{leccion.tiempoEstimadoMin} min aprox.</span>
+                <button
+                  type="button"
+                  role="tab"
+                  aria-selected={formatoEstudio === "video"}
+                  className={`vx-aula-formato-btn ${formatoEstudio === "video" ? "activo" : ""}`}
+                  onClick={() => setFormatoEstudio("video")}
+                >
+                  <Film size={15} />
+                  Video
+                  {!videoUrl && <span className="vx-aula-formato-tag">Próximamente</span>}
+                </button>
+                <button
+                  type="button"
+                  role="tab"
+                  aria-selected={formatoEstudio === "presentacion"}
+                  className={`vx-aula-formato-btn ${formatoEstudio === "presentacion" ? "activo" : ""}`}
+                  onClick={() => setFormatoEstudio("presentacion")}
+                >
+                  <Presentation size={15} />
+                  Presentación
+                  {!presentacionUrl && <span className="vx-aula-formato-tag">Próximamente</span>}
+                </button>
+                <button
+                  type="button"
+                  role="tab"
+                  aria-selected={formatoEstudio === "infografia"}
+                  className={`vx-aula-formato-btn ${formatoEstudio === "infografia" ? "activo" : ""}`}
+                  onClick={() => setFormatoEstudio("infografia")}
+                >
+                  <ImageIcon size={15} />
+                  Infografía
+                </button>
+                <button
+                  type="button"
+                  role="tab"
+                  aria-selected={formatoEstudio === "audio"}
+                  className={`vx-aula-formato-btn ${formatoEstudio === "audio" ? "activo" : ""}`}
+                  onClick={() => setFormatoEstudio("audio")}
+                >
+                  <Headphones size={15} />
+                  Audio
+                  {!audioUrl && <span className="vx-aula-formato-tag">Voz guía</span>}
+                </button>
               </div>
-              {guardarProgresoMutation.isPending && (
-                <span className="text-xs text-[#5E5D59]">Guardando tramo…</span>
+
+              {formatoEstudio === "libro" && (
+                <GuiaEstudioModulo
+                  curso={asignaturaActiva?.nivel ?? leccion.curso ?? "5.º Básico"}
+                  asignatura={asignaturaActiva?.asignatura ?? leccion.asignatura ?? "Matemática"}
+                  modulo={leccion.modulo}
+                  lecciones={lecciones}
+                  oaActualId={leccion.oaId}
+                  onVolverAula={() => cambiarPaso("practicar")}
+                  onIrAlAula={(oaIdDestino, pasoDestino) => {
+                    if (oaIdDestino !== leccion.oaId) {
+                      navegarAOa(oaIdDestino);
+                    } else {
+                      cambiarPaso(pasoDbASimple(pasoDestino));
+                    }
+                  }}
+                />
               )}
-            </div>
-            <CardTitle className="vx-serif font-medium text-2xl sm:text-[1.65rem] leading-snug pt-1 text-[#141413]">
-              {leccion.titulo}
-            </CardTitle>
-            <Link className="vx-link self-start" href={togetherStudyHref(leccion.oaId, leccion.titulo)}>
-              Estudiar esto en Together
-            </Link>
-            <div className="space-y-1.5 pt-2">
-              <div className="flex items-center justify-between text-xs text-[#5E5D59]">
-                <span className="vx-mono">
-                  Paso {PASOS_LECCION.indexOf(pasoActual) + 1} de {PASOS_LECCION.length}
-                </span>
-                <span>{ETIQUETA_PASO[pasoActual]}</span>
-              </div>
-              <Progress
-                value={((PASOS_LECCION.indexOf(pasoActual) + 1) / PASOS_LECCION.length) * 100}
-                aria-label={`Paso ${PASOS_LECCION.indexOf(pasoActual) + 1} de ${PASOS_LECCION.length}`}
-                className="h-1.5 bg-[#ECE8DE] [&>div]:bg-(--vx-primary)"
-              />
-            </div>
-          </CardHeader>
 
-          {/* Barra fija de los 4 bloques */}
-          <CardContent>
-            <Tabs
-              value={pasoActual}
-              onValueChange={(v) => {
-                setOrigenYaLoSe(false);
-                actualizarYGuardar({ pasoActual: v as PasoLeccion });
-              }}
-              className="space-y-6"
-            >
-              <TabsList
-                className="grid h-auto w-full grid-cols-2 sm:grid-cols-4 gap-1.5 rounded-2xl bg-[#F3F1EA] border border-[#E6E2D8] p-1.5"
-                aria-label="Pasos de la lección"
-              >
-                {PASOS_LECCION.map((paso) => (
-                  <TabsTrigger
-                    key={paso}
-                    value={paso}
-                    className="min-h-[42px] rounded-xl border border-transparent px-3 py-2 text-sm text-[#5E5D59] hover:text-[#141413] hover:bg-white/60 data-[state=active]:bg-white data-[state=active]:text-[#141413] data-[state=active]:border-[#D5CFC2] data-[state=active]:shadow-sm"
-                  >
-                    {ETIQUETA_PASO[paso]}
-                  </TabsTrigger>
-                ))}
-              </TabsList>
-
-              {/* BLOQUE 1: ME UBICO (Anticipador + Vocabulario clave previo) */}
-              <TabsContent value="me_ubico" className="mt-0 space-y-6">
-                <div className="p-5 rounded-2xl bg-[#FAF9F5] border border-[#E6E2D8] border-l-2 border-l-[#C96442] space-y-2.5">
-                  <div className="flex flex-wrap items-center justify-between gap-2">
-                    <h2 className="vx-serif font-medium text-lg flex items-center gap-2 text-[#141413]">
-                      <BookOpen className="w-4 h-4 text-(--vx-primary)" />
-                      ¿Qué vas a lograr aquí?
-                    </h2>
-                    <BotonVoz id={`obj-${leccion.oaId}`} texto={leccion.objetivo} voz={voz} />
-                  </div>
-                  <p className="text-[16px] leading-[1.65] text-[#141413] max-w-[66ch]">{leccion.objetivo}</p>
-                  <p className="text-xs text-[#5E5D59]">
-                    Esta lección tiene {leccion.microTramos.length} tramos breves, 1 ejemplo paso a paso y 3 comprobaciones sin cronómetro.
-                  </p>
-                </div>
-
-                <div className="space-y-3">
-                  <h3 className="vx-kicker !text-[#5E5D59]">
-                    Vocabulario clave antes de partir
-                  </h3>
-                  <div className="grid gap-3 sm:grid-cols-2">
-                    {leccion.vocabulario.map((item) => (
-                      <div key={item.termino} className="p-4 rounded-xl border border-[#E6E2D8] bg-white space-y-1.5">
-                        <div className="vx-serif font-medium text-[17px] text-(--vx-primary)">{item.termino}</div>
-                        <p className="text-sm leading-relaxed text-[#141413]">{item.definicion}</p>
-                        <p className="text-xs text-[#5E5D59]">Ejemplo: {item.ejemplo}</p>
-                      </div>
-                    ))}
-                  </div>
-                </div>
-
-                <Separator className="bg-[#E6E2D8]" />
-
-                <div className="flex flex-wrap items-center justify-between gap-3">
-                  <Button
-                    type="button"
-                    variant="outline"
-                    className="rounded-full border-[#D5CFC2]"
-                    onClick={() => {
-                      setOrigenYaLoSe(true);
-                      actualizarYGuardar({ pasoActual: "comprueba" });
-                    }}
-                  >
-                    Ya lo sé, ir directo a comprobar
-                  </Button>
-                  <Button
-                    type="button"
-                    className="rounded-full px-5 bg-(--vx-primary) hover:bg-(--vx-primary-hover) text-white"
-                    onClick={() => actualizarYGuardar({ pasoActual: "aprende", tramoActual: 0 })}
-                  >
-                    Empezar en Aprende
-                    <ArrowRight className="w-4 h-4 ml-1.5" />
-                  </Button>
-                </div>
-              </TabsContent>
-
-              {/* BLOQUE 2: APRENDE (1 puerta principal + desplegables + micro-tramo + ejemplo paso a paso) */}
-              <TabsContent value="aprende" className="mt-0 space-y-5">
-                {/* Única puerta principal visible por defecto */}
-                <div className="p-5 rounded-2xl border border-(--vx-primary)/35 bg-[#FAF9F5] space-y-3.5">
-                  <div className="flex flex-wrap items-center justify-between gap-2">
-                    <div className="space-y-1">
-                      <Badge className="rounded-full bg-(--vx-primary) text-white font-normal">
-                        Puerta principal · {principal.duracion}
-                      </Badge>
-                      <h2 className="vx-serif font-medium text-xl text-[#141413]">{principal.etiqueta}</h2>
-                    </div>
-                    <BotonVoz
-                      id={`puerta-${leccion.oaId}-${principal.tipo}`}
-                      texto={`${principal.etiqueta}. ${principal.descripcion}. ${principal.transcripcion}`}
-                      voz={voz}
-                    />
-                  </div>
-                  <p className="text-[14.5px] leading-relaxed text-[#5E5D59]">{principal.descripcion}</p>
-
-                  {principal.tipo === "explorar" && principal.explorarConfig && (
-                    <div className="p-4 rounded-xl bg-white border border-[#E6E2D8] space-y-2.5">
-                      <p className="font-medium text-sm text-[#141413]">{principal.explorarConfig.titulo}</p>
-                      <p className="text-xs text-[#5E5D59]">{principal.explorarConfig.descripcion}</p>
-                      <div className="space-y-2">
-                        <div className="text-xs font-medium text-[#141413]">{principal.explorarConfig.izqEtiqueta}</div>
-                        <div className="h-3 rounded-full bg-[#F3F1EA] overflow-hidden">
-                          <div
-                            className="h-full bg-[#C96442] rounded-full"
-                            style={{ width: `${principal.explorarConfig.izqValor}%` }}
-                          />
-                        </div>
-                        <div className="text-xs font-medium text-[#141413]">{principal.explorarConfig.derEtiqueta}</div>
-                        <div className="h-3 rounded-full bg-[#F3F1EA] overflow-hidden">
-                          <div
-                            className="h-full bg-(--vx-primary) rounded-full"
-                            style={{ width: `${principal.explorarConfig.derValor}%` }}
-                          />
-                        </div>
-                      </div>
+              {formatoEstudio === "video" && (
+                <div className="vx-aula-card">
+                  {videoUrl ? (
+                    <video controls src={videoUrl} style={{ width: "100%", borderRadius: 12 }} />
+                  ) : (
+                    <div className="vx-aula-placeholder">
+                      <Film size={36} style={{ color: "var(--vx-primary, #1A4B8C)", margin: "0 auto" }} />
+                      <h3>Video explicativo en producción</h3>
+                      <p>
+                        Aquí se mostrará la cápsula en video de <strong>{leccion.codigo} · {leccion.titulo}</strong> (3 a 5 minutos). Mientras tanto, ya tienes el capítulo completo listo en el Modo Libro Editorial.
+                      </p>
+                      <button type="button" className="vx-aula-btn-primario" onClick={() => setFormatoEstudio("libro")}>
+                        Volver al Libro Editorial
+                      </button>
                     </div>
                   )}
-
-                  <div className="p-4 rounded-xl bg-white border border-[#E6E2D8] text-[15px] leading-[1.65] text-[#141413]">
-                    <span className="vx-kicker !text-[#5E5D59] block mb-1.5">
-                      Transcripción / guion breve
-                    </span>
-                    <div className="max-w-[66ch]">{principal.transcripcion}</div>
-                  </div>
-
-                  {/* Controles desplegables para no saturar */}
-                  <div className="space-y-2.5 pt-1">
-                    {secundarias.length > 0 && (
-                    <Collapsible open={verOtrasPuertas} onOpenChange={setVerOtrasPuertas} className="space-y-2">
-                      <CollapsibleTrigger asChild>
-                        <Button
-                          type="button"
-                          variant="outline"
-                          size="sm"
-                          className="rounded-full border-[#D5CFC2] bg-white"
-                          aria-expanded={verOtrasPuertas}
-                        >
-                          Ver otras formas de aprender ({secundarias.length})
-                          {verOtrasPuertas ? <ChevronUp className="w-4 h-4 ml-1.5" /> : <ChevronDown className="w-4 h-4 ml-1.5" />}
-                        </Button>
-                      </CollapsibleTrigger>
-                      <CollapsibleContent>
-                        <div className="grid gap-2.5 sm:grid-cols-3 pt-1">
-                          {secundarias.map((sec) => (
-                            <button
-                              key={sec.tipo}
-                              type="button"
-                              onClick={() => {
-                                setVerOtrasPuertas(false);
-                                actualizarYGuardar({ puertaPreferida: sec.tipo });
-                              }}
-                              className="vx-option-card !min-h-[44px] !p-3"
-                            >
-                              <div className="font-medium text-sm text-[#141413]">{sec.etiqueta}</div>
-                              <div className="text-xs text-[#5E5D59] mt-0.5">{sec.duracion}</div>
-                            </button>
-                          ))}
-                        </div>
-                      </CollapsibleContent>
-                    </Collapsible>
-                    )}
-
-                    <Collapsible open={verApoyos} onOpenChange={setVerApoyos} className="space-y-2">
-                      <CollapsibleTrigger asChild>
-                        <Button
-                          type="button"
-                          variant="outline"
-                          size="sm"
-                          className="rounded-full border-[#D5CFC2] bg-white"
-                          aria-expanded={verApoyos}
-                        >
-                          Apoyos (mapa, infografía, tarjetas)
-                          {verApoyos ? <ChevronUp className="w-4 h-4 ml-1.5" /> : <ChevronDown className="w-4 h-4 ml-1.5" />}
-                        </Button>
-                      </CollapsibleTrigger>
-                      <CollapsibleContent>
-                        <Tabs
-                          value={apoyoActivo}
-                          onValueChange={(v) => setApoyoActivo(v as "mapa" | "infografia" | "tarjetas")}
-                          className="p-4 rounded-xl border border-[#E6E2D8] bg-white space-y-3"
-                        >
-                          <TabsList className="inline-flex h-auto flex-wrap gap-1 rounded-full bg-[#F3F1EA] border border-[#E6E2D8] p-1">
-                            {(["mapa", "infografia", "tarjetas"] as const).map((tab) => (
-                              <TabsTrigger
-                                key={tab}
-                                value={tab}
-                                className="rounded-full px-3.5 py-1 text-xs font-medium text-[#5E5D59] data-[state=active]:bg-(--vx-primary) data-[state=active]:text-white"
-                              >
-                                {tab === "mapa" ? "Mapa mental" : tab === "infografia" ? "Infografía" : "Tarjetas"}
-                              </TabsTrigger>
-                            ))}
-                          </TabsList>
-                          <TabsContent value="mapa" className="mt-0">
-                            <ul className="space-y-1.5 text-sm leading-relaxed text-[#141413]">
-                              {leccion.apoyos.mapaMental.map((n) => (
-                                <li key={n.nodo}>
-                                  <span className="font-semibold text-(--vx-primary)">{n.nodo}:</span> {n.detalle}
-                                </li>
-                              ))}
-                            </ul>
-                          </TabsContent>
-                          <TabsContent value="infografia" className="mt-0">
-                            <ul className="list-disc pl-5 space-y-1.5 text-sm leading-relaxed text-[#141413]">
-                              {leccion.apoyos.infografiaResumen.map((linea, idx) => (
-                                <li key={idx}>{linea}</li>
-                              ))}
-                            </ul>
-                          </TabsContent>
-                          <TabsContent value="tarjetas" className="mt-0">
-                            <div className="space-y-2.5">
-                              <div className="p-4 rounded-xl bg-[#FAF9F5] border border-[#E6E2D8] text-sm">
-                                <span className="vx-kicker !text-[#5E5D59] block mb-1.5">
-                                  Tarjeta {tarjetaIdx + 1} de {leccion.apoyos.tarjetas.length}
-                                </span>
-                                <p className="font-medium text-[15px] text-[#141413]">
-                                  {tarjetaVolteada
-                                    ? leccion.apoyos.tarjetas[tarjetaIdx].reverso
-                                    : leccion.apoyos.tarjetas[tarjetaIdx].frente}
-                                </p>
-                              </div>
-                              <div className="flex flex-wrap gap-2">
-                                <Button
-                                  type="button"
-                                  size="sm"
-                                  variant="outline"
-                                  className="rounded-full border-[#D5CFC2]"
-                                  onClick={() => setTarjetaVolteada((v) => !v)}
-                                >
-                                  {tarjetaVolteada ? "Ver pregunta" : "Dar vuelta"}
-                                </Button>
-                                <Button
-                                  type="button"
-                                  size="sm"
-                                  variant="outline"
-                                  className="rounded-full border-[#D5CFC2]"
-                                  onClick={() => {
-                                    setTarjetaVolteada(false);
-                                    setTarjetaIdx((i) => (i + 1) % leccion.apoyos.tarjetas.length);
-                                  }}
-                                >
-                                  Siguiente tarjeta
-                                </Button>
-                              </div>
-                            </div>
-                          </TabsContent>
-                        </Tabs>
-                      </CollapsibleContent>
-                    </Collapsible>
-                  </div>
                 </div>
+              )}
 
-                {/* Micro-tramo actual (de a uno para menos carga cognitiva) */}
-                <div className="p-5 rounded-2xl border border-[#E6E2D8] bg-white space-y-3">
-                  <div className="flex flex-wrap items-center justify-between gap-2">
-                    <Badge variant="outline" className="vx-mono rounded-full border-[#D5CFC2] text-[#5E5D59] font-normal">
-                      Tramo {tramoActual + 1} de {leccion.microTramos.length}
-                    </Badge>
-                    <BotonVoz
-                      id={`tramo-${leccion.oaId}-${tramoActual}`}
-                      texto={`${tramo.titulo}. ${tramo.consigna}. ${tramo.contenido}`}
-                      voz={voz}
+              {formatoEstudio === "presentacion" && (
+                <div className="vx-aula-card">
+                  {presentacionUrl ? (
+                    <iframe
+                      src={presentacionUrl}
+                      title={`Presentación ${leccion.titulo}`}
+                      style={{ width: "100%", height: 520, border: "none", borderRadius: 12 }}
                     />
+                  ) : (
+                    <div className="vx-aula-placeholder">
+                      <Presentation size={36} style={{ color: "var(--vx-accent, #B8531E)", margin: "0 auto" }} />
+                      <h3>Presentación visual en producción</h3>
+                      <p>
+                        Aquí quedará disponible la presentación interactiva por diapositivas de <strong>{leccion.codigo} · {leccion.titulo}</strong>. Mientras tanto puedes estudiar el capítulo completo en el Libro Editorial.
+                      </p>
+                      <button type="button" className="vx-aula-btn-primario" onClick={() => setFormatoEstudio("libro")}>
+                        Volver al Libro Editorial
+                      </button>
+                    </div>
+                  )}
+                </div>
+              )}
+
+              {formatoEstudio === "infografia" && (
+                <div className="vx-aula-card">
+                  <h2 style={{ fontFamily: "Newsreader, Georgia, serif", fontSize: 22, marginTop: 0 }}>
+                    Síntesis visual · {leccion.codigo}
+                  </h2>
+                  <p style={{ fontSize: 14, color: "var(--vx-muted, #525A6B)", marginBottom: 18 }}>
+                    Resumen de conceptos clave y mapa mental del capítulo (lámina ilustrada descargable en producción).
+                  </p>
+                  <div style={{ display: "grid", gap: 12, gridTemplateColumns: "repeat(auto-fit, minmax(220px, 1fr))", marginBottom: 18 }}>
+                    {leccion.apoyos.mapaMental.map((m) => (
+                      <div key={m.nodo} style={{ padding: 14, borderRadius: 12, background: "#FAF8F5", border: "1px solid var(--vx-line, #E6E0D6)" }}>
+                        <strong style={{ display: "block", color: "var(--vx-primary, #1A4B8C)", marginBottom: 4 }}>{m.nodo}</strong>
+                        <span style={{ fontSize: 13.5, lineHeight: 1.5, color: "#2F3644" }}>{m.detalle}</span>
+                      </div>
+                    ))}
                   </div>
-                  <h3 className="vx-serif font-medium text-xl text-[#141413]">{tramo.titulo}</h3>
-                  <p className="text-sm font-medium text-(--vx-primary)">{tramo.consigna}</p>
-                  <p className="text-[15.5px] leading-[1.68] text-[#141413] max-w-[66ch]">{tramo.contenido}</p>
-                  <div className="flex justify-between pt-2">
-                    <Button
+                  {leccion.apoyos.infografiaResumen.length > 0 && (
+                    <ul style={{ paddingLeft: 20, margin: 0, fontSize: 14.5, lineHeight: 1.65 }}>
+                      {leccion.apoyos.infografiaResumen.map((linea, i) => (
+                        <li key={i}>{linea}</li>
+                      ))}
+                    </ul>
+                  )}
+                </div>
+              )}
+
+              {formatoEstudio === "audio" && (
+                <div className="vx-aula-card">
+                  {audioUrl ? (
+                    <audio controls src={audioUrl} style={{ width: "100%" }} />
+                  ) : (
+                    <div className="vx-aula-placeholder">
+                      <Headphones size={36} style={{ color: "var(--vx-primary, #1A4B8C)", margin: "0 auto" }} />
+                      <h3>Audio resumen del capítulo</h3>
+                      <p>
+                        El podcast narrado de estudio está en producción. Mientras tanto, puedes escuchar el resumen guiado en voz alta ahora mismo.
+                      </p>
+                      {voz.soporta && (
+                        <button
+                          type="button"
+                          className="vx-aula-btn-primario"
+                          onClick={() => voz.alternar(`${leccion.codigo}. ${leccion.titulo}. ${leccion.objetivo}. ${leccion.ejemploResuelto.pasos.join(". ")}`)}
+                        >
+                          {voz.hablando ? <VolumeX size={16} /> : <Volume2 size={16} />}
+                          {voz.hablando ? "Detener lectura" : "Escuchar resumen en voz alta"}
+                        </button>
+                      )}
+                    </div>
+                  )}
+                </div>
+              )}
+
+              <div className="vx-aula-footer-nav">
+                <span style={{ fontSize: 13, color: "var(--vx-muted, #5A6273)" }}>
+                  Cuando termines de revisar el capítulo, pasa a practicar.
+                </span>
+                <button type="button" className="vx-aula-btn-primario" onClick={() => cambiarPaso("practicar")}>
+                  Continuar a Practicar
+                  <ArrowRight size={16} />
+                </button>
+              </div>
+            </>
+          )}
+
+          {pasoSimple === "practicar" && ejercicioActual && (
+            <div className="vx-aula-card">
+              <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: 12, marginBottom: 14 }}>
+                <span style={{ fontSize: 12.5, fontWeight: 700, color: "var(--vx-primary, #1A4B8C)" }}>
+                  Ejercicio {idxPractica + 1} de {leccion.ejerciciosPractica.length}
+                </span>
+                <button type="button" className="vx-aula-btn-suave" onClick={() => setVerBorrador((v) => !v)}>
+                  <Pencil size={14} />
+                  {verBorrador ? "Ocultar borrador" : "Borrador digital"}
+                </button>
+              </div>
+
+              <p style={{ fontSize: 16.5, fontWeight: 600, lineHeight: 1.5, marginBottom: 16 }}>
+                {ejercicioActual.enunciado}
+              </p>
+
+              <div>
+                {ejercicioActual.alternativas.map((alt) => {
+                  const elegida = respActual?.opcionId === alt.id;
+                  return (
+                    <button
+                      key={alt.id}
                       type="button"
-                      variant="outline"
-                      className="rounded-full border-[#D5CFC2]"
-                      disabled={tramoActual === 0}
-                      onClick={() => actualizarYGuardar({ tramoActual: Math.max(0, tramoActual - 1) })}
-                    >
-                      Tramo anterior
-                    </Button>
-                    <Button
-                      type="button"
-                      variant="outline"
-                      className="rounded-full border-[#D5CFC2]"
-                      disabled={tramoActual + 1 >= leccion.microTramos.length}
+                      className={`vx-aula-opcion ${elegida ? "elegida" : ""}`}
+                      disabled={registrarPracticaMutation.isPending}
                       onClick={() =>
-                        actualizarYGuardar({
-                          tramoActual: Math.min(leccion.microTramos.length - 1, tramoActual + 1),
+                        registrarPracticaMutation.mutate({
+                          oaId: leccion.oaId,
+                          preguntaId: ejercicioActual.id,
+                          opcionId: alt.id,
+                          usoPista: Boolean(nivelPistaActual),
+                          clientSubmissionId: `${leccion.oaId}-${ejercicioActual.id}-${Date.now()}`,
                         })
                       }
                     >
-                      Siguiente tramo
-                    </Button>
-                  </div>
+                      <strong style={{ color: "var(--vx-primary, #1A4B8C)" }}>{alt.id.toUpperCase()}.</strong>
+                      <span>{alt.texto}</span>
+                    </button>
+                  );
+                })}
+              </div>
+
+              <div style={{ marginTop: 14, display: "flex", flexWrap: "wrap", gap: 8 }}>
+                {([1, 2, 3] as const).map((n) => (
+                  <button
+                    key={n}
+                    type="button"
+                    className="vx-aula-btn-suave"
+                    onClick={() => setNivelPistaPorEj((prev) => ({ ...prev, [ejercicioActual.id]: n }))}
+                  >
+                    <Lightbulb size={14} />
+                    Pista {n}
+                  </button>
+                ))}
+              </div>
+
+              {nivelPistaActual && (
+                <div style={{ marginTop: 12, padding: "12px 14px", borderRadius: 12, background: "#FDF6EC", border: "1px solid #F0D9B5", fontSize: 14 }}>
+                  <strong>Pista {nivelPistaActual}:</strong> {pistaPorNivel(ejercicioActual, nivelPistaActual)}
                 </div>
+              )}
 
-                {/* Ejemplo resuelto paso a paso (revelar de a uno) */}
-                <div className="p-5 rounded-2xl border border-[#E6E2D8] bg-[#FAF9F5] space-y-3.5">
-                  <div className="flex flex-wrap items-center justify-between gap-2">
-                    <h3 className="vx-serif font-medium text-lg text-[#141413]">{leccion.ejemploResuelto.titulo}</h3>
-                    <BotonVoz
-                      id={`ej-${leccion.oaId}-${pasoEjemploVisto}`}
-                      texto={leccion.ejemploResuelto.pasos.slice(0, pasoEjemploVisto + 1).join(". ")}
-                      voz={voz}
-                    />
-                  </div>
-                  <ol className="space-y-2">
-                    {leccion.ejemploResuelto.pasos.map((pasoTxt, i) => (
-                      <li
-                        key={i}
-                        className={`p-3 rounded-xl border text-[14.5px] leading-relaxed ${
-                          i <= pasoEjemploVisto
-                            ? "bg-white border-(--vx-primary)/35 text-[#141413]"
-                            : "bg-[#F3F1EA] border-dashed border-[#D5CFC2] text-[#87867F]"
-                        }`}
-                      >
-                        <span className="vx-mono text-xs font-medium text-(--vx-primary) mr-2.5">Paso {i + 1}</span>
-                        {i <= pasoEjemploVisto ? pasoTxt : "Paso oculto (pulsa mostrar siguiente paso)"}
-                      </li>
-                    ))}
-                  </ol>
-                  <div className="p-3.5 rounded-xl bg-[#FBF0EB] border border-[#C96442]/30 text-sm text-[#141413]">
-                    <span className="font-semibold text-[#9A4225]">Error frecuente:</span>{" "}
-                    {leccion.ejemploResuelto.errorFrecuente}
-                  </div>
-                  <div className="flex flex-wrap justify-between gap-2 pt-1">
-                    {pasoEjemploVisto + 1 < leccion.ejemploResuelto.pasos.length ? (
-                      <Button
-                        type="button"
-                        variant="outline"
-                        className="rounded-full border-[#D5CFC2] bg-white"
-                        onClick={() => actualizarYGuardar({ pasoEjemploVisto: pasoEjemploVisto + 1 })}
-                      >
-                        Mostrar paso {pasoEjemploVisto + 2}
-                      </Button>
-                    ) : (
-                      <span className="text-xs font-medium text-(--vx-primary) self-center">Ejemplo completo revisado</span>
-                    )}
-                    <div className="flex flex-wrap gap-2">
-                      <Button
-                        type="button"
-                        variant="outline"
-                        className="rounded-full border-[#D5CFC2] bg-white"
-                        onClick={() => {
-                          setOrigenYaLoSe(true);
-                          actualizarYGuardar({ pasoActual: "comprueba" });
-                        }}
-                      >
-                        Ya lo sé
-                      </Button>
-                      <Button
-                        type="button"
-                        className="rounded-full px-5 bg-(--vx-primary) hover:bg-(--vx-primary-hover) text-white"
-                        onClick={() => actualizarYGuardar({ pasoActual: "intentalo" })}
-                      >
-                        Seguir con Inténtalo tú
-                        <ArrowRight className="w-4 h-4 ml-1.5" />
-                      </Button>
-                    </div>
-                  </div>
+              {respActual && (
+                <div
+                  style={{
+                    marginTop: 14,
+                    padding: "12px 16px",
+                    borderRadius: 12,
+                    background: respActual.correcta ? "#EBF2FB" : "#FFF3EE",
+                    border: `1px solid ${respActual.correcta ? "#B9D4F5" : "#F3C3B2"}`,
+                    fontSize: 14,
+                  }}
+                >
+                  <strong>{respActual.correcta ? "Bien resuelto." : "Casi, revisa la pista e inténtalo de nuevo."}</strong>
+                  {respActual.explicacion && <p style={{ margin: "6px 0 0" }}>{respActual.explicacion}</p>}
                 </div>
-              </TabsContent>
+              )}
 
-              {/* BLOQUE 3: INTÉNTALO TÚ (1 pregunta por pantalla + 3 niveles deterministas de pista sin IA) */}
-              <TabsContent value="intentalo" className="mt-0 space-y-4">
-                <div className="flex flex-wrap items-center justify-between gap-2">
-                  <Badge variant="outline" className="vx-mono rounded-full border-[#D5CFC2] text-[#5E5D59] font-normal">
-                    Práctica {idxPractica + 1} de {leccion.ejerciciosPractica.length} · Sin nota ni cronómetro
-                  </Badge>
-                  <BotonVoz
-                    id={`prac-${ejercicioActual.id}`}
-                    texto={`${ejercicioActual.enunciado}. ${ejercicioActual.alternativas.map((a) => `${a.id}: ${a.texto}`).join(". ")}`}
-                    voz={voz}
-                  />
+              {verBorrador && (
+                <div style={{ marginTop: 18 }}>
+                  <BorradorDigital titulo="Borrador de práctica" />
                 </div>
+              )}
 
-                <p className="text-[16.5px] font-medium leading-relaxed text-[#141413] max-w-[66ch]">
-                  {ejercicioActual.enunciado}
-                </p>
+              <div className="vx-aula-footer-nav">
+                <button
+                  type="button"
+                  className="vx-aula-btn-suave"
+                  onClick={() => (idxPractica > 0 ? setIdxPractica((i) => i - 1) : cambiarPaso("estudiar"))}
+                >
+                  <ArrowLeft size={15} />
+                  {idxPractica > 0 ? "Ejercicio anterior" : "Volver a Estudiar"}
+                </button>
+                {idxPractica + 1 < leccion.ejerciciosPractica.length ? (
+                  <button type="button" className="vx-aula-btn-primario" onClick={() => setIdxPractica((i) => i + 1)}>
+                    Siguiente ejercicio
+                    <ArrowRight size={16} />
+                  </button>
+                ) : (
+                  <button type="button" className="vx-aula-btn-primario" onClick={() => cambiarPaso("comprobar")}>
+                    Ir a Comprobar
+                    <ArrowRight size={16} />
+                  </button>
+                )}
+              </div>
+            </div>
+          )}
 
-                <div className="grid gap-2">
-                  {ejercicioActual.alternativas.map((alt) => {
-                    const seleccionada = respActual?.opcionId === alt.id;
-                    const esCorrecta = Boolean(respActual?.correcta);
+          {pasoSimple === "comprobar" && (
+            <div className="vx-aula-card">
+              <h2 style={{ fontFamily: "Newsreader, Georgia, serif", fontSize: 22, marginTop: 0 }}>
+                Comprobación del capítulo · {leccion.codigo}
+              </h2>
+              <p style={{ fontSize: 14.5, color: "var(--vx-muted, #525A6B)", marginBottom: 20 }}>
+                Responde estas 3 preguntas sin reloj para confirmar tu dominio antes de pasar al siguiente capítulo.
+              </p>
+
+              {leccion.ejerciciosComprobacion.map((ej, idx) => (
+                <div key={ej.id} style={{ marginBottom: 20, paddingBottom: 16, borderBottom: "1px solid #F1ECE3" }}>
+                  <p style={{ fontWeight: 600, fontSize: 15, marginBottom: 10 }}>
+                    {idx + 1}. {ej.enunciado}
+                  </p>
+                  {ej.alternativas.map((alt) => {
+                    const elegida = respComprueba[ej.id] === alt.id;
                     return (
                       <button
                         key={alt.id}
                         type="button"
-                        disabled={registrarPracticaMutation.isPending}
-                        onClick={() => {
-                          const submissionId =
-                            typeof crypto !== "undefined" && typeof crypto.randomUUID === "function"
-                              ? crypto.randomUUID()
-                              : `prac-${Date.now()}-${Math.random().toString(36).slice(2, 10)}`;
-                          registrarPracticaMutation.mutate({
-                            oaId: leccion.oaId,
-                            preguntaId: ejercicioActual.id,
-                            opcionId: alt.id,
-                            usoPista: nivelPistaActual > 0,
-                            clientSubmissionId: submissionId,
-                          });
-                        }}
-                        className={`vx-option-card ${
-                          seleccionada
-                            ? esCorrecta
-                              ? "!bg-(--vx-acento-soft) !border-(--vx-primary) font-medium"
-                              : "!bg-[#FBF0EB] !border-[#C84B3B]/60"
-                            : ""
-                        }`}
+                        className={`vx-aula-opcion ${elegida ? "elegida" : ""}`}
+                        onClick={() => setRespComprueba((prev) => ({ ...prev, [ej.id]: alt.id }))}
                       >
-                        <span className="vx-mono text-xs font-medium text-(--vx-primary) mr-2.5">{alt.id}.</span>
-                        {alt.texto}
+                        <strong style={{ color: "var(--vx-primary, #1A4B8C)" }}>{alt.id.toUpperCase()}.</strong>
+                        <span>{alt.texto}</span>
                       </button>
                     );
                   })}
-                </div>
-
-                {respActual && (
-                  <div
-                    className={`p-3.5 rounded-xl border text-sm ${
-                      respActual.correcta
-                        ? "bg-(--vx-acento-soft) border-(--vx-primary)/35 text-[#141413]"
-                        : "bg-[#FAF9F5] border-[#E6E2D8] text-[#141413]"
-                    }`}
-                  >
-                    {respActual.correcta ? (
-                      <>
-                        <span className="font-semibold text-(--vx-primary)">Bien:</span> {respActual.explicacion}
-                      </>
-                    ) : (
-                      <span>Aún no coincide. Usa una pista abajo y vuelve a elegir con calma.</span>
-                    )}
-                  </div>
-                )}
-
-                {/* Pistas escalonadas en 3 niveles (deterministas, sin IA) */}
-                <div className="p-5 rounded-2xl bg-[#FAF9F5] border border-[#E6E2D8] space-y-3">
-                  <div className="flex flex-wrap items-center justify-between gap-2">
-                    <span className="text-sm font-medium text-[#141413] flex items-center gap-1.5">
-                      <Lightbulb className="w-4 h-4 text-[#C96442]" />
-                      Pistas paso a paso (sin nota)
-                    </span>
-                    <div className="flex flex-wrap gap-2">
-                      {([1, 2, 3] as const).map((n) => (
-                        <Button
-                          key={n}
-                          type="button"
-                          size="sm"
-                          variant={nivelPistaActual >= n ? "secondary" : "outline"}
-                          className={
-                            nivelPistaActual >= n
-                              ? "rounded-full bg-[#FBF0EB] text-[#9A4225] border border-[#C96442]/35"
-                              : "rounded-full border-[#D5CFC2] bg-white"
-                          }
-                          onClick={() =>
-                            setNivelPistaPorEj((prev) => ({ ...prev, [ejercicioActual.id]: n }))
-                          }
-                        >
-                          <HelpCircle className="w-3.5 h-3.5 mr-1" />
-                          Pista {n}
-                        </Button>
-                      ))}
-                    </div>
-                  </div>
-                  {nivelPistaActual > 0 ? (
-                    <div className="space-y-2 text-sm">
-                      {([1, 2, 3] as const)
-                        .filter((n) => n <= nivelPistaActual)
-                        .map((n) => (
-                          <p key={n} className="p-3 rounded-xl bg-white border border-[#E6E2D8] leading-relaxed">
-                            <span className="font-medium text-(--vx-primary)">
-                              Nivel {n} ({n === 1 ? "dónde mirar" : n === 2 ? "primer paso" : "ejemplo similar"}):{" "}
-                            </span>
-                            {pistaPorNivel(ejercicioActual, n)}
-                          </p>
-                        ))}
-                    </div>
-                  ) : (
-                    <p className="text-xs text-[#5E5D59]">
-                      Si te trabas, pide Pista 1 (dónde mirar), Pista 2 (primer paso) o Pista 3 (ejemplo similar).
+                  {resComprueba && (
+                    <p style={{ fontSize: 13.5, marginTop: 6, color: resComprueba.detalle[ej.id] ? "var(--vx-primary, #1A4B8C)" : "#B8531E" }}>
+                      {resComprueba.detalle[ej.id] ? "Respuesta lograda." : "Conviene repasar esta pregunta en el Libro Editorial."}
+                      {resComprueba.explicaciones?.[ej.id] ? ` ${resComprueba.explicaciones[ej.id]}` : ""}
                     </p>
                   )}
                 </div>
+              ))}
 
-                <div className="flex flex-wrap justify-between gap-2 pt-2">
-                  <Button
+              {resComprueba && (
+                <div
+                  style={{
+                    padding: "14px 16px",
+                    borderRadius: 12,
+                    background: resComprueba.estado === "logrado" ? "#EBF2FB" : "#FDF6EC",
+                    border: `1px solid ${resComprueba.estado === "logrado" ? "#B9D4F5" : "#F0D9B5"}`,
+                    marginBottom: 16,
+                  }}
+                >
+                  <strong>
+                    {resComprueba.estado === "logrado"
+                      ? "Capítulo logrado. Ya puedes avanzar al siguiente tema."
+                      : "Buen intento. Revisa el Libro Editorial y vuelve a comprobar cuando te sientas listo."}
+                  </strong>
+                </div>
+              )}
+
+              <div className="vx-aula-footer-nav">
+                <button type="button" className="vx-aula-btn-suave" onClick={() => cambiarPaso("practicar")}>
+                  <ArrowLeft size={15} />
+                  Volver a Practicar
+                </button>
+                <div style={{ display: "flex", gap: 10 }}>
+                  <button
                     type="button"
-                    variant="outline"
-                    className="rounded-full border-[#D5CFC2]"
-                    disabled={idxPractica === 0}
-                    onClick={() => setIdxPractica((i) => Math.max(0, i - 1))}
-                  >
-                    Ejercicio anterior
-                  </Button>
-                  <div className="flex flex-wrap gap-2">
-                    {idxPractica + 1 < leccion.ejerciciosPractica.length ? (
-                      <Button
-                        type="button"
-                        variant="outline"
-                        className="rounded-full border-[#D5CFC2]"
-                        onClick={() => setIdxPractica((i) => i + 1)}
-                      >
-                        Siguiente ejercicio
-                      </Button>
-                    ) : null}
-                    <Button
-                      type="button"
-                      className="rounded-full px-5 bg-(--vx-primary) hover:bg-(--vx-primary-hover) text-white"
-                      onClick={() => {
-                        setOrigenYaLoSe(false);
-                        actualizarYGuardar({ pasoActual: "comprueba" });
-                      }}
-                    >
-                      Pasar a Comprueba
-                      <ArrowRight className="w-4 h-4 ml-1.5" />
-                    </Button>
-                  </div>
-                </div>
-              </TabsContent>
-
-              {/* BLOQUE 4: COMPRUEBA (proceso sin cronómetro ni porcentaje visible; solo Logrado / Sigue practicando) */}
-              <TabsContent value="comprueba" className="mt-0 space-y-5">
-                <div className="flex flex-wrap items-center justify-between gap-2">
-                  <div>
-                    <h2 className="vx-serif font-medium text-xl flex items-center gap-2 text-[#141413]">
-                      <Sparkles className="w-4 h-4 text-(--vx-primary)" />
-                      Comprueba lo aprendido (sin reloj ni nota)
-                    </h2>
-                    <p className="text-xs text-[#5E5D59] mt-0.5">
-                      {origenYaLoSe
-                        ? "Entraste directo con «Ya lo sé»: si logras las 3 respuestas, avanzas sin repetir."
-                        : "Responde estas 3 preguntas para confirmar tu dominio en este tema."}
-                    </p>
-                  </div>
-                </div>
-
-                <div className="space-y-4">
-                  {leccion.ejerciciosComprobacion.map((ej, idx) => (
-                    <div key={ej.id} className="p-5 rounded-2xl border border-[#E6E2D8] bg-[#FAF9F5] space-y-3">
-                      <div className="flex flex-wrap items-center justify-between gap-2">
-                        <Badge variant="outline" className="vx-mono rounded-full border-[#D5CFC2] text-[#5E5D59] font-normal">
-                          Comprobación {idx + 1} de 3
-                        </Badge>
-                        <BotonVoz
-                          id={`comp-${ej.id}`}
-                          texto={`${ej.enunciado}. ${ej.alternativas.map((a) => `${a.id}: ${a.texto}`).join(". ")}`}
-                          voz={voz}
-                        />
-                      </div>
-                      <p className="font-medium text-[15.5px] leading-relaxed text-[#141413]">{ej.enunciado}</p>
-                      <div className="grid gap-2">
-                        {ej.alternativas.map((alt) => {
-                          const marcada = respComprueba[ej.id] === alt.id;
-                          return (
-                            <button
-                              key={alt.id}
-                              type="button"
-                              onClick={() => setRespComprueba((prev) => ({ ...prev, [ej.id]: alt.id }))}
-                              className={`vx-option-card text-sm ${
-                                marcada ? "!bg-(--vx-acento-soft) !border-(--vx-primary) font-medium" : ""
-                              }`}
-                            >
-                              <span className="vx-mono text-xs font-medium text-(--vx-primary) mr-2.5">{alt.id}.</span>
-                              {alt.texto}
-                            </button>
-                          );
-                        })}
-                      </div>
-                      {resComprueba && (
-                        <p className="text-xs font-medium text-[#141413]">
-                          {resComprueba.detalle[ej.id]
-                            ? `Correcto: ${resComprueba.explicaciones?.[ej.id] ?? ""}`
-                            : "Revisa este ejercicio antes de volver a comprobar."}
-                        </p>
-                      )}
-                    </div>
-                  ))}
-                </div>
-
-                {resComprueba && (
-                  <Alert
-                    className={
-                      resComprueba.estado === "logrado"
-                        ? "rounded-2xl border-(--vx-primary)/35 bg-(--vx-acento-soft) text-(--vx-primary)"
-                        : "rounded-2xl border-[#C96442]/35 bg-[#FBF0EB] text-[#141413]"
+                    className="vx-aula-btn-primario"
+                    disabled={
+                      comprobarMutation.isPending ||
+                      Object.keys(respComprueba).length < leccion.ejerciciosComprobacion.length
                     }
+                    onClick={() => comprobarMutation.mutate({ respuestas: respComprueba, origen: "normal" })}
                   >
-                    <AlertDescription className="font-medium">
-                      {resComprueba.estado === "logrado"
-                        ? origenYaLoSe || progresoActual?.completadaPorYaLoSe
-                          ? "Buen avance: saltaste el estudio y este tema quedó «Por confirmar otro día». Vuelve en un día diferente para confirmar tu dominio."
-                          : "Buen avance hoy: tu progreso quedó guardado. Vuelve en un día diferente para confirmar tu dominio."
-                        : "Sigue practicando: revisa las preguntas pendientes o vuelve al paso Aprende."}
-                    </AlertDescription>
-                  </Alert>
-                )}
-
-                <div className="flex flex-wrap items-center justify-between gap-3 pt-2">
-                  <Button
-                    type="button"
-                    variant="outline"
-                    className="rounded-full border-[#D5CFC2]"
-                    onClick={() => actualizarYGuardar({ pasoActual: "aprende" })}
-                  >
-                    Volver a Aprende
-                  </Button>
-                  <div className="flex flex-wrap gap-2">
-                    <Button
+                    {comprobarMutation.isPending ? "Revisando..." : "Enviar comprobación"}
+                  </button>
+                  {siguienteLeccion && (
+                    <button
                       type="button"
-                      className="rounded-full px-5 bg-(--vx-primary) hover:bg-(--vx-primary-hover) text-white"
-                      disabled={comprobarMutation.isPending}
-                      onClick={() =>
-                        comprobarMutation.mutate({
-                          respuestas: respComprueba,
-                          origen: origenYaLoSe ? "ya_lo_se" : "normal",
-                        })
-                      }
+                      className="vx-aula-btn-suave"
+                      onClick={() => navegarAOa(siguienteLeccion.oaId)}
                     >
-                      Verificar respuestas
-                    </Button>
-                    {siguienteOa ? (
-                      <Button
-                        type="button"
-                        variant="outline"
-                        className="rounded-full border-[#D5CFC2]"
-                        onClick={() => navegarAOa(siguienteOa.oaId)}
-                      >
-                        Ir al siguiente tema ({siguienteOa.codigo})
-                      </Button>
-                    ) : (leccion.evaluacionHref ?? asignaturaActiva?.evaluacionHref) ? (
-                      <Link href={(leccion.evaluacionHref ?? asignaturaActiva?.evaluacionHref)!} className="vx-btn-ghost">
-                        Ir a Evaluación del módulo (4)
-                      </Link>
-                    ) : (
-                      <Link href="/vortice/conocimientos" className="vx-btn-ghost">
-                        Ver mi mapa de conocimientos
-                      </Link>
-                    )}
-                  </div>
-                </div>
-                <ComprobacionAutonomia
-                  key={leccion.oaId}
-                  oaId={leccion.oaId}
-                  lecciones={lecciones}
-                  tituloUnidad={leccion.modulo}
-                  onContinuar={(nextId) => navegarAOa(nextId)}
-                  onRepasar={() => actualizarYGuardar({ pasoActual: "aprende" })}
-                  lectura={(ej) => (
-                    <BotonVoz
-                      id={`autonomia-${ej.id}`}
-                      texto={`${ej.enunciado}. ${ej.alternativas.map((a) => `${a.id}: ${a.texto}`).join(". ")}`}
-                      voz={voz}
-                    />
+                      Siguiente capítulo
+                      <ArrowRight size={15} />
+                    </button>
                   )}
-                />
-              </TabsContent>
-            </Tabs>
-          </CardContent>
-        </Card>
+                </div>
+              </div>
+            </div>
+          )}
+        </main>
       </div>
-      )}
+
+      <VorticeNavegacionMovil variante="estudiante" activo="/vortice/aula" />
     </div>
   );
 }
