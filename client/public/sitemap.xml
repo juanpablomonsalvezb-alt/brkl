@@ -12,6 +12,18 @@
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
+  <url><loc>https://www.barkleyinstituto.cl/mallas-pdf/malla-1-basico.pdf</loc><lastmod>2026-12-03</lastmod><changefreq>yearly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.barkleyinstituto.cl/mallas-pdf/malla-2-basico.pdf</loc><lastmod>2026-12-03</lastmod><changefreq>yearly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.barkleyinstituto.cl/mallas-pdf/malla-3-basico.pdf</loc><lastmod>2026-12-03</lastmod><changefreq>yearly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.barkleyinstituto.cl/mallas-pdf/malla-4-basico.pdf</loc><lastmod>2026-12-03</lastmod><changefreq>yearly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.barkleyinstituto.cl/mallas-pdf/malla-5-basico.pdf</loc><lastmod>2026-12-03</lastmod><changefreq>yearly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.barkleyinstituto.cl/mallas-pdf/malla-6-basico.pdf</loc><lastmod>2026-12-03</lastmod><changefreq>yearly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.barkleyinstituto.cl/mallas-pdf/malla-7-basico.pdf</loc><lastmod>2026-12-03</lastmod><changefreq>yearly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.barkleyinstituto.cl/mallas-pdf/malla-8-basico.pdf</loc><lastmod>2026-12-03</lastmod><changefreq>yearly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.barkleyinstituto.cl/mallas-pdf/malla-1-medio.pdf</loc><lastmod>2026-12-03</lastmod><changefreq>yearly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.barkleyinstituto.cl/mallas-pdf/malla-2-medio.pdf</loc><lastmod>2026-12-03</lastmod><changefreq>yearly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.barkleyinstituto.cl/mallas-pdf/malla-3-medio.pdf</loc><lastmod>2026-12-03</lastmod><changefreq>yearly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.barkleyinstituto.cl/mallas-pdf/malla-4-medio.pdf</loc><lastmod>2026-12-03</lastmod><changefreq>yearly</changefreq><priority>0.8</priority></url>
   <url>
     <loc>https://www.barkleyinstituto.cl/electivos</loc>
     <lastmod>2026-09-18</lastmod>

@@ -1,4 +1,4 @@
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { Link } from "wouter";
 import { ArrowLeft, BookOpen, Calendar, CheckCircle2, Clock, Printer } from "lucide-react";
 import {
@@ -21,6 +21,25 @@ export default function MallasCurriculares() {
   const [nivelId, setNivelId] = useState<NivelIdMalla>(leerNivelInicial);
   const [semestreFiltro, setSemestreFiltro] = useState<"todos" | SemestreMalla>("todos");
   const [asignaturaFiltro, setAsignaturaFiltro] = useState<string>("todas");
+
+  useEffect(() => {
+    document.title = "Mallas Curriculares 2027 (1.º Básico a 4.º Medio) | Exámenes Libres MINEDUC · Barkley";
+    const desc = "Explora y descarga en PDF las Mallas Curriculares 2027 de Barkley Instituto (1.º Básico a 4.º Medio), alineadas al temario oficial de Exámenes Libres MINEDUC Chile.";
+    let metaDesc = document.querySelector('meta[name="description"]');
+    if (!metaDesc) {
+      metaDesc = document.createElement("meta");
+      metaDesc.setAttribute("name", "description");
+      document.head.appendChild(metaDesc);
+    }
+    metaDesc.setAttribute("content", desc);
+    let canon = document.querySelector('link[rel="canonical"]');
+    if (!canon) {
+      canon = document.createElement("link");
+      canon.setAttribute("rel", "canonical");
+      document.head.appendChild(canon);
+    }
+    canon.setAttribute("href", "https://www.barkleyinstituto.cl/mallas");
+  }, []);
 
   const mallaActual: MallaNivelAnual = useMemo(
     () => MALLAS_CURRICULARES.find((m) => m.nivelId === nivelId) ?? MALLAS_CURRICULARES[4],

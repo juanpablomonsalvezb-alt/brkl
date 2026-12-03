@@ -5,82 +5,93 @@ interface CursoPdfItem {
   asignaturas: string;
   href: string;
   archivo: string;
+  temarioHref: string;
 }
 
 const BASICA_PDFS: CursoPdfItem[] = [
-  { nombre: "1.º Básico", asignaturas: "4 asignaturas", href: "/mallas-pdf/malla-1-basico.pdf", archivo: "Malla-Barkley-2027-1-Basico.pdf" },
-  { nombre: "2.º Básico", asignaturas: "4 asignaturas", href: "/mallas-pdf/malla-2-basico.pdf", archivo: "Malla-Barkley-2027-2-Basico.pdf" },
-  { nombre: "3.º Básico", asignaturas: "4 asignaturas", href: "/mallas-pdf/malla-3-basico.pdf", archivo: "Malla-Barkley-2027-3-Basico.pdf" },
-  { nombre: "4.º Básico", asignaturas: "4 asignaturas", href: "/mallas-pdf/malla-4-basico.pdf", archivo: "Malla-Barkley-2027-4-Basico.pdf" },
-  { nombre: "5.º Básico", asignaturas: "5 asignaturas", href: "/mallas-pdf/malla-5-basico.pdf", archivo: "Malla-Barkley-2027-5-Basico.pdf" },
-  { nombre: "6.º Básico", asignaturas: "5 asignaturas", href: "/mallas-pdf/malla-6-basico.pdf", archivo: "Malla-Barkley-2027-6-Basico.pdf" },
-  { nombre: "7.º Básico", asignaturas: "5 asignaturas", href: "/mallas-pdf/malla-7-basico.pdf", archivo: "Malla-Barkley-2027-7-Basico.pdf" },
-  { nombre: "8.º Básico", asignaturas: "5 asignaturas", href: "/mallas-pdf/malla-8-basico.pdf", archivo: "Malla-Barkley-2027-8-Basico.pdf" },
+  { nombre: "1.º Básico", asignaturas: "4 asignaturas", href: "/mallas-pdf/malla-1-basico.pdf", archivo: "Malla-Barkley-2027-1-Basico.pdf", temarioHref: "/examenes-libres-1-basico/" },
+  { nombre: "2.º Básico", asignaturas: "4 asignaturas", href: "/mallas-pdf/malla-2-basico.pdf", archivo: "Malla-Barkley-2027-2-Basico.pdf", temarioHref: "/examenes-libres-2-basico/" },
+  { nombre: "3.º Básico", asignaturas: "4 asignaturas", href: "/mallas-pdf/malla-3-basico.pdf", archivo: "Malla-Barkley-2027-3-Basico.pdf", temarioHref: "/examenes-libres-3-basico/" },
+  { nombre: "4.º Básico", asignaturas: "4 asignaturas", href: "/mallas-pdf/malla-4-basico.pdf", archivo: "Malla-Barkley-2027-4-Basico.pdf", temarioHref: "/examenes-libres-4-basico/" },
+  { nombre: "5.º Básico", asignaturas: "5 asignaturas", href: "/mallas-pdf/malla-5-basico.pdf", archivo: "Malla-Barkley-2027-5-Basico.pdf", temarioHref: "/examenes-libres-5-basico/" },
+  { nombre: "6.º Básico", asignaturas: "5 asignaturas", href: "/mallas-pdf/malla-6-basico.pdf", archivo: "Malla-Barkley-2027-6-Basico.pdf", temarioHref: "/examenes-libres-6-basico/" },
+  { nombre: "7.º Básico", asignaturas: "5 asignaturas", href: "/mallas-pdf/malla-7-basico.pdf", archivo: "Malla-Barkley-2027-7-Basico.pdf", temarioHref: "/examenes-libres-7-basico/" },
+  { nombre: "8.º Básico", asignaturas: "5 asignaturas", href: "/mallas-pdf/malla-8-basico.pdf", archivo: "Malla-Barkley-2027-8-Basico.pdf", temarioHref: "/examenes-libres-8-basico/" },
 ];
 
 const MEDIA_PDFS: CursoPdfItem[] = [
-  { nombre: "1.º Medio", asignaturas: "5 asignaturas", href: "/mallas-pdf/malla-1-medio.pdf", archivo: "Malla-Barkley-2027-1-Medio.pdf" },
-  { nombre: "2.º Medio", asignaturas: "5 asignaturas", href: "/mallas-pdf/malla-2-medio.pdf", archivo: "Malla-Barkley-2027-2-Medio.pdf" },
-  { nombre: "3.º Medio", asignaturas: "5 asignaturas", href: "/mallas-pdf/malla-3-medio.pdf", archivo: "Malla-Barkley-2027-3-Medio.pdf" },
-  { nombre: "4.º Medio", asignaturas: "6 asignaturas", href: "/mallas-pdf/malla-4-medio.pdf", archivo: "Malla-Barkley-2027-4-Medio.pdf" },
+  { nombre: "1.º Medio", asignaturas: "5 asignaturas", href: "/mallas-pdf/malla-1-medio.pdf", archivo: "Malla-Barkley-2027-1-Medio.pdf", temarioHref: "/examenes-libres-1-medio/" },
+  { nombre: "2.º Medio", asignaturas: "5 asignaturas", href: "/mallas-pdf/malla-2-medio.pdf", archivo: "Malla-Barkley-2027-2-Medio.pdf", temarioHref: "/examenes-libres-2-medio/" },
+  { nombre: "3.º Medio", asignaturas: "5 asignaturas", href: "/mallas-pdf/malla-3-medio.pdf", archivo: "Malla-Barkley-2027-3-Medio.pdf", temarioHref: "/examenes-libres-3-medio/" },
+  { nombre: "4.º Medio", asignaturas: "6 asignaturas", href: "/mallas-pdf/malla-4-medio.pdf", archivo: "Malla-Barkley-2027-4-Medio.pdf", temarioHref: "/examenes-libres-4-medio/" },
 ];
 
 function TarjetaCursoPdf({ item }: { item: CursoPdfItem }) {
   return (
-    <a
-      href={item.href}
-      target="_blank"
-      rel="noopener noreferrer"
-      download={item.archivo}
+    <div
       style={{
         display: "flex",
-        alignItems: "center",
-        justifyContent: "space-between",
-        gap: 12,
+        flexDirection: "column",
+        gap: 10,
         padding: "16px 18px",
         borderRadius: 14,
         background: "#FFFFFF",
         border: "1px solid #E4DDD2",
-        textDecoration: "none",
         color: "#14171F",
-        transition: "border-color 150ms ease, transform 150ms ease, box-shadow 150ms ease",
-      }}
-      onMouseEnter={(e) => {
-        e.currentTarget.style.borderColor = "#1A4B8C";
-        e.currentTarget.style.boxShadow = "0 6px 20px rgba(26, 75, 140, 0.08)";
-        e.currentTarget.style.transform = "translateY(-1px)";
-      }}
-      onMouseLeave={(e) => {
-        e.currentTarget.style.borderColor = "#E4DDD2";
-        e.currentTarget.style.boxShadow = "none";
-        e.currentTarget.style.transform = "none";
       }}
     >
-      <div>
-        <div style={{ fontSize: 16, fontWeight: 700, color: "#14171F", lineHeight: 1.2 }}>
-          {item.nombre}
+      <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: 10 }}>
+        <div>
+          <div style={{ fontSize: 16, fontWeight: 700, color: "#14171F", lineHeight: 1.2 }}>
+            {item.nombre}
+          </div>
+          <div style={{ fontSize: 12.5, color: "#5A6273", marginTop: 3 }}>
+            {item.asignaturas} · Plan 2027
+          </div>
         </div>
-        <div style={{ fontSize: 12.5, color: "#5A6273", marginTop: 3 }}>
-          {item.asignaturas} · PDF 2027
-        </div>
+        <a
+          href={item.href}
+          target="_blank"
+          rel="noopener noreferrer"
+          download={item.archivo}
+          aria-label={`Descargar Malla 2027 de ${item.nombre} en PDF`}
+          title="Descargar PDF 2027"
+          style={{
+            display: "inline-flex",
+            alignItems: "center",
+            gap: 5,
+            padding: "7px 12px",
+            borderRadius: 999,
+            background: "#EEF4FC",
+            color: "#1A4B8C",
+            fontSize: 12.5,
+            fontWeight: 700,
+            textDecoration: "none",
+            flexShrink: 0,
+          }}
+        >
+          <FileDown size={14} />
+          PDF
+        </a>
       </div>
-      <span
-        aria-hidden="true"
+      <a
+        href={item.temarioHref}
         style={{
-          width: 34,
-          height: 34,
-          borderRadius: 999,
-          background: "#EEF4FC",
+          fontSize: 12.5,
+          fontWeight: 600,
           color: "#1A4B8C",
+          textDecoration: "none",
           display: "inline-flex",
           alignItems: "center",
-          justifyContent: "center",
-          flexShrink: 0,
+          gap: 4,
+          paddingTop: 8,
+          borderTop: "1px solid #F0EAE0",
         }}
       >
-        <FileDown size={16} />
-      </span>
-    </a>
+        Ver temario Exámenes Libres {item.nombre}
+        <ArrowUpRight size={13} />
+      </a>
+    </div>
   );
 }
 
