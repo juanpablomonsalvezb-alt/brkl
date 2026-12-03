@@ -15,6 +15,8 @@ Disallow: /paes-admin
 Disallow: /reservations-admin
 Disallow: /academic-copilot
 Disallow: /payment-result
+Disallow: /vortice
+Disallow: /vortice/
 Disallow: /api/
 
 # Asistentes de IA: acceso explícito. Con "User-agent: *" ya estaban permitidos,
@@ -49,6 +51,8 @@ Disallow: /paes-admin
 Disallow: /reservations-admin
 Disallow: /academic-copilot
 Disallow: /payment-result
+Disallow: /vortice
+Disallow: /vortice/
 Disallow: /api/
 
 Sitemap: https://www.barkleyinstituto.cl/sitemap.xml

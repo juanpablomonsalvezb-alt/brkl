@@ -6,45 +6,67 @@
  * la sección. Sin esto, una página secundaria queda sin forma de volver.
  */
 import { useState } from "react";
-import { Search, Menu, X, User, Instagram, Youtube } from "lucide-react";
+import { Menu, X, User, Instagram, Youtube, ArrowUpRight } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 
 const NAVY = "#003366";
 const RED = "#FF3D37";
+const GOLD = "#FFC548";
 const FONT = "'Instrument Sans', system-ui, sans-serif";
 
 type Idioma = "es" | "en";
 
-const NAV_LINKS_EN = [
-  { label: "About Barkley", href: "/en#about" },
-  { label: "How it works", href: "/en#method" },
-  { label: "Every learner", href: "/en#every-learner" },
-  { label: "Support", href: "/en#support-model" },
-  { label: "Tuition", href: "/en#tuition" },
-  { label: "Support our mission", href: "/en/support" },
-  { label: "Versión en español", href: "/" },
+interface NavGroup {
+  titulo: string;
+  items: Array<{ label: string; href: string }>;
+}
+
+const NAV_GROUPS_ES: NavGroup[] = [
+  {
+    titulo: "El Colegio",
+    items: [
+      { label: "Inicio", href: "/" },
+      { label: "Por qué Barkley", href: "/por-que-barkley" },
+      { label: "El Método y Plataforma", href: "/#metodo-barkley" },
+      { label: "Resultados y Exámenes Libres", href: "/examenes-libres-y-resultados" },
+    ],
+  },
+  {
+    titulo: "Académico 2027",
+    items: [
+      { label: "Mallas Curriculares 2027 (PDF)", href: "/#mallas-2027" },
+      { label: "Calendario Académico", href: "/#calendario" },
+      { label: "Todo Incluido y Electivos", href: "/todo-incluido" },
+    ],
+  },
+  {
+    titulo: "Admisión y Ayuda",
+    items: [
+      { label: "Valores y Admisión 2027", href: "/#inscripcion" },
+      { label: "Preguntas Frecuentes", href: "/preguntas-frecuentes" },
+      { label: "Consultas", href: "/#consultas" },
+    ],
+  },
 ];
 
-const NAV_LINKS = [
-  { label: "Inicio", href: "/" },
-  { label: "Nosotros", href: "/#nosotros" },
-  { label: "El Método", href: "/#metodo-barkley" },
-  { label: "Admisión", href: "/#inscripcion" },
-  { label: "Aprendizaje", href: "/#metodo" },
-  { label: "Plataforma", href: "/#plataforma" },
-  { label: "IA Barkley", href: "/#ia-barkley" },
-  { label: "Por dentro", href: "/#por-dentro" },
-  { label: "Todo incluido", href: "/todo-incluido" },
-  { label: "Electivos", href: "/electivos" },
-  { label: "Calendario", href: "/#calendario" },
-  { label: "Precio", href: "/#precio" },
-  { label: "Cómo Funciona (Tour)", href: "/tour-plataforma" },
-  { label: "Preguntas", href: "/preguntas-frecuentes" },
-  { label: "Por qué somos distintos", href: "/sin-limites" },
-  { label: "Así trabajamos", href: "/asi-trabajamos" },
-  { label: "Por qué Barkley", href: "/por-que-barkley" },
-  { label: "Resultados y temarios", href: "/examenes-libres-y-resultados" },
-  { label: "Consultas", href: "/#consultas" },
+const NAV_GROUPS_EN: NavGroup[] = [
+  {
+    titulo: "Barkley Online School",
+    items: [
+      { label: "About Barkley", href: "/en#about" },
+      { label: "How it works", href: "/en#method" },
+      { label: "Every learner", href: "/en#every-learner" },
+    ],
+  },
+  {
+    titulo: "Admissions & Support",
+    items: [
+      { label: "Support model", href: "/en#support-model" },
+      { label: "Tuition", href: "/en#tuition" },
+      { label: "Support our mission", href: "/en/support" },
+      { label: "Versión en español", href: "/" },
+    ],
+  },
 ];
 
 // Barra superior: accesos a portales al centro y redes oficiales a la
@@ -121,9 +143,9 @@ function PortalBar({ idioma }: { idioma: Idioma }) {
           <a href="/en/support"><User size={15} /> SUPPORT OUR MISSION</a>
         ) : (
           <>
-            <a href="/api/portal/alumno"><User size={15} /> PORTAL ALUMNO</a>
+            <a href="/api/portal/alumno" rel="nofollow"><User size={15} /> PORTAL ALUMNO</a>
             <span style={{ width: 1, height: 16, background: "rgba(255,255,255,0.25)" }} />
-            <a href="/api/portal/familia"><User size={15} /> PORTAL FAMILIA</a>
+            <a href="/api/portal/familia" rel="nofollow"><User size={15} /> PORTAL FAMILIA</a>
           </>
         )}
       </div>
@@ -142,18 +164,41 @@ function PortalBar({ idioma }: { idioma: Idioma }) {
 export function SiteHeader({ overlay = true, idioma = "es" }: { overlay?: boolean; idioma?: Idioma }) {
   const [menuOpen, setMenuOpen] = useState(false);
   const en = idioma === "en";
-  const links = en ? NAV_LINKS_EN : NAV_LINKS;
+  const groups = en ? NAV_GROUPS_EN : NAV_GROUPS_ES;
   return (
     <div style={{ position: overlay ? "absolute" : "relative", top: 0, left: 0, right: 0, zIndex: 30 }}>
       <PortalBar idioma={idioma} />
       <header style={{ position: "relative" }}>
       <style>{`
+        .barkley-nav-grid {
+          display: grid;
+          grid-template-columns: repeat(3, minmax(0, 1fr));
+          gap: 40px;
+          max-width: 1040px;
+          width: 100%;
+          margin: 28px auto 0;
+        }
+        .barkley-nav-link {
+          color: #FFFFFF;
+          text-decoration: none;
+          font-size: 20px;
+          font-weight: 600;
+          line-height: 1.35;
+          transition: color 140ms ease, transform 140ms ease;
+          display: inline-block;
+        }
+        .barkley-nav-link:hover {
+          color: ${GOLD};
+          transform: translateX(3px);
+        }
         @media (max-width: 760px) {
           [data-hdr="controls"] { width: auto !important; padding: 14px 16px !important; gap: 10px !important; }
           [data-hdr="logo"] { padding: 16px 0 0 16px !important; gap: 10px !important; }
           [data-hdr="logo-box"] { width: 56px !important; height: 56px !important; }
           [data-hdr="logo-text"] { font-size: 14px !important; }
           [data-hdr="solo-desktop"] { display: none !important; }
+          .barkley-nav-grid { grid-template-columns: 1fr; gap: 26px; margin-top: 16px; }
+          .barkley-nav-link { font-size: 18px; }
         }
       `}</style>
       <div style={{ display: "flex", alignItems: "flex-start", justifyContent: "space-between" }}>
@@ -163,15 +208,13 @@ export function SiteHeader({ overlay = true, idioma = "es" }: { overlay?: boolea
           </div>
           <span data-hdr="logo-text" style={{ color: "#fff", fontWeight: 600, fontSize: 19, lineHeight: 1.35, textShadow: "0 1px 10px rgba(0,20,50,0.55)" }}>Barkley<br />{en ? "Online School" : "Colegio Online"}</span>
         </a>
-        <div data-hdr="controls" style={{ display: "flex", alignItems: "center", justifyContent: "flex-end", gap: 14, background: "#fff", padding: "26px 30px 26px 20px", width: 344, boxSizing: "border-box", flexShrink: 0 }}>
-          <button aria-label={en ? "Search" : "Buscar"} data-hdr="solo-desktop" style={{ width: 40, height: 40, borderRadius: "50%", background: "#f1f4f8", border: "none", display: "flex", alignItems: "center", justifyContent: "center", cursor: "pointer" }}>
-            <Search style={{ width: 17, height: 17, color: NAVY }} />
-          </button>
-          <span data-hdr="solo-desktop" style={{ width: 1, height: 22, background: "#d8dee6" }} />
-          <a href={en ? "/en/support" : "/#inscripcion"} data-hdr="solo-desktop" style={{ fontSize: 14, fontWeight: 600, color: NAVY, textDecoration: "none", letterSpacing: "0.05em", display: "flex", alignItems: "center", gap: 6 }}>{en ? "GIVE" : "MI BARKLEY"}</a>
-          <span data-hdr="solo-desktop" style={{ width: 1, height: 22, background: "#d8dee6" }} />
+        <div data-hdr="controls" style={{ display: "flex", alignItems: "center", justifyContent: "flex-end", gap: 18, background: "#fff", padding: "24px 28px", boxSizing: "border-box", flexShrink: 0 }}>
+          <a href={en ? "/en/support" : "/#mallas-2027"} data-hdr="solo-desktop" style={{ fontSize: 13.5, fontWeight: 700, color: NAVY, textDecoration: "none", letterSpacing: "0.04em" }}>{en ? "CURRICULUM" : "MALLAS 2027"}</a>
+          <span data-hdr="solo-desktop" style={{ width: 1, height: 20, background: "#d8dee6" }} />
+          <a href={en ? "/en/support" : "/#inscripcion"} data-hdr="solo-desktop" style={{ fontSize: 13.5, fontWeight: 700, color: RED, textDecoration: "none", letterSpacing: "0.04em" }}>{en ? "GIVE" : "ADMISIÓN 2027"}</a>
+          <span data-hdr="solo-desktop" style={{ width: 1, height: 20, background: "#d8dee6" }} />
           <button aria-label={en ? (menuOpen ? "Close menu" : "Open menu") : menuOpen ? "Cerrar menú" : "Abrir menú"} onClick={() => setMenuOpen(o => !o)}
-            style={{ background: "none", border: "none", cursor: "pointer", display: "flex", alignItems: "center", gap: 8, color: NAVY, fontFamily: FONT, fontSize: 14, fontWeight: 600, letterSpacing: "0.05em" }}>
+            style={{ background: "none", border: "none", cursor: "pointer", display: "flex", alignItems: "center", gap: 8, color: NAVY, fontFamily: FONT, fontSize: 14, fontWeight: 700, letterSpacing: "0.05em" }}>
             {menuOpen ? <X style={{ width: 22, height: 22 }} /> : <Menu style={{ width: 22, height: 22 }} />}
             {en ? "MENU" : "MENÚ"}
           </button>
@@ -180,17 +223,48 @@ export function SiteHeader({ overlay = true, idioma = "es" }: { overlay?: boolea
       <AnimatePresence>
         {menuOpen && (
           <motion.div
-            initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} transition={{ duration: 0.35 }}
-            style={{ position: "fixed", inset: 0, background: NAVY, zIndex: 40, padding: "60px 40px", display: "flex", flexDirection: "column", gap: 19, overflowY: "auto" }}>
-            <button aria-label={en ? "Close menu" : "Cerrar menú"} onClick={() => setMenuOpen(false)} style={{ alignSelf: "flex-end", background: "none", border: "none", color: "#fff", cursor: "pointer" }}><X style={{ width: 32, height: 32 }} /></button>
-            {links.map((l, i) => (
-              <motion.a key={l.href} href={l.href} onClick={() => setMenuOpen(false)}
-                initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.4, delay: 0.06 * i }}
-                style={{ color: "#fff", textDecoration: "none", fontSize: "clamp(18px,4vw,32px)", fontWeight: 600 }}>{l.label}</motion.a>
-            ))}
-            <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.06 * links.length + 0.1 }} style={{ display: "flex", gap: 14, marginTop: 20 }}>
-              <a href={en ? "/en/support" : "/#inscripcion"} style={{ textDecoration: "none", background: RED, color: "#fff", borderRadius: 999, padding: "12px 24px", fontSize: 16, fontWeight: 600 }}>{en ? "Support our mission" : "Postular"}</a>
-            </motion.div>
+            initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} transition={{ duration: 0.2 }}
+            style={{ position: "fixed", inset: 0, background: NAVY, zIndex: 40, padding: "40px 32px", display: "flex", flexDirection: "column", justifyContent: "space-between", overflowY: "auto" }}>
+            <div>
+              <div style={{ maxWidth: 1040, width: "100%", margin: "0 auto", display: "flex", alignItems: "center", justifyContent: "space-between", paddingBottom: 20, borderBottom: "1px solid rgba(255,255,255,0.16)" }}>
+                <span style={{ color: "#fff", fontSize: 15, fontWeight: 700, letterSpacing: "0.1em", textTransform: "uppercase" }}>
+                  Barkley Instituto · {en ? "Menu" : "Navegación"}
+                </span>
+                <button aria-label={en ? "Close menu" : "Cerrar menú"} onClick={() => setMenuOpen(false)} style={{ background: "rgba(255,255,255,0.1)", border: "none", borderRadius: 999, width: 42, height: 42, display: "flex", alignItems: "center", justifyContent: "center", color: "#fff", cursor: "pointer" }}>
+                  <X style={{ width: 22, height: 22 }} />
+                </button>
+              </div>
+
+              <div className="barkley-nav-grid">
+                {groups.map((g) => (
+                  <div key={g.titulo}>
+                    <p style={{ margin: "0 0 14px", fontSize: 11.5, fontWeight: 700, letterSpacing: "0.14em", textTransform: "uppercase", color: GOLD }}>
+                      {g.titulo}
+                    </p>
+                    <div style={{ display: "flex", flexDirection: "column", gap: 14 }}>
+                      {g.items.map((l) => (
+                        <a key={l.href} href={l.href} onClick={() => setMenuOpen(false)} className="barkley-nav-link">
+                          {l.label}
+                        </a>
+                      ))}
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
+
+            <div style={{ maxWidth: 1040, width: "100%", margin: "36px auto 0", paddingTop: 22, borderTop: "1px solid rgba(255,255,255,0.16)", display: "flex", flexWrap: "wrap", alignItems: "center", gap: 14 }}>
+              <a href={en ? "/en/support" : "/#inscripcion"} onClick={() => setMenuOpen(false)} style={{ display: "inline-flex", alignItems: "center", gap: 8, textDecoration: "none", background: RED, color: "#fff", borderRadius: 999, padding: "12px 26px", fontSize: 15, fontWeight: 700 }}>
+                {en ? "Support our mission" : "Postular Admisión 2027"}
+                <ArrowUpRight size={16} />
+              </a>
+              {!en && (
+                <a href="/api/portal/alumno" rel="nofollow" onClick={() => setMenuOpen(false)} style={{ display: "inline-flex", alignItems: "center", gap: 8, textDecoration: "none", background: "rgba(255,255,255,0.12)", color: "#fff", borderRadius: 999, padding: "12px 22px", fontSize: 15, fontWeight: 600 }}>
+                  <User size={15} />
+                  Entrar a Vórtice (Portal Alumno)
+                </a>
+              )}
+            </div>
           </motion.div>
         )}
       </AnimatePresence>
