@@ -43,10 +43,16 @@ export default defineConfig({
       output: {
         // Vendors estables en chunks propios: cachean entre deploys aunque
         // cambie el código de la app, y reducen el chunk inicial.
-        manualChunks: {
-          react: ["react", "react-dom"],
-          motion: ["framer-motion"],
-          icons: ["lucide-react"],
+        manualChunks(id) {
+          if (!id.includes("node_modules")) return;
+          if (id.includes("/react/") || id.includes("/react-dom/") || id.includes("/scheduler/")) return "react";
+          if (id.includes("/framer-motion/") || id.includes("/motion-dom/")) return "motion";
+          if (id.includes("/lucide-react/")) return "icons";
+          if (id.includes("/recharts/") || id.includes("/d3-")) return "charts";
+          if (id.includes("/@radix-ui/")) return "radix";
+          if (id.includes("/@tanstack/")) return "query";
+          if (id.includes("/date-fns/")) return "dates";
+          if (id.includes("/lodash/")) return "lodash";
         },
       },
     },
