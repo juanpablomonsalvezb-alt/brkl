@@ -980,7 +980,7 @@ export default function VorticeAula() {
                         onClick={() => setFormatoEstudio("audio")}
                       >
                         <Headphones size={15} />
-                        Audio
+                        Podcast
                         {!audioUrl && <span className="vx-aula-formato-tag">Voz guía</span>}
                       </button>
                     </div>
@@ -1079,7 +1079,7 @@ export default function VorticeAula() {
                         ) : (
                           <div className="vx-aula-placeholder">
                             <Headphones size={36} style={{ color: "var(--vx-primary, #1A4B8C)", margin: "0 auto" }} />
-                            <h3>Audio resumen del capítulo</h3>
+                            <h3>Podcast resumen del capítulo</h3>
                             <p>
                               El podcast narrado de estudio está en producción. Mientras tanto, puedes escuchar el resumen guiado en voz alta ahora mismo.
                             </p>
