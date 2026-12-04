@@ -115,6 +115,18 @@ export async function sembrarLeccionesAulaUniversalSql(
   return { sembradas, levelSubjectId: lsId };
 }
 
+function extraerNumeroModulo(modulo: string | undefined): number {
+  if (!modulo) return 99;
+  const m = modulo.match(/(?:m[oó]dulo|unidad|unit)\s*(\d+)/i);
+  return m ? Number(m[1]) : 99;
+}
+
+function extraerNumeroOa(codigo: string | undefined): number {
+  if (!codigo) return 999;
+  const m = codigo.match(/(\d+)/);
+  return m ? Number(m[1]) : 999;
+}
+
 export async function obtenerLeccionesAulaDesdeDb(
   db: LibSQLDatabase<typeof schema>,
   opts: { levelSubjectId?: string } = {},
@@ -123,7 +135,17 @@ export async function obtenerLeccionesAulaDesdeDb(
   const rows = opts.levelSubjectId
     ? await query.where(eq(universalLessons.levelSubjectId, opts.levelSubjectId)).orderBy(asc(universalLessons.sortOrder))
     : await query.orderBy(asc(universalLessons.sortOrder));
-  return rows.map((r) => normalizarPuertasPublicas(JSON.parse(r.payloadJson) as LeccionUniversalPublica));
+  const items = rows.map((r) => ({
+    sortOrder: r.sortOrder ?? 0,
+    leccion: normalizarPuertasPublicas(JSON.parse(r.payloadJson) as LeccionUniversalPublica),
+  }));
+  items.sort((a, b) => {
+    const modDiff = extraerNumeroModulo(a.leccion.modulo) - extraerNumeroModulo(b.leccion.modulo);
+    if (modDiff !== 0) return modDiff;
+    if (a.sortOrder !== b.sortOrder) return a.sortOrder - b.sortOrder;
+    return extraerNumeroOa(a.leccion.codigo) - extraerNumeroOa(b.leccion.codigo);
+  });
+  return items.map((x) => x.leccion);
 }
 
 export async function obtenerMetaLeccionAulaDesdeDb(

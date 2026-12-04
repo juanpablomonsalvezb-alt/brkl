@@ -25,6 +25,7 @@ interface Props {
   oaActualId: OaLeccionId;
   onVolverAula: () => void;
   onIrAlAula: (oaId: OaLeccionId, paso: PasoLeccion) => void;
+  embebidoEnAula?: boolean;
 }
 
 function construirPaginasGenericas(
@@ -240,6 +241,7 @@ export default function GuiaEstudioModulo({
   oaActualId,
   onVolverAula,
   onIrAlAula,
+  embebidoEnAula = false,
 }: Props) {
   const [oaSeleccionado, setOaSeleccionado] = useState<OaLeccionId>(oaActualId);
   const [paginaIdx, setPaginaIdx] = useState(0);
@@ -387,10 +389,12 @@ export default function GuiaEstudioModulo({
       <header className="vx-libro-barra vx-libro-no-print">
         <div className="vx-libro-barra-inner">
           <div className="vx-libro-barra-izq">
-            <button type="button" className="vx-libro-btn" onClick={() => { detenerVoz(); onVolverAula(); }}>
-              <ArrowLeft size={14} aria-hidden="true" />
-              Volver al Aula
-            </button>
+            {!embebidoEnAula && (
+              <button type="button" className="vx-libro-btn" onClick={() => { detenerVoz(); onVolverAula(); }}>
+                <ArrowLeft size={14} aria-hidden="true" />
+                Volver al Aula
+              </button>
+            )}
             <button
               type="button"
               className="vx-libro-btn"
@@ -398,11 +402,13 @@ export default function GuiaEstudioModulo({
               onClick={() => setIndiceAbierto(true)}
             >
               <List size={14} aria-hidden="true" />
-              Índice
+              {embebidoEnAula ? `Páginas (${paginaIdx + 1} / ${paginas.length})` : "Índice"}
             </button>
-            <span className="vx-libro-miga hidden sm:inline">
-              {asignatura} · {curso} · {leccionActiva.codigo}
-            </span>
+            {!embebidoEnAula && (
+              <span className="vx-libro-miga hidden sm:inline">
+                {asignatura} · {curso}
+              </span>
+            )}
           </div>
 
           <div className="vx-libro-barra-der">
@@ -417,14 +423,16 @@ export default function GuiaEstudioModulo({
               {leyendo ? "Detener voz" : "Escuchar"}
             </button>
 
-            <button
-              type="button"
-              className="vx-libro-btn"
-              onClick={() => setEscala((e) => (e === "normal" ? "grande" : e === "grande" ? "xl" : "normal"))}
-              title="Cambiar tamaño de letra"
-            >
-              {escala === "normal" ? "A" : escala === "grande" ? "A+" : "A++"}
-            </button>
+            {!embebidoEnAula && (
+              <button
+                type="button"
+                className="vx-libro-btn"
+                onClick={() => setEscala((e) => (e === "normal" ? "grande" : e === "grande" ? "xl" : "normal"))}
+                title="Cambiar tamaño de letra"
+              >
+                {escala === "normal" ? "A" : escala === "grande" ? "A+" : "A++"}
+              </button>
+            )}
 
             <button type="button" className="vx-libro-btn vx-libro-btn-primario" onClick={imprimirPdf}>
               <Download size={14} aria-hidden="true" />

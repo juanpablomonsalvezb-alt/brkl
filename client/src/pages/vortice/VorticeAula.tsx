@@ -198,14 +198,18 @@ export default function VorticeAula() {
 
   const pilotoQueryKey = levelSubjectSeleccionado
     ? ["/api/vortice/aula/piloto", levelSubjectSeleccionado]
-    : ["/api/vortice/aula/piloto"];
+    : oaElegido
+      ? ["/api/vortice/aula/piloto", "oa", oaElegido]
+      : ["/api/vortice/aula/piloto"];
 
   const pilotoQuery = useQuery<PilotoResponse>({
     queryKey: pilotoQueryKey,
     queryFn: async () => {
       const qs = levelSubjectSeleccionado
         ? `?levelSubjectId=${encodeURIComponent(levelSubjectSeleccionado)}`
-        : "";
+        : oaElegido
+          ? `?oaId=${encodeURIComponent(oaElegido)}`
+          : "";
       const res = await fetch(`/api/vortice/aula/piloto${qs}`, { credentials: "include" });
       if (res.status === 401) throw new Error("UNAUTHORIZED");
       if (res.status === 403) throw new Error("FORBIDDEN");
@@ -848,40 +852,30 @@ export default function VorticeAula() {
                     : null;
                   return (
                     <div className="vx-aula-cabecera">
-                      <p className="vx-aula-kicker">
-                        {leccion.modulo} · Contenido {posEnModulo >= 0 ? posEnModulo + 1 : 1} de {contenidosDelModulo.length || 1}
-                      </p>
-                      <h1 className="vx-aula-h1">{leccion.titulo}</h1>
-                      <p className="vx-aula-objetivo">{leccion.objetivo}</p>
                       <div
                         style={{
-                          marginTop: 14,
-                          padding: "11px 16px",
-                          borderRadius: 12,
-                          background: "#FFFFFF",
-                          border: "1px solid var(--vx-line, #E6E0D6)",
                           display: "flex",
                           flexWrap: "wrap",
                           alignItems: "center",
                           justifyContent: "space-between",
                           gap: 10,
-                          fontSize: 13.5,
+                          marginBottom: 6,
                         }}
                       >
-                        <span>
-                          <strong style={{ color: "var(--vx-primary, #1A4B8C)" }}>Estás viendo ahora:</strong> {leccion.titulo}
-                        </span>
+                        <p className="vx-aula-kicker" style={{ margin: 0 }}>
+                          {leccion.modulo} · Contenido {posEnModulo >= 0 ? posEnModulo + 1 : 1} de {contenidosDelModulo.length || 1}
+                        </p>
                         {siguienteEnModulo ? (
                           <button
                             type="button"
                             onClick={() => navegarAOa(siguienteEnModulo.oaId)}
                             style={{
-                              border: "none",
-                              background: "#F3EFE8",
+                              border: "1px solid var(--vx-line, #E6E0D6)",
+                              background: "var(--vx-surface, #F3EFE8)",
                               color: "var(--vx-ink, #14171F)",
-                              padding: "5px 12px",
+                              padding: "4px 12px",
                               borderRadius: 999,
-                              fontSize: 12.5,
+                              fontSize: 12,
                               fontWeight: 600,
                               cursor: "pointer",
                             }}
@@ -889,11 +883,13 @@ export default function VorticeAula() {
                             Después verás: {siguienteEnModulo.titulo} →
                           </button>
                         ) : (
-                          <span style={{ fontSize: 12.5, fontWeight: 600, color: "#B8531E" }}>
-                            Último contenido de este módulo
+                          <span style={{ fontSize: 12, fontWeight: 600, color: "#B8531E" }}>
+                            Último contenido del módulo
                           </span>
                         )}
                       </div>
+                      <h1 className="vx-aula-h1">{leccion.titulo}</h1>
+                      <p className="vx-aula-objetivo">{leccion.objetivo}</p>
                     </div>
                   );
                 })()}
@@ -991,6 +987,7 @@ export default function VorticeAula() {
 
                     {formatoEstudio === "libro" && (
                       <GuiaEstudioModulo
+                        embebidoEnAula
                         curso={asignaturaActiva?.nivel ?? leccion.curso ?? "5.º Básico"}
                         asignatura={asignaturaActiva?.asignatura ?? leccion.asignatura ?? "Matemática"}
                         modulo={leccion.modulo}

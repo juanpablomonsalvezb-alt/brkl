@@ -1216,9 +1216,16 @@ h1{font-size:2rem;line-height:1.2}a{color:#173a83}
   // Aula Universal UDL (multi-curso + compatibilidad piloto): lee catálogo desde BD (`universal_lessons`) sin pauta en cliente.
   const responderCatalogoAula = async (req: any, res: any) => {
     try {
-      const requestedLs = typeof req.query.levelSubjectId === "string" && req.query.levelSubjectId.trim()
+      let requestedLs = typeof req.query.levelSubjectId === "string" && req.query.levelSubjectId.trim()
         ? req.query.levelSubjectId.trim()
         : undefined;
+      const requestedOa = typeof req.query.oaId === "string" && req.query.oaId.trim()
+        ? req.query.oaId.trim()
+        : undefined;
+      if (!requestedLs && requestedOa) {
+        const metaOa = await obtenerMetaLeccionAulaDesdeDb(db, requestedOa);
+        if (metaOa?.levelSubjectId) requestedLs = metaOa.levelSubjectId;
+      }
       const userId = await exigirAccesoPiloto(req, res, undefined, requestedLs);
       if (!userId) return;
       const asignaturasDisponibles = await listarAsignaturasAulaParaUsuario(db, dbClient, userId);
