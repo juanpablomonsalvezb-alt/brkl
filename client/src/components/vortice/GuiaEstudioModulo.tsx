@@ -2,7 +2,7 @@
 // Usa capítulos editoriales MINEDUC 2026 cuando existen (ej. OA 7 Fracciones equivalentes)
 // y formatea automáticamente cualquier lección de cualquier curso con el mismo estándar libro:
 // párrafos justificados, índice colapsable, lectura en voz alta y exportación limpia a PDF.
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { ArrowLeft, ArrowRight, BookOpen, Download, List, Volume2, VolumeX, X } from "lucide-react";
 import type { LeccionUniversalPiloto, OaLeccionId, PasoLeccion } from "@shared/aulaUniversal";
 import type { CapituloLibroJson } from "@shared/libroEditorial";
@@ -250,6 +250,7 @@ export default function GuiaEstudioModulo({
   const [leyendo, setLeyendo] = useState(false);
   const [capituloEditorial, setCapituloEditorial] = useState<CapituloLibroJson | null>(null);
   const [cargandoEditorial, setCargandoEditorial] = useState<boolean>(() => tieneCapituloEditorial(oaActualId));
+  const hojaRef = useRef<HTMLElement | null>(null);
 
   useEffect(() => {
     setOaSeleccionado(oaActualId);
@@ -322,7 +323,11 @@ export default function GuiaEstudioModulo({
     const limpio = Math.max(0, Math.min(total - 1, idx));
     detenerVoz();
     setPaginaIdx(limpio);
-    window.scrollTo({ top: 0, behavior: "smooth" });
+    if (hojaRef.current) {
+      hojaRef.current.scrollIntoView({ behavior: "smooth", block: "start" });
+    } else {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
   };
 
   const cambiarCapitulo = (oaId: OaLeccionId) => {
@@ -385,45 +390,41 @@ export default function GuiaEstudioModulo({
   }
 
   return (
-    <div className="vx-editorial vx-libro-entorno" lang="es">
-      <header className="vx-libro-barra vx-libro-no-print">
-        <div className="vx-libro-barra-inner">
-          <div className="vx-libro-barra-izq">
-            {!embebidoEnAula && (
+    <div className={`vx-editorial vx-libro-entorno ${embebidoEnAula ? "vx-libro-embebido" : ""}`} lang="es">
+      {!embebidoEnAula && (
+        <header className="vx-libro-barra vx-libro-no-print">
+          <div className="vx-libro-barra-inner">
+            <div className="vx-libro-barra-izq">
               <button type="button" className="vx-libro-btn" onClick={() => { detenerVoz(); onVolverAula(); }}>
                 <ArrowLeft size={14} aria-hidden="true" />
                 Volver al Aula
               </button>
-            )}
-            <button
-              type="button"
-              className="vx-libro-btn"
-              aria-expanded={indiceAbierto}
-              onClick={() => setIndiceAbierto(true)}
-            >
-              <List size={14} aria-hidden="true" />
-              {embebidoEnAula ? `Páginas (${paginaIdx + 1} / ${paginas.length})` : "Índice"}
-            </button>
-            {!embebidoEnAula && (
+              <button
+                type="button"
+                className="vx-libro-btn"
+                aria-expanded={indiceAbierto}
+                onClick={() => setIndiceAbierto(true)}
+              >
+                <List size={14} aria-hidden="true" />
+                Índice
+              </button>
               <span className="vx-libro-miga hidden sm:inline">
                 {asignatura} · {curso}
               </span>
-            )}
-          </div>
+            </div>
 
-          <div className="vx-libro-barra-der">
-            <button
-              type="button"
-              className="vx-libro-btn"
-              aria-pressed={leyendo}
-              onClick={alternarLecturaVoz}
-              title="Escuchar esta página en voz alta"
-            >
-              {leyendo ? <VolumeX size={14} aria-hidden="true" /> : <Volume2 size={14} aria-hidden="true" />}
-              {leyendo ? "Detener voz" : "Escuchar"}
-            </button>
+            <div className="vx-libro-barra-der">
+              <button
+                type="button"
+                className="vx-libro-btn"
+                aria-pressed={leyendo}
+                onClick={alternarLecturaVoz}
+                title="Escuchar esta página en voz alta"
+              >
+                {leyendo ? <VolumeX size={14} aria-hidden="true" /> : <Volume2 size={14} aria-hidden="true" />}
+                {leyendo ? "Detener voz" : "Escuchar"}
+              </button>
 
-            {!embebidoEnAula && (
               <button
                 type="button"
                 className="vx-libro-btn"
@@ -432,18 +433,18 @@ export default function GuiaEstudioModulo({
               >
                 {escala === "normal" ? "A" : escala === "grande" ? "A+" : "A++"}
               </button>
-            )}
 
-            <button type="button" className="vx-libro-btn vx-libro-btn-primario" onClick={imprimirPdf}>
-              <Download size={14} aria-hidden="true" />
-              Guardar PDF
-            </button>
+              <button type="button" className="vx-libro-btn vx-libro-btn-primario" onClick={imprimirPdf}>
+                <Download size={14} aria-hidden="true" />
+                Guardar PDF
+              </button>
+            </div>
           </div>
-        </div>
-        <div className="vx-libro-progreso-track" aria-hidden="true">
-          <div className="vx-libro-progreso-fill" style={{ width: `${porcentaje}%` }} />
-        </div>
-      </header>
+          <div className="vx-libro-progreso-track" aria-hidden="true">
+            <div className="vx-libro-progreso-fill" style={{ width: `${porcentaje}%` }} />
+          </div>
+        </header>
+      )}
 
       {indiceAbierto && (
         <div
@@ -515,13 +516,30 @@ export default function GuiaEstudioModulo({
       )}
 
       <main className="vx-libro-escenario vx-libro-pantalla-activa">
-        <article className="vx-libro-hoja" data-escala={escala} aria-label={`Página ${pagina.numero} de ${total}`}>
+        <article ref={hojaRef} className="vx-libro-hoja" data-escala={escala} aria-label={`Página ${pagina.numero} de ${total}`}>
           <div className="vx-libro-cornisa">
             <span className="inline-flex items-center gap-1.5">
               <BookOpen size={13} aria-hidden="true" />
-              Instituto Barkley · {asignatura} {curso}
+              {asignatura} · {curso}
             </span>
-            <span className="vx-libro-cornisa-cap">{capituloEtiqueta}</span>
+            {embebidoEnAula ? (
+              <span className="vx-libro-acciones-sutiles vx-libro-no-print">
+                <button type="button" onClick={() => setIndiceAbierto(true)} title="Ver páginas del capítulo">
+                  <List size={13} aria-hidden="true" />
+                  Índice ({pagina.numero}/{total})
+                </button>
+                <button type="button" onClick={alternarLecturaVoz} title="Escuchar esta página">
+                  {leyendo ? <VolumeX size={13} aria-hidden="true" /> : <Volume2 size={13} aria-hidden="true" />}
+                  {leyendo ? "Detener" : "Escuchar"}
+                </button>
+                <button type="button" onClick={imprimirPdf} title="Guardar capítulo en PDF">
+                  <Download size={13} aria-hidden="true" />
+                  PDF
+                </button>
+              </span>
+            ) : (
+              <span className="vx-libro-cornisa-cap">{capituloEtiqueta}</span>
+            )}
           </div>
 
           <div className="vx-libro-cuerpo">{pagina.render()}</div>

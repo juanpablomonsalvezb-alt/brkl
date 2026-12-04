@@ -850,8 +850,9 @@ export default function VorticeAula() {
                   const siguienteEnModulo = posEnModulo >= 0 && posEnModulo + 1 < contenidosDelModulo.length
                     ? contenidosDelModulo[posEnModulo + 1]
                     : null;
+                  const modoLibroFoco = pasoSimple === "estudiar" && formatoEstudio === "libro";
                   return (
-                    <div className="vx-aula-cabecera">
+                    <div className={`vx-aula-cabecera ${modoLibroFoco ? "compacta" : ""}`}>
                       <div
                         style={{
                           display: "flex",
@@ -859,7 +860,7 @@ export default function VorticeAula() {
                           alignItems: "center",
                           justifyContent: "space-between",
                           gap: 10,
-                          marginBottom: 6,
+                          marginBottom: modoLibroFoco ? 0 : 6,
                         }}
                       >
                         <p className="vx-aula-kicker" style={{ margin: 0 }}>
@@ -870,17 +871,16 @@ export default function VorticeAula() {
                             type="button"
                             onClick={() => navegarAOa(siguienteEnModulo.oaId)}
                             style={{
-                              border: "1px solid var(--vx-line, #E6E0D6)",
-                              background: "var(--vx-surface, #F3EFE8)",
-                              color: "var(--vx-ink, #14171F)",
-                              padding: "4px 12px",
-                              borderRadius: 999,
-                              fontSize: 12,
+                              border: "none",
+                              background: "transparent",
+                              color: "var(--vx-muted, #525A6B)",
+                              padding: "2px 0",
+                              fontSize: 12.5,
                               fontWeight: 600,
                               cursor: "pointer",
                             }}
                           >
-                            Después verás: {siguienteEnModulo.titulo} →
+                            Siguiente: {siguienteEnModulo.titulo} →
                           </button>
                         ) : (
                           <span style={{ fontSize: 12, fontWeight: 600, color: "#B8531E" }}>
@@ -888,8 +888,12 @@ export default function VorticeAula() {
                           </span>
                         )}
                       </div>
-                      <h1 className="vx-aula-h1">{leccion.titulo}</h1>
-                      <p className="vx-aula-objetivo">{leccion.objetivo}</p>
+                      {!modoLibroFoco && (
+                        <>
+                          <h1 className="vx-aula-h1">{leccion.titulo}</h1>
+                          <p className="vx-aula-objetivo">{leccion.objetivo}</p>
+                        </>
+                      )}
                     </div>
                   );
                 })()}

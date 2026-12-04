@@ -714,3 +714,113 @@
 .vx-aula-shell[data-tema-lectura="noche"] th {
   background: #1E2B42;
 }
+
+/* ═══════════════════════════════════════════════════════════════════════════
+ * Modo Lectura Limpia (estilo Apple Books / Substack / Khan Academy):
+ * - Cero media página desperdiciada arriba.
+ * - Controles sutiles, cero ruido visual.
+ * - Barra de paginación fija abajo (sticky) para que el botón NUNCA salte.
+ * ═══════════════════════════════════════════════════════════════════════════ */
+
+.vx-aula-main {
+  padding: 14px 28px 88px;
+}
+
+.vx-aula-cabecera.compacta {
+  margin-bottom: 10px;
+}
+
+.vx-aula-stepper {
+  margin-bottom: 10px;
+  padding: 4px;
+}
+
+.vx-aula-step-btn {
+  height: 34px;
+  font-size: 13px;
+}
+
+.vx-aula-formatos {
+  gap: 6px;
+  margin-bottom: 12px;
+  padding-bottom: 10px;
+}
+
+.vx-aula-formato-btn {
+  height: 32px;
+  padding: 0 12px;
+  font-size: 12.5px;
+}
+
+.vx-libro-embebido {
+  min-height: auto !important;
+  background: transparent !important;
+}
+
+.vx-libro-embebido .vx-libro-escenario {
+  padding: 0 !important;
+  max-width: 100%;
+}
+
+.vx-libro-embebido .vx-libro-hoja {
+  scroll-margin-top: 70px;
+  padding: 28px clamp(22px, 4vw, 48px) 24px;
+  border-radius: 16px;
+  margin: 0;
+}
+
+.vx-libro-acciones-sutiles {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.vx-libro-acciones-sutiles button {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  background: transparent;
+  border: none;
+  padding: 2px 4px;
+  color: var(--vx-muted, #5A6273);
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: color 120ms ease;
+}
+
+.vx-libro-acciones-sutiles button:hover {
+  color: var(--vx-primary, #1A4B8C);
+}
+
+.vx-libro-embebido .vx-libro-pie {
+  position: sticky;
+  bottom: 14px;
+  z-index: 20;
+  margin-top: 24px;
+  padding: 10px 16px;
+  border-radius: 999px;
+  border: 1px solid var(--vx-line, #E6E0D6);
+  background: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 8px 24px rgba(20, 23, 31, 0.08);
+}
+
+.vx-aula-shell[data-tema-lectura="sepia"] .vx-libro-embebido .vx-libro-pie {
+  background: rgba(251, 245, 230, 0.95);
+  border-color: #DFD2B5;
+}
+
+.vx-aula-shell[data-tema-lectura="noche"] .vx-libro-embebido .vx-libro-pie {
+  background: rgba(24, 34, 53, 0.95);
+  border-color: #2E3D57;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+}
+
+.vx-aula-shell[data-tema-lectura="noche"] .vx-libro-acciones-sutiles button {
+  color: #C4CEDF;
+}
+
+.vx-aula-shell[data-tema-lectura="noche"] .vx-libro-acciones-sutiles button:hover {
+  color: #FFFFFF;
+}
