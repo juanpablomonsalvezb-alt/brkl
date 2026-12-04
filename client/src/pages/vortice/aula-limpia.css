@@ -824,3 +824,26 @@
 .vx-aula-shell[data-tema-lectura="noche"] .vx-libro-acciones-sutiles button:hover {
   color: #FFFFFF;
 }
+
+/* ── Modo Pantalla Completa del Libro Editorial (respeta Día, Sepia y Noche) ── */
+.vx-libro-fullscreen {
+  position: fixed !important;
+  inset: 0 !important;
+  z-index: 80 !important;
+  overflow-y: auto !important;
+  padding: 20px clamp(16px, 5vw, 64px) 40px !important;
+  background: var(--vx-bg, #FAF8F5) !important;
+}
+
+.vx-libro-fullscreen .vx-libro-escenario {
+  max-width: 900px !important;
+  margin: 0 auto !important;
+}
+
+.vx-aula-shell[data-tema-lectura="sepia"] .vx-libro-fullscreen {
+  background: #F4ECD8 !important;
+}
+
+.vx-aula-shell[data-tema-lectura="noche"] .vx-libro-fullscreen {
+  background: #111827 !important;
+}

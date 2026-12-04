@@ -3,7 +3,7 @@
 // y formatea automáticamente cualquier lección de cualquier curso con el mismo estándar libro:
 // párrafos justificados, índice colapsable, lectura en voz alta y exportación limpia a PDF.
 import { useEffect, useMemo, useRef, useState } from "react";
-import { ArrowLeft, ArrowRight, BookOpen, Download, List, Volume2, VolumeX, X } from "lucide-react";
+import { ArrowLeft, ArrowRight, BookOpen, Download, List, Maximize2, Minimize2, Volume2, VolumeX, X } from "lucide-react";
 import type { LeccionUniversalPiloto, OaLeccionId, PasoLeccion } from "@shared/aulaUniversal";
 import type { CapituloLibroJson } from "@shared/libroEditorial";
 import { ENRIQUECIMIENTO_MATEMATICA_M1, type EnriquecimientoGuiaOA } from "@/data/iabarkley/matematica-m1";
@@ -247,6 +247,7 @@ export default function GuiaEstudioModulo({
   const [paginaIdx, setPaginaIdx] = useState(0);
   const [escala, setEscala] = useState<EscalaLibro>("normal");
   const [indiceAbierto, setIndiceAbierto] = useState(false);
+  const [pantallaCompleta, setPantallaCompleta] = useState(false);
   const [leyendo, setLeyendo] = useState(false);
   const [capituloEditorial, setCapituloEditorial] = useState<CapituloLibroJson | null>(null);
   const [cargandoEditorial, setCargandoEditorial] = useState<boolean>(() => tieneCapituloEditorial(oaActualId));
@@ -343,11 +344,34 @@ export default function GuiaEstudioModulo({
       if (e.target instanceof HTMLInputElement || e.target instanceof HTMLTextAreaElement) return;
       if (e.key === "ArrowRight" && paginaSeguraIdx < total - 1) irAPagina(paginaSeguraIdx + 1);
       if (e.key === "ArrowLeft" && paginaSeguraIdx > 0) irAPagina(paginaSeguraIdx - 1);
-      if (e.key === "Escape") setIndiceAbierto(false);
+      if (e.key === "Escape") {
+        setIndiceAbierto(false);
+        setPantallaCompleta(false);
+      }
+    };
+    const onFsChange = () => {
+      if (!document.fullscreenElement) setPantallaCompleta(false);
     };
     window.addEventListener("keydown", onKey);
-    return () => window.removeEventListener("keydown", onKey);
+    document.addEventListener("fullscreenchange", onFsChange);
+    return () => {
+      window.removeEventListener("keydown", onKey);
+      document.removeEventListener("fullscreenchange", onFsChange);
+    };
   }, [paginaSeguraIdx, total]);
+
+  const alternarPantallaCompleta = () => {
+    const siguiente = !pantallaCompleta;
+    setPantallaCompleta(siguiente);
+    if (typeof document === "undefined") return;
+    if (siguiente) {
+      document.documentElement.requestFullscreen?.().catch(() => {
+        // fallback visual CSS activo aunque el navegador bloquee fullscreen nativo
+      });
+    } else if (document.fullscreenElement) {
+      document.exitFullscreen?.().catch(() => {});
+    }
+  };
 
   const alternarLecturaVoz = () => {
     if (!pagina || typeof window === "undefined" || !("speechSynthesis" in window)) return;
@@ -390,7 +414,10 @@ export default function GuiaEstudioModulo({
   }
 
   return (
-    <div className={`vx-editorial vx-libro-entorno ${embebidoEnAula ? "vx-libro-embebido" : ""}`} lang="es">
+    <div
+      className={`vx-editorial vx-libro-entorno ${embebidoEnAula ? "vx-libro-embebido" : ""} ${pantallaCompleta ? "vx-libro-fullscreen" : ""}`}
+      lang="es"
+    >
       {!embebidoEnAula && (
         <header className="vx-libro-barra vx-libro-no-print">
           <div className="vx-libro-barra-inner">
@@ -535,6 +562,14 @@ export default function GuiaEstudioModulo({
                 <button type="button" onClick={imprimirPdf} title="Guardar capítulo en PDF">
                   <Download size={13} aria-hidden="true" />
                   PDF
+                </button>
+                <button
+                  type="button"
+                  onClick={alternarPantallaCompleta}
+                  title={pantallaCompleta ? "Salir de pantalla completa" : "Ver en pantalla completa"}
+                >
+                  {pantallaCompleta ? <Minimize2 size={13} aria-hidden="true" /> : <Maximize2 size={13} aria-hidden="true" />}
+                  {pantallaCompleta ? "Salir" : "Pantalla completa"}
                 </button>
               </span>
             ) : (
