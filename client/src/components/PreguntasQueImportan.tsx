@@ -10,12 +10,12 @@ import { useRef, useState } from "react";
 import { motion, AnimatePresence, useReducedMotion } from "framer-motion";
 import { ArrowUpRight, ArrowDown, Plus, Minus } from "lucide-react";
 
-const NOCHE = "#101B2B";
-const MARFIL = "#F8F5ED";
-const LIMA = "#D6F36A";
-const SALVIA = "#52634D";
-const AZUL = "#24364A";
-const AZUL_2 = "#30445A";
+const NOCHE = "#00264d";
+const MARFIL = "#f4f6f9";
+const LIMA = "#FFC548";
+const SALVIA = "#9a6f12";
+const AZUL = "#003366";
+const AZUL_2 = "#0b4585";
 const FONT = "'Instrument Sans', system-ui, sans-serif";
 
 type Pregunta = {
@@ -133,7 +133,7 @@ export default function PreguntasQueImportan() {
       id="preguntas"
       aria-labelledby="preguntas-titulo"
       className="pqi"
-      style={{ background: NOCHE, color: MARFIL, fontFamily: FONT, padding: "clamp(64px,9vw,112px) 24px", position: "relative", overflow: "hidden" }}
+      style={{ background: NOCHE, color: MARFIL, fontFamily: FONT, padding: "clamp(72px,9vw,112px) 24px", position: "relative", overflow: "hidden" }}
     >
       <style>{`
         .pqi :focus-visible { outline: 3px solid ${LIMA}; outline-offset: 3px; }
@@ -160,10 +160,10 @@ export default function PreguntasQueImportan() {
       <div style={{ maxWidth: 1180, margin: "0 auto", position: "relative" }}>
         {/* A. Entrada */}
         <header style={{ maxWidth: 760, marginBottom: "clamp(40px,6vw,64px)" }}>
-          <p style={{ fontSize: 12.5, fontWeight: 700, letterSpacing: "0.14em", color: LIMA, margin: "0 0 18px" }}>
+          <p style={{ fontSize: 13, fontWeight: 700, letterSpacing: "0.14em", color: LIMA, margin: "0 0 18px" }}>
             UNA CONVERSACIÓN SOBRE APRENDER
           </p>
-          <h2 id="preguntas-titulo" style={{ fontSize: "clamp(40px,7vw,84px)", fontWeight: 800, lineHeight: 1, letterSpacing: "-0.03em", margin: "0 0 24px" }}>
+          <h2 id="preguntas-titulo" style={{ fontFamily: "'Newsreader', Georgia, serif", fontSize: "clamp(32px, 4.2vw, 52px)", fontWeight: 600, lineHeight: 1.08, letterSpacing: "-0.01em", color: "#fff", margin: "0 0 24px" }}>
             Las preguntas{" "}
             <span style={{ position: "relative", display: "inline-block" }}>
               que importan
@@ -178,7 +178,7 @@ export default function PreguntasQueImportan() {
             </span>
             .
           </h2>
-          <p style={{ fontSize: "clamp(16px,1.6vw,19px)", lineHeight: 1.65, color: "#C9CFD8", margin: "0 0 30px", maxWidth: 620 }}>
+          <p style={{ fontSize: "clamp(16px,1.6vw,19px)", lineHeight: 1.6, color: "rgba(255,255,255,.78)", margin: "0 0 30px", maxWidth: 620 }}>
             A veces, para imaginar una educación diferente, primero hay que hacer mejores preguntas. Explora ocho ideas
             sobre el tiempo, la comprensión, la autonomía y el sentido de aprender.
           </p>
@@ -199,7 +199,7 @@ export default function PreguntasQueImportan() {
               role="region"
               aria-live="polite"
               aria-label={`Pregunta ${num(activa)}`}
-              style={{ background: MARFIL, color: NOCHE, borderRadius: 24, padding: "clamp(28px,4vw,48px)", boxShadow: "0 30px 80px rgba(0,0,0,0.35)" }}
+              style={{ background: MARFIL, color: NOCHE, borderRadius: 16, padding: "clamp(28px,4vw,48px)", boxShadow: "0 30px 80px rgba(0,0,0,0.35)" }}
             >
               <AnimatePresence mode="wait">
                 <motion.div key={activa} {...fade} transition={{ duration: 0.28 }}>
@@ -246,7 +246,7 @@ export default function PreguntasQueImportan() {
                 </motion.div>
               </AnimatePresence>
             </div>
-            <p aria-live="polite" style={{ fontSize: 13, color: "#9AA6B5", margin: "14px 4px 0" }}>
+            <p aria-live="polite" style={{ fontSize: 14, color: "rgba(255,255,255,.7)", margin: "14px 4px 0" }}>
               Exploraste {vistas.size} de {PREGUNTAS.length}
             </p>
           </div>
@@ -268,12 +268,12 @@ export default function PreguntasQueImportan() {
                         textAlign: "left", width: "100%", height: "100%", cursor: "pointer", fontFamily: FONT,
                         // Seleccionada: fondo lima con texto oscuro, para que destaque sobre el fondo noche.
                         background: sel ? LIMA : AZUL, color: sel ? NOCHE : MARFIL,
-                        border: `1.5px solid ${sel ? LIMA : "rgba(248,245,237,0.08)"}`,
-                        boxShadow: sel ? "0 14px 36px rgba(214,243,106,0.25)" : "none",
-                        borderRadius: 18, padding: "18px 20px", display: "flex", flexDirection: "column", gap: 8,
+                        border: `1.5px solid ${sel ? LIMA : "rgba(255,255,255,0.08)"}`,
+                        boxShadow: sel ? "0 14px 36px rgba(255,197,72,0.25)" : "none",
+                        borderRadius: 16, padding: "18px 20px", display: "flex", flexDirection: "column", gap: 8,
                       }}
                     >
-                      <span style={{ display: "flex", alignItems: "center", flexWrap: "wrap", columnGap: 10, rowGap: 2, fontSize: 12, fontWeight: 700, letterSpacing: "0.1em", textTransform: "uppercase", color: sel ? SALVIA : "#9AA6B5" }}>
+                      <span style={{ display: "flex", alignItems: "center", flexWrap: "wrap", columnGap: 10, rowGap: 2, fontSize: 12.5, fontWeight: 700, letterSpacing: "0.1em", textTransform: "uppercase", color: sel ? NOCHE : "rgba(255,255,255,.7)" }}>
                         <span style={{ display: "inline-flex", alignItems: "center", gap: 8 }}>
                           {num(i)}
                           <span aria-hidden="true" style={{ width: 6, height: 6, borderRadius: 999, background: sel ? NOCHE : vistas.has(i) ? LIMA : "transparent", border: `1px solid ${sel ? NOCHE : LIMA}` }} />
@@ -290,12 +290,12 @@ export default function PreguntasQueImportan() {
         </div>
 
         {/* E. Cierre */}
-        <div style={{ marginTop: "clamp(56px,8vw,88px)", paddingTop: 40, borderTop: "1px solid rgba(248,245,237,0.12)", display: "flex", flexWrap: "wrap", alignItems: "center", justifyContent: "space-between", gap: 28 }}>
+        <div style={{ marginTop: "clamp(56px,8vw,88px)", paddingTop: 40, borderTop: "1px solid rgba(255,255,255,0.12)", display: "flex", flexWrap: "wrap", alignItems: "center", justifyContent: "space-between", gap: 28 }}>
           <div style={{ maxWidth: 620 }}>
             <p style={{ fontSize: "clamp(24px,3vw,34px)", fontWeight: 700, lineHeight: 1.2, letterSpacing: "-0.015em", margin: "0 0 10px" }}>
               Una buena pregunta puede abrir otra forma de aprender.
             </p>
-            <p style={{ fontSize: 16, lineHeight: 1.65, color: "#C9CFD8", margin: 0 }}>
+            <p style={{ fontSize: 16, lineHeight: 1.6, color: "rgba(255,255,255,.78)", margin: 0 }}>
               Conoce el modelo de Barkley Instituto y descubre cómo se organiza una experiencia educativa 100 % asincrónica.
             </p>
           </div>
@@ -303,7 +303,7 @@ export default function PreguntasQueImportan() {
             <a href="/tour-plataforma" style={{ display: "inline-flex", alignItems: "center", gap: 8, background: LIMA, color: NOCHE, textDecoration: "none", fontWeight: 700, fontSize: 15, borderRadius: 999, padding: "15px 26px" }}>
               Conoce cómo funciona Barkley <ArrowUpRight size={16} />
             </a>
-            <a href="/#metodo" style={{ display: "inline-flex", alignItems: "center", gap: 8, color: MARFIL, textDecoration: "none", fontWeight: 600, fontSize: 15, borderRadius: 999, padding: "14px 24px", border: `1.5px solid rgba(248,245,237,0.35)` }}>
+            <a href="/#metodo" style={{ display: "inline-flex", alignItems: "center", gap: 8, color: MARFIL, textDecoration: "none", fontWeight: 600, fontSize: 15, borderRadius: 999, padding: "14px 24px", border: `1.5px solid rgba(255,255,255,0.4)` }}>
               Explora nuestros niveles
             </a>
           </div>
