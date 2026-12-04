@@ -107,15 +107,16 @@ export default function SalesChatbot() {
             initial={{ scale: 0, opacity: 0 }}
             animate={{ scale: 1, opacity: 1 }}
             exit={{ scale: 0, opacity: 0 }}
-            className="bk-chat-burbuja fixed right-6 bottom-6 z-50"
+            className="bk-chat-burbuja fixed right-6 z-50"
+            style={{ bottom: "calc(1.5rem + env(safe-area-inset-bottom, 0px))" }}
           >
             <Button
               onClick={() => setIsOpen(true)}
               aria-label="Abrir chat con Barkley"
-              className="h-16 w-16 rounded-full shadow-2xl hover:scale-110 transition-transform duration-300"
-              style={{ background: NAVY, border: `2px solid ${GOLD}` }}
+              className="h-12 w-12 rounded-full"
+              style={{ background: NAVY, border: `2px solid ${GOLD}`, boxShadow: "0 4px 14px rgba(0,51,102,0.35)" }}
             >
-              <MessageCircle className="w-7 h-7 text-white" />
+              <MessageCircle className="w-5 h-5 text-white" />
             </Button>
           </motion.div>
         )}

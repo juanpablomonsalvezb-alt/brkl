@@ -223,3 +223,22 @@
 html[data-cta-bar] .bk-chat-burbuja {
   display: none;
 }
+
+/* Landing: foco visible común, tarjetas clicables y flotantes (prefijo bk-) */
+.bk-landing a:focus-visible,
+.bk-landing button:focus-visible,
+.bk-landing [role="tab"]:focus-visible {
+  outline: 3px solid #FFC548;
+  outline-offset: 3px;
+}
+.bk-card-link {
+  transition: transform 180ms ease, box-shadow 180ms ease;
+}
+.bk-card-link:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 1px 2px rgba(0, 38, 77, 0.05), 0 12px 32px rgba(0, 38, 77, 0.1) !important;
+}
+@media (prefers-reduced-motion: reduce) {
+  .bk-card-link { transition: none; }
+  .bk-card-link:hover { transform: none; }
+}

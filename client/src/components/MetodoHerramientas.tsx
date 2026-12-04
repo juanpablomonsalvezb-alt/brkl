@@ -11,7 +11,7 @@ type Herramienta = {
   href: string;
 };
 
-const INK = "#10231f";
+const INK = "#003366";
 const SANS = "'Instrument Sans', system-ui, sans-serif";
 
 function useLoop() {
@@ -37,7 +37,7 @@ function EscenaVortice({ color }: { color: string }) {
       ))}
 
       <rect x="132" y="108" width="256" height="190" rx="14" fill="#fff" />
-      <path d="M132 122a14 14 0 0 1 14-14h228a14 14 0 0 1 14 14v18H132z" fill="#16352f" />
+      <path d="M132 122a14 14 0 0 1 14-14h228a14 14 0 0 1 14 14v18H132z" fill="#00264d" />
       <circle cx="150" cy="124" r="3.4" fill="#f5bf52" /><circle cx="162" cy="124" r="3.4" fill="#e76e83" /><circle cx="174" cy="124" r="3.4" fill="#3ec9a0" />
       <rect x="146" y="152" width="62" height="132" rx="8" fill="#eef4fb" />
       {[0, 1, 2, 3].map((i) => (
@@ -61,14 +61,14 @@ function EscenaVortice({ color }: { color: string }) {
         <rect x="360" y="70" width="112" height="44" rx="12" fill="#fff" />
         <circle cx="381" cy="92" r="11" fill={color} fillOpacity="0.18" />
         <path d="M375.5 92.5l4 4 7-8" stroke={color} strokeWidth="2.6" fill="none" strokeLinecap="round" strokeLinejoin="round" />
-        <rect x="398" y="83" width="56" height="6" rx="3" fill="#16352f" />
+        <rect x="398" y="83" width="56" height="6" rx="3" fill="#00264d" />
         <rect x="398" y="95" width="38" height="5" rx="2.5" fill="#b6c4cf" />
       </motion.g>
       <motion.g animate={{ y: [0, 8, 0] }} transition={loop(5, 0.8)}>
         <rect x="52" y="260" width="104" height="42" rx="12" fill="#fff" />
         <circle cx="72" cy="281" r="10" fill="none" stroke="#e1e9f1" strokeWidth="4" />
         <motion.circle cx="72" cy="281" r="10" fill="none" stroke={color} strokeWidth="4" strokeLinecap="round" pathLength={1} strokeDasharray="1" strokeDashoffset={0.35} style={{ rotate: -90, transformOrigin: "72px 281px" }} />
-        <rect x="90" y="270" width="52" height="6" rx="3" fill="#16352f" />
+        <rect x="90" y="270" width="52" height="6" rx="3" fill="#00264d" />
         <rect x="90" y="283" width="34" height="5" rx="2.5" fill="#b6c4cf" />
       </motion.g>
     </g>
@@ -251,21 +251,21 @@ export function MetodoHerramientas({ herramientas }: { herramientas: Herramienta
           const on = i === activa;
           return (
             <motion.div key={x.id} layout={!reduce}
-              style={{ position: "relative", background: on ? "#fff" : "rgba(255,255,255,.55)", border: `1px solid ${on ? x.color : "#d6e5dd"}`, borderRadius: 14, overflow: "hidden", boxShadow: on ? "0 14px 36px rgba(16,35,31,.10)" : "none", transition: "background .25s, box-shadow .25s, border-color .25s" }}>
+              style={{ position: "relative", background: on ? "#fff" : "rgba(255,255,255,.55)", border: `1px solid ${on ? x.color : "#e3e8ef"}`, borderRadius: 16, overflow: "hidden", boxShadow: on ? "0 14px 36px rgba(0,38,77,.10)" : "none", transition: "background .25s, box-shadow .25s, border-color .25s" }}>
               <button type="button" role="tab" aria-selected={on} aria-controls="escenario-herramienta" onClick={() => setActiva(i)}
                 style={{ all: "unset", boxSizing: "border-box", cursor: "pointer", display: "flex", alignItems: "center", gap: 14, width: "100%", padding: "16px 20px" }}>
                 <span aria-hidden="true" style={{ width: 12, height: 12, borderRadius: 99, background: x.color, boxShadow: on ? `0 0 0 6px ${x.color}26` : "none", transition: "box-shadow .25s", flexShrink: 0 }} />
                 <span style={{ display: "flex", flexDirection: "column", gap: 2, minWidth: 0 }}>
-                  <span style={{ fontFamily: "Georgia, 'Times New Roman', serif", fontSize: 24, lineHeight: 1.1, color: INK }}>{x.name}</span>
-                  <span style={{ fontSize: 13, fontWeight: 700, color: on ? x.color : "#60766f" }}>{x.role}</span>
+                  <span style={{ fontFamily: SANS, fontSize: 20, fontWeight: 700, lineHeight: 1.2, color: INK }}>{x.name}</span>
+                  <span style={{ fontSize: 14, fontWeight: 700, color: on ? "#3a4656" : "#4b5b70" }}>{x.role}</span>
                 </span>
               </button>
               <AnimatePresence initial={false}>
                 {on && (
                   <motion.div initial={reduce ? false : { height: 0, opacity: 0 }} animate={{ height: "auto", opacity: 1 }} exit={reduce ? undefined : { height: 0, opacity: 0 }} transition={{ duration: 0.3 }} style={{ overflow: "hidden" }}>
                     <div style={{ padding: "0 20px 20px 46px" }}>
-                      <p style={{ margin: "0 0 14px", color: "#405951", fontSize: 15.5, lineHeight: 1.65 }}>{x.text}</p>
-                      <a href={x.href} style={{ display: "inline-flex", alignItems: "center", gap: 6, color: INK, fontSize: 13.5, fontWeight: 700, textDecoration: "none", borderBottom: `2px solid ${x.color}`, paddingBottom: 2 }}>
+                      <p style={{ margin: "0 0 14px", color: "#3a4656", fontSize: 16, lineHeight: 1.6 }}>{x.text}</p>
+                      <a href={x.href} style={{ display: "inline-flex", alignItems: "center", gap: 6, color: INK, fontSize: 14.5, fontWeight: 700, textDecoration: "none", borderBottom: `2px solid ${x.color}`, paddingBottom: 2 }}>
                         Conocer más <ArrowUpRight aria-hidden="true" style={{ width: 15, height: 15 }} />
                       </a>
                     </div>
@@ -281,7 +281,7 @@ export function MetodoHerramientas({ herramientas }: { herramientas: Herramienta
         })}
       </div>
 
-      <div id="escenario-herramienta" role="tabpanel" style={{ order: 1, position: "relative", width: "100%", minWidth: 0, aspectRatio: "4 / 3", borderRadius: 22, overflow: "hidden", background: `radial-gradient(120% 90% at 50% 0%, ${h.color}55 0%, transparent 62%), linear-gradient(160deg, #15332d, ${INK})`, transition: "background .5s" }}>
+      <div id="escenario-herramienta" role="tabpanel" style={{ order: 1, position: "relative", width: "100%", minWidth: 0, aspectRatio: "4 / 3", borderRadius: 16, overflow: "hidden", background: `radial-gradient(120% 90% at 50% 0%, ${h.color}55 0%, transparent 62%), linear-gradient(160deg, #003366, #00264d)`, transition: "background .5s" }}>
         <div aria-hidden="true" style={{ position: "absolute", inset: 0, backgroundImage: "radial-gradient(rgba(255,255,255,.12) 1px, transparent 1px)", backgroundSize: "22px 22px", opacity: 0.6 }} />
         <AnimatePresence mode="wait">
           <motion.div key={h.id} initial={reduce ? false : { opacity: 0, scale: 0.96, y: 10 }} animate={{ opacity: 1, scale: 1, y: 0 }} exit={reduce ? undefined : { opacity: 0, scale: 1.03 }} transition={{ duration: 0.4 }} style={{ position: "absolute", inset: 0, padding: "clamp(8px,2vw,18px)" }}>

@@ -21,55 +21,55 @@ const SERVICIOS = [
 /* Bloque comercial: precio (área A) y servicios incluidos (área B).
    El calendario mar–oct muestra que se pagan siete cuotas y que octubre va incluido. */
 const CSS = `
-.bv { --azul:#003366; --oro:#ffc548; --papel:#eef3f9; --linea:#d8e1ec; --tinta:#46566b;
-  background: var(--papel); padding: clamp(40px,5vw,72px) 20px; scroll-margin-top: 8px; }
+.bv { --azul:#003366; --oro:#ffc548; --papel:#f4f6f9; --linea:#e3e8ef; --tinta:#3a4656;
+  background: var(--papel); padding: clamp(72px,9vw,112px) 24px; scroll-margin-top: 8px; }
 .bv *, .bv *::before { box-sizing: border-box; }
-.bv-marco { max-width: 1280px; margin: 0 auto; display: grid; grid-template-columns: minmax(0,460px) minmax(0,1fr); gap: 24px; align-items: stretch; }
-.bv-serif { font-family: 'Newsreader', Georgia, serif; font-weight: 500; letter-spacing: -0.02em; font-variant-numeric: tabular-nums lining-nums; }
+.bv-marco { max-width: 1180px; margin: 0 auto; display: grid; grid-template-columns: minmax(0,460px) minmax(0,1fr); gap: 24px; align-items: stretch; }
+.bv-serif { font-family: 'Newsreader', Georgia, serif; font-weight: 600; letter-spacing: -0.02em; font-variant-numeric: tabular-nums lining-nums; }
 :where(.bv) :where(p, h2, h3, h4, ul) { margin: 0; padding: 0; }
 .bv .bv-octubre h3, .bv .bv-anual h3, .bv .bv-lista h4 { font-family: 'Instrument Sans', system-ui, sans-serif; }
-.bv-precio { background: var(--azul); color: #fff; border-radius: 20px; padding: clamp(24px,3vw,36px); display: flex; flex-direction: column; }
+.bv-precio { background: var(--azul); color: #fff; border-radius: 16px; padding: clamp(24px,3vw,36px); display: flex; flex-direction: column; }
 .bv-precio h2 { font-size: clamp(27px,2.88vw,34.2px); line-height: 1.08; color: #fff; text-wrap: balance; }
-.bv-sub { margin-top: 10px; font-size: 13.95px; line-height: 1.5; color: #c9d8ea; }
-.bv-rotulo { margin-top: 20px; font-size: 12.6px; color: #c9d8ea; }
+.bv-sub { margin-top: 10px; font-size: 15px; line-height: 1.6; color: rgba(255,255,255,.78); }
+.bv-rotulo { margin-top: 20px; font-size: 13.5px; color: rgba(255,255,255,.78); }
 .bv-total { font-size: clamp(50.4px,5.4vw,68.4px); line-height: 1; margin-top: 4px; }
 .bv-cuotas { margin-top: 14px; font-size: 18.9px; font-weight: 700; }
-.bv-periodo { font-size: 13.05px; color: #c9d8ea; margin-top: 2px; }
+.bv-periodo { font-size: 14px; color: rgba(255,255,255,.78); margin-top: 2px; }
 .bv-meses { list-style: none; display: grid; grid-template-columns: repeat(7,minmax(0,1fr)) minmax(0,1.55fr); gap: 4px; margin-top: 16px; }
-.bv-meses li { border: 1px solid rgba(255,255,255,.28); border-radius: 8px; padding: 8px 0; line-height: 1.3; text-align: center; display: grid; gap: 2px; font-size: 11.7px; font-weight: 600; }
-.bv-meses li span { font-size: 11px; font-weight: 400; color: #c9d8ea; }
+.bv-meses li { border: 1px solid rgba(255,255,255,.28); border-radius: 8px; padding: 8px 0; line-height: 1.3; text-align: center; display: grid; gap: 2px; font-size: 12.5px; font-weight: 600; }
+.bv-meses li span { font-size: 12px; font-weight: 400; color: rgba(255,255,255,.78); }
 .bv-meses li.oct { background: var(--oro); border-color: var(--oro); color: var(--azul); }
 .bv-meses li.oct span { color: var(--azul); font-weight: 700; }
 .bv-octubre { margin-top: 12px; background: var(--oro); color: var(--azul); border-radius: 12px; padding: 16px 18px; display: flex; gap: 14px; align-items: flex-start; }
 .bv-octubre svg { flex-shrink: 0; margin-top: 2px; }
 .bv-octubre h3 { font-size: 19.8px; font-weight: 800; letter-spacing: .01em; color: var(--azul); line-height: 1.2; }
-.bv-octubre p { font-size: 13.05px; line-height: 1.45; margin-top: 4px; font-weight: 500; }
+.bv-octubre p { font-size: 14px; line-height: 1.5; margin-top: 4px; font-weight: 500; }
 .bv-anual { margin-top: 18px; padding-top: 16px; border-top: 1px solid rgba(255,255,255,.22); }
-.bv-anual h3 { font-size: 12.6px; font-weight: 400; color: #c9d8ea; }
+.bv-anual h3 { font-size: 13.5px; font-weight: 400; color: rgba(255,255,255,.78); }
 .bv-anual-monto { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 12px; margin-top: 2px; }
 .bv-anual-monto strong { font-size: 36px; font-weight: 500; }
-.bv-anual-monto span { font-size: 12.6px; font-weight: 700; color: var(--oro); }
-.bv-anual p { font-size: 13.05px; }
+.bv-anual-monto span { font-size: 13.5px; font-weight: 700; color: var(--oro); }
+.bv-anual p { font-size: 14px; }
 .bv-matricula { margin-top: 16px; border: 1.5px dashed rgba(255,197,72,.7); border-radius: 12px; padding: 12px 16px; }
 .bv-matricula strong { display: block; font-size: 14.4px; color: var(--oro); letter-spacing: .02em; }
-.bv-matricula span { display: block; margin-top: 4px; font-size: 12.15px; line-height: 1.45; color: #dbe6f3; }
-.bv-cta { display: block; text-align: center; background: var(--oro); color: var(--azul); font-weight: 700; font-size: 14.4px; text-decoration: none; border-radius: 999px; padding: 16px; }
+.bv-matricula span { display: block; margin-top: 4px; font-size: 13.5px; line-height: 1.5; color: rgba(255,255,255,.85); }
+.bv-cta { display: block; text-align: center; background: var(--oro); color: var(--azul); font-weight: 700; font-size: 16px; text-decoration: none; border-radius: 999px; padding: 16px; }
 .bv-cta-caja { margin-top: auto; padding-top: 18px; }
 .bv-cta:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
-.bv-tablero { background: #fff; border: 1px solid var(--linea); border-radius: 20px; overflow: hidden; display: flex; flex-direction: column; }
+.bv-tablero { background: #fff; border: 1px solid var(--linea); border-radius: 16px; box-shadow: 0 1px 2px rgba(0,38,77,.04), 0 8px 24px rgba(0,38,77,.06); overflow: hidden; display: flex; flex-direction: column; }
 .bv-tablero > h3 { font-size: clamp(21.6px,2.16vw,27px); color: var(--azul); padding: 28px 26px 22px; border-bottom: 1px solid var(--linea); line-height: 1.15; }
 .bv-lista { list-style: none; flex: 1; display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); grid-auto-rows: 1fr; }
 .bv-lista li { display: flex; flex-direction: column; padding: 30px 22px 24px; border-right: 1px solid var(--linea); border-bottom: 1px solid var(--linea); margin: 0 -1px -1px 0; }
 .bv-icono { align-self: flex-start; display: inline-flex; width: 46px; height: 46px; border-radius: 12px; background: var(--papel); color: var(--azul); align-items: center; justify-content: center; }
-.bv-lista h4 { margin: 14px 0 2px; font-size: 16.2px; font-weight: 700; color: var(--azul); line-height: 1.2; }
-.bv-que { font-size: 12.15px; font-weight: 600; color: #8a5a00; line-height: 1.35; }
-.bv-detalle { margin-top: 10px; font-size: 13.95px; line-height: 1.5; color: var(--tinta); }
+.bv-lista h4 { margin: 14px 0 2px; font-size: 18px; font-weight: 700; color: var(--azul); line-height: 1.2; }
+.bv-que { font-size: 13.5px; font-weight: 600; color: #9a6f12; line-height: 1.4; }
+.bv-detalle { margin-top: 10px; font-size: 14.5px; line-height: 1.6; color: var(--tinta); }
 @media (max-width: 1099px) {
   .bv-marco { grid-template-columns: minmax(0,1fr); max-width: 760px; }
   .bv-lista { grid-template-columns: repeat(2,minmax(0,1fr)); }
 }
 @media (max-width: 600px) {
-  .bv { padding: 24px 10px 40px; }
+  .bv { padding: 56px 16px; }
   .bv-precio { padding: 24px 18px; }
   .bv-meses { grid-template-columns: repeat(4,minmax(0,1fr)); }
   .bv-lista { grid-template-columns: minmax(0,1fr); grid-auto-rows: auto; }

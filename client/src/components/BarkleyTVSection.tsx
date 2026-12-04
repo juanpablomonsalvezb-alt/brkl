@@ -96,12 +96,12 @@ export default function BarkleyTVSection() {
   const PLAYER_HEIGHT = "calc(min(340px, 88vw) * 16 / 9)";
 
   return (
-    <section id="barkley-tv" style={{ background: "#0a0e14", padding: "72px 24px" }}>
-      <div style={{ maxWidth: 1040, margin: "0 auto", textAlign: "center" }}>
+    <section id="barkley-tv" style={{ background: "#00264d", padding: "clamp(72px, 9vw, 112px) 24px" }}>
+      <div style={{ maxWidth: 1180, margin: "0 auto", textAlign: "center" }}>
         <Reveal>
-          <p style={{ fontSize: 13, fontWeight: 700, color: GOLD, textTransform: "uppercase", letterSpacing: "0.1em", margin: "0 0 10px" }}>Barkley TV</p>
-          <h2 style={{ fontSize: "clamp(30px,4.6vw,48px)", fontWeight: 700, lineHeight: 1.15, color: "#fff", margin: "0 0 14px" }}>Todo sobre Barkley, sin pausa.</h2>
-          <p style={{ fontSize: 15.5, color: "rgba(255,255,255,0.7)", maxWidth: 560, margin: "0 auto 32px" }}>
+          <p style={{ fontSize: 13, fontWeight: 700, color: GOLD, textTransform: "uppercase", letterSpacing: "0.14em", margin: "0 0 10px" }}>Barkley TV</p>
+          <h2 style={{ fontFamily: "'Newsreader', Georgia, serif", fontSize: "clamp(32px, 4.2vw, 52px)", fontWeight: 600, lineHeight: 1.08, letterSpacing: "-0.01em", color: "#fff", margin: "0 0 14px" }}>Todo sobre Barkley, sin pausa.</h2>
+          <p style={{ fontSize: 16, lineHeight: 1.6, color: "rgba(255,255,255,0.78)", maxWidth: 560, margin: "0 auto 32px" }}>
             Umbral™, Brújula™, el Programa Adaptativo y más. Elige un video de la lista o déjalo corriendo solo.
           </p>
         </Reveal>
@@ -113,7 +113,7 @@ export default function BarkleyTVSection() {
               <div style={{
                 position: "absolute", inset: "-14px",
                 borderRadius: 44,
-                background: "linear-gradient(155deg, #0e1a2e, #060a12)",
+                background: "linear-gradient(155deg, #003366, #00264d)",
                 boxShadow: `0 0 0 1px rgba(255,197,72,0.25), 0 30px 70px rgba(0,0,0,0.6)`,
               }} />
               <div style={{
@@ -154,7 +154,7 @@ export default function BarkleyTVSection() {
                       }}
                     >
                       <span style={{ flexShrink: 0, width: 8, height: 8, borderRadius: "50%", background: active ? GOLD : "rgba(255,255,255,0.25)" }} />
-                      <span style={{ fontSize: 13.5, fontWeight: active ? 700 : 500, color: active ? GOLD : "rgba(255,255,255,0.75)", lineHeight: 1.4 }}>{v.title}</span>
+                      <span style={{ fontSize: 14.5, fontWeight: active ? 700 : 500, color: active ? GOLD : "rgba(255,255,255,0.78)", lineHeight: 1.4 }}>{v.title}</span>
                     </button>
                   );
                 })}
@@ -172,7 +172,7 @@ export default function BarkleyTVSection() {
               >
                 <ArrowDown style={{ width: 16, height: 16, color: GOLD }} />
               </button>
-              <div style={{ position: "absolute", bottom: 0, left: 0, right: 0, height: 40, borderRadius: "0 0 16px 16px", background: "linear-gradient(to top, #0a0e14, rgba(10,14,20,0))", pointerEvents: "none" }} />
+              <div style={{ position: "absolute", bottom: 0, left: 0, right: 0, height: 40, borderRadius: "0 0 16px 16px", background: "linear-gradient(to top, #00264d, rgba(0,38,77,0))", pointerEvents: "none" }} />
             </div>
           </div>
         </Reveal>
@@ -189,7 +189,7 @@ export default function BarkleyTVSection() {
               Ver este Short en YouTube →
             </a>
           </div>
-          <p style={{ fontSize: 13, color: "rgba(255,255,255,0.5)", margin: "12px 0 0" }}>{BARKLEY_TV_VIDEOS.length} Shorts sobre cómo aprender distinto — y siguen llegando.</p>
+          <p style={{ fontSize: 14, color: "rgba(255,255,255,0.7)", margin: "12px 0 0" }}>{BARKLEY_TV_VIDEOS.length} Shorts sobre cómo aprender distinto — y siguen llegando.</p>
         </Reveal>
       </div>
     </section>
