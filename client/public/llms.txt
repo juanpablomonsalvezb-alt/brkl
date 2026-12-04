@@ -200,6 +200,7 @@ Barkley prepara para rendirlos; no los administra ni entrega la certificación.
 
 ## Mallas Curriculares 2027 (1° Básico a 4° Medio)
 
+- [Informe Técnico en Zenodo (DOI 10.5281/zenodo.24825549)](https://doi.org/10.5281/zenodo.24825549): análisis curricular oficial de Exámenes Libres MINEDUC (406 contenidos de 1.º Básico a 4.º Medio) y Aprendizaje por Dominio 70 %.
 - [Mallas Curriculares Interactivas 2027](https://www.barkleyinstituto.cl/mallas): planificación anual completa por curso, asignatura y módulo, alineada a Exámenes Libres MINEDUC.
 - [Fechas Exámenes Libres MINEDUC 2027](https://www.barkleyinstituto.cl/blog/fechas-examenes-libres-mineduc-2027/): calendario de referencia 2027, 3 períodos de rendición e inscripción gratuita.
 - [Cuánto cuesta un colegio online en Chile en 2027](https://www.barkleyinstituto.cl/blog/cuanto-cuesta-colegio-online-chile-2027/): comparativa transparente de costos y qué incluye la mensualidad.
