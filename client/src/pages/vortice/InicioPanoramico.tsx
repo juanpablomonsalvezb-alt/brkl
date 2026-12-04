@@ -1,6 +1,7 @@
 // Inicio del estudiante, maqueta A «Panorámica» (elegida por el sostenedor, 2026-11-27).
 // Solo presentación: los datos y los enlaces los decide VorticeInicio.
 import { useMemo, useState } from "react";
+import { useQuery } from "@tanstack/react-query";
 import { Link } from "wouter";
 import { ArrowRight, Lock, Play, Unlock } from "lucide-react";
 import { Skeleton } from "@/components/ui/skeleton";
@@ -36,14 +37,16 @@ export function InicioPanoramico({ datos, nombre, linkSiguiente, aEvaluacion, re
   const ov = datos.overview.data;
   const siguiente = ov?.nextStep;
   const [asigRutaId, setAsigRutaId] = useState<string | null>(null);
-  const modulosAprobados = useMemo<Record<string, number>>(() => {
-    if (typeof window === "undefined") return {};
-    try {
-      return JSON.parse(localStorage.getItem("vortice_modulos_aprobados_v1") || "{}");
-    } catch {
-      return {};
-    }
-  }, []);
+  const modulosEstadoQuery = useQuery<{ modulosAprobados: Record<string, number> }>({
+    queryKey: ["/api/vortice/aula/modulos-estado"],
+    queryFn: async () => {
+      const res = await fetch("/api/vortice/aula/modulos-estado", { credentials: "include" });
+      if (!res.ok) return { modulosAprobados: {} };
+      return res.json();
+    },
+    staleTime: 30_000,
+  });
+  const modulosAprobados = modulosEstadoQuery.data?.modulosAprobados ?? {};
 
   const asigRutaActiva = useMemo(() => {
     const lista = ov?.subjects ?? [];

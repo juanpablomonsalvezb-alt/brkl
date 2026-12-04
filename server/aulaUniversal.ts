@@ -19,6 +19,7 @@ import {
   obtenerLeccionPrivadaPorOa,
 } from "./aulaUniversalCatalogo";
 import { obtenerLeccionAulaDesdeDb, obtenerMetaLeccionAulaDesdeDb } from "./aulaUniversalDb";
+import { buscarClave5bServidor } from "./claves5bServidor";
 
 export interface ProgresoLeccionDTO {
   oaId: string;
@@ -149,6 +150,16 @@ export async function evaluarEjercicioPracticaMultiCurso(
   const piloto = evaluarEjercicioPractica(oaId, preguntaId, opcionId);
   if (piloto.ok || piloto.status === 400) return piloto;
 
+  const clave5b = buscarClave5bServidor(preguntaId);
+  if (clave5b) {
+    const correcta = clave5b.correcta === opcionId;
+    return {
+      ok: true,
+      correcta,
+      explicacion: clave5b.explicacion,
+    };
+  }
+
   const qRes = await client.execute({
     sql: `SELECT correct_option_id, explanation
           FROM question_versions
@@ -201,6 +212,16 @@ export async function registrarComprobacionProceso(
     const detalle: Record<string, boolean> = {};
     let aciertos = 0;
     for (const ej of leccion.ejerciciosComprobacion) {
+      const clave5b = buscarClave5bServidor(ej.id);
+      if (clave5b) {
+        const ok = parsed.data.respuestas[ej.id] === clave5b.correcta;
+        detalle[ej.id] = ok;
+        if (ok) {
+          aciertos++;
+          explicaciones[ej.id] = clave5b.explicacion;
+        }
+        continue;
+      }
       const qRes = await params.client.execute({
         sql: `SELECT correct_option_id, explanation
               FROM question_versions

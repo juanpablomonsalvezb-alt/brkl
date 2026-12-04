@@ -116,6 +116,11 @@ import {
   registrarComprobacionProceso,
   saveProgresoLeccion,
 } from "./aulaUniversal";
+import {
+  evaluarPruebaModuloSchema,
+  evaluarYGuardarPruebaModulo,
+  obtenerModulosAprobadosUsuario,
+} from "./modulosDesbloqueo";
 import { cargarAutonomia, registrarAutonomia } from "./aulaAutonomia";
 import {
   diagnosticoRespuestasSchema,
@@ -1238,6 +1243,42 @@ h1{font-size:2rem;line-height:1.2}a{color:#173a83}
   };
   app.get("/api/vortice/aula/piloto", responderCatalogoAula);
   app.get("/api/vortice/aula/catalogo", responderCatalogoAula);
+
+  app.get("/api/vortice/aula/modulos-estado", async (req: any, res) => {
+    res.set("Cache-Control", "private, no-store");
+    try {
+      const userId = await exigirAccesoPiloto(req, res);
+      if (!userId) return;
+      const modulosAprobados = await obtenerModulosAprobadosUsuario(dbClient, userId);
+      res.json({ modulosAprobados });
+    } catch (error) {
+      console.error("Error loading module unlocks:", error);
+      res.status(500).json({ message: "No se pudo cargar el estado de los módulos." });
+    }
+  });
+
+  app.post("/api/vortice/aula/modulos/evaluar", async (req: any, res) => {
+    res.set("Cache-Control", "private, no-store");
+    try {
+      const parsed = evaluarPruebaModuloSchema.safeParse(req.body);
+      if (!parsed.success) {
+        return res.status(400).json({ message: "Respuestas de prueba de módulo inválidas." });
+      }
+      const userId = await exigirAccesoPiloto(req, res, undefined, parsed.data.levelSubjectId);
+      if (!userId) return;
+      const result = await evaluarYGuardarPruebaModulo(db, dbClient, {
+        userId,
+        levelSubjectId: parsed.data.levelSubjectId,
+        moduleIndex: parsed.data.moduleIndex,
+        respuestas: parsed.data.respuestas,
+      });
+      if (!result.ok) return res.status(result.status).json({ message: result.reason });
+      res.json(result);
+    } catch (error) {
+      console.error("Error evaluating module final exam:", error);
+      res.status(500).json({ message: "No pudimos evaluar la prueba final del módulo." });
+    }
+  });
 
   app.get("/api/vortice/aula/retomar", async (req: any, res) => {
     res.set("Cache-Control", "private, no-store");

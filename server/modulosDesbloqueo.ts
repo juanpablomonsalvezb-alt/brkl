@@ -1,0 +1,163 @@
+// Persistencia real en Turso y evaluación en servidor de las Pruebas Finales de Módulo (≥ 70 %).
+// Reemplaza localStorage para que el progreso y desbloqueo de módulos se mantenga
+// entre dispositivos (computador, tablet, celular) y nunca pueda alterarse desde el navegador.
+import type { Client } from "@libsql/client";
+import type { LibSQLDatabase } from "drizzle-orm/libsql";
+import { z } from "zod";
+import * as schema from "@shared/schema";
+import { obtenerLeccionAulaDesdeDb, obtenerLeccionesAulaDesdeDb } from "./aulaUniversalDb";
+import { obtenerLeccionPrivadaPorOa } from "./aulaUniversalCatalogo";
+import { buscarClave5bServidor } from "./claves5bServidor";
+
+export const evaluarPruebaModuloSchema = z.object({
+  levelSubjectId: z.string().min(1),
+  moduleIndex: z.number().int().min(0).max(12),
+  respuestas: z.record(z.string(), z.string()),
+});
+
+let tablaInicializada = false;
+
+async function asegurarTablaModulos(client: Pick<Client, "execute">): Promise<void> {
+  if (tablaInicializada) return;
+  await client.execute(`
+    CREATE TABLE IF NOT EXISTS module_exam_unlocks (
+      user_id TEXT NOT NULL,
+      level_subject_id TEXT NOT NULL,
+      module_index INTEGER NOT NULL,
+      best_pct INTEGER NOT NULL DEFAULT 0,
+      passed INTEGER NOT NULL DEFAULT 0,
+      updated_at TEXT NOT NULL,
+      PRIMARY KEY (user_id, level_subject_id, module_index)
+    )
+  `);
+  tablaInicializada = true;
+}
+
+export async function obtenerModulosAprobadosUsuario(
+  client: Pick<Client, "execute">,
+  userId: string,
+): Promise<Record<string, number>> {
+  await asegurarTablaModulos(client);
+  const res = await client.execute({
+    sql: `SELECT level_subject_id, module_index, best_pct
+          FROM module_exam_unlocks
+          WHERE user_id = ?`,
+    args: [userId],
+  });
+  const mapa: Record<string, number> = {};
+  for (const row of res.rows) {
+    const ls = String(row.level_subject_id);
+    const idx = Number(row.module_index);
+    const pct = Number(row.best_pct);
+    mapa[`${ls}::m${idx + 1}`] = pct;
+  }
+  return mapa;
+}
+
+async function resolverRespuestaCorrecta(
+  client: Pick<Client, "execute">,
+  oaId: string,
+  preguntaId: string,
+): Promise<string | null> {
+  const privada = obtenerLeccionPrivadaPorOa(oaId);
+  if (privada) {
+    const ej = privada.ejerciciosComprobacion.find((e) => e.id === preguntaId)
+      ?? privada.ejerciciosPractica.find((e) => e.id === preguntaId);
+    if (ej?.respuestaCorrecta) return ej.respuestaCorrecta;
+  }
+
+  const clave5b = buscarClave5bServidor(preguntaId);
+  if (clave5b) return clave5b.correcta;
+
+  const qRes = await client.execute({
+    sql: `SELECT correct_option_id
+          FROM question_versions
+          WHERE status = 'aprobada' AND id IN (?, ?)
+          ORDER BY version DESC LIMIT 1`,
+    args: [preguntaId, `qv-prac-${preguntaId}`],
+  });
+  const row = qRes.rows[0];
+  return row?.correct_option_id ? String(row.correct_option_id) : null;
+}
+
+export async function evaluarYGuardarPruebaModulo(
+  db: LibSQLDatabase<typeof schema>,
+  client: Pick<Client, "execute">,
+  params: {
+    userId: string;
+    levelSubjectId: string;
+    moduleIndex: number;
+    respuestas: Record<string, string>;
+  },
+): Promise<{
+  ok: true;
+  pct: number;
+  aprobado: boolean;
+  aciertos: number;
+  total: number;
+  detalle: Record<string, boolean>;
+  modulosAprobados: Record<string, number>;
+} | { ok: false; status: 400 | 404; reason: string }> {
+  await asegurarTablaModulos(client);
+
+  const lecciones = await obtenerLeccionesAulaDesdeDb(db, { levelSubjectId: params.levelSubjectId });
+  if (lecciones.length === 0) {
+    return { ok: false, status: 404, reason: "Asignatura sin lecciones configuradas." };
+  }
+
+  // Agrupación idéntica al Aula: por nombre de módulo en orden de aparición.
+  const grupos = new Map<string, typeof lecciones>();
+  for (const l of lecciones) {
+    const clave = l.modulo || "Módulo 1";
+    const arr = grupos.get(clave) ?? [];
+    arr.push(l);
+    grupos.set(clave, arr);
+  }
+  const listaGrupos = Array.from(grupos.entries());
+  const grupo = listaGrupos[params.moduleIndex];
+  if (!grupo) {
+    return { ok: false, status: 404, reason: "Módulo no encontrado." };
+  }
+
+  const preguntas = grupo[1].flatMap((it) =>
+    it.ejerciciosComprobacion.slice(0, 2).map((ej) => ({ oaId: it.oaId, ej })),
+  );
+  if (preguntas.length === 0) {
+    return { ok: false, status: 400, reason: "Este módulo no tiene preguntas de evaluación todavía." };
+  }
+
+  let aciertos = 0;
+  const detalle: Record<string, boolean> = {};
+  for (const { oaId, ej } of preguntas) {
+    const elegida = params.respuestas[ej.id];
+    const correcta = await resolverRespuestaCorrecta(client, oaId, ej.id);
+    const ok = Boolean(elegida && correcta && elegida === correcta);
+    detalle[ej.id] = ok;
+    if (ok) aciertos++;
+  }
+
+  const pct = Math.round((aciertos / preguntas.length) * 100);
+  const aprobado = pct >= 70;
+  const ahoraIso = new Date().toISOString();
+
+  await client.execute({
+    sql: `INSERT INTO module_exam_unlocks (user_id, level_subject_id, module_index, best_pct, passed, updated_at)
+          VALUES (?, ?, ?, ?, ?, ?)
+          ON CONFLICT(user_id, level_subject_id, module_index) DO UPDATE SET
+            best_pct = CASE WHEN excluded.best_pct > module_exam_unlocks.best_pct THEN excluded.best_pct ELSE module_exam_unlocks.best_pct END,
+            passed = CASE WHEN module_exam_unlocks.passed = 1 OR excluded.passed = 1 THEN 1 ELSE 0 END,
+            updated_at = excluded.updated_at`,
+    args: [params.userId, params.levelSubjectId, params.moduleIndex, pct, aprobado ? 1 : 0, ahoraIso],
+  });
+
+  const modulosAprobados = await obtenerModulosAprobadosUsuario(client, params.userId);
+  return {
+    ok: true,
+    pct,
+    aprobado,
+    aciertos,
+    total: preguntas.length,
+    detalle,
+    modulosAprobados,
+  };
+}

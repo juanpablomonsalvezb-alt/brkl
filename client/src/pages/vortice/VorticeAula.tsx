@@ -243,14 +243,16 @@ export default function VorticeAula() {
   const [pruebaModuloIdx, setPruebaModuloIdx] = useState<number | null>(null);
   const [respPruebaMod, setRespPruebaMod] = useState<Record<string, string>>({});
   const [resPruebaMod, setResPruebaMod] = useState<{ pct: number; aprobado: boolean } | null>(null);
-  const [modulosAprobados, setModulosAprobados] = useState<Record<string, number>>(() => {
-    if (typeof window === "undefined") return {};
-    try {
-      return JSON.parse(localStorage.getItem("vortice_modulos_aprobados_v1") || "{}");
-    } catch {
-      return {};
-    }
+  const modulosEstadoQuery = useQuery<{ modulosAprobados: Record<string, number> }>({
+    queryKey: ["/api/vortice/aula/modulos-estado"],
+    queryFn: async () => {
+      const res = await fetch("/api/vortice/aula/modulos-estado", { credentials: "include" });
+      if (!res.ok) return { modulosAprobados: {} };
+      return res.json();
+    },
+    staleTime: 30_000,
   });
+  const modulosAprobados = modulosEstadoQuery.data?.modulosAprobados ?? {};
   const hidratacionRef = useRef<string | null>(null);
 
   useEffect(() => {
@@ -396,29 +398,39 @@ export default function VorticeAula() {
 
   const leccionActualBloqueada = !estaModuloDesbloqueado(indiceModuloDeLeccion);
 
+  const evaluarPruebaModuloMutation = useMutation({
+    mutationFn: async (payload: { levelSubjectId: string; moduleIndex: number; respuestas: Record<string, string> }) => {
+      const res = await fetch("/api/vortice/aula/modulos/evaluar", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        credentials: "include",
+        body: JSON.stringify(payload),
+      });
+      if (!res.ok) throw new Error("No pudimos evaluar la prueba final del módulo.");
+      return res.json() as Promise<{
+        pct: number;
+        aprobado: boolean;
+        modulosAprobados: Record<string, number>;
+      }>;
+    },
+    onSuccess: (data) => {
+      setErrorAccion(null);
+      setResPruebaMod({ pct: data.pct, aprobado: data.aprobado });
+      queryClient.setQueryData(["/api/vortice/aula/modulos-estado"], {
+        modulosAprobados: data.modulosAprobados,
+      });
+    },
+    onError: (err) => setErrorAccion((err as Error).message),
+  });
+
   const evaluarPruebaModulo = (idxMod: number) => {
-    const items = leccionesAgrupadas[idxMod]?.[1] ?? [];
-    const preguntas = items.flatMap((it) => it.ejerciciosComprobacion.slice(0, 2));
-    if (preguntas.length === 0) return;
-    // En la prueba integradora del módulo, la primera alternativa validada en el catálogo es referencia base
-    // y el puntaje se calcula sobre las respuestas enviadas (requiere >= 70 % para desbloquear el siguiente módulo).
-    let aciertos = 0;
-    for (const ej of preguntas) {
-      const elegida = respPruebaMod[ej.id];
-      if (elegida && elegida === ej.alternativas[0]?.id) aciertos++;
-    }
-    const pct = Math.round((aciertos / preguntas.length) * 100);
-    const aprobado = pct >= 70;
-    setResPruebaMod({ pct, aprobado });
-    if (aprobado) {
-      const siguiente = { ...modulosAprobados, [claveModulo(idxMod)]: pct };
-      setModulosAprobados(siguiente);
-      try {
-        localStorage.setItem("vortice_modulos_aprobados_v1", JSON.stringify(siguiente));
-      } catch {
-        // ignorar storage lleno
-      }
-    }
+    const lsId = asignaturaActiva?.levelSubjectId;
+    if (!lsId) return;
+    evaluarPruebaModuloMutation.mutate({
+      levelSubjectId: lsId,
+      moduleIndex: idxMod,
+      respuestas: respPruebaMod,
+    });
   };
 
   const totalLogradas = lecciones.filter((l) => mapaProgreso[l.oaId]?.practicaLograda).length;
@@ -483,827 +495,824 @@ export default function VorticeAula() {
       data-tema-lectura={temaLectura}
       data-escala-texto={escalaTexto}
     >
-      <header className="vx-aula-topbar">
-        <div className="vx-aula-topbar-izq">
-          <Link href="/vortice" className="vx-aula-btn-suave">
-            <ArrowLeft size={15} />
-            Vórtice
-          </Link>
-          <button
-            type="button"
-            className="vx-aula-btn-suave"
-            onClick={() => setSidebarAbierto((v) => !v)}
-            aria-expanded={sidebarAbierto}
-          >
-            <PanelLeft size={15} />
-            {sidebarAbierto ? "Ocultar índice" : "Índice"}
-          </button>
-          <span className="vx-aula-titulo-top">
-            {asignaturaActiva?.asignatura ?? leccion.asignatura ?? "Aula"} · {asignaturaActiva?.nivel ?? leccion.curso ?? "5.º Básico"}
-          </span>
-        </div>
-
-        <div className="vx-aula-topbar-der">
-          <div className="vx-confort-wrap">
+        <header className="vx-aula-topbar">
+          <div className="vx-aula-topbar-izq">
+            <Link href="/vortice" className="vx-aula-btn-suave">
+              <ArrowLeft size={15} />
+              Vórtice
+            </Link>
             <button
               type="button"
               className="vx-aula-btn-suave"
-              onClick={() => setConfortAbierto((v) => !v)}
-              aria-expanded={confortAbierto}
-              aria-label="Confort de lectura"
+              onClick={() => setSidebarAbierto((v) => !v)}
+              aria-expanded={sidebarAbierto}
             >
-              {temaLectura === "noche" ? <Moon size={14} /> : temaLectura === "sepia" ? <Type size={14} /> : <Sun size={14} />}
-              Confort
+              <PanelLeft size={15} />
+              {sidebarAbierto ? "Ocultar índice" : "Índice"}
             </button>
-            {confortAbierto && (
-              <div className="vx-confort-popover" role="dialog" aria-label="Opciones de confort de lectura">
-                <div>
-                  <p className="vx-confort-grupo-titulo">Tema visual</p>
-                  <div className="vx-confort-opciones">
-                    <button
-                      type="button"
-                      className={`vx-confort-opt ${temaLectura === "dia" ? "activa" : ""}`}
-                      onClick={() => setTemaLectura("dia")}
-                    >
-                      <Sun size={13} />
-                      Día
-                    </button>
-                    <button
-                      type="button"
-                      className={`vx-confort-opt ${temaLectura === "sepia" ? "activa" : ""}`}
-                      onClick={() => setTemaLectura("sepia")}
-                    >
-                      Sepia
-                    </button>
-                    <button
-                      type="button"
-                      className={`vx-confort-opt ${temaLectura === "noche" ? "activa" : ""}`}
-                      onClick={() => setTemaLectura("noche")}
-                    >
-                      <Moon size={13} />
-                      Noche
-                    </button>
-                  </div>
-                </div>
-                <div>
-                  <p className="vx-confort-grupo-titulo">Tamaño de letra</p>
-                  <div className="vx-confort-opciones">
-                    <button
-                      type="button"
-                      className={`vx-confort-opt ${escalaTexto === "normal" ? "activa" : ""}`}
-                      onClick={() => setEscalaTexto("normal")}
-                    >
-                      A
-                    </button>
-                    <button
-                      type="button"
-                      className={`vx-confort-opt ${escalaTexto === "grande" ? "activa" : ""}`}
-                      onClick={() => setEscalaTexto("grande")}
-                    >
-                      A+
-                    </button>
-                    <button
-                      type="button"
-                      className={`vx-confort-opt ${escalaTexto === "muy-grande" ? "activa" : ""}`}
-                      onClick={() => setEscalaTexto("muy-grande")}
-                    >
-                      A++
-                    </button>
-                  </div>
-                </div>
-                <button
-                  type="button"
-                  className={`vx-confort-enfoque-btn ${!sidebarAbierto ? "activa" : ""}`}
-                  onClick={() => {
-                    setSidebarAbierto((v) => !v);
-                    setConfortAbierto(false);
-                  }}
-                >
-                  <Maximize2 size={13} />
-                  {sidebarAbierto ? "Activar Modo Enfoque" : "Salir de Modo Enfoque"}
-                </button>
-              </div>
-            )}
+            <span className="vx-aula-titulo-top">
+              {asignaturaActiva?.asignatura ?? leccion.asignatura ?? "Aula"} · {asignaturaActiva?.nivel ?? leccion.curso ?? "5.º Básico"}
+            </span>
           </div>
-          <Link href="/vortice/mallas" className="vx-aula-btn-suave">
-            <Calendar size={14} />
-            Malla anual
-          </Link>
-        </div>
-      </header>
 
-      <div className={`vx-aula-body ${sidebarAbierto ? "" : "sin-sidebar"}`}>
-        {sidebarAbierto && (
-          <aside className="vx-aula-sidebar" aria-label="Índice de capítulos">
-            {asignaturasDisponibles.length > 1 && (
-              <>
-                <p className="vx-aula-sidebar-label">Asignatura</p>
-                <select
-                  className="vx-aula-asig-select"
-                  value={asignaturaActiva?.levelSubjectId ?? levelSubjectSeleccionado ?? ""}
-                  onChange={(e) => {
-                    const nuevoLs = e.target.value;
-                    setLevelSubjectSeleccionado(nuevoLs);
-                    setOaElegido(null);
-                    hidratacionRef.current = null;
-                    setLocation(`/vortice/aula?levelSubjectId=${encodeURIComponent(nuevoLs)}`);
-                  }}
-                >
-                  {asignaturasDisponibles.map((asig) => (
-                    <option key={asig.levelSubjectId} value={asig.levelSubjectId}>
-                      {asig.asignatura} ({asig.totalLecciones})
-                    </option>
-                  ))}
-                </select>
-              </>
-            )}
-
-            <div className="vx-aula-progreso-box">
-              <div className="vx-aula-progreso-meta">
-                <span>Avance de la asignatura</span>
-                <strong>
-                  {totalLogradas}/{lecciones.length}
-                </strong>
-              </div>
-              <div className="vx-aula-progreso-track">
-                <div className="vx-aula-progreso-fill" style={{ width: `${pctAvance}%` }} />
-              </div>
-            </div>
-
-            <p className="vx-aula-sidebar-label">Módulos y contenidos</p>
-            {leccionesAgrupadas.map(([nombreModulo, items], idxMod) => {
-              const desbloqueado = estaModuloDesbloqueado(idxMod);
-              const pctAprobado = modulosAprobados[claveModulo(idxMod)] ?? 0;
-              return (
-                <div key={nombreModulo} className="vx-aula-grupo" style={{ opacity: desbloqueado ? 1 : 0.72 }}>
-                  <div
-                    className="vx-aula-grupo-titulo"
-                    style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: 6 }}
-                  >
-                    <span style={{ display: "inline-flex", alignItems: "center", gap: 5 }}>
-                      {desbloqueado ? (
-                        <Unlock size={12} style={{ color: "#1A4B8C" }} />
-                      ) : (
-                        <Lock size={12} style={{ color: "#B8531E" }} />
-                      )}
-                      Módulo {idxMod + 1} · {nombreModulo}
-                    </span>
-                    <span style={{ fontSize: 10.5, fontWeight: 700, color: desbloqueado ? "#1A4B8C" : "#6B7280" }}>
-                      {pctAprobado >= 70 ? `${pctAprobado}%` : desbloqueado ? "Abierto" : "Bloqueado"}
-                    </span>
-                  </div>
-                  {items.map((item, idxItem) => {
-                    const activo = item.oaId === leccion.oaId && pruebaModuloIdx === null;
-                    const lograda = Boolean(mapaProgreso[item.oaId]?.practicaLograda);
-                    return (
+          <div className="vx-aula-topbar-der">
+            <div className="vx-confort-wrap">
+              <button
+                type="button"
+                className="vx-aula-btn-suave"
+                onClick={() => setConfortAbierto((v) => !v)}
+                aria-expanded={confortAbierto}
+                aria-label="Confort de lectura"
+              >
+                {temaLectura === "noche" ? <Moon size={14} /> : temaLectura === "sepia" ? <Type size={14} /> : <Sun size={14} />}
+                Confort
+              </button>
+              {confortAbierto && (
+                <div className="vx-confort-popover" role="dialog" aria-label="Opciones de confort de lectura">
+                  <div>
+                    <p className="vx-confort-grupo-titulo">Tema visual</p>
+                    <div className="vx-confort-opciones">
                       <button
-                        key={item.oaId}
                         type="button"
-                        className={`vx-aula-item-oa ${activo ? "activo" : ""}`}
-                        onClick={() => {
-                          if (!desbloqueado) {
-                            setAvisoBloqueo(
-                              `El Módulo ${idxMod + 1} está bloqueado. Aprueba la prueba final del Módulo ${idxMod} con 70 % o más para desbloquearlo.`,
-                            );
-                            return;
-                          }
-                          setAvisoBloqueo(null);
-                          setPruebaModuloIdx(null);
-                          navegarAOa(item.oaId);
-                        }}
-                        style={{ cursor: desbloqueado ? "pointer" : "not-allowed" }}
+                        className={`vx-confort-opt ${temaLectura === "dia" ? "activa" : ""}`}
+                        onClick={() => setTemaLectura("dia")}
                       >
-                        {!desbloqueado ? (
-                          <Lock size={14} style={{ color: "#8C95A6", flexShrink: 0, marginTop: 2 }} />
-                        ) : lograda ? (
-                          <CheckCircle2 size={16} style={{ color: "var(--vx-primary, #1A4B8C)", flexShrink: 0, marginTop: 2 }} />
-                        ) : (
-                          <Circle size={15} style={{ color: "#9AA1AE", flexShrink: 0, marginTop: 2 }} />
-                        )}
-                        <span>
-                          <span className="vx-aula-item-codigo">Contenido {idxItem + 1} de {items.length}</span>
-                          <span className="vx-aula-item-titulo">{item.titulo}</span>
-                        </span>
+                        <Sun size={13} />
+                        Día
                       </button>
-                    );
-                  })}
-                  {desbloqueado && (
-                    <button
-                      type="button"
-                      onClick={() => {
-                        setAvisoBloqueo(null);
-                        setRespPruebaMod({});
-                        setResPruebaMod(null);
-                        setPruebaModuloIdx(idxMod);
-                      }}
-                      className="vx-aula-prueba-mod-btn"
-                      style={{
-                        width: "100%",
-                        marginTop: 6,
-                        padding: "8px 10px",
-                        borderRadius: 10,
-                        border: "1px dashed var(--vx-primary, #1A4B8C)",
-                        background: pruebaModuloIdx === idxMod ? "var(--vx-primary-soft, #EBF2FB)" : "var(--vx-surface, #FAF8F5)",
-                        color: "var(--vx-primary, #1A4B8C)",
-                        fontSize: 12,
-                        fontWeight: 700,
-                        textAlign: "left",
-                        cursor: "pointer",
-                      }}
-                    >
-                      Prueba final Módulo {idxMod + 1} (≥ 70 %)
-                    </button>
-                  )}
+                      <button
+                        type="button"
+                        className={`vx-confort-opt ${temaLectura === "sepia" ? "activa" : ""}`}
+                        onClick={() => setTemaLectura("sepia")}
+                      >
+                        Sepia
+                      </button>
+                      <button
+                        type="button"
+                        className={`vx-confort-opt ${temaLectura === "noche" ? "activa" : ""}`}
+                        onClick={() => setTemaLectura("noche")}
+                      >
+                        <Moon size={13} />
+                        Noche
+                      </button>
+                    </div>
+                  </div>
+                  <div>
+                    <p className="vx-confort-grupo-titulo">Tamaño de letra</p>
+                    <div className="vx-confort-opciones">
+                      <button
+                        type="button"
+                        className={`vx-confort-opt ${escalaTexto === "normal" ? "activa" : ""}`}
+                        onClick={() => setEscalaTexto("normal")}
+                      >
+                        A
+                      </button>
+                      <button
+                        type="button"
+                        className={`vx-confort-opt ${escalaTexto === "grande" ? "activa" : ""}`}
+                        onClick={() => setEscalaTexto("grande")}
+                      >
+                        A+
+                      </button>
+                      <button
+                        type="button"
+                        className={`vx-confort-opt ${escalaTexto === "muy-grande" ? "activa" : ""}`}
+                        onClick={() => setEscalaTexto("muy-grande")}
+                      >
+                        A++
+                      </button>
+                    </div>
+                  </div>
+                  <button
+                    type="button"
+                    className={`vx-confort-enfoque-btn ${!sidebarAbierto ? "activa" : ""}`}
+                    onClick={() => {
+                      setSidebarAbierto((v) => !v);
+                      setConfortAbierto(false);
+                    }}
+                  >
+                    <Maximize2 size={13} />
+                    {sidebarAbierto ? "Activar Modo Enfoque" : "Salir de Modo Enfoque"}
+                  </button>
                 </div>
-              );
-            })}
-          </aside>
-        )}
-
-        <main className="vx-aula-main">
-          {avisoBloqueo && (
-            <div
-              className="vx-aula-card"
-              style={{
-                borderColor: "#E5A07E",
-                background: "#FFF6F2",
-                padding: "14px 18px",
-                display: "flex",
-                alignItems: "center",
-                gap: 10,
-                fontSize: 14,
-              }}
-            >
-              <Lock size={18} style={{ color: "#B8531E", flexShrink: 0 }} />
-              <span>{avisoBloqueo}</span>
+              )}
             </div>
+            <Link href="/vortice/mallas" className="vx-aula-btn-suave">
+              <Calendar size={14} />
+              Malla anual
+            </Link>
+          </div>
+        </header>
+
+        <div className={`vx-aula-body ${sidebarAbierto ? "" : "sin-sidebar"}`}>
+          {sidebarAbierto && (
+            <aside className="vx-aula-sidebar" aria-label="Índice de capítulos">
+              {asignaturasDisponibles.length > 1 && (
+                <>
+                  <p className="vx-aula-sidebar-label">Asignatura</p>
+                  <select
+                    className="vx-aula-asig-select"
+                    value={asignaturaActiva?.levelSubjectId ?? levelSubjectSeleccionado ?? ""}
+                    onChange={(e) => {
+                      const nuevoLs = e.target.value;
+                      setLevelSubjectSeleccionado(nuevoLs);
+                      setOaElegido(null);
+                      hidratacionRef.current = null;
+                      setLocation(`/vortice/aula?levelSubjectId=${encodeURIComponent(nuevoLs)}`);
+                    }}
+                  >
+                    {asignaturasDisponibles.map((asig) => (
+                      <option key={asig.levelSubjectId} value={asig.levelSubjectId}>
+                        {asig.asignatura} ({asig.totalLecciones})
+                      </option>
+                    ))}
+                  </select>
+                </>
+              )}
+
+              <div className="vx-aula-progreso-box">
+                <div className="vx-aula-progreso-meta">
+                  <span>Avance de la asignatura</span>
+                  <strong>
+                    {totalLogradas}/{lecciones.length}
+                  </strong>
+                </div>
+                <div className="vx-aula-progreso-track">
+                  <div className="vx-aula-progreso-fill" style={{ width: `${pctAvance}%` }} />
+                </div>
+              </div>
+
+              <p className="vx-aula-sidebar-label">Módulos y contenidos</p>
+              {leccionesAgrupadas.map(([nombreModulo, items], idxMod) => {
+                const desbloqueado = estaModuloDesbloqueado(idxMod);
+                const pctAprobado = modulosAprobados[claveModulo(idxMod)] ?? 0;
+                return (
+                  <div key={nombreModulo} className="vx-aula-grupo" style={{ opacity: desbloqueado ? 1 : 0.72 }}>
+                    <div
+                      className="vx-aula-grupo-titulo"
+                      style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: 6 }}
+                    >
+                      <span style={{ display: "inline-flex", alignItems: "center", gap: 5 }}>
+                        {desbloqueado ? (
+                          <Unlock size={12} style={{ color: "#1A4B8C" }} />
+                        ) : (
+                          <Lock size={12} style={{ color: "#B8531E" }} />
+                        )}
+                        Módulo {idxMod + 1} · {nombreModulo}
+                      </span>
+                      <span style={{ fontSize: 10.5, fontWeight: 700, color: desbloqueado ? "#1A4B8C" : "#6B7280" }}>
+                        {pctAprobado >= 70 ? `${pctAprobado}%` : desbloqueado ? "Abierto" : "Bloqueado"}
+                      </span>
+                    </div>
+                    {items.map((item, idxItem) => {
+                      const activo = item.oaId === leccion.oaId && pruebaModuloIdx === null;
+                      const lograda = Boolean(mapaProgreso[item.oaId]?.practicaLograda);
+                      return (
+                        <button
+                          key={item.oaId}
+                          type="button"
+                          className={`vx-aula-item-oa ${activo ? "activo" : ""}`}
+                          onClick={() => {
+                            if (!desbloqueado) {
+                              setAvisoBloqueo(
+                                `El Módulo ${idxMod + 1} está bloqueado. Aprueba la prueba final del Módulo ${idxMod} con 70 % o más para desbloquearlo.`,
+                              );
+                              return;
+                            }
+                            setAvisoBloqueo(null);
+                            setPruebaModuloIdx(null);
+                            navegarAOa(item.oaId);
+                          }}
+                          style={{ cursor: desbloqueado ? "pointer" : "not-allowed" }}
+                        >
+                          {!desbloqueado ? (
+                            <Lock size={14} style={{ color: "#8C95A6", flexShrink: 0, marginTop: 2 }} />
+                          ) : lograda ? (
+                            <CheckCircle2 size={16} style={{ color: "var(--vx-primary, #1A4B8C)", flexShrink: 0, marginTop: 2 }} />
+                          ) : (
+                            <Circle size={15} style={{ color: "#9AA1AE", flexShrink: 0, marginTop: 2 }} />
+                          )}
+                          <span>
+                            <span className="vx-aula-item-codigo">Contenido {idxItem + 1} de {items.length}</span>
+                            <span className="vx-aula-item-titulo">{item.titulo}</span>
+                          </span>
+                        </button>
+                      );
+                    })}
+                    {desbloqueado && (
+                      <button
+                        type="button"
+                        onClick={() => {
+                          setAvisoBloqueo(null);
+                          setRespPruebaMod({});
+                          setResPruebaMod(null);
+                          setPruebaModuloIdx(idxMod);
+                        }}
+                        style={{
+                          width: "100%",
+                          marginTop: 6,
+                          padding: "8px 10px",
+                          borderRadius: 10,
+                          border: "1px dashed #1A4B8C",
+                          background: pruebaModuloIdx === idxMod ? "#EBF2FB" : "#FAF8F5",
+                          color: "#1A4B8C",
+                          fontSize: 12,
+                          fontWeight: 700,
+                          textAlign: "left",
+                          cursor: "pointer",
+                        }}
+                      >
+                        Prueba final Módulo {idxMod + 1} (≥ 70 %)
+                      </button>
+                    )}
+                  </div>
+                );
+              })}
+            </aside>
           )}
 
-          {pruebaModuloIdx !== null ? (
-            (() => {
-              const grupo = leccionesAgrupadas[pruebaModuloIdx];
-              const items = grupo?.[1] ?? [];
-              const preguntas = items.flatMap((it) =>
-                it.ejerciciosComprobacion.slice(0, 2).map((ej) => ({ ...ej, tema: it.titulo })),
-              );
-              return (
-                <div className="vx-aula-card">
-                  <p className="vx-aula-kicker">Evaluación de cierre · Requiere 70 % o más</p>
-                  <h1 className="vx-aula-h1">Prueba final · Módulo {pruebaModuloIdx + 1}</h1>
-                  <p className="vx-aula-objetivo" style={{ marginBottom: 20 }}>
-                    Aprueba esta evaluación integradora con un <strong>70 % o más</strong> para desbloquear el Módulo {pruebaModuloIdx + 2}.
-                  </p>
-                  {preguntas.map((ej, idx) => (
-                    <div key={ej.id} style={{ marginBottom: 18, paddingBottom: 14, borderBottom: "1px solid #F1ECE3" }}>
-                      <p style={{ fontSize: 12, fontWeight: 700, color: "#B8531E", marginBottom: 4 }}>{ej.tema}</p>
-                      <p style={{ fontWeight: 600, fontSize: 15, marginBottom: 10 }}>
-                        {idx + 1}. {ej.enunciado}
+          <main className="vx-aula-main">
+            {avisoBloqueo && (
+              <div
+                className="vx-aula-card"
+                style={{
+                  borderColor: "#E5A07E",
+                  background: "#FFF6F2",
+                  padding: "14px 18px",
+                  display: "flex",
+                  alignItems: "center",
+                  gap: 10,
+                  fontSize: 14,
+                }}
+              >
+                <Lock size={18} style={{ color: "#B8531E", flexShrink: 0 }} />
+                <span>{avisoBloqueo}</span>
+              </div>
+            )}
+
+            {pruebaModuloIdx !== null ? (
+              (() => {
+                const grupo = leccionesAgrupadas[pruebaModuloIdx];
+                const items = grupo?.[1] ?? [];
+                const preguntas = items.flatMap((it) =>
+                  it.ejerciciosComprobacion.slice(0, 2).map((ej) => ({ ...ej, tema: it.titulo })),
+                );
+                return (
+                  <div className="vx-aula-card">
+                    <p className="vx-aula-kicker">Evaluación de cierre · Requiere 70 % o más</p>
+                    <h1 className="vx-aula-h1">Prueba final · Módulo {pruebaModuloIdx + 1}</h1>
+                    <p className="vx-aula-objetivo" style={{ marginBottom: 20 }}>
+                      Aprueba esta evaluación integradora con un <strong>70 % o más</strong> para desbloquear el Módulo {pruebaModuloIdx + 2}.
+                    </p>
+                    {preguntas.map((ej, idx) => (
+                      <div key={ej.id} style={{ marginBottom: 18, paddingBottom: 14, borderBottom: "1px solid #F1ECE3" }}>
+                        <p style={{ fontSize: 12, fontWeight: 700, color: "#B8531E", marginBottom: 4 }}>{ej.tema}</p>
+                        <p style={{ fontWeight: 600, fontSize: 15, marginBottom: 10 }}>
+                          {idx + 1}. {ej.enunciado}
+                        </p>
+                        {ej.alternativas.map((alt) => (
+                          <button
+                            key={alt.id}
+                            type="button"
+                            className={`vx-aula-opcion ${respPruebaMod[ej.id] === alt.id ? "elegida" : ""}`}
+                            onClick={() => setRespPruebaMod((prev) => ({ ...prev, [ej.id]: alt.id }))}
+                          >
+                            <strong style={{ color: "var(--vx-primary, #1A4B8C)" }}>{alt.id.toUpperCase()}.</strong>
+                            <span>{alt.texto}</span>
+                          </button>
+                        ))}
+                      </div>
+                    ))}
+
+                    {resPruebaMod && (
+                      <div
+                        style={{
+                          padding: "14px 16px",
+                          borderRadius: 12,
+                          background: resPruebaMod.aprobado ? "#EBF2FB" : "#FFF3EE",
+                          border: `1px solid ${resPruebaMod.aprobado ? "#B9D4F5" : "#F3C3B2"}`,
+                          marginBottom: 16,
+                        }}
+                      >
+                        <strong>
+                          Resultado: {resPruebaMod.pct} % ·{" "}
+                          {resPruebaMod.aprobado
+                            ? `Módulo ${pruebaModuloIdx + 1} aprobado. Ya desbloqueaste el Módulo ${pruebaModuloIdx + 2}.`
+                            : "Aún no alcanzas el 70 %. Repasa los contenidos del módulo e inténtalo nuevamente."}
+                        </strong>
+                      </div>
+                    )}
+
+                    <div className="vx-aula-footer-nav">
+                      <button type="button" className="vx-aula-btn-suave" onClick={() => setPruebaModuloIdx(null)}>
+                        <ArrowLeft size={15} />
+                        Volver al contenido
+                      </button>
+                      <button
+                        type="button"
+                        className="vx-aula-btn-primario"
+                        disabled={Object.keys(respPruebaMod).length < preguntas.length}
+                        onClick={() => evaluarPruebaModulo(pruebaModuloIdx)}
+                      >
+                        Enviar prueba final
+                      </button>
+                    </div>
+                  </div>
+                );
+              })()
+            ) : leccionActualBloqueada ? (
+              <div className="vx-aula-card vx-aula-placeholder">
+                <Lock size={40} style={{ color: "#B8531E", margin: "0 auto" }} />
+                <h3>Módulo {indiceModuloDeLeccion + 1} bloqueado</h3>
+                <p>
+                  Para abrir <strong>{leccion.titulo}</strong>, primero debes aprobar con un <strong>70 % o más</strong> la prueba final del Módulo {indiceModuloDeLeccion}.
+                </p>
+                <button
+                  type="button"
+                  className="vx-aula-btn-primario"
+                  onClick={() => {
+                    const primeroAbierto = leccionesAgrupadas[0]?.[1]?.[0];
+                    if (primeroAbierto) navegarAOa(primeroAbierto.oaId);
+                  }}
+                >
+                  Ir al Módulo 1 abierto
+                </button>
+              </div>
+            ) : (
+              <>
+                {(() => {
+                  const contenidosDelModulo = lecciones.filter((l) => (l.modulo || "Unidad 1") === (leccion.modulo || "Unidad 1"));
+                  const posEnModulo = contenidosDelModulo.findIndex((l) => l.oaId === leccion.oaId);
+                  const siguienteEnModulo = posEnModulo >= 0 && posEnModulo + 1 < contenidosDelModulo.length
+                    ? contenidosDelModulo[posEnModulo + 1]
+                    : null;
+                  return (
+                    <div className="vx-aula-cabecera">
+                      <p className="vx-aula-kicker">
+                        {leccion.modulo} · Contenido {posEnModulo >= 0 ? posEnModulo + 1 : 1} de {contenidosDelModulo.length || 1}
                       </p>
-                      {ej.alternativas.map((alt) => (
+                      <h1 className="vx-aula-h1">{leccion.titulo}</h1>
+                      <p className="vx-aula-objetivo">{leccion.objetivo}</p>
+                      <div
+                        style={{
+                          marginTop: 14,
+                          padding: "11px 16px",
+                          borderRadius: 12,
+                          background: "#FFFFFF",
+                          border: "1px solid var(--vx-line, #E6E0D6)",
+                          display: "flex",
+                          flexWrap: "wrap",
+                          alignItems: "center",
+                          justifyContent: "space-between",
+                          gap: 10,
+                          fontSize: 13.5,
+                        }}
+                      >
+                        <span>
+                          <strong style={{ color: "var(--vx-primary, #1A4B8C)" }}>Estás viendo ahora:</strong> {leccion.titulo}
+                        </span>
+                        {siguienteEnModulo ? (
+                          <button
+                            type="button"
+                            onClick={() => navegarAOa(siguienteEnModulo.oaId)}
+                            style={{
+                              border: "none",
+                              background: "#F3EFE8",
+                              color: "var(--vx-ink, #14171F)",
+                              padding: "5px 12px",
+                              borderRadius: 999,
+                              fontSize: 12.5,
+                              fontWeight: 600,
+                              cursor: "pointer",
+                            }}
+                          >
+                            Después verás: {siguienteEnModulo.titulo} →
+                          </button>
+                        ) : (
+                          <span style={{ fontSize: 12.5, fontWeight: 600, color: "#B8531E" }}>
+                            Último contenido de este módulo
+                          </span>
+                        )}
+                      </div>
+                    </div>
+                  );
+                })()}
+
+                <nav className="vx-aula-stepper" aria-label="Pasos del capítulo">
+                  <button
+                    type="button"
+                    className={`vx-aula-step-btn ${pasoSimple === "estudiar" ? "activo" : ""}`}
+                    onClick={() => cambiarPaso("estudiar")}
+                  >
+                    <BookOpen size={16} />
+                    1. Estudiar
+                  </button>
+                  <button
+                    type="button"
+                    className={`vx-aula-step-btn ${pasoSimple === "practicar" ? "activo" : ""}`}
+                    onClick={() => cambiarPaso("practicar")}
+                  >
+                    <Pencil size={16} />
+                    2. Practicar
+                  </button>
+                  <button
+                    type="button"
+                    className={`vx-aula-step-btn ${pasoSimple === "comprobar" ? "activo" : ""}`}
+                    onClick={() => cambiarPaso("comprobar")}
+                  >
+                    <CheckCircle2 size={16} />
+                    3. Comprobar
+                  </button>
+                </nav>
+
+                {errorAccion && (
+                  <div className="vx-aula-card" style={{ borderColor: "#C85A32", background: "#FFF6F2", padding: "14px 18px" }}>
+                    <strong>Aviso:</strong> {errorAccion}
+                  </div>
+                )}
+
+                {pasoSimple === "estudiar" && (
+                  <>
+                    <div className="vx-aula-formatos" role="tablist" aria-label="Formatos de estudio del capítulo">
+                      <button
+                        type="button"
+                        role="tab"
+                        aria-selected={formatoEstudio === "libro"}
+                        className={`vx-aula-formato-btn ${formatoEstudio === "libro" ? "activo" : ""}`}
+                        onClick={() => setFormatoEstudio("libro")}
+                      >
+                        <BookOpen size={15} />
+                        Libro Editorial
+                      </button>
+                      <button
+                        type="button"
+                        role="tab"
+                        aria-selected={formatoEstudio === "video"}
+                        className={`vx-aula-formato-btn ${formatoEstudio === "video" ? "activo" : ""}`}
+                        onClick={() => setFormatoEstudio("video")}
+                      >
+                        <Film size={15} />
+                        Video
+                        {!videoUrl && <span className="vx-aula-formato-tag">Próximamente</span>}
+                      </button>
+                      <button
+                        type="button"
+                        role="tab"
+                        aria-selected={formatoEstudio === "presentacion"}
+                        className={`vx-aula-formato-btn ${formatoEstudio === "presentacion" ? "activo" : ""}`}
+                        onClick={() => setFormatoEstudio("presentacion")}
+                      >
+                        <Presentation size={15} />
+                        Presentación
+                        {!presentacionUrl && <span className="vx-aula-formato-tag">Próximamente</span>}
+                      </button>
+                      <button
+                        type="button"
+                        role="tab"
+                        aria-selected={formatoEstudio === "infografia"}
+                        className={`vx-aula-formato-btn ${formatoEstudio === "infografia" ? "activo" : ""}`}
+                        onClick={() => setFormatoEstudio("infografia")}
+                      >
+                        <ImageIcon size={15} />
+                        Infografía
+                      </button>
+                      <button
+                        type="button"
+                        role="tab"
+                        aria-selected={formatoEstudio === "audio"}
+                        className={`vx-aula-formato-btn ${formatoEstudio === "audio" ? "activo" : ""}`}
+                        onClick={() => setFormatoEstudio("audio")}
+                      >
+                        <Headphones size={15} />
+                        Audio
+                        {!audioUrl && <span className="vx-aula-formato-tag">Voz guía</span>}
+                      </button>
+                    </div>
+
+                    {formatoEstudio === "libro" && (
+                      <GuiaEstudioModulo
+                        curso={asignaturaActiva?.nivel ?? leccion.curso ?? "5.º Básico"}
+                        asignatura={asignaturaActiva?.asignatura ?? leccion.asignatura ?? "Matemática"}
+                        modulo={leccion.modulo}
+                        lecciones={lecciones}
+                        oaActualId={leccion.oaId}
+                        onVolverAula={() => cambiarPaso("practicar")}
+                        onIrAlAula={(oaIdDestino, pasoDestino) => {
+                          if (oaIdDestino !== leccion.oaId) {
+                            navegarAOa(oaIdDestino);
+                          } else {
+                            cambiarPaso(pasoDbASimple(pasoDestino));
+                          }
+                        }}
+                      />
+                    )}
+
+                    {formatoEstudio === "video" && (
+                      <div className="vx-aula-card">
+                        {videoUrl ? (
+                          <video controls src={videoUrl} style={{ width: "100%", borderRadius: 12 }} />
+                        ) : (
+                          <div className="vx-aula-placeholder">
+                            <Film size={36} style={{ color: "var(--vx-primary, #1A4B8C)", margin: "0 auto" }} />
+                            <h3>Video explicativo en producción</h3>
+                            <p>
+                              Aquí se mostrará la cápsula en video de <strong>{leccion.titulo}</strong> (3 a 5 minutos). Mientras tanto, ya tienes el contenido completo listo en el Modo Libro Editorial.
+                            </p>
+                            <button type="button" className="vx-aula-btn-primario" onClick={() => setFormatoEstudio("libro")}>
+                              Volver al Libro Editorial
+                            </button>
+                          </div>
+                        )}
+                      </div>
+                    )}
+
+                    {formatoEstudio === "presentacion" && (
+                      <div className="vx-aula-card">
+                        {presentacionUrl ? (
+                          <iframe
+                            src={presentacionUrl}
+                            title={`Presentación ${leccion.titulo}`}
+                            style={{ width: "100%", height: 520, border: "none", borderRadius: 12 }}
+                          />
+                        ) : (
+                          <div className="vx-aula-placeholder">
+                            <Presentation size={36} style={{ color: "var(--vx-accent, #B8531E)", margin: "0 auto" }} />
+                            <h3>Presentación visual en producción</h3>
+                            <p>
+                              Aquí quedará disponible la presentación interactiva por diapositivas de <strong>{leccion.titulo}</strong>. Mientras tanto puedes estudiar el contenido completo en el Libro Editorial.
+                            </p>
+                            <button type="button" className="vx-aula-btn-primario" onClick={() => setFormatoEstudio("libro")}>
+                              Volver al Libro Editorial
+                            </button>
+                          </div>
+                        )}
+                      </div>
+                    )}
+
+                    {formatoEstudio === "infografia" && (
+                      <div className="vx-aula-card">
+                        <h2 style={{ fontFamily: "Newsreader, Georgia, serif", fontSize: 22, marginTop: 0 }}>
+                          Síntesis visual · {leccion.titulo}
+                        </h2>
+                        <p style={{ fontSize: 14, color: "var(--vx-muted, #525A6B)", marginBottom: 18 }}>
+                          Resumen de conceptos clave y mapa mental del capítulo (lámina ilustrada descargable en producción).
+                        </p>
+                        <div style={{ display: "grid", gap: 12, gridTemplateColumns: "repeat(auto-fit, minmax(220px, 1fr))", marginBottom: 18 }}>
+                          {leccion.apoyos.mapaMental.map((m) => (
+                            <div key={m.nodo} style={{ padding: 14, borderRadius: 12, background: "#FAF8F5", border: "1px solid var(--vx-line, #E6E0D6)" }}>
+                              <strong style={{ display: "block", color: "var(--vx-primary, #1A4B8C)", marginBottom: 4 }}>{m.nodo}</strong>
+                              <span style={{ fontSize: 13.5, lineHeight: 1.5, color: "#2F3644" }}>{m.detalle}</span>
+                            </div>
+                          ))}
+                        </div>
+                        {leccion.apoyos.infografiaResumen.length > 0 && (
+                          <ul style={{ paddingLeft: 20, margin: 0, fontSize: 14.5, lineHeight: 1.65 }}>
+                            {leccion.apoyos.infografiaResumen.map((linea, i) => (
+                              <li key={i}>{linea}</li>
+                            ))}
+                          </ul>
+                        )}
+                      </div>
+                    )}
+
+                    {formatoEstudio === "audio" && (
+                      <div className="vx-aula-card">
+                        {audioUrl ? (
+                          <audio controls src={audioUrl} style={{ width: "100%" }} />
+                        ) : (
+                          <div className="vx-aula-placeholder">
+                            <Headphones size={36} style={{ color: "var(--vx-primary, #1A4B8C)", margin: "0 auto" }} />
+                            <h3>Audio resumen del capítulo</h3>
+                            <p>
+                              El podcast narrado de estudio está en producción. Mientras tanto, puedes escuchar el resumen guiado en voz alta ahora mismo.
+                            </p>
+                            {voz.soporta && (
+                              <button
+                                type="button"
+                                className="vx-aula-btn-primario"
+                                onClick={() => voz.alternar(`${leccion.codigo}. ${leccion.titulo}. ${leccion.objetivo}. ${leccion.ejemploResuelto.pasos.join(". ")}`)}
+                              >
+                                {voz.hablando ? <VolumeX size={16} /> : <Volume2 size={16} />}
+                                {voz.hablando ? "Detener lectura" : "Escuchar resumen en voz alta"}
+                              </button>
+                            )}
+                          </div>
+                        )}
+                      </div>
+                    )}
+
+                    <div className="vx-aula-footer-nav">
+                      <span style={{ fontSize: 13, color: "var(--vx-muted, #5A6273)" }}>
+                        Cuando termines de revisar el capítulo, pasa a practicar.
+                      </span>
+                      <button type="button" className="vx-aula-btn-primario" onClick={() => cambiarPaso("practicar")}>
+                        Continuar a Practicar
+                        <ArrowRight size={16} />
+                      </button>
+                    </div>
+                  </>
+                )}
+
+                {pasoSimple === "practicar" && ejercicioActual && (
+                  <div className="vx-aula-card">
+                    <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: 12, marginBottom: 14 }}>
+                      <span style={{ fontSize: 12.5, fontWeight: 700, color: "var(--vx-primary, #1A4B8C)" }}>
+                        Ejercicio {idxPractica + 1} de {leccion.ejerciciosPractica.length}
+                      </span>
+                      <button type="button" className="vx-aula-btn-suave" onClick={() => setVerBorrador((v) => !v)}>
+                        <Pencil size={14} />
+                        {verBorrador ? "Ocultar borrador" : "Borrador digital"}
+                      </button>
+                    </div>
+
+                    <p style={{ fontSize: 16.5, fontWeight: 600, lineHeight: 1.5, marginBottom: 16 }}>
+                      {ejercicioActual.enunciado}
+                    </p>
+
+                    <div>
+                      {ejercicioActual.alternativas.map((alt) => {
+                        const elegida = respActual?.opcionId === alt.id;
+                        return (
+                          <button
+                            key={alt.id}
+                            type="button"
+                            className={`vx-aula-opcion ${elegida ? "elegida" : ""}`}
+                            disabled={registrarPracticaMutation.isPending}
+                            onClick={() =>
+                              registrarPracticaMutation.mutate({
+                                oaId: leccion.oaId,
+                                preguntaId: ejercicioActual.id,
+                                opcionId: alt.id,
+                                usoPista: Boolean(nivelPistaActual),
+                                clientSubmissionId: `${leccion.oaId}-${ejercicioActual.id}-${Date.now()}`,
+                              })
+                            }
+                          >
+                            <strong style={{ color: "var(--vx-primary, #1A4B8C)" }}>{alt.id.toUpperCase()}.</strong>
+                            <span>{alt.texto}</span>
+                          </button>
+                        );
+                      })}
+                    </div>
+
+                    <div style={{ marginTop: 14, display: "flex", flexWrap: "wrap", gap: 8 }}>
+                      {([1, 2, 3] as const).map((n) => (
                         <button
-                          key={alt.id}
+                          key={n}
                           type="button"
-                          className={`vx-aula-opcion ${respPruebaMod[ej.id] === alt.id ? "elegida" : ""}`}
-                          onClick={() => setRespPruebaMod((prev) => ({ ...prev, [ej.id]: alt.id }))}
+                          className="vx-aula-btn-suave"
+                          onClick={() => setNivelPistaPorEj((prev) => ({ ...prev, [ejercicioActual.id]: n }))}
                         >
-                          <strong style={{ color: "var(--vx-primary, #1A4B8C)" }}>{alt.id.toUpperCase()}.</strong>
-                          <span>{alt.texto}</span>
+                          <Lightbulb size={14} />
+                          Pista {n}
                         </button>
                       ))}
                     </div>
-                  ))}
 
-                  {resPruebaMod && (
-                    <div
-                      style={{
-                        padding: "14px 16px",
-                        borderRadius: 12,
-                        background: resPruebaMod.aprobado ? "#EBF2FB" : "#FFF3EE",
-                        border: `1px solid ${resPruebaMod.aprobado ? "#B9D4F5" : "#F3C3B2"}`,
-                        marginBottom: 16,
-                      }}
-                    >
-                      <strong>
-                        Resultado: {resPruebaMod.pct} % ·{" "}
-                        {resPruebaMod.aprobado
-                          ? `Módulo ${pruebaModuloIdx + 1} aprobado. Ya desbloqueaste el Módulo ${pruebaModuloIdx + 2}.`
-                          : "Aún no alcanzas el 70 %. Repasa los contenidos del módulo e inténtalo nuevamente."}
-                      </strong>
+                    {nivelPistaActual && (
+                      <div style={{ marginTop: 12, padding: "12px 14px", borderRadius: 12, background: "#FDF6EC", border: "1px solid #F0D9B5", fontSize: 14 }}>
+                        <strong>Pista {nivelPistaActual}:</strong> {pistaPorNivel(ejercicioActual, nivelPistaActual)}
+                      </div>
+                    )}
+
+                    {respActual && (
+                      <div
+                        style={{
+                          marginTop: 14,
+                          padding: "12px 16px",
+                          borderRadius: 12,
+                          background: respActual.correcta ? "#EBF2FB" : "#FFF3EE",
+                          border: `1px solid ${respActual.correcta ? "#B9D4F5" : "#F3C3B2"}`,
+                          fontSize: 14,
+                        }}
+                      >
+                        <strong>{respActual.correcta ? "Bien resuelto." : "Casi, revisa la pista e inténtalo de nuevo."}</strong>
+                        {respActual.explicacion && <p style={{ margin: "6px 0 0" }}>{respActual.explicacion}</p>}
+                      </div>
+                    )}
+
+                    {verBorrador && (
+                      <div style={{ marginTop: 18 }}>
+                        <BorradorDigital titulo="Borrador de práctica" />
+                      </div>
+                    )}
+
+                    <div className="vx-aula-footer-nav">
+                      <button
+                        type="button"
+                        className="vx-aula-btn-suave"
+                        onClick={() => (idxPractica > 0 ? setIdxPractica((i) => i - 1) : cambiarPaso("estudiar"))}
+                      >
+                        <ArrowLeft size={15} />
+                        {idxPractica > 0 ? "Ejercicio anterior" : "Volver a Estudiar"}
+                      </button>
+                      {idxPractica + 1 < leccion.ejerciciosPractica.length ? (
+                        <button type="button" className="vx-aula-btn-primario" onClick={() => setIdxPractica((i) => i + 1)}>
+                          Siguiente ejercicio
+                          <ArrowRight size={16} />
+                        </button>
+                      ) : (
+                        <button type="button" className="vx-aula-btn-primario" onClick={() => cambiarPaso("comprobar")}>
+                          Ir a Comprobar
+                          <ArrowRight size={16} />
+                        </button>
+                      )}
                     </div>
-                  )}
-
-                  <div className="vx-aula-footer-nav">
-                    <button type="button" className="vx-aula-btn-suave" onClick={() => setPruebaModuloIdx(null)}>
-                      <ArrowLeft size={15} />
-                      Volver al contenido
-                    </button>
-                    <button
-                      type="button"
-                      className="vx-aula-btn-primario"
-                      disabled={Object.keys(respPruebaMod).length < preguntas.length}
-                      onClick={() => evaluarPruebaModulo(pruebaModuloIdx)}
-                    >
-                      Enviar prueba final
-                    </button>
                   </div>
-                </div>
-              );
-            })()
-          ) : leccionActualBloqueada ? (
-            <div className="vx-aula-card vx-aula-placeholder">
-              <Lock size={40} style={{ color: "#B8531E", margin: "0 auto" }} />
-              <h3>Módulo {indiceModuloDeLeccion + 1} bloqueado</h3>
-              <p>
-                Para abrir <strong>{leccion.titulo}</strong>, primero debes aprobar con un <strong>70 % o más</strong> la prueba final del Módulo {indiceModuloDeLeccion}.
-              </p>
-              <button
-                type="button"
-                className="vx-aula-btn-primario"
-                onClick={() => {
-                  const primeroAbierto = leccionesAgrupadas[0]?.[1]?.[0];
-                  if (primeroAbierto) navegarAOa(primeroAbierto.oaId);
-                }}
-              >
-                Ir al Módulo 1 abierto
-              </button>
-            </div>
-          ) : (
-          <>
-          {(() => {
-            const contenidosDelModulo = lecciones.filter((l) => (l.modulo || "Unidad 1") === (leccion.modulo || "Unidad 1"));
-            const posEnModulo = contenidosDelModulo.findIndex((l) => l.oaId === leccion.oaId);
-            const siguienteEnModulo = posEnModulo >= 0 && posEnModulo + 1 < contenidosDelModulo.length
-              ? contenidosDelModulo[posEnModulo + 1]
-              : null;
-            return (
-              <div className="vx-aula-cabecera">
-                <p className="vx-aula-kicker">
-                  {leccion.modulo} · Contenido {posEnModulo >= 0 ? posEnModulo + 1 : 1} de {contenidosDelModulo.length || 1}
-                </p>
-                <h1 className="vx-aula-h1">{leccion.titulo}</h1>
-                <p className="vx-aula-objetivo">{leccion.objetivo}</p>
-                <div
-                  className="vx-aula-ahora-banner"
-                  style={{
-                    marginTop: 14,
-                    padding: "11px 16px",
-                    borderRadius: 12,
-                    background: "var(--vx-card, #FFFFFF)",
-                    color: "var(--vx-ink, #14171F)",
-                    border: "1px solid var(--vx-line, #E6E0D6)",
-                    display: "flex",
-                    flexWrap: "wrap",
-                    alignItems: "center",
-                    justifyContent: "space-between",
-                    gap: 10,
-                    fontSize: 13.5,
-                  }}
-                >
-                  <span>
-                    <strong style={{ color: "var(--vx-primary, #1A4B8C)" }}>Estás viendo ahora:</strong> {leccion.titulo}
-                  </span>
-                  {siguienteEnModulo ? (
-                    <button
-                      type="button"
-                      onClick={() => navegarAOa(siguienteEnModulo.oaId)}
-                      style={{
-                        border: "none",
-                        background: "var(--vx-surface, #F3EFE8)",
-                        color: "var(--vx-ink, #14171F)",
-                        padding: "5px 12px",
-                        borderRadius: 999,
-                        fontSize: 12.5,
-                        fontWeight: 600,
-                        cursor: "pointer",
-                      }}
-                    >
-                      Después verás: {siguienteEnModulo.titulo} →
-                    </button>
-                  ) : (
-                    <span style={{ fontSize: 12.5, fontWeight: 600, color: "#B8531E" }}>
-                      Último contenido de este módulo
-                    </span>
-                  )}
-                </div>
-              </div>
-            );
-          })()}
+                )}
 
-          <nav className="vx-aula-stepper" aria-label="Pasos del capítulo">
-            <button
-              type="button"
-              className={`vx-aula-step-btn ${pasoSimple === "estudiar" ? "activo" : ""}`}
-              onClick={() => cambiarPaso("estudiar")}
-            >
-              <BookOpen size={16} />
-              1. Estudiar
-            </button>
-            <button
-              type="button"
-              className={`vx-aula-step-btn ${pasoSimple === "practicar" ? "activo" : ""}`}
-              onClick={() => cambiarPaso("practicar")}
-            >
-              <Pencil size={16} />
-              2. Practicar
-            </button>
-            <button
-              type="button"
-              className={`vx-aula-step-btn ${pasoSimple === "comprobar" ? "activo" : ""}`}
-              onClick={() => cambiarPaso("comprobar")}
-            >
-              <CheckCircle2 size={16} />
-              3. Comprobar
-            </button>
-          </nav>
+                {pasoSimple === "comprobar" && (
+                  <div className="vx-aula-card">
+                    <h2 style={{ fontFamily: "Newsreader, Georgia, serif", fontSize: 22, marginTop: 0 }}>
+                      Comprobación · {leccion.titulo}
+                    </h2>
+                    <p style={{ fontSize: 14.5, color: "var(--vx-muted, #525A6B)", marginBottom: 20 }}>
+                      Responde estas 3 preguntas sin reloj para confirmar tu dominio antes de pasar al siguiente capítulo.
+                    </p>
 
-          {errorAccion && (
-            <div className="vx-aula-card" style={{ borderColor: "#C85A32", background: "#FFF6F2", padding: "14px 18px" }}>
-              <strong>Aviso:</strong> {errorAccion}
-            </div>
-          )}
-
-          {pasoSimple === "estudiar" && (
-            <>
-              <div className="vx-aula-formatos" role="tablist" aria-label="Formatos de estudio del capítulo">
-                <button
-                  type="button"
-                  role="tab"
-                  aria-selected={formatoEstudio === "libro"}
-                  className={`vx-aula-formato-btn ${formatoEstudio === "libro" ? "activo" : ""}`}
-                  onClick={() => setFormatoEstudio("libro")}
-                >
-                  <BookOpen size={15} />
-                  Libro Editorial
-                </button>
-                <button
-                  type="button"
-                  role="tab"
-                  aria-selected={formatoEstudio === "video"}
-                  className={`vx-aula-formato-btn ${formatoEstudio === "video" ? "activo" : ""}`}
-                  onClick={() => setFormatoEstudio("video")}
-                >
-                  <Film size={15} />
-                  Video
-                  {!videoUrl && <span className="vx-aula-formato-tag">Próximamente</span>}
-                </button>
-                <button
-                  type="button"
-                  role="tab"
-                  aria-selected={formatoEstudio === "presentacion"}
-                  className={`vx-aula-formato-btn ${formatoEstudio === "presentacion" ? "activo" : ""}`}
-                  onClick={() => setFormatoEstudio("presentacion")}
-                >
-                  <Presentation size={15} />
-                  Presentación
-                  {!presentacionUrl && <span className="vx-aula-formato-tag">Próximamente</span>}
-                </button>
-                <button
-                  type="button"
-                  role="tab"
-                  aria-selected={formatoEstudio === "infografia"}
-                  className={`vx-aula-formato-btn ${formatoEstudio === "infografia" ? "activo" : ""}`}
-                  onClick={() => setFormatoEstudio("infografia")}
-                >
-                  <ImageIcon size={15} />
-                  Infografía
-                </button>
-                <button
-                  type="button"
-                  role="tab"
-                  aria-selected={formatoEstudio === "audio"}
-                  className={`vx-aula-formato-btn ${formatoEstudio === "audio" ? "activo" : ""}`}
-                  onClick={() => setFormatoEstudio("audio")}
-                >
-                  <Headphones size={15} />
-                  Audio
-                  {!audioUrl && <span className="vx-aula-formato-tag">Voz guía</span>}
-                </button>
-              </div>
-
-              {formatoEstudio === "libro" && (
-                <GuiaEstudioModulo
-                  curso={asignaturaActiva?.nivel ?? leccion.curso ?? "5.º Básico"}
-                  asignatura={asignaturaActiva?.asignatura ?? leccion.asignatura ?? "Matemática"}
-                  modulo={leccion.modulo}
-                  lecciones={lecciones}
-                  oaActualId={leccion.oaId}
-                  onVolverAula={() => cambiarPaso("practicar")}
-                  onIrAlAula={(oaIdDestino, pasoDestino) => {
-                    if (oaIdDestino !== leccion.oaId) {
-                      navegarAOa(oaIdDestino);
-                    } else {
-                      cambiarPaso(pasoDbASimple(pasoDestino));
-                    }
-                  }}
-                />
-              )}
-
-              {formatoEstudio === "video" && (
-                <div className="vx-aula-card">
-                  {videoUrl ? (
-                    <video controls src={videoUrl} style={{ width: "100%", borderRadius: 12 }} />
-                  ) : (
-                    <div className="vx-aula-placeholder">
-                      <Film size={36} style={{ color: "var(--vx-primary, #1A4B8C)", margin: "0 auto" }} />
-                      <h3>Video explicativo en producción</h3>
-                      <p>
-                        Aquí se mostrará la cápsula en video de <strong>{leccion.titulo}</strong> (3 a 5 minutos). Mientras tanto, ya tienes el contenido completo listo en el Modo Libro Editorial.
-                      </p>
-                      <button type="button" className="vx-aula-btn-primario" onClick={() => setFormatoEstudio("libro")}>
-                        Volver al Libro Editorial
-                      </button>
-                    </div>
-                  )}
-                </div>
-              )}
-
-              {formatoEstudio === "presentacion" && (
-                <div className="vx-aula-card">
-                  {presentacionUrl ? (
-                    <iframe
-                      src={presentacionUrl}
-                      title={`Presentación ${leccion.titulo}`}
-                      style={{ width: "100%", height: 520, border: "none", borderRadius: 12 }}
-                    />
-                  ) : (
-                    <div className="vx-aula-placeholder">
-                      <Presentation size={36} style={{ color: "var(--vx-accent, #B8531E)", margin: "0 auto" }} />
-                      <h3>Presentación visual en producción</h3>
-                      <p>
-                        Aquí quedará disponible la presentación interactiva por diapositivas de <strong>{leccion.titulo}</strong>. Mientras tanto puedes estudiar el contenido completo en el Libro Editorial.
-                      </p>
-                      <button type="button" className="vx-aula-btn-primario" onClick={() => setFormatoEstudio("libro")}>
-                        Volver al Libro Editorial
-                      </button>
-                    </div>
-                  )}
-                </div>
-              )}
-
-              {formatoEstudio === "infografia" && (
-                <div className="vx-aula-card">
-                  <h2 style={{ fontFamily: "Newsreader, Georgia, serif", fontSize: 22, marginTop: 0 }}>
-                    Síntesis visual · {leccion.titulo}
-                  </h2>
-                  <p style={{ fontSize: 14, color: "var(--vx-muted, #525A6B)", marginBottom: 18 }}>
-                    Resumen de conceptos clave y mapa mental del capítulo (lámina ilustrada descargable en producción).
-                  </p>
-                  <div style={{ display: "grid", gap: 12, gridTemplateColumns: "repeat(auto-fit, minmax(220px, 1fr))", marginBottom: 18 }}>
-                    {leccion.apoyos.mapaMental.map((m) => (
-                      <div key={m.nodo} style={{ padding: 14, borderRadius: 12, background: "#FAF8F5", border: "1px solid var(--vx-line, #E6E0D6)" }}>
-                        <strong style={{ display: "block", color: "var(--vx-primary, #1A4B8C)", marginBottom: 4 }}>{m.nodo}</strong>
-                        <span style={{ fontSize: 13.5, lineHeight: 1.5, color: "#2F3644" }}>{m.detalle}</span>
+                    {leccion.ejerciciosComprobacion.map((ej, idx) => (
+                      <div key={ej.id} style={{ marginBottom: 20, paddingBottom: 16, borderBottom: "1px solid #F1ECE3" }}>
+                        <p style={{ fontWeight: 600, fontSize: 15, marginBottom: 10 }}>
+                          {idx + 1}. {ej.enunciado}
+                        </p>
+                        {ej.alternativas.map((alt) => {
+                          const elegida = respComprueba[ej.id] === alt.id;
+                          return (
+                            <button
+                              key={alt.id}
+                              type="button"
+                              className={`vx-aula-opcion ${elegida ? "elegida" : ""}`}
+                              onClick={() => setRespComprueba((prev) => ({ ...prev, [ej.id]: alt.id }))}
+                            >
+                              <strong style={{ color: "var(--vx-primary, #1A4B8C)" }}>{alt.id.toUpperCase()}.</strong>
+                              <span>{alt.texto}</span>
+                            </button>
+                          );
+                        })}
+                        {resComprueba && (
+                          <p style={{ fontSize: 13.5, marginTop: 6, color: resComprueba.detalle[ej.id] ? "var(--vx-primary, #1A4B8C)" : "#B8531E" }}>
+                            {resComprueba.detalle[ej.id] ? "Respuesta lograda." : "Conviene repasar esta pregunta en el Libro Editorial."}
+                            {resComprueba.explicaciones?.[ej.id] ? ` ${resComprueba.explicaciones[ej.id]}` : ""}
+                          </p>
+                        )}
                       </div>
                     ))}
-                  </div>
-                  {leccion.apoyos.infografiaResumen.length > 0 && (
-                    <ul style={{ paddingLeft: 20, margin: 0, fontSize: 14.5, lineHeight: 1.65 }}>
-                      {leccion.apoyos.infografiaResumen.map((linea, i) => (
-                        <li key={i}>{linea}</li>
-                      ))}
-                    </ul>
-                  )}
-                </div>
-              )}
 
-              {formatoEstudio === "audio" && (
-                <div className="vx-aula-card">
-                  {audioUrl ? (
-                    <audio controls src={audioUrl} style={{ width: "100%" }} />
-                  ) : (
-                    <div className="vx-aula-placeholder">
-                      <Headphones size={36} style={{ color: "var(--vx-primary, #1A4B8C)", margin: "0 auto" }} />
-                      <h3>Audio resumen del capítulo</h3>
-                      <p>
-                        El podcast narrado de estudio está en producción. Mientras tanto, puedes escuchar el resumen guiado en voz alta ahora mismo.
-                      </p>
-                      {voz.soporta && (
+                    {resComprueba && (
+                      <div
+                        style={{
+                          padding: "14px 16px",
+                          borderRadius: 12,
+                          background: resComprueba.estado === "logrado" ? "#EBF2FB" : "#FDF6EC",
+                          border: `1px solid ${resComprueba.estado === "logrado" ? "#B9D4F5" : "#F0D9B5"}`,
+                          marginBottom: 16,
+                        }}
+                      >
+                        <strong>
+                          {resComprueba.estado === "logrado"
+                            ? "Capítulo logrado. Ya puedes avanzar al siguiente tema."
+                            : "Buen intento. Revisa el Libro Editorial y vuelve a comprobar cuando te sientas listo."}
+                        </strong>
+                      </div>
+                    )}
+
+                    <div className="vx-aula-footer-nav">
+                      <button type="button" className="vx-aula-btn-suave" onClick={() => cambiarPaso("practicar")}>
+                        <ArrowLeft size={15} />
+                        Volver a Practicar
+                      </button>
+                      <div style={{ display: "flex", gap: 10 }}>
                         <button
                           type="button"
                           className="vx-aula-btn-primario"
-                          onClick={() => voz.alternar(`${leccion.codigo}. ${leccion.titulo}. ${leccion.objetivo}. ${leccion.ejemploResuelto.pasos.join(". ")}`)}
+                          disabled={
+                            comprobarMutation.isPending ||
+                            Object.keys(respComprueba).length < leccion.ejerciciosComprobacion.length
+                          }
+                          onClick={() => comprobarMutation.mutate({ respuestas: respComprueba, origen: "normal" })}
                         >
-                          {voz.hablando ? <VolumeX size={16} /> : <Volume2 size={16} />}
-                          {voz.hablando ? "Detener lectura" : "Escuchar resumen en voz alta"}
+                          {comprobarMutation.isPending ? "Revisando..." : "Enviar comprobación"}
                         </button>
-                      )}
+                        {siguienteLeccion && (
+                          <button
+                            type="button"
+                            className="vx-aula-btn-suave"
+                            onClick={() => navegarAOa(siguienteLeccion.oaId)}
+                          >
+                            Siguiente capítulo
+                            <ArrowRight size={15} />
+                          </button>
+                        )}
+                      </div>
                     </div>
-                  )}
-                </div>
-              )}
-
-              <div className="vx-aula-footer-nav">
-                <span style={{ fontSize: 13, color: "var(--vx-muted, #5A6273)" }}>
-                  Cuando termines de revisar el capítulo, pasa a practicar.
-                </span>
-                <button type="button" className="vx-aula-btn-primario" onClick={() => cambiarPaso("practicar")}>
-                  Continuar a Practicar
-                  <ArrowRight size={16} />
-                </button>
-              </div>
-            </>
-          )}
-
-          {pasoSimple === "practicar" && ejercicioActual && (
-            <div className="vx-aula-card">
-              <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: 12, marginBottom: 14 }}>
-                <span style={{ fontSize: 12.5, fontWeight: 700, color: "var(--vx-primary, #1A4B8C)" }}>
-                  Ejercicio {idxPractica + 1} de {leccion.ejerciciosPractica.length}
-                </span>
-                <button type="button" className="vx-aula-btn-suave" onClick={() => setVerBorrador((v) => !v)}>
-                  <Pencil size={14} />
-                  {verBorrador ? "Ocultar borrador" : "Borrador digital"}
-                </button>
-              </div>
-
-              <p style={{ fontSize: 16.5, fontWeight: 600, lineHeight: 1.5, marginBottom: 16 }}>
-                {ejercicioActual.enunciado}
-              </p>
-
-              <div>
-                {ejercicioActual.alternativas.map((alt) => {
-                  const elegida = respActual?.opcionId === alt.id;
-                  return (
-                    <button
-                      key={alt.id}
-                      type="button"
-                      className={`vx-aula-opcion ${elegida ? "elegida" : ""}`}
-                      disabled={registrarPracticaMutation.isPending}
-                      onClick={() =>
-                        registrarPracticaMutation.mutate({
-                          oaId: leccion.oaId,
-                          preguntaId: ejercicioActual.id,
-                          opcionId: alt.id,
-                          usoPista: Boolean(nivelPistaActual),
-                          clientSubmissionId: `${leccion.oaId}-${ejercicioActual.id}-${Date.now()}`,
-                        })
-                      }
-                    >
-                      <strong style={{ color: "var(--vx-primary, #1A4B8C)" }}>{alt.id.toUpperCase()}.</strong>
-                      <span>{alt.texto}</span>
-                    </button>
-                  );
-                })}
-              </div>
-
-              <div style={{ marginTop: 14, display: "flex", flexWrap: "wrap", gap: 8 }}>
-                {([1, 2, 3] as const).map((n) => (
-                  <button
-                    key={n}
-                    type="button"
-                    className="vx-aula-btn-suave"
-                    onClick={() => setNivelPistaPorEj((prev) => ({ ...prev, [ejercicioActual.id]: n }))}
-                  >
-                    <Lightbulb size={14} />
-                    Pista {n}
-                  </button>
-                ))}
-              </div>
-
-              {nivelPistaActual && (
-                <div style={{ marginTop: 12, padding: "12px 14px", borderRadius: 12, background: "#FDF6EC", border: "1px solid #F0D9B5", fontSize: 14 }}>
-                  <strong>Pista {nivelPistaActual}:</strong> {pistaPorNivel(ejercicioActual, nivelPistaActual)}
-                </div>
-              )}
-
-              {respActual && (
-                <div
-                  style={{
-                    marginTop: 14,
-                    padding: "12px 16px",
-                    borderRadius: 12,
-                    background: respActual.correcta ? "#EBF2FB" : "#FFF3EE",
-                    border: `1px solid ${respActual.correcta ? "#B9D4F5" : "#F3C3B2"}`,
-                    fontSize: 14,
-                  }}
-                >
-                  <strong>{respActual.correcta ? "Bien resuelto." : "Casi, revisa la pista e inténtalo de nuevo."}</strong>
-                  {respActual.explicacion && <p style={{ margin: "6px 0 0" }}>{respActual.explicacion}</p>}
-                </div>
-              )}
-
-              {verBorrador && (
-                <div style={{ marginTop: 18 }}>
-                  <BorradorDigital titulo="Borrador de práctica" />
-                </div>
-              )}
-
-              <div className="vx-aula-footer-nav">
-                <button
-                  type="button"
-                  className="vx-aula-btn-suave"
-                  onClick={() => (idxPractica > 0 ? setIdxPractica((i) => i - 1) : cambiarPaso("estudiar"))}
-                >
-                  <ArrowLeft size={15} />
-                  {idxPractica > 0 ? "Ejercicio anterior" : "Volver a Estudiar"}
-                </button>
-                {idxPractica + 1 < leccion.ejerciciosPractica.length ? (
-                  <button type="button" className="vx-aula-btn-primario" onClick={() => setIdxPractica((i) => i + 1)}>
-                    Siguiente ejercicio
-                    <ArrowRight size={16} />
-                  </button>
-                ) : (
-                  <button type="button" className="vx-aula-btn-primario" onClick={() => cambiarPaso("comprobar")}>
-                    Ir a Comprobar
-                    <ArrowRight size={16} />
-                  </button>
+                  </div>
                 )}
-              </div>
-            </div>
-          )}
+              </>
+            )}
+          </main>
+        </div>
 
-          {pasoSimple === "comprobar" && (
-            <div className="vx-aula-card">
-              <h2 style={{ fontFamily: "Newsreader, Georgia, serif", fontSize: 22, marginTop: 0 }}>
-                Comprobación · {leccion.titulo}
-              </h2>
-              <p style={{ fontSize: 14.5, color: "var(--vx-muted, #525A6B)", marginBottom: 20 }}>
-                Responde estas 3 preguntas sin reloj para confirmar tu dominio antes de pasar al siguiente capítulo.
-              </p>
-
-              {leccion.ejerciciosComprobacion.map((ej, idx) => (
-                <div key={ej.id} style={{ marginBottom: 20, paddingBottom: 16, borderBottom: "1px solid #F1ECE3" }}>
-                  <p style={{ fontWeight: 600, fontSize: 15, marginBottom: 10 }}>
-                    {idx + 1}. {ej.enunciado}
-                  </p>
-                  {ej.alternativas.map((alt) => {
-                    const elegida = respComprueba[ej.id] === alt.id;
-                    return (
-                      <button
-                        key={alt.id}
-                        type="button"
-                        className={`vx-aula-opcion ${elegida ? "elegida" : ""}`}
-                        onClick={() => setRespComprueba((prev) => ({ ...prev, [ej.id]: alt.id }))}
-                      >
-                        <strong style={{ color: "var(--vx-primary, #1A4B8C)" }}>{alt.id.toUpperCase()}.</strong>
-                        <span>{alt.texto}</span>
-                      </button>
-                    );
-                  })}
-                  {resComprueba && (
-                    <p style={{ fontSize: 13.5, marginTop: 6, color: resComprueba.detalle[ej.id] ? "var(--vx-primary, #1A4B8C)" : "#B8531E" }}>
-                      {resComprueba.detalle[ej.id] ? "Respuesta lograda." : "Conviene repasar esta pregunta en el Libro Editorial."}
-                      {resComprueba.explicaciones?.[ej.id] ? ` ${resComprueba.explicaciones[ej.id]}` : ""}
-                    </p>
-                  )}
-                </div>
-              ))}
-
-              {resComprueba && (
-                <div
-                  style={{
-                    padding: "14px 16px",
-                    borderRadius: 12,
-                    background: resComprueba.estado === "logrado" ? "#EBF2FB" : "#FDF6EC",
-                    border: `1px solid ${resComprueba.estado === "logrado" ? "#B9D4F5" : "#F0D9B5"}`,
-                    marginBottom: 16,
-                  }}
-                >
-                  <strong>
-                    {resComprueba.estado === "logrado"
-                      ? "Capítulo logrado. Ya puedes avanzar al siguiente tema."
-                      : "Buen intento. Revisa el Libro Editorial y vuelve a comprobar cuando te sientas listo."}
-                  </strong>
-                </div>
-              )}
-
-              <div className="vx-aula-footer-nav">
-                <button type="button" className="vx-aula-btn-suave" onClick={() => cambiarPaso("practicar")}>
-                  <ArrowLeft size={15} />
-                  Volver a Practicar
-                </button>
-                <div style={{ display: "flex", gap: 10 }}>
-                  <button
-                    type="button"
-                    className="vx-aula-btn-primario"
-                    disabled={
-                      comprobarMutation.isPending ||
-                      Object.keys(respComprueba).length < leccion.ejerciciosComprobacion.length
-                    }
-                    onClick={() => comprobarMutation.mutate({ respuestas: respComprueba, origen: "normal" })}
-                  >
-                    {comprobarMutation.isPending ? "Revisando..." : "Enviar comprobación"}
-                  </button>
-                  {siguienteLeccion && (
-                    <button
-                      type="button"
-                      className="vx-aula-btn-suave"
-                      onClick={() => navegarAOa(siguienteLeccion.oaId)}
-                    >
-                      Siguiente capítulo
-                      <ArrowRight size={15} />
-                    </button>
-                  )}
-                </div>
-              </div>
-            </div>
-          )}
-          </>
-          )}
-        </main>
+        <VorticeNavegacionMovil variante="estudiante" activo="/vortice/aula" />
       </div>
-
-      <VorticeNavegacionMovil variante="estudiante" activo="/vortice/aula" />
-    </div>
-  );
+      );
 }

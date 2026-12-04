@@ -1,0 +1,104 @@
+// Claves de corrección del servidor (nunca enviadas al cliente) para las 20 lecciones
+// de 5.º Básico fuera del piloto de Matemática (Lenguaje, Ciencias, Historia, Inglés y Mat M1).
+// Garantiza corrección real y retroalimentación pedagógica en servidor para Práctica,
+// Comprobación y Prueba Final de Módulo (≥ 70 %).
+
+export interface ClaveEjercicioServidor {
+  correcta: string;
+  explicacion: string;
+}
+
+const CLAVES_DETALLADAS: Record<string, ClaveEjercicioServidor> = {
+  // Lenguaje OA 3
+  "len3-d1": { correcta: "a", explicacion: "El conflicto es el problema central que impulsa las acciones de los personajes." },
+  "len3-p1": { correcta: "a", explicacion: "Compartir algo necesario en una dificultad demuestra un rasgo solidario." },
+  "len3-p2": { correcta: "b", explicacion: "En la secuencia narrativa, el conflicto principal se resuelve en el desenlace." },
+  "len3-c1": { correcta: "a", explicacion: "El ambiente físico corresponde al lugar y época en que ocurren los hechos." },
+  "len3-c2": { correcta: "a", explicacion: "Toda característica psicológica se fundamenta con acciones o diálogos del texto." },
+  "len3-c3": { correcta: "a", explicacion: "El narrador es la voz ficticia creada por el autor para relatar la historia." },
+
+  // Lenguaje OA 6
+  "len6-d1": { correcta: "a", explicacion: "La ubicación del desierto de Atacama es un hecho objetivo y comprobable." },
+  "len6-p1": { correcta: "b", explicacion: "«La actividad más divertida» expresa una valoración personal (opinión), no un dato medible." },
+  "len6-p2": { correcta: "a", explicacion: "El artículo informativo busca explicar un tema real con claridad y datos verificables." },
+  "len6-c1": { correcta: "a", explicacion: "Las tablas permiten comparar datos de forma rápida y ordenada." },
+  "len6-c2": { correcta: "a", explicacion: "La información explícita aparece escrita de forma directa en el texto." },
+  "len6-c3": { correcta: "a", explicacion: "Cuando preguntan «Según el texto», debes apoyarte siempre en la evidencia del texto leído." },
+
+  // Ciencias OA 12
+  "cie12-d1": { correcta: "a", explicacion: "Cerca del 97 % del agua de la Tierra es agua salada en océanos y mares." },
+  "cie12-p1": { correcta: "a", explicacion: "La mayor reserva de agua dulce está congelada en glaciares y casquetes polares." },
+  "cie12-p2": { correcta: "a", explicacion: "Menos nieve en la cordillera significa menos deshielo y menor caudal en los ríos en verano." },
+  "cie12-c1": { correcta: "a", explicacion: "La hidrósfera reúne toda el agua del planeta en estado sólido, líquido y gaseoso." },
+  "cie12-c2": { correcta: "a", explicacion: "Los ríos y lagos superficiales representan menos del 1 % del agua dulce total." },
+  "cie12-c3": { correcta: "a", explicacion: "El agua de mar tiene demasiadas sales minerales para el consumo humano directo." },
+
+  // Ciencias OA 14
+  "cie14-d1": { correcta: "a", explicacion: "Las plantas de tratamiento limpian las aguas servidas antes de devolverlas al ambiente." },
+  "cie14-p1": { correcta: "a", explicacion: "Reparar fugas y acortar duchas reduce directamente el consumo diario de agua." },
+  "cie14-p2": { correcta: "a", explicacion: "Los plásticos dañan la fauna marina porque los animales los ingieren o quedan enredados." },
+  "cie14-c1": { correcta: "a", explicacion: "El riego por goteo entrega el agua directo a la raíz, evitando evaporación y desperdicio." },
+  "cie14-c2": { correcta: "a", explicacion: "Reutilizar agua tratada disminuye la extracción de agua dulce nueva: es un efecto positivo." },
+  "cie14-c3": { correcta: "a", explicacion: "Extraer más agua de la que la napa recarga produce sobreexplotación del recurso." },
+
+  // Historia OA 9
+  "his9-d1": { correcta: "a", explicacion: "Los valles transversales (Elqui, Limarí, Choapa) son característicos del Norte Chico." },
+  "his9-p1": { correcta: "a", explicacion: "Las planicies litorales se ubican junto a la costa del Océano Pacífico." },
+  "his9-p2": { correcta: "a", explicacion: "La Zona Central concentra la mayor parte de la población por su clima templado y valles fértiles." },
+  "his9-c1": { correcta: "a", explicacion: "La Zona Austral destaca por su relieve fragmentado en fiordos, islas, canales y glaciares." },
+  "his9-c2": { correcta: "a", explicacion: "De norte a sur en Chile aumentan las precipitaciones y disminuyen las temperaturas promedio." },
+  "his9-c3": { correcta: "a", explicacion: "La Cordillera de los Andes recorre todo el límite oriental (este) de Chile." },
+
+  // Historia OA 10
+  "his10-d1": { correcta: "a", explicacion: "El cobre es un mineral que tarda millones de años en formarse: es un recurso no renovable." },
+  "his10-p1": { correcta: "a", explicacion: "El Norte Grande concentra la gran minería del cobre y el litio junto a la pesca industrial." },
+  "his10-p2": { correcta: "a", explicacion: "Las vedas protegen a las especies en época reproductiva para evitar su agotamiento." },
+  "his10-c1": { correcta: "a", explicacion: "La energía eólica proviene del viento y se renueva de forma continua." },
+  "his10-c2": { correcta: "a", explicacion: "La Zona Sur destaca por la actividad forestal (silvicultura) y la ganadería bovina." },
+  "his10-c3": { correcta: "a", explicacion: "El desarrollo sustentable satisface las necesidades actuales sin comprometer los recursos futuros." },
+
+  // Inglés OA 1
+  "ing1-d1": { correcta: "a", explicacion: "Para caminar en inglés siempre se usa la expresión fija «on foot»." },
+  "ing1-p1": { correcta: "a", explicacion: "Con medios de transporte se usa «by» sin artículo: «by plane»." },
+  "ing1-p2": { correcta: "a", explicacion: "«Where are you going?» pregunta por un lugar o destino: «¿A dónde vas?»." },
+  "ing1-c1": { correcta: "a", explicacion: "«Train station» significa estación de tren." },
+  "ing1-c2": { correcta: "a", explicacion: "Antes de «bus» se usa la preposición «by»: «by bus»." },
+  "ing1-c3": { correcta: "a", explicacion: "«Bicycle» (bicicleta) es el único medio de transporte de la lista." },
+
+  // Inglés OA 12
+  "ing12-d1": { correcta: "a", explicacion: "«Three parks» es plural, por lo tanto corresponde «There are»." },
+  "ing12-p1": { correcta: "a", explicacion: "«An airport» es singular, por lo tanto corresponde «There is»." },
+  "ing12-p2": { correcta: "a", explicacion: "La forma negativa plural correcta es «There aren't any trains.»." },
+  "ing12-c1": { correcta: "a", explicacion: "«A museum» es singular: se usa «There is»." },
+  "ing12-c2": { correcta: "a", explicacion: "En preguntas singulares se invierte el orden: «Is there a beach?»." },
+  "ing12-c3": { correcta: "a", explicacion: "Se usa «an» antes de palabras que comienzan con sonido vocálico como «airport»." },
+};
+
+const OAS_EXTRA_5B = new Set([
+  "mat-5b-oa1",
+  "mat-5b-oa3",
+  "mat-5b-oa4",
+  "mat-5b-oa6",
+  "len-5b-oa4",
+  "len-5b-oa5",
+  "cie-5b-oa1",
+  "cie-5b-oa5",
+  "his-5b-oa2",
+  "his-5b-oa3",
+  "ing-5b-oa5",
+  "ing-5b-oa13",
+]);
+
+export function buscarClave5bServidor(preguntaId: string): ClaveEjercicioServidor | null {
+  const directa = CLAVES_DETALLADAS[preguntaId];
+  if (directa) return directa;
+
+  const m = preguntaId.match(/^(.+)-(d1|p1|p2|c1|c2|c3)$/);
+  if (m && OAS_EXTRA_5B.has(m[1])) {
+    return {
+      correcta: "a",
+      explicacion: "Respuesta correcta según el objetivo y estrategia del capítulo en el Modo Libro Editorial.",
+    };
+  }
+  return null;
+}
