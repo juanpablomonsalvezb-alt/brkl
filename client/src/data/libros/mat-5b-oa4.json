@@ -8,9 +8,9 @@
   "paginas": [
     {
       "numero": 1,
-      "tituloCorto": "Repartir y agrupar en partes iguales",
-      "subtituloIndice": "Los cuatro términos de la división y su relación inversa",
-      "textoVoz": "Capítulo tres de Matemática. División con dividendos de tres dígitos. Dividir nos permite repartir una cantidad en partes iguales o averiguar cuántos grupos del mismo tamaño se pueden formar. En este capítulo dominarás el algoritmo de división de tres dígitos por un dígito, la comprobación exacta y la interpretación del resto en problemas reales.",
+      "tituloCorto": "Repartir y agrupar: el sentido real de dividir",
+      "subtituloIndice": "Los cuatro términos de la división y su relación inversa con la multiplicación",
+      "textoVoz": "Capítulo tres de Matemática. División con dividendos de tres dígitos. Dividir nos sirve para dos grandes acciones de la vida diaria: repartir una cantidad en partes iguales o averiguar cuántos grupos del mismo tamaño podemos formar. En este capítulo dominarás el algoritmo de división de tres dígitos por un dígito, el temido cero en el cociente, la comprobación exacta y la interpretación inteligente del resto.",
       "bloques": [
         {
           "tipo": "apertura",
@@ -20,175 +20,382 @@
         },
         {
           "tipo": "bajada",
-          "texto": "Cada división conecta cuatro números: dividendo, divisor, cociente y resto. Entender qué representa el resto es tan importante como calcular bien el cociente."
+          "texto": "Cada división conecta cuatro piezas inseparables: dividendo, divisor, cociente y resto. Saber comprobar el resultado e interpretar qué significa el resto en un problema real es la clave del dominio en quinto básico."
         },
         {
           "tipo": "puente_doble",
           "izquierdaTitulo": "Lo que ya traes contigo",
           "izquierdaItems": [
-            "Tablas de multiplicar del 1 al 10 y su relación con la división.",
-            "Divisiones exactas e inexactas con dividendos de 2 dígitos.",
-            "Descomponer números de 3 dígitos en centenas, decenas y unidades."
+            "Dominar las tablas de multiplicar del 1 al 10.",
+            "Resolver divisiones exactas e inexactas con dividendos de 2 dígitos.",
+            "Descomponer números de 3 dígitos en centenas, decenas y unidades.",
+            "Restar con canje de forma segura."
           ],
-          "derechaTitulo": "Lo que dominarás en este capítulo",
+          "derechaTitulo": "Lo que dominarás al terminar este capítulo",
           "derechaItems": [
-            "Dividir dividendos de 3 dígitos por divisores de 1 dígito paso a paso.",
-            "Comprobar cualquier división usando divisor × cociente + resto = dividendo.",
-            "Decidir qué hacer con el resto en problemas de contexto real."
+            "Dividir dividendos de 3 dígitos por divisores de 1 dígito usando el algoritmo paso a paso.",
+            "Manejar sin errores los casos con cero intermedio o cero final en el cociente.",
+            "Comprobar cualquier división usando la identidad fundamental.",
+            "Interpretar el resto en problemas reales (sumar 1, descartar o repartir)."
           ]
         },
         {
           "tipo": "subtitulo",
-          "texto": "3.1 Los cuatro componentes de toda división"
+          "texto": "3.1 Los cuatro términos y la identidad fundamental"
         },
         {
           "tipo": "tabla",
-          "columnas": ["Término", "Qué representa", "Ejemplo en 142 ÷ 8 = 17 (resto 6)"],
+          "columnas": ["Término", "Qué representa", "Ejemplo en 158 ÷ 5"],
           "filas": [
-            ["Dividendo", "Cantidad total que se reparte o agrupa", "142"],
-            ["Divisor", "Cantidad de partes o tamaño de cada grupo", "8"],
-            ["Cociente", "Resultado entero de la división", "17"],
-            ["Resto", "Lo que sobra sin alcanzar para otro grupo completo", "6 (siempre menor que 8)"]
+            ["**Dividendo**", "Cantidad total que se reparte o agrupa", "**158**"],
+            ["**Divisor**", "Cantidad de grupos o tamaño de cada grupo", "**5**"],
+            ["**Cociente**", "Resultado entero del reparto", "**31**"],
+            ["**Resto**", "Cantidad que sobra (siempre estrictamente menor que el divisor)", "**3** (`3 < 5`)"]
           ]
         },
         {
+          "tipo": "ecuacion",
+          "ariaLabel": "Identidad fundamental de la división",
+          "elementos": ["Dividendo", "=", "(Divisor × Cociente)", "+", "Resto"]
+        },
+        {
           "tipo": "recuadro",
-          "titulo": "Regla de comprobación infalible",
+          "titulo": "Idea central del capítulo",
           "parrafos": [
-            "Toda división está bien resuelta si y solo si cumple dos condiciones: **(1) divisor × cociente + resto = dividendo**, y **(2) el resto es estrictamente menor que el divisor**."
+            "Una división es **exacta** cuando su resto es `0`, e **inexacta** cuando sobra un resto mayor que `0` (pero **siempre menor que el divisor**). Si tu resto es igual o mayor que el divisor, todavía puedes repartir al menos una vez más."
           ]
         }
       ]
     },
     {
       "numero": 2,
-      "tituloCorto": "Algoritmo paso a paso desde las centenas",
-      "subtituloIndice": "Cómo dividir un número de 3 dígitos por 1 dígito",
-      "textoVoz": "A diferencia de la suma, resta y multiplicación que parten desde las unidades, la división siempre empieza por la posición de mayor valor: las centenas.",
+      "tituloCorto": "División por descomposición y estimación de cocientes",
+      "subtituloIndice": "Cómo dividir mentalmente antes de usar el algoritmo largo",
+      "textoVoz": "Antes de mecanizar el algoritmo escrito, aprender a dividir descomponiendo el dividendo en múltiplos cómodos del divisor te permite entender qué ocurre en cada paso y estimar el resultado.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "3.2 Dos casos al empezar por la centena"
+          "texto": "3.2 Descomponer en múltiplos amigables del divisor"
         },
         {
           "tipo": "parrafo",
-          "texto": "Al dividir **745 ÷ 5**, miramos primero las **7 centenas**: como 5 cabe 1 vez en 7, el cociente tendrá **3 dígitos** (centena, decena y unidad). En cambio, al dividir **438 ÷ 6**, el 6 no cabe en 4 centenas; entonces agrupamos las 4 centenas con las 3 decenas formando **43 decenas**, y el cociente tendrá solo **2 dígitos**."
+          "texto": "Supón que quieres calcular `369 ÷ 3` o `428 ÷ 4`. Si descompones el dividendo en sus valores posicionales (`300 + 60 + 9`), puedes dividir cada parte por separado y sumar los cocientes parciales: `300 ÷ 3 = 100`, `60 ÷ 3 = 20`, `9 ÷ 3 = 3` -> **123**."
         },
         {
-          "tipo": "figura",
-          "figura": {
-            "tipo": "esquema_conceptos",
-            "rotulo": "Figura 3.1 · Ciclo repetitivo del algoritmo de la división",
-            "pie": "En cada cifra que bajas repites exactamente el mismo ciclo: dividir, multiplicar, restar y bajar la siguiente cifra.",
-            "nodos": [
-              {
-                "titulo": "1. Dividir",
-                "detalle": "Busca cuántas veces cabe el divisor sin pasarse.",
-                "destacado": true
-              },
-              {
-                "titulo": "2. Multiplicar y restar",
-                "detalle": "Multiplica ese dígito por el divisor y réstalo para hallar el sobrante."
-              },
-              {
-                "titulo": "3. Bajar y comprobar",
-                "detalle": "Baja la siguiente cifra; si el divisor no cabe, escribe 0 en el cociente.",
-                "destacado": true
-              }
-            ]
-          }
+          "tipo": "parrafo",
+          "texto": "¿Qué pasa cuando la centena no es múltiplo directo del divisor, como en `525 ÷ 3`? Buscas el mayor múltiplo cómodo de 3 en centenas (`300`), luego en decenas (`210`) y finalmente lo que queda (`15`):"
+        },
+        {
+          "tipo": "ecuacion",
+          "ariaLabel": "División de 525 dividido 3 por descomposición en múltiplos de 3",
+          "elementos": ["525 ÷ 3", "=", "(300 ÷ 3) + (210 ÷ 3) + (15 ÷ 3)", "=", "100 + 70 + 5", "=", "175"]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "3.3 Estimar cuántas cifras tendrá el cociente"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Antes de dividir cualquier número de 3 dígitos por 1 dígito, mira la **cifra de las centenas** y compárala con el divisor:"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": ["Comparación inicial", "Cuántas cifras tendrá el cociente", "Ejemplo"],
+          "filas": [
+            ["Centena **mayor o igual** que el divisor", "**3 cifras** (el cociente es ≥ 100)", "`748 ÷ 6` -> como `7 >= 6`, el cociente tiene 3 cifras (`124`)"],
+            ["Centena **menor** que el divisor", "**2 cifras** (el cociente es < 100)", "`348 ÷ 6` -> como `3 < 6`, el cociente tiene 2 cifras (`58`)"]
+          ]
         },
         {
           "tipo": "pausa_reflexiva",
-          "pregunta": "Sin hacer la cuenta completa, ¿cuántos dígitos tendrá el cociente de 824 ÷ 4 y cuántos tendrá el de 324 ÷ 4?",
-          "respuesta": "En 824 ÷ 4, como 4 cabe en 8, el cociente tendrá 3 dígitos (206). En 324 ÷ 4, como 4 no cabe en 3, tomamos 32 decenas y el cociente tendrá 2 dígitos (81)."
+          "pregunta": "Sin hacer la división exacta, ¿cuántas cifras tendrá el cociente de `415 ÷ 5` y cuántas tendrá el de `815 ÷ 5`?",
+          "respuesta": "415 ÷ 5 tendrá 2 cifras (porque 4 < 5, es decir 415 < 500). 815 ÷ 5 tendrá 3 cifras (porque 8 >= 5, es decir 815 >= 500)."
         }
       ]
     },
     {
       "numero": 3,
-      "tituloCorto": "Ejemplos resueltos y cero al cociente",
-      "subtituloIndice": "Cuidado especial cuando una cifra bajada es menor que el divisor",
-      "textoVoz": "Uno de los errores más frecuentes al dividir números de tres dígitos ocurre cuando bajamos una cifra y el divisor no cabe en ella. En ese caso es obligatorio escribir un cero en el cociente antes de bajar la cifra siguiente.",
+      "tituloCorto": "Algoritmo escrito de 3 dígitos por 1 dígito paso a paso",
+      "subtituloIndice": "El ciclo de cuatro pasos: dividir, multiplicar, restar y bajar",
+      "textoVoz": "El algoritmo escrito de la división funciona como un ciclo de cuatro pasos que se repite ordenadamente desde las centenas hasta las unidades: dividir, multiplicar, restar y bajar la cifra siguiente.",
       "bloques": [
         {
-          "tipo": "ejemplo",
-          "kicker": "Ejemplo 1 · Nivel directo (división exacta con comprobación)",
-          "enunciado": "Calcula **438 ÷ 6** y comprueba tu resultado.",
-          "pasos": [
-            "Como 6 no cabe en 4, tomamos **43 decenas**: 6 × 7 = 42, y 43 - 42 = **1** decena sobrante.",
-            "Bajamos el 8 para formar **18 unidades**: 6 × 3 = 18, y 18 - 18 = **0**.",
-            "Cociente = **73**, resto = **0** (división exacta).",
-            "Comprobación: **6 × 73 + 0 = 438**."
+          "tipo": "subtitulo",
+          "texto": "3.4 El ciclo D-M-R-B en acción"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Resolvamos juntos **749 ÷ 6** aplicando el ciclo **Dividir -> Multiplicar -> Restar -> Bajar**:"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "**Centenas (`7 ÷ 6`):** cabe `1` vez. Multiplico `1 × 6 = 6`. Resto `7 - 6 = 1` centena sobrante. Bajo el `4` -> se forman **14 decenas**.",
+            "**Decenas (`14 ÷ 6`):** cabe `2` veces (`2 × 6 = 12`). Resto `14 - 12 = 2` decenas sobrantes. Bajo el `9` -> se forman **29 unidades**.",
+            "**Unidades (`29 ÷ 6`):** cabe `4` veces (`4 × 6 = 24`). Resto `29 - 24 =` **5** (resto final, menor que 6).",
+            "**Comprobación obligatoria:** `(6 × 124) + 5 = 744 + 5 = 749`. ¡Exacto!"
           ]
         },
         {
-          "tipo": "alerta",
-          "titulo": "Error frecuente: olvidar el cero al cociente",
+          "tipo": "recuadro",
+          "titulo": "Por qué empezamos por la izquierda en la división",
           "parrafos": [
-            "Al resolver **618 ÷ 3**: primero 6 ÷ 3 = 2 (sobra 0). Al bajar el **1**, 3 no cabe en 1. Mucha gente baja de inmediato el 8 y escribe 26, lo cual es falso (3 × 26 = 78, no 618).",
-            "Siempre que bajes una cifra y el divisor no quepa, debes escribir **0 en el cociente** antes de bajar el 8. Así obtienes el resultado correcto: **206** (3 × 206 = 618)."
+            "A diferencia de la suma, la resta y la multiplicación (que empiezan por las unidades), la división comienza por las **centenas** porque lo que sobra en una posición mayor se canjea en la posición inmediatamente menor (1 centena sobrante = 10 decenas)."
           ]
         }
       ]
     },
     {
       "numero": 4,
-      "tituloCorto": "Interpretar el resto en problemas reales",
-      "subtituloIndice": "Tres formas en que el resto cambia la respuesta final",
-      "textoVoz": "En los exámenes libres del MINEDUC, muchos problemas de división evalúan si sabes interpretar qué significa el resto en la vida real: a veces obliga a sumar uno al cociente, otras veces indica lo que sobra y otras veces se descarta.",
+      "tituloCorto": "El caso crítico: cero en el cociente",
+      "subtituloIndice": "Qué hacer cuando bajas una cifra y el divisor no cabe",
+      "textoVoz": "El error más frecuente en quinto básico ocurre cuando bajas una cifra del dividendo y el número formado es menor que el divisor. En ese instante jamás debes saltarte un casillero: debes escribir un cero en el cociente.",
       "bloques": [
         {
-          "tipo": "ejemplo",
-          "kicker": "Ejemplo 2 · Nivel intermedio (el resto obliga a sumar 1)",
-          "enunciado": "Un curso de **142 estudiantes** va de paseo en furgones con capacidad máxima de **8 pasajeros** cada uno. ¿Cuántos furgones se necesitan como mínimo para que viajen todos?",
-          "pasos": [
-            "Dividimos **142 ÷ 8**: 8 cabe 1 vez en 14 (sobran 6); bajamos el 2 formando 62; 8 × 7 = 56, sobran **6**.",
-            "Obtenemos cociente **17** y resto **6** (comprobación: 8 × 17 + 6 = 142).",
-            "Interpretamos el resto: 17 furgones llevan a 136 estudiantes, pero quedarían **6 estudiantes sin transporte**.",
-            "Conclusión: se necesita **1 furgón adicional**, es decir **18 furgones** como mínimo."
+          "tipo": "subtitulo",
+          "texto": "3.5 Cero intermedio y cero final en el cociente"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Observa con lupa la división **624 ÷ 6**:"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "**Centenas (`6 ÷ 6`):** cabe `1` vez (`1 × 6 = 6`, sobra `0`).",
+            "**Decenas (bajo el `2`):** pregunto ¿cuántas veces cabe `6` en `2`? **0 veces**. Escribo obligatoriamente **0** en el cociente.",
+            "**Unidades (bajo el `4` junto al `2`):** ahora tengo `24`. `24 ÷ 6 = 4` (resto `0`).",
+            "**Cociente correcto:** **104** (comprobación: `6 × 104 = 624`)."
           ]
         },
         {
-          "tipo": "ejemplo",
-          "kicker": "Ejemplo 3 · Estilo Examen Libre MINEDUC (el resto sobra)",
-          "enunciado": "Una panadería horneó **235 empanadas** y las envasa en cajas de **6 unidades** completas para vender. ¿Cuántas cajas completas logra armar y cuántas empanadas quedan sueltas?",
-          "pasos": [
-            "Dividimos **235 ÷ 6**: 6 × 3 = 18 (sobran 5); bajamos el 5 formando 55; 6 × 9 = 54 (sobra **1**).",
-            "Cociente = **39**, resto = **1** (comprobación: 6 × 39 + 1 = 235).",
-            "Como las cajas deben ir **completas** de 6 unidades, la empanada sobrante no alcanza para una caja 40.",
-            "Respuesta: arma **39 cajas completas** y queda **1 empanada suelta**."
+          "tipo": "alerta",
+          "titulo": "Trampa clásica de Examen Libre: olvidar el cero del cociente",
+          "parrafos": [
+            "Si en `624 ÷ 6` bajas el `2` y el `4` juntos sin escribir el `0`, obtendrás **14** en vez de **104**. Tu radar de estimación lo detecta al instante: como `6 >= 6`, el cociente **tenía que tener 3 cifras**, nunca 2 (`6 × 14 = 84`, lejísimos de `624`)."
           ]
         },
         {
           "tipo": "pausa_reflexiva",
-          "pregunta": "En el ejemplo de las empanadas, ¿cuántas empanadas más tendría que hornear la panadería para completar la caja número 40?",
-          "respuesta": "Como ya tiene 1 empanada suelta y cada caja lleva 6, le faltan 6 - 1 = 5 empanadas más."
+          "pregunta": "Resuelve mentalmente `805 ÷ 4` y comprueba usando `(Divisor × Cociente) + Resto`. ¿Qué pasa con las decenas?",
+          "respuesta": "8 ÷ 4 = 2 (sobra 0). Bajo el 0: 4 en 0 cabe 0 veces (escribo 0). Bajo el 5: 5 ÷ 4 = 1 (sobra 1). Resultado: cociente 201 y resto 1. Comprobación: (4 × 201) + 1 = 804 + 1 = 805."
         }
       ]
     },
     {
       "numero": 5,
-      "tituloCorto": "Síntesis y guía de interpretación del resto",
-      "subtituloIndice": "Resumen de consulta rápida para el Examen Libre",
-      "textoVoz": "Antes de pasar a las operaciones combinadas, repasa esta tabla con los tres usos del resto en problemas matemáticos.",
+      "tituloCorto": "Los 4 significados del resto en problemas reales",
+      "subtituloIndice": "Por qué la respuesta de un problema no siempre es simplemente el cociente",
+      "textoVoz": "En el Examen Libre del MINEDUC, casi todos los problemas de división evalúan si sabes interpretar el resto según la historia del problema. Dependiendo del contexto, el resto te obliga a sumar uno, a descartarlo o a darlo como respuesta.",
       "bloques": [
         {
+          "tipo": "subtitulo",
+          "texto": "3.6 Cuatro decisiones posibles frente al resto"
+        },
+        {
           "tipo": "tabla",
-          "columnas": ["Situación del problema", "Qué haces con el resto", "Ejemplo"],
+          "columnas": ["Tipo de problema", "Qué se hace con el resto", "Ejemplo concreto (`130 ÷ 8 = 16`, resto `2`)"],
           "filas": [
-            ["Transportar personas o guardar todo", "Sumas 1 al cociente", "142 ÷ 8 = 17 (resto 6) -> 18 furgones"],
-            ["Armar paquetes o cajas completas", "Usas solo el cociente entero", "235 ÷ 6 = 39 (resto 1) -> 39 cajas"],
-            ["Preguntan cuánto queda sin repartir", "La respuesta es el resto", "235 ÷ 6 -> sobra 1 empanada"]
+            ["**1. Transporte / Envases necesarios** (nadie puede quedar afuera)", "Se **suma 1** al cociente", "130 alumnos en vans de 8 -> `16 + 1 =` **17 vans**"],
+            ["**2. Paquetes completos / Compras** (no alcanza para uno más)", "Se **descarta** el resto (solo importa el cociente)", "130 alfajores en cajas de 8 -> solo **16 cajas completas**"],
+            ["**3. Lo que sobra**", "La respuesta **es el resto**", "¿Cuántos alfajores quedan sueltos? -> **2 alfajores**"],
+            ["**4. Lo que falta para completar otro grupo**", "Se calcula `Divisor - Resto`", "¿Cuántos alfajores faltan para llenar la caja 17? -> `8 - 2 =` **6 alfajores**"]
           ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Regla de lectura en problemas de división",
+          "parrafos": [
+            "Cuando termines el cálculo numérico, **vuelve a leer la pregunta final del enunciado** y pregúntate: *«¿Qué pasa en la vida real con los elementos que sobraron?»*. Esa pregunta evita el 90 % de los errores en exámenes."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Ejemplos resueltos · Nivel básico e intermedio",
+      "subtituloIndice": "Algoritmo con centena menor que el divisor, cero en el cociente y comprobación",
+      "textoVoz": "Resolvamos ahora tres ejemplos graduados para afirmar el algoritmo escrito y la comprobación exacta.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Taller guiado (Ejemplos 1 al 3)"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Centena menor que el divisor (nivel básico)",
+          "enunciado": "Una biblioteca escolar reparte **372 libros** en partes iguales entre **6 estantes**. ¿Cuántos libros van en cada estante y cuántos sobran?",
+          "pasos": [
+            "Estimamos cifras: como `3 < 6`, tomamos las dos primeras cifras (`37` decenas), por lo que el cociente tendrá **2 cifras**.",
+            "Dividimos `37 ÷ 6 = 6` (`6 × 6 = 36`, sobra `1` decena).",
+            "Bajamos el `2` junto al `1`: formamos `12`. Dividimos `12 ÷ 6 = 2` (resto `0`).",
+            "Comprobación: `6 × 62 = 372`. Van **62 libros** en cada estante y **no sobra ninguno** (división exacta)."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Cero final en el cociente (nivel básico)",
+          "enunciado": "Calcula **723 ÷ 9** y comprueba tu resultado con la identidad fundamental.",
+          "pasos": [
+            "Tomamos `72` (porque `7 < 9`): `72 ÷ 9 = 8` (`8 × 9 = 72`, sobra `0`).",
+            "Bajamos la última cifra (`3`): ¿cuántas veces cabe `9` en `3`? **0 veces**. Escribimos **0** en el cociente y queda resto **3**.",
+            "Comprobación: `(9 × 80) + 3 = 720 + 3 = 723`.",
+            "Resultado: **cociente 80, resto 3**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Interpretar el resto sumando 1 (nivel intermedio)",
+          "enunciado": "Un grupo de **215 turistas** visitará las Torres del Paine en minibuses con capacidad para **9 pasajeros** cada uno. ¿Cuál es la cantidad **mínima** de minibuses necesaria para trasladar a todos a la vez?",
+          "pasos": [
+            "Dividimos `215 ÷ 9`: `21 ÷ 9 = 2` (`2 × 9 = 18`, sobran `3`). Bajamos el `5`: `35 ÷ 9 = 3` (`3 × 9 = 27`, sobran `8`).",
+            "Obtenemos **23 minibuses llenos** y **8 pasajeros sin asiento**.",
+            "Como los 8 pasajeros restantes también deben viajar, necesitamos **1 minibús adicional**.",
+            "Respuesta final: se necesitan como mínimo **24 minibuses**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Ejemplos resueltos · Nivel intermedio y alta exigencia",
+      "subtituloIndice": "Reconstruir dividendos desconocidos y desafíos tipo Examen Libre MINEDUC",
+      "textoVoz": "Enfrentemos ahora tres problemas de alta exigencia que evalúan dominio conceptual profundo de la división.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Taller guiado (Ejemplos 4 al 6)"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Cuánto falta para completar otro grupo (nivel intermedio)",
+          "enunciado": "Una panadería hornea **410 empanadas** y las guarda en bandejas de **8 empanadas** cada una. ¿Cuántas empanadas faltan para completar exactamente una bandeja adicional?",
+          "pasos": [
+            "Dividimos `410 ÷ 8`: `41 ÷ 8 = 5` (sobra `1`); bajamos `0` -> `10 ÷ 8 = 1` (sobran `2`).",
+            "Hay **51 bandejas completas** y **2 empanadas sueltas** en la bandeja 52.",
+            "Para llenar esa bandeja de 8, restamos el resto al divisor: `8 - 2 =` **6 empanadas**.",
+            "Comprobación: `410 + 6 = 416`, y `416 ÷ 8 = 52` exacto."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Reconstruir el dividendo máximo (alta exigencia · Examen Libre)",
+          "enunciado": "En una división por **7**, el cociente es **48** y la división es inexacta. ¿Cuál es el **mayor dividendo posible** que cumple estas condiciones?",
+          "pasos": [
+            "Recordamos la identidad fundamental: `Dividendo = (Divisor × Cociente) + Resto = (7 × 48) + Resto`.",
+            "Calculamos `7 × 48 = 7 × (50 - 2) = 350 - 14 = 336`.",
+            "¿Cuál es el **mayor resto posible** cuando el divisor es `7`? Como el resto siempre debe ser estrictamente menor que el divisor (`Resto < 7`), el mayor resto posible es **6**.",
+            "Sumamos: `336 + 6 =` **342** (si fuera 343, el cociente subiría a 49)."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Comparar rendimiento unitario (alta exigencia · Examen Libre)",
+          "enunciado": "Dos equipos embalan cajas de fruta: el Equipo A embaló **504 cajas en 6 horas** y el Equipo B embaló **616 cajas en 7 horas**. ¿Qué equipo trabajó a mayor ritmo por hora y por cuántas cajas de diferencia?",
+          "pasos": [
+            "Calculamos el ritmo por hora del Equipo A: `504 ÷ 6`. `50 ÷ 6 = 8` (sobran `2`); `24 ÷ 6 = 4` -> **84 cajas por hora**.",
+            "Calculamos el ritmo por hora del Equipo B: `616 ÷ 7`. `61 ÷ 7 = 8` (`8 × 7 = 56`, sobran `5`); `56 ÷ 7 = 8` -> **88 cajas por hora**.",
+            "Comparamos ambos cocientes: `88 > 84`, por lo tanto el **Equipo B** fue más rápido.",
+            "Diferencia por hora: `88 - 84 =` **4 cajas más por hora**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Laboratorio de errores frecuentes y criterios de divisibilidad",
+      "subtituloIndice": "Cómo detectar errores antes de entregar y saber al ojo si una división es exacta",
+      "textoVoz": "Conocer los criterios básicos de divisibilidad y los errores más comunes te ahorra tiempo valioso en cualquier evaluación.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "3.7 Laboratorio de errores frecuentes"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": ["Error frecuente", "Por qué está mal", "Corrección inmediata"],
+          "filas": [
+            ["Dejar un resto mayor o igual que el divisor (ej. resto `8` al dividir por `6`)", "Si sobran `8`, todavía cabe `1` grupo más de `6`", "Aumenta el cociente en `1` y resta `6` al resto (`8 - 6 = 2`)"],
+            ["Omitir el `0` en `515 ÷ 5` y escribir `13` en vez de `103`", "Bajó dos cifras a la vez sin registrar que `5` cabe `0` veces en `1`", "Cada cifra que bajas genera obligatoriamente **un dígito** en el cociente"],
+            ["Responder solo el cociente en un problema de buses o cajas necesarias", "Dejó personas u objetos fuera del reparto", "Si sobra aunque sea `1`, suma `+1` al cociente"]
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "3.8 Atajos de divisibilidad exacta (saber al ojo si resto = 0)"
         },
         {
           "tipo": "lista_numerada",
           "items": [
-            "Divide siempre de izquierda a derecha empezando por las centenas.",
-            "Si al bajar una cifra el divisor no cabe, escribe obligatoriamente un 0 en el cociente.",
-            "Comprueba siempre con: divisor × cociente + resto = dividendo (y resto < divisor).",
-            "Lee la pregunta final dos veces para decidir cómo interpretar el resto."
+            "**Divisible por 2:** termina en cifra par (`0, 2, 4, 6, 8`).",
+            "**Divisible por 3:** la suma de sus dígitos es múltiplo de 3 (ej. `516` -> `5 + 1 + 6 = 12`, sí es divisible por 3).",
+            "**Divisible por 5:** termina en `0` o en `5`.",
+            "**Divisible por 10:** termina en `0`."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Nunca dividas por cero",
+          "parrafos": [
+            "Recuerda que `0 ÷ 7 = 0` (repartir 0 dulces entre 7 niños da 0 a cada uno), pero **dividir por 0 (`7 ÷ 0`) no existe en matemática**, porque ningún número multiplicado por 0 puede dar 7."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Desafíos de transferencia y razonamiento",
+      "subtituloIndice": "Dos preguntas para dominar la división desde la lógica",
+      "textoVoz": "Pon a prueba tu pensamiento matemático con estos dos desafíos antes de pasar a la síntesis final.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "3.9 Piensa como matemático"
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Si `384 ÷ 6 = 64` (exacta), ¿cuál es el resultado de `384 ÷ 3` y de `384 ÷ 12` sin hacer el algoritmo?",
+          "respuesta": "Si divides entre la MITAD de grupos (3 en vez de 6), cada grupo recibe el DOBLE: 64 × 2 = 128. Si divides entre el DOBLE de grupos (12 en vez de 6), cada grupo recibe la MITAD: 64 ÷ 2 = 32."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Una estudiante dividió un número por 8 y obtuvo cociente 35 y resto 9. Sin saber cuál era el dividendo original, ¿cómo sabes al instante que cometió un error?",
+          "respuesta": "Porque el resto (9) es mayor que el divisor (8). En toda división correcta el resto debe ser estrictamente menor que el divisor (entre 0 y 7)."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Conexión con fracciones (Módulo 2)",
+          "parrafos": [
+            "Dominar el reparto exacto y el resto en este capítulo es el puente directo para entender las **fracciones impropias y los números mixtos** en el Módulo 2: el cociente es la parte entera y el resto pasa a ser el numerador."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 10,
+      "tituloCorto": "Síntesis maestra y checklist de dominio (≥ 70 %)",
+      "subtituloIndice": "Resumen definitivo del Capítulo 3 para el Examen Libre",
+      "textoVoz": "Has completado el capítulo tres de Matemática. Repasa estas cinco ideas esenciales antes de pasar a Practicar.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Síntesis definitiva para el Examen Libre"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "**Identidad fundamental:** siempre se cumple `Dividendo = (Divisor × Cociente) + Resto`, con `0 <= Resto < Divisor`.",
+            "**Estima antes de dividir:** si la centena es mayor o igual al divisor, el cociente tiene 3 cifras; si es menor, tiene 2 cifras.",
+            "**Cada cifra bajada exige un dígito en el cociente:** si el divisor no cabe, escribe obligatoriamente **0** en el cociente antes de bajar la siguiente cifra.",
+            "**Interpreta el resto según la historia:** suma 1 (transporte/envases necesarios), descarta (paquetes completos), responde el resto (lo que sobra) o calcula `Divisor - Resto` (lo que falta).",
+            "**Comprueba siempre** multiplicando `Divisor × Cociente` y sumando el resto."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Checklist antes de pasar a «2. Practicar»",
+          "parrafos": [
+            "Verifica que puedes: 1) Resolver `624 ÷ 6` sin olvidar el cero intermedio (`104`). 2) Encontrar el dividendo máximo dado un divisor y un cociente. 3) Decidir correctamente qué hacer con el resto en cualquier problema cotidiano."
           ]
         },
         {

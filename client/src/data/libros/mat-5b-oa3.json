@@ -8,9 +8,9 @@
   "paginas": [
     {
       "numero": 1,
-      "tituloCorto": "Multiplicar por decenas y por dos dígitos",
-      "subtituloIndice": "Por qué la propiedad distributiva hace fácil cualquier producto",
-      "textoVoz": "Capítulo dos de Matemática. Multiplicación de números naturales. Multiplicar números de dos dígitos por dos dígitos es mucho más sencillo cuando descubres que en realidad estás haciendo dos multiplicaciones cortas y sumando sus resultados. En este capítulo dominarás el cálculo mental con múltiplos de diez, la propiedad distributiva y el algoritmo escrito.",
+      "tituloCorto": "Por qué multiplicamos y qué significa un producto",
+      "subtituloIndice": "De la suma reiterada a las matrices rectangulares y el cálculo rápido",
+      "textoVoz": "Capítulo dos de Matemática. Multiplicación de números naturales. Cuando organizas sillas en un teatro, calculas el costo de entradas para un curso completo o mides el área de un terreno rectangular, sumar uno por uno es lento y propenso a errores. En este capítulo dominarás el cálculo mental con decenas, la propiedad distributiva, el modelo de área y el algoritmo escrito de dos dígitos por dos dígitos con rigor de libro escolar.",
       "bloques": [
         {
           "tipo": "apertura",
@@ -20,190 +20,375 @@
         },
         {
           "tipo": "bajada",
-          "texto": "Multiplicar un número de dos dígitos por otro de dos dígitos consiste en descomponer el segundo factor en decenas y unidades, calcular ambos productos parciales y sumarlos ordenadamente."
+          "texto": "Multiplicar dos números de dos dígitos no es un truco misterioso de memoria: es descomponer el problema en partes pequeñas, calcular productos parciales con claridad y sumarlos respetando el valor posicional."
         },
         {
           "tipo": "puente_doble",
           "izquierdaTitulo": "Lo que ya traes contigo",
           "izquierdaItems": [
-            "Dominar las tablas de multiplicar del 1 al 10.",
-            "Multiplicar números por 10, 100 y 1000 agregando ceros.",
-            "Multiplicar un número de 3 dígitos por 1 dígito con reserva."
+            "Dominar con fluidez las tablas de multiplicar del 1 al 10.",
+            "Multiplicar números naturales por 10, 100 y 1 000 agregando ceros.",
+            "Multiplicar un número de 3 dígitos por 1 dígito usando reservas.",
+            "Descomponer números en decenas y unidades (Capítulo 1)."
           ],
-          "derechaTitulo": "Lo que dominarás en este capítulo",
+          "derechaTitulo": "Lo que dominarás al terminar este capítulo",
           "derechaItems": [
-            "Multiplicar mentalmente usando decenas exactas y propiedad distributiva.",
-            "Ejecutar sin errores el algoritmo de 2 dígitos por 2 dígitos.",
-            "Estimar productos redondeando factores para comprobar resultados."
+            "Calcular mentalmente productos con múltiplos de 10 y estrategias de doblar y dividir por 2.",
+            "Aplicar la propiedad distributiva y el modelo rectangular de áreas.",
+            "Ejecutar sin errores el algoritmo de multiplicación de 2 dígitos por 2 dígitos.",
+            "Estimar productos por redondeo y resolver problemas complejos estilo Examen Libre."
           ]
         },
         {
           "tipo": "subtitulo",
-          "texto": "2.1 El truco de los ceros: multiplicar por decenas completas"
+          "texto": "2.1 Los términos de la multiplicación y tres formas de verla"
         },
         {
           "tipo": "parrafo",
-          "texto": "Antes de multiplicar por números como 25 o 38, domina las multiplicaciones por decenas exactas (20, 30, 40...). Cuando calculas **24 × 30**, puedes pensar en **24 × 3 × 10**: primero calculas **24 × 3 = 72** y luego multiplicas por 10 agregando un cero al final, obteniendo **720**. Si ambos factores terminan en cero, como **40 × 50**, multiplicas **4 × 5 = 20** y agregas los dos ceros: **2 000**."
-        },
-        {
-          "tipo": "ecuacion",
-          "ariaLabel": "Veinticuatro por treinta es igual a veinticuatro por tres por diez, que resulta setecientos veinte",
-          "elementos": ["24", "×", "30", "=", "(24 × 3)", "×", "10", "=", "720"]
+          "texto": "En toda multiplicación como `24 × 15 = 360`, los números que se multiplican (`24` y `15`) se llaman **factores** y el resultado (`360`) se llama **producto**. Aunque en cursos anteriores aprendiste la multiplicación como suma reiterada, en quinto básico conviene visualizarla también como un **arreglo rectangular (filas por columnas)**, porque esa imagen geométrica explica por qué funciona la propiedad distributiva."
         },
         {
           "tipo": "recuadro",
-          "titulo": "Idea clave del capítulo",
+          "titulo": "Idea central del capítulo",
           "parrafos": [
-            "La **propiedad distributiva** permite partir una multiplicación difícil en dos fáciles: **34 × 25 = 34 × (20 + 5) = (34 × 20) + (34 × 5) = 680 + 170 = 850**."
+            "Cualquier multiplicación difícil de dos dígitos por dos dígitos se transforma en **dos multiplicaciones fáciles**: primero multiplicas por las **unidades** y luego multiplicas por las **decenas** (que siempre terminan en cero)."
           ]
         }
       ]
     },
     {
       "numero": 2,
-      "tituloCorto": "El algoritmo de 2 dígitos por 2 dígitos",
-      "subtituloIndice": "Cómo ordenar los productos parciales sin perder el cero",
-      "textoVoz": "El algoritmo tradicional de la multiplicación hace exactamente lo mismo que la propiedad distributiva, pero en formato vertical para ahorrar espacio. Veamos paso a paso qué significa cada fila del cálculo.",
+      "tituloCorto": "Cálculo mental: múltiplos de 10, anexar ceros y doblar-dividir",
+      "subtituloIndice": "Estrategias rápidas para multiplicar en la cabeza sin papel",
+      "textoVoz": "Antes de pasar al algoritmo escrito, todo buen estudiante domina tres herramientas de cálculo mental: anexar ceros con múltiplos de diez, doblar un factor mientras se divide el otro por dos, y descomponer en números amigables.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "2.2 Qué ocurre en cada fila del algoritmo"
+          "texto": "2.2 Multiplicación por múltiplos de 10, 100 y 1 000"
         },
         {
           "tipo": "parrafo",
-          "texto": "Cuando multiplicas **46 × 23** en forma vertical, construyes dos filas llamadas **productos parciales**. En la **primera fila** multiplicas 46 por las **3 unidades** (46 × 3 = 138). En la **segunda fila** multiplicas 46 por las **2 decenas**, es decir por **20** (46 × 20 = 920). Por eso se escribe un **0** (o se deja un espacio) en la columna de las unidades antes de anotar 92."
+          "texto": "Cuando multiplicas números que terminan en ceros, como `30 × 40` o `60 × 500`, puedes multiplicar primero los **dígitos significativos** (distintos de cero) y luego agregar la **suma total de los ceros** que tenían ambos factores."
         },
         {
-          "tipo": "figura",
-          "figura": {
-            "tipo": "esquema_conceptos",
-            "rotulo": "Figura 2.1 · Tres pasos del algoritmo de multiplicación",
-            "pie": "Sumar ambos productos parciales entrega el resultado final: 138 + 920 = 1 058.",
-            "nodos": [
-              {
-                "titulo": "1. Por las unidades",
-                "detalle": "Multiplica el primer factor por la cifra de las unidades (46 × 3 = 138).",
-                "destacado": true
-              },
-              {
-                "titulo": "2. Por las decenas",
-                "detalle": "Coloca un 0 en las unidades y multiplica por la decena (46 × 20 = 920)."
-              },
-              {
-                "titulo": "3. Sumar filas",
-                "detalle": "Suma verticalmente ambos productos parciales (138 + 920 = 1 058).",
-                "destacado": true
-              }
-            ]
-          }
+          "tipo": "ecuacion",
+          "ariaLabel": "Multiplicación de múltiplos de diez: 60 por 500 igual a 30 000",
+          "elementos": ["60 × 500", "=", "(6 × 5) × 1 000", "=", "30 000"]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Fíjate en un detalle clave de `60 × 500`: los factores traen **3 ceros** en total (uno del 60 y dos del 500), pero el resultado `30 000` tiene **4 ceros**. ¿Por qué? Porque `6 × 5 = 30` genera **un cero propio adicional** antes de anexar los tres ceros de los factores."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "2.3 Estrategia de doblar y dividir por 2 (mitad y doble)"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Si multiplicas un factor por 2 y divides el otro factor por 2, el **producto final no cambia**. Esta propiedad es oro puro cuando un factor termina en `5` y el otro es par:"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": ["Multiplicación original", "Mitad de un factor / Doble del otro", "Cálculo mental instantáneo"],
+          "filas": [
+            ["16 × 25", "8 × 50 -> 4 × 100", "**400**"],
+            ["14 × 35", "7 × 70", "**490**"],
+            ["24 × 15", "12 × 30", "**360**"],
+            ["18 × 50", "9 × 100", "**900**"]
+          ]
         },
         {
           "tipo": "pausa_reflexiva",
-          "pregunta": "¿Por qué en 46 × 23 el segundo producto parcial es 920 y no 92?",
-          "respuesta": "Porque el dígito 2 está en la posición de las decenas y representa 20 unidades, no 2. Multiplicar 46 por 20 da 920."
+          "pregunta": "Usa la estrategia de mitad y doble para calcular mentalmente `12 × 25` en menos de cinco segundos.",
+          "respuesta": "Mitad de 12 es 6 y doble de 25 es 50 -> 6 × 50 = 300 (o una vez más: 3 × 100 = 300)."
         }
       ]
     },
     {
       "numero": 3,
-      "tituloCorto": "Estimación y trampa típica",
-      "subtituloIndice": "Cómo saber en 5 segundos si tu resultado es razonable",
-      "textoVoz": "Antes de resolver una multiplicación de dos dígitos, estima redondeando ambos factores a la decena más cercana. Esa estimación rápida funciona como un detector automático de errores.",
+      "tituloCorto": "Propiedades conmutativa, asociativa y distributiva",
+      "subtituloIndice": "Las leyes que te permiten reorganizar y desarmar multiplicaciones",
+      "textoVoz": "Las propiedades de la multiplicación no son definiciones para memorizar de memoria: son permisos legales de la matemática para hacer cálculos más cortos y seguros.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "2.3 Estimar antes de calcular"
+          "texto": "2.4 Las tres propiedades fundamentales"
         },
         {
-          "tipo": "parrafo",
-          "texto": "Estimar significa reemplazar los factores por decenas cercanas fáciles de multiplicar mentalmente. Si debes calcular **38 × 29**, redondeas a **40 × 30 = 1 200**. Como ambos factores fueron redondeados hacia arriba, sabes con certeza que el resultado exacto debe ser **un poco menor que 1 200** (en efecto, 38 × 29 = 1 102)."
-        },
-        {
-          "tipo": "ejemplo",
-          "kicker": "Ejemplo 1 · Nivel directo (algoritmo y estimación)",
-          "enunciado": "Calcula el producto exacto de **36 × 28** estimando primero el resultado.",
-          "pasos": [
-            "Estimamos redondeando a la decena: **40 × 30 = 1 200** (el resultado real será cercano a 1 000).",
-            "Primer producto parcial (unidades): **36 × 8 = 288**.",
-            "Segundo producto parcial (decenas): escribimos el 0 en unidades y calculamos **36 × 20 = 720**.",
-            "Sumamos ambos productos: **288 + 720 = 1 008** (coherente con nuestra estimación)."
+          "tipo": "tabla",
+          "columnas": ["Propiedad", "Qué permite hacer", "Ejemplo numérico"],
+          "filas": [
+            ["**Conmutativa**", "Cambiar el orden de los factores sin alterar el producto", "`18 × 25 = 25 × 18 = 450`"],
+            ["**Asociativa**", "Agrupar tres o más factores como más convenga", "`(7 × 4) × 25 = 7 × (4 × 25) = 7 × 100 = 700`"],
+            ["**Distributiva**", "Descomponer un factor en suma (o resta) y multiplicar cada parte", "`34 × 12 = 34 × (10 + 2) = 340 + 68 = 408`"]
           ]
         },
         {
-          "tipo": "alerta",
-          "titulo": "Error frecuente que conviene evitar",
+          "tipo": "subtitulo",
+          "texto": "2.5 El modelo de área rectangular (por qué funciona la distributiva)"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Imagina un patio rectangular que mide **23 metros de largo** por **14 metros de ancho**. Si divides el largo en `20 + 3` y el ancho en `10 + 4`, el patio completo queda partido en **cuatro rectángulos pequeños** muy fáciles de calcular:"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": ["Modelo de área para 23 × 14", "20 (decenas)", "3 (unidades)", "Suma de la fila"],
+          "filas": [
+            ["**10 (decenas)**", "`10 × 20 = 200`", "`10 × 3 = 30`", "**230**"],
+            ["**4 (unidades)**", "`4 × 20 = 80`", "`4 × 3 = 12`", "**92**"],
+            ["**Total general**", "`200 + 80 = 280`", "`30 + 12 = 42`", "**230 + 92 = 322**"]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Conexión directa con el algoritmo escrito",
           "parrafos": [
-            "El error más repetido en 5.º Básico es olvidar el cero de la segunda fila y sumar **288 + 72 = 360**.",
-            "Si estimaste **1 200** antes de empezar, verás de inmediato que 360 es imposible y detectarás el cero faltante al instante."
+            "Mira la columna «Suma de la fila» en la tabla anterior: **92** (que es `4 × 23`) y **230** (que es `10 × 23`). Esos dos números son exactamente los **dos productos parciales** que escribes en el algoritmo tradicional de multiplicación."
           ]
         }
       ]
     },
     {
       "numero": 4,
-      "tituloCorto": "Problemas aplicados paso a paso",
-      "subtituloIndice": "Estrategias mentales y problemas tipo Examen Libre",
-      "textoVoz": "Veamos dos situaciones donde la multiplicación resuelve problemas reales de organización, compras y arreglos rectangulares.",
+      "tituloCorto": "El algoritmo escrito de 2 dígitos por 2 dígitos",
+      "subtituloIndice": "Paso a paso sin olvidar nunca el cero posicional de las decenas",
+      "textoVoz": "Ahora que comprendes por qué existen dos productos parciales, el algoritmo escrito de dos dígitos por dos dígitos se vuelve completamente lógico y transparente.",
       "bloques": [
         {
-          "tipo": "ejemplo",
-          "kicker": "Ejemplo 2 · Nivel intermedio (cálculo mental con estrategia)",
-          "enunciado": "Un auditorio escolar tiene **15 filas** con **24 asientos** en cada fila. Calcula el total de asientos usando la propiedad distributiva.",
-          "pasos": [
-            "Descomponemos 15 en **10 + 5** para facilitar el cálculo mental.",
-            "Calculamos **24 × 10 = 240** asientos en las primeras 10 filas.",
-            "Calculamos **24 × 5 = 120** asientos (la mitad de 240) en las 5 filas restantes.",
-            "Sumamos ambos resultados: **240 + 120 = 360 asientos** en total."
+          "tipo": "subtitulo",
+          "texto": "2.6 Protocolo exacto del algoritmo escrito"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Calculemos `47 × 36` siguiendo el protocolo oficial paso a paso:"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "**Paso 1 (multiplica por las unidades del segundo factor):** calcula `47 × 6`. Primero `6 × 7 = 42` (escribes `2` y reservas `4`). Luego `6 × 4 = 24`, más `4` de reserva da `28`. Primer producto parcial: **282**.",
+            "**Paso 2 (coloca el cero posicional de las decenas):** ahora vas a multiplicar por el `3` de `36`, pero ese `3` vale **30** (3 decenas). Por eso escribes obligatoriamente un **0** en la columna de las unidades de la segunda fila.",
+            "**Paso 3 (multiplica por las decenas del segundo factor):** calcula `47 × 3` a partir de la columna de las decenas. `3 × 7 = 21` (escribes `1` y reservas `2`). Luego `3 × 4 = 12`, más `2` de reserva da `14`. Segundo producto parcial: **1 410**.",
+            "**Paso 4 (suma ambos productos parciales):** `282 + 1 410 =` **1 692**."
           ]
         },
         {
-          "tipo": "ejemplo",
-          "kicker": "Ejemplo 3 · Estilo Examen Libre MINEDUC",
-          "enunciado": "Una biblioteca escolar recibió **27 cajas** con **35 libros** en cada caja. Si ya había **140 libros** en los estantes, ¿cuántos libros tiene ahora la biblioteca en total?",
-          "pasos": [
-            "Paso 1 (libros nuevos): debemos multiplicar **35 × 27**.",
-            "Calculamos el primer producto parcial: **35 × 7 = 245**.",
-            "Calculamos el segundo producto parcial: **35 × 20 = 700**.",
-            "Sumamos los libros nuevos: **245 + 700 = 945 libros**. Luego sumamos los que ya había: **945 + 140 = 1 085 libros** en total."
-          ]
+          "tipo": "ecuacion",
+          "ariaLabel": "Suma de productos parciales de 47 por 36",
+          "elementos": ["47 × 36", "=", "(47 × 6) + (47 × 30)", "=", "282 + 1 410", "=", "1 692"]
         },
         {
-          "tipo": "pausa_reflexiva",
-          "pregunta": "¿Qué propiedad asegura que 27 × 35 entrega exactamente el mismo resultado que 35 × 27?",
-          "respuesta": "La propiedad conmutativa de la multiplicación: el orden de los factores no altera el producto."
+          "tipo": "alerta",
+          "titulo": "El error número 1 en pruebas de 5.º Básico",
+          "parrafos": [
+            "Olvidar el **cero posicional** en la segunda fila convierte `47 × 30 = 1 410` en `141`, haciendo que el resultado final (`282 + 141 = 423`) sea completamente absurdo. Una forma instantánea de detectar ese error es **estimar primero**: `50 × 40 = 2 000`, así que la respuesta jamás podría estar cerca de `423`."
+          ]
         }
       ]
     },
     {
       "numero": 5,
-      "tituloCorto": "Síntesis y propiedades clave",
-      "subtituloIndice": "Tabla de propiedades y resumen final del capítulo",
-      "textoVoz": "Para cerrar el capítulo dos, guarda esta tabla de propiedades de la multiplicación y los cuatro pasos clave de control.",
+      "tituloCorto": "Estimación de productos para controlar tus cálculos",
+      "subtituloIndice": "Cómo redondear factores antes de multiplicar para detectar errores al instante",
+      "textoVoz": "Estimar un producto antes de resolver el algoritmo te da un radar de seguridad: si tu resultado final queda demasiado lejos de la estimación, sabes de inmediato que debes revisar una reserva o un cero posicional.",
       "bloques": [
         {
+          "tipo": "subtitulo",
+          "texto": "2.7 Estimar por redondeo a la decena"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Para estimar el producto de dos números de dos dígitos, **redondea ambos factores a la decena más cercana** (usando la regla del 5 que aprendiste en el Capítulo 1) y multiplica mentalmente los múltiplos de 10 resultantes:"
+        },
+        {
           "tipo": "tabla",
-          "columnas": ["Propiedad", "Qué permite hacer", "Ejemplo"],
+          "columnas": ["Producto exacto", "Factores redondeados", "Estimación rápida", "Producto exacto real"],
           "filas": [
-            ["Conmutativa", "Cambiar el orden de los factores", "18 × 25 = 25 × 18"],
-            ["Asociativa", "Agrupar factores de forma conveniente", "(4 × 7) × 5 = 7 × (4 × 5) = 140"],
-            ["Distributiva", "Separar un factor en suma de decenas y unidades", "32 × 14 = 32 × 10 + 32 × 4"],
-            ["Elemento neutro", "Multiplicar por 1 conserva el número", "458 × 1 = 458"]
+            ["`39 × 21`", "`40 × 20`", "**800**", "`819` (muy cercano)"],
+            ["`68 × 52`", "`70 × 50`", "**3 500**", "`3 536` (muy cercano)"],
+            ["`83 × 29`", "`80 × 30`", "**2 400**", "`2 407` (muy cercano)"],
+            ["`44 × 66`", "`40 × 70`", "**2 800**", "`2 904` (cercano)"]
           ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Un compañero calcula `58 × 49` y obtiene `284`. Sin hacer el algoritmo completo, ¿cómo puedes demostrarle en tres segundos que su resultado es imposible?",
+          "respuesta": "Redondeando ambos factores: 60 × 50 = 3 000. El resultado real debe estar muy cerca de 3 000 (es 2 842), jamás cerca de 284."
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Ejemplos resueltos · Nivel básico e intermedio",
+      "subtituloIndice": "Taller paso a paso: distributiva, algoritmo escrito y compras reales",
+      "textoVoz": "Practiquemos con los primeros tres ejemplos resueltos: propiedad distributiva, algoritmo completo con reservas y un problema real de presupuesto escolar.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Taller guiado (Ejemplos 1 al 3)"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Propiedad distributiva con resta (nivel básico)",
+          "enunciado": "Calcula mentalmente `36 × 19` usando la propiedad distributiva sin algoritmo vertical.",
+          "pasos": [
+            "Observamos que `19` está a solo 1 unidad de `20`: escribimos `19 = 20 - 1`.",
+            "Aplicamos la propiedad distributiva: `36 × (20 - 1) = (36 × 20) - (36 × 1)`.",
+            "Calculamos ambas partes fácilmente: `36 × 20 = 720` y `36 × 1 = 36`.",
+            "Restamos: `720 - 36 =` **684**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Algoritmo de dos dígitos con reservas dobles (nivel básico)",
+          "enunciado": "Un teatro regional tiene **38 filas** con **26 butacas** en cada fila. ¿Cuántas personas caben sentadas en total?",
+          "pasos": [
+            "Estimamos primero para tener control: `40 × 30 = 1 200` (el resultado real será algo menor que 1 200).",
+            "Primer producto parcial (`38 × 6`): `6 × 8 = 48` (reservo 4); `6 × 3 = 18 + 4 = 22` -> **228**.",
+            "Segundo producto parcial (`38 × 20`): pongo el **0** posicional; `2 × 8 = 16` (reservo 1); `2 × 3 = 6 + 1 = 7` -> **760**.",
+            "Sumamos ambos productos parciales: `228 + 760 =` **988 butacas**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Multiplicación con ceros intermedios y múltiplos de 10 (nivel intermedio)",
+          "enunciado": "Una cooperativa agrícola en el Maule embala **45 cajas** de manzanas al día. Cada caja contiene **60 manzanas**. ¿Cuántas manzanas embalan en una semana laboral de **5 días**?",
+          "pasos": [
+            "Planteamos la expresión con tres factores: `45 × 60 × 5`.",
+            "Usamos las propiedades conmutativa y asociativa para facilitar el cálculo: `(60 × 5) × 45`.",
+            "Calculamos `60 × 5 = 300`.",
+            "Multiplicamos `45 × 300`: `45 × 3 = 135` y anexamos los dos ceros -> **13 500 manzanas**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Ejemplos resueltos · Nivel intermedio y alta exigencia",
+      "subtituloIndice": "Problemas de dos etapas, comparación de ofertas y desafíos Examen Libre",
+      "textoVoz": "Ahora resolveremos tres problemas de mayor exigencia donde la multiplicación se combina con análisis lógico, comparación y verificación de condiciones.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Taller guiado (Ejemplos 4 al 6)"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Comparar dos opciones de compra (nivel intermedio)",
+          "enunciado": "Para una salida pedagógica se necesitan **34 colaciones**. La Tienda A vende cada colación a `$850`, pero ofrece una promoción de 10 colaciones por `$7 900`. ¿Cuánto se paga aprovechando la promoción al máximo?",
+          "pasos": [
+            "Descomponemos `34 = 30 + 4`: podemos comprar **3 packs de 10** y **4 colaciones sueltas**.",
+            "Costo de los 3 packs: `3 × 7 900 = 23 700` pesos.",
+            "Costo de las 4 colaciones sueltas: `4 × 850 = 3 400` pesos.",
+            "Total a pagar: `23 700 + 3 400 =` **$27 100** (ahorrando `$1 800` frente a comprar todas sueltas)."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Detectar el dígito faltante en un producto (alta exigencia · Examen Libre)",
+          "enunciado": "En la multiplicación `54 × 2★ = 1 512`, falta el dígito de las unidades del segundo factor (marcado con ★). ¿Cuál es ese dígito?",
+          "pasos": [
+            "Analizamos la última cifra del producto (`2`): el producto de `4 × ★` debe terminar en `2`. Las únicas opciones posibles son `★ = 3` (`4 × 3 = 12`) o `★ = 8` (`4 × 8 = 32`).",
+            "Usamos estimación para descartar en un segundo: si `★ = 3`, entonces `54 × 23` está cerca de `50 × 20 = 1 000` (demasiado bajo para `1 512`).",
+            "Si `★ = 8`, entonces `54 × 28` está cerca de `50 × 30 = 1 500` (calza perfecto).",
+            "Verificamos exacto: `54 × 8 = 432` y `54 × 20 = 1 080`; `432 + 1 080 = 1 512`. El dígito faltante es **8**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Problema de área y presupuesto (alta exigencia · Examen Libre)",
+          "enunciado": "Un colegio quiere instalar baldosas en una sala rectangular de **18 baldosas de largo** por **15 baldosas de ancho**. Si ya tienen **12 cajas** y cada caja trae **20 baldosas**, ¿alcanzan las baldosas o faltan? ¿Cuántas?",
+          "pasos": [
+            "Calculamos el total de baldosas necesarias usando mitad y doble: `18 × 15 = 9 × 30 =` **270 baldosas**.",
+            "Calculamos cuántas baldosas tienen en las 12 cajas: `12 × 20 =` **240 baldosas**.",
+            "Comparamos: `240 < 270`, por lo tanto **no alcanzan**.",
+            "Calculamos cuántas faltan: `270 - 240 =` **faltan 30 baldosas** (es decir, 2 cajas más si solo se venden por caja cerrada)."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Laboratorio de errores frecuentes y aplicación real",
+      "subtituloIndice": "Las 3 trampas típicas al multiplicar y cómo evitarlas siempre",
+      "textoVoz": "Revisa estos tres errores clásicos que aparecen una y otra vez en pruebas escolares y aprende a corregirlos al instante.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "2.8 Laboratorio de errores frecuentes"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": ["Error frecuente", "Por qué ocurre", "Cómo evitarlo"],
+          "filas": [
+            ["Sumar la reserva **antes** de multiplicar (`6 × 4 = 24`, pero suma `+4` al 4 y hace `6 × 8`)", "Confundir el orden de la reserva", "Siempre **multiplica primero** y **suma la reserva al final**"],
+            ["Olvidar el cero de las decenas en la segunda fila", "Tratar el dígito de las decenas como si fuera una unidad", "Escribe el `0` en la segunda fila **antes** de empezar a multiplicar"],
+            ["Creer que `40 × 50` tiene solo 2 ceros (`200`)", "Olvidar que `4 × 5 = 20` aporta un cero propio", "Multiplica `4 × 5 = 20` y recién ahí agrega los dos ceros -> **2 000**"]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Regla de oro para reservas limpias",
+          "parrafos": [
+            "Cuando termines el primer producto parcial, **tacha suavemente las reservas que usaste arriba** antes de empezar a multiplicar por las decenas. Mezclar reservas de la primera fila con la segunda es la causa más común de errores de cálculo."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Desafíos de transferencia y razonamiento",
+      "subtituloIndice": "Dos retos para pensar multiplicativamente sin depender solo de la memoria",
+      "textoVoz": "Antes de cerrar el capítulo, pon a prueba tu comprensión profunda con estos dos desafíos de pensamiento multiplicativo.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "2.9 Piensa como matemático"
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Sabes que `27 × 14 = 378`. Sin hacer el algoritmo completo, ¿cuánto es `27 × 28` y cuánto es `27 × 15`?",
+          "respuesta": "Como 28 es el doble de 14, 27 × 28 es el doble de 378 = 756. Y como 15 es 14 + 1, 27 × 15 es 378 + 27 = 405."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Si duplicas AMBOS factores de una multiplicación (por ejemplo pasas de `12 × 15` a `24 × 30`), ¿el producto final se duplica o se multiplica por 4?",
+          "respuesta": "Se multiplica por 4, porque duplicas el primer factor (×2) y también duplicas el segundo factor (×2), y 2 × 2 = 4. Comprobación: 12 × 15 = 180 y 24 × 30 = 720 (180 × 4)."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Por qué este razonamiento te prepara para enseñanza media",
+          "parrafos": [
+            "Entender cómo cambia un producto cuando modificas uno o ambos factores (proporcionalidad y propiedad distributiva) es la base directa del álgebra que verás en 7.º y 8.º Básico."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 10,
+      "tituloCorto": "Síntesis maestra y checklist de dominio (≥ 70 %)",
+      "subtituloIndice": "Resumen definitivo del Capítulo 2 para el Examen Libre",
+      "textoVoz": "Has completado el capítulo dos de Matemática. Repasa estas cinco claves esenciales antes de pasar a Practicar.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Síntesis definitiva para el Examen Libre"
         },
         {
           "tipo": "lista_numerada",
           "items": [
-            "Estima el producto redondeando ambos factores a la decena antes de empezar.",
-            "Multiplica primero por las unidades y luego por las decenas escribiendo el 0 en la columna de las unidades.",
-            "Usa la propiedad distributiva para multiplicar mentalmente por 11, 12, 15 o 25.",
-            "En problemas de dos pasos, lee si después de multiplicar debes sumar o restar otra cantidad."
+            "**Múltiplos de 10:** multiplica los dígitos significativos y anexa el total de ceros (recuerda que `2 × 5`, `4 × 5`, `6 × 5` y `8 × 5` generan un cero propio adicional).",
+            "**Mitad y doble:** dividir un factor por 2 y multiplicar el otro por 2 mantiene intacto el producto.",
+            "**Propiedad distributiva:** descomponer un factor en suma o resta (`19 = 20 - 1`, `24 = 20 + 4`) vuelve mental cualquier producto.",
+            "**Algoritmo 2×2:** dos productos parciales (unidades y decenas), siempre con el **0 posicional** en la segunda fila y tachando las reservas de la primera fila.",
+            "**Estimación previa:** redondea ambos factores a la decena para verificar en 3 segundos que tu respuesta exacta tiene sentido."
           ]
         },
         {
-          "tipo": "recuadro",
-          "titulo": "Estrategia para el Examen Libre",
+          "tipo": "alerta",
+          "titulo": "Checklist antes de pasar a «2. Practicar»",
           "parrafos": [
-            "Recuerda que en la prueba presencial de Matemática de 5.º Básico puedes comprobar tus productos con calculadora, pero **plantear correctamente qué multiplicar y qué sumar** depende siempre de tu comprensión del problema."
+            "Comprueba que puedes: 1) Calcular `40 × 50` sin confundir ceros. 2) Resolver `47 × 36` colocando el cero posicional. 3) Usar estimación para validar cualquier respuesta antes de marcar tu alternativa."
           ]
         },
         {

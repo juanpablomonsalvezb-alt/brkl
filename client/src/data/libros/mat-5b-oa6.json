@@ -8,9 +8,9 @@
   "paginas": [
     {
       "numero": 1,
-      "tituloCorto": "Prioridad de las operaciones",
-      "subtituloIndice": "El acuerdo universal para resolver expresiones combinadas",
-      "textoVoz": "Capítulo cuatro de Matemática. Problemas con las cuatro operaciones. Cuando un problema combina paréntesis, multiplicaciones, divisiones, sumas y restas en una sola expresión, necesitamos un orden universal para que todas las personas obtengan exactamente el mismo resultado. En este capítulo dominarás la jerarquía de operaciones y su aplicación a problemas de varios pasos.",
+      "tituloCorto": "Por qué necesitamos una jerarquía de operaciones",
+      "subtituloIndice": "El acuerdo universal que evita ambigüedades en matemática y tecnología",
+      "textoVoz": "Capítulo cuatro de Matemática. Problemas con las cuatro operaciones. Cuando un problema combina paréntesis, multiplicaciones, divisiones, sumas y restas en una sola expresión, necesitamos un orden universal para que todas las personas y computadoras del mundo obtengan exactamente el mismo resultado. En este capítulo dominarás la prioridad de operaciones, la traducción de problemas cotidianos a expresiones numéricas y el método de los cuatro pasos de resolución.",
       "bloques": [
         {
           "tipo": "apertura",
@@ -20,177 +20,351 @@
         },
         {
           "tipo": "bajada",
-          "texto": "En matemática existe una jerarquía estricta para resolver operaciones combinadas: primero los paréntesis, luego multiplicaciones y divisiones de izquierda a derecha, y finalmente sumas y restas de izquierda a derecha."
+          "texto": "La matemática tiene reglas de tránsito claras para las operaciones combinadas: primero los paréntesis, luego multiplicaciones y divisiones de izquierda a derecha, y finalmente sumas y restas de izquierda a derecha."
         },
         {
           "tipo": "puente_doble",
           "izquierdaTitulo": "Lo que ya traes contigo",
           "izquierdaItems": [
-            "Sumar y restar grandes números naturales con reserva y canje.",
-            "Multiplicar números de 2 dígitos por 2 dígitos (Capítulo 2).",
-            "Dividir dividendos de 3 dígitos por 1 dígito (Capítulo 3)."
+            "Leer, descomponer, sumar y restar grandes números (Capítulo 1).",
+            "Multiplicar números de dos dígitos con seguridad (Capítulo 2).",
+            "Dividir dividendos de tres dígitos e interpretar el resto (Capítulo 3).",
+            "Resolver problemas rutinarios de un solo paso."
           ],
-          "derechaTitulo": "Lo que dominarás en este capítulo",
+          "derechaTitulo": "Lo que dominarás al terminar este capítulo",
           "derechaItems": [
-            "Aplicar correctamente la prioridad de operaciones con y sin paréntesis.",
-            "Traducir un problema de varios pasos a una sola expresión numérica.",
-            "Resolver y comprobar problemas de compras, presupuestos y repartos."
+            "Resolver ejercicios combinados respetando estrictamente la prioridad de operaciones.",
+            "Usar paréntesis para agrupar acciones y cambiar el orden de cálculo.",
+            "Traducir problemas de varios pasos en una sola expresión numérica.",
+            "Resolver problemas no rutinarios de alta exigencia estilo Examen Libre."
           ]
         },
         {
-          "tipo": "figura",
-          "figura": {
-            "tipo": "esquema_conceptos",
-            "rotulo": "Figura 4.1 · Jerarquía oficial de operaciones combinadas",
-            "pie": "Multiplicación y división empatan en prioridad (se resuelven de izquierda a derecha); lo mismo ocurre con suma y resta.",
-            "nodos": [
-              {
-                "titulo": "1. Paréntesis ( )",
-                "detalle": "Siempre se calcula primero todo lo que está dentro de los paréntesis.",
-                "destacado": true
-              },
-              {
-                "titulo": "2. × y ÷ (izq. a der.)",
-                "detalle": "Multiplicaciones y divisiones en el orden en que aparecen de izquierda a derecha."
-              },
-              {
-                "titulo": "3. + y - (izq. a der.)",
-                "detalle": "Sumas y restas al final, estrictamente de izquierda a derecha.",
-                "destacado": true
-              }
-            ]
-          }
+          "tipo": "subtitulo",
+          "texto": "4.1 El dilema de 8 + 4 × 5"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Imagina que dos amigos calculan `8 + 4 × 5`. Matías resuelve de izquierda a derecha: `8 + 4 = 12` y `12 × 5 = 60`. Sofía resuelve primero la multiplicación: `4 × 5 = 20` y `8 + 20 = 28`. ¿Quién tiene razón? **Sofía tiene razón**, porque en matemática universal la multiplicación siempre tiene mayor prioridad que la suma."
         },
         {
           "tipo": "recuadro",
-          "titulo": "Idea clave del capítulo",
+          "titulo": "Idea central del capítulo",
           "parrafos": [
-            "En **4 + 3 × 5**, primero se multiplica (3 × 5 = 15) y después se suma (4 + 15 = **19**). Si el problema requiere sumar 4 + 3 primero, es obligatorio usar paréntesis: **(4 + 3) × 5 = 35**."
+            "Una expresión combinada se resuelve siempre en **tres niveles de prioridad**: 1.º **Paréntesis**, 2.º **Multiplicaciones y divisiones** (de izquierda a derecha) y 3.º **Sumas y restas** (de izquierda a derecha)."
           ]
         }
       ]
     },
     {
       "numero": 2,
-      "tituloCorto": "Empates de prioridad: izquierda a derecha",
-      "subtituloIndice": "Por qué el orden izquierda-derecha evita respuestas distintas",
-      "textoVoz": "Una duda muy común es qué hacer cuando aparecen una resta y una suma seguidas, o una división y una multiplicación seguidas. Como empatan en jerarquía, siempre mandan de izquierda a derecha.",
+      "tituloCorto": "La escalera oficial de prioridad de operaciones",
+      "subtituloIndice": "Cómo trabajar en forma de embudo hacia abajo sin perder ningún número",
+      "textoVoz": "Para resolver operaciones combinadas sin equivocarte jamás, sigue siempre la escalera de tres niveles y escribe cada paso en una línea nueva hacia abajo, copiando intacto todo lo que aún no calculas.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "4.1 Cuando dos operaciones tienen el mismo nivel"
+          "texto": "4.2 Los tres niveles de prioridad"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": ["Nivel", "Operaciones", "Regla de desempate"],
+          "filas": [
+            ["**1.º Nivel**", "Paréntesis `( )` (de adentro hacia afuera)", "Dentro del paréntesis se aplica la misma jerarquía"],
+            ["**2.º Nivel**", "Multiplicación `×` y División `÷`", "Tienen el **mismo nivel**: se resuelven estrictamente **de izquierda a derecha**"],
+            ["**3.º Nivel**", "Suma `+` y Resta `-`", "Tienen el **mismo nivel**: se resuelven estrictamente **de izquierda a derecha**"]
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "4.3 El método del embudo (una línea por paso)"
         },
         {
           "tipo": "parrafo",
-          "texto": "Observa la expresión **36 ÷ 6 × 2**. Tanto la división como la multiplicación pertenecen al nivel 2. No significa que la multiplicación vaya antes que la división: se resuelven **en el orden en que aparecen de izquierda a derecha**. Primero calculas **36 ÷ 6 = 6**, y luego **6 × 2 = 12**. Lo mismo ocurre con sumas y restas: en **50 - 15 + 5**, primero haces **50 - 15 = 35** y luego **35 + 5 = 40**."
+          "texto": "Nunca hagas tres operaciones a la vez en tu cabeza. En cada renglón resuelve **una sola operación prioritaria** y vuelve a copiar exactamente el resto:"
         },
         {
           "tipo": "ecuacion",
-          "ariaLabel": "Treinta y seis dividido por seis por dos es igual a seis por dos, igual a doce",
-          "elementos": ["36 ÷ 6 × 2", "=", "6 × 2", "=", "12"]
+          "ariaLabel": "Resolución paso a paso en embudo de 40 menos 24 dividido 6 por 2 más 5",
+          "elementos": [
+            "40 - 24 ÷ 6 × 2 + 5",
+            "=",
+            "40 - 4 × 2 + 5",
+            "=",
+            "40 - 8 + 5",
+            "=",
+            "32 + 5",
+            "=",
+            "37"
+          ]
         },
         {
-          "tipo": "pausa_reflexiva",
-          "pregunta": "¿Por qué (12 + 8) ÷ 4 da un resultado diferente a 12 + 8 ÷ 4?",
-          "respuesta": "Con paréntesis primero sumas 12 + 8 = 20 y luego 20 ÷ 4 = 5. Sin paréntesis primero divides 8 ÷ 4 = 2 y luego sumas 12 + 2 = 14."
+          "tipo": "alerta",
+          "titulo": "Error clásico: creer que la multiplicación siempre va antes que la división",
+          "parrafos": [
+            "En `24 ÷ 6 × 2`, **NO** hagas primero `6 × 2 = 12` (eso daría `24 ÷ 12 = 2`, incorrecto). División y multiplicación tienen el **mismo nivel de prioridad**, por lo que manda el orden **de izquierda a derecha**: `24 ÷ 6 = 4`, y luego `4 × 2 =` **8**."
+          ]
         }
       ]
     },
     {
       "numero": 3,
-      "tituloCorto": "Expresiones combinadas paso a paso",
-      "subtituloIndice": "Ejemplo resuelto y el error más común en evaluaciones",
-      "textoVoz": "Para resolver expresiones largas sin equivocarte, escribe una línea por cada paso bajando intactos los números que todavía no operaste. Veamos cómo hacerlo con orden.",
+      "tituloCorto": "El poder de los paréntesis",
+      "subtituloIndice": "Cómo un par de paréntesis cambia completamente el significado y resultado",
+      "textoVoz": "Los paréntesis actúan como un escudo de máxima prioridad: obligan a calcular primero lo que está adentro, aunque sea una suma o una resta.",
       "bloques": [
         {
-          "tipo": "ejemplo",
-          "kicker": "Ejemplo 1 · Nivel directo (expresión combinada completa)",
-          "enunciado": "Resuelve paso a paso respetando la prioridad: **60 - (12 + 8) × 2 + 15 ÷ 3**.",
-          "pasos": [
-            "Paso 1 (paréntesis): resolvemos 12 + 8 = 20 y bajamos todo lo demás: **60 - 20 × 2 + 15 ÷ 3**.",
-            "Paso 2 (multiplicación y división de izquierda a derecha): 20 × 2 = 40 y 15 ÷ 3 = 5. Queda: **60 - 40 + 5**.",
-            "Paso 3 (sumas y restas de izquierda a derecha): 60 - 40 = 20; finalmente 20 + 5 = **25**."
+          "tipo": "subtitulo",
+          "texto": "4.4 Mismos números, distinto resultado"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Compara estas tres expresiones que tienen exactamente los mismos números y signos, pero paréntesis en distintos lugares:"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": ["Expresión", "Orden de cálculo", "Resultado"],
+          "filas": [
+            ["`30 - 6 × 3 + 2`", "Primero `6 × 3 = 18`; luego `30 - 18 = 12`; luego `12 + 2`", "**14**"],
+            ["`(30 - 6) × 3 + 2`", "Primero `30 - 6 = 24`; luego `24 × 3 = 72`; luego `72 + 2`", "**74**"],
+            ["`(30 - 6) × (3 + 2)`", "Primero `30 - 6 = 24` y `3 + 2 = 5`; luego `24 × 5`", "**120**"]
           ]
         },
         {
-          "tipo": "alerta",
-          "titulo": "Error frecuente que conviene evitar",
-          "parrafos": [
-            "En **60 - 40 + 5**, nunca sumes 40 + 5 = 45 para luego restar 60 - 45 = 15. Eso cambia el signo del 5 (estabas sumando 5, no restándolo).",
-            "Resuelve siempre sumas y restas de **izquierda a derecha**: 60 - 40 = 20, y 20 + 5 = **25**."
-          ]
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Dónde debes colocar un par de paréntesis en `18 - 6 ÷ 3 + 1` para que el resultado sea exactamente `5`?",
+          "respuesta": "Alrededor de (18 - 6): (18 - 6) ÷ 3 + 1 = 12 ÷ 3 + 1 = 4 + 1 = 5."
         }
       ]
     },
     {
       "numero": 4,
-      "tituloCorto": "Problemas de varios pasos resueltos",
-      "subtituloIndice": "Modelar presupuestos, compras y repartos tipo Examen Libre",
-      "textoVoz": "En los exámenes libres del MINEDUC, este objetivo se evalúa casi siempre mediante problemas cotidianos de dos o tres pasos donde debes decidir qué operación hacer primero y qué paréntesis usar.",
+      "tituloCorto": "El método de los 4 pasos para problemas de varios pasos",
+      "subtituloIndice": "Cómo traducir un enunciado largo en una expresión matemática clara",
+      "textoVoz": "Muchos estudiantes dominan el cálculo, pero se bloquean frente a un problema escrito largo. El método de los cuatro pasos de Pólya convierte cualquier enunciado en un plan ordenado.",
       "bloques": [
         {
-          "tipo": "ejemplo",
-          "kicker": "Ejemplo 2 · Nivel intermedio (compras y vuelto)",
-          "enunciado": "Javiera lleva **$10 000** a la librería. Compra **3 cuadernos** a **$1 450** cada uno y **2 lápices** a **$650** cada uno. ¿Cuánto dinero le sobra?",
-          "pasos": [
-            "Escribimos la expresión completa: **10 000 - (3 × 1 450 + 2 × 650)**.",
-            "Dentro del paréntesis resolvemos primero las multiplicaciones: 3 × 1 450 = 4 350 y 2 × 650 = 1 300.",
-            "Sumamos el gasto total: 4 350 + 1 300 = **$5 650**.",
-            "Restamos del dinero inicial: 10 000 - 5 650 = **$4 350**. Respuesta: a Javiera le sobran **$4 350**."
+          "tipo": "subtitulo",
+          "texto": "4.5 Los cuatro pasos de oro"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "**1. Comprender:** subraya los datos numéricos, identifica qué pregunta exactamente el problema y detecta si hay datos distractores (números que no se necesitan).",
+            "**2. Planificar:** decide qué operaciones necesitas y en qué orden. Si puedes, escribe **una sola expresión combinada** con paréntesis que represente toda la historia.",
+            "**3. Ejecutar:** resuelve paso a paso en formato de embudo, verificando reservas, ceros posicionales y restos.",
+            "**4. Verificar y responder:** comprueba si tu respuesta tiene sentido en la realidad (por ejemplo, el vuelto nunca puede ser mayor que el billete con que pagaste) y redacta la respuesta con unidad de medida (`pesos`, `metros`, `cajas`)."
           ]
         },
         {
-          "tipo": "ejemplo",
-          "kicker": "Ejemplo 3 · Estilo Examen Libre MINEDUC (ahorro y reparto)",
-          "enunciado": "Un curso juntó **$48 000** vendiendo queques y **$36 000** en una rifa. Si gastaron **$12 000** en materiales y repartieron la ganancia restante en partes iguales entre **6 actividades** del año, ¿cuánto dinero le corresponde a cada actividad?",
-          "pasos": [
-            "Planteamos la expresión con paréntesis para calcular primero la ganancia neta: **(48 000 + 36 000 - 12 000) ÷ 6**.",
-            "Resolvemos dentro del paréntesis de izquierda a derecha: 48 000 + 36 000 = 84 000; luego 84 000 - 12 000 = **$72 000**.",
-            "Dividimos la ganancia entre las 6 actividades: **72 000 ÷ 6 = $12 000**.",
-            "Comprobamos: 6 × 12 000 = 72 000 + 12 000 de gastos = 84 000 recaudados. A cada actividad le corresponden **$12 000**."
+          "tipo": "tabla",
+          "columnas": ["Pista en el enunciado", "Operación habitual", "Cuidado clave"],
+          "filas": [
+            ["«En total», «juntar», «aumentó en»", "Suma (`+`)", "Si se repite el mismo grupo muchas veces, mejor multiplica"],
+            ["«Diferencia», «cuánto más», «vuelto», «queda»", "Resta (`-`)", "El minuendo (número mayor) siempre va primero"],
+            ["«Cada caja trae», «el triple», «por día durante 12 días»", "Multiplicación (`×`)", "Verifica si luego debes sumar o restar otro monto"],
+            ["«Repartir en partes iguales», «por persona», «cuántos grupos»", "División (`÷`)", "Revisa siempre si el resto obliga a sumar 1"]
           ]
-        },
-        {
-          "tipo": "pausa_reflexiva",
-          "pregunta": "En el ejemplo anterior, ¿qué pasaría si olvidaras poner los paréntesis y escribieras 48 000 + 36 000 - 12 000 ÷ 6?",
-          "respuesta": "Solo dividirías 12 000 ÷ 6 = 2 000 y obtendrías 82 000, un resultado totalmente absurdo para una sola actividad."
         }
       ]
     },
     {
       "numero": 5,
-      "tituloCorto": "Síntesis final del Módulo 1",
-      "subtituloIndice": "Tabla de control y cierre antes de la prueba de módulo",
-      "textoVoz": "Con este capítulo completas los cuatro contenidos del Módulo 1 de Matemática de quinto básico. Revisa esta tabla de control antes de rendir la prueba final del Módulo 1.",
+      "tituloCorto": "Uso inteligente de la calculadora y estimación",
+      "subtituloIndice": "Por qué una calculadora simple puede engañarte si no conoces la jerarquía",
+      "textoVoz": "No todas las calculadoras respetan la prioridad de operaciones. Saber estimar mentalmente te protege incluso cuando usas tecnología.",
       "bloques": [
         {
-          "tipo": "tabla",
-          "columnas": ["Nivel de prioridad", "Operaciones", "Dirección obligatoria"],
-          "filas": [
-            ["Nivel 1 (primero)", "Paréntesis ( )", "Desde el interior hacia afuera"],
-            ["Nivel 2 (segundo)", "Multiplicación (×) y División (÷)", "De izquierda a derecha"],
-            ["Nivel 3 (último)", "Suma (+) y Resta (-)", "De izquierda a derecha"]
+          "tipo": "subtitulo",
+          "texto": "4.6 Calculadora científica vs. calculadora básica"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Si escribes `10 + 5 × 4 =` en una **calculadora científica** (o en el celular en modo científico), respeta la jerarquía y muestra **30**. En cambio, muchas **calculadoras básicas de escritorio** calculan a medida que presionas teclas (`10 + 5 = 15`, y luego `15 × 4 = 60`), dando un resultado incorrecto. Por eso, **quien manda siempre es tu cerebro, no la calculadora**."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Una familia compra 3 entradas de adulto a `$6 500` y 2 entradas de niño a `$3 200`. ¿Cuál expresión representa el vuelto al pagar con un billete de `$30 000`?",
+          "respuesta": "30 000 - (3 × 6 500 + 2 × 3 200) = 30 000 - (19 500 + 6 400) = 30 000 - 25 900 = $4 100."
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Ejemplos resueltos · Nivel básico e intermedio",
+      "subtituloIndice": "Operaciones combinadas con paréntesis, presupuestos y reparto en dos pasos",
+      "textoVoz": "Practiquemos con los primeros tres ejemplos resueltos: jerarquía pura, problema de vuelto y problema combinado de multiplicación y división.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Taller guiado (Ejemplos 1 al 3)"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Jerarquía con paréntesis y división (nivel básico)",
+          "enunciado": "Calcula el valor exacto de `(45 + 15) ÷ 5 + 8 × 4`.",
+          "pasos": [
+            "Nivel 1 (paréntesis): `45 + 15 = 60`. Queda `60 ÷ 5 + 8 × 4`.",
+            "Nivel 2 (división y multiplicación de izquierda a derecha): `60 ÷ 5 = 12` y `8 × 4 = 32`. Queda `12 + 32`.",
+            "Nivel 3 (suma final): `12 + 32 =` **44**."
           ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Problema de presupuesto y vuelto (nivel básico)",
+          "enunciado": "Elena compra **4 cuadernos** a `$1 850` cada uno y **3 lápices** a `$650` cada uno. Si paga con un billete de `$10 000`, ¿cuánto vuelto recibe?",
+          "pasos": [
+            "Escribimos la expresión combinada: `10 000 - (4 × 1 850 + 3 × 650)`.",
+            "Calculamos ambas multiplicaciones: `4 × 1 850 = 7 400` y `3 × 650 = 1 950`.",
+            "Sumamos el gasto total dentro del paréntesis: `7 400 + 1 950 = 9 350` pesos.",
+            "Restamos al billete: `10 000 - 9 350 =` **$650 de vuelto**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Multiplicar y luego repartir (nivel intermedio)",
+          "enunciado": "Un centro de reciclaje recibe **18 cajas** con **24 botellas** cada una. Si luego reagrupan todas las botellas en paquetes de **6 unidades**, ¿cuántos paquetes completos obtienen?",
+          "pasos": [
+            "Expresión combinada: `18 × 24 ÷ 6`.",
+            "Truco inteligente: como multiplicación y división están al mismo nivel, puedes multiplicar primero (`18 × 24 = 432`) y dividir por `6`: `432 ÷ 6 = 72`.",
+            "O más rápido aún: `18 ÷ 6 = 3` y `3 × 24 =` **72 paquetes**.",
+            "Verificación: `72 × 6 = 432` botellas en total."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Ejemplos resueltos · Nivel intermedio y alta exigencia",
+      "subtituloIndice": "Problemas con cuotas, datos distractores y desafíos estilo Examen Libre",
+      "textoVoz": "Ahora resolveremos tres problemas de alta exigencia que integran todas las habilidades del Módulo 1.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Taller guiado (Ejemplos 4 al 6)"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Compra en cuotas con pie inicial (nivel intermedio)",
+          "enunciado": "Una bicicleta cuesta **$186 000**. Un apoderado paga un pie inicial de **$42 000** y el resto lo divide en **6 cuotas iguales** sin interés. ¿Cuál es el valor de cada cuota?",
+          "pasos": [
+            "Expresión combinada: `(186 000 - 42 000) ÷ 6` (los paréntesis son obligatorios porque primero debemos restar el pie).",
+            "Calculamos el saldo por pagar: `186 000 - 42 000 = 144 000` pesos.",
+            "Dividimos en 6 cuotas iguales: `144 000 ÷ 6 =` **$24 000 por cuota**.",
+            "Comprobación: `6 × 24 000 + 42 000 = 144 000 + 42 000 = 186 000`."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Problema con dato distractor y ganancias (alta exigencia · Examen Libre)",
+          "enunciado": "Un emprendimiento escolar compró **15 cajas** de barras de cereal a `$4 200` cada caja (cada caja trae **12 barras** y vence en **90 días**). Si venden cada barra a `$500`, ¿cuál es la **ganancia neta** al vender todas las barras?",
+          "pasos": [
+            "Identificamos el dato distractor: «vence en 90 días» no influye en el cálculo de dinero.",
+            "Costo total de compra: `15 × 4 200 = 63 000` pesos.",
+            "Cantidad total de barras: `15 × 12 = 180` barras. Ingreso por ventas: `180 × 500 = 90 000` pesos.",
+            "Ganancia neta (ingresos menos costos): `90 000 - 63 000 =` **$27 000 de ganancia**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Reconstruir una expresión desde su historia (alta exigencia · Examen Libre)",
+          "enunciado": "En un estadio entraron **1 250 personas** por la puerta norte y el **doble** por la puerta sur. Si al terminar el primer tiempo se retiraron **340 personas** y el resto se distribuyó en partes iguales en **8 buses**, ¿cuántas personas viajaron en cada bus?",
+          "pasos": [
+            "Personas por la puerta sur: `2 × 1 250 = 2 500` personas.",
+            "Total que ingresó al estadio: `1 250 + 2 500 = 3 750` personas.",
+            "Personas que quedaron al final: `3 750 - 340 = 3 410` personas.",
+            "Dividimos en 8 buses: `3 410 ÷ 8`: `34 ÷ 8 = 4` (sobran `2`), `21 ÷ 8 = 2` (sobran `5`), `50 ÷ 8 = 6` (sobran `2`). Cociente **426** y resto **2** (dos buses llevan 427 y seis llevan 426)."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Laboratorio de errores frecuentes",
+      "subtituloIndice": "Las 3 trampas más comunes en operaciones combinadas",
+      "textoVoz": "Revisa esta tabla de errores frecuentes para blindarte antes de la evaluación final del Módulo 1.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "4.7 Laboratorio de errores frecuentes"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": ["Error cometido", "Por qué es incorrecto", "Resolución correcta"],
+          "filas": [
+            ["`50 - 20 + 10 = 50 - 30 = 20`", "Sumó primero `20 + 10` rompiendo el orden izquierda -> derecha", "`50 - 20 = 30`, luego `30 + 10 =` **40**"],
+            ["`36 ÷ 6 × 2 = 36 ÷ 12 = 3`", "Multiplicó primero rompiendo el orden izquierda -> derecha", "`36 ÷ 6 = 6`, luego `6 × 2 =` **12**"],
+            ["Escribir `186 000 - 42 000 ÷ 6` sin paréntesis para calcular cuotas", "Sin paréntesis se divide solo `42 000 ÷ 6`", "Con paréntesis: `(186 000 - 42 000) ÷ 6`"]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Nunca rompas el empate de izquierda a derecha",
+          "parrafos": [
+            "Tanto en **multiplicación/división** como en **suma/resta**, cuando aparecen seguidas sin paréntesis debes avanzar estrictamente **de izquierda a derecha**, igual que cuando lees un libro."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Desafíos integradores del Módulo 1",
+      "subtituloIndice": "Dos retos finales que conectan todo el Módulo 1",
+      "textoVoz": "Antes de cerrar el Módulo 1 de Matemática, resuelve estos dos desafíos de pensamiento lógico.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "4.8 Piensa como matemático"
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Compara `100 - 40 - 20` con `100 - (40 - 20)`. ¿Dan el mismo resultado? Explica por qué.",
+          "respuesta": "No. Sin paréntesis: 100 - 40 = 60, y 60 - 20 = 40. Con paréntesis: primero 40 - 20 = 20, y 100 - 20 = 80. La resta NO es asociativa, por eso los paréntesis cambian el resultado."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Usa exactamente cuatro veces el número 4 y cualquier operación o paréntesis para obtener como resultado el número `10`.",
+          "respuesta": "Una solución elegante es (44 - 4) ÷ 4 = 40 ÷ 4 = 10."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Preparado para la Prueba Final del Módulo 1 (≥ 70 %)",
+          "parrafos": [
+            "Con este capítulo cerraste los **4 contenidos completos del Módulo 1**: Grandes números, Multiplicación, División y Operaciones combinadas. Al aprobar la prueba final del módulo con **70 % o más**, desbloquearás automáticamente el **Módulo 2 (Fracciones y decimales)**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 10,
+      "tituloCorto": "Síntesis maestra del Capítulo 4 y cierre del Módulo 1",
+      "subtituloIndice": "Resumen definitivo antes de practicar y rendir la evaluación del módulo",
+      "textoVoz": "Has completado el capítulo cuatro y el Módulo uno completo de Matemática de quinto básico. Repasa estas cinco reglas definitivas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Síntesis definitiva para el Examen Libre"
         },
         {
           "tipo": "lista_numerada",
           "items": [
-            "Resuelve una operación por línea bajando intacto el resto de la expresión.",
-            "Nunca hagas una suma antes que una multiplicación o división, salvo que esté dentro de paréntesis.",
-            "En empates (× con ÷, o + con -), avanza siempre de izquierda a derecha.",
-            "En problemas de varios pasos, comprueba al final que tu respuesta tenga sentido con los datos originales."
+            "**Jerarquía universal:** 1.º Paréntesis -> 2.º Multiplicaciones y divisiones (izquierda a derecha) -> 3.º Sumas y restas (izquierda a derecha).",
+            "**Trabaja en embudo:** una operación por línea, copiando intacto lo que aún no calculas.",
+            "**Paréntesis en problemas:** úsalos siempre que necesites sumar o restar **antes** de multiplicar o dividir (como en cuotas o vueltos).",
+            "**Método de los 4 pasos:** Comprender (filtrar distractores) -> Planificar -> Ejecutar -> Verificar sentido real y unidad.",
+            "**Integración Módulo 1:** ya dominas valor posicional hasta centena de millón, multiplicación 2×2, división 3÷1 con resto y problemas combinados."
           ]
         },
         {
-          "tipo": "recuadro",
-          "titulo": "Listo para la Prueba Final del Módulo 1",
+          "tipo": "alerta",
+          "titulo": "Checklist antes de la Prueba Final del Módulo 1",
           "parrafos": [
-            "Ya completaste los 4 contenidos del Módulo 1 (Grandes números, Multiplicación, División y Cuatro operaciones). Recuerda que aprobando la prueba final con **70 % o más** desbloqueas automáticamente el Módulo 2."
+            "Asegúrate de que puedes resolver `40 - 24 ÷ 6 × 2 + 5` (`37`) sin caer en trampas de orden y traducir un problema de cuotas o vueltos a una expresión con paréntesis."
           ]
         },
         {
           "tipo": "fuente",
-          "texto": "Fuente curricular: Ministerio de Educación de Chile (2026). Matemática 5.º Básico, Guía Digital del Docente Tomo 1, Unidad 1: Operatoria combinada (págs. 75 a 92). Objetivo de Aprendizaje OA 6."
+          "texto": "Fuente curricular: Ministerio de Educación de Chile (2026). Matemática 5.º Básico, Guía Digital del Docente Tomo 1, Unidad 1: Operatoria combinada y resolución de problemas (págs. 75 a 92). Objetivo de Aprendizaje OA 6."
         }
       ]
     }
