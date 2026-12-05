@@ -1,0 +1,86 @@
+import assert from 'node:assert/strict';
+import { spawnSync } from 'node:child_process';
+import { existsSync, mkdirSync, mkdtempSync, readFileSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import path from 'node:path';
+import test from 'node:test';
+import { fileURLToPath } from 'node:url';
+
+const aqui = path.dirname(fileURLToPath(import.meta.url));
+
+function escenario(ids) {
+  const dir = mkdtempSync(path.join(tmpdir(), 'fabrica-'));
+  mkdirSync(path.join(dir, 'client/src/data/libros'), { recursive: true });
+  const libro = (id, texto) => writeFileSync(path.join(dir, 'client/src/data/libros', `${id}.json`), JSON.stringify({
+    curso: '5.º Básico', asignatura: 'Matemática', capituloEtiqueta: 'Capítulo 1',
+    paginas: [{ numero: 1, tituloCorto: 'Título', textoVoz: texto, bloques: [{ tipo: 'tabla', columnas: ['A', 'B'], filas: [['uno', 'dos']] }] }],
+  }));
+  ids.forEach(id => libro(id, 'Contenido'));
+  const lote = path.join(dir, 'lote-x.json');
+  writeFileSync(lote, JSON.stringify({ curso: '5.º básico', asignatura: 'Matemática', modulo: 1, objetivos: ids.map(id => ({ id, titulo: [id], recursos: {} })) }));
+  const log = path.join(dir, 'llamadas.log');
+  writeFileSync(log, '');
+  const rutaEstado = path.join(dir, 'media-vortice/lote-x/fabrica-estado.json');
+  return {
+    dir, libro, rutaEstado,
+    lote: () => JSON.parse(readFileSync(lote, 'utf8')),
+    estado: () => JSON.parse(readFileSync(rutaEstado, 'utf8')),
+    llamadas: () => readFileSync(log, 'utf8').split('\n').filter(Boolean).map(l => JSON.parse(l)),
+    correr: (args = ['--aplicar', '--sin-preparar'], env = {}) => spawnSync(process.execPath, [path.join(aqui, 'fabrica.mjs'), lote, ...args], {
+      cwd: dir, encoding: 'utf8', env: { ...process.env, NOTEBOOKLM_BIN: path.join(aqui, 'prueba/notebooklm-falso.mjs'), FALSO_LOG: log, ...env },
+    }),
+  };
+}
+const contar = (llamadas, comando) => llamadas.filter(a => a[0] === comando).length;
+
+test('en seco no llama a notebooklm ni escribe', () => {
+  const e = escenario(['oa-a']);
+  const r = e.correr([]);
+  assert.equal(r.status, 0, r.stderr);
+  assert.equal(e.llamadas().length, 0);
+  assert.ok(!existsSync(path.join(e.dir, 'media-vortice')));
+});
+
+test('cupo, reanudación, repetición y guía cambiada', () => {
+  const e = escenario(['oa-a', 'oa-b']);
+  const piezas = () => Object.values(e.estado().oas).flatMap(oa => Object.values(oa.piezas));
+
+  assert.equal(e.correr(undefined, { FALSO_CUPO: 'generate:2' }).status, 75);
+  assert.deepEqual(piezas().map(p => p.estado), ['pedida']);
+  const primera = piezas()[0].tareaId;
+
+  let antes = e.llamadas().length;
+  assert.equal(e.correr().status, 75);
+  assert.deepEqual([...new Set(e.llamadas().slice(antes).map(a => a.slice(0, 2).join(' ')))], ['artifact poll']);
+
+  writeFileSync(e.rutaEstado, JSON.stringify({ ...e.estado(), pausaCupo: '2000-01-01' }));
+  antes = e.llamadas().length;
+  const r = e.correr();
+  assert.equal(r.status, 0, r.stderr);
+  assert.equal(contar(e.llamadas().slice(antes), 'generate'), 5);
+  assert.equal(piezas().filter(p => p.estado === 'descargada').length, 6);
+  assert.equal(piezas()[0].tareaId, primera);
+  for (const oa of e.lote().objetivos) {
+    for (const recurso of Object.values(oa.recursos)) assert.ok(path.isAbsolute(recurso.archivo) && existsSync(recurso.archivo));
+    assert.equal(Object.keys(oa.recursos).length, 3);
+  }
+  assert.match(readFileSync(path.join(e.dir, 'media-vortice/notebooklm/oa-a/guia-oa-a.md'), 'utf8'), /A \| B[\s\S]*uno \| dos/);
+
+  antes = e.llamadas().length;
+  assert.equal(e.correr().status, 0);
+  assert.equal(e.llamadas().length, antes);
+
+  e.libro('oa-a', 'Otro contenido');
+  const cambiada = e.correr();
+  assert.equal(cambiada.status, 0);
+  assert.match(cambiada.stderr, /la guía cambió/);
+  assert.equal(e.llamadas().length, antes);
+});
+
+test('cuaderno existente no se crea de nuevo', () => {
+  const e = escenario(['oa-a']);
+  const r = e.correr(undefined, { FALSO_CUADERNOS: 'Vórtice oa-a' });
+  assert.equal(r.status, 0, r.stderr);
+  assert.equal(contar(e.llamadas(), 'create'), 0);
+  assert.equal(e.estado().oas['oa-a'].cuaderno, 'existente-0');
+});

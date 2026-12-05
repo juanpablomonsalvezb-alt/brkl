@@ -4,6 +4,7 @@
   "type": "module",
   "license": "MIT",
   "scripts": {
+    "fabrica": "node script/fabrica.mjs",
     "dev:client": "vite dev --port 5001",
     "dev": "NODE_ENV=development TSX_NO_IPC=1 tsx server/index.ts",
     "dev:alt": "NODE_ENV=development node --loader tsx/esm server/index.ts",

@@ -15,6 +15,14 @@ Nombre corto: Fábrica Vórtice. Este es el flujo de producción por OA.
    imágenes. Infografía:
    síntesis horizontal legible en teléfono y con pocos bloques de texto.
 
+   Comando automático (pasos 1 y 2, en seco salvo --aplicar; salida 75 es cupo diario):
+
+   npm run fabrica -- <lote.json> [--oa <id>] [--aplicar] [--reintentar <id>:<tipo>] [--sin-preparar]
+
+   Sube la guía desde client/src/data/libros/<oa>.json, pide las piezas faltantes,
+   las descarga, las anota en el lote, prepara y deja subir-youtube.txt. Se puede
+   repetir: no vuelve a pedir lo ya pedido. Sesión vencida: notebooklm login.
+
 2. Crear un lote JSON siguiendo media-vortice/lote-matematica-5b-m1.json.
    Definir curso, asignatura, colorCurso y colorAsignatura (#RRGGBB), y modulo.
    Cada objetivo tiene id (el oa_id de Vórtice), titulo (una a tres líneas)

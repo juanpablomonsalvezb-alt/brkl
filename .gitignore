@@ -42,3 +42,6 @@ docs/complementos-oficiales-2026/
 
 # Carpeta local de videos/audios/presentaciones descargados desde NotebookLM (se suben a Cloudflare R2, nunca a Git)
 media-vortice/
+
+# Respaldo que deja la Fábrica Vórtice junto al lote
+lote-*.json.bak
