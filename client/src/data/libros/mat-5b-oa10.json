@@ -3,113 +3,374 @@
   "oaId": "oa10",
   "curso": "5.º Básico",
   "asignatura": "Matemática",
-  "capituloEtiqueta": "Capítulo 3 · De fracciones a números decimales",
-  "fuenteMineduc": "Ministerio de Educación de Chile (2026). Matemática 5.º Básico, Guía Digital del Docente Tomo 1, Capítulo 6: Números decimales (págs. 149 a 158; Texto del Estudiante págs. 112 a 119). Objetivo de Aprendizaje OA 10.",
+  "capituloEtiqueta": "Capítulo 7 · De la fracción al número decimal",
+  "fuenteMineduc": "Currículum Mineduc, Matemática 5.º Básico, OA 10. Referencias: Texto del estudiante, Guía didáctica del docente y Casa del Saber Santillana.",
   "paginas": [
     {
       "numero": 1,
-      "tituloCorto": "Fracciones y decimales: dos idiomas",
-      "subtituloIndice": "Cómo expresar fracciones con denominador 2, 4, 5 y 10 como decimal",
-      "textoVoz": "Capítulo tres. De fracciones a números decimales. Cuando pesas fruta en una balanza digital o miras el cronómetro de una carrera, las cantidades no aparecen escritas como fracciones, sino con una coma decimal. Sin embargo, fracciones y decimales expresan exactamente las mismas cantidades. En este capítulo aprenderás cómo funciona el sistema decimal hasta la milésima y cómo convertir fracciones de denominador 2, 4, 5 y 10 en su número decimal exacto.",
+      "tituloCorto": "Dos formas de escribir",
+      "subtituloIndice": "Una cantidad, dos escrituras",
+      "textoVoz": "En esta guía aprenderás a escribir como número decimal las medios, cuartos, quintos y décimos. Una misma cantidad puede tener dos escrituras.",
       "bloques": [
         {
           "tipo": "apertura",
-          "numeroCapitulo": "03",
-          "etiquetaUnidad": "Unidad 2 · Números y operaciones · OA 10",
-          "titulo": "De fracciones a números decimales"
+          "numeroCapitulo": "07",
+          "etiquetaUnidad": "Números y operaciones · OA 10",
+          "titulo": "De la fracción al número decimal"
         },
         {
           "tipo": "bajada",
-          "texto": "Los números decimales extienden nuestro sistema de numeración hacia partes más pequeñas que la unidad: décimas, centésimas y milésimas. Toda fracción con denominador 2, 4, 5 o 10 tiene un decimal exacto equivalente."
+          "texto": "Media pizza, medio litro, medio metro: la mitad se puede escribir como [[1/2]] y también como 0,5. Aquí aprenderás a pasar de una escritura a la otra."
         },
         {
           "tipo": "puente_doble",
-          "izquierdaTitulo": "Lo que ya traes contigo",
+          "izquierdaTitulo": "Lo que ya sabes",
           "izquierdaItems": [
-            "Leer y escribir decimales simples hasta la décima (como 0,5 o 1,7).",
-            "Amplificar fracciones para encontrar fracciones equivalentes (OA 7).",
-            "Reconocer décimas como partes de un entero dividido en 10."
+            "El denominador dice en cuántas partes iguales se dividió el entero.",
+            "Amplificar es multiplicar numerador y denominador por el mismo número."
           ],
-          "derechaTitulo": "Lo que dominarás en este capítulo",
+          "derechaTitulo": "Lo que vas a lograr",
           "derechaItems": [
-            "Comprender décimas, centésimas y milésimas como fracciones de base 10.",
-            "Transformar fracciones de denominador 2, 4, 5 y 10 a número decimal.",
-            "Elegir la estrategia más rápida entre amplificar a 10 o 100 y dividir."
+            "Escribir con coma medios, cuartos, quintos y décimos.",
+            "Reconocer la fracción y el decimal en un dibujo y en la recta.",
+            "Comparar una fracción con un decimal."
           ]
         },
         {
-          "tipo": "subtitulo",
-          "texto": "2.1 Medir con precisión: el desafío de las teteras"
-        },
-        {
           "tipo": "parrafo",
-          "texto": "En el Capítulo 6 del Texto del Estudiante, Diego e Isabel miden el agua de sus teteras usando envases de **1 litro** graduados en **10 partes iguales** (décimas de litro). Diego llena un envase completo y 7 marcas del segundo, es decir, **1 L y [[7/10]] L**, que se escribe **1,7 L**. Isabel, en cambio, tiene un poco más de 1,7 L, pero menos de 1,8 L. Para medir ese tramo pequeño con exactitud, cada décima se vuelve a dividir en 10 partes iguales, creando las **centésimas** ([[1/100]] = 0,01), y si se divide una vez más en 10, aparecen las **milésimas** ([[1/1000]] = 0,001)."
+          "texto": "En una botella de 1 litro marcada en 10 partes iguales, el jugo llega a la quinta marca. Puedes decir que hay [[5/10]] de litro, que hay [[1/2]] litro o que hay 0,5 litros. La cantidad de jugo no cambia: solo cambia la manera de anotarla."
         },
         {
           "tipo": "figura",
           "figura": {
-            "tipo": "esquema_conceptos",
-            "rotulo": "Figura 3.1 · Estructura del sistema decimal a la derecha de la coma",
-            "pie": "Cada posición a la derecha de la coma vale diez veces menos que la anterior: 1 unidad = 10 décimas = 100 centésimas = 1000 milésimas.",
-            "nodos": [
+            "tipo": "barras_comparacion",
+            "rotulo": "Figura 7.1 · La mitad escrita de tres maneras",
+            "pie": "Las dos barras tienen pintado el mismo largo, porque 5/10 es la mitad del entero.",
+            "totalPartes": 10,
+            "barras": [
               {
-                "titulo": "Décima (0,1)",
-                "detalle": "Equivale a 1/10 del entero. Es la primera cifra después de la coma.",
-                "destacado": true
+                "etiqueta": "5/10 = 0,5",
+                "pintadas": 5,
+                "color": "primario"
               },
               {
-                "titulo": "Centésima (0,01)",
-                "detalle": "Equivale a 1/100 del entero. Es la segunda cifra después de la coma."
-              },
-              {
-                "titulo": "Milésima (0,001)",
-                "detalle": "Equivale a 1/1000 del entero. Es la tercera cifra después de la coma.",
-                "destacado": true
+                "etiqueta": "1/2 = 0,5",
+                "pintadas": 5,
+                "color": "naranja"
               }
             ]
           }
         },
         {
           "tipo": "recuadro",
-          "titulo": "Idea clave del capítulo",
+          "titulo": "Idea central",
           "parrafos": [
-            "Una **fracción decimal** tiene denominador 10, 100 o 1000. Escribirla como número decimal es inmediato: la cantidad de ceros del denominador indica cuántas cifras decimales van después de la coma (por ejemplo, [[7/10]] = **0,7** y [[25/100]] = **0,25**)."
+            "Una fracción y su número decimal son **dos nombres para la misma cantidad** y ocupan el mismo punto en la recta numérica."
           ]
         }
       ]
     },
     {
       "numero": 2,
-      "tituloCorto": "Amplificar a denominador 10 o 100",
-      "subtituloIndice": "El puente exacto para denominadores 2, 4, 5 y 10",
-      "textoVoz": "Para transformar una fracción cuyo denominador es 2, 4 o 5 en número decimal, el método más seguro y elegante es amplificarla hasta obtener denominador 10 o denominador 100. Si el denominador es 2, amplificas por 5 para llegar a 10. Si es 5, amplificas por 2 para llegar a 10. Si es 4, como 4 no divide exacto a 10, amplificas por 25 para llegar a 100.",
+      "tituloCorto": "Décimos y centésimos",
+      "subtituloIndice": "Las posiciones después de la coma",
+      "textoVoz": "Después de la coma, la primera posición son los décimos y la segunda los centésimos. Leer bien el número decimal te dice qué fracción es.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "2.2 Cómo convertir denominadores 2, 5 y 4 sin calculadora"
+          "texto": "Qué significa cada cifra"
         },
         {
           "tipo": "parrafo",
-          "texto": "Nuestro sistema decimal trabaja en base 10. Por eso, si logramos reescribir una fracción como fracción equivalente con denominador **10** o **100** (usando la amplificación del OA 7), la conversión a número decimal se lee de inmediato. Los cuatro denominadores del objetivo tienen multiplicadores exactos muy fáciles de recordar."
+          "texto": "La coma separa los enteros de las partes del entero. La primera cifra a su derecha cuenta **décimos**: partes que resultan al dividir el entero en 10. La segunda cifra cuenta **centésimos**: partes que resultan al dividirlo en 100."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Número",
+            "Unidades",
+            "Décimos",
+            "Centésimos",
+            "Se lee"
+          ],
+          "filas": [
+            [
+              "0,7",
+              "0",
+              "7",
+              "0",
+              "siete décimos"
+            ],
+            [
+              "0,07",
+              "0",
+              "0",
+              "7",
+              "siete centésimos"
+            ],
+            [
+              "0,75",
+              "0",
+              "7",
+              "5",
+              "setenta y cinco centésimos"
+            ],
+            [
+              "1,4",
+              "1",
+              "4",
+              "0",
+              "un entero y cuatro décimos"
+            ]
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "barras_comparacion",
+            "rotulo": "Figura 7.2 · Un décimo y siete décimos",
+            "pie": "Cada casilla es un décimo del entero, o sea 0,1.",
+            "totalPartes": 10,
+            "barras": [
+              {
+                "etiqueta": "1/10 = 0,1",
+                "pintadas": 1,
+                "color": "primario"
+              },
+              {
+                "etiqueta": "7/10 = 0,7",
+                "pintadas": 7,
+                "color": "naranja"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Leer para escribir",
+          "enunciado": "Escribe como fracción el número 0,45.",
+          "pasos": [
+            "Mira la última cifra: el 5 está en la posición de los centésimos.",
+            "Lee el número completo: cuarenta y cinco centésimos.",
+            "Lo que se lee es la fracción: **0,45 = [[45/100]]**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Cuidado con el cero",
+          "parrafos": [
+            "[[7/10]] es 0,7, pero [[7/100]] es 0,07. El cero ocupa el lugar de los décimos y hace que el número sea diez veces menor."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Denominador 10",
+      "subtituloIndice": "El caso directo",
+      "textoVoz": "Cuando el denominador es diez, el numerador indica cuántos décimos hay. Si el numerador es mayor que diez, aparece una parte entera.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Denominador 10: se escribe tal como se lee"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Una **fracción decimal** es la que tiene denominador 10, 100 o 1 000. Con denominador 10, el numerador te dice cuántos décimos tienes, así que puedes escribir el decimal sin hacer cálculos."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Fracción",
+            "Lectura",
+            "Decimal"
+          ],
+          "filas": [
+            [
+              "[[3/10]]",
+              "tres décimos",
+              "0,3"
+            ],
+            [
+              "[[9/10]]",
+              "nueve décimos",
+              "0,9"
+            ],
+            [
+              "[[10/10]]",
+              "diez décimos",
+              "1"
+            ],
+            [
+              "[[16/10]]",
+              "dieciséis décimos",
+              "1,6"
+            ]
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "recta_numerica",
+            "rotulo": "Figura 7.3 · Décimos en la recta",
+            "pie": "El tramo de 0 a 1 está cortado en 10 partes iguales.",
+            "min": 0,
+            "max": 1,
+            "paso": 0.1,
+            "puntos": [
+              {
+                "valor": 0.3,
+                "etiqueta": "3/10",
+                "color": "primario"
+              },
+              {
+                "valor": 0.9,
+                "etiqueta": "9/10",
+                "color": "naranja"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Más de diez décimos",
+          "enunciado": "Escribe [[23/10]] como número decimal.",
+          "pasos": [
+            "Cada grupo de 10 décimos forma 1 entero.",
+            "En 23 décimos hay 2 grupos de 10 y sobran 3 décimos.",
+            "Los enteros van antes de la coma y los décimos después: **[[23/10]] = 2,3**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Camino de vuelta",
+          "enunciado": "Escribe 0,8 como fracción.",
+          "pasos": [
+            "El número se lee ocho décimos.",
+            "Entonces **0,8 = [[8/10]]**. Si simplificas por 2, obtienes [[4/5]]."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Denominadores 2 y 5",
+      "subtituloIndice": "Amplificar hasta décimos",
+      "textoVoz": "Para denominador dos se amplifica por cinco, y para denominador cinco se amplifica por dos. En ambos casos llegas a décimos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Llegar a denominador 10"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El 2 y el 5 caben un número exacto de veces en el 10. Por eso basta una amplificación: las mitades se multiplican por 5 y los quintos por 2."
         },
         {
           "tipo": "figura",
           "figura": {
             "tipo": "arcos_fraccion",
-            "rotulo": "Figura 3.2 · Amplificación hacia denominador 10 y denominador 100",
-            "pie": "Al multiplicar numerador y denominador por el mismo número, el valor no cambia y aparece una fracción decimal lista para escribir con coma.",
+            "rotulo": "Figura 7.4 · Amplificar mitades y quintos",
+            "pie": "Numerador y denominador se multiplican por el mismo número: la cantidad no cambia.",
             "paneles": [
               {
-                "titulo": "De quintos a décimos",
-                "operacion": "× 2",
+                "titulo": "MITADES",
+                "operacion": "× 5",
                 "color": "primario",
+                "origenN": 1,
+                "origenD": 2,
+                "destinoN": 5,
+                "destinoD": 10
+              },
+              {
+                "titulo": "QUINTOS",
+                "operacion": "× 2",
+                "color": "naranja",
                 "origenN": 3,
                 "origenD": 5,
                 "destinoN": 6,
                 "destinoD": 10
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Un quinto y sus compañeros",
+          "enunciado": "Escribe [[4/5]] como número decimal.",
+          "pasos": [
+            "Pregunta: ¿por cuánto multiplico 5 para obtener 10? Por 2.",
+            "Amplifica arriba y abajo: [[4/5]] = [[8/10]].",
+            "Ocho décimos se escribe **0,8**."
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "barras_comparacion",
+            "rotulo": "Figura 7.5 · Quintos vistos en décimos",
+            "pie": "Un quinto ocupa dos décimos; cuatro quintos ocupan ocho.",
+            "totalPartes": 10,
+            "barras": [
+              {
+                "etiqueta": "1/5 = 0,2",
+                "pintadas": 2,
+                "color": "primario"
               },
               {
-                "titulo": "De cuartos a centésimos",
+                "etiqueta": "2/5 = 0,4",
+                "pintadas": 4,
+                "color": "primario"
+              },
+              {
+                "etiqueta": "4/5 = 0,8",
+                "pintadas": 8,
+                "color": "naranja"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "No juntes los números",
+          "parrafos": [
+            "[[4/5]] no es 4,5 ni 0,45. La raya de fracción indica una división, no una coma. Como 4 quintos es menos que un entero, su decimal tiene que empezar con 0."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Denominador 4",
+      "subtituloIndice": "Amplificar hasta centésimos",
+      "textoVoz": "El cuatro no cabe un número exacto de veces en el diez, pero sí en el cien. Por eso los cuartos se amplifican por veinticinco.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cuartos: hay que llegar a 100"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "No existe un número natural que multiplicado por 4 dé 10. En cambio, 4 × 25 = 100. Así, cada cuarto equivale a 25 centésimos."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "arcos_fraccion",
+            "rotulo": "Figura 7.6 · De cuartos a centésimos",
+            "pie": "Los cuartos se amplifican por 25.",
+            "paneles": [
+              {
+                "titulo": "UN CUARTO",
+                "operacion": "× 25",
+                "color": "primario",
+                "origenN": 1,
+                "origenD": 4,
+                "destinoN": 25,
+                "destinoD": 100
+              },
+              {
+                "titulo": "TRES CUARTOS",
                 "operacion": "× 25",
                 "color": "naranja",
                 "origenN": 3,
@@ -121,63 +382,149 @@
           }
         },
         {
-          "tipo": "ecuacion",
-          "ariaLabel": "Tres cuartos es igual a setenta y cinco centésimos, que se escribe cero coma setenta y cinco",
-          "elementos": ["[[3/4]]", "=", "[[75/100]]", "=", "0,75"]
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Tres cuartos",
+          "enunciado": "Escribe [[3/4]] como número decimal.",
+          "pasos": [
+            "Se elige denominador 100, porque 4 × 25 = 100.",
+            "Amplifica: [[3/4]] = [[75/100]].",
+            "Setenta y cinco centésimos se escribe **0,75**."
+          ]
         },
         {
-          "tipo": "parrafo",
-          "texto": "Observa la belleza de esta conexión: **[[3/5]] = [[6/10]] = 0,6** y **[[3/4]] = [[75/100]] = 0,75**. También puedes comprobar siempre el resultado dividiendo el numerador por el denominador (por ejemplo, 3 ÷ 4 = 0,75), pero amplificar a 10 o 100 suele ser más rápido y evita errores de división."
+          "tipo": "tabla",
+          "columnas": [
+            "Cuartos",
+            "En centésimos",
+            "Decimal"
+          ],
+          "filas": [
+            [
+              "[[1/4]]",
+              "[[25/100]]",
+              "0,25"
+            ],
+            [
+              "[[2/4]]",
+              "[[50/100]]",
+              "0,50 = 0,5"
+            ],
+            [
+              "[[3/4]]",
+              "[[75/100]]",
+              "0,75"
+            ],
+            [
+              "[[4/4]]",
+              "[[100/100]]",
+              "1"
+            ]
+          ]
         },
         {
-          "tipo": "pausa_reflexiva",
-          "pregunta": "¿Por qué para convertir [[1/4]] a decimal amplificamos hasta 100 y no hasta 10?",
-          "respuesta": "Porque ningún número natural multiplicado por 4 da 10 (4 × 2 = 8 y 4 × 3 = 12). En cambio, 4 × 25 = 100, lo que entrega la fracción decimal exacta [[25/100]] = 0,25."
+          "tipo": "recuadro",
+          "titulo": "Ceros al final",
+          "parrafos": [
+            "0,50 y 0,5 valen lo mismo: 50 centésimos ocupan igual espacio que 5 décimos. En cambio, 0,05 es otro número."
+          ]
         }
       ]
     },
     {
-      "numero": 3,
-      "tituloCorto": "Visualizar en la recta y evitar errores",
-      "subtituloIndice": "Fracciones y decimales comparten la misma posición",
-      "textoVoz": "En la recta numérica entre cero y uno, cada fracción y su decimal correspondiente señalan exactamente el mismo lugar. Por ejemplo, un cuarto y cero coma veinticinco están en la misma marca, y un medio coincide con cero coma cinco. Veamos un ejemplo directo y el error más común al escribir decimales.",
+      "numero": 6,
+      "tituloCorto": "Dividir",
+      "subtituloIndice": "Numerador entre denominador",
+      "textoVoz": "Otra forma de encontrar el decimal es dividir el numerador por el denominador. Sirve también para comprobar la amplificación.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "2.3 Mismo punto en la recta numérica"
+          "texto": "Segundo camino: la división"
         },
         {
           "tipo": "parrafo",
-          "texto": "Cuando dibujamos la recta entre 0 y 1 dividida en décimas, podemos ver al instante dónde caen las fracciones más usadas. La mitad exacta entre 0 y 1 es [[1/2]] = **0,5**. La mitad entre 0 y 0,5 es [[1/4]] = **0,25**, y la mitad entre 0,5 y 1 es [[3/4]] = **0,75**."
+          "texto": "Como la raya de fracción indica una división, [[3/4]] es lo que recibe cada persona si 3 barras iguales se reparten entre 4. Al calcular 3 : 4 aparece el decimal."
         },
         {
           "tipo": "figura",
           "figura": {
-            "tipo": "recta_numerica",
-            "rotulo": "Figura 3.3 · Equivalencias clave entre 0 y 1 en la recta numérica",
-            "pie": "Cada fracción de denominador 2, 4, 5 o 10 ocupa exactamente la misma posición que su decimal equivalente.",
-            "min": 0,
-            "max": 1,
-            "paso": 0.1,
-            "puntos": [
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 7.7 · La división 3 : 4",
+            "pie": "Cada resto se convierte en la unidad diez veces menor para seguir repartiendo.",
+            "pasos": [
               {
-                "valor": 0.2,
-                "etiqueta": "1/5 = 0,2",
-                "color": "primario"
+                "etiqueta": "Enteros",
+                "expresion": "3 : 4 = 0, sobran 3"
               },
               {
-                "valor": 0.25,
+                "etiqueta": "Décimos",
+                "expresion": "30 : 4 = 7, sobran 2"
+              },
+              {
+                "etiqueta": "Centésimos",
+                "expresion": "20 : 4 = 5, sobran 0"
+              },
+              {
+                "etiqueta": "Resultado",
+                "expresion": "3 : 4 = 0,75"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Dividir y comprobar",
+          "enunciado": "Encuentra el decimal de [[2/5]] dividiendo y comprueba amplificando.",
+          "pasos": [
+            "En 2 : 5 no alcanza para un entero: se anota 0 y la coma.",
+            "Los 2 enteros son 20 décimos, y 20 : 5 = 4. El resultado es 0,4.",
+            "Comprobación: [[2/5]] = [[4/10]] = **0,4**. Ambos caminos coinciden."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Cuál conviene",
+          "parrafos": [
+            "Amplificar es rápido en los cuatro casos de esta guía y se puede hacer mentalmente. Dividir sirve para comprobar o cuando no recuerdas el factor.",
+            "El orden importa: se divide el numerador por el denominador, nunca al revés."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "En dibujos y en la recta",
+      "subtituloIndice": "Pasar de la imagen al número",
+      "textoVoz": "En un dibujo cuentas las partes iguales y las pintadas. En la recta numérica, la fracción y su decimal quedan en el mismo punto.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Leer una representación"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Comprueba que las partes sean del mismo tamaño.",
+            "Cuenta el total de partes: ese es el denominador.",
+            "Cuenta las partes pintadas o avanzadas: ese es el numerador.",
+            "Amplifica a 10 o 100 y escribe el decimal."
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "barras_comparacion",
+            "rotulo": "Figura 7.8 · Un entero cortado en 20 partes",
+            "pie": "Cinco de veinte partes forman un cuarto; doce de veinte forman tres quintos.",
+            "totalPartes": 20,
+            "barras": [
+              {
                 "etiqueta": "1/4 = 0,25",
-                "color": "naranja"
-              },
-              {
-                "valor": 0.5,
-                "etiqueta": "1/2 = 0,5",
+                "pintadas": 5,
                 "color": "primario"
               },
               {
-                "valor": 0.75,
-                "etiqueta": "3/4 = 0,75",
+                "etiqueta": "3/5 = 0,6",
+                "pintadas": 12,
                 "color": "naranja"
               }
             ]
@@ -185,109 +532,255 @@
         },
         {
           "tipo": "ejemplo",
-          "kicker": "Ejemplo 1 · Nivel directo",
-          "enunciado": "Determina el número decimal que corresponde a la fracción [[4/5]].",
+          "kicker": "Ejemplo 7 · Del dibujo al decimal",
+          "enunciado": "Una tira está dividida en 5 partes iguales y hay 3 pintadas. ¿Qué fracción y qué decimal muestra?",
           "pasos": [
-            "Observamos el denominador: es 5. Buscamos qué número multiplicado por 5 da 10: ese factor es **2**.",
-            "Amplificamos numerador y denominador por 2: **(4 × 2) / (5 × 2) = [[8/10]]**.",
-            "Como [[8/10]] representa 8 décimas, escribimos una cifra después de la coma: **0,8**.",
-            "Conclusión: [[4/5]] equivale exactamente a **0,8**."
+            "El total de partes iguales es 5 y las pintadas son 3: la fracción es [[3/5]].",
+            "Amplifica por 2: [[6/10]].",
+            "La tira muestra **[[3/5]] = 0,6**."
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "recta_numerica",
+            "rotulo": "Figura 7.9 · Mismo punto, dos nombres",
+            "pie": "Las marcas avanzan de 0,1 en 0,1; algunos puntos caen justo en una marca y otros entre dos.",
+            "min": 0,
+            "max": 1,
+            "paso": 0.1,
+            "puntos": [
+              {
+                "valor": 0.2,
+                "etiqueta": "1/5",
+                "color": "primario"
+              },
+              {
+                "valor": 0.25,
+                "etiqueta": "1/4",
+                "color": "naranja",
+                "arriba": true
+              },
+              {
+                "valor": 0.5,
+                "etiqueta": "1/2",
+                "color": "primario"
+              },
+              {
+                "valor": 0.75,
+                "etiqueta": "3/4",
+                "color": "naranja"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En la recta, 0,25 queda a medio camino entre 0,2 y 0,3, y 0,75 a medio camino entre 0,7 y 0,8."
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Mayores que un entero",
+      "subtituloIndice": "Números mixtos e impropias",
+      "textoVoz": "Si hay un número mixto, el entero se queda antes de la coma y solo transformas la parte fraccionaria.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cuando hay más de un entero"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En un número mixto, el entero ya está listo: se escribe antes de la coma. Solo la parte fraccionaria necesita transformarse."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 8 · Número mixto",
+          "enunciado": "Escribe 2 [[1/4]] como número decimal.",
+          "pasos": [
+            "El entero 2 va antes de la coma.",
+            "La parte fraccionaria es [[1/4]] = [[25/100]] = 0,25.",
+            "Junta las dos partes: **2 [[1/4]] = 2,25**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 9 · Fracción impropia",
+          "enunciado": "Escribe [[7/5]] como número decimal.",
+          "pasos": [
+            "Amplifica por 2: [[7/5]] = [[14/10]].",
+            "14 décimos son 1 entero y 4 décimos.",
+            "Por lo tanto **[[7/5]] = 1,4**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 10 · Mitades",
+          "enunciado": "Escribe [[9/2]] como número decimal.",
+          "pasos": [
+            "Amplifica por 5: [[9/2]] = [[45/10]].",
+            "45 décimos son 4 enteros y 5 décimos: **4,5**."
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "recta_numerica",
+            "rotulo": "Figura 7.10 · Entre 1 y 3",
+            "pie": "Los números mayores que 1 también tienen su lugar entre dos enteros.",
+            "min": 1,
+            "max": 3,
+            "paso": 0.5,
+            "puntos": [
+              {
+                "valor": 1.4,
+                "etiqueta": "7/5 = 1,4",
+                "color": "primario"
+              },
+              {
+                "valor": 2.25,
+                "etiqueta": "2,25",
+                "color": "naranja"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Comprobación rápida",
+          "parrafos": [
+            "Cuando arriba hay un número más grande que abajo, el decimal supera a 1. Si arriba hay uno más chico, empieza con 0."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Comparar y decidir",
+      "subtituloIndice": "Problemas resueltos",
+      "textoVoz": "Para comparar una fracción con un decimal, primero escribe ambos de la misma forma. Luego compara enteros, décimos y centésimos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Escribir igual para poder comparar"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "No se puede decidir bien mirando una fracción junto a un decimal. Escribe los dos como decimales, iguala la cantidad de cifras con ceros y compara de izquierda a derecha."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 11 · ¿Cuál es mayor?",
+          "enunciado": "Compara [[2/5]] con 0,35.",
+          "pasos": [
+            "Transforma la fracción: [[2/5]] = [[4/10]] = 0,4.",
+            "Iguala cifras: 0,40 y 0,35.",
+            "40 centésimos superan a 35 centésimos: **[[2/5]] > 0,35**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 12 · En la feria",
+          "enunciado": "Tomás pidió [[3/4]] kg de nueces y la balanza marca 0,6 kg. ¿Falta o sobra?",
+          "pasos": [
+            "Lo pedido es [[3/4]] = 0,75 kg.",
+            "Compara 0,75 con 0,60: la balanza marca menos.",
+            "Falta agregar: 0,75 menos 0,60 es **0,15 kg**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 13 · Dos recorridos",
+          "enunciado": "Elisa caminó 1 [[1/2]] km y Bruno 1,45 km. ¿Quién caminó más?",
+          "pasos": [
+            "El recorrido de Elisa es 1 [[1/2]] = 1,5 km.",
+            "Los enteros son iguales, así que se miran los décimos: 5 es mayor que 4.",
+            "**Elisa caminó más**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 14 · Elegir la escritura correcta",
+          "enunciado": "¿Cuál corresponde a [[1/5]]: 0,5, 0,15 o 0,2?",
+          "pasos": [
+            "Amplifica por 2: [[1/5]] = [[2/10]].",
+            "0,5 es la mitad y 0,15 sale de juntar cifras sin calcular.",
+            "La correcta es **0,2**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 10,
+      "tituloCorto": "Síntesis",
+      "subtituloIndice": "Equivalencias y errores frecuentes",
+      "textoVoz": "Cerramos con las equivalencias principales, los errores más comunes y una lista para revisar lo que aprendiste.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Equivalencias que conviene recordar"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Denominador",
+            "Factor",
+            "Un ejemplo",
+            "Decimal"
+          ],
+          "filas": [
+            [
+              "2",
+              "× 5",
+              "[[1/2]] = [[5/10]]",
+              "0,5"
+            ],
+            [
+              "5",
+              "× 2",
+              "[[3/5]] = [[6/10]]",
+              "0,6"
+            ],
+            [
+              "4",
+              "× 25",
+              "[[1/4]] = [[25/100]]",
+              "0,25"
+            ],
+            [
+              "10",
+              "ninguno",
+              "[[7/10]]",
+              "0,7"
+            ]
           ]
         },
         {
           "tipo": "alerta",
-          "titulo": "Error frecuente que conviene evitar",
+          "titulo": "Errores frecuentes",
           "parrafos": [
-            "Un error muy común es transformar [[3/4]] escribiendo **3,4** o **0,34**, juntando el numerador y el denominador como si fueran dígitos separados por una coma. Eso es falso: 3,4 es mayor que 3 enteros, mientras que [[3/4]] es menor que 1.",
-            "Recuerda siempre: la línea de fracción representa una **división**, nunca una coma decimal. Para obtener el decimal debes amplificar a 10 o 100 ([[3/4]] = [[75/100]] = 0,75)."
-          ]
-        }
-      ]
-    },
-    {
-      "numero": 4,
-      "tituloCorto": "Problemas resueltos paso a paso",
-      "subtituloIndice": "Aplicaciones con números mixtos y situaciones cotidianas",
-      "textoVoz": "A veces las medidas incluyen enteros y una fracción, como dos metros y cuarto de cuerda o un kilogramo y medio de pan. En esos casos, la parte entera va antes de la coma y solo conviertes la fracción propia a la parte decimal. Practiquemos con dos problemas graduados.",
-      "bloques": [
-        {
-          "tipo": "subtitulo",
-          "texto": "2.4 Fracciones con enteros y problemas de medición"
-        },
-        {
-          "tipo": "parrafo",
-          "texto": "Cuando te encuentres con un número mixto como **2 [[1/4]]**, no necesitas complicarte: el **2** ya está listo como parte entera a la izquierda de la coma. Solo transformas [[1/4]] a **0,25** y unes ambas partes para obtener **2,25**."
-        },
-        {
-          "tipo": "ejemplo",
-          "kicker": "Ejemplo 2 · Nivel intermedio",
-          "enunciado": "Una receta pide [[1/4]] kg de mantequilla y [[2/5]] kg de azúcar. Si la balanza de la cocina marca solo en decimales (kg), ¿qué números debe marcar para cada ingrediente?",
-          "pasos": [
-            "Para la mantequilla ([[1/4]] kg): amplificamos por 25 para llegar a denominador 100. Obtenemos [[25/100]] kg = **0,25 kg**.",
-            "Para el azúcar ([[2/5]] kg): amplificamos por 2 para llegar a denominador 10. Obtenemos [[4/10]] kg = **0,4 kg** (que en la balanza también puede verse como 0,40 kg).",
-            "Respuesta: la balanza debe marcar **0,25 kg** de mantequilla y **0,4 kg** de azúcar."
-          ]
-        },
-        {
-          "tipo": "ejemplo",
-          "kicker": "Ejemplo 3 · Estilo Examen Libre MINEDUC",
-          "enunciado": "En una competencia escolar de salto largo, Martín registró **2 [[3/4]] metros** en su primer intento y **2,8 metros** en el segundo. Expresa el primer intento como número decimal e indica en cuál de los dos saltó más lejos.",
-          "pasos": [
-            "Separamos el número mixto **2 [[3/4]]** en 2 enteros más [[3/4]].",
-            "Convertimos [[3/4]] amplificando por 25: **(3 × 25) / (4 × 25) = [[75/100]] = 0,75**.",
-            "Sumamos la parte entera: **2 + 0,75 = 2,75 metros** en el primer intento.",
-            "Comparamos 2,75 m con 2,8 m (que equivale a 2,80 m). Como 2,80 > 2,75, **Martín saltó más lejos en su segundo intento**."
-          ]
-        }
-      ]
-    },
-    {
-      "numero": 5,
-      "tituloCorto": "Tabla maestra de equivalencias",
-      "subtituloIndice": "Equivalencias clave de denominadores 2, 4, 5 y 10",
-      "textoVoz": "Antes de pasar a comparar y ordenar decimales, guarda esta tabla maestra en tu memoria. Reconocer de inmediato que un medio es cero coma cinco, un cuarto es cero coma veinticinco y un quinto es cero coma dos te dará una ventaja enorme en todos los ejercicios de quinto básico.",
-      "bloques": [
-        {
-          "tipo": "subtitulo",
-          "texto": "2.5 Equivalencias esenciales fracción-decimal"
-        },
-        {
-          "tipo": "tabla",
-          "columnas": ["Fracción", "Amplificación clave", "Fracción decimal", "Número decimal"],
-          "filas": [
-            ["[[1/2]]", "× 5", "[[5/10]]", "0,5"],
-            ["[[1/4]]", "× 25", "[[25/100]]", "0,25"],
-            ["[[3/4]]", "× 25", "[[75/100]]", "0,75"],
-            ["[[1/5]]", "× 2", "[[2/10]]", "0,2"],
-            ["[[2/5]]", "× 2", "[[4/10]]", "0,4"],
-            ["[[3/5]]", "× 2", "[[6/10]]", "0,6"],
-            ["[[4/5]]", "× 2", "[[8/10]]", "0,8"],
-            ["[[7/10]]", "Ya es decimal", "[[7/10]]", "0,7"]
-          ]
-        },
-        {
-          "tipo": "subtitulo_h3",
-          "texto": "Lo esencial para recordar"
-        },
-        {
-          "tipo": "lista_numerada",
-          "items": [
-            "Décimas ocupan 1 cifra decimal (0,1), centésimas ocupan 2 (0,01) y milésimas ocupan 3 (0,001).",
-            "Para denominador 2 amplifica por 5; para denominador 5 amplifica por 2; para denominador 4 amplifica por 25.",
-            "Si tienes un número mixto, conserva la parte entera antes de la coma y transforma solo la fracción propia.",
-            "Nunca conviertas una fracción poniendo una coma entre el numerador y el denominador."
+            "Escribir [[1/4]] como 1,4 o 0,14. Lo correcto es 0,25.",
+            "Multiplicar solo el denominador: hay que multiplicar numerador y denominador.",
+            "Creer que 0,25 es mayor que 0,5 porque 25 es mayor que 5. Compara 0,25 con 0,50."
           ]
         },
         {
           "tipo": "recuadro",
-          "titulo": "Estrategia para el Examen Libre",
+          "titulo": "Ya domino el objetivo si puedo",
           "parrafos": [
-            "Si una alternativa te muestra **0,50** y tu cálculo dio **0,5**, recuerda que son exactamente el mismo número: agregar ceros al final de la parte decimal no cambia el valor (5 décimas equivalen a 50 centésimas)."
+            "Pasar a decimal medios, cuartos, quintos y décimos, también si superan un entero.",
+            "Reconocer la fracción y el decimal en un dibujo o en la recta.",
+            "Comparar una fracción con un decimal y explicar mi decisión."
           ]
         },
         {
+          "tipo": "parrafo",
+          "texto": "Ahora pasa a **2. Practicar**."
+        },
+        {
           "tipo": "fuente",
-          "texto": "Fuente curricular: Ministerio de Educación de Chile (2026). Matemática 5.º Básico, Guía Digital del Docente Tomo 1, Capítulo 6: Números decimales (págs. 149 a 158). Objetivo de Aprendizaje OA 10."
+          "texto": "Elaboración propia para el OA 10. Referencias de alcance: Santillana, Casa del Saber Matemática 5.º, Unidad 3; Mineduc, Texto del estudiante y Guía didáctica del docente Matemática 5.º Básico, relación entre fracciones y números decimales; temario de exámenes libres 5.º Básico."
         }
       ]
     }
