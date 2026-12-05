@@ -1,308 +1,666 @@
 {
-  "id": "mat-5b-oa8",
-  "oaId": "oa8",
-  "curso": "5.º Básico",
-  "asignatura": "Matemática",
-  "capituloEtiqueta": "Capítulo 2 · Fracciones impropias y números mixtos",
-  "fuenteMineduc": "Ministerio de Educación de Chile (2026). Matemática 5.º Básico, Guía Digital del Docente Tomo 1, Capítulo 8: Fracciones mayores que 1 (págs. 183 a 189; Texto del Estudiante págs. 142 a 147). Objetivo de Aprendizaje OA 8.",
-  "paginas": [
+ "id": "mat-5b-oa8",
+ "oaId": "oa8",
+ "curso": "5.º Básico",
+ "asignatura": "Matemática",
+ "capituloEtiqueta": "Capítulo 6 · Fracciones impropias y números mixtos",
+ "fuenteMineduc": "Currículum Mineduc, Matemática 5.º Básico, OA 8. Referencias: Texto del estudiante, Guía didáctica del docente y Casa del Saber Santillana.",
+ "paginas": [
+  {
+   "numero": 1,
+   "tituloCorto": "Más que un entero",
+   "subtituloIndice": "Cuando las partes superan la unidad",
+   "textoVoz": "Partimos con una situación en la que una sola unidad no alcanza para describir la cantidad.",
+   "bloques": [
     {
-      "numero": 1,
-      "tituloCorto": "Fracciones mayores que un entero",
-      "subtituloIndice": "Cuando una medida supera una unidad completa",
-      "textoVoz": "Capítulo dos. Fracciones impropias y números mixtos. Hasta ahora trabajaste con fracciones propias, aquellas que representan menos de un entero. En la vida diaria, sin embargo, muchas cantidades superan una unidad completa: una botella de un litro y tercio de agua, dos metros y medio de tela o una hora y cuarto de viaje. En este capítulo aprenderás a expresar esas cantidades como fracción impropia y como número mixto, a transformar una forma en la otra y a ubicarlas con precisión en la recta numérica.",
-      "bloques": [
-        {
-          "tipo": "apertura",
-          "numeroCapitulo": "02",
-          "etiquetaUnidad": "Unidad 2 · Números y operaciones · OA 8",
-          "titulo": "Fracciones impropias y números mixtos"
-        },
-        {
-          "tipo": "bajada",
-          "texto": "Cuando una cantidad supera una unidad completa, podemos describirla contando cuántas partes iguales reúne en total o separando los enteros completos de la fracción que sobra. Ambas escrituras nombran exactamente la misma medida."
-        },
-        {
-          "tipo": "puente_doble",
-          "izquierdaTitulo": "Lo que ya traes contigo",
-          "izquierdaItems": [
-            "Reconocer numerador y denominador en fracciones propias menores que 1.",
-            "Formar fracciones equivalentes amplificando y simplificando (OA 7).",
-            "Ubicar fracciones simples en una recta graduada entre 0 y 1."
-          ],
-          "derechaTitulo": "Lo que dominarás en este capítulo",
-          "derechaItems": [
-            "Representar cantidades mayores que 1 como fracción impropia y como número mixto.",
-            "Convertir sin errores entre fracción impropia y número mixto.",
-            "Ubicar fracciones impropias y números mixtos en la recta numérica."
-          ]
-        },
-        {
-          "tipo": "subtitulo",
-          "texto": "1.1 Dos botellas de agua: el problema de Ema y Juan"
-        },
-        {
-          "tipo": "parrafo",
-          "texto": "En el Texto del Estudiante del MINEDUC aparece una situación muy cotidiana. Ema y Juan usan botellas graduadas de **1 litro**, divididas en **3 partes iguales**. Cada marca corresponde a [[1/3]] de litro. Ema llenó solo una marca de su botella, por lo que tiene [[1/3]] L, una cantidad menor que 1 entero. Juan, en cambio, llenó por completo una botella de 1 litro y además llenó una marca de una segunda botella igual."
-        },
-        {
-          "tipo": "figura",
-          "figura": {
-            "tipo": "barras_comparacion",
-            "rotulo": "Figura 2.1 · Comparación de tercios de litro entre Ema y Juan",
-            "pie": "Cada barra está dividida en tercios. Un entero completo equivale a 3 tercios; Juan reúne 4 tercios en total, es decir, 1 entero y 1 tercio adicional.",
-            "totalPartes": 6,
-            "barras": [
-              {
-                "etiqueta": "Ema (1/3 L)",
-                "pintadas": 1,
-                "color": "primario"
-              },
-              {
-                "etiqueta": "1 entero (3/3 L)",
-                "pintadas": 3,
-                "color": "primario"
-              },
-              {
-                "etiqueta": "Juan (4/3 L = 1 1/3 L)",
-                "pintadas": 4,
-                "color": "naranja"
-              }
-            ]
-          }
-        },
-        {
-          "tipo": "parrafo",
-          "texto": "Si miramos la cantidad de Juan como unidad de medida de tercios, en su primera botella hay **3 tercios** ([[3/3]]) y en la segunda hay **1 tercio** más ([[1/3]]). En total reúne **4 tercios**, que se escribe [[4/3]]. Pero también podemos describir la misma agua diciendo que tiene **1 litro entero y [[1/3]] de litro**, escritura que llamamos número mixto."
-        },
-        {
-          "tipo": "recuadro",
-          "titulo": "Idea clave del capítulo",
-          "parrafos": [
-            "Una **fracción impropia** tiene el numerador mayor o igual que el denominador (por ejemplo, [[4/3]], [[5/4]] o [[6/6]]) y representa una cantidad igual o mayor que 1 entero.",
-            "Un **número mixto** combina un número natural (los enteros completos) con una fracción propia (la parte que sobra), por ejemplo **1 [[1/3]]**."
-          ]
-        }
-      ]
+     "tipo": "apertura",
+     "numeroCapitulo": "06",
+     "etiquetaUnidad": "Unidad 2 · Números y fracciones · OA 8",
+     "titulo": "Fracciones impropias y números mixtos"
     },
     {
-      "numero": 2,
-      "tituloCorto": "Convertir entre impropia y mixto",
-      "subtituloIndice": "Cómo pasar de una escritura a la otra con seguridad",
-      "textoVoz": "Transformar una fracción impropia en número mixto consiste en averiguar cuántos enteros completos caben en el numerador y cuántas partes quedan sueltas. Para eso se divide el numerador por el denominador: el cociente entrega los enteros y el resto es el nuevo numerador, manteniendo el mismo denominador. Para el camino inverso, multiplicamos los enteros por el denominador y sumamos el numerador de la fracción propia.",
-      "bloques": [
-        {
-          "tipo": "subtitulo",
-          "texto": "1.2 De fracción impropia a número mixto"
-        },
-        {
-          "tipo": "parrafo",
-          "texto": "Supón que tienes [[7/3]] de metro de cinta y quieres saber cuántos metros completos alcanzaste a reunir. Como cada metro completo se forma con **3 tercios** ([[3/3]]), debes averiguar cuántas veces cabe 3 dentro de 7. Al dividir **7 ÷ 3**, obtienes cociente **2** y resto **1**. Eso significa que armas **2 enteros completos** y te sobra **1 tercio**."
-        },
-        {
-          "tipo": "ecuacion",
-          "ariaLabel": "Siete tercios es igual a tres tercios más tres tercios más un tercio, que equivale a dos enteros y un tercio",
-          "elementos": ["[[7/3]]", "=", "[[3/3]]", "+", "[[3/3]]", "+", "[[1/3]]", "=", "2", "[[1/3]]"]
-        },
-        {
-          "tipo": "subtitulo",
-          "texto": "1.3 De número mixto a fracción impropia"
-        },
-        {
-          "tipo": "parrafo",
-          "texto": "Ahora hagamos el recorrido inverso: expresar **2 [[3/4]]** como una sola fracción impropia. Cada entero está partido en **4 cuartos**, así que en 2 enteros hay **2 × 4 = 8 cuartos**. Si agregamos los **3 cuartos** de la parte fraccionaria, reunimos **8 + 3 = 11 cuartos** en total, es decir, [[11/4]]. El denominador nunca cambia porque seguimos midiendo en cuartos."
-        },
-        {
-          "tipo": "figura",
-          "figura": {
-            "tipo": "esquema_conceptos",
-            "rotulo": "Figura 2.2 · Ruta rápida de conversión en ambos sentidos",
-            "pie": "En ambas direcciones el denominador se conserva intacto porque indica el tamaño de cada parte en que se divide el entero.",
-            "nodos": [
-              {
-                "titulo": "Impropia a Mixto",
-                "detalle": "Divide numerador ÷ denominador. El cociente son los enteros y el resto es el nuevo numerador.",
-                "destacado": true
-              },
-              {
-                "titulo": "Denominador fijo",
-                "detalle": "Nunca cambia al convertir: si trabajas con cuartos, el resultado sigue expresado en cuartos."
-              },
-              {
-                "titulo": "Mixto a Impropia",
-                "detalle": "Multiplica enteros × denominador y suma el numerador. Ese total es el nuevo numerador.",
-                "destacado": true
-              }
-            ]
-          }
-        },
-        {
-          "tipo": "recuadro",
-          "titulo": "Comprobación instantánea",
-          "parrafos": [
-            "Cuando termines de pasar una fracción impropia a número mixto, verifica que la fracción acompañante sea siempre **propia** (numerador menor que el denominador). Si te quedó algo como 1 [[5/3]], todavía puedes extraer otro entero completo."
-          ]
-        },
-        {
-          "tipo": "pausa_reflexiva",
-          "pregunta": "¿Qué ocurre si al dividir el numerador por el denominador el resto es 0, como en [[12/4]]?",
-          "respuesta": "Significa que la fracción representa un número natural exacto sin parte fraccionaria sobrante: 12 ÷ 4 = 3 con resto 0, por lo tanto [[12/4]] = 3 enteros exactos."
-        }
-      ]
+     "tipo": "bajada",
+     "texto": "Meta del capítulo: describir, convertir, ubicar y comparar cantidades que superan la unidad."
     },
     {
-      "numero": 3,
-      "tituloCorto": "La recta numérica mayor que 1",
-      "subtituloIndice": "Ubicar fracciones impropias y mixtos en el mismo punto",
-      "textoVoz": "En la recta numérica, una fracción impropia y su número mixto equivalente ocupan exactamente el mismo punto. Para ubicarlos, primero observas el denominador: ese número te dice en cuántas partes iguales debes dividir cada tramo entre dos enteros consecutivos. Luego avanzas desde el cero tantas marcas como indique el numerador, o bien saltas directo al entero del número mixto y avanzas la fracción restante.",
-      "bloques": [
-        {
-          "tipo": "subtitulo",
-          "texto": "1.4 Cómo leer fracciones mayores que 1 en la recta"
-        },
-        {
-          "tipo": "parrafo",
-          "texto": "La recta numérica hace visible por qué [[7/4]] y **1 [[3/4]]** son el mismo número. Si dividimos cada unidad (de 0 a 1 y de 1 a 2) en **4 tramos iguales**, cada marca vale [[1/4]]. Al contar 7 marcas desde el 0, pasamos por el 1 (que coincide con [[4/4]]) y avanzamos 3 marcas más hasta llegar a **1 [[3/4]]**."
-        },
-        {
-          "tipo": "figura",
-          "figura": {
-            "tipo": "recta_numerica",
-            "rotulo": "Figura 2.3 · Ubicación de 4/4, 7/4 y 10/4 entre 0 y 3",
-            "pie": "Cada intervalo unitario está dividido en cuartos (paso 0,25). Observa cómo 7/4 coincide con 1 3/4 y 10/4 coincide con 2 2/4 (o 2 1/2).",
-            "min": 0,
-            "max": 3,
-            "paso": 0.25,
-            "puntos": [
-              {
-                "valor": 1,
-                "etiqueta": "4/4 = 1",
-                "color": "primario"
-              },
-              {
-                "valor": 1.75,
-                "etiqueta": "7/4 = 1 3/4",
-                "color": "naranja"
-              },
-              {
-                "valor": 2.5,
-                "etiqueta": "10/4 = 2 1/2",
-                "color": "primario"
-              }
-            ],
-            "salto": {
-              "desde": 1,
-              "hasta": 1.75,
-              "etiqueta": "+ 3/4"
-            }
-          }
-        },
-        {
-          "tipo": "ejemplo",
-          "kicker": "Ejemplo 1 · Nivel directo",
-          "enunciado": "Expresa [[11/5]] como número mixto e indica entre qué dos números naturales consecutivos se ubica en la recta numérica.",
-          "pasos": [
-            "Identificamos el denominador: 5. Cada entero completo equivale a [[5/5]].",
-            "Dividimos el numerador por el denominador: **11 ÷ 5 = 2** y sobra **1**.",
-            "Escribimos el número mixto: **2 [[1/5]]** (dos enteros y un quinto).",
-            "Como es mayor que 2 pero menor que 3, en la recta numérica se ubica **entre 2 y 3**, exactamente en la primera marca después del 2 si el tramo está dividido en 5 partes iguales."
-          ]
-        },
-        {
-          "tipo": "alerta",
-          "titulo": "Error frecuente que conviene evitar",
-          "parrafos": [
-            "Al pasar **3 [[2/5]]** a fracción impropia, un error habitual es sumar el entero con el numerador (3 + 2 = 5) y escribir [[5/5]]. Eso es incorrecto porque 3 enteros en quintos no son 3 quintos, sino **15 quintos** (3 × 5).",
-            "Recuerda siempre: primero **multiplicas** los enteros por el denominador (3 × 5 = 15) y recién después **sumas** el numerador (15 + 2 = 17), obteniendo [[17/5]]."
-          ]
-        }
-      ]
+     "tipo": "parrafo",
+     "texto": "En una convivencia se cortan queques iguales en 4 trozos cada uno. Se comen 7 trozos. Un queque solo tiene 4, así que se comió **un queque entero y 3 trozos de otro**."
     },
     {
-      "numero": 4,
-      "tituloCorto": "Problemas resueltos paso a paso",
-      "subtituloIndice": "Aplicaciones graduadas hasta nivel Examen Libre",
-      "textoVoz": "En los exámenes libres del MINEDUC, este objetivo suele evaluarse pidiendo comparar dos medidas escritas en formatos distintos o repartir objetos en partes iguales donde el resultado supera la unidad. Veamos dos ejemplos resueltos con estrategia completa.",
-      "bloques": [
-        {
-          "tipo": "subtitulo",
-          "texto": "1.5 Comparar y resolver situaciones cotidianas"
-        },
-        {
-          "tipo": "parrafo",
-          "texto": "Cuando un problema presenta una cantidad como fracción impropia y otra como número mixto, la estrategia más limpia es **llevar ambas al mismo formato** antes de comparar o responder. Puedes pasar ambas a número mixto para ver de inmediato los enteros, o ambas a fracción impropia si necesitas operar con ellas."
-        },
-        {
-          "tipo": "ejemplo",
-          "kicker": "Ejemplo 2 · Nivel intermedio",
-          "enunciado": "Para una receta de pan amasado, Sofía usó [[9/4]] tazas de harina y Tomás usó **2 [[1/2]]** tazas. ¿Quién ocupó más harina?",
-          "pasos": [
-            "Convertimos [[9/4]] a número mixto: **9 ÷ 4 = 2** con resto **1**, así que Sofía usó **2 [[1/4]]** tazas.",
-            "Comparamos **2 [[1/4]]** (Sofía) con **2 [[1/2]]** (Tomás). Como ambos tienen 2 enteros, basta comparar [[1/4]] con [[1/2]].",
-            "Amplificamos [[1/2]] por 2 para igualar denominadores: [[1/2]] = [[2/4]].",
-            "Como [[2/4]] > [[1/4]], concluimos que **Tomás ocupó más harina** ([[1/4]] de taza más que Sofía)."
-          ]
-        },
-        {
-          "tipo": "ejemplo",
-          "kicker": "Ejemplo 3 · Estilo Examen Libre MINEDUC",
-          "enunciado": "En un taller de carpintería se cortan listones de madera en trozos de [[1/6]] de metro. Si un estudiante reúne **17 trozos**, ¿cuántos metros completos de listón juntó y qué fracción de metro le sobra? Exprésalo como fracción impropia y como número mixto.",
-          "pasos": [
-            "Cada trozo mide [[1/6]] m. Al reunir 17 trozos iguales, la longitud total como fracción impropia es **[[17/6]] m**.",
-            "Para saber cuántos metros completos formó, dividimos el numerador por el denominador: **17 ÷ 6 = 2** y el resto es **5** (porque 2 × 6 = 12 y 17 - 12 = 5).",
-            "Escribimos el resultado como número mixto: **2 [[5/6]] m**.",
-            "Verificamos al revés: 2 × 6 + 5 = 17, lo que devuelve [[17/6]]. Respuesta: juntó **2 metros completos** y le sobran **[[5/6]] de metro**."
-          ]
-        }
+     "tipo": "figura",
+     "figura": {
+      "tipo": "barras_comparacion",
+      "rotulo": "Siete cuartos",
+      "pie": "Un queque completo y tres cuartos del siguiente.",
+      "totalPartes": 4,
+      "barras": [
+       {
+        "etiqueta": "Queque 1",
+        "pintadas": 4,
+        "color": "primario"
+       },
+       {
+        "etiqueta": "Queque 2",
+        "pintadas": 3,
+        "color": "naranja"
+       }
       ]
+     }
     },
     {
-      "numero": 5,
-      "tituloCorto": "Síntesis y tabla de equivalencias",
-      "subtituloIndice": "Resumen de consulta rápida para el Examen Libre",
-      "textoVoz": "Para cerrar el capítulo dos, revisa esta tabla de equivalencias frecuentes entre fracciones impropias y números mixtos. Memorizar los procedimientos de división y multiplicación te permitirá resolver cualquier ejercicio de este objetivo en pocos segundos.",
-      "bloques": [
-        {
-          "tipo": "subtitulo",
-          "texto": "1.6 Equivalencias frecuentes de uso común"
-        },
-        {
-          "tipo": "tabla",
-          "columnas": ["Fracción impropia", "División clave", "Número mixto", "Ubicación en recta"],
-          "filas": [
-            ["[[3/2]]", "3 ÷ 2 = 1 (resto 1)", "1 [[1/2]]", "Entre 1 y 2"],
-            ["[[5/3]]", "5 ÷ 3 = 1 (resto 2)", "1 [[2/3]]", "Entre 1 y 2"],
-            ["[[9/4]]", "9 ÷ 4 = 2 (resto 1)", "2 [[1/4]]", "Entre 2 y 3"],
-            ["[[13/5]]", "13 ÷ 5 = 2 (resto 3)", "2 [[3/5]]", "Entre 2 y 3"],
-            ["[[19/8]]", "19 ÷ 8 = 2 (resto 3)", "2 [[3/8]]", "Entre 2 y 3"],
-            ["[[25/10]]", "25 ÷ 10 = 2 (resto 5)", "2 [[5/10]] = 2 [[1/2]]", "Entre 2 y 3"]
-          ]
-        },
-        {
-          "tipo": "subtitulo_h3",
-          "texto": "Lo esencial para recordar"
-        },
-        {
-          "tipo": "lista_numerada",
-          "items": [
-            "Una fracción impropia tiene numerador mayor o igual que el denominador y vale 1 o más.",
-            "De impropia a mixto: divide numerador por denominador; el cociente es el entero y el resto es el nuevo numerador.",
-            "De mixto a impropia: multiplica el entero por el denominador y suma el numerador; el denominador se mantiene.",
-            "En la recta numérica, divide cada tramo entre dos enteros consecutivos en tantas partes iguales como indique el denominador."
-          ]
-        },
-        {
-          "tipo": "recuadro",
-          "titulo": "Estrategia para el Examen Libre",
-          "parrafos": [
-            "Si una pregunta te muestra una recta numérica con marcas entre 0, 1, 2 y 3, cuenta primero **los espacios** (no las rayitas) entre 0 y 1: ese número es el denominador. Luego cuenta cuántos espacios avanzó el punto desde el 0 para escribir la fracción impropia sin equivocarte."
-          ]
-        },
-        {
-          "tipo": "fuente",
-          "texto": "Fuente curricular: Ministerio de Educación de Chile (2026). Matemática 5.º Básico, Guía Digital del Docente Tomo 1, Capítulo 8: Fracciones mayores que 1 (págs. 183 a 189). Objetivo de Aprendizaje OA 8."
-        }
-      ]
+     "tipo": "parrafo",
+     "texto": "Contando trozos escribimos [[7/4]]. Separando el queque completo escribimos 1 [[3/4]]. Las dos escrituras nombran la misma cantidad."
+    },
+    {
+     "tipo": "recuadro",
+     "titulo": "Ojo con el entero",
+     "parrafos": [
+      "El denominador sigue siendo 4: son las partes de **un** queque, no de los dos juntos."
+     ]
+    },
+    {
+     "tipo": "alerta",
+     "titulo": "Error frecuente: contar todas las partes como denominador",
+     "parrafos": [
+      "En el dibujo hay 8 trozos en total, pero responder [[7/8]] cambia el entero. Cada queque se divide en 4."
+     ]
     }
-  ]
+   ]
+  },
+  {
+   "numero": 2,
+   "tituloCorto": "Tres tipos",
+   "subtituloIndice": "Propia, igual a la unidad e impropia",
+   "textoVoz": "Clasificamos una fracción comparando su numerador con su denominador.",
+   "bloques": [
+    {
+     "tipo": "subtitulo",
+     "texto": "Comparar arriba con abajo"
+    },
+    {
+     "tipo": "tabla",
+     "columnas": [
+      "Tipo",
+      "Cómo se reconoce",
+      "Cuánto vale",
+      "Ejemplos"
+     ],
+     "filas": [
+      [
+       "Propia",
+       "Numerador menor",
+       "Menos que 1",
+       "[[3/5]], [[7/8]]"
+      ],
+      [
+       "Igual a la unidad",
+       "Numerador igual",
+       "Exactamente 1",
+       "[[5/5]], [[8/8]]"
+      ],
+      [
+       "Impropia",
+       "Numerador mayor",
+       "Más que 1",
+       "[[9/5]], [[13/8]]"
+      ]
+     ]
+    },
+    {
+     "tipo": "recuadro",
+     "titulo": "Una convención útil",
+     "parrafos": [
+      "En los textos escolares, a veces se llama impropia a toda fracción igual o mayor que 1. Lee el enunciado y fíjate en qué criterio usa."
+     ]
+    },
+    {
+     "tipo": "recuadro",
+     "titulo": "Número mixto",
+     "parrafos": [
+      "Junta enteros completos con una parte menor que 1. Por ejemplo, 2 [[1/3]] equivale a 2 + [[1/3]] y se lee «dos enteros y un tercio»."
+     ]
+    },
+    {
+     "tipo": "ejemplo",
+     "kicker": "Ejemplo · Clasificar",
+     "enunciado": "Clasifica [[11/12]], [[6/6]], [[10/3]] y 4 [[1/2]].",
+     "pasos": [
+      "[[11/12]]: 11 es menor que 12, es propia.",
+      "[[6/6]]: vale 1.",
+      "[[10/3]]: 10 es mayor que 3, es impropia.",
+      "4 [[1/2]] es un número mixto."
+     ]
+    },
+    {
+     "tipo": "alerta",
+     "titulo": "Error frecuente: leer el mixto como multiplicación",
+     "parrafos": [
+      "2 [[1/3]] no es 2 por un tercio. Es 2 enteros **más** un tercio."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "tituloCorto": "De mixto a impropia",
+   "subtituloIndice": "Contar cuántas partes hay en total",
+   "textoVoz": "Convertimos un número mixto en fracción contando las partes que hay dentro de los enteros.",
+   "bloques": [
+    {
+     "tipo": "subtitulo",
+     "texto": "Cuántas partes hay en total"
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "Para 2 [[3/5]], cada entero tiene 5 quintos. Dos enteros son 10 quintos y hay 3 quintos más: 13 quintos."
+    },
+    {
+     "tipo": "figura",
+     "figura": {
+      "tipo": "barras_comparacion",
+      "rotulo": "Dos enteros y tres quintos",
+      "pie": "5 + 5 + 3 = 13 quintos.",
+      "totalPartes": 5,
+      "barras": [
+       {
+        "etiqueta": "Entero 1",
+        "pintadas": 5,
+        "color": "primario"
+       },
+       {
+        "etiqueta": "Entero 2",
+        "pintadas": 5,
+        "color": "primario"
+       },
+       {
+        "etiqueta": "Resto",
+        "pintadas": 3,
+        "color": "naranja"
+       }
+      ]
+     }
+    },
+    {
+     "tipo": "figura",
+     "figura": {
+      "tipo": "flujo_pasos",
+      "rotulo": "Regla con sentido",
+      "pie": "Aplicada a 2 3/5.",
+      "pasos": [
+       {
+        "etiqueta": "Partes de los enteros",
+        "expresion": "2 · 5 = 10"
+       },
+       {
+        "etiqueta": "Sumar la parte",
+        "expresion": "10 + 3 = 13"
+       },
+       {
+        "etiqueta": "Mismo denominador",
+        "expresion": "13/5"
+       }
+      ]
+     }
+    },
+    {
+     "tipo": "ejemplo",
+     "kicker": "Ejemplo · Convertir",
+     "enunciado": "Escribe 3 [[5/6]] como fracción impropia.",
+     "pasos": [
+      "Sextos en los enteros: 3 · 6 = 18.",
+      "Se suman los 5 sextos: 18 + 5 = 23.",
+      "Resultado: [[23/6]]."
+     ]
+    },
+    {
+     "tipo": "alerta",
+     "titulo": "Error frecuente: sumar entero y numerador",
+     "parrafos": [
+      "Escribir 3 [[5/6]] como [[8/6]] olvida que cada entero vale 6 sextos."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "tituloCorto": "De impropia a mixto",
+   "subtituloIndice": "La división entrega enteros y resto",
+   "textoVoz": "Convertimos una fracción impropia en número mixto usando una división con resto.",
+   "bloques": [
+    {
+     "tipo": "subtitulo",
+     "texto": "Agrupar enteros completos"
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "En [[17/5]] formamos grupos de 5 quintos, porque cada grupo es un entero. Eso es dividir 17 por 5."
+    },
+    {
+     "tipo": "tabla",
+     "columnas": [
+      "Parte de la división",
+      "Valor en 17 : 5",
+      "Papel en el mixto"
+     ],
+     "filas": [
+      [
+       "Cociente",
+       "3",
+       "Enteros"
+      ],
+      [
+       "Resto",
+       "2",
+       "Numerador"
+      ],
+      [
+       "Divisor",
+       "5",
+       "Denominador, no cambia"
+      ]
+     ]
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "Entonces [[17/5]] = 3 [[2/5]]."
+    },
+    {
+     "tipo": "ejemplo",
+     "kicker": "Ejemplo · Con comprobación",
+     "enunciado": "Escribe [[29/8]] como número mixto.",
+     "pasos": [
+      "29 : 8 = 3 y sobran 5.",
+      "Mixto: 3 [[5/8]].",
+      "Comprobación: 3 · 8 + 5 = 29."
+     ]
+    },
+    {
+     "tipo": "ejemplo",
+     "kicker": "Ejemplo · Resultado entero",
+     "enunciado": "¿Qué número es [[24/6]]?",
+     "pasos": [
+      "24 : 6 = 4 y no sobra nada.",
+      "Es el natural 4: no queda parte fraccionaria."
+     ]
+    },
+    {
+     "tipo": "alerta",
+     "titulo": "Error frecuente: cambiar de lugar cociente y resto",
+     "parrafos": [
+      "En [[17/5]], escribir 2 [[3/5]] invierte los papeles. El cociente cuenta enteros."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "tituloCorto": "Recta numérica",
+   "subtituloIndice": "Ubicar cantidades mayores que 1",
+   "textoVoz": "En la recta numérica cada unidad se divide en tantos tramos como indica el denominador.",
+   "bloques": [
+    {
+     "tipo": "subtitulo",
+     "texto": "Primero el entero, luego la parte"
+    },
+    {
+     "tipo": "lista_numerada",
+     "items": [
+      "Convierte a número mixto.",
+      "Ubica el entero: la cantidad queda entre ese número y el siguiente.",
+      "Divide ese tramo según el denominador.",
+      "Avanza lo que indica el numerador de la parte."
+     ]
+    },
+    {
+     "tipo": "figura",
+     "figura": {
+      "tipo": "recta_numerica",
+      "rotulo": "Dos puntos en la recta",
+      "pie": "3/2 está a medio camino entre 1 y 2; 11/4 está cerca de 3.",
+      "min": 0,
+      "max": 3,
+      "paso": 1,
+      "puntos": [
+       {
+        "valor": 1.5,
+        "etiqueta": "3/2",
+        "color": "primario"
+       },
+       {
+        "valor": 2.75,
+        "etiqueta": "11/4",
+        "color": "naranja"
+       }
+      ]
+     }
+    },
+    {
+     "tipo": "ejemplo",
+     "kicker": "Ejemplo · ¿Entre qué enteros?",
+     "enunciado": "¿Entre qué números naturales está [[22/7]]?",
+     "pasos": [
+      "22 : 7 = 3 y sobra 1.",
+      "[[22/7]] = 3 [[1/7]].",
+      "Está entre 3 y 4, muy cerca del 3."
+     ]
+    },
+    {
+     "tipo": "alerta",
+     "titulo": "Error frecuente: dividir toda la recta",
+     "parrafos": [
+      "Para ubicar cuartos entre 0 y 3 no se parte la recta completa en 4. Se divide **cada unidad** en 4."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "tituloCorto": "Equivalencias",
+   "subtituloIndice": "La misma cantidad con distintas escrituras",
+   "textoVoz": "Amplificar y simplificar también funciona con fracciones impropias y con la parte fraccionaria de un mixto.",
+   "bloques": [
+    {
+     "tipo": "subtitulo",
+     "texto": "Amplificar y simplificar"
+    },
+    {
+     "tipo": "figura",
+     "figura": {
+      "tipo": "arcos_fraccion",
+      "rotulo": "Una impropia amplificada",
+      "pie": "Arriba y abajo se multiplica por 3.",
+      "paneles": [
+       {
+        "titulo": "Amplificar por 3",
+        "operacion": "× 3",
+        "color": "primario",
+        "origenN": 7,
+        "origenD": 4,
+        "destinoN": 21,
+        "destinoD": 12
+       }
+      ]
+     }
+    },
+    {
+     "tipo": "ejemplo",
+     "kicker": "Ejemplo · Simplificar antes de convertir",
+     "enunciado": "Escribe [[30/12]] como número mixto con parte irreductible.",
+     "pasos": [
+      "Simplifica por 6: [[5/2]].",
+      "5 : 2 = 2 y sobra 1.",
+      "Resultado: 2 [[1/2]]."
+     ]
+    },
+    {
+     "tipo": "ejemplo",
+     "kicker": "Ejemplo · ¿Son iguales?",
+     "enunciado": "¿Representan lo mismo 1 [[2/3]] y [[10/6]]?",
+     "pasos": [
+      "1 [[2/3]] = [[5/3]].",
+      "Amplificando por 2: [[10/6]].",
+      "Sí, son la misma cantidad."
+     ]
+    },
+    {
+     "tipo": "tabla",
+     "columnas": [
+      "Mixto",
+      "Impropia",
+      "Impropia amplificada"
+     ],
+     "filas": [
+      [
+       "1 [[1/2]]",
+       "[[3/2]]",
+       "[[6/4]]"
+      ],
+      [
+       "2 [[1/4]]",
+       "[[9/4]]",
+       "[[18/8]]"
+      ],
+      [
+       "1 [[3/5]]",
+       "[[8/5]]",
+       "[[16/10]]"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "tituloCorto": "Comparar",
+   "subtituloIndice": "Ordenar impropias y mixtos",
+   "textoVoz": "Para comparar conviene mirar primero los enteros y solo después la parte fraccionaria.",
+   "bloques": [
+    {
+     "tipo": "subtitulo",
+     "texto": "Un orden de preguntas"
+    },
+    {
+     "tipo": "lista_numerada",
+     "items": [
+      "Lleva todo a número mixto.",
+      "Compara la parte entera.",
+      "Si empatan, compara las partes fraccionarias.",
+      "Responde con la escritura del enunciado."
+     ]
+    },
+    {
+     "tipo": "ejemplo",
+     "kicker": "Ejemplo · Enteros distintos",
+     "enunciado": "Compara [[19/6]] y 2 [[5/6]].",
+     "pasos": [
+      "[[19/6]] = 3 [[1/6]].",
+      "3 enteros superan a 2 enteros.",
+      "[[19/6]] > 2 [[5/6]]."
+     ]
+    },
+    {
+     "tipo": "ejemplo",
+     "kicker": "Ejemplo · Enteros iguales",
+     "enunciado": "Compara 1 [[3/4]] y [[13/8]].",
+     "pasos": [
+      "[[13/8]] = 1 [[5/8]].",
+      "Partes: [[3/4]] = [[6/8]], mayor que [[5/8]].",
+      "1 [[3/4]] > [[13/8]]."
+     ]
+    },
+    {
+     "tipo": "ejemplo",
+     "kicker": "Ejemplo · Ordenar",
+     "enunciado": "Ordena de menor a mayor [[7/3]], 1 [[5/6]] y [[5/2]].",
+     "pasos": [
+      "En sextos: [[14/6]], [[11/6]] y [[15/6]].",
+      "Orden: 1 [[5/6]] < [[7/3]] < [[5/2]]."
+     ]
+    },
+    {
+     "tipo": "alerta",
+     "titulo": "Error frecuente: comparar solo numeradores",
+     "parrafos": [
+      "[[13/8]] tiene numerador mayor que [[7/4]], pero [[7/4]] = [[14/8]] es más grande."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "tituloCorto": "Problemas resueltos",
+   "subtituloIndice": "Medidas y repartos",
+   "textoVoz": "Los problemas piden elegir la escritura que mejor responde la pregunta.",
+   "bloques": [
+    {
+     "tipo": "subtitulo",
+     "texto": "Elegir la escritura conveniente"
+    },
+    {
+     "tipo": "ejemplo",
+     "kicker": "Problema 1 · Jarros",
+     "enunciado": "Una receta usa 9 medidas de [[1/4]] de litro. ¿Cuántos litros son?",
+     "pasos": [
+      "9 cuartos: [[9/4]].",
+      "9 : 4 = 2 y sobra 1.",
+      "Son 2 [[1/4]] litros."
+     ]
+    },
+    {
+     "tipo": "ejemplo",
+     "kicker": "Problema 2 · Cuántos envases",
+     "enunciado": "Hay 2 [[3/8]] kilogramos de semillas y se envasan en bolsas de [[1/8]] de kilogramo. ¿Cuántas bolsas salen?",
+     "pasos": [
+      "2 enteros son 16 octavos.",
+      "16 + 3 = 19 octavos.",
+      "Salen 19 bolsas."
+     ]
+    },
+    {
+     "tipo": "ejemplo",
+     "kicker": "Problema 3 · Quién caminó más",
+     "enunciado": "Emilia caminó [[11/5]] kilómetros y Bruno 2 [[3/10]].",
+     "pasos": [
+      "[[11/5]] = 2 [[1/5]] = 2 [[2/10]].",
+      "Los enteros empatan y [[3/10]] > [[2/10]].",
+      "Bruno caminó más."
+     ]
+    },
+    {
+     "tipo": "ejemplo",
+     "kicker": "Problema 4 · Pizzas",
+     "enunciado": "En un curso se comieron [[21/8]] pizzas. ¿Cuántas pizzas completas debieron comprarse como mínimo?",
+     "pasos": [
+      "[[21/8]] = 2 [[5/8]].",
+      "Con 2 no alcanza: se necesitan 3."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "tituloCorto": "Casos que confunden",
+   "subtituloIndice": "Corregir razonamientos y completar datos",
+   "textoVoz": "Revisamos razonamientos que parecen correctos y ejemplos donde falta un dato.",
+   "bloques": [
+    {
+     "tipo": "subtitulo",
+     "texto": "Revisar antes de aceptar"
+    },
+    {
+     "tipo": "ejemplo",
+     "kicker": "Caso 1 · Una conversión dudosa",
+     "enunciado": "Sofía escribe 4 [[2/3]] = [[10/3]]. ¿Es correcto?",
+     "pasos": [
+      "Sumó 4 · 2 + 2, usando el numerador en vez del denominador.",
+      "Lo correcto es 4 · 3 + 2 = 14.",
+      "4 [[2/3]] = [[14/3]]."
+     ]
+    },
+    {
+     "tipo": "ejemplo",
+     "kicker": "Caso 2 · Mixto incompleto",
+     "enunciado": "Diego dice que [[19/4]] = 3 [[7/4]]. ¿Está terminado?",
+     "pasos": [
+      "La cantidad es la misma, pero [[7/4]] todavía contiene un entero.",
+      "[[7/4]] = 1 [[3/4]].",
+      "La forma correcta es 4 [[3/4]]."
+     ]
+    },
+    {
+     "tipo": "ejemplo",
+     "kicker": "Caso 3 · Dato escondido",
+     "enunciado": "Completa ▢ [[3/7]] = [[38/7]].",
+     "pasos": [
+      "Quita la parte: 38 − 3 = 35 séptimos.",
+      "35 : 7 = 5.",
+      "El entero es 5."
+     ]
+    },
+    {
+     "tipo": "ejemplo",
+     "kicker": "Caso 4 · Condición doble",
+     "enunciado": "Busca una fracción impropia con denominador 6 que esté entre 2 y 3 y sea irreductible.",
+     "pasos": [
+      "Entre [[12/6]] y [[18/6]] los numeradores son del 13 al 17.",
+      "Se descartan los que comparten divisor con 6: 14, 15 y 16.",
+      "Sirven [[13/6]] y [[17/6]]."
+     ]
+    },
+    {
+     "tipo": "recuadro",
+     "titulo": "Control rápido",
+     "parrafos": [
+      "Después de convertir, la parte fraccionaria del mixto debe ser menor que 1 y el denominador no debe cambiar."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 10,
+   "tituloCorto": "Síntesis",
+   "subtituloIndice": "Conversión, errores y lista de dominio",
+   "textoVoz": "Cerramos con un resumen de las conversiones y una lista para revisar tu dominio.",
+   "bloques": [
+    {
+     "tipo": "subtitulo",
+     "texto": "Dos caminos de ida y vuelta"
+    },
+    {
+     "tipo": "figura",
+     "figura": {
+      "tipo": "esquema_conceptos",
+      "rotulo": "Mapa del objetivo",
+      "pie": "Elige según lo que te pidan.",
+      "nodos": [
+       {
+        "titulo": "Mixto a impropia",
+        "detalle": "Entero por denominador, más numerador"
+       },
+       {
+        "titulo": "Impropia a mixto",
+        "detalle": "Dividir: cociente y resto"
+       },
+       {
+        "titulo": "Ubicar",
+        "detalle": "Entero primero, luego la parte"
+       },
+       {
+        "titulo": "Comparar",
+        "detalle": "Enteros antes que fracciones"
+       }
+      ]
+     }
+    },
+    {
+     "tipo": "recuadro",
+     "titulo": "Antes de responder",
+     "parrafos": [
+      "¿El entero es siempre del mismo tamaño?",
+      "¿El denominador se mantuvo?",
+      "¿La parte fraccionaria del mixto es menor que 1?",
+      "¿Puedo comprobar multiplicando y sumando?"
+     ]
+    },
+    {
+     "tipo": "recuadro",
+     "titulo": "Ya domino el objetivo si puedo",
+     "parrafos": [
+      "Reconocer fracciones propias, impropias y números mixtos.",
+      "Convertir en ambos sentidos y comprobar.",
+      "Ubicar y comparar cantidades mayores que 1.",
+      "Resolver problemas eligiendo la escritura adecuada."
+     ]
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "Ahora pasa a **2. Practicar**."
+    },
+    {
+     "tipo": "fuente",
+     "texto": "Elaboración propia para el OA 8. Referencias de alcance: Santillana, Casa del Saber Matemática 5.º, Unidad 3; Mineduc, Texto del estudiante y Guía didáctica del docente Matemática 5.º Básico."
+    }
+   ]
+  }
+ ]
 }
