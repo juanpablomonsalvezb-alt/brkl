@@ -11,9 +11,9 @@ const aqui = path.dirname(fileURLToPath(import.meta.url));
 function escenario(ids) {
   const dir = mkdtempSync(path.join(tmpdir(), 'fabrica-'));
   mkdirSync(path.join(dir, 'client/src/data/libros'), { recursive: true });
-  const libro = (id, texto) => writeFileSync(path.join(dir, 'client/src/data/libros', `${id}.json`), JSON.stringify({
+  const libro = (id, texto, n = 8) => writeFileSync(path.join(dir, 'client/src/data/libros', `${id}.json`), JSON.stringify({
     curso: '5.º Básico', asignatura: 'Matemática', capituloEtiqueta: 'Capítulo 1',
-    paginas: [{ numero: 1, tituloCorto: 'Título', textoVoz: texto, bloques: [{ tipo: 'tabla', columnas: ['A', 'B'], filas: [['uno', 'dos']] }] }],
+    paginas: Array.from({ length: n }, (_, i) => ({ numero: i + 1, tituloCorto: 'Título', textoVoz: texto, bloques: [{ tipo: 'tabla', columnas: ['A', 'B'], filas: [['uno', 'dos']] }] })),
   }));
   ids.forEach(id => libro(id, 'Contenido'));
   const lote = path.join(dir, 'lote-x.json');
@@ -83,4 +83,18 @@ test('cuaderno existente no se crea de nuevo', () => {
   assert.equal(r.status, 0, r.stderr);
   assert.equal(contar(e.llamadas(), 'create'), 0);
   assert.equal(e.estado().oas['oa-a'].cuaderno, 'existente-0');
+});
+
+test('guía de menos de 8 páginas no pide nada y los demás OA siguen', () => {
+  const e = escenario(['oa-a', 'oa-b']);
+  e.libro('oa-a', 'Corta', 7);
+  const seco = e.correr([]);
+  assert.match(seco.stderr, /oa-a: guía de 7 páginas: mínimo 8/);
+  assert.doesNotMatch(seco.stdout, /oa-a: en seco/);
+  const r = e.correr();
+  assert.equal(r.status, 0, r.stderr);
+  assert.match(r.stderr, /mínimo 8/);
+  assert.equal(contar(e.llamadas(), 'create'), 1);
+  assert.equal(contar(e.llamadas(), 'generate'), 3);
+  assert.deepEqual(Object.keys(e.estado().oas), ['oa-b']);
 });

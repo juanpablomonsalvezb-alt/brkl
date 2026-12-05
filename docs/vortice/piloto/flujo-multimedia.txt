@@ -22,6 +22,8 @@ Nombre corto: Fábrica Vórtice. Este es el flujo de producción por OA.
    Sube la guía desde client/src/data/libros/<oa>.json, pide las piezas faltantes,
    las descarga, las anota en el lote, prepara y deja subir-youtube.txt. Se puede
    repetir: no vuelve a pedir lo ya pedido. Sesión vencida: notebooklm login.
+   La guía debe tener entre 8 y 10 páginas: con menos de 8 no se pide nada para
+   ese OA; con más de 10 solo avisa. (--permitir-guia-corta es solo para pruebas.)
 
 2. Crear un lote JSON siguiendo media-vortice/lote-matematica-5b-m1.json.
    Definir curso, asignatura, colorCurso y colorAsignatura (#RRGGBB), y modulo.

@@ -6,7 +6,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parseArgs } from 'node:util';
 
-// Uso: node script/fabrica.mjs <lote.json> [--oa <id>] [--aplicar] [--reintentar <id>:<tipo>] [--sin-preparar]
+// Uso: node script/fabrica.mjs <lote.json> [--oa <id>] [--aplicar] [--reintentar <id>:<tipo>] [--sin-preparar] [--permitir-guia-corta (solo pruebas)]
 // Se ejecuta desde la raíz del repositorio. Sin --aplicar no llama a notebooklm ni escribe nada.
 const repo = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const CUPO = /quota|daily limit|RESOURCE_EXHAUSTED|429|rate limit/i;
@@ -62,6 +62,7 @@ function validar(tipo, file) {
 function main() {
   const { values: op, positionals } = parseArgs({ allowPositionals: true, options: {
     oa: { type: 'string' }, aplicar: { type: 'boolean' }, reintentar: { type: 'string', multiple: true }, 'sin-preparar': { type: 'boolean' },
+    'permitir-guia-corta': { type: 'boolean' },
   } });
   const [rutaLote] = positionals;
   if (!rutaLote || positionals.length > 1) throw new Salida('Uso: node script/fabrica.mjs <lote.json> [--oa <id>] [--aplicar] [--reintentar <id>:<tipo>] [--sin-preparar]');
@@ -131,15 +132,19 @@ function main() {
   for (const oa of objetivos) {
     const previo = estado.oas[oa.id];
     const faltan = Object.keys(TIPOS).filter(t => !previo?.piezas[t] && !oa.recursos[t]?.archivo && !oa.recursos[t]?.url);
-    const libro = path.resolve('client/src/data/libros', `${oa.id}.json`);
-    if (!existsSync(libro)) {
-      if (faltan.length) console.warn(`AVISO ${oa.id}: falta la guía ${libro}. Se omite.`);
+    const rutaLibro = path.resolve('client/src/data/libros', `${oa.id}.json`);
+    if (!existsSync(rutaLibro)) {
+      if (faltan.length) console.warn(`AVISO ${oa.id}: falta la guía ${rutaLibro}. Se omite.`);
       continue;
     }
-    const texto = guia(leer(libro));
+    const libro = leer(rutaLibro);
+    const texto = guia(libro);
     const sha = createHash('sha256').update(texto).digest('hex');
     if (previo?.guia?.fuenteId && previo.guia.sha !== sha) console.warn(`AVISO ${oa.id}: la guía cambió después de subirla. No se vuelve a subir.`);
     if (!faltan.length) continue;
+    const paginas = libro.paginas.length;
+    if (paginas < 8 && !op['permitir-guia-corta']) { console.warn(`AVISO ${oa.id}: guía de ${paginas} páginas: mínimo 8. No se pide nada.`); continue; }
+    if (paginas > 10) console.warn(`AVISO ${oa.id}: guía de ${paginas} páginas: máximo recomendado 10.`);
     if (!op.aplicar) { console.log(`${oa.id}: en seco, se pedirían ${faltan.join(', ')}.`); continue; }
     if (pausa) { porPedir = true; continue; }
 
