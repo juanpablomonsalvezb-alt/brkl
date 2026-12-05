@@ -225,6 +225,7 @@ const MALLA_5B_CURADA: AsignaturaJson[] = [
       { oaCodigo: "OA 8", oaId: "oa8", semestre: "S1", unidad: "Módulo 2", semanas: "Sem. 11–15", titulo: "Fracciones impropias y números mixtos", nucleoExamen: false, estado: "listo" },
       { oaCodigo: "OA 10", oaId: "oa10", semestre: "S1", unidad: "Módulo 2", semanas: "Sem. 11–15", titulo: "De fracciones (denom. 2, 4, 5 y 10) a números decimales", nucleoExamen: true, estado: "listo" },
       { oaCodigo: "OA 11", oaId: "oa11", semestre: "S1", unidad: "Módulo 2", semanas: "Sem. 11–15", titulo: "Comparar y ordenar decimales hasta la milésima", nucleoExamen: true, estado: "listo" },
+      { oaCodigo: "OA 12", oaId: "mat-5b-oa12", semestre: "S1", unidad: "Módulo 2", semanas: "Sem. 11–15", titulo: "Adición y sustracción de números decimales", nucleoExamen: false, estado: "listo" },
       { oaCodigo: "OA 13", oaId: "oa13", semestre: "S1", unidad: "Módulo 2", semanas: "Sem. 11–15", titulo: "Problemas con sumas y restas de fracciones y decimales", nucleoExamen: true, estado: "listo" },
       { oaCodigo: "OA 14", semestre: "S2", unidad: "Módulo 3", semanas: "Sem. 16–17", titulo: "Patrones y reglas en sucesiones numéricas", nucleoExamen: true, estado: "pendiente" },
       { oaCodigo: "OA 15", semestre: "S2", unidad: "Módulo 3", semanas: "Sem. 18–19", titulo: "Ecuaciones e inecuaciones de un paso", nucleoExamen: true, estado: "pendiente" },
