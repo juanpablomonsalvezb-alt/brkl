@@ -11,7 +11,11 @@ Método:
    frecuentes y tipos de ejercicio.
 2. Explicar desde esa lista con redacción propia. No reescribir ni pegar
    párrafos de los libros, ni copiar sus imágenes.
-3. Ejemplos y ejercicios nuevos, con respuestas.
+3. Ejemplos nuevos. Fuera de Matemática, ejercicios nuevos con respuestas.
+   Matemática (desde la guía siguiente a 5.º OA3): la guía NO lleva ejercicios
+   para el estudiante ni solucionario; eso va en el apartado Práctica. Sí lleva
+   explicación, ejemplos resueltos, errores frecuentes y diagramas. Los tipos de
+   ejercicio del núcleo se muestran como ejemplos resueltos.
 
 Formato: 8 a 10 páginas (Lenguaje puede pasar de 10), nivel medio alto,
 diagramas donde ayuden (preferir las figuras nativas de shared/libroEditorial.ts).
