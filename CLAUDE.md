@@ -1,5 +1,7 @@
 # Vórtice / Barkley: reglas del proyecto (mandan sobre `~/.claude/CLAUDE.md`)
 
+Si se menciona **Fábrica Multimedia Vórtice** o **Fábrica Vórtice**, empieza por `docs/vortice/piloto/flujo-multimedia.txt`. Ahí están el procedimiento por OA, los scripts y cómo retomar un lote.
+
 Carpeta raíz: `~/Downloads/brkl-motor`, rama `vortice/h1b1-p0e-puro` (worktree de `~/Downloads/Moodle-Theme-Creator`). Remoto: `juanpablomonsalvezb-alt/brkl`.
 
 ## Roles (decisión del sostenedor, 29-nov-2026)

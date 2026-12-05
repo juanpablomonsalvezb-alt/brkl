@@ -6,6 +6,8 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { Link, useLocation, useRoute } from "wouter";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
+import { youtubeVideoId } from "@/lib/youtubeVideo";
+import { mediosPilotoMatematica5b } from "@/data/mediosPilotoMatematica5b";
 import {
   ArrowLeft,
   ArrowRight,
@@ -486,9 +488,13 @@ export default function VorticeAula() {
     );
   }
 
-  const videoUrl = leccion.puertas.video?.mediaUrl ?? null;
+  const mediosPiloto = mediosPilotoMatematica5b.get(leccion.oaId);
+  const videoUrl = leccion.puertas.video?.mediaUrl ?? (mediosPiloto ? `https://youtu.be/${mediosPiloto.videoId}` : null);
+  const youtubeId = videoUrl ? youtubeVideoId(videoUrl) : null;
   const presentacionUrl = leccion.puertas.presentacion?.mediaUrl ?? null;
-  const audioUrl = leccion.puertas.podcast?.mediaUrl ?? null;
+  const audioUrl = leccion.puertas.podcast?.mediaUrl ?? (mediosPiloto ? `https://youtu.be/${mediosPiloto.podcastId}` : null);
+  const podcastYoutubeId = audioUrl ? youtubeVideoId(audioUrl) : null;
+  const infografiaUrl = leccion.apoyos.infografiaUrl ?? mediosPiloto?.infografia;
   const ejercicioActual = leccion.ejerciciosPractica[idxPractica] ?? leccion.ejerciciosPractica[0];
   const respActual = ejercicioActual ? respPractica[ejercicioActual.id] : undefined;
   const nivelPistaActual = ejercicioActual ? nivelPistaPorEj[ejercicioActual.id] : undefined;
@@ -955,17 +961,18 @@ export default function VorticeAula() {
                         Video
                         {!videoUrl && <span className="vx-aula-formato-tag">Próximamente</span>}
                       </button>
-                      <button
-                        type="button"
-                        role="tab"
-                        aria-selected={formatoEstudio === "presentacion"}
-                        className={`vx-aula-formato-btn ${formatoEstudio === "presentacion" ? "activo" : ""}`}
-                        onClick={() => setFormatoEstudio("presentacion")}
-                      >
-                        <Presentation size={15} />
-                        Presentación
-                        {!presentacionUrl && <span className="vx-aula-formato-tag">Próximamente</span>}
-                      </button>
+                      {presentacionUrl && (
+                        <button
+                          type="button"
+                          role="tab"
+                          aria-selected={formatoEstudio === "presentacion"}
+                          className={`vx-aula-formato-btn ${formatoEstudio === "presentacion" ? "activo" : ""}`}
+                          onClick={() => setFormatoEstudio("presentacion")}
+                        >
+                          <Presentation size={15} />
+                          Presentación
+                        </button>
+                      )}
                       <button
                         type="button"
                         role="tab"
@@ -1010,14 +1017,30 @@ export default function VorticeAula() {
 
                     {formatoEstudio === "video" && (
                       <div className="vx-aula-card">
-                        {videoUrl ? (
+                        {youtubeId ? (
+                          <>
+                            <iframe
+                              src={`https://www.youtube-nocookie.com/embed/${youtubeId}?playsinline=1`}
+                              title={`Video: ${leccion.titulo}`}
+                              allow="encrypted-media; picture-in-picture"
+                              allowFullScreen
+                              referrerPolicy="strict-origin-when-cross-origin"
+                              style={{ display: "block", width: "100%", aspectRatio: "16 / 9", border: 0, borderRadius: 12 }}
+                            />
+                            <p>
+                              <a href={`https://www.youtube.com/watch?v=${youtubeId}`} target="_blank" rel="noopener noreferrer">
+                                Ver en YouTube
+                              </a>
+                            </p>
+                          </>
+                        ) : videoUrl ? (
                           <video controls src={videoUrl} style={{ width: "100%", borderRadius: 12 }} />
                         ) : (
                           <div className="vx-aula-placeholder">
                             <Film size={36} style={{ color: "var(--vx-primary, #1A4B8C)", margin: "0 auto" }} />
                             <h3>Video explicativo en producción</h3>
                             <p>
-                              Aquí se mostrará la cápsula en video de <strong>{leccion.titulo}</strong> (3 a 5 minutos). Mientras tanto, ya tienes el contenido completo listo en el Modo Libro Editorial.
+                              Aquí se mostrará el video de <strong>{leccion.titulo}</strong>. Mientras tanto, puedes estudiar en el Modo Libro Editorial.
                             </p>
                             <button type="button" className="vx-aula-btn-primario" onClick={() => setFormatoEstudio("libro")}>
                               Volver al Libro Editorial
@@ -1030,11 +1053,14 @@ export default function VorticeAula() {
                     {formatoEstudio === "presentacion" && (
                       <div className="vx-aula-card">
                         {presentacionUrl ? (
-                          <iframe
-                            src={presentacionUrl}
-                            title={`Presentación ${leccion.titulo}`}
-                            style={{ width: "100%", height: 520, border: "none", borderRadius: 12 }}
-                          />
+                          <>
+                            <iframe
+                              src={presentacionUrl}
+                              title={`Presentación ${leccion.titulo}`}
+                              style={{ width: "100%", height: 520, border: "none", borderRadius: 12 }}
+                            />
+                            <p><a href={presentacionUrl} target="_blank" rel="noopener noreferrer">Abrir presentación PDF</a></p>
+                          </>
                         ) : (
                           <div className="vx-aula-placeholder">
                             <Presentation size={36} style={{ color: "var(--vx-accent, #B8531E)", margin: "0 auto" }} />
@@ -1055,9 +1081,11 @@ export default function VorticeAula() {
                         <h2 style={{ fontFamily: "Newsreader, Georgia, serif", fontSize: 22, marginTop: 0 }}>
                           Síntesis visual · {leccion.titulo}
                         </h2>
-                        <p style={{ fontSize: 14, color: "var(--vx-muted, #525A6B)", marginBottom: 18 }}>
-                          Resumen de conceptos clave y mapa mental del capítulo (lámina ilustrada descargable en producción).
-                        </p>
+                        {infografiaUrl && (
+                          <a href={infografiaUrl} target="_blank" rel="noopener noreferrer" aria-label="Abrir infografía en tamaño completo">
+                            <img src={infografiaUrl} alt={`Infografía: ${leccion.titulo}`} loading="lazy" style={{ width: "100%", borderRadius: 12 }} />
+                          </a>
+                        )}
                         <div style={{ display: "grid", gap: 12, gridTemplateColumns: "repeat(auto-fit, minmax(220px, 1fr))", marginBottom: 18 }}>
                           {leccion.apoyos.mapaMental.map((m) => (
                             <div key={m.nodo} style={{ padding: 14, borderRadius: 12, background: "#FAF8F5", border: "1px solid var(--vx-line, #E6E0D6)" }}>
@@ -1078,7 +1106,19 @@ export default function VorticeAula() {
 
                     {formatoEstudio === "audio" && (
                       <div className="vx-aula-card">
-                        {audioUrl ? (
+                        {podcastYoutubeId ? (
+                          <>
+                            <iframe
+                              src={`https://www.youtube-nocookie.com/embed/${podcastYoutubeId}?playsinline=1`}
+                              title={`Podcast: ${leccion.titulo}`}
+                              allow="encrypted-media; picture-in-picture"
+                              allowFullScreen
+                              referrerPolicy="strict-origin-when-cross-origin"
+                              style={{ display: "block", width: "100%", aspectRatio: "16 / 9", border: 0, borderRadius: 12 }}
+                            />
+                            <p><a href={`https://www.youtube.com/watch?v=${podcastYoutubeId}`} target="_blank" rel="noopener noreferrer">Ver en YouTube</a></p>
+                          </>
+                        ) : audioUrl ? (
                           <audio controls src={audioUrl} style={{ width: "100%" }} />
                         ) : (
                           <div className="vx-aula-placeholder">

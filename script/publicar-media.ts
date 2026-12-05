@@ -15,10 +15,25 @@ import crypto from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
 import { createClient } from "@libsql/client";
+import { assertEscrituraAutorizada } from "../server/dbGuard";
+import { youtubeVideoId } from "../client/src/lib/youtubeVideo";
 
 const MEDIA_DIR = path.resolve(process.cwd(), "media-vortice");
 const MANIFEST_PATH = path.join(MEDIA_DIR, ".publicados.json");
 const ENV_MEDIA_PATH = path.resolve(process.cwd(), ".env.media");
+
+type RecursoLote = { url?: string | null; archivo?: string };
+type RegistroLote = Record<string, { recursos: Record<string, RecursoLote | undefined> }>;
+
+function enlaceBlobPublico(valor: string | null | undefined): string | null {
+  if (!valor) return null;
+  const url = new URL(valor);
+  if (url.protocol !== "https:" || url.port || url.username || url.password || url.search || url.hash ||
+    !/^[a-z0-9-]+\.public\.blob\.vercel-storage\.com$/.test(url.hostname)) {
+    throw Error("El enlace de un archivo ya alojado debe apuntar a Vercel Blob público por HTTPS.");
+  }
+  return url.href;
+}
 
 const EXT_A_PUERTA: Record<string, { puerta: "video" | "podcast" | "presentacion"; contentType: string; carpeta: string }> = {
   ".mp4": { puerta: "video", contentType: "video/mp4", carpeta: "videos" },
@@ -122,7 +137,96 @@ async function subirAR2(opts: {
   }
 }
 
+// Flujo por OA: tres recursos multimedia o el OA se omite. Los videos ya aprobados en Studio se registran por URL.
+async function publicarLote(archivo: string, aplicar: boolean) {
+  const registro: RegistroLote = JSON.parse(fs.readFileSync(archivo, "utf8"));
+  const listos = [];
+  const enlaces = new Set<string>();
+  for (const [oaId, { recursos }] of Object.entries(registro)) {
+    if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(oaId)) throw Error(`Identificador no válido: ${oaId}`);
+    const video = youtubeVideoId(recursos.video?.url ?? "");
+    const podcast = youtubeVideoId(recursos.podcast?.url ?? "");
+    for (const id of [video, podcast]) {
+      if (!id) continue;
+      if (enlaces.has(id)) throw Error(`El enlace de YouTube ${id} se repite en el lote (${oaId}).`);
+      enlaces.add(id);
+    }
+    const imagen = recursos.infografia?.archivo;
+    if (!video || !podcast || !imagen || !fs.existsSync(imagen)) {
+      console.log(`${oaId}: pendiente de ${[!video && "enlace de video", !podcast && "enlace de podcast", (!imagen || !fs.existsSync(imagen)) && "infografía"].filter(Boolean).join(", ")}`);
+      continue;
+    }
+    if (path.extname(imagen) !== ".webp") throw Error(`Recursos no válidos: ${oaId}`);
+    const imagenAlojada = enlaceBlobPublico(recursos.infografia?.url);
+    listos.push({ oaId, video, podcast, imagen, imagenAlojada });
+    console.log(`${oaId}: listo para guardar los tres recursos multimedia.`);
+  }
+  if (!aplicar || !listos.length) return;
+
+  cargarEnvLocal(ENV_MEDIA_PATH);
+  const { R2_ACCOUNT_ID: accountId, R2_BUCKET: bucket, R2_ACCESS_KEY_ID: accessKeyId, R2_SECRET_ACCESS_KEY: secretAccessKey,
+    R2_PUBLIC_URL: base, TURSO_DATABASE_URL: url, TURSO_AUTH_TOKEN: authToken } = process.env;
+  if (!url || !authToken) throw Error("Falta la configuración de Turso.");
+  if (listos.some(o => !o.imagenAlojada) && (!accountId || !bucket || !accessKeyId || !secretAccessKey || !base)) {
+    throw Error("Falta configurar R2 o registrar el enlace de la infografía ya alojada en Vercel Blob.");
+  }
+  if (base && new URL(base).protocol !== "https:") throw Error("R2_PUBLIC_URL debe usar HTTPS.");
+  assertEscrituraAutorizada(process.env, url);
+  const db = createClient({ url, authToken });
+  try {
+    // Antes de subir archivos, confirma que todos los identificadores tienen su lección y sus campos.
+    for (const { oaId } of listos) {
+      const { rows } = await db.execute({ sql: "SELECT payload_json FROM universal_lessons WHERE oa_id = ?", args: [oaId] });
+      if (!rows.length) throw Error(`No existe la lección ${oaId} en Vórtice.`);
+      const payload = JSON.parse(String(rows[0].payload_json));
+      if (!payload.apoyos || !["video", "podcast"].every(p => payload.puertas?.[p])) throw Error(`Estructura incompleta para ${oaId}.`);
+    }
+    for (const { oaId, video, podcast, imagen, imagenAlojada } of listos) {
+      const servir = async (file: string, contentType: string, alojado: string | null) => {
+        const servido = async (publicUrl: string) => {
+          const res = await fetch(publicUrl, { method: "HEAD", redirect: "error", signal: AbortSignal.timeout(10000) });
+          return res.ok && res.headers.get("content-type")?.split(";")[0] === contentType;
+        };
+        if (alojado) {
+          if (!await servido(alojado)) throw Error(`El archivo alojado para ${oaId} no sirve ${contentType}.`);
+          return alojado;
+        }
+        if (!accountId || !bucket || !accessKeyId || !secretAccessKey || !base) throw Error("Falta configurar R2.");
+        const body = fs.readFileSync(file);
+        const objectKey = `oa/${oaId}/${sha256Hex(body)}${path.extname(file)}`;
+        const publicUrl = `${base.replace(/\/+$/, "")}/${objectKey}`;
+        if (!await servido(publicUrl)) {
+          await subirAR2({ accountId, bucket, accessKeyId, secretAccessKey, objectKey, body, contentType });
+          if (!await servido(publicUrl)) throw Error(`No se puede servir ${contentType} para ${oaId}.`);
+        }
+        return publicUrl;
+      };
+      const imagenUrl = await servir(imagen, "image/webp", imagenAlojada);
+      const { rowsAffected } = await db.execute({
+        sql: `UPDATE universal_lessons
+          SET payload_json = json_set(payload_json, '$.puertas.video.mediaUrl', ?, '$.puertas.podcast.mediaUrl', ?,
+              '$.apoyos.infografiaUrl', ?), updated_at = ?
+          WHERE oa_id = ? AND json_type(payload_json, '$.apoyos') = 'object'
+            AND json_type(payload_json, '$.puertas.video') = 'object'
+            AND json_type(payload_json, '$.puertas.podcast') = 'object'`,
+        args: [`https://youtu.be/${video}`, `https://youtu.be/${podcast}`, imagenUrl, Math.floor(Date.now() / 1000), oaId],
+      });
+      if (rowsAffected !== 1) throw Error(`No se pudo registrar ${oaId}.`);
+      console.log(`${oaId}: tres recursos multimedia registrados en Vórtice.`);
+    }
+  } finally {
+    db.close();
+  }
+}
+
 async function main() {
+  const lote = process.argv.indexOf("--lote");
+  if (lote !== -1) {
+    const archivo = process.argv[lote + 1];
+    if (!archivo || archivo.startsWith("--")) throw Error("Usa --lote <registro.json> [--aplicar].");
+    await publicarLote(archivo, process.argv.includes("--aplicar") && !process.argv.includes("--dry-run"));
+    return;
+  }
   const dryRun = process.argv.includes("--dry-run");
   cargarEnvLocal(ENV_MEDIA_PATH);
 

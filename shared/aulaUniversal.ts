@@ -95,6 +95,7 @@ export interface TarjetaRepaso {
 export interface ApoyosLeccion {
   mapaMental: readonly { nodo: string; detalle: string }[];
   infografiaResumen: readonly string[];
+  infografiaUrl?: string | null;
   tarjetas: readonly TarjetaRepaso[];
 }
 

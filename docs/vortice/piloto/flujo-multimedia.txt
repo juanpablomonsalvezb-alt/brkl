@@ -1,0 +1,70 @@
+Fábrica Multimedia Vórtice
+
+Nombre corto: Fábrica Vórtice. Este es el flujo de producción por OA.
+
+1. Preparar una guía revisada y usarla como fuente del cuaderno de ese OA.
+   Pedir un video horizontal, un podcast y una infografía. La guía es el material de lectura.
+   Descargar un archivo por tipo. Una pieza programada queda pendiente en el registro.
+
+   Instrucción común para NotebookLM:
+   «Usa solamente la guía de [curso, asignatura, módulo y OA]. Explica en
+   español latinoamericano, con el vocabulario de la guía y el nivel del curso.
+   Sigue la secuencia del capítulo. Usa sus ejemplos y conserva los datos y
+   resultados. Incluye una comprobación breve cuando el formato lo permita».
+   Video: explicación horizontal. Podcast: conversación que se entiende sin
+   imágenes. Infografía:
+   síntesis horizontal legible en teléfono y con pocos bloques de texto.
+
+2. Crear un lote JSON siguiendo media-vortice/lote-matematica-5b-m1.json.
+   Definir curso, asignatura, colorCurso y colorAsignatura (#RRGGBB), y modulo.
+   Cada objetivo tiene id (el oa_id de Vórtice), titulo (una a tres líneas)
+   y recursos.video/podcast/infografia. Cada recurso puede tener
+   archivo (ruta local) y url (enlace confirmado). Marcar outroConfirmado: true
+   en los videos finales o indicar la ruta 'outro' en el lote para anexarlo.
+   El outro oficial de clases es outro_vortice_16x9.mp4. En este Mac está en
+   ~/Downloads/outro_vortice_16x9.mp4. Verifica el cierre de cada fuente antes
+   de unirlo. Si trae una placa final de Gemini, indica el segundo de corte
+   en recursos.video.corteFin. Solo usa recursos.video.recorte si los márgenes
+   ya fueron revisados. Verifica el último diálogo y el primer cuadro del outro.
+
+   node script/preparar-lote-vortice.mjs media-vortice/lote-matematica-5b-m1.json media-vortice/lote-piloto-final
+
+   El registro queda en media-vortice/lote-piloto-final/registro.json.
+   Se reutilizan resultados cuando coinciden el contenido y la plantilla.
+   Cada OA tiene tres entradas, con fuente pendiente, listo para subir o enlace registrado.
+   Los originales se conservan. El MP4 del podcast usa la portada fija de auriculares.
+   Se genera una infografía WebP. Los PDF anteriores se mantienen como archivos de trabajo.
+
+3. En el canal oficial @barkleyonline1, cargar desde Studio solo las entradas
+   de YouTube pendientes. Usar el archivo y la miniatura indicados en el registro.
+   El campo titulo da el título del video. Para el MP4 del podcast, anteponer
+   «Podcast | » para distinguirlo. Guardar cada pieza como Oculto y confirmar la
+   audiencia del lote en Studio. Si la carga se interrumpe, buscar el archivo o
+   título en Studio antes de iniciar otra. Registrar cada enlace confirmado:
+
+   node script/preparar-lote-vortice.mjs <lote.json> --enlace <oa_id> <video|podcast> <url-corta>
+   Al repetir, la preparación reconoce enlaces existentes y no vuelve a generar
+   un MP4 si siguen iguales el archivo y la portada. No pegar enlaces de borrador.
+
+4. Simular la publicación del lote en Vórtice:
+
+   node --import tsx script/publicar-media.ts --lote media-vortice/lote-piloto-final/registro.json
+
+   El comando explica qué OA está listo o qué pieza le falta. Para publicar en un
+   entorno autorizado añadir --aplicar, con la configuración de R2 y Turso en
+   .env.media. El publicador comprueba los tipos de archivo servidos desde R2 y
+   registra juntas las tres URLs de cada OA. Las imágenes externas se guardan con claves
+   que incluyen la huella de su contenido, de modo que se pueden reutilizar si
+   hubo un corte después de subirlos.
+
+5. Verificar desde la lección, en escritorio y celular, la guía, el video,
+   el podcast y la infografía. Confirmar que corresponden al OA y que los dos embeds
+   permiten reproducir el contenido desde Vórtice.
+
+Dependencias de preparación: Node, Sharp, FFmpeg/FFprobe.
+NotebookLM y YouTube Studio son pasos de navegador. Los pasos locales y el
+registro en Vórtice se ejecutan por comandos; no requieren una interacción por
+archivo. La publicación efectiva requiere un destino R2 y una base configurados.
+
+El piloto de Matemática 5.º básico, Módulo 1, usa cuatro WebP incluidos en el
+sitio (1,08 MB en total), con los videos y podcasts alojados en YouTube.
