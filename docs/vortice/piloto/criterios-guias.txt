@@ -1,0 +1,28 @@
+GUÍAS VÓRTICE: INSTRUCCIONES VIGENTES (5-dic-2026)
+
+Reemplazan la versión anterior (conservar texto e imágenes de los libros).
+Alcance: 1.º a 6.º básico, una guía por objetivo de aprendizaje (OA).
+
+Fuentes: leer solo las páginas del OA en Casa del Saber, texto Mineduc y guía
+docente, más el temario de exámenes libres.
+
+Método:
+1. Listar primero el núcleo obligatorio: conceptos, procedimientos, errores
+   frecuentes y tipos de ejercicio.
+2. Explicar desde esa lista con redacción propia. No reescribir ni pegar
+   párrafos de los libros, ni copiar sus imágenes.
+3. Ejemplos y ejercicios nuevos, con respuestas.
+
+Formato: 8 a 10 páginas (Lenguaje puede pasar de 10), nivel medio alto,
+diagramas donde ayuden (preferir las figuras nativas de shared/libroEditorial.ts).
+Sin rayas largas. JSON en client/src/data/libros/, conservando id y oaId.
+Citar las fuentes usadas como referencia.
+
+Costo: una guía por vez, una pasada, sin agentes, salvo acuerdo previo.
+
+Verificación: npx tsx script/libros-editoriales.check.ts, npm run check:vortice,
+npx tsc, build; ninguna secuencia de 7 o más palabras igual a las fuentes;
+todo el núcleo cubierto; cálculos y respuestas comprobados.
+
+Publicación: solo cuando se pida; rama desde main, PR, CI en verde y fusión.
+BD: no escribir universal_lessons sin confirmación expresa y respaldo.
