@@ -1278,6 +1278,16 @@
           "estado": "listo"
         },
         {
+          "oaCodigo": "OA 12",
+          "oaId": "mat-5b-oa12",
+          "semestre": "S1",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 11–15",
+          "titulo": "Adición y sustracción de números decimales",
+          "nucleoExamen": false,
+          "estado": "listo"
+        },
+        {
           "oaCodigo": "OA 13",
           "oaId": "oa13",
           "semestre": "S1",

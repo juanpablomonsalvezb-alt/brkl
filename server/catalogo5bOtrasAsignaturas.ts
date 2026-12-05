@@ -5,6 +5,7 @@ import type { Client } from "@libsql/client";
 import type { LeccionUniversalPublica, PuertaDetalle } from "@shared/aulaUniversal";
 
 interface DefinicionLeccion5b {
+  prioridad?: "nucleo_examen" | "solo_nivel";
   subjectSlug: string;
   oaId: string;
   codigo: string;
@@ -51,7 +52,7 @@ function aLeccionPublica(def: DefinicionLeccion5b): LeccionUniversalPublica {
     modulo: def.modulo,
     curso: "5.º Básico",
     asignatura: def.asignatura,
-    prioridad: "nucleo_examen",
+    prioridad: def.prioridad ?? "nucleo_examen",
     objetivo: def.objetivo,
     tiempoEstimadoMin: 20,
     vocabulario: def.vocabulario,
@@ -648,6 +649,14 @@ const DEFINICIONES_5B_S1_EXTRA: readonly DefinicionLeccion5b[] = [
     diagnostico: {"id": "mat-5b-oa6-v2-d1", "enunciado": "¿Cuánto es 7 + 3 · 6?", "alternativas": [{"id": "a", "texto": "60"}, {"id": "b", "texto": "25"}, {"id": "c", "texto": "16"}]},
     practica: [{"id": "mat-5b-oa6-v2-p1", "enunciado": "¿Cuánto es 40 − 24 : 4 · 2?", "alternativas": [{"id": "a", "texto": "28"}, {"id": "b", "texto": "8"}, {"id": "c", "texto": "37"}], "pistas": ["Resuelve primero divisiones y multiplicaciones.", "Entre ellas, avanza de izquierda a derecha.", "La resta va al final."]}, {"id": "mat-5b-oa6-v2-p2", "enunciado": "Ana compra 3 poleras de $4.500 cada una y paga con $20.000. ¿Qué expresión calcula su vuelto?", "alternativas": [{"id": "a", "texto": "20.000 − 3 · 4.500"}, {"id": "b", "texto": "(20.000 − 3) · 4.500"}, {"id": "c", "texto": "20.000 − 4.500 + 3"}], "pistas": ["Calcula primero cuánto cuestan las poleras.", "Son 3 veces el mismo precio.", "El vuelto es lo entregado menos el costo."]}],
     comprobacion: [{"id": "mat-5b-oa6-v2-c1", "enunciado": "¿Cuánto es (15 + 9) : 3 · 4?", "alternativas": [{"id": "a", "texto": "2"}, {"id": "b", "texto": "27"}, {"id": "c", "texto": "32"}]}, {"id": "mat-5b-oa6-v2-c2", "enunciado": "Hay 5 cajas con 36 lápices cada una y se reparten en partes iguales entre 12 cursos. ¿Cuántos recibe cada curso?", "alternativas": [{"id": "a", "texto": "15"}, {"id": "b", "texto": "180"}, {"id": "c", "texto": "168"}]}, {"id": "mat-5b-oa6-v2-c3", "enunciado": "Una bicicleta cuesta $150.000. Se paga un pie de $30.000 y el resto en 8 cuotas iguales. ¿Cuánto vale cada cuota?", "alternativas": [{"id": "a", "texto": "18.750"}, {"id": "b", "texto": "15.000"}, {"id": "c", "texto": "22.500"}]}],
+  },
+  {
+    ...leccionBasicaS1("matematica", "mat-5b-oa12", "OA 12", "Adición y sustracción de números decimales", "Fracciones y decimales", "Matemática", "Sumar y restar números decimales empleando el valor posicional hasta la milésima."),
+    prioridad: "solo_nivel",
+    ejemplo: {"titulo": "Ejemplo clave · 6,2 - 3,745", "pasos": ["Escribe 6,2 como 6,200 y alinea las comas.", "Resta de derecha a izquierda haciendo los canjes: 6,200 - 3,745 = 2,455.", "Comprueba: 2,455 + 3,745 = 6,200."], "errorFrecuente": "Alinear los números por la derecha sin respetar la coma."},
+    diagnostico: {"id": "mat-5b-oa12-d1", "enunciado": "¿Cuánto es 2,4 + 1,35?", "alternativas": [{"id": "a", "texto": "1,59"}, {"id": "b", "texto": "3,75"}, {"id": "c", "texto": "3,39"}]},
+    practica: [{"id": "mat-5b-oa12-p1", "enunciado": "¿Cuánto es 4,786 + 2,45?", "alternativas": [{"id": "a", "texto": "7,236"}, {"id": "b", "texto": "5,031"}, {"id": "c", "texto": "6,136"}], "pistas": ["Completa 2,45 con un cero.", "Suma de derecha a izquierda y anota las reservas.", "La estimación es cercana a 7."]}, {"id": "mat-5b-oa12-p2", "enunciado": "¿Cuánto es 7 - 2,358?", "alternativas": [{"id": "a", "texto": "5,358"}, {"id": "b", "texto": "5,642"}, {"id": "c", "texto": "4,642"}], "pistas": ["Escribe 7 como 7,000.", "Haz los canjes a través de los ceros.", "Comprueba sumando la diferencia y el sustraendo."]}],
+    comprobacion: [{"id": "mat-5b-oa12-c1", "enunciado": "¿Cuánto es 0,875 + 3,6?", "alternativas": [{"id": "a", "texto": "0,911"}, {"id": "b", "texto": "3,875"}, {"id": "c", "texto": "4,475"}]}, {"id": "mat-5b-oa12-c2", "enunciado": "Una cinta mide 5,2 m y se cortan 1,875 m. ¿Cuánto queda?", "alternativas": [{"id": "a", "texto": "3,325 m"}, {"id": "b", "texto": "4,675 m"}, {"id": "c", "texto": "7,075 m"}]}, {"id": "mat-5b-oa12-c3", "enunciado": "¿Qué número falta en ▢ - 1,46 = 3,8?", "alternativas": [{"id": "a", "texto": "2,34"}, {"id": "b", "texto": "5,26"}, {"id": "c", "texto": "4,26"}]}],
   },
   leccionBasicaS1("lenguaje", "len-5b-oa4", "OA 4", "Análisis profundo de narraciones y lenguaje figurado", "Unidad 1 · La unión hace la fuerza", "Lenguaje y Comunicación", "Interpretar lenguaje figurado, costumbres y consecuencias en narraciones."),
   leccionBasicaS1("lenguaje", "len-5b-oa5", "OA 5", "Comprensión de poemas y figuras literarias", "Unidad 2 · Emociones que sanan", "Lenguaje y Comunicación", "Distinguir verso, estrofa, rima consonante/asonante, personificación y comparación."),

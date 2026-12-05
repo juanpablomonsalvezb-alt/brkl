@@ -82,6 +82,12 @@ const CLAVES_DETALLADAS: Record<string, ClaveEjercicioServidor> = {
   "mat-5b-oa6-v2-c1": { correcta: "c", explicacion: "24 : 3 = 8 y 8 · 4 = 32." },
   "mat-5b-oa6-v2-c2": { correcta: "a", explicacion: "5 · 36 = 180 y 180 : 12 = 15." },
   "mat-5b-oa6-v2-c3": { correcta: "b", explicacion: "150.000 − 30.000 = 120.000 y 120.000 : 8 = 15.000." },
+  "mat-5b-oa12-d1": { correcta: "b", explicacion: "2,40 + 1,35 = 3,75." },
+  "mat-5b-oa12-p1": { correcta: "a", explicacion: "4,786 + 2,450 = 7,236." },
+  "mat-5b-oa12-p2": { correcta: "c", explicacion: "7,000 - 2,358 = 4,642." },
+  "mat-5b-oa12-c1": { correcta: "c", explicacion: "0,875 + 3,600 = 4,475." },
+  "mat-5b-oa12-c2": { correcta: "a", explicacion: "5,200 - 1,875 = 3,325." },
+  "mat-5b-oa12-c3": { correcta: "b", explicacion: "Se suman la diferencia y el sustraendo: 3,80 + 1,46 = 5,26." },
 
   // Inglés OA 1
   "ing1-d1": { correcta: "a", explicacion: "Para caminar en inglés siempre se usa la expresión fija «on foot»." },
