@@ -596,7 +596,7 @@ function IlustracionAnotadaFigura({ spec }: { spec: Extract<FiguraLibroSpec, { t
 
 // 10000 en adelante se agrupa de tres en tres con espacio, como en el texto de las guías.
 const agrupar = (v: number, desde = 10000) =>
-  Math.abs(v) >= desde ? String(v).replace(/\B(?=(\d{3})+(?!\d))/g, "\u00a0") : String(v);
+  Math.abs(v) >= desde ? String(v).replace(/\B(?=(\d{3})+(?!\d))/g, "\u00a0") : String(v).replace(".", ",");
 
 // Evita que un número como 10 000 000 se corte entre dos líneas.
 const sinCorte = (t: string) => t.replace(/(\d) (?=\d{3}(?!\d))/g, "$1\u00a0");
