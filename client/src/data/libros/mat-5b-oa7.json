@@ -1,288 +1,727 @@
 {
-  "id": "mat-5b-oa7",
-  "oaId": "oa7",
-  "curso": "5.º Básico",
-  "asignatura": "Matemática",
-  "capituloEtiqueta": "Capítulo 8 · OA 7",
-  "fuenteMineduc": "Guía Didáctica del Docente MINEDUC 2026 · Matemática 5.º Básico · Tomo 1, Unidad 2, Capítulo 8 (págs. 148–153), OA 7.",
-  "paginas": [
+ "id": "mat-5b-oa7",
+ "oaId": "oa7",
+ "curso": "5.º Básico",
+ "asignatura": "Matemática",
+ "capituloEtiqueta": "Capítulo 5 · Fracciones propias, equivalentes y comparación",
+ "fuenteMineduc": "Currículum Mineduc, Matemática 5.º Básico, OA 7. Referencias: Texto del estudiante, Guía didáctica del docente y Casa del Saber Santillana.",
+ "paginas": [
+  {
+   "numero": 1,
+   "tituloCorto": "Qué dice una fracción",
+   "subtituloIndice": "Entero, partes iguales, numerador y denominador",
+   "textoVoz": "Comenzamos por leer una fracción propia: en cuántas partes iguales se divide el entero y cuántas de ellas se consideran.",
+   "bloques": [
     {
-      "numero": 1,
-      "tituloCorto": "El jarro de medio litro",
-      "subtituloIndice": "Puente previo y noción de fracción equivalente",
-      "textoVoz": "Capítulo 8. Fracciones equivalentes. Antes de empezar, recuerda: el denominador indica en cuántas partes iguales se divide un entero, el numerador indica cuántas partes tomamos, y una fracción propia es menor que un entero. Ahora imagina que viertes exactamente medio litro de jugo de naranja en un jarro medidor. Si el jarro está graduado en medios lees un medio litro; en cuartos lees dos cuartos; en sextos lees tres sextos. El jugo no cambió, solo cambió el tamaño de las marcas. Las fracciones que representan exactamente la misma cantidad se llaman fracciones equivalentes.",
-      "bloques": [
-        {
-          "tipo": "apertura",
-          "numeroCapitulo": "08",
-          "etiquetaUnidad": "Unidad 2 · Números y fracciones · OA 7",
-          "titulo": "Fracciones equivalentes"
-        },
-        {
-          "tipo": "bajada",
-          "texto": "En este capítulo descubrirás por qué distintas fracciones pueden representar exactamente la misma cantidad, cómo encontrarlas sin dibujar y cómo usarlas para comparar medidas con seguridad."
-        },
-        {
-          "tipo": "puente_doble",
-          "izquierdaTitulo": "Antes de empezar, recuerda",
-          "izquierdaItems": [
-            "**Denominador:** partes iguales en que se divide el entero.",
-            "**Numerador:** cuántas de esas partes consideramos.",
-            "**Fracción propia:** su numerador es menor que el denominador (vale menos que 1 entero)."
-          ],
-          "derechaTitulo": "Qué vas a lograr",
-          "derechaItems": [
-            "Reconocer familias de fracciones equivalentes en dibujos y rectas.",
-            "Amplificar y simplificar fracciones con rapidez y precisión.",
-            "Comparar fracciones propias de distinto denominador."
-          ]
-        },
-        {
-          "tipo": "parrafo",
-          "texto": "Imagina que sirves exactamente [[1/2]] litro de jugo de naranja en un jarro transparente. Si el jarro tiene una sola marca en la mitad, leerás sin dudar que hay [[1/2]] litro."
-        },
-        {
-          "tipo": "parrafo",
-          "texto": "Pero ¿qué ocurre si dibujamos más rayitas en el mismo recipiente sin agregar ni sacar ni una gota de jugo? Si lo dividimos en 4 partes iguales, el líquido llega exactamente a [[2/4]]. Si lo dividimos en 6 partes iguales, llega a [[3/6]]. Prueba cambiar la graduación en la figura y observa también qué pasa con los tercios y los quintos."
-        },
-        {
-          "tipo": "figura",
-          "figura": {
-            "tipo": "jarro_fraccion",
-            "rotulo": "Figura 1 · Jarro medidor con medio litro de jugo",
-            "pie": "Cambia las marcas del recipiente: la altura del jugo permanece fija en medio litro, pero la fracción cambia según en cuántas partes iguales se divide el litro completo.",
-            "numeradorFijo": 1,
-            "denominadorFijo": 2,
-            "unidadTexto": "L",
-            "liquidoTexto": "jugo",
-            "graduaciones": [
-              { "den": 2, "nombre": "Medios" },
-              { "den": 3, "nombre": "Tercios" },
-              { "den": 4, "nombre": "Cuartos" },
-              { "den": 5, "nombre": "Quintos" },
-              { "den": 6, "nombre": "Sextos" },
-              { "den": 8, "nombre": "Octavos" },
-              { "den": 12, "nombre": "Doceavos" }
-            ]
-          }
-        },
-        {
-          "tipo": "recuadro",
-          "titulo": "Idea clave",
-          "parrafos": [
-            "Dos o más fracciones son **equivalentes** cuando, aunque se escriban con numeradores y denominadores distintos, representan exactamente **la misma cantidad o la misma medida**."
-          ]
-        }
-      ]
+     "tipo": "apertura",
+     "numeroCapitulo": "05",
+     "etiquetaUnidad": "Unidad 2 · Números y fracciones · OA 7",
+     "titulo": "Fracciones propias, equivalentes y comparación"
     },
     {
-      "numero": 2,
-      "tituloCorto": "En la recta numérica",
-      "subtituloIndice": "Familias infinitas que ocupan el mismo punto",
-      "textoVoz": "De los dibujos a la recta numérica. Cuando ubicamos fracciones propias entre cero y uno en rectas paralelas divididas en medios, cuartos, sextos, octavos y doceavos, todas las fracciones equivalentes a un medio caen exactamente sobre la misma línea vertical. Existen infinitas fracciones equivalentes a cualquier fracción porque siempre podemos dividir cada tramo en partes más pequeñas.",
-      "bloques": [
-        {
-          "tipo": "subtitulo",
-          "texto": "De los dibujos a la recta numérica"
-        },
-        {
-          "tipo": "parrafo",
-          "texto": "Los jarros nos ayudan a ver las fracciones como volumen, pero en matemática también representamos las fracciones como **puntos en la recta numérica** entre 0 y 1. Cada unidad se divide en tantas partes iguales como indique el denominador."
-        },
-        {
-          "tipo": "parrafo",
-          "texto": "Si alineamos varias rectas del mismo largo con distintas divisiones, ocurre algo notable: todas las fracciones equivalentes quedan ubicadas exactamente una debajo de otra, marcando **el mismo punto**."
-        },
-        {
-          "tipo": "figura",
-          "figura": {
-            "tipo": "rectas_paralelas",
-            "rotulo": "Figura 2 · Rectas numéricas alineadas entre 0 y 1",
-            "pie": "Al bajar una línea vertical desde la fracción base, todos los puntos que caen sobre esa misma vertical representan el mismo número aunque tengan denominadores distintos.",
-            "familias": [
-              { "etiqueta": "Ver familia de 1/2", "numerador": 1, "denominador": 2, "rectas": [2, 4, 6, 8, 12] },
-              { "etiqueta": "Ver familia de 1/3", "numerador": 1, "denominador": 3, "rectas": [3, 6, 9, 12] }
-            ]
-          }
-        },
-        {
-          "tipo": "ecuacion",
-          "ariaLabel": "Un medio igual a dos cuartos, tres sextos, cuatro octavos, cinco décimos y seis doceavos",
-          "elementos": ["[[1/2]]", "=", "[[2/4]]", "=", "[[3/6]]", "=", "[[4/8]]", "=", "[[5/10]]", "=", "[[6/12]]", "= …"]
-        },
-        {
-          "tipo": "parrafo",
-          "texto": "¿Podríamos continuar esta familia sin volver a dibujar una recta? Sí: la siguiente fracción equivalente a [[1/2]] es [[7/14]], luego [[8/16]], o incluso [[50/100]]. Aunque en papel se vuelva imposible trazar cien rayitas, **numéricamente existen infinitas fracciones equivalentes** para cualquier fracción."
-        },
-        {
-          "tipo": "pausa_reflexiva",
-          "pregunta": "¿Existe una fracción equivalente a [[1/2]] que tenga denominador 9?",
-          "respuesta": "**No.** Para representar exactamente la mitad del entero, el denominador debe poder dividirse en dos mitades enteras (tiene que ser un número par). Como 9 es impar, la mitad cae entre [[4/9]] y [[5/9]]."
-        }
-      ]
+     "tipo": "bajada",
+     "texto": "Al terminar podrás representar fracciones propias, crear fracciones equivalentes, simplificarlas y decidir cuál de dos cantidades es mayor."
     },
     {
-      "numero": 3,
-      "tituloCorto": "Amplificar y simplificar",
-      "subtituloIndice": "El método rápido con arcos y ejemplos guiados",
-      "textoVoz": "El método rápido: amplificar y simplificar. Para encontrar una fracción equivalente sin dibujar, multiplicamos numerador y denominador por el mismo número mayor que uno; eso se llama amplificar. Si en cambio dividimos ambos por un mismo divisor común para escribirla con números más pequeños, eso se llama simplificar.",
-      "bloques": [
-        {
-          "tipo": "subtitulo",
-          "texto": "El método rápido: amplificar y simplificar"
-        },
-        {
-          "tipo": "parrafo",
-          "texto": "Mira con atención las parejas equivalentes de la recta numérica: para pasar de [[1/3]] a [[2/6]], multiplicamos arriba y abajo por **2**; para llegar a [[3/9]], multiplicamos ambos números por **3**. Cada parte del entero se subdividió en trozos más pequeños, pero la porción total siguió intacta."
-        },
-        {
-          "tipo": "figura",
-          "figura": {
-            "tipo": "arcos_fraccion",
-            "rotulo": "Figura 3 · Cómo actúan la amplificación y la simplificación",
-            "pie": "Lo que haces en el numerador debes repetirlo exactamente igual en el denominador: así las partes cambian de tamaño, pero la cantidad total se conserva.",
-            "paneles": [
-              {
-                "titulo": "AMPLIFICAR (× MISMO NÚMERO)",
-                "operacion": "× 3",
-                "color": "primario",
-                "origenN": 3,
-                "origenD": 4,
-                "destinoN": 9,
-                "destinoD": 12
-              },
-              {
-                "titulo": "SIMPLIFICAR (÷ MISMO DIVISOR)",
-                "operacion": "÷ 4",
-                "color": "naranja",
-                "origenN": 8,
-                "origenD": 12,
-                "destinoN": 2,
-                "destinoD": 3
-              }
-            ]
-          }
-        },
-        {
-          "tipo": "ejemplo",
-          "kicker": "Ejemplo 1 · Amplificar hasta un denominador pedido",
-          "enunciado": "Encuentra una fracción equivalente a [[3/4]] cuyo denominador sea 12.",
-          "pasos": [
-            "Identifica el factor observando los denominadores: como 4 × 3 = 12, debes amplificar por **3**.",
-            "Aplica la misma multiplicación al numerador para conservar el valor: 3 × 3 = 9.",
-            "Concluye que [[3/4]] y [[9/12]] representan la misma cantidad."
-          ]
-        },
-        {
-          "tipo": "ejemplo",
-          "kicker": "Ejemplo 2 · Simplificar hasta su forma irreductible",
-          "enunciado": "Simplifica [[8/12]] hasta que no se pueda reducir más.",
-          "pasos": [
-            "Busca el mayor número que divida exactamente a 8 y a 12. Ese divisor común es **4**.",
-            "Divide arriba y abajo por 4: 8 ÷ 4 = 2 y 12 ÷ 4 = 3.",
-            "Obtenemos [[2/3]], llamada fracción **irreductible** porque 2 y 3 ya no comparten divisores mayores que 1."
-          ]
-        },
-        {
-          "tipo": "pausa_reflexiva",
-          "pregunta": "Si amplificas [[2/5]] por 4, ¿qué fracción equivalente obtienes?",
-          "respuesta": "Multiplicamos ambos términos por 4: 2 × 4 = 8 y 5 × 4 = 20. La fracción equivalente es [[8/20]]."
-        }
-      ]
+     "tipo": "parrafo",
+     "texto": "En un huerto escolar, un cantero rectangular se separa en 8 sectores del mismo tamaño y en 3 de ellos se plantan frutillas. Para describir esa parte usamos la fracción [[3/8]]."
     },
     {
-      "numero": 4,
-      "tituloCorto": "Problema aplicado y trampa típica",
-      "subtituloIndice": "Comparar fracciones en contexto tipo Examen Libre",
-      "textoVoz": "Cómo usar equivalentes en un problema real. Camila recorrió dos tercios de una pista y Diego recorrió tres quintos de la misma pista. Como tienen denominadores distintos, amplificamos ambas hasta el denominador común quince: dos tercios equivale a diez quinceavos y tres quintos equivale a nueve quinceavos, por lo tanto Camila avanzó más. Recuerda evitar la trampa clásica: sumar el mismo número al numerador y al denominador cambia la fracción y no produce una equivalente.",
-      "bloques": [
-        {
-          "tipo": "subtitulo",
-          "texto": "Aplicarlo en un problema real: comparar fracciones"
-        },
-        {
-          "tipo": "parrafo",
-          "texto": "Cuando dos fracciones tienen el mismo denominador (como [[5/8]] y [[3/8]]), basta mirar el numerador porque todas las partes miden lo mismo. El verdadero desafío aparece cuando los denominadores son diferentes, una situación muy frecuente en los Exámenes Libres MINEDUC."
-        },
-        {
-          "tipo": "ejemplo",
-          "kicker": "Ejemplo 3 · Problema en contexto (estilo Examen Libre)",
-          "enunciado": "Camila recorrió [[2/3]] de una pista de atletismo y Diego recorrió [[3/5]] de la misma pista. ¿Quién avanzó una mayor distancia?",
-          "pasos": [
-            "**Verifica que el entero sea el mismo:** ambos corrieron en la misma pista, así que podemos comparar las fracciones directamente.",
-            "**Iguala denominadores:** un múltiplo común de 3 y 5 es **15**. Amplificamos [[2/3]] por 5 para obtener [[10/15]], y amplificamos [[3/5]] por 3 para obtener [[9/15]].",
-            "**Compara y responde completo:** como [[10/15]] > [[9/15]], Camila avanzó una mayor distancia que Diego."
-          ]
-        },
-        {
-          "tipo": "figura",
-          "figura": {
-            "tipo": "barras_comparacion",
-            "rotulo": "Figura 4 · La misma pista dividida en 15 tramos iguales",
-            "pie": "Al expresar ambos recorridos en quinceavos, comparamos tramos idénticos: Camila avanzó 10 tramos y Diego 9 tramos, es decir, Camila recorrió una mayor distancia.",
-            "totalPartes": 15,
-            "barras": [
-              { "etiqueta": "Camila: 2/3 = 10/15", "pintadas": 10, "color": "primario" },
-              { "etiqueta": "Diego: 3/5 = 9/15", "pintadas": 9, "color": "naranja" }
-            ]
-          }
-        },
-        {
-          "tipo": "alerta",
-          "titulo": "Cuidado con esta trampa frecuente",
-          "parrafos": [
-            "**Sumar el mismo número arriba y abajo NO produce una fracción equivalente.** Si a [[1/2]] le sumas 2 al numerador y 2 al denominador obtienes [[3/4]], que es bastante más que la mitad. Para mantener el mismo valor solo se puede **multiplicar o dividir** ambos términos por el mismo número distinto de cero."
-          ]
-        },
-        {
-          "tipo": "pausa_reflexiva",
-          "pregunta": "¿Son equivalentes [[4/6]] y [[6/9]] aunque 6 no sea múltiplo directo de 4?",
-          "respuesta": "**Sí son equivalentes.** Si simplificas [[4/6]] por 2 obtienes [[2/3]], y si simplificas [[6/9]] por 3 también obtienes [[2/3]]. Ambas pertenecen a la misma familia."
-        }
-      ]
+     "tipo": "parrafo",
+     "texto": "El número de abajo es el **denominador**: indica en cuántas partes iguales se divide el entero. El de arriba es el **numerador**: indica cuántas de esas partes consideramos."
     },
     {
-      "numero": 5,
-      "tituloCorto": "Síntesis del capítulo",
-      "subtituloIndice": "Cuatro ideas centrales y tabla de referencia rápida",
-      "textoVoz": "Síntesis del capítulo 8. Cuatro ideas centrales: primero, dos fracciones son equivalentes cuando representan la misma cantidad o el mismo punto en la recta numérica. Segundo, cada fracción tiene infinitas equivalentes. Tercero, solo se obtienen multiplicando o dividiendo numerador y denominador por un mismo número distinto de cero, nunca sumando. Cuarto, las equivalentes permiten igualar denominadores para comparar fracciones propias con seguridad.",
-      "bloques": [
-        {
-          "tipo": "subtitulo",
-          "texto": "Síntesis del capítulo"
-        },
-        {
-          "tipo": "parrafo",
-          "texto": "Antes de cerrar tu lectura teórica, repasa las cuatro ideas esenciales que resumen todo el capítulo y conserva a mano la tabla de familias más usadas:"
-        },
-        {
-          "tipo": "lista_numerada",
-          "items": [
-            "**Misma medida, distinta escritura:** [[1/2]], [[2/4]] y [[3/6]] ocupan exactamente el mismo lugar en la recta numérica.",
-            "**Familias infinitas:** siempre es posible dividir el entero en partes más pequeñas y construir nuevas equivalentes.",
-            "**Solo multiplicar o dividir:** amplificar (×) y simplificar (÷) por el mismo número conservan el valor; sumar arriba y abajo lo altera.",
-            "**Puente para comparar:** igualar denominadores convierte cualquier comparación difícil en una comparación directa de numeradores."
-          ]
-        },
-        {
-          "tipo": "subtitulo_h3",
-          "texto": "Tabla rápida de familias frecuentes"
-        },
-        {
-          "tipo": "tabla",
-          "columnas": ["Fracción base", "Equivalentes más usadas", "Pista visual"],
-          "filas": [
-            ["[[1/2]]", "[[2/4]], [[3/6]], [[4/8]], [[5/10]], [[6/12]]", "El denominador es el doble del numerador."],
-            ["[[1/3]]", "[[2/6]], [[3/9]], [[4/12]]", "El denominador es el triple del numerador."],
-            ["[[1/4]]", "[[2/8]], [[3/12]], [[4/16]]", "Equivale a la mitad de un medio."],
-            ["[[3/4]]", "[[6/8]], [[9/12]], [[12/16]]", "Falta exactamente un cuarto para el entero."]
-          ]
-        },
-        {
-          "tipo": "fuente",
-          "texto": "Fuente curricular de referencia: Guía Didáctica del Docente MINEDUC 2026 · Matemática 5.º Básico · Tomo 1, Unidad 2, Capítulo 8 (págs. 148–153), OA 7."
-        }
+     "tipo": "figura",
+     "figura": {
+      "tipo": "barras_comparacion",
+      "rotulo": "El cantero en octavos",
+      "pie": "3 de 8 partes iguales están plantadas.",
+      "totalPartes": 8,
+      "barras": [
+       {
+        "etiqueta": "Frutillas: [[3/8]]",
+        "pintadas": 3,
+        "color": "primario"
+       },
+       {
+        "etiqueta": "Sin frutillas: [[5/8]]",
+        "pintadas": 5,
+        "color": "naranja"
+       }
       ]
+     }
+    },
+    {
+     "tipo": "recuadro",
+     "titulo": "Fracción propia",
+     "parrafos": [
+      "Es la que tiene el numerador menor que el denominador. Representa menos que un entero: [[3/8]], [[4/5]], [[9/10]].",
+      "Una **fracción unitaria** tiene numerador 1, como [[1/6]]."
+     ]
+    },
+    {
+     "tipo": "alerta",
+     "titulo": "Error frecuente: partes desiguales",
+     "parrafos": [
+      "Si un dibujo tiene 4 trozos de distinto tamaño, un trozo no es [[1/4]]. Antes de contar, comprueba que las partes sean iguales."
+     ]
     }
-  ]
+   ]
+  },
+  {
+   "numero": 2,
+   "tituloCorto": "Representaciones",
+   "subtituloIndice": "Región, conjunto, recta, palabras y símbolo",
+   "textoVoz": "Una misma fracción puede mostrarse en una figura, en un grupo de objetos, en la recta numérica o con palabras.",
+   "bloques": [
+    {
+     "tipo": "subtitulo",
+     "texto": "Una fracción, varias formas"
+    },
+    {
+     "tipo": "tabla",
+     "columnas": [
+      "Forma",
+      "Cómo se ve [[3/5]]",
+      "Qué es el entero"
+     ],
+     "filas": [
+      [
+       "Región",
+       "3 de 5 franjas iguales pintadas",
+       "La figura completa"
+      ],
+      [
+       "Conjunto",
+       "3 de 5 fichas son azules",
+       "El grupo de fichas"
+      ],
+      [
+       "Recta",
+       "El tercer punto al dividir de 0 a 1 en 5 tramos",
+       "El tramo de 0 a 1"
+      ],
+      [
+       "Palabras",
+       "Tres quintos",
+       "El mismo entero del contexto"
+      ],
+      [
+       "Símbolo",
+       "[[3/5]]",
+       "El mismo entero del contexto"
+      ]
+     ]
+    },
+    {
+     "tipo": "ejemplo",
+     "kicker": "Ejemplo · Fracción de un conjunto",
+     "enunciado": "En un estuche hay 12 lápices y 7 son de color. ¿Qué fracción son lápices de color y qué fracción no?",
+     "pasos": [
+      "El entero es el estuche: 12 lápices, ese es el denominador.",
+      "De color: [[7/12]].",
+      "Los demás son 12 − 7 = 5, es decir [[5/12]]."
+     ]
+    },
+    {
+     "tipo": "alerta",
+     "titulo": "Error frecuente: comparar una parte con la otra",
+     "parrafos": [
+      "En el estuche, [[7/5]] compara lápices de color con los otros. La pregunta pide la parte del **total**, por eso el denominador es 12."
+     ]
+    },
+    {
+     "tipo": "subtitulo",
+     "texto": "En la recta numérica"
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "Divide el tramo entre 0 y 1 en tantos **tramos iguales** como indique el denominador. Desde 0 avanza tantos tramos como indique el numerador."
+    },
+    {
+     "tipo": "figura",
+     "figura": {
+      "tipo": "recta_numerica",
+      "rotulo": "Ubicar 5/6",
+      "pie": "El tramo se divide en seis partes y se avanzan cinco.",
+      "min": 0,
+      "max": 1,
+      "paso": 0.16666666666666666,
+      "puntos": [
+       {
+        "valor": 0.8333333333333334,
+        "etiqueta": "5/6",
+        "color": "naranja"
+       }
+      ]
+     }
+    },
+    {
+     "tipo": "alerta",
+     "titulo": "Error frecuente: contar rayas",
+     "parrafos": [
+      "Entre 0 y 1 hay 7 rayas pero solo 6 tramos. Se cuentan tramos, no rayas."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 3,
+   "tituloCorto": "Fracciones equivalentes",
+   "subtituloIndice": "Distinta escritura, misma cantidad",
+   "textoVoz": "Dos fracciones son equivalentes cuando representan la misma parte de enteros del mismo tamaño.",
+   "bloques": [
+    {
+     "tipo": "subtitulo",
+     "texto": "La misma cantidad con otros nombres"
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "Pinta [[2/3]] de una cinta. Ahora corta cada tercio por la mitad: la parte pintada no cambia, pero se lee [[4/6]]. Si cortas cada tercio en 4, se lee [[8/12]]."
+    },
+    {
+     "tipo": "figura",
+     "figura": {
+      "tipo": "barras_comparacion",
+      "rotulo": "Tres nombres para una cantidad",
+      "pie": "Las tres barras tienen la misma zona pintada.",
+      "totalPartes": 12,
+      "barras": [
+       {
+        "etiqueta": "[[2/3]]",
+        "pintadas": 8,
+        "color": "primario"
+       },
+       {
+        "etiqueta": "[[4/6]]",
+        "pintadas": 8,
+        "color": "naranja"
+       },
+       {
+        "etiqueta": "[[8/12]]",
+        "pintadas": 8,
+        "color": "primario"
+       }
+      ]
+     }
+    },
+    {
+     "tipo": "recuadro",
+     "titulo": "Fracciones equivalentes",
+     "parrafos": [
+      "Representan la misma cantidad y ocupan el mismo punto en la recta numérica.",
+      "[[2/3]] = [[4/6]] = [[8/12]]"
+     ]
+    },
+    {
+     "tipo": "figura",
+     "figura": {
+      "tipo": "recta_numerica",
+      "rotulo": "Un solo punto",
+      "pie": "2/3, 4/6 y 8/12 caen en el mismo lugar.",
+      "min": 0,
+      "max": 1,
+      "paso": 0.08333333333333333,
+      "puntos": [
+       {
+        "valor": 0.6666666666666666,
+        "etiqueta": "2/3 = 8/12",
+        "color": "naranja"
+       }
+      ]
+     }
+    },
+    {
+     "tipo": "pausa_reflexiva",
+     "pregunta": "¿La mitad de una pizza pequeña es equivalente a la mitad de una pizza familiar?",
+     "respuesta": "Como fracción ambas se escriben [[1/2]], pero no son la misma cantidad porque los enteros son distintos. Para comparar cantidades, los enteros deben ser iguales."
+    }
+   ]
+  },
+  {
+   "numero": 4,
+   "tituloCorto": "Amplificar",
+   "subtituloIndice": "Multiplicar numerador y denominador por el mismo número",
+   "textoVoz": "Amplificar es multiplicar numerador y denominador por un mismo número. Aparecen más partes, cada una más pequeña.",
+   "bloques": [
+    {
+     "tipo": "subtitulo",
+     "texto": "Más partes, más pequeñas"
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "Para **amplificar**, elige un natural mayor que 1 y úsalo como factor arriba y abajo. La nueva fracción vale lo mismo que la original."
+    },
+    {
+     "tipo": "figura",
+     "figura": {
+      "tipo": "arcos_fraccion",
+      "rotulo": "Amplificar 3/4",
+      "pie": "Arriba y abajo se multiplica por 5.",
+      "paneles": [
+       {
+        "titulo": "Amplificar por 5",
+        "operacion": "× 5",
+        "color": "primario",
+        "origenN": 3,
+        "origenD": 4,
+        "destinoN": 15,
+        "destinoD": 20
+       }
+      ]
+     }
+    },
+    {
+     "tipo": "ejemplo",
+     "kicker": "Ejemplo · Familia de equivalentes",
+     "enunciado": "Escribe tres fracciones equivalentes a [[2/7]].",
+     "pasos": [
+      "Por 2: [[4/14]].",
+      "Por 3: [[6/21]].",
+      "Por 5: [[10/35]]."
+     ]
+    },
+    {
+     "tipo": "ejemplo",
+     "kicker": "Ejemplo · Término que falta",
+     "enunciado": "Completa [[5/9]] = [[▢/36]].",
+     "pasos": [
+      "Mira los denominadores: 9 · 4 = 36, el factor es 4.",
+      "Aplica el mismo factor arriba: 5 · 4 = 20.",
+      "Resultado: [[5/9]] = [[20/36]]."
+     ]
+    },
+    {
+     "tipo": "ejemplo",
+     "kicker": "Ejemplo · Falta el denominador",
+     "enunciado": "Completa [[4/5]] = [[28/▢]].",
+     "pasos": [
+      "Los numeradores: 4 · 7 = 28.",
+      "Denominador: 5 · 7 = 35."
+     ]
+    },
+    {
+     "tipo": "alerta",
+     "titulo": "Error frecuente: sumar en lugar de multiplicar",
+     "parrafos": [
+      "Sumar 3 arriba y abajo en [[1/2]] da [[4/5]], que es otra cantidad. La equivalencia se conserva al **multiplicar o dividir**, no al sumar."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 5,
+   "tituloCorto": "Simplificar",
+   "subtituloIndice": "Divisores comunes y fracción irreductible",
+   "textoVoz": "Simplificar es dividir numerador y denominador por un divisor común, hasta que ya no se pueda.",
+   "bloques": [
+    {
+     "tipo": "subtitulo",
+     "texto": "Menos partes, más grandes"
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "Para **simplificar**, busca un número mayor que 1 que sea divisor de los dos términos y divide ambos por él."
+    },
+    {
+     "tipo": "figura",
+     "figura": {
+      "tipo": "arcos_fraccion",
+      "rotulo": "Simplificar 18/24",
+      "pie": "Arriba y abajo se divide por 6.",
+      "paneles": [
+       {
+        "titulo": "Simplificar por 6",
+        "operacion": "÷ 6",
+        "color": "naranja",
+        "origenN": 18,
+        "origenD": 24,
+        "destinoN": 3,
+        "destinoD": 4
+       }
+      ]
+     }
+    },
+    {
+     "tipo": "recuadro",
+     "titulo": "Fracción irreductible",
+     "parrafos": [
+      "Es la que ya no se puede simplificar: ningún número mayor que 1 divide a la vez al numerador y al denominador. [[3/4]] es irreductible."
+     ]
+    },
+    {
+     "tipo": "tabla",
+     "columnas": [
+      "Divisor",
+      "Pista rápida"
+     ],
+     "filas": [
+      [
+       "2",
+       "El número termina en 0, 2, 4, 6 u 8"
+      ],
+      [
+       "3",
+       "La suma de sus dígitos está en la tabla del 3"
+      ],
+      [
+       "5",
+       "Termina en 0 o 5"
+      ],
+      [
+       "10",
+       "Termina en 0"
+      ]
+     ]
+    },
+    {
+     "tipo": "ejemplo",
+     "kicker": "Ejemplo · Por pasos o de una vez",
+     "enunciado": "Simplifica [[36/60]] hasta la fracción irreductible.",
+     "pasos": [
+      "Por pasos: ÷ 2 da [[18/30]], ÷ 2 da [[9/15]], ÷ 3 da [[3/5]].",
+      "De una vez: el mayor divisor común es 12. 36 : 12 = 3 y 60 : 12 = 5.",
+      "Los dos caminos llegan a [[3/5]]."
+     ]
+    },
+    {
+     "tipo": "alerta",
+     "titulo": "Error frecuente: detenerse antes",
+     "parrafos": [
+      "[[18/30]] es equivalente a [[36/60]], pero no es irreductible. Revisa siempre si queda otro divisor común."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 6,
+   "tituloCorto": "¿Son equivalentes?",
+   "subtituloIndice": "Tres maneras de comprobarlo",
+   "textoVoz": "Para decidir si dos fracciones son equivalentes puedes amplificar, simplificar o multiplicar en cruz.",
+   "bloques": [
+    {
+     "tipo": "subtitulo",
+     "texto": "Comprobar sin dibujar"
+    },
+    {
+     "tipo": "tabla",
+     "columnas": [
+      "Método",
+      "Cómo se usa",
+      "Ejemplo con [[6/8]] y [[9/12]]"
+     ],
+     "filas": [
+      [
+       "Llevar a la irreductible",
+       "Simplifica ambas y compara",
+       "Las dos dan [[3/4]]"
+      ],
+      [
+       "Igualar denominadores",
+       "Amplifica hasta un denominador común",
+       "[[18/24]] y [[18/24]]"
+      ],
+      [
+       "Productos cruzados",
+       "Multiplica cada numerador por el otro denominador",
+       "6 · 12 = 72 y 9 · 8 = 72"
+      ]
+     ]
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "Si los resultados coinciden, las fracciones son equivalentes. Los productos cruzados sirven para verificar, pero conviene entender por qué: equivalen a escribir ambas fracciones con denominador 8 · 12."
+    },
+    {
+     "tipo": "ejemplo",
+     "kicker": "Ejemplo · Corregir una afirmación",
+     "enunciado": "Benja dice que [[4/6]] y [[6/9]] no pueden ser equivalentes porque 9 no está en la tabla del 6. ¿Tiene razón?",
+     "pasos": [
+      "Simplifica [[4/6]] por 2: [[2/3]].",
+      "Simplifica [[6/9]] por 3: [[2/3]].",
+      "No tiene razón: son equivalentes, aunque no se pase de una a otra con un factor natural."
+     ]
+    },
+    {
+     "tipo": "ejemplo",
+     "kicker": "Ejemplo · Descartar la intrusa",
+     "enunciado": "¿Cuál no es equivalente a [[3/5]]: [[9/15]], [[12/20]] o [[13/15]]?",
+     "pasos": [
+      "[[9/15]] es [[3/5]] amplificada por 3.",
+      "[[12/20]] es [[3/5]] amplificada por 4.",
+      "[[13/15]] resulta de sumar 10 arriba y abajo: es la intrusa."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 7,
+   "tituloCorto": "Comparar",
+   "subtituloIndice": "Igual denominador, igual numerador y referencia en 1/2",
+   "textoVoz": "Antes de calcular, mira los números: a veces la comparación sale de inmediato.",
+   "bloques": [
+    {
+     "tipo": "subtitulo",
+     "texto": "Casos directos"
+    },
+    {
+     "tipo": "tabla",
+     "columnas": [
+      "Caso",
+      "Regla",
+      "Ejemplo"
+     ],
+     "filas": [
+      [
+       "Igual denominador",
+       "Es mayor la de mayor numerador",
+       "[[7/9]] > [[4/9]]"
+      ],
+      [
+       "Igual numerador",
+       "Es mayor la de menor denominador, porque sus partes son más grandes",
+       "[[3/5]] > [[3/8]]"
+      ],
+      [
+       "Referencia [[1/2]]",
+       "Ve si cada una está bajo o sobre la mitad",
+       "[[3/7]] < [[1/2]] < [[5/8]]"
+      ],
+      [
+       "Falta poco para 1",
+       "Es mayor la que le falta menos",
+       "[[8/9]] > [[6/7]]"
+      ]
+     ]
+    },
+    {
+     "tipo": "figura",
+     "figura": {
+      "tipo": "barras_comparacion",
+      "rotulo": "Mismo denominador",
+      "pie": "Con partes iguales basta contarlas.",
+      "totalPartes": 10,
+      "barras": [
+       {
+        "etiqueta": "[[7/10]]",
+        "pintadas": 7,
+        "color": "primario"
+       },
+       {
+        "etiqueta": "[[4/10]]",
+        "pintadas": 4,
+        "color": "naranja"
+       }
+      ]
+     }
+    },
+    {
+     "tipo": "alerta",
+     "titulo": "Error frecuente: denominador grande, fracción grande",
+     "parrafos": [
+      "[[1/10]] es menor que [[1/4]]. Dividir en más partes hace cada parte más pequeña."
+     ]
+    },
+    {
+     "tipo": "ejemplo",
+     "kicker": "Ejemplo · Usar la mitad",
+     "enunciado": "Compara [[5/12]] y [[4/7]] sin buscar denominador común.",
+     "pasos": [
+      "La mitad de 12 es 6, así que [[5/12]] está bajo [[1/2]].",
+      "La mitad de 7 es 3 y medio, así que [[4/7]] está sobre [[1/2]].",
+      "Entonces [[5/12]] < [[4/7]]."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 8,
+   "tituloCorto": "Denominador común",
+   "subtituloIndice": "Comparar y ordenar fracciones distintas",
+   "textoVoz": "Cuando los atajos no alcanzan, amplificamos para que todas las fracciones tengan el mismo denominador.",
+   "bloques": [
+    {
+     "tipo": "subtitulo",
+     "texto": "Hablar en las mismas partes"
+    },
+    {
+     "tipo": "lista_numerada",
+     "items": [
+      "Busca un múltiplo común de los denominadores, idealmente el menor.",
+      "Amplifica cada fracción hasta ese denominador.",
+      "Compara los numeradores.",
+      "Responde usando las fracciones originales."
+     ]
+    },
+    {
+     "tipo": "ejemplo",
+     "kicker": "Ejemplo · Dos fracciones",
+     "enunciado": "Compara [[5/6]] y [[7/9]].",
+     "pasos": [
+      "Múltiplos de 9: 9, 18. El 18 también es múltiplo de 6.",
+      "[[5/6]] = [[15/18]] y [[7/9]] = [[14/18]].",
+      "Como 15 > 14, resulta [[5/6]] > [[7/9]]."
+     ]
+    },
+    {
+     "tipo": "ejemplo",
+     "kicker": "Ejemplo · Ordenar tres",
+     "enunciado": "Ordena de menor a mayor [[2/3]], [[3/5]] y [[7/10]].",
+     "pasos": [
+      "Denominador común: 30.",
+      "[[2/3]] = [[20/30]], [[3/5]] = [[18/30]], [[7/10]] = [[21/30]].",
+      "Orden: [[3/5]] < [[2/3]] < [[7/10]]."
+     ]
+    },
+    {
+     "tipo": "figura",
+     "figura": {
+      "tipo": "recta_numerica",
+      "rotulo": "Verificación en la recta",
+      "pie": "Más a la derecha significa mayor.",
+      "min": 0,
+      "max": 1,
+      "paso": 0.1,
+      "puntos": [
+       {
+        "valor": 0.6,
+        "etiqueta": "3/5",
+        "color": "primario"
+       },
+       {
+        "valor": 0.7,
+        "etiqueta": "7/10",
+        "color": "naranja"
+       }
+      ]
+     }
+    },
+    {
+     "tipo": "alerta",
+     "titulo": "Error frecuente: amplificar solo el denominador",
+     "parrafos": [
+      "Pasar de [[5/6]] a [[5/18]] cambia la cantidad. El mismo factor va arriba y abajo."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 9,
+   "tituloCorto": "Problemas resueltos",
+   "subtituloIndice": "Elegir la estrategia según la pregunta",
+   "textoVoz": "Tres situaciones muestran cómo pasar de la historia a las fracciones y volver a responder.",
+   "bloques": [
+    {
+     "tipo": "subtitulo",
+     "texto": "De la situación a la fracción"
+    },
+    {
+     "tipo": "ejemplo",
+     "kicker": "Problema 1 · ¿Quién avanzó más?",
+     "enunciado": "Dos ciclistas hacen el mismo circuito. Rocío lleva [[3/4]] y Tomás [[7/10]]. ¿Quién va más adelante?",
+     "pasos": [
+      "Mismo circuito: los enteros son iguales.",
+      "Denominador común 20: [[15/20]] y [[14/20]].",
+      "Rocío va más adelante."
+     ]
+    },
+    {
+     "tipo": "ejemplo",
+     "kicker": "Problema 2 · Simplificar para informar",
+     "enunciado": "De 45 árboles plantados, 30 son nativos. Expresa esa parte como fracción irreductible.",
+     "pasos": [
+      "Fracción: [[30/45]].",
+      "El mayor divisor común es 15.",
+      "[[2/3]] de los árboles son nativos."
+     ]
+    },
+    {
+     "tipo": "ejemplo",
+     "kicker": "Problema 3 · Una fracción entre dos",
+     "enunciado": "Encuentra una fracción mayor que [[2/5]] y menor que [[3/5]].",
+     "pasos": [
+      "Entre 2 y 3 quintos no hay otro numerador entero: amplifica por 2.",
+      "Queda entre [[4/10]] y [[6/10]].",
+      "Sirve [[5/10]], que equivale a [[1/2]]."
+     ]
+    },
+    {
+     "tipo": "ejemplo",
+     "kicker": "Problema 4 · Condiciones",
+     "enunciado": "Busca una fracción equivalente a [[4/10]] cuyo denominador sea 25.",
+     "pasos": [
+      "No hay un natural que lleve 10 a 25: primero simplifica a [[2/5]].",
+      "Ahora 5 · 5 = 25, entonces 2 · 5 = 10.",
+      "Respuesta: [[10/25]]."
+     ]
+    }
+   ]
+  },
+  {
+   "numero": 10,
+   "tituloCorto": "Síntesis",
+   "subtituloIndice": "Estrategias, errores y lista de dominio",
+   "textoVoz": "Cerramos con un resumen de estrategias y una lista para saber si ya dominas el objetivo.",
+   "bloques": [
+    {
+     "tipo": "subtitulo",
+     "texto": "Qué usar en cada caso"
+    },
+    {
+     "tipo": "figura",
+     "figura": {
+      "tipo": "esquema_conceptos",
+      "rotulo": "Mapa del objetivo",
+      "pie": "Cada pregunta tiene su herramienta.",
+      "nodos": [
+       {
+        "titulo": "Representar",
+        "detalle": "Partes iguales y un entero claro"
+       },
+       {
+        "titulo": "Equivalencia",
+        "detalle": "Multiplicar o dividir arriba y abajo"
+       },
+       {
+        "titulo": "Irreductible",
+        "detalle": "Dividir hasta agotar divisores comunes"
+       },
+       {
+        "titulo": "Comparar",
+        "detalle": "Atajo si lo hay; si no, denominador común"
+       }
+      ]
+     }
+    },
+    {
+     "tipo": "recuadro",
+     "titulo": "Antes de responder",
+     "parrafos": [
+      "¿Las partes son iguales y el entero es el mismo?",
+      "¿Apliqué el mismo número arriba y abajo?",
+      "¿Me piden la fracción irreductible?",
+      "¿El resultado tiene sentido en la recta?"
+     ]
+    },
+    {
+     "tipo": "recuadro",
+     "titulo": "Ya domino el objetivo si puedo",
+     "parrafos": [
+      "Representar fracciones propias en figuras, conjuntos y recta numérica.",
+      "Amplificar, simplificar y reconocer equivalentes.",
+      "Comparar y ordenar fracciones con igual y distinto denominador.",
+      "Explicar por qué una respuesta equivocada lo está."
+     ]
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "Ahora pasa a **2. Practicar** para aplicar estas estrategias."
+    },
+    {
+     "tipo": "fuente",
+     "texto": "Elaboración propia para el OA 7. Referencias de alcance: Santillana, Casa del Saber Matemática 5.º, Unidad 3, Módulo 1; Mineduc, Texto del estudiante y Guía didáctica del docente Matemática 5.º Básico; temario de exámenes libres."
+    }
+   ]
+  }
+ ]
 }
