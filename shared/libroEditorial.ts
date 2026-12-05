@@ -68,6 +68,7 @@ export const figuraRectaNumericaSchema = z.object({
     valor: z.number(),
     etiqueta: z.string().trim().min(1),
     color: z.enum(["primario", "naranja"]).default("primario"),
+    arriba: z.boolean().optional(), // sube el rótulo cuando el punto vecino queda muy cerca
   })).min(1).max(6),
   salto: z.object({
     desde: z.number(),

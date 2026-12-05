@@ -50,6 +50,14 @@ for (const n of [1, 3, 4, 6]) {
     }
   }
 
+  if (n === 4) {
+    const ciclo = figuras.find((f) => f.rotulo.startsWith("Figura 3.2 "));
+    assert.ok(ciclo?.tipo === "flujo_pasos");
+    // Cada operación por separado: aún no se enseña la prioridad de operaciones.
+    assert.deepEqual(ciclo.pasos.map((p) => igualdades(p.expresion)), [2, 2, 2, 1]);
+    assert.equal(ciclo.pasos.at(-1)!.expresion, "(6 × 124) + 5 = 749");
+  }
+
   const areas = figuras.flatMap((f) => (f.tipo === "modelo_area" ? [`${f.columnas.reduce((a, b) => a + b)}x${f.filas.reduce((a, b) => a + b)}`] : []));
   if (n === 3) assert.deepEqual(areas, ["23x14", "47x36", "38x26"], "Los modelos de área deben ser los productos de cada página");
 }

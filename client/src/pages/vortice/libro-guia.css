@@ -522,7 +522,7 @@
   background: var(--vx-primary-soft);
   border: 1.5px solid var(--vx-primary);
   border-radius: 8px;
-  color: #0e1a3a;
+  color: var(--vx-ink);
   padding: 6px 2px;
   vertical-align: middle;
 }
@@ -585,7 +585,7 @@
 .vx-fig-flujo li:last-child {
   background: var(--vx-primary-soft);
   border: 1.5px solid var(--vx-primary);
-  color: #0e1a3a;
+  color: var(--vx-ink);
 }
 
 .vx-fig-flujo-etiqueta {
@@ -605,7 +605,7 @@
 
 .vx-fig-flujo-expresion mark {
   background: var(--vx-naranja-soft);
-  color: #8c3a06;
+  color: var(--vx-naranja-text);
   border-bottom: 2.5px solid var(--vx-naranja);
   border-radius: 4px;
   padding: 0 3px;

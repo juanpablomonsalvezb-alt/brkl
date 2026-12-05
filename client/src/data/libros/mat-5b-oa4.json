@@ -172,22 +172,22 @@
             "pasos": [
               {
                 "etiqueta": "Centenas",
-                "expresion": "7 - 1 × 6 = 1",
+                "expresion": "1 × 6 = 6 · 7 - 6 = 1",
                 "detalle": "6 cabe 1 vez en 7. Sobra 1 centena y se baja el 4: son 14 decenas."
               },
               {
                 "etiqueta": "Decenas",
-                "expresion": "14 - 2 × 6 = 2",
+                "expresion": "2 × 6 = 12 · 14 - 12 = 2",
                 "detalle": "6 cabe 2 veces en 14. Sobran 2 decenas y se baja el 9: son 29 unidades."
               },
               {
                 "etiqueta": "Unidades",
-                "expresion": "29 - 4 × 6 = 5",
+                "expresion": "4 × 6 = 24 · 29 - 24 = 5",
                 "detalle": "6 cabe 4 veces en 29. El resto final es 5, menor que 6."
               },
               {
                 "etiqueta": "Comprobación",
-                "expresion": "6 × 124 + 5 = 749",
+                "expresion": "(6 × 124) + 5 = 749",
                 "detalle": "Cociente 124 y resto 5."
               }
             ]
@@ -418,8 +418,9 @@
               },
               {
                 "valor": 343,
-                "etiqueta": "49",
-                "color": "primario"
+                "etiqueta": "cociente 49",
+                "color": "primario",
+                "arriba": true
               }
             ],
             "salto": {

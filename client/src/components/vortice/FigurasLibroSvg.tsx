@@ -332,7 +332,7 @@ function RectaNumericaSvg({ spec }: { spec: Extract<FiguraLibroSpec, { tipo: "re
       <div className="vx-libro-figura-head">
         <span className="vx-libro-figura-rotulo">{spec.rotulo}</span>
       </div>
-      <svg viewBox="0 0 560 110" className={`w-full h-auto${holgada ? " vx-fig-recta" : ""}`} role="img" aria-label={spec.rotulo}>
+      <svg viewBox="0 0 560 110" className={`vx-fig-svg-recta w-full h-auto${holgada ? " vx-fig-recta" : ""}`} role="img" aria-label={spec.rotulo}>
         <line x1={x0} y1={68} x2={x0 + ancho} y2={68} stroke="var(--vx-ink)" strokeWidth="2" />
         {ticks.map((v) => {
           const x = mapX(v);
@@ -370,7 +370,7 @@ function RectaNumericaSvg({ spec }: { spec: Extract<FiguraLibroSpec, { tipo: "re
           return (
             <g key={`${p.valor}-${p.etiqueta}`}>
               <circle cx={x} cy={68} r="6" fill={color} />
-              <text x={x} y={50} textAnchor="middle" fontSize="12.5" fontWeight="700" fill={color}>{p.etiqueta}</text>
+              <text x={x} y={p.arriba ? 32 : 50} textAnchor="middle" fontSize="12.5" fontWeight="700" fill={color} paintOrder="stroke" stroke="var(--vx-card)" strokeWidth={4} strokeLinejoin="round">{p.etiqueta}</text>
             </g>
           );
         })}
@@ -450,7 +450,7 @@ function EsquemaConceptosSvg({ spec }: { spec: Extract<FiguraLibroSpec, { tipo: 
       <div className="vx-libro-figura-head">
         <span className="vx-libro-figura-rotulo">{spec.rotulo}</span>
       </div>
-      <div className="grid gap-3" style={{ gridTemplateColumns: `repeat(auto-fit, minmax(min(${n === 4 ? 200 : 150}px, 100%), 1fr))` }}>
+      <div className="grid gap-3" style={{ gridTemplateColumns: `repeat(auto-fit, minmax(min(${n === 4 ? 260 : 150}px, 100%), 1fr))` }}>
         {spec.nodos.map((nodo, idx) => (
           <div
             key={nodo.titulo}
