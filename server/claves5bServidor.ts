@@ -94,6 +94,12 @@ const CLAVES_DETALLADAS: Record<string, ClaveEjercicioServidor> = {
   "mat-5b-oa14-c1": { correcta: "a", explicacion: "Se resta 6,5: 70,5 - 6,5 = 64." },
   "mat-5b-oa14-c2": { correcta: "b", explicacion: "x · 4 + 3 da 7, 11 y 15." },
   "mat-5b-oa14-c3": { correcta: "c", explicacion: "(87 - 6) : 9 = 9 saltos, posición 10." },
+  "mat-5b-oa15-d1": { correcta: "b", explicacion: "21 - 8 = 13." },
+  "mat-5b-oa15-p1": { correcta: "c", explicacion: "60 + 35 = 95." },
+  "mat-5b-oa15-p2": { correcta: "a", explicacion: "x < 4." },
+  "mat-5b-oa15-c1": { correcta: "c", explicacion: "150 - 85 = 65." },
+  "mat-5b-oa15-c2": { correcta: "a", explicacion: "Lo que tenía más 450 es 1.200." },
+  "mat-5b-oa15-c3": { correcta: "b", explicacion: "x > 8, el primero es 9." },
 
   // Inglés OA 1
   "ing1-d1": { correcta: "a", explicacion: "Para caminar en inglés siempre se usa la expresión fija «on foot»." },
