@@ -500,6 +500,132 @@
   -webkit-hyphens: auto;
 }
 
+/* Modelo de área y flujo de pasos (HTML: el texto no se encoge en móvil) */
+.vx-fig-area {
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: separate;
+  border-spacing: 4px;
+  text-align: center;
+  color: var(--vx-ink);
+}
+
+.vx-fig-area th {
+  font-family: var(--vx-mono);
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--vx-primary);
+  padding: 4px 2px;
+}
+
+.vx-fig-area td {
+  background: var(--vx-primary-soft);
+  border: 1.5px solid var(--vx-primary);
+  border-radius: 8px;
+  color: var(--vx-ink);
+  padding: 6px 2px;
+  vertical-align: middle;
+}
+
+.vx-fig-area td[data-alterna="1"] {
+  background: var(--vx-naranja-soft);
+  border-color: var(--vx-naranja);
+}
+
+.vx-fig-area td span {
+  display: block;
+  font-size: 12.5px;
+}
+
+.vx-fig-area td strong {
+  display: block;
+  font-size: 19px;
+}
+
+.vx-fig-area-total {
+  margin: 8px 0 0 !important;
+  text-align: center !important;
+  font-family: var(--vx-mono);
+  font-size: 13.5px;
+}
+
+.vx-fig-flujo {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.vx-fig-flujo li {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--vx-line-strong);
+  background: var(--vx-card);
+  color: var(--vx-ink);
+  text-align: center;
+}
+
+.vx-fig-flujo li + li {
+  position: relative;
+  margin-top: 24px;
+}
+
+.vx-fig-flujo li + li::before {
+  content: "↓";
+  position: absolute;
+  top: -23px;
+  font-size: 15px;
+  line-height: 22px;
+  color: var(--vx-primary);
+}
+
+.vx-fig-flujo li:last-child {
+  background: var(--vx-primary-soft);
+  border: 1.5px solid var(--vx-primary);
+  color: var(--vx-ink);
+}
+
+.vx-fig-flujo-etiqueta {
+  font-family: var(--vx-mono);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.vx-fig-flujo-expresion {
+  font-family: var(--vx-serif);
+  font-size: 19px;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+.vx-fig-flujo-expresion mark {
+  background: var(--vx-naranja-soft);
+  color: var(--vx-naranja-text);
+  border-bottom: 2.5px solid var(--vx-naranja);
+  border-radius: 4px;
+  padding: 0 3px;
+}
+
+.vx-fig-flujo-detalle {
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+@media screen and (max-width: 480px) {
+  .vx-fig-recta text {
+    font-size: 19px;
+  }
+
+  .vx-fig-barras text {
+    font-size: 22px;
+  }
+}
+
 .vx-libro-controles-fig {
   display: flex;
   flex-wrap: wrap;
@@ -802,5 +928,16 @@
 
   .vx-libro-hoja:last-child {
     break-after: auto;
+  }
+
+  .vx-libro-figura {
+    break-inside: avoid;
+  }
+
+  .vx-fig-area,
+  .vx-fig-flujo li {
+    break-inside: avoid;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
   }
 }

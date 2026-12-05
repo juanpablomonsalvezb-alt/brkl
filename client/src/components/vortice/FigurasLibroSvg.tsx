@@ -1,4 +1,4 @@
-// Catálogo de 8 figuras SVG parametrizadas para el Modo Libro Editorial de Vórtice.
+// Catálogo de figuras parametrizadas (SVG y HTML) para el Modo Libro Editorial de Vórtice.
 // 100 % estilizado con tokens --vx-* (cero verde) y reutilizable en todos los cursos y asignaturas.
 import { useState } from "react";
 import type { FiguraLibroSpec } from "@shared/libroEditorial";
@@ -281,7 +281,7 @@ function BarrasComparacionSvg({ spec }: { spec: Extract<FiguraLibroSpec, { tipo:
       <div className="vx-libro-figura-head">
         <span className="vx-libro-figura-rotulo">{spec.rotulo}</span>
       </div>
-      <svg viewBox={`0 0 540 ${alto}`} className="w-full h-auto" role="img" aria-label={spec.rotulo}>
+      <svg viewBox={`0 0 540 ${alto}`} className={`w-full h-auto${spec.barras.every((b) => b.etiqueta.length <= 9) ? " vx-fig-barras" : ""}`} role="img" aria-label={spec.rotulo}>
         {spec.barras.map((b, rowIdx) => {
           const y = 16 + rowIdx * 56;
           const fillColor = b.color === "naranja" ? "var(--vx-naranja)" : "var(--vx-primary)";
@@ -312,8 +312,8 @@ function BarrasComparacionSvg({ spec }: { spec: Extract<FiguraLibroSpec, { tipo:
 }
 
 function RectaNumericaSvg({ spec }: { spec: Extract<FiguraLibroSpec, { tipo: "recta_numerica" }> }) {
-  const x0 = 36;
-  const ancho = 488;
+  const x0 = 56;
+  const ancho = 448;
   const span = Math.max(1e-6, spec.max - spec.min);
   const mapX = (v: number) => x0 + ((v - spec.min) / span) * ancho;
   const ticks: number[] = [];
@@ -321,19 +321,25 @@ function RectaNumericaSvg({ spec }: { spec: Extract<FiguraLibroSpec, { tipo: "re
     ticks.push(Number(v.toFixed(4)));
   }
 
+  // En móvil se agranda el texto solo si los rótulos tienen espacio para no pisarse.
+  const xs = spec.puntos.map((p) => mapX(p.valor)).sort((a, b) => a - b);
+  const holgada =
+    Math.max(...ticks.map((v) => agrupar(v).length)) * 12 <= ancho / Math.max(1, ticks.length - 1) &&
+    xs.every((x, i) => i === 0 || x - xs[i - 1] >= 60);
+
   return (
     <figure className="vx-libro-figura">
       <div className="vx-libro-figura-head">
         <span className="vx-libro-figura-rotulo">{spec.rotulo}</span>
       </div>
-      <svg viewBox="0 0 560 110" className="w-full h-auto" role="img" aria-label={spec.rotulo}>
+      <svg viewBox="0 0 560 110" className={`vx-fig-svg-recta w-full h-auto${holgada ? " vx-fig-recta" : ""}`} role="img" aria-label={spec.rotulo}>
         <line x1={x0} y1={68} x2={x0 + ancho} y2={68} stroke="var(--vx-ink)" strokeWidth="2" />
         {ticks.map((v) => {
           const x = mapX(v);
           return (
             <g key={v}>
               <line x1={x} y1={62} x2={x} y2={74} stroke="var(--vx-ink-soft)" strokeWidth={v === 0 ? 2 : 1.2} />
-              <text x={x} y={92} textAnchor="middle" fontSize="11" fill="var(--vx-muted)">{v}</text>
+              <text x={x} y={92} textAnchor="middle" fontSize="11" fill="var(--vx-muted)">{agrupar(v)}</text>
             </g>
           );
         })}
@@ -364,7 +370,7 @@ function RectaNumericaSvg({ spec }: { spec: Extract<FiguraLibroSpec, { tipo: "re
           return (
             <g key={`${p.valor}-${p.etiqueta}`}>
               <circle cx={x} cy={68} r="6" fill={color} />
-              <text x={x} y={50} textAnchor="middle" fontSize="12.5" fontWeight="700" fill={color}>{p.etiqueta}</text>
+              <text x={x} y={p.arriba ? 32 : 50} textAnchor="middle" fontSize="12.5" fontWeight="700" fill={color} paintOrder="stroke" stroke="var(--vx-card)" strokeWidth={4} strokeLinejoin="round">{p.etiqueta}</text>
             </g>
           );
         })}
@@ -439,13 +445,12 @@ function LineaTiempoSvg({ spec }: { spec: Extract<FiguraLibroSpec, { tipo: "line
 
 function EsquemaConceptosSvg({ spec }: { spec: Extract<FiguraLibroSpec, { tipo: "esquema_conceptos" }> }) {
   const n = spec.nodos.length;
-  const anchoNodo = Math.floor((560 - (n - 1) * 24) / n);
   return (
     <figure className="vx-libro-figura">
       <div className="vx-libro-figura-head">
         <span className="vx-libro-figura-rotulo">{spec.rotulo}</span>
       </div>
-      <div className="grid gap-3" style={{ gridTemplateColumns: `repeat(${Math.min(n, 3)}, minmax(0, 1fr))` }}>
+      <div className="grid gap-3" style={{ gridTemplateColumns: `repeat(auto-fit, minmax(min(${n === 4 ? 260 : 150}px, 100%), 1fr))` }}>
         {spec.nodos.map((nodo, idx) => (
           <div
             key={nodo.titulo}
@@ -453,7 +458,6 @@ function EsquemaConceptosSvg({ spec }: { spec: Extract<FiguraLibroSpec, { tipo: 
             style={{
               background: nodo.destacado ? "var(--vx-primary-soft)" : "var(--vx-card)",
               border: `1px solid ${nodo.destacado ? "var(--vx-primary)" : "var(--vx-line)"}`,
-              minWidth: Math.min(anchoNodo, 120),
             }}
           >
             <p className="font-mono text-xs font-semibold" style={{ color: "var(--vx-primary)", margin: "0 0 4px", textAlign: "left" }}>
@@ -590,6 +594,89 @@ function IlustracionAnotadaFigura({ spec }: { spec: Extract<FiguraLibroSpec, { t
   );
 }
 
+// 10000 en adelante se agrupa de tres en tres con espacio, como en el texto de las guías.
+const agrupar = (v: number, desde = 10000) =>
+  Math.abs(v) >= desde ? String(v).replace(/\B(?=(\d{3})+(?!\d))/g, "\u00a0") : String(v);
+
+// Evita que un número como 10 000 000 se corte entre dos líneas.
+const sinCorte = (t: string) => t.replace(/(\d) (?=\d{3}(?!\d))/g, "$1\u00a0");
+
+function ModeloAreaFigura({ spec }: { spec: Extract<FiguraLibroSpec, { tipo: "modelo_area" }> }) {
+  const n = (v: number) => agrupar(v, 1000);
+  const suma = (xs: number[]) => xs.reduce((a, b) => a + b, 0);
+  const ancho = suma(spec.columnas);
+  const alto = suma(spec.filas);
+  const maxCol = Math.max(...spec.columnas);
+  const maxFila = Math.max(...spec.filas);
+  const parciales = spec.filas.flatMap((f) => spec.columnas.map((c) => f * c));
+  return (
+    <figure className="vx-libro-figura">
+      <div className="vx-libro-figura-head">
+        <span className="vx-libro-figura-rotulo">{spec.rotulo}</span>
+      </div>
+      <table className="vx-fig-area" aria-label={`Modelo de área de ${n(ancho)} por ${n(alto)}`}>
+        <colgroup>
+          <col style={{ width: "3.6em" }} />
+          {spec.columnas.map((c, i) => (
+            // Proporción aproximada, con un mínimo para que la parte chica siga siendo legible.
+            <col key={i} style={{ width: `${(Math.max(0.55, c / maxCol) / suma(spec.columnas.map((x) => Math.max(0.55, x / maxCol)))) * 80}%` }} />
+          ))}
+        </colgroup>
+        <thead>
+          <tr>
+            <th scope="col">×</th>
+            {spec.columnas.map((c, i) => <th key={i} scope="col">{n(c)}</th>)}
+          </tr>
+        </thead>
+        <tbody>
+          {spec.filas.map((f, i) => (
+            <tr key={i}>
+              <th scope="row">{n(f)}</th>
+              {spec.columnas.map((c, j) => (
+                <td key={j} data-alterna={(i + j) % 2} style={{ height: Math.round(54 + 40 * (f / maxFila)) }}>
+                  <span>{spec.columnas.length > 1 ? `${n(f)} × ${n(c)}` : `${n(c)} × ${n(f)}`}</span>
+                  <strong>{n(f * c)}</strong>
+                </td>
+              ))}
+            </tr>
+          ))}
+        </tbody>
+      </table>
+      <p className="vx-fig-area-total">
+        {n(ancho)} × {n(alto)} = {parciales.length > 1 && <>{parciales.map(n).join(" + ")} = </>}<strong>{n(alto * ancho)}</strong>
+      </p>
+      <figcaption className="vx-libro-figura-pie">{spec.pie}</figcaption>
+    </figure>
+  );
+}
+
+function FlujoPasosFigura({ spec }: { spec: Extract<FiguraLibroSpec, { tipo: "flujo_pasos" }> }) {
+  return (
+    <figure className="vx-libro-figura">
+      <div className="vx-libro-figura-head">
+        <span className="vx-libro-figura-rotulo">{spec.rotulo}</span>
+      </div>
+      <ol className="vx-fig-flujo" aria-label={spec.rotulo}>
+        {spec.pasos.map((p, i) => {
+          const desde = p.foco ? p.expresion.indexOf(p.foco) : -1;
+          return (
+            <li key={i}>
+              <span className="vx-fig-flujo-etiqueta">{p.etiqueta}</span>
+              <span className="vx-fig-flujo-expresion">
+                {desde < 0 ? sinCorte(p.expresion) : (
+                  <>{sinCorte(p.expresion.slice(0, desde))}<mark>{sinCorte(p.foco!)}</mark>{sinCorte(p.expresion.slice(desde + p.foco!.length))}</>
+                )}
+              </span>
+              {p.detalle && <span className="vx-fig-flujo-detalle">{p.detalle}</span>}
+            </li>
+          );
+        })}
+      </ol>
+      <figcaption className="vx-libro-figura-pie">{spec.pie}</figcaption>
+    </figure>
+  );
+}
+
 export default function FigurasLibroSvg({ spec }: { spec: FiguraLibroSpec }) {
   switch (spec.tipo) {
     case "jarro_fraccion":
@@ -610,5 +697,9 @@ export default function FigurasLibroSvg({ spec }: { spec: FiguraLibroSpec }) {
       return <EsquemaConceptosSvg spec={spec} />;
     case "ilustracion_anotada":
       return <IlustracionAnotadaFigura spec={spec} />;
+    case "modelo_area":
+      return <ModeloAreaFigura spec={spec} />;
+    case "flujo_pasos":
+      return <FlujoPasosFigura spec={spec} />;
   }
 }

@@ -701,6 +701,31 @@
   color: inherit;
 }
 
+/* El libro embebido vuelve a declarar las variables claras: se repiten las nocturnas en las figuras. */
+.vx-aula-shell[data-tema-lectura="noche"] :is(.vx-fig-area, .vx-fig-flujo, .vx-fig-svg-recta) {
+  --vx-ink: #EAE6DF;
+  --vx-ink-soft: #C4CEDF;
+  --vx-muted: #9BA7BC;
+  --vx-card: #182235;
+  --vx-line-strong: #3B4C6B;
+  --vx-primary: #7FAAEB;
+  --vx-primary-soft: #1E314F;
+  --vx-naranja-soft: #2E241C;
+  --vx-naranja-text: #F5B97A;
+}
+
+.vx-aula-shell[data-tema-lectura="noche"] .vx-fig-svg-recta {
+  --vx-card: #1E2B42; /* fondo de la figura, para el halo de los rótulos */
+}
+
+.vx-aula-shell[data-tema-lectura="noche"] .vx-libro-figura-pie {
+  color: #C4CEDF;
+}
+
+.vx-aula-shell[data-tema-lectura="noche"] .vx-fig-flujo-expresion mark {
+  color: #F5B97A;
+}
+
 .vx-aula-shell[data-tema-lectura="noche"] .vx-aula-progreso-track {
   background: #2A374E;
 }

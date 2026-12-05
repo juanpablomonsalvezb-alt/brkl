@@ -1,6 +1,6 @@
 // Esquema declarativo oficial del Modo Libro Editorial de Vórtice.
 // Permite producir capítulos completos de cualquier asignatura y curso como JSON validado
-// (con fracciones inline [[n/d]], negritas **texto** y 8 figuras SVG parametrizadas)
+// (con fracciones inline [[n/d]], negritas **texto** y figuras parametrizadas)
 // y cargarlos bajo demanda (lazy-load) sin inflar el bundle del cliente.
 import { z } from "zod";
 
@@ -68,6 +68,7 @@ export const figuraRectaNumericaSchema = z.object({
     valor: z.number(),
     etiqueta: z.string().trim().min(1),
     color: z.enum(["primario", "naranja"]).default("primario"),
+    arriba: z.boolean().optional(), // sube el rótulo cuando el punto vecino queda muy cerca
   })).min(1).max(6),
   salto: z.object({
     desde: z.number(),
@@ -130,6 +131,27 @@ export const figuraIlustracionAnotadaSchema = z.object({
   })).min(2).max(8),
 });
 
+// Multiplicación como área: los productos parciales y el total los calcula el componente.
+export const figuraModeloAreaSchema = z.object({
+  tipo: z.literal("modelo_area"),
+  rotulo: z.string().trim().min(3),
+  pie: z.string().trim().min(5),
+  columnas: z.array(z.number().int().positive()).min(1).max(2), // partes de un factor, ej. [20, 3]
+  filas: z.array(z.number().int().positive()).min(1).max(3), // partes del otro, ej. [10, 4]
+});
+
+export const figuraFlujoPasosSchema = z.object({
+  tipo: z.literal("flujo_pasos"),
+  rotulo: z.string().trim().min(3),
+  pie: z.string().trim().min(5),
+  pasos: z.array(z.object({
+    etiqueta: z.string().trim().min(2),
+    expresion: z.string().trim().min(1),
+    foco: z.string().trim().min(1).optional(), // trozo de la expresión que se resuelve en este paso
+    detalle: z.string().trim().min(2).optional(),
+  })).min(2).max(6),
+});
+
 export const figuraLibroSchema = z.discriminatedUnion("tipo", [
   figuraJarroFraccionSchema,
   figuraRectasParalelasSchema,
@@ -140,6 +162,8 @@ export const figuraLibroSchema = z.discriminatedUnion("tipo", [
   figuraLineaTiempoSchema,
   figuraEsquemaConceptosSchema,
   figuraIlustracionAnotadaSchema,
+  figuraModeloAreaSchema,
+  figuraFlujoPasosSchema,
 ]);
 export type FiguraLibroSpec = z.infer<typeof figuraLibroSchema>;
 
