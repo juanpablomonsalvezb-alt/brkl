@@ -63,10 +63,10 @@ for (const n of [1, 3, 4, 6]) {
 }
 
 // Datos puntuales citados por las figuras.
-assert.equal(valor("50 000 000 + 4 000 000 + 80 000 + 2 000 + 300 + 9"), 54082309);
+assert.equal(valor("20 000 000 + 4 000 000 + 500 000 + 70 000"), 24570000);
 assert.equal(70_000_000, 1000 * 70_000);
-assert.equal(Math.round(48_672_300 / 1e6) * 1e6, 49_000_000);
-assert.equal(2_400_000 + 3 * ((2_600_000 - 2_400_000) / 4), 2_550_000);
+assert.equal(Math.round(354_814_520 / 1e7) * 1e7, 350_000_000);
+assert.deepEqual([24_570_000 / 10_000, 24_570_000 / 1_000], [2457, 24570]);
 assert.deepEqual([39 * 21, 40 * 20], [819, 800]);
 assert.deepEqual([Math.floor(130 / 8), 130 % 8], [16, 2]);
 assert.deepEqual([Math.floor(749 / 6), 749 % 6], [124, 5]);

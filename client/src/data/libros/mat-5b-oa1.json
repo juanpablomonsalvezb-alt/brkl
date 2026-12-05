@@ -4,13 +4,13 @@
   "curso": "5.º Básico",
   "asignatura": "Matemática",
   "capituloEtiqueta": "Capítulo 1 · Grandes números y valor posicional",
-  "fuenteMineduc": "Ministerio de Educación de Chile (2026). Matemática 5.º Básico, Guía Digital del Docente Tomo 1, Unidad 1: Grandes números (págs. 14 a 34). Objetivo de Aprendizaje OA 1.",
+  "fuenteMineduc": "Ministerio de Educación de Chile. Sumo Primero 5.º básico: Texto del Estudiante tomo 1 (6.ª edición, 2025), Unidad 1, capítulo 1 «Números grandes», págs. 10 a 37; Guía Digital del Docente tomo 1, capítulo 1, págs. 21 a 50. Santillana (2013), Casa del Saber Matemática 5.º básico tomo I, Unidad 1, Módulo 1 «Grandes números», págs. 14 a 27. OA 1.",
   "paginas": [
     {
       "numero": 1,
-      "tituloCorto": "Por qué existen los grandes números",
-      "subtituloIndice": "Escalas reales en Chile y el sistema decimal de numeración",
-      "textoVoz": "Capítulo uno de Matemática. Grandes números y valor posicional. En tu vida diaria usas números pequeños para contar cuadernos o minutos, pero cuando miras un estadio lleno, la población completa de Chile o la distancia desde la Tierra hasta el Sol, necesitas números que superan con creces el millón. En este capítulo aprenderás a leer, escribir, descomponer, comparar, ubicar en la recta numérica y redondear números naturales hasta la centena de millón con el rigor de un libro escolar completo.",
+      "tituloCorto": "Para qué sirven los grandes números",
+      "subtituloIndice": "Contextos reales y sistema de numeración decimal y posicional",
+      "textoVoz": "Capítulo uno de Matemática. Grandes números y valor posicional. Para contar las personas que viven en Chile o medir la distancia entre la Tierra y el Sol se necesitan números de millones. En este capítulo aprenderás a leer, escribir, descomponer, comparar, ubicar en la recta numérica y aproximar números naturales menores que mil millones.",
       "bloques": [
         {
           "tipo": "apertura",
@@ -20,23 +20,22 @@
         },
         {
           "tipo": "bajada",
-          "texto": "Nuestro sistema de numeración es decimal y posicional: cada columna a la izquierda vale exactamente diez veces más que la anterior, y agrupamos las cifras de tres en tres (unidades, miles y millones) para dominar cualquier cantidad gigante sin perdernos."
+          "texto": "Nuestro sistema de numeración es decimal y posicional: cada posición vale diez veces más que la que está a su derecha. Para leer cantidades grandes, las cifras se agrupan de tres en tres."
         },
         {
           "tipo": "puente_doble",
           "izquierdaTitulo": "Lo que ya traes contigo",
           "izquierdaItems": [
-            "Leer, escribir y ordenar números naturales hasta 10 000.",
+            "Leer, escribir y ordenar números hasta 10 000.",
             "Reconocer unidades (U), decenas (D), centenas (C) y unidades de mil (UM).",
-            "Comparar dos números usando los símbolos >, < e =.",
-            "Sumar y restar reagrupando decenas y centenas."
+            "Comparar dos números usando los símbolos >, < e =."
           ],
-          "derechaTitulo": "Lo que dominarás al terminar este capítulo",
+          "derechaTitulo": "Lo que aprenderás en este capítulo",
           "derechaItems": [
-            "Leer y escribir en cifras y palabras números hasta la centena de millón.",
-            "Distinguir con precisión entre posición y valor posicional de cualquier dígito.",
-            "Descomponer grandes números en forma estándar y en forma expandida.",
-            "Comparar, ordenar en la recta numérica y redondear cantidades millonarias."
+            "Leer y escribir números menores que 1 000 millones.",
+            "Reconocer la posición y el valor posicional de cada dígito.",
+            "Componer y descomponer en forma estándar y expandida.",
+            "Comparar, ordenar, ubicar en la recta y aproximar cantidades."
           ]
         },
         {
@@ -45,42 +44,42 @@
         },
         {
           "tipo": "parrafo",
-          "texto": "Nuestro cerebro entiende con facilidad qué significa tener **12 lápices** o **300 páginas**, pero le cuesta imaginar **19 000 000 de personas** o **150 000 000 de kilómetros**. Para que los grandes números dejen de ser símbolos abstractos, conviene anclarlos a escalas reales que puedes visualizar en Chile y en el universo."
+          "texto": "Es fácil imaginar **12 lápices**, pero cuesta imaginar **18 480 000 personas** o **149 600 000 kilómetros**. Relacionar cada número con una situación real ayuda a entender su tamaño."
         },
         {
           "tipo": "figura",
           "figura": {
             "tipo": "ilustracion_anotada",
-            "rotulo": "Figura 1.1 · Cuatro escalas reales de los números naturales: de los miles a los cientos de millones",
-            "pie": "Cada salto de tres ceros multiplica la magnitud por mil: pasar de miles a millones es como pasar de una sala de clases al país entero, y pasar a cientos de millones nos lleva a distancias astronómicas.",
+            "rotulo": "Figura 1.1 · Cuatro escalas de los números naturales",
+            "pie": "A medida que una cantidad crece, su número necesita más cifras: de miles a centenas de millón.",
             "imagenSrc": "/images/libros/mat-5b-oa1-grandes-numeros.jpg",
-            "imagenAlt": "Ilustración editorial en cuatro escalas crecientes: caja con cuadernos (miles), estadio lleno (decenas de miles), mapa de Chile con ciudades iluminadas (millones) y observatorio en Atacama mirando la Tierra y el Sol (cientos de millones).",
+            "imagenAlt": "Ilustración en cuatro escalas crecientes: caja con cuadernos, estadio lleno, mapa de Chile con ciudades iluminadas y observatorio mirando la Tierra y el Sol.",
             "etiquetas": [
               {
                 "numero": 1,
                 "titulo": "Miles (1 000 a 9 999)",
-                "detalle": "Por ejemplo, 2 500 cuadernos en la bodega de un colegio o el precio de un pasaje.",
+                "detalle": "Son números de cuatro cifras, como los que ya conoces.",
                 "xPct": 14,
                 "yPct": 76
               },
               {
                 "numero": 2,
-                "titulo": "Decenas de miles (10 000 a 99 999)",
-                "detalle": "Un estadio nacional completo reúne alrededor de 48 000 espectadores.",
+                "titulo": "Decenas de mil (10 000 a 99 999)",
+                "detalle": "Imagina contar una a una a las personas de un estadio lleno.",
                 "xPct": 38,
                 "yPct": 76
               },
               {
                 "numero": 3,
                 "titulo": "Millones (1 000 000 a 99 999 999)",
-                "detalle": "Chile supera los 18 480 000 habitantes repartidos en sus 16 regiones.",
+                "detalle": "Según el Censo 2024, la población encuestada en Chile es cercana a 18 480 000 personas.",
                 "xPct": 63,
                 "yPct": 76
               },
               {
                 "numero": 4,
-                "titulo": "Cientos de millones (100 000 000+)",
-                "detalle": "La Tierra orbita a unos 149 600 000 km del Sol, observados desde los cielos de Atacama.",
+                "titulo": "Centenas de millón (100 000 000 a 999 999 999)",
+                "detalle": "La distancia entre el Sol y la Tierra es de unos 149 600 000 km.",
                 "xPct": 86,
                 "yPct": 76
               }
@@ -91,91 +90,82 @@
           "tipo": "recuadro",
           "titulo": "Idea central del capítulo",
           "parrafos": [
-            "Solo necesitamos **diez símbolos** (0, 1, 2, 3, 4, 5, 6, 7, 8 y 9) para escribir cualquier número del universo. El secreto no está en inventar más símbolos, sino en el **lugar que ocupa cada dígito**."
+            "Con **diez dígitos** (0 al 9) se pueden escribir todos los números naturales. Lo que cambia el valor de cada dígito es el **lugar que ocupa**."
           ]
         }
       ]
     },
     {
       "numero": 2,
-      "tituloCorto": "Tabla de valor posicional y períodos de tres cifras",
-      "subtituloIndice": "Cómo leer y escribir números de hasta 9 cifras sin equivocarse",
-      "textoVoz": "Para leer un número de nueve cifras en segundos, nunca lo leas de golpe. Sepáralo siempre de derecha a izquierda en grupos de tres dígitos llamados períodos: unidades, miles y millones.",
+      "tituloCorto": "Tabla de valor posicional y lectura",
+      "subtituloIndice": "Grupos de tres cifras para leer y escribir números de hasta 9 cifras",
+      "textoVoz": "Para leer un número grande, separa sus cifras en grupos de tres, contando desde las unidades. Luego lee de izquierda a derecha: millones, miles y unidades.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "1.2 La regla de oro: agrupar de tres en tres"
+          "texto": "1.2 Agrupar de tres en tres"
         },
         {
           "tipo": "parrafo",
-          "texto": "Imagina que ves escrito el número 348205917 todo pegado. A primera vista cuesta leerlo. Por eso, en matemática y en los textos oficiales del MINEDUC agrupamos las cifras de **derecha a izquierda** en bloques de tres dígitos llamados **períodos** (o clases), separados por un pequeño espacio: 348 205 917."
+          "texto": "En Japón viven **123 975 370** personas. Para leer este número, separa sus dígitos en **grupos de tres** contando desde las unidades. Después, lee de izquierda a derecha."
         },
         {
           "tipo": "parrafo",
-          "texto": "Cada período tiene exactamente la misma estructura interna: **Centena, Decena y Unidad**. Lo único que cambia es el «apellido» del período cuando lo pronuncias en voz alta: el primer grupo desde la derecha no lleva apellido (unidades), el segundo se lee seguido de la palabra **«mil»**, y el tercero se lee seguido de la palabra **«millones»** (o **«millón»** si es exactamente 1)."
+          "texto": "Cada grupo tiene centenas, decenas y unidades. Al leer, el primer grupo desde la izquierda termina en **«millones»**, el del medio en **«mil»** y el último se lee sin agregar nada."
         },
         {
           "tipo": "figura",
           "figura": {
             "tipo": "esquema_conceptos",
-            "rotulo": "Figura 1.2 · Los tres períodos de 348 205 917",
-            "pie": "Cada período repite la estructura Centena, Decena y Unidad: solo cambia el apellido al leerlo.",
+            "rotulo": "Figura 1.2 · Los tres grupos de 123 975 370",
+            "pie": "Cada grupo se lee como un número de hasta tres cifras y recibe su nombre.",
             "nodos": [
               {
                 "titulo": "Millones",
-                "detalle": "348: trescientos cuarenta y ocho millones"
+                "detalle": "123: ciento veintitrés millones"
               },
               {
                 "titulo": "Miles",
-                "detalle": "205: doscientos cinco mil"
+                "detalle": "975: novecientos setenta y cinco mil"
               },
               {
                 "titulo": "Unidades",
-                "detalle": "917: novecientos diecisiete"
+                "detalle": "370: trescientos setenta"
               }
             ]
           }
         },
         {
           "tipo": "tabla",
-          "columnas": ["Período", "Posición", "Sigla", "Equivalencia en unidades", "Ejemplo en 348 205 917"],
+          "columnas": ["Grupo", "Posición", "Sigla", "Vale cada una", "En 123 975 370"],
           "filas": [
-            ["Millones", "Centena de millón", "CMi", "100 000 000", "3 -> 300 000 000"],
-            ["Millones", "Decena de millón", "DMi", "10 000 000", "4 -> 40 000 000"],
-            ["Millones", "Unidad de millón", "UMi", "1 000 000", "8 -> 8 000 000"],
-            ["Miles", "Centena de mil", "CM", "100 000", "2 -> 200 000"],
-            ["Miles", "Decena de mil", "DM", "10 000", "0 -> 0 (sin decenas de mil)"],
-            ["Miles", "Unidad de mil", "UM", "1 000", "5 -> 5 000"],
-            ["Unidades", "Centena", "C", "100", "9 -> 900"],
-            ["Unidades", "Decena", "D", "10", "1 -> 10"],
-            ["Unidades", "Unidad", "U", "1", "7 -> 7"]
+            ["Millones", "Centena de millón", "CMi", "100 000 000", "1 → 100 000 000"],
+            ["Millones", "Decena de millón", "DMi", "10 000 000", "2 → 20 000 000"],
+            ["Millones", "Unidad de millón", "UMi", "1 000 000", "3 → 3 000 000"],
+            ["Miles", "Centena de mil", "CM", "100 000", "9 → 900 000"],
+            ["Miles", "Decena de mil", "DM", "10 000", "7 → 70 000"],
+            ["Miles", "Unidad de mil", "UM", "1 000", "5 → 5 000"],
+            ["Unidades", "Centena", "C", "100", "3 → 300"],
+            ["Unidades", "Decena", "D", "10", "7 → 70"],
+            ["Unidades", "Unidad", "U", "1", "0 → 0"]
           ]
         },
         {
-          "tipo": "subtitulo",
-          "texto": "Lectura paso a paso del número 348 205 917"
-        },
-        {
-          "tipo": "lista_numerada",
-          "items": [
-            "Lee el bloque de los millones como un número normal de tres cifras y agrega «millones»: **trescientos cuarenta y ocho millones**.",
-            "Lee el bloque de los miles y agrega «mil»: **doscientos cinco mil**.",
-            "Lee el bloque final de las unidades sin apellido: **novecientos diecisiete**.",
-            "Resultado completo: **trescientos cuarenta y ocho millones doscientos cinco mil novecientos diecisiete**."
-          ]
+          "tipo": "parrafo",
+          "texto": "Se lee: **ciento veintitrés millones novecientos setenta y cinco mil trescientos setenta**. Tus libros también muestran números de 10 o más cifras: se leen con la misma idea de grupos, como extensión de este capítulo."
         },
         {
           "tipo": "pausa_reflexiva",
-          "pregunta": "Si en el período de los miles aparecen tres ceros seguidos, como en 12 000 450, ¿se pronuncia la palabra «mil» al leer el número?",
-          "respuesta": "No. Cuando todo un período está formado por ceros (000), se omite por completo al leerlo. Por lo tanto, 12 000 450 se lee «doce millones cuatrocientos cincuenta»."
+          "pregunta": "¿Cómo se lee **850 000 005**? ¿Se pronuncia la palabra «mil»?",
+          "respuesta": "Se lee «ochocientos cincuenta millones cinco». No se dice «mil», porque el grupo de los miles es 000."
         }
       ]
     },
     {
       "numero": 3,
-      "tituloCorto": "Posición versus valor posicional y equivalencias",
-      "subtituloIndice": "La diferencia conceptual más evaluada en el Examen Libre",
-      "textoVoz": "Un error clásico en quinto básico es confundir la posición de un dígito con su valor posicional. La posición es el nombre del casillero donde está sentado el dígito; el valor posicional es cuántas unidades representa en ese casillero.",
+      "tituloCorto": "Posición, valor posicional y 10 veces",
+      "subtituloIndice": "El nombre del lugar, lo que vale el dígito y las equivalencias",
+      "textoVoz": "La posición es el nombre del lugar que ocupa un dígito. El valor posicional es cuánto representa en ese lugar. Además, diez veces un número significa multiplicar por diez, y la décima parte significa dividir por diez.",
       "bloques": [
         {
           "tipo": "subtitulo",
@@ -183,96 +173,106 @@
         },
         {
           "tipo": "parrafo",
-          "texto": "Observa el número **76 472 190**. El dígito **7** aparece dos veces, pero no vale lo mismo en ambos lugares. En el primer casillero desde la izquierda ocupa la **decena de millón (DMi)** y representa **70 000 000** de unidades. En el cuarto casillero desde la derecha ocupa la **decena de mil (DM)** y representa **70 000** unidades. ¡El primer 7 vale exactamente **1 000 veces más** que el segundo 7!"
+          "texto": "En **76 176 000** hay dos veces el dígito **7**. El de la izquierda está en la **decena de millón (DMi)** y vale **70 000 000**."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El otro 7 está en el quinto lugar contando desde la derecha: la **decena de mil (DM)**. Vale **70 000**. El primero vale **1 000 veces** más que el segundo."
         },
         {
           "tipo": "figura",
           "figura": {
             "tipo": "esquema_conceptos",
-            "rotulo": "Figura 1.3 · El dígito 7 en 76 472 190",
+            "rotulo": "Figura 1.3 · El dígito 7 en 76 176 000",
             "pie": "Mismo dígito, distinto lugar: 70 000 000 es 1 000 veces 70 000.",
             "nodos": [
               {
                 "titulo": "Primer 7: DMi",
-                "detalle": "Decena de millón: representa 70 000 000 unidades.",
+                "detalle": "Decena de millón: vale 70 000 000.",
                 "destacado": true
               },
               {
                 "titulo": "Segundo 7: DM",
-                "detalle": "Decena de mil: representa 70 000 unidades."
+                "detalle": "Decena de mil: vale 70 000."
               }
             ]
           }
         },
         {
-          "tipo": "parrafo",
-          "texto": "Por eso, en una prueba debes leer con lupa qué te están preguntando exactamente:"
-        },
-        {
           "tipo": "tabla",
-          "columnas": ["Pregunta de prueba", "Qué debes responder", "Ejemplo en 76 472 190 (dígito 4)"],
+          "columnas": ["Pregunta", "Qué debes responder", "Con el dígito 1 de 76 176 000"],
           "filas": [
-            ["¿Cuál es la **posición** del dígito 4?", "El nombre del casillero (con palabras o sigla)", "**Centena de mil (CM)**"],
-            ["¿Cuál es el **valor posicional** del dígito 4?", "El número de unidades que representa", "**400 000**"],
-            ["¿Cuántas **unidades de mil** hay en 4 CM?", "Equivalencia de canje (1 CM = 100 UM)", "**400 unidades de mil**"]
+            ["¿Cuál es su **posición**?", "El nombre del lugar o su sigla", "**Centena de mil (CM)**"],
+            ["¿Cuál es su **valor posicional**?", "Cuánto representa en ese lugar", "**100 000**"],
+            ["¿A cuántas **unidades de mil** equivale?", "Una equivalencia entre posiciones", "**100 unidades de mil**"]
           ]
         },
         {
           "tipo": "subtitulo",
-          "texto": "1.4 Equivalencias entre posiciones: la regla del x10"
-        },
-        {
-          "tipo": "parrafo",
-          "texto": "Como nuestro sistema es **decimal** (base 10), cada vez que te mueves una columna hacia la izquierda multiplicas por 10, y cada vez que te mueves una columna hacia la derecha divides por 10. Eso explica equivalencias muy preguntadas en evaluaciones de alta exigencia:"
+          "texto": "1.4 Diez veces y la décima parte"
         },
         {
           "tipo": "lista_numerada",
           "items": [
-            "**1 decena de mil (10 000)** equivale a **10 unidades de mil** o a **100 centenas**.",
-            "**1 centena de mil (100 000)** equivale a **10 decenas de mil** o a **1 000 centenas**.",
-            "**1 unidad de millón (1 000 000)** equivale a **10 centenas de mil** o a **1 000 unidades de mil**.",
-            "**1 centena de millón (100 000 000)** equivale a **10 decenas de millón** o a **100 unidades de millón**."
+            "**10 veces** un número es multiplicarlo por 10: cada dígito pasa a la posición de mayor valor. 10 veces 7 000 es 70 000.",
+            "**La décima parte** es dividir por 10: cada dígito pasa a la posición de menor valor. La décima parte de 70 000 000 es 7 000 000.",
+            "10 grupos de 10 mil forman **100 mil**; 10 grupos de 100 mil forman **1 millón**.",
+            "10 grupos de 1 millón forman **10 millones**; 10 grupos de 10 millones forman **100 millones**."
           ]
         },
         {
           "tipo": "alerta",
-          "titulo": "Trampa clásica de Examen Libre",
+          "titulo": "No confundas el dígito con el total",
           "parrafos": [
-            "Si una pregunta dice: *«¿Cuántas **centenas** en total tiene el número 45 600?»*, no respondas «6». El dígito 6 está en la posición de las centenas, pero el número completo equivale a **456 centenas** (porque 45 600 = 456 x 100). Fíjate siempre si preguntan por el **dígito de las centenas** o por el **total de centenas** que caben en el número."
+            "En **354**, el 5 está en las decenas y vale 50. Eso no significa que el número tenga solo 5 decenas: en total tiene **35 decenas** completas."
           ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Cuántos grupos de 10 000 se necesitan para formar **24 570 000**? ¿Y cuántos grupos de 1 000?",
+          "respuesta": "Se necesitan **2 457** grupos de 10 000 y **24 570** grupos de 1 000."
         }
       ]
     },
     {
       "numero": 4,
-      "tituloCorto": "Descomposición estándar, expandida y composición",
-      "subtituloIndice": "Cómo desarmar y volver a armar grandes números con precisión",
-      "textoVoz": "Descomponer un número es como abrir el capó de un auto para ver todas sus piezas funcionando por separado. En quinto básico dominarás dos formas oficiales: la descomposición estándar y la descomposición expandida.",
+      "tituloCorto": "Descomponer y componer números",
+      "subtituloIndice": "Forma estándar, forma expandida, siglas y composición",
+      "textoVoz": "Un número se puede descomponer de distintas maneras. En la forma estándar se suman los valores posicionales. En la forma expandida, cada dígito se multiplica por el valor de su posición.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "1.5 Dos formas oficiales de descomponer un gran número"
+          "texto": "1.5 Distintas maneras de descomponer"
         },
         {
           "tipo": "parrafo",
-          "texto": "Tomemos el número **54 082 309**. Para analizar su estructura interna, podemos escribirlo como una suma usando dos representaciones equivalentes:"
+          "texto": "El número **24 570 000** se puede escribir como una suma. Tus libros usan el punto • para multiplicar; aquí usamos el signo ×, que significa lo mismo."
         },
         {
           "tipo": "ecuacion",
-          "ariaLabel": "Descomposición estándar de 54 082 309",
+          "ariaLabel": "Descomposición estándar de 24 570 000",
           "elementos": [
-            "54 082 309",
+            "24 570 000",
             "=",
-            "50 000 000 + 4 000 000 + 80 000 + 2 000 + 300 + 9"
+            "20 000 000 + 4 000 000 + 500 000 + 70 000"
           ]
         },
         {
           "tipo": "ecuacion",
-          "ariaLabel": "Descomposición expandida de 54 082 309",
+          "ariaLabel": "Descomposición expandida de 24 570 000",
           "elementos": [
-            "54 082 309",
+            "24 570 000",
             "=",
-            "5 × 10 000 000 + 4 × 1 000 000 + 8 × 10 000 + 2 × 1 000 + 3 × 100 + 9 × 1"
+            "2 × 10 000 000 + 4 × 1 000 000 + 5 × 100 000 + 7 × 10 000"
+          ]
+        },
+        {
+          "tipo": "ecuacion",
+          "ariaLabel": "Descomposición de 24 570 000 con siglas",
+          "elementos": [
+            "24 570 000",
+            "=",
+            "2 DMi + 4 UMi + 5 CM + 7 DM"
           ]
         },
         {
@@ -280,342 +280,379 @@
           "figura": {
             "tipo": "flujo_pasos",
             "rotulo": "Figura 1.4 · Un mismo número, dos descomposiciones",
-            "pie": "La centena de mil y la decena tienen 0: no aparecen en las sumas, pero sí al escribir el número.",
+            "pie": "Las posiciones con 0 no aparecen en las sumas, pero sí al escribir el número.",
             "pasos": [
               {
                 "etiqueta": "Número",
-                "expresion": "54 082 309"
+                "expresion": "24 570 000"
               },
               {
                 "etiqueta": "Forma estándar",
-                "expresion": "50 000 000 + 4 000 000 + 80 000 + 2 000 + 300 + 9",
+                "expresion": "20 000 000 + 4 000 000 + 500 000 + 70 000",
                 "detalle": "Suma de los valores posicionales."
               },
               {
                 "etiqueta": "Forma expandida",
-                "expresion": "5 × 10 000 000 + 4 × 1 000 000 + 8 × 10 000 + 2 × 1 000 + 3 × 100 + 9 × 1",
-                "detalle": "Cada dígito multiplicado por el valor de su columna."
+                "expresion": "2 × 10 000 000 + 4 × 1 000 000 + 5 × 100 000 + 7 × 10 000",
+                "detalle": "Cada dígito multiplicado por el valor de su posición."
               }
             ]
           }
         },
         {
-          "tipo": "parrafo",
-          "texto": "Observa que las posiciones donde había un **0** (centena de mil y decena) no se escriben en la suma porque aportan cero unidades. Sin embargo, cuando hacemos el camino inverso (**componer** un número a partir de una descomposición), **sí debemos escribir los ceros** en las columnas vacías para que el resto de los dígitos no se corra de lugar."
-        },
-        {
           "tipo": "recuadro",
-          "titulo": "Estrategia infalible para componer números desordenados",
+          "titulo": "Cómo componer sin perder ceros",
           "parrafos": [
-            "Cuando en un ejercicio te entreguen una descomposición **desordenada** (por ejemplo: 7 × 1 000 + 3 × 10 000 000 + 5 × 100 + 2), dibuja primero 9 rayitas agrupadas de tres en tres (_ _ _  _ _ _  _ _ _), coloca cada dígito en su columna exacta y rellena con **0** todos los espacios que queden vacíos a la derecha del primer dígito."
+            "Dibuja una tabla de valor posicional, ubica cada dígito en su columna y escribe **0** en las posiciones vacías que queden a la derecha del primer dígito.",
+            "Después cuenta las cifras: un número con centenas de millón debe tener **nueve**."
           ]
         },
         {
           "tipo": "pausa_reflexiva",
-          "pregunta": "¿Qué número se forma al componer 4 × 10 000 000 + 6 × 100 000 + 9 × 10? Verifica cuántos ceros quedan en el medio.",
-          "respuesta": "Se forma 40 600 090 (cuarenta millones seiscientos mil noventa). Quedan ceros en UMi, DM, UM, C y U."
+          "pregunta": "¿Qué número es 4 × 100 000 000 + 7 × 100 000 + 2 × 10 000? Escríbelo y léelo.",
+          "respuesta": "Es **400 720 000**: cuatrocientos millones setecientos veinte mil."
         }
       ]
     },
     {
       "numero": 5,
-      "tituloCorto": "Comparación, orden en la recta numérica y redondeo",
-      "subtituloIndice": "Cómo ordenar cantidades millonarias y aproximar con criterio",
-      "textoVoz": "Comparar y redondear grandes números es indispensable para interpretar noticias, presupuestos y gráficos. Aquí aprenderás el protocolo exacto de comparación y la regla universal del redondeo.",
+      "tituloCorto": "Comparar, ordenar y usar la recta",
+      "subtituloIndice": "Criterios de comparación, graduación de rectas y secuencias",
+      "textoVoz": "Para comparar números naturales, primero mira cuántas cifras tienen. Si tienen la misma cantidad, compara de izquierda a derecha. En una recta numérica, identifica de cuánto en cuánto van las marcas.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "1.6 Protocolo en dos pasos para comparar grandes números"
+          "texto": "1.6 Cómo comparar dos números"
         },
         {
           "tipo": "lista_numerada",
           "items": [
-            "**Paso 1 (cuenta la cantidad de cifras):** entre dos números naturales, siempre es mayor el que tiene **más cifras**, sin importar con qué dígito comience. Por ejemplo, 10 000 000 (8 cifras) es mayor que 9 999 999 (7 cifras).",
-            "**Paso 2 (si tienen igual cantidad de cifras):** compáralos **de izquierda a derecha**, posición por posición, hasta encontrar la primera columna donde los dígitos sean diferentes. El número que tenga el dígito mayor en esa primera columna distinta es el número mayor."
+            "**Si tienen distinta cantidad de cifras**, es mayor el que tiene más cifras: **140 000 > 45 000**.",
+            "**Si tienen igual cantidad de cifras**, compara de izquierda a derecha hasta la primera posición distinta: **48 510 000 > 48 150 000**, porque 5 > 1.",
+            "El signo **>** se lee «es mayor que», **<** «es menor que» y **=** «es igual a»."
           ]
         },
         {
           "tipo": "subtitulo",
-          "texto": "1.7 Ubicación en la recta numérica y redondeo"
+          "texto": "1.7 La recta numérica y las secuencias"
         },
         {
           "tipo": "parrafo",
-          "texto": "En una **recta numérica**, los números siempre crecen hacia la derecha. Antes de ubicar un gran número, calcula la **escala** (cuánto vale cada segmento entre dos marcas consecutivas) restando dos marcas conocidas y dividiendo por la cantidad de espacios entre ellas."
-        },
-        {
-          "tipo": "parrafo",
-          "texto": "**Redondear** un número significa reemplazarlo por el múltiplo exacto más cercano de la posición pedida (por ejemplo, a la unidad de millón o a la centena de mil) para estimar resultados rápidamente. Sigue siempre esta tabla:"
-        },
-        {
-          "tipo": "tabla",
-          "columnas": ["Paso del redondeo", "Acción concreta", "Ejemplo: redondear 48 672 300 a la UMi"],
-          "filas": [
-            ["1. Subraya la posición objetivo", "Marca el dígito de la columna a la que debes redondear", "4**8** 672 300 (el 8 está en UMi)"],
-            ["2. Mira el dígito vecino derecho", "Solo importa el dígito inmediatamente a la derecha", "El vecino derecho es **6**"],
-            ["3. Aplica la regla del 5", "Si el vecino es 0, 1, 2, 3 o 4 -> se mantiene. Si es 5, 6, 7, 8 o 9 -> sube 1", "Como 6 >= 5, el 8 sube a **9**"],
-            ["4. Reemplaza la derecha con ceros", "Todas las posiciones a la derecha se vuelven 0", "Resultado: **49 000 000**"]
-          ]
+          "texto": "En la recta, los números crecen hacia la derecha. La **graduación** indica de cuánto en cuánto van las marcas. Búscala restando dos marcas seguidas."
         },
         {
           "tipo": "figura",
           "figura": {
             "tipo": "recta_numerica",
-            "rotulo": "Figura 1.5 · Redondear 48 672 300 a la unidad de millón",
-            "pie": "El vecino derecho de la unidad de millón es 6, así que se sube: 48 672 300 se redondea a 49 000 000.",
-            "min": 48000000,
-            "max": 49000000,
-            "paso": 500000,
+            "rotulo": "Figura 1.5 · Una recta graduada cada 3 000 unidades",
+            "pie": "Cada marca avanza 3 000. Los puntos señalan 6 000, 12 000, 15 000 y 24 000.",
+            "min": 3000,
+            "max": 27000,
+            "paso": 3000,
             "puntos": [
-              {
-                "valor": 48672300,
-                "etiqueta": "48 672 300",
-                "color": "primario"
-              },
-              {
-                "valor": 49000000,
-                "etiqueta": "49 000 000",
-                "color": "naranja"
-              }
-            ],
-            "salto": {
-              "desde": 48672300,
-              "hasta": 49000000,
-              "etiqueta": "redondea"
-            }
+              { "valor": 6000, "etiqueta": "6 000", "color": "primario" },
+              { "valor": 12000, "etiqueta": "12 000", "color": "primario" },
+              { "valor": 15000, "etiqueta": "15 000", "color": "naranja", "arriba": true },
+              { "valor": 24000, "etiqueta": "24 000", "color": "primario" }
+            ]
           }
         },
         {
-          "tipo": "alerta",
-          "titulo": "Cuidado con el efecto cascada al redondear un 9",
-          "parrafos": [
-            "Si debes subir en 1 un dígito que ya es **9**, se produce un canje hacia la columna izquierda. Por ejemplo, al redondear 29 840 000 a la unidad de millón, el 9 sube a 10, por lo que las 2 decenas de millón pasan a 3: el resultado es **30 000 000** (nunca 210 000 000)."
+          "tipo": "parrafo",
+          "texto": "En una **secuencia** ocurre algo parecido: descubre cuánto cambia de un número al siguiente y mantén ese paso."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": ["Secuencia completa", "Cambia de"],
+          "filas": [
+            ["99 998, 99 999, **100 000**, 100 001, **100 002**", "1 en 1"],
+            ["2 900 000, 2 950 000, **3 000 000**, 3 050 000, **3 100 000**", "50 000 en 50 000"]
           ]
         }
       ]
     },
     {
       "numero": 6,
-      "tituloCorto": "Ejemplos resueltos · Nivel básico e intermedio",
-      "subtituloIndice": "Práctica guiada paso a paso con justificación de cada decisión",
-      "textoVoz": "Ahora pasaremos al taller de ejemplos resueltos. En esta página resolveremos los primeros tres ejemplos, desde lectura y escritura con ceros intermedios hasta composición desordenada.",
+      "tituloCorto": "Aproximar: redondeo y estimación",
+      "subtituloIndice": "Dos maneras de trabajar con cantidades aproximadas",
+      "textoVoz": "Un número se puede aproximar por estimación o por redondeo. En el redondeo se mira la cifra que está a la derecha de la posición elegida. Si es cinco o más, se suma uno.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Taller guiado (Ejemplos 1 al 3)"
+          "texto": "1.8 Estimar y redondear"
         },
         {
-          "tipo": "ejemplo",
-          "kicker": "Ejemplo 1 · Escritura con ceros intermedios (nivel básico)",
-          "enunciado": "Escribe con cifras el número **«cuarenta y cinco millones tres mil ochenta»** y señala el valor posicional del dígito 3.",
-          "pasos": [
-            "Separamos mentalmente los tres períodos: **45** en millones, **003** en miles y **080** en unidades.",
-            "¿Por qué escribimos 003 y no solo 3? Porque cada período a la derecha del primero debe tener obligatoriamente **tres cifras**; si faltan centenas y decenas de mil, se completan con ceros.",
-            "Unimos los tres bloques: **45 003 080**.",
-            "Como el dígito 3 ocupa la unidad de mil (UM), su valor posicional es **3 000**."
-          ]
+          "tipo": "parrafo",
+          "texto": "En la **estimación** no hay un criterio fijo; sirve para simplificar cálculos. Por ejemplo, la diferencia entre 550 000 000 y 545 000 001 se estima en **5 000 000**."
         },
         {
-          "tipo": "ejemplo",
-          "kicker": "Ejemplo 2 · Descomposición estándar y expandida (nivel básico)",
-          "enunciado": "Un parque nacional en la Patagonia recibió **12 406 050** litros de agua lluvia en una tormenta medida en su cuenca. Escribe esta cantidad en forma estándar y en forma expandida.",
-          "pasos": [
-            "Identificamos los dígitos distintos de cero y sus columnas: 1 (DMi), 2 (UMi), 4 (CM), 6 (UM) y 5 (D).",
-            "**Forma estándar:** 10 000 000 + 2 000 000 + 400 000 + 6 000 + 50.",
-            "**Forma expandida:** 1 × 10 000 000 + 2 × 1 000 000 + 4 × 100 000 + 6 × 1 000 + 5 × 10.",
-            "Verificación rápida: si sumamos los seis valores de la forma estándar, recuperamos exactamente 12 406 050."
-          ]
+          "tipo": "parrafo",
+          "texto": "En el **redondeo** sí hay una regla: se mira solo la cifra que está a la derecha de la posición pedida."
         },
         {
-          "tipo": "ejemplo",
-          "kicker": "Ejemplo 3 · Componer una expresión desordenada con canje (nivel intermedio)",
-          "enunciado": "¿Qué número natural corresponde a la expresión 8 × 1 000 + 5 × 10 000 000 + 14 × 100 000 + 3 × 10?",
-          "pasos": [
-            "Calculamos el valor de cada término por separado: 8 000, 50 000 000, 1 400 000 y 30.",
-            "Observa el canje clave en 14 × 100 000: 14 centenas de mil equivalen a **1 unidad de millón + 4 centenas de mil** (1 400 000).",
-            "Alineamos mentalmente cada valor en la tabla posicional y sumamos: 50 000 000 + 1 400 000 + 8 000 + 30.",
-            "Número compuesto final: **51 408 030** (cincuenta y un millones cuatrocientos ocho mil treinta)."
-          ]
-        }
-      ]
-    },
-    {
-      "numero": 7,
-      "tituloCorto": "Ejemplos resueltos · Nivel intermedio y alta exigencia",
-      "subtituloIndice": "Comparación con datos reales de Chile, recta numérica y desafíos estilo Examen Libre",
-      "textoVoz": "En esta página enfrentaremos problemas de mayor exigencia, del tipo que aparece en evaluaciones exigentes y en el Examen Libre del MINEDUC.",
-      "bloques": [
-        {
-          "tipo": "subtitulo",
-          "texto": "Taller guiado (Ejemplos 4 al 6)"
-        },
-        {
-          "tipo": "ejemplo",
-          "kicker": "Ejemplo 4 · Comparar y ordenar poblaciones reales (nivel intermedio)",
-          "enunciado": "Ordena de **mayor a menor** las poblaciones aproximadas de cuatro regiones de Chile: Valparaíso (1 896 053), Biobío (1 613 059), Antofagasta (635 416) y Maule (1 123 008).",
-          "pasos": [
-            "Paso 1 (cantidad de cifras): Antofagasta tiene **6 cifras**, mientras las otras tres tienen **7 cifras**. Por lo tanto, Antofagasta es inmediatamente la **menor**.",
-            "Paso 2 (comparar las de 7 cifras en la UMi): todas comienzan con 1 (1 millón). Avanzamos a la centena de mil (CM): Valparaíso tiene 8, Biobío tiene 6 y Maule tiene 1.",
-            "Ordenamos según esa primera columna distinta (8 > 6 > 1): Valparaíso > Biobío > Maule > Antofagasta.",
-            "Respuesta final: **1 896 053 > 1 613 059 > 1 123 008 > 635 416**."
-          ]
-        },
-        {
-          "tipo": "ejemplo",
-          "kicker": "Ejemplo 5 · Problema inverso de redondeo (alta exigencia · Examen Libre)",
-          "enunciado": "Al redondear la recaudación anual de una campaña solidaria a la **unidad de millón**, el resultado fue **15 000 000**. ¿Cuál es el **menor** número entero posible y cuál es el **mayor** número entero posible que pudo tener la recaudación original?",
-          "pasos": [
-            "Para obtener 15 000 000 al redondear a la unidad de millón, el número original puede haber venido desde 14 millones y algo (subiendo) o desde 15 millones y algo (manteniéndose).",
-            "**Menor número posible:** debe tener 14 en los millones y al menos 5 en la centena de mil para subir a 15 millones. El menor de todos es **14 500 000**.",
-            "**Mayor número posible:** debe tener 15 en los millones y como máximo 4 en la centena de mil para no subir a 16 millones. El mayor de todos es **15 499 999**.",
-            "Conclusión: cualquier cantidad entre **14 500 000** y **15 499 999** (ambos incluidos) se redondea a 15 000 000."
-          ]
-        },
-        {
-          "tipo": "ejemplo",
-          "kicker": "Ejemplo 6 · Escala en la recta numérica y comparación (alta exigencia · Examen Libre)",
-          "enunciado": "En una recta numérica, una marca dice **2 400 000** y exactamente 4 espacios iguales más a la derecha aparece la marca **2 600 000**. ¿Qué número corresponde a la tercera marca después de 2 400 000?",
-          "pasos": [
-            "Calculamos la distancia total entre ambas marcas conocidas: 2 600 000 - 2 400 000 = 200 000.",
-            "Dividimos esa distancia en los 4 espacios iguales para hallar el valor de cada salto: 200 000 ÷ 4 = 50 000.",
-            "Avanzamos 3 saltos desde 2 400 000: 1.ª marca 2 450 000, 2.ª marca 2 500 000, 3.ª marca **2 550 000**.",
-            "Verificación: un salto más desde 2 550 000 da 2 600 000, confirmando que nuestra escala es exacta."
+          "tipo": "tabla",
+          "columnas": ["Paso", "Qué haces", "Redondear 354 814 520 a la DMi"],
+          "filas": [
+            ["1. Ubica la posición", "Marca la cifra de la posición pedida", "3**5**4 814 520"],
+            ["2. Mira a la derecha", "Solo la cifra vecina", "La vecina es **4**"],
+            ["3. Decide", "Si es menor que 5, la cifra se mantiene; si es mayor o igual que 5, se suma 1", "4 < 5, el 5 se mantiene"],
+            ["4. Completa", "Escribe ceros a la derecha", "**350 000 000**"]
           ]
         },
         {
           "tipo": "figura",
           "figura": {
             "tipo": "recta_numerica",
-            "rotulo": "Figura 1.6 · Ejemplo 6: cada salto vale 50 000",
-            "pie": "Cuatro espacios iguales entre 2 400 000 y 2 600 000: la tercera marca después del inicio es 2 550 000.",
-            "min": 2400000,
-            "max": 2600000,
-            "paso": 50000,
+            "rotulo": "Figura 1.6 · Redondear 354 814 520 a la decena de millón",
+            "pie": "El número está más cerca de 350 000 000 que de 360 000 000.",
+            "min": 350000000,
+            "max": 360000000,
+            "paso": 5000000,
             "puntos": [
-              {
-                "valor": 2400000,
-                "etiqueta": "inicio",
-                "color": "primario"
-              },
-              {
-                "valor": 2550000,
-                "etiqueta": "3.ª marca",
-                "color": "naranja"
-              },
-              {
-                "valor": 2600000,
-                "etiqueta": "final",
-                "color": "primario"
-              }
+              { "valor": 350000000, "etiqueta": "350 000 000", "color": "naranja" },
+              { "valor": 354814520, "etiqueta": "354 814 520", "color": "primario" }
             ],
             "salto": {
-              "desde": 2400000,
-              "hasta": 2450000,
-              "etiqueta": "+ 50 000"
+              "desde": 354814520,
+              "hasta": 350000000,
+              "etiqueta": "redondea"
             }
           }
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Cuando hay que sumar 1 a un 9",
+          "parrafos": [
+            "En el Censo 2024 se contaron **9 513 399** mujeres. Al redondear a la unidad de millón, la vecina del 9 es 5, así que 9 millones sube a 10 millones: **10 000 000**."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "La población de la Región Metropolitana en el Censo 2024 era de **7 400 741**. Redondéala a la unidad de millón y a la centena de mil.",
+          "respuesta": "A la unidad de millón: **7 000 000** (la vecina es 4). A la centena de mil: **7 400 000** (la vecina es 0)."
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Ejemplos resueltos 1 a 3",
+      "subtituloIndice": "Escribir, descomponer y componer paso a paso",
+      "textoVoz": "Revisemos tres ejemplos resueltos: escribir un número con ceros intermedios, descomponerlo en forma estándar y expandida, y componer un número a partir de grupos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Taller guiado (ejemplos 1 al 3)"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Escritura con ceros (nivel básico)",
+          "enunciado": "Escribe con cifras **«ocho millones novecientos mil tres»** e indica el valor posicional del 9.",
+          "pasos": [
+            "Separa por grupos: **8** en los millones, **900** en los miles y **003** en las unidades.",
+            "Después del primer grupo, cada grupo lleva **tres cifras**; por eso se escribe 003.",
+            "El número es **8 900 003**.",
+            "El 9 está en la centena de mil (CM): vale **900 000**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Forma estándar y expandida (nivel básico)",
+          "enunciado": "Descompón **27 501 009** en forma estándar y en forma expandida.",
+          "pasos": [
+            "Dígitos distintos de cero: 2 (DMi), 7 (UMi), 5 (CM), 1 (UM) y 9 (U).",
+            "**Forma estándar:** 20 000 000 + 7 000 000 + 500 000 + 1 000 + 9.",
+            "**Forma expandida:** 2 × 10 000 000 + 7 × 1 000 000 + 5 × 100 000 + 1 × 1 000 + 9 × 1.",
+            "Comprueba: al sumar los cinco valores se obtiene 27 501 009."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Componer a partir de grupos (nivel intermedio)",
+          "enunciado": "Escribe y lee el número formado por **20 grupos de 10 millones y 45 grupos de 1 millón**.",
+          "pasos": [
+            "20 grupos de 10 millones son 20 × 10 000 000 = 200 000 000.",
+            "45 grupos de 1 millón son 45 × 1 000 000 = 45 000 000.",
+            "Se suman ambas partes: 200 000 000 + 45 000 000 = 245 000 000.",
+            "El número es **245 000 000**: doscientos cuarenta y cinco millones."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Revisa tu escritura",
+          "parrafos": [
+            "Cuando un número tiene ceros intermedios es fácil omitir una cifra. Ubícalo en la tabla de valor posicional y cuenta cuántas cifras debe tener."
+          ]
         }
       ]
     },
     {
       "numero": 8,
-      "tituloCorto": "Laboratorio de errores frecuentes y aplicación real",
-      "subtituloIndice": "Cómo detectar las 3 trampas más comunes en pruebas de grandes números",
-      "textoVoz": "Los mejores estudiantes no son los que nunca se equivocan, sino los que saben reconocer las trampas típicas antes de caer en ellas. Analicemos tres errores reales y cómo se usan los grandes números en la vida cotidiana.",
+      "tituloCorto": "Ejemplos resueltos 4 a 6",
+      "subtituloIndice": "Ordenar datos, deducir un redondeo y construir una recta",
+      "textoVoz": "Ahora ordenaremos ciudades según sus habitantes, descubriremos a qué posición se redondeó un número y ubicaremos cantidades en una recta numérica.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "1.8 Laboratorio de errores frecuentes"
+          "texto": "Taller guiado (ejemplos 4 al 6)"
         },
         {
-          "tipo": "tabla",
-          "columnas": ["Error cometido por un estudiante", "Por qué está incorrecto", "Corrección paso a paso"],
-          "filas": [
-            ["Escribir «seis millones cuarenta mil» como 6 40 000 o 6 400 000", "Faltó el cero en la centena de mil (cada período debe tener 3 cifras)", "Períodos: 6 | 040 | 000 -> **6 040 000**"],
-            ["Afirmar que 8 950 000 > 12 100 000 porque 8 > 1", "Comparó el primer dígito sin contar primero cuántas cifras tiene cada número", "12 100 000 tiene 8 cifras y 8 950 000 tiene 7 cifras -> **12 100 000 > 8 950 000**"],
-            ["Redondear 3 498 000 a la UMi y responder 4 000 000 mirando el 9 y el 8", "Redondeó en cadena desde la derecha en vez de mirar solo el dígito vecino (4)", "El vecino de 3 UMi es **4** (< 5), por lo tanto se mantiene -> **3 000 000**"]
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Ordenar cantidades (nivel intermedio)",
+          "enunciado": "Según la tabla de tu texto, ordena de **mayor a menor** los habitantes de Rancagua (257 744), Talca (232 131), Temuco (292 518) y Puerto Montt (277 040).",
+          "pasos": [
+            "Los cuatro números tienen **6 cifras** y empiezan con 2 en la centena de mil.",
+            "En la decena de mil tienen: Temuco 9, Puerto Montt 7, Rancagua 5 y Talca 3.",
+            "Como 9 > 7 > 5 > 3, ese es el orden.",
+            "**292 518 > 277 040 > 257 744 > 232 131**: Temuco tiene más habitantes y Talca, menos."
           ]
         },
         {
-          "tipo": "subtitulo",
-          "texto": "1.9 Grandes números en la ciencia y la economía de Chile"
-        },
-        {
-          "tipo": "parrafo",
-          "texto": "Los grandes números aparecen todos los días fuera de la sala de clases. En **astronomía**, los telescopios del norte de Chile (como ALMA en Atacama) miden distancias de cientos de millones de kilómetros: Marte se acerca a la Tierra a unos 54 600 000 km, mientras que Júpiter supera los 588 000 000 km. En **economía familiar y pública**, el precio de una vivienda en Chile o el presupuesto para construir un puente se expresa en decenas o cientos de millones de pesos, y redondear bien te permite detectar de inmediato si una cuenta o un titular tiene un error de cálculo."
-        },
-        {
-          "tipo": "alerta",
-          "titulo": "Atención al escribir cifras en Chile",
-          "parrafos": [
-            "En Chile es habitual ver puntos separando miles (como $12.500.000), pero en las pruebas modernas del MINEDUC y normas internacionales se prefiere usar **espacios finos** (12 500 000) para evitar confusión con el punto decimal de las calculadoras. Acostúmbrate a leer ambos formatos sin confundirte."
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · ¿A qué posición se redondeó? (nivel desafiante)",
+          "enunciado": "**8 542 250 540** se redondeó y quedó **8 540 000 000**. ¿A qué posición se redondeó? Tiene 10 cifras, pero la regla es la misma.",
+          "pasos": [
+            "En el resultado, la última cifra distinta de cero es el 4, en la **decena de millón**.",
+            "En el número original, a la derecha de ese 4 hay un 2.",
+            "Como 2 < 5, el 4 se mantiene y a su derecha quedan ceros.",
+            "Descarta la unidad de millón: redondeado a esa posición, el número daría 8 542 000 000.",
+            "Se redondeó a la **decena de millón**."
           ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Ubicar en la recta numérica (nivel intermedio)",
+          "enunciado": "Construye una recta numérica y ubica **5 000 000**, **18 000 000**, **30 000 000** y **45 000 000**.",
+          "pasos": [
+            "El mayor es 45 000 000: la recta puede ir de 0 a 50 000 000.",
+            "Se elige una graduación de 10 000 000: 50 000 000 ÷ 10 000 000 = 5 espacios.",
+            "30 000 000 queda justo en una marca.",
+            "5 000 000 y 45 000 000 quedan a la mitad de un espacio; 18 000 000 queda entre 10 y 20 millones, más cerca de 20."
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "recta_numerica",
+            "rotulo": "Figura 1.7 · Ejemplo 6: recta graduada cada 10 000 000",
+            "pie": "La posición de cada punto respeta su distancia desde 0.",
+            "min": 0,
+            "max": 50000000,
+            "paso": 10000000,
+            "puntos": [
+              { "valor": 5000000, "etiqueta": "5 millones", "color": "primario" },
+              { "valor": 18000000, "etiqueta": "18 millones", "color": "primario" },
+              { "valor": 30000000, "etiqueta": "30 millones", "color": "primario" },
+              { "valor": 45000000, "etiqueta": "45 millones", "color": "naranja" }
+            ]
+          }
         }
       ]
     },
     {
       "numero": 9,
-      "tituloCorto": "Desafíos de transferencia y razonamiento",
-      "subtituloIndice": "Preguntas reflexivas para poner a prueba tu comprensión profunda",
-      "textoVoz": "Antes de pasar a la síntesis final, detente en estos dos desafíos de pensamiento matemático. Piensa tu respuesta antes de abrir la explicación.",
+      "tituloCorto": "Errores frecuentes y práctica: serie A",
+      "subtituloIndice": "Aprende de los errores y resuelve por tu cuenta",
+      "textoVoz": "Revisa cuatro errores frecuentes. Después resuelve la serie A en tu cuaderno y abre las respuestas solo cuando hayas terminado.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "1.10 Piensa como matemático"
+          "texto": "1.9 Errores que conviene detectar"
         },
         {
-          "tipo": "parrafo",
-          "texto": "Dominar los grandes números no consiste solo en repetir nombres de columnas de memoria, sino en ser capaz de **razonar con ellos**, estimar si un resultado tiene sentido y descubrir patrones cuando cambias una sola cifra."
-        },
-        {
-          "tipo": "pausa_reflexiva",
-          "pregunta": "Tienes las 7 tarjetas con los dígitos 0, 0, 2, 4, 5, 7, 9. ¿Cuál es el MAYOR número de 7 cifras que puedes formar, y cuál es el MENOR número válido de 7 cifras (sin que el cero quede al principio)?",
-          "respuesta": "El mayor se forma ordenando de mayor a menor: 9 754 200. Para el menor de 7 cifras, el primer dígito debe ser el menor distinto de cero (2), luego van los dos ceros y el resto de menor a mayor: 2 000 457."
-        },
-        {
-          "tipo": "pausa_reflexiva",
-          "pregunta": "Si al número 34 892 150 le sumas exactamente 2 centenas de mil y le restas 3 decenas de mil, ¿cuál es el nuevo número sin hacer una suma vertical completa?",
-          "respuesta": "Sumar 2 CM (+200 000) lleva 8 CM a 10 CM (1 UMi), subiendo el número a 35 092 150. Luego restar 3 DM (-30 000) baja el 9 de las decenas de mil a 6. El nuevo número es 35 062 150."
-        },
-        {
-          "tipo": "recuadro",
-          "titulo": "Cómo sabes que estás listo para la práctica",
-          "parrafos": [
-            "Si pudiste resolver ambos desafíos (o entendiste exactamente por qué funcionan sus respuestas), ya no estás memorizando reglas: estás **pensando en base 10**."
+          "tipo": "tabla",
+          "columnas": ["Error", "Por qué ocurre", "Corrección"],
+          "filas": [
+            ["Escribir «ocho millones novecientos mil tres» como 8 903", "Se omitieron ceros intermedios", "**8 900 003** (7 cifras)"],
+            ["Decir que 45 000 > 140 000 porque 4 > 1", "No se contaron las cifras", "**140 000 > 45 000** (6 cifras contra 5)"],
+            ["Redondear 354 814 520 a la DMi como 360 000 000", "Se miró el 8 y no la cifra vecina, que es 4", "**350 000 000**"],
+            ["Decir que 354 tiene solo 5 decenas", "Se confundió el dígito de las decenas con el total", "Tiene **35 decenas** completas"]
           ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Espacios o puntos",
+          "parrafos": [
+            "Para separar los grupos, Sumo Primero usa un espacio (18 480 000) y Casa del Saber usa un punto (9.507.032.891). Encontrarás ambas formas en tus libros."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "1.10 Práctica autónoma: serie A"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "(Básico) Compara con >, < o =: 87 300 000 y 65 900 000; 2 654 000 y 2 099 999.",
+            "(Intermedio) Completa: 19 850 000, ___, 19 950 000, 20 000 000. Y también: 19 800 000, 19 900 000, ___, 20 100 000.",
+            "(Intermedio) Para 20 000 250, ¿cuál es incorrecta? a) 20 000 000 + 200 + 50. b) 2 × 10 000 000 + 2 × 100 + 5 × 1. c) 2 DMi + 2 C + 5 D.",
+            "(Desafiante) En 125 768 245, suma 3 al dígito de las decenas y al de las decenas de millón; reduce a la mitad el de la unidad de mil y el de las centenas. ¿Qué número resulta?",
+            "(Desafiante) ¿Cuál es el mayor número de 7 cifras que tiene un 6 en la centena de mil?"
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Respuestas de la serie A: ábrelas solo después de resolver los cinco ejercicios en tu cuaderno.",
+          "respuesta": "**1:** 87 300 000 > 65 900 000 y 2 654 000 > 2 099 999. **2:** 19 900 000 y 20 000 000. **3:** la b), porque forma 20 000 205. **4:** 155 764 175. **5:** 9 699 999."
         }
       ]
     },
     {
       "numero": 10,
-      "tituloCorto": "Síntesis maestra y checklist de dominio (≥ 70 %)",
-      "subtituloIndice": "Resumen definitivo del Capítulo 1 para repasar antes de la prueba",
-      "textoVoz": "Has completado el capítulo uno de Matemática. Repasa esta síntesis final de seis puntos clave antes de pasar a la pestaña Practicar y luego Comprobar.",
+      "tituloCorto": "Práctica serie B y síntesis",
+      "subtituloIndice": "Desafíos, resumen del capítulo y lista de comprobación",
+      "textoVoz": "Resuelve la serie B, repasa la síntesis del capítulo y comprueba lo que ya sabes antes de pasar a Practicar y luego a Comprobar.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Síntesis definitiva para el Examen Libre"
+          "texto": "1.11 Práctica autónoma: serie B"
         },
         {
           "tipo": "lista_numerada",
           "items": [
-            "**Agrupa siempre de tres en tres** desde la derecha: unidades, miles y millones. Cada período a la derecha del primero debe llevar exactamente tres cifras (completa con ceros si faltan).",
-            "**Posición ≠ Valor posicional:** posición es el nombre de la columna (UMi, CM, DM); valor posicional es la cantidad de unidades que representa el dígito en ese lugar.",
-            "**Base 10:** cada salto de una columna a la izquierda multiplica por 10; un salto de tres columnas (un período completo) multiplica por 1 000.",
-            "**Dos descomposiciones:** estándar (suma de valores posicionales) y expandida (cada dígito multiplicado por 1, 10, 100, 1 000, etc.).",
-            "**Comparación segura:** primero cuenta la cantidad de cifras; solo si empatan, compara de izquierda a derecha hasta la primera columna distinta.",
-            "**Redondeo exacto:** subraya la posición objetivo, mira únicamente el dígito vecino derecho (0 a 4 se mantiene; 5 a 9 sube 1, cuidando el canje si es 9) y transforma toda la derecha en ceros."
+            "(Desafiante) Con las tarjetas 4, 1, 5, 7, 2, 6 y 3, usadas una vez cada una, forma el segundo número mayor y el segundo número menor.",
+            "(Desafiante) ¿Con cuántos grupos de 10 mil se forman 100 millones?",
+            "(Intermedio) Sol a Tierra: 149 600 000 km. Distancia máxima Tierra a Marte: 401 000 000 km. Escribe ambas en palabras, descomponlas y di cuál es mayor.",
+            "(Desafiante) ¿Cuál es la décima parte de 67 grupos de 100 millones?",
+            "(Intermedio) Redondea a la decena de millón estas poblaciones de 2011 citadas en tu libro: Chile 17 300 000, Argentina 40 500 000 y Brasil 196 700 000."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Respuestas de la serie B: ábrelas solo después de resolver los cinco ejercicios.",
+          "respuesta": "**1:** 7 654 312 y 1 234 576. **2:** 10 000 grupos. **3:** ciento cuarenta y nueve millones seiscientos mil = 100 000 000 + 40 000 000 + 9 000 000 + 600 000; cuatrocientos un millones = 400 000 000 + 1 000 000; es mayor 401 000 000. **4:** 670 000 000. **5:** Chile 20 000 000, Argentina 40 000 000 y Brasil 200 000 000."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Síntesis del capítulo"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "**Lectura:** agrupa de tres en tres desde las unidades y lee de izquierda a derecha.",
+            "**Posición y valor:** la posición es el nombre del lugar; el valor posicional es lo que representa el dígito.",
+            "**Base 10:** 10 veces es multiplicar por 10; la décima parte es dividir por 10.",
+            "**Descomposición:** estándar (suma de valores) o expandida (dígito × 1, 10, 100, etc.).",
+            "**Comparación:** primero la cantidad de cifras; si es igual, de izquierda a derecha.",
+            "**Redondeo:** mira la cifra vecina derecha; si es ≥ 5 suma 1, y completa con ceros."
           ]
         },
         {
           "tipo": "recuadro",
-          "titulo": "Checklist antes de pasar a «2. Practicar»",
+          "titulo": "Comprueba antes de pasar a «2. Practicar»",
           "parrafos": [
-            "1) Puedo leer en voz alta un número como 108 040 009 sin dudar. 2) Puedo componer una suma desordenada con ceros intermedios. 3) Puedo redondear 29 650 000 a la unidad de millón sin caer en la trampa del 9. Recuerda que para desbloquear el Módulo 2 deberás aprobar la evaluación final del Módulo 1 con **70 % o más**."
+            "**A.** Leo en voz alta 210 000 125.",
+            "**B.** Compongo 23 000 000 + 80 000 + 4.",
+            "**C.** Redondeo 8 967 033 a la unidad de millón."
           ]
         },
         {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Respuestas de la comprobación A, B y C.",
+          "respuesta": "**A:** doscientos diez millones ciento veinticinco. **B:** 23 080 004. **C:** 9 000 000."
+        },
+        {
           "tipo": "fuente",
-          "texto": "Fuente curricular: Ministerio de Educación de Chile (2026). Matemática 5.º Básico, Guía Digital del Docente Tomo 1, Unidad 1: Grandes números (págs. 14 a 34). Objetivo de Aprendizaje OA 1."
+          "texto": "Fuentes: Ministerio de Educación de Chile. Sumo Primero 5.º básico: Texto del Estudiante tomo 1 (6.ª edición, 2025), Unidad 1, capítulo 1 «Números grandes», págs. 10 a 37; Guía Digital del Docente tomo 1, capítulo 1, págs. 21 a 50. Santillana (2013), Casa del Saber Matemática 5.º básico tomo I, Unidad 1, Módulo 1 «Grandes números», págs. 14 a 27. Objetivo de Aprendizaje OA 1."
         }
       ]
     }
