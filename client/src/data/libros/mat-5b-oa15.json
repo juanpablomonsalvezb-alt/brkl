@@ -1,0 +1,880 @@
+{
+  "id": "mat-5b-oa15",
+  "oaId": "mat-5b-oa15",
+  "curso": "5.º Básico",
+  "asignatura": "Matemática",
+  "capituloEtiqueta": "Capítulo 12 · Ecuaciones e inecuaciones",
+  "fuenteMineduc": "Currículum Mineduc, Matemática 5.º Básico, OA 15. Referencias: Texto del estudiante y Casa del Saber Santillana.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Igualdad y desigualdad",
+      "subtituloIndice": "De qué trata la guía y qué palabras necesitas",
+      "textoVoz": "En esta guía vas a encontrar números desconocidos. Usarás ecuaciones cuando dos cantidades son iguales e inecuaciones cuando una es mayor o menor que otra.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "12",
+          "etiquetaUnidad": "Patrones y álgebra · OA 15",
+          "titulo": "Ecuaciones e inecuaciones de un paso"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "En una mochila hay algunos libros. Se agregan 4 y ahora son 11. Sin abrirla antes, se puede descubrir cuántos había."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Sumar y restar números naturales.",
+            "Comparar números con los signos >, < e =.",
+            "Ubicar números en la recta numérica."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Escribir ecuaciones e inecuaciones desde un problema.",
+            "Resolverlas en un paso y comprobar la respuesta.",
+            "Representar soluciones con dibujos, conjuntos y rectas."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Una **igualdad** usa el signo = e indica que los dos lados valen lo mismo, como 9 + 6 = 15. Una **desigualdad** usa > (mayor que) o < (menor que), como 9 + 6 > 12."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Una letra como **x** puede representar un número que todavía no conocemos. Ese número se llama **incógnita**."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Expresión",
+            "Qué es",
+            "Se lee"
+          ],
+          "filas": [
+            [
+              "8 + 5 = 13",
+              "Igualdad",
+              "8 más 5 es igual a 13"
+            ],
+            [
+              "x + 5 = 13",
+              "Ecuación",
+              "un número más 5 es igual a 13"
+            ],
+            [
+              "8 + 5 < 20",
+              "Desigualdad",
+              "8 más 5 es menor que 20"
+            ],
+            [
+              "x + 5 < 20",
+              "Inecuación",
+              "un número más 5 es menor que 20"
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "Una **ecuación** es una igualdad con una incógnita. Una **inecuación** es una desigualdad con una incógnita."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "La balanza",
+      "subtituloIndice": "Mantener el equilibrio para descubrir la incógnita",
+      "textoVoz": "Imagina una balanza en equilibrio. Si quitas lo mismo en los dos platos, sigue equilibrada. Así puedes dejar sola la incógnita.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Una ecuación es una balanza en equilibrio"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En el plato izquierdo hay una caja cerrada y 6 cubos. En el derecho hay 14 cubos. La balanza está nivelada, así que la ecuación es **x + 6 = 14**."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 12.1 · La balanza de x + 6 = 14",
+            "pie": "Quitar 6 cubos en ambos platos mantiene el equilibrio.",
+            "nodos": [
+              {
+                "titulo": "Plato izquierdo",
+                "detalle": "1 caja (x) y 6 cubos"
+              },
+              {
+                "titulo": "Plato derecho",
+                "detalle": "14 cubos"
+              },
+              {
+                "titulo": "Al quitar 6 en cada lado",
+                "detalle": "Queda la caja frente a 8 cubos: x = 8"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 12.2 · Los mismos pasos con símbolos",
+            "pie": "Lo que se hace en un lado se hace también en el otro.",
+            "pasos": [
+              {
+                "etiqueta": "Ecuación",
+                "expresion": "x + 6 = 14",
+                "detalle": "se plantea"
+              },
+              {
+                "etiqueta": "Restar 6",
+                "expresion": "x + 6 - 6 = 14 - 6",
+                "detalle": "en ambos lados"
+              },
+              {
+                "etiqueta": "Solución",
+                "expresion": "x = 8",
+                "detalle": "la caja tiene 8"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Regla de la balanza",
+          "parrafos": [
+            "Si se **suma o resta el mismo número en ambos lados** de una igualdad, la igualdad se mantiene."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Balanza",
+            "Ecuación",
+            "Qué se quita",
+            "Solución"
+          ],
+          "filas": [
+            [
+              "caja y 3 = 10",
+              "x + 3 = 10",
+              "3",
+              "x = 7"
+            ],
+            [
+              "caja y 9 = 12",
+              "x + 9 = 12",
+              "9",
+              "x = 3"
+            ],
+            [
+              "15 = caja y 5",
+              "15 = x + 5",
+              "5",
+              "x = 10"
+            ]
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Qué pasa si solo se quitan cubos de un plato?",
+          "respuesta": "La balanza se inclina y deja de representar una igualdad. Por eso se quita la **misma cantidad en los dos platos**."
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Ecuaciones con suma",
+      "subtituloIndice": "Restar para dejar sola la incógnita y comprobar",
+      "textoVoz": "Cuando a la incógnita se le suma un número, resta ese número en ambos lados. Después reemplaza para comprobar.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Resolver en un paso"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "**Resolver** una ecuación es averiguar qué número convierte la igualdad en verdadera. Ese valor es la **solución**."
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Mira qué número acompaña a la incógnita.",
+            "Aplica la operación **inversa** en ambos lados.",
+            "Calcula el valor de la incógnita.",
+            "**Comprueba** reemplazando en la ecuación original."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Incógnita a la izquierda",
+          "enunciado": "Resuelve **x + 27 = 63**.",
+          "pasos": [
+            "A x se le suma 27, así que se resta 27 en ambos lados.",
+            "x + 27 - 27 = 63 - 27",
+            "**x = 36**",
+            "Comprobación: 36 + 27 = 63. Verdadero."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Incógnita en segundo lugar",
+          "enunciado": "Resuelve **145 + m = 400**.",
+          "pasos": [
+            "El orden de los sumandos no cambia la suma.",
+            "m = 400 - 145",
+            "**m = 255**",
+            "Comprobación: 145 + 255 = 400. Verdadero."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Probar un valor",
+          "enunciado": "¿Es 19 la solución de **x + 34 = 52**?",
+          "pasos": [
+            "Se reemplaza x por 19: 19 + 34 = 53.",
+            "53 no es igual a 52, así que **19 no es solución**.",
+            "La solución es 52 - 34 = **18**."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Qué ecuación se resuelve calculando 90 - 41?",
+          "respuesta": "Por ejemplo, **x + 41 = 90**. Su solución es x = 49, porque 49 + 41 = 90."
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Ecuaciones con resta",
+      "subtituloIndice": "Cuando la incógnita pierde una parte o es la parte que se quita",
+      "textoVoz": "En las restas fíjate dónde está la incógnita. Si es la cantidad inicial, suma. Si es la parte que se quita, resta la diferencia al total.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "¿Dónde está la incógnita?"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En **x - 12 = 30**, x es el total inicial. En **50 - x = 18**, x es la parte que se quita. No se resuelven igual."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 12.3 · Partes y total",
+            "pie": "En toda resta, el total se separa en la parte que se quita y la parte que queda.",
+            "nodos": [
+              {
+                "titulo": "Total",
+                "detalle": "Es la suma de las dos partes"
+              },
+              {
+                "titulo": "Parte que se quita",
+                "detalle": "Total menos lo que queda"
+              },
+              {
+                "titulo": "Parte que queda",
+                "detalle": "Total menos lo que se quita"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Falta el total",
+          "enunciado": "Resuelve **x - 48 = 75**.",
+          "pasos": [
+            "A x se le resta 48, así que se suma 48 en ambos lados.",
+            "x - 48 + 48 = 75 + 48",
+            "**x = 123**",
+            "Comprobación: 123 - 48 = 75. Verdadero."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Falta lo que se quita",
+          "enunciado": "Resuelve **200 - y = 64**.",
+          "pasos": [
+            "El total es 200 y quedan 64.",
+            "La parte quitada es y = 200 - 64.",
+            "**y = 136**",
+            "Comprobación: 200 - 136 = 64. Verdadero."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Forma",
+            "Cómo se halla x",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              "x + a = b",
+              "b - a",
+              "x + 7 = 20, x = 13"
+            ],
+            [
+              "x - a = b",
+              "b + a",
+              "x - 7 = 20, x = 27"
+            ],
+            [
+              "a - x = b",
+              "a - b",
+              "20 - x = 7, x = 13"
+            ]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Sumar no siempre sirve",
+          "parrafos": [
+            "En **90 - x = 25**, sumar 90 + 25 da 115, y no se pueden quitar 115 de 90. La solución es **x = 65**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Problemas con ecuaciones",
+      "subtituloIndice": "Del enunciado al dibujo y del dibujo a la ecuación",
+      "textoVoz": "Para resolver un problema, define la incógnita, haz un diagrama, escribe la ecuación, resuélvela y responde con una oración.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Un plan de cinco pasos"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Define qué representa la incógnita.",
+            "Haz un dibujo con las partes y el total.",
+            "Escribe la ecuación.",
+            "Resuelve y comprueba.",
+            "**Responde** la pregunta con una oración."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Juntar",
+          "enunciado": "Tomás tenía algunas láminas. Le regalaron 35 y ahora tiene 120. ¿Cuántas tenía?",
+          "pasos": [
+            "x: láminas que tenía al comienzo.",
+            "Ecuación: **x + 35 = 120**.",
+            "x = 120 - 35 = 85, y 85 + 35 = 120.",
+            "**Tomás tenía 85 láminas.**"
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Total",
+            "Parte conocida",
+            "Parte desconocida"
+          ],
+          "filas": [
+            [
+              "120 láminas",
+              "35 regaladas",
+              "x que tenía"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 7 · Quitar",
+          "enunciado": "De un estanque se sacaron 230 litros y quedaron 520. ¿Cuántos litros había?",
+          "pasos": [
+            "x: litros que había.",
+            "Ecuación: **x - 230 = 520**.",
+            "x = 520 + 230 = 750, y 750 - 230 = 520.",
+            "**Había 750 litros.**"
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 8 · Comparar",
+          "enunciado": "Un cerro mide 880 m. Es 145 m más alto que otro. ¿Cuánto mide el más bajo?",
+          "pasos": [
+            "h: altura del cerro más bajo.",
+            "Ecuación: **h + 145 = 880**.",
+            "h = 880 - 145 = 735, y 735 + 145 = 880.",
+            "**El cerro más bajo mide 735 m.**"
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Qué ecuación sirve para: tenía $5.000, gasté algo y quedan $1.800?",
+          "respuesta": "Si g es lo gastado: **5.000 - g = 1.800**. Entonces g = 3.200 pesos."
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Qué es una inecuación",
+      "subtituloIndice": "Una balanza inclinada y muchas soluciones posibles",
+      "textoVoz": "Una inecuación compara cantidades que no tienen que ser iguales. Por eso puede tener varias soluciones.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "La balanza inclinada"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un plato tiene una caja y 3 cubos. El otro tiene 8 cubos y está más abajo, porque pesa más. Entonces **x + 3 < 8**."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Aquí x puede ser cualquier número natural, incluido el 0, que cumpla la condición. Se prueba uno por uno."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "x",
+            "x + 3",
+            "¿Es menor que 8?"
+          ],
+          "filas": [
+            [
+              "0",
+              "3",
+              "Sí"
+            ],
+            [
+              "3",
+              "6",
+              "Sí"
+            ],
+            [
+              "4",
+              "7",
+              "Sí"
+            ],
+            [
+              "5",
+              "8",
+              "No, es igual"
+            ],
+            [
+              "6",
+              "9",
+              "No"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Las soluciones se pueden escribir como **conjunto solución**: S = {0, 1, 2, 3, 4}."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "recta_numerica",
+            "rotulo": "Figura 12.4 · Soluciones de x + 3 < 8",
+            "pie": "Se marcan los números que cumplen. El 5 no se marca.",
+            "min": 0,
+            "max": 8,
+            "paso": 1,
+            "puntos": [
+              {
+                "valor": 0,
+                "etiqueta": "sí",
+                "color": "primario"
+              },
+              {
+                "valor": 1,
+                "etiqueta": "sí",
+                "color": "primario"
+              },
+              {
+                "valor": 2,
+                "etiqueta": "sí",
+                "color": "primario"
+              },
+              {
+                "valor": 3,
+                "etiqueta": "sí",
+                "color": "primario"
+              },
+              {
+                "valor": 4,
+                "etiqueta": "sí",
+                "color": "primario"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Ecuación e inecuación",
+          "parrafos": [
+            "**x + 3 = 8** tiene una solución: 5.",
+            "**x + 3 < 8** tiene varias: 0, 1, 2, 3 y 4."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Es 5 solución de x + 3 < 8?",
+          "respuesta": "No. 5 + 3 = 8, y 8 **no es menor** que 8."
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Resolver inecuaciones",
+      "subtituloIndice": "Usar la operación inversa y respetar el signo",
+      "textoVoz": "Las inecuaciones de un paso se resuelven sumando o restando lo mismo en ambos lados. El sentido del signo se mantiene.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Sumar o restar en ambos lados"
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Propiedad",
+          "parrafos": [
+            "Si se **suma o resta el mismo número en ambos lados** de una desigualdad, esta se mantiene. De 6 < 10 se obtiene 6 + 4 < 10 + 4."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 9 · Menor que",
+          "enunciado": "Resuelve en los naturales con el 0: **x + 14 < 20**.",
+          "pasos": [
+            "Se resta 14 en ambos lados: x < 20 - 14.",
+            "**x < 6**",
+            "S = {0, 1, 2, 3, 4, 5}.",
+            "Prueba: 5 + 14 = 19 cumple y 6 + 14 = 20 no cumple."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 10 · Mayor que",
+          "enunciado": "Resuelve **x + 9 > 15**.",
+          "pasos": [
+            "Se resta 9 en ambos lados: x > 15 - 9.",
+            "**x > 6**",
+            "S = {7, 8, 9, 10, …}. Los puntos indican que no termina."
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "recta_numerica",
+            "rotulo": "Figura 12.5 · Soluciones de x > 6",
+            "pie": "La lista sigue más allá del último número dibujado.",
+            "min": 3,
+            "max": 12,
+            "paso": 1,
+            "puntos": [
+              {
+                "valor": 7,
+                "etiqueta": "sí",
+                "color": "primario"
+              },
+              {
+                "valor": 8,
+                "etiqueta": "sí",
+                "color": "primario"
+              },
+              {
+                "valor": 9,
+                "etiqueta": "sí",
+                "color": "primario"
+              },
+              {
+                "valor": 10,
+                "etiqueta": "sí",
+                "color": "primario"
+              },
+              {
+                "valor": 11,
+                "etiqueta": "sí",
+                "color": "primario"
+              },
+              {
+                "valor": 12,
+                "etiqueta": "sí",
+                "color": "primario"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 11 · Con resta",
+          "enunciado": "Resuelve **x - 8 < 5**.",
+          "pasos": [
+            "Se suma 8 en ambos lados: x < 13.",
+            "Además, para restar 8 en los naturales, x debe ser al menos 8.",
+            "**S = {8, 9, 10, 11, 12}**"
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "El borde",
+          "parrafos": [
+            "En x < 6 el 6 **no** está incluido. En x > 6 tampoco."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Más casos",
+      "subtituloIndice": "Restas con signo mayor que e incógnita en segundo lugar",
+      "textoVoz": "Cuando haya dudas sobre el sentido de la respuesta, prueba un número menor y uno mayor que el borde.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Comprobar con el borde y sus vecinos"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Cambia el signo por = y encuentra el **número borde**.",
+            "Prueba un número menor que el borde.",
+            "Prueba un número mayor que el borde.",
+            "Escribe las soluciones que cumplen la inecuación original."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 12 · Resta y mayor que",
+          "enunciado": "Resuelve **x - 25 > 40**.",
+          "pasos": [
+            "Borde: x - 25 = 40, entonces x = 65.",
+            "Con 64 resulta 39, no cumple. Con 66 resulta 41, cumple.",
+            "**x > 65**, es decir, S = {66, 67, 68, …}."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 13 · La incógnita se quita",
+          "enunciado": "Resuelve **10 - x > 6**.",
+          "pasos": [
+            "Borde: 10 - x = 6, entonces x = 4.",
+            "Con 3 resulta 7, cumple. Con 5 resulta 5, no cumple.",
+            "**x < 4**, es decir, S = {0, 1, 2, 3}."
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "recta_numerica",
+            "rotulo": "Figura 12.6 · Soluciones de 10 - x > 6",
+            "pie": "Mientras más se quita, menos queda: solo sirven los números menores que 4.",
+            "min": 0,
+            "max": 8,
+            "paso": 1,
+            "puntos": [
+              {
+                "valor": 0,
+                "etiqueta": "sí",
+                "color": "primario"
+              },
+              {
+                "valor": 1,
+                "etiqueta": "sí",
+                "color": "primario"
+              },
+              {
+                "valor": 2,
+                "etiqueta": "sí",
+                "color": "primario"
+              },
+              {
+                "valor": 3,
+                "etiqueta": "sí",
+                "color": "primario"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Inecuación",
+            "Borde",
+            "Soluciones"
+          ],
+          "filas": [
+            [
+              "x + 20 < 24",
+              "4",
+              "0, 1, 2, 3"
+            ],
+            [
+              "x + 11 > 30",
+              "19",
+              "20, 21, 22, …"
+            ],
+            [
+              "x - 3 < 2",
+              "5",
+              "3, 4"
+            ]
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué en 10 - x > 6 la respuesta usa <?",
+          "respuesta": "Porque x es lo que **se quita**. Para que quede más de 6, hay que quitar **menos de 4**."
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Problemas con inecuaciones",
+      "subtituloIndice": "Reconocer límites máximos y mínimos",
+      "textoVoz": "Palabras como menos que, más que, supera o no alcanza indican una desigualdad. Escribe la inecuación y responde según el contexto.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Del lenguaje al signo"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Si dice",
+            "Signo",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              "menos que, no alcanza",
+              "<",
+              "x + 5 < 30"
+            ],
+            [
+              "más que, supera, sobrepasa",
+              ">",
+              "x + 5 > 30"
+            ],
+            [
+              "exactamente, completa",
+              "=",
+              "x + 5 = 30"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 14 · Carga de un ascensor",
+          "enunciado": "La carga debe ser menor que 300 kg. Ya hay 215 kg. ¿Qué masa puede tener una caja, en kilogramos enteros?",
+          "pasos": [
+            "c: masa de la caja. **215 + c < 300**.",
+            "c < 300 - 215, entonces **c < 85**.",
+            "Una caja real pesa más que 0 kg.",
+            "**Puede pesar de 1 kg a 84 kg.**"
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 15 · Meta de puntos",
+          "enunciado": "Un equipo tiene 46 puntos y necesita más de 60 para clasificar. ¿Cuántos le faltan como mínimo?",
+          "pasos": [
+            "p: puntos que suma. **46 + p > 60**.",
+            "p > 14.",
+            "El primer natural mayor que 14 es 15.",
+            "**Necesita al menos 15 puntos.**"
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 16 · Vuelto",
+          "enunciado": "Ana tiene $2.000, compra algo y le quedan más de $1.400. ¿Cuánto pudo costar, en pesos?",
+          "pasos": [
+            "g: precio. **2.000 - g > 1.400**.",
+            "Borde: g = 600. Gastando menos queda más.",
+            "**El precio es menor que 600 pesos.**"
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Si p > 14, ¿se puede responder que necesita exactamente 15?",
+          "respuesta": "No. **15 es el mínimo**, pero 16, 17 o más puntos también sirven."
+        }
+      ]
+    },
+    {
+      "numero": 10,
+      "tituloCorto": "Errores y resumen",
+      "subtituloIndice": "Lo que conviene revisar antes de terminar",
+      "textoVoz": "Repasa los errores más frecuentes y el resumen antes de pasar al apartado Práctica.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Errores frecuentes"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Error",
+            "Por qué ocurre",
+            "Forma correcta"
+          ],
+          "filas": [
+            [
+              "x + 8 = 20, x = 28",
+              "Se repitió la suma.",
+              "Se resta 8: x = 12."
+            ],
+            [
+              "x - 8 = 20, x = 12",
+              "Se restó en vez de sumar.",
+              "Se suma 8: x = 28."
+            ],
+            [
+              "30 - x = 12, x = 42",
+              "Se trató x como el total.",
+              "x = 30 - 12 = 18."
+            ],
+            [
+              "x + 2 < 7 solo tiene x = 4",
+              "Se dio una sola solución.",
+              "S = {0, 1, 2, 3, 4}."
+            ],
+            [
+              "En x > 9 se incluye 9",
+              "Se confundió el borde.",
+              "Empieza en 10."
+            ]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Revisa siempre",
+          "parrafos": [
+            "¿Definiste la incógnita? ¿Hiciste lo mismo en ambos lados? ¿Comprobaste reemplazando? ¿La respuesta tiene sentido en el problema?"
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Resumen",
+          "parrafos": [
+            "**Ecuación:** igualdad con incógnita; en estos casos tiene una solución.",
+            "**Inecuación:** desigualdad con incógnita; puede tener varias o infinitas soluciones.",
+            "**Resolver:** usar la operación inversa y comprobar con el valor o con el borde y sus vecinos."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Ahora continúa en el apartado **Práctica** para ejercitar lo aprendido."
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia para el OA 15. Referencias de alcance: Santillana, Casa del Saber Matemática 5.º, Unidad 4; Mineduc, texto del estudiante 5.º Básico, Tomo 2 capítulo 15."
+        }
+      ]
+    }
+  ]
+}
