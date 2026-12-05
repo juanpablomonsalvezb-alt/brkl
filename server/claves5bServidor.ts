@@ -57,6 +57,14 @@ const CLAVES_DETALLADAS: Record<string, ClaveEjercicioServidor> = {
   "his10-c2": { correcta: "a", explicacion: "La Zona Sur destaca por la actividad forestal (silvicultura) y la ganadería bovina." },
   "his10-c3": { correcta: "a", explicacion: "El desarrollo sustentable satisface las necesidades actuales sin comprometer los recursos futuros." },
 
+  // Matemática OA 3
+  "mat-5b-oa3-v2-d1": { correcta: "b", explicacion: "24 · 3 = 72 y, como 30 tiene un cero, el producto es 720." },
+  "mat-5b-oa3-v2-p1": { correcta: "b", explicacion: "46 · 20 = 920 y 46 · 7 = 322. La suma es 1.242." },
+  "mat-5b-oa3-v2-p2": { correcta: "b", explicacion: "Son 35 cajas con la misma cantidad: 35 · 18." },
+  "mat-5b-oa3-v2-c1": { correcta: "c", explicacion: "58 se redondea a 60 y 33 a 30: 60 · 30 = 1.800." },
+  "mat-5b-oa3-v2-c2": { correcta: "a", explicacion: "42 se separa en 40 + 2 y el 16 multiplica a las dos partes." },
+  "mat-5b-oa3-v2-c3": { correcta: "c", explicacion: "64 · 25 = 1.600 y 1.600 − 150 = 1.450." },
+
   // Inglés OA 1
   "ing1-d1": { correcta: "a", explicacion: "Para caminar en inglés siempre se usa la expresión fija «on foot»." },
   "ing1-p1": { correcta: "a", explicacion: "Con medios de transporte se usa «by» sin artículo: «by plane»." },
