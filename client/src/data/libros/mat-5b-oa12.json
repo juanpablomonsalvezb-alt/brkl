@@ -1,0 +1,696 @@
+{
+  "id": "mat-5b-oa12",
+  "oaId": "mat-5b-oa12",
+  "curso": "5.º Básico",
+  "asignatura": "Matemática",
+  "capituloEtiqueta": "Capítulo 9 · Adición y sustracción de decimales",
+  "fuenteMineduc": "Currículum Mineduc, Matemática 5.º Básico, OA 12. Referencias: Texto del estudiante y Casa del Saber Santillana.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Sumar y restar decimales",
+      "subtituloIndice": "Para qué sirve y qué necesitas saber",
+      "textoVoz": "En esta guía vas a sumar y restar números decimales hasta la milésima. La clave es juntar o quitar cifras que ocupan el mismo valor posicional.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "9",
+          "etiquetaUnidad": "Números y operaciones · OA 12",
+          "titulo": "Adición y sustracción de números decimales"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Una planta medía 1,35 m y creció 0,248 m. Un atleta bajó su marca de 14,6 s a 13,875 s. Para saber cuánto mide la planta y cuánto mejoró el atleta hay que operar con decimales."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Leer decimales hasta la milésima.",
+            "Comparar y ordenar decimales.",
+            "Sumar y restar números naturales con reserva y canje."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Escribir decimales en columna según su valor posicional.",
+            "Sumar y restar hasta la milésima, con reserva y canje.",
+            "Estimar y comprobar cada resultado."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Sumar es **juntar** o **agregar**. Restar es **quitar**, **comparar** o calcular **cuánto falta**. Con decimales las operaciones significan lo mismo que con números naturales. Lo nuevo es cuidar la posición de cada cifra."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "Se suman o restan cifras del **mismo valor posicional**: unidades con unidades, décimas con décimas, centésimas con centésimas y milésimas con milésimas."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Valor posicional",
+      "subtituloIndice": "Dónde va cada cifra y para qué sirven los ceros",
+      "textoVoz": "Antes de operar hay que saber cuánto vale cada cifra. Agregar ceros a la derecha de la parte decimal no cambia el número.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cada posición vale diez veces la siguiente"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 9.1 · De la unidad a la milésima",
+            "pie": "Hacia la derecha cada posición se obtiene dividiendo la anterior en 10 partes iguales.",
+            "pasos": [
+              {
+                "etiqueta": "Unidad",
+                "expresion": "1",
+                "detalle": "un entero"
+              },
+              {
+                "etiqueta": "Décima",
+                "expresion": "0,1",
+                "detalle": "10 forman 1"
+              },
+              {
+                "etiqueta": "Centésima",
+                "expresion": "0,01",
+                "detalle": "10 forman 0,1"
+              },
+              {
+                "etiqueta": "Milésima",
+                "expresion": "0,001",
+                "detalle": "10 forman 0,01"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Número",
+            "Unidades",
+            "Décimas",
+            "Centésimas",
+            "Milésimas"
+          ],
+          "filas": [
+            [
+              "3,408",
+              "3",
+              "4",
+              "0",
+              "8"
+            ],
+            [
+              "0,75",
+              "0",
+              "7",
+              "5",
+              "0"
+            ],
+            [
+              "12,6",
+              "12",
+              "6",
+              "0",
+              "0"
+            ],
+            [
+              "5",
+              "5",
+              "0",
+              "0",
+              "0"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En la tabla, **3,408** tiene 3 unidades, 4 décimas, 0 centésimas y 8 milésimas. El **5** es un número natural: también se puede escribir **5,000**."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Ceros que ayudan",
+          "parrafos": [
+            "Agregar ceros **a la derecha de la parte decimal** no cambia el valor: 0,7 = 0,70 = 0,700.",
+            "Un cero **entre la coma y otra cifra** sí importa: 0,7 no es igual a 0,07."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Cuál es mayor: 0,4 o 0,398?",
+          "respuesta": "Escritos con tres cifras decimales son 0,400 y 0,398. Como 400 milésimas es más que 398 milésimas, **0,4 es mayor**."
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Sumar en columna",
+      "subtituloIndice": "El procedimiento paso a paso, sin reserva",
+      "textoVoz": "Para sumar decimales en columna se alinean las comas, se completan ceros, se suma de derecha a izquierda y se baja la coma.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cuatro pasos para sumar"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Escribe un número debajo del otro, **coma bajo coma**.",
+            "Completa con ceros hasta que los dos números muestren igual número de cifras decimales.",
+            "Suma de **derecha a izquierda**, igual que con números naturales.",
+            "Pon la coma del resultado **en la misma columna** que las otras comas."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Sin reserva",
+          "enunciado": "Una caja pesa **2,413 kg** y otra pesa **3,264 kg**. ¿Cuánto pesan juntas?",
+          "pasos": [
+            "Se alinean las comas. Los dos números ya tienen tres cifras decimales.",
+            "Milésimas: 3 + 4 = 7. Centésimas: 1 + 6 = 7.",
+            "Décimas: 4 + 2 = 6. Unidades: 2 + 3 = 5.",
+            "**2,413 + 3,264 = 5,677. Juntas pesan 5,677 kg.**"
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Operación",
+            "Unidades",
+            "Décimas",
+            "Centésimas",
+            "Milésimas"
+          ],
+          "filas": [
+            [
+              "2,413",
+              "2",
+              "4",
+              "1",
+              "3"
+            ],
+            [
+              "+ 3,264",
+              "3",
+              "2",
+              "6",
+              "4"
+            ],
+            [
+              "= 5,677",
+              "5",
+              "6",
+              "7",
+              "7"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Distinta cantidad de cifras",
+          "enunciado": "Calcula **4,2 + 1,536**.",
+          "pasos": [
+            "4,2 tiene una cifra decimal y 1,536 tiene tres: se escribe **4,200**.",
+            "Milésimas: 0 + 6 = 6. Centésimas: 0 + 3 = 3. Décimas: 2 + 5 = 7. Unidades: 4 + 1 = 5.",
+            "**4,2 + 1,536 = 5,736.**"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Sumar con reserva",
+      "subtituloIndice": "Cuando una columna llega a diez o más",
+      "textoVoz": "Cuando una columna suma diez o más, diez unidades de esa posición se cambian por una de la posición de la izquierda.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Diez de una posición forman una de la siguiente"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Si en las milésimas obtienes 13, esas **13 milésimas** son **1 centésima y 3 milésimas**. Escribes el 3 y llevas 1 a las centésimas. La regla se repite en todas las columnas, también al pasar de las décimas a las unidades."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Una reserva",
+          "enunciado": "Calcula **5,127 + 2,346**.",
+          "pasos": [
+            "Milésimas: 7 + 6 = 13. Se escribe 3 y se lleva 1.",
+            "Centésimas: 2 + 4 + 1 = 7.",
+            "Décimas: 1 + 3 = 4. Unidades: 5 + 2 = 7.",
+            "**5,127 + 2,346 = 7,473.**"
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Reservas seguidas",
+          "enunciado": "Un estanque tiene **6,785 L** de agua y se agregan **3,46 L**.",
+          "pasos": [
+            "Se completa: 3,46 = 3,460.",
+            "Milésimas: 5 + 0 = 5. Centésimas: 8 + 6 = 14, se escribe 4 y se lleva 1.",
+            "Décimas: 7 + 4 + 1 = 12, se escribe 2 y se lleva 1 a las unidades.",
+            "Unidades: 6 + 3 + 1 = 10. **6,785 + 3,46 = 10,245. Hay 10,245 L.**"
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Tres sumandos y un natural",
+          "enunciado": "Calcula **8 + 0,59 + 2,614**.",
+          "pasos": [
+            "Se escriben como 8,000 + 0,590 + 2,614.",
+            "Primero 8,000 + 0,590 = 8,590.",
+            "Luego 8,590 + 2,614 = 11,204.",
+            "**El resultado es 11,204.**"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Restar en columna",
+      "subtituloIndice": "Minuendo, sustraendo y diferencia",
+      "textoVoz": "Para restar se alinean las comas, con el minuendo arriba. Se restan las cifras de derecha a izquierda.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Mismo orden, otra operación"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En una resta, el número del que se quita es el **minuendo**, lo que se quita es el **sustraendo** y el resultado es la **diferencia**. Se alinean las comas igual que en la suma, y el **minuendo va arriba**."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Sin canje",
+          "enunciado": "Una cuerda mide **7,869 m** y se cortan **2,534 m**. ¿Cuánto queda?",
+          "pasos": [
+            "Milésimas: 9 - 4 = 5. Centésimas: 6 - 3 = 3.",
+            "Décimas: 8 - 5 = 3. Unidades: 7 - 2 = 5.",
+            "**7,869 - 2,534 = 5,335. Quedan 5,335 m.**"
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "recta_numerica",
+            "rotulo": "Figura 9.2 · Restar es retroceder",
+            "pie": "Desde 3,5 se retrocede 1,2 y se llega a 2,3.",
+            "min": 0,
+            "max": 4,
+            "paso": 0.5,
+            "puntos": [
+              {
+                "valor": 3.5,
+                "etiqueta": "partida",
+                "color": "primario"
+              },
+              {
+                "valor": 2.3,
+                "etiqueta": "llegada",
+                "color": "naranja"
+              }
+            ],
+            "salto": {
+              "desde": 3.5,
+              "hasta": 2.3,
+              "etiqueta": "quitar 1,2"
+            }
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 7 · Completar ceros al restar",
+          "enunciado": "Calcula **9,75 - 4,2**.",
+          "pasos": [
+            "Se escribe 4,2 como **4,20**.",
+            "Centésimas: 5 - 0 = 5. Décimas: 7 - 2 = 5. Unidades: 9 - 4 = 5.",
+            "**9,75 - 4,2 = 5,55.**"
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "No inviertas la resta",
+          "parrafos": [
+            "Si en una columna la cifra de arriba es menor, **no** restes la de arriba a la de abajo. Hay que hacer un **canje**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Restar con canje",
+      "subtituloIndice": "Cambiar una unidad mayor por diez menores",
+      "textoVoz": "Si no alcanza en una columna, se toma uno de la posición de la izquierda y se cambia por diez de la posición actual.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Pedir a la columna vecina"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 8 · Un canje",
+          "enunciado": "Calcula **6,452 - 2,127**.",
+          "pasos": [
+            "Milésimas: a 2 no se le puede quitar 7. Se cambia 1 centésima por 10 milésimas.",
+            "Milésimas: 12 - 7 = 5. Centésimas: ahora quedan 4, y 4 - 2 = 2.",
+            "Décimas: 4 - 1 = 3. Unidades: 6 - 2 = 4.",
+            "**6,452 - 2,127 = 4,325.**"
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 9 · Canje a través de ceros",
+          "enunciado": "Tienes una barra de **5 m** y usas **1,638 m**.",
+          "pasos": [
+            "Se escribe 5 como **5,000**.",
+            "Se cambia 1 unidad por 10 décimas; 1 décima por 10 centésimas; 1 centésima por 10 milésimas.",
+            "Queda: 4 unidades, 9 décimas, 9 centésimas y 10 milésimas.",
+            "Se resta: 10 - 8 = 2; 9 - 3 = 6; 9 - 6 = 3; 4 - 1 = 3.",
+            "**5 - 1,638 = 3,362. Sobran 3,362 m.**"
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 9.3 · El mismo 5 escrito para poder restar",
+            "pie": "Las cuatro formas valen lo mismo; solo cambia cómo se agrupan.",
+            "pasos": [
+              {
+                "etiqueta": "Original",
+                "expresion": "5,000"
+              },
+              {
+                "etiqueta": "Primer canje",
+                "expresion": "4 U + 10 d"
+              },
+              {
+                "etiqueta": "Segundo canje",
+                "expresion": "4 U + 9 d + 10 c"
+              },
+              {
+                "etiqueta": "Tercer canje",
+                "expresion": "4 U + 9 d + 9 c + 10 m"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 10 · Varios canjes",
+          "enunciado": "Calcula **8,3 - 5,764**.",
+          "pasos": [
+            "Se escribe 8,3 como 8,300.",
+            "Canjeando se obtiene: 7 unidades, 12 décimas, 9 centésimas y 10 milésimas.",
+            "10 - 4 = 6; 9 - 6 = 3; 12 - 7 = 5; 7 - 5 = 2.",
+            "**8,3 - 5,764 = 2,536.**"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Estimar y comprobar",
+      "subtituloIndice": "Saber si el resultado tiene sentido",
+      "textoVoz": "Estimar antes de calcular y comprobar con la operación inversa permite descubrir errores.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Antes de calcular: estima"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Redondea cada número al **entero más cercano** y opera mentalmente. El resultado exacto debe quedar cerca. Mira la cifra de las décimas: si es 5 o más, sube al entero siguiente; si es menor que 5, mantiene el entero."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Cálculo",
+            "Estimación",
+            "Resultado exacto"
+          ],
+          "filas": [
+            [
+              "4,87 + 3,125",
+              "5 + 3 = 8",
+              "7,995"
+            ],
+            [
+              "12,09 - 5,8",
+              "12 - 6 = 6",
+              "6,29"
+            ],
+            [
+              "0,96 + 9,014",
+              "1 + 9 = 10",
+              "9,974"
+            ],
+            [
+              "15,2 - 7,945",
+              "15 - 8 = 7",
+              "7,255"
+            ]
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Después de calcular: usa la operación inversa"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 11 · Comprobar una resta",
+          "enunciado": "Alguien calculó **9,104 - 3,57 = 5,534**. ¿Está bien?",
+          "pasos": [
+            "Estimación: 9 - 4 = 5. El resultado es razonable.",
+            "Comprobación: diferencia + sustraendo = minuendo.",
+            "5,534 + 3,570 = 9,104. **El resultado es correcto.**"
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 12 · Detectar un error",
+          "enunciado": "Alguien escribió **2,5 + 0,138 = 0,163**.",
+          "pasos": [
+            "Estimación: 3 + 0 = 3. El resultado 0,163 es demasiado pequeño.",
+            "El error fue alinear por la derecha, sin respetar la coma.",
+            "Correcto: 2,500 + 0,138 = **2,638**."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Cálculo mental",
+          "parrafos": [
+            "Para sumar 3,99 puedes sumar 4 y quitar 0,01: 5,26 + 3,99 = 9,26 - 0,01 = **9,25**.",
+            "Para completar un entero busca la pareja: 0,35 + 0,65 = 1 y 0,725 + 0,275 = 1."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "El número que falta",
+      "subtituloIndice": "Encontrar sumandos, minuendos y sustraendos",
+      "textoVoz": "Cuando falta un número en una suma o en una resta, la operación inversa permite encontrarlo.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Piensa en partes y total"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 9.4 · Qué hacer según el número que falta",
+            "pie": "En una suma hay partes y total. En una resta, el minuendo cumple el papel de total.",
+            "nodos": [
+              {
+                "titulo": "Falta un sumando",
+                "detalle": "Total menos el sumando conocido."
+              },
+              {
+                "titulo": "Falta el minuendo",
+                "detalle": "Diferencia más sustraendo."
+              },
+              {
+                "titulo": "Falta el sustraendo",
+                "detalle": "Minuendo menos diferencia."
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 13 · Falta un sumando",
+          "enunciado": "**3,45 + ▢ = 8,2**",
+          "pasos": [
+            "Se resta el sumando conocido al total: 8,20 - 3,45.",
+            "8,20 - 3,45 = **4,75**.",
+            "Comprobación: 3,45 + 4,75 = 8,20."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 14 · Falta el minuendo",
+          "enunciado": "**▢ - 2,608 = 4,5**",
+          "pasos": [
+            "Se juntan la diferencia y el sustraendo: 4,500 + 2,608.",
+            "4,500 + 2,608 = **7,108**.",
+            "Comprobación: 7,108 - 2,608 = 4,500."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 15 · Falta el sustraendo",
+          "enunciado": "**10 - ▢ = 6,275**",
+          "pasos": [
+            "Se resta la diferencia al minuendo: 10,000 - 6,275.",
+            "10,000 - 6,275 = **3,725**.",
+            "Comprobación: 10 - 3,725 = 6,275."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 16 · Una fracción y un decimal",
+          "enunciado": "Calcula **3/5 + 0,125**.",
+          "pasos": [
+            "Se transforma la fracción: 3/5 = 6/10 = 0,6.",
+            "Se completa: 0,600 + 0,125.",
+            "**El resultado es 0,725.**"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Problemas",
+      "subtituloIndice": "Elegir la operación y cuidar las unidades",
+      "textoVoz": "En un problema primero se comprende la pregunta, se igualan las unidades, se calcula y se responde con una oración.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Comprender, planificar, calcular y responder"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 17 · Unidades distintas",
+          "enunciado": "Una bolsa tiene **1,4 kg** de peras y otra tiene **385 g**. ¿Cuántos kilogramos hay en total?",
+          "pasos": [
+            "Como 1 000 g = 1 kg, entonces 385 g = 0,385 kg.",
+            "Se juntan, por lo tanto se suma: 1,400 + 0,385 = 1,785.",
+            "**En total hay 1,785 kg de peras.**"
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 18 · Comparar",
+          "enunciado": "En una carrera, Ana tardó **15,32 s** y Bruno **14,875 s**. ¿Quién llegó primero y por cuánto?",
+          "pasos": [
+            "En una carrera gana el **menor** tiempo: 14,875 es menor que 15,320. Ganó Bruno.",
+            "La diferencia se calcula restando: 15,320 - 14,875 = 0,445.",
+            "**Bruno llegó primero, por 0,445 s.**"
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 19 · Dos pasos",
+          "enunciado": "Una jarra tiene **2,5 L** de jugo. Se sirven **0,35 L** y luego **0,475 L**. ¿Cuánto queda?",
+          "pasos": [
+            "Total servido: 0,350 + 0,475 = 0,825 L.",
+            "Queda: 2,500 - 0,825 = 1,675 L.",
+            "Comprobación: 1,675 + 0,825 = 2,500.",
+            "**Quedan 1,675 L de jugo.**"
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 20 · Dato intermedio",
+          "enunciado": "Un ciclista recorre **3,75 km** el lunes. El martes recorre **0,8 km** más que el lunes. ¿Cuánto recorre en los dos días?",
+          "pasos": [
+            "Martes: 3,75 + 0,80 = 4,55 km.",
+            "Los dos días: 3,75 + 4,55 = 8,30 km.",
+            "**En los dos días recorre 8,3 km.**"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 10,
+      "tituloCorto": "Errores y resumen",
+      "subtituloIndice": "Lo que conviene revisar antes de terminar",
+      "textoVoz": "Repasa los errores más frecuentes y el resumen antes de pasar al apartado Práctica.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Errores frecuentes"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Error",
+            "Por qué ocurre",
+            "Forma correcta"
+          ],
+          "filas": [
+            [
+              "4,5 + 0,23 = 0,68",
+              "Se alineó por la derecha.",
+              "4,50 + 0,23 = 4,73"
+            ],
+            [
+              "0,8 + 0,5 = 0,13",
+              "No se pasó la reserva a las unidades.",
+              "0,8 + 0,5 = 1,3"
+            ],
+            [
+              "6 - 0,4 = 0,2",
+              "Se trató el 6 como décimas.",
+              "6,0 - 0,4 = 5,6"
+            ],
+            [
+              "5,3 - 2,18 = 3,28",
+              "Se bajó el 8 sin restarlo.",
+              "5,30 - 2,18 = 3,12"
+            ],
+            [
+              "7,42 - 3,6 = 4,22",
+              "Se restó la cifra menor a la mayor.",
+              "7,42 - 3,60 = 3,82"
+            ]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Revisa siempre",
+          "parrafos": [
+            "¿Las comas quedaron en una sola columna? ¿Completaste los ceros? ¿Anotaste la reserva o el canje? ¿El resultado se parece a tu estimación?"
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Resumen",
+          "parrafos": [
+            "**Sumar y restar:** coma bajo coma, completar ceros, operar de derecha a izquierda y poner la coma en su columna.",
+            "**Reserva:** 10 de una posición forman 1 de la posición de la izquierda. **Canje:** 1 de una posición se cambia por 10 de la posición de la derecha.",
+            "**Comprobar:** una resta se revisa sumando y una suma se revisa restando."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Ahora continúa en el apartado **Práctica** para ejercitar lo aprendido."
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia para el OA 12. Referencias de alcance: Santillana, Casa del Saber Matemática 5.º, Unidad 3; Mineduc, Sumo Primero 5.º Básico, Tomo 1 capítulo 6 y Guía Digital del Docente 2026."
+        }
+      ]
+    }
+  ]
+}
