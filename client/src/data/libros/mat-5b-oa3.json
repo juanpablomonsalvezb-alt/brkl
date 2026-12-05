@@ -109,18 +109,6 @@
        }
       ]
      }
-    },
-    {
-     "tipo": "subtitulo_h3",
-     "texto": "Comprueba"
-    },
-    {
-     "tipo": "lista_numerada",
-     "items": [
-      "Escribe 52 + 52 + 52 + 52 como multiplicación y calcula.",
-      "Descompón 86 en decenas y unidades.",
-      "En 14 · 30 = 420, nombra los factores y el producto."
-     ]
     }
    ]
   },
@@ -228,19 +216,6 @@
      "tipo": "pausa_reflexiva",
      "pregunta": "¿Por qué 25 · 30 no puede ser 75?",
      "respuesta": "Porque 30 grupos de 25 son mucho más que 3 grupos de 25. Falta multiplicar por 10: el producto es 750."
-    },
-    {
-     "tipo": "subtitulo_h3",
-     "texto": "Practica"
-    },
-    {
-     "tipo": "lista_numerada",
-     "items": [
-      "Calcula 8 · 70 y 12 · 40.",
-      "Calcula 80 · 60 y 50 · 60.",
-      "Completa: 45 · ____ = 900.",
-      "Un paquete trae 50 hojas. ¿Cuántas hojas hay en 80 paquetes?"
-     ]
     }
    ]
   },
@@ -342,20 +317,6 @@
      "parrafos": [
       "Escribir 14 · 32 = 10 · 32 + 4 deja sin multiplicar el 4 por 32. Cada parte de la suma recibe el otro factor."
      ]
-    },
-    {
-     "tipo": "subtitulo_h3",
-     "texto": "Practica"
-    },
-    {
-     "tipo": "lista_numerada",
-     "items": [
-      "Calcula 5 · 69 · 2.",
-      "Calcula 15 · 22 separando el 15.",
-      "Calcula 29 · 30 usando una resta.",
-      "Calcula 36 · 8 + 36 · 2.",
-      "¿Qué propiedad muestra 53 · 21 = 21 · 53?"
-     ]
     }
    ]
   },
@@ -445,20 +406,6 @@
       "Camino A, doblar y dividir: 90 · 9 = 810.",
       "Camino B, distributiva: 45 · 20 − 45 · 2 = 900 − 90 = 810.",
       "Los dos coinciden, así que el resultado queda comprobado."
-     ]
-    },
-    {
-     "tipo": "subtitulo_h3",
-     "texto": "Practica y explica tu estrategia"
-    },
-    {
-     "tipo": "lista_numerada",
-     "items": [
-      "15 · 24",
-      "25 · 32",
-      "39 · 15",
-      "45 · 14",
-      "Si 12 · 35 = 420, ¿cuánto es 24 · 35?"
      ]
     }
    ]
@@ -567,20 +514,6 @@
       "Como el margen es pequeño, calcula: 22 · 85 = 1.870.",
       "Sí alcanza y sobran $130."
      ]
-    },
-    {
-     "tipo": "subtitulo_h3",
-     "texto": "Practica"
-    },
-    {
-     "tipo": "lista_numerada",
-     "items": [
-      "Estima 29 · 51.",
-      "Estima 74 · 26.",
-      "¿Cuál estima mejor 63 · 88: 60 · 90 o 70 · 80?",
-      "Sin calcular el exacto: ¿49 · 78 es mayor o menor que 4.000?",
-      "Una persona obtuvo 31 · 59 = 18.290. ¿Es razonable?"
-     ]
     }
    ]
   },
@@ -649,19 +582,6 @@
        3
       ]
      }
-    },
-    {
-     "tipo": "subtitulo_h3",
-     "texto": "Practica"
-    },
-    {
-     "tipo": "lista_numerada",
-     "items": [
-      "Suma los cuatro sectores de 47 · 53.",
-      "Dibuja el modelo de área de 23 · 45 y calcula.",
-      "Un sector de un modelo vale 60 · 8. ¿Cuánto es?",
-      "¿Cuánto le falta a 50 · 30 para ser igual a 52 · 36?"
-     ]
     }
    ]
   },
@@ -772,20 +692,6 @@
      "parrafos": [
       "La cifra que llevas se suma **después** de multiplicar. Además, borra o tacha las reservas de la primera fila antes de empezar la segunda, para no usarlas dos veces."
      ]
-    },
-    {
-     "tipo": "subtitulo_h3",
-     "texto": "Practica: estima y luego calcula"
-    },
-    {
-     "tipo": "lista_numerada",
-     "items": [
-      "24 · 17",
-      "63 · 45",
-      "58 · 72",
-      "86 · 94",
-      "39 · 60"
-     ]
     }
    ]
   },
@@ -840,27 +746,14 @@
      "parrafos": [
       "Leer «cada una» no basta. Identifica qué cantidad se repite, cuántas veces y qué se pregunta. En 28 filas de 35 butacas, sumar 28 + 35 = 63 no responde nada."
      ]
-    },
-    {
-     "tipo": "subtitulo_h3",
-     "texto": "Practica: expresión, estimación, cálculo y respuesta"
-    },
-    {
-     "tipo": "lista_numerada",
-     "items": [
-      "Un bus lleva 44 pasajeros. ¿Cuántos pasajeros traslada en 15 viajes llenos?",
-      "Una biblioteca recibe 26 cajas con 18 libros cada una. ¿Cuántos libros recibe?",
-      "Marta ahorra $75 al día. ¿Cuánto junta en 6 semanas completas?",
-      "Un piso rectangular tiene 27 filas de 33 baldosas y 40 están trizadas. ¿Cuántas están en buen estado?"
-     ]
     }
    ]
   },
   {
    "numero": 9,
-   "tituloCorto": "Desafíos",
-   "subtituloIndice": "Razonar, corregir y prueba tipo examen",
-   "textoVoz": "Desafíos con dígitos faltantes, cálculos que corregir, tarjetas y alternativas como en una evaluación.",
+   "tituloCorto": "Desafíos resueltos",
+   "subtituloIndice": "Dígitos escondidos, tarjetas, errores y alternativas",
+   "textoVoz": "Resolvemos paso a paso problemas no rutinarios, un cálculo con error y una pregunta con alternativas.",
    "bloques": [
     {
      "tipo": "subtitulo",
@@ -887,171 +780,90 @@
      ]
     },
     {
-     "tipo": "subtitulo",
-     "texto": "Tu turno"
-    },
-    {
-     "tipo": "lista_numerada",
-     "items": [
-      "Corrige: alguien escribió 64 · 25 = 128 + 320 = 448.",
-      "Encuentra el dígito que falta: ▢8 · 24 = 1.392.",
-      "Con los dígitos 3, 5, 6 y 9 busca el producto menor.",
-      "¿Verdadero o falso? 49 · 51 es mayor que 50 · 50. Justifica.",
-      "Encuentra dos números consecutivos cuyo producto sea 600."
+     "tipo": "ejemplo",
+     "kicker": "Encontrar el error",
+     "enunciado": "Alguien escribió 64 · 25 = 128 + 320 = 448. ¿Qué falló?",
+     "pasos": [
+      "La fila 128 salió de multiplicar 64 por 2, pero ese 2 representa 20.",
+      "La fila correcta es 64 · 20 = 1.280.",
+      "Entonces 64 · 25 = 320 + 1.280 = 1.600."
      ]
     },
     {
-     "tipo": "subtitulo",
-     "texto": "Selección múltiple"
+     "tipo": "ejemplo",
+     "kicker": "Verdadero o falso",
+     "enunciado": "¿Es verdad que 49 · 51 es mayor que 50 · 50?",
+     "pasos": [
+      "Calcula 49 · 51 = 2.499.",
+      "Calcula 50 · 50 = 2.500.",
+      "Es falso: falta 1 para igualarlos."
+     ]
     },
     {
-     "tipo": "tabla",
-     "columnas": [
-      "Pregunta",
-      "A",
-      "B",
-      "C",
-      "D"
-     ],
-     "filas": [
-      [
-       "6. ¿Cuánto es 36 · 25?",
-       "252",
-       "800",
-       "900",
-       "9.000"
-      ],
-      [
-       "7. ¿Qué expresión equivale a 18 · 43?",
-       "10 · 43 + 8",
-       "18 · 40 + 18 · 3",
-       "18 · 4 + 18 · 3",
-       "10 · 40 + 8 · 3"
-      ],
-      [
-       "8. Mejor estimación de 78 · 41",
-       "2.800",
-       "3.200",
-       "3.500",
-       "4.000"
-      ],
-      [
-       "9. 12 cajas de 36 lápices: ¿expresión?",
-       "36 + 12",
-       "36 − 12",
-       "36 · 12",
-       "36 : 12"
-      ],
-      [
-       "10. ¿Cuánto es 67 · 83?",
-       "737",
-       "5.461",
-       "5.561",
-       "6.400"
-      ]
+     "tipo": "ejemplo",
+     "kicker": "Pregunta con alternativas",
+     "enunciado": "Para 18 · 43, ¿cuál expresión es equivalente: 10 · 43 + 8 o 18 · 40 + 18 · 3?",
+     "pasos": [
+      "En 10 · 43 + 8, el 8 quedó sin multiplicar por 43.",
+      "En la otra, 43 se separa en 40 + 3 y el 18 multiplica ambas partes.",
+      "Es correcta 18 · 40 + 18 · 3."
      ]
     }
    ]
   },
   {
    "numero": 10,
-   "tituloCorto": "Respuestas",
-   "subtituloIndice": "Solucionario y lista de dominio",
-   "textoVoz": "Revisa tus respuestas, vuelve a la página donde te equivocaste y marca lo que ya dominas.",
+   "tituloCorto": "Síntesis",
+   "subtituloIndice": "Qué estrategia usar y lista de dominio",
+   "textoVoz": "Cerramos con un resumen de estrategias, sus riesgos y la lista de lo que debes dominar antes de pasar a Práctica.",
    "bloques": [
     {
      "tipo": "subtitulo",
-     "texto": "Solucionario"
+     "texto": "Resumen para decidir"
     },
     {
      "tipo": "tabla",
      "columnas": [
-      "Página",
-      "Respuestas en orden"
+      "Situación",
+      "Qué conviene",
+      "Cuidado con"
      ],
      "filas": [
       [
-       "1",
-       "4 · 52 = 208; 80 + 6; factores 14 y 30, producto 420"
+       "Factores terminados en cero",
+       "Anexar ceros",
+       "Perder un cero"
       ],
       [
-       "2",
-       "560 y 480; 4.800 y 3.000; 20; 4.000 hojas"
+       "Factor par junto a 5 o 25",
+       "Doblar y sacar la mitad",
+       "Doblar los dos"
       ],
       [
-       "3",
-       "690; 330; 870; 360; conmutativa"
+       "Factor cerca de una decena",
+       "Distributiva con resta",
+       "Repartir a medias"
       ],
       [
-       "4",
-       "360; 800; 585; 630; 840"
+       "Cualquier par de dos dígitos",
+       "Algoritmo escrito",
+       "Cero de la segunda fila y reserva"
       ],
       [
-       "5",
-       "1.500; 2.100; 60 · 90; menor, porque 50 · 80 = 4.000 y ambos factores subieron; no, cerca de 1.800 (exacto 1.829)"
+       "Antes y después de calcular",
+       "Estimar y comparar",
+       "Aceptar un resultado absurdo"
       ],
       [
-       "6",
-       "2.491; 1.035; 480; 372"
-      ],
-      [
-       "7",
-       "408; 2.835; 4.176; 8.084; 2.340"
-      ],
-      [
-       "8",
-       "660 pasajeros; 468 libros; 75 · 42 = $3.150; 891 − 40 = 851 baldosas"
+       "Problema con enunciado",
+       "Escribir la expresión",
+       "Elegir mal la operación"
       ]
      ]
     },
     {
-     "tipo": "subtitulo_h3",
-     "texto": "Página 9"
-    },
-    {
-     "tipo": "lista_numerada",
-     "items": [
-      "La segunda fila es 64 · 20 = 1.280. Entonces 64 · 25 = 320 + 1.280 = 1.600.",
-      "El dígito es 5, porque 58 · 24 = 1.392.",
-      "El menor es 36 · 59 = 2.124.",
-      "Falso: 49 · 51 = 2.499 y 50 · 50 = 2.500.",
-      "Son 24 y 25, porque 24 · 25 = 600."
-     ]
-    },
-    {
-     "tipo": "tabla",
-     "columnas": [
-      "Alternativa",
-      "Clave",
-      "Razón"
-     ],
-     "filas": [
-      [
-       "6",
-       "C",
-       "36 · 25 = 9 · 100 = 900"
-      ],
-      [
-       "7",
-       "B",
-       "43 se separa en 40 + 3"
-      ],
-      [
-       "8",
-       "B",
-       "80 · 40 = 3.200"
-      ],
-      [
-       "9",
-       "C",
-       "36 lápices repetidos 12 veces"
-      ],
-      [
-       "10",
-       "C",
-       "67 · 83 = 201 + 5.360 = 5.561"
-      ]
-     ]
+     "tipo": "parrafo",
+     "texto": "Cuando puedas explicar cada fila con un ejemplo propio, pasa al apartado **Práctica**."
     },
     {
      "tipo": "recuadro",
