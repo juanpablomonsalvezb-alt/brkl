@@ -1,0 +1,27 @@
+{
+  "asignaturas": {
+    "Matemática": "#FFCD77",
+    "Lenguaje y Comunicación": "#FF9FA8",
+    "Ciencias Naturales": "#B5E655",
+    "Historia y Geografía": "#FFA766",
+    "Historia, Geografía y Ciencias Sociales": "#FFA766",
+    "Inglés": "#7CC8FF",
+    "Artes Visuales": "#F5A8E8",
+    "Música": "#D9C2FF",
+    "Tecnología": "#6FE3F0"
+  },
+  "cursos": {
+    "1.º básico": "#FFE66D",
+    "2.º básico": "#FFC4A3",
+    "3.º básico": "#C9F27B",
+    "4.º básico": "#9BE8A8",
+    "5.º básico": "#70E0C1",
+    "6.º básico": "#7FE3E3",
+    "7.º básico": "#93D4FF",
+    "8.º básico": "#AFC4FF",
+    "1.º medio": "#CBB8FF",
+    "2.º medio": "#E8B6F5",
+    "3.º medio": "#FFB3D1",
+    "4.º medio": "#FFD3D3"
+  }
+}

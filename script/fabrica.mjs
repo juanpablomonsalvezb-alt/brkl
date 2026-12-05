@@ -1,0 +1,265 @@
+import { execFileSync, spawnSync } from 'node:child_process';
+import { createHash } from 'node:crypto';
+import { copyFileSync, existsSync, mkdirSync, readFileSync, renameSync, rmSync, statSync, writeFileSync } from 'node:fs';
+import { homedir } from 'node:os';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { parseArgs } from 'node:util';
+
+// Uso: node script/fabrica.mjs <lote.json> [--oa <id>] [--aplicar] [--reintentar <id>:<tipo>] [--sin-preparar] [--permitir-guia-corta (solo pruebas)]
+// Se ejecuta desde la raíz del repositorio. Sin --aplicar no llama a notebooklm ni escribe nada.
+const repo = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
+const CUPO = /quota|daily limit|RESOURCE_EXHAUSTED|\b429\b|rate limit/i;
+const SESION = /AUTH_REQUIRED|AUTH_ERROR|authentication (error|expired)|notebooklm login/i;
+const VENV = path.join(homedir(), '.notebooklm-venv/bin/notebooklm');
+const NOTEBOOKLM = process.env.NOTEBOOKLM_BIN || (existsSync(VENV) ? VENV : 'notebooklm');
+// Solo pruebas: el CLI simulado descarga texto y el CI no tiene ffprobe.
+const SIN_VALIDAR = process.env.FABRICA_PRUEBA_SIN_VALIDAR === '1';
+const TIPOS = {
+  video: { cli: 'video', ext: 'mp4', stream: 'video', flags: ['--format', 'explainer', '--style', 'auto'],
+    linea: 'Video: explicación horizontal.' },
+  podcast: { cli: 'audio', ext: 'm4a', stream: 'audio', flags: ['--format', 'deep-dive', '--length', 'default'],
+    linea: 'Podcast: conversación que se entiende sin imágenes.' },
+  infografia: { cli: 'infographic', ext: 'png', flags: ['--orientation', 'landscape', '--detail', 'concise', '--style', 'instructional'],
+    linea: 'Infografía: síntesis horizontal legible en teléfono y con pocos bloques de texto.' },
+};
+
+class Salida extends Error { constructor(mensaje, codigo = 1) { super(mensaje); this.codigo = codigo; } }
+const leer = file => JSON.parse(readFileSync(file, 'utf8'));
+const escribir = (file, texto) => { writeFileSync(`${file}.tmp`, texto); renameSync(`${file}.tmp`, file); };
+const json = valor => `${JSON.stringify(valor, null, 2)}\n`;
+
+// Aplana todo el contenido de una página sin depender de los tipos de bloque.
+function plano(valor, clave = '') {
+  if (valor === null || valor === undefined) return [];
+  const rotulo = clave && clave !== 'texto' ? `${clave}: ` : '';
+  if (typeof valor !== 'object') return [`${rotulo}${valor}`];
+  if (Array.isArray(valor)) {
+    const simple = valor.every(v => typeof v !== 'object');
+    if (simple && (clave === 'columnas' || clave === 'fila')) return [valor.join(' | ')];
+    return [...(clave ? [`${clave}:`] : []), ...valor.flatMap(v => plano(v, Array.isArray(v) ? 'fila' : '').map(l => `- ${l}`))];
+  }
+  return Object.entries(valor).filter(([k]) => k !== 'tipo').flatMap(([k, v]) => plano(v, k));
+}
+
+function guia(libro) {
+  return [`# ${libro.capituloEtiqueta}`, `${libro.curso} · ${libro.asignatura}`, libro.fuenteMineduc ?? '',
+    ...libro.paginas.flatMap(({ numero, tituloCorto, subtituloIndice, ...resto }) =>
+      [`## ${numero}. ${tituloCorto}`, subtituloIndice ?? '', ...plano(resto)]),
+  ].filter(Boolean).join('\n\n') + '\n';
+}
+
+function validar(tipo, file) {
+  const bytes = existsSync(file) ? statSync(file).size : 0;
+  if (!bytes) throw new Salida(`Descarga vacía o ausente: ${file}`);
+  if (SIN_VALIDAR) return;
+  const { stream } = TIPOS[tipo];
+  if (stream) {
+    const info = execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'stream=codec_type', '-of', 'json', file], { encoding: 'utf8' });
+    if (!JSON.parse(info).streams?.some(s => s.codec_type === stream)) throw new Salida(`Descarga sin pista de ${stream}: ${file}`);
+  } else {
+    execFileSync(process.execPath, ['--input-type=module', '-e', 'import s from "sharp"; await s(process.argv[1]).stats();', file], { cwd: repo });
+  }
+}
+
+function main() {
+  const { values: op, positionals } = parseArgs({ allowPositionals: true, options: {
+    oa: { type: 'string' }, aplicar: { type: 'boolean' }, reintentar: { type: 'string', multiple: true }, 'sin-preparar': { type: 'boolean' },
+    'permitir-guia-corta': { type: 'boolean' },
+  } });
+  const [rutaLote] = positionals;
+  if (!rutaLote || positionals.length > 1) throw new Salida('Uso: node script/fabrica.mjs <lote.json> [--oa <id>] [--aplicar] [--reintentar <id>:<tipo>] [--sin-preparar]');
+  if (op.aplicar && !SIN_VALIDAR && spawnSync('ffprobe', ['-version']).status !== 0) throw new Salida('Falta ffprobe: instala ffmpeg antes de usar --aplicar.');
+  let lote = leer(rutaLote);
+  if (!lote.curso || !lote.asignatura || !Array.isArray(lote.objetivos) ||
+      lote.objetivos.some(oa => !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(oa.id) || !oa.recursos)) throw new Salida('Datos del lote incompletos.');
+  const objetivos = lote.objetivos.filter(oa => !op.oa || oa.id === op.oa);
+  if (!objetivos.length) throw new Salida(`El lote no tiene el OA ${op.oa}.`);
+
+  const salida = path.resolve('media-vortice', `lote-${path.basename(rutaLote, '.json').replace(/^lote-/, '')}`);
+  const rutaEstado = path.join(salida, 'fabrica-estado.json');
+  const estado = existsSync(rutaEstado) ? leer(rutaEstado) : { pausaCupo: null, oas: {} };
+  const guardar = () => { mkdirSync(salida, { recursive: true }); escribir(rutaEstado, json(estado)); };
+  const hoy = new Date().toLocaleDateString('sv');
+  const pausa = estado.pausaCupo === hoy;
+
+  for (const par of op.reintentar ?? []) {
+    const [id, tipo] = par.split(':');
+    if (estado.oas[id]?.piezas[tipo]?.estado !== 'fallida') throw new Salida(`--reintentar ${par}: no hay una pieza fallida con ese nombre.`);
+    delete estado.oas[id].piezas[tipo];
+  }
+
+  const outro = (lote.outro ?? path.join(homedir(), 'Downloads/outro_vortice_16x9.mp4')).replace(/^~(?=\/)/, homedir());
+  if (op.aplicar && !op['sin-preparar'] && !existsSync(outro)) throw new Salida(`Falta el outro: ${outro}. Indica lote.outro o usa --sin-preparar.`);
+
+  // Se relee el lote antes de escribir: una corrida es larga y pudo registrarse un enlace entretanto.
+  let respaldado = false;
+  const cambiarLote = cambio => {
+    const actual = leer(rutaLote);
+    if (!cambio(actual)) return;
+    if (!respaldado) { copyFileSync(rutaLote, `${rutaLote}.bak`); respaldado = true; }
+    escribir(rutaLote, json(actual));
+    lote = actual;
+  };
+  const anotar = (id, tipo, archivo) => cambiarLote(actual => {
+    const recursos = actual.objetivos.find(oa => oa.id === id)?.recursos;
+    if (!recursos || recursos[tipo]?.archivo) return false;
+    recursos[tipo] = { ...recursos[tipo], archivo };
+    return true;
+  });
+
+  function nb(args, sirve) {
+    const r = spawnSync(NOTEBOOKLM, args, { encoding: 'utf8', maxBuffer: 32 * 1024 * 1024 });
+    if (r.error) throw new Salida(`No se pudo ejecutar notebooklm: ${r.error.message}`);
+    let dato = null;
+    try { dato = JSON.parse(r.stdout); } catch { /* se clasifica abajo */ }
+    if (dato && sirve(dato)) return dato;
+    const detalle = dato ? [dato.code, dato.message, dato.error].filter(v => typeof v === 'string').join(' ') : `${r.stdout}\n${r.stderr}`.trim();
+    if (SESION.test(detalle)) throw new Salida('Sesión de NotebookLM vencida: corre notebooklm login.');
+    if (CUPO.test(detalle)) {
+      estado.pausaCupo = hoy;
+      guardar();
+      throw new Salida(`Cupo diario de NotebookLM: ${detalle}. Repite mañana el mismo comando.`, 75);
+    }
+    throw new Salida(`Respuesta inesperada de notebooklm ${args.slice(0, 2).join(' ')} (código ${r.status}): ${(detalle || r.stdout).slice(0, 500)}`);
+  }
+
+  const comun = readFileSync(path.join(repo, 'docs/vortice/piloto/flujo-multimedia.txt'), 'utf8')
+    .match(/Instrucción común para NotebookLM:\s*«([^»]+)»/)?.[1].replace(/\s+/g, ' ');
+  if (!comun) throw new Salida('No se encontró la instrucción común en flujo-multimedia.txt.');
+
+  let cuadernos = null;
+  let espera = false;
+  let porPedir = false;
+
+  // Fase 1: pedir todas las piezas de todos los OA.
+  for (const oa of objetivos) {
+    const previo = estado.oas[oa.id];
+    const faltan = Object.keys(TIPOS).filter(t => !previo?.piezas[t] && !oa.recursos[t]?.archivo && !oa.recursos[t]?.url);
+    const rutaLibro = path.resolve('client/src/data/libros', `${oa.id}.json`);
+    if (!existsSync(rutaLibro)) {
+      if (faltan.length) console.warn(`AVISO ${oa.id}: falta la guía ${rutaLibro}. Se omite.`);
+      continue;
+    }
+    const libro = leer(rutaLibro);
+    const texto = guia(libro);
+    const sha = createHash('sha256').update(texto).digest('hex');
+    if (previo?.guia?.fuenteId && previo.guia.sha !== sha) console.warn(`AVISO ${oa.id}: la guía cambió después de subirla. No se vuelve a subir.`);
+    if (!faltan.length) continue;
+    const paginas = libro.paginas.length;
+    if (paginas < 8 && !op['permitir-guia-corta']) { console.warn(`AVISO ${oa.id}: guía de ${paginas} páginas: mínimo 8. No se pide nada.`); continue; }
+    if (paginas > 10 && !oa.id.startsWith('len-')) console.warn(`AVISO ${oa.id}: guía de ${paginas} páginas: máximo recomendado 10.`);
+    if (!op.aplicar) { console.log(`${oa.id}: en seco, se pedirían ${faltan.join(', ')}.`); continue; }
+    if (pausa) { porPedir = true; continue; }
+
+    const dir = path.resolve('media-vortice/notebooklm', oa.id);
+    mkdirSync(dir, { recursive: true });
+    const md = path.join(dir, `guia-${oa.id}.md`);
+    escribir(md, texto);
+    const e = estado.oas[oa.id] ??= { cuaderno: null, guia: null, piezas: {} };
+    if (!e.cuaderno) {
+      const titulo = `Vórtice ${oa.id}`;
+      cuadernos ??= nb(['list', '--json'], d => Array.isArray(d.notebooks)).notebooks;
+      e.cuaderno = cuadernos.find(c => c.title === titulo)?.id ?? nb(['create', titulo, '--json'], d => typeof d.notebook?.id === 'string').notebook.id;
+      guardar();
+    }
+    if (!e.guia?.fuenteId) {
+      const { source } = nb(['source', 'add', md, '-n', e.cuaderno, '--type', 'file', '--title', `Guía ${oa.id}`, '--timeout', '120', '--json'],
+        d => typeof d.source?.id === 'string');
+      e.guia = { sha, fuenteId: source.id, lista: false };
+      guardar();
+    }
+    if (!e.guia.lista) {
+      const r = nb(['source', 'wait', e.guia.fuenteId, '-n', e.cuaderno, '--timeout', '600', '--json'], d => ['ready', 'timeout', 'error', 'not_found'].includes(d.status));
+      if (['error', 'not_found'].includes(r.status)) {
+        e.guia = null;
+        guardar();
+        console.warn(`AVISO ${oa.id}: la guía quedó en estado ${r.status} (${r.error ?? 'sin detalle'}). Repite el comando para volver a subirla.`);
+        continue;
+      }
+      if (r.status === 'timeout') { console.log(`${oa.id}: la guía sigue en proceso.`); espera = true; continue; }
+      e.guia.lista = true;
+      guardar();
+    }
+    const instruccion = comun.replace('[curso, asignatura, módulo y OA]', `${lote.curso}, ${lote.asignatura}, módulo ${lote.modulo} y ${oa.id} (${oa.titulo.join(' ')})`);
+    for (const tipo of faltan) {
+      const { cli, flags, linea } = TIPOS[tipo];
+      const prompt = path.join(dir, `prompt-${tipo}.txt`);
+      escribir(prompt, `${instruccion}\n${linea}\n`);
+      const r = nb(['generate', cli, '-n', e.cuaderno, '-s', e.guia.fuenteId, ...flags, '--language', 'es_419', '--prompt-file', prompt, '--no-wait', '--retry', '0', '--json'],
+        d => typeof d.task_id === 'string' && d.task_id && !d.error && d.status !== 'failed');
+      e.piezas[tipo] = { estado: 'pedida', tareaId: r.task_id, artefactoId: null, archivo: null, pedidaEn: new Date().toISOString() };
+      guardar();
+      console.log(`${oa.id}: ${tipo} pedida.`);
+    }
+  }
+
+  // Fase 2: esperar y descargar.
+  for (const oa of objetivos) {
+    const e = estado.oas[oa.id];
+    for (const [tipo, p] of Object.entries(e?.piezas ?? {})) {
+      if (p.estado === 'descargada' && existsSync(p.archivo)) { if (op.aplicar) anotar(oa.id, tipo, p.archivo); continue; }
+      if (p.estado === 'fallida') { console.warn(`AVISO ${oa.id}: ${tipo} fallida. Usa --reintentar ${oa.id}:${tipo}.`); continue; }
+      if (!op.aplicar) { console.log(`${oa.id}: en seco, ${tipo} pendiente de descarga.`); continue; }
+      let r = nb(['artifact', 'poll', p.tareaId, '-n', e.cuaderno, '--json'], d => typeof d.task_id === 'string' && typeof d.status === 'string');
+      if (!pausa && ['pending', 'in_progress'].includes(r.status)) {
+        r = nb(['artifact', 'wait', p.tareaId, '-n', e.cuaderno, '--timeout', '1800', '--interval', '30', '--json'],
+          d => typeof d.artifact_id === 'string' && ['completed', 'failed', 'timeout'].includes(d.status));
+      }
+      if (r.status === 'failed') {
+        p.estado = 'fallida';
+        if (CUPO.test(r.error ?? '')) estado.pausaCupo = hoy;
+        guardar();
+        console.warn(`AVISO ${oa.id}: ${tipo} fallida (${r.error ?? 'sin detalle'}).`);
+        continue;
+      }
+      if (r.status !== 'completed') { console.log(`${oa.id}: ${tipo} en espera (${r.status}).`); espera = true; continue; }
+      const { cli, ext } = TIPOS[tipo];
+      const dir = path.resolve('media-vortice/notebooklm', oa.id);
+      mkdirSync(dir, { recursive: true });
+      const final = path.join(dir, `${oa.id}_${tipo}.${ext}`);
+      const temp = path.join(dir, `${oa.id}_${tipo}.tmp.${ext}`);
+      p.artefactoId = r.artifact_id ?? r.task_id;
+      rmSync(temp, { force: true });
+      try {
+        nb(['download', cli, temp, '-n', e.cuaderno, '-a', p.artefactoId, '--no-clobber', '--json'], d => d.status === 'downloaded' && !d.error);
+        validar(tipo, temp);
+        renameSync(temp, final);
+      } finally { rmSync(temp, { force: true }); }
+      Object.assign(p, { estado: 'descargada', archivo: final });
+      guardar();
+      anotar(oa.id, tipo, final);
+      console.log(`${oa.id}: ${tipo} descargada en ${final}`);
+    }
+  }
+
+  if (!op.aplicar) { console.log('En seco: no se llamó a notebooklm ni se escribieron archivos. Agrega --aplicar para ejecutar.'); return 0; }
+  if (op.reintentar) guardar();
+  if (estado.pausaCupo === hoy && (porPedir || espera || !pausa)) {
+    console.log('Pausa por cupo diario: repite mañana el mismo comando.');
+    return 75;
+  }
+  if (espera) console.log('Quedan piezas en espera: repite el mismo comando más tarde.');
+  if (op['sin-preparar']) return 0;
+
+  cambiarLote(actual => !actual.outro && (actual.outro = outro));
+  const preparar = spawnSync(process.execPath, [path.join(repo, 'script/preparar-lote-vortice.mjs'), path.resolve(rutaLote), salida], { stdio: 'inherit' });
+  if (preparar.status !== 0) throw new Salida('Falló la preparación del lote.');
+  const registro = path.join(salida, 'registro.json');
+  const subir = Object.entries(leer(registro)).flatMap(([id, fila]) => Object.entries(fila.recursos)
+    .filter(([, r]) => r.destino === 'youtube_no_listado' && r.estado === 'listo_para_subir')
+    .map(([tipo, r]) => [`${id} · ${tipo}`, `Archivo: ${r.archivo}`, `Miniatura: ${r.miniatura}`,
+      `Título: ${tipo === 'podcast' ? 'Podcast | ' : ''}${fila.titulo}`, 'Visibilidad: Oculto',
+      `Registrar: node script/preparar-lote-vortice.mjs ${rutaLote} --enlace ${id} ${tipo} https://youtu.be/<id>`].join('\n')));
+  const lista = path.join(salida, 'subir-youtube.txt');
+  escribir(lista, subir.length ? `${subir.join('\n\n')}\n` : 'No hay piezas pendientes de subir.\n');
+  console.log(`Paso siguiente: sube a YouTube lo indicado en ${lista}, registra los enlaces, repite este comando y simula con:\nnode --import tsx script/publicar-media.ts --lote ${registro}`);
+  return 0;
+}
+
+try {
+  process.exitCode = main();
+} catch (error) {
+  console.error(error.message);
+  process.exitCode = error.codigo === 75 ? 75 : 1;
+}

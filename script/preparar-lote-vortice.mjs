@@ -6,7 +6,7 @@ import sharp from 'sharp';
 
 // Uso: node script/preparar-lote-vortice.mjs <lote.json> [directorio de salida]
 const [, , input, output = 'media-vortice/lote-preparado'] = process.argv;
-if (!input) throw Error('Indica un JSON con curso, asignatura, colores, módulo y objetivos.');
+if (!input) throw Error('Indica un JSON con curso, asignatura, módulo y objetivos.');
 const lote = JSON.parse(readFileSync(input, 'utf8'));
 if (output === '--enlace') {
   const [, , , , id, tipo, url] = process.argv;
@@ -22,7 +22,16 @@ if (output === '--enlace') {
   console.log(`${id}: enlace de ${tipo} guardado.`);
   process.exit(0);
 }
-const { curso, asignatura, colorCurso, colorAsignatura, modulo, objetivos } = lote;
+const { curso, asignatura, modulo, objetivos } = lote;
+const paleta = JSON.parse(readFileSync(new URL('../docs/vortice/piloto/colores-portadas.json', import.meta.url), 'utf8'));
+const clave = nombre => String(nombre).normalize('NFC').toLowerCase().replace(/[º°.]/g, '').replace(/\s+/g, ' ').trim();
+const color = (grupo, nombre, campo) => {
+  const valor = lote[campo] ?? Object.entries(paleta[grupo]).find(([n]) => clave(n) === clave(nombre))?.[1];
+  if (nombre && !valor) throw Error(`Sin color para "${nombre}": indica ${campo} en el lote o agrégalo a colores-portadas.json.`);
+  return valor;
+};
+const colorCurso = color('cursos', curso, 'colorCurso');
+const colorAsignatura = color('asignaturas', asignatura, 'colorAsignatura');
 const plantilla = 'barkley-v5';
 const tipos = ['video', 'podcast', 'infografia'];
 const ids = new Set();
