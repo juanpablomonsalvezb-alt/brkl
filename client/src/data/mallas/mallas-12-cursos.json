@@ -1309,12 +1309,13 @@
         },
         {
           "oaCodigo": "OA 15",
+          "oaId": "mat-5b-oa15",
           "semestre": "S2",
           "unidad": "Módulo 3",
           "semanas": "Sem. 18–19",
           "titulo": "Ecuaciones e inecuaciones de un paso",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 17",
