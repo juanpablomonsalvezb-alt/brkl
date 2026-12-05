@@ -189,3 +189,20 @@ export function pistaPorNivel(
 ): string {
   return ejercicio.pistas[nivel - 1];
 }
+
+export interface RespuestaGuia {
+  lecciones: LeccionUniversalPiloto[];
+  asignatura?: { levelSubjectId: string } | null;
+}
+
+/**
+ * Lecciones de la guía escrita del módulo 1 de una asignatura: nada si la respuesta es de otra,
+ * y solo las de la primera unidad (el servidor las entrega ordenadas por módulo).
+ */
+export function leccionesGuiaModulo(
+  respuesta: RespuestaGuia | undefined,
+  levelSubjectId: string | undefined,
+): LeccionUniversalPiloto[] {
+  if (!levelSubjectId || respuesta?.asignatura?.levelSubjectId !== levelSubjectId) return [];
+  return respuesta.lecciones.filter((l) => l.modulo === respuesta.lecciones[0].modulo);
+}
