@@ -1,0 +1,745 @@
+{
+  "id": "mat-5b-oa14",
+  "oaId": "mat-5b-oa14",
+  "curso": "5.º Básico",
+  "asignatura": "Matemática",
+  "capituloEtiqueta": "Capítulo 11 · Patrones y reglas en sucesiones",
+  "fuenteMineduc": "Currículum Mineduc, Matemática 5.º Básico, OA 14. Referencias: Texto del estudiante y Casa del Saber Santillana.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Sucesiones y reglas",
+      "subtituloIndice": "De qué trata la guía y qué palabras necesitas",
+      "textoVoz": "En esta guía vas a descubrir la regla que explica una sucesión. Con esa regla podrás anticipar términos que todavía no están escritos.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "11",
+          "etiquetaUnidad": "Patrones y álgebra · OA 14",
+          "titulo": "Patrones y reglas en sucesiones"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Una alcancía tiene 600 pesos el lunes, 850 el martes y 1.100 el miércoles. Si todo sigue igual, se puede saber cuánto habrá el domingo sin esperar a que llegue."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Sumar, restar, multiplicar y dividir números naturales.",
+            "Sumar y restar números decimales.",
+            "Leer datos organizados en una tabla."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Descubrir la regla de formación de una sucesión.",
+            "Continuar sucesiones de números y de figuras.",
+            "Predecir un término lejano sin escribir toda la lista."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Una **sucesión** o secuencia es una lista de números o figuras escritos en un orden. Cada elemento se llama **término** y el lugar que ocupa es su **posición**. Los puntos suspensivos (…) indican que la lista continúa."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En la sucesión 7, 13, 19, 25, 31, … el primer término es 7 y el término en la cuarta posición es 25."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Posición",
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "filas": [
+            [
+              "Término",
+              "7",
+              "13",
+              "19",
+              "25"
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "El **patrón** o **regla de formación** explica cómo se obtiene cada término. Una regla bien descrita dice **dónde comienza** la sucesión y **qué se hace** para pasar de un término al siguiente."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Descubrir la regla",
+      "subtituloIndice": "Sucesiones que aumentan o disminuyen de forma constante",
+      "textoVoz": "Para descubrir una regla compara cada término con el siguiente. Si siempre se suma o se resta la misma cantidad, ya encontraste el cambio.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Compara términos vecinos"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Mira si los términos **aumentan** o **disminuyen**.",
+            "Calcula cuánto cambia del primero al segundo.",
+            "Comprueba ese cambio en **todas** las parejas siguientes.",
+            "Escribe la regla indicando el primer término y la operación."
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 11.1 · Sucesión que aumenta",
+            "pie": "En cada paso se suma 9, por lo que la sucesión crece de manera constante.",
+            "pasos": [
+              {
+                "etiqueta": "Término 1",
+                "expresion": "14",
+                "detalle": "comienzo"
+              },
+              {
+                "etiqueta": "Término 2",
+                "expresion": "23",
+                "detalle": "14 + 9"
+              },
+              {
+                "etiqueta": "Término 3",
+                "expresion": "32",
+                "detalle": "23 + 9"
+              },
+              {
+                "etiqueta": "Término 4",
+                "expresion": "41",
+                "detalle": "32 + 9"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Sucesión que disminuye",
+          "enunciado": "¿Cuál es la regla de **95, 87, 79, 71, …** y cuáles son los dos términos siguientes?",
+          "pasos": [
+            "Los términos disminuyen, así que se prueba con una resta.",
+            "95 - 87 = 8, 87 - 79 = 8 y 79 - 71 = 8.",
+            "**Regla: comienza en 95 y resta 8.**",
+            "71 - 8 = 63 y 63 - 8 = 55. **Siguen 63 y 55.**"
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Con decimales",
+          "enunciado": "Continúa la sucesión **2,4; 3,1; 3,8; 4,5; …**",
+          "pasos": [
+            "3,1 - 2,4 = 0,7. También 3,8 - 3,1 = 0,7 y 4,5 - 3,8 = 0,7.",
+            "**Regla: comienza en 2,4 y suma 0,7.**",
+            "4,5 + 0,7 = 5,2 y 5,2 + 0,7 = 5,9. **Siguen 5,2 y 5,9.**"
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Qué número falta en 120, 105, ▢, 75, 60?",
+          "respuesta": "De 120 a 105 se resta 15, y de 75 a 60 también. Entonces falta **90**, porque 105 - 15 = 90 y 90 - 15 = 75."
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Multiplicar y dividir",
+      "subtituloIndice": "Reglas que no se explican sumando lo mismo",
+      "textoVoz": "No todas las sucesiones suman o restan. Algunas multiplican o dividen siempre por el mismo número.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cuando el cambio no es constante al restar"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En **5, 10, 20, 40, …** las diferencias son 5, 10 y 20: no se repiten. En cambio, cada término es el doble del anterior. La regla es comenzar en 5 y **multiplicar por 2**."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 11.2 · Multiplicar por 2",
+            "pie": "Las diferencias cambian, pero el factor se mantiene.",
+            "pasos": [
+              {
+                "etiqueta": "Término 1",
+                "expresion": "5",
+                "detalle": "comienzo"
+              },
+              {
+                "etiqueta": "Término 2",
+                "expresion": "10",
+                "detalle": "5 · 2"
+              },
+              {
+                "etiqueta": "Término 3",
+                "expresion": "20",
+                "detalle": "10 · 2"
+              },
+              {
+                "etiqueta": "Término 4",
+                "expresion": "40",
+                "detalle": "20 · 2"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Dividir",
+          "enunciado": "Describe la regla de **640, 320, 160, 80, …** y encuentra el sexto término.",
+          "pasos": [
+            "Cada término es la mitad del anterior: 640 : 2 = 320 y 320 : 2 = 160.",
+            "**Regla: comienza en 640 y divide por 2.**",
+            "Quinto término: 80 : 2 = 40.",
+            "**Sexto término: 40 : 2 = 20.**"
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Dos números no bastan",
+          "parrafos": [
+            "Si solo ves **2, 6**, la regla podría ser sumar 4 o multiplicar por 3. El tercer término permite decidir: con 10 se suma 4; con 18 se multiplica por 3."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Si los términos",
+            "Prueba primero",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              "Aumentan lo mismo",
+              "Sumar",
+              "4, 10, 16, 22"
+            ],
+            [
+              "Disminuyen lo mismo",
+              "Restar",
+              "50, 43, 36, 29"
+            ],
+            [
+              "Crecen cada vez más",
+              "Multiplicar",
+              "2, 6, 18, 54"
+            ],
+            [
+              "Bajan cada vez menos",
+              "Dividir",
+              "81, 27, 9, 3"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Construir sucesiones",
+      "subtituloIndice": "Escribir términos a partir de una regla y reconocer reglas especiales",
+      "textoVoz": "También puedes hacer el camino inverso: te dan la regla y tú escribes la sucesión. Algunas reglas cambian en cierto punto o usan dos términos anteriores.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "De la regla a la sucesión"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Seguir una instrucción",
+          "enunciado": "Escribe seis términos: **comienza en 18,5 y resta 2,5**.",
+          "pasos": [
+            "Primer término: 18,5. Segundo: 18,5 - 2,5 = 16.",
+            "Tercero: 16 - 2,5 = 13,5. Cuarto: 13,5 - 2,5 = 11.",
+            "Quinto: 8,5. Sexto: 6.",
+            "**Sucesión: 18,5; 16; 13,5; 11; 8,5; 6.**"
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Reglas que cambian"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Dos tramos",
+          "enunciado": "Comienza en 4, suma 5 hasta el cuarto término y desde el quinto suma 2. Escribe siete términos.",
+          "pasos": [
+            "Primer tramo: 4, 9, 14, 19.",
+            "Desde el quinto término: 19 + 2 = 21.",
+            "Luego 23 y 25.",
+            "**Sucesión: 4, 9, 14, 19, 21, 23, 25.**"
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Por eso una predicción vale **si la regla se mantiene**. Cuando un problema dice que la sucesión tiene un único patrón, puedes usar la misma operación hasta el final."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Reglas que usan dos términos"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En **2, 5, 7, 12, 19, 31, …** cada término, desde el tercero, es la **suma de los dos anteriores**: 2 + 5 = 7, 5 + 7 = 12 y 7 + 12 = 19. El que sigue es 19 + 31 = 50. La conocida sucesión de Fibonacci, 1, 1, 2, 3, 5, 8, …, funciona de este modo."
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Patrones en figuras",
+      "subtituloIndice": "Contar con orden y llevar las figuras a una tabla",
+      "textoVoz": "En una sucesión de figuras, cuenta los elementos de cada una y observa qué parte se repite al pasar a la siguiente.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Hexágonos hechos con palitos"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Se arma una fila de hexágonos pegados. La figura 1 tiene un hexágono y usa 6 palitos. Cada figura nueva agrega un hexágono que **comparte un lado** con el anterior, así que solo necesita 5 palitos más."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 11.3 · Qué cambia y qué se repite",
+            "pie": "Cada figura conserva la anterior y agrega un grupo igual de palitos.",
+            "nodos": [
+              {
+                "titulo": "Figura 1",
+                "detalle": "1 palito inicial y 1 grupo de 5: 6 palitos"
+              },
+              {
+                "titulo": "Figura 2",
+                "detalle": "1 palito inicial y 2 grupos de 5: 11 palitos"
+              },
+              {
+                "titulo": "Figura 3",
+                "detalle": "1 palito inicial y 3 grupos de 5: 16 palitos"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Figura",
+            "Cuenta",
+            "Palitos"
+          ],
+          "filas": [
+            [
+              "1",
+              "1 + 5",
+              "6"
+            ],
+            [
+              "2",
+              "1 + 5 + 5",
+              "11"
+            ],
+            [
+              "3",
+              "1 + 5 + 5 + 5",
+              "16"
+            ],
+            [
+              "4",
+              "1 + 5 + 5 + 5 + 5",
+              "21"
+            ],
+            [
+              "10",
+              "1 + 10 · 5",
+              "51"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Figura 24",
+          "enunciado": "¿Cuántos palitos tiene la figura 24?",
+          "pasos": [
+            "El número de grupos de 5 coincide con el número de la figura: hay 24 grupos.",
+            "24 · 5 = 120.",
+            "Se agrega el palito inicial: 120 + 1 = 121.",
+            "**La figura 24 tiene 121 palitos.**"
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "No cuentes dos veces",
+          "parrafos": [
+            "El lado compartido es un solo palito. Multiplicar 24 · 6 daría 144, porque cuenta repetidos los lados que unen hexágonos."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Predecir términos",
+      "subtituloIndice": "Llegar lejos contando cuántos saltos hay",
+      "textoVoz": "Para hallar un término lejano cuenta los saltos. Desde el primer término hasta la posición veinte hay diecinueve saltos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Saltos entre posiciones"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En **6, 10, 14, 18, …** se suma 4. Para llegar al segundo término se da 1 salto, al tercero 2 saltos y al cuarto 3 saltos. Siempre hay **un salto menos** que la posición."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Posición",
+            "Saltos",
+            "Cálculo",
+            "Término"
+          ],
+          "filas": [
+            [
+              "1",
+              "0",
+              "6",
+              "6"
+            ],
+            [
+              "2",
+              "1",
+              "6 + 1 · 4",
+              "10"
+            ],
+            [
+              "3",
+              "2",
+              "6 + 2 · 4",
+              "14"
+            ],
+            [
+              "4",
+              "3",
+              "6 + 3 · 4",
+              "18"
+            ],
+            [
+              "30",
+              "29",
+              "6 + 29 · 4",
+              "122"
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Para una sucesión que suma o resta lo mismo",
+          "parrafos": [
+            "**Término buscado:** primer término más (o menos) la cantidad de saltos multiplicada por el cambio.",
+            "**Cantidad de saltos:** posición menos 1."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 7 · Bajando",
+          "enunciado": "Encuentra el término 15 de **200, 194, 188, 182, …**",
+          "pasos": [
+            "El cambio es restar 6.",
+            "Hasta la posición 15 hay 15 - 1 = 14 saltos.",
+            "14 · 6 = 84.",
+            "**200 - 84 = 116. El término 15 es 116.**"
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 8 · Multiplicando",
+          "enunciado": "Encuentra el séptimo término de **3, 6, 12, 24, …**",
+          "pasos": [
+            "La regla es multiplicar por 2.",
+            "Aquí no sirve la fórmula de los saltos que suman: se multiplica paso a paso.",
+            "Quinto: 48. Sexto: 96.",
+            "**Séptimo término: 192.**"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Hallar la posición",
+      "subtituloIndice": "Saber dónde está un número o si pertenece a la sucesión",
+      "textoVoz": "A veces conoces el término y buscas su posición. Calcula cuánto se avanzó desde el comienzo y divide por el cambio.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "El camino de vuelta"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 11.4 · De un término a su posición",
+            "pie": "Se deshace el cálculo: primero se resta, luego se divide y al final se suma 1.",
+            "pasos": [
+              {
+                "etiqueta": "Distancia",
+                "expresion": "82 - 7 = 75",
+                "detalle": "desde el primer término"
+              },
+              {
+                "etiqueta": "Saltos",
+                "expresion": "75 : 5 = 15",
+                "detalle": "cada salto mide 5"
+              },
+              {
+                "etiqueta": "Posición",
+                "expresion": "15 + 1 = 16",
+                "detalle": "se cuenta el primero"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En la sucesión **7, 12, 17, 22, …** el número 82 ocupa la **posición 16**. Comprobación: 7 + 15 · 5 = 82."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 9 · ¿Pertenece?",
+          "enunciado": "¿Está el número 60 en **7, 12, 17, 22, …**?",
+          "pasos": [
+            "La distancia desde el comienzo es 60 - 7 = 53.",
+            "53 : 5 = 10 y sobran 3: no hay una cantidad entera de saltos.",
+            "**El 60 no pertenece.** La sucesión pasa de 57 a 62."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 10 · Sucesión que disminuye",
+          "enunciado": "¿Qué posición ocupa el 69 en **150, 141, 132, 123, …**?",
+          "pasos": [
+            "Se resta 9 en cada paso.",
+            "Distancia recorrida: 150 - 69 = 81.",
+            "Saltos: 81 : 9 = 9.",
+            "**Posición: 9 + 1 = 10.**"
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "En la sucesión 4, 8, 12, 16, …, ¿puede aparecer el 90?",
+          "respuesta": "No. Todos sus términos son múltiplos de 4, y 90 dividido por 4 deja resto 2. La sucesión pasa de 88 a 92."
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Cantidades que cambian juntas",
+      "subtituloIndice": "Relacionar dos columnas y escribir una expresión con x",
+      "textoVoz": "Cuando dos cantidades cambian juntas, busca la operación que lleva de una a la otra en cada fila. Esa relación se puede escribir usando la letra x.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Mira hacia abajo y hacia el lado"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Triciclos",
+            "1",
+            "2",
+            "3",
+            "7"
+          ],
+          "filas": [
+            [
+              "Ruedas",
+              "3",
+              "6",
+              "9",
+              "21"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Al avanzar por las ruedas se suma 3. Pero la relación **entre las dos cantidades** es otra: las ruedas son el número de triciclos **multiplicado por 3**. Con x triciclos hay **x · 3** ruedas."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Expresión algebraica",
+          "parrafos": [
+            "Combina letras, números y operaciones. La letra representa una cantidad que **puede variar**. Al reemplazarla por un número se calcula el **valor** de la expresión."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "En palabras",
+            "Expresión",
+            "Si x = 8"
+          ],
+          "filas": [
+            [
+              "Cuatro más que x",
+              "x + 4",
+              "12"
+            ],
+            [
+              "El triple de x",
+              "x · 3",
+              "24"
+            ],
+            [
+              "Seis menos que x",
+              "x - 6",
+              "2"
+            ],
+            [
+              "El doble de x, más 5",
+              "x · 2 + 5",
+              "21"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 11 · Arriendo de una bicicleta",
+          "enunciado": "Se cobran 1.500 pesos fijos más 800 pesos por cada hora. ¿Cuánto cuestan 6 horas?",
+          "pasos": [
+            "La cantidad que varía es el número de horas: x.",
+            "Expresión del precio: **x · 800 + 1.500**.",
+            "Con x = 6: 6 · 800 + 1.500 = 4.800 + 1.500.",
+            "**El arriendo cuesta 6.300 pesos.**"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Del patrón a la expresión",
+      "subtituloIndice": "Encontrar la fórmula y usarla para resolver problemas",
+      "textoVoz": "Si una sucesión suma siempre lo mismo, ese número multiplica a x. Luego se ajusta para que coincida el primer término.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Armar la expresión"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Calcula cuánto aumenta cada término: ese número multiplica a x.",
+            "Compara el resultado de la posición 1 con el primer término.",
+            "Suma o resta lo que falte para que coincidan.",
+            "Comprueba la expresión con la posición 2 y la posición 3."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 12 · Butacas de un teatro",
+          "enunciado": "La primera fila tiene 14 butacas, la segunda 17 y la tercera 20. ¿Cuántas tiene la fila x? ¿Y la fila 18?",
+          "pasos": [
+            "Aumentan de 3 en 3, así que aparece x · 3.",
+            "En la fila 1, 1 · 3 = 3 y faltan 11 para llegar a 14.",
+            "Expresión: **x · 3 + 11**. En la fila 2: 6 + 11 = 17. Correcto.",
+            "**Fila 18: 18 · 3 + 11 = 65 butacas.**"
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 13 · Meta de ahorro",
+          "enunciado": "Javier junta 2.500 pesos la primera semana y agrega 750 cada semana siguiente. ¿En qué semana llega a 7.000 pesos?",
+          "pasos": [
+            "Falta avanzar 7.000 - 2.500 = 4.500 pesos.",
+            "4.500 : 750 = 6 saltos.",
+            "La semana es 6 + 1 = 7.",
+            "**Llega a 7.000 pesos en la semana 7.**"
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Los palitos de los hexágonos siguen la expresión x · 5 + 1. ¿Qué figura usa 76 palitos?",
+          "respuesta": "Se quita el palito inicial: 76 - 1 = 75. Luego 75 : 5 = 15. Es la **figura 15**."
+        }
+      ]
+    },
+    {
+      "numero": 10,
+      "tituloCorto": "Errores y resumen",
+      "subtituloIndice": "Lo que conviene revisar antes de terminar",
+      "textoVoz": "Repasa los errores más frecuentes y el resumen antes de pasar al apartado Práctica.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Errores frecuentes"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Error",
+            "Por qué ocurre",
+            "Forma correcta"
+          ],
+          "filas": [
+            [
+              "En 3, 6, 12 sigue 18",
+              "Solo se miró 6 - 3 y luego se sumó 6.",
+              "Se multiplica por 2: sigue 24."
+            ],
+            [
+              "Término 10 de 5, 8, 11: 35",
+              "Se usaron 10 saltos.",
+              "Son 9 saltos: 5 + 9 · 3 = 32."
+            ],
+            [
+              "Triciclos: x + 3 ruedas",
+              "Se miró solo la columna de ruedas.",
+              "Relación por fila: x · 3."
+            ],
+            [
+              "En 40, 34, 28 sigue 34",
+              "No se revisó que disminuye.",
+              "Se resta 6: sigue 22."
+            ],
+            [
+              "x · 2 + 5 con x = 4 es 28",
+              "Se sumó antes de multiplicar.",
+              "4 · 2 + 5 = 13."
+            ]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Revisa siempre",
+          "parrafos": [
+            "¿La regla sirve para todas las parejas de términos? ¿Contaste bien los saltos? ¿La expresión funciona en las primeras posiciones?"
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Resumen",
+          "parrafos": [
+            "**Regla:** indica el primer término y la operación que lleva al siguiente.",
+            "**Predecir:** con cambio constante, los saltos son la posición menos 1.",
+            "**Expresar:** con x se describe cualquier posición, y se comprueba reemplazando por 1, 2 y 3."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Ahora continúa en el apartado **Práctica** para ejercitar lo aprendido."
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia para el OA 14. Referencias de alcance: Santillana, Casa del Saber Matemática 5.º, Unidad 4; Mineduc, texto del estudiante 5.º Básico, Tomo 1 capítulo 7 y Guía Digital del Docente 2026."
+        }
+      ]
+    }
+  ]
+}
