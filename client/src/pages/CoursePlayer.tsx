@@ -37,7 +37,7 @@ import { TextbookViewer } from "@/components/TextbookViewer";
 import { EvaluationQuiz } from "@/components/EvaluationQuiz";
 import { GeminiCopilotButton } from "@/components/GeminiCopilotButton";
 import { etiquetaEvaluacion, type EvaluationFunction } from "@shared/clasificacionEvaluacion";
-import type { LeccionUniversalPiloto } from "@shared/aulaUniversal";
+import { leccionesGuiaModulo, type RespuestaGuia } from "@shared/aulaUniversal";
 import GuiaEstudioModulo from "@/components/vortice/GuiaEstudioModulo";
 import "./vortice/curso.css";
 import { PieChart, Pie, Cell, ResponsiveContainer } from "recharts";
@@ -57,20 +57,6 @@ export default function CoursePlayer() {
   const { user, isLoading, isAuthenticated } = useAuth();
   const { toast } = useToast();
   const [verGuiaModulo, setVerGuiaModulo] = useState(false);
-  const esMatematica = courseId.toLowerCase().includes("matematica");
-
-  const guiaPilotoQuery = useQuery<{ lecciones: LeccionUniversalPiloto[] }>({
-    queryKey: ["/api/vortice/aula/piloto"],
-    queryFn: async () => {
-      const res = await fetch("/api/vortice/aula/piloto", { credentials: "include" });
-      if (!res.ok) return { lecciones: [] };
-      return res.json();
-    },
-    enabled: Boolean(isAuthenticated && esMatematica),
-    retry: false,
-  });
-  const guiaLecciones = guiaPilotoQuery.data?.lecciones ?? [];
-
   const parts = courseId.split("-");
   const levelCode = parts[0];
   const subjectLabel = parts.slice(1).map(p => p.charAt(0).toUpperCase() + p.slice(1)).join(" ");
@@ -138,6 +124,7 @@ export default function CoursePlayer() {
   });
 
   const { data: calendarData, isPending: calendarPending, isError: calendarError } = useQuery<{
+    levelSubjectId: string;
     academicYear: number;
     modules: Array<{
       moduleNumber: number;
@@ -159,6 +146,21 @@ export default function CoursePlayer() {
     },
     enabled: !!courseId
   });
+
+  // Guía escrita: solo la de esta asignatura. courseId es un slug; el id real lo entrega el calendario.
+  // Clave propia: VorticeAula usa [url, id] con otra queryFn y no deben compartir caché.
+  const levelSubjectId = calendarData?.levelSubjectId;
+  const guiaPilotoQuery = useQuery<RespuestaGuia>({
+    queryKey: ["/api/vortice/aula/piloto", "guia-curso", levelSubjectId],
+    queryFn: async () => {
+      const res = await fetch(`/api/vortice/aula/piloto?levelSubjectId=${encodeURIComponent(levelSubjectId!)}`, { credentials: "include" });
+      if (!res.ok) return { lecciones: [] };
+      return res.json();
+    },
+    enabled: Boolean(isAuthenticated && levelSubjectId),
+    retry: false,
+  });
+  const guiaLecciones = leccionesGuiaModulo(guiaPilotoQuery.data, levelSubjectId);
 
   const modules = calendarData?.modules ?? [];
   const completedModules = modules.filter(module => module.status === "completed").length;
@@ -873,7 +875,7 @@ export default function CoursePlayer() {
                           </p>
                         ) : (
                           <p className="text-sm text-muted-foreground">
-                            La guía escrita de este módulo aún está en preparación. Puedes consultar la guía piloto completa en Matemática · Módulo 1.
+                            La guía escrita de este módulo aún está en preparación.
                           </p>
                         )}
                       </div>
