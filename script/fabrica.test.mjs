@@ -99,6 +99,15 @@ test('guía de menos de 8 páginas no pide nada y los demás OA siguen', () => {
   assert.deepEqual(Object.keys(e.estado().oas), ['oa-b']);
 });
 
+test('Lenguaje puede pasar de 10 páginas sin aviso', () => {
+  const e = escenario(['len-a', 'oa-a']);
+  e.libro('len-a', 'Larga', 12);
+  e.libro('oa-a', 'Larga', 12);
+  const r = e.correr([]);
+  assert.match(r.stderr, /oa-a: guía de 12 páginas: máximo recomendado 10/);
+  assert.doesNotMatch(r.stderr, /len-a/);
+});
+
 test('portadas: colores por tabla, respeta los del lote y avisa si faltan', () => {
   const dir = mkdtempSync(path.join(tmpdir(), 'colores-'));
   symlinkSync(path.join(aqui, '../client'), path.join(dir, 'client'));

@@ -144,7 +144,7 @@ function main() {
     if (!faltan.length) continue;
     const paginas = libro.paginas.length;
     if (paginas < 8 && !op['permitir-guia-corta']) { console.warn(`AVISO ${oa.id}: guía de ${paginas} páginas: mínimo 8. No se pide nada.`); continue; }
-    if (paginas > 10) console.warn(`AVISO ${oa.id}: guía de ${paginas} páginas: máximo recomendado 10.`);
+    if (paginas > 10 && !oa.id.startsWith('len-')) console.warn(`AVISO ${oa.id}: guía de ${paginas} páginas: máximo recomendado 10.`);
     if (!op.aplicar) { console.log(`${oa.id}: en seco, se pedirían ${faltan.join(', ')}.`); continue; }
     if (pausa) { porPedir = true; continue; }
 
