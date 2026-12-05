@@ -108,7 +108,7 @@
         },
         {
           "tipo": "parrafo",
-          "texto": "Imagina que ves escrito el número `348205917` todo pegado. A primera vista cuesta leerlo. Por eso, en matemática y en los textos oficiales del MINEDUC agrupamos las cifras de **derecha a izquierda** en bloques de tres dígitos llamados **períodos** (o clases), separados por un pequeño espacio: `348 205 917`."
+          "texto": "Imagina que ves escrito el número 348205917 todo pegado. A primera vista cuesta leerlo. Por eso, en matemática y en los textos oficiales del MINEDUC agrupamos las cifras de **derecha a izquierda** en bloques de tres dígitos llamados **períodos** (o clases), separados por un pequeño espacio: 348 205 917."
         },
         {
           "tipo": "parrafo",
@@ -307,12 +307,12 @@
           "tipo": "recuadro",
           "titulo": "Estrategia infalible para componer números desordenados",
           "parrafos": [
-            "Cuando en un ejercicio te entreguen una descomposición **desordenada** (por ejemplo: `7 × 1 000 + 3 × 10 000 000 + 5 × 100 + 2`), dibuja primero 9 rayitas agrupadas de tres en tres (`_ _ _  _ _ _  _ _ _`), coloca cada dígito en su columna exacta y rellena con **0** todos los espacios que queden vacíos a la derecha del primer dígito."
+            "Cuando en un ejercicio te entreguen una descomposición **desordenada** (por ejemplo: 7 × 1 000 + 3 × 10 000 000 + 5 × 100 + 2), dibuja primero 9 rayitas agrupadas de tres en tres (_ _ _  _ _ _  _ _ _), coloca cada dígito en su columna exacta y rellena con **0** todos los espacios que queden vacíos a la derecha del primer dígito."
           ]
         },
         {
           "tipo": "pausa_reflexiva",
-          "pregunta": "¿Qué número se forma al componer `4 × 10 000 000 + 6 × 100 000 + 9 × 10`? Verifica cuántos ceros quedan en el medio.",
+          "pregunta": "¿Qué número se forma al componer 4 × 10 000 000 + 6 × 100 000 + 9 × 10? Verifica cuántos ceros quedan en el medio.",
           "respuesta": "Se forma 40 600 090 (cuarenta millones seiscientos mil noventa). Quedan ceros en UMi, DM, UM, C y U."
         }
       ]
@@ -330,7 +330,7 @@
         {
           "tipo": "lista_numerada",
           "items": [
-            "**Paso 1 (cuenta la cantidad de cifras):** entre dos números naturales, siempre es mayor el que tiene **más cifras**, sin importar con qué dígito comience. Por ejemplo, `10 000 000` (8 cifras) es mayor que `9 999 999` (7 cifras).",
+            "**Paso 1 (cuenta la cantidad de cifras):** entre dos números naturales, siempre es mayor el que tiene **más cifras**, sin importar con qué dígito comience. Por ejemplo, 10 000 000 (8 cifras) es mayor que 9 999 999 (7 cifras).",
             "**Paso 2 (si tienen igual cantidad de cifras):** compáralos **de izquierda a derecha**, posición por posición, hasta encontrar la primera columna donde los dígitos sean diferentes. El número que tenga el dígito mayor en esa primera columna distinta es el número mayor."
           ]
         },
@@ -388,7 +388,7 @@
           "tipo": "alerta",
           "titulo": "Cuidado con el efecto cascada al redondear un 9",
           "parrafos": [
-            "Si debes subir en 1 un dígito que ya es **9**, se produce un canje hacia la columna izquierda. Por ejemplo, al redondear `29 840 000` a la unidad de millón, el 9 sube a 10, por lo que las 2 decenas de millón pasan a 3: el resultado es **30 000 000** (nunca `210 000 000`)."
+            "Si debes subir en 1 un dígito que ya es **9**, se produce un canje hacia la columna izquierda. Por ejemplo, al redondear 29 840 000 a la unidad de millón, el 9 sube a 10, por lo que las 2 decenas de millón pasan a 3: el resultado es **30 000 000** (nunca 210 000 000)."
           ]
         }
       ]
@@ -409,7 +409,7 @@
           "enunciado": "Escribe con cifras el número **«cuarenta y cinco millones tres mil ochenta»** y señala el valor posicional del dígito 3.",
           "pasos": [
             "Separamos mentalmente los tres períodos: **45** en millones, **003** en miles y **080** en unidades.",
-            "¿Por qué escribimos `003` y no solo `3`? Porque cada período a la derecha del primero debe tener obligatoriamente **tres cifras**; si faltan centenas y decenas de mil, se completan con ceros.",
+            "¿Por qué escribimos 003 y no solo 3? Porque cada período a la derecha del primero debe tener obligatoriamente **tres cifras**; si faltan centenas y decenas de mil, se completan con ceros.",
             "Unimos los tres bloques: **45 003 080**.",
             "Como el dígito 3 ocupa la unidad de mil (UM), su valor posicional es **3 000**."
           ]
@@ -420,19 +420,19 @@
           "enunciado": "Un parque nacional en la Patagonia recibió **12 406 050** litros de agua lluvia en una tormenta medida en su cuenca. Escribe esta cantidad en forma estándar y en forma expandida.",
           "pasos": [
             "Identificamos los dígitos distintos de cero y sus columnas: 1 (DMi), 2 (UMi), 4 (CM), 6 (UM) y 5 (D).",
-            "**Forma estándar:** `10 000 000 + 2 000 000 + 400 000 + 6 000 + 50`.",
-            "**Forma expandida:** `1 × 10 000 000 + 2 × 1 000 000 + 4 × 100 000 + 6 × 1 000 + 5 × 10`.",
-            "Verificación rápida: si sumamos los seis valores de la forma estándar, recuperamos exactamente `12 406 050`."
+            "**Forma estándar:** 10 000 000 + 2 000 000 + 400 000 + 6 000 + 50.",
+            "**Forma expandida:** 1 × 10 000 000 + 2 × 1 000 000 + 4 × 100 000 + 6 × 1 000 + 5 × 10.",
+            "Verificación rápida: si sumamos los seis valores de la forma estándar, recuperamos exactamente 12 406 050."
           ]
         },
         {
           "tipo": "ejemplo",
           "kicker": "Ejemplo 3 · Componer una expresión desordenada con canje (nivel intermedio)",
-          "enunciado": "¿Qué número natural corresponde a la expresión `8 × 1 000 + 5 × 10 000 000 + 14 × 100 000 + 3 × 10`?",
+          "enunciado": "¿Qué número natural corresponde a la expresión 8 × 1 000 + 5 × 10 000 000 + 14 × 100 000 + 3 × 10?",
           "pasos": [
-            "Calculamos el valor de cada término por separado: `8 000`, `50 000 000`, `1 400 000` y `30`.",
-            "Observa el canje clave en `14 × 100 000`: 14 centenas de mil equivalen a **1 unidad de millón + 4 centenas de mil** (`1 400 000`).",
-            "Alineamos mentalmente cada valor en la tabla posicional y sumamos: `50 000 000 + 1 400 000 + 8 000 + 30`.",
+            "Calculamos el valor de cada término por separado: 8 000, 50 000 000, 1 400 000 y 30.",
+            "Observa el canje clave en 14 × 100 000: 14 centenas de mil equivalen a **1 unidad de millón + 4 centenas de mil** (1 400 000).",
+            "Alineamos mentalmente cada valor en la tabla posicional y sumamos: 50 000 000 + 1 400 000 + 8 000 + 30.",
             "Número compuesto final: **51 408 030** (cincuenta y un millones cuatrocientos ocho mil treinta)."
           ]
         }
@@ -451,11 +451,11 @@
         {
           "tipo": "ejemplo",
           "kicker": "Ejemplo 4 · Comparar y ordenar poblaciones reales (nivel intermedio)",
-          "enunciado": "Ordena de **mayor a menor** las poblaciones aproximadas de cuatro regiones de Chile: Valparaíso (`1 896 053`), Biobío (`1 613 059`), Antofagasta (`635 416`) y Maule (`1 123 008`).",
+          "enunciado": "Ordena de **mayor a menor** las poblaciones aproximadas de cuatro regiones de Chile: Valparaíso (1 896 053), Biobío (1 613 059), Antofagasta (635 416) y Maule (1 123 008).",
           "pasos": [
             "Paso 1 (cantidad de cifras): Antofagasta tiene **6 cifras**, mientras las otras tres tienen **7 cifras**. Por lo tanto, Antofagasta es inmediatamente la **menor**.",
-            "Paso 2 (comparar las de 7 cifras en la UMi): todas comienzan con `1` (1 millón). Avanzamos a la centena de mil (CM): Valparaíso tiene `8`, Biobío tiene `6` y Maule tiene `1`.",
-            "Ordenamos según esa primera columna distinta (`8 > 6 > 1`): Valparaíso > Biobío > Maule > Antofagasta.",
+            "Paso 2 (comparar las de 7 cifras en la UMi): todas comienzan con 1 (1 millón). Avanzamos a la centena de mil (CM): Valparaíso tiene 8, Biobío tiene 6 y Maule tiene 1.",
+            "Ordenamos según esa primera columna distinta (8 > 6 > 1): Valparaíso > Biobío > Maule > Antofagasta.",
             "Respuesta final: **1 896 053 > 1 613 059 > 1 123 008 > 635 416**."
           ]
         },
@@ -464,10 +464,10 @@
           "kicker": "Ejemplo 5 · Problema inverso de redondeo (alta exigencia · Examen Libre)",
           "enunciado": "Al redondear la recaudación anual de una campaña solidaria a la **unidad de millón**, el resultado fue **15 000 000**. ¿Cuál es el **menor** número entero posible y cuál es el **mayor** número entero posible que pudo tener la recaudación original?",
           "pasos": [
-            "Para obtener `15 000 000` al redondear a la unidad de millón, el número original puede haber venido desde `14 millones y algo` (subiendo) o desde `15 millones y algo` (manteniéndose).",
-            "**Menor número posible:** debe tener `14` en los millones y al menos `5` en la centena de mil para subir a 15 millones. El menor de todos es **14 500 000**.",
-            "**Mayor número posible:** debe tener `15` en los millones y como máximo `4` en la centena de mil para no subir a 16 millones. El mayor de todos es **15 499 999**.",
-            "Conclusión: cualquier cantidad entre **14 500 000** y **15 499 999** (ambos incluidos) se redondea a `15 000 000`."
+            "Para obtener 15 000 000 al redondear a la unidad de millón, el número original puede haber venido desde 14 millones y algo (subiendo) o desde 15 millones y algo (manteniéndose).",
+            "**Menor número posible:** debe tener 14 en los millones y al menos 5 en la centena de mil para subir a 15 millones. El menor de todos es **14 500 000**.",
+            "**Mayor número posible:** debe tener 15 en los millones y como máximo 4 en la centena de mil para no subir a 16 millones. El mayor de todos es **15 499 999**.",
+            "Conclusión: cualquier cantidad entre **14 500 000** y **15 499 999** (ambos incluidos) se redondea a 15 000 000."
           ]
         },
         {
@@ -475,10 +475,10 @@
           "kicker": "Ejemplo 6 · Escala en la recta numérica y comparación (alta exigencia · Examen Libre)",
           "enunciado": "En una recta numérica, una marca dice **2 400 000** y exactamente 4 espacios iguales más a la derecha aparece la marca **2 600 000**. ¿Qué número corresponde a la tercera marca después de 2 400 000?",
           "pasos": [
-            "Calculamos la distancia total entre ambas marcas conocidas: `2 600 000 - 2 400 000 = 200 000`.",
-            "Dividimos esa distancia en los 4 espacios iguales para hallar el valor de cada salto: `200 000 ÷ 4 = 50 000`.",
-            "Avanzamos 3 saltos desde `2 400 000`: 1.ª marca `2 450 000`, 2.ª marca `2 500 000`, 3.ª marca **2 550 000**.",
-            "Verificación: un salto más desde `2 550 000` da `2 600 000`, confirmando que nuestra escala es exacta."
+            "Calculamos la distancia total entre ambas marcas conocidas: 2 600 000 - 2 400 000 = 200 000.",
+            "Dividimos esa distancia en los 4 espacios iguales para hallar el valor de cada salto: 200 000 ÷ 4 = 50 000.",
+            "Avanzamos 3 saltos desde 2 400 000: 1.ª marca 2 450 000, 2.ª marca 2 500 000, 3.ª marca **2 550 000**.",
+            "Verificación: un salto más desde 2 550 000 da 2 600 000, confirmando que nuestra escala es exacta."
           ]
         },
         {
@@ -530,9 +530,9 @@
           "tipo": "tabla",
           "columnas": ["Error cometido por un estudiante", "Por qué está incorrecto", "Corrección paso a paso"],
           "filas": [
-            ["Escribir «seis millones cuarenta mil» como `6 40 000` o `6 400 000`", "Faltó el cero en la centena de mil (cada período debe tener 3 cifras)", "Períodos: `6` | `040` | `000` -> **6 040 000**"],
-            ["Afirmar que `8 950 000 > 12 100 000` porque 8 > 1", "Comparó el primer dígito sin contar primero cuántas cifras tiene cada número", "`12 100 000` tiene 8 cifras y `8 950 000` tiene 7 cifras -> **12 100 000 > 8 950 000**"],
-            ["Redondear `3 498 000` a la UMi y responder `4 000 000` mirando el 9 y el 8", "Redondeó en cadena desde la derecha en vez de mirar solo el dígito vecino (4)", "El vecino de 3 UMi es **4** (< 5), por lo tanto se mantiene -> **3 000 000**"]
+            ["Escribir «seis millones cuarenta mil» como 6 40 000 o 6 400 000", "Faltó el cero en la centena de mil (cada período debe tener 3 cifras)", "Períodos: 6 | 040 | 000 -> **6 040 000**"],
+            ["Afirmar que 8 950 000 > 12 100 000 porque 8 > 1", "Comparó el primer dígito sin contar primero cuántas cifras tiene cada número", "12 100 000 tiene 8 cifras y 8 950 000 tiene 7 cifras -> **12 100 000 > 8 950 000**"],
+            ["Redondear 3 498 000 a la UMi y responder 4 000 000 mirando el 9 y el 8", "Redondeó en cadena desde la derecha en vez de mirar solo el dígito vecino (4)", "El vecino de 3 UMi es **4** (< 5), por lo tanto se mantiene -> **3 000 000**"]
           ]
         },
         {
@@ -541,13 +541,13 @@
         },
         {
           "tipo": "parrafo",
-          "texto": "Los grandes números aparecen todos los días fuera de la sala de clases. En **astronomía**, los telescopios del norte de Chile (como ALMA en Atacama) miden distancias de cientos de millones de kilómetros: Marte se acerca a la Tierra a unos `54 600 000 km`, mientras que Júpiter supera los `588 000 000 km`. En **economía familiar y pública**, el precio de una vivienda en Chile o el presupuesto para construir un puente se expresa en decenas o cientos de millones de pesos, y redondear bien te permite detectar de inmediato si una cuenta o un titular tiene un error de cálculo."
+          "texto": "Los grandes números aparecen todos los días fuera de la sala de clases. En **astronomía**, los telescopios del norte de Chile (como ALMA en Atacama) miden distancias de cientos de millones de kilómetros: Marte se acerca a la Tierra a unos 54 600 000 km, mientras que Júpiter supera los 588 000 000 km. En **economía familiar y pública**, el precio de una vivienda en Chile o el presupuesto para construir un puente se expresa en decenas o cientos de millones de pesos, y redondear bien te permite detectar de inmediato si una cuenta o un titular tiene un error de cálculo."
         },
         {
           "tipo": "alerta",
           "titulo": "Atención al escribir cifras en Chile",
           "parrafos": [
-            "En Chile es habitual ver puntos separando miles (como `$12.500.000`), pero en las pruebas modernas del MINEDUC y normas internacionales se prefiere usar **espacios finos** (`12 500 000`) para evitar confusión con el punto decimal de las calculadoras. Acostúmbrate a leer ambos formatos sin confundirte."
+            "En Chile es habitual ver puntos separando miles (como $12.500.000), pero en las pruebas modernas del MINEDUC y normas internacionales se prefiere usar **espacios finos** (12 500 000) para evitar confusión con el punto decimal de las calculadoras. Acostúmbrate a leer ambos formatos sin confundirte."
           ]
         }
       ]
@@ -568,7 +568,7 @@
         },
         {
           "tipo": "pausa_reflexiva",
-          "pregunta": "Tienes las 7 tarjetas con los dígitos `0, 0, 2, 4, 5, 7, 9`. ¿Cuál es el MAYOR número de 7 cifras que puedes formar, y cuál es el MENOR número válido de 7 cifras (sin que el cero quede al principio)?",
+          "pregunta": "Tienes las 7 tarjetas con los dígitos 0, 0, 2, 4, 5, 7, 9. ¿Cuál es el MAYOR número de 7 cifras que puedes formar, y cuál es el MENOR número válido de 7 cifras (sin que el cero quede al principio)?",
           "respuesta": "El mayor se forma ordenando de mayor a menor: 9 754 200. Para el menor de 7 cifras, el primer dígito debe ser el menor distinto de cero (2), luego van los dos ceros y el resto de menor a mayor: 2 000 457."
         },
         {
@@ -599,7 +599,7 @@
           "tipo": "lista_numerada",
           "items": [
             "**Agrupa siempre de tres en tres** desde la derecha: unidades, miles y millones. Cada período a la derecha del primero debe llevar exactamente tres cifras (completa con ceros si faltan).",
-            "**Posición ≠ Valor posicional:** posición es el nombre de la columna (`UMi`, `CM`, `DM`); valor posicional es la cantidad de unidades que representa el dígito en ese lugar.",
+            "**Posición ≠ Valor posicional:** posición es el nombre de la columna (UMi, CM, DM); valor posicional es la cantidad de unidades que representa el dígito en ese lugar.",
             "**Base 10:** cada salto de una columna a la izquierda multiplica por 10; un salto de tres columnas (un período completo) multiplica por 1 000.",
             "**Dos descomposiciones:** estándar (suma de valores posicionales) y expandida (cada dígito multiplicado por 1, 10, 100, 1 000, etc.).",
             "**Comparación segura:** primero cuenta la cantidad de cifras; solo si empatan, compara de izquierda a derecha hasta la primera columna distinta.",
@@ -610,7 +610,7 @@
           "tipo": "recuadro",
           "titulo": "Checklist antes de pasar a «2. Practicar»",
           "parrafos": [
-            "1) Puedo leer en voz alta un número como `108 040 009` sin dudar. 2) Puedo componer una suma desordenada con ceros intermedios. 3) Puedo redondear `29 650 000` a la unidad de millón sin caer en la trampa del 9. Recuerda que para desbloquear el Módulo 2 deberás aprobar la evaluación final del Módulo 1 con **70 % o más**."
+            "1) Puedo leer en voz alta un número como 108 040 009 sin dudar. 2) Puedo componer una suma desordenada con ceros intermedios. 3) Puedo redondear 29 650 000 a la unidad de millón sin caer en la trampa del 9. Recuerda que para desbloquear el Módulo 2 deberás aprobar la evaluación final del Módulo 1 con **70 % o más**."
           ]
         },
         {

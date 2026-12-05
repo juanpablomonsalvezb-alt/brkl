@@ -45,7 +45,7 @@
         },
         {
           "tipo": "parrafo",
-          "texto": "En toda multiplicación como `24 × 15 = 360`, los números que se multiplican (`24` y `15`) se llaman **factores** y el resultado (`360`) se llama **producto**. Aunque en cursos anteriores aprendiste la multiplicación como suma reiterada, en quinto básico conviene visualizarla también como un **arreglo rectangular (filas por columnas)**, porque esa imagen geométrica explica por qué funciona la propiedad distributiva."
+          "texto": "En toda multiplicación como 24 × 15 = 360, los números que se multiplican (24 y 15) se llaman **factores** y el resultado (360) se llama **producto**. Aunque en cursos anteriores aprendiste la multiplicación como suma reiterada, en quinto básico conviene visualizarla también como un **arreglo rectangular (filas por columnas)**, porque esa imagen geométrica explica por qué funciona la propiedad distributiva."
         },
         {
           "tipo": "recuadro",
@@ -68,7 +68,7 @@
         },
         {
           "tipo": "parrafo",
-          "texto": "Cuando multiplicas números que terminan en ceros, como `30 × 40` o `60 × 500`, puedes multiplicar primero los **dígitos significativos** (distintos de cero) y luego agregar la **suma total de los ceros** que tenían ambos factores."
+          "texto": "Cuando multiplicas números que terminan en ceros, como 30 × 40 o 60 × 500, puedes multiplicar primero los **dígitos significativos** (distintos de cero) y luego agregar la **suma total de los ceros** que tenían ambos factores."
         },
         {
           "tipo": "ecuacion",
@@ -77,7 +77,7 @@
         },
         {
           "tipo": "parrafo",
-          "texto": "Fíjate en un detalle clave de `60 × 500`: los factores traen **3 ceros** en total (uno del 60 y dos del 500), pero el resultado `30 000` tiene **4 ceros**. ¿Por qué? Porque `6 × 5 = 30` genera **un cero propio adicional** antes de anexar los tres ceros de los factores."
+          "texto": "Fíjate en un detalle clave de 60 × 500: los factores traen **3 ceros** en total (uno del 60 y dos del 500), pero el resultado 30 000 tiene **4 ceros**. ¿Por qué? Porque 6 × 5 = 30 genera **un cero propio adicional** antes de anexar los tres ceros de los factores."
         },
         {
           "tipo": "subtitulo",
@@ -85,7 +85,7 @@
         },
         {
           "tipo": "parrafo",
-          "texto": "Si multiplicas un factor por 2 y divides el otro factor por 2, el **producto final no cambia**. Esta propiedad es oro puro cuando un factor termina en `5` y el otro es par:"
+          "texto": "Si multiplicas un factor por 2 y divides el otro factor por 2, el **producto final no cambia**. Esta propiedad es oro puro cuando un factor termina en 5 y el otro es par:"
         },
         {
           "tipo": "tabla",
@@ -127,7 +127,7 @@
         },
         {
           "tipo": "pausa_reflexiva",
-          "pregunta": "Usa la estrategia de mitad y doble para calcular mentalmente `12 × 25` en menos de cinco segundos.",
+          "pregunta": "Usa la estrategia de mitad y doble para calcular mentalmente 12 × 25 en menos de cinco segundos.",
           "respuesta": "Mitad de 12 es 6 y doble de 25 es 50 -> 6 × 50 = 300 (o una vez más: 3 × 100 = 300)."
         }
       ]
@@ -146,9 +146,9 @@
           "tipo": "tabla",
           "columnas": ["Propiedad", "Qué permite hacer", "Ejemplo numérico"],
           "filas": [
-            ["**Conmutativa**", "Cambiar el orden de los factores sin alterar el producto", "`18 × 25 = 25 × 18 = 450`"],
-            ["**Asociativa**", "Agrupar tres o más factores como más convenga", "`(7 × 4) × 25 = 7 × (4 × 25) = 7 × 100 = 700`"],
-            ["**Distributiva**", "Descomponer un factor en suma (o resta) y multiplicar cada parte", "`34 × 12 = 34 × (10 + 2) = 340 + 68 = 408`"]
+            ["**Conmutativa**", "Cambiar el orden de los factores sin alterar el producto", "18 × 25 = 25 × 18 = 450"],
+            ["**Asociativa**", "Agrupar tres o más factores como más convenga", "(7 × 4) × 25 = 7 × (4 × 25) = 7 × 100 = 700"],
+            ["**Distributiva**", "Descomponer un factor en suma (o resta) y multiplicar cada parte", "34 × 12 = 34 × (10 + 2) = 340 + 68 = 408"]
           ]
         },
         {
@@ -157,7 +157,7 @@
         },
         {
           "tipo": "parrafo",
-          "texto": "Imagina un patio rectangular que mide **23 metros de largo** por **14 metros de ancho**. Si divides el largo en `20 + 3` y el ancho en `10 + 4`, el patio completo queda partido en **cuatro rectángulos pequeños** muy fáciles de calcular:"
+          "texto": "Imagina un patio rectangular que mide **23 metros de largo** por **14 metros de ancho**. Si divides el largo en 20 + 3 y el ancho en 10 + 4, el patio completo queda partido en **cuatro rectángulos pequeños** muy fáciles de calcular:"
         },
         {
           "tipo": "figura",
@@ -179,16 +179,16 @@
           "tipo": "tabla",
           "columnas": ["Modelo de área para 23 × 14", "20 (decenas)", "3 (unidades)", "Suma de la fila"],
           "filas": [
-            ["**10 (decenas)**", "`10 × 20 = 200`", "`10 × 3 = 30`", "**230**"],
-            ["**4 (unidades)**", "`4 × 20 = 80`", "`4 × 3 = 12`", "**92**"],
-            ["**Total general**", "`200 + 80 = 280`", "`30 + 12 = 42`", "**230 + 92 = 322**"]
+            ["**10 (decenas)**", "10 × 20 = 200", "10 × 3 = 30", "**230**"],
+            ["**4 (unidades)**", "4 × 20 = 80", "4 × 3 = 12", "**92**"],
+            ["**Total general**", "200 + 80 = 280", "30 + 12 = 42", "**230 + 92 = 322**"]
           ]
         },
         {
           "tipo": "recuadro",
           "titulo": "Conexión directa con el algoritmo escrito",
           "parrafos": [
-            "Mira la columna «Suma de la fila» en la tabla anterior: **92** (que es `4 × 23`) y **230** (que es `10 × 23`). Esos dos números son exactamente los **dos productos parciales** que escribes en el algoritmo tradicional de multiplicación."
+            "Mira la columna «Suma de la fila» en la tabla anterior: **92** (que es 4 × 23) y **230** (que es 10 × 23). Esos dos números son exactamente los **dos productos parciales** que escribes en el algoritmo tradicional de multiplicación."
           ]
         }
       ]
@@ -205,15 +205,15 @@
         },
         {
           "tipo": "parrafo",
-          "texto": "Calculemos `47 × 36` siguiendo el protocolo oficial paso a paso:"
+          "texto": "Calculemos 47 × 36 siguiendo el protocolo oficial paso a paso:"
         },
         {
           "tipo": "lista_numerada",
           "items": [
-            "**Paso 1 (multiplica por las unidades del segundo factor):** calcula `47 × 6`. Primero `6 × 7 = 42` (escribes `2` y reservas `4`). Luego `6 × 4 = 24`, más `4` de reserva da `28`. Primer producto parcial: **282**.",
-            "**Paso 2 (coloca el cero posicional de las decenas):** ahora vas a multiplicar por el `3` de `36`, pero ese `3` vale **30** (3 decenas). Por eso escribes obligatoriamente un **0** en la columna de las unidades de la segunda fila.",
-            "**Paso 3 (multiplica por las decenas del segundo factor):** calcula `47 × 3` a partir de la columna de las decenas. `3 × 7 = 21` (escribes `1` y reservas `2`). Luego `3 × 4 = 12`, más `2` de reserva da `14`. Segundo producto parcial: **1 410**.",
-            "**Paso 4 (suma ambos productos parciales):** `282 + 1 410 =` **1 692**."
+            "**Paso 1 (multiplica por las unidades del segundo factor):** calcula 47 × 6. Primero 6 × 7 = 42 (escribes 2 y reservas 4). Luego 6 × 4 = 24, más 4 de reserva da 28. Primer producto parcial: **282**.",
+            "**Paso 2 (coloca el cero posicional de las decenas):** ahora vas a multiplicar por el 3 de 36, pero ese 3 vale **30** (3 decenas). Por eso escribes obligatoriamente un **0** en la columna de las unidades de la segunda fila.",
+            "**Paso 3 (multiplica por las decenas del segundo factor):** calcula 47 × 3 a partir de la columna de las decenas. 3 × 7 = 21 (escribes 1 y reservas 2). Luego 3 × 4 = 12, más 2 de reserva da 14. Segundo producto parcial: **1 410**.",
+            "**Paso 4 (suma ambos productos parciales):** 282 + 1 410 = **1 692**."
           ]
         },
         {
@@ -240,7 +240,7 @@
           "tipo": "alerta",
           "titulo": "El error número 1 en pruebas de 5.º Básico",
           "parrafos": [
-            "Olvidar el **cero posicional** en la segunda fila convierte `47 × 30 = 1 410` en `141`, haciendo que el resultado final (`282 + 141 = 423`) sea completamente absurdo. Una forma instantánea de detectar ese error es **estimar primero**: `50 × 40 = 2 000`, así que la respuesta jamás podría estar cerca de `423`."
+            "Olvidar el **cero posicional** en la segunda fila convierte 47 × 30 = 1 410 en 141, haciendo que el resultado final (282 + 141 = 423) sea completamente absurdo. Una forma instantánea de detectar ese error es **estimar primero**: 50 × 40 = 2 000, así que la respuesta jamás podría estar cerca de 423."
           ]
         }
       ]
@@ -263,10 +263,10 @@
           "tipo": "tabla",
           "columnas": ["Producto exacto", "Factores redondeados", "Estimación rápida", "Producto exacto real"],
           "filas": [
-            ["`39 × 21`", "`40 × 20`", "**800**", "`819` (muy cercano)"],
-            ["`68 × 52`", "`70 × 50`", "**3 500**", "`3 536` (muy cercano)"],
-            ["`83 × 29`", "`80 × 30`", "**2 400**", "`2 407` (muy cercano)"],
-            ["`44 × 66`", "`40 × 70`", "**2 800**", "`2 904` (cercano)"]
+            ["39 × 21", "40 × 20", "**800**", "819 (muy cercano)"],
+            ["68 × 52", "70 × 50", "**3 500**", "3 536 (muy cercano)"],
+            ["83 × 29", "80 × 30", "**2 400**", "2 407 (muy cercano)"],
+            ["44 × 66", "40 × 70", "**2 800**", "2 904 (cercano)"]
           ]
         },
         {
@@ -294,7 +294,7 @@
         },
         {
           "tipo": "pausa_reflexiva",
-          "pregunta": "Un compañero calcula `58 × 49` y obtiene `284`. Sin hacer el algoritmo completo, ¿cómo puedes demostrarle en tres segundos que su resultado es imposible?",
+          "pregunta": "Un compañero calcula 58 × 49 y obtiene 284. Sin hacer el algoritmo completo, ¿cómo puedes demostrarle en tres segundos que su resultado es imposible?",
           "respuesta": "Redondeando ambos factores: 60 × 50 = 3 000. El resultado real debe estar muy cerca de 3 000 (es 2 842), jamás cerca de 284."
         }
       ]
@@ -312,12 +312,12 @@
         {
           "tipo": "ejemplo",
           "kicker": "Ejemplo 1 · Propiedad distributiva con resta (nivel básico)",
-          "enunciado": "Calcula mentalmente `36 × 19` usando la propiedad distributiva sin algoritmo vertical.",
+          "enunciado": "Calcula mentalmente 36 × 19 usando la propiedad distributiva sin algoritmo vertical.",
           "pasos": [
-            "Observamos que `19` está a solo 1 unidad de `20`: escribimos `19 = 20 - 1`.",
-            "Aplicamos la propiedad distributiva: `36 × (20 - 1) = (36 × 20) - (36 × 1)`.",
-            "Calculamos ambas partes fácilmente: `36 × 20 = 720` y `36 × 1 = 36`.",
-            "Restamos: `720 - 36 =` **684**."
+            "Observamos que 19 está a solo 1 unidad de 20: escribimos 19 = 20 - 1.",
+            "Aplicamos la propiedad distributiva: 36 × (20 - 1) = (36 × 20) - (36 × 1).",
+            "Calculamos ambas partes fácilmente: 36 × 20 = 720 y 36 × 1 = 36.",
+            "Restamos: 720 - 36 = **684**."
           ]
         },
         {
@@ -325,10 +325,10 @@
           "kicker": "Ejemplo 2 · Algoritmo de dos dígitos con reservas dobles (nivel básico)",
           "enunciado": "Un teatro regional tiene **38 filas** con **26 butacas** en cada fila. ¿Cuántas personas caben sentadas en total?",
           "pasos": [
-            "Estimamos primero para tener control: `40 × 30 = 1 200` (el resultado real será algo menor que 1 200).",
-            "Primer producto parcial (`38 × 6`): `6 × 8 = 48` (reservo 4); `6 × 3 = 18 + 4 = 22` -> **228**.",
-            "Segundo producto parcial (`38 × 20`): pongo el **0** posicional; `2 × 8 = 16` (reservo 1); `2 × 3 = 6 + 1 = 7` -> **760**.",
-            "Sumamos ambos productos parciales: `228 + 760 =` **988 butacas**."
+            "Estimamos primero para tener control: 40 × 30 = 1 200 (el resultado real será algo menor que 1 200).",
+            "Primer producto parcial (38 × 6): 6 × 8 = 48 (reservo 4); 6 × 3 = 18 + 4 = 22 -> **228**.",
+            "Segundo producto parcial (38 × 20): pongo el **0** posicional; 2 × 8 = 16 (reservo 1); 2 × 3 = 6 + 1 = 7 -> **760**.",
+            "Sumamos ambos productos parciales: 228 + 760 = **988 butacas**."
           ]
         },
         {
@@ -351,10 +351,10 @@
           "kicker": "Ejemplo 3 · Multiplicación con ceros intermedios y múltiplos de 10 (nivel intermedio)",
           "enunciado": "Una cooperativa agrícola en el Maule embala **45 cajas** de manzanas al día. Cada caja contiene **60 manzanas**. ¿Cuántas manzanas embalan en una semana laboral de **5 días**?",
           "pasos": [
-            "Planteamos la expresión con tres factores: `45 × 60 × 5`.",
-            "Usamos las propiedades conmutativa y asociativa para facilitar el cálculo: `(60 × 5) × 45`.",
-            "Calculamos `60 × 5 = 300`.",
-            "Multiplicamos `45 × 300`: `45 × 3 = 135` y anexamos los dos ceros -> **13 500 manzanas**."
+            "Planteamos la expresión con tres factores: 45 × 60 × 5.",
+            "Usamos las propiedades conmutativa y asociativa para facilitar el cálculo: (60 × 5) × 45.",
+            "Calculamos 60 × 5 = 300.",
+            "Multiplicamos 45 × 300: 45 × 3 = 135 y anexamos los dos ceros -> **13 500 manzanas**."
           ]
         }
       ]
@@ -372,23 +372,23 @@
         {
           "tipo": "ejemplo",
           "kicker": "Ejemplo 4 · Comparar dos opciones de compra (nivel intermedio)",
-          "enunciado": "Para una salida pedagógica se necesitan **34 colaciones**. La Tienda A vende cada colación a `$850`, pero ofrece una promoción de 10 colaciones por `$7 900`. ¿Cuánto se paga aprovechando la promoción al máximo?",
+          "enunciado": "Para una salida pedagógica se necesitan **34 colaciones**. La Tienda A vende cada colación a $850, pero ofrece una promoción de 10 colaciones por $7 900. ¿Cuánto se paga aprovechando la promoción al máximo?",
           "pasos": [
-            "Descomponemos `34 = 30 + 4`: podemos comprar **3 packs de 10** y **4 colaciones sueltas**.",
-            "Costo de los 3 packs: `3 × 7 900 = 23 700` pesos.",
-            "Costo de las 4 colaciones sueltas: `4 × 850 = 3 400` pesos.",
-            "Total a pagar: `23 700 + 3 400 =` **$27 100** (ahorrando `$1 800` frente a comprar todas sueltas)."
+            "Descomponemos 34 = 30 + 4: podemos comprar **3 packs de 10** y **4 colaciones sueltas**.",
+            "Costo de los 3 packs: 3 × 7 900 = 23 700 pesos.",
+            "Costo de las 4 colaciones sueltas: 4 × 850 = 3 400 pesos.",
+            "Total a pagar: 23 700 + 3 400 = **$27 100** (ahorrando $1 800 frente a comprar todas sueltas)."
           ]
         },
         {
           "tipo": "ejemplo",
           "kicker": "Ejemplo 5 · Detectar el dígito faltante en un producto (alta exigencia · Examen Libre)",
-          "enunciado": "En la multiplicación `54 × 2★ = 1 512`, falta el dígito de las unidades del segundo factor (marcado con ★). ¿Cuál es ese dígito?",
+          "enunciado": "En la multiplicación 54 × 2★ = 1 512, falta el dígito de las unidades del segundo factor (marcado con ★). ¿Cuál es ese dígito?",
           "pasos": [
-            "Analizamos la última cifra del producto (`2`): el producto de `4 × ★` debe terminar en `2`. Las únicas opciones posibles son `★ = 3` (`4 × 3 = 12`) o `★ = 8` (`4 × 8 = 32`).",
-            "Usamos estimación para descartar en un segundo: si `★ = 3`, entonces `54 × 23` está cerca de `50 × 20 = 1 000` (demasiado bajo para `1 512`).",
-            "Si `★ = 8`, entonces `54 × 28` está cerca de `50 × 30 = 1 500` (calza perfecto).",
-            "Verificamos exacto: `54 × 8 = 432` y `54 × 20 = 1 080`; `432 + 1 080 = 1 512`. El dígito faltante es **8**."
+            "Analizamos la última cifra del producto (2): el producto de 4 × ★ debe terminar en 2. Las únicas opciones posibles son ★ = 3 (4 × 3 = 12) o ★ = 8 (4 × 8 = 32).",
+            "Usamos estimación para descartar en un segundo: si ★ = 3, entonces 54 × 23 está cerca de 50 × 20 = 1 000 (demasiado bajo para 1 512).",
+            "Si ★ = 8, entonces 54 × 28 está cerca de 50 × 30 = 1 500 (calza perfecto).",
+            "Verificamos exacto: 54 × 8 = 432 y 54 × 20 = 1 080; 432 + 1 080 = 1 512. El dígito faltante es **8**."
           ]
         },
         {
@@ -396,10 +396,10 @@
           "kicker": "Ejemplo 6 · Problema de área y presupuesto (alta exigencia · Examen Libre)",
           "enunciado": "Un colegio quiere instalar baldosas en una sala rectangular de **18 baldosas de largo** por **15 baldosas de ancho**. Si ya tienen **12 cajas** y cada caja trae **20 baldosas**, ¿alcanzan las baldosas o faltan? ¿Cuántas?",
           "pasos": [
-            "Calculamos el total de baldosas necesarias usando mitad y doble: `18 × 15 = 9 × 30 =` **270 baldosas**.",
-            "Calculamos cuántas baldosas tienen en las 12 cajas: `12 × 20 =` **240 baldosas**.",
-            "Comparamos: `240 < 270`, por lo tanto **no alcanzan**.",
-            "Calculamos cuántas faltan: `270 - 240 =` **faltan 30 baldosas** (es decir, 2 cajas más si solo se venden por caja cerrada)."
+            "Calculamos el total de baldosas necesarias usando mitad y doble: 18 × 15 = 9 × 30 = **270 baldosas**.",
+            "Calculamos cuántas baldosas tienen en las 12 cajas: 12 × 20 = **240 baldosas**.",
+            "Comparamos: 240 < 270, por lo tanto **no alcanzan**.",
+            "Calculamos cuántas faltan: 270 - 240 = **faltan 30 baldosas** (es decir, 2 cajas más si solo se venden por caja cerrada)."
           ]
         }
       ]
@@ -418,9 +418,9 @@
           "tipo": "tabla",
           "columnas": ["Error frecuente", "Por qué ocurre", "Cómo evitarlo"],
           "filas": [
-            ["Sumar la reserva **antes** de multiplicar (`6 × 4 = 24`, pero suma `+4` al 4 y hace `6 × 8`)", "Confundir el orden de la reserva", "Siempre **multiplica primero** y **suma la reserva al final**"],
-            ["Olvidar el cero de las decenas en la segunda fila", "Tratar el dígito de las decenas como si fuera una unidad", "Escribe el `0` en la segunda fila **antes** de empezar a multiplicar"],
-            ["Creer que `40 × 50` tiene solo 2 ceros (`200`)", "Olvidar que `4 × 5 = 20` aporta un cero propio", "Multiplica `4 × 5 = 20` y recién ahí agrega los dos ceros -> **2 000**"]
+            ["Sumar la reserva **antes** de multiplicar (6 × 4 = 24, pero suma +4 al 4 y hace 6 × 8)", "Confundir el orden de la reserva", "Siempre **multiplica primero** y **suma la reserva al final**"],
+            ["Olvidar el cero de las decenas en la segunda fila", "Tratar el dígito de las decenas como si fuera una unidad", "Escribe el 0 en la segunda fila **antes** de empezar a multiplicar"],
+            ["Creer que 40 × 50 tiene solo 2 ceros (200)", "Olvidar que 4 × 5 = 20 aporta un cero propio", "Multiplica 4 × 5 = 20 y recién ahí agrega los dos ceros -> **2 000**"]
           ]
         },
         {
@@ -444,12 +444,12 @@
         },
         {
           "tipo": "pausa_reflexiva",
-          "pregunta": "Sabes que `27 × 14 = 378`. Sin hacer el algoritmo completo, ¿cuánto es `27 × 28` y cuánto es `27 × 15`?",
+          "pregunta": "Sabes que 27 × 14 = 378. Sin hacer el algoritmo completo, ¿cuánto es 27 × 28 y cuánto es 27 × 15?",
           "respuesta": "Como 28 es el doble de 14, 27 × 28 es el doble de 378 = 756. Y como 15 es 14 + 1, 27 × 15 es 378 + 27 = 405."
         },
         {
           "tipo": "pausa_reflexiva",
-          "pregunta": "Si duplicas AMBOS factores de una multiplicación (por ejemplo pasas de `12 × 15` a `24 × 30`), ¿el producto final se duplica o se multiplica por 4?",
+          "pregunta": "Si duplicas AMBOS factores de una multiplicación (por ejemplo pasas de 12 × 15 a 24 × 30), ¿el producto final se duplica o se multiplica por 4?",
           "respuesta": "Se multiplica por 4, porque duplicas el primer factor (×2) y también duplicas el segundo factor (×2), y 2 × 2 = 4. Comprobación: 12 × 15 = 180 y 24 × 30 = 720 (180 × 4)."
         },
         {
@@ -474,9 +474,9 @@
         {
           "tipo": "lista_numerada",
           "items": [
-            "**Múltiplos de 10:** multiplica los dígitos significativos y anexa el total de ceros (recuerda que `2 × 5`, `4 × 5`, `6 × 5` y `8 × 5` generan un cero propio adicional).",
+            "**Múltiplos de 10:** multiplica los dígitos significativos y anexa el total de ceros (recuerda que 2 × 5, 4 × 5, 6 × 5 y 8 × 5 generan un cero propio adicional).",
             "**Mitad y doble:** dividir un factor por 2 y multiplicar el otro por 2 mantiene intacto el producto.",
-            "**Propiedad distributiva:** descomponer un factor en suma o resta (`19 = 20 - 1`, `24 = 20 + 4`) vuelve mental cualquier producto.",
+            "**Propiedad distributiva:** descomponer un factor en suma o resta (19 = 20 - 1, 24 = 20 + 4) vuelve mental cualquier producto.",
             "**Algoritmo 2×2:** dos productos parciales (unidades y decenas), siempre con el **0 posicional** en la segunda fila y tachando las reservas de la primera fila.",
             "**Estimación previa:** redondea ambos factores a la decena para verificar en 3 segundos que tu respuesta exacta tiene sentido."
           ]
@@ -485,7 +485,7 @@
           "tipo": "alerta",
           "titulo": "Checklist antes de pasar a «2. Practicar»",
           "parrafos": [
-            "Comprueba que puedes: 1) Calcular `40 × 50` sin confundir ceros. 2) Resolver `47 × 36` colocando el cero posicional. 3) Usar estimación para validar cualquier respuesta antes de marcar tu alternativa."
+            "Comprueba que puedes: 1) Calcular 40 × 50 sin confundir ceros. 2) Resolver 47 × 36 colocando el cero posicional. 3) Usar estimación para validar cualquier respuesta antes de marcar tu alternativa."
           ]
         },
         {

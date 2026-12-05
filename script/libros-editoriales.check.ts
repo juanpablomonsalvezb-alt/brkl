@@ -15,7 +15,9 @@ async function main() {
 
   const ids = new Set<string>();
   for (const archivo of archivos) {
-    const raw = JSON.parse(fs.readFileSync(path.join(dir, archivo), "utf8"));
+    const texto = fs.readFileSync(path.join(dir, archivo), "utf8");
+    assert.ok(!texto.includes("`"), `${archivo}: comilla invertida literal (el lector no interpreta ese formato)`);
+    const raw = JSON.parse(texto);
     const cap = validarCapituloLibro(raw);
     assert.ok(!ids.has(cap.id), `ID de capítulo duplicado: ${cap.id}`);
     ids.add(cap.id);
