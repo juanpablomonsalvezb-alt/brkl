@@ -59,7 +59,7 @@ for (const n of [1, 3, 4, 6]) {
   }
 
   const areas = figuras.flatMap((f) => (f.tipo === "modelo_area" ? [`${f.columnas.reduce((a, b) => a + b)}x${f.filas.reduce((a, b) => a + b)}`] : []));
-  if (n === 3) assert.deepEqual(areas, ["23x14", "47x36", "38x26"], "Los modelos de área deben ser los productos de cada página");
+  if (n === 3) assert.deepEqual(areas, ["34x26", "47x53"], "Los modelos de área deben ser los productos de cada página");
 }
 
 // Datos puntuales citados por las figuras.

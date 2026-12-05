@@ -19,6 +19,7 @@ Carpeta raíz: `~/Downloads/brkl-motor`, rama `vortice/h1b1-p0e-puro` (worktree 
 6. El sitio no nombra al fundador ni a su colegio anterior. Sin ofrecer llamadas en correos o respuestas de Barkley.
 7. Pagos Flow: suscripciones solo en sandbox hasta que la corrección T40 esté verificada y se ordene producción.
 8. Cierre 2027: **15-oct** (resto de cursos) y **15-sep** (4.º medio). Precios fuente única: `shared/precios.ts`.
+9. Guías de 1.º a 6.º básico: seguir `docs/vortice/piloto/criterios-guias.txt` (redacción, ejemplos y ejercicios propios).
 
 ## Verificar antes de cerrar
 `npx tsc --noEmit` y `npm run check:vortice` (comprobar `echo $?`). Cambios de nivel 2 y 3: `/code-review` y `/security-review`.
