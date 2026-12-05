@@ -16,6 +16,7 @@ export const CARGADORES_LIBROS_POR_OA: Record<string, CargadorCapitulo> = {
   oa11: () => import("./mat-5b-oa11.json"),
   "mat-5b-oa12": () => import("./mat-5b-oa12.json"),
   oa13: () => import("./mat-5b-oa13.json"),
+  "mat-5b-oa14": () => import("./mat-5b-oa14.json"),
   "len-5b-oa3": () => import("./len-5b-oa3.json"),
   "len-5b-oa4": () => import("./len-5b-oa4.json"),
   "len-5b-oa5": () => import("./len-5b-oa5.json"),
