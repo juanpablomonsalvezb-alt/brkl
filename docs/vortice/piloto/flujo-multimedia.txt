@@ -22,6 +22,8 @@ Nombre corto: Fábrica Vórtice. Este es el flujo de producción por OA.
    Sube la guía desde client/src/data/libros/<oa>.json, pide las piezas faltantes,
    las descarga, las anota en el lote, prepara y deja subir-youtube.txt. Se puede
    repetir: no vuelve a pedir lo ya pedido. Sesión vencida: notebooklm login.
+   Usa NOTEBOOKLM_BIN; si falta, ~/.notebooklm-venv/bin/notebooklm; si no existe,
+   notebooklm del PATH. Con --aplicar requiere ffprobe.
    La guía debe tener entre 8 y 10 páginas: con menos de 8 no se pide nada para
    ese OA; con más de 10 solo avisa. Excepción: las guías de Lenguaje (id len-)
    incluyen textos de lectura y pueden tener más de 10; el mínimo de 8 sigue.

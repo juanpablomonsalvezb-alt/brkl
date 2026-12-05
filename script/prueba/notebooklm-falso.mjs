@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Simulado de la CLI notebooklm 0.5.0 para las pruebas: imita la forma de su salida --json.
+// Simulado de la CLI notebooklm 0.8.7 para las pruebas: imita la forma de su salida --json.
 import { appendFileSync, readFileSync, writeFileSync } from 'node:fs';
 
 const args = process.argv.slice(2);
@@ -15,6 +15,8 @@ if (a === 'list') {
 }
 if (a === 'create') responder({ notebook: { id: `nb-${n}`, title: b } });
 if (a === 'source' && b === 'add') responder({ source: { id: `fuente-${n}`, title: 'Guía' } });
+// FALSO_GUIA=error|not_found: la primera espera de fuente falla así (código 1).
+if (a === 'source' && process.env.FALSO_GUIA && c === 'fuente-1') responder({ source_id: c, status: process.env.FALSO_GUIA, error: 'fuente fallida' }, 1);
 if (a === 'source') responder({ source_id: c, status: 'ready' });
 if (a === 'generate') responder({ task_id: `tarea-${b}-${n}`, status: 'pending' });
 if (a === 'artifact' && b === 'poll') responder({ task_id: c, status: 'in_progress', error: null });

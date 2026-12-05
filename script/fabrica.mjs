@@ -9,8 +9,12 @@ import { parseArgs } from 'node:util';
 // Uso: node script/fabrica.mjs <lote.json> [--oa <id>] [--aplicar] [--reintentar <id>:<tipo>] [--sin-preparar] [--permitir-guia-corta (solo pruebas)]
 // Se ejecuta desde la raíz del repositorio. Sin --aplicar no llama a notebooklm ni escribe nada.
 const repo = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
-const CUPO = /quota|daily limit|RESOURCE_EXHAUSTED|429|rate limit/i;
+const CUPO = /quota|daily limit|RESOURCE_EXHAUSTED|\b429\b|rate limit/i;
 const SESION = /AUTH_REQUIRED|AUTH_ERROR|authentication (error|expired)|notebooklm login/i;
+const VENV = path.join(homedir(), '.notebooklm-venv/bin/notebooklm');
+const NOTEBOOKLM = process.env.NOTEBOOKLM_BIN || (existsSync(VENV) ? VENV : 'notebooklm');
+// Solo pruebas: el CLI simulado descarga texto y el CI no tiene ffprobe.
+const SIN_VALIDAR = process.env.FABRICA_PRUEBA_SIN_VALIDAR === '1';
 const TIPOS = {
   video: { cli: 'video', ext: 'mp4', stream: 'video', flags: ['--format', 'explainer', '--style', 'auto'],
     linea: 'Video: explicación horizontal.' },
@@ -48,8 +52,7 @@ function guia(libro) {
 function validar(tipo, file) {
   const bytes = existsSync(file) ? statSync(file).size : 0;
   if (!bytes) throw new Salida(`Descarga vacía o ausente: ${file}`);
-  // ponytail: bajo 1 KB no hay contenedor que inspeccionar (archivos del simulado)
-  if (bytes < 1024) return;
+  if (SIN_VALIDAR) return;
   const { stream } = TIPOS[tipo];
   if (stream) {
     const info = execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'stream=codec_type', '-of', 'json', file], { encoding: 'utf8' });
@@ -66,6 +69,7 @@ function main() {
   } });
   const [rutaLote] = positionals;
   if (!rutaLote || positionals.length > 1) throw new Salida('Uso: node script/fabrica.mjs <lote.json> [--oa <id>] [--aplicar] [--reintentar <id>:<tipo>] [--sin-preparar]');
+  if (op.aplicar && !SIN_VALIDAR && spawnSync('ffprobe', ['-version']).status !== 0) throw new Salida('Falta ffprobe: instala ffmpeg antes de usar --aplicar.');
   let lote = leer(rutaLote);
   if (!lote.curso || !lote.asignatura || !Array.isArray(lote.objetivos) ||
       lote.objetivos.some(oa => !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(oa.id) || !oa.recursos)) throw new Salida('Datos del lote incompletos.');
@@ -105,7 +109,7 @@ function main() {
   });
 
   function nb(args, sirve) {
-    const r = spawnSync(process.env.NOTEBOOKLM_BIN || 'notebooklm', args, { encoding: 'utf8', maxBuffer: 32 * 1024 * 1024 });
+    const r = spawnSync(NOTEBOOKLM, args, { encoding: 'utf8', maxBuffer: 32 * 1024 * 1024 });
     if (r.error) throw new Salida(`No se pudo ejecutar notebooklm: ${r.error.message}`);
     let dato = null;
     try { dato = JSON.parse(r.stdout); } catch { /* se clasifica abajo */ }
@@ -166,7 +170,13 @@ function main() {
       guardar();
     }
     if (!e.guia.lista) {
-      const r = nb(['source', 'wait', e.guia.fuenteId, '-n', e.cuaderno, '--timeout', '600', '--json'], d => ['ready', 'timeout'].includes(d.status));
+      const r = nb(['source', 'wait', e.guia.fuenteId, '-n', e.cuaderno, '--timeout', '600', '--json'], d => ['ready', 'timeout', 'error', 'not_found'].includes(d.status));
+      if (['error', 'not_found'].includes(r.status)) {
+        e.guia = null;
+        guardar();
+        console.warn(`AVISO ${oa.id}: la guía quedó en estado ${r.status} (${r.error ?? 'sin detalle'}). Repite el comando para volver a subirla.`);
+        continue;
+      }
       if (r.status === 'timeout') { console.log(`${oa.id}: la guía sigue en proceso.`); espera = true; continue; }
       e.guia.lista = true;
       guardar();

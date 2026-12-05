@@ -27,7 +27,7 @@ function escenario(ids) {
     estado: () => JSON.parse(readFileSync(rutaEstado, 'utf8')),
     llamadas: () => readFileSync(log, 'utf8').split('\n').filter(Boolean).map(l => JSON.parse(l)),
     correr: (args = ['--aplicar', '--sin-preparar'], env = {}) => spawnSync(process.execPath, [path.join(aqui, 'fabrica.mjs'), lote, ...args], {
-      cwd: dir, encoding: 'utf8', env: { ...process.env, NOTEBOOKLM_BIN: path.join(aqui, 'prueba/notebooklm-falso.mjs'), FALSO_LOG: log, ...env },
+      cwd: dir, encoding: 'utf8', env: { ...process.env, NOTEBOOKLM_BIN: path.join(aqui, 'prueba/notebooklm-falso.mjs'), FALSO_LOG: log, FABRICA_PRUEBA_SIN_VALIDAR: '1', ...env },
     }),
   };
 }
@@ -83,6 +83,27 @@ test('cuaderno existente no se crea de nuevo', () => {
   assert.equal(r.status, 0, r.stderr);
   assert.equal(contar(e.llamadas(), 'create'), 0);
   assert.equal(e.estado().oas['oa-a'].cuaderno, 'existente-0');
+});
+
+for (const status of ['error', 'not_found']) {
+  test(`fuente en estado ${status}: se descarta, los demás OA siguen y se vuelve a subir`, () => {
+    const e = escenario(['oa-a', 'oa-b']);
+    const r = e.correr(undefined, { FALSO_GUIA: status });
+    assert.equal(r.status, 0, r.stderr);
+    assert.match(r.stderr, new RegExp(`oa-a: la guía quedó en estado ${status}`));
+    assert.equal(e.estado().oas['oa-a'].guia, null);
+    assert.equal(contar(e.llamadas(), 'generate'), 3);
+    assert.equal(e.correr().status, 0);
+    assert.equal(e.llamadas().filter(a => a[0] === 'source' && a[1] === 'add').length, 3);
+    assert.equal(contar(e.llamadas(), 'generate'), 6);
+  });
+}
+
+test('sin la variable de prueba, una descarga inválida no se da por buena', () => {
+  const e = escenario(['oa-a']);
+  // Sin ffprobe falla al comprobarlo al inicio; con ffprobe, al validar la descarga.
+  assert.equal(e.correr(undefined, { FABRICA_PRUEBA_SIN_VALIDAR: '' }).status, 1);
+  assert.ok(!e.lote().objetivos[0].recursos.video?.archivo);
 });
 
 test('guía de menos de 8 páginas no pide nada y los demás OA siguen', () => {
