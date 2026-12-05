@@ -1299,12 +1299,13 @@
         },
         {
           "oaCodigo": "OA 14",
+          "oaId": "mat-5b-oa14",
           "semestre": "S2",
           "unidad": "Módulo 3",
           "semanas": "Sem. 16–17",
           "titulo": "Patrones y reglas en sucesiones numéricas",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 15",
