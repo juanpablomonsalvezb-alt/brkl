@@ -39,12 +39,12 @@
       "totalPartes": 8,
       "barras": [
        {
-        "etiqueta": "Frutillas: [[3/8]]",
+        "etiqueta": "Frutillas: 3/8",
         "pintadas": 3,
         "color": "primario"
        },
        {
-        "etiqueta": "Sin frutillas: [[5/8]]",
+        "etiqueta": "Sin frutillas: 5/8",
         "pintadas": 5,
         "color": "naranja"
        }
@@ -82,7 +82,7 @@
      "tipo": "tabla",
      "columnas": [
       "Forma",
-      "Cómo se ve [[3/5]]",
+      "Cómo se ve 3/5",
       "Qué es el entero"
      ],
      "filas": [
@@ -141,17 +141,18 @@
     {
      "tipo": "figura",
      "figura": {
-      "tipo": "recta_numerica",
+      "tipo": "rectas_paralelas",
       "rotulo": "Ubicar 5/6",
-      "pie": "El tramo se divide en seis partes y se avanzan cinco.",
-      "min": 0,
-      "max": 1,
-      "paso": 0.16666666666666666,
-      "puntos": [
+      "pie": "Con seis tramos se avanzan cinco; con doce, diez.",
+      "familias": [
        {
-        "valor": 0.8333333333333334,
         "etiqueta": "5/6",
-        "color": "naranja"
+        "numerador": 5,
+        "denominador": 6,
+        "rectas": [
+         6,
+         12
+        ]
        }
       ]
      }
@@ -188,17 +189,17 @@
       "totalPartes": 12,
       "barras": [
        {
-        "etiqueta": "[[2/3]]",
+        "etiqueta": "2/3",
         "pintadas": 8,
         "color": "primario"
        },
        {
-        "etiqueta": "[[4/6]]",
+        "etiqueta": "4/6",
         "pintadas": 8,
         "color": "naranja"
        },
        {
-        "etiqueta": "[[8/12]]",
+        "etiqueta": "8/12",
         "pintadas": 8,
         "color": "primario"
        }
@@ -216,17 +217,19 @@
     {
      "tipo": "figura",
      "figura": {
-      "tipo": "recta_numerica",
+      "tipo": "rectas_paralelas",
       "rotulo": "Un solo punto",
       "pie": "2/3, 4/6 y 8/12 caen en el mismo lugar.",
-      "min": 0,
-      "max": 1,
-      "paso": 0.08333333333333333,
-      "puntos": [
+      "familias": [
        {
-        "valor": 0.6666666666666666,
-        "etiqueta": "2/3 = 8/12",
-        "color": "naranja"
+        "etiqueta": "2/3",
+        "numerador": 2,
+        "denominador": 3,
+        "rectas": [
+         3,
+         6,
+         12
+        ]
        }
       ]
      }
@@ -408,7 +411,7 @@
      "columnas": [
       "Método",
       "Cómo se usa",
-      "Ejemplo con [[6/8]] y [[9/12]]"
+      "Ejemplo con 6/8 y 9/12"
      ],
      "filas": [
       [
@@ -503,12 +506,12 @@
       "totalPartes": 10,
       "barras": [
        {
-        "etiqueta": "[[7/10]]",
+        "etiqueta": "7/10",
         "pintadas": 7,
         "color": "primario"
        },
        {
-        "etiqueta": "[[4/10]]",
+        "etiqueta": "4/10",
         "pintadas": 4,
         "color": "naranja"
        }
@@ -576,21 +579,19 @@
     {
      "tipo": "figura",
      "figura": {
-      "tipo": "recta_numerica",
-      "rotulo": "Verificación en la recta",
-      "pie": "Más a la derecha significa mayor.",
-      "min": 0,
-      "max": 1,
-      "paso": 0.1,
-      "puntos": [
+      "tipo": "barras_comparacion",
+      "rotulo": "Verificación en décimos",
+      "pie": "3/5 son 6 décimos: menos que 7 décimos.",
+      "totalPartes": 10,
+      "barras": [
        {
-        "valor": 0.6,
-        "etiqueta": "3/5",
+        "etiqueta": "3/5 = 6/10",
+        "pintadas": 6,
         "color": "primario"
        },
        {
-        "valor": 0.7,
         "etiqueta": "7/10",
+        "pintadas": 7,
         "color": "naranja"
        }
       ]
