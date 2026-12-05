@@ -98,6 +98,34 @@
           ]
         },
         {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 2.1 · Mitad y doble con 16 × 25",
+            "pie": "En cada paso un factor se divide por 2 y el otro se multiplica por 2: el producto no cambia.",
+            "pasos": [
+              {
+                "etiqueta": "Original",
+                "expresion": "16 × 25"
+              },
+              {
+                "etiqueta": "Mitad y doble",
+                "expresion": "8 × 50",
+                "detalle": "La mitad de 16 es 8 y el doble de 25 es 50."
+              },
+              {
+                "etiqueta": "Otra vez",
+                "expresion": "4 × 100",
+                "detalle": "La mitad de 8 es 4 y el doble de 50 es 100."
+              },
+              {
+                "etiqueta": "Producto",
+                "expresion": "400"
+              }
+            ]
+          }
+        },
+        {
           "tipo": "pausa_reflexiva",
           "pregunta": "Usa la estrategia de mitad y doble para calcular mentalmente `12 × 25` en menos de cinco segundos.",
           "respuesta": "Mitad de 12 es 6 y doble de 25 es 50 -> 6 × 50 = 300 (o una vez más: 3 × 100 = 300)."
@@ -130,6 +158,22 @@
         {
           "tipo": "parrafo",
           "texto": "Imagina un patio rectangular que mide **23 metros de largo** por **14 metros de ancho**. Si divides el largo en `20 + 3` y el ancho en `10 + 4`, el patio completo queda partido en **cuatro rectángulos pequeños** muy fáciles de calcular:"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "modelo_area",
+            "rotulo": "Figura 2.2 · Patio de 23 m por 14 m partido en cuatro rectángulos",
+            "pie": "El largo es 20 + 3 y el ancho es 10 + 4. La suma de las cuatro áreas es el área total: 322 metros cuadrados.",
+            "columnas": [
+              20,
+              3
+            ],
+            "filas": [
+              10,
+              4
+            ]
+          }
         },
         {
           "tipo": "tabla",
@@ -178,6 +222,21 @@
           "elementos": ["47 × 36", "=", "(47 × 6) + (47 × 30)", "=", "282 + 1 410", "=", "1 692"]
         },
         {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "modelo_area",
+            "rotulo": "Figura 2.3 · Los dos productos parciales de 47 × 36",
+            "pie": "La franja de 6 es el primer producto parcial (282) y la franja de 30 es el segundo (1 410): juntas suman 1 692.",
+            "columnas": [
+              47
+            ],
+            "filas": [
+              6,
+              30
+            ]
+          }
+        },
+        {
           "tipo": "alerta",
           "titulo": "El error número 1 en pruebas de 5.º Básico",
           "parrafos": [
@@ -209,6 +268,29 @@
             ["`83 × 29`", "`80 × 30`", "**2 400**", "`2 407` (muy cercano)"],
             ["`44 × 66`", "`40 × 70`", "**2 800**", "`2 904` (cercano)"]
           ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "recta_numerica",
+            "rotulo": "Figura 2.4 · Estimación y producto real de 39 × 21",
+            "pie": "Redondear a 40 × 20 da 800, muy cerca del producto exacto 819.",
+            "min": 780,
+            "max": 840,
+            "paso": 20,
+            "puntos": [
+              {
+                "valor": 800,
+                "etiqueta": "estimado",
+                "color": "naranja"
+              },
+              {
+                "valor": 819,
+                "etiqueta": "real 819",
+                "color": "primario"
+              }
+            ]
+          }
         },
         {
           "tipo": "pausa_reflexiva",
@@ -248,6 +330,21 @@
             "Segundo producto parcial (`38 × 20`): pongo el **0** posicional; `2 × 8 = 16` (reservo 1); `2 × 3 = 6 + 1 = 7` -> **760**.",
             "Sumamos ambos productos parciales: `228 + 760 =` **988 butacas**."
           ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "modelo_area",
+            "rotulo": "Figura 2.5 · Ejemplo 2: las butacas del teatro (38 × 26)",
+            "pie": "Las 26 butacas por fila se separan en 6 + 20: 228 + 760 = 988 butacas.",
+            "columnas": [
+              38
+            ],
+            "filas": [
+              6,
+              20
+            ]
+          }
         },
         {
           "tipo": "ejemplo",

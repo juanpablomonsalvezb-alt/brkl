@@ -48,6 +48,25 @@
           "texto": "Imagina que dos amigos calculan `8 + 4 × 5`. Matías resuelve de izquierda a derecha: `8 + 4 = 12` y `12 × 5 = 60`. Sofía resuelve primero la multiplicación: `4 × 5 = 20` y `8 + 20 = 28`. ¿Quién tiene razón? **Sofía tiene razón**, porque en matemática universal la multiplicación siempre tiene mayor prioridad que la suma."
         },
         {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 4.1 · Dos caminos para 8 + 4 × 5",
+            "pie": "La multiplicación tiene mayor prioridad que la suma.",
+            "nodos": [
+              {
+                "titulo": "Matías: 60",
+                "detalle": "De izquierda a derecha: 8 + 4 = 12 y 12 × 5 = 60. No respeta la prioridad."
+              },
+              {
+                "titulo": "Sofía: 28",
+                "detalle": "Primero la multiplicación: 4 × 5 = 20 y 8 + 20 = 28. Es lo correcto.",
+                "destacado": true
+              }
+            ]
+          }
+        },
+        {
           "tipo": "recuadro",
           "titulo": "Idea central del capítulo",
           "parrafos": [
@@ -99,6 +118,43 @@
           ]
         },
         {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 4.2 · El embudo: una operación por línea",
+            "pie": "Lo destacado es la operación que se resuelve en esa línea; todo lo demás se copia igual.",
+            "pasos": [
+              {
+                "etiqueta": "Expresión",
+                "expresion": "40 - 24 ÷ 6 × 2 + 5",
+                "foco": "24 ÷ 6",
+                "detalle": "La división está a la izquierda de la multiplicación: va primero."
+              },
+              {
+                "etiqueta": "Línea 2",
+                "expresion": "40 - 4 × 2 + 5",
+                "foco": "4 × 2",
+                "detalle": "Ahora la multiplicación."
+              },
+              {
+                "etiqueta": "Línea 3",
+                "expresion": "40 - 8 + 5",
+                "foco": "40 - 8",
+                "detalle": "Suma y resta: de izquierda a derecha."
+              },
+              {
+                "etiqueta": "Línea 4",
+                "expresion": "32 + 5",
+                "foco": "32 + 5"
+              },
+              {
+                "etiqueta": "Resultado",
+                "expresion": "37"
+              }
+            ]
+          }
+        },
+        {
           "tipo": "alerta",
           "titulo": "Error clásico: creer que la multiplicación siempre va antes que la división",
           "parrafos": [
@@ -131,6 +187,37 @@
           ]
         },
         {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 4.3 · Con dos paréntesis: (30 - 6) × (3 + 2)",
+            "pie": "Los mismos números sin paréntesis, 30 - 6 × 3 + 2, dan 14.",
+            "pasos": [
+              {
+                "etiqueta": "Expresión",
+                "expresion": "(30 - 6) × (3 + 2)",
+                "foco": "(30 - 6)",
+                "detalle": "Primero los paréntesis."
+              },
+              {
+                "etiqueta": "Línea 2",
+                "expresion": "24 × (3 + 2)",
+                "foco": "(3 + 2)"
+              },
+              {
+                "etiqueta": "Línea 3",
+                "expresion": "24 × 5",
+                "foco": "24 × 5",
+                "detalle": "Recién ahora se multiplica."
+              },
+              {
+                "etiqueta": "Resultado",
+                "expresion": "120"
+              }
+            ]
+          }
+        },
+        {
           "tipo": "pausa_reflexiva",
           "pregunta": "¿Dónde debes colocar un par de paréntesis en `18 - 6 ÷ 3 + 1` para que el resultado sea exactamente `5`?",
           "respuesta": "Alrededor de (18 - 6): (18 - 6) ÷ 3 + 1 = 12 ÷ 3 + 1 = 4 + 1 = 5."
@@ -155,6 +242,33 @@
             "**3. Ejecutar:** resuelve paso a paso en formato de embudo, verificando reservas, ceros posicionales y restos.",
             "**4. Verificar y responder:** comprueba si tu respuesta tiene sentido en la realidad (por ejemplo, el vuelto nunca puede ser mayor que el billete con que pagaste) y redacta la respuesta con unidad de medida (`pesos`, `metros`, `cajas`)."
           ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 4.4 · Los cuatro pasos para resolver un problema",
+            "pie": "Se avanza en orden, del paso 01 al paso 04.",
+            "nodos": [
+              {
+                "titulo": "Comprender",
+                "detalle": "Subraya los datos, identifica la pregunta y descarta distractores."
+              },
+              {
+                "titulo": "Planificar",
+                "detalle": "Elige operaciones y orden; escribe una expresión."
+              },
+              {
+                "titulo": "Ejecutar",
+                "detalle": "Resuelve en embudo, paso a paso."
+              },
+              {
+                "titulo": "Verificar",
+                "detalle": "Comprueba el sentido y responde con unidad.",
+                "destacado": true
+              }
+            ]
+          }
         },
         {
           "tipo": "tabla",
@@ -221,6 +335,37 @@
           ]
         },
         {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 4.5 · Ejemplo 2: el vuelto de Elena",
+            "pie": "El paréntesis junta todo el gasto antes de restarlo del billete.",
+            "pasos": [
+              {
+                "etiqueta": "Expresión",
+                "expresion": "10 000 - (4 × 1 850 + 3 × 650)",
+                "foco": "4 × 1 850 + 3 × 650",
+                "detalle": "4 cuadernos y 3 lápices, pagados con 10 000 pesos."
+              },
+              {
+                "etiqueta": "Multiplicaciones",
+                "expresion": "10 000 - (7 400 + 1 950)",
+                "foco": "(7 400 + 1 950)",
+                "detalle": "Luego se suma el gasto dentro del paréntesis."
+              },
+              {
+                "etiqueta": "Resta",
+                "expresion": "10 000 - 9 350",
+                "foco": "10 000 - 9 350"
+              },
+              {
+                "etiqueta": "Vuelto en pesos",
+                "expresion": "650"
+              }
+            ]
+          }
+        },
+        {
           "tipo": "ejemplo",
           "kicker": "Ejemplo 3 · Multiplicar y luego repartir (nivel intermedio)",
           "enunciado": "Un centro de reciclaje recibe **18 cajas** con **24 botellas** cada una. Si luego reagrupan todas las botellas en paquetes de **6 unidades**, ¿cuántos paquetes completos obtienen?",
@@ -253,6 +398,32 @@
             "Dividimos en 6 cuotas iguales: `144 000 ÷ 6 =` **$24 000 por cuota**.",
             "Comprobación: `6 × 24 000 + 42 000 = 144 000 + 42 000 = 186 000`."
           ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 4.6 · Ejemplo 4: bicicleta con pie y 6 cuotas",
+            "pie": "Comprobación: 6 × 24 000 + 42 000 = 186 000.",
+            "pasos": [
+              {
+                "etiqueta": "Expresión",
+                "expresion": "(186 000 - 42 000) ÷ 6",
+                "foco": "(186 000 - 42 000)",
+                "detalle": "Precio menos pie: el saldo por pagar."
+              },
+              {
+                "etiqueta": "Saldo",
+                "expresion": "144 000 ÷ 6",
+                "foco": "144 000 ÷ 6",
+                "detalle": "El saldo se reparte en 6 cuotas iguales."
+              },
+              {
+                "etiqueta": "Cuota en pesos",
+                "expresion": "24 000"
+              }
+            ]
+          }
         },
         {
           "tipo": "ejemplo",

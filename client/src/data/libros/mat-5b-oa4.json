@@ -91,6 +91,33 @@
           "elementos": ["525 ÷ 3", "=", "(300 ÷ 3) + (210 ÷ 3) + (15 ÷ 3)", "=", "100 + 70 + 5", "=", "175"]
         },
         {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 3.1 · 525 ÷ 3 por partes",
+            "pie": "Se reparte el dividendo en partes fáciles y al final se suman los cocientes parciales.",
+            "pasos": [
+              {
+                "etiqueta": "Descomponer",
+                "expresion": "525 = 300 + 210 + 15",
+                "detalle": "Tres partes cómodas para dividir por 3."
+              },
+              {
+                "etiqueta": "Dividir cada parte",
+                "expresion": "(300 ÷ 3) + (210 ÷ 3) + (15 ÷ 3)"
+              },
+              {
+                "etiqueta": "Sumar cocientes parciales",
+                "expresion": "100 + 70 + 5"
+              },
+              {
+                "etiqueta": "Cociente",
+                "expresion": "175"
+              }
+            ]
+          }
+        },
+        {
           "tipo": "subtitulo",
           "texto": "3.3 Estimar cuántas cifras tendrá el cociente"
         },
@@ -137,6 +164,36 @@
           ]
         },
         {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 3.2 · El ciclo Dividir, Multiplicar, Restar y Bajar en 749 ÷ 6",
+            "pie": "Las cifras del cociente (1, 2 y 4) aparecen una en cada vuelta del ciclo: 124.",
+            "pasos": [
+              {
+                "etiqueta": "Centenas",
+                "expresion": "7 - 1 × 6 = 1",
+                "detalle": "6 cabe 1 vez en 7. Sobra 1 centena y se baja el 4: son 14 decenas."
+              },
+              {
+                "etiqueta": "Decenas",
+                "expresion": "14 - 2 × 6 = 2",
+                "detalle": "6 cabe 2 veces en 14. Sobran 2 decenas y se baja el 9: son 29 unidades."
+              },
+              {
+                "etiqueta": "Unidades",
+                "expresion": "29 - 4 × 6 = 5",
+                "detalle": "6 cabe 4 veces en 29. El resto final es 5, menor que 6."
+              },
+              {
+                "etiqueta": "Comprobación",
+                "expresion": "6 × 124 + 5 = 749",
+                "detalle": "Cociente 124 y resto 5."
+              }
+            ]
+          }
+        },
+        {
           "tipo": "recuadro",
           "titulo": "Por qué empezamos por la izquierda en la división",
           "parrafos": [
@@ -167,6 +224,36 @@
             "**Unidades (bajo el `4` junto al `2`):** ahora tengo `24`. `24 ÷ 6 = 4` (resto `0`).",
             "**Cociente correcto:** **104** (comprobación: `6 × 104 = 624`)."
           ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 3.3 · El cero en el cociente de 624 ÷ 6",
+            "pie": "El 0 guarda el lugar de las decenas: sin él, el cociente quedaría con una cifra menos.",
+            "pasos": [
+              {
+                "etiqueta": "Centenas",
+                "expresion": "6 ÷ 6 = 1",
+                "detalle": "Primera cifra del cociente: 1."
+              },
+              {
+                "etiqueta": "Decenas",
+                "expresion": "2 < 6",
+                "detalle": "6 cabe 0 veces en 2: se escribe 0 en el cociente."
+              },
+              {
+                "etiqueta": "Unidades",
+                "expresion": "24 ÷ 6 = 4",
+                "detalle": "Se baja el 4 junto al 2. Última cifra del cociente: 4."
+              },
+              {
+                "etiqueta": "Comprobación",
+                "expresion": "6 × 104 = 624",
+                "detalle": "El cociente es 104, no 14."
+              }
+            ]
+          }
         },
         {
           "tipo": "alerta",
@@ -201,6 +288,27 @@
             ["**3. Lo que sobra**", "La respuesta **es el resto**", "¿Cuántos alfajores quedan sueltos? -> **2 alfajores**"],
             ["**4. Lo que falta para completar otro grupo**", "Se calcula `Divisor - Resto`", "¿Cuántos alfajores faltan para llenar la caja 17? -> `8 - 2 =` **6 alfajores**"]
           ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "barras_comparacion",
+            "rotulo": "Figura 3.4 · 130 alfajores en cajas de 8: la caja 16 y la caja 17",
+            "pie": "Hay 16 cajas completas y sobran 2 alfajores. En la caja 17 faltan 8 - 2 = 6 para llenarla.",
+            "totalPartes": 8,
+            "barras": [
+              {
+                "etiqueta": "Caja 16",
+                "pintadas": 8,
+                "color": "primario"
+              },
+              {
+                "etiqueta": "Caja 17",
+                "pintadas": 2,
+                "color": "naranja"
+              }
+            ]
+          }
         },
         {
           "tipo": "recuadro",
@@ -287,6 +395,39 @@
             "¿Cuál es el **mayor resto posible** cuando el divisor es `7`? Como el resto siempre debe ser estrictamente menor que el divisor (`Resto < 7`), el mayor resto posible es **6**.",
             "Sumamos: `336 + 6 =` **342** (si fuera 343, el cociente subiría a 49)."
           ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "recta_numerica",
+            "rotulo": "Figura 3.5 · Ejemplo 5: dividendos con cociente 48 al dividir por 7",
+            "pie": "Desde 336 (7 × 48) se avanza como máximo 6: el mayor dividendo es 342. En 343 el cociente ya es 49.",
+            "min": 336,
+            "max": 343,
+            "paso": 1,
+            "puntos": [
+              {
+                "valor": 336,
+                "etiqueta": "resto 0",
+                "color": "primario"
+              },
+              {
+                "valor": 342,
+                "etiqueta": "resto 6",
+                "color": "naranja"
+              },
+              {
+                "valor": 343,
+                "etiqueta": "49",
+                "color": "primario"
+              }
+            ],
+            "salto": {
+              "desde": 336,
+              "hasta": 342,
+              "etiqueta": "+ 6"
+            }
+          }
         },
         {
           "tipo": "ejemplo",
