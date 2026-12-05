@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { spawnSync } from 'node:child_process';
-import { existsSync, mkdirSync, mkdtempSync, readFileSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, mkdtempSync, readFileSync, symlinkSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
 import test from 'node:test';
@@ -97,4 +97,21 @@ test('guía de menos de 8 páginas no pide nada y los demás OA siguen', () => {
   assert.equal(contar(e.llamadas(), 'create'), 1);
   assert.equal(contar(e.llamadas(), 'generate'), 3);
   assert.deepEqual(Object.keys(e.estado().oas), ['oa-b']);
+});
+
+test('portadas: colores por tabla, respeta los del lote y avisa si faltan', () => {
+  const dir = mkdtempSync(path.join(tmpdir(), 'colores-'));
+  symlinkSync(path.join(aqui, '../client'), path.join(dir, 'client'));
+  const preparar = (nombre, extra) => {
+    writeFileSync(path.join(dir, `${nombre}.json`), JSON.stringify({ curso: '5° Básico', asignatura: 'MATEMÁTICA', modulo: 1,
+      objetivos: [{ id: 'oa-a', titulo: ['Prueba'], recursos: {} }], ...extra }));
+    const r = spawnSync(process.execPath, [path.join(aqui, 'preparar-lote-vortice.mjs'), `${nombre}.json`, nombre], { cwd: dir, encoding: 'utf8' });
+    return { ...r, identidad: r.status === 0 && JSON.parse(readFileSync(path.join(dir, nombre, 'registro.json'), 'utf8'))['oa-a'].recursos.video.identidad };
+  };
+  const tabla = preparar('tabla', {});
+  assert.equal(tabla.status, 0, tabla.stderr);
+  const explicito = (colorCurso) => preparar('lote', { curso: '5° Básico', colorCurso, colorAsignatura: '#FFCD77' }).identidad;
+  assert.equal(explicito('#70E0C1'), tabla.identidad);
+  assert.notEqual(explicito('#000000'), tabla.identidad);
+  assert.match(preparar('falta', { asignatura: 'Filosofía' }).stderr, /Sin color para "Filosofía"/);
 });

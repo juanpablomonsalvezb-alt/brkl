@@ -26,7 +26,9 @@ Nombre corto: Fábrica Vórtice. Este es el flujo de producción por OA.
    ese OA; con más de 10 solo avisa. (--permitir-guia-corta es solo para pruebas.)
 
 2. Crear un lote JSON siguiendo media-vortice/lote-matematica-5b-m1.json.
-   Definir curso, asignatura, colorCurso y colorAsignatura (#RRGGBB), y modulo.
+   Definir curso, asignatura y modulo. colorCurso y colorAsignatura (#RRGGBB) son
+   opcionales: si faltan se toman por nombre de docs/vortice/piloto/colores-portadas.json
+   (paleta aprobada); si el lote los trae, se respetan.
    Cada objetivo tiene id (el oa_id de Vórtice), titulo (una a tres líneas)
    y recursos.video/podcast/infografia. Cada recurso puede tener
    archivo (ruta local) y url (enlace confirmado). Marcar outroConfirmado: true
