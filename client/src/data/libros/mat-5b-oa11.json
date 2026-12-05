@@ -3,262 +3,703 @@
   "oaId": "oa11",
   "curso": "5.º Básico",
   "asignatura": "Matemática",
-  "capituloEtiqueta": "Capítulo 4 · Comparar y ordenar decimales hasta la milésima",
-  "fuenteMineduc": "Ministerio de Educación de Chile (2026). Matemática 5.º Básico, Guía Digital del Docente Tomo 1, Capítulo 6: Estructura y comparación de números decimales (págs. 154 a 162; Texto del Estudiante págs. 117 a 123). Objetivo de Aprendizaje OA 11.",
+  "capituloEtiqueta": "Capítulo 8 · Comparar y ordenar decimales",
+  "fuenteMineduc": "Currículum Mineduc, Matemática 5.º Básico, OA 11. Referencias: Texto del estudiante, Guía didáctica del docente y Casa del Saber Santillana.",
   "paginas": [
     {
       "numero": 1,
-      "tituloCorto": "El poder del valor posicional decimal",
-      "subtituloIndice": "Por qué un decimal con más cifras no siempre es mayor",
-      "textoVoz": "Capítulo cuatro. Comparar y ordenar decimales hasta la milésima. En los números naturales, un número con más dígitos siempre es más grande: doscientos cuarenta y cinco es mayor que treinta. Pero en los números decimales esa regla no funciona. Cero coma tres es mayor que cero coma doscientos cuarenta y cinco. En este capítulo aprenderás a comparar y ordenar cualquier grupo de decimales hasta la milésima usando el valor posicional.",
+      "tituloCorto": "¿Cuál es mayor?",
+      "subtituloIndice": "Por qué contar cifras no sirve",
+      "textoVoz": "En esta guía aprenderás a decidir cuál de dos decimales es mayor, también cuando tienen milésimas. Lo que decide es el valor de cada posición, no la cantidad de cifras.",
       "bloques": [
         {
           "tipo": "apertura",
-          "numeroCapitulo": "04",
-          "etiquetaUnidad": "Unidad 2 · Números y operaciones · OA 11",
-          "titulo": "Comparar y ordenar decimales hasta la milésima"
+          "numeroCapitulo": "08",
+          "etiquetaUnidad": "Números y operaciones · OA 11",
+          "titulo": "Comparar y ordenar decimales con milésimas"
         },
         {
           "tipo": "bajada",
-          "texto": "Para saber qué número decimal es mayor, no contamos cuántas cifras tiene: comparamos posición por posición desde la izquierda, igualando la cantidad de cifras decimales con ceros cuando hace falta."
+          "texto": "Un salto de 3,4 m y otro de 3,275 m: el segundo número tiene más cifras, pero ¿es el salto más largo? Aquí aprenderás a decidirlo con seguridad."
         },
         {
           "tipo": "puente_doble",
-          "izquierdaTitulo": "Lo que ya traes contigo",
+          "izquierdaTitulo": "Lo que ya sabes",
           "izquierdaItems": [
-            "Reconocer décimas (0,1), centésimas (0,01) y milésimas (0,001) (OA 10).",
-            "Comparar números naturales usando los signos >, < e =.",
-            "Ubicar decimales simples entre dos números naturales en la recta."
+            "Comparar números naturales mirando primero la posición de mayor valor.",
+            "Leer los signos > (mayor que), < (menor que) e = (igual a)."
           ],
-          "derechaTitulo": "Lo que dominarás en este capítulo",
+          "derechaTitulo": "Lo que vas a lograr",
           "derechaItems": [
-            "Comparar cualquier par de decimales hasta la milésima sin caer en trampas.",
-            "Ordenar listas de 3 a 5 decimales de menor a mayor o de mayor a menor.",
-            "Intercalar decimales en la recta numérica entre dos valores dados."
+            "Comparar dos decimales hasta la milésima.",
+            "Ordenar varios decimales de menor a mayor y al revés.",
+            "Ubicar decimales en la recta numérica."
           ]
-        },
-        {
-          "tipo": "subtitulo",
-          "texto": "3.1 La regla de oro: comparar de izquierda a derecha"
         },
         {
           "tipo": "parrafo",
-          "texto": "Imagina los tiempos de dos corredoras en una prueba de velocidad: Antonia marcó **12,4 s** y Beatriz marcó **12,385 s**. A primera vista, 385 parece más grande que 4, pero cada posición tiene un peso distinto. Ambas tienen **12 enteros**, así que pasamos a la primera cifra después de la coma (las **décimas**): Antonia tiene **4 décimas** y Beatriz tiene **3 décimas**. Como 4 décimas es mayor que 3 décimas, **12,4 > 12,385** (y en carreras gana quien demora menos, es decir, Beatriz)."
-        },
-        {
-          "tipo": "tabla",
-          "columnas": ["Número", "Enteros (U)", "Décimas (d)", "Centésimas (c)", "Milésimas (m)"],
-          "filas": [
-            ["12,4", "12", "4", "0", "0"],
-            ["12,385", "12", "3", "8", "5"]
-          ]
+          "texto": "En los números naturales, el que tiene más cifras es el mayor: 1 200 supera a 950. Con los decimales esa pista **no funciona**, porque las cifras que están después de la coma representan partes cada vez más pequeñas de la unidad. En el caso del salto, 3,4 m es más largo que 3,275 m."
         },
         {
           "tipo": "recuadro",
-          "titulo": "Idea clave del capítulo",
+          "titulo": "Idea central",
           "parrafos": [
-            "Agregar **ceros a la derecha** de la última cifra decimal no altera el valor del número: **12,4 = 12,40 = 12,400**. Igualar la cantidad de cifras decimales hace visible al instante que 400 milésimas es mayor que 385 milésimas."
+            "Para comparar decimales importa **cuánto vale cada posición**. Una cifra más a la izquierda pesa más que todas las que vienen a su derecha."
           ]
         }
       ]
     },
     {
       "numero": 2,
-      "tituloCorto": "Método de los 3 pasos para comparar",
-      "subtituloIndice": "Procedimiento infalible para cualquier par o lista",
-      "textoVoz": "Cuando tengas que comparar dos o más decimales, sigue siempre el mismo orden: primero compara la parte entera; si empatan, iguala las cifras decimales agregando ceros a la derecha; y por último compara la parte decimal como si fueran números naturales de la misma longitud.",
+      "tituloCorto": "Décimas, centésimas y milésimas",
+      "subtituloIndice": "El valor de cada posición",
+      "textoVoz": "Después de la coma están las décimas, las centésimas y las milésimas. Cada posición vale diez veces menos que la anterior.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "3.2 Tres pasos que nunca fallan"
+          "texto": "Partir en diez, una y otra vez"
         },
         {
           "tipo": "parrafo",
-          "texto": "El método de igualar cifras decimales convierte un problema propenso a errores en una comparación inmediata. Al escribir todos los números de una lista hasta la **milésima** (tres cifras después de la coma), todos quedan expresados en la misma unidad y puedes ordenarlos sin dudar."
+          "texto": "Piensa en una barra que vale 1. Al repartirla en diez trozos del mismo largo, cada trozo es una **décima** (0,1). Si repites el reparto con una décima obtienes la **centésima** (0,01), y una vez más te da la **milésima** (0,001). Por eso 10 milésimas forman una centésima y 10 centésimas forman una décima."
         },
         {
-          "tipo": "figura",
-          "figura": {
-            "tipo": "esquema_conceptos",
-            "rotulo": "Figura 4.1 · Algoritmo de comparación de números decimales",
-            "pie": "Si la parte entera ya define cuál es mayor, no necesitas mirar las cifras decimales.",
-            "nodos": [
-              {
-                "titulo": "1. Parte entera",
-                "detalle": "Compara primero lo que está antes de la coma. Por ejemplo, 4,1 > 3,999 siempre.",
-                "destacado": true
-              },
-              {
-                "titulo": "2. Igualar con ceros",
-                "detalle": "Si los enteros empatan, completa con ceros a la derecha hasta tener 3 decimales."
-              },
-              {
-                "titulo": "3. Comparar milésimas",
-                "detalle": "Compara de izquierda a derecha (d, c, m) y ordena según lo pedido.",
-                "destacado": true
-              }
+          "tipo": "tabla",
+          "columnas": [
+            "Número",
+            "Unidades",
+            "Décimas",
+            "Centésimas",
+            "Milésimas"
+          ],
+          "filas": [
+            [
+              "5,248",
+              "5",
+              "2",
+              "4",
+              "8"
+            ],
+            [
+              "0,307",
+              "0",
+              "3",
+              "0",
+              "7"
+            ],
+            [
+              "12,06",
+              "12",
+              "0",
+              "6",
+              "0"
             ]
-          }
-        },
-        {
-          "tipo": "ecuacion",
-          "ariaLabel": "Cero coma tres es igual a cero coma trescientos, que es mayor que cero coma doscientos noventa y cinco",
-          "elementos": ["0,3", "=", "0,300", ">", "0,295"]
-        },
-        {
-          "tipo": "pausa_reflexiva",
-          "pregunta": "¿Cuál es mayor: 0,08 o 0,080? ¿Por qué?",
-          "respuesta": "Son exactamente iguales (0,08 = 0,080). Ambos representan 8 centésimas (u 80 milésimas); el cero final a la derecha de la coma no aumenta el valor."
-        }
-      ]
-    },
-    {
-      "numero": 3,
-      "tituloCorto": "Decimales en la recta numérica",
-      "subtituloIndice": "A la derecha siempre está el número mayor",
-      "textoVoz": "La recta numérica también permite verificar cualquier orden de decimales: mientras más a la derecha se ubica un número, mayor es su valor. Entre dos decimales cualquiera siempre existen infinitos decimales intermedios, por ejemplo entre cero coma cuatro y cero coma cinco está cero coma cuarenta y cinco.",
-      "bloques": [
-        {
-          "tipo": "subtitulo",
-          "texto": "3.3 Orden visual en la recta numérica"
-        },
-        {
-          "tipo": "parrafo",
-          "texto": "Cuando ampliamos el tramo de la recta entre **2,0** y **2,5**, cada marca de una décima puede subdividirse en centésimas. Ubicar los números en la recta confirma de forma visual que **2,08 < 2,2 < 2,35 < 2,4**."
+          ]
         },
         {
           "tipo": "figura",
           "figura": {
-            "tipo": "recta_numerica",
-            "rotulo": "Figura 4.2 · Orden de decimales entre 2,0 y 2,5",
-            "pie": "En la recta numérica, los números crecen siempre hacia la derecha. Observa que 2,08 queda mucho antes que 2,2 (que equivale a 2,20).",
-            "min": 2,
-            "max": 2.5,
-            "paso": 0.1,
-            "puntos": [
+            "tipo": "barras_comparacion",
+            "rotulo": "Figura 8.1 · Una unidad en décimas",
+            "pie": "Cada casilla vale 0,1. Siete casillas son más que cuatro.",
+            "totalPartes": 10,
+            "barras": [
               {
-                "valor": 2.08,
-                "etiqueta": "2,08",
-                "color": "naranja"
-              },
-              {
-                "valor": 2.2,
-                "etiqueta": "2,2",
+                "etiqueta": "0,7",
+                "pintadas": 7,
                 "color": "primario"
               },
               {
-                "valor": 2.35,
-                "etiqueta": "2,35",
+                "etiqueta": "0,4",
+                "pintadas": 4,
                 "color": "naranja"
-              },
-              {
-                "valor": 2.4,
-                "etiqueta": "2,4",
-                "color": "primario"
               }
             ]
           }
         },
         {
           "tipo": "ejemplo",
-          "kicker": "Ejemplo 1 · Nivel directo",
-          "enunciado": "Ordena de **menor a mayor** los siguientes decimales: 0,45 · 0,405 · 0,5 · 0,045.",
+          "kicker": "Ejemplo resuelto 1",
+          "enunciado": "Descompón 4,053 según el valor de sus posiciones.",
           "pasos": [
-            "Todos tienen parte entera 0, así que igualamos todos a 3 cifras decimales (milésimas): **0,450 · 0,405 · 0,500 · 0,045**.",
-            "Comparamos las milésimas totales: 45 < 405 < 450 < 500.",
-            "Escribimos el orden final usando los números originales: **0,045 < 0,405 < 0,45 < 0,5**."
+            "Antes de la coma hay 4 unidades.",
+            "Después de la coma: 0 décimas, 5 centésimas y 3 milésimas.",
+            "Entonces 4,053 = 4 + 0,05 + 0,003.",
+            "Se lee cuatro enteros cincuenta y tres milésimos."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Cuántas milésimas hay",
+          "parrafos": [
+            "0,1 = 100 milésimas. 0,01 = 10 milésimas. 0,001 = 1 milésima."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Ceros que no cambian el valor",
+      "subtituloIndice": "Igualar la cantidad de cifras decimales",
+      "textoVoz": "Agregar ceros a la derecha de la última cifra decimal no cambia el valor. Eso permite igualar la cantidad de cifras antes de comparar.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "0,6 y 0,600 son el mismo número"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Seis décimas se pueden cortar en 60 centésimas o en 600 milésimas sin que la cantidad cambie. Por eso puedes escribir **ceros al final** de la parte decimal cuando te convenga: 0,6 = 0,60 = 0,600."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "barras_comparacion",
+            "rotulo": "Figura 8.2 · La misma cantidad escrita de dos formas",
+            "pie": "Seis décimas y sesenta centésimas ocupan el mismo largo.",
+            "totalPartes": 10,
+            "barras": [
+              {
+                "etiqueta": "0,6",
+                "pintadas": 6,
+                "color": "primario"
+              },
+              {
+                "etiqueta": "0,60",
+                "pintadas": 6,
+                "color": "naranja"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo resuelto 2",
+          "enunciado": "Escribe 2,5, 2,48 y 2,503 con tres cifras decimales.",
+          "pasos": [
+            "2,5 se completa con dos ceros: 2,500.",
+            "2,48 se completa con un cero: 2,480.",
+            "2,503 ya tiene tres cifras decimales.",
+            "Ahora los tres están expresados en milésimas y es fácil compararlos."
           ]
         },
         {
           "tipo": "alerta",
-          "titulo": "Error frecuente que conviene evitar",
+          "titulo": "Cuidado con el lugar del cero",
           "parrafos": [
-            "Nunca creas que **0,125 > 0,2** solo porque 125 tiene más cifras que 2. En los decimales, el cero que está escondido a la derecha de 0,2 lo convierte en **0,200**, y 200 milésimas es claramente mayor que 125 milésimas.",
-            "Tampoco elimines ceros **intermedios** como el de 0,405: los ceros que están entre la coma y otro dígito sí cambian el valor posicional y jamás pueden borrarse."
+            "Un cero **al final** no cambia el número: 0,7 = 0,70.",
+            "Un cero **entre la coma y otra cifra** sí lo cambia: 0,07 es diez veces menor que 0,7."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Número",
+            "Unidades",
+            "Décimas",
+            "Centésimas",
+            "Milésimas"
+          ],
+          "filas": [
+            [
+              "0,7",
+              "0",
+              "7",
+              "0",
+              "0"
+            ],
+            [
+              "0,70",
+              "0",
+              "7",
+              "0",
+              "0"
+            ],
+            [
+              "0,07",
+              "0",
+              "0",
+              "7",
+              "0"
+            ],
+            [
+              "0,007",
+              "0",
+              "0",
+              "0",
+              "7"
+            ]
           ]
         }
       ]
     },
     {
       "numero": 4,
-      "tituloCorto": "Problemas resueltos paso a paso",
-      "subtituloIndice": "Intercalar decimales y resolver contextos reales",
-      "textoVoz": "En el Examen Libre suelen aparecer dos tipos de preguntas sobre este objetivo: ordenar mediciones reales de ciencias o deportes, y encontrar un decimal que esté estrictamente entre otros dos. Veamos ambos casos resueltos con detalle.",
+      "tituloCorto": "Comparar paso a paso",
+      "subtituloIndice": "Primero los enteros, después las posiciones",
+      "textoVoz": "Para comparar dos decimales mira primero la parte entera. Si empata, iguala las cifras decimales y avanza posición por posición hasta encontrar una diferencia.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "3.4 Intercalar números y analizar datos reales"
+          "texto": "El procedimiento"
         },
         {
-          "tipo": "parrafo",
-          "texto": "A veces te pedirán encontrar un número entre **1,4** y **1,5**. Si los miras solo hasta la décima parece que no cabe nada en medio, pero al escribirlos como centésimas (**1,40** y **1,50**) aparecen de inmediato nueve centésimas intermedias: 1,41; 1,42; hasta 1,49."
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 8.3 · Comparar 8,36 y 8,352",
+            "pie": "La primera posición distinta decide el resultado.",
+            "pasos": [
+              {
+                "etiqueta": "Enteros",
+                "expresion": "8 = 8, hay empate"
+              },
+              {
+                "etiqueta": "Igualar",
+                "expresion": "8,360 y 8,352"
+              },
+              {
+                "etiqueta": "Décimas",
+                "expresion": "3 = 3, hay empate"
+              },
+              {
+                "etiqueta": "Centésimas",
+                "expresion": "6 > 5"
+              },
+              {
+                "etiqueta": "Resultado",
+                "expresion": "8,36 > 8,352"
+              }
+            ]
+          }
         },
         {
           "tipo": "ejemplo",
-          "kicker": "Ejemplo 2 · Nivel intermedio",
-          "enunciado": "Encuentra dos números decimales que estén entre **3,24** y **3,25**.",
+          "kicker": "Ejemplo resuelto 3",
+          "enunciado": "Compara 14,09 y 9,87.",
           "pasos": [
-            "Como 24 y 25 son centésimas consecutivas, extendemos ambos números hasta la milésima agregando un cero a la derecha: **3,240** y **3,250**.",
-            "Ahora vemos con claridad los valores intermedios: 3,241; 3,242; 3,243; ... hasta 3,249.",
-            "Elegimos dos cualquiera, por ejemplo **3,242** y **3,248**, y verificamos: 3,240 < 3,242 < 3,248 < 3,250."
+            "Miro la parte entera: 14 y 9.",
+            "Como 14 es mayor que 9, ya está decidido.",
+            "14,09 > 9,87, aunque 87 centésimas sean más que 9 centésimas."
           ]
         },
         {
           "tipo": "ejemplo",
-          "kicker": "Ejemplo 3 · Estilo Examen Libre MINEDUC",
-          "enunciado": "En un laboratorio escolar se pesaron cuatro muestras de minerales: Muestra A = **1,305 kg**, Muestra B = **1,35 kg**, Muestra C = **1,095 kg** y Muestra D = **1,3 kg**. Ordena las muestras desde la más liviana hasta la más pesada.",
+          "kicker": "Ejemplo resuelto 4",
+          "enunciado": "Compara 0,52 y 0,518.",
           "pasos": [
-            "Las cuatro muestras tienen 1 entero, por lo que igualamos todas a milésimas (3 cifras decimales).",
-            "A = **1,305 kg** · B = **1,350 kg** · C = **1,095 kg** · D = **1,300 kg**.",
-            "Ordenamos las partes decimales de menor a mayor: 095 < 300 < 305 < 350.",
-            "Respuesta: de la más liviana a la más pesada el orden es **Muestra C (1,095 kg), Muestra D (1,3 kg), Muestra A (1,305 kg) y Muestra B (1,35 kg)**."
+            "Las dos partes enteras son 0.",
+            "Igualo las cifras: 0,520 y 0,518.",
+            "Las décimas empatan en 5.",
+            "En las centésimas, 2 es mayor que 1.",
+            "Por lo tanto, 0,52 > 0,518."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Regla de oro",
+          "parrafos": [
+            "Detente en la **primera posición distinta**, leyendo de izquierda a derecha. Lo que venga después ya no cambia el resultado."
           ]
         }
       ]
     },
     {
       "numero": 5,
-      "tituloCorto": "Síntesis y guía de control",
-      "subtituloIndice": "Reglas rápidas para no fallar al ordenar decimales",
-      "textoVoz": "Para cerrar el capítulo cuatro, revisa esta tabla comparativa de casos clásicos y los cuatro pasos clave. Si siempre alineas las comas y completas con ceros hasta la milésima, comparar decimales será uno de los objetivos más seguros de tu prueba.",
+      "tituloCorto": "Usar los signos",
+      "subtituloIndice": "Mayor, menor o igual",
+      "textoVoz": "Los signos mayor que, menor que e igual resumen la comparación. La abertura del signo mira hacia el número mayor.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "3.5 Casos clásicos de comparación"
+          "texto": "Escribir el resultado"
         },
         {
-          "tipo": "tabla",
-          "columnas": ["Par a comparar", "Igualados a milésimas", "Relación correcta", "Motivo"],
-          "filas": [
-            ["0,6 y 0,58", "0,600 y 0,580", "0,6 > 0,58", "6 décimas > 5 décimas"],
-            ["2,04 y 2,009", "2,040 y 2,009", "2,04 > 2,009", "4 centésimas > 0 centésimas"],
-            ["1,70 y 1,7", "1,700 y 1,700", "1,70 = 1,7", "Ceros finales no cambian el valor"],
-            ["3,99 y 4,01", "3,990 y 4,010", "3,99 < 4,01", "3 enteros < 4 enteros"]
+          "tipo": "parrafo",
+          "texto": "La parte **abierta** del signo queda del lado del número mayor y la punta señala al menor. 0,9 > 0,2 se lee «cero coma nueve es mayor que cero coma dos». La misma relación escrita al revés es 0,2 < 0,9."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo resuelto 5",
+          "enunciado": "Completa con >, < o = entre 6,04 y 6,4.",
+          "pasos": [
+            "Escribo 6,040 y 6,400.",
+            "Las unidades empatan en 6.",
+            "En las décimas, 0 es menor que 4.",
+            "Respuesta: 6,04 < 6,4."
           ]
         },
         {
-          "tipo": "subtitulo_h3",
-          "texto": "Lo esencial para recordar"
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo resuelto 6",
+          "enunciado": "Completa con >, < o = entre 7,25 y 7,250.",
+          "pasos": [
+            "7,25 se puede escribir como 7,250.",
+            "Todas las posiciones coinciden.",
+            "Respuesta: 7,25 = 7,250."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo resuelto 7",
+          "enunciado": "Compara 305,6 con 35,687.",
+          "pasos": [
+            "Las partes enteras son 305 y 35.",
+            "305 tiene centenas y 35 no, así que 305 es mayor.",
+            "Respuesta: 305,6 > 35,687."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Pareja",
+            "Con tres decimales",
+            "Resultado"
+          ],
+          "filas": [
+            [
+              "1,8 y 1,08",
+              "1,800 y 1,080",
+              "1,8 > 1,08"
+            ],
+            [
+              "4,009 y 4,09",
+              "4,009 y 4,090",
+              "4,009 < 4,09"
+            ],
+            [
+              "0,31 y 0,310",
+              "0,310 y 0,310",
+              "0,31 = 0,310"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Ordenar varios números",
+      "subtituloIndice": "De menor a mayor y de mayor a menor",
+      "textoVoz": "Para ordenar tres o más decimales, escríbelos con la misma cantidad de cifras, compáralos y al final cópialos como estaban escritos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ordenar una lista"
         },
         {
           "tipo": "lista_numerada",
           "items": [
-            "Compara siempre primero la parte entera antes de mirar las cifras decimales.",
-            "Cuando las partes enteras empatan, completa con ceros a la derecha hasta la milésima.",
-            "Los ceros al final de un decimal no cambian su valor, pero los ceros intermedios (como en 0,05) sí son esenciales.",
-            "Para encontrar un decimal entre dos valores consecutivos, agrega un cero al final de ambos y pasa a la siguiente posición decimal."
+            "Escribe todos los números con tres cifras decimales.",
+            "Agrúpalos según su parte entera.",
+            "Dentro de cada grupo, compara décimas, centésimas y milésimas.",
+            "Copia los números como venían, en el orden que se pide."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo resuelto 8",
+          "enunciado": "Ordena de menor a mayor: 2,7; 2,07; 2,707; 1,977.",
+          "pasos": [
+            "Con tres decimales: 2,700; 2,070; 2,707; 1,977.",
+            "1,977 es el menor porque su parte entera es 1.",
+            "Entre los de parte entera 2, se comparan 700, 070 y 707 milésimas.",
+            "Orden: 1,977 < 2,07 < 2,7 < 2,707."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo resuelto 9",
+          "enunciado": "Ordena de mayor a menor: 0,4; 0,044; 4; 0,404; 0,04.",
+          "pasos": [
+            "4 es el mayor porque tiene 4 unidades.",
+            "Los demás quedan 0,400; 0,044; 0,404 y 0,040.",
+            "En milésimas: 404, 400, 44 y 40.",
+            "Orden: 4 > 0,404 > 0,4 > 0,044 > 0,04."
           ]
         },
         {
           "tipo": "recuadro",
-          "titulo": "Estrategia para el Examen Libre",
+          "titulo": "Revisa tu orden",
           "parrafos": [
-            "Lee con mucha atención si la pregunta pide ordenar de **menor a mayor (creciente)** o de **mayor a menor (decreciente)**, y en contextos de carreras recuerda que **el menor tiempo es el ganador**."
+            "Una lista de menor a mayor usa solo el signo **<**. Una de mayor a menor usa solo el signo **>**. No mezcles los dos."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Decimales en la recta",
+      "subtituloIndice": "Ubicar y leer puntos",
+      "textoVoz": "En la recta numérica los números crecen hacia la derecha. Para ubicar un decimal primero averigua cuánto vale cada tramo.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Más a la derecha, mayor"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Para leer una recta, mira dos marcas con número y cuenta en cuántos tramos iguales está dividido el espacio. Así sabrás si cada tramo vale una décima, una centésima o una milésima."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "recta_numerica",
+            "rotulo": "Figura 8.4 · De décima en décima",
+            "pie": "Entre 5 y 6 hay diez tramos de 0,1. El punto 5,8 está a la derecha de 5,3.",
+            "min": 5,
+            "max": 6,
+            "paso": 0.1,
+            "puntos": [
+              {
+                "valor": 5.3,
+                "etiqueta": "A = 5,3",
+                "color": "primario"
+              },
+              {
+                "valor": 5.8,
+                "etiqueta": "B = 5,8",
+                "color": "naranja"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "recta_numerica",
+            "rotulo": "Figura 8.5 · Zoom a las centésimas",
+            "pie": "El tramo de 5,3 a 5,4 se divide en diez partes de 0,01.",
+            "min": 5.3,
+            "max": 5.4,
+            "paso": 0.01,
+            "puntos": [
+              {
+                "valor": 5.32,
+                "etiqueta": "C = 5,32",
+                "color": "primario"
+              },
+              {
+                "valor": 5.37,
+                "etiqueta": "D = 5,37",
+                "color": "naranja"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "recta_numerica",
+            "rotulo": "Figura 8.6 · Zoom a las milésimas",
+            "pie": "El tramo de 5,32 a 5,33 se divide en diez partes de 0,001.",
+            "min": 5.32,
+            "max": 5.33,
+            "paso": 0.001,
+            "puntos": [
+              {
+                "valor": 5.324,
+                "etiqueta": "E = 5,324",
+                "color": "primario"
+              },
+              {
+                "valor": 5.329,
+                "etiqueta": "F = 5,329",
+                "color": "naranja"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo resuelto 10",
+          "enunciado": "¿Qué número marca el punto D de la figura 8.5?",
+          "pasos": [
+            "La recta va de 5,3 a 5,4 en diez tramos, así que cada tramo vale 0,01.",
+            "D está 7 tramos a la derecha de 5,3.",
+            "D = 5,3 + 0,07 = 5,37."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Siempre hay números entre dos",
+      "subtituloIndice": "Intercalar y revisar afirmaciones",
+      "textoVoz": "Entre dos decimales distintos puedes encontrar más números agregando ceros y mirando posiciones más pequeñas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Encontrar números intermedios"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo resuelto 11",
+          "enunciado": "Escribe cinco números entre 0,7 y 0,8, de menor a mayor.",
+          "pasos": [
+            "Escribo los extremos como 0,70 y 0,80.",
+            "Entre 70 y 80 centésimas están 71, 72, 73 y otras.",
+            "Una respuesta posible: 0,71 < 0,73 < 0,75 < 0,76 < 0,79."
           ]
         },
         {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo resuelto 12",
+          "enunciado": "Encuentra un número entre 2,45 y 2,46.",
+          "pasos": [
+            "En centésimas no queda ninguno entre ellos.",
+            "Paso a milésimas: 2,450 y 2,460.",
+            "Sirve 2,455, porque 2,450 < 2,455 < 2,460."
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "recta_numerica",
+            "rotulo": "Figura 8.7 · Un número entre 2,45 y 2,46",
+            "pie": "Al mirar las milésimas aparecen nueve marcas interiores.",
+            "min": 2.45,
+            "max": 2.46,
+            "paso": 0.001,
+            "puntos": [
+              {
+                "valor": 2.455,
+                "etiqueta": "2,455",
+                "color": "naranja"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo resuelto 13",
+          "enunciado": "¿Es verdadero que 7,138 está entre 7,13 y 7,135?",
+          "pasos": [
+            "Escribo 7,130; 7,135 y 7,138.",
+            "7,138 es mayor que 7,135, el extremo superior.",
+            "La afirmación es falsa: 7,138 queda a la derecha de ese tramo."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Decidir en la vida diaria",
+      "subtituloIndice": "Medidas, tiempos y pistas",
+      "textoVoz": "Al comparar medidas revisa que estén en la misma unidad. En una carrera gana quien tarda menos, en un lanzamiento gana quien llega más lejos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Leer bien la pregunta"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo resuelto 14",
+          "enunciado": "En una carrera, Rocío tardó 15,82 s, Tomás 15,8 s e Iván 15,795 s. ¿Quién llegó primero?",
+          "pasos": [
+            "Con tres decimales: 15,820; 15,800 y 15,795.",
+            "Orden de menor a mayor: 15,795 < 15,8 < 15,82.",
+            "Llega primero quien tarda menos: Iván, luego Tomás y al final Rocío."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo resuelto 15",
+          "enunciado": "Una cinta mide 1,3 m y otra mide 1 275 mm. ¿Cuál es más larga?",
+          "pasos": [
+            "Como 1 m = 1 000 mm, 1 275 mm = 1,275 m.",
+            "Comparo en metros: 1,300 y 1,275.",
+            "1,3 m > 1,275 m: es más larga la primera cinta."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo resuelto 16",
+          "enunciado": "Ana pesa una caja de 2,35 kg. La de Luis pesa 5 milésimas de kg más. La de Eva pesa 1 décima menos que la de Ana. Ordénalas.",
+          "pasos": [
+            "Luis: 2,350 + 0,005 = 2,355 kg.",
+            "Eva: 2,35 menos 0,1 es 2,25 kg.",
+            "De menor a mayor: 2,25 < 2,35 < 2,355.",
+            "Orden: Eva, Ana y Luis."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo resuelto 17",
+          "enunciado": "Con las cifras 3, 0 y 8, usadas una vez cada una, forma el menor y el mayor decimal con dos cifras después de la coma.",
+          "pasos": [
+            "Hay una cifra antes de la coma y dos después.",
+            "Para el menor pongo las cifras de menor a mayor: 0,38.",
+            "Para el mayor pongo las cifras de mayor a menor: 8,30."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 10,
+      "tituloCorto": "Síntesis",
+      "subtituloIndice": "Resumen y errores frecuentes",
+      "textoVoz": "Cerramos con el resumen del procedimiento, los errores más comunes y una lista para revisar lo que aprendiste.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Resumen"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Si ocurre esto",
+            "Haz esto",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              "Enteros distintos",
+              "Decide con los enteros",
+              "6,1 > 5,999"
+            ],
+            [
+              "Enteros iguales",
+              "Iguala cifras con ceros",
+              "3,2 = 3,200"
+            ],
+            [
+              "Cifras igualadas",
+              "Compara de izquierda a derecha",
+              "3,200 > 3,187"
+            ],
+            [
+              "Unidades de medida distintas",
+              "Convierte antes de comparar",
+              "0,5 m > 45 cm"
+            ]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Errores frecuentes",
+          "parrafos": [
+            "Creer que 0,125 es mayor que 0,5 porque tiene más cifras. Compara 0,125 con 0,500.",
+            "Leer 0,45 y 0,6 como 45 y 6. En centésimas son 45 y 60, así que 0,45 < 0,6.",
+            "Confundir 0,08 con 0,8. El cero después de la coma cambia el valor.",
+            "Elegir en una carrera el tiempo más grande como ganador."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Ya domino el objetivo si puedo",
+          "parrafos": [
+            "Comparar dos decimales hasta la milésima y escribir el signo correcto.",
+            "Ordenar una lista y ubicar sus números en la recta numérica.",
+            "Explicar mi decisión usando el valor de las posiciones."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Ahora pasa a **2. Practicar**."
+        },
+        {
           "tipo": "fuente",
-          "texto": "Fuente curricular: Ministerio de Educación de Chile (2026). Matemática 5.º Básico, Guía Digital del Docente Tomo 1, Capítulo 6: Números decimales (págs. 154 a 162). Objetivo de Aprendizaje OA 11."
+          "texto": "Elaboración propia para el OA 11. Referencias de alcance: Santillana, Casa del Saber Matemática 5.º, Unidad 3; Mineduc, Texto del estudiante y Guía didáctica del docente Matemática 5.º Básico, números decimales; temario de exámenes libres 5.º Básico."
         }
       ]
     }
