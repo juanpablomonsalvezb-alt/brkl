@@ -50,7 +50,7 @@
             ["**Dividendo**", "Cantidad total que se reparte o agrupa", "**158**"],
             ["**Divisor**", "Cantidad de grupos o tamaño de cada grupo", "**5**"],
             ["**Cociente**", "Resultado entero del reparto", "**31**"],
-            ["**Resto**", "Cantidad que sobra (siempre estrictamente menor que el divisor)", "**3** (`3 < 5`)"]
+            ["**Resto**", "Cantidad que sobra (siempre estrictamente menor que el divisor)", "**3** (3 < 5)"]
           ]
         },
         {
@@ -62,7 +62,7 @@
           "tipo": "recuadro",
           "titulo": "Idea central del capítulo",
           "parrafos": [
-            "Una división es **exacta** cuando su resto es `0`, e **inexacta** cuando sobra un resto mayor que `0` (pero **siempre menor que el divisor**). Si tu resto es igual o mayor que el divisor, todavía puedes repartir al menos una vez más."
+            "Una división es **exacta** cuando su resto es 0, e **inexacta** cuando sobra un resto mayor que 0 (pero **siempre menor que el divisor**). Si tu resto es igual o mayor que el divisor, todavía puedes repartir al menos una vez más."
           ]
         }
       ]
@@ -79,11 +79,11 @@
         },
         {
           "tipo": "parrafo",
-          "texto": "Supón que quieres calcular `369 ÷ 3` o `428 ÷ 4`. Si descompones el dividendo en sus valores posicionales (`300 + 60 + 9`), puedes dividir cada parte por separado y sumar los cocientes parciales: `300 ÷ 3 = 100`, `60 ÷ 3 = 20`, `9 ÷ 3 = 3` -> **123**."
+          "texto": "Supón que quieres calcular 369 ÷ 3 o 428 ÷ 4. Si descompones el dividendo en sus valores posicionales (300 + 60 + 9), puedes dividir cada parte por separado y sumar los cocientes parciales: 300 ÷ 3 = 100, 60 ÷ 3 = 20, 9 ÷ 3 = 3 -> **123**."
         },
         {
           "tipo": "parrafo",
-          "texto": "¿Qué pasa cuando la centena no es múltiplo directo del divisor, como en `525 ÷ 3`? Buscas el mayor múltiplo cómodo de 3 en centenas (`300`), luego en decenas (`210`) y finalmente lo que queda (`15`):"
+          "texto": "¿Qué pasa cuando la centena no es múltiplo directo del divisor, como en 525 ÷ 3? Buscas el mayor múltiplo cómodo de 3 en centenas (300), luego en decenas (210) y finalmente lo que queda (15):"
         },
         {
           "tipo": "ecuacion",
@@ -129,13 +129,13 @@
           "tipo": "tabla",
           "columnas": ["Comparación inicial", "Cuántas cifras tendrá el cociente", "Ejemplo"],
           "filas": [
-            ["Centena **mayor o igual** que el divisor", "**3 cifras** (el cociente es ≥ 100)", "`748 ÷ 6` -> como `7 >= 6`, el cociente tiene 3 cifras (`124`)"],
-            ["Centena **menor** que el divisor", "**2 cifras** (el cociente es < 100)", "`348 ÷ 6` -> como `3 < 6`, el cociente tiene 2 cifras (`58`)"]
+            ["Centena **mayor o igual** que el divisor", "**3 cifras** (el cociente es ≥ 100)", "748 ÷ 6 -> como 7 >= 6, el cociente tiene 3 cifras (124)"],
+            ["Centena **menor** que el divisor", "**2 cifras** (el cociente es < 100)", "348 ÷ 6 -> como 3 < 6, el cociente tiene 2 cifras (58)"]
           ]
         },
         {
           "tipo": "pausa_reflexiva",
-          "pregunta": "Sin hacer la división exacta, ¿cuántas cifras tendrá el cociente de `415 ÷ 5` y cuántas tendrá el de `815 ÷ 5`?",
+          "pregunta": "Sin hacer la división exacta, ¿cuántas cifras tendrá el cociente de 415 ÷ 5 y cuántas tendrá el de 815 ÷ 5?",
           "respuesta": "415 ÷ 5 tendrá 2 cifras (porque 4 < 5, es decir 415 < 500). 815 ÷ 5 tendrá 3 cifras (porque 8 >= 5, es decir 815 >= 500)."
         }
       ]
@@ -157,10 +157,10 @@
         {
           "tipo": "lista_numerada",
           "items": [
-            "**Centenas (`7 ÷ 6`):** cabe `1` vez. Multiplico `1 × 6 = 6`. Resto `7 - 6 = 1` centena sobrante. Bajo el `4` -> se forman **14 decenas**.",
-            "**Decenas (`14 ÷ 6`):** cabe `2` veces (`2 × 6 = 12`). Resto `14 - 12 = 2` decenas sobrantes. Bajo el `9` -> se forman **29 unidades**.",
-            "**Unidades (`29 ÷ 6`):** cabe `4` veces (`4 × 6 = 24`). Resto `29 - 24 =` **5** (resto final, menor que 6).",
-            "**Comprobación obligatoria:** `(6 × 124) + 5 = 744 + 5 = 749`. ¡Exacto!"
+            "**Centenas (7 ÷ 6):** cabe 1 vez. Multiplico 1 × 6 = 6. Resto 7 - 6 = 1 centena sobrante. Bajo el 4 -> se forman **14 decenas**.",
+            "**Decenas (14 ÷ 6):** cabe 2 veces (2 × 6 = 12). Resto 14 - 12 = 2 decenas sobrantes. Bajo el 9 -> se forman **29 unidades**.",
+            "**Unidades (29 ÷ 6):** cabe 4 veces (4 × 6 = 24). Resto 29 - 24 = **5** (resto final, menor que 6).",
+            "**Comprobación obligatoria:** (6 × 124) + 5 = 744 + 5 = 749. ¡Exacto!"
           ]
         },
         {
@@ -219,10 +219,10 @@
         {
           "tipo": "lista_numerada",
           "items": [
-            "**Centenas (`6 ÷ 6`):** cabe `1` vez (`1 × 6 = 6`, sobra `0`).",
-            "**Decenas (bajo el `2`):** pregunto ¿cuántas veces cabe `6` en `2`? **0 veces**. Escribo obligatoriamente **0** en el cociente.",
-            "**Unidades (bajo el `4` junto al `2`):** ahora tengo `24`. `24 ÷ 6 = 4` (resto `0`).",
-            "**Cociente correcto:** **104** (comprobación: `6 × 104 = 624`)."
+            "**Centenas (6 ÷ 6):** cabe 1 vez (1 × 6 = 6, sobra 0).",
+            "**Decenas (bajo el 2):** pregunto ¿cuántas veces cabe 6 en 2? **0 veces**. Escribo obligatoriamente **0** en el cociente.",
+            "**Unidades (bajo el 4 junto al 2):** ahora tengo 24. 24 ÷ 6 = 4 (resto 0).",
+            "**Cociente correcto:** **104** (comprobación: 6 × 104 = 624)."
           ]
         },
         {
@@ -259,12 +259,12 @@
           "tipo": "alerta",
           "titulo": "Trampa clásica de Examen Libre: olvidar el cero del cociente",
           "parrafos": [
-            "Si en `624 ÷ 6` bajas el `2` y el `4` juntos sin escribir el `0`, obtendrás **14** en vez de **104**. Tu radar de estimación lo detecta al instante: como `6 >= 6`, el cociente **tenía que tener 3 cifras**, nunca 2 (`6 × 14 = 84`, lejísimos de `624`)."
+            "Si en 624 ÷ 6 bajas el 2 y el 4 juntos sin escribir el 0, obtendrás **14** en vez de **104**. Tu radar de estimación lo detecta al instante: como 6 >= 6, el cociente **tenía que tener 3 cifras**, nunca 2 (6 × 14 = 84, lejísimos de 624)."
           ]
         },
         {
           "tipo": "pausa_reflexiva",
-          "pregunta": "Resuelve mentalmente `805 ÷ 4` y comprueba usando `(Divisor × Cociente) + Resto`. ¿Qué pasa con las decenas?",
+          "pregunta": "Resuelve mentalmente 805 ÷ 4 y comprueba usando (Divisor × Cociente) + Resto. ¿Qué pasa con las decenas?",
           "respuesta": "8 ÷ 4 = 2 (sobra 0). Bajo el 0: 4 en 0 cabe 0 veces (escribo 0). Bajo el 5: 5 ÷ 4 = 1 (sobra 1). Resultado: cociente 201 y resto 1. Comprobación: (4 × 201) + 1 = 804 + 1 = 805."
         }
       ]
@@ -281,12 +281,12 @@
         },
         {
           "tipo": "tabla",
-          "columnas": ["Tipo de problema", "Qué se hace con el resto", "Ejemplo concreto (`130 ÷ 8 = 16`, resto `2`)"],
+          "columnas": ["Tipo de problema", "Qué se hace con el resto", "Ejemplo concreto (130 ÷ 8 = 16, resto 2)"],
           "filas": [
-            ["**1. Transporte / Envases necesarios** (nadie puede quedar afuera)", "Se **suma 1** al cociente", "130 alumnos en vans de 8 -> `16 + 1 =` **17 vans**"],
+            ["**1. Transporte / Envases necesarios** (nadie puede quedar afuera)", "Se **suma 1** al cociente", "130 alumnos en vans de 8 -> 16 + 1 = **17 vans**"],
             ["**2. Paquetes completos / Compras** (no alcanza para uno más)", "Se **descarta** el resto (solo importa el cociente)", "130 alfajores en cajas de 8 -> solo **16 cajas completas**"],
             ["**3. Lo que sobra**", "La respuesta **es el resto**", "¿Cuántos alfajores quedan sueltos? -> **2 alfajores**"],
-            ["**4. Lo que falta para completar otro grupo**", "Se calcula `Divisor - Resto`", "¿Cuántos alfajores faltan para llenar la caja 17? -> `8 - 2 =` **6 alfajores**"]
+            ["**4. Lo que falta para completar otro grupo**", "Se calcula Divisor - Resto", "¿Cuántos alfajores faltan para llenar la caja 17? -> 8 - 2 = **6 alfajores**"]
           ]
         },
         {
@@ -334,10 +334,10 @@
           "kicker": "Ejemplo 1 · Centena menor que el divisor (nivel básico)",
           "enunciado": "Una biblioteca escolar reparte **372 libros** en partes iguales entre **6 estantes**. ¿Cuántos libros van en cada estante y cuántos sobran?",
           "pasos": [
-            "Estimamos cifras: como `3 < 6`, tomamos las dos primeras cifras (`37` decenas), por lo que el cociente tendrá **2 cifras**.",
-            "Dividimos `37 ÷ 6 = 6` (`6 × 6 = 36`, sobra `1` decena).",
-            "Bajamos el `2` junto al `1`: formamos `12`. Dividimos `12 ÷ 6 = 2` (resto `0`).",
-            "Comprobación: `6 × 62 = 372`. Van **62 libros** en cada estante y **no sobra ninguno** (división exacta)."
+            "Estimamos cifras: como 3 < 6, tomamos las dos primeras cifras (37 decenas), por lo que el cociente tendrá **2 cifras**.",
+            "Dividimos 37 ÷ 6 = 6 (6 × 6 = 36, sobra 1 decena).",
+            "Bajamos el 2 junto al 1: formamos 12. Dividimos 12 ÷ 6 = 2 (resto 0).",
+            "Comprobación: 6 × 62 = 372. Van **62 libros** en cada estante y **no sobra ninguno** (división exacta)."
           ]
         },
         {
@@ -345,9 +345,9 @@
           "kicker": "Ejemplo 2 · Cero final en el cociente (nivel básico)",
           "enunciado": "Calcula **723 ÷ 9** y comprueba tu resultado con la identidad fundamental.",
           "pasos": [
-            "Tomamos `72` (porque `7 < 9`): `72 ÷ 9 = 8` (`8 × 9 = 72`, sobra `0`).",
-            "Bajamos la última cifra (`3`): ¿cuántas veces cabe `9` en `3`? **0 veces**. Escribimos **0** en el cociente y queda resto **3**.",
-            "Comprobación: `(9 × 80) + 3 = 720 + 3 = 723`.",
+            "Tomamos 72 (porque 7 < 9): 72 ÷ 9 = 8 (8 × 9 = 72, sobra 0).",
+            "Bajamos la última cifra (3): ¿cuántas veces cabe 9 en 3? **0 veces**. Escribimos **0** en el cociente y queda resto **3**.",
+            "Comprobación: (9 × 80) + 3 = 720 + 3 = 723.",
             "Resultado: **cociente 80, resto 3**."
           ]
         },
@@ -356,7 +356,7 @@
           "kicker": "Ejemplo 3 · Interpretar el resto sumando 1 (nivel intermedio)",
           "enunciado": "Un grupo de **215 turistas** visitará las Torres del Paine en minibuses con capacidad para **9 pasajeros** cada uno. ¿Cuál es la cantidad **mínima** de minibuses necesaria para trasladar a todos a la vez?",
           "pasos": [
-            "Dividimos `215 ÷ 9`: `21 ÷ 9 = 2` (`2 × 9 = 18`, sobran `3`). Bajamos el `5`: `35 ÷ 9 = 3` (`3 × 9 = 27`, sobran `8`).",
+            "Dividimos 215 ÷ 9: 21 ÷ 9 = 2 (2 × 9 = 18, sobran 3). Bajamos el 5: 35 ÷ 9 = 3 (3 × 9 = 27, sobran 8).",
             "Obtenemos **23 minibuses llenos** y **8 pasajeros sin asiento**.",
             "Como los 8 pasajeros restantes también deben viajar, necesitamos **1 minibús adicional**.",
             "Respuesta final: se necesitan como mínimo **24 minibuses**."
@@ -379,10 +379,10 @@
           "kicker": "Ejemplo 4 · Cuánto falta para completar otro grupo (nivel intermedio)",
           "enunciado": "Una panadería hornea **410 empanadas** y las guarda en bandejas de **8 empanadas** cada una. ¿Cuántas empanadas faltan para completar exactamente una bandeja adicional?",
           "pasos": [
-            "Dividimos `410 ÷ 8`: `41 ÷ 8 = 5` (sobra `1`); bajamos `0` -> `10 ÷ 8 = 1` (sobran `2`).",
+            "Dividimos 410 ÷ 8: 41 ÷ 8 = 5 (sobra 1); bajamos 0 -> 10 ÷ 8 = 1 (sobran 2).",
             "Hay **51 bandejas completas** y **2 empanadas sueltas** en la bandeja 52.",
-            "Para llenar esa bandeja de 8, restamos el resto al divisor: `8 - 2 =` **6 empanadas**.",
-            "Comprobación: `410 + 6 = 416`, y `416 ÷ 8 = 52` exacto."
+            "Para llenar esa bandeja de 8, restamos el resto al divisor: 8 - 2 = **6 empanadas**.",
+            "Comprobación: 410 + 6 = 416, y 416 ÷ 8 = 52 exacto."
           ]
         },
         {
@@ -390,10 +390,10 @@
           "kicker": "Ejemplo 5 · Reconstruir el dividendo máximo (alta exigencia · Examen Libre)",
           "enunciado": "En una división por **7**, el cociente es **48** y la división es inexacta. ¿Cuál es el **mayor dividendo posible** que cumple estas condiciones?",
           "pasos": [
-            "Recordamos la identidad fundamental: `Dividendo = (Divisor × Cociente) + Resto = (7 × 48) + Resto`.",
-            "Calculamos `7 × 48 = 7 × (50 - 2) = 350 - 14 = 336`.",
-            "¿Cuál es el **mayor resto posible** cuando el divisor es `7`? Como el resto siempre debe ser estrictamente menor que el divisor (`Resto < 7`), el mayor resto posible es **6**.",
-            "Sumamos: `336 + 6 =` **342** (si fuera 343, el cociente subiría a 49)."
+            "Recordamos la identidad fundamental: Dividendo = (Divisor × Cociente) + Resto = (7 × 48) + Resto.",
+            "Calculamos 7 × 48 = 7 × (50 - 2) = 350 - 14 = 336.",
+            "¿Cuál es el **mayor resto posible** cuando el divisor es 7? Como el resto siempre debe ser estrictamente menor que el divisor (Resto < 7), el mayor resto posible es **6**.",
+            "Sumamos: 336 + 6 = **342** (si fuera 343, el cociente subiría a 49)."
           ]
         },
         {
@@ -435,10 +435,10 @@
           "kicker": "Ejemplo 6 · Comparar rendimiento unitario (alta exigencia · Examen Libre)",
           "enunciado": "Dos equipos embalan cajas de fruta: el Equipo A embaló **504 cajas en 6 horas** y el Equipo B embaló **616 cajas en 7 horas**. ¿Qué equipo trabajó a mayor ritmo por hora y por cuántas cajas de diferencia?",
           "pasos": [
-            "Calculamos el ritmo por hora del Equipo A: `504 ÷ 6`. `50 ÷ 6 = 8` (sobran `2`); `24 ÷ 6 = 4` -> **84 cajas por hora**.",
-            "Calculamos el ritmo por hora del Equipo B: `616 ÷ 7`. `61 ÷ 7 = 8` (`8 × 7 = 56`, sobran `5`); `56 ÷ 7 = 8` -> **88 cajas por hora**.",
-            "Comparamos ambos cocientes: `88 > 84`, por lo tanto el **Equipo B** fue más rápido.",
-            "Diferencia por hora: `88 - 84 =` **4 cajas más por hora**."
+            "Calculamos el ritmo por hora del Equipo A: 504 ÷ 6. 50 ÷ 6 = 8 (sobran 2); 24 ÷ 6 = 4 -> **84 cajas por hora**.",
+            "Calculamos el ritmo por hora del Equipo B: 616 ÷ 7. 61 ÷ 7 = 8 (8 × 7 = 56, sobran 5); 56 ÷ 7 = 8 -> **88 cajas por hora**.",
+            "Comparamos ambos cocientes: 88 > 84, por lo tanto el **Equipo B** fue más rápido.",
+            "Diferencia por hora: 88 - 84 = **4 cajas más por hora**."
           ]
         }
       ]
@@ -457,9 +457,9 @@
           "tipo": "tabla",
           "columnas": ["Error frecuente", "Por qué está mal", "Corrección inmediata"],
           "filas": [
-            ["Dejar un resto mayor o igual que el divisor (ej. resto `8` al dividir por `6`)", "Si sobran `8`, todavía cabe `1` grupo más de `6`", "Aumenta el cociente en `1` y resta `6` al resto (`8 - 6 = 2`)"],
-            ["Omitir el `0` en `515 ÷ 5` y escribir `13` en vez de `103`", "Bajó dos cifras a la vez sin registrar que `5` cabe `0` veces en `1`", "Cada cifra que bajas genera obligatoriamente **un dígito** en el cociente"],
-            ["Responder solo el cociente en un problema de buses o cajas necesarias", "Dejó personas u objetos fuera del reparto", "Si sobra aunque sea `1`, suma `+1` al cociente"]
+            ["Dejar un resto mayor o igual que el divisor (ej. resto 8 al dividir por 6)", "Si sobran 8, todavía cabe 1 grupo más de 6", "Aumenta el cociente en 1 y resta 6 al resto (8 - 6 = 2)"],
+            ["Omitir el 0 en 515 ÷ 5 y escribir 13 en vez de 103", "Bajó dos cifras a la vez sin registrar que 5 cabe 0 veces en 1", "Cada cifra que bajas genera obligatoriamente **un dígito** en el cociente"],
+            ["Responder solo el cociente en un problema de buses o cajas necesarias", "Dejó personas u objetos fuera del reparto", "Si sobra aunque sea 1, suma +1 al cociente"]
           ]
         },
         {
@@ -469,17 +469,17 @@
         {
           "tipo": "lista_numerada",
           "items": [
-            "**Divisible por 2:** termina en cifra par (`0, 2, 4, 6, 8`).",
-            "**Divisible por 3:** la suma de sus dígitos es múltiplo de 3 (ej. `516` -> `5 + 1 + 6 = 12`, sí es divisible por 3).",
-            "**Divisible por 5:** termina en `0` o en `5`.",
-            "**Divisible por 10:** termina en `0`."
+            "**Divisible por 2:** termina en cifra par (0, 2, 4, 6, 8).",
+            "**Divisible por 3:** la suma de sus dígitos es múltiplo de 3 (ej. 516 -> 5 + 1 + 6 = 12, sí es divisible por 3).",
+            "**Divisible por 5:** termina en 0 o en 5.",
+            "**Divisible por 10:** termina en 0."
           ]
         },
         {
           "tipo": "alerta",
           "titulo": "Nunca dividas por cero",
           "parrafos": [
-            "Recuerda que `0 ÷ 7 = 0` (repartir 0 dulces entre 7 niños da 0 a cada uno), pero **dividir por 0 (`7 ÷ 0`) no existe en matemática**, porque ningún número multiplicado por 0 puede dar 7."
+            "Recuerda que 0 ÷ 7 = 0 (repartir 0 dulces entre 7 niños da 0 a cada uno), pero **dividir por 0 (7 ÷ 0) no existe en matemática**, porque ningún número multiplicado por 0 puede dar 7."
           ]
         }
       ]
@@ -496,7 +496,7 @@
         },
         {
           "tipo": "pausa_reflexiva",
-          "pregunta": "Si `384 ÷ 6 = 64` (exacta), ¿cuál es el resultado de `384 ÷ 3` y de `384 ÷ 12` sin hacer el algoritmo?",
+          "pregunta": "Si 384 ÷ 6 = 64 (exacta), ¿cuál es el resultado de 384 ÷ 3 y de 384 ÷ 12 sin hacer el algoritmo?",
           "respuesta": "Si divides entre la MITAD de grupos (3 en vez de 6), cada grupo recibe el DOBLE: 64 × 2 = 128. Si divides entre el DOBLE de grupos (12 en vez de 6), cada grupo recibe la MITAD: 64 ÷ 2 = 32."
         },
         {
@@ -526,18 +526,18 @@
         {
           "tipo": "lista_numerada",
           "items": [
-            "**Identidad fundamental:** siempre se cumple `Dividendo = (Divisor × Cociente) + Resto`, con `0 <= Resto < Divisor`.",
+            "**Identidad fundamental:** siempre se cumple Dividendo = (Divisor × Cociente) + Resto, con 0 <= Resto < Divisor.",
             "**Estima antes de dividir:** si la centena es mayor o igual al divisor, el cociente tiene 3 cifras; si es menor, tiene 2 cifras.",
             "**Cada cifra bajada exige un dígito en el cociente:** si el divisor no cabe, escribe obligatoriamente **0** en el cociente antes de bajar la siguiente cifra.",
-            "**Interpreta el resto según la historia:** suma 1 (transporte/envases necesarios), descarta (paquetes completos), responde el resto (lo que sobra) o calcula `Divisor - Resto` (lo que falta).",
-            "**Comprueba siempre** multiplicando `Divisor × Cociente` y sumando el resto."
+            "**Interpreta el resto según la historia:** suma 1 (transporte/envases necesarios), descarta (paquetes completos), responde el resto (lo que sobra) o calcula Divisor - Resto (lo que falta).",
+            "**Comprueba siempre** multiplicando Divisor × Cociente y sumando el resto."
           ]
         },
         {
           "tipo": "alerta",
           "titulo": "Checklist antes de pasar a «2. Practicar»",
           "parrafos": [
-            "Verifica que puedes: 1) Resolver `624 ÷ 6` sin olvidar el cero intermedio (`104`). 2) Encontrar el dividendo máximo dado un divisor y un cociente. 3) Decidir correctamente qué hacer con el resto en cualquier problema cotidiano."
+            "Verifica que puedes: 1) Resolver 624 ÷ 6 sin olvidar el cero intermedio (104). 2) Encontrar el dividendo máximo dado un divisor y un cociente. 3) Decidir correctamente qué hacer con el resto en cualquier problema cotidiano."
           ]
         },
         {
