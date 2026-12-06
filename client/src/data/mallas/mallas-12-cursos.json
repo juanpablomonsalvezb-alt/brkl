@@ -1677,12 +1677,13 @@
         },
         {
           "oaCodigo": "OA 15",
+          "oaId": "ing-5b-oa15",
           "semestre": "S2",
           "unidad": "Módulo 4",
           "semanas": "Sem. 26–27",
           "titulo": "Reading & Writing Review: comprensión lectora Examen Libre",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         }
       ]
     }

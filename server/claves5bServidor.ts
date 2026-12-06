@@ -118,6 +118,12 @@ const CLAVES_DETALLADAS: Record<string, ClaveEjercicioServidor> = {
   "ing-5b-oa7-c1": { correcta: "b", explicacion: "El impermeable protege de la lluvia." },
   "ing-5b-oa7-c2": { correcta: "a", explicacion: "Con días se usa on." },
   "ing-5b-oa7-c3": { correcta: "c", explicacion: "El clima se responde con It's." },
+  "ing-5b-oa15-d1": { correcta: "c", explicacion: "Where significa dónde." },
+  "ing-5b-oa15-p1": { correcta: "a", explicacion: "Es un falso amigo: significa biblioteca." },
+  "ing-5b-oa15-p2": { correcta: "b", explicacion: "Has con he y el adjetivo antes del sustantivo." },
+  "ing-5b-oa15-c1": { correcta: "c", explicacion: "Never significa nunca." },
+  "ing-5b-oa15-c2": { correcta: "a", explicacion: "Because explica la razón." },
+  "ing-5b-oa15-c3": { correcta: "b", explicacion: "Why pregunta por qué." },
 
   // Inglés OA 1
   "ing1-d1": { correcta: "a", explicacion: "Para caminar en inglés siempre se usa la expresión fija «on foot»." },
