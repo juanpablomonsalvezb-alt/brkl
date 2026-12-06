@@ -343,12 +343,12 @@ const MALLA_4B_CURADA: AsignaturaJson[] = [
     slug: "historia",
     nombre: "Historia, Geografía y Ciencias Sociales",
     oas: [
-      { oaCodigo: "OA 4", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Analizar y comparar las principales características de las civilizaciones americanas (mayas, aztecas e", nucleoExamen: true, estado: "pendiente" },
-      { oaCodigo: "OA 8", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Describir distintos paisajes del continente americano, considerando climas, ríos, población, idiomas", nucleoExamen: true, estado: "pendiente" },
-      { oaCodigo: "OA 9", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Reconocer y ubicar los principales recursos naturales de América, considerando su distribución", nucleoExamen: true, estado: "pendiente" },
-      { oaCodigo: "OA 10", semestre: "S2", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Comparar, mediante la observación en imágenes, mapas y otras fuentes, paisajes de su región con paisajes", nucleoExamen: true, estado: "pendiente" },
-      { oaCodigo: "OA 11", semestre: "S2", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Distinguir algunos actores de la organización política y democrática de Chile, como Presidente", nucleoExamen: true, estado: "pendiente" },
-      { oaCodigo: "OA 12", semestre: "S2", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Reconocer sus principales derechos en situaciones de la vida cotidiana, como el derecho a la educación", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 4", oaId: "his-4b-oa4", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Mayas, aztecas e incas", nucleoExamen: true, estado: "listo" },
+      { oaCodigo: "OA 8", oaId: "his-4b-oa8", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Paisajes de América", nucleoExamen: true, estado: "listo" },
+      { oaCodigo: "OA 9", oaId: "his-4b-oa9", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Recursos naturales de América", nucleoExamen: true, estado: "listo" },
+      { oaCodigo: "OA 10", oaId: "his-4b-oa10", semestre: "S2", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Comparar paisajes de mi región y de América", nucleoExamen: true, estado: "listo" },
+      { oaCodigo: "OA 11", oaId: "his-4b-oa11", semestre: "S2", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Autoridades de Chile", nucleoExamen: true, estado: "listo" },
+      { oaCodigo: "OA 12", oaId: "his-4b-oa12", semestre: "S2", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Derechos en la vida cotidiana", nucleoExamen: true, estado: "listo" },
     ],
   },
 ];

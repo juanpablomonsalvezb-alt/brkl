@@ -1,0 +1,443 @@
+{
+  "id": "his-4b-oa10",
+  "oaId": "his-4b-oa10",
+  "curso": "4.º Básico",
+  "asignatura": "Historia, Geografía y Ciencias Sociales",
+  "capituloEtiqueta": "Capítulo 4 · Comparar paisajes",
+  "fuenteMineduc": "Currículum Mineduc, Historia, Geografía y Ciencias Sociales 4.º Básico, OA 10. Referencias: Texto del estudiante y Casa del Saber Santillana.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Para comenzar",
+      "subtituloIndice": "De qué trata y qué vas a lograr",
+      "textoVoz": "Esta guía enseña a comparar lo que ves en tu zona con paisajes de otros lugares del continente. Usarás imágenes, mapas y cuadros para encontrar parecidos y diferencias.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "4",
+          "etiquetaUnidad": "Geografía · OA 10",
+          "titulo": "Comparar paisajes de mi región con paisajes de América"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Un desierto de Chile se parece a uno de México, y un bosque del sur se parece a otro de Canadá. Comparar ayuda a ver que lugares lejanos pueden compartir rasgos."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Describes un paisaje con relieve, clima, agua y población.",
+            "Sabes ubicar a Chile en América del Sur.",
+            "Has visto fotografías y mapas de distintos lugares."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Observar imágenes y mapas para sacar datos.",
+            "Armar un cuadro comparativo de dos paisajes.",
+            "Explicar elementos en común y diferencias."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "**Comparar** es mirar dos cosas con los mismos criterios para descubrir en qué se parecen y en qué se diferencian. Si cambias el criterio en cada lugar, la comparación se desordena."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 4.1 · Ruta para comparar",
+            "pie": "Cuatro pasos que repetirás en toda la guía.",
+            "nodos": [
+              {
+                "titulo": "Observar",
+                "detalle": "Mira imágenes y mapas con atención"
+              },
+              {
+                "titulo": "Anotar",
+                "detalle": "Escribe datos de cada lugar"
+              },
+              {
+                "titulo": "Contrastar",
+                "detalle": "Busca parecidos y diferencias"
+              },
+              {
+                "titulo": "Concluir",
+                "detalle": "Resume en una frase"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "Comparar paisajes es **observar, anotar con los mismos criterios, contrastar y concluir**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Observar bien",
+      "subtituloIndice": "Imágenes y mapas como fuentes",
+      "textoVoz": "Las imágenes y los mapas son fuentes de información. Aprende a sacar datos de una fotografía y de un mapa físico.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Leer una imagen"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Una **fotografía** muestra el paisaje en un momento. Para sacarle datos, mira primero el **primer plano** (lo más cercano), luego el **plano medio** y al final el **fondo**. Pregúntate: ¿hay montañas?, ¿hay árboles?, ¿se ve agua?, ¿hay construcciones o personas? Si la foto es de verano o de invierno también influye."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Leer un mapa físico"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un **mapa físico** usa colores para el relieve: el verde suele indicar zonas bajas, el amarillo y café indican zonas más altas y el blanco indica nieve. Los ríos se dibujan con líneas azules. La **leyenda** explica cada color y símbolo, y la **rosa de los vientos** indica el norte."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 4.2 · Leer un mapa físico",
+            "pie": "Siempre en este orden para no perderte.",
+            "pasos": [
+              {
+                "etiqueta": "Título",
+                "expresion": "¿qué lugar muestra?",
+                "detalle": "revisa el título del mapa"
+              },
+              {
+                "etiqueta": "Leyenda",
+                "expresion": "¿qué significan los colores?",
+                "detalle": "busca la leyenda"
+              },
+              {
+                "etiqueta": "Ubicación",
+                "expresion": "¿dónde está lo que busco?",
+                "detalle": "usa el norte y los nombres"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Mirar solo lo que más llama la atención. Una foto de una montaña bonita puede esconder datos importantes: si hay agua cerca, si hay cultivos o si se ven personas."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Paisajes de Chile",
+      "subtituloIndice": "Cuatro zonas con rasgos propios",
+      "textoVoz": "Chile es largo y angosto, así que su paisaje cambia mucho de norte a sur. Estas zonas sirven de punto de partida para comparar.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "De norte a sur"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Zona",
+            "Relieve",
+            "Clima",
+            "Rasgo del paisaje"
+          ],
+          "filas": [
+            [
+              "Norte",
+              "Desierto, cordillera y altiplano",
+              "Muy seco",
+              "Casi sin vegetación; salares"
+            ],
+            [
+              "Centro",
+              "Valle entre dos cordilleras",
+              "Templado con verano seco",
+              "Cultivos, viñedos y ciudades"
+            ],
+            [
+              "Sur",
+              "Lagos, volcanes y bosques",
+              "Lluvioso y fresco",
+              "Bosques verdes y ríos"
+            ],
+            [
+              "Austral",
+              "Fiordos, islas y glaciares",
+              "Frío y ventoso",
+              "Hielos y canales"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En tu región, algunas de estas características estarán presentes y otras no. Antes de comparar, **anota cuáles ves en tu región**: forma del suelo, clima, agua y cómo vive la gente. Si estás en el norte, describe el desierto; si estás en el sur, describe el bosque y los lagos."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Qué zona de Chile tiene más lluvias?",
+          "respuesta": "El sur y la zona austral reciben más lluvia que el norte, que es muy seco."
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Parecidos en América",
+      "subtituloIndice": "Pares de paisajes que se asemejan",
+      "textoVoz": "Algunos paisajes de Chile tienen un gemelo en otras partes de América. Se parecen porque comparten clima y relieve.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cuatro pares"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Paisaje en Chile",
+            "Paisaje parecido en América",
+            "Qué comparten"
+          ],
+          "filas": [
+            [
+              "Desierto de Atacama",
+              "Desierto de Sonora, en México y Estados Unidos",
+              "Muy poca lluvia y plantas resistentes a la sequía"
+            ],
+            [
+              "Valle central y viñedos",
+              "Valle de California, en Estados Unidos",
+              "Veranos secos, inviernos suaves y cultivos de uva"
+            ],
+            [
+              "Bosques lluviosos del sur",
+              "Costa del Pacífico de Canadá",
+              "Mucha lluvia y árboles muy altos"
+            ],
+            [
+              "Glaciares de la Patagonia",
+              "Glaciares de Alaska",
+              "Hielo, frío y paisajes de montaña"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "¿Por qué ocurre esto? Porque dos lugares con **latitud parecida**, cerca de un océano y con una cordillera al lado tienden a tener climas parecidos. En el Pacífico sur de América y en el norte las condiciones se repiten, aunque estén a miles de kilómetros."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo resuelto · Un par",
+          "enunciado": "Compara el Atacama con el desierto de Sonora.",
+          "pasos": [
+            "Parecido: ambos reciben muy poca lluvia.",
+            "Parecido: en ambos hay plantas adaptadas, como los cactus en Sonora y los arbustos pequeños en Atacama.",
+            "Diferencia: Atacama es mucho más seco y está más cerca de la cordillera de los Andes.",
+            "Conclusión: son paisajes desérticos con rasgos comunes y diferencias de intensidad."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Diferencias",
+      "subtituloIndice": "Lo que cambia entre paisajes",
+      "textoVoz": "No todo se parece. Esta página trabaja las diferencias de clima, relieve y modo de vida entre paisajes de Chile y de otros lugares de América.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Dónde se separan"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Comparación",
+            "Diferencia importante"
+          ],
+          "filas": [
+            [
+              "Selva amazónica y bosque del sur de Chile",
+              "La selva es cálida todo el año; el bosque chileno es fresco y con estaciones más marcadas"
+            ],
+            [
+              "Altiplano chileno y llanura central de Estados Unidos",
+              "El altiplano es alto y frío; la llanura es baja y plana"
+            ],
+            [
+              "Santiago y Ciudad de México",
+              "Ambas tienen una cordillera cerca, pero Ciudad de México está a mayor altura y tiene mucha más población"
+            ],
+            [
+              "Costa de Chile y costa del Caribe",
+              "Las aguas de Chile son frías; las del Caribe son cálidas"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Las diferencias aparecen sobre todo en tres cosas: la **temperatura**, la **cantidad de lluvia** y la **forma de vida de las personas**. Dos ciudades pueden estar cerca de montañas y aun así vivir de modo muy distinto."
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Decir que dos paisajes son «iguales» porque comparten un rasgo. Siempre hay diferencias: fíjate en todos los criterios antes de concluir."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Dos paisajes tienen el mismo clima, pero uno está a 3.500 metros de altura y el otro al nivel del mar. ¿Serán idénticos?",
+          "respuesta": "No. A mayor altura hay menos oxígeno, más frío y distinta vegetación."
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Armar la comparación",
+      "subtituloIndice": "Un cuadro paso a paso",
+      "textoVoz": "Esta página muestra cómo armar un cuadro comparativo y cómo redactar una conclusión con datos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejemplo guiado"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Criterio",
+            "Mi región (ejemplo: Valparaíso)",
+            "Paisaje de América (California)"
+          ],
+          "filas": [
+            [
+              "Relieve",
+              "Cerros junto al mar",
+              "Cerros junto al mar"
+            ],
+            [
+              "Clima",
+              "Templado con verano seco",
+              "Templado con verano seco"
+            ],
+            [
+              "Agua",
+              "Océano Pacífico y esteros",
+              "Océano Pacífico y ríos pequeños"
+            ],
+            [
+              "Población",
+              "Ciudad portuaria",
+              "Grandes ciudades costeras"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo resuelto · Redactar la conclusión",
+          "enunciado": "Redacta una conclusión con el cuadro de arriba.",
+          "pasos": [
+            "Lee los criterios que coinciden: relieve, clima y agua.",
+            "Anota la diferencia: el tamaño y la cantidad de población.",
+            "Escribe: «Ambos paisajes son costeros y de clima templado, pero California tiene ciudades mucho más grandes»."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Para tus cuadros",
+          "parrafos": [
+            "Escribe cada comparación con una palabra de enlace: «ambos», «en cambio», «a diferencia de», «mientras que». Así tu conclusión suena clara y completa."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Practica",
+      "subtituloIndice": "Ejercicios nuevos para aplicar",
+      "textoVoz": "Resuelve estos ejercicios en tu cuaderno y luego revisa tus respuestas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejercicios"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Escribe los cuatro pasos para comparar paisajes.",
+            "Nombra un paisaje de Chile y uno de América que se parezcan, y explica por qué.",
+            "Un mapa físico usa blanco para ciertas zonas. ¿Qué indica ese color normalmente?",
+            "Compara el desierto de Atacama con la selva amazónica en dos criterios.",
+            "Completa un cuadro de tres filas para comparar tu región con otro paisaje de América.",
+            "Escribe una conclusión de dos líneas sobre ese cuadro, usando «ambos» y «a diferencia de»."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Recuerda",
+          "parrafos": [
+            "Si no conoces tu región con detalle, busca una fotografía y un mapa físico. Con eso puedes llenar tu cuadro."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Respuestas",
+      "subtituloIndice": "Revisión y síntesis",
+      "textoVoz": "Revisa tus respuestas y repasa lo esencial para comparar paisajes.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Observar, anotar con los mismos criterios, contrastar y concluir.",
+            "Ejemplo: Atacama y Sonora, porque ambos son desiertos con muy poca lluvia.",
+            "Nieve o hielo, es decir, zonas muy altas o muy frías.",
+            "Clima: Atacama es muy seco y la Amazonía muy lluviosa. Plantas: casi no hay en Atacama; hay selva densa en la Amazonía.",
+            "Respuesta personal; debe tener criterios (relieve, clima, agua, población) y datos de cada lugar.",
+            "Ejemplo: «Ambos paisajes son costeros; a diferencia de California, mi región tiene menos habitantes»."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Concepto",
+            "Para recordar"
+          ],
+          "filas": [
+            [
+              "Comparar",
+              "Mismos criterios en los dos lugares"
+            ],
+            [
+              "Fuentes",
+              "Fotos, mapas y textos"
+            ],
+            [
+              "Pares",
+              "Atacama–Sonora, valle central–California"
+            ],
+            [
+              "Conclusión",
+              "Un parecido y una diferencia con datos"
+            ]
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia. Referencias de alcance: Casa del Saber Santillana, Historia, Geografía y Ciencias Sociales 4.º; texto escolar del Mineduc. OA 10."
+        }
+      ]
+    }
+  ]
+}
