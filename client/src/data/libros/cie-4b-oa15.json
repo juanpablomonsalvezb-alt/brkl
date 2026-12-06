@@ -1,0 +1,444 @@
+{
+  "id": "cie-4b-oa15",
+  "oaId": "cie-4b-oa15",
+  "curso": "4.º Básico",
+  "asignatura": "Ciencias Naturales",
+  "capituloEtiqueta": "Capítulo 15 · Las capas de la Tierra",
+  "fuenteMineduc": "Currículum Mineduc, Ciencias Naturales 4.º Básico, OA 15. Referencias: Texto del estudiante y Casa del Saber Santillana.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Capas",
+      "subtituloIndice": "La Tierra por dentro",
+      "textoVoz": "La geósfera tiene tres capas: corteza, manto y núcleo.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "15",
+          "etiquetaUnidad": "Ciencias de la Tierra · OA 15",
+          "titulo": "Las capas de la Tierra"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Caminamos sobre una capa delgada de roca, pero debajo hay miles de kilómetros de materiales muy calientes que nadie ha visto directamente."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Saber que la Tierra es esférica.",
+            "Reconocer rocas y minerales.",
+            "Comparar con un modelo, como una fruta."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Nombrar las capas de la geósfera.",
+            "Describir sus características.",
+            "Construir y evaluar un modelo."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La parte rocosa del planeta se llama **geósfera** y se divide en tres capas: la **corteza** (la más externa), el **manto** (intermedia) y el **núcleo** (la más interna)."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 15.1 · De afuera hacia adentro",
+            "pie": "Aumenta la temperatura al ir hacia el centro.",
+            "pasos": [
+              {
+                "etiqueta": "Corteza",
+                "expresion": "roca sólida y fría",
+                "detalle": "donde vivimos"
+              },
+              {
+                "etiqueta": "Manto",
+                "expresion": "roca caliente y viscosa",
+                "detalle": "con magma"
+              },
+              {
+                "etiqueta": "Núcleo externo",
+                "expresion": "metales líquidos",
+                "detalle": "muy caliente"
+              },
+              {
+                "etiqueta": "Núcleo interno",
+                "expresion": "metales sólidos",
+                "detalle": "el más caliente"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "A mayor profundidad, **mayor temperatura y presión**; las capas se distinguen por su material y su estado."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Corteza",
+      "subtituloIndice": "La corteza terrestre",
+      "textoVoz": "Es la capa más delgada y la única que habitamos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Dos tipos de corteza"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Tipo",
+            "Dónde está",
+            "Material"
+          ],
+          "filas": [
+            [
+              "Continental",
+              "continentes e islas",
+              "granito, más gruesa"
+            ],
+            [
+              "Oceánica",
+              "fondo del mar",
+              "basalto, más delgada y densa"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La corteza mide entre 5 y 70 kilómetros de espesor. Comparada con el radio de la Tierra, es tan delgada como la cáscara de una manzana."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Proporción",
+          "enunciado": "El radio de la Tierra es de unos 6 400 km y la corteza continental mide en promedio 40 km. ¿Cuántas veces cabe la corteza?",
+          "pasos": [
+            "6 400 ÷ 40 = **160**.",
+            "La corteza cabe 160 veces en el radio terrestre."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Manto",
+      "subtituloIndice": "El manto",
+      "textoVoz": "Es la capa más gruesa y contiene roca parcialmente derretida.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Características"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El manto se extiende hasta unos 2 900 km de profundidad. Está hecho de silicatos, hierro y magnesio. Aunque es sólido, fluye muy lentamente como un material espeso. En su parte alta hay rocas fundidas llamadas **magma**."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Parte",
+            "Rasgo"
+          ],
+          "filas": [
+            [
+              "Manto superior",
+              "más frío, permite que la corteza se mueva sobre él"
+            ],
+            [
+              "Manto inferior",
+              "más caliente y presionado"
+            ]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Pensar que el manto es un mar de lava líquida. Es roca caliente y espesa; solo hay bolsas de magma."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Qué ocurre con la temperatura al bajar por el manto?",
+          "respuesta": "Aumenta."
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Nucleo",
+      "subtituloIndice": "El núcleo",
+      "textoVoz": "Es el centro de la Tierra, hecho de hierro y otros metales.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Dos zonas"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Zona",
+            "Estado",
+            "Detalle"
+          ],
+          "filas": [
+            [
+              "Núcleo externo",
+              "líquido",
+              "metales fundidos en movimiento"
+            ],
+            [
+              "Núcleo interno",
+              "sólido",
+              "la presión impide que se derrita"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La temperatura del núcleo puede superar los 5 000 °C, similar a la de la superficie del Sol. Los movimientos del núcleo externo generan el campo magnético que orienta la brújula."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Comparar temperaturas",
+          "enunciado": "Si la corteza tiene unos 15 °C y el núcleo 5 000 °C, ¿cuánto más caliente es el núcleo?",
+          "pasos": [
+            "5 000 - 15 = **4 985 °C**.",
+            "El aumento es enorme con la profundidad."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Tabla",
+      "subtituloIndice": "Resumen comparativo",
+      "textoVoz": "Una tabla ordena las diferencias entre capas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Comparar con criterios"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Capa",
+            "Profundidad aproximada",
+            "Estado",
+            "Material"
+          ],
+          "filas": [
+            [
+              "Corteza",
+              "0 a 70 km",
+              "sólido",
+              "granito y basalto"
+            ],
+            [
+              "Manto",
+              "hasta 2 900 km",
+              "sólido espeso, con magma",
+              "silicatos, hierro y magnesio"
+            ],
+            [
+              "Núcleo externo",
+              "2 900 a 5 100 km",
+              "líquido",
+              "hierro y metales"
+            ],
+            [
+              "Núcleo interno",
+              "5 100 a 6 400 km",
+              "sólido",
+              "hierro y metales"
+            ]
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 15.2 · Qué cambia hacia adentro",
+            "pie": "Cuatro variables que crecen con la profundidad.",
+            "nodos": [
+              {
+                "titulo": "Temperatura",
+                "detalle": "sube"
+              },
+              {
+                "titulo": "Presión",
+                "detalle": "sube"
+              },
+              {
+                "titulo": "Densidad",
+                "detalle": "sube"
+              },
+              {
+                "titulo": "Espesor",
+                "detalle": "manto es la capa más gruesa"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Calcular un espesor",
+          "enunciado": "¿Qué espesor tiene el núcleo externo?",
+          "pasos": [
+            "2 900 a 5 100 km.",
+            "5 100 - 2 900 = **2 200 km**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Modelo",
+      "subtituloIndice": "Un modelo de las capas",
+      "textoVoz": "Un modelo permite imaginar lo que no podemos ver.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Modelo con una fruta o con plasticina"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un durazno sirve de modelo: la piel representa la corteza, la pulpa el manto y el carozo el núcleo. También puedes hacer capas de plasticina de distintos colores y cortarla por la mitad."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Parte del durazno",
+            "Representa a"
+          ],
+          "filas": [
+            [
+              "Piel",
+              "corteza"
+            ],
+            [
+              "Pulpa",
+              "manto"
+            ],
+            [
+              "Carozo",
+              "núcleo"
+            ]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Limitación del modelo",
+          "parrafos": [
+            "La pulpa del durazno es mucho más delgada que el manto real, y el carozo no está dividido en capas líquida y sólida."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Cómo mejorarías tu modelo?",
+          "respuesta": "Agregando más capas, escalas de colores y proporciones reales."
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Recursos",
+      "subtituloIndice": "Los minerales de la corteza",
+      "textoVoz": "De la corteza obtenemos minerales muy útiles, como el cobre.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Minería en Chile"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Chile es el mayor productor de cobre del mundo. El cobre se usa en cables, tuberías y celulares. Por eso es importante extraerlo cuidando el suelo, el agua y las comunidades cercanas."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Recurso",
+            "Uso"
+          ],
+          "filas": [
+            [
+              "Cobre",
+              "cables eléctricos"
+            ],
+            [
+              "Litio",
+              "baterías"
+            ],
+            [
+              "Hierro",
+              "construcción"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Lectura de una tabla",
+          "enunciado": "Una mina produce 180 toneladas de cobre al día. ¿Cuánto produce en 5 días?",
+          "pasos": [
+            "En 5 días se multiplica: 180 × 5.",
+            "El resultado es **900 toneladas**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Practica",
+      "subtituloIndice": "Ejercicios con respuestas",
+      "textoVoz": "Resuelve cada situación antes de mirar la respuesta.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ponte a prueba"
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Nombra las tres capas de la geósfera de afuera hacia adentro.",
+          "respuesta": "Corteza, manto y núcleo."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Qué capa es líquida y por qué?",
+          "respuesta": "El núcleo externo; sus metales están fundidos."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué el núcleo interno es sólido pese a ser más caliente?",
+          "respuesta": "Por la enorme presión."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Si la corteza mide 30 km y el manto llega a 2 900 km de profundidad, ¿qué espesor tiene el manto?",
+          "respuesta": "2 900 - 30 = 2 870 km."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Qué representan la piel, la pulpa y el carozo en el modelo del durazno?",
+          "respuesta": "La corteza, el manto y el núcleo."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Para recordar",
+          "parrafos": [
+            "**Corteza, manto y núcleo**: a mayor profundidad, mayor temperatura."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia para el OA 15. Referencias de alcance: Mineduc, Texto del estudiante de Ciencias Naturales 4.º básico; Santillana, Casa del Saber Ciencias Naturales 4.º."
+        }
+      ]
+    }
+  ]
+}

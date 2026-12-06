@@ -1,0 +1,495 @@
+{
+  "id": "cie-4b-oa1",
+  "oaId": "cie-4b-oa1",
+  "curso": "4.º Básico",
+  "asignatura": "Ciencias Naturales",
+  "capituloEtiqueta": "Capítulo 1 · Qué elementos forman un ecosistema",
+  "fuenteMineduc": "Currículum Mineduc, Ciencias Naturales 4.º Básico, OA 1. Referencias: Texto del estudiante y Casa del Saber Santillana.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Ecosistema",
+      "subtituloIndice": "Qué es y de qué se compone",
+      "textoVoz": "En esta guía vas a aprender qué hay en un ecosistema, cómo distinguir lo vivo de lo no vivo y por qué todo está conectado.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "1",
+          "etiquetaUnidad": "Ciencias de la vida · OA 1",
+          "titulo": "Qué elementos forman un ecosistema"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Una laguna del sur, un desierto del norte y un bosque de tu región se ven muy distintos. Sin embargo, todos se organizan con la misma idea."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Reconocer plantas y animales de tu entorno.",
+            "Saber que los seres vivos necesitan agua y alimento.",
+            "Observar y anotar lo que ves."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Definir qué es un ecosistema.",
+            "Separar los elementos vivos de los no vivos.",
+            "Explicar cómo se relacionan entre sí."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un **ecosistema** es un lugar donde conviven seres vivos y también los elementos sin vida que los rodean, relacionándose de forma constante. Puede ser muy grande, como un océano, o muy pequeño, como un charco."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Tipo de elemento",
+            "Qué es",
+            "Ejemplos"
+          ],
+          "filas": [
+            [
+              "Vivo",
+              "Nace, crece, se alimenta, se reproduce y muere",
+              "zorro, pasto, hongo, bacteria"
+            ],
+            [
+              "No vivo",
+              "No tiene ciclo de vida propio, pero influye en lo vivo",
+              "agua, aire, luz, suelo, temperatura, rocas"
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "Un ecosistema se compone de **elementos vivos y no vivos** que se influyen mutuamente. Si cambia uno, cambian los demás."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Lo vivo",
+      "subtituloIndice": "Plantas, animales, hongos y microorganismos",
+      "textoVoz": "Los seres vivos del ecosistema se agrupan según cómo viven y se alimentan.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cuatro grupos de seres vivos"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "**Plantas**: fabrican su alimento con la luz, como el pasto y el coigüe.",
+            "**Animales**: se alimentan de otros seres vivos, como el huemul y el pudú.",
+            "**Hongos**: se nutren de restos y viven en la humedad, como los champiñones.",
+            "**Microorganismos**: seres muy pequeños que solo se ven con microscopio, como las bacterias."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Para decidir si algo está vivo, revisa estas señales: **nace, crece, se alimenta, responde al ambiente, se reproduce y muere**. Una roca puede cambiar con los años, pero no cumple ninguna de ellas."
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Pensar que el fuego, el río o el viento están vivos porque se mueven o cambian. Moverse **no basta**: un ser vivo debe cumplir todas las señales de la vida."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Una semilla seca ¿está viva?",
+          "respuesta": "Sí. Aunque no se mueva, es un ser vivo en reposo que crecerá cuando tenga agua, temperatura adecuada y aire."
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Lo no vivo",
+      "subtituloIndice": "Agua, aire, luz, suelo y temperatura",
+      "textoVoz": "Los elementos no vivos entregan lo que los seres vivos necesitan para sobrevivir.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Qué aporta cada elemento"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Elemento no vivo",
+            "Para qué sirve",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              "Agua",
+              "Hidrata y es el medio de vida de muchos seres",
+              "el pez vive en ella"
+            ],
+            [
+              "Aire",
+              "Aporta oxígeno y dióxido de carbono",
+              "las hojas toman dióxido de carbono"
+            ],
+            [
+              "Luz",
+              "Da energía a las plantas",
+              "el pasto crece donde llega el sol"
+            ],
+            [
+              "Suelo",
+              "Sostiene y entrega minerales",
+              "las raíces se afirman en él"
+            ],
+            [
+              "Temperatura",
+              "Marca qué organismos pueden vivir ahí",
+              "el pingüino soporta el frío"
+            ]
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 1.1 · Lo no vivo sostiene lo vivo",
+            "pie": "Cada elemento cumple una tarea distinta.",
+            "nodos": [
+              {
+                "titulo": "Luz",
+                "detalle": "energía para las plantas"
+              },
+              {
+                "titulo": "Agua",
+                "detalle": "hidratación y hogar"
+              },
+              {
+                "titulo": "Aire",
+                "detalle": "gases para respirar"
+              },
+              {
+                "titulo": "Suelo",
+                "detalle": "sostén y minerales"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Clasificar una escena",
+          "enunciado": "En una pradera hay un conejo, pasto, una roca, un charco, un hongo y la luz del sol. ¿Qué es vivo y qué no?",
+          "pasos": [
+            "Vivos: conejo, pasto y hongo.",
+            "No vivos: roca, charco y luz del sol.",
+            "Hay **3 elementos vivos y 3 no vivos**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Relaciones",
+      "subtituloIndice": "Todo depende de todo",
+      "textoVoz": "Los seres vivos se relacionan con los elementos no vivos y entre sí.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Una red de dependencias"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Una planta necesita luz, agua y suelo. El conejo come la planta y bebe agua. El zorro se alimenta del conejo, y cuando el zorro muere, los hongos y bacterias descomponen su cuerpo y devuelven minerales al suelo. Así el ciclo continúa."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 1.2 · Un ciclo en el ecosistema",
+            "pie": "Lo no vivo, lo vivo y otra vez lo no vivo.",
+            "pasos": [
+              {
+                "etiqueta": "Suelo",
+                "expresion": "minerales y agua",
+                "detalle": "lo no vivo aporta"
+              },
+              {
+                "etiqueta": "Planta",
+                "expresion": "crece con luz",
+                "detalle": "usa lo no vivo"
+              },
+              {
+                "etiqueta": "Animal",
+                "expresion": "come la planta",
+                "detalle": "usa a otro ser vivo"
+              },
+              {
+                "etiqueta": "Descomponedor",
+                "expresion": "degrada restos",
+                "detalle": "devuelve minerales"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Predecir un cambio",
+          "enunciado": "En un humedal se seca la laguna durante una sequía. ¿Qué ocurre?",
+          "pasos": [
+            "Desaparece el agua, un elemento **no vivo**.",
+            "Las plantas acuáticas mueren y los peces pierden su hogar.",
+            "Las aves que comían peces se van a otro lugar: el cambio de un elemento no vivo **alcanzó a todo el ecosistema**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Explorar",
+      "subtituloIndice": "Observar y registrar en terreno",
+      "textoVoz": "Para conocer un ecosistema se observa con orden y se anotan los datos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cómo explorar un lugar"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los científicos delimitan un **cuadrante**, por ejemplo un cuadrado de 1 metro por lado, y registran todo lo que hay dentro. Observan sin dañar, usan una lupa si hace falta y anotan en una tabla."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Lo observado",
+            "Vivo o no vivo",
+            "Cantidad"
+          ],
+          "filas": [
+            [
+              "Pasto",
+              "vivo",
+              "12 manojos"
+            ],
+            [
+              "Caracoles",
+              "vivo",
+              "3"
+            ],
+            [
+              "Piedras",
+              "no vivo",
+              "5"
+            ],
+            [
+              "Hongos",
+              "vivo",
+              "2"
+            ],
+            [
+              "Charco",
+              "no vivo",
+              "1"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Leer la tabla",
+          "enunciado": "¿Cuántos elementos vivos y cuántos no vivos se contaron?",
+          "pasos": [
+            "Vivos: 12 + 3 + 2 = 17.",
+            "No vivos: 5 + 1 = 6.",
+            "Se contaron **17 vivos y 6 no vivos**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Cuidado al explorar",
+          "parrafos": [
+            "Devuelve las piedras y los organismos a su lugar, no arranques plantas y lávate las manos al terminar."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Cambios",
+      "subtituloIndice": "Qué pasa cuando varía un elemento",
+      "textoVoz": "Un cambio en la luz, el agua o la temperatura modifica a los seres vivos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Causas naturales y humanas"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los ecosistemas cambian por causas naturales, como lluvias intensas o incendios por rayos, y por acciones humanas, como la contaminación o la tala. Cuando el cambio es muy grande, algunos seres vivos no logran adaptarse y se desplazan o desaparecen."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Cambio",
+            "Efecto sobre lo no vivo",
+            "Efecto sobre lo vivo"
+          ],
+          "filas": [
+            [
+              "Sequía",
+              "menos agua en suelo y ríos",
+              "mueren plantas y bajan los animales"
+            ],
+            [
+              "Basura en un río",
+              "agua contaminada",
+              "enferman peces y aves"
+            ],
+            [
+              "Tala de árboles",
+              "menos sombra y suelo expuesto",
+              "pierden hogar insectos y aves"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Comparar dos estaciones",
+          "enunciado": "Una laguna tiene 20 patos en primavera y 8 en verano seco. ¿Cuánto bajó la población?",
+          "pasos": [
+            "Bajó de 20 a 8.",
+            "20 - 8 = **12 patos menos**.",
+            "Falta de agua puede explicar el cambio."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Qué puedes hacer tú para proteger un ecosistema cercano?",
+          "respuesta": "Cuidar el agua, no dejar basura, no cortar plantas y respetar a los animales."
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Chile",
+      "subtituloIndice": "Tres ecosistemas de nuestro país",
+      "textoVoz": "Cada zona de Chile tiene seres vivos y elementos no vivos propios.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Comparar ecosistemas"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Ecosistema",
+            "Elementos no vivos destacados",
+            "Seres vivos de ejemplo"
+          ],
+          "filas": [
+            [
+              "Desierto de Atacama",
+              "mucho sol, poca agua, suelo seco",
+              "cactus, lagartijas, zorro culpeo"
+            ],
+            [
+              "Bosque del sur",
+              "lluvia abundante, suelo húmedo, frío",
+              "coigüe, copihue, pudú"
+            ],
+            [
+              "Humedal costero",
+              "agua dulce y salada, barro",
+              "garzas, juncos, cisnes de cuello negro"
+            ]
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 1.3 · Mismo esquema, distintos lugares",
+            "pie": "Todos tienen lo vivo y lo no vivo.",
+            "nodos": [
+              {
+                "titulo": "Desierto",
+                "detalle": "vive poco, pero adaptado"
+              },
+              {
+                "titulo": "Bosque",
+                "detalle": "mucha vegetación y humedad"
+              },
+              {
+                "titulo": "Humedal",
+                "detalle": "agua y aves migratorias"
+              },
+              {
+                "titulo": "Océano",
+                "detalle": "enorme y con vida variada"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Explicar una diferencia",
+          "enunciado": "¿Por qué hay más plantas en el bosque del sur que en el desierto?",
+          "pasos": [
+            "El bosque recibe mucha lluvia; el desierto casi nada.",
+            "Las plantas necesitan **agua**, un elemento no vivo.",
+            "Donde hay más agua suele haber más vegetación."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Practica",
+      "subtituloIndice": "Ejercicios con respuestas",
+      "textoVoz": "Resuelve cada situación antes de mirar la respuesta.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ponte a prueba"
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Menciona tres elementos vivos y tres no vivos de un jardín.",
+          "respuesta": "Vivos: pasto, caracol, abeja. No vivos: tierra, agua, luz del sol (hay más respuestas posibles)."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué un auto no es un ser vivo aunque se mueva?",
+          "respuesta": "Porque no nace, no crece, no se alimenta ni se reproduce."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Si desaparece la luz en un bosque por muchos meses, ¿qué sucede primero con las plantas?",
+          "respuesta": "No pueden fabricar su alimento y empiezan a debilitarse."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "En un cuadrante hay 9 hormigas, 4 flores, 6 piedras y 2 charcos. ¿Cuántos elementos vivos y cuántos no vivos hay?",
+          "respuesta": "Vivos: 9 + 4 = 13. No vivos: 6 + 2 = 8."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Explica con un ejemplo cómo un cambio no vivo afecta a los seres vivos.",
+          "respuesta": "Si baja mucho la temperatura, mueren plantas sensibles y los animales que las comen buscan otro lugar."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Para recordar",
+          "parrafos": [
+            "Un ecosistema reúne **elementos vivos y no vivos** que se relacionan; si uno cambia, los demás también."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia para el OA 1. Referencias de alcance: Mineduc, Texto del estudiante de Ciencias Naturales 4.º básico; Santillana, Casa del Saber Ciencias Naturales 4.º."
+        }
+      ]
+    }
+  ]
+}

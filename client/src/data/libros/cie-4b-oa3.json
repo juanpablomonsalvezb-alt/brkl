@@ -1,0 +1,460 @@
+{
+  "id": "cie-4b-oa3",
+  "oaId": "cie-4b-oa3",
+  "curso": "4.º Básico",
+  "asignatura": "Ciencias Naturales",
+  "capituloEtiqueta": "Capítulo 3 · Cadenas alimentarias y el papel de cada organismo",
+  "fuenteMineduc": "Currículum Mineduc, Ciencias Naturales 4.º Básico, OA 3. Referencias: Texto del estudiante y Casa del Saber Santillana.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Cadenas",
+      "subtituloIndice": "Quién se come a quién",
+      "textoVoz": "Una cadena alimentaria muestra cómo pasan la materia y la energía entre seres vivos.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "3",
+          "etiquetaUnidad": "Ciencias de la vida · OA 3",
+          "titulo": "Cadenas alimentarias y el papel de cada organismo"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Un pasto recibe sol, un conejo lo come y un zorro caza al conejo. Esa secuencia sencilla ordena la vida de un ecosistema."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Reconocer plantas y animales de un ecosistema.",
+            "Saber que todo ser vivo necesita alimento.",
+            "Leer esquemas con flechas."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Armar cadenas alimentarias.",
+            "Identificar productores, consumidores y descomponedores.",
+            "Explicar qué ocurre si falta un eslabón."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Una **cadena alimentaria** es un modelo que ordena a los seres vivos según quién sirve de alimento a quién. Las **flechas** van desde el alimento hacia quien lo consume, y muestran el camino de la energía."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 3.1 · Una cadena sencilla",
+            "pie": "La flecha apunta hacia quien come.",
+            "pasos": [
+              {
+                "etiqueta": "Pasto",
+                "expresion": "produce su alimento",
+                "detalle": "productor"
+              },
+              {
+                "etiqueta": "Conejo",
+                "expresion": "come pasto",
+                "detalle": "consumidor"
+              },
+              {
+                "etiqueta": "Zorro",
+                "expresion": "come conejo",
+                "detalle": "consumidor"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "Toda cadena parte de un **productor**; los consumidores se alimentan de otros y los descomponedores cierran el ciclo."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Productores",
+      "subtituloIndice": "Los que fabrican su alimento",
+      "textoVoz": "Los productores son la base de la cadena porque captan la energía del sol.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Plantas, algas y otros productores"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los **productores** fabrican su propio alimento a partir de luz, agua y dióxido de carbono mediante la fotosíntesis. Entre ellos están incluyen plantas, algas y ciertas bacterias. Sin ellos no habría energía disponible para los demás."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Ecosistema",
+            "Productor"
+          ],
+          "filas": [
+            [
+              "Bosque del sur",
+              "coigüe, helechos"
+            ],
+            [
+              "Océano",
+              "algas y fitoplancton"
+            ],
+            [
+              "Desierto",
+              "cactus, arbustos"
+            ],
+            [
+              "Humedal",
+              "juncos y totoras"
+            ]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Creer que el suelo o el agua alimentan directamente a los animales. Son las plantas las que convierten esos recursos en alimento aprovechable."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Consumidores",
+      "subtituloIndice": "Los que se alimentan de otros",
+      "textoVoz": "Los consumidores se clasifican según lo que comen.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Herbívoros, carnívoros y omnívoros"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Tipo",
+            "Come",
+            "Ejemplo en Chile"
+          ],
+          "filas": [
+            [
+              "Herbívoro",
+              "plantas",
+              "guanaco, pudú"
+            ],
+            [
+              "Carnívoro",
+              "otros animales",
+              "puma, zorro culpeo"
+            ],
+            [
+              "Omnívoro",
+              "plantas y animales",
+              "zorro chilla, jabalí"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "También se ordenan por nivel: el **consumidor primario** come productores; el **secundario** come al primario; el **terciario** come al secundario."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Niveles",
+          "enunciado": "En la cadena: pasto → saltamontes → rana → garza, ¿qué nivel ocupa la rana?",
+          "pasos": [
+            "El pasto es productor.",
+            "El saltamontes come pasto: consumidor primario.",
+            "La rana come saltamontes: **consumidor secundario**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Descomponedores",
+      "subtituloIndice": "Los que devuelven la materia",
+      "textoVoz": "Hongos y bacterias reciclan los restos y devuelven minerales al suelo.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "El cierre del ciclo"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los **descomponedores**, como hongos y bacterias, se alimentan de restos de plantas y animales muertos. Al degradarlos devuelven minerales al suelo, y las plantas los vuelven a usar."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 3.2 · Ciclo de la materia",
+            "pie": "Nada se pierde: se recicla.",
+            "pasos": [
+              {
+                "etiqueta": "Productor",
+                "expresion": "usa minerales",
+                "detalle": "crece"
+              },
+              {
+                "etiqueta": "Consumidor",
+                "expresion": "come al productor",
+                "detalle": "vive y muere"
+              },
+              {
+                "etiqueta": "Descomponedor",
+                "expresion": "degrada restos",
+                "detalle": "libera minerales"
+              },
+              {
+                "etiqueta": "Suelo",
+                "expresion": "recibe minerales",
+                "detalle": "los usa el productor"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Función del hongo",
+          "enunciado": "Un tronco caído se llena de hongos. ¿Qué función cumplen?",
+          "pasos": [
+            "Se alimentan de la madera muerta.",
+            "La descomponen en partes más simples.",
+            "Devuelven **minerales** al suelo."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Qué pasaría sin descomponedores?",
+          "respuesta": "Los restos se acumularían y los minerales no volverían al suelo, por lo que las plantas tendrían menos nutrientes."
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Armar",
+      "subtituloIndice": "Construir cadenas de Chile",
+      "textoVoz": "Se construye una cadena ordenando de productor a último consumidor.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Pasos para armarla"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Escribe los organismos del ecosistema.",
+            "Identifica al productor y ubícalo primero.",
+            "Pregunta quién come a quién y ordena.",
+            "Dibuja las flechas hacia quien come."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Ecosistema",
+            "Cadena"
+          ],
+          "filas": [
+            [
+              "Bosque",
+              "coigüe → pudú → puma"
+            ],
+            [
+              "Mar",
+              "fitoplancton → krill → pingüino → lobo marino"
+            ],
+            [
+              "Altiplano",
+              "pasto → vicuña → puma"
+            ],
+            [
+              "Humedal",
+              "totora → insecto → rana → garza"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Contar eslabones",
+          "enunciado": "¿Cuántos organismos tiene la cadena del mar y cuántos consumidores?",
+          "pasos": [
+            "Son 4 organismos.",
+            "El primero es productor; los otros 3 son consumidores.",
+            "Hay **4 organismos y 3 consumidores**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Dibujar la flecha al revés, de quien come hacia el alimento. Debe ir del alimento al consumidor."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Cambios",
+      "subtituloIndice": "Si falta un eslabón",
+      "textoVoz": "Cuando un organismo disminuye, cambian los demás de la cadena.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Efectos en cadena"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Si disminuyen los productores, hay menos alimento para todos. Si desaparecen los carnívoros, los herbívoros aumentan y pueden agotar la vegetación. Por eso se dice que un ecosistema es un **equilibrio**."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Cambio",
+            "Efecto directo",
+            "Efecto posterior"
+          ],
+          "filas": [
+            [
+              "Menos pasto por sequía",
+              "menos conejos",
+              "menos zorros"
+            ],
+            [
+              "Se caza al puma",
+              "más guanacos",
+              "se come más pasto"
+            ],
+            [
+              "Contaminación de algas",
+              "menos krill",
+              "menos pingüinos"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Calcular",
+          "enunciado": "Hay 400 conejos y la población baja a la mitad por falta de pasto. ¿Cuántos quedan?",
+          "pasos": [
+            "La mitad de 400 es 400 ÷ 2.",
+            "Quedan **200** conejos.",
+            "Los zorros tendrán menos alimento."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Redes",
+      "subtituloIndice": "De cadenas a redes",
+      "textoVoz": "Un animal suele comer varias cosas, por eso las cadenas se enlazan en redes.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Una red alimentaria"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En la naturaleza un organismo participa en varias cadenas a la vez. Un zorro puede comer ratones, aves y frutos. Al unir todas las cadenas de un lugar se forma una **red alimentaria**."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 3.3 · Red del bosque",
+            "pie": "Varias cadenas comparten organismos.",
+            "nodos": [
+              {
+                "titulo": "Pasto",
+                "detalle": "alimenta a ratón y a conejo"
+              },
+              {
+                "titulo": "Ratón",
+                "detalle": "presa del zorro y del búho"
+              },
+              {
+                "titulo": "Conejo",
+                "detalle": "presa del zorro"
+              },
+              {
+                "titulo": "Zorro",
+                "detalle": "come ratón, conejo y frutos"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Contar cadenas",
+          "enunciado": "En la red, el pasto alimenta al ratón y al conejo. El zorro come ambos. ¿Cuántas cadenas distintas hay?",
+          "pasos": [
+            "pasto → ratón → zorro.",
+            "pasto → conejo → zorro.",
+            "Hay **2 cadenas** que comparten productor y último consumidor."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Idea clave",
+          "parrafos": [
+            "Cuantas más relaciones, más estable es el ecosistema: si falta un alimento, el consumidor tiene otras opciones."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Practica",
+      "subtituloIndice": "Ejercicios con respuestas",
+      "textoVoz": "Resuelve cada situación antes de mirar la respuesta.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ponte a prueba"
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Ordena: zorro, pasto, conejo. ¿Cómo queda la cadena?",
+          "respuesta": "pasto → conejo → zorro."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Qué función cumplen las bacterias y los hongos?",
+          "respuesta": "Descomponen restos y devuelven minerales al suelo."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "En: alga → pez pequeño → pez grande, ¿quién es consumidor secundario?",
+          "respuesta": "El pez grande."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Si desaparece el pasto, ¿qué ocurre primero?",
+          "respuesta": "Los herbívoros se quedan sin alimento y disminuyen."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Un ecosistema tiene 600 saltamontes y baja a la tercera parte. ¿Cuántos quedan?",
+          "respuesta": "600 ÷ 3 = 200."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Para recordar",
+          "parrafos": [
+            "**Productor → consumidores**, y los **descomponedores** devuelven la materia al suelo."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia para el OA 3. Referencias de alcance: Mineduc, Texto del estudiante de Ciencias Naturales 4.º básico; Santillana, Casa del Saber Ciencias Naturales 4.º."
+        }
+      ]
+    }
+  ]
+}

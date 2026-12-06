@@ -1,0 +1,440 @@
+{
+  "id": "cie-4b-oa16",
+  "oaId": "cie-4b-oa16",
+  "curso": "4.º Básico",
+  "asignatura": "Ciencias Naturales",
+  "capituloEtiqueta": "Capítulo 16 · Placas tectónicas, sismos, tsunamis y volcanes",
+  "fuenteMineduc": "Currículum Mineduc, Ciencias Naturales 4.º Básico, OA 16. Referencias: Texto del estudiante y Casa del Saber Santillana.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Placas",
+      "subtituloIndice": "La corteza está partida",
+      "textoVoz": "La litósfera se divide en placas que se mueven muy lentamente.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "16",
+          "etiquetaUnidad": "Ciencias de la Tierra · OA 16",
+          "titulo": "Placas tectónicas, sismos, tsunamis y volcanes"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Chile tiembla con frecuencia y tiene cientos de volcanes. No es casualidad: se debe a lo que ocurre bajo nuestros pies."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Conocer las capas de la Tierra.",
+            "Saber que el manto tiene roca caliente.",
+            "Ubicar Chile en un mapa."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Explicar qué son las placas tectónicas y cómo se mueven.",
+            "Relacionar el movimiento de placas con sismos, tsunamis y volcanes.",
+            "Aplicar medidas de seguridad."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La **litósfera** abarca la corteza y el techo del manto. Está rota en grandes trozos llamados **placas tectónicas**, que flotan y se desplazan lentamente sobre el manto, unos pocos centímetros al año."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Placa",
+            "Dónde está"
+          ],
+          "filas": [
+            [
+              "Sudamericana",
+              "la mayor parte de Sudamérica"
+            ],
+            [
+              "de Nazca",
+              "océano Pacífico frente a Chile"
+            ],
+            [
+              "Antártica",
+              "extremo sur"
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "El movimiento de las placas explica por qué existen **cordilleras, temblores, maremotos y volcanes**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Bordes",
+      "subtituloIndice": "Cómo se mueven las placas",
+      "textoVoz": "Según su movimiento, los límites entre placas son de tres tipos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Tipos de límite"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Límite",
+            "Movimiento",
+            "Efecto"
+          ],
+          "filas": [
+            [
+              "Convergente",
+              "se acercan o chocan",
+              "sismos, volcanes y cordilleras"
+            ],
+            [
+              "Divergente",
+              "se alejan",
+              "sale magma y se forma nueva corteza"
+            ],
+            [
+              "Transformante",
+              "se deslizan lado a lado",
+              "sismos fuertes"
+            ]
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 16.1 · Tres movimientos",
+            "pie": "Cada borde produce efectos distintos.",
+            "nodos": [
+              {
+                "titulo": "Convergente",
+                "detalle": "choque: Andes"
+              },
+              {
+                "titulo": "Divergente",
+                "detalle": "separación: dorsales"
+              },
+              {
+                "titulo": "Transformante",
+                "detalle": "roce lateral"
+              },
+              {
+                "titulo": "Placas",
+                "detalle": "se mueven centímetros por año"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Chile",
+          "enunciado": "La placa de Nazca se mete bajo la Sudamericana. ¿Qué tipo de límite es?",
+          "pasos": [
+            "Una placa se acerca a la otra.",
+            "Es un límite **convergente**.",
+            "Por eso Chile tiene sismos, volcanes y cordillera."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Sismos",
+      "subtituloIndice": "Los sismos",
+      "textoVoz": "Un sismo es una vibración brusca del suelo.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Origen y medición"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Cuando las placas se traban y luego se sueltan, se libera energía en forma de ondas. El punto bajo tierra donde se origina el sismo es el **hipocentro**; el punto de la superficie justo encima es el **epicentro**. Los sismos se registran con un **sismógrafo**."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Escala",
+            "Mide"
+          ],
+          "filas": [
+            [
+              "Richter (magnitud)",
+              "energía liberada en el origen"
+            ],
+            [
+              "Mercalli (intensidad)",
+              "efectos observados en un lugar"
+            ]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Confundir magnitud con intensidad. La magnitud es una sola para un sismo; la intensidad varía según el lugar."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Comparar",
+          "enunciado": "Un sismo en Chile fue de magnitud 8,8 y otro de 6,0. ¿Cuántos puntos de diferencia hay?",
+          "pasos": [
+            "8,8 - 6,0 = **2,8 puntos**.",
+            "Cada punto de la escala representa mucha más energía."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Tsunamis",
+      "subtituloIndice": "Los tsunamis",
+      "textoVoz": "Un sismo bajo el mar puede mover enormes masas de agua.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cómo se forma"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 16.2 · Origen de un tsunami",
+            "pie": "Una cadena de hechos.",
+            "pasos": [
+              {
+                "etiqueta": "Sismo",
+                "expresion": "bajo el fondo marino",
+                "detalle": "eleva el suelo"
+              },
+              {
+                "etiqueta": "Agua",
+                "expresion": "se desplaza",
+                "detalle": "forma olas largas"
+              },
+              {
+                "etiqueta": "Olas",
+                "expresion": "viajan por el océano",
+                "detalle": "a gran rapidez"
+              },
+              {
+                "etiqueta": "Costa",
+                "expresion": "el mar se retira y vuelve",
+                "detalle": "con gran fuerza"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un tsunami puede llegar a la costa minutos u horas después. Una señal de alerta es que el mar se retire de forma inusual."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Qué debes hacer si sientes un sismo fuerte cerca del mar?",
+          "respuesta": "Alejarte de la costa hacia zonas altas de inmediato, sin esperar una alarma."
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Volcanes",
+      "subtituloIndice": "Los volcanes",
+      "textoVoz": "Un volcán es una abertura por donde sale el magma.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Partes y erupción"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Parte",
+            "Función"
+          ],
+          "filas": [
+            [
+              "Cámara magmática",
+              "guarda el magma bajo la superficie"
+            ],
+            [
+              "Chimenea",
+              "conducto por donde sube"
+            ],
+            [
+              "Cráter",
+              "abertura en la cima"
+            ],
+            [
+              "Lava",
+              "magma que llega a la superficie"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Chile tiene cerca de dos mil volcanes, de los cuales unos quinientos son considerados activos. Una erupción puede lanzar gases, cenizas y lava."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Porcentaje",
+          "enunciado": "Si de 2 000 volcanes unos 500 son activos, ¿qué fracción es?",
+          "pasos": [
+            "500 de 2 000 es 500 ÷ 2 000 = 0,25.",
+            "Es la **cuarta parte (25 %)**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Cordillera",
+      "subtituloIndice": "Cambios lentos y cambios rápidos",
+      "textoVoz": "El movimiento de placas modifica la superficie de dos maneras.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Tiempos distintos"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Tipo de cambio",
+            "Ejemplo",
+            "Duración"
+          ],
+          "filas": [
+            [
+              "Lento",
+              "levantamiento de los Andes",
+              "millones de años"
+            ],
+            [
+              "Rápido",
+              "sismo, erupción, tsunami",
+              "segundos a días"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La cordillera de los Andes se levantó porque la placa de Nazca empuja a la Sudamericana desde hace millones de años."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Calcular altura",
+          "enunciado": "Si una placa se mueve 8 cm al año, ¿cuánto recorre en 10 años?",
+          "pasos": [
+            "8 × 10 = **80 cm**.",
+            "Es un movimiento lento pero constante."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Seguridad",
+      "subtituloIndice": "Medidas de seguridad",
+      "textoVoz": "Conocer el plan evita accidentes durante un sismo o una erupción.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Qué hacer"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Situación",
+            "Qué hacer"
+          ],
+          "filas": [
+            [
+              "Durante un sismo",
+              "agacharte, cubrirte y afirmarte; alejarte de ventanas"
+            ],
+            [
+              "Después del sismo",
+              "evacuar con calma por la vía señalada"
+            ],
+            [
+              "Alerta de tsunami",
+              "subir a zonas altas"
+            ],
+            [
+              "Erupción",
+              "seguir indicaciones de las autoridades; usar mascarilla ante cenizas"
+            ]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Cuidado",
+          "parrafos": [
+            "No uses ascensores en un sismo ni regreses a la zona de peligro hasta que se autorice."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Qué debe tener una mochila de emergencia?",
+          "respuesta": "Agua, linterna, radio a pilas, botiquín, documentos y alimentos no perecibles."
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Practica",
+      "subtituloIndice": "Ejercicios con respuestas",
+      "textoVoz": "Resuelve cada situación antes de mirar la respuesta.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ponte a prueba"
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué se producen sismos con tanta frecuencia en Chile?",
+          "respuesta": "Porque la placa de Nazca se desplaza bajo la Sudamericana y libera energía."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Diferencia entre epicentro e hipocentro.",
+          "respuesta": "El hipocentro está bajo tierra y el epicentro está en la superficie, encima de él."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Qué instrumento registra los sismos?",
+          "respuesta": "El sismógrafo."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Si una placa avanza 5 cm al año, ¿cuánto avanza en 20 años?",
+          "respuesta": "5 × 20 = 100 cm, o sea, 1 metro."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Nombra dos medidas de seguridad ante un tsunami.",
+          "respuesta": "Alejarse de la costa y subir a zonas altas siguiendo las vías de evacuación."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Para recordar",
+          "parrafos": [
+            "Las **placas tectónicas** se mueven y generan sismos, tsunamis y volcanes; hay que conocer las medidas de **seguridad**."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia para el OA 16. Referencias de alcance: Mineduc, Texto del estudiante de Ciencias Naturales 4.º básico; Santillana, Casa del Saber Ciencias Naturales 4.º."
+        }
+      ]
+    }
+  ]
+}
