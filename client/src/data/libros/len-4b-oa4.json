@@ -1,0 +1,623 @@
+{
+  "id": "len-4b-oa4",
+  "oaId": "len-4b-oa4",
+  "curso": "4.º Básico",
+  "asignatura": "Lenguaje y Comunicación",
+  "capituloEtiqueta": "Capítulo 1 · Comprender narraciones a fondo",
+  "fuenteMineduc": "Currículum Mineduc, Lenguaje y Comunicación 4.º Básico, OA 4. Referencias: Texto Mineduc y Casa del Saber Santillana.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Leer a fondo",
+      "subtituloIndice": "De qué trata y qué palabras necesitas",
+      "textoVoz": "En esta guía vas a leer narraciones con lupa: qué dicen, qué callan, quiénes las viven y dónde ocurren.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "01",
+          "etiquetaUnidad": "Módulo 1 · OA 4",
+          "titulo": "Comprender narraciones a fondo"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Leer un cuento no es solo saber qué pasó. Es también descubrir lo que el texto sugiere y poder opinar con razones."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Contar un cuento con tus palabras.",
+            "Nombrar personajes y lugares.",
+            "Decir si una historia te gustó o no."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Encontrar información que está escrita y la que no.",
+            "Ordenar los hechos y describir personajes y ambiente.",
+            "Reconocer problema y solución, y dar tu opinión con razones."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Una **narración** cuenta hechos que viven unos **personajes** en un **ambiente**. Casi siempre hay un **problema** que se enreda y se resuelve."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Elemento",
+            "Pregunta que te ayuda"
+          ],
+          "filas": [
+            [
+              "Información explícita",
+              "¿Qué dice el texto con todas sus letras?"
+            ],
+            [
+              "Información implícita",
+              "¿Qué se deduce aunque no se escriba?"
+            ],
+            [
+              "Secuencia",
+              "¿En qué orden ocurren los hechos?"
+            ],
+            [
+              "Personajes",
+              "¿Cómo son y qué sienten?"
+            ],
+            [
+              "Ambiente",
+              "¿Dónde y cuándo ocurre todo?"
+            ],
+            [
+              "Problema y solución",
+              "¿Qué se complica y cómo se arregla?"
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "Para entender a fondo, vuelve al texto. Cada respuesta debe apoyarse en una **frase o dato** que puedas señalar con el dedo."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Cuento modelo",
+      "subtituloIndice": "Un relato para practicar",
+      "textoVoz": "Lee con calma este cuento. Lo usaremos en las páginas siguientes para aprender cada estrategia.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Lectura"
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Tomás y el farol apagado",
+          "parrafos": [
+            "Desde el lunes, el farol de la esquina del pasaje Los Coihues estaba apagado. Llovía todas las tardes y el barro cubría las veredas de tablas. Tomás miraba la esquina oscura desde la ventana y se mordía las uñas.",
+            "El jueves, su abuela Elsa volvía de la feria con las bolsas cargadas, no vio un hoyo y cayó de rodillas. Se rio para no preocupar a nadie, pero Tomás notó que apretaba los labios. «Alguien tiene que arreglar eso», murmuró.",
+            "El único que sabía de cables era don Ramón, el vecino de la casa azul. Pero en marzo la pelota de Tomás había roto su ventana, y desde entonces solo se saludaban con un movimiento seco de cabeza. Tomás dio tres vueltas a la manzana antes de decidirse.",
+            "Golpeó la puerta con una bolsa de pan amasado y dijo, casi sin voz: «Perdone lo de la ventana. ¿Podría mirar el farol?». Don Ramón frunció el ceño, tomó su escalera y salió sin responder. A las siete, la esquina brilló. Esa noche la abuela cruzó el pasaje sin mirar el suelo, y Tomás durmió sin morderse las uñas."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Antes de seguir: ¿qué crees que sentía Tomás al golpear la puerta?",
+          "respuesta": "Probablemente **vergüenza y nervios**. El texto no lo nombra, pero lo sugiere cuando dice que dio tres vueltas a la manzana y habló «casi sin voz»."
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Dicho y no dicho",
+      "subtituloIndice": "Información explícita e implícita",
+      "textoVoz": "Hay datos que el texto escribe y otros que debes deducir. Aprende a distinguirlos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Dos tipos de información"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La información **explícita** está escrita de forma directa y la encuentras releyendo. La información **implícita** no aparece escrita: la **infieres** juntando pistas del texto con lo que ya sabes."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Tipo",
+            "Cómo se encuentra",
+            "Ejemplo del cuento"
+          ],
+          "filas": [
+            [
+              "Explícita directa",
+              "Se busca la frase exacta",
+              "El farol estaba apagado desde el lunes"
+            ],
+            [
+              "Explícita dispersa",
+              "Se reúnen datos de varios lugares",
+              "Don Ramón sabía de cables y vivía en la casa azul"
+            ],
+            [
+              "Implícita",
+              "Pista del texto + tu conocimiento",
+              "Tomás se siente culpable por la ventana"
+            ]
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 1.1 · Cómo inferir",
+            "pie": "Una inferencia siempre tiene una pista que la sostiene.",
+            "pasos": [
+              {
+                "etiqueta": "Observa",
+                "expresion": "Elige una pista",
+                "detalle": "tres vueltas a la manzana"
+              },
+              {
+                "etiqueta": "Conecta",
+                "expresion": "Une con lo que sabes",
+                "detalle": "uno da vueltas cuando duda"
+              },
+              {
+                "etiqueta": "Concluye",
+                "expresion": "Formula la idea",
+                "detalle": "a Tomás le costaba pedir ayuda"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Inferir un sentimiento",
+          "enunciado": "¿Por qué la abuela «se rio para no preocupar a nadie»?",
+          "pasos": [
+            "Pista: se cayó, pero se rio y apretó los labios.",
+            "Saber previo: quien oculta un dolor no quiere angustiar a otros.",
+            "Inferencia: la abuela sintió **dolor**, pero lo disimuló por cariño."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Inventar datos que no tienen apoyo en el texto. Una inferencia válida siempre se puede **justificar con una frase** del relato."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Secuencia",
+      "subtituloIndice": "Ordenar los hechos de la historia",
+      "textoVoz": "Reconstruir la secuencia es contar qué pasó primero, qué después y cómo termina.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "La línea de los hechos"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La **secuencia** es el orden en que ocurren las acciones. Para armarla, busca los hechos importantes y ayúdate con palabras como **primero, luego, después, más tarde y finalmente**."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 1.2 · Secuencia de «Tomás y el farol apagado»",
+            "pie": "Cinco hechos principales, en orden.",
+            "pasos": [
+              {
+                "etiqueta": "Primero",
+                "expresion": "Farol apagado",
+                "detalle": "se acumulan los días sin luz"
+              },
+              {
+                "etiqueta": "Luego",
+                "expresion": "Cae la abuela",
+                "detalle": "se hiere las rodillas"
+              },
+              {
+                "etiqueta": "Después",
+                "expresion": "Duda de Tomás",
+                "detalle": "da vueltas a la manzana"
+              },
+              {
+                "etiqueta": "Entonces",
+                "expresion": "Pide ayuda",
+                "detalle": "golpea la puerta con pan"
+              },
+              {
+                "etiqueta": "Finalmente",
+                "expresion": "Vuelve la luz",
+                "detalle": "la abuela cruza tranquila"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Un hecho fuera de lugar",
+          "enunciado": "¿Qué ocurrió antes: la visita a don Ramón o la caída de la abuela?",
+          "pasos": [
+            "La caída ocurre el jueves, antes de decidirse a pedir ayuda.",
+            "Tomás actúa **después** de ver a su abuela caer.",
+            "Orden: primero la caída, luego la visita."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Un hecho anterior al relato",
+          "enunciado": "¿Cuándo se rompió la ventana de don Ramón?",
+          "pasos": [
+            "El cuento dice «en marzo», mucho antes del farol.",
+            "Es un hecho **pasado** que explica por qué Tomás dudó."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Para recordar",
+          "parrafos": [
+            "Una acción es **principal** si, al quitarla, la historia cambia o no se entiende. Los detalles que solo decoran son secundarios."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Personajes",
+      "subtituloIndice": "Cómo son, qué sienten y por qué actúan",
+      "textoVoz": "Los personajes se conocen por lo que son, lo que dicen y lo que hacen.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Describir a un personaje"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un **personaje** se describe por sus rasgos **físicos** (cómo se ve) y **sicológicos** (cómo es y cómo siente). El texto casi nunca dice «era tímido»: lo muestra con acciones y palabras."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Personaje",
+            "Lo que hace o dice",
+            "Lo que podemos describir"
+          ],
+          "filas": [
+            [
+              "Tomás",
+              "Da vueltas a la manzana y habla casi sin voz",
+              "Es tímido, pero responsable y cariñoso"
+            ],
+            [
+              "Abuela Elsa",
+              "Se ríe tras caer y aprieta los labios",
+              "Es fuerte y no quiere preocupar"
+            ],
+            [
+              "Don Ramón",
+              "Frunce el ceño, pero toma su escalera",
+              "Parece serio, aunque es servicial"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Del hecho al rasgo",
+          "enunciado": "¿Cómo es don Ramón?",
+          "pasos": [
+            "Primera pista: frunce el ceño y no responde.",
+            "Segunda pista: aun así sale con su escalera.",
+            "Descripción: es **reservado y serio**, pero también **generoso**."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué el comportamiento de Tomás cambia durante el cuento?",
+          "respuesta": "Porque pasa de **mirar el problema** desde la ventana a **actuar**. La caída de su abuela lo motiva a vencer su vergüenza."
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Describir a un personaje con una sola palabra («bueno»). Mejora tu respuesta con una **razón del texto**: «es bueno porque ayuda sin que se lo pidan»."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Ambiente",
+      "subtituloIndice": "Dónde, cuándo y en qué condiciones",
+      "textoVoz": "El ambiente es el escenario de la historia y ayuda a sentir lo que viven los personajes.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Los lugares y el momento"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El **ambiente** es el lugar, la época y las condiciones en que ocurren los hechos. Puede ser **físico** (lugar, clima, hora) o dar una **atmósfera** (calma, tensión, tristeza)."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Aspecto",
+            "Pregunta",
+            "En el cuento"
+          ],
+          "filas": [
+            [
+              "Lugar",
+              "¿Dónde ocurre?",
+              "Un pasaje con veredas de tablas"
+            ],
+            [
+              "Tiempo",
+              "¿Cuándo?",
+              "Una semana de lunes a jueves; tardes de lluvia"
+            ],
+            [
+              "Clima",
+              "¿Qué condiciones hay?",
+              "Lluvia y barro"
+            ],
+            [
+              "Atmósfera",
+              "¿Qué se siente?",
+              "Oscuridad, preocupación, luego alivio"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · El ambiente cambia",
+          "enunciado": "¿Cómo cambia el ambiente al final?",
+          "pasos": [
+            "Al comienzo: esquina oscura y barro.",
+            "Al final: «la esquina brilló».",
+            "El ambiente pasa de **tenso y oscuro** a **tranquilo y luminoso**."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Para recordar",
+          "parrafos": [
+            "El ambiente no es un adorno: explica por qué el farol es tan importante. Sin luz, el pasaje se vuelve **peligroso** para la abuela."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Problema y solución",
+      "subtituloIndice": "El nudo de la historia",
+      "textoVoz": "Toda narración tiene un problema que mueve los hechos y una solución que los cierra.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Conflicto y desenlace"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 1.3 · Mapa del cuento",
+            "pie": "Cómo se conectan los elementos del relato.",
+            "nodos": [
+              {
+                "titulo": "Situación inicial",
+                "detalle": "Pasaje oscuro; vecinos sin hablarse"
+              },
+              {
+                "titulo": "Problema",
+                "detalle": "Farol apagado y la abuela se cae"
+              },
+              {
+                "titulo": "Intento de solución",
+                "detalle": "Tomás pide ayuda a don Ramón"
+              },
+              {
+                "titulo": "Solución",
+                "detalle": "Don Ramón repara el farol"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Hay problemas **externos** (algo del mundo, como un farol roto) y **internos** (algo que sientes, como la vergüenza). En este cuento ocurren los dos: arreglar el farol y atreverse a pedir perdón."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Dos problemas en uno",
+          "enunciado": "¿Cuál era el problema interno de Tomás?",
+          "pasos": [
+            "Se sentía culpable por la ventana rota.",
+            "Eso le impedía pedir ayuda a don Ramón.",
+            "Problema interno: **vencer su vergüenza**."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿La solución resolvió solo el problema del farol?",
+          "respuesta": "No. También **mejoró la relación entre vecinos** y la tranquilidad de la abuela."
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Opinar y comparar",
+      "subtituloIndice": "Dar razones y mirar dos textos",
+      "textoVoz": "Opinar es decir qué piensas y por qué. Comparar es mirar parecidos y diferencias entre textos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Opinión con fundamento"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Una **opinión fundamentada** tiene tres partes: lo que piensas, la razón y la evidencia del texto. Puedes usar «creo que..., porque..., como cuando el texto dice...»."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 7 · Opinar",
+          "enunciado": "¿Hizo bien Tomás en golpear la puerta?",
+          "pasos": [
+            "Opinión: sí, hizo bien.",
+            "Razón: así ayudó a su abuela y reparó su error.",
+            "Evidencia: llevó pan, pidió perdón y el farol volvió a funcionar."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Comparar textos de distintos autores"
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Texto B · El techo de doña Berta (otra autora)",
+          "parrafos": [
+            "Doña Berta tenía una gotera sobre su cama. Cada noche ponía un tazón y no decía nada, porque le daba pena molestar. Una mañana la vecina vio el tazón por la ventana, subió con su hijo y arregló el techo en un par de horas. Doña Berta lloró de alegría y cocinó para todos."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Aspecto",
+            "Tomás y el farol apagado",
+            "El techo de doña Berta"
+          ],
+          "filas": [
+            [
+              "Problema",
+              "Farol apagado",
+              "Gotera en el techo"
+            ],
+            [
+              "Quién ayuda",
+              "Don Ramón, pedido por Tomás",
+              "La vecina, sin que se lo pidan"
+            ],
+            [
+              "Valor",
+              "Pedir ayuda y perdón",
+              "Solidaridad entre vecinos"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Puedes justificar tu preferencia: «Prefiero el primer cuento porque muestra cómo se vence la vergüenza»."
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Práctica",
+      "subtituloIndice": "Ejercicios sobre un relato nuevo",
+      "textoVoz": "Lee el relato y responde en tu cuaderno. Revisa tus respuestas en la página siguiente.",
+      "bloques": [
+        {
+          "tipo": "recuadro",
+          "titulo": "La cometa de Valentina",
+          "parrafos": [
+            "Valentina había hecho su cometa con papel de diario y dos varillas del patio. El sábado subió al cerro con su primo Joaquín, pero el viento soplaba tan fuerte que la cometa se rompió en el aire. Valentina se quedó callada, con los ojos brillantes. Joaquín sacó cinta adhesiva de su mochila, le pidió que sostuviera la cola y juntos repararon la cometa. Esa tarde volaba tan alto que parecía una gaviota."
+          ]
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "¿Qué materiales usó Valentina? (información explícita)",
+            "¿Por qué Valentina «se quedó callada»? (información implícita)",
+            "Ordena: A. Repararon la cometa. B. Se rompió en el aire. C. Subieron al cerro.",
+            "Describe a Joaquín con un rasgo y una frase del texto que lo muestre.",
+            "Describe el ambiente (lugar y clima) y señala el problema y la solución.",
+            "¿Qué quiere decir que la cometa «parecía una gaviota»?"
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "8. Para terminar",
+          "parrafos": [
+            "Opina: ¿actuó bien Joaquín? Escribe tu opinión con una razón y una frase del texto."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 10,
+      "tituloCorto": "Respuestas",
+      "subtituloIndice": "Comprueba y sintetiza",
+      "textoVoz": "Compara tus respuestas. Si difieren, busca qué frase del texto usaste.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Papel de diario y dos varillas del patio.",
+            "Porque estaba **triste o decepcionada** al ver rota su cometa; lo sugiere que tenía «los ojos brillantes».",
+            "**C, B, A.** Subieron al cerro, se rompió en el aire y la repararon.",
+            "Es **solidario y práctico**: sacó cinta adhesiva y la ayudó a sostener la cola.",
+            "Ambiente: un **cerro** con **viento fuerte**. Problema: la cometa se rompió. Solución: Joaquín y ella la repararon con cinta.",
+            "Que **volaba alto y con gracia**, como una gaviota (comparación)."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "8. Para terminar",
+          "parrafos": [
+            "Variable. Ejemplo: sí, porque no dejó sola a su prima, y el texto dice que «sacó cinta adhesiva de su mochila»."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Recuerda",
+            "Pregunta clave"
+          ],
+          "filas": [
+            [
+              "Explícita",
+              "¿Está escrito tal cual?"
+            ],
+            [
+              "Implícita",
+              "¿Qué pista me lo sugiere?"
+            ],
+            [
+              "Secuencia",
+              "¿Qué fue primero y qué después?"
+            ],
+            [
+              "Personajes",
+              "¿Qué hace y qué rasgo muestra?"
+            ],
+            [
+              "Ambiente",
+              "¿Dónde, cuándo y qué se siente?"
+            ],
+            [
+              "Problema",
+              "¿Qué se complica y cómo se resuelve?"
+            ]
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia para el OA 4. Referencias de alcance: Mineduc, texto del estudiante Lenguaje y Comunicación 4.º Básico; Santillana, Casa del Saber Lenguaje y Comunicación 4.º."
+        }
+      ]
+    }
+  ]
+}

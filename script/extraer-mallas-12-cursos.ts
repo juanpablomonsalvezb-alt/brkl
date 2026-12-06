@@ -299,10 +299,10 @@ const MALLA_4B_CURADA: AsignaturaJson[] = [
     slug: "lenguaje-y-comunicacion",
     nombre: "Lenguaje y Comunicación",
     oas: [
-      { oaCodigo: "OA 4", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Profundizar su comprensión de las narraciones leídas", nucleoExamen: true, estado: "pendiente" },
-      { oaCodigo: "OA 5", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Comprender poemas adecuados al nivel e interpretar el lenguaje figurado presente en ellos", nucleoExamen: true, estado: "pendiente" },
-      { oaCodigo: "OA 6", semestre: "S2", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Leer y comprender textos no literarios (cartas, biografías, relatos históricos, instrucciones, libros y", nucleoExamen: true, estado: "pendiente" },
-      { oaCodigo: "OA 17", semestre: "S2", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Escribir, revisar y editar sus textos para satisfacer un propósito y transmitir sus ideas con claridad", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 4", oaId: "len-4b-oa4", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Comprender narraciones a fondo", nucleoExamen: true, estado: "listo" },
+      { oaCodigo: "OA 5", oaId: "len-4b-oa5", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Poemas y lenguaje figurado", nucleoExamen: true, estado: "listo" },
+      { oaCodigo: "OA 6", oaId: "len-4b-oa6", semestre: "S2", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Textos no literarios", nucleoExamen: true, estado: "listo" },
+      { oaCodigo: "OA 17", oaId: "len-4b-oa17", semestre: "S2", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Escribir, revisar y editar", nucleoExamen: true, estado: "listo" },
     ],
   },
   {
