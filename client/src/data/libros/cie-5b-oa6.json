@@ -1,0 +1,536 @@
+{
+  "id": "cie-5b-oa6",
+  "oaId": "cie-5b-oa6",
+  "curso": "5.º Básico",
+  "asignatura": "Ciencias Naturales",
+  "capituloEtiqueta": "Capítulo 5 · Cigarrillo, respiración y circulación",
+  "fuenteMineduc": "Currículum Mineduc, Ciencias Naturales 5.º Básico, OA 6. Referencias: Texto del estudiante Mineduc y Casa del Saber Santillana.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Humo que daña",
+      "subtituloIndice": "De qué trata y qué necesitas",
+      "textoVoz": "En esta guía vas a descubrir qué lleva el humo del cigarrillo y cómo afecta a tus pulmones y a tu corazón.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "05",
+          "etiquetaUnidad": "Unidad 3 · Cuerpo y salud · OA 6",
+          "titulo": "Cigarrillo, respiración y circulación"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Una persona sube tres pisos y llega sin aire. Otra, de la misma edad, llega conversando. El hábito de fumar puede explicar parte de esa diferencia."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "El sistema respiratorio intercambia gases en los pulmones.",
+            "El sistema circulatorio transporta sangre por todo el cuerpo.",
+            "Los órganos trabajan coordinados."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Reconocer sustancias dañinas del humo.",
+            "Explicar daños respiratorios y circulatorios.",
+            "Distinguir fumador activo y pasivo.",
+            "Proponer formas de prevención."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El cigarrillo está hecho con hojas secas de **tabaco** envueltas en papel. Al encenderse produce un humo que entra al cuerpo con cada aspiración. Fumar de manera habitual se llama **tabaquismo**."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "El humo del tabaco daña primero las vías respiratorias y, a través de la sangre, llega a **todo el cuerpo**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Repaso de los sistemas",
+      "subtituloIndice": "El camino del aire y de la sangre",
+      "textoVoz": "Antes de ver los daños, recordemos por dónde pasa el aire y cómo viaja el oxígeno.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Por dónde entra el aire"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 5.1 · Recorrido del aire",
+            "pie": "El humo sigue exactamente el mismo camino.",
+            "pasos": [
+              {
+                "etiqueta": "Nariz o boca",
+                "expresion": "entrada",
+                "detalle": "filtra y entibia"
+              },
+              {
+                "etiqueta": "Tráquea",
+                "expresion": "tubo",
+                "detalle": "conduce el aire"
+              },
+              {
+                "etiqueta": "Bronquios",
+                "expresion": "ramas",
+                "detalle": "van a cada pulmón"
+              },
+              {
+                "etiqueta": "Alvéolos",
+                "expresion": "bolsitas",
+                "detalle": "intercambian gases"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En los **alvéolos** la sangre recibe oxígeno y entrega dióxido de carbono. El **corazón** impulsa esa sangre por los **vasos sanguíneos** para que cada célula reciba oxígeno y nutrientes."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Sistema",
+            "Órganos principales",
+            "Tarea"
+          ],
+          "filas": [
+            [
+              "Respiratorio",
+              "Nariz, tráquea, bronquios, pulmones",
+              "Intercambiar gases"
+            ],
+            [
+              "Circulatorio",
+              "Corazón, arterias, venas, capilares",
+              "Transportar sustancias"
+            ]
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Si los alvéolos se dañan, ¿por qué le afectaría a los músculos de las piernas?",
+          "respuesta": "Porque entra menos oxígeno a la sangre y los músculos reciben menos del que necesitan para moverse."
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Qué hay en el humo",
+      "subtituloIndice": "Sustancias principales",
+      "textoVoz": "El humo no es solo humo: contiene miles de sustancias químicas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Una mezcla peligrosa"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La ciencia ha identificado en el humo del tabaco **miles de sustancias químicas**, y decenas de ellas pueden producir **cáncer**. Tres son especialmente importantes."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Sustancia",
+            "Qué es",
+            "Qué provoca"
+          ],
+          "filas": [
+            [
+              "Nicotina",
+              "Sustancia estimulante",
+              "Genera adicción y acelera el corazón"
+            ],
+            [
+              "Alquitrán",
+              "Residuo pegajoso y oscuro",
+              "Se acumula en los pulmones; tiene compuestos cancerígenos"
+            ],
+            [
+              "Monóxido de carbono",
+              "Gas de la combustión",
+              "Reduce el oxígeno que transporta la sangre"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "También aparecen metales tóxicos como **plomo** y **mercurio**, **arsénico** (un veneno) y solventes como el **tolueno**, que irrita las vías respiratorias."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Reconocer la sustancia",
+          "enunciado": "Una persona quiere dejar de fumar, pero siente un deseo muy fuerte de encender otro cigarrillo. ¿Qué sustancia lo explica?",
+          "pasos": [
+            "Se trata de dependencia.",
+            "La sustancia que crea adicción es la **nicotina**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Una mancha que queda",
+          "enunciado": "Después de pasar humo por un filtro de algodón, este queda café y pegajoso. ¿Qué se depositó?",
+          "pasos": [
+            "Es un residuo sólido, no un gas.",
+            "Corresponde principalmente al **alquitrán**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Sistema respiratorio",
+      "subtituloIndice": "Daños en las vías y los pulmones",
+      "textoVoz": "El sistema respiratorio recibe el humo de forma directa.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Lo que le pasa a cada parte"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Parte",
+            "Posibles daños"
+          ],
+          "filas": [
+            [
+              "Nariz",
+              "Menos olfato e irritación"
+            ],
+            [
+              "Boca y garganta",
+              "Mal aliento, menos gusto, cáncer"
+            ],
+            [
+              "Laringe y tráquea",
+              "Irritación y cáncer"
+            ],
+            [
+              "Bronquios",
+              "Tos, bronquitis crónica, empeora el asma"
+            ],
+            [
+              "Pulmones",
+              "Alvéolos destruidos (enfisema) y cáncer de pulmón"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Las vías respiratorias tienen unos pelitos microscópicos, los **cilios**, que empujan hacia afuera el polvo y la mucosidad. El humo los paraliza y los destruye. Por eso aparece la **tos persistente** y es más fácil enfermarse."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 5.2 · Cadena del daño respiratorio",
+            "pie": "Cada paso empeora el siguiente.",
+            "pasos": [
+              {
+                "etiqueta": "Humo",
+                "expresion": "entra",
+                "detalle": "en cada aspiración"
+              },
+              {
+                "etiqueta": "Cilios",
+                "expresion": "dañados",
+                "detalle": "no limpian"
+              },
+              {
+                "etiqueta": "Mucosidad",
+                "expresion": "se acumula",
+                "detalle": "tos e infecciones"
+              },
+              {
+                "etiqueta": "Alvéolos",
+                "expresion": "se rompen",
+                "detalle": "falta de aire"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Creer que el daño solo aparece en la vejez. La tos, la irritación y la menor resistencia al ejercicio pueden notarse **pronto**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Sistema circulatorio",
+      "subtituloIndice": "Daños en el corazón y los vasos",
+      "textoVoz": "Las sustancias del humo pasan a la sangre y recorren todo el cuerpo.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Del pulmón a la sangre"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Como en los alvéolos hay contacto con la sangre, tanto la nicotina como ese gas entran a la circulación en pocos segundos."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Efecto",
+            "Consecuencia"
+          ],
+          "filas": [
+            [
+              "Sube el ritmo cardíaco y la presión",
+              "El corazón trabaja de más"
+            ],
+            [
+              "La sangre lleva menos oxígeno",
+              "Cansancio al hacer esfuerzo"
+            ],
+            [
+              "Se dañan y estrechan los vasos",
+              "Mala circulación en manos y pies"
+            ],
+            [
+              "Se forman coágulos con más facilidad",
+              "Infarto o accidente cerebrovascular"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Seguir la causa",
+          "enunciado": "Un fumador tiene las manos y los pies fríos con frecuencia. ¿Cómo se relaciona con el tabaco?",
+          "pasos": [
+            "El humo estrecha los vasos sanguíneos.",
+            "Llega menos sangre a las zonas alejadas del corazón.",
+            "Es una señal de **mala circulación**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Clasificar enfermedades",
+          "enunciado": "Clasifica: asma, infarto, bronquitis, accidente cerebrovascular.",
+          "pasos": [
+            "Respiratorias: **asma** y **bronquitis**.",
+            "Circulatorias: **infarto** y **accidente cerebrovascular**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Humo ajeno y adicción",
+      "subtituloIndice": "Quién se ve afectado y por qué cuesta dejarlo",
+      "textoVoz": "El humo afecta a quien fuma y también a quienes lo rodean.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Activos y pasivos"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 5.3 · Dos formas de exposición",
+            "pie": "Ambas dañan la salud.",
+            "nodos": [
+              {
+                "titulo": "Fumador activo",
+                "detalle": "Consume directamente el cigarrillo"
+              },
+              {
+                "titulo": "Fumador pasivo",
+                "detalle": "Respira aire contaminado por el humo de otros"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los **niños y niñas** expuestos al humo tienen más crisis de asma e infecciones respiratorias. Abrir una ventana no elimina todo el riesgo."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "La adicción"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La **nicotina** produce dependencia: el cuerpo pide más. Quien empieza en la adolescencia tiene mayor riesgo de quedar atrapado. Entre las causas para comenzar están la **curiosidad**, la **imitación** y la **presión de los amigos**, además de convivir con fumadores."
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Mito",
+          "parrafos": [
+            "El **cigarrillo electrónico**, la pipa o el tabaco mascado no son formas sanas: pueden contener nicotina y otras sustancias dañinas."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Un amigo te ofrece probar un cigarrillo y dice que una vez no importa. ¿Qué respondes?",
+          "respuesta": "Que no quieres, porque el tabaco daña los pulmones y el corazón y la nicotina puede crear dependencia. Puedes proponer otra actividad."
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Investigar y prevenir",
+      "subtituloIndice": "Leer datos y cuidar la salud",
+      "textoVoz": "Los científicos usan datos para demostrar los efectos del tabaco.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Interpretar una investigación"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Una escuela preguntó a 200 familias si algún adulto fuma dentro de la casa y cuántos niños tuvieron problemas respiratorios en el invierno. Datos inventados para practicar:"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Hogar",
+            "Niños observados",
+            "Con problemas respiratorios"
+          ],
+          "filas": [
+            [
+              "Se fuma adentro",
+              "80",
+              "28"
+            ],
+            [
+              "No se fuma adentro",
+              "120",
+              "18"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Comparar con justicia",
+          "enunciado": "¿En qué grupo es más frecuente el problema?",
+          "pasos": [
+            "Con humo: 28 de 80 es 35 %.",
+            "Sin humo: 18 de 120 es 15 %.",
+            "Es **más frecuente donde se fuma**. Conviene comparar porcentajes porque los grupos tienen distinto tamaño."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Cómo prevenir"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "**No empezar** a fumar.",
+            "Pedir que no se fume en la casa ni en el auto.",
+            "En Chile la ley prohíbe fumar en lugares públicos cerrados y vender tabaco a menores de 18 años.",
+            "Hacer deporte y buscar ayuda de salud si alguien quiere dejarlo."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Beneficio de dejarlo",
+          "parrafos": [
+            "Al dejar de fumar mejoran la circulación y la respiración, y con los años baja el riesgo de varias enfermedades."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Practica",
+      "subtituloIndice": "Ejercicios nuevos",
+      "textoVoz": "Ahora aplica lo que aprendiste antes de mirar las respuestas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Responde en tu cuaderno"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "¿Qué sustancia del humo disminuye el oxígeno que transporta la sangre?",
+            "Explica con tus palabras qué ocurre cuando los cilios dejan de funcionar.",
+            "Tomás no fuma, pero su abuelo fuma en el comedor. ¿Qué tipo de fumador es Tomás?",
+            "Nombra un daño del tabaco en el corazón o los vasos.",
+            "En un curso, 6 de 30 estudiantes con un fumador en casa tuvieron crisis de asma, y 3 de 30 sin fumador en casa. ¿Cuántas veces mayor es la frecuencia en el primer grupo?",
+            "Diseña un mensaje de una frase para prevenir el tabaquismo en tu colegio."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Antes de revisar: ¿cuál de las preguntas te costó más y qué página la explica?",
+          "respuesta": "Respuesta personal. Vuelve a esa página y repasa la tabla o la figura."
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Respuestas y síntesis",
+      "subtituloIndice": "Comprueba y recuerda",
+      "textoVoz": "Revisa tus respuestas y quédate con las ideas principales.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "El **monóxido de carbono**.",
+            "No sacan el polvo ni la mucosidad, se acumulan y aparecen tos e infecciones.",
+            "Es un **fumador pasivo**.",
+            "Por ejemplo: sube la presión, daña los vasos o aumenta el riesgo de infarto.",
+            "6 de 30 es 20 % y 3 de 30 es 10 %: es **el doble** (2 veces).",
+            "Respuesta abierta. Ejemplo: En nuestro colegio cuidamos el aire que todos respiramos."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Síntesis"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 5.4 · Mapa del tema",
+            "pie": "Del humo a la prevención.",
+            "nodos": [
+              {
+                "titulo": "Sustancias",
+                "detalle": "Nicotina, alquitrán, monóxido de carbono"
+              },
+              {
+                "titulo": "Respiratorio",
+                "detalle": "Tos, bronquitis, enfisema, cáncer"
+              },
+              {
+                "titulo": "Circulatorio",
+                "detalle": "Presión alta, coágulos, infarto"
+              },
+              {
+                "titulo": "Prevención",
+                "detalle": "No fumar y exigir aire libre de humo"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia para el OA 6. Referencias de alcance: Mineduc (Ciencias Naturales de quinto año, consumo de tabaco); Santillana, Casa del Saber Ciencias Naturales 5.º, tomo 1."
+        }
+      ]
+    }
+  ]
+}

@@ -1492,12 +1492,13 @@
         },
         {
           "oaCodigo": "OA 6",
+          "oaId": "cie-5b-oa6",
           "semestre": "S2",
           "unidad": "Módulo 3",
           "semanas": "Sem. 16–19",
           "titulo": "Efectos nocivos del cigarrillo en el sistema respiratorio y circulatorio",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 7",

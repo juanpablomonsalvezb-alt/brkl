@@ -100,6 +100,12 @@ const CLAVES_DETALLADAS: Record<string, ClaveEjercicioServidor> = {
   "mat-5b-oa15-c1": { correcta: "c", explicacion: "150 - 85 = 65." },
   "mat-5b-oa15-c2": { correcta: "a", explicacion: "Lo que tenía más 450 es 1.200." },
   "mat-5b-oa15-c3": { correcta: "b", explicacion: "x > 8, el primero es 9." },
+  "cie-5b-oa6-d1": { correcta: "b", explicacion: "El intercambio ocurre en los alvéolos." },
+  "cie-5b-oa6-p1": { correcta: "a", explicacion: "La nicotina genera dependencia." },
+  "cie-5b-oa6-p2": { correcta: "c", explicacion: "El infarto afecta al corazón." },
+  "cie-5b-oa6-c1": { correcta: "b", explicacion: "Es un fumador pasivo." },
+  "cie-5b-oa6-c2": { correcta: "a", explicacion: "Ocupa el lugar del oxígeno." },
+  "cie-5b-oa6-c3": { correcta: "c", explicacion: "Los cilios limpian las vías." },
 
   // Inglés OA 1
   "ing1-d1": { correcta: "a", explicacion: "Para caminar en inglés siempre se usa la expresión fija «on foot»." },
