@@ -1,0 +1,483 @@
+{
+  "id": "cie-6b-oa18",
+  "oaId": "cie-6b-oa18",
+  "curso": "6.º Básico",
+  "asignatura": "Ciencias Naturales",
+  "capituloEtiqueta": "Capítulo 9 · La erosión: agentes y consecuencias",
+  "fuenteMineduc": "Currículum Mineduc, Ciencias Naturales 6.º Básico, OA 18. Referencias: Texto del estudiante y Casa del Saber Santillana.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Erosión",
+      "subtituloIndice": "De qué trata y qué necesitas",
+      "textoVoz": "Vas a explicar cómo se desgasta la superficie de la Tierra, quién lo provoca y qué consecuencias tiene.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "9",
+          "etiquetaUnidad": "Ciencias de la Tierra · OA 18",
+          "titulo": "La erosión: agentes y consecuencias"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Rocas que parecen eternas cambian poco a poco. El suelo fértil puede perderse mucho más rápido de lo que se forma."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Reconocer la litósfera y el suelo.",
+            "Saber que el agua y el viento ejercen fuerza.",
+            "Observar paisajes."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Identificar agentes de erosión.",
+            "Explicar consecuencias naturales y humanas.",
+            "Proponer medidas de protección."
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 9.1 · Tres procesos",
+            "pie": "Ocurren en secuencia.",
+            "pasos": [
+              {
+                "etiqueta": "Erosión",
+                "expresion": "desgaste",
+                "detalle": "se desprende material"
+              },
+              {
+                "etiqueta": "Transporte",
+                "expresion": "traslado",
+                "detalle": "agua, viento, hielo"
+              },
+              {
+                "etiqueta": "Sedimentación",
+                "expresion": "depósito",
+                "detalle": "el material se acumula"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Distinguir",
+          "parrafos": [
+            "La **meteorización** fragmenta o altera la roca en el lugar. La **erosión** además **retira** y traslada el material."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Agua",
+      "subtituloIndice": "Lluvia, ríos y mar",
+      "textoVoz": "El agua es uno de los agentes más importantes: erosión hídrica.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Erosión hídrica"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Agente",
+            "Cómo actúa",
+            "Resultado"
+          ],
+          "filas": [
+            [
+              "Lluvia",
+              "golpea y arrastra suelo",
+              "surcos y cárcavas"
+            ],
+            [
+              "Ríos",
+              "desgastan fondo y orillas",
+              "valles en forma de V, cañones"
+            ],
+            [
+              "Olas",
+              "golpean la costa",
+              "acantilados y arcos"
+            ],
+            [
+              "Agua subterránea",
+              "disuelve ciertas rocas",
+              "cavernas"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los ríos depositan sedimentos donde pierden velocidad, formando **deltas** y llanuras."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Velocidad",
+          "enunciado": "¿Dónde erosiona más un río: en la cordillera o en la llanura?",
+          "pasos": [
+            "En la cordillera la pendiente es mayor.",
+            "El agua va más rápido y **erosiona más**."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué el agua de un río se ve café después de lluvias fuertes?",
+          "respuesta": "Porque transporta suelo arrancado por la erosión."
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Viento y hielo",
+      "subtituloIndice": "Erosión eólica y glaciar",
+      "textoVoz": "El viento y los glaciares también esculpen el paisaje.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Erosión eólica"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El **viento** levanta partículas pequeñas y las lanza contra las rocas, desgastándolas. Actúa mucho en zonas secas y sin vegetación. Al depositar arena forma **dunas**."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Erosión glaciar"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un **glaciar** es una gran masa de hielo que se desliza lentamente. Arrastra rocas y raspa el terreno, dejando **valles en forma de U**. Los materiales que deposita se llaman **morrenas**."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Forma observada",
+            "Agente probable"
+          ],
+          "filas": [
+            [
+              "Dunas",
+              "viento"
+            ],
+            [
+              "Valle en U",
+              "glaciar"
+            ],
+            [
+              "Valle en V",
+              "río"
+            ],
+            [
+              "Acantilado costero",
+              "olas"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Inferir",
+          "enunciado": "Un valle ancho, de fondo redondeado, en la cordillera sin hielo hoy.",
+          "pasos": [
+            "Tiene forma de U.",
+            "Probablemente lo talló un **glaciar** en el pasado."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Otros agentes",
+      "subtituloIndice": "Seres vivos y cambios de temperatura",
+      "textoVoz": "La vida y la temperatura ayudan a romper rocas y mover suelo.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Preparar el material"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Las **raíces** crecen en grietas y las abren.",
+            "Animales excavadores remueven el suelo.",
+            "El agua que se **congela** en grietas se expande y rompe la roca.",
+            "Cambios bruscos de temperatura, como en el desierto, fracturan rocas."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Doble papel",
+          "parrafos": [
+            "La vegetación **protege** el suelo con sus raíces y hojas, aunque algunas raíces también agrietan rocas."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Hielo en la grieta",
+          "enunciado": "¿Por qué se parte una roca tras muchas noches heladas?",
+          "pasos": [
+            "El agua entra en la grieta.",
+            "Al congelarse aumenta su volumen y presiona.",
+            "Repetido muchas veces, la roca se **fractura**."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "El ser humano"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La **deforestación**, el **sobrepastoreo**, los incendios, la agricultura sin cuidado y algunas obras o extracciones dejan el suelo expuesto y aceleran la erosión."
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Experimento",
+      "subtituloIndice": "Comparar suelos",
+      "textoVoz": "Con bandejas puedes ver cómo la vegetación frena la erosión.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Un diseño justo"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Prepara tres bandejas inclinadas con igual cantidad de tierra y vierte la misma cantidad de agua desde igual altura. Recoge lo que escurre."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Bandeja",
+            "Cubierta",
+            "Suelo arrastrado"
+          ],
+          "filas": [
+            [
+              "A",
+              "sin nada",
+              "90 g"
+            ],
+            [
+              "B",
+              "hojas secas",
+              "35 g"
+            ],
+            [
+              "C",
+              "pasto con raíces",
+              "10 g"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Comparar",
+          "enunciado": "¿Cuánto menos suelo pierde C que A?",
+          "pasos": [
+            "A pierde 90 g y C pierde 10 g.",
+            "90 - 10 = **80 g** menos."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Concluir",
+          "enunciado": "¿Qué muestran los datos?",
+          "pasos": [
+            "Solo cambió la cubierta.",
+            "La **vegetación** reduce la erosión."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Qué variable cambiarías para estudiar la pendiente?",
+          "respuesta": "Solo la inclinación, con igual suelo, cubierta y cantidad de agua."
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Consecuencias",
+      "subtituloIndice": "Qué provoca la erosión",
+      "textoVoz": "La pérdida de suelo afecta a plantas, animales y personas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Efectos"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 9.2 · Consecuencias",
+            "pie": "Unas llevan a otras.",
+            "nodos": [
+              {
+                "titulo": "Menos fertilidad",
+                "detalle": "se pierde la capa con humus"
+              },
+              {
+                "titulo": "Cultivos",
+                "detalle": "bajan las cosechas"
+              },
+              {
+                "titulo": "Ríos y embalses",
+                "detalle": "se llenan de sedimentos"
+              },
+              {
+                "titulo": "Riesgos",
+                "detalle": "deslizamientos e inundaciones"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Término",
+            "Causa principal"
+          ],
+          "filas": [
+            [
+              "Desertización",
+              "procesos naturales"
+            ],
+            [
+              "Desertificación",
+              "intervención humana"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Formar unos pocos centímetros de suelo puede tardar **cientos de años**; perderlos puede tomar una temporada de lluvias sobre terreno desnudo."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Cadena de efectos",
+          "enunciado": "Un incendio quema una ladera y luego llueve fuerte.",
+          "pasos": [
+            "Sin vegetación, nada sujeta el suelo.",
+            "El agua lo arrastra.",
+            "Puede haber **aluviones** y pérdida de fertilidad."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "No todo es negativo",
+          "parrafos": [
+            "La erosión y la sedimentación naturales también forman playas, llanuras fértiles y paisajes."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Prevención",
+      "subtituloIndice": "Proteger el suelo",
+      "textoVoz": "Muchas medidas reducen la erosión causada por las personas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Medidas"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Medida",
+            "Cómo ayuda"
+          ],
+          "filas": [
+            [
+              "Reforestar",
+              "raíces sujetan el suelo"
+            ],
+            [
+              "Terrazas",
+              "frenan el agua en pendientes"
+            ],
+            [
+              "Surcos en curvas de nivel",
+              "reducen la velocidad del escurrimiento"
+            ],
+            [
+              "Cortinas de árboles",
+              "disminuyen el viento"
+            ],
+            [
+              "Rotar cultivos y compostar",
+              "mantienen fertilidad"
+            ],
+            [
+              "Evitar sobrepastoreo e incendios",
+              "conservan la cubierta"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 7 · Elegir",
+          "enunciado": "Un campo plano y ventoso pierde suelo.",
+          "pasos": [
+            "El agente es el viento.",
+            "Conviene una **cortina de árboles** y mantener cubierta vegetal."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 8 · Calcular",
+          "enunciado": "Una ladera pierde 3 mm de suelo al año. ¿Cuánto en 20 años?",
+          "pasos": [
+            "Se multiplica la pérdida anual por los años.",
+            "3 · 20 = 60 mm = **6 cm**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Practica",
+      "subtituloIndice": "Ejercicios con respuestas",
+      "textoVoz": "Analiza cada caso antes de revisar.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ponte a prueba"
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Nombra cuatro agentes de erosión.",
+          "respuesta": "Agua, viento, hielo y seres vivos, incluidos los humanos."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Qué diferencia erosión de sedimentación?",
+          "respuesta": "La erosión retira material; la sedimentación lo deposita."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Una playa tiene dunas. ¿Qué agente las forma?",
+          "respuesta": "El viento."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Si la bandeja A pierde 120 g y la C, 15 g, ¿cuántas veces más pierde A?",
+          "respuesta": "120 : 15 = 8 veces."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Propón dos medidas para una ladera deforestada.",
+          "respuesta": "Reforestar con especies adecuadas y construir terrazas o barreras."
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia para el OA 18. Referencias de alcance: Mineduc, libro escolar de Ciencias Naturales de 6.º año; Santillana, Casa del Saber Ciencias Naturales 6.º, Tomo II."
+        }
+      ]
+    }
+  ]
+}

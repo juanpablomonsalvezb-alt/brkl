@@ -1,0 +1,517 @@
+{
+  "id": "cie-6b-oa16",
+  "oaId": "cie-6b-oa16",
+  "curso": "6.º Básico",
+  "asignatura": "Ciencias Naturales",
+  "capituloEtiqueta": "Capítulo 8 · Atmósfera, litósfera e hidrósfera",
+  "fuenteMineduc": "Currículum Mineduc, Ciencias Naturales 6.º Básico, OA 16. Referencias: Texto del estudiante y Casa del Saber Santillana.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "La Tierra",
+      "subtituloIndice": "De qué trata y qué necesitas",
+      "textoVoz": "Vas a conocer tres capas de la Tierra que hacen posible la vida y nos entregan recursos.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "8",
+          "etiquetaUnidad": "Ciencias de la Tierra · OA 16",
+          "titulo": "Atmósfera, litósfera e hidrósfera"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Aire, agua y suelo trabajan juntos. Allí vive todo lo que conocemos."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Saber que la Tierra es un planeta con agua.",
+            "Reconocer aire, rocas y mares.",
+            "Conocer necesidades de los seres vivos."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Describir las tres capas.",
+            "Explicar cómo permiten la vida.",
+            "Relacionar recursos y proponer cuidados."
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 8.1 · Tres capas que interactúan",
+            "pie": "La zona con vida se llama biósfera.",
+            "nodos": [
+              {
+                "titulo": "Atmósfera",
+                "detalle": "gases que rodean el planeta"
+              },
+              {
+                "titulo": "Hidrósfera",
+                "detalle": "toda el agua"
+              },
+              {
+                "titulo": "Litósfera",
+                "detalle": "capa rocosa externa"
+              },
+              {
+                "titulo": "Biósfera",
+                "detalle": "seres vivos y su espacio"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "La vida depende del intercambio entre aire, agua y suelo."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Atmósfera",
+      "subtituloIndice": "Composición del aire",
+      "textoVoz": "El aire es una mezcla de gases, sobre todo nitrógeno y oxígeno.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "De qué está hecho el aire seco"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Gas",
+            "Porcentaje aproximado"
+          ],
+          "filas": [
+            [
+              "Nitrógeno",
+              "78 %"
+            ],
+            [
+              "Oxígeno",
+              "21 %"
+            ],
+            [
+              "Argón",
+              "0,9 %"
+            ],
+            [
+              "Dióxido de carbono",
+              "0,04 %"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Además hay **vapor de agua** en cantidad variable y **ozono**, sobre todo en altura."
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "El **oxígeno** permite la respiración.",
+            "El **dióxido de carbono** se usa en la fotosíntesis.",
+            "El **efecto invernadero** natural retiene calor y mantiene una temperatura media cercana a 15 °C.",
+            "La **capa de ozono** filtra gran parte de la radiación ultravioleta."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Estimar",
+          "enunciado": "En 100 litros de aire seco, ¿cuántos litros de oxígeno hay aproximadamente?",
+          "pasos": [
+            "El oxígeno es cerca del 21 % del aire seco.",
+            "21 % de 100 = **21 litros**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Capas del aire",
+      "subtituloIndice": "Cinco capas según la altura",
+      "textoVoz": "La atmósfera se divide en capas con características distintas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "De abajo hacia arriba"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Capa",
+            "Altura aproximada",
+            "Característica"
+          ],
+          "filas": [
+            [
+              "Tropósfera",
+              "0 a 15 km",
+              "clima y vida"
+            ],
+            [
+              "Estratósfera",
+              "15 a 50 km",
+              "capa de ozono"
+            ],
+            [
+              "Mesósfera",
+              "50 a 80 km",
+              "las temperaturas más bajas"
+            ],
+            [
+              "Termósfera",
+              "80 a 600 km",
+              "muy altas temperaturas; auroras"
+            ],
+            [
+              "Exósfera",
+              "desde 600 km",
+              "muy poco aire; satélites"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Ubicar",
+          "enunciado": "Un avión vuela a 11 km. ¿En qué capa está?",
+          "pasos": [
+            "11 está entre 0 y 15.",
+            "Está en la **tropósfera**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Grosor",
+          "enunciado": "¿Cuántos km mide la estratósfera según la tabla?",
+          "pasos": [
+            "Empieza a los 15 km y termina a los 50 km.",
+            "50 - 15 = **35 km**."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué los montañistas en cumbres muy altas usan oxígeno?",
+          "respuesta": "Porque arriba el aire está menos concentrado y en cada respiración entra menos oxígeno."
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Hidrósfera",
+      "subtituloIndice": "El agua del planeta",
+      "textoVoz": "El agua cubre la mayor parte de la superficie, pero casi toda es salada.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Dónde está el agua"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Reserva",
+            "Parte aproximada del agua total"
+          ],
+          "filas": [
+            [
+              "Océanos y mares (salada)",
+              "97 %"
+            ],
+            [
+              "Agua dulce",
+              "3 %"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "De esa agua dulce, la mayor parte está en **glaciares y hielos** o bajo tierra. Solo una pequeña fracción está en ríos y lagos."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 8.2 · Ciclo del agua",
+            "pie": "El Sol lo impulsa.",
+            "pasos": [
+              {
+                "etiqueta": "Evaporación",
+                "expresion": "mar → aire",
+                "detalle": "absorbe calor"
+              },
+              {
+                "etiqueta": "Condensación",
+                "expresion": "nubes",
+                "detalle": "se enfría"
+              },
+              {
+                "etiqueta": "Precipitación",
+                "expresion": "lluvia y nieve",
+                "detalle": "regresa"
+              },
+              {
+                "etiqueta": "Escurrimiento",
+                "expresion": "ríos y napas",
+                "detalle": "vuelve al mar"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Representar",
+          "enunciado": "Si 100 vasos fueran toda el agua, ¿cuántos serían dulces?",
+          "pasos": [
+            "El agua dulce es cerca del 3 % del total.",
+            "Cerca de **3 vasos**, y la mayoría estaría congelada o subterránea."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Para la vida",
+          "parrafos": [
+            "El agua forma parte de los seres vivos, es hábitat y modera la temperatura."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Litósfera",
+      "subtituloIndice": "La capa rocosa",
+      "textoVoz": "La litósfera incluye la corteza y el tramo más alto del manto.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Estructura"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La **litósfera** es rígida y está dividida en **placas** que se mueven muy lentamente. Chile está en una zona de choque de placas, por eso hay sismos y volcanes."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Parte",
+            "Descripción"
+          ],
+          "filas": [
+            [
+              "Corteza continental",
+              "más gruesa, forma los continentes"
+            ],
+            [
+              "Corteza oceánica",
+              "más delgada, bajo los océanos"
+            ],
+            [
+              "Manto superior rígido",
+              "completa la litósfera"
+            ],
+            [
+              "Suelo",
+              "capa superficial con minerales, aire, agua y restos de seres vivos"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Placas",
+          "enunciado": "Una placa se mueve 7 cm al año. ¿Cuánto en 100 años?",
+          "pasos": [
+            "Se multiplica el avance anual por 100.",
+            "7 · 100 = 700 cm = **7 m**."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué el suelo es importante para la vida?",
+          "respuesta": "Sostiene a las plantas y les entrega agua y nutrientes; es hábitat de muchos organismos."
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Recursos",
+      "subtituloIndice": "Qué nos entrega cada capa",
+      "textoVoz": "Cada capa provee recursos que usamos a diario.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Recursos y usos"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Capa",
+            "Recurso",
+            "Uso"
+          ],
+          "filas": [
+            [
+              "Atmósfera",
+              "aire, viento",
+              "respirar, energía eólica, nitrógeno para fertilizantes"
+            ],
+            [
+              "Atmósfera",
+              "neblina costera",
+              "captar agua en el norte"
+            ],
+            [
+              "Hidrósfera",
+              "agua dulce y de mar",
+              "beber, regar, pescar, sal, electricidad"
+            ],
+            [
+              "Litósfera",
+              "minerales, rocas",
+              "cobre, litio, construcción"
+            ],
+            [
+              "Litósfera",
+              "suelo y combustibles",
+              "agricultura, energía"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Relacionar capas",
+          "enunciado": "Un cultivo de lechugas, ¿qué usa de cada capa?",
+          "pasos": [
+            "Aire: dióxido de carbono y oxígeno.",
+            "Agua: riego.",
+            "Suelo: soporte y nutrientes."
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 8.3 · Interacciones",
+            "pie": "Las capas intercambian materia.",
+            "nodos": [
+              {
+                "titulo": "Agua y aire",
+                "detalle": "evaporación y lluvia"
+              },
+              {
+                "titulo": "Agua y roca",
+                "detalle": "desgaste y minerales"
+              },
+              {
+                "titulo": "Aire y roca",
+                "detalle": "viento que erosiona"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Cuidado",
+      "subtituloIndice": "Amenazas y protección",
+      "textoVoz": "Contaminar una capa afecta a las demás.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Problemas y medidas"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Capa",
+            "Problema",
+            "Medida"
+          ],
+          "filas": [
+            [
+              "Atmósfera",
+              "esmog y exceso de gases invernadero",
+              "transporte limpio, ahorrar energía"
+            ],
+            [
+              "Hidrósfera",
+              "aguas contaminadas, plásticos",
+              "tratar aguas, no botar aceite"
+            ],
+            [
+              "Litósfera",
+              "basura, incendios, deforestación",
+              "reciclar, compostar, prevenir fuego"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 7 · Efecto en cadena",
+          "enunciado": "Se vierten químicos en un suelo.",
+          "pasos": [
+            "La lluvia los arrastra a napas.",
+            "Contaminan **agua** y llegan a seres vivos."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Distinción importante",
+          "parrafos": [
+            "El efecto invernadero natural **es necesario**. El problema es su aumento por exceso de gases. La capa de ozono es otro tema: protege de la radiación ultravioleta."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Propón una acción para ahorrar agua.",
+          "respuesta": "Por ejemplo, cerrar la llave al cepillarse los dientes o reparar goteras."
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Practica",
+      "subtituloIndice": "Ejercicios con respuestas",
+      "textoVoz": "Demuestra lo que sabes.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ponte a prueba"
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Qué gas es el más abundante del aire?",
+          "respuesta": "El nitrógeno, cerca del 78 %."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿En qué capa está la mayor parte del ozono?",
+          "respuesta": "En la estratósfera."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Qué compone la litósfera?",
+          "respuesta": "La corteza y el tramo rígido más alto del manto."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "De 200 litros de aire seco, ¿cuántos son oxígeno aproximadamente?",
+          "respuesta": "21 % de 200 = 42 litros."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Explica por qué la hidrósfera es esencial.",
+          "respuesta": "Los seres vivos están formados en gran parte por agua, muchos viven en ella y regula la temperatura."
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia para el OA 16. Referencias de alcance: Mineduc, libro escolar de Ciencias Naturales de 6.º año; Santillana, Casa del Saber Ciencias Naturales 6.º, Tomo II."
+        }
+      ]
+    }
+  ]
+}

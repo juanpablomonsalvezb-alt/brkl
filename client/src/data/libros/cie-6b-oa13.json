@@ -1,0 +1,507 @@
+{
+  "id": "cie-6b-oa13",
+  "oaId": "cie-6b-oa13",
+  "curso": "6.º Básico",
+  "asignatura": "Ciencias Naturales",
+  "capituloEtiqueta": "Capítulo 7 · Cambios de estado de la materia",
+  "fuenteMineduc": "Currículum Mineduc, Ciencias Naturales 6.º Básico, OA 13. Referencias: Texto del estudiante y Casa del Saber Santillana.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Materia",
+      "subtituloIndice": "De qué trata y qué necesitas",
+      "textoVoz": "Vas a investigar cómo la materia cambia de estado cuando gana o pierde calor.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "7",
+          "etiquetaUnidad": "Ciencias físicas · OA 13",
+          "titulo": "Cambios de estado de la materia"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "El mismo material puede ser hielo, agua o vapor. Lo que cambia es cómo se organizan sus partículas."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Reconocer sólidos, líquidos y gases.",
+            "Usar un termómetro.",
+            "Saber que el calor se transfiere."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Nombrar los seis cambios de estado.",
+            "Demostrarlos experimentalmente.",
+            "Interpretar curvas de calentamiento."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Estado",
+            "Forma",
+            "Volumen",
+            "Partículas"
+          ],
+          "filas": [
+            [
+              "Sólido",
+              "propia",
+              "fijo",
+              "muy juntas, vibran"
+            ],
+            [
+              "Líquido",
+              "la del recipiente",
+              "fijo",
+              "juntas, se deslizan"
+            ],
+            [
+              "Gas",
+              "la del recipiente",
+              "variable",
+              "separadas, muy libres"
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "En un **cambio de estado** la sustancia sigue siendo la misma: cambia la energía y la organización de sus partículas."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Mapa",
+      "subtituloIndice": "Los seis cambios",
+      "textoVoz": "Tres cambios absorben calor y tres lo liberan.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Progresivos: absorben calor"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Cambio",
+            "De → a",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              "Fusión",
+              "sólido → líquido",
+              "chocolate que se derrite"
+            ],
+            [
+              "Vaporización",
+              "líquido → gas",
+              "ropa que se seca"
+            ],
+            [
+              "Sublimación",
+              "sólido → gas",
+              "hielo seco"
+            ]
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Regresivos: liberan calor"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Cambio",
+            "De → a",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              "Solidificación",
+              "líquido → sólido",
+              "cera que endurece"
+            ],
+            [
+              "Condensación",
+              "gas → líquido",
+              "espejo empañado"
+            ],
+            [
+              "Deposición",
+              "gas → sólido",
+              "escarcha"
+            ]
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 7.1 · Parejas inversas",
+            "pie": "Cada cambio tiene su opuesto.",
+            "nodos": [
+              {
+                "titulo": "Fusión",
+                "detalle": "Solidificación"
+              },
+              {
+                "titulo": "Vaporización",
+                "detalle": "Condensación"
+              },
+              {
+                "titulo": "Sublimación",
+                "detalle": "Deposición"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Fusión",
+      "subtituloIndice": "Fusión y solidificación",
+      "textoVoz": "Al ganar calor un sólido se funde; al perderlo un líquido se solidifica.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Qué pasa con las partículas"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Al **absorber calor**, las partículas se mueven más y vencen en parte la atracción que las mantiene en su lugar: ocurre la **fusión**. Al **liberar calor**, se mueven menos y quedan en posiciones fijas: **solidificación**."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Sustancia",
+            "Punto de fusión aproximado"
+          ],
+          "filas": [
+            [
+              "Agua",
+              "0 °C"
+            ],
+            [
+              "Estaño",
+              "232 °C"
+            ],
+            [
+              "Cobre",
+              "1 085 °C"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Predecir",
+          "enunciado": "A 500 °C, ¿estará fundido el estaño? ¿Y el cobre?",
+          "pasos": [
+            "500 supera 232: el estaño está líquido.",
+            "500 es menor que 1 085: el cobre sigue **sólido**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · La lava",
+          "enunciado": "¿Qué cambio ocurre cuando la lava se vuelve roca?",
+          "pasos": [
+            "Pierde calor al ambiente.",
+            "Es **solidificación**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Vaporización",
+      "subtituloIndice": "Evaporación, ebullición y condensación",
+      "textoVoz": "Un líquido puede pasar a gas de dos maneras.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Dos formas de vaporización"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Aspecto",
+            "Evaporación",
+            "Ebullición"
+          ],
+          "filas": [
+            [
+              "Dónde",
+              "en la superficie",
+              "en todo el líquido, con burbujas"
+            ],
+            [
+              "Temperatura",
+              "a distintas temperaturas",
+              "a la temperatura de ebullición"
+            ],
+            [
+              "Ejemplo",
+              "charco que desaparece",
+              "agua hirviendo (100 °C a nivel del mar)"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La **condensación** ocurre cuando un gas pierde calor y forma gotas, como el rocío o el vaso frío que se moja por fuera."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Vaso frío",
+          "enunciado": "¿De dónde salen las gotas fuera del vaso con hielo?",
+          "pasos": [
+            "No atraviesan el vidrio.",
+            "El vapor de agua del aire se enfría al tocarlo y **condensa**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Creer que la nube blanca sobre la tetera es vapor. El vapor es **invisible**; lo blanco son gotitas condensadas."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Directos",
+      "subtituloIndice": "Sublimación y deposición",
+      "textoVoz": "Algunas sustancias saltan el estado líquido.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Sin pasar por líquido"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En la **sublimación** un sólido pasa directo a gas absorbiendo calor. En la **deposición**, un gas pasa directo a sólido liberando calor."
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "El **hielo seco** (dióxido de carbono sólido) sublima a temperatura ambiente.",
+            "La **naftalina** se achica con el tiempo porque sublima.",
+            "La **escarcha** se forma cuando vapor de agua se deposita sobre superficies muy frías.",
+            "En la cordillera, parte de la nieve sublima con aire seco y sol."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Congelador",
+          "enunciado": "Aparece escarcha en las paredes del congelador.",
+          "pasos": [
+            "Vapor del aire toca una superficie muy fría.",
+            "Pasa directo a hielo: **deposición**."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué el hielo seco no deja charco?",
+          "respuesta": "Porque pasa directamente de sólido a gas."
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Experimentar",
+      "subtituloIndice": "Demostrar con evidencia",
+      "textoVoz": "Un experimento muestra el cambio, sus condiciones y que la sustancia se conserva.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Fundir y volver a solidificar"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 7.2 · Con cubos de hielo",
+            "pie": "Con ayuda de un adulto si usas calor.",
+            "pasos": [
+              {
+                "etiqueta": "Medir",
+                "expresion": "masa",
+                "detalle": "vaso cerrado con hielo"
+              },
+              {
+                "etiqueta": "Esperar",
+                "expresion": "calor ambiente",
+                "detalle": "se funde"
+              },
+              {
+                "etiqueta": "Medir",
+                "expresion": "masa",
+                "detalle": "igual que antes"
+              },
+              {
+                "etiqueta": "Enfriar",
+                "expresion": "congelador",
+                "detalle": "solidifica"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Conservación",
+          "enunciado": "El vaso cerrado con hielo marca 250 g. ¿Cuánto marcará fundido?",
+          "pasos": [
+            "No entra ni sale materia.",
+            "Marcará **250 g**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Evaporación",
+          "enunciado": "Dos platos con 100 mL: uno al sol, otro a la sombra.",
+          "pasos": [
+            "Solo cambia la exposición al sol.",
+            "Al sol se evapora **más rápido**."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Registro",
+          "parrafos": [
+            "Anota hora, temperatura, observaciones y conclusión. No acerques la cara a recipientes calientes."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Curvas",
+      "subtituloIndice": "Calentar y enfriar agua",
+      "textoVoz": "Mientras cambia de estado, la temperatura se mantiene constante.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Curva de calentamiento"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Minuto",
+            "Temperatura",
+            "Estado"
+          ],
+          "filas": [
+            [
+              "0",
+              "-10 °C",
+              "sólido"
+            ],
+            [
+              "2",
+              "0 °C",
+              "sólido que empieza a fundir"
+            ],
+            [
+              "5",
+              "0 °C",
+              "sólido y líquido"
+            ],
+            [
+              "8",
+              "40 °C",
+              "líquido"
+            ],
+            [
+              "12",
+              "100 °C",
+              "comienza a hervir"
+            ],
+            [
+              "16",
+              "100 °C",
+              "líquido y gas"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En los tramos planos el calor se usa en **cambiar de estado**, no en subir la temperatura. Al enfriar, la curva baja y también tiene mesetas."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 7 · Leer la tabla",
+          "enunciado": "¿Qué ocurre entre los minutos 2 y 5?",
+          "pasos": [
+            "La temperatura sigue en 0 °C.",
+            "Está ocurriendo la **fusión**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 8 · Calcular",
+          "enunciado": "¿Cuánto subió la temperatura del minuto 0 al 2?",
+          "pasos": [
+            "Parte en -10 °C y llega a 0 °C.",
+            "De -10 a 0 °C: **10 grados**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Altura",
+          "parrafos": [
+            "En lugares altos el agua hierve a menos de 100 °C porque la presión del aire es menor."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Practica",
+      "subtituloIndice": "Ejercicios con respuestas",
+      "textoVoz": "Identifica y explica.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ponte a prueba"
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Nombra el cambio: mantequilla en sartén caliente.",
+          "respuesta": "Fusión."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Nombra el cambio: gotas en la ventana en una mañana fría, dentro de la casa.",
+          "respuesta": "Condensación."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Qué cambios liberan calor?",
+          "respuesta": "Solidificación, condensación y deposición."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Un material funde a 60 °C. ¿Cómo está a 25 °C y a 80 °C?",
+          "respuesta": "A 25 °C sólido; a 80 °C líquido, si aún no hierve."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué la temperatura no sube mientras hierve el agua?",
+          "respuesta": "Porque la energía que recibe se usa para pasar de líquido a gas."
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia para el OA 13. Referencias de alcance: Mineduc, libro escolar de Ciencias Naturales de 6.º año; Santillana, Casa del Saber Ciencias Naturales 6.º, Tomo II."
+        }
+      ]
+    }
+  ]
+}

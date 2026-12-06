@@ -1,0 +1,490 @@
+{
+  "id": "cie-6b-oa5",
+  "oaId": "cie-6b-oa5",
+  "curso": "6.º Básico",
+  "asignatura": "Ciencias Naturales",
+  "capituloEtiqueta": "Capítulo 3 · La pubertad: cambios en mujeres y hombres",
+  "fuenteMineduc": "Currículum Mineduc, Ciencias Naturales 6.º Básico, OA 5. Referencias: Texto del estudiante y Casa del Saber Santillana.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Crecer y cambiar",
+      "subtituloIndice": "De qué trata y qué necesitas",
+      "textoVoz": "Vas a estudiar los cambios de la pubertad con lenguaje científico y respeto.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "3",
+          "etiquetaUnidad": "Ciencias de la vida · OA 5",
+          "titulo": "La pubertad: cambios en mujeres y hombres"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Crecer trae cambios en el cuerpo, en las emociones y en la forma de relacionarse. Todas las personas los viven a su propio ritmo."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Reconocer etapas de la vida.",
+            "Saber que el cuerpo se organiza en sistemas.",
+            "Hablar del cuerpo con respeto."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Describir y comparar cambios de la pubertad.",
+            "Distinguir caracteres sexuales primarios y secundarios.",
+            "Reconocer la pubertad como etapa del desarrollo."
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 3.1 · Etapas del desarrollo",
+            "pie": "La pubertad inicia la adolescencia.",
+            "pasos": [
+              {
+                "etiqueta": "Antes de nacer",
+                "expresion": "prenatal",
+                "detalle": "se forma el cuerpo"
+              },
+              {
+                "etiqueta": "Infancia",
+                "expresion": "niñez",
+                "detalle": "crecer y aprender"
+              },
+              {
+                "etiqueta": "Transición",
+                "expresion": "adolescencia",
+                "detalle": "inicia con la pubertad"
+              },
+              {
+                "etiqueta": "Madurez",
+                "expresion": "adultez",
+                "detalle": "autonomía"
+              },
+              {
+                "etiqueta": "Después",
+                "expresion": "vejez",
+                "detalle": "experiencia"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "La **pubertad** es el período en que el cuerpo madura y adquiere la capacidad biológica de reproducirse. Esa capacidad **no** significa estar listo para tener hijos."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Inicio",
+      "subtituloIndice": "Cuándo comienza y qué la provoca",
+      "textoVoz": "La pubertad comienza a edades distintas y la dirigen las hormonas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Hormonas: mensajeras del cuerpo"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Señales desde el cerebro, en especial desde la glándula **hipófisis**, activan los **ovarios** o los **testículos**. Estos producen **hormonas sexuales**, que desencadenan los cambios."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Aspecto",
+            "Mujeres",
+            "Hombres"
+          ],
+          "filas": [
+            [
+              "Órganos que se activan",
+              "ovarios",
+              "testículos"
+            ],
+            [
+              "Hormonas principales",
+              "estrógenos y progesterona",
+              "testosterona"
+            ],
+            [
+              "Inicio habitual",
+              "entre los 8 y 13 años",
+              "entre los 9 y 14 años"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Las edades son aproximadas. Comenzar antes o después que un compañero suele ser **normal**. Si hay dudas, conviene conversar con un adulto de confianza o un profesional de salud."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Distintos ritmos",
+          "enunciado": "Dos amigos de 11 años: uno creció 8 cm este año y otro 2 cm.",
+          "pasos": [
+            "Ambos pueden estar sanos.",
+            "La edad de inicio y la velocidad **varían** entre personas."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Caracteres",
+      "subtituloIndice": "Primarios y secundarios",
+      "textoVoz": "Los caracteres primarios están desde antes de nacer; los secundarios aparecen en la pubertad.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Dos tipos de caracteres sexuales"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los **caracteres sexuales primarios** son los órganos reproductores, que se forman durante la gestación. Los **secundarios** son rasgos que aparecen en la pubertad y no participan directamente en formar un nuevo ser."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Cambio",
+            "Mujeres",
+            "Hombres"
+          ],
+          "filas": [
+            [
+              "Estatura",
+              "aumenta",
+              "aumenta"
+            ],
+            [
+              "Vello en axilas y pubis",
+              "aparece",
+              "aparece"
+            ],
+            [
+              "Vello en la cara",
+              "escaso",
+              "crece barba y bigote"
+            ],
+            [
+              "Mamas",
+              "se desarrollan",
+              "no se desarrollan en general"
+            ],
+            [
+              "Caderas u hombros",
+              "caderas se ensanchan",
+              "hombros se ensanchan"
+            ],
+            [
+              "Voz",
+              "cambia poco",
+              "se hace más grave"
+            ],
+            [
+              "Piel",
+              "más grasa y acné",
+              "más grasa y acné"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Clasificar",
+          "enunciado": "¿Los ovarios son un carácter primario o secundario?",
+          "pasos": [
+            "Se forman antes del nacimiento.",
+            "Son un carácter **primario**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Creer que el acné o el sudor son de un solo sexo. Aparecen en **ambos**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Sistemas",
+      "subtituloIndice": "Madurez de los sistemas reproductores",
+      "textoVoz": "En la pubertad los sistemas reproductores comienzan a funcionar.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Sistema femenino"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Estructura",
+            "Función"
+          ],
+          "filas": [
+            [
+              "Ovarios",
+              "maduran ovocitos y producen hormonas"
+            ],
+            [
+              "Oviductos",
+              "conducen el ovocito; ahí puede ocurrir la fecundación"
+            ],
+            [
+              "Útero",
+              "aloja al embrión si hay embarazo"
+            ],
+            [
+              "Vagina",
+              "comunica el útero con el exterior"
+            ]
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Sistema masculino"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Estructura",
+            "Función"
+          ],
+          "filas": [
+            [
+              "Testículos",
+              "producen espermatozoides y testosterona"
+            ],
+            [
+              "Conductos deferentes",
+              "transportan espermatozoides"
+            ],
+            [
+              "Glándulas como la próstata",
+              "aportan líquido del semen"
+            ],
+            [
+              "Uretra y pene",
+              "permiten la salida al exterior"
+            ]
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Cómo se llaman las células sexuales de cada sexo?",
+          "respuesta": "Ovocitos en la mujer y espermatozoides en el hombre. Ambas son gametos."
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Menstruación",
+      "subtituloIndice": "El ciclo menstrual y la primera eyaculación",
+      "textoVoz": "La menstruación y la producción de espermatozoides indican madurez biológica.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ciclo menstrual"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Aproximadamente una vez al mes un ovario libera un ovocito (**ovulación**) y el útero engrosa su capa interna. Si no hay fecundación, esa capa se desprende y sale como **menstruación**. La primera se llama **menarquia**."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 3.2 · Ciclo de unos 28 días",
+            "pie": "La duración varía entre personas.",
+            "pasos": [
+              {
+                "etiqueta": "Días 1 a 5",
+                "expresion": "menstruación",
+                "detalle": "se desprende la capa"
+              },
+              {
+                "etiqueta": "Después",
+                "expresion": "se reconstruye",
+                "detalle": "la capa engrosa"
+              },
+              {
+                "etiqueta": "Cerca del día 14",
+                "expresion": "ovulación",
+                "detalle": "sale un ovocito"
+              },
+              {
+                "etiqueta": "Hasta el 28",
+                "expresion": "sin fecundación",
+                "detalle": "vuelve a empezar"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "En los hombres"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los testículos producen espermatozoides de manera continua desde la pubertad. Pueden ocurrir erecciones y **poluciones nocturnas**, que son normales."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Calcular una fecha",
+          "enunciado": "Un ciclo de 28 días empieza el 3 de marzo. ¿Cuándo se espera el siguiente?",
+          "pasos": [
+            "3 + 28 = 31.",
+            "El **31 de marzo**, de forma aproximada."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Emociones",
+      "subtituloIndice": "Cambios psicológicos y sociales",
+      "textoVoz": "También cambian los intereses, las emociones y las relaciones.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Construir identidad"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Aparecen gustos y opiniones propias.",
+            "Los amigos y los grupos ganan importancia.",
+            "Las emociones pueden cambiar rápido.",
+            "Aumenta el interés por la privacidad y la autonomía.",
+            "Pueden surgir atracción e interés afectivo."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La **sexualidad** abarca cuerpo, afectos, valores, respeto y relaciones. Acompaña toda la vida."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Una situación",
+          "enunciado": "Una niña quiere más tiempo a solas y discute más en casa.",
+          "pasos": [
+            "Puede relacionarse con la búsqueda de autonomía.",
+            "Ayuda conversar, escuchar y acordar normas."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Respeto y autocuidado",
+          "parrafos": [
+            "Tu cuerpo es tuyo. Nadie debe burlarse de tus cambios ni tocarte sin tu consentimiento. Si algo te incomoda, **cuéntalo** a un adulto de confianza."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Comparar",
+      "subtituloIndice": "Semejanzas y diferencias",
+      "textoVoz": "Comparar ayuda a ver qué es común y qué es propio de cada sexo.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Un cuadro comparativo"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 3.3 · Semejanzas y diferencias",
+            "pie": "Muchos cambios son compartidos.",
+            "nodos": [
+              {
+                "titulo": "Comunes",
+                "detalle": "estatura, vello, sudor, acné"
+              },
+              {
+                "titulo": "Mujeres",
+                "detalle": "mamas, caderas, menstruación"
+              },
+              {
+                "titulo": "Hombres",
+                "detalle": "voz grave, barba, espermatozoides"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Interpretar datos",
+          "enunciado": "Estatura de Ana: 140 cm a los 10 y 154 cm a los 12.",
+          "pasos": [
+            "Creció 154 - 140 = 14 cm.",
+            "En promedio **7 cm por año**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Mito o hecho",
+          "enunciado": "«Con la primera menstruación ya se es adulta».",
+          "pasos": [
+            "Hay madurez biológica inicial.",
+            "Falta madurez física completa, psicológica y social: es un **mito**."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué la pubertad es una etapa y no un día?",
+          "respuesta": "Porque los cambios ocurren de manera gradual durante varios años."
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Practica",
+      "subtituloIndice": "Ejercicios con respuestas",
+      "textoVoz": "Responde con tus palabras y compara.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ponte a prueba"
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Menciona tres cambios físicos comunes a ambos sexos.",
+          "respuesta": "Aumento de estatura, vello en axilas y pubis, más sudor, acné."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Qué diferencia un carácter primario de uno secundario?",
+          "respuesta": "El primario son los órganos reproductores presentes desde la gestación; el secundario aparece en la pubertad."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Dónde se producen los espermatozoides y los ovocitos maduran?",
+          "respuesta": "Espermatozoides en los testículos; los ovocitos maduran en los ovarios."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Un ciclo de 30 días comienza el 1 de abril. ¿Cuándo iniciaría el siguiente?",
+          "respuesta": "El 1 de mayo, aproximadamente, porque abril tiene 30 días."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Un compañero se burla de la voz de otro. ¿Qué harías?",
+          "respuesta": "Pedir respeto, explicar que es un cambio normal y avisar a un adulto si continúa."
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia para el OA 5. Referencias de alcance: Mineduc, libro escolar de Ciencias Naturales de 6.º año; Santillana, Casa del Saber Ciencias Naturales 6.º, Tomo I."
+        }
+      ]
+    }
+  ]
+}
