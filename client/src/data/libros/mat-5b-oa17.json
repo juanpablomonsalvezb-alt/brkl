@@ -1,0 +1,520 @@
+{
+  "id": "mat-5b-oa17",
+  "oaId": "mat-5b-oa17",
+  "curso": "5.º Básico",
+  "asignatura": "Matemática",
+  "capituloEtiqueta": "Capítulo 13 · Paralelas y perpendiculares",
+  "fuenteMineduc": "Currículum Mineduc, Matemática 5.º Básico, OA 17. Referencias: Texto del estudiante y Casa del Saber Santillana.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Rectas y cuerpos",
+      "subtituloIndice": "De qué trata y qué palabras necesitas",
+      "textoVoz": "En esta guía vas a mirar líneas, figuras y cuerpos. Descubrirás cuándo dos rectas son paralelas y cuándo son perpendiculares.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "13",
+          "etiquetaUnidad": "Geometría · OA 17",
+          "titulo": "Paralelas y perpendiculares en figuras 2D y 3D"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Los bordes de una ventana, las líneas de una cancha y las esquinas de una caja siguen reglas geométricas que puedes reconocer."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Reconocer líneas rectas, cuadrados y rectángulos.",
+            "Identificar un ángulo recto de 90°.",
+            "Nombrar el cubo y otros cuerpos."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Reconocer rectas paralelas y perpendiculares.",
+            "Identificar lados con esas relaciones en figuras.",
+            "Distinguir en un cuerpo cuáles caras y aristas son paralelas o perpendiculares."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Una **recta** no tiene comienzo ni fin. Un **segmento** es un trozo de recta con dos extremos. Los lados de las figuras son segmentos."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 13.1 · Tres formas de relacionarse",
+            "pie": "Dos rectas dibujadas en la misma hoja.",
+            "nodos": [
+              {
+                "titulo": "Paralelas",
+                "detalle": "Nunca se cortan"
+              },
+              {
+                "titulo": "Perpendiculares",
+                "detalle": "Se cortan formando 90°"
+              },
+              {
+                "titulo": "Oblicuas",
+                "detalle": "Se cortan sin formar 90°"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "Para decidir la relación pregunta dos cosas: **¿se cortan?** y, si se cortan, **¿forman un ángulo recto?**"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Perpendiculares",
+      "subtituloIndice": "Rectas que forman ángulos rectos",
+      "textoVoz": "Dos rectas son perpendiculares cuando se cruzan formando ángulos de noventa grados. Puedes comprobarlo con una escuadra.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Rectas perpendiculares"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Dos rectas son **perpendiculares** cuando al cortarse forman un **ángulo recto**, es decir, de 90°. Se escribe **A ⊥ B** y se lee «A es perpendicular a B»."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Al cruzarse se forman cuatro ángulos. Si uno mide 90°, los otros tres también miden 90°, porque dos ángulos vecinos sobre una recta suman 180°."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 13.2 · Comprobar con escuadra",
+            "pie": "La escuadra trae un ángulo recto listo para comparar.",
+            "pasos": [
+              {
+                "etiqueta": "Ubica",
+                "expresion": "esquina en el cruce",
+                "detalle": "punto donde se cortan"
+              },
+              {
+                "etiqueta": "Alinea",
+                "expresion": "un borde en una recta",
+                "detalle": "sin moverlo"
+              },
+              {
+                "etiqueta": "Revisa",
+                "expresion": "¿la otra sigue el borde?",
+                "detalle": "si sí, son perpendiculares"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Con transportador",
+          "enunciado": "Dos rectas se cortan y un ángulo mide 90°. ¿Cuánto miden los otros?",
+          "pasos": [
+            "El ángulo vecino mide 180° - 90° = **90°**.",
+            "Los dos restantes se calculan igual: **90° cada uno**.",
+            "Las rectas son perpendiculares."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Parece, pero no",
+          "enunciado": "Dos rectas se cortan y un ángulo mide 85°. ¿Son perpendiculares?",
+          "pasos": [
+            "El ángulo vecino mide 180° - 85° = 95°.",
+            "Ninguno mide 90°.",
+            "**No** son perpendiculares: son oblicuas."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Decidir **a simple vista**. Una diferencia de pocos grados casi no se nota: comprueba con escuadra o transportador."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Paralelas",
+      "subtituloIndice": "Rectas que mantienen la misma distancia",
+      "textoVoz": "Las rectas paralelas van siempre a la misma distancia. Por mucho que se prolonguen, no llegan a tocarse.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Rectas paralelas"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Dos rectas de un mismo plano son **paralelas** cuando nunca se cortan. La distancia entre ellas es **la misma en todos sus puntos**. Se escribe **A // B**."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Una forma de comprobarlo: traza una tercera recta que forme 90° con la primera. Si también forma 90° con la segunda, las dos primeras son paralelas."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Medir en dos lugares",
+          "enunciado": "Entre las rectas A y B se mide en perpendicular: 3 cm a la izquierda y 3 cm a la derecha. ¿Qué se concluye?",
+          "pasos": [
+            "Las dos distancias son iguales: 3 cm = 3 cm.",
+            "La separación se mantiene.",
+            "**A // B**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Se van acercando",
+          "enunciado": "Las distancias medidas son 4 cm y 3 cm. ¿Son paralelas?",
+          "pasos": [
+            "La separación disminuye.",
+            "Si se prolongan hacia ese lado, llegarán a cortarse.",
+            "**No** son paralelas."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Dos segmentos cortos no se tocan. ¿Eso basta para decir que son paralelos?",
+          "respuesta": "No. Hay que **imaginar su prolongación**. Si las rectas que los contienen se cortan más adelante, no son paralelos."
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Dibujar rectas",
+      "subtituloIndice": "Construcciones con regla y escuadra",
+      "textoVoz": "Con una regla y una escuadra puedes dibujar rectas perpendiculares y paralelas con precisión.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Trazar una perpendicular por un punto"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Dibuja una recta A y marca el punto P por donde debe pasar la nueva.",
+            "Apoya un lado del ángulo recto de la escuadra sobre A.",
+            "Desliza la escuadra hasta que el otro lado toque P.",
+            "Traza la recta y marca el ángulo recto con un cuadradito."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Trazar una paralela"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Apoya la escuadra con un lado sobre la recta A.",
+            "Pon la regla contra el otro lado del ángulo recto y sujétala firme.",
+            "Desliza la escuadra a lo largo de la regla.",
+            "Traza la recta B por el borde que antes coincidía con A."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Atajo en cuadrícula",
+          "parrafos": [
+            "Las líneas horizontales de un cuaderno son paralelas entre sí. Una horizontal y una vertical son perpendiculares."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Dos perpendiculares a la misma recta",
+          "enunciado": "Las rectas B y C son perpendiculares a A. ¿Cómo son B y C entre sí?",
+          "pasos": [
+            "Ambas forman 90° con A.",
+            "Tienen la misma inclinación y no se cortan.",
+            "**B // C**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Figuras 2D",
+      "subtituloIndice": "Lados paralelos y perpendiculares",
+      "textoVoz": "En una figura, los lados pueden ser paralelos o perpendiculares. Se revisa de a un par de lados.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Revisar los lados de una figura"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En una figura ABCD los lados son AB, BC, CD y DA. Los lados **vecinos** comparten un vértice: pueden ser perpendiculares. Los lados **opuestos** no se tocan: pueden ser paralelos."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Figura",
+            "Pares de lados paralelos",
+            "Pares de lados perpendiculares"
+          ],
+          "filas": [
+            [
+              "Cuadrado",
+              "2",
+              "4"
+            ],
+            [
+              "Rectángulo",
+              "2",
+              "4"
+            ],
+            [
+              "Rombo sin ángulos rectos",
+              "2",
+              "0"
+            ],
+            [
+              "Romboide",
+              "2",
+              "0"
+            ],
+            [
+              "Trapecio rectángulo",
+              "1",
+              "2"
+            ],
+            [
+              "Triángulo rectángulo",
+              "0",
+              "1"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Rectángulo ABCD",
+          "enunciado": "Nombra sus lados paralelos y perpendiculares.",
+          "pasos": [
+            "Paralelos: **AB // CD** y **BC // DA**.",
+            "Perpendiculares: AB ⊥ BC, BC ⊥ CD, CD ⊥ DA y DA ⊥ AB.",
+            "Hay 2 pares paralelos y 4 perpendiculares."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 7 · Triángulo rectángulo",
+          "enunciado": "El ángulo en B mide 90°. ¿Qué lados son perpendiculares?",
+          "pasos": [
+            "Los lados que forman el ángulo en B son AB y BC.",
+            "**AB ⊥ BC**.",
+            "Ningún par es paralelo: los tres lados se cortan."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Cuadriláteros",
+      "subtituloIndice": "Clasificar según sus lados paralelos",
+      "textoVoz": "Los cuadriláteros se pueden ordenar según cuántos pares de lados paralelos tienen.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Contar pares paralelos"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 13.3 · Familias de cuadriláteros",
+            "pie": "Se clasifican por sus pares de lados paralelos.",
+            "nodos": [
+              {
+                "titulo": "Paralelogramos",
+                "detalle": "2 pares: cuadrado, rectángulo, rombo, romboide"
+              },
+              {
+                "titulo": "Trapecios",
+                "detalle": "1 par de lados paralelos"
+              },
+              {
+                "titulo": "Trapezoides",
+                "detalle": "Ningún par paralelo"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En un **paralelogramo** los lados opuestos son paralelos y además miden lo mismo."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 8 · Clasificar",
+          "enunciado": "Un cuadrilátero tiene solo AB // CD. ¿Qué es?",
+          "pasos": [
+            "Tiene exactamente un par paralelo.",
+            "Es un **trapecio**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 9 · Deducir una medida",
+          "enunciado": "En un paralelogramo, AB mide 7 cm y BC mide 4 cm. ¿Cuánto miden CD y DA?",
+          "pasos": [
+            "CD es opuesto a AB: **7 cm**.",
+            "DA es opuesto a BC: **4 cm**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Creer que **paralelo** significa horizontal. Dos lados inclinados también son paralelos si mantienen la misma distancia."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Cuerpos 3D",
+      "subtituloIndice": "Caras paralelas y perpendiculares",
+      "textoVoz": "En una caja hay caras que están enfrentadas y caras que se juntan formando una esquina recta.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Caras, aristas y vértices"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En un cuerpo, las **caras** son las superficies planas, las **aristas** son los segmentos donde se juntan dos caras y los **vértices** son los puntos donde se juntan aristas."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Cuerpo",
+            "Caras",
+            "Aristas",
+            "Vértices"
+          ],
+          "filas": [
+            [
+              "Cubo",
+              "6",
+              "12",
+              "8"
+            ],
+            [
+              "Paralelepípedo",
+              "6",
+              "12",
+              "8"
+            ],
+            [
+              "Prisma triangular",
+              "5",
+              "9",
+              "6"
+            ],
+            [
+              "Pirámide de base cuadrada",
+              "5",
+              "8",
+              "5"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Dos caras son **paralelas** si nunca se juntan aunque se extiendan, como el piso y el techo. Dos caras son **perpendiculares** si se juntan formando un ángulo recto, como el piso y una pared."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 10 · Caras de una caja",
+          "enunciado": "En una caja rectangular, ¿cómo se relaciona la cara de arriba con las demás?",
+          "pasos": [
+            "La cara de abajo no la toca: es **paralela**.",
+            "Las 4 caras laterales la tocan formando 90°: son **perpendiculares**.",
+            "En total hay **3 pares** de caras paralelas."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Una pirámide de base cuadrada tiene caras paralelas?",
+          "respuesta": "No. La base toca a las 4 caras triangulares, y los triángulos se juntan en la punta. No hay dos caras enfrentadas sin tocarse."
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Aristas",
+      "subtituloIndice": "Aristas paralelas, perpendiculares y cruzadas",
+      "textoVoz": "Las aristas de una caja también pueden ser paralelas o perpendiculares. Algunas no hacen ninguna de las dos cosas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Mirar las aristas de una caja"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 13.4 · Desde una arista del cubo",
+            "pie": "Cada cubo tiene 12 aristas. Se elige una y se comparan las otras 11.",
+            "nodos": [
+              {
+                "titulo": "Paralelas",
+                "detalle": "3 aristas en la misma dirección"
+              },
+              {
+                "titulo": "Perpendiculares",
+                "detalle": "4 aristas que la tocan en 90°"
+              },
+              {
+                "titulo": "Se cruzan",
+                "detalle": "4 aristas que no la tocan ni siguen su dirección"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Cuando dos aristas no se tocan y apuntan en direcciones distintas, no están en un mismo plano. No son paralelas: se dice que **se cruzan**."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 11 · Contar aristas paralelas",
+          "enunciado": "Una caja mide 8 cm de largo. ¿Cuántas aristas miden 8 cm en esa dirección?",
+          "pasos": [
+            "En un paralelepípedo las aristas van en grupos de 4 paralelas.",
+            "Hay **4 aristas** de largo; desde una, hay 3 paralelas."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 12 · Alambre para una caja",
+          "enunciado": "Se arma el esqueleto de un cubo con aristas de 5 cm. ¿Cuánto alambre se usa?",
+          "pasos": [
+            "Un cubo tiene 12 aristas.",
+            "12 · 5 = **60 cm**."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Para recordar",
+          "parrafos": [
+            "**Paralelo**: misma dirección, sin cortarse. **Perpendicular**: se cortan en 90°. Comprueba siempre con un instrumento o razonando con las propiedades."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia para el OA 17. Referencias de alcance: Mineduc, texto del estudiante 5.º Básico, Tomo 2 capítulo 10; Santillana, Casa del Saber Matemática 5.º."
+        }
+      ]
+    }
+  ]
+}
