@@ -100,6 +100,12 @@ const CLAVES_DETALLADAS: Record<string, ClaveEjercicioServidor> = {
   "mat-5b-oa15-c1": { correcta: "c", explicacion: "150 - 85 = 65." },
   "mat-5b-oa15-c2": { correcta: "a", explicacion: "Lo que tenía más 450 es 1.200." },
   "mat-5b-oa15-c3": { correcta: "b", explicacion: "x > 8, el primero es 9." },
+  "len-5b-oa7-d1": { correcta: "b", explicacion: "La hora se puede verificar." },
+  "len-5b-oa7-p1": { correcta: "a", explicacion: "Una marca elogia lo que vende." },
+  "len-5b-oa7-p2": { correcta: "c", explicacion: "Sin origen no se pueden comprobar los datos." },
+  "len-5b-oa7-c1": { correcta: "b", explicacion: "Falta la voz del otro grupo." },
+  "len-5b-oa7-c2": { correcta: "a", explicacion: "La confianza depende de las pruebas." },
+  "len-5b-oa7-c3": { correcta: "c", explicacion: "Da un juicio con razones del texto." },
 
   // Inglés OA 1
   "ing1-d1": { correcta: "a", explicacion: "Para caminar en inglés siempre se usa la expresión fija «on foot»." },

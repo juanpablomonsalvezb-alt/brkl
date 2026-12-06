@@ -1419,12 +1419,13 @@
         },
         {
           "oaCodigo": "OA 7",
+          "oaId": "len-5b-oa7",
           "semestre": "S2",
           "unidad": "Módulo 3",
           "semanas": "Sem. 16–20",
           "titulo": "Evaluación crítica de información en diversos textos y fuentes",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 14",
