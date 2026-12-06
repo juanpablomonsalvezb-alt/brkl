@@ -1,0 +1,431 @@
+{
+  "id": "mat-6b-oa24",
+  "oaId": "mat-6b-oa24",
+  "curso": "6.º Básico",
+  "asignatura": "Matemática",
+  "capituloEtiqueta": "Capítulo 11 · Gráficos",
+  "fuenteMineduc": "Currículum Mineduc, Matemática 6.º Básico, OA 24. Referencias: Texto del estudiante Mineduc y Casa del Saber Santillana 6.º.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Punto de partida",
+      "subtituloIndice": "De qué trata y qué necesitas",
+      "textoVoz": "En esta guía aprenderás a leer gráficos y concluir.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "11",
+          "etiquetaUnidad": "Datos y azar · OA 24",
+          "titulo": "Gráficos de barra doble y circulares"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Una encuesta puede mostrar de un vistazo qué prefieren dos cursos, si el gráfico está bien leído."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Leer tablas y gráficos de barras.",
+            "Calcular porcentajes."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Interpretar gráficos de barra doble.",
+            "Interpretar gráficos circulares.",
+            "Comunicar conclusiones respaldadas."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un gráfico resume datos. Para leerlo hay que revisar **título, ejes, escala y leyenda**."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 11.1 · Dos gráficos",
+            "pie": "Cada uno responde preguntas distintas.",
+            "nodos": [
+              {
+                "titulo": "Barra doble",
+                "detalle": "Compara dos grupos por categoría"
+              },
+              {
+                "titulo": "Circular",
+                "detalle": "Muestra partes de un total"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "Una conclusión vale solo si se apoya en **los datos del gráfico**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Barra doble",
+      "subtituloIndice": "Dos series juntas",
+      "textoVoz": "En cada categoría aparecen dos barras de colores distintos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Un ejemplo en tabla"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Deporte preferido en dos cursos. En el gráfico, cada curso tiene su **color** según la leyenda."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Deporte",
+            "6° A",
+            "6° B"
+          ],
+          "filas": [
+            [
+              "Fútbol",
+              "12",
+              "14"
+            ],
+            [
+              "Vóleibol",
+              "9",
+              "8"
+            ],
+            [
+              "Básquetbol",
+              "15",
+              "16"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Comparar",
+          "enunciado": "¿En qué deporte hay mayor diferencia entre cursos?",
+          "pasos": [
+            "Fútbol: 2. Vóleibol: 1. Básquetbol: 1.",
+            "**Fútbol**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Totales",
+          "enunciado": "¿Cuántos estudiantes hay en cada curso?",
+          "pasos": [
+            "6° A: 12 + 9 + 15 = 36.",
+            "6° B: 14 + 8 + 16 = 38."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Leer la escala",
+      "subtituloIndice": "Cuidado con los ejes",
+      "textoVoz": "La escala determina cuánto vale cada marca.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Revisar antes de concluir"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Mira desde qué número parte el eje vertical.",
+            "Calcula cuánto avanza cada marca.",
+            "Identifica el color de cada serie en la leyenda."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Escala",
+          "enunciado": "Entre 0 y 20 hay 4 espacios iguales. ¿Cuánto vale cada uno?",
+          "pasos": [
+            "20 : 4 = 5.",
+            "Cada espacio vale **5**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Un eje que no parte en cero **exagera** las diferencias."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Gráfico circular",
+      "subtituloIndice": "Partes de un todo",
+      "textoVoz": "El círculo completo es el cien por ciento.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Sectores"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Cada **sector** representa una categoría, y su tamaño es proporcional a su porcentaje. Todos suman **100 %**."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "barras_comparacion",
+            "rotulo": "Figura 11.2 · Transporte al colegio",
+            "pie": "Cada casilla vale 5 %. El mismo dato podría dibujarse en un círculo.",
+            "totalPartes": 20,
+            "barras": [
+              {
+                "etiqueta": "Caminando",
+                "pintadas": 8,
+                "color": "naranja"
+              },
+              {
+                "etiqueta": "Bus",
+                "pintadas": 5,
+                "color": "primario"
+              },
+              {
+                "etiqueta": "Auto",
+                "pintadas": 4,
+                "color": "primario"
+              },
+              {
+                "etiqueta": "Bici",
+                "pintadas": 3,
+                "color": "primario"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Transporte",
+            "Porcentaje"
+          ],
+          "filas": [
+            [
+              "Caminando",
+              "40 %"
+            ],
+            [
+              "Bus",
+              "25 %"
+            ],
+            [
+              "Auto",
+              "20 %"
+            ],
+            [
+              "Bicicleta",
+              "15 %"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "De porcentaje a cantidad",
+      "subtituloIndice": "Calcular personas",
+      "textoVoz": "El porcentaje se transforma en cantidad si conoces el total.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Con el total"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Bus",
+          "enunciado": "La encuesta anterior tuvo 240 personas. ¿Cuántas viajan en bus?",
+          "pasos": [
+            "25 % de 240.",
+            "**60 personas**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Caminando",
+          "enunciado": "¿Cuántas caminan?",
+          "pasos": [
+            "Caminando es 40 % del total.",
+            "40 % de 240 = **96**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Leer 40 % como 40 personas cuando el total no es 100."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Construir",
+      "subtituloIndice": "Del dato al sector",
+      "textoVoz": "Cada porcentaje corresponde a una parte de los 360 grados.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ángulo de un sector"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 11.3 · 18 de 60",
+            "pie": "De la cantidad al ángulo del sector.",
+            "pasos": [
+              {
+                "etiqueta": "Parte",
+                "expresion": "18 de 60",
+                "detalle": "dato"
+              },
+              {
+                "etiqueta": "Porcentaje",
+                "expresion": "30 %",
+                "detalle": "parte sobre total"
+              },
+              {
+                "etiqueta": "Ángulo",
+                "expresion": "108°",
+                "detalle": "30 % de 360"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Cuarto de círculo",
+          "enunciado": "¿Qué ángulo corresponde a 25 %?",
+          "pasos": [
+            "25 % de 360.",
+            "**90°**."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Porcentaje",
+            "Ángulo"
+          ],
+          "filas": [
+            [
+              "10 %",
+              "36°"
+            ],
+            [
+              "25 %",
+              "90°"
+            ],
+            [
+              "50 %",
+              "180°"
+            ],
+            [
+              "100 %",
+              "360°"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Concluir",
+      "subtituloIndice": "Comunicar con datos",
+      "textoVoz": "Una buena conclusión dice qué muestra el gráfico y no más.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Qué se puede afirmar"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 7 · Conclusión válida",
+          "enunciado": "Con la tabla de deportes: básquetbol es el más elegido.",
+          "pasos": [
+            "6° A: 15; 6° B: 16.",
+            "Es mayor que los demás en ambos cursos: **válida**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 8 · Conclusión no válida",
+          "enunciado": "«A todos los niños de Chile les gusta más el básquetbol».",
+          "pasos": [
+            "Solo se encuestaron dos cursos.",
+            "**No** se puede generalizar."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Fórmula útil",
+          "parrafos": [
+            "Según el gráfico, ... porque ... (cita el dato)."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Síntesis",
+      "subtituloIndice": "Lo esencial del capítulo",
+      "textoVoz": "Repasa lectura y conclusiones.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Para recordar"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Gráfico",
+            "Sirve para"
+          ],
+          "filas": [
+            [
+              "Barra doble",
+              "Comparar dos grupos"
+            ],
+            [
+              "Circular",
+              "Ver partes de un total"
+            ],
+            [
+              "Antes de leer",
+              "Título, ejes, escala, leyenda"
+            ],
+            [
+              "Concluir",
+              "Citar datos y no exagerar"
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Meta",
+          "parrafos": [
+            "Pregunta siempre **quiénes** respondieron y **cuántos** fueron."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia para el OA 24. Referencias de alcance: Mineduc, texto de Matemática 6.º Básico; Santillana, Casa del Saber Matemática 6.º."
+        }
+      ]
+    }
+  ]
+}

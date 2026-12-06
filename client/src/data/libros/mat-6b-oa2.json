@@ -1,0 +1,411 @@
+{
+  "id": "mat-6b-oa2",
+  "oaId": "mat-6b-oa2",
+  "curso": "6.º Básico",
+  "asignatura": "Matemática",
+  "capituloEtiqueta": "Capítulo 1 · Operaciones en problemas",
+  "fuenteMineduc": "Currículum Mineduc, Matemática 6.º Básico, OA 2. Referencias: Texto del estudiante Mineduc y Casa del Saber Santillana 6.º.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Punto de partida",
+      "subtituloIndice": "De qué trata y qué necesitas",
+      "textoVoz": "En esta guía usarás las cuatro operaciones para resolver problemas.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "1",
+          "etiquetaUnidad": "Números y operaciones · OA 2",
+          "titulo": "Las cuatro operaciones en problemas"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Comprar, repartir, ahorrar o comparar: casi todo problema cotidiano combina varias operaciones."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Sumar, restar, multiplicar y dividir números naturales.",
+            "Leer números de varias cifras."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Elegir las operaciones que pide un problema.",
+            "Respetar el orden de las operaciones.",
+            "Usar la calculadora con criterio y revisar resultados."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Resolver un problema no es adivinar la operación por una palabra suelta. Es entender qué se sabe, qué se busca y cómo se relacionan."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 1.1 · Cuatro acciones",
+            "pie": "Cada operación responde a una situación distinta.",
+            "nodos": [
+              {
+                "titulo": "Sumar",
+                "detalle": "Juntar o aumentar"
+              },
+              {
+                "titulo": "Restar",
+                "detalle": "Quitar o comparar"
+              },
+              {
+                "titulo": "Multiplicar",
+                "detalle": "Repetir grupos iguales"
+              },
+              {
+                "titulo": "Dividir",
+                "detalle": "Repartir o agrupar"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "Primero se comprende la situación y después se calcula."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Un plan",
+      "subtituloIndice": "Cuatro momentos para resolver",
+      "textoVoz": "Sigue siempre un plan: comprender, planificar, calcular y revisar.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Un plan ordenado"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 1.2 · El plan",
+            "pie": "El último paso evita muchos errores.",
+            "pasos": [
+              {
+                "etiqueta": "Comprender",
+                "expresion": "datos y pregunta",
+                "detalle": "¿qué se busca?"
+              },
+              {
+                "etiqueta": "Planificar",
+                "expresion": "operaciones",
+                "detalle": "¿en qué orden?"
+              },
+              {
+                "etiqueta": "Calcular",
+                "expresion": "resultado",
+                "detalle": "a mano o con calculadora"
+              },
+              {
+                "etiqueta": "Revisar",
+                "expresion": "¿es razonable?",
+                "detalle": "unidad y tamaño"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Compra escolar",
+          "enunciado": "Un curso compra 24 cuadernos de $1.250 y 3 cajas de plumones de $8.990. Paga con $100.000. ¿Cuánto recibe de vuelto?",
+          "pasos": [
+            "Cuadernos: 24 · 1.250 = 30.000.",
+            "Plumones: 3 · 8.990 = 26.970.",
+            "Total: 56.970.",
+            "Vuelto: 100.000 - 56.970 = **$43.030**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Detenerse en un resultado intermedio. Vuelve a leer la **pregunta** antes de responder."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Orden de operaciones",
+      "subtituloIndice": "Qué se calcula primero",
+      "textoVoz": "Cuando hay varias operaciones, el orden importa.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "La jerarquía"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Primero lo que está entre **paréntesis**.",
+            "Después **multiplicaciones y divisiones**, de izquierda a derecha.",
+            "Al final **sumas y restas**, de izquierda a derecha."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Sin paréntesis",
+          "enunciado": "Calcular 18 + 6 · 4 - 10 : 2.",
+          "pasos": [
+            "6 · 4 = 24 y 10 : 2 = 5.",
+            "18 + 24 - 5.",
+            "Resultado: **37**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Con paréntesis",
+          "enunciado": "Calcular (18 + 6) · 4.",
+          "pasos": [
+            "Primero 18 + 6 = 24.",
+            "24 · 4 = **96**.",
+            "El paréntesis cambió el resultado."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Calcular todo de izquierda a derecha. En 2 + 3 · 5 el resultado es 17, no 25."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Propiedades",
+      "subtituloIndice": "Atajos para calcular",
+      "textoVoz": "Las propiedades permiten reorganizar un cálculo sin cambiar su resultado.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Reordenar y distribuir"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Propiedad",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              "Conmutativa",
+              "7 + 38 = 38 + 7"
+            ],
+            [
+              "Asociativa",
+              "(25 · 4) · 9 = 25 · (4 · 9)"
+            ],
+            [
+              "Distributiva",
+              "6 · 108 = 6 · 100 + 6 · 8"
+            ],
+            [
+              "Elemento neutro",
+              "45 · 1 = 45 y 45 + 0 = 45"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Distribuir",
+          "enunciado": "Calcular 3 · (4.500 + 1.200).",
+          "pasos": [
+            "3 · 4.500 = 13.500.",
+            "3 · 1.200 = 3.600.",
+            "Suma: **17.100**."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Ojo",
+          "parrafos": [
+            "La resta y la división **no** son conmutativas: 20 - 5 no es igual a 5 - 20."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "El resto",
+      "subtituloIndice": "Interpretar una división",
+      "textoVoz": "En una división con resto, la respuesta depende de la pregunta.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Qué hacer con lo que sobra"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En toda división se cumple: **dividendo = divisor · cociente + resto**, y el resto es menor que el divisor."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Cajas completas",
+          "enunciado": "Hay 1.350 huevos y cada caja admite 28. ¿Cuántas cajas completas se llenan?",
+          "pasos": [
+            "1.350 : 28 = 48 y resto 6.",
+            "Se llenan **48 cajas**; sobran 6 huevos."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Nadie queda fuera",
+          "enunciado": "Las mismas 1.350 personas viajan en buses de 28 asientos. ¿Cuántos buses se necesitan?",
+          "pasos": [
+            "El cociente es 48 y quedan 6 personas.",
+            "Ellas también viajan: **49 buses**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Responder siempre con el cociente sin pensar qué ocurre con el resto."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Estimar y usar calculadora",
+      "subtituloIndice": "Controlar el resultado",
+      "textoVoz": "La calculadora ayuda con números grandes, pero tú decides si el resultado tiene sentido.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Estimar antes"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "**Estimar** es redondear para anticipar el tamaño del resultado. Si la pantalla muestra algo muy distinto, hubo un error al digitar."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 7 · Producto",
+          "enunciado": "Estimar y calcular 23 · 48.",
+          "pasos": [
+            "Estimación: 20 · 50 = 1.000.",
+            "Cálculo: **1.104**, cercano a la estimación."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 8 · Cociente",
+          "enunciado": "Calcular 15.375 : 25.",
+          "pasos": [
+            "Estimación: 15.000 : 25 = 600.",
+            "Cálculo: **615**.",
+            "Comprobación: 615 · 25 = 15.375."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Operación inversa",
+          "parrafos": [
+            "La suma se comprueba restando y la división se comprueba multiplicando."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Problemas de varios pasos",
+      "subtituloIndice": "Combinar operaciones",
+      "textoVoz": "Muchos problemas se escriben en una sola expresión.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Escribir una expresión"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 9 · Saldo",
+          "enunciado": "Una familia tiene $250.000 y compra 4 sillas de $12.500 y 3 repisas de $6.800. ¿Cuánto le queda?",
+          "pasos": [
+            "Expresión: 250.000 - (4 · 12.500 + 3 · 6.800).",
+            "Compra: 50.000 + 20.400 = 70.400.",
+            "Queda: **$179.600**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 10 · Buscar la cuota",
+          "enunciado": "Una bicicleta cuesta $96.000. Se paga un pie de $12.000 y el resto en 7 cuotas iguales. ¿Cuánto vale cada cuota?",
+          "pasos": [
+            "Resto: 96.000 - 12.000 = 84.000.",
+            "84.000 : 7 = **$12.000**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 11 · Datos que sobran",
+          "enunciado": "Un taller abre a las 9, cobra $12.500 de inscripción y 8 clases de $2.350. ¿Cuánto se paga?",
+          "pasos": [
+            "La hora de apertura no se usa.",
+            "12.500 + 8 · 2.350 = **$31.300**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Síntesis",
+      "subtituloIndice": "Lo esencial del capítulo",
+      "textoVoz": "Repasa el plan, el orden de las operaciones y la revisión.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Para recordar"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Aspecto",
+            "Clave"
+          ],
+          "filas": [
+            [
+              "Problema",
+              "Comprender, planificar, calcular, revisar"
+            ],
+            [
+              "Orden",
+              "Paréntesis, luego · y :, luego + y -"
+            ],
+            [
+              "Resto",
+              "Se interpreta según la pregunta"
+            ],
+            [
+              "Control",
+              "Estimar y usar la operación inversa"
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Meta",
+          "parrafos": [
+            "Un buen resultado tiene **unidad**, responde la pregunta y es **razonable**."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia para el OA 2. Referencias de alcance: Mineduc, texto de Matemática 6.º Básico; Santillana, Casa del Saber Matemática 6.º."
+        }
+      ]
+    }
+  ]
+}
