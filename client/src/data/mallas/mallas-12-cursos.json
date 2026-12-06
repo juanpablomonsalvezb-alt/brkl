@@ -1339,12 +1339,13 @@
         },
         {
           "oaCodigo": "OA 19",
+          "oaId": "mat-5b-oa19",
           "semestre": "S2",
           "unidad": "Módulo 4",
           "semanas": "Sem. 23",
           "titulo": "Medición y conversión de longitudes (mm, cm, m, km)",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 22",

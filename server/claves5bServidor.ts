@@ -112,6 +112,12 @@ const CLAVES_DETALLADAS: Record<string, ClaveEjercicioServidor> = {
   "mat-5b-oa18-c1": { correcta: "b", explicacion: "Calzan exactamente." },
   "mat-5b-oa18-c2": { correcta: "a", explicacion: "Distancia 3: 4 + 3 = 7." },
   "mat-5b-oa18-c3": { correcta: "c", explicacion: "180 es la mitad de 360." },
+  "mat-5b-oa19-d1": { correcta: "b", explicacion: "1 m = 100 cm." },
+  "mat-5b-oa19-p1": { correcta: "b", explicacion: "450 : 1.000 = 0,45." },
+  "mat-5b-oa19-p2": { correcta: "a", explicacion: "60 + 4 = 64." },
+  "mat-5b-oa19-c1": { correcta: "c", explicacion: "400 + 8 = 408 cm." },
+  "mat-5b-oa19-c2": { correcta: "a", explicacion: "En cm: 120, 95 y 118." },
+  "mat-5b-oa19-c3": { correcta: "c", explicacion: "Es una distancia grande." },
 
   // Inglés OA 1
   "ing1-d1": { correcta: "a", explicacion: "Para caminar en inglés siempre se usa la expresión fija «on foot»." },
