@@ -106,6 +106,12 @@ const CLAVES_DETALLADAS: Record<string, ClaveEjercicioServidor> = {
   "cie-5b-oa6-c1": { correcta: "b", explicacion: "Es un fumador pasivo." },
   "cie-5b-oa6-c2": { correcta: "a", explicacion: "Ocupa el lugar del oxígeno." },
   "cie-5b-oa6-c3": { correcta: "c", explicacion: "Los cilios limpian las vías." },
+  "cie-5b-oa7-d1": { correcta: "b", explicacion: "Son demasiado pequeñas para el ojo." },
+  "cie-5b-oa7-p1": { correcta: "a", explicacion: "Los virus no se multiplican solos." },
+  "cie-5b-oa7-p2": { correcta: "c", explicacion: "La levadura libera gas." },
+  "cie-5b-oa7-c1": { correcta: "b", explicacion: "No sirven contra virus." },
+  "cie-5b-oa7-c2": { correcta: "a", explicacion: "Es una micosis." },
+  "cie-5b-oa7-c3": { correcta: "c", explicacion: "Evita ingerir patógenos." },
 
   // Inglés OA 1
   "ing1-d1": { correcta: "a", explicacion: "Para caminar en inglés siempre se usa la expresión fija «on foot»." },

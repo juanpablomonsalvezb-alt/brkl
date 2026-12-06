@@ -1502,12 +1502,13 @@
         },
         {
           "oaCodigo": "OA 7",
+          "oaId": "cie-5b-oa7",
           "semestre": "S2",
           "unidad": "Módulo 3",
           "semanas": "Sem. 20–23",
           "titulo": "Microorganismos beneficiosos y dañinos (bacterias, hongos y virus)",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 10",
