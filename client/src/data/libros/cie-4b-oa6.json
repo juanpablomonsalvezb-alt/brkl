@@ -1,0 +1,545 @@
+{
+  "id": "cie-4b-oa6",
+  "oaId": "cie-4b-oa6",
+  "curso": "4.º Básico",
+  "asignatura": "Ciencias Naturales",
+  "capituloEtiqueta": "Capítulo 6 · Cómo se mueve el cuerpo",
+  "fuenteMineduc": "Currículum Mineduc, Ciencias Naturales 4.º Básico, OA 6. Referencias: Texto del estudiante y Casa del Saber Santillana.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Locomotor",
+      "subtituloIndice": "Qué es el sistema locomotor",
+      "textoVoz": "Huesos, músculos y articulaciones trabajan juntos para que te muevas.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "6",
+          "etiquetaUnidad": "Ciencias de la vida · OA 6",
+          "titulo": "Cómo se mueve el cuerpo"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Para levantar un vaso participan decenas de piezas que se coordinan en un instante. Esa maquinaria es el sistema locomotor."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Reconocer partes del cuerpo como brazos y piernas.",
+            "Saber que el cerebro da órdenes.",
+            "Usar modelos sencillos."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Nombrar huesos, músculos, articulaciones y tendones.",
+            "Explicar cómo se produce un movimiento.",
+            "Cuidar tu sistema locomotor."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El **sistema locomotor** incluye huesos, músculos, articulaciones, tendones y ligamentos. Cumple tres tareas: sostener, proteger y mover."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Estructura",
+            "Función"
+          ],
+          "filas": [
+            [
+              "Huesos",
+              "sostienen, dan forma y protegen órganos"
+            ],
+            [
+              "Músculos",
+              "se contraen y relajan para mover los huesos"
+            ],
+            [
+              "Articulaciones",
+              "uniones entre huesos que permiten girar o doblar"
+            ],
+            [
+              "Tendones",
+              "unen los músculos a los huesos"
+            ],
+            [
+              "Ligamentos",
+              "unen un hueso con otro y dan estabilidad"
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "Nada se mueve solo: los **músculos tiran de los huesos** a través de los tendones, y las articulaciones permiten el giro."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Huesos",
+      "subtituloIndice": "El esqueleto",
+      "textoVoz": "Tienes más de 200 huesos que forman un armazón resistente.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Huesos y su protección"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Hueso",
+            "Dónde está",
+            "Qué protege o permite"
+          ],
+          "filas": [
+            [
+              "Cráneo",
+              "cabeza",
+              "protege el cerebro"
+            ],
+            [
+              "Costillas",
+              "tórax",
+              "protegen corazón y pulmones"
+            ],
+            [
+              "Columna vertebral",
+              "espalda",
+              "sostiene y protege la médula"
+            ],
+            [
+              "Húmero",
+              "brazo",
+              "soporta los movimientos del brazo"
+            ],
+            [
+              "Fémur",
+              "muslo",
+              "es el hueso más largo; sostiene el peso"
+            ]
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 6.1 · Funciones del esqueleto",
+            "pie": "Cuatro tareas principales.",
+            "nodos": [
+              {
+                "titulo": "Sostén",
+                "detalle": "mantiene el cuerpo erguido"
+              },
+              {
+                "titulo": "Protección",
+                "detalle": "cráneo y costillas"
+              },
+              {
+                "titulo": "Movimiento",
+                "detalle": "palancas para los músculos"
+              },
+              {
+                "titulo": "Reserva",
+                "detalle": "guarda minerales como el calcio"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Relacionar",
+          "enunciado": "¿Por qué las costillas forman una jaula?",
+          "pasos": [
+            "Rodean el corazón y los pulmones.",
+            "Protegen órganos blandos de golpes.",
+            "Su función principal es la **protección**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Músculos",
+      "subtituloIndice": "Músculos que se contraen y relajan",
+      "textoVoz": "Los músculos solo pueden tirar; por eso trabajan en pares.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Voluntarios e involuntarios"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los músculos **voluntarios** los controlas tú, como los del brazo. Los **involuntarios** funcionan solos, como el corazón o los del intestino. Al **contraerse** se acortan y tiran; al **relajarse** se alargan."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Músculo",
+            "Dónde",
+            "Para qué"
+          ],
+          "filas": [
+            [
+              "Bíceps",
+              "parte delantera del brazo",
+              "flexionar el brazo"
+            ],
+            [
+              "Tríceps",
+              "parte trasera del brazo",
+              "extender el brazo"
+            ],
+            [
+              "Cuádriceps",
+              "muslo",
+              "estirar la pierna"
+            ],
+            [
+              "Gemelos",
+              "pantorrilla",
+              "pararse en puntillas"
+            ]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Creer que un músculo puede empujar. Los músculos solo **tiran**; para volver a la posición inicial se necesita otro músculo."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Articulaciones",
+      "subtituloIndice": "Dónde se doblan los huesos",
+      "textoVoz": "Las articulaciones permiten movimientos distintos según su forma.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Tipos de movimiento"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Articulación",
+            "Parecida a",
+            "Movimientos"
+          ],
+          "filas": [
+            [
+              "Codo y rodilla",
+              "bisagra",
+              "doblar y estirar"
+            ],
+            [
+              "Hombro y cadera",
+              "rótula de balancín",
+              "girar en muchas direcciones"
+            ],
+            [
+              "Cuello",
+              "pivote",
+              "girar la cabeza"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Dentro de la articulación hay cartílago, un material liso que evita que los huesos se desgasten al rozar. Los **ligamentos** sujetan los huesos para que no se separen."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Comparar con un objeto",
+          "enunciado": "¿A qué objeto se parece el movimiento de tu rodilla?",
+          "pasos": [
+            "Solo dobla y estira en un plano.",
+            "Una bisagra de puerta hace lo mismo.",
+            "La rodilla es una articulación de tipo **bisagra**."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Puedes girar el antebrazo igual que el hombro?",
+          "respuesta": "No: el codo es bisagra y el hombro gira en muchas direcciones."
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Movimiento",
+      "subtituloIndice": "Cómo se produce un movimiento",
+      "textoVoz": "Un movimiento ocurre cuando un músculo se contrae y tira de un hueso.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Flexión y extensión del brazo"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 6.2 · Flexionar el brazo",
+            "pie": "Una cadena de acciones del cuerpo.",
+            "pasos": [
+              {
+                "etiqueta": "Orden",
+                "expresion": "el cerebro envía una señal",
+                "detalle": "por los nervios"
+              },
+              {
+                "etiqueta": "Contracción",
+                "expresion": "el bíceps se acorta",
+                "detalle": "se relaja el tríceps"
+              },
+              {
+                "etiqueta": "Tracción",
+                "expresion": "el tendón tira del hueso",
+                "detalle": "el antebrazo sube"
+              },
+              {
+                "etiqueta": "Resultado",
+                "expresion": "el brazo se flexiona",
+                "detalle": "se ve el movimiento"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Movimiento",
+            "Bíceps",
+            "Tríceps"
+          ],
+          "filas": [
+            [
+              "Flexión",
+              "se contrae",
+              "se relaja"
+            ],
+            [
+              "Extensión",
+              "se relaja",
+              "se contrae"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Predecir",
+          "enunciado": "Al bajar el brazo estirado, ¿qué músculo se contrae?",
+          "pasos": [
+            "Estirar es extensión.",
+            "En la extensión trabaja el **tríceps**.",
+            "El bíceps se relaja."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Modelo",
+      "subtituloIndice": "Un modelo del brazo",
+      "textoVoz": "Un modelo ayuda a explicar aunque no sea una copia perfecta.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Material de bajo costo"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Puedes armar un brazo con dos cartones (huesos), un chinche en la unión (articulación) y dos globos atados a los cartones (músculos). Al mover los cartones, un globo se estira y el otro se acorta."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Parte del modelo",
+            "Representa a"
+          ],
+          "filas": [
+            [
+              "Cartones",
+              "huesos"
+            ],
+            [
+              "Chinche",
+              "articulación del codo"
+            ],
+            [
+              "Globos",
+              "músculos bíceps y tríceps"
+            ],
+            [
+              "Pita",
+              "tendones"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Evaluar el modelo",
+          "enunciado": "¿Qué limitación tiene el modelo con globos?",
+          "pasos": [
+            "Los globos se estiran, pero un músculo real se acorta y engrosa.",
+            "No representa los nervios ni las órdenes del cerebro.",
+            "Todo modelo **simplifica**; sirve para explicar, no para copiar todo."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Cuidados",
+      "subtituloIndice": "Cuidar huesos y músculos",
+      "textoVoz": "Moverse, comer bien y dormir protege el sistema locomotor.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Hábitos saludables"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Hábito",
+            "Beneficio"
+          ],
+          "filas": [
+            [
+              "Actividad física diaria",
+              "fortalece huesos y músculos"
+            ],
+            [
+              "Alimentos con calcio",
+              "huesos más resistentes"
+            ],
+            [
+              "Postura correcta",
+              "protege la columna"
+            ],
+            [
+              "Calentar antes de ejercitarse",
+              "evita lesiones"
+            ],
+            [
+              "Mochila liviana y bien puesta",
+              "evita dolores de espalda"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Calcular tiempo",
+          "enunciado": "Se recomienda 60 minutos diarios de actividad. Si hoy hiciste 25 minutos, ¿cuánto falta?",
+          "pasos": [
+            "60 - 25 = **35 minutos**.",
+            "Puedes completar con caminata o juegos."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Cuidado",
+          "parrafos": [
+            "Cargar la mochila en un solo hombro curva la columna con el tiempo."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Aplicaciones",
+      "subtituloIndice": "Ciencia y tecnología en el movimiento",
+      "textoVoz": "Las prótesis y las radiografías ayudan a cuidar el sistema locomotor.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Descubrimientos útiles"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los rayos X permiten ver los huesos sin abrir el cuerpo y detectar fracturas. Las prótesis reemplazan una pierna o una mano y hoy se controlan con señales de los músculos. Estas ideas muestran que el conocimiento científico se mejora con pruebas y ensayos."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Tecnología",
+            "Qué permite"
+          ],
+          "filas": [
+            [
+              "Radiografía",
+              "ver fracturas"
+            ],
+            [
+              "Yeso o férula",
+              "mantener el hueso quieto para que sane"
+            ],
+            [
+              "Prótesis",
+              "recuperar un movimiento"
+            ]
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué conviene probar mucho una prótesis nueva antes de usarla?",
+          "respuesta": "Para comprobar que es segura y funciona bien en distintas situaciones."
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Practica",
+      "subtituloIndice": "Ejercicios con respuestas",
+      "textoVoz": "Resuelve cada situación antes de mirar la respuesta.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ponte a prueba"
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Qué une un músculo con un hueso?",
+          "respuesta": "Un tendón."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Al flexionar el brazo, ¿qué hace el bíceps y qué hace el tríceps?",
+          "respuesta": "El bíceps se contrae y el tríceps se relaja."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Menciona dos funciones del esqueleto.",
+          "respuesta": "Sostener el cuerpo y proteger órganos (también permitir el movimiento)."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Qué tipo de articulación es la rodilla y qué movimiento permite?",
+          "respuesta": "Bisagra: doblar y estirar."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Si necesitas 60 minutos de actividad y llevas 40, ¿cuánto te falta?",
+          "respuesta": "60 - 40 = 20 minutos."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Para recordar",
+          "parrafos": [
+            "Los **músculos tiran de los huesos** por los tendones; las **articulaciones** permiten el giro."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia para el OA 6. Referencias de alcance: Mineduc, Texto del estudiante de Ciencias Naturales 4.º básico; Santillana, Casa del Saber Ciencias Naturales 4.º."
+        }
+      ]
+    }
+  ]
+}

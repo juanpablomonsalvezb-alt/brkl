@@ -1,0 +1,525 @@
+{
+  "id": "cie-4b-oa2",
+  "oaId": "cie-4b-oa2",
+  "curso": "4.º Básico",
+  "asignatura": "Ciencias Naturales",
+  "capituloEtiqueta": "Capítulo 2 · Cómo se adaptan plantas y animales a su ambiente",
+  "fuenteMineduc": "Currículum Mineduc, Ciencias Naturales 4.º Básico, OA 2. Referencias: Texto del estudiante y Casa del Saber Santillana.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Adaptaciones",
+      "subtituloIndice": "Qué son y por qué existen",
+      "textoVoz": "Las adaptaciones son rasgos que ayudan a un ser vivo a sobrevivir en su ambiente.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "2",
+          "etiquetaUnidad": "Ciencias de la vida · OA 2",
+          "titulo": "Cómo se adaptan plantas y animales a su ambiente"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Un cactus guarda agua, un zorro del desierto tiene orejas enormes y un pingüino se agrupa con otros para resistir el frío. Cada rasgo resuelve un problema."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Distinguir elementos vivos y no vivos de un ecosistema.",
+            "Saber que cada lugar tiene un clima propio.",
+            "Comparar dos seres vivos."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Definir adaptación.",
+            "Reconocer adaptaciones de plantas y animales.",
+            "Relacionar cada rasgo con el ambiente donde sirve."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Una **adaptación** es una característica del cuerpo, del funcionamiento interno o de la conducta de un ser vivo que le permite sobrevivir y reproducirse en su hábitat. Los rasgos se heredan: no aparecen porque el individuo \"se esfuerce\", sino porque los individuos que los tenían sobrevivieron mejor."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Tipo",
+            "Qué cambia",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              "Estructural",
+              "La forma del cuerpo",
+              "espinas del cactus, plumas del pingüino"
+            ],
+            [
+              "Fisiológica",
+              "Algo que ocurre por dentro",
+              "el camello aprovecha el agua de su cuerpo"
+            ],
+            [
+              "Conductual",
+              "Lo que hace el animal",
+              "aves que migran, osos que hibernan"
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "Cada adaptación sirve **en un ambiente concreto**. El mismo rasgo puede ser útil en un lugar e inútil en otro."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Plantas",
+      "subtituloIndice": "Adaptaciones de las plantas",
+      "textoVoz": "Las plantas resuelven problemas de agua, luz y viento con su forma.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Del desierto al bosque lluvioso"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Planta",
+            "Ambiente",
+            "Adaptación",
+            "Para qué sirve"
+          ],
+          "filas": [
+            [
+              "Cactus",
+              "desierto",
+              "tallo grueso con espinas",
+              "guarda agua y evita que lo coman"
+            ],
+            [
+              "Copihue",
+              "bosque húmedo",
+              "trepa por otros árboles",
+              "llega a la luz"
+            ],
+            [
+              "Nalca",
+              "suelo muy húmedo",
+              "hojas enormes",
+              "captan mucha luz bajo el bosque"
+            ],
+            [
+              "Cojín del altiplano",
+              "altura y frío",
+              "crece en forma de cojín bajo",
+              "resiste el viento y el frío"
+            ]
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 2.1 · Problema y solución en las plantas",
+            "pie": "Cada rasgo responde a una necesidad.",
+            "nodos": [
+              {
+                "titulo": "Poca agua",
+                "detalle": "tallos que almacenan"
+              },
+              {
+                "titulo": "Poca luz",
+                "detalle": "hojas grandes o trepadoras"
+              },
+              {
+                "titulo": "Viento fuerte",
+                "detalle": "crecer a ras de suelo"
+              },
+              {
+                "titulo": "Animales que comen",
+                "detalle": "espinas o sabor amargo"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Explicar un rasgo",
+          "enunciado": "¿Por qué las hojas del cactus son espinas?",
+          "pasos": [
+            "Las hojas anchas pierden mucha agua por evaporación.",
+            "Las espinas son delgadas y pierden muy poca.",
+            "Además protegen al cactus de los animales."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Creer que una planta \"decide\" adaptarse. Las adaptaciones se acumulan durante muchas generaciones."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Animales",
+      "subtituloIndice": "Adaptaciones estructurales",
+      "textoVoz": "El cuerpo de los animales refleja cómo viven y qué comen.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Forma del cuerpo y modo de vida"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Animal",
+            "Rasgo",
+            "Función"
+          ],
+          "filas": [
+            [
+              "Pingüino",
+              "aletas y plumas impermeables",
+              "nada rápido y conserva el calor"
+            ],
+            [
+              "Cóndor",
+              "alas muy largas",
+              "planea horas sin cansarse"
+            ],
+            [
+              "Pudú",
+              "tamaño pequeño y pelaje pardo",
+              "se mueve en el sotobosque y se camufla"
+            ],
+            [
+              "Zorro culpeo",
+              "orejas grandes",
+              "oye presas y libera calor"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Las patas también cuentan una historia: las garras sirven para atrapar, las patas palmeadas para nadar y las pezuñas para correr sobre suelo firme."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Relacionar pata y actividad",
+          "enunciado": "Un ave tiene patas con membranas entre los dedos. ¿Dónde vive probablemente?",
+          "pasos": [
+            "Las membranas empujan más agua al remar.",
+            "Es un rasgo útil para **nadar**.",
+            "Vive cerca de lagos, ríos o el mar."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Conducta",
+      "subtituloIndice": "Adaptaciones de comportamiento y fisiológicas",
+      "textoVoz": "Lo que hace un animal y lo que ocurre dentro de su cuerpo también ayudan a sobrevivir.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Conducta y funcionamiento interno"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Adaptación",
+            "Tipo",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              "Migración",
+              "conductual",
+              "aves que viajan al norte en invierno"
+            ],
+            [
+              "Hibernación",
+              "fisiológica y conductual",
+              "algunos animales bajan su ritmo en el frío"
+            ],
+            [
+              "Cazar de noche",
+              "conductual",
+              "el búho evita el calor y los depredadores"
+            ],
+            [
+              "Guardar grasa",
+              "fisiológica",
+              "el lobo marino resiste aguas frías"
+            ]
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 2.2 · De la necesidad al rasgo",
+            "pie": "Una conducta responde a un problema del ambiente.",
+            "pasos": [
+              {
+                "etiqueta": "Problema",
+                "expresion": "falta de alimento en invierno",
+                "detalle": "el ambiente cambia"
+              },
+              {
+                "etiqueta": "Respuesta",
+                "expresion": "migrar",
+                "detalle": "conducta heredada"
+              },
+              {
+                "etiqueta": "Resultado",
+                "expresion": "más aves sobreviven",
+                "detalle": "se transmite el rasgo"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Clasificar",
+          "enunciado": "Una lagartija toma sol por la mañana para entibiar su cuerpo. ¿Qué tipo de adaptación es?",
+          "pasos": [
+            "Es algo que **hace**, no una forma del cuerpo.",
+            "Es una adaptación **conductual**."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué muchos animales del desierto salen de noche?",
+          "respuesta": "Porque de día hace demasiado calor y pierden agua; de noche la temperatura es más suave."
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Comparar",
+      "subtituloIndice": "Un mismo problema, distintas soluciones",
+      "textoVoz": "Comparar ayuda a entender cómo cada ambiente exige rasgos distintos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Comparar con criterios"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Para comparar, define criterios: ambiente, rasgo y utilidad. Luego escribe semejanzas y diferencias."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Criterio",
+            "Zorro chilla (desierto)",
+            "Zorro del Ártico"
+          ],
+          "filas": [
+            [
+              "Ambiente",
+              "cálido y seco",
+              "muy frío"
+            ],
+            [
+              "Orejas",
+              "grandes",
+              "pequeñas"
+            ],
+            [
+              "Pelaje",
+              "corto",
+              "largo y espeso"
+            ],
+            [
+              "Efecto",
+              "pierde calor",
+              "conserva calor"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Interpretar",
+          "enunciado": "¿Por qué las orejas grandes sirven en el calor y las pequeñas en el frío?",
+          "pasos": [
+            "Por las orejas se pierde calor del cuerpo.",
+            "En el desierto conviene perderlo; en el Ártico, conservarlo.",
+            "Mismo rasgo, **función contraria** según el ambiente."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Cuidado",
+          "parrafos": [
+            "Decir que un animal es \"mejor\" que otro. Cada uno está adaptado a su propio ambiente."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Cambios",
+      "subtituloIndice": "Qué ocurre si el ambiente cambia",
+      "textoVoz": "Cuando el ambiente cambia rápido, una adaptación puede dejar de servir.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Adaptación y cambio ambiental"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un rasgo es útil mientras el ambiente se parezca a aquel donde se formó. Si el hielo se derrite o un bosque se tala, algunos organismos pierden su hogar antes de poder cambiar."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Cambio",
+            "Rasgo afectado",
+            "Consecuencia"
+          ],
+          "filas": [
+            [
+              "Menos hielo",
+              "pelaje blanco del oso polar",
+              "pierde su camuflaje y su terreno de caza"
+            ],
+            [
+              "Sequía larga",
+              "raíces superficiales",
+              "plantas mueren"
+            ],
+            [
+              "Luces en la costa",
+              "orientación de crías de tortuga",
+              "se desorientan"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Calcular",
+          "enunciado": "Una población tenía 120 individuos y bajó a 90 por una sequía. ¿Qué porcentaje perdió?",
+          "pasos": [
+            "Perdió 120 - 90 = 30.",
+            "30 de 120 es 30 ÷ 120 = 0,25.",
+            "Perdió el **25 %**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Chile",
+      "subtituloIndice": "Adaptaciones en ecosistemas chilenos",
+      "textoVoz": "Chile reúne desiertos, bosques, costas y montañas con adaptaciones muy distintas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Un recorrido por el país"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Zona",
+            "Ser vivo",
+            "Adaptación"
+          ],
+          "filas": [
+            [
+              "Norte",
+              "llareta",
+              "crece en cojín compacto y resiste el frío y el viento"
+            ],
+            [
+              "Costa",
+              "lobo marino",
+              "capa de grasa y aletas para nadar"
+            ],
+            [
+              "Centro",
+              "quillay",
+              "hojas duras que pierden poca agua"
+            ],
+            [
+              "Sur",
+              "ciprés de las Guaitecas",
+              "crece lento en suelos pobres y húmedos"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Relacionar zona y rasgo",
+          "enunciado": "¿Por qué el quillay tiene hojas duras y no hojas blandas y anchas?",
+          "pasos": [
+            "El centro de Chile tiene veranos secos.",
+            "Hojas duras pierden menos agua.",
+            "Es una adaptación a la **sequía de verano**."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Elige un animal de tu región. ¿Qué rasgo le ayuda a vivir ahí?",
+          "respuesta": "Respuesta libre: debe unir un rasgo con un problema del ambiente, por ejemplo el color que lo camufla."
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Practica",
+      "subtituloIndice": "Ejercicios con respuestas",
+      "textoVoz": "Resuelve cada situación antes de mirar la respuesta.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ponte a prueba"
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Menciona un ejemplo de adaptación estructural y uno conductual.",
+          "respuesta": "Estructural: espinas del cactus. Conductual: la migración de las aves (hay más respuestas)."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Un pez de aguas profundas tiene ojos muy grandes. ¿Qué ventaja pudo tener?",
+          "respuesta": "Ve mejor con poca luz."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué una planta del altiplano crece en forma de cojín?",
+          "respuesta": "Así resiste el viento y conserva el calor."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Es verdad que un animal se adapta cuando lo desea? Explica.",
+          "respuesta": "No: las adaptaciones se heredan y se acumulan durante muchas generaciones."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Una población de 80 ranas bajó a 60. ¿Cuántas ranas se perdieron y qué porcentaje?",
+          "respuesta": "Se perdieron 20; 20 ÷ 80 = 25 %."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Para recordar",
+          "parrafos": [
+            "Una adaptación es un rasgo **heredado** que ayuda a sobrevivir en un **ambiente específico**."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia para el OA 2. Referencias de alcance: Mineduc, Texto del estudiante de Ciencias Naturales 4.º básico; Santillana, Casa del Saber Ciencias Naturales 4.º."
+        }
+      ]
+    }
+  ]
+}

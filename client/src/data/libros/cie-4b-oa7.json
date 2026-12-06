@@ -1,0 +1,437 @@
+{
+  "id": "cie-4b-oa7",
+  "oaId": "cie-4b-oa7",
+  "curso": "4.º Básico",
+  "asignatura": "Ciencias Naturales",
+  "capituloEtiqueta": "Capítulo 7 · Cómo el cuerpo recibe y responde a estímulos",
+  "fuenteMineduc": "Currículum Mineduc, Ciencias Naturales 4.º Básico, OA 7. Referencias: Texto del estudiante y Casa del Saber Santillana.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Nervioso",
+      "subtituloIndice": "Qué hace el sistema nervioso",
+      "textoVoz": "Recibe información, la procesa y ordena una respuesta.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "7",
+          "etiquetaUnidad": "Ciencias de la vida · OA 7",
+          "titulo": "Cómo el cuerpo recibe y responde a estímulos"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Una pelota viene hacia ti y, sin pensarlo, levantas las manos. Entre ver la pelota y atraparla, tu sistema nervioso trabajó en una fracción de segundo."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Conocer los sentidos.",
+            "Saber que el cerebro está en la cabeza.",
+            "Reconocer movimientos voluntarios."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Nombrar las estructuras del sistema nervioso.",
+            "Explicar el camino de un estímulo a una respuesta.",
+            "Distinguir respuestas voluntarias e involuntarias."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El **sistema nervioso** coordina y controla al cuerpo. Recibe **estímulos**, que son cambios del ambiente o del interior del cuerpo, los procesa y elabora una **respuesta**."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Estructura",
+            "Función"
+          ],
+          "filas": [
+            [
+              "Cerebro",
+              "procesa la información, piensa y decide"
+            ],
+            [
+              "Médula espinal",
+              "lleva mensajes entre el cerebro y el cuerpo"
+            ],
+            [
+              "Nervios",
+              "conducen señales por todo el cuerpo"
+            ],
+            [
+              "Órganos de los sentidos",
+              "captan los estímulos"
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "Estímulo → órgano de los sentidos → nervios → cerebro → nervios → músculos: ese es el camino de una **respuesta**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Estructuras",
+      "subtituloIndice": "Cerebro, médula y nervios",
+      "textoVoz": "Cada parte tiene una tarea dentro del sistema.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Un sistema protegido"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El cerebro está dentro del cráneo y la médula espinal dentro de la columna vertebral; ambos forman el **sistema nervioso central**. Los nervios salen de ellos y se reparten por el cuerpo, formando el **sistema nervioso periférico**."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 7.1 · Partes del sistema",
+            "pie": "Dos grupos de estructuras.",
+            "nodos": [
+              {
+                "titulo": "Central",
+                "detalle": "cerebro y médula espinal"
+              },
+              {
+                "titulo": "Periférico",
+                "detalle": "nervios por todo el cuerpo"
+              },
+              {
+                "titulo": "Protección",
+                "detalle": "cráneo y columna"
+              },
+              {
+                "titulo": "Control",
+                "detalle": "ordena las respuestas"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Ubicar estructuras",
+          "enunciado": "¿Qué hueso protege a la médula espinal?",
+          "pasos": [
+            "La médula recorre la espalda.",
+            "La columna vertebral la rodea.",
+            "La **columna vertebral** la protege."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Sentidos",
+      "subtituloIndice": "Los cinco sentidos",
+      "textoVoz": "Cada sentido capta un tipo de estímulo.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Órganos y estímulos"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Sentido",
+            "Órgano",
+            "Estímulo que capta"
+          ],
+          "filas": [
+            [
+              "Vista",
+              "ojos",
+              "luz y colores"
+            ],
+            [
+              "Oído",
+              "oídos",
+              "sonidos"
+            ],
+            [
+              "Olfato",
+              "nariz",
+              "olores"
+            ],
+            [
+              "Gusto",
+              "lengua",
+              "sabores"
+            ],
+            [
+              "Tacto",
+              "piel",
+              "presión, temperatura, dolor"
+            ]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Pensar que los ojos \"ven\". Los ojos captan la luz, pero es el **cerebro** quien interpreta la imagen."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Qué sentido te avisa que algo está muy caliente?",
+          "respuesta": "El tacto, a través de la piel."
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Camino",
+      "subtituloIndice": "Del estímulo a la respuesta",
+      "textoVoz": "El mensaje viaja por nervios hasta el cerebro y vuelve a los músculos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Un recorrido paso a paso"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 7.2 · Atrapar una pelota",
+            "pie": "El tiempo entre ver y atrapar es muy corto.",
+            "pasos": [
+              {
+                "etiqueta": "Estímulo",
+                "expresion": "la pelota se acerca",
+                "detalle": "la ven los ojos"
+              },
+              {
+                "etiqueta": "Mensaje",
+                "expresion": "el nervio óptico viaja",
+                "detalle": "llega al cerebro"
+              },
+              {
+                "etiqueta": "Decisión",
+                "expresion": "el cerebro interpreta",
+                "detalle": "ordena actuar"
+              },
+              {
+                "etiqueta": "Respuesta",
+                "expresion": "los músculos se mueven",
+                "detalle": "atrapas la pelota"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Ordenar los pasos",
+          "enunciado": "Hueles pan recién horneado y caminas hacia la cocina. Ordena.",
+          "pasos": [
+            "Estímulo: el olor.",
+            "Lo capta la nariz y el nervio lo lleva al cerebro.",
+            "El cerebro ordena a los músculos de las piernas: **caminas**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Respuestas",
+      "subtituloIndice": "Voluntarias e involuntarias",
+      "textoVoz": "Algunas respuestas las decides y otras ocurren solas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Dos tipos de respuesta"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Tipo",
+            "Quién controla",
+            "Ejemplos"
+          ],
+          "filas": [
+            [
+              "Voluntaria",
+              "tú decides",
+              "correr, escribir, levantar la mano"
+            ],
+            [
+              "Involuntaria",
+              "el cuerpo, sin pensar",
+              "latido del corazón, respiración, digestión"
+            ],
+            [
+              "Reflejo",
+              "la médula, muy rápida",
+              "retirar la mano de algo caliente"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En un **reflejo** la señal no espera al cerebro: la médula espinal ordena la respuesta de inmediato. Es una protección ante peligros."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Clasificar",
+          "enunciado": "Parpadeas cuando algo se acerca al ojo. ¿Qué tipo de respuesta es?",
+          "pasos": [
+            "No lo decides.",
+            "Es muy rápida.",
+            "Es un **reflejo**, una respuesta involuntaria."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Tiempo",
+      "subtituloIndice": "Medir el tiempo de reacción",
+      "textoVoz": "La rapidez de respuesta se puede medir con una regla.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Una actividad simple"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un compañero suelta una regla y tú la atrapas con los dedos. Mientras menos centímetros cae, más rápida fue tu reacción. Se repite varias veces y se promedia."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Intento",
+            "Centímetros caídos"
+          ],
+          "filas": [
+            [
+              "1",
+              "14"
+            ],
+            [
+              "2",
+              "12"
+            ],
+            [
+              "3",
+              "10"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Calcular el promedio",
+          "enunciado": "¿Cuál es el promedio de caída?",
+          "pasos": [
+            "Suma: 14 + 12 + 10 = 36.",
+            "Divide por 3 intentos: 36 ÷ 3 = **12 cm**.",
+            "Con práctica cae menos distancia."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Cuidados",
+      "subtituloIndice": "Cuidar el sistema nervioso",
+      "textoVoz": "Dormir, protegerse de golpes y evitar sustancias dañinas cuida a tu cerebro.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Hábitos"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Hábito",
+            "Por qué ayuda"
+          ],
+          "filas": [
+            [
+              "Dormir 9 a 11 horas",
+              "el cerebro descansa y ordena lo aprendido"
+            ],
+            [
+              "Usar casco",
+              "protege el cráneo y el cerebro"
+            ],
+            [
+              "Alimentarse bien",
+              "aporta energía al cerebro"
+            ],
+            [
+              "Evitar el exceso de pantallas",
+              "mejora el sueño y la atención"
+            ]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Cuidado",
+          "parrafos": [
+            "Los golpes en la cabeza pueden dañar el cerebro: siempre usa casco en bicicleta o patineta."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué es peligroso usar el celular al cruzar la calle?",
+          "respuesta": "Porque la atención del cerebro se desvía y reaccionas más tarde a los estímulos del tránsito."
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Practica",
+      "subtituloIndice": "Ejercicios con respuestas",
+      "textoVoz": "Resuelve cada situación antes de mirar la respuesta.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ponte a prueba"
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Qué estructuras forman el sistema nervioso central?",
+          "respuesta": "El cerebro y la médula espinal."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Pones la mano en agua muy fría y la retiras. ¿Cuál es el estímulo y cuál la respuesta?",
+          "respuesta": "Estímulo: el frío. Respuesta: retirar la mano."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Es voluntaria o involuntaria la respiración normal? Explica.",
+          "respuesta": "Involuntaria: ocurre sin que tengas que pensarla."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Una persona tarda 15, 13 y 14 cm en atrapar la regla. ¿Cuál es el promedio?",
+          "respuesta": "(15 + 13 + 14) ÷ 3 = 14 cm."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Qué hueso protege al cerebro?",
+          "respuesta": "El cráneo."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Para recordar",
+          "parrafos": [
+            "**Estímulo, procesamiento, respuesta**: así trabaja el sistema nervioso."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia para el OA 7. Referencias de alcance: Mineduc, Texto del estudiante de Ciencias Naturales 4.º básico; Santillana, Casa del Saber Ciencias Naturales 4.º."
+        }
+      ]
+    }
+  ]
+}

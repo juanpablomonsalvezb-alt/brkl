@@ -1,0 +1,510 @@
+{
+  "id": "cie-4b-oa10",
+  "oaId": "cie-4b-oa10",
+  "curso": "4.º Básico",
+  "asignatura": "Ciencias Naturales",
+  "capituloEtiqueta": "Capítulo 10 · Sólidos, líquidos y gases",
+  "fuenteMineduc": "Currículum Mineduc, Ciencias Naturales 4.º Básico, OA 10. Referencias: Texto del estudiante y Casa del Saber Santillana.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Materia",
+      "subtituloIndice": "Qué es la materia",
+      "textoVoz": "Todo lo que tiene masa y ocupa espacio es materia.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "10",
+          "etiquetaUnidad": "Ciencias físicas y químicas · OA 10",
+          "titulo": "Sólidos, líquidos y gases"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Una piedra, el jugo de tu desayuno y el aire de un globo son muy distintos. Sin embargo, los tres son materia."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Saber que los objetos tienen distintas formas.",
+            "Medir longitud y masa con instrumentos.",
+            "Reconocer agua, hielo y vapor."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Definir masa y volumen.",
+            "Comparar sólido, líquido y gas por sus propiedades.",
+            "Explicar las diferencias con el modelo de partículas."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La **materia** es todo aquello que posee masa y ocupa espacio. La **masa** indica cuánta materia hay y se mide con balanza en gramos o kilogramos. El **volumen** es el espacio que ocupa y se mide en mililitros o litros."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Magnitud",
+            "Qué mide",
+            "Instrumento",
+            "Unidad"
+          ],
+          "filas": [
+            [
+              "Masa",
+              "cantidad de materia",
+              "balanza",
+              "g, kg"
+            ],
+            [
+              "Volumen de líquidos",
+              "espacio ocupado",
+              "probeta o jarro graduado",
+              "mL, L"
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "La materia se presenta en tres estados: **sólido, líquido y gaseoso**, que se distinguen por su forma, su volumen y su capacidad de fluir."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Sólidos",
+      "subtituloIndice": "El estado sólido",
+      "textoVoz": "Los sólidos mantienen su forma y su volumen.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Propiedades"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "**Forma definida**: una piedra es igual en una caja o en una bolsa.",
+            "**Volumen constante**: no cambia aunque cambies de recipiente.",
+            "**No fluye**: no se derrama como un líquido.",
+            "**No se comprime** con facilidad."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En un sólido, las **partículas** están muy juntas, ordenadas y casi no se desplazan, solo vibran en su lugar."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · ¿Es sólido?",
+          "enunciado": "El azúcar en polvo cae como \"un chorro\". ¿Es un sólido o un líquido?",
+          "pasos": [
+            "Cada granito conserva su forma.",
+            "Cae porque son muchos granitos pequeños.",
+            "Sigue siendo **sólido**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Líquidos",
+      "subtituloIndice": "El estado líquido",
+      "textoVoz": "Los líquidos fluyen y adoptan la forma del recipiente.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Propiedades"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "**Forma variable**: toman la forma del recipiente.",
+            "**Volumen constante**: 1 litro sigue siendo 1 litro.",
+            "**Fluyen**: se derraman y escurren.",
+            "**Casi no se comprimen**."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Sus partículas están juntas, pero se deslizan unas sobre otras; por eso el líquido fluye."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Líquido",
+            "Fluye",
+            "Fluye más rápido"
+          ],
+          "filas": [
+            [
+              "Agua",
+              "sí",
+              "más rápido"
+            ],
+            [
+              "Aceite",
+              "sí",
+              "intermedio"
+            ],
+            [
+              "Miel",
+              "sí",
+              "más lento"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Mismo volumen",
+          "enunciado": "Pasas 250 mL de jugo de un vaso alto a un plato hondo. ¿Cambia el volumen?",
+          "pasos": [
+            "La forma cambia: ahora es ancho y bajo.",
+            "Pero el volumen sigue en **250 mL**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Gases",
+      "subtituloIndice": "El estado gaseoso",
+      "textoVoz": "Los gases se expanden hasta llenar el recipiente y se pueden comprimir.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Propiedades"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "**Forma variable**: se expanden en todas direcciones.",
+            "**Volumen variable**: llenan el recipiente completo.",
+            "**Fluyen** con mucha facilidad.",
+            "**Se comprimen**: por eso se pueden inflar neumáticos."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Las partículas de un gas están muy separadas y se mueven rápido en todas direcciones."
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Creer que el aire \"no es nada\" porque no se ve. Tiene masa: un globo inflado pesa un poco más que uno vacío."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Medir la masa del aire",
+          "enunciado": "Un globo desinflado pesa 3 g y, inflado, 5 g. ¿Cuánta masa tiene el aire adentro?",
+          "pasos": [
+            "Resta: 5 - 3.",
+            "Son **2 g** de aire.",
+            "El gas es materia porque tiene masa."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Comparar",
+      "subtituloIndice": "Tabla de comparación",
+      "textoVoz": "Se comparan los tres estados con los mismos criterios.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Criterios de comparación"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Criterio",
+            "Sólido",
+            "Líquido",
+            "Gas"
+          ],
+          "filas": [
+            [
+              "Forma",
+              "propia",
+              "la del recipiente",
+              "la del recipiente"
+            ],
+            [
+              "Volumen",
+              "constante",
+              "constante",
+              "ocupa todo el espacio"
+            ],
+            [
+              "Fluye",
+              "no",
+              "sí",
+              "sí, muy fácil"
+            ],
+            [
+              "Se comprime",
+              "casi nada",
+              "casi nada",
+              "mucho"
+            ],
+            [
+              "Partículas",
+              "juntas y ordenadas",
+              "juntas y deslizan",
+              "muy separadas"
+            ]
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 10.1 · Las partículas en cada estado",
+            "pie": "Mientras más libres, más fluye.",
+            "nodos": [
+              {
+                "titulo": "Sólido",
+                "detalle": "ordenadas, vibran"
+              },
+              {
+                "titulo": "Líquido",
+                "detalle": "juntas, se deslizan"
+              },
+              {
+                "titulo": "Gas",
+                "detalle": "separadas, muy rápidas"
+              },
+              {
+                "titulo": "Cambio",
+                "detalle": "se produce al calentar o enfriar"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Qué estado tiene volumen constante y forma variable?",
+          "respuesta": "El líquido."
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Cotidiano",
+      "subtituloIndice": "Estados en la vida diaria",
+      "textoVoz": "Muchas situaciones involucran los tres estados a la vez.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Clasificar objetos"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Material",
+            "Estado",
+            "Razón"
+          ],
+          "filas": [
+            [
+              "Leche",
+              "líquido",
+              "fluye y toma la forma del vaso"
+            ],
+            [
+              "Vapor de la olla",
+              "gas",
+              "se expande"
+            ],
+            [
+              "Hielo",
+              "sólido",
+              "forma propia"
+            ],
+            [
+              "Aire de un neumático",
+              "gas",
+              "se comprimió dentro"
+            ],
+            [
+              "Shampoo",
+              "líquido",
+              "fluye lentamente"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Clasificar",
+          "enunciado": "Una bebida con gas tiene burbujas. ¿Qué estados hay?",
+          "pasos": [
+            "El líquido es la bebida.",
+            "Las burbujas son **gas** (dióxido de carbono).",
+            "El envase es un sólido."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Cuidado",
+          "parrafos": [
+            "La arena o la sal no son líquidos aunque \"fluyan\": cada grano es un sólido."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Investigar",
+      "subtituloIndice": "Diseñar una prueba",
+      "textoVoz": "Se puede comparar la rapidez con que fluyen distintos líquidos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Pregunta, predicción y datos"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Pregunta: ¿qué líquido fluye más rápido por un plano inclinado? Predicción: el agua. Se usan los mismos volúmenes (50 mL), la misma inclinación y se mide el tiempo con cronómetro."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Líquido",
+            "Tiempo en recorrer 30 cm"
+          ],
+          "filas": [
+            [
+              "Agua",
+              "3 s"
+            ],
+            [
+              "Aceite",
+              "9 s"
+            ],
+            [
+              "Miel",
+              "40 s"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Interpretar",
+          "enunciado": "¿Qué líquido fluye más rápido y cuánto más que el aceite?",
+          "pasos": [
+            "El agua tardó menos, 3 s.",
+            "Aceite: 9 s; diferencia: 9 - 3 = **6 s**.",
+            "Fluye más rápido el **agua**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Para controlar",
+          "parrafos": [
+            "Si cambias el volumen, la inclinación y el líquido a la vez, no sabrás cuál produjo la diferencia."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Aplicar",
+      "subtituloIndice": "Elegir según el estado",
+      "textoVoz": "Los ingenieros eligen materiales según las propiedades de cada estado.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Usos"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Necesidad",
+            "Estado elegido",
+            "Motivo"
+          ],
+          "filas": [
+            [
+              "Soportar peso",
+              "sólido",
+              "no cambia de forma"
+            ],
+            [
+              "Transportar por tuberías",
+              "líquido",
+              "fluye"
+            ],
+            [
+              "Inflar un colchón",
+              "gas",
+              "se comprime y ocupa espacio"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Calcular volumen",
+          "enunciado": "Una botella de 2 L se vierte en vasos de 250 mL. ¿Cuántos vasos se llenan?",
+          "pasos": [
+            "2 L = 2 000 mL.",
+            "2 000 ÷ 250 = **8 vasos**.",
+            "El volumen total no cambió al repartirlo."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Practica",
+      "subtituloIndice": "Ejercicios con respuestas",
+      "textoVoz": "Resuelve cada situación antes de mirar la respuesta.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ponte a prueba"
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Qué estado de la materia tiene forma y volumen definidos?",
+          "respuesta": "El sólido."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Pasas 500 mL de agua a un recipiente más ancho. ¿Cuál es el volumen ahora?",
+          "respuesta": "Sigue siendo 500 mL; solo cambió la forma."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Un globo vacío pesa 4 g y lleno 7 g. ¿Qué masa tiene el aire?",
+          "respuesta": "7 - 4 = 3 g."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué los gases se pueden comprimir?",
+          "respuesta": "Porque sus partículas están muy separadas y pueden acercarse."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Se llenan vasos de 200 mL con una jarra de 1 L. ¿Cuántos vasos salen?",
+          "respuesta": "1 000 ÷ 200 = 5 vasos."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Para recordar",
+          "parrafos": [
+            "**Sólido**: forma y volumen propios. **Líquido**: fluye, volumen propio. **Gas**: ocupa todo el espacio."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia para el OA 10. Referencias de alcance: Mineduc, Texto del estudiante de Ciencias Naturales 4.º básico; Santillana, Casa del Saber Ciencias Naturales 4.º."
+        }
+      ]
+    }
+  ]
+}
