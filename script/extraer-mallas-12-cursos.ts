@@ -362,11 +362,11 @@ const MALLA_6B_CURADA: AsignaturaJson[] = [
     slug: "ingles",
     nombre: "Inglés",
     oas: [
-      { oaCodigo: "OA 5", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Leer y demostrar comprensión de textos adaptados y auténticos simples, no literarios, que contengan", nucleoExamen: true, estado: "pendiente" },
-      { oaCodigo: "OA 6", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Leer comprensivamente textos no literarios, como notas, postales, invitaciones, tarjetas de saludo", nucleoExamen: true, estado: "pendiente" },
-      { oaCodigo: "OA 8", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Reaccionar a los textos leídos, expresando opiniones y sentimientos o haciendo conexiones con", nucleoExamen: true, estado: "pendiente" },
-      { oaCodigo: "OA 14", semestre: "S2", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Escribir, de acuerdo a un modelo y con apoyo de lenguaje visual, textos no literarios (como email", nucleoExamen: true, estado: "pendiente" },
-      { oaCodigo: "OA 15", semestre: "S2", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Escribir para realizar las siguientes funciones", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 5", oaId: "ing-6b-oa5", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Leer textos informativos simples", nucleoExamen: true, estado: "listo" },
+      { oaCodigo: "OA 6", oaId: "ing-6b-oa6", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Comprender distintos tipos de texto", nucleoExamen: true, estado: "listo" },
+      { oaCodigo: "OA 8", oaId: "ing-6b-oa8", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Reaccionar a lo que lees", nucleoExamen: true, estado: "listo" },
+      { oaCodigo: "OA 14", oaId: "ing-6b-oa14", semestre: "S2", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Escribir siguiendo un modelo", nucleoExamen: true, estado: "listo" },
+      { oaCodigo: "OA 15", oaId: "ing-6b-oa15", semestre: "S2", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Escribir para comunicar", nucleoExamen: true, estado: "listo" },
     ],
   },
 ];
