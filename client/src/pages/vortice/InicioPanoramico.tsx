@@ -63,7 +63,9 @@ export function InicioPanoramico({ datos, nombre, linkSiguiente, aEvaluacion, re
       (a) => a.slug === slug || a.slug.startsWith(`${slug}-`) || slug.startsWith(`${a.slug}-`),
     );
     if (!asigMalla) return [];
-    const mapa = new Map<string, typeof asigMalla.oas[number][]>();
+    const inicioVacio = datos.overview.isSuccess && !tieneAsignaturas && !siguiente;
+  const escena = ov?.track ?? "basica-5-8";
+  const mapa = new Map<string, typeof asigMalla.oas[number][]>();
     for (const oa of asigMalla.oas) {
       const arr = mapa.get(oa.unidad) ?? [];
       arr.push(oa);
@@ -80,6 +82,8 @@ export function InicioPanoramico({ datos, nombre, linkSiguiente, aEvaluacion, re
     s.deliveryMode === "aula_universal" && (s.aulaProgreso?.total ?? 0) > 0,
   );
   const tieneAsignaturas = !!ov?.subjects.length;
+  const inicioVacio = datos.overview.isSuccess && !tieneAsignaturas && !siguiente;
+  const escena = ov?.track ?? "basica-5-8";
   const mapa = datos.mapa.data?.disponible ? datos.mapa.data.resumen : null;
   const bloques = datos.bloques.data?.bloques ?? [];
   const hechos = bloques.filter((b) => b.completado).length;
@@ -87,18 +91,18 @@ export function InicioPanoramico({ datos, nombre, linkSiguiente, aEvaluacion, re
   const enPractica = mapa ? mapa.enPractica + mapa.porReforzar + mapa.porComprobar : 0;
 
   return (
-    <div className="ini">
+    <div className="ini" data-vacio={inicioVacio}>
       <section className="ini-hero" aria-labelledby="ini-saludo">
-        {ov?.track && (
+        {(ov?.track || inicioVacio) && (
           <img
-            className="ini-escena" data-tramo={ov.track}
-            src={`/images/vortice/heroes/${ov.track}-1600.webp`}
-            srcSet={`/images/vortice/heroes/${ov.track}-640.webp 640w, /images/vortice/heroes/${ov.track}-1024.webp 1024w, /images/vortice/heroes/${ov.track}-1600.webp 1600w`}
+            className="ini-escena" data-tramo={escena}
+            src={`/images/vortice/heroes/${escena}-1600.webp`}
+            srcSet={`/images/vortice/heroes/${escena}-640.webp 640w, /images/vortice/heroes/${escena}-1024.webp 1024w, /images/vortice/heroes/${escena}-1600.webp 1600w`}
             sizes="100vw" width={1600} height={686} alt="" aria-hidden="true" decoding="async" fetchPriority="high"
           />
         )}
         <div className="ini-saludo">
-          <h1 id="ini-saludo" className="ini-hola">{saludoEstudiante(new Date().getHours(), nombre)}. Tu siguiente paso</h1>
+          <h1 id="ini-saludo" className="ini-hola">{saludoEstudiante(new Date().getHours(), nombre)}{inicioVacio ? "" : ". Tu siguiente paso"}</h1>
           {datos.overview.isLoading ? (
             <div aria-busy="true"><Skeleton className="h-32 w-80 max-w-full rounded-2xl bg-white/20" /></div>
           ) : datos.overview.isError ? (
@@ -123,15 +127,16 @@ export function InicioPanoramico({ datos, nombre, linkSiguiente, aEvaluacion, re
             </>
           ) : (
             <>
-              <h2 id="ini-paso" className="ini-titulo ini-titulo-largo">Aún no tienes asignaturas</h2>
-              <p className="ini-item">Aparecerán aquí cuando estén disponibles para tu curso.</p>
+              <h2 id="ini-paso" className="ini-titulo ini-titulo-largo">Tu espacio de estudio</h2>
+              <p className="ini-item">Aún no tienes asignaturas. Tu tutor puede ayudarte a revisar tu curso.</p>
+              <Link className="ini-cta" href="/vortice/apoyo">Consultar a mi tutor <ArrowRight aria-hidden="true" /></Link>
             </>
           )}
         </div>
       </section>
 
       <div className="ini-cuerpo">
-        <section id="asignaturas" aria-labelledby="ini-asignaturas">
+        {!inicioVacio && <section id="asignaturas" aria-labelledby="ini-asignaturas">
           <h2 id="ini-asignaturas" className="ini-seccion">Mis asignaturas</h2>
           {datos.overview.isLoading ? (
             <div className="ini-grid" aria-busy="true">{[0, 1, 2, 3].map((i) => <Skeleton key={i} className="aspect-[3/4] w-full rounded-[26px] bg-white" />)}</div>
@@ -169,7 +174,7 @@ export function InicioPanoramico({ datos, nombre, linkSiguiente, aEvaluacion, re
               })}
             </ul>
           )}
-        </section>
+        </section>}
 
         {asigRutaActiva && modulosRuta.length > 0 && (
           <section aria-labelledby="ini-ruta-modulos" style={{ marginTop: 28 }}>
@@ -290,7 +295,7 @@ export function InicioPanoramico({ datos, nombre, linkSiguiente, aEvaluacion, re
               <ul className="ini-cifras">
                 {mapa && <li data-tono="dorado"><b>{mapa.dominados}</b>{mapa.dominados === 1 ? "confirmada" : "confirmadas"}</li>}
                 {mapa && <li data-tono="violeta"><b>{enPractica}</b>en práctica</li>}
-                <li data-tono="naranja"><b>{repasosTotal}</b>{repasosTotal === 1 ? "repaso" : "repasos"}</li>
+                <li data-tono="naranja">{inicioVacio && !repasosTotal ? "Sin repasos pendientes" : <><b>{repasosTotal}</b>{repasosTotal === 1 ? "repaso" : "repasos"}</>}</li>
               </ul>
             )}
             <Link className="ini-enlace" href="/vortice/conocimientos">Ver mi mapa<ArrowRight aria-hidden="true" /></Link>
@@ -312,7 +317,7 @@ export function InicioPanoramico({ datos, nombre, linkSiguiente, aEvaluacion, re
             )}
             <div className="ini-enlaces">
               <Link className="ini-enlace" href="/vortice/semana">Ver mi semana<ArrowRight aria-hidden="true" /></Link>
-              <Link className="ini-enlace" href="/vortice/apoyo">Pedir ayuda a mi tutor</Link>
+              {!inicioVacio && <Link className="ini-enlace" href="/vortice/apoyo">Pedir ayuda a mi tutor</Link>}
             </div>
           </section>
         </div>
