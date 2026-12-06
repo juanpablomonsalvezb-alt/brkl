@@ -1,0 +1,608 @@
+{
+  "id": "mat-4b-oa8",
+  "oaId": "mat-4b-oa8",
+  "curso": "4.º Básico",
+  "asignatura": "Matemática",
+  "capituloEtiqueta": "Capítulo 6 · Fracciones",
+  "fuenteMineduc": "Currículum Mineduc, Matemática 4.º Básico, OA 8. Referencias: Texto del estudiante y Casa del Saber Santillana.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Fracciones",
+      "subtituloIndice": "De qué trata y qué palabras necesitas",
+      "textoVoz": "En esta guía vas a entender qué es una fracción, a representarla de varias maneras, a encontrar fracciones equivalentes y a compararlas.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "6",
+          "etiquetaUnidad": "Fracciones · OA 8",
+          "titulo": "Fracciones con denominadores 2, 3, 4, 5, 6, 8, 10, 12 y 100"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Media pizza, un cuarto de litro o la décima parte de una colección: las fracciones expresan partes de algo que se divide en trozos iguales."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Repartir un entero en partes iguales.",
+            "Reconocer mitades y cuartos.",
+            "Contar de 2 en 2, de 5 en 5 y de 10 en 10."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Leer y escribir fracciones con distintos denominadores.",
+            "Representarlas en figuras, en grupos y en la recta numérica.",
+            "Encontrar fracciones equivalentes, compararlas y ordenarlas."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Una **fracción** representa una o varias partes iguales de un todo. Se escribe con dos números: el **denominador**, abajo, dice en cuántas partes iguales se dividió el todo; el **numerador**, arriba, dice cuántas partes se toman."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 6.1 · Partes de una fracción",
+            "pie": "En 3/8, el todo se divide en 8 y se toman 3.",
+            "nodos": [
+              {
+                "titulo": "Numerador (3)",
+                "detalle": "cuántas partes se toman"
+              },
+              {
+                "titulo": "Denominador (8)",
+                "detalle": "en cuántas partes iguales se dividió"
+              },
+              {
+                "titulo": "Lectura",
+                "detalle": "tres octavos"
+              },
+              {
+                "titulo": "Todo",
+                "detalle": "se dividió en partes del mismo tamaño"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "Una fracción solo tiene sentido si las partes son **iguales**. Dos trozos de distinto tamaño no forman mitades."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Cómo se leen",
+      "subtituloIndice": "Nombres de los denominadores",
+      "textoVoz": "Cada denominador tiene un nombre que se usa al leer la fracción.",
+      "bloques": [
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Denominador",
+            "Se lee",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              "2",
+              "medios",
+              "1/2: un medio"
+            ],
+            [
+              "3",
+              "tercios",
+              "2/3: dos tercios"
+            ],
+            [
+              "4",
+              "cuartos",
+              "3/4: tres cuartos"
+            ],
+            [
+              "5",
+              "quintos",
+              "4/5: cuatro quintos"
+            ]
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Denominador",
+            "Se lee",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              "6",
+              "sextos",
+              "5/6: cinco sextos"
+            ],
+            [
+              "8",
+              "octavos",
+              "3/8: tres octavos"
+            ],
+            [
+              "10",
+              "décimos",
+              "7/10: siete décimos"
+            ],
+            [
+              "12",
+              "doceavos",
+              "5/12: cinco doceavos"
+            ],
+            [
+              "100",
+              "centésimos",
+              "25/100: veinticinco centésimos"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Escribir una fracción",
+          "enunciado": "En una barra dividida en 5 partes iguales hay 2 pintadas. ¿Qué fracción está pintada?",
+          "pasos": [
+            "El todo se dividió en 5 partes: denominador 5.",
+            "Hay 2 partes pintadas: numerador 2.",
+            "Está pintado **2/5** (dos quintos)."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Lo que no está pintado",
+          "enunciado": "En esa barra, ¿qué fracción no está pintada?",
+          "pasos": [
+            "Hay 5 - 2 = 3 partes sin pintar.",
+            "El denominador sigue siendo 5.",
+            "No está pintado **3/5**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Contar las partes que se pintaron y llamar «denominador» a ese número. El denominador siempre cuenta **todas** las partes del todo."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Fracción de un todo",
+      "subtituloIndice": "Barras y figuras",
+      "textoVoz": "Una fracción se puede ver como una barra dividida. Comparar barras con el mismo largo permite ver qué fracciones son mayores.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Barras de fracciones"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "barras_comparacion",
+            "rotulo": "Figura 6.2 · Barras del mismo largo",
+            "pie": "Todas las barras miden lo mismo y se dividen en partes iguales.",
+            "totalPartes": 12,
+            "barras": [
+              {
+                "etiqueta": "1/2",
+                "pintadas": 6
+              },
+              {
+                "etiqueta": "1/3",
+                "pintadas": 4
+              },
+              {
+                "etiqueta": "1/4",
+                "pintadas": 3
+              },
+              {
+                "etiqueta": "1/6",
+                "pintadas": 2
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Mientras más partes tiene el todo, **más pequeña es cada parte**. Por eso 1/6 es menor que 1/2, aunque 6 sea un número mayor que 2."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Leer una barra",
+          "enunciado": "Una barra se divide en 10 partes y se pintan 7. ¿Qué fracción se pintó?",
+          "pasos": [
+            "Total de partes: 10.",
+            "Partes pintadas: 7.",
+            "Se pintaron **7/10**; quedan 3/10 sin pintar."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · El entero",
+          "enunciado": "¿Cuántos cuartos forman un entero?",
+          "pasos": [
+            "Un entero dividido en 4 partes iguales tiene 4 cuartos.",
+            "Si se toman todas, el numerador es igual al denominador.",
+            "**4/4 = 1**. También 8/8 = 1 y 100/100 = 1."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Fracción de un grupo",
+      "subtituloIndice": "Partes de una colección",
+      "textoVoz": "Una fracción también sirve para hablar de una parte de un conjunto de objetos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Calcular la fracción de una cantidad"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Para calcular una fracción de una cantidad: primero **se divide la cantidad entre el denominador** y luego **se multiplica por el numerador**. La división busca el valor de una parte y la multiplicación junta las partes que se piden."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 6.3 · Tres cuartos de 20",
+            "pie": "Primero una parte y luego las que se piden.",
+            "pasos": [
+              {
+                "etiqueta": "Dividir",
+                "expresion": "20 : 4 = 5",
+                "detalle": "cada cuarto vale 5"
+              },
+              {
+                "etiqueta": "Multiplicar",
+                "expresion": "3 · 5 = 15",
+                "detalle": "se toman tres cuartos"
+              },
+              {
+                "etiqueta": "Respuesta",
+                "expresion": "15",
+                "detalle": "tres cuartos de 20 son 15"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Un quinto",
+          "enunciado": "¿Cuánto es 2/5 de 30 alumnos?",
+          "pasos": [
+            "30 : 5 = 6 alumnos en cada quinto.",
+            "2 · 6 = 12.",
+            "Son **12** alumnos."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Con octavos",
+          "enunciado": "¿Cuánto es 3/8 de 24 galletas?",
+          "pasos": [
+            "24 : 8 = 3 galletas en cada octavo.",
+            "3 · 3 = 9.",
+            "Son **9** galletas."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 7 · Con centésimos",
+          "enunciado": "¿Cuánto es 7/100 de 200?",
+          "pasos": [
+            "200 : 100 = 2.",
+            "7 · 2 = 14.",
+            "Son **14**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "En la recta numérica",
+      "subtituloIndice": "Ubicar fracciones",
+      "textoVoz": "Las fracciones tienen un lugar en la recta, entre los números enteros.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Entre el 0 y el 1"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Para ubicar fracciones se divide el tramo entre 0 y 1 en tantas partes iguales como indica el denominador. Cada marca es un paso de tamaño igual a la fracción unitaria."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "recta_numerica",
+            "rotulo": "Figura 6.4 · Cuartos en la recta",
+            "pie": "El tramo de 0 a 1 se divide en 4 partes iguales.",
+            "min": 0,
+            "max": 1,
+            "paso": 0.25,
+            "puntos": [
+              {
+                "valor": 0,
+                "etiqueta": "0"
+              },
+              {
+                "valor": 0.25,
+                "etiqueta": "1/4"
+              },
+              {
+                "valor": 0.5,
+                "etiqueta": "2/4"
+              },
+              {
+                "valor": 0.75,
+                "etiqueta": "3/4"
+              },
+              {
+                "valor": 1,
+                "etiqueta": "4/4"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 8 · Ubicar 3/5",
+          "enunciado": "¿Dónde se ubica 3/5?",
+          "pasos": [
+            "Se divide el tramo de 0 a 1 en 5 partes iguales.",
+            "Se cuentan 3 marcas desde el 0.",
+            "3/5 queda a **tres pasos** del 0 y a dos pasos del 1."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 9 · Más allá del 1",
+          "enunciado": "Si se avanza 1/4 cinco veces, ¿dónde se llega?",
+          "pasos": [
+            "Cada salto es 1/4 y se dan 5 saltos.",
+            "4 saltos llegan a 4/4 = 1, y uno más.",
+            "Se llega a **5/4**, un poco después del 1."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Fracciones equivalentes",
+      "subtituloIndice": "Mismo valor, distinto nombre",
+      "textoVoz": "Una misma parte de un todo puede escribirse con fracciones diferentes.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Equivalentes"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Si dos fracciones nombran **la misma cantidad** del mismo todo, se llaman **equivalentes**. Se obtienen multiplicando numerador y denominador por el mismo número, o dividiéndolos por el mismo número."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Fracción",
+            "Equivalentes"
+          ],
+          "filas": [
+            [
+              "1/2",
+              "2/4, 3/6, 4/8, 5/10, 6/12, 50/100"
+            ],
+            [
+              "1/4",
+              "2/8, 3/12, 25/100"
+            ],
+            [
+              "1/5",
+              "2/10, 20/100"
+            ],
+            [
+              "1/3",
+              "2/6, 4/12"
+            ],
+            [
+              "3/4",
+              "6/8, 9/12, 75/100"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 10 · Buscar una equivalente",
+          "enunciado": "¿Qué fracción con denominador 12 equivale a 2/3?",
+          "pasos": [
+            "De 3 a 12 se multiplica por 4.",
+            "Se multiplica el numerador por 4: 2 · 4 = 8.",
+            "Equivale a **8/12**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 11 · Reducir",
+          "enunciado": "Escribe 6/8 con denominador 4.",
+          "pasos": [
+            "De 8 a 4 se divide por 2.",
+            "Se divide el numerador por 2: 6 : 2 = 3.",
+            "Equivale a **3/4**."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué 2/4 es equivalente a 1/2?",
+          "respuesta": "Porque al dividir el entero en 4 partes iguales, **2 de esas partes ocupan lo mismo que la mitad**: 2/4 = 1/2."
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Comparar y ordenar",
+      "subtituloIndice": "Mayor, menor e igual",
+      "textoVoz": "Se pueden comparar fracciones mirando su denominador, su numerador o usando 1/2 como punto de referencia.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Reglas para comparar"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Si el **denominador es igual**, es mayor la de mayor numerador: 5/8 > 3/8.",
+            "Si el **numerador es 1**, es mayor la de menor denominador: 1/3 > 1/5.",
+            "Si no se parece a ningún caso, **usa 1/2 como referencia**: 3/8 es menor que 1/2 porque 4/8 es la mitad, y 7/12 es mayor porque 6/12 es la mitad.",
+            "También puedes buscar fracciones equivalentes con el mismo denominador."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 12 · Igual denominador",
+          "enunciado": "Ordena de menor a mayor: 2/6, 5/6 y 1/6.",
+          "pasos": [
+            "Todas son sextos: se comparan los numeradores.",
+            "1 < 2 < 5.",
+            "Orden: **1/6 < 2/6 < 5/6**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 13 · Numerador 1",
+          "enunciado": "Ordena de mayor a menor: 1/6, 1/2, 1/10 y 1/3.",
+          "pasos": [
+            "Mientras mayor el denominador, más pequeña la parte.",
+            "Los denominadores de menor a mayor son 2, 3, 6 y 10.",
+            "Orden: **1/2 > 1/3 > 1/6 > 1/10**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 14 · Con 1/2 de referencia",
+          "enunciado": "¿Cuál es mayor, 3/8 o 3/5?",
+          "pasos": [
+            "3/8 es menor que 1/2, porque la mitad de 8 es 4.",
+            "3/5 es mayor que 1/2, porque la mitad de 5 está entre 2 y 3.",
+            "Es mayor **3/5**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Usar las fracciones",
+      "subtituloIndice": "Situaciones cotidianas",
+      "textoVoz": "Las fracciones aparecen al repartir, cocinar o medir. Leer bien la situación permite escribir la fracción correcta.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Aplicaciones"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 15 · Reparto",
+          "enunciado": "Una pizza se corta en 8 trozos iguales y se comen 5. ¿Qué fracción queda?",
+          "pasos": [
+            "Total: 8 trozos. Se comieron 5 y quedan 8 - 5 = 3.",
+            "El denominador se mantiene.",
+            "Queda **3/8** de la pizza."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 16 · Fracción de un grupo",
+          "enunciado": "En un curso de 36 estudiantes, 1/4 viaja en bus. ¿Cuántos son?",
+          "pasos": [
+            "36 : 4 = 9.",
+            "Un cuarto del curso son 9 estudiantes.",
+            "**9** estudiantes viajan en bus."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 17 · Comparar partes",
+          "enunciado": "Ana usó 2/5 de una cinta y Luis 3/5 de otra cinta del mismo largo. ¿Quién usó más?",
+          "pasos": [
+            "Las dos cintas tienen el mismo largo y los mismos quintos.",
+            "2 < 3.",
+            "Luis usó más: **3/5 > 2/5**."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Recomendación",
+          "parrafos": [
+            "Antes de operar o comparar, **dibuja una barra o una recta**. Una imagen evita errores de lectura."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Cierre de la guía",
+      "subtituloIndice": "Qué debes llevarte",
+      "textoVoz": "Repasa lo esencial antes de pasar a la práctica.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Resumen"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Idea",
+            "Qué recordar"
+          ],
+          "filas": [
+            [
+              "Fracción",
+              "Partes iguales: numerador arriba y denominador abajo"
+            ],
+            [
+              "Fracción de cantidad",
+              "Dividir entre el denominador y multiplicar por el numerador"
+            ],
+            [
+              "Equivalentes",
+              "Se multiplica o divide numerador y denominador por lo mismo"
+            ],
+            [
+              "Comparar",
+              "Mismo denominador, numerador 1 o referencia de 1/2"
+            ]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Errores que más se repiten",
+          "parrafos": [
+            "Dividir en partes desiguales, comparar solo los denominadores y creer que un denominador mayor significa una fracción mayor."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea final",
+          "parrafos": [
+            "Una fracción es una **relación entre una parte y el todo**. Si imaginas la barra, siempre sabrás cuál es mayor."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia para el OA 8. Referencias de alcance: Mineduc, Matemática 4.º Básico, fracciones; Santillana, Casa del Saber Matemática 4.º, Unidad 5."
+        }
+      ]
+    }
+  ]
+}

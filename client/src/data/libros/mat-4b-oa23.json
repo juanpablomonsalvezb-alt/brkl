@@ -1,0 +1,543 @@
+{
+  "id": "mat-4b-oa23",
+  "oaId": "mat-4b-oa23",
+  "curso": "4.º Básico",
+  "asignatura": "Matemática",
+  "capituloEtiqueta": "Capítulo 13 · Área",
+  "fuenteMineduc": "Currículum Mineduc, Matemática 4.º Básico, OA 23. Referencias: Texto del estudiante y Casa del Saber Santillana.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Área",
+      "subtituloIndice": "De qué trata y qué palabras necesitas",
+      "textoVoz": "En esta guía vas a comprender qué es el área, a calcularla en rectángulos y cuadrados y a expresarla en centímetros cuadrados y metros cuadrados.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "13",
+          "etiquetaUnidad": "Medición · OA 23",
+          "titulo": "Cuánta superficie cubre una figura"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Cuánto cuesta pintar una pared, cuántas baldosas cubren un piso o cuánto papel se necesita para forrar un cuaderno depende del tamaño de la superficie."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Reconocer el cuadrado y el rectángulo.",
+            "Medir longitudes en cm y m.",
+            "Multiplicar números de una y dos cifras."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Explicar qué es el área de una superficie.",
+            "Hallar cuánto cubren rectángulos y cuadrados.",
+            "Distinguir área de perímetro."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El **área** mide cuánta superficie cubre una figura. Se mide contando cuántos cuadrados de una unidad caben dentro de ella. La unidad más usada es el **centímetro cuadrado (cm²)**, que corresponde a un cuadrito con 1 cm por cada lado."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 13.1 · Dos medidas distintas",
+            "pie": "El perímetro mide el contorno y el área mide el interior.",
+            "nodos": [
+              {
+                "titulo": "Perímetro",
+                "detalle": "largo del borde, en cm o m"
+              },
+              {
+                "titulo": "Área",
+                "detalle": "superficie cubierta, en cm² o m²"
+              },
+              {
+                "titulo": "Unidad cuadrada",
+                "detalle": "cuadrado de lado 1"
+              },
+              {
+                "titulo": "Superficie",
+                "detalle": "la parte plana que se cubre"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "Para saber el área, **imagina cubrir la figura con cuadritos iguales** y contarlos."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Cubrir con cuadritos",
+      "subtituloIndice": "La unidad de área",
+      "textoVoz": "El área se puede medir contando cuadritos de 1 cm por 1 cm que cubren una superficie sin huecos ni montones.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Contar unidades cuadradas"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "modelo_area",
+            "rotulo": "Figura 13.2 · Un rectángulo cubierto",
+            "pie": "Un rectángulo de 6 columnas por 4 filas.",
+            "columnas": [
+              6
+            ],
+            "filas": [
+              4
+            ]
+          }
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En el rectángulo hay 4 filas de 6 cuadritos. Se pueden contar uno a uno o sumar fila por fila: 6 + 6 + 6 + 6 = 24. Como cada cuadrito vale **1 cm²**, el área es **24 cm²**."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Contar por filas",
+          "enunciado": "Un rectángulo tiene 5 filas de 7 cuadritos. ¿Cuántos cuadritos tiene?",
+          "pasos": [
+            "Cada fila tiene 7.",
+            "5 filas: 5 · 7 = 35.",
+            "El área es **35 cm²**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Una figura irregular",
+          "enunciado": "Una figura se cubre con 12 cuadritos completos y 6 mitades. ¿Cuál es su área?",
+          "pasos": [
+            "Dos mitades forman un cuadrito: 6 mitades son 3 cuadritos.",
+            "12 + 3 = 15.",
+            "El área es **15 cm²**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Dejar huecos o superponer cuadritos al cubrir. La unidad debe cubrir la superficie **completa y sin traslape**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Rectángulo",
+      "subtituloIndice": "Largo por ancho",
+      "textoVoz": "Contar cuadritos fila por fila es una multiplicación: filas por cuadritos de cada fila.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Fórmula del área del rectángulo"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En un rectángulo, el **largo** dice cuántos cuadritos caben en cada fila y el **ancho** dice cuántas filas hay. Por lo tanto, **área = largo · ancho**."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 13.3 · Rectángulo de 8 cm por 5 cm",
+            "pie": "El producto da la cantidad de cuadritos.",
+            "pasos": [
+              {
+                "etiqueta": "Largo",
+                "expresion": "8 cm",
+                "detalle": "cuadritos por fila"
+              },
+              {
+                "etiqueta": "Ancho",
+                "expresion": "5 cm",
+                "detalle": "número de filas"
+              },
+              {
+                "etiqueta": "Operación",
+                "expresion": "8 · 5",
+                "detalle": "filas por columnas"
+              },
+              {
+                "etiqueta": "Área",
+                "expresion": "40 cm²",
+                "detalle": "unidad cuadrada"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Pizarra",
+          "enunciado": "Una pizarra mide 3 m de largo y 1 m de ancho. ¿Cuál es su área?",
+          "pasos": [
+            "Área = largo · ancho.",
+            "3 · 1 = 3.",
+            "El área es **3 m²**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Tarjeta",
+          "enunciado": "Una tarjeta mide 12 cm de largo y 9 cm de ancho. ¿Cuál es su área?",
+          "pasos": [
+            "12 · 9 = 12 · 10 - 12.",
+            "120 - 12 = 108.",
+            "El área es **108 cm²**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Piso",
+          "enunciado": "Un piso mide 5 m por 4 m. ¿Cuántos metros cuadrados de baldosa se necesitan?",
+          "pasos": [
+            "5 · 4 = 20.",
+            "Cada baldosa de 1 m² cubre un cuadrado de 1 m por 1 m.",
+            "Se necesitan **20 m²**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Cuadrado",
+      "subtituloIndice": "Lado por lado",
+      "textoVoz": "El cuadrado es un rectángulo con todos sus lados iguales, por eso su fórmula es más corta.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Fórmula del área del cuadrado"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En un cuadrado el largo y el ancho son iguales y se llaman **lado**. El área es **lado · lado**, es decir, el lado multiplicado por sí mismo."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Lado",
+            "Cálculo",
+            "Área"
+          ],
+          "filas": [
+            [
+              "3 cm",
+              "3 · 3",
+              "9 cm²"
+            ],
+            [
+              "5 cm",
+              "5 · 5",
+              "25 cm²"
+            ],
+            [
+              "10 cm",
+              "10 · 10",
+              "100 cm²"
+            ],
+            [
+              "9 m",
+              "9 · 9",
+              "81 m²"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Cuadrado de 6 cm",
+          "enunciado": "¿Cuál es el área de un cuadrado de lado 6 cm?",
+          "pasos": [
+            "Se multiplica el lado por sí mismo.",
+            "6 · 6 = 36.",
+            "El área es **36 cm²**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 7 · Terreno",
+          "enunciado": "Un terreno cuadrado tiene 9 m de lado. ¿Cuál es su área?",
+          "pasos": [
+            "9 · 9 = 81.",
+            "La unidad es el metro cuadrado.",
+            "El área es **81 m²**."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿El área de un cuadrado de lado 4 es 8 o 16?",
+          "respuesta": "Es **16**. El área no es el doble del lado, sino el lado por sí mismo: 4 · 4 = 16 cm²."
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "cm² y m²",
+      "subtituloIndice": "Dos unidades de área",
+      "textoVoz": "Se usa el centímetro cuadrado para figuras pequeñas y el metro cuadrado para superficies grandes.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Elegir la unidad"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Unidad",
+            "Cuadrado de lado",
+            "Se usa para"
+          ],
+          "filas": [
+            [
+              "1 cm²",
+              "1 cm",
+              "una hoja, una tarjeta"
+            ],
+            [
+              "1 m²",
+              "1 m",
+              "una sala, una pared"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Como 1 m = 100 cm, un cuadrado de un metro por lado tiene 100 · 100 = **10 000 cm²**. Por eso 1 m² vale **10 000 cm²**."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 8 · Mesa en cm",
+          "enunciado": "Una mesa mide 60 cm por 40 cm. ¿Cuál es su área?",
+          "pasos": [
+            "60 · 40 = 2 400.",
+            "La unidad es el centímetro cuadrado.",
+            "El área es **2 400 cm²**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 9 · Elegir unidad",
+          "enunciado": "¿Qué unidad conviene para el área de una cancha: cm² o m²?",
+          "pasos": [
+            "Una cancha es muy grande.",
+            "En cm² los números serían enormes.",
+            "Conviene el **m²**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Escribir la respuesta con cm o m sin el cuadrado. Un área siempre lleva **unidades cuadradas**: cm² o m²."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Perímetro y área",
+      "subtituloIndice": "No son lo mismo",
+      "textoVoz": "Dos figuras pueden tener el mismo perímetro y distinta área.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Comparar"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Figura",
+            "Medidas",
+            "Perímetro",
+            "Área"
+          ],
+          "filas": [
+            [
+              "Rectángulo A",
+              "2 cm por 6 cm",
+              "16 cm",
+              "12 cm²"
+            ],
+            [
+              "Rectángulo B",
+              "4 cm por 4 cm",
+              "16 cm",
+              "16 cm²"
+            ],
+            [
+              "Rectángulo C",
+              "3 cm por 5 cm",
+              "16 cm",
+              "15 cm²"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 10 · Calcular ambos",
+          "enunciado": "Un rectángulo mide 7 cm de largo y 3 cm de ancho. ¿Cuáles son su perímetro y su área?",
+          "pasos": [
+            "Perímetro: 7 + 3 + 7 + 3 = 20.",
+            "Área: 7 · 3 = 21.",
+            "Perímetro **20 cm** y área **21 cm²**."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Un rectángulo con perímetro mayor siempre tiene área mayor?",
+          "respuesta": "No. Los rectángulos A, B y C tienen el mismo perímetro de 16 cm y áreas distintas: **12, 16 y 15 cm²**."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Para recordar",
+          "parrafos": [
+            "El perímetro se mide **alrededor**, en una dimensión: cm. El área se mide **adentro**, en dos dimensiones: cm²."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Figuras compuestas",
+      "subtituloIndice": "Sumar áreas",
+      "textoVoz": "Una figura formada por varios rectángulos se calcula sumando las áreas de sus partes.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Descomponer en rectángulos"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Se divide la figura en rectángulos que no se superpongan, se calcula el área de cada uno y se suman los resultados. También puede restarse un trozo que falta."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 11 · Figura en L",
+          "enunciado": "Una figura en L está formada por un rectángulo de 6 cm por 4 cm y otro de 3 cm por 2 cm. ¿Cuál es su área?",
+          "pasos": [
+            "Primer rectángulo: 6 · 4 = 24.",
+            "Segundo rectángulo: 3 · 2 = 6.",
+            "24 + 6 = **30 cm²**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 12 · Restar un hueco",
+          "enunciado": "Una lámina de 10 cm por 8 cm tiene un hueco cuadrado de 2 cm de lado. ¿Cuál es el área de la lámina?",
+          "pasos": [
+            "Lámina completa: 10 · 8 = 80.",
+            "Hueco: 2 · 2 = 4.",
+            "80 - 4 = **76 cm²**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Medidas que faltan",
+      "subtituloIndice": "Problemas de área",
+      "textoVoz": "A veces se conoce el área y falta una medida. Se usa la operación inversa: dividir.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Hallar un lado"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 13 · Lado que falta",
+          "enunciado": "Un rectángulo tiene área 48 cm² y ancho 6 cm. ¿Cuánto mide el largo?",
+          "pasos": [
+            "Largo · 6 = 48.",
+            "Se divide 48 : 6 = 8.",
+            "El largo mide **8 cm**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 14 · Lado del cuadrado",
+          "enunciado": "Un cuadrado tiene área 49 m². ¿Cuánto mide su lado?",
+          "pasos": [
+            "Se busca el número que, multiplicado por sí mismo, da 49.",
+            "7 · 7 = 49.",
+            "El lado mide **7 m**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 15 · Pintura",
+          "enunciado": "Una pared de 4 m por 3 m se pinta y cada litro cubre 2 m². ¿Cuántos litros se necesitan?",
+          "pasos": [
+            "Área: 4 · 3 = 12 m².",
+            "12 : 2 = 6.",
+            "Se necesitan **6 litros**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Cierre de la guía",
+      "subtituloIndice": "Qué debes llevarte",
+      "textoVoz": "Repasa lo esencial antes de pasar a la práctica.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Resumen"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Idea",
+            "Qué recordar"
+          ],
+          "filas": [
+            [
+              "Rectángulo",
+              "Área = largo · ancho"
+            ],
+            [
+              "Cuadrado",
+              "Área = lado · lado"
+            ],
+            [
+              "Unidades",
+              "cm² y m²; 1 m² = 10 000 cm²"
+            ],
+            [
+              "Perímetro y área",
+              "Son distintos: borde e interior"
+            ]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Errores que más se repiten",
+          "parrafos": [
+            "Sumar en lugar de multiplicar, olvidar el cuadrado de la unidad y confundir perímetro con área."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea final",
+          "parrafos": [
+            "Medir el área es **contar cuadritos con inteligencia**: la multiplicación hace ese conteo rápido."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia para el OA 23. Referencias de alcance: Mineduc, Matemática 4.º Básico, área de cuadrados y rectángulos; Santillana, Casa del Saber Matemática 4.º, Unidad 4."
+        }
+      ]
+    }
+  ]
+}

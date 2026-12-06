@@ -1,0 +1,495 @@
+{
+  "id": "mat-4b-oa14",
+  "oaId": "mat-4b-oa14",
+  "curso": "4.º Básico",
+  "asignatura": "Matemática",
+  "capituloEtiqueta": "Capítulo 9 · Ecuaciones e inecuaciones",
+  "fuenteMineduc": "Currículum Mineduc, Matemática 4.º Básico, OA 14. Referencias: Texto del estudiante y Casa del Saber Santillana.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Ecuaciones e inecuaciones",
+      "subtituloIndice": "De qué trata y qué palabras necesitas",
+      "textoVoz": "En esta guía vas a resolver igualdades con un valor desconocido y desigualdades sencillas, y a comprobar tus soluciones.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "9",
+          "etiquetaUnidad": "Álgebra · OA 14",
+          "titulo": "Ecuaciones e inecuaciones de un paso"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Cuánto dinero tenías antes de comprar, cuántas personas pueden subir a un ascensor o qué edad tiene alguien se descubren planteando una igualdad con un número escondido."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Sumar y restar números naturales.",
+            "Reconocer que sumar y restar son operaciones inversas.",
+            "Usar los signos =, < y >."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Plantear una ecuación para un problema.",
+            "Resolver ecuaciones de suma y de resta con una incógnita.",
+            "Resolver inecuaciones y comprobar soluciones."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Una **ecuación** es una igualdad con un valor desconocido, la **incógnita**, que se representa con una letra, como **x**, o con un cuadrito. Resolverla es hallar el valor que hace verdadera la igualdad. Una **inecuación** usa < o > en lugar de =, y puede tener varias soluciones."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 9.1 · Vocabulario",
+            "pie": "Cada parte de una ecuación tiene un nombre.",
+            "nodos": [
+              {
+                "titulo": "Incógnita",
+                "detalle": "la letra que representa el valor que se busca"
+              },
+              {
+                "titulo": "Igualdad",
+                "detalle": "dos expresiones que valen lo mismo"
+              },
+              {
+                "titulo": "Solución",
+                "detalle": "el valor que la hace verdadera"
+              },
+              {
+                "titulo": "Inecuación",
+                "detalle": "compara con < o >; puede tener muchas soluciones"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "Una ecuación es como una **balanza en equilibrio**: lo que se hace a un lado, se hace también al otro."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "La balanza",
+      "subtituloIndice": "Igualdades y equilibrio",
+      "textoVoz": "El signo igual indica que ambos lados valen lo mismo. Una balanza ayuda a verlo.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Igualdad como equilibrio"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Si en un platillo hay 12 + 3 y en el otro hay 15, la balanza está en equilibrio. Si en un lado agregas 5, para mantener el equilibrio debes **agregar 5 también al otro lado**."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Lado izquierdo",
+            "Lado derecho",
+            "¿Equilibrio?"
+          ],
+          "filas": [
+            [
+              "12 + 3",
+              "15",
+              "Sí"
+            ],
+            [
+              "20 - 4",
+              "18",
+              "No"
+            ],
+            [
+              "9 + 9",
+              "20 - 2",
+              "Sí"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Mantener el equilibrio",
+          "enunciado": "La igualdad 8 + 4 = 12 se cumple. Si se suman 5 a cada lado, ¿se mantiene?",
+          "pasos": [
+            "Lado izquierdo: 8 + 4 + 5 = 17.",
+            "Lado derecho: 12 + 5 = 17.",
+            "Sigue siendo verdadera: **17 = 17**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Romper el equilibrio",
+          "enunciado": "¿Qué pasa si se suman 5 solo al lado izquierdo de 8 + 4 = 12?",
+          "pasos": [
+            "Izquierdo: 17. Derecho: 12.",
+            "17 no es igual a 12.",
+            "La igualdad **deja de cumplirse**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Ecuaciones de suma",
+      "subtituloIndice": "Buscar el sumando que falta",
+      "textoVoz": "Cuando la incógnita está sumando con un número, se resuelve restando.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Resolver x + a = b"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En x + 7 = 15, se pregunta qué número, sumado con 7, da 15. La operación inversa de sumar 7 es **restar 7**, por lo que se hace 15 - 7 en ambos lados."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 9.2 · Resolver x + 7 = 15",
+            "pie": "Se resta lo mismo a ambos lados.",
+            "pasos": [
+              {
+                "etiqueta": "Ecuación",
+                "expresion": "x + 7 = 15",
+                "detalle": "la incógnita está sumada con 7"
+              },
+              {
+                "etiqueta": "Operación inversa",
+                "expresion": "restar 7",
+                "detalle": "a ambos lados"
+              },
+              {
+                "etiqueta": "Solución",
+                "expresion": "x = 15 - 7 = 8",
+                "detalle": "la incógnita queda sola"
+              },
+              {
+                "etiqueta": "Comprobar",
+                "expresion": "8 + 7 = 15",
+                "detalle": "la igualdad se cumple"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Con números mayores",
+          "enunciado": "Resuelve x + 25 = 60.",
+          "pasos": [
+            "Se resta 25 a ambos lados.",
+            "x = 60 - 25 = 35.",
+            "Comprueba: 35 + 25 = 60. La solución es **x = 35**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Incógnita al comienzo o al final",
+          "enunciado": "Resuelve 12 + x = 50.",
+          "pasos": [
+            "El orden de los sumandos no cambia la suma: x + 12 = 50.",
+            "x = 50 - 12 = 38.",
+            "La solución es **x = 38**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Ecuaciones de resta",
+      "subtituloIndice": "Cuando se quita algo",
+      "textoVoz": "Si la incógnita está restando, la operación inversa es sumar.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Resolver x - a = b"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En x - 6 = 9, se quitó 6 a un número y quedó 9. Para recuperar el número original se **suma 6** a ambos lados: x = 9 + 6."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Sumar para deshacer",
+          "enunciado": "Resuelve x - 6 = 9.",
+          "pasos": [
+            "Se suma 6 a ambos lados.",
+            "x = 9 + 6 = 15.",
+            "Comprueba: 15 - 6 = 9. La solución es **x = 15**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Más grande",
+          "enunciado": "Resuelve x - 18 = 32.",
+          "pasos": [
+            "Se suma 18 a ambos lados.",
+            "x = 32 + 18 = 50.",
+            "Comprueba: 50 - 18 = 32. La solución es **x = 50**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 7 · Incógnita al otro lado",
+          "enunciado": "Resuelve 9 = x - 4.",
+          "pasos": [
+            "La igualdad se puede leer al revés: x - 4 = 9.",
+            "x = 9 + 4 = 13.",
+            "La solución es **x = 13**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Restar donde correspondía sumar. En x - 6 = 9 no se obtiene 3: ese número, menos 6, daría un valor negativo. **Quitar** y **devolver** son operaciones contrarias."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Comprobar",
+      "subtituloIndice": "Reemplazar y verificar",
+      "textoVoz": "Una solución es correcta si, al reemplazar la incógnita, la igualdad se cumple.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Reemplazar el valor"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Escribe la ecuación original.",
+            "Reemplaza la letra por el valor que encontraste.",
+            "Calcula cada lado por separado.",
+            "Si ambos lados valen lo mismo, la solución es correcta."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Ecuación",
+            "Valor probado",
+            "Resultado"
+          ],
+          "filas": [
+            [
+              "x + 9 = 20",
+              "x = 11",
+              "11 + 9 = 20: sí"
+            ],
+            [
+              "x - 5 = 12",
+              "x = 7",
+              "7 - 5 = 2: no"
+            ],
+            [
+              "15 = x + 8",
+              "x = 7",
+              "7 + 8 = 15: sí"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 8 · Descartar una solución",
+          "enunciado": "¿Es x = 7 solución de x - 5 = 12?",
+          "pasos": [
+            "Se reemplaza: 7 - 5 = 2.",
+            "2 no es 12.",
+            "**No** es solución; la correcta es 12 + 5 = **17**."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Una ecuación como x + 4 = 10 puede tener dos soluciones distintas?",
+          "respuesta": "No. Con sumar y restar de un paso hay **una sola** solución: x = 6. Las inecuaciones, en cambio, pueden tener muchas."
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Inecuaciones",
+      "subtituloIndice": "Comparar en vez de igualar",
+      "textoVoz": "Las inecuaciones usan los signos < y >. Sus soluciones son todos los números que hacen verdadera la comparación.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Resolver una inecuación"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Se resuelve igual que una ecuación, pero el resultado es una **condición**: x puede ser cualquier número que cumpla la comparación. Para listar soluciones se prueba cada valor de un conjunto, por ejemplo del 0 al 20."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 9 · Menor que",
+          "enunciado": "Resuelve x + 4 < 10 con x entre 0 y 20.",
+          "pasos": [
+            "Primero se resuelve la igualdad asociada: x + 4 = 10 da x = 6.",
+            "Para que la suma sea menor que 10, x debe ser menor que 6.",
+            "Soluciones: **0, 1, 2, 3, 4 y 5**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 10 · Mayor que",
+          "enunciado": "Resuelve x - 3 > 4 con x entre 0 y 20.",
+          "pasos": [
+            "La igualdad x - 3 = 4 da x = 7.",
+            "Para que la resta sea mayor que 4, x debe ser mayor que 7.",
+            "Soluciones: **8, 9, 10, ..., 20**."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Inecuación",
+            "Frontera",
+            "Soluciones desde 0 hasta 20"
+          ],
+          "filas": [
+            [
+              "x + 4 < 10",
+              "6",
+              "0 a 5"
+            ],
+            [
+              "x - 3 > 4",
+              "7",
+              "8 a 20"
+            ],
+            [
+              "x + 5 > 12",
+              "7",
+              "8 a 20"
+            ]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Incluir el valor de la frontera. En x + 4 < 10, el 6 **no** es solución porque 6 + 4 = 10, y 10 no es menor que 10."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Problemas",
+      "subtituloIndice": "Plantear, resolver y responder",
+      "textoVoz": "Para resolver un problema, se escribe una ecuación con la incógnita y luego se interpreta la solución.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Pasos"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Elige la letra para el valor desconocido.",
+            "Escribe la ecuación con los datos del problema.",
+            "Resuélvela con la operación inversa.",
+            "Comprueba y responde con una frase."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 11 · Agua en un estanque",
+          "enunciado": "Un estanque tenía agua. Se agregaron 35 litros y quedó con 90. ¿Cuánto tenía al principio?",
+          "pasos": [
+            "La ecuación es x + 35 = 90.",
+            "x = 90 - 35 = 55.",
+            "Tenía **55 litros**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 12 · Dinero",
+          "enunciado": "Pedro tenía $ 1 500, gastó una cantidad y le quedaron $ 650. ¿Cuánto gastó?",
+          "pasos": [
+            "La ecuación es 1 500 - x = 650.",
+            "El gasto es lo que falta para llegar de 650 a 1 500: x = 1 500 - 650.",
+            "Gastó **$ 850**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 13 · Capacidad",
+          "enunciado": "Un ascensor admite menos de 400 kg. Ya hay 275 kg. ¿Cuántos kilos pueden agregarse?",
+          "pasos": [
+            "La condición es 275 + x < 400.",
+            "275 + x = 400 da x = 125.",
+            "Puede agregarse **menos de 125 kg**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Cierre de la guía",
+      "subtituloIndice": "Qué debes llevarte",
+      "textoVoz": "Repasa lo esencial antes de pasar a la práctica.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Resumen"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Idea",
+            "Qué recordar"
+          ],
+          "filas": [
+            [
+              "x + a = b",
+              "Se resta a: x = b - a"
+            ],
+            [
+              "x - a = b",
+              "Se suma a: x = b + a"
+            ],
+            [
+              "Comprobar",
+              "Se reemplaza el valor y se verifica la igualdad"
+            ],
+            [
+              "Inecuación",
+              "Tiene muchas soluciones; el valor de la frontera no entra"
+            ]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Errores que más se repiten",
+          "parrafos": [
+            "Usar la operación equivocada, no comprobar y contar la frontera de una inecuación como solución."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea final",
+          "parrafos": [
+            "Una ecuación se resuelve **deshaciendo** lo que se hizo, con la operación inversa y cuidando el equilibrio."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia para el OA 14. Referencias de alcance: Mineduc, Matemática 4.º Básico, ecuaciones e inecuaciones de un paso; Santillana, Casa del Saber Matemática 4.º, Unidad 3."
+        }
+      ]
+    }
+  ]
+}

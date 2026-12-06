@@ -1,0 +1,515 @@
+{
+  "id": "mat-4b-oa27",
+  "oaId": "mat-4b-oa27",
+  "curso": "4.º Básico",
+  "asignatura": "Matemática",
+  "capituloEtiqueta": "Capítulo 14 · Pictogramas y gráficos de barras",
+  "fuenteMineduc": "Currículum Mineduc, Matemática 4.º Básico, OA 27. Referencias: Texto del estudiante y Casa del Saber Santillana.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Datos y gráficos",
+      "subtituloIndice": "De qué trata y qué palabras necesitas",
+      "textoVoz": "En esta guía vas a extraer información de pictogramas y de gráficos de barras que usan una escala, y a expresar conclusiones con apoyo de los datos.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "14",
+          "etiquetaUnidad": "Datos · OA 27",
+          "titulo": "Pictogramas y gráficos de barras con escala"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Cuál es el deporte favorito del curso, cuántos libros se leyeron cada mes o cuántos autos pasan por una calle se pueden mostrar con gráficos que se entienden de un vistazo."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Contar y registrar datos en tablas.",
+            "Leer números y comparar cantidades.",
+            "Contar de 2 en 2, de 5 en 5 y de 10 en 10."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Leer la escala de un pictograma y de un gráfico de barras.",
+            "Obtener datos y compararlos.",
+            "Escribir conclusiones y responder preguntas con ellos."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los **datos** son la información que se recoge, por ejemplo con una encuesta. Para ordenarlos se usa una **tabla** y para mostrarlos se usan **gráficos**. El **pictograma** usa símbolos y el **gráfico de barras** usa barras. En ambos, la **escala** indica cuánto vale cada símbolo o cada marca."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 14.1 · Partes de un gráfico",
+            "pie": "Para leer bien hay que revisar cada parte.",
+            "nodos": [
+              {
+                "titulo": "Título",
+                "detalle": "dice de qué trata el gráfico"
+              },
+              {
+                "titulo": "Escala",
+                "detalle": "cuánto vale cada símbolo o marca"
+              },
+              {
+                "titulo": "Categorías",
+                "detalle": "los grupos que se comparan"
+              },
+              {
+                "titulo": "Valores",
+                "detalle": "las cantidades que muestran"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "Antes de leer un gráfico, **mira el título y la escala**. Sin la escala, los símbolos o las barras no se pueden interpretar."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Tablas",
+      "subtituloIndice": "Ordenar los datos",
+      "textoVoz": "Una tabla de conteo es el paso previo al gráfico: resume cuántas veces aparece cada dato.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Tabla de conteo"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Cuando se hace una encuesta se anota una marca por respuesta y luego se cuenta. Para contar rápido se agrupan las marcas de a 5."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Deporte",
+            "Cantidad de estudiantes"
+          ],
+          "filas": [
+            [
+              "Fútbol",
+              "25"
+            ],
+            [
+              "Básquetbol",
+              "15"
+            ],
+            [
+              "Vóleibol",
+              "10"
+            ],
+            [
+              "Natación",
+              "20"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Total de la encuesta",
+          "enunciado": "¿Cuántos estudiantes respondieron la encuesta de deportes?",
+          "pasos": [
+            "Se suman todas las cantidades.",
+            "25 + 15 + 10 + 20.",
+            "Respondieron **70** estudiantes."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Categoría mayor y menor",
+          "enunciado": "¿Qué deporte prefieren más estudiantes y cuál menos?",
+          "pasos": [
+            "El mayor valor es 25 (fútbol).",
+            "El menor valor es 10 (vóleibol).",
+            "Más: **fútbol**. Menos: **vóleibol**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Pictogramas",
+      "subtituloIndice": "Contar con símbolos",
+      "textoVoz": "En un pictograma cada símbolo representa una cantidad fija que indica la escala.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Leer un pictograma"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Si la escala dice que **cada ■ representa 5 estudiantes**, entonces para saber la cantidad se multiplica la cantidad de símbolos por 5. Un símbolo cortado a la mitad vale la mitad: 2,5 o la mitad de lo que dice la escala."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Deporte",
+            "Símbolos (■ = 5 estudiantes)"
+          ],
+          "filas": [
+            [
+              "Fútbol",
+              "■ ■ ■ ■ ■"
+            ],
+            [
+              "Básquetbol",
+              "■ ■ ■"
+            ],
+            [
+              "Vóleibol",
+              "■ ■"
+            ],
+            [
+              "Natación",
+              "■ ■ ■ ■"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Obtener un dato",
+          "enunciado": "Según el pictograma, ¿cuántos estudiantes prefieren natación?",
+          "pasos": [
+            "Hay 4 símbolos y cada uno vale 5.",
+            "4 · 5 = 20.",
+            "Prefieren natación **20** estudiantes."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Comparar",
+          "enunciado": "¿Cuántos estudiantes más prefieren fútbol que vóleibol?",
+          "pasos": [
+            "Fútbol: 5 · 5 = 25. Vóleibol: 2 · 5 = 10.",
+            "25 - 10 = 15.",
+            "Hay **15** estudiantes más."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Un símbolo a medias",
+          "enunciado": "En otro pictograma con ■ = 10 personas, una fila tiene 3 símbolos y medio. ¿Cuántas personas son?",
+          "pasos": [
+            "3 símbolos: 30 personas.",
+            "El medio símbolo vale 5.",
+            "Son **35** personas."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Barras con escala",
+      "subtituloIndice": "Leer la altura de la barra",
+      "textoVoz": "En un gráfico de barras, la altura (o el largo) de cada barra indica el valor. La escala dice cuánto vale cada marca del eje.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Leer un gráfico de barras"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Se baja desde el extremo de la barra hasta el eje con los números y se lee el valor. Si la barra termina **entre dos marcas**, se estima el valor usando la mitad o la cuarta parte del intervalo."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Mes",
+            "Libros leídos"
+          ],
+          "filas": [
+            [
+              "Marzo",
+              "12"
+            ],
+            [
+              "Abril",
+              "18"
+            ],
+            [
+              "Mayo",
+              "24"
+            ],
+            [
+              "Junio",
+              "30"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Escala de 6 en 6",
+          "enunciado": "Un gráfico muestra los libros por mes con marcas cada 6 libros (6, 12, 18, 24, 30). ¿Qué altura tiene la barra de abril?",
+          "pasos": [
+            "La barra de abril llega a la tercera marca.",
+            "Tercera marca: 3 · 6 = 18.",
+            "En abril se leyeron **18** libros."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 7 · Entre dos marcas",
+          "enunciado": "Con marcas cada 10, una barra termina justo a la mitad entre 20 y 30. ¿Qué valor tiene?",
+          "pasos": [
+            "La mitad entre 20 y 30 es 25.",
+            "El intervalo es de 10 y la mitad vale 5.",
+            "El valor es **25**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Leer la barra como si cada marca valiera 1. **Cada marca vale lo que dice la escala**: 2, 5, 10 o más."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Elegir la escala",
+      "subtituloIndice": "Qué escala conviene",
+      "textoVoz": "La escala se elige según los datos para que el gráfico se pueda leer.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Criterios"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Observa el valor mayor de los datos.",
+            "Elige una escala que permita ubicar todos los valores con pocas marcas.",
+            "Escribe los números de la escala en orden y con saltos iguales.",
+            "Verifica que todos los valores se puedan leer, aunque sea entre marcas."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Datos",
+            "Escala adecuada"
+          ],
+          "filas": [
+            [
+              "8, 12, 4, 16",
+              "de 2 en 2"
+            ],
+            [
+              "25, 15, 10, 20",
+              "de 5 en 5"
+            ],
+            [
+              "120, 90, 150, 60",
+              "de 30 en 30"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 8 · Escala para una tabla",
+          "enunciado": "Para los datos 35, 20, 50 y 15, ¿qué escala conviene?",
+          "pasos": [
+            "Todos son múltiplos de 5.",
+            "Con marcas cada 5 se ubican todos con precisión.",
+            "Conviene la **escala de 5 en 5**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 9 · Escala demasiado fina",
+          "enunciado": "Con datos hasta 150, una escala de 1 en 1 tendría 150 marcas. ¿Qué conviene?",
+          "pasos": [
+            "Un eje con tantas marcas no se puede leer.",
+            "Una escala de 10 en 10 usa solo 15 marcas.",
+            "Conviene la **escala de 10 en 10**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Construir un gráfico",
+      "subtituloIndice": "Pasos para dibujar",
+      "textoVoz": "Cuando se construye un gráfico, cada elemento debe estar completo para que otros lo entiendan.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Paso a paso"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 14.2 · Construir un gráfico",
+            "pie": "Cada paso depende del anterior.",
+            "pasos": [
+              {
+                "etiqueta": "Datos",
+                "expresion": "tabla con cantidades",
+                "detalle": "ordenados por categoría"
+              },
+              {
+                "etiqueta": "Escala",
+                "expresion": "marcas con saltos iguales",
+                "detalle": "según el valor mayor"
+              },
+              {
+                "etiqueta": "Barras",
+                "expresion": "una por categoría",
+                "detalle": "con la misma anchura"
+              },
+              {
+                "etiqueta": "Título",
+                "expresion": "qué muestra el gráfico",
+                "detalle": "ejes con nombre"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 10 · De tabla a pictograma",
+          "enunciado": "En una tabla hay 30 pasajeros en bus y 20 en tren. Con ■ = 10 pasajeros, ¿cuántos símbolos lleva cada uno?",
+          "pasos": [
+            "Bus: 30 : 10 = 3 símbolos.",
+            "Tren: 20 : 10 = 2 símbolos.",
+            "Bus lleva **3** y tren lleva **2**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 11 · Altura de una barra",
+          "enunciado": "Con escala de 5 en 5, ¿hasta qué marca se dibuja la barra de 35?",
+          "pasos": [
+            "35 : 5 = 7.",
+            "Se dibuja hasta la séptima marca.",
+            "La barra llega a la **marca 35**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Concluir",
+      "subtituloIndice": "Responder y comunicar",
+      "textoVoz": "Un gráfico sirve para responder preguntas y tomar decisiones. Las conclusiones deben apoyarse en los datos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Tipos de preguntas"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Pregunta",
+            "Cómo se responde"
+          ],
+          "filas": [
+            [
+              "¿Cuál es el mayor o el menor?",
+              "Se busca el símbolo o barra más alto o más bajo"
+            ],
+            [
+              "¿Cuánto más?",
+              "Se restan dos valores"
+            ],
+            [
+              "¿Cuántos en total?",
+              "Se suman todos los valores"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 12 · Conclusión",
+          "enunciado": "Con la encuesta de deportes, ¿qué se puede decir?",
+          "pasos": [
+            "Fútbol: 25 de 70 estudiantes.",
+            "Es la opción mayor, pero no la mayoría absoluta: 25 es menos que la mitad de 70.",
+            "**Fútbol es la preferida**, aunque no la elige más de la mitad."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 13 · Un patrón",
+          "enunciado": "Los libros leídos crecen 12, 18, 24, 30. ¿Qué se espera en julio?",
+          "pasos": [
+            "Cada mes se leen 6 libros más.",
+            "30 + 6 = 36.",
+            "Se esperan **36** libros, si continúa el patrón."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Comunicar",
+          "parrafos": [
+            "Una buena conclusión dice **qué dato destaca**, **cuánto** y **qué significa** en el contexto."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Errores y cierre",
+      "subtituloIndice": "Qué debes llevarte",
+      "textoVoz": "Revisa los errores más comunes antes de pasar a la práctica.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Resumen"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Idea",
+            "Qué recordar"
+          ],
+          "filas": [
+            [
+              "Pictograma",
+              "Cada símbolo vale lo que dice la escala"
+            ],
+            [
+              "Barras",
+              "Cada marca del eje vale lo que dice la escala"
+            ],
+            [
+              "Conclusión",
+              "Se apoya en datos: mayor, menor, diferencia y total"
+            ]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Errores que más se repiten",
+          "parrafos": [
+            "No mirar la escala, contar símbolos sin multiplicar, confundir el valor de una marca con su posición y sacar conclusiones que los datos no permiten."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea final",
+          "parrafos": [
+            "Un gráfico es una **historia contada con datos**. Si lees bien la escala, podrás contarla con exactitud."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia para el OA 27. Referencias de alcance: Mineduc, Matemática 4.º Básico, pictogramas y gráficos de barras; Santillana, Casa del Saber Matemática 4.º, Unidad 8."
+        }
+      ]
+    }
+  ]
+}

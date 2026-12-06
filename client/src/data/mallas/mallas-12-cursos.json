@@ -927,129 +927,143 @@
       "oas": [
         {
           "oaCodigo": "OA 1",
+          "oaId": "mat-4b-oa1",
           "semestre": "S1",
           "unidad": "Módulo 1",
           "semanas": "Sem. 1–7",
-          "titulo": "Representar y describir números del 0 al 10 000",
+          "titulo": "Números hasta 10 000",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 3",
+          "oaId": "mat-4b-oa3",
           "semestre": "S1",
           "unidad": "Módulo 1",
           "semanas": "Sem. 1–7",
-          "titulo": "Demostrar que comprenden la adición y la sustracción de números hasta 1 000",
+          "titulo": "Sumas y restas hasta 1 000",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 5",
+          "oaId": "mat-4b-oa5",
           "semestre": "S1",
           "unidad": "Módulo 1",
           "semanas": "Sem. 1–7",
-          "titulo": "Demostrar que comprenden la multiplicación de números de tres dígitos por números de un dígito",
+          "titulo": "Multiplicar tres cifras por una cifra",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 6",
+          "oaId": "mat-4b-oa6",
           "semestre": "S1",
           "unidad": "Módulo 1",
           "semanas": "Sem. 1–7",
-          "titulo": "Demostrar que comprenden la división con dividendos de dos dígitos y divisores de un dígito",
+          "titulo": "División por una cifra",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 7",
+          "oaId": "mat-4b-oa7",
           "semestre": "S1",
           "unidad": "Módulo 2",
           "semanas": "Sem. 8–15",
-          "titulo": "Resolver problemas rutinarios y no rutinarios en contextos cotidianos, que incluyan dinero",
+          "titulo": "Problemas con dinero",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 8",
+          "oaId": "mat-4b-oa8",
           "semestre": "S1",
           "unidad": "Módulo 2",
           "semanas": "Sem. 8–15",
-          "titulo": "Demostrar que comprende las fracciones con denominadores 100, 12, 10, 8, 6, 5, 4, 3, 2",
+          "titulo": "Fracciones",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 9",
+          "oaId": "mat-4b-oa9",
           "semestre": "S1",
           "unidad": "Módulo 2",
           "semanas": "Sem. 8–15",
-          "titulo": "Resolver adiciones y sustracciones de fracciones con igual denominador (denominadores 100, 12, 10, 8, 6",
+          "titulo": "Sumar y restar fracciones",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 13",
+          "oaId": "mat-4b-oa13",
           "semestre": "S1",
           "unidad": "Módulo 2",
           "semanas": "Sem. 8–15",
-          "titulo": "Identificar y describir patrones numéricos en tablas que involucren una operación, de manera manual y/o",
+          "titulo": "Patrones numéricos en tablas",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 14",
+          "oaId": "mat-4b-oa14",
           "semestre": "S2",
           "unidad": "Módulo 3",
           "semanas": "Sem. 16–21",
-          "titulo": "Resolver ecuaciones e inecuaciones de un paso que involucren adiciones y sustracciones, comprobando los",
+          "titulo": "Ecuaciones e inecuaciones",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 17",
+          "oaId": "mat-4b-oa17",
           "semestre": "S2",
           "unidad": "Módulo 3",
           "semanas": "Sem. 16–21",
-          "titulo": "Demostrar que comprenden una línea de simetría",
+          "titulo": "Línea de simetría",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 18",
+          "oaId": "mat-4b-oa18",
           "semestre": "S2",
           "unidad": "Módulo 3",
           "semanas": "Sem. 16–21",
-          "titulo": "Trasladar, rotar y reflejar figuras 2D",
+          "titulo": "Trasladar, reflejar y rotar",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 22",
+          "oaId": "mat-4b-oa22",
           "semestre": "S2",
           "unidad": "Módulo 4",
           "semanas": "Sem. 22–27",
-          "titulo": "Medir longitudes con unidades estandarizadas (m, cm) y realizar transformaciones entre estas unidades (m",
+          "titulo": "Longitudes: metros y centímetros",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 23",
+          "oaId": "mat-4b-oa23",
           "semestre": "S2",
           "unidad": "Módulo 4",
           "semanas": "Sem. 22–27",
-          "titulo": "Demostrar que comprenden el concepto de área de un rectángulo y de un cuadrado",
+          "titulo": "Área de rectángulos y cuadrados",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 27",
+          "oaId": "mat-4b-oa27",
           "semestre": "S2",
           "unidad": "Módulo 4",
           "semanas": "Sem. 22–27",
-          "titulo": "Leer e interpretar pictogramas y gráficos de barra simple con escala y comunicar sus conclusiones",
+          "titulo": "Pictogramas y gráficos de barras",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         }
       ]
     },
