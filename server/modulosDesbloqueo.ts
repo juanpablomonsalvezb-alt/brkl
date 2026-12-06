@@ -8,6 +8,7 @@ import * as schema from "@shared/schema";
 import { obtenerLeccionAulaDesdeDb, obtenerLeccionesAulaDesdeDb } from "./aulaUniversalDb";
 import { obtenerLeccionPrivadaPorOa } from "./aulaUniversalCatalogo";
 import { buscarClave5bServidor } from "./claves5bServidor";
+import { buscarClave6bServidor } from "./claves6bServidor";
 
 export const evaluarPruebaModuloSchema = z.object({
   levelSubjectId: z.string().min(1),
@@ -66,7 +67,7 @@ async function resolverRespuestaCorrecta(
     if (ej?.respuestaCorrecta) return ej.respuestaCorrecta;
   }
 
-  const clave5b = buscarClave5bServidor(preguntaId);
+  const clave5b = buscarClave5bServidor(preguntaId) ?? buscarClave6bServidor(preguntaId);
   if (clave5b) return clave5b.correcta;
 
   const qRes = await client.execute({
