@@ -1,0 +1,537 @@
+{
+  "id": "his-5b-oa6",
+  "oaId": "his-5b-oa6",
+  "curso": "5.º Básico",
+  "asignatura": "Historia, Geografía y Ciencias Sociales",
+  "capituloEtiqueta": "Capítulo 5 · La Colonia: economía y sociedad",
+  "fuenteMineduc": "Currículum Mineduc, Historia, Geografía y Ciencias Sociales 5.º Básico, OA 6. Referencias: Texto del estudiante y Casa del Saber Santillana.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "La Colonia",
+      "subtituloIndice": "De qué trata y qué necesitas",
+      "textoVoz": "En esta guía vas a conocer cómo se organizaban la economía y la sociedad durante la Colonia, y cómo nació una población mestiza.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "5",
+          "etiquetaUnidad": "La Colonia · OA 6",
+          "titulo": "La Colonia: economía, sociedad y mestizaje"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Durante más de dos siglos, gran parte de América fue gobernada desde España. En ese tiempo se formó una sociedad nueva."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Explicar en qué consistió la conquista.",
+            "Reconocer consecuencias del encuentro entre mundos.",
+            "Leer una línea de tiempo."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Describir la dependencia de las colonias.",
+            "Explicar las actividades económicas y el trabajo indígena.",
+            "Caracterizar la sociedad colonial y el mestizaje."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Llamamos **Colonia** al período que va desde que se asienta el dominio español hasta los procesos de independencia de comienzos del siglo XIX."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "linea_tiempo",
+            "rotulo": "Figura 5.1 · Ubicar el período",
+            "pie": "Las fechas son referenciales.",
+            "hitos": [
+              {
+                "fecha": "Siglo XVI",
+                "titulo": "Conquista",
+                "detalle": "Llegan y se instalan los españoles"
+              },
+              {
+                "fecha": "Siglos XVII y XVIII",
+                "titulo": "Colonia",
+                "detalle": "Se consolida la nueva sociedad"
+              },
+              {
+                "fecha": "Desde 1810",
+                "titulo": "Independencia",
+                "detalle": "Chile inicia su camino propio"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "Las **colonias** eran territorios que dependían de otro país. Ese país que mandaba se llama **metrópoli**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Gobernar a distancia",
+      "subtituloIndice": "La metrópoli y sus instituciones",
+      "textoVoz": "El rey vivía muy lejos. Por eso creó territorios, cargos e instituciones para gobernar América.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Un imperio organizado"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El rey de España tenía la máxima autoridad. Como no podía estar en América, dividió el territorio en **virreinatos** y otras unidades menores. Chile era una **capitanía general** o gobernación que dependía del Virreinato del Perú."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Institución o cargo",
+            "Dónde",
+            "Función principal"
+          ],
+          "filas": [
+            [
+              "Consejo de Indias",
+              "España",
+              "Asesorar al rey y proponer leyes y autoridades"
+            ],
+            [
+              "Casa de Contratación",
+              "España",
+              "Controlar el comercio con América"
+            ],
+            [
+              "Virrey",
+              "América",
+              "Representar al rey en un virreinato"
+            ],
+            [
+              "Gobernador",
+              "América",
+              "Administrar una gobernación, como Chile"
+            ],
+            [
+              "Real Audiencia",
+              "América",
+              "Impartir justicia"
+            ],
+            [
+              "Cabildo",
+              "Ciudad",
+              "Resolver asuntos locales: obras, precios y orden"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El **cabildo** era el espacio donde podían participar los vecinos con propiedades, incluidos los criollos."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · ¿A quién acudir?",
+          "enunciado": "En una ciudad colonial hay que arreglar el empedrado de una calle. ¿Qué institución lo ve?",
+          "pasos": [
+            "Es un asunto de la ciudad.",
+            "No requiere al rey ni a un virrey.",
+            "Corresponde al **cabildo**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Comercio y economía",
+      "subtituloIndice": "Producir para la metrópoli",
+      "textoVoz": "La economía colonial giraba en torno a las necesidades de España. El comercio estaba controlado.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "El monopolio comercial"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Las colonias, en general, **solo podían comerciar con España**. A esa regla se le llama **monopolio comercial**. América entregaba materias primas, como metales y productos de la tierra, y recibía mercancías elaboradas. En el siglo XVIII la regla se hizo algo más flexible."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "En Chile",
+            "Rasgo"
+          ],
+          "filas": [
+            [
+              "Lavaderos de oro",
+              "Principal fuente de riqueza hacia 1550 a 1600"
+            ],
+            [
+              "Estancias",
+              "Grandes terrenos ganaderos del siglo XVII: cuero y sebo"
+            ],
+            [
+              "Haciendas",
+              "Desde fines del XVII: trigo, ganado, cuero y charqui"
+            ]
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 5.2 · El recorrido de un producto",
+            "pie": "Ejemplo simplificado.",
+            "pasos": [
+              {
+                "etiqueta": "Hacienda",
+                "expresion": "producir",
+                "detalle": "trabajadores del campo"
+              },
+              {
+                "etiqueta": "Puerto",
+                "expresion": "embarcar",
+                "detalle": "hacia el Perú u otro destino permitido"
+              },
+              {
+                "etiqueta": "Autoridad",
+                "expresion": "cobrar",
+                "detalle": "impuestos para la Corona"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué a España le convenía el monopolio?",
+          "respuesta": "Porque se quedaba con las ganancias del intercambio y podía cobrar impuestos, sin competencia de otros reinos."
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Trabajo indígena",
+      "subtituloIndice": "Encomienda, mita, esclavitud",
+      "textoVoz": "Gran parte del trabajo lo hicieron personas indígenas, muchas veces por la fuerza.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Sistemas de trabajo obligado"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Sistema",
+            "En qué consistía"
+          ],
+          "filas": [
+            [
+              "Encomienda",
+              "Un grupo indígena era asignado a un español para trabajar o pagar tributo; él debía protegerlo y evangelizarlo"
+            ],
+            [
+              "Mita",
+              "Turnos obligatorios de trabajo durante parte del año, idea tomada de los incas"
+            ],
+            [
+              "Repartimiento",
+              "Traslado forzoso de indígenas al lugar donde faltaba mano de obra"
+            ],
+            [
+              "Esclavitud",
+              "Indígenas capturados en guerra y vendidos; permitida legalmente desde 1608"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Algunos religiosos denunciaron abusos. La Corona dictó normas llamadas **tasas**, como la de Santillán (1559) y la de Gamboa (1580), aunque no siempre se cumplieron. La encomienda se abolió en Chile en el siglo XVIII."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "También llegaron personas africanas **esclavizadas**, cuya condición pasaba a sus hijos."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Distinguir sistemas",
+          "enunciado": "Una comunidad envía por turnos a algunos hombres a una mina durante unos meses. ¿Qué sistema es?",
+          "pasos": [
+            "Hay turnos y duración limitada.",
+            "No se entrega el grupo a un encomendero.",
+            "Es la **mita**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Creer que en la encomienda el español era dueño de las personas como de un objeto. Legalmente era un encargo con deberes, aunque en la práctica hubo graves abusos."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Una sociedad jerárquica",
+      "subtituloIndice": "El lugar según el origen",
+      "textoVoz": "La sociedad colonial estaba ordenada en grupos. El lugar de cada persona dependía mucho de su nacimiento.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Los grupos sociales"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Grupo",
+            "Quiénes eran",
+            "Situación"
+          ],
+          "filas": [
+            [
+              "Peninsulares",
+              "Nacidos en España",
+              "Ocupaban los principales cargos"
+            ],
+            [
+              "Criollos",
+              "Hijos de europeos nacidos en América",
+              "Podían tener riqueza y tierras, con menos acceso a altos cargos"
+            ],
+            [
+              "Mestizos",
+              "De origen europeo e indígena",
+              "Oficios, trabajo rural, pequeño comercio"
+            ],
+            [
+              "Indígenas",
+              "Pueblos originarios",
+              "Obligados a distintos trabajos"
+            ],
+            [
+              "Africanos y descendientes",
+              "Muchos esclavizados",
+              "Los menos derechos"
+            ]
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 5.3 · Una pirámide social",
+            "pie": "Arriba pocos con mucho poder; abajo muchos con poco.",
+            "nodos": [
+              {
+                "titulo": "Cima",
+                "detalle": "Peninsulares y criollos ricos"
+              },
+              {
+                "titulo": "Centro",
+                "detalle": "Mestizos y otros grupos libres"
+              },
+              {
+                "titulo": "Base",
+                "detalle": "Indígenas y personas esclavizadas"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Rasgo clave",
+          "parrafos": [
+            "Era una sociedad **estratificada**: cambiar de grupo era muy difícil."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Mestizaje",
+      "subtituloIndice": "Mezcla de personas y culturas",
+      "textoVoz": "El mestizaje fue la mezcla de personas de distinto origen, y también de sus costumbres.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Biológico y cultural"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El **mestizaje** biológico es la descendencia de personas de distinto origen: **mestizos** (europeo e indígena), **mulatos** (europeo y africano) y **zambos** (indígena y africano). El mestizaje cultural mezcla lenguas, comidas, vestimentas y creencias."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Cuando dos culturas se influyen y cada una toma elementos de la otra se habla de **sincretismo**."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Ámbito",
+            "Ejemplo de mezcla en Chile"
+          ],
+          "filas": [
+            [
+              "Idioma",
+              "Español con palabras quechuas y mapuches, como cancha o pololo"
+            ],
+            [
+              "Comida",
+              "Trigo y carne europeos junto a maíz, papas y porotos"
+            ],
+            [
+              "Creencias",
+              "Fiestas religiosas con bailes y prácticas locales"
+            ]
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Con el paso de la Colonia, ¿qué grupo creció hasta ser muy numeroso?",
+          "respuesta": "La población mestiza."
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Iglesia y vida en la ciudad",
+      "subtituloIndice": "Religión, educación y costumbres",
+      "textoVoz": "La Iglesia estaba presente en casi toda la vida colonial: la fe, la enseñanza y las fiestas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "El papel de la Iglesia católica"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La Iglesia se encargó de **evangelizar**, es decir, difundir el cristianismo. Órdenes como franciscanos, dominicos, mercedarios y jesuitas fundaron misiones y colegios; también hubo conventos de mujeres. Los **jesuitas** llegaron a Chile en 1593 y fueron expulsados en 1767."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La Corona y la Iglesia tenían un acuerdo, el **patronato**: el rey apoyaba a la Iglesia y a cambio intervenía en el nombramiento de sus autoridades."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Vida cotidiana"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Familias acomodadas organizaban **tertulias** en sus casas.",
+            "Los sectores populares se divertían en las **chinganas**.",
+            "En el campo había faenas festivas como la **trilla**, la vendimia y el rodeo.",
+            "Las ciudades se trazaban como un damero, con una plaza principal."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Legado",
+          "parrafos": [
+            "Parte de nuestro **patrimonio** nace entonces: idioma, fiestas religiosas, trazado de ciudades y tradiciones campesinas."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Pensar la Colonia",
+      "subtituloIndice": "Cambios, continuidades y fuentes",
+      "textoVoz": "Para estudiar la historia comparamos qué cambió y qué se mantuvo, usando evidencias.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cambio y continuidad"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un **cambio** es algo que se transforma; una **continuidad** es algo que permanece."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Comparar",
+          "enunciado": "La plaza como centro de la ciudad, en la Colonia y hoy.",
+          "pasos": [
+            "Entonces rodeaban la plaza edificios importantes.",
+            "Hoy muchas ciudades mantienen ese centro.",
+            "Es una **continuidad**; en cambio, las personas esclavizadas ya no existen legalmente: eso es un **cambio**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Leer una fuente",
+          "enunciado": "Un grabado muestra a vendedores ambulantes. ¿Qué informa?",
+          "pasos": [
+            "Muestra oficios y vestimentas.",
+            "Hay que saber quién lo hizo y cuándo.",
+            "Es útil como evidencia, pero se contrasta con otras fuentes."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Practica",
+      "subtituloIndice": "Ejercicios para tu cuaderno",
+      "textoVoz": "Es tu turno de practicar.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ahora tú"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Responde en tu cuaderno antes de mirar la página siguiente."
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Explica la diferencia entre colonia y metrópoli.",
+            "Una persona nacida en Chile, hija de españoles, ¿a qué grupo pertenecía?",
+            "¿Qué institución española controlaba el comercio con América?",
+            "Compara estancia y hacienda: ¿en qué se especializaba cada una?",
+            "Un indígena es capturado en combate y vendido. ¿Qué sistema es y desde qué año fue legal?",
+            "Da un ejemplo de mestizaje cultural que veas hoy."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 10,
+      "tituloCorto": "Respuestas",
+      "subtituloIndice": "Compara y corrige",
+      "textoVoz": "Compara tus respuestas. Si una respuesta abierta usa otras palabras, revisa que tenga la misma idea central.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas comentadas"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "La colonia es el territorio dependiente; la metrópoli es el país que la gobierna, en este caso España.",
+            "Era **criolla**.",
+            "La **Casa de Contratación**.",
+            "La estancia, en ganado (cuero y sebo); la hacienda sumó el cultivo de trigo junto a la ganadería.",
+            "**Esclavitud** indígena, permitida desde 1608.",
+            "Respuesta abierta. Por ejemplo, usar la palabra cancha o comer platos que juntan maíz y carne de vacuno."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Cómo corregirte",
+          "parrafos": [
+            "Si fallaste, vuelve a la página del tema y explica con tus palabras por qué la respuesta es esa."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia. Referencias de alcance: Mineduc, Historia, Geografía y Ciencias Sociales 5.º Básico (2026); Santillana, Casa del Saber Sociedad 5.º Básico."
+        }
+      ]
+    }
+  ]
+}

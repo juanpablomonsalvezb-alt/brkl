@@ -1,0 +1,521 @@
+{
+  "id": "his-5b-oa13",
+  "oaId": "his-5b-oa13",
+  "curso": "5.º Básico",
+  "asignatura": "Historia, Geografía y Ciencias Sociales",
+  "capituloEtiqueta": "Capítulo 7 · Derechos y su resguardo",
+  "fuenteMineduc": "Currículum Mineduc, Historia, Geografía y Ciencias Sociales 5.º Básico, OA 13. Referencias: Texto del estudiante y Casa del Saber Santillana.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Tus derechos",
+      "subtituloIndice": "De qué trata y qué necesitas",
+      "textoVoz": "En esta guía vas a conocer qué son los derechos, dónde están escritos y quiénes los protegen.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "7",
+          "etiquetaUnidad": "Formación ciudadana · OA 13",
+          "titulo": "Derechos de las personas y su resguardo"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Por el solo hecho de ser persona tienes derechos. Respetarlos es la base de una sociedad justa."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Reconocer normas en tu casa y colegio.",
+            "Dar ejemplos de buen trato.",
+            "Distinguir entre necesidad y deseo."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Explicar qué es un derecho y sus características.",
+            "Citar derechos de la Constitución y de la niñez.",
+            "Identificar quiénes deben respetarlos y a quién acudir."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un **derecho** es algo que toda persona puede exigir y que las leyes protegen, como estudiar, recibir atención de salud o expresar su opinión."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "Cada persona, sin excepción, es **sujeto de derecho**, sin distinción de edad, género, origen o condición económica."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Características",
+      "subtituloIndice": "Cómo son los derechos humanos",
+      "textoVoz": "Los derechos humanos tienen características que nadie puede quitarles.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Rasgos de los derechos humanos"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Característica",
+            "Significa que"
+          ],
+          "filas": [
+            [
+              "Universales",
+              "Son de todas las personas"
+            ],
+            [
+              "Naturales",
+              "Nacen de ser persona; el Estado los reconoce"
+            ],
+            [
+              "Inalienables",
+              "No se pueden quitar, vender ni renunciar"
+            ],
+            [
+              "Indivisibles",
+              "Se relacionan; afectar uno perjudica a otros"
+            ],
+            [
+              "Dinámicos",
+              "Su reconocimiento puede ampliarse con el tiempo"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · ¿Qué característica?",
+          "enunciado": "Alguien dice: te doy dinero y renuncias a tu libertad.",
+          "pasos": [
+            "Un derecho no se negocia.",
+            "La propuesta es inválida.",
+            "Se vincula con que son **inalienables**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Derechos conectados",
+          "enunciado": "Un niño sin atención médica falta mucho al colegio.",
+          "pasos": [
+            "Falla el derecho a la salud.",
+            "Eso afecta su educación.",
+            "Muestra que son **indivisibles**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Una conquista histórica",
+      "subtituloIndice": "Declaraciones y acuerdos",
+      "textoVoz": "Los derechos no siempre se reconocieron a todos. Costó mucho tiempo lograrlo.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Hitos"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "linea_tiempo",
+            "rotulo": "Figura 7.1 · Reconocimiento de los derechos",
+            "pie": "Cada documento amplió la protección.",
+            "hitos": [
+              {
+                "fecha": "1789",
+                "titulo": "Declaración francesa",
+                "detalle": "Derechos del Hombre y del Ciudadano"
+              },
+              {
+                "fecha": "1948",
+                "titulo": "Declaración Universal",
+                "detalle": "Naciones Unidas, 30 artículos"
+              },
+              {
+                "fecha": "1959",
+                "titulo": "Declaración del Niño",
+                "detalle": "Principios para la niñez"
+              },
+              {
+                "fecha": "1969",
+                "titulo": "Convención Americana",
+                "detalle": "Pacto de San José"
+              },
+              {
+                "fecha": "1989",
+                "titulo": "Convención del Niño",
+                "detalle": "Obliga a los Estados que la ratifican"
+              },
+              {
+                "fecha": "1990",
+                "titulo": "Chile",
+                "detalle": "Ratifica la Convención del Niño"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La **Declaración Universal de Derechos Humanos** parte afirmando en su artículo 1 que desde el nacimiento todos somos libres y valemos lo mismo en dignidad y derechos."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué en 1789 no todos quedaron protegidos?",
+          "respuesta": "Porque muchos de esos derechos se aplicaron solo a hombres; las mujeres y otros grupos quedaron fuera."
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "La Constitución",
+      "subtituloIndice": "La ley fundamental de Chile",
+      "textoVoz": "La Constitución es la ley más importante del país y enumera derechos de las personas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Derechos en la Constitución"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La **Constitución Política de la República** organiza el Estado. Su **artículo 1** reconoce que desde que nacemos tenemos libertad e igual dignidad. Su **artículo 19** enumera los derechos que asegura a todas las personas."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Derecho del artículo 19",
+            "Ejemplo en la vida diaria"
+          ],
+          "filas": [
+            [
+              "A la vida e integridad física y psíquica",
+              "Nadie puede agredirte"
+            ],
+            [
+              "Igualdad ante la ley",
+              "Las leyes valen para todos"
+            ],
+            [
+              "A la protección de la salud",
+              "Atenderte en un consultorio"
+            ],
+            [
+              "A la educación",
+              "Asistir al colegio"
+            ],
+            [
+              "Libertad de opinión",
+              "Expresar lo que piensas con respeto"
+            ],
+            [
+              "A vivir en un medio ambiente libre de contaminación",
+              "Exigir aire y agua limpios"
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Supremacía constitucional",
+          "parrafos": [
+            "Las demás leyes **no pueden contradecir** la Constitución."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Derechos de la niñez",
+      "subtituloIndice": "Convención del Niño",
+      "textoVoz": "Niñas y niños necesitan protección especial. Por eso existe una convención dedicada a ellos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cuatro principios"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 7.2 · Principios de la Convención",
+            "pie": "Guían todos sus artículos.",
+            "nodos": [
+              {
+                "titulo": "No discriminación",
+                "detalle": "Todos por igual"
+              },
+              {
+                "titulo": "Interés superior",
+                "detalle": "Elegir lo mejor para el niño"
+              },
+              {
+                "titulo": "Vida y desarrollo",
+                "detalle": "Crecer protegido"
+              },
+              {
+                "titulo": "Participación",
+                "detalle": "Ser escuchado"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Artículo de la Convención",
+            "Derecho"
+          ],
+          "filas": [
+            [
+              "Artículo 7",
+              "Nombre y nacionalidad"
+            ],
+            [
+              "Artículo 12",
+              "Opinar y ser escuchado en lo que le afecta"
+            ],
+            [
+              "Artículo 19",
+              "Protección contra el maltrato"
+            ],
+            [
+              "Artículo 24",
+              "Salud"
+            ],
+            [
+              "Artículo 28",
+              "Educación"
+            ],
+            [
+              "Artículo 31",
+              "Descanso, juego y recreación"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Reconocer el derecho",
+          "enunciado": "En una familia se pregunta a la hija su opinión antes de cambiarla de colegio.",
+          "pasos": [
+            "Es una decisión que la afecta.",
+            "Se escucha su voz.",
+            "Se respeta el **artículo 12**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Quién respeta",
+      "subtituloIndice": "Pares, comunidad y Estado",
+      "textoVoz": "Los derechos deben ser respetados por tus compañeros, por la comunidad y por el Estado.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Tres niveles de responsabilidad"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 7.3 · De lo cercano a lo nacional",
+            "pie": "Todos tienen una parte.",
+            "pasos": [
+              {
+                "etiqueta": "Pares",
+                "expresion": "respetar",
+                "detalle": "compañeros y amigos"
+              },
+              {
+                "etiqueta": "Comunidad",
+                "expresion": "cuidar",
+                "detalle": "familia, colegio, vecinos"
+              },
+              {
+                "etiqueta": "Estado",
+                "expresion": "garantizar",
+                "detalle": "leyes e instituciones"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El **Estado** es el principal garante: debe reconocer, respetar, promover y proteger los derechos. Las personas también pueden observar y denunciar vulneraciones."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "**Vulnerar** un derecho es no respetarlo. **Discriminar** es tratar a alguien de forma injusta por su origen, género, discapacidad, religión u otro motivo."
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Creer que solo el Estado respeta derechos. Una burla constante entre compañeros también los afecta."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Instituciones",
+      "subtituloIndice": "A quién acudir",
+      "textoVoz": "En Chile existen instituciones que ayudan a proteger derechos. Es útil saber cuál sirve en cada caso.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Instituciones que resguardan"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Institución",
+            "Para qué sirve"
+          ],
+          "filas": [
+            [
+              "Tribunales de Justicia",
+              "Resolver conflictos y sancionar según la ley"
+            ],
+            [
+              "Carabineros de Chile",
+              "Proteger el orden y recibir denuncias"
+            ],
+            [
+              "Defensoría de la Niñez",
+              "Difundir y proteger derechos de niñas y niños"
+            ],
+            [
+              "Instituto Nacional de Derechos Humanos",
+              "Promover y proteger los derechos humanos"
+            ],
+            [
+              "SERNAC",
+              "Orientar y defender a consumidores"
+            ],
+            [
+              "Superintendencia de Educación",
+              "Recibir denuncias del ámbito escolar"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Si algo te daña o te asusta, habla primero con un **adulto de confianza**: familia, profesor o profesora, orientador."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Elegir institución",
+          "enunciado": "Una tienda no cumple la garantía de un producto.",
+          "pasos": [
+            "Es un problema de consumo.",
+            "Se puede reclamar.",
+            "Orienta el **SERNAC**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Opinar con fundamentos",
+      "subtituloIndice": "Evidencias para defender derechos",
+      "textoVoz": "Para opinar bien sobre derechos necesitas una idea y razones que la apoyen.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Opinión y evidencia"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Elige el tema.",
+            "Di tu opinión con claridad.",
+            "Agrega una razón o dato confiable.",
+            "Escucha otra postura y responde con respeto."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Opinión fundamentada",
+          "enunciado": "Tema: el recreo.",
+          "pasos": [
+            "Opinión: el recreo debe respetarse.",
+            "Razón: la Convención reconoce el derecho al juego y descanso en su artículo 31.",
+            "La opinión queda **apoyada** en una norma."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Es lo mismo decir no me gusta que dar un argumento?",
+          "respuesta": "No. El argumento entrega razones que otras personas pueden revisar."
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Practica",
+      "subtituloIndice": "Ejercicios para tu cuaderno",
+      "textoVoz": "Practica identificando derechos e instituciones.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ahora tú"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Responde en tu cuaderno antes de mirar la página siguiente."
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "¿Qué significa que los derechos sean universales?",
+            "¿Qué documento de 1948 reúne 30 artículos sobre derechos?",
+            "Una niña no puede inscribirse en un taller por ser niña. ¿Qué ocurre?",
+            "¿Qué artículo de la Constitución chilena enumera los derechos de las personas?",
+            "Un niño es maltratado. ¿Qué derecho se vulnera y a quién se puede recurrir?",
+            "Escribe una opinión con una razón sobre el derecho a la educación."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 10,
+      "tituloCorto": "Respuestas",
+      "subtituloIndice": "Compara y corrige",
+      "textoVoz": "Compara tus respuestas. Si una respuesta abierta usa otras palabras, revisa que tenga la misma idea central.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas comentadas"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Que pertenecen a **todas** las personas.",
+            "La **Declaración Universal de Derechos Humanos**.",
+            "Hay **discriminación** por género.",
+            "El **artículo 19**.",
+            "La protección contra el maltrato (artículo 19 de la Convención). Contarlo a un adulto de confianza; pueden intervenir la Defensoría de la Niñez, Carabineros o tribunales.",
+            "Respuesta abierta. Ejemplo: todos deben poder estudiar, porque la Convención reconoce ese derecho en su artículo 28."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Cómo corregirte",
+          "parrafos": [
+            "Si fallaste, vuelve a la página del tema y explica con tus palabras por qué la respuesta es esa."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia. Referencias de alcance: Mineduc, Historia, Geografía y Ciencias Sociales 5.º Básico (2026); Santillana, Casa del Saber Sociedad 5.º Básico."
+        }
+      ]
+    }
+  ]
+}

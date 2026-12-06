@@ -1,0 +1,425 @@
+{
+  "id": "his-5b-oa7",
+  "oaId": "his-5b-oa7",
+  "curso": "5.º Básico",
+  "asignatura": "Historia, Geografía y Ciencias Sociales",
+  "capituloEtiqueta": "Capítulo 6 · Frontera y vida colonial",
+  "fuenteMineduc": "Currículum Mineduc, Historia, Geografía y Ciencias Sociales 5.º Básico, OA 7. Referencias: Texto del estudiante y Casa del Saber Santillana.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "La frontera",
+      "subtituloIndice": "De qué trata y qué necesitas",
+      "textoVoz": "En esta guía vas a estudiar cómo se relacionaron españoles y mapuche en torno al río Biobío, y cómo era la vida colonial en Chile.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "6",
+          "etiquetaUnidad": "La Colonia · OA 7",
+          "titulo": "Frontera, parlamentos y vida colonial"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Un río marcó durante mucho tiempo el límite entre dos mundos que peleaban, pero también se necesitaban."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Recordar la conquista de Chile.",
+            "Reconocer los grupos de la sociedad colonial.",
+            "Ubicar el centro y el sur de Chile en un mapa."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Explicar por qué se formó la frontera.",
+            "Comparar guerra, evangelización, comercio y parlamentos.",
+            "Describir la vida cotidiana en la Colonia."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En esta historia no hubo una sola forma de relación: hubo **enfrentamientos**, pero también **intercambios** y **acuerdos**."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "Una **frontera** es una zona límite. En Chile colonial era un espacio de conflicto y también de contacto."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "De Curalaba a la frontera",
+      "subtituloIndice": "Cómo se formó el límite",
+      "textoVoz": "La batalla de Curalaba cambió el rumbo de la guerra y los españoles se replegaron al norte del Biobío.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Un triunfo mapuche"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En **1598**, en **Curalaba**, el pueblo Mapuche derrotó a los españoles y murió el gobernador Martín Óñez de Loyola. Siguió un gran levantamiento y los españoles perdieron ciudades al sur."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los españoles levantaron una línea de **fuertes** junto al río **Biobío**. Al norte quedó la zona hispanizada, con ciudades como Concepción y Chillán. Al sur, el pueblo Mapuche conservó su independencia y gran parte de sus costumbres."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "linea_tiempo",
+            "rotulo": "Figura 6.1 · Hitos de la relación",
+            "pie": "Observa cómo se alternan guerra y diálogo.",
+            "hitos": [
+              {
+                "fecha": "1598",
+                "titulo": "Curalaba",
+                "detalle": "Triunfo mapuche"
+              },
+              {
+                "fecha": "1612",
+                "titulo": "Guerra defensiva",
+                "detalle": "Se prioriza evangelizar"
+              },
+              {
+                "fecha": "1641",
+                "titulo": "Quilín",
+                "detalle": "Gran parlamento"
+              },
+              {
+                "fecha": "1655",
+                "titulo": "Rebelión",
+                "detalle": "Nuevo alzamiento"
+              },
+              {
+                "fecha": "1726",
+                "titulo": "Negrete",
+                "detalle": "Nuevo parlamento"
+              },
+              {
+                "fecha": "1774",
+                "titulo": "Tapihue",
+                "detalle": "Otro acuerdo"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Ordenar hechos",
+          "enunciado": "¿Qué ocurrió primero: Quilín o Curalaba?",
+          "pasos": [
+            "Curalaba: 1598.",
+            "Quilín: 1641.",
+            "Primero **Curalaba**, 43 años antes."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Estrategias españolas",
+      "subtituloIndice": "Guerra ofensiva y guerra defensiva",
+      "textoVoz": "La Corona probó distintos caminos para dominar el territorio mapuche.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Dos estrategias"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Estrategia",
+            "Años",
+            "Impulsor",
+            "Idea"
+          ],
+          "filas": [
+            [
+              "Guerra ofensiva",
+              "1601 a 1612",
+              "Gobernador Alonso de Ribera",
+              "Avanzar con acciones militares"
+            ],
+            [
+              "Guerra defensiva",
+              "1612 a 1625",
+              "Jesuita Luis de Valdivia",
+              "Defender la línea y enviar misioneros"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Ninguna logró someter a los mapuche. En la primera, la resistencia fue muy fuerte. En la segunda, los ataques continuaron y hubo misioneros asesinados. Desde 1604 la Corona mantuvo un ejército profesional en la frontera, pagado con dinero enviado desde el Perú: el **real situado**."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En la guerra hubo capturas: las incursiones españolas se llamaban **malocas** y las mapuche, **malones**."
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Pensar que en la guerra defensiva desapareció la violencia. Fue un cambio de estrategia, no una paz completa."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Contacto y comercio",
+      "subtituloIndice": "Misiones, trueque y mestizaje",
+      "textoVoz": "Junto a la guerra, creció el intercambio de productos, ideas y personas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Formas de relación pacífica"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 6.2 · Cuatro relaciones fronterizas",
+            "pie": "Ocurrieron a veces al mismo tiempo.",
+            "nodos": [
+              {
+                "titulo": "Guerra",
+                "detalle": "Malocas y malones"
+              },
+              {
+                "titulo": "Comercio",
+                "detalle": "Trueque o conchavo"
+              },
+              {
+                "titulo": "Misiones",
+                "detalle": "Evangelizar y enseñar"
+              },
+              {
+                "titulo": "Diálogo",
+                "detalle": "Parlamentos"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El **conchavo** era un trueque: los mapuche entregaban ganado, ponchos o mantas y recibían hierro, herramientas y otros bienes. Ambas partes cubrían necesidades."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Las **misiones** de jesuitas, franciscanos y otras órdenes enseñaban la religión y a leer. Algunos misioneros aprendieron mapuzugun; Luis de Valdivia escribió una gramática en 1606."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Clasificar",
+          "enunciado": "Un comerciante cambia una olla de hierro por una manta. ¿Qué relación es?",
+          "pasos": [
+            "No hay combate.",
+            "Hay intercambio sin moneda.",
+            "Es **comercio por trueque**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Los parlamentos",
+      "subtituloIndice": "Reuniones para acordar",
+      "textoVoz": "Los parlamentos fueron grandes reuniones entre autoridades españolas y líderes mapuche para negociar.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Qué eran"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Desde mediados del siglo XVII se realizaron **parlamentos**. Eran ceremonias solemnes que duraban varios días, con intérpretes, comida, regalos y símbolos de ambos pueblos, como la rama de **canelo** para la paz y la cruz."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 6.3 · Cómo funcionaba un parlamento",
+            "pie": "Esquema general.",
+            "pasos": [
+              {
+                "etiqueta": "Convocar",
+                "expresion": "invitar",
+                "detalle": "autoridades y líderes"
+              },
+              {
+                "etiqueta": "Dialogar",
+                "expresion": "hablar",
+                "detalle": "con intérpretes"
+              },
+              {
+                "etiqueta": "Acordar",
+                "expresion": "pactar",
+                "detalle": "condiciones de paz"
+              },
+              {
+                "etiqueta": "Sellar",
+                "expresion": "ceremonia",
+                "detalle": "regalos y juramentos"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "No siempre se cumplieron los acuerdos, pero abrieron etapas de relativa calma. También mostraban que España **reconocía en los hechos la autonomía mapuche** al sur del Biobío."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué un parlamento muestra que ambas partes tenían fuerza?",
+          "respuesta": "Porque solo se negocia con alguien a quien no se ha podido imponer la voluntad y cuya palabra importa."
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Vida en la ciudad",
+      "subtituloIndice": "Plaza, familias y fiestas",
+      "textoVoz": "Lejos de la frontera, en ciudades como Santiago, la vida giraba en torno a la plaza y la Iglesia.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "La ciudad colonial"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Las familias poderosas vivían cerca de la **plaza**; los demás grupos, más lejos o en el campo. La religión marcaba el calendario: procesiones, Semana Santa y Navidad. También se celebraban noticias de España, como la llegada de una autoridad."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Quién",
+            "Cómo se divertía o trabajaba"
+          ],
+          "filas": [
+            [
+              "Familias acomodadas",
+              "Tertulias con conversación y música"
+            ],
+            [
+              "Sectores populares",
+              "Chinganas con baile y comida"
+            ],
+            [
+              "Vendedores ambulantes",
+              "Ofrecían leche, agua, pan o velas por la calle"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Las **mujeres** actuaban sobre todo en el hogar y no tenían los mismos derechos ni poder que los hombres. La vida de niñas y niños dependía mucho del grupo social de su familia."
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Vida en el campo",
+      "subtituloIndice": "La hacienda",
+      "textoVoz": "En el campo la hacienda organizaba el trabajo y muchas fiestas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "La hacienda"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La **hacienda** era una gran propiedad dedicada a cereales y ganado. La encabezaba el patrón y en ella vivían y trabajaban familias campesinas, como inquilinos y peones."
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "**Trilla:** los caballos pisaban el trigo para separar el grano.",
+            "**Vendimia:** cosecha de la uva.",
+            "**Rodeo:** reunión y marca del ganado."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Estas faenas fueron tomando carácter de fiesta, y algunas siguen presentes."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Continuidad",
+          "enunciado": "¿Qué elemento colonial se reconoce en un rodeo actual?",
+          "pasos": [
+            "El rodeo nació de reunir y marcar ganado.",
+            "Hoy es un deporte y celebración.",
+            "Hay **continuidad** con **cambios** en su sentido."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Practica",
+      "subtituloIndice": "Ejercicios para tu cuaderno",
+      "textoVoz": "Practica lo aprendido sobre la frontera.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ahora tú"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Responde en tu cuaderno antes de mirar la página siguiente."
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "¿Qué ocurrió en 1598 y qué consecuencia tuvo?",
+            "¿En qué se diferencian la guerra ofensiva y la defensiva?",
+            "Nombra un producto que entregaban los mapuche y uno que recibían en el conchavo.",
+            "¿Qué simbolizaba la rama de canelo en un parlamento?",
+            "Calcula cuántos años pasaron entre el parlamento de Quilín (1641) y el de Tapihue (1774).",
+            "Compara una tertulia y una chingana."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Respuestas",
+      "subtituloIndice": "Compara y corrige",
+      "textoVoz": "Compara tus respuestas. Si una respuesta abierta usa otras palabras, revisa que tenga la misma idea central.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas comentadas"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "En Curalaba triunfaron los mapuche; los españoles se replegaron y el Biobío quedó como frontera.",
+            "La ofensiva buscaba avanzar militarmente; la defensiva, resguardar la línea y evangelizar.",
+            "Por ejemplo: entregaban mantas y recibían herramientas de hierro.",
+            "La **paz**.",
+            "1774 menos 1641 son **133 años**.",
+            "Ambas eran reuniones de diversión; la tertulia, en casas de familias acomodadas; la chingana, espacio popular."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Cómo corregirte",
+          "parrafos": [
+            "Si fallaste, vuelve a la página del tema y explica con tus palabras por qué la respuesta es esa."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia. Referencias de alcance: Mineduc, Historia, Geografía y Ciencias Sociales 5.º Básico (2026); Santillana, Casa del Saber Sociedad 5.º Básico."
+        }
+      ]
+    }
+  ]
+}
