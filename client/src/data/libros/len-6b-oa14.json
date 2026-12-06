@@ -1,0 +1,597 @@
+{
+  "id": "len-6b-oa14",
+  "oaId": "len-6b-oa14",
+  "curso": "6.º Básico",
+  "asignatura": "Lenguaje y Comunicación",
+  "capituloEtiqueta": "Capítulo 5 · Escribir narraciones",
+  "fuenteMineduc": "Currículum Mineduc, Lenguaje y Comunicación 6.º Básico, OA 14. Referencias: Texto Mineduc y Casa del Saber Santillana.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Escribir historias",
+      "subtituloIndice": "De qué trata y qué necesitas",
+      "textoVoz": "En esta guía vas a planificar, escribir y mejorar cuentos, relatos personales y noticias.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "05",
+          "etiquetaUnidad": "Módulo 2 · OA 14",
+          "titulo": "Escribir narraciones"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Escribir una historia es tomar decisiones: quién cuenta, qué pasa y en qué orden se revela."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Reconocer inicio, desarrollo y final.",
+            "Describir lugares y personajes.",
+            "Usar punto, coma y mayúsculas."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Planificar según propósito y lector.",
+            "Escribir con conectores, descripción y diálogo.",
+            "Revisar y editar tu texto."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Texto narrativo",
+            "Qué cuenta",
+            "Clave"
+          ],
+          "filas": [
+            [
+              "Cuento",
+              "hechos imaginados",
+              "un conflicto"
+            ],
+            [
+              "Relato de experiencia",
+              "algo vivido",
+              "yo y emociones"
+            ],
+            [
+              "Noticia",
+              "un hecho real reciente",
+              "datos precisos"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En los tres casos hay hechos ordenados en el tiempo. Cambian el **propósito**, el **lector** y el **lenguaje**."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "Antes de escribir responde: **qué** voy a contar, **para qué** y **para quién**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Planificar",
+      "subtituloIndice": "La ficha antes del borrador",
+      "textoVoz": "Planificar evita perderse a mitad de la historia.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ficha de la historia"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Elemento",
+            "Pregunta",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              "Protagonista",
+              "¿Quién y qué quiere?",
+              "Teo quiere ganar la carrera de volantines"
+            ],
+            [
+              "Ambiente",
+              "¿Dónde y cuándo?",
+              "una loma, en septiembre"
+            ],
+            [
+              "Conflicto",
+              "¿Qué se lo impide?",
+              "su volantín se rompe"
+            ],
+            [
+              "Resolución",
+              "¿Cómo termina?",
+              "lo repara con ayuda de su rival"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · De la idea al plan",
+          "enunciado": "Idea: «una llave sin puerta».",
+          "pasos": [
+            "Protagonista: Ema.",
+            "Deseo: saber qué abre.",
+            "Obstáculo: nadie en la casa la reconoce.",
+            "Final: abre la caja de costura de su bisabuela."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué conviene saber el final antes de escribir?",
+          "respuesta": "Porque así puedes dejar pistas y evitar un cierre apurado."
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Secuencia",
+      "subtituloIndice": "Situación inicial, conflicto y desenlace",
+      "textoVoz": "La historia parte de un estado, algo lo altera y las acciones llevan a un resultado.",
+      "bloques": [
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 5.1 · El camino del relato",
+            "pie": "Cada parte cumple una función.",
+            "pasos": [
+              {
+                "etiqueta": "Inicio",
+                "expresion": "situación",
+                "detalle": "quién y dónde"
+              },
+              {
+                "etiqueta": "Conflicto",
+                "expresion": "algo cambia",
+                "detalle": "problema"
+              },
+              {
+                "etiqueta": "Desarrollo",
+                "expresion": "intentos",
+                "detalle": "obstáculos"
+              },
+              {
+                "etiqueta": "Desenlace",
+                "expresion": "resultado",
+                "detalle": "nuevo estado"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Texto modelo",
+          "parrafos": [
+            "**El volantín.** Cada septiembre, Teo subía a la loma con su volantín rojo. Esta vez quería ganarle a Pilar. A la primera ráfaga, la caña se partió. Teo pateó una piedra y se sentó de espaldas. Al rato, Pilar dejó caer a su lado un rollo de cinta. «Sin rival me aburro», dijo. Amarraron la caña juntos y compitieron hasta que se escondió el sol."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Ubicar las partes",
+          "enunciado": "Analiza el modelo.",
+          "pasos": [
+            "Inicio: Teo sube a la loma.",
+            "Conflicto: la caña se parte.",
+            "Desarrollo: se frustra y Pilar ofrece cinta.",
+            "Desenlace: compiten juntos."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Narrador y tiempo",
+      "subtituloIndice": "Mantener la voz",
+      "textoVoz": "Escoge quién cuenta y en qué tiempo, y respétalo.",
+      "bloques": [
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Narrador",
+            "Persona",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              "Protagonista",
+              "yo",
+              "Subí la loma sin aliento."
+            ],
+            [
+              "Testigo",
+              "yo que mira",
+              "Vi a mi primo subir la loma."
+            ],
+            [
+              "Omnisciente",
+              "él o ella, sabe todo",
+              "Teo subió, aunque temía perder."
+            ]
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Tiempos del pasado"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Usa el pretérito para acciones puntuales (**rompió, llegó**) y el imperfecto para el fondo o la costumbre (**subía, soplaba**)."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Corregir",
+          "enunciado": "«Abrí la puerta y veo a mi hermano. Él estaba riendo».",
+          "pasos": [
+            "«veo» está en presente.",
+            "Versión: «Abrí la puerta y **vi** a mi hermano, que se **reía**»."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Pasar de «yo» a «él» sin querer. Revisa todos los verbos."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Conectores",
+      "subtituloIndice": "Unir hechos con precisión",
+      "textoVoz": "Los conectores muestran el orden y la relación entre las ideas.",
+      "bloques": [
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Función",
+            "Conectores"
+          ],
+          "filas": [
+            [
+              "Tiempo",
+              "al principio, después, mientras, de pronto, finalmente"
+            ],
+            [
+              "Causa",
+              "porque, ya que, como"
+            ],
+            [
+              "Consecuencia",
+              "por eso, así que, de modo que"
+            ],
+            [
+              "Oposición",
+              "pero, sin embargo, aunque"
+            ],
+            [
+              "Suma",
+              "además, también"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Antes y después",
+          "enunciado": "«Hacía viento. Salí. Se rompió el hilo. Lloré».",
+          "pasos": [
+            "Faltan relaciones.",
+            "«**Como** hacía viento, salí. **De pronto** se rompió el hilo, **así que** lloré»."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Correferencia"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Para no repetir nombres usa **pronombres** o sinónimos: Pilar, ella, su rival."
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Encadenar «y entonces» en cada oración. Usa puntos y varía."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Descripción y diálogo",
+      "subtituloIndice": "Mostrar en vez de decir",
+      "textoVoz": "Los detalles y las voces hacen que el lector vea la escena.",
+      "bloques": [
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 5.2 · Detalles sensoriales",
+            "pie": "Escoge pocos y precisos.",
+            "nodos": [
+              {
+                "titulo": "Vista",
+                "detalle": "colores y formas"
+              },
+              {
+                "titulo": "Oído",
+                "detalle": "ruidos y voces"
+              },
+              {
+                "titulo": "Tacto",
+                "detalle": "texturas y temperatura"
+              },
+              {
+                "titulo": "Olfato",
+                "detalle": "olores"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Decir",
+            "Mostrar"
+          ],
+          "filas": [
+            [
+              "Estaba nervioso.",
+              "Se mordía el cuello de la polera."
+            ],
+            [
+              "La pieza era vieja.",
+              "El papel mural se despegaba en las esquinas."
+            ]
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Diálogo"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Cada intervención va en línea nueva, entre comillas o con raya, seguida de un verbo de decir: **preguntó, susurró, insistió**."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Directo e indirecto",
+          "enunciado": "«Quiero otra oportunidad», dijo Teo.",
+          "pasos": [
+            "Indirecto: **Teo dijo que quería otra oportunidad**.",
+            "Cambia el tiempo y desaparecen las comillas."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Noticia y experiencia",
+      "subtituloIndice": "Otras formas de narrar",
+      "textoVoz": "La noticia informa; el relato personal comparte lo vivido.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "La noticia"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Parte",
+            "Contenido"
+          ],
+          "filas": [
+            [
+              "Titular",
+              "lo más importante en pocas palabras"
+            ],
+            [
+              "Entrada",
+              "qué, quién, cuándo, dónde"
+            ],
+            [
+              "Cuerpo",
+              "cómo, por qué y detalles"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Entrada de noticia",
+          "enunciado": "Hecho: feria de ciencias.",
+          "pasos": [
+            "Se responde qué, quién, cuándo y dónde.",
+            "«El viernes, estudiantes de 6.º presentaron doce experimentos en el gimnasio de su escuela»."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Relato de experiencia"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Se escribe en **primera persona**, cuenta un momento concreto y agrega **qué sentiste** y qué aprendiste."
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Meter opiniones personales en la noticia. Déjalas para el relato o la columna."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Revisar",
+      "subtituloIndice": "Reescribir y editar",
+      "textoVoz": "Lee tu borrador como lector y mejóralo.",
+      "bloques": [
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 5.3 · Proceso de escritura",
+            "pie": "Se puede volver atrás.",
+            "pasos": [
+              {
+                "etiqueta": "Planificar",
+                "expresion": "ficha",
+                "detalle": "ideas"
+              },
+              {
+                "etiqueta": "Escribir",
+                "expresion": "borrador",
+                "detalle": "sin frenar"
+              },
+              {
+                "etiqueta": "Revisar",
+                "expresion": "sentido",
+                "detalle": "orden"
+              },
+              {
+                "etiqueta": "Editar",
+                "expresion": "ortografía",
+                "detalle": "versión final"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Revisa",
+            "Pregunta"
+          ],
+          "filas": [
+            [
+              "Estructura",
+              "¿Se entiende el conflicto y el final?"
+            ],
+            [
+              "Coherencia",
+              "¿Los hechos se conectan?"
+            ],
+            [
+              "Voz",
+              "¿Mantengo narrador y tiempo?"
+            ],
+            [
+              "Vocabulario",
+              "¿Hay repeticiones?"
+            ],
+            [
+              "Ortografía",
+              "¿Tildes, mayúsculas y puntos?"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 7 · Editar",
+          "enunciado": "«el sabado fui al rio fui con mi tia y fui temprano».",
+          "pasos": [
+            "Mayúsculas, tildes y menos repetición.",
+            "«El sábado fui temprano al río con mi tía»."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Practica",
+      "subtituloIndice": "Ejercicios nuevos",
+      "textoVoz": "Practica y al final escribe tu relato.",
+      "bloques": [
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Ordena: (a) Encontró huellas de barro. (b) Nora dejó el pastel en la ventana. (c) Siguió las huellas hasta el perro del vecino. (d) Al volver, el pastel no estaba.",
+            "Completa: «No llevé paraguas, ___ llegué empapado».",
+            "Pasa a narrador protagonista: «Nora gritó al ver la ventana vacía».",
+            "Muestra sin decir: «Tenía frío».",
+            "Pasa a estilo indirecto: «Estoy lista», dijo Nora.",
+            "Escribe la entrada de una noticia sobre una carrera escolar."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "7. Para terminar",
+          "parrafos": [
+            "Escribe un cuento de 15 a 20 líneas sobre un mensaje que llega tarde. Incluye conflicto, tres conectores, descripción y diálogo."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 10,
+      "tituloCorto": "Respuestas",
+      "subtituloIndice": "Comprueba y sintetiza",
+      "textoVoz": "Compara y usa la pauta para tu cuento.",
+      "bloques": [
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Orden: **b, d, a, c**.",
+            "**así que** o **por eso**.",
+            "«**Grité** al ver la ventana vacía».",
+            "Variable. Ejemplo: «Escondí las manos en las axilas».",
+            "Nora dijo que **estaba** lista.",
+            "Variable: debe decir qué, quién, cuándo y dónde."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "7. Para terminar",
+          "parrafos": [
+            "Variable: revísalo con la pauta."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Pauta",
+            "Sí / No"
+          ],
+          "filas": [
+            [
+              "Tiene inicio, conflicto y desenlace",
+              "___"
+            ],
+            [
+              "Mantiene narrador y tiempo",
+              "___"
+            ],
+            [
+              "Usa tres conectores distintos",
+              "___"
+            ],
+            [
+              "Incluye descripción y diálogo",
+              "___"
+            ],
+            [
+              "Está revisada la ortografía",
+              "___"
+            ]
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia para el OA 14. Referencias de alcance: Mineduc, texto del estudiante Lenguaje y Comunicación 6.º Básico; Santillana, Casa del Saber Lenguaje y Comunicación 6.º."
+        }
+      ]
+    }
+  ]
+}

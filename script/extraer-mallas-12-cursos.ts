@@ -299,12 +299,12 @@ const MALLA_6B_CURADA: AsignaturaJson[] = [
     slug: "lenguaje-y-comunicacion",
     nombre: "Lenguaje y Comunicación",
     oas: [
-      { oaCodigo: "OA 4", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Analizar aspectos relevantes de las narraciones leídas para profundizar su comprensión", nucleoExamen: true, estado: "pendiente" },
-      { oaCodigo: "OA 5", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Analizar aspectos relevantes de diversos poemas para profundizar su comprensión", nucleoExamen: true, estado: "pendiente" },
-      { oaCodigo: "OA 6", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Leer y comprender textos no literarios (cartas, biografías, relatos históricos, libros y artículos", nucleoExamen: true, estado: "pendiente" },
-      { oaCodigo: "OA 7", semestre: "S2", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Evaluar críticamente la información presente en textos de diversa procedencia", nucleoExamen: true, estado: "pendiente" },
-      { oaCodigo: "OA 14", semestre: "S2", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Escribir creativamente narraciones (relatos de experiencias personales, noticias, cuentos, etc.) que", nucleoExamen: true, estado: "pendiente" },
-      { oaCodigo: "OA 15", semestre: "S2", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Escribir artículos informativos para comunicar información sobre un tema", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 4", oaId: "len-6b-oa4", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Analizar narraciones", nucleoExamen: true, estado: "listo" },
+      { oaCodigo: "OA 5", oaId: "len-6b-oa5", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Analizar poemas", nucleoExamen: true, estado: "listo" },
+      { oaCodigo: "OA 6", oaId: "len-6b-oa6", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Textos no literarios", nucleoExamen: true, estado: "listo" },
+      { oaCodigo: "OA 7", oaId: "len-6b-oa7", semestre: "S2", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Evaluar información", nucleoExamen: true, estado: "listo" },
+      { oaCodigo: "OA 14", oaId: "len-6b-oa14", semestre: "S2", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Escribir narraciones", nucleoExamen: true, estado: "listo" },
+      { oaCodigo: "OA 15", oaId: "len-6b-oa15", semestre: "S2", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Artículos informativos", nucleoExamen: true, estado: "listo" },
     ],
   },
   {

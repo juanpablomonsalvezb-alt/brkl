@@ -1,0 +1,604 @@
+{
+  "id": "len-6b-oa6",
+  "oaId": "len-6b-oa6",
+  "curso": "6.º Básico",
+  "asignatura": "Lenguaje y Comunicación",
+  "capituloEtiqueta": "Capítulo 3 · Textos no literarios",
+  "fuenteMineduc": "Currículum Mineduc, Lenguaje y Comunicación 6.º Básico, OA 6. Referencias: Texto Mineduc y Casa del Saber Santillana.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Leer para saber",
+      "subtituloIndice": "De qué trata y qué necesitas",
+      "textoVoz": "En esta guía vas a comprender cartas, biografías, relatos históricos y artículos.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "03",
+          "etiquetaUnidad": "Módulo 1 · OA 6",
+          "titulo": "Comprender textos no literarios"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Los textos no literarios hablan de la realidad. Se leen con un propósito claro."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Reconocer el tema de un texto.",
+            "Buscar un dato pedido.",
+            "Distinguir título y párrafos."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Reconocer tipos de textos y sus partes.",
+            "Extraer información explícita e implícita.",
+            "Relacionar texto y gráficos, resumir y opinar."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un **texto no literario** informa, explica, relata hechos reales o comunica un mensaje. Antes de leer, pregúntate **para qué** lees."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Texto",
+            "Propósito",
+            "Seña"
+          ],
+          "filas": [
+            [
+              "Carta",
+              "Comunicar algo a un destinatario",
+              "fecha, saludo, firma"
+            ],
+            [
+              "Biografía",
+              "Contar la vida de alguien",
+              "fechas y etapas"
+            ],
+            [
+              "Relato histórico",
+              "Narrar hechos del pasado",
+              "contexto y orden temporal"
+            ],
+            [
+              "Artículo informativo",
+              "Explicar un tema",
+              "subtítulos y datos"
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "Saber el tipo de texto te dice **dónde buscar** la información."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Carta",
+      "subtituloIndice": "Quién escribe, a quién y para qué",
+      "textoVoz": "La carta tiene un emisor, un destinatario y una intención.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Una carta de ejemplo"
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Carta",
+          "parrafos": [
+            "Valdivia, 3 de abril.",
+            "Querida tía Orfelina: llegamos bien. El departamento es chico, pero desde la ventana se ve el río. Mi papá ya empezó en el astillero. Todavía no conozco a nadie en el colegio, así que le pido que me mande el juego de damas.",
+            "Un abrazo, Ismael."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Parte",
+            "En la carta"
+          ],
+          "filas": [
+            [
+              "Lugar y fecha",
+              "Valdivia, 3 de abril"
+            ],
+            [
+              "Saludo",
+              "Querida tía Orfelina"
+            ],
+            [
+              "Cuerpo",
+              "noticias y pedido"
+            ],
+            [
+              "Despedida y firma",
+              "Un abrazo, Ismael"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Explícito e implícito",
+          "enunciado": "¿Qué pide Ismael? ¿Cómo se siente?",
+          "pasos": [
+            "Explícito: pide el **juego de damas**.",
+            "Implícito: se siente **solo**.",
+            "Marca: «todavía no conozco a nadie»."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Inferir algo sin marca. Toda inferencia necesita una frase que la sostenga."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Biografía",
+      "subtituloIndice": "La vida de una persona",
+      "textoVoz": "Una biografía ordena en el tiempo los hechos de una vida.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Biografía breve de un personaje inventado"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "**Hermelinda Quezada** nació en 1931 en un pueblo sin biblioteca. A los 19 años comenzó a prestar sus propios libros desde una carretilla. En 1962 consiguió una sala en la municipalidad. Cuando murió, en 2009, el pueblo tenía una biblioteca con su nombre."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 3.1 · Línea de vida",
+            "pie": "Los hechos van en orden.",
+            "pasos": [
+              {
+                "etiqueta": "1931",
+                "expresion": "Nace",
+                "detalle": "pueblo sin biblioteca"
+              },
+              {
+                "etiqueta": "1950",
+                "expresion": "Carretilla",
+                "detalle": "presta libros"
+              },
+              {
+                "etiqueta": "1962",
+                "expresion": "Sala",
+                "detalle": "municipalidad"
+              },
+              {
+                "etiqueta": "2009",
+                "expresion": "Muere",
+                "detalle": "biblioteca con su nombre"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Calcular",
+          "enunciado": "¿Qué edad tenía al conseguir la sala?",
+          "pasos": [
+            "1962 - 1931 = 31.",
+            "Tenía alrededor de **31 años**."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Biografía y autobiografía"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En la **biografía** otra persona cuenta la vida (tercera persona). En la **autobiografía** la cuenta su protagonista (primera persona)."
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Relato histórico",
+      "subtituloIndice": "Hechos del pasado en orden",
+      "textoVoz": "El relato histórico explica qué pasó, cuándo, dónde y con qué consecuencias.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Preguntas guía"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Pregunta",
+            "Qué buscar"
+          ],
+          "filas": [
+            [
+              "¿Cuándo?",
+              "fechas y expresiones de tiempo"
+            ],
+            [
+              "¿Dónde?",
+              "lugares"
+            ],
+            [
+              "¿Quiénes?",
+              "personas o grupos"
+            ],
+            [
+              "¿Por qué?",
+              "causas"
+            ],
+            [
+              "¿Qué provocó?",
+              "consecuencias"
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Texto de ejemplo",
+          "parrafos": [
+            "Durante años, el pueblo de Las Quilas se abasteció de agua con baldes desde un estero. En el verano de 1974 el estero se secó. Los vecinos organizaron turnos para cavar un pozo y, tras cinco semanas, hallaron agua. Desde entonces celebran cada marzo la fiesta del pozo."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Causa y consecuencia",
+          "enunciado": "¿Por qué cavaron un pozo y qué quedó de ese hecho?",
+          "pasos": [
+            "Causa: **se secó el estero**.",
+            "Consecuencia inmediata: hallaron agua.",
+            "Consecuencia duradera: la **fiesta del pozo**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Confundir el orden en que se cuenta con el orden en que **ocurrió**. Usa las fechas."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Artículo",
+      "subtituloIndice": "Ideas principales y secundarias",
+      "textoVoz": "Cada párrafo suele tener una idea principal y detalles que la apoyan.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Un artículo breve"
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "El picaflor, un motor pequeño",
+          "parrafos": [
+            "El picaflor bate sus alas muchas veces por segundo, lo que le permite quedarse quieto en el aire. Gasta tanta energía que debe alimentarse constantemente de néctar e insectos.",
+            "De noche entra en un sueño profundo llamado sopor: baja su temperatura y ahorra fuerzas."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Párrafo",
+            "Idea principal",
+            "Detalle"
+          ],
+          "filas": [
+            [
+              "1",
+              "Gasta mucha energía",
+              "bate rápido sus alas y come seguido"
+            ],
+            [
+              "2",
+              "De noche ahorra energía",
+              "baja su temperatura"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Hallar la principal",
+          "enunciado": "Párrafo 2.",
+          "pasos": [
+            "Pregunta: ¿de qué trata casi todo?",
+            "Del ahorro de energía durante la noche.",
+            "La baja de temperatura es un **detalle**."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Cómo sabes que una idea es secundaria?",
+          "respuesta": "Si la quitas, el párrafo sigue teniendo sentido: solo pierde un detalle o ejemplo."
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Inferir",
+      "subtituloIndice": "Lo que está entre líneas",
+      "textoVoz": "Inferir es concluir algo que el texto no dice directamente.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Explícito frente a implícito"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Tipo",
+            "Cómo se obtiene",
+            "Ejemplo con el picaflor"
+          ],
+          "filas": [
+            [
+              "Explícito",
+              "Está escrito",
+              "se alimenta de néctar"
+            ],
+            [
+              "Implícito",
+              "Se deduce",
+              "si escasean las flores, tendría problemas"
+            ]
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 3.2 · Cómo inferir",
+            "pie": "Siempre vuelve al texto.",
+            "pasos": [
+              {
+                "etiqueta": "Pista",
+                "expresion": "Lo que dice",
+                "detalle": "marca"
+              },
+              {
+                "etiqueta": "Saber",
+                "expresion": "Lo que sé",
+                "detalle": "experiencia"
+              },
+              {
+                "etiqueta": "Conclusión",
+                "expresion": "Lo que deduzco",
+                "detalle": "inferencia"
+              },
+              {
+                "etiqueta": "Control",
+                "expresion": "¿Se sostiene?",
+                "detalle": "revisar"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Palabras en contexto",
+          "enunciado": "¿Qué significa «sopor» en el artículo?",
+          "pasos": [
+            "El texto lo llama sueño profundo.",
+            "Se explica con la baja de temperatura.",
+            "Sopor: estado de **sueño o adormecimiento profundo**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Gráficos",
+      "subtituloIndice": "Texto e imagen trabajan juntos",
+      "textoVoz": "Tablas, gráficos, mapas e infografías aclaran o amplían el texto.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Leer un recurso gráfico"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Lee el **título** y las etiquetas.",
+            "Entiende qué mide o muestra.",
+            "Relaciónalo con el texto: ¿aclara, ejemplifica o agrega?"
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Libros prestados",
+            "Cantidad"
+          ],
+          "filas": [
+            [
+              "Lunes",
+              "12"
+            ],
+            [
+              "Martes",
+              "18"
+            ],
+            [
+              "Miércoles",
+              "9"
+            ],
+            [
+              "Jueves",
+              "21"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Leer la tabla",
+          "enunciado": "¿Qué día hubo más préstamos y cuántos en total?",
+          "pasos": [
+            "Mayor: **jueves**, 21.",
+            "Total: 12 + 18 + 9 + 21 = **60**.",
+            "La diferencia entre jueves y miércoles es 12."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Mirar el gráfico sin leer el **título** ni las unidades."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Resumir y opinar",
+      "subtituloIndice": "Organizar y valorar",
+      "textoVoz": "Un buen resumen conserva las ideas principales con tus palabras.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cómo resumir"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Subraya la idea principal de cada párrafo.",
+            "Quita ejemplos y repeticiones.",
+            "Une las ideas con conectores, en pocas líneas."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 7 · Resumen",
+          "enunciado": "Resume el artículo del picaflor.",
+          "pasos": [
+            "Se toma la idea principal de cada párrafo.",
+            "El picaflor gasta mucha energía al volar, por eso come constantemente y de noche entra en sopor para ahorrarla."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Esquema"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 3.3 · Mapa del tema",
+            "pie": "El tema al centro, las ideas alrededor.",
+            "nodos": [
+              {
+                "titulo": "Picaflor",
+                "detalle": "tema"
+              },
+              {
+                "titulo": "Vuelo",
+                "detalle": "alas rápidas"
+              },
+              {
+                "titulo": "Alimento",
+                "detalle": "néctar e insectos"
+              },
+              {
+                "titulo": "Noche",
+                "detalle": "sopor"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Opinar",
+          "parrafos": [
+            "Valora el texto: ¿es claro?, ¿qué falta saber?, ¿para qué te sirve? Explica con un **porque**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Practica",
+      "subtituloIndice": "Ejercicios nuevos",
+      "textoVoz": "Lee y responde en tu cuaderno.",
+      "bloques": [
+        {
+          "tipo": "recuadro",
+          "titulo": "Aviso del huerto",
+          "parrafos": [
+            "El huerto escolar abrirá los sábados desde octubre. Se necesitan voluntarios para regar, porque el año pasado se perdieron los almácigos durante los fines de semana. Quienes quieran participar deben inscribirse con su profesora jefe antes del 20 de septiembre y llevar gorro."
+          ]
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "¿Cuál es el propósito del texto?",
+            "¿Desde cuándo abrirá el huerto los sábados?",
+            "¿Qué se puede inferir sobre el riego de fines de semana del año anterior?",
+            "¿Qué dos cosas debe hacer o llevar un voluntario?",
+            "¿Qué significa «almácigos»? Usa el contexto.",
+            "Resume en una oración."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "7. Para terminar",
+          "parrafos": [
+            "¿Qué dato agregarías para que sea más útil?"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 10,
+      "tituloCorto": "Respuestas",
+      "subtituloIndice": "Comprueba y sintetiza",
+      "textoVoz": "Revisa tus respuestas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "**Convocar voluntarios** para regar el huerto los sábados.",
+            "Desde **octubre**.",
+            "Que **faltó riego** esos días y por eso se perdieron plantas.",
+            "**Inscribirse** antes del 20 de septiembre y **llevar gorro**.",
+            "Plantas pequeñas o recién sembradas que necesitan cuidado.",
+            "El huerto abrirá los sábados desde octubre y busca voluntarios para regar, con inscripción previa."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "7. Para terminar",
+          "parrafos": [
+            "Variable. Ejemplo: el horario."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Para recordar",
+          "parrafos": [
+            "Tipo de texto, propósito, ideas principales, inferencias con marcas y gráficos relacionados."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia para el OA 6. Referencias de alcance: Mineduc, texto del estudiante Lenguaje y Comunicación 6.º Básico; Santillana, Casa del Saber Lenguaje y Comunicación 6.º."
+        }
+      ]
+    }
+  ]
+}

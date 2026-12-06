@@ -1,0 +1,573 @@
+{
+  "id": "len-6b-oa7",
+  "oaId": "len-6b-oa7",
+  "curso": "6.º Básico",
+  "asignatura": "Lenguaje y Comunicación",
+  "capituloEtiqueta": "Capítulo 4 · Evaluar información",
+  "fuenteMineduc": "Currículum Mineduc, Lenguaje y Comunicación 6.º Básico, OA 7. Referencias: Texto Mineduc y Casa del Saber Santillana.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Leer con criterio",
+      "subtituloIndice": "De qué trata y qué necesitas",
+      "textoVoz": "En esta guía vas a decidir cuánto confiar en lo que lees y por qué.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "04",
+          "etiquetaUnidad": "Módulo 2 · OA 7",
+          "titulo": "Evaluar información"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "No todo lo publicado es cierto, completo ni imparcial. Un buen lector pregunta antes de creer."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Comprender el tema de un texto.",
+            "Hallar datos explícitos.",
+            "Reconocer noticias y avisos."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Identificar emisor, propósito y receptor.",
+            "Separar hechos de opiniones.",
+            "Juzgar fuentes y comparar textos."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "**Evaluar críticamente** es examinar un texto para valorar si es confiable, suficiente y adecuado para lo que necesitas."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 4.1 · Preguntas del lector crítico",
+            "pie": "Se pueden aplicar a cualquier texto.",
+            "nodos": [
+              {
+                "titulo": "¿Quién?",
+                "detalle": "emisor"
+              },
+              {
+                "titulo": "¿Para qué?",
+                "detalle": "propósito"
+              },
+              {
+                "titulo": "¿Para quién?",
+                "detalle": "receptor"
+              },
+              {
+                "titulo": "¿Cómo lo sabe?",
+                "detalle": "fuentes y pruebas"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "Desconfiar no es rechazar todo: es **comprobar** antes de aceptar."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Situación",
+      "subtituloIndice": "Emisor, propósito y receptor",
+      "textoVoz": "Quién habla y para qué cambia la forma en que debes leer.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Propósitos frecuentes"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Propósito",
+            "Busca",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              "Informar",
+              "dar a conocer",
+              "noticia"
+            ],
+            [
+              "Explicar",
+              "hacer comprender",
+              "artículo de ciencia"
+            ],
+            [
+              "Persuadir",
+              "convencer",
+              "aviso publicitario"
+            ],
+            [
+              "Opinar",
+              "dar un punto de vista",
+              "columna o reseña"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Un aviso",
+          "enunciado": "«¡Zapatillas Cóndor! Corre como nunca. Llévalas hoy».",
+          "pasos": [
+            "Emisor: la marca que vende.",
+            "Receptor: posibles compradores.",
+            "Propósito: **persuadir** para vender.",
+            "«Como nunca» no se puede comprobar."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué conviene saber quién emite un texto?",
+          "respuesta": "Porque puede tener intereses, como vender algo, que influyen en qué dice y qué calla."
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Hechos y opiniones",
+      "subtituloIndice": "Dos cosas distintas",
+      "textoVoz": "Un hecho se puede comprobar; una opinión expresa un juicio.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cómo distinguir"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Enunciado",
+            "Tipo",
+            "Pista"
+          ],
+          "filas": [
+            [
+              "La feria abre los martes",
+              "Hecho",
+              "se puede verificar"
+            ],
+            [
+              "La feria es la más linda",
+              "Opinión",
+              "juicio personal"
+            ],
+            [
+              "Hubo 40 puestos",
+              "Hecho",
+              "se puede contar"
+            ],
+            [
+              "Deberían abrir más días",
+              "Opinión",
+              "propone y valora"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Palabras como **creo, pienso, debería, el mejor, horrible** suelen señalar opinión. Una opinión puede ser valiosa si se apoya en **razones**."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Mezcla",
+          "enunciado": "«El parque, que tiene 12 juegos, es aburridísimo».",
+          "pasos": [
+            "Hecho: tiene 12 juegos.",
+            "Opinión: es aburridísimo."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Creer que lo escrito con seguridad es un hecho. Pregunta: ¿**se puede comprobar**?"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Fuentes",
+      "subtituloIndice": "¿Es confiable?",
+      "textoVoz": "Una fuente confiable muestra quién es, cuándo publicó y de dónde saca los datos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Lista de revisión"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Señal",
+            "Pregunta"
+          ],
+          "filas": [
+            [
+              "Autoría",
+              "¿Se sabe quién escribió o publica?"
+            ],
+            [
+              "Fecha",
+              "¿Está actualizado?"
+            ],
+            [
+              "Respaldo",
+              "¿Cita estudios, personas o documentos?"
+            ],
+            [
+              "Interés",
+              "¿Quiere vender o convencer?"
+            ],
+            [
+              "Coincidencia",
+              "¿Otras fuentes serias dicen lo mismo?"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Dos sitios",
+          "enunciado": "A: blog sin autor ni fecha que promete una cura milagrosa. B: página de un servicio de salud con autores y fecha reciente.",
+          "pasos": [
+            "A no muestra autor ni fecha y exagera.",
+            "B se identifica y está actualizada.",
+            "Es **más confiable B**."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Ojo con los dominios",
+          "parrafos": [
+            "Un sitio de gobierno o universidad suele ser más serio, pero la dirección **no basta**: revisa autor, fecha y respaldo."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Suficiencia",
+      "subtituloIndice": "¿Alcanza para mi pregunta?",
+      "textoVoz": "Un texto puede ser verdadero y aun así quedarse corto.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Tres controles"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 4.2 · ¿Me sirve?",
+            "pie": "Si falla uno, busca más.",
+            "pasos": [
+              {
+                "etiqueta": "Pertinencia",
+                "expresion": "¿Responde?",
+                "detalle": "mi pregunta"
+              },
+              {
+                "etiqueta": "Suficiencia",
+                "expresion": "¿Alcanza?",
+                "detalle": "datos"
+              },
+              {
+                "etiqueta": "Claridad",
+                "expresion": "¿Entiendo?",
+                "detalle": "lenguaje"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Falta un dato",
+          "enunciado": "Quieres saber si ir a una función. El aviso dice «Gran obra, ven este sábado».",
+          "pasos": [
+            "Falta la hora.",
+            "Falta el lugar.",
+            "Falta el precio.",
+            "**No es suficiente**."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Un texto largo siempre entrega suficiente información?",
+          "respuesta": "No. Puede extenderse en opiniones y omitir justo el dato que necesitas."
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Trucos",
+      "subtituloIndice": "Exageraciones y generalizaciones",
+      "textoVoz": "Algunas formas de escribir buscan convencer sin dar pruebas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Señales de alerta"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Señal",
+            "Ejemplo",
+            "Por qué dudar"
+          ],
+          "filas": [
+            [
+              "Generalización",
+              "Todos los jóvenes son flojos",
+              "no se conoce a todos"
+            ],
+            [
+              "Exageración",
+              "El invento que cambiará tu vida",
+              "sin prueba"
+            ],
+            [
+              "Fuente vaga",
+              "Dicen que los expertos",
+              "¿cuáles?"
+            ],
+            [
+              "Urgencia",
+              "¡Compártelo antes de que lo borren!",
+              "apura sin razonar"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Mensaje reenviado",
+          "enunciado": "«Urgente: mañana se acaba el agua en toda la ciudad, lo dice un conocido».",
+          "pasos": [
+            "Fuente vaga.",
+            "Urgencia para reenviar.",
+            "No hay aviso oficial.",
+            "Conviene **verificar antes de compartir**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Compartir primero y revisar después."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Comparar",
+      "subtituloIndice": "Dos textos sobre lo mismo",
+      "textoVoz": "Comparar permite ver qué incluye y qué omite cada texto.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Dos textos sobre un mismo hecho"
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Texto A",
+          "parrafos": [
+            "La municipalidad instaló seis basureros nuevos en la plaza el lunes. Según la oficina de aseo, se vaciarán dos veces por semana."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Texto B",
+          "parrafos": [
+            "¡Por fin! La plaza deja de ser un basural gracias a los maravillosos basureros nuevos."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Criterio",
+            "Texto A",
+            "Texto B"
+          ],
+          "filas": [
+            [
+              "Propósito",
+              "informar",
+              "opinar y celebrar"
+            ],
+            [
+              "Datos",
+              "cantidad, día, frecuencia",
+              "ninguno preciso"
+            ],
+            [
+              "Lenguaje",
+              "neutro",
+              "valorativo"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Para saber **cuándo** se vaciarán, sirve A. Para conocer una **reacción**, sirve B."
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Juicio",
+      "subtituloIndice": "Formar tu conclusión",
+      "textoVoz": "Después de revisar, expresa un juicio y justifícalo.",
+      "bloques": [
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 4.3 · Del análisis al juicio",
+            "pie": "Cada paso apoya el siguiente.",
+            "pasos": [
+              {
+                "etiqueta": "Analizar",
+                "expresion": "emisor y propósito",
+                "detalle": "contexto"
+              },
+              {
+                "etiqueta": "Comprobar",
+                "expresion": "hechos",
+                "detalle": "fuentes"
+              },
+              {
+                "etiqueta": "Comparar",
+                "expresion": "otros textos",
+                "detalle": "coincidencias"
+              },
+              {
+                "etiqueta": "Juzgar",
+                "expresion": "confío o no",
+                "detalle": "porque"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Juicio justificado",
+          "enunciado": "¿Usarías el texto B para un informe escolar?",
+          "pasos": [
+            "No como fuente principal.",
+            "Porque no entrega datos verificables y su lenguaje es valorativo.",
+            "Podría citarse como ejemplo de opinión."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Fórmula útil",
+          "parrafos": [
+            "**Considero que** el texto es (o no es) confiable **porque** muestra o no muestra autor, fecha y pruebas."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Practica",
+      "subtituloIndice": "Ejercicios nuevos",
+      "textoVoz": "Responde en tu cuaderno.",
+      "bloques": [
+        {
+          "tipo": "recuadro",
+          "titulo": "Publicación en una red",
+          "parrafos": [
+            "«La bebida RayoMax es la mejor del mundo. Dicen que mejora las notas. Tiene 200 mililitros. ¡Cómprala ya!» Publicado por la cuenta oficial de RayoMax."
+          ]
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "¿Quién es el emisor?",
+            "¿Cuál es su propósito?",
+            "Escribe un hecho comprobable.",
+            "Escribe una opinión.",
+            "¿Qué problema tiene «dicen que mejora las notas»?",
+            "¿Qué dato buscarías en otra fuente?"
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "7. Para terminar",
+          "parrafos": [
+            "¿Confiarías en la publicación para saber si la bebida es saludable? Justifica."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 10,
+      "tituloCorto": "Respuestas",
+      "subtituloIndice": "Comprueba y sintetiza",
+      "textoVoz": "Revisa tus respuestas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "La **marca RayoMax** (cuenta oficial).",
+            "**Persuadir** para vender.",
+            "«Tiene 200 mililitros».",
+            "«Es la mejor del mundo».",
+            "Fuente **vaga** y sin pruebas.",
+            "Variable. Ejemplo: ingredientes y azúcar, en una fuente de salud."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "7. Para terminar",
+          "parrafos": [
+            "**No**: quien publica quiere vender y no entrega información nutricional ni respaldo."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Antes de creer",
+            "Hecho"
+          ],
+          "filas": [
+            [
+              "Identifiqué emisor y propósito",
+              "___"
+            ],
+            [
+              "Separé hechos de opiniones",
+              "___"
+            ],
+            [
+              "Revisé autor, fecha y respaldo",
+              "___"
+            ],
+            [
+              "Comparé con otra fuente",
+              "___"
+            ]
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia para el OA 7. Referencias de alcance: Mineduc, texto del estudiante Lenguaje y Comunicación 6.º Básico; Santillana, Casa del Saber Lenguaje y Comunicación 6.º."
+        }
+      ]
+    }
+  ]
+}

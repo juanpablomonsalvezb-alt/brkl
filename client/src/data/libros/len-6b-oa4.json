@@ -1,0 +1,581 @@
+{
+  "id": "len-6b-oa4",
+  "oaId": "len-6b-oa4",
+  "curso": "6.º Básico",
+  "asignatura": "Lenguaje y Comunicación",
+  "capituloEtiqueta": "Capítulo 1 · Analizar narraciones",
+  "fuenteMineduc": "Currículum Mineduc, Lenguaje y Comunicación 6.º Básico, OA 4. Referencias: Texto Mineduc y Casa del Saber Santillana.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Leer a fondo",
+      "subtituloIndice": "De qué trata y qué necesitas",
+      "textoVoz": "En esta guía vas a mirar un cuento por dentro: quiénes actúan, por qué lo hacen y dónde ocurre.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "01",
+          "etiquetaUnidad": "Módulo 1 · OA 4",
+          "titulo": "Analizar narraciones"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Entender qué pasó es el primer paso. Analizar es explicar por qué pasó y qué significa."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Reconocer personajes, lugar y hechos.",
+            "Contar un relato en orden.",
+            "Decir qué te gustó de una historia."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Distinguir acciones principales y secundarias.",
+            "Explicar actitudes y motivaciones.",
+            "Interpretar ambiente y lenguaje figurado."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Una **narración** presenta hechos que viven unos **personajes** en un ambiente, contados por un **narrador**."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Elemento",
+            "Pregunta que responde"
+          ],
+          "filas": [
+            [
+              "Personajes",
+              "¿Quiénes actúan?"
+            ],
+            [
+              "Acciones",
+              "¿Qué hacen?"
+            ],
+            [
+              "Conflicto",
+              "¿Qué problema enfrentan?"
+            ],
+            [
+              "Ambiente",
+              "¿Dónde, cuándo y entre qué costumbres?"
+            ],
+            [
+              "Narrador",
+              "¿Quién cuenta?"
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "Toda interpretación debe apoyarse en **marcas del texto**: frases, acciones o descripciones que puedas señalar."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Cuento modelo",
+      "subtituloIndice": "El farol de la Rosalía",
+      "textoVoz": "Lee con calma este cuento. Lo usaremos en las páginas siguientes.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "El farol de la Rosalía"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En la caleta de Puerto Lingue, cada familia encendía un farol en la ventana cuando alguno de los suyos seguía en el mar. Esa noche la niebla bajó como una frazada gris y el bote de don Eliseo no volvió."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Rosalía, su nieta, llenó el farol de parafina. Su vecino Amaro se rió: «Con esta niebla nadie ve una lucecita». Ella no contestó. Tomó el farol, subió hasta la punta del roquerío y empezó a golpear una olla con un cucharón."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Amaro la miró desde abajo un buen rato. Después fue a buscar la campana de la escuela. Cerca de la medianoche, una proa asomó entre la blancura. Don Eliseo saltó a la arena temblando: «Seguí el ruido», dijo, y abrazó a los dos."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Qué crees que sentía Rosalía cuando no contestó a la burla?",
+          "respuesta": "Posibles respuestas: preocupación y decisión. La marca es que, en vez de discutir, actúa de inmediato."
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Personajes",
+      "subtituloIndice": "Principales y secundarios",
+      "textoVoz": "Los personajes principales mueven la historia; los secundarios la acompañan.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Quién es quién"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Tipo",
+            "Cómo reconocerlo",
+            "En el cuento"
+          ],
+          "filas": [
+            [
+              "Principal",
+              "Enfrenta el conflicto y decide",
+              "Rosalía"
+            ],
+            [
+              "Secundario",
+              "Ayuda, se opone o complementa",
+              "Amaro, don Eliseo"
+            ],
+            [
+              "Colectivo",
+              "Un grupo que actúa o da costumbres",
+              "Las familias de la caleta"
+            ]
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Rasgos"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los rasgos **físicos** describen el aspecto. Los rasgos **psicológicos** describen la forma de ser. Muchas veces no se dicen: se **infieren** de lo que el personaje hace."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Inferir un rasgo",
+          "enunciado": "¿Cómo es Rosalía?",
+          "pasos": [
+            "Acción: sube sola al roquerío de noche.",
+            "Inferencia: es **valiente**.",
+            "Acción: golpea una olla cuando la luz no basta.",
+            "Inferencia: es **ingeniosa**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Atribuir un rasgo sin prueba («es simpática»). Si no puedes señalar una acción o frase, revisa tu respuesta."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Acciones",
+      "subtituloIndice": "Principales, secundarias y secuencia",
+      "textoVoz": "Las acciones principales son las que, si las quitas, cambian la historia.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "La prueba de quitar"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Una acción **principal** impulsa la trama. Una acción **secundaria** agrega detalle, pero la historia podría seguir sin ella."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Acción",
+            "Tipo"
+          ],
+          "filas": [
+            [
+              "El bote no vuelve",
+              "Principal"
+            ],
+            [
+              "Rosalía llena el farol de parafina",
+              "Secundaria"
+            ],
+            [
+              "Rosalía hace ruido desde el roquerío",
+              "Principal"
+            ],
+            [
+              "Amaro trae la campana",
+              "Principal"
+            ],
+            [
+              "Don Eliseo abraza a los niños",
+              "Secundaria"
+            ]
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 1.1 · Secuencia del cuento",
+            "pie": "Cada hecho provoca el siguiente.",
+            "pasos": [
+              {
+                "etiqueta": "Inicio",
+                "expresion": "Costumbre del farol",
+                "detalle": "caleta"
+              },
+              {
+                "etiqueta": "Conflicto",
+                "expresion": "Niebla",
+                "detalle": "el bote no vuelve"
+              },
+              {
+                "etiqueta": "Desarrollo",
+                "expresion": "Olla y campana",
+                "detalle": "ruido"
+              },
+              {
+                "etiqueta": "Desenlace",
+                "expresion": "Regreso",
+                "detalle": "abrazo"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Qué habría pasado si Rosalía solo hubiera dejado el farol en la ventana?",
+          "respuesta": "Probablemente don Eliseo no se habría orientado, porque él mismo dice que siguió el ruido."
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Motivaciones",
+      "subtituloIndice": "Actitudes, reacciones y relaciones",
+      "textoVoz": "Para explicar una reacción, busca la situación y lo que el personaje quiere.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Tres pasos"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Reconoce la **actitud o acción**.",
+            "Mira qué **situación** está atravesando en ese momento.",
+            "Infiere la **motivación**: qué busca, teme o quiere."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · La burla de Amaro",
+          "enunciado": "¿Por qué Amaro pasa de reírse a ayudar?",
+          "pasos": [
+            "Actitud inicial: duda y burla.",
+            "Situación: observa largo rato la insistencia de Rosalía.",
+            "Motivación probable: le conmueve su esfuerzo y también quiere que el abuelo vuelva.",
+            "Prueba: va a buscar la campana."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Relaciones que cambian"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los vínculos entre personajes pueden transformarse. Aquí la relación pasa de **desconfianza** a **colaboración**."
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Confundir lo que **tú** harías con lo que motiva al personaje. La explicación debe nacer del relato."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Ambiente",
+      "subtituloIndice": "Espacio, época y costumbres",
+      "textoVoz": "El ambiente es el lugar, la sociedad y la cultura donde viven los personajes.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Qué mirar"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 1.2 · Pistas del ambiente",
+            "pie": "Se descubren en nombres, objetos y hábitos.",
+            "nodos": [
+              {
+                "titulo": "Espacio",
+                "detalle": "caleta, roquerío, arena"
+              },
+              {
+                "titulo": "Objetos",
+                "detalle": "farol, parafina, bote"
+              },
+              {
+                "titulo": "Costumbres",
+                "detalle": "encender una luz por quien está en el mar"
+              },
+              {
+                "titulo": "Clima",
+                "detalle": "niebla espesa"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Una **costumbre** es una acción que una comunidad repite. Los objetos también ayudan a imaginar la época y la forma de vida."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Ambiente y sentido",
+          "enunciado": "¿Para qué sirve saber que existe la costumbre del farol?",
+          "pasos": [
+            "Muestra una comunidad que vive del mar.",
+            "Muestra que la espera es algo conocido y temido.",
+            "Explica por qué Rosalía reacciona primero con el farol."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Atmósfera",
+          "parrafos": [
+            "La **niebla** no solo informa el clima: crea tensión y vuelve más difícil el rescate."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Lenguaje figurado",
+      "subtituloIndice": "Cuando las palabras sugieren más",
+      "textoVoz": "El lenguaje figurado usa las palabras con un sentido distinto del habitual.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Recursos que aparecen en relatos"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Recurso",
+            "Qué hace",
+            "Ejemplo nuevo"
+          ],
+          "filas": [
+            [
+              "Comparación",
+              "Une dos cosas con como o parecía",
+              "La niebla era como una frazada"
+            ],
+            [
+              "Personificación",
+              "Da acciones humanas a algo",
+              "El mar se guardaba sus secretos"
+            ],
+            [
+              "Metáfora",
+              "Nombra una cosa como si fuera otra",
+              "La luna, una moneda gastada"
+            ],
+            [
+              "Hipérbole",
+              "Exagera",
+              "Esperó mil años en la orilla"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Interpretar",
+          "enunciado": "«La niebla bajó como una frazada gris».",
+          "pasos": [
+            "Una frazada cubre todo.",
+            "Gris sugiere apagado y frío.",
+            "Significa que **nada se veía** y que el ambiente pesaba."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Qué imagen y emoción sugiere «el silencio mordía»?",
+          "respuesta": "Una sensación de dolor o angustia: el silencio, que no tiene dientes, parece hacer daño."
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Opinar",
+      "subtituloIndice": "Comparar y dar tu juicio",
+      "textoVoz": "Opinar sobre un personaje exige una idea clara y una razón del texto.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Una opinión bien armada"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 1.3 · Construir una opinión",
+            "pie": "Sirve para hablar y escribir.",
+            "pasos": [
+              {
+                "etiqueta": "Postura",
+                "expresion": "Pienso que",
+                "detalle": "qué opino"
+              },
+              {
+                "etiqueta": "Razón",
+                "expresion": "porque",
+                "detalle": "motivo"
+              },
+              {
+                "etiqueta": "Prueba",
+                "expresion": "En el cuento",
+                "detalle": "cita o acción"
+              },
+              {
+                "etiqueta": "Relación",
+                "expresion": "A mí",
+                "detalle": "experiencia"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Opinión completa",
+          "enunciado": "¿Hizo bien Rosalía en subir al roquerío?",
+          "pasos": [
+            "Pienso que su intención fue valiosa,",
+            "porque buscó que su abuelo se orientara.",
+            "En el cuento, él dice que siguió el ruido.",
+            "Aun así, de noche habría sido mejor avisar a un adulto."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Comparar narraciones"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Para comparar dos relatos, elige un **criterio** (conflicto, personaje, ambiente) y señala una semejanza y una diferencia."
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Responder «me gustó» sin explicar. Agrega siempre un **porque** y una marca del texto."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Practica",
+      "subtituloIndice": "Ejercicios sobre un relato nuevo",
+      "textoVoz": "Lee el relato breve y responde en tu cuaderno.",
+      "bloques": [
+        {
+          "tipo": "recuadro",
+          "titulo": "La bicicleta de Baltazar",
+          "parrafos": [
+            "Baltazar vivía en un cerro donde el pan se repartía en bicicleta antes del amanecer. Cuando su madre se torció el tobillo, él dijo que no le tocaba a él. Pero al ver las bolsas esperando junto a la puerta, se calzó, infló las ruedas y salió. La pendiente era una pared. Doña Fresia, la última vecina, le sirvió leche caliente sin preguntar nada."
+          ]
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "¿Quién es el personaje principal? Nombra un secundario.",
+            "Escribe dos acciones principales.",
+            "¿Qué motiva a Baltazar a cambiar de actitud? Señala una marca.",
+            "Menciona una costumbre del ambiente.",
+            "Interpreta «la pendiente era una pared».",
+            "¿Qué rasgo infieres de doña Fresia?"
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "7. Para terminar",
+          "parrafos": [
+            "Opina: ¿fue importante la decisión de Baltazar? Justifica."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 10,
+      "tituloCorto": "Respuestas",
+      "subtituloIndice": "Comprueba y sintetiza",
+      "textoVoz": "Compara tus respuestas. Si difieren, revisa qué marca usaste.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Principal: **Baltazar**. Secundarios: la madre o doña Fresia.",
+            "La madre se tuerce el tobillo; Baltazar sale a repartir.",
+            "Ve las **bolsas esperando** y entiende que alguien debe hacer el trabajo.",
+            "Se reparte el pan en bicicleta antes del amanecer.",
+            "Era **muy empinada** y difícil de subir (metáfora).",
+            "Es **atenta** o generosa: le sirve leche sin preguntar."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "7. Para terminar",
+          "parrafos": [
+            "Variable. Ejemplo: sí, porque ayudó a su familia y las vecinas recibieron el pan."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Recuerda",
+            "Pregunta clave"
+          ],
+          "filas": [
+            [
+              "Personajes",
+              "¿Quién decide?"
+            ],
+            [
+              "Acciones",
+              "¿Cambia la historia si la quito?"
+            ],
+            [
+              "Motivación",
+              "¿Qué quiere o teme?"
+            ],
+            [
+              "Ambiente",
+              "¿Qué costumbres veo?"
+            ],
+            [
+              "Figuras",
+              "¿Qué sugiere la imagen?"
+            ]
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia para el OA 4. Referencias de alcance: Mineduc, texto del estudiante Lenguaje y Comunicación 6.º Básico; Santillana, Casa del Saber Lenguaje y Comunicación 6.º."
+        }
+      ]
+    }
+  ]
+}
