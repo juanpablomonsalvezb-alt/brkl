@@ -8,144 +8,481 @@
   "paginas": [
     {
       "numero": 1,
-      "tituloCorto": "Un país largo y diverso en paisajes",
-      "subtituloIndice": "Cómo se dividen las cinco grandes zonas naturales de Chile",
-      "textoVoz": "Capítulo uno de Historia, Geografía y Ciencias Sociales. Las grandes zonas naturales de Chile. Por su extraordinaria extensión de norte a sur, Chile presenta casi todos los climas y paisajes del mundo: desde el desierto más árido del planeta hasta bosques lluviosos y glaciares australes. En este capítulo conocerás las cinco grandes zonas naturales y los cuatro rasgos que permiten compararlas: relieve, clima, aguas superficiales y biodiversidad.",
+      "tituloCorto": "Un país largo y angosto",
+      "subtituloIndice": "Relieve y las cinco zonas naturales",
+      "textoVoz": "Chile se extiende de norte a sur y por eso tiene paisajes muy distintos.",
       "bloques": [
         {
           "tipo": "apertura",
-          "numeroCapitulo": "01",
-          "etiquetaUnidad": "Unidad 1 · El territorio chileno y sus características · OA 9",
+          "numeroCapitulo": "1",
+          "etiquetaUnidad": "Geografía · OA 9",
           "titulo": "Las grandes zonas naturales de Chile"
         },
         {
           "tipo": "bajada",
-          "texto": "De norte a sur, el territorio continental chileno se organiza en cinco zonas naturales: Norte Grande, Norte Chico, Zona Central, Zona Sur y Zona Austral. Cada una combina un relieve, un clima y una vegetación propios."
+          "texto": "Desde el desierto más seco del mundo hasta los hielos del sur, el territorio chileno combina relieve, clima y vegetación de formas muy diversas."
         },
         {
           "tipo": "puente_doble",
-          "izquierdaTitulo": "Lo que ya traes contigo",
+          "izquierdaTitulo": "Lo que ya sabes",
           "izquierdaItems": [
-            "Ubicar Chile en América del Sur y reconocer los puntos cardinales.",
-            "Distinguir paisajes áridos, templados y fríos.",
-            "Reconocer la Cordillera de los Andes y el Océano Pacífico."
+            "Leer un mapa y ubicar puntos cardinales.",
+            "Distinguir paisaje natural y paisaje cultural.",
+            "Usar términos como relieve, clima y vegetación."
           ],
-          "derechaTitulo": "Lo que dominarás en este capítulo",
+          "derechaTitulo": "Lo que vas a lograr",
           "derechaItems": [
-            "Caracterizar las cinco zonas naturales de Chile de norte a sur.",
-            "Identificar las cuatro macroformas del relieve chileno.",
-            "Relacionar el clima y las aguas superficiales con la vida humana en cada zona."
+            "Nombrar las cinco zonas naturales y sus límites.",
+            "Describir relieve, clima y vegetación de cada una.",
+            "Relacionar el clima con las actividades humanas."
           ]
         },
         {
           "tipo": "subtitulo",
-          "texto": "1.1 Las cuatro macroformas del relieve"
+          "texto": "Las cuatro macroformas del relieve"
         },
         {
           "tipo": "parrafo",
-          "texto": "Si cruzas Chile de oeste a este (desde el mar hacia la frontera con Argentina), encontrarás cuatro grandes unidades de relieve: las **planicies litorales** junto al mar, la **Cordillera de la Costa**, la **Depresión Intermedia** (donde se ubican muchos valles y ciudades) y la imponente **Cordillera de los Andes**. Estas macroformas cambian de altura y forma a lo largo del país."
+          "texto": "Al viajar de oeste a este, desde el mar hacia Argentina, el relieve de la parte central del país se ordena en cuatro franjas paralelas. Junto al océano están las **planicies litorales**; más adentro se levanta la **Cordillera de la Costa**; hacia el centro se abre un valle llamado **Depresión Intermedia**, y pegada al límite oriental se alza la **Cordillera de los Andes**. Hacia el extremo norte y en el sur esta secuencia se modifica, pero sirve como modelo para leer el territorio."
         },
         {
           "tipo": "figura",
           "figura": {
-            "tipo": "ilustracion_anotada",
-            "rotulo": "Figura 1.1 · Corte transversal del relieve chileno de oeste a este",
-            "pie": "De oeste (mar) a este (frontera), el territorio chileno presenta cuatro grandes macroformas de relieve que moldean el clima y la vida en cada zona.",
-            "imagenSrc": "/images/libros/his-5b-oa9-relieve.jpg",
-            "imagenAlt": "Corte geográfico editorial de Chile de oeste a este mostrando el Océano Pacífico, las planicies litorales, la Cordillera de la Costa, la Depresión Intermedia y la Cordillera de los Andes.",
-            "etiquetas": [
-              { "numero": 1, "titulo": "Océano Pacífico", "detalle": "Borde occidental que modera las temperaturas costeras.", "xPct": 12, "yPct": 62 },
-              { "numero": 2, "titulo": "Planicies litorales", "detalle": "Franja costera donde se ubican puertos, faros y ciudades costeras.", "xPct": 28, "yPct": 56 },
-              { "numero": 3, "titulo": "Cordillera de la Costa", "detalle": "Cadena montañosa más baja y antigua que actúa como biombo climático.", "xPct": 44, "yPct": 48 },
-              { "numero": 4, "titulo": "Depresión Intermedia", "detalle": "Terreno plano y fértil entre cordilleras, clave para la agricultura y ciudades.", "xPct": 65, "yPct": 58 },
-              { "numero": 5, "titulo": "Cordillera de los Andes", "detalle": "Columna montañosa de gran altura al este, reserva de nieve y origen de ríos.", "xPct": 88, "yPct": 36 }
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 1.1 · Cruzar Chile de oeste a este",
+            "pie": "Cuatro unidades que se repiten en gran parte del país.",
+            "pasos": [
+              {
+                "etiqueta": "Mar",
+                "expresion": "Océano Pacífico",
+                "detalle": "origen del recorrido"
+              },
+              {
+                "etiqueta": "Costa",
+                "expresion": "Planicies litorales",
+                "detalle": "terrenos bajos junto al mar"
+              },
+              {
+                "etiqueta": "Montañas bajas",
+                "expresion": "Cordillera de la Costa",
+                "detalle": "cumbres más suaves"
+              },
+              {
+                "etiqueta": "Valle",
+                "expresion": "Depresión Intermedia",
+                "detalle": "ciudades y agricultura"
+              },
+              {
+                "etiqueta": "Montañas altas",
+                "expresion": "Cordillera de los Andes",
+                "detalle": "frontera con Argentina"
+              }
             ]
           }
         },
         {
           "tipo": "recuadro",
-          "titulo": "Idea clave del capítulo",
+          "titulo": "Idea central",
           "parrafos": [
-            "Al avanzar de norte a sur en Chile, **las temperaturas disminuyen y las precipitaciones aumentan** de forma general, transformando el desierto en valles templados y luego en bosques siempreverdes y campos de hielo."
+            "El territorio continental se reparte, de norte a sur, en cinco zonas naturales: Norte Grande, luego Norte Chico, después la Zona Central, más abajo la Zona Sur y por último la Zona Austral. Cada una se distingue por su **relieve, clima y vegetación**."
           ]
         }
       ]
     },
     {
       "numero": 2,
-      "tituloCorto": "Cuadro comparativo de las cinco zonas",
-      "subtituloIndice": "Clima, relieve y paisajes de Norte Grande a Zona Austral",
-      "textoVoz": "Para dominar este objetivo, conviene comparar las cinco zonas naturales lado a lado. Observa cómo cambia la aridez del Norte Grande hacia los valles transversales del Norte Chico, el clima mediterráneo de la Zona Central, los lagos y volcanes de la Zona Sur y los fiordos y glaciares de la Zona Austral.",
+      "tituloCorto": "Norte Grande",
+      "subtituloIndice": "El desierto y el altiplano",
+      "textoVoz": "Es la zona más seca y más cálida del país, pero tiene una vida sorprendente.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "1.2 Síntesis geográfica de norte a sur"
+          "texto": "Entre la frontera con Perú y el río Copiapó"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En el **Norte Grande** se encuentra el **desierto de Atacama**, un lugar de los más secos del planeta. El relieve combina la **pampa del Tamarugal**, una llanura de suelo salino, y el **altiplano**, una meseta alta junto a la cordillera, con volcanes y salares. Casi no hay ríos permanentes, pero sí algunos que bajan de los Andes y forman oasis."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El clima es **desértico**: casi no llueve y la diferencia de temperatura entre el día y la noche es muy grande. La **camanchaca**, una niebla costera, entrega algo de humedad. La vegetación es escasa, con especies adaptadas como el **tamarugo**, la llareta y el cactus."
         },
         {
           "tipo": "tabla",
-          "columnas": ["Zona natural", "Límites aproximados", "Clima dominante", "Rasgo distintivo"],
+          "columnas": [
+            "Elemento",
+            "Norte Grande"
+          ],
           "filas": [
-            ["Norte Grande", "Límite norte a río Copiapó", "Desértico (muy árido)", "Farellón costero, altiplano y salares"],
-            ["Norte Chico", "Río Copiapó a río Aconcagua", "Semiárido", "Valles transversales y cielos despejados"],
-            ["Zona Central", "Río Aconcagua a río Biobío", "Templado mediterráneo", "Mayor concentración de población y agricultura"],
-            ["Zona Sur", "Río Biobío a golfo de Corcovado", "Templado lluvioso", "Lagos, volcanes y bosques nativos"],
-            ["Zona Austral", "Golfo de Corcovado a Polo Sur", "Frío, estepárico y polar", "Fiordos, islas, canales y glaciares"]
+            [
+              "Límites",
+              "De la frontera con Perú al Copiapó"
+            ],
+            [
+              "Relieve",
+              "Pampa del Tamarugal, altiplano, salares"
+            ],
+            [
+              "Clima",
+              "Desértico"
+            ],
+            [
+              "Vegetación",
+              "Tamarugo, llareta, cactus"
+            ],
+            [
+              "Ciudades",
+              "Arica, Iquique, Antofagasta"
+            ]
           ]
         },
         {
           "tipo": "pausa_reflexiva",
-          "pregunta": "¿Por qué la Zona Central concentra la mayor parte de la población de Chile?",
-          "respuesta": "Porque combina un clima templado mediterráneo con estaciones bien marcadas, suelos fértiles en la Depresión Intermedia y ríos con caudal permanente que facilitan la agricultura y el asentamiento urbano."
+          "pregunta": "¿Cómo vive la vegetación en un lugar casi sin lluvias?",
+          "respuesta": "Se adapta: sus raíces son profundas, sus hojas son pequeñas o espinosas y aprovecha la humedad de la camanchaca o del agua subterránea."
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Creer que el desierto es plano y sin agua. Tiene volcanes, salares, geisers y oasis alimentados por aguas andinas."
+          ]
         }
       ]
     },
     {
       "numero": 3,
-      "tituloCorto": "Casos resueltos estilo Examen Libre",
-      "subtituloIndice": "Reconocer una zona natural a partir de pistas geográficas",
-      "textoVoz": "En las evaluaciones de Historia es muy frecuente recibir una descripción de un paisaje y tener que identificar a qué zona natural corresponde. Practiquemos con dos casos claros.",
+      "tituloCorto": "Norte Chico",
+      "subtituloIndice": "Valles transversales y semiaridez",
+      "textoVoz": "Es una zona de transición entre el desierto y las zonas con más lluvia.",
       "bloques": [
         {
+          "tipo": "subtitulo",
+          "texto": "Entre el río Copiapó y el río Aconcagua"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En el **Norte Chico** las cordilleras se acercan y se cortan por valles que corren de este a oeste, llamados **valles transversales**, por donde bajan ríos como el Elqui, el Limarí y el Choapa. Esos valles concentran la agricultura y las ciudades."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El clima es **semiárido**: llueve poco y sobre todo en invierno, aunque en años lluviosos el desierto florece. La vegetación es de **matorrales y cactus**; en los valles se cultivan uvas, paltas y hortalizas. La minería es una actividad destacada."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 1.2 · Por qué los valles concentran la vida",
+            "pie": "El agua define dónde se vive y se cultiva.",
+            "nodos": [
+              {
+                "titulo": "Ríos andinos",
+                "detalle": "Bajan desde la cordillera"
+              },
+              {
+                "titulo": "Valles transversales",
+                "detalle": "Suelo fértil y riego"
+              },
+              {
+                "titulo": "Actividades",
+                "detalle": "Agricultura, minería y turismo"
+              }
+            ]
+          }
+        },
+        {
           "tipo": "ejemplo",
-          "kicker": "Ejemplo 1 · Identificar zona por relieve y clima",
-          "enunciado": "Una región presenta escasas lluvias, cordones montañosos que cruzan de cordillera a mar formando valles transversales y producción de uvas y paltas. ¿A qué zona natural de Chile corresponde?",
+          "kicker": "Ejemplo 1 · Ubicar una ciudad",
+          "enunciado": "La Serena queda entre los ríos Copiapó y Aconcagua. ¿En qué zona natural está?",
           "pasos": [
-            "Subrayamos las pistas clave: **valles transversales**, clima semiárido y agricultura en valles (uvas, paltas).",
-            "Descartamos Norte Grande (tiene pampa y altiplano) y Zona Central (tiene Depresión Intermedia continua).",
-            "Respuesta: corresponde al **Norte Chico**."
+            "Esos ríos son los límites del Norte Chico.",
+            "La ciudad está dentro de ese tramo.",
+            "Está en el **Norte Chico**."
           ]
         },
         {
-          "tipo": "alerta",
-          "titulo": "Error frecuente que conviene evitar",
+          "tipo": "recuadro",
+          "titulo": "Para recordar",
           "parrafos": [
-            "No confundas la **Zona Sur** con la **Zona Austral**. En la Zona Sur el territorio continental sigue siendo continuo con grandes lagos y volcanes (como Villarrica o Llanquihue), mientras que en la Zona Austral el continente se fragmenta en archipiélagos, canales, fiordos y campos de hielo."
+            "Norte Chico = **semiárido + valles transversales**. Es la zona donde el desierto empieza a dar paso a la vegetación."
           ]
         }
       ]
     },
     {
       "numero": 4,
-      "tituloCorto": "Síntesis del capítulo",
-      "subtituloIndice": "Claves para recordar el territorio chileno",
-      "textoVoz": "Para cerrar este capítulo, repasa los cuatro puntos fundamentales sobre las zonas naturales de Chile.",
+      "tituloCorto": "Zona Central",
+      "subtituloIndice": "El corazón agrícola y poblado",
+      "textoVoz": "Reúne la mayor parte de la población y de la actividad económica.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "1.3 Lo esencial para recordar"
+          "texto": "Entre el río Aconcagua y el río Biobío"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La **Zona Central** tiene los cuatro tipos de relieve bien marcados, con la **Depresión Intermedia** convertida en un valle amplio y fértil. Ahí se ubican Santiago, Rancagua y Talca. Los Andes son altos y entregan agua con sus deshielos."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El clima es **mediterráneo**: veranos cálidos y secos e inviernos fríos y lluviosos. La vegetación natural es el **bosque esclerófilo**, de árboles de hojas duras como el espino, el quillay y el peumo, que resisten la sequía. Por su clima y su suelo, es la principal zona **agrícola** y vitivinícola del país."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Elemento",
+            "Zona Central"
+          ],
+          "filas": [
+            [
+              "Límites",
+              "Del Aconcagua al Biobío"
+            ],
+            [
+              "Relieve",
+              "Cuatro macroformas bien definidas"
+            ],
+            [
+              "Clima",
+              "Mediterráneo"
+            ],
+            [
+              "Vegetación",
+              "Bosque esclerófilo: espino, quillay, peumo"
+            ],
+            [
+              "Actividad",
+              "Agricultura, industria y servicios"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Relacionar clima y cultivo",
+          "enunciado": "¿Qué hace posible que en la Zona Central se cultiven frutas y vides que piden mucho sol?",
+          "pasos": [
+            "Los veranos son cálidos y secos.",
+            "Los inviernos lluviosos recargan el agua del suelo y de los ríos.",
+            "El **clima mediterráneo** favorece esos cultivos."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Zona Sur",
+      "subtituloIndice": "Lluvias, lagos y bosques",
+      "textoVoz": "Aquí el agua es abundante y el paisaje se vuelve verde casi todo el año.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Entre el río Biobío y el seno de Reloncaví"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En la **Zona Sur** aparecen lagos, volcanes nevados y ríos caudalosos. La Depresión Intermedia sigue siendo un valle, pero la Cordillera de la Costa baja y los Andes tienen muchos volcanes. Hay ciudades como Concepción, Temuco, Valdivia y Puerto Montt."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El clima es **templado lluvioso**: las lluvias son frecuentes y los veranos más frescos. La vegetación es de **bosque nativo**, de árboles grandes y de hoja perenne, como el roble, el coihue, el alerce y el ulmo. Las actividades más importantes son la ganadería, la actividad forestal y el turismo."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 1.3 · De norte a sur, más lluvia",
+            "pie": "La vegetación acompaña el cambio de clima.",
+            "nodos": [
+              {
+                "titulo": "Norte Grande",
+                "detalle": "Desierto casi sin vegetación"
+              },
+              {
+                "titulo": "Zona Central",
+                "detalle": "Bosque esclerófilo"
+              },
+              {
+                "titulo": "Zona Sur",
+                "detalle": "Bosque nativo y lluvias frecuentes"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué en el sur hay bosques densos y en el norte desierto?",
+          "respuesta": "Porque en el sur llueve mucho durante gran parte del año y en el norte casi no llueve."
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Pensar que el sur es frío y polar en toda su extensión. El hielo y las temperaturas más bajas se encuentran en la **Zona Austral**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Zona Austral",
+      "subtituloIndice": "Fiordos, hielos y vientos",
+      "textoVoz": "Es la zona más fría, más aislada y menos poblada.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Entre Puerto Montt y el Cabo de Hornos"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La **Zona Austral** es una sucesión de **islas, canales y fiordos**, y en ella desaparece la Depresión Intermedia. Hay **campos de hielo** y glaciares, y al este, la **Patagonia**, de llanuras de pasto. Ciudades como Coyhaique y Punta Arenas son centros importantes."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El clima es **frío**, con lluvias abundantes en el oeste y fuertes vientos en todo el territorio. La vegetación incluye **bosques de lenga y coigüe** en la parte más cercana a los Andes y **pastizales** en la estepa patagónica. La ganadería ovina, el turismo y la pesca son actividades destacadas."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Zona",
+            "Clima",
+            "Vegetación característica"
+          ],
+          "filas": [
+            [
+              "Norte Grande",
+              "Desértico",
+              "Tamarugo, llareta, cactus"
+            ],
+            [
+              "Norte Chico",
+              "Semiárido",
+              "Matorral y cactus"
+            ],
+            [
+              "Zona Central",
+              "Mediterráneo",
+              "Bosque esclerófilo"
+            ],
+            [
+              "Zona Sur",
+              "Templado lluvioso",
+              "Bosque nativo"
+            ],
+            [
+              "Zona Austral",
+              "Frío",
+              "Lenga, coigüe y pastizales"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Elegir la zona",
+          "enunciado": "Un paisaje tiene fiordos, glaciares y bosques de lenga. ¿A qué zona corresponde?",
+          "pasos": [
+            "Los fiordos y glaciares indican frío y relieve modelado por hielo.",
+            "La lenga es un árbol de climas fríos.",
+            "Corresponde a la **Zona Austral**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Practica con respuestas",
+      "subtituloIndice": "Ejercicios nuevos para comprobar lo aprendido",
+      "textoVoz": "Intenta responder sin mirar las páginas anteriores.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejercicios"
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "1. Ordena de norte a sur las cinco zonas naturales.",
+          "respuesta": "Primero Norte Grande, luego Norte Chico, después Zona Central, más abajo Zona Sur y al final Zona Austral."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "2. Un paisaje tiene valles que cruzan de este a oeste, poca lluvia y matorrales. ¿De qué zona se trata?",
+          "respuesta": "Del Norte Chico."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "3. ¿Qué clima y qué vegetación caracterizan a la Zona Central?",
+          "respuesta": "Clima mediterráneo, con veranos secos e inviernos lluviosos, y bosque esclerófilo."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "4. Explica por qué la Depresión Intermedia es importante para la población.",
+          "respuesta": "Es un valle plano y fértil, con ríos y buen clima en gran parte de su recorrido, donde se concentran ciudades y cultivos."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "5. ¿Cuál es la diferencia entre el clima de la Zona Sur y el de la Zona Austral?",
+          "respuesta": "En la Zona Sur es templado y lluvioso. En la Zona Austral es frío, con hielos y fuertes vientos."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "6. Si viajas desde Arica hasta Punta Arenas, describe cómo cambia la vegetación.",
+          "respuesta": "Pasa de casi nada en el desierto a matorrales, luego bosque esclerófilo, después bosque nativo y por último bosques de lenga y pastizales."
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Síntesis y repaso",
+      "subtituloIndice": "Lo esencial para el Examen Libre",
+      "textoVoz": "Resume y compara las cinco zonas antes de terminar.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Mapa de ideas"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 1.4 · Resumen",
+            "pie": "Tres rasgos para describir cualquier zona.",
+            "nodos": [
+              {
+                "titulo": "Relieve",
+                "detalle": "Macroformas y su forma en cada zona"
+              },
+              {
+                "titulo": "Clima",
+                "detalle": "Desde desértico hasta frío"
+              },
+              {
+                "titulo": "Vegetación",
+                "detalle": "Adaptada al clima y al agua disponible"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Ideas esenciales"
         },
         {
           "tipo": "lista_numerada",
           "items": [
-            "Chile se divide en cinco zonas naturales: Norte Grande, Norte Chico, Zona Central, Zona Sur y Zona Austral.",
-            "Las cuatro macroformas del relieve de oeste a este son: Planicies Litorales, Cordillera de la Costa, Depresión Intermedia y Cordillera de los Andes.",
-            "De norte a sur aumentan las lluvias y disminuyen las temperaturas promedio.",
-            "Cada zona ofrece distintas condiciones para la vivienda, la agricultura, la minería y la vida cotidiana."
+            "El país continental se divide en **cinco zonas naturales**; la primera es el Norte Grande y la última, la Zona Austral.",
+            "Las macroformas, de oeste a este, son las **planicies junto al mar**, la **Cordillera costera**, el valle de la **Depresión Intermedia** y los **Andes**.",
+            "El Norte Grande es **desértico**; el Norte Chico, **semiárido**; la Zona Central, **mediterránea**.",
+            "La Zona Sur es **templada y lluviosa**; la Zona Austral, **fría, con fiordos y campos de hielo**.",
+            "El **clima** y el **agua** explican la vegetación y las actividades de cada zona."
           ]
         },
         {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Pregunta de cierre: ¿por qué gran parte de los habitantes reside en la Zona Central?",
+          "respuesta": "Porque ahí el clima es templado, el suelo fértil, agua de los deshielos y una Depresión Intermedia amplia para ciudades y agricultura."
+        },
+        {
           "tipo": "fuente",
-          "texto": "Fuente curricular: Ministerio de Educación de Chile (2026). Historia, Geografía y Ciencias Sociales 5.º Básico, Guía Digital del Docente Tomo 1, Unidad 1. Objetivo de Aprendizaje OA 9."
+          "texto": "Elaboración propia para el OA 9. Referencias de alcance: Mineduc, Historia, Geografía y Ciencias Sociales 5.º Básico, Unidad 1; Santillana, Casa del Saber Sociedad 5.º."
         }
       ]
     }

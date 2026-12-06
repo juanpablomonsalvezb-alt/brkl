@@ -8,163 +8,511 @@
   "paginas": [
     {
       "numero": 1,
-      "tituloCorto": "Un encuentro que transformó dos continentes",
-      "subtituloIndice": "Consecuencias inmediatas y de largo plazo para América y Europa",
-      "textoVoz": "Capítulo cuatro de Historia. Impacto y consecuencias de la conquista. El encuentro entre Europa y América transformó profundamente a ambos continentes: provocó una drástica caída demográfica indígena, dio origen al mestizaje y generó un intercambio mundial de alimentos, animales, idiomas y creencias.",
+      "tituloCorto": "Un encuentro que cambió dos mundos",
+      "subtituloIndice": "Cómo analizar las consecuencias",
+      "textoVoz": "La conquista transformó la población, el idioma, la religión, el trabajo y hasta los alimentos.",
       "bloques": [
         {
           "tipo": "apertura",
-          "numeroCapitulo": "04",
-          "etiquetaUnidad": "Unidad 2 · Expansión europea · OA 3",
+          "numeroCapitulo": "4",
+          "etiquetaUnidad": "Historia · OA 3",
           "titulo": "Impacto y consecuencias de la conquista"
         },
         {
           "tipo": "bajada",
-          "texto": "La conquista no solo cambió quién gobernaba el territorio: transformó la población, el idioma, la religión, la economía y la alimentación tanto en América como en Europa."
+          "texto": "Después de la conquista, ni América ni Europa volvieron a ser lo que eran. Esta guía te enseña a ordenar esos cambios en ámbitos y a explicarlos con causas claras."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Que españoles y pueblos originarios tenían formas de vida distintas.",
+            "Reconocer causas y consecuencias de un hecho.",
+            "Leer tablas y comparar datos."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Explicar la caída de la población indígena.",
+            "Describir encomienda y mestizaje.",
+            "Reconocer el intercambio de alimentos entre continentes."
+          ]
         },
         {
           "tipo": "subtitulo",
-          "texto": "Consecuencias en múltiples dimensiones"
+          "texto": "Cuatro ámbitos de análisis"
         },
         {
           "tipo": "parrafo",
-          "texto": "En Historia, un proceso tan grande como la conquista europea de América se analiza en distintos ámbitos: **demográfico** (cambios en la población), **cultural** (idioma, religión, costumbres), **económico** (comercio, trabajo y recursos) y **alimentario** (intercambio de cultivos y animales). Observar ambos lados del océano permite entender que Europa también cambió profundamente tras 1492."
+          "texto": "Una consecuencia histórica rara vez es única. Los historiadores las ordenan por **ámbitos** para no perder detalles: lo **demográfico** (cuánta gente y de qué origen), lo **cultural** (lengua, religión, costumbres), lo **económico** (trabajo, tierra, comercio) y lo **alimentario** (cultivos y animales)."
         },
         {
           "tipo": "tabla",
-          "columnas": ["Ámbito", "Impacto en América", "Impacto en Europa"],
+          "columnas": [
+            "Ámbito",
+            "Pregunta que se hace",
+            "Ejemplo"
+          ],
           "filas": [
-            ["Demográfico", "Grave caída de la población indígena por epidemias y trabajo forzado", "Emigración constante de europeos hacia el Nuevo Mundo"],
-            ["Cultural", "Imposición del español y del catolicismo; surgimiento del mestizaje y sincretismo", "Ampliación del conocimiento geográfico y científico del planeta"],
-            ["Económico", "Explotación minera y agrícola mediante sistemas de trabajo como la encomienda", "Llegada masiva de oro y plata que impulsó el comercio europeo"],
-            ["Alimentario", "Llegada de trigo, arroz, vacas, caballos, cerdos y ovejas", "Llegada de papa, maíz, tomate, cacao, porotos y palta"]
+            [
+              "Demográfico",
+              "¿Cómo cambió la población?",
+              "Disminución de la población indígena"
+            ],
+            [
+              "Cultural",
+              "¿Qué se mezcló o se impuso?",
+              "El castellano y la religión católica"
+            ],
+            [
+              "Económico",
+              "¿Quién trabajaba y para quién?",
+              "La encomienda"
+            ],
+            [
+              "Alimentario",
+              "¿Qué llegó y qué salió de América?",
+              "El trigo hacia América, la papa hacia Europa"
+            ]
           ]
         },
         {
           "tipo": "recuadro",
-          "titulo": "Idea clave del capítulo",
+          "titulo": "Idea central",
           "parrafos": [
-            "El **sincretismo cultural** y el **mestizaje** combinaron elementos indígenas, europeos y africanos, formando la base de la identidad cultural actual de Chile y América Latina."
+            "Las consecuencias de la conquista fueron **profundas y duraderas**, y afectaron a los pueblos de América de formas muy distintas a como afectaron a Europa."
           ]
         }
       ]
     },
     {
       "numero": 2,
-      "tituloCorto": "Colapso demográfico y sistemas de trabajo",
-      "subtituloIndice": "Por qué disminuyó tan bruscamente la población indígena en el siglo XVI",
-      "textoVoz": "Una de las consecuencias más graves de la conquista fue la drástica disminución de la población indígena. Comprender sus causas es fundamental para el Examen Libre.",
+      "tituloCorto": "Cuánta gente murió y por qué",
+      "subtituloIndice": "El colapso demográfico",
+      "textoVoz": "En el siglo XVI la población indígena cayó de forma dramática. Hubo tres causas principales.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Las tres causas de la caída demográfica indígena"
+          "texto": "Tres causas de la caída"
         },
         {
           "tipo": "parrafo",
-          "texto": "Durante el siglo XVI, la población originaria de América disminuyó dramáticamente. La causa principal fueron las **epidemias** traídas involuntariamente desde Europa, como la **viruela**, el **sarampión** y la gripe. Al haber estado aislados del resto del mundo por milenios, los pueblos indígenas carecían de defensas inmunológicas contra estos virus."
+          "texto": "La causa mayor fueron las **epidemias** traídas desde Europa, como la **viruela**, el **sarampión** y la gripe. Como los pueblos de América habían vivido aislados de esas enfermedades durante milenios, sus cuerpos no tenían defensas, y el contagio avanzaba más rápido que los propios conquistadores."
         },
         {
-          "tipo": "parrafo",
-          "texto": "A las enfermedades se sumaron las muertes en las guerras de conquista y las duras condiciones del **trabajo forzado**. En Chile y gran parte de América, los españoles instauraron la **encomienda**: un sistema donde la Corona entregaba un grupo de indígenas a un español (encomendero) para que trabajaran en minas o campos a cambio de protección y evangelización, lo que en la práctica derivó en graves abusos y agotamiento."
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 4.1 · Por qué bajó la población indígena",
+            "pie": "Las tres causas actuaron al mismo tiempo.",
+            "nodos": [
+              {
+                "titulo": "Epidemias",
+                "detalle": "Viruela, sarampión y gripe sin defensas previas"
+              },
+              {
+                "titulo": "Guerras de conquista",
+                "detalle": "Muertes en combate y destrucción de aldeas"
+              },
+              {
+                "titulo": "Trabajo forzado",
+                "detalle": "Jornadas duras, malos tratos y pérdida de tierras"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Calcular una disminución",
+          "enunciado": "Una comunidad tenía 2.000 personas y, tras varias epidemias, quedaron 500. ¿Qué parte de la población se perdió?",
+          "pasos": [
+            "Se perdieron 2.000 - 500 = 1.500 personas.",
+            "1.500 de 2.000 es 3 de cada 4.",
+            "Se perdió **tres cuartos (75 %)** de la población."
+          ]
         },
         {
           "tipo": "pausa_reflexiva",
-          "pregunta": "Si la población indígena disminuyó tanto durante el siglo XVI, ¿cómo afectó eso a la mano de obra en las colonias americanas?",
-          "respuesta": "Al escasear la mano de obra indígena, los colonizadores aumentaron la traída forzada de población africana esclavizada en varias zonas de América y, con el tiempo, dependieron cada vez más del trabajo de la creciente población mestiza."
+          "pregunta": "¿Por qué la viruela mató a más indígenas que españoles?",
+          "respuesta": "Porque los europeos ya habían convivido con la enfermedad durante generaciones y tenían algo de inmunidad; en América era una enfermedad nueva."
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Atribuir la caída solo a las armas. Las **enfermedades** fueron la causa más importante."
+          ]
         }
       ]
     },
     {
       "numero": 3,
-      "tituloCorto": "Mestizaje, sincretismo e intercambio alimentario",
-      "subtituloIndice": "Cómo nacieron nuevas costumbres, comidas y expresiones culturales",
-      "textoVoz": "Pese a la violencia de la conquista, la convivencia cotidiana entre indígenas, españoles y africanos generó mezclas biológicas y culturales que siguen vivas en el Chile de hoy.",
+      "tituloCorto": "Trabajar para otro",
+      "subtituloIndice": "Encomienda y servicio personal",
+      "textoVoz": "Los españoles necesitaban mano de obra y la obtuvieron de los pueblos originarios.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Mestizaje y sincretismo en la vida cotidiana"
+          "texto": "Cómo funcionaba la encomienda"
         },
         {
           "tipo": "parrafo",
-          "texto": "El **mestizaje** fue la mezcla biológica y cultural entre distintos grupos humanos, principalmente entre españoles e indígenas, dando origen a la mayoría de la población chilena y latinoamericana actual. Por su parte, el **sincretismo cultural** ocurre cuando dos tradiciones distintas se combinan para crear una expresión nueva: por ejemplo, fiestas religiosas católicas celebradas con danzas, instrumentos y símbolos indígenas (como la fiesta de La Tirana en el norte de Chile)."
+          "texto": "En la **encomienda**, la Corona entregaba a un español, el **encomendero**, un grupo de indígenas. Ellos debían trabajar para él o pagarle un tributo; él debía protegerlos y enseñarles la religión cristiana. En la práctica, los abusos fueron frecuentes, como jornadas excesivas y traslados forzados."
         },
         {
           "tipo": "parrafo",
-          "texto": "El contacto también provocó el llamado **intercambio colombino** de productos agrícolas y animales. La papa y el maíz americanos ayudaron a combatir hambrunas en Europa, mientras que el trigo, el ganado vacuno y el caballo transformaron la dieta y la economía en América."
+          "texto": "En Chile, los encomenderos usaron sobre todo el **trabajo agrícola y el lavado de oro**. Algunos religiosos, como **Bartolomé de las Casas**, denunciaron los maltratos, y la Corona dictó leyes para limitarlos, aunque su cumplimiento fue desigual."
         },
         {
-          "tipo": "alerta",
-          "titulo": "Error frecuente en el Examen Libre",
-          "parrafos": [
-            "No confundas **mestizaje** con **sincretismo cultural**. El mestizaje se refiere principalmente a la unión biológica y familiar entre personas de distintos orígenes; el sincretismo se refiere a la fusión de **creencias, fiestas, idiomas y tradiciones culturales**."
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 4.2 · El circuito de la encomienda",
+            "pie": "Una relación desigual entre tres actores.",
+            "pasos": [
+              {
+                "etiqueta": "Corona",
+                "expresion": "Entrega la encomienda",
+                "detalle": "otorga un grupo de indígenas"
+              },
+              {
+                "etiqueta": "Encomendero",
+                "expresion": "Recibe trabajo o tributo",
+                "detalle": "debe proteger y evangelizar"
+              },
+              {
+                "etiqueta": "Indígenas",
+                "expresion": "Trabajan sin elegir",
+                "detalle": "muchas veces sin pago justo"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Aspecto",
+            "Encomienda"
+          ],
+          "filas": [
+            [
+              "Quién la otorgaba",
+              "La Corona o su representante"
+            ],
+            [
+              "Quién se beneficiaba",
+              "El encomendero"
+            ],
+            [
+              "Obligación del encomendero",
+              "Proteger y evangelizar"
+            ],
+            [
+              "Situación de los indígenas",
+              "Trabajo obligatorio y tributo"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Identificar al actor",
+          "enunciado": "En un texto se lee: «el indio debe trabajar tres meses en la hacienda a cambio de enseñanza religiosa». ¿Qué sistema describe?",
+          "pasos": [
+            "Hay trabajo obligatorio para un español.",
+            "A cambio se promete instrucción cristiana.",
+            "Es la **encomienda**."
           ]
         }
       ]
     },
     {
       "numero": 4,
-      "tituloCorto": "Ejemplos resueltos graduados",
-      "subtituloIndice": "Cómo clasificar causas y consecuencias en preguntas tipo Examen Libre",
-      "textoVoz": "Resolvamos tres preguntas graduadas para entrenar el análisis de consecuencias demográficas, culturales y económicas de la conquista.",
+      "tituloCorto": "Mestizaje y sincretismo",
+      "subtituloIndice": "Cuando las culturas se mezclan",
+      "textoVoz": "Dos conceptos clave: una mezcla de personas y una mezcla de costumbres.",
       "bloques": [
         {
-          "tipo": "ejemplo",
-          "kicker": "Ejemplo 1 · Causa principal del colapso demográfico (nivel básico)",
-          "enunciado": "¿Cuál fue la principal causa de la drástica disminución de la población indígena durante el siglo XVI en América?",
-          "pasos": [
-            "Consideramos los factores históricos: guerras de conquista, trabajo forzado en la encomienda y **enfermedades traídas desde Europa** (como viruela y sarampión).",
-            "Como los pueblos originarios no tenían defensas biológicas contra esas epidemias, estas fueron la **causa principal del colapso demográfico**."
+          "tipo": "subtitulo",
+          "texto": "Mestizaje"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El **mestizaje** fue la mezcla biológica y cultural entre españoles, indígenas y, más tarde, población africana. De ese proceso nació gran parte de la población actual de Chile y de América Latina. Los hijos de españoles e indígenas se llamaron **mestizos**."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Sincretismo"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El **sincretismo** ocurre cuando dos tradiciones distintas se combinan y dan origen a una nueva. Por ejemplo, muchas fiestas religiosas católicas en el norte de Chile incorporan danzas, trajes y músicas de origen indígena. Es una de las formas en que las culturas originarias se mantuvieron vivas."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 4.3 · Dos mezclas distintas",
+            "pie": "No significan lo mismo, aunque suelan ir juntas.",
+            "nodos": [
+              {
+                "titulo": "Mestizaje",
+                "detalle": "Mezcla de personas y de formas de vida"
+              },
+              {
+                "titulo": "Sincretismo",
+                "detalle": "Mezcla de creencias y de celebraciones"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Rasgo cultural",
+            "Aporte español",
+            "Aporte indígena"
+          ],
+          "filas": [
+            [
+              "Idioma",
+              "Castellano",
+              "Palabras como choclo, poroto y cancha"
+            ],
+            [
+              "Alimentación",
+              "Trigo, vino y carne de vaca",
+              "Maíz, papa y porotos"
+            ],
+            [
+              "Fiestas",
+              "Calendario católico",
+              "Música y danzas tradicionales"
+            ]
           ]
         },
         {
           "tipo": "ejemplo",
-          "kicker": "Ejemplo 2 · Reconocer el intercambio alimentario (nivel intermedio)",
-          "enunciado": "Una empanada de pino chilena lleva masa de trigo, carne de vacuno, cebolla, aceitunas y a veces se acompaña de pebre con tomate y ají. ¿Por qué este plato refleja el encuentro entre América y Europa?",
+          "kicker": "Ejemplo 3 · Reconocer un sincretismo",
+          "enunciado": "Una fiesta religiosa católica se celebra con bailes de origen aymara. ¿Es mestizaje o sincretismo?",
           "pasos": [
-            "Identificamos los ingredientes de origen **europeo**: trigo, carne de vacuno, cebolla y aceitunas.",
-            "Identificamos los ingredientes de origen **americano**: tomate y ají.",
-            "Conclusión: la gastronomía chilena es un ejemplo concreto de **mestizaje y sincretismo cultural**."
-          ]
-        },
-        {
-          "tipo": "ejemplo",
-          "kicker": "Ejemplo 3 · Consecuencia para Europa (estilo Examen Libre MINEDUC)",
-          "enunciado": "Muchos estudiantes piensan que solo América cambió tras 1492. Menciona y explica dos consecuencias importantes que tuvo la conquista de América para Europa.",
-          "pasos": [
-            "1.º Consecuencia **alimentaria y demográfica**: la llegada de cultivos americanos como la **papa** y el **maíz** mejoró la alimentación europea y ayudó a reducir las hambrunas.",
-            "2.º Consecuencia **económica y geográfica**: la llegada de metales preciosos (oro y plata) impulsó el comercio mundial y los viajes demostraron la verdadera extensión de los continentes y océanos."
+            "Lo que se mezcla son creencias y celebraciones, no solo personas.",
+            "Dos tradiciones se combinan en una sola fiesta.",
+            "Es **sincretismo**."
           ]
         }
       ]
     },
     {
       "numero": 5,
-      "tituloCorto": "Síntesis final y verificación",
-      "subtituloIndice": "Resumen de los cuatro ámbitos de impacto para la evaluación",
-      "textoVoz": "Para cerrar la Unidad 2 de Historia, repasa cómo distinguir consecuencias demográficas, culturales, económicas y alimentarias.",
+      "tituloCorto": "Qué cruzó el océano",
+      "subtituloIndice": "El intercambio de alimentos y animales",
+      "textoVoz": "Desde 1492, productos y animales viajaron en ambos sentidos.",
       "bloques": [
         {
+          "tipo": "subtitulo",
+          "texto": "Un intercambio en dos direcciones"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los historiadores llaman **intercambio colombino** a este traspaso. De América viajaron a Europa la **papa**, el **maíz**, el tomate, el cacao y el zapallo. De Europa llegaron a América el **trigo**, la vid, el **caballo**, el ganado vacuno, las ovejas y las gallinas."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "De América a Europa",
+            "De Europa a América"
+          ],
+          "filas": [
+            [
+              "Papa",
+              "Trigo"
+            ],
+            [
+              "Maíz",
+              "Caballo"
+            ],
+            [
+              "Tomate",
+              "Ganado vacuno"
+            ],
+            [
+              "Cacao",
+              "Vid y olivo"
+            ]
+          ]
+        },
+        {
           "tipo": "pausa_reflexiva",
-          "pregunta": "¿Qué palabras de origen indígena (como guagua, choclo, palta o pololo) usas en tu vida diaria en Chile y qué demuestran sobre nuestra historia?",
-          "respuesta": "Demuestran que el idioma español hablado en Chile incorporó vocabulario quechua y mapudungun, lo cual es una prueba viva del sincretismo cultural que sigue presente hoy."
+          "pregunta": "¿Por qué la papa ayudó a combatir las hambrunas europeas?",
+          "respuesta": "Porque crece bien en climas fríos y suelos pobres y rinde mucho por superficie, de modo que alimentaba a más personas."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Clasificar un producto",
+          "enunciado": "¿El caballo llegó a América o salió de ella? ¿Qué cambió con su llegada?",
+          "pasos": [
+            "Es un animal europeo, por tanto llegó a América.",
+            "Cambió el transporte, la guerra y el trabajo; los mapuche lo adoptaron y mejoraron su movilidad.",
+            "El caballo llegó con los españoles y **transformó** la vida de varios pueblos."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Para recordar",
+          "parrafos": [
+            "Ningún lado quedó igual: Europa ganó nuevos alimentos y América recibió animales de carga y cultivos que cambiaron su economía."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Ejercicios resueltos",
+      "subtituloIndice": "Aplicar los conceptos a situaciones nuevas",
+      "textoVoz": "Resuelve con calma y compara cada paso con la solución.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Casos graduados"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Caso 1 · Ámbito de una consecuencia",
+          "enunciado": "¿A qué ámbito pertenece la introducción de la ganadería vacuna en Chile?",
+          "pasos": [
+            "El ganado es un recurso económico y a la vez un alimento.",
+            "Puede clasificarse como **económico** y **alimentario**.",
+            "Cada hecho puede pertenecer a más de un ámbito."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Caso 2 · Calcular porcentajes",
+          "enunciado": "Un pueblo tenía 4.000 habitantes y perdió 1.000. ¿Qué porcentaje perdió?",
+          "pasos": [
+            "1.000 de 4.000 es la cuarta parte.",
+            "Una cuarta parte es 25 de cada 100.",
+            "Perdió el **25 %**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Caso 3 · Causa y consecuencia",
+          "enunciado": "Explica en una frase la relación entre epidemias y trabajo forzado.",
+          "pasos": [
+            "Menos población indígena dejó menos trabajadores disponibles.",
+            "Los españoles aumentaron la presión sobre los que quedaban.",
+            "Las epidemias **agravaron** la presión del trabajo forzado."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Confundir encomienda con esclavitud legal. Los indígenas encomendados no eran propiedad del encomendero, aunque en la práctica sufrieron muchos abusos."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Practica con respuestas",
+      "subtituloIndice": "Ejercicios nuevos para comprobar lo aprendido",
+      "textoVoz": "Responde por escrito y luego revisa la respuesta modelo.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejercicios"
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "1. Nombra los cuatro ámbitos de análisis y da un ejemplo de cada uno.",
+          "respuesta": "Demográfico (baja de población), cultural (el castellano), económico (la encomienda) y alimentario (llegada del trigo)."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "2. Una aldea tenía 600 habitantes y quedaron 150. ¿Qué fracción se perdió?",
+          "respuesta": "Se perdieron 450 de 600, que es tres cuartos."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "3. ¿Qué obligaciones tenía un encomendero?",
+          "respuesta": "Proteger a los indígenas y enseñarles la religión cristiana."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "4. Explica la diferencia entre mestizaje y sincretismo.",
+          "respuesta": "El mestizaje mezcla personas y formas de vida; el sincretismo mezcla creencias y celebraciones."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "5. Clasifica: maíz, caballo, tomate, vid.",
+          "respuesta": "Maíz y tomate llegaron a Europa desde América; caballo y vid llegaron a América desde Europa."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "6. ¿Por qué decimos que el intercambio de alimentos fue en dos direcciones?",
+          "respuesta": "Porque Europa recibió productos americanos y América recibió productos europeos."
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Síntesis y repaso",
+      "subtituloIndice": "Lo esencial para el Examen Libre",
+      "textoVoz": "Antes de terminar, une las causas con sus consecuencias.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Mapa de ideas"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 4.4 · Resumen del impacto",
+            "pie": "Cuatro ámbitos, un mismo proceso.",
+            "nodos": [
+              {
+                "titulo": "Demográfico",
+                "detalle": "Caen las poblaciones indígenas"
+              },
+              {
+                "titulo": "Económico",
+                "detalle": "Encomienda y trabajo forzado"
+              },
+              {
+                "titulo": "Cultural",
+                "detalle": "Mestizaje y sincretismo"
+              },
+              {
+                "titulo": "Alimentario",
+                "detalle": "Intercambio colombino"
+              }
+            ]
+          }
         },
         {
           "tipo": "subtitulo",
-          "texto": "Ideas esenciales para el Examen Libre"
+          "texto": "Ideas esenciales"
         },
         {
           "tipo": "lista_numerada",
           "items": [
-            "Las epidemias europeas, junto al trabajo forzado (encomienda) y las guerras, provocaron una fuerte caída demográfica indígena.",
-            "El intercambio colombino transformó la alimentación mundial: papa, maíz, tomate y cacao hacia Europa; trigo y ganado hacia América.",
-            "La imposición del español y del catolicismo convivió con tradiciones indígenas generando **sincretismo cultural**.",
-            "El **mestizaje** dio origen a la mayoría de la población chilena y latinoamericana actual.",
-            "Europa también se transformó económica, científica y alimentariamente gracias a los recursos y conocimientos de América."
+            "Las consecuencias se ordenan en ámbitos: **demográfico, cultural, económico y alimentario**.",
+            "La población indígena cayó por **epidemias**, guerras y trabajo forzado, siendo las enfermedades la causa mayor.",
+            "La **encomienda** obligaba a los indígenas a trabajar o tributar a un encomendero.",
+            "**Mestizaje** (mezcla de personas) y **sincretismo** (mezcla de creencias) dieron origen a una nueva sociedad.",
+            "El **intercambio colombino** llevó papas y maíz a Europa y trigo y caballos a América."
           ]
         },
         {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Pregunta de cierre: ¿cuál consecuencia crees que tuvo efectos más duraderos y por qué?",
+          "respuesta": "Respuesta libre fundamentada. Por ejemplo, el mestizaje, porque dio origen a la población actual, o el idioma, porque seguimos hablando castellano."
+        },
+        {
           "tipo": "fuente",
-          "texto": "Fuente curricular: Ministerio de Educación de Chile (2026). Historia, Geografía y Ciencias Sociales 5.º Básico, Guía Digital del Docente Tomo 1, Unidad 2. Objetivo de Aprendizaje OA 3."
+          "texto": "Elaboración propia para el OA 3. Referencias de alcance: Mineduc, Historia, Geografía y Ciencias Sociales 5.º Básico, Unidad 2; Santillana, Casa del Saber Sociedad 5.º."
         }
       ]
     }
