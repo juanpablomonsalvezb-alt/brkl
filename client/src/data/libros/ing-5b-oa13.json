@@ -8,164 +8,491 @@
   "paginas": [
     {
       "numero": 1,
-      "tituloCorto": "Talking About Daily Routines",
-      "subtituloIndice": "Presente simple para rutinas diarias y la regla de la -s",
-      "textoVoz": "Chapter four of English. Daily routines in Simple Present. Para contar qué haces todos los días en inglés usamos el presente simple. La regla más importante es recordar que con he, she e it el verbo agrega una s al final.",
+      "tituloCorto": "Daily routines",
+      "subtituloIndice": "Qué vas a aprender sobre rutinas",
+      "textoVoz": "En esta guía aprenderás a contar lo que haces cada día usando el presente simple.",
       "bloques": [
         {
           "tipo": "apertura",
-          "numeroCapitulo": "04",
-          "etiquetaUnidad": "Unit 2 · The Place Where I Live · OA 13",
-          "titulo": "Daily Routines in Simple Present"
+          "numeroCapitulo": "4",
+          "etiquetaUnidad": "Inglés · OA 13",
+          "titulo": "Daily routines in Simple Present"
         },
         {
           "tipo": "bajada",
-          "texto": "El Simple Present expresa hábitos y rutinas cotidianas: despertar, desayunar, estudiar y descansar. Solo cambia en tercera persona singular (he, she, it)."
+          "texto": "Lo que haces todos los días se cuenta con el presente simple, el tiempo más usado para hablar de hábitos."
         },
         {
-          "tipo": "subtitulo",
-          "texto": "4.1 Verbos esenciales de la rutina diaria"
-        },
-        {
-          "tipo": "parrafo",
-          "texto": "Para describir tu día en inglés usamos verbos de acción muy frecuentes: *wake up* (despertar), *brush my teeth* (lavarse los dientes), *have breakfast* (tomar desayuno), *go to school / study* (estudiar), *have lunch* (almorzar), *do homework* (hacer tareas) y *go to bed* (acostarse). En **Simple Present**, estos verbos se mantienen iguales con *I, you, we, they*, y solo cambian con **he, she, it**."
-        },
-        {
-          "tipo": "tabla",
-          "columnas": ["Pronombre", "Regla del verbo", "Ejemplo diario"],
-          "filas": [
-            ["I / You / We / They", "Verbo base sin cambios", "I wake up at 7:00."],
-            ["He / She / It", "Agrega -s o -es (have -> has)", "She wakes up at 7:00. / He has lunch at 1:00."],
-            ["Negativo (I / You / We / They)", "don't + verbo base", "We don't watch TV at night."],
-            ["Negativo (He / She / It)", "doesn't + verbo base (sin -s)", "He doesn't play video games."]
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Verbos como go, play y eat.",
+            "Los pronombres I, you, he, she.",
+            "Las horas en punto."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Conjugar el presente simple.",
+            "Escribir bien la -s de he, she e it.",
+            "Negar y preguntar con do y does."
           ]
         },
         {
           "tipo": "recuadro",
-          "titulo": "Regla de oro del Simple Present",
+          "titulo": "Mapa de la guía",
           "parrafos": [
-            "Cuando usas ***doesn't*** en negativo con *he / she / it*, el verbo vuelve a su forma base sin *-s*: *She **doesn't** walk* (nunca *doesn't walks*)."
+            "Verbos de rutina, regla de la -s, negativas, preguntas, expresiones de tiempo, lectura y práctica."
           ]
         }
       ]
     },
     {
       "numero": 2,
-      "tituloCorto": "Spelling Rules for He / She / It",
-      "subtituloIndice": "Cuándo agregar -s, -es o cambiar -y por -ies",
-      "textoVoz": "Aunque la mayoría de los verbos solo agregan una s con he, she o it, existen tres reglas de ortografía sencillas que conviene conocer para escribir sin faltas.",
+      "tituloCorto": "Routine verbs",
+      "subtituloIndice": "Verbos de rutina",
+      "textoVoz": "Estos verbos aparecen en casi todas las rutinas.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "4.2 Ortografía de la tercera persona singular"
-        },
-        {
-          "tipo": "parrafo",
-          "texto": "En oraciones afirmativas con **he**, **she** o **it** (o nombres propios como *Tomás, Camila, my dog*), aplica esta tabla de ortografía para conjugar correctamente cualquier verbo de rutina:"
+          "texto": "Verbos"
         },
         {
           "tipo": "tabla",
-          "columnas": ["Caso del verbo", "Regla", "Ejemplos"],
+          "columnas": [
+            "Verb",
+            "Significado"
+          ],
           "filas": [
-            ["Caso general", "Agrega -s", "walk -> walks · play -> plays · wake -> wakes"],
-            ["Termina en -ch, -sh, -o, -x, -s", "Agrega -es", "watch -> watches · brush -> brushes · go -> goes · do -> does"],
-            ["Consonante + y", "Cambia -y por -ies", "study -> studies · tidy -> tidies"],
-            ["Irregular clave", "Forma especial", "have -> has (She has breakfast at 8:00)"]
+            [
+              "wake up",
+              "despertarse"
+            ],
+            [
+              "get dressed",
+              "vestirse"
+            ],
+            [
+              "have breakfast",
+              "tomar desayuno"
+            ],
+            [
+              "go to school",
+              "ir al colegio"
+            ],
+            [
+              "do homework",
+              "hacer las tareas"
+            ],
+            [
+              "go to bed",
+              "irse a dormir"
+            ]
           ]
         },
         {
-          "tipo": "pausa_reflexiva",
-          "pregunta": "¿Por qué «play» cambia a «plays» (solo -s), mientras que «study» cambia a «studies» (-ies)?",
-          "respuesta": "Porque antes de la y en play hay una vocal (a), mientras que antes de la y en study hay una consonante (d)."
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Frase",
+          "enunciado": "Yo me despierto a las 7.",
+          "pasos": [
+            "Sujeto + verbo + at + hora.",
+            "**I wake up at 7:00.**"
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Con **I, you, we, they** el verbo no cambia: *I eat, they eat*."
         }
       ]
     },
     {
       "numero": 3,
-      "tituloCorto": "Time Expressions and Frequency",
-      "subtituloIndice": "Cómo indicar la hora y el momento del día en tus rutinas",
-      "textoVoz": "Una rutina diaria siempre incluye referencias de tiempo: a qué hora ocurre cada actividad y en qué momento del día.",
+      "tituloCorto": "The -s rule",
+      "subtituloIndice": "He, she e it agregan -s",
+      "textoVoz": "Con una sola persona o cosa, el verbo cambia.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "4.3 Preposiciones de tiempo: at, in y on"
+          "texto": "La regla básica"
         },
         {
-          "tipo": "parrafo",
-          "texto": "Para ubicar tus actividades en el día, recuerda tres preposiciones clave: usa **at** con horas exactas y con *night* (*at 7:30, at noon, at night*); usa **in** con las partes del día (*in the morning, in the afternoon, in the evening*); y usa **on** con los días de la semana (*on Mondays, on weekends*)."
+          "tipo": "tabla",
+          "columnas": [
+            "Persona",
+            "Verbo",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              "I / you / we / they",
+              "verbo base",
+              "They play soccer."
+            ],
+            [
+              "he / she / it",
+              "verbo + -s",
+              "She plays soccer."
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Conjugar",
+          "enunciado": "Lucas / walk / to school",
+          "pasos": [
+            "Lucas equivale a he: agrega -s.",
+            "**Lucas walks to school.**"
+          ]
         },
         {
           "tipo": "alerta",
-          "titulo": "Error frecuente que conviene evitar",
+          "titulo": "Error frecuente",
           "parrafos": [
-            "No dupliques la *-s* en oraciones negativas ni preguntas. Si ya usaste ***doesn't*** o ***Does***, el verbo principal va limpio: *Does she **study** English?* y *She doesn't **watch** TV* (nunca *doesn't watches*)."
+            "Olvidar la -s: *He play soccer*. Debe ser **He plays soccer**."
           ]
         }
       ]
     },
     {
       "numero": 4,
-      "tituloCorto": "Guided Examples (Exam Practice)",
-      "subtituloIndice": "Tres ejemplos graduados de Simple Present y rutinas diarias",
-      "textoVoz": "Practiquemos eligiendo la forma verbal correcta y analizando una rutina completa estilo Examen Libre.",
+      "tituloCorto": "Spelling",
+      "subtituloIndice": "-s, -es o -ies",
+      "textoVoz": "Algunos verbos necesitan cambios de ortografía.",
       "bloques": [
         {
-          "tipo": "ejemplo",
-          "kicker": "Example 1 · Choosing the right verb form (basic)",
-          "enunciado": "Completa con *walk* o *walks*: (a) I ___ to school every day. (b) My sister ___ to the park.",
-          "pasos": [
-            "En (a), el sujeto es *I*: el verbo queda sin cambios -> **walk**.",
-            "En (b), *My sister* equivale a *She* (tercera persona singular): agregamos *-s* -> **walks**."
+          "tipo": "subtitulo",
+          "texto": "Tres casos"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Caso",
+            "Regla",
+            "Ejemplos"
+          ],
+          "filas": [
+            [
+              "General",
+              "+ s",
+              "walk, walks · eat, eats"
+            ],
+            [
+              "Termina en ch, sh, s, x, o",
+              "+ es",
+              "watch, watches · go, goes · wash, washes"
+            ],
+            [
+              "Consonante + y",
+              "y cambia a ies",
+              "study, studies · try, tries"
+            ],
+            [
+              "Vocal + y",
+              "solo + s",
+              "play, plays · enjoy, enjoys"
+            ],
+            [
+              "Irregular",
+              "forma especial",
+              "have, has"
+            ]
           ]
         },
         {
           "tipo": "ejemplo",
-          "kicker": "Example 2 · Negative sentences (intermediate)",
-          "enunciado": "Pasa a negativo: (a) «They study in the afternoon.» (b) «Matías watches TV at night.»",
+          "kicker": "Ejemplo 3 · Escribir",
+          "enunciado": "She / study / English",
           "pasos": [
-            "En (a), el sujeto es *They* -> usamos **don't**: *They **don't study** in the afternoon.*",
-            "En (b), *Matías* equivale a *He* -> usamos **doesn't** y quitamos *-es* al verbo: *Matías **doesn't watch** TV at night.*"
+            "study termina en consonante + y.",
+            "**She studies English.**"
           ]
         },
         {
           "tipo": "ejemplo",
-          "kicker": "Example 3 · Reading a daily routine (Examen Libre MINEDUC style)",
-          "enunciado": "Lee: «Sofía wakes up at 7:00 in the morning. She has breakfast at 7:30 and studies from 9:00 to 12:30. In the afternoon, she plays volleyball, but she doesn't watch TV on weekdays.» ¿Qué hace Sofía en la tarde y qué no hace los días de semana?",
+          "kicker": "Ejemplo 4 · Escribir",
+          "enunciado": "My brother / watch / TV",
           "pasos": [
-            "Ubicamos *In the afternoon*: **she plays volleyball** (juega vóleibol).",
-            "Ubicamos la forma negativa *doesn't*: **she doesn't watch TV on weekdays** (no ve televisión los días de semana)."
+            "watch termina en ch.",
+            "**My brother watches TV.**"
           ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Ahora tú. He / have / lunch at 1:00",
+          "respuesta": "**He has lunch at 1:00.**"
         }
       ]
     },
     {
       "numero": 5,
-      "tituloCorto": "Summary and Quick Reference",
-      "subtituloIndice": "Resumen de Simple Present para el Examen Libre",
-      "textoVoz": "Para cerrar el capítulo cuatro y el Semestre 1 de Inglés, repasa estas cinco reglas esenciales.",
+      "tituloCorto": "Negative",
+      "subtituloIndice": "No hago, no hace",
+      "textoVoz": "Para negar se usa don't o doesn't, y el verbo vuelve a su forma base.",
       "bloques": [
         {
-          "tipo": "pausa_reflexiva",
-          "pregunta": "Corrige el error en esta oración: «My brother don't has breakfast at 8:00.»",
-          "respuesta": "La forma correcta es «My brother doesn't have breakfast at 8:00», porque My brother equivale a He (usa doesn't) y después de doesn't el verbo vuelve a su forma base have."
+          "tipo": "subtitulo",
+          "texto": "Don't y doesn't"
         },
         {
+          "tipo": "tabla",
+          "columnas": [
+            "Persona",
+            "Negativa"
+          ],
+          "filas": [
+            [
+              "I / you / we / they",
+              "don't + verbo: We don't eat late."
+            ],
+            [
+              "he / she / it",
+              "doesn't + verbo: He doesn't eat late."
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Atención",
+          "parrafos": [
+            "Después de **doesn't** el verbo **no lleva -s**: *She doesn't watch TV*, no *She doesn't watches TV*."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Negar",
+          "enunciado": "She plays the guitar.",
+          "pasos": [
+            "Usa doesn't y quita la -s.",
+            "**She doesn't play the guitar.**"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Questions",
+      "subtituloIndice": "Preguntar por rutinas",
+      "textoVoz": "Para preguntar empiezas con Do o Does.",
+      "bloques": [
+        {
           "tipo": "subtitulo",
-          "texto": "4.4 Key Takeaways"
+          "texto": "Do y does"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Pregunta",
+            "Respuesta corta"
+          ],
+          "filas": [
+            [
+              "Do you walk to school?",
+              "Afirmativa: Yes, I do. Negativa: No, I don't."
+            ],
+            [
+              "Does she walk to school?",
+              "Afirmativa: Yes, she does. Negativa: No, she doesn't."
+            ],
+            [
+              "What time does he wake up?",
+              "He wakes up at 6:30."
+            ]
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 4.1 · Armar una pregunta",
+            "pie": "Do o does + sujeto + verbo base.",
+            "pasos": [
+              {
+                "etiqueta": "Auxiliar",
+                "expresion": "Does",
+                "detalle": "he, she, it"
+              },
+              {
+                "etiqueta": "Sujeto",
+                "expresion": "your sister",
+                "detalle": "quién"
+              },
+              {
+                "etiqueta": "Verbo",
+                "expresion": "play",
+                "detalle": "sin -s"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Preguntar",
+          "enunciado": "Pregunta si Tomás come a las 2.",
+          "pasos": [
+            "Does va al inicio y el verbo queda sin -s.",
+            "**Does Tomás have lunch at 2:00?**"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Time words",
+      "subtituloIndice": "Horas y frecuencia",
+      "textoVoz": "Las expresiones de tiempo dicen cuándo o cada cuánto haces algo.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Para decir cuándo"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Expresión",
+            "Uso",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              "at + hora",
+              "hora exacta",
+              "at 7:15"
+            ],
+            [
+              "in the morning / afternoon / evening",
+              "parte del día",
+              "in the morning"
+            ],
+            [
+              "on Mondays",
+              "día fijo",
+              "on Mondays"
+            ],
+            [
+              "always, usually, sometimes, never",
+              "frecuencia",
+              "I always brush my teeth."
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Las palabras de frecuencia van **antes del verbo**: *She usually walks*. Con **to be** van después: *He is never late*."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 7 · Ordenar",
+          "enunciado": "never / eats / he / meat",
+          "pasos": [
+            "Frecuencia antes del verbo.",
+            "**He never eats meat.**"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Reading",
+      "subtituloIndice": "Leer una rutina",
+      "textoVoz": "Subraya los verbos y las horas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Texto de práctica"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "*Valentina wakes up at 6:45. She brushes her teeth and has breakfast. She goes to school by bus at 7:30. In the afternoon she does her homework and plays with her dog. She never goes to bed after 10:00.*"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 8 · Responder",
+          "enunciado": "What time does Valentina wake up?",
+          "pasos": [
+            "Busca wakes up en el texto.",
+            "**At 6:45.**"
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 9 · Responder",
+          "enunciado": "How does she go to school?",
+          "pasos": [
+            "Busca go to school en el texto.",
+            "**By bus.**"
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Qué hace por la tarde?",
+          "respuesta": "She does her homework and plays with her dog."
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Practice",
+      "subtituloIndice": "Ejercicios nuevos con respuestas",
+      "textoVoz": "Resuelve cada ejercicio y luego revisa la respuesta correcta.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejercicios"
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "1. Conjuga: Ana (wash) her hands.",
+          "respuesta": "**washes**."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "2. Conjuga: The baby (cry) a lot.",
+          "respuesta": "**cries**."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "3. Niega: «He eats fish.»",
+          "respuesta": "**He doesn't eat fish.**"
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "4. Pregunta: «You go to bed early.»",
+          "respuesta": "**Do you go to bed early?**"
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "5. Ordena: usually / I / read / evening / in the",
+          "respuesta": "**I usually read in the evening.**"
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "6. Corrige: «She don't like tea.»",
+          "respuesta": "**She doesn't like tea.**"
+        }
+      ]
+    },
+    {
+      "numero": 10,
+      "tituloCorto": "Summary",
+      "subtituloIndice": "Resumen de la guía",
+      "textoVoz": "Repasa lo esencial de la guía antes de seguir con la práctica.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Lo esencial"
         },
         {
           "tipo": "lista_numerada",
           "items": [
-            "Usa **Simple Present** para hábitos y rutinas diarias.",
-            "Con *he, she, it* agrega *-s / -es / -ies* al verbo en afirmativo (*have -> has*).",
-            "Usa *don't* (I/you/we/they) y *doesn't* (he/she/it) + **verbo base** para negar.",
-            "Con horas exactas usa *at* (*at 7:00*), con partes del día usa *in* (*in the morning*) y con días usa *on* (*on Monday*).",
-            "Revisa siempre quién es el sujeto de la oración antes de conjugar el verbo."
+            "He, she e it agregan **-s**; si termina en ch, sh, s, x, o, agregan **-es**; consonante + y cambia a **-ies**.",
+            "Negación: don't o doesn't + verbo base.",
+            "Pregunta: Do o Does + sujeto + verbo base.",
+            "Frecuencia antes del verbo.",
+            "Horas con **at**, días con **on**, partes del día con **in the**."
           ]
         },
         {
           "tipo": "fuente",
-          "texto": "Fuente curricular: Ministerio de Educación de Chile (2026). Inglés 5.º Básico, Guía Digital del Docente, Unit 2: The Place Where I Live. Objetivo de Aprendizaje OA 13."
+          "texto": "Elaboración propia para el OA 13. Referencias de alcance: Mineduc, Inglés 5.º Básico, Unit 2; Currículum Mineduc OA 13."
         }
       ]
     }
