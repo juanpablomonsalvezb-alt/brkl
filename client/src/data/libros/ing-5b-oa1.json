@@ -8,178 +8,551 @@
   "paginas": [
     {
       "numero": 1,
-      "tituloCorto": "Vocabulary for Traveling",
-      "subtituloIndice": "Medios de transporte y lugares de la ciudad en inglés",
-      "textoVoz": "Chapter one of English. Traveling, transport and places. En esta primera unidad del currículo oficial aprenderás a comprender y usar vocabulario esencial sobre viajes, medios de transporte y lugares cotidianos de una ciudad para entender diálogos breves y dar direcciones simples.",
+      "tituloCorto": "Getting around",
+      "subtituloIndice": "Qué vas a aprender sobre viajar en inglés",
+      "textoVoz": "En esta guía aprenderás a hablar de transportes y lugares de la ciudad, y a preguntar y responder sobre un viaje.",
       "bloques": [
         {
           "tipo": "apertura",
-          "numeroCapitulo": "01",
-          "etiquetaUnidad": "Unit 1 · Traveling · OA 1",
-          "titulo": "Traveling, Transport and Places"
+          "numeroCapitulo": "1",
+          "etiquetaUnidad": "Inglés · OA 1",
+          "titulo": "Traveling, transport and places"
         },
         {
           "tipo": "bajada",
-          "texto": "Aprender vocabulario agrupado por temas y conectado con frases reales te permite comprender textos y conversaciones en inglés sin traducir palabra por palabra."
+          "texto": "Cada viaje, corto o largo, se cuenta con las mismas pocas piezas: cómo vas, adónde vas, cuándo y con quién."
         },
         {
           "tipo": "puente_doble",
-          "izquierdaTitulo": "Lo que ya traes contigo",
+          "izquierdaTitulo": "Lo que ya sabes",
           "izquierdaItems": [
-            "Saludos básicos: Hello, Good morning, How are you?",
-            "Números, colores y días de la semana en inglés.",
-            "Reconocer palabras transparentes como bus, hotel o park."
+            "Palabras sueltas como bus, car y school.",
+            "Saludar y presentarte en inglés.",
+            "Leer palabras que se parecen al español."
           ],
-          "derechaTitulo": "Lo que dominarás en este capítulo",
+          "derechaTitulo": "Lo que vas a lograr",
           "derechaItems": [
-            "Nombrar los principales medios de transporte y lugares de la ciudad.",
-            "Usar la preposición correcta con transportes (by bus, by train, on foot).",
-            "Comprender diálogos breves sobre viajes, horarios y destinos."
-          ]
-        },
-        {
-          "tipo": "subtitulo",
-          "texto": "1.1 Means of Transport and City Places"
-        },
-        {
-          "tipo": "tabla",
-          "columnas": ["Transport (Transporte)", "Español", "Place (Lugar)", "Español"],
-          "filas": [
-            ["Bus / Train", "Bus / Tren", "Airport", "Aeropuerto"],
-            ["Plane / Ship", "Avión / Barco", "Train station", "Estación de tren"],
-            ["Bicycle / Bike", "Bicicleta", "Museum", "Museo"],
-            ["Car / Subway", "Auto / Metro", "Park / Beach", "Parque / Playa"],
-            ["Boat / Taxi", "Bote / Taxi", "Hotel / Library", "Hotel / Biblioteca"]
+            "Nombrar transportes y lugares.",
+            "Preguntar con Where, When, How y Who.",
+            "Entender textos cortos sobre un viaje."
           ]
         },
         {
           "tipo": "recuadro",
-          "titulo": "Regla clave: by vs. on foot",
+          "titulo": "Mapa de la guía",
           "parrafos": [
-            "En inglés usamos **by** antes de casi todos los medios de transporte: *I go to school **by bus***, *We travel **by plane***. La única excepción frecuente es caminar, donde se dice ***on foot*** (a pie)."
+            "Primero el vocabulario (transportes y lugares), luego las preguntas, las preposiciones, la lectura con pistas y por último práctica con respuestas."
           ]
         }
       ]
     },
     {
       "numero": 2,
-      "tituloCorto": "Prepositions and Wh- Questions",
-      "subtituloIndice": "Cómo preguntar dónde, cuándo y cómo viaja una persona",
-      "textoVoz": "Para entender un diálogo de viaje en inglés, las palabras interrogativas Where, When, Who y How son tus mejores aliadas. Cada una apunta a un dato exacto del texto.",
+      "tituloCorto": "Means of transport",
+      "subtituloIndice": "Vocabulario de transportes y cómo decir que viajas en uno",
+      "textoVoz": "Para decir cómo viajas usas la palabra by seguida del transporte, sin artículo.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "1.2 Preguntas clave en comprensión lectora y auditiva"
-        },
-        {
-          "tipo": "parrafo",
-          "texto": "En los exámenes de inglés no necesitas conocer todas las palabras de un diálogo para responder bien. Si reconoces la palabra interrogativa (**Wh- question**) al inicio de la pregunta, sabrás exactamente qué información buscar dentro del texto."
+          "texto": "Transportes comunes"
         },
         {
           "tipo": "tabla",
-          "columnas": ["Pregunta", "Qué busca", "Ejemplo de pregunta", "Respuesta modelo"],
+          "columnas": [
+            "Palabra",
+            "Significado",
+            "Frase de ejemplo"
+          ],
           "filas": [
-            ["Where...?", "Un lugar o destino", "Where are you going?", "To Valdivia / To the beach."],
-            ["How...?", "Un medio de transporte", "How do you go to school?", "By bus / On foot."],
-            ["When...?", "Un día, mes u hora", "When do they travel?", "On Friday / At 9:00."],
-            ["Who...?", "Una persona o compañía", "Who is traveling with you?", "My family / My sister."]
+            [
+              "bus",
+              "bus",
+              "I go to school by bus."
+            ],
+            [
+              "train",
+              "tren",
+              "My uncle travels by train."
+            ],
+            [
+              "plane",
+              "avión",
+              "We fly by plane to Punta Arenas."
+            ],
+            [
+              "bike",
+              "bicicleta",
+              "Ana comes by bike."
+            ],
+            [
+              "boat",
+              "bote, barco",
+              "They cross the lake by boat."
+            ],
+            [
+              "subway",
+              "metro",
+              "Pedro takes the subway."
+            ]
           ]
         },
         {
-          "tipo": "pausa_reflexiva",
-          "pregunta": "¿Cuál es la forma correcta en inglés: «I go to the park by foot» o «I go to the park on foot»?",
-          "respuesta": "La forma correcta es «I go to the park on foot», porque caminar siempre usa la expresión fija on foot."
+          "tipo": "parrafo",
+          "texto": "Con **by** no se usa artículo: **by bus**, no *by the bus*. Con los verbos **take** (tomar) y **ride** (andar en) sí aparece: *take the bus*, *ride a bike*."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Excepción importante",
+          "parrafos": [
+            "Para ir caminando se dice **on foot**: *She goes to the market on foot*."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Elegir la frase correcta",
+          "enunciado": "¿Cuál es correcta: «I go by the train» o «I go by train»?",
+          "pasos": [
+            "Con **by** no se usa artículo.",
+            "La correcta es **I go by train**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Decir *in bus* o *with bus* por traducir del español. En inglés se dice **by bus**."
+          ]
         }
       ]
     },
     {
       "numero": 3,
-      "tituloCorto": "Cognates and Context Clues",
-      "subtituloIndice": "Cómo usar palabras transparentes y pistas de contexto para leer mejor",
-      "textoVoz": "Muchas palabras en inglés se parecen mucho al español, como museum, hotel, park o station. Usarlas como pistas de contexto te dará seguridad al leer textos nuevos.",
+      "tituloCorto": "Places in the city",
+      "subtituloIndice": "Lugares de la ciudad y cómo ubicarlos",
+      "textoVoz": "Aprende los lugares más comunes de una ciudad y las palabras para decir dónde están.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "1.3 Estrategia de cognados y días de viaje"
+          "texto": "Lugares frecuentes"
         },
         {
-          "tipo": "parrafo",
-          "texto": "Los **cognados** (palabras que comparten raíz con el español) te ayudan a comprender el tema general de un texto en segundos: *vacation, family, museum, hotel, terminal, bus, taxi, cinema*. Además, recuerda que para los **días de la semana** en inglés siempre usamos la preposición **on** (*on Monday, on Friday, on Sunday*), y para las **horas exactas** usamos **at** (*at 8:00, at 10:30*)."
-        },
-        {
-          "tipo": "alerta",
-          "titulo": "Error frecuente que conviene evitar",
-          "parrafos": [
-            "No agregues el artículo *the* después de *by* con transportes: se dice ***by train***, ***by bus*** o ***by car***, nunca *by the train* ni *in bus*."
+          "tipo": "tabla",
+          "columnas": [
+            "Place",
+            "Qué se hace allí"
+          ],
+          "filas": [
+            [
+              "library",
+              "leer y pedir libros"
+            ],
+            [
+              "hospital",
+              "atender a personas enfermas"
+            ],
+            [
+              "bakery",
+              "comprar pan"
+            ],
+            [
+              "park",
+              "jugar y pasear"
+            ],
+            [
+              "bank",
+              "guardar dinero"
+            ],
+            [
+              "station",
+              "tomar un tren o un bus"
+            ],
+            [
+              "market",
+              "comprar frutas y verduras"
+            ]
           ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 1.1 · Una calle y sus lugares",
+            "pie": "Frases para ubicar cada lugar.",
+            "nodos": [
+              {
+                "titulo": "next to",
+                "detalle": "al lado de"
+              },
+              {
+                "titulo": "across from",
+                "detalle": "frente a"
+              },
+              {
+                "titulo": "between",
+                "detalle": "entre dos lugares"
+              },
+              {
+                "titulo": "near",
+                "detalle": "cerca de"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Ubicar un lugar",
+          "enunciado": "La panadería está al lado del banco. ¿Cómo lo dices?",
+          "pasos": [
+            "Lugar: the bakery.",
+            "Ubicación: next to.",
+            "**The bakery is next to the bank.**"
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Ahora tú. Completa: The library is ______ the park. (frente a)",
+          "respuesta": "**across from**: The library is across from the park."
         }
       ]
     },
     {
       "numero": 4,
-      "tituloCorto": "Guided Examples (Exam Practice)",
-      "subtituloIndice": "Tres ejemplos graduados de comprensión de diálogos y textos de viaje",
-      "textoVoz": "Resolvamos tres ejemplos paso a paso para practicar la lectura de diálogos y avisos de viaje estilo Examen Libre.",
+      "tituloCorto": "Asking questions",
+      "subtituloIndice": "Where, When, How y Who para hablar de un viaje",
+      "textoVoz": "Con cuatro palabras interrogativas puedes averiguar casi todo sobre un viaje.",
       "bloques": [
         {
-          "tipo": "ejemplo",
-          "kicker": "Example 1 · Reading a short dialogue (basic)",
-          "enunciado": "Lee el diálogo: Sofia: «Where are you going on vacation, Lucas?» Lucas: «I am going to Valdivia with my family. We are traveling by bus on Friday.» ¿A dónde va Lucas y en qué transporte?",
-          "pasos": [
-            "Buscamos el lugar después de *going to*: **Valdivia**.",
-            "Buscamos el medio de transporte después de *by*: **by bus** (en bus).",
-            "Identificamos el día después de *on*: **on Friday** (el viernes)."
+          "tipo": "subtitulo",
+          "texto": "Las palabras para preguntar"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Word",
+            "Pregunta por",
+            "Pregunta",
+            "Respuesta"
+          ],
+          "filas": [
+            [
+              "Where",
+              "lugar",
+              "Where do you go?",
+              "I go to Valdivia."
+            ],
+            [
+              "When",
+              "tiempo",
+              "When does the bus leave?",
+              "At 7:30."
+            ],
+            [
+              "How",
+              "manera",
+              "How do they travel?",
+              "By train."
+            ],
+            [
+              "Who",
+              "persona",
+              "Who travels with you?",
+              "My cousin."
+            ]
           ]
         },
         {
-          "tipo": "ejemplo",
-          "kicker": "Example 2 · Completing sentences with prepositions (intermediate)",
-          "enunciado": "Completa con *by*, *on* o *at*: (a) My brother goes to school ___ bike. (b) We arrive ___ 9:00. (c) They travel to Chiloé ___ Saturday.",
-          "pasos": [
-            "En (a), *bike* es un medio de transporte -> usamos **by** (*by bike*).",
-            "En (b), *9:00* es una hora exacta -> usamos **at** (*at 9:00*).",
-            "En (c), *Saturday* es un día de la semana -> usamos **on** (*on Saturday*)."
-          ]
+          "tipo": "parrafo",
+          "texto": "Después de la palabra interrogativa viene **do** o **does**. Usa **does** con he, she, it y con un solo nombre: *Where does Camila go?*"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 1.2 · Armar una pregunta",
+            "pie": "Orden de las piezas.",
+            "pasos": [
+              {
+                "etiqueta": "Wh- word",
+                "expresion": "Where",
+                "detalle": "qué preguntas"
+              },
+              {
+                "etiqueta": "do / does",
+                "expresion": "does",
+                "detalle": "auxiliar"
+              },
+              {
+                "etiqueta": "Sujeto",
+                "expresion": "Camila",
+                "detalle": "quién"
+              },
+              {
+                "etiqueta": "Verbo",
+                "expresion": "go?",
+                "detalle": "sin -s"
+              }
+            ]
+          }
         },
         {
           "tipo": "ejemplo",
-          "kicker": "Example 3 · Travel itinerary (Examen Libre MINEDUC style)",
-          "enunciado": "Lee la nota: «Hello! Tomorrow we visit the History Museum in the morning. We go there by subway at 10:00. In the afternoon, we walk to the Central Park on foot.» ¿Cómo llegan al museo y cómo llegan al parque?",
+          "kicker": "Ejemplo 3 · Pregunta y respuesta",
+          "enunciado": "Pregunta a qué hora sale el tren de Lucía.",
           "pasos": [
-            "Ubicamos *History Museum* y leemos el transporte asociado: **by subway** (en metro) a las 10:00.",
-            "Ubicamos *Central Park* y leemos el modo de desplazamiento: **on foot** (caminando / a pie)."
+            "When + does + Lucía + leave?",
+            "**When does Lucía's train leave?**",
+            "Respuesta posible: It leaves at 9:15."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Poner la -s en el verbo después de does: *Where does she goes?* Es incorrecto. Con **does** el verbo queda simple: **Where does she go?**"
           ]
         }
       ]
     },
     {
       "numero": 5,
-      "tituloCorto": "Summary and Quick Reference",
-      "subtituloIndice": "Resumen de Unit 1 para el Examen Libre",
-      "textoVoz": "Para cerrar el capítulo uno de Inglés, repasa estas cinco ideas clave que te ayudarán a responder preguntas de comprensión lectora sobre viajes.",
+      "tituloCorto": "Prepositions",
+      "subtituloIndice": "to, from, at, in y on para viajes",
+      "textoVoz": "Las preposiciones dicen hacia dónde vas, de dónde vienes y a qué hora.",
       "bloques": [
         {
-          "tipo": "pausa_reflexiva",
-          "pregunta": "Si una pregunta del examen empieza con «How does Camila go to the airport?», ¿qué tipo de palabra debes buscar en el texto?",
-          "respuesta": "Debes buscar un medio de transporte precedido por by (como by bus, by car, by taxi, by subway) o la expresión on foot."
+          "tipo": "subtitulo",
+          "texto": "Qué indica cada una"
         },
         {
+          "tipo": "tabla",
+          "columnas": [
+            "Preposition",
+            "Uso",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              "to",
+              "destino",
+              "We go to the beach."
+            ],
+            [
+              "from",
+              "origen",
+              "He comes from Temuco."
+            ],
+            [
+              "at",
+              "hora o punto exacto",
+              "The train leaves at 8:00."
+            ],
+            [
+              "in",
+              "ciudad o país",
+              "They live in Chile."
+            ],
+            [
+              "on",
+              "día",
+              "We travel on Saturday."
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Para recordar",
+          "parrafos": [
+            "**at** + hora, **on** + día, **in** + lugar grande. Así *at 6:00*, *on Monday*, *in Santiago*."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Completar con la preposición",
+          "enunciado": "Completa: «She travels ____ Concepción ____ bus ____ Friday.»",
+          "pasos": [
+            "Destino: **to**.",
+            "Transporte: **by**.",
+            "Día: **on**.",
+            "**She travels to Concepción by bus on Friday.**"
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Ahora tú. ¿Qué falta? «The plane leaves ___ 5:45.»",
+          "respuesta": "**at**. Se usa con horas."
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Cognates",
+      "subtituloIndice": "Palabras transparentes y pistas del contexto",
+      "textoVoz": "Muchas palabras en inglés se parecen al español. Aprovecharlas te ayuda a leer más rápido.",
+      "bloques": [
+        {
           "tipo": "subtitulo",
-          "texto": "1.4 Key Takeaways"
+          "texto": "Cognados útiles"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "English",
+            "Español"
+          ],
+          "filas": [
+            [
+              "station",
+              "estación"
+            ],
+            [
+              "hospital",
+              "hospital"
+            ],
+            [
+              "transport",
+              "transporte"
+            ],
+            [
+              "tourist",
+              "turista"
+            ],
+            [
+              "museum",
+              "museo"
+            ],
+            [
+              "airport",
+              "aeropuerto"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Cuando aparece una palabra desconocida, observa **las palabras de alrededor**: a veces la oración entera te dice qué significa."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Adivinar con el contexto",
+          "enunciado": "Lee: «The ferry crosses the lake. Many tourists take the ferry to see the island.» ¿Qué es un ferry?",
+          "pasos": [
+            "Cruza un lago y lleva turistas a una isla.",
+            "Es un **tipo de barco**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Cuidado con los falsos amigos",
+          "parrafos": [
+            "**Library** significa biblioteca, no librería. Una librería es *bookstore*."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Reading",
+      "subtituloIndice": "Leer un texto corto de viaje paso a paso",
+      "textoVoz": "Antes de contestar, lee el texto completo y busca las palabras clave.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Texto de práctica"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "*Last Saturday, Martina traveled from Puerto Montt to Chiloé. She went by bus and then by ferry. The trip took four hours. She visited a small museum near the port and bought bread at a bakery. She came back on Sunday.*"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Responder con el texto",
+          "enunciado": "How did Martina travel?",
+          "pasos": [
+            "Busca la palabra **by** en el texto.",
+            "**By bus and by ferry.**"
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 7 · Responder con el texto",
+          "enunciado": "Where did she buy bread?",
+          "pasos": [
+            "Busca el lugar donde se compra pan.",
+            "**At a bakery.**"
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "When did Martina come back?",
+          "respuesta": "On Sunday. Se responde con la frase final del texto."
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Practice",
+      "subtituloIndice": "Ejercicios nuevos con respuestas",
+      "textoVoz": "Ahora practica. Primero resuelve y luego mira la respuesta.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejercicios"
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "1. Completa: He goes ___ school ___ bike.",
+          "respuesta": "**to** school **by** bike."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "2. Ordena: does / When / bus / the / leave / ?",
+          "respuesta": "**When does the bus leave?**"
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "3. ¿Cuál lugar sirve para comprar pan: bank, bakery o park?",
+          "respuesta": "**bakery**."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "4. Traduce: «Ellos viajan en tren.»",
+          "respuesta": "**They travel by train.**"
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "5. Corrige: «Where does she goes?»",
+          "respuesta": "**Where does she go?** Con does el verbo queda simple."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "6. ¿Cómo se dice «a pie»?",
+          "respuesta": "**On foot**."
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Summary",
+      "subtituloIndice": "Resumen de la guía",
+      "textoVoz": "Repasa lo esencial antes de continuar.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Lo esencial"
         },
         {
           "tipo": "lista_numerada",
           "items": [
-            "Usa *by* + transporte sin artículo: *by bus, by plane, by bike, by train, by subway*.",
-            "Para ir caminando usa siempre *on foot*.",
-            "Usa *on* para días (*on Monday*) y *at* para horas (*at 8:00*).",
-            "Identifica primero la *Wh- question*: *Where* (dónde), *When* (cuándo), *Who* (quién) y *How* (cómo).",
-            "Apóyate en cognados (*hotel, museum, park, station, family*) para comprender el contexto global."
+            "**By** + transporte, sin artículo: by bus, by train.",
+            "**On foot** para ir caminando.",
+            "Wh- words: Where (lugar), When (tiempo), How (manera), Who (persona).",
+            "Con **does** el verbo queda sin -s.",
+            "**To** destino, **from** origen, **at** hora, **on** día, **in** ciudad o país.",
+            "Los cognados y el contexto ayudan a entender palabras nuevas."
           ]
         },
         {
           "tipo": "fuente",
-          "texto": "Fuente curricular: Ministerio de Educación de Chile (2026). Inglés 5.º Básico, Guía Digital del Docente, Unit 1: Traveling. Objetivo de Aprendizaje OA 1."
+          "texto": "Elaboración propia para el OA 1. Referencias de alcance: Mineduc, Inglés 5.º Básico, Unit 1: Traveling; Currículum Mineduc OA 1."
         }
       ]
     }
