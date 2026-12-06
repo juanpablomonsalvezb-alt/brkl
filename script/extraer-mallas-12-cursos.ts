@@ -258,9 +258,9 @@ const MALLA_5B_CURADA: AsignaturaJson[] = [
       { oaCodigo: "OA 14", oaId: "cie-5b-oa14", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 5–8", titulo: "Actividad humana y cuidado de las reservas de agua", nucleoExamen: true, estado: "listo" },
       { oaCodigo: "OA 1", oaId: "cie-5b-oa1", semestre: "S1", unidad: "Módulo 2", semanas: "Sem. 9–12", titulo: "Organización de los seres vivos: célula, tejidos, órganos y sistemas", nucleoExamen: true, estado: "listo" },
       { oaCodigo: "OA 5", oaId: "cie-5b-oa5", semestre: "S1", unidad: "Módulo 2", semanas: "Sem. 13–15", titulo: "Alimentación saludable, nutrientes y pirámide alimentaria", nucleoExamen: true, estado: "listo" },
-      { oaCodigo: "OA 6", semestre: "S2", unidad: "Módulo 3", semanas: "Sem. 16–19", titulo: "Efectos nocivos del cigarrillo en el sistema respiratorio y circulatorio", nucleoExamen: true, estado: "pendiente" },
-      { oaCodigo: "OA 7", semestre: "S2", unidad: "Módulo 3", semanas: "Sem. 20–23", titulo: "Microorganismos beneficiosos y dañinos (bacterias, hongos y virus)", nucleoExamen: true, estado: "pendiente" },
-      { oaCodigo: "OA 10", semestre: "S2", unidad: "Módulo 4", semanas: "Sem. 24–27", titulo: "Electricidad, circuitos eléctricos simples, conductores y aislantes", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 6", oaId: "cie-5b-oa6", semestre: "S2", unidad: "Módulo 3", semanas: "Sem. 16–19", titulo: "Efectos nocivos del cigarrillo en el sistema respiratorio y circulatorio", nucleoExamen: true, estado: "listo" },
+      { oaCodigo: "OA 7", oaId: "cie-5b-oa7", semestre: "S2", unidad: "Módulo 3", semanas: "Sem. 20–23", titulo: "Microorganismos beneficiosos y dañinos (bacterias, hongos y virus)", nucleoExamen: true, estado: "listo" },
+      { oaCodigo: "OA 10", oaId: "cie-5b-oa10", semestre: "S2", unidad: "Módulo 4", semanas: "Sem. 24–27", titulo: "Electricidad, circuitos eléctricos simples, conductores y aislantes", nucleoExamen: true, estado: "listo" },
     ],
   },
   {
