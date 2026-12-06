@@ -31,24 +31,24 @@ function Reveal({ children, delay = 0 }: { children: React.ReactNode; delay?: nu
 
 const TOUR_SLIDES = [
   {
-    img: "/images/tour/01-dashboard.webp",
-    title: "Tu escritorio: siempre sabes qué sigue",
-    text: "Al entrar, el estudiante ve exactamente dónde quedó y qué lección viene. Su avance real, sus asignaturas y el acceso directo a su asesor — todo en un solo lugar, sin perderse.",
+    img: "/images/tour/vortice-inicio.webp",
+    title: "Inicio · Tu siguiente paso",
+    text: "Sofía entra a Vórtice y abre Matemática desde su Inicio. Desde aquí también puede revisar sus asignaturas y su semana.",
   },
   {
-    img: "/images/tour/02-curso.webp",
-    title: "Avanzas por dominio, no por tiempo",
-    text: "Cada unidad se desbloquea solo cuando dominas la anterior. Sin saltos, sin huecos: es Mastery Learning, el modelo de Benjamin Bloom (Universidad de Chicago). El contenido sigue el temario oficial MINEDUC, objetivo por objetivo.",
+    img: "/images/tour/vortice-aula.webp",
+    title: "Aula · Estudia un objetivo",
+    text: "En Matemática de 5.º básico, Sofía abre la guía del capítulo. Puede estudiar a su ritmo antes de pasar a Practicar y Comprobar.",
   },
   {
-    img: "/images/tour/03-leccion.webp",
-    title: "Cada lección tiene su propio video",
-    text: "Video breve y claro por cada objetivo de aprendizaje. Se pausa, se repite, se ve cuando el día lo permite. Aprendes a tu ritmo real, sin clases en vivo ni horarios que cumplir.",
+    img: "/images/tour/vortice-practica.webp",
+    title: "Práctica · Usa una pista y vuelve a intentar",
+    text: "Si un ejercicio le cuesta, Sofía puede abrir una pista y revisar su estrategia. Aquí mostramos la ayuda dentro de la práctica.",
   },
   {
-    img: "/images/tour/04-podcast.webp",
-    title: "¿Prefieres escuchar? También hay pódcasts",
-    text: "Cada lección incluye además 2 a 3 audios tipo pódcast. Para aprender caminando, en el transporte, o si leer te cuesta. Inclusión de verdad — pensado también para TDAH y dislexia (programa Adaptativo).",
+    img: "/images/tour/vortice-apoyo.webp",
+    title: "Apoyo · Consulta a tu tutor",
+    text: "Si la duda sigue, Sofía puede dejar una consulta en Apoyo. El Portal Familia es el espacio para que el apoderado consulte el avance.",
   },
 ];
 
@@ -60,7 +60,7 @@ function useDocumentMeta() {
     const prevDesc = desc?.getAttribute("content") ?? null;
     desc?.setAttribute(
       "content",
-      "Recorre la plataforma real de Barkley paso a paso: el escritorio del estudiante, el avance por dominio, cada lección con video y pódcast.",
+      "Recorre Vórtice con una estudiante de 5.º básico: Inicio, Aula, práctica con pistas y acceso al tutor.",
     );
     const canonical = document.querySelector('link[rel="canonical"]');
     const prevCanonical = canonical?.getAttribute("href") ?? null;
@@ -83,22 +83,22 @@ export default function TourPlataforma() {
         <div style={{ maxWidth: 700, margin: "0 auto" }}>
           <Reveal>
             <span style={{ display: "inline-block", background: "rgba(255,197,72,0.15)", color: GOLD, fontSize: 13, fontWeight: 700, letterSpacing: "0.08em", textTransform: "uppercase", padding: "8px 18px", borderRadius: 999, marginBottom: 22 }}>
-              Plataforma real
+              Demostración · Matemática de 5.º básico
             </span>
             <h1 style={{ fontSize: "clamp(30px,5vw,48px)", fontWeight: 700, color: "#fff", margin: "0 0 16px", lineHeight: 1.15 }}>
               Así es Barkley por dentro
             </h1>
             <p style={{ fontSize: 17, color: "#cfe0f5", margin: 0 }}>
-              Cuatro pasos reales, tal como los ve el estudiante desde el primer día.
+              Recorre Vórtice en dos minutos. Las pantallas del aula usan datos ficticios de una estudiante.
             </p>
           </Reveal>
         </div>
       </section>
 
       {TOUR_SLIDES.map((slide, i) => (
-        <section key={slide.title} style={{ padding: "70px 24px", background: i % 2 === 0 ? "#fff" : "#f7f9fb" }}>
+        <section key={slide.title} style={{ padding: "48px 24px", background: i % 2 === 0 ? "#fff" : "#f7f9fb" }}>
           <div style={{ maxWidth: 1000, margin: "0 auto", display: "flex", flexWrap: "wrap", gap: 44, alignItems: "center", flexDirection: i % 2 === 0 ? "row" : "row-reverse" }}>
-            <div style={{ flex: "1 1 380px", minWidth: 280 }}>
+            <div style={{ flex: "1 1 380px", minWidth: 0 }}>
               <Reveal>
                 <span style={{ display: "inline-block", background: GOLD, color: NAVY, fontSize: 12, fontWeight: 700, borderRadius: 999, padding: "5px 14px", marginBottom: 16 }}>
                   Paso {i + 1} de {TOUR_SLIDES.length}
@@ -107,9 +107,11 @@ export default function TourPlataforma() {
                 <p style={{ fontSize: 16.5, color: TEXT, margin: 0 }}>{slide.text}</p>
               </Reveal>
             </div>
-            <div style={{ flex: "1 1 380px", minWidth: 280 }}>
+            <div style={{ flex: "1 1 380px", minWidth: 0 }}>
               <Reveal delay={0.1}>
-                <img src={slide.img} alt={slide.title} loading="lazy" style={{ width: "100%", borderRadius: 16, display: "block", aspectRatio: "1280 / 820", objectFit: "cover", boxShadow: "0 20px 50px rgba(0,20,60,0.12)" }} />
+                <a href={slide.img} target="_blank" rel="noreferrer" aria-label={`Ampliar captura: ${slide.title}`}>
+                  <img src={slide.img} alt={slide.title} loading="lazy" style={{ width: "100%", borderRadius: 16, display: "block", aspectRatio: "1440 / 1000", objectFit: "contain", boxShadow: "0 20px 50px rgba(0,20,60,0.12)" }} />
+                </a>
               </Reveal>
             </div>
           </div>
@@ -120,10 +122,10 @@ export default function TourPlataforma() {
         <div style={{ maxWidth: 640, margin: "0 auto" }}>
           <Reveal>
             <h2 style={{ fontSize: "clamp(28px,4.5vw,44px)", fontWeight: 800, color: "#fff", margin: "0 0 18px", lineHeight: 1.2 }}>
-              ¿Listo para verlo funcionando de verdad?
+              Admisión Barkley 2027
             </h2>
             <p style={{ fontSize: 17, color: "#cfe0f5", margin: "0 0 32px" }}>
-              Reserva tu cupo — sin costo hoy, pagas a partir de enero 2027.
+              Reserva tu cupo sin costo hoy y pagas a partir de enero 2027.
             </p>
             <motion.a
               href="/#inscripcion"
