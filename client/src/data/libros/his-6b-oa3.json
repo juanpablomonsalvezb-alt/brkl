@@ -1,7 +1,7 @@
 {
   "id": "his-6b-oa3",
   "oaId": "his-6b-oa3",
-  "curso": "5.º Básico",
+  "curso": "6.º Básico",
   "asignatura": "Historia, Geografía y Ciencias Sociales",
   "capituloEtiqueta": "Capítulo 3 · Organización de la república",
   "fuenteMineduc": "Currículum Mineduc, Historia, Geografía y Ciencias Sociales 6.º Básico, OA 3. Referencia: texto del estudiante SM.",
@@ -112,7 +112,7 @@
         {
           "tipo": "tabla",
           "columnas": [
-            "",
+            "Tema",
             "Liberales (pipiolos)",
             "Conservadores (pelucones)"
           ],
