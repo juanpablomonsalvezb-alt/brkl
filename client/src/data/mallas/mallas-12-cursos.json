@@ -1571,39 +1571,43 @@
         },
         {
           "oaCodigo": "OA 6",
+          "oaId": "his-5b-oa6",
           "semestre": "S2",
           "unidad": "Módulo 3",
           "semanas": "Sem. 16–19",
           "titulo": "La Colonia en América y Chile: economía, sociedad y mestizaje",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 7",
+          "oaId": "his-5b-oa7",
           "semestre": "S2",
           "unidad": "Módulo 3",
           "semanas": "Sem. 20–22",
           "titulo": "Relaciones fronterizas, Parlamento y vida cotidiana colonial",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 13",
+          "oaId": "his-5b-oa13",
           "semestre": "S2",
           "unidad": "Módulo 4",
           "semanas": "Sem. 23–25",
           "titulo": "Derechos de las personas e instituciones que los resguardan",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 14",
+          "oaId": "his-5b-oa14",
           "semestre": "S2",
           "unidad": "Módulo 4",
           "semanas": "Sem. 26–27",
           "titulo": "Derechos, deberes ciudadanos y participación en comunidad",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         }
       ]
     },
