@@ -1,0 +1,622 @@
+{
+  "id": "len-5b-oa7",
+  "oaId": "len-5b-oa7",
+  "curso": "5.º Básico",
+  "asignatura": "Lenguaje y Comunicación",
+  "capituloEtiqueta": "Capítulo 5 · Evaluar información con ojo crítico",
+  "fuenteMineduc": "Currículum Mineduc, Lenguaje y Comunicación 5.º Básico, OA 7. Referencias: Texto Mineduc y Casa del Saber Santillana.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Leer con lupa",
+      "subtituloIndice": "De qué trata y qué necesitas",
+      "textoVoz": "En esta guía vas a aprender a revisar un texto antes de creer lo que dice.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "05",
+          "etiquetaUnidad": "Módulo 3 · OA 7",
+          "titulo": "Evaluar información con ojo crítico"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "No todo lo que está escrito es cierto, completo ni justo. Quien lee bien también pregunta, compara y decide."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Reconocer la idea principal de un texto.",
+            "Distinguir un hecho de una opinión.",
+            "Identificar de qué trata una noticia."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Preguntar quién escribe y para qué.",
+            "Revisar si la información es confiable y completa.",
+            "Comparar fuentes y dar un juicio con razones."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "**Evaluar críticamente** un texto no significa encontrarle todo malo. Significa revisarlo con preguntas ordenadas y decidir cuánto se puede confiar en él, explicando por qué."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 5.1 · Cuatro miradas sobre un texto",
+            "pie": "Cada mirada responde una pregunta distinta.",
+            "nodos": [
+              {
+                "titulo": "Autoría",
+                "detalle": "¿Quién lo dice?"
+              },
+              {
+                "titulo": "Propósito",
+                "detalle": "¿Para qué lo dice?"
+              },
+              {
+                "titulo": "Contenido",
+                "detalle": "¿Está completo y probado?"
+              },
+              {
+                "titulo": "Contraste",
+                "detalle": "¿Qué dicen otros?"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "Una opinión sobre un texto vale cuando va acompañada de **razones sacadas del mismo texto** o de otras fuentes."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Hechos y opiniones",
+      "subtituloIndice": "La primera revisión",
+      "textoVoz": "Un hecho se puede comprobar. Una opinión muestra lo que alguien piensa.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Dos tipos de afirmaciones"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un **hecho** es algo que se puede verificar con una medición, un documento o un testigo. Una **opinión** expresa un gusto, un juicio o una creencia de quien habla."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Afirmación",
+            "Tipo",
+            "Cómo se reconoce"
+          ],
+          "filas": [
+            [
+              "La biblioteca abre a las 9:00.",
+              "Hecho",
+              "Se puede ir a comprobar."
+            ],
+            [
+              "La biblioteca es el lugar más entretenido.",
+              "Opinión",
+              "Depende de quien lo diga."
+            ],
+            [
+              "El taller reunió a 30 personas.",
+              "Hecho",
+              "Se puede contar la lista."
+            ],
+            [
+              "Todos deberían ir al taller.",
+              "Opinión",
+              "Propone lo que otros deben hacer."
+            ]
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Palabras que dan pistas"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Expresiones como **creo que**, **lo mejor**, **horrible**, **deberían** o **sin duda** suelen anunciar una opinión. Cifras, fechas y nombres suelen acompañar hechos, aunque también pueden estar equivocados."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Separar en una misma oración",
+          "enunciado": "«El domingo se plantaron 40 árboles en la plaza, una actividad maravillosa».",
+          "pasos": [
+            "Parte comprobable: se plantaron 40 árboles el domingo.",
+            "Parte valorativa: una actividad maravillosa.",
+            "La oración **mezcla** hecho y opinión."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Creer que un hecho es siempre verdadero porque tiene números. Un número **inventado** sigue siendo falso: hay que comprobarlo."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Quién y para qué",
+      "subtituloIndice": "Autoría y propósito",
+      "textoVoz": "Antes de creer, pregunta quién escribió y qué quiere conseguir.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "La autoría"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Conviene saber si hay un **autor o institución identificable**, si conoce el tema y si se puede ubicar. Un mensaje reenviado sin nombre merece mucha cautela."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "El propósito"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Propósito",
+            "Qué busca",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              "Informar",
+              "Dar a conocer hechos",
+              "Aviso de corte de agua"
+            ],
+            [
+              "Convencer",
+              "Que pienses o hagas algo",
+              "Columna sobre reciclar"
+            ],
+            [
+              "Vender",
+              "Que compres",
+              "Anuncio de una bebida"
+            ],
+            [
+              "Entretener",
+              "Divertir o emocionar",
+              "Un cuento de misterio"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · ¿Quién gana si lo creo?",
+          "enunciado": "Una página de la marca «Saltín» afirma que sus zapatillas son las mejores para crecer sano.",
+          "pasos": [
+            "Autor: la propia marca.",
+            "Propósito: vender sus zapatillas.",
+            "Habla de sí misma y no muestra pruebas.",
+            "Conviene **buscar otra fuente** que no venda el producto."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Un texto con propósito de vender, ¿puede decir algo verdadero?",
+          "respuesta": "Sí. Puede tener datos correctos, pero elige mostrar lo que le conviene, así que hay que revisarlos y completar lo que calla."
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Información completa",
+      "subtituloIndice": "Las preguntas básicas",
+      "textoVoz": "Una noticia completa responde qué, quién, cuándo, dónde, cómo y por qué.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Detectar vacíos"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Pregunta",
+            "Si falta, no sabemos"
+          ],
+          "filas": [
+            [
+              "¿Qué pasó?",
+              "el hecho central"
+            ],
+            [
+              "¿Quién participó?",
+              "los responsables o afectados"
+            ],
+            [
+              "¿Cuándo?",
+              "si es reciente o antiguo"
+            ],
+            [
+              "¿Dónde?",
+              "a qué lugar afecta"
+            ],
+            [
+              "¿Cómo?",
+              "la forma en que ocurrió"
+            ],
+            [
+              "¿Por qué?",
+              "las causas"
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Texto de práctica A",
+          "parrafos": [
+            "**Gran problema en el parque.** Ayer hubo un desastre. Muchos vecinos están furiosos y dicen que esto no puede seguir. Alguien debería hacer algo pronto."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Revisar el texto A",
+          "enunciado": "¿Qué le falta?",
+          "pasos": [
+            "No dice **qué** desastre fue.",
+            "No identifica **qué parque** ni **quiénes** reclaman.",
+            "No explica **causas**.",
+            "Tiene palabras fuertes y casi ningún hecho: está **incompleto**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Dejarse llevar por un título alarmante. El título atrae, pero la **evidencia** está en el cuerpo del texto."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Puntos de vista",
+      "subtituloIndice": "Detectar una mirada parcial",
+      "textoVoz": "Un texto equilibrado muestra más de una voz.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "¿Falta alguien?"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Cuando un tema afecta a varias personas, un texto **equilibrado** recoge sus distintas posturas. Si solo habla un lado, la mirada es **parcial**."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Texto de práctica B",
+          "parrafos": [
+            "El municipio de Los Aromos cambiará los juegos de la plaza. La directora de obras explicó que los actuales tienen piezas rotas. La junta de vecinos apoya el cambio, aunque pide que no se eliminen las bancas. El trabajo comenzará el 10 de marzo y durará tres semanas."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Revisar el texto B",
+          "enunciado": "¿Es confiable y equilibrado?",
+          "pasos": [
+            "Nombra a quién habla: la directora y la junta de vecinos.",
+            "Da razón (piezas rotas), fecha y duración.",
+            "Incluye un acuerdo y una preocupación.",
+            "Es **bastante completo**. Faltaría saber cuánto cuesta y dónde jugarán entretanto."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Palabras que inclinan la balanza"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Versión neutra",
+            "Versión cargada"
+          ],
+          "filas": [
+            [
+              "El plazo se extendió.",
+              "El plazo se estiró vergonzosamente."
+            ],
+            [
+              "Asistieron 12 personas.",
+              "Apenas llegaron 12 gatos."
+            ],
+            [
+              "El alcalde respondió.",
+              "El alcalde se excusó como pudo."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Fuentes",
+      "subtituloIndice": "Dónde buscar y en quién confiar",
+      "textoVoz": "No todas las fuentes sirven igual. Elige las que puedas revisar.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Tipos de fuente"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Una **fuente** es el origen de una información: un libro, una enciclopedia, una revista, una persona que conoce el tema o una página de Internet."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 5.2 · Elegir una fuente",
+            "pie": "Cuatro pasos antes de usar un dato.",
+            "pasos": [
+              {
+                "etiqueta": "Definir",
+                "expresion": "Tema",
+                "detalle": "qué necesito saber"
+              },
+              {
+                "etiqueta": "Buscar",
+                "expresion": "Fuentes",
+                "detalle": "dos o más"
+              },
+              {
+                "etiqueta": "Revisar",
+                "expresion": "Autor y fecha",
+                "detalle": "quién y cuándo"
+              },
+              {
+                "etiqueta": "Comparar",
+                "expresion": "Coincidencias",
+                "detalle": "qué se repite"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Señal de confianza",
+            "Señal de alerta"
+          ],
+          "filas": [
+            [
+              "Autor o institución con nombre",
+              "Texto anónimo"
+            ],
+            [
+              "Fecha visible y vigente",
+              "Sin fecha o muy antiguo"
+            ],
+            [
+              "Indica de dónde saca los datos",
+              "Frases como «dicen por ahí»"
+            ],
+            [
+              "Redacción cuidada",
+              "Muchos errores y mayúsculas"
+            ],
+            [
+              "Otras fuentes confirman",
+              "Nadie más lo menciona"
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Cita lo que usas",
+          "parrafos": [
+            "Anota **título, autor, fecha y tipo de fuente**. Así otra persona puede revisar lo mismo que tú."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Contrastar",
+      "subtituloIndice": "Cuando dos textos no coinciden",
+      "textoVoz": "Si dos textos se contradicen, no elijas al azar: revisa sus pruebas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Comparar paso a paso"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Aspecto",
+            "Texto C: mensaje reenviado",
+            "Texto D: aviso de la escuela"
+          ],
+          "filas": [
+            [
+              "Qué dice",
+              "Mañana no hay clases",
+              "Mañana salida a las 13:00"
+            ],
+            [
+              "Autor",
+              "No aparece",
+              "Dirección de la escuela"
+            ],
+            [
+              "Fecha",
+              "No tiene",
+              "12 de abril"
+            ],
+            [
+              "Razón",
+              "«Me contaron»",
+              "Revisión de la red eléctrica"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Decidir",
+          "enunciado": "¿A cuál creerle?",
+          "pasos": [
+            "D tiene autor, fecha y motivo.",
+            "C no permite saber de dónde salió.",
+            "D es **más confiable**.",
+            "Aun así, ante la duda se puede preguntar en la escuela."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Texto, imagen y gráfico"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "También se evalúan fotos, tablas y gráficos: ¿tienen título?, ¿indican de dónde vienen?, ¿muestran todo o solo una parte? Una foto antigua puesta junto a una noticia nueva puede **engañar**."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Un gráfico no tiene título ni dice qué se contó. ¿Sirve como prueba?",
+          "respuesta": "No por sí solo. Sin saber qué mide, cuándo y quién lo hizo, no se puede interpretar ni comprobar."
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Dar un juicio",
+      "subtituloIndice": "Opinar con fundamento",
+      "textoVoz": "Para evaluar, di tu juicio y agrega razones del texto.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "La fórmula"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 5.3 · Construir una evaluación",
+            "pie": "Del juicio a la recomendación.",
+            "pasos": [
+              {
+                "etiqueta": "Juicio",
+                "expresion": "Confío poco",
+                "detalle": "postura"
+              },
+              {
+                "etiqueta": "Razón",
+                "expresion": "No tiene autor",
+                "detalle": "motivo"
+              },
+              {
+                "etiqueta": "Evidencia",
+                "expresion": "«Me contaron»",
+                "detalle": "cita del texto"
+              },
+              {
+                "etiqueta": "Acción",
+                "expresion": "Buscar otra",
+                "detalle": "qué haré"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Evaluación completa",
+          "enunciado": "Sobre el texto C.",
+          "pasos": [
+            "«Confío poco en el mensaje,",
+            "porque no indica autor ni fecha",
+            "y solo se apoya en la frase «me contaron».",
+            "Antes de repetirlo, preguntaría en la escuela»."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Conectores útiles"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Para dar razones: **porque**, **ya que**, **puesto que**. Para mostrar un reparo: **sin embargo**, **aunque**. Para concluir: **por lo tanto**."
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Responder «me gustó» o «es malo» sin razones. Eso es una reacción, no una **evaluación**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Practica",
+      "subtituloIndice": "Ejercicios nuevos",
+      "textoVoz": "Ahora practica. Responde en tu cuaderno antes de mirar las respuestas.",
+      "bloques": [
+        {
+          "tipo": "recuadro",
+          "titulo": "Texto de práctica E",
+          "parrafos": [
+            "**Récord en la feria del libro.** El comité organizador informó que el sábado 6 de mayo visitaron la feria de Villa Clara 850 personas. «Fue la mejor feria de la historia», afirmó un librero que vendió en el lugar. La entrada fue gratuita."
+          ]
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Escribe un hecho comprobable del texto E.",
+            "Copia una opinión e indica quién la da.",
+            "¿Qué pregunta básica queda sin respuesta: dónde, cuándo o por qué hubo tantas visitas?",
+            "El librero, ¿puede tener algún interés en elogiar la feria? Explica.",
+            "¿Qué otra fuente revisarías para confirmar la cantidad de visitantes?",
+            "Un sitio sin autor dice que la feria fue un fracaso. Evalúalo con dos razones."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 10,
+      "tituloCorto": "Respuestas",
+      "subtituloIndice": "Comprueba y sintetiza",
+      "textoVoz": "Compara tus respuestas. Lo importante son las razones.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Por ejemplo: la entrada fue gratuita, o el sábado 6 de mayo asistieron 850 personas según el comité.",
+            "«Fue la mejor feria de la historia», dicha por un librero.",
+            "El **por qué**: no se explica la causa de la asistencia.",
+            "Sí: vendió en la feria, por lo que le conviene mostrarla como exitosa.",
+            "El registro de ingreso del comité u otro medio que haya cubierto la feria e indique cómo contó.",
+            "No tiene autor identificable y contradice un informe con fecha y responsable; además habría que ver si da pruebas."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Lista de revisión",
+          "parrafos": [
+            "¿Hay autor? ¿Cuál es su propósito? ¿Separo hechos de opiniones? ¿Responde las preguntas básicas? ¿Hay varias voces? ¿Otra fuente lo confirma?"
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia para el OA 7. Referencias de alcance: Mineduc, Lenguaje y Comunicación 5.º Básico; Santillana, Casa del Saber Lenguaje y Comunicación 5.º."
+        }
+      ]
+    }
+  ]
+}
