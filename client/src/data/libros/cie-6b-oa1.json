@@ -1,0 +1,521 @@
+{
+  "id": "cie-6b-oa1",
+  "oaId": "cie-6b-oa1",
+  "curso": "6.º Básico",
+  "asignatura": "Ciencias Naturales",
+  "capituloEtiqueta": "Capítulo 1 · Qué necesitan las plantas para producir su alimento",
+  "fuenteMineduc": "Currículum Mineduc, Ciencias Naturales 6.º Básico, OA 1. Referencias: Texto del estudiante y Casa del Saber Santillana.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Fotosíntesis",
+      "subtituloIndice": "De qué trata y qué necesitas",
+      "textoVoz": "En esta guía vas a descubrir qué necesita una planta para fabricar su propio alimento y cómo comprobarlo con experimentos.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "1",
+          "etiquetaUnidad": "Ciencias de la vida · OA 1",
+          "titulo": "Qué necesitan las plantas para producir su alimento"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Una semilla pequeña termina convertida en un árbol enorme. Esa materia no sale de la nada ni viene solo del suelo."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Reconocer las partes de una planta: raíz, tallo y hojas.",
+            "Saber que los seres vivos necesitan energía.",
+            "Observar y registrar en una tabla."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Nombrar lo que requiere la fotosíntesis y lo que produce.",
+            "Diseñar un experimento con una sola variable.",
+            "Interpretar resultados y sacar conclusiones."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los seres vivos obtienen su alimento de dos maneras. Los **autótrofos**, como plantas, algas y cianobacterias, fabrican su propio alimento. Los **heterótrofos**, como animales y hongos, necesitan consumir a otros seres vivos o sus restos."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Tipo",
+            "Cómo se alimenta",
+            "Ejemplos"
+          ],
+          "filas": [
+            [
+              "Autótrofo",
+              "Fabrica su alimento",
+              "helecho, alga, pino"
+            ],
+            [
+              "Heterótrofo",
+              "Consume materia de otros",
+              "puma, champiñón, caracol"
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "La **fotosíntesis** es el proceso en que un organismo con clorofila usa luz, agua y dióxido de carbono para producir **glucosa** y **oxígeno**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Ingredientes",
+      "subtituloIndice": "Agua, dióxido de carbono y luz",
+      "textoVoz": "La planta capta agua por la raíz, dióxido de carbono por las hojas y energía de la luz.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Tres requerimientos y un pigmento"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "**Agua**: la absorben las raíces y sube por el tallo hasta las hojas.",
+            "**Dióxido de carbono**: gas del aire que entra por pequeños poros de las hojas llamados **estomas**.",
+            "**Luz**: entrega la energía que impulsa el proceso."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Dentro de las células verdes hay estructuras llamadas **cloroplastos**. Ellos contienen **clorofila**, el pigmento verde que capta la luz."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 1.1 · El proceso en una hoja",
+            "pie": "Entran materia y energía; salen alimento y oxígeno.",
+            "pasos": [
+              {
+                "etiqueta": "Entra",
+                "expresion": "agua + dióxido de carbono",
+                "detalle": "materia inorgánica"
+              },
+              {
+                "etiqueta": "Impulsa",
+                "expresion": "luz",
+                "detalle": "energía"
+              },
+              {
+                "etiqueta": "Ocurre en",
+                "expresion": "cloroplastos",
+                "detalle": "con clorofila"
+              },
+              {
+                "etiqueta": "Sale",
+                "expresion": "glucosa + oxígeno",
+                "detalle": "alimento y gas"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Creer que la luz es un material que la planta guarda tal cual. La luz es **energía**; agua y dióxido de carbono aportan la **materia** que se transforma."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué las hojas suelen ser anchas y planas?",
+          "respuesta": "Porque así reciben más luz y tienen más superficie para intercambiar gases por los estomas."
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Productos",
+      "subtituloIndice": "Para qué sirven la glucosa y el oxígeno",
+      "textoVoz": "La glucosa es el alimento de la planta y el oxígeno queda disponible para respirar.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Qué hace la planta con la glucosa"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La glucosa es una **materia orgánica**. La planta la usa para obtener energía y para construir raíces, tallos, hojas, flores y frutos. Parte se guarda como reserva, por ejemplo en la papa."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "¿Y el oxígeno?"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El oxígeno se libera al aire o al agua. La propia planta y la mayoría de los seres vivos lo usan al **respirar**."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Aspecto",
+            "Fotosíntesis",
+            "Respiración"
+          ],
+          "filas": [
+            [
+              "¿Cuándo?",
+              "Solo con luz",
+              "Día y noche"
+            ],
+            [
+              "Toma",
+              "dióxido de carbono y agua",
+              "oxígeno y glucosa"
+            ],
+            [
+              "Libera",
+              "oxígeno",
+              "dióxido de carbono y agua"
+            ],
+            [
+              "Energía",
+              "la capta",
+              "la deja disponible"
+            ]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Decir que las plantas respiran solo de noche. Respiran **todo el tiempo**; la fotosíntesis necesita luz."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Burbujas en el agua",
+          "enunciado": "Una planta acuática iluminada suelta burbujas. ¿Qué indican?",
+          "pasos": [
+            "Con luz hay fotosíntesis.",
+            "La fotosíntesis libera oxígeno.",
+            "Las burbujas son principalmente **oxígeno**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Historia",
+      "subtituloIndice": "El experimento de Van Helmont",
+      "textoVoz": "Un experimento antiguo mostró que la planta no crece solo a costa de la tierra.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Una pregunta de hace siglos"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Se creía que las plantas se alimentaban sacando materia del suelo. El científico **Van Helmont** plantó un sauce en un macetero, midió las masas, lo regó con agua de lluvia durante cinco años y volvió a medir."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Masa",
+            "Al comienzo",
+            "Cinco años después",
+            "Cambio"
+          ],
+          "filas": [
+            [
+              "Sauce",
+              "2,30 kg",
+              "76,74 kg",
+              "subió 74,44 kg"
+            ],
+            [
+              "Tierra seca",
+              "90,71 kg",
+              "90,66 kg",
+              "bajó 0,05 kg"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Su conclusión fue que la planta se formaba solo con agua. Acertó en que el suelo casi no disminuyó, pero **no consideró el aire ni la luz**."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Leer los datos",
+          "enunciado": "¿Pudo salir de la tierra todo el aumento del sauce?",
+          "pasos": [
+            "El sauce ganó 74,44 kg.",
+            "La tierra perdió apenas 0,05 kg, es decir, 50 g.",
+            "**No**. La mayor parte vino de otras fuentes."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Así avanza la ciencia",
+          "parrafos": [
+            "Una conclusión incompleta no invalida el experimento. Otros investigadores agregaron pruebas y mostraron el papel del dióxido de carbono y de la luz."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Experimentar",
+      "subtituloIndice": "Probar un factor a la vez",
+      "textoVoz": "Para saber si un factor es necesario, cambia solo ese factor y deja todo lo demás igual.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Control y variables"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En una buena prueba se cambia **una sola variable**. Lo que cambias es la variable **independiente**; lo que mides es la **dependiente**; lo que dejas igual son las variables **controladas**. El montaje con condiciones normales es el **control**."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 1.2 · Pasos de la investigación",
+            "pie": "Probar si la luz es necesaria.",
+            "pasos": [
+              {
+                "etiqueta": "Pregunta",
+                "expresion": "¿Se necesita luz?",
+                "detalle": "qué quiero saber"
+              },
+              {
+                "etiqueta": "Hipótesis",
+                "expresion": "sin luz decae",
+                "detalle": "respuesta posible"
+              },
+              {
+                "etiqueta": "Montaje",
+                "expresion": "dos plantas iguales",
+                "detalle": "solo cambia la luz"
+              },
+              {
+                "etiqueta": "Medición",
+                "expresion": "color y altura",
+                "detalle": "cada tres días"
+              },
+              {
+                "etiqueta": "Conclusión",
+                "expresion": "según datos",
+                "detalle": "apoya o descarta"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Diseñar con agua",
+          "enunciado": "¿Cómo probar que el agua es necesaria?",
+          "pasos": [
+            "Dos plantas de la misma especie y tamaño, misma luz y temperatura.",
+            "Una se riega y la otra no.",
+            "Se comparan su aspecto y altura cada semana."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Detectar un mal diseño",
+          "enunciado": "Una planta va junto a la ventana con riego y otra en un clóset sin riego.",
+          "pasos": [
+            "Cambian dos variables: luz y agua.",
+            "No se puede saber cuál causó la diferencia."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Factores",
+      "subtituloIndice": "Intensidad de luz y temperatura",
+      "textoVoz": "La fotosíntesis aumenta con más luz y temperatura adecuada, pero solo hasta cierto punto.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Condiciones que regulan la velocidad"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Con poca luz la fotosíntesis es lenta. Al aumentar la luz se acelera hasta un **máximo**; después deja de subir y un exceso puede dañar la planta. La temperatura tiene un valor **óptimo**: con mucho frío o mucho calor el proceso disminuye."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Distancia de la lámpara",
+            "Burbujas por minuto"
+          ],
+          "filas": [
+            [
+              "50 cm",
+              "6"
+            ],
+            [
+              "40 cm",
+              "11"
+            ],
+            [
+              "30 cm",
+              "19"
+            ],
+            [
+              "20 cm",
+              "27"
+            ],
+            [
+              "10 cm",
+              "28"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Interpretar la tabla",
+          "enunciado": "¿Qué pasa al acercar la lámpara?",
+          "pasos": [
+            "Hay más luz sobre la planta acuática.",
+            "Las burbujas suben de 6 a 27 entre 50 y 20 cm.",
+            "Entre 20 y 10 cm casi no cambian: se llegó cerca del **máximo**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Calcular un cambio",
+          "enunciado": "¿Cuántas burbujas más hay a 30 cm que a 50 cm?",
+          "pasos": [
+            "A 30 cm hay 19 y a 50 cm hay 6.",
+            "19 - 6 = **13** burbujas por minuto."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Cuidado con el diseño",
+          "parrafos": [
+            "Una lámpara muy cercana también calienta el agua. Conviene controlar la temperatura."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Comparar",
+      "subtituloIndice": "Resultados e importancia",
+      "textoVoz": "Las plantas sostienen la vida porque producen alimento y oxígeno.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Concluir a partir de evidencia"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Una conclusión responde la pregunta usando los datos. Evita frases generales y compara con el control."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 7 · Planta a oscuras",
+          "enunciado": "Tras dos semanas sin luz, una planta está pálida y débil; la iluminada, verde.",
+          "pasos": [
+            "Solo cambió la luz.",
+            "La falta de luz afectó la producción de alimento y de clorofila.",
+            "La luz es **necesaria** para la fotosíntesis."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 8 · Sin dióxido de carbono",
+          "enunciado": "En una campana se coloca una sustancia que atrapa el dióxido de carbono. La planta no produce glucosa.",
+          "pasos": [
+            "Con luz y agua no basta.",
+            "El **dióxido de carbono** también es requisito."
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 1.3 · Por qué importa",
+            "pie": "La fotosíntesis conecta a todos los seres vivos.",
+            "nodos": [
+              {
+                "titulo": "Alimento",
+                "detalle": "base de las cadenas"
+              },
+              {
+                "titulo": "Oxígeno",
+                "detalle": "permite respirar"
+              },
+              {
+                "titulo": "Clima",
+                "detalle": "retira dióxido de carbono"
+              },
+              {
+                "titulo": "Recursos",
+                "detalle": "madera, fibras, frutos"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Practica",
+      "subtituloIndice": "Ejercicios con respuestas",
+      "textoVoz": "Resuelve cada situación antes de mirar la respuesta.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ponte a prueba"
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Nombra los tres requerimientos de la fotosíntesis además de la clorofila.",
+          "respuesta": "Agua, dióxido de carbono y luz."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por dónde entra el dióxido de carbono a la hoja?",
+          "respuesta": "Por los estomas."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Dos algas iguales reciben igual luz; una está en agua a 25 °C y otra a 2 °C. ¿Cuál producirá probablemente más oxígeno?",
+          "respuesta": "La que está a 25 °C, porque con mucho frío el proceso se hace lento."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "En una prueba sobre la luz, ¿qué debes mantener igual?",
+          "respuesta": "Especie, tamaño de la planta, agua, suelo, temperatura y tiempo de observación."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Un sauce aumentó 10 kg y la tierra perdió 0,02 kg. ¿Qué concluyes?",
+          "respuesta": "Que casi toda la materia nueva no provino de la tierra, sino sobre todo del agua y del dióxido de carbono."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Para recordar",
+          "parrafos": [
+            "Agua + dióxido de carbono, con luz y clorofila, producen **glucosa y oxígeno**."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia para el OA 1. Referencias de alcance: Mineduc, libro escolar de Ciencias Naturales de 6.º año; Santillana, Casa del Saber Ciencias Naturales 6.º, Tomo I."
+        }
+      ]
+    }
+  ]
+}

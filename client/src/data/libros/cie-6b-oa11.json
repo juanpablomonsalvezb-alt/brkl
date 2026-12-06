@@ -1,0 +1,482 @@
+{
+  "id": "cie-6b-oa11",
+  "oaId": "cie-6b-oa11",
+  "curso": "6.º Básico",
+  "asignatura": "Ciencias Naturales",
+  "capituloEtiqueta": "Capítulo 6 · Recursos energéticos renovables y no renovables",
+  "fuenteMineduc": "Currículum Mineduc, Ciencias Naturales 6.º Básico, OA 11. Referencias: Texto del estudiante y Casa del Saber Santillana.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Recursos",
+      "subtituloIndice": "De qué trata y qué necesitas",
+      "textoVoz": "Vas a clasificar recursos energéticos y proponer cómo usarlos con responsabilidad.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "6",
+          "etiquetaUnidad": "Ciencias físicas · OA 11",
+          "titulo": "Recursos energéticos renovables y no renovables"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "La energía que usamos sale de recursos de la naturaleza. Algunos se reponen rápido y otros tardan millones de años."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Reconocer formas y transformaciones de energía.",
+            "Saber que la electricidad se genera.",
+            "Leer tablas sencillas."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Clasificar recursos energéticos.",
+            "Comparar ventajas y desventajas.",
+            "Proponer medidas de uso responsable."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un **recurso energético** es un material o fenómeno natural del que se puede obtener energía aprovechable."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 6.1 · La clasificación",
+            "pie": "El criterio es la velocidad de reposición.",
+            "nodos": [
+              {
+                "titulo": "Renovables",
+                "detalle": "se reponen en tiempos cortos o no se agotan"
+              },
+              {
+                "titulo": "No renovables",
+                "detalle": "cantidad limitada; formarse toma muchísimo"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Pregunta clave",
+          "parrafos": [
+            "¿Se repone al ritmo en que lo usamos? Si no, es **no renovable**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Fósiles",
+      "subtituloIndice": "Carbón, petróleo y gas natural",
+      "textoVoz": "Los combustibles fósiles se formaron hace millones de años.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Origen"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El **carbón** proviene principalmente de restos vegetales enterrados. En cambio, el **petróleo** y el **gas** que usamos se originaron sobre todo de organismos marinos microscópicos. La presión y la temperatura los transformaron durante millones de años."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Recurso",
+            "Usos",
+            "Observación"
+          ],
+          "filas": [
+            [
+              "Carbón",
+              "centrales eléctricas, industria",
+              "contamina mucho al quemarse"
+            ],
+            [
+              "Petróleo",
+              "bencina, diésel, plásticos",
+              "muy usado en transporte"
+            ],
+            [
+              "Gas natural",
+              "cocina, calefacción, electricidad",
+              "principalmente metano; contamina menos que el carbón"
+            ]
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 6.2 · Formación del petróleo",
+            "pie": "Proceso extremadamente lento.",
+            "pasos": [
+              {
+                "etiqueta": "Vida",
+                "expresion": "plancton",
+                "detalle": "en el mar"
+              },
+              {
+                "etiqueta": "Entierro",
+                "expresion": "sedimentos",
+                "detalle": "capas encima"
+              },
+              {
+                "etiqueta": "Tiempo",
+                "expresion": "presión y calor",
+                "detalle": "millones de años"
+              },
+              {
+                "etiqueta": "Hoy",
+                "expresion": "yacimiento",
+                "detalle": "se extrae"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Argumentar",
+          "enunciado": "¿Por qué el petróleo es no renovable si aún se está formando algo?",
+          "pasos": [
+            "Su formación toma millones de años.",
+            "Lo consumimos muchísimo más rápido."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Nuclear",
+      "subtituloIndice": "Energía a partir de uranio",
+      "textoVoz": "El uranio entrega mucha energía pero deja residuos peligrosos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cómo funciona"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En una central nuclear, núcleos de **uranio** se dividen y liberan calor. El calor produce vapor, el vapor mueve una **turbina** y esta un **generador**. El uranio es un mineral limitado: es **no renovable**."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Ventaja",
+            "Desventaja"
+          ],
+          "filas": [
+            [
+              "Mucha energía con poco material",
+              "Residuos radiactivos por muchos años"
+            ],
+            [
+              "Casi no emite dióxido de carbono al operar",
+              "Accidentes de graves consecuencias"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Comparar",
+          "enunciado": "¿En qué se parecen una central a carbón y una nuclear?",
+          "pasos": [
+            "Ambas calientan agua.",
+            "El vapor mueve turbina y generador.",
+            "Cambia la **fuente de calor**."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Una energía que casi no emite humo es necesariamente renovable?",
+          "respuesta": "No. La nuclear casi no emite dióxido de carbono al operar, pero usa un recurso limitado."
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Renovables I",
+      "subtituloIndice": "Sol, viento y agua",
+      "textoVoz": "Estas fuentes se reponen continuamente.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Solar, eólica e hidráulica"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Energía",
+            "Cómo se aprovecha",
+            "Limitación"
+          ],
+          "filas": [
+            [
+              "Solar térmica",
+              "calienta agua",
+              "depende de la radiación"
+            ],
+            [
+              "Solar fotovoltaica",
+              "paneles producen electricidad",
+              "no genera de noche"
+            ],
+            [
+              "Eólica",
+              "aerogeneradores",
+              "requiere viento"
+            ],
+            [
+              "Hidráulica",
+              "agua mueve turbinas",
+              "embalses alteran ríos; sufre sequías"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Elegir según el lugar",
+          "enunciado": "En el desierto de Atacama, ¿qué fuente conviene?",
+          "pasos": [
+            "Tiene radiación solar muy alta y pocas nubes.",
+            "La **energía solar** es muy apropiada."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Sumar producción",
+          "enunciado": "Un panel produce 2 unidades por día. ¿Cuánto producen 6 paneles en 5 días?",
+          "pasos": [
+            "6 · 2 = 12 por día.",
+            "12 · 5 = **60 unidades**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Creer que renovable significa sin impacto. Toda instalación **afecta** en algo el ambiente."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Renovables II",
+      "subtituloIndice": "Geotérmica, mareomotriz y biomasa",
+      "textoVoz": "También el interior de la Tierra, el mar y la materia orgánica entregan energía.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Tres fuentes más"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Energía",
+            "Origen",
+            "Ejemplo de uso"
+          ],
+          "filas": [
+            [
+              "Geotérmica",
+              "calor del interior terrestre",
+              "electricidad en zonas volcánicas"
+            ],
+            [
+              "Mareomotriz",
+              "subida y bajada del mar",
+              "turbinas en costas"
+            ],
+            [
+              "Biomasa",
+              "materia de seres vivos",
+              "leña, residuos, biogás"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La **biomasa** es renovable solo si se repone: cortar un bosque sin replantar agota el recurso. Quemarla también produce humo."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Manejo",
+          "enunciado": "Una comunidad usa 100 árboles al año y planta 40.",
+          "pasos": [
+            "Se pierden 60 árboles netos cada año.",
+            "Ese ritmo **no es sostenible**."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Chile",
+          "parrafos": [
+            "El país tiene gran potencial solar en el norte, eólico en varias zonas, hidráulico en el centro sur y geotérmico por sus volcanes."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Comparar",
+      "subtituloIndice": "Ventajas, desventajas y datos",
+      "textoVoz": "Para decidir hay que comparar con varios criterios.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Un caso con datos"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Fuente",
+            "Energía generada (de 100)"
+          ],
+          "filas": [
+            [
+              "Fósiles",
+              "36"
+            ],
+            [
+              "Hidráulica",
+              "26"
+            ],
+            [
+              "Solar",
+              "20"
+            ],
+            [
+              "Eólica",
+              "12"
+            ],
+            [
+              "Biomasa y otras",
+              "6"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La tabla es un **ejemplo inventado** para practicar."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Sumar renovables",
+          "enunciado": "¿Cuánto es renovable en el ejemplo?",
+          "pasos": [
+            "26 + 20 + 12 + 6 = **64** de cada 100.",
+            "Fósiles: 36."
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 6.3 · Criterios para comparar",
+            "pie": "No basta un solo criterio.",
+            "nodos": [
+              {
+                "titulo": "Reposición",
+                "detalle": "¿se agota?"
+              },
+              {
+                "titulo": "Contaminación",
+                "detalle": "¿qué emite o deja?"
+              },
+              {
+                "titulo": "Disponibilidad",
+                "detalle": "¿hay todo el tiempo?"
+              },
+              {
+                "titulo": "Lugar",
+                "detalle": "¿qué hay en la zona?"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Cuidado",
+      "subtituloIndice": "Uso responsable",
+      "textoVoz": "Ahorrar energía cuida los recursos y reduce la contaminación.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Medidas concretas"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Apagar luces y artefactos que no se usan.",
+            "Preferir ampolletas LED y equipos eficientes.",
+            "Caminar, usar bicicleta o transporte público.",
+            "Aislar la casa para perder menos calor.",
+            "Tapar las ollas al cocinar; si se usa leña, que esté seca.",
+            "Reducir, reutilizar y reciclar."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 7 · Calcular ahorro",
+          "enunciado": "Cambiar una ampolleta de 60 W por una LED de 9 W durante 100 horas.",
+          "pasos": [
+            "Diferencia: 60 - 9 = 51 W.",
+            "51 · 100 = 5 100 Wh = **5,1 kWh** ahorrados."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Qué medida puedes aplicar hoy en tu casa?",
+          "respuesta": "Cualquier acción realista, por ejemplo desenchufar cargadores sin uso o apagar la luz al salir."
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Practica",
+      "subtituloIndice": "Ejercicios con respuestas",
+      "textoVoz": "Clasifica y argumenta.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ponte a prueba"
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Clasifica: viento, carbón, uranio, biomasa, gas natural, mareas.",
+          "respuesta": "Renovables: viento, biomasa (bien manejada), mareas. No renovables: carbón, uranio, gas natural."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Da una ventaja y una limitación de la energía solar.",
+          "respuesta": "Ventaja: no se agota y no emite humo al generar. Limitación: no produce de noche y baja con nubes."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Tres aerogeneradores producen 4 unidades diarias cada uno. ¿Cuánto en 7 días?",
+          "respuesta": "3 · 4 · 7 = 84 unidades."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué conviene diversificar las fuentes?",
+          "respuesta": "Porque cada una falla en ciertas condiciones; combinadas aseguran suministro."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Propón dos medidas para un colegio.",
+          "respuesta": "Apagar luces en salas vacías y aprovechar la luz natural."
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia para el OA 11. Referencias de alcance: Mineduc, libro escolar de Ciencias Naturales de 6.º año; Santillana, Casa del Saber Ciencias Naturales 6.º, Tomo II."
+        }
+      ]
+    }
+  ]
+}

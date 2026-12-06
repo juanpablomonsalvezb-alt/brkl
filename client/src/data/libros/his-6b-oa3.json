@@ -1,0 +1,435 @@
+{
+  "id": "his-6b-oa3",
+  "oaId": "his-6b-oa3",
+  "curso": "6.º Básico",
+  "asignatura": "Historia, Geografía y Ciencias Sociales",
+  "capituloEtiqueta": "Capítulo 3 · Organización de la república",
+  "fuenteMineduc": "Currículum Mineduc, Historia, Geografía y Ciencias Sociales 6.º Básico, OA 3. Referencia: texto del estudiante SM.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Para comenzar",
+      "subtituloIndice": "De qué trata y qué vas a lograr",
+      "textoVoz": "Veremos cómo se organizó la república de Chile.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "3",
+          "etiquetaUnidad": "Historia · OA 3",
+          "titulo": "La organización de la república"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Ganada la independencia, había que decidir cómo gobernar. No hubo acuerdo inmediato."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Las etapas de la independencia.",
+            "Qué es una constitución."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Comparar liberales y conservadores.",
+            "Explicar la república conservadora y las reformas liberales.",
+            "Reconocer dificultades y logros del siglo XIX."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Desde 1823 la elite chilena coincidía en formar una república con constitución, pero discrepaba sobre cuánto poder dar al Presidente, a las provincias y a la Iglesia."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 3.1 · El siglo XIX en grandes tramos",
+            "pie": "Fechas aproximadas.",
+            "pasos": [
+              {
+                "etiqueta": "Ensayos",
+                "expresion": "1823 a 1830",
+                "detalle": "varias constituciones"
+              },
+              {
+                "etiqueta": "República conservadora",
+                "expresion": "1831 a 1861",
+                "detalle": "orden y autoridad"
+              },
+              {
+                "etiqueta": "República liberal",
+                "expresion": "1861 a 1891",
+                "detalle": "reformas y libertades"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "Organizar el país fue un proceso de **conflictos, ensayos y acuerdos** que fortaleció poco a poco las instituciones."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Ensayos",
+      "subtituloIndice": "La década de 1820",
+      "textoVoz": "Hubo gobiernos breves y varias constituciones.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Buscando una fórmula"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Tras O'Higgins hubo cambios frecuentes de gobierno. Unos historiadores lo llaman **anarquía**; otros, una etapa de **aprendizaje político**."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Norma",
+            "Rasgo principal"
+          ],
+          "filas": [
+            [
+              "Constitución de 1823, de Juan Egaña",
+              "Quiso regular también la conducta privada; se le llamó moralista"
+            ],
+            [
+              "Leyes federales de 1826, impulsadas por José Miguel Infante",
+              "Ocho provincias con mucha autonomía"
+            ],
+            [
+              "Constitución de 1828, redactada por José Joaquín Mora",
+              "Liberal; Estado unitario y descentralizado, sufragio más amplio"
+            ]
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Tema",
+            "Liberales (pipiolos)",
+            "Conservadores (pelucones)"
+          ],
+          "filas": [
+            [
+              "Libertades",
+              "Ampliarlas",
+              "Priorizar el orden"
+            ],
+            [
+              "Poder central",
+              "Más peso a provincias y Congreso",
+              "Gobierno fuerte y centralizado"
+            ],
+            [
+              "Iglesia",
+              "Reducir su influencia",
+              "Mantener su presencia"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La disputa por la elección de 1829 terminó en guerra civil. En **Lircay** (1830) vencieron los conservadores."
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "República conservadora",
+      "subtituloIndice": "Orden y autoridad",
+      "textoVoz": "Los conservadores gobernaron cerca de treinta años.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "La Constitución de 1833"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Inspirada en el ideario de **Diego Portales** y los conservadores, la **Constitución de 1833** dio amplias atribuciones al Presidente, que podía ser reelegido por un período seguido. El voto era para hombres que cumplían requisitos de renta y alfabetismo, una minoría."
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Estado unitario y centralizado.",
+            "Restricciones a la oposición y **facultades extraordinarias** en crisis.",
+            "Intervención del gobierno en las elecciones.",
+            "Impulso al comercio, las finanzas y las obras públicas."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En este período Chile venció en la guerra contra la **Confederación Perú-Boliviana** (1836 a 1839), fundó la **Universidad de Chile** (1842), creada con Andrés Bello como primer rector, y construyó el ferrocarril entre Caldera y Copiapó (1851)."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Se puede valorar el orden y a la vez criticar la falta de libertades?",
+          "respuesta": "Sí. Una mirada histórica reconoce estabilidad y obras, y también autoritarismo y persecución."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Sobre Portales existen miradas opuestas: para unos fue quien organizó el Estado; para otros, quien impuso un régimen represivo."
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Oposición",
+      "subtituloIndice": "Conflictos antes del cambio",
+      "textoVoz": "La oposición liberal creció y hubo levantamientos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Tensiones"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Desde fines de los años 1840 los liberales se reorganizaron, junto a sociedades como la **Sociedad de la Igualdad**. En **1851** y **1859** hubo levantamientos contra el gobierno, reprimidos por las autoridades; ambos ocurrieron al comenzar y avanzar el gobierno de Manuel Montt."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 3.2 · De la crítica a la reforma",
+            "pie": "La presión fue acumulándose.",
+            "pasos": [
+              {
+                "etiqueta": "Crítica",
+                "expresion": "poder presidencial",
+                "detalle": "oposición liberal"
+              },
+              {
+                "etiqueta": "Conflicto",
+                "expresion": "1851 y 1859",
+                "detalle": "levantamientos"
+              },
+              {
+                "etiqueta": "Cambio",
+                "expresion": "desde 1861",
+                "detalle": "reformas graduales"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Continuidad y cambio",
+          "enunciado": "Entre 1833 y 1871, ¿qué siguió igual y qué cambió en la presidencia?",
+          "pasos": [
+            "Siguió existiendo un Presidente con la Constitución de 1833.",
+            "En 1871 se prohibió la reelección inmediata.",
+            "Hubo **continuidad** de la carta y **cambio** en sus reglas."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Creer que los liberales reemplazaron la Constitución. La **reformaron** por partes."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Reformas liberales",
+      "subtituloIndice": "Más libertades y Estado laico",
+      "textoVoz": "Las reformas limitaron al Presidente y a la Iglesia.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Principales reformas"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Año",
+            "Reforma",
+            "Efecto"
+          ],
+          "filas": [
+            [
+              "1871",
+              "Sin reelección presidencial inmediata",
+              "Limita el poder"
+            ],
+            [
+              "1874",
+              "Ley electoral",
+              "Amplía el voto a hombres que supieran leer y escribir, según edad"
+            ],
+            [
+              "1874",
+              "Libertad de reunión, asociación y enseñanza",
+              "Más libertades públicas"
+            ],
+            [
+              "1883",
+              "Cementerios laicos",
+              "Entierro sin distinción de credo"
+            ],
+            [
+              "1884",
+              "Matrimonio y registro civil",
+              "El Estado registra nacimientos, matrimonios y muertes"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Estas **leyes laicas** provocaron conflictos con la Iglesia y los conservadores. Con ellas avanzó la **secularización**: la separación entre asuntos religiosos y del Estado."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En **1891** una disputa entre el presidente **José Manuel Balmaceda** y el Congreso terminó en guerra civil. Triunfó el Congreso y se inició la llamada república parlamentaria."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué registrar un nacimiento en un organismo del Estado es un cambio importante?",
+          "respuesta": "Porque el reconocimiento legal ya no depende de pertenecer a una religión."
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Cultura y progreso",
+      "subtituloIndice": "Educación y tecnología",
+      "textoVoz": "El Estado impulsó educación, ciencia y transportes.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Un país que se moderniza"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Área",
+            "Ejemplos"
+          ],
+          "filas": [
+            [
+              "Educación",
+              "Escuela de Preceptores (1842) y Universidad de Chile"
+            ],
+            [
+              "Ciencia",
+              "Contratación de sabios como Claudio Gay e Ignacio Domeyko"
+            ],
+            [
+              "Comunicación",
+              "Telégrafo y ferrocarriles"
+            ],
+            [
+              "Cultura",
+              "Periódicos, sociedades literarias y la generación de 1842"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los beneficios no llegaron por igual: gran parte de la población rural siguió sin saber leer y los sectores populares tenían poca participación."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Evaluar un logro",
+          "enunciado": "¿Por qué fundar escuelas de profesores ayudó a la república?",
+          "pasos": [
+            "Más profesores permiten abrir más escuelas.",
+            "Más lectores pueden informarse y, con las reglas de la época, votar.",
+            "Educar fortaleció al país, aunque **lentamente**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Practica",
+      "subtituloIndice": "Ejercicios para aplicar",
+      "textoVoz": "Responde en tu cuaderno antes de mirar las respuestas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejercicios"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Responde con oraciones completas y justifica cuando se pida."
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Compara una idea liberal y una conservadora sobre el poder.",
+            "¿Qué ocurrió en Lircay y qué consecuencia tuvo?",
+            "Nombra dos rasgos de la Constitución de 1833.",
+            "Explica una reforma liberal y su efecto.",
+            "¿Por qué la guerra civil de 1891 muestra una dificultad de la república?"
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Antes de revisar",
+          "parrafos": [
+            "Escribe primero tu respuesta completa. Después compárala y corrige con otro color."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Respuestas",
+      "subtituloIndice": "Revisión y síntesis",
+      "textoVoz": "Compara tus respuestas y repasa la síntesis.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Los liberales querían limitarlo y ampliar libertades; los conservadores, un gobierno fuerte y centralizado.",
+            "Vencieron los conservadores en 1830 y gobernaron cerca de treinta años.",
+            "Presidente con amplias atribuciones y reelegible; sufragio restringido; Estado centralizado.",
+            "Por ejemplo, el registro civil de 1884 traspasó al Estado el registro de las personas.",
+            "Porque el Presidente y el Congreso no resolvieron por acuerdo la disputa sobre sus atribuciones."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Concepto",
+            "Para recordar"
+          ],
+          "filas": [
+            [
+              "1820s",
+              "Ensayos constitucionales"
+            ],
+            [
+              "1830 a 1861",
+              "Gobiernos conservadores"
+            ],
+            [
+              "1861 a 1891",
+              "Reformas liberales"
+            ],
+            [
+              "Constitución de 1833",
+              "Vigente con reformas durante el siglo"
+            ]
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia. Referencias de alcance: Mineduc, texto escolar de Historia para 6.º (SM). OA 3."
+        }
+      ]
+    }
+  ]
+}

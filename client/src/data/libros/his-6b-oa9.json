@@ -1,0 +1,369 @@
+{
+  "id": "his-6b-oa9",
+  "oaId": "his-6b-oa9",
+  "curso": "6.º Básico",
+  "asignatura": "Historia, Geografía y Ciencias Sociales",
+  "capituloEtiqueta": "Capítulo 7 · Continuidades y cambios",
+  "fuenteMineduc": "Currículum Mineduc, Historia, Geografía y Ciencias Sociales 6.º Básico, OA 9. Referencia: texto del estudiante SM.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Para comenzar",
+      "subtituloIndice": "De qué trata y qué vas a lograr",
+      "textoVoz": "Compararemos Chile antes y después de 1990.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "7",
+          "etiquetaUnidad": "Historia · OA 9",
+          "titulo": "Chile reciente: continuidades y cambios"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Desde 1990 muchas cosas han cambiado y otras se mantienen. Mirar ambas ayuda a entender el presente."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "La transición a la democracia.",
+            "Qué es continuidad y qué es cambio."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Distinguir continuidad de cambio.",
+            "Dar ejemplos en política, economía y sociedad.",
+            "Reconocer desafíos actuales."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "**Continuidad** es lo que permanece en el tiempo; **cambio** es lo que se transforma. En un mismo ámbito suele haber de las dos."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 7.1 · Ámbitos",
+            "pie": "Podemos compararlos uno por uno.",
+            "nodos": [
+              {
+                "titulo": "Política",
+                "detalle": "Instituciones y votación"
+              },
+              {
+                "titulo": "Economía",
+                "detalle": "Producción y comercio"
+              },
+              {
+                "titulo": "Sociedad",
+                "detalle": "Familia, mujeres, diversidad"
+              },
+              {
+                "titulo": "Tecnología",
+                "detalle": "Comunicaciones"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "Para comparar hay que elegir un **aspecto**, un **antes** y un **después**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Democracia",
+      "subtituloIndice": "Reformas e instituciones",
+      "textoVoz": "La democracia se fue perfeccionando.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cambios políticos"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Año",
+            "Cambio"
+          ],
+          "filas": [
+            [
+              "1992",
+              "Vuelven alcaldes y concejales elegidos"
+            ],
+            [
+              "2005",
+              "Gran reforma: fin de senadores designados, período presidencial de cuatro años sin reelección inmediata"
+            ],
+            [
+              "2012",
+              "Inscripción automática y voto voluntario"
+            ],
+            [
+              "2021",
+              "Primera elección de gobernadores regionales"
+            ],
+            [
+              "2022",
+              "Vuelve el voto obligatorio"
+            ]
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Continuidades"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Siguió la **Constitución de 1980**, con numerosas reformas. En 2022 y 2023 se votaron propuestas de nueva Constitución y ambas fueron **rechazadas**. También continúan la separación de poderes y las elecciones periódicas."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Continuidad y cambio",
+          "enunciado": "Las elecciones presidenciales.",
+          "pasos": [
+            "Continuidad: se vota periódicamente.",
+            "Cambio: hoy el mandato es de **cuatro años** y antes de 2005 era de seis."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Derechos humanos",
+      "subtituloIndice": "Verdad, justicia y memoria",
+      "textoVoz": "La búsqueda de verdad continuó en democracia.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Un tema pendiente"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Tras 1990 se crearon comisiones de verdad, reparaciones y lugares de memoria como el **Museo de la Memoria** en Santiago (2010). También hubo juicios. Sigue habiendo familias que buscan a personas desaparecidas."
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "1991: Informe Rettig.",
+            "2004: Informe Valech.",
+            "2009 y 2010: creación del Instituto Nacional de Derechos Humanos."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué recordar el pasado puede proteger el futuro?",
+          "respuesta": "Porque conocer abusos ayuda a defender las reglas e instituciones que los impiden."
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Economía y bienestar",
+      "subtituloIndice": "Crecimiento y brechas",
+      "textoVoz": "El modelo de mercado se mantuvo con ajustes.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Continuidad económica"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Se mantuvo la economía de mercado y abierta al mundo, con tratados de libre comercio. El **cobre** sigue siendo la principal exportación, y se desarrollaron salmón, fruta, vino y forestal."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Cambios"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La pobreza se redujo fuertemente desde 1990 y aumentó el acceso a educación, vivienda y bienes. Sin embargo, la **desigualdad** continúa alta. En **2019** un estallido social expresó demandas por pensiones, salud, educación y trato digno."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Interpretar un cambio",
+          "enunciado": "Hay más estudiantes en la universidad, pero con deudas.",
+          "pasos": [
+            "Cambio positivo: más acceso.",
+            "Desafío: costo y calidad.",
+            "Un mismo cambio puede tener **dos caras**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Sociedad",
+      "subtituloIndice": "Mujeres, diversidad y pueblos",
+      "textoVoz": "La sociedad se hizo más diversa.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cambios visibles"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Más mujeres en el trabajo y en cargos; **Michelle Bachelet** fue la primera presidenta (2006).",
+            "Leyes sobre violencia intrafamiliar, divorcio (2004) y contra la discriminación (2012).",
+            "Aumento de la migración desde países de la región.",
+            "Mayor reconocimiento de los pueblos originarios, con una ley indígena de 1993 que creó la CONADI."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Continuidades"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Persisten brechas de sueldo entre hombres y mujeres, y demandas de pueblos originarios por tierras y reconocimiento."
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Decir que todo cambió o que nada cambió. Hay que dar **ejemplos concretos** de cada cosa."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Tecnología y ambiente",
+      "subtituloIndice": "Nuevos desafíos",
+      "textoVoz": "Internet y el clima cambian la vida.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Comunicaciones"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Internet y los teléfonos cambiaron cómo estudiamos, trabajamos y participamos. Traen acceso a información, pero también desinformación y problemas de privacidad."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Medioambiente"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La sequía, los incendios y la contaminación son preocupaciones crecientes. Chile ha creado instituciones ambientales y busca más energía solar y eólica."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 7.2 · Cómo comparar",
+            "pie": "Método en tres pasos.",
+            "pasos": [
+              {
+                "etiqueta": "Elegir",
+                "expresion": "un aspecto",
+                "detalle": "por ejemplo el voto"
+              },
+              {
+                "etiqueta": "Describir",
+                "expresion": "antes y después",
+                "detalle": "con datos"
+              },
+              {
+                "etiqueta": "Concluir",
+                "expresion": "qué cambió",
+                "detalle": "y qué sigue"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Practica",
+      "subtituloIndice": "Ejercicios para aplicar",
+      "textoVoz": "Responde en tu cuaderno antes de mirar las respuestas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejercicios"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Responde con oraciones completas y justifica cuando se pida."
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Define continuidad y cambio.",
+            "Da un cambio y una continuidad política desde 1990.",
+            "¿Qué avance y qué desafío hay en la economía?",
+            "Nombra un cambio relacionado con las mujeres.",
+            "Compara cómo se informaban las personas en 1990 y hoy."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Antes de revisar",
+          "parrafos": [
+            "Escribe primero tu respuesta completa. Después compárala y corrige con otro color."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Respuestas",
+      "subtituloIndice": "Revisión y síntesis",
+      "textoVoz": "Compara tus respuestas y repasa la síntesis.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Continuidad es lo que permanece; cambio es lo que se transforma.",
+            "Cambio: fin de senadores designados en 2005. Continuidad: la Constitución de 1980 reformada.",
+            "Avance: menos pobreza; desafío: la desigualdad.",
+            "La elección de la primera presidenta en 2006 y mayor participación laboral.",
+            "Antes sobre todo con televisión, radio y diarios; hoy además con internet y redes, con más rapidez y más riesgo de noticias falsas."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Concepto",
+            "Para recordar"
+          ],
+          "filas": [
+            [
+              "Política",
+              "Reformas democráticas"
+            ],
+            [
+              "Economía",
+              "Mercado abierto, desigualdad"
+            ],
+            [
+              "Sociedad",
+              "Mayor diversidad"
+            ],
+            [
+              "Desafíos",
+              "Memoria, ambiente, tecnología"
+            ]
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia. Referencias de alcance: Mineduc, texto escolar de Historia para 6.º (SM). OA 9."
+        }
+      ]
+    }
+  ]
+}

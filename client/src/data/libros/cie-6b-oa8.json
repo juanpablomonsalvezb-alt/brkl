@@ -1,0 +1,495 @@
+{
+  "id": "cie-6b-oa8",
+  "oaId": "cie-6b-oa8",
+  "curso": "6.º Básico",
+  "asignatura": "Ciencias Naturales",
+  "capituloEtiqueta": "Capítulo 5 · La energía: formas, fuentes y transformaciones",
+  "fuenteMineduc": "Currículum Mineduc, Ciencias Naturales 6.º Básico, OA 8. Referencias: Texto del estudiante y Casa del Saber Santillana.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Energía",
+      "subtituloIndice": "De qué trata y qué necesitas",
+      "textoVoz": "Vas a ver que sin energía los objetos no cambian y los seres vivos no funcionan.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "5",
+          "etiquetaUnidad": "Ciencias físicas · OA 8",
+          "titulo": "La energía: formas, fuentes y transformaciones"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Encender una luz, patear una pelota o pensar: todo requiere energía."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Observar cambios en objetos.",
+            "Saber que los alimentos nos permiten movernos.",
+            "Reconocer el Sol, el viento y la electricidad."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Explicar que la energía se necesita para producir cambios.",
+            "Identificar formas y fuentes de energía.",
+            "Describir transformaciones y conservación."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Llamamos **energía** a aquello que permite provocar cambios o efectuar un trabajo. No se ve directamente: la reconocemos por sus **efectos**."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Cambio observado",
+            "Energía que interviene"
+          ],
+          "filas": [
+            [
+              "Una pelota empieza a rodar",
+              "energía de quien la patea"
+            ],
+            [
+              "El hielo se derrite",
+              "calor"
+            ],
+            [
+              "Una planta crece",
+              "luz y energía química"
+            ],
+            [
+              "Suena un timbre",
+              "energía eléctrica"
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Unidad",
+          "parrafos": [
+            "La energía se mide en **joules** (J). En los alimentos también se usan **kilocalorías** (kcal)."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Formas",
+      "subtituloIndice": "Cómo se presenta la energía",
+      "textoVoz": "La energía aparece de muchas formas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Formas principales"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Forma",
+            "Se asocia a",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              "Cinética",
+              "movimiento",
+              "auto en marcha"
+            ],
+            [
+              "Potencial",
+              "posición o deformación",
+              "agua en un embalse, resorte estirado"
+            ],
+            [
+              "Térmica",
+              "temperatura de los cuerpos",
+              "sopa caliente"
+            ],
+            [
+              "Lumínica",
+              "luz",
+              "ampolleta"
+            ],
+            [
+              "Sonora",
+              "sonido",
+              "guitarra"
+            ],
+            [
+              "Eléctrica",
+              "cargas en movimiento",
+              "corriente del enchufe"
+            ],
+            [
+              "Química",
+              "enlaces de sustancias",
+              "pila, alimentos, leña"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La suma de la energía cinética y la potencial se llama **energía mecánica**."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Identificar",
+          "enunciado": "Un niño está detenido en lo alto de un tobogán.",
+          "pasos": [
+            "No se mueve: cinética nula.",
+            "Está en altura: tiene energía **potencial**."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Qué formas notas al encender una vela?",
+          "respuesta": "Química en la cera que se transforma en térmica y lumínica."
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Fuentes",
+      "subtituloIndice": "De dónde obtenemos energía",
+      "textoVoz": "Una fuente de energía es aquello de donde podemos obtenerla.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Formas y fuentes no son lo mismo"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Una **fuente** es el recurso que entrega energía: el Sol, el viento, el agua que cae, el petróleo, la leña, los alimentos. La **forma** es la manera en que esa energía se manifiesta."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 5.1 · El Sol y otras fuentes",
+            "pie": "Muchas fuentes dependen del Sol.",
+            "nodos": [
+              {
+                "titulo": "Sol",
+                "detalle": "luz y calor"
+              },
+              {
+                "titulo": "Viento",
+                "detalle": "aire que el Sol calienta desigual"
+              },
+              {
+                "titulo": "Agua",
+                "detalle": "ciclo impulsado por el Sol"
+              },
+              {
+                "titulo": "Alimentos",
+                "detalle": "fotosíntesis"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Rastrear el origen",
+          "enunciado": "¿De dónde viene la energía que usas al correr?",
+          "pasos": [
+            "De los alimentos.",
+            "Estos provienen directa o indirectamente de plantas.",
+            "Las plantas la captaron del **Sol**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Llamar «fuente» a la electricidad del enchufe sin preguntar cómo se produjo. La electricidad se **genera** a partir de otra fuente."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Seres vivos",
+      "subtituloIndice": "Energía para vivir",
+      "textoVoz": "Los seres vivos necesitan energía para todas sus funciones.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Autótrofos y heterótrofos"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Las plantas captan luz y la transforman en energía química. Los animales la obtienen al comer. Se usa para moverse, crecer, mantener la temperatura, reparar tejidos y pensar."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Alimento (porción, aprox.)",
+            "Energía"
+          ],
+          "filas": [
+            [
+              "1 manzana",
+              "80 kcal"
+            ],
+            [
+              "1 pan pequeño",
+              "150 kcal"
+            ],
+            [
+              "1 vaso de leche",
+              "120 kcal"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Sumar",
+          "enunciado": "Una colación con una manzana y un vaso de leche, según la tabla.",
+          "pasos": [
+            "La manzana aporta 80 kcal y la leche 120 kcal.",
+            "80 + 120 = **200 kcal**."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Quien hace más actividad gasta más energía. Aun durmiendo se gasta: el corazón y la respiración no se detienen."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué un deportista necesita más alimento que alguien muy quieto?",
+          "respuesta": "Porque transforma más energía al moverse."
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Transformaciones",
+      "subtituloIndice": "La energía cambia de forma",
+      "textoVoz": "La energía pasa de una forma a otra en cada aparato y ser vivo.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cadenas de transformación"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 5.2 · Central hidroeléctrica",
+            "pie": "Sigue la energía.",
+            "pasos": [
+              {
+                "etiqueta": "Embalse",
+                "expresion": "potencial",
+                "detalle": "agua en altura"
+              },
+              {
+                "etiqueta": "Caída",
+                "expresion": "cinética",
+                "detalle": "agua en movimiento"
+              },
+              {
+                "etiqueta": "Turbina",
+                "expresion": "cinética",
+                "detalle": "gira"
+              },
+              {
+                "etiqueta": "Generador",
+                "expresion": "eléctrica",
+                "detalle": "sale electricidad"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Artefacto",
+            "Entra",
+            "Sale como utilidad"
+          ],
+          "filas": [
+            [
+              "Plancha",
+              "eléctrica",
+              "térmica"
+            ],
+            [
+              "Parlante",
+              "eléctrica",
+              "sonora"
+            ],
+            [
+              "Panel solar",
+              "lumínica",
+              "eléctrica"
+            ],
+            [
+              "Linterna",
+              "química (pila)",
+              "lumínica"
+            ],
+            [
+              "Ventilador",
+              "eléctrica",
+              "cinética"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Describir",
+          "enunciado": "Un celular se carga y luego reproduce un video.",
+          "pasos": [
+            "Al cargar: eléctrica a química en la batería.",
+            "Al usar: química a eléctrica, luego luz, sonido y calor."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Conservación",
+      "subtituloIndice": "Se conserva y se degrada",
+      "textoVoz": "La energía total se mantiene, pero parte pasa a formas menos aprovechables.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ley de conservación"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La energía **no aparece de la nada ni desaparece**: pasa de una forma a otra o de un cuerpo a otro, y el total permanece igual."
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "**Transformación**: cambia de forma.",
+            "**Transferencia**: pasa de un cuerpo a otro.",
+            "**Almacenamiento**: se guarda en pilas, alimentos o agua en altura.",
+            "**Degradación**: parte se convierte en calor disperso, difícil de reutilizar."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Hacer las cuentas",
+          "enunciado": "Una ampolleta recibe 100 J y entrega 15 J como luz. ¿Y el resto?",
+          "pasos": [
+            "100 - 15 = 85 J.",
+            "Se libera como **calor**. Nada desaparece."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Comparar eficiencia",
+          "enunciado": "Ampolleta A: 5 J de luz por cada 100 J. Ampolleta B: 40 J.",
+          "pasos": [
+            "B aprovecha más.",
+            "Gasta menos para iluminar igual."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Cambios",
+      "subtituloIndice": "Energía y cambios en los objetos",
+      "textoVoz": "Cuando un objeto recibe o entrega energía, algo cambia.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Qué puede cambiar"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Cambio",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              "De movimiento",
+              "frenar una bicicleta"
+            ],
+            [
+              "De forma",
+              "aplastar plasticina"
+            ],
+            [
+              "De temperatura",
+              "calentar agua"
+            ],
+            [
+              "De estado",
+              "derretir mantequilla"
+            ],
+            [
+              "De composición",
+              "quemar leña"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 7 · Frenar",
+          "enunciado": "¿Adónde va la energía de una bicicleta que frena?",
+          "pasos": [
+            "Los frenos rozan la rueda.",
+            "La energía cinética pasa a **térmica** y algo de sonido."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Uso responsable",
+          "parrafos": [
+            "Apagar luces y desconectar lo que no se usa reduce el gasto de recursos."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Practica",
+      "subtituloIndice": "Ejercicios con respuestas",
+      "textoVoz": "Aplica lo aprendido.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ponte a prueba"
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Qué forma de energía tiene un arco tensado?",
+          "respuesta": "Potencial (elástica)."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Describe la transformación en una estufa eléctrica.",
+          "respuesta": "Eléctrica en térmica, y algo de luz."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Un motor recibe 500 J y entrega 350 J de movimiento. ¿Cuánto se degrada?",
+          "respuesta": "500 - 350 = 150 J, principalmente como calor."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué la leña es una fuente de energía?",
+          "respuesta": "Porque guarda energía química que al quemarse se libera como calor y luz."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿La energía de una pila gastada se destruyó?",
+          "respuesta": "No. Se transformó en otras formas, como luz, sonido o calor."
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia para el OA 8. Referencias de alcance: Mineduc, libro escolar de Ciencias Naturales de 6.º año; Santillana, Casa del Saber Ciencias Naturales 6.º, Tomo II."
+        }
+      ]
+    }
+  ]
+}
