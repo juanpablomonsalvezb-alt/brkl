@@ -1657,12 +1657,13 @@
         },
         {
           "oaCodigo": "OA 14",
+          "oaId": "ing-5b-oa14",
           "semestre": "S2",
           "unidad": "Módulo 3",
           "semanas": "Sem. 20–22",
           "titulo": "Healthy habits: countable / uncountable y some / any",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 7",

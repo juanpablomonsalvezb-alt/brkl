@@ -1,0 +1,684 @@
+{
+  "id": "ing-5b-oa14",
+  "oaId": "ing-5b-oa14",
+  "curso": "5.º Básico",
+  "asignatura": "Inglés",
+  "capituloEtiqueta": "Chapter 6 · Healthy Habits",
+  "fuenteMineduc": "Currículum Mineduc, Inglés 5.º Básico, OA 14. Referencia: Guía Digital del Docente Inglés 5.º Básico, Mineduc.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Healthy habits",
+      "subtituloIndice": "De qué trata y qué necesitas",
+      "textoVoz": "En esta guía vas a hablar de hábitos saludables y vas a distinguir lo que se cuenta de lo que no.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "06",
+          "etiquetaUnidad": "Unit 3 · What We Eat · OA 14",
+          "titulo": "Healthy habits: countable, uncountable, some and any"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Un huevo se cuenta; el agua no. En inglés esa diferencia cambia las palabras que acompañan al alimento."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Nombrar alimentos en inglés.",
+            "Decir gustos con *like*.",
+            "Usar *there is* y *there are*."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Separar sustantivos contables e incontables.",
+            "Usar *a*, *an*, *some* y *any*.",
+            "Dar consejos sencillos de vida sana."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Healthy habits"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Habit",
+            "Significado"
+          ],
+          "filas": [
+            [
+              "drink water",
+              "tomar agua"
+            ],
+            [
+              "eat vegetables",
+              "comer verduras"
+            ],
+            [
+              "sleep well",
+              "dormir bien"
+            ],
+            [
+              "do exercise",
+              "hacer ejercicio"
+            ],
+            [
+              "wash your hands",
+              "lavarse las manos"
+            ],
+            [
+              "brush your teeth",
+              "cepillarse los dientes"
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "Antes de elegir *a*, *an*, *some* o *any*, pregúntate: **¿puedo contar esto uno por uno?**"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Countable",
+      "subtituloIndice": "Lo que se puede contar",
+      "textoVoz": "Los sustantivos contables tienen singular y plural.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "One egg, two eggs"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un sustantivo **countable** admite un número delante: *one tomato*, *three tomatoes*. En singular lleva **a** o **an**."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Article",
+            "Se usa antes de",
+            "Example"
+          ],
+          "filas": [
+            [
+              "a",
+              "sonido de consonante",
+              "a pear, a sandwich"
+            ],
+            [
+              "an",
+              "sonido de vocal",
+              "an egg, an orange"
+            ]
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Singular",
+            "Plural",
+            "Regla"
+          ],
+          "filas": [
+            [
+              "a carrot",
+              "carrots",
+              "+ s"
+            ],
+            [
+              "a peach",
+              "peaches",
+              "+ es tras ch, sh, x, s"
+            ],
+            [
+              "a tomato",
+              "tomatoes",
+              "+ es"
+            ],
+            [
+              "a strawberry",
+              "strawberries",
+              "consonante + y cambia a ies"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Example 1 · Elegir el artículo",
+          "enunciado": "¿*a* o *an* antes de *apple*?",
+          "pasos": [
+            "*apple* comienza con sonido de vocal.",
+            "Corresponde **an apple**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Poner *a* o *an* antes de un plural. Se dice *carrots*, nunca *a carrots*."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Uncountable",
+      "subtituloIndice": "Lo que no se cuenta",
+      "textoVoz": "Los líquidos, polvos y masas suelen ser incontables.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Water, rice, bread"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un sustantivo **uncountable** no se separa en unidades. No lleva *a* ni *an*, no tiene plural y usa verbo en singular: *The soup is hot*."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 6.1 · Familias incontables",
+            "pie": "Ejemplos para reconocerlos.",
+            "nodos": [
+              {
+                "titulo": "Líquidos",
+                "detalle": "water, milk, juice, oil"
+              },
+              {
+                "titulo": "Granos finos",
+                "detalle": "rice, sugar, salt, flour"
+              },
+              {
+                "titulo": "Masas",
+                "detalle": "bread, cheese, butter, meat"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Containers help us count"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Expression",
+            "Significado"
+          ],
+          "filas": [
+            [
+              "a glass of water",
+              "un vaso de agua"
+            ],
+            [
+              "a bottle of juice",
+              "una botella de jugo"
+            ],
+            [
+              "a slice of bread",
+              "una rebanada de pan"
+            ],
+            [
+              "a bowl of rice",
+              "un plato hondo de arroz"
+            ],
+            [
+              "a piece of cheese",
+              "un trozo de queso"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Example 2 · Contar lo incontable",
+          "enunciado": "¿Cómo dices *dos vasos de leche*?",
+          "pasos": [
+            "*milk* no cambia.",
+            "Se pluraliza el envase.",
+            "**two glasses of milk**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Some",
+      "subtituloIndice": "Afirmar que hay algo",
+      "textoVoz": "Some indica una cantidad que no se precisa.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Some in affirmative sentences"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En oraciones afirmativas, **some** acompaña plurales e incontables y significa *algo de* o *unos cuantos*."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Type",
+            "Sentence"
+          ],
+          "filas": [
+            [
+              "countable plural",
+              "There are some oranges on the table."
+            ],
+            [
+              "uncountable",
+              "There is some water in the bottle."
+            ],
+            [
+              "countable singular",
+              "There is an orange on the plate."
+            ]
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 6.2 · Cómo elegir en afirmativo",
+            "pie": "Tres preguntas en orden.",
+            "pasos": [
+              {
+                "etiqueta": "¿Se cuenta?",
+                "expresion": "sí / no",
+                "detalle": "primer paso"
+              },
+              {
+                "etiqueta": "¿Es uno?",
+                "expresion": "a / an",
+                "detalle": "si es contable"
+              },
+              {
+                "etiqueta": "¿Son varios o masa?",
+                "expresion": "some",
+                "detalle": "plural o incontable"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Example 3 · Is o are",
+          "enunciado": "Completa: *There ___ some sugar in the cup.*",
+          "pasos": [
+            "*sugar* es incontable.",
+            "El verbo va en singular.",
+            "**is**"
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Example 4 · Ofrecer",
+          "enunciado": "¿Cómo ofreces jugo con cortesía?",
+          "pasos": [
+            "En ofrecimientos también se usa *some*.",
+            "**Would you like some juice?**"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Any",
+      "subtituloIndice": "Negar y preguntar",
+      "textoVoz": "Any aparece en negaciones y en la mayoría de las preguntas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Any in negatives and questions"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Use",
+            "Countable",
+            "Uncountable"
+          ],
+          "filas": [
+            [
+              "Negative",
+              "There aren't any eggs.",
+              "There isn't any milk."
+            ],
+            [
+              "Question",
+              "Are there any eggs?",
+              "Is there any milk?"
+            ],
+            [
+              "Short answer",
+              "Yes, there are.",
+              "No, there isn't."
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Example 5 · Negar",
+          "enunciado": "Niega *There is some butter*.",
+          "pasos": [
+            "Se agrega *not* al verbo: *isn't*.",
+            "*some* cambia a *any*.",
+            "**There isn't any butter.**"
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Example 6 · Preguntar",
+          "enunciado": "Pregunta si hay peras.",
+          "pasos": [
+            "*pears* es plural.",
+            "Verbo al inicio y *any*.",
+            "**Are there any pears?**"
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Mezclar *There isn't any apples*. Con plural va **aren't**."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué *bread* nunca va con *are*?",
+          "respuesta": "Porque es incontable y se trata como singular: *There is some bread*."
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Should",
+      "subtituloIndice": "Consejos de vida sana",
+      "textoVoz": "Con should das consejos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Should and shouldn't"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "**Should** significa *deberías* y **shouldn't** significa *no deberías*. Después va el verbo en forma base, igual para todas las personas."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Problem",
+            "Advice"
+          ],
+          "filas": [
+            [
+              "I'm thirsty.",
+              "You should drink some water."
+            ],
+            [
+              "I'm tired.",
+              "You should sleep more."
+            ],
+            [
+              "My tooth hurts.",
+              "You shouldn't eat so many sweets."
+            ],
+            [
+              "I never move.",
+              "You should do some exercise."
+            ]
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "How often?"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Word",
+            "Frecuencia"
+          ],
+          "filas": [
+            [
+              "always",
+              "siempre"
+            ],
+            [
+              "usually",
+              "normalmente"
+            ],
+            [
+              "sometimes",
+              "a veces"
+            ],
+            [
+              "never",
+              "nunca"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Estas palabras van antes del verbo principal: *I always wash my hands before lunch.*"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Example 7 · Ubicar la frecuencia",
+          "enunciado": "Ordena: *fruit / eat / I / usually*.",
+          "pasos": [
+            "Sujeto, frecuencia, verbo, complemento.",
+            "**I usually eat fruit.**"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Reading",
+      "subtituloIndice": "Texto breve",
+      "textoVoz": "Lee sobre la mochila de Antonia y fíjate en some y any.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Antonia's lunch box"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "*Antonia prepares her lunch box at night. Today there is a small sandwich with some cheese and lettuce. There are some grapes in a red box. She has a bottle of water too. There aren't any sweets, because it is Monday and she has football practice. On Fridays she sometimes takes a cookie.*"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Food",
+            "Countable?",
+            "Word used"
+          ],
+          "filas": [
+            [
+              "sandwich",
+              "yes",
+              "a"
+            ],
+            [
+              "cheese",
+              "no",
+              "some"
+            ],
+            [
+              "grapes",
+              "yes, plural",
+              "some"
+            ],
+            [
+              "water",
+              "no",
+              "a bottle of"
+            ],
+            [
+              "sweets",
+              "yes, plural",
+              "any"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Example 8 · Justificar",
+          "enunciado": "¿Por qué el texto dice *any sweets*?",
+          "pasos": [
+            "La oración es negativa: *aren't*.",
+            "En negativo se usa **any**."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Para leer mejor",
+          "parrafos": [
+            "Primero identifica el alimento y después mira la palabra que está **antes** de él."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Practice",
+      "subtituloIndice": "Ejercicios",
+      "textoVoz": "Resuelve antes de revisar las respuestas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Exercise 1 · Countable (C) or uncountable (U)"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "flour",
+            "onion",
+            "juice",
+            "egg",
+            "salt"
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Exercise 2 · Complete with a, an, some or any"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "I want ______ orange.",
+            "There is ______ oil in the pan.",
+            "We don't have ______ tomatoes.",
+            "Is there ______ yogurt in the fridge?",
+            "He is eating ______ banana."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Exercise 3 · Choose is or are"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "There ______ some biscuits in the jar.",
+            "There ______ some soup for you.",
+            "There ______ any lemons? (pregunta)"
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Exercise 4 · Give advice with should or shouldn't"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Your friend drinks soda all day.",
+            "Your cousin goes to bed at midnight.",
+            "Your sister never eats vegetables."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Answers",
+      "subtituloIndice": "Respuestas y síntesis",
+      "textoVoz": "Revisa tus respuestas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Answer key"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Exercise",
+            "Answers"
+          ],
+          "filas": [
+            [
+              "1",
+              "U, C, U, C, U"
+            ],
+            [
+              "2",
+              "an; some; any; any; a"
+            ],
+            [
+              "3",
+              "are; is; Are"
+            ],
+            [
+              "4",
+              "Modelos: You shouldn't drink so much soda. / You should go to bed earlier. / You should eat some vegetables."
+            ]
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 6.3 · Síntesis",
+            "pie": "Qué palabra usar.",
+            "nodos": [
+              {
+                "titulo": "a / an",
+                "detalle": "uno contable"
+              },
+              {
+                "titulo": "some",
+                "detalle": "afirmar y ofrecer"
+              },
+              {
+                "titulo": "any",
+                "detalle": "negar y preguntar"
+              },
+              {
+                "titulo": "should",
+                "detalle": "aconsejar"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Antes de terminar",
+          "parrafos": [
+            "En el ejercicio 4 valen otras respuestas si usan **should** o **shouldn't** seguido del verbo en forma base."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia para el OA 14. Referencia de nivel: Guía Digital del Docente Inglés 5.º Básico, Mineduc. Textos, diálogos y ejercicios originales."
+        }
+      ]
+    }
+  ]
+}

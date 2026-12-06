@@ -106,6 +106,12 @@ const CLAVES_DETALLADAS: Record<string, ClaveEjercicioServidor> = {
   "ing-5b-oa6-c1": { correcta: "c", explicacion: "«But» contrasta dos ideas." },
   "ing-5b-oa6-c2": { correcta: "b", explicacion: "La pregunta con do se responde con do o don't." },
   "ing-5b-oa6-c3": { correcta: "a", explicacion: "«Breakfast» es el desayuno." },
+  "ing-5b-oa14-d1": { correcta: "c", explicacion: "El arroz no se cuenta por unidades: es incontable." },
+  "ing-5b-oa14-p1": { correcta: "a", explicacion: "Afirmativa con plural: some." },
+  "ing-5b-oa14-p2": { correcta: "b", explicacion: "En preguntas con incontables se usa any." },
+  "ing-5b-oa14-c1": { correcta: "c", explicacion: "Para contar agua se usa un envase." },
+  "ing-5b-oa14-c2": { correcta: "a", explicacion: "Eggs es plural: aren't." },
+  "ing-5b-oa14-c3": { correcta: "b", explicacion: "Después de should va el verbo en forma base." },
 
   // Inglés OA 1
   "ing1-d1": { correcta: "a", explicacion: "Para caminar en inglés siempre se usa la expresión fija «on foot»." },

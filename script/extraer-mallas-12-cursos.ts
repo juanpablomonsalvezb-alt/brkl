@@ -286,7 +286,7 @@ const MALLA_5B_CURADA: AsignaturaJson[] = [
       { oaCodigo: "OA 5", oaId: "ing-5b-oa5", semestre: "S1", unidad: "Módulo 2", semanas: "Sem. 8–11", titulo: "The Place Where I Live: partes de la casa y preposiciones", nucleoExamen: true, estado: "listo" },
       { oaCodigo: "OA 13", oaId: "ing-5b-oa13", semestre: "S1", unidad: "Módulo 2", semanas: "Sem. 12–15", titulo: "Daily routines and neighborhood: presente simple y rutinas", nucleoExamen: true, estado: "listo" },
       { oaCodigo: "OA 6", oaId: "ing-5b-oa6", semestre: "S2", unidad: "Módulo 3", semanas: "Sem. 16–19", titulo: "What We Eat: vocabulario de alimentos, likes / dislikes", nucleoExamen: true, estado: "listo" },
-      { oaCodigo: "OA 14", semestre: "S2", unidad: "Módulo 3", semanas: "Sem. 20–22", titulo: "Healthy habits: countable / uncountable y some / any", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 14", oaId: "ing-5b-oa14", semestre: "S2", unidad: "Módulo 3", semanas: "Sem. 20–22", titulo: "Healthy habits: countable / uncountable y some / any", nucleoExamen: true, estado: "listo" },
       { oaCodigo: "OA 7", semestre: "S2", unidad: "Módulo 4", semanas: "Sem. 23–25", titulo: "What's the Weather Like?: clima, estaciones y vestimenta", nucleoExamen: true, estado: "pendiente" },
       { oaCodigo: "OA 15", semestre: "S2", unidad: "Módulo 4", semanas: "Sem. 26–27", titulo: "Reading & Writing Review: comprensión lectora Examen Libre", nucleoExamen: true, estado: "pendiente" },
     ],
