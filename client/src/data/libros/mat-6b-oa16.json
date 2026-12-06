@@ -1,0 +1,404 @@
+{
+  "id": "mat-6b-oa16",
+  "oaId": "mat-6b-oa16",
+  "curso": "6.º Básico",
+  "asignatura": "Matemática",
+  "capituloEtiqueta": "Capítulo 7 · Ángulos",
+  "fuenteMineduc": "Currículum Mineduc, Matemática 6.º Básico, OA 16. Referencias: Texto del estudiante Mineduc y Casa del Saber Santillana 6.º.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Punto de partida",
+      "subtituloIndice": "De qué trata y qué necesitas",
+      "textoVoz": "En esta guía estudiarás los ángulos que forman dos rectas que se cortan.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "7",
+          "etiquetaUnidad": "Geometría y medición · OA 16",
+          "titulo": "Ángulos entre rectas que se cortan"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Dos calles que se cruzan o las hojas de una tijera forman cuatro ángulos relacionados entre sí."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Reconocer y medir ángulos en grados.",
+            "Clasificar ángulos agudos, rectos, obtusos y extendidos."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Reconocer ángulos opuestos por el vértice y adyacentes.",
+            "Usar complementos y suplementos.",
+            "Calcular medidas sin transportador."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Al cortarse dos rectas en un punto aparecen **cuatro ángulos**. Conociendo uno se pueden hallar los otros tres."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 7.1 · Cuatro ángulos",
+            "pie": "Se nombran en orden alrededor del punto: α, β, γ, δ.",
+            "nodos": [
+              {
+                "titulo": "α y γ",
+                "detalle": "Opuestos por el vértice"
+              },
+              {
+                "titulo": "β y δ",
+                "detalle": "Opuestos por el vértice"
+              },
+              {
+                "titulo": "α y β",
+                "detalle": "Adyacentes"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "Los ángulos vecinos suman **180°** y los opuestos **miden igual**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Repaso",
+      "subtituloIndice": "Tipos de ángulos",
+      "textoVoz": "Antes de relacionar ángulos, recuerda cómo se clasifican.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Según su medida"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Nombre",
+            "Medida"
+          ],
+          "filas": [
+            [
+              "Agudo",
+              "entre 0° y 90°"
+            ],
+            [
+              "Recto",
+              "90°"
+            ],
+            [
+              "Obtuso",
+              "entre 90° y 180°"
+            ],
+            [
+              "Extendido",
+              "180°"
+            ],
+            [
+              "Completo",
+              "360°"
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Elementos",
+          "parrafos": [
+            "Un ángulo tiene un **vértice** y dos **lados**. En ABC, la letra del medio, B, es el vértice."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Creer que lados más largos hacen un ángulo mayor. La medida depende de la **abertura**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Complemento y suplemento",
+      "subtituloIndice": "Parejas que suman",
+      "textoVoz": "Dos ángulos pueden completar noventa o ciento ochenta grados.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Dos sumas importantes"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Relación",
+            "Suma"
+          ],
+          "filas": [
+            [
+              "Complementarios",
+              "90°"
+            ],
+            [
+              "Suplementarios",
+              "180°"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Complemento",
+          "enunciado": "¿Cuál es el complemento de 38°?",
+          "pasos": [
+            "90 - 38 = 52.",
+            "**52°**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Suplemento",
+          "enunciado": "¿Cuál es el suplemento de 65°?",
+          "pasos": [
+            "180 - 65 = 115.",
+            "**115°**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Buscar el complemento de un ángulo obtuso: no tiene, porque ya supera 90°."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Adyacentes",
+      "subtituloIndice": "Vecinos sobre una recta",
+      "textoVoz": "Dos ángulos vecinos que juntos forman una línea recta suman ciento ochenta grados.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Par lineal"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Dos ángulos son **adyacentes** cuando comparten vértice y un lado, y sus otros lados forman una recta. Por eso son suplementarios."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 7.2 · De uno a su vecino",
+            "pie": "Se usa el ángulo extendido.",
+            "pasos": [
+              {
+                "etiqueta": "Dato",
+                "expresion": "α = 65°",
+                "detalle": "medido"
+              },
+              {
+                "etiqueta": "Relación",
+                "expresion": "α + β = 180°",
+                "detalle": "adyacentes"
+              },
+              {
+                "etiqueta": "Resultado",
+                "expresion": "β = 115°",
+                "detalle": "180 - 65"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Uno es triple del otro",
+          "enunciado": "Dos ángulos adyacentes: β es el triple de α. Hallar ambos.",
+          "pasos": [
+            "α + 3α = 180.",
+            "4α = 180, α = 45°.",
+            "β = **135°** y α = **45°**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Opuestos por el vértice",
+      "subtituloIndice": "Siempre iguales",
+      "textoVoz": "Los ángulos que quedan frente a frente miden lo mismo.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Por qué son iguales"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "α + β = 180° porque son adyacentes.",
+            "γ + β = 180° porque también lo son.",
+            "Ambos son lo que falta a β para 180°: entonces **α = γ**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Los cuatro",
+          "enunciado": "Si α = 72°, hallar β, γ y δ.",
+          "pasos": [
+            "γ = α = **72°**.",
+            "β = 180 - 72 = **108°**.",
+            "δ = β = **108°**.",
+            "Suma: 360°."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Llamar opuestos a dos ángulos que solo comparten vértice pero cuyos lados no son **prolongaciones** entre sí."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Casos especiales",
+      "subtituloIndice": "Rectas perpendiculares",
+      "textoVoz": "Cuando un ángulo del cruce es recto, todos lo son.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Perpendiculares"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Dos rectas que se cortan formando **cuatro ángulos de 90°** son perpendiculares."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Suma de dos opuestos",
+          "enunciado": "Dos ángulos opuestos por el vértice suman 216°. ¿Cuánto mide cada uno de los cuatro?",
+          "pasos": [
+            "Cada opuesto: 216 : 2 = 108°.",
+            "Sus adyacentes: 180 - 108 = **72°**."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Si un ángulo mide",
+            "Los otros miden"
+          ],
+          "filas": [
+            [
+              "90°",
+              "90°, 90°, 90°"
+            ],
+            [
+              "30°",
+              "150°, 30°, 150°"
+            ],
+            [
+              "120°",
+              "60°, 120°, 60°"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Varias relaciones",
+      "subtituloIndice": "Combinar pistas",
+      "textoVoz": "En figuras con más rectas, avanza de un ángulo conocido al siguiente.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Paso a paso"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Sobre una recta",
+          "enunciado": "Sobre una recta hay tres ángulos consecutivos: 47°, 90° y x.",
+          "pasos": [
+            "47 + 90 + x = 180.",
+            "x = **43°**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 7 · Dos iguales",
+          "enunciado": "Sobre una recta hay un ángulo de 30° y dos ángulos iguales. ¿Cuánto mide cada uno?",
+          "pasos": [
+            "180 - 30 = 150.",
+            "150 : 2 = **75°**."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Método",
+          "parrafos": [
+            "Anota en la figura cada medida que obtengas y **la relación** que usaste."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Síntesis",
+      "subtituloIndice": "Lo esencial del capítulo",
+      "textoVoz": "Repasa las relaciones entre los cuatro ángulos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Para recordar"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Par",
+            "Relación"
+          ],
+          "filas": [
+            [
+              "Opuestos por el vértice",
+              "Iguales"
+            ],
+            [
+              "Adyacentes",
+              "Suman 180°"
+            ],
+            [
+              "Complementarios",
+              "Suman 90°"
+            ],
+            [
+              "Los cuatro del cruce",
+              "Suman 360°"
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Meta",
+          "parrafos": [
+            "No confíes en cómo **se ve** el dibujo: calcula con las relaciones."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia para el OA 16. Referencias de alcance: Mineduc, texto de Matemática 6.º Básico; Santillana, Casa del Saber Matemática 6.º."
+        }
+      ]
+    }
+  ]
+}
