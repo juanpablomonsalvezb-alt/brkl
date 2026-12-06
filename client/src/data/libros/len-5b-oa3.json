@@ -39,7 +39,7 @@
         },
         {
           "tipo": "parrafo",
-          "texto": "Una **narración** cuenta hechos protagonizados por personajes en un lugar y un tiempo. Para comprenderla conviene fijarse en cinco elementos: **narrador, personajes, ambiente, conflicto y secuencia de hechos**."
+          "texto": "Una **narración** cuenta hechos protagonizados por personajes en un lugar y un tiempo. Para comprenderla conviene fijarse en cuatro elementos: **narrador, personajes, ambiente y conflicto con su secuencia de hechos**."
         },
         {
           "tipo": "figura",
@@ -61,12 +61,8 @@
                 "detalle": "¿Dónde y cuándo ocurre?"
               },
               {
-                "titulo": "Conflicto",
-                "detalle": "¿Qué problema mueve la historia?"
-              },
-              {
-                "titulo": "Secuencia",
-                "detalle": "¿En qué orden pasan los hechos?"
+                "titulo": "Conflicto y secuencia",
+                "detalle": "¿Qué problema mueve la historia y en qué orden pasa?"
               }
             ]
           }
