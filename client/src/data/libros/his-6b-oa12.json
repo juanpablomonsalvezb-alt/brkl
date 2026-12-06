@@ -1,0 +1,413 @@
+{
+  "id": "his-6b-oa12",
+  "oaId": "his-6b-oa12",
+  "curso": "5.º Básico",
+  "asignatura": "Historia, Geografía y Ciencias Sociales",
+  "capituloEtiqueta": "Capítulo 9 · Ambientes naturales",
+  "fuenteMineduc": "Currículum Mineduc, Historia, Geografía y Ciencias Sociales 6.º Básico, OA 12. Referencia: texto del estudiante SM.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Para comenzar",
+      "subtituloIndice": "De qué trata y qué vas a lograr",
+      "textoVoz": "Compararemos los ambientes de Chile.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "9",
+          "etiquetaUnidad": "Historia · OA 12",
+          "titulo": "Los ambientes naturales de Chile"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Un país largo y angosto reúne desiertos, selvas lluviosas, montañas y hielos."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Las regiones de Chile.",
+            "Qué son clima y vegetación."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Caracterizar los ambientes naturales.",
+            "Compararlos entre sí.",
+            "Reconocer oportunidades y desafíos."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un **ambiente natural** combina clima, relieve, agua, vegetación y fauna. En Chile varían de norte a sur y también del mar a la cordillera."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 9.1 · Ambientes",
+            "pie": "Los principales.",
+            "nodos": [
+              {
+                "titulo": "Norte",
+                "detalle": "Desértico y altiplánico"
+              },
+              {
+                "titulo": "Centro y sur",
+                "detalle": "Mediterráneo y lluvioso"
+              },
+              {
+                "titulo": "Austral",
+                "detalle": "Patagónico y polar"
+              },
+              {
+                "titulo": "Todo el país",
+                "detalle": "Costero y andino"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "Chile es **tricontinental**: tiene territorio en América, en la Antártica y en islas de Oceanía."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Ubicación",
+      "subtituloIndice": "Chile en el mundo",
+      "textoVoz": "La ubicación influye en el clima.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Dos maneras de ubicar"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La **ubicación absoluta** usa coordenadas: Chile sudamericano se extiende por unos 39 grados de latitud, desde cerca del paralelo 17 hasta el 56 en el hemisferio sur. La **ubicación relativa** compara con otros lugares: al suroeste de América del Sur, junto al océano Pacífico."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Factor",
+            "Efecto en el clima"
+          ],
+          "filas": [
+            [
+              "Latitud",
+              "Más al sur, más frío"
+            ],
+            [
+              "Altura",
+              "Más alto, más frío"
+            ],
+            [
+              "Océano",
+              "Modera las temperaturas"
+            ],
+            [
+              "Cordilleras",
+              "Frenan masas de aire y crean contrastes"
+            ]
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué pertenecer a la cuenca del Pacífico es una oportunidad?",
+          "respuesta": "Facilita el comercio con Asia y América y ofrece recursos del mar."
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Desértico y altiplánico",
+      "subtituloIndice": "El norte árido",
+      "textoVoz": "La falta de agua marca el norte.",
+      "bloques": [
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Rasgo",
+            "Desértico",
+            "Altiplánico"
+          ],
+          "filas": [
+            [
+              "Ubicación",
+              "Norte, zonas bajas",
+              "Cordillera, sobre unos 3.500 m"
+            ],
+            [
+              "Clima",
+              "Muy seco, gran diferencia entre día y noche",
+              "Frío, con lluvias de verano"
+            ],
+            [
+              "Vegetación",
+              "Escasa, cactus",
+              "Matorrales y bofedales"
+            ],
+            [
+              "Vida humana",
+              "Oasis, valles, minería",
+              "Pastoreo de llamas y alpacas, comunidades aymara y atacameña"
+            ]
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Oportunidades y desafíos"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los cielos limpios atraen **observatorios astronómicos** y hay mucha energía solar y minerales. El desafío principal es **cuidar el agua**."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Comparar",
+          "enunciado": "¿Qué tienen en común y en qué difieren?",
+          "pasos": [
+            "Común: escasez de agua.",
+            "Diferencia: el altiplano está a gran altura y recibe lluvias estivales.",
+            "Comparar exige **semejanzas y diferencias**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Mediterráneo y lluvioso",
+      "subtituloIndice": "Centro y sur",
+      "textoVoz": "Aquí hay más agua y suelos fértiles.",
+      "bloques": [
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Rasgo",
+            "Mediterráneo",
+            "Lluvioso"
+          ],
+          "filas": [
+            [
+              "Ubicación",
+              "Aprox. del río Aconcagua al Biobío",
+              "Del Biobío al sur de Los Lagos"
+            ],
+            [
+              "Clima",
+              "Verano seco, invierno lluvioso",
+              "Lluvias gran parte del año"
+            ],
+            [
+              "Vegetación",
+              "Matorral y bosque esclerófilo",
+              "Bosques densos"
+            ],
+            [
+              "Actividades",
+              "Fruta, vino, cereales",
+              "Ganadería, forestal, leche"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El ambiente mediterráneo concentra la **mayor densidad de población**. Su gran desafío es la sequía y la presión sobre los suelos. En el lluvioso hay riesgo de inundaciones y pérdida de bosque nativo."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué se concentra tanta gente en el ambiente mediterráneo?",
+          "respuesta": "Por el clima templado, el agua y los suelos que facilitan vivir y cultivar."
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Patagónico y polar",
+      "subtituloIndice": "El extremo sur",
+      "textoVoz": "Frío, viento y hielo.",
+      "bloques": [
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Rasgo",
+            "Patagónico",
+            "Polar"
+          ],
+          "filas": [
+            [
+              "Ubicación",
+              "Aysén y Magallanes",
+              "Antártica"
+            ],
+            [
+              "Clima",
+              "Frío, ventoso, nieve",
+              "Extremadamente frío"
+            ],
+            [
+              "Vegetación",
+              "Estepa, matorral y bosques según la zona",
+              "Casi inexistente: musgos y líquenes"
+            ],
+            [
+              "Vida",
+              "Ganadería ovina, turismo",
+              "Bases científicas y la Villa Las Estrellas"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La Antártica está regulada por el **Tratado Antártico** (1959), que la reserva a la paz y la ciencia."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Oportunidad",
+          "enunciado": "¿Qué ofrece la Patagonia?",
+          "pasos": [
+            "Paisajes únicos para el turismo.",
+            "Viento para producir energía.",
+            "Requiere **conservar** sus ecosistemas."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Costero y andino",
+      "subtituloIndice": "Del mar a la cumbre",
+      "textoVoz": "Dos ambientes que cruzan casi todo Chile.",
+      "bloques": [
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Rasgo",
+            "Costero",
+            "Andino"
+          ],
+          "filas": [
+            [
+              "Ubicación",
+              "Toda la costa",
+              "Cordillera de los Andes"
+            ],
+            [
+              "Clima",
+              "Moderado por el mar; llueve más al sur",
+              "Frío, aumenta con la altura"
+            ],
+            [
+              "Recursos",
+              "Peces, mariscos, algas, puertos",
+              "Nieve, ríos, minerales, energía hidroeléctrica"
+            ],
+            [
+              "Riesgos",
+              "Marejadas y tsunamis",
+              "Aluviones, avalanchas y volcanes"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Las islas oceánicas, como **Rapa Nui**, suman rasgos subtropicales. Todos los ambientes enfrentan el **cambio climático**: olas de calor, menos nieve, sequías y erosión de costas."
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Confundir clima con tiempo atmosférico. El **clima** describe condiciones de muchos años; el tiempo, las de un día."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Practica",
+      "subtituloIndice": "Ejercicios para aplicar",
+      "textoVoz": "Responde en tu cuaderno antes de mirar las respuestas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejercicios"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Responde con oraciones completas y justifica cuando se pida."
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Compara el ambiente desértico y el lluvioso en clima y vegetación.",
+            "¿Por qué el altiplano es frío estando al norte?",
+            "Indica una oportunidad y un desafío del ambiente mediterráneo.",
+            "¿Qué característica comparten los ambientes costeros del país?",
+            "Propón una acción para un desafío del cambio climático."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Antes de revisar",
+          "parrafos": [
+            "Escribe primero tu respuesta completa. Después compárala y corrige con otro color."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Respuestas",
+      "subtituloIndice": "Revisión y síntesis",
+      "textoVoz": "Compara tus respuestas y repasa la síntesis.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Desértico: muy seco y escasa vegetación. Lluvioso: muchas lluvias y bosques densos.",
+            "Por su gran altura.",
+            "Oportunidad: agricultura; desafío: sequía.",
+            "La influencia del mar, que modera las temperaturas.",
+            "Por ejemplo, ahorrar agua y usar riego tecnificado frente a la sequía."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Concepto",
+            "Para recordar"
+          ],
+          "filas": [
+            [
+              "Norte",
+              "Desértico y altiplánico"
+            ],
+            [
+              "Centro y sur",
+              "Mediterráneo y lluvioso"
+            ],
+            [
+              "Austral",
+              "Patagónico y polar"
+            ],
+            [
+              "Longitudinales",
+              "Costero y andino"
+            ]
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia. Referencias de alcance: Mineduc, texto escolar de Historia para 6.º (SM). OA 12."
+        }
+      ]
+    }
+  ]
+}

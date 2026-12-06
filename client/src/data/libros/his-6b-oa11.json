@@ -1,0 +1,440 @@
+{
+  "id": "his-6b-oa11",
+  "oaId": "his-6b-oa11",
+  "curso": "5.º Básico",
+  "asignatura": "Historia, Geografía y Ciencias Sociales",
+  "capituloEtiqueta": "Capítulo 8 · Regiones de Chile",
+  "fuenteMineduc": "Currículum Mineduc, Historia, Geografía y Ciencias Sociales 6.º Básico, OA 11. Referencia: texto del estudiante SM.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Para comenzar",
+      "subtituloIndice": "De qué trata y qué vas a lograr",
+      "textoVoz": "Conoceremos las regiones de Chile.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "8",
+          "etiquetaUnidad": "Historia · OA 11",
+          "titulo": "Las regiones político-administrativas de Chile"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Chile es un solo país dividido en regiones para administrarlo mejor. Cada una tiene rasgos propios."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Ubicar norte, centro y sur.",
+            "Qué es un recurso natural."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Nombrar las regiones y sus capitales.",
+            "Caracterizar rasgos físicos.",
+            "Describir población y actividades económicas."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Chile es un Estado **unitario**: hay un gobierno central y una Constitución para todos. Además es **regionalizado**: el territorio se divide en regiones para su administración."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 8.1 · Qué observar en una región",
+            "pie": "Cuatro preguntas básicas.",
+            "nodos": [
+              {
+                "titulo": "Dónde",
+                "detalle": "Ubicación y límites"
+              },
+              {
+                "titulo": "Cómo es",
+                "detalle": "Clima, relieve, agua, vegetación"
+              },
+              {
+                "titulo": "Quiénes",
+                "detalle": "Población y culturas"
+              },
+              {
+                "titulo": "Qué hacen",
+                "detalle": "Actividades económicas"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "Hoy Chile tiene **16 regiones**. La más nueva es **Ñuble**, que funciona desde 2018."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Norte",
+      "subtituloIndice": "Las primeras cinco",
+      "textoVoz": "Las regiones del norte son áridas y mineras.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "De norte a sur"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Región",
+            "Capital",
+            "Rasgo destacado"
+          ],
+          "filas": [
+            [
+              "Arica y Parinacota",
+              "Arica",
+              "Valles, altiplano y frontera con Perú y Bolivia"
+            ],
+            [
+              "Tarapacá",
+              "Iquique",
+              "Puerto, zona franca y minería"
+            ],
+            [
+              "Antofagasta",
+              "Antofagasta",
+              "Gran minería de cobre y litio; observatorios"
+            ],
+            [
+              "Atacama",
+              "Copiapó",
+              "Minería y desierto florido"
+            ],
+            [
+              "Coquimbo",
+              "La Serena",
+              "Valles transversales, uva y turismo"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En estas regiones el agua es escasa, por eso las ciudades se ubican en la **costa** o en **valles** con ríos. La minería atrae trabajadores de muchas partes."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Relacionar",
+          "enunciado": "¿Por qué Antofagasta tiene mucha actividad minera?",
+          "pasos": [
+            "Su suelo guarda cobre y otros minerales.",
+            "Hay puertos para exportar.",
+            "Los **recursos** y las vías de salida explican la actividad."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Centro",
+      "subtituloIndice": "Donde vive la mayoría",
+      "textoVoz": "La zona central concentra población y servicios.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Regiones centrales"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Región",
+            "Capital",
+            "Rasgo destacado"
+          ],
+          "filas": [
+            [
+              "Valparaíso",
+              "Valparaíso",
+              "Puertos, turismo, industria; incluye Rapa Nui y Juan Fernández"
+            ],
+            [
+              "Metropolitana",
+              "Santiago",
+              "Capital del país; servicios y comercio; sin costa"
+            ],
+            [
+              "O'Higgins",
+              "Rancagua",
+              "Minería de cobre y fruta"
+            ],
+            [
+              "Maule",
+              "Talca",
+              "Agricultura, vino y energía hidroeléctrica"
+            ],
+            [
+              "Ñuble",
+              "Chillán",
+              "Agricultura y artesanía"
+            ],
+            [
+              "Biobío",
+              "Concepción",
+              "Industria, puertos y forestal"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El clima templado y los ríos permiten cultivos. La **Región Metropolitana** reúne más de un tercio de la población, lo que genera oportunidades y problemas como el tráfico y la contaminación."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué muchas personas se mudan a Santiago?",
+          "respuesta": "Por la concentración de empleos, universidades y servicios."
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Sur y austral",
+      "subtituloIndice": "Lluvia, bosques y hielos",
+      "textoVoz": "El sur es lluvioso y la zona austral, extensa y poco poblada.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Regiones del sur"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Región",
+            "Capital",
+            "Rasgo destacado"
+          ],
+          "filas": [
+            [
+              "La Araucanía",
+              "Temuco",
+              "Agricultura, forestal y cultura mapuche"
+            ],
+            [
+              "Los Ríos",
+              "Valdivia",
+              "Ríos navegables, ganadería, cerveza y astilleros"
+            ],
+            [
+              "Los Lagos",
+              "Puerto Montt",
+              "Salmón, leche y Chiloé"
+            ],
+            [
+              "Aysén",
+              "Coyhaique",
+              "Fiordos, glaciares y pesca"
+            ],
+            [
+              "Magallanes y Antártica Chilena",
+              "Punta Arenas",
+              "Ganadería ovina, energía y territorio antártico"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En la zona austral el relieve está quebrado en islas y canales. Por eso se usan **barcos y aviones**, y la población es baja respecto de su gran superficie."
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Rasgos físicos",
+      "subtituloIndice": "Clima, relieve y agua",
+      "textoVoz": "Los rasgos físicos distinguen a cada región.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cuatro formas del relieve"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Unidad",
+            "Descripción"
+          ],
+          "filas": [
+            [
+              "Planicies litorales",
+              "Terrenos junto al mar"
+            ],
+            [
+              "Cordillera de la Costa",
+              "Cadena baja paralela al litoral"
+            ],
+            [
+              "Depresión intermedia",
+              "Zona baja entre ambas cordilleras, muy poblada"
+            ],
+            [
+              "Cordillera de los Andes",
+              "Alta montaña al este"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El **clima** cambia de árido en el norte a templado en el centro, lluvioso en el sur y frío en el extremo austral. Los ríos del norte son escasos; en el sur son caudalosos y hay lagos."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Clima y vida",
+          "enunciado": "¿Cómo influye el clima del sur en las casas?",
+          "pasos": [
+            "Llueve gran parte del año.",
+            "Se usan techos inclinados y buena aislación.",
+            "Las personas **adaptan** su vida al medio."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Población y economía",
+      "subtituloIndice": "Quiénes viven y qué producen",
+      "textoVoz": "Cada región combina población y actividades.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Población"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La mayoría de los habitantes de Chile vive en zonas **urbanas**. Los pueblos originarios están presentes en todo el país; el mapuche es el más numeroso, y muchos viven en la Región Metropolitana."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Actividades económicas"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Sector",
+            "Ejemplos"
+          ],
+          "filas": [
+            [
+              "Primario: obtiene recursos",
+              "Minería, pesca, agricultura, forestal"
+            ],
+            [
+              "Secundario: transforma",
+              "Industria, construcción"
+            ],
+            [
+              "Terciario: presta servicios",
+              "Comercio, transporte, turismo, educación"
+            ]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Pensar que una región tiene una sola actividad. Tiene **varias**, aunque algunas destaquen."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Qué desafíos comparten muchas regiones?",
+          "respuesta": "Por ejemplo, la sequía, la distancia a servicios y la necesidad de oportunidades para jóvenes."
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Practica",
+      "subtituloIndice": "Ejercicios para aplicar",
+      "textoVoz": "Responde en tu cuaderno antes de mirar las respuestas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejercicios"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Responde con oraciones completas y justifica cuando se pida."
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "¿Qué significa que Chile sea unitario y regionalizado?",
+            "Indica la capital de Atacama, Maule y Aysén.",
+            "Ordena de norte a sur: Biobío, Tarapacá, Los Lagos, Coquimbo.",
+            "Clasifica: pesca, fabricación de muebles y turismo.",
+            "Relaciona un rasgo físico con una actividad de una región del sur."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Antes de revisar",
+          "parrafos": [
+            "Escribe primero tu respuesta completa. Después compárala y corrige con otro color."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Respuestas",
+      "subtituloIndice": "Revisión y síntesis",
+      "textoVoz": "Compara tus respuestas y repasa la síntesis.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Tiene un gobierno y leyes comunes, y se divide en regiones para administrar.",
+            "Copiapó, Talca y Coyhaique.",
+            "Tarapacá, Coquimbo, Biobío, Los Lagos.",
+            "Primario, secundario y terciario.",
+            "Por ejemplo, el mar interior y los fiordos de Los Lagos favorecen la salmonicultura."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Concepto",
+            "Para recordar"
+          ],
+          "filas": [
+            [
+              "Estado",
+              "Unitario y regionalizado"
+            ],
+            [
+              "Regiones",
+              "16"
+            ],
+            [
+              "Relieve",
+              "Cuatro unidades principales"
+            ],
+            [
+              "Sectores",
+              "Primario, secundario, terciario"
+            ]
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia. Referencias de alcance: Mineduc, texto escolar de Historia para 6.º (SM). OA 11."
+        }
+      ]
+    }
+  ]
+}

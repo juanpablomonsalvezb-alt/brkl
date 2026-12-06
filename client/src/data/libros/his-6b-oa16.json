@@ -1,0 +1,400 @@
+{
+  "id": "his-6b-oa16",
+  "oaId": "his-6b-oa16",
+  "curso": "5.º Básico",
+  "asignatura": "Historia, Geografía y Ciencias Sociales",
+  "capituloEtiqueta": "Capítulo 11 · Constitución Política",
+  "fuenteMineduc": "Currículum Mineduc, Historia, Geografía y Ciencias Sociales 6.º Básico, OA 16. Referencia: texto del estudiante SM.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Para comenzar",
+      "subtituloIndice": "De qué trata y qué vas a lograr",
+      "textoVoz": "Conoceremos la Constitución de Chile.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "11",
+          "etiquetaUnidad": "Historia · OA 16",
+          "titulo": "La Constitución Política de Chile"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Es la ley más importante: organiza el Estado y garantiza derechos."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Los tres poderes del Estado.",
+            "Qué es una ley."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Explicar para qué sirve la Constitución.",
+            "Reconocer sus grandes temas.",
+            "Identificar derechos y formas de protegerlos."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La **Constitución** es la ley fundamental, también llamada Carta Magna. Ninguna otra norma puede contradecirla."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 11.1 · Qué hace",
+            "pie": "Tres grandes funciones.",
+            "nodos": [
+              {
+                "titulo": "Organiza",
+                "detalle": "Cómo se gobierna el país"
+              },
+              {
+                "titulo": "Limita",
+                "detalle": "El poder de las autoridades"
+              },
+              {
+                "titulo": "Garantiza",
+                "detalle": "Derechos de las personas"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "Toda persona e institución, incluidas las autoridades, **debe respetar** la Constitución."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Jerarquía",
+      "subtituloIndice": "La norma de normas",
+      "textoVoz": "Las demás reglas se ajustan a ella.",
+      "bloques": [
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 11.2 · Orden de las normas",
+            "pie": "Cada nivel respeta al anterior.",
+            "pasos": [
+              {
+                "etiqueta": "Constitución",
+                "expresion": "ley suprema",
+                "detalle": "base de todo"
+              },
+              {
+                "etiqueta": "Leyes",
+                "expresion": "aprobadas por el Congreso",
+                "detalle": "desarrollan materias"
+              },
+              {
+                "etiqueta": "Reglamentos",
+                "expresion": "dictados por el Ejecutivo",
+                "detalle": "detallan cómo aplicar"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El **Tribunal Constitucional** revisa que proyectos y leyes no la contradigan."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Aplicar la jerarquía",
+          "enunciado": "Una norma municipal prohíbe reunirse pacíficamente a todos.",
+          "pasos": [
+            "La reunión pacífica es un derecho constitucional.",
+            "La norma de menor rango no puede anularlo.",
+            "Sería **inconstitucional**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Contenido",
+      "subtituloIndice": "Cómo se ordena",
+      "textoVoz": "Se organiza en capítulos.",
+      "bloques": [
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Tema",
+            "De qué trata"
+          ],
+          "filas": [
+            [
+              "Bases de la institucionalidad",
+              "Principios del Estado"
+            ],
+            [
+              "Nacionalidad y ciudadanía",
+              "Quién es chileno y quién puede votar"
+            ],
+            [
+              "Derechos y deberes",
+              "Garantías de las personas"
+            ],
+            [
+              "Gobierno, Congreso y Poder Judicial",
+              "Los tres poderes"
+            ],
+            [
+              "Otros organismos",
+              "Contraloría, Fuerzas Armadas, Banco Central, gobiernos regionales"
+            ],
+            [
+              "Reforma",
+              "Cómo se puede modificar"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Según la Constitución, Chile es una **república democrática** y el Estado está al servicio de las personas, con respeto de sus derechos."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Son **chilenos** quienes nacen en el país (con algunas excepciones), los hijos de chilenos nacidos fuera y quienes reciben la nacionalidad. La **ciudadanía** se obtiene a los 18 años si no hay condena a pena aflictiva."
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Historia",
+      "subtituloIndice": "Una carta que se reforma",
+      "textoVoz": "La actual Constitución es de 1980.",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La Constitución vigente se aprobó en **1980**, durante la dictadura, en un plebiscito sin garantías. Ha sido reformada muchas veces, especialmente en **1989** y **2005**."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Año",
+            "Hecho"
+          ],
+          "filas": [
+            [
+              "1833",
+              "Constitución conservadora"
+            ],
+            [
+              "1925",
+              "Nueva Constitución, Iglesia separada del Estado"
+            ],
+            [
+              "1980",
+              "Constitución actual"
+            ],
+            [
+              "2022 y 2023",
+              "Dos propuestas nuevas rechazadas en plebiscito"
+            ]
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué una Constitución puede reformarse?",
+          "respuesta": "Porque la sociedad cambia; pero se exigen mayorías altas para que los cambios tengan amplio acuerdo."
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Derechos",
+      "subtituloIndice": "Garantías constitucionales",
+      "textoVoz": "El artículo 19 reúne muchos derechos.",
+      "bloques": [
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Derecho",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              "Vida e integridad",
+              "Nadie puede ser torturado"
+            ],
+            [
+              "Igualdad ante la ley",
+              "Mismas reglas para todos"
+            ],
+            [
+              "Educación",
+              "Poder estudiar"
+            ],
+            [
+              "Salud",
+              "Acceder a atención"
+            ],
+            [
+              "Libertad de expresión",
+              "Opinar sin censura previa"
+            ],
+            [
+              "Reunión y asociación",
+              "Juntarse pacíficamente y crear organizaciones"
+            ],
+            [
+              "Propiedad",
+              "Tener bienes protegidos por la ley"
+            ],
+            [
+              "Medioambiente libre de contaminación",
+              "Exigir un entorno sano"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los derechos tienen **límites**: no permiten dañar los derechos de otros."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · ¿Qué derecho?",
+          "enunciado": "Una fábrica contamina el río del pueblo.",
+          "pasos": [
+            "Afecta el entorno y la salud.",
+            "Se vulnera el derecho a vivir en un **medioambiente libre de contaminación**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Protección",
+      "subtituloIndice": "Recursos para defenderse",
+      "textoVoz": "Existen acciones judiciales.",
+      "bloques": [
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Acción",
+            "Para qué sirve"
+          ],
+          "filas": [
+            [
+              "Recurso de amparo",
+              "Proteger la libertad personal frente a detenciones ilegales"
+            ],
+            [
+              "Recurso de protección",
+              "Defender otros derechos cuando son amenazados o vulnerados"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Ambos se presentan ante las **Cortes de Apelaciones**; el amparo puede presentarlo cualquier persona a nombre del afectado."
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Creer que un derecho escrito se cumple solo. Se necesitan **instituciones** y personas que lo exijan y lo respeten."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Cuál recurso usarías si detienen a alguien sin motivo legal?",
+          "respuesta": "El recurso de amparo."
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Practica",
+      "subtituloIndice": "Ejercicios para aplicar",
+      "textoVoz": "Responde en tu cuaderno antes de mirar las respuestas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejercicios"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Responde con oraciones completas y justifica cuando se pida."
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "¿Por qué la Constitución es la ley más importante?",
+            "Nombra tres temas que contiene.",
+            "¿En qué año se aprobó la Constitución vigente y qué ha ocurrido desde entonces?",
+            "Diferencia amparo y protección.",
+            "¿Pueden las autoridades actuar contra la Constitución? Justifica."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Antes de revisar",
+          "parrafos": [
+            "Escribe primero tu respuesta completa. Después compárala y corrige con otro color."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Respuestas",
+      "subtituloIndice": "Revisión y síntesis",
+      "textoVoz": "Compara tus respuestas y repasa la síntesis.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Porque organiza el Estado, garantiza derechos y las demás normas deben respetarla.",
+            "Bases del Estado, derechos y deberes y poderes del Estado, entre otros.",
+            "En 1980; se ha reformado muchas veces.",
+            "El amparo cuida la libertad personal; la protección, otros derechos constitucionales.",
+            "No; también están sometidas a ella."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Concepto",
+            "Para recordar"
+          ],
+          "filas": [
+            [
+              "Constitución",
+              "Ley suprema"
+            ],
+            [
+              "Funciones",
+              "Organizar, limitar, garantizar"
+            ],
+            [
+              "Artículo 19",
+              "Derechos"
+            ],
+            [
+              "Protección",
+              "Amparo y recurso de protección"
+            ]
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia. Referencias de alcance: Mineduc, texto escolar de Historia para 6.º (SM). OA 16."
+        }
+      ]
+    }
+  ]
+}

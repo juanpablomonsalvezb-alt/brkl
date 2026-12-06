@@ -1,0 +1,422 @@
+{
+  "id": "his-6b-oa15",
+  "oaId": "his-6b-oa15",
+  "curso": "5.º Básico",
+  "asignatura": "Historia, Geografía y Ciencias Sociales",
+  "capituloEtiqueta": "Capítulo 10 · Organización democrática",
+  "fuenteMineduc": "Currículum Mineduc, Historia, Geografía y Ciencias Sociales 6.º Básico, OA 15. Referencia: texto del estudiante SM.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Para comenzar",
+      "subtituloIndice": "De qué trata y qué vas a lograr",
+      "textoVoz": "Veremos cómo funciona nuestra democracia.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "10",
+          "etiquetaUnidad": "Historia · OA 15",
+          "titulo": "La organización democrática de Chile"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "En democracia el poder viene del pueblo y se reparte para que nadie lo concentre."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Qué es votar.",
+            "Quién es el Presidente."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Explicar república democrática.",
+            "Distinguir los tres poderes.",
+            "Reconocer cargos de elección y formas de participar."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Chile se organiza como una **república democrática**: la soberanía reside en el pueblo, que la ejerce eligiendo autoridades y votando en plebiscitos."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 10.1 · Bases",
+            "pie": "Principios de la democracia.",
+            "nodos": [
+              {
+                "titulo": "Imperio de la ley",
+                "detalle": "Nadie está sobre las normas"
+              },
+              {
+                "titulo": "División de poderes",
+                "detalle": "Funciones separadas"
+              },
+              {
+                "titulo": "Elecciones",
+                "detalle": "Periódicas y libres"
+              },
+              {
+                "titulo": "Participación",
+                "detalle": "La ciudadanía opina y decide"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "En una república las autoridades se **renuevan** y deben responder por sus actos."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "República y democracia",
+      "subtituloIndice": "Dos palabras clave",
+      "textoVoz": "Cada palabra aporta una idea.",
+      "bloques": [
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Concepto",
+            "Significado"
+          ],
+          "filas": [
+            [
+              "Democracia",
+              "El poder pertenece al pueblo, con respeto de los derechos y de las minorías"
+            ],
+            [
+              "República",
+              "Forma de gobierno con autoridades elegidas, por plazos limitados y sometidas a la ley"
+            ],
+            [
+              "Estado",
+              "Territorio, población y gobierno organizados"
+            ],
+            [
+              "Gobierno",
+              "Quienes dirigen el país durante un período"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · ¿Es democrático?",
+          "enunciado": "Un gobernante suspende las elecciones y cambia las leyes solo.",
+          "pasos": [
+            "Se rompe la periodicidad.",
+            "Concentra poder.",
+            "**No** cumple las bases democráticas."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Basta con que la mayoría decida para que haya democracia?",
+          "respuesta": "No. También deben respetarse los derechos de todos, incluida la minoría."
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Tres poderes",
+      "subtituloIndice": "Quién hace qué",
+      "textoVoz": "El Estado reparte sus funciones.",
+      "bloques": [
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Poder",
+            "Función",
+            "Órganos"
+          ],
+          "filas": [
+            [
+              "Ejecutivo",
+              "Gobernar y administrar",
+              "Presidente, ministerios, delegaciones"
+            ],
+            [
+              "Legislativo",
+              "Hacer leyes y fiscalizar",
+              "Congreso: Cámara de Diputadas y Diputados y Senado"
+            ],
+            [
+              "Judicial",
+              "Juzgar y resolver conflictos",
+              "Corte Suprema, cortes de apelaciones y tribunales"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Cada poder tiene **límites** y controla en parte a los otros. Además hay organismos autónomos, como la Contraloría, el Banco Central y el Tribunal Constitucional."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 10.2 · De la idea a la ley",
+            "pie": "Camino simplificado.",
+            "pasos": [
+              {
+                "etiqueta": "Proyecto",
+                "expresion": "Presidente o parlamentarios",
+                "detalle": "propuesta"
+              },
+              {
+                "etiqueta": "Congreso",
+                "expresion": "debate y voto",
+                "detalle": "ambas cámaras"
+              },
+              {
+                "etiqueta": "Promulgación",
+                "expresion": "Presidente",
+                "detalle": "se publica la ley"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · ¿Qué poder?",
+          "enunciado": "Un tribunal decide si una persona cometió un delito.",
+          "pasos": [
+            "Está juzgando.",
+            "Es función del **poder judicial**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Representación",
+      "subtituloIndice": "Autoridades elegidas",
+      "textoVoz": "Elegimos a quienes nos representan.",
+      "bloques": [
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Cargo",
+            "Duración",
+            "Observación"
+          ],
+          "filas": [
+            [
+              "Presidente o Presidenta",
+              "4 años",
+              "Sin reelección inmediata"
+            ],
+            [
+              "Senadoras y senadores",
+              "8 años",
+              "Se renuevan por mitades cada 4"
+            ],
+            [
+              "Diputadas y diputados",
+              "4 años",
+              "Pueden reelegirse con límite"
+            ],
+            [
+              "Gobernadores y consejeros regionales",
+              "4 años",
+              "Nivel regional"
+            ],
+            [
+              "Alcaldes y concejales",
+              "4 años",
+              "Nivel comunal"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El **sufragio** en Chile es universal, secreto e igualitario. Votan chilenas y chilenos desde los **18 años**; también extranjeros con cierto tiempo de residencia."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El **SERVEL** (Servicio Electoral) organiza las elecciones y lleva el registro."
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Requisitos de una elección democrática",
+          "parrafos": [
+            "Libre, informada, competitiva, periódica, con voto secreto y respeto de los resultados."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Participación",
+      "subtituloIndice": "Más que votar",
+      "textoVoz": "Hay muchas formas de participar.",
+      "bloques": [
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Forma",
+            "Ejemplos"
+          ],
+          "filas": [
+            [
+              "Política",
+              "Votar, militar en un partido, ser candidato"
+            ],
+            [
+              "Civil",
+              "Firmar peticiones, marchar pacíficamente, opinar en consultas"
+            ],
+            [
+              "Comunitaria",
+              "Juntas de vecinos, clubes, voluntariado"
+            ],
+            [
+              "Escolar",
+              "Directiva de curso y centro de alumnos"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los **pueblos originarios** participan como toda la ciudadanía y además tienen comunidades y organizaciones propias, y consulta indígena según el Convenio 169 de la OIT."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Participar en el barrio",
+          "enunciado": "La plaza está en mal estado.",
+          "pasos": [
+            "Informarse y conversar con vecinos.",
+            "Presentar el caso a la junta de vecinos o al municipio.",
+            "Eso es **participación comunitaria**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Actitudes",
+      "subtituloIndice": "Cuidar la democracia",
+      "textoVoz": "La democracia puede fortalecerse o debilitarse.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Actitudes democráticas"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Escuchar y dialogar.",
+            "Respetar las diferencias.",
+            "Informarse en fuentes confiables.",
+            "Resolver conflictos sin violencia.",
+            "Cumplir las normas y pedir cambios por vías legítimas."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Riesgos"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La corrupción, la desinformación, la violencia y la indiferencia debilitan la confianza en las instituciones."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Cómo puede una persona de tu edad fortalecer la democracia?",
+          "respuesta": "Participando en su curso, respetando turnos y opiniones, e informándose antes de decidir."
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Practica",
+      "subtituloIndice": "Ejercicios para aplicar",
+      "textoVoz": "Responde en tu cuaderno antes de mirar las respuestas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejercicios"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Responde con oraciones completas y justifica cuando se pida."
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Nombra los tres poderes y una función de cada uno.",
+            "¿Por qué las elecciones deben ser periódicas?",
+            "¿Cuánto duran en su cargo el Presidente y los senadores?",
+            "Clasifica: ser parte de una junta de vecinos y votar por un diputado.",
+            "Explica por qué la división de poderes protege a las personas."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Antes de revisar",
+          "parrafos": [
+            "Escribe primero tu respuesta completa. Después compárala y corrige con otro color."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Respuestas",
+      "subtituloIndice": "Revisión y síntesis",
+      "textoVoz": "Compara tus respuestas y repasa la síntesis.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Ejecutivo gobierna; Legislativo hace leyes; Judicial juzga.",
+            "Para renovar autoridades y evitar que alguien concentre o perpetúe el poder.",
+            "Cuatro y ocho años.",
+            "Participación comunitaria y participación política.",
+            "Porque cada poder limita a los otros y se evitan abusos."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Concepto",
+            "Para recordar"
+          ],
+          "filas": [
+            [
+              "República democrática",
+              "Poder del pueblo, autoridades elegidas"
+            ],
+            [
+              "Tres poderes",
+              "Ejecutivo, Legislativo, Judicial"
+            ],
+            [
+              "SERVEL",
+              "Organiza elecciones"
+            ],
+            [
+              "Participación",
+              "Política, civil, comunitaria"
+            ]
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia. Referencias de alcance: Mineduc, texto escolar de Historia para 6.º (SM). OA 15."
+        }
+      ]
+    }
+  ]
+}
