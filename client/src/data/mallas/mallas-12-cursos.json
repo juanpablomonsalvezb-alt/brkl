@@ -1512,12 +1512,13 @@
         },
         {
           "oaCodigo": "OA 10",
+          "oaId": "cie-5b-oa10",
           "semestre": "S2",
           "unidad": "Módulo 4",
           "semanas": "Sem. 24–27",
           "titulo": "Electricidad, circuitos eléctricos simples, conductores y aislantes",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         }
       ]
     },

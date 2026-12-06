@@ -112,6 +112,12 @@ const CLAVES_DETALLADAS: Record<string, ClaveEjercicioServidor> = {
   "cie-5b-oa7-c1": { correcta: "b", explicacion: "No sirven contra virus." },
   "cie-5b-oa7-c2": { correcta: "a", explicacion: "Es una micosis." },
   "cie-5b-oa7-c3": { correcta: "c", explicacion: "Evita ingerir patógenos." },
+  "cie-5b-oa10-d1": { correcta: "b", explicacion: "La pila es el generador." },
+  "cie-5b-oa10-p1": { correcta: "a", explicacion: "La corriente necesita un camino completo." },
+  "cie-5b-oa10-p2": { correcta: "c", explicacion: "El plástico no deja pasar la corriente con facilidad." },
+  "cie-5b-oa10-c1": { correcta: "b", explicacion: "Hay un solo camino." },
+  "cie-5b-oa10-c2": { correcta: "a", explicacion: "Cada una funciona por separado." },
+  "cie-5b-oa10-c3": { correcta: "c", explicacion: "Controla el paso de la corriente." },
 
   // Inglés OA 1
   "ing1-d1": { correcta: "a", explicacion: "Para caminar en inglés siempre se usa la expresión fija «on foot»." },
