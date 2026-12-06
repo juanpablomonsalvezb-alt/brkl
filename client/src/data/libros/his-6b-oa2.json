@@ -1,0 +1,427 @@
+{
+  "id": "his-6b-oa2",
+  "oaId": "his-6b-oa2",
+  "curso": "6.º Básico",
+  "asignatura": "Historia, Geografía y Ciencias Sociales",
+  "capituloEtiqueta": "Capítulo 2 · Independencia de Chile",
+  "fuenteMineduc": "Currículum Mineduc, Historia, Geografía y Ciencias Sociales 6.º Básico, OA 2. Referencia: texto del estudiante SM.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Para comenzar",
+      "subtituloIndice": "De qué trata y qué vas a lograr",
+      "textoVoz": "Recorreremos las etapas de la independencia de Chile.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "2",
+          "etiquetaUnidad": "Historia · OA 2",
+          "titulo": "El proceso de independencia de Chile"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Entre 1810 y 1823 Chile pasó de colonia a país independiente, con avances, derrotas y bandos enfrentados."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Las causas de las independencias americanas.",
+            "La prisión de Fernando VII."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Ordenar las tres etapas del proceso.",
+            "Identificar actores y bandos.",
+            "Explicar el papel de distintos grupos."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La independencia chilena duró alrededor de trece años. La historiografía tradicional la divide en tres etapas que ayudan a ordenar los hechos."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 2.1 · Tres etapas",
+            "pie": "Cada una termina con un hecho decisivo.",
+            "pasos": [
+              {
+                "etiqueta": "Patria Vieja",
+                "expresion": "1810 a 1814",
+                "detalle": "primeros gobiernos propios"
+              },
+              {
+                "etiqueta": "Reconquista",
+                "expresion": "1814 a 1817",
+                "detalle": "vuelve el control realista"
+              },
+              {
+                "etiqueta": "Patria Nueva",
+                "expresion": "1817 a 1823",
+                "detalle": "independencia consolidada"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "El proceso tuvo **avances y retrocesos** y enfrentó a patriotas y realistas, muchos de ellos nacidos en América."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "La Primera Junta",
+      "subtituloIndice": "Septiembre de 1810",
+      "textoVoz": "El cabildo abierto formó la Primera Junta.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Un gobierno provisorio"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En 1810 gobernaba Chile **Francisco García Carrasco**, resistido por su actuar autoritario. Presionado, dejó el cargo y asumió **Mateo de Toro y Zambrano**."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El **18 de septiembre de 1810** un cabildo abierto de vecinos de Santiago dio origen a la **Primera Junta Nacional de Gobierno**. Se declaró leal a Fernando VII, pero comenzó a decidir en Chile."
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Abrió el comercio a otras naciones (1811).",
+            "Organizó fuerzas militares.",
+            "Convocó a elegir un **Congreso Nacional**, reunido el 4 de julio de 1811."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Tendencia en el Congreso",
+            "Qué buscaba"
+          ],
+          "filas": [
+            [
+              "Realistas",
+              "Mantener el orden y la lealtad a la Corona"
+            ],
+            [
+              "Moderados",
+              "Reformas sin romper con España; eran mayoría"
+            ],
+            [
+              "Exaltados",
+              "Cambios rápidos y separación definitiva"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El Congreso aprobó la **libertad de vientres**: los hijos de personas esclavizadas nacidos desde entonces serían libres."
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Patria Vieja",
+      "subtituloIndice": "Carrera y las primeras medidas",
+      "textoVoz": "José Miguel Carrera impulsó cambios más decididos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "El gobierno de José Miguel Carrera"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En 1811, los hermanos Carrera intervinieron con apoyo militar y **José Miguel Carrera** quedó al mando. Su gobierno dio pasos hacia la autonomía."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Medida",
+            "Importancia"
+          ],
+          "filas": [
+            [
+              "Primera imprenta y La Aurora de Chile (1812), dirigida por Camilo Henríquez",
+              "Difundir ideas patriotas"
+            ],
+            [
+              "Primera bandera y escudo",
+              "Crear una identidad propia"
+            ],
+            [
+              "Reglamento Constitucional Provisorio (1812)",
+              "Gobernar con normas propias e ideas ilustradas"
+            ],
+            [
+              "Instituto Nacional y Biblioteca Nacional (1813)",
+              "Educar a los ciudadanos"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El virrey del Perú envió tropas para restaurar el control. Además, los patriotas estaban divididos entre partidarios de Carrera y de **Bernardo O'Higgins**. En la **batalla de Rancagua** (octubre de 1814) vencieron los realistas."
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Pensar que la guerra fue de chilenos contra extranjeros. En ambos bandos combatieron **muchos nacidos en Chile**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Reconquista",
+      "subtituloIndice": "Represión y resistencia",
+      "textoVoz": "Tras Rancagua volvió el dominio español.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Los realistas gobiernan"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Desde 1814, los gobernadores españoles persiguieron a los patriotas: prisiones, destierro a la isla Juan Fernández y confiscación de bienes. También anularon reformas. Ese trato hizo que más personas apoyaran la independencia."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Dos frentes"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Frente",
+            "Acciones",
+            "Protagonistas"
+          ],
+          "filas": [
+            [
+              "Externo, en Mendoza",
+              "Formar el Ejército de los Andes y planear el cruce",
+              "José de San Martín y Bernardo O'Higgins"
+            ],
+            [
+              "Interno, en Chile",
+              "Guerrillas, espionaje y mensajes clandestinos",
+              "Manuel Rodríguez y muchas redes locales"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Las mujeres participaron de diversas formas: **Javiera Carrera**, **Paula Jaraquemada** y otras ayudaron con dinero, refugio e información, y algunas sufrieron castigos."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Causa y efecto",
+          "enunciado": "¿Por qué la represión terminó favoreciendo a los patriotas?",
+          "pasos": [
+            "La represión afectó incluso a personas moderadas.",
+            "El enojo creció contra las autoridades.",
+            "Más gente **se sumó** a la causa patriota."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Patria Nueva",
+      "subtituloIndice": "De Chacabuco a Maipú",
+      "textoVoz": "El Ejército de los Andes abrió la etapa final.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Victorias decisivas"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En 1817 el **Ejército de los Andes** cruzó la cordillera y venció en la **batalla de Chacabuco**. O'Higgins fue nombrado **Director Supremo**."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Fecha",
+            "Hecho"
+          ],
+          "filas": [
+            [
+              "12 de febrero de 1817",
+              "Chacabuco"
+            ],
+            [
+              "12 de febrero de 1818",
+              "Proclamación de la independencia"
+            ],
+            [
+              "5 de abril de 1818",
+              "Batalla de Maipú, victoria que aseguró la zona central"
+            ],
+            [
+              "1820",
+              "Parte la Expedición Libertadora del Perú"
+            ],
+            [
+              "1826",
+              "Chiloé se incorpora a Chile"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "O'Higgins fundó la Escuela Militar, suprimió los títulos de nobleza e impulsó una escuadra. Su estilo autoritario y una constitución que le permitía prolongar el mando generaron rechazo. En **1823 abdicó**."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué abdicar pudo evitar un daño mayor?",
+          "respuesta": "Porque la oposición, liderada desde Concepción por Ramón Freire, amenazaba con un enfrentamiento interno."
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Actores",
+      "subtituloIndice": "Bandos y miradas",
+      "textoVoz": "Muchos actores vivieron la guerra de formas distintas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "No todos pensaban igual"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 2.2 · Actores",
+            "pie": "Sus intereses no siempre coincidían.",
+            "nodos": [
+              {
+                "titulo": "Elite criolla",
+                "detalle": "Dirigió gobiernos y ejércitos"
+              },
+              {
+                "titulo": "Sectores populares",
+                "detalle": "Soldados, a veces reclutados a la fuerza"
+              },
+              {
+                "titulo": "Pueblo mapuche",
+                "detalle": "Distintas comunidades apoyaron bandos distintos o se mantuvieron al margen"
+              },
+              {
+                "titulo": "Mujeres",
+                "detalle": "Redes de apoyo e información"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Para comprender la independencia hay que mirar sus intereses. Algunos buscaban mantener el comercio o las tierras, otros ascender, y otros solo sobrevivir a la guerra."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Punto de vista",
+          "enunciado": "Una familia campesina pierde sus animales ante ambos ejércitos. ¿Cómo podría ver la guerra?",
+          "pasos": [
+            "La guerra le trae pérdidas, gane quien gane.",
+            "Puede desear paz más que un bando.",
+            "Su mirada muestra que el proceso **no fue igual para todos**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Practica",
+      "subtituloIndice": "Ejercicios para aplicar",
+      "textoVoz": "Responde en tu cuaderno antes de mirar las respuestas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejercicios"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Responde con oraciones completas y justifica cuando se pida."
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Ordena: Maipú, Primera Junta, Rancagua, Chacabuco.",
+            "¿Qué diferencia a moderados y exaltados?",
+            "Nombra dos medidas del gobierno de Carrera y su sentido.",
+            "Explica el rol del frente interno durante la Reconquista.",
+            "Da una razón de la abdicación de O'Higgins."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Antes de revisar",
+          "parrafos": [
+            "Escribe primero tu respuesta completa. Después compárala y corrige con otro color."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Respuestas",
+      "subtituloIndice": "Revisión y síntesis",
+      "textoVoz": "Compara tus respuestas y repasa la síntesis.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Primera Junta (1810), Rancagua (1814), Chacabuco (1817), Maipú (1818).",
+            "Los moderados querían reformas sin romper con la Corona; los exaltados, cambios rápidos y separación.",
+            "Por ejemplo, La Aurora de Chile para difundir ideas y el Instituto Nacional para educar.",
+            "Hostigó a los realistas y entregó información, lo que dispersó sus fuerzas antes del cruce del Ejército de los Andes.",
+            "El rechazo a su gobierno autoritario y a su permanencia en el poder, con rebelión en las provincias."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Concepto",
+            "Para recordar"
+          ],
+          "filas": [
+            [
+              "Patria Vieja",
+              "1810 a 1814: Junta, Congreso, Carrera"
+            ],
+            [
+              "Reconquista",
+              "1814 a 1817: represión y resistencia"
+            ],
+            [
+              "Patria Nueva",
+              "1817 a 1823: independencia y O'Higgins"
+            ],
+            [
+              "Bandos",
+              "Patriotas y realistas"
+            ]
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia. Referencias de alcance: Mineduc, texto escolar de Historia para 6.º (SM). OA 2."
+        }
+      ]
+    }
+  ]
+}

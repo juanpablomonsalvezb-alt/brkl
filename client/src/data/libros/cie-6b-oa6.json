@@ -1,0 +1,540 @@
+{
+  "id": "cie-6b-oa6",
+  "oaId": "cie-6b-oa6",
+  "curso": "6.º Básico",
+  "asignatura": "Ciencias Naturales",
+  "capituloEtiqueta": "Capítulo 4 · Actividad física e higiene en la pubertad",
+  "fuenteMineduc": "Currículum Mineduc, Ciencias Naturales 6.º Básico, OA 6. Referencias: Texto del estudiante y Casa del Saber Santillana.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Cuidar el cuerpo",
+      "subtituloIndice": "De qué trata y qué necesitas",
+      "textoVoz": "Vas a reconocer qué ganas al moverte y al asearte, en especial durante la pubertad.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "4",
+          "etiquetaUnidad": "Ciencias de la vida · OA 6",
+          "titulo": "Actividad física e higiene en la pubertad"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Moverse cada día y mantener el aseo son decisiones pequeñas que protegen la salud."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Conocer cambios de la pubertad.",
+            "Saber que existen microorganismos.",
+            "Reconocer algunas rutinas diarias."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Explicar beneficios de la actividad física regular.",
+            "Relacionar higiene con prevención de enfermedades.",
+            "Armar un plan semanal realista."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La **actividad física** es todo movimiento del cuerpo que gasta energía: caminar, jugar, bailar, ayudar en casa. El **ejercicio** es actividad planificada para mejorar la condición física."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Nivel",
+            "Cómo se reconoce",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              "Sedentario",
+              "casi todo el día sentado",
+              "horas seguidas de pantalla"
+            ],
+            [
+              "Moderado",
+              "respiras más rápido y puedes hablar",
+              "caminar rápido"
+            ],
+            [
+              "Vigoroso",
+              "cuesta hablar seguido",
+              "correr o saltar cuerda"
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Referencia",
+          "parrafos": [
+            "Para niñas y niños se recomienda en promedio **60 minutos o más cada día** de actividad moderada a vigorosa."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Beneficios",
+      "subtituloIndice": "Qué mejora al moverse",
+      "textoVoz": "La actividad regular fortalece el cuerpo y ayuda al ánimo.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "En el cuerpo y en la mente"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 4.1 · Beneficios",
+            "pie": "Aparecen con constancia, no en un solo día.",
+            "nodos": [
+              {
+                "titulo": "Corazón y pulmones",
+                "detalle": "trabajan mejor"
+              },
+              {
+                "titulo": "Huesos y músculos",
+                "detalle": "se fortalecen"
+              },
+              {
+                "titulo": "Ánimo",
+                "detalle": "menos estrés, más autoestima"
+              },
+              {
+                "titulo": "Salud",
+                "detalle": "menor riesgo de obesidad"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Mejora el sueño y la concentración.",
+            "Desarrolla coordinación y equilibrio.",
+            "Favorece el trabajo en equipo y las amistades.",
+            "Reduce el riesgo de enfermedades como diabetes tipo 2 e hipertensión."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Durante la pubertad los huesos y músculos crecen rápido, por eso es una buena época para fortalecerlos."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Relacionar",
+          "enunciado": "¿Por qué late más rápido el corazón al correr?",
+          "pasos": [
+            "Los músculos necesitan más energía.",
+            "La sangre debe llevarles más oxígeno y nutrientes."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Tipos",
+      "subtituloIndice": "Resistencia, fuerza, velocidad y flexibilidad",
+      "textoVoz": "Una rutina completa combina distintos tipos de ejercicio.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cuatro capacidades"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Tipo",
+            "Qué desarrolla",
+            "Ejemplos"
+          ],
+          "filas": [
+            [
+              "Resistencia",
+              "corazón y pulmones",
+              "nadar, andar en bicicleta"
+            ],
+            [
+              "Fuerza",
+              "músculos y postura",
+              "sentadillas, trepar"
+            ],
+            [
+              "Velocidad",
+              "movimientos rápidos",
+              "carreras cortas"
+            ],
+            [
+              "Flexibilidad",
+              "amplitud de movimiento",
+              "estiramientos, yoga"
+            ]
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 4.2 · Una sesión segura",
+            "pie": "Cuida cada etapa.",
+            "pasos": [
+              {
+                "etiqueta": "Antes",
+                "expresion": "calentar",
+                "detalle": "5 a 10 minutos"
+              },
+              {
+                "etiqueta": "Durante",
+                "expresion": "actividad",
+                "detalle": "con agua a mano"
+              },
+              {
+                "etiqueta": "Después",
+                "expresion": "calma",
+                "detalle": "bajar el ritmo"
+              },
+              {
+                "etiqueta": "Final",
+                "expresion": "estirar",
+                "detalle": "sin rebotes"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Elegir",
+          "enunciado": "Quiero aguantar más al jugar fútbol.",
+          "pasos": [
+            "Necesito resistencia.",
+            "Puedo trotar o andar en bicicleta de forma progresiva."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Seguridad",
+          "parrafos": [
+            "El dolor intenso, el mareo o la falta de aire fuera de lo normal son señales para **detenerse** y avisar a un adulto."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Medir",
+      "subtituloIndice": "El pulso como evidencia",
+      "textoVoz": "El pulso muestra cómo responde el corazón al esfuerzo.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Contar latidos"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Con dos dedos en la muñeca, cuenta los latidos durante 15 segundos y multiplica por 4. Obtienes latidos por minuto."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Momento",
+            "Latidos en 15 s",
+            "Latidos por minuto"
+          ],
+          "filas": [
+            [
+              "Reposo",
+              "20",
+              "80"
+            ],
+            [
+              "Al terminar de saltar",
+              "34",
+              "136"
+            ],
+            [
+              "3 minutos después",
+              "24",
+              "96"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Calcular",
+          "enunciado": "En 15 segundos se cuentan 27 latidos.",
+          "pasos": [
+            "Un minuto tiene cuatro tramos de 15 segundos.",
+            "27 · 4 = **108** latidos por minuto."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Interpretar",
+          "enunciado": "¿Qué muestra la tabla?",
+          "pasos": [
+            "El pulso sube de 80 a 136, es decir, 56 más.",
+            "Luego baja a 96: el cuerpo se **recupera**."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Para comparar el pulso de dos actividades, ¿qué debes mantener igual?",
+          "respuesta": "La duración, la persona, el tiempo de conteo y el descanso previo."
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Higiene",
+      "subtituloIndice": "Por qué importa en la pubertad",
+      "textoVoz": "En la pubertad aumentan el sudor y la grasa de la piel.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Microorganismos, sudor y olor"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En la pubertad se activan más glándulas **sudoríparas** y **sebáceas**. El sudor casi no huele; el mal olor aparece cuando **bacterias** de la piel lo descomponen. El exceso de grasa puede tapar poros y favorecer el **acné**."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Parte",
+            "Hábito",
+            "Para qué"
+          ],
+          "filas": [
+            [
+              "Piel",
+              "ducha frecuente y secado completo",
+              "quitar sudor y suciedad"
+            ],
+            [
+              "Axilas",
+              "lavar; usar desodorante si hace falta",
+              "controlar el olor"
+            ],
+            [
+              "Cara",
+              "lavado suave, sin apretar granos",
+              "evitar infecciones"
+            ],
+            [
+              "Pies",
+              "secar entre dedos y cambiar calcetines",
+              "prevenir hongos"
+            ],
+            [
+              "Genitales",
+              "aseo diario con agua y ropa limpia",
+              "prevenir irritación"
+            ],
+            [
+              "Cabello",
+              "lavado regular",
+              "quitar grasa"
+            ]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Cubrir el sudor con perfume sin lavarse. El perfume **no elimina** las bacterias."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Rutinas",
+      "subtituloIndice": "Manos, dientes y menstruación",
+      "textoVoz": "Algunos hábitos previenen enfermedades de manera directa.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Lavado de manos"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 4.3 · Lavarse las manos",
+            "pie": "Al menos 20 segundos frotando.",
+            "pasos": [
+              {
+                "etiqueta": "Paso 1",
+                "expresion": "mojar",
+                "detalle": "con agua"
+              },
+              {
+                "etiqueta": "Paso 2",
+                "expresion": "jabón",
+                "detalle": "en toda la mano"
+              },
+              {
+                "etiqueta": "Paso 3",
+                "expresion": "frotar",
+                "detalle": "dorso, dedos y uñas"
+              },
+              {
+                "etiqueta": "Paso 4",
+                "expresion": "enjuagar",
+                "detalle": "arrastrar"
+              },
+              {
+                "etiqueta": "Paso 5",
+                "expresion": "secar",
+                "detalle": "toalla limpia"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Lávate antes de comer o cocinar, después de ir al baño y al volver de la calle."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Dientes y ciclo menstrual"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Cepilla los dientes después de las comidas y antes de dormir, al menos 2 minutos, con pasta con flúor.",
+            "Visita al dentista aunque no sientas dolor.",
+            "Durante la menstruación, cambia toallas o tampones con regularidad y lávate las manos antes y después.",
+            "No compartas cepillo de dientes, toalla ni desodorante."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Causa y efecto",
+          "enunciado": "¿Qué puede pasar si no se cepillan los dientes?",
+          "pasos": [
+            "Las bacterias usan restos de azúcar.",
+            "Producen ácidos que dañan el esmalte: aparecen **caries**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Plan",
+      "subtituloIndice": "Organizar una semana saludable",
+      "textoVoz": "Un plan realista combina movimiento, descanso y aseo.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Un ejemplo de planificación"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Día",
+            "Actividad",
+            "Minutos"
+          ],
+          "filas": [
+            [
+              "Lunes",
+              "caminar y jugar",
+              "60"
+            ],
+            [
+              "Martes",
+              "bicicleta",
+              "60"
+            ],
+            [
+              "Miércoles",
+              "baile y estiramientos",
+              "60"
+            ],
+            [
+              "Jueves",
+              "fútbol",
+              "70"
+            ],
+            [
+              "Viernes",
+              "paseo rápido",
+              "50"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Promedio",
+          "enunciado": "¿Cuál es el promedio diario de estos cinco días?",
+          "pasos": [
+            "Suma: 60 + 60 + 60 + 70 + 50 = 300.",
+            "300 : 5 = **60** minutos."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Complementos",
+          "parrafos": [
+            "Dormir lo suficiente, tomar agua y comer frutas y verduras refuerzan los beneficios."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 7 · Reducir sedentarismo",
+          "enunciado": "Alguien pasa 4 horas sentado frente a pantallas.",
+          "pasos": [
+            "Hacer pausas activas.",
+            "Cambiar parte de ese tiempo por juego o caminata."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Practica",
+      "subtituloIndice": "Ejercicios con respuestas",
+      "textoVoz": "Resuelve cada caso y revisa tu respuesta.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ponte a prueba"
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Nombra dos beneficios físicos y uno emocional del ejercicio.",
+          "respuesta": "Físicos: corazón más eficiente y huesos fuertes. Emocional: menos estrés o mejor autoestima."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "En 15 segundos cuentas 31 latidos. ¿Cuál es tu pulso por minuto?",
+          "respuesta": "31 · 4 = 124 latidos por minuto."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué huele mal la ropa sudada guardada?",
+          "respuesta": "Porque las bacterias descomponen el sudor."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Qué tipo de ejercicio mejora la amplitud de movimientos?",
+          "respuesta": "El de flexibilidad."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Una semana sumas 280 minutos en 7 días. ¿Cumples 60 diarios en promedio?",
+          "respuesta": "No: 280 : 7 = 40 minutos."
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia para el OA 6. Referencias de alcance: Mineduc, libro escolar de Ciencias Naturales de 6.º año; Santillana, Casa del Saber Ciencias Naturales 6.º, Tomo I."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,377 @@
+{
+  "id": "his-6b-oa8",
+  "oaId": "his-6b-oa8",
+  "curso": "6.º Básico",
+  "asignatura": "Historia, Geografía y Ciencias Sociales",
+  "capituloEtiqueta": "Capítulo 6 · Quiebre y recuperación de la democracia",
+  "fuenteMineduc": "Currículum Mineduc, Historia, Geografía y Ciencias Sociales 6.º Básico, OA 8. Referencia: texto del estudiante SM.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Para comenzar",
+      "subtituloIndice": "De qué trata y qué vas a lograr",
+      "textoVoz": "Estudiaremos cómo se rompió la democracia y cómo volvió.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "6",
+          "etiquetaUnidad": "Historia · OA 8",
+          "titulo": "Quiebre de la democracia, dictadura y retorno"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Un período reciente sobre el que hay distintas visiones. Estudiarlo exige hechos, fuentes y respeto por los derechos humanos."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "La democratización del siglo XX.",
+            "Qué son los derechos humanos."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Describir el contexto del golpe.",
+            "Comparar visiones usando argumentos.",
+            "Explicar la dictadura y la transición."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Este tema sigue vivo en muchas familias. Una buena forma de estudiarlo es separar **hechos comprobados** de **interpretaciones**, y escuchar con respeto."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 6.1 · Etapas",
+            "pie": "Una secuencia para ordenar.",
+            "nodos": [
+              {
+                "titulo": "Polarización",
+                "detalle": "1960 a 1973"
+              },
+              {
+                "titulo": "Dictadura",
+                "detalle": "1973 a 1990"
+              },
+              {
+                "titulo": "Transición",
+                "detalle": "Desde 1990"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "Pueden existir distintas interpretaciones sobre las causas, pero las **violaciones a los derechos humanos** están documentadas y nada las justifica."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Polarización",
+      "subtituloIndice": "Chile antes de 1973",
+      "textoVoz": "La sociedad se dividió en posiciones opuestas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Proyectos de cambio"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En los años 1960 persistía la desigualdad y creció la participación. El gobierno de **Eduardo Frei Montalva** (1964 a 1970), democratacristiano, impulsó la reforma agraria y la chilenización del cobre. En 1970 fue elegido **Salvador Allende**, de la **Unidad Popular**, con un proyecto socialista por vía democrática."
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "**1971**: nacionalización del cobre, aprobada por unanimidad en el Congreso.",
+            "**1972 y 1973**: inflación muy alta, desabastecimiento, colas y paros.",
+            "Conflictos entre gobierno y oposición, ocupaciones de terrenos y fábricas, violencia política.",
+            "Elección parlamentaria de marzo de 1973 sin mayoría clara para romper el empate."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La **polarización** es la división en posiciones extremas, donde cuesta dialogar y llegar a acuerdos. En la Guerra Fría, además, potencias extranjeras tuvieron influencia, incluyendo intervención de Estados Unidos contra el gobierno."
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "El golpe",
+      "subtituloIndice": "11 de septiembre de 1973",
+      "textoVoz": "Las Fuerzas Armadas derrocaron al gobierno.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "El quiebre"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La mañana del **11 de septiembre de 1973**, militares y Carabineros derribaron al gobierno. La Moneda fue bombardeada y Allende murió allí. Asumió una **Junta Militar**, que pronto encabezó **Augusto Pinochet**."
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Cierre del Congreso Nacional.",
+            "Prohibición o suspensión de partidos políticos.",
+            "Censura de la prensa, toque de queda y estado de sitio.",
+            "Persecución de quienes apoyaban al gobierno depuesto."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Importante",
+          "parrafos": [
+            "Llamamos **golpe de Estado** a apoderarse del gobierno usando la fuerza y saltándose la Constitución."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Visiones",
+      "subtituloIndice": "Comparar interpretaciones",
+      "textoVoz": "Distintas personas explican el golpe de formas diferentes.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Dos miradas frecuentes"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Visión",
+            "Argumento que suele usar"
+          ],
+          "filas": [
+            [
+              "Justificadora",
+              "La crisis económica, la violencia y el conflicto entre poderes habrían hecho necesaria la intervención"
+            ],
+            [
+              "Crítica",
+              "Las crisis deben resolverse por vías democráticas; el golpe destruyó la democracia y permitió graves abusos"
+            ],
+            [
+              "Explicación multicausal",
+              "Hubo responsabilidades de varios actores en la polarización, lo que no vuelve legítimas las violaciones a los derechos"
+            ]
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Cómo comparar"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Identifica quién habla y cuándo.",
+            "Separa hechos de opiniones.",
+            "Busca qué deja fuera cada relato.",
+            "Formula tu postura con evidencia."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Hecho u opinión",
+          "enunciado": "Clasifica: «En 1973 hubo desabastecimiento» y «El golpe fue la única salida».",
+          "pasos": [
+            "La primera se puede comprobar con fuentes: es un **hecho**.",
+            "La segunda evalúa: es una **opinión** discutible."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Dictadura",
+      "subtituloIndice": "Cambios y derechos humanos",
+      "textoVoz": "El régimen cambió la economía y violó derechos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Transformaciones"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Área",
+            "Cambios"
+          ],
+          "filas": [
+            [
+              "Economía",
+              "Mercado libre, privatización de empresas estatales, apertura al comercio"
+            ],
+            [
+              "Previsión y salud",
+              "Creación de AFP e ISAPRES"
+            ],
+            [
+              "Institucional",
+              "Constitución de 1980, aprobada en un plebiscito sin garantías"
+            ],
+            [
+              "Administración",
+              "División del país en regiones"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Sus partidarios destacan la modernización y el crecimiento. Sus críticos señalan crisis como la de 1982, pobreza, desigualdad y falta de libertad."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Violaciones a los derechos humanos"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Organismos del Estado, como la **DINA** y la CNI, realizaron detenciones arbitrarias, **torturas, ejecuciones, desapariciones** y exilios. Organizaciones como la **Vicaría de la Solidaridad**, ligada a la Iglesia, y las agrupaciones de familiares defendieron a las víctimas."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Informes del Estado en democracia, como el **Rettig** (1991) y el **Valech** (2004), documentaron miles de víctimas."
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Retorno",
+      "subtituloIndice": "El plebiscito y la transición",
+      "textoVoz": "Chile recuperó la democracia votando.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Camino de salida"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Desde **1983** hubo jornadas de protesta nacional, en un contexto de crisis económica. La oposición se fue uniendo y se inscribió en los registros electorales."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 6.2 · Recuperación",
+            "pie": "Tres pasos decisivos.",
+            "pasos": [
+              {
+                "etiqueta": "1988",
+                "expresion": "plebiscito",
+                "detalle": "gana el No"
+              },
+              {
+                "etiqueta": "1989",
+                "expresion": "elecciones",
+                "detalle": "triunfa Patricio Aylwin"
+              },
+              {
+                "etiqueta": "1990",
+                "expresion": "asume",
+                "detalle": "vuelve el gobierno civil"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En el plebiscito del **5 de octubre de 1988** se preguntó si Pinochet seguía ocho años más. Ganó el **No** con cerca de 56%. En 1989 se pactaron reformas a la Constitución."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La **transición** estuvo marcada por acuerdos, tensión entre civiles y militares, continuidad del modelo económico y búsqueda de verdad y justicia."
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Practica",
+      "subtituloIndice": "Ejercicios para aplicar",
+      "textoVoz": "Responde en tu cuaderno antes de mirar las respuestas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejercicios"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Responde con oraciones completas y justifica cuando se pida."
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Nombra dos señales de la polarización antes de 1973.",
+            "¿Por qué el golpe es un quiebre de la democracia?",
+            "Compara dos visiones sobre el golpe y señala un hecho que ambas deben reconocer.",
+            "¿Qué diferencia hay entre un hecho y una interpretación?",
+            "¿Qué significó el triunfo del No?"
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Antes de revisar",
+          "parrafos": [
+            "Escribe primero tu respuesta completa. Después compárala y corrige con otro color."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Respuestas",
+      "subtituloIndice": "Revisión y síntesis",
+      "textoVoz": "Compara tus respuestas y repasa la síntesis.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Por ejemplo, desabastecimiento y paros, y conflictos graves entre gobierno y oposición.",
+            "Porque se tomó el poder por la fuerza, se cerró el Congreso y se suspendieron libertades.",
+            "Una lo considera necesario por la crisis y otra ilegítimo; ambas deben reconocer que se interrumpió la democracia y hubo violaciones a los derechos.",
+            "El hecho se puede comprobar; la interpretación explica o valora y puede discutirse con argumentos.",
+            "Abrió elecciones libres y el retorno a un gobierno elegido en 1990."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Concepto",
+            "Para recordar"
+          ],
+          "filas": [
+            [
+              "Polarización",
+              "División y poco diálogo"
+            ],
+            [
+              "1973",
+              "Golpe de Estado"
+            ],
+            [
+              "Dictadura",
+              "Cambios económicos y violaciones a derechos"
+            ],
+            [
+              "1988 a 1990",
+              "Plebiscito y transición"
+            ]
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia. Referencias de alcance: Mineduc, texto escolar de Historia para 6.º (SM). OA 8."
+        }
+      ]
+    }
+  ]
+}

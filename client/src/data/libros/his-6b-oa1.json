@@ -1,0 +1,461 @@
+{
+  "id": "his-6b-oa1",
+  "oaId": "his-6b-oa1",
+  "curso": "6.º Básico",
+  "asignatura": "Historia, Geografía y Ciencias Sociales",
+  "capituloEtiqueta": "Capítulo 1 · Antecedentes de la independencia",
+  "fuenteMineduc": "Currículum Mineduc, Historia, Geografía y Ciencias Sociales 6.º Básico, OA 1. Referencia: texto del estudiante SM.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Para comenzar",
+      "subtituloIndice": "De qué trata y qué vas a lograr",
+      "textoVoz": "Veremos por qué las colonias buscaron independizarse.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "1",
+          "etiquetaUnidad": "Historia · OA 1",
+          "titulo": "Antecedentes de la independencia americana"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Las colonias no decidieron separarse de un día para otro: se juntaron causas antiguas y recientes, de dentro y de fuera."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Qué fue la Colonia en América.",
+            "Quién gobernaba: el rey de España."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Distinguir antecedentes internos y externos.",
+            "Explicar por qué un proceso tiene muchas causas.",
+            "Reconocer que la independencia fue un proceso continental."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Entre fines del siglo XVIII y comienzos del XIX, casi toda la América española puso en duda el gobierno que venía desde la conquista. Para explicarlo no basta un solo hecho: hay que combinar varios."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 1.1 · Dos grupos de causas",
+            "pie": "Se relacionan entre sí.",
+            "nodos": [
+              {
+                "titulo": "Internas",
+                "detalle": "Nacen dentro de las colonias"
+              },
+              {
+                "titulo": "Externas",
+                "detalle": "Vienen de otros lugares"
+              },
+              {
+                "titulo": "Detonante",
+                "detalle": "Crisis de la monarquía en 1808"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "La independencia fue un proceso de **múltiples causas**: ideas, malestar social y una crisis política que abrió la oportunidad."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Sociedad colonial",
+      "subtituloIndice": "El malestar de los criollos",
+      "textoVoz": "En la sociedad colonial el origen definía los privilegios.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Una sociedad desigual"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La sociedad colonial era **jerárquica**: el lugar de nacimiento, la familia y el color de piel influían en lo que cada persona podía hacer."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Grupo",
+            "Quiénes eran",
+            "Situación"
+          ],
+          "filas": [
+            [
+              "Peninsulares",
+              "Nacidos en España",
+              "Ocupaban los cargos más altos"
+            ],
+            [
+              "Criollos",
+              "Hijos o descendientes de europeos nacidos en América",
+              "Tenían riqueza, pero poco poder político"
+            ],
+            [
+              "Mestizos",
+              "De ascendencia europea e indígena",
+              "Trabajos y comercio local, sin voz política"
+            ],
+            [
+              "Indígenas",
+              "Pueblos originarios",
+              "Obligaciones y tributos"
+            ],
+            [
+              "Africanos esclavizados",
+              "Traídos por la fuerza",
+              "Sin libertad"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Con el tiempo, muchos criollos sintieron que aportaban a la economía y conocían su tierra mejor que los funcionarios llegados desde España. Esa distancia alimentó una **identidad americana**: sentirse de aquí antes que de allá."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Leer una situación",
+          "enunciado": "Un comerciante criollo, rico y educado, no consigue ser oidor de la Real Audiencia; el puesto lo recibe un recién llegado de España. ¿Qué antecedente muestra?",
+          "pasos": [
+            "El problema no es la falta de preparación.",
+            "La diferencia es el lugar de nacimiento.",
+            "Es un antecedente **interno**: el descontento criollo por los cargos."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Reformas borbónicas",
+      "subtituloIndice": "La Corona aprieta el control",
+      "textoVoz": "Los reyes Borbones quisieron controlar y recaudar más.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cambios decididos desde España"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En la segunda mitad del siglo XVIII, la dinastía de los **Borbones** hizo reformas para administrar mejor sus dominios y obtener más ingresos."
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Más funcionarios enviados desde España para los puestos importantes.",
+            "**Expulsión de los jesuitas** (1767), una orden con colegios, haciendas y mucha influencia.",
+            "Un comercio algo más abierto entre puertos del imperio, que hizo llegar productos que competían con los locales.",
+            "**Alza y cobro más estricto de impuestos**."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Cada medida tocó intereses distintos. Por eso el descontento creció en varios grupos a la vez. Un ejemplo fue la gran rebelión andina encabezada por **Túpac Amaru II** en 1780, contra los abusos de las autoridades. Fue derrotada, pero mostró que el orden colonial podía ser desafiado."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 1.2 · De la reforma al malestar",
+            "pie": "Una cadena posible de causas.",
+            "pasos": [
+              {
+                "etiqueta": "Reforma",
+                "expresion": "más impuestos",
+                "detalle": "decisión de la Corona"
+              },
+              {
+                "etiqueta": "Efecto",
+                "expresion": "gasto mayor",
+                "detalle": "productores y comunidades"
+              },
+              {
+                "etiqueta": "Reacción",
+                "expresion": "protestas",
+                "detalle": "descontento acumulado"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Una reforma puede ser útil para quien gobierna y dañina para quien la recibe?",
+          "respuesta": "Sí. La Corona ganaba ingresos y control, mientras muchos americanos perdían beneficios y participación."
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Ideas ilustradas",
+      "subtituloIndice": "Nuevas preguntas sobre el poder",
+      "textoVoz": "La Ilustración discutió de dónde viene el poder.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "La Ilustración"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La **Ilustración** fue un movimiento europeo del siglo XVIII que confiaba en la razón y criticaba el poder sin límites de los reyes."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Idea",
+            "En palabras simples"
+          ],
+          "filas": [
+            [
+              "Soberanía popular",
+              "El poder tiene su origen en el pueblo"
+            ],
+            [
+              "División de poderes",
+              "Gobernar, hacer leyes y juzgar deben estar separados"
+            ],
+            [
+              "Derechos naturales",
+              "Las personas tienen derechos que el gobierno debe respetar"
+            ],
+            [
+              "Igualdad ante la ley",
+              "La ley debe valer para todos"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Estas ideas circularon en América mediante libros, cartas, viajes y conversaciones en tertulias, aunque las autoridades prohibían muchos textos. Las leyó sobre todo una minoría educada, principalmente criolla."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Idea y consecuencia",
+          "enunciado": "Si el poder nace del pueblo, ¿qué puede pasar si el rey desaparece?",
+          "pasos": [
+            "El poder no queda vacío: vuelve a quienes lo originaron.",
+            "Los vecinos podrían organizar un gobierno propio.",
+            "Esa fue una justificación para formar **juntas**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Revoluciones",
+      "subtituloIndice": "Ejemplos que llegaron de fuera",
+      "textoVoz": "Dos revoluciones mostraron que las ideas podían aplicarse.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Estados Unidos y Francia"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Proceso",
+            "Fecha clave",
+            "Qué mostró"
+          ],
+          "filas": [
+            [
+              "Independencia de las trece colonias inglesas",
+              "4 de julio de 1776",
+              "Una colonia podía separarse y organizarse como república con Constitución"
+            ],
+            [
+              "Revolución francesa",
+              "Desde 1789",
+              "Se podía terminar con la monarquía absoluta y declarar derechos del hombre y del ciudadano"
+            ],
+            [
+              "Revolución de Haití",
+              "1791 a 1804",
+              "Personas esclavizadas lograron libertad e independencia"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Estos ejemplos entusiasmaron a algunos criollos y asustaron a otros, que temían la violencia o un levantamiento de los sectores populares."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Cómo comparar"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Identifica quién se rebeló.",
+            "Identifica contra qué poder.",
+            "Señala qué cambió después."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Comparar",
+          "enunciado": "¿En qué se parecen las trece colonias y las colonias españolas?",
+          "pasos": [
+            "Ambas dependían de una monarquía europea.",
+            "Ambas reclamaron decidir sobre sus asuntos.",
+            "Las trece colonias lo hicieron antes y sirvieron de **referente**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Crisis de 1808",
+      "subtituloIndice": "El rey prisionero",
+      "textoVoz": "La invasión de Napoleón desató la crisis.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "El detonante"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En **1808** las tropas de Napoleón Bonaparte ocuparon España, el monarca **Fernando VII** quedó cautivo y puso en el trono a su hermano José Bonaparte. Gran parte de los españoles no lo aceptó y formó **juntas de gobierno** para administrar en nombre del rey cautivo."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En América surgió la pregunta: ¿por qué aquí no? Entre 1809 y 1811 aparecieron juntas en varias ciudades."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Lugar",
+            "Año"
+          ],
+          "filas": [
+            [
+              "La Paz y Quito",
+              "1809"
+            ],
+            [
+              "Caracas",
+              "1810"
+            ],
+            [
+              "Buenos Aires",
+              "1810"
+            ],
+            [
+              "Santafé de Bogotá",
+              "1810"
+            ],
+            [
+              "Santiago de Chile",
+              "1810"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Muchas juntas declaraban fidelidad a Fernando VII. Sin embargo, gobernarse por sí mismos dio experiencia y fuerza a quienes querían algo más: la independencia."
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Creer que en 1810 todas las colonias declararon la independencia. En ese año comienzan gobiernos propios; las declaraciones y las victorias llegan **después**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Practica",
+      "subtituloIndice": "Ejercicios para aplicar",
+      "textoVoz": "Responde en tu cuaderno antes de mirar las respuestas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejercicios"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Responde con oraciones completas y justifica cuando se pida."
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Clasifica como interno o externo: la expulsión de los jesuitas, la Revolución francesa y el descontento criollo.",
+            "Explica por qué la prisión de Fernando VII fue un detonante.",
+            "Relaciona la soberanía popular con la formación de juntas.",
+            "¿Por qué es incompleto decir que la independencia se produjo solo por las ideas ilustradas?",
+            "Da un argumento por el cual un criollo podía temer una revolución."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Antes de revisar",
+          "parrafos": [
+            "Escribe primero tu respuesta completa. Después compárala y corrige con otro color."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Respuestas",
+      "subtituloIndice": "Revisión y síntesis",
+      "textoVoz": "Compara tus respuestas y repasa la síntesis.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Interno, externo e interno.",
+            "Dejó una crisis de autoridad: sin rey legítimo gobernando, los americanos formaron juntas y comenzaron a decidir por sí mismos.",
+            "Si el poder nace del pueblo, al faltar el rey los vecinos podían darse un gobierno.",
+            "Porque también influyeron la desigualdad, las reformas borbónicas, otras revoluciones y la crisis de 1808; las causas actuaron juntas.",
+            "Podía temer violencia, pérdida de sus bienes o que los sectores populares exigieran cambios mayores."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Concepto",
+            "Para recordar"
+          ],
+          "filas": [
+            [
+              "Causas internas",
+              "Desigualdad, identidad criolla, reformas borbónicas"
+            ],
+            [
+              "Causas externas",
+              "Ilustración y revoluciones"
+            ],
+            [
+              "Detonante",
+              "Prisión de Fernando VII, 1808"
+            ],
+            [
+              "Alcance",
+              "Proceso continental"
+            ]
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia. Referencias de alcance: Mineduc, texto escolar de Historia para 6.º (SM). OA 1."
+        }
+      ]
+    }
+  ]
+}

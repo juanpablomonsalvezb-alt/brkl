@@ -1,0 +1,599 @@
+{
+  "id": "len-6b-oa5",
+  "oaId": "len-6b-oa5",
+  "curso": "6.º Básico",
+  "asignatura": "Lenguaje y Comunicación",
+  "capituloEtiqueta": "Capítulo 2 · Analizar poemas",
+  "fuenteMineduc": "Currículum Mineduc, Lenguaje y Comunicación 6.º Básico, OA 5. Referencias: Texto Mineduc y Casa del Saber Santillana.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Leer poesía",
+      "subtituloIndice": "De qué trata y qué necesitas",
+      "textoVoz": "En esta guía vas a escuchar los poemas y descubrir cómo sus palabras suenan y sugieren.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "02",
+          "etiquetaUnidad": "Módulo 1 · OA 5",
+          "titulo": "Analizar poemas"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Un poema dice mucho con pocas palabras. Hay que leerlo más de una vez, y en voz alta."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Reconocer versos y estrofas.",
+            "Distinguir rimas sencillas.",
+            "Decir qué sientes al leer."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Identificar quién habla en el poema.",
+            "Interpretar figuras de sonido y de sentido.",
+            "Explicar el sentido de un poema con pruebas."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La **poesía** expresa emociones, ideas o miradas sobre el mundo. Cuida el sonido y el ritmo tanto como el significado."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Término",
+            "Qué es"
+          ],
+          "filas": [
+            [
+              "Verso",
+              "Cada línea del poema"
+            ],
+            [
+              "Estrofa",
+              "Grupo de versos separado por un espacio"
+            ],
+            [
+              "Hablante lírico",
+              "La voz que habla dentro del poema"
+            ],
+            [
+              "Objeto lírico",
+              "Aquello de lo que habla"
+            ]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Confundir al **hablante** con el **autor**. El autor escribe; el hablante es una voz creada."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Poema modelo",
+      "subtituloIndice": "La micro de la mañana",
+      "textoVoz": "Escucha este poema y fíjate qué imagen aparece en tu mente.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "La micro de la mañana"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "La micro bosteza en la esquina,",
+            "se frota los vidrios con vaho,",
+            "y traga, uno a uno, los sueños",
+            "que el barrio dejó a medio lado."
+          ]
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Yo subo con pan en la mano,",
+            "ruge, rueda, roza el suelo,",
+            "y el cerro, que apenas despierta,",
+            "me guiña su ojo de cielo."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "(Cada lista muestra una estrofa: dos estrofas de cuatro versos.)"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Primera mirada",
+          "enunciado": "¿Quién habla y de qué habla?",
+          "pasos": [
+            "Habla un **yo** que sube a la micro con pan.",
+            "Habla de la micro y del barrio al amanecer.",
+            "El ambiente es de despertar y comienzo del día."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Sonido",
+      "subtituloIndice": "Rima, ritmo y aliteración",
+      "textoVoz": "El sonido de un poema también comunica.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "La rima"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Rima",
+            "Se repiten",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              "Consonante",
+              "Vocales y consonantes desde la última vocal acentuada",
+              "suelo / cielo"
+            ],
+            [
+              "Asonante",
+              "Solo las vocales desde la última vocal acentuada",
+              "vaho / lado"
+            ]
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Figuras de sonido"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Figura",
+            "Qué es",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              "Aliteración",
+              "Repetición de un sonido",
+              "ruge, rueda, roza"
+            ],
+            [
+              "Onomatopeya",
+              "Imita un ruido",
+              "tic tac, guau, plaf"
+            ],
+            [
+              "Reiteración",
+              "Se repite una palabra o verso",
+              "llueve y llueve"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Interpretar un sonido",
+          "enunciado": "¿Qué aporta «ruge, rueda, roza»?",
+          "pasos": [
+            "Se repite el sonido de la r.",
+            "La micro vibra y hace ruido al moverse.",
+            "El sonido **imita el motor y el roce**."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Hace falta que un poema rime?",
+          "respuesta": "No. Muchos poemas son de verso libre y crean ritmo con pausas y repeticiones."
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Sentido figurado",
+      "subtituloIndice": "Comparación, metáfora y personificación",
+      "textoVoz": "Las figuras de pensamiento cambian el sentido habitual de las palabras.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Las más usadas"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Figura",
+            "Pista",
+            "Ejemplo nuevo"
+          ],
+          "filas": [
+            [
+              "Comparación",
+              "usa como, parece, igual que",
+              "tu risa como un arroyo"
+            ],
+            [
+              "Metáfora",
+              "una cosa es nombrada como otra",
+              "tu risa, un arroyo"
+            ],
+            [
+              "Personificación",
+              "lo no humano actúa como persona",
+              "la micro bosteza"
+            ],
+            [
+              "Hipérbole",
+              "exageración",
+              "lloré un océano"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Personificación",
+          "enunciado": "«La micro bosteza en la esquina».",
+          "pasos": [
+            "Una micro no puede bostezar.",
+            "Bostezar es propio de alguien con sueño.",
+            "La micro parece **recién despierta**, como la gente."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Metáfora",
+          "enunciado": "«Su ojo de cielo» del cerro.",
+          "pasos": [
+            "El cerro no tiene ojos.",
+            "Puede ser un trozo de cielo o la luz que asoma entre las cumbres.",
+            "Sugiere un saludo alegre."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Llamar metáfora a una comparación. Si aparece **como** o **parece**, es comparación."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Sentidos",
+      "subtituloIndice": "Imágenes y emociones",
+      "textoVoz": "Un buen verso activa los sentidos y despierta una emoción.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Qué despierta cada verso"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 2.1 · Tres efectos",
+            "pie": "Un verso puede lograr varios a la vez.",
+            "nodos": [
+              {
+                "titulo": "Sentidos",
+                "detalle": "ver, oír, oler, tocar"
+              },
+              {
+                "titulo": "Imagen mental",
+                "detalle": "algo que dibujas en tu cabeza"
+              },
+              {
+                "titulo": "Emoción",
+                "detalle": "calma, pena, alegría, nostalgia"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Verso",
+            "Sentido",
+            "Emoción posible"
+          ],
+          "filas": [
+            [
+              "el pan tibio huele a lunes",
+              "olfato",
+              "costumbre, hogar"
+            ],
+            [
+              "las hojas crujen bajo el miedo",
+              "oído",
+              "temor"
+            ],
+            [
+              "la tarde se pone naranja",
+              "vista",
+              "calma"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Paso a paso",
+          "enunciado": "«El mar guarda su voz en una concha».",
+          "pasos": [
+            "Sentido: oído.",
+            "Imagen: una concha que suena como el mar.",
+            "Emoción: nostalgia o asombro."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Estructura",
+      "subtituloIndice": "Cómo se organiza el poema",
+      "textoVoz": "Mira cuántas estrofas tiene y qué cambia entre ellas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Del primer verso al último"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Cada estrofa suele desarrollar una idea. Comparar la primera y la última ayuda a notar si hubo un **cambio** de mirada o de ánimo."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Estrofa",
+            "Foco",
+            "Ánimo"
+          ],
+          "filas": [
+            [
+              "Primera",
+              "La micro y el barrio",
+              "Sueño, lentitud"
+            ],
+            [
+              "Segunda",
+              "El yo, el motor y el cerro",
+              "Despertar y alegría"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Verso corto",
+          "enunciado": "¿Qué efecto produce un verso de una sola palabra, como «Silencio»?",
+          "pasos": [
+            "Obliga a detenerse.",
+            "La palabra queda destacada.",
+            "Puede crear sorpresa o quietud."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Título",
+          "parrafos": [
+            "El título es una **pista**: anuncia el objeto del poema o agrega un sentido."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Interpretar",
+      "subtituloIndice": "Del detalle al sentido global",
+      "textoVoz": "Interpretar es proponer un sentido y apoyarlo en los versos.",
+      "bloques": [
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 2.2 · Ruta de interpretación",
+            "pie": "Sigue el orden.",
+            "pasos": [
+              {
+                "etiqueta": "Leer",
+                "expresion": "En voz alta",
+                "detalle": "dos veces"
+              },
+              {
+                "etiqueta": "Observar",
+                "expresion": "Sonidos y figuras",
+                "detalle": "marcar"
+              },
+              {
+                "etiqueta": "Relacionar",
+                "expresion": "Emoción y tema",
+                "detalle": "sentido"
+              },
+              {
+                "etiqueta": "Justificar",
+                "expresion": "Citar versos",
+                "detalle": "prueba"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 7 · Interpretación",
+          "enunciado": "¿Qué sentido tiene el poema modelo?",
+          "pasos": [
+            "La micro y el cerro actúan como personas.",
+            "El día empieza lento y luego se anima.",
+            "Interpretación: **el barrio despierta junto con quien habla**."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Pueden dos lectores interpretar distinto un verso?",
+          "respuesta": "Sí, siempre que cada uno apoye su idea en palabras del poema."
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Dar una interpretación que contradice los versos. Tu idea debe poder **señalarse** en el texto."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Comparar",
+      "subtituloIndice": "Dos poemas, una opinión",
+      "textoVoz": "Comparar poemas ayuda a ver distintas maneras de tratar un tema.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Criterios para comparar"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Criterio",
+            "Preguntas"
+          ],
+          "filas": [
+            [
+              "Tema",
+              "¿Hablan de lo mismo?"
+            ],
+            [
+              "Hablante",
+              "¿Cómo mira cada uno?"
+            ],
+            [
+              "Recursos",
+              "¿Qué figuras usan?"
+            ],
+            [
+              "Ánimo",
+              "¿Qué emoción dejan?"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 8 · La lluvia",
+          "enunciado": "A: «Llueve, y el patio ríe». B: «Llueve, y nadie llega».",
+          "pasos": [
+            "Tema común: la lluvia.",
+            "A es alegre: el patio se personifica riendo.",
+            "B es triste: la lluvia acompaña una espera."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Tu opinión",
+          "parrafos": [
+            "Di qué poema prefieres, **por qué** y qué verso lo demuestra."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Practica",
+      "subtituloIndice": "Ejercicios sobre un poema nuevo",
+      "textoVoz": "Lee el poema y responde en tu cuaderno.",
+      "bloques": [
+        {
+          "tipo": "recuadro",
+          "titulo": "Abuela tejiendo",
+          "parrafos": [
+            "Sus dedos son dos pájaros",
+            "que pican la lana azul,",
+            "clic, clac, canta el palillo,",
+            "la tarde se duerme en la luz."
+          ]
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "¿Cuántos versos tiene la estrofa?",
+            "¿Qué figura hay en «sus dedos son dos pájaros»?",
+            "¿Qué figura es «clic, clac»?",
+            "Nombra la personificación del último verso.",
+            "¿Qué palabras riman y qué tipo de rima es?",
+            "¿De qué o de quién habla el poema?"
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "7. Para terminar",
+          "parrafos": [
+            "¿Qué emoción te deja? Justifica con un verso."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 10,
+      "tituloCorto": "Respuestas",
+      "subtituloIndice": "Comprueba y sintetiza",
+      "textoVoz": "Revisa tus respuestas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "**Cuatro** versos.",
+            "**Metáfora**: los dedos se nombran como pájaros.",
+            "**Onomatopeya**.",
+            "«La tarde **se duerme**».",
+            "**azul** y **luz**: rima **asonante** en u (cambian las consonantes finales).",
+            "De una **abuela que teje**."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "7. Para terminar",
+          "parrafos": [
+            "Variable. Ejemplo: calma, porque «la tarde se duerme en la luz»."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Para analizar un poema",
+            "Hecho"
+          ],
+          "filas": [
+            [
+              "Identifico hablante y objeto",
+              "___"
+            ],
+            [
+              "Escucho rima y sonidos",
+              "___"
+            ],
+            [
+              "Reconozco figuras",
+              "___"
+            ],
+            [
+              "Justifico mi interpretación",
+              "___"
+            ]
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia para el OA 5. Referencias de alcance: Mineduc, texto del estudiante Lenguaje y Comunicación 6.º Básico; Santillana, Casa del Saber Lenguaje y Comunicación 6.º."
+        }
+      ]
+    }
+  ]
+}

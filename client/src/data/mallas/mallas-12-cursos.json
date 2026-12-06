@@ -1711,57 +1711,63 @@
       "oas": [
         {
           "oaCodigo": "OA 4",
+          "oaId": "len-6b-oa4",
           "semestre": "S1",
           "unidad": "Módulo 1",
           "semanas": "Sem. 1–7",
-          "titulo": "Analizar aspectos relevantes de las narraciones leídas para profundizar su comprensión",
+          "titulo": "Analizar narraciones",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 5",
+          "oaId": "len-6b-oa5",
           "semestre": "S1",
           "unidad": "Módulo 1",
           "semanas": "Sem. 1–7",
-          "titulo": "Analizar aspectos relevantes de diversos poemas para profundizar su comprensión",
+          "titulo": "Analizar poemas",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 6",
+          "oaId": "len-6b-oa6",
           "semestre": "S1",
           "unidad": "Módulo 1",
           "semanas": "Sem. 1–7",
-          "titulo": "Leer y comprender textos no literarios (cartas, biografías, relatos históricos, libros y artículos",
+          "titulo": "Textos no literarios",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 7",
+          "oaId": "len-6b-oa7",
           "semestre": "S2",
           "unidad": "Módulo 2",
           "semanas": "Sem. 8–15",
-          "titulo": "Evaluar críticamente la información presente en textos de diversa procedencia",
+          "titulo": "Evaluar información",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 14",
+          "oaId": "len-6b-oa14",
           "semestre": "S2",
           "unidad": "Módulo 2",
           "semanas": "Sem. 8–15",
-          "titulo": "Escribir creativamente narraciones (relatos de experiencias personales, noticias, cuentos, etc.) que",
+          "titulo": "Escribir narraciones",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 15",
+          "oaId": "len-6b-oa15",
           "semestre": "S2",
           "unidad": "Módulo 2",
           "semanas": "Sem. 8–15",
-          "titulo": "Escribir artículos informativos para comunicar información sobre un tema",
+          "titulo": "Artículos informativos",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         }
       ]
     },
@@ -1887,84 +1893,93 @@
       "oas": [
         {
           "oaCodigo": "OA 1",
+          "oaId": "cie-6b-oa1",
           "semestre": "S1",
           "unidad": "Módulo 1",
           "semanas": "Sem. 1–7",
-          "titulo": "Explicar, a partir de una investigación experimental, los requerimientos de agua, dióxido de carbono y",
+          "titulo": "Fotosíntesis: qué necesitan las plantas",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 2",
+          "oaId": "cie-6b-oa2",
           "semestre": "S1",
           "unidad": "Módulo 1",
           "semanas": "Sem. 1–7",
-          "titulo": "Representar, por medio de modelos, la transferencia de energía y materia desde los organismos",
+          "titulo": "Cadenas y redes alimentarias",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 5",
+          "oaId": "cie-6b-oa5",
           "semestre": "S1",
           "unidad": "Módulo 1",
           "semanas": "Sem. 1–7",
-          "titulo": "Describir y comparar los cambios que se producen en la pubertad en mujeres y hombres, reconociéndola",
+          "titulo": "Cambios de la pubertad",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 6",
+          "oaId": "cie-6b-oa6",
           "semestre": "S1",
           "unidad": "Módulo 2",
           "semanas": "Sem. 8–15",
-          "titulo": "Reconocer los beneficios de realizar actividad física en forma regular y de cuidar la higiene corporal",
+          "titulo": "Actividad física e higiene",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 8",
+          "oaId": "cie-6b-oa8",
           "semestre": "S1",
           "unidad": "Módulo 2",
           "semanas": "Sem. 8–15",
-          "titulo": "Explicar que la energía es necesaria para que los objetos cambien y los seres vivos realicen sus",
+          "titulo": "La energía y sus transformaciones",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 11",
+          "oaId": "cie-6b-oa11",
           "semestre": "S1",
           "unidad": "Módulo 2",
           "semanas": "Sem. 8–15",
-          "titulo": "Clasificar los recursos naturales energéticos en no renovables y renovables y proponer medidas para el",
+          "titulo": "Recursos energéticos",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 13",
+          "oaId": "cie-6b-oa13",
           "semestre": "S2",
           "unidad": "Módulo 3",
           "semanas": "Sem. 16–21",
-          "titulo": "Demostrar, mediante la investigación experimental, los cambios de estado de la materia, como fusión",
+          "titulo": "Cambios de estado de la materia",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 16",
+          "oaId": "cie-6b-oa16",
           "semestre": "S2",
           "unidad": "Módulo 3",
           "semanas": "Sem. 16–21",
-          "titulo": "Describir las características de las capas de la Tierra (atmósfera, litósfera e hidrósfera) que",
+          "titulo": "Capas de la Tierra",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 18",
+          "oaId": "cie-6b-oa18",
           "semestre": "S2",
           "unidad": "Módulo 3",
           "semanas": "Sem. 16–21",
-          "titulo": "Explicar las consecuencias de la erosión sobre la superficie de la Tierra, identificando los agentes que",
+          "titulo": "La erosión y sus consecuencias",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         }
       ]
     },
@@ -1974,120 +1989,133 @@
       "oas": [
         {
           "oaCodigo": "OA 1",
+          "oaId": "his-6b-oa1",
           "semestre": "S1",
           "unidad": "Módulo 1",
           "semanas": "Sem. 1–7",
-          "titulo": "Explicar los múltiples antecedentes de la independencia de las colonias americanas y reconocer que la",
+          "titulo": "Antecedentes de la independencia americana",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 2",
+          "oaId": "his-6b-oa2",
           "semestre": "S1",
           "unidad": "Módulo 1",
           "semanas": "Sem. 1–7",
-          "titulo": "Explicar el desarrollo del proceso de independencia de Chile, considerando actores y bandos que se",
+          "titulo": "El proceso de independencia de Chile",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 3",
+          "oaId": "his-6b-oa3",
           "semestre": "S1",
           "unidad": "Módulo 1",
           "semanas": "Sem. 1–7",
-          "titulo": "Describir algunos hitos y procesos de la organización de la república, incluyendo las dificultades y los",
+          "titulo": "La organización de la república",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 5",
+          "oaId": "his-6b-oa5",
           "semestre": "S1",
           "unidad": "Módulo 1",
           "semanas": "Sem. 1–7",
-          "titulo": "Describir cómo se conformó el territorio de Chile durante el siglo XIX, considerando colonizaciones",
+          "titulo": "El territorio chileno en el siglo XIX",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 7",
+          "oaId": "his-6b-oa7",
           "semestre": "S1",
           "unidad": "Módulo 2",
           "semanas": "Sem. 8–15",
-          "titulo": "Explicar y dar ejemplos de la progresiva democratización de la sociedad durante el siglo XX",
+          "titulo": "La democratización en el siglo XX",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 8",
+          "oaId": "his-6b-oa8",
           "semestre": "S1",
           "unidad": "Módulo 2",
           "semanas": "Sem. 8–15",
-          "titulo": "Comparar diferentes visiones sobre el quiebre de la democracia en Chile, el régimen o dictadura militar",
+          "titulo": "Quiebre, dictadura y recuperación de la democracia",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 9",
+          "oaId": "his-6b-oa9",
           "semestre": "S1",
           "unidad": "Módulo 2",
           "semanas": "Sem. 8–15",
-          "titulo": "Explicar y dar ejemplos de aspectos que se mantienen y aspectos que han cambiado o se han desarrollado",
+          "titulo": "Continuidades y cambios en Chile reciente",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 11",
+          "oaId": "his-6b-oa11",
           "semestre": "S2",
           "unidad": "Módulo 3",
           "semanas": "Sem. 16–21",
-          "titulo": "Caracterizar geográficamente las regiones político- administrativas del país, destacando los rasgos",
+          "titulo": "Las regiones de Chile",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 12",
+          "oaId": "his-6b-oa12",
           "semestre": "S2",
           "unidad": "Módulo 3",
           "semanas": "Sem. 16–21",
-          "titulo": "Comparar diversos ambientes naturales en Chile (desértico, altiplánico, costero, mediterráneo, andino",
+          "titulo": "Los ambientes naturales de Chile",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 15",
+          "oaId": "his-6b-oa15",
           "semestre": "S2",
           "unidad": "Módulo 3",
           "semanas": "Sem. 16–21",
-          "titulo": "Explicar algunos elementos fundamentales de la organización democrática de Chile, incluyendo",
+          "titulo": "La organización democrática de Chile",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 16",
+          "oaId": "his-6b-oa16",
           "semestre": "S2",
           "unidad": "Módulo 4",
           "semanas": "Sem. 22–27",
-          "titulo": "Reconocer que la Constitución Política de Chile establece la organización política del país y garantiza",
+          "titulo": "La Constitución Política de Chile",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 17",
+          "oaId": "his-6b-oa17",
           "semestre": "S2",
           "unidad": "Módulo 4",
           "semanas": "Sem. 22–27",
-          "titulo": "Comprender que todas las personas tienen derechos que deben ser respetados por los pares, la comunidad y",
+          "titulo": "Los derechos de las personas",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 18",
+          "oaId": "his-6b-oa18",
           "semestre": "S2",
           "unidad": "Módulo 4",
           "semanas": "Sem. 22–27",
-          "titulo": "Explicar que los derechos generan deberes y responsabilidades en las personas e instituciones, y lo",
+          "titulo": "Deberes y responsabilidades",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         }
       ]
     },
