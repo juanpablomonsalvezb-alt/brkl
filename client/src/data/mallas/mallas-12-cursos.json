@@ -1575,12 +1575,13 @@
         },
         {
           "oaCodigo": "OA 7",
+          "oaId": "his-5b-oa7",
           "semestre": "S2",
           "unidad": "Módulo 3",
           "semanas": "Sem. 20–22",
           "titulo": "Relaciones fronterizas, Parlamento y vida cotidiana colonial",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 13",

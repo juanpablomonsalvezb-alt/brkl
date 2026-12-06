@@ -272,7 +272,7 @@ const MALLA_5B_CURADA: AsignaturaJson[] = [
       { oaCodigo: "OA 2", oaId: "his-5b-oa2", semestre: "S1", unidad: "Módulo 2", semanas: "Sem. 9–12", titulo: "Proceso de conquista de América y Chile", nucleoExamen: true, estado: "listo" },
       { oaCodigo: "OA 3", oaId: "his-5b-oa3", semestre: "S1", unidad: "Módulo 2", semanas: "Sem. 13–15", titulo: "Impacto y consecuencias de la conquista para indígenas y europeos", nucleoExamen: true, estado: "listo" },
       { oaCodigo: "OA 6", oaId: "his-5b-oa6", semestre: "S2", unidad: "Módulo 3", semanas: "Sem. 16–19", titulo: "La Colonia en América y Chile: economía, sociedad y mestizaje", nucleoExamen: true, estado: "listo" },
-      { oaCodigo: "OA 7", semestre: "S2", unidad: "Módulo 3", semanas: "Sem. 20–22", titulo: "Relaciones fronterizas, Parlamento y vida cotidiana colonial", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 7", oaId: "his-5b-oa7", semestre: "S2", unidad: "Módulo 3", semanas: "Sem. 20–22", titulo: "Relaciones fronterizas, Parlamento y vida cotidiana colonial", nucleoExamen: true, estado: "listo" },
       { oaCodigo: "OA 13", semestre: "S2", unidad: "Módulo 4", semanas: "Sem. 23–25", titulo: "Derechos de las personas e instituciones que los resguardan", nucleoExamen: true, estado: "pendiente" },
       { oaCodigo: "OA 14", semestre: "S2", unidad: "Módulo 4", semanas: "Sem. 26–27", titulo: "Derechos, deberes ciudadanos y participación en comunidad", nucleoExamen: true, estado: "pendiente" },
     ],

@@ -106,6 +106,12 @@ const CLAVES_DETALLADAS: Record<string, ClaveEjercicioServidor> = {
   "his-5b-oa6-c1": { correcta: "b", explicacion: "Nacían en América de ascendencia europea." },
   "his-5b-oa6-c2": { correcta: "a", explicacion: "Tiene dimensión biológica y cultural." },
   "his-5b-oa6-c3": { correcta: "c", explicacion: "El cabildo veía temas locales." },
+  "his-5b-oa7-d1": { correcta: "b", explicacion: "El Biobío fue el límite." },
+  "his-5b-oa7-p1": { correcta: "a", explicacion: "Curalaba fue en 1598." },
+  "his-5b-oa7-p2": { correcta: "c", explicacion: "Los parlamentos eran negociaciones." },
+  "his-5b-oa7-c1": { correcta: "b", explicacion: "Se intercambiaban bienes." },
+  "his-5b-oa7-c2": { correcta: "a", explicacion: "Fue el jesuita Luis de Valdivia." },
+  "his-5b-oa7-c3": { correcta: "c", explicacion: "La trilla separa el grano." },
 
   // Inglés OA 1
   "ing1-d1": { correcta: "a", explicacion: "Para caminar en inglés siempre se usa la expresión fija «on foot»." },
