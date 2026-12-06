@@ -125,7 +125,7 @@ export default function TourPlataforma() {
               Admisión Barkley 2027
             </h2>
             <p style={{ fontSize: 17, color: "#cfe0f5", margin: "0 0 32px" }}>
-              Consulta el arancel, la matrícula y las condiciones vigentes antes de inscribirte.
+              Reserva tu cupo sin costo hoy y pagas a partir de enero 2027.
             </p>
             <motion.a
               href="/#inscripcion"
