@@ -1,0 +1,444 @@
+{
+  "id": "mat-6b-oa23",
+  "oaId": "mat-6b-oa23",
+  "curso": "6.º Básico",
+  "asignatura": "Matemática",
+  "capituloEtiqueta": "Capítulo 10 · Experimentos aleatorios",
+  "fuenteMineduc": "Currículum Mineduc, Matemática 6.º Básico, OA 23. Referencias: Texto del estudiante Mineduc y Casa del Saber Santillana 6.º.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Punto de partida",
+      "subtituloIndice": "De qué trata y qué necesitas",
+      "textoVoz": "En esta guía observarás qué ocurre al repetir experimentos.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "10",
+          "etiquetaUnidad": "Datos y azar · OA 23",
+          "titulo": "Tendencias en experimentos aleatorios"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Lanzas una moneda diez veces y salen siete caras. ¿Qué pasará si la lanzas mil veces?"
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Calcular fracciones y porcentajes.",
+            "Registrar datos en tablas."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Reconocer experimentos aleatorios.",
+            "Observar cómo se estabilizan las frecuencias.",
+            "Formular y revisar conjeturas."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un experimento es **aleatorio** cuando, repetido en las mismas condiciones, no se sabe de antemano qué resultado saldrá."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 10.1 · Dos clases",
+            "pie": "La diferencia está en si se puede anticipar el resultado.",
+            "nodos": [
+              {
+                "titulo": "Aleatorio",
+                "detalle": "Lanzar un dado"
+              },
+              {
+                "titulo": "Determinístico",
+                "detalle": "Soltar una piedra: cae"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "No se puede predecir **un** lanzamiento, pero en **muchos** aparece un patrón."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Resultados posibles",
+      "subtituloIndice": "Listar lo que puede pasar",
+      "textoVoz": "Antes de experimentar, anota todos los resultados posibles.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "El conjunto de resultados"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Experimento",
+            "Resultados posibles",
+            "Cantidad"
+          ],
+          "filas": [
+            [
+              "Moneda",
+              "cara, sello",
+              "2"
+            ],
+            [
+              "Dado",
+              "1, 2, 3, 4, 5, 6",
+              "6"
+            ],
+            [
+              "Bolsa con roja, azul y verde",
+              "roja, azul, verde",
+              "3"
+            ],
+            [
+              "Dos monedas",
+              "CC, CS, SC, SS",
+              "4"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Dos monedas",
+          "enunciado": "¿Por qué son cuatro y no tres?",
+          "pasos": [
+            "Cara y sello puede ocurrir de dos maneras: CS y SC.",
+            "Cada moneda se mira por separado."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Contar CS y SC como un solo resultado."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Frecuencias",
+      "subtituloIndice": "Registrar y comparar",
+      "textoVoz": "La frecuencia relativa permite comparar experimentos de distinto tamaño.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Absoluta y relativa"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La **frecuencia absoluta** cuenta cuántas veces salió un resultado. La **frecuencia relativa** divide ese conteo por el total de repeticiones."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Lanzamientos",
+            "Caras",
+            "Frecuencia relativa"
+          ],
+          "filas": [
+            [
+              "10",
+              "7",
+              "0,70 = 70 %"
+            ],
+            [
+              "50",
+              "29",
+              "0,58 = 58 %"
+            ],
+            [
+              "200",
+              "94",
+              "0,47 = 47 %"
+            ],
+            [
+              "1.000",
+              "506",
+              "0,506 = 50,6 %"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Calcular",
+          "enunciado": "En 200 lanzamientos salieron 94 caras.",
+          "pasos": [
+            "94/200 = 47/100.",
+            "**47 %**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "La tendencia",
+      "subtituloIndice": "Muchas repeticiones",
+      "textoVoz": "Con más repeticiones, la frecuencia relativa suele acercarse a un valor estable.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Estabilización"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 10.2 · Moneda equilibrada",
+            "pie": "Datos de un registro de ejemplo.",
+            "pasos": [
+              {
+                "etiqueta": "10 veces",
+                "expresion": "70 %",
+                "detalle": "muy variable"
+              },
+              {
+                "etiqueta": "50 veces",
+                "expresion": "58 %",
+                "detalle": "se acerca"
+              },
+              {
+                "etiqueta": "1.000 veces",
+                "expresion": "50,6 %",
+                "detalle": "cerca de 50 %"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Conjetura",
+          "parrafos": [
+            "En una moneda equilibrada cada cara tiende a aparecer cerca de la **mitad** de las veces."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Creer que después de cinco caras seguidas el sello es obligatorio. La moneda **no recuerda**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "El dado",
+      "subtituloIndice": "Seis resultados",
+      "textoVoz": "En un dado equilibrado ningún número tiene ventaja.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Esperado y observado"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Cuántas veces",
+          "enunciado": "Si se lanza un dado 120 veces, ¿cuántas veces se espera el 4?",
+          "pasos": [
+            "Una de seis caras.",
+            "120 : 6 = 20.",
+            "**Alrededor de 20**, no necesariamente exacto."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Cara",
+            "Veces en 120"
+          ],
+          "filas": [
+            [
+              "1",
+              "18"
+            ],
+            [
+              "2",
+              "23"
+            ],
+            [
+              "3",
+              "19"
+            ],
+            [
+              "4",
+              "21"
+            ],
+            [
+              "5",
+              "17"
+            ],
+            [
+              "6",
+              "22"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Las frecuencias son distintas pero **cercanas a 20**. Los datos suman 120."
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Sumas de dos dados",
+      "subtituloIndice": "No todo es igual de probable",
+      "textoVoz": "Algunas sumas aparecen más porque se forman de más maneras.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Contar combinaciones"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Suma",
+            "Formas de obtenerla"
+          ],
+          "filas": [
+            [
+              "2 o 12",
+              "1"
+            ],
+            [
+              "3 u 11",
+              "2"
+            ],
+            [
+              "4 o 10",
+              "3"
+            ],
+            [
+              "5 o 9",
+              "4"
+            ],
+            [
+              "6 u 8",
+              "5"
+            ],
+            [
+              "7",
+              "6"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Suma 7",
+          "enunciado": "¿De cuántas formas sale?",
+          "pasos": [
+            "1+6, 2+5, 3+4, 4+3, 5+2, 6+1.",
+            "**6 de 36** combinaciones."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Conjetura",
+          "enunciado": "En muchas partidas, ¿qué suma debería salir más: 2 o 7?",
+          "pasos": [
+            "2 sale de 1 forma; 7 de 6.",
+            "**7** tenderá a repetirse más."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Conjeturar",
+      "subtituloIndice": "Proponer y poner a prueba",
+      "textoVoz": "Una conjetura es una idea que se revisa con datos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Un método"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Escribe lo que **crees** que pasará y por qué.",
+            "Repite el experimento muchas veces y registra.",
+            "Calcula frecuencias relativas.",
+            "Compara y **ajusta** la conjetura."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Ruleta",
+          "enunciado": "Una ruleta tiene 3 sectores rojos y 1 azul, todos iguales. Conjetura sobre 200 giros.",
+          "pasos": [
+            "Rojo ocupa 3/4.",
+            "3/4 de 200 = **cerca de 150** rojos."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 7 · Bolsa desconocida",
+          "enunciado": "En 100 extracciones con reposición salen 79 fichas verdes y 21 blancas.",
+          "pasos": [
+            "Conjetura: hay **más fichas verdes** que blancas.",
+            "No permite saber la cantidad exacta."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Síntesis",
+      "subtituloIndice": "Lo esencial del capítulo",
+      "textoVoz": "Repasa tendencia y conjetura.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Para recordar"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Idea",
+            "Clave"
+          ],
+          "filas": [
+            [
+              "Aleatorio",
+              "No se anticipa un resultado"
+            ],
+            [
+              "Frecuencia relativa",
+              "veces del resultado : total"
+            ],
+            [
+              "Muchas repeticiones",
+              "La frecuencia tiende a estabilizarse"
+            ],
+            [
+              "Conjetura",
+              "Se revisa con datos"
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Meta",
+          "parrafos": [
+            "Usa palabras como **probablemente** o **tiende a**: el azar no da certezas."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia para el OA 23. Referencias de alcance: Mineduc, texto de Matemática 6.º Básico; Santillana, Casa del Saber Matemática 6.º."
+        }
+      ]
+    }
+  ]
+}
