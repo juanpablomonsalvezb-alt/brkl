@@ -1,0 +1,448 @@
+{
+  "id": "mat-4b-oa7",
+  "oaId": "mat-4b-oa7",
+  "curso": "4.º Básico",
+  "asignatura": "Matemática",
+  "capituloEtiqueta": "Capítulo 5 · Problemas con dinero",
+  "fuenteMineduc": "Currículum Mineduc, Matemática 4.º Básico, OA 7. Referencias: Texto del estudiante y Casa del Saber Santillana.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Problemas con dinero",
+      "subtituloIndice": "De qué trata y qué palabras necesitas",
+      "textoVoz": "En esta guía vas a resolver problemas de la vida diaria con dinero chileno, eligiendo la operación adecuada y comprobando tu respuesta.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "5",
+          "etiquetaUnidad": "Números · OA 7",
+          "titulo": "Resolver problemas con dinero"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Comparar precios, calcular un vuelto, ahorrar para una meta o decidir si una oferta conviene son problemas reales que se resuelven con las cuatro operaciones."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Reconocer monedas y billetes chilenos.",
+            "Sumar, restar, multiplicar y dividir con números de tres cifras.",
+            "Estimar resultados."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Elegir la operación según lo que pregunta el problema.",
+            "Resolver problemas de varios pasos.",
+            "Probar caminos distintos en problemas no rutinarios."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un problema **rutinario** se resuelve con un procedimiento ya conocido. Un problema **no rutinario** exige pensar una estrategia nueva, probar y ajustar. Ambos se resuelven con un plan ordenado."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 5.1 · Plan para resolver",
+            "pie": "Cuatro pasos ordenados evitan errores.",
+            "nodos": [
+              {
+                "titulo": "Comprender",
+                "detalle": "explicar la situación y la pregunta"
+              },
+              {
+                "titulo": "Planificar",
+                "detalle": "elegir datos, operación y estrategia"
+              },
+              {
+                "titulo": "Resolver",
+                "detalle": "calcular con cuidado"
+              },
+              {
+                "titulo": "Comprobar",
+                "detalle": "revisar y responder con una frase"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "Antes de calcular, pregúntate: **¿qué me piden?** y **¿qué datos necesito?** Muchos errores se evitan leyendo bien."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Monedas y billetes",
+      "subtituloIndice": "Cómo se forma una cantidad",
+      "textoVoz": "El dinero chileno se organiza con el mismo sistema decimal de los números.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Valores del dinero"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Tipo",
+            "Valores"
+          ],
+          "filas": [
+            [
+              "Monedas",
+              "$ 10, $ 50, $ 100 y $ 500"
+            ],
+            [
+              "Billetes",
+              "$ 1 000, $ 2 000, $ 5 000, $ 10 000 y $ 20 000"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Una cantidad se puede formar de muchas maneras. Para contarla conviene **ordenar de mayor a menor valor** y sumar por grupos."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Contar una cantidad",
+          "enunciado": "Hay 2 billetes de $ 5 000, 3 de $ 1 000, 4 monedas de $ 500 y 2 de $ 100. ¿Cuánto dinero hay?",
+          "pasos": [
+            "Billetes de $ 5 000: 2 · 5 000 = 10 000. Billetes de $ 1 000: 3 000.",
+            "Monedas de $ 500: 4 · 500 = 2 000. Monedas de $ 100: 200.",
+            "10 000 + 3 000 + 2 000 + 200 = **$ 15 200**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Pagar de distintas formas",
+          "enunciado": "¿De cuántas formas se pueden pagar $ 1 200 con monedas de $ 500 y de $ 100?",
+          "pasos": [
+            "Con 2 monedas de $ 500: 1 000, y 2 de $ 100.",
+            "Con 1 moneda de $ 500: faltan 700, o sea 7 monedas de $ 100.",
+            "Con ninguna de $ 500: 12 de $ 100. Hay **3 formas**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Mezclar cuántas piezas hay con cuánto vale cada una. Tres monedas de $ 500 no son $ 3, sino $ 1 500."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Total y vuelto",
+      "subtituloIndice": "Sumar y restar con dinero",
+      "textoVoz": "El total se calcula sumando los precios. El vuelto se calcula restando el total al dinero entregado.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Del total al vuelto"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 5.2 · Calcular un vuelto",
+            "pie": "El vuelto es lo que falta para llegar al dinero entregado.",
+            "pasos": [
+              {
+                "etiqueta": "Total",
+                "expresion": "1 850 + 1 290",
+                "detalle": "3 140"
+              },
+              {
+                "etiqueta": "Pago",
+                "expresion": "$ 5 000",
+                "detalle": "dinero que se entrega"
+              },
+              {
+                "etiqueta": "Vuelto",
+                "expresion": "5 000 - 3 140",
+                "detalle": "1 860"
+              },
+              {
+                "etiqueta": "Comprobar",
+                "expresion": "3 140 + 1 860",
+                "detalle": "debe dar 5 000"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Compra con vuelto",
+          "enunciado": "Se compran dos productos de $ 1 850 y $ 1 290 y se paga con un billete de $ 5 000. ¿Cuánto es el vuelto?",
+          "pasos": [
+            "Total: 1 850 + 1 290 = 3 140.",
+            "Vuelto: 5 000 - 3 140.",
+            "Se reciben **$ 1 860** de vuelto."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Completar hasta el pago",
+          "enunciado": "Un helado cuesta $ 780 y se paga con $ 1 000. ¿Cuánto es el vuelto?",
+          "pasos": [
+            "Se completa desde 780: 20 para llegar a 800.",
+            "De 800 a 1 000 hay 200.",
+            "20 + 200 = **$ 220**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · ¿Alcanza?",
+          "enunciado": "Se tienen $ 2 000. ¿Alcanzan para una polera de $ 1 450 y un jugo de $ 650?",
+          "pasos": [
+            "Total: 1 450 + 650 = 2 100.",
+            "2 100 es mayor que 2 000.",
+            "**No alcanza**: faltan $ 100."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Precios por cantidad",
+      "subtituloIndice": "Multiplicar y dividir con dinero",
+      "textoVoz": "Cuando se compran varias unidades iguales se multiplica. Cuando se reparte o se pregunta cuánto cuesta una, se divide.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Multiplicar y dividir"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Varias unidades",
+          "enunciado": "Un cuaderno cuesta $ 1 250. ¿Cuánto cuestan 4?",
+          "pasos": [
+            "Se multiplica 4 · 1 250.",
+            "4 · 1 000 = 4 000 y 4 · 250 = 1 000.",
+            "Cuestan **$ 5 000**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 7 · Precio de una unidad",
+          "enunciado": "Un pack de 6 lápices cuesta $ 2 400. ¿Cuánto cuesta cada lápiz?",
+          "pasos": [
+            "Se divide 2 400 : 6.",
+            "24 centenas entre 6 son 4 centenas.",
+            "Cada lápiz cuesta **$ 400**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 8 · Repartir entre amigos",
+          "enunciado": "Seis amigos juntan $ 7 200 y lo reparten en partes iguales. ¿Cuánto toca a cada uno?",
+          "pasos": [
+            "Se divide 7 200 : 6.",
+            "72 centenas : 6 = 12 centenas.",
+            "A cada uno le toca **$ 1 200**."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Estrategia",
+          "parrafos": [
+            "Si los números terminan en ceros, calcula con las cifras y luego recupera los ceros: 7 200 : 6 es 72 : 6 = 12, y las centenas vuelven a dar **1 200**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Comparar ofertas",
+      "subtituloIndice": "Decidir qué conviene",
+      "textoVoz": "Para comparar dos opciones se calcula el precio de la misma cantidad en cada una.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Comparar con el mismo criterio"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 9 · Pack o unidades",
+          "enunciado": "Una botella cuesta $ 800. Un pack de 3 cuesta $ 2 100. ¿Qué conviene?",
+          "pasos": [
+            "Tres botellas sueltas cuestan 3 · 800 = 2 400.",
+            "El pack cuesta 2 100.",
+            "Conviene el **pack**: se ahorran 2 400 - 2 100 = **$ 300**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 10 · Lleva 3, paga 2",
+          "enunciado": "Una polera cuesta $ 4 500 y hay una oferta: lleva 3 y paga 2. ¿Cuánto se ahorra?",
+          "pasos": [
+            "Sin oferta, 3 poleras cuestan 3 · 4 500 = 13 500.",
+            "Con oferta se pagan 2 · 4 500 = 9 000.",
+            "El ahorro es 13 500 - 9 000 = **$ 4 500**, el precio de una polera."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 11 · Ahorrar para una meta",
+          "enunciado": "Se quiere juntar $ 12 000 ahorrando $ 1 500 por semana. ¿Cuántas semanas se necesitan?",
+          "pasos": [
+            "Se pregunta cuántas veces cabe 1 500 en 12 000.",
+            "12 000 : 1 500 = 8, porque 8 · 1 500 = 12 000.",
+            "Se necesitan **8 semanas**."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Qué es más barato: 2 productos de $ 1 990 o uno de $ 3 900?",
+          "respuesta": "El de $ 3 900. Dos de $ 1 990 cuestan 2 · 2 000 - 20 = 3 980, que son $ 80 más."
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Varios pasos",
+      "subtituloIndice": "Dividir el problema en partes",
+      "textoVoz": "Algunos problemas exigen más de una operación. Se resuelven por etapas, escribiendo cada resultado.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Problemas de varias etapas"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Se identifica la pregunta final y se pregunta: «¿qué necesito saber antes?». Cada respuesta intermedia es un dato nuevo. Un esquema de barras ayuda a ver las partes."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 12 · Compra con vuelto",
+          "enunciado": "Juan compra 3 empanadas de $ 1 300 y una bebida de $ 1 100. Paga con $ 10 000. ¿Cuánto recibe de vuelto?",
+          "pasos": [
+            "Empanadas: 3 · 1 300 = 3 900.",
+            "Total: 3 900 + 1 100 = 5 000.",
+            "Vuelto: 10 000 - 5 000 = **$ 5 000**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 13 · Ganancia",
+          "enunciado": "Una feriante compró 5 cajas de fruta a $ 2 400 cada una y vendió todo en $ 15 000. ¿Cuánto ganó?",
+          "pasos": [
+            "Costo: 5 · 2 400 = 12 000.",
+            "Venta: 15 000.",
+            "Ganancia: 15 000 - 12 000 = **$ 3 000**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 14 · Sueldo semanal",
+          "enunciado": "Una persona recibe $ 4 500 por día y trabaja 5 días. Gasta $ 8 000 en la semana. ¿Cuánto le queda?",
+          "pasos": [
+            "Ingreso: 5 · 4 500 = 22 500.",
+            "Queda: 22 500 - 8 000.",
+            "Le quedan **$ 14 500**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Problemas no rutinarios",
+      "subtituloIndice": "Probar, ajustar y comprobar",
+      "textoVoz": "Cuando no hay un procedimiento directo, se prueban valores y se ajustan hasta cumplir todas las condiciones.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ensayo y error ordenado"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 15 · Monedas",
+          "enunciado": "Se tienen $ 2 000 en 8 monedas, algunas de $ 500 y otras de $ 100. ¿Cuántas hay de cada una?",
+          "pasos": [
+            "Se prueba con 3 monedas de $ 500: 1 500, y quedan 5 de $ 100: 500.",
+            "Total 1 500 + 500 = 2 000 y son 3 + 5 = 8 monedas.",
+            "Hay **3 de $ 500 y 5 de $ 100**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 16 · Una tabla ayuda",
+          "enunciado": "Con billetes de $ 1 000 y $ 2 000 se quiere pagar $ 7 000. ¿Qué combinaciones hay?",
+          "pasos": [
+            "Se prueba con cada cantidad de billetes de $ 2 000: 0, 1, 2 y 3.",
+            "Con 3 de $ 2 000 faltan 1 000: 1 billete. Con 2 faltan 3 000, con 1 faltan 5 000, con 0 faltan 7 000.",
+            "Hay **4 combinaciones**: 0 + 7, 1 + 5, 2 + 3 y 3 + 1."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Recomendación",
+          "parrafos": [
+            "Anota cada intento en una tabla. Si un valor se pasa, ajusta en la dirección contraria. Un problema no rutinario casi siempre tiene **más de un camino**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Errores y cierre",
+      "subtituloIndice": "Qué debes llevarte",
+      "textoVoz": "Revisa los errores más comunes antes de pasar a la práctica.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Resumen"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Situación",
+            "Operación"
+          ],
+          "filas": [
+            [
+              "Cuánto es en total",
+              "Suma"
+            ],
+            [
+              "Cuánto sobra o falta, vuelto",
+              "Resta"
+            ],
+            [
+              "Varias unidades iguales",
+              "Multiplicación"
+            ],
+            [
+              "Precio de una unidad, repartir",
+              "División"
+            ]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Errores que más se repiten",
+          "parrafos": [
+            "Usar una sola operación en un problema de varios pasos, no comprobar con una estimación y olvidar el signo $ o las unidades en la respuesta."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea final",
+          "parrafos": [
+            "Resolver bien un problema es **entender**, **planificar**, **calcular** y **comprobar**. El cálculo es solo una parte."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia para el OA 7. Referencias de alcance: Mineduc, Matemática 4.º Básico, problemas con dinero; Santillana, Casa del Saber Matemática 4.º, Unidad 6."
+        }
+      ]
+    }
+  ]
+}

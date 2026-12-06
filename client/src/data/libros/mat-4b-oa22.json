@@ -1,0 +1,517 @@
+{
+  "id": "mat-4b-oa22",
+  "oaId": "mat-4b-oa22",
+  "curso": "4.º Básico",
+  "asignatura": "Matemática",
+  "capituloEtiqueta": "Capítulo 12 · Longitudes",
+  "fuenteMineduc": "Currículum Mineduc, Matemática 4.º Básico, OA 22. Referencias: Texto del estudiante y Casa del Saber Santillana.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Medir longitudes",
+      "subtituloIndice": "De qué trata y qué palabras necesitas",
+      "textoVoz": "En esta guía vas a medir longitudes con regla y huincha, a pasar medidas de metros a centímetros y de centímetros a metros, y a resolver problemas.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "12",
+          "etiquetaUnidad": "Medición · OA 22",
+          "titulo": "Longitudes en metros y centímetros"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "La estatura de una persona, el largo de una cortina o la distancia de un salto se miden con unidades estandarizadas que todos entendemos igual."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Medir con una regla en centímetros.",
+            "Reconocer el metro como una unidad más grande.",
+            "Multiplicar y dividir por 10 y por 100."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Medir con el instrumento adecuado.",
+            "Expresar una longitud en metros o en centímetros.",
+            "Comparar, sumar y restar longitudes."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La **longitud** mide qué tan largo es algo. Las unidades estandarizadas de uso diario son **metro (m)** y **centímetro (cm)**. **1 metro equivale a 100 centímetros**. El centímetro se usa para objetos pequeños y el metro para distancias mayores."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 12.1 · Qué unidad usar",
+            "pie": "La unidad debe ser adecuada al objeto que se mide.",
+            "nodos": [
+              {
+                "titulo": "Centímetro",
+                "detalle": "un lápiz, un cuaderno, una mano"
+              },
+              {
+                "titulo": "Metro",
+                "detalle": "una sala, una puerta, una persona"
+              },
+              {
+                "titulo": "Regla",
+                "detalle": "mide hasta 30 cm, con precisión"
+              },
+              {
+                "titulo": "Huincha",
+                "detalle": "mide hasta varios metros"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "Pasar de una unidad a otra **no cambia la longitud**, solo cambia el número con que se expresa."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Instrumentos",
+      "subtituloIndice": "Cómo medir bien",
+      "textoVoz": "Medir bien exige elegir el instrumento y alinearlo correctamente.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Regla y huincha"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Apoya el **cero** del instrumento en un extremo del objeto.",
+            "Mantén el instrumento estirado y recto, sin inclinarlo.",
+            "Lee la marca donde termina el objeto.",
+            "Escribe la medida con su unidad: 27 cm, 2 m."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Leer una medida",
+          "enunciado": "Un lápiz va desde el 0 hasta la marca de 15 en una regla en centímetros. ¿Cuánto mide?",
+          "pasos": [
+            "Se comienza en el 0 del instrumento.",
+            "El extremo termina en 15.",
+            "Mide **15 cm**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Un error común",
+          "enunciado": "Un lápiz se apoya desde la marca 2 hasta la marca 17. ¿Cuánto mide?",
+          "pasos": [
+            "No se comenzó en 0: no se puede leer el número final.",
+            "Se resta: 17 - 2 = 15.",
+            "Mide **15 cm**, igual que antes."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Empezar a medir desde el borde de la regla y no desde el cero. Algunos instrumentos tienen un pequeño borde antes de la marca de 0."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "De metros a centímetros",
+      "subtituloIndice": "Multiplicar por 100",
+      "textoVoz": "Como 1 metro tiene 100 centímetros, pasar de metros a centímetros es multiplicar por 100.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Metros a centímetros"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 12.2 · De 3 m a centímetros",
+            "pie": "Se multiplica por 100.",
+            "pasos": [
+              {
+                "etiqueta": "Dato",
+                "expresion": "3 m",
+                "detalle": "medida en metros"
+              },
+              {
+                "etiqueta": "Equivalencia",
+                "expresion": "1 m = 100 cm",
+                "detalle": "cada metro vale 100"
+              },
+              {
+                "etiqueta": "Operación",
+                "expresion": "3 · 100",
+                "detalle": "cada metro se cambia"
+              },
+              {
+                "etiqueta": "Resultado",
+                "expresion": "300 cm",
+                "detalle": "es la misma longitud"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Metros completos",
+          "enunciado": "Expresa 6 m en centímetros.",
+          "pasos": [
+            "6 · 100 = 600.",
+            "Se agregan dos ceros.",
+            "6 m equivalen a **600 cm**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Metros y centímetros",
+          "enunciado": "Expresa 1 m 60 cm solo en centímetros.",
+          "pasos": [
+            "1 m son 100 cm.",
+            "100 + 60 = 160.",
+            "Equivale a **160 cm**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Con pocos centímetros",
+          "enunciado": "Expresa 2 m 5 cm en centímetros.",
+          "pasos": [
+            "2 m son 200 cm.",
+            "200 + 5 = 205.",
+            "Equivale a **205 cm**; el 0 de las decenas se mantiene."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "De centímetros a metros",
+      "subtituloIndice": "Dividir por 100",
+      "textoVoz": "Pasar de centímetros a metros es lo contrario: se divide por 100.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Centímetros a metros"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Para saber cuántos metros completos hay en una medida en centímetros, se divide entre 100. El cociente son los metros y el **resto** son los centímetros sobrantes."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Centímetros exactos",
+          "enunciado": "Expresa 500 cm en metros.",
+          "pasos": [
+            "500 : 100 = 5.",
+            "No sobra nada.",
+            "500 cm equivalen a **5 m**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 7 · Con centímetros sobrantes",
+          "enunciado": "Expresa 350 cm en metros y centímetros.",
+          "pasos": [
+            "350 : 100 = 3 y sobran 50.",
+            "Hay 3 m completos y 50 cm.",
+            "350 cm = **3 m 50 cm**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 8 · Estatura",
+          "enunciado": "Julián mide 134 cm. ¿Cuántos metros y centímetros son?",
+          "pasos": [
+            "134 : 100 = 1 y sobran 34.",
+            "1 m completo y 34 cm.",
+            "Julián mide **1 m 34 cm**."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Medida",
+            "Equivalente"
+          ],
+          "filas": [
+            [
+              "2 m",
+              "200 cm"
+            ],
+            [
+              "1 m 75 cm",
+              "175 cm"
+            ],
+            [
+              "420 cm",
+              "4 m 20 cm"
+            ],
+            [
+              "90 cm",
+              "0 m 90 cm"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Comparar y ordenar",
+      "subtituloIndice": "Una sola unidad",
+      "textoVoz": "Para comparar longitudes hay que expresarlas en la misma unidad.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Pasar todo a centímetros"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "No se pueden comparar 2 m y 190 cm mirando solo los números. Se convierte una de ellas para que ambas queden en la misma unidad: 2 m = 200 cm."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 9 · Comparar",
+          "enunciado": "¿Qué es mayor: 2 m 5 cm o 190 cm?",
+          "pasos": [
+            "2 m 5 cm = 200 + 5 = 205 cm.",
+            "Se compara 205 cm con 190 cm.",
+            "**205 cm > 190 cm**; es mayor 2 m 5 cm."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 10 · Ordenar",
+          "enunciado": "Ordena de menor a mayor: 1 m 20 cm, 98 cm, 1 m y 150 cm.",
+          "pasos": [
+            "En centímetros: 120, 98, 100 y 150.",
+            "Orden numérico: 98 < 100 < 120 < 150.",
+            "Orden: **98 cm, 1 m, 1 m 20 cm, 150 cm**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Decir que 98 es menor que 2 y por eso 98 cm es menor que 2 m. Hay que **igualar las unidades** antes de comparar: 98 cm es menor que 200 cm."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Sumar y restar",
+      "subtituloIndice": "Operar con longitudes",
+      "textoVoz": "Las longitudes se suman y se restan como cualquier número, siempre que estén en la misma unidad.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Operar en una misma unidad"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 11 · Suma",
+          "enunciado": "Un listón mide 1 m 75 cm y otro 2 m 50 cm. ¿Cuánto miden juntos?",
+          "pasos": [
+            "En centímetros: 175 + 250 = 425.",
+            "425 : 100 = 4 y sobran 25.",
+            "Miden **4 m 25 cm**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 12 · Resta",
+          "enunciado": "De una cinta de 5 m se corta 1 m 80 cm. ¿Cuánto queda?",
+          "pasos": [
+            "En centímetros: 500 - 180.",
+            "500 - 180 = 320.",
+            "Quedan **3 m 20 cm**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 13 · Comparar alturas",
+          "enunciado": "Julián mide 134 cm y su profesor 1 m 78 cm. ¿Cuántos centímetros más mide el profesor?",
+          "pasos": [
+            "El profesor mide 178 cm.",
+            "178 - 134 = 44.",
+            "Mide **44 cm más**."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Estrategia",
+          "parrafos": [
+            "Si la resta mezcla metros y centímetros, **pasa todo a centímetros**, resta y luego vuelve a metros."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Estimar y elegir",
+      "subtituloIndice": "Qué medida es razonable",
+      "textoVoz": "Estimar la longitud de un objeto ayuda a revisar si una medida es posible.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Referentes personales"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Objeto",
+            "Medida razonable"
+          ],
+          "filas": [
+            [
+              "Ancho de un dedo",
+              "1 cm"
+            ],
+            [
+              "Largo de un lápiz",
+              "15 cm"
+            ],
+            [
+              "Alto de una puerta",
+              "2 m"
+            ],
+            [
+              "Ancho de una sala de clases",
+              "6 m"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 14 · Elegir la unidad",
+          "enunciado": "¿Qué unidad conviene para medir el largo de una cancha?",
+          "pasos": [
+            "La cancha es mucho más larga que una regla.",
+            "Con centímetros daría un número enorme.",
+            "Conviene el **metro**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 15 · Detectar un error",
+          "enunciado": "Alguien dice que un lápiz mide 15 m. ¿Es razonable?",
+          "pasos": [
+            "15 m es más que el largo de una sala.",
+            "Un lápiz mide cerca de 15 cm.",
+            "Hay un error de unidad: son **15 cm**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Problemas",
+      "subtituloIndice": "Usar longitudes en la vida diaria",
+      "textoVoz": "Los problemas de longitud combinan medición, conversión y operaciones.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Situaciones"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 16 · Cortar partes iguales",
+          "enunciado": "De una cinta de 4 m se cortan trozos de 50 cm. ¿Cuántos trozos salen?",
+          "pasos": [
+            "4 m = 400 cm.",
+            "400 : 50 = 8.",
+            "Salen **8 trozos**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 17 · Tela que sobra",
+          "enunciado": "Se tienen 6 m de tela y se usan 275 cm. ¿Cuánta queda?",
+          "pasos": [
+            "6 m = 600 cm.",
+            "600 - 275 = 325 cm.",
+            "Quedan **3 m 25 cm**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 18 · Saltos",
+          "enunciado": "Una niña da 3 saltos de 85 cm cada uno. ¿Qué distancia recorre?",
+          "pasos": [
+            "Se multiplica 3 · 85.",
+            "3 · 80 = 240 y 3 · 5 = 15, en total 255.",
+            "Recorre 255 cm, es decir, **2 m 55 cm**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Cierre de la guía",
+      "subtituloIndice": "Qué debes llevarte",
+      "textoVoz": "Repasa lo esencial antes de pasar a la práctica.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Resumen"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Idea",
+            "Qué recordar"
+          ],
+          "filas": [
+            [
+              "Equivalencia",
+              "1 m = 100 cm"
+            ],
+            [
+              "De m a cm",
+              "Se multiplica por 100"
+            ],
+            [
+              "De cm a m",
+              "Se divide por 100; el resto son centímetros"
+            ],
+            [
+              "Comparar",
+              "Siempre en la misma unidad"
+            ]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Errores que más se repiten",
+          "parrafos": [
+            "Medir sin partir del cero, olvidar los ceros al convertir y comparar números con unidades distintas."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Para saber más",
+          "parrafos": [
+            "Hay otras unidades: **1 cm = 10 mm** para medidas muy pequeñas y **1 km = 1 000 m** para distancias grandes. La idea de convertir es siempre la misma."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia para el OA 22. Referencias de alcance: Mineduc, Matemática 4.º Básico, medición de longitudes; Santillana, Casa del Saber Matemática 4.º, Unidad 4."
+        }
+      ]
+    }
+  ]
+}

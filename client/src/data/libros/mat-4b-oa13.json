@@ -1,0 +1,491 @@
+{
+  "id": "mat-4b-oa13",
+  "oaId": "mat-4b-oa13",
+  "curso": "4.º Básico",
+  "asignatura": "Matemática",
+  "capituloEtiqueta": "Capítulo 8 · Patrones numéricos",
+  "fuenteMineduc": "Currículum Mineduc, Matemática 4.º Básico, OA 13. Referencias: Texto del estudiante y Casa del Saber Santillana.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Patrones",
+      "subtituloIndice": "De qué trata y qué palabras necesitas",
+      "textoVoz": "En esta guía vas a descubrir patrones numéricos en listas y en tablas, a describir su regla con palabras y a usarla para predecir valores.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "8",
+          "etiquetaUnidad": "Patrones · OA 13",
+          "titulo": "Patrones numéricos en tablas"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "El valor de un pasaje según los kilómetros, las mesas necesarias para un grupo de invitados o los ahorros semanales siguen reglas que se pueden descubrir y anticipar."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Contar de 2 en 2, de 5 en 5 y de 10 en 10.",
+            "Sumar, restar, multiplicar y dividir con números naturales.",
+            "Leer una tabla de dos columnas."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Reconocer la regla de un patrón en una lista.",
+            "Completar tablas y encontrar valores que faltan.",
+            "Predecir términos lejanos con la regla."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un **patrón numérico** es una secuencia de números que sigue una **regla**. Cada número de la secuencia es un **término**. Una regla dice qué operación se aplica de un término al siguiente, o de un valor de entrada a uno de salida."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 8.1 · Elementos de un patrón",
+            "pie": "Cada parte del patrón tiene un papel.",
+            "nodos": [
+              {
+                "titulo": "Término",
+                "detalle": "cada número de la secuencia"
+              },
+              {
+                "titulo": "Regla",
+                "detalle": "la operación que genera el patrón"
+              },
+              {
+                "titulo": "Tabla",
+                "detalle": "ordena entradas y salidas"
+              },
+              {
+                "titulo": "Predicción",
+                "detalle": "usar la regla para hallar un valor lejano"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "Descubrir un patrón es encontrar **qué se repite**: la operación, el salto o la relación entre dos columnas."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Patrones que crecen",
+      "subtituloIndice": "Sumar siempre lo mismo",
+      "textoVoz": "En un patrón aditivo, de un término al siguiente se suma siempre la misma cantidad.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Regla de suma"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Se calcula la **diferencia** entre dos términos seguidos: si siempre es la misma, la regla es sumar esa cantidad. Con la regla se completan los términos que faltan."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Hallar la regla",
+          "enunciado": "En 3, 8, 13, 18, ..., ¿cuál es la regla y qué números siguen?",
+          "pasos": [
+            "8 - 3 = 5, 13 - 8 = 5 y 18 - 13 = 5.",
+            "La regla es **sumar 5**.",
+            "Siguen 18 + 5 = 23 y 23 + 5 = **28**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Término que falta",
+          "enunciado": "Completa: 12, __, 24, 30.",
+          "pasos": [
+            "Del 24 al 30 hay 6, así que se suma 6.",
+            "El término que falta es 12 + 6.",
+            "Falta el **18**."
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "recta_numerica",
+            "rotulo": "Figura 8.2 · Saltos de 5",
+            "pie": "Cada término está cinco unidades después del anterior.",
+            "min": 0,
+            "max": 25,
+            "paso": 5,
+            "puntos": [
+              {
+                "valor": 3,
+                "etiqueta": "3"
+              },
+              {
+                "valor": 8,
+                "etiqueta": "8"
+              },
+              {
+                "valor": 13,
+                "etiqueta": "13"
+              },
+              {
+                "valor": 18,
+                "etiqueta": "18"
+              },
+              {
+                "valor": 23,
+                "etiqueta": "23"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Calcular la diferencia entre **dos términos separados** y suponer que es el salto. Se debe comparar siempre **términos seguidos**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Patrones que decrecen",
+      "subtituloIndice": "Restar siempre lo mismo",
+      "textoVoz": "Algunos patrones disminuyen: en cada paso se resta la misma cantidad.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Regla de resta"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Si cada término es menor que el anterior en la misma cantidad, la regla es **restar** esa cantidad. Puede verificarse porque la diferencia es siempre igual, aunque con signo negativo."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Regla de resta",
+          "enunciado": "En 50, 46, 42, 38, ..., ¿qué sigue?",
+          "pasos": [
+            "50 - 46 = 4, 46 - 42 = 4 y 42 - 38 = 4.",
+            "La regla es **restar 4**.",
+            "Siguen 38 - 4 = 34 y **30**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Con dinero",
+          "enunciado": "Se tienen $ 2 000 y cada día se gastan $ 250. Escribe el saldo por 4 días.",
+          "pasos": [
+            "Día 1: 2 000 - 250 = 1 750.",
+            "Día 2: 1 500. Día 3: 1 250. Día 4: 1 000.",
+            "Saldos: **1 750, 1 500, 1 250 y 1 000**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · ¿Hasta cuándo?",
+          "enunciado": "Con la regla anterior, ¿en qué día se acaba el dinero?",
+          "pasos": [
+            "Cada día baja 250 y se parte de 2 000.",
+            "2 000 : 250 = 8.",
+            "El dinero se acaba el día **8**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Patrones con multiplicación",
+      "subtituloIndice": "Crecer cada vez más rápido",
+      "textoVoz": "Si cada término se obtiene multiplicando por un mismo número, el patrón crece mucho más rápido que uno aditivo.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Regla de multiplicación"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Se dividen dos términos seguidos: si el cociente es siempre el mismo, la regla es **multiplicar por ese número**. Con una regla de división, el patrón decrece."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Doble",
+          "enunciado": "En 1, 2, 4, 8, 16, ..., ¿cuál es la regla?",
+          "pasos": [
+            "2 : 1 = 2, 4 : 2 = 2 y 8 : 4 = 2.",
+            "La regla es **multiplicar por 2**.",
+            "Siguen 32 y 64."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 7 · Por 3",
+          "enunciado": "En 2, 6, 18, ..., ¿qué sigue?",
+          "pasos": [
+            "6 : 2 = 3 y 18 : 6 = 3.",
+            "La regla es multiplicar por 3.",
+            "Siguen **54** y 162."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 8 · Dividir",
+          "enunciado": "En 80, 40, 20, 10, ..., ¿qué sigue?",
+          "pasos": [
+            "80 : 2 = 40, 40 : 2 = 20 y 20 : 2 = 10.",
+            "La regla es **dividir por 2**.",
+            "Sigue 10 : 2 = **5**."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Secuencia",
+            "Regla"
+          ],
+          "filas": [
+            [
+              "2, 5, 8, 11",
+              "sumar 3"
+            ],
+            [
+              "30, 25, 20, 15",
+              "restar 5"
+            ],
+            [
+              "3, 6, 12, 24",
+              "multiplicar por 2"
+            ],
+            [
+              "64, 32, 16, 8",
+              "dividir por 2"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Tablas",
+      "subtituloIndice": "Entrada y salida",
+      "textoVoz": "Una tabla relaciona dos columnas. La regla indica cómo pasar de un valor de la columna de entrada al de salida.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Reglas en tablas"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En una tabla, **a cada entrada le corresponde una salida**. Para hallar la regla, se prueban las operaciones con la primera pareja y se comprueba con las demás."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Entrada",
+            "4",
+            "7",
+            "10",
+            "20"
+          ],
+          "filas": [
+            [
+              "Salida",
+              "9",
+              "12",
+              "15",
+              "?"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 9 · Regla de suma",
+          "enunciado": "En la tabla anterior, ¿qué regla relaciona entrada y salida? ¿Cuál es la salida para 20?",
+          "pasos": [
+            "9 - 4 = 5, 12 - 7 = 5 y 15 - 10 = 5.",
+            "La regla es **sumar 5**.",
+            "Para la entrada 20, la salida es 20 + 5 = **25**."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Entrada",
+            "3",
+            "5",
+            "8",
+            "10"
+          ],
+          "filas": [
+            [
+              "Salida",
+              "12",
+              "20",
+              "32",
+              "?"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 10 · Regla de multiplicación",
+          "enunciado": "¿Qué regla cumple esta tabla? ¿Cuánto es la salida para 10?",
+          "pasos": [
+            "12 : 3 = 4, 20 : 5 = 4 y 32 : 8 = 4.",
+            "La regla es **multiplicar por 4**.",
+            "Para la entrada 10, la salida es 10 · 4 = **40**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Predecir",
+      "subtituloIndice": "Calcular un término lejano sin escribir todos",
+      "textoVoz": "Con la regla de la tabla se puede hallar cualquier valor sin construir toda la lista.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Usar la regla"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 11 · Mesas",
+          "enunciado": "En una fiesta, cada mesa tiene 4 personas. Completa: 1 mesa, 4; 2 mesas, 8; 3 mesas, 12. ¿Cuántas personas hay con 10 y con 25 mesas?",
+          "pasos": [
+            "La salida se obtiene multiplicando por 4.",
+            "Con 10 mesas: 10 · 4 = 40.",
+            "Con 25 mesas: 25 · 4 = **100** personas."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 12 · Ahorro",
+          "enunciado": "Se ahorran $ 500 por semana. ¿Cuánto hay en la semana 12?",
+          "pasos": [
+            "Cada semana se agrega 500: el total es semana · 500.",
+            "12 · 500 = 6 000.",
+            "Hay **$ 6 000**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 13 · Diferencia de edad",
+          "enunciado": "Pedro tiene 3 años menos que Ana. Si Ana tiene 10, 12 y 15, ¿cuántos años tiene Pedro?",
+          "pasos": [
+            "La regla es restar 3 a la edad de Ana.",
+            "10 - 3 = 7 y 12 - 3 = 9.",
+            "Con 15, Pedro tiene **12** años."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "En 7, 14, 21, 28, ¿la regla es sumar 7 o multiplicar por 7?",
+          "respuesta": "Depende de cómo se mire: de un término al siguiente se **suma 7**. En una tabla de posición 1, 2, 3, 4, el término se obtiene **multiplicando la posición por 7**."
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Problemas",
+      "subtituloIndice": "Patrones en situaciones",
+      "textoVoz": "Los patrones aparecen al armar figuras, al contar y al comparar costos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Aplicaciones"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 14 · Palitos",
+          "enunciado": "Un triángulo usa 3 palitos, dos triángulos separados usan 6 y tres usan 9. ¿Cuántos palitos se necesitan para 7 triángulos?",
+          "pasos": [
+            "La regla es multiplicar por 3.",
+            "7 · 3 = 21.",
+            "Se necesitan **21** palitos."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 15 · Pasajes",
+          "enunciado": "Un pasaje cuesta $ 600 por persona. ¿Cuánto pagan 3, 5 y 8 personas?",
+          "pasos": [
+            "La regla es multiplicar por 600.",
+            "3 · 600 = 1 800 y 5 · 600 = 3 000.",
+            "8 · 600 = **4 800**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 16 · Detectar el error",
+          "enunciado": "Un estudiante dice que en 5, 9, 13, 17 se suma 5. ¿Es correcto?",
+          "pasos": [
+            "9 - 5 = 4 y 13 - 9 = 4.",
+            "La diferencia entre términos seguidos es 4.",
+            "La regla es **sumar 4**, no 5."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Cierre de la guía",
+      "subtituloIndice": "Qué debes llevarte",
+      "textoVoz": "Repasa lo esencial antes de pasar a la práctica.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Resumen"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Idea",
+            "Qué recordar"
+          ],
+          "filas": [
+            [
+              "Regla aditiva",
+              "La diferencia entre términos seguidos es siempre igual"
+            ],
+            [
+              "Regla multiplicativa",
+              "El cociente entre términos seguidos es siempre igual"
+            ],
+            [
+              "Tabla",
+              "A cada entrada le corresponde una salida con la misma regla"
+            ],
+            [
+              "Predecir",
+              "Con la regla se calcula cualquier valor"
+            ]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Errores que más se repiten",
+          "parrafos": [
+            "Mirar solo un par de números, comparar términos no consecutivos y no comprobar la regla con todos los datos."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea final",
+          "parrafos": [
+            "Un patrón es una **regla que se repite**. Si la descubres y la compruebas, puedes predecir lo que viene."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia para el OA 13. Referencias de alcance: Mineduc, Matemática 4.º Básico, patrones numéricos en tablas; Santillana, Casa del Saber Matemática 4.º, Unidad 3."
+        }
+      ]
+    }
+  ]
+}

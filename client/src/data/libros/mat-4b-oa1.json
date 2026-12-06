@@ -1,0 +1,663 @@
+{
+  "id": "mat-4b-oa1",
+  "oaId": "mat-4b-oa1",
+  "curso": "4.º Básico",
+  "asignatura": "Matemática",
+  "capituloEtiqueta": "Capítulo 1 · Números hasta 10 000",
+  "fuenteMineduc": "Currículum Mineduc, Matemática 4.º Básico, OA 1. Referencias: Texto del estudiante y Casa del Saber Santillana.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Los números grandes",
+      "subtituloIndice": "De qué trata y qué palabras necesitas",
+      "textoVoz": "En esta guía vas a leer, escribir, comparar y ordenar números de hasta cinco cifras, como los que aparecen en precios, distancias y cantidades de personas.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "1",
+          "etiquetaUnidad": "Números · OA 1",
+          "titulo": "Números hasta 10 000: leer, armar y comparar"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Cuántas personas caben en un estadio, cuánto cuesta una bicicleta o cuántos pasos das en una semana: todo eso se expresa con números de cuatro y cinco cifras."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Leer y escribir números hasta 1 000.",
+            "Reconocer unidades, decenas y centenas.",
+            "Contar de 1 en 1, de 10 en 10 y de 100 en 100."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Escribir y nombrar cantidades de cinco cifras.",
+            "Explicar cuánto vale cada dígito según su lugar.",
+            "Descomponer, comparar y ordenar estos números."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Nuestro sistema de numeración es **decimal**: agrupa de 10 en 10. Diez unidades forman una **decena**, diez decenas forman una **centena** y diez centenas forman una **unidad de mil**."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 1.1 · Agrupar de diez en diez",
+            "pie": "Cada grupo nuevo reúne diez grupos del lugar anterior.",
+            "nodos": [
+              {
+                "titulo": "Unidad (U)",
+                "detalle": "1 elemento suelto"
+              },
+              {
+                "titulo": "Decena (D)",
+                "detalle": "10 unidades"
+              },
+              {
+                "titulo": "Centena (C)",
+                "detalle": "10 decenas, es decir 100 unidades"
+              },
+              {
+                "titulo": "Unidad de mil (UM)",
+                "detalle": "10 centenas, es decir 1 000 unidades"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "Un mismo dígito **vale distinto según el lugar** en que está escrito. En 3 333, cada 3 vale 3 000, 300, 30 y 3."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Lugares y lectura",
+      "subtituloIndice": "Cómo se lee un número de cuatro cifras",
+      "textoVoz": "Para leer un número, primero miras cuántas unidades de mil tiene y después avanzas hacia la derecha.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "La tabla de valor posicional"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Cada cifra de un número ocupa un **lugar**. De derecha a izquierda están las unidades, las decenas, las centenas y las unidades de mil. Un número de 4 cifras tiene los cuatro lugares ocupados."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Número",
+            "UM",
+            "C",
+            "D",
+            "U"
+          ],
+          "filas": [
+            [
+              "2 305",
+              "2",
+              "3",
+              "0",
+              "5"
+            ],
+            [
+              "6 040",
+              "6",
+              "0",
+              "4",
+              "0"
+            ],
+            [
+              "9 999",
+              "9",
+              "9",
+              "9",
+              "9"
+            ],
+            [
+              "1 000",
+              "1",
+              "0",
+              "0",
+              "0"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Así, 2 305 se lee «dos mil trescientos cinco», 6 040 se lee «seis mil cuarenta» y 1 000 se lee «mil»."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Leer un número",
+          "enunciado": "Lee y escribe con palabras el número 4 718.",
+          "pasos": [
+            "Hay 4 unidades de mil: **cuatro mil**.",
+            "Quedan 7 centenas, 1 decena y 8 unidades: setecientos dieciocho.",
+            "Se lee **cuatro mil setecientos dieciocho**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Escribir con cifras",
+          "enunciado": "Escribe con cifras: tres mil ochenta y dos.",
+          "pasos": [
+            "Tres mil: 3 en las unidades de mil.",
+            "No se nombran las centenas: hay **0 centenas**.",
+            "Ochenta: 8 decenas. Dos: 2 unidades. El número es **3 082**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Escribir el número tal como suena: «tres mil ochenta y dos» no es 3 000 82. Los **lugares vacíos se rellenan con cero** para que cada cifra quede en su sitio."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Valor de cada dígito",
+      "subtituloIndice": "Mismo dígito, distinto valor",
+      "textoVoz": "El valor de una cifra depende del lugar donde está. El mismo dígito puede valer mucho o poco.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Valor posicional"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El **valor posicional** de un dígito es lo que vale por el lugar que ocupa. Se obtiene multiplicando el dígito por el valor de su lugar: unidades 1, decenas 10, centenas 100 y unidades de mil 1 000."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Dígito",
+            "Lugar",
+            "Cuenta",
+            "Valor"
+          ],
+          "filas": [
+            [
+              "5 en 5 462",
+              "UM",
+              "5 · 1 000",
+              "5 000"
+            ],
+            [
+              "4 en 5 462",
+              "C",
+              "4 · 100",
+              "400"
+            ],
+            [
+              "6 en 5 462",
+              "D",
+              "6 · 10",
+              "60"
+            ],
+            [
+              "2 en 5 462",
+              "U",
+              "2 · 1",
+              "2"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Comparar valores",
+          "enunciado": "En 7 177, ¿cuánto vale cada 7?",
+          "pasos": [
+            "El primer 7 está en las unidades de mil: **7 000**.",
+            "El segundo 7 está en las decenas: **70**.",
+            "El tercer 7 está en las unidades: **7**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Cambiar un lugar",
+          "enunciado": "En 3 456 se cambia el 4 por un 9. ¿Qué número queda y cuánto aumentó?",
+          "pasos": [
+            "El 4 estaba en las centenas y ahora hay un 9: queda **3 956**.",
+            "La diferencia es 900 - 400 = **500**.",
+            "El número aumentó en 500."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Cuántas centenas hay en 2 300? ¿Y en 2 000?",
+          "respuesta": "En 2 300 hay **23 centenas** (2 000 son 20 centenas y 300 son 3). En 2 000 hay **20 centenas**."
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Descomponer",
+      "subtituloIndice": "Armar y desarmar un número",
+      "textoVoz": "Un número se puede escribir como una suma de los valores de sus cifras. Esa suma se llama descomposición.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Descomposición aditiva"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Descomponer un número es escribirlo como suma de lo que vale cada una de sus cifras. Esa escritura también se llama **notación desarrollada**."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 1.2 · Descomponer 5 462",
+            "pie": "Cada paso separa un lugar del número.",
+            "pasos": [
+              {
+                "etiqueta": "Miles",
+                "expresion": "5 000",
+                "detalle": "5 unidades de mil"
+              },
+              {
+                "etiqueta": "Centenas",
+                "expresion": "400",
+                "detalle": "4 centenas"
+              },
+              {
+                "etiqueta": "Decenas",
+                "expresion": "60",
+                "detalle": "6 decenas"
+              },
+              {
+                "etiqueta": "Unidades",
+                "expresion": "2",
+                "detalle": "2 unidades"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Descomponer",
+          "enunciado": "Descompón 6 905 de forma aditiva.",
+          "pasos": [
+            "6 unidades de mil valen 6 000.",
+            "9 centenas valen 900, hay 0 decenas y 5 unidades.",
+            "**6 905 = 6 000 + 900 + 5**. No se escribe el lugar vacío."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Componer",
+          "enunciado": "¿Qué número es 8 000 + 60 + 3?",
+          "pasos": [
+            "Faltan las centenas: hay 0.",
+            "Ubica cada valor: 8 en UM, 0 en C, 6 en D y 3 en U.",
+            "El número es **8 063**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 7 · Con multiplicaciones",
+          "enunciado": "Escribe 4 207 usando multiplicaciones.",
+          "pasos": [
+            "**4 · 1 000 + 2 · 100 + 0 · 10 + 7 · 1**.",
+            "Calcula: 4 000 + 200 + 0 + 7 = **4 207**."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Para recordar",
+          "parrafos": [
+            "Componer es sumar los valores y obtener el número. Descomponer es separar el número en los valores de sus cifras."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Contar y secuencias",
+      "subtituloIndice": "Saltos de 10, de 100 y de 1 000",
+      "textoVoz": "Contar con saltos largos ayuda a moverse por los números grandes. Cada tipo de salto cambia un solo lugar del número.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Contar hacia adelante y hacia atrás"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Cuando cuentas **de 10 en 10** cambia la cifra de las decenas. De **100 en 100** cambia la de las centenas y de **1 000 en 1 000** cambia la de las unidades de mil. Las demás cifras se mantienen, salvo cuando se pasa de 9 a 10 en ese lugar."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "recta_numerica",
+            "rotulo": "Figura 1.3 · Saltos de mil en mil",
+            "pie": "Los saltos se ubican sobre la recta numérica.",
+            "min": 0,
+            "max": 5000,
+            "paso": 1000,
+            "puntos": [
+              {
+                "valor": 0,
+                "etiqueta": "0"
+              },
+              {
+                "valor": 1000,
+                "etiqueta": "1 000"
+              },
+              {
+                "valor": 2000,
+                "etiqueta": "2 000"
+              },
+              {
+                "valor": 3000,
+                "etiqueta": "3 000"
+              },
+              {
+                "valor": 4000,
+                "etiqueta": "4 000"
+              },
+              {
+                "valor": 5000,
+                "etiqueta": "5 000"
+              }
+            ],
+            "salto": {
+              "desde": 1000,
+              "hasta": 4000,
+              "etiqueta": "+ 3 000"
+            }
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 8 · De 100 en 100",
+          "enunciado": "Continúa: 4 250, 4 350, 4 450, ...",
+          "pasos": [
+            "Cada número aumenta 100: cambia la cifra de las centenas.",
+            "4 450 + 100 = 4 550. Luego 4 650.",
+            "Siguen **4 550 y 4 650**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 9 · Hacia atrás",
+          "enunciado": "Cuenta de 10 en 10 hacia atrás desde 3 020.",
+          "pasos": [
+            "3 020 - 10 = 3 010.",
+            "3 010 - 10 = 3 000.",
+            "3 000 - 10 = **2 990**: al pasar un mil se «prestan» diez decenas."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 10 · Anterior y posterior",
+          "enunciado": "¿Cuál es el número anterior y el posterior a 6 999?",
+          "pasos": [
+            "Anterior: 6 999 - 1 = **6 998**.",
+            "Posterior: 6 999 + 1 = **7 000**; nueve unidades más una forman una decena y así hasta el mil."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Comparar",
+      "subtituloIndice": "Mayor, menor e igual",
+      "textoVoz": "Para saber cuál número es mayor se compara cifra por cifra, empezando por la izquierda.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Reglas para comparar"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Cuenta las cifras: el número con más cifras es mayor.",
+            "Si tienen las mismas cifras, compara las unidades de mil.",
+            "Si son iguales, compara las centenas, luego las decenas y por último las unidades.",
+            "Escribe el símbolo: **>** (mayor que), **<** (menor que) o **=** (igual a)."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 11 · Distinta cantidad de cifras",
+          "enunciado": "Compara 987 y 1 002.",
+          "pasos": [
+            "987 tiene 3 cifras y 1 002 tiene 4.",
+            "El número con más cifras es mayor.",
+            "**987 < 1 002**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 12 · Mismas cifras",
+          "enunciado": "Compara 5 380 y 5 308.",
+          "pasos": [
+            "Las unidades de mil son iguales: 5 y 5.",
+            "Las centenas también: 3 y 3.",
+            "Las decenas: 8 > 0. Entonces **5 380 > 5 308**."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Comparación",
+            "Resultado",
+            "Cómo se lee"
+          ],
+          "filas": [
+            [
+              "6 120 y 6 210",
+              "6 120 < 6 210",
+              "seis mil ciento veinte es menor que seis mil doscientos diez"
+            ],
+            [
+              "9 001 y 8 999",
+              "9 001 > 8 999",
+              "nueve mil uno es mayor que ocho mil novecientos noventa y nueve"
+            ],
+            [
+              "4 444 y 4 444",
+              "4 444 = 4 444",
+              "son iguales"
+            ]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Comparar solo la **última cifra** o pensar que un número con cifras «más altas» es mayor. Siempre se parte por el lugar de más valor, a la izquierda."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Ordenar",
+      "subtituloIndice": "De menor a mayor y de mayor a menor",
+      "textoVoz": "Ordenar es aplicar la comparación a una lista completa de números.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ordenar una lista"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Para ordenar varios números compara primero cuántas cifras tienen, luego agrúpalos por unidades de mil y dentro de cada grupo revisa lo que sigue hacia la derecha. Una **recta numérica** también muestra el orden: más a la derecha es mayor."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 13 · Orden creciente",
+          "enunciado": "Ordena de menor a mayor: 3 450, 3 045, 3 504, 3 405.",
+          "pasos": [
+            "Todos tienen 3 unidades de mil. Compara las centenas: 0, 4, 4 y 5.",
+            "3 045 tiene la menor. Entre 3 450 y 3 405 (4 centenas) se mira la decena: 5 > 0.",
+            "Orden: **3 045 < 3 405 < 3 450 < 3 504**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 14 · Orden decreciente",
+          "enunciado": "Ordena de mayor a menor: 870, 8 070, 807, 8 700.",
+          "pasos": [
+            "Con 4 cifras: 8 070 y 8 700. Con 3 cifras: 870 y 807.",
+            "Entre los de 4 cifras, 8 700 > 8 070. Entre los de 3, 870 > 807.",
+            "Orden: **8 700 > 8 070 > 870 > 807**."
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "recta_numerica",
+            "rotulo": "Figura 1.4 · Ubicar números en la recta",
+            "pie": "Cuanto más a la derecha, mayor es el número.",
+            "min": 3000,
+            "max": 3600,
+            "paso": 100,
+            "puntos": [
+              {
+                "valor": 3045,
+                "etiqueta": "3 045"
+              },
+              {
+                "valor": 3405,
+                "etiqueta": "3 405"
+              },
+              {
+                "valor": 3450,
+                "etiqueta": "3 450"
+              },
+              {
+                "valor": 3504,
+                "etiqueta": "3 504"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Cuál es el mayor número de cuatro cifras que se puede formar con 3, 8, 0 y 5, sin repetir?",
+          "respuesta": "Se ponen las cifras de mayor a menor: **8 530**. El menor, sin empezar con 0, es **3 058**."
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Usar los números",
+      "subtituloIndice": "Situaciones de la vida diaria",
+      "textoVoz": "Los números de cuatro cifras aparecen en dinero, medidas y conteos. Saber leerlos y compararlos permite decidir.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Aplicaciones"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 15 · Precios",
+          "enunciado": "Una bicicleta cuesta $ 4 990 y una mochila $ 4 099. ¿Cuál es más cara?",
+          "pasos": [
+            "Ambos precios tienen 4 cifras y las mismas unidades de mil.",
+            "Centenas: 9 > 0.",
+            "La bicicleta es más cara: **4 990 > 4 099**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 16 · Estimar un entero cercano",
+          "enunciado": "¿A qué centena está más cerca 2 874: 2 800 o 2 900?",
+          "pasos": [
+            "Del 2 800 lo separan 74.",
+            "Del 2 900 lo separan 26.",
+            "Está más cerca de **2 900**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 17 · Un número escondido",
+          "enunciado": "Soy un número de 4 cifras. Mis unidades de mil son el doble de mis unidades. Tengo 0 centenas y 0 decenas, y mi cifra de unidades es 3. ¿Qué número soy?",
+          "pasos": [
+            "Unidades: 3. Unidades de mil: 2 · 3 = 6.",
+            "Centenas y decenas: 0.",
+            "Soy el **6 003**."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Para leer bien",
+          "parrafos": [
+            "Al escribir números de cuatro o más cifras se deja un **espacio** después de las unidades de mil (7 450) para leerlos con facilidad. Los precios llevan el signo $."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Cierre de la guía",
+      "subtituloIndice": "Qué debes llevarte",
+      "textoVoz": "Repasa las ideas esenciales de la guía antes de seguir con la práctica.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Resumen"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Idea",
+            "Qué recordar"
+          ],
+          "filas": [
+            [
+              "Valor posicional",
+              "Cada dígito vale según su lugar: 1, 10, 100 o 1 000 veces"
+            ],
+            [
+              "Lectura",
+              "Se nombran primero los miles, luego centenas, decenas y unidades"
+            ],
+            [
+              "Descomposición",
+              "5 462 = 5 000 + 400 + 60 + 2"
+            ],
+            [
+              "Contar",
+              "Los saltos de 10, 100 o 1 000 cambian un solo lugar"
+            ],
+            [
+              "Comparar",
+              "Se parte por la izquierda y se usa >, < o ="
+            ]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Errores que más se repiten",
+          "parrafos": [
+            "Olvidar el cero de un lugar vacío (3 082 y no 382). Confundir el valor de un dígito con el dígito mismo. Comparar desde la derecha."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea final",
+          "parrafos": [
+            "Si entiendes el **lugar** de cada cifra, puedes leer, armar, comparar y ordenar cualquier número, por grande que sea."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia para el OA 1. Referencias de alcance: Mineduc, Matemática 4.º Básico, números hasta 10 000; Santillana, Casa del Saber Matemática 4.º, Unidad 1."
+        }
+      ]
+    }
+  ]
+}

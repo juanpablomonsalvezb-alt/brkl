@@ -1,0 +1,655 @@
+{
+  "id": "mat-4b-oa3",
+  "oaId": "mat-4b-oa3",
+  "curso": "4.º Básico",
+  "asignatura": "Matemática",
+  "capituloEtiqueta": "Capítulo 2 · Sumas y restas",
+  "fuenteMineduc": "Currículum Mineduc, Matemática 4.º Básico, OA 3. Referencias: Texto del estudiante y Casa del Saber Santillana.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Sumar y restar",
+      "subtituloIndice": "De qué trata y qué palabras necesitas",
+      "textoVoz": "En esta guía vas a sumar y restar números de hasta tres cifras con estrategias mentales y con algoritmos escritos, y a comprobar tus resultados.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "2",
+          "etiquetaUnidad": "Números · OA 3",
+          "titulo": "Sumas y restas con números hasta 1 000"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Calcular cuánto vuelto te corresponde, cuántas personas hay en total o cuántas páginas faltan por leer son tareas de cada día que se resuelven sumando y restando."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Sumar y restar con números de dos cifras.",
+            "Conocer el valor posicional de unidades, decenas y centenas.",
+            "Usar tablas de sumas y de restas."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Elegir una estrategia mental según los números.",
+            "Aplicar el algoritmo escrito con reserva y con canje.",
+            "Comprobar un resultado usando la operación inversa."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "**Sumar** es juntar o agregar cantidades. **Restar** es quitar, comparar o encontrar lo que falta. Las dos operaciones están conectadas: lo que una hace, la otra lo deshace."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 2.1 · Palabras de cada operación",
+            "pie": "Las palabras del problema ayudan a elegir la operación.",
+            "nodos": [
+              {
+                "titulo": "Suma",
+                "detalle": "juntar, agregar, en total, ganar"
+              },
+              {
+                "titulo": "Resta",
+                "detalle": "quitar, perder, cuánto falta, cuánto más que"
+              },
+              {
+                "titulo": "Sumandos",
+                "detalle": "los números que se suman; su resultado es la suma o total"
+              },
+              {
+                "titulo": "Minuendo y sustraendo",
+                "detalle": "de lo que se resta y lo que se resta; el resultado es la diferencia"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "No existe una única forma correcta de calcular. Lo importante es **entender lo que haces** y elegir la estrategia más cómoda para esos números."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Estrategias de suma",
+      "subtituloIndice": "Calcular de cabeza con inteligencia",
+      "textoVoz": "Antes de usar el algoritmo, puedes aprovechar la estructura de los números para sumar mentalmente.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Tres estrategias para sumar"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "**Descomponer**: separas cada número en centenas, decenas y unidades, sumas por lugar y juntas los resultados. **Compensar**: cambias un sumando por un número redondo y corriges al final. **Completar**: buscas el número redondo más cercano y repartes lo que falta."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Descomponer",
+          "enunciado": "Calcula 346 + 275.",
+          "pasos": [
+            "Centenas: 300 + 200 = 500. Decenas: 40 + 70 = 110. Unidades: 6 + 5 = 11.",
+            "Junta: 500 + 110 + 11.",
+            "El resultado es **621**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Compensar",
+          "enunciado": "Calcula 498 + 237.",
+          "pasos": [
+            "498 está a 2 de 500. Suma 500 + 237 = 737.",
+            "Como se sumaron 2 de más, se restan: 737 - 2.",
+            "El resultado es **735**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Completar",
+          "enunciado": "Calcula 186 + 47.",
+          "pasos": [
+            "A 186 le faltan 14 para llegar a 200. Se toman 14 de los 47.",
+            "47 - 14 = 33, por lo que queda 200 + 33.",
+            "El resultado es **233**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Compensar y olvidar la corrección. Si **sumas de más** al redondear, debes **restar** esa diferencia al final."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Estrategias de resta",
+      "subtituloIndice": "Quitar, completar y compensar",
+      "textoVoz": "La resta también tiene caminos mentales. Algunos van hacia atrás y otros construyen el puente hasta el número mayor.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Tres caminos para restar"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "**Quitar por partes**: restas primero las centenas, luego las decenas y las unidades. **Completar**: cuentas desde el sustraendo hasta el minuendo y sumas los saltos. **Compensar**: restas un número redondo y ajustas."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "recta_numerica",
+            "rotulo": "Figura 2.2 · Completar de 358 a 600",
+            "pie": "La diferencia es la suma de los saltos.",
+            "min": 300,
+            "max": 600,
+            "paso": 50,
+            "puntos": [
+              {
+                "valor": 358,
+                "etiqueta": "358"
+              },
+              {
+                "valor": 400,
+                "etiqueta": "400"
+              },
+              {
+                "valor": 600,
+                "etiqueta": "600"
+              }
+            ],
+            "salto": {
+              "desde": 400,
+              "hasta": 600,
+              "etiqueta": "+ 200"
+            }
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Completar",
+          "enunciado": "Calcula 600 - 358.",
+          "pasos": [
+            "De 358 a 400 hay 42.",
+            "De 400 a 600 hay 200.",
+            "La diferencia es 42 + 200 = **242**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Compensar",
+          "enunciado": "Calcula 725 - 199.",
+          "pasos": [
+            "199 está a 1 de 200. Resta 725 - 200 = 525.",
+            "Se restó 1 de más; hay que devolverlo y sumar 1.",
+            "El resultado es **526**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Quitar por partes",
+          "enunciado": "Calcula 584 - 231.",
+          "pasos": [
+            "Centenas: 500 - 200 = 300. Decenas: 80 - 30 = 50.",
+            "Unidades: 4 - 1 = 3.",
+            "El resultado es **353**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Algoritmo de la suma",
+      "subtituloIndice": "Sumar en columnas",
+      "textoVoz": "Cuando los números son grandes, conviene escribirlos en columnas y sumar lugar por lugar.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Sumar con reserva"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Se escriben los sumandos uno bajo el otro, de modo que unidades, decenas y centenas queden alineadas. Se suma de **derecha a izquierda**. Si en un lugar la suma llega a 10 o más, se escribe la cifra de las unidades y se **reserva** el grupo de diez para el lugar siguiente."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 2.3 · Sumar 478 + 356",
+            "pie": "Cada paso trabaja un solo lugar.",
+            "pasos": [
+              {
+                "etiqueta": "Unidades",
+                "expresion": "8 + 6 = 14",
+                "detalle": "escribe 4, reserva 1"
+              },
+              {
+                "etiqueta": "Decenas",
+                "expresion": "7 + 5 + 1 = 13",
+                "detalle": "escribe 3, reserva 1"
+              },
+              {
+                "etiqueta": "Centenas",
+                "expresion": "4 + 3 + 1 = 8",
+                "detalle": "escribe 8"
+              },
+              {
+                "etiqueta": "Resultado",
+                "expresion": "834",
+                "detalle": "verifica con una estimación"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 7 · Sin reserva",
+          "enunciado": "Calcula 253 + 145.",
+          "pasos": [
+            "Unidades: 3 + 5 = 8. Decenas: 5 + 4 = 9.",
+            "Centenas: 2 + 1 = 3.",
+            "La suma es **398**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 8 · Con reserva en dos lugares",
+          "enunciado": "Calcula 659 + 273.",
+          "pasos": [
+            "Unidades: 9 + 3 = 12, escribe 2 y reserva 1.",
+            "Decenas: 5 + 7 + 1 = 13, escribe 3 y reserva 1. Centenas: 6 + 2 + 1 = 9.",
+            "La suma es **932**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 9 · Resultado de cuatro cifras",
+          "enunciado": "Calcula 785 + 462.",
+          "pasos": [
+            "Unidades: 5 + 2 = 7. Decenas: 8 + 6 = 14, escribe 4 y reserva 1.",
+            "Centenas: 7 + 4 + 1 = 12, escribe 2 y el 1 pasa a las unidades de mil.",
+            "La suma es **1 247**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Varios sumandos",
+      "subtituloIndice": "Sumar tres o cuatro números",
+      "textoVoz": "El algoritmo funciona igual con más de dos sumandos. Solo cambia que la reserva puede ser mayor que 1.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Sumar tres y cuatro sumandos"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Se alinean todos los números por lugar y se suma cada columna. Si la suma de una columna es 23, se escribe el 3 y se reservan **2** grupos de diez para la columna siguiente."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 10 · Tres sumandos",
+          "enunciado": "Calcula 245 + 318 + 127.",
+          "pasos": [
+            "Unidades: 5 + 8 + 7 = 20, escribe 0 y reserva 2.",
+            "Decenas: 4 + 1 + 2 + 2 = 9. Centenas: 2 + 3 + 1 = 6.",
+            "La suma es **690**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 11 · Cuatro sumandos",
+          "enunciado": "Calcula 120 + 235 + 48 + 307.",
+          "pasos": [
+            "Unidades: 0 + 5 + 8 + 7 = 20, escribe 0 y reserva 2.",
+            "Decenas: 2 + 3 + 4 + 0 + 2 = 11, escribe 1 y reserva 1. Centenas: 1 + 2 + 3 + 1 = 7.",
+            "La suma es **710**."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Estrategia útil",
+          "parrafos": [
+            "Antes de sumar, busca parejas que den números redondos. En 120 + 235 + 48 + 307, el 48 con el 120 dan 168; esto reduce los errores."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Si cambias el orden de los sumandos, ¿cambia la suma?",
+          "respuesta": "No. La suma **no depende del orden**: 245 + 318 + 127 vale lo mismo que 127 + 245 + 318. Puedes elegir el orden más cómodo."
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Algoritmo de la resta",
+      "subtituloIndice": "Restar en columnas con canje",
+      "textoVoz": "En la resta también se opera lugar por lugar. Cuando no alcanza, se desarma un grupo del lugar de la izquierda.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Restar con canje"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Se escribe el minuendo arriba y el sustraendo abajo, alineados. Se resta de derecha a izquierda. Si la cifra de arriba es menor que la de abajo, se **canjea**: se desarma una decena (o centena) del lugar siguiente en diez grupos que se agregan al lugar actual."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 2.4 · Restar 532 - 187",
+            "pie": "El canje se hace dos veces.",
+            "pasos": [
+              {
+                "etiqueta": "Unidades",
+                "expresion": "12 - 7 = 5",
+                "detalle": "se prestó 1 decena: 3 pasa a 2"
+              },
+              {
+                "etiqueta": "Decenas",
+                "expresion": "12 - 8 = 4",
+                "detalle": "se prestó 1 centena: 5 pasa a 4"
+              },
+              {
+                "etiqueta": "Centenas",
+                "expresion": "4 - 1 = 3",
+                "detalle": "no falta nada"
+              },
+              {
+                "etiqueta": "Resultado",
+                "expresion": "345",
+                "detalle": "comprueba: 345 + 187 = 532"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 12 · Sin canje",
+          "enunciado": "Calcula 786 - 354.",
+          "pasos": [
+            "Unidades: 6 - 4 = 2. Decenas: 8 - 5 = 3.",
+            "Centenas: 7 - 3 = 4.",
+            "La diferencia es **432**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 13 · Con un canje",
+          "enunciado": "Calcula 543 - 278.",
+          "pasos": [
+            "Unidades: 3 no alcanza para 8. Se canjea una decena: 13 - 8 = 5.",
+            "Decenas: queda 3 y 3 - 7 no alcanza; se canjea una centena: 13 - 7 = 6.",
+            "Centenas: 4 - 2 = 2. La diferencia es **265**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 14 · Con ceros",
+          "enunciado": "Calcula 705 - 468.",
+          "pasos": [
+            "Unidades: 5 no alcanza para 8 y no hay decenas para prestar.",
+            "Se canjea 1 centena por 10 decenas, y luego 1 decena por 10 unidades: 6 C, 9 D y 15 U.",
+            "15 - 8 = 7; 9 - 6 = 3; 6 - 4 = 2. La diferencia es **237**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Relación inversa",
+      "subtituloIndice": "Comprobar con la operación contraria",
+      "textoVoz": "Sumar y restar son operaciones inversas. Esa relación permite comprobar que un resultado es correcto.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Sumar y restar se deshacen"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Si sabes que 238 + 154 = 392, puedes escribir dos restas: 392 - 154 = 238 y 392 - 238 = 154. Esa «familia de operaciones» conecta tres números."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Operación",
+            "Comprobación",
+            "¿Coincide?"
+          ],
+          "filas": [
+            [
+              "612 - 275 = 337",
+              "337 + 275 = 612",
+              "Sí"
+            ],
+            [
+              "489 + 356 = 845",
+              "845 - 356 = 489",
+              "Sí"
+            ],
+            [
+              "900 - 468 = 442",
+              "442 + 468 = 910",
+              "No: revisar"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 15 · Hallar el sumando que falta",
+          "enunciado": "Calcula el número que falta: 245 + ? = 600.",
+          "pasos": [
+            "Se busca lo que hay que agregar: se resta 600 - 245.",
+            "600 - 245 = 355.",
+            "Falta **355**. Comprueba: 245 + 355 = 600."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 16 · Detectar un error",
+          "enunciado": "Alguien calculó 900 - 468 = 442. ¿Es correcto?",
+          "pasos": [
+            "Se comprueba con la suma: 442 + 468 = 910.",
+            "Debería dar 900, así que hay un error.",
+            "La diferencia correcta es **432**: 432 + 468 = 900."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Restar la cifra menor de la mayor en cada columna, sin importar cuál está arriba. En la resta, **el orden importa**: la cifra de arriba es la que debe alcanzar."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Estimar",
+      "subtituloIndice": "Saber si el resultado es razonable",
+      "textoVoz": "Estimar es calcular un valor aproximado con números redondos. Sirve para anticipar el resultado y detectar errores graves.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Redondear para estimar"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Para estimar redondeas cada número a la centena o a la decena más cercana y operas con esos valores. La estimación no da el valor exacto, pero te dice **por dónde debería estar**."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Cálculo",
+            "Estimación",
+            "Valor exacto"
+          ],
+          "filas": [
+            [
+              "387 + 512",
+              "400 + 500 = 900",
+              "899"
+            ],
+            [
+              "842 - 297",
+              "800 - 300 = 500",
+              "545"
+            ],
+            [
+              "249 + 351",
+              "250 + 350 = 600",
+              "600"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 17 · Controlar un resultado",
+          "enunciado": "Un estudiante obtuvo 842 - 297 = 645. ¿Es razonable?",
+          "pasos": [
+            "Se estima: 800 - 300 = 500.",
+            "645 está lejos de 500.",
+            "Hay un error. El valor correcto es **545**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 18 · Decidir si alcanza",
+          "enunciado": "Se tienen $ 1 000. ¿Alcanza para un cuaderno de $ 480 y una carpeta de $ 590?",
+          "pasos": [
+            "Se estima: 500 + 600 = 1 100.",
+            "Es más de 1 000; se calcula exacto: 480 + 590 = 1 070.",
+            "**No alcanza**: faltan $ 70."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Resolver problemas",
+      "subtituloIndice": "De la situación a la operación",
+      "textoVoz": "Un problema se resuelve entendiendo qué se pregunta, qué datos hay y qué operación los relaciona.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Pasos para resolver"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Lee y explica la situación con tus palabras.",
+            "Subraya los datos que sirven y la pregunta.",
+            "Haz un dibujo o un esquema de barras.",
+            "Elige la operación y calcula.",
+            "Responde con una frase y comprueba."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 19 · Juntar",
+          "enunciado": "En una escuela hay 348 niñas y 365 niños. ¿Cuántos estudiantes hay?",
+          "pasos": [
+            "Se juntan dos partes: 348 + 365.",
+            "Unidades: 13, escribe 3. Decenas: 4 + 6 + 1 = 11. Centenas: 3 + 3 + 1 = 7.",
+            "Hay **713** estudiantes."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 20 · Lo que falta",
+          "enunciado": "Un libro tiene 1 000 páginas y se han leído 478. ¿Cuántas faltan?",
+          "pasos": [
+            "Se busca la parte que falta del total: 1 000 - 478.",
+            "1 000 - 478 = 522.",
+            "Faltan **522** páginas."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 21 · Comparar",
+          "enunciado": "Ana tiene 435 estampillas y Luis tiene 297. ¿Cuántas más tiene Ana?",
+          "pasos": [
+            "Se compara: 435 - 297.",
+            "Unidades: 15 - 7 = 8. Decenas: 2 - 9, canje: 12 - 9 = 3. Centenas: 3 - 2 = 1.",
+            "Ana tiene **138** estampillas más."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 22 · Varias operaciones",
+          "enunciado": "En una librería se vendieron 256 cuadernos el lunes, 189 el martes y 304 el miércoles. ¿Cuántos se vendieron en total?",
+          "pasos": [
+            "Se suman las tres cantidades: 256 + 189 + 304.",
+            "256 + 189 = 445 y 445 + 304 = 749.",
+            "Se vendieron **749** cuadernos."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 10,
+      "tituloCorto": "Cierre de la guía",
+      "subtituloIndice": "Qué debes llevarte",
+      "textoVoz": "Repasa lo esencial de las sumas y las restas antes de pasar a la práctica.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Resumen"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Idea",
+            "Qué recordar"
+          ],
+          "filas": [
+            [
+              "Estrategias",
+              "Descomponer, compensar y completar sirven para calcular de cabeza"
+            ],
+            [
+              "Suma escrita",
+              "De derecha a izquierda, reservando grupos de diez"
+            ],
+            [
+              "Resta escrita",
+              "De derecha a izquierda, canjeando cuando no alcanza"
+            ],
+            [
+              "Comprobar",
+              "La operación inversa y la estimación detectan errores"
+            ]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Errores que más se repiten",
+          "parrafos": [
+            "Desalinear las columnas, olvidar la reserva, olvidar el canje en los ceros y no comprobar el resultado."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea final",
+          "parrafos": [
+            "Calcular bien no es solo obtener un número: es **saber por qué es el correcto** y comprobarlo."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia para el OA 3. Referencias de alcance: Mineduc, Matemática 4.º Básico, adiciones y sustracciones; Santillana, Casa del Saber Matemática 4.º, Unidades 1 y 6."
+        }
+      ]
+    }
+  ]
+}

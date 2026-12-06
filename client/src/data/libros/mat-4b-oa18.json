@@ -1,0 +1,512 @@
+{
+  "id": "mat-4b-oa18",
+  "oaId": "mat-4b-oa18",
+  "curso": "4.º Básico",
+  "asignatura": "Matemática",
+  "capituloEtiqueta": "Capítulo 11 · Transformaciones",
+  "fuenteMineduc": "Currículum Mineduc, Matemática 4.º Básico, OA 18. Referencias: Texto del estudiante y Casa del Saber Santillana.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Transformaciones",
+      "subtituloIndice": "De qué trata y qué palabras necesitas",
+      "textoVoz": "En esta guía vas a mover figuras en la cuadrícula con tres transformaciones: trasladar, reflejar y rotar, sin que cambien de forma ni de tamaño.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "11",
+          "etiquetaUnidad": "Geometría · OA 18",
+          "titulo": "Trasladar, reflejar y rotar figuras 2D"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Un dibujo que se desliza, que se mira en un espejo o que gira como las manecillas de un reloj sigue siendo la misma figura, solo cambió de posición."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Ubicar puntos en una cuadrícula.",
+            "Reconocer figuras 2D.",
+            "Contar unidades a la derecha, izquierda, arriba y abajo."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Trasladar una figura siguiendo instrucciones.",
+            "Reflejarla respecto de un eje.",
+            "Rotarla en torno a un punto."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Una **transformación isométrica** mueve una figura sin cambiar su forma ni su tamaño: solo cambia **dónde está** o **hacia dónde mira**. Las tres transformaciones básicas son la **traslación**, la **reflexión** y la **rotación**."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 11.1 · Tres movimientos",
+            "pie": "Las tres conservan forma y tamaño.",
+            "nodos": [
+              {
+                "titulo": "Traslación",
+                "detalle": "la figura se desliza en línea recta"
+              },
+              {
+                "titulo": "Reflexión",
+                "detalle": "la figura se refleja como en un espejo"
+              },
+              {
+                "titulo": "Rotación",
+                "detalle": "la figura gira alrededor de un punto"
+              },
+              {
+                "titulo": "Isometría",
+                "detalle": "no cambia lado, ángulo ni área"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "La figura original y su transformada son **congruentes**: se pueden superponer exactamente."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Traslación",
+      "subtituloIndice": "Deslizar sin girar",
+      "textoVoz": "Trasladar es deslizar la figura entera: cada punto avanza igual cantidad hacia el mismo lado.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Describir una traslación"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Una traslación se describe diciendo **cuántas unidades** y **en qué dirección** se mueve: por ejemplo «3 a la derecha y 2 arriba». Cada vértice se mueve igual. La figura no gira ni se da vuelta."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "plano_cartesiano",
+            "rotulo": "Figura 11.2 · Trasladar 3 a la derecha y 2 arriba",
+            "pie": "El triángulo ABC se mueve completo hasta A'B'C'.",
+            "rango": 6,
+            "puntos": [
+              {
+                "x": 1,
+                "y": 1,
+                "etiqueta": "A"
+              },
+              {
+                "x": 3,
+                "y": 1,
+                "etiqueta": "B"
+              },
+              {
+                "x": 2,
+                "y": 3,
+                "etiqueta": "C"
+              },
+              {
+                "x": 4,
+                "y": 3,
+                "etiqueta": "A'"
+              },
+              {
+                "x": 6,
+                "y": 3,
+                "etiqueta": "B'"
+              },
+              {
+                "x": 5,
+                "y": 5,
+                "etiqueta": "C'"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Calcular las nuevas coordenadas",
+          "enunciado": "El punto A (1, 1) se traslada 3 a la derecha y 2 arriba. ¿Dónde queda?",
+          "pasos": [
+            "Derecha 3: la coordenada horizontal pasa de 1 a 4.",
+            "Arriba 2: la coordenada vertical pasa de 1 a 3.",
+            "Queda en **A' (4, 3)**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Describir el movimiento",
+          "enunciado": "El punto B (3, 1) quedó en B' (6, 3). ¿Cuál fue el movimiento?",
+          "pasos": [
+            "Horizontal: de 3 a 6, son 3 unidades a la derecha.",
+            "Vertical: de 1 a 3, son 2 unidades arriba.",
+            "Fue **3 a la derecha y 2 arriba**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Reflexión",
+      "subtituloIndice": "Como en un espejo",
+      "textoVoz": "Reflejar una figura es dibujarla al otro lado de una recta, que actúa como espejo.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Reflejar respecto de un eje"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Cada punto y su reflejo quedan **equidistantes del eje**, sobre una recta perpendicular a él. La figura reflejada queda «al revés»: izquierda y derecha se intercambian respecto del eje. La figura y su reflejo son simétricas."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "plano_cartesiano",
+            "rotulo": "Figura 11.3 · Reflexión respecto del eje vertical",
+            "pie": "El triángulo ABC y su reflejo A'B'C' quedan equidistantes del eje.",
+            "rango": 4,
+            "puntos": [
+              {
+                "x": 1,
+                "y": 1,
+                "etiqueta": "A"
+              },
+              {
+                "x": 3,
+                "y": 1,
+                "etiqueta": "B"
+              },
+              {
+                "x": 2,
+                "y": 3,
+                "etiqueta": "C"
+              },
+              {
+                "x": -1,
+                "y": 1,
+                "etiqueta": "A'"
+              },
+              {
+                "x": -3,
+                "y": 1,
+                "etiqueta": "B'"
+              },
+              {
+                "x": -2,
+                "y": 3,
+                "etiqueta": "C'"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Reflejar un punto",
+          "enunciado": "Se refleja el punto A (1, 1) respecto del eje vertical, que pasa por x = 0.",
+          "pasos": [
+            "A está a 1 unidad a la derecha del eje.",
+            "Su reflejo debe estar a 1 unidad a la izquierda, a la misma altura.",
+            "El reflejo es **A' (-1, 1)**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Respecto de otra línea",
+          "enunciado": "Se refleja (2, 1) respecto de la línea vertical x = 4.",
+          "pasos": [
+            "Distancia del punto a la línea: 4 - 2 = 2.",
+            "El reflejo está 2 unidades al otro lado de x = 4.",
+            "El reflejo es **(6, 1)**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Reflejar en la dirección equivocada. Si el eje es vertical, el reflejo cambia de **izquierda a derecha**; si es horizontal, de **arriba a abajo**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Rotación",
+      "subtituloIndice": "Girar alrededor de un punto",
+      "textoVoz": "Rotar una figura es hacerla girar en torno a un punto que no se mueve: el centro del giro.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ángulo, sentido y centro"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Una rotación queda definida por el **centro**, el **ángulo** y el **sentido**. Un giro de **90°** es un cuarto de vuelta; **180°**, media vuelta; **360°**, una vuelta completa. El sentido puede ser **horario**, igual que las manecillas del reloj, o **antihorario**."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Giro",
+            "Fracción de vuelta",
+            "Ejemplo con el punto A (2, 1)"
+          ],
+          "filas": [
+            [
+              "90° antihorario",
+              "un cuarto",
+              "A' (-1, 2)"
+            ],
+            [
+              "90° horario",
+              "un cuarto",
+              "A' (1, -2)"
+            ],
+            [
+              "180°",
+              "media vuelta",
+              "A' (-2, -1)"
+            ],
+            [
+              "360°",
+              "vuelta completa",
+              "A' (2, 1)"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Media vuelta",
+          "enunciado": "Se rota el punto A (2, 1) 180° alrededor del origen.",
+          "pasos": [
+            "Una media vuelta lleva el punto al lado opuesto del centro.",
+            "Ambas coordenadas cambian de signo.",
+            "Queda en **A' (-2, -1)**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Cuarto de vuelta",
+          "enunciado": "Se rota el punto B (3, 1) 90° en sentido antihorario alrededor del origen.",
+          "pasos": [
+            "Al girar un cuarto, el punto que estaba a la derecha pasa a estar arriba.",
+            "El nuevo punto tiene la coordenada horizontal -1 y la vertical 3.",
+            "Queda en **B' (-1, 3)**."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Si se rota 360° una figura, ¿dónde queda?",
+          "respuesta": "En el **mismo lugar**: es una vuelta completa y la figura vuelve a su posición inicial."
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Cuál transformación es",
+      "subtituloIndice": "Reconocer el movimiento",
+      "textoVoz": "Comparando una figura con su imagen se puede saber qué transformación se aplicó.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Criterios"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Transformación",
+            "Orientación",
+            "Pista"
+          ],
+          "filas": [
+            [
+              "Traslación",
+              "igual",
+              "la figura se desliza sin girarse"
+            ],
+            [
+              "Reflexión",
+              "invertida",
+              "se ve como en un espejo"
+            ],
+            [
+              "Rotación",
+              "girada",
+              "un punto queda fijo"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 7 · Figura que queda igual",
+          "enunciado": "Un triángulo se mueve y sus vértices conservan el mismo orden y la misma orientación. ¿Qué transformación es?",
+          "pasos": [
+            "No se ve invertido ni girado.",
+            "Solo cambió de lugar.",
+            "Es una **traslación**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 8 · Figura al revés",
+          "enunciado": "Una figura con la mancha a la derecha aparece con la mancha a la izquierda, con la misma altura. ¿Qué transformación es?",
+          "pasos": [
+            "Izquierda y derecha se invirtieron.",
+            "Los puntos están a la misma distancia de una línea.",
+            "Es una **reflexión**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 9 · Figura girada",
+          "enunciado": "Una flecha que apunta hacia arriba pasa a apuntar hacia la derecha. ¿Qué transformación pudo ser?",
+          "pasos": [
+            "La flecha giró un cuarto de vuelta.",
+            "Ese cambio de dirección indica un giro.",
+            "Es una **rotación** de 90° en sentido horario."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Combinar movimientos",
+      "subtituloIndice": "Una transformación tras otra",
+      "textoVoz": "Se pueden aplicar varias transformaciones seguidas. El resultado depende del orden.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Aplicar en secuencia"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 10 · Trasladar y luego reflejar",
+          "enunciado": "El punto A (1, 1) se traslada 2 a la derecha y luego se refleja respecto del eje vertical. ¿Dónde queda?",
+          "pasos": [
+            "Traslación: (1 + 2, 1) = (3, 1).",
+            "Reflexión respecto del eje vertical: cambia el signo de la coordenada horizontal.",
+            "Queda en **(-3, 1)**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 11 · Reflejar y luego trasladar",
+          "enunciado": "El punto A (1, 1) se refleja respecto del eje vertical y después se traslada 2 a la derecha. ¿Dónde queda?",
+          "pasos": [
+            "Reflexión: (-1, 1).",
+            "Traslación: (-1 + 2, 1) = (1, 1).",
+            "Queda en **(1, 1)**, distinto del ejemplo anterior."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Para recordar",
+          "parrafos": [
+            "Cambiar el **orden** de las transformaciones puede cambiar el resultado. Siempre se aplica una a la vez, en el orden indicado."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Patrones",
+      "subtituloIndice": "Crear diseños con transformaciones",
+      "textoVoz": "Muchos diseños de cerámicas, telas y pisos se hacen repitiendo una figura con transformaciones.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Repetir una figura"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 12 · Friso",
+          "enunciado": "Una figura se traslada 4 unidades a la derecha varias veces. ¿Dónde queda la tercera copia, si la primera comienza en x = 1?",
+          "pasos": [
+            "Cada copia avanza 4 unidades.",
+            "Segunda copia: 5. Tercera copia: 9.",
+            "La tercera copia comienza en **x = 9**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 13 · Espejo",
+          "enunciado": "Un adorno se refleja respecto de un eje vertical para hacer una cenefa. ¿Cómo queda el segundo adorno?",
+          "pasos": [
+            "Es una copia invertida del primero.",
+            "Los dos adornos juntos forman una figura simétrica.",
+            "El segundo adorno es el **reflejo** del primero."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Deformar la figura al dibujarla. En una transformación isométrica los lados y los ángulos **no cambian**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Cierre de la guía",
+      "subtituloIndice": "Qué debes llevarte",
+      "textoVoz": "Repasa lo esencial antes de pasar a la práctica.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Resumen"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Idea",
+            "Qué recordar"
+          ],
+          "filas": [
+            [
+              "Traslación",
+              "Mismo movimiento para todos los puntos: derecha, izquierda, arriba o abajo"
+            ],
+            [
+              "Reflexión",
+              "Puntos a igual distancia del eje, al otro lado"
+            ],
+            [
+              "Rotación",
+              "Se define por centro, ángulo y sentido"
+            ],
+            [
+              "Isometría",
+              "No cambia forma ni tamaño"
+            ]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Errores que más se repiten",
+          "parrafos": [
+            "Mezclar el eje con la dirección del reflejo, rotar en el sentido contrario y cambiar el tamaño de la figura."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea final",
+          "parrafos": [
+            "Trasladar, reflejar y rotar **mueven** la figura, pero siempre es la misma."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia para el OA 18. Referencias de alcance: Mineduc, Matemática 4.º Básico, transformaciones isométricas; Santillana, Casa del Saber Matemática 4.º, Unidad 7."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,523 @@
+{
+  "id": "mat-4b-oa17",
+  "oaId": "mat-4b-oa17",
+  "curso": "4.º Básico",
+  "asignatura": "Matemática",
+  "capituloEtiqueta": "Capítulo 10 · Simetría",
+  "fuenteMineduc": "Currículum Mineduc, Matemática 4.º Básico, OA 17. Referencias: Texto del estudiante y Casa del Saber Santillana.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Simetría",
+      "subtituloIndice": "De qué trata y qué palabras necesitas",
+      "textoVoz": "En esta guía vas a reconocer figuras simétricas, a trazar sus líneas de simetría y a crear figuras que sean simétricas.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "10",
+          "etiquetaUnidad": "Geometría · OA 17",
+          "titulo": "Línea de simetría en figuras 2D"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Las alas de una mariposa, la fachada de una casa o muchas letras del abecedario tienen dos mitades que parecen un reflejo una de la otra."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Reconocer figuras como cuadrados, rectángulos y triángulos.",
+            "Distinguir rectas horizontales, verticales y oblicuas.",
+            "Usar la cuadrícula para dibujar figuras."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Reconocer figuras simétricas.",
+            "Trazar una o más líneas de simetría.",
+            "Completar y crear figuras simétricas."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Una **línea de simetría**, o eje de simetría, es una recta que divide una figura en dos partes que coinciden exactamente al doblar por esa recta. Cada parte es **el reflejo** de la otra."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 10.1 · Ideas clave",
+            "pie": "Una figura es simétrica si tiene al menos una línea de simetría.",
+            "nodos": [
+              {
+                "titulo": "Línea de simetría",
+                "detalle": "recta que parte la figura en dos mitades iguales"
+              },
+              {
+                "titulo": "Figura simétrica",
+                "detalle": "tiene al menos una línea de simetría"
+              },
+              {
+                "titulo": "Mitades",
+                "detalle": "coinciden punto a punto al doblar"
+              },
+              {
+                "titulo": "Reflejo",
+                "detalle": "cada punto tiene su par a la misma distancia de la línea"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "Una figura es simétrica si puedes doblarla por una recta y **las dos partes calzan perfecto**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Doblar y comprobar",
+      "subtituloIndice": "Cómo saber si una recta es de simetría",
+      "textoVoz": "El doblez de papel es la forma más directa de comprobar si una figura es simétrica.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "La prueba del doblez"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Recorta o imagina la figura en una hoja.",
+            "Dobla por la recta que quieres probar.",
+            "Observa si las dos partes coinciden por completo.",
+            "Si coinciden, la recta es **línea de simetría**; si algún borde sobresale, no lo es."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Rectángulo y vertical",
+          "enunciado": "¿La recta vertical que pasa por el centro de un rectángulo es línea de simetría?",
+          "pasos": [
+            "Se dobla por esa recta.",
+            "Las dos mitades quedan una sobre otra.",
+            "**Sí** es línea de simetría."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Una diagonal engaña",
+          "enunciado": "¿La diagonal de un rectángulo que no es cuadrado es línea de simetría?",
+          "pasos": [
+            "Se dobla por la diagonal.",
+            "Las esquinas no coinciden: el lado largo no calza con el corto.",
+            "**No** lo es, aunque divide al rectángulo en dos triángulos iguales."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Creer que cualquier recta que divide la figura en dos partes **iguales en área** es de simetría. Deben calzar también al doblar, como un reflejo."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Cuántas líneas tiene",
+      "subtituloIndice": "Figuras con una, varias o ninguna",
+      "textoVoz": "Una figura puede no tener ninguna línea de simetría, tener solo una o tener muchas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Tabla de figuras comunes"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Figura",
+            "Líneas de simetría"
+          ],
+          "filas": [
+            [
+              "Cuadrado",
+              "4"
+            ],
+            [
+              "Rectángulo (no cuadrado)",
+              "2"
+            ],
+            [
+              "Rombo (no cuadrado)",
+              "2"
+            ],
+            [
+              "Triángulo equilátero",
+              "3"
+            ],
+            [
+              "Triángulo isósceles",
+              "1"
+            ]
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Figura",
+            "Líneas de simetría"
+          ],
+          "filas": [
+            [
+              "Triángulo escaleno",
+              "0"
+            ],
+            [
+              "Trapecio isósceles",
+              "1"
+            ],
+            [
+              "Paralelogramo (no rectángulo)",
+              "0"
+            ],
+            [
+              "Pentágono regular",
+              "5"
+            ],
+            [
+              "Círculo",
+              "infinitas"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Contar líneas del cuadrado",
+          "enunciado": "Describe las líneas de simetría de un cuadrado.",
+          "pasos": [
+            "Una vertical y una horizontal que pasan por el centro.",
+            "Dos diagonales.",
+            "En total hay **4 líneas de simetría**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Triángulo isósceles",
+          "enunciado": "¿Cuántas líneas de simetría tiene un triángulo isósceles?",
+          "pasos": [
+            "La línea parte desde el vértice entre los lados iguales.",
+            "Corta la base por la mitad.",
+            "Tiene **1 línea de simetría**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Direcciones del eje",
+      "subtituloIndice": "Vertical, horizontal y oblicuo",
+      "textoVoz": "La línea de simetría puede tener cualquier dirección, no solo vertical.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Tres direcciones"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Dirección",
+            "Descripción",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              "Vertical",
+              "de arriba hacia abajo",
+              "letra A"
+            ],
+            [
+              "Horizontal",
+              "de lado a lado",
+              "letra B"
+            ],
+            [
+              "Oblicua",
+              "inclinada",
+              "diagonal del cuadrado"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Algunas letras mayúsculas son simétricas: A, M, T, U, V e Y tienen un eje vertical; B, C, D y E tienen un eje horizontal; H, I, O y X tienen dos ejes. En cambio F, G, J, L, N, P, R y Z no tienen ninguno."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Letra H",
+          "enunciado": "¿Cuántas líneas de simetría tiene la letra H?",
+          "pasos": [
+            "Una vertical que la parte en dos columnas iguales.",
+            "Una horizontal que corta el travesaño por la mitad.",
+            "Tiene **2 líneas de simetría**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Letra F",
+          "enunciado": "¿La letra F es simétrica?",
+          "pasos": [
+            "Al doblar de forma vertical, los brazos quedan de un solo lado.",
+            "Al doblar de forma horizontal, el brazo de arriba no coincide con la base.",
+            "**No** tiene ninguna línea de simetría."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Completar una figura",
+      "subtituloIndice": "Dibujar el reflejo",
+      "textoVoz": "Si conoces una mitad y la línea de simetría, puedes dibujar la otra mitad.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Pasos para completar"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 10.2 · Dibujar el reflejo",
+            "pie": "Cada punto se refleja a la misma distancia de la línea.",
+            "pasos": [
+              {
+                "etiqueta": "Marca",
+                "expresion": "los vértices de la mitad",
+                "detalle": "en la cuadrícula"
+              },
+              {
+                "etiqueta": "Mide",
+                "expresion": "distancia de cada vértice a la línea",
+                "detalle": "cuenta cuadritos"
+              },
+              {
+                "etiqueta": "Refleja",
+                "expresion": "un punto igual de lejos",
+                "detalle": "al otro lado"
+              },
+              {
+                "etiqueta": "Une",
+                "expresion": "los puntos nuevos",
+                "detalle": "en el mismo orden"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "plano_cartesiano",
+            "rotulo": "Figura 10.3 · Reflejo respecto del eje horizontal",
+            "pie": "Los puntos A, B y C se reflejan en A', B' y C' a igual distancia del eje.",
+            "rango": 5,
+            "puntos": [
+              {
+                "x": 1,
+                "y": 2,
+                "etiqueta": "A"
+              },
+              {
+                "x": 3,
+                "y": 1,
+                "etiqueta": "B"
+              },
+              {
+                "x": 4,
+                "y": 3,
+                "etiqueta": "C"
+              },
+              {
+                "x": 1,
+                "y": -2,
+                "etiqueta": "A'"
+              },
+              {
+                "x": 3,
+                "y": -1,
+                "etiqueta": "B'"
+              },
+              {
+                "x": 4,
+                "y": -3,
+                "etiqueta": "C'"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 7 · Con coordenadas",
+          "enunciado": "El eje de simetría es el eje horizontal. ¿Dónde queda el reflejo del punto A (1, 2)?",
+          "pasos": [
+            "El punto está 2 unidades sobre el eje.",
+            "El reflejo está 2 unidades bajo el eje, en el mismo lugar horizontal.",
+            "El reflejo es **A' (1, -2)**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Crear figuras",
+      "subtituloIndice": "Construir figuras simétricas",
+      "textoVoz": "Las figuras simétricas se pueden construir partiendo de una mitad.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "De la mitad al total"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 8 · Con una línea vertical",
+          "enunciado": "La mitad izquierda de una figura toca la línea en 3 puntos. ¿Cómo se dibuja la derecha?",
+          "pasos": [
+            "Los puntos que tocan la línea se mantienen igual.",
+            "Los otros puntos se copian a la misma distancia al otro lado.",
+            "Se unen en el **mismo orden** y la figura queda simétrica."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 9 · Plegar y recortar",
+          "enunciado": "Se dobla un papel por la mitad y se recorta un trozo del borde doblado. Al abrirlo, ¿cómo es la figura?",
+          "pasos": [
+            "Cada trozo recortado se repite a ambos lados.",
+            "El doblez es la línea de simetría.",
+            "La figura queda **simétrica** respecto del doblez."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 10 · Agregar un reflejo",
+          "enunciado": "Una figura tiene los puntos (2, 1), (4, 1) y (3, 3). Se refleja respecto de la línea vertical que pasa por x = 5. ¿Dónde quedan los puntos?",
+          "pasos": [
+            "Cada punto se refleja a la misma distancia: de x = 2 a x = 5 hay 3, por lo que el reflejo está en x = 8.",
+            "De 4 a 5 hay 1: el reflejo está en x = 6. De 3 a 5 hay 2: en x = 7.",
+            "Los reflejos son **(8, 1), (6, 1) y (7, 3)**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Errores y hallazgos",
+      "subtituloIndice": "Comprobar con cuidado",
+      "textoVoz": "Una figura puede parecer simétrica sin serlo. Revisa siempre con un criterio claro.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Casos engañosos"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Figura",
+            "Parece",
+            "En realidad"
+          ],
+          "filas": [
+            [
+              "Paralelogramo oblicuo",
+              "simétrico por la diagonal",
+              "no tiene líneas de simetría"
+            ],
+            [
+              "Rectángulo",
+              "simétrico por las diagonales",
+              "solo 2 líneas: vertical y horizontal"
+            ],
+            [
+              "Triángulo escaleno",
+              "simétrico",
+              "no tiene líneas"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 11 · Comprobar con la distancia",
+          "enunciado": "¿La recta vertical que pasa por x = 4 es de simetría de la figura con puntos (2, 1) y (5, 1)?",
+          "pasos": [
+            "Distancia de 2 a 4: 2 unidades.",
+            "Distancia de 5 a 4: 1 unidad.",
+            "Las distancias no son iguales: **no** es línea de simetría."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Dibujar la línea de simetría de la figura y no comprobar. Siempre se verifica doblando o midiendo distancias a la línea."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Cierre de la guía",
+      "subtituloIndice": "Qué debes llevarte",
+      "textoVoz": "Repasa lo esencial antes de pasar a la práctica.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Resumen"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Idea",
+            "Qué recordar"
+          ],
+          "filas": [
+            [
+              "Línea de simetría",
+              "Recta que parte la figura en dos mitades que calzan"
+            ],
+            [
+              "Cantidad",
+              "Puede haber 0, 1 o varias líneas"
+            ],
+            [
+              "Dirección",
+              "Vertical, horizontal u oblicua"
+            ],
+            [
+              "Construcción",
+              "Cada punto se refleja a igual distancia de la línea"
+            ]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Errores que más se repiten",
+          "parrafos": [
+            "Contar diagonales en rectángulos, no comprobar al doblar y copiar las distancias de forma desigual."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea final",
+          "parrafos": [
+            "La simetría es **equilibrio**: lo que hay de un lado también está del otro, a la misma distancia."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia para el OA 17. Referencias de alcance: Mineduc, Matemática 4.º Básico, simetría; Santillana, Casa del Saber Matemática 4.º, Unidad 7."
+        }
+      ]
+    }
+  ]
+}

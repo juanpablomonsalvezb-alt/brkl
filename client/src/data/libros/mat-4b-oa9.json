@@ -1,0 +1,526 @@
+{
+  "id": "mat-4b-oa9",
+  "oaId": "mat-4b-oa9",
+  "curso": "4.º Básico",
+  "asignatura": "Matemática",
+  "capituloEtiqueta": "Capítulo 7 · Sumar y restar fracciones",
+  "fuenteMineduc": "Currículum Mineduc, Matemática 4.º Básico, OA 9. Referencias: Texto del estudiante y Casa del Saber Santillana.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Sumar y restar fracciones",
+      "subtituloIndice": "De qué trata y qué palabras necesitas",
+      "textoVoz": "En esta guía vas a sumar y restar fracciones que tienen el mismo denominador, a interpretar resultados mayores que un entero y a resolver problemas.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "7",
+          "etiquetaUnidad": "Fracciones · OA 9",
+          "titulo": "Sumar y restar fracciones con el mismo denominador"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Si de una torta comes dos trozos y luego tres, cuánto comiste en total y cuánto queda son preguntas que se contestan sumando y restando fracciones."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Leer y representar fracciones con barras.",
+            "Reconocer que 4/4 o 8/8 forman un entero.",
+            "Sumar y restar números naturales."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Operar con fracciones que comparten denominador.",
+            "Interpretar resultados iguales o mayores que 1.",
+            "Resolver problemas de partes y de grupos."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Fracciones con el **mismo denominador** hablan de partes del mismo tamaño. Por eso se pueden juntar o quitar como si fueran objetos: 2 octavos más 3 octavos son 5 octavos."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 7.1 · La regla",
+            "pie": "Solo cambia el numerador; el tamaño de las partes se mantiene.",
+            "nodos": [
+              {
+                "titulo": "Sumar",
+                "detalle": "se suman los numeradores"
+              },
+              {
+                "titulo": "Restar",
+                "detalle": "se restan los numeradores"
+              },
+              {
+                "titulo": "Denominador",
+                "detalle": "queda igual, porque las partes siguen siendo del mismo tamaño"
+              },
+              {
+                "titulo": "Resultado",
+                "detalle": "puede simplificarse si es posible"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "Se suman **cantidades de partes**, no el tamaño de las partes. Los denominadores no se suman."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Sumar",
+      "subtituloIndice": "Juntar partes del mismo tamaño",
+      "textoVoz": "Al sumar fracciones de igual denominador se suman solo los numeradores.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Sumar con barras"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "barras_comparacion",
+            "rotulo": "Figura 7.2 · 2/8 + 3/8",
+            "pie": "Las dos partes pintadas se juntan en la misma barra.",
+            "totalPartes": 8,
+            "barras": [
+              {
+                "etiqueta": "2/8",
+                "pintadas": 2
+              },
+              {
+                "etiqueta": "3/8",
+                "pintadas": 3
+              },
+              {
+                "etiqueta": "2/8 + 3/8",
+                "pintadas": 5
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Octavos",
+          "enunciado": "Calcula 2/8 + 3/8.",
+          "pasos": [
+            "Ambas fracciones son octavos.",
+            "Se suman los numeradores: 2 + 3 = 5.",
+            "El resultado es **5/8**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Décimos",
+          "enunciado": "Calcula 3/10 + 4/10.",
+          "pasos": [
+            "Se suman los numeradores: 3 + 4 = 7.",
+            "El denominador se mantiene en 10.",
+            "El resultado es **7/10**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Doceavos",
+          "enunciado": "Calcula 5/12 + 4/12 y simplifica.",
+          "pasos": [
+            "5 + 4 = 9, así que la suma es 9/12.",
+            "Se divide numerador y denominador entre 3.",
+            "9/12 = **3/4**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Centésimos",
+          "enunciado": "Calcula 25/100 + 50/100.",
+          "pasos": [
+            "25 + 50 = 75.",
+            "El denominador sigue siendo 100.",
+            "El resultado es **75/100**, o sea tres cuartos."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Sumar también los denominadores: 2/8 + 3/8 **no** es 5/16. Las partes siguen siendo octavos."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Resultados de 1 o más",
+      "subtituloIndice": "Cuando la suma completa el entero",
+      "textoVoz": "A veces la suma llega a un entero o lo supera. Eso no es un error: significa que juntaste más de un todo.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Completar y pasar el entero"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Cuando el numerador es igual al denominador, la fracción vale **1**. Si el numerador es mayor, la fracción vale más que 1 y se puede escribir como entero y fracción, llamado **número mixto**."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Un entero",
+          "enunciado": "Calcula 3/8 + 5/8.",
+          "pasos": [
+            "3 + 5 = 8.",
+            "8/8 es un entero.",
+            "El resultado es **1**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Más de un entero",
+          "enunciado": "Calcula 3/4 + 3/4.",
+          "pasos": [
+            "3 + 3 = 6, por lo tanto el resultado es 6/4.",
+            "Cada 4/4 forma un entero: 6/4 = 4/4 + 2/4.",
+            "Es **1 2/4**, que también es 1 1/2."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 7 · Sextos",
+          "enunciado": "Calcula 5/6 + 3/6.",
+          "pasos": [
+            "5 + 3 = 8, es decir, 8/6.",
+            "6/6 es un entero y quedan 2/6.",
+            "El resultado es **1 2/6**, que equivale a 1 1/3."
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "recta_numerica",
+            "rotulo": "Figura 7.3 · Pasar de 1",
+            "pie": "Sumar 3/4 y 3/4 lleva más allá del primer entero.",
+            "min": 0,
+            "max": 2,
+            "paso": 0.25,
+            "puntos": [
+              {
+                "valor": 0,
+                "etiqueta": "0"
+              },
+              {
+                "valor": 0.75,
+                "etiqueta": "3/4"
+              },
+              {
+                "valor": 1,
+                "etiqueta": "1"
+              },
+              {
+                "valor": 1.5,
+                "etiqueta": "6/4"
+              },
+              {
+                "valor": 2,
+                "etiqueta": "2"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Restar",
+      "subtituloIndice": "Quitar partes del mismo tamaño",
+      "textoVoz": "Para restar fracciones de igual denominador se restan los numeradores.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Restar con barras"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 8 · Octavos",
+          "enunciado": "Calcula 7/8 - 3/8.",
+          "pasos": [
+            "Se restan los numeradores: 7 - 3 = 4.",
+            "El denominador no cambia.",
+            "El resultado es **4/8**, equivalente a 1/2."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 9 · Décimos",
+          "enunciado": "Calcula 9/10 - 4/10.",
+          "pasos": [
+            "9 - 4 = 5.",
+            "Quedan 5 décimos.",
+            "El resultado es **5/10**, la mitad."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 10 · Quitar de un entero",
+          "enunciado": "Calcula 1 - 3/8.",
+          "pasos": [
+            "Se escribe 1 como 8/8.",
+            "8/8 - 3/8: se restan 8 - 3 = 5.",
+            "El resultado es **5/8**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 11 · Con 100",
+          "enunciado": "Calcula 90/100 - 35/100.",
+          "pasos": [
+            "90 - 35 = 55.",
+            "El denominador sigue siendo 100.",
+            "El resultado es **55/100**."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Estrategia",
+          "parrafos": [
+            "Para restar de un entero, **convierte el 1 en una fracción** con el mismo denominador: 1 = 4/4, 1 = 5/5, 1 = 10/10."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Más de dos fracciones",
+      "subtituloIndice": "Sumas y restas combinadas",
+      "textoVoz": "La regla se mantiene si hay tres o más fracciones con el mismo denominador.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Operar de izquierda a derecha"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Se opera con los numeradores en el orden en que aparecen, sin cambiar el denominador. Como los sumandos pueden ordenarse a gusto, conviene juntar primero los que dan fácil."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 12 · Tres sumandos",
+          "enunciado": "Calcula 1/6 + 2/6 + 2/6.",
+          "pasos": [
+            "Numeradores: 1 + 2 + 2 = 5.",
+            "El denominador sigue siendo 6.",
+            "El resultado es **5/6**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 13 · Suma y resta",
+          "enunciado": "Calcula 7/10 - 2/10 - 3/10.",
+          "pasos": [
+            "Se resta en orden: 7 - 2 = 5 y 5 - 3 = 2.",
+            "El denominador sigue siendo 10.",
+            "El resultado es **2/10**, equivalente a 1/5."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 14 · Mezcla",
+          "enunciado": "Calcula 5/12 + 4/12 - 3/12.",
+          "pasos": [
+            "Numeradores: 5 + 4 = 9 y 9 - 3 = 6.",
+            "Queda 6/12.",
+            "El resultado es **6/12**, equivalente a 1/2."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Se puede restar 5/8 - 7/8 con números naturales?",
+          "respuesta": "No con lo que se estudia aquí: el resultado sería menor que cero. En una resta de fracciones la primera debe ser **mayor o igual** que la segunda."
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Comprobar",
+      "subtituloIndice": "Suma y resta se deshacen",
+      "textoVoz": "Igual que con los números naturales, la suma y la resta de fracciones se comprueban entre sí.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Operación inversa"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Si 2/8 + 3/8 = 5/8, entonces 5/8 - 3/8 = 2/8 y 5/8 - 2/8 = 3/8. Sirve para verificar un resultado y para hallar una fracción que falta."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Operación",
+            "Comprobación",
+            "Resultado"
+          ],
+          "filas": [
+            [
+              "3/10 + 4/10 = 7/10",
+              "7/10 - 4/10 = 3/10",
+              "Correcto"
+            ],
+            [
+              "9/12 - 5/12 = 4/12",
+              "4/12 + 5/12 = 9/12",
+              "Correcto"
+            ],
+            [
+              "2/6 + 3/6 = 5/12",
+              "5/12 - 3/12 no es 2/6",
+              "Hay un error"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 15 · Fracción que falta",
+          "enunciado": "¿Qué fracción falta en __ + 2/9 = 7/9?",
+          "pasos": [
+            "Se busca lo que hay que agregar a 2/9 para llegar a 7/9.",
+            "Se resta: 7/9 - 2/9 = 5/9.",
+            "Falta **5/9**. Comprueba: 5/9 + 2/9 = 7/9."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 16 · Simplificar el resultado",
+          "enunciado": "Calcula 7/12 + 1/12 y simplifica.",
+          "pasos": [
+            "7 + 1 = 8, es decir, 8/12.",
+            "Se dividen numerador y denominador entre 4.",
+            "8/12 = **2/3**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Cambiar el denominador del resultado. Si sumas dos fracciones con denominador 12, el resultado debe tener denominador 12, hasta que simplifiques."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Problemas",
+      "subtituloIndice": "Partes de un todo",
+      "textoVoz": "Los problemas con fracciones se resuelven dibujando el todo y marcando lo que se agrega o se quita.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Situaciones"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 17 · Una pizza",
+          "enunciado": "Ana come 3/8 de una pizza y Luis come 2/8. ¿Cuánta pizza comieron y cuánta queda?",
+          "pasos": [
+            "Comieron 3/8 + 2/8 = 5/8.",
+            "El entero es 8/8: quedan 8/8 - 5/8.",
+            "Comieron **5/8** y queda **3/8**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 18 · Un estanque",
+          "enunciado": "Un estanque usó 3/10 de su agua el lunes y 4/10 el martes. ¿Qué fracción quedó?",
+          "pasos": [
+            "Usado: 3/10 + 4/10 = 7/10.",
+            "Quedó 10/10 - 7/10.",
+            "Quedaron **3/10** del agua."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 19 · Una caminata",
+          "enunciado": "Una familia caminó 2/5 del camino por la mañana y 2/5 por la tarde. ¿Cuánto les falta?",
+          "pasos": [
+            "Caminaron 2/5 + 2/5 = 4/5.",
+            "Falta 5/5 - 4/5.",
+            "Les falta **1/5** del camino."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 20 · Dos tramos",
+          "enunciado": "Un corredor recorre 3/4 de pista y luego 2/4 más. ¿Cuántas pistas ha recorrido?",
+          "pasos": [
+            "3/4 + 2/4 = 5/4.",
+            "5/4 = 4/4 + 1/4.",
+            "Recorrió **1 1/4** de pista."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Cierre de la guía",
+      "subtituloIndice": "Qué debes llevarte",
+      "textoVoz": "Repasa lo esencial antes de pasar a la práctica.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Resumen"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Idea",
+            "Qué recordar"
+          ],
+          "filas": [
+            [
+              "Sumar",
+              "Se suman numeradores; el denominador se mantiene"
+            ],
+            [
+              "Restar",
+              "Se restan numeradores; el denominador se mantiene"
+            ],
+            [
+              "Entero",
+              "8/8 = 1, 10/10 = 1, 100/100 = 1"
+            ],
+            [
+              "Más de 1",
+              "6/4 = 1 2/4, un número mixto"
+            ]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Errores que más se repiten",
+          "parrafos": [
+            "Sumar los denominadores, no convertir el 1 al restar y no simplificar cuando se puede."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea final",
+          "parrafos": [
+            "Si las partes son del mismo tamaño, **se cuentan como cualquier cosa**: solo se suman o restan las cantidades."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia para el OA 9. Referencias de alcance: Mineduc, Matemática 4.º Básico, adición y sustracción de fracciones; Santillana, Casa del Saber Matemática 4.º, Unidad 5."
+        }
+      ]
+    }
+  ]
+}

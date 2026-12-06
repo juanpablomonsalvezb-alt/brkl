@@ -1,0 +1,508 @@
+{
+  "id": "mat-4b-oa5",
+  "oaId": "mat-4b-oa5",
+  "curso": "4.º Básico",
+  "asignatura": "Matemática",
+  "capituloEtiqueta": "Capítulo 3 · Multiplicación",
+  "fuenteMineduc": "Currículum Mineduc, Matemática 4.º Básico, OA 5. Referencias: Texto del estudiante y Casa del Saber Santillana.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Multiplicar",
+      "subtituloIndice": "De qué trata y qué palabras necesitas",
+      "textoVoz": "En esta guía vas a multiplicar números de tres cifras por un número de una cifra, con estrategias de cálculo y con el algoritmo escrito.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "3",
+          "etiquetaUnidad": "Números · OA 5",
+          "titulo": "Multiplicar un número de tres cifras por uno de una cifra"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Cuántos lápices hay en varias cajas iguales, cuánto pagas por varios artículos del mismo precio o cuántas sillas hay en una sala con muchas filas: todo eso se resuelve multiplicando."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Conocer las tablas de multiplicar hasta 10.",
+            "Sumar el mismo número varias veces.",
+            "Descomponer números en centenas, decenas y unidades."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Multiplicar números de tres cifras por una cifra.",
+            "Elegir entre una estrategia mental y el algoritmo.",
+            "Estimar un producto y comprobar si es razonable."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "**Multiplicar** es sumar muchas veces el mismo número. En 4 · 125, el **125** se repite 4 veces. Los números que se multiplican son los **factores** y el resultado es el **producto**."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 3.1 · Partes de una multiplicación",
+            "pie": "Cada elemento tiene un nombre y una función.",
+            "nodos": [
+              {
+                "titulo": "Primer factor",
+                "detalle": "la cantidad que se repite o cada grupo"
+              },
+              {
+                "titulo": "Segundo factor",
+                "detalle": "cuántas veces se repite o cuántos grupos"
+              },
+              {
+                "titulo": "Producto",
+                "detalle": "el resultado total"
+              },
+              {
+                "titulo": "Arreglo",
+                "detalle": "filas y columnas que muestran el producto como área"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "Multiplicar un número grande por uno pequeño es **repartir la multiplicación por lugares**: centenas, decenas y unidades, y después juntar."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Propiedades útiles",
+      "subtituloIndice": "Casos especiales y atajos",
+      "textoVoz": "Algunas multiplicaciones se resuelven casi sin calcular si conoces sus propiedades.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Multiplicar por 0, por 1 y por 10"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Caso",
+            "Ejemplo",
+            "Qué ocurre"
+          ],
+          "filas": [
+            [
+              "Por 0",
+              "0 · 452 = 0",
+              "el producto siempre es 0"
+            ],
+            [
+              "Por 1",
+              "1 · 452 = 452",
+              "el número no cambia"
+            ],
+            [
+              "Por 10",
+              "36 · 10 = 360",
+              "se agrega un cero"
+            ],
+            [
+              "Por 100",
+              "36 · 100 = 3 600",
+              "se agregan dos ceros"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La multiplicación es **conmutativa**: 3 · 125 = 125 · 3. Puedes poner primero el factor que te resulte más cómodo. También es **distributiva** respecto de la suma: 4 · (100 + 25) = 4 · 100 + 4 · 25."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Aplicar la distributiva",
+          "enunciado": "Calcula 4 · 125 separando 125 en 100 + 25.",
+          "pasos": [
+            "4 · 100 = 400.",
+            "4 · 25 = 100.",
+            "400 + 100 = **500**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Múltiplos de 10 y 100",
+          "enunciado": "Calcula 7 · 300 y 7 · 30.",
+          "pasos": [
+            "Se calcula 7 · 3 = 21.",
+            "Con 300 son 21 centenas: 2 100. Con 30 son 21 decenas: 210.",
+            "Resultados: **2 100** y **210**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Pensar que multiplicar siempre agranda. Multiplicar por 0 da 0 y multiplicar por 1 deja el número igual."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Modelo de área",
+      "subtituloIndice": "Ver la multiplicación como un rectángulo",
+      "textoVoz": "Un rectángulo dividido en partes muestra cómo se reparte la multiplicación entre centenas, decenas y unidades.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Descomponer y calcular por partes"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Para calcular 315 · 4 se dibuja un rectángulo de 4 de alto y 315 de ancho. El ancho se corta en 300 y 15. Se calcula el área de cada trozo y luego se suman."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "modelo_area",
+            "rotulo": "Figura 3.2 · 4 · 315 como área",
+            "pie": "El rectángulo se parte en 300 y 15 de ancho.",
+            "columnas": [
+              300,
+              15
+            ],
+            "filas": [
+              4
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Producto parcial",
+          "enunciado": "Calcula 4 · 315 con el modelo de área.",
+          "pasos": [
+            "Primer trozo: 4 · 300 = 1 200.",
+            "Segundo trozo: 4 · 15 = 60.",
+            "Se juntan: 1 200 + 60 = **1 260**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Tres trozos",
+          "enunciado": "Calcula 3 · 213.",
+          "pasos": [
+            "Centenas: 3 · 200 = 600.",
+            "Decenas: 3 · 10 = 30. Unidades: 3 · 3 = 9.",
+            "600 + 30 + 9 = **639**."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea clave",
+          "parrafos": [
+            "Cada trozo se llama **producto parcial**. El producto total es la suma de todos los productos parciales."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Cálculo mental",
+      "subtituloIndice": "Estrategias que acortan el camino",
+      "textoVoz": "Sin escribir columnas, puedes multiplicar con estrategias que aprovechan números redondos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cuatro estrategias"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "**Redondear y corregir**: 5 · 98 = 5 · 100 - 5 · 2 = 490.",
+            "**Doble y mitad**: 12 · 8 se obtiene doblando 12 tres veces: 24, 48 y 96.",
+            "**Descomponer**: 6 · 52 = 6 · 50 + 6 · 2 = 300 + 12 = 312.",
+            "**Usar un producto conocido**: 4 · 25 = 100, así que 4 · 250 = 1 000."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Redondear",
+          "enunciado": "Calcula 4 · 199.",
+          "pasos": [
+            "199 es 1 menos que 200: 4 · 200 = 800.",
+            "Se multiplicó 1 vez de más cada uno de los 4 grupos: se restan 4.",
+            "El producto es **796**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Descomponer",
+          "enunciado": "Calcula 7 · 148.",
+          "pasos": [
+            "7 · 100 = 700 y 7 · 40 = 280.",
+            "7 · 8 = 56.",
+            "700 + 280 + 56 = **1 036**."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Qué es más fácil: 8 · 250 o 8 · 25 · 10?",
+          "respuesta": "Es lo mismo: 8 · 25 = 200 y 200 · 10 = **2 000**. Descomponer 250 como 25 · 10 ayuda a usar una tabla conocida."
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Algoritmo escrito",
+      "subtituloIndice": "Multiplicar en columnas",
+      "textoVoz": "El algoritmo organiza los productos parciales en un solo cálculo, de derecha a izquierda.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Pasos del algoritmo"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Se escribe el número de tres cifras arriba y el de una cifra abajo, alineado con las unidades. Se multiplica **la cifra de abajo** por cada cifra de arriba, de derecha a izquierda. Si el producto es 10 o más, se escribe la cifra de las unidades y se reserva el resto para el lugar siguiente."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 3.3 · Calcular 478 · 6",
+            "pie": "La reserva se suma al producto del lugar siguiente.",
+            "pasos": [
+              {
+                "etiqueta": "Unidades",
+                "expresion": "8 · 6 = 48",
+                "detalle": "escribe 8, reserva 4"
+              },
+              {
+                "etiqueta": "Decenas",
+                "expresion": "7 · 6 = 42, más 4 = 46",
+                "detalle": "escribe 6, reserva 4"
+              },
+              {
+                "etiqueta": "Centenas",
+                "expresion": "4 · 6 = 24, más 4 = 28",
+                "detalle": "escribe 28"
+              },
+              {
+                "etiqueta": "Resultado",
+                "expresion": "2 868",
+                "detalle": "comprueba con estimación"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 7 · Sin reserva",
+          "enunciado": "Calcula 3 · 123.",
+          "pasos": [
+            "Unidades: 3 · 3 = 9. Decenas: 3 · 2 = 6.",
+            "Centenas: 3 · 1 = 3.",
+            "El producto es **369**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 8 · Con reserva",
+          "enunciado": "Calcula 4 · 315.",
+          "pasos": [
+            "Unidades: 4 · 5 = 20, escribe 0 y reserva 2.",
+            "Decenas: 4 · 1 = 4, más 2 = 6. Centenas: 4 · 3 = 12.",
+            "El producto es **1 260**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 9 · Con un cero",
+          "enunciado": "Calcula 5 · 206.",
+          "pasos": [
+            "Unidades: 5 · 6 = 30, escribe 0 y reserva 3.",
+            "Decenas: 5 · 0 = 0, más 3 = 3. Centenas: 5 · 2 = 10.",
+            "El producto es **1 030**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Estimar el producto",
+      "subtituloIndice": "Saber qué resultado esperar",
+      "textoVoz": "Antes de multiplicar, una estimación te dice si el resultado debe ser cercano a mil, a dos mil o a tres mil.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Redondear el factor mayor"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Se redondea el número de tres cifras a la centena más cercana y se multiplica por el otro factor. El valor obtenido no es el exacto, pero sirve para **detectar errores grandes**."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Cálculo",
+            "Estimación",
+            "Exacto"
+          ],
+          "filas": [
+            [
+              "4 · 389",
+              "4 · 400 = 1 600",
+              "1 556"
+            ],
+            [
+              "6 · 212",
+              "6 · 200 = 1 200",
+              "1 272"
+            ],
+            [
+              "3 · 612",
+              "3 · 600 = 1 800",
+              "1 836"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 10 · Controlar con estimación",
+          "enunciado": "Alguien calculó 7 · 148 = 936. ¿Es razonable?",
+          "pasos": [
+            "Se estima 7 · 150 = 1 050.",
+            "936 está algo lejos; se calcula con cuidado: 7 · 148 = 1 036.",
+            "El valor correcto es **1 036**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 11 · Decidir con una estimación",
+          "enunciado": "Un bus hace 8 viajes con 245 pasajeros en cada uno. ¿Se superan los 2 000 pasajeros en total?",
+          "pasos": [
+            "Se estima: 8 · 250 = 2 000. Como 245 es menor que 250, el total es menor.",
+            "Exacto: 8 · 245 = 1 960.",
+            "**No** se superan: son 1 960."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Olvidar sumar la reserva o sumarla antes de multiplicar. La reserva se agrega **después** de multiplicar la cifra."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Problemas",
+      "subtituloIndice": "Usar la multiplicación en situaciones",
+      "textoVoz": "La multiplicación aparece cuando hay grupos iguales, arreglos o comparaciones del tipo «veces más».",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Tres tipos de problema"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 12 · Grupos iguales",
+          "enunciado": "Hay 4 cajas con 125 lápices cada una. ¿Cuántos lápices hay?",
+          "pasos": [
+            "Son 4 grupos iguales de 125.",
+            "4 · 125 = 4 · 100 + 4 · 25 = 400 + 100.",
+            "Hay **500** lápices."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 13 · Arreglo",
+          "enunciado": "Una sala tiene 7 filas de 123 sillas. ¿Cuántas sillas hay?",
+          "pasos": [
+            "El arreglo se calcula con 7 · 123.",
+            "7 · 100 = 700, 7 · 20 = 140 y 7 · 3 = 21.",
+            "700 + 140 + 21 = **861** sillas."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 14 · Veces más",
+          "enunciado": "Ana tiene 148 láminas. Pablo tiene 3 veces las de Ana. ¿Cuántas tiene Pablo?",
+          "pasos": [
+            "«3 veces» indica multiplicar: 3 · 148.",
+            "3 · 100 = 300, 3 · 40 = 120 y 3 · 8 = 24.",
+            "Pablo tiene 300 + 120 + 24 = **444** láminas."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 15 · Dinero",
+          "enunciado": "Se compran 6 entradas de $ 450. ¿Cuánto se paga?",
+          "pasos": [
+            "Se multiplica 6 · 450.",
+            "6 · 400 = 2 400 y 6 · 50 = 300.",
+            "Se paga **$ 2 700**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Cierre de la guía",
+      "subtituloIndice": "Qué debes llevarte",
+      "textoVoz": "Repasa lo esencial antes de pasar a la práctica.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Resumen"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Idea",
+            "Qué recordar"
+          ],
+          "filas": [
+            [
+              "Producto parcial",
+              "Cada trozo del rectángulo; la suma da el total"
+            ],
+            [
+              "Algoritmo",
+              "Se multiplica de derecha a izquierda y se suma la reserva"
+            ],
+            [
+              "Propiedades",
+              "Por 0 da 0, por 1 no cambia, por 10 o 100 se agregan ceros"
+            ],
+            [
+              "Estimación",
+              "Se redondea el factor mayor y se multiplica"
+            ]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Errores que más se repiten",
+          "parrafos": [
+            "Perder la reserva, no escribir el cero de un lugar vacío y no estimar para comprobar."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea final",
+          "parrafos": [
+            "Multiplicar es **repartir el cálculo por lugares**. Si lo ves como área, el algoritmo deja de ser una receta y se vuelve comprensible."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia para el OA 5. Referencias de alcance: Mineduc, Matemática 4.º Básico, multiplicación de números de tres cifras por una cifra; Santillana, Casa del Saber Matemática 4.º, Unidad 2."
+        }
+      ]
+    }
+  ]
+}

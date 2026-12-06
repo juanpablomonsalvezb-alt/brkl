@@ -1,0 +1,542 @@
+{
+  "id": "mat-4b-oa6",
+  "oaId": "mat-4b-oa6",
+  "curso": "4.º Básico",
+  "asignatura": "Matemática",
+  "capituloEtiqueta": "Capítulo 4 · División",
+  "fuenteMineduc": "Currículum Mineduc, Matemática 4.º Básico, OA 6. Referencias: Texto del estudiante y Casa del Saber Santillana.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Dividir",
+      "subtituloIndice": "De qué trata y qué palabras necesitas",
+      "textoVoz": "En esta guía vas a dividir números de dos cifras por un número de una cifra, con reparto, con estrategias y con el algoritmo escrito.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "4",
+          "etiquetaUnidad": "Números · OA 6",
+          "titulo": "Dividir un número de dos cifras por uno de una cifra"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Repartir una colección entre amigos, armar grupos del mismo tamaño o saber cuántas cajas se necesitan son situaciones que se resuelven dividiendo."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Multiplicar con las tablas hasta 10.",
+            "Repartir objetos en partes iguales.",
+            "Restar repetidamente."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Dividir números de dos cifras por una cifra.",
+            "Interpretar el resto de una división.",
+            "Comprobar el resultado con la multiplicación."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "**Dividir** es repartir en partes iguales o formar grupos del mismo tamaño. En 84 : 4 = 21, el **84** es el dividendo, el **4** el divisor y el **21** el cociente. Si sobra algo, eso es el **resto**."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 4.1 · Dos sentidos de dividir",
+            "pie": "La misma operación sirve para dos situaciones.",
+            "nodos": [
+              {
+                "titulo": "Repartir",
+                "detalle": "84 láminas entre 4 niños: ¿cuántas recibe cada uno?"
+              },
+              {
+                "titulo": "Agrupar",
+                "detalle": "84 láminas en grupos de 4: ¿cuántos grupos se forman?"
+              },
+              {
+                "titulo": "Dividendo y divisor",
+                "detalle": "lo que se reparte y entre cuántos o de a cuántos"
+              },
+              {
+                "titulo": "Cociente y resto",
+                "detalle": "lo que le toca a cada uno y lo que sobra"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "La división es la **operación inversa de la multiplicación**: si 4 · 21 = 84, entonces 84 : 4 = 21."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Relación con la multiplicación",
+      "subtituloIndice": "Familias de operaciones",
+      "textoVoz": "Cada división tiene una multiplicación escondida. Reconocerla permite usar las tablas para dividir.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Dividir pensando en multiplicar"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Para calcular 56 : 7 se pregunta: «¿qué número multiplicado por 7 da 56?». Como 7 · 8 = 56, el cociente es 8. Los tres números forman una **familia**: 7 · 8 = 56, 8 · 7 = 56, 56 : 7 = 8 y 56 : 8 = 7."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Multiplicación",
+            "División",
+            "División"
+          ],
+          "filas": [
+            [
+              "6 · 9 = 54",
+              "54 : 6 = 9",
+              "54 : 9 = 6"
+            ],
+            [
+              "8 · 5 = 40",
+              "40 : 8 = 5",
+              "40 : 5 = 8"
+            ],
+            [
+              "7 · 3 = 21",
+              "21 : 7 = 3",
+              "21 : 3 = 7"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Encontrar el factor",
+          "enunciado": "Calcula 48 : 6.",
+          "pasos": [
+            "Se busca el número que, multiplicado por 6, da 48.",
+            "6 · 8 = 48.",
+            "El cociente es **8**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Casos especiales",
+          "enunciado": "Calcula 9 : 1, 0 : 9 y 9 : 9.",
+          "pasos": [
+            "Dividir por 1 deja el número: 9 : 1 = 9.",
+            "Repartir 0 entre 9 no deja nada: 0 : 9 = 0.",
+            "Repartir 9 entre 9 da 1: 9 : 9 = **1**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Dividir por 0. Eso **no se puede hacer**: no hay forma de repartir en cero partes."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Estrategias mentales",
+      "subtituloIndice": "Descomponer el dividendo",
+      "textoVoz": "Cuando el dividendo es mayor que 50, conviene separarlo en partes que se dividan fácil.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Descomponer para dividir"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Se separa el dividendo en dos sumandos que sean múltiplos del divisor, o fáciles de repartir. Se divide cada sumando y se suman los cocientes."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Por decenas",
+          "enunciado": "Calcula 84 : 4.",
+          "pasos": [
+            "Se separa 84 = 80 + 4.",
+            "80 : 4 = 20 y 4 : 4 = 1.",
+            "20 + 1 = **21**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Con el múltiplo más cercano",
+          "enunciado": "Calcula 65 : 5.",
+          "pasos": [
+            "Se separa 65 = 50 + 15.",
+            "50 : 5 = 10 y 15 : 5 = 3.",
+            "10 + 3 = **13**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Mitad de la mitad",
+          "enunciado": "Calcula 92 : 4.",
+          "pasos": [
+            "Dividir por 4 es sacar la mitad dos veces.",
+            "La mitad de 92 es 46 y la mitad de 46 es 23.",
+            "El cociente es **23**."
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "recta_numerica",
+            "rotulo": "Figura 4.2 · Contar de 4 en 4 hasta 84",
+            "pie": "Los saltos iguales muestran cuántas veces cabe el divisor.",
+            "min": 0,
+            "max": 84,
+            "paso": 12,
+            "puntos": [
+              {
+                "valor": 0,
+                "etiqueta": "0"
+              },
+              {
+                "valor": 20,
+                "etiqueta": "20"
+              },
+              {
+                "valor": 40,
+                "etiqueta": "40"
+              },
+              {
+                "valor": 60,
+                "etiqueta": "60"
+              },
+              {
+                "valor": 80,
+                "etiqueta": "80"
+              },
+              {
+                "valor": 84,
+                "etiqueta": "84"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Algoritmo",
+      "subtituloIndice": "Dividir en columnas",
+      "textoVoz": "El algoritmo reparte primero las decenas y luego las unidades, usando el resto que quede.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Pasos del algoritmo"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Mira la primera cifra del dividendo y reparte esas decenas.",
+            "Escribe cuántas decenas toca a cada parte y calcula lo que sobra.",
+            "Baja la cifra de las unidades y forma un nuevo número con el resto.",
+            "Reparte ese número y escribe la cifra de las unidades del cociente."
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 4.3 · Dividir 78 : 3",
+            "pie": "Primero se reparten las decenas.",
+            "pasos": [
+              {
+                "etiqueta": "Decenas",
+                "expresion": "7 : 3 = 2",
+                "detalle": "sobra 1 decena"
+              },
+              {
+                "etiqueta": "Bajar",
+                "expresion": "1 decena y 8 unidades",
+                "detalle": "forman 18"
+              },
+              {
+                "etiqueta": "Unidades",
+                "expresion": "18 : 3 = 6",
+                "detalle": "no sobra nada"
+              },
+              {
+                "etiqueta": "Cociente",
+                "expresion": "26",
+                "detalle": "comprueba: 3 · 26 = 78"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Sin resto",
+          "enunciado": "Calcula 96 : 4.",
+          "pasos": [
+            "9 decenas entre 4: toca 2 a cada uno y sobra 1.",
+            "La decena que sobró se junta con las 6 unidades: 16 : 4 = 4.",
+            "El cociente es **24**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 7 · Cociente de una cifra",
+          "enunciado": "Calcula 45 : 9.",
+          "pasos": [
+            "4 decenas entre 9 no alcanza; se toma todo el número: 45.",
+            "9 · 5 = 45.",
+            "El cociente es **5**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "División con resto",
+      "subtituloIndice": "Cuando no se reparte exacto",
+      "textoVoz": "No siempre se puede repartir todo. Lo que sobra es el resto, y siempre es menor que el divisor.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "El resto"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Si al repartir quedan elementos que no alcanzan a formar otra parte, ese sobrante es el **resto**. Lo que sobra tiene que ser **más pequeño que el divisor**; si fuera igual o mayor, se podría seguir repartiendo."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 8 · Con resto",
+          "enunciado": "Calcula 85 : 4.",
+          "pasos": [
+            "8 decenas entre 4: toca 2 y no sobra nada. Bajan las 5 unidades.",
+            "5 : 4 = 1 y sobra 1.",
+            "El cociente es **21** y el resto es **1**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 9 · Resto grande",
+          "enunciado": "Calcula 53 : 6.",
+          "pasos": [
+            "5 decenas entre 6 no alcanzan, se usa 53.",
+            "6 · 8 = 48 y 6 · 9 = 54, que se pasa. Se usa 8.",
+            "Cociente **8** y resto 53 - 48 = **5**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 10 · Comprobar",
+          "enunciado": "Comprueba que 85 : 4 = 21 y resto 1.",
+          "pasos": [
+            "Se usa: divisor · cociente + resto.",
+            "4 · 21 + 1 = 84 + 1.",
+            "Resulta **85**, igual al dividendo: es correcto."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "División",
+            "Cociente",
+            "Resto",
+            "Comprobación"
+          ],
+          "filas": [
+            [
+              "71 : 2",
+              "35",
+              "1",
+              "2 · 35 + 1 = 71"
+            ],
+            [
+              "58 : 6",
+              "9",
+              "4",
+              "6 · 9 + 4 = 58"
+            ],
+            [
+              "47 : 5",
+              "9",
+              "2",
+              "5 · 9 + 2 = 47"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Estimar",
+      "subtituloIndice": "Anticipar el cociente",
+      "textoVoz": "Estimar el cociente ayuda a elegir bien las cifras y a detectar errores.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Estimar con números cercanos"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Se cambia el dividendo por un número cercano que sea fácil de dividir entre el divisor, normalmente un múltiplo de 10 o de la tabla."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "División",
+            "Estimación",
+            "Exacto"
+          ],
+          "filas": [
+            [
+              "83 : 4",
+              "80 : 4 = 20",
+              "20 y resto 3"
+            ],
+            [
+              "58 : 9",
+              "54 : 9 = 6",
+              "6 y resto 4"
+            ],
+            [
+              "97 : 3",
+              "90 : 3 = 30",
+              "32 y resto 1"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 11 · Detectar un error",
+          "enunciado": "Alguien calculó 97 : 3 = 23. ¿Es razonable?",
+          "pasos": [
+            "Se estima 90 : 3 = 30, por lo que el cociente debe estar cerca de 30.",
+            "23 queda lejos. Se calcula 9 : 3 = 3 y 7 : 3 = 2 resto 1.",
+            "El cociente correcto es **32** y el resto es 1."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Escribir un resto mayor que el divisor. Por ejemplo, 53 : 6 = 7 y resto 11 es un error: sobra para formar otro grupo."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Problemas",
+      "subtituloIndice": "Qué hacer con el resto",
+      "textoVoz": "En un problema, el resto cambia de sentido según la pregunta.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Interpretar el resultado"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 12 · Reparto exacto",
+          "enunciado": "Se reparten $ 84 en partes iguales entre 4 personas. ¿Cuánto recibe cada una?",
+          "pasos": [
+            "Se divide 84 : 4.",
+            "80 : 4 = 20 y 4 : 4 = 1.",
+            "Cada persona recibe **$ 21**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 13 · El resto obliga a agregar",
+          "enunciado": "58 niños se sientan en mesas de 6. ¿Cuántas mesas se necesitan?",
+          "pasos": [
+            "58 : 6 da cociente 9 y resto 4.",
+            "9 mesas llenas y 4 niños sin lugar.",
+            "Se necesitan **10 mesas**: el resto exige una más."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 14 · El resto se descarta",
+          "enunciado": "Con 47 rosas se arman ramos de 5. ¿Cuántos ramos completos se pueden armar?",
+          "pasos": [
+            "47 : 5 da cociente 9 y resto 2.",
+            "Las 2 rosas que sobran no forman un ramo.",
+            "Se arman **9 ramos** completos."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 15 · Cuántas veces cabe",
+          "enunciado": "Una bandeja tiene 8 huevos. ¿Cuántas bandejas se llenan con 96 huevos?",
+          "pasos": [
+            "Se divide 96 : 8.",
+            "8 · 12 = 96.",
+            "Se llenan **12 bandejas**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Cierre de la guía",
+      "subtituloIndice": "Qué debes llevarte",
+      "textoVoz": "Repasa lo esencial antes de pasar a la práctica.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Resumen"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Idea",
+            "Qué recordar"
+          ],
+          "filas": [
+            [
+              "Relación",
+              "Dividir es buscar el factor que falta en una multiplicación"
+            ],
+            [
+              "Algoritmo",
+              "Se reparten primero las decenas y luego las unidades"
+            ],
+            [
+              "Resto",
+              "Es menor que el divisor; se interpreta según el problema"
+            ],
+            [
+              "Comprobar",
+              "Divisor · cociente + resto = dividendo"
+            ]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Errores que más se repiten",
+          "parrafos": [
+            "Dividir por 0, olvidar bajar la cifra, escribir un resto demasiado grande y no interpretar el resto en el problema."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea final",
+          "parrafos": [
+            "Divide con las tablas **al revés**: cada división que resuelves es una multiplicación que ya conoces."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia para el OA 6. Referencias de alcance: Mineduc, Matemática 4.º Básico, división con divisores de una cifra; Santillana, Casa del Saber Matemática 4.º, Unidad 2."
+        }
+      ]
+    }
+  ]
+}
