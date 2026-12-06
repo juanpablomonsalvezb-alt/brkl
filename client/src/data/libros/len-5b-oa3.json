@@ -8,199 +8,499 @@
   "paginas": [
     {
       "numero": 1,
-      "tituloCorto": "Cómo se construye una narración",
-      "subtituloIndice": "Personajes, ambiente, conflicto y secuencia narrativa",
-      "textoVoz": "Capítulo uno de Lenguaje y Comunicación. Comprensión de narraciones. Leer un cuento, una leyenda o un mito es entrar en un mundo construido con palabras. Para comprender una historia en profundidad, no basta con recordar qué pasó al final: debemos observar quiénes actúan, qué los motiva, dónde y cuándo ocurren los hechos y cómo un conflicto transforma la situación inicial.",
+      "tituloCorto": "Leer una narración",
+      "subtituloIndice": "De qué trata y qué necesitas",
+      "textoVoz": "En esta guía aprendes a comprender una narración: qué cuenta, quiénes actúan, dónde ocurre y por qué pasa lo que pasa.",
       "bloques": [
         {
           "tipo": "apertura",
-          "numeroCapitulo": "01",
-          "etiquetaUnidad": "Unidad 1 · La unión hace la fuerza · OA 3",
-          "titulo": "Comprensión de narraciones"
+          "numeroCapitulo": "1",
+          "etiquetaUnidad": "Lenguaje · OA 3",
+          "titulo": "Comprender narraciones"
         },
         {
           "tipo": "bajada",
-          "texto": "Toda narración literaria combina personajes con motivaciones claras, un ambiente que condiciona sus decisiones y una secuencia de acciones que avanza desde un equilibrio inicial hasta un desenlace."
+          "texto": "Una buena lectora o un buen lector no solo sigue la historia: también reconstruye lo que no se dice con todas sus letras."
         },
         {
           "tipo": "puente_doble",
-          "izquierdaTitulo": "Lo que ya traes contigo",
+          "izquierdaTitulo": "Lo que ya sabes",
           "izquierdaItems": [
-            "Distinguir inicio, desarrollo y desenlace en un relato breve.",
-            "Reconocer personajes principales y secundarios en un cuento.",
-            "Diferenciar entre un texto literario y uno informativo."
+            "Leer cuentos y leyendas cortas.",
+            "Distinguir personajes principales y secundarios.",
+            "Contar con tus palabras lo que leíste."
           ],
-          "derechaTitulo": "Lo que dominarás en este capítulo",
+          "derechaTitulo": "Lo que vas a lograr",
           "derechaItems": [
-            "Analizar las acciones y motivaciones de los personajes con evidencia del texto.",
-            "Distinguir ambiente físico y ambiente psicológico en una narración.",
-            "Explicar las consecuencias de las decisiones de un personaje en la trama."
+            "Reconocer inicio, desarrollo y desenlace.",
+            "Describir personajes y ambiente con evidencia.",
+            "Explicar causas y consecuencias, también las implícitas."
           ]
         },
         {
-          "tipo": "subtitulo",
-          "texto": "1.1 Los cuatro pilares del relato"
-        },
-        {
           "tipo": "parrafo",
-          "texto": "Cuando lees una narración como los relatos de la Unidad 1 del MINEDUC, cuatro elementos trabajan juntos para dar sentido a la historia. El **narrador** es la voz que cuenta los hechos (no debe confundirse con el autor real). Los **personajes** son quienes viven la historia y cambian a través de sus decisiones. El **ambiente** abarca el lugar y el tiempo físico, pero también el clima emocional (tensión, alegría, miedo). Finalmente, el **conflicto** es el problema central que obliga a los personajes a actuar."
+          "texto": "Una **narración** cuenta hechos protagonizados por personajes en un lugar y un tiempo. Para comprenderla conviene fijarse en cinco elementos: **narrador, personajes, ambiente, conflicto y secuencia de hechos**."
         },
         {
           "tipo": "figura",
           "figura": {
             "tipo": "esquema_conceptos",
-            "rotulo": "Figura 1.1 · Elementos fundamentales de toda narración",
-            "pie": "En un análisis completo, cada elemento se apoya en los demás: el ambiente influye en el conflicto y el conflicto revela el carácter de los personajes.",
+            "rotulo": "Figura 1.1 · Elementos de una narración",
+            "pie": "Cada elemento responde una pregunta distinta.",
             "nodos": [
               {
+                "titulo": "Narrador",
+                "detalle": "¿Quién cuenta la historia?"
+              },
+              {
                 "titulo": "Personajes",
-                "detalle": "Principales y secundarios. Se caracterizan por sus acciones, diálogos y motivaciones.",
-                "destacado": true
+                "detalle": "¿Quiénes actúan y cómo son?"
               },
               {
                 "titulo": "Ambiente",
-                "detalle": "Espacio físico (dónde y cuándo) y ambiente psicológico (atmósfera emocional)."
+                "detalle": "¿Dónde y cuándo ocurre?"
               },
               {
-                "titulo": "Conflicto y secuencia",
-                "detalle": "Inicio, quiebre o problema central, desarrollo de acciones y desenlace.",
-                "destacado": true
+                "titulo": "Conflicto",
+                "detalle": "¿Qué problema mueve la historia?"
+              },
+              {
+                "titulo": "Secuencia",
+                "detalle": "¿En qué orden pasan los hechos?"
               }
             ]
           }
         },
         {
           "tipo": "recuadro",
-          "titulo": "Idea clave del capítulo",
+          "titulo": "Idea central",
           "parrafos": [
-            "Para fundamentar una opinión sobre un personaje en el Examen Libre, cita siempre **una acción concreta del texto** que demuestre esa característica (por ejemplo, decir que es solidario porque compartió su abrigo en medio de la tormenta)."
+            "Comprender es unir lo que el texto **dice** (información explícita) con lo que **deja entender** (información implícita)."
           ]
         }
       ]
     },
     {
       "numero": 2,
-      "tituloCorto": "Características físicas y psicológicas",
-      "subtituloIndice": "Inferir cómo es un personaje a partir de lo que hace y dice",
-      "textoVoz": "Los autores rara vez enumeran todas las cualidades de un personaje en una lista. Muchas veces debemos inferir cómo es a partir de sus actos, sus gestos y la forma en que trata a los demás. Distinguir entre descripción física y rasgo psicológico te permitirá responder preguntas de comprensión profunda con precisión.",
+      "tituloCorto": "Información explícita",
+      "subtituloIndice": "Lo que el texto dice con claridad",
+      "textoVoz": "La información explícita está escrita tal cual. Se encuentra volviendo al texto y subrayando.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "1.2 Lo explícito y lo inferido en un personaje"
+          "texto": "Datos que se pueden señalar con el dedo"
         },
         {
           "tipo": "parrafo",
-          "texto": "Las **características físicas** describen el aspecto externo de un personaje (estatura, ropa, edad, voz) y suelen aparecer de forma explícita. Las **características psicológicas** describen su forma de ser, pensar y sentir (valiente, perseverante, egoísta, astuto). A menudo el texto no usa la palabra exacta, sino que muestra una conducta para que tú la deduzcas."
+          "texto": "Lee este fragmento original: *Inés llegó al muelle antes del amanecer. Llevaba una red remendada y un termo con leche tibia. El viento del sur le helaba las orejas, pero no pensaba volver a casa sin pescado.*"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Pregunta",
+            "Respuesta explícita"
+          ],
+          "filas": [
+            [
+              "¿Cuándo llegó Inés?",
+              "Antes del amanecer"
+            ],
+            [
+              "¿Qué llevaba?",
+              "Una red remendada y un termo con leche tibia"
+            ],
+            [
+              "¿Qué viento soplaba?",
+              "El del sur"
+            ]
+          ]
         },
         {
           "tipo": "ejemplo",
-          "kicker": "Ejemplo 1 · Análisis de un fragmento narrativo",
-          "enunciado": "Lee: «Aunque el puente colgante crujía bajo la lluvia, Mateo sujetó con firmeza la mochila de su hermana pequeña y le dijo con voz serena: camina detrás de mí, yo revisaré cada tabla». ¿Qué rasgo psicológico demuestra Mateo y qué evidencia lo respalda?",
+          "kicker": "Ejemplo 1 · Localizar un dato",
+          "enunciado": "¿Qué le molestaba a Inés en el muelle?",
           "pasos": [
-            "Observamos la situación de peligro: un puente colgante bajo la lluvia.",
-            "Identificamos dos acciones concretas de Mateo: carga la mochila de su hermana y se ofrece a revisar cada tabla hablando con voz serena.",
-            "Inferimos el rasgo psicológico: Mateo es **protector y valiente** (o sereno ante el peligro).",
-            "Redactamos la respuesta uniendo el rasgo con la cita de la acción que lo prueba."
+            "Busca una frase sobre sensaciones.",
+            "Dice que el viento le helaba las orejas.",
+            "**El frío del viento del sur**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Responder de memoria. Si la pregunta es explícita, la respuesta se **subraya** en el texto; si no puedes subrayarla, probablemente es implícita."
           ]
         },
         {
           "tipo": "pausa_reflexiva",
-          "pregunta": "¿Cuál es la diferencia entre el autor de un cuento y el narrador?",
-          "respuesta": "El autor es la persona real que escribió el libro; el narrador es la voz ficticia creada dentro del relato para contar los acontecimientos."
+          "pregunta": "¿Cuántos objetos lleva Inés según el fragmento?",
+          "respuesta": "Dos: una red remendada y un termo con leche tibia."
         }
       ]
     },
     {
       "numero": 3,
-      "tituloCorto": "Secuencia narrativa y causa-efecto",
-      "subtituloIndice": "Cómo cada decisión empuja la historia hacia el desenlace",
-      "textoVoz": "Una buena historia no es una lista de hechos sueltos, sino una cadena de causas y consecuencias. Cuando ordenas los hechos principales de una narración, pregúntate siempre qué provocó cada cambio importante en la trama.",
+      "tituloCorto": "Información implícita",
+      "subtituloIndice": "Lo que hay que deducir",
+      "textoVoz": "Lo implícito no está escrito, pero las pistas del texto permiten deducirlo con seguridad.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "1.3 Cadena de acontecimientos en el relato"
+          "texto": "Pistas más conocimientos previos"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Una **inferencia** se construye con tres piezas: la pista del texto, lo que tú sabes del mundo y la conclusión que se desprende."
         },
         {
           "tipo": "figura",
           "figura": {
-            "tipo": "linea_tiempo",
-            "rotulo": "Figura 1.2 · Estructura clásica de la secuencia narrativa",
-            "pie": "Cada etapa prepara la siguiente: sin el quiebre inicial no habría conflicto que resolver.",
-            "hitos": [
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 1.2 · Cómo inferir",
+            "pie": "Siempre hay una pista que respalda la conclusión.",
+            "pasos": [
               {
-                "fecha": "1. Inicio",
-                "titulo": "Situación de equilibrio",
-                "detalle": "Se presentan los personajes, el lugar y la rutina antes del problema."
+                "etiqueta": "Pista",
+                "expresion": "Red remendada",
+                "detalle": "dato del texto"
               },
               {
-                "fecha": "2. Quiebre",
-                "titulo": "Aparición del conflicto",
-                "detalle": "Un suceso inesperado rompe la calma y plantea un desafío."
+                "etiqueta": "Lo que sé",
+                "expresion": "Una red se arregla si se usa mucho",
+                "detalle": "conocimiento previo"
               },
               {
-                "fecha": "3. Desarrollo",
-                "titulo": "Acciones y obstáculos",
-                "detalle": "Los personajes toman decisiones para enfrentar el problema."
-              },
-              {
-                "fecha": "4. Desenlace",
-                "titulo": "Resolución y cambio",
-                "detalle": "El conflicto se resuelve y se muestra cómo cambiaron los personajes."
+                "etiqueta": "Inferencia",
+                "expresion": "Inés pesca seguido y cuida sus cosas",
+                "detalle": "conclusión"
               }
             ]
           }
         },
         {
-          "tipo": "alerta",
-          "titulo": "Error frecuente que conviene evitar",
-          "parrafos": [
-            "En preguntas de alternativas sobre el **conflicto central**, muchos estudiantes eligen un detalle secundario que ocurre al principio. El conflicto central es siempre el problema que atraviesa toda la historia y que recién se resuelve en el desenlace."
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Inferir un motivo",
+          "enunciado": "¿Por qué Inés no volvería a casa sin pescado?",
+          "pasos": [
+            "Pista: lo dice con decisión, a pesar del frío.",
+            "Saber previo: quien pesca para vivir necesita llevar alimento.",
+            "Inferencia: **la pesca es importante para su familia**."
           ]
         },
         {
           "tipo": "ejemplo",
-          "kicker": "Ejemplo 2 · Estilo Examen Libre MINEDUC",
-          "enunciado": "En una leyenda tradicional, un pueblo sufre una larga sequía porque nadie recuerda agradecer al río. Una niña decide limpiar la ribera junto a sus vecinos y, al día siguiente, el agua vuelve a correr. ¿Cuál es la causa principal del desenlace?",
+          "kicker": "Ejemplo 3 · Inferir una emoción",
+          "enunciado": "*Tomás miró el reloj, apretó la mochila y corrió sin mirar atrás.* ¿Cómo se siente?",
           "pasos": [
-            "Identificamos el conflicto: la sequía provocada por el descuido del río.",
-            "Observamos la acción decisiva del desarrollo: la niña organiza a sus vecinos para limpiar la ribera en comunidad.",
-            "Relacionamos causa y efecto: el trabajo unido y el respeto por la naturaleza devuelven el agua al pueblo."
+            "Mirar el reloj y correr indican apuro.",
+            "Apretar la mochila sugiere tensión.",
+            "Se siente **nervioso y apurado**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Inventar sin pista. Una inferencia válida siempre se apoya en algo escrito."
           ]
         }
       ]
     },
     {
       "numero": 4,
-      "tituloCorto": "Síntesis para el Examen Libre",
-      "subtituloIndice": "Guía rápida de comprensión narrativa",
-      "textoVoz": "Para cerrar este capítulo, revisa el cuadro resumen de los elementos narrativos y los cuatro pasos clave para enfrentar cualquier lectura literaria en tu evaluación.",
+      "tituloCorto": "Personajes",
+      "subtituloIndice": "Cómo son y cómo cambian",
+      "textoVoz": "Los personajes se conocen por lo que son por fuera, por cómo piensan y por lo que hacen.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "1.4 Resumen de consulta rápida"
+          "texto": "Características físicas y psicológicas"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Las características **físicas** describen el aspecto (estatura, ropa, gestos). Las **psicológicas** se refieren a la personalidad y a las emociones (valiente, tímido, terco). Casi nunca el texto dice la personalidad: se **deduce de sus actos y palabras**."
         },
         {
           "tipo": "tabla",
-          "columnas": ["Elemento", "Qué pregunta responde", "Ejemplo"],
+          "columnas": [
+            "Acción del personaje",
+            "Característica que se deduce"
+          ],
           "filas": [
-            ["Personaje principal", "¿En torno a quién gira el conflicto?", "La niña que organiza la limpieza del río"],
-            ["Ambiente físico", "¿Dónde y cuándo ocurren los hechos?", "Un pueblo cordillerano en verano"],
-            ["Ambiente psicológico", "¿Qué emoción domina la escena?", "Preocupación inicial y esperanza final"],
-            ["Conflicto", "¿Qué problema debe resolverse?", "La sequía que amenaza a la comunidad"]
+            [
+              "Comparte su colación con un compañero nuevo",
+              "Generoso"
+            ],
+            [
+              "Repite el ejercicio hasta que le sale",
+              "Perseverante"
+            ],
+            [
+              "Esconde un error para no ser regañado",
+              "Temeroso o deshonesto"
+            ]
           ]
         },
         {
-          "tipo": "lista_numerada",
-          "items": [
-            "Lee primero el texto completo sin detenerte y luego vuelve a subrayar personajes, lugar y problema.",
-            "Distingue siempre entre lo que el texto dice directamente (explícito) y lo que deduces por pistas (implícito).",
-            "Respalda toda descripción psicológica con una acción o diálogo concreto del personaje.",
-            "Comprueba que el desenlace elegido responda realmente al conflicto principal."
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Describir con evidencia",
+          "enunciado": "Mateo devolvió una billetera encontrada, aunque nadie lo vio. ¿Cómo es?",
+          "pasos": [
+            "Acción: la devolvió sin testigos.",
+            "Si nadie lo obligaba, actuó por convicción.",
+            "Es **honesto**, y la evidencia es esa acción."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los personajes también pueden **cambiar**: al comienzo es miedoso, al final se atreve. Compara su actitud al inicio y al cierre."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Un personaje habla bajito, mira al suelo y evita levantar la mano. ¿Qué característica psicológica sugiere?",
+          "respuesta": "Timidez o inseguridad, porque sus gestos muestran retraimiento."
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Ambiente y conflicto",
+      "subtituloIndice": "Dónde ocurre y qué problema mueve la historia",
+      "textoVoz": "El ambiente rodea la historia y el conflicto la impulsa.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ambiente"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El **ambiente físico** es el lugar (puerto, bosque, sala). El **ambiente temporal** es el momento (madrugada, invierno, hace siglos). El **ambiente psicológico** es el clima emocional (tenso, alegre)."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Conflicto"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El **conflicto** es el problema que enfrentan los personajes. Puede ser contra otro personaje, contra la naturaleza o contra uno mismo."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Situación",
+            "Tipo de conflicto"
+          ],
+          "filas": [
+            [
+              "Dos hermanos quieren la misma bicicleta",
+              "Contra otro personaje"
+            ],
+            [
+              "Una familia queda aislada por una tormenta",
+              "Contra la naturaleza"
+            ],
+            [
+              "Una niña duda si decir la verdad",
+              "Contra sí misma"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Identificar el conflicto",
+          "enunciado": "Un niño debe cruzar un río crecido para avisar de un incendio. ¿Cuál es el conflicto?",
+          "pasos": [
+            "Obstáculo: el río crecido.",
+            "Meta: avisar a tiempo.",
+            "Conflicto **contra la naturaleza**, con presión de tiempo."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Confundir tema con conflicto. El **conflicto** es el problema concreto; el tema es la idea general (la valentía, la amistad)."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Secuencia narrativa",
+      "subtituloIndice": "Inicio, desarrollo y desenlace",
+      "textoVoz": "Ordenar los hechos permite resumir y reconocer qué ocurrió primero, qué después y cómo termina.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Las tres partes"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 1.3 · Estructura de una narración",
+            "pie": "Los hechos se encadenan.",
+            "pasos": [
+              {
+                "etiqueta": "Inicio",
+                "expresion": "Presentación",
+                "detalle": "personajes y lugar"
+              },
+              {
+                "etiqueta": "Desarrollo",
+                "expresion": "Conflicto y acciones",
+                "detalle": "la tensión crece"
+              },
+              {
+                "etiqueta": "Desenlace",
+                "expresion": "Resolución",
+                "detalle": "el problema se cierra"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Palabras como **primero, luego, después, mientras, finalmente** marcan el orden. Un buen resumen cuenta solo los hechos principales, en orden y con tus palabras."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Ordenar hechos",
+          "enunciado": "Ordena: (a) El gato bajó del árbol. (b) Lucía lo vio atrapado en una rama. (c) Trajo una escalera. (d) Los vecinos aplaudieron.",
+          "pasos": [
+            "Primero se descubre el problema: b.",
+            "Luego la solución: c y a.",
+            "Cierra la reacción: d. Orden **b, c, a, d**."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿En qué parte aparece el conflicto?",
+          "respuesta": "En el desarrollo, que es donde crece la tensión."
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Causa y efecto",
+      "subtituloIndice": "Por qué ocurren los hechos",
+      "textoVoz": "Cada hecho importante tiene una causa y produce un efecto. Reconocerlos muestra cómo se encadena la historia.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Relaciones causales"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La **causa** es lo que provoca algo; el **efecto** es lo que resulta. Se anuncian con *porque, por eso, como, entonces, así que*."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Causa",
+            "Efecto"
+          ],
+          "filas": [
+            [
+              "Ana olvidó cerrar el gallinero",
+              "Entró el zorro"
+            ],
+            [
+              "Llovió toda la noche",
+              "El camino quedó intransitable"
+            ],
+            [
+              "Pedro estudió con tiempo",
+              "Se sintió tranquilo en la prueba"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 7 · Hallar la causa",
+          "enunciado": "*Como el puente se cayó, los niños dieron una vuelta de una hora.* ¿Cuál es la causa del desvío?",
+          "pasos": [
+            "La palabra *como* introduce la causa.",
+            "Causa: **el puente se cayó**.",
+            "Efecto: la vuelta de una hora."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 8 · Efecto implícito",
+          "enunciado": "Marta entró a la cocina y el olor a quemado la hizo correr hacia la olla. ¿Qué había pasado?",
+          "pasos": [
+            "Pista: olor a quemado.",
+            "Había **dejado algo cocinándose demasiado**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Invertir causa y efecto. Pregúntate: ¿qué pasó primero y qué provocó qué?"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Práctica con respuestas",
+      "subtituloIndice": "Aplica todo en un texto nuevo",
+      "textoVoz": "Lee con calma el texto y responde. Después compara con las respuestas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Texto: El farol de Rosario"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "*Rosario vivía en una caleta donde las noches eran largas y sin luz. Cada tarde limpiaba el vidrio de su farol, porque su abuelo, pescador, volvía tarde y necesitaba guía. Una noche cerrada, vio una barca que se alejaba del puerto. Subió al muelle, agitó el farol sin parar y la barca giró hacia la luz. Su abuelo la abrazó, temblando de frío.*"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Pregunta",
+            "Respuesta"
+          ],
+          "filas": [
+            [
+              "1. ¿Qué limpiaba Rosario cada tarde? (explícita)",
+              "El vidrio de su farol."
+            ],
+            [
+              "2. ¿Por qué lo hacía? (explícita)",
+              "Porque su abuelo volvía tarde y necesitaba guía."
+            ],
+            [
+              "3. ¿Cómo es Rosario? (implícita)",
+              "Responsable y cuidadosa, por su rutina y su rapidez para actuar."
+            ],
+            [
+              "4. ¿Cuál es el conflicto?",
+              "Una barca se alejaba del puerto en la oscuridad."
+            ],
+            [
+              "5. Ordena: abrazo, agita el farol, ve la barca.",
+              "Ve la barca, agita el farol, abrazo."
+            ],
+            [
+              "6. Causa de que la barca girara",
+              "La luz del farol agitado."
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Para recordar",
+          "parrafos": [
+            "Subraya lo explícito, justifica lo implícito con una pista y ordena los hechos con causa y efecto."
           ]
         },
         {
           "tipo": "fuente",
-          "texto": "Fuente curricular: Ministerio de Educación de Chile (2026). Lenguaje y Comunicación 5.º Básico, Guía Digital del Docente Tomo 1, Unidad 1: La unión hace la fuerza. Objetivo de Aprendizaje OA 3."
+          "texto": "Elaboración propia para el OA 3. Referencias de alcance: Mineduc, Lenguaje y Comunicación 5.º Básico, Unidad 1; Santillana, Casa del Saber Lenguaje 5.º."
         }
       ]
     }
