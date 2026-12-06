@@ -8,229 +8,519 @@
   "paginas": [
     {
       "numero": 1,
-      "tituloCorto": "La célula: unidad básica de toda forma de vida",
-      "subtituloIndice": "Qué es una célula y cómo se diferencian organismos unicelulares y pluricelulares",
-      "textoVoz": "Capítulo tres de Ciencias Naturales. Organización de los seres vivos. Todos los seres vivos, desde una bacteria microscópica hasta una ballena azul o un árbol milenario, están formados por unidades vivas llamadas células. En este capítulo aprenderás cómo las células se agrupan en tejidos, órganos y sistemas para formar un organismo completo.",
+      "tituloCorto": "De lo pequeño a lo grande",
+      "subtituloIndice": "Por qué los seres vivos se organizan por niveles",
+      "textoVoz": "En esta guía vas a recorrer cómo se ordena la vida, desde la célula hasta el organismo completo.",
       "bloques": [
         {
           "tipo": "apertura",
-          "numeroCapitulo": "03",
+          "numeroCapitulo": "3",
           "etiquetaUnidad": "Unidad 2 · Organización biológica · OA 1",
           "titulo": "Organización de los seres vivos"
         },
         {
           "tipo": "bajada",
-          "texto": "La célula es la unidad básica estructural y funcional de todo ser vivo. En los organismos pluricelulares, millones de células se especializan y se coordinan en niveles crecientes de complejidad."
+          "texto": "Un gato, un pino y una bacteria parecen muy distintos, pero todos se construyen con el mismo principio: piezas pequeñas que se agrupan para formar piezas mayores."
         },
         {
-          "tipo": "subtitulo",
-          "texto": "¿Por qué decimos que la célula es la unidad básica de la vida?"
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Que los seres vivos nacen, crecen y se alimentan.",
+            "Que algunos son muy pequeños y otros muy grandes.",
+            "Que el cuerpo tiene partes con distintas tareas."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Ordenar célula, tejido, órgano, sistema y organismo.",
+            "Dar ejemplos de cada nivel en animales y plantas.",
+            "Explicar qué ocurre cuando un nivel falla."
+          ]
         },
         {
           "tipo": "parrafo",
-          "texto": "Si observas una gota de agua de estanque o un trozo de piel humana bajo un microscopio, descubrirás pequeñas compartimentos llamados **células**. Cada célula realiza las funciones esenciales para mantenerse viva: se nutre, intercambia sustancias con su entorno, crece y puede originar nuevas células."
-        },
-        {
-          "tipo": "parrafo",
-          "texto": "Según la cantidad de células que los componen, los seres vivos se clasifican en dos grandes grupos: los **organismos unicelulares**, formados por una sola célula capaz de hacer todo por sí misma (como las bacterias y algunas levaduras), y los **organismos pluricelulares**, formados por millones de células que se dividen el trabajo (como los seres humanos, los animales y las plantas)."
+          "texto": "Un edificio se arma con ladrillos, los ladrillos forman muros, los muros forman pisos y los pisos forman el edificio. Un ser vivo se arma de modo parecido, y cada nivel hace algo que el nivel anterior no logra por sí solo."
         },
         {
           "tipo": "figura",
           "figura": {
-            "tipo": "ilustracion_anotada",
-            "rotulo": "Figura 3.1 · Los cinco niveles de organización biológica en el cuerpo humano",
-            "pie": "Cada nivel integra al anterior: las células especializadas forman tejidos, los tejidos forman órganos como el estómago, los órganos trabajan coordinados en sistemas y el conjunto da vida al organismo completo.",
-            "imagenSrc": "/images/libros/cie-5b-oa1-niveles.jpg",
-            "imagenAlt": "Ilustración científica de los cinco niveles de organización biológica: célula animal en corte, tejido epitelial, estómago, sistema digestivo y organismo humano completo.",
-            "etiquetas": [
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 3.1 · Los cinco niveles",
+            "pie": "De menor a mayor complejidad.",
+            "pasos": [
               {
-                "numero": 1,
-                "titulo": "Célula",
-                "detalle": "Unidad mínima estructural y funcional de todo ser vivo (con membrana, citoplasma y núcleo).",
-                "xPct": 12,
-                "yPct": 77
+                "etiqueta": "Célula",
+                "expresion": "1",
+                "detalle": "unidad mínima de vida"
               },
               {
-                "numero": 2,
-                "titulo": "Tejido",
-                "detalle": "Conjunto de células semejantes unidas que cumplen una misma función (por ejemplo, tejido epitelial).",
-                "xPct": 32,
-                "yPct": 77
+                "etiqueta": "Tejido",
+                "expresion": "2",
+                "detalle": "células parecidas, una tarea"
               },
               {
-                "numero": 3,
-                "titulo": "Órgano",
-                "detalle": "Estructura formada por distintos tejidos que trabajan juntos, como el estómago o el corazón.",
-                "xPct": 50,
-                "yPct": 77
+                "etiqueta": "Órgano",
+                "expresion": "3",
+                "detalle": "varios tejidos, una función"
               },
               {
-                "numero": 4,
-                "titulo": "Sistema",
-                "detalle": "Grupo de órganos coordinados para una gran función vital, como el sistema digestivo.",
-                "xPct": 70,
-                "yPct": 84
+                "etiqueta": "Sistema",
+                "expresion": "4",
+                "detalle": "órganos que cooperan"
               },
               {
-                "numero": 5,
-                "titulo": "Organismo",
-                "detalle": "Ser vivo completo capaz de crecer, nutrirse, relacionarse y mantenerse en equilibrio.",
-                "xPct": 89,
-                "yPct": 88
+                "etiqueta": "Organismo",
+                "expresion": "5",
+                "detalle": "ser vivo completo"
               }
             ]
           }
         },
         {
           "tipo": "recuadro",
-          "titulo": "Idea clave del capítulo",
+          "titulo": "Idea central",
           "parrafos": [
-            "Un organismo **unicelular** (como una bacteria) cumple todas las funciones vitales con una sola célula; un organismo **pluricelular** (como el ser humano) organiza sus células especializadas en una jerarquía de cinco niveles: **célula, tejido, órgano, sistema y organismo**."
+            "Los seres vivos se organizan en niveles. Cada nivel está formado por el anterior, pero **hace algo nuevo** que sus partes aisladas no pueden hacer."
           ]
         }
       ]
     },
     {
       "numero": 2,
-      "tituloCorto": "Especialización celular y formación de tejidos",
-      "subtituloIndice": "Por qué las células tienen formas distintas según su trabajo",
-      "textoVoz": "En un organismo pluricelular no todas las células son iguales. Su forma se adapta exactamente a la tarea que cumplen: las neuronas tienen prolongaciones largas para enviar señales y las células musculares son alargadas para contraerse.",
+      "tituloCorto": "La célula",
+      "subtituloIndice": "La unidad básica de la vida",
+      "textoVoz": "Todo ser vivo está formado por células. Aquí verás qué hace una célula y cuándo un organismo tiene una o muchas.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Forma y función: células especializadas"
+          "texto": "Qué es una célula"
         },
         {
           "tipo": "parrafo",
-          "texto": "Aunque todas las células de tu cuerpo comparten una estructura base (membrana celular, citoplasma y material genético), no tienen la misma forma ni el mismo tamaño. A este fenómeno se le llama **especialización celular**: cada tipo de célula adopta la forma ideal para cumplir su función."
+          "texto": "La **célula** es la estructura más pequeña que cumple todas las funciones de la vida: recibe sustancias, obtiene energía, crece y puede originar otras células. Casi todas son demasiado pequeñas para verse sin microscopio."
         },
         {
           "tipo": "parrafo",
-          "texto": "Cuando muchas células especializadas del mismo tipo se unen y trabajan coordinadamente, forman el segundo nivel de organización: un **tejido**. Por ejemplo, millones de células musculares unidas forman el tejido muscular, capaz de contraerse y mover tus brazos o impulsar la sangre en el corazón."
+          "texto": "Dentro de la célula hay partes que se reparten el trabajo. Una rodea y protege la célula, otra guarda las instrucciones para fabricar sus componentes y otras aprovechan los nutrientes para liberar energía."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Una célula o millones"
         },
         {
           "tipo": "tabla",
-          "columnas": ["Tipo de célula", "Forma característica", "Tejido que forma", "Función principal"],
+          "columnas": [
+            "Tipo de organismo",
+            "Células que tiene",
+            "Ejemplos"
+          ],
           "filas": [
-            ["Célula epitelial", "Plana y muy unida a sus vecinas", "Tejido epitelial", "Recubrir y proteger la piel y el interior de órganos"],
-            ["Célula muscular (miocito)", "Alargada y con fibras contráctiles", "Tejido muscular", "Contraerse y relajarse para producir movimiento"],
-            ["Neurona", "Con ramas y una prolongación larga", "Tejido nervioso", "Recibir y transmitir señales eléctricas rápidas"],
-            ["Glóbulo rojo", "Disco bicóncavo sin núcleo", "Tejido sanguíneo", "Transportar oxígeno desde los pulmones a todo el cuerpo"]
+            [
+              "Unicelular",
+              "Una sola",
+              "Bacterias, levaduras, protozoos"
+            ],
+            [
+              "Pluricelular",
+              "Muchísimas",
+              "Persona, perro, pino, hongo de sombrero"
+            ]
           ]
         },
         {
-          "tipo": "pausa_reflexiva",
-          "pregunta": "Si comparas una célula de la piel (epitelial) con una neurona, ¿por qué crees que la célula de la piel es plana y compacta mientras que la neurona tiene ramas largas?",
-          "respuesta": "Porque su forma responde a su función: la piel necesita formar una barrera cerrada que proteja el cuerpo, mientras que la neurona necesita conectarse con otras células a distancia para transmitir mensajes."
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Clasificar",
+          "enunciado": "Una levadura que fermenta la masa del pan, ¿es unicelular o pluricelular?",
+          "pasos": [
+            "La levadura es un microorganismo.",
+            "Toda su vida ocurre dentro de una única célula.",
+            "Es **unicelular**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Creer que una célula siempre es parte de algo mayor. En un organismo unicelular, la célula **es** el organismo completo."
+          ]
         }
       ]
     },
     {
       "numero": 3,
-      "tituloCorto": "Órganos y sistemas trabajando en equipo",
-      "subtituloIndice": "Cómo distintos tejidos construyen un órgano y varios órganos forman un sistema",
-      "textoVoz": "Un órgano no está hecho de un solo tejido, sino de varios tejidos distintos que cooperan. Por ejemplo, el estómago combina tejido epitelial, tejido muscular y tejido nervioso para digerir los alimentos.",
+      "tituloCorto": "Tejidos",
+      "subtituloIndice": "Células parecidas que trabajan juntas",
+      "textoVoz": "Cuando muchas células parecidas se unen para cumplir una tarea, forman un tejido.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Del tejido al órgano: cooperación de estructuras"
+          "texto": "Del trabajo en equipo a la especialización"
         },
         {
           "tipo": "parrafo",
-          "texto": "El tercer nivel de organización es el **órgano**. Un órgano es una estructura formada por dos o más tipos de tejidos diferentes que trabajan juntos para cumplir una tarea específica. El **estómago**, por ejemplo, tiene tejido epitelial en su interior para protegerse de los ácidos, tejido muscular en sus paredes para mezclar el alimento y tejido nervioso para coordinar sus movimientos."
-        },
-        {
-          "tipo": "parrafo",
-          "texto": "A su vez, ningún órgano trabaja aislado. Varios órganos se agrupan en el cuarto nivel, el **sistema**, para cumplir una gran función vital. El estómago coopera con la boca, el esófago, el intestino delgado y el intestino grueso dentro del **sistema digestivo**."
+          "texto": "En un organismo pluricelular, las células no son todas iguales. Cada tipo se especializa en una tarea: unas se contraen, otras transmiten señales, otras protegen la superficie. Un grupo de células semejantes y coordinadas forma un **tejido**."
         },
         {
           "tipo": "tabla",
-          "columnas": ["Sistema del cuerpo", "Órganos principales", "Gran función vital"],
+          "columnas": [
+            "Tejido",
+            "Qué hace",
+            "Dónde está"
+          ],
           "filas": [
-            ["Sistema digestivo", "Boca, esófago, estómago, intestinos", "Transformar alimentos y absorber nutrientes"],
-            ["Sistema respiratorio", "Tráquea, bronquios, pulmones", "Ingresar oxígeno y eliminar dióxido de carbono"],
-            ["Sistema circulatorio", "Corazón, arterias, venas, capilares", "Transportar sangre con oxígeno y nutrientes"],
-            ["Sistema locomotor", "Huesos, articulaciones, músculos", "Sostener el cuerpo y permitir el desplazamiento"]
+            [
+              "Muscular",
+              "Se contrae y se relaja para mover partes del cuerpo",
+              "Brazos, piernas, corazón"
+            ],
+            [
+              "Nervioso",
+              "Transmite señales",
+              "Cerebro, nervios"
+            ],
+            [
+              "Epitelial",
+              "Cubre y protege superficies",
+              "Piel, interior del estómago"
+            ],
+            [
+              "Óseo",
+              "Sostiene y da rigidez",
+              "Huesos"
+            ],
+            [
+              "Sanguíneo",
+              "Transporta sustancias",
+              "Dentro de las venas y arterias"
+            ]
           ]
         },
         {
-          "tipo": "alerta",
-          "titulo": "Error frecuente en el Examen Libre",
-          "parrafos": [
-            "No confundas **órgano** con **sistema**. El corazón, el estómago y el pulmón son **órganos** (tercer nivel). Solo cuando hablas del conjunto completo de órganos coordinados (sistema circulatorio, digestivo o respiratorio) estás en el cuarto nivel."
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Relacionar forma y función",
+          "enunciado": "Las células musculares son alargadas y pueden acortarse. ¿Por qué esa característica sirve al tejido muscular?",
+          "pasos": [
+            "Mover una parte del cuerpo exige acortar y alargar algo.",
+            "Células que se acortan al unísono mueven el hueso al que están unidas.",
+            "La forma de la célula **se ajusta** a su función."
           ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Una sola célula del músculo puede levantar un brazo?",
+          "respuesta": "No. Lo logra el tejido completo, porque miles de células se contraen a la vez."
         }
       ]
     },
     {
       "numero": 4,
-      "tituloCorto": "Ejemplos resueltos graduados",
-      "subtituloIndice": "Práctica guiada desde clasificación básica hasta análisis tipo Examen Libre",
-      "textoVoz": "Ahora resolveremos tres ejemplos paso a paso: primero ordenaremos niveles en el cuerpo humano, luego los identificaremos en una planta y finalmente analizaremos qué ocurre cuando falla un órgano.",
+      "tituloCorto": "Órganos",
+      "subtituloIndice": "Varios tejidos con una función común",
+      "textoVoz": "Un órgano reúne distintos tejidos y realiza una función que ninguno cumple por separado.",
       "bloques": [
         {
-          "tipo": "ejemplo",
-          "kicker": "Ejemplo 1 · Ordenar niveles biológicos (nivel básico)",
-          "enunciado": "Ordena de menor a mayor complejidad las siguientes estructuras: **sistema digestivo · estómago · célula epitelial · tejido epitelial · ser humano**.",
-          "pasos": [
-            "1.º Nivel más simple (célula): **célula epitelial**.",
-            "2.º Nivel (tejido): **tejido epitelial** (conjunto de células epiteliales).",
-            "3.º Nivel (órgano): **estómago** (formado por varios tejidos).",
-            "4.º Nivel (sistema): **sistema digestivo** (conjunto de órganos).",
-            "5.º Nivel más complejo (organismo): **ser humano**."
-          ]
+          "tipo": "subtitulo",
+          "texto": "Un órgano es una mezcla de tejidos"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un **órgano** está formado por dos o más tejidos que trabajan unidos. El estómago, por ejemplo, tiene tejido muscular que lo mueve, tejido epitelial que lo recubre por dentro y tejido nervioso que regula su actividad."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 3.2 · Del tejido al órgano",
+            "pie": "Ejemplo con el corazón.",
+            "pasos": [
+              {
+                "etiqueta": "Células",
+                "expresion": "musculares",
+                "detalle": "se contraen"
+              },
+              {
+                "etiqueta": "Tejido",
+                "expresion": "muscular cardíaco",
+                "detalle": "late sin descanso"
+              },
+              {
+                "etiqueta": "Órgano",
+                "expresion": "corazón",
+                "detalle": "bombea la sangre"
+              }
+            ]
+          }
         },
         {
           "tipo": "ejemplo",
-          "kicker": "Ejemplo 2 · Niveles de organización en plantas (nivel intermedio)",
-          "enunciado": "Los niveles de organización también existen en las plantas. Clasifica cada elemento de un roble: **hoja · célula vegetal · tejido conductor · árbol de roble**.",
+          "kicker": "Ejemplo 3 · Identificar tejidos",
+          "enunciado": "¿Qué tejidos cabe esperar en la piel?",
           "pasos": [
-            "**Célula vegetal**: corresponde al primer nivel (**célula**).",
-            "**Tejido conductor** (vasos que transportan savia): corresponde al segundo nivel (**tejido**).",
-            "**Hoja** (formada por tejido protector, fotosintético y conductor): corresponde al tercer nivel (**órgano**).",
-            "**Árbol de roble**: corresponde al quinto nivel (**organismo completo**)."
+            "Necesita una cubierta que proteja: tejido epitelial.",
+            "Siente el roce y el calor: tejido nervioso.",
+            "Lleva sangre a todas sus partes: tejido sanguíneo.",
+            "La piel es un **órgano** con varios tejidos."
           ]
         },
         {
-          "tipo": "ejemplo",
-          "kicker": "Ejemplo 3 · Interdependencia de sistemas (estilo Examen Libre MINEDUC)",
-          "enunciado": "Una persona sufre una lesión que reduce la capacidad de sus pulmones para intercambiar oxígeno. ¿Por qué esta falla en un solo órgano termina afectando al organismo completo?",
-          "pasos": [
-            "Identificamos el nivel afectado inicialmente: los **pulmones** son órganos del **sistema respiratorio**.",
-            "Conectamos con otros sistemas: si entra menos oxígeno a los pulmones, el **sistema circulatorio** transporta menos oxígeno en la sangre.",
-            "Concluimos el impacto global: las células musculares y nerviosas reciben menos oxígeno para producir energía, por lo que todo el **organismo** se fatiga rápidamente."
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Pensar que un órgano tiene un único tejido. Casi siempre combina **varios**."
           ]
         }
       ]
     },
     {
       "numero": 5,
-      "tituloCorto": "Síntesis final y verificación",
-      "subtituloIndice": "Resumen de los cinco niveles para repasar antes de la prueba",
-      "textoVoz": "Para cerrar el capítulo, comprueba que puedes explicar cada uno de los cinco niveles de organización con un ejemplo propio.",
+      "tituloCorto": "Sistemas",
+      "subtituloIndice": "Órganos que cooperan",
+      "textoVoz": "Los órganos casi nunca trabajan solos. Se agrupan en sistemas que cumplen funciones amplias para el organismo.",
       "bloques": [
         {
-          "tipo": "pausa_reflexiva",
-          "pregunta": "¿Por qué una bacteria no tiene tejidos ni órganos, pero aun así se considera un organismo vivo completo?",
-          "respuesta": "Porque es un organismo unicelular: su única célula realiza por sí sola todas las funciones vitales (nutrirse, crecer y reproducirse), sin necesidad de agruparse en tejidos ni órganos."
+          "tipo": "subtitulo",
+          "texto": "Cooperación entre órganos"
         },
         {
+          "tipo": "parrafo",
+          "texto": "Un **sistema** es un conjunto de órganos que trabajan coordinados para cumplir una función general. La boca, el estómago y los intestinos, entre otros, forman el sistema digestivo."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Sistema",
+            "Función general",
+            "Algunos órganos"
+          ],
+          "filas": [
+            [
+              "Digestivo",
+              "Transformar alimentos y absorber nutrientes",
+              "Estómago, intestino delgado"
+            ],
+            [
+              "Respiratorio",
+              "Intercambiar gases con el aire",
+              "Pulmones, tráquea"
+            ],
+            [
+              "Circulatorio",
+              "Distribuir sustancias por el cuerpo",
+              "Corazón, vasos sanguíneos"
+            ],
+            [
+              "Nervioso",
+              "Recibir información y coordinar respuestas",
+              "Cerebro, médula espinal"
+            ],
+            [
+              "Esquelético",
+              "Sostener y proteger",
+              "Huesos"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Dos sistemas, una tarea",
+          "enunciado": "Después de comer, los nutrientes llegan hasta el músculo de la pierna. ¿Qué sistemas participan?",
+          "pasos": [
+            "El digestivo transforma el alimento y absorbe los nutrientes.",
+            "El circulatorio los lleva por la sangre.",
+            "Intervienen **dos sistemas** coordinados."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Organismo completo",
+      "subtituloIndice": "Cuando todo se integra",
+      "textoVoz": "El último nivel es el ser vivo entero, donde todos los sistemas funcionan a la vez.",
+      "bloques": [
+        {
           "tipo": "subtitulo",
-          "texto": "Ideas esenciales para el Examen Libre"
+          "texto": "Organismo y niveles"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El **organismo** es el ser vivo completo. En uno pluricelular, todos los sistemas dependen unos de otros: sin energía del digestivo, no se mueve el músculo; sin oxígeno del respiratorio, no se obtiene energía de los nutrientes."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 3.3 · Una misma ruta en un perro",
+            "pie": "Cada paso incluye al anterior.",
+            "pasos": [
+              {
+                "etiqueta": "Célula",
+                "expresion": "muscular",
+                "detalle": "unidad mínima"
+              },
+              {
+                "etiqueta": "Tejido",
+                "expresion": "muscular",
+                "detalle": "agrupa células"
+              },
+              {
+                "etiqueta": "Órgano",
+                "expresion": "corazón",
+                "detalle": "combina tejidos"
+              },
+              {
+                "etiqueta": "Sistema",
+                "expresion": "circulatorio",
+                "detalle": "corazón y vasos"
+              },
+              {
+                "etiqueta": "Organismo",
+                "expresion": "perro",
+                "detalle": "todos los sistemas"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Ordenar niveles",
+          "enunciado": "Ordena de menor a mayor: pulmón, perro, célula epitelial, sistema respiratorio, tejido epitelial.",
+          "pasos": [
+            "Lo más pequeño es la célula epitelial.",
+            "Siguen tejido epitelial, pulmón y sistema respiratorio.",
+            "Cierra el **perro**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Confundir tamaño con nivel. Un órgano pequeño sigue siendo un órgano, y un organismo diminuto puede tener un único nivel."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "También en las plantas",
+      "subtituloIndice": "Niveles de organización vegetales",
+      "textoVoz": "Las plantas siguen el mismo principio: también tienen tejidos, órganos y sistemas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Un principio general"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Una planta pluricelular también se organiza por niveles. Sus células forman tejidos que conducen agua, que realizan fotosíntesis o que protegen la superficie. Esos tejidos forman órganos como la raíz, el tallo y la hoja."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Órgano vegetal",
+            "Función principal"
+          ],
+          "filas": [
+            [
+              "Raíz",
+              "Sujetar la planta y absorber agua"
+            ],
+            [
+              "Tallo",
+              "Sostener y conducir sustancias"
+            ],
+            [
+              "Hoja",
+              "Captar luz y producir alimento"
+            ],
+            [
+              "Flor",
+              "Reproducción"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Comparar organismos",
+          "enunciado": "¿En qué se parecen el organismo de un roble y el de un delfín?",
+          "pasos": [
+            "Ambos son pluricelulares.",
+            "Sus células forman tejidos, estos forman órganos y los órganos forman sistemas.",
+            "Se parecen en la **organización por niveles**, aunque los órganos sean distintos."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Una bacteria tiene tejidos?",
+          "respuesta": "No. Tiene una sola célula y no alcanza niveles superiores."
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Ejercicios",
+      "subtituloIndice": "Practica con casos nuevos",
+      "textoVoz": "Resuelve estos ejercicios sin mirar la guía y luego compara con las respuestas de la página siguiente.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejercicios"
         },
         {
           "tipo": "lista_numerada",
           "items": [
-            "Toda forma de vida está constituida por una o más células; la célula es la unidad estructural y funcional básica.",
-            "El orden creciente de complejidad siempre es: **Célula -> Tejido -> Órgano -> Sistema -> Organismo**.",
-            "Un tejido reúne células semejantes con una misma función; un órgano reúne distintos tejidos que cooperan.",
-            "Los sistemas (digestivo, respiratorio, circulatorio, nervioso, locomotor) trabajan de manera integrada.",
-            "Si un órgano clave falla, se altera el funcionamiento de su sistema y del organismo completo."
+            "Ordena de menor a mayor: tejido nervioso, neurona, cerebro, sistema nervioso, persona.",
+            "Una amiba vive en un charco y se alimenta englobando partículas. ¿Es unicelular o pluricelular? Justifica.",
+            "El hígado está formado por tejido epitelial, tejido conectivo y vasos sanguíneos. ¿Qué nivel de organización es? ¿Por qué?",
+            "Un compañero afirma que el corazón es un sistema. ¿Cómo lo corriges?",
+            "Explica por qué una célula muscular aislada no puede mover un brazo.",
+            "Nombra dos sistemas que cooperen para que un deportista corra y respire con rapidez."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Consejo",
+          "parrafos": [
+            "Antes de responder, pregunta: ¿esto es **una** célula, un grupo de células **parecidas**, o un grupo de **tejidos distintos**?"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Respuestas y síntesis",
+      "subtituloIndice": "Compara y repasa",
+      "textoVoz": "Revisa tus respuestas y repasa la idea principal del tema.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Neurona, tejido nervioso, cerebro, sistema nervioso, persona.",
+            "Unicelular: realiza todas sus funciones con una sola célula.",
+            "Órgano, porque reúne varios tejidos con una función.",
+            "El corazón es un **órgano**; forma parte del sistema circulatorio.",
+            "Porque mover requiere que muchísimas células se contraigan coordinadas, como tejido.",
+            "Por ejemplo, el circulatorio y el respiratorio; también sirven el muscular y el esquelético."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Síntesis"
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Para recordar",
+          "parrafos": [
+            "Célula, tejido, órgano, sistema y organismo forman una escala. Cada nivel **integra al anterior** y logra una función nueva. Los unicelulares solo alcanzan el nivel de célula."
           ]
         },
         {
           "tipo": "fuente",
-          "texto": "Fuente curricular: Ministerio de Educación de Chile (2026). Ciencias Naturales 5.º Básico, Guía Digital del Docente Tomo 1, Unidad 2. Objetivo de Aprendizaje OA 1."
+          "texto": "Elaboración propia para el OA 1. Referencias de alcance: Mineduc, Ciencias Naturales 5.º Básico, Guía Digital del Docente; Santillana, Casa del Saber Ciencias Naturales 5.º, módulo de niveles de organización."
         }
       ]
     }
