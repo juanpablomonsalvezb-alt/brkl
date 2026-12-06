@@ -1329,12 +1329,13 @@
         },
         {
           "oaCodigo": "OA 18",
+          "oaId": "mat-5b-oa18",
           "semestre": "S2",
           "unidad": "Módulo 3",
           "semanas": "Sem. 22",
           "titulo": "Congruencia y transformaciones isométricas",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 19",

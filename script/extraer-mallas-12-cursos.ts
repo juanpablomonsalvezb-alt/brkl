@@ -230,7 +230,7 @@ const MALLA_5B_CURADA: AsignaturaJson[] = [
       { oaCodigo: "OA 14", oaId: "mat-5b-oa14", semestre: "S2", unidad: "Módulo 3", semanas: "Sem. 16–17", titulo: "Patrones y reglas en sucesiones numéricas", nucleoExamen: true, estado: "listo" },
       { oaCodigo: "OA 15", oaId: "mat-5b-oa15", semestre: "S2", unidad: "Módulo 3", semanas: "Sem. 18–19", titulo: "Ecuaciones e inecuaciones de un paso", nucleoExamen: true, estado: "listo" },
       { oaCodigo: "OA 17", oaId: "mat-5b-oa17", semestre: "S2", unidad: "Módulo 3", semanas: "Sem. 20–21", titulo: "Figuras 2D y 3D: aristas, caras, paralelas y perpendiculares", nucleoExamen: true, estado: "listo" },
-      { oaCodigo: "OA 18", semestre: "S2", unidad: "Módulo 3", semanas: "Sem. 22", titulo: "Congruencia y transformaciones isométricas", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 18", oaId: "mat-5b-oa18", semestre: "S2", unidad: "Módulo 3", semanas: "Sem. 22", titulo: "Congruencia y transformaciones isométricas", nucleoExamen: true, estado: "listo" },
       { oaCodigo: "OA 19", semestre: "S2", unidad: "Módulo 4", semanas: "Sem. 23", titulo: "Medición y conversión de longitudes (mm, cm, m, km)", nucleoExamen: true, estado: "pendiente" },
       { oaCodigo: "OA 22", semestre: "S2", unidad: "Módulo 4", semanas: "Sem. 24–25", titulo: "Áreas de triángulos, paralelogramos y trapecios", nucleoExamen: true, estado: "pendiente" },
       { oaCodigo: "OA 23", semestre: "S2", unidad: "Módulo 4", semanas: "Sem. 26", titulo: "Promedio aritmético de datos e interpretación", nucleoExamen: true, estado: "pendiente" },
