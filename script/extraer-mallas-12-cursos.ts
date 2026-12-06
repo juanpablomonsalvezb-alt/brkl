@@ -246,7 +246,7 @@ const MALLA_5B_CURADA: AsignaturaJson[] = [
       { oaCodigo: "OA 6", oaId: "len-5b-oa6", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 8–10", titulo: "Lectura de textos informativos: idea principal, hechos y opiniones", nucleoExamen: true, estado: "listo" },
       { oaCodigo: "OA 5", oaId: "len-5b-oa5", semestre: "S1", unidad: "Módulo 2", semanas: "Sem. 11–15", titulo: "Comprensión de poemas: verso, estrofa, rima y figuras literarias", nucleoExamen: true, estado: "listo" },
       { oaCodigo: "OA 7", oaId: "len-5b-oa7", semestre: "S2", unidad: "Módulo 3", semanas: "Sem. 16–20", titulo: "Evaluación crítica de información en diversos textos y fuentes", nucleoExamen: true, estado: "listo" },
-      { oaCodigo: "OA 14", semestre: "S2", unidad: "Módulo 3", semanas: "Sem. 21–23", titulo: "Escritura creativa de narraciones con estructura y conectores", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 14", oaId: "len-5b-oa14", semestre: "S2", unidad: "Módulo 3", semanas: "Sem. 21–23", titulo: "Escritura creativa de narraciones con estructura y conectores", nucleoExamen: true, estado: "listo" },
       { oaCodigo: "OA 15", semestre: "S2", unidad: "Módulo 4", semanas: "Sem. 24–27", titulo: "Escritura de artículos informativos organizados por subtemas", nucleoExamen: true, estado: "pendiente" },
     ],
   },

@@ -106,6 +106,12 @@ const CLAVES_DETALLADAS: Record<string, ClaveEjercicioServidor> = {
   "len-5b-oa7-c1": { correcta: "b", explicacion: "Falta la voz del otro grupo." },
   "len-5b-oa7-c2": { correcta: "a", explicacion: "La confianza depende de las pruebas." },
   "len-5b-oa7-c3": { correcta: "c", explicacion: "Da un juicio con razones del texto." },
+  "len-5b-oa14-d1": { correcta: "b", explicacion: "El quiebre altera la situación inicial." },
+  "len-5b-oa14-p1": { correcta: "a", explicacion: "«Sin embargo» contrapone ideas." },
+  "len-5b-oa14-p2": { correcta: "c", explicacion: "Usa la primera persona." },
+  "len-5b-oa14-c1": { correcta: "b", explicacion: "Entrega detalles de los sentidos." },
+  "len-5b-oa14-c2": { correcta: "a", explicacion: "El verbo pasa a «estaba»." },
+  "len-5b-oa14-c3": { correcta: "c", explicacion: "La revisión mejora el texto." },
 
   // Inglés OA 1
   "ing1-d1": { correcta: "a", explicacion: "Para caminar en inglés siempre se usa la expresión fija «on foot»." },

@@ -1429,12 +1429,13 @@
         },
         {
           "oaCodigo": "OA 14",
+          "oaId": "len-5b-oa14",
           "semestre": "S2",
           "unidad": "Módulo 3",
           "semanas": "Sem. 21–23",
           "titulo": "Escritura creativa de narraciones con estructura y conectores",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 15",
