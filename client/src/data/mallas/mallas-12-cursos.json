@@ -1359,12 +1359,13 @@
         },
         {
           "oaCodigo": "OA 23",
+          "oaId": "mat-5b-oa23",
           "semestre": "S2",
           "unidad": "Módulo 4",
           "semanas": "Sem. 26",
           "titulo": "Promedio aritmético de datos e interpretación",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 24 y 26",

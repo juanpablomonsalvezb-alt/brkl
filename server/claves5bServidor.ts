@@ -124,6 +124,12 @@ const CLAVES_DETALLADAS: Record<string, ClaveEjercicioServidor> = {
   "mat-5b-oa22-c1": { correcta: "b", explicacion: "(11 + 5) · 4 : 2 = 32." },
   "mat-5b-oa22-c2": { correcta: "a", explicacion: "Forma ángulo recto con la base." },
   "mat-5b-oa22-c3": { correcta: "c", explicacion: "18 + 7 = 25." },
+  "mat-5b-oa23-d1": { correcta: "b", explicacion: "7 + 2 + 6 = 15." },
+  "mat-5b-oa23-p1": { correcta: "a", explicacion: "21 : 3 = 7." },
+  "mat-5b-oa23-p2": { correcta: "c", explicacion: "10 : 5 = 2." },
+  "mat-5b-oa23-c1": { correcta: "b", explicacion: "4 · 6 = 24." },
+  "mat-5b-oa23-c2": { correcta: "a", explicacion: "El total crece más que lo parejo." },
+  "mat-5b-oa23-c3": { correcta: "c", explicacion: "24 - 15 = 9." },
 
   // Inglés OA 1
   "ing1-d1": { correcta: "a", explicacion: "Para caminar en inglés siempre se usa la expresión fija «on foot»." },

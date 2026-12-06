@@ -233,7 +233,7 @@ const MALLA_5B_CURADA: AsignaturaJson[] = [
       { oaCodigo: "OA 18", oaId: "mat-5b-oa18", semestre: "S2", unidad: "Módulo 3", semanas: "Sem. 22", titulo: "Congruencia y transformaciones isométricas", nucleoExamen: true, estado: "listo" },
       { oaCodigo: "OA 19", oaId: "mat-5b-oa19", semestre: "S2", unidad: "Módulo 4", semanas: "Sem. 23", titulo: "Medición y conversión de longitudes (mm, cm, m, km)", nucleoExamen: true, estado: "listo" },
       { oaCodigo: "OA 22", oaId: "mat-5b-oa22", semestre: "S2", unidad: "Módulo 4", semanas: "Sem. 24–25", titulo: "Áreas de triángulos, paralelogramos y trapecios", nucleoExamen: true, estado: "listo" },
-      { oaCodigo: "OA 23", semestre: "S2", unidad: "Módulo 4", semanas: "Sem. 26", titulo: "Promedio aritmético de datos e interpretación", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 23", oaId: "mat-5b-oa23", semestre: "S2", unidad: "Módulo 4", semanas: "Sem. 26", titulo: "Promedio aritmético de datos e interpretación", nucleoExamen: true, estado: "listo" },
       { oaCodigo: "OA 24 y 26", semestre: "S2", unidad: "Módulo 4", semanas: "Sem. 27", titulo: "Probabilidad de eventos, tablas y gráficos de barras/líneas", nucleoExamen: true, estado: "pendiente" },
     ],
   },
