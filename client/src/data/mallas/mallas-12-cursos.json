@@ -1369,12 +1369,13 @@
         },
         {
           "oaCodigo": "OA 24 y 26",
+          "oaId": "mat-5b-oa24",
           "semestre": "S2",
           "unidad": "Módulo 4",
           "semanas": "Sem. 27",
           "titulo": "Probabilidad de eventos, tablas y gráficos de barras/líneas",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         }
       ]
     },
