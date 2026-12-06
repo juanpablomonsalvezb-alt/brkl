@@ -1,0 +1,486 @@
+{
+  "id": "ing-6b-oa8",
+  "oaId": "ing-6b-oa8",
+  "curso": "6.º Básico",
+  "asignatura": "Inglés",
+  "capituloEtiqueta": "Chapter 3 · My Reactions",
+  "fuenteMineduc": "Currículum Mineduc, Inglés 6.º Básico, OA 8. Referencia: Santillana, Inglés 6.º Básico, texto del estudiante.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Reaccionar a lo que lees",
+      "subtituloIndice": "De qué trata y qué necesitas",
+      "textoVoz": "Leer no termina en la última línea. Ahora te toca reaccionar.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "3",
+          "etiquetaUnidad": "Inglés · OA 8",
+          "titulo": "Reaccionar a lo que lees"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Después de leer puedes decir qué piensas, qué sientes y con qué parte de tu vida se conecta."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Comprender textos cortos",
+            "Expresar gustos con I like / I don't like"
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Dar opiniones con razones",
+            "Nombrar sentimientos y hacer conexiones personales"
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Tres reacciones",
+          "parrafos": [
+            "**I think** (opinión), **I feel** (sentimiento), **It reminds me of** (conexión)."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Opinar",
+      "subtituloIndice": "Dar tu opinión",
+      "textoVoz": "Una opinión completa dice lo que piensas y por qué.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Opinions"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Frase",
+            "Uso"
+          ],
+          "filas": [
+            [
+              "I think that...",
+              "pienso que"
+            ],
+            [
+              "In my opinion,...",
+              "en mi opinión"
+            ],
+            [
+              "I like / love...",
+              "me gusta / me encanta"
+            ],
+            [
+              "I don't like...",
+              "no me gusta"
+            ],
+            [
+              "I prefer ... to ...",
+              "prefiero ... antes que ..."
+            ],
+            [
+              "...because...",
+              "porque"
+            ]
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 3.1 · Opinión con razón",
+            "pie": "Una oración, tres partes.",
+            "pasos": [
+              {
+                "etiqueta": "Opinion",
+                "expresion": "I like the story",
+                "detalle": "qué piensas"
+              },
+              {
+                "etiqueta": "Link",
+                "expresion": "because",
+                "detalle": "unión"
+              },
+              {
+                "etiqueta": "Reason",
+                "expresion": "the dog is brave",
+                "detalle": "por qué"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1",
+          "enunciado": "Completa: *I like the ending ___ it is happy.*",
+          "pasos": [
+            "Falta la palabra que da la razón.",
+            "**because**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Escribir *I am agree*. Lo correcto es **I agree** o **I don't agree**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Sentir",
+      "subtituloIndice": "Nombrar sentimientos",
+      "textoVoz": "Los adjetivos de emoción permiten decir cómo te dejó el texto.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Feelings"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Adjetivo",
+            "Significado"
+          ],
+          "filas": [
+            [
+              "happy",
+              "feliz"
+            ],
+            [
+              "sad",
+              "triste"
+            ],
+            [
+              "surprised",
+              "sorprendido"
+            ],
+            [
+              "worried",
+              "preocupado"
+            ],
+            [
+              "excited",
+              "entusiasmado"
+            ],
+            [
+              "scared",
+              "asustado"
+            ],
+            [
+              "proud",
+              "orgulloso"
+            ],
+            [
+              "bored",
+              "aburrido"
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Boring o bored",
+          "parrafos": [
+            "**-ing** describe la cosa: *The film is boring.* **-ed** describe cómo te sientes: *I am bored.*"
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2",
+          "enunciado": "Una historia te sorprendió.",
+          "pasos": [
+            "La historia: **surprising**.",
+            "Tú: **surprised**.",
+            "*I felt surprised because the cat could open doors.*"
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Decir *I am interesting* cuando quieres decir que algo te interesa: **I am interested**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Conectar",
+      "subtituloIndice": "Texto y vida",
+      "textoVoz": "Conectar es unir algo del texto con algo que viviste.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Connections"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 3.2 · Mapa de conexión",
+            "pie": "Completa los tres espacios.",
+            "nodos": [
+              {
+                "titulo": "In the text",
+                "detalle": "Maya plants a tree."
+              },
+              {
+                "titulo": "In my life",
+                "detalle": "I plant herbs with my aunt."
+              },
+              {
+                "titulo": "We both",
+                "detalle": "care about nature."
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Frase",
+            "Significado"
+          ],
+          "filas": [
+            [
+              "It reminds me of...",
+              "me recuerda a"
+            ],
+            [
+              "I also...",
+              "yo también"
+            ],
+            [
+              "Like the character, I...",
+              "como el personaje, yo"
+            ],
+            [
+              "In my town,...",
+              "en mi ciudad"
+            ],
+            [
+              "Unlike her, I...",
+              "a diferencia de ella, yo"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3",
+          "enunciado": "Texto: *Leo is nervous on his first day.*",
+          "pasos": [
+            "Busca algo parecido en tu vida.",
+            "*It reminds me of my first swimming class. I was nervous too.*"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Modelo",
+      "subtituloIndice": "Leer y reaccionar",
+      "textoVoz": "Observa una reacción completa a un texto breve.",
+      "bloques": [
+        {
+          "tipo": "recuadro",
+          "titulo": "The new neighbor",
+          "parrafos": [
+            "Amir moved to a small town in the south. At first he did not understand many words. One afternoon, a girl called Rayen invited him to play football. They did not talk a lot, but they laughed all afternoon. After that day, Amir did not feel alone."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Opinión",
+          "enunciado": "*What do you think about Rayen?*",
+          "pasos": [
+            "Describe y justifica.",
+            "*I think Rayen is kind because she invited Amir to play.*"
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Sentimiento",
+          "enunciado": "*How do you feel at the end?*",
+          "pasos": [
+            "Elige un adjetivo y la causa.",
+            "*I feel happy because Amir is not alone.*"
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Conexión",
+          "enunciado": "*Did something like this happen to you?*",
+          "pasos": [
+            "Usa el pasado.",
+            "*Yes. When I changed schools, a boy shared his colors with me.*"
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Hay una sola respuesta correcta?",
+          "respuesta": "No. Vale cualquier reacción que se apoye en el texto y se entienda."
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Preguntas",
+      "subtituloIndice": "Responder en oraciones",
+      "textoVoz": "Reutiliza las palabras de la pregunta para armar tu respuesta.",
+      "bloques": [
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Question",
+            "Answer starter"
+          ],
+          "filas": [
+            [
+              "Did you like it?",
+              "Yes, I did, because... / No, I didn't, because..."
+            ],
+            [
+              "Who is your favorite character?",
+              "My favorite character is..."
+            ],
+            [
+              "Which part surprised you?",
+              "The part that surprised me is..."
+            ],
+            [
+              "How would you feel?",
+              "I would feel..."
+            ],
+            [
+              "Do you agree?",
+              "Yes, I agree. / No, I don't agree."
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 7",
+          "enunciado": "*Did you like the story?*",
+          "pasos": [
+            "Responde con **did**.",
+            "*Yes, I did, because the friends help each other.*"
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Responder solo *Yes*. Agrega una razón."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Compartir",
+      "subtituloIndice": "Mostrar tu reacción",
+      "textoVoz": "También puedes reaccionar con un dibujo acompañado de una frase.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Draw and write"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Elige el momento que más te impresionó, dibújalo y escribe debajo dos oraciones: qué pasa y cómo te hace sentir."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Plantilla",
+          "parrafos": [
+            "**My favorite moment is when** ______. **It makes me feel** ______ **because** ______."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 8",
+          "enunciado": "Sobre *The new neighbor*:",
+          "pasos": [
+            "*My favorite moment is when the children laugh.*",
+            "*It makes me feel calm because friends do not need many words.*"
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Conversar",
+          "parrafos": [
+            "Escucha a otra persona y contesta: **Me too!**, **Really?** o **I see, but I think...**"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Practica",
+      "subtituloIndice": "Lee y reacciona",
+      "textoVoz": "Lee y responde con oraciones completas.",
+      "bloques": [
+        {
+          "tipo": "recuadro",
+          "titulo": "The beach clean-up",
+          "parrafos": [
+            "Last Sunday, Javi and his sister went to the beach. They saw a lot of plastic near the water. Javi felt sad. Then they took two bags and started to pick it up. Some neighbors helped them. In the evening the beach looked clean again."
+          ]
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Complete: *I think the children are ______ because ______.*",
+            "How did Javi feel at first? How do you think he felt at the end?",
+            "Which word is correct? *The story is interesting / interested.*",
+            "Write one connection: *It reminds me of ______.*",
+            "Do you agree: *Children can help the planet*? Why?",
+            "Complete: *My favorite part is ______.*",
+            "Choose: *I am agree / I agree.*",
+            "Describe a drawing of the story in one sentence."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Respuestas",
+      "subtituloIndice": "Corrige y repasa",
+      "textoVoz": "En las respuestas abiertas, revisa que haya opinión y razón.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Ejemplo: helpful, because they picked up the plastic.",
+            "Sad at first; at the end probably happy or proud.",
+            "interesting.",
+            "Ejemplo: the day we cleaned our school garden.",
+            "Ejemplo: Yes, I agree, because small actions help.",
+            "Ejemplo: when the neighbors help.",
+            "I agree.",
+            "Ejemplo: Two children are carrying bags on a clean beach."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Lista de control",
+          "parrafos": [
+            "¿Dije qué pienso o siento? ¿Di una razón con **because**? ¿Usé un dato del texto?"
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia para el OA 8 de Inglés 6.º Básico. Referencias de alcance: Currículum Mineduc y Santillana, Inglés 6.º Básico, texto del estudiante."
+        }
+      ]
+    }
+  ]
+}
