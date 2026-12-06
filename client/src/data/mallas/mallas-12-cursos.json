@@ -1565,12 +1565,13 @@
         },
         {
           "oaCodigo": "OA 6",
+          "oaId": "his-5b-oa6",
           "semestre": "S2",
           "unidad": "Módulo 3",
           "semanas": "Sem. 16–19",
           "titulo": "La Colonia en América y Chile: economía, sociedad y mestizaje",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 7",

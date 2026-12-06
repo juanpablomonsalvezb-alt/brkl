@@ -100,6 +100,12 @@ const CLAVES_DETALLADAS: Record<string, ClaveEjercicioServidor> = {
   "mat-5b-oa15-c1": { correcta: "c", explicacion: "150 - 85 = 65." },
   "mat-5b-oa15-c2": { correcta: "a", explicacion: "Lo que tenía más 450 es 1.200." },
   "mat-5b-oa15-c3": { correcta: "b", explicacion: "x > 8, el primero es 9." },
+  "his-5b-oa6-d1": { correcta: "a", explicacion: "La metrópoli gobierna sus colonias." },
+  "his-5b-oa6-p1": { correcta: "b", explicacion: "El intercambio quedaba en manos de España." },
+  "his-5b-oa6-p2": { correcta: "c", explicacion: "Así se define la encomienda." },
+  "his-5b-oa6-c1": { correcta: "b", explicacion: "Nacían en América de ascendencia europea." },
+  "his-5b-oa6-c2": { correcta: "a", explicacion: "Tiene dimensión biológica y cultural." },
+  "his-5b-oa6-c3": { correcta: "c", explicacion: "El cabildo veía temas locales." },
 
   // Inglés OA 1
   "ing1-d1": { correcta: "a", explicacion: "Para caminar en inglés siempre se usa la expresión fija «on foot»." },
