@@ -1439,12 +1439,13 @@
         },
         {
           "oaCodigo": "OA 15",
+          "oaId": "len-5b-oa15",
           "semestre": "S2",
           "unidad": "Módulo 4",
           "semanas": "Sem. 24–27",
           "titulo": "Escritura de artículos informativos organizados por subtemas",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         }
       ]
     },

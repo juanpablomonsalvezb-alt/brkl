@@ -112,6 +112,12 @@ const CLAVES_DETALLADAS: Record<string, ClaveEjercicioServidor> = {
   "len-5b-oa14-c1": { correcta: "b", explicacion: "Entrega detalles de los sentidos." },
   "len-5b-oa14-c2": { correcta: "a", explicacion: "El verbo pasa a «estaba»." },
   "len-5b-oa14-c3": { correcta: "c", explicacion: "La revisión mejora el texto." },
+  "len-5b-oa15-d1": { correcta: "b", explicacion: "Es específico y se puede explicar en pocos párrafos." },
+  "len-5b-oa15-p1": { correcta: "a", explicacion: "La introducción abre el texto." },
+  "len-5b-oa15-p2": { correcta: "c", explicacion: "Dice qué es el compost." },
+  "len-5b-oa15-c1": { correcta: "b", explicacion: "Un párrafo por subtema ordena el texto." },
+  "len-5b-oa15-c2": { correcta: "a", explicacion: "Introduce la causa." },
+  "len-5b-oa15-c3": { correcta: "c", explicacion: "Cierra sin agregar temas." },
 
   // Inglés OA 1
   "ing1-d1": { correcta: "a", explicacion: "Para caminar en inglés siempre se usa la expresión fija «on foot»." },
