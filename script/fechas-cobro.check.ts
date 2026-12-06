@@ -46,7 +46,6 @@ const ARCHIVOS_ENERO_OBLIGATORIO: Array<[string, RegExp]> = [
   ["server/notify.ts", /a partir de <strong>enero 2027<\/strong>/],
   ["client/src/pages/Home.tsx", /pagas a partir de enero 2027/],
   ["client/src/pages/Electivos.tsx", /pagas a partir de enero 2027/],
-  ["client/src/pages/TourPlataforma.tsx", /pagas a partir de enero 2027/],
   ["client/src/pages/PorDentro.tsx", /Pagas a partir de enero 2027/],
   ["server/salesChatRoutes.ts", /a partir de enero 2027/],
 ];

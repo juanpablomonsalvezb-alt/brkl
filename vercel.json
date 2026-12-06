@@ -8,6 +8,11 @@
   },
   "redirects": [
     {
+      "source": "/tour-plataforma",
+      "destination": "/asi-esta-construido",
+      "permanent": false
+    },
+    {
       "source": "/(.*)",
       "has": [
         {
@@ -260,10 +265,6 @@
     },
     {
       "source": "/electivos",
-      "destination": "/api/handler.js"
-    },
-    {
-      "source": "/tour-plataforma",
       "destination": "/api/handler.js"
     },
     {
