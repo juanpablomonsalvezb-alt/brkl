@@ -1585,12 +1585,13 @@
         },
         {
           "oaCodigo": "OA 13",
+          "oaId": "his-5b-oa13",
           "semestre": "S2",
           "unidad": "Módulo 4",
           "semanas": "Sem. 23–25",
           "titulo": "Derechos de las personas e instituciones que los resguardan",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 14",
