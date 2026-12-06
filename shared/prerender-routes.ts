@@ -16,7 +16,6 @@ export const PRERENDER_ROUTES = [
   "/prepara-tus-examenes",
   "/together",
   "/electivos",
-  "/tour-plataforma",
   "/privacidad",
   "/terminos",
   "/reembolso",
