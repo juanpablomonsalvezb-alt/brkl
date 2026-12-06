@@ -8,144 +8,514 @@
   "paginas": [
     {
       "numero": 1,
-      "tituloCorto": "Recursos renovables y no renovables",
-      "subtituloIndice": "Qué nos entrega la naturaleza y cómo cuidarlo",
-      "textoVoz": "Capítulo dos de Historia, Geografía y Ciencias Sociales. Recursos naturales de Chile y desarrollo sustentable. Los paisajes de Chile no solo son diversos: también concentran recursos valiosos como el cobre, el litio, la fruta, la pesca y la madera. En este capítulo aprenderás a clasificar los recursos en renovables y no renovables, ubicarlos por zona natural y comprender por qué debemos usarlos de manera sustentable.",
+      "tituloCorto": "Qué nos da la naturaleza",
+      "subtituloIndice": "Recursos naturales y su clasificación",
+      "textoVoz": "Todo lo que usamos y proviene de la naturaleza es un recurso natural. Algunos se pueden recuperar y otros no.",
       "bloques": [
         {
           "tipo": "apertura",
-          "numeroCapitulo": "02",
-          "etiquetaUnidad": "Unidad 1 · El territorio chileno y sus características · OA 10",
+          "numeroCapitulo": "2",
+          "etiquetaUnidad": "Geografía · OA 10",
           "titulo": "Recursos naturales de Chile y desarrollo sustentable"
         },
         {
           "tipo": "bajada",
-          "texto": "Los recursos naturales son bienes que la naturaleza ofrece y que las sociedades utilizan para satisfacer sus necesidades. Distinguir si se renuevan en tiempos humanos o si son finitos es clave para cuidarlos."
+          "texto": "El cobre de un cable, el pescado de una mesa y el agua de un río son recursos. Cuidarlos hoy decide si habrá para quienes vengan después."
         },
         {
           "tipo": "puente_doble",
-          "izquierdaTitulo": "Lo que ya traes contigo",
+          "izquierdaTitulo": "Lo que ya sabes",
           "izquierdaItems": [
-            "Conocer las cinco zonas naturales de Chile (OA 9).",
-            "Reconocer actividades productivas como la minería, agricultura y pesca.",
-            "Comprender la importancia de cuidar el agua y el medio ambiente."
+            "Que Chile tiene cinco zonas naturales distintas.",
+            "Que el clima y el relieve cambian entre zonas.",
+            "Leer tablas y esquemas simples."
           ],
-          "derechaTitulo": "Lo que dominarás en este capítulo",
+          "derechaTitulo": "Lo que vas a lograr",
           "derechaItems": [
-            "Clasificar recursos naturales en renovables y no renovables.",
-            "Asociar los principales recursos de Chile con su zona natural.",
-            "Explicar qué significa el desarrollo sustentable en la vida cotidiana."
+            "Clasificar recursos en renovables y no renovables.",
+            "Relacionar recursos con las zonas de Chile.",
+            "Proponer acciones de desarrollo sustentable."
           ]
         },
         {
           "tipo": "subtitulo",
-          "texto": "2.1 Dos grandes familias de recursos"
+          "texto": "Dos grandes familias"
         },
         {
           "tipo": "parrafo",
-          "texto": "Los **recursos renovables** son aquellos que la naturaleza puede regenerar en un tiempo corto si se usan con responsabilidad, como los peces, los bosques, el suelo agrícola y la energía del sol o del viento. Los **recursos no renovables**, en cambio, existen en cantidades limitadas y tardan millones de años en formarse, por lo que al extraerlos se van agotando: en Chile destacan el **cobre**, el **litio**, el hierro y el carbón."
+          "texto": "Un **recurso natural** es un bien que la naturaleza ofrece y que las personas aprovechan para satisfacer sus necesidades. Se clasifican según su capacidad de regenerarse en un tiempo humano."
         },
         {
           "tipo": "figura",
           "figura": {
             "tipo": "esquema_conceptos",
-            "rotulo": "Figura 2.1 · Clasificación de recursos naturales y desarrollo sustentable",
-            "pie": "Incluso un recurso renovable puede agotarse si se sobreexplota más rápido de lo que logra recuperarse.",
+            "rotulo": "Figura 2.1 · Clasificación de los recursos",
+            "pie": "Lo importante es si pueden recuperarse a tiempo.",
             "nodos": [
               {
                 "titulo": "Renovables",
-                "detalle": "Bosques, pesca, agricultura, agua, energía solar y eólica.",
-                "destacado": true
+                "detalle": "Se regeneran si se usan con cuidado: peces, bosques, suelo y agua"
               },
               {
                 "titulo": "No renovables",
-                "detalle": "Cobre, litio, plata, oro, petróleo y carbón mineral."
-              },
-              {
-                "titulo": "Desarrollo sustentable",
-                "detalle": "Satisfacer las necesidades actuales sin comprometer los recursos de las futuras generaciones.",
-                "destacado": true
+                "detalle": "Existen en cantidad limitada: cobre, carbón, petróleo"
               }
             ]
           }
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Recurso",
+            "Tipo",
+            "Por qué"
+          ],
+          "filas": [
+            [
+              "Pescado",
+              "Renovable",
+              "Se reproduce si no se pesca en exceso"
+            ],
+            [
+              "Bosque nativo",
+              "Renovable",
+              "Crece de nuevo si se maneja bien"
+            ],
+            [
+              "Cobre",
+              "No renovable",
+              "Se forma en millones de años"
+            ],
+            [
+              "Viento",
+              "Renovable",
+              "Nunca se agota al usarlo"
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "Un recurso **renovable** puede dejar de serlo si se usa más rápido de lo que se recupera. Por eso importa no solo qué es, sino **cómo se explota**."
+          ]
         }
       ]
     },
     {
       "numero": 2,
-      "tituloCorto": "Distribución de recursos por zona natural",
-      "subtituloIndice": "Dónde se concentran los principales recursos de Chile",
-      "textoVoz": "Cada zona natural de Chile destaca por recursos ligados a su clima y relieve. Observa en la tabla cómo la minería predomina en el norte, la agricultura en el centro y la silvicultura y ganadería en el sur y extremo austral.",
+      "tituloCorto": "Recursos del norte",
+      "subtituloIndice": "Minería y agricultura de valle",
+      "textoVoz": "Las zonas desérticas y semiáridas guardan riquezas bajo el suelo y en sus valles.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "2.2 Mapa conceptual de recursos de norte a sur"
+          "texto": "Norte Grande y Norte Chico"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El **Norte Grande** concentra gran parte de la minería del país, sobre todo **cobre**, que se extrae en grandes yacimientos a rajo abierto, y también **salitre**, **litio** y yodo. En sus salares se obtiene litio, un mineral muy buscado para baterías. Las ciudades costeras aprovechan, además, la pesca y el comercio portuario."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En el **Norte Chico** también hay minería, con cobre, hierro y oro. Los valles transversales permiten una agricultura de riego: **uvas**, paltas y hortalizas. El sol, casi sin nubes, hace de esta zona un lugar apropiado para la **energía solar** y la astronomía."
         },
         {
           "tipo": "tabla",
-          "columnas": ["Zona natural", "Recursos principales", "Tipo de recurso"],
+          "columnas": [
+            "Zona",
+            "Recursos más importantes",
+            "Actividad"
+          ],
           "filas": [
-            ["Norte Grande", "Cobre, litio, salitre, energía solar y pesca", "No renovables y renovables"],
-            ["Norte Chico", "Cobre, hierro, uvas, paltas y cabras", "No renovables y renovables"],
-            ["Zona Central", "Frutas, vinos, cereales, cobre y puertos", "Renovables y no renovables"],
-            ["Zona Sur", "Bosques (silvicultura), ganadería bovina y leche", "Renovables"],
-            ["Zona Austral", "Ganadería ovina, pesca, salmones, petróleo y gas", "Renovables y no renovables"]
+            [
+              "Norte Grande",
+              "Cobre, litio, salitre, yodo",
+              "Minería y pesca"
+            ],
+            [
+              "Norte Chico",
+              "Cobre, hierro, oro; sol; agua de valles",
+              "Minería, agricultura y energía solar"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Clasificar",
+          "enunciado": "El litio de un salar, ¿es renovable o no renovable?",
+          "pasos": [
+            "Es un mineral que se formó durante millones de años.",
+            "No se recupera en una escala humana.",
+            "Es **no renovable**."
           ]
         },
         {
           "tipo": "pausa_reflexiva",
-          "pregunta": "¿Por qué la pesca de merluza puede agotarse si se trata de un recurso renovable?",
-          "respuesta": "Porque si se capturan más peces de los que alcanzan a nacer y crecer (sobreexplotación), la población disminuye hasta ponerse en peligro. Por eso existen las vedas pesqueras."
+          "pregunta": "¿Por qué el norte es buen lugar para obtener energía del sol?",
+          "respuesta": "Porque tiene muy pocos días nublados y mucha radiación solar durante todo el año."
         }
       ]
     },
     {
       "numero": 3,
-      "tituloCorto": "Casos resueltos paso a paso",
-      "subtituloIndice": "Aplicaciones sobre sustentabilidad y economía",
-      "textoVoz": "Analicemos dos situaciones típicas del Examen Libre sobre clasificación de recursos y cuidado ambiental.",
+      "tituloCorto": "Recursos del centro",
+      "subtituloIndice": "Agricultura, industria y servicios",
+      "textoVoz": "La Zona Central combina buenas tierras con la mayor cantidad de habitantes.",
       "bloques": [
         {
-          "tipo": "ejemplo",
-          "kicker": "Ejemplo 1 · Clasificación y zona natural",
-          "enunciado": "En el salar de Atacama se extrae litio para fabricar baterías y también se instalan grandes parques de paneles solares. Clasifica ambos recursos en renovable o no renovable.",
-          "pasos": [
-            "Analizamos el **litio**: es un mineral que no se regenera en escala humana, por lo tanto es **no renovable**.",
-            "Analizamos la **energía solar**: el sol entrega radiación continua cada día, por lo tanto es **renovable**.",
-            "Ambos se ubican en el **Norte Grande** de Chile."
-          ]
+          "tipo": "subtitulo",
+          "texto": "La Zona Central"
         },
         {
-          "tipo": "alerta",
-          "titulo": "Error frecuente que conviene evitar",
-          "parrafos": [
-            "No confundas «renovable» con «inagotable sin cuidado». Los bosques nativos y los peces son renovables, pero exigen reforestación y respeto a las vedas para no desaparecer."
+          "tipo": "parrafo",
+          "texto": "En la **Zona Central**, el clima mediterráneo y los suelos fértiles favorecen cultivos de **frutas**, hortalizas, cereales y **vides**. Gran parte de la fruta y del vino que Chile vende al extranjero nace aquí. También hay minería de cobre, como en la cordillera de Rancagua, y recursos pesqueros en la costa."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Como aquí vive más gente, la demanda de **agua**, de suelo para construir y de energía es mayor. Los desafíos principales son el uso eficiente del agua, la contaminación del aire y el crecimiento de las ciudades sobre suelo agrícola."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 2.2 · De la tierra al mercado",
+            "pie": "Un producto agrícola pasa por varias etapas.",
+            "pasos": [
+              {
+                "etiqueta": "Recurso",
+                "expresion": "Suelo y agua",
+                "detalle": "base de todo el proceso"
+              },
+              {
+                "etiqueta": "Cultivo",
+                "expresion": "Frutas y vides",
+                "detalle": "riego en la Depresión Intermedia"
+              },
+              {
+                "etiqueta": "Industria",
+                "expresion": "Envase o vinificación",
+                "detalle": "agrega valor al producto"
+              },
+              {
+                "etiqueta": "Mercado",
+                "expresion": "Venta",
+                "detalle": "dentro y fuera del país"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Idear una medida",
+          "enunciado": "Una comuna agrícola enfrenta sequía. Propón una acción para cuidar el agua.",
+          "pasos": [
+            "El agua es un recurso renovable pero limitado.",
+            "El **riego por goteo** entrega solo el agua necesaria a cada planta.",
+            "Es una acción de **uso eficiente** del recurso."
           ]
         }
       ]
     },
     {
       "numero": 4,
-      "tituloCorto": "Síntesis del capítulo",
-      "subtituloIndice": "Resumen de recursos naturales de Chile",
-      "textoVoz": "Para cerrar este capítulo, repasa las cuatro ideas esenciales sobre los recursos naturales y el desarrollo sustentable.",
+      "tituloCorto": "Recursos del sur y del extremo austral",
+      "subtituloIndice": "Bosques, mares y energía",
+      "textoVoz": "Las lluvias y los mares fríos del sur sostienen otras actividades.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "2.3 Lo esencial para recordar"
+          "texto": "Zona Sur"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En la **Zona Sur**, las lluvias favorecen la ganadería y los productos **lácteos**, los cultivos de cereales y las plantaciones forestales. También hay bosque nativo, recursos hídricos para generar energía en **centrales hidroeléctricas** y la **salmonicultura** en los canales y lagos. El turismo de lagos y volcanes también es importante."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Zona Austral"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En la **Zona Austral** destacan la ganadería **ovina**, la **pesca** y la extracción de **gas natural y petróleo** en la región de Magallanes. Los glaciares, los fiordos y los parques nacionales sostienen un turismo de naturaleza que crece cada año."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Zona",
+            "Recursos más importantes",
+            "Actividad"
+          ],
+          "filas": [
+            [
+              "Zona Sur",
+              "Bosques, agua, praderas, lagos",
+              "Forestal, lácteos, salmonicultura, energía"
+            ],
+            [
+              "Zona Austral",
+              "Gas, petróleo, pastos, mar, glaciares",
+              "Ganadería ovina, pesca, turismo"
+            ]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Creer que una plantación forestal es lo mismo que un **bosque nativo**. La plantación reemplaza el bosque original con pocas especies y no guarda la misma biodiversidad."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué el agua de los ríos del sur sirve para generar energía?",
+          "respuesta": "Porque son caudalosos y bajan con fuerza desde la cordillera, lo que permite mover turbinas en las centrales hidroeléctricas."
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Desarrollo sustentable",
+      "subtituloIndice": "Usar hoy sin quitar mañana",
+      "textoVoz": "La idea clave es cuidar los recursos para quienes vengan después.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Qué significa ser sustentable"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El **desarrollo sustentable** busca satisfacer las necesidades de hoy sin dañar la capacidad de las próximas generaciones de satisfacer las suyas. Reúne tres miradas que deben equilibrarse: **economía**, **sociedad** y **medioambiente**."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 2.3 · Tres miradas que se equilibran",
+            "pie": "Si falta una, el desarrollo no es sustentable.",
+            "nodos": [
+              {
+                "titulo": "Economía",
+                "detalle": "Empleo, ingresos y producción"
+              },
+              {
+                "titulo": "Sociedad",
+                "detalle": "Bienestar y derechos de las personas"
+              },
+              {
+                "titulo": "Medioambiente",
+                "detalle": "Cuidado del agua, suelo, aire y biodiversidad"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Acciones posibles"
         },
         {
           "tipo": "lista_numerada",
           "items": [
-            "Los recursos renovables se regeneran en tiempos cortos si se cuidan; los no renovables existen en cantidad limitada.",
-            "El Norte Grande y Norte Chico destacan por la minería (cobre y litio) y la energía solar.",
-            "La Zona Central lidera la agricultura de frutas y cultivos; la Zona Sur y Austral destacan en bosques, ganadería y pesca.",
-            "El desarrollo sustentable busca usar los recursos hoy sin destruirlos para las generaciones futuras."
+            "**Reducir, reutilizar y reciclar** residuos domiciliarios.",
+            "Usar **energías renovables** como la solar, la eólica y la hidráulica.",
+            "Respetar las **vedas** de pesca y las cuotas de captura.",
+            "**Reforestar** con especies nativas.",
+            "Ahorrar agua con riego eficiente y hábitos diarios."
           ]
         },
         {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Evaluar una decisión",
+          "enunciado": "Una empresa pesquera quiere pescar sin límite durante todo el año. ¿Es sustentable?",
+          "pasos": [
+            "Se afecta la reproducción de los peces.",
+            "Con el tiempo habrá menos peces para la comunidad.",
+            "**No es sustentable**; conviene respetar vedas y cuotas."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Casos resueltos",
+      "subtituloIndice": "Aplicar la clasificación y el criterio sustentable",
+      "textoVoz": "Practica el razonamiento con situaciones nuevas, paso a paso.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Tres casos graduados"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Caso 1 · Renovable según el uso",
+          "enunciado": "Un lago tiene truchas. Si se pesca solo lo que se repone cada año, ¿el recurso es renovable?",
+          "pasos": [
+            "Las truchas se reproducen.",
+            "Si se extrae menos de lo que nace, la población se mantiene.",
+            "Es **renovable y bien manejado**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Caso 2 · Cuál zona conviene",
+          "enunciado": "Una empresa busca instalar paneles solares de gran tamaño. ¿Qué zona natural elegirías y por qué?",
+          "pasos": [
+            "Se necesita mucha radiación solar y pocas nubes.",
+            "El norte tiene cielos despejados casi todo el año.",
+            "Conviene el **Norte Grande o el Norte Chico**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Caso 3 · Equilibrar las tres miradas",
+          "enunciado": "Un proyecto da 300 empleos, pero contaminaría un río. ¿Qué mirada falta?",
+          "pasos": [
+            "La economía y la sociedad ganan con el empleo.",
+            "El medioambiente sale perjudicado.",
+            "El proyecto es **incompleto**; debe incorporar medidas que protejan el río."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Situación",
+            "Recurso",
+            "Tipo"
+          ],
+          "filas": [
+            [
+              "Extraer cobre en Antofagasta",
+              "Cobre",
+              "No renovable"
+            ],
+            [
+              "Cultivar manzanas en Talca",
+              "Suelo y agua",
+              "Renovables si se cuidan"
+            ],
+            [
+              "Producir energía en Chiloé con viento",
+              "Viento",
+              "Renovable"
+            ]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Pensar que todo recurso renovable es ilimitado. Si se explota demasiado, **se agota** igual que uno no renovable."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Para recordar",
+          "parrafos": [
+            "Antes de decidir si un uso es sustentable, pregúntate: ¿se recupera?, ¿a quién beneficia? y ¿qué daño deja?"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Practica con respuestas",
+      "subtituloIndice": "Ejercicios nuevos para comprobar lo aprendido",
+      "textoVoz": "Responde por escrito y revisa la respuesta modelo.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejercicios"
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "1. Clasifica en renovable o no renovable: carbón, bosque nativo, sol, cobre, peces.",
+          "respuesta": "Carbón y cobre son no renovables. Bosque nativo, sol y peces son renovables."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "2. Relaciona cada recurso con una zona: litio, uvas de mesa, salmón, gas natural.",
+          "respuesta": "Litio: Norte Grande. Uvas: Norte Chico o Zona Central. Salmón: Zona Sur. Gas natural: Zona Austral."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "3. Explica cómo un recurso renovable puede agotarse.",
+          "respuesta": "Si se extrae más rápido de lo que se recupera, como al pescar en exceso, el recurso se acaba."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "4. Una comuna tiene un río y quiere instalar una central hidroeléctrica. Menciona una ventaja y un cuidado.",
+          "respuesta": "Ventaja: produce energía sin quemar combustibles. Cuidado: no alterar demasiado el caudal ni dañar los ecosistemas del río."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "5. Escribe dos acciones sustentables que puedas hacer en tu casa.",
+          "respuesta": "Por ejemplo, separar y reciclar residuos y reducir el consumo de agua."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "6. ¿Por qué la minería exige un uso responsable aunque entregue riqueza?",
+          "respuesta": "Porque los minerales son no renovables y la actividad consume agua y puede contaminar, así que es necesario equilibrar economía, sociedad y medioambiente."
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Síntesis y repaso",
+      "subtituloIndice": "Lo esencial para el Examen Libre",
+      "textoVoz": "Une las ideas de la guía en una visión de conjunto.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Mapa de ideas"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 2.4 · Resumen del capítulo",
+            "pie": "De los recursos al desarrollo sustentable.",
+            "nodos": [
+              {
+                "titulo": "Recursos",
+                "detalle": "Renovables y no renovables"
+              },
+              {
+                "titulo": "Zonas",
+                "detalle": "Cada una con riquezas propias"
+              },
+              {
+                "titulo": "Uso",
+                "detalle": "Producción, empleo y energía"
+              },
+              {
+                "titulo": "Cuidado",
+                "detalle": "Desarrollo sustentable"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Ideas esenciales"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Los recursos **renovables** se recuperan si se usan con cuidado; los **no renovables** son limitados.",
+            "El **norte** destaca por la minería; la **Zona Central**, por la agricultura; el **sur**, por bosques, lácteos y salmón; la **Zona Austral**, por gas, ovejas y turismo.",
+            "Un recurso renovable puede agotarse por **sobreexplotación**.",
+            "El **desarrollo sustentable** equilibra economía, sociedad y medioambiente.",
+            "Reciclar, ahorrar agua, reforestar y usar energías limpias son acciones sustentables."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Pregunta de cierre: ¿por qué cuidar los recursos hoy beneficia a quienes aún no han nacido?",
+          "respuesta": "Porque si hoy no se agotan ni se contaminan, las próximas generaciones podrán usarlos también."
+        },
+        {
           "tipo": "fuente",
-          "texto": "Fuente curricular: Ministerio de Educación de Chile (2026). Historia, Geografía y Ciencias Sociales 5.º Básico, Guía Digital del Docente Tomo 1, Unidad 1. Objetivo de Aprendizaje OA 10."
+          "texto": "Elaboración propia para el OA 10. Referencias de alcance: Mineduc, Historia, Geografía y Ciencias Sociales 5.º Básico, Unidad 1; Santillana, Casa del Saber Sociedad 5.º."
         }
       ]
     }
