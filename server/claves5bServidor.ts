@@ -124,6 +124,18 @@ const CLAVES_DETALLADAS: Record<string, ClaveEjercicioServidor> = {
   "ing-5b-oa15-c1": { correcta: "c", explicacion: "Never significa nunca." },
   "ing-5b-oa15-c2": { correcta: "a", explicacion: "Because explica la razón." },
   "ing-5b-oa15-c3": { correcta: "b", explicacion: "Why pregunta por qué." },
+  "mat-5b-oa17-d1": { correcta: "b", explicacion: "Mide 90 grados." },
+  "mat-5b-oa17-p1": { correcta: "c", explicacion: "Las paralelas no se cortan." },
+  "mat-5b-oa17-p2": { correcta: "a", explicacion: "El trapecio tiene un par." },
+  "mat-5b-oa17-c1": { correcta: "b", explicacion: "6 caras forman 3 pares." },
+  "mat-5b-oa17-c2": { correcta: "a", explicacion: "90° define la perpendicularidad." },
+  "mat-5b-oa17-c3": { correcta: "c", explicacion: "Son 3 además de ella." },
+  "mat-5b-oa18-d1": { correcta: "b", explicacion: "Primero x, luego y." },
+  "mat-5b-oa18-p1": { correcta: "a", explicacion: "3 - 2 = 1." },
+  "mat-5b-oa18-p2": { correcta: "c", explicacion: "La reflexión invierte." },
+  "mat-5b-oa18-c1": { correcta: "b", explicacion: "Calzan exactamente." },
+  "mat-5b-oa18-c2": { correcta: "a", explicacion: "Distancia 3: 4 + 3 = 7." },
+  "mat-5b-oa18-c3": { correcta: "c", explicacion: "180 es la mitad de 360." },
 
   // Inglés OA 1
   "ing1-d1": { correcta: "a", explicacion: "Para caminar en inglés siempre se usa la expresión fija «on foot»." },
