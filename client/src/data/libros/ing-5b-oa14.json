@@ -559,11 +559,11 @@
         {
           "tipo": "lista_numerada",
           "items": [
-            "flour",
-            "onion",
-            "juice",
-            "egg",
-            "salt"
+            "Word: flour",
+            "Word: onion",
+            "Word: juice",
+            "Word: egg",
+            "Word: salt"
           ]
         },
         {
