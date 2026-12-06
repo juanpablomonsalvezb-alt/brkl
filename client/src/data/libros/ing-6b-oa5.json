@@ -529,12 +529,25 @@
           ]
         },
         {
+          "tipo": "subtitulo",
+          "texto": "Parte A"
+        },
+        {
           "tipo": "lista_numerada",
           "items": [
             "What time is it?",
             "Where is the library?",
             "What can Sofi do, and what can't she do yet?",
-            "How many comics did she borrow?",
+            "How many comics did she borrow?"
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Parte B"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
             "What is she looking for today?",
             "When does she have to return the books?",
             "Write T or F: The library is next to a park.",
@@ -561,12 +574,25 @@
           "texto": "Respuestas"
         },
         {
+          "tipo": "subtitulo",
+          "texto": "Parte A"
+        },
+        {
           "tipo": "lista_numerada",
           "items": [
             "It's half past four (4:30).",
             "It is between the bank and the bakery.",
             "She can read in English; she can't speak it very fast yet.",
-            "Three comics.",
+            "Three comics."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Parte B"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
             "A book about whales.",
             "On Friday.",
             "F: it is between the bank and the bakery.",

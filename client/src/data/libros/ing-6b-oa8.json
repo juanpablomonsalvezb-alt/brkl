@@ -432,12 +432,25 @@
           ]
         },
         {
+          "tipo": "subtitulo",
+          "texto": "Parte A"
+        },
+        {
           "tipo": "lista_numerada",
           "items": [
             "Complete: *I think the children are ______ because ______.*",
             "How did Javi feel at first? How do you think he felt at the end?",
             "Which word is correct? *The story is interesting / interested.*",
-            "Write one connection: *It reminds me of ______.*",
+            "Write one connection: *It reminds me of ______.*"
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Parte B"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
             "Do you agree: *Children can help the planet*? Why?",
             "Complete: *My favorite part is ______.*",
             "Choose: *I am agree / I agree.*",
@@ -457,12 +470,25 @@
           "texto": "Respuestas"
         },
         {
+          "tipo": "subtitulo",
+          "texto": "Parte A"
+        },
+        {
           "tipo": "lista_numerada",
           "items": [
             "Ejemplo: helpful, because they picked up the plastic.",
             "Sad at first; at the end probably happy or proud.",
             "interesting.",
-            "Ejemplo: the day we cleaned our school garden.",
+            "Ejemplo: the day we cleaned our school garden."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Parte B"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
             "Ejemplo: Yes, I agree, because small actions help.",
             "Ejemplo: when the neighbors help.",
             "I agree.",

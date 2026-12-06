@@ -433,12 +433,25 @@
           ]
         },
         {
+          "tipo": "subtitulo",
+          "texto": "Parte A"
+        },
+        {
           "tipo": "lista_numerada",
           "items": [
             "What is the purpose of the email?",
             "Who wrote it and who receives it?",
             "When and where is the picnic?",
-            "What is Nico's mom making?",
+            "What is Nico's mom making?"
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Parte B"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
             "What does Vale have to bring?",
             "Why does Vale need a hat?",
             "What does *have lunch* mean?",
@@ -458,12 +471,25 @@
           "texto": "Respuestas"
         },
         {
+          "tipo": "subtitulo",
+          "texto": "Parte A"
+        },
+        {
           "tipo": "lista_numerada",
           "items": [
             "To invite Vale to a picnic.",
             "Nico wrote it; Vale receives it.",
             "This Sunday at noon, in Central Park, near the lake.",
-            "Sandwiches.",
+            "Sandwiches."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Parte B"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
             "Some juice.",
             "Because it is going to be sunny.",
             "Almorzar.",

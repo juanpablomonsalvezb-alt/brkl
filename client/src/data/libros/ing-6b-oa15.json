@@ -445,13 +445,26 @@
       "textoVoz": "Usa los patrones de las páginas anteriores.",
       "bloques": [
         {
+          "tipo": "subtitulo",
+          "texto": "Parte A"
+        },
+        {
           "tipo": "lista_numerada",
           "items": [
             "Write: the library is behind the school.",
             "Join with *but*: A fish can swim. It can't walk.",
             "Complete: *Is she ______ (run)? Yes, she ______.*",
             "Plural: one tooth, two ______.",
-            "Complete: *There ______ twelve people.*",
+            "Complete: *There ______ twelve people.*"
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Parte B"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
             "Past: *I (go) to the pool yesterday.*",
             "Change *slow* to complete: *He walks ______.*",
             "Possession: the cap of Ana.",
@@ -472,15 +485,28 @@
           "texto": "Respuestas"
         },
         {
+          "tipo": "subtitulo",
+          "texto": "Parte A"
+        },
+        {
           "tipo": "lista_numerada",
           "items": [
             "The library is behind the school.",
             "A fish can swim, but it can't walk.",
             "running; is.",
-            "teeth.",
-            "are.",
+            "Plural: teeth.",
+            "Verb: are."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Parte B"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
             "I went to the pool yesterday.",
-            "slowly.",
+            "Adverb: slowly.",
             "Ana's cap.",
             "Who is she?",
             "He has to feed his cat."

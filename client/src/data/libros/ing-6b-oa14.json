@@ -58,27 +58,27 @@
             "pie": "Vuelve atrás cuando revises.",
             "pasos": [
               {
-                "etiqueta": "1",
+                "etiqueta": "Paso 1",
                 "expresion": "Read the model",
                 "detalle": "mira sus partes"
               },
               {
-                "etiqueta": "2",
+                "etiqueta": "Paso 2",
                 "expresion": "Plan",
                 "detalle": "lista de ideas"
               },
               {
-                "etiqueta": "3",
+                "etiqueta": "Paso 3",
                 "expresion": "Draft",
                 "detalle": "borrador"
               },
               {
-                "etiqueta": "4",
+                "etiqueta": "Paso 4",
                 "expresion": "Check",
                 "detalle": "mayúsculas y verbos"
               },
               {
-                "etiqueta": "5",
+                "etiqueta": "Paso 5",
                 "expresion": "Share",
                 "detalle": "versión final"
               }
@@ -398,12 +398,25 @@
       "textoVoz": "Escribe usando los modelos. Hay apoyo para cada tarea.",
       "bloques": [
         {
+          "tipo": "subtitulo",
+          "texto": "Parte A"
+        },
+        {
           "tipo": "lista_numerada",
           "items": [
             "Complete: *Subject: ______. Hi Sam, Yesterday I ______ (play) with my dog.*",
             "Order the parts of an email: closing, subject, body, greeting.",
             "Choose: *The party is (on / at) Saturday.*",
-            "Choose: *It starts (in / at) 5 o'clock.*",
+            "Choose: *It starts (in / at) 5 o'clock.*"
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Parte B"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
             "Write a two sentence postcard from your town.",
             "Write a word that rhymes with *night*.",
             "Complete: *Once there was a ______. One day ______. In the end ______.*",
@@ -423,12 +436,25 @@
           "texto": "Respuestas"
         },
         {
+          "tipo": "subtitulo",
+          "texto": "Parte A"
+        },
+        {
           "tipo": "lista_numerada",
           "items": [
             "Respuesta abierta en el asunto; **played**.",
             "subject, greeting, body, closing.",
-            "on.",
-            "at.",
+            "Correct: on.",
+            "Correct: at."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Parte B"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
             "Ejemplo: Greetings from my town! It is sunny and the park is full of flowers.",
             "Ejemplo: light.",
             "Ejemplo: a lazy dog; it lost its ball; it found it under the bed.",
