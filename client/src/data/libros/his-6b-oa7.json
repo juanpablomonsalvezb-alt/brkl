@@ -1,0 +1,428 @@
+{
+  "id": "his-6b-oa7",
+  "oaId": "his-6b-oa7",
+  "curso": "6.º Básico",
+  "asignatura": "Historia, Geografía y Ciencias Sociales",
+  "capituloEtiqueta": "Capítulo 5 · Democratización en el siglo XX",
+  "fuenteMineduc": "Currículum Mineduc, Historia, Geografía y Ciencias Sociales 6.º Básico, OA 7. Referencia: texto del estudiante SM.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Para comenzar",
+      "subtituloIndice": "De qué trata y qué vas a lograr",
+      "textoVoz": "Veremos cómo Chile se hizo más democrático.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "5",
+          "etiquetaUnidad": "Historia · OA 7",
+          "titulo": "La democratización de la sociedad en el siglo XX"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Durante el siglo XX más personas pudieron votar, estudiar, organizarse y exigir derechos."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "El territorio y la república del siglo XIX.",
+            "Qué significa votar."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Explicar la cuestión social.",
+            "Reconocer la ampliación del voto.",
+            "Dar ejemplos de mayor acceso a derechos."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "A comienzos del siglo XX Chile tenía riqueza por el salitre, pero muchas personas vivían en la pobreza y casi no participaban en política. Durante varias décadas esto fue cambiando."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 5.1 · Qué se democratizó",
+            "pie": "Distintos ámbitos de la vida.",
+            "nodos": [
+              {
+                "titulo": "Política",
+                "detalle": "Más votantes y partidos"
+              },
+              {
+                "titulo": "Social",
+                "detalle": "Salud, vivienda y leyes laborales"
+              },
+              {
+                "titulo": "Educación y cultura",
+                "detalle": "Más escuelas, radio y libros"
+              },
+              {
+                "titulo": "Mujeres",
+                "detalle": "Derecho a voto y participación"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "**Democratizar** es ampliar a más personas la participación y el acceso a derechos."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Cuestión social",
+      "subtituloIndice": "Riqueza y pobreza",
+      "textoVoz": "El salitre trajo riqueza, pero no para todos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Un contraste"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El **salitre** financió puertos, ferrocarriles y obras públicas. Muchos campesinos migraron a las oficinas salitreras y a ciudades como Santiago, Valparaíso e Iquique, donde las viviendas eran escasas e insalubres."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La **cuestión social** es el conjunto de problemas de las clases trabajadoras: hacinamiento en conventillos, enfermedades, alta mortalidad infantil, trabajo infantil y jornadas largas sin protección."
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Se formaron **mutuales** de ayuda mutua.",
+            "Nacieron **mancomunales** y sindicatos.",
+            "Hubo huelgas y mítines; en **1907** la represión en la escuela Santa María de Iquique causó una masacre.",
+            "Surgieron partidos con ideas obreras; **Luis Emilio Recabarren** fundó en 1912 el Partido Obrero Socialista."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Problema y respuesta",
+          "enunciado": "Un obrero se accidenta y deja de recibir sueldo. ¿Qué podía hacer antes de las leyes sociales?",
+          "pasos": [
+            "No tenía seguro del Estado.",
+            "Podía acudir a su sociedad de socorros mutuos.",
+            "La organización de los trabajadores **suplía** la falta de protección."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Leyes sociales",
+      "subtituloIndice": "El Estado asume responsabilidades",
+      "textoVoz": "Desde la década de 1920 el Estado protegió más.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "De la protesta a la ley"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En **1924** se aprobaron leyes sobre contrato de trabajo, sindicatos y seguro obligatorio. La **Constitución de 1925** separó la Iglesia del Estado y reconoció la protección social. En 1920 ya se había hecho **obligatoria la instrucción primaria**."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Año",
+            "Avance"
+          ],
+          "filas": [
+            [
+              "1917",
+              "Salas cuna en industrias"
+            ],
+            [
+              "1920",
+              "Instrucción primaria obligatoria"
+            ],
+            [
+              "1924",
+              "Leyes sociales y Caja del Seguro Obrero"
+            ],
+            [
+              "1931",
+              "Código del Trabajo, descanso maternal"
+            ],
+            [
+              "1938",
+              "Programa de salud para madre y niño"
+            ],
+            [
+              "1939",
+              "Creación de la CORFO"
+            ],
+            [
+              "1952",
+              "Servicio Nacional de Salud"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Se habla de un **Estado benefactor**: invierte en hospitales, escuelas y casas para mejorar el bienestar de las personas."
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Pensar que las leyes aparecieron solas. Hubo años de **demandas** de trabajadores y de debate político."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Voto y partidos",
+      "subtituloIndice": "Más personas deciden",
+      "textoVoz": "El sufragio se amplió paso a paso.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ampliación del sufragio"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Año",
+            "Cambio"
+          ],
+          "filas": [
+            [
+              "1934",
+              "Las mujeres votan en elecciones municipales"
+            ],
+            [
+              "1949",
+              "Voto femenino en presidenciales y parlamentarias"
+            ],
+            [
+              "1952",
+              "Primera elección presidencial con mujeres"
+            ],
+            [
+              "1958",
+              "Cédula única, que dificulta el cohecho"
+            ],
+            [
+              "1970",
+              "Reforma: voto a los 18 años y para personas analfabetas"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El **cohecho** era la compra de votos. La **cédula única**, una papeleta oficial, ayudó a que el voto fuera más libre."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Sector",
+            "Partidos principales",
+            "Idea general"
+          ],
+          "filas": [
+            [
+              "Derecha",
+              "Liberal, Conservador, luego Nacional",
+              "Mantener el orden, cambios moderados"
+            ],
+            [
+              "Centro",
+              "Radical, Democracia Cristiana",
+              "Reformas con acuerdos"
+            ],
+            [
+              "Izquierda",
+              "Comunista, Socialista",
+              "Transformaciones profundas en favor de sectores populares"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La proporción de la población que votaba creció mucho entre 1920 y 1970."
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Mujeres",
+      "subtituloIndice": "Una lucha organizada",
+      "textoVoz": "Las mujeres conquistaron derechos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Movimiento feminista"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "A comienzos de siglo las mujeres tenían derechos limitados y no votaban. Se organizaron en clubes, periódicos y federaciones. En **1935** nació el **MEMCH** (Movimiento Pro Emancipación de las Mujeres de Chile), que pidió derechos políticos, laborales y de salud."
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "**Amanda Labarca** impulsó la educación y los derechos de la mujer.",
+            "**Elena Caffarena** fue una de las fundadoras del MEMCH.",
+            "El voto en todas las elecciones se logró en **1949**."
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 5.2 · Del reclamo al derecho",
+            "pie": "Camino del voto femenino.",
+            "pasos": [
+              {
+                "etiqueta": "Organización",
+                "expresion": "clubes y prensa",
+                "detalle": "primeras décadas"
+              },
+              {
+                "etiqueta": "1934",
+                "expresion": "voto municipal",
+                "detalle": "primer paso"
+              },
+              {
+                "etiqueta": "1949",
+                "expresion": "voto pleno",
+                "detalle": "ciudadanía ampliada"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Obtener el voto resolvió todas las desigualdades?",
+          "respuesta": "No. Fue un gran avance, pero persistieron diferencias en el trabajo, la familia y los cargos de poder."
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Educación y cultura",
+      "subtituloIndice": "Una sociedad que se informa",
+      "textoVoz": "Escuela, radio y libros llegaron a más personas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Acceso a la cultura"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Aumentó la matrícula y bajó el analfabetismo. La **radio**, el cine, las revistas y desde los años 1960 la **televisión** difundieron noticias, música y deporte. Creció la clase media y artistas como **Gabriela Mistral**, Nobel en 1945, se hicieron referentes."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Campo y otros actores"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La **reforma agraria** (iniciada en 1962 y profundizada desde 1967) repartió tierras y permitió la sindicalización campesina. Pobladores, estudiantes y pueblos originarios también se organizaron para exigir derechos."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Dar ejemplos",
+          "enunciado": "Menciona una forma de democratización social y una política.",
+          "pasos": [
+            "Social: más acceso a la salud pública.",
+            "Política: voto femenino.",
+            "Ambas **incluyen** a más personas."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Practica",
+      "subtituloIndice": "Ejercicios para aplicar",
+      "textoVoz": "Responde en tu cuaderno antes de mirar las respuestas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejercicios"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Responde con oraciones completas y justifica cuando se pida."
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "¿Qué fue la cuestión social? Nombra dos problemas.",
+            "Explica el aporte de la cédula única.",
+            "Ordena: voto femenino presidencial, instrucción primaria obligatoria, reforma del voto a los 18 años.",
+            "¿Cómo participaron las mujeres en la conquista del voto?",
+            "¿Qué significa que el Estado fuera benefactor?"
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Antes de revisar",
+          "parrafos": [
+            "Escribe primero tu respuesta completa. Después compárala y corrige con otro color."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Respuestas",
+      "subtituloIndice": "Revisión y síntesis",
+      "textoVoz": "Compara tus respuestas y repasa la síntesis.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Las malas condiciones de vida y trabajo de los sectores populares; por ejemplo, hacinamiento y mortalidad infantil.",
+            "Dificultó la compra de votos y dio más libertad al elector.",
+            "Instrucción primaria (1920), voto femenino (1949), voto a los 18 (1970).",
+            "Con organizaciones, prensa y campañas, como el MEMCH.",
+            "Que se hizo cargo del bienestar con programas sanitarios, escolares y habitacionales."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Concepto",
+            "Para recordar"
+          ],
+          "filas": [
+            [
+              "Cuestión social",
+              "Pobreza de sectores trabajadores"
+            ],
+            [
+              "Leyes sociales",
+              "Desde 1924"
+            ],
+            [
+              "Voto",
+              "Se amplía entre 1934 y 1970"
+            ],
+            [
+              "Cultura",
+              "Más escuelas y medios"
+            ]
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia. Referencias de alcance: Mineduc, texto escolar de Historia para 6.º (SM). OA 7."
+        }
+      ]
+    }
+  ]
+}

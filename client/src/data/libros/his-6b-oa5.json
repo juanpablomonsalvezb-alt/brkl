@@ -1,0 +1,416 @@
+{
+  "id": "his-6b-oa5",
+  "oaId": "his-6b-oa5",
+  "curso": "6.º Básico",
+  "asignatura": "Historia, Geografía y Ciencias Sociales",
+  "capituloEtiqueta": "Capítulo 4 · Territorio en el siglo XIX",
+  "fuenteMineduc": "Currículum Mineduc, Historia, Geografía y Ciencias Sociales 6.º Básico, OA 5. Referencia: texto del estudiante SM.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Para comenzar",
+      "subtituloIndice": "De qué trata y qué vas a lograr",
+      "textoVoz": "Veremos cómo creció el territorio de Chile.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "4",
+          "etiquetaUnidad": "Historia · OA 5",
+          "titulo": "La conformación del territorio en el siglo XIX"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "El mapa de Chile no estaba listo en 1818. Se formó con exploraciones, colonización, guerras y tratados."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "La organización de la república.",
+            "Ubicar el norte, centro y sur en un mapa."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Explicar cómo se incorporó cada zona.",
+            "Reconocer consecuencias para los pueblos originarios.",
+            "Distinguir colonización, guerra y acuerdo."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Al independizarse, Chile controlaba sobre todo desde Copiapó hasta Concepción, además de Valdivia y luego Chiloé. En el resto había fronteras poco definidas y territorios habitados por pueblos originarios."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 4.1 · Formas de incorporación",
+            "pie": "Cada una tuvo efectos distintos.",
+            "nodos": [
+              {
+                "titulo": "Colonización",
+                "detalle": "Valdivia, Llanquihue y Magallanes"
+              },
+              {
+                "titulo": "Ocupación militar",
+                "detalle": "La Araucanía"
+              },
+              {
+                "titulo": "Guerra y tratados",
+                "detalle": "Norte salitrero"
+              },
+              {
+                "titulo": "Acuerdo",
+                "detalle": "Rapa Nui"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "El Estado chileno **amplió y afirmó su soberanía**, con beneficios para algunos y graves pérdidas para otros."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Colonización del sur",
+      "subtituloIndice": "Valdivia y Llanquihue",
+      "textoVoz": "El Estado fomentó la llegada de colonos europeos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Poblar el sur"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En **1845** se aprobó una ley de colonización. Con **Vicente Pérez Rosales** como agente, llegaron sobre todo familias **alemanas** a Valdivia, Osorno y Llanquihue. Recibieron tierras y apoyo."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Logro",
+            "Costo"
+          ],
+          "filas": [
+            [
+              "Fundación de Puerto Montt (1853) y crecimiento de Puerto Varas y Valdivia",
+              "Desplazamiento de comunidades huilliches"
+            ],
+            [
+              "Agricultura, ganadería e industrias",
+              "Tala y quema de grandes extensiones de bosque"
+            ],
+            [
+              "Mayor presencia del Estado",
+              "Pérdida de tierras y modos de vida"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Dos miradas",
+          "enunciado": "Un colono recibe una parcela que una comunidad usaba. ¿Cómo describiría cada uno el hecho?",
+          "pasos": [
+            "El colono: una oportunidad para trabajar.",
+            "La comunidad: una pérdida de su territorio.",
+            "Comprender ambas miradas permite evaluar el **proceso completo**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Zona austral",
+      "subtituloIndice": "Magallanes",
+      "textoVoz": "Chile tomó posesión del estrecho de Magallanes.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "El estrecho"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En **1843** se construyó el **Fuerte Bulnes**, primera posesión chilena en el estrecho. En **1848** se fundó **Punta Arenas**, que luego fue puerto importante para los barcos entre el Atlántico y el Pacífico."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Desde fines del siglo XIX se entregaron grandes **concesiones** para criar ovejas. La ganadería enriqueció a la zona, pero los pueblos originarios, como los **selk'nam** en Tierra del Fuego, sufrieron persecución, expulsión y **genocidio**."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Hito",
+            "Año"
+          ],
+          "filas": [
+            [
+              "Fuerte Bulnes",
+              "1843"
+            ],
+            [
+              "Punta Arenas",
+              "1848"
+            ],
+            [
+              "Auge ganadero",
+              "Fines del siglo XIX"
+            ]
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué interesaba controlar el estrecho?",
+          "respuesta": "Era una ruta marítima estratégica antes del canal de Panamá, y asegurarla evitaba que otra potencia la ocupara."
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "La Araucanía",
+      "subtituloIndice": "Ocupación militar",
+      "textoVoz": "El Estado ocupó el territorio mapuche entre 1860 y 1883.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Una frontera"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Entre el Biobío y el Toltén, las comunidades **mapuche** conservaban gran autonomía. El Estado quería unir el territorio y sumar tierras agrícolas."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 4.2 · Avance",
+            "pie": "Según el plan de Cornelio Saavedra.",
+            "pasos": [
+              {
+                "etiqueta": "Desde 1861",
+                "expresion": "fuertes",
+                "detalle": "línea hacia el sur"
+              },
+              {
+                "etiqueta": "Resistencia",
+                "expresion": "alzamientos",
+                "detalle": "especialmente 1881"
+              },
+              {
+                "etiqueta": "1883",
+                "expresion": "Villarrica",
+                "detalle": "ocupación completa"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La ocupación fue **violenta**. Los mapuche fueron reducidos a terrenos pequeños, llamados **reducciones**, perdieron gran parte de sus tierras y vieron afectada su cultura. Muchas demandas actuales se relacionan con este proceso."
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Decir que la Araucanía estaba vacía. Estaba **habitada** y organizada."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "El norte",
+      "subtituloIndice": "La Guerra del Pacífico",
+      "textoVoz": "El salitre originó el conflicto con Bolivia y Perú.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Causas"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Chile y Bolivia fijaron límites en tratados de 1866 y 1874; este último impedía subir impuestos a empresas chilenas en Antofagasta durante cierto tiempo. En **1878** Bolivia aplicó un nuevo impuesto a una compañía salitrera chileno-británica y luego embargó sus bienes. Chile ocupó Antofagasta en **1879**. Perú tenía con Bolivia un tratado secreto de ayuda mutua (1873)."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Hecho",
+            "Año"
+          ],
+          "filas": [
+            [
+              "Combate naval de Iquique",
+              "1879"
+            ],
+            [
+              "Ocupación de Lima",
+              "1881"
+            ],
+            [
+              "Tratado de Ancón con Perú",
+              "1883"
+            ],
+            [
+              "Pacto de tregua con Bolivia",
+              "1884"
+            ],
+            [
+              "Tratado de paz con Bolivia",
+              "1904"
+            ],
+            [
+              "Tratado de Lima: Tacna a Perú, Arica a Chile",
+              "1929"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Chile incorporó **Antofagasta y Tarapacá**, y definitivamente **Arica**. Las riquezas del salitre cambiaron la economía."
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Argentina y el océano",
+      "subtituloIndice": "Patagonia, Puna y Rapa Nui",
+      "textoVoz": "Chile negoció límites y llegó a Rapa Nui.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Acuerdos"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En **1881**, en plena guerra en el norte, Chile firmó con Argentina un tratado de límites: renunció a la mayor parte de la **Patagonia oriental** y mantuvo el control del estrecho de Magallanes. Más tarde, la disputa por la **Puna de Atacama** se resolvió a favor de Argentina mediante arbitraje."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En **1888** Chile incorporó **Rapa Nui** mediante un acuerdo con autoridades de la isla. Hay interpretaciones distintas sobre sus alcances, especialmente sobre la tierra. Los rapanui obtuvieron plena ciudadanía recién hacia 1966."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Territorio",
+            "Forma",
+            "Fecha"
+          ],
+          "filas": [
+            [
+              "Valdivia y Llanquihue",
+              "Colonización",
+              "Desde 1845"
+            ],
+            [
+              "Magallanes",
+              "Ocupación y colonización",
+              "Desde 1843"
+            ],
+            [
+              "Araucanía",
+              "Ocupación militar",
+              "Hasta 1883"
+            ],
+            [
+              "Norte",
+              "Guerra y tratados",
+              "1879 a 1929"
+            ],
+            [
+              "Rapa Nui",
+              "Acuerdo",
+              "1888"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Practica",
+      "subtituloIndice": "Ejercicios para aplicar",
+      "textoVoz": "Responde en tu cuaderno antes de mirar las respuestas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejercicios"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Responde con oraciones completas y justifica cuando se pida."
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "¿Qué buscaba la ley de colonización de 1845?",
+            "Nombra una consecuencia de la ganadería en Magallanes para los selk'nam.",
+            "Describe un motivo del conflicto de 1879.",
+            "¿Qué perdió y qué mantuvo Chile en el tratado de 1881?",
+            "Compara la incorporación de la Araucanía y de Rapa Nui."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Antes de revisar",
+          "parrafos": [
+            "Escribe primero tu respuesta completa. Después compárala y corrige con otro color."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Respuestas",
+      "subtituloIndice": "Revisión y síntesis",
+      "textoVoz": "Compara tus respuestas y repasa la síntesis.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Atraer colonos extranjeros para poblar y hacer producir el sur, afirmando la soberanía.",
+            "Fueron perseguidos y expulsados de sus tierras; sufrieron un genocidio.",
+            "El impuesto boliviano a una compañía salitrera, contrario a lo acordado en 1874, y el embargo de sus bienes.",
+            "Perdió pretensiones sobre la mayor parte de la Patagonia oriental y mantuvo el estrecho de Magallanes.",
+            "La Araucanía fue ocupada militarmente; Rapa Nui se incorporó por un acuerdo cuyos alcances se discuten."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Concepto",
+            "Para recordar"
+          ],
+          "filas": [
+            [
+              "Sur",
+              "Colonización europea"
+            ],
+            [
+              "Austral",
+              "Fuerte Bulnes y ganadería"
+            ],
+            [
+              "Araucanía",
+              "Ocupación militar"
+            ],
+            [
+              "Norte",
+              "Guerra del Pacífico"
+            ]
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia. Referencias de alcance: Mineduc, texto escolar de Historia para 6.º (SM). OA 5."
+        }
+      ]
+    }
+  ]
+}

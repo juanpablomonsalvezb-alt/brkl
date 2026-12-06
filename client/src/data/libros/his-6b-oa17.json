@@ -1,0 +1,397 @@
+{
+  "id": "his-6b-oa17",
+  "oaId": "his-6b-oa17",
+  "curso": "6.º Básico",
+  "asignatura": "Historia, Geografía y Ciencias Sociales",
+  "capituloEtiqueta": "Capítulo 12 · Derechos de las personas",
+  "fuenteMineduc": "Currículum Mineduc, Historia, Geografía y Ciencias Sociales 6.º Básico, OA 17. Referencia: texto del estudiante SM.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Para comenzar",
+      "subtituloIndice": "De qué trata y qué vas a lograr",
+      "textoVoz": "Hablaremos de los derechos humanos.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "12",
+          "etiquetaUnidad": "Historia · OA 17",
+          "titulo": "Los derechos de las personas"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Cada persona tiene derechos, y sus compañeros, su entorno y las autoridades deben respetarlos."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "La Constitución y sus derechos.",
+            "Qué es respetar."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Reconocer características de los derechos.",
+            "Conocer tratados y derechos de la niñez.",
+            "Identificar vulneraciones e instituciones de ayuda."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los **derechos humanos** son facultades que toda persona tiene por el solo hecho de serlo."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 12.1 · Características",
+            "pie": "Cómo son los derechos humanos.",
+            "nodos": [
+              {
+                "titulo": "Universales",
+                "detalle": "Para todas las personas"
+              },
+              {
+                "titulo": "Inalienables",
+                "detalle": "No se pueden quitar ni vender"
+              },
+              {
+                "titulo": "Indivisibles",
+                "detalle": "Se relacionan entre sí"
+              },
+              {
+                "titulo": "Obligatorios",
+                "detalle": "El Estado debe respetarlos"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "La **dignidad** es el valor que toda persona tiene y que fundamenta sus derechos."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Declaración Universal",
+      "subtituloIndice": "Un acuerdo del mundo",
+      "textoVoz": "En 1948 la ONU proclamó la Declaración.",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Después de la Segunda Guerra Mundial, la **Organización de las Naciones Unidas** proclamó en **1948** la **Declaración Universal de Derechos Humanos**, de 30 artículos."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Tipo",
+            "Ejemplos"
+          ],
+          "filas": [
+            [
+              "Civiles y políticos",
+              "Vida, libertad, votar, opinar"
+            ],
+            [
+              "Económicos y sociales",
+              "Trabajo, salud, educación"
+            ],
+            [
+              "Culturales",
+              "Participar en la vida cultural"
+            ]
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Año",
+            "Tratado"
+          ],
+          "filas": [
+            [
+              "1965",
+              "Contra la discriminación racial"
+            ],
+            [
+              "1966",
+              "Pactos de derechos civiles y políticos y de derechos económicos, sociales y culturales"
+            ],
+            [
+              "1979",
+              "Contra la discriminación de la mujer"
+            ],
+            [
+              "1989",
+              "Convención sobre los Derechos del Niño"
+            ]
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué firmar tratados?",
+          "respuesta": "Los Estados se comprometen y pueden ser observados si incumplen."
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Niñez",
+      "subtituloIndice": "Protección especial",
+      "textoVoz": "Niños, niñas y adolescentes tienen derechos propios.",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "En 1990 nuestro país ratificó la **Convención** de Naciones Unidas sobre la niñez, que se aplica a quienes aún no cumplen 18 años."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Principio",
+            "Significado"
+          ],
+          "filas": [
+            [
+              "No discriminación",
+              "Todos los niños valen igual"
+            ],
+            [
+              "Interés superior",
+              "Priorizar su bienestar en las decisiones"
+            ],
+            [
+              "Vida y desarrollo",
+              "Crecer sanos y protegidos"
+            ],
+            [
+              "Participación",
+              "Ser escuchados"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La **Defensoría de la Niñez** promueve y protege estos derechos en Chile."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Aplicar",
+          "enunciado": "Los adultos deciden un cambio de colegio sin preguntar a la niña.",
+          "pasos": [
+            "Tiene derecho a ser escuchada.",
+            "Los adultos deciden, pero considerando su opinión y su **interés superior**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Grupos y pueblos",
+      "subtituloIndice": "Derechos que consideran la diversidad",
+      "textoVoz": "Algunos grupos requieren protección específica.",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Se protege de forma especial a quienes han sufrido desventajas: mujeres, personas mayores, personas con discapacidad, migrantes y **pueblos originarios**."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El **Convenio 169** de la OIT, ratificado por Chile en 2008, reconoce derechos de los pueblos indígenas, como la **consulta** sobre medidas que les afecten, y el respeto a su cultura."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Proteger especialmente a un grupo es darle privilegios?",
+          "respuesta": "No. Busca que pueda ejercer los mismos derechos en igualdad real."
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Vulneraciones",
+      "subtituloIndice": "Reconocer y actuar",
+      "textoVoz": "Hay que saber reconocer cuándo se vulnera un derecho.",
+      "bloques": [
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Situación",
+            "Derecho afectado"
+          ],
+          "filas": [
+            [
+              "Burlas repetidas por el origen",
+              "Igualdad y trato digno"
+            ],
+            [
+              "Un niño trabaja y no va a clases",
+              "Educación"
+            ],
+            [
+              "Se difunden fotos sin permiso",
+              "Vida privada y honra"
+            ],
+            [
+              "No dejan opinar a alguien",
+              "Libertad de expresión"
+            ]
+          ]
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Protegerse y buscar un lugar seguro.",
+            "Contar a un **adulto de confianza**.",
+            "Registrar lo ocurrido.",
+            "Acudir a la institución que corresponda."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Convivencia",
+          "enunciado": "En un chat de curso insultan a un compañero.",
+          "pasos": [
+            "No reenviar ni reír.",
+            "Apoyarlo y avisar a un adulto.",
+            "Respetar derechos también es **no ser cómplice**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Instituciones",
+      "subtituloIndice": "Quién protege",
+      "textoVoz": "Varias instituciones resguardan derechos.",
+      "bloques": [
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Institución",
+            "Rol"
+          ],
+          "filas": [
+            [
+              "Instituto Nacional de Derechos Humanos",
+              "Promueve y observa el respeto de los derechos"
+            ],
+            [
+              "Defensoría de la Niñez",
+              "Derechos de niños, niñas y adolescentes"
+            ],
+            [
+              "Tribunales, incluidos de familia",
+              "Resuelven casos y dictan protección"
+            ],
+            [
+              "Fiscalía",
+              "Investiga delitos y protege víctimas"
+            ],
+            [
+              "Carabineros y PDI",
+              "Reciben denuncias"
+            ],
+            [
+              "SERNAC",
+              "Derechos de consumidores"
+            ]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Ayuda",
+          "parrafos": [
+            "Si estás en peligro, avisa a un adulto de confianza o a Carabineros (133). La línea 1455 orienta en violencia contra la mujer."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Practica",
+      "subtituloIndice": "Ejercicios para aplicar",
+      "textoVoz": "Responde en tu cuaderno antes de mirar las respuestas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejercicios"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Responde con oraciones completas y justifica cuando se pida."
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Explica qué significa que los derechos sean universales e inalienables.",
+            "¿Cuándo y quién proclamó la Declaración Universal?",
+            "Nombra dos principios de la Convención del Niño.",
+            "Un niño no puede ir al colegio porque debe trabajar. ¿Qué derecho se afecta y qué harías?",
+            "¿Qué rol tiene el INDH?"
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Antes de revisar",
+          "parrafos": [
+            "Escribe primero tu respuesta completa. Después compárala y corrige con otro color."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Respuestas",
+      "subtituloIndice": "Revisión y síntesis",
+      "textoVoz": "Compara tus respuestas y repasa la síntesis.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Valen para toda persona y no se pueden quitar ni renunciar.",
+            "La ONU en 1948.",
+            "No discriminación e interés superior; también vida y desarrollo y participación.",
+            "La educación; avisar a un adulto de confianza o a una institución de protección.",
+            "Promover y observar el respeto de los derechos humanos."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Concepto",
+            "Para recordar"
+          ],
+          "filas": [
+            [
+              "Derechos humanos",
+              "Universales e inalienables"
+            ],
+            [
+              "1948",
+              "Declaración Universal"
+            ],
+            [
+              "Niñez",
+              "Convención de 1989"
+            ],
+            [
+              "Protección",
+              "INDH, Defensoría, tribunales"
+            ]
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia. Referencias de alcance: Mineduc, texto escolar de Historia para 6.º (SM). OA 17."
+        }
+      ]
+    }
+  ]
+}

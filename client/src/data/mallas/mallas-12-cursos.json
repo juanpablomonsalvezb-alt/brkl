@@ -1983,120 +1983,133 @@
       "oas": [
         {
           "oaCodigo": "OA 1",
+          "oaId": "his-6b-oa1",
           "semestre": "S1",
           "unidad": "Módulo 1",
           "semanas": "Sem. 1–7",
-          "titulo": "Explicar los múltiples antecedentes de la independencia de las colonias americanas y reconocer que la",
+          "titulo": "Antecedentes de la independencia americana",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 2",
+          "oaId": "his-6b-oa2",
           "semestre": "S1",
           "unidad": "Módulo 1",
           "semanas": "Sem. 1–7",
-          "titulo": "Explicar el desarrollo del proceso de independencia de Chile, considerando actores y bandos que se",
+          "titulo": "El proceso de independencia de Chile",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 3",
+          "oaId": "his-6b-oa3",
           "semestre": "S1",
           "unidad": "Módulo 1",
           "semanas": "Sem. 1–7",
-          "titulo": "Describir algunos hitos y procesos de la organización de la república, incluyendo las dificultades y los",
+          "titulo": "La organización de la república",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 5",
+          "oaId": "his-6b-oa5",
           "semestre": "S1",
           "unidad": "Módulo 1",
           "semanas": "Sem. 1–7",
-          "titulo": "Describir cómo se conformó el territorio de Chile durante el siglo XIX, considerando colonizaciones",
+          "titulo": "El territorio chileno en el siglo XIX",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 7",
+          "oaId": "his-6b-oa7",
           "semestre": "S1",
           "unidad": "Módulo 2",
           "semanas": "Sem. 8–15",
-          "titulo": "Explicar y dar ejemplos de la progresiva democratización de la sociedad durante el siglo XX",
+          "titulo": "La democratización en el siglo XX",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 8",
+          "oaId": "his-6b-oa8",
           "semestre": "S1",
           "unidad": "Módulo 2",
           "semanas": "Sem. 8–15",
-          "titulo": "Comparar diferentes visiones sobre el quiebre de la democracia en Chile, el régimen o dictadura militar",
+          "titulo": "Quiebre, dictadura y recuperación de la democracia",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 9",
+          "oaId": "his-6b-oa9",
           "semestre": "S1",
           "unidad": "Módulo 2",
           "semanas": "Sem. 8–15",
-          "titulo": "Explicar y dar ejemplos de aspectos que se mantienen y aspectos que han cambiado o se han desarrollado",
+          "titulo": "Continuidades y cambios en Chile reciente",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 11",
+          "oaId": "his-6b-oa11",
           "semestre": "S2",
           "unidad": "Módulo 3",
           "semanas": "Sem. 16–21",
-          "titulo": "Caracterizar geográficamente las regiones político- administrativas del país, destacando los rasgos",
+          "titulo": "Las regiones de Chile",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 12",
+          "oaId": "his-6b-oa12",
           "semestre": "S2",
           "unidad": "Módulo 3",
           "semanas": "Sem. 16–21",
-          "titulo": "Comparar diversos ambientes naturales en Chile (desértico, altiplánico, costero, mediterráneo, andino",
+          "titulo": "Los ambientes naturales de Chile",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 15",
+          "oaId": "his-6b-oa15",
           "semestre": "S2",
           "unidad": "Módulo 3",
           "semanas": "Sem. 16–21",
-          "titulo": "Explicar algunos elementos fundamentales de la organización democrática de Chile, incluyendo",
+          "titulo": "La organización democrática de Chile",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 16",
+          "oaId": "his-6b-oa16",
           "semestre": "S2",
           "unidad": "Módulo 4",
           "semanas": "Sem. 22–27",
-          "titulo": "Reconocer que la Constitución Política de Chile establece la organización política del país y garantiza",
+          "titulo": "La Constitución Política de Chile",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 17",
+          "oaId": "his-6b-oa17",
           "semestre": "S2",
           "unidad": "Módulo 4",
           "semanas": "Sem. 22–27",
-          "titulo": "Comprender que todas las personas tienen derechos que deben ser respetados por los pares, la comunidad y",
+          "titulo": "Los derechos de las personas",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 18",
+          "oaId": "his-6b-oa18",
           "semestre": "S2",
           "unidad": "Módulo 4",
           "semanas": "Sem. 22–27",
-          "titulo": "Explicar que los derechos generan deberes y responsabilidades en las personas e instituciones, y lo",
+          "titulo": "Deberes y responsabilidades",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         }
       ]
     },

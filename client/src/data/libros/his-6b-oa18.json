@@ -1,0 +1,392 @@
+{
+  "id": "his-6b-oa18",
+  "oaId": "his-6b-oa18",
+  "curso": "6.º Básico",
+  "asignatura": "Historia, Geografía y Ciencias Sociales",
+  "capituloEtiqueta": "Capítulo 13 · Deberes y responsabilidades",
+  "fuenteMineduc": "Currículum Mineduc, Historia, Geografía y Ciencias Sociales 6.º Básico, OA 18. Referencia: texto del estudiante SM.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Para comenzar",
+      "subtituloIndice": "De qué trata y qué vas a lograr",
+      "textoVoz": "Veremos los deberes que nacen de los derechos.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "13",
+          "etiquetaUnidad": "Historia · OA 18",
+          "titulo": "Deberes y responsabilidades"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Cada derecho trae consigo deberes para las personas y las instituciones."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Los derechos humanos.",
+            "Las instituciones que protegen."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Relacionar derechos con deberes.",
+            "Distinguir deberes del Estado y de las personas.",
+            "Explicar su importancia para el bien común."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un **deber** es una obligación o compromiso que regula la convivencia. Para que un derecho se cumpla, alguien debe actuar o abstenerse."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 13.1 · Actores",
+            "pie": "Todos tienen responsabilidades.",
+            "nodos": [
+              {
+                "titulo": "Estado",
+                "detalle": "Principal garante"
+              },
+              {
+                "titulo": "Instituciones",
+                "detalle": "Escuelas, empresas, organismos"
+              },
+              {
+                "titulo": "Familia",
+                "detalle": "Cuidado y educación"
+              },
+              {
+                "titulo": "Personas",
+                "detalle": "Respeto y colaboración"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "Derechos y deberes son **dos caras** de la convivencia."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Relación",
+      "subtituloIndice": "De un derecho nacen deberes",
+      "textoVoz": "Cada derecho exige acciones.",
+      "bloques": [
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Derecho",
+            "Deber del Estado",
+            "Deber de las personas"
+          ],
+          "filas": [
+            [
+              "Educación",
+              "Ofrecer establecimientos y reglas",
+              "Asistir, estudiar, respetar"
+            ],
+            [
+              "Salud",
+              "Organizar atención y campañas",
+              "Cuidarse y respetar al personal"
+            ],
+            [
+              "Libertad de opinión",
+              "No censurar",
+              "Respetar a otros al opinar"
+            ],
+            [
+              "Vida e integridad",
+              "Dar seguridad y justicia",
+              "No agredir"
+            ],
+            [
+              "Medioambiente sano",
+              "Fiscalizar la contaminación",
+              "Cuidar y no ensuciar"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Completar la relación",
+          "enunciado": "Derecho a la privacidad.",
+          "pasos": [
+            "Estado: protegerla con leyes.",
+            "Personas: no difundir datos ni fotos sin permiso.",
+            "Todo derecho se **sostiene** con deberes."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "El Estado",
+      "subtituloIndice": "Principal responsable",
+      "textoVoz": "El Estado debe respetar, proteger y promover.",
+      "bloques": [
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Obligación",
+            "Significado",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              "Respetar",
+              "No violar derechos",
+              "No detener arbitrariamente"
+            ],
+            [
+              "Proteger",
+              "Impedir que otros los violen",
+              "Perseguir la violencia"
+            ],
+            [
+              "Promover",
+              "Crear condiciones para ejercerlos",
+              "Programas de becas"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La Constitución señala que el Estado debe estar al servicio de las personas y contribuir al **bien común**: condiciones para que todos puedan desarrollarse."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Puede el Estado decir que la protección de derechos es solo asunto de cada persona?",
+          "respuesta": "No. Tiene obligaciones propias, aunque las personas también deban colaborar."
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Personas",
+      "subtituloIndice": "Responsabilidades diarias",
+      "textoVoz": "Hay deberes en distintos ámbitos.",
+      "bloques": [
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Ámbito",
+            "Deberes"
+          ],
+          "filas": [
+            [
+              "Contigo",
+              "Cuidar tu salud, estudiar, pedir ayuda"
+            ],
+            [
+              "Familia",
+              "Colaborar y respetar"
+            ],
+            [
+              "Escuela",
+              "Cumplir acuerdos, no discriminar"
+            ],
+            [
+              "País",
+              "Respetar las leyes, votar cuando corresponda, pagar impuestos"
+            ],
+            [
+              "Planeta",
+              "Ahorrar agua y energía, reciclar"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Algunos deberes son **legales** (su incumplimiento tiene sanciones) y otros **éticos** (nacen de la responsabilidad con los demás)."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Clasificar",
+          "enunciado": "Respetar las señales del tránsito y ceder el asiento.",
+          "pasos": [
+            "Primero: lo exige la ley.",
+            "Segundo: es una norma de respeto.",
+            "Legal y **ético**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Instituciones",
+      "subtituloIndice": "Responsabilidad compartida",
+      "textoVoz": "Organizaciones y empresas también responden.",
+      "bloques": [
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Las **empresas** deben respetar derechos laborales, a consumidores y al ambiente.",
+            "Las **escuelas** deben garantizar un ambiente seguro y sin discriminación.",
+            "Los **medios** deben informar con responsabilidad.",
+            "Las **organizaciones sociales** ayudan y alertan sobre problemas."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Caso",
+          "enunciado": "Una empresa paga menos a mujeres por igual trabajo.",
+          "pasos": [
+            "Se afecta la igualdad.",
+            "La empresa debe corregirlo y las instituciones pueden fiscalizar."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Creer que se pierden los derechos al no cumplir un deber. Los derechos humanos **no se pierden**; el incumplimiento puede traer sanciones según la ley."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Cambio climático",
+      "subtituloIndice": "Un desafío común",
+      "textoVoz": "El clima muestra la unión entre derechos y deberes.",
+      "bloques": [
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Actor",
+            "Responsabilidad"
+          ],
+          "filas": [
+            [
+              "Estado",
+              "Leyes, planes y prevención de desastres"
+            ],
+            [
+              "Empresas",
+              "Reducir emisiones y residuos"
+            ],
+            [
+              "Comunidad",
+              "Organizarse y vigilar"
+            ],
+            [
+              "Cada persona",
+              "Consumir con cuidado"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Chile aprobó en **2022** una Ley Marco de Cambio Climático. La sequía y los incendios afectan derechos como la salud, la vivienda y el acceso al agua."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Fundamentar una opinión"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Plantea tu postura.",
+            "Da razones y datos.",
+            "Considera otras miradas.",
+            "Propón una acción concreta."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Practica",
+      "subtituloIndice": "Ejercicios para aplicar",
+      "textoVoz": "Responde en tu cuaderno antes de mirar las respuestas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejercicios"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Responde con oraciones completas y justifica cuando se pida."
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "¿Por qué un derecho genera deberes? Da un ejemplo.",
+            "Distingue respetar y promover un derecho en el caso del Estado.",
+            "Clasifica como legal o ético: pagar impuestos y consolar a un amigo.",
+            "Un compañero rompe una norma. ¿Pierde sus derechos? Explica.",
+            "Propón una acción ante la escasez de agua y señala qué derecho cuida."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Antes de revisar",
+          "parrafos": [
+            "Escribe primero tu respuesta completa. Después compárala y corrige con otro color."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Respuestas",
+      "subtituloIndice": "Revisión y síntesis",
+      "textoVoz": "Compara tus respuestas y repasa la síntesis.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Porque para ejercerlo otros deben respetarlo o actuar; por ejemplo, la educación requiere escuelas y asistencia.",
+            "Respetar es no violarlo; promover es crear condiciones para ejercerlo.",
+            "Legal y ético.",
+            "No; puede recibir una sanción justa, pero conserva su dignidad y derechos.",
+            "Por ejemplo, reparar fugas en la escuela; cuida el acceso al agua y la salud."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Concepto",
+            "Para recordar"
+          ],
+          "filas": [
+            [
+              "Deber",
+              "Obligación que permite convivir"
+            ],
+            [
+              "Estado",
+              "Respetar, proteger, promover"
+            ],
+            [
+              "Personas",
+              "Deberes legales y éticos"
+            ],
+            [
+              "Bien común",
+              "Condiciones para el desarrollo de todos"
+            ]
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia. Referencias de alcance: Mineduc, texto escolar de Historia para 6.º (SM). OA 18."
+        }
+      ]
+    }
+  ]
+}
