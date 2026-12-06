@@ -1,0 +1,600 @@
+{
+  "id": "ing-5b-oa15",
+  "oaId": "ing-5b-oa15",
+  "curso": "5.º Básico",
+  "asignatura": "Inglés",
+  "capituloEtiqueta": "Chapter 8 · Reading and Writing Review",
+  "fuenteMineduc": "Currículum Mineduc, Inglés 5.º Básico, OA 15. Referencia: Guía Digital del Docente Inglés 5.º Básico, Mineduc.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Read and write",
+      "subtituloIndice": "De qué trata y qué necesitas",
+      "textoVoz": "En esta guía vas a practicar cómo leer textos en inglés y cómo escribir respuestas claras.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "08",
+          "etiquetaUnidad": "Unit 4 · Review · OA 15",
+          "titulo": "Reading and Writing Review"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "No necesitas conocer todas las palabras para entender un texto. Necesitas un buen método."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Hablar de comida y gustos.",
+            "Describir lugares, rutinas y clima.",
+            "Usar el presente simple."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Aplicar estrategias de lectura.",
+            "Encontrar ideas y detalles.",
+            "Escribir un texto breve y revisarlo."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "The reading method"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 8.1 · Cuatro pasos",
+            "pie": "En ese orden.",
+            "pasos": [
+              {
+                "etiqueta": "Mirar",
+                "expresion": "título e imagen",
+                "detalle": "predecir"
+              },
+              {
+                "etiqueta": "Ojear",
+                "expresion": "lectura rápida",
+                "detalle": "tema"
+              },
+              {
+                "etiqueta": "Preguntas",
+                "expresion": "leerlas",
+                "detalle": "qué buscar"
+              },
+              {
+                "etiqueta": "Releer",
+                "expresion": "con detalle",
+                "detalle": "evidencia"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "Cada respuesta debe poder **señalarse en el texto** con el dedo."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Clues",
+      "subtituloIndice": "Pistas para entender",
+      "textoVoz": "Usa cognados y contexto para descubrir significados.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cognates"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los **cognados** se parecen en inglés y en español: *family*, *animal*, *music*, *hospital*, *different*."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "False friend",
+            "Significa",
+            "No significa"
+          ],
+          "filas": [
+            [
+              "library",
+              "biblioteca",
+              "librería"
+            ],
+            [
+              "exit",
+              "salida",
+              "éxito"
+            ],
+            [
+              "carpet",
+              "alfombra",
+              "carpeta"
+            ],
+            [
+              "large",
+              "grande",
+              "largo"
+            ]
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Guessing from context"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Example 1 · Deducir",
+          "enunciado": "*I'm so thirsty. Can I have some water?* ¿Qué es *thirsty*?",
+          "pasos": [
+            "La persona pide agua.",
+            "La palabra explica por qué la pide.",
+            "**Tener sed.**"
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Reference words"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "**He, she, it, they** reemplazan algo que ya se nombró. Para entenderlos, mira la oración anterior."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Example 2 · ¿A quién se refiere?",
+          "enunciado": "*My aunts live in Chiloé. They sell fish.* ¿Quiénes son *they*?",
+          "pasos": [
+            "*They* es plural.",
+            "Antes aparece *my aunts*.",
+            "**Las tías.**"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Questions",
+      "subtituloIndice": "Entender qué se pregunta",
+      "textoVoz": "La palabra inicial de la pregunta indica qué dato buscar.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Question words"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Word",
+            "Pregunta por",
+            "Respuesta típica"
+          ],
+          "filas": [
+            [
+              "What",
+              "qué cosa",
+              "a sandwich"
+            ],
+            [
+              "Who",
+              "quién",
+              "my teacher"
+            ],
+            [
+              "Where",
+              "dónde",
+              "at the park"
+            ],
+            [
+              "When",
+              "cuándo",
+              "on Sunday"
+            ],
+            [
+              "Why",
+              "por qué",
+              "because it's fun"
+            ],
+            [
+              "How many",
+              "cuántos",
+              "three"
+            ],
+            [
+              "How old",
+              "qué edad",
+              "eleven"
+            ]
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "True, false"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En una afirmación **true or false**, una sola palabra equivocada la vuelve falsa. Fíjate en *always*, *never*, *only* y en las negaciones."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Example 3 · Negación escondida",
+          "enunciado": "*Lucas never walks to school.* Afirmación: *Lucas goes on foot.*",
+          "pasos": [
+            "*never walks* significa que no camina.",
+            "**False.**"
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Responder con lo que tú sabes o prefieres, en vez de lo que **dice el texto**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Text one",
+      "subtituloIndice": "Un correo",
+      "textoVoz": "Lee el correo y revisa las respuestas resueltas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "An email from a new friend"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "*Hi Amanda! My name is Kenji and I'm eleven. I live in a flat near the sea with my parents and my little sister. On weekdays I get up at half past six. I go to school by train. After class I play the drums, but on Wednesdays I help my grandma in her garden. What do you do after school? Write soon! Kenji*"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Example 4 · Idea principal",
+          "enunciado": "¿Para qué escribe Kenji?",
+          "pasos": [
+            "Se presenta y cuenta su rutina.",
+            "Termina con una pregunta.",
+            "**Para presentarse y conocer a Amanda.**"
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Example 5 · Detalle",
+          "enunciado": "*How does Kenji go to school?*",
+          "pasos": [
+            "*How* pregunta la forma.",
+            "Se busca *go to school*.",
+            "**By train.**"
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Example 6 · Excepción",
+          "enunciado": "*Does he play the drums on Wednesdays?*",
+          "pasos": [
+            "La palabra *but* marca un cambio.",
+            "Los miércoles ayuda a su abuela.",
+            "**No, he doesn't.**"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Text two",
+      "subtituloIndice": "Un aviso",
+      "textoVoz": "Los avisos entregan datos breves. Búscalos uno por uno.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "A poster"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "*GREEN SATURDAY. Come to Central Park on 14 October. Plant a tree, ride your bike and try fresh fruit juice. Starts at 10 a.m. and finishes at 1 p.m. Free for children. Adults pay 1,000 pesos. Bring a cap and a bottle of water.*"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Question",
+            "Evidence",
+            "Answer"
+          ],
+          "filas": [
+            [
+              "Where is it?",
+              "Central Park",
+              "At Central Park."
+            ],
+            [
+              "How long is it?",
+              "10 a.m. to 1 p.m.",
+              "Three hours."
+            ],
+            [
+              "Who pays?",
+              "Adults pay",
+              "Adults."
+            ],
+            [
+              "What should you bring?",
+              "Bring a cap...",
+              "A cap and water."
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Example 7 · Calcular",
+          "enunciado": "Dos adultos van con un niño. ¿Cuánto pagan?",
+          "pasos": [
+            "El niño entra gratis.",
+            "2 · 1.000 = 2.000.",
+            "**2.000 pesos.**"
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "En un aviso",
+          "parrafos": [
+            "Busca siempre **qué, dónde, cuándo, cuánto cuesta** y qué llevar."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Writing",
+      "subtituloIndice": "Planificar y escribir",
+      "textoVoz": "Antes de escribir, ordena tus ideas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Sentence order"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La oración básica es **sujeto + verbo + complemento**: *My sister reads comics.* El adjetivo va antes del sustantivo: *a red bike*."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Plan",
+            "Sentence starter"
+          ],
+          "filas": [
+            [
+              "Greeting",
+              "Hi ... !"
+            ],
+            [
+              "Yourself",
+              "My name is ... and I'm ..."
+            ],
+            [
+              "Routine",
+              "In the morning I ..."
+            ],
+            [
+              "Likes",
+              "I like ... but I don't like ..."
+            ],
+            [
+              "Question",
+              "What about you?"
+            ],
+            [
+              "Goodbye",
+              "Write soon!"
+            ]
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Linking words"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "**First, then, after that, finally** ordenan acciones. **And, but, because** conectan ideas."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Example 8 · Unir",
+          "enunciado": "Une: *I like winter. I can drink hot soup.*",
+          "pasos": [
+            "La segunda explica la razón.",
+            "**I like winter because I can drink hot soup.**"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Checking",
+      "subtituloIndice": "Revisar antes de entregar",
+      "textoVoz": "Revisa tu texto con una lista.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Checklist"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "¿Cada oración empieza con mayúscula y termina con punto o signo?",
+            "¿*I*, los días, los meses y los nombres van con mayúscula?",
+            "¿Puse **s** al verbo con *he*, *she* o *it*?",
+            "¿Usé **a**, **an**, **some** o **any** correctamente?",
+            "¿El adjetivo está antes del sustantivo?"
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Example 9 · Corregir",
+          "enunciado": "Corrige: *my brother play football on sunday*",
+          "pasos": [
+            "Mayúscula inicial y en el día.",
+            "Tercera persona: *plays*.",
+            "Punto final.",
+            "**My brother plays football on Sunday.**"
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Example 10 · Orden",
+          "enunciado": "Corrige: *I have a dog black.*",
+          "pasos": [
+            "El adjetivo va antes.",
+            "**I have a black dog.**"
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué conviene leer las preguntas antes de la segunda lectura?",
+          "respuesta": "Porque así sabes qué dato buscar y no gastas tiempo traduciendo todo."
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Practice",
+      "subtituloIndice": "Ejercicios",
+      "textoVoz": "Resuelve en tu cuaderno.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Exercise 1 · Read"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "*Florencia has a pet rabbit called Nube. Nube is white and very small. It eats carrots and lettuce every morning. Florencia cleans its house on Saturdays. At night Nube sleeps in a box next to her desk.*"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "What animal is Nube?",
+            "What does it eat?",
+            "True or false: Florencia cleans its house every day.",
+            "Who does *its* refer to?"
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Exercise 2 · Choose the question word"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "______ is your teacher? Mrs. Rojas.",
+            "______ do you live? In Talca.",
+            "______ are you happy? Because it's Friday."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Exercise 3 · Correct the sentences"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "she like apples.",
+            "I have a car blue.",
+            "We go to the beach in january."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Exercise 4 · Write"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Escribe un correo de cinco oraciones a un nuevo amigo. Incluye tu nombre, una rutina, un gusto, algo que no te gusta y una pregunta."
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Answers",
+      "subtituloIndice": "Respuestas y síntesis",
+      "textoVoz": "Revisa tus respuestas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Answer key"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Exercise",
+            "Answers"
+          ],
+          "filas": [
+            [
+              "1",
+              "A rabbit. / Carrots and lettuce. / False. / Nube, the rabbit."
+            ],
+            [
+              "2",
+              "Who; Where; Why"
+            ],
+            [
+              "3",
+              "She likes apples. / I have a blue car. / We go to the beach in January."
+            ],
+            [
+              "4",
+              "Respuesta abierta: revisa con la lista de la página 7."
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "**Modelo para el ejercicio 4:** *Hi Tom! My name is Isidora. I walk my dog after school. I love pancakes, but I don't like mushrooms. What is your favourite sport?*"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 8.2 · Síntesis",
+            "pie": "Para leer y escribir mejor.",
+            "nodos": [
+              {
+                "titulo": "Predict",
+                "detalle": "título e imagen"
+              },
+              {
+                "titulo": "Search",
+                "detalle": "pregunta y evidencia"
+              },
+              {
+                "titulo": "Write",
+                "detalle": "plan y conectores"
+              },
+              {
+                "titulo": "Check",
+                "detalle": "mayúsculas y verbos"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Antes de terminar",
+          "parrafos": [
+            "Vuelve a cada texto y subraya la frase que prueba cada respuesta."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia para el OA 15. Referencia de nivel: Guía Digital del Docente Inglés 5.º Básico, Mineduc. Textos, diálogos y ejercicios originales."
+        }
+      ]
+    }
+  ]
+}
