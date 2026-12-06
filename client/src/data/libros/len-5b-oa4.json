@@ -8,170 +8,468 @@
   "paginas": [
     {
       "numero": 1,
-      "tituloCorto": "Lenguaje literal y lenguaje figurado",
-      "subtituloIndice": "Cómo interpretar expresiones con sentido profundo en cuentos y novelas",
-      "textoVoz": "Capítulo tres de Lenguaje y Comunicación. Análisis profundo de narraciones y lenguaje figurado. Muchas veces los relatos dicen una cosa con palabras que significan algo más profundo: cuando un personaje siente un nudo en la garganta o el tiempo vuela, no ocurre de manera física, sino figurada. En este capítulo aprenderás a interpretar esas expresiones y a fundamentar opiniones sobre los personajes.",
+      "tituloCorto": "Analizar una narración",
+      "subtituloIndice": "De qué trata y qué necesitas",
+      "textoVoz": "En esta guía vas a ir más allá de entender la historia: la vas a analizar y a opinar con fundamentos.",
       "bloques": [
         {
           "tipo": "apertura",
-          "numeroCapitulo": "03",
-          "etiquetaUnidad": "Unidad 1 · La unión hace la fuerza · OA 4",
-          "titulo": "Análisis profundo de narraciones y lenguaje figurado"
+          "numeroCapitulo": "2",
+          "etiquetaUnidad": "Lenguaje · OA 4",
+          "titulo": "Analizar narraciones"
         },
         {
           "tipo": "bajada",
-          "texto": "Profundizar en una narración implica ir más allá de lo literal: interpretar el lenguaje figurado, identificar costumbres del ambiente y explicar las consecuencias de cada decisión."
+          "texto": "Analizar es preguntarse por qué el autor eligió esas palabras, ese lugar y esas acciones, y qué nos quiere hacer pensar."
         },
         {
-          "tipo": "subtitulo",
-          "texto": "Más allá de las palabras al pie de la letra"
-        },
-        {
-          "tipo": "parrafo",
-          "texto": "Cuando leemos un cuento o una novela, encontramos dos usos del lenguaje. El **lenguaje literal** expresa las ideas de forma exacta y directa, tal como aparecen en el diccionario (por ejemplo: «La mochila pesaba cinco kilos»). El **lenguaje figurado**, en cambio, usa imágenes, comparaciones o exageraciones para expresar emociones o sensaciones con mayor fuerza (por ejemplo: «Llevaba el mundo entero sobre sus hombros»)."
-        },
-        {
-          "tipo": "tabla",
-          "columnas": ["Expresión figurada", "Sentido literal (no real)", "Sentido figurado (real en el texto)"],
-          "filas": [
-            ["«Tenía un nudo en la garganta»", "Una cuerda atada en el cuello", "Sentía angustia, tristeza o ganas de llorar"],
-            ["«El tiempo voló aquella tarde»", "El reloj tenía alas y volaba", "La tarde pasó muy rápido porque era entretenida"],
-            ["«Es un corazón de piedra»", "Un órgano hecho de roca", "Es una persona fría, dura o insensible"],
-            ["«Se le cayó el alma a los pies»", "El alma bajó físicamente al suelo", "Sintió una decepción o susto muy grande"]
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Reconocer personajes, ambiente y conflicto.",
+            "Distinguir información explícita e implícita.",
+            "Dar tu opinión sobre un hecho."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Interpretar lenguaje figurado.",
+            "Explicar costumbres, ambiente y motivaciones.",
+            "Opinar con argumentos sacados del texto."
           ]
         },
         {
+          "tipo": "parrafo",
+          "texto": "El análisis de una narración se apoya en cuatro preguntas: **¿qué quiere decir esta expresión?, ¿cómo es el mundo de la historia?, ¿por qué actúan así los personajes? y ¿qué opino yo y por qué?**"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 2.1 · Cuatro miradas del análisis",
+            "pie": "Cada mirada requiere evidencia del texto.",
+            "nodos": [
+              {
+                "titulo": "Lenguaje",
+                "detalle": "Sentido literal o figurado"
+              },
+              {
+                "titulo": "Ambiente y costumbres",
+                "detalle": "Cómo viven los personajes"
+              },
+              {
+                "titulo": "Motivaciones",
+                "detalle": "Por qué actúan así"
+              },
+              {
+                "titulo": "Opinión",
+                "detalle": "Qué pienso y con qué razones"
+              }
+            ]
+          }
+        },
+        {
           "tipo": "recuadro",
-          "titulo": "Idea clave del capítulo",
+          "titulo": "Idea central",
           "parrafos": [
-            "Para interpretar una expresión en **lenguaje figurado**, lee siempre la oración completa y el **contexto emocional** de la escena: el contexto revela qué emoción o situación real quiere transmitir el autor."
+            "Una opinión sólida **siempre** lleva una razón tomada del texto."
           ]
         }
       ]
     },
     {
       "numero": 2,
-      "tituloCorto": "Ambiente, costumbres y motivaciones de los personajes",
-      "subtituloIndice": "Cómo el lugar y la época explican la forma de actuar en un relato",
-      "textoVoz": "Los personajes no actúan en el vacío: sus decisiones dependen de dónde viven, de sus costumbres y de lo que sienten. Leer las pistas del ambiente te ayuda a comprender por qué toman ciertas decisiones.",
+      "tituloCorto": "Lenguaje figurado",
+      "subtituloIndice": "Cuando las palabras dicen más",
+      "textoVoz": "El lenguaje literal dice las cosas como son. El figurado usa imágenes para expresar sensaciones.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Leer las costumbres y el ambiente narrativo"
+          "texto": "Literal y figurado"
         },
         {
           "tipo": "parrafo",
-          "texto": "En toda narración existen tres dimensiones del ambiente: el **ambiente físico** (el lugar geográfico, el clima, la casa o el pueblo), el **ambiente psicológico** (la atmósfera emocional de tensión, alegría o misterio) y el **ambiente social y cultural** (las costumbres, oficios, comidas, creencias y normas de la época)."
+          "texto": "Una expresión es **literal** cuando significa exactamente lo que dice. Es **figurada** cuando se usa en otro sentido para crear una imagen o una emoción."
         },
         {
-          "tipo": "parrafo",
-          "texto": "Fijarte en las costumbres del relato evita errores de interpretación. Por ejemplo, si un cuento transcurre en un pueblo pesquero del siglo XIX, es natural que la comunidad se reúna en la caleta al amanecer y dependa del clima para alimentarse. Esas pistas explican las **motivaciones** (razones internas) que impulsan a cada personaje."
+          "tipo": "tabla",
+          "columnas": [
+            "Expresión",
+            "Sentido figurado"
+          ],
+          "filas": [
+            [
+              "Tenía el corazón en un puño",
+              "Sentía mucho miedo o angustia"
+            ],
+            [
+              "Sus palabras eran un bálsamo",
+              "Le dieron consuelo"
+            ],
+            [
+              "Quedó hecho una furia",
+              "Se enojó muchísimo"
+            ],
+            [
+              "Le llovieron críticas",
+              "Recibió muchas críticas"
+            ]
+          ]
         },
         {
-          "tipo": "pausa_reflexiva",
-          "pregunta": "Si en un cuento un personaje rechaza un regalo costoso diciendo «en mi casa el pan se gana con las manos», ¿qué costumbre o valor cultural refleja su frase?",
-          "respuesta": "Refleja el valor del esfuerzo propio y la dignidad del trabajo: para su familia y su comunidad, es más importante ganarse las cosas con trabajo honesto que recibir lujos sin esfuerzo."
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Interpretar",
+          "enunciado": "*El pueblo dormía bajo un manto de niebla.* ¿Qué significa manto?",
+          "pasos": [
+            "Un manto es una tela que cubre.",
+            "La niebla cubre el pueblo como esa tela.",
+            "Significa que **la niebla lo cubría por completo**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Tomar todo al pie de la letra. Si la frase no tiene sentido literal (un corazón no cabe en un puño), busca el figurado."
+          ]
         }
       ]
     },
     {
       "numero": 3,
-      "tituloCorto": "Consecuencias de los actos y opinión fundada",
-      "subtituloIndice": "Cómo construir una respuesta completa con postura y evidencia del texto",
-      "textoVoz": "En el Examen Libre es muy frecuente que te pidan opinar sobre la actitud de un personaje. Una opinión bien evaluada nunca dice solo 'estoy de acuerdo' o 'me cayó mal': siempre se respalda con evidencia del texto.",
+      "tituloCorto": "Comparación y personificación",
+      "subtituloIndice": "Dos recursos frecuentes",
+      "textoVoz": "Dos formas muy usadas de lenguaje figurado son comparar y dar vida a lo que no la tiene.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "La fórmula de los tres pasos para opinar con fundamento"
-        },
-        {
-          "tipo": "parrafo",
-          "texto": "Cada decisión que toma un personaje genera una **consecuencia** que hace avanzar el conflicto del relato. Analizar esa cadena de causa y efecto te permite evaluar si una acción fue justa, valiente, egoísta o imprudente."
+          "texto": "Dos recursos"
         },
         {
           "tipo": "tabla",
-          "columnas": ["Paso de la respuesta", "Qué debes escribir", "Ejemplo breve"],
+          "columnas": [
+            "Recurso",
+            "Qué hace",
+            "Ejemplo original"
+          ],
           "filas": [
-            ["1. Postura clara", "Indica si estás de acuerdo o no, o cómo evalúas la actitud", "Considero que la decisión de Mateo fue irresponsable..."],
-            ["2. Razón o consecuencia", "Explica qué provocó esa acción en otros personajes", "...porque puso en riesgo a todo su grupo al ocultar el problema..."],
-            ["3. Evidencia del texto", "Cita o menciona un hecho concreto ocurrido en el relato", "...como se ve cuando apagó la linterna y nadie supo volver al sendero."]
+            [
+              "Comparación",
+              "Une dos cosas con *como* o *parece*",
+              "Su risa sonaba como campanillas"
+            ],
+            [
+              "Personificación",
+              "Da rasgos humanos a algo que no es persona",
+              "El viento susurraba secretos"
+            ],
+            [
+              "Metáfora",
+              "Dice que algo es otra cosa",
+              "La noche era un pozo"
+            ]
           ]
         },
         {
-          "tipo": "alerta",
-          "titulo": "Error frecuente en el Examen Libre",
-          "parrafos": [
-            "Nunca respondas una pregunta de opinión usando solo gustos personales («no me gustó porque sí»). En Lenguaje, toda opinión se evalúa por su **fundamento**: debes demostrar que leíste el texto apoyándote en un diálogo, acción o consecuencia concreta."
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Reconocer el recurso",
+          "enunciado": "*La luna nos miraba con curiosidad.* ¿Qué recurso es?",
+          "pasos": [
+            "La luna no tiene ojos ni curiosidad.",
+            "Se le atribuyen rasgos humanos.",
+            "**Personificación**."
           ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Reconocer la comparación",
+          "enunciado": "*Corría como un rayo.* ¿Qué se compara y qué transmite?",
+          "pasos": [
+            "Se compara la persona con un rayo.",
+            "Aparece la palabra *como*.",
+            "Transmite **gran velocidad**."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Cuál es la diferencia entre comparación y metáfora?",
+          "respuesta": "La comparación usa un nexo (como, parece); la metáfora afirma directamente que una cosa es la otra."
         }
       ]
     },
     {
       "numero": 4,
-      "tituloCorto": "Ejemplos resueltos graduados",
-      "subtituloIndice": "Interpretación de lenguaje figurado, costumbres y opinión fundada",
-      "textoVoz": "Ahora aplicaremos lo aprendido en tres ejercicios graduados de comprensión lectora, desde lenguaje figurado hasta una pregunta abierta estilo Examen Libre.",
+      "tituloCorto": "Ambiente y costumbres",
+      "subtituloIndice": "El mundo en que viven los personajes",
+      "textoVoz": "Las costumbres revelan cómo vive una comunidad y por qué los personajes se comportan de cierta manera.",
       "bloques": [
         {
-          "tipo": "ejemplo",
-          "kicker": "Ejemplo 1 · Interpretar lenguaje figurado en contexto (nivel básico)",
-          "enunciado": "Lee el fragmento: «Al escuchar su nombre en la premiación, Sofía sintió que las piernas se le volvían de gelatina, pero respiró hondo y subió al escenario». ¿Qué significa que sus piernas «se le volvían de gelatina»?",
-          "pasos": [
-            "Descartamos el sentido literal: sus piernas no se transformaron físicamente en postre.",
-            "Observamos el contexto: acaba de escuchar su nombre para subir a un escenario frente al público.",
-            "Interpretamos el sentido figurado: **sentía muchos nervios o emoción intensa**, tanto que casi le temblaban las piernas."
+          "tipo": "subtitulo",
+          "texto": "Pistas del mundo de la historia"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El **ambiente** incluye el lugar, la época y las **costumbres**: fiestas, comidas, oficios, formas de saludar o de trabajar. Observa verbos, objetos y vocabulario para descubrirlas."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Pista del texto",
+            "Lo que se deduce"
+          ],
+          "filas": [
+            [
+              "Los vecinos se reunían a la minga para levantar la casa",
+              "Comunidad que trabaja en conjunto"
+            ],
+            [
+              "La familia rezaba antes de comer",
+              "Costumbre religiosa en la mesa"
+            ],
+            [
+              "Viajaban a caballo por falta de camino",
+              "Zona rural y aislada"
+            ]
           ]
         },
         {
           "tipo": "ejemplo",
-          "kicker": "Ejemplo 2 · Relacionar decisión y consecuencia (nivel intermedio)",
-          "enunciado": "En un relato, un aprendiz olvida cerrar la compuerta del canal de riego por quedarse mirando una carrera de caballos. Al día siguiente, el huerto de su vecino amanece inundado. ¿Cuál es la relación entre su decisión y el conflicto?",
+          "kicker": "Ejemplo 4 · Explicar una costumbre",
+          "enunciado": "Cada domingo la abuela amasaba pan para todo el vecindario. ¿Qué costumbre muestra?",
           "pasos": [
-            "Identificamos la acción inicial (causa): distraerse y dejar abierta la compuerta del canal.",
-            "Identificamos la consecuencia directa: la inundación del huerto del vecino y la pérdida de la cosecha.",
-            "Concluimos: un descuido individual generó un problema comunitario que el aprendiz deberá reparar."
+            "Hay un gesto repetido y compartido.",
+            "Pan para todos, no solo para la familia.",
+            "Muestra la costumbre de **compartir con la comunidad**."
           ]
         },
         {
-          "tipo": "ejemplo",
-          "kicker": "Ejemplo 3 · Fundamentar una opinión con evidencia (estilo Examen Libre MINEDUC)",
-          "enunciado": "En un cuento, un joven guarda en secreto un mapa que podía salvar a su aldea porque teme equivocarse. ¿Qué consecuencia tuvo su silencio y cómo evaluarías su decisión?",
-          "pasos": [
-            "Identificamos la consecuencia directa: la aldea perdió tiempo valioso antes de encontrar agua.",
-            "Formulamos una postura clara: aunque su miedo es comprensible, **no fue una buena decisión** porque ocultó información vital para toda su comunidad.",
-            "Respaldamos con evidencia del texto: si hubiera compartido el mapa desde el inicio, los vecinos habrían revisado juntos la ruta y evitado el peligro."
-          ]
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Puede cambiar el sentido de un cuento si se traslada de campo a ciudad?",
+          "respuesta": "Sí, porque cambian los problemas, los oficios y las relaciones entre personajes."
         }
       ]
     },
     {
       "numero": 5,
-      "tituloCorto": "Síntesis final del capítulo",
-      "subtituloIndice": "Checklist de lectura profunda para el Examen Libre",
-      "textoVoz": "Para cerrar el capítulo tres, verifica estas cinco estrategias de lectura profunda.",
+      "tituloCorto": "Motivaciones",
+      "subtituloIndice": "Por qué actúan como actúan",
+      "textoVoz": "Entender la motivación de un personaje permite explicar sus decisiones, incluso las que no compartimos.",
       "bloques": [
         {
-          "tipo": "pausa_reflexiva",
-          "pregunta": "Cuando te encuentras con una expresión extraña en un cuento y no sabes si es literal o figurada, ¿qué pregunta debes hacerte?",
-          "respuesta": "Pregúntate: «¿Esto puede ocurrir físicamente en el mundo del relato o el autor está usando una imagen para expresar una emoción o exageración?»."
+          "tipo": "subtitulo",
+          "texto": "Lo que impulsa a un personaje"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La **motivación** es la razón o deseo que mueve a un personaje: ayudar a un amigo, ganar un premio, evitar un castigo. A veces se dice en el texto y otras se deduce de sus acciones."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 2.2 · De la acción a la motivación",
+            "pie": "Parte del hecho y busca la razón.",
+            "pasos": [
+              {
+                "etiqueta": "Acción",
+                "expresion": "Camila madruga a entrenar",
+                "detalle": "qué hace"
+              },
+              {
+                "etiqueta": "Pregunta",
+                "expresion": "¿Para qué?",
+                "detalle": "por qué lo hace"
+              },
+              {
+                "etiqueta": "Motivación",
+                "expresion": "Quiere clasificar al campeonato",
+                "detalle": "razón apoyada en el texto"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Explicar una decisión",
+          "enunciado": "Joaquín guardó el último pan para su vecino enfermo. ¿Qué lo motivó?",
+          "pasos": [
+            "Renunció a algo suyo.",
+            "El beneficiario está enfermo.",
+            "Lo motiva **la solidaridad**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Juzgar al personaje sin entender su motivo. Primero explica por qué actúa así y después opina."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Consecuencias y opinión",
+      "subtituloIndice": "Qué provocan los actos y qué pienso",
+      "textoVoz": "Los actos de los personajes tienen consecuencias, y sobre ellos puedes formar una opinión fundamentada.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Consecuencias"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Una **consecuencia** es lo que resulta de un acto. Hay consecuencias para el propio personaje, para otros y para la comunidad."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Acto",
+            "Consecuencia"
+          ],
+          "filas": [
+            [
+              "Mentir para evitar un reto",
+              "Pierde la confianza de su amigo"
+            ],
+            [
+              "Pedir ayuda a tiempo",
+              "Resuelve el problema sin riesgo"
+            ],
+            [
+              "Dejar la basura en el río",
+              "El agua se contamina para todos"
+            ]
+          ]
         },
         {
           "tipo": "subtitulo",
-          "texto": "Ideas esenciales para el Examen Libre"
+          "texto": "Opinión fundada"
         },
         {
-          "tipo": "lista_numerada",
-          "items": [
-            "Distingue siempre entre **sentido literal** (al pie de la letra) y **sentido figurado** (simbólico o expresivo).",
-            "Usa el contexto de la escena para descifrar cualquier expresión figurada desconocida.",
-            "Observa las costumbres del ambiente (comidas, oficios, celebraciones) para comprender mejor a los personajes.",
-            "Conecta siempre cada decisión de un personaje con su **consecuencia** en la trama.",
-            "Toda opinión en una prueba debe tener **postura clara + razón + evidencia del texto**."
+          "tipo": "parrafo",
+          "texto": "Una opinión fundada tiene tres partes: **tu postura**, **la razón** y **la evidencia del texto**. Por ejemplo: *Pienso que Joaquín actuó bien porque cedió algo suyo, y el texto dice que su vecino estaba enfermo.*"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Opinión con evidencia",
+          "enunciado": "¿Fue justo que Lucía confesara que rompió el vidrio?",
+          "pasos": [
+            "Postura: sí fue justo.",
+            "Razón: asumió su responsabilidad.",
+            "Evidencia: el texto dice que nadie la había visto."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Ejemplos graduados",
+      "subtituloIndice": "De lo literal a lo analítico",
+      "textoVoz": "Resuelve en orden: cada ejemplo exige un poco más de análisis.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Texto: La balsa de Eliana"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "*Eliana vivía en una isla donde el único camino era el mar. Cada mañana cruzaba en balsa a la escuela, aunque el agua brillaba como un espejo traicionero. Una tarde de tormenta, sus compañeros temieron cruzar. Eliana, con las manos firmes, los llevó uno a uno a casa. Al día siguiente, la isla entera le trajo pan y flores.*"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Nivel 1 · Explícita",
+          "enunciado": "¿Cómo se trasladaba Eliana?",
+          "pasos": [
+            "Busca el medio de transporte.",
+            "Dice que cruzaba en balsa.",
+            "**En balsa**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Nivel 2 · Lenguaje figurado",
+          "enunciado": "¿Qué quiere decir *espejo traicionero*?",
+          "pasos": [
+            "El agua parece tranquila como un espejo.",
+            "Pero puede ser peligrosa.",
+            "Que **el mar se ve calmo, aunque es peligroso**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Nivel 3 · Costumbres y motivación",
+          "enunciado": "¿Qué costumbre y qué motivación hay en el final?",
+          "pasos": [
+            "Costumbre: agradecer con regalos.",
+            "Motivación de Eliana: proteger a sus compañeros.",
+            "La comunidad **retribuye una acción solidaria**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Nivel 4 · Opinión fundada",
+          "enunciado": "¿Fue valiente Eliana?",
+          "pasos": [
+            "Postura: sí.",
+            "Razón: cruzó con tormenta.",
+            "Evidencia: sus compañeros temían cruzar y ella los llevó uno a uno."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Práctica con respuestas",
+      "subtituloIndice": "Aplica todo en un texto nuevo",
+      "textoVoz": "Lee, responde y compara con las respuestas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Texto: El silbato del abuelo"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "*Cada tarde, el abuelo Segundo silbaba una melodía desde el patio y las gallinas acudían como si las llamara una campana. Dicen en el pueblo que en tiempos difíciles ese silbido les alegraba el alma. Un día enfermó, y los vecinos, por turnos, silbaron su canción bajo su ventana.*"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Pregunta",
+            "Respuesta"
+          ],
+          "filas": [
+            [
+              "1. ¿Qué recurso aparece en *acudían como si las llamara una campana*?",
+              "Comparación."
+            ],
+            [
+              "2. ¿Qué significa *alegraba el alma*?",
+              "Le daba felicidad profunda; es sentido figurado."
+            ],
+            [
+              "3. ¿Qué costumbre se muestra al final?",
+              "Acompañar al enfermo con gestos de cariño."
+            ],
+            [
+              "4. ¿Por qué silbaron los vecinos?",
+              "Para devolverle el cariño que él daba con su silbido."
+            ],
+            [
+              "5. Da una opinión fundada sobre los vecinos.",
+              "Actuaron con gratitud: el texto dice que repitieron su canción bajo su ventana."
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Para recordar",
+          "parrafos": [
+            "Interpretar, explicar y opinar: cada afirmación tuya necesita una pista del texto."
           ]
         },
         {
           "tipo": "fuente",
-          "texto": "Fuente curricular: Ministerio de Educación de Chile (2026). Lenguaje y Comunicación 5.º Básico, Guía Digital del Docente Tomo 1. Objetivo de Aprendizaje OA 4."
+          "texto": "Elaboración propia para el OA 4. Referencias de alcance: Mineduc, Lenguaje y Comunicación 5.º Básico, Unidad 1; Santillana, Casa del Saber Lenguaje 5.º."
         }
       ]
     }

@@ -8,170 +8,466 @@
   "paginas": [
     {
       "numero": 1,
-      "tituloCorto": "El propósito de los textos no literarios",
-      "subtituloIndice": "Cómo leer artículos informativos y noticias con método",
-      "textoVoz": "Capítulo dos de Lenguaje y Comunicación. Lectura de textos informativos. A diferencia de los cuentos, los textos no literarios no buscan inventar un mundo ficticio, sino informar, explicar hechos reales o enseñar cómo funciona algo. En este capítulo aprenderás a identificar la idea principal, distinguir hechos de opiniones y aprovechar títulos, subtítulos e infografías.",
+      "tituloCorto": "Textos no literarios",
+      "subtituloIndice": "De qué trata y qué necesitas",
+      "textoVoz": "En esta guía aprendes a leer textos que informan, explican o convencen: noticias, afiches, infografías, cartas y artículos.",
       "bloques": [
         {
           "tipo": "apertura",
-          "numeroCapitulo": "02",
-          "etiquetaUnidad": "Unidad 1 · La unión hace la fuerza · OA 6",
-          "titulo": "Lectura de textos informativos"
+          "numeroCapitulo": "2",
+          "etiquetaUnidad": "Lenguaje · OA 6",
+          "titulo": "Leer textos no literarios"
         },
         {
           "tipo": "bajada",
-          "texto": "Leer un artículo informativo con eficacia significa reconocer su estructura, separar los datos verificables de las opiniones y sintetizar la idea central de cada párrafo."
+          "texto": "Cada día lees textos para informarte o decidir algo. Aprender a leerlos con ojo crítico te protege de confundirte."
         },
         {
           "tipo": "puente_doble",
-          "izquierdaTitulo": "Lo que ya traes contigo",
+          "izquierdaTitulo": "Lo que ya sabes",
           "izquierdaItems": [
-            "Reconocer que una noticia o enciclopedia entrega información real.",
-            "Localizar datos explícitos como fechas, lugares y nombres.",
-            "Usar el título para anticipar de qué trata un texto."
+            "Leer noticias, avisos y afiches.",
+            "Buscar datos específicos.",
+            "Reconocer títulos y subtítulos."
           ],
-          "derechaTitulo": "Lo que dominarás en este capítulo",
+          "derechaTitulo": "Lo que vas a lograr",
           "derechaItems": [
-            "Identificar el propósito comunicativo y la idea principal de un texto.",
-            "Extraer información explícita e implícita apoyándote en pistas.",
-            "Diferenciar con claridad un hecho comprobable de una opinión personal."
+            "Identificar el propósito del texto.",
+            "Distinguir hechos de opiniones.",
+            "Responder preguntas de comprensión con estrategia."
           ]
         },
         {
-          "tipo": "subtitulo",
-          "texto": "2.1 Estructura de un artículo informativo"
-        },
-        {
           "tipo": "parrafo",
-          "texto": "Los artículos informativos organizan el conocimiento para que el lector encuentre datos con rapidez. El **título** anuncia el tema general; la **introducción** presenta por qué es relevante; los **subtítulos** dividen el tema en subtemas ordenados; y los **recursos gráficos** (mapas, tablas, fotografías con pie de foto) complementan o resumen la explicación sin repetir todo con palabras."
+          "texto": "Un texto **no literario** se escribe para comunicar información o lograr algo en el lector, no para crear belleza como un cuento. Para comprenderlo se revisan su **propósito, su estructura y su contenido**."
         },
         {
           "tipo": "figura",
           "figura": {
             "tipo": "esquema_conceptos",
-            "rotulo": "Figura 2.1 · Niveles de lectura en un texto informativo",
-            "pie": "Una lectura completa combina localizar datos directos, conectar pistas entre párrafos y evaluar el propósito del texto.",
+            "rotulo": "Figura 2.1 · Qué mirar en un texto no literario",
+            "pie": "Cuatro preguntas guían la lectura.",
             "nodos": [
               {
-                "titulo": "Información explícita",
-                "detalle": "Aparece escrita literalmente en el texto (fechas, cifras, nombres).",
-                "destacado": true
+                "titulo": "Propósito",
+                "detalle": "¿Para qué se escribió?"
               },
               {
-                "titulo": "Información implícita",
-                "detalle": "Se deduce combinando dos pistas del texto con tus conocimientos."
+                "titulo": "Estructura",
+                "detalle": "¿Cómo se organiza?"
               },
               {
-                "titulo": "Idea principal",
-                "detalle": "Resume lo más importante que el texto explica sobre el tema.",
-                "destacado": true
+                "titulo": "Datos",
+                "detalle": "¿Qué información entrega?"
+              },
+              {
+                "titulo": "Postura",
+                "detalle": "¿Hay opiniones del autor?"
               }
             ]
           }
         },
         {
           "tipo": "recuadro",
-          "titulo": "Idea clave del capítulo",
+          "titulo": "Idea central",
           "parrafos": [
-            "Para hallar la **idea principal** de un párrafo, pregúntate: «¿De qué habla este párrafo y qué es lo más importante que dice sobre eso?». Si puedes resumirlo en una sola oración clara, encontraste la idea principal."
+            "Antes de leer los detalles, pregúntate **para qué** existe el texto."
           ]
         }
       ]
     },
     {
       "numero": 2,
-      "tituloCorto": "Hechos versus opiniones",
-      "subtituloIndice": "Cómo distinguir un dato comprobable de un punto de vista",
-      "textoVoz": "Una habilidad esencial en quinto básico y en la vida diaria es distinguir entre un hecho y una opinión. Un hecho puede comprobarse como verdadero o falso mediante evidencia, mediciones o documentos. Una opinión, en cambio, expresa una valoración, gusto o creencia personal que puede variar de una persona a otra.",
+      "tituloCorto": "Propósito",
+      "subtituloIndice": "Informar, instruir, persuadir",
+      "textoVoz": "El propósito es la razón por la que se escribió el texto. Determina su estructura y su lenguaje.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "2.2 Señales lingüísticas de hechos y opiniones"
-        },
-        {
-          "tipo": "parrafo",
-          "texto": "Los **hechos** suelen presentarse con datos concretos, fechas, cantidades o descripciones objetivas: «El desierto de Atacama se ubica en el norte de Chile». Las **opiniones** suelen incluir adjetivos valorativos o expresiones de juicio: «El desierto de Atacama es el paisaje más hermoso del planeta» o «Creo que deberíamos visitarlo»."
+          "texto": "Tres propósitos frecuentes"
         },
         {
           "tipo": "tabla",
-          "columnas": ["Tipo de enunciado", "Cómo se reconoce", "Ejemplo claro"],
+          "columnas": [
+            "Propósito",
+            "Ejemplo de texto",
+            "Pista en el lenguaje"
+          ],
           "filas": [
-            ["Hecho", "Se puede verificar con datos o fuentes", "El pudú mide alrededor de 40 cm de altura."],
-            ["Opinión", "Expresa juicio, gusto o valoración", "El pudú es el animal más tierno del sur de Chile."],
-            ["Hecho", "Describe un evento comprobable", "La escuela recicló 120 kg de papel en mayo."],
-            ["Opinión", "Propone una valoración personal", "Reciclar papel es la mejor actividad del año."]
+            [
+              "Informar",
+              "Noticia, artículo de enciclopedia",
+              "Datos, fechas, cifras"
+            ],
+            [
+              "Instruir",
+              "Receta, manual",
+              "Verbos en orden: mezcla, agrega"
+            ],
+            [
+              "Persuadir",
+              "Afiche, publicidad, carta al director",
+              "Palabras como *debes*, *no te pierdas*"
+            ]
           ]
         },
         {
-          "tipo": "pausa_reflexiva",
-          "pregunta": "Si un artículo dice «El 70 % de la superficie terrestre está cubierta de agua», ¿es un hecho o una opinión?",
-          "respuesta": "Es un hecho, porque corresponde a una medición científica comprobable y no depende del gusto personal de quien escribe."
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Reconocer el propósito",
+          "enunciado": "*Adopta, no compres: dale un hogar a quien lo necesita.* ¿Qué propósito tiene?",
+          "pasos": [
+            "Contiene una orden dirigida al lector.",
+            "Busca cambiar una conducta.",
+            "**Persuadir**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Reconocer el propósito",
+          "enunciado": "*El museo abrirá de martes a domingo, de 10 a 18 horas.* ¿Qué propósito tiene?",
+          "pasos": [
+            "Entrega horarios.",
+            "No pide nada al lector.",
+            "**Informar**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Decidir el propósito por el tema. Un texto sobre mascotas puede informar o persuadir; importa lo que **hace** con el lector."
+          ]
         }
       ]
     },
     {
       "numero": 3,
-      "tituloCorto": "Estrategias para preguntas de comprensión",
-      "subtituloIndice": "Ejemplos resueltos estilo Examen Libre MINEDUC",
-      "textoVoz": "Al responder preguntas sobre un texto informativo, vuelve siempre al párrafo exacto donde aparece el subtema. Evita responder solo de memoria, porque las alternativas suelen incluir datos verdaderos del texto pero que no responden lo que se preguntó.",
+      "tituloCorto": "Estructura",
+      "subtituloIndice": "Cómo se organizan los textos",
+      "textoVoz": "Conocer las partes de un texto permite encontrar rápido lo que buscas.",
       "bloques": [
         {
+          "tipo": "subtitulo",
+          "texto": "Partes de una noticia"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 2.2 · Estructura de una noticia",
+            "pie": "De lo más importante a lo menos importante.",
+            "pasos": [
+              {
+                "etiqueta": "Titular",
+                "expresion": "Resume el hecho",
+                "detalle": "llama la atención"
+              },
+              {
+                "etiqueta": "Bajada",
+                "expresion": "Amplía el titular",
+                "detalle": "da contexto"
+              },
+              {
+                "etiqueta": "Cuerpo",
+                "expresion": "Detalla qué, quién, cuándo, dónde",
+                "detalle": "datos ordenados"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Otros textos tienen partes propias: la receta lleva ingredientes y pasos; el afiche, una imagen, un eslogan y un dato de contacto; la infografía combina imágenes, cifras y flechas."
+        },
+        {
           "tipo": "ejemplo",
-          "kicker": "Ejemplo 1 · Extraer idea principal",
-          "enunciado": "Lee: «Las abejas melíferas viven en colonias organizadas. La reina pone los huevos, los zánganos fecundan a la reina y las obreras limpian la colmena, cuidan las larvas y recolectan néctar. Sin esta división de tareas, la colmena no sobreviviría». ¿Cuál es la idea principal del párrafo?",
+          "kicker": "Ejemplo 3 · Ubicar información",
+          "enunciado": "En una receta, ¿dónde buscas cuántos huevos usar?",
           "pasos": [
-            "Identificamos el tema: las abejas melíferas y su colmena.",
-            "Notamos que los roles de la reina, zánganos y obreras son **detalles** que apoyan una idea mayor.",
-            "Formulamos la idea principal: **las abejas sobreviven gracias a una estricta organización y división de tareas en la colmena**."
+            "Es una cantidad de ingredientes.",
+            "Se indica antes de los pasos.",
+            "En la lista de **ingredientes**."
           ]
         },
         {
-          "tipo": "alerta",
-          "titulo": "Error frecuente que conviene evitar",
-          "parrafos": [
-            "No confundas un **detalle interesante** con la idea principal. En el ejemplo anterior, decir «las obreras recolectan néctar» es verdadero, pero solo cubre una parte del párrafo y deja fuera a la reina y a los zánganos."
-          ]
-        },
-        {
-          "tipo": "ejemplo",
-          "kicker": "Ejemplo 2 · Propósito de un recurso gráfico",
-          "enunciado": "Un artículo sobre energías renovables incluye una tabla que compara el costo y la contaminación de la energía solar, eólica y del carbón. ¿Para qué incluyó el autor esa tabla?",
-          "pasos": [
-            "Observamos qué contiene la tabla: tres fuentes de energía evaluadas bajo dos criterios.",
-            "Determinamos su función comunicativa: **comparar de manera rápida y visual las ventajas y desventajas de cada tipo de energía**."
-          ]
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Qué dato esperas encontrar en la bajada de una noticia?",
+          "respuesta": "Más información que complementa el titular, como el contexto del hecho."
         }
       ]
     },
     {
       "numero": 4,
-      "tituloCorto": "Síntesis y lista de control",
-      "subtituloIndice": "Pasos para leer cualquier texto informativo",
-      "textoVoz": "Para cerrar el capítulo dos, guarda estos cuatro pasos de lectura activa. Te servirán tanto en Lenguaje como en Ciencias Naturales e Historia.",
+      "tituloCorto": "Información explícita e implícita",
+      "subtituloIndice": "Buscar y deducir datos",
+      "textoVoz": "En los textos informativos hay datos escritos y datos que se deducen.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "2.3 Lista de verificación lectora"
+          "texto": "Dos tipos de dato"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Lee: *La feria costumbrista se hará el sábado 12, en la plaza, desde las 9:00 horas. Habrá cocinerías, artesanía y música en vivo. Se recomienda llevar bolsa reutilizable.*"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Pregunta",
+            "Respuesta",
+            "Tipo"
+          ],
+          "filas": [
+            [
+              "¿Qué día es la feria?",
+              "Sábado 12",
+              "Explícita"
+            ],
+            [
+              "¿Dónde será?",
+              "En la plaza",
+              "Explícita"
+            ],
+            [
+              "¿Qué se busca con la bolsa?",
+              "Reducir el uso de plástico",
+              "Implícita"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Inferir",
+          "enunciado": "¿Qué público podría interesarse en la feria?",
+          "pasos": [
+            "Hay comida, artesanía y música.",
+            "Es en un espacio abierto.",
+            "Familias y personas interesadas en **cultura local**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Dar una información que sabes pero que el texto no menciona. Todo dato debe apoyarse en lo leído."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Hechos y opiniones",
+      "subtituloIndice": "Distinguir lo comprobable de lo personal",
+      "textoVoz": "Para pensar con rigor hay que separar lo que se puede comprobar de lo que alguien piensa.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Dos tipos de enunciado"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un **hecho** se puede comprobar: tiene fecha, medida o evidencia. Una **opinión** expresa valoración personal y no se puede comprobar; usa palabras como *mejor*, *horrible*, *creo que*, *debería*."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Enunciado",
+            "Clasificación",
+            "Por qué"
+          ],
+          "filas": [
+            [
+              "La biblioteca abre a las 9:00",
+              "Hecho",
+              "Se verifica con el horario"
+            ],
+            [
+              "La biblioteca es muy aburrida",
+              "Opinión",
+              "Depende de quién lo diga"
+            ],
+            [
+              "El agua hierve a 100 °C al nivel del mar",
+              "Hecho",
+              "Se comprueba con un experimento"
+            ],
+            [
+              "Deberían prohibir los celulares",
+              "Opinión",
+              "Es una valoración"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Clasificar",
+          "enunciado": "*El río Biobío mide más de 380 km y es el más hermoso de Chile.* ¿Hecho u opinión?",
+          "pasos": [
+            "Mide más de 380 km: se puede comprobar.",
+            "*El más hermoso* es valoración.",
+            "Tiene **un hecho y una opinión**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Creer que una cifra convierte todo en hecho. La frase puede mezclar datos con juicios."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Una opinión puede ser razonable aunque no se pueda comprobar?",
+          "respuesta": "Sí, si se apoya en razones y datos, pero sigue siendo una opinión."
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Estrategias para preguntas",
+      "subtituloIndice": "Cómo responder con seguridad",
+      "textoVoz": "Las preguntas de comprensión se resuelven mejor con un método.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Pasos"
         },
         {
           "tipo": "lista_numerada",
           "items": [
-            "Explora primero título, subtítulos, negritas y gráficos para armar un mapa mental del texto.",
-            "Resume mentalmente la idea principal de cada párrafo al terminar de leerlo.",
-            "Verifica si cada afirmación es un hecho comprobable o una opinión del autor.",
-            "En preguntas de evaluación, vuelve siempre al párrafo correspondiente antes de marcar tu alternativa."
+            "Lee la pregunta antes de leer el texto para saber qué buscar.",
+            "Lee el texto completo una vez.",
+            "Vuelve al texto y **subraya la evidencia**.",
+            "Descarta las alternativas que contradicen el texto.",
+            "Elige la que se apoya en la evidencia."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Aplicar el método",
+          "enunciado": "Texto: *Los murciélagos comen insectos. Una colonia puede consumir miles cada noche.* Pregunta: ¿qué ayuda hacen a los agricultores? A) Dan sombra, B) Controlan insectos, C) Fertilizan con cenizas.",
+          "pasos": [
+            "Subraya: comen insectos, miles por noche.",
+            "A y C no aparecen en el texto.",
+            "Respuesta **B**: controlan insectos."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Elegir la alternativa que suena lógica sin comprobarla en el texto."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Mirada crítica",
+      "subtituloIndice": "Cuidado con lo que parece información",
+      "textoVoz": "No todo texto es neutral. Hay que preguntarse quién lo dice y para qué.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Preguntas de lector crítico"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Pregunta",
+            "Para qué sirve"
+          ],
+          "filas": [
+            [
+              "¿Quién lo escribió?",
+              "Conocer la fuente"
+            ],
+            [
+              "¿Hay datos comprobables?",
+              "Distinguir hechos"
+            ],
+            [
+              "¿Qué quiere que yo haga?",
+              "Detectar la persuasión"
+            ],
+            [
+              "¿Qué se omite?",
+              "Notar lo que no se dice"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 7 · Evaluar un aviso",
+          "enunciado": "*Compra ya el jugo Fruti: ¡el más sano del mundo!* ¿Qué tipo de afirmación es *el más sano*?",
+          "pasos": [
+            "No se muestra ninguna medición.",
+            "Es una valoración con fines de venta.",
+            "Es **opinión publicitaria**, no hecho."
           ]
         },
         {
           "tipo": "recuadro",
-          "titulo": "Estrategia para el Examen Libre",
+          "titulo": "Para recordar",
           "parrafos": [
-            "Cuando una pregunta diga «Según el texto...», la respuesta correcta siempre se apoya en lo que dice el texto leído, incluso si tú ya sabías otros datos externos sobre el tema."
+            "Cuestiona el propósito, comprueba los datos y separa hechos de opiniones."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Práctica con respuestas",
+      "subtituloIndice": "Aplica todo en un texto nuevo",
+      "textoVoz": "Lee con calma y responde. Luego compara.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Texto: Un día sin plástico"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "*El colegio San Remigio organizó el viernes un día sin plástico. Durante la jornada, los 300 estudiantes llevaron colaciones en envases reutilizables. Según la dirección, se evitaron más de 500 botellas. La directora afirmó que la actividad fue la mejor idea del año y que debería repetirse cada mes.*"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Pregunta",
+            "Respuesta"
+          ],
+          "filas": [
+            [
+              "1. ¿Para qué se escribió este texto?",
+              "Informar sobre una actividad del colegio."
+            ],
+            [
+              "2. ¿Cuántos estudiantes participaron?",
+              "300 (explícita)."
+            ],
+            [
+              "3. Un hecho del texto",
+              "Se evitaron más de 500 botellas, según la dirección."
+            ],
+            [
+              "4. Una opinión del texto",
+              "Fue la mejor idea del año / debería repetirse cada mes."
+            ],
+            [
+              "5. ¿Qué se deduce del uso de envases reutilizables?",
+              "Que se redujo la basura de un solo uso (implícita)."
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Para recordar",
+          "parrafos": [
+            "Propósito, evidencia y diferencia entre hecho y opinión."
           ]
         },
         {
           "tipo": "fuente",
-          "texto": "Fuente curricular: Ministerio de Educación de Chile (2026). Lenguaje y Comunicación 5.º Básico, Guía Digital del Docente Tomo 1, Unidad 1: La unión hace la fuerza. Objetivo de Aprendizaje OA 6."
+          "texto": "Elaboración propia para el OA 6. Referencias de alcance: Mineduc, Lenguaje y Comunicación 5.º Básico, Unidad 1; Santillana, Casa del Saber Lenguaje 5.º."
         }
       ]
     }
