@@ -293,6 +293,66 @@ const MALLA_5B_CURADA: AsignaturaJson[] = [
   },
 ];
 
+// Malla curada de 4.º Básico: cada guía publicada agrega su oaId y pasa a "listo".
+const MALLA_4B_CURADA: AsignaturaJson[] = [
+  {
+    slug: "lenguaje-y-comunicacion",
+    nombre: "Lenguaje y Comunicación",
+    oas: [
+      { oaCodigo: "OA 4", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Profundizar su comprensión de las narraciones leídas", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 5", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Comprender poemas adecuados al nivel e interpretar el lenguaje figurado presente en ellos", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 6", semestre: "S2", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Leer y comprender textos no literarios (cartas, biografías, relatos históricos, instrucciones, libros y", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 17", semestre: "S2", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Escribir, revisar y editar sus textos para satisfacer un propósito y transmitir sus ideas con claridad", nucleoExamen: true, estado: "pendiente" },
+    ],
+  },
+  {
+    slug: "matematica",
+    nombre: "Matemática",
+    oas: [
+      { oaCodigo: "OA 1", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Representar y describir números del 0 al 10 000", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 3", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Demostrar que comprenden la adición y la sustracción de números hasta 1 000", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 5", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Demostrar que comprenden la multiplicación de números de tres dígitos por números de un dígito", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 6", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Demostrar que comprenden la división con dividendos de dos dígitos y divisores de un dígito", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 7", semestre: "S1", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Resolver problemas rutinarios y no rutinarios en contextos cotidianos, que incluyan dinero", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 8", semestre: "S1", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Demostrar que comprende las fracciones con denominadores 100, 12, 10, 8, 6, 5, 4, 3, 2", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 9", semestre: "S1", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Resolver adiciones y sustracciones de fracciones con igual denominador (denominadores 100, 12, 10, 8, 6", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 13", semestre: "S1", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Identificar y describir patrones numéricos en tablas que involucren una operación, de manera manual y/o", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 14", semestre: "S2", unidad: "Módulo 3", semanas: "Sem. 16–21", titulo: "Resolver ecuaciones e inecuaciones de un paso que involucren adiciones y sustracciones, comprobando los", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 17", semestre: "S2", unidad: "Módulo 3", semanas: "Sem. 16–21", titulo: "Demostrar que comprenden una línea de simetría", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 18", semestre: "S2", unidad: "Módulo 3", semanas: "Sem. 16–21", titulo: "Trasladar, rotar y reflejar figuras 2D", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 22", semestre: "S2", unidad: "Módulo 4", semanas: "Sem. 22–27", titulo: "Medir longitudes con unidades estandarizadas (m, cm) y realizar transformaciones entre estas unidades (m", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 23", semestre: "S2", unidad: "Módulo 4", semanas: "Sem. 22–27", titulo: "Demostrar que comprenden el concepto de área de un rectángulo y de un cuadrado", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 27", semestre: "S2", unidad: "Módulo 4", semanas: "Sem. 22–27", titulo: "Leer e interpretar pictogramas y gráficos de barra simple con escala y comunicar sus conclusiones", nucleoExamen: true, estado: "pendiente" },
+    ],
+  },
+  {
+    slug: "ciencias-naturales",
+    nombre: "Ciencias Naturales",
+    oas: [
+      { oaCodigo: "OA 1", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Reconocer, por medio de la exploración, que un ecosistema está compuesto por elementos vivos (animales", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 2", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Observar y comparar adaptaciones de plantas y animales para sobrevivir en los ecosistemas en relación", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 3", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Dar ejemplos de cadenas alimentarias, identificando la función de los organismos productores", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 6", semestre: "S1", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Explicar, con apoyo de modelos, el movimiento del cuerpo, considerando la acción coordinada de músculos", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 7", semestre: "S1", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Identificar estructuras del sistema nervioso y describir algunas de sus funciones, como", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 10", semestre: "S1", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Comparar los tres estados de la materia (sólido, líquido y gaseoso) en relación con criterios como la", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 15", semestre: "S2", unidad: "Módulo 3", semanas: "Sem. 16–21", titulo: "Describir por medio de modelos, que la Tierra tiene una estructura de capas (corteza, manto y núcleo)", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 16", semestre: "S2", unidad: "Módulo 3", semanas: "Sem. 16–21", titulo: "Explicar los cambios de la superficie de la Tierra a partir de la interacción de sus capas y los", nucleoExamen: true, estado: "pendiente" },
+    ],
+  },
+  {
+    slug: "historia",
+    nombre: "Historia, Geografía y Ciencias Sociales",
+    oas: [
+      { oaCodigo: "OA 4", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Analizar y comparar las principales características de las civilizaciones americanas (mayas, aztecas e", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 8", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Describir distintos paisajes del continente americano, considerando climas, ríos, población, idiomas", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 9", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Reconocer y ubicar los principales recursos naturales de América, considerando su distribución", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 10", semestre: "S2", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Comparar, mediante la observación en imágenes, mapas y otras fuentes, paisajes de su región con paisajes", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 11", semestre: "S2", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Distinguir algunos actores de la organización política y democrática de Chile, como Presidente", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 12", semestre: "S2", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Reconocer sus principales derechos en situaciones de la vida cotidiana, como el derecho a la educación", nucleoExamen: true, estado: "pendiente" },
+    ],
+  },
+];
+
 // Malla curada de 6.º Básico: cada guía publicada agrega su oaId y pasa a "listo".
 const MALLA_6B_CURADA: AsignaturaJson[] = [
   {
@@ -382,6 +442,8 @@ for (const nivel of NIVELES) {
   const asignaturas =
     nivel.nivelId === "5b"
       ? MALLA_5B_CURADA
+      : nivel.nivelId === "4b"
+      ? MALLA_4B_CURADA
       : nivel.nivelId === "6b"
       ? MALLA_6B_CURADA
       : parsearTemarioUce(path.join(TEMARIOS_DIR, nivel.archivo), nivel);
