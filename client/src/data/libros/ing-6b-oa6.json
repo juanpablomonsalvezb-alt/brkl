@@ -1,0 +1,513 @@
+{
+  "id": "ing-6b-oa6",
+  "oaId": "ing-6b-oa6",
+  "curso": "6.º Básico",
+  "asignatura": "Inglés",
+  "capituloEtiqueta": "Chapter 2 · Types of Texts",
+  "fuenteMineduc": "Currículum Mineduc, Inglés 6.º Básico, OA 6. Referencia: Santillana, Inglés 6.º Básico, texto del estudiante.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Comprender distintos tipos de texto",
+      "subtituloIndice": "De qué trata y qué necesitas",
+      "textoVoz": "Cada texto fue escrito para algo. Si descubres para qué, entenderás mucho más rápido.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "2",
+          "etiquetaUnidad": "Inglés · OA 6",
+          "titulo": "Comprender distintos tipos de texto"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Notas, postales, invitaciones, menús, recetas, avisos y emails: cada uno tiene un propósito y una forma."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Leer con apoyo de imágenes",
+            "Vocabulario de comida, fiestas y rutinas"
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Reconocer el propósito y la idea general",
+            "Hallar datos explícitos y expresiones frecuentes"
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Tres preguntas",
+          "parrafos": [
+            "**Why** was it written? **What** is it mainly about? **Which** exact data do I need?"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Propósito",
+      "subtituloIndice": "Para qué se escribió",
+      "textoVoz": "El propósito se descubre mirando título, forma e imágenes.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Text types"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Tipo",
+            "Propósito",
+            "Pista"
+          ],
+          "filas": [
+            [
+              "note",
+              "dejar un mensaje corto",
+              "nombre y firma"
+            ],
+            [
+              "postcard",
+              "contar un viaje",
+              "Dear..., foto"
+            ],
+            [
+              "invitation",
+              "invitar",
+              "day, time, place"
+            ],
+            [
+              "recipe",
+              "enseñar a preparar",
+              "ingredients, steps"
+            ],
+            [
+              "advertisement",
+              "convencer de comprar o ir",
+              "big letters, offer"
+            ],
+            [
+              "email",
+              "comunicar a distancia",
+              "subject, greeting"
+            ]
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 2.1 · Descubrir el propósito",
+            "pie": "Tres pasos breves.",
+            "pasos": [
+              {
+                "etiqueta": "Mira",
+                "expresion": "Title and layout",
+                "detalle": "forma del texto"
+              },
+              {
+                "etiqueta": "Busca",
+                "expresion": "Key words",
+                "detalle": "palabras repetidas"
+              },
+              {
+                "etiqueta": "Decide",
+                "expresion": "Purpose",
+                "detalle": "invitar, informar, enseñar"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1",
+          "enunciado": "Un texto tiene *You are invited!*, fecha y lugar.",
+          "pasos": [
+            "You are invited: estás invitado.",
+            "Es una **invitation**; su propósito es invitar."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Idea general",
+      "subtituloIndice": "Skimming",
+      "textoVoz": "La idea general se obtiene leyendo rápido título, primera oración y palabras repetidas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Main idea"
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Postcard",
+          "parrafos": [
+            "**Dear Grandpa,** I am having a great time in Valdivia! The river is beautiful and the weather is cool. Yesterday we visited the market and saw sea lions. Today we are taking a boat trip. See you soon! **Love, Benja**"
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2",
+          "enunciado": "*What is the postcard mainly about?*",
+          "pasos": [
+            "Se repiten viaje, río, mercado y bote.",
+            "**Benja's trip to Valdivia.**"
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Ordenar",
+          "enunciado": "¿Qué pasó primero: el mercado o el bote?",
+          "pasos": [
+            "**Yesterday** va antes que **today**.",
+            "Primero el **mercado**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Dar como idea general un detalle (*sea lions*). La idea general cubre todo el texto."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Datos",
+      "subtituloIndice": "Scanning",
+      "textoVoz": "Para un dato exacto, recorre el texto buscando una palabra o número.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Explicit information"
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Invitation",
+          "parrafos": [
+            "**Come to Antonia's birthday party!** Date: Saturday, May 14th. Time: 4:00 to 7:00 p.m. Place: 238 Maple Street, next to the fire station. Please bring a swimsuit and a towel. Call 555 019 before Wednesday."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4",
+          "enunciado": "*What do guests need to bring?*",
+          "pasos": [
+            "Busca **bring**.",
+            "**A swimsuit and a towel.**"
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5",
+          "enunciado": "*When do guests have to call?*",
+          "pasos": [
+            "Busca **call**.",
+            "**Before Wednesday.**"
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Pregunta",
+            "Pide"
+          ],
+          "filas": [
+            [
+              "Where?",
+              "lugar"
+            ],
+            [
+              "When? / What time?",
+              "día u hora"
+            ],
+            [
+              "Who?",
+              "persona"
+            ],
+            [
+              "How much?",
+              "precio o cantidad"
+            ],
+            [
+              "What?",
+              "cosa o acción"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Recetas y menús",
+      "subtituloIndice": "Instrucciones",
+      "textoVoz": "Las instrucciones usan verbos al comienzo y un orden claro.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Recipe"
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Banana yogurt cup",
+          "parrafos": [
+            "**Ingredients:** one banana, a cup of yogurt, two spoons of oats. **Steps:** First, peel the banana. Then, cut it into small pieces. Next, put the yogurt in a cup. Finally, add the banana and the oats."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Palabra",
+            "Significado"
+          ],
+          "filas": [
+            [
+              "first",
+              "primero"
+            ],
+            [
+              "then / next",
+              "luego"
+            ],
+            [
+              "finally",
+              "por último"
+            ],
+            [
+              "peel",
+              "pelar"
+            ],
+            [
+              "add",
+              "agregar"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6",
+          "enunciado": "*What do you do after you peel the banana?*",
+          "pasos": [
+            "Sigue el orden: después de **first** viene **then**.",
+            "**Cut it into small pieces.**"
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Menu",
+          "parrafos": [
+            "**Lunch menu.** Vegetable soup: $1.500. Chicken and rice: $3.200. Fruit salad: $1.200. Water: free."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 7",
+          "enunciado": "*How much are soup and fruit salad together?*",
+          "pasos": [
+            "1.500 + 1.200.",
+            "**$2.700.**"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Expresiones",
+      "subtituloIndice": "Frases que van juntas",
+      "textoVoz": "Algunas expresiones se entienden como un bloque.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Common expressions"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Expresión",
+            "Significado"
+          ],
+          "filas": [
+            [
+              "have lunch",
+              "almorzar"
+            ],
+            [
+              "catch a cold",
+              "resfriarse"
+            ],
+            [
+              "take a photo",
+              "sacar una foto"
+            ],
+            [
+              "make a cake",
+              "hacer un pastel"
+            ],
+            [
+              "do homework",
+              "hacer la tarea"
+            ],
+            [
+              "have fun",
+              "divertirse"
+            ],
+            [
+              "get up",
+              "levantarse"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 8",
+          "enunciado": "*Wear a coat or you will catch a cold.*",
+          "pasos": [
+            "**catch** solo es atrapar.",
+            "Con **a cold** significa **resfriarse**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Confundir **make** y **do**: se dice *do homework* y *make a cake*."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Cómo se dice en inglés: nos divertimos?",
+          "respuesta": "**We had fun** (pasado de have fun)."
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Textos expositivos",
+      "subtituloIndice": "Informar y avisar",
+      "textoVoz": "Un texto expositivo explica un tema; un aviso intenta convencer.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Article and advertisement"
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Bees at work",
+          "parrafos": [
+            "Bees are small but very important. They carry pollen from one flower to another. Thanks to this, many plants can give fruit. We can help bees if we plant flowers and avoid strong chemicals."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Advertisement",
+          "parrafos": [
+            "**GREEN BIKE SHOP!** Is your bike broken? We fix it fast! Open every day from 10 to 8. This week: free helmet with every new bike."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 9",
+          "enunciado": "Compara los propósitos.",
+          "pasos": [
+            "El primero entrega datos sobre las abejas.",
+            "El segundo promete y ofrece algo.",
+            "**Informar** frente a **convencer**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Practica",
+      "subtituloIndice": "Lee y responde",
+      "textoVoz": "Usa propósito, idea general y datos exactos.",
+      "bloques": [
+        {
+          "tipo": "recuadro",
+          "titulo": "Email",
+          "parrafos": [
+            "**Subject:** Picnic on Sunday. Hi Vale, We are having a picnic this Sunday at noon in Central Park, near the lake. My mom is making sandwiches. Can you bring some juice? Don't forget your hat because it is going to be sunny. See you! Nico"
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Parte A"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "What is the purpose of the email?",
+            "Who wrote it and who receives it?",
+            "When and where is the picnic?",
+            "What is Nico's mom making?"
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Parte B"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "What does Vale have to bring?",
+            "Why does Vale need a hat?",
+            "What does *have lunch* mean?",
+            "Write T or F: The picnic is on Saturday."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Respuestas",
+      "subtituloIndice": "Corrige y repasa",
+      "textoVoz": "Revisa cada respuesta en el texto y corrige.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas"
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Parte A"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "To invite Vale to a picnic.",
+            "Nico wrote it; Vale receives it.",
+            "This Sunday at noon, in Central Park, near the lake.",
+            "Sandwiches."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Parte B"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Some juice.",
+            "Because it is going to be sunny.",
+            "Almorzar.",
+            "F: it is on Sunday."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Resumen",
+          "parrafos": [
+            "Primero el **propósito**, luego la **idea general** y al final los **datos exactos**."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia para el OA 6 de Inglés 6.º Básico. Referencias de alcance: Currículum Mineduc y Santillana, Inglés 6.º Básico, texto del estudiante."
+        }
+      ]
+    }
+  ]
+}

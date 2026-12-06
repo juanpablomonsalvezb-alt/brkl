@@ -1,0 +1,478 @@
+{
+  "id": "ing-6b-oa14",
+  "oaId": "ing-6b-oa14",
+  "curso": "6.º Básico",
+  "asignatura": "Inglés",
+  "capituloEtiqueta": "Chapter 4 · Writing with Models",
+  "fuenteMineduc": "Currículum Mineduc, Inglés 6.º Básico, OA 14. Referencia: Santillana, Inglés 6.º Básico, texto del estudiante.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Escribir siguiendo un modelo",
+      "subtituloIndice": "De qué trata y qué necesitas",
+      "textoVoz": "Un modelo es un molde. Copias su forma y pones tus propias ideas.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "4",
+          "etiquetaUnidad": "Inglés · OA 14",
+          "titulo": "Escribir siguiendo un modelo"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Escribirás emails, postales, invitaciones, agendas, cuentos, rimas e historietas a partir de modelos."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Oraciones simples en presente y pasado",
+            "Partes de distintos textos"
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Imitar la estructura de un modelo",
+            "Compartir información propia con apoyo visual"
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Proceso",
+          "parrafos": [
+            "Observa el modelo, planifica, escribe, revisa y comparte."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Proceso",
+      "subtituloIndice": "Cinco pasos",
+      "textoVoz": "Escribir bien es un proceso ordenado.",
+      "bloques": [
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 4.1 · De la idea al texto",
+            "pie": "Vuelve atrás cuando revises.",
+            "pasos": [
+              {
+                "etiqueta": "Paso 1",
+                "expresion": "Read the model",
+                "detalle": "mira sus partes"
+              },
+              {
+                "etiqueta": "Paso 2",
+                "expresion": "Plan",
+                "detalle": "lista de ideas"
+              },
+              {
+                "etiqueta": "Paso 3",
+                "expresion": "Draft",
+                "detalle": "borrador"
+              },
+              {
+                "etiqueta": "Paso 4",
+                "expresion": "Check",
+                "detalle": "mayúsculas y verbos"
+              },
+              {
+                "etiqueta": "Paso 5",
+                "expresion": "Share",
+                "detalle": "versión final"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Check",
+            "Pregunta"
+          ],
+          "filas": [
+            [
+              "Capital letters",
+              "¿Nombres, días, meses y I con mayúscula?"
+            ],
+            [
+              "Punctuation",
+              "¿Punto o signo al final?"
+            ],
+            [
+              "Verbs",
+              "¿El tiempo es el correcto?"
+            ],
+            [
+              "Parts",
+              "¿Están todas las partes del modelo?"
+            ]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Escribir *monday* o *i* en minúscula. En inglés van **Monday** e **I**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Email",
+      "subtituloIndice": "Un mensaje con asunto",
+      "textoVoz": "El email tiene asunto, saludo, cuerpo y despedida.",
+      "bloques": [
+        {
+          "tipo": "recuadro",
+          "titulo": "Model email",
+          "parrafos": [
+            "**Subject:** My weekend. **Hi Tomi,** Last weekend I went to the farm. I fed the goats and I rode a horse. It was great! What did you do? **Your friend, Cata**"
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Parte",
+            "En el modelo"
+          ],
+          "filas": [
+            [
+              "subject",
+              "My weekend"
+            ],
+            [
+              "greeting",
+              "Hi Tomi,"
+            ],
+            [
+              "body",
+              "lo que pasó y una pregunta"
+            ],
+            [
+              "closing",
+              "Your friend, Cata"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Cambiar el molde",
+          "enunciado": "Escribe sobre un partido.",
+          "pasos": [
+            "Subject: My football match.",
+            "Hi Leo, Last Friday I played a match. My team scored two goals.",
+            "Best, Dani."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Postal",
+      "subtituloIndice": "Contar un viaje",
+      "textoVoz": "La postal es breve y suele acompañar una imagen.",
+      "bloques": [
+        {
+          "tipo": "recuadro",
+          "titulo": "Model postcard",
+          "parrafos": [
+            "**Dear Aunt Rosa,** Greetings from the desert! It is hot during the day and cold at night. Yesterday we saw thousands of stars. I am taking many photos. **Hugs, Pia**"
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Función",
+            "Frase útil"
+          ],
+          "filas": [
+            [
+              "Saludar",
+              "Greetings from..."
+            ],
+            [
+              "Clima",
+              "It is sunny / rainy / cold."
+            ],
+            [
+              "Pasado",
+              "We visited... / We saw..."
+            ],
+            [
+              "Ahora",
+              "I am having..."
+            ],
+            [
+              "Despedir",
+              "See you soon! / Hugs,"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2",
+          "enunciado": "Completa con la opción correcta: *Yesterday we (visit / visited) a lighthouse.*",
+          "pasos": [
+            "**Yesterday** pide pasado.",
+            "**visited**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Invitación y agenda",
+      "subtituloIndice": "Fechas y horas",
+      "textoVoz": "Una invitación y una agenda ordenan información.",
+      "bloques": [
+        {
+          "tipo": "recuadro",
+          "titulo": "Model invitation",
+          "parrafos": [
+            "**You are invited to our Spring Fair!** Day: Friday, October 9th. Time: 3 p.m. Place: school gym. Bring: a friend and a smile."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Day",
+            "My agenda"
+          ],
+          "filas": [
+            [
+              "Monday",
+              "I have music class at 4:00."
+            ],
+            [
+              "Wednesday",
+              "I have to visit the dentist."
+            ],
+            [
+              "Saturday",
+              "I am going to a birthday party."
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3",
+          "enunciado": "Escribe una línea de agenda para el jueves.",
+          "pasos": [
+            "Día, actividad y hora.",
+            "**Thursday: I have swimming practice at 5:30.**"
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Preposiciones de tiempo",
+          "parrafos": [
+            "**at** + hora, **on** + día, **in** + mes."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Cuento",
+      "subtituloIndice": "Escribir una historia corta",
+      "textoVoz": "Un cuento tiene inicio, problema y final.",
+      "bloques": [
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 4.2 · Esqueleto de un cuento",
+            "pie": "Usa verbos en pasado.",
+            "nodos": [
+              {
+                "titulo": "Beginning",
+                "detalle": "Once there was a small robot."
+              },
+              {
+                "titulo": "Problem",
+                "detalle": "One day it lost its battery."
+              },
+              {
+                "titulo": "Ending",
+                "detalle": "A girl helped it, and they became friends."
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Conector",
+            "Uso"
+          ],
+          "filas": [
+            [
+              "Once",
+              "empezar"
+            ],
+            [
+              "One day",
+              "presentar el problema"
+            ],
+            [
+              "Then / After that",
+              "avanzar"
+            ],
+            [
+              "In the end",
+              "cerrar"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4",
+          "enunciado": "Cambia el personaje.",
+          "pasos": [
+            "Once there was a shy penguin.",
+            "One day it could not find its home.",
+            "In the end, a seal showed it the way."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Rimas y cómics",
+      "subtituloIndice": "Jugar con sonidos e imágenes",
+      "textoVoz": "Las rimas repiten sonidos; la historieta combina dibujo y globos.",
+      "bloques": [
+        {
+          "tipo": "recuadro",
+          "titulo": "Model rhyme",
+          "parrafos": [
+            "I see a **cat** with a big red **hat**. I see a **frog** on top of a **log**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5",
+          "enunciado": "Busca una palabra que rime con *tree*.",
+          "pasos": [
+            "Debe terminar en el mismo sonido.",
+            "**bee**: *There is a bee on the tree.*"
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Cuadro",
+            "Globo"
+          ],
+          "filas": [
+            [
+              "1. A boy looks at the sky.",
+              "Oh no! It is raining."
+            ],
+            [
+              "2. He opens an umbrella.",
+              "I am ready!"
+            ],
+            [
+              "3. The sun comes out.",
+              "Really? Now?"
+            ]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Poner textos largos en los globos. Usa frases cortas."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Practica",
+      "subtituloIndice": "Escribe tú",
+      "textoVoz": "Escribe usando los modelos. Hay apoyo para cada tarea.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Parte A"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Complete: *Subject: ______. Hi Sam, Yesterday I ______ (play) with my dog.*",
+            "Order the parts of an email: closing, subject, body, greeting.",
+            "Choose: *The party is (on / at) Saturday.*",
+            "Choose: *It starts (in / at) 5 o'clock.*"
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Parte B"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Write a two sentence postcard from your town.",
+            "Write a word that rhymes with *night*.",
+            "Complete: *Once there was a ______. One day ______. In the end ______.*",
+            "Correct: *on sunday i visited my cousin.*"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Respuestas",
+      "subtituloIndice": "Corrige y repasa",
+      "textoVoz": "Compara y revisa tus textos con la lista de control.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas"
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Parte A"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Respuesta abierta en el asunto; **played**.",
+            "subject, greeting, body, closing.",
+            "Correct: on.",
+            "Correct: at."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Parte B"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Ejemplo: Greetings from my town! It is sunny and the park is full of flowers.",
+            "Ejemplo: light.",
+            "Ejemplo: a lazy dog; it lost its ball; it found it under the bed.",
+            "On Sunday I visited my cousin."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Lista de control",
+          "parrafos": [
+            "Partes completas, mayúsculas, puntuación, tiempo verbal e imagen que apoye el texto."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia para el OA 14 de Inglés 6.º Básico. Referencias de alcance: Currículum Mineduc y Santillana, Inglés 6.º Básico, texto del estudiante."
+        }
+      ]
+    }
+  ]
+}

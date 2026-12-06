@@ -1,0 +1,529 @@
+{
+  "id": "ing-6b-oa15",
+  "oaId": "ing-6b-oa15",
+  "curso": "6.º Básico",
+  "asignatura": "Inglés",
+  "capituloEtiqueta": "Chapter 5 · Writing for Functions",
+  "fuenteMineduc": "Currículum Mineduc, Inglés 6.º Básico, OA 15. Referencia: Santillana, Inglés 6.º Básico, texto del estudiante.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Escribir para comunicar",
+      "subtituloIndice": "De qué trata y qué necesitas",
+      "textoVoz": "Cada función tiene su estructura. Aprende el patrón y cambia las palabras.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "5",
+          "etiquetaUnidad": "Inglés · OA 15",
+          "titulo": "Escribir para comunicar"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Practicarás las estructuras que necesitas para ubicar, describir, preguntar y contar en inglés."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Verbo to be",
+            "Vocabulario de la ciudad, animales y familia"
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Escribir oraciones correctas para cada función",
+            "Formular y responder preguntas"
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Mapa",
+          "parrafos": [
+            "Posición, personas, contraste y necesidad, acciones ahora, cantidad, pasado, modo, posesión y preguntas."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Posición y personas",
+      "subtituloIndice": "Where y how is",
+      "textoVoz": "Ubica lugares y describe personalidad o estado.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Position"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Patrón: **sujeto + is/are + preposición + lugar**. *The zoo is in front of the park. The shoes are under the bed.*"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Personalidad",
+            "Estado"
+          ],
+          "filas": [
+            [
+              "He is friendly.",
+              "I feel happy."
+            ],
+            [
+              "She is quiet.",
+              "He is angry."
+            ],
+            [
+              "They are generous.",
+              "We feel tired."
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1",
+          "enunciado": "Escribe: la farmacia está entre el cine y el banco.",
+          "pasos": [
+            "Sujeto: The drugstore.",
+            "**The drugstore is between the cinema and the bank.**"
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Escribir *I feel me happy*. Es **I feel happy**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Contraste y necesidad",
+      "subtituloIndice": "But y have to",
+      "textoVoz": "Compara con but y expresa obligación con have to.",
+      "bloques": [
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Función",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              "Contraste",
+              "A hen can walk, but it can't swim well."
+            ],
+            [
+              "Necesidad",
+              "I have to wash my hands."
+            ],
+            [
+              "Tercera persona",
+              "She has to get up early."
+            ],
+            [
+              "Querer algo",
+              "We need a new ball."
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2",
+          "enunciado": "Une: *Tom can sing. Tom can't dance.*",
+          "pasos": [
+            "Usa **but**.",
+            "**Tom can sing, but he can't dance.**"
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3",
+          "enunciado": "Él tiene que estudiar.",
+          "pasos": [
+            "Con he, she, it: **has to**.",
+            "**He has to study.**"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Ahora",
+      "subtituloIndice": "Present continuous",
+      "textoVoz": "Lo que pasa en este momento: to be más verbo con ing.",
+      "bloques": [
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 5.1 · Armar la oración",
+            "pie": "Pregunta: se adelanta am, is o are.",
+            "pasos": [
+              {
+                "etiqueta": "Sujeto",
+                "expresion": "She",
+                "detalle": "quién"
+              },
+              {
+                "etiqueta": "To be",
+                "expresion": "is / isn't",
+                "detalle": "am, is, are"
+              },
+              {
+                "etiqueta": "Verbo",
+                "expresion": "reading",
+                "detalle": "verbo + ing"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Pregunta",
+            "Respuestas"
+          ],
+          "filas": [
+            [
+              "Is he reading?",
+              "Yes, he is. / No, he isn't."
+            ],
+            [
+              "Are they playing?",
+              "Yes, they are. / No, they aren't."
+            ],
+            [
+              "What is she doing?",
+              "She is cooking."
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Ortografía",
+          "parrafos": [
+            "make → making; run → running; swim → swimming; read → reading."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Olvidar to be: *He reading*. Debe ser **He is reading**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Cantidad",
+      "subtituloIndice": "There is, there are y plurales",
+      "textoVoz": "Para decir cuánto hay y manejar plurales irregulares.",
+      "bloques": [
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Uso",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              "There is a",
+              "There is a bird."
+            ],
+            [
+              "There are",
+              "There are three birds."
+            ],
+            [
+              "many",
+              "There are many trees."
+            ],
+            [
+              "a lot of",
+              "There is a lot of water."
+            ]
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Singular",
+            "Plural"
+          ],
+          "filas": [
+            [
+              "child",
+              "children"
+            ],
+            [
+              "man",
+              "men"
+            ],
+            [
+              "woman",
+              "women"
+            ],
+            [
+              "foot",
+              "feet"
+            ],
+            [
+              "tooth",
+              "teeth"
+            ],
+            [
+              "mouse",
+              "mice"
+            ],
+            [
+              "person",
+              "people"
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Números hasta 20",
+          "parrafos": [
+            "eleven, twelve, thirteen, fourteen, fifteen, sixteen, seventeen, eighteen, nineteen, twenty."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4",
+          "enunciado": "Escribe: hay quince niños.",
+          "pasos": [
+            "Plural irregular.",
+            "**There are fifteen children.**"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Pasado y modo",
+      "subtituloIndice": "Qué hice y cómo",
+      "textoVoz": "Cuenta hechos pasados y describe la manera de actuar.",
+      "bloques": [
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Presente",
+            "Pasado"
+          ],
+          "filas": [
+            [
+              "am / is",
+              "was"
+            ],
+            [
+              "are",
+              "were"
+            ],
+            [
+              "make",
+              "made"
+            ],
+            [
+              "do",
+              "did"
+            ],
+            [
+              "feel",
+              "felt"
+            ],
+            [
+              "go",
+              "went"
+            ],
+            [
+              "visit",
+              "visited"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los adverbios de modo suelen formarse con **ly**: slow → **slowly**, quick → **quickly**, careful → **carefully**. Excepciones: **fast** → fast, **good** → well."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5",
+          "enunciado": "Ayer hice un volantín y me sentí orgulloso.",
+          "pasos": [
+            "make → made; feel → felt.",
+            "**Yesterday I made a kite and I felt proud.**"
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6",
+          "enunciado": "El zorro corre muy rápido.",
+          "pasos": [
+            "Verbo primero, modo después.",
+            "**The fox runs very fast.**"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Posesión y preguntas",
+      "subtituloIndice": "Whose is it y wh-",
+      "textoVoz": "Indica a quién pertenece algo y pide información.",
+      "bloques": [
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Posesivo",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              "my / your",
+              "my pen, your bag"
+            ],
+            [
+              "his / her",
+              "his car, her dog"
+            ],
+            [
+              "our / their",
+              "our house, their ball"
+            ],
+            [
+              "'s",
+              "This is Pedro's pet."
+            ]
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Pregunta",
+            "Respuesta"
+          ],
+          "filas": [
+            [
+              "Who is he?",
+              "He is a doctor."
+            ],
+            [
+              "Where is the mechanic?",
+              "He is in the garage."
+            ],
+            [
+              "How many cookies are there?",
+              "There are four."
+            ],
+            [
+              "How much water is there?",
+              "There is a lot."
+            ],
+            [
+              "Can you cook?",
+              "Yes, I can."
+            ]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Usar *how many* con cosas que no se cuentan, como water. Ahí va **how much**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Practica",
+      "subtituloIndice": "Escribe las respuestas",
+      "textoVoz": "Usa los patrones de las páginas anteriores.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Parte A"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Write: the library is behind the school.",
+            "Join with *but*: A fish can swim. It can't walk.",
+            "Complete: *Is she ______ (run)? Yes, she ______.*",
+            "Plural: one tooth, two ______.",
+            "Complete: *There ______ twelve people.*"
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Parte B"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Past: *I (go) to the pool yesterday.*",
+            "Change *slow* to complete: *He walks ______.*",
+            "Possession: the cap of Ana.",
+            "Ask a question for the answer: *She is a nurse.*",
+            "Write: I have to feed my cat. Now change *I* to *he*."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Respuestas",
+      "subtituloIndice": "Corrige y repasa",
+      "textoVoz": "Revisa verbo, orden de palabras y mayúsculas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas"
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Parte A"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "The library is behind the school.",
+            "A fish can swim, but it can't walk.",
+            "running; is.",
+            "Plural: teeth.",
+            "Verb: are."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Parte B"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "I went to the pool yesterday.",
+            "Adverb: slowly.",
+            "Ana's cap.",
+            "Who is she?",
+            "He has to feed his cat."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Resumen",
+          "parrafos": [
+            "Ahora: **am/is/are + ing**. Pasado: **was, made, did, went**. Obligación: **have to / has to**."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia para el OA 15 de Inglés 6.º Básico. Referencias de alcance: Currículum Mineduc y Santillana, Inglés 6.º Básico, texto del estudiante."
+        }
+      ]
+    }
+  ]
+}

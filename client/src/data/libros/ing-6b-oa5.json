@@ -1,0 +1,616 @@
+{
+  "id": "ing-6b-oa5",
+  "oaId": "ing-6b-oa5",
+  "curso": "6.º Básico",
+  "asignatura": "Inglés",
+  "capituloEtiqueta": "Chapter 1 · Reading Information",
+  "fuenteMineduc": "Currículum Mineduc, Inglés 6.º Básico, OA 5. Referencia: Santillana, Inglés 6.º Básico, texto del estudiante.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Leer textos informativos simples",
+      "subtituloIndice": "De qué trata y qué necesitas",
+      "textoVoz": "En esta guía vas a leer textos cortos en inglés. No necesitas entender cada palabra para comprender lo importante.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "1",
+          "etiquetaUnidad": "Inglés · OA 5",
+          "titulo": "Leer textos informativos simples"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Aprenderás a comprender textos cortos en inglés apoyándote en imágenes, palabras conocidas y frases que se repiten."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Saludos y vocabulario de la familia y la ciudad",
+            "Verbo to be y rutinas en presente"
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Encontrar datos en un texto con apoyo visual",
+            "Reconocer habilidades, lugares, horas, acciones y cantidades"
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea clave",
+          "parrafos": [
+            "Un buen lector busca **pistas**: título, dibujo, números, nombres propios y palabras parecidas al español."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Estrategias",
+      "subtituloIndice": "Antes, durante y después de leer",
+      "textoVoz": "Antes de leer, mira el título y las imágenes. Durante la lectura, busca datos. Al final, revisa tu respuesta.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Tres momentos"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 1.1 · Ruta de lectura",
+            "pie": "Se repite con cualquier texto del año.",
+            "pasos": [
+              {
+                "etiqueta": "Before",
+                "expresion": "Look and predict",
+                "detalle": "título e imagen"
+              },
+              {
+                "etiqueta": "While",
+                "expresion": "Find the data",
+                "detalle": "nombres, horas, lugares"
+              },
+              {
+                "etiqueta": "After",
+                "expresion": "Check",
+                "detalle": "vuelve a la línea exacta"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Familias de palabras"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Muchas palabras comparten una raíz. Si conoces una, adivinas las otras."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Base",
+            "Palabras de la familia",
+            "Sentido"
+          ],
+          "filas": [
+            [
+              "swim",
+              "swimmer, swimming",
+              "nadar"
+            ],
+            [
+              "paint",
+              "painter, painting",
+              "pintar"
+            ],
+            [
+              "help",
+              "helper, helpful",
+              "ayudar"
+            ],
+            [
+              "farm",
+              "farmer, farming",
+              "granja"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1",
+          "enunciado": "¿Qué significa *My uncle is a farmer*?",
+          "pasos": [
+            "Reconoce **farm**: granja.",
+            "La terminación **er** indica persona.",
+            "Mi tío es **agricultor**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Traducir palabra por palabra y detenerse en la primera desconocida. Sigue leyendo: la oración siguiente suele explicarla."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Habilidad",
+      "subtituloIndice": "Can y can't",
+      "textoVoz": "Para decir lo que alguien puede o no puede hacer, el inglés usa can y can't seguidos del verbo sin cambios.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ability and inability"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Forma",
+            "Ejemplo",
+            "Significado"
+          ],
+          "filas": [
+            [
+              "can + verb",
+              "Ducks can swim.",
+              "pueden nadar"
+            ],
+            [
+              "can't + verb",
+              "Penguins can't fly.",
+              "no pueden volar"
+            ],
+            [
+              "Can ...?",
+              "Can you skate?",
+              "¿sabes patinar?"
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Lee: Animal fact card",
+          "parrafos": [
+            "**The sea otter.** Sea otters can swim very well. They can float on their backs. They can use stones to open shells. They can't fly, and they can't run fast on land."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2",
+          "enunciado": "*Can sea otters run fast on land?*",
+          "pasos": [
+            "Busca la palabra **run**.",
+            "La oración usa **can't**.",
+            "**No, they can't.**"
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Cuántas habilidades positivas menciona la ficha?",
+          "respuesta": "Tres: nadar, flotar de espaldas y usar piedras para abrir conchas."
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Escribir *She cans swim* o *can to swim*. Can nunca lleva s ni to."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Lugares",
+      "subtituloIndice": "Direcciones y posición",
+      "textoVoz": "Los mapas y avisos usan palabras de posición. Reconocerlas permite seguir instrucciones.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Prepositions and directions"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Expresión",
+            "Significado"
+          ],
+          "filas": [
+            [
+              "next to",
+              "al lado de"
+            ],
+            [
+              "in front of",
+              "frente a"
+            ],
+            [
+              "behind",
+              "detrás de"
+            ],
+            [
+              "between",
+              "entre"
+            ],
+            [
+              "turn left / right",
+              "dobla a la izquierda / derecha"
+            ],
+            [
+              "go straight",
+              "sigue derecho"
+            ],
+            [
+              "walk two blocks",
+              "camina dos cuadras"
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Lee: School fair notice",
+          "parrafos": [
+            "**Welcome to the fair!** The food stand is next to the main door. The book corner is behind the food stand. The stage is in front of the library. To find the first aid room, go straight and turn left."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3",
+          "enunciado": "*Where is the book corner?*",
+          "pasos": [
+            "Ubica **book corner** en el aviso.",
+            "Lee la preposición: **behind**.",
+            "**It is behind the food stand.**"
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Confundir **in front of** (frente a) con **behind** (detrás)."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Hora y datos",
+      "subtituloIndice": "Pedir y comparar información",
+      "textoVoz": "Los horarios y fichas permiten preguntar y comparar datos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "What time is it?"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Hora",
+            "En inglés"
+          ],
+          "filas": [
+            [
+              "8:00",
+              "It's eight o'clock."
+            ],
+            [
+              "8:15",
+              "It's a quarter past eight."
+            ],
+            [
+              "8:30",
+              "It's half past eight."
+            ],
+            [
+              "8:45",
+              "It's a quarter to nine."
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Lee: Museum timetable",
+          "parrafos": [
+            "The science museum opens at 9:00 and closes at 5:30. The planet show starts at half past ten. The robot workshop starts at a quarter past two. The museum is open from Tuesday to Sunday, but it is closed on Mondays."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4",
+          "enunciado": "*What time does the planet show start?*",
+          "pasos": [
+            "Busca **planet show**.",
+            "half past ten es **10:30**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Contrastar",
+          "enunciado": "*Is the museum open on Monday and on Friday?*",
+          "pasos": [
+            "El contraste lo marca **but**.",
+            "**Closed on Monday, open on Friday.**"
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Palabras que contrastan",
+          "parrafos": [
+            "**but** (pero), **and** (y), **or** (o), **also** (también)."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Acciones",
+      "subtituloIndice": "Ahora y en el pasado",
+      "textoVoz": "Fíjate en el tiempo verbal: algo ocurre ahora o ya ocurrió.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Now or before?"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 1.2 · Pistas de tiempo",
+            "pie": "Las palabras de tiempo guían la lectura.",
+            "nodos": [
+              {
+                "titulo": "Every day",
+                "detalle": "She walks to school."
+              },
+              {
+                "titulo": "Right now",
+                "detalle": "She is walking to school."
+              },
+              {
+                "titulo": "Yesterday",
+                "detalle": "She walked to school."
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Verbo",
+            "Presente",
+            "Pasado"
+          ],
+          "filas": [
+            [
+              "go",
+              "go",
+              "went"
+            ],
+            [
+              "have",
+              "have",
+              "had"
+            ],
+            [
+              "see",
+              "see",
+              "saw"
+            ],
+            [
+              "play",
+              "play",
+              "played"
+            ],
+            [
+              "visit",
+              "visit",
+              "visited"
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Lee: A photo caption",
+          "parrafos": [
+            "Look at Diego! Today he is climbing a small hill with his dog. Last Saturday he visited the beach and saw many birds."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6",
+          "enunciado": "*What is Diego doing today?*",
+          "pasos": [
+            "Busca **today** y **is climbing**.",
+            "**He is climbing a small hill.**"
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 7",
+          "enunciado": "*What did he see last Saturday?*",
+          "pasos": [
+            "Pasado de see: **saw**.",
+            "**Many birds.**"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Descripciones",
+      "subtituloIndice": "Personas, cantidades y posesiones",
+      "textoVoz": "Los textos describen cómo son las personas, cuánto hay, qué se necesita y de quién es cada cosa.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Describing"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Función",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              "Persona",
+              "Ana is kind and quiet."
+            ],
+            [
+              "Cómo se hace",
+              "He speaks slowly."
+            ],
+            [
+              "Cantidad",
+              "There are a lot of children."
+            ],
+            [
+              "Necesidad",
+              "We need two boxes. I have to study."
+            ],
+            [
+              "Posesión",
+              "This is her bike. That is Tom's cap."
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Lee: Our class helper",
+          "parrafos": [
+            "Mrs. Rojas is our school nurse. She is calm and friendly. She works carefully. There are twelve beds of plants in her garden, and the children help her. They have to water them every Friday."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 8",
+          "enunciado": "*How does Mrs. Rojas work?*",
+          "pasos": [
+            "La pregunta **How** pide el modo.",
+            "**Carefully** (con cuidado)."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 9",
+          "enunciado": "*What do the children have to do?*",
+          "pasos": [
+            "**have to** marca obligación.",
+            "**Water the plants every Friday.**"
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Leer **child** y **children** como cosas distintas: children es el plural de child."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Practica",
+      "subtituloIndice": "Lee y responde",
+      "textoVoz": "Ahora practica con un texto nuevo. Lee dos veces antes de responder.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "A new text: Sofi's afternoon"
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Sofi's afternoon",
+          "parrafos": [
+            "It is half past four. Sofi is in the town library. The library is between the bank and the bakery. Sofi can read in English, but she can't speak it very fast yet. Yesterday she borrowed three comics. Today she is looking for a book about whales. She has to return all the books on Friday."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Parte A"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "What time is it?",
+            "Where is the library?",
+            "What can Sofi do, and what can't she do yet?",
+            "How many comics did she borrow?"
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Parte B"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "What is she looking for today?",
+            "When does she have to return the books?",
+            "Write T or F: The library is next to a park.",
+            "Find one word from the family of *swim*, *paint* or *help* and invent a sentence with it."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Antes de revisar",
+          "parrafos": [
+            "Subraya en el texto la línea donde está cada respuesta."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Respuestas",
+      "subtituloIndice": "Corrige y repasa",
+      "textoVoz": "Compara tus respuestas y vuelve al texto cuando algo no coincida.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas"
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Parte A"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "It's half past four (4:30).",
+            "It is between the bank and the bakery.",
+            "She can read in English; she can't speak it very fast yet.",
+            "Three comics."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Parte B"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "A book about whales.",
+            "On Friday.",
+            "F: it is between the bank and the bakery.",
+            "Respuesta abierta. Ejemplo: My cousin is a good swimmer."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Resumen",
+          "parrafos": [
+            "Mira el título, busca palabras conocidas, ubica la línea exacta y revisa el tiempo verbal."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia para el OA 5 de Inglés 6.º Básico. Referencias de alcance: Currículum Mineduc y Santillana, Inglés 6.º Básico, texto del estudiante."
+        }
+      ]
+    }
+  ]
+}
