@@ -1595,12 +1595,13 @@
         },
         {
           "oaCodigo": "OA 14",
+          "oaId": "his-5b-oa14",
           "semestre": "S2",
           "unidad": "Módulo 4",
           "semanas": "Sem. 26–27",
           "titulo": "Derechos, deberes ciudadanos y participación en comunidad",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         }
       ]
     },

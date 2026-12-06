@@ -118,6 +118,12 @@ const CLAVES_DETALLADAS: Record<string, ClaveEjercicioServidor> = {
   "his-5b-oa13-c1": { correcta: "b", explicacion: "No se negocia." },
   "his-5b-oa13-c2": { correcta: "a", explicacion: "Se adoptó en 1989; Chile la ratificó en 1990." },
   "his-5b-oa13-c3": { correcta: "c", explicacion: "El Estado debe garantizarlos." },
+  "his-5b-oa14-d1": { correcta: "b", explicacion: "Es una responsabilidad." },
+  "his-5b-oa14-p1": { correcta: "a", explicacion: "Las leyes obligan a todos." },
+  "his-5b-oa14-p2": { correcta: "c", explicacion: "La persona decide el asunto." },
+  "his-5b-oa14-c1": { correcta: "b", explicacion: "Es tolerancia." },
+  "his-5b-oa14-c2": { correcta: "a", explicacion: "El diálogo requiere calma." },
+  "his-5b-oa14-c3": { correcta: "c", explicacion: "Es voluntaria y sin fines de lucro." },
 
   // Inglés OA 1
   "ing1-d1": { correcta: "a", explicacion: "Para caminar en inglés siempre se usa la expresión fija «on foot»." },
