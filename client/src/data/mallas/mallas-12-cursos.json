@@ -1425,30 +1425,33 @@
         },
         {
           "oaCodigo": "OA 7",
+          "oaId": "len-5b-oa7",
           "semestre": "S2",
           "unidad": "Módulo 3",
           "semanas": "Sem. 16–20",
           "titulo": "Evaluación crítica de información en diversos textos y fuentes",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 14",
+          "oaId": "len-5b-oa14",
           "semestre": "S2",
           "unidad": "Módulo 3",
           "semanas": "Sem. 21–23",
           "titulo": "Escritura creativa de narraciones con estructura y conectores",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 15",
+          "oaId": "len-5b-oa15",
           "semestre": "S2",
           "unidad": "Módulo 4",
           "semanas": "Sem. 24–27",
           "titulo": "Escritura de artículos informativos organizados por subtemas",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         }
       ]
     },

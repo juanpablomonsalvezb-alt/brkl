@@ -1,0 +1,606 @@
+{
+  "id": "len-5b-oa15",
+  "oaId": "len-5b-oa15",
+  "curso": "5.º Básico",
+  "asignatura": "Lenguaje y Comunicación",
+  "capituloEtiqueta": "Capítulo 7 · Escribir artículos informativos",
+  "fuenteMineduc": "Currículum Mineduc, Lenguaje y Comunicación 5.º Básico, OA 15. Referencias: Texto Mineduc y Casa del Saber Santillana.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Explicar por escrito",
+      "subtituloIndice": "De qué trata y qué necesitas",
+      "textoVoz": "En esta guía vas a escribir artículos que expliquen un tema con orden y claridad.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "07",
+          "etiquetaUnidad": "Módulo 4 · OA 15",
+          "titulo": "Escribir artículos informativos"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Explicar bien es un regalo para quien lee: ordenas lo que averiguaste para que otra persona lo entienda sin tenerte al lado."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Encontrar la idea principal de un párrafo.",
+            "Distinguir hechos de opiniones.",
+            "Reconocer fuentes de información."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Elegir un tema y dividirlo en subtemas.",
+            "Desarrollar cada subtema con apoyos.",
+            "Escribir introducción, cierre y fuentes."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un **artículo informativo** explica un tema con datos comprobables y lenguaje claro. Aparece en revistas, enciclopedias y sitios de divulgación."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 7.1 · Partes del artículo",
+            "pie": "Cada parte tiene un trabajo propio.",
+            "nodos": [
+              {
+                "titulo": "Título",
+                "detalle": "Anuncia el tema"
+              },
+              {
+                "titulo": "Introducción",
+                "detalle": "Presenta"
+              },
+              {
+                "titulo": "Desarrollo",
+                "detalle": "Subtemas"
+              },
+              {
+                "titulo": "Cierre",
+                "detalle": "Resume"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "Informar no es opinar. Frases como «lo más lindo» se reemplazan por **datos, explicaciones y ejemplos**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Tema",
+      "subtituloIndice": "Elegir y acotar",
+      "textoVoz": "Un tema muy grande no cabe en pocos párrafos. Hay que acotarlo.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "De lo general a lo específico"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Tema amplio",
+            "Tema acotado"
+          ],
+          "filas": [
+            [
+              "Los animales",
+              "Cómo se alimentan las abejas"
+            ],
+            [
+              "El agua",
+              "El ahorro de agua en la casa"
+            ],
+            [
+              "Los deportes",
+              "Reglas básicas del vóleibol"
+            ],
+            [
+              "La salud",
+              "El descanso en la niñez"
+            ]
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Propósito y destinatario"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Antes de investigar, responde: ¿**sobre qué** escribo?, ¿**quién** lo leerá? y ¿**qué** debería saber al terminar?"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Acotar",
+          "enunciado": "Quiero escribir sobre «las plantas».",
+          "pasos": [
+            "Es demasiado amplio.",
+            "Elijo: cómo cuidar un huerto en el balcón.",
+            "Lectores: familias del curso.",
+            "Meta: que sepan cómo empezar."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué «Todo sobre el universo» es un mal tema para cuatro párrafos?",
+          "respuesta": "Porque abarca demasiado; el texto quedaría superficial y desordenado."
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Investigar",
+      "subtituloIndice": "Reunir y registrar datos",
+      "textoVoz": "Busca respuestas en fuentes confiables y anota de dónde salen.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Preguntas guía"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Escribe preguntas sobre tu tema. Después busca respuestas en al menos **dos fuentes** con autor y fecha."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Pregunta",
+            "Nota breve",
+            "Fuente"
+          ],
+          "filas": [
+            [
+              "¿Cuánta luz necesita el huerto?",
+              "Varias horas de sol",
+              "Manual de huertos"
+            ],
+            [
+              "¿Qué plantar primero?",
+              "Hojas como lechuga",
+              "Feriante del barrio (entrevista)"
+            ],
+            [
+              "¿Cada cuánto regar?",
+              "Según la humedad de la tierra",
+              "Manual de huertos"
+            ]
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Tomar notas"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Anota **ideas cortas con tus palabras**. Si copias una frase exacta, ponla entre comillas e indica su autor."
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Copiar párrafos completos. Eso no muestra que entendiste y oculta que las palabras son **de otra persona**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Subtemas",
+      "subtituloIndice": "Organizar antes de redactar",
+      "textoVoz": "Cada subtema será un párrafo con un subtítulo propio.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Del tema a los párrafos"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un **subtema** es un aspecto del tema. Agrupa tus notas por parecido y ponle un **subtítulo** a cada grupo."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Subtítulo",
+            "Responde a",
+            "Notas que van"
+          ],
+          "filas": [
+            [
+              "Un lugar con luz",
+              "¿Dónde ubicarlo?",
+              "sol, ventilación"
+            ],
+            [
+              "Recipientes y tierra",
+              "¿Qué necesito?",
+              "cajones con agujeros, tierra suelta"
+            ],
+            [
+              "Riego y cuidado",
+              "¿Cómo mantenerlo?",
+              "humedad, revisar hojas"
+            ]
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 7.2 · Orden de los subtemas",
+            "pie": "Se ordenan como los necesita el lector.",
+            "pasos": [
+              {
+                "etiqueta": "Primero",
+                "expresion": "Lugar",
+                "detalle": "dónde"
+              },
+              {
+                "etiqueta": "Segundo",
+                "expresion": "Materiales",
+                "detalle": "con qué"
+              },
+              {
+                "etiqueta": "Tercero",
+                "expresion": "Cuidado",
+                "detalle": "cómo seguir"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Nota fuera de lugar",
+          "enunciado": "En «Riego y cuidado» aparece: «mi balcón es mi lugar favorito».",
+          "pasos": [
+            "No habla de riego ni de cuidado.",
+            "Además es una opinión.",
+            "Se **elimina**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Introducción",
+      "subtituloIndice": "Abrir el texto",
+      "textoVoz": "La introducción presenta el tema y anticipa lo que viene.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Dos o tres oraciones"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Una buena **introducción** nombra el tema, despierta interés y adelanta los aspectos que se explicarán."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Introducción modelo",
+          "parrafos": [
+            "¿Te gustaría cosechar tus propias hojas para la ensalada? Un huerto en el balcón puede lograrlo en poco espacio. Aquí conocerás dónde ubicarlo, qué materiales reunir y cómo cuidarlo."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Inicio débil",
+            "Por qué",
+            "Mejor opción"
+          ],
+          "filas": [
+            [
+              "Voy a hablar de cosas.",
+              "No dice el tema.",
+              "Un huerto cabe en un balcón."
+            ],
+            [
+              "El huerto es lo máximo.",
+              "Es opinión.",
+              "Un huerto permite cultivar alimentos en casa."
+            ]
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Qué oración de la introducción modelo anuncia los subtemas?",
+          "respuesta": "La última: nombra la ubicación, los materiales y el cuidado."
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Desarrollo",
+      "subtituloIndice": "Explicar cada subtema",
+      "textoVoz": "Cada párrafo abre con su idea y la apoya con detalles.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Anatomía de un párrafo"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un párrafo de desarrollo tiene una **oración principal** y varias que la apoyan."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Apoyo",
+            "Qué hace",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              "Explicación",
+              "aclara cómo o por qué",
+              "Los agujeros dejan salir el agua sobrante."
+            ],
+            [
+              "Ejemplo",
+              "muestra un caso",
+              "La lechuga crece bien en cajones."
+            ],
+            [
+              "Definición",
+              "dice qué significa algo",
+              "El compost es abono hecho con restos vegetales descompuestos."
+            ],
+            [
+              "Dato",
+              "entrega algo medible",
+              "Se necesita un cajón de unos 20 cm de fondo, según el manual."
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Párrafo modelo",
+          "parrafos": [
+            "**Recipientes y tierra.** El huerto necesita envases que no acumulen agua. Por eso conviene usar cajones con agujeros en la base. La tierra debe ser suelta para que las raíces avancen; se puede mezclar con compost, un abono que se obtiene de restos vegetales."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Meter dos subtemas en un mismo párrafo. Cuando cambias de aspecto, **abre otro**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Lenguaje",
+      "subtituloIndice": "Claridad y conexión",
+      "textoVoz": "Usa palabras precisas y conectores que guíen al lector.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Vocabulario preciso"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Impreciso",
+            "Preciso"
+          ],
+          "filas": [
+            [
+              "la cosa para regar",
+              "la regadera"
+            ],
+            [
+              "poner las plantas",
+              "trasplantar los almácigos"
+            ],
+            [
+              "la parte de abajo",
+              "la base del cajón"
+            ]
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Conectores para explicar"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Función",
+            "Conectores"
+          ],
+          "filas": [
+            [
+              "Ordenar",
+              "en primer lugar, después, finalmente"
+            ],
+            [
+              "Causa",
+              "porque, ya que, debido a"
+            ],
+            [
+              "Consecuencia",
+              "por eso, por lo tanto"
+            ],
+            [
+              "Ejemplificar",
+              "por ejemplo, como"
+            ],
+            [
+              "Aclarar",
+              "es decir, o sea"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Mejorar",
+          "enunciado": "«Hay que regar. Las plantas se secan. Mucha agua es mala».",
+          "pasos": [
+            "Relaciona las ideas.",
+            "«Es necesario regar, **ya que** las plantas pueden secarse; **sin embargo**, el exceso de agua daña las raíces»."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Cierre y edición",
+      "subtituloIndice": "Terminar, citar y revisar",
+      "textoVoz": "El cierre recoge lo principal. Al final van las fuentes.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Conclusión"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La **conclusión** resume las ideas centrales o deja una invitación, sin agregar un tema nuevo."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Cierre modelo",
+          "parrafos": [
+            "En resumen, con luz suficiente, envases adecuados y un riego cuidadoso, un balcón puede transformarse en un pequeño huerto. Empezar con pocas plantas ayuda a aprender."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Anotar las fuentes"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Al final escribe **autor, título, año y tipo de fuente**. En una entrevista, indica a quién preguntaste y cuándo."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 7.3 · Proceso",
+            "pie": "Revisar puede llevarte de vuelta a investigar.",
+            "pasos": [
+              {
+                "etiqueta": "Planificar",
+                "expresion": "Tema",
+                "detalle": "subtemas"
+              },
+              {
+                "etiqueta": "Escribir",
+                "expresion": "Borrador",
+                "detalle": "párrafos"
+              },
+              {
+                "etiqueta": "Revisar",
+                "expresion": "Claridad",
+                "detalle": "y datos"
+              },
+              {
+                "etiqueta": "Publicar",
+                "expresion": "Imagen",
+                "detalle": "y fuentes"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Agregar una imagen que no tiene relación. Debe **ayudar a entender** y llevar una breve explicación."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Practica",
+      "subtituloIndice": "Ejercicios nuevos",
+      "textoVoz": "Practica con un tema nuevo y luego escribe tu artículo.",
+      "bloques": [
+        {
+          "tipo": "recuadro",
+          "titulo": "Notas desordenadas sobre las bibliotecas escolares",
+          "parrafos": [
+            "(1) Se pueden pedir libros por una semana. (2) Hay mesas para estudiar. (3) Para inscribirse se necesita el nombre y el curso. (4) Los préstamos se renuevan en el mesón. (5) Hay un rincón de lectura con cojines."
+          ]
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Agrupa las notas en dos subtemas y ponles subtítulo.",
+            "Escribe una introducción de dos oraciones para ese artículo.",
+            "Cambia por una forma informativa: «La biblioteca es lo más genial del mundo».",
+            "Completa: «Hay que devolver los libros a tiempo, ___ otras personas los esperan».",
+            "Indica qué apoyo es: «Un préstamo es la entrega de un libro por un tiempo limitado».",
+            "Escribe un artículo sobre un tema acotado que te interese: título, introducción, dos o tres subtemas con subtítulo, conclusión y fuentes."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 10,
+      "tituloCorto": "Respuestas",
+      "subtituloIndice": "Comprueba y sintetiza",
+      "textoVoz": "Compara tus respuestas y usa la pauta para tu artículo.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Préstamos: notas **1, 3 y 4**. Espacios: notas **2 y 5**.",
+            "Variable. Ejemplo: «La biblioteca escolar ofrece más que estantes. Aquí conocerás cómo pedir libros y qué espacios puedes usar».",
+            "Variable. Ejemplo: «La biblioteca ofrece préstamos y espacios para estudiar».",
+            "**ya que** o **porque**.",
+            "Es una **definición**.",
+            "Respuesta personal. Revísala con la pauta."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Pauta del artículo",
+            "Sí / No"
+          ],
+          "filas": [
+            [
+              "El título anuncia el tema",
+              "___"
+            ],
+            [
+              "Tiene introducción, desarrollo y conclusión",
+              "___"
+            ],
+            [
+              "Cada párrafo trata un solo subtema",
+              "___"
+            ],
+            [
+              "Usa explicaciones, ejemplos o datos",
+              "___"
+            ],
+            [
+              "Anota las fuentes",
+              "___"
+            ]
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia para el OA 15. Referencias de alcance: Mineduc, Lenguaje y Comunicación 5.º Básico; Santillana, Casa del Saber Lenguaje y Comunicación 5.º."
+        }
+      ]
+    }
+  ]
+}
