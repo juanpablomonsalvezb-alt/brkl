@@ -100,6 +100,12 @@ const CLAVES_DETALLADAS: Record<string, ClaveEjercicioServidor> = {
   "mat-5b-oa15-c1": { correcta: "c", explicacion: "150 - 85 = 65." },
   "mat-5b-oa15-c2": { correcta: "a", explicacion: "Lo que tenía más 450 es 1.200." },
   "mat-5b-oa15-c3": { correcta: "b", explicacion: "x > 8, el primero es 9." },
+  "ing-5b-oa6-d1": { correcta: "b", explicacion: "«Carrot» es zanahoria, una verdura." },
+  "ing-5b-oa6-p1": { correcta: "b", explicacion: "Con she el verbo lleva s y el alimento contable va en plural." },
+  "ing-5b-oa6-p2": { correcta: "a", explicacion: "Your brother equivale a he: se usa does." },
+  "ing-5b-oa6-c1": { correcta: "c", explicacion: "«But» contrasta dos ideas." },
+  "ing-5b-oa6-c2": { correcta: "b", explicacion: "La pregunta con do se responde con do o don't." },
+  "ing-5b-oa6-c3": { correcta: "a", explicacion: "«Breakfast» es el desayuno." },
 
   // Inglés OA 1
   "ing1-d1": { correcta: "a", explicacion: "Para caminar en inglés siempre se usa la expresión fija «on foot»." },

@@ -1647,12 +1647,13 @@
         },
         {
           "oaCodigo": "OA 6",
+          "oaId": "ing-5b-oa6",
           "semestre": "S2",
           "unidad": "Módulo 3",
           "semanas": "Sem. 16–19",
           "titulo": "What We Eat: vocabulario de alimentos, likes / dislikes",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 14",
