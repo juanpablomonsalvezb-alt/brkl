@@ -293,6 +293,84 @@ const MALLA_5B_CURADA: AsignaturaJson[] = [
   },
 ];
 
+// Malla curada de 6.º Básico: cada guía publicada agrega su oaId y pasa a "listo".
+const MALLA_6B_CURADA: AsignaturaJson[] = [
+  {
+    slug: "lenguaje-y-comunicacion",
+    nombre: "Lenguaje y Comunicación",
+    oas: [
+      { oaCodigo: "OA 4", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Analizar aspectos relevantes de las narraciones leídas para profundizar su comprensión", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 5", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Analizar aspectos relevantes de diversos poemas para profundizar su comprensión", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 6", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Leer y comprender textos no literarios (cartas, biografías, relatos históricos, libros y artículos", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 7", semestre: "S2", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Evaluar críticamente la información presente en textos de diversa procedencia", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 14", semestre: "S2", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Escribir creativamente narraciones (relatos de experiencias personales, noticias, cuentos, etc.) que", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 15", semestre: "S2", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Escribir artículos informativos para comunicar información sobre un tema", nucleoExamen: true, estado: "pendiente" },
+    ],
+  },
+  {
+    slug: "matematica",
+    nombre: "Matemática",
+    oas: [
+      { oaCodigo: "OA 2", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Realizar cálculos que involucren las cuatro operaciones en el contexto de la resolución de problemas", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 3", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Demostrar que comprenden el concepto de razón de manera concreta, pictórica y simbólica, en forma manual", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 4", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Demostrar que comprenden el concepto de porcentaje de manera concreta, pictórica y simbólica, de forma", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 5", semestre: "S1", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Demostrar que comprenden las fracciones y los números mixtos", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 8", semestre: "S1", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Resolver problemas rutinarios y no rutinarios que involucren adiciones y sustracciones de fracciones", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 11", semestre: "S1", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Resolver ecuaciones de primer grado con una incógnita, utilizando estrategias como", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 16", semestre: "S2", unidad: "Módulo 3", semanas: "Sem. 16–21", titulo: "Identificar los ángulos que se forman entre dos rectas que se cortan (pares de ángulos opuestos por el", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 18", semestre: "S2", unidad: "Módulo 3", semanas: "Sem. 16–21", titulo: "Calcular la superficie de cubos y paralelepípedos expresando el resultado en 𝑐𝑚2 𝑦 𝑚2", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 19", semestre: "S2", unidad: "Módulo 3", semanas: "Sem. 16–21", titulo: "Calcular el volumen de cubos y paralelepípedos, expresando el resultado en 𝑚𝑚3, 𝑐𝑚3 𝑦 𝑚3", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 23", semestre: "S2", unidad: "Módulo 4", semanas: "Sem. 22–27", titulo: "Conjeturar acerca de la tendencia de resultados obtenidos en repeticiones de un mismo experimento con", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 24", semestre: "S2", unidad: "Módulo 4", semanas: "Sem. 22–27", titulo: "Leer e interpretar gráficos de barra doble y circulares y comunicar sus conclusiones", nucleoExamen: true, estado: "pendiente" },
+    ],
+  },
+  {
+    slug: "ciencias-naturales",
+    nombre: "Ciencias Naturales",
+    oas: [
+      { oaCodigo: "OA 1", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Explicar, a partir de una investigación experimental, los requerimientos de agua, dióxido de carbono y", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 2", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Representar, por medio de modelos, la transferencia de energía y materia desde los organismos", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 5", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Describir y comparar los cambios que se producen en la pubertad en mujeres y hombres, reconociéndola", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 6", semestre: "S1", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Reconocer los beneficios de realizar actividad física en forma regular y de cuidar la higiene corporal", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 8", semestre: "S1", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Explicar que la energía es necesaria para que los objetos cambien y los seres vivos realicen sus", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 11", semestre: "S1", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Clasificar los recursos naturales energéticos en no renovables y renovables y proponer medidas para el", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 13", semestre: "S2", unidad: "Módulo 3", semanas: "Sem. 16–21", titulo: "Demostrar, mediante la investigación experimental, los cambios de estado de la materia, como fusión", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 16", semestre: "S2", unidad: "Módulo 3", semanas: "Sem. 16–21", titulo: "Describir las características de las capas de la Tierra (atmósfera, litósfera e hidrósfera) que", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 18", semestre: "S2", unidad: "Módulo 3", semanas: "Sem. 16–21", titulo: "Explicar las consecuencias de la erosión sobre la superficie de la Tierra, identificando los agentes que", nucleoExamen: true, estado: "pendiente" },
+    ],
+  },
+  {
+    slug: "historia",
+    nombre: "Historia, Geografía y Ciencias Sociales",
+    oas: [
+      { oaCodigo: "OA 1", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Explicar los múltiples antecedentes de la independencia de las colonias americanas y reconocer que la", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 2", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Explicar el desarrollo del proceso de independencia de Chile, considerando actores y bandos que se", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 3", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Describir algunos hitos y procesos de la organización de la república, incluyendo las dificultades y los", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 5", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Describir cómo se conformó el territorio de Chile durante el siglo XIX, considerando colonizaciones", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 7", semestre: "S1", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Explicar y dar ejemplos de la progresiva democratización de la sociedad durante el siglo XX", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 8", semestre: "S1", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Comparar diferentes visiones sobre el quiebre de la democracia en Chile, el régimen o dictadura militar", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 9", semestre: "S1", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Explicar y dar ejemplos de aspectos que se mantienen y aspectos que han cambiado o se han desarrollado", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 11", semestre: "S2", unidad: "Módulo 3", semanas: "Sem. 16–21", titulo: "Caracterizar geográficamente las regiones político- administrativas del país, destacando los rasgos", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 12", semestre: "S2", unidad: "Módulo 3", semanas: "Sem. 16–21", titulo: "Comparar diversos ambientes naturales en Chile (desértico, altiplánico, costero, mediterráneo, andino", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 15", semestre: "S2", unidad: "Módulo 3", semanas: "Sem. 16–21", titulo: "Explicar algunos elementos fundamentales de la organización democrática de Chile, incluyendo", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 16", semestre: "S2", unidad: "Módulo 4", semanas: "Sem. 22–27", titulo: "Reconocer que la Constitución Política de Chile establece la organización política del país y garantiza", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 17", semestre: "S2", unidad: "Módulo 4", semanas: "Sem. 22–27", titulo: "Comprender que todas las personas tienen derechos que deben ser respetados por los pares, la comunidad y", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 18", semestre: "S2", unidad: "Módulo 4", semanas: "Sem. 22–27", titulo: "Explicar que los derechos generan deberes y responsabilidades en las personas e instituciones, y lo", nucleoExamen: true, estado: "pendiente" },
+    ],
+  },
+  {
+    slug: "ingles",
+    nombre: "Inglés",
+    oas: [
+      { oaCodigo: "OA 5", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Leer y demostrar comprensión de textos adaptados y auténticos simples, no literarios, que contengan", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 6", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Leer comprensivamente textos no literarios, como notas, postales, invitaciones, tarjetas de saludo", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 8", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Reaccionar a los textos leídos, expresando opiniones y sentimientos o haciendo conexiones con", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 14", semestre: "S2", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Escribir, de acuerdo a un modelo y con apoyo de lenguaje visual, textos no literarios (como email", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 15", semestre: "S2", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Escribir para realizar las siguientes funciones", nucleoExamen: true, estado: "pendiente" },
+    ],
+  },
+];
+
 const todasMallas: Record<string, AsignaturaJson[]> = {};
 let totalContenidos = 0;
 let totalCarpetasContenidos = 0;
@@ -304,6 +382,8 @@ for (const nivel of NIVELES) {
   const asignaturas =
     nivel.nivelId === "5b"
       ? MALLA_5B_CURADA
+      : nivel.nivelId === "6b"
+      ? MALLA_6B_CURADA
       : parsearTemarioUce(path.join(TEMARIOS_DIR, nivel.archivo), nivel);
 
   todasMallas[nivel.nivelId] = asignaturas;
