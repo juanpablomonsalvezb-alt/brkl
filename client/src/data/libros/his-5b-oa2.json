@@ -8,186 +8,546 @@
   "paginas": [
     {
       "numero": 1,
-      "tituloCorto": "Las empresas de conquista en América",
-      "subtituloIndice": "Cómo se financiaban y organizaban las expediciones del siglo XVI",
-      "textoVoz": "Capítulo tres de Historia. Proceso de conquista de América y Chile. Durante el siglo XVI, expediciones privadas autorizadas por la Corona española recorrieron América buscando riquezas, prestigio y expansión de la fe cristiana. En este capítulo conocerás cómo se organizaron las empresas de conquista y las expediciones de Diego de Almagro y Pedro de Valdivia hacia Chile.",
+      "tituloCorto": "Por qué Europa salió a explorar",
+      "subtituloIndice": "Contexto, motivos y primeros viajes",
+      "textoVoz": "En esta guía sigues el camino de la conquista, desde los viajes de exploración hasta la guerra en el sur de Chile.",
       "bloques": [
         {
           "tipo": "apertura",
-          "numeroCapitulo": "03",
-          "etiquetaUnidad": "Unidad 2 · Expansión europea · OA 2",
-          "titulo": "Proceso de conquista de América y Chile"
+          "numeroCapitulo": "3",
+          "etiquetaUnidad": "Historia · OA 2",
+          "titulo": "La conquista de América y de Chile"
         },
         {
           "tipo": "bajada",
-          "texto": "La conquista de América no fue realizada por un ejército estatal pagado por el rey, sino mediante empresas privadas financiadas por capitanes que firmaban capitulaciones con la Corona española."
+          "texto": "Unos pocos cientos de hombres cambiaron el destino de dos continentes. Para entenderlo hay que mirar sus motivos, sus herramientas y a quienes les hicieron frente."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Que los pueblos originarios de América tenían organización, ciudades y creencias propias.",
+            "Leer líneas de tiempo y ubicar hechos en un siglo.",
+            "Distinguir causas de consecuencias."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Explicar por qué los europeos llegaron a América.",
+            "Describir cómo se organizó una empresa de conquista.",
+            "Relatar la conquista de Chile y la resistencia mapuche."
+          ]
         },
         {
           "tipo": "subtitulo",
-          "texto": "¿Qué era una empresa de conquista?"
+          "texto": "Un continente que Europa no esperaba"
         },
         {
           "tipo": "parrafo",
-          "texto": "A comienzos del siglo XVI, la Corona española no disponía de recursos suficientes para costear por sí sola la ocupación de un continente tan extenso. Por eso permitió que particulares organizaran **empresas de conquista**: proyectos privados en los que un capitán conseguía préstamos, compraba armas, caballos y víveres, y reunía a un grupo de soldados y acompañantes llamado **hueste**."
+          "texto": "A fines del siglo XV, los reinos de Europa buscaban rutas marítimas hacia Asia, de donde llegaban especias, sedas y perfumes. Tras la caída de Constantinopla en 1453, el comercio por tierra se volvió caro e incierto. Portugal avanzó bordeando África y España apostó por navegar hacia el oeste."
         },
         {
           "tipo": "parrafo",
-          "texto": "Antes de partir, el capitán firmaba una **capitulación** con el rey de España. En ese contrato legal, la Corona autorizaba la expedición y prometía títulos de gobernador y tierras al conquistador; a cambio, el capitán debía conquistar en nombre del rey, fundar ciudades, evangelizar a los pueblos originarios y entregar a la Corona el **quinto real** (una quinta parte de los metales preciosos hallados)."
+          "texto": "El 12 de octubre de 1492, **Cristóbal Colón**, con apoyo de los reyes de Castilla y Aragón, llegó a una isla del Caribe creyendo haber alcanzado las Indias. Sus viajes siguientes mostraron que se trataba de un continente desconocido para los europeos. En 1520 **Hernando de Magallanes** cruzó el estrecho que hoy lleva su nombre, y la expedición que él inició dio la primera vuelta al mundo (completada por Juan Sebastián Elcano en 1522)."
         },
         {
           "tipo": "figura",
           "figura": {
-            "tipo": "ilustracion_anotada",
-            "rotulo": "Figura 3.1 · Rutas de conquista y fundación de ciudades en Chile (siglo XVI)",
-            "pie": "Diego de Almagro (1536) cruzó por la Cordillera de los Andes y regresó sin fundar ciudades; Pedro de Valdivia (1541) avanzó por el desierto de Atacama y fundó Santiago con plano de damero.",
-            "imagenSrc": "/images/libros/his-5b-oa2-conquista.jpg",
-            "imagenAlt": "Ilustración histórica en tres escenas: mapa de rutas por la cordillera y el desierto, expedición española llegando al valle y plano colonial en damero con plaza central.",
-            "etiquetas": [
-              { "numero": 1, "titulo": "Rutas hacia Chile", "detalle": "Ruta cordillerana de Almagro (1536) y ruta del desierto de Atacama de Valdivia (1541).", "xPct": 18, "yPct": 42 },
-              { "numero": 2, "titulo": "Hueste de conquista", "detalle": "Expediciones privadas autorizadas por la Corona mediante capitulaciones.", "xPct": 52, "yPct": 58 },
-              { "numero": 3, "titulo": "Plano de damero", "detalle": "Trazado en cuadrícula alrededor de la Plaza de Armas usado al fundar Santiago en 1541.", "xPct": 84, "yPct": 50 }
+            "tipo": "linea_tiempo",
+            "rotulo": "Figura 3.1 · Del viaje de Colón al sur de Chile",
+            "pie": "Cuatro hitos que ordenan la conquista.",
+            "hitos": [
+              {
+                "fecha": "1492",
+                "titulo": "Colón en el Caribe",
+                "detalle": "Primer contacto sostenido entre Europa y América."
+              },
+              {
+                "fecha": "1519",
+                "titulo": "Cortés en México",
+                "detalle": "Comienza la conquista del imperio azteca."
+              },
+              {
+                "fecha": "1532",
+                "titulo": "Pizarro en el Perú",
+                "detalle": "Cae el imperio inca."
+              },
+              {
+                "fecha": "1541",
+                "titulo": "Santiago",
+                "detalle": "Valdivia funda la ciudad el 12 de febrero."
+              }
             ]
           }
         },
         {
           "tipo": "recuadro",
-          "titulo": "Idea clave del capítulo",
+          "titulo": "Idea central",
           "parrafos": [
-            "Una **empresa de conquista** requería tres elementos inseparables: **financiamiento privado**, una **hueste** (soldados, sacerdotes e indígenas auxiliares) y una **capitulación** firmada con la Corona española."
+            "La conquista nació de una mezcla de motivos: **riqueza** (oro y plata), **poder** para la Corona, **evangelización** cristiana y deseo de **prestigio** personal de los conquistadores."
           ]
         }
       ]
     },
     {
       "numero": 2,
-      "tituloCorto": "Caída de los grandes imperios indígenas",
-      "subtituloIndice": "Por qué cayeron los imperios azteca e inca en pocos años",
-      "textoVoz": "Muchos se preguntan cómo grupos de unos cientos de españoles lograron vencer a imperios con millones de habitantes. La respuesta histórica no es una sola causa, sino la suma de varios factores.",
+      "tituloCorto": "Quién ponía el dinero",
+      "subtituloIndice": "Empresas de conquista y capitulaciones",
+      "textoVoz": "La conquista no fue un ejército del rey. Fue una red de contratos y de inversionistas privados.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Factores que explican la caída de Aztecas e Incas"
+          "texto": "Un negocio con permiso real"
         },
         {
           "tipo": "parrafo",
-          "texto": "Entre 1519 y 1521, **Hernán Cortés** lideró la conquista del Imperio azteca en México. Una década después, entre 1532 y 1533, **Francisco Pizarro** conquistó el Imperio inca en el Perú. Aunque los españoles eran muy inferiores en número, lograron imponerse por una combinación de factores políticos, militares y biológicos."
+          "texto": "La Corona española no tenía dinero para pagar una invasión tan lejana. Por eso permitió que un capitán organizara una **empresa de conquista**: reunía socios, pedía préstamos, compraba armas y caballos, y reclutaba soldados que esperaban su parte del botín."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Antes de zarpar, el capitán firmaba con el rey una **capitulación**, es decir, un contrato. La Corona autorizaba la expedición y prometía al jefe el título de gobernador y tierras. A cambio, él debía fundar ciudades, evangelizar y entregar al rey una quinta parte de lo obtenido, el llamado **quinto real**."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 3.2 · Cómo se armaba una expedición",
+            "pie": "Cada paso dependía del anterior.",
+            "pasos": [
+              {
+                "etiqueta": "Contrato",
+                "expresion": "Capitulación",
+                "detalle": "firmada con el rey"
+              },
+              {
+                "etiqueta": "Dinero",
+                "expresion": "Socios y préstamos",
+                "detalle": "el capitán se endeudaba"
+              },
+              {
+                "etiqueta": "Hombres",
+                "expresion": "Soldados y caballos",
+                "detalle": "pagados con promesas de botín"
+              },
+              {
+                "etiqueta": "Viaje",
+                "expresion": "Exploración",
+                "detalle": "con riesgo de perderlo todo"
+              }
+            ]
+          }
         },
         {
           "tipo": "tabla",
-          "columnas": ["Factor", "Cómo influyó en la conquista"],
+          "columnas": [
+            "Actor",
+            "Qué aportaba",
+            "Qué esperaba recibir"
+          ],
           "filas": [
-            ["Alianzas con pueblos enemigos", "Pueblos sometidos por aztecas o incas (como los tlaxcaltecas) se aliaron con los españoles para liberarse de los tributos"],
-            ["Conflictos internos", "En el Imperio inca existía una guerra civil entre los hermanos Atahualpa y Huáscar que debilitó el mando"],
-            ["Enfermedades epidémicas", "La viruela y el sarampión, desconocidos en América, diezmaron rápidamente a la población indígena"],
-            ["Armas y caballos", "Espadas de acero, armaduras, armas de fuego y caballos desconocidos generaron ventaja táctica inicial"]
+            [
+              "Corona",
+              "Permiso, título legal",
+              "Territorios y el quinto real"
+            ],
+            [
+              "Capitán",
+              "Organización y deudas",
+              "Cargo de gobernador y tierras"
+            ],
+            [
+              "Soldado",
+              "Su fuerza y sus armas",
+              "Botín y tierras o indios en encomienda"
+            ],
+            [
+              "Iglesia",
+              "Misioneros y sacerdotes",
+              "Conversión de los pueblos originarios"
+            ]
           ]
         },
         {
-          "tipo": "pausa_reflexiva",
-          "pregunta": "¿Por qué es incorrecto afirmar que los españoles conquistaron América únicamente porque tenían mejores armas?",
-          "respuesta": "Porque los españoles eran pocos cientos frente a miles de guerreros indígenas; sin las alianzas con pueblos rivales, las guerras civiles internas y las epidemias europeas, las armas por sí solas no habrían bastado."
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Calcular el quinto real",
+          "enunciado": "Una expedición reúne oro por 500 monedas. ¿Cuánto le corresponde a la Corona y cuánto queda para repartir?",
+          "pasos": [
+            "El quinto es una de cinco partes iguales: 500 : 5 = 100.",
+            "Quedan 500 - 100 = 400 monedas para el capitán, los socios y los soldados.",
+            "La Corona recibe **100 monedas** y se reparten **400**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Decir que el rey mandó un ejército pagado por el Estado. Los conquistadores eran **empresarios** que arriesgaban su propio patrimonio."
+          ]
         }
       ]
     },
     {
       "numero": 3,
-      "tituloCorto": "La conquista de Chile: Almagro, Valdivia y la resistencia mapuche",
-      "subtituloIndice": "Rutas hacia el sur, fundación de Santiago y la frontera del Biobío",
-      "textoVoz": "Desde el Perú partieron dos expediciones clave hacia Chile: Diego de Almagro en 1536 y Pedro de Valdivia en 1540. A diferencia de México y Perú, en el sur de Chile la conquista encontró una resistencia prolongada.",
+      "tituloCorto": "Dos imperios en pocos años",
+      "subtituloIndice": "Cortés, Pizarro y los factores de la caída",
+      "textoVoz": "Imperios enormes cayeron ante grupos pequeños. La explicación no es una sola.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Dos expediciones con objetivos muy distintos"
+          "texto": "México y Perú"
         },
         {
           "tipo": "parrafo",
-          "texto": "**Diego de Almagro** salió desde el Cusco en 1535 buscando riquezas de oro similares a las del Perú. Cruzó la Cordillera de los Andes con enormes pérdidas humanas por el frío y llegó hasta el valle de Aconcagua en 1536. Al no encontrar grandes tesoros y enfrentar resistencia indígena en Reinohuelén, regresó al Perú por el desierto de Atacama sin fundar ninguna ciudad."
-        },
-        {
-          "tipo": "parrafo",
-          "texto": "**Pedro de Valdivia** partió en 1540 con un propósito diferente: establecerse de forma permanente, fundar ciudades y obtener prestigio como gobernador. Avanzó por la ruta del desierto de Atacama y el **12 de febrero de 1541** fundó **Santiago del Nuevo Extremo** junto al cerro Huelén (hoy Santa Lucía), usando el **plano de damero** (calles rectas en cuadrícula alrededor de una Plaza de Armas)."
+          "texto": "Entre 1519 y 1521, **Hernán Cortés** avanzó desde la costa hasta Tenochtitlan, capital del imperio azteca. Entre 1532 y 1533, **Francisco Pizarro** capturó al inca Atahualpa en Cajamarca y se apoderó del Tahuantinsuyo. En ambos casos los españoles eran muy pocos frente a ejércitos de miles de guerreros."
         },
         {
           "tipo": "tabla",
-          "columnas": ["Aspecto", "Diego de Almagro (1536)", "Pedro de Valdivia (1541)"],
+          "columnas": [
+            "Factor",
+            "Cómo ayudó a los españoles"
+          ],
           "filas": [
-            ["Ruta de ingreso", "Cordillera de los Andes", "Desierto de Atacama"],
-            ["Objetivo principal", "Encontrar riquezas rápidas (oro y plata)", "Conquistar, fundar ciudades y poblar el territorio"],
-            ["Resultado", "Regresó al Perú sin fundar ciudades", "Fundó Santiago (1541), La Serena, Concepción y Valdivia"]
+            [
+              "Alianzas",
+              "Pueblos sometidos por aztecas o incas se sumaron contra ellos"
+            ],
+            [
+              "Divisiones internas",
+              "El imperio inca venía de una guerra entre dos hermanos por el trono"
+            ],
+            [
+              "Enfermedades",
+              "La viruela debilitó a la población y a los líderes"
+            ],
+            [
+              "Tecnología",
+              "Armas de acero, armaduras, pólvora y caballos, desconocidos en América"
+            ],
+            [
+              "Sorpresa",
+              "Los europeos aprovecharon encuentros pacíficos para capturar al jefe"
+            ]
           ]
         },
         {
-          "tipo": "alerta",
-          "titulo": "Error frecuente en el Examen Libre",
-          "parrafos": [
-            "No confundas la resistencia en Chile con la de los imperios azteca o inca. El pueblo **mapuche** no tenía un emperador central que capturar: estaba organizado en comunidades autónomas que se unían bajo líderes militares (toquis) como **Lautaro** y **Caupolicán**, lo que impidió el dominio español al sur del río Biobío."
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué no basta con decir que los españoles tenían mejores armas?",
+          "respuesta": "Porque eran muy pocos. Sin aliados indígenas, sin las divisiones internas de los imperios y sin las epidemias, las armas por sí solas no habrían bastado."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Ordenar causas",
+          "enunciado": "Clasifica estos factores como políticos, biológicos o tecnológicos: alianzas con pueblos sometidos, viruela, caballos.",
+          "pasos": [
+            "Las alianzas dependen de decisiones entre pueblos: **político**.",
+            "La viruela es una enfermedad: **biológico**.",
+            "Los caballos son un recurso material: **tecnológico**."
           ]
         }
       ]
     },
     {
       "numero": 4,
-      "tituloCorto": "Ejemplos resueltos graduados",
-      "subtituloIndice": "Comparación histórica y análisis de fuentes tipo Examen Libre",
-      "textoVoz": "Practiquemos tres preguntas graduadas sobre la conquista de América y Chile para reforzar cómo responder con argumentos históricos claros.",
+      "tituloCorto": "Almagro y Valdivia",
+      "subtituloIndice": "Dos expediciones a Chile",
+      "textoVoz": "Primero vino un intento fallido y después una fundación que se quedó.",
       "bloques": [
         {
-          "tipo": "ejemplo",
-          "kicker": "Ejemplo 1 · Comparar Almagro y Valdivia (nivel básico)",
-          "enunciado": "¿Cuál fue la principal diferencia entre la expedición de Diego de Almagro (1536) y la de Pedro de Valdivia (1541) en Chile?",
-          "pasos": [
-            "Almagro ingresó por la **Cordillera de los Andes** buscando oro rápido y regresó al Perú sin fundar ciudades.",
-            "Valdivia ingresó por el **desierto de Atacama** con el propósito de **fundar ciudades y establecerse**, fundando Santiago el 12 de febrero de 1541."
+          "tipo": "subtitulo",
+          "texto": "Almagro, 1535 a 1537"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "**Diego de Almagro** salió del Cusco en 1535 atraído por noticias de oro. Cruzó la cordillera por pasos altos, con frío extremo y muchas muertes entre sus hombres y los indígenas que lo acompañaban. Llegó al valle de Aconcagua, no halló grandes tesoros y regresó al Perú por el desierto de Atacama."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Valdivia, desde 1540"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "**Pedro de Valdivia** tenía otro objetivo: asentarse. Avanzó por el desierto de Atacama con un grupo pequeño pero preparado, con animales y semillas. El **12 de febrero de 1541** fundó **Santiago del Nuevo Extremo**, al pie del cerro Huelén (hoy Santa Lucía). Luego se fundaron La Serena (1544), Concepción (1550), Valdivia (1552) y otras ciudades del sur."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Aspecto",
+            "Almagro",
+            "Valdivia"
+          ],
+          "filas": [
+            [
+              "Año de salida",
+              "1535",
+              "1540"
+            ],
+            [
+              "Propósito",
+              "Hallar oro rápido",
+              "Fundar ciudades y gobernar"
+            ],
+            [
+              "Resultado",
+              "Regresó sin establecerse",
+              "Fundó Santiago en 1541"
+            ]
           ]
         },
         {
           "tipo": "ejemplo",
-          "kicker": "Ejemplo 2 · Rol de la capitulación (nivel intermedio)",
-          "enunciado": "Si las empresas de conquista eran financiadas con dinero privado, ¿por qué los capitanes necesitaban firmar una capitulación con el rey de España?",
+          "kicker": "Ejemplo 3 · Calcular un intervalo",
+          "enunciado": "¿Cuántos años pasaron entre la salida de Almagro y la fundación de Santiago?",
           "pasos": [
-            "Porque sin la **capitulación**, la expedición era ilegal ante la Corona y el capitán no podía reclamar títulos ni tierras.",
-            "El contrato otorgaba legitimidad legal al conquistador y aseguraba al rey el dominio político del territorio y el cobro del **quinto real**."
+            "Salida: 1535. Fundación: 1541.",
+            "1541 - 1535 = 6.",
+            "Pasaron **6 años**."
           ]
         },
         {
-          "tipo": "ejemplo",
-          "kicker": "Ejemplo 3 · Resistencia mapuche (estilo Examen Libre MINEDUC)",
-          "enunciado": "¿Por qué la conquista de Chile al sur del río Biobío resultó mucho más difícil y prolongada para los españoles que la conquista del Imperio inca?",
-          "pasos": [
-            "En el Imperio inca, al capturar al emperador (Atahualpa), los españoles desarticularon el mando centralizado.",
-            "En cambio, el pueblo **mapuche** tenía una organización descentralizada en comunidades familiares (lof) que conocían el territorio, adoptaron rápidamente el uso del caballo y mantuvieron la **Guerra de Arauco** por siglos."
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Pensar que Almagro fundó ciudades en Chile. No lo hizo: su expedición fue de exploración y fracasó en su objetivo."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Para recordar",
+          "parrafos": [
+            "Valdivia triunfó donde Almagro no porque **planificó asentamiento permanente**: fundó ciudades y organizó el abastecimiento."
           ]
         }
       ]
     },
     {
       "numero": 5,
-      "tituloCorto": "Síntesis final del capítulo",
-      "subtituloIndice": "Claves históricas para repasar antes de la evaluación",
-      "textoVoz": "Cierra este capítulo verificando las cinco ideas fundamentales sobre las empresas de conquista y la llegada española a Chile.",
+      "tituloCorto": "La resistencia mapuche",
+      "subtituloIndice": "Un pueblo que defendió su territorio",
+      "textoVoz": "Al sur del río Biobío, los españoles no encontraron un imperio que conquistar, sino un pueblo con otra forma de organizarse.",
       "bloques": [
         {
+          "tipo": "subtitulo",
+          "texto": "Cómo se organizaban los mapuche"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los mapuche no tenían un rey ni un Estado central. Vivían en comunidades dirigidas por **lonkos** y se unían bajo un jefe de guerra, el **toki**, solo cuando enfrentaban una amenaza. Esa flexibilidad hizo difícil derrotarlos: si caía un jefe, otro asumía el mando."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Aprendieron pronto a usar el **caballo** y adaptaron sus tácticas al terreno. **Lautaro**, joven que había servido en el campamento de Valdivia, aplicó lo aprendido sobre el modo de combatir de los españoles. En diciembre de 1553, en la batalla de **Tucapel**, los mapuche vencieron y Valdivia murió."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 3.3 · Por qué la resistencia fue duradera",
+            "pie": "Cuatro rasgos que se reforzaban entre sí.",
+            "nodos": [
+              {
+                "titulo": "Organización flexible",
+                "detalle": "Sin un centro único que conquistar"
+              },
+              {
+                "titulo": "Conocimiento del terreno",
+                "detalle": "Bosques, ríos y cerros del sur"
+              },
+              {
+                "titulo": "Adopción del caballo",
+                "detalle": "Movilidad y rapidez"
+              },
+              {
+                "titulo": "Alianzas entre comunidades",
+                "detalle": "Reunión de guerreros ante el peligro"
+              }
+            ]
+          }
+        },
+        {
           "tipo": "pausa_reflexiva",
-          "pregunta": "¿Por qué los españoles trazaban las ciudades nuevas con un plano de damero alrededor de la Plaza de Armas?",
-          "respuesta": "Porque la cuadrícula permitía repartir los terrenos (solares) de manera ordenada y concentrar alrededor de la plaza los poderes principales: la iglesia, el cabildo y la casa del gobernador."
+          "pregunta": "¿Por qué conquistar un imperio centralizado fue más rápido que conquistar a los mapuche?",
+          "respuesta": "Porque al capturar al jefe de un imperio se controlaba un Estado entero. Entre los mapuche el poder estaba repartido, y cada comunidad debía ser enfrentada por separado."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Comparar resistencias",
+          "enunciado": "Compara el Tahuantinsuyo con la sociedad mapuche respecto del poder político.",
+          "pasos": [
+            "Inca: un gobernante supremo, capturado en 1532.",
+            "Mapuche: lonkos de cada comunidad y un toki solo en guerra.",
+            "Capturar al jefe resultó **decisivo en el imperio inca** y **poco útil entre los mapuche**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "La guerra de Arauco",
+      "subtituloIndice": "Una frontera durante siglos",
+      "textoVoz": "La guerra se prolongó mucho más que la conquista de los grandes imperios.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Etapas de una guerra larga"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Tras la muerte de Valdivia, la guerra siguió con victorias y derrotas para ambos lados. En 1598, en **Curalaba**, los mapuche vencieron a las fuerzas del gobernador Martín García Óñez de Loyola, y en los años siguientes se destruyeron o abandonaron varias ciudades del sur. El río **Biobío** se transformó en una **frontera** entre el territorio español y el mapuche."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Con el tiempo, la guerra abierta dio paso a negociaciones. En los **parlamentos**, encuentros entre autoridades españolas y lonkos, se acordaban paces y se regulaba el comercio. El de **Quilín**, en 1641, es uno de los más recordados, pues la Corona reconoció la frontera."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "linea_tiempo",
+            "rotulo": "Figura 3.4 · Hitos de la guerra de Arauco",
+            "pie": "De la muerte de Valdivia al reconocimiento de la frontera.",
+            "hitos": [
+              {
+                "fecha": "1553",
+                "titulo": "Tucapel",
+                "detalle": "Muere Valdivia en batalla."
+              },
+              {
+                "fecha": "1598",
+                "titulo": "Curalaba",
+                "detalle": "Derrota española; caen ciudades del sur."
+              },
+              {
+                "fecha": "1641",
+                "titulo": "Quilín",
+                "detalle": "Parlamento que reconoce el Biobío como frontera."
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Medir una duración",
+          "enunciado": "¿Cuántos años pasaron entre Tucapel y el parlamento de Quilín?",
+          "pasos": [
+            "Tucapel: 1553. Quilín: 1641.",
+            "1641 - 1553 = 88.",
+            "Pasaron **88 años**, casi un siglo."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Creer que la conquista de Chile terminó con la fundación de Santiago. La guerra con los mapuche continuó por generaciones."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "La resistencia mapuche fue eficaz por su organización y su conocimiento del territorio. Por eso el Estado español terminó **negociando** una frontera."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Practica con respuestas",
+      "subtituloIndice": "Ejercicios nuevos para comprobar lo aprendido",
+      "textoVoz": "Responde primero por escrito y luego revisa la respuesta modelo.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejercicios"
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "1. Un capitán firma una capitulación con el rey. Explica con tus palabras qué significa y qué se comprometía a hacer.",
+          "respuesta": "Es un contrato en que el rey autoriza la expedición y premia al jefe con títulos y tierras. A cambio, el capitán debe fundar ciudades, evangelizar y entregar el quinto real."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "2. Una expedición consigue 800 monedas de oro. Calcula el quinto real y lo que se reparte.",
+          "respuesta": "800 : 5 = 160 monedas para la Corona. Se reparten 800 - 160 = 640 monedas."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "3. Nombra dos factores que expliquen la caída del imperio inca y clasifícalos.",
+          "respuesta": "Por ejemplo: la guerra entre dos hermanos por el trono (político) y la viruela (biológico)."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "4. ¿Qué diferencia hay entre el propósito de Almagro y el de Valdivia?",
+          "respuesta": "Almagro buscaba oro rápido y volvió al Perú. Valdivia quería asentarse y fundar ciudades."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "5. Si Santiago se fundó en 1541, ¿cuántos años tenía en 1641?",
+          "respuesta": "1641 - 1541 = 100. Tenía 100 años."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "6. ¿Por qué los parlamentos fueron una señal de que Chile no cayó bajo control español pleno?",
+          "respuesta": "Porque obligaron a pactar con los lonkos y a aceptar una frontera, algo impensable frente a un pueblo vencido."
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Síntesis y repaso",
+      "subtituloIndice": "Lo esencial para el Examen Libre",
+      "textoVoz": "Cierra la guía ordenando ideas, fechas y causas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Mapa de ideas"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 3.5 · Resumen del proceso",
+            "pie": "Del motivo al resultado.",
+            "nodos": [
+              {
+                "titulo": "Motivos",
+                "detalle": "Riqueza, poder, evangelización y prestigio"
+              },
+              {
+                "titulo": "Medios",
+                "detalle": "Empresas privadas con capitulación real"
+              },
+              {
+                "titulo": "Resultado en América",
+                "detalle": "Caen aztecas e incas por varios factores a la vez"
+              },
+              {
+                "titulo": "Resultado en Chile",
+                "detalle": "Santiago en 1541 y guerra larga con los mapuche"
+              }
+            ]
+          }
         },
         {
           "tipo": "subtitulo",
-          "texto": "Ideas esenciales para el Examen Libre"
+          "texto": "Ideas esenciales"
         },
         {
           "tipo": "lista_numerada",
           "items": [
-            "Las empresas de conquista eran privadas, pero autorizadas por la Corona mediante **capitulaciones**.",
-            "Alianzas con pueblos enemigos, guerras civiles, epidemias y armamento explican la caída de aztecas e incas.",
-            "Diego de Almagro (1536) exploró Chile por la cordillera sin fundar ciudades; Pedro de Valdivia (1541) llegó por el desierto y fundó Santiago.",
-            "Las ciudades coloniales se trazaban en **plano de damero** alrededor de la Plaza de Armas.",
-            "La organización descentralizada y táctica del pueblo mapuche consolidó una frontera natural en el río Biobío."
+            "La conquista fue realizada por **empresas privadas** autorizadas mediante capitulaciones.",
+            "Cortés (1519 a 1521) y Pizarro (1532 a 1533) vencieron por **varios factores**: alianzas, divisiones, enfermedades y tecnología.",
+            "Almagro **exploró** Chile en 1535 y 1536; Valdivia **fundó Santiago** en febrero de 1541.",
+            "La **resistencia mapuche** se apoyó en su organización flexible y en el conocimiento del territorio.",
+            "Tucapel (1553) y Curalaba (1598) marcaron derrotas españolas; el parlamento de Quilín (1641) reconoció una **frontera**."
           ]
         },
         {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Pregunta de cierre: ¿por qué decimos que la conquista de Chile fue distinta de la de México y el Perú?",
+          "respuesta": "Porque en Chile no existía un imperio centralizado que sometiera a los demás pueblos y la resistencia mapuche mantuvo una frontera por siglos."
+        },
+        {
           "tipo": "fuente",
-          "texto": "Fuente curricular: Ministerio de Educación de Chile (2026). Historia, Geografía y Ciencias Sociales 5.º Básico, Guía Digital del Docente Tomo 1, Unidad 2. Objetivo de Aprendizaje OA 2."
+          "texto": "Elaboración propia para el OA 2. Referencias de alcance: Mineduc, Historia, Geografía y Ciencias Sociales 5.º Básico, Unidad 2; Santillana, Casa del Saber Sociedad 5.º."
         }
       ]
     }
