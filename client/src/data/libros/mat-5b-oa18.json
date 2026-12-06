@@ -1,0 +1,546 @@
+{
+  "id": "mat-5b-oa18",
+  "oaId": "mat-5b-oa18",
+  "curso": "5.º Básico",
+  "asignatura": "Matemática",
+  "capituloEtiqueta": "Capítulo 14 · Congruencia e isometrías",
+  "fuenteMineduc": "Currículum Mineduc, Matemática 5.º Básico, OA 18. Referencias: Texto del estudiante y Casa del Saber Santillana.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Mover sin deformar",
+      "subtituloIndice": "De qué trata y qué necesitas",
+      "textoVoz": "En esta guía vas a mover figuras sin cambiar su forma ni su tamaño.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "14",
+          "etiquetaUnidad": "Geometría · OA 18",
+          "titulo": "Congruencia y transformaciones isométricas"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Dos baldosas iguales pueden estar corridas, giradas o dadas vuelta y seguir siendo la misma figura en tamaño y forma."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Ubicar puntos en el plano cartesiano.",
+            "Medir lados con regla y ángulos con transportador.",
+            "Reconocer triángulos y cuadriláteros."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Decidir si dos figuras son congruentes.",
+            "Trasladar, reflejar y rotar figuras.",
+            "Anticipar las nuevas coordenadas de un punto."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Dos figuras son **congruentes** si al ponerlas una sobre otra calzan exactamente, aunque haya que correr, girar o voltear una de ellas."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 14.1 · Tres movimientos",
+            "pie": "Ninguno cambia las medidas.",
+            "nodos": [
+              {
+                "titulo": "Traslación",
+                "detalle": "Deslizar"
+              },
+              {
+                "titulo": "Reflexión",
+                "detalle": "Voltear como en un espejo"
+              },
+              {
+                "titulo": "Rotación",
+                "detalle": "Girar en torno a un punto"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "Una **transformación isométrica** mueve una figura y conserva sus longitudes y sus ángulos."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Congruencia",
+      "subtituloIndice": "Lados y ángulos correspondientes",
+      "textoVoz": "Para saber si dos figuras son congruentes, compara los lados y los ángulos que calzan entre sí.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Partes que se corresponden"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Cuando dos figuras congruentes calzan, cada vértice tiene su **correspondiente**. Los lados correspondientes miden igual y los ángulos correspondientes también."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Triángulo ABC",
+            "Triángulo DEF"
+          ],
+          "filas": [
+            [
+              "AB = 3 cm",
+              "DE = 3 cm"
+            ],
+            [
+              "BC = 4 cm",
+              "EF = 4 cm"
+            ],
+            [
+              "CA = 5 cm",
+              "FD = 5 cm"
+            ],
+            [
+              "ángulo B = 90°",
+              "ángulo E = 90°"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Hallar una medida",
+          "enunciado": "ABC y DEF son congruentes, con A, B y C correspondientes a D, E y F. Si BC = 7 cm, ¿cuánto mide EF?",
+          "pasos": [
+            "B corresponde a E y C corresponde a F.",
+            "BC calza con EF.",
+            "**EF = 7 cm**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Misma forma, otro tamaño",
+          "enunciado": "Un cuadrado de lado 2 cm y otro de lado 4 cm, ¿son congruentes?",
+          "pasos": [
+            "Tienen la misma forma.",
+            "Sus lados no miden lo mismo.",
+            "**No** son congruentes."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Pensar que una figura girada deja de ser congruente. La posición no importa; importan las **medidas**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Construir congruentes",
+      "subtituloIndice": "Qué datos bastan para copiar una figura",
+      "textoVoz": "Para copiar un triángulo necesitas tres datos bien elegidos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Copiar un triángulo"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Basta con una de estas tres combinaciones de datos:"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Las medidas de los **tres lados**.",
+            "**Dos lados** y el ángulo que forman entre ellos.",
+            "**Un lado** y los dos ángulos de sus extremos."
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 14.2 · Copiar con dos lados y un ángulo",
+            "pie": "Datos: dos lados (5 cm, 3 cm) y 60° entre ambos.",
+            "pasos": [
+              {
+                "etiqueta": "Base",
+                "expresion": "5 cm",
+                "detalle": "con regla"
+              },
+              {
+                "etiqueta": "Ángulo",
+                "expresion": "60°",
+                "detalle": "con transportador"
+              },
+              {
+                "etiqueta": "Segundo lado",
+                "expresion": "3 cm",
+                "detalle": "sobre el ángulo"
+              },
+              {
+                "etiqueta": "Cerrar",
+                "expresion": "unir extremos",
+                "detalle": "tercer lado"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "¿Y los cuadriláteros?"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Conocer los cuatro lados **no basta**: la figura puede inclinarse. Se agrega un dato, como un ángulo o una diagonal."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Cuatro lados iguales",
+          "enunciado": "Un cuadrado y un rombo tienen todos sus lados de 4 cm. ¿Son congruentes?",
+          "pasos": [
+            "Los lados coinciden.",
+            "El cuadrado tiene ángulos de 90°; el rombo puede tener 60° y 120°.",
+            "**No** son congruentes si sus ángulos difieren."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Plano cartesiano",
+      "subtituloIndice": "Coordenadas para seguir los movimientos",
+      "textoVoz": "Cada punto del plano se nombra con dos números: primero la distancia horizontal y después la vertical.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Leer coordenadas"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En el punto **(x, y)**, el primer número indica cuánto avanzar hacia la derecha desde el origen (0, 0), y el segundo cuánto subir."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Punto",
+            "Derecha",
+            "Arriba"
+          ],
+          "filas": [
+            [
+              "(4, 1)",
+              "4",
+              "1"
+            ],
+            [
+              "(1, 4)",
+              "1",
+              "4"
+            ],
+            [
+              "(0, 3)",
+              "0",
+              "3"
+            ],
+            [
+              "(5, 0)",
+              "5",
+              "0"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · El orden importa",
+          "enunciado": "¿Son el mismo punto (2, 6) y (6, 2)?",
+          "pasos": [
+            "(2, 6): 2 a la derecha y 6 arriba.",
+            "(6, 2): 6 a la derecha y 2 arriba.",
+            "Son **puntos distintos**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Cuarto vértice",
+          "enunciado": "Un rectángulo tiene vértices (1, 1), (6, 1) y (6, 4). ¿Cuál falta?",
+          "pasos": [
+            "Debe estar sobre (1, 1): x = 1.",
+            "A la misma altura que (6, 4): y = 4.",
+            "El vértice es **(1, 4)**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Traslación",
+      "subtituloIndice": "Deslizar una figura",
+      "textoVoz": "Trasladar es deslizar. Todos los puntos avanzan lo mismo y en la misma dirección.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Todos los puntos se mueven igual"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En una **traslación** cada vértice se desplaza la misma cantidad. La figura no gira ni se voltea."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Movimiento",
+            "Cambio en (x, y)"
+          ],
+          "filas": [
+            [
+              "a unidades a la derecha",
+              "(x + a, y)"
+            ],
+            [
+              "a unidades a la izquierda",
+              "(x - a, y)"
+            ],
+            [
+              "b unidades arriba",
+              "(x, y + b)"
+            ],
+            [
+              "b unidades abajo",
+              "(x, y - b)"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Trasladar un triángulo",
+          "enunciado": "Traslada A(1, 1), B(3, 1), C(1, 4) 4 unidades a la derecha y 2 arriba.",
+          "pasos": [
+            "A' = (5, 3).",
+            "B' = (7, 3).",
+            "C' = (5, 6)."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 7 · Descubrir el movimiento",
+          "enunciado": "El punto (6, 5) pasó a (2, 8). ¿Qué traslación fue?",
+          "pasos": [
+            "En x: de 6 a 2, son 4 a la izquierda.",
+            "En y: de 5 a 8, son 3 arriba."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Mover solo un vértice, o contar el espacio **entre** las figuras. Se mide desde un vértice hasta su correspondiente."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Reflexión",
+      "subtituloIndice": "Voltear respecto de un eje",
+      "textoVoz": "Reflejar es como mirarse en un espejo. Cada punto queda a la misma distancia del eje, al otro lado.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "El eje de reflexión"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En una **reflexión**, la imagen de cada punto queda tan lejos del **eje** como el original, en dirección perpendicular a él. La figura queda invertida."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 14.3 · Reflejar el punto (2, 3) respecto de la recta vertical x = 5",
+            "pie": "Se cuenta la distancia al eje y se repite al otro lado.",
+            "pasos": [
+              {
+                "etiqueta": "Punto",
+                "expresion": "(2, 3)",
+                "detalle": "original"
+              },
+              {
+                "etiqueta": "Distancia",
+                "expresion": "5 - 2 = 3",
+                "detalle": "hasta el eje"
+              },
+              {
+                "etiqueta": "Imagen",
+                "expresion": "(8, 3)",
+                "detalle": "5 + 3 = 8"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 8 · Eje horizontal",
+          "enunciado": "Refleja (4, 7) respecto de la recta y = 4.",
+          "pasos": [
+            "El punto está 3 unidades sobre el eje.",
+            "La imagen queda 3 bajo el eje: 4 - 3 = 1.",
+            "**(4, 1)**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 9 · Punto sobre el eje",
+          "enunciado": "¿Cuál es la imagen de (5, 2) con eje x = 5?",
+          "pasos": [
+            "Su distancia al eje es 0.",
+            "Se queda en **(5, 2)**."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Si una figura tiene un eje de simetría y se refleja en él, ¿qué se ve?",
+          "respuesta": "La figura vuelve a ocupar exactamente el mismo lugar, porque una mitad es el reflejo de la otra."
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Rotación",
+      "subtituloIndice": "Girar en torno a un punto",
+      "textoVoz": "Rotar es girar una figura alrededor de un punto fijo. Fíjate en centro, ángulo y sentido.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Centro, ángulo y sentido"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En una **rotación** cada punto gira el mismo ángulo en torno al **centro** y mantiene su distancia a él. El sentido puede ser **horario**, como el reloj, o **antihorario**."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Giro",
+            "Fracción de vuelta"
+          ],
+          "filas": [
+            [
+              "90°",
+              "un cuarto"
+            ],
+            [
+              "180°",
+              "media vuelta"
+            ],
+            [
+              "270°",
+              "tres cuartos"
+            ],
+            [
+              "360°",
+              "vuelta completa"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 10 · Cuarto de vuelta",
+          "enunciado": "El punto P está 3 unidades a la derecha del centro C(5, 5). Gíralo 90° antihorario.",
+          "pasos": [
+            "P = (8, 5).",
+            "Al girar un cuarto antihorario, lo que estaba a la derecha queda arriba.",
+            "P' = **(5, 8)**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 11 · Media vuelta",
+          "enunciado": "Gira (8, 5) en 180° con centro (5, 5).",
+          "pasos": [
+            "Estaba 3 a la derecha.",
+            "Queda 3 a la izquierda: **(2, 5)**.",
+            "En media vuelta el sentido no cambia el resultado."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Giro completo",
+          "parrafos": [
+            "Con **360°** la figura regresa a su posición inicial."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Reconocer",
+      "subtituloIndice": "Identificar qué movimiento se usó",
+      "textoVoz": "Para descubrir el movimiento, observa si la figura se deslizó, se invirtió o se inclinó.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Pistas para decidir"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 14.4 · Cómo reconocer",
+            "pie": "Compara la figura original con su imagen.",
+            "nodos": [
+              {
+                "titulo": "Misma orientación",
+                "detalle": "Traslación"
+              },
+              {
+                "titulo": "Invertida como espejo",
+                "detalle": "Reflexión"
+              },
+              {
+                "titulo": "Inclinada en torno a un punto",
+                "detalle": "Rotación"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 12 · Dos movimientos seguidos",
+          "enunciado": "El punto (1, 2) se traslada 3 a la derecha y luego se refleja en la recta x = 6. ¿Dónde queda?",
+          "pasos": [
+            "Traslación: (4, 2).",
+            "Distancia al eje: 6 - 4 = 2.",
+            "Imagen: **(8, 2)**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 13 · Perímetro de la imagen",
+          "enunciado": "Un rectángulo de 6 cm por 2 cm se rota 90°. ¿Cuál es el perímetro de su imagen?",
+          "pasos": [
+            "Las medidas se conservan.",
+            "2 · (6 + 2) = **16 cm**."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Para recordar",
+          "parrafos": [
+            "Trasladar, reflejar y rotar producen figuras **congruentes** con la original. Agrandar o achicar **no** es una isometría."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia para el OA 18. Referencias de alcance: Mineduc, texto del estudiante 5.º Básico, Tomo 2 capítulo 14; Santillana, Casa del Saber Matemática 5.º."
+        }
+      ]
+    }
+  ]
+}
