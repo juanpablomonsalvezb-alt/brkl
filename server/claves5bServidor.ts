@@ -100,6 +100,12 @@ const CLAVES_DETALLADAS: Record<string, ClaveEjercicioServidor> = {
   "mat-5b-oa15-c1": { correcta: "c", explicacion: "150 - 85 = 65." },
   "mat-5b-oa15-c2": { correcta: "a", explicacion: "Lo que tenía más 450 es 1.200." },
   "mat-5b-oa15-c3": { correcta: "b", explicacion: "x > 8, el primero es 9." },
+  "mat-5b-oa17-d1": { correcta: "b", explicacion: "Mide 90 grados." },
+  "mat-5b-oa17-p1": { correcta: "c", explicacion: "Las paralelas no se cortan." },
+  "mat-5b-oa17-p2": { correcta: "a", explicacion: "El trapecio tiene un par." },
+  "mat-5b-oa17-c1": { correcta: "b", explicacion: "6 caras forman 3 pares." },
+  "mat-5b-oa17-c2": { correcta: "a", explicacion: "90° define la perpendicularidad." },
+  "mat-5b-oa17-c3": { correcta: "c", explicacion: "Son 3 además de ella." },
 
   // Inglés OA 1
   "ing1-d1": { correcta: "a", explicacion: "Para caminar en inglés siempre se usa la expresión fija «on foot»." },
