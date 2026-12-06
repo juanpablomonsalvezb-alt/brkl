@@ -1,0 +1,478 @@
+{
+  "id": "mat-5b-oa22",
+  "oaId": "mat-5b-oa22",
+  "curso": "5.º Básico",
+  "asignatura": "Matemática",
+  "capituloEtiqueta": "Capítulo 16 · Áreas",
+  "fuenteMineduc": "Currículum Mineduc, Matemática 5.º Básico, OA 22. Referencias: Texto del estudiante y Casa del Saber Santillana.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Cubrir una superficie",
+      "subtituloIndice": "De qué trata y qué necesitas",
+      "textoVoz": "En esta guía vas a calcular áreas de paralelogramos, triángulos y trapecios, y a estimar áreas irregulares.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "16",
+          "etiquetaUnidad": "Medición · OA 22",
+          "titulo": "Áreas de triángulos, paralelogramos y trapecios"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Si recortas una figura y reordenas sus partes sin encimarlas, la forma cambia, pero la superficie cubierta es la misma."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Calcular el área de un rectángulo.",
+            "Reconocer lados paralelos y perpendiculares.",
+            "Multiplicar y dividir por 2."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Identificar base y altura.",
+            "Calcular tres tipos de áreas.",
+            "Estimar figuras irregulares."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El **área** es la medida de una superficie. Se expresa en unidades cuadradas, como **cm²** o **m²**."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Punto de partida",
+          "parrafos": [
+            "Área del rectángulo = **largo · ancho**. Un rectángulo de 7 cm por 3 cm tiene 21 cm²."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Confundir **perímetro** (borde, en cm) con **área** (superficie, en cm²)."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Base y altura",
+      "subtituloIndice": "Dos medidas que forman ángulo recto",
+      "textoVoz": "La altura siempre forma un ángulo recto con la base o con su prolongación.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Qué es la altura"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La **base** es el lado que eliges como apoyo. La **altura** es la distancia **perpendicular** desde la base hasta el lado paralelo o el vértice opuesto."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 16.1 · Reconocer la altura",
+            "pie": "No siempre coincide con un lado.",
+            "nodos": [
+              {
+                "titulo": "En el rectángulo",
+                "detalle": "Es uno de los lados"
+              },
+              {
+                "titulo": "En una figura inclinada",
+                "detalle": "Es un segmento recto interior"
+              },
+              {
+                "titulo": "En una muy inclinada",
+                "detalle": "Puede caer fuera de la figura"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Figura",
+            "Base",
+            "Altura"
+          ],
+          "filas": [
+            [
+              "Rectángulo",
+              "un lado",
+              "lado contiguo"
+            ],
+            [
+              "Paralelogramo",
+              "un lado",
+              "distancia al lado paralelo"
+            ],
+            [
+              "Triángulo",
+              "un lado",
+              "distancia al vértice opuesto"
+            ],
+            [
+              "Trapecio",
+              "dos lados paralelos",
+              "distancia entre ellos"
+            ]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Usar el lado **inclinado** como altura."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Paralelogramo",
+      "subtituloIndice": "Convertirlo en rectángulo",
+      "textoVoz": "Corta un triángulo de un costado del paralelogramo y trasládalo al otro. Aparece un rectángulo.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Completar por traslación"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 16.2 · De paralelogramo a rectángulo",
+            "pie": "La superficie no cambia.",
+            "pasos": [
+              {
+                "etiqueta": "Cortar",
+                "expresion": "un triángulo",
+                "detalle": "siguiendo la altura"
+              },
+              {
+                "etiqueta": "Trasladar",
+                "expresion": "al otro lado",
+                "detalle": "sin girar"
+              },
+              {
+                "etiqueta": "Obtener",
+                "expresion": "rectángulo",
+                "detalle": "igual base y altura"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Fórmula",
+          "parrafos": [
+            "Área del paralelogramo = **base · altura**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Dato de sobra",
+          "enunciado": "Un paralelogramo tiene base 9 cm, lado inclinado 5 cm y altura 4 cm. ¿Cuál es su área?",
+          "pasos": [
+            "Se usan base y altura.",
+            "9 · 4 = 36.",
+            "**36 cm²**. El lado de 5 cm no se usa."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Hallar la altura",
+          "enunciado": "Un paralelogramo tiene área 56 cm² y base 8 cm. ¿Cuál es su altura?",
+          "pasos": [
+            "8 · altura = 56.",
+            "56 : 8 = **7 cm**."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Dos paralelogramos tienen base 6 cm y altura 5 cm, pero distinta inclinación. ¿Sus áreas?",
+          "respuesta": "Son iguales: 30 cm². Su perímetro sí puede ser distinto."
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Triángulo",
+      "subtituloIndice": "La mitad de un paralelogramo",
+      "textoVoz": "Con dos triángulos iguales se arma un paralelogramo. Por eso el triángulo ocupa la mitad.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Por qué se divide por 2"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Si copias un triángulo, giras la copia media vuelta y la unes, obtienes un **paralelogramo** con la misma base y altura."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Fórmula",
+          "parrafos": [
+            "Área del triángulo = **(base · altura) : 2**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Cálculo directo",
+          "enunciado": "Base 10 cm y altura 7 cm.",
+          "pasos": [
+            "10 · 7 = 70.",
+            "70 : 2 = **35 cm²**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Triángulo rectángulo",
+          "enunciado": "Sus lados que forman el ángulo recto miden 6 m y 8 m; el tercero, 10 m.",
+          "pasos": [
+            "Un lado recto es base y el otro, altura.",
+            "(6 · 8) : 2 = **24 m²**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Hallar la base",
+          "enunciado": "Un triángulo tiene área 30 cm² y altura 5 cm.",
+          "pasos": [
+            "El doble del área es 60.",
+            "60 : 5 = **12 cm**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Olvidar dividir por 2."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Trapecio",
+      "subtituloIndice": "Dos bases y una altura",
+      "textoVoz": "El trapecio tiene dos lados paralelos: la base mayor y la base menor.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Dos trapecios iguales"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Si unes un trapecio con una copia girada, se forma un paralelogramo cuya base es la **suma de las dos bases**. El trapecio es su mitad."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Fórmula",
+          "parrafos": [
+            "Área del trapecio = **(base mayor + base menor) · altura : 2**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Aplicar la fórmula",
+          "enunciado": "Bases 11 cm y 5 cm, altura 4 cm.",
+          "pasos": [
+            "11 + 5 = 16.",
+            "16 · 4 = 64.",
+            "64 : 2 = **32 cm²**."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Otra forma: dividir en partes"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 7 · Con dos triángulos",
+          "enunciado": "Una diagonal corta el mismo trapecio en dos triángulos de altura 4 cm.",
+          "pasos": [
+            "(11 · 4) : 2 = 22.",
+            "(5 · 4) : 2 = 10.",
+            "22 + 10 = **32 cm²**. Coincide."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Figuras compuestas",
+      "subtituloIndice": "Sumar y restar áreas",
+      "textoVoz": "Una figura complicada se puede separar en figuras que ya conoces.",
+      "bloques": [
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 16.3 · Dos estrategias",
+            "pie": "Elige la que use menos cálculos.",
+            "nodos": [
+              {
+                "titulo": "Descomponer",
+                "detalle": "Cortar y sumar partes"
+              },
+              {
+                "titulo": "Completar",
+                "detalle": "Rodear con un rectángulo y restar"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 8 · Casa dibujada",
+          "enunciado": "Un rectángulo de 8 cm por 5 cm tiene encima un triángulo de base 8 cm y altura 3 cm.",
+          "pasos": [
+            "Rectángulo: 40 cm².",
+            "Triángulo: (8 · 3) : 2 = 12 cm².",
+            "Total: **52 cm²**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 9 · Restar un hueco",
+          "enunciado": "De un cuadrado de lado 9 m se quita un triángulo de base 6 m y altura 4 m.",
+          "pasos": [
+            "Cuadrado: 81 m².",
+            "Triángulo: 12 m².",
+            "81 - 12 = **69 m²**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 10 · Rombo",
+          "enunciado": "Un rombo tiene diagonales de 10 cm y 6 cm.",
+          "pasos": [
+            "Se divide en dos triángulos de base 10 y altura 3.",
+            "Cada uno: 15 cm².",
+            "Total: **30 cm²**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Estimar áreas",
+      "subtituloIndice": "Figuras de borde irregular",
+      "textoVoz": "Para un borde irregular usa una cuadrícula: cuenta cuadrados completos y compensa los incompletos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Conteo en cuadrícula"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 16.4 · Estimar con cuadrados de 1 cm²",
+            "pie": "El resultado es aproximado.",
+            "pasos": [
+              {
+                "etiqueta": "Completos",
+                "expresion": "contar",
+                "detalle": "valen 1"
+              },
+              {
+                "etiqueta": "Incompletos",
+                "expresion": "contar",
+                "detalle": "valen cerca de medio"
+              },
+              {
+                "etiqueta": "Sumar",
+                "expresion": "completos + mitad",
+                "detalle": "estimación"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 11 · Una hoja de árbol",
+          "enunciado": "El dibujo ocupa 18 cuadrados completos y 14 incompletos.",
+          "pasos": [
+            "14 : 2 = 7.",
+            "18 + 7 = 25.",
+            "Área aproximada: **25 cm²**."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Comparar con un rectángulo"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 12 · Acotar",
+          "enunciado": "Una mancha cabe en un rectángulo de 6 cm por 5 cm y cubre por dentro uno de 4 cm por 3 cm.",
+          "pasos": [
+            "Es mayor que 12 cm².",
+            "Es menor que 30 cm².",
+            "Una estimación como **21 cm²** es razonable."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Para cerrar",
+      "subtituloIndice": "Elegir la fórmula correcta",
+      "textoVoz": "Antes de calcular, reconoce la figura, ubica la altura y revisa las unidades.",
+      "bloques": [
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Figura",
+            "Área"
+          ],
+          "filas": [
+            [
+              "Rectángulo",
+              "largo · ancho"
+            ],
+            [
+              "Paralelogramo",
+              "base · altura"
+            ],
+            [
+              "Triángulo",
+              "(base · altura) : 2"
+            ],
+            [
+              "Trapecio",
+              "(base mayor + base menor) · altura : 2"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 13 · Unidades distintas",
+          "enunciado": "Un triángulo tiene base 1 m y altura 40 cm. ¿Cuál es su área en cm²?",
+          "pasos": [
+            "1 m = 100 cm.",
+            "(100 · 40) : 2 = **2.000 cm²**."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Para recordar",
+          "parrafos": [
+            "La altura es **perpendicular** a la base y el área se escribe en unidades **cuadradas**."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia para el OA 22. Referencias de alcance: Mineduc, texto del estudiante 5.º Básico, capítulo de áreas; Santillana, Casa del Saber Matemática 5.º."
+        }
+      ]
+    }
+  ]
+}

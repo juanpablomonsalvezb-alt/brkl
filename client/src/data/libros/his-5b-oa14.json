@@ -1,0 +1,507 @@
+{
+  "id": "his-5b-oa14",
+  "oaId": "his-5b-oa14",
+  "curso": "5.º Básico",
+  "asignatura": "Historia, Geografía y Ciencias Sociales",
+  "capituloEtiqueta": "Capítulo 8 · Deberes y participación",
+  "fuenteMineduc": "Currículum Mineduc, Historia, Geografía y Ciencias Sociales 5.º Básico, OA 14. Referencias: Texto del estudiante y Casa del Saber Santillana.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Vivir con otros",
+      "subtituloIndice": "De qué trata y qué necesitas",
+      "textoVoz": "En esta guía vas a relacionar derechos con deberes y descubrir cómo participar en tu comunidad.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "8",
+          "etiquetaUnidad": "Formación ciudadana · OA 14",
+          "titulo": "Derechos, deberes y participación"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Una comunidad funciona cuando cada persona cuida sus derechos y también cumple su parte."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Explicar qué es un derecho.",
+            "Nombrar instituciones que protegen.",
+            "Reconocer normas del colegio."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Relacionar derechos con deberes.",
+            "Practicar actitudes cívicas.",
+            "Elegir formas de participar y resolver conflictos."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un **deber** es una responsabilidad que tenemos hacia los demás y la comunidad."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "Cada derecho se hace posible cuando alguien cumple un **deber** relacionado."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Derechos y deberes",
+      "subtituloIndice": "Dos caras que se acompañan",
+      "textoVoz": "Para que un derecho se cumpla, hay deberes de personas, instituciones y el Estado.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Pares de derecho y deber"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Derecho",
+            "Deber relacionado"
+          ],
+          "filas": [
+            [
+              "Educación",
+              "Asistir, participar y respetar la clase"
+            ],
+            [
+              "Opinar",
+              "Escuchar y respetar otras opiniones"
+            ],
+            [
+              "Salud",
+              "Cuidarse y cuidar a otros"
+            ],
+            [
+              "Medio ambiente limpio",
+              "No botar basura y ahorrar recursos"
+            ],
+            [
+              "Propiedad",
+              "Pedir permiso antes de usar lo ajeno"
+            ]
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 8.1 · Quién cumple deberes",
+            "pie": "Responsabilidades compartidas.",
+            "nodos": [
+              {
+                "titulo": "Personas",
+                "detalle": "Respetar derechos y leyes"
+              },
+              {
+                "titulo": "Instituciones",
+                "detalle": "Cumplir compromisos"
+              },
+              {
+                "titulo": "Estado",
+                "detalle": "Garantizar el ejercicio"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Encontrar el deber",
+          "enunciado": "Quieres que respeten tu turno para hablar.",
+          "pasos": [
+            "El derecho es expresarte.",
+            "El deber es escuchar cuando otros hablan."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Normas y leyes",
+      "subtituloIndice": "Reglas para convivir",
+      "textoVoz": "Las reglas organizan la vida en común. No todas son iguales.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Dos tipos de normas"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Aspecto",
+            "Norma social",
+            "Norma jurídica o ley"
+          ],
+          "filas": [
+            [
+              "Quién la fija",
+              "Familia, grupo o costumbre",
+              "Autoridades del Estado"
+            ],
+            [
+              "Obligatoriedad",
+              "Depende del grupo",
+              "Obligatoria para todos"
+            ],
+            [
+              "Si no se cumple",
+              "Reproche o consecuencia del grupo",
+              "Multa u otra sanción legal"
+            ],
+            [
+              "Ejemplo",
+              "Saludar al llegar",
+              "Respetar la luz roja"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Clasificar",
+          "enunciado": "Un conductor maneja sobre la velocidad permitida.",
+          "pasos": [
+            "Es una regla del Estado.",
+            "Tiene sanción legal.",
+            "Incumple una **norma jurídica**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Creer que las normas sociales no importan porque no hay multa. También sostienen la convivencia."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Actitudes cívicas",
+      "subtituloIndice": "Cómo actuar en comunidad",
+      "textoVoz": "Las actitudes cívicas son formas de actuar que mejoran la vida en común.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Actitudes que construyen"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Actitud",
+            "Cómo se ve"
+          ],
+          "filas": [
+            [
+              "Honestidad",
+              "Decir la verdad y no copiar"
+            ],
+            [
+              "Responsabilidad",
+              "Cumplir lo prometido"
+            ],
+            [
+              "Tolerancia",
+              "Aceptar opiniones distintas"
+            ],
+            [
+              "Empatía",
+              "Ponerse en el lugar de otro"
+            ],
+            [
+              "Solidaridad",
+              "Ayudar a quien lo necesita"
+            ],
+            [
+              "Cuidado del patrimonio",
+              "No rayar monumentos ni dañar espacios comunes"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Actuar con honestidad",
+          "enunciado": "Encuentras un estuche con dinero en el patio.",
+          "pasos": [
+            "No es tuyo.",
+            "Entregarlo a un adulto permite devolverlo.",
+            "Es una conducta **honesta** y respeta la propiedad."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Cuál es una actitud cívica que ya practicas?",
+          "respuesta": "Respuesta personal; por ejemplo, respetar la fila o separar la basura."
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Participar",
+      "subtituloIndice": "Formas de ser parte",
+      "textoVoz": "Participar es involucrarse en lo que afecta a tu comunidad.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Distintas formas"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "**Participar** es hacerse parte de acciones o decisiones colectivas. En la **participación directa** las personas deciden por sí mismas, como al votar en un plebiscito. En la **indirecta** eligen representantes que deciden en su nombre."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 8.2 · Ejemplo en el curso",
+            "pie": "Participación indirecta.",
+            "pasos": [
+              {
+                "etiqueta": "Proponer",
+                "expresion": "candidaturas",
+                "detalle": "estudiantes se postulan"
+              },
+              {
+                "etiqueta": "Elegir",
+                "expresion": "votar",
+                "detalle": "cada uno una vez"
+              },
+              {
+                "etiqueta": "Representar",
+                "expresion": "directiva",
+                "detalle": "lleva las ideas del curso"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Directa o indirecta",
+          "enunciado": "Todo el curso vota entre dos destinos de paseo.",
+          "pasos": [
+            "Cada persona decide el asunto.",
+            "No hay representante.",
+            "Es **directa**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Organizaciones",
+      "subtituloIndice": "La sociedad civil",
+      "textoVoz": "Muchas personas se organizan de forma voluntaria para resolver problemas comunes.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Organizaciones sin fines de lucro"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Una **organización de la sociedad civil** reúne personas voluntariamente para un fin común, sin buscar ganancias."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Organización",
+            "Aporte"
+          ],
+          "filas": [
+            [
+              "Junta de vecinos",
+              "Mejorar el barrio"
+            ],
+            [
+              "Bomberos",
+              "Atender emergencias"
+            ],
+            [
+              "Cruz Roja",
+              "Ayuda humanitaria y salud"
+            ],
+            [
+              "Club deportivo",
+              "Promover el deporte"
+            ],
+            [
+              "Centro de alumnos",
+              "Representar a estudiantes"
+            ],
+            [
+              "Agrupación ambiental",
+              "Proteger la naturaleza"
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Para participar a tu edad",
+          "parrafos": [
+            "Puedes integrar la directiva, un taller, una brigada ecológica o una campaña solidaria, con apoyo de adultos."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Resolver conflictos",
+      "subtituloIndice": "Diálogo en lugar de violencia",
+      "textoVoz": "Los conflictos son parte de la convivencia. Lo importante es cómo se resuelven.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Un camino pacífico"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 8.3 · Pasos para resolver",
+            "pie": "Sin gritos ni golpes.",
+            "pasos": [
+              {
+                "etiqueta": "Paso 1",
+                "expresion": "Calmarse",
+                "detalle": "respirar y esperar"
+              },
+              {
+                "etiqueta": "Paso 2",
+                "expresion": "Escuchar",
+                "detalle": "cada parte habla"
+              },
+              {
+                "etiqueta": "Paso 3",
+                "expresion": "Proponer",
+                "detalle": "varias salidas"
+              },
+              {
+                "etiqueta": "Paso 4",
+                "expresion": "Acordar",
+                "detalle": "y cumplir"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Se puede pedir un **mediador**: una persona que no toma partido y ayuda a conversar."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · La cancha",
+          "enunciado": "Dos cursos quieren la cancha en el mismo recreo.",
+          "pasos": [
+            "Escuchan ambas necesidades.",
+            "Proponen turnos por día.",
+            "Acuerdan un **calendario** y lo revisan después."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Cuando hay daño",
+          "parrafos": [
+            "Si hay golpes, amenazas o acoso, no se negocia a solas: avisa a un adulto."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Un proyecto de curso",
+      "subtituloIndice": "De la idea a la acción",
+      "textoVoz": "Un proyecto ordena la participación: problema, meta, tareas y evaluación.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Planificar"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "**Problema:** qué queremos mejorar.",
+            "**Objetivo:** qué lograremos y para cuándo.",
+            "**Acciones y responsables:** quién hace cada tarea.",
+            "**Evaluación:** cómo sabremos si resultó."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Patio limpio",
+          "enunciado": "Hay papeles en el patio después del recreo.",
+          "pasos": [
+            "Objetivo: reducirlos en un mes.",
+            "Acciones: instalar basureros rotulados y turnos de recordatorio.",
+            "Evaluación: contar los papeles cada viernes y comparar."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Practica",
+      "subtituloIndice": "Ejercicios para tu cuaderno",
+      "textoVoz": "Practica derechos, deberes y participación.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ahora tú"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Responde en tu cuaderno antes de mirar la página siguiente."
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Escribe un deber relacionado con el derecho a vivir en un ambiente limpio.",
+            "¿Respetar la luz roja es una norma social o jurídica?",
+            "Cuando la directiva elegida decide por el curso, ¿es participación directa o indirecta?",
+            "Nombra dos organizaciones de la sociedad civil.",
+            "En un grupo, un compañero no cumple su parte. Propón tres pasos pacíficos.",
+            "Un curso recolectó 12, 8 y 5 papeles tres viernes seguidos. ¿Cuántos menos hubo el tercero que el primero?"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 10,
+      "tituloCorto": "Respuestas",
+      "subtituloIndice": "Compara y corrige",
+      "textoVoz": "Compara tus respuestas. Si una respuesta abierta usa otras palabras, revisa que tenga la misma idea central.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas comentadas"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Por ejemplo, **no botar basura**.",
+            "**Jurídica**.",
+            "La elección permite una participación **indirecta**: la directiva decide en nombre del curso.",
+            "Por ejemplo, junta de vecinos y Bomberos.",
+            "Respuesta posible: conversar con calma, preguntar qué le ocurre y repartir de nuevo las tareas; si persiste, pedir ayuda.",
+            "12 menos 5 son **7 papeles** menos."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Cómo corregirte",
+          "parrafos": [
+            "Si fallaste, vuelve a la página del tema y explica con tus palabras por qué la respuesta es esa."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia. Referencias de alcance: Mineduc, Historia, Geografía y Ciencias Sociales 5.º Básico (2026); Santillana, Casa del Saber Sociedad 5.º Básico."
+        }
+      ]
+    }
+  ]
+}

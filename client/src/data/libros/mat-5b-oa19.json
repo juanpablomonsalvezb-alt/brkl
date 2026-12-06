@@ -1,0 +1,527 @@
+{
+  "id": "mat-5b-oa19",
+  "oaId": "mat-5b-oa19",
+  "curso": "5.º Básico",
+  "asignatura": "Matemática",
+  "capituloEtiqueta": "Capítulo 15 · Medición de longitudes",
+  "fuenteMineduc": "Currículum Mineduc, Matemática 5.º Básico, OA 19. Referencias: Texto del estudiante y Casa del Saber Santillana.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Medir longitudes",
+      "subtituloIndice": "De qué trata y qué necesitas",
+      "textoVoz": "En esta guía vas a elegir unidades, medir con precisión y pasar una longitud de una unidad a otra.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "15",
+          "etiquetaUnidad": "Medición · OA 19",
+          "titulo": "Unidades de longitud y conversiones"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "El grosor de una moneda y el viaje entre dos ciudades son longitudes, pero no conviene expresarlas con la misma unidad."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Medir con regla en centímetros.",
+            "Multiplicar y dividir por 10, 100 y 1.000.",
+            "Leer números decimales."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Elegir la unidad adecuada.",
+            "Convertir entre km, m, cm y mm.",
+            "Comparar, sumar y restar longitudes."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Una **longitud** es la distancia entre dos puntos. Medirla es averiguar cuántas veces cabe en ella una **unidad**."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 15.1 · Cuatro unidades",
+            "pie": "De la más pequeña a la más grande.",
+            "nodos": [
+              {
+                "titulo": "Milímetro (mm)",
+                "detalle": "Detalles muy finos"
+              },
+              {
+                "titulo": "Centímetro (cm)",
+                "detalle": "Objetos de la mano"
+              },
+              {
+                "titulo": "Metro (m)",
+                "detalle": "Salas, árboles, edificios"
+              },
+              {
+                "titulo": "Kilómetro (km)",
+                "detalle": "Caminos y ríos"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "Cambiar de unidad cambia el **número**, pero no la longitud del objeto."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Elegir y estimar",
+      "subtituloIndice": "Qué unidad conviene y cuánto debería medir",
+      "textoVoz": "Antes de medir, piensa qué unidad conviene y haz una estimación.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "La unidad conveniente"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Conviene la unidad que entrega un número fácil de leer, ni enorme ni diminuto."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Qué se mide",
+            "Unidad conveniente",
+            "Valor razonable"
+          ],
+          "filas": [
+            [
+              "Grosor de una tarjeta",
+              "mm",
+              "1 mm"
+            ],
+            [
+              "Largo de un lápiz",
+              "cm",
+              "17 cm"
+            ],
+            [
+              "Alto de una puerta",
+              "m",
+              "2 m"
+            ],
+            [
+              "Distancia entre dos pueblos",
+              "km",
+              "35 km"
+            ]
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Referencias para estimar"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "**1 mm**: más o menos el grosor de una tarjeta plástica.",
+            "**1 cm**: cerca del ancho de una uña.",
+            "**1 m**: aproximadamente un paso muy largo.",
+            "**1 km**: una caminata de unos 12 a 15 minutos."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Detectar un dato absurdo",
+          "enunciado": "Alguien anota que su cuaderno mide 28 m de largo. ¿Es posible?",
+          "pasos": [
+            "28 m es más largo que una sala de clases.",
+            "Un cuaderno cabe sobre la mesa.",
+            "La unidad correcta es **cm**: 28 cm."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Medir con regla",
+      "subtituloIndice": "Centímetros y milímetros",
+      "textoVoz": "En la regla, cada centímetro está dividido en diez partes iguales. Cada una es un milímetro.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Leer la regla"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Se alinea el **cero** con un extremo del objeto y se lee la marca del otro extremo. Cada centímetro tiene 10 milímetros."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 15.2 · Leer 6 cm 4 mm",
+            "pie": "Los milímetros sueltos son décimas de centímetro.",
+            "pasos": [
+              {
+                "etiqueta": "Enteros",
+                "expresion": "6 cm",
+                "detalle": "marcas grandes"
+              },
+              {
+                "etiqueta": "Sueltos",
+                "expresion": "4 mm",
+                "detalle": "marcas chicas"
+              },
+              {
+                "etiqueta": "En cm",
+                "expresion": "6,4 cm",
+                "detalle": "4 décimas"
+              },
+              {
+                "etiqueta": "En mm",
+                "expresion": "64 mm",
+                "detalle": "60 + 4"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Si no parte en cero",
+          "enunciado": "Un clavo empieza en la marca 3 cm y termina en 7,5 cm. ¿Cuánto mide?",
+          "pasos": [
+            "Se resta la marca inicial a la final.",
+            "7,5 - 3 = 4,5.",
+            "Mide **4,5 cm**, es decir, 45 mm."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Leer solo la marca final cuando el objeto no comienza en **cero**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Equivalencias",
+      "subtituloIndice": "Cómo se relacionan las unidades",
+      "textoVoz": "Memoriza tres equivalencias: un kilómetro, un metro y un centímetro.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Las tres equivalencias base"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Equivalencia",
+            "También es verdad que"
+          ],
+          "filas": [
+            [
+              "1 km = 1.000 m",
+              "1 m = 0,001 km"
+            ],
+            [
+              "1 m = 100 cm",
+              "1 cm = 0,01 m"
+            ],
+            [
+              "1 cm = 10 mm",
+              "1 mm = 0,1 cm"
+            ],
+            [
+              "1 m = 1.000 mm",
+              "1 mm = 0,001 m"
+            ]
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Multiplicar o dividir"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Al pasar a una unidad **más pequeña** se necesitan más unidades: se **multiplica**. Al pasar a una **más grande** se necesitan menos: se **divide**."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 15.3 · Hacia unidades menores",
+            "pie": "En sentido contrario se divide por el mismo número.",
+            "pasos": [
+              {
+                "etiqueta": "km",
+                "expresion": "a m",
+                "detalle": "por 1.000"
+              },
+              {
+                "etiqueta": "metro",
+                "expresion": "a cm",
+                "detalle": "por 100"
+              },
+              {
+                "etiqueta": "cm",
+                "expresion": "a mm",
+                "detalle": "por 10"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Control rápido",
+          "parrafos": [
+            "Revisa el resultado: en la unidad menor el número debe ser **mayor**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Convertir",
+      "subtituloIndice": "Ejemplos resueltos paso a paso",
+      "textoVoz": "Decide primero si vas a una unidad más pequeña o más grande. Después opera.",
+      "bloques": [
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · De metros a centímetros",
+          "enunciado": "Expresa 3,7 m en cm.",
+          "pasos": [
+            "cm es menor que m: se multiplica por 100.",
+            "3,7 · 100 = 370.",
+            "**370 cm**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · De metros a kilómetros",
+          "enunciado": "Expresa 450 m en km.",
+          "pasos": [
+            "km es mayor: se divide por 1.000.",
+            "450 : 1.000 = 0,45.",
+            "**0,45 km**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · De milímetros a centímetros",
+          "enunciado": "Expresa 83 mm en cm.",
+          "pasos": [
+            "Se divide por 10.",
+            "83 : 10 = 8,3.",
+            "**8,3 cm**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Dos pasos",
+          "enunciado": "Expresa 2 km en cm.",
+          "pasos": [
+            "2 km = 2.000 m.",
+            "2.000 m = 200.000 cm."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Longitudes mixtas"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "**4 m 8 cm** significa 4 m más 8 cm: son 408 cm, o 4,08 m."
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Escribir 4 m 8 cm como 4,8 m. En 4,8 m hay 80 cm, no 8."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Comparar y ordenar",
+      "subtituloIndice": "Misma unidad antes de decidir",
+      "textoVoz": "No compares números que están en unidades distintas. Primero iguala la unidad.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Regla de oro"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Para comparar, **convierte todo a la misma unidad**. Luego compara los números."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 7 · Ordenar",
+          "enunciado": "Ordena de menor a mayor: 1,2 m; 95 cm; 1.180 mm.",
+          "pasos": [
+            "En cm: 120; 95; 118.",
+            "95 < 118 < 120.",
+            "**95 cm, 1.180 mm, 1,2 m**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 8 · Kilómetros y metros",
+          "enunciado": "¿Qué camino es más largo: 3,05 km o 3.500 m?",
+          "pasos": [
+            "3,05 km = 3.050 m.",
+            "3.050 < 3.500.",
+            "Es más largo el de **3.500 m**."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Longitud",
+            "En mm",
+            "En cm",
+            "En m"
+          ],
+          "filas": [
+            [
+              "5 mm",
+              "5",
+              "0,5",
+              "0,005"
+            ],
+            [
+              "25 cm",
+              "250",
+              "25",
+              "0,25"
+            ],
+            [
+              "1,6 m",
+              "1.600",
+              "160",
+              "1,6"
+            ]
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Puede un número menor representar una longitud mayor?",
+          "respuesta": "Sí, si su unidad es más grande: 2 m es más que 150 cm."
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Calcular",
+      "subtituloIndice": "Sumas, restas y perímetros",
+      "textoVoz": "Para sumar o restar longitudes, todas deben estar en la misma unidad.",
+      "bloques": [
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 9 · Sumar",
+          "enunciado": "Una cinta de 1,35 m se une a otra de 48 cm, sin traslape. ¿Cuánto mide el total en m?",
+          "pasos": [
+            "48 cm = 0,48 m.",
+            "1,35 + 0,48 = 1,83.",
+            "**1,83 m**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 10 · Restar",
+          "enunciado": "De un recorrido de 5 km ya se avanzaron 3.275 m. ¿Cuánto falta?",
+          "pasos": [
+            "5 km = 5.000 m.",
+            "5.000 - 3.275 = 1.725.",
+            "Faltan **1.725 m** (1,725 km)."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 11 · Perímetro",
+          "enunciado": "Un marco rectangular mide 40 cm de largo y 250 mm de ancho. ¿Cuál es su perímetro en cm?",
+          "pasos": [
+            "250 mm = 25 cm.",
+            "2 · (40 + 25) = 130.",
+            "**130 cm**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 12 · Repartir",
+          "enunciado": "Una tabla de 2,4 m se corta en 6 trozos iguales. ¿Cuántos cm mide cada uno, sin contar el corte?",
+          "pasos": [
+            "2,4 m = 240 cm.",
+            "240 : 6 = **40 cm**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Para cerrar",
+      "subtituloIndice": "Un método que sirve siempre",
+      "textoVoz": "Sigue cuatro pasos en cualquier problema de longitudes.",
+      "bloques": [
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 15.4 · Resolver un problema",
+            "pie": "La unidad se escribe en la respuesta.",
+            "pasos": [
+              {
+                "etiqueta": "Leer",
+                "expresion": "datos",
+                "detalle": "con unidades"
+              },
+              {
+                "etiqueta": "Igualar",
+                "expresion": "una unidad",
+                "detalle": "convertir"
+              },
+              {
+                "etiqueta": "Operar",
+                "expresion": "calcular",
+                "detalle": "según la pregunta"
+              },
+              {
+                "etiqueta": "Revisar",
+                "expresion": "¿es razonable?",
+                "detalle": "estimar"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 13 · Escalones",
+          "enunciado": "Cada escalón sube 18 cm. ¿Cuántos metros suben 25 escalones?",
+          "pasos": [
+            "25 · 18 = 450 cm.",
+            "450 : 100 = 4,5.",
+            "Suben **4,5 m**."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Para recordar",
+          "parrafos": [
+            "1 km = 1.000 m · 1 m = 100 cm · 1 cm = 10 mm. A unidad menor, multiplica; a unidad mayor, divide."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia para el OA 19. Referencias de alcance: Mineduc, texto del estudiante 5.º Básico, capítulo de longitud; Santillana, Casa del Saber Matemática 5.º."
+        }
+      ]
+    }
+  ]
+}

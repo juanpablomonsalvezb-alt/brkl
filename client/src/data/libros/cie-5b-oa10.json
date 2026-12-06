@@ -1,0 +1,523 @@
+{
+  "id": "cie-5b-oa10",
+  "oaId": "cie-5b-oa10",
+  "curso": "5.º Básico",
+  "asignatura": "Ciencias Naturales",
+  "capituloEtiqueta": "Capítulo 7 · Circuitos, conductores y aislantes",
+  "fuenteMineduc": "Currículum Mineduc, Ciencias Naturales 5.º Básico, OA 10. Referencias: Texto del estudiante Mineduc y Casa del Saber Santillana.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Encender una idea",
+      "subtituloIndice": "De qué trata y qué necesitas",
+      "textoVoz": "En esta guía armarás circuitos en el papel y descubrirás qué materiales dejan pasar la corriente.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "07",
+          "etiquetaUnidad": "Unidad 4 · La electricidad · OA 10",
+          "titulo": "Circuitos, conductores y aislantes"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Aprietas un botón y se enciende la luz. Entre tu dedo y la ampolleta hay un camino que la corriente debe recorrer completo."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Muchos aparatos usan energía eléctrica.",
+            "La energía puede transformarse.",
+            "Los materiales tienen distintas propiedades."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Nombrar las partes de un circuito simple.",
+            "Explicar cuándo circula la corriente.",
+            "Comparar circuitos en serie y en paralelo.",
+            "Distinguir conductores de aislantes."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La materia está formada por partículas, y algunas tienen **carga eléctrica**. Cuando las cargas negativas se desplazan de forma ordenada por un material, hay **corriente eléctrica**."
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Seguridad",
+          "parrafos": [
+            "Experimenta **solo con pilas** y junto a una persona adulta. **Nunca** uses los enchufes de la casa."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Partes del circuito",
+      "subtituloIndice": "Cuatro elementos básicos",
+      "textoVoz": "Un circuito simple tiene una fuente, cables, un receptor y un interruptor.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Qué hace cada uno"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Elemento",
+            "Función",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              "Generador",
+              "Entrega la energía; tiene polo positivo y negativo",
+              "Pila o batería"
+            ],
+            [
+              "Hilos conductores",
+              "Forman el camino de la corriente",
+              "Cables de cobre"
+            ],
+            [
+              "Receptor",
+              "Transforma la energía eléctrica",
+              "Ampolleta, motor, timbre"
+            ],
+            [
+              "Interruptor",
+              "Abre o cierra el paso",
+              "Botón de una linterna"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Transformaciones",
+          "enunciado": "¿En qué se transforma la energía en un ventilador y en una ampolleta?",
+          "pasos": [
+            "El ventilador gira: **movimiento**, y también algo de calor.",
+            "La ampolleta emite **luz** y calor."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Pieza que falta",
+          "enunciado": "Un circuito tiene pila, cables e interruptor, pero nada se ilumina ni se mueve. ¿Qué falta?",
+          "pasos": [
+            "Hay fuente, camino y control.",
+            "Falta un **receptor**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Circuito abierto y cerrado",
+      "subtituloIndice": "Cuándo circula la corriente",
+      "textoVoz": "La corriente solo circula si el camino está completo.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Un camino sin cortes"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 7.1 · Recorrido en un circuito cerrado",
+            "pie": "La corriente sale de la pila y regresa a ella.",
+            "pasos": [
+              {
+                "etiqueta": "Pila",
+                "expresion": "un polo",
+                "detalle": "entrega energía"
+              },
+              {
+                "etiqueta": "Interruptor",
+                "expresion": "cerrado",
+                "detalle": "deja pasar"
+              },
+              {
+                "etiqueta": "Ampolleta",
+                "expresion": "se enciende",
+                "detalle": "transforma"
+              },
+              {
+                "etiqueta": "Pila",
+                "expresion": "otro polo",
+                "detalle": "cierra el camino"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Estado",
+            "Camino",
+            "Ampolleta"
+          ],
+          "filas": [
+            [
+              "Cerrado",
+              "Completo",
+              "Encendida"
+            ],
+            [
+              "Abierto",
+              "Cortado",
+              "Apagada"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Buscar la falla",
+          "enunciado": "La linterna no prende. ¿Qué revisas?",
+          "pasos": [
+            "Que la pila tenga energía y esté en la posición correcta, tocando los contactos.",
+            "Que la ampolleta no esté quemada.",
+            "Que ningún cable o contacto esté suelto."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Conectar un cable directamente de un polo de la pila al otro, sin receptor. Es un **cortocircuito**: la pila y el cable se calientan."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Símbolos",
+      "subtituloIndice": "Dibujar circuitos",
+      "textoVoz": "Los circuitos se dibujan con símbolos que se entienden en todas partes.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Símbolos más usados"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Elemento",
+            "Cómo se dibuja"
+          ],
+          "filas": [
+            [
+              "Cable",
+              "Línea recta"
+            ],
+            [
+              "Pila",
+              "Dos rayas paralelas: la larga es el polo positivo y la corta el negativo"
+            ],
+            [
+              "Ampolleta",
+              "Círculo con una cruz"
+            ],
+            [
+              "Interruptor abierto",
+              "Línea con un tramo levantado"
+            ],
+            [
+              "Interruptor cerrado",
+              "Tramo apoyado que une la línea"
+            ]
+          ]
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Dibuja los cables con líneas rectas y esquinas.",
+            "Ubica la pila y marca sus polos.",
+            "Agrega el receptor y el interruptor.",
+            "Recorre el dibujo con el dedo: debes volver a la pila."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "En un esquema el interruptor aparece levantado. ¿Está encendida la ampolleta?",
+          "respuesta": "No. El circuito está abierto y la corriente no circula."
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Serie y paralelo",
+      "subtituloIndice": "Un camino o varios",
+      "textoVoz": "Con dos o más receptores hay dos formas principales de conectarlos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Comparar"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 7.2 · Dos conexiones",
+            "pie": "Cuenta los caminos que puede seguir la corriente.",
+            "nodos": [
+              {
+                "titulo": "En serie",
+                "detalle": "Receptores uno tras otro, un solo camino"
+              },
+              {
+                "titulo": "En paralelo",
+                "detalle": "Cada receptor en su propia rama"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Situación",
+            "Serie",
+            "Paralelo"
+          ],
+          "filas": [
+            [
+              "Caminos",
+              "Uno",
+              "Varios"
+            ],
+            [
+              "Se quema una ampolleta",
+              "Se apagan todas",
+              "Las demás siguen"
+            ],
+            [
+              "Brillo con 2 ampolletas iguales y la misma pila",
+              "Menor",
+              "Como una sola"
+            ],
+            [
+              "Gasto de la pila",
+              "Menor",
+              "Mayor"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Casa",
+          "enunciado": "Se quema la ampolleta del baño y la cocina sigue iluminada. ¿Cómo están conectadas?",
+          "pasos": [
+            "Cada una funciona por separado.",
+            "Están en **paralelo**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Guirnalda",
+          "enunciado": "Al sacar una luz de una guirnalda antigua se apagan todas. Explica.",
+          "pasos": [
+            "Había un solo camino.",
+            "Al sacar una luz se corta: estaban en **serie**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Conductores y aislantes",
+      "subtituloIndice": "Materiales y la corriente",
+      "textoVoz": "Algunos materiales dejan pasar la corriente y otros la frenan.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Dos grupos"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Conductores",
+            "Aislantes"
+          ],
+          "filas": [
+            [
+              "Cobre",
+              "Plástico"
+            ],
+            [
+              "Aluminio",
+              "Goma o caucho"
+            ],
+            [
+              "Hierro y acero",
+              "Madera seca"
+            ],
+            [
+              "Plata y oro",
+              "Vidrio"
+            ],
+            [
+              "Agua con sales",
+              "Tela seca y aire"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En un **conductor** las cargas se mueven con facilidad; en un **aislante**, casi no. Por eso un cable tiene cobre por dentro y plástico por fuera. Un alicate de electricista tiene punta de metal y mango aislante."
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Cuidado",
+          "parrafos": [
+            "El agua de la llave y la de la piel contienen sales y **conducen**. No toques aparatos con las manos mojadas."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Experimentar y cuidarse",
+      "subtituloIndice": "Probador de materiales y seguridad",
+      "textoVoz": "Con una pila puedes comprobar qué objetos conducen.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Probador de materiales"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Arma un circuito con pila, ampolleta pequeña y cables, dejando un corte.",
+            "Predice si cada objeto conducirá.",
+            "Coloca el objeto en el corte y observa.",
+            "Anota los resultados en una tabla."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Objeto",
+            "¿Enciende?",
+            "Clasificación"
+          ],
+          "filas": [
+            [
+              "Clip metálico",
+              "Sí",
+              "Conductor"
+            ],
+            [
+              "Regla de plástico",
+              "No",
+              "Aislante"
+            ],
+            [
+              "Moneda",
+              "Sí",
+              "Conductor"
+            ],
+            [
+              "Palito de madera seca",
+              "No",
+              "Aislante"
+            ]
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Seguridad en el hogar"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "No introduzcas objetos en los enchufes, no tires del cable, no sobrecargues un alargador y avisa si ves cables pelados. Los **automáticos** del tablero cortan la corriente cuando hay una falla. Para ahorrar, apaga lo que no usas."
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Practica",
+      "subtituloIndice": "Ejercicios nuevos",
+      "textoVoz": "Resuelve antes de mirar las respuestas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Responde en tu cuaderno"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Nombra los cuatro elementos básicos de un circuito simple.",
+            "Un circuito tiene el interruptor abierto. ¿Qué ocurre con el motor y por qué?",
+            "Tres ampolletas están en serie y una se quema. ¿Qué pasa con las otras dos?",
+            "Clasifica: llave de bronce, vaso de vidrio, papel aluminio, guante de goma.",
+            "¿Por qué los cables están cubiertos de plástico?",
+            "Quieres dos luces que se puedan apagar sin afectar a la otra. ¿Qué conexión eliges y dónde pones los interruptores?"
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Qué predicción harías para una llave oxidada y pintada?",
+          "respuesta": "Probablemente no encienda si los contactos tocan solo la pintura, que aísla. Se puede probar tocando metal descubierto."
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Respuestas y síntesis",
+      "subtituloIndice": "Comprueba y recuerda",
+      "textoVoz": "Revisa tus respuestas y repasa lo principal.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Generador, hilos conductores, receptor e interruptor.",
+            "No funciona, porque el camino está cortado.",
+            "Se **apagan**, porque hay un solo camino.",
+            "Conductores: llave de bronce y papel aluminio. Aislantes: vaso de vidrio y guante de goma.",
+            "Porque el plástico es aislante y evita contactos peligrosos.",
+            "**Paralelo**, con un interruptor en cada rama."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Síntesis"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 7.3 · Mapa del tema",
+            "pie": "Lo esencial del circuito.",
+            "nodos": [
+              {
+                "titulo": "Elementos",
+                "detalle": "Generador, cables, receptor, interruptor"
+              },
+              {
+                "titulo": "Condición",
+                "detalle": "El camino debe estar cerrado"
+              },
+              {
+                "titulo": "Conexiones",
+                "detalle": "Serie: un camino. Paralelo: varios"
+              },
+              {
+                "titulo": "Materiales",
+                "detalle": "Conductores y aislantes"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia para el OA 10. Referencias de alcance: Mineduc (Ciencias Naturales de quinto año, electricidad); Santillana, Casa del Saber Ciencias Naturales 5.º, tomo 2."
+        }
+      ]
+    }
+  ]
+}

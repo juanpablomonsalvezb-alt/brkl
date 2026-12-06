@@ -1,0 +1,690 @@
+{
+  "id": "ing-5b-oa6",
+  "oaId": "ing-5b-oa6",
+  "curso": "5.º Básico",
+  "asignatura": "Inglés",
+  "capituloEtiqueta": "Chapter 5 · What We Eat",
+  "fuenteMineduc": "Currículum Mineduc, Inglés 5.º Básico, OA 6. Referencia: Guía Digital del Docente Inglés 5.º Básico, Mineduc.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "What we eat",
+      "subtituloIndice": "De qué trata y qué necesitas",
+      "textoVoz": "En esta guía vas a hablar en inglés de lo que comes, de lo que te gusta y de lo que no.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "05",
+          "etiquetaUnidad": "Unit 3 · What We Eat · OA 6",
+          "titulo": "What We Eat: food, likes and dislikes"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Casi todos los días alguien pregunta qué quieres comer. Aquí aprendes a responderlo en inglés con seguridad."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Presentarte con *I am* y *my name is*.",
+            "Usar el presente simple para rutinas.",
+            "Reconocer *he*, *she* y *they*."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Nombrar alimentos y comidas del día.",
+            "Decir gustos con *like* y *don't like*.",
+            "Preguntar y contestar sobre preferencias."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Meals of the day"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Meal",
+            "Significado",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              "breakfast",
+              "desayuno",
+              "I have milk for breakfast."
+            ],
+            [
+              "lunch",
+              "almuerzo",
+              "We eat soup at lunch."
+            ],
+            [
+              "snack",
+              "colación",
+              "My snack is an apple."
+            ],
+            [
+              "dinner",
+              "cena",
+              "Dinner is at eight."
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "Para hablar de comida necesitas dos cosas: el **nombre del alimento** y el **verbo** que dice qué sientes o qué haces con él."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Food words",
+      "subtituloIndice": "Vocabulario agrupado por familias",
+      "textoVoz": "Aprender las palabras por familias ayuda a recordarlas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Fruit and vegetables"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Fruit",
+            "Vegetables"
+          ],
+          "filas": [
+            [
+              "apple (manzana)",
+              "carrot (zanahoria)"
+            ],
+            [
+              "banana (plátano)",
+              "lettuce (lechuga)"
+            ],
+            [
+              "strawberry (frutilla)",
+              "potato (papa)"
+            ],
+            [
+              "grapes (uvas)",
+              "onion (cebolla)"
+            ],
+            [
+              "peach (durazno)",
+              "tomato (tomate)"
+            ]
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Other foods and drinks"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Group",
+            "Words"
+          ],
+          "filas": [
+            [
+              "Protein",
+              "chicken, fish, eggs, beans, meat"
+            ],
+            [
+              "Grains",
+              "bread, rice, pasta, cereal"
+            ],
+            [
+              "Dairy",
+              "milk, cheese, yogurt"
+            ],
+            [
+              "Sweets",
+              "cake, ice cream, cookies, chocolate"
+            ],
+            [
+              "Drinks",
+              "water, juice, tea"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Example 1 · Clasificar",
+          "enunciado": "¿A qué grupo pertenecen *rice*, *cheese* y *peach*?",
+          "pasos": [
+            "*rice* es un cereal: **Grains**.",
+            "*cheese* viene de la leche: **Dairy**.",
+            "*peach* es una fruta: **Fruit**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "*Fish* se usa igual cuando hablas del pescado como comida: *I like fish*, sin *a* y sin *s*."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "I like",
+      "subtituloIndice": "Expresar gustos y disgustos",
+      "textoVoz": "Para decir que algo te gusta usas like. Para negarlo usas don't like.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Affirmative and negative"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Con *I*, *you*, *we* y *they* el verbo no cambia. Para negar se pone **don't** antes de *like*."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Idea",
+            "Sentence",
+            "Significado"
+          ],
+          "filas": [
+            [
+              "Me gusta",
+              "I like pears.",
+              "Me gustan las peras."
+            ],
+            [
+              "Me encanta",
+              "I love noodles.",
+              "Me encantan los fideos."
+            ],
+            [
+              "No me gusta",
+              "I don't like onions.",
+              "No me gustan las cebollas."
+            ],
+            [
+              "Detesto",
+              "I hate cold tea.",
+              "Detesto el té frío."
+            ]
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 5.1 · Escala de gustos",
+            "pie": "De más gusto a menos gusto.",
+            "nodos": [
+              {
+                "titulo": "love",
+                "detalle": "me encanta"
+              },
+              {
+                "titulo": "like",
+                "detalle": "me gusta"
+              },
+              {
+                "titulo": "don't like",
+                "detalle": "no me gusta"
+              },
+              {
+                "titulo": "hate",
+                "detalle": "lo detesto"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Plural para hablar en general",
+          "parrafos": [
+            "Los alimentos que se pueden contar van en **plural** cuando hablas en general: *I like apples*. Los que no se cuentan quedan en singular: *I like milk*."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Example 2 · Corregir",
+          "enunciado": "Mejora la oración *I like banana*.",
+          "pasos": [
+            "*banana* se puede contar.",
+            "Se habla de plátanos en general.",
+            "**I like bananas.**"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "He likes",
+      "subtituloIndice": "Tercera persona",
+      "textoVoz": "Cuando hablas de él o de ella, el verbo cambia.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "He, she, it"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Con *he*, *she*, *it* o el nombre de una sola persona se dice **likes**. En la negación aparece **doesn't** y el verbo vuelve a su forma base: **like**."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Subject",
+            "Affirmative",
+            "Negative"
+          ],
+          "filas": [
+            [
+              "I / you / we / they",
+              "like",
+              "don't like"
+            ],
+            [
+              "he / she / it",
+              "likes",
+              "doesn't like"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Example 3 · Cambiar el sujeto",
+          "enunciado": "Cambia *I love grapes* para hablar de Sofía.",
+          "pasos": [
+            "Sofía equivale a *she*.",
+            "Se agrega **s** al verbo.",
+            "**Sofía loves grapes.**"
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Example 4 · Negar",
+          "enunciado": "Niega *Pedro likes carrots*.",
+          "pasos": [
+            "Pedro es *he*: se usa *doesn't*.",
+            "El verbo pierde la *s*.",
+            "**Pedro doesn't like carrots.**"
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Escribir *She doesn't likes*. La **s** ya está en *doesn't*, así que no se repite."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Do you like...?",
+      "subtituloIndice": "Preguntas y respuestas cortas",
+      "textoVoz": "Las preguntas empiezan con do o does.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Yes or no questions"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 5.2 · Armar la pregunta",
+            "pie": "El orden de las palabras no cambia.",
+            "pasos": [
+              {
+                "etiqueta": "Auxiliar",
+                "expresion": "Do / Does",
+                "detalle": "según sujeto"
+              },
+              {
+                "etiqueta": "Sujeto",
+                "expresion": "you / she",
+                "detalle": "quién"
+              },
+              {
+                "etiqueta": "Verbo",
+                "expresion": "like",
+                "detalle": "forma base"
+              },
+              {
+                "etiqueta": "Comida",
+                "expresion": "pears?",
+                "detalle": "qué cosa"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Question",
+            "Yes",
+            "No"
+          ],
+          "filas": [
+            [
+              "Do you like soup?",
+              "Yes, I do.",
+              "No, I don't."
+            ],
+            [
+              "Does he like soup?",
+              "Yes, he does.",
+              "No, he doesn't."
+            ],
+            [
+              "Do they like soup?",
+              "Yes, they do.",
+              "No, they don't."
+            ]
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Favourite food"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Para preguntar por lo preferido: *What's your favourite food?* Respuesta: *My favourite food is lasagne.*"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Example 5 · Respuesta corta",
+          "enunciado": "Responde en negativo: *Does Ana like cheese?*",
+          "pasos": [
+            "El auxiliar de la pregunta es *does*.",
+            "Ana es *she*.",
+            "**No, she doesn't.**"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "A food chat",
+      "subtituloIndice": "Leer un diálogo",
+      "textoVoz": "Lee el diálogo e identifica quién prefiere cada comida.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "At the school canteen"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "**Nico:** I'm hungry. What is there today?"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "**Emilia:** Rice with chicken, and fruit salad."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "**Nico:** Great! I love chicken. Do you like it?"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "**Emilia:** No, I don't. I prefer beans. But fruit salad is my favourite dessert."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "**Nico:** My brother doesn't like fruit. He always wants cake!"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Person",
+            "Likes",
+            "Doesn't like"
+          ],
+          "filas": [
+            [
+              "Nico",
+              "chicken",
+              "(no lo dice)"
+            ],
+            [
+              "Emilia",
+              "beans, fruit salad",
+              "chicken"
+            ],
+            [
+              "Nico's brother",
+              "cake",
+              "fruit"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Example 6 · Buscar evidencia",
+          "enunciado": "¿Quién prefiere los porotos?",
+          "pasos": [
+            "Busca la palabra *beans*.",
+            "La dice Emilia después de *I prefer*.",
+            "**Emilia.**"
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Qué pistas muestran que una persona no gusta de una comida?",
+          "respuesta": "Expresiones como *don't like*, *doesn't like*, *hate* o *No, I don't*."
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "And, but",
+      "subtituloIndice": "Unir ideas y escribir",
+      "textoVoz": "Con and sumas ideas y con but las contrastas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Connectors"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Word",
+            "Uso",
+            "Example"
+          ],
+          "filas": [
+            [
+              "and",
+              "sumar",
+              "I like rice and beans."
+            ],
+            [
+              "but",
+              "contrastar",
+              "I like milk, but I don't like yogurt."
+            ],
+            [
+              "or",
+              "negar dos cosas o elegir",
+              "Tea or juice?"
+            ],
+            [
+              "too",
+              "también, al final",
+              "I like fish too."
+            ]
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Model paragraph"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "*My name is Leo. I love breakfast. I usually have bread with avocado and a glass of juice. I like eggs, but I don't like ham. My mum likes tea. My favourite food is vegetable soup.*"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Di cuál es tu comida del día preferida.",
+            "Nombra dos alimentos que te gustan, unidos con *and*.",
+            "Agrega uno que no te gusta, con *but*.",
+            "Cuenta un gusto de alguien de tu familia, con *likes*.",
+            "Cierra con tu comida favorita."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Revisión final",
+          "parrafos": [
+            "Mira tres cosas: mayúscula en *I*, **s** con *he* o *she* y **plural** en lo que se puede contar."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Practice",
+      "subtituloIndice": "Ejercicios",
+      "textoVoz": "Resuelve en tu cuaderno antes de mirar las respuestas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Exercise 1 · Odd one out"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Marca la palabra que no pertenece al grupo."
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "apple, peach, onion, grapes",
+            "milk, cheese, bread, yogurt",
+            "juice, water, tea, rice"
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Exercise 2 · Complete with like, likes, don't like or doesn't like"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "I ______ strawberries. They are delicious!",
+            "My father ______ coffee. He drinks it every morning.",
+            "We ______ onions. We never eat them.",
+            "Julia ______ fish. She says it smells bad."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Exercise 3 · Order the words"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "you / pasta / do / like / ?",
+            "favourite / is / my / soup / food / .",
+            "doesn't / he / cake / like / ."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Exercise 4 · Read and answer"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "*Tomás has cereal and a banana for breakfast. He loves bananas, but he doesn't like milk, so he eats his cereal with yogurt.*"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "What fruit does Tomás love?",
+            "Does he like milk?",
+            "What does he eat with his cereal?"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Answers",
+      "subtituloIndice": "Respuestas y síntesis",
+      "textoVoz": "Compara tus respuestas y corrige lo que haga falta.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Answer key"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Exercise",
+            "Answers"
+          ],
+          "filas": [
+            [
+              "1",
+              "onion; bread; rice"
+            ],
+            [
+              "2",
+              "like; likes; don't like; doesn't like"
+            ],
+            [
+              "3",
+              "Do you like pasta? / My favourite food is soup. / He doesn't like cake."
+            ],
+            [
+              "4",
+              "Bananas. / No, he doesn't. / Yogurt."
+            ]
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 5.3 · Síntesis",
+            "pie": "Lo esencial de la guía.",
+            "nodos": [
+              {
+                "titulo": "Words",
+                "detalle": "comidas y grupos"
+              },
+              {
+                "titulo": "Likes",
+                "detalle": "like / likes"
+              },
+              {
+                "titulo": "No",
+                "detalle": "don't / doesn't"
+              },
+              {
+                "titulo": "Ask",
+                "detalle": "Do / Does ...?"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Antes de terminar",
+          "parrafos": [
+            "Si fallaste en el ejercicio 2, vuelve a la tabla de sujetos: la clave es distinguir *he* y *she* del resto."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia para el OA 6. Referencia de nivel: Guía Digital del Docente Inglés 5.º Básico, Mineduc. Textos, diálogos y ejercicios originales."
+        }
+      ]
+    }
+  ]
+}

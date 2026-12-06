@@ -1339,39 +1339,43 @@
         },
         {
           "oaCodigo": "OA 19",
+          "oaId": "mat-5b-oa19",
           "semestre": "S2",
           "unidad": "Módulo 4",
           "semanas": "Sem. 23",
           "titulo": "Medición y conversión de longitudes (mm, cm, m, km)",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 22",
+          "oaId": "mat-5b-oa22",
           "semestre": "S2",
           "unidad": "Módulo 4",
           "semanas": "Sem. 24–25",
           "titulo": "Áreas de triángulos, paralelogramos y trapecios",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 23",
+          "oaId": "mat-5b-oa23",
           "semestre": "S2",
           "unidad": "Módulo 4",
           "semanas": "Sem. 26",
           "titulo": "Promedio aritmético de datos e interpretación",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 24 y 26",
+          "oaId": "mat-5b-oa24",
           "semestre": "S2",
           "unidad": "Módulo 4",
           "semanas": "Sem. 27",
           "titulo": "Probabilidad de eventos, tablas y gráficos de barras/líneas",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         }
       ]
     },
@@ -1497,30 +1501,33 @@
         },
         {
           "oaCodigo": "OA 6",
+          "oaId": "cie-5b-oa6",
           "semestre": "S2",
           "unidad": "Módulo 3",
           "semanas": "Sem. 16–19",
           "titulo": "Efectos nocivos del cigarrillo en el sistema respiratorio y circulatorio",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 7",
+          "oaId": "cie-5b-oa7",
           "semestre": "S2",
           "unidad": "Módulo 3",
           "semanas": "Sem. 20–23",
           "titulo": "Microorganismos beneficiosos y dañinos (bacterias, hongos y virus)",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 10",
+          "oaId": "cie-5b-oa10",
           "semestre": "S2",
           "unidad": "Módulo 4",
           "semanas": "Sem. 24–27",
           "titulo": "Electricidad, circuitos eléctricos simples, conductores y aislantes",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         }
       ]
     },
@@ -1570,39 +1577,43 @@
         },
         {
           "oaCodigo": "OA 6",
+          "oaId": "his-5b-oa6",
           "semestre": "S2",
           "unidad": "Módulo 3",
           "semanas": "Sem. 16–19",
           "titulo": "La Colonia en América y Chile: economía, sociedad y mestizaje",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 7",
+          "oaId": "his-5b-oa7",
           "semestre": "S2",
           "unidad": "Módulo 3",
           "semanas": "Sem. 20–22",
           "titulo": "Relaciones fronterizas, Parlamento y vida cotidiana colonial",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 13",
+          "oaId": "his-5b-oa13",
           "semestre": "S2",
           "unidad": "Módulo 4",
           "semanas": "Sem. 23–25",
           "titulo": "Derechos de las personas e instituciones que los resguardan",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 14",
+          "oaId": "his-5b-oa14",
           "semestre": "S2",
           "unidad": "Módulo 4",
           "semanas": "Sem. 26–27",
           "titulo": "Derechos, deberes ciudadanos y participación en comunidad",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         }
       ]
     },
@@ -1652,39 +1663,43 @@
         },
         {
           "oaCodigo": "OA 6",
+          "oaId": "ing-5b-oa6",
           "semestre": "S2",
           "unidad": "Módulo 3",
           "semanas": "Sem. 16–19",
           "titulo": "What We Eat: vocabulario de alimentos, likes / dislikes",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 14",
+          "oaId": "ing-5b-oa14",
           "semestre": "S2",
           "unidad": "Módulo 3",
           "semanas": "Sem. 20–22",
           "titulo": "Healthy habits: countable / uncountable y some / any",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 7",
+          "oaId": "ing-5b-oa7",
           "semestre": "S2",
           "unidad": "Módulo 4",
           "semanas": "Sem. 23–25",
           "titulo": "What's the Weather Like?: clima, estaciones y vestimenta",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 15",
+          "oaId": "ing-5b-oa15",
           "semestre": "S2",
           "unidad": "Módulo 4",
           "semanas": "Sem. 26–27",
           "titulo": "Reading & Writing Review: comprensión lectora Examen Libre",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         }
       ]
     }

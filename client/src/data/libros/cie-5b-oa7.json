@@ -1,0 +1,545 @@
+{
+  "id": "cie-5b-oa7",
+  "oaId": "cie-5b-oa7",
+  "curso": "5.º Básico",
+  "asignatura": "Ciencias Naturales",
+  "capituloEtiqueta": "Capítulo 6 · Microorganismos que ayudan y que dañan",
+  "fuenteMineduc": "Currículum Mineduc, Ciencias Naturales 5.º Básico, OA 7. Referencias: Texto del estudiante Mineduc y Casa del Saber Santillana.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Vida invisible",
+      "subtituloIndice": "De qué trata y qué necesitas",
+      "textoVoz": "En esta guía conocerás seres diminutos: algunos nos ayudan y otros nos enferman.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "06",
+          "etiquetaUnidad": "Unidad 3 · Cuerpo y salud · OA 7",
+          "titulo": "Microorganismos que ayudan y que dañan"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "La miga esponjosa del pan y un fuerte dolor de garganta pueden tener algo en común: seres tan pequeños que no los ves."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Los seres vivos están formados por células.",
+            "El cuerpo tiene órganos y sistemas.",
+            "Lavarse las manos cuida la salud."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Distinguir bacterias, hongos y virus.",
+            "Reconocer microorganismos beneficiosos y dañinos.",
+            "Explicar cómo se contagian enfermedades.",
+            "Elegir medidas de prevención."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un **microorganismo** o **microbio** es tan pequeño que solo se observa con un **microscopio**. Hay microorganismos en el aire, el agua, el suelo, los objetos y dentro de nuestro cuerpo."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "**No todos los microbios enferman.** Muchos son necesarios para la salud, los alimentos y el ambiente."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Observar lo pequeño",
+      "subtituloIndice": "Instrumentos y tamaños",
+      "textoVoz": "Para estudiar microbios necesitamos aumentar mucho la imagen.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Del ojo al microscopio"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 6.1 · Ver cada vez más pequeño",
+            "pie": "Cada instrumento permite más aumento.",
+            "pasos": [
+              {
+                "etiqueta": "Ojo",
+                "expresion": "insecto",
+                "detalle": "a simple vista"
+              },
+              {
+                "etiqueta": "Lupa",
+                "expresion": "detalles de una hoja",
+                "detalle": "poco aumento"
+              },
+              {
+                "etiqueta": "Microscopio óptico",
+                "expresion": "bacterias y levaduras",
+                "detalle": "gran aumento"
+              },
+              {
+                "etiqueta": "Microscopio electrónico",
+                "expresion": "virus",
+                "detalle": "aumento enorme"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un **virus** es mucho más pequeño que una bacteria. Por eso casi todos solo se distinguen con microscopio electrónico."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Elegir instrumento",
+          "enunciado": "Quieres ver levaduras disueltas en agua. ¿Usas lupa o microscopio?",
+          "pasos": [
+            "Las levaduras son hongos de una sola célula.",
+            "La lupa no aumenta lo suficiente.",
+            "Se necesita un **microscopio**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Calcular aumento",
+          "enunciado": "Una bacteria mide 0,002 mm y la imagen está aumentada 1.000 veces. ¿Cuánto mide en la imagen?",
+          "pasos": [
+            "0,002 · 1.000 = 2.",
+            "La imagen mide **2 mm**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Bacterias",
+      "subtituloIndice": "Una sola célula",
+      "textoVoz": "Las bacterias son microbios formados por una sola célula.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Características"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Las **bacterias** son **unicelulares**. Viven solas o agrupadas en **colonias**, y algunas resisten ambientes extremos, muy fríos o muy calientes. Se reproducen dividiéndose en dos."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Tipo",
+            "Forma"
+          ],
+          "filas": [
+            [
+              "Coco",
+              "Redonda"
+            ],
+            [
+              "Bacilo",
+              "Alargada, como bastón"
+            ],
+            [
+              "Espiroqueta",
+              "En espiral"
+            ],
+            [
+              "Vibrio",
+              "Curvada, como una coma"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Reconocer la forma",
+          "enunciado": "En el microscopio aparecen cadenas de bolitas. ¿Qué tipo de bacteria es?",
+          "pasos": [
+            "Cada unidad es redonda.",
+            "Son **cocos**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Duplicaciones",
+          "enunciado": "Si una bacteria se divide cada 30 minutos, ¿cuántas hay después de 2 horas partiendo de una?",
+          "pasos": [
+            "2 horas son 4 períodos de 30 minutos.",
+            "1, 2, 4, 8, 16.",
+            "Hay **16 bacterias**."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué conviene guardar la comida en el refrigerador?",
+          "respuesta": "Porque con frío las bacterias se multiplican mucho más lento y el alimento dura más."
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Hongos y virus",
+      "subtituloIndice": "Dos grupos muy distintos",
+      "textoVoz": "Los hongos pueden ser pequeños o grandes. Los virus funcionan de otra manera.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Hongos"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los **hongos** no fabrican su alimento: lo obtienen absorbiendo materia de otros seres o restos. Hay hongos **unicelulares**, como las levaduras, y **pluricelulares**, como los mohos y las setas. Crecen bien con **humedad** y muchos se dispersan por **esporas**."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Virus"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los **virus** no son células. Solo pueden multiplicarse **dentro de las células** de otro organismo, y por eso la mayoría de los científicos no los considera seres vivos, aunque el tema aún se discute."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Criterio",
+            "Bacteria",
+            "Hongo",
+            "Virus"
+          ],
+          "filas": [
+            [
+              "¿Es célula?",
+              "Sí, una",
+              "Sí, una o muchas",
+              "No"
+            ],
+            [
+              "¿Se multiplica solo?",
+              "Sí",
+              "Sí",
+              "No"
+            ],
+            [
+              "Ejemplo",
+              "Lactobacilo",
+              "Levadura",
+              "Virus de la gripe"
+            ]
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué los protozoos también son microorganismos?",
+          "respuesta": "Porque son seres de una sola célula, tan pequeños que se observan con microscopio. Muchos viven en el agua."
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Microbios que ayudan",
+      "subtituloIndice": "Cuerpo, alimentos y ambiente",
+      "textoVoz": "Muchos microorganismos son aliados nuestros.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "En nuestro cuerpo"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La **microbiota**, antes llamada flora bacteriana, vive en la piel, la boca y el intestino. Ocupa el espacio y dificulta que se instalen microbios peligrosos. Algunas bacterias intestinales ayudan a obtener **vitamina K**, necesaria para que la sangre coagule."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "En la vida diaria"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Uso",
+            "Microorganismo",
+            "Beneficio"
+          ],
+          "filas": [
+            [
+              "Pan",
+              "Levadura (hongo)",
+              "Libera gas y la masa crece"
+            ],
+            [
+              "Yogur y queso",
+              "Bacterias",
+              "Transforman la leche"
+            ],
+            [
+              "Antibióticos",
+              "Hongo Penicillium",
+              "Combaten bacterias"
+            ],
+            [
+              "Insulina",
+              "Bacterias modificadas",
+              "Tratar la diabetes"
+            ],
+            [
+              "Biogás",
+              "Bacterias",
+              "Energía a partir de restos"
+            ],
+            [
+              "Limpieza ambiental",
+              "Bacterias y hongos",
+              "Degradan contaminantes"
+            ],
+            [
+              "Minería",
+              "Bacterias",
+              "Ayudan a extraer cobre"
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Un descubrimiento",
+          "parrafos": [
+            "**Alexander Fleming** observó que un moho contaminó sus cultivos y que alrededor de él las bacterias no crecían. Así descubrió la **penicilina**, el primer antibiótico."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Microbios que enferman",
+      "subtituloIndice": "Enfermedades según su causa",
+      "textoVoz": "Algunos microbios entran al cuerpo y alteran su funcionamiento.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Patógenos"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un **patógeno** es un agente que produce enfermedad. Cuando se transmite de un organismo a otro, la enfermedad es **infectocontagiosa**."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Causa",
+            "Enfermedad",
+            "Señales"
+          ],
+          "filas": [
+            [
+              "Bacteria",
+              "Cólera",
+              "Diarrea, vómitos, deshidratación"
+            ],
+            [
+              "Bacteria",
+              "Tuberculosis",
+              "Tos persistente, fiebre, baja de peso"
+            ],
+            [
+              "Bacteria",
+              "Fiebre tifoidea",
+              "Fiebre y dolor abdominal"
+            ],
+            [
+              "Hongo",
+              "Tiña y pie de atleta",
+              "Picazón y enrojecimiento de la piel"
+            ],
+            [
+              "Virus",
+              "Gripe, COVID-19",
+              "Fiebre, tos, cansancio"
+            ],
+            [
+              "Virus",
+              "Varicela, sarampión",
+              "Manchas en la piel, fiebre"
+            ],
+            [
+              "Virus",
+              "VIH",
+              "Debilita las defensas"
+            ]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Tomar antibióticos para un resfrío. Los **antibióticos actúan contra bacterias, no contra virus**, y deben indicarlos profesionales de salud."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Contagio y prevención",
+      "subtituloIndice": "Cortar el camino del microbio",
+      "textoVoz": "Si sabes cómo viaja un microbio, puedes detenerlo.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Formas de contagio"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 6.2 · Cuatro caminos",
+            "pie": "Cada uno tiene una barrera distinta.",
+            "nodos": [
+              {
+                "titulo": "Contacto directo",
+                "detalle": "Saliva, tos o piel de una persona enferma"
+              },
+              {
+                "titulo": "Contacto indirecto",
+                "detalle": "Objetos contaminados"
+              },
+              {
+                "titulo": "Animales",
+                "detalle": "Mosquitos, roedores y otros vectores"
+              },
+              {
+                "titulo": "Agua y alimentos",
+                "detalle": "Comida cruda, sucia o mal guardada"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Hábito",
+            "Qué evita"
+          ],
+          "filas": [
+            [
+              "Lavar manos con jabón",
+              "Contagio por contacto"
+            ],
+            [
+              "Beber agua potable y cocinar bien",
+              "Infecciones digestivas"
+            ],
+            [
+              "Cubrir tos y estornudos y ventilar",
+              "Contagio por el aire"
+            ],
+            [
+              "Secar bien los pies y usar sandalias",
+              "Hongos en la piel"
+            ],
+            [
+              "Vacunarse",
+              "Varias enfermedades antes de enfermar"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Investigar con control",
+          "enunciado": "Dos rebanadas de pan: una se humedece y otra queda seca, ambas en bolsas cerradas. Aparece moho antes en la húmeda. ¿Qué se concluye?",
+          "pasos": [
+            "Solo cambió la humedad.",
+            "La humedad **favorece el crecimiento del moho**.",
+            "No se abren las bolsas y se desechan cerradas."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Practica",
+      "subtituloIndice": "Ejercicios nuevos",
+      "textoVoz": "Resuelve antes de mirar las respuestas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Responde en tu cuaderno"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "¿Qué instrumento usarías para observar una bacteria?",
+            "Nombra una diferencia entre un virus y una bacteria.",
+            "Clasifica como beneficioso o dañino: levadura del pan, bacteria del cólera, microbiota intestinal, hongo del pie de atleta.",
+            "Sofía tiene gripe y pide un antibiótico. ¿Le sirve? Explica.",
+            "Una bacteria se divide cada 20 minutos. Si hay 3, ¿cuántas habrá en 1 hora?",
+            "Propón dos medidas para evitar contagios en la sala de clases."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Todos los microbios se deben eliminar?",
+          "respuesta": "No. Muchos protegen el cuerpo, ayudan a producir alimentos y descomponen restos en el ambiente."
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Respuestas y síntesis",
+      "subtituloIndice": "Comprueba y recuerda",
+      "textoVoz": "Revisa tus respuestas y repasa las ideas principales.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Un **microscopio**.",
+            "La bacteria es una célula y se multiplica sola; el virus necesita entrar en una célula.",
+            "Beneficiosos: levadura y microbiota. Dañinos: bacteria del cólera y hongo del pie de atleta.",
+            "**No**, la gripe es causada por un virus y los antibióticos actúan contra bacterias.",
+            "En 1 hora hay 3 divisiones: 3, 6, 12, **24**.",
+            "Por ejemplo: lavarse las manos y ventilar la sala."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Síntesis"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 6.3 · Mapa del tema",
+            "pie": "Tres grupos y dos papeles.",
+            "nodos": [
+              {
+                "titulo": "Bacterias",
+                "detalle": "Una célula; ayudan o enferman"
+              },
+              {
+                "titulo": "Hongos",
+                "detalle": "Absorben su alimento; pan, penicilina, micosis"
+              },
+              {
+                "titulo": "Virus",
+                "detalle": "Necesitan células para multiplicarse"
+              },
+              {
+                "titulo": "Prevención",
+                "detalle": "Higiene, agua segura, vacunas y ventilación"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia para el OA 7. Referencias de alcance: Mineduc (Ciencias Naturales de quinto año, mundo microscópico); Santillana, Casa del Saber Ciencias Naturales 5.º, tomo 1."
+        }
+      ]
+    }
+  ]
+}

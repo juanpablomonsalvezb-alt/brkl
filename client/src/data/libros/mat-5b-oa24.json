@@ -1,0 +1,485 @@
+{
+  "id": "mat-5b-oa24",
+  "oaId": "mat-5b-oa24",
+  "curso": "5.º Básico",
+  "asignatura": "Matemática",
+  "capituloEtiqueta": "Capítulo 18 · Posibilidad, tablas y gráficos",
+  "fuenteMineduc": "Currículum Mineduc, Matemática 5.º Básico, OA 24 y 26. Referencias: Texto del estudiante y Casa del Saber Santillana.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Datos y posibilidades",
+      "subtituloIndice": "De qué trata y qué necesitas",
+      "textoVoz": "En esta guía vas a describir qué tan posible es un evento y a leer tablas y gráficos.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "18",
+          "etiquetaUnidad": "Datos y probabilidades · OA 24 y 26",
+          "titulo": "Posibilidad de eventos, tablas y gráficos"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Antes de lanzar un dado no sabes qué saldrá, pero sí puedes decir qué resultados pueden aparecer y cuáles no."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Contar y ordenar datos.",
+            "Ubicar números en una recta.",
+            "Comparar cantidades."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Describir la posibilidad de un evento.",
+            "Leer y completar tablas.",
+            "Interpretar gráficos de barras y de líneas."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un **experimento aleatorio** es una acción cuyo resultado no se puede saber de antemano, como lanzar una moneda."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Evento",
+          "parrafos": [
+            "Un **evento** es algo que puede ocurrir o no en un experimento: por ejemplo, sacar un número par."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Grados de posibilidad",
+      "subtituloIndice": "Seguro, posible, poco posible e imposible",
+      "textoVoz": "Cuatro expresiones permiten describir qué tan posible es un evento.",
+      "bloques": [
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 18.1 · Escala de posibilidad",
+            "pie": "De menor a mayor posibilidad.",
+            "nodos": [
+              {
+                "titulo": "Imposible",
+                "detalle": "Nunca puede ocurrir"
+              },
+              {
+                "titulo": "Poco posible",
+                "detalle": "Puede, pero con pocos casos"
+              },
+              {
+                "titulo": "Posible",
+                "detalle": "Puede ocurrir o no"
+              },
+              {
+                "titulo": "Seguro",
+                "detalle": "Ocurre siempre"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Evento con un dado común",
+            "Descripción"
+          ],
+          "filas": [
+            [
+              "Sacar un 8",
+              "Imposible"
+            ],
+            [
+              "Sacar un 6",
+              "Poco posible"
+            ],
+            [
+              "Sacar un número mayor que 1",
+              "Posible, con muchos casos"
+            ],
+            [
+              "Sacar un número menor que 7",
+              "Seguro"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un evento **poco posible** no es imposible: tiene pocos resultados a favor."
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Llamar **seguro** a algo que solo ocurre muchas veces."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Analizar eventos",
+      "subtituloIndice": "Contar resultados a favor",
+      "textoVoz": "Para decidir, anota todos los resultados posibles y marca los que sirven.",
+      "bloques": [
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Bolsa de bolitas",
+          "enunciado": "Una bolsa tiene 9 bolitas azules y 1 blanca. Se saca una sin mirar.",
+          "pasos": [
+            "Azul: 9 casos de 10, muy posible.",
+            "Blanca: 1 caso de 10, **poco posible**.",
+            "Verde: ningún caso, **imposible**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Hacerlo seguro",
+          "enunciado": "¿Cómo debe ser una bolsa para que sacar roja sea seguro?",
+          "pasos": [
+            "No puede haber bolitas de otro color.",
+            "**Todas** deben ser rojas."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Comparar",
+          "enunciado": "Bolsa A: 2 rojas y 8 negras. Bolsa B: 7 rojas y 3 negras.",
+          "pasos": [
+            "Ambas tienen 10 bolitas.",
+            "B tiene más rojas.",
+            "Sacar roja es **más posible en B**."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Si salieron tres caras seguidas, ¿es seguro que ahora salga sello?",
+          "respuesta": "No. La moneda no recuerda: puede salir cara o sello."
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Tablas",
+      "subtituloIndice": "Organizar datos",
+      "textoVoz": "Una tabla ordena los datos en filas y columnas, con títulos que dicen qué representan.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Leer y completar"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Deporte favorito",
+            "Estudiantes"
+          ],
+          "filas": [
+            [
+              "Fútbol",
+              "12"
+            ],
+            [
+              "Básquetbol",
+              "8"
+            ],
+            [
+              "Natación",
+              "6"
+            ],
+            [
+              "Atletismo",
+              "4"
+            ],
+            [
+              "Total",
+              "30"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Leer",
+          "enunciado": "¿Cuántos más prefieren fútbol que natación?",
+          "pasos": [
+            "12 - 6 = **6 estudiantes**.",
+            "Se restan las dos filas que pide la pregunta."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Completar",
+          "enunciado": "En otra tabla el total es 25 y hay filas con 9, 7 y una vacía.",
+          "pasos": [
+            "9 + 7 = 16.",
+            "25 - 16 = **9**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Sumar la fila **Total** como si fuera otra categoría."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Gráfico de barras",
+      "subtituloIndice": "Comparar categorías",
+      "textoVoz": "En un gráfico de barras la altura de cada barra indica la cantidad.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Partes del gráfico"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "**Título**: de qué tratan los datos.",
+            "**Eje horizontal**: las categorías.",
+            "**Eje vertical**: las cantidades, con una escala de saltos iguales.",
+            "**Barras**: separadas y del mismo ancho."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Leer la escala",
+          "enunciado": "La escala va de 5 en 5 y una barra llega a la mitad entre 10 y 15.",
+          "pasos": [
+            "La mitad de 5 es 2,5.",
+            "10 + 2,5 = 12,5.",
+            "Representa **12,5** unidades."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 7 · Elegir la escala",
+          "enunciado": "Los datos son 20, 60, 40 y 100.",
+          "pasos": [
+            "Todos son múltiplos de 20.",
+            "Una escala de **20 en 20** hasta 100 funciona."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Leer las barras sin mirar cuánto vale cada marca."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Gráfico de líneas",
+      "subtituloIndice": "Ver cambios en el tiempo",
+      "textoVoz": "El gráfico de líneas une puntos para mostrar cómo cambia una medida a lo largo del tiempo.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Temperatura durante una mañana"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Hora",
+            "Temperatura (grados)"
+          ],
+          "filas": [
+            [
+              "8:00",
+              "9"
+            ],
+            [
+              "9:00",
+              "11"
+            ],
+            [
+              "10:00",
+              "14"
+            ],
+            [
+              "11:00",
+              "19"
+            ],
+            [
+              "12:00",
+              "18"
+            ]
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 18.2 · Construir el gráfico",
+            "pie": "Con los datos de la tabla.",
+            "pasos": [
+              {
+                "etiqueta": "Ejes",
+                "expresion": "hora y grados",
+                "detalle": "con nombre"
+              },
+              {
+                "etiqueta": "Escala",
+                "expresion": "saltos iguales",
+                "detalle": "en vertical"
+              },
+              {
+                "etiqueta": "Puntos",
+                "expresion": "uno por dato",
+                "detalle": "en su cruce"
+              },
+              {
+                "etiqueta": "Líneas",
+                "expresion": "unir en orden",
+                "detalle": "de izquierda a derecha"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 8 · Mayor aumento",
+          "enunciado": "¿Entre qué horas subió más la temperatura?",
+          "pasos": [
+            "Aumentos: 2, 3 y 5 grados.",
+            "El mayor es entre **10:00 y 11:00**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 9 · Descenso",
+          "enunciado": "De 11:00 a 12:00 la línea baja.",
+          "pasos": [
+            "19 - 18 = **1 grado** menos.",
+            "La línea que baja indica que la medida disminuyó."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Elegir el gráfico",
+      "subtituloIndice": "Barras o líneas",
+      "textoVoz": "Usa barras para comparar categorías y líneas para seguir cambios en el tiempo.",
+      "bloques": [
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Situación",
+            "Gráfico recomendado"
+          ],
+          "filas": [
+            [
+              "Libros preferidos por género",
+              "Barras"
+            ],
+            [
+              "Estatura de una planta cada semana",
+              "Líneas"
+            ],
+            [
+              "Mascotas de un curso",
+              "Barras"
+            ],
+            [
+              "Temperatura cada hora",
+              "Líneas"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 10 · Estimar entre puntos",
+          "enunciado": "Una planta medía 6 cm en la semana 2 y 10 cm en la semana 3.",
+          "pasos": [
+            "A mitad de camino se puede estimar cerca de 8 cm.",
+            "Es una **estimación**, no una medición."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 11 · Conclusión válida",
+          "enunciado": "Las ventas fueron 30, 45 y 60 en tres meses.",
+          "pasos": [
+            "Aumentaron 15 cada mes.",
+            "No es seguro que el cuarto mes sean 75: solo es **posible**."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Cuidado",
+          "parrafos": [
+            "Una conclusión debe apoyarse en los datos que el gráfico **muestra**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Para cerrar",
+      "subtituloIndice": "Preguntas que siempre ayudan",
+      "textoVoz": "Lee el título, los ejes y la escala antes de responder.",
+      "bloques": [
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 18.3 · Interpretar",
+            "pie": "Vale para tablas y gráficos.",
+            "pasos": [
+              {
+                "etiqueta": "Título",
+                "expresion": "¿de qué trata?",
+                "detalle": "tema"
+              },
+              {
+                "etiqueta": "Ejes",
+                "expresion": "¿qué miden?",
+                "detalle": "y su unidad"
+              },
+              {
+                "etiqueta": "Escala",
+                "expresion": "¿cuánto vale?",
+                "detalle": "cada marca"
+              },
+              {
+                "etiqueta": "Concluir",
+                "expresion": "¿qué muestran?",
+                "detalle": "con datos"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 12 · Del dato a la posibilidad",
+          "enunciado": "Se saca al azar un estudiante de la tabla de deportes (30 en total).",
+          "pasos": [
+            "Fútbol: 12 casos, posible.",
+            "Atletismo: 4 casos, menos posible que fútbol.",
+            "Tenis: ningún caso, **imposible**."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Para recordar",
+          "parrafos": [
+            "**Imposible**, **poco posible**, **posible** y **seguro** describen eventos. Las **barras** comparan; las **líneas** muestran cambios."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia para los OA 24 y 26. Referencias de alcance: Mineduc, texto del estudiante 5.º Básico, capítulos de datos y posibilidad; Santillana, Casa del Saber Matemática 5.º."
+        }
+      ]
+    }
+  ]
+}
