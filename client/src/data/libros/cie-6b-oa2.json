@@ -1,0 +1,509 @@
+{
+  "id": "cie-6b-oa2",
+  "oaId": "cie-6b-oa2",
+  "curso": "6.º Básico",
+  "asignatura": "Ciencias Naturales",
+  "capituloEtiqueta": "Capítulo 2 · Cadenas y redes alimentarias",
+  "fuenteMineduc": "Currículum Mineduc, Ciencias Naturales 6.º Básico, OA 2. Referencias: Texto del estudiante y Casa del Saber Santillana.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Energía en la vida",
+      "subtituloIndice": "De qué trata y qué necesitas",
+      "textoVoz": "Vas a seguir el camino de la materia y la energía desde unos seres vivos a otros.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "2",
+          "etiquetaUnidad": "Ciencias de la vida · OA 2",
+          "titulo": "Cadenas y redes alimentarias"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Cuando un zorro caza un ratón, recibe materia y energía que antes estuvieron en una planta."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Saber que las plantas hacen fotosíntesis.",
+            "Distinguir seres vivos de elementos sin vida.",
+            "Reconocer lo que comen algunos animales."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Clasificar organismos según su rol.",
+            "Construir cadenas y redes con flechas correctas.",
+            "Predecir efectos cuando cambia una población."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un **ecosistema** reúne a los seres vivos y el ambiente donde interactúan. Los componentes vivos son los **factores bióticos**; el agua, la luz, el aire, las rocas y la temperatura son **factores abióticos**."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Nivel",
+            "Qué incluye",
+            "Ejemplo en una laguna"
+          ],
+          "filas": [
+            [
+              "Individuo",
+              "un organismo",
+              "una rana"
+            ],
+            [
+              "Población",
+              "una especie en un lugar",
+              "todas esas ranas"
+            ],
+            [
+              "Comunidad",
+              "varias poblaciones",
+              "ranas, juncos e insectos"
+            ],
+            [
+              "Ecosistema",
+              "comunidad y ambiente",
+              "la laguna completa"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Roles",
+      "subtituloIndice": "Productores, consumidores y descomponedores",
+      "textoVoz": "Cada organismo cumple un rol según la forma en que obtiene su alimento.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Tres grandes roles"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 2.1 · Roles en un ecosistema",
+            "pie": "Los roles se definen por la forma de obtener alimento.",
+            "nodos": [
+              {
+                "titulo": "Productores",
+                "detalle": "Fabrican alimento con luz"
+              },
+              {
+                "titulo": "Consumidores",
+                "detalle": "Comen a otros seres vivos"
+              },
+              {
+                "titulo": "Descomponedores",
+                "detalle": "Degradan restos"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los **descomponedores**, como hongos y muchas bacterias, transforman restos y desechos en sustancias simples que regresan al suelo, donde las plantas pueden usarlas otra vez."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Consumidor",
+            "Se alimenta de",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              "Herbívoro",
+              "plantas",
+              "vizcacha"
+            ],
+            [
+              "Carnívoro",
+              "animales",
+              "puma"
+            ],
+            [
+              "Omnívoro",
+              "plantas y animales",
+              "ser humano"
+            ],
+            [
+              "Carroñero",
+              "animales muertos",
+              "jote"
+            ],
+            [
+              "Parásito",
+              "otro ser vivo sin matarlo de inmediato",
+              "garrapata"
+            ]
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Un hongo es productor porque no se mueve?",
+          "respuesta": "No. El hongo no hace fotosíntesis; obtiene alimento de materia de otros seres."
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Cadenas",
+      "subtituloIndice": "Cómo leer una cadena alimentaria",
+      "textoVoz": "La flecha apunta hacia quien recibe la materia y la energía.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "La dirección de las flechas"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Una **cadena alimentaria** muestra una secuencia de quién sirve de alimento a quién. La flecha se lee como «pasa a»: sale del alimento y llega al consumidor."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 2.2 · Cadena en un matorral",
+            "pie": "Cada eslabón es un nivel trófico.",
+            "pasos": [
+              {
+                "etiqueta": "Productor",
+                "expresion": "hierba",
+                "detalle": "nivel 1"
+              },
+              {
+                "etiqueta": "Consumidor primario",
+                "expresion": "saltamontes",
+                "detalle": "nivel 2"
+              },
+              {
+                "etiqueta": "Consumidor secundario",
+                "expresion": "lagartija",
+                "detalle": "nivel 3"
+              },
+              {
+                "etiqueta": "Consumidor terciario",
+                "expresion": "águila",
+                "detalle": "nivel 4"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Corregir una flecha",
+          "enunciado": "Alguien escribe zorro → conejo → pasto.",
+          "pasos": [
+            "Las flechas deben ir del alimento al consumidor.",
+            "Correcto: **pasto → conejo → zorro**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Identificar niveles",
+          "enunciado": "En alga → pez pequeño → pez grande → lobo marino, ¿quién es consumidor secundario?",
+          "pasos": [
+            "El alga es productora.",
+            "El pez pequeño es primario.",
+            "El **pez grande** es secundario."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Dibujar la flecha desde el que come hacia la comida. La flecha indica **hacia dónde viaja** la energía."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Energía",
+      "subtituloIndice": "Por qué disminuye en cada nivel",
+      "textoVoz": "En cada paso solo una parte de la energía llega al siguiente nivel.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "El Sol es el punto de partida"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los productores captan energía de la luz y la guardan en la materia que fabrican. Cada organismo usa gran parte para vivir, moverse y crecer, y otra se disipa como **calor**. Por eso el siguiente nivel recibe **menos**."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Nivel",
+            "Energía disponible (modelo)"
+          ],
+          "filas": [
+            [
+              "Pasto",
+              "1 000 unidades"
+            ],
+            [
+              "Saltamontes",
+              "100 unidades"
+            ],
+            [
+              "Lagartija",
+              "10 unidades"
+            ],
+            [
+              "Águila",
+              "1 unidad"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los números son un **modelo** simplificado en que pasa cerca de la décima parte. En la naturaleza el porcentaje varía."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Aplicar el modelo",
+          "enunciado": "Si las algas tienen 5 000 unidades, ¿cuánto llega al tercer nivel usando la décima parte?",
+          "pasos": [
+            "Nivel 2: 5 000 : 10 = 500.",
+            "Nivel 3: 500 : 10 = **50**."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Energía y materia",
+          "parrafos": [
+            "La energía **fluye** en un sentido y se disipa; la materia **se recicla** gracias a los descomponedores."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Redes",
+      "subtituloIndice": "Varias cadenas conectadas",
+      "textoVoz": "En la naturaleza un organismo suele comer y ser comido por varios.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "De la cadena a la red"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Una **red alimentaria** une muchas cadenas. Muestra mejor la realidad porque casi ningún animal come una sola cosa."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Organismo",
+            "Se alimenta de",
+            "Es alimento de"
+          ],
+          "filas": [
+            [
+              "Pasto",
+              "luz, agua y CO2",
+              "conejo, saltamontes"
+            ],
+            [
+              "Saltamontes",
+              "pasto",
+              "ave, lagartija"
+            ],
+            [
+              "Conejo",
+              "pasto",
+              "zorro, águila"
+            ],
+            [
+              "Lagartija",
+              "saltamontes",
+              "águila"
+            ],
+            [
+              "Ave",
+              "saltamontes",
+              "zorro"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Contar caminos",
+          "enunciado": "Con la tabla, escribe dos cadenas que terminen en el águila.",
+          "pasos": [
+            "pasto → conejo → águila.",
+            "pasto → saltamontes → lagartija → águila."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Un animal en dos niveles",
+          "enunciado": "Un zorro come bayas y ratones.",
+          "pasos": [
+            "Con bayas es consumidor primario.",
+            "Con ratones es secundario o superior."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Predecir",
+      "subtituloIndice": "Qué pasa si cambia una población",
+      "textoVoz": "Quitar o agregar un eslabón afecta a otros.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Razonar con la red"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Si una población disminuye, quienes la comen tienen menos alimento y quienes ella comía tienen menos depredadores. Los efectos pueden extenderse."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Menos lagartijas",
+          "enunciado": "¿Qué esperas si desaparecen las lagartijas?",
+          "pasos": [
+            "Los saltamontes pueden aumentar.",
+            "El pasto puede disminuir.",
+            "El águila depende más del conejo."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 7 · Especie introducida",
+          "enunciado": "Se introduce un herbívoro sin depredadores en una isla.",
+          "pasos": [
+            "Su población crece.",
+            "Consume mucha vegetación y compite con herbívoros nativos."
+          ]
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "**Caza excesiva**: reduce poblaciones.",
+            "**Contaminación**: puede acumularse a lo largo de la cadena.",
+            "**Pérdida de hábitat**: deja sin alimento ni refugio.",
+            "**Especies introducidas**: alteran las relaciones existentes."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Qué ocurriría sin descomponedores?",
+          "respuesta": "Se acumularían restos y los nutrientes no volverían al suelo para las plantas."
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Modelos",
+      "subtituloIndice": "Representar con claridad",
+      "textoVoz": "Un buen modelo muestra organismos, flechas, niveles y la fuente de energía.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Construir tu modelo"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 2.3 · Cómo armar una red",
+            "pie": "Sigue el orden.",
+            "pasos": [
+              {
+                "etiqueta": "Listar",
+                "expresion": "organismos",
+                "detalle": "del mismo ecosistema"
+              },
+              {
+                "etiqueta": "Ubicar",
+                "expresion": "productores",
+                "detalle": "abajo, junto al Sol"
+              },
+              {
+                "etiqueta": "Unir",
+                "expresion": "flechas",
+                "detalle": "alimento hacia consumidor"
+              },
+              {
+                "etiqueta": "Sumar",
+                "expresion": "descomponedores",
+                "detalle": "reciben restos de todos"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los modelos **simplifican**: no muestran cantidades exactas ni todas las especies, pero sirven para explicar y predecir."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 8 · Cadena acuática",
+          "enunciado": "Ordena: foca, fitoplancton, pez, zooplancton.",
+          "pasos": [
+            "El productor es el fitoplancton.",
+            "**fitoplancton → zooplancton → pez → foca**."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Revisión rápida",
+          "parrafos": [
+            "¿Parte en un productor? ¿Las flechas apuntan al consumidor? ¿Están los descomponedores?"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Practica",
+      "subtituloIndice": "Ejercicios con respuestas",
+      "textoVoz": "Piensa tu respuesta antes de revisarla.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ponte a prueba"
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Clasifica: musgo, lombriz que come hojas muertas, gato, bacteria del suelo.",
+          "respuesta": "Musgo: productor. Lombriz: consume restos y ayuda a descomponer. Gato: consumidor. Bacteria del suelo: descomponedora."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Escribe una cadena con maíz, ratón y lechuza.",
+          "respuesta": "maíz → ratón → lechuza."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Con el modelo de la décima parte, si el productor tiene 800 unidades, ¿cuánto llega al nivel 3?",
+          "respuesta": "Nivel 2: 80. Nivel 3: 8 unidades."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué suele haber menos águilas que saltamontes?",
+          "respuesta": "Porque en los niveles altos hay menos energía disponible."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Si baja mucho el pasto, ¿qué pasa con conejos y zorros?",
+          "respuesta": "Los conejos pierden alimento y disminuyen; después los zorros tienen menos presas."
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia para el OA 2. Referencias de alcance: Mineduc, libro escolar de Ciencias Naturales de 6.º año; Santillana, Casa del Saber Ciencias Naturales 6.º, Tomo I."
+        }
+      ]
+    }
+  ]
+}
