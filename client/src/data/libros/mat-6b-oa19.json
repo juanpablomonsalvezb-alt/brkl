@@ -1,0 +1,394 @@
+{
+  "id": "mat-6b-oa19",
+  "oaId": "mat-6b-oa19",
+  "curso": "6.º Básico",
+  "asignatura": "Matemática",
+  "capituloEtiqueta": "Capítulo 9 · Volumen",
+  "fuenteMineduc": "Currículum Mineduc, Matemática 6.º Básico, OA 19. Referencias: Texto del estudiante Mineduc y Casa del Saber Santillana 6.º.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Punto de partida",
+      "subtituloIndice": "De qué trata y qué necesitas",
+      "textoVoz": "En esta guía calcularás el volumen de cubos y cajas.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "9",
+          "etiquetaUnidad": "Geometría y medición · OA 19",
+          "titulo": "Volumen de cubos y paralelepípedos"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "¿Cuántos dados caben en una caja? Medir volumen es contar cubitos que llenan un espacio."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Multiplicar tres números.",
+            "Reconocer largo, ancho y alto."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Calcular volúmenes de cubos y paralelepípedos.",
+            "Usar mm³, cm³ y m³.",
+            "Hallar una medida desconocida."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Llamamos **volumen** a cuánto espacio llena un objeto. Se anota en unidades cúbicas."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 9.1 · Unidades",
+            "pie": "Cada una es un cubo de arista unitaria.",
+            "nodos": [
+              {
+                "titulo": "1 mm³",
+                "detalle": "Cubo de 1 mm de arista"
+              },
+              {
+                "titulo": "1 cm³",
+                "detalle": "Cubo de 1 cm de arista"
+              },
+              {
+                "titulo": "1 m³",
+                "detalle": "Cubo de 1 m de arista"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "Área cubre una **superficie**; volumen llena un **espacio**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Contar cubos",
+      "subtituloIndice": "Capas de cubitos",
+      "textoVoz": "Una caja se llena por capas iguales.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "De las capas a la fórmula"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En una caja de 6 cm por 4 cm caben **24 cubos de 1 cm³** en la primera capa. Con 5 cm de alto hay 5 capas."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 9.2 · Llenar la caja",
+            "pie": "Una capa por cada centímetro de alto.",
+            "pasos": [
+              {
+                "etiqueta": "Fila",
+                "expresion": "6 cubos",
+                "detalle": "largo"
+              },
+              {
+                "etiqueta": "Capa",
+                "expresion": "24 cubos",
+                "detalle": "6 · 4"
+              },
+              {
+                "etiqueta": "Caja",
+                "expresion": "120 cm³",
+                "detalle": "24 · 5"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Fórmulas",
+      "subtituloIndice": "Paralelepípedo y cubo",
+      "textoVoz": "Multiplica las tres dimensiones.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Calcular"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Cuerpo",
+            "Volumen"
+          ],
+          "filas": [
+            [
+              "Paralelepípedo",
+              "largo · ancho · alto"
+            ],
+            [
+              "Cubo de arista a",
+              "a · a · a = a³"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Caja",
+          "enunciado": "6 cm, 4 cm y 5 cm.",
+          "pasos": [
+            "La capa mide 6 · 4 = 24; hay 5 capas.",
+            "6 · 4 · 5 = **120 cm³**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Cubo",
+          "enunciado": "Arista 7 m.",
+          "pasos": [
+            "7 · 7 = 49 y luego se multiplica por 7.",
+            "7 · 7 · 7 = **343 m³**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Calcular a³ como 3 · a. En el cubo de arista 7 el volumen es 343, no 21."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Unidades",
+      "subtituloIndice": "Equivalencias cúbicas",
+      "textoVoz": "Las unidades cúbicas avanzan de mil en mil o de un millón.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Convertir"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Equivalencia",
+            "Por qué"
+          ],
+          "filas": [
+            [
+              "1 cm³ = 1.000 mm³",
+              "10 · 10 · 10"
+            ],
+            [
+              "1 m³ = 1.000.000 cm³",
+              "100 · 100 · 100"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · cm³ a mm³",
+          "enunciado": "Convertir 8 cm³.",
+          "pasos": [
+            "Cada cm³ tiene 1.000 mm³.",
+            "8 · 1.000 = **8.000 mm³**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · cm³ a m³",
+          "enunciado": "Convertir 3.500.000 cm³.",
+          "pasos": [
+            "Cada m³ tiene 1.000.000 cm³.",
+            "3.500.000 : 1.000.000 = **3,5 m³**."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Capacidad",
+          "parrafos": [
+            "Un cubo de 10 cm de arista tiene 1.000 cm³ y caben en él **1 litro**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Igualar unidades",
+      "subtituloIndice": "Antes de multiplicar",
+      "textoVoz": "Las tres medidas deben estar en la misma unidad.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Mismas unidades"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Caja",
+          "enunciado": "Mide 0,5 m, 30 cm y 20 cm. Volumen en cm³.",
+          "pasos": [
+            "0,5 m = 50 cm.",
+            "50 · 30 · 20 = **30.000 cm³**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Con decimales",
+          "enunciado": "Piscina de 2 m, 1,5 m y 0,8 m.",
+          "pasos": [
+            "2 · 1,5 = 3.",
+            "3 · 0,8 = **2,4 m³**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 7 · Acuario",
+          "enunciado": "60 cm, 40 cm y 30 cm. ¿Cuántos litros caben?",
+          "pasos": [
+            "72.000 cm³.",
+            "72.000 : 1.000 = **72 litros**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Medida desconocida",
+      "subtituloIndice": "Trabajar al revés",
+      "textoVoz": "Con el volumen y dos medidas se obtiene la tercera.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Dividir"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 8 · Altura",
+          "enunciado": "Una caja de volumen 240 cm³ mide 8 cm de largo y 5 de ancho.",
+          "pasos": [
+            "Base: 8 · 5 = 40 cm².",
+            "Altura: 240 : 40 = **6 cm**."
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 9.3 · Hallar el alto",
+            "pie": "El volumen es área de la base por altura.",
+            "pasos": [
+              {
+                "etiqueta": "Volumen",
+                "expresion": "240 cm³",
+                "detalle": "dato"
+              },
+              {
+                "etiqueta": "Base",
+                "expresion": "40 cm²",
+                "detalle": "8 · 5"
+              },
+              {
+                "etiqueta": "Altura",
+                "expresion": "6 cm",
+                "detalle": "240 : 40"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Cuerpos compuestos",
+      "subtituloIndice": "Sumar o restar",
+      "textoVoz": "Un cuerpo irregular puede separarse en cajas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Descomponer"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 9 · Escalón",
+          "enunciado": "Una figura tiene una caja de 4 × 3 × 2 cm y encima otra de 2 × 3 × 2 cm.",
+          "pasos": [
+            "Cajas: 4 · 3 · 2 = 24 y 2 · 3 · 2 = 12.",
+            "24 + 12 = **36 cm³**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 10 · Hueco",
+          "enunciado": "A un cubo de 10 cm se le quita un cubo de 4 cm.",
+          "pasos": [
+            "Cubos: 10³ = 1.000 y 4³ = 64.",
+            "1.000 - 64 = **936 cm³**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Contar dos veces la zona donde las partes se unen."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Síntesis",
+      "subtituloIndice": "Lo esencial del capítulo",
+      "textoVoz": "Repasa fórmulas y conversiones.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Para recordar"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Idea",
+            "Clave"
+          ],
+          "filas": [
+            [
+              "Caja",
+              "largo · ancho · alto"
+            ],
+            [
+              "Cubo",
+              "a³"
+            ],
+            [
+              "1 cm³",
+              "1.000 mm³"
+            ],
+            [
+              "1 m³",
+              "1.000.000 cm³"
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Meta",
+          "parrafos": [
+            "Escribe siempre la unidad con el exponente **3**."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia para el OA 19. Referencias de alcance: Mineduc, texto de Matemática 6.º Básico; Santillana, Casa del Saber Matemática 6.º."
+        }
+      ]
+    }
+  ]
+}

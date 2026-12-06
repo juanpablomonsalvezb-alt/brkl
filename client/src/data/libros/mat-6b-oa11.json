@@ -1,0 +1,408 @@
+{
+  "id": "mat-6b-oa11",
+  "oaId": "mat-6b-oa11",
+  "curso": "6.º Básico",
+  "asignatura": "Matemática",
+  "capituloEtiqueta": "Capítulo 6 · Ecuaciones",
+  "fuenteMineduc": "Currículum Mineduc, Matemática 6.º Básico, OA 11. Referencias: Texto del estudiante Mineduc y Casa del Saber Santillana 6.º.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Punto de partida",
+      "subtituloIndice": "De qué trata y qué necesitas",
+      "textoVoz": "En esta guía aprenderás a plantear y resolver ecuaciones.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "6",
+          "etiquetaUnidad": "Patrones y álgebra · OA 11",
+          "titulo": "Ecuaciones de primer grado"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Si en una caja cerrada hay láminas y sabes cuántas hay en total, puedes descubrir lo que no ves."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Operaciones inversas.",
+            "Escribir expresiones con letras."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Plantear ecuaciones desde una situación.",
+            "Resolver con balanza y operaciones inversas.",
+            "Comprobar la solución."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Una **ecuación** es una igualdad con un valor desconocido, la **incógnita**, que se representa con una letra."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 6.1 · Partes",
+            "pie": "En x + 7 = 20.",
+            "nodos": [
+              {
+                "titulo": "Primer miembro",
+                "detalle": "x + 7"
+              },
+              {
+                "titulo": "Igualdad",
+                "detalle": "=  mismo valor"
+              },
+              {
+                "titulo": "Segundo miembro",
+                "detalle": "20"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "**Resolver** es hallar el valor de la incógnita que hace verdadera la igualdad."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "La balanza",
+      "subtituloIndice": "Mantener el equilibrio",
+      "textoVoz": "Una ecuación es como una balanza en equilibrio.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Lo mismo a ambos lados"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La igualdad se mantiene si se **suma, resta, multiplica o divide** lo mismo en los dos miembros, sin dividir por cero."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Restar a ambos lados",
+          "enunciado": "Resolver x + 18 = 45.",
+          "pasos": [
+            "Se resta 18 en ambos lados.",
+            "x = 45 - 18.",
+            "**x = 27**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Dividir a ambos lados",
+          "enunciado": "Resolver 7x = 56.",
+          "pasos": [
+            "Se divide por 7.",
+            "**x = 8**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Operar solo en un lado. La balanza se inclina y la igualdad se pierde."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Operaciones inversas",
+      "subtituloIndice": "Deshacer lo hecho",
+      "textoVoz": "Cada operación tiene una que la deshace.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Parejas inversas"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Ecuación",
+            "Inversa",
+            "Solución"
+          ],
+          "filas": [
+            [
+              "x + 29 = 81",
+              "restar 29",
+              "52"
+            ],
+            [
+              "x - 29 = 52",
+              "sumar 29",
+              "81"
+            ],
+            [
+              "9x = 36",
+              "dividir por 9",
+              "4"
+            ],
+            [
+              "x : 9 = 4",
+              "multiplicar por 9",
+              "36"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Incógnita restando",
+          "enunciado": "Resolver 50 - x = 32.",
+          "pasos": [
+            "Se pregunta qué número se quita a 50 para obtener 32.",
+            "x = 50 - 32.",
+            "**x = 18**."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Notación",
+          "parrafos": [
+            "7x significa 7 · x."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Dos pasos",
+      "subtituloIndice": "Ecuaciones de la forma ax + b = c",
+      "textoVoz": "Primero se quita lo que está sumando y después el factor.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Orden para despejar"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · 4x + 7 = 31",
+          "enunciado": "Resolver.",
+          "pasos": [
+            "Restar 7: 4x = 24.",
+            "Dividir por 4: **x = 6**.",
+            "Comprobación: 4 · 6 + 7 = 31."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · 6x - 10 = 38",
+          "enunciado": "Resolver.",
+          "pasos": [
+            "Sumar 10: 6x = 48.",
+            "Dividir por 6: **x = 8**."
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 6.2 · Deshacer en orden inverso",
+            "pie": "Como sacarse zapatos antes que calcetines.",
+            "pasos": [
+              {
+                "etiqueta": "Ecuación",
+                "expresion": "4x + 7 = 31",
+                "detalle": "dos operaciones"
+              },
+              {
+                "etiqueta": "Restar 7",
+                "expresion": "4x = 24",
+                "detalle": "quita la suma"
+              },
+              {
+                "etiqueta": "Dividir",
+                "expresion": "x = 6",
+                "detalle": "quita el factor"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Plantear",
+      "subtituloIndice": "De las palabras a la ecuación",
+      "textoVoz": "Nombra la incógnita y traduce la historia.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Traducir"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Frase",
+            "Expresión"
+          ],
+          "filas": [
+            [
+              "un número aumentado en 5",
+              "x + 5"
+            ],
+            [
+              "el triple de un número",
+              "3x"
+            ],
+            [
+              "un número disminuido en 8",
+              "x - 8"
+            ],
+            [
+              "la mitad de un número",
+              "x : 2"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Cajas",
+          "enunciado": "Tres cajas iguales y 2 lápices sueltos suman 47 lápices. ¿Cuántos hay en cada caja?",
+          "pasos": [
+            "x: lápices por caja.",
+            "3x + 2 = 47.",
+            "3x = 45.",
+            "**x = 15 lápices**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "No decir qué representa x. Sin eso la respuesta no se entiende."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Incógnita en ambos lados",
+      "subtituloIndice": "Quitar lo repetido",
+      "textoVoz": "A veces hay incógnitas en los dos platillos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Agrupar la incógnita"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 7 · 5x - 12 = 2x + 15",
+          "enunciado": "Resolver.",
+          "pasos": [
+            "Restar 2x: 3x - 12 = 15.",
+            "Sumar 12: 3x = 27.",
+            "**x = 9**.",
+            "Ambos lados valen 33."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Con decimales"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 8 · 3x + 2,5 = 22",
+          "enunciado": "Resolver.",
+          "pasos": [
+            "3x = 19,5.",
+            "**x = 6,5**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Comprobar",
+      "subtituloIndice": "Verificar y descartar",
+      "textoVoz": "Reemplaza la solución en la ecuación original.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Reemplazar"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 9 · ¿Es solución?",
+          "enunciado": "¿Es x = 7 solución de 5x + 3 = 38?",
+          "pasos": [
+            "5 · 7 + 3 = 38.",
+            "38 = 38, por lo tanto **sí**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 10 · No lo es",
+          "enunciado": "¿Es x = 6 solución de la misma ecuación?",
+          "pasos": [
+            "5 · 6 + 3 = 33.",
+            "33 no es 38: **no**."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Sentido",
+          "parrafos": [
+            "Si x cuenta personas u objetos, la solución debe tener sentido en la situación."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Síntesis",
+      "subtituloIndice": "Lo esencial del capítulo",
+      "textoVoz": "Repasa la balanza, las inversas y la comprobación.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Para recordar"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Paso",
+            "Acción"
+          ],
+          "filas": [
+            [
+              "1",
+              "Definir la incógnita"
+            ],
+            [
+              "2",
+              "Plantear la igualdad"
+            ],
+            [
+              "3",
+              "Aplicar operaciones inversas en ambos lados"
+            ],
+            [
+              "4",
+              "Comprobar y responder"
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Meta",
+          "parrafos": [
+            "Una ecuación resuelta siempre se puede **verificar**."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia para el OA 11. Referencias de alcance: Mineduc, texto de Matemática 6.º Básico; Santillana, Casa del Saber Matemática 6.º."
+        }
+      ]
+    }
+  ]
+}
