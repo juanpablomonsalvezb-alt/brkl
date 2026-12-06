@@ -1,0 +1,651 @@
+{
+  "id": "len-4b-oa6",
+  "oaId": "len-4b-oa6",
+  "curso": "4.º Básico",
+  "asignatura": "Lenguaje y Comunicación",
+  "capituloEtiqueta": "Capítulo 3 · Textos no literarios",
+  "fuenteMineduc": "Currículum Mineduc, Lenguaje y Comunicación 4.º Básico, OA 6. Referencias: Texto Mineduc y Casa del Saber Santillana.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Textos reales",
+      "subtituloIndice": "De qué trata y qué palabras necesitas",
+      "textoVoz": "En esta guía vas a leer textos que no cuentan historias inventadas, sino que informan, instruyen, comunican o convencen.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "03",
+          "etiquetaUnidad": "Módulo 2 · OA 6",
+          "titulo": "Textos no literarios"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Cartas, biografías, instrucciones, noticias y avisos aparecen en tu vida todos los días. Aprende a leerlos para sacarles todo el provecho."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Reconocer cuentos y poemas.",
+            "Buscar un dato en un texto breve.",
+            "Mirar una imagen que acompaña a un texto."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Distinguir seis tipos de textos no literarios y su propósito.",
+            "Extraer información explícita e implícita.",
+            "Usar tablas, ilustraciones y gráficos, y opinar con razones."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un texto **no literario** comunica información real o práctica con un propósito claro. Su lenguaje es directo y no busca crear belleza imaginada, como lo hace un cuento o un poema."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Texto",
+            "Para qué sirve",
+            "Dónde lo encuentras"
+          ],
+          "filas": [
+            [
+              "Carta",
+              "Comunicar algo a una persona",
+              "Buzón, correo"
+            ],
+            [
+              "Biografía",
+              "Contar la vida de alguien",
+              "Libros, enciclopedias"
+            ],
+            [
+              "Instrucciones",
+              "Enseñar a hacer algo",
+              "Recetas, juegos"
+            ],
+            [
+              "Noticia",
+              "Informar un hecho reciente",
+              "Diarios, radio, televisión"
+            ],
+            [
+              "Texto informativo",
+              "Explicar un tema",
+              "Libros y artículos"
+            ],
+            [
+              "Aviso publicitario",
+              "Convencer o invitar",
+              "Calle, revistas, internet"
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "Antes de leer un texto, pregúntate **¿quién lo escribe, para quién y para qué?** Esa respuesta guía toda la lectura."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Carta",
+      "subtituloIndice": "Un mensaje dirigido a alguien",
+      "textoVoz": "La carta comunica ideas y sentimientos a una persona específica. Tiene partes que conviene reconocer.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Un ejemplo"
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Carta de Matías a su tía",
+          "parrafos": [
+            "Valdivia, 12 de mayo de 2026. Querida tía Rosa:",
+            "Hoy llegué de la escuela y encontré tu paquete con las mermeladas. Las de frambuesa se acabaron en un día, porque mis hermanos las probaron todas. Te escribo para contarte que el sábado será mi cumpleaños y quiero invitarte a la once. Mamá prepara un queque de nuez.",
+            "Espero que puedas venir. Te extraño mucho.",
+            "Un abrazo grande, Matías"
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Parte",
+            "Función",
+            "En la carta de Matías"
+          ],
+          "filas": [
+            [
+              "Lugar y fecha",
+              "Dice dónde y cuándo se escribió",
+              "Valdivia, 12 de mayo de 2026"
+            ],
+            [
+              "Saludo",
+              "Se dirige al destinatario",
+              "Querida tía Rosa:"
+            ],
+            [
+              "Cuerpo",
+              "Contiene el mensaje",
+              "Agradece, cuenta y la invita"
+            ],
+            [
+              "Despedida y firma",
+              "Cierra el mensaje",
+              "Un abrazo grande, Matías"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Propósito",
+          "enunciado": "¿Para qué escribió Matías?",
+          "pasos": [
+            "Agradece el paquete.",
+            "La invita a su cumpleaños.",
+            "Propósito: **agradecer e invitar**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Inferir",
+          "enunciado": "¿Qué relación hay entre ambos?",
+          "pasos": [
+            "Matías la llama «tía» y le escribe «te extraño».",
+            "Se trata de una relación **familiar y cariñosa**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Biografía",
+      "subtituloIndice": "La vida de una persona",
+      "textoVoz": "La biografía cuenta la vida de alguien en orden y destaca sus logros y su aporte.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "¿Cómo se organiza?"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Una **biografía** relata los hechos importantes de la vida de una persona. Se escribe en **tercera persona** y suele seguir el **orden cronológico**: nacimiento, juventud, obra y legado."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Gabriela Mistral",
+          "parrafos": [
+            "Lucila Godoy Alcayaga nació en Vicuña en 1889 y, siendo muy joven, trabajó como profesora en escuelas rurales. Firmó sus poemas con el nombre de Gabriela Mistral. En 1945 recibió el Premio Nobel de Literatura y se convirtió en la primera persona latinoamericana en lograrlo. Falleció en Nueva York en 1957."
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 3.1 · Línea de vida de Gabriela Mistral",
+            "pie": "Hechos ordenados en el tiempo.",
+            "pasos": [
+              {
+                "etiqueta": "1889",
+                "expresion": "Nace",
+                "detalle": "en Vicuña"
+              },
+              {
+                "etiqueta": "Juventud",
+                "expresion": "Enseña",
+                "detalle": "en escuelas rurales"
+              },
+              {
+                "etiqueta": "1945",
+                "expresion": "Gana el Nobel",
+                "detalle": "de Literatura"
+              },
+              {
+                "etiqueta": "1957",
+                "expresion": "Fallece",
+                "detalle": "en Nueva York"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Explícito",
+          "enunciado": "¿En qué año ganó el Premio Nobel?",
+          "pasos": [
+            "Se busca la fecha junto a «Premio Nobel».",
+            "Fue en **1945**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Inferir",
+          "enunciado": "¿Por qué firmaba con un nombre distinto?",
+          "pasos": [
+            "El texto dice que firmó sus poemas con otro nombre.",
+            "Se puede deducir que **eligió un nombre artístico** para su obra."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Instrucciones",
+      "subtituloIndice": "Pasos para hacer algo",
+      "textoVoz": "Un texto instructivo explica cómo lograr algo. Sus pasos deben seguirse en orden.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Partes de un instructivo"
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Cómo hacer un germinador",
+          "parrafos": [
+            "Materiales: un frasco de vidrio, algodón, agua y cinco porotos.",
+            "1. Humedece el algodón y colócalo en el fondo del frasco. 2. Pon los porotos sobre el algodón.",
+            "3. Deja el frasco cerca de una ventana con luz. 4. Riega con unas gotas cada día.",
+            "5. En una semana verás brotar raíces y un tallo."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Parte",
+            "Qué contiene"
+          ],
+          "filas": [
+            [
+              "Título",
+              "Dice qué se va a lograr"
+            ],
+            [
+              "Materiales",
+              "Lista de lo que se necesita"
+            ],
+            [
+              "Pasos",
+              "Acciones numeradas, en orden y con verbos de acción"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Secuencia",
+          "enunciado": "¿Qué se hace justo después de poner los porotos?",
+          "pasos": [
+            "Paso 2: poner los porotos.",
+            "Paso 3: **dejar el frasco cerca de una ventana con luz**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Causa y efecto",
+          "enunciado": "¿Por qué se debe regar cada día?",
+          "pasos": [
+            "El texto dice «con unas gotas cada día» y que luego brotan raíces.",
+            "Se infiere que **las semillas necesitan humedad para germinar**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Saltarse un paso. Si cambias el orden, el resultado puede no salir."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Noticia",
+      "subtituloIndice": "Informar un hecho reciente",
+      "textoVoz": "La noticia cuenta algo que acaba de ocurrir. Responde a seis preguntas clave.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Un ejemplo"
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Escolares plantan árboles nativos (noticia de ejemplo)",
+          "parrafos": [
+            "Estudiantes de cuarto básico de Cunco plantaron ayer 200 árboles nativos en la ribera del río. La actividad se realizó durante la mañana y contó con la ayuda de apoderados y guardaparques. El objetivo es recuperar el bosque que se perdió tras los incendios de hace dos años."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Pregunta",
+            "Respuesta en la noticia"
+          ],
+          "filas": [
+            [
+              "¿Qué pasó?",
+              "Plantaron 200 árboles nativos"
+            ],
+            [
+              "¿Quién?",
+              "Estudiantes de cuarto básico"
+            ],
+            [
+              "¿Cuándo?",
+              "Ayer, en la mañana"
+            ],
+            [
+              "¿Dónde?",
+              "En la ribera del río, en Cunco"
+            ],
+            [
+              "¿Por qué o para qué?",
+              "Para recuperar el bosque"
+            ],
+            [
+              "¿Con ayuda de quién?",
+              "Apoderados y guardaparques"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Una noticia tiene **titular** (llama la atención), **bajada** (resumen) y **cuerpo** (detalles). Informa hechos: no incluye la opinión del que escribe."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 7 · Explícito",
+          "enunciado": "¿Cuántos árboles se plantaron?",
+          "pasos": [
+            "Se busca la cifra junto a «plantaron».",
+            "Se plantaron **200**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 8 · Inferir",
+          "enunciado": "¿Por qué se eligieron árboles nativos?",
+          "pasos": [
+            "Se busca recuperar el bosque perdido.",
+            "Se deduce que **son los árboles propios de esa zona**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Texto informativo y aviso",
+      "subtituloIndice": "Explicar y convencer",
+      "textoVoz": "El texto informativo explica un tema. El aviso publicitario invita a hacer algo.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Texto informativo"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un texto informativo tiene un **tema** y varias ideas que lo desarrollan, los **subtemas**. Suele usar **títulos, subtítulos, negritas, imágenes y tablas** para ordenar los datos."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 9 · Tema y subtema",
+          "enunciado": "Un artículo habla de las abejas: de qué comen, cómo producen miel y por qué son importantes.",
+          "pasos": [
+            "Tema: **las abejas**.",
+            "Subtemas: alimentación, producción de miel e importancia."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Aviso publicitario"
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Feria del libro usado",
+          "parrafos": [
+            "¡Cambia una historia por otra! Sábado 6 de junio, de 10:00 a 17:00 h, en la plaza de la ciudad. Entrada gratuita. Trae un libro y llévate otro."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Elemento",
+            "Función",
+            "En el aviso"
+          ],
+          "filas": [
+            [
+              "Eslogan",
+              "Llama la atención",
+              "¡Cambia una historia por otra!"
+            ],
+            [
+              "Datos",
+              "Informan lugar, día y hora",
+              "Plaza, sábado 6, 10:00 a 17:00 h"
+            ],
+            [
+              "Oferta",
+              "Motiva a participar",
+              "Entrada gratuita"
+            ]
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Qué diferencia hay entre una noticia y un aviso publicitario?",
+          "respuesta": "La noticia **informa un hecho** sin pedir nada al lector. El aviso **busca convencerlo** de participar o comprar."
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Mirar los datos",
+      "subtituloIndice": "Ilustraciones, tablas y gráficos",
+      "textoVoz": "Muchos textos no literarios entregan información en imágenes, tablas y gráficos. También hay que saber leerlos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Qué aporta cada recurso"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Recurso",
+            "Qué aporta"
+          ],
+          "filas": [
+            [
+              "Ilustración o fotografía",
+              "Muestra cómo es algo y complementa el texto"
+            ],
+            [
+              "Tabla",
+              "Ordena datos en filas y columnas para compararlos"
+            ],
+            [
+              "Gráfico",
+              "Muestra cantidades con barras o líneas"
+            ]
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejemplo con una tabla"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Curso",
+            "Libros leídos en mayo"
+          ],
+          "filas": [
+            [
+              "3.º básico",
+              "40"
+            ],
+            [
+              "4.º básico",
+              "65"
+            ],
+            [
+              "5.º básico",
+              "52"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 10 · Leer un dato",
+          "enunciado": "¿Qué curso leyó más libros?",
+          "pasos": [
+            "Se comparan 40, 65 y 52.",
+            "El mayor es 65.",
+            "Leyó más **4.º básico**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 11 · Calcular",
+          "enunciado": "¿Cuántos libros leyeron en total los tres cursos?",
+          "pasos": [
+            "40 + 65 + 52 = 157.",
+            "Leyeron **157 libros**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 12 · Concluir",
+          "enunciado": "¿Qué conclusión puedes comunicar?",
+          "pasos": [
+            "4.º básico leyó 25 libros más que 3.º básico.",
+            "Los datos muestran que **cuarto es el curso más lector**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Mirar el gráfico sin leer el **título** y las **unidades**. Sin ellos no sabes qué se está midiendo."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Práctica",
+      "subtituloIndice": "Ejercicios sobre un texto nuevo",
+      "textoVoz": "Lee los textos y responde en tu cuaderno. Revisa tus respuestas en la página siguiente.",
+      "bloques": [
+        {
+          "tipo": "recuadro",
+          "titulo": "Texto A · Carta",
+          "parrafos": [
+            "Puerto Montt, 3 de abril. Querido Joaquín: Gracias por prestarme tu libro de dinosaurios. Lo leí en dos tardes y me gustó mucho el capítulo del tiranosaurio. Te lo devolveré el lunes en la escuela. Tu amiga, Camila."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Texto B · Instrucciones",
+          "parrafos": [
+            "Cómo preparar agua de limón. 1. Exprime dos limones en una jarra. 2. Agrega un litro de agua fría. 3. Endulza con una cucharada de azúcar. 4. Revuelve y sirve con hielo."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Texto C · Tabla de visitas",
+          "parrafos": [
+            "Biblioteca: lunes 18; martes 25; miércoles 31; jueves 22."
+          ]
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "En la carta de Camila, ¿qué le agradece a Joaquín?",
+            "¿Cuándo piensa devolver el libro? ¿Dónde?",
+            "Infiere: ¿qué relación tienen Camila y Joaquín?",
+            "¿Cuál es el tercer paso del texto B?",
+            "¿Qué pasaría si se agrega el azúcar antes de exprimir los limones? Justifica.",
+            "En la tabla C, ¿qué día hubo más visitas? ¿Y cuántas visitas hubo en total?"
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "7. Para terminar",
+          "parrafos": [
+            "Opina: ¿te parece buena idea que Camila devuelva el libro tan pronto? Justifica."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Respuestas",
+      "subtituloIndice": "Comprueba y sintetiza",
+      "textoVoz": "Compara tus respuestas. Si difieren, vuelve a buscar el dato en el texto.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Le agradece que le **prestó su libro de dinosaurios**.",
+            "Lo devolverá **el lunes**, **en la escuela**.",
+            "Son **amigos**: ella firma «tu amiga» y comparten libros.",
+            "**Endulzar** con una cucharada de azúcar.",
+            "Cambiaría el orden de la receta: el azúcar sirve para **endulzar la mezcla ya hecha** de limón y agua, por eso va en el paso 3. Se acepta otra justificación razonable.",
+            "El **miércoles 31** tuvo más visitas. Total: 18 + 25 + 31 + 22 = **96 visitas**."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "7. Para terminar",
+          "parrafos": [
+            "Variable. Ejemplo: sí, porque lo leyó rápido y así Joaquín podrá usarlo de nuevo."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Recuerda",
+            "Pregunta clave"
+          ],
+          "filas": [
+            [
+              "Carta",
+              "¿Quién escribe, a quién y para qué?"
+            ],
+            [
+              "Biografía",
+              "¿Qué hechos importantes ocurrieron y cuándo?"
+            ],
+            [
+              "Instrucciones",
+              "¿Qué hago primero y qué después?"
+            ],
+            [
+              "Noticia",
+              "¿Qué, quién, cuándo, dónde y por qué?"
+            ],
+            [
+              "Informativo",
+              "¿Cuál es el tema y los subtemas?"
+            ],
+            [
+              "Aviso",
+              "¿Qué quiere que haga el lector?"
+            ]
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia para el OA 6. Referencias de alcance: Mineduc, texto del estudiante Lenguaje y Comunicación 4.º Básico; Santillana, Casa del Saber Lenguaje y Comunicación 4.º."
+        }
+      ]
+    }
+  ]
+}

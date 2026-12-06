@@ -1,0 +1,580 @@
+{
+  "id": "len-4b-oa5",
+  "oaId": "len-4b-oa5",
+  "curso": "4.º Básico",
+  "asignatura": "Lenguaje y Comunicación",
+  "capituloEtiqueta": "Capítulo 2 · Poemas y lenguaje figurado",
+  "fuenteMineduc": "Currículum Mineduc, Lenguaje y Comunicación 4.º Básico, OA 5. Referencias: Texto Mineduc y Casa del Saber Santillana.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Poemas",
+      "subtituloIndice": "De qué trata y qué palabras necesitas",
+      "textoVoz": "En esta guía vas a leer poemas, entender lo que expresan y descubrir cómo las palabras se transforman en imágenes.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "02",
+          "etiquetaUnidad": "Módulo 1 · OA 5",
+          "titulo": "Poemas y lenguaje figurado"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Un poema no solo cuenta algo: hace sentir. Para lograrlo usa palabras con ritmo, rima e imágenes."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Reconocer versos y estrofas.",
+            "Leer en voz alta con ritmo.",
+            "Distinguir lo que dices de lo que sientes."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Identificar hablante lírico, tema y sentimientos.",
+            "Reconocer rima, comparación, personificación y metáfora.",
+            "Explicar con tus palabras lo que dice el lenguaje figurado."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un **poema** es un texto que expresa emociones o impresiones del mundo. Suele estar escrito en **versos** (cada línea) agrupados en **estrofas** (cada bloque)."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Concepto",
+            "Qué es"
+          ],
+          "filas": [
+            [
+              "Verso",
+              "Cada línea del poema"
+            ],
+            [
+              "Estrofa",
+              "Bloque de versos que se lee junto y queda aparte por una línea en blanco"
+            ],
+            [
+              "Rima",
+              "Repetición de sonidos al final de los versos"
+            ],
+            [
+              "Hablante lírico",
+              "La voz que expresa lo que siente en el poema"
+            ],
+            [
+              "Lenguaje figurado",
+              "Palabras usadas con un sentido distinto del literal para crear imágenes"
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "En un poema, muchas veces las palabras **no significan lo que dicen literalmente**. Interpretar es descubrir la imagen y lo que ella expresa."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Poema modelo",
+      "subtituloIndice": "Un poema para analizar",
+      "textoVoz": "Lee el poema en voz alta, una vez para disfrutarlo y otra para fijarte en sus palabras.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Lectura"
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Noche de viento sur",
+          "parrafos": [
+            "El viento sur llama a mi puerta, / su voz es un frío cristal; / yo le respondo, medio despierta: / «pasa, que el fuego es de verdad».",
+            "La lluvia baila sobre el techo, / la noche, dulce como la miel; / mi gato duerme sobre el pecho, / y el mundo cabe en un papel."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Qué sensación te deja este poema?",
+          "respuesta": "Una sensación de **calma y compañía**: aunque afuera hace frío, adentro hay fuego, un gato y mucha tranquilidad."
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Cómo está hecho",
+      "subtituloIndice": "Versos, estrofas y rima",
+      "textoVoz": "Para analizar un poema, primero se mira su forma: cuántos versos, cuántas estrofas y cómo suena.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "La forma del poema"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "«Noche de viento sur» tiene **2 estrofas** de **4 versos** cada una. Los versos que terminan con sonidos parecidos **riman**."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Rima",
+            "Qué ocurre",
+            "Ejemplo del poema"
+          ],
+          "filas": [
+            [
+              "Consonante",
+              "Suenan igual todas las letras finales, desde la vocal que lleva el golpe de voz",
+              "puerta / despierta; techo / pecho"
+            ],
+            [
+              "Asonante",
+              "Solo se repiten las vocales",
+              "cristal / verdad; miel / papel"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Buscar la rima",
+          "enunciado": "¿Qué versos riman en la primera estrofa?",
+          "pasos": [
+            "Verso 1 termina en «puerta».",
+            "Verso 3 termina en «despierta».",
+            "Riman **1 con 3** (consonante). Los versos **2 y 4** riman en asonante."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Pensar que un poema siempre debe rimar. Hay poemas **sin rima**; lo importante es que expresen una emoción con belleza."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Si lees «cristal / verdad», ¿riman igual que «techo / pecho»?",
+          "respuesta": "No. Con «techo / pecho» coinciden todas las letras finales (**consonante**). Con «cristal / verdad» solo coinciden las vocales a-a (**asonante**)."
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Hablante y tema",
+      "subtituloIndice": "Quién habla y de qué trata",
+      "textoVoz": "En un poema habla alguien. Descubrir quién es y qué siente ayuda a comprender el mensaje.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "El hablante lírico"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El **hablante lírico** es la voz que expresa sentimientos en el poema. No es el autor: es una voz creada por él. Puede hablar en primera persona («yo») o dirigirse a otros."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El **tema** es de qué trata el poema. El **sentimiento** es la emoción que expresa el hablante: alegría, ternura, nostalgia, calma."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Aspecto",
+            "Pregunta",
+            "En «Noche de viento sur»"
+          ],
+          "filas": [
+            [
+              "Hablante",
+              "¿Quién habla?",
+              "Alguien que está en casa, en primera persona"
+            ],
+            [
+              "Tema",
+              "¿De qué trata?",
+              "Una noche de viento y lluvia"
+            ],
+            [
+              "Sentimiento",
+              "¿Qué siente?",
+              "Calma y bienestar"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Probar con una pista",
+          "enunciado": "¿El hablante teme al viento?",
+          "pasos": [
+            "Lo invita a pasar: «pasa, que el fuego es de verdad».",
+            "Quien invita no teme.",
+            "Siente **confianza y calma**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Comparación",
+      "subtituloIndice": "Parecerse con «como»",
+      "textoVoz": "La comparación une dos cosas distintas para mostrar qué tienen en común.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "¿Qué es una comparación?"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Una **comparación** relaciona dos elementos usando palabras como **como, igual que, parecido a** o **tan... como**. Resalta una cualidad compartida."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 2.1 · Armar una comparación",
+            "pie": "Siempre hay dos cosas y una cualidad en común.",
+            "pasos": [
+              {
+                "etiqueta": "Elemento real",
+                "expresion": "Lo que describes",
+                "detalle": "la noche"
+              },
+              {
+                "etiqueta": "Palabra de enlace",
+                "expresion": "como",
+                "detalle": "une las dos cosas"
+              },
+              {
+                "etiqueta": "Elemento imaginario",
+                "expresion": "Con lo que se compara",
+                "detalle": "la miel"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Interpretar",
+          "enunciado": "«La noche, dulce como la miel». ¿Qué significa?",
+          "pasos": [
+            "Se compara la noche con la miel.",
+            "Cualidad en común: lo **dulce**, lo agradable.",
+            "La noche era **tranquila y agradable**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Crear una",
+          "enunciado": "Compara la lluvia con algo.",
+          "pasos": [
+            "Cualidad: cae en muchas gotitas.",
+            "«La lluvia cae como arroz sobre el techo.»"
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Creer que la noche **sabe** a miel. En el lenguaje figurado se transmite una **sensación**, no una cualidad literal."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Personificación",
+      "subtituloIndice": "Cuando las cosas actúan como personas",
+      "textoVoz": "La personificación da a animales, cosas o fenómenos acciones o sentimientos humanos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "¿Qué es la personificación?"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Hay **personificación** cuando atribuimos a un animal, un objeto o la naturaleza acciones, sentimientos o cualidades propias de una persona: hablar, bailar, reír, dormir, llorar."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Verso",
+            "Quién actúa",
+            "Acción humana",
+            "Qué sugiere"
+          ],
+          "filas": [
+            [
+              "El viento sur llama a mi puerta",
+              "El viento",
+              "Llamar",
+              "Que el viento golpea y se anuncia"
+            ],
+            [
+              "La lluvia baila sobre el techo",
+              "La lluvia",
+              "Bailar",
+              "Que las gotas caen con ritmo"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Reconocer",
+          "enunciado": "¿Hay personificación en «el sol bostezó sobre el cerro»?",
+          "pasos": [
+            "Un sol no bosteza.",
+            "Bostezar es de personas.",
+            "Sí: sugiere que el **sol salía lento, como con sueño**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Descartar",
+          "enunciado": "¿Hay personificación en «el perro movió la cola»?",
+          "pasos": [
+            "Mover la cola es algo que hacen los perros.",
+            "**No** hay personificación."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué los poetas personifican la naturaleza?",
+          "respuesta": "Para que sintamos **cerca** los elementos naturales y para darles vida e intención."
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Metáfora",
+      "subtituloIndice": "Decir que una cosa es otra",
+      "textoVoz": "En la metáfora, un elemento se nombra como si fuera otro, sin usar «como».",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "¿Qué es una metáfora?"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La **metáfora** identifica un elemento con otro porque comparten una cualidad, pero **sin palabra de enlace**. Se lee con el verbo **ser** o con una sustitución."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Figura",
+            "Palabra de enlace",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              "Comparación",
+              "Sí (como, igual que)",
+              "La voz del viento, fría como el cristal"
+            ],
+            [
+              "Metáfora",
+              "No",
+              "Su voz es un frío cristal"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 7 · Interpretar",
+          "enunciado": "«Su voz es un frío cristal». ¿Qué expresa?",
+          "pasos": [
+            "El cristal es liso, brillante y frío.",
+            "La voz del viento tiene esas cualidades.",
+            "El viento suena **agudo, claro y helado**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 8 · Un mundo en un papel",
+          "enunciado": "«El mundo cabe en un papel». ¿Qué significa?",
+          "pasos": [
+            "No cabe literalmente.",
+            "El papel es donde se escribe.",
+            "Escribir **permite contener todo lo que se imagina**."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Truco para distinguir",
+          "parrafos": [
+            "Si aparece **como**, es **comparación**. Si dice que algo **es** otra cosa, es **metáfora**. Si una cosa **hace** lo que hacen las personas, es **personificación**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Interpretar",
+      "subtituloIndice": "Del verso a su sentido",
+      "textoVoz": "Interpretar un poema es explicar lo que significa y por qué lo sientes así.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cuatro pasos para interpretar"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "**Lee** el poema en voz alta y describe lo que sientes.",
+            "**Ubica** al hablante lírico y el tema.",
+            "**Marca** los versos con lenguaje figurado y qué figura es.",
+            "**Traduce** cada imagen a lenguaje cotidiano y explica el sentimiento."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Verso",
+            "Figura",
+            "Traducción",
+            "Sentimiento"
+          ],
+          "filas": [
+            [
+              "La lluvia baila sobre el techo",
+              "Personificación",
+              "La lluvia cae rítmicamente",
+              "Alegría tranquila"
+            ],
+            [
+              "La noche, dulce como la miel",
+              "Comparación",
+              "La noche es agradable",
+              "Bienestar"
+            ],
+            [
+              "Su voz es un frío cristal",
+              "Metáfora",
+              "El viento suena agudo y frío",
+              "Respeto, pero sin miedo"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 9 · Explicar el mensaje",
+          "enunciado": "¿Qué mensaje deja «Noche de viento sur»?",
+          "pasos": [
+            "Afuera hay frío y lluvia.",
+            "Adentro hay fuego, compañía y calma.",
+            "Mensaje: **lo simple puede hacernos sentir en paz**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Parafrasear el poema solo «tal como dice». Explica **qué quiere comunicar** la imagen, no solo repite el verso."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Práctica",
+      "subtituloIndice": "Ejercicios sobre un poema nuevo",
+      "textoVoz": "Lee el poema en voz alta y responde en tu cuaderno. Revisa tus respuestas en la página siguiente.",
+      "bloques": [
+        {
+          "tipo": "recuadro",
+          "titulo": "Mi bicicleta",
+          "parrafos": [
+            "Mi bicicleta es un caballo de acero,",
+            "sus ruedas giran igual que molinos;",
+            "la cadena canta cuando voy ligero",
+            "y el viento me abraza por los caminos."
+          ]
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "¿Cuántas estrofas y versos tiene? ¿Qué versos riman y de qué tipo es la rima?",
+            "¿Quién es el hablante lírico y qué siente?",
+            "Copia una comparación y explica qué cualidad destaca.",
+            "Copia una personificación y di qué acción humana contiene.",
+            "¿Qué metáfora aparece? Explica qué significa.",
+            "Escribe una comparación propia sobre la lluvia."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "8. Para terminar",
+          "parrafos": [
+            "Describe en dos oraciones el mensaje del poema."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 10,
+      "tituloCorto": "Respuestas",
+      "subtituloIndice": "Comprueba y sintetiza",
+      "textoVoz": "Compara tus respuestas. Si difieren, revisa qué verso usaste.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "**1 estrofa** de **4 versos**. Riman **2 y 4**: «molinos / caminos» (consonante), y **1 y 3**: «acero / ligero» (consonante).",
+            "Una persona que **anda en bicicleta** y siente **libertad y alegría**.",
+            "«Sus ruedas giran igual que molinos»: destaca el **giro continuo** de las ruedas.",
+            "«La cadena canta» o «el viento me abraza»: **cantar** y **abrazar** son acciones humanas.",
+            "«Mi bicicleta es un caballo de acero»: la bici es **fuerte y veloz** como un caballo.",
+            "Variable. Ejemplo: «La lluvia cae como arroz sobre el techo»."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "8. Para terminar",
+          "parrafos": [
+            "Ejemplo: el hablante disfruta su paseo en bicicleta y siente que el camino y el viento lo acompañan."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Recuerda",
+            "Cómo se reconoce"
+          ],
+          "filas": [
+            [
+              "Comparación",
+              "Usa «como» o «igual que»"
+            ],
+            [
+              "Metáfora",
+              "Dice que algo **es** otra cosa"
+            ],
+            [
+              "Personificación",
+              "Una cosa actúa como persona"
+            ],
+            [
+              "Rima consonante",
+              "Coinciden vocales y consonantes finales"
+            ],
+            [
+              "Rima asonante",
+              "Coinciden solo las vocales"
+            ]
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia para el OA 5. Referencias de alcance: Mineduc, texto del estudiante Lenguaje y Comunicación 4.º Básico; Santillana, Casa del Saber Lenguaje y Comunicación 4.º."
+        }
+      ]
+    }
+  ]
+}
