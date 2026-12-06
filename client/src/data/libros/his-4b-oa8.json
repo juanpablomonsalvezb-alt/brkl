@@ -1,0 +1,457 @@
+{
+  "id": "his-4b-oa8",
+  "oaId": "his-4b-oa8",
+  "curso": "4.º Básico",
+  "asignatura": "Historia, Geografía y Ciencias Sociales",
+  "capituloEtiqueta": "Capítulo 2 · Paisajes de América",
+  "fuenteMineduc": "Currículum Mineduc, Historia, Geografía y Ciencias Sociales 4.º Básico, OA 8. Referencias: Texto del estudiante y Casa del Saber Santillana.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Para comenzar",
+      "subtituloIndice": "De qué trata y qué vas a lograr",
+      "textoVoz": "Esta guía recorre los paisajes de América: su relieve, sus climas, sus ríos, sus idiomas y sus ciudades. Aprenderás a describir un paisaje con datos claros.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "2",
+          "etiquetaUnidad": "Geografía · OA 8",
+          "titulo": "Paisajes de América: relieve, clima, ríos y gente"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Un mismo continente tiene hielos, selvas, desiertos y ciudades gigantes. Para describir un paisaje hay que mirar su relieve, su clima, sus aguas y las personas que viven allí."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Sabes que América está entre los océanos Pacífico y Atlántico.",
+            "Reconoces cordilleras, ríos y llanuras.",
+            "Conoces tu región y algunas de sus características."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Distinguir América del Norte, Central y del Sur.",
+            "Describir relieve, clima, ríos, idiomas y ciudades.",
+            "Explicar cómo el medio natural influye en dónde vive la gente."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un **paisaje** es lo que se ve en un lugar: la forma del suelo, el clima, el agua, las plantas, los animales y también las construcciones humanas."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 2.1 · Qué mirar en un paisaje",
+            "pie": "Cuatro preguntas que sirven para describir cualquier lugar.",
+            "nodos": [
+              {
+                "titulo": "Relieve",
+                "detalle": "¿Hay montañas, llanuras o mesetas?"
+              },
+              {
+                "titulo": "Clima",
+                "detalle": "¿Hace calor o frío? ¿Llueve mucho o poco?"
+              },
+              {
+                "titulo": "Agua",
+                "detalle": "¿Hay ríos, lagos o mar cerca?"
+              },
+              {
+                "titulo": "Personas",
+                "detalle": "¿Qué idiomas hablan? ¿Viven en ciudades o en el campo?"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "Todo paisaje se describe con **relieve, clima, aguas y población**. Los cuatro elementos se influyen entre sí."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Tres Américas",
+      "subtituloIndice": "Norte, Central y del Sur",
+      "textoVoz": "América se suele dividir en tres grandes zonas. Cada una tiene paisajes e idiomas propios, porque su historia de colonización fue distinta.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Una división útil"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El continente americano es muy largo: va desde el Ártico, cerca del polo norte, hasta el extremo sur de Chile. Por eso se habla de **Norteamérica**, de **Centroamérica con el Caribe** y de **Sudamérica**. Entre una zona y otra cambian el clima, el relieve y también la cultura."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Zona",
+            "Ejemplos de países",
+            "Idiomas más hablados"
+          ],
+          "filas": [
+            [
+              "América del Norte",
+              "Canadá, Estados Unidos, México",
+              "Inglés, francés y español"
+            ],
+            [
+              "América Central y el Caribe",
+              "Guatemala, Costa Rica, Cuba",
+              "Español; en el Caribe también inglés y francés"
+            ],
+            [
+              "América del Sur",
+              "Chile, Perú, Brasil, Argentina",
+              "Español y, en Brasil, portugués"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los idiomas dependen de los países europeos que llegaron en la época de la colonización. Por eso en la mayor parte de América se habla español, pero en Brasil se habla portugués y en Canadá, inglés y francés. Además sobreviven muchas lenguas de pueblos originarios, como el quechua, el guaraní y el mapudungun."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿En qué zona está Chile?",
+          "respuesta": "En América del Sur, en el extremo sur-oeste del continente."
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Pensar que «América Latina» y «América del Sur» son lo mismo. América del Sur es una zona geográfica; América Latina incluye países de varias zonas donde se hablan lenguas de origen latino."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Relieve",
+      "subtituloIndice": "Cordilleras, llanuras y mesetas",
+      "textoVoz": "El relieve americano tiene dos grandes cordilleras en el oeste y amplias llanuras en el centro y el este. La cordillera de los Andes es la más larga de todas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Un continente con espina dorsal"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Mira un mapa físico de América: en el oeste, de norte a sur, corre una cadena casi continua de montañas. En América del Norte se llama **Montañas Rocosas**; en América del Sur se llama **cordillera de los Andes**. En el este hay montañas más antiguas y gastadas, como los **Apalaches**."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Forma de relieve",
+            "Dónde está",
+            "Qué la caracteriza"
+          ],
+          "filas": [
+            [
+              "Montañas Rocosas",
+              "Oeste de América del Norte",
+              "Cordillera alta, rica en minerales"
+            ],
+            [
+              "Llanuras centrales",
+              "Centro de América del Norte",
+              "Terreno plano apto para cultivar"
+            ],
+            [
+              "Andes",
+              "Oeste de América del Sur",
+              "Una de las cordilleras más largas del mundo; tiene volcanes y altiplanos"
+            ],
+            [
+              "Llanura amazónica",
+              "Norte de América del Sur",
+              "Selva muy extensa, casi plana"
+            ],
+            [
+              "Altiplano",
+              "Zona central de los Andes",
+              "Meseta alta, fría y seca"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El **Aconcagua**, en la cordillera de los Andes, es la montaña más alta de todo el continente: pasa de los 6.900 metros de altura. Se encuentra en Argentina, muy cerca de la frontera con Chile."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "¿Por qué importa el relieve?",
+          "parrafos": [
+            "Las llanuras son mejores para sembrar y construir ciudades. Las montañas son ricas en minerales pero hacen difícil el transporte. Por eso la gente se asienta donde el terreno es más fácil."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Clima",
+      "subtituloIndice": "Del hielo a la selva",
+      "textoVoz": "América tiene casi todos los climas del planeta. Depende de la latitud, de la altura y de la cercanía al mar.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Los factores del clima"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El **clima** es el estado habitual del tiempo atmosférico en un lugar durante muchos años: temperatura, lluvias y viento. Tres factores lo cambian mucho. La **latitud**: cerca del ecuador hace más calor y cerca de los polos hace más frío. La **altura**: mientras más arriba, más frío. Y el **mar**: las corrientes marinas y las brisas suavizan o resecan el ambiente."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Clima",
+            "Cómo es",
+            "Ejemplo de paisaje"
+          ],
+          "filas": [
+            [
+              "Polar",
+              "Muy frío casi todo el año",
+              "Norte de Canadá y de Alaska"
+            ],
+            [
+              "Templado",
+              "Estaciones marcadas, lluvias moderadas",
+              "Centro de Chile, sur de Estados Unidos"
+            ],
+            [
+              "Desértico",
+              "Casi sin lluvia",
+              "Desierto de Atacama, en el norte de Chile"
+            ],
+            [
+              "Tropical lluvioso",
+              "Cálido y muy húmedo",
+              "Selva amazónica, en Brasil"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo resuelto · Dos ciudades",
+          "enunciado": "Cusco está a 3.400 metros de altura y Lima está al nivel del mar, a poca distancia. ¿Por qué Cusco es más fría?",
+          "pasos": [
+            "Los dos lugares tienen una latitud parecida.",
+            "La diferencia es la **altura**: mientras más alto, más frío.",
+            "Por eso Cusco es más fría que Lima."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Dónde esperarías encontrar menos lluvia: en una selva tropical o en un desierto?",
+          "respuesta": "En el desierto. La selva recibe lluvias abundantes y el desierto casi ninguna."
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Ríos y lagos",
+      "subtituloIndice": "El agua que da vida",
+      "textoVoz": "Ríos y lagos americanos entregan agua, alimento y caminos. El Amazonas es el más caudaloso del planeta.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Grandes aguas del continente"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Agua",
+            "Dónde está",
+            "Para qué sirve"
+          ],
+          "filas": [
+            [
+              "Río Amazonas",
+              "América del Sur, desemboca en el Atlántico",
+              "Transporte y gran riqueza de seres vivos"
+            ],
+            [
+              "Río Paraná",
+              "Centro de América del Sur",
+              "Energía eléctrica y navegación"
+            ],
+            [
+              "Río Mississippi",
+              "Centro de Estados Unidos",
+              "Transporte de carga y riego"
+            ],
+            [
+              "Grandes Lagos",
+              "Entre Canadá y Estados Unidos",
+              "Agua dulce, pesca y puertos"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los ríos que nacen en los Andes y bajan hacia el Pacífico son cortos y rápidos, porque deben recorrer una pendiente muy pronunciada en poca distancia. Los que van hacia el Atlántico son largos, anchos y tranquilos. Esa diferencia se nota en Chile: nuestros ríos suelen ser veloces y de caudal variable."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Conexión",
+          "parrafos": [
+            "El agua dulce es un recurso valioso. Donde hay ríos o lagos, la gente puede regar sus cultivos, usar embarcaciones y generar electricidad en centrales hidroeléctricas."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Creer que todos los ríos americanos van hacia el mismo océano. Algunos desembocan en el Atlántico, otros en el Pacífico y otros en el mar Caribe."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Población",
+      "subtituloIndice": "Idiomas, ciudades y densidad",
+      "textoVoz": "En América viven cerca de mil millones de personas. La mayoría vive en ciudades, y la gente no se reparte de manera pareja por el territorio.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cuántos somos y dónde vivimos"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La **población** es el conjunto de personas que viven en un lugar. Crece cuando nacen más personas de las que mueren y cuando llegan inmigrantes. La **densidad de población** dice cuántas personas viven en cada kilómetro cuadrado: es alta en una ciudad y muy baja en un desierto o en la selva."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Más de la mitad de las personas de América vive en ciudades. Algunas de las más pobladas son **Ciudad de México**, **São Paulo**, **Nueva York** y **Buenos Aires**. En Chile, **Santiago** es la ciudad más grande. La gente prefiere zonas con agua, clima suave y trabajo, mientras que evita lugares muy fríos, muy secos o de mucha altura."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Dato",
+            "Qué significa"
+          ],
+          "filas": [
+            [
+              "Población",
+              "Cuántas personas viven en un lugar"
+            ],
+            [
+              "Densidad",
+              "Cuántas personas hay por cada kilómetro cuadrado"
+            ],
+            [
+              "Inmigración",
+              "Llegar a vivir a otro país"
+            ],
+            [
+              "Emigración",
+              "Salir del país donde se vivía"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo resuelto · Comparar densidades",
+          "enunciado": "Un pueblo tiene 500 habitantes en 5 km². Otro tiene 500 habitantes en 50 km². ¿Cuál es más denso?",
+          "pasos": [
+            "Pueblo A: 500 ÷ 5 = **100** personas por km².",
+            "Pueblo B: 500 ÷ 50 = **10** personas por km².",
+            "El pueblo A es más denso: hay más gente en cada kilómetro cuadrado."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Practica",
+      "subtituloIndice": "Ejercicios nuevos para aplicar",
+      "textoVoz": "Resuelve estos ejercicios en tu cuaderno y luego revisa tus respuestas. Usa los cuatro elementos del paisaje: relieve, clima, aguas y población.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejercicios"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Nombra las tres zonas en que se divide América y un país de cada una.",
+            "¿Qué cordillera cruza América del Sur de norte a sur? Escribe una de sus características.",
+            "Explica por qué Cusco es más fría que Lima, si ambas están a una latitud parecida.",
+            "Un valle tiene 1.200 habitantes en 12 km². Calcula su densidad de población.",
+            "Escribe un paisaje de América con clima desértico y otro con clima tropical lluvioso.",
+            "Describe en tres líneas el paisaje de tu región usando relieve, clima, agua y población."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Recuerda",
+          "parrafos": [
+            "Para describir un paisaje no basta con decir que es «bonito». Entrega datos: forma del suelo, temperatura, lluvia y personas."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Respuestas",
+      "subtituloIndice": "Revisión y síntesis",
+      "textoVoz": "Revisa tus respuestas y repasa lo esencial para describir paisajes de América.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "América del Norte (Canadá), América Central y el Caribe (Costa Rica) y América del Sur (Chile). Otros países válidos también cuentan.",
+            "Los Andes. Es una cordillera larguísima, alta y con volcanes.",
+            "Por la altura: Cusco está mucho más arriba y a mayor altura hace más frío.",
+            "1.200 ÷ 12 = 100 personas por km².",
+            "Desértico: desierto de Atacama. Tropical lluvioso: selva amazónica.",
+            "Respuesta personal; debe mencionar relieve, clima, agua y población de tu región."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Elemento",
+            "Para recordar"
+          ],
+          "filas": [
+            [
+              "Relieve",
+              "Rocosas y Andes en el oeste, llanuras al centro"
+            ],
+            [
+              "Clima",
+              "Depende de latitud, altura y mar"
+            ],
+            [
+              "Aguas",
+              "Amazonas, Paraná, Mississippi, Grandes Lagos"
+            ],
+            [
+              "Población",
+              "Casi mil millones, mayoría en ciudades"
+            ]
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia. Referencias de alcance: Casa del Saber Santillana, Historia, Geografía y Ciencias Sociales 4.º; texto escolar del Mineduc. OA 8."
+        }
+      ]
+    }
+  ]
+}

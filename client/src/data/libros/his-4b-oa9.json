@@ -1,0 +1,474 @@
+{
+  "id": "his-4b-oa9",
+  "oaId": "his-4b-oa9",
+  "curso": "4.º Básico",
+  "asignatura": "Historia, Geografía y Ciencias Sociales",
+  "capituloEtiqueta": "Capítulo 3 · Recursos naturales de América",
+  "fuenteMineduc": "Currículum Mineduc, Historia, Geografía y Ciencias Sociales 4.º Básico, OA 9. Referencias: Texto del estudiante y Casa del Saber Santillana.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Para comenzar",
+      "subtituloIndice": "De qué trata y qué vas a lograr",
+      "textoVoz": "Esta guía explica qué son los recursos naturales, cuáles hay en América, dónde se encuentran y por qué es importante cuidarlos.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "3",
+          "etiquetaUnidad": "Geografía · OA 9",
+          "titulo": "Recursos naturales de América: dónde están y cómo cuidarlos"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "El cobre de tu cocina, el pan de tu mesa y el papel de tu cuaderno vienen de la naturaleza. En esta guía aprenderás de dónde sale cada cosa y cómo no agotarla."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Sabes que el agua, el suelo y las plantas nos dan alimento.",
+            "Has visto productos como el pan, el papel o el cobre.",
+            "Reconoces algunos países de América."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Clasificar los recursos naturales de América.",
+            "Ubicar dónde se concentran en el continente.",
+            "Explicar por qué hay que cuidarlos."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un **recurso natural** es algo que la naturaleza ofrece y que las personas aprovechan para vivir: agua, suelo, bosques, minerales, peces. Los recursos se reparten de manera **desigual**: algunos países tienen mucho cobre, otros mucha agua y otros muchos bosques."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 3.1 · Dos grandes tipos",
+            "pie": "Se distinguen según si pueden volver a producirse.",
+            "nodos": [
+              {
+                "titulo": "Renovables",
+                "detalle": "Se reponen con el tiempo si se cuidan: bosques, peces, agua, suelo fértil"
+              },
+              {
+                "titulo": "No renovables",
+                "detalle": "Una vez usados no se reponen en tiempos humanos: petróleo, carbón, minerales"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "Usar un recurso no es malo; el problema aparece cuando se usa **más rápido de lo que se repone** o se contamina."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Tipos de recursos",
+      "subtituloIndice": "Cinco familias para ordenar",
+      "textoVoz": "Los recursos naturales se agrupan en hídricos, forestales, minerales, marinos y agropecuarios. Cada grupo tiene ejemplos en distintos lugares de América.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Clasificar para entender"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Tipo",
+            "Qué es",
+            "Ejemplo en América"
+          ],
+          "filas": [
+            [
+              "Hídricos",
+              "Agua de ríos, lagos y glaciares",
+              "Amazonas, Grandes Lagos"
+            ],
+            [
+              "Forestales",
+              "Árboles y bosques",
+              "Selva amazónica, bosques de Canadá"
+            ],
+            [
+              "Minerales",
+              "Rocas y metales del subsuelo",
+              "Cobre de Chile y Perú, petróleo de Venezuela"
+            ],
+            [
+              "Marinos",
+              "Peces, mariscos y algas",
+              "Pesca en el océano Pacífico frente a Chile y Perú"
+            ],
+            [
+              "Agropecuarios",
+              "Suelo y animales para cultivar y criar",
+              "Maíz de Estados Unidos, café de Colombia, ganado de Argentina"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Fíjate en que el **petróleo** y el **cobre** son recursos **no renovables**, mientras que los peces, los bosques y el agua son **renovables** si se usan con medida. El suelo fértil también es renovable, pero tarda muchísimo en recuperarse si se erosiona o se contamina."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿El litio, que se usa en baterías de celulares, es renovable o no renovable?",
+          "respuesta": "No renovable. Es un mineral que se extrae del subsuelo o de salares, y no se repone en un tiempo útil para las personas."
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Pensar que «renovable» significa «infinito». Un bosque es renovable, pero si se tala todo de golpe, tarda décadas en volver."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Dónde están",
+      "subtituloIndice": "Un mapa de riquezas",
+      "textoVoz": "Los recursos no están repartidos parejo. Cada zona de América destaca por algunos de ellos según su relieve y su clima.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Zonas y riquezas"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Zona",
+            "Recursos destacados"
+          ],
+          "filas": [
+            [
+              "Cordillera de los Andes",
+              "Cobre, plata, oro y litio; nieves que alimentan ríos"
+            ],
+            [
+              "Llanuras centrales de Norteamérica",
+              "Trigo, maíz y ganado"
+            ],
+            [
+              "Cuenca del Amazonas",
+              "Agua dulce, madera y enorme variedad de especies"
+            ],
+            [
+              "Costas del Pacífico sur",
+              "Peces como la anchoveta y el jurel"
+            ],
+            [
+              "Golfo de México y Venezuela",
+              "Petróleo y gas"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Chile es el primer productor mundial de **cobre**, y comparte con Argentina y Bolivia grandes reservas de **litio**. Perú destaca por su pesca y por la plata. Brasil es potencia en café, soya y madera. Estados Unidos y Canadá, gracias a sus llanuras fértiles, producen enormes cantidades de cereales."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo resuelto · Por qué ahí",
+          "enunciado": "¿Por qué hay tanta minería en la cordillera de los Andes?",
+          "pasos": [
+            "Los Andes se formaron por movimientos profundos de la corteza terrestre.",
+            "En esos movimientos se concentraron metales en la roca.",
+            "Por eso la cordillera guarda cobre, plata y otros minerales."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Actividades económicas",
+      "subtituloIndice": "De la naturaleza a tu mesa",
+      "textoVoz": "Las personas transforman los recursos en productos mediante actividades económicas primarias, secundarias y terciarias.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Tres etapas"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 3.2 · Un recorrido",
+            "pie": "Un mismo recurso pasa por varias actividades.",
+            "pasos": [
+              {
+                "etiqueta": "Primaria",
+                "expresion": "se extrae",
+                "detalle": "un agricultor cosecha trigo"
+              },
+              {
+                "etiqueta": "Secundaria",
+                "expresion": "se transforma",
+                "detalle": "un molino lo convierte en harina"
+              },
+              {
+                "etiqueta": "Terciaria",
+                "expresion": "se vende",
+                "detalle": "una panadería y una tienda lo entregan"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Actividad",
+            "Qué hace",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              "Primaria",
+              "Obtiene recursos de la naturaleza",
+              "Pesca, minería, agricultura, tala de bosques"
+            ],
+            [
+              "Secundaria",
+              "Transforma esos recursos",
+              "Fábricas de conservas, fundiciones de cobre, aserraderos"
+            ],
+            [
+              "Terciaria",
+              "Presta servicios",
+              "Comercio, transporte, turismo, educación"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En el **campo** predominan las actividades primarias; en la **ciudad**, las secundarias y terciarias. Un país con una economía fuerte suele combinar las tres."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo resuelto · Clasificar",
+          "enunciado": "Un pescador lleva sardinas a una fábrica de conservas y el producto se vende en un supermercado. Clasifica las tres etapas.",
+          "pasos": [
+            "Pescar es **primaria**: se extrae el recurso.",
+            "Hacer conservas es **secundaria**: se transforma.",
+            "Vender en el supermercado es **terciaria**: es un servicio."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Campo y ciudad",
+      "subtituloIndice": "Dos paisajes económicos",
+      "textoVoz": "El campo y la ciudad se organizan distinto porque trabajan con recursos distintos. Esta página los compara para que reconozcas cada uno.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Un paisaje rural y uno urbano"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El **paisaje rural** es el del campo: terrenos amplios, casas separadas, cultivos, bosques o animales. Allí la gente trabaja sobre todo con recursos directos de la naturaleza. El **paisaje urbano** es el de la ciudad: muchos edificios juntos, calles, fábricas, comercio y servicios. Allí vive la mayor parte de la población."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Aspecto",
+            "Campo",
+            "Ciudad"
+          ],
+          "filas": [
+            [
+              "Construcciones",
+              "Pocas y dispersas",
+              "Muchas y muy juntas"
+            ],
+            [
+              "Trabajos típicos",
+              "Cultivar, criar animales, pescar, talar",
+              "Fabricar, vender, enseñar, transportar"
+            ],
+            [
+              "Densidad de personas",
+              "Baja",
+              "Alta"
+            ],
+            [
+              "Recursos que usa",
+              "Suelo, agua, bosque",
+              "Energía, agua potable, productos que llegan del campo"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo resuelto · Reconocer el paisaje",
+          "enunciado": "Una foto muestra viñedos, un camino de tierra y tres casas separadas. ¿Qué paisaje es?",
+          "pasos": [
+            "Hay cultivos y casas muy separadas.",
+            "Predominan actividades primarias.",
+            "Es un **paisaje rural**."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Conexión",
+          "parrafos": [
+            "Campo y ciudad se necesitan: la ciudad compra los alimentos que produce el campo, y el campo compra las máquinas y los servicios que ofrece la ciudad."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué una gran fábrica suele estar en la ciudad o cerca de ella?",
+          "respuesta": "Porque ahí hay más trabajadores, caminos y compradores."
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Cuidar los recursos",
+      "subtituloIndice": "Qué pasa si se usan mal",
+      "textoVoz": "Si se usan sin cuidado, los recursos se acaban o se dañan. Por eso se necesitan reglas y hábitos de uso responsable.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Problemas y soluciones"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Problema",
+            "Qué ocurre",
+            "Qué se puede hacer"
+          ],
+          "filas": [
+            [
+              "Deforestación",
+              "Se talan bosques y el suelo se erosiona",
+              "Plantar árboles y proteger selvas"
+            ],
+            [
+              "Sobrepesca",
+              "Se pescan más peces de los que se reponen",
+              "Respetar épocas de veda y tamaños mínimos"
+            ],
+            [
+              "Contaminación del agua",
+              "Residuos dañan ríos y lagos",
+              "Tratar aguas y no botar basura"
+            ],
+            [
+              "Gasto de energía",
+              "Se agota petróleo y carbón",
+              "Ahorrar y usar energías renovables"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Una forma de cuidar es usar el principio de las **tres erres**: **reducir** lo que se consume, **reutilizar** lo que sirve de nuevo y **reciclar** lo que ya no se puede usar. También ayudan las áreas protegidas, como parques nacionales, donde está prohibido extraer recursos."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea para el curso",
+          "parrafos": [
+            "Cada recurso cuidado hoy es un recurso disponible para quienes vivan mañana. Cuidar es una decisión de todos: personas, empresas y gobiernos."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Si un pueblo pesca todo lo que puede cada día, ¿qué pasará con los peces en unos años?",
+          "respuesta": "Se acabarán o serán muy pocos, porque no alcanzan a reproducirse. Por eso hay épocas de veda."
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Practica",
+      "subtituloIndice": "Ejercicios nuevos para aplicar",
+      "textoVoz": "Resuelve estos ejercicios en tu cuaderno y luego revisa tus respuestas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejercicios"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Clasifica como renovable o no renovable: bosque, cobre, pez, petróleo.",
+            "¿A qué tipo de recurso pertenece el maíz? Nombra un país americano donde se produzca mucho.",
+            "Ordena las etapas de la cadena de las naranjas: a) se venden en la feria, b) se hace jugo en una fábrica, c) se cosechan en un huerto.",
+            "Explica con un ejemplo qué es la sobrepesca y una medida para evitarla.",
+            "Nombra dos recursos naturales que se obtengan de la cordillera de los Andes.",
+            "Escribe tres acciones de tu casa o colegio que cuiden los recursos naturales."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Recuerda",
+          "parrafos": [
+            "Cuando clasifiques, justifica: «es renovable porque se repone con el tiempo» o «no es renovable porque se agota»."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Respuestas",
+      "subtituloIndice": "Revisión y síntesis",
+      "textoVoz": "Revisa tus respuestas y repasa lo esencial sobre los recursos naturales de América.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Renovables: bosque y pez. No renovables: cobre y petróleo.",
+            "Agropecuario. Estados Unidos produce mucho maíz.",
+            "c) se cosechan en un huerto; b) se hace jugo en una fábrica; a) se venden en la feria.",
+            "Sobrepesca es sacar más peces de los que se reponen; una medida es respetar la veda.",
+            "Cobre y plata (también oro, litio o agua de deshielo).",
+            "Ejemplos: apagar luces, separar la basura para reciclar, cerrar la llave al lavarse los dientes."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Concepto",
+            "Para recordar"
+          ],
+          "filas": [
+            [
+              "Tipos",
+              "Hídricos, forestales, minerales, marinos, agropecuarios"
+            ],
+            [
+              "Renovable",
+              "Se repone si se cuida"
+            ],
+            [
+              "No renovable",
+              "Se agota: minerales y petróleo"
+            ],
+            [
+              "Cuidado",
+              "Reducir, reutilizar y reciclar"
+            ]
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia. Referencias de alcance: Casa del Saber Santillana, Historia, Geografía y Ciencias Sociales 4.º; texto escolar del Mineduc. OA 9."
+        }
+      ]
+    }
+  ]
+}

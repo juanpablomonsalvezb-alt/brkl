@@ -1,0 +1,470 @@
+{
+  "id": "his-4b-oa4",
+  "oaId": "his-4b-oa4",
+  "curso": "4.º Básico",
+  "asignatura": "Historia, Geografía y Ciencias Sociales",
+  "capituloEtiqueta": "Capítulo 1 · Mayas, aztecas e incas",
+  "fuenteMineduc": "Currículum Mineduc, Historia, Geografía y Ciencias Sociales 4.º Básico, OA 4. Referencias: Texto del estudiante y Casa del Saber Santillana.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Para comenzar",
+      "subtituloIndice": "De qué trata y qué vas a lograr",
+      "textoVoz": "Esta guía compara tres grandes civilizaciones de América: mayas, aztecas e incas. Verás dónde vivieron, cómo se gobernaban, de qué vivían y qué conocimientos desarrollaron.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "1",
+          "etiquetaUnidad": "Historia · OA 4",
+          "titulo": "Mayas, aztecas e incas: tres civilizaciones de América"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Antes de que llegaran los europeos, en América ya existían ciudades enormes, calendarios muy exactos y caminos que cruzaban montañas. Aquí aprenderás a compararlos con orden."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Sabes que América es un continente grande, con selvas, montañas y desiertos.",
+            "Has oído que hubo pueblos originarios antes de la llegada de los europeos.",
+            "Reconoces un mapa y las direcciones norte y sur."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Ubicar a mayas, aztecas e incas en el mapa.",
+            "Describir su gobierno, su economía, sus creencias y sus conocimientos.",
+            "Comparar las tres civilizaciones usando criterios claros."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Una **civilización** es una sociedad grande y organizada, con ciudades, jefes, trabajos distintos para cada persona, creencias compartidas y conocimientos que se transmiten. Mayas, aztecas e incas lo lograron."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 1.1 · Tres civilizaciones",
+            "pie": "Cada una vivió en un lugar y con una forma de gobierno distinta.",
+            "nodos": [
+              {
+                "titulo": "Mayas",
+                "detalle": "Ciudades-Estado en la selva y la península de Yucatán"
+              },
+              {
+                "titulo": "Aztecas",
+                "detalle": "Imperio con capital sobre un lago, en el centro de México"
+              },
+              {
+                "titulo": "Incas",
+                "detalle": "Imperio de montaña a lo largo de los Andes"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "Para comparar civilizaciones se usan los mismos criterios en todas: **ubicación, gobierno, sociedad, economía, religión y conocimientos**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Dónde y cuándo",
+      "subtituloIndice": "Dos grandes áreas: Mesoamérica y los Andes",
+      "textoVoz": "Mayas y aztecas vivieron en Mesoamérica, en el actual México y América Central. Los incas vivieron en los Andes. Esta página ordena los lugares y las épocas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Dos territorios muy distintos"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "**Mesoamérica** es el nombre de un área cultural que abarca el sur de México, Guatemala y partes de Belice, El Salvador y Honduras. Allí hay selvas húmedas, lagos y volcanes. Los **Andes** son una cordillera larguísima que corre por el oeste de América del Sur. Allí hay valles, altiplanos y laderas muy empinadas."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Civilización",
+            "Dónde vivió",
+            "Paisaje principal"
+          ],
+          "filas": [
+            [
+              "Mayas",
+              "Sur de México, Guatemala y zonas vecinas",
+              "Selva tropical y llanuras calurosas"
+            ],
+            [
+              "Aztecas",
+              "Centro de México",
+              "Altiplano con lagos y volcanes"
+            ],
+            [
+              "Incas",
+              "Perú, y desde ahí hacia Bolivia, Ecuador y el norte chileno y argentino",
+              "Cordillera, valles y altiplano"
+            ]
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "linea_tiempo",
+            "rotulo": "Figura 1.2 · Una línea de tiempo aproximada",
+            "pie": "Las fechas son generales; cada civilización tuvo etapas.",
+            "hitos": [
+              {
+                "fecha": "250 a 900",
+                "titulo": "Apogeo maya",
+                "detalle": "Las grandes ciudades mayas crecen en la época llamada clásica."
+              },
+              {
+                "fecha": "Siglo XIV",
+                "titulo": "Aztecas",
+                "detalle": "Se levanta Tenochtitlán, su capital, sobre un lago."
+              },
+              {
+                "fecha": "Siglo XV",
+                "titulo": "Expansión inca",
+                "detalle": "Los incas dominan un territorio inmenso desde Cusco."
+              },
+              {
+                "fecha": "1521 y 1533",
+                "titulo": "Fin de los imperios",
+                "detalle": "Conquistadores españoles derrotan a aztecas e incas."
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Creer que las tres civilizaciones vivieron en el mismo lugar y a la vez. Los mayas florecieron mucho antes que los aztecas y los incas, y los incas estaban a miles de kilómetros de los otros dos."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Los incas llegaron a vivir en Chile?",
+          "respuesta": "Una parte del actual norte de Chile formó parte del imperio inca. Allí vivían pueblos como los aymaras y los lickanantay, que se relacionaron con los incas."
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Los mayas",
+      "subtituloIndice": "Ciudades-Estado, maíz, números y calendarios",
+      "textoVoz": "Los mayas no formaron un solo imperio. Cada ciudad tenía su gobernante. Cultivaban maíz, escribían con jeroglíficos y calculaban el tiempo con calendarios.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cómo se gobernaban"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los mayas formaron **ciudades-Estado**: cada ciudad tenía su propio gobernante, sus leyes y su territorio. Se parecían a pequeños países vecinos que a veces comerciaban y a veces peleaban. El gobernante de una ciudad se llamaba **halach uinic**, y lo ayudaban funcionarios que cobraban tributos y vigilaban el orden."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Cómo vivían"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La sociedad era **jerárquica**, es decir, con grupos ordenados de más a menos poder: arriba, el gobernante, los nobles y los sacerdotes; en medio, comerciantes y artesanos; abajo, los campesinos y los esclavos. La base de la economía era la agricultura. Cultivaban **maíz**, frijoles, cacao y algodón con la técnica de **tumba y quema**: limpiaban un terreno, quemaban la vegetación y sembraban en la ceniza. Como el suelo se cansaba, debían dejarlo descansar y buscar tierra nueva."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Qué conocían"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "**Escritura de jeroglíficos** en piedra y en libros plegados llamados códices.",
+            "**Números vigesimales**, de veinte en veinte, con un signo para el cero.",
+            "**Dos calendarios**: uno de 365 días para las labores del campo y otro de 260 días para las ceremonias.",
+            "**Arquitectura**: pirámides escalonadas que servían de templos y observatorios."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Sus creencias",
+          "parrafos": [
+            "Eran politeístas: adoraban a muchos dioses ligados a la lluvia, al maíz y al Sol. Creían que el universo tenía tres planos: cielo, tierra e inframundo."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Los aztecas",
+      "subtituloIndice": "Un imperio sobre un lago",
+      "textoVoz": "Los aztecas fundaron Tenochtitlán en una isla del lago Texcoco. Un emperador, los jefes de clanes y los guerreros organizaban el imperio. Cultivaban en chinampas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Tenochtitlán, una ciudad sobre el agua"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Según su tradición, los aztecas, también llamados mexicas, encontraron una señal de sus dioses: un águila sobre un nopal devorando una serpiente. En ese lugar, una isla del lago Texcoco, levantaron **Tenochtitlán**. La unían a la orilla largas calzadas, y por dentro tenía canales, plazas, templos y un mercado enorme."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Gobierno y sociedad"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El jefe máximo era el **tlatoani**, que significa «el que habla». Era gobernante, jefe del ejército y representante de los dioses ante el pueblo. No decidía solo: lo asesoraba un consejo de jefes. La unidad básica de la sociedad era el **calpulli**, un grupo de familias con tierras comunes, escuela y templo propios. Los guerreros valientes podían ascender en la sociedad, y esa era una de las pocas formas de cambiar de grupo social."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Economía y creencias"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Para cultivar sobre el lago crearon las **chinampas**, balsas de cañas cubiertas con barro y plantas, donde crecían maíz, frijoles y flores. Había comerciantes especiales, los **pochtecas**, que viajaban a tierras lejanas y regresaban con cacao, plumas y piedras valiosas. Eran politeístas y creían que los dioses necesitaban ofrendas para que el Sol siguiera saliendo. Por eso la guerra y los rituales tenían tanto peso."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué las chinampas fueron una buena solución?",
+          "respuesta": "Permitían producir alimento en medio del lago, donde no había mucha tierra firme, y la cercanía del agua mantenía la tierra húmeda y fértil."
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Los incas",
+      "subtituloIndice": "Un imperio de montaña con caminos",
+      "textoVoz": "Los incas gobernaron desde Cusco un imperio llamado Tawantinsuyo. Usaron terrazas de cultivo, caminos, trabajo por turnos y los quipus para llevar cuentas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Un imperio llamado Tawantinsuyo"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los incas llamaron a su imperio **Tawantinsuyo**, que quiere decir «las cuatro regiones». Su capital era **Cusco**. El gobernante, el **Sapa Inca**, era considerado hijo del Sol y tenía el poder más alto. Los pueblos que conquistaban seguían con sus costumbres, pero debían aprender el quechua y entregar trabajo al imperio."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Trabajo, caminos y cuentas"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La unidad de la vida diaria era el **ayllu**, una comunidad de familias que compartía la tierra y se ayudaba. El Estado pedía a cada hombre adulto un turno de trabajo llamado **mita** para construir caminos, puentes y templos o servir en el ejército. A cambio, el imperio guardaba alimentos en bodegas para repartirlos en años difíciles."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Como los Andes son muy empinados, los incas construyeron **andenes**, escalones de tierra sostenidos por muros de piedra, donde cultivaban papa, maíz y quinua. Criaban llamas y alpacas para cargar y para obtener lana. Una enorme red de caminos, el **Qhapaq Ñan**, unía el imperio, y mensajeros llamados chasquis corrían por ella llevando noticias."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "No tenían escritura como la de los mayas. Para llevar registros usaban los **quipus**, cuerdas con nudos cuyo color, posición y forma representaban cantidades. Adoraban a muchos dioses, entre ellos Inti, el Sol, y a la Pachamama, la Madre Tierra."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Dato para recordar",
+          "parrafos": [
+            "**Machu Picchu** fue una ciudad inca construida en lo alto de una montaña. Muestra su gran destreza para trabajar la piedra sin mortero."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Comparar",
+      "subtituloIndice": "Parecidos y diferencias con un cuadro",
+      "textoVoz": "Para comparar civilizaciones se usan criterios. Esta página reúne todo en un cuadro y enseña a sacar conclusiones sobre parecidos y diferencias.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Un cuadro comparativo"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Criterio",
+            "Mayas",
+            "Aztecas",
+            "Incas"
+          ],
+          "filas": [
+            [
+              "Gobierno",
+              "Ciudades-Estado independientes",
+              "Imperio con un tlatoani",
+              "Imperio con un Sapa Inca"
+            ],
+            [
+              "Capital",
+              "No tuvieron una sola",
+              "Tenochtitlán",
+              "Cusco"
+            ],
+            [
+              "Cultivo típico",
+              "Maíz con tumba y quema",
+              "Maíz en chinampas",
+              "Papa y maíz en andenes"
+            ],
+            [
+              "Registro",
+              "Jeroglíficos y códices",
+              "Códices con dibujos",
+              "Quipus"
+            ],
+            [
+              "Obra destacada",
+              "Pirámides y observatorios",
+              "Ciudad sobre el lago",
+              "Caminos y Machu Picchu"
+            ]
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 1.3 · Cómo comparar",
+            "pie": "Siguiendo estos pasos nunca mezclas los datos.",
+            "pasos": [
+              {
+                "etiqueta": "Elige",
+                "expresion": "los criterios",
+                "detalle": "por ejemplo, gobierno y economía"
+              },
+              {
+                "etiqueta": "Reúne",
+                "expresion": "un dato por civilización",
+                "detalle": "en cada criterio"
+              },
+              {
+                "etiqueta": "Contrasta",
+                "expresion": "parecido o diferencia",
+                "detalle": "¿qué comparten? ¿qué no?"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo resuelto 1 · Un parecido",
+          "enunciado": "¿Qué tuvieron en común las tres civilizaciones en su economía?",
+          "pasos": [
+            "Mira la fila del cultivo: en las tres el **maíz** era importante.",
+            "Las tres vivían principalmente de la **agricultura**.",
+            "Conclusión: eran sociedades agrícolas que adaptaron su cultivo al paisaje."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo resuelto 2 · Una diferencia",
+          "enunciado": "¿Cómo se diferencia el gobierno maya del gobierno inca?",
+          "pasos": [
+            "Los mayas tenían muchas ciudades-Estado separadas.",
+            "Los incas tenían un solo imperio con un Sapa Inca.",
+            "Conclusión: los mayas estaban divididos en ciudades; los incas estaban unidos bajo un solo jefe."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Decir algo de una civilización y olvidar las demás. Una comparación completa siempre nombra a las tres o, al menos, a las dos que se comparan."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Practica",
+      "subtituloIndice": "Ejercicios nuevos para aplicar",
+      "textoVoz": "Ahora practicarás con ejercicios propios. Resuelve cada uno sin mirar las respuestas y después revisa en la página siguiente.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejercicios"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Lee con atención y responde en tu cuaderno."
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Une cada dato con su civilización: a) quipus, b) chinampas, c) halach uinic, d) Cusco.",
+            "Escribe una razón por la que los incas construyeron andenes.",
+            "Completa: los mayas calculaban el tiempo con dos ________ distintos.",
+            "¿Qué criterio usarías para comparar cómo se gobernaban las tres civilizaciones? Da un ejemplo de cada una.",
+            "Marca verdadero o falso: «Los aztecas vivían en los Andes». Corrígela si es falsa.",
+            "Escribe un parecido y una diferencia entre aztecas e incas."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Recuerda",
+          "parrafos": [
+            "Responde con tus palabras. Una buena respuesta nombra la civilización y da un dato concreto."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Respuestas",
+      "subtituloIndice": "Revisión y síntesis",
+      "textoVoz": "Revisa tus respuestas y repasa lo esencial: ubicación, gobierno, economía, creencias y conocimientos de mayas, aztecas e incas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "a) incas, b) aztecas, c) mayas, d) incas.",
+            "Porque la montaña es empinada y los andenes crean terrazas planas donde se puede sembrar y se retiene el agua.",
+            "Calendarios (uno solar de 365 días y otro de 260 días).",
+            "El criterio es «gobierno». Mayas: ciudades-Estado con un halach uinic. Aztecas: imperio con un tlatoani. Incas: imperio con un Sapa Inca.",
+            "Falso. Los aztecas vivían en el centro de México; los incas vivían en los Andes.",
+            "Ejemplo: parecido, ambos formaron imperios; diferencia, los aztecas vivían sobre un lago y los incas en la montaña."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Concepto",
+            "Para recordar"
+          ],
+          "filas": [
+            [
+              "Mayas",
+              "Ciudades-Estado, maíz, cero, calendarios"
+            ],
+            [
+              "Aztecas",
+              "Tenochtitlán, tlatoani, chinampas, pochtecas"
+            ],
+            [
+              "Incas",
+              "Cusco, Sapa Inca, mita, andenes, quipus"
+            ],
+            [
+              "Comparar",
+              "Mismos criterios para todas"
+            ]
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia. Referencias de alcance: Casa del Saber Santillana, Historia, Geografía y Ciencias Sociales 4.º; texto escolar del Mineduc. OA 4."
+        }
+      ]
+    }
+  ]
+}

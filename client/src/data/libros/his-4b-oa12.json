@@ -1,0 +1,435 @@
+{
+  "id": "his-4b-oa12",
+  "oaId": "his-4b-oa12",
+  "curso": "4.º Básico",
+  "asignatura": "Historia, Geografía y Ciencias Sociales",
+  "capituloEtiqueta": "Capítulo 6 · Derechos en la vida cotidiana",
+  "fuenteMineduc": "Currículum Mineduc, Historia, Geografía y Ciencias Sociales 4.º Básico, OA 12. Referencias: Texto del estudiante y Casa del Saber Santillana.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Para comenzar",
+      "subtituloIndice": "De qué trata y qué vas a lograr",
+      "textoVoz": "Esta guía explica qué son los derechos y cómo se ven en la vida diaria: en la casa, en el colegio y en el barrio. También verás qué hacer cuando un derecho no se respeta.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "6",
+          "etiquetaUnidad": "Formación ciudadana · OA 12",
+          "titulo": "Mis derechos en la vida cotidiana"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Ir al colegio, ser escuchado, recibir atención médica y jugar son cosas de todos los días. Todas son derechos. Aprender a reconocerlos te ayuda a defenderlos y a respetar los de otros."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Sabes que existen normas en la casa y en el colegio.",
+            "Has visto situaciones justas e injustas.",
+            "Conoces a personas que te cuidan, como tu familia y tus profesores."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Explicar qué es un derecho.",
+            "Reconocer derechos de niñas y niños en situaciones reales.",
+            "Saber qué hacer si un derecho no se respeta."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un **derecho** es una protección o una posibilidad que las personas tienen por el solo hecho de serlo. No se compra ni se gana: se tiene. Para que sea real, los demás deben respetarlo y el Estado debe garantizarlo."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 6.1 · Tres ideas para empezar",
+            "pie": "Las bases de los derechos de la niñez.",
+            "nodos": [
+              {
+                "titulo": "Universales",
+                "detalle": "Valen para todas las personas"
+              },
+              {
+                "titulo": "Inalienables",
+                "detalle": "Nadie puede quitarlos"
+              },
+              {
+                "titulo": "Protegidos",
+                "detalle": "Las autoridades deben cuidarlos"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "Los derechos existen para que todas las niñas y todos los niños puedan **vivir, crecer y ser tratados con respeto**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Qué son",
+      "subtituloIndice": "Derechos humanos y derechos de la niñez",
+      "textoVoz": "Primero se reconocieron los derechos de todas las personas y luego, en una Convención especial, los de niñas, niños y adolescentes.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Un acuerdo del mundo"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Después de grandes guerras, los países decidieron que había derechos que ningún Estado debía quitar. En **1948** se firmó la **Declaración Universal de Derechos Humanos**. Más adelante se vio que los niños necesitan cuidados especiales, y en **1989** las Naciones Unidas aprobaron una **Convención sobre los Derechos del Niño**. Chile la firmó y se comprometió a cumplirla."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Documento",
+            "Año",
+            "Para quién"
+          ],
+          "filas": [
+            [
+              "Declaración Universal de Derechos Humanos",
+              "1948",
+              "Todas las personas"
+            ],
+            [
+              "Convención sobre los Derechos del Niño",
+              "1989",
+              "Niñas, niños y adolescentes menores de 18 años"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los derechos son **universales**: valen sin importar el país, el idioma, el sexo, la religión o la situación económica. Son **inalienables**: nadie puede quitarlos ni se puede renunciar a ellos. Y son **indivisibles**: se necesitan todos juntos, porque no sirve estudiar si no hay comida o descanso."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Un niño de otro país tiene los mismos derechos que tú?",
+          "respuesta": "Sí, porque los derechos son universales y valen para todos los niños y niñas del mundo."
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Principales derechos",
+      "subtituloIndice": "Qué dicen y cómo se ven",
+      "textoVoz": "Esta página reúne los derechos más importantes con ejemplos de la vida diaria.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Derechos y situaciones"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Derecho",
+            "Qué significa",
+            "Situación cotidiana"
+          ],
+          "filas": [
+            [
+              "A la vida y la salud",
+              "Recibir cuidados y atención médica",
+              "Ir al consultorio cuando estás enfermo"
+            ],
+            [
+              "A la educación",
+              "Aprender y asistir al colegio",
+              "Tener una sala, útiles y profesores"
+            ],
+            [
+              "A tener una familia",
+              "Vivir con personas que te cuiden",
+              "Recibir cariño y atención en casa"
+            ],
+            [
+              "A ser protegido",
+              "No sufrir maltrato ni abuso",
+              "Un adulto te defiende si alguien te hace daño"
+            ],
+            [
+              "A opinar",
+              "Dar tu opinión y ser escuchado",
+              "Proponer ideas en tu curso"
+            ],
+            [
+              "Al juego y al descanso",
+              "Tener tiempo libre y jugar",
+              "Ir al recreo y a la plaza"
+            ],
+            [
+              "A la igualdad",
+              "No ser discriminado",
+              "Ser tratado igual sin importar tu origen"
+            ]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Creer que los derechos de los niños dependen de que se porten bien. Se tienen siempre, aunque se cometan errores. Sí hay normas que respetar y consecuencias justas cuando alguien las rompe."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Situaciones",
+      "subtituloIndice": "¿Se respeta o se vulnera?",
+      "textoVoz": "Aprender a leer una situación te ayuda a saber si un derecho se cumple. Cuando no se cumple, se dice que fue vulnerado.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cómo analizar una situación"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 6.2 · Tres preguntas",
+            "pie": "Úsalas ante cualquier situación.",
+            "pasos": [
+              {
+                "etiqueta": "¿Qué pasó?",
+                "expresion": "los hechos",
+                "detalle": "describe sin opinar"
+              },
+              {
+                "etiqueta": "¿Qué derecho?",
+                "expresion": "busca el derecho",
+                "detalle": "educación, salud, opinión..."
+              },
+              {
+                "etiqueta": "¿Se respeta?",
+                "expresion": "sí o no",
+                "detalle": "y qué hacer"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo resuelto 1 · Se respeta",
+          "enunciado": "En una reunión de curso, la profesora pide la opinión de todos antes de decidir la salida a terreno.",
+          "pasos": [
+            "Los niños pueden dar sus ideas.",
+            "El derecho respetado es **opinar y ser escuchado**.",
+            "La situación respeta ese derecho."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo resuelto 2 · No se respeta",
+          "enunciado": "Un niño falta a clases porque no tiene cómo llegar y nadie lo ayuda a encontrar una solución.",
+          "pasos": [
+            "Hay un obstáculo para estudiar.",
+            "El derecho afectado es la **educación**.",
+            "El derecho se vulnera y hay que avisar a un adulto responsable."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Si a una compañera no la dejan jugar por su apariencia, ¿qué derecho se vulnera?",
+          "respuesta": "El derecho a la igualdad, porque no se debe discriminar a nadie."
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Derechos y deberes",
+      "subtituloIndice": "Cada derecho trae una responsabilidad",
+      "textoVoz": "Tener derechos implica también cumplir deberes. Mi derecho termina donde empieza el derecho del otro.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Dos caras de la misma moneda"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un **deber** es una responsabilidad que tienes hacia otros. Los derechos y los deberes van juntos: si tengo derecho a opinar, tengo el deber de escuchar la opinión de los demás. Si tengo derecho a estudiar, tengo el deber de cuidar mi sala y de respetar a quienes estudian conmigo."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Derecho",
+            "Deber relacionado"
+          ],
+          "filas": [
+            [
+              "Opinar",
+              "Escuchar y respetar otras opiniones"
+            ],
+            [
+              "Educación",
+              "Asistir, esforzarme y cuidar el colegio"
+            ],
+            [
+              "Juego",
+              "Jugar sin lastimar a nadie"
+            ],
+            [
+              "Protección",
+              "Cuidar a los demás y no hacer daño"
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Regla de oro",
+          "parrafos": [
+            "Ejerce tus derechos pensando en los derechos de los demás. Así todos pueden convivir bien."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Pensar que los deberes sirven para quitar derechos. Los deberes ayudan a que los derechos de todos puedan cumplirse."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Qué hacer",
+      "subtituloIndice": "A quién pedir ayuda",
+      "textoVoz": "Cuando un derecho no se respeta, hay personas e instituciones que pueden ayudar. Lo primero es avisar a un adulto de confianza.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Una red de apoyo"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Quién",
+            "Cómo ayuda"
+          ],
+          "filas": [
+            [
+              "Familia",
+              "Escucha, acompaña y protege"
+            ],
+            [
+              "Profesoras y profesores",
+              "Actúan dentro del colegio si hay un problema"
+            ],
+            [
+              "Tribunales de familia",
+              "Deciden en casos que afectan a los niños"
+            ],
+            [
+              "Defensoría de la Niñez",
+              "Vela por que se respeten los derechos de niñas, niños y adolescentes"
+            ]
+          ]
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Cuenta lo que pasó a un adulto de confianza.",
+            "Describe los hechos con calma y sin inventar.",
+            "Pide ayuda de nuevo si el problema no se resuelve.",
+            "Cuida tu seguridad: si hay peligro, busca a un adulto de inmediato."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Si ves que a un amigo lo tratan mal, ¿qué puedes hacer?",
+          "respuesta": "Puedes ayudarlo a avisar a un adulto de confianza y acompañarlo; no es bueno quedarte callado."
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Practica",
+      "subtituloIndice": "Ejercicios nuevos para aplicar",
+      "textoVoz": "Resuelve estos ejercicios en tu cuaderno y luego revisa tus respuestas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejercicios"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Con tus palabras, explica por qué se dice que los derechos son universales.",
+            "Une cada situación con un derecho: a) ir al médico, b) dar una idea en clases, c) jugar en el recreo.",
+            "Un niño no puede ir al colegio porque trabaja todo el día. ¿Qué derecho se vulnera?",
+            "Escribe un deber que acompañe al derecho a la educación.",
+            "¿A quién puedes acudir si ves que a una compañera la tratan injustamente? Menciona dos.",
+            "Inventa una situación en que se respete un derecho de los niños y explica cuál."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Recuerda",
+          "parrafos": [
+            "En cada ejercicio, nombra el derecho y explica por qué se respeta o se vulnera."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Respuestas",
+      "subtituloIndice": "Revisión y síntesis",
+      "textoVoz": "Revisa tus respuestas y repasa lo esencial sobre los derechos en la vida cotidiana.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Que valen para todas las personas, sin importar su país, su idioma o su situación.",
+            "a) a la salud, b) a opinar, c) al juego y al descanso.",
+            "El derecho a la educación (y también el derecho a ser protegido de trabajo infantil).",
+            "Asistir a clases, esforzarse y respetar a los compañeros.",
+            "Puede acudir a un profesor, a su familia, a la Defensoría de la Niñez u otra institución.",
+            "Ejemplo: en un curso eligen delegados por votación; se respeta el derecho a participar."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Concepto",
+            "Para recordar"
+          ],
+          "filas": [
+            [
+              "Derechos humanos",
+              "1948, valen para todas las personas"
+            ],
+            [
+              "Derechos del niño",
+              "Convención de 1989"
+            ],
+            [
+              "Características",
+              "Universales, inalienables e indivisibles"
+            ],
+            [
+              "Deberes",
+              "Cada derecho tiene una responsabilidad"
+            ]
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia. Referencias de alcance: Casa del Saber Santillana, Historia, Geografía y Ciencias Sociales 4.º; texto escolar del Mineduc. OA 12."
+        }
+      ]
+    }
+  ]
+}

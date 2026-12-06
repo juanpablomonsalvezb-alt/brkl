@@ -1,0 +1,429 @@
+{
+  "id": "his-4b-oa11",
+  "oaId": "his-4b-oa11",
+  "curso": "4.º Básico",
+  "asignatura": "Historia, Geografía y Ciencias Sociales",
+  "capituloEtiqueta": "Capítulo 5 · Autoridades de Chile",
+  "fuenteMineduc": "Currículum Mineduc, Historia, Geografía y Ciencias Sociales 4.º Básico, OA 11. Referencias: Texto del estudiante y Casa del Saber Santillana.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Para comenzar",
+      "subtituloIndice": "De qué trata y qué vas a lograr",
+      "textoVoz": "Esta guía presenta a las autoridades de Chile: el Presidente, los ministros, los senadores, los diputados, los alcaldes y los concejales. Verás qué hace cada uno y cómo llegan al cargo.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "5",
+          "etiquetaUnidad": "Formación ciudadana · OA 11",
+          "titulo": "Autoridades de Chile: quién hace qué"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Cuando se arregla una plaza, se aprueba una ley o se abre un consultorio, hay autoridades que tomaron decisiones. Conocerlas ayuda a participar y a exigir que cumplan su trabajo."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Sabes que Chile es un país con leyes.",
+            "Has oído hablar del Presidente y del alcalde.",
+            "Reconoces que tu comuna tiene una municipalidad."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Nombrar las principales autoridades de Chile.",
+            "Explicar la función de cada una.",
+            "Distinguir cómo se eligen o se nombran."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Una **autoridad** es una persona que tiene el poder y la responsabilidad de tomar decisiones por el bien de todos. En una **democracia**, la mayoría de las autoridades son elegidas por los ciudadanos mediante el voto."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 5.1 · Los tres poderes del Estado",
+            "pie": "Las funciones se reparten para que nadie tenga todo el poder.",
+            "nodos": [
+              {
+                "titulo": "Ejecutivo",
+                "detalle": "Gobierna y administra el país"
+              },
+              {
+                "titulo": "Legislativo",
+                "detalle": "Hace las leyes y fiscaliza"
+              },
+              {
+                "titulo": "Judicial",
+                "detalle": "Aplica las leyes y resuelve conflictos"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "En Chile el poder del Estado se **divide en tres**. Cada poder tiene sus propias autoridades y funciones."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Democracia",
+      "subtituloIndice": "Gobernar entre todos",
+      "textoVoz": "La democracia permite a las personas elegir a sus autoridades y participar. En Chile funciona con una Constitución, elecciones periódicas y división de poderes.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Qué es la democracia"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La **democracia** es una forma de gobierno en que el poder viene de las personas. Se ejerce al votar para elegir a quienes nos representan, pero también al opinar, organizarse y pedir cuentas. Chile es además una **república**: el cargo más alto no es hereditario como el de un rey, sino que se elige por un período."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La **Constitución** es la norma principal de un país. Define cómo se organiza el Estado, qué derechos tienen las personas y qué poderes tienen las autoridades. Ninguna ley ni autoridad puede ir contra ella."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Idea",
+            "Qué significa"
+          ],
+          "filas": [
+            [
+              "Democracia",
+              "Las personas eligen a sus autoridades"
+            ],
+            [
+              "República",
+              "Los cargos se eligen y duran un tiempo limitado"
+            ],
+            [
+              "Constitución",
+              "La ley principal de un país"
+            ],
+            [
+              "Elección",
+              "Votación para escoger a una autoridad"
+            ]
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué es mejor que las autoridades duren solo un período?",
+          "respuesta": "Porque así los ciudadanos pueden cambiarlas si no cumplieron, y se evita que una persona se quede con el poder para siempre."
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "El Presidente",
+      "subtituloIndice": "Jefe del Estado y del Gobierno",
+      "textoVoz": "El Presidente de la República dirige el Poder Ejecutivo. Lo ayudan los ministros, que se encargan de áreas como educación, salud y obras públicas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Presidente y ministros"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El **Presidente de la República** cumple dos funciones: como **jefe de Estado** representa a Chile ante el mundo y como **jefe de Gobierno** dirige la administración. Es elegido por los ciudadanos con su voto y dura **cuatro años** en el cargo. No puede ser reelegido de inmediato."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los **ministros** son colaboradores del Presidente. Cada uno dirige un ministerio, es decir, un grupo de oficinas que trabaja en un tema. Por ejemplo, el ministro de Educación se ocupa de las escuelas y el de Salud, de los hospitales. A los ministros no los elige el pueblo: los nombra el Presidente y puede cambiarlos."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Autoridad",
+            "Función",
+            "Cómo llega al cargo"
+          ],
+          "filas": [
+            [
+              "Presidente",
+              "Dirige el gobierno y representa a Chile",
+              "Elegido por votación"
+            ],
+            [
+              "Ministro",
+              "Dirige un área del gobierno",
+              "Nombrado por el Presidente"
+            ]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Pensar que el Presidente hace las leyes por sí solo. El Presidente propone proyectos, pero las leyes se aprueban en el Congreso."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "El Congreso",
+      "subtituloIndice": "Senadores y diputados",
+      "textoVoz": "El Congreso Nacional hace las leyes y vigila al gobierno. Está formado por la Cámara de Diputados y el Senado.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Dos cámaras que trabajan juntas"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El **Poder Legislativo** funciona en el **Congreso Nacional**, que tiene su sede en la ciudad de **Valparaíso**. Se compone de dos cámaras. La **Cámara de Diputados** tiene 155 integrantes que duran cuatro años en el cargo. El **Senado** tiene 50 integrantes que duran ocho años. Todos son elegidos por votación."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 5.2 · Cómo nace una ley",
+            "pie": "Un proyecto debe pasar por varias etapas.",
+            "pasos": [
+              {
+                "etiqueta": "Proyecto",
+                "expresion": "lo presentan",
+                "detalle": "el Presidente o parlamentarios"
+              },
+              {
+                "etiqueta": "Discusión",
+                "expresion": "lo revisan",
+                "detalle": "en la Cámara y en el Senado"
+              },
+              {
+                "etiqueta": "Aprobación",
+                "expresion": "lo votan",
+                "detalle": "si hay mayoría, se aprueba"
+              },
+              {
+                "etiqueta": "Promulgación",
+                "expresion": "lo firma",
+                "detalle": "el Presidente la publica"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Dato clave",
+          "parrafos": [
+            "Los senadores y los diputados se llaman **parlamentarios**. Su trabajo es hacer las leyes y **fiscalizar**, es decir, revisar que el gobierno cumpla con sus tareas."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué el Congreso tiene dos cámaras y no una?",
+          "respuesta": "Para que las leyes se revisen dos veces y haya más voces que participen."
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Autoridades locales",
+      "subtituloIndice": "Alcalde, concejales y gobernador",
+      "textoVoz": "Cerca de ti trabajan otras autoridades: la alcaldesa o el alcalde y los concejales en la comuna, y el gobernador en la región.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "En tu comuna"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Cada comuna es administrada por una **municipalidad**. A la cabeza está el **alcalde** o la alcaldesa, que dirige los servicios locales: aseo de calles, plazas, escuelas y consultorios municipales, ayudas sociales y eventos culturales. Trabaja con los **concejales**, que forman el concejo municipal, aprueban los proyectos importantes y vigilan que el alcalde cumpla. Ambos son elegidos por los vecinos y duran cuatro años."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "En tu región"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Cada región tiene un **gobernador regional**, elegido por votación, que dirige el gobierno de la región junto a un consejo regional. Además, existe un **delegado presidencial**, que representa al Presidente en la región y es nombrado por él."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Autoridad",
+            "Dónde trabaja",
+            "Cómo llega"
+          ],
+          "filas": [
+            [
+              "Alcalde",
+              "Comuna",
+              "Elegido por los vecinos"
+            ],
+            [
+              "Concejal",
+              "Comuna",
+              "Elegido por los vecinos"
+            ],
+            [
+              "Gobernador regional",
+              "Región",
+              "Elegido por votación"
+            ],
+            [
+              "Delegado presidencial",
+              "Región",
+              "Nombrado por el Presidente"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo resuelto · A quién pedir",
+          "enunciado": "Hay un hoyo grande en la calle de tu barrio. ¿Quién debe encargarse?",
+          "pasos": [
+            "Es un problema de la comuna.",
+            "La autoridad local es el **alcalde**, con la municipalidad.",
+            "Se puede avisar en la municipalidad para que lo arreglen."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Elegir y participar",
+      "subtituloIndice": "Votar, requisitos y plebiscito",
+      "textoVoz": "Los ciudadanos eligen a sus autoridades con el voto. Además, pueden participar en plebiscitos y en sus comunidades.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "El voto"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En Chile pueden votar las personas **mayores de 18 años** que estén en el registro electoral. El voto es **secreto**: nadie debe saber por quién votaste, para que puedas elegir con libertad. Es **universal**: todos los ciudadanos con derecho a voto pueden hacerlo. Desde 2022, para quienes viven en Chile, el voto en las elecciones es **obligatorio**."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "También existe el **plebiscito**: una votación donde los ciudadanos responden «sí» o «no» a una propuesta importante. Aparte de votar, se participa de muchas otras formas: en el centro de alumnos, en la junta de vecinos o en un voluntariado."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Término",
+            "Qué significa"
+          ],
+          "filas": [
+            [
+              "Voto secreto",
+              "Nadie sabe por quién votó cada persona"
+            ],
+            [
+              "Candidato",
+              "Persona que quiere ser elegida"
+            ],
+            [
+              "Plebiscito",
+              "Votación para aprobar o rechazar una propuesta"
+            ],
+            [
+              "Participar",
+              "Tomar parte en las decisiones de la comunidad"
+            ]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Creer que solo participa quien vota. Un niño o una niña puede participar eligiendo a su directiva de curso, proponiendo ideas y respetando los acuerdos."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Practica",
+      "subtituloIndice": "Ejercicios nuevos para aplicar",
+      "textoVoz": "Resuelve estos ejercicios en tu cuaderno y luego revisa tus respuestas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejercicios"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Nombra los tres poderes del Estado y una autoridad de cada uno de los dos primeros.",
+            "¿Cuántos años dura el Presidente en el cargo? ¿Quién lo ayuda a dirigir el gobierno?",
+            "Explica la diferencia entre un diputado y un senador.",
+            "¿Quién debe encargarse de arreglar una plaza de tu comuna? Justifica.",
+            "Completa: el voto en Chile es ________, es decir, nadie sabe por quién votaste.",
+            "Escribe una forma de participar que pueda hacer una persona de tu edad."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Recuerda",
+          "parrafos": [
+            "Cuando respondas sobre una autoridad, nombra su función y cómo llega al cargo."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Respuestas",
+      "subtituloIndice": "Revisión y síntesis",
+      "textoVoz": "Revisa tus respuestas y repasa lo esencial sobre las autoridades de Chile.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Ejecutivo (Presidente, ministros), Legislativo (diputados, senadores) y Judicial. Con dos autoridades de los dos primeros poderes basta.",
+            "Cuatro años. Lo ayudan los ministros.",
+            "Ambos hacen las leyes en el Congreso. El diputado forma parte de la Cámara de Diputados y dura cuatro años; el senador forma parte del Senado y dura ocho años.",
+            "El alcalde, junto con la municipalidad, porque las plazas son de la comuna.",
+            "Secreto.",
+            "Ejemplo: votar por la directiva de curso, proponer ideas en una reunión o ayudar en una campaña solidaria."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Autoridad",
+            "Para recordar"
+          ],
+          "filas": [
+            [
+              "Presidente",
+              "Jefe del Ejecutivo, 4 años"
+            ],
+            [
+              "Ministros",
+              "Colaboradores nombrados por el Presidente"
+            ],
+            [
+              "Diputados y senadores",
+              "Hacen leyes y fiscalizan"
+            ],
+            [
+              "Alcalde y concejales",
+              "Dirigen la comuna, 4 años"
+            ]
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia. Referencias de alcance: Casa del Saber Santillana, Historia, Geografía y Ciencias Sociales 4.º; texto escolar del Mineduc. OA 11."
+        }
+      ]
+    }
+  ]
+}
