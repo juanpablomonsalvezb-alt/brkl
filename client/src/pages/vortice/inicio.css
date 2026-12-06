@@ -111,3 +111,28 @@
 .vx .ini h2.ini-titulo-largo { font-size: clamp(32px, 3.6vw, 46px); }
 .vx .ini .ini-panel h2 { font-size: 26px; font-weight: 500; color: var(--vx-ink); }
 .vx .ini .ini-oscuro h2 { color: #fff; }
+
+/* Portada editorial: reservar la franja superior para la navegación flotante. */
+.ini { padding-top: 92px; }
+.ini .ini-hero, .ini .ini-cuerpo { width: min(calc(100% - 64px), 1440px); margin-inline: auto; }
+.ini .ini-hero { min-height: 300px; align-items: center; border-radius: 24px; }
+.ini .ini-hero::after { background: linear-gradient(90deg, #0e1a3a 0%, rgb(14 26 58 / .95) 30%, rgb(14 26 58 / .72) 53%, transparent 85%); }
+.ini .ini-saludo { padding: 40px clamp(24px, 4vw, 64px); }
+.ini .ini-item { max-width: 42ch; }
+.ini .ini-cuerpo { margin-top: 32px; padding: 0; }
+.ini .ini-cta svg { fill: none; }
+.ini[data-vacio="true"] .ini-dos { margin-top: 0; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.ini[data-vacio="true"] .ini-panel { border: 1px solid var(--vx-line); border-radius: 20px; background: var(--vx-card); color: var(--vx-ink); gap: 14px; }
+.vx .ini[data-vacio="true"] .ini-panel h2 { color: var(--vx-ink); }
+.ini[data-vacio="true"] .ini-enlace { text-decoration: none; }
+.ini[data-vacio="true"] .ini-enlace:hover { text-decoration: underline; }
+@media (max-width: 700px) {
+  .ini { padding-top: 80px; }
+  .ini .ini-hero, .ini .ini-cuerpo { width: calc(100% - 32px); }
+  .ini .ini-hero { min-height: 0; border-radius: 18px; }
+  .ini .ini-hero::after { background: linear-gradient(0deg, #0e1a3a 15%, rgb(14 26 58 / .94) 48%, rgb(14 26 58 / .24)); }
+  .ini .ini-saludo { padding: 78px 22px 24px; }
+  .ini .ini-cuerpo { margin-top: 16px; }
+  .ini[data-vacio="true"] .ini-dos { grid-template-columns: 1fr; gap: 12px; }
+  .ini[data-vacio="true"] .ini-panel { padding: 20px 22px; }
+}
