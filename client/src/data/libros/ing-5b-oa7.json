@@ -546,10 +546,10 @@
         {
           "tipo": "lista_numerada",
           "items": [
-            "cloud",
-            "sun",
-            "rain",
-            "fog"
+            "Word: cloud",
+            "Word: sun",
+            "Word: rain",
+            "Word: fog"
           ]
         },
         {
