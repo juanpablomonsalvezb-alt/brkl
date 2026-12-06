@@ -1,0 +1,469 @@
+{
+  "id": "mat-6b-oa5",
+  "oaId": "mat-6b-oa5",
+  "curso": "6.º Básico",
+  "asignatura": "Matemática",
+  "capituloEtiqueta": "Capítulo 4 · Fracciones y mixtos",
+  "fuenteMineduc": "Currículum Mineduc, Matemática 6.º Básico, OA 5. Referencias: Texto del estudiante Mineduc y Casa del Saber Santillana 6.º.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Punto de partida",
+      "subtituloIndice": "De qué trata y qué necesitas",
+      "textoVoz": "En esta guía trabajarás con fracciones mayores y menores que uno.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "4",
+          "etiquetaUnidad": "Números y operaciones · OA 5",
+          "titulo": "Fracciones y números mixtos"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Dos pizzas enteras y un trozo más: una cantidad mayor que uno se puede escribir de dos maneras."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Reconocer numerador y denominador.",
+            "Dividir con resto."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Distinguir fracciones propias e impropias.",
+            "Convertir entre fracción impropia y número mixto.",
+            "Simplificar, comparar y ubicar en la recta."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El **denominador** indica en cuántas partes iguales se dividió la unidad. El **numerador**, cuántas de esas partes se toman."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 4.1 · Tres tipos",
+            "pie": "Todo depende de comparar con la unidad.",
+            "nodos": [
+              {
+                "titulo": "Propia",
+                "detalle": "Menor que 1: 3/5"
+              },
+              {
+                "titulo": "Igual a la unidad",
+                "detalle": "5/5 = 1"
+              },
+              {
+                "titulo": "Impropia mayor que 1",
+                "detalle": "8/5"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "Un **número mixto** junta una parte entera y una fracción propia."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Tipos de fracción",
+      "subtituloIndice": "Comparar con la unidad",
+      "textoVoz": "Mira numerador y denominador para saber el tamaño de una fracción.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Clasificar"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Condición",
+            "Tipo",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              "numerador < denominador",
+              "propia",
+              "4/9"
+            ],
+            [
+              "numerador = denominador",
+              "igual a 1",
+              "7/7"
+            ],
+            [
+              "numerador > denominador",
+              "impropia",
+              "9/4"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El número mixto **2 3/4** se lee «dos enteros tres cuartos» y significa 2 + 3/4."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "barras_comparacion",
+            "rotulo": "Figura 4.2 · Cinco cuartos",
+            "pie": "Una unidad completa y un cuarto de otra.",
+            "totalPartes": 4,
+            "barras": [
+              {
+                "etiqueta": "Unidad 1",
+                "pintadas": 4,
+                "color": "primario"
+              },
+              {
+                "etiqueta": "Unidad 2",
+                "pintadas": 1,
+                "color": "naranja"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Creer que 9/4 significa 9 unidades divididas de cualquier forma. Son 9 partes de tamaño **un cuarto**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Convertir",
+      "subtituloIndice": "De impropia a mixto y de vuelta",
+      "textoVoz": "Dividir convierte una fracción impropia en número mixto.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Impropia a mixto"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · 17/5",
+          "enunciado": "Escribir 17/5 como número mixto.",
+          "pasos": [
+            "17 : 5 = 3 y resto 2.",
+            "El cociente es la parte entera y el resto es el nuevo numerador.",
+            "**3 2/5**."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Mixto a impropia"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · 2 3/7",
+          "enunciado": "Escribir 2 3/7 como fracción impropia.",
+          "pasos": [
+            "2 enteros son 14 séptimos.",
+            "14 + 3 = 17.",
+            "**17/7**."
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 4.3 · De mixto a impropia",
+            "pie": "El denominador se mantiene.",
+            "pasos": [
+              {
+                "etiqueta": "Multiplicar",
+                "expresion": "2 · 7 = 14",
+                "detalle": "entero por denominador"
+              },
+              {
+                "etiqueta": "Sumar",
+                "expresion": "14 + 3 = 17",
+                "detalle": "más numerador"
+              },
+              {
+                "etiqueta": "Escribir",
+                "expresion": "17/7",
+                "detalle": "mismo denominador"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Sumar entero y numerador: 2 3/7 no es 5/7."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Equivalentes",
+      "subtituloIndice": "Amplificar y simplificar",
+      "textoVoz": "Una misma cantidad admite muchas escrituras.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Mismo valor, distinta escritura"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "**Amplificar** es multiplicar numerador y denominador por un mismo número. **Simplificar** es dividir ambos por un divisor común."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "arcos_fraccion",
+            "rotulo": "Figura 4.4 · Dos tercios",
+            "pie": "Multiplicar o dividir ambos términos conserva el valor.",
+            "paneles": [
+              {
+                "titulo": "Amplificar",
+                "operacion": "× 4",
+                "origenN": 2,
+                "origenD": 3,
+                "destinoN": 8,
+                "destinoD": 12
+              },
+              {
+                "titulo": "Simplificar",
+                "operacion": "÷ 12",
+                "origenN": 24,
+                "origenD": 36,
+                "destinoN": 2,
+                "destinoD": 3
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Irreducible",
+          "enunciado": "Simplificar 24/36 al máximo.",
+          "pasos": [
+            "El mayor divisor común es 12.",
+            "**2/3**, que ya no se puede simplificar."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Irreducible",
+          "parrafos": [
+            "Una fracción es irreducible cuando numerador y denominador solo tienen al 1 como divisor común."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Comparar",
+      "subtituloIndice": "Cuál es mayor",
+      "textoVoz": "Con igual denominador la comparación es directa.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Estrategias"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Caso",
+            "Estrategia"
+          ],
+          "filas": [
+            [
+              "Igual denominador",
+              "Gana el mayor numerador"
+            ],
+            [
+              "Igual numerador",
+              "Gana el menor denominador"
+            ],
+            [
+              "Distintos",
+              "Amplificar a un denominador común"
+            ],
+            [
+              "Mixtos",
+              "Comparar primero los enteros"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · 5/8 y 2/3",
+          "enunciado": "¿Cuál es mayor?",
+          "pasos": [
+            "Denominador común: 24.",
+            "5/8 = 15/24 y 2/3 = 16/24.",
+            "**2/3** es mayor."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · 11/4 y 2 1/2",
+          "enunciado": "¿Cuál es mayor?",
+          "pasos": [
+            "11/4 = 2 3/4.",
+            "Los enteros coinciden y 3/4 supera a 1/2.",
+            "**11/4** es mayor."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "En la recta",
+      "subtituloIndice": "Ubicar fracciones y mixtos",
+      "textoVoz": "En la recta numérica cada unidad se divide en partes iguales.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Dividir cada unidad"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "recta_numerica",
+            "rotulo": "Figura 4.5 · Cuartos en la recta",
+            "pie": "Cada paso mide un cuarto.",
+            "min": 0,
+            "max": 3,
+            "paso": 0.25,
+            "puntos": [
+              {
+                "valor": 0.75,
+                "etiqueta": "3/4"
+              },
+              {
+                "valor": 1.5,
+                "etiqueta": "1 1/2"
+              },
+              {
+                "valor": 2.75,
+                "etiqueta": "11/4",
+                "color": "naranja"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Ubicar 11/4",
+          "enunciado": "¿Entre qué números naturales está?",
+          "pasos": [
+            "11/4 = 2 3/4.",
+            "Está entre **2 y 3**, tres cuartos después del 2."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Contar marcas en vez de **espacios**. Entre 0 y 1 con cuartos hay cuatro espacios."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "En contexto",
+      "subtituloIndice": "Medidas con mixtos",
+      "textoVoz": "Las medidas de cocina y distancia usan números mixtos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Medidas"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 7 · Gramos",
+          "enunciado": "Expresar 2.250 g en kilogramos como número mixto.",
+          "pasos": [
+            "1 kg = 1.000 g.",
+            "2.250/1.000 = 2 250/1.000.",
+            "Simplificando: **2 1/4 kg**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 8 · Minutos",
+          "enunciado": "Expresar 100 minutos en horas.",
+          "pasos": [
+            "100/60 = 1 40/60.",
+            "**1 2/3 horas**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 9 · Jarros",
+          "enunciado": "Se necesitan 7/2 litros de jugo y los envases son de 1 litro. ¿Cuántos envases se abren?",
+          "pasos": [
+            "7/2 = 3 1/2.",
+            "Hay que abrir **4 envases**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Síntesis",
+      "subtituloIndice": "Lo esencial del capítulo",
+      "textoVoz": "Repasa conversión, equivalencia y orden.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Para recordar"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Acción",
+            "Cómo se hace"
+          ],
+          "filas": [
+            [
+              "Impropia a mixto",
+              "Dividir: cociente y resto"
+            ],
+            [
+              "Mixto a impropia",
+              "Entero · denominador + numerador"
+            ],
+            [
+              "Simplificar",
+              "Dividir ambos términos"
+            ],
+            [
+              "Comparar",
+              "Mismo denominador"
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Meta",
+          "parrafos": [
+            "Antes de operar, estima si la fracción es **menor o mayor que 1**."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia para el OA 5. Referencias de alcance: Mineduc, texto de Matemática 6.º Básico; Santillana, Casa del Saber Matemática 6.º."
+        }
+      ]
+    }
+  ]
+}

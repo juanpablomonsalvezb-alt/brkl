@@ -6,6 +6,17 @@ import { validarCapituloLibro, type CapituloLibroJson } from "@shared/libroEdito
 type CargadorCapitulo = () => Promise<{ default: unknown }>;
 
 export const CARGADORES_LIBROS_POR_OA: Record<string, CargadorCapitulo> = {
+  "mat-6b-oa2": () => import("./mat-6b-oa2.json"),
+  "mat-6b-oa3": () => import("./mat-6b-oa3.json"),
+  "mat-6b-oa4": () => import("./mat-6b-oa4.json"),
+  "mat-6b-oa5": () => import("./mat-6b-oa5.json"),
+  "mat-6b-oa8": () => import("./mat-6b-oa8.json"),
+  "mat-6b-oa11": () => import("./mat-6b-oa11.json"),
+  "mat-6b-oa16": () => import("./mat-6b-oa16.json"),
+  "mat-6b-oa18": () => import("./mat-6b-oa18.json"),
+  "mat-6b-oa19": () => import("./mat-6b-oa19.json"),
+  "mat-6b-oa23": () => import("./mat-6b-oa23.json"),
+  "mat-6b-oa24": () => import("./mat-6b-oa24.json"),
   "mat-5b-oa1": () => import("./mat-5b-oa1.json"),
   "mat-5b-oa3": () => import("./mat-5b-oa3.json"),
   "mat-5b-oa4": () => import("./mat-5b-oa4.json"),

@@ -1,0 +1,428 @@
+{
+  "id": "mat-6b-oa4",
+  "oaId": "mat-6b-oa4",
+  "curso": "6.º Básico",
+  "asignatura": "Matemática",
+  "capituloEtiqueta": "Capítulo 3 · Porcentajes",
+  "fuenteMineduc": "Currículum Mineduc, Matemática 6.º Básico, OA 4. Referencias: Texto del estudiante Mineduc y Casa del Saber Santillana 6.º.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Punto de partida",
+      "subtituloIndice": "De qué trata y qué necesitas",
+      "textoVoz": "En esta guía aprenderás qué es un porcentaje y cómo calcularlo.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "3",
+          "etiquetaUnidad": "Números y operaciones · OA 4",
+          "titulo": "Porcentajes"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Descuentos, baterías y encuestas hablan en porcentajes."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Escribir razones y fracciones equivalentes.",
+            "Multiplicar y dividir por 10 y 100."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Interpretar un porcentaje.",
+            "Relacionar porcentajes, fracciones y decimales.",
+            "Calcular porcentajes de una cantidad."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un **porcentaje** es una razón cuyo consecuente es 100. El símbolo % se lee «por ciento»."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 3.1 · Una misma cantidad",
+            "pie": "Tres formas de escribir 25 de cada 100.",
+            "nodos": [
+              {
+                "titulo": "Porcentaje",
+                "detalle": "25 %"
+              },
+              {
+                "titulo": "Fracción",
+                "detalle": "25/100 = 1/4"
+              },
+              {
+                "titulo": "Decimal",
+                "detalle": "0,25"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "El **100 %** representa el total completo."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Ver el porcentaje",
+      "subtituloIndice": "La cuadrícula de cien",
+      "textoVoz": "Imagina un cuadrado dividido en cien casillas iguales.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "De cada cien"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Si se pintan **37 casillas de 100**, se pintó el 37 % y queda sin pintar el 63 %. Las dos partes suman 100 %."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "barras_comparacion",
+            "rotulo": "Figura 3.2 · 70 % y 30 %",
+            "pie": "Cada casilla vale 10 %.",
+            "totalPartes": 10,
+            "barras": [
+              {
+                "etiqueta": "Usado",
+                "pintadas": 7,
+                "color": "naranja"
+              },
+              {
+                "etiqueta": "Libre",
+                "pintadas": 3,
+                "color": "primario"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Complemento",
+          "enunciado": "Una descarga va en 64 %. ¿Cuánto falta?",
+          "pasos": [
+            "El total es 100 %.",
+            "100 - 64 = **36 %**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Conversiones",
+      "subtituloIndice": "Fracción, decimal y porcentaje",
+      "textoVoz": "Aprende a cambiar de una forma a otra.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cambiar de forma"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Porcentaje",
+            "Fracción",
+            "Decimal"
+          ],
+          "filas": [
+            [
+              "10 %",
+              "1/10",
+              "0,1"
+            ],
+            [
+              "20 %",
+              "1/5",
+              "0,2"
+            ],
+            [
+              "25 %",
+              "1/4",
+              "0,25"
+            ],
+            [
+              "50 %",
+              "1/2",
+              "0,5"
+            ],
+            [
+              "75 %",
+              "3/4",
+              "0,75"
+            ],
+            [
+              "100 %",
+              "1",
+              "1"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · De fracción a porcentaje",
+          "enunciado": "Escribir 3/5 como porcentaje.",
+          "pasos": [
+            "Se amplifica a denominador 100: 3/5 = 60/100.",
+            "Es el **60 %**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · De porcentaje a fracción",
+          "enunciado": "Escribir 35 % como fracción irreducible.",
+          "pasos": [
+            "35/100.",
+            "Dividiendo por 5: **7/20**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Escribir 5 % como 0,5. El 5 % es **0,05**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Estrategias",
+      "subtituloIndice": "Calcular el porcentaje de una cantidad",
+      "textoVoz": "Con el diez por ciento y el uno por ciento puedes calcular muchos porcentajes.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Partir de 10 % y 1 %"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El **10 %** de una cantidad es dividirla por 10. El **1 %** es dividirla por 100."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · 35 % de 40",
+          "enunciado": "Calcular 35 % de 40.",
+          "pasos": [
+            "10 % es 4, así que 30 % es 12.",
+            "5 % es la mitad de 4: 2.",
+            "Total: **14**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · 25 % de 360",
+          "enunciado": "Calcular 25 % de 360.",
+          "pasos": [
+            "25 % es la cuarta parte.",
+            "360 : 4 = **90**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Con decimal",
+          "enunciado": "Calcular 60 % de 25.",
+          "pasos": [
+            "60 % = 0,6.",
+            "0,6 · 25 = **15**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Qué porcentaje es",
+      "subtituloIndice": "Comparar una parte con el total",
+      "textoVoz": "También puedes preguntar qué porcentaje representa una parte.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Parte sobre total"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 3.3 · 12 de 48",
+            "pie": "Se compara y se lleva a cien.",
+            "pasos": [
+              {
+                "etiqueta": "Razón",
+                "expresion": "12/48",
+                "detalle": "parte sobre total"
+              },
+              {
+                "etiqueta": "Simplificar",
+                "expresion": "1/4",
+                "detalle": "dividir por 12"
+              },
+              {
+                "etiqueta": "A cien",
+                "expresion": "25/100",
+                "detalle": "amplificar"
+              },
+              {
+                "etiqueta": "Resultado",
+                "expresion": "25 %",
+                "detalle": "porcentaje"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 7 · Encuesta",
+          "enunciado": "De 20 estudiantes, 13 llegan caminando. ¿Qué porcentaje es?",
+          "pasos": [
+            "13/20 = 65/100.",
+            "**65 %**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Usar 12 % porque hay 12 elementos. El porcentaje depende del **total**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Hallar el total",
+      "subtituloIndice": "Cuando conoces una parte",
+      "textoVoz": "Si conoces un porcentaje y su valor, puedes reconstruir el total.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Del porcentaje al cien"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 8 · Total del curso",
+          "enunciado": "El 15 % de los libros de una repisa son 45. ¿Cuántos libros hay?",
+          "pasos": [
+            "15 % son 45.",
+            "5 % son 15.",
+            "100 % son 15 · 20 = **300 libros**."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Porcentaje",
+            "Libros"
+          ],
+          "filas": [
+            [
+              "5 %",
+              "15"
+            ],
+            [
+              "15 %",
+              "45"
+            ],
+            [
+              "50 %",
+              "150"
+            ],
+            [
+              "100 %",
+              "300"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "En la vida diaria",
+      "subtituloIndice": "Descuentos y aumentos",
+      "textoVoz": "Un descuento se resta del precio y un recargo se suma.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Precio final"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 9 · Descuento",
+          "enunciado": "Una mochila de $18.000 tiene 20 % de descuento. ¿Cuánto se paga?",
+          "pasos": [
+            "20 % de 18.000 = 3.600.",
+            "18.000 - 3.600 = **$14.400**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 10 · Más de cien",
+          "enunciado": "Una planta medía 20 cm y ahora mide el 150 % de esa altura. ¿Cuánto mide?",
+          "pasos": [
+            "100 % son 20 cm y 50 % son 10 cm.",
+            "Mide **30 cm**."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Atajo",
+          "parrafos": [
+            "Pagar con 20 % de descuento es pagar el **80 %** del precio."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Síntesis",
+      "subtituloIndice": "Lo esencial del capítulo",
+      "textoVoz": "Repasa las conversiones y las estrategias.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Para recordar"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Pregunta",
+            "Estrategia"
+          ],
+          "filas": [
+            [
+              "¿Cuánto es el p % de n?",
+              "Usar 10 %, 1 % o el decimal"
+            ],
+            [
+              "¿Qué porcentaje es?",
+              "Parte sobre total y llevar a 100"
+            ],
+            [
+              "¿Cuál es el total?",
+              "Buscar el valor del 100 %"
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Meta",
+          "parrafos": [
+            "Pregúntate siempre **de qué total** es el porcentaje."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia para el OA 4. Referencias de alcance: Mineduc, texto de Matemática 6.º Básico; Santillana, Casa del Saber Matemática 6.º."
+        }
+      ]
+    }
+  ]
+}

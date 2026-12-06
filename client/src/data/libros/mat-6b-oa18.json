@@ -1,0 +1,394 @@
+{
+  "id": "mat-6b-oa18",
+  "oaId": "mat-6b-oa18",
+  "curso": "6.º Básico",
+  "asignatura": "Matemática",
+  "capituloEtiqueta": "Capítulo 8 · Área de cubos y paralelepípedos",
+  "fuenteMineduc": "Currículum Mineduc, Matemática 6.º Básico, OA 18. Referencias: Texto del estudiante Mineduc y Casa del Saber Santillana 6.º.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Punto de partida",
+      "subtituloIndice": "De qué trata y qué necesitas",
+      "textoVoz": "En esta guía calcularás la superficie de cajas y cubos.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "8",
+          "etiquetaUnidad": "Geometría y medición · OA 18",
+          "titulo": "Área de cubos y paralelepípedos"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Para forrar una caja o pintar una habitación necesitas saber cuánta superficie tiene."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Calcular el área de rectángulos y cuadrados.",
+            "Reconocer caras, aristas y vértices."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Calcular el área total de cubos y paralelepípedos.",
+            "Usar cm² y m².",
+            "Decidir qué caras considerar en un problema."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El **área de un cuerpo** se obtiene sumando lo que mide cada una de sus caras."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 8.1 · Dos cuerpos",
+            "pie": "Ambos tienen 6 caras, 12 aristas y 8 vértices.",
+            "nodos": [
+              {
+                "titulo": "Cubo",
+                "detalle": "6 cuadrados iguales"
+              },
+              {
+                "titulo": "Paralelepípedo",
+                "detalle": "6 rectángulos, iguales de a pares"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "Si despliegas una caja obtienes su **red**: ahí se ven todas las caras."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "La red",
+      "subtituloIndice": "Desarmar para ver",
+      "textoVoz": "La red muestra las seis caras sobre un plano.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Contar caras"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En un paralelepípedo de largo **l**, ancho **a** y alto **h** hay tres parejas de caras."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Pareja",
+            "Área de cada una"
+          ],
+          "filas": [
+            [
+              "base y tapa",
+              "l · a"
+            ],
+            [
+              "frente y fondo",
+              "l · h"
+            ],
+            [
+              "dos costados",
+              "a · h"
+            ]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Sumar solo las tres caras que se ven en un dibujo. Faltan las otras **tres**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Área del cubo",
+      "subtituloIndice": "Seis cuadrados",
+      "textoVoz": "En un cubo basta calcular una cara y multiplicar por seis.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Fórmula"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Si la arista mide **a**, cada cara tiene área a² y el área total es **6 · a²**."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Arista 5 cm",
+          "enunciado": "Calcular el área.",
+          "pasos": [
+            "Una cara: 5 · 5 = 25 cm².",
+            "Total: 6 · 25 = **150 cm²**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Arista 7 m",
+          "enunciado": "Calcular el área.",
+          "pasos": [
+            "Una cara: 7 · 7 = 49 m².",
+            "6 · 49 = **294 m²**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Camino inverso",
+          "enunciado": "Un cubo tiene área 384 cm². ¿Cuánto mide su arista?",
+          "pasos": [
+            "Una cara: 384 : 6 = 64 cm².",
+            "8 · 8 = 64: la arista mide **8 cm**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Área del paralelepípedo",
+      "subtituloIndice": "Tres parejas",
+      "textoVoz": "Calcula cada pareja de caras y súmalas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Fórmula"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "**Área = 2 · (l · a + l · h + a · h)**"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 8.2 · Caja de 8 × 5 × 3 cm",
+            "pie": "Tres caras distintas y luego el doble.",
+            "pasos": [
+              {
+                "etiqueta": "Base",
+                "expresion": "40 cm²",
+                "detalle": "8 · 5"
+              },
+              {
+                "etiqueta": "Frente",
+                "expresion": "24 cm²",
+                "detalle": "8 · 3"
+              },
+              {
+                "etiqueta": "Costado",
+                "expresion": "15 cm²",
+                "detalle": "5 · 3"
+              },
+              {
+                "etiqueta": "Total",
+                "expresion": "158 cm²",
+                "detalle": "2 · 79"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Caja de 6 × 4 × 3 cm",
+          "enunciado": "Calcular el área total.",
+          "pasos": [
+            "24 + 18 + 12 = 54.",
+            "2 · 54 = **108 cm²**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Escribir el resultado en cm o cm³. El área se mide en **unidades cuadradas**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Unidades",
+      "subtituloIndice": "cm² y m²",
+      "textoVoz": "Un metro cuadrado contiene diez mil centímetros cuadrados.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Convertir"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "**1 m = 100 cm**, por lo tanto **1 m² = 100 · 100 = 10.000 cm²**."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · De cm² a m²",
+          "enunciado": "Un cubo tiene arista 20 cm. Expresar su área en m².",
+          "pasos": [
+            "6 · 400 = 2.400 cm².",
+            "2.400 : 10.000 = **0,24 m²**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Medidas mezcladas",
+          "enunciado": "Caja de 0,5 m, 40 cm y 30 cm. Calcular en cm².",
+          "pasos": [
+            "0,5 m = 50 cm.",
+            "2 · (2.000 + 1.500 + 1.200) = **9.400 cm²**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Dividir por 100 al pasar de cm² a m². El factor es **10.000**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Problemas",
+      "subtituloIndice": "Qué caras importan",
+      "textoVoz": "No siempre se cuentan las seis caras.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Leer la situación"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 7 · Caja sin tapa",
+          "enunciado": "Caja de 6 cm de largo, 4 de ancho y 3 de alto, abierta arriba.",
+          "pasos": [
+            "Base: 24.",
+            "Laterales: 2 · (18 + 12) = 60.",
+            "Total: **84 cm²**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 8 · Pintar una pieza",
+          "enunciado": "Una pieza mide 5 m por 4 m y 2,5 m de alto. Se pintan paredes y cielo.",
+          "pasos": [
+            "Cielo: 20 m².",
+            "Paredes: 2 · (12,5 + 10) = 45 m².",
+            "Total: **65 m²**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 9 · Estanque cerrado",
+          "enunciado": "Estanque de 2 m, 1,5 m y 1 m.",
+          "pasos": [
+            "Caras distintas: 2 · 1,5 = 3; 2 · 1 = 2; 1,5 · 1 = 1,5.",
+            "2 · (3 + 2 + 1,5) = **13 m²**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Comparar",
+      "subtituloIndice": "Cuerpos distintos",
+      "textoVoz": "Cuerpos con medidas diferentes pueden compararse por su superficie.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Relaciones"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Arista del cubo",
+            "Área total"
+          ],
+          "filas": [
+            [
+              "1 cm",
+              "6 cm²"
+            ],
+            [
+              "2 cm",
+              "24 cm²"
+            ],
+            [
+              "3 cm",
+              "54 cm²"
+            ],
+            [
+              "4 cm",
+              "96 cm²"
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Observa",
+          "parrafos": [
+            "Al **duplicar** la arista, el área se multiplica por **4**, no por 2."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Síntesis",
+      "subtituloIndice": "Lo esencial del capítulo",
+      "textoVoz": "Repasa fórmulas y unidades.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Para recordar"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Cuerpo",
+            "Área total"
+          ],
+          "filas": [
+            [
+              "Cubo",
+              "6 · a²"
+            ],
+            [
+              "Paralelepípedo",
+              "2 · (l·a + l·h + a·h)"
+            ],
+            [
+              "Sin tapa",
+              "Restar una base"
+            ],
+            [
+              "Unidades",
+              "1 m² = 10.000 cm²"
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Meta",
+          "parrafos": [
+            "Antes de calcular, iguala las **unidades** y cuenta las caras."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia para el OA 18. Referencias de alcance: Mineduc, texto de Matemática 6.º Básico; Santillana, Casa del Saber Matemática 6.º."
+        }
+      ]
+    }
+  ]
+}
