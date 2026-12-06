@@ -1,0 +1,563 @@
+{
+  "id": "len-6b-oa15",
+  "oaId": "len-6b-oa15",
+  "curso": "6.º Básico",
+  "asignatura": "Lenguaje y Comunicación",
+  "capituloEtiqueta": "Capítulo 6 · Artículos informativos",
+  "fuenteMineduc": "Currículum Mineduc, Lenguaje y Comunicación 6.º Básico, OA 15. Referencias: Texto Mineduc y Casa del Saber Santillana.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Informar por escrito",
+      "subtituloIndice": "De qué trata y qué necesitas",
+      "textoVoz": "En esta guía vas a escribir un artículo informativo claro, ordenado y bien respaldado.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "06",
+          "etiquetaUnidad": "Módulo 2 · OA 15",
+          "titulo": "Escribir artículos informativos"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Informar es ayudar a otra persona a entender un tema sin confundirla."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Reconocer idea principal.",
+            "Buscar información.",
+            "Escribir párrafos cortos."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Delimitar un tema y planificar.",
+            "Organizar introducción, desarrollo y conclusión.",
+            "Usar fuentes, vocabulario preciso y recursos gráficos."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un **artículo informativo** explica un tema de forma objetiva, con datos que se pueden comprobar."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Situación comunicativa",
+            "Pregunta"
+          ],
+          "filas": [
+            [
+              "Tema",
+              "¿Sobre qué escribo?"
+            ],
+            [
+              "Propósito",
+              "¿Qué quiero que entiendan?"
+            ],
+            [
+              "Lector",
+              "¿Quién lo leerá y qué sabe?"
+            ],
+            [
+              "Registro",
+              "¿Qué lenguaje conviene? Formal y claro"
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "El artículo **explica**; no intenta convencer ni contar una aventura."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Tema",
+      "subtituloIndice": "Elegir y delimitar",
+      "textoVoz": "Un tema muy amplio produce un texto desordenado.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "De lo amplio a lo preciso"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 6.1 · Delimitar",
+            "pie": "Cada paso acota más.",
+            "pasos": [
+              {
+                "etiqueta": "Amplio",
+                "expresion": "los animales",
+                "detalle": "demasiado"
+              },
+              {
+                "etiqueta": "Medio",
+                "expresion": "las aves",
+                "detalle": "aún grande"
+              },
+              {
+                "etiqueta": "Preciso",
+                "expresion": "cómo anidan las golondrinas",
+                "detalle": "ideal"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Preguntas guía"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Escribe tres preguntas que tu artículo responderá. Cada una puede convertirse en un **subtema**."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Subtemas",
+          "enunciado": "Tema: el reciclaje de papel en la escuela.",
+          "pasos": [
+            "¿Por qué reciclar papel?",
+            "¿Qué papel se puede reciclar?",
+            "¿Cómo organizar la recolección?"
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Empezar a redactar sin delimitar: aparecen ideas sueltas."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Investigar",
+      "subtituloIndice": "Buscar y registrar fuentes",
+      "textoVoz": "Informar bien exige datos de fuentes confiables.",
+      "bloques": [
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Señal",
+            "Revisa"
+          ],
+          "filas": [
+            [
+              "Autor o institución",
+              "¿se identifica?"
+            ],
+            [
+              "Fecha",
+              "¿es reciente?"
+            ],
+            [
+              "Coincidencia",
+              "¿otra fuente confirma?"
+            ],
+            [
+              "Propósito",
+              "¿informa o vende?"
+            ]
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Tomar notas"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Anota la idea con **tus palabras**.",
+            "Si copias una frase exacta, ponla entre comillas.",
+            "Registra autor, título, año y sitio o libro."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Ficha de fuente",
+          "enunciado": "Ficha: autor o institución, título, año, dirección o editorial.",
+          "pasos": [
+            "Idea con tus palabras.",
+            "Página o sección donde estaba."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué no basta copiar y pegar?",
+          "respuesta": "Porque no demuestra que entendiste y presenta como propio lo que escribió otra persona."
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Estructura",
+      "subtituloIndice": "Introducción, desarrollo y conclusión",
+      "textoVoz": "Cada parte tiene una tarea.",
+      "bloques": [
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Parte",
+            "Función"
+          ],
+          "filas": [
+            [
+              "Título",
+              "anuncia el tema"
+            ],
+            [
+              "Introducción",
+              "presenta el tema y el propósito"
+            ],
+            [
+              "Desarrollo",
+              "explica subtemas, un párrafo por cada uno"
+            ],
+            [
+              "Conclusión",
+              "resume y cierra"
+            ]
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 6.2 · Esquema del artículo",
+            "pie": "Planifica antes de redactar.",
+            "nodos": [
+              {
+                "titulo": "Introducción",
+                "detalle": "tema y propósito"
+              },
+              {
+                "titulo": "Subtema 1",
+                "detalle": "idea y ejemplo"
+              },
+              {
+                "titulo": "Subtema 2",
+                "detalle": "idea y dato"
+              },
+              {
+                "titulo": "Conclusión",
+                "detalle": "síntesis"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Párrafo",
+          "parrafos": [
+            "Un párrafo = una **idea principal** más detalles que la explican."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Introducción",
+      "subtituloIndice": "Abrir con claridad",
+      "textoVoz": "La introducción le dice al lector qué va a aprender.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Formas de empezar"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Inicio",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              "Pregunta",
+              "¿Dónde terminan las hojas que botamos?"
+            ],
+            [
+              "Dato",
+              "Cada recreo se acumulan hojas usadas en las salas."
+            ],
+            [
+              "Definición",
+              "Reciclar es transformar un residuo en material útil."
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Introducción completa",
+          "enunciado": "Tema: reciclaje de papel.",
+          "pasos": [
+            "Se abre con una pregunta y se anuncia el propósito.",
+            "«¿Dónde terminan las hojas que botamos? Muchas pueden volver a usarse. En este artículo se explica qué papel reciclar y cómo organizar la recolección en el curso»."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Empezar con «Yo voy a hablar de...» o con opiniones. Ve directo al tema."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Desarrollo",
+      "subtituloIndice": "Párrafos con idea y apoyo",
+      "textoVoz": "Cada párrafo comienza con su idea y la explica.",
+      "bloques": [
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 6.3 · Un párrafo",
+            "pie": "De la idea al ejemplo.",
+            "pasos": [
+              {
+                "etiqueta": "Idea",
+                "expresion": "oración principal",
+                "detalle": "qué"
+              },
+              {
+                "etiqueta": "Explicación",
+                "expresion": "cómo o por qué",
+                "detalle": "detalle"
+              },
+              {
+                "etiqueta": "Ejemplo",
+                "expresion": "caso concreto",
+                "detalle": "apoyo"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Párrafo modelo",
+          "parrafos": [
+            "**Qué papel sirve.** No todo el papel se recicla igual. Las hojas de cuaderno y los diarios secos son fáciles de recuperar. En cambio, las servilletas sucias contaminan el resto, por eso deben ir a otro basurero."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Conectores",
+            "Uso"
+          ],
+          "filas": [
+            [
+              "además, asimismo",
+              "agregar"
+            ],
+            [
+              "por ejemplo",
+              "ilustrar"
+            ],
+            [
+              "en cambio, sin embargo",
+              "contrastar"
+            ],
+            [
+              "por lo tanto, por eso",
+              "concluir"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Detectar lo que sobra",
+          "enunciado": "En el párrafo del papel alguien agrega «ayer jugamos fútbol».",
+          "pasos": [
+            "No se relaciona con el subtema.",
+            "Hay que **eliminarlo**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Lenguaje y recursos",
+      "subtituloIndice": "Precisión y apoyo visual",
+      "textoVoz": "Un artículo usa palabras exactas y evita juicios personales.",
+      "bloques": [
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Impreciso",
+            "Preciso"
+          ],
+          "filas": [
+            [
+              "la cosa del agua",
+              "el ciclo del agua"
+            ],
+            [
+              "harto",
+              "gran cantidad"
+            ],
+            [
+              "los bichos",
+              "los insectos"
+            ]
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Objetividad"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Prefiere «se recomienda separar» a «yo creo que hay que separar». Si usas términos difíciles, **defínelos**."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Recursos gráficos"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Una imagen, tabla, esquema o gráfico ayuda si **aclara** algo del texto. Ponle título o pie y menciónalo."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Elegir un recurso",
+          "enunciado": "Quieres mostrar los pasos de la recolección.",
+          "pasos": [
+            "Un **esquema de flujo** muestra el orden.",
+            "Una foto sola no explica la secuencia."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Concluir y revisar",
+      "subtituloIndice": "Cerrar y mejorar",
+      "textoVoz": "La conclusión recoge lo principal sin agregar temas nuevos.",
+      "bloques": [
+        {
+          "tipo": "recuadro",
+          "titulo": "Conclusión modelo",
+          "parrafos": [
+            "En resumen, reciclar papel en el curso es posible si se separa el material limpio y se acuerdan turnos de recolección."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Revisa",
+            "Pregunta"
+          ],
+          "filas": [
+            [
+              "Tema",
+              "¿está delimitado?"
+            ],
+            [
+              "Orden",
+              "¿introducción, desarrollo y conclusión?"
+            ],
+            [
+              "Párrafos",
+              "¿una idea por párrafo?"
+            ],
+            [
+              "Datos",
+              "¿vienen de fuentes confiables?"
+            ],
+            [
+              "Lenguaje",
+              "¿preciso y objetivo?"
+            ],
+            [
+              "Ortografía",
+              "¿tildes y puntuación?"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Mejorar",
+          "enunciado": "«el reciclaje es super bueno y la gente deberia hacerlo».",
+          "pasos": [
+            "Quita la exageración y la opinión.",
+            "«El reciclaje permite aprovechar nuevamente muchos materiales»."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Practica",
+      "subtituloIndice": "Ejercicios nuevos",
+      "textoVoz": "Resuelve en tu cuaderno.",
+      "bloques": [
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Delimita el tema «el mar» en uno preciso.",
+            "Escribe dos subtemas para ese tema.",
+            "¿Qué parte del artículo presenta el tema?",
+            "Corrige con lenguaje preciso: «Las plantas hacen su cosa con la luz».",
+            "Completa: «Los gatos ven bien con poca luz; ___, no ven en oscuridad total».",
+            "¿Qué datos anotarías de una fuente?"
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "7. Para terminar",
+          "parrafos": [
+            "Escribe un artículo de tres a cuatro párrafos sobre un tema que te interese, con título, introducción, desarrollo, conclusión y dos fuentes."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 10,
+      "tituloCorto": "Respuestas",
+      "subtituloIndice": "Comprueba y sintetiza",
+      "textoVoz": "Compara tus respuestas.",
+      "bloques": [
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Variable. Ejemplo: cómo se alimentan las ballenas.",
+            "Variable. Ejemplo: qué comen; cómo filtran el alimento.",
+            "La **introducción**.",
+            "Ejemplo: «Las plantas **producen su alimento mediante la fotosíntesis**, con ayuda de la luz».",
+            "**sin embargo** o **no obstante**.",
+            "Autor o institución, título, año y sitio o editorial."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "7. Para terminar",
+          "parrafos": [
+            "Variable: revísalo con la tabla de la página anterior."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Para recordar",
+          "parrafos": [
+            "Delimita, investiga, esquematiza, redacta un párrafo por idea, cita fuentes y revisa."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia para el OA 15. Referencias de alcance: Mineduc, texto del estudiante Lenguaje y Comunicación 6.º Básico; Santillana, Casa del Saber Lenguaje y Comunicación 6.º."
+        }
+      ]
+    }
+  ]
+}
