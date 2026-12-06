@@ -8,152 +8,420 @@
   "paginas": [
     {
       "numero": 1,
-      "tituloCorto": "Impacto humano en las reservas de agua",
-      "subtituloIndice": "Efectos negativos y acciones positivas de protección",
-      "textoVoz": "Capítulo dos de Ciencias Naturales. Actividad humana y cuidado del agua. Como el agua dulce accesible es escasa, las decisiones que tomamos como sociedad impactan directamente en ríos, lagos, glaciares y océanos. En este capítulo analizarás las principales fuentes de contaminación y sobreexplotación, junto con medidas concretas para proteger el recurso hídrico.",
+      "tituloCorto": "Cuidar lo que bebemos",
+      "subtituloIndice": "Cómo la actividad humana afecta el agua",
+      "textoVoz": "En esta guía vas a explicar cómo las personas dañan o protegen las reservas de agua y qué acciones ayudan a cuidarlas.",
       "bloques": [
         {
           "tipo": "apertura",
-          "numeroCapitulo": "02",
-          "etiquetaUnidad": "Unidad 1 · El agua en el planeta · OA 14",
+          "numeroCapitulo": "2",
+          "etiquetaUnidad": "Unidad 1 · Agua y Tierra · OA 14",
           "titulo": "Actividad humana y cuidado del agua"
         },
         {
           "tipo": "bajada",
-          "texto": "Las actividades industriales, agrícolas y domésticas pueden dañar los ecosistemas acuáticos si no se gestionan responsablemente, pero también existen tecnologías y hábitos cotidianos que permiten conservar y recuperar el agua."
+          "texto": "El agua que usamos hoy no solo sale de la llave: viene de ríos, lagos y acuíferos que pueden enfermarse o recuperarse según lo que hagamos."
         },
         {
           "tipo": "puente_doble",
-          "izquierdaTitulo": "Lo que ya traes contigo",
+          "izquierdaTitulo": "Lo que ya sabes",
           "izquierdaItems": [
-            "Saber que solo el 3 % del agua de la Tierra es dulce (OA 12).",
-            "Reconocer que seres vivos y comunidades dependen del agua limpia.",
-            "Identificar acciones cotidianas de ahorro en el hogar."
+            "Que el agua dulce es escasa.",
+            "Que existen ríos, lagos y aguas subterráneas.",
+            "Que la basura daña el ambiente."
           ],
-          "derechaTitulo": "Lo que dominarás en este capítulo",
+          "derechaTitulo": "Lo que vas a lograr",
           "derechaItems": [
-            "Explicar efectos negativos de la contaminación y la sobreexplotación hídrica.",
-            "Distinguir acciones positivas de conservación y tratamiento de aguas.",
-            "Proponer medidas fundamentadas para cuidar el agua en tu entorno."
+            "Reconocer fuentes de contaminación del agua.",
+            "Explicar efectos sobre seres vivos y personas.",
+            "Proponer acciones de cuidado y uso responsable."
           ]
         },
         {
-          "tipo": "subtitulo",
-          "texto": "2.1 Principales amenazas a los cuerpos de agua"
-        },
-        {
           "tipo": "parrafo",
-          "texto": "Cuando se vierten **desechos industriales**, **aguas servidas sin tratar** o **plásticos** en ríos y mares, se altera la calidad del agua y se pone en peligro a peces, aves y plantas acuáticas. A esto se suma la **sobreexplotación** de ríos y napas subterráneas para riego o minería, y el aumento de la temperatura global que acelera el retroceso de los glaciares."
+          "texto": "Se habla de **contaminación del agua** cuando una sustancia ajena altera sus propiedades y baja su calidad, de modo que personas, plantas o animales no pueden usarla sin riesgo."
         },
         {
           "tipo": "figura",
           "figura": {
             "tipo": "esquema_conceptos",
-            "rotulo": "Figura 2.1 · Tres impactos críticos sobre el agua y cómo contrarrestarlos",
-            "pie": "Cuidar el agua exige combinar políticas públicas (plantas de tratamiento) con hábitos diarios responsables.",
+            "rotulo": "Figura 2.1 · Ciclo de causa y efecto",
+            "pie": "La actividad humana puede dañar o proteger.",
             "nodos": [
               {
-                "titulo": "Contaminación",
-                "detalle": "Plásticos, aceites y químicos dañan la fauna marina y contaminan el agua potable.",
-                "destacado": true
+                "titulo": "Actividad humana",
+                "detalle": "Hogares, industrias, campo, minería"
               },
               {
-                "titulo": "Sobreconsumo",
-                "detalle": "Extraer más agua de la que el ciclo natural repone seca humedales y napas."
+                "titulo": "Efecto en el agua",
+                "detalle": "Cambia su calidad o su cantidad"
               },
               {
-                "titulo": "Protección activa",
-                "detalle": "Plantas de tratamiento, riego tecnificado y ahorro doméstico reducen la huella hídrica.",
-                "destacado": true
+                "titulo": "Consecuencia",
+                "detalle": "Afecta a los seres vivos y a las personas"
+              },
+              {
+                "titulo": "Respuesta",
+                "detalle": "Cuidado, tratamiento y uso responsable"
               }
             ]
           }
         },
         {
           "tipo": "recuadro",
-          "titulo": "Idea clave del capítulo",
+          "titulo": "Idea central",
           "parrafos": [
-            "Nunca botes **aceite de cocina** por el lavaplatos: un solo litro de aceite usado puede contaminar hasta **1000 litros de agua**, formando una película que impide el paso del oxígeno."
+            "Lo que hacemos en tierra termina en el agua. Cuidarla exige **prevenir la contaminación** y **usarla con medida**."
           ]
         }
       ]
     },
     {
       "numero": 2,
-      "tituloCorto": "Acciones positivas y uso responsable",
-      "subtituloIndice": "Soluciones desde la ciencia y la vida cotidiana",
-      "textoVoz": "La actividad humana también puede tener efectos positivos sobre el agua cuando aplicamos ciencia y responsabilidad: plantas de tratamiento de aguas servidas, áreas marinas protegidas, riego por goteo y hábitos de ahorro diario en casa y en la escuela.",
+      "tituloCorto": "Contaminación doméstica",
+      "subtituloIndice": "Lo que sale de nuestras casas",
+      "textoVoz": "Cada hogar genera aguas con residuos que, si no se tratan, dañan los ríos y mares.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "2.2 Contraste entre prácticas dañinas y soluciones"
+          "texto": "Aguas servidas y residuos"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En el hogar usamos agua para lavar, cocinar y ducharnos. Esas **aguas servidas** arrastran jabones, detergentes, grasas y restos de comida. Si llegan a un río sin tratamiento, bajan el oxígeno disponible y enferman a los organismos."
         },
         {
           "tipo": "tabla",
-          "columnas": ["Ámbito", "Efecto negativo", "Medida positiva de cuidado"],
+          "columnas": [
+            "Acción en casa",
+            "Qué llega al agua"
+          ],
           "filas": [
-            ["Hogar", "Duchas largas y llaves goteando", "Duchas de 5 minutos y reparar filtraciones"],
-            ["Agricultura", "Riego por inundación con alta pérdida", "Riego tecnificado por goteo"],
-            ["Ciudades", "Aguas servidas descargadas al río", "Plantas de tratamiento y reutilización"],
-            ["Costas y mar", "Desechos plásticos en playas", "Áreas marinas protegidas y reciclaje"]
+            [
+              "Lavar platos y ropa",
+              "Detergentes"
+            ],
+            [
+              "Botar aceite usado por el lavaplatos",
+              "Grasa que se acumula y contamina"
+            ],
+            [
+              "Tirar basura en la calle",
+              "Plásticos arrastrados por lluvias"
+            ]
           ]
         },
         {
-          "tipo": "pausa_reflexiva",
-          "pregunta": "¿Por qué el riego por goteo es una acción positiva para el cuidado del agua?",
-          "respuesta": "Porque entrega el agua directamente en la raíz de cada planta en la cantidad justa, evitando que se desperdicie por evaporación o escurrimiento."
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Aceite usado",
+          "enunciado": "Después de freír, una familia vierte medio litro de aceite al desagüe. ¿Qué daño puede producir?",
+          "pasos": [
+            "El aceite no se mezcla con el agua y forma una capa.",
+            "Esa capa limita el paso del oxígeno.",
+            "Hay que juntarlo en una botella y llevarlo a un punto de reciclaje."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Creer que lo que se va por el desagüe desaparece. **Llega** a una planta de tratamiento o al ambiente."
+          ]
         }
       ]
     },
     {
       "numero": 3,
-      "tituloCorto": "Casos resueltos paso a paso",
-      "subtituloIndice": "Evaluación de situaciones ambientales reales",
-      "textoVoz": "Veamos cómo analizar un problema ambiental y proponer soluciones concretas, tal como se evalúa en el Examen Libre de Ciencias Naturales.",
+      "tituloCorto": "Industria, campo y minería",
+      "subtituloIndice": "Otras fuentes de contaminación",
+      "textoVoz": "Las actividades productivas también pueden contaminar si no hay controles.",
       "bloques": [
         {
-          "tipo": "ejemplo",
-          "kicker": "Ejemplo 1 · Efecto de los plásticos en el océano",
-          "enunciado": "En una playa del litoral central se acumulan bolsas plásticas y tapas de botella arrastradas por el viento hacia el mar. ¿Qué efecto negativo produce esto en los seres vivos marinos?",
-          "pasos": [
-            "Identificamos el contaminante: residuos plásticos no biodegradables.",
-            "Explicamos el daño biológico: tortugas, aves y peces confunden los plásticos con alimento o quedan enredados en ellos, lo que puede provocarles asfixia o muerte.",
-            "Proponemos una medida: retirar los residuos, reducir plásticos de un solo uso y disponer contenedores cerrados."
+          "tipo": "subtitulo",
+          "texto": "Tres grupos de actividades"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Origen",
+            "Contaminantes frecuentes",
+            "Efecto"
+          ],
+          "filas": [
+            [
+              "Industrial",
+              "Aceites, metales pesados, calor",
+              "Intoxica y cambia la temperatura del agua"
+            ],
+            [
+              "Agrícola y ganadera",
+              "Abonos, pesticidas, excrementos",
+              "Arrastrados por lluvia hacia ríos y napas"
+            ],
+            [
+              "Minera",
+              "Metales y residuos de roca",
+              "Altera lagos, ríos y glaciares"
+            ]
           ]
         },
         {
           "tipo": "ejemplo",
-          "kicker": "Ejemplo 2 · Estilo Examen Libre MINEDUC",
-          "enunciado": "Una municipalidad construye una planta de tratamiento de aguas servidas y usa el agua depurada para regar los parques públicos. ¿Esta actividad humana tiene un efecto positivo o negativo? Fundamenta.",
+          "kicker": "Ejemplo 2 · Calor en un río",
+          "enunciado": "Una fábrica devuelve a un río agua tibia que usó para enfriar máquinas. ¿Por qué eso afecta a los peces?",
           "pasos": [
-            "Clasificamos el efecto: es un **efecto positivo**.",
-            "Fundamentamos con dos razones: primero, evita que aguas contaminadas lleguen a ríos o al mar; segundo, reduce el uso de agua potable en el riego de áreas verdes."
+            "El agua más caliente retiene menos oxígeno.",
+            "Los peces necesitan oxígeno y una temperatura estable.",
+            "Pueden **morir o alejarse**."
           ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué un abono usado en el campo puede dañar un río lejano?",
+          "respuesta": "Porque la lluvia y el riego lo arrastran por el suelo hasta los cauces."
         }
       ]
     },
     {
       "numero": 4,
-      "tituloCorto": "Síntesis del capítulo",
-      "subtituloIndice": "Compromisos clave para proteger la hidrósfera",
-      "textoVoz": "Para cerrar este capítulo, repasa los cuatro principios esenciales sobre la relación entre actividad humana y cuidado del agua.",
+      "tituloCorto": "Efectos en los seres vivos",
+      "subtituloIndice": "Del agua dañada a la salud y los ecosistemas",
+      "textoVoz": "Un cuerpo de agua contaminado altera toda la vida que depende de él.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "2.3 Lo esencial para recordar"
+          "texto": "Efectos en el ecosistema"
         },
         {
           "tipo": "lista_numerada",
           "items": [
-            "La contaminación química, los plásticos y la sobreexplotación amenazan tanto el agua dulce como los océanos.",
-            "Existen acciones humanas positivas como el tratamiento de aguas, el riego por goteo y la creación de reservas marinas.",
-            "Cada litro ahorrado en el hogar ayuda a preservar las reservas disponibles en períodos de sequía.",
-            "Proteger humedales y glaciares es clave para asegurar el agua de las futuras generaciones."
+            "**Eutrofización:** exceso de nutrientes que hace crecer algas en exceso; al morir, se consumen el oxígeno y mueren peces.",
+            "**Plásticos:** animales los confunden con alimento o quedan atrapados.",
+            "**Sustancias tóxicas:** se acumulan en los organismos y pasan a quienes se alimentan de ellos.",
+            "**Agua caliente:** reduce el oxígeno disponible."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Efectos en las personas"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Beber o cocinar con agua contaminada puede causar enfermedades digestivas y problemas de salud a largo plazo. Además, se encarece el agua potable, porque requiere más tratamiento."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Predecir un efecto",
+          "enunciado": "Un lago recibe mucho abono. Predice qué ocurrirá con las algas y el oxígeno.",
+          "pasos": [
+            "Los nutrientes hacen crecer más algas.",
+            "Al morir, las algas se descomponen y consumen oxígeno.",
+            "Faltará oxígeno y los **peces disminuirán**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Acciones de cuidado",
+      "subtituloIndice": "Qué puede hacer cada persona",
+      "textoVoz": "Cuidar el agua incluye evitar el daño y usarla con responsabilidad.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Prevenir la contaminación"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Botar la basura en basureros y no en cauces o playas.",
+            "Usar detergentes biodegradables en poca cantidad.",
+            "Llevar el aceite usado a un punto limpio.",
+            "Participar en limpiezas de ríos y playas."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Usar el agua con medida"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Hábito",
+            "Ahorro aproximado"
+          ],
+          "filas": [
+            [
+              "Cerrar la llave al lavarse los dientes",
+              "Varios litros por vez"
+            ],
+            [
+              "Ducha más corta",
+              "Hasta 10 litros por minuto menos"
+            ],
+            [
+              "Reparar goteos",
+              "Cientos de litros al mes"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Calcular ahorro",
+          "enunciado": "Una ducha gasta 10 litros por minuto. Si se reduce de 10 a 6 minutos, ¿cuántos litros se ahorran?",
+          "pasos": [
+            "Antes: 10 x 10 = 100 litros.",
+            "Ahora: 10 x 6 = 60 litros.",
+            "Ahorro: 100 - 60 = **40 litros**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Pensar que una acción pequeña no sirve. Muchas personas repitiéndola sí cambian el total."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Protección de reservas",
+      "subtituloIndice": "Cuidado a escala de país",
+      "textoVoz": "Las reservas también se protegen con normas y espacios resguardados.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Áreas protegidas y tratamiento"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Chile resguarda lagos, ríos y glaciares en **parques nacionales y reservas**, donde se limitan las actividades que pueden dañarlos. Además, las **plantas de tratamiento** limpian las aguas servidas antes de devolverlas al ambiente."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 2.2 · Recorrido del agua servida",
+            "pie": "Las plantas la limpian antes de devolverla.",
+            "pasos": [
+              {
+                "etiqueta": "Hogares",
+                "expresion": "aguas servidas",
+                "detalle": "salen por alcantarillas"
+              },
+              {
+                "etiqueta": "Planta",
+                "expresion": "tratamiento",
+                "detalle": "quita residuos"
+              },
+              {
+                "etiqueta": "Cauce",
+                "expresion": "agua más limpia",
+                "detalle": "vuelve al río o mar"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Evaluar una medida",
+          "enunciado": "Un parque prohíbe pesticidas cerca de un lago. ¿Qué cuida?",
+          "pasos": [
+            "Evita que los pesticidas lleguen al agua.",
+            "Protege a plantas, peces y aves que viven allí.",
+            "Es una medida de **prevención**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Analizar un caso",
+      "subtituloIndice": "Aplica lo aprendido",
+      "textoVoz": "Un caso real ayuda a conectar causas, efectos y soluciones.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Caso: el río del pueblo"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En un pueblo, un río recibe aguas servidas sin tratar y restos de una fábrica de conservas. Los pescadores notan menos peces y muchos niños sufren dolores de estómago."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Resolver el caso",
+          "enunciado": "Identifica causas, efectos y dos medidas.",
+          "pasos": [
+            "Causas: aguas servidas sin tratar y residuos de la fábrica.",
+            "Efectos: menos peces y enfermedades.",
+            "Medidas: instalar una planta de tratamiento y exigir a la fábrica limpiar sus residuos antes de verterlos."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Método",
+          "parrafos": [
+            "Para analizar un caso, ordena: **causa, efecto y medida**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Ejercicios",
+      "subtituloIndice": "Practica con casos nuevos",
+      "textoVoz": "Resuelve estas preguntas y luego revisa las respuestas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejercicios"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Nombra tres fuentes de contaminación del agua y un ejemplo de cada una.",
+            "Explica cómo el plástico daña a las tortugas marinas.",
+            "Si una llave que gotea pierde 2 litros por hora, ¿cuántos litros pierde en un día?",
+            "Propón dos medidas que puedas tomar en tu casa.",
+            "¿Por qué se dice que una planta de tratamiento protege la salud?",
+            "Un río con abono en exceso se llena de algas. ¿Cómo se llama el fenómeno?"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Respuestas y síntesis",
+      "subtituloIndice": "Compara y repasa",
+      "textoVoz": "Revisa tus respuestas y repasa la idea central.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Doméstica (detergentes), industrial (metales o calor) y agrícola (pesticidas).",
+            "Las tortugas lo confunden con alimento o quedan atrapadas.",
+            "2 x 24 = 48 litros.",
+            "Por ejemplo, cerrar la llave al lavarse los dientes y llevar el aceite usado a un punto limpio.",
+            "Porque quita residuos y gérmenes antes de devolver el agua.",
+            "Eutrofización."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Para recordar",
+          "parrafos": [
+            "La contaminación nace en hogares, industrias, campo y minería. Daña a los **seres vivos** y a las **personas**. Se previene **cuidando y usando con medida** el agua."
           ]
         },
         {
           "tipo": "fuente",
-          "texto": "Fuente curricular: Ministerio de Educación de Chile (2026). Ciencias Naturales 5.º Básico, Guía Digital del Docente Tomo 1, Unidad 1: El agua en el planeta. Objetivo de Aprendizaje OA 14."
+          "texto": "Elaboración propia para el OA 14. Referencias de alcance: Mineduc, Ciencias Naturales 5.º Básico, Guía Digital del Docente, Unidad 1; Santillana, Casa del Saber Ciencias Naturales 5.º, Tomo 2, módulo 1."
         }
       ]
     }
