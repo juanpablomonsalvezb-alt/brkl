@@ -1,0 +1,672 @@
+{
+  "id": "ing-5b-oa7",
+  "oaId": "ing-5b-oa7",
+  "curso": "5.º Básico",
+  "asignatura": "Inglés",
+  "capituloEtiqueta": "Chapter 7 · What's the Weather Like?",
+  "fuenteMineduc": "Currículum Mineduc, Inglés 5.º Básico, OA 7. Referencia: Guía Digital del Docente Inglés 5.º Básico, Mineduc.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "The weather",
+      "subtituloIndice": "De qué trata y qué necesitas",
+      "textoVoz": "En esta guía vas a describir el clima en inglés, nombrar las estaciones y elegir qué ropa usar.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "07",
+          "etiquetaUnidad": "Unit 4 · What's the Weather Like? · OA 7",
+          "titulo": "What's the Weather Like?"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Antes de salir miras el cielo y decides si llevas abrigo. En inglés vas a poder contar esa decisión."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Usar *there is* y *there are*.",
+            "Dar consejos con *should*.",
+            "Nombrar lugares de tu ciudad."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Preguntar y describir el tiempo.",
+            "Nombrar estaciones y meses.",
+            "Decir qué ropa se usa en cada clima."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "The key question"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Para preguntar por el tiempo se dice **What's the weather like?** La respuesta empieza con **It's**: *It's sunny.*"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Question",
+            "Possible answer"
+          ],
+          "filas": [
+            [
+              "What's the weather like today?",
+              "It's cloudy."
+            ],
+            [
+              "How is the weather in Arica?",
+              "It's usually dry."
+            ],
+            [
+              "Is it cold outside?",
+              "Yes, it is."
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "El clima se describe con el sujeto **it**, aunque en español no usemos ninguno."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Weather words",
+      "subtituloIndice": "Describir el cielo",
+      "textoVoz": "Estas palabras describen cómo está el día.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Weather adjectives"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Word",
+            "Significado",
+            "Viene de"
+          ],
+          "filas": [
+            [
+              "sunny",
+              "soleado",
+              "sun"
+            ],
+            [
+              "cloudy",
+              "nublado",
+              "cloud"
+            ],
+            [
+              "rainy",
+              "lluvioso",
+              "rain"
+            ],
+            [
+              "windy",
+              "ventoso",
+              "wind"
+            ],
+            [
+              "snowy",
+              "nevado",
+              "snow"
+            ],
+            [
+              "foggy",
+              "con neblina",
+              "fog"
+            ]
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Temperature"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 7.1 · Del calor al frío",
+            "pie": "Cuatro palabras de temperatura.",
+            "nodos": [
+              {
+                "titulo": "hot",
+                "detalle": "mucho calor"
+              },
+              {
+                "titulo": "warm",
+                "detalle": "templado, agradable"
+              },
+              {
+                "titulo": "cool",
+                "detalle": "fresco"
+              },
+              {
+                "titulo": "cold",
+                "detalle": "frío"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Example 1 · De sustantivo a adjetivo",
+          "enunciado": "¿Cuál es el adjetivo de *wind*?",
+          "pasos": [
+            "Se agrega la letra y.",
+            "**windy**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Example 2 · Consonante doble",
+          "enunciado": "¿Cómo se forma el adjetivo de *sun* y de *fog*?",
+          "pasos": [
+            "Se duplica la consonante final.",
+            "**sunny**, **foggy**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Escribir *It's rain*. Para describir se usa el adjetivo: **It's rainy**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Raining now",
+      "subtituloIndice": "Lo que pasa en este momento",
+      "textoVoz": "Cuando llueve o nieva en este instante, usamos is más el verbo con ing.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "It's raining"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Para una acción que ocurre **ahora** se usa **is + verbo -ing**."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Usual weather",
+            "Right now"
+          ],
+          "filas": [
+            [
+              "It rains a lot in Valdivia.",
+              "It's raining now."
+            ],
+            [
+              "It snows in the mountains.",
+              "It's snowing now."
+            ],
+            [
+              "The wind blows in spring.",
+              "The wind is blowing now."
+            ]
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 7.2 · Elegir la forma",
+            "pie": "Mira la pista de tiempo.",
+            "pasos": [
+              {
+                "etiqueta": "Pista",
+                "expresion": "now / today",
+                "detalle": "ocurre ahora"
+              },
+              {
+                "etiqueta": "Forma",
+                "expresion": "is + -ing",
+                "detalle": "en curso"
+              },
+              {
+                "etiqueta": "Pista",
+                "expresion": "usually",
+                "detalle": "es costumbre"
+              },
+              {
+                "etiqueta": "Forma",
+                "expresion": "verbo + s",
+                "detalle": "con it"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Example 3 · Elegir",
+          "enunciado": "Completa: *Look! It ___ (snow).*",
+          "pasos": [
+            "*Look!* indica el momento presente.",
+            "**is snowing**."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Qué diferencia hay entre *It's rainy* y *It's raining*?",
+          "respuesta": "*Rainy* describe cómo es el día; *raining* dice que la lluvia está cayendo en este momento."
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Seasons",
+      "subtituloIndice": "Estaciones y meses",
+      "textoVoz": "Chile está en el hemisferio sur, así que el verano coincide con enero.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Four seasons in Chile"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Season",
+            "Months",
+            "Weather"
+          ],
+          "filas": [
+            [
+              "summer (verano)",
+              "December to March",
+              "hot and sunny"
+            ],
+            [
+              "autumn / fall (otoño)",
+              "March to June",
+              "cool and windy"
+            ],
+            [
+              "winter (invierno)",
+              "June to September",
+              "cold and rainy"
+            ],
+            [
+              "spring (primavera)",
+              "September to December",
+              "warm"
+            ]
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Months"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "January, February, March, April, May, June, July, August, September, October, November, December. En inglés se escriben **siempre con mayúscula**."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Prepositions"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Con meses y estaciones se usa **in**: *in July*, *in winter*. Con días se usa **on**: *on Monday*."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Example 4 · North and south",
+          "enunciado": "En Londres, ¿qué estación hay en enero?",
+          "pasos": [
+            "Londres está en el hemisferio norte.",
+            "Sus estaciones van al revés que en Chile.",
+            "**Winter.**"
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Decir *in the Monday*. Lo correcto es **on Monday**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Clothes",
+      "subtituloIndice": "La ropa para cada día",
+      "textoVoz": "La ropa depende del clima.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Clothing words"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Cold or rain",
+            "Heat or sun"
+          ],
+          "filas": [
+            [
+              "coat (abrigo)",
+              "T-shirt (polera)"
+            ],
+            [
+              "sweater (chaleco)",
+              "shorts (pantalón corto)"
+            ],
+            [
+              "scarf (bufanda)",
+              "sandals (sandalias)"
+            ],
+            [
+              "gloves (guantes)",
+              "cap (jockey)"
+            ],
+            [
+              "boots (botas)",
+              "sunglasses (lentes de sol)"
+            ],
+            [
+              "raincoat (impermeable)",
+              "dress (vestido)"
+            ]
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Wear and put on"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "**Wear** significa llevar puesto. **Put on** es ponerse la prenda. Con *he* y *she*: *wears*, *puts on*."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Algunas prendas son siempre plurales: *shorts*, *jeans*, *trousers*. Se pueden contar con **a pair of**: *a pair of jeans*."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Example 5 · Ahora",
+          "enunciado": "Describe: Rosa lleva puesto un chaleco en este momento.",
+          "pasos": [
+            "Ahora: *is + -ing*.",
+            "**Rosa is wearing a sweater.**"
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Example 6 · Aconsejar",
+          "enunciado": "Está lloviendo. ¿Qué dices?",
+          "pasos": [
+            "Se aconseja con *should*.",
+            "**You should wear a raincoat.**"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Around Chile",
+      "subtituloIndice": "Leer un reporte",
+      "textoVoz": "Lee un reporte inventado y compara tres ciudades.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Today's report"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "*Good morning! In Antofagasta it's sunny and warm, with a high of 22 degrees. In Santiago it's cloudy and cool: 15 degrees, so take a sweater. In Puerto Montt it's raining and windy, and the temperature is only 9 degrees. Don't forget your raincoat and boots!*"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "City",
+            "Weather",
+            "Temperature",
+            "Clothes"
+          ],
+          "filas": [
+            [
+              "Antofagasta",
+              "sunny, warm",
+              "22",
+              "T-shirt"
+            ],
+            [
+              "Santiago",
+              "cloudy, cool",
+              "15",
+              "sweater"
+            ],
+            [
+              "Puerto Montt",
+              "rainy, windy",
+              "9",
+              "raincoat, boots"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Example 7 · Comparar",
+          "enunciado": "¿Qué ciudad está más fría?",
+          "pasos": [
+            "Se comparan 22, 15 y 9.",
+            "El menor es 9.",
+            "**Puerto Montt.**"
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Estrategia",
+          "parrafos": [
+            "Al escuchar o leer un reporte, anota **ciudad, cielo y número**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "My season",
+      "subtituloIndice": "Escribir sobre tu estación favorita",
+      "textoVoz": "Escribe un párrafo corto siguiendo los pasos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Model paragraph"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "*My favourite season is autumn. In my town it's cool and sometimes windy. The leaves are yellow and brown. I usually wear jeans and a warm sweater. I like autumn because I can ride my bike and then drink hot chocolate.*"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Nombra tu estación: *My favourite season is...*",
+            "Describe el clima con dos adjetivos.",
+            "Cuenta qué ropa usas con *I usually wear...*",
+            "Agrega una actividad con *I can...*",
+            "Explica la razón con *because*."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Activity",
+            "Good weather for it"
+          ],
+          "filas": [
+            [
+              "fly a kite",
+              "windy"
+            ],
+            [
+              "go to the beach",
+              "sunny and hot"
+            ],
+            [
+              "make a snowman",
+              "snowy"
+            ],
+            [
+              "read at home",
+              "rainy"
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Revisión final",
+          "parrafos": [
+            "Mayúsculas en meses y días, **it's** con apóstrofo y verbo **-s** con *he* o *she*."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Practice",
+      "subtituloIndice": "Ejercicios",
+      "textoVoz": "Resuelve en tu cuaderno.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Exercise 1 · Write the adjective"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "cloud",
+            "sun",
+            "rain",
+            "fog"
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Exercise 2 · Complete with in or on"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "My birthday is ______ August.",
+            "We have English ______ Friday.",
+            "It's very hot ______ summer."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Exercise 3 · Choose the clothes"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "It's snowing: sandals / gloves",
+            "It's hot: shorts / scarf",
+            "It's raining: raincoat / sunglasses"
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Exercise 4 · Read and answer"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "*It is July in Temuco. It's raining and it's cold. Benjamín is wearing a coat and black boots. He can't play outside, so he is drawing in his room.*"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "What season is it in Temuco?",
+            "What is Benjamín wearing?",
+            "Why is he indoors?"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Answers",
+      "subtituloIndice": "Respuestas y síntesis",
+      "textoVoz": "Revisa tus respuestas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Answer key"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Exercise",
+            "Answers"
+          ],
+          "filas": [
+            [
+              "1",
+              "cloudy, sunny, rainy, foggy"
+            ],
+            [
+              "2",
+              "in; on; in"
+            ],
+            [
+              "3",
+              "gloves; shorts; raincoat"
+            ],
+            [
+              "4",
+              "Winter. / A coat and black boots. / Because it's raining and cold."
+            ]
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 7.3 · Síntesis",
+            "pie": "Lo esencial de la guía.",
+            "nodos": [
+              {
+                "titulo": "Ask",
+                "detalle": "What's the weather like?"
+              },
+              {
+                "titulo": "Describe",
+                "detalle": "It's + adjective"
+              },
+              {
+                "titulo": "Now",
+                "detalle": "is + -ing"
+              },
+              {
+                "titulo": "Dress",
+                "detalle": "wear / should wear"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Antes de terminar",
+          "parrafos": [
+            "Si confundiste *in* y *on*, recuerda: **días con on**, meses y estaciones con in."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia para el OA 7. Referencia de nivel: Guía Digital del Docente Inglés 5.º Básico, Mineduc. Textos, diálogos y ejercicios originales."
+        }
+      ]
+    }
+  ]
+}

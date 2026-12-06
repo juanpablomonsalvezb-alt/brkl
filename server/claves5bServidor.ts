@@ -112,6 +112,12 @@ const CLAVES_DETALLADAS: Record<string, ClaveEjercicioServidor> = {
   "ing-5b-oa14-c1": { correcta: "c", explicacion: "Para contar agua se usa un envase." },
   "ing-5b-oa14-c2": { correcta: "a", explicacion: "Eggs es plural: aren't." },
   "ing-5b-oa14-c3": { correcta: "b", explicacion: "Después de should va el verbo en forma base." },
+  "ing-5b-oa7-d1": { correcta: "a", explicacion: "Sunny viene de sun, sol." },
+  "ing-5b-oa7-p1": { correcta: "b", explicacion: "Now pide is más verbo con ing." },
+  "ing-5b-oa7-p2": { correcta: "c", explicacion: "En el hemisferio sur julio es invierno." },
+  "ing-5b-oa7-c1": { correcta: "b", explicacion: "El impermeable protege de la lluvia." },
+  "ing-5b-oa7-c2": { correcta: "a", explicacion: "Con días se usa on." },
+  "ing-5b-oa7-c3": { correcta: "c", explicacion: "El clima se responde con It's." },
 
   // Inglés OA 1
   "ing1-d1": { correcta: "a", explicacion: "Para caminar en inglés siempre se usa la expresión fija «on foot»." },
