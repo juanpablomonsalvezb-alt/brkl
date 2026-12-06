@@ -1,0 +1,418 @@
+{
+  "id": "mat-6b-oa8",
+  "oaId": "mat-6b-oa8",
+  "curso": "6.º Básico",
+  "asignatura": "Matemática",
+  "capituloEtiqueta": "Capítulo 5 · Sumas y restas de fracciones",
+  "fuenteMineduc": "Currículum Mineduc, Matemática 6.º Básico, OA 8. Referencias: Texto del estudiante Mineduc y Casa del Saber Santillana 6.º.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Punto de partida",
+      "subtituloIndice": "De qué trata y qué necesitas",
+      "textoVoz": "En esta guía sumarás y restarás fracciones y números mixtos.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "5",
+          "etiquetaUnidad": "Números y operaciones · OA 8",
+          "titulo": "Sumar y restar fracciones y mixtos"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Juntar porciones de una receta o calcular cuánta cinta sobra exige sumar y restar fracciones."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Encontrar fracciones equivalentes.",
+            "Convertir entre mixtos e impropias."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Sumar y restar con igual y distinto denominador.",
+            "Operar con números mixtos.",
+            "Resolver problemas y revisar el resultado."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Solo se pueden sumar o restar partes **del mismo tamaño**. Por eso el denominador común es la clave."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 5.1 · El camino",
+            "pie": "Sirve para sumar y para restar.",
+            "pasos": [
+              {
+                "etiqueta": "Igualar",
+                "expresion": "mismo denominador",
+                "detalle": "amplificar"
+              },
+              {
+                "etiqueta": "Operar",
+                "expresion": "numeradores",
+                "detalle": "sumar o restar"
+              },
+              {
+                "etiqueta": "Simplificar",
+                "expresion": "resultado",
+                "detalle": "y pasar a mixto"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "El denominador **no se suma**: indica el tamaño de las partes."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Igual denominador",
+      "subtituloIndice": "Partes del mismo tamaño",
+      "textoVoz": "Con igual denominador solo operas los numeradores.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Operar numeradores"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Suma",
+          "enunciado": "Calcular 2/9 + 5/9.",
+          "pasos": [
+            "2 + 5 = 7 novenos.",
+            "**7/9**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Resta",
+          "enunciado": "Calcular 11/8 - 5/8.",
+          "pasos": [
+            "11 - 5 = 6 octavos.",
+            "6/8 = **3/4**."
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "barras_comparacion",
+            "rotulo": "Figura 5.2 · Novenos",
+            "pie": "Dos novenos y cinco novenos forman siete novenos.",
+            "totalPartes": 9,
+            "barras": [
+              {
+                "etiqueta": "Primero",
+                "pintadas": 2,
+                "color": "naranja"
+              },
+              {
+                "etiqueta": "Segundo",
+                "pintadas": 5,
+                "color": "primario"
+              },
+              {
+                "etiqueta": "Suma",
+                "pintadas": 7,
+                "color": "primario"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Escribir 2/9 + 5/9 = 7/18. Los novenos siguen siendo **novenos**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Distinto denominador",
+      "subtituloIndice": "Buscar un denominador común",
+      "textoVoz": "Si las partes tienen distinto tamaño, primero se igualan.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Mínimo común múltiplo"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un buen denominador común es el **mínimo común múltiplo** de los denominadores: el menor número que está en ambas tablas."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Suma",
+          "enunciado": "Calcular 2/3 + 1/4.",
+          "pasos": [
+            "El común es 12.",
+            "8/12 + 3/12.",
+            "**11/12**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Resta",
+          "enunciado": "Calcular 5/6 - 3/8.",
+          "pasos": [
+            "El común es 24.",
+            "20/24 - 9/24.",
+            "**11/24**."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Siempre sirve",
+          "parrafos": [
+            "Multiplicar los denominadores también da un común, aunque a veces más grande."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Sumar mixtos",
+      "subtituloIndice": "Enteros y fracciones por separado",
+      "textoVoz": "Puedes sumar enteros con enteros y fracciones con fracciones.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Dos caminos"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Por partes",
+          "enunciado": "Calcular 1 3/4 + 2 1/2.",
+          "pasos": [
+            "Enteros: 1 + 2 = 3.",
+            "Fracciones: 3/4 + 2/4 = 5/4 = 1 1/4.",
+            "Total: **4 1/4**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Como impropias",
+          "enunciado": "Calcular 3 1/2 + 2 2/3.",
+          "pasos": [
+            "7/2 + 8/3 = 21/6 + 16/6.",
+            "37/6 = **6 1/6**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Dejar 3 5/4. La fracción de un mixto debe ser **propia**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Restar mixtos",
+      "subtituloIndice": "Cuando hay que desarmar un entero",
+      "textoVoz": "Si la fracción no alcanza, transforma un entero en partes.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Reagrupar"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 7 · Reagrupando",
+          "enunciado": "Calcular 4 1/5 - 1 3/5.",
+          "pasos": [
+            "4 1/5 = 3 6/5.",
+            "Enteros: 3 - 1 = 2.",
+            "Fracciones: 6/5 - 3/5 = 3/5.",
+            "**2 3/5**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 8 · Entero menos mixto",
+          "enunciado": "Calcular 5 - 2 2/3.",
+          "pasos": [
+            "5 = 4 3/3.",
+            "4 3/3 - 2 2/3 = **2 1/3**."
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 5.3 · Desarmar un entero",
+            "pie": "El valor no cambia.",
+            "pasos": [
+              {
+                "etiqueta": "Antes",
+                "expresion": "4 1/5",
+                "detalle": "no alcanza"
+              },
+              {
+                "etiqueta": "Un entero",
+                "expresion": "5/5",
+                "detalle": "se desarma"
+              },
+              {
+                "etiqueta": "Después",
+                "expresion": "3 6/5",
+                "detalle": "mismo valor"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Problemas",
+      "subtituloIndice": "Interpretar la situación",
+      "textoVoz": "Lee la historia y decide si se junta, se quita o se compara.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Modelar con fracciones"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 9 · El resto del total",
+          "enunciado": "Una persona gasta 1/3 de su mesada en transporte y 2/5 en colación. ¿Qué fracción le queda?",
+          "pasos": [
+            "Gasto: 5/15 + 6/15 = 11/15.",
+            "Queda: 15/15 - 11/15 = **4/15**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 10 · Comparar",
+          "enunciado": "Un tramo mide 2 3/4 km y otro 1 5/8 km. ¿Cuánto más largo es el primero?",
+          "pasos": [
+            "2 6/8 - 1 5/8.",
+            "**1 1/8 km**."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Todo",
+          "parrafos": [
+            "Cuando se habla de partes de un total, el total completo es **1**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Estimar",
+      "subtituloIndice": "Anticipar el resultado",
+      "textoVoz": "Antes de calcular, estima comparando cada fracción con cero, un medio y uno.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Referencias útiles"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Fracción",
+            "Está cerca de"
+          ],
+          "filas": [
+            [
+              "1/12",
+              "0"
+            ],
+            [
+              "5/9",
+              "1/2"
+            ],
+            [
+              "7/8",
+              "1"
+            ],
+            [
+              "2 11/12",
+              "3"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 11 · Estimar una suma",
+          "enunciado": "Estimar y calcular 7/8 + 11/12.",
+          "pasos": [
+            "Ambas están cerca de 1: la suma se acerca a 2.",
+            "21/24 + 22/24 = 43/24.",
+            "**1 19/24**, cercano a 2."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Señal de alerta",
+          "parrafos": [
+            "Si dos fracciones cercanas a 1 dan un resultado menor que 1, hay un **error**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Síntesis",
+      "subtituloIndice": "Lo esencial del capítulo",
+      "textoVoz": "Repasa el denominador común y el reagrupamiento.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Para recordar"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Situación",
+            "Qué hacer"
+          ],
+          "filas": [
+            [
+              "Igual denominador",
+              "Operar numeradores"
+            ],
+            [
+              "Distinto",
+              "Buscar denominador común"
+            ],
+            [
+              "Mixtos",
+              "Por partes o como impropias"
+            ],
+            [
+              "No alcanza para restar",
+              "Desarmar un entero"
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Control",
+          "parrafos": [
+            "Estima: 2/3 + 1/4 debe ser un poco menor que 1."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia para el OA 8. Referencias de alcance: Mineduc, texto de Matemática 6.º Básico; Santillana, Casa del Saber Matemática 6.º."
+        }
+      ]
+    }
+  ]
+}

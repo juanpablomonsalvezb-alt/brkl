@@ -1,0 +1,426 @@
+{
+  "id": "mat-6b-oa3",
+  "oaId": "mat-6b-oa3",
+  "curso": "6.º Básico",
+  "asignatura": "Matemática",
+  "capituloEtiqueta": "Capítulo 2 · Razones",
+  "fuenteMineduc": "Currículum Mineduc, Matemática 6.º Básico, OA 3. Referencias: Texto del estudiante Mineduc y Casa del Saber Santillana 6.º.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Punto de partida",
+      "subtituloIndice": "De qué trata y qué necesitas",
+      "textoVoz": "En esta guía aprenderás a comparar cantidades con razones.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "2",
+          "etiquetaUnidad": "Números y operaciones · OA 3",
+          "titulo": "Razones"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Una receta, una mezcla de pintura o un marcador deportivo comparan dos cantidades."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Escribir y simplificar fracciones.",
+            "Multiplicar y dividir números naturales."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Escribir e interpretar razones.",
+            "Encontrar razones equivalentes.",
+            "Usar razones para resolver problemas."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Una **razón** compara dos cantidades. Se anota a : b, o bien a/b, y se lee «a es a b»."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 2.1 · Partes de una razón",
+            "pie": "En 3 : 5 el orden no se puede cambiar.",
+            "nodos": [
+              {
+                "titulo": "Antecedente",
+                "detalle": "Primer número: 3"
+              },
+              {
+                "titulo": "Consecuente",
+                "detalle": "Segundo número: 5"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "El **orden** de la razón sigue el orden en que se nombran las cantidades."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Parte y parte",
+      "subtituloIndice": "Distintas comparaciones",
+      "textoVoz": "Una razón puede comparar una parte con otra parte, o una parte con el total.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Qué se compara"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En una caja hay **3 fichas rojas** y **5 azules**, 8 en total."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Comparación",
+            "Razón"
+          ],
+          "filas": [
+            [
+              "rojas a azules",
+              "3 : 5"
+            ],
+            [
+              "azules a rojas",
+              "5 : 3"
+            ],
+            [
+              "rojas al total",
+              "3 : 8"
+            ],
+            [
+              "azules al total",
+              "5 : 8"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Curso",
+          "enunciado": "En un curso hay 14 niñas y 16 niños. Escribe la razón entre niñas y total.",
+          "pasos": [
+            "Total: 14 + 16 = 30.",
+            "Razón: **14 : 30**, equivalente a 7 : 15."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Confundir la razón parte a parte (3 : 5) con la fracción del total (3/8)."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Representaciones",
+      "subtituloIndice": "Ver una razón",
+      "textoVoz": "Un diagrama de barras ayuda a ver las partes de una razón.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Diagrama de partes"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "barras_comparacion",
+            "rotulo": "Figura 2.2 · Razón 3 es a 5",
+            "pie": "Cada casilla representa una parte del mismo tamaño.",
+            "totalPartes": 5,
+            "barras": [
+              {
+                "etiqueta": "Rojas",
+                "pintadas": 3,
+                "color": "naranja"
+              },
+              {
+                "etiqueta": "Azules",
+                "pintadas": 5,
+                "color": "primario"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Valor de la razón",
+          "enunciado": "Hallar el valor de 6 : 4.",
+          "pasos": [
+            "Se divide el antecedente por el consecuente.",
+            "6 : 4 = **1,5**.",
+            "La primera cantidad es una vez y media la segunda."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Leer el valor",
+          "parrafos": [
+            "Si el valor es mayor que 1, la primera cantidad es mayor que la segunda."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Equivalentes",
+      "subtituloIndice": "Razones que comparan igual",
+      "textoVoz": "Dos razones son equivalentes si tienen el mismo valor.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Amplificar y simplificar"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Multiplicar o dividir **los dos términos** por un mismo número distinto de cero produce una razón equivalente."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Vasos de concentrado",
+            "Vasos de agua"
+          ],
+          "filas": [
+            [
+              "1",
+              "4"
+            ],
+            [
+              "2",
+              "8"
+            ],
+            [
+              "3",
+              "12"
+            ],
+            [
+              "5",
+              "20"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Simplificar",
+          "enunciado": "Simplificar 18 : 24.",
+          "pasos": [
+            "Ambos se dividen por 6.",
+            "Resultado: **3 : 4**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Comprobar",
+          "enunciado": "¿Son equivalentes 4 : 6 y 10 : 15?",
+          "pasos": [
+            "4 : 6 se reduce a 2 : 3.",
+            "10 : 15 se reduce a 2 : 3.",
+            "**Sí** lo son."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Sumar el mismo número a ambos términos. 1 : 2 no equivale a 2 : 3."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Término desconocido",
+      "subtituloIndice": "Completar una razón",
+      "textoVoz": "Si dos razones son equivalentes, puedes descubrir el número que falta.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Buscar el factor"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Receta",
+          "enunciado": "Una receta usa 2 tazas de arroz por 3 de agua. Con 12 tazas de arroz, ¿cuánta agua se usa?",
+          "pasos": [
+            "De 2 a 12 se multiplica por 6.",
+            "3 · 6 = **18 tazas** de agua."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Pasar por la unidad",
+          "enunciado": "4 kg de naranjas cuestan $2.400 y 6 kg cuestan $5.400 en otra tienda. ¿Cuál conviene?",
+          "pasos": [
+            "Primera: 2.400 : 4 = 600 por kg.",
+            "Segunda: 5.400 : 6 = 900 por kg.",
+            "Conviene la **primera**."
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 2.3 · De 3 : 5 a ? : 30",
+            "pie": "Se aplica el mismo factor a los dos términos.",
+            "pasos": [
+              {
+                "etiqueta": "Razón",
+                "expresion": "3 : 5",
+                "detalle": "conocida"
+              },
+              {
+                "etiqueta": "Factor",
+                "expresion": "30 : 5 = 6",
+                "detalle": "en el consecuente"
+              },
+              {
+                "etiqueta": "Nueva razón",
+                "expresion": "18 : 30",
+                "detalle": "3 · 6 = 18"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Repartos",
+      "subtituloIndice": "Dividir un total en una razón",
+      "textoVoz": "Para repartir un total, primero cuenta cuántas partes iguales hay.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Repartir en partes"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 7 · Láminas",
+          "enunciado": "Ana y Benjamín reparten 40 láminas en la razón 3 : 5. ¿Cuántas recibe cada uno?",
+          "pasos": [
+            "Partes: 3 + 5 = 8.",
+            "Cada parte: 40 : 8 = 5.",
+            "Ana: **15**. Benjamín: **25**.",
+            "Control: 15 + 25 = 40."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 8 · Conocer una parte",
+          "enunciado": "La razón entre gatos y perros es 3 : 5 y hay 18 gatos. ¿Cuántos perros hay?",
+          "pasos": [
+            "3 partes son 18, así que 1 parte es 6.",
+            "Perros: 5 · 6 = **30**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Dividir el total por uno de los términos en vez de por la **suma** de las partes."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Con unidades",
+      "subtituloIndice": "Razones entre magnitudes",
+      "textoVoz": "Antes de comparar, las dos cantidades deben estar en unidades que tengan sentido juntas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Mismas unidades"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 9 · Longitudes",
+          "enunciado": "¿Cuál es la razón entre 50 cm y 2 m?",
+          "pasos": [
+            "2 m = 200 cm.",
+            "50 : 200 = **1 : 4**."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Unidades distintas"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "También se comparan magnitudes diferentes, y entonces la unidad acompaña al valor."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 10 · Rapidez",
+          "enunciado": "Un ciclista recorre 45 km en 3 horas. ¿Cuánto avanza por hora?",
+          "pasos": [
+            "45 : 3 = 15.",
+            "**15 km por hora**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Síntesis",
+      "subtituloIndice": "Lo esencial del capítulo",
+      "textoVoz": "Repasa orden, equivalencia y reparto.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Para recordar"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Idea",
+            "Clave"
+          ],
+          "filas": [
+            [
+              "Escritura",
+              "a : b o a/b"
+            ],
+            [
+              "Orden",
+              "El mismo en que se nombran"
+            ],
+            [
+              "Equivalencia",
+              "Multiplicar o dividir ambos términos"
+            ],
+            [
+              "Reparto",
+              "Sumar las partes primero"
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Meta",
+          "parrafos": [
+            "Antes de calcular, di en voz alta **qué** se compara con **qué**."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia para el OA 3. Referencias de alcance: Mineduc, texto de Matemática 6.º Básico; Santillana, Casa del Saber Matemática 6.º."
+        }
+      ]
+    }
+  ]
+}
