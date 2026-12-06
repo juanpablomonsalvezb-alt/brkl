@@ -63,9 +63,7 @@ export function InicioPanoramico({ datos, nombre, linkSiguiente, aEvaluacion, re
       (a) => a.slug === slug || a.slug.startsWith(`${slug}-`) || slug.startsWith(`${a.slug}-`),
     );
     if (!asigMalla) return [];
-    const inicioVacio = datos.overview.isSuccess && !tieneAsignaturas && !siguiente;
-  const escena = ov?.track ?? "basica-5-8";
-  const mapa = new Map<string, typeof asigMalla.oas[number][]>();
+    const mapa = new Map<string, typeof asigMalla.oas[number][]>();
     for (const oa of asigMalla.oas) {
       const arr = mapa.get(oa.unidad) ?? [];
       arr.push(oa);
