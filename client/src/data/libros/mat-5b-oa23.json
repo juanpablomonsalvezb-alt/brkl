@@ -1,0 +1,437 @@
+{
+  "id": "mat-5b-oa23",
+  "oaId": "mat-5b-oa23",
+  "curso": "5.º Básico",
+  "asignatura": "Matemática",
+  "capituloEtiqueta": "Capítulo 17 · Promedio",
+  "fuenteMineduc": "Currículum Mineduc, Matemática 5.º Básico, OA 23. Referencias: Texto del estudiante y Casa del Saber Santillana.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Repartir parejo",
+      "subtituloIndice": "De qué trata y qué necesitas",
+      "textoVoz": "En esta guía vas a calcular promedios y, sobre todo, a explicar qué dicen sobre un grupo de datos.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "17",
+          "etiquetaUnidad": "Datos · OA 23",
+          "titulo": "Promedio aritmético e interpretación"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Cuando varias personas juntan lo que tienen y lo reparten en partes iguales, cada parte resume al grupo completo."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Sumar varios números.",
+            "Dividir, también con resultado decimal.",
+            "Leer una tabla simple."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Calcular un promedio.",
+            "Interpretar lo que significa.",
+            "Resolver problemas con datos faltantes."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El **promedio** (o media aritmética) es el valor que tendría cada dato si el total se **repartiera por igual**."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "Promediar es **nivelar**: lo que sobra en unos completa lo que falta en otros."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Nivelar",
+      "subtituloIndice": "La idea antes de la fórmula",
+      "textoVoz": "Imagina torres de cubos. Mueve cubos de las altas a las bajas hasta que todas queden iguales.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Tres torres"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Torre",
+            "Antes",
+            "Después"
+          ],
+          "filas": [
+            [
+              "A",
+              "7 cubos",
+              "5 cubos"
+            ],
+            [
+              "B",
+              "2 cubos",
+              "5 cubos"
+            ],
+            [
+              "C",
+              "6 cubos",
+              "5 cubos"
+            ],
+            [
+              "Total",
+              "15 cubos",
+              "15 cubos"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El total no cambió. Ahora cada torre tiene **5**: ese es el promedio de 7, 2 y 6."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 17.1 · Nivelar",
+            "pie": "Los cubos solo cambian de lugar.",
+            "pasos": [
+              {
+                "etiqueta": "A entrega",
+                "expresion": "2 cubos",
+                "detalle": "queda en 5"
+              },
+              {
+                "etiqueta": "C entrega",
+                "expresion": "1 cubo",
+                "detalle": "queda en 5"
+              },
+              {
+                "etiqueta": "B recibe",
+                "expresion": "3 cubos",
+                "detalle": "queda en 5"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Puede el promedio ser mayor que la torre más alta?",
+          "respuesta": "No. Al nivelar, ninguna torre queda sobre la mayor ni bajo la menor."
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Calcular",
+      "subtituloIndice": "Sumar y dividir",
+      "textoVoz": "El cálculo tiene dos pasos: sumar todos los datos y dividir por la cantidad de datos.",
+      "bloques": [
+        {
+          "tipo": "recuadro",
+          "titulo": "Fórmula",
+          "parrafos": [
+            "Promedio = **suma de los datos : cantidad de datos**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Páginas leídas",
+          "enunciado": "En cuatro días se leyeron 12, 18, 9 y 21 páginas.",
+          "pasos": [
+            "Suma: 12 + 18 + 9 + 21 = 60.",
+            "Hay 4 datos.",
+            "60 : 4 = **15 páginas por día**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Con un cero",
+          "enunciado": "Goles en 5 partidos: 3, 0, 2, 4, 1.",
+          "pasos": [
+            "Suma: 10.",
+            "El 0 también es un dato: son 5.",
+            "10 : 5 = **2 goles por partido**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "No contar los datos iguales a **cero** o contar solo una vez los datos repetidos."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Resultado decimal",
+      "subtituloIndice": "Cuando el promedio no es entero",
+      "textoVoz": "El promedio puede ser un número decimal, aunque los datos sean enteros.",
+      "bloques": [
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Hermanos",
+          "enunciado": "En cuatro familias hay 1, 2, 2 y 1 hijos.",
+          "pasos": [
+            "Suma: 6.",
+            "6 : 4 = 1,5.",
+            "El promedio es **1,5 hijos**."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Ninguna familia tiene 1,5 hijos. El promedio **resume el grupo**; no tiene que ser uno de los datos."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Notas",
+          "enunciado": "Notas: 5,5; 6,2; 4,8; 6,3.",
+          "pasos": [
+            "Suma: 22,8.",
+            "22,8 : 4 = **5,7**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Temperaturas",
+          "enunciado": "Máximas de cinco días: 18, 21, 19, 22 y 23 grados.",
+          "pasos": [
+            "Suma: 103.",
+            "103 : 5 = **20,6 grados**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Interpretar",
+      "subtituloIndice": "Qué dice y qué no dice",
+      "textoVoz": "Un promedio sirve para comparar grupos, pero no cuenta toda la historia.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Comparar grupos de distinto tamaño"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Reciclaje",
+          "enunciado": "El curso A juntó 120 botellas entre 30 estudiantes. El curso B, 100 entre 20.",
+          "pasos": [
+            "A: 120 : 30 = 4 por estudiante.",
+            "B: 100 : 20 = 5 por estudiante.",
+            "A juntó más en total, pero B tiene **mayor promedio**."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Datos distintos, mismo promedio"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Equipo",
+            "Puntos en 3 juegos",
+            "Promedio"
+          ],
+          "filas": [
+            [
+              "Rojo",
+              "10, 10, 10",
+              "10"
+            ],
+            [
+              "Azul",
+              "2, 10, 18",
+              "10"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Ambos promedian 10, pero el Rojo es **parejo** y el Azul varía mucho."
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Creer que un promedio de 10 significa que **todos** los datos son 10."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Dato faltante",
+      "subtituloIndice": "Trabajar al revés",
+      "textoVoz": "Si conoces el promedio y la cantidad de datos, puedes recuperar el total.",
+      "bloques": [
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 17.2 · Del promedio al dato",
+            "pie": "Total = promedio · cantidad de datos.",
+            "pasos": [
+              {
+                "etiqueta": "Total",
+                "expresion": "promedio · cantidad",
+                "detalle": "lo necesario"
+              },
+              {
+                "etiqueta": "Conocido",
+                "expresion": "sumar",
+                "detalle": "datos disponibles"
+              },
+              {
+                "etiqueta": "Faltante",
+                "expresion": "restar",
+                "detalle": "total menos conocido"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 7 · Cuarta prueba",
+          "enunciado": "Hay 3 puntajes: 70, 85 y 78. Se quiere promediar 80 en 4 pruebas.",
+          "pasos": [
+            "Total necesario: 80 · 4 = 320.",
+            "Ya hay 233.",
+            "320 - 233 = **87 puntos**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 8 · Total de un grupo",
+          "enunciado": "6 cajas pesan en promedio 4,5 kg.",
+          "pasos": [
+            "4,5 · 6 = **27 kg** en total.",
+            "Es el producto del promedio por la cantidad."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 9 · Comprobar",
+          "enunciado": "Con 70, 85, 78 y 87: suma 320.",
+          "pasos": [
+            "320 : 4 = 80. Correcto.",
+            "El resultado coincide con el promedio pedido."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Efecto de los datos",
+      "subtituloIndice": "Cómo cambia el promedio",
+      "textoVoz": "Un dato muy grande o muy pequeño puede mover mucho el promedio.",
+      "bloques": [
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 10 · Un valor extremo",
+          "enunciado": "Minutos de viaje: 10, 12, 11 y 47.",
+          "pasos": [
+            "Suma: 80.",
+            "80 : 4 = **20 minutos**.",
+            "Tres de cuatro viajes duran bastante menos que 20."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 11 · Agregar un dato",
+          "enunciado": "El promedio de 8, 9 y 10 es 9. Se agrega un 13.",
+          "pasos": [
+            "Nueva suma: 40.",
+            "40 : 4 = **10**.",
+            "Agregar un dato mayor que el promedio lo **sube**."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Dato que se agrega",
+            "Efecto en el promedio"
+          ],
+          "filas": [
+            [
+              "Mayor que el promedio",
+              "Sube"
+            ],
+            [
+              "Menor que el promedio",
+              "Baja"
+            ],
+            [
+              "Igual al promedio",
+              "No cambia"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Para cerrar",
+      "subtituloIndice": "Un método y un control",
+      "textoVoz": "Calcula, revisa que el resultado esté entre el menor y el mayor, y explica su significado.",
+      "bloques": [
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 17.3 · Cuatro pasos",
+            "pie": "La respuesta se escribe como frase.",
+            "pasos": [
+              {
+                "etiqueta": "Sumar",
+                "expresion": "todos",
+                "detalle": "los datos"
+              },
+              {
+                "etiqueta": "Contar",
+                "expresion": "cuántos son",
+                "detalle": "incluye ceros"
+              },
+              {
+                "etiqueta": "Dividir",
+                "expresion": "suma : cantidad",
+                "detalle": "promedio"
+              },
+              {
+                "etiqueta": "Revisar",
+                "expresion": "entre mínimo y máximo",
+                "detalle": "e interpretar"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 12 · Estimar antes",
+          "enunciado": "Datos: 48, 52, 50, 51, 49.",
+          "pasos": [
+            "Todos están cerca de 50.",
+            "Suma: 250; 250 : 5 = **50**."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Para recordar",
+          "parrafos": [
+            "El promedio **nivela** el total. Siempre queda entre el dato menor y el mayor."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia para el OA 23. Referencias de alcance: Mineduc, texto del estudiante 5.º Básico, capítulo de promedio; Santillana, Casa del Saber Matemática 5.º."
+        }
+      ]
+    }
+  ]
+}
