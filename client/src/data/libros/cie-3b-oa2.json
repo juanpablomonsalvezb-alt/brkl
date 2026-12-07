@@ -1,0 +1,500 @@
+{
+  "id": "cie-3b-oa2",
+  "oaId": "cie-3b-oa2",
+  "curso": "3.º Básico",
+  "asignatura": "Ciencias Naturales",
+  "capituloEtiqueta": "Capítulo 2 · Plantas de Chile, autóctonas y cultivadas",
+  "fuenteMineduc": "Currículum Mineduc, Ciencias Naturales 3.º Básico, OA 2. Referencias: Texto del estudiante y Casa del Saber Santillana.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Plantas",
+      "subtituloIndice": "Chile y sus plantas",
+      "textoVoz": "Chile tiene plantas muy distintas según la zona. Aprenderás a observarlas, registrarlas y reconocer cuáles son de aquí.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "2",
+          "etiquetaUnidad": "Ciencias de la vida · OA 2",
+          "titulo": "Plantas de nuestro país: autóctonas y cultivadas"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "De norte a sur, Chile cambia de clima y de paisaje, y con ellos cambian las plantas que crecen en cada lugar. Un científico las observa, las anota y las compara."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Las plantas tienen raíz, tallo y hojas.",
+            "Las plantas necesitan agua, luz y aire.",
+            "Chile es un país largo y angosto."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Observar una planta y registrar lo que ves.",
+            "Distinguir plantas autóctonas, endémicas e introducidas.",
+            "Reconocer los principales cultivos de cada zona."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Una **planta autóctona** es la que crece de forma natural en un lugar, sin que nadie la haya traído. También se llama planta **nativa**. Una **planta cultivada** es la que las personas siembran y cuidan para obtener alimento, madera u otros productos."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 2.1 · Tres preguntas para clasificar",
+            "pie": "Responde en orden para ubicar cualquier planta.",
+            "pasos": [
+              {
+                "etiqueta": "¿Crecía aquí?",
+                "expresion": "antes de las personas",
+                "detalle": "si sí, es autóctona"
+              },
+              {
+                "etiqueta": "¿Solo en Chile?",
+                "expresion": "no existe en otro país",
+                "detalle": "si sí, es endémica"
+              },
+              {
+                "etiqueta": "¿La traje alguien?",
+                "expresion": "viene de otro lugar",
+                "detalle": "si sí, es introducida"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "Autóctona significa que es natural del lugar. Endémica significa que, además, **solo** existe en ese territorio. Cultivada significa que alguien la siembra."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Observar",
+      "subtituloIndice": "Cómo se observa una planta",
+      "textoVoz": "Observar bien exige usar los sentidos con cuidado y anotar. Así se hace una ficha de registro.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Mirar con método"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Para identificar una planta no basta con decir que es verde. Se observan **partes concretas**: la forma de la hoja, si tiene flor o fruto, el largo del tallo y el lugar donde crece. Con esos datos se compara con otras plantas y se llega a un nombre."
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Elige una planta y fíjate en el lugar: sol o sombra, tierra seca o húmeda.",
+            "Mira la hoja: su forma, su borde y su tamaño. Puedes medirla con una regla.",
+            "Anota si tiene flor, fruto o semillas, y de qué color son.",
+            "Dibuja la planta completa y escribe su nombre si lo conoces."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Dato de la ficha",
+            "Ejemplo para un boldo"
+          ],
+          "filas": [
+            [
+              "Lugar",
+              "cerro de la zona central"
+            ],
+            [
+              "Hoja",
+              "ovalada, de borde liso y olor fuerte"
+            ],
+            [
+              "Flor",
+              "pequeña y blanquecina"
+            ],
+            [
+              "Uso",
+              "infusión de hojas"
+            ]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Anotar solo «es una planta bonita». Un registro sirve cuando otra persona, leyéndolo, podría reconocer la misma planta."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué conviene anotar el lugar donde crece una planta?",
+          "respuesta": "Porque el ambiente explica sus rasgos: una planta de lugar seco y una de lugar húmedo suelen verse muy distintas."
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Autóctonas",
+      "subtituloIndice": "Plantas nativas de Chile",
+      "textoVoz": "Algunas plantas son nativas de Chile y otras son endémicas. Conocerás ejemplos de cada zona.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Nativas, endémicas e introducidas"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En Chile crecen miles de especies. Muchas son **nativas**, como el quillay, el boldo, el arrayán y la araucaria. Entre ellas hay **endémicas**, que no existen naturalmente en otro país: el copihue y la palma chilena. Otras son **introducidas**, como el eucalipto, que llegó desde Australia."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Planta",
+            "Tipo",
+            "Dato curioso"
+          ],
+          "filas": [
+            [
+              "Copihue",
+              "endémica",
+              "es la flor nacional"
+            ],
+            [
+              "Palma chilena",
+              "endémica",
+              "da frutos pequeños y dulces"
+            ],
+            [
+              "Araucaria",
+              "nativa",
+              "produce piñones comestibles"
+            ],
+            [
+              "Quillay",
+              "nativa",
+              "su corteza hace espuma"
+            ],
+            [
+              "Eucalipto",
+              "introducida",
+              "viene de Australia"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Clasificar la palma chilena",
+          "enunciado": "¿La palma chilena es nativa, endémica o introducida?",
+          "pasos": [
+            "Crece de forma natural en cerros de la zona central de Chile, así que es nativa.",
+            "No existe de forma natural en otro país, por lo tanto es **endémica**.",
+            "Como nadie la trajo de afuera, no es introducida."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Una planta nativa siempre es endémica?",
+          "respuesta": "No. Nativa significa natural del lugar; endémica exige además que no exista en ningún otro país. Toda endémica es nativa, pero no toda nativa es endémica."
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Zonas",
+      "subtituloIndice": "Plantas según la zona",
+      "textoVoz": "El clima cambia de norte a sur y las plantas cambian con él.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Un país, cuatro paisajes"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En el **norte** llueve muy poco y sobreviven plantas como el cactus copao, el chañar y el tamarugo. En la **zona central** los veranos son secos y crecen el quillay, el peumo y el espino. En el **sur** llueve mucho y hay bosques con coihue, canelo y araucaria. En la zona **austral**, fría y ventosa, dominan la lenga y el ñirre."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 2.2 · Plantas de cuatro zonas",
+            "pie": "Cada zona tiene plantas adaptadas a su clima.",
+            "nodos": [
+              {
+                "titulo": "Norte",
+                "detalle": "copao, chañar y tamarugo"
+              },
+              {
+                "titulo": "Centro",
+                "detalle": "quillay, peumo y espino"
+              },
+              {
+                "titulo": "Sur",
+                "detalle": "coihue, canelo y araucaria"
+              },
+              {
+                "titulo": "Austral",
+                "detalle": "lenga y ñirre"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Predecir por el clima",
+          "enunciado": "Una planta tiene tallo grueso que guarda agua y espinas en vez de hojas anchas. ¿En qué zona crees que vive?",
+          "pasos": [
+            "El tallo que guarda agua indica que el agua escasea.",
+            "Las espinas reducen la pérdida de agua.",
+            "Lo más probable es la **zona norte**, donde llueve muy poco."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Pensar que el tamaño o el color de una planta decide su zona. Lo que decide es el clima: lluvia, calor y frío."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Cultivos",
+      "subtituloIndice": "Plantas que cultivamos",
+      "textoVoz": "Las personas siembran plantas para alimentarse y para obtener materiales.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cultivos agrícolas y forestales"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un **cultivo agrícola** produce alimentos o fibras, como el trigo, el maíz, la papa, la vid o los paltos. Un **cultivo forestal** produce madera y papel, como el pino radiata y el eucalipto. Los forestales son plantaciones, distintas de los bosques nativos."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Zona",
+            "Cultivos importantes",
+            "Para qué sirven"
+          ],
+          "filas": [
+            [
+              "Norte",
+              "olivos, tomates, ajíes",
+              "aceite y verduras"
+            ],
+            [
+              "Centro",
+              "vides, paltos, cerezos, maíz",
+              "vino y fruta de exportación"
+            ],
+            [
+              "Sur",
+              "trigo, avena, papas, praderas",
+              "harina, papas y alimento del ganado"
+            ],
+            [
+              "Austral",
+              "pastos para ovejas",
+              "lana y carne"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · De la planta al producto",
+          "enunciado": "¿Qué planta hay detrás del pan de cada día?",
+          "pasos": [
+            "El pan se hace con harina.",
+            "La harina se muele a partir de granos de **trigo**.",
+            "El trigo es un cultivo agrícola que se siembra sobre todo en el centro y el sur."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "Los cultivos dependen del clima y del suelo. Por eso cada zona de Chile se especializa en algunos productos."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Contraste",
+      "subtituloIndice": "Nativa o cultivada",
+      "textoVoz": "Comparar sirve para distinguir una planta nativa de una cultivada.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Comparar para decidir"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Criterio",
+            "Planta nativa",
+            "Planta cultivada"
+          ],
+          "filas": [
+            [
+              "Origen",
+              "crece sola en el lugar",
+              "la siembran personas"
+            ],
+            [
+              "Cuidado",
+              "casi no lo necesita",
+              "riego, abono y cosecha"
+            ],
+            [
+              "Ejemplo",
+              "quillay, copihue, lenga",
+              "trigo, papa, vid"
+            ],
+            [
+              "Función para las personas",
+              "a veces medicina o madera",
+              "alimento o materiales"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Hay plantas que son ambas cosas: el **maíz** y la **papa** nacieron en América y hoy se cultivan en todo el mundo. Para saber si una planta es nativa o introducida hay que preguntar por su lugar de origen, no solo por dónde se ve hoy."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 2.3 · Cómo decidir",
+            "pie": "Sigue las flechas con la planta que observas.",
+            "pasos": [
+              {
+                "etiqueta": "Observa",
+                "expresion": "hoja, flor y lugar",
+                "detalle": "anota todo"
+              },
+              {
+                "etiqueta": "Compara",
+                "expresion": "con una guía o un adulto",
+                "detalle": "busca su nombre"
+              },
+              {
+                "etiqueta": "Averigua",
+                "expresion": "su origen",
+                "detalle": "nativa o introducida"
+              },
+              {
+                "etiqueta": "Concluye",
+                "expresion": "escribe la clasificación",
+                "detalle": "y explica por qué"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Creer que todo lo que crece en una plaza o en un bosque es nativo. Muchas plantas de parques son introducidas."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Cuidado",
+      "subtituloIndice": "Cuidar lo nuestro",
+      "textoVoz": "Las plantas nativas son parte del patrimonio de Chile y hay que protegerlas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Proteger el patrimonio vegetal"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Las plantas nativas son parte de la identidad de Chile y alimentan a los animales de cada zona. Se protegen en **parques nacionales** y **reservas**. Tú puedes ayudar plantando especies nativas y evitando recoger plantas silvestres."
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "No arranques plantas ni ramas en cerros ni bosques.",
+            "Prefiere especies nativas para tu jardín o tu colegio.",
+            "Avisa a un adulto si ves una fogata sin apagar.",
+            "Comparte con tu familia lo que aprendiste de cada planta."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Elegir para un jardín del sur",
+          "enunciado": "El colegio está en el sur y quiere plantar árboles. ¿Cuál conviene: coihue o cactus copao?",
+          "pasos": [
+            "El sur es lluvioso y frío.",
+            "El coihue crece bien en ese clima y es nativo.",
+            "El copao es del norte seco: allí sufriría exceso de agua. Conviene el **coihue**."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué es mejor plantar especies nativas?",
+          "respuesta": "Porque ya están adaptadas al clima y al suelo del lugar, y los animales de la zona saben usarlas como alimento y refugio."
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Práctica",
+      "subtituloIndice": "Aplica lo aprendido",
+      "textoVoz": "Resuelve cada situación antes de mirar la respuesta.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Práctica del OA 2"
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Julia anota de una planta: hoja ovalada, olor fuerte, crece en un cerro de la zona central. ¿Qué más debería registrar para que otra persona la reconozca?",
+          "respuesta": "Si tiene flor o fruto y su color, el tamaño aproximado y un dibujo. Con esos datos se puede comparar con una guía."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "El copihue crece de forma natural solo en Chile. ¿Cómo lo clasificas?",
+          "respuesta": "Es una planta nativa y endémica, porque es natural del lugar y no existe naturalmente en otros países."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "El eucalipto llegó desde Australia y se planta para obtener madera. ¿Es autóctono? ¿Es cultivo?",
+          "respuesta": "No es autóctono, es introducido. Sí es un cultivo forestal, porque se planta para obtener madera."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Un agricultor del norte quiere sembrar tomates con riego. Otro del sur siembra trigo con lluvia. ¿Qué factor explica la diferencia?",
+          "respuesta": "El clima: el norte es seco y necesita riego; el sur recibe más lluvia."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Escribe dos acciones para proteger plantas nativas.",
+          "respuesta": "Por ejemplo: no arrancar plantas silvestres y plantar especies nativas en el jardín o el colegio."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Resumen",
+          "parrafos": [
+            "Observar con método, anotar datos y comparar permite clasificar una planta como nativa, endémica, introducida o cultivada."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia para el OA 2. Referencias de alcance: Mineduc, Texto del estudiante de Ciencias Naturales 3.º básico; Santillana, Casa del Saber Ciencias Naturales 3.º."
+        }
+      ]
+    }
+  ]
+}

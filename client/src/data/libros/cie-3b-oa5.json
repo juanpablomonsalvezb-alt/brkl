@@ -1,0 +1,475 @@
+{
+  "id": "cie-3b-oa5",
+  "oaId": "cie-3b-oa5",
+  "curso": "3.º Básico",
+  "asignatura": "Ciencias Naturales",
+  "capituloEtiqueta": "Capítulo 5 · Recursos, desechos y las tres R",
+  "fuenteMineduc": "Currículum Mineduc, Ciencias Naturales 3.º Básico, OA 5. Referencias: Texto del estudiante y Casa del Saber Santillana.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Recursos",
+      "subtituloIndice": "Lo que usamos cada día",
+      "textoVoz": "Todo objeto viene de algún recurso. Aprenderás a clasificarlos y a reducir lo que botamos.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "5",
+          "etiquetaUnidad": "Ciencias de la vida · OA 5",
+          "titulo": "Recursos y desechos: reducir, reutilizar y reciclar"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Una botella, un lápiz y una polera parecen cosas simples, pero cada una nació de un recurso que la naturaleza entregó. Usarlos bien permite que alcancen para todos."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Los objetos se fabrican con materiales.",
+            "La basura se acumula en vertederos.",
+            "El agua y los árboles son importantes."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Distinguir recursos naturales y artificiales.",
+            "Clasificar los desechos.",
+            "Proponer y construir objetos que ayuden a reutilizar y reciclar."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un **recurso natural** es un material que sacamos de la naturaleza, como el agua, la madera o el cobre. Un **recurso artificial** es un material que las personas fabrican a partir de recursos naturales, como el plástico, el vidrio o el papel."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 5.1 · De la naturaleza al objeto",
+            "pie": "Todo recurso artificial parte de uno natural.",
+            "nodos": [
+              {
+                "titulo": "Recurso natural",
+                "detalle": "petróleo, arena, madera"
+              },
+              {
+                "titulo": "Proceso",
+                "detalle": "las personas lo transforman"
+              },
+              {
+                "titulo": "Recurso artificial",
+                "detalle": "plástico, vidrio, papel"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "Si los recursos naturales se acaban o se dañan, también se acaban los objetos que se fabrican con ellos."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Tipos",
+      "subtituloIndice": "Renovables y no renovables",
+      "textoVoz": "Algunos recursos se reponen con el tiempo y otros no.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Dos tipos de recursos naturales"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un recurso **renovable** se repone de forma natural en un tiempo corto, si se usa con cuidado: las plantas, los animales y el agua dulce. Uno **no renovable** tarda millones de años en formarse, así que al gastarlo no vuelve: el petróleo, el carbón y los minerales como el cobre."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Tipo",
+            "Ejemplos",
+            "Ojo"
+          ],
+          "filas": [
+            [
+              "Renovable",
+              "bosques, peces, agua, pastos",
+              "se agotan si se usan en exceso"
+            ],
+            [
+              "No renovable",
+              "petróleo, carbón, cobre",
+              "no se reponen en tiempos humanos"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Clasificar el cobre",
+          "enunciado": "Chile exporta cobre. ¿Es renovable?",
+          "pasos": [
+            "El cobre es un mineral de la tierra.",
+            "Se formó durante millones de años.",
+            "Una vez extraído no se repone: es un recurso **no renovable**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Creer que renovable significa «infinito». Un bosque se repone solo si se tala menos de lo que crece."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Los peces del mar son renovables? ¿Pueden agotarse?",
+          "respuesta": "Son renovables porque se reproducen, pero pueden agotarse si se pescan más rápido de lo que se reponen."
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Desechos",
+      "subtituloIndice": "Qué son los desechos",
+      "textoVoz": "Los desechos son lo que dejamos de usar y se clasifican de dos maneras.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Desechos orgánicos e inorgánicos"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un **desecho** es un material que ya no sirve para su uso original. Según su origen, los desechos son **orgánicos** si provienen de seres vivos, como cáscaras y restos de comida, o **inorgánicos** si los fabricaron las personas, como plásticos y latas."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Desecho",
+            "Origen",
+            "Tiempo en degradarse"
+          ],
+          "filas": [
+            [
+              "Cáscara de fruta",
+              "orgánico",
+              "algunos días o semanas"
+            ],
+            [
+              "Papel",
+              "orgánico",
+              "semanas o meses"
+            ],
+            [
+              "Bolsa de plástico",
+              "inorgánico",
+              "cientos de años"
+            ],
+            [
+              "Vidrio",
+              "inorgánico",
+              "miles de años"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los desechos que la naturaleza descompone con relativa rapidez son **biodegradables**. Los que tardan muchísimo, o casi nunca se descomponen, **no son biodegradables**."
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Pensar que todo lo que se bota «desaparece». Un vidrio enterrado sigue allí durante siglos."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Las 3R",
+      "subtituloIndice": "Reducir, reutilizar, reciclar",
+      "textoVoz": "Hay tres acciones para disminuir la basura, y el orden importa.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Tres acciones, un orden"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 5.2 · Las tres R",
+            "pie": "Primero reducir; si no se puede, reutilizar; al final, reciclar.",
+            "pasos": [
+              {
+                "etiqueta": "Reducir",
+                "expresion": "usar menos",
+                "detalle": "compra solo lo necesario"
+              },
+              {
+                "etiqueta": "Reutilizar",
+                "expresion": "darle otro uso",
+                "detalle": "frasco como lápicero"
+              },
+              {
+                "etiqueta": "Reciclar",
+                "expresion": "transformar el material",
+                "detalle": "botella en nuevo envase"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Acción",
+            "Qué es",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              "Reducir",
+              "consumir menos cosas",
+              "llevar bolsa de tela"
+            ],
+            [
+              "Reutilizar",
+              "usar de nuevo un objeto",
+              "escribir por ambos lados de la hoja"
+            ],
+            [
+              "Reciclar",
+              "convertir desechos en materia prima",
+              "llevar vidrio al contenedor verde"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Elegir la acción",
+          "enunciado": "Un frasco de mermelada vacío. ¿Qué haces con él?",
+          "pasos": [
+            "Reducir no aplica: ya está comprado.",
+            "Reutilizar sirve: puede guardar lápices o semillas.",
+            "Si ya no lo puedes usar, **reciclar**: el vidrio va al contenedor de vidrio."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "Reciclar es útil, pero reducir es mejor: el desecho que no se produce no hay que tratarlo."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Separar",
+      "subtituloIndice": "Clasificar y reciclar bien",
+      "textoVoz": "Reciclar bien exige separar los materiales por color de contenedor.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cada material en su contenedor"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Contenedor",
+            "Material",
+            "Ejemplos"
+          ],
+          "filas": [
+            [
+              "Azul",
+              "papel y cartón",
+              "cuadernos viejos, cajas"
+            ],
+            [
+              "Amarillo",
+              "plásticos y envases",
+              "botellas, vasos"
+            ],
+            [
+              "Verde",
+              "vidrio",
+              "frascos y botellas de vidrio"
+            ],
+            [
+              "Gris",
+              "latas y metales",
+              "tarros de conserva"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "No todo se puede reciclar. Los materiales sucios con comida, los espejos y el papel encerado suelen ir a la basura común. Los colores pueden variar según tu comuna. Antes de reciclar, **enjuaga** los envases y sécalos, así no contaminan lo demás."
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Meter todo en el contenedor de reciclaje «por si acaso». Los materiales mezclados o sucios pueden echar a perder la carga completa."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Una caja de pizza con aceite, ¿va al contenedor azul?",
+          "respuesta": "Normalmente no: el aceite ensucia el cartón. La parte limpia se puede separar, el resto va a la basura común."
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Construir",
+      "subtituloIndice": "Objetos que ayudan a reciclar",
+      "textoVoz": "Construir un instrumento tecnológico permite poner en práctica las tres R.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Del problema al prototipo"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Detecta un problema: por ejemplo, el curso mezcla el papel con la basura.",
+            "Imagina una solución: un contenedor rotulado para papel usado.",
+            "Reúne materiales reutilizados: una caja grande y papel de colores.",
+            "Construye, prueba y mejora el objeto según lo que observes."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Compostera casera",
+          "enunciado": "¿Cómo construyes una compostera con un balde reutilizado?",
+          "pasos": [
+            "Haces pequeños agujeros en el balde para que entre el aire.",
+            "Agregas cáscaras, hojas secas y un poco de tierra, y lo tapas.",
+            "Mezclas cada semana: en algunas semanas se forma abono para tus plantas."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "Un buen instrumento tecnológico resuelve un problema con materiales que ya existían y se puede repetir."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Poner en la compostera carne, grasa o plástico. Solo van restos de frutas, verduras y hojas."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Agua",
+      "subtituloIndice": "Cuidar un recurso clave",
+      "textoVoz": "El agua es esencial y no sobra para todos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Pequeños gestos con gran efecto"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Aunque el planeta tiene mucha agua, solo una parte pequeña es **agua dulce** disponible para beber y regar. Por eso conviene ahorrarla: cerrar la llave mientras te cepillas los dientes, reparar goteras y reutilizar el agua de lavar verduras para regar las plantas."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Gesto",
+            "Cuánta agua cuidas"
+          ],
+          "filas": [
+            [
+              "Cerrar la llave al cepillarte los dientes",
+              "varios litros por día"
+            ],
+            [
+              "Reparar una llave que gotea",
+              "cientos de litros al mes"
+            ],
+            [
+              "Regar de noche o de madrugada",
+              "se evapora menos"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Ahorro en una semana",
+          "enunciado": "Una llave que gotea pierde 2 litros por día. ¿Cuánta agua pierde en 7 días?",
+          "pasos": [
+            "Multiplica los litros por día por los días.",
+            "2 litros por 7 días son 14 litros.",
+            "En una semana se pierden **14 litros**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Creer que el ahorro de agua es tarea solo de los adultos. En el colegio también puedes cerrar las llaves."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Práctica",
+      "subtituloIndice": "Aplica lo aprendido",
+      "textoVoz": "Resuelve cada situación antes de mirar la respuesta.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Práctica del OA 5"
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Clasifica como natural o artificial: madera, plástico, arena, vidrio.",
+          "respuesta": "Naturales: madera y arena. Artificiales: plástico y vidrio, porque las personas los elaboran con recursos naturales."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Una familia usa 3 bolsas plásticas por día. Si llevan bolsa de tela, ¿cuántas bolsas evitan en 5 días?",
+          "respuesta": "3 por 5 son 15 bolsas. Es una acción de reducir."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Un desecho tarda cientos de años en degradarse. ¿Es biodegradable? Da un ejemplo.",
+          "respuesta": "No lo es en un tiempo corto. Un ejemplo es la bolsa de plástico."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Propón cómo reutilizar una lata de conserva limpia.",
+          "respuesta": "Puede ser un lápicero, una maceta pequeña o un portacubiertos, siempre cuidando de lijar o cubrir los bordes."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué reducir es mejor que reciclar?",
+          "respuesta": "Porque disminuye la cantidad de desechos desde el comienzo y evita el gasto de energía y materiales del reciclaje."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Resumen",
+          "parrafos": [
+            "Los recursos naturales dan origen a los artificiales. Para cuidarlos conviene reducir, reutilizar y reciclar, y construir objetos que faciliten estas acciones."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia para el OA 5. Referencias de alcance: Mineduc, Texto del estudiante de Ciencias Naturales 3.º básico; Santillana, Casa del Saber Ciencias Naturales 3.º."
+        }
+      ]
+    }
+  ]
+}

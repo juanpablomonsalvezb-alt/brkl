@@ -1,0 +1,506 @@
+{
+  "id": "cie-3b-oa4",
+  "oaId": "cie-3b-oa4",
+  "curso": "3.º Básico",
+  "asignatura": "Ciencias Naturales",
+  "capituloEtiqueta": "Capítulo 4 · Importancia de las plantas y medidas de cuidado",
+  "fuenteMineduc": "Currículum Mineduc, Ciencias Naturales 3.º Básico, OA 4. Referencias: Texto del estudiante y Casa del Saber Santillana.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Importancia",
+      "subtituloIndice": "Por qué importan las plantas",
+      "textoVoz": "Las plantas sostienen la vida de animales, personas y del ambiente. Veremos cómo y qué hacer para cuidarlas.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "4",
+          "etiquetaUnidad": "Ciencias de la vida · OA 4",
+          "titulo": "La importancia de las plantas y cómo cuidarlas"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Sin plantas no habría pan, ni madera, ni aire fresco en el parque. Casi todo lo que comemos empieza en una planta, directa o indirectamente."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Las plantas fabrican su alimento con luz.",
+            "Hay plantas nativas y cultivadas.",
+            "Los animales necesitan comer y respirar."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Explicar cómo ayudan las plantas a los animales.",
+            "Dar usos de las plantas para las personas.",
+            "Proponer y comunicar medidas de cuidado."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Las plantas son **productoras**: con luz, agua y aire fabrican su propio alimento. En ese proceso, llamado **fotosíntesis**, liberan **oxígeno**, el gas que respiramos. Por eso benefician a tres grupos a la vez: los animales, las personas y el ambiente."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 4.1 · A quién benefician",
+            "pie": "Las plantas ayudan en tres direcciones.",
+            "nodos": [
+              {
+                "titulo": "Animales",
+                "detalle": "alimento, refugio y oxígeno"
+              },
+              {
+                "titulo": "Personas",
+                "detalle": "alimento, medicinas y materiales"
+              },
+              {
+                "titulo": "Ambiente",
+                "detalle": "aire, suelo y agua protegidos"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "Las plantas entregan alimento, oxígeno y protección. Cuidarlas es cuidar la vida de todos."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Animales",
+      "subtituloIndice": "Plantas y animales",
+      "textoVoz": "Los animales se alimentan de plantas, se refugian en ellas y respiran el oxígeno que producen.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Alimento, refugio y oxígeno"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un guanaco come pastos y arbustos. Un picaflor busca néctar en las flores. Un carpintero hace su nido en un tronco. Incluso los animales que comen carne dependen de las plantas, porque su alimento se alimentó de ellas."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Animal",
+            "Qué obtiene de las plantas"
+          ],
+          "filas": [
+            [
+              "Guanaco",
+              "alimento: pastos y arbustos"
+            ],
+            [
+              "Picaflor",
+              "néctar de las flores"
+            ],
+            [
+              "Carpintero negro",
+              "refugio en troncos de árboles"
+            ],
+            [
+              "Todos los animales",
+              "oxígeno para respirar"
+            ]
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 4.2 · Una cadena que parte en la planta",
+            "pie": "La flecha apunta hacia quien se alimenta.",
+            "pasos": [
+              {
+                "etiqueta": "Pasto",
+                "expresion": "produce su alimento",
+                "detalle": "productor"
+              },
+              {
+                "etiqueta": "Conejo",
+                "expresion": "come pasto",
+                "detalle": "herbívoro"
+              },
+              {
+                "etiqueta": "Zorro",
+                "expresion": "come conejo",
+                "detalle": "carnívoro"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Pensar que los animales carnívoros no necesitan plantas. Sin plantas no habría herbívoros, y sin herbívoros no tendrían qué comer."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Qué pasaría con los conejos si desaparece el pasto de un campo?",
+          "respuesta": "Se quedarían sin alimento y su número bajaría. Después también afectaría al zorro que se alimenta de ellos."
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Personas",
+      "subtituloIndice": "Plantas y personas",
+      "textoVoz": "Las personas usamos las plantas para comer, curarnos, vestirnos y construir.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Usos de las plantas"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Uso",
+            "Ejemplos de plantas",
+            "Producto"
+          ],
+          "filas": [
+            [
+              "Alimento",
+              "trigo, papa, lechuga, manzana",
+              "pan, ensaladas, jugos"
+            ],
+            [
+              "Medicina",
+              "manzanilla, menta, boldo",
+              "infusiones para el malestar"
+            ],
+            [
+              "Vestuario",
+              "algodón, lino",
+              "telas y ropa"
+            ],
+            [
+              "Construcción",
+              "pino, coihue",
+              "casas y muebles"
+            ],
+            [
+              "Papel",
+              "pino y eucalipto",
+              "cuadernos y libros"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Muchos productos que usas todos los días son **derivados** de plantas: el aceite viene de semillas o frutos, el papel viene de la madera y la goma de los lápices antiguos venía del caucho de un árbol."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Rastrear un objeto",
+          "enunciado": "Tu cuaderno está hecho de papel. ¿De qué planta viene?",
+          "pasos": [
+            "El papel se fabrica con fibras de madera.",
+            "La madera proviene de árboles como el pino y el eucalipto.",
+            "Entonces el cuaderno es un **derivado de las plantas**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Creer que las medicinas de plantas sirven para cualquier enfermedad. Sirven para algunos malestares y un adulto o un médico debe orientar su uso."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Ambiente",
+      "subtituloIndice": "Plantas y ambiente",
+      "textoVoz": "Las plantas limpian el aire, sujetan el suelo y mantienen la humedad.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Servicios que presta una planta"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Las plantas liberan oxígeno y por eso a los bosques se les llama «pulmones» de la Tierra. Con sus raíces **sujetan el suelo**, de modo que la lluvia y el viento no se lo lleven. Esa pérdida de suelo se llama **erosión**. Además, la sombra de los árboles mantiene la tierra húmeda y baja la temperatura."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 4.3 · Sin plantas, el suelo se pierde",
+            "pie": "Mira cómo se encadenan los efectos.",
+            "pasos": [
+              {
+                "etiqueta": "Sin plantas",
+                "expresion": "el suelo queda desnudo",
+                "detalle": "la lluvia lo golpea"
+              },
+              {
+                "etiqueta": "Erosión",
+                "expresion": "el agua arrastra la tierra",
+                "detalle": "el suelo se empobrece"
+              },
+              {
+                "etiqueta": "Resultado",
+                "expresion": "cuesta que crezca algo nuevo",
+                "detalle": "hay menos alimento"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Ladera con y sin árboles",
+          "enunciado": "Dos cerros reciben la misma lluvia. Uno tiene árboles y el otro está pelado. ¿Cuál pierde más suelo?",
+          "pasos": [
+            "Las raíces del cerro con árboles sujetan la tierra.",
+            "El cerro pelado no tiene qué retenga el suelo.",
+            "Pierde más suelo el **cerro sin árboles**."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué un parque con árboles se siente más fresco en verano?",
+          "respuesta": "Porque la sombra detiene parte del sol y las plantas liberan humedad, lo que baja la temperatura del lugar."
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Amenazas",
+      "subtituloIndice": "Lo que daña a las plantas",
+      "textoVoz": "Conocer las amenazas permite proponer medidas que sí sirvan.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Amenazas frecuentes"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Amenaza",
+            "Qué provoca",
+            "Medida posible"
+          ],
+          "filas": [
+            [
+              "Incendios forestales",
+              "destruyen bosques y casas de animales",
+              "no encender fuego en cerros y avisar a un adulto"
+            ],
+            [
+              "Tala sin control",
+              "menos árboles y más erosión",
+              "usar papel por ambos lados y reciclar"
+            ],
+            [
+              "Basura en el suelo",
+              "contamina y ahoga plantas",
+              "botar los residuos en basureros"
+            ],
+            [
+              "Pisoteo y extracción",
+              "dañan plantas nativas",
+              "caminar por senderos"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Una **medida de cuidado** es una acción concreta, posible de hacer y que resuelve un problema. «Cuidar las plantas» es una idea general; «regar el árbol de la plaza cada semana con mi curso» es una medida concreta."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Mejorar una propuesta",
+          "enunciado": "Un curso escribe: «Hay que cuidar el bosque». ¿Cómo lo convierten en medida concreta?",
+          "pasos": [
+            "Eligen una acción que puedan hacer: plantar tres árboles nativos.",
+            "Definen quién y cuándo: el curso, en la primera semana de septiembre.",
+            "La medida queda así: «Plantaremos tres árboles nativos en el patio en septiembre»."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Proponer algo imposible, como «prohibir el sol». Una buena medida puede hacerla tu curso, tu familia o tu comunidad."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Comunicar",
+      "subtituloIndice": "Comunicar una medida",
+      "textoVoz": "Proponer no basta: hay que contarlo con claridad a otras personas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Un afiche que convenza"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un **afiche** comunica una idea con pocas palabras y una imagen clara. Debe tener un título llamativo, una medida concreta y un dibujo que ayude a recordarla."
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Elige una sola medida para el tema del afiche.",
+            "Escribe un título corto, por ejemplo: «Un árbol, un hogar».",
+            "Dibuja una imagen sencilla que muestre la medida.",
+            "Agrega una frase que explique por qué sirve y dónde se hace."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Parte del afiche",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              "Título",
+              "Planta un árbol nativo"
+            ],
+            [
+              "Imagen",
+              "un niño regando un arbusto"
+            ],
+            [
+              "Frase de apoyo",
+              "Su sombra y sus raíces protegen el suelo"
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "Comunicar bien una medida es explicarla con pocas palabras, una imagen clara y una razón."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Qué le falta a este afiche: «Cuidemos la naturaleza»?",
+          "respuesta": "Una medida concreta, por ejemplo qué hacer, dónde y cuándo, y una imagen que la muestre."
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Plan",
+      "subtituloIndice": "Mi plan de cuidado",
+      "textoVoz": "Con lo aprendido puedes armar un plan para tu casa o colegio.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Tres pasos para empezar"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 4.4 · Plan de cuidado",
+            "pie": "Recorre los pasos para armar tu plan.",
+            "pasos": [
+              {
+                "etiqueta": "Observa",
+                "expresion": "¿Qué plantas hay y cómo están?",
+                "detalle": "anota problemas"
+              },
+              {
+                "etiqueta": "Propón",
+                "expresion": "una acción concreta",
+                "detalle": "con responsables"
+              },
+              {
+                "etiqueta": "Comunica",
+                "expresion": "afiche o charla corta",
+                "detalle": "a tu curso"
+              },
+              {
+                "etiqueta": "Revisa",
+                "expresion": "¿resultó?",
+                "detalle": "mejora si hace falta"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Plan para el patio",
+          "enunciado": "El patio del colegio tiene el pasto seco. ¿Qué plan armas?",
+          "pasos": [
+            "Observas: hay pasto seco y nadie lo riega.",
+            "Propones: un turno semanal de riego con el curso.",
+            "Comunicas con un afiche en el pasillo y revisas en un mes si el pasto reverdeció."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Hacer la acción una sola vez y olvidarla. Cuidar es un hábito que se repite."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Práctica",
+      "subtituloIndice": "Aplica lo aprendido",
+      "textoVoz": "Resuelve cada situación antes de mirar la respuesta.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Práctica del OA 4"
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Nombra dos formas en que una planta ayuda a un animal.",
+          "respuesta": "Le entrega alimento y refugio. También le da oxígeno para respirar."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Un cuaderno, una mesa de madera y una polera de algodón. ¿Qué tienen en común?",
+          "respuesta": "Los tres provienen de plantas: el cuaderno y la mesa de la madera, y la polera de las fibras del algodón."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Un cerro sin árboles se desliza con la lluvia. ¿Qué papel cumplían las plantas?",
+          "respuesta": "Sus raíces sujetaban el suelo y evitaban la erosión."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Escribe una medida concreta para cuidar las plantas de tu colegio.",
+          "respuesta": "Por ejemplo: formar un turno semanal para regar y no pisar los jardines."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Qué debe tener un afiche para comunicar bien una medida?",
+          "respuesta": "Un título corto, una imagen clara y una medida concreta con su razón."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Resumen",
+          "parrafos": [
+            "Las plantas entregan alimento, oxígeno y protección del suelo. Para cuidarlas hay que proponer medidas concretas y comunicarlas con claridad."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia para el OA 4. Referencias de alcance: Mineduc, Texto del estudiante de Ciencias Naturales 3.º básico; Santillana, Casa del Saber Ciencias Naturales 3.º."
+        }
+      ]
+    }
+  ]
+}
