@@ -1,0 +1,443 @@
+{
+  "id": "his-3b-oa3",
+  "oaId": "his-3b-oa3",
+  "curso": "3.º Básico",
+  "asignatura": "Historia, Geografía y Ciencias Sociales",
+  "capituloEtiqueta": "Capítulo 1 · Griegos y romanos: lo que nos dejaron",
+  "fuenteMineduc": "Currículum Mineduc, Historia, Geografía y Ciencias Sociales 3.º Básico, OA 3. Referencias: Texto del estudiante y Casa del Saber Santillana.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Para comenzar",
+      "subtituloIndice": "Qué es un legado y qué vas a lograr",
+      "textoVoz": "Hace mucho tiempo vivieron los griegos y los romanos. Muchas cosas que usamos hoy vienen de ellos. En esta guía aprenderás a explicar esa herencia con ejemplos.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "1",
+          "etiquetaUnidad": "Historia · OA 3",
+          "titulo": "Griegos y romanos: lo que nos dejaron"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Cuando votas en el curso, ves un partido de fútbol o lees una palabra como «biblioteca», estás usando ideas que nacieron hace más de dos mil años."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Sabes que el pasado ayuda a entender el presente.",
+            "Has visto columnas en edificios y estatuas en plazas.",
+            "Reconoces que las personas de distintos lugares se relacionan y se influyen."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Explicar con ejemplos cómo griegos y romanos influyeron en nuestro presente.",
+            "Reconocer ese legado en palabras, leyes, deportes y construcciones.",
+            "Entender que la sociedad actual se construyó con el aporte de muchos pueblos."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un **legado** es lo que un pueblo deja a quienes vienen después: ideas, costumbres, obras o palabras. La **Antigüedad** es la época en que vivieron los griegos y los romanos, muy lejos en el tiempo."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 1.1 · De ayer a hoy",
+            "pie": "Una idea antigua puede seguir viva en algo de hoy.",
+            "nodos": [
+              {
+                "titulo": "Griegos",
+                "detalle": "Democracia, Juegos Olímpicos, teatro y filosofía"
+              },
+              {
+                "titulo": "Romanos",
+                "detalle": "Leyes escritas, república, caminos y latín"
+              },
+              {
+                "titulo": "Hoy",
+                "detalle": "Votamos, practicamos deportes y hablamos español"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Dónde y cuándo",
+      "subtituloIndice": "Dos pueblos del Mediterráneo",
+      "textoVoz": "Griegos y romanos vivieron alrededor del mar Mediterráneo. Primero destacó Grecia y después Roma, que conquistó un territorio enorme.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Un mar que unió a los pueblos"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los antiguos **griegos** vivían en la península de Grecia y en muchas islas, al sureste de Europa. Su territorio era montañoso, así que formaron **polis**, que eran ciudades con gobierno propio. Los **romanos** vivían en la península de Italia. Desde la ciudad de Roma crecieron hasta dominar casi todas las costas del mar **Mediterráneo**."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "linea_tiempo",
+            "rotulo": "Figura 1.2 · Una línea de tiempo aproximada",
+            "pie": "Las fechas son generales y marcan momentos importantes.",
+            "hitos": [
+              {
+                "fecha": "776 a. C.",
+                "titulo": "Primeros Juegos Olímpicos",
+                "detalle": "Según la tradición, se celebran en Olimpia, en Grecia."
+              },
+              {
+                "fecha": "508 a. C.",
+                "titulo": "Democracia en Atenas",
+                "detalle": "Los ciudadanos comienzan a decidir en una asamblea."
+              },
+              {
+                "fecha": "509 a. C.",
+                "titulo": "República romana",
+                "detalle": "Roma deja de tener reyes y elige autoridades."
+              },
+              {
+                "fecha": "27 a. C.",
+                "titulo": "Imperio romano",
+                "detalle": "Augusto se convierte en el primer emperador."
+              },
+              {
+                "fecha": "476 d. C.",
+                "titulo": "Fin del Imperio romano de Occidente",
+                "detalle": "Termina el gobierno romano en la parte occidental."
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Creer que griegos y romanos eran el mismo pueblo. Eran distintos, con idiomas diferentes: los griegos hablaban griego y los romanos hablaban latín. Los romanos admiraron a los griegos y aprendieron mucho de ellos."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Qué significa a. C.?",
+          "respuesta": "Significa antes de Cristo. Las fechas a. C. se cuentan hacia atrás: 776 a. C. ocurrió antes que 508 a. C."
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Legado griego",
+      "subtituloIndice": "Democracia, deporte, teatro y saber",
+      "textoVoz": "Los griegos nos dejaron la democracia, los Juegos Olímpicos, el teatro y muchas palabras. Estas ideas siguen presentes en la vida actual.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Gobernar entre todos"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En Atenas se inventó la **democracia**, palabra que significa «gobierno del pueblo». Los ciudadanos se reunían en una asamblea, opinaban y votaban las decisiones. Hoy en Chile también votamos para elegir autoridades, aunque ahora pueden votar mujeres y hombres adultos, y entonces solo votaban algunos hombres."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Deporte y espectáculo"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Cada cuatro años los griegos celebraban competencias en la ciudad de **Olimpia**. De ahí vienen los **Juegos Olímpicos** actuales, que reúnen a deportistas de todo el mundo. También inventaron el **teatro**, con obras tristes llamadas tragedias y obras divertidas llamadas comedias."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Palabras y conocimientos"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "**Palabras**: «teléfono», «biblioteca», «geografía» y «democracia» nacen del griego.",
+            "**Matemática**: sabios como Euclides estudiaron las figuras y crearon la geometría.",
+            "**Arquitectura**: las columnas de templos griegos se copian en edificios públicos."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "El legado griego está en cómo decidimos juntos, en cómo competimos en el deporte y en muchas palabras que usamos a diario."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Legado romano",
+      "subtituloIndice": "Leyes, república, obras y lengua",
+      "textoVoz": "Los romanos nos dejaron leyes escritas, la idea de república, caminos, puentes y acueductos, y el latín, del que nace el español.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Leyes que valen para todos"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los romanos escribieron sus leyes para que todos las conocieran. De su **derecho** viene la idea de que una persona es inocente mientras no se pruebe lo contrario. En la **república**, el pueblo elegía a sus autoridades, y el **Senado** discutía los asuntos importantes. Chile también tiene un Senado, que junto con la Cámara de Diputados hace las leyes."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Ingenieros del mundo antiguo"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los romanos construyeron **caminos** de piedra que unían sus ciudades, **puentes** y **acueductos**, que llevaban agua desde lejos hasta las ciudades. Muchas de esas obras todavía están en pie. Por eso se decía que todos los caminos llevaban a Roma."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Una lengua que se transformó"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El **latín**, idioma de Roma, cambió con los siglos y dio origen al español, al italiano, al francés y al portugués. Por eso reconoces parecidos entre «agua» y «aqua», o entre «madre» y «mater». Los romanos también nos dejaron los **números romanos**, que se ven en relojes y en nombres de siglos, y meses como julio y agosto, que recuerdan a Julio César y a Augusto."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Legado romano",
+            "Cómo lo vemos hoy"
+          ],
+          "filas": [
+            [
+              "Senado",
+              "El Senado de Chile en Valparaíso"
+            ],
+            [
+              "Latín",
+              "El español y otras lenguas"
+            ],
+            [
+              "Coliseo",
+              "Estadios y arenas deportivas"
+            ],
+            [
+              "Acueductos",
+              "Tuberías y redes de agua potable"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Nuestro presente",
+      "subtituloIndice": "Un mundo construido entre muchos pueblos",
+      "textoVoz": "Griegos y romanos no son los únicos que influyeron en nuestro presente. Nuestra sociedad nace de la mezcla de muchas culturas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejemplos concretos en Chile"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Elemento de hoy",
+            "Origen antiguo"
+          ],
+          "filas": [
+            [
+              "Votar en una elección",
+              "Asamblea de Atenas"
+            ],
+            [
+              "Juegos Olímpicos",
+              "Competencias de Olimpia"
+            ],
+            [
+              "La palabra «biblioteca»",
+              "Palabra griega"
+            ],
+            [
+              "Las leyes escritas",
+              "Derecho romano"
+            ],
+            [
+              "Puentes y caminos pavimentados",
+              "Obras romanas"
+            ]
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "No solo griegos y romanos"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Nuestra sociedad también se construyó con el aporte de los **pueblos originarios** de América, como mapuche, aymara y rapanui, con la herencia de los españoles y con el trabajo de personas que llegaron de otros países. Por ejemplo, los árabes difundieron en Europa los números que usamos hoy, del 0 al 9. Cada cultura aportó algo, y entre todas formaron la sociedad actual."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "El presente es una mezcla de herencias. Para explicar una influencia hay que nombrar qué viene del pasado, qué hay hoy y cómo se conectan."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué es importante conocer estos aportes?",
+          "respuesta": "Porque nos ayuda a entender de dónde vienen nuestras costumbres y a valorar a todas las culturas que las crearon."
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Explicar con ejemplos",
+      "subtituloIndice": "Un método en tres pasos",
+      "textoVoz": "Para explicar una influencia del pasado se nombra el elemento de hoy, se busca su origen y se unen ambos con la palabra porque.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cómo explicar una influencia"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 1.3 · Tres pasos",
+            "pie": "Con estos pasos ordenas la explicación.",
+            "pasos": [
+              {
+                "etiqueta": "Nombra",
+                "expresion": "un elemento de hoy",
+                "detalle": "por ejemplo, votar en el curso"
+              },
+              {
+                "etiqueta": "Busca",
+                "expresion": "su origen antiguo",
+                "detalle": "la asamblea de Atenas"
+              },
+              {
+                "etiqueta": "Une",
+                "expresion": "con la palabra porque",
+                "detalle": "explica cómo se parecen"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo resuelto 1 · Una palabra",
+          "enunciado": "Explica la influencia griega en la palabra «teléfono».",
+          "pasos": [
+            "Elemento de hoy: la palabra «teléfono».",
+            "Origen: viene del griego, de palabras que significan «lejos» y «sonido».",
+            "Explicación: usamos esa palabra porque los griegos la crearon y nuestro idioma la conservó."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo resuelto 2 · Una obra",
+          "enunciado": "Explica la influencia romana en un acueducto.",
+          "pasos": [
+            "Elemento de hoy: las tuberías que llevan agua a las casas.",
+            "Origen: los acueductos romanos llevaban agua a las ciudades.",
+            "Explicación: hoy se lleva agua a las casas porque los romanos mostraron que se podía transportar desde lejos."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Decir que griegos y romanos lo inventaron todo desde cero. Los romanos aprendieron de los griegos y de los etruscos, y todos los pueblos toman ideas de otros y las mejoran."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Practica",
+      "subtituloIndice": "Ejercicios nuevos para aplicar",
+      "textoVoz": "Ahora practicarás con ejercicios propios. Resuelve cada uno sin mirar las respuestas y después revisa en la página siguiente.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejercicios"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Lee con atención y responde en tu cuaderno."
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Une cada elemento con su origen: a) Juegos Olímpicos, b) Senado, c) democracia, d) latín.",
+            "Completa: el pueblo que vivía en la península itálica eran los ________.",
+            "Escribe dos palabras que usemos hoy y que vengan del griego.",
+            "Explica con el método de tres pasos cómo los Juegos Olímpicos actuales vienen de Grecia.",
+            "Escribe un aporte de un pueblo originario de América que forme parte de nuestra sociedad.",
+            "¿Por qué decimos que nuestra sociedad se construyó entre muchas culturas?"
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Recuerda",
+          "parrafos": [
+            "Una buena respuesta nombra el elemento de hoy, el origen antiguo y usa la palabra porque."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Respuestas",
+      "subtituloIndice": "Revisión y síntesis",
+      "textoVoz": "Revisa tus respuestas y repasa lo esencial: legado griego, legado romano y el aporte de muchas culturas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "a) griegos, b) romanos, c) griegos, d) romanos.",
+            "romanos.",
+            "Por ejemplo: «teléfono» y «biblioteca». También sirven «geografía» y «democracia».",
+            "Elemento de hoy: los Juegos Olímpicos. Origen: las competencias de Olimpia. Explicación: hoy se celebran cada cuatro años porque los griegos empezaron esa costumbre.",
+            "Ejemplo: los pueblos originarios desarrollaron el cultivo de la papa y del maíz, alimentos que hoy comemos en todo el mundo.",
+            "Porque griegos, romanos, pueblos originarios, españoles y otras personas aportaron ideas, palabras y costumbres."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Concepto",
+            "Para recordar"
+          ],
+          "filas": [
+            [
+              "Griegos",
+              "Democracia, Olimpia, teatro, palabras"
+            ],
+            [
+              "Romanos",
+              "Leyes escritas, república, caminos, latín"
+            ],
+            [
+              "Legado",
+              "Lo que un pueblo deja a los que vienen después"
+            ],
+            [
+              "Explicar",
+              "Elemento de hoy, origen y porque"
+            ]
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia. Referencias de alcance: Casa del Saber Santillana, Sociedad 3.º; texto escolar del Mineduc. OA 3."
+        }
+      ]
+    }
+  ]
+}

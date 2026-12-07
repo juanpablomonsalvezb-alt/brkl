@@ -1,0 +1,443 @@
+{
+  "id": "his-3b-oa7",
+  "oaId": "his-3b-oa7",
+  "curso": "3.º Básico",
+  "asignatura": "Historia, Geografía y Ciencias Sociales",
+  "capituloEtiqueta": "Capítulo 3 · El planeta Tierra: continentes, océanos y líneas imaginarias",
+  "fuenteMineduc": "Currículum Mineduc, Historia, Geografía y Ciencias Sociales 3.º Básico, OA 7. Referencias: Texto del estudiante y Casa del Saber Santillana.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Para comenzar",
+      "subtituloIndice": "El planeta en un mapa",
+      "textoVoz": "En esta guía aprenderás a leer un mapa del mundo. Distinguirás los continentes, los océanos y las líneas que ayudan a ubicar lugares.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "3",
+          "etiquetaUnidad": "Geografía · OA 7",
+          "titulo": "El planeta Tierra: continentes, océanos y líneas imaginarias"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Para encontrar un tesoro hace falta un buen mapa. Para encontrar cualquier lugar del planeta también, y además hay que conocer las líneas que lo recorren."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Sabes que la Tierra es redonda como una pelota.",
+            "Usas los puntos cardinales: norte, sur, este y oeste.",
+            "Has visto un globo terráqueo o un mapa del mundo."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Nombrar y ubicar los continentes y los océanos.",
+            "Reconocer el ecuador, los trópicos y los polos.",
+            "Decir en qué hemisferios queda un lugar, como Chile."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un **globo terráqueo** es un modelo redondo de la Tierra. Un **planisferio** es un mapa que muestra toda la Tierra en una superficie plana. Ambos usan **líneas imaginarias**: no existen en el suelo, pero están dibujadas para ubicarnos."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 3.1 · Para ubicarse en la Tierra",
+            "pie": "Tres ideas que se combinan.",
+            "nodos": [
+              {
+                "titulo": "Continentes y océanos",
+                "detalle": "Las grandes tierras y aguas"
+              },
+              {
+                "titulo": "Líneas imaginarias",
+                "detalle": "Ecuador, trópicos y meridiano de Greenwich"
+              },
+              {
+                "titulo": "Hemisferios",
+                "detalle": "Mitades del planeta"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Continentes y océanos",
+      "subtituloIndice": "Las tierras y las aguas del planeta",
+      "textoVoz": "La Tierra tiene seis continentes y cinco océanos. Los océanos cubren más superficie que las tierras.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Seis continentes"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un **continente** es una gran porción de tierra rodeada de agua. Los seis continentes son **América, Europa, Asia, África, Oceanía y Antártica**. Asia es el más grande. Chile está en América, en el sur del continente."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Cinco océanos"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un **océano** es una enorme masa de agua salada. Son cinco: **Pacífico, Atlántico, Índico, Glacial Ártico y Glacial Antártico**. El Pacífico es el más grande y baña la costa de Chile, que queda al oeste del país."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Continente",
+            "Dato para recordar"
+          ],
+          "filas": [
+            [
+              "América",
+              "Incluye a Chile; la recorre la cordillera de los Andes"
+            ],
+            [
+              "Europa",
+              "Al norte del mar Mediterráneo"
+            ],
+            [
+              "Asia",
+              "El más grande de todos"
+            ],
+            [
+              "África",
+              "Cruzado por el ecuador"
+            ],
+            [
+              "Oceanía",
+              "Australia y muchas islas"
+            ],
+            [
+              "Antártica",
+              "Cubierta de hielo, en el polo sur"
+            ]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Confundir país con continente. Chile es un país; América es el continente donde está Chile."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "El ecuador y los hemisferios",
+      "subtituloIndice": "Dividir el planeta en mitades",
+      "textoVoz": "El ecuador divide la Tierra en hemisferio norte y sur. El meridiano de Greenwich la divide en oriente y occidente.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "La línea del ecuador"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La **línea del ecuador** rodea la Tierra por la mitad, igual que un cinturón. Divide el planeta en dos **hemisferios**: el **hemisferio norte**, arriba, y el **hemisferio sur**, abajo. Chile está en el hemisferio sur."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "El meridiano de Greenwich"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Otra línea imaginaria va de un polo al otro y pasa por la ciudad de Greenwich, en Inglaterra. Se llama **meridiano de Greenwich** y divide la Tierra en **hemisferio oriental**, al este, y **hemisferio occidental**, al oeste. Chile está en el hemisferio occidental."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 3.2 · Cuatro hemisferios",
+            "pie": "Un lugar siempre queda en dos hemisferios a la vez.",
+            "nodos": [
+              {
+                "titulo": "Norte",
+                "detalle": "Arriba del ecuador"
+              },
+              {
+                "titulo": "Sur",
+                "detalle": "Abajo del ecuador"
+              },
+              {
+                "titulo": "Oriental",
+                "detalle": "Al este de Greenwich"
+              },
+              {
+                "titulo": "Occidental",
+                "detalle": "Al oeste de Greenwich"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿En qué dos hemisferios está Chile?",
+          "respuesta": "En el hemisferio sur y en el hemisferio occidental."
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Trópicos y polos",
+      "subtituloIndice": "Otras líneas importantes",
+      "textoVoz": "Los trópicos y los círculos polares son líneas paralelas al ecuador. En los extremos del planeta están los polos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Trópicos"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Hay dos **trópicos**, a unos 23 grados del ecuador. Al norte está el **trópico de Cáncer** y al sur el **trópico de Capricornio**. El trópico de Capricornio pasa por el norte de Chile. La zona entre ambos trópicos es la más calurosa del planeta."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Círculos polares y polos"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Hay dos **círculos polares**, a unos 66 grados del ecuador: el **círculo polar ártico**, al norte, y el **círculo polar antártico**, al sur. Los extremos de la Tierra son el **polo norte** y el **polo sur**, donde hace muchísimo frío."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Línea",
+            "Dónde está",
+            "Hemisferio"
+          ],
+          "filas": [
+            [
+              "Ecuador",
+              "En el centro, a 0 grados",
+              "Divide norte y sur"
+            ],
+            [
+              "Trópico de Cáncer",
+              "Unos 23 grados al norte",
+              "Norte"
+            ],
+            [
+              "Trópico de Capricornio",
+              "Unos 23 grados al sur",
+              "Sur"
+            ],
+            [
+              "Círculo polar ártico",
+              "Unos 66 grados al norte",
+              "Norte"
+            ],
+            [
+              "Círculo polar antártico",
+              "Unos 66 grados al sur",
+              "Sur"
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "Las líneas paralelas se ordenan desde el ecuador hasta los polos: ecuador, trópico, círculo polar y polo."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Leer un mapa",
+      "subtituloIndice": "Pistas para ubicar lugares",
+      "textoVoz": "Un mapa se lee con el título, la leyenda y la rosa de los vientos. Con las líneas imaginarias se ubica un lugar con exactitud.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Partes de un mapa"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El **título** dice qué muestra el mapa. La **leyenda** explica los colores y símbolos. La **rosa de los vientos** muestra el norte, el sur, el este y el oeste. Con ellas puedes saber qué es cada cosa y hacia dónde queda."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Ubicar con líneas"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La **latitud** dice qué tan lejos del ecuador está un lugar, hacia el norte o hacia el sur. La **longitud** dice qué tan lejos está de Greenwich, hacia el este o hacia el oeste. Por ejemplo, Santiago está a unos 33 grados de latitud sur y 70 grados de longitud oeste."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 3.3 · Ubicar un lugar",
+            "pie": "Siempre sigue este orden.",
+            "pasos": [
+              {
+                "etiqueta": "Mira",
+                "expresion": "el título y la leyenda",
+                "detalle": "para saber qué muestra el mapa"
+              },
+              {
+                "etiqueta": "Busca",
+                "expresion": "el ecuador y Greenwich",
+                "detalle": "son las líneas de partida"
+              },
+              {
+                "etiqueta": "Responde",
+                "expresion": "hemisferio y continente",
+                "detalle": "por ejemplo, sur y occidental"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Creer que el norte siempre está arriba en cualquier dibujo. Revisa la rosa de los vientos: en casi todos los mapas el norte está arriba, pero conviene comprobarlo."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Ejemplos resueltos",
+      "subtituloIndice": "Ubicar paso a paso",
+      "textoVoz": "Resolvemos dos ejemplos: ubicar un país en un mapa y decir en qué hemisferios queda un lugar.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Dos ejemplos"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo resuelto 1 · Brasil",
+          "enunciado": "Ubica a Brasil usando continentes y hemisferios.",
+          "pasos": [
+            "Brasil está en el continente América, en la parte sur.",
+            "El ecuador pasa por el norte de Brasil, así que casi todo el país queda al sur.",
+            "Está al oeste de Greenwich, así que queda en el hemisferio occidental.",
+            "Conclusión: Brasil está en América, casi todo en el hemisferio sur y en el occidental."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo resuelto 2 · Un lugar de África",
+          "enunciado": "Un lugar está a 10 grados al norte del ecuador y a 5 grados al este de Greenwich. ¿En qué hemisferios queda?",
+          "pasos": [
+            "Está al norte del ecuador: hemisferio norte.",
+            "Está al este de Greenwich: hemisferio oriental.",
+            "Conclusión: queda en el hemisferio norte y en el oriental."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo resuelto 3 · Clasificar líneas",
+          "enunciado": "¿Qué línea queda más cerca del polo sur: el trópico de Capricornio o el círculo polar antártico?",
+          "pasos": [
+            "El trópico de Capricornio está a unos 23 grados del ecuador.",
+            "El círculo polar antártico está a unos 66 grados.",
+            "Conclusión: el círculo polar antártico queda más cerca del polo sur."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Practica",
+      "subtituloIndice": "Ejercicios nuevos para aplicar",
+      "textoVoz": "Ahora practicarás con ejercicios propios. Resuelve cada uno sin mirar las respuestas y después revisa en la página siguiente.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejercicios"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Lee con atención y responde en tu cuaderno."
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Nombra los seis continentes.",
+            "Nombra los cinco océanos.",
+            "Marca verdadero o falso: «El ecuador divide a la Tierra en hemisferio oriental y occidental». Corrígela si es falsa.",
+            "Un lugar está a 20 grados al sur del ecuador y a 60 grados al oeste de Greenwich. ¿En qué hemisferios queda?",
+            "¿En qué continente y en qué hemisferios está Chile? Escríbelo en una frase.",
+            "¿Para qué sirve la leyenda de un mapa?"
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Recuerda",
+          "parrafos": [
+            "Para ubicar un lugar piensa primero en el continente y después en los hemisferios."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Respuestas",
+      "subtituloIndice": "Revisión y síntesis",
+      "textoVoz": "Revisa tus respuestas y repasa lo esencial: continentes, océanos, hemisferios, trópicos y polos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "América, Europa, Asia, África, Oceanía y Antártica.",
+            "Pacífico, Atlántico, Índico, Glacial Ártico y Glacial Antártico.",
+            "Falso. El ecuador divide en hemisferio norte y sur; Greenwich divide en oriental y occidental.",
+            "Hemisferio sur y hemisferio occidental.",
+            "Chile está en el continente americano, en el hemisferio sur y en el occidental.",
+            "Sirve para explicar el significado de los colores y los símbolos del mapa."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Concepto",
+            "Para recordar"
+          ],
+          "filas": [
+            [
+              "Continentes",
+              "Seis: América, Europa, Asia, África, Oceanía, Antártica"
+            ],
+            [
+              "Océanos",
+              "Cinco: Pacífico, Atlántico, Índico, Glacial Ártico, Glacial Antártico"
+            ],
+            [
+              "Ecuador",
+              "Divide norte y sur"
+            ],
+            [
+              "Greenwich",
+              "Divide oriente y occidente"
+            ],
+            [
+              "Trópicos y polos",
+              "Cáncer y Capricornio, círculos polares y polos"
+            ]
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia. Referencias de alcance: Casa del Saber Santillana, Sociedad 3.º; texto escolar del Mineduc. OA 7."
+        }
+      ]
+    }
+  ]
+}

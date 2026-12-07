@@ -401,11 +401,11 @@ const MALLA_3B_CURADA: AsignaturaJson[] = [
     slug: "historia",
     nombre: "Historia, Geografía y Ciencias Sociales",
     oas: [
-      { oaCodigo: "OA 3", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Explicar, a través de ejemplos concretos, cómo diferentes culturas y pueblos (como griegos y romanos de", nucleoExamen: true, estado: "pendiente" },
-      { oaCodigo: "OA 4", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Comparar modos de vida de la Antigüedad con el propio, considerando costumbres, trabajos y oficios", nucleoExamen: true, estado: "pendiente" },
-      { oaCodigo: "OA 7", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Distinguir hemisferios, círculo del Ecuador, trópicos, polos, continentes y océanos del planeta en mapas", nucleoExamen: true, estado: "pendiente" },
-      { oaCodigo: "OA 8", semestre: "S2", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Identificar y ubicar en mapas las principales zonas climáticas del mundo, y dar ejemplos de distintos", nucleoExamen: true, estado: "pendiente" },
-      { oaCodigo: "OA 14", semestre: "S2", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Reconocer que los niños tienen derechos que les permiten recibir un cuidado especial por parte de la", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 3", oaId: "his-3b-oa3", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Legado de griegos y romanos", nucleoExamen: true, estado: "listo" },
+      { oaCodigo: "OA 4", oaId: "his-3b-oa4", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Modos de vida: Antigüedad y hoy", nucleoExamen: true, estado: "listo" },
+      { oaCodigo: "OA 7", oaId: "his-3b-oa7", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Continentes, océanos y líneas imaginarias", nucleoExamen: true, estado: "listo" },
+      { oaCodigo: "OA 8", oaId: "his-3b-oa8", semestre: "S2", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Zonas climáticas", nucleoExamen: true, estado: "listo" },
+      { oaCodigo: "OA 14", oaId: "his-3b-oa14", semestre: "S2", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Derechos de niñas y niños", nucleoExamen: true, estado: "listo" },
     ],
   },
 ];

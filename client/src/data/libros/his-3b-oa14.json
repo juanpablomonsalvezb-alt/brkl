@@ -1,0 +1,403 @@
+{
+  "id": "his-3b-oa14",
+  "oaId": "his-3b-oa14",
+  "curso": "3.º Básico",
+  "asignatura": "Historia, Geografía y Ciencias Sociales",
+  "capituloEtiqueta": "Capítulo 5 · Derechos de la infancia",
+  "fuenteMineduc": "Currículum Mineduc, Historia, Geografía y Ciencias Sociales 3.º Básico, OA 14. Referencias: Texto del estudiante y Casa del Saber Santillana.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Para comenzar",
+      "subtituloIndice": "Niñas y niños con derechos",
+      "textoVoz": "En esta guía aprenderás qué son los derechos de la infancia. Verás quién los protege y cómo reconocer cuándo se respetan.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "5",
+          "etiquetaUnidad": "Formación ciudadana · OA 14",
+          "titulo": "Derechos de la infancia"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Ir al colegio, ir al médico cuando estás enfermo o jugar con tus amigos no son favores. Son derechos que tienes por ser niño o niña."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Sabes que en la familia y en el colegio hay normas.",
+            "Has ido al médico o al colegio.",
+            "Sabes que debes cuidar a los demás y ser respetuoso."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Explicar qué es un derecho y qué es un deber.",
+            "Reconocer derechos como educación, salud, vida y familia.",
+            "Explicar por qué los niños reciben un cuidado especial."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un **derecho** es algo que toda persona puede tener y que los demás deben respetar. Un **deber** es una responsabilidad que tenemos con los demás. Los derechos y los deberes van juntos."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 5.1 · Quién cuida mis derechos",
+            "pie": "Entre todos protegemos a la infancia.",
+            "nodos": [
+              {
+                "titulo": "Familia",
+                "detalle": "Cuida, alimenta y educa"
+              },
+              {
+                "titulo": "Escuela y comunidad",
+                "detalle": "Enseñan y acompañan"
+              },
+              {
+                "titulo": "Estado",
+                "detalle": "Hace leyes y crea servicios"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Derechos y deberes",
+      "subtituloIndice": "Dos caras de una moneda",
+      "textoVoz": "Los derechos son condiciones para vivir bien y los deberes son lo que hacemos para convivir bien. Se necesitan unos a otros.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Qué son los derechos"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los derechos son **universales**, es decir, valen para todas las personas del mundo, sin importar su color de piel, su idioma, su religión o dónde vivan. También son **inalienables**: nadie puede quitártelos."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Qué son los deberes"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Cuando tienes derecho a opinar, tienes el deber de escuchar a los demás. Cuando tienes derecho a estudiar, tienes el deber de cumplir con tus tareas. Cuando tienes derecho a jugar, tienes el deber de cuidar los espacios que usas."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Derecho",
+            "Deber que lo acompaña"
+          ],
+          "filas": [
+            [
+              "Opinar",
+              "Escuchar con respeto"
+            ],
+            [
+              "Estudiar",
+              "Cumplir con las tareas y los materiales"
+            ],
+            [
+              "Jugar",
+              "Cuidar la plaza y respetar turnos"
+            ],
+            [
+              "Ser cuidado",
+              "Cuidar de otros y cuidarte tú"
+            ]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Pensar que los derechos se pierden por portarse mal. Los derechos no se quitan como castigo: se respetan siempre."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "La Convención",
+      "subtituloIndice": "Un acuerdo del mundo para la infancia",
+      "textoVoz": "Los países acordaron una Convención sobre los Derechos del Niño. Chile la aprobó en 1990 y por eso se compromete a cumplirla.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Un acuerdo internacional"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En 1989 la **Organización de las Naciones Unidas** aprobó la **Convención sobre los Derechos del Niño**, un acuerdo que reúne los derechos de niñas y niños del mundo. Chile la aprobó en 1990. Eso quiere decir que el país se comprometió a respetar esos derechos y a crear leyes y servicios para cumplirlos."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "linea_tiempo",
+            "rotulo": "Figura 5.2 · Una línea de tiempo",
+            "pie": "Fechas clave para recordar.",
+            "hitos": [
+              {
+                "fecha": "1989",
+                "titulo": "Convención aprobada",
+                "detalle": "La ONU aprueba la Convención sobre los Derechos del Niño."
+              },
+              {
+                "fecha": "1990",
+                "titulo": "Chile la aprueba",
+                "detalle": "El país se compromete a cumplirla."
+              },
+              {
+                "fecha": "20 de noviembre",
+                "titulo": "Día del Niño",
+                "detalle": "Se recuerdan los derechos de la infancia."
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "Los niños y las niñas tienen derechos propios, reconocidos por el mundo y por Chile, y los adultos y el Estado deben hacerlos cumplir."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Los derechos principales",
+      "subtituloIndice": "Qué necesitas para crecer bien",
+      "textoVoz": "Entre los derechos más importantes están la vida, la salud, la educación, tener una familia, un nombre, el juego y la protección.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Los derechos principales"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "**Derecho a la vida, a la salud y a la alimentación**: crecer sano, comer bien, vivir en un lugar seguro y recibir atención médica y vacunas.",
+            "**Derecho a la educación**: ir al colegio y aprender.",
+            "**Derecho a una familia y a un nombre**: ser cuidado, tener una identidad y una nacionalidad.",
+            "**Derecho al juego y al descanso**: jugar, descansar y participar en actividades culturales.",
+            "**Derecho a opinar**: expresar tus ideas y ser escuchado.",
+            "**Derecho a la protección**: no sufrir maltrato, abuso ni abandono."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Qué derecho se respeta cuando te vacunan?",
+          "respuesta": "El derecho a la salud, porque se cuida tu cuerpo para que no te enfermes."
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Cuidado especial",
+      "subtituloIndice": "Por qué los niños necesitan protección",
+      "textoVoz": "Los niños y las niñas están creciendo y dependen de los adultos. Por eso reciben un cuidado especial de la familia, la escuela y el Estado.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Por qué un cuidado especial"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los niños todavía no pueden cuidarse solos ni conseguir alimento, abrigo o atención médica. Por eso los adultos tienen la responsabilidad de protegerlos. La **sociedad** también debe asegurar que crezcan sanos y seguros."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Quién ayuda"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Quién",
+            "Qué hace"
+          ],
+          "filas": [
+            [
+              "Familia",
+              "Alimenta, cuida y da afecto"
+            ],
+            [
+              "Escuela",
+              "Enseña y cuida a sus estudiantes"
+            ],
+            [
+              "Defensoría de la Niñez",
+              "Vela por los derechos de niñas y niños en Chile"
+            ],
+            [
+              "Servicio de Protección Especializada",
+              "Protege a niños cuyos derechos fueron vulnerados"
+            ],
+            [
+              "Unicef",
+              "Organismo de la ONU que ayuda a la infancia en el mundo"
+            ]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Qué hacer si un derecho no se respeta",
+          "parrafos": [
+            "Cuéntaselo a un adulto de confianza, como tu familia, tu profesor o tu profesora. También puedes llamar al 147, una línea que atiende a niños y niñas."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Reconocer situaciones",
+      "subtituloIndice": "Leer un caso paso a paso",
+      "textoVoz": "Para saber si un derecho se respeta, se lee el caso, se nombra el derecho y se decide si se cumple o se vulnera.",
+      "bloques": [
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 5.3 · Cómo analizar un caso",
+            "pie": "Sigue siempre el mismo orden.",
+            "pasos": [
+              {
+                "etiqueta": "Lee",
+                "expresion": "qué pasó",
+                "detalle": "los hechos"
+              },
+              {
+                "etiqueta": "Nombra",
+                "expresion": "el derecho en juego",
+                "detalle": "salud, educación, opinión..."
+              },
+              {
+                "etiqueta": "Decide",
+                "expresion": "si se respeta o se vulnera",
+                "detalle": "y explica por qué"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo resuelto 1 · Un derecho que se respeta",
+          "enunciado": "Ana tiene fiebre y su mamá la lleva al consultorio. ¿Qué derecho se respeta?",
+          "pasos": [
+            "Qué pasó: Ana recibe atención médica.",
+            "Derecho: derecho a la salud.",
+            "Decisión: se respeta, porque Ana recibe el cuidado que necesita."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo resuelto 2 · Un derecho que se vulnera",
+          "enunciado": "Un curso decide un paseo sin preguntar a los niños. ¿Qué derecho se vulnera?",
+          "pasos": [
+            "Qué pasó: nadie pidió la opinión de los niños.",
+            "Derecho: derecho a opinar.",
+            "Decisión: se vulnera, porque debieron escucharlos antes de decidir."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Creer que solo los adultos pueden decidir todo. Los niños tienen derecho a opinar sobre lo que les afecta, y los adultos deben escucharlos."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Practica",
+      "subtituloIndice": "Ejercicios nuevos para aplicar",
+      "textoVoz": "Ahora practicarás con ejercicios propios. Resuelve cada uno sin mirar las respuestas y después revisa en la página siguiente.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejercicios"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Lee con atención y responde en tu cuaderno."
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Escribe con tus palabras qué es un derecho y qué es un deber.",
+            "Marca verdadero o falso: «Un niño que se porta mal pierde sus derechos». Corrígela si es falsa.",
+            "Une cada situación con su derecho: a) Pedro va a la escuela, b) Sofía juega en la plaza, c) Luis opina en la asamblea de curso.",
+            "Escribe un deber que acompañe el derecho a jugar.",
+            "Nombra dos personas o instituciones que cuidan los derechos de la infancia.",
+            "¿Qué harías si ves que a un compañero no se le respeta un derecho?"
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Recuerda",
+          "parrafos": [
+            "Para analizar un caso: lee qué pasó, nombra el derecho y decide si se respeta."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Respuestas",
+      "subtituloIndice": "Revisión y síntesis",
+      "textoVoz": "Revisa tus respuestas y repasa lo esencial: derechos, deberes, Convención e instituciones que protegen a la infancia.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Un derecho es algo que toda persona puede tener y que los demás deben respetar; un deber es una responsabilidad que tenemos con los demás.",
+            "Falso. Los derechos no se pierden por portarse mal; siempre se respetan.",
+            "a) educación, b) juego, c) opinar.",
+            "Cuidar la plaza y respetar los turnos de los demás.",
+            "Ejemplo: la familia y la escuela; también la Defensoría de la Niñez y Unicef.",
+            "Contarle a un adulto de confianza, como mi profesora o mi familia, para que ayude."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Concepto",
+            "Para recordar"
+          ],
+          "filas": [
+            [
+              "Derecho",
+              "Algo que todos tenemos y se debe respetar"
+            ],
+            [
+              "Deber",
+              "Responsabilidad con los demás"
+            ],
+            [
+              "Convención",
+              "1989 ONU, Chile en 1990"
+            ],
+            [
+              "Cuidado especial",
+              "Familia, escuela y Estado protegen a la infancia"
+            ]
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia. Referencias de alcance: Casa del Saber Santillana, Sociedad 3.º; texto escolar del Mineduc. OA 14."
+        }
+      ]
+    }
+  ]
+}

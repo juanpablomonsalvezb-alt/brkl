@@ -1,0 +1,403 @@
+{
+  "id": "his-3b-oa8",
+  "oaId": "his-3b-oa8",
+  "curso": "3.º Básico",
+  "asignatura": "Historia, Geografía y Ciencias Sociales",
+  "capituloEtiqueta": "Capítulo 4 · Zonas climáticas: del calor del trópico al frío de los polos",
+  "fuenteMineduc": "Currículum Mineduc, Historia, Geografía y Ciencias Sociales 3.º Básico, OA 8. Referencias: Texto del estudiante y Casa del Saber Santillana.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Para comenzar",
+      "subtituloIndice": "Por qué hay calor, frío y lluvia",
+      "textoVoz": "En esta guía conocerás las tres zonas climáticas de la Tierra. Verás cómo son sus paisajes y cómo viven las personas en cada una.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "4",
+          "etiquetaUnidad": "Geografía · OA 8",
+          "titulo": "Zonas climáticas: del calor del trópico al frío de los polos"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "En un lugar de la Tierra hace calor todo el año, y en otro hay nieve casi siempre. ¿Por qué? La respuesta depende de dónde llegan los rayos del Sol."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Sabes que hay lugares calurosos y lugares fríos.",
+            "Conoces el ecuador, los trópicos y los polos.",
+            "Has visto selvas, desiertos y paisajes con nieve en fotos."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Ubicar en un mapa las zonas cálida, templada y fría.",
+            "Dar ejemplos de paisajes de cada zona.",
+            "Explicar cómo las personas se adaptan para vivir allí."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El **clima** es el tiempo atmosférico que se repite en un lugar durante muchos años: temperatura, lluvia y viento. Una **zona climática** es una franja del planeta con clima parecido."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 4.1 · Tres zonas",
+            "pie": "Las zonas se ordenan desde el ecuador hacia los polos.",
+            "nodos": [
+              {
+                "titulo": "Zona cálida",
+                "detalle": "Entre los dos trópicos"
+              },
+              {
+                "titulo": "Zona templada",
+                "detalle": "Entre trópicos y círculos polares"
+              },
+              {
+                "titulo": "Zona fría",
+                "detalle": "Desde los círculos polares hasta los polos"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Por qué hay zonas",
+      "subtituloIndice": "El Sol y la forma de la Tierra",
+      "textoVoz": "Los rayos del Sol llegan directos cerca del ecuador e inclinados cerca de los polos. Por eso hay zonas cálidas, templadas y frías.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Rayos directos y rayos inclinados"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La Tierra es redonda y gira alrededor del Sol. Cerca del ecuador, los rayos solares llegan **de frente** y calientan mucho. Más lejos del ecuador, llegan **inclinados** y su calor se reparte en una superficie mayor, así que calientan menos. En los polos llegan tan inclinados que casi no calientan."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 4.2 · De la luz al clima",
+            "pie": "Así se explican las tres zonas.",
+            "pasos": [
+              {
+                "etiqueta": "Rayos",
+                "expresion": "directos en el ecuador",
+                "detalle": "mucho calor"
+              },
+              {
+                "etiqueta": "Rayos",
+                "expresion": "inclinados en medio",
+                "detalle": "calor moderado"
+              },
+              {
+                "etiqueta": "Rayos",
+                "expresion": "muy inclinados en los polos",
+                "detalle": "mucho frío"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Otros factores",
+          "parrafos": [
+            "Dentro de una zona hay climas distintos. Influyen la altura sobre el nivel del mar, la cercanía al mar y los vientos. Por eso una montaña alta es fría aunque esté cerca del ecuador."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué hace más frío en lo alto de una montaña?",
+          "respuesta": "Porque a mayor altura el aire es más frío, aunque el lugar esté en una zona cálida."
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Zona cálida",
+      "subtituloIndice": "Selva, sabana y desierto",
+      "textoVoz": "La zona cálida está entre los trópicos. Allí hay climas con mucha lluvia, climas con una estación seca y climas muy secos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Tres climas"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "**Ecuatorial**: calor y lluvias todo el año. Paisaje: selva tropical, como la selva del Amazonas.",
+            "**Tropical**: calor y lluvias solo en una época del año. Paisaje: sabana, con pastos altos y pocos árboles.",
+            "**Desértico**: calor de día y casi sin lluvia. Paisaje: desierto, con arena y plantas resistentes a la sequía, como los cactus."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Cómo viven las personas"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En la selva, las casas se levantan sobre palos para evitar la humedad y las personas recolectan, cazan y pescan. En el desierto, algunos pueblos son **nómadas**: se desplazan buscando agua y pasto para sus animales. Hoy, con tecnología de riego, también hay ciudades y cultivos en zonas secas."
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Creer que toda la zona cálida es selva. Dentro de ella también hay sabanas y desiertos, como el Sahara en África."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Zona templada",
+      "subtituloIndice": "Cuatro estaciones y mucha población",
+      "textoVoz": "La zona templada tiene estaciones marcadas. Allí hay climas oceánico, continental y mediterráneo, y vive la mayor parte de la población.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Tres climas"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "**Oceánico**: cerca del mar, con temperaturas suaves y lluvias casi todo el año. Paisaje: bosques verdes.",
+            "**Continental**: lejos del mar, con inviernos helados y veranos más cálidos. Paisaje: grandes praderas y bosques de pinos.",
+            "**Mediterráneo**: inviernos suaves y lluviosos, y veranos secos y calurosos. Paisaje: arbustos y árboles de hojas duras."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Por qué vive aquí tanta gente"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Las temperaturas moderadas y las lluvias permiten **cultivar** y criar animales, y por eso se formaron muchos pueblos y ciudades. La mayor parte de las personas del mundo vive en zonas templadas."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Qué clima tiene la zona central de Chile?",
+          "respuesta": "Tiene clima mediterráneo: inviernos con lluvia y veranos secos y cálidos."
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Zona fría y montaña",
+      "subtituloIndice": "Hielo, nieve y alturas",
+      "textoVoz": "La zona fría está cerca de los polos y tiene temperaturas muy bajas. Las altas montañas también tienen clima frío.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Clima polar"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En los polos el invierno es larguísimo, con muy pocas horas de luz. Las precipitaciones caen como **nieve** y el suelo permanece congelado. La vegetación es de **tundra**: musgos y líquenes. Allí viven animales como los pingüinos y los osos polares, y comunidades como los **inuit**, en el Ártico, que usan ropa gruesa y viviendas que los protegen del frío."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Clima de montaña"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En las cumbres altas hace frío y hay nieve, incluso en zonas cálidas. Por eso hay nieve en el Aconcagua, en los Andes, aunque Chile esté en la zona templada."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Zona",
+            "Clima ejemplo",
+            "Paisaje",
+            "Cómo se adaptan"
+          ],
+          "filas": [
+            [
+              "Cálida",
+              "Ecuatorial",
+              "Selva",
+              "Casas elevadas y ropa liviana"
+            ],
+            [
+              "Templada",
+              "Mediterráneo",
+              "Valles con cultivos",
+              "Casas con calefacción en invierno"
+            ],
+            [
+              "Fría",
+              "Polar",
+              "Tundra y hielo",
+              "Ropa abrigada y casas aisladas"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Aplicar a Chile",
+      "subtituloIndice": "Nuestro país en las zonas climáticas",
+      "textoVoz": "Chile está casi todo en la zona templada, pero tiene muchos climas distintos por su forma larga y por la cordillera.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Un país largo con muchos climas"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Zona de Chile",
+            "Clima",
+            "Paisaje"
+          ],
+          "filas": [
+            [
+              "Norte",
+              "Desértico (Atacama)",
+              "Desierto, salares y oasis"
+            ],
+            [
+              "Centro",
+              "Mediterráneo",
+              "Valles con viñas y frutales"
+            ],
+            [
+              "Sur",
+              "Oceánico lluvioso",
+              "Bosques y lagos"
+            ],
+            [
+              "Altiplano y Andes",
+              "De montaña",
+              "Nieve y lagunas altas"
+            ],
+            [
+              "Territorio Antártico",
+              "Polar",
+              "Hielo y mar helado"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo resuelto 1 · Un paisaje",
+          "enunciado": "Una foto muestra pastos secos, pocos árboles y animales como elefantes y jirafas. ¿Qué clima es?",
+          "pasos": [
+            "Es un paisaje de sabana.",
+            "La sabana es del clima tropical, con lluvias en una sola época.",
+            "Conclusión: es clima tropical de la zona cálida."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo resuelto 2 · Adaptación",
+          "enunciado": "¿Qué ropa llevarías a un lugar de clima polar?",
+          "pasos": [
+            "Allí hace mucho frío y nieva.",
+            "Se necesita ropa gruesa que abrigue y proteja del viento.",
+            "Conclusión: abrigo grueso, gorro, guantes y botas."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Pensar que Chile tiene un solo clima. Por su forma larga, desde el norte hasta el sur hay desierto, clima mediterráneo, lluvioso y polar."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Practica",
+      "subtituloIndice": "Ejercicios nuevos para aplicar",
+      "textoVoz": "Ahora practicarás con ejercicios propios. Resuelve cada uno sin mirar las respuestas y después revisa en la página siguiente.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejercicios"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Lee con atención y responde en tu cuaderno."
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Nombra las tres zonas climáticas de la Tierra.",
+            "Marca verdadero o falso: «En el clima ecuatorial llueve solo una época del año». Corrígela si es falsa.",
+            "Une cada paisaje con su clima: a) selva, b) tundra, c) desierto, d) sabana.",
+            "Explica por qué en las altas montañas hace frío.",
+            "Escribe una forma de adaptarse al desierto y una forma de adaptarse a la zona polar.",
+            "Elige un clima de la zona templada y describe su paisaje en dos frases."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Recuerda",
+          "parrafos": [
+            "Para nombrar un clima, piensa en la temperatura, en la lluvia y en el paisaje."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Respuestas",
+      "subtituloIndice": "Revisión y síntesis",
+      "textoVoz": "Revisa tus respuestas y repasa lo esencial: zonas cálida, templada y fría, con sus climas, paisajes y formas de vida.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Cálida, templada y fría.",
+            "Falso. En el ecuatorial llueve todo el año; en el tropical llueve en una época.",
+            "a) ecuatorial, b) polar, c) desértico, d) tropical.",
+            "Porque a mayor altura el aire es más frío.",
+            "Ejemplo: en el desierto, buscar agua y llevar ropa que proteja del sol; en la zona polar, usar ropa gruesa y vivir en casas aisladas.",
+            "Ejemplo: clima mediterráneo, con inviernos suaves y lluviosos y veranos secos; el paisaje tiene arbustos y árboles de hojas duras."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Zona",
+            "Para recordar"
+          ],
+          "filas": [
+            [
+              "Cálida",
+              "Entre trópicos; selva, sabana, desierto"
+            ],
+            [
+              "Templada",
+              "Estaciones marcadas; oceánico, continental, mediterráneo"
+            ],
+            [
+              "Fría",
+              "Cerca de los polos; polar y montaña"
+            ],
+            [
+              "Adaptación",
+              "Ropa, casas y trabajos según el clima"
+            ]
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia. Referencias de alcance: Casa del Saber Santillana, Sociedad 3.º; texto escolar del Mineduc. OA 8."
+        }
+      ]
+    }
+  ]
+}
