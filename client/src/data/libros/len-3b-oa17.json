@@ -1,0 +1,605 @@
+{
+  "id": "len-3b-oa17",
+  "oaId": "len-3b-oa17",
+  "curso": "3.º Básico",
+  "asignatura": "Lenguaje y Comunicación",
+  "capituloEtiqueta": "Capítulo 4 · Escribir, revisar y editar",
+  "fuenteMineduc": "Currículum Mineduc, Lenguaje y Comunicación 3.º Básico, OA 17. Referencias: Texto Mineduc y Casa del Saber Santillana.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Escribir bien",
+      "subtituloIndice": "De qué trata y qué palabras necesitas",
+      "textoVoz": "En esta guía vas a planificar, escribir, revisar y editar tus textos.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "04",
+          "etiquetaUnidad": "Módulo 2 · OA 17",
+          "titulo": "Escribir, revisar y editar"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Un buen texto no sale perfecto a la primera. Se planifica, se escribe, se revisa y se corrige hasta que comunica lo que quieres."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Escribir oraciones con mayúscula y punto.",
+            "Contar una historia con inicio y final.",
+            "Escribir una carta sencilla."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Planificar con propósito y destinatario.",
+            "Escribir párrafos ordenados con conectores.",
+            "Revisar y editar ortografía y puntuación."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Escribir es un proceso con cuatro pasos. **Planificar** es decidir qué, para quién y para qué. **Escribir** es convertir las ideas en oraciones y párrafos. **Revisar** es releer como lector. **Editar** es corregir ortografía y puntuación para dejar la versión final."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 4.1 · Proceso de escritura",
+            "pie": "Si algo falla, vuelves al paso anterior.",
+            "pasos": [
+              {
+                "etiqueta": "Paso 1",
+                "expresion": "Planificar",
+                "detalle": "qué, para quién, para qué"
+              },
+              {
+                "etiqueta": "Paso 2",
+                "expresion": "Escribir",
+                "detalle": "ideas en párrafos"
+              },
+              {
+                "etiqueta": "Paso 3",
+                "expresion": "Revisar",
+                "detalle": "¿se entiende?"
+              },
+              {
+                "etiqueta": "Paso 4",
+                "expresion": "Editar",
+                "detalle": "ortografía y puntuación"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "Antes de escribir responde tres preguntas: ¿**qué** voy a escribir?, ¿**para quién**? y ¿**para qué**?"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Planificar",
+      "subtituloIndice": "Propósito, destinatario y plan",
+      "textoVoz": "Planificar ahorra tiempo: sabes qué decir y en qué orden.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Antes de escribir"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Pregunta",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              "¿Qué texto escribo?",
+              "Un cuento"
+            ],
+            [
+              "¿Para quién?",
+              "Mis compañeros del curso"
+            ],
+            [
+              "¿Para qué?",
+              "Entretener"
+            ],
+            [
+              "¿Qué ideas incluyo?",
+              "Personajes, lugar, problema y solución"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Plan de un cuento",
+          "enunciado": "Planifica un cuento sobre un perro perdido.",
+          "pasos": [
+            "Personajes: Tomás y su perro Chispa.",
+            "Problema: Chispa se pierde en el mercado.",
+            "Solución: un vendedor lo encuentra y Tomás lo recupera."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Qué cambiaría si el cuento fuera para niños de 5 años?",
+          "respuesta": "Usarías **palabras más simples**, oraciones cortas y una historia más breve."
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Comenzar a escribir sin plan. Sin plan, es fácil **repetir ideas** o olvidar el final."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Párrafos",
+      "subtituloIndice": "Agrupar ideas y puntuar",
+      "textoVoz": "Cada párrafo agrupa oraciones que hablan de una misma idea.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Oraciones y párrafos"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Una **oración** termina en punto. Cuando varias oraciones tratan de una misma idea, se separan con **punto seguido**. Para pasar a otra idea se usa **punto aparte** y se cambia de línea. El **punto final** cierra el texto."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Signo",
+            "Para qué sirve",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              "Punto seguido",
+              "Separa oraciones de un mismo párrafo",
+              "Llegó al parque. Vio a sus amigos."
+            ],
+            [
+              "Punto aparte",
+              "Cierra un párrafo y cambia de idea",
+              "...y se fue a casa."
+            ],
+            [
+              "Punto final",
+              "Termina el texto",
+              "Y colorín colorado."
+            ],
+            [
+              "Coma",
+              "Separa elementos de una lista",
+              "pan, queso y paltas"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Separar en párrafos",
+          "enunciado": "Un texto habla de la escuela y luego del recreo. ¿Dónde va el punto aparte?",
+          "pasos": [
+            "Primera idea: la escuela y las clases.",
+            "Segunda idea: el recreo y los juegos.",
+            "El **punto aparte** va entre las dos ideas."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Recuerda",
+          "parrafos": [
+            "Después de punto se escribe **mayúscula**. Los nombres propios también llevan mayúscula."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Conectores",
+      "subtituloIndice": "Unir ideas con claridad",
+      "textoVoz": "Los conectores muestran cómo se relacionan dos ideas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Palabras que unen"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Relación",
+            "Conectores",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              "Suma",
+              "y, además",
+              "Compré pan y queso."
+            ],
+            [
+              "Contraste",
+              "pero, sin embargo",
+              "Quería salir, pero llovía."
+            ],
+            [
+              "Causa",
+              "porque",
+              "Me quedé porque llovía."
+            ],
+            [
+              "Consecuencia",
+              "por eso, entonces",
+              "Llovía, por eso me quedé."
+            ],
+            [
+              "Orden",
+              "primero, luego, finalmente",
+              "Primero me lavé, luego comí."
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Elegir el conector",
+          "enunciado": "«Estudié mucho, ___ saqué buena nota».",
+          "pasos": [
+            "Idea 1: estudié mucho (causa).",
+            "Idea 2: saqué buena nota (consecuencia).",
+            "Conector: **por eso**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Repetir «y luego» una y otra vez. Cambia por «después», «más tarde» o «al final» para que el texto **suene variado**."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Qué conector usarías para unir «Tenía sueño» y «no me dormí»?",
+          "respuesta": "**Pero**, porque la segunda idea se opone a la primera."
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Vocabulario y descripción",
+      "subtituloIndice": "Palabras precisas y concordancia",
+      "textoVoz": "Las palabras precisas y bien combinadas hacen más claro tu texto.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Elegir bien las palabras"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Para no repetir, usa **sinónimos** (grande, enorme, gigante). Para describir, agrega **adjetivos**: palabras que dicen cómo es algo. Recuerda la **concordancia**: el artículo, el sustantivo y el adjetivo coinciden en género y número."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Mal",
+            "Bien",
+            "Por qué"
+          ],
+          "filas": [
+            [
+              "los perro pequeño",
+              "los perros pequeños",
+              "Todo en plural"
+            ],
+            [
+              "la casa blanco",
+              "la casa blanca",
+              "Femenino singular"
+            ],
+            [
+              "unos flores rojo",
+              "unas flores rojas",
+              "Femenino plural"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Mejorar una oración",
+          "enunciado": "«El gato es bonito. El gato es bonito y el gato es suave.»",
+          "pasos": [
+            "Evita repetir «el gato».",
+            "Cambia «bonito» por un sinónimo y agrega un detalle.",
+            "Versión: «El gato es hermoso, suave y muy tranquilo»."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Usar solo «bonito», «grande» y «cosa». Busca **palabras más precisas** como «brillante», «enorme» o «herramienta»."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Escribir un cuento",
+      "subtituloIndice": "Inicio, desarrollo y desenlace",
+      "textoVoz": "Un cuento bien escrito tiene tres partes claras.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Estructura del cuento"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 4.2 · Partes de un cuento",
+            "pie": "Cada parte responde preguntas distintas.",
+            "pasos": [
+              {
+                "etiqueta": "Inicio",
+                "expresion": "Presenta",
+                "detalle": "personajes, lugar y tiempo"
+              },
+              {
+                "etiqueta": "Desarrollo",
+                "expresion": "Complica",
+                "detalle": "el problema y los intentos"
+              },
+              {
+                "etiqueta": "Desenlace",
+                "expresion": "Resuelve",
+                "detalle": "y cierra la historia"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Cuento breve · El perro del mercado",
+          "parrafos": [
+            "Tomás paseaba con su perro Chispa por el mercado de Temuco, un sábado en la mañana.",
+            "De pronto, Chispa olió un puesto de pescado y salió corriendo. Tomás gritó su nombre, pero el perro desapareció entre las cajas. Tomás recorrió pasillo por pasillo, preguntando a todos.",
+            "Al final, un vendedor de frutas lo vio dormido bajo una mesa. Tomás lo abrazó y le prometió llevarlo siempre con correa."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Marcar las partes",
+          "enunciado": "¿Dónde empieza el desenlace?",
+          "pasos": [
+            "Busca el momento en que el problema se resuelve.",
+            "El problema era la pérdida de Chispa.",
+            "El desenlace empieza en «**Al final, un vendedor...**»."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Revisar",
+      "subtituloIndice": "Releer como lector",
+      "textoVoz": "Revisar es mirar el texto con ojos de lector para mejorar lo que no se entiende.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Pauta de revisión"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Pregunta",
+            "Si la respuesta es no..."
+          ],
+          "filas": [
+            [
+              "¿Cumple el propósito?",
+              "Agrega o quita ideas"
+            ],
+            [
+              "¿Las ideas siguen un orden?",
+              "Reordena los párrafos"
+            ],
+            [
+              "¿Usé conectores variados?",
+              "Cambia los repetidos"
+            ],
+            [
+              "¿Hay palabras repetidas?",
+              "Usa sinónimos"
+            ],
+            [
+              "¿Entiende alguien más?",
+              "Pide que lo lean en voz alta"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Revisar un borrador",
+          "enunciado": "Borrador: «Fui al parque. Fui al parque con mi hermano. Fui al parque y jugamos.»",
+          "pasos": [
+            "Problema: se repite «fui al parque» tres veces.",
+            "Solución: unir las ideas con conectores.",
+            "Versión: «Fui al parque con mi hermano y jugamos toda la tarde»."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué conviene leer el texto en voz alta?",
+          "respuesta": "Porque **al oírlo** descubres frases que no suenan bien o que se repiten."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Recuerda",
+          "parrafos": [
+            "Revisar es mejorar **las ideas**; editar es mejorar **la forma**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Editar",
+      "subtituloIndice": "Ortografía y puntuación",
+      "textoVoz": "Editar es corregir la forma para dejar la versión final.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Qué se corrige al editar"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Aspecto",
+            "Regla",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              "Mayúscula",
+              "Al iniciar y en nombres propios",
+              "Valentina vive en Chile."
+            ],
+            [
+              "mb y nv",
+              "Antes de b va m; antes de v va n",
+              "cambio, invierno"
+            ],
+            [
+              "Signos ¿? ¡!",
+              "Se abren y se cierran",
+              "¿Cómo estás? ¡Qué alegría!"
+            ],
+            [
+              "Tilde",
+              "Se marca según la sílaba fuerte",
+              "después, canción"
+            ],
+            [
+              "Coma",
+              "Separa elementos de una lista",
+              "rojo, verde y azul"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Editar un borrador",
+          "enunciado": "«mi amigo benjamin vive en santiago, tiene un perro grande.»",
+          "pasos": [
+            "Mayúsculas: Mi, Benjamín, Santiago.",
+            "Tilde en Benjamín.",
+            "Versión: «Mi amigo Benjamín vive en Santiago. Tiene un perro grande.»"
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Olvidar abrir los signos. En español, **¿ ... ?** y **¡ ... !** se abren y se cierran."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Práctica",
+      "subtituloIndice": "Ejercicios de escritura",
+      "textoVoz": "Resuelve en tu cuaderno. Revisa tus respuestas en la página siguiente.",
+      "bloques": [
+        {
+          "tipo": "recuadro",
+          "titulo": "Borrador para editar",
+          "parrafos": [
+            "mi hermana lucia tiene un gato, el gato es negro y el gato duerme todo el dia"
+          ]
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Edita el borrador: corrige mayúsculas, tildes y puntuación, y evita repetir «el gato».",
+            "Completa con un conector: «Hacía frío, ___ me puse una chaqueta».",
+            "Escribe correctamente: «cuantos años tienes».",
+            "Elige la oración con concordancia: A. los niñas alegres. B. las niñas alegres.",
+            "Ordena en un párrafo: A. Llegamos al zoológico. B. Compramos las entradas. C. Salimos temprano de casa.",
+            "Escribe tres oraciones para un cuento con inicio, problema y final."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Pista",
+          "parrafos": [
+            "Al borrador le faltan mayúsculas y dos tildes."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 10,
+      "tituloCorto": "Respuestas",
+      "subtituloIndice": "Comprueba y sintetiza",
+      "textoVoz": "Compara tus respuestas. Si difieren, revisa qué regla usaste.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "«Mi hermana Lucía tiene un gato negro que duerme todo el día.»",
+            "**Por eso** me puse una chaqueta.",
+            "«¿Cuántos años tienes?»",
+            "La **B**: «las niñas alegres».",
+            "Orden: **C, A, B**.",
+            "Variable. Ejemplo: «Ema vivía en una isla. Un día perdió su barca. Al final, la encontró en la orilla»."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Recuerda",
+            "Cómo se aplica"
+          ],
+          "filas": [
+            [
+              "Planificar",
+              "Qué, para quién y para qué"
+            ],
+            [
+              "Párrafo",
+              "Una idea, con punto aparte al cambiar"
+            ],
+            [
+              "Conectores",
+              "Unen ideas y evitan repeticiones"
+            ],
+            [
+              "Revisar",
+              "Mejora ideas y orden"
+            ],
+            [
+              "Editar",
+              "Corrige mayúsculas, tildes y signos"
+            ]
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia para el OA 17. Referencias de alcance: Mineduc, texto del estudiante Lenguaje y Comunicación 3.º Básico; Santillana, Casa del Saber Lenguaje y Comunicación 3.º."
+        }
+      ]
+    }
+  ]
+}
