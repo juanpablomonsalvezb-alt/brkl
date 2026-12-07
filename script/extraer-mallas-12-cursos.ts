@@ -353,6 +353,63 @@ const MALLA_4B_CURADA: AsignaturaJson[] = [
   },
 ];
 
+// Malla curada de 3.º Básico: cada guía publicada agrega su oaId y pasa a "listo".
+const MALLA_3B_CURADA: AsignaturaJson[] = [
+  {
+    slug: "lenguaje-y-comunicacion",
+    nombre: "Lenguaje y Comunicación",
+    oas: [
+      { oaCodigo: "OA 4", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Profundizar su comprensión de las narraciones leídas", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 5", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Comprender poemas adecuados al nivel e interpretar el lenguaje figurado presente en ellos", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 6", semestre: "S2", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Leer independientemente y comprender textos no literarios (cartas, biografías, relatos históricos", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 17", semestre: "S2", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Escribir, revisar y editar sus textos para satisfacer un propósito y transmitir sus ideas con claridad", nucleoExamen: true, estado: "pendiente" },
+    ],
+  },
+  {
+    slug: "matematica",
+    nombre: "Matemática",
+    oas: [
+      { oaCodigo: "OA 2", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Leer números hasta 1 000 y representarlos en forma concreta, pictórica y simbólica", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 3", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Comparar y ordenar números naturales hasta 1 000, utilizando la recta numérica o la tabla posicional de", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 5", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Identificar y describir las unidades, decenas y centenas en números del 0 al 1 000, representando las", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 6", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Demostrar que comprenden la adición y la sustracción de números del 0 al 1 000", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 8", semestre: "S1", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Demostrar que comprenden las tablas de multiplicar hasta 10 de manera progresiva", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 9", semestre: "S1", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Demostrar que comprenden la división en el contexto de las tablas de hasta 10 · 10", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 10", semestre: "S1", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Resolver problemas rutinarios en contextos cotidianos, que incluyan dinero e involucren las cuatro", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 11", semestre: "S2", unidad: "Módulo 3", semanas: "Sem. 16–21", titulo: "Demostrar que comprenden las fracciones de uso común: 1 4 , 1 3 , 1 2 , 2", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 12", semestre: "S2", unidad: "Módulo 3", semanas: "Sem. 16–21", titulo: "Generar, describir y registrar patrones numéricos, usando una variedad de estrategias en tablas del 100", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 15", semestre: "S2", unidad: "Módulo 3", semanas: "Sem. 16–21", titulo: "Demostrar que comprenden la relación que existe entre figuras 3D y figuras 2D", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 21", semestre: "S2", unidad: "Módulo 4", semanas: "Sem. 22–27", titulo: "Demostrar que comprenden el perímetro de una figura regular e irregular", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 22", semestre: "S2", unidad: "Módulo 4", semanas: "Sem. 22–27", titulo: "Demostrar que comprende la medición del peso (g y kg)", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 25", semestre: "S2", unidad: "Módulo 4", semanas: "Sem. 22–27", titulo: "Construir, leer e interpretar pictogramas y gráficos de barra simple con escala, en base a información", nucleoExamen: true, estado: "pendiente" },
+    ],
+  },
+  {
+    slug: "ciencias-naturales",
+    nombre: "Ciencias Naturales",
+    oas: [
+      { oaCodigo: "OA 2", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Observar, registrar e identificar variadas plantas de nuestro país, incluyendo vegetales autóctonos y", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 4", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Describir la importancia de las plantas para los seres vivos, el ser humano y el medio ambiente (por", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 5", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Explicar la importancia de usar adecuadamente los recursos, proponiendo acciones y construyendo", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 6", semestre: "S1", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Clasificar los alimentos, distinguiendo sus efectos sobre la salud y proponer hábitos alimenticios", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 10", semestre: "S1", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Investigar experimentalmente y explicar las características del sonido; por ejemplo: viaja en todas las", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 11", semestre: "S2", unidad: "Módulo 3", semanas: "Sem. 16–21", titulo: "Describir las características de algunos de los componentes del Sistema Solar (Sol, planetas, lunas", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 12", semestre: "S2", unidad: "Módulo 3", semanas: "Sem. 16–21", titulo: "Explicar, por medio de modelos, los movimientos de rotación y traslación, considerando sus efectos en la", nucleoExamen: true, estado: "pendiente" },
+    ],
+  },
+  {
+    slug: "historia",
+    nombre: "Historia, Geografía y Ciencias Sociales",
+    oas: [
+      { oaCodigo: "OA 3", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Explicar, a través de ejemplos concretos, cómo diferentes culturas y pueblos (como griegos y romanos de", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 4", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Comparar modos de vida de la Antigüedad con el propio, considerando costumbres, trabajos y oficios", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 7", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Distinguir hemisferios, círculo del Ecuador, trópicos, polos, continentes y océanos del planeta en mapas", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 8", semestre: "S2", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Identificar y ubicar en mapas las principales zonas climáticas del mundo, y dar ejemplos de distintos", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 14", semestre: "S2", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Reconocer que los niños tienen derechos que les permiten recibir un cuidado especial por parte de la", nucleoExamen: true, estado: "pendiente" },
+    ],
+  },
+];
+
 // Malla curada de 6.º Básico: cada guía publicada agrega su oaId y pasa a "listo".
 const MALLA_6B_CURADA: AsignaturaJson[] = [
   {
@@ -442,6 +499,8 @@ for (const nivel of NIVELES) {
   const asignaturas =
     nivel.nivelId === "5b"
       ? MALLA_5B_CURADA
+      : nivel.nivelId === "3b"
+      ? MALLA_3B_CURADA
       : nivel.nivelId === "4b"
       ? MALLA_4B_CURADA
       : nivel.nivelId === "6b"
