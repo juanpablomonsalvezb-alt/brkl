@@ -1,0 +1,536 @@
+{
+  "id": "mat-3b-oa12",
+  "oaId": "mat-3b-oa12",
+  "curso": "3.º Básico",
+  "asignatura": "Matemática",
+  "capituloEtiqueta": "Capítulo 9 · Patrones numéricos",
+  "fuenteMineduc": "Currículum Mineduc, Matemática 3.º Básico, OA 12. Referencias: Texto del estudiante y Casa del Saber Santillana.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Patrones numéricos",
+      "subtituloIndice": "De qué trata y qué palabras necesitas",
+      "textoVoz": "Un patrón numérico es una secuencia que sigue una regla, y descubrir esa regla permite continuarla.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "9",
+          "etiquetaUnidad": "Patrones numéricos · OA 12",
+          "titulo": "Patrones numéricos en tablas del 100 y otras tablas"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Los números del reloj, de los calendarios y de las filas de butacas siguen reglas. Quien descubre la regla puede predecir lo que viene."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Contar de 2 en 2, de 5 en 5 y de 10 en 10.",
+            "Sumar y restar con números hasta 100.",
+            "Leer tablas."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Descubrir la regla de un patrón.",
+            "Continuar y completar patrones crecientes y decrecientes.",
+            "Registrar patrones en tablas y predecir términos."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un **patrón numérico** es una lista de números donde cada término se obtiene del anterior con la misma operación. Esa operación es la **regla del patrón**. Por ejemplo, 5, 10, 15, 20 sigue la regla «sumar 5»."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 9.1 · Elementos de un patrón",
+            "pie": "Con la regla y el primer número se puede escribir toda la lista.",
+            "nodos": [
+              {
+                "titulo": "Término",
+                "detalle": "Cada número de la secuencia."
+              },
+              {
+                "titulo": "Regla",
+                "detalle": "Operación que lleva de un término al siguiente."
+              },
+              {
+                "titulo": "Primer término",
+                "detalle": "El número desde donde empieza."
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Palabras de esta guía",
+          "parrafos": [
+            "**Patrón creciente:** los números aumentan. **Patrón decreciente:** los números disminuyen. **Tabla del 100:** tabla de 10 filas y 10 columnas con los números del 1 al 100."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "La tabla del 100",
+      "subtituloIndice": "Filas, columnas y diagonales",
+      "textoVoz": "La tabla del 100 esconde muchos patrones: hacia la derecha se suma 1 y hacia abajo se suma 10.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Mirar la tabla"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En la tabla del 100, cada fila tiene 10 números seguidos. Al moverte una casilla a la derecha sumas 1, y al bajar una fila sumas 10. Todos los números de una columna terminan en la misma cifra."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Col. 1",
+            "Col. 2",
+            "Col. 3",
+            "Col. 4",
+            "Col. 5"
+          ],
+          "filas": [
+            [
+              "21",
+              "22",
+              "23",
+              "24",
+              "25"
+            ],
+            [
+              "31",
+              "32",
+              "33",
+              "34",
+              "35"
+            ],
+            [
+              "41",
+              "42",
+              "43",
+              "44",
+              "45"
+            ],
+            [
+              "51",
+              "52",
+              "53",
+              "54",
+              "55"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Hacia abajo",
+          "enunciado": "Parte en 23 y baja una fila cada vez. ¿Qué números aparecen?",
+          "pasos": [
+            "Bajar una fila suma 10.",
+            "23, 33, 43, 53.",
+            "Todos terminan en **3**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Hacia la derecha",
+          "enunciado": "¿Qué número está dos casillas a la derecha de 42?",
+          "pasos": [
+            "Cada casilla a la derecha suma 1.",
+            "42 + 2 = **44**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Una casilla más abajo",
+          "enunciado": "¿Qué número está justo debajo de 55 en la tabla?",
+          "pasos": [
+            "Bajar una fila suma 10.",
+            "55 + 10 = **65**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Diagonales",
+      "subtituloIndice": "Sumar 11 y sumar 9",
+      "textoVoz": "Moverse en diagonal combina un paso en columna y un paso en fila.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Diagonales de la tabla"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Bajar a la derecha es sumar 10 y luego 1, es decir, **sumar 11**. Bajar a la izquierda es sumar 10 y restar 1, es decir, **sumar 9**. Así se forman patrones como 23, 34, 45, 56."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Diagonal hacia abajo a la derecha",
+          "enunciado": "Continúa la secuencia 12, 23, 34, ...",
+          "pasos": [
+            "De 12 a 23 hay 11 más.",
+            "34 + 11 = 45.",
+            "45 + 11 = **56**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Diagonal hacia abajo a la izquierda",
+          "enunciado": "Continúa la secuencia 19, 28, 37, ...",
+          "pasos": [
+            "La regla es sumar 9.",
+            "37 + 9 = 46.",
+            "46 + 9 = **55**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Cuidado",
+          "parrafos": [
+            "Cuando una diagonal llega al borde de la tabla, el patrón sigue con la misma regla aunque el número ya no esté dibujado."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Contar saltando",
+      "subtituloIndice": "Patrones de 2, 5 y 10",
+      "textoVoz": "Los saltos iguales forman patrones, y en la tabla del 100 se ven como marcas ordenadas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Saltos de 2, de 5 y de 10"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Regla",
+            "Primeros términos",
+            "Qué se nota"
+          ],
+          "filas": [
+            [
+              "Sumar 2",
+              "2, 4, 6, 8, 10",
+              "Todos terminan en 0, 2, 4, 6 u 8"
+            ],
+            [
+              "Sumar 5",
+              "5, 10, 15, 20, 25",
+              "Terminan en 5 o en 0"
+            ],
+            [
+              "Sumar 10",
+              "7, 17, 27, 37, 47",
+              "Todos terminan en 7"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Continuar",
+          "enunciado": "Continúa 45, 50, 55, 60, ...",
+          "pasos": [
+            "La regla es sumar 5.",
+            "60 + 5 = 65 y 65 + 5 = 70.",
+            "Siguen **65 y 70**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 7 · Hacia atrás",
+          "enunciado": "Continúa 100, 90, 80, ...",
+          "pasos": [
+            "La regla es restar 10.",
+            "Siguen **70, 60 y 50**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 8 · Completar un hueco",
+          "enunciado": "Completa 15, 20, ___, 30, 35.",
+          "pasos": [
+            "La regla es sumar 5.",
+            "20 + 5 = 25 y 25 + 5 = 30.",
+            "Falta **25**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Descubrir la regla",
+      "subtituloIndice": "Buscar la diferencia",
+      "textoVoz": "Para encontrar la regla se mira cuánto cambia cada término respecto del anterior.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Pasos"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 9.2 · Descubrir la regla de 5, 9, 13, 17",
+            "pie": "Se compara cada término con el anterior.",
+            "pasos": [
+              {
+                "etiqueta": "Comparar",
+                "expresion": "9 − 5 = 4",
+                "detalle": "de 5 a 9"
+              },
+              {
+                "etiqueta": "Verificar",
+                "expresion": "13 − 9 = 4",
+                "detalle": "de 9 a 13"
+              },
+              {
+                "etiqueta": "Regla",
+                "expresion": "Sumar 4",
+                "detalle": "siempre la misma"
+              },
+              {
+                "etiqueta": "Seguir",
+                "expresion": "17 + 4 = 21",
+                "detalle": "sigue 21"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 9 · Patrón creciente",
+          "enunciado": "Descubre la regla de 8, 15, 22, 29.",
+          "pasos": [
+            "15 − 8 = 7; 22 − 15 = 7; 29 − 22 = 7.",
+            "La regla es **sumar 7**.",
+            "Sigue 29 + 7 = 36."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 10 · Patrón decreciente",
+          "enunciado": "Descubre la regla de 80, 72, 64.",
+          "pasos": [
+            "80 − 72 = 8; 72 − 64 = 8.",
+            "La regla es **restar 8**.",
+            "Sigue 64 − 8 = 56."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Cuidado",
+          "parrafos": [
+            "Verifica la regla con todos los términos, no solo con los dos primeros. Una regla que no funciona para todos no es la regla del patrón."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Completar patrones",
+      "subtituloIndice": "Términos que faltan",
+      "textoVoz": "Con la regla se pueden completar números que faltan al inicio, en medio o al final.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Hacia adelante y hacia atrás"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 11 · Al final",
+          "enunciado": "Completa: 4, 11, 18, ___, ___.",
+          "pasos": [
+            "La regla es sumar 7.",
+            "18 + 7 = 25 y 25 + 7 = 32.",
+            "Faltan **25 y 32**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 12 · Al comienzo",
+          "enunciado": "Completa: ___, 24, 29, 34. La regla es sumar 5.",
+          "pasos": [
+            "Para ir hacia atrás se resta 5.",
+            "24 − 5 = **19**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 13 · En el medio",
+          "enunciado": "Completa: 90, ___, 70, 60.",
+          "pasos": [
+            "De 70 a 60 se resta 10.",
+            "90 − 10 = **80**."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Cómo se puede comprobar un patrón completado?",
+          "respuesta": "Se verifica que todos los pares de números seguidos tengan la misma diferencia."
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Patrones en tablas",
+      "subtituloIndice": "Dos columnas que se relacionan",
+      "textoVoz": "En una tabla de dos columnas, la regla une cada número de la izquierda con el de la derecha.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Tabla de entrada y salida"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Cajas",
+            "Lápices"
+          ],
+          "filas": [
+            [
+              "1",
+              "4"
+            ],
+            [
+              "2",
+              "8"
+            ],
+            [
+              "3",
+              "12"
+            ],
+            [
+              "4",
+              "16"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En esta tabla cada caja trae 4 lápices. Al subir una caja, los lápices suben 4; la regla de la tabla es «multiplicar por 4». Con eso se puede hallar el valor para 10 cajas sin escribir todos los términos."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 14 · Predecir",
+          "enunciado": "Con la tabla anterior, ¿cuántos lápices hay en 10 cajas?",
+          "pasos": [
+            "10 · 4 = 40.",
+            "Hay **40 lápices**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 15 · Otra regla",
+          "enunciado": "Una tabla relaciona 1 con 3, 2 con 5 y 3 con 7. ¿Qué número corresponde al 5?",
+          "pasos": [
+            "Cada vez que el primero sube 1, el segundo sube 2.",
+            "Siguen 4 con 9 y 5 con **11**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Problemas con patrones",
+      "subtituloIndice": "Usar la regla en situaciones",
+      "textoVoz": "Los patrones permiten anticipar valores en problemas reales.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Situaciones"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 16 · Ahorro",
+          "enunciado": "Beto ahorra $ 50 la primera semana, $ 100 la segunda y $ 150 la tercera. ¿Cuánto ahorra en la semana 6?",
+          "pasos": [
+            "La regla es sumar 50 cada semana.",
+            "Semanas: 4 es 200, 5 es 250, 6 es **300**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 17 · Filas de sillas",
+          "enunciado": "Una sala tiene 12 sillas en la primera fila, 15 en la segunda y 18 en la tercera. ¿Cuántas habrá en la quinta?",
+          "pasos": [
+            "La regla es sumar 3.",
+            "Cuarta: 21. Quinta: **24**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 18 · Disminuye",
+          "enunciado": "Un tanque tiene 100 litros y pierde 8 litros cada hora. ¿Cuántos quedan después de 3 horas?",
+          "pasos": [
+            "Después de 1 hora: 92. Después de 2: 84.",
+            "Después de 3: **76 litros**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Cierre de la guía",
+      "subtituloIndice": "Qué debes llevarte",
+      "textoVoz": "Resumen de los patrones numéricos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Resumen"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Idea",
+            "Cómo se aplica"
+          ],
+          "filas": [
+            [
+              "Regla",
+              "Operación que lleva de un término al siguiente."
+            ],
+            [
+              "Tabla del 100",
+              "Derecha suma 1, abajo suma 10, diagonales suman 11 o 9."
+            ],
+            [
+              "Descubrir",
+              "Se calcula la diferencia entre términos seguidos."
+            ],
+            [
+              "Predecir",
+              "Se aplica la regla las veces necesarias."
+            ]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Errores frecuentes",
+          "parrafos": [
+            "Calcular la regla con solo dos términos. Confundir un patrón creciente con uno decreciente. Equivocarse al pasar de una decena a otra."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Antes de seguir",
+          "parrafos": [
+            "Si puedes descubrir la regla, completar los términos y predecir uno lejano, estás listo para figuras 3D."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Currículum Mineduc, Matemática 3.º Básico, OA 12. Referencias: Texto del estudiante y Casa del Saber Santillana."
+        }
+      ]
+    }
+  ]
+}

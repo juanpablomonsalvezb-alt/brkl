@@ -1,0 +1,484 @@
+{
+  "id": "mat-3b-oa10",
+  "oaId": "mat-3b-oa10",
+  "curso": "3.º Básico",
+  "asignatura": "Matemática",
+  "capituloEtiqueta": "Capítulo 7 · Problemas con dinero",
+  "fuenteMineduc": "Currículum Mineduc, Matemática 3.º Básico, OA 10. Referencias: Texto del estudiante y Casa del Saber Santillana.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Problemas con dinero",
+      "subtituloIndice": "De qué trata y qué palabras necesitas",
+      "textoVoz": "Con dinero se suma, se resta, se multiplica y se divide, y cada operación responde una pregunta distinta.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "7",
+          "etiquetaUnidad": "Problemas con dinero · OA 10",
+          "titulo": "Resolver problemas con dinero y las cuatro operaciones"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Cada vez que compras, pagas, recibes vuelto o ahorras, estás resolviendo un problema matemático."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Sumar y restar hasta 1 000.",
+            "Usar las tablas de multiplicar y dividir.",
+            "Reconocer monedas y billetes."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Elegir la operación que corresponde a cada situación.",
+            "Resolver en pasos ordenados.",
+            "Comprobar que la respuesta tiene sentido."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un problema se resuelve mejor si se sigue un camino: **comprender** la situación, **escoger los datos**, **buscar una estrategia** y **comprobar** la respuesta. Con dinero, además, hay que escribir el signo $ en la respuesta."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 7.1 · Cuatro pasos",
+            "pie": "Se repiten en cualquier problema.",
+            "nodos": [
+              {
+                "titulo": "Comprender",
+                "detalle": "¿Qué pasa y qué se pregunta?"
+              },
+              {
+                "titulo": "Datos",
+                "detalle": "¿Qué números sirven?"
+              },
+              {
+                "titulo": "Estrategia",
+                "detalle": "¿Qué operación o esquema uso?"
+              },
+              {
+                "titulo": "Comprobar",
+                "detalle": "¿Tiene sentido la respuesta?"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Palabras de esta guía",
+          "parrafos": [
+            "**Precio:** lo que cuesta algo. **Total:** el dinero de todas las compras juntas. **Vuelto:** dinero que se devuelve al pagar de más. **Ahorro:** dinero que se guarda."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Monedas y billetes",
+      "subtituloIndice": "Formar cantidades",
+      "textoVoz": "Una cantidad de dinero se puede formar con distintas combinaciones de monedas y billetes.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Valores en Chile"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Tipo",
+            "Valores"
+          ],
+          "filas": [
+            [
+              "Monedas",
+              "$ 10, $ 50, $ 100 y $ 500"
+            ],
+            [
+              "Billetes",
+              "$ 1 000, $ 2 000, $ 5 000, $ 10 000 y $ 20 000"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Formar $ 360",
+          "enunciado": "¿Cómo se forma $ 360 con la menor cantidad de monedas?",
+          "pasos": [
+            "$ 360 = 300 + 50 + 10.",
+            "300 son 3 monedas de $ 100.",
+            "Se usan **3 monedas de $ 100, 1 de $ 50 y 1 de $ 10**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Varias formas",
+          "enunciado": "¿Otra forma de formar $ 500?",
+          "pasos": [
+            "Una moneda de $ 500 vale 500.",
+            "También sirven 5 monedas de $ 100.",
+            "O 10 monedas de $ 50: 10 · 50 = 500."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Contar el dinero",
+          "enunciado": "Hay 2 monedas de $ 500 y 3 de $ 100. ¿Cuánto dinero hay?",
+          "pasos": [
+            "2 · 500 = 1 000.",
+            "3 · 100 = 300.",
+            "1 000 + 300 = **$ 1 300**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Sumar dinero",
+      "subtituloIndice": "Cuánto es el total",
+      "textoVoz": "Se suma para juntar precios y hallar cuánto se gasta o se tiene.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Calcular el total"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Total de una compra",
+          "enunciado": "Un cuaderno cuesta $ 350 y unos lápices $ 280. ¿Cuánto cuesta todo?",
+          "pasos": [
+            "Se juntan los dos precios.",
+            "350 + 280: unidades 0, decenas 5 + 8 = 13 (se anota 3, reserva 1), centenas 3 + 2 + 1 = 6.",
+            "Cuesta **$ 630**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Dinero ahorrado",
+          "enunciado": "Ana tiene $ 240 y recibe $ 150. ¿Cuánto tiene ahora?",
+          "pasos": [
+            "240 + 150 = 390.",
+            "Tiene **$ 390**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Cuidado",
+          "parrafos": [
+            "Todos los precios deben estar en la misma unidad antes de sumarlos. No se mezclan pesos con otra moneda."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Restar dinero",
+      "subtituloIndice": "Vuelto y diferencias",
+      "textoVoz": "Se resta para saber el vuelto, lo que falta o cuánto más cuesta algo.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Vuelto"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 7.2 · Pagar $ 1 000 por $ 640",
+            "pie": "El vuelto es lo que se paga de más.",
+            "pasos": [
+              {
+                "etiqueta": "Pago",
+                "expresion": "$ 1 000",
+                "detalle": "dinero entregado"
+              },
+              {
+                "etiqueta": "Precio",
+                "expresion": "$ 640",
+                "detalle": "lo que cuesta"
+              },
+              {
+                "etiqueta": "Resta",
+                "expresion": "1 000 − 640",
+                "detalle": "pago menos precio"
+              },
+              {
+                "etiqueta": "Vuelto",
+                "expresion": "$ 360",
+                "detalle": "se comprueba con 640 + 360"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Cuánto falta",
+          "enunciado": "Pedro tiene $ 450 y quiere un juguete de $ 600. ¿Cuánto le falta?",
+          "pasos": [
+            "Se busca la diferencia: 600 − 450.",
+            "600 − 450 = 150.",
+            "Le faltan **$ 150**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 7 · Cuánto más caro",
+          "enunciado": "Una mochila cuesta $ 890 y otra $ 740. ¿Cuánto más cuesta la primera?",
+          "pasos": [
+            "890 − 740 = 150.",
+            "Cuesta **$ 150 más**."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Cómo se comprueba un vuelto?",
+          "respuesta": "Se suma el vuelto al precio: debe dar el dinero con que se pagó. Así, 640 + 360 = 1 000."
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Multiplicar dinero",
+      "subtituloIndice": "Cuando todo cuesta lo mismo",
+      "textoVoz": "Si hay varios artículos del mismo precio, se multiplica el precio por la cantidad.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Precio por cantidad"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 8 · Seis jugos",
+          "enunciado": "Cada jugo cuesta $ 120. ¿Cuánto cuestan 6?",
+          "pasos": [
+            "6 grupos de $ 120.",
+            "6 · 120 = 720, porque 6 · 12 = 72 y se agrega un cero.",
+            "Cuestan **$ 720**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 9 · Cuatro entradas",
+          "enunciado": "Una entrada cuesta $ 200. ¿Cuánto se paga por 4 entradas?",
+          "pasos": [
+            "4 · 200 = 800.",
+            "Se pagan **$ 800**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 10 · Por semana",
+          "enunciado": "Si ahorras $ 100 cada semana, ¿cuánto tendrás en 7 semanas?",
+          "pasos": [
+            "7 · 100 = 700.",
+            "Tendrás **$ 700**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Dividir dinero",
+      "subtituloIndice": "Repartir y precio de cada uno",
+      "textoVoz": "Se divide para repartir dinero en partes iguales o para encontrar el precio de un artículo.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Repartir y hallar el valor de uno"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 11 · Repartir",
+          "enunciado": "Seis amigos juntan $ 480 y lo reparten en partes iguales. ¿Cuánto recibe cada uno?",
+          "pasos": [
+            "480 : 6 = 80, porque 48 : 6 = 8.",
+            "Cada uno recibe **$ 80**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 12 · Precio de uno",
+          "enunciado": "8 bolsas de caramelos cuestan $ 640. ¿Cuánto cuesta una?",
+          "pasos": [
+            "640 : 8 = 80.",
+            "Una bolsa cuesta **$ 80**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 13 · Cuántas semanas",
+          "enunciado": "Ahorras $ 100 por semana para comprar algo de $ 600. ¿Cuántas semanas necesitas?",
+          "pasos": [
+            "Se buscan cuántos grupos de 100 caben en 600.",
+            "600 : 100 = 6.",
+            "Necesitas **6 semanas**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Problemas en dos pasos",
+      "subtituloIndice": "Combinar operaciones",
+      "textoVoz": "Algunos problemas necesitan dos operaciones, una después de la otra.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Primero una, luego otra"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 14 · Compra y vuelto",
+          "enunciado": "Se compran 3 cuadernos de $ 150 y un estuche de $ 320. Se paga con $ 1 000. ¿Cuánto vuelto se recibe?",
+          "pasos": [
+            "Cuadernos: 3 · 150 = 450.",
+            "Total: 450 + 320 = 770.",
+            "Vuelto: 1 000 − 770 = 230.",
+            "Se recibe **$ 230**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 15 · Reparto después de sumar",
+          "enunciado": "Dos cursos juntan $ 280 y $ 200 y reparten todo entre 6 niños. ¿Cuánto recibe cada uno?",
+          "pasos": [
+            "Total: 280 + 200 = 480.",
+            "Reparto: 480 : 6 = 80.",
+            "Recibe **$ 80**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Cuidado",
+          "parrafos": [
+            "Cuando haya dos pasos, escribe el resultado del primero antes de empezar el segundo para no perder el hilo."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Elegir la operación",
+      "subtituloIndice": "Palabras y preguntas clave",
+      "textoVoz": "Para saber qué operación usar, se mira qué le ocurre al dinero.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Qué operación corresponde"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Situación",
+            "Operación"
+          ],
+          "filas": [
+            [
+              "Juntar precios o ahorros",
+              "Suma"
+            ],
+            [
+              "Calcular el vuelto o lo que falta",
+              "Resta"
+            ],
+            [
+              "Varios artículos al mismo precio",
+              "Multiplicación"
+            ],
+            [
+              "Repartir o hallar el precio de uno",
+              "División"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 16 · Decidir",
+          "enunciado": "Sofía paga con $ 500 un helado de $ 350. ¿Qué operación usa y cuánto es?",
+          "pasos": [
+            "Busca lo que se devuelve: resta.",
+            "500 − 350 = 150.",
+            "Recibe **$ 150**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 17 · Estimar",
+          "enunciado": "Una compra de $ 298 y otra de $ 405, ¿pasan de $ 700?",
+          "pasos": [
+            "298 es casi 300 y 405 es casi 400.",
+            "300 + 400 = 700, pero 405 sobra 5 y 298 falta 2: 298 + 405 = 703.",
+            "Pasan de $ 700 por poco: suman **$ 703**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 18 · Revisar la respuesta",
+          "enunciado": "Un vuelto de $ 1 200 al pagar con $ 1 000, ¿tiene sentido?",
+          "pasos": [
+            "El vuelto no puede ser mayor que lo pagado.",
+            "Algo está mal en el cálculo, hay que revisarlo."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Cierre de la guía",
+      "subtituloIndice": "Qué debes llevarte",
+      "textoVoz": "Resumen de los pasos y las operaciones con dinero.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Resumen"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Idea",
+            "Cómo se aplica"
+          ],
+          "filas": [
+            [
+              "Pasos",
+              "Comprender, datos, estrategia, comprobar."
+            ],
+            [
+              "Total y diferencias",
+              "Suma y resta."
+            ],
+            [
+              "Mismo precio",
+              "Multiplicación."
+            ],
+            [
+              "Repartos",
+              "División."
+            ]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Errores frecuentes",
+          "parrafos": [
+            "Elegir la operación por una palabra suelta. Olvidar el segundo paso. No revisar si el vuelto es razonable."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Antes de seguir",
+          "parrafos": [
+            "Si puedes resolver un problema de dos pasos y comprobar la respuesta, estás listo para las fracciones."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Currículum Mineduc, Matemática 3.º Básico, OA 10. Referencias: Texto del estudiante y Casa del Saber Santillana."
+        }
+      ]
+    }
+  ]
+}

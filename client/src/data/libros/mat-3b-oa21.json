@@ -1,0 +1,495 @@
+{
+  "id": "mat-3b-oa21",
+  "oaId": "mat-3b-oa21",
+  "curso": "3.º Básico",
+  "asignatura": "Matemática",
+  "capituloEtiqueta": "Capítulo 11 · Perímetro",
+  "fuenteMineduc": "Currículum Mineduc, Matemática 3.º Básico, OA 21. Referencias: Texto del estudiante y Casa del Saber Santillana.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Perímetro",
+      "subtituloIndice": "De qué trata y qué palabras necesitas",
+      "textoVoz": "El perímetro es el largo del contorno de una figura, y se calcula sumando las medidas de sus lados.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "11",
+          "etiquetaUnidad": "Perímetro · OA 21",
+          "titulo": "Perímetro de figuras regulares e irregulares"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Para cercar un patio, poner un marco a un cuadro o dar una vuelta a una plaza hay que saber cuánto mide el borde."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Medir longitudes con regla y huincha.",
+            "Sumar números de dos y tres cifras.",
+            "Reconocer cuadrados, rectángulos y triángulos."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Explicar qué es el perímetro.",
+            "Calcularlo en figuras regulares e irregulares.",
+            "Resolver problemas con cercos, marcos y recorridos."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El **perímetro** es la medida de todo el borde de una figura plana. Se obtiene sumando los lados. Si una figura tiene lados de 3 cm, 4 cm y 5 cm, su perímetro es 3 + 4 + 5 = 12 cm. Se mide con unidades de longitud, como el centímetro y el metro."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 11.1 · Dos tipos de figuras",
+            "pie": "Las dos tienen perímetro, pero se calcula distinto.",
+            "nodos": [
+              {
+                "titulo": "Regular",
+                "detalle": "Todos los lados miden lo mismo. Se multiplica."
+              },
+              {
+                "titulo": "Irregular",
+                "detalle": "Los lados miden distinto. Se suman todos."
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Palabras de esta guía",
+          "parrafos": [
+            "**Contorno:** línea que rodea una figura. **Lado:** segmento del contorno. **Figura regular:** tiene todos los lados iguales. **Unidad de longitud:** cm, m, km."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Qué es perímetro",
+      "subtituloIndice": "El contorno de una figura",
+      "textoVoz": "Recorrer el borde de una figura de principio a fin equivale a medir su perímetro.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Dar una vuelta completa"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Imagina una hormiga que camina por el borde de una hoja rectangular hasta volver al punto de partida. La distancia que recorrió es el perímetro de la hoja. No cuenta el interior de la figura, solo el borde."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Perímetro con 3 lados",
+          "enunciado": "Un triángulo tiene lados de 6 cm, 8 cm y 10 cm. ¿Cuál es su perímetro?",
+          "pasos": [
+            "Se suman los tres lados.",
+            "6 + 8 + 10 = 24.",
+            "El perímetro es **24 cm**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Unidad",
+          "enunciado": "Una huerta tiene lados de 7 m, 5 m, 7 m y 5 m. ¿Cuál es su perímetro?",
+          "pasos": [
+            "7 + 5 + 7 + 5 = 24.",
+            "Como las medidas están en metros, el perímetro es **24 m**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Cuidado",
+          "parrafos": [
+            "El perímetro se expresa en unidades de longitud (cm, m), no en cm². Esa unidad corresponde a otra medida, el área."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Figuras irregulares",
+      "subtituloIndice": "Sumar todos los lados",
+      "textoVoz": "Si los lados miden distinto, se suma cada uno sin olvidar ninguno.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Suma de lados distintos"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 11.2 · Perímetro de una figura con 5 lados",
+            "pie": "Se suman los lados en orden, uno por uno.",
+            "pasos": [
+              {
+                "etiqueta": "Lado 1 y 2",
+                "expresion": "5 + 7 = 12",
+                "detalle": "dos primeros lados"
+              },
+              {
+                "etiqueta": "Lado 3",
+                "expresion": "12 + 4 = 16",
+                "detalle": "se agrega el tercero"
+              },
+              {
+                "etiqueta": "Lado 4",
+                "expresion": "16 + 6 = 22",
+                "detalle": "se agrega el cuarto"
+              },
+              {
+                "etiqueta": "Lado 5",
+                "expresion": "22 + 3 = 25",
+                "detalle": "perímetro: 25 cm"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Marcar los lados",
+          "enunciado": "¿Qué conviene hacer para no olvidar ningún lado?",
+          "pasos": [
+            "Marcar un punto de partida.",
+            "Seguir el contorno anotando cada medida.",
+            "Terminar al volver al punto de partida."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Figura de cuatro lados",
+          "enunciado": "Un terreno tiene lados de 12 m, 9 m, 15 m y 8 m. ¿Cuál es su perímetro?",
+          "pasos": [
+            "12 + 9 = 21.",
+            "21 + 15 = 36.",
+            "36 + 8 = 44.",
+            "El perímetro es **44 m**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Figuras regulares",
+      "subtituloIndice": "Multiplicar el lado",
+      "textoVoz": "Si todos los lados son iguales, el perímetro es el número de lados por la medida de uno.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Lados iguales"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Figura regular",
+            "Lados",
+            "Perímetro"
+          ],
+          "filas": [
+            [
+              "Triángulo equilátero",
+              "3",
+              "3 · lado"
+            ],
+            [
+              "Cuadrado",
+              "4",
+              "4 · lado"
+            ],
+            [
+              "Pentágono regular",
+              "5",
+              "5 · lado"
+            ],
+            [
+              "Hexágono regular",
+              "6",
+              "6 · lado"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Cuadrado",
+          "enunciado": "Un cuadrado tiene lado de 6 cm. ¿Cuál es su perímetro?",
+          "pasos": [
+            "Tiene 4 lados iguales.",
+            "4 · 6 = 24.",
+            "El perímetro es **24 cm**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Triángulo",
+          "enunciado": "Un triángulo tiene tres lados iguales de 9 cm. ¿Cuál es su perímetro?",
+          "pasos": [
+            "3 · 9 = 27.",
+            "El perímetro es **27 cm**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 7 · Pentágono",
+          "enunciado": "Un pentágono regular tiene lados de 5 cm. ¿Cuál es su perímetro?",
+          "pasos": [
+            "5 · 5 = 25.",
+            "El perímetro es **25 cm**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Rectángulos",
+      "subtituloIndice": "Dos largos y dos anchos",
+      "textoVoz": "Un rectángulo tiene lados opuestos iguales, y su perímetro suma dos largos y dos anchos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Largo y ancho"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 11.3 · Rectángulo de 8 cm por 3 cm",
+            "pie": "Los lados iguales se repiten.",
+            "pasos": [
+              {
+                "etiqueta": "Largos",
+                "expresion": "2 · 8 = 16",
+                "detalle": "dos lados de 8 cm"
+              },
+              {
+                "etiqueta": "Anchos",
+                "expresion": "2 · 3 = 6",
+                "detalle": "dos lados de 3 cm"
+              },
+              {
+                "etiqueta": "Suma",
+                "expresion": "16 + 6 = 22",
+                "detalle": "se juntan"
+              },
+              {
+                "etiqueta": "Perímetro",
+                "expresion": "22 cm",
+                "detalle": "8 + 3 + 8 + 3"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 8 · Sumando los cuatro lados",
+          "enunciado": "Un rectángulo mide 12 m de largo y 7 m de ancho. ¿Cuál es su perímetro?",
+          "pasos": [
+            "12 + 7 + 12 + 7 = 38.",
+            "El perímetro es **38 m**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 9 · Con multiplicación",
+          "enunciado": "Calcula el perímetro de un rectángulo de 15 m por 9 m.",
+          "pasos": [
+            "2 · 15 = 30 y 2 · 9 = 18.",
+            "30 + 18 = 48.",
+            "El perímetro es **48 m**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Cuidado",
+          "parrafos": [
+            "No basta sumar el largo y el ancho una sola vez. Hay que recorrer los cuatro lados."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Lado desconocido",
+      "subtituloIndice": "Hacia atrás",
+      "textoVoz": "Si se conoce el perímetro, se puede encontrar un lado que falta.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Buscar un lado"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 10 · Cuadrado",
+          "enunciado": "Un cuadrado tiene perímetro de 36 cm. ¿Cuánto mide cada lado?",
+          "pasos": [
+            "Se reparte el perímetro entre 4 lados iguales.",
+            "36 : 4 = 9.",
+            "Cada lado mide **9 cm**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 11 · Rectángulo",
+          "enunciado": "Un rectángulo tiene perímetro de 30 cm y ancho de 5 cm. ¿Cuánto mide el largo?",
+          "pasos": [
+            "Los dos anchos suman 2 · 5 = 10.",
+            "Quedan 30 − 10 = 20 para los dos largos.",
+            "20 : 2 = 10.",
+            "El largo mide **10 cm**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 12 · Comprobar",
+          "enunciado": "Comprueba el resultado anterior.",
+          "pasos": [
+            "2 · 10 + 2 · 5 = 20 + 10 = 30.",
+            "El perímetro vuelve a ser 30 cm: **está bien**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Unidades de longitud",
+      "subtituloIndice": "Centímetros y metros",
+      "textoVoz": "Para sumar lados, todas las medidas deben estar en la misma unidad.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Misma unidad"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Se mide con regla (en cm) o con huincha (en cm y m). Un metro equivale a 100 centímetros. Antes de sumar, si hay medidas en unidades distintas, se pasan todas a una sola."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 13 · Cambiar de unidad",
+          "enunciado": "Una mesa mide 1 m de largo y 60 cm de ancho. ¿Cuál es su perímetro en centímetros?",
+          "pasos": [
+            "1 m = 100 cm.",
+            "100 + 60 + 100 + 60 = 320.",
+            "El perímetro es **320 cm**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 14 · Expresar en metros",
+          "enunciado": "Un perímetro de 200 cm, ¿cuántos metros es?",
+          "pasos": [
+            "100 cm hacen 1 m.",
+            "200 : 100 = 2.",
+            "Son **2 m**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Cuidado",
+          "parrafos": [
+            "No se puede sumar 1 m con 60 cm como si fueran la misma unidad. Primero se convierten a metros o a centímetros."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Problemas con perímetro",
+      "subtituloIndice": "Cercos, marcos y recorridos",
+      "textoVoz": "El perímetro aparece cuando hay que rodear algo.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Situaciones"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 15 · Marco cuadrado",
+          "enunciado": "Un marco de foto cuadrado tiene lado de 25 cm. ¿Cuánta madera se necesita para los cuatro lados?",
+          "pasos": [
+            "4 · 25 = 100.",
+            "Se necesitan **100 cm**, es decir, 1 m de moldura."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 16 · Vueltas a la plaza",
+          "enunciado": "Una plaza cuadrada tiene lado de 50 m. ¿Cuántos metros se caminan al dar 3 vueltas?",
+          "pasos": [
+            "Una vuelta: 4 · 50 = 200 m.",
+            "Tres vueltas: 3 · 200 = 600.",
+            "Se caminan **600 m**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 17 · Cerco de huerta",
+          "enunciado": "Se quiere cercar una huerta de 15 m por 9 m con una vuelta de alambre. ¿Cuánto alambre se necesita?",
+          "pasos": [
+            "Perímetro: 2 · 15 + 2 · 9 = 30 + 18.",
+            "Se necesitan **48 m** de alambre."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Cierre de la guía",
+      "subtituloIndice": "Qué debes llevarte",
+      "textoVoz": "Resumen del perímetro.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Resumen"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Idea",
+            "Cómo se aplica"
+          ],
+          "filas": [
+            [
+              "Perímetro",
+              "Largo del contorno: suma de lados."
+            ],
+            [
+              "Regular",
+              "Número de lados por la medida de un lado."
+            ],
+            [
+              "Rectángulo",
+              "2 · largo + 2 · ancho."
+            ],
+            [
+              "Unidades",
+              "cm y m; 1 m = 100 cm."
+            ]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Errores frecuentes",
+          "parrafos": [
+            "Olvidar algún lado. Sumar unidades distintas sin convertir. Confundir perímetro con área."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Antes de seguir",
+          "parrafos": [
+            "Si puedes calcular el perímetro de cualquier figura y encontrar un lado que falta, estás listo para medir el peso."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Currículum Mineduc, Matemática 3.º Básico, OA 21. Referencias: Texto del estudiante y Casa del Saber Santillana."
+        }
+      ]
+    }
+  ]
+}

@@ -130,6 +130,19 @@ export const CARGADORES_LIBROS_POR_OA: Record<string, CargadorCapitulo> = {
   "ing-5b-oa5": () => import("./ing-5b-oa5.json"),
   "ing-5b-oa12": () => import("./ing-5b-oa12.json"),
   "ing-5b-oa13": () => import("./ing-5b-oa13.json"),
+  "mat-3b-oa2": () => import("./mat-3b-oa2.json"),
+  "mat-3b-oa3": () => import("./mat-3b-oa3.json"),
+  "mat-3b-oa5": () => import("./mat-3b-oa5.json"),
+  "mat-3b-oa6": () => import("./mat-3b-oa6.json"),
+  "mat-3b-oa8": () => import("./mat-3b-oa8.json"),
+  "mat-3b-oa9": () => import("./mat-3b-oa9.json"),
+  "mat-3b-oa10": () => import("./mat-3b-oa10.json"),
+  "mat-3b-oa11": () => import("./mat-3b-oa11.json"),
+  "mat-3b-oa12": () => import("./mat-3b-oa12.json"),
+  "mat-3b-oa15": () => import("./mat-3b-oa15.json"),
+  "mat-3b-oa21": () => import("./mat-3b-oa21.json"),
+  "mat-3b-oa22": () => import("./mat-3b-oa22.json"),
+  "mat-3b-oa25": () => import("./mat-3b-oa25.json"),
 };
 
 const cacheCapitulos = new Map<string, CapituloLibroJson>();

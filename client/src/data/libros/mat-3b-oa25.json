@@ -1,0 +1,552 @@
+{
+  "id": "mat-3b-oa25",
+  "oaId": "mat-3b-oa25",
+  "curso": "3.º Básico",
+  "asignatura": "Matemática",
+  "capituloEtiqueta": "Capítulo 13 · Pictogramas y gráficos de barras",
+  "fuenteMineduc": "Currículum Mineduc, Matemática 3.º Básico, OA 25. Referencias: Texto del estudiante y Casa del Saber Santillana.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Pictogramas y gráficos de barras",
+      "subtituloIndice": "De qué trata y qué palabras necesitas",
+      "textoVoz": "Los pictogramas y los gráficos de barras muestran datos para leerlos rápido, compararlos y sacar conclusiones.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "13",
+          "etiquetaUnidad": "Datos y gráficos · OA 25",
+          "titulo": "Pictogramas y gráficos de barra simple con escala"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Para saber qué mascota prefiere el curso, qué fruta se vende más o cuántos libros se leyeron, se recogen datos y se muestran en un gráfico."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Contar y anotar datos en una tabla.",
+            "Contar de 2 en 2, de 5 en 5 y de 10 en 10.",
+            "Sumar y restar números pequeños."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Leer y construir pictogramas con escala.",
+            "Leer y construir gráficos de barra simple.",
+            "Interpretar los datos y comunicar conclusiones."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un **pictograma** usa símbolos para representar los datos, y cada símbolo vale una cantidad que se indica en la **clave**. Un **gráfico de barras** usa barras cuya altura o largo se lee en una **escala**. En ambos, siempre hay un título que dice de qué trata la información."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 13.1 · Partes de un gráfico",
+            "pie": "Para leerlo bien, se mira primero esto.",
+            "nodos": [
+              {
+                "titulo": "Título",
+                "detalle": "Dice de qué trata el gráfico."
+              },
+              {
+                "titulo": "Escala o clave",
+                "detalle": "Dice cuánto vale cada marca o símbolo."
+              },
+              {
+                "titulo": "Categorías",
+                "detalle": "Las cosas que se comparan: mascotas, frutas, cursos."
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Palabras de esta guía",
+          "parrafos": [
+            "**Dato:** información que se recoge. **Frecuencia:** cuántas veces aparece un dato. **Escala:** valor de cada marca del eje. **Clave:** cuánto vale cada símbolo."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Recoger datos",
+      "subtituloIndice": "Tabla de conteo",
+      "textoVoz": "Antes de graficar, los datos se cuentan y se anotan en una tabla.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Contar y registrar"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Se pregunta a un grupo y se anota una marca por respuesta. Después se cuentan las marcas y se escribe el total de cada categoría en una tabla."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Mascota favorita",
+            "Votos"
+          ],
+          "filas": [
+            [
+              "Perro",
+              "12"
+            ],
+            [
+              "Gato",
+              "8"
+            ],
+            [
+              "Pez",
+              "4"
+            ],
+            [
+              "Conejo",
+              "6"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Total de datos",
+          "enunciado": "¿Cuántos estudiantes votaron en total?",
+          "pasos": [
+            "Se suman todos los votos.",
+            "12 + 8 + 4 + 6 = 30.",
+            "Votaron **30 estudiantes**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Preguntas de una tabla",
+          "enunciado": "¿Cuántos votos más tiene el perro que el gato?",
+          "pasos": [
+            "12 − 8 = 4.",
+            "El perro tiene **4 votos más**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Pictogramas",
+      "subtituloIndice": "Un símbolo, una cantidad",
+      "textoVoz": "En un pictograma cada símbolo representa varios datos, según la clave.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Leer la clave"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Mascota",
+            "Símbolos (cada ● vale 2 votos)"
+          ],
+          "filas": [
+            [
+              "Perro",
+              "● ● ● ● ● ●"
+            ],
+            [
+              "Gato",
+              "● ● ● ●"
+            ],
+            [
+              "Pez",
+              "● ●"
+            ],
+            [
+              "Conejo",
+              "● ● ●"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En este pictograma cada punto vale 2 votos. Por eso el perro, con 6 puntos, tiene 6 · 2 = 12 votos. Si la clave dijera que cada punto vale 5, el perro tendría 30 votos. La clave cambia todo."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Leer un pictograma",
+          "enunciado": "¿Cuántos votos tiene el gato?",
+          "pasos": [
+            "Tiene 4 símbolos.",
+            "Cada símbolo vale 2.",
+            "4 · 2 = **8 votos**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Construir símbolos",
+          "enunciado": "Si el pez tiene 4 votos y cada símbolo vale 2, ¿cuántos símbolos se dibujan?",
+          "pasos": [
+            "Cada símbolo vale 2 votos.",
+            "4 : 2 = 2, se dibujan **2 símbolos**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Cuidado",
+          "parrafos": [
+            "Antes de contar los símbolos, lee la clave. Contar símbolos sin multiplicar por su valor da una cantidad incorrecta."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Medio símbolo",
+      "subtituloIndice": "Valores que no son de a uno",
+      "textoVoz": "Si un dato no completa un símbolo, se dibuja medio símbolo que vale la mitad.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Mitades"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Si la clave dice que cada símbolo vale 10, un símbolo dibujado a la mitad vale 5. Así se representan datos como 35 con tres símbolos enteros y medio."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Leer con medio símbolo",
+          "enunciado": "Un pictograma muestra 3 símbolos y medio, y cada símbolo vale 10 libros. ¿Cuántos libros son?",
+          "pasos": [
+            "3 símbolos enteros son 30 libros.",
+            "Medio símbolo vale 5.",
+            "30 + 5 = **35 libros**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Dibujar",
+          "enunciado": "¿Cómo se dibuja 25 con símbolos que valen 10?",
+          "pasos": [
+            "25 = 10 + 10 + 5.",
+            "Se dibujan **2 símbolos enteros y medio**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 7 · Con clave de 5",
+          "enunciado": "Cada símbolo vale 5. ¿Cuánto vale un pictograma con 4 símbolos?",
+          "pasos": [
+            "Cada símbolo vale 5.",
+            "4 · 5 = **20**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Gráfico de barras",
+      "subtituloIndice": "Ejes, escala y barras",
+      "textoVoz": "Las barras de un gráfico se leen siguiendo su extremo hasta la escala.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Leer un gráfico de barras"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "barras_comparacion",
+            "rotulo": "Figura 13.2 · Mascotas favoritas",
+            "pie": "Cada cuadro vale 2 votos. Las barras se leen por su largo.",
+            "totalPartes": 8,
+            "barras": [
+              {
+                "etiqueta": "Perro",
+                "pintadas": 6,
+                "color": "primario"
+              },
+              {
+                "etiqueta": "Gato",
+                "pintadas": 4,
+                "color": "naranja"
+              },
+              {
+                "etiqueta": "Pez",
+                "pintadas": 2,
+                "color": "primario"
+              },
+              {
+                "etiqueta": "Conejo",
+                "pintadas": 3,
+                "color": "naranja"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Para leer una barra se sigue su extremo hasta la escala. Si la barra del perro llega a 6 cuadros y cada cuadro vale 2, el perro tiene 6 · 2 = 12 votos. Las barras del mismo gráfico siempre usan la misma escala."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 8 · Leer una barra",
+          "enunciado": "En el gráfico, ¿cuántos votos tiene el conejo?",
+          "pasos": [
+            "La barra tiene 3 cuadros.",
+            "3 · 2 = **6 votos**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 9 · Mayor y menor",
+          "enunciado": "¿Qué mascota tiene más votos y cuál menos?",
+          "pasos": [
+            "La barra más larga es la del perro.",
+            "La más corta es la del pez.",
+            "El perro es el más votado y el pez el menos votado."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Leer la escala",
+      "subtituloIndice": "De 2 en 2, de 5 en 5 y de 10 en 10",
+      "textoVoz": "La escala puede avanzar de distintas maneras, y una barra puede quedar entre dos marcas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Escalas distintas"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Escala",
+            "Marcas",
+            "Si la barra queda entre dos marcas"
+          ],
+          "filas": [
+            [
+              "De 2 en 2",
+              "0, 2, 4, 6, 8",
+              "Entre 4 y 6, es 5"
+            ],
+            [
+              "De 5 en 5",
+              "0, 5, 10, 15",
+              "Entre 10 y 15, es 12 o 13"
+            ],
+            [
+              "De 10 en 10",
+              "0, 10, 20, 30",
+              "Entre 20 y 30, es 25"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 10 · Escala de 10 en 10",
+          "enunciado": "Una barra llega justo a la mitad entre 20 y 30. ¿Cuánto vale?",
+          "pasos": [
+            "La mitad entre 20 y 30 es 25.",
+            "Vale **25**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 11 · Escala de 5 en 5",
+          "enunciado": "Una barra llega a la tercera marca de una escala de 5 en 5, contando desde 0. ¿Cuánto vale?",
+          "pasos": [
+            "Las marcas son 5, 10 y 15.",
+            "La tercera marca es **15**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Cuidado",
+          "parrafos": [
+            "Antes de leer, comprueba de cuánto en cuánto avanza la escala. Cambia el valor de cada marca."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Construir un gráfico",
+      "subtituloIndice": "Pasos ordenados",
+      "textoVoz": "Para construir un gráfico se eligen la escala y el título, y se dibujan las barras según los datos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Pasos para construir"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 13.3 · Construir un gráfico de barras",
+            "pie": "Con la tabla de datos a mano.",
+            "pasos": [
+              {
+                "etiqueta": "Tabla",
+                "expresion": "Datos: 6, 4, 7, 3",
+                "detalle": "frutas favoritas"
+              },
+              {
+                "etiqueta": "Escala",
+                "expresion": "De 1 en 1 hasta 7",
+                "detalle": "cabe el mayor"
+              },
+              {
+                "etiqueta": "Barras",
+                "expresion": "Una por categoría",
+                "detalle": "con el mismo ancho"
+              },
+              {
+                "etiqueta": "Título",
+                "expresion": "Frutas favoritas",
+                "detalle": "y rótulos"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 12 · Escoger la escala",
+          "enunciado": "Los datos son 20, 35 y 50. ¿Qué escala conviene?",
+          "pasos": [
+            "El mayor es 50.",
+            "Una escala de 10 en 10 permite marcar 20 y 50, y 35 queda en medio.",
+            "Conviene **de 10 en 10**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 13 · Dibujar una barra",
+          "enunciado": "Si 12 es el dato y la escala es de 2 en 2, ¿hasta dónde llega la barra?",
+          "pasos": [
+            "12 : 2 = 6.",
+            "La barra llega a la **sexta marca**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Interpretar los datos",
+      "subtituloIndice": "Comparar y concluir",
+      "textoVoz": "Un gráfico sirve para responder preguntas y sacar conclusiones.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Tipos de preguntas"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Pregunta",
+            "Cómo responder"
+          ],
+          "filas": [
+            [
+              "¿Cuál es el mayor?",
+              "La barra más larga o más símbolos."
+            ],
+            [
+              "¿Cuántos más?",
+              "Se restan los dos datos."
+            ],
+            [
+              "¿Cuántos en total?",
+              "Se suman todos los datos."
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 14 · Diferencia",
+          "enunciado": "Con los datos 12, 8, 4 y 6, ¿cuántos votos más tiene la primera mascota que la tercera?",
+          "pasos": [
+            "12 − 4 = 8.",
+            "Tiene **8 votos más**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 15 · Conclusión",
+          "enunciado": "¿Qué se puede concluir de la encuesta?",
+          "pasos": [
+            "La mascota más elegida es el perro, con 12 de 30 votos.",
+            "El pez fue el menos elegido.",
+            "Se concluye que **al curso le gustan más los perros**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 16 · Otros datos",
+          "enunciado": "Ventas de 6, 4, 7 y 3 helados de cuatro sabores. ¿Cuántos helados se vendieron?",
+          "pasos": [
+            "6 + 4 = 10, 10 + 7 = 17, 17 + 3 = 20.",
+            "Se vendieron **20 helados**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Cierre de la guía",
+      "subtituloIndice": "Qué debes llevarte",
+      "textoVoz": "Resumen de datos y gráficos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Resumen"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Idea",
+            "Cómo se aplica"
+          ],
+          "filas": [
+            [
+              "Pictograma",
+              "Cada símbolo vale lo que dice la clave."
+            ],
+            [
+              "Gráfico de barras",
+              "Se lee el extremo de cada barra en la escala."
+            ],
+            [
+              "Escala",
+              "Valor de cada marca; hay que leerla primero."
+            ],
+            [
+              "Interpretar",
+              "Mayor, menor, diferencia y total."
+            ]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Errores frecuentes",
+          "parrafos": [
+            "Contar símbolos sin mirar la clave. No fijarse en cómo avanza la escala. Comparar barras de gráficos con escalas distintas."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Antes de seguir",
+          "parrafos": [
+            "Si puedes leer la clave, calcular los valores y responder preguntas del gráfico, dominas este objetivo."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Currículum Mineduc, Matemática 3.º Básico, OA 25. Referencias: Texto del estudiante y Casa del Saber Santillana."
+        }
+      ]
+    }
+  ]
+}

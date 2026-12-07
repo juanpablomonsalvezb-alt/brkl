@@ -1,0 +1,551 @@
+{
+  "id": "mat-3b-oa15",
+  "oaId": "mat-3b-oa15",
+  "curso": "3.º Básico",
+  "asignatura": "Matemática",
+  "capituloEtiqueta": "Capítulo 10 · Figuras 3D y 2D",
+  "fuenteMineduc": "Currículum Mineduc, Matemática 3.º Básico, OA 15. Referencias: Texto del estudiante y Casa del Saber Santillana.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Figuras 3D y 2D",
+      "subtituloIndice": "De qué trata y qué palabras necesitas",
+      "textoVoz": "Los cuerpos geométricos tienen caras que son figuras planas, y se pueden armar a partir de una red.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "10",
+          "etiquetaUnidad": "Figuras 3D y 2D · OA 15",
+          "titulo": "Relación entre figuras 3D y figuras 2D"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Una caja de zapatos, un dado y una carpa de camping son cuerpos con volumen. Si los desarmaras y los aplanaras, verías las figuras planas que los forman."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Reconocer cuadrados, rectángulos y triángulos.",
+            "Nombrar objetos con formas de cuerpos.",
+            "Contar elementos."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Distinguir figuras 2D y 3D.",
+            "Nombrar sus caras, aristas y vértices.",
+            "Relacionar cuerpos con sus redes."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Una **figura 2D** es plana: tiene largo y ancho, como un cuadrado dibujado. Una **figura 3D** o cuerpo geométrico tiene además altura, como un cubo, y ocupa espacio. Las caras de un cuerpo con caras planas son figuras 2D."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 10.1 · Elementos de un cuerpo",
+            "pie": "Se pueden contar en cada cuerpo.",
+            "nodos": [
+              {
+                "titulo": "Cara",
+                "detalle": "Superficie plana. En un cubo son cuadrados."
+              },
+              {
+                "titulo": "Arista",
+                "detalle": "Línea donde se juntan dos caras."
+              },
+              {
+                "titulo": "Vértice",
+                "detalle": "Punto donde se juntan varias aristas."
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Palabras de esta guía",
+          "parrafos": [
+            "**Prisma:** cuerpo con dos caras iguales y paralelas, y caras laterales rectangulares. **Pirámide:** cuerpo con una base y caras laterales triangulares que se juntan en un punto. **Red:** figura plana que se pliega para armar un cuerpo."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Cara, arista y vértice",
+      "subtituloIndice": "Contar los elementos",
+      "textoVoz": "Con las caras, aristas y vértices se describe cualquier cuerpo de caras planas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cómo contarlos"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Para contar las **caras**, se recorre el cuerpo sin repetir ninguna. Para las **aristas**, se cuentan los bordes rectos. Para los **vértices**, las esquinas. Conviene marcar cada elemento al contarlo para no repetirlo."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Cuerpo",
+            "Caras",
+            "Aristas",
+            "Vértices"
+          ],
+          "filas": [
+            [
+              "Cubo",
+              "6",
+              "12",
+              "8"
+            ],
+            [
+              "Prisma de base rectangular",
+              "6",
+              "12",
+              "8"
+            ],
+            [
+              "Prisma de base triangular",
+              "5",
+              "9",
+              "6"
+            ],
+            [
+              "Pirámide de base cuadrada",
+              "5",
+              "8",
+              "5"
+            ],
+            [
+              "Pirámide de base triangular",
+              "4",
+              "6",
+              "4"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Contar en una caja",
+          "enunciado": "Una caja de zapatos es un prisma rectangular. ¿Cuántas caras, aristas y vértices tiene?",
+          "pasos": [
+            "Caras: arriba, abajo y 4 laterales, son 6.",
+            "Aristas: 4 arriba, 4 abajo y 4 verticales, son 12.",
+            "Vértices: 4 arriba y 4 abajo, son 8."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Cuidado",
+          "parrafos": [
+            "En un dibujo, las aristas ocultas también cuentan. Un cubo tiene 12 aristas aunque en el dibujo se vean solo 9."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Las caras son figuras 2D",
+      "subtituloIndice": "Qué figuras forman cada cuerpo",
+      "textoVoz": "Cada cuerpo se descompone en figuras planas que son sus caras.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Mirar las caras"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Cuerpo",
+            "Figuras 2D que lo forman"
+          ],
+          "filas": [
+            [
+              "Cubo",
+              "6 cuadrados iguales"
+            ],
+            [
+              "Prisma rectangular",
+              "6 rectángulos (pueden ser algunos cuadrados)"
+            ],
+            [
+              "Prisma triangular",
+              "2 triángulos y 3 rectángulos"
+            ],
+            [
+              "Pirámide de base cuadrada",
+              "1 cuadrado y 4 triángulos"
+            ],
+            [
+              "Pirámide de base triangular",
+              "4 triángulos"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Descubrir el cuerpo",
+          "enunciado": "Un cuerpo tiene 1 cuadrado y 4 triángulos como caras. ¿Qué cuerpo es?",
+          "pasos": [
+            "Una base cuadrada y cuatro triángulos laterales.",
+            "Es una **pirámide de base cuadrada**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Contar figuras",
+          "enunciado": "¿Cuántas caras rectangulares tiene un prisma triangular?",
+          "pasos": [
+            "Las dos caras triangulares son las bases.",
+            "Las tres caras laterales son rectángulos.",
+            "Tiene **3 rectángulos**."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Un cubo tiene alguna cara que no sea cuadrada?",
+          "respuesta": "No. Sus 6 caras son cuadrados iguales."
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Cubos y prismas",
+      "subtituloIndice": "Cuerpos con dos bases iguales",
+      "textoVoz": "Un prisma tiene dos bases iguales y paralelas, y sus lados son rectángulos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Familia de los prismas"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El nombre del prisma lo da su base: si la base es un rectángulo, es un prisma rectangular; si es un triángulo, es un prisma triangular. El **cubo** es un prisma especial con 6 caras cuadradas iguales."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Reconocer un prisma",
+          "enunciado": "Un cuerpo tiene 2 hexágonos como bases. ¿Cuántas caras laterales rectangulares tiene?",
+          "pasos": [
+            "Un hexágono tiene 6 lados.",
+            "Cada lado origina una cara lateral rectangular.",
+            "Tiene **6 caras laterales**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Objetos del entorno",
+          "enunciado": "¿Qué objetos tienen forma de prisma rectangular?",
+          "pasos": [
+            "Una caja de cereal.",
+            "Un libro cerrado.",
+            "Un ladrillo."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Cuidado",
+          "parrafos": [
+            "Un cubo es un prisma, pero no todo prisma es un cubo: un prisma rectangular tiene caras que no son todas cuadradas."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Pirámides",
+      "subtituloIndice": "Base y caras triangulares",
+      "textoVoz": "Una pirámide tiene una base y caras triangulares que se juntan en un punto.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Familia de las pirámides"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En una pirámide, las caras laterales siempre son triángulos que se unen en un vértice superior. El nombre lo da la base: cuadrada, triangular, rectangular, etc. El número de caras laterales es igual al número de lados de la base."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Caras y base",
+          "enunciado": "Una pirámide tiene base de 5 lados. ¿Cuántas caras tiene en total?",
+          "pasos": [
+            "Base: 1 cara.",
+            "Laterales: 5 triángulos.",
+            "Total: 1 + 5 = **6 caras**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 7 · Pirámide de base cuadrada",
+          "enunciado": "¿Cuántos vértices tiene?",
+          "pasos": [
+            "4 vértices en la base y 1 en la punta.",
+            "4 + 1 = **5 vértices**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 8 · Con las aristas",
+          "enunciado": "Una pirámide cuenta con 8 aristas en total. ¿Cuántos triángulos forman su costado?",
+          "pasos": [
+            "Las aristas son el doble de los lados de la base.",
+            "8 : 2 = 4 lados en la base.",
+            "Su costado tiene **4 triángulos**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Las redes",
+      "subtituloIndice": "Armar un cuerpo desplegándolo",
+      "textoVoz": "Una red es el dibujo plano que, al plegarse, arma el cuerpo.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Qué es una red"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Si cortas una caja por algunas aristas y la extiendes sobre la mesa, obtienes su **red**. Todas las caras quedan unidas por al menos un lado. Al volver a plegarla, vuelve a formarse el cuerpo."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Cuerpo",
+            "Qué debe tener su red"
+          ],
+          "filas": [
+            [
+              "Cubo",
+              "6 cuadrados iguales unidos por sus lados"
+            ],
+            [
+              "Prisma rectangular",
+              "6 rectángulos, con caras opuestas iguales"
+            ],
+            [
+              "Prisma triangular",
+              "2 triángulos y 3 rectángulos"
+            ],
+            [
+              "Pirámide de base cuadrada",
+              "1 cuadrado y 4 triángulos pegados a sus lados"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 9 · Elegir la red",
+          "enunciado": "Una red tiene 1 cuadrado y 4 triángulos unidos a los lados del cuadrado. ¿Qué cuerpo arma?",
+          "pasos": [
+            "Un cuadrado forma la base.",
+            "Cada triángulo se pliega hacia arriba.",
+            "Arma una **pirámide de base cuadrada**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 10 · Contar caras de una red",
+          "enunciado": "Una red de cubo tiene cuadrados. ¿Cuántos?",
+          "pasos": [
+            "El cubo tiene 6 caras.",
+            "La red tiene **6 cuadrados**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Probar si una red sirve",
+      "subtituloIndice": "Mirar el número y la unión",
+      "textoVoz": "No cualquier arreglo de figuras se pliega para armar un cuerpo.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Reglas para revisar"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 10.2 · Revisar una red",
+            "pie": "Tres comprobaciones antes de cortar.",
+            "pasos": [
+              {
+                "etiqueta": "Contar",
+                "expresion": "¿Tiene el número de caras del cuerpo?",
+                "detalle": "6 para un cubo"
+              },
+              {
+                "etiqueta": "Formas",
+                "expresion": "¿Son las figuras que corresponden?",
+                "detalle": "cuadrados"
+              },
+              {
+                "etiqueta": "Plegar",
+                "expresion": "¿Se superponen al plegar?",
+                "detalle": "no deben chocar"
+              },
+              {
+                "etiqueta": "Resultado",
+                "expresion": "Sirve o no sirve",
+                "detalle": "según las tres"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 11 · Demasiadas caras",
+          "enunciado": "Una red tiene 7 cuadrados. ¿Sirve para armar un cubo?",
+          "pasos": [
+            "Un cubo necesita 6 caras.",
+            "Con 7 cuadrados, una quedaría repetida.",
+            "**No sirve**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 12 · Cuadrados en línea",
+          "enunciado": "Seis cuadrados puestos en una sola fila, uno al lado del otro, ¿arman un cubo?",
+          "pasos": [
+            "Al plegar, el primero y el quinto quedarían en el mismo lugar.",
+            "Se superponen caras.",
+            "**No arma un cubo**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Cuidado",
+          "parrafos": [
+            "Un cubo tiene 11 redes distintas. Muchas formas distintas de seis cuadrados sirven y otras no, así que conviene probar plegando."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Objetos del entorno",
+      "subtituloIndice": "Reconocer cuerpos en la vida diaria",
+      "textoVoz": "Muchos objetos cotidianos tienen forma de cuerpos geométricos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Mirar alrededor"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Objeto",
+            "Cuerpo"
+          ],
+          "filas": [
+            [
+              "Dado",
+              "Cubo"
+            ],
+            [
+              "Caja de zapatos",
+              "Prisma rectangular"
+            ],
+            [
+              "Carpa de camping",
+              "Prisma triangular"
+            ],
+            [
+              "Pirámide de Egipto",
+              "Pirámide de base cuadrada"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 13 · Clasificar",
+          "enunciado": "Una caja de dulces con forma de tubo triangular, ¿qué cuerpo es?",
+          "pasos": [
+            "Tiene dos bases triangulares y tres caras rectangulares.",
+            "Es un **prisma triangular**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 14 · Caras de un objeto",
+          "enunciado": "Un dado, ¿cuántas caras, aristas y vértices tiene?",
+          "pasos": [
+            "Es un cubo.",
+            "**6 caras, 12 aristas y 8 vértices**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 15 · Adivinar el cuerpo",
+          "enunciado": "Un cuerpo tiene 5 caras: 2 triángulos y 3 rectángulos. ¿Cuál es?",
+          "pasos": [
+            "Dos bases triangulares y tres laterales.",
+            "Es un **prisma triangular**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Cierre de la guía",
+      "subtituloIndice": "Qué debes llevarte",
+      "textoVoz": "Resumen de figuras 3D y 2D.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Resumen"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Idea",
+            "Cómo se aplica"
+          ],
+          "filas": [
+            [
+              "Cara, arista, vértice",
+              "Superficie, borde y esquina de un cuerpo."
+            ],
+            [
+              "Prisma",
+              "Dos bases iguales y caras laterales rectangulares."
+            ],
+            [
+              "Pirámide",
+              "Una base y caras laterales triangulares."
+            ],
+            [
+              "Red",
+              "Figuras planas unidas que se pliegan y arman el cuerpo."
+            ]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Errores frecuentes",
+          "parrafos": [
+            "Olvidar contar aristas o vértices ocultos. Confundir una pirámide con un prisma. Aceptar una red sin comprobar el número de caras."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Antes de seguir",
+          "parrafos": [
+            "Si puedes contar elementos, nombrar cuerpos y decir si una red sirve, estás listo para medir perímetros."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Currículum Mineduc, Matemática 3.º Básico, OA 15. Referencias: Texto del estudiante y Casa del Saber Santillana."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,519 @@
+{
+  "id": "mat-3b-oa9",
+  "oaId": "mat-3b-oa9",
+  "curso": "3.º Básico",
+  "asignatura": "Matemática",
+  "capituloEtiqueta": "Capítulo 6 · División",
+  "fuenteMineduc": "Currículum Mineduc, Matemática 3.º Básico, OA 9. Referencias: Texto del estudiante y Casa del Saber Santillana.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Dividir con las tablas",
+      "subtituloIndice": "De qué trata y qué palabras necesitas",
+      "textoVoz": "Dividir es repartir en partes iguales o formar grupos iguales, y se resuelve con las tablas de multiplicar.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "6",
+          "etiquetaUnidad": "División · OA 9",
+          "titulo": "División con las tablas hasta 10 por 10"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Si hay 24 galletas para 4 amigos, ¿cuántas toca a cada uno? Esa pregunta es una división, y su respuesta está escondida en la tabla del 4."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Multiplicar con las tablas.",
+            "Formar grupos iguales.",
+            "Restar repetidas veces."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Distinguir repartir de agrupar.",
+            "Escribir y leer divisiones.",
+            "Usar la multiplicación para dividir y comprobar."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La **división** separa una cantidad en partes iguales. Puede tratarse de **repartir** (se sabe cuántos grupos hay y se busca cuántos van en cada uno) o de **agrupar** (se sabe cuántos van en cada grupo y se busca cuántos grupos salen)."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 6.1 · Dos preguntas, una operación",
+            "pie": "Las dos se escriben igual: 24 : 4.",
+            "nodos": [
+              {
+                "titulo": "Repartir",
+                "detalle": "24 galletas entre 4 niños. ¿Cuántas recibe cada uno?"
+              },
+              {
+                "titulo": "Agrupar",
+                "detalle": "24 galletas en bolsas de 4. ¿Cuántas bolsas se arman?"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Palabras de esta guía",
+          "parrafos": [
+            "**Dividendo:** cantidad que se divide. **Divisor:** número entre el que se divide. **Cociente:** resultado. **División exacta:** la que no deja resto."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Repartir en partes iguales",
+      "subtituloIndice": "Cuántos le tocan a cada uno",
+      "textoVoz": "Repartir de a uno, como en un reparto de naipes, termina cuando se acaban los elementos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cuántos van en cada grupo"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Para repartir 24 elementos entre 4 grupos se entrega de a uno por grupo hasta que se acaban. En cada vuelta se usan 4 elementos. Después de 6 vueltas se reparten 24, así que cada grupo recibe 6. Se escribe **24 : 4 = 6**."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Reparto",
+          "enunciado": "Se reparten 15 stickers entre 3 amigos. ¿Cuántos recibe cada uno?",
+          "pasos": [
+            "Se buscan 3 grupos iguales que sumen 15.",
+            "3 · 5 = 15.",
+            "Cada uno recibe **5 stickers**: 15 : 3 = 5."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Con la tabla del 6",
+          "enunciado": "Se reparten 42 hojas entre 6 estudiantes. ¿Cuántas recibe cada uno?",
+          "pasos": [
+            "Se busca qué número por 6 da 42.",
+            "6 · 7 = 42.",
+            "Cada uno recibe **7 hojas**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Cuidado",
+          "parrafos": [
+            "En un reparto, las partes deben ser iguales. Si a un grupo le tocan más que a otro, no es una división."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Agrupar",
+      "subtituloIndice": "Cuántos grupos se forman",
+      "textoVoz": "Al agrupar, se saca de a un grupo del mismo tamaño hasta que no queda nada.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cuántos grupos salen"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Para agrupar 24 elementos en grupos de 4, se retiran grupos de 4 una y otra vez. Salen 6 grupos. Se escribe de nuevo **24 : 4 = 6**, pero ahora el 6 cuenta grupos y no elementos."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Bolsas",
+          "enunciado": "Hay 35 manzanas y se arman bolsas de 5. ¿Cuántas bolsas salen?",
+          "pasos": [
+            "Se buscan cuántos grupos de 5 caben en 35.",
+            "5 · 7 = 35.",
+            "Salen **7 bolsas**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Equipos",
+          "enunciado": "Hay 36 estudiantes y cada equipo tiene 4. ¿Cuántos equipos se forman?",
+          "pasos": [
+            "4 · 9 = 36.",
+            "Se forman **9 equipos**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Con resta repetida",
+          "enunciado": "¿Cuántas veces cabe 8 en 40?",
+          "pasos": [
+            "40 − 8 = 32, 32 − 8 = 24, 24 − 8 = 16, 16 − 8 = 8, 8 − 8 = 0.",
+            "Se restó 5 veces.",
+            "40 : 8 = **5**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Escribir la división",
+      "subtituloIndice": "Símbolos y nombres",
+      "textoVoz": "Una división se escribe con el signo : y cada número tiene su nombre.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Dividendo, divisor y cociente"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 6.2 · Partes de 42 : 6 = 7",
+            "pie": "Cada número tiene un papel distinto.",
+            "pasos": [
+              {
+                "etiqueta": "Dividendo",
+                "expresion": "42",
+                "detalle": "lo que se reparte"
+              },
+              {
+                "etiqueta": "Divisor",
+                "expresion": "6",
+                "detalle": "entre cuántos"
+              },
+              {
+                "etiqueta": "Cociente",
+                "expresion": "7",
+                "detalle": "lo que toca a cada uno"
+              },
+              {
+                "etiqueta": "Escritura",
+                "expresion": "42 : 6 = 7",
+                "detalle": "se lee «42 dividido en 6 es 7»"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Identificar partes",
+          "enunciado": "En 56 : 8 = 7, ¿qué es cada número?",
+          "pasos": [
+            "56 es el dividendo.",
+            "8 es el divisor.",
+            "7 es el cociente."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 7 · Leer",
+          "enunciado": "¿Cómo se lee 72 : 9 = 8?",
+          "pasos": [
+            "Se lee «72 dividido en 9 es igual a 8».",
+            "Significa que 72 repartido en 9 partes iguales deja 8 en cada parte."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Cuidado",
+          "parrafos": [
+            "El orden importa: 42 : 6 es 7, pero 6 : 42 no es una división exacta. El dividendo es siempre el número que se reparte."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Usar las tablas",
+      "subtituloIndice": "Dividir pensando en multiplicar",
+      "textoVoz": "Dividir equivale a buscar el factor que falta para llegar al dividendo desde el divisor.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "La multiplicación que falta"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 6.3 · Resolver 63 : 7",
+            "pie": "Se busca el factor que falta.",
+            "pasos": [
+              {
+                "etiqueta": "Pregunta",
+                "expresion": "7 · ? = 63",
+                "detalle": "¿qué número por 7 da 63?"
+              },
+              {
+                "etiqueta": "Tabla del 7",
+                "expresion": "7 · 9 = 63",
+                "detalle": "se encuentra en la tabla"
+              },
+              {
+                "etiqueta": "Cociente",
+                "expresion": "9",
+                "detalle": "63 : 7 = 9"
+              },
+              {
+                "etiqueta": "Comprobar",
+                "expresion": "9 · 7 = 63",
+                "detalle": "coincide"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 8 · Con la tabla del 8",
+          "enunciado": "Calcula 72 : 8.",
+          "pasos": [
+            "8 · ? = 72.",
+            "8 · 9 = 72.",
+            "72 : 8 = **9**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 9 · Con la tabla del 10",
+          "enunciado": "Calcula 40 : 10.",
+          "pasos": [
+            "10 · 4 = 40.",
+            "40 : 10 = **4**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 10 · Comprobar",
+          "enunciado": "Comprueba que 54 : 6 = 9.",
+          "pasos": [
+            "Se multiplica el cociente por el divisor.",
+            "9 · 6 = 54.",
+            "Coincide con el dividendo: **está bien**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Familias de operaciones",
+      "subtituloIndice": "Cuatro operaciones con los mismos números",
+      "textoVoz": "Una multiplicación y una división comparten los mismos tres números.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Multiplicar y dividir se deshacen"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Operación",
+            "Escritura"
+          ],
+          "filas": [
+            [
+              "Multiplicación",
+              "3 · 6 = 18"
+            ],
+            [
+              "Multiplicación al revés",
+              "6 · 3 = 18"
+            ],
+            [
+              "División",
+              "18 : 3 = 6"
+            ],
+            [
+              "División al revés",
+              "18 : 6 = 3"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Las cuatro operaciones forman una **familia de operaciones**. Conocer una de ellas permite escribir las otras tres. Por eso la tabla de multiplicar también sirve para dividir."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 11 · Familia de 7, 8 y 56",
+          "enunciado": "Escribe las operaciones de la familia 7, 8 y 56.",
+          "pasos": [
+            "7 · 8 = 56 y 8 · 7 = 56.",
+            "56 : 7 = 8 y 56 : 8 = 7.",
+            "Son **cuatro operaciones** con los mismos números."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 12 · Número faltante",
+          "enunciado": "Si 9 · 5 = 45, ¿cuánto es 45 : 5?",
+          "pasos": [
+            "Es de la misma familia.",
+            "45 : 5 = **9**."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Si 6 · 4 = 24, ¿se puede saber cuánto es 24 : 6 sin calcular?",
+          "respuesta": "Sí. Es de la misma familia: 24 : 6 = 4."
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Casos con 1 y con 0",
+      "subtituloIndice": "Reglas especiales",
+      "textoVoz": "Dividir entre 1 deja igual, un número entre sí mismo da 1 y 0 dividido en algo da 0.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Tres reglas"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Regla",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              "Entre 1 queda igual",
+              "7 : 1 = 7"
+            ],
+            [
+              "Un número entre sí mismo da 1",
+              "8 : 8 = 1"
+            ],
+            [
+              "0 dividido en cualquier número da 0",
+              "0 : 5 = 0"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 13 · Entre uno",
+          "enunciado": "Se reparten 9 lápices a 1 niño. ¿Cuántos recibe?",
+          "pasos": [
+            "Recibe todos.",
+            "9 : 1 = **9**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 14 · Entre sí mismo",
+          "enunciado": "Se reparten 6 dulces a 6 niños. ¿Cuántos recibe cada uno?",
+          "pasos": [
+            "Cada uno recibe un dulce.",
+            "6 : 6 = **1**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Cuidado",
+          "parrafos": [
+            "No se puede repartir entre 0 grupos. Por eso no se divide por 0."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Problemas de división",
+      "subtituloIndice": "Elegir y resolver",
+      "textoVoz": "Se divide cuando hay que repartir en partes iguales o armar grupos iguales.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Situaciones"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 15 · Repartir",
+          "enunciado": "Para una fiesta se reparten 45 globos entre 5 mesas. ¿Cuántos globos van en cada mesa?",
+          "pasos": [
+            "Se reparte en partes iguales.",
+            "45 : 5 = 9.",
+            "En cada mesa van **9 globos**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 16 · Agrupar",
+          "enunciado": "Una panadería pone 8 panes por bolsa. Tiene 56 panes. ¿Cuántas bolsas arma?",
+          "pasos": [
+            "Se buscan grupos de 8 en 56.",
+            "56 : 8 = 7.",
+            "Arma **7 bolsas**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 17 · Dos pasos",
+          "enunciado": "En 3 cajas hay 6 galletas cada una y todas se reparten entre 9 niños. ¿Cuántas recibe cada uno?",
+          "pasos": [
+            "Total: 3 · 6 = 18 galletas.",
+            "Reparto: 18 : 9 = 2.",
+            "Cada niño recibe **2 galletas**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Cierre de la guía",
+      "subtituloIndice": "Qué debes llevarte",
+      "textoVoz": "Resumen de las ideas de la división.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Resumen"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Idea",
+            "Cómo se aplica"
+          ],
+          "filas": [
+            [
+              "Repartir",
+              "Se conoce el número de grupos."
+            ],
+            [
+              "Agrupar",
+              "Se conoce el tamaño de cada grupo."
+            ],
+            [
+              "Con tablas",
+              "¿Qué número por el divisor da el dividendo?"
+            ],
+            [
+              "Familia",
+              "Una multiplicación genera dos divisiones."
+            ]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Errores frecuentes",
+          "parrafos": [
+            "Escribir el divisor donde va el dividendo. Olvidar comprobar con la multiplicación. Intentar dividir por 0."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Antes de seguir",
+          "parrafos": [
+            "Si puedes usar las tablas para dividir y comprobar con la multiplicación, estás listo para resolver problemas con dinero."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Currículum Mineduc, Matemática 3.º Básico, OA 9. Referencias: Texto del estudiante y Casa del Saber Santillana."
+        }
+      ]
+    }
+  ]
+}

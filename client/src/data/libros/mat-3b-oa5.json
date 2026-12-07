@@ -1,0 +1,575 @@
+{
+  "id": "mat-3b-oa5",
+  "oaId": "mat-3b-oa5",
+  "curso": "3.º Básico",
+  "asignatura": "Matemática",
+  "capituloEtiqueta": "Capítulo 3 · Unidades, decenas y centenas",
+  "fuenteMineduc": "Currículum Mineduc, Matemática 3.º Básico, OA 5. Referencias: Texto del estudiante y Casa del Saber Santillana.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Unidades, decenas y centenas",
+      "subtituloIndice": "De qué trata y qué palabras necesitas",
+      "textoVoz": "Cada número de tres cifras se puede describir diciendo cuántas centenas, decenas y unidades tiene.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "3",
+          "etiquetaUnidad": "Unidades, decenas y centenas · OA 5",
+          "titulo": "Identificar y describir unidades, decenas y centenas"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Un número es como una caja con tres bandejas: en cada una hay grupos de un tamaño distinto, y saber cuántos hay en cada una describe el número completo."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Hacer grupos de diez.",
+            "Leer y escribir números hasta 1 000.",
+            "Usar bloques para contar."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Decir cuántas unidades, decenas y centenas tiene un número.",
+            "Mostrarlas con bloques, dibujos y cifras.",
+            "Armar un mismo número de distintas maneras."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En el sistema decimal, **diez de un lugar forman una unidad del lugar siguiente**. Por eso hay tres lugares en los números hasta 999: las unidades, las decenas y las centenas."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 3.1 · Tamaño de los grupos",
+            "pie": "Cada grupo es diez veces mayor que el anterior.",
+            "nodos": [
+              {
+                "titulo": "Unidad",
+                "detalle": "1 elemento."
+              },
+              {
+                "titulo": "Decena",
+                "detalle": "10 unidades."
+              },
+              {
+                "titulo": "Centena",
+                "detalle": "10 decenas o 100 unidades."
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Palabras de esta guía",
+          "parrafos": [
+            "**Valor posicional:** lo que vale una cifra según su lugar. **Forma desarrollada:** suma que muestra el valor de cada cifra. **Canje:** cambiar 10 de un lugar por 1 del siguiente, o al revés."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Valor posicional",
+      "subtituloIndice": "Lo que vale cada cifra",
+      "textoVoz": "Una misma cifra vale distinto según el lugar que ocupa.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "El valor depende del lugar"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Para saber lo que vale una cifra se multiplica la cifra por el valor de su lugar: 1 en las unidades, 10 en las decenas y 100 en las centenas. En 346 el 3 vale 3 · 100 = 300, el 4 vale 4 · 10 = 40 y el 6 vale 6 · 1 = 6."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Cifra",
+            "Lugar",
+            "Valor"
+          ],
+          "filas": [
+            [
+              "3",
+              "Centenas",
+              "300"
+            ],
+            [
+              "4",
+              "Decenas",
+              "40"
+            ],
+            [
+              "6",
+              "Unidades",
+              "6"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Valor de una cifra",
+          "enunciado": "¿Cuánto vale el 8 en 584?",
+          "pasos": [
+            "El 8 está en el lugar del medio: las decenas.",
+            "8 · 10 = **80**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Cifras repetidas",
+          "enunciado": "En 757, ¿cuánto vale cada 7?",
+          "pasos": [
+            "El primer 7 está en las centenas: 700.",
+            "El último 7 está en las unidades: 7.",
+            "Valen **700 y 7**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Cuidado",
+          "parrafos": [
+            "El valor de una cifra es una cantidad, no un número de lugar. Decir «el 8 vale 8» solo es correcto en las unidades."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Describir con bloques",
+      "subtituloIndice": "Cuántos grupos de cada tipo",
+      "textoVoz": "Un número se describe contando cuántas placas, barras y cubitos se necesitan.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "De los bloques al número y al revés"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Con bloques base diez, cada **placa** es 1 centena, cada **barra** es 1 decena y cada **cubito** es 1 unidad. Para describir un número, se cuenta cuántos hay de cada uno y se anota en una tabla de posiciones."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Número",
+            "Placas (C)",
+            "Barras (D)",
+            "Cubitos (U)"
+          ],
+          "filas": [
+            [
+              "346",
+              "3",
+              "4",
+              "6"
+            ],
+            [
+              "205",
+              "2",
+              "0",
+              "5"
+            ],
+            [
+              "870",
+              "8",
+              "7",
+              "0"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Describir un número",
+          "enunciado": "Describe 205 con unidades, decenas y centenas.",
+          "pasos": [
+            "Centenas: 2.",
+            "Decenas: 0, no hay barras.",
+            "Unidades: 5.",
+            "205 tiene **2 centenas, 0 decenas y 5 unidades**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Armar con bloques",
+          "enunciado": "Un montón tiene 4 placas, 1 barra y 9 cubitos. ¿Qué número es?",
+          "pasos": [
+            "4 placas son 400.",
+            "1 barra es 10.",
+            "9 cubitos son 9.",
+            "400 + 10 + 9 = **419**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Menor cantidad de bloques",
+          "enunciado": "¿Con cuántos bloques en total se arma 352 usando la menor cantidad posible?",
+          "pasos": [
+            "Se usan 3 placas, 5 barras y 2 cubitos.",
+            "3 + 5 + 2 = 10.",
+            "Se necesitan **10 bloques**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Forma desarrollada",
+      "subtituloIndice": "El número como suma de sus valores",
+      "textoVoz": "Escribir un número como suma muestra el valor de cada cifra.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Escribir la suma"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 3.2 · Forma desarrollada de 463",
+            "pie": "Cada cifra aporta su valor.",
+            "pasos": [
+              {
+                "etiqueta": "Centenas",
+                "expresion": "4 · 100 = 400",
+                "detalle": "cuatro placas"
+              },
+              {
+                "etiqueta": "Decenas",
+                "expresion": "6 · 10 = 60",
+                "detalle": "seis barras"
+              },
+              {
+                "etiqueta": "Unidades",
+                "expresion": "3 · 1 = 3",
+                "detalle": "tres cubitos"
+              },
+              {
+                "etiqueta": "Suma",
+                "expresion": "400 + 60 + 3",
+                "detalle": "es 463"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Escribir la forma desarrollada",
+          "enunciado": "Escribe 728 como suma.",
+          "pasos": [
+            "7 centenas: 700.",
+            "2 decenas: 20.",
+            "8 unidades: 8.",
+            "728 = **700 + 20 + 8**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 7 · Del desarrollo al número",
+          "enunciado": "¿Qué número es 900 + 5?",
+          "pasos": [
+            "Hay 9 centenas y 5 unidades.",
+            "No hay decenas: va un 0.",
+            "Es **905**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 8 · Con multiplicaciones",
+          "enunciado": "Escribe 6 · 100 + 3 · 10 + 4 como número.",
+          "pasos": [
+            "6 · 100 = 600.",
+            "3 · 10 = 30.",
+            "600 + 30 + 4 = **634**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Contar decenas y unidades",
+      "subtituloIndice": "Cuántas decenas hay en total",
+      "textoVoz": "Un número tiene más decenas en total que las que se ven en el lugar de las decenas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Decenas completas"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En 340 la cifra de las decenas es 4, pero si se juntan todas las barras posibles, cada centena aporta 10 decenas. Las 3 centenas son 30 decenas y con las 4 decenas hay **34 decenas** en total."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 9 · Decenas totales",
+          "enunciado": "¿Cuántas decenas completas hay en 250?",
+          "pasos": [
+            "2 centenas equivalen a 20 decenas.",
+            "Más 5 decenas.",
+            "20 + 5 = **25 decenas**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 10 · Con unidades sueltas",
+          "enunciado": "¿Cuántas decenas completas hay en 187?",
+          "pasos": [
+            "1 centena son 10 decenas, y se suman 8 decenas: 18.",
+            "Las 7 unidades no alcanzan para otra decena.",
+            "Hay **18 decenas** y sobran 7 unidades."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 11 · Centenas totales",
+          "enunciado": "¿Cuántas centenas completas hay en 640?",
+          "pasos": [
+            "Las centenas son la cifra de la izquierda: 6.",
+            "Las decenas y unidades no completan otra centena.",
+            "Hay **6 centenas**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Cuidado",
+          "parrafos": [
+            "Las decenas «de lugar» y las decenas «totales» no son lo mismo. En 340 el lugar de las decenas muestra 4, pero en total hay 34."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "El mismo número, otras formas",
+      "subtituloIndice": "Canjes para representar de distintas maneras",
+      "textoVoz": "Un número se puede armar de varias maneras si se hacen canjes entre lugares.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Canjear sin cambiar el valor"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Cambiar 1 centena por 10 decenas, o 1 decena por 10 unidades, no cambia la cantidad. Sirve para ver el mismo número de otra forma y es la base de las restas con canje."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Forma",
+            "Centenas",
+            "Decenas",
+            "Unidades"
+          ],
+          "filas": [
+            [
+              "Normal",
+              "2",
+              "5",
+              "3"
+            ],
+            [
+              "Canje 1 centena",
+              "1",
+              "15",
+              "3"
+            ],
+            [
+              "Canje 1 decena",
+              "2",
+              "4",
+              "13"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 12 · Comprobar los canjes",
+          "enunciado": "Comprueba que 2 centenas, 4 decenas y 13 unidades es 253.",
+          "pasos": [
+            "200 + 40 + 13 = 253.",
+            "Es el mismo número que 2 centenas, 5 decenas y 3 unidades."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 13 · Completar un canje",
+          "enunciado": "240 se muestra como 1 centena, ___ decenas y 0 unidades. ¿Cuántas decenas faltan?",
+          "pasos": [
+            "1 centena equivale a 10 decenas.",
+            "Las 2 centenas son 1 centena y 10 decenas más.",
+            "10 + 4 = **14 decenas**."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Cuántas unidades hay en 3 decenas?",
+          "respuesta": "Hay 30 unidades, porque cada decena tiene 10."
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Recta y tabla",
+      "subtituloIndice": "Ubicar y contar por lugares",
+      "textoVoz": "Contar saltando por centenas, decenas o unidades muestra qué cifra cambia.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Qué cifra cambia al contar"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "recta_numerica",
+            "rotulo": "Figura 3.3 · Desde 240",
+            "pie": "Cada marca vale 10.",
+            "min": 240,
+            "max": 300,
+            "paso": 10,
+            "puntos": [
+              {
+                "valor": 240,
+                "etiqueta": "240"
+              },
+              {
+                "valor": 270,
+                "etiqueta": "270",
+                "color": "naranja"
+              }
+            ],
+            "salto": {
+              "desde": 240,
+              "hasta": 270,
+              "etiqueta": "+30"
+            }
+          }
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Si a 240 se le suman 3 decenas, el resultado es 270: solo cambia la cifra de las decenas. Si se suman 3 centenas, llega a 540 y cambia solo la cifra de las centenas."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 14 · Sumar una centena",
+          "enunciado": "¿Qué número es 100 más que 468?",
+          "pasos": [
+            "Se aumenta en 1 la cifra de las centenas.",
+            "Las decenas y unidades quedan iguales.",
+            "Es **568**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 15 · Restar una decena",
+          "enunciado": "¿Qué número es 10 menos que 305?",
+          "pasos": [
+            "305 tiene 0 decenas, así que se canjea 1 centena.",
+            "Queda 2 centenas, 10 decenas y 5 unidades; se quita 1 decena.",
+            "Resulta **295**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Describir situaciones",
+      "subtituloIndice": "Usar unidades, decenas y centenas",
+      "textoVoz": "Describir una cantidad con grupos facilita contarla y compararla.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cantidades de la vida diaria"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 16 · Cajas y sueltos",
+          "enunciado": "Una fábrica empaca botones: 3 cajas de 100, 4 bolsas de 10 y 7 botones sueltos. ¿Cuántos botones hay y cómo se escribe?",
+          "pasos": [
+            "3 centenas, 4 decenas y 7 unidades.",
+            "300 + 40 + 7 = 347.",
+            "Hay **347 botones**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 17 · Lo que falta",
+          "enunciado": "Hay 5 cajas de 100 y 2 bolsas de 10. ¿Cuántos botones sueltos hacen 528?",
+          "pasos": [
+            "5 cajas son 500 y 2 bolsas son 20: 520.",
+            "528 − 520 = 8.",
+            "Faltan **8 botones sueltos**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 18 · Ordenar por grupos",
+          "enunciado": "Hay 4 placas en un montón y 31 barras en otro. ¿Cuál tiene más?",
+          "pasos": [
+            "4 placas son 400.",
+            "31 barras son 310.",
+            "Tiene más el de las **4 placas**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Cierre de la guía",
+      "subtituloIndice": "Qué debes llevarte",
+      "textoVoz": "Resumen del valor de posición, la forma desarrollada y los canjes.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Resumen"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Idea",
+            "Cómo se aplica"
+          ],
+          "filas": [
+            [
+              "Valor posicional",
+              "Cifra por 1, 10 o 100 según su lugar."
+            ],
+            [
+              "Forma desarrollada",
+              "Se suma el valor de cada cifra: 463 = 400 + 60 + 3."
+            ],
+            [
+              "Decenas totales",
+              "Las centenas aportan diez decenas cada una."
+            ],
+            [
+              "Canje",
+              "10 de un lugar equivalen a 1 del siguiente."
+            ]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Errores frecuentes",
+          "parrafos": [
+            "Confundir el valor de una cifra con la cifra misma. Olvidar los ceros en la forma desarrollada. Mezclar decenas de lugar con decenas totales."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Antes de seguir",
+          "parrafos": [
+            "Si puedes describir cualquier número de tres cifras con bloques, tabla y suma, ya puedes sumar y restar con seguridad."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Currículum Mineduc, Matemática 3.º Básico, OA 5. Referencias: Texto del estudiante y Casa del Saber Santillana."
+        }
+      ]
+    }
+  ]
+}

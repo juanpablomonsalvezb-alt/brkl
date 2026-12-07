@@ -640,120 +640,133 @@
       "oas": [
         {
           "oaCodigo": "OA 2",
+          "oaId": "mat-3b-oa2",
           "semestre": "S1",
           "unidad": "Módulo 1",
           "semanas": "Sem. 1–7",
-          "titulo": "Leer números hasta 1 000 y representarlos en forma concreta, pictórica y simbólica",
+          "titulo": "Leer y representar números hasta 1 000",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 3",
+          "oaId": "mat-3b-oa3",
           "semestre": "S1",
           "unidad": "Módulo 1",
           "semanas": "Sem. 1–7",
-          "titulo": "Comparar y ordenar números naturales hasta 1 000, utilizando la recta numérica o la tabla posicional de",
+          "titulo": "Comparar y ordenar hasta 1 000",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 5",
+          "oaId": "mat-3b-oa5",
           "semestre": "S1",
           "unidad": "Módulo 1",
           "semanas": "Sem. 1–7",
-          "titulo": "Identificar y describir las unidades, decenas y centenas en números del 0 al 1 000, representando las",
+          "titulo": "Unidades, decenas y centenas",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 6",
+          "oaId": "mat-3b-oa6",
           "semestre": "S1",
           "unidad": "Módulo 1",
           "semanas": "Sem. 1–7",
-          "titulo": "Demostrar que comprenden la adición y la sustracción de números del 0 al 1 000",
+          "titulo": "Sumar y restar hasta 1 000",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 8",
+          "oaId": "mat-3b-oa8",
           "semestre": "S1",
           "unidad": "Módulo 2",
           "semanas": "Sem. 8–15",
-          "titulo": "Demostrar que comprenden las tablas de multiplicar hasta 10 de manera progresiva",
+          "titulo": "Tablas de multiplicar hasta 10",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 9",
+          "oaId": "mat-3b-oa9",
           "semestre": "S1",
           "unidad": "Módulo 2",
           "semanas": "Sem. 8–15",
-          "titulo": "Demostrar que comprenden la división en el contexto de las tablas de hasta 10 · 10",
+          "titulo": "División con las tablas",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 10",
+          "oaId": "mat-3b-oa10",
           "semestre": "S1",
           "unidad": "Módulo 2",
           "semanas": "Sem. 8–15",
-          "titulo": "Resolver problemas rutinarios en contextos cotidianos, que incluyan dinero e involucren las cuatro",
+          "titulo": "Problemas con dinero",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 11",
+          "oaId": "mat-3b-oa11",
           "semestre": "S2",
           "unidad": "Módulo 3",
           "semanas": "Sem. 16–21",
-          "titulo": "Demostrar que comprenden las fracciones de uso común: 1 4 , 1 3 , 1 2 , 2",
+          "titulo": "Fracciones de uso común",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 12",
+          "oaId": "mat-3b-oa12",
           "semestre": "S2",
           "unidad": "Módulo 3",
           "semanas": "Sem. 16–21",
-          "titulo": "Generar, describir y registrar patrones numéricos, usando una variedad de estrategias en tablas del 100",
+          "titulo": "Patrones numéricos",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 15",
+          "oaId": "mat-3b-oa15",
           "semestre": "S2",
           "unidad": "Módulo 3",
           "semanas": "Sem. 16–21",
-          "titulo": "Demostrar que comprenden la relación que existe entre figuras 3D y figuras 2D",
+          "titulo": "Figuras 3D y 2D",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 21",
+          "oaId": "mat-3b-oa21",
           "semestre": "S2",
           "unidad": "Módulo 4",
           "semanas": "Sem. 22–27",
-          "titulo": "Demostrar que comprenden el perímetro de una figura regular e irregular",
+          "titulo": "Perímetro",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 22",
+          "oaId": "mat-3b-oa22",
           "semestre": "S2",
           "unidad": "Módulo 4",
           "semanas": "Sem. 22–27",
-          "titulo": "Demostrar que comprende la medición del peso (g y kg)",
+          "titulo": "Peso en gramos y kilogramos",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 25",
+          "oaId": "mat-3b-oa25",
           "semestre": "S2",
           "unidad": "Módulo 4",
           "semanas": "Sem. 22–27",
-          "titulo": "Construir, leer e interpretar pictogramas y gráficos de barra simple con escala, en base a información",
+          "titulo": "Pictogramas y gráficos de barras",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         }
       ]
     },
