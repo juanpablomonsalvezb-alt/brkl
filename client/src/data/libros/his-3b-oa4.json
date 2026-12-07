@@ -1,0 +1,432 @@
+{
+  "id": "his-3b-oa4",
+  "oaId": "his-3b-oa4",
+  "curso": "3.º Básico",
+  "asignatura": "Historia, Geografía y Ciencias Sociales",
+  "capituloEtiqueta": "Capítulo 2 · Cómo vivían los griegos y romanos y cómo vivimos hoy",
+  "fuenteMineduc": "Currículum Mineduc, Historia, Geografía y Ciencias Sociales 3.º Básico, OA 4. Referencias: Texto del estudiante y Casa del Saber Santillana.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Para comenzar",
+      "subtituloIndice": "Comparar la Antigüedad con tu vida",
+      "textoVoz": "En esta guía compararás cómo vivían los antiguos griegos y romanos con tu propia vida. Mirarás ciudades, trabajos, ropa, costumbres y creencias.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "2",
+          "etiquetaUnidad": "Historia · OA 4",
+          "titulo": "Cómo vivían los griegos y romanos y cómo vivimos hoy"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Imagina despertar en una ciudad griega o romana. ¿Qué ropa te pondrías? ¿A qué escuela irías? ¿A qué dioses rezarías? Comparar nos ayuda a ver qué cambió y qué se parece."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Sabes que hace mucho vivieron griegos y romanos.",
+            "Conoces tu propia rutina: casa, escuela, juegos y familia.",
+            "Sabes que un cuadro ayuda a ordenar datos."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Describir cómo vivían griegos y romanos.",
+            "Comparar su modo de vida con el tuyo con criterios claros.",
+            "Escribir parecidos y diferencias con sus propias palabras."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El **modo de vida** de un pueblo es la manera en que sus personas viven cada día. Se puede mirar con cinco criterios: **ciudades, trabajos y oficios, vestimenta, costumbres y creencias**."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 2.1 · Tres tiempos para comparar",
+            "pie": "Cada tiempo se mira con los mismos criterios.",
+            "nodos": [
+              {
+                "titulo": "Grecia antigua",
+                "detalle": "Ciudades llamadas polis, olivos y barcos"
+              },
+              {
+                "titulo": "Roma antigua",
+                "detalle": "Ciudad con foro, termas y caminos"
+              },
+              {
+                "titulo": "Hoy",
+                "detalle": "Tu casa, tu barrio y tu colegio"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Las ciudades",
+      "subtituloIndice": "Polis, Roma y mi ciudad",
+      "textoVoz": "Las ciudades griegas tenían acrópolis y ágora. Roma tenía foro, termas y acueductos. Hoy tenemos plazas, municipalidades y servicios.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ciudades griegas"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Cada **polis** griega tenía en lo alto una **acrópolis**, una colina con templos que protegía a la ciudad. Abajo estaba el **ágora**, una plaza donde las personas compraban, conversaban y discutían los asuntos de la ciudad. Las casas eran de adobe o piedra y tenían un patio interior."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Ciudades romanas"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En Roma, el centro era el **foro**, una plaza con templos y edificios públicos. Había **termas**, que eran baños públicos donde las personas se aseaban y conversaban. También había calles empedradas, **acueductos** que traían agua y el **Coliseo**, un gran edificio para espectáculos. Muchas familias pobres vivían en edificios de varios pisos llamados insulae."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Lugar",
+            "Plaza principal",
+            "Obra destacada"
+          ],
+          "filas": [
+            [
+              "Polis griega",
+              "Ágora",
+              "Templos en la acrópolis"
+            ],
+            [
+              "Ciudad romana",
+              "Foro",
+              "Acueductos y termas"
+            ],
+            [
+              "Mi ciudad hoy",
+              "Plaza de armas o plaza del barrio",
+              "Municipalidad, consultorio y colegio"
+            ]
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Qué lugar de hoy se parece al ágora?",
+          "respuesta": "La plaza del barrio o de la comuna, porque allí las personas se reúnen y conversan."
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Trabajos y oficios",
+      "subtituloIndice": "De la tierra al mar y al taller",
+      "textoVoz": "Los griegos y romanos trabajaban en la agricultura, el comercio, la artesanía y la guerra. Muchos trabajos eran hechos por esclavos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "En Grecia"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Muchos griegos eran **agricultores** y cultivaban olivos, uvas y cereales. Otros eran **marineros y comerciantes** que cruzaban el mar con aceite y vino. Los **artesanos** hacían cerámica y objetos de metal. Los hombres ciudadanos participaban en la política. Las **esclavas y los esclavos** hacían trabajos duros y no tenían libertad."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "En Roma"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los romanos tenían **campesinos**, **artesanos**, **comerciantes** y **soldados**, llamados legionarios. Los legionarios marchaban largas distancias y construían caminos y campamentos. También había **gladiadores**, que combatían como espectáculo en el Coliseo, y muchos esclavos que trabajaban en casas y campos."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Hoy"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Hoy hay muchos más oficios: profesoras, médicos, programadores, choferes, enfermeras. Además, **la esclavitud está prohibida** y las personas tienen derecho a elegir su trabajo y a recibir un pago justo."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "En los tres tiempos las personas trabajan para vivir, pero hoy hay más oficios y todos tienen derechos como trabajadores."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Vestimenta y costumbres",
+      "subtituloIndice": "Qué vestían y cómo pasaban el día",
+      "textoVoz": "Los griegos usaban quitón y los romanos usaban túnica y toga. Ambos pueblos disfrutaban del teatro, de los juegos y de los baños públicos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "La ropa"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los griegos vestían un **quitón**, una tela larga de lana o lino sujeta con broches. Encima usaban un manto. Los romanos usaban una **túnica** y, los ciudadanos en ocasiones importantes, una **toga**, una tela blanca enrollada sobre el cuerpo. Ambos usaban sandalias porque el clima era templado y seco en verano."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Cómo se divertían y qué comían"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los griegos asistían al **teatro** y a competencias deportivas. Los romanos iban al **Coliseo**, a las carreras de carros del Circo Máximo y a las termas. En la comida, ambos pueblos consumían pan, aceitunas, queso, frutas, pescado y vino mezclado con agua."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Los niños y la escuela"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En Atenas, los niños varones iban a la escuela a aprender a leer, escribir, música y gimnasia. Las niñas aprendían en casa tareas del hogar. En Roma iban a la escuela quienes tenían dinero para pagarla. Hoy, **todos los niños y niñas** tienen derecho a la educación."
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Pensar que todos los niños de la Antigüedad iban a la escuela. Muchos aprendían un oficio en su familia, y las niñas solían quedarse en casa."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Creencias",
+      "subtituloIndice": "Dioses del Olimpo y dioses de Roma",
+      "textoVoz": "Griegos y romanos creían en muchos dioses. Los romanos adoptaron a los dioses griegos con otros nombres. Hoy cada persona puede elegir su fe.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Muchos dioses"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los griegos eran **politeístas**, es decir, creían en muchos dioses. Los más importantes vivían en el monte **Olimpo**: Zeus, rey de los dioses; Atenea, diosa de la sabiduría; y Poseidón, dios del mar. Contaban **mitos**, historias de dioses y héroes que explicaban la naturaleza y la vida."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los romanos también eran politeístas. Tomaron a los dioses griegos y les cambiaron el nombre: Zeus fue **Júpiter**, Atenea fue **Minerva** y Poseidón fue **Neptuno**. Hacían ceremonias y ofrendas en templos para pedir ayuda y agradecer."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Dios griego",
+            "Dios romano",
+            "Qué representaba"
+          ],
+          "filas": [
+            [
+              "Zeus",
+              "Júpiter",
+              "Rey de los dioses y el rayo"
+            ],
+            [
+              "Atenea",
+              "Minerva",
+              "Sabiduría"
+            ],
+            [
+              "Poseidón",
+              "Neptuno",
+              "El mar"
+            ]
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Hoy"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En Chile las personas pueden **elegir su religión** o no tener ninguna. Se respeta la libertad de creer. Esto es distinto de la Antigüedad, donde la religión estaba ligada a la ciudad y al Estado."
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Comparar con criterios",
+      "subtituloIndice": "Un cuadro y dos ejemplos",
+      "textoVoz": "Para comparar se usan los mismos criterios en todos los casos. Un cuadro ayuda a ver parecidos y diferencias con orden.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Un cuadro comparativo"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Criterio",
+            "Grecia antigua",
+            "Roma antigua",
+            "Hoy en mi vida"
+          ],
+          "filas": [
+            [
+              "Ciudad",
+              "Polis con acrópolis y ágora",
+              "Foro, termas y acueductos",
+              "Barrio con plaza y servicios"
+            ],
+            [
+              "Trabajos",
+              "Agricultura, comercio y esclavos",
+              "Campesinos, soldados y esclavos",
+              "Muchos oficios, sin esclavitud"
+            ],
+            [
+              "Vestimenta",
+              "Quitón de lana o lino",
+              "Túnica y toga",
+              "Ropa de muchos estilos"
+            ],
+            [
+              "Creencias",
+              "Dioses del Olimpo",
+              "Dioses adoptados de Grecia",
+              "Cada persona elige"
+            ]
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 2.2 · Cómo comparar",
+            "pie": "Estos pasos evitan mezclar los datos.",
+            "pasos": [
+              {
+                "etiqueta": "Elige",
+                "expresion": "los criterios",
+                "detalle": "ciudad, trabajos, ropa, creencias"
+              },
+              {
+                "etiqueta": "Reúne",
+                "expresion": "un dato por tiempo",
+                "detalle": "en cada criterio"
+              },
+              {
+                "etiqueta": "Contrasta",
+                "expresion": "parecido o diferencia",
+                "detalle": "usa «igual que» o «a diferencia de»"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo resuelto 1 · Un parecido",
+          "enunciado": "¿Qué tienen en común griegos y romanos en sus creencias?",
+          "pasos": [
+            "Mira la fila de creencias.",
+            "Ambos creían en muchos dioses.",
+            "Conclusión: los dos pueblos eran politeístas, y los romanos adoptaron a los dioses griegos."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo resuelto 2 · Una diferencia",
+          "enunciado": "¿En qué se diferencia el trabajo de la Antigüedad del de hoy?",
+          "pasos": [
+            "Antes había esclavos que no podían elegir.",
+            "Hoy la esclavitud está prohibida.",
+            "Conclusión: a diferencia de la Antigüedad, hoy todas las personas tienen libertad para elegir su trabajo."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Practica",
+      "subtituloIndice": "Ejercicios nuevos para aplicar",
+      "textoVoz": "Ahora practicarás con ejercicios propios. Resuelve cada uno sin mirar las respuestas y después revisa en la página siguiente.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejercicios"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Lee con atención y responde en tu cuaderno."
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Une cada palabra con su pueblo: a) acrópolis, b) termas, c) quitón, d) toga.",
+            "¿Qué lugar de la polis servía para reunirse y conversar? Nómbralo.",
+            "Escribe tres oficios de la Antigüedad y tres oficios de hoy.",
+            "Elige el criterio vestimenta y escribe un parecido y una diferencia entre un romano y tú.",
+            "¿Por qué decimos que hoy todas las niñas y niños tienen más oportunidades de aprender que en la Antigüedad?",
+            "Usa la expresión «a diferencia de» para comparar las ciudades romanas con tu ciudad."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Recuerda",
+          "parrafos": [
+            "Compara siempre con el mismo criterio y nombra a los dos tiempos que comparas."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Respuestas",
+      "subtituloIndice": "Revisión y síntesis",
+      "textoVoz": "Revisa tus respuestas y repasa lo esencial: ciudades, trabajos, vestimenta, costumbres y creencias de griegos, romanos y de hoy.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "a) griegos, b) romanos, c) griegos, d) romanos.",
+            "El ágora.",
+            "Ejemplo: Antigüedad: agricultor, marinero, soldado. Hoy: profesora, enfermero, programador.",
+            "Ejemplo: parecido, ambos usamos telas para cubrirnos del clima; diferencia, el romano usaba toga y yo uso pantalón y polera.",
+            "Porque hoy estudiar es un derecho de todas las personas, y antes iban a la escuela solo algunos.",
+            "Ejemplo: a diferencia de las ciudades romanas, que tenían acueductos y foro, mi ciudad tiene tuberías de agua y una plaza de armas."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Concepto",
+            "Para recordar"
+          ],
+          "filas": [
+            [
+              "Grecia",
+              "Polis, ágora, quitón, dioses del Olimpo"
+            ],
+            [
+              "Roma",
+              "Foro, termas, toga, legionarios"
+            ],
+            [
+              "Hoy",
+              "Muchos oficios, libertad de creencias, educación para todos"
+            ],
+            [
+              "Comparar",
+              "Mismos criterios y las palabras igual que o a diferencia de"
+            ]
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia. Referencias de alcance: Casa del Saber Santillana, Sociedad 3.º; texto escolar del Mineduc. OA 4."
+        }
+      ]
+    }
+  ]
+}
