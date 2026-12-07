@@ -1,0 +1,485 @@
+{
+  "id": "cie-3b-oa6",
+  "oaId": "cie-3b-oa6",
+  "curso": "3.º Básico",
+  "asignatura": "Ciencias Naturales",
+  "capituloEtiqueta": "Capítulo 6 · Alimentos, salud y hábitos saludables",
+  "fuenteMineduc": "Currículum Mineduc, Ciencias Naturales 3.º Básico, OA 6. Referencias: Texto del estudiante y Casa del Saber Santillana.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Alimentos",
+      "subtituloIndice": "Comer para vivir bien",
+      "textoVoz": "Los alimentos nos dan energía y materiales para el cuerpo. Aprenderás a clasificarlos y a elegir mejor.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "6",
+          "etiquetaUnidad": "Ciencias de la vida · OA 6",
+          "titulo": "Clasificar alimentos y elegir hábitos saludables"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Tu cuerpo es como una máquina que nunca se detiene: late, respira, crece y se mueve. Para funcionar necesita combustible y piezas de repuesto, y los obtiene de los alimentos."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Todos los seres vivos necesitan alimentarse.",
+            "Hay alimentos de origen vegetal y animal.",
+            "Lavarse las manos evita enfermedades."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Clasificar alimentos por origen y por función.",
+            "Explicar cómo afecta tu salud lo que comes.",
+            "Proponer hábitos saludables."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los alimentos contienen **nutrientes**, sustancias que el cuerpo aprovecha. Cada tipo de nutriente cumple un trabajo distinto: dar energía, ayudar a crecer o a defenderse, y regular el funcionamiento del cuerpo."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 6.1 · Tres funciones de los alimentos",
+            "pie": "Un buen menú combina las tres.",
+            "nodos": [
+              {
+                "titulo": "Dar energía",
+                "detalle": "cereales, pan, papas"
+              },
+              {
+                "titulo": "Construir y reparar",
+                "detalle": "carnes, huevos, legumbres, lácteos"
+              },
+              {
+                "titulo": "Proteger y regular",
+                "detalle": "frutas y verduras"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "Ningún alimento tiene todo. Por eso conviene comer una variedad y no repetir siempre lo mismo."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Origen",
+      "subtituloIndice": "Clasificar por origen",
+      "textoVoz": "Primero se pregunta de dónde viene cada alimento.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Vegetal, animal o mineral"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los alimentos de **origen vegetal** provienen de plantas: frutas, verduras, legumbres y cereales. Los de **origen animal** provienen de animales: carne, pescado, huevos y leche. Algunos, como la sal, son de **origen mineral**."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Alimento",
+            "Origen",
+            "Parte que comemos"
+          ],
+          "filas": [
+            [
+              "Lenteja",
+              "vegetal",
+              "semilla"
+            ],
+            [
+              "Zanahoria",
+              "vegetal",
+              "raíz"
+            ],
+            [
+              "Huevo",
+              "animal",
+              "producto de la gallina"
+            ],
+            [
+              "Yogur",
+              "animal",
+              "derivado de la leche"
+            ],
+            [
+              "Sal",
+              "mineral",
+              "cristales de la tierra o del mar"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Un sándwich",
+          "enunciado": "Pan, queso y tomate. ¿Qué origen tiene cada ingrediente?",
+          "pasos": [
+            "El pan se hace con harina de trigo: origen vegetal.",
+            "El queso se hace con leche: origen animal.",
+            "El tomate es un fruto: origen vegetal."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Creer que los huevos son vegetales porque los usamos en ensaladas. Vienen de un animal, así que son de origen animal."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Grupos",
+      "subtituloIndice": "Grupos de alimentos",
+      "textoVoz": "Según su aporte principal, los alimentos se reúnen en grupos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Qué aporta cada grupo"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Grupo",
+            "Ejemplos",
+            "Aporte principal"
+          ],
+          "filas": [
+            [
+              "Cereales y papas",
+              "pan, arroz, avena, papas",
+              "energía"
+            ],
+            [
+              "Frutas y verduras",
+              "manzana, lechuga, zapallo",
+              "vitaminas y minerales"
+            ],
+            [
+              "Legumbres",
+              "lentejas, porotos, garbanzos",
+              "proteínas y fibra"
+            ],
+            [
+              "Carnes y huevos",
+              "pollo, pescado, huevo",
+              "proteínas"
+            ],
+            [
+              "Lácteos",
+              "leche, queso, yogur",
+              "calcio para los huesos"
+            ],
+            [
+              "Aceites y grasas",
+              "aceite, palta, nueces",
+              "energía concentrada"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Las **proteínas** ayudan a formar y reparar el cuerpo. Los **carbohidratos** dan energía rápida. Las **vitaminas y minerales** ayudan a que todo funcione y a defenderte de enfermedades. El **agua** es indispensable: bebe varios vasos al día."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Completar un almuerzo",
+          "enunciado": "Un almuerzo tiene arroz y pollo. ¿Qué grupo falta?",
+          "pasos": [
+            "El arroz aporta energía y el pollo proteínas.",
+            "No hay frutas ni verduras.",
+            "Falta agregar una **ensalada o una fruta** para completar."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué los niños necesitan lácteos?",
+          "respuesta": "Porque el calcio ayuda a formar y fortalecer los huesos y los dientes mientras crecen."
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Equilibrio",
+      "subtituloIndice": "Una alimentación equilibrada",
+      "textoVoz": "No importa solo qué comes, sino cuánto y cada cuánto.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cantidad y variedad"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Una alimentación **equilibrada** incluye distintos grupos en cantidades adecuadas a tu edad, tu tamaño y tu actividad. Se recomienda comer **más** frutas, verduras y legumbres, y **menos** productos con mucha azúcar, sal o grasa."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 6.2 · Ordenar el plato",
+            "pie": "De más a menos cantidad en un día.",
+            "pasos": [
+              {
+                "etiqueta": "Verduras y frutas",
+                "expresion": "en todas las comidas",
+                "detalle": "la mitad del plato"
+              },
+              {
+                "etiqueta": "Cereales y legumbres",
+                "expresion": "energía y fibra",
+                "detalle": "un cuarto"
+              },
+              {
+                "etiqueta": "Proteínas",
+                "expresion": "carne, huevo o legumbre",
+                "detalle": "un cuarto"
+              },
+              {
+                "etiqueta": "Dulces y frituras",
+                "expresion": "solo a veces",
+                "detalle": "porciones pequeñas"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Pensar que un alimento «es malo». Lo dañino es comerlo en exceso o dejar de lado a los demás grupos."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Si un amigo come solo pan y bebida todos los días, ¿qué le puede pasar?",
+          "respuesta": "Le faltarían proteínas, vitaminas y minerales, se cansaría con facilidad y su cuerpo crecería con dificultad."
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Etiquetas",
+      "subtituloIndice": "Leer una etiqueta",
+      "textoVoz": "En Chile, los envases advierten cuándo un alimento es alto en algo.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Los sellos «ALTO EN»"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Algunos envases llevan un **sello negro** con la frase «ALTO EN» azúcares, sodio (sal), grasas saturadas o calorías. Ese sello es un aviso: el producto tiene mucho de ese componente. Elegir con pocos sellos ayuda a cuidar el corazón, los dientes y el peso."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Sello",
+            "Qué indica",
+            "Alimentos donde aparece"
+          ],
+          "filas": [
+            [
+              "Alto en azúcares",
+              "mucha azúcar",
+              "bebidas, galletas dulces"
+            ],
+            [
+              "Alto en sodio",
+              "mucha sal",
+              "papas fritas, sopas instantáneas"
+            ],
+            [
+              "Alto en grasas saturadas",
+              "mucha grasa",
+              "salchichas, pasteles"
+            ],
+            [
+              "Alto en calorías",
+              "mucha energía por porción",
+              "golosinas, snacks"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Comparar dos colaciones",
+          "enunciado": "Una colación tiene tres sellos y otra, ninguno. ¿Cuál conviene a diario?",
+          "pasos": [
+            "Cada sello advierte que hay mucho de algo en exceso.",
+            "La colación sin sellos tiene menos azúcar, sal y grasa.",
+            "Conviene la **colación sin sellos**; la otra se deja para ocasiones especiales."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Creer que sin sello es siempre sano. Aun sin sello hay que combinar los grupos y respetar las cantidades."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Hábitos",
+      "subtituloIndice": "Hábitos saludables",
+      "textoVoz": "Además de qué comer, importan cómo, cuándo y con qué higiene.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Hábitos que suman"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Desayunar antes de ir al colegio.",
+            "Comer sentado, despacio y sin pantallas.",
+            "Beber agua en vez de bebidas azucaradas.",
+            "Antes de comer, lávate las manos con jabón.",
+            "Lavar bien las frutas y verduras bajo el chorro."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Comer en familia, cepillarse los dientes después de comer y mantener limpios los lugares donde se prepara la comida son hábitos que **previenen enfermedades**. La actividad física diaria completa el cuidado del cuerpo."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Mejorar un menú",
+          "enunciado": "Una colación: galletas con crema, jugo en caja y papas fritas. ¿Qué cambios propones?",
+          "pasos": [
+            "Cambia el jugo en caja por agua.",
+            "Reemplaza las galletas por una fruta o un pan con queso.",
+            "Guarda las papas fritas solo para ocasiones especiales."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Saltarse el desayuno para ahorrar tiempo. Sin energía te cuesta concentrarte en clases."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Higiene",
+      "subtituloIndice": "Alimentos limpios, cuerpo sano",
+      "textoVoz": "Un alimento mal manipulado puede enfermar aunque sea nutritivo.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Manipular con cuidado"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 6.3 · Camino seguro de un alimento",
+            "pie": "Cada paso evita contaminación.",
+            "pasos": [
+              {
+                "etiqueta": "Comprar",
+                "expresion": "revisa color, olor y fecha",
+                "detalle": "envases sin abolladuras"
+              },
+              {
+                "etiqueta": "Guardar",
+                "expresion": "en frío si corresponde",
+                "detalle": "carne cruda separada"
+              },
+              {
+                "etiqueta": "Preparar",
+                "expresion": "manos y utensilios limpios",
+                "detalle": "lava frutas y verduras"
+              },
+              {
+                "etiqueta": "Comer",
+                "expresion": "cocinado completo",
+                "detalle": "no dejar comida al sol"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los alimentos mal lavados o descompuestos pueden tener **microorganismos** que causan diarrea y vómitos. La carne y los huevos deben cocinarse bien, y los alimentos cocidos no deben quedarse horas fuera del refrigerador."
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Lavar las frutas con detergente. Solo se usa agua potable; el detergente no es comestible."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué se separa la carne cruda de las verduras?",
+          "respuesta": "Porque la carne cruda puede tener microorganismos que pasarían a las verduras que se comen sin cocinar."
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Práctica",
+      "subtituloIndice": "Aplica lo aprendido",
+      "textoVoz": "Resuelve cada situación antes de mirar la respuesta.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Práctica del OA 6"
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Clasifica por origen: lenteja, queso, manzana, pescado.",
+          "respuesta": "Vegetales: lenteja y manzana. Animales: queso y pescado."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Un niño almuerza solo fideos con salsa. ¿Qué grupos faltan y qué agregarías?",
+          "respuesta": "Faltan proteínas y verduras. Puede agregar un huevo o pollo y una ensalada."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Dos snacks: A tiene dos sellos «ALTO EN» y B ninguno. ¿Cuál es mejor para todos los días y por qué?",
+          "respuesta": "B, porque tiene menos azúcar, sal y grasas en exceso. A solo de vez en cuando."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Menciona tres hábitos de higiene antes de comer.",
+          "respuesta": "Lavarse las manos con jabón, lavar frutas y verduras, y usar utensilios y mesa limpios."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Propón un desayuno saludable.",
+          "respuesta": "Por ejemplo: leche o yogur, pan con palta y una fruta, y agua."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Resumen",
+          "parrafos": [
+            "Clasificar alimentos permite equilibrar el menú. Los hábitos y la higiene completan una alimentación que cuida tu salud."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia para el OA 6. Referencias de alcance: Mineduc, Texto del estudiante de Ciencias Naturales 3.º básico; Santillana, Casa del Saber Ciencias Naturales 3.º."
+        }
+      ]
+    }
+  ]
+}

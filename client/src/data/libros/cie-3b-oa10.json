@@ -1,0 +1,468 @@
+{
+  "id": "cie-3b-oa10",
+  "oaId": "cie-3b-oa10",
+  "curso": "3.º Básico",
+  "asignatura": "Ciencias Naturales",
+  "capituloEtiqueta": "Capítulo 10 · El sonido y sus características",
+  "fuenteMineduc": "Currículum Mineduc, Ciencias Naturales 3.º Básico, OA 10. Referencias: Texto del estudiante y Casa del Saber Santillana.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Sonido",
+      "subtituloIndice": "Cómo suena el mundo",
+      "textoVoz": "El sonido nace de algo que vibra. Investigarás cómo viaja, cómo cambia y cómo cuidar tus oídos.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "10",
+          "etiquetaUnidad": "Ciencias físicas y químicas · OA 10",
+          "titulo": "Las características del sonido"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Una voz, un portazo, una guitarra y la lluvia en el techo: todos son sonidos. Para entenderlos se hacen experimentos sencillos y se anotan los resultados."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Los sentidos captan información del entorno.",
+            "Un experimento prueba una idea.",
+            "Hay sólidos, líquidos y gases."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Explicar cómo se produce el sonido.",
+            "Investigar cómo se propaga, se refleja y se absorbe.",
+            "Distinguir tono e intensidad."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El sonido se produce cuando un objeto **vibra**, es decir, se mueve muy rápido de un lado a otro. Esa vibración empuja el aire cercano y lo hace vibrar también. La vibración viaja hasta tu oído y tu cerebro la interpreta como sonido."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 10.1 · De la vibración al oído",
+            "pie": "El sonido es una vibración que viaja.",
+            "pasos": [
+              {
+                "etiqueta": "Fuente",
+                "expresion": "un objeto vibra",
+                "detalle": "cuerda, parlante o voz"
+              },
+              {
+                "etiqueta": "Medio",
+                "expresion": "el aire vibra",
+                "detalle": "la vibración avanza"
+              },
+              {
+                "etiqueta": "Oído",
+                "expresion": "el tímpano vibra",
+                "detalle": "el cerebro interpreta"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "Sin vibración no hay sonido. Si detienes el objeto con la mano, el sonido se apaga."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Vibración",
+      "subtituloIndice": "Comprobar la vibración",
+      "textoVoz": "Un experimento sencillo muestra que el sonido proviene de algo que vibra.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Experimento: la regla vibrante"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Apoya una regla en el borde de una mesa, con la mitad hacia afuera.",
+            "Sujeta la parte que queda sobre la mesa y golpea el extremo libre.",
+            "Observa y escucha: la regla vibra y suena.",
+            "Detén la regla con la mano: el sonido desaparece."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Observación",
+            "Conclusión"
+          ],
+          "filas": [
+            [
+              "la regla se ve borrosa y suena",
+              "la vibración produce el sonido"
+            ],
+            [
+              "al sujetarla, deja de sonar",
+              "sin vibración no hay sonido"
+            ],
+            [
+              "con más largo libre, vibra más lento",
+              "el sonido se vuelve más grave"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Un tambor con arroz",
+          "enunciado": "Pones granos de arroz sobre la piel de un tambor y lo golpeas. ¿Qué ves?",
+          "pasos": [
+            "Los granos saltan.",
+            "Saltan porque la piel vibra.",
+            "Esa vibración es la que produce el sonido del tambor."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Creer que el sonido sale «desde adentro» del objeto. Lo que sale es la vibración que el objeto transmite al aire."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Medios",
+      "subtituloIndice": "Cómo viaja el sonido",
+      "textoVoz": "El sonido necesita un medio material para propagarse.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Sólidos, líquidos y gases"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El sonido viaja a través de **sólidos**, **líquidos** y **gases**. Se propaga en todas direcciones, como las ondas en un charco. Pero necesita materia para moverse: en el **vacío** no se transmite."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Medio",
+            "Ejemplo",
+            "Qué ocurre"
+          ],
+          "filas": [
+            [
+              "Gas",
+              "aire de la sala",
+              "oyes la voz de tu profesora"
+            ],
+            [
+              "Líquido",
+              "agua de una piscina",
+              "oyes golpes bajo el agua"
+            ],
+            [
+              "Sólido",
+              "pared o mesa",
+              "oyes golpes a través de la madera"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Teléfono de vasos",
+          "enunciado": "Dos vasos unidos por un hilo tenso. ¿Cómo llega la voz de un vaso a otro?",
+          "pasos": [
+            "Al hablar, el aire dentro del vaso vibra.",
+            "Esa vibración pasa al fondo del vaso y recorre el hilo estirado.",
+            "El otro vaso vibra y tu amigo escucha: el sonido viajó por un **sólido**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Pensar que en el espacio exterior se oyen explosiones. Entre los planetas casi no hay materia, así que el sonido no viaja."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Si el hilo del teléfono de vasos está flojo, ¿se oye bien?",
+          "respuesta": "No. Un hilo flojo no transmite bien la vibración; debe estar tenso."
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Tono",
+      "subtituloIndice": "Tono: grave o agudo",
+      "textoVoz": "El tono distingue un sonido grave de uno agudo.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Qué es el tono"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El **tono** depende de qué tan rápido vibra la fuente. Si vibra muy rápido, el sonido es **agudo**, como el silbato. Si vibra más lento, es **grave**, como un trueno lejano. En una guitarra, las cuerdas delgadas suenan más agudas y las gruesas, más graves."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Fuente",
+            "Vibra",
+            "Tono"
+          ],
+          "filas": [
+            [
+              "silbato",
+              "muy rápido",
+              "agudo"
+            ],
+            [
+              "flauta pequeña",
+              "rápido",
+              "agudo"
+            ],
+            [
+              "cuerda gruesa de guitarra",
+              "más lento",
+              "grave"
+            ],
+            [
+              "tambor grande",
+              "lento",
+              "grave"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Vasos con agua",
+          "enunciado": "Tienes un vaso casi vacío y otro casi lleno. Los golpeas con una cuchara. ¿Cuál suena más agudo?",
+          "pasos": [
+            "Con menos agua, el vaso vibra con más facilidad y rapidez.",
+            "Con mucha agua, el vaso vibra más lento.",
+            "El vaso **casi vacío** suena más agudo."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Confundir tono con volumen. Un sonido agudo puede ser débil, y uno grave puede ser muy fuerte."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Intensidad",
+      "subtituloIndice": "Intensidad: fuerte o débil",
+      "textoVoz": "La intensidad indica cuánta energía tiene un sonido.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Medir la intensidad"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La **intensidad** es qué tan fuerte o débil se oye un sonido. Depende de cuánta energía lleva la vibración. Se mide en **decibeles (dB)** con un instrumento llamado sonómetro."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Sonido",
+            "Intensidad aproximada",
+            "Efecto"
+          ],
+          "filas": [
+            [
+              "susurro",
+              "30 dB",
+              "muy suave"
+            ],
+            [
+              "conversación",
+              "60 dB",
+              "cómodo"
+            ],
+            [
+              "tráfico intenso",
+              "80 dB",
+              "molesto"
+            ],
+            [
+              "concierto o fuegos artificiales",
+              "100 dB o más",
+              "puede dañar el oído"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Comparar sonidos",
+          "enunciado": "Un sonido mide 60 dB y otro 90 dB. ¿Cuál es más fuerte y cuánto más en la escala?",
+          "pasos": [
+            "Compara los números: 90 es mayor que 60.",
+            "Calcula la diferencia: 90 menos 60 son 30.",
+            "El de 90 dB es más fuerte, con **30 dB** de diferencia."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "Tono es grave o agudo; intensidad es débil o fuerte. Son dos características distintas del sonido."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Rebote",
+      "subtituloIndice": "Reflejo, eco y absorción",
+      "textoVoz": "Cuando el sonido choca con algo, puede rebotar o apagarse.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Qué ocurre cuando choca"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Cuando el sonido choca con una superficie dura y lisa, **se refleja**: rebota. Si vuelve a ti un instante después, escuchas el **eco**. Los materiales blandos, como cortinas, alfombras y espuma, **absorben** gran parte del sonido y casi no devuelven nada."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Material",
+            "Efecto principal",
+            "Dónde sirve"
+          ],
+          "filas": [
+            [
+              "pared de cemento",
+              "refleja",
+              "sala con eco"
+            ],
+            [
+              "alfombra o cortina",
+              "absorbe",
+              "estudio de grabación"
+            ],
+            [
+              "espuma",
+              "absorbe",
+              "aislar ruido"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Gritar en una cueva",
+          "enunciado": "Gritas dentro de una cueva y escuchas tu voz de vuelta. ¿Por qué?",
+          "pasos": [
+            "Las paredes de roca son duras y lisas.",
+            "Reflejan el sonido hacia ti.",
+            "Esa voz que vuelve es el **eco**."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué una sala con alfombras y cortinas tiene menos eco?",
+          "respuesta": "Porque los materiales blandos absorben el sonido y casi no lo reflejan."
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Cuidado",
+      "subtituloIndice": "Cuidar tus oídos",
+      "textoVoz": "Un sonido muy fuerte puede dañar el oído de forma permanente.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Hábitos para una buena audición"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Baja el volumen de los audífonos: debes poder oír a quien te habla.",
+            "Aléjate de lugares muy ruidosos o usa protectores de oído.",
+            "No introduzcas objetos en tus oídos.",
+            "Descansa de los audífonos y consulta al médico si te duele."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Las **células del oído** que captan la vibración se dañan con ruidos muy fuertes y **no se reponen**. Por eso se recomienda no pasar de la mitad del volumen de un aparato y descansar cada una hora."
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Pensar que si no duele, no hace daño. El daño por ruido ocurre de forma lenta y sin dolor."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Tu amigo escucha música tan fuerte que oyes la melodía desde sus audífonos. ¿Qué le aconsejas?",
+          "respuesta": "Que baje el volumen, porque un volumen tan alto puede dañar su oído de manera permanente."
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Práctica",
+      "subtituloIndice": "Aplica lo aprendido",
+      "textoVoz": "Resuelve cada situación antes de mirar la respuesta.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Práctica del OA 10"
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Qué debe ocurrir con un objeto para que produzca sonido?",
+          "respuesta": "Debe vibrar."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Un golpe en una mesa se oye a través de la madera. ¿Por qué medio viajó el sonido?",
+          "respuesta": "Por un medio sólido: la madera de la mesa."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Ordena de más grave a más agudo: silbato, tambor grande, flauta.",
+          "respuesta": "Tambor grande, flauta, silbato."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Un sonido mide 40 dB y otro 70 dB. ¿Cuál es más intenso y cuánto más?",
+          "respuesta": "El de 70 dB, por 30 dB de diferencia."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Qué materiales usarías para reducir el eco de una sala?",
+          "respuesta": "Materiales blandos, como cortinas, alfombras o espuma, que absorben el sonido."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Resumen",
+          "parrafos": [
+            "El sonido es una vibración que viaja por sólidos, líquidos y gases. Tiene tono e intensidad, se refleja o se absorbe, y debemos cuidar el oído."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia para el OA 10. Referencias de alcance: Mineduc, Texto del estudiante de Ciencias Naturales 3.º básico; Santillana, Casa del Saber Ciencias Naturales 3.º."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,486 @@
+{
+  "id": "cie-3b-oa12",
+  "oaId": "cie-3b-oa12",
+  "curso": "3.º Básico",
+  "asignatura": "Ciencias Naturales",
+  "capituloEtiqueta": "Capítulo 12 · Rotación, traslación y sus efectos",
+  "fuenteMineduc": "Currículum Mineduc, Ciencias Naturales 3.º Básico, OA 12. Referencias: Texto del estudiante y Casa del Saber Santillana.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Movimientos",
+      "subtituloIndice": "La Tierra no se queda quieta",
+      "textoVoz": "La Tierra gira sobre sí misma y recorre un camino alrededor del Sol. Cada movimiento tiene efectos distintos.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "12",
+          "etiquetaUnidad": "Ciencias de la Tierra · OA 12",
+          "titulo": "Rotación y traslación de la Tierra"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "No lo sientes, pero la Tierra se mueve todo el tiempo de dos maneras al mismo tiempo. Gracias a eso existen los días, las noches, los años y las estaciones."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "La Tierra es un planeta del Sistema Solar.",
+            "El Sol da luz y calor.",
+            "Un modelo representa una parte de la realidad."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Explicar la rotación y la traslación.",
+            "Relacionar cada movimiento con sus efectos.",
+            "Usar un modelo con linterna y globo."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "**Rotar** es girar la Tierra sobre su propio **eje**, una línea imaginaria que va de polo a polo. Un giro completo dura **24 horas**, es decir, un día. La **traslación** es el recorrido de la Tierra alrededor del Sol. Una vuelta completa dura cerca de **365 días**, o sea, un año."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Movimiento",
+            "Qué hace la Tierra",
+            "Duración",
+            "Efecto"
+          ],
+          "filas": [
+            [
+              "Rotación",
+              "gira sobre su eje",
+              "24 horas",
+              "día y noche"
+            ],
+            [
+              "Traslación",
+              "recorre su órbita alrededor del Sol",
+              "365 días",
+              "año y estaciones"
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "Rotación explica el día y la noche. Traslación, junto con la inclinación del eje, explica el año y las estaciones."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Rotación",
+      "subtituloIndice": "Girar sobre el eje",
+      "textoVoz": "El giro de la Tierra se realiza de oeste a este.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Un giro cada 24 horas"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La Tierra rota de **oeste a este**. Por eso nos parece que el Sol sale por el este y se esconde por el oeste. En realidad el Sol no recorre el cielo: somos nosotros quienes giramos junto con la Tierra."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 12.1 · Una vuelta completa",
+            "pie": "Rotación en un día terrestre.",
+            "pasos": [
+              {
+                "etiqueta": "Amanecer",
+                "expresion": "tu lugar entra a la zona iluminada",
+                "detalle": "el Sol aparece por el este"
+              },
+              {
+                "etiqueta": "Mediodía",
+                "expresion": "el Sol está más alto",
+                "detalle": "máxima luz"
+              },
+              {
+                "etiqueta": "Atardecer",
+                "expresion": "tu lugar sale de la zona iluminada",
+                "detalle": "el Sol se oculta por el oeste"
+              },
+              {
+                "etiqueta": "Noche",
+                "expresion": "estás en la zona sin luz",
+                "detalle": "vuelve a amanecer"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Una pelota y una linterna",
+          "enunciado": "Una linterna alumbra una pelota. Giras la pelota sobre un palito. ¿Qué observas?",
+          "pasos": [
+            "La zona mirando a la linterna está iluminada: es de día.",
+            "Al girar la pelota, esa zona sale de la luz y pasa a la sombra.",
+            "Ocurre una **noche**; al seguir girando, vuelve el día."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Creer que el Sol da vueltas alrededor de la Tierra. Lo que vemos es efecto del giro de la Tierra."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Día y noche",
+      "subtituloIndice": "Efecto de la rotación",
+      "textoVoz": "Siempre hay una mitad de la Tierra iluminada y otra a oscuras.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Dos mitades"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El Sol alumbra siempre la mitad de la Tierra que lo mira. Allí es **de día**. En la otra mitad es **de noche**. Como la Tierra rota, cada lugar pasa de la luz a la sombra y de nuevo a la luz."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Lugar",
+            "Situación",
+            "Qué ocurre en Chile"
+          ],
+          "filas": [
+            [
+              "Mitad iluminada",
+              "día",
+              "si el Sol alumbra Chile, es de día"
+            ],
+            [
+              "Mitad oscura",
+              "noche",
+              "si Chile queda en sombra, es de noche"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Horas del mundo",
+          "enunciado": "Al mismo tiempo en Chile es mediodía. ¿Cómo es el momento en el otro lado del mundo?",
+          "pasos": [
+            "Chile mira al Sol: es de día.",
+            "El lado opuesto de la Tierra está en la sombra.",
+            "Allí es **noche** a esa misma hora."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué al viajar mucho hacia el oeste o el este hay diferencia de hora?",
+          "respuesta": "Porque la Tierra gira y los lugares reciben la luz en momentos distintos; por eso existen los husos horarios."
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Traslación",
+      "subtituloIndice": "Recorrer una órbita",
+      "textoVoz": "La Tierra viaja alrededor del Sol en un camino casi circular.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Una vuelta cada año"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La **traslación** sigue un camino llamado **órbita**. Una vuelta completa demora 365 días y cerca de 6 horas más. Esas horas sobrantes, sumadas durante cuatro años, forman un día completo que se agrega cada cuatro años: el **año bisiesto**, de 366 días."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 12.2 · El recorrido de un año",
+            "pie": "Una vuelta completa alrededor del Sol.",
+            "pasos": [
+              {
+                "etiqueta": "Marzo",
+                "expresion": "posición intermedia",
+                "detalle": "inicia el otoño en Chile"
+              },
+              {
+                "etiqueta": "Junio",
+                "expresion": "un hemisferio inclina su hemisferio al Sol",
+                "detalle": "inicia el invierno en Chile"
+              },
+              {
+                "etiqueta": "Septiembre",
+                "expresion": "posición intermedia",
+                "detalle": "inicia la primavera en Chile"
+              },
+              {
+                "etiqueta": "Diciembre",
+                "expresion": "el otro hemisferio recibe más luz",
+                "detalle": "inicia el verano en Chile"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Contar años bisiestos",
+          "enunciado": "Nació un niño el 29 de febrero. ¿Cada cuántos años celebra su cumpleaños exacto?",
+          "pasos": [
+            "Febrero tiene 29 días solo en año bisiesto.",
+            "Los años bisiestos ocurren cada 4 años.",
+            "Celebra su fecha exacta cada **4 años**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Confundir rotación con traslación. Rotación es girar sobre sí misma; traslación es recorrer la órbita alrededor del Sol."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Estaciones",
+      "subtituloIndice": "Las estaciones del año",
+      "textoVoz": "La inclinación del eje es la causa de las estaciones.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Eje inclinado, estaciones distintas"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El eje de la Tierra está **inclinado** unos 23 grados. Mientras viaja por su órbita, el eje apunta siempre hacia el mismo lado del espacio. Así, durante una parte del año el **hemisferio sur** (donde está Chile) se inclina hacia el Sol y recibe luz más directa: es **verano**. Seis meses después se inclina hacia el lado contrario: es **invierno**."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Fecha aproximada",
+            "Qué pasa en Chile",
+            "Estación"
+          ],
+          "filas": [
+            [
+              "21 de diciembre",
+              "el hemisferio sur recibe más luz",
+              "verano"
+            ],
+            [
+              "21 de marzo",
+              "luz repartida por igual",
+              "otoño"
+            ],
+            [
+              "21 de junio",
+              "el hemisferio sur recibe menos luz",
+              "invierno"
+            ],
+            [
+              "21 de septiembre",
+              "luz repartida por igual",
+              "primavera"
+            ]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Creer que hay verano porque la Tierra está más cerca del Sol. La causa es la inclinación del eje, no la distancia."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Cuando en Chile es verano, ¿qué estación hay en España, en el hemisferio norte?",
+          "respuesta": "Invierno, porque el hemisferio norte se inclina hacia el lado contrario del Sol."
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Horas de luz",
+      "subtituloIndice": "Días largos y cortos",
+      "textoVoz": "La inclinación del eje también cambia cuántas horas de luz recibe cada lugar.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Más luz en verano, menos en invierno"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Cerca del ecuador, el día y la noche duran casi 12 horas cada uno durante todo el año. Lejos del ecuador, la duración cambia con la estación. En verano el día es largo y la noche corta; en invierno ocurre al revés."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Lugar de Chile",
+            "Día más largo (aprox.)",
+            "Día más corto (aprox.)"
+          ],
+          "filas": [
+            [
+              "Arica",
+              "más de 12 horas",
+              "menos de 12 horas, pero casi igual"
+            ],
+            [
+              "Santiago",
+              "cerca de 14 horas",
+              "cerca de 10 horas"
+            ],
+            [
+              "Punta Arenas",
+              "más de 17 horas",
+              "menos de 8 horas"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Calcular la noche",
+          "enunciado": "En Santiago, un día de verano tiene unas 14 horas de luz. ¿Cuántas horas dura la noche?",
+          "pasos": [
+            "Un día completo tiene 24 horas.",
+            "Resta las horas de luz: 24 menos 14.",
+            "La noche dura unas **10 horas**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Pensar que en todas partes del mundo el día dura 12 horas. Solo se acerca a eso cerca del ecuador."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué en Punta Arenas los días de invierno son tan cortos?",
+          "respuesta": "Porque está muy al sur y el eje inclinado deja ese lugar con muy pocas horas de luz en invierno."
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Modelo",
+      "subtituloIndice": "Probar con un modelo",
+      "textoVoz": "Un modelo permite ver los dos movimientos en acción.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Experimento con globo y linterna"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Pon una linterna encendida sobre una mesa, que haga de Sol.",
+            "Inclina un globo terráqueo y mantén su eje apuntando al mismo lado.",
+            "Gira el globo sobre su eje y observa cómo Chile pasa de la luz a la sombra.",
+            "Camina con el globo alrededor de la linterna y mira cómo cambia la luz que recibe cada hemisferio."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Acción en el modelo",
+            "Qué representa",
+            "Qué se observa"
+          ],
+          "filas": [
+            [
+              "girar el globo en su lugar",
+              "rotación",
+              "día y noche"
+            ],
+            [
+              "rodear la linterna",
+              "traslación",
+              "cambio de luz en el año"
+            ],
+            [
+              "mantener el eje inclinado",
+              "inclinación de 23°",
+              "estaciones"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Predecir con el modelo",
+          "enunciado": "Si el eje del globo no estuviera inclinado, ¿habría estaciones?",
+          "pasos": [
+            "La luz llegaría siempre de forma parecida a todo el hemisferio.",
+            "No habría épocas de más o menos luz directa.",
+            "Por eso casi **no habría estaciones**."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "El modelo ayuda a explicar, pero tiene límites: ni la linterna ni el globo muestran las distancias reales."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Práctica",
+      "subtituloIndice": "Aplica lo aprendido",
+      "textoVoz": "Resuelve cada situación antes de mirar la respuesta.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Práctica del OA 12"
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Cuánto dura una rotación completa y qué efecto produce?",
+          "respuesta": "Dura 24 horas y produce el día y la noche."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Si la Tierra rota de oeste a este, ¿por dónde parece salir el Sol?",
+          "respuesta": "Por el este."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Una persona dice: «Es verano porque estamos más cerca del Sol». ¿Qué le respondes?",
+          "respuesta": "La causa del verano es la inclinación del eje, que hace que el hemisferio reciba luz más directa, no la distancia."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Un niño cumple 8 años después de 4 años bisiestos... ¿cuántos días suman 4 años consecutivos que incluyen un bisiesto?",
+          "respuesta": "365 + 365 + 365 + 366 = 1 461 días."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Explica con tus palabras la diferencia entre rotación y traslación.",
+          "respuesta": "Rotación es girar sobre el eje en 24 horas; traslación es recorrer la órbita alrededor del Sol en un año."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Resumen",
+          "parrafos": [
+            "La rotación causa el día y la noche. La traslación y la inclinación del eje causan el año y las estaciones."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia para el OA 12. Referencias de alcance: Mineduc, Texto del estudiante de Ciencias Naturales 3.º básico; Santillana, Casa del Saber Ciencias Naturales 3.º."
+        }
+      ]
+    }
+  ]
+}

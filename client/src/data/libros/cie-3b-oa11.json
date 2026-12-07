@@ -1,0 +1,492 @@
+{
+  "id": "cie-3b-oa11",
+  "oaId": "cie-3b-oa11",
+  "curso": "3.º Básico",
+  "asignatura": "Ciencias Naturales",
+  "capituloEtiqueta": "Capítulo 11 · El Sistema Solar y sus componentes",
+  "fuenteMineduc": "Currículum Mineduc, Ciencias Naturales 3.º Básico, OA 11. Referencias: Texto del estudiante y Casa del Saber Santillana.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Sistema Solar",
+      "subtituloIndice": "Nuestro vecindario cósmico",
+      "textoVoz": "Conocerás los cuerpos que giran alrededor del Sol y cómo se comparan en tamaño y distancia.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "11",
+          "etiquetaUnidad": "Ciencias de la Tierra · OA 11",
+          "titulo": "El Sistema Solar y sus componentes"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Si miras el cielo de noche, ves puntos de luz que parecen iguales. Sin embargo, algunos son estrellas lejanas y otros son planetas de nuestro propio vecindario."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "La Tierra es un planeta.",
+            "El Sol da luz y calor.",
+            "Hay objetos grandes y pequeños en el cielo."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Nombrar los componentes del Sistema Solar.",
+            "Comparar planetas por tamaño y distancia.",
+            "Describir cometas, asteroides y lunas."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El **Sistema Solar** es el conjunto formado por el **Sol** y todos los cuerpos que giran a su alrededor: planetas, lunas, asteroides y cometas. El Sol es una **estrella**: produce su propia luz y calor. Los demás cuerpos solo reflejan la luz del Sol."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 11.1 · Quién es quién",
+            "pie": "Un centro y cuerpos que lo orbitan.",
+            "nodos": [
+              {
+                "titulo": "Sol",
+                "detalle": "estrella; luz y calor"
+              },
+              {
+                "titulo": "Planetas",
+                "detalle": "ocho, giran alrededor del Sol"
+              },
+              {
+                "titulo": "Lunas",
+                "detalle": "giran alrededor de un planeta"
+              },
+              {
+                "titulo": "Cometas y asteroides",
+                "detalle": "cuerpos pequeños de hielo o roca"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "Orbitar es girar alrededor de otro cuerpo. Los planetas orbitan el Sol y las lunas orbitan planetas."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Sol",
+      "subtituloIndice": "El Sol, nuestra estrella",
+      "textoVoz": "El Sol es el cuerpo más grande y la fuente de energía del sistema.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Una estrella enorme"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El Sol es una esfera gigantesca de gases muy calientes. Su diámetro es unas **109 veces** el de la Tierra. Contiene casi toda la materia del Sistema Solar. La Tierra está a unos **150 millones de kilómetros** de él, y su luz demora cerca de **8 minutos** en llegar."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Dato",
+            "Sol",
+            "Tierra"
+          ],
+          "filas": [
+            [
+              "Tipo de cuerpo",
+              "estrella",
+              "planeta"
+            ],
+            [
+              "Luz propia",
+              "sí",
+              "no"
+            ],
+            [
+              "Tamaño relativo",
+              "109 veces mayor",
+              "1"
+            ],
+            [
+              "Función para nosotros",
+              "da luz y calor",
+              "vivimos en ella"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · La luz del Sol",
+          "enunciado": "Un destello solar sale ahora. ¿Cuándo lo ves en la Tierra?",
+          "pasos": [
+            "La luz tarda cerca de 8 minutos en llegar.",
+            "El destello que ves ahora ocurrió hace 8 minutos.",
+            "Lo verás unos **8 minutos después**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Pensar que el Sol es el centro de todo el Universo. Es el centro de nuestro sistema, y es una de miles de millones de estrellas de la galaxia."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Planetas",
+      "subtituloIndice": "Los ocho planetas",
+      "textoVoz": "Se ordenan por su distancia al Sol y se agrupan por tipo.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "De Mercurio a Neptuno"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 11.2 · Orden desde el Sol",
+            "pie": "Planetas rocosos primero, luego gigantes.",
+            "pasos": [
+              {
+                "etiqueta": "Mercurio y Venus",
+                "expresion": "los más cercanos",
+                "detalle": "rocosos y muy calientes"
+              },
+              {
+                "etiqueta": "Tierra y Marte",
+                "expresion": "rocosos",
+                "detalle": "con superficie sólida"
+              },
+              {
+                "etiqueta": "Júpiter y Saturno",
+                "expresion": "gigantes gaseosos",
+                "detalle": "muy grandes y con anillos"
+              },
+              {
+                "etiqueta": "Urano y Neptuno",
+                "expresion": "gigantes helados",
+                "detalle": "muy lejanos y fríos"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Planeta",
+            "Dato principal"
+          ],
+          "filas": [
+            [
+              "Mercurio",
+              "el más pequeño y el más cercano al Sol"
+            ],
+            [
+              "Venus",
+              "el más caliente por su gruesa atmósfera"
+            ],
+            [
+              "Tierra",
+              "tiene agua líquida y vida"
+            ],
+            [
+              "Marte",
+              "llamado planeta rojo; tiene dos lunas pequeñas"
+            ],
+            [
+              "Júpiter",
+              "el más grande de todos"
+            ],
+            [
+              "Saturno",
+              "famoso por sus anillos"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los cuatro más cercanos son **planetas rocosos**: tienen superficie sólida. Los cuatro más lejanos son **gigantes**: son enormes y no tienen una superficie firme donde pararse."
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Creer que el planeta más cercano al Sol es el más caliente. Venus es más caliente que Mercurio porque su atmósfera retiene el calor."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Distancias",
+      "subtituloIndice": "Tamaños y distancias",
+      "textoVoz": "Comparar números ayuda a imaginar lo grande que es el espacio.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Escalas difíciles de imaginar"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Las distancias en el espacio son tan grandes que se usan millones de kilómetros. Mercurio está a unos 58 millones de km del Sol, la Tierra a 150 millones y Neptuno a unos 4 500 millones. Por eso Neptuno tarda **165 años** en dar una vuelta al Sol, y la Tierra, un año."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Planeta",
+            "Distancia al Sol (millones de km, aprox.)",
+            "Tiempo de una vuelta"
+          ],
+          "filas": [
+            [
+              "Mercurio",
+              "58",
+              "88 días"
+            ],
+            [
+              "Tierra",
+              "150",
+              "365 días"
+            ],
+            [
+              "Júpiter",
+              "780",
+              "12 años"
+            ],
+            [
+              "Neptuno",
+              "4 500",
+              "165 años"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Comparar distancias",
+          "enunciado": "¿Cuántas veces más lejos del Sol que la Tierra está Júpiter, aproximadamente?",
+          "pasos": [
+            "Divide 780 entre 150.",
+            "780 dividido en 150 es cercano a 5.",
+            "Júpiter está **unas 5 veces más lejos** del Sol que la Tierra."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Un planeta tarda más en dar la vuelta al Sol cuanto más lejos está. ¿Por qué?",
+          "respuesta": "Porque su camino es más largo y además se mueve más despacio."
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Lunas",
+      "subtituloIndice": "Lunas, asteroides y cometas",
+      "textoVoz": "Cuerpos pequeños acompañan a los planetas y al Sol.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cuerpos menores"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Cuerpo",
+            "De qué está hecho",
+            "Dónde se encuentra"
+          ],
+          "filas": [
+            [
+              "Luna o satélite natural",
+              "roca",
+              "orbita un planeta; la Tierra tiene una"
+            ],
+            [
+              "Asteroide",
+              "roca o metal",
+              "muchos entre Marte y Júpiter"
+            ],
+            [
+              "Cometa",
+              "hielo, polvo y roca",
+              "órbita muy alargada; cerca del Sol forma una cola"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un **satélite natural** o luna es un cuerpo que orbita un planeta. La Luna es el nuestro. Los **asteroides** son restos rocosos que no llegaron a formar un planeta. Los **cometas** se calientan cuando se acercan al Sol y dejan una cola brillante de gas y polvo."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Clasificar un objeto",
+          "enunciado": "Un cuerpo de hielo y polvo muestra una larga cola cerca del Sol. ¿Qué es?",
+          "pasos": [
+            "La cola aparece cuando el hielo se calienta.",
+            "Eso ocurre con los cometas, no con los asteroides.",
+            "Es un **cometa**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Llamar «estrella fugaz» a un cometa. Las estrellas fugaces son pequeños trozos de roca que se queman en la atmósfera."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Modelo",
+      "subtituloIndice": "Construir un modelo",
+      "textoVoz": "Un modelo ayuda a ver proporciones y orden.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Un collar del Sistema Solar"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Corta un cordel de 1 metro y marca la posición del Sol en un extremo.",
+            "Ubica a Mercurio a 1 cm y a la Tierra a 2,5 cm del Sol, en escala reducida.",
+            "Marca Júpiter a unos 13 cm y Neptuno a unos 75 cm del Sol.",
+            "Pega cuentas de distinto tamaño según cada planeta."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Esta escala simple muestra que los planetas interiores están muy juntos y que los exteriores quedan muy lejos unos de otros. Todo modelo tiene límites: en la realidad los tamaños son mucho más pequeños comparados con las distancias."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "Un modelo no es una copia exacta; es una forma de ver una parte de la realidad."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué las cuentas del collar no están a la misma escala que las distancias?",
+          "respuesta": "Porque los planetas son diminutos comparados con la distancia que los separa; con escala real no se verían."
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Comparar",
+      "subtituloIndice": "Comparar y ordenar",
+      "textoVoz": "Con una tabla puedes responder preguntas sobre varios planetas a la vez.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Responder con datos"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Planeta",
+            "Tipo",
+            "Lunas conocidas (aprox.)"
+          ],
+          "filas": [
+            [
+              "Tierra",
+              "rocoso",
+              "1"
+            ],
+            [
+              "Marte",
+              "rocoso",
+              "2"
+            ],
+            [
+              "Júpiter",
+              "gigante gaseoso",
+              "más de 90"
+            ],
+            [
+              "Saturno",
+              "gigante gaseoso",
+              "más de 140"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Leer la tabla",
+          "enunciado": "¿Qué tienen en común Tierra y Marte, y en qué se diferencian?",
+          "pasos": [
+            "Ambos son planetas rocosos.",
+            "Se diferencian en el número de lunas: Tierra 1 y Marte 2.",
+            "Se concluye que son parecidos en tipo, pero **no en cantidad de lunas**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Pensar que los planetas gigantes tienen pocas lunas porque están lejos. Tienen muchas más que los rocosos."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Práctica",
+      "subtituloIndice": "Aplica lo aprendido",
+      "textoVoz": "Resuelve cada situación antes de mirar la respuesta.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Práctica del OA 11"
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Ordena de más cercano a más lejano del Sol: Tierra, Mercurio, Neptuno, Marte.",
+          "respuesta": "Mercurio, Tierra, Marte, Neptuno."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Qué diferencia hay entre una estrella y un planeta?",
+          "respuesta": "Una estrella produce su propia luz; un planeta solo refleja la luz de una estrella."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Un planeta rocoso y otro gigante gaseoso: ¿cuál es mayor, en general?",
+          "respuesta": "El gigante gaseoso, como Júpiter o Saturno."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Qué cuerpo tiene cola cuando se acerca al Sol?",
+          "respuesta": "El cometa."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Un planeta está a 300 millones de km del Sol y otro a 150 millones. ¿Cuántas veces más lejos está el primero?",
+          "respuesta": "Está 2 veces más lejos, porque 300 dividido en 150 es 2."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Resumen",
+          "parrafos": [
+            "El Sistema Solar tiene una estrella, ocho planetas, lunas, asteroides y cometas. Se comparan por tamaño, ubicación y distancia al Sol."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia para el OA 11. Referencias de alcance: Mineduc, Texto del estudiante de Ciencias Naturales 3.º básico; Santillana, Casa del Saber Ciencias Naturales 3.º."
+        }
+      ]
+    }
+  ]
+}
