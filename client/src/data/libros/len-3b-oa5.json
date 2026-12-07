@@ -1,0 +1,571 @@
+{
+  "id": "len-3b-oa5",
+  "oaId": "len-3b-oa5",
+  "curso": "3.º Básico",
+  "asignatura": "Lenguaje y Comunicación",
+  "capituloEtiqueta": "Capítulo 2 · Poemas y lenguaje figurado",
+  "fuenteMineduc": "Currículum Mineduc, Lenguaje y Comunicación 3.º Básico, OA 5. Referencias: Texto Mineduc y Casa del Saber Santillana.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Leer poemas",
+      "subtituloIndice": "De qué trata y qué palabras necesitas",
+      "textoVoz": "En esta guía vas a leer poemas y descubrir cómo las palabras crean imágenes.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "02",
+          "etiquetaUnidad": "Módulo 1 · OA 5",
+          "titulo": "Poemas y lenguaje figurado"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Un poema no solo cuenta algo: hace sentir. Para comprenderlo, miras cómo está hecho y qué imágenes usa."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Los poemas se escriben en renglones cortos.",
+            "Algunas palabras suenan parecido al final.",
+            "Un poema puede hablar de lo que sientes."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Reconocer versos, estrofas y rima.",
+            "Identificar quién habla y qué siente.",
+            "Interpretar comparaciones y personificaciones."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un **poema** se escribe en **versos** (cada renglón) que se agrupan en **estrofas**. Quien expresa lo que siente es el **hablante lírico**. Para crear imágenes, el poeta usa el **lenguaje figurado**: palabras que no se entienden al pie de la letra."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Elemento",
+            "Qué es"
+          ],
+          "filas": [
+            [
+              "Verso",
+              "Cada línea del poema"
+            ],
+            [
+              "Estrofa",
+              "Grupo de versos"
+            ],
+            [
+              "Rima",
+              "Sonidos que se repiten al final de los versos"
+            ],
+            [
+              "Hablante lírico",
+              "La voz que expresa los sentimientos"
+            ],
+            [
+              "Comparación",
+              "Une dos cosas con «como» o «igual que»"
+            ],
+            [
+              "Personificación",
+              "Da acciones humanas a cosas o animales"
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "Lee el poema en voz alta y pregúntate: ¿**quién habla**?, ¿**qué siente**? y ¿**qué imagen** me hace ver?"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Poema modelo",
+      "subtituloIndice": "Un texto para leer en voz alta",
+      "textoVoz": "Lee el poema una vez para disfrutarlo y otra para fijarte en sus palabras.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Lectura"
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Mañana en el río",
+          "parrafos": [
+            "El río se despierta con la luz / y se estira entre las piedras, / sus aguas brillan como espejos / cuando el sol las besa.",
+            "Yo me siento en la orilla / con los pies en la frescura, / y escucho cómo conversa / el agua con la espesura.",
+            "Mi alegría es una barca / que navega sin apuro, / y el día, tan transparente, / se ve limpio como el aire puro."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Antes de seguir: ¿qué sentimiento transmite el poema?",
+          "respuesta": "**Tranquilidad y alegría.** El hablante disfruta la mañana junto al río y todo lo que describe es suave y luminoso."
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Cómo está hecho",
+      "subtituloIndice": "Versos, estrofas y rima",
+      "textoVoz": "Para analizar un poema, primero se mira su forma: versos, estrofas y sonidos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "La forma del poema"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "«Mañana en el río» tiene **3 estrofas** de **4 versos** cada una. Los versos que terminan con sonidos parecidos **riman**."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Rima",
+            "Qué ocurre",
+            "Ejemplo del poema"
+          ],
+          "filas": [
+            [
+              "Consonante",
+              "Coinciden vocales y consonantes desde la última vocal con acento",
+              "frescura / espesura; apuro / puro"
+            ],
+            [
+              "Asonante",
+              "Se repiten las vocales finales, desde la que lleva el acento",
+              "piedras / besa (e-a)"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Buscar la rima",
+          "enunciado": "¿Qué versos riman en la segunda estrofa?",
+          "pasos": [
+            "El verso 2 termina en «frescura».",
+            "El verso 4 termina en «espesura».",
+            "Riman los versos **2 y 4**, con rima **consonante** (-escura)."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Pensar que un poema siempre debe rimar. Hay poemas **sin rima**; lo importante es que expresen una emoción con belleza."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Riman «apuro» y «puro»?",
+          "respuesta": "Sí: coinciden todas las letras desde la vocal con acento (**-uro**), es rima **consonante**."
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Hablante lírico",
+      "subtituloIndice": "Quién habla y qué siente",
+      "textoVoz": "En un poema habla alguien. Descubrirlo ayuda a comprender lo que expresa.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "La voz del poema"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El **hablante lírico** es la voz que expresa los sentimientos en un poema. No siempre es el autor: puede ser un niño, un animal o incluso un objeto. Se reconoce por las palabras en primera persona («yo», «mi», «siento») o por lo que observa."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Pregunta",
+            "Respuesta en «Mañana en el río»"
+          ],
+          "filas": [
+            [
+              "¿Quién habla?",
+              "Alguien sentado en la orilla del río"
+            ],
+            [
+              "¿Qué observa?",
+              "El río, el sol, el agua y la espesura"
+            ],
+            [
+              "¿Qué siente?",
+              "Alegría y calma"
+            ],
+            [
+              "¿Qué pista lo muestra?",
+              "«Mi alegría es una barca que navega sin apuro»"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Reconocer la persona",
+          "enunciado": "¿Cómo sabes que el hablante habla de sí mismo?",
+          "pasos": [
+            "Busca palabras como «yo» o «mi».",
+            "Aparece «Yo me siento en la orilla» y «Mi alegría».",
+            "Es **primera persona**: el hablante cuenta lo que vive."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Creer que el hablante es siempre el poeta. Es una **voz creada** para expresar una emoción."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Comparación",
+      "subtituloIndice": "Unir dos cosas con «como»",
+      "textoVoz": "La comparación une dos cosas distintas para mostrar qué tienen en común.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "La comparación"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En una **comparación** se relacionan dos elementos con palabras como **como** o **igual que**. Sirve para mostrar una cualidad parecida: lo que brilla, lo que es suave, lo que corre rápido."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 2.1 · Interpretar una comparación",
+            "pie": "Pasa de la imagen a la cualidad que comparten.",
+            "pasos": [
+              {
+                "etiqueta": "Lee",
+                "expresion": "«Aguas como espejos»",
+                "detalle": "dos cosas unidas con «como»"
+              },
+              {
+                "etiqueta": "Busca",
+                "expresion": "Qué comparten",
+                "detalle": "ambos reflejan y brillan"
+              },
+              {
+                "etiqueta": "Interpreta",
+                "expresion": "Qué quiere decir",
+                "detalle": "el agua es clara y brillante"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Reconocer la cualidad",
+          "enunciado": "«El día se ve limpio como el aire puro». ¿Qué cualidad destaca?",
+          "pasos": [
+            "Elementos: el día y el aire puro.",
+            "Palabra de unión: «como».",
+            "Cualidad: **limpieza y transparencia**."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Qué cualidad une al sol y a una naranja en «redondo como una naranja»?",
+          "respuesta": "Su **forma redonda**."
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Entender la comparación al pie de la letra. «Brillar como espejos» no significa que el agua sea de vidrio, sino que **refleja la luz**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Personificación",
+      "subtituloIndice": "Cuando las cosas actúan como personas",
+      "textoVoz": "La personificación da a animales, cosas o fenómenos acciones humanas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "La personificación"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En la **personificación** algo que no es una persona hace cosas humanas: hablar, despertar, abrazar, besar. Ayuda a imaginar los elementos de la naturaleza como seres vivos."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Verso",
+            "¿Quién actúa?",
+            "Acción humana"
+          ],
+          "filas": [
+            [
+              "El río se despierta con la luz",
+              "El río",
+              "Despertar"
+            ],
+            [
+              "Cuando el sol las besa",
+              "El sol",
+              "Besar"
+            ],
+            [
+              "El agua conversa con la espesura",
+              "El agua",
+              "Conversar"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Reconocer una personificación",
+          "enunciado": "«La luna se sentó sobre el cerro». ¿Hay personificación?",
+          "pasos": [
+            "¿Quién actúa? La luna.",
+            "¿Qué hace? Se sentó, como una persona que descansa.",
+            "Sí: es **personificación**."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿«El viento sopla fuerte» es personificación?",
+          "respuesta": "No. Soplar es una acción propia del viento. Sería personificación «**el viento gritó mi nombre**»."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Para distinguir",
+          "parrafos": [
+            "**Comparación:** usa «como». **Personificación:** una cosa realiza una acción de persona."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Sentido del poema",
+      "subtituloIndice": "Imágenes sensoriales y emociones",
+      "textoVoz": "Las imágenes del poema se perciben con los sentidos y despiertan emociones.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Imágenes que se sienten"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Muchas imágenes apelan a los sentidos: se **ve** el brillo, se **escucha** la conversación del agua, se **siente** la frescura en los pies. Cuando reconoces qué sentido activan, comprendes mejor la emoción del poema."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Verso",
+            "Sentido",
+            "Emoción que provoca"
+          ],
+          "filas": [
+            [
+              "Sus aguas brillan como espejos",
+              "Vista",
+              "Admiración"
+            ],
+            [
+              "Con los pies en la frescura",
+              "Tacto",
+              "Descanso"
+            ],
+            [
+              "Conversa el agua con la espesura",
+              "Oído",
+              "Calma"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Del verso a la emoción",
+          "enunciado": "«Mi alegría es una barca que navega sin apuro». ¿Qué expresa?",
+          "pasos": [
+            "Imagen: la alegría se compara con una barca tranquila.",
+            "Detalle: «sin apuro» sugiere calma.",
+            "Sentido: una **alegría serena**, sin prisa."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Si el poema hablara de un río crecido y ruidoso, ¿la emoción sería la misma?",
+          "respuesta": "No. Probablemente expresaría **sorpresa o temor**, porque las imágenes cambiarían."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Recuerda",
+          "parrafos": [
+            "Interpretar es **traducir la imagen** a una idea o emoción y explicar con qué verso lo sabes."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Interpretar",
+      "subtituloIndice": "Explicar lo que dice el poema",
+      "textoVoz": "Interpretar un poema es explicar su sentido con palabras propias y razones.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Pasos para interpretar"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 2.2 · Interpretar un poema",
+            "pie": "Cada paso se apoya en los versos.",
+            "pasos": [
+              {
+                "etiqueta": "Leer",
+                "expresion": "Lee en voz alta",
+                "detalle": "dos veces"
+              },
+              {
+                "etiqueta": "Observar",
+                "expresion": "Marca imágenes",
+                "detalle": "comparaciones y personificaciones"
+              },
+              {
+                "etiqueta": "Explicar",
+                "expresion": "Traduce cada imagen",
+                "detalle": "con tus palabras"
+              },
+              {
+                "etiqueta": "Concluir",
+                "expresion": "Di qué siente el hablante",
+                "detalle": "y por qué"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Interpretación completa",
+          "enunciado": "¿Qué quiere transmitir «Mañana en el río»?",
+          "pasos": [
+            "Hablante: alguien que disfruta a solas en la orilla.",
+            "Imágenes: río que despierta, aguas como espejos, alegría como barca.",
+            "Conclusión: el poema transmite **paz y gratitud** por un momento sencillo de la naturaleza."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Resumir el poema como si fuera un cuento. Un poema se interpreta por las **imágenes y emociones**, no solo por lo que «pasa»."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Para dar tu opinión, usa una razón y un verso: «Me gustó porque ... como dice el verso ...»."
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Práctica",
+      "subtituloIndice": "Ejercicios sobre un poema nuevo",
+      "textoVoz": "Lee el poema en voz alta y responde en tu cuaderno. Revisa tus respuestas en la página siguiente.",
+      "bloques": [
+        {
+          "tipo": "recuadro",
+          "titulo": "Lectura · La bicicleta de Ema",
+          "parrafos": [
+            "Mi bicicleta es un caballo / que corre por el sendero, / sus ruedas giran como molinos / y el viento me abraza entero.",
+            "La cadena canta bajito / cuando subo la colina, / y la tarde, rojiza y suave, / se despide en la esquina."
+          ]
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "¿Cuántas estrofas y versos tiene el poema?",
+            "¿Qué versos riman en la primera estrofa? ¿Y en la segunda?",
+            "¿Quién es el hablante lírico y qué siente?",
+            "Copia una comparación y una personificación, y explica qué logra cada una.",
+            "¿Qué sentido activa «la tarde, rojiza y suave»?",
+            "Escribe una comparación propia sobre la lluvia."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Pista",
+          "parrafos": [
+            "Para la rima, compara cómo terminan los versos 2 y 4."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 10,
+      "tituloCorto": "Respuestas",
+      "subtituloIndice": "Comprueba y sintetiza",
+      "textoVoz": "Compara tus respuestas. Si difieren, revisa qué verso usaste.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "**2 estrofas** de **4 versos**: 8 versos en total.",
+            "Primera estrofa: riman **2 y 4** (sendero / entero). Segunda: riman **2 y 4** (colina / esquina). Ambas son rimas consonantes.",
+            "Una persona que **anda en bicicleta** y siente **libertad y alegría**.",
+            "Comparación: «sus ruedas giran como molinos», destaca el **giro continuo**. Personificación: «la cadena canta bajito», **cantar** es una acción humana.",
+            "Activa la **vista**: se ven los colores del atardecer, y también la suavidad.",
+            "Variable. Ejemplo: «La lluvia cae como arroz sobre el techo»."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Recuerda",
+            "Cómo se reconoce"
+          ],
+          "filas": [
+            [
+              "Verso y estrofa",
+              "Línea y grupo de líneas"
+            ],
+            [
+              "Rima consonante",
+              "Coinciden vocales y consonantes finales"
+            ],
+            [
+              "Hablante lírico",
+              "La voz que expresa lo que siente"
+            ],
+            [
+              "Comparación",
+              "Usa «como» o «igual que»"
+            ],
+            [
+              "Personificación",
+              "Una cosa actúa como persona"
+            ]
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia para el OA 5. Referencias de alcance: Mineduc, texto del estudiante Lenguaje y Comunicación 3.º Básico; Santillana, Casa del Saber Lenguaje y Comunicación 3.º."
+        }
+      ]
+    }
+  ]
+}

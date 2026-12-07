@@ -1,0 +1,590 @@
+{
+  "id": "len-3b-oa4",
+  "oaId": "len-3b-oa4",
+  "curso": "3.º Básico",
+  "asignatura": "Lenguaje y Comunicación",
+  "capituloEtiqueta": "Capítulo 1 · Comprender narraciones a fondo",
+  "fuenteMineduc": "Currículum Mineduc, Lenguaje y Comunicación 3.º Básico, OA 4. Referencias: Texto Mineduc y Casa del Saber Santillana.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Leer a fondo",
+      "subtituloIndice": "De qué trata y qué palabras necesitas",
+      "textoVoz": "En esta guía vas a leer cuentos con atención: qué dicen, qué sugieren y qué opinas tú.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "01",
+          "etiquetaUnidad": "Módulo 1 · OA 4",
+          "titulo": "Comprender narraciones a fondo"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Entender un cuento es más que saber qué pasó. Es descubrir lo que el texto sugiere y poder opinar con razones."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Contar un cuento con tus palabras.",
+            "Nombrar personajes y lugares.",
+            "Decir si una historia te gustó."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Distinguir lo que está escrito de lo que se deduce.",
+            "Ordenar hechos y describir personajes y ambiente.",
+            "Reconocer el problema, su solución y opinar con una razón."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Una **narración** cuenta hechos que viven unos **personajes** en un **ambiente**. Casi siempre aparece un **problema** que se complica y luego se resuelve. Para comprender a fondo, lees con una pregunta en mente y vuelves al texto cada vez que dudas."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Elemento",
+            "Pregunta que te guía"
+          ],
+          "filas": [
+            [
+              "Información explícita",
+              "¿Qué dice el texto con todas sus letras?"
+            ],
+            [
+              "Información implícita",
+              "¿Qué se deduce aunque no se escriba?"
+            ],
+            [
+              "Secuencia",
+              "¿En qué orden ocurren los hechos?"
+            ],
+            [
+              "Personajes",
+              "¿Cómo son y qué sienten?"
+            ],
+            [
+              "Ambiente",
+              "¿Dónde y cuándo sucede todo?"
+            ],
+            [
+              "Problema y solución",
+              "¿Qué se complica y cómo se arregla?"
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "Cada respuesta debe apoyarse en **una frase o un dato** del texto que puedas señalar con el dedo."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Cuento modelo",
+      "subtituloIndice": "Un relato para practicar",
+      "textoVoz": "Lee el cuento dos veces: una para disfrutarlo y otra para fijarte en los detalles.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Lectura"
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "La bufanda de Nicolás",
+          "parrafos": [
+            "En Lonquimay, donde el invierno llega temprano, Nicolás tejía una bufanda azul para su hermana Rosa. Era su primer tejido y los puntos le salían chuecos.",
+            "Una tarde, el viento cerró de golpe la ventana y la lana se enredó en un nudo enorme. Nicolás se enojó, dejó las agujas sobre la mesa y salió al patio con los brazos cruzados.",
+            "Allí estaba su abuela Teresa, barriendo las hojas secas. «Mira», dijo sin dejar de barrer, «hasta el río se enreda entre las piedras y igual sigue su camino».",
+            "Nicolás volvió a la casa, desenredó la lana hebra por hebra y tejió hasta que oscureció. A la mañana siguiente, Rosa se puso la bufanda. Estaba algo torcida, pero era tan abrigadora que no se la sacó en todo el día."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Antes de seguir: ¿por qué Nicolás salió al patio con los brazos cruzados?",
+          "respuesta": "Porque estaba **enojado y frustrado**. El texto dice que se enojó, y cruzar los brazos es una señal de molestia."
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Dicho y no dicho",
+      "subtituloIndice": "Información explícita e implícita",
+      "textoVoz": "Hay datos que el texto dice y otros que tú deduces con pistas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Qué está escrito y qué se deduce"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La información **explícita** está escrita de forma directa: la encuentras releyendo. La **implícita** no aparece, pero se **infiere**: juntas una pista del texto con lo que ya sabes."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Tipo",
+            "Cómo se encuentra",
+            "Ejemplo del cuento"
+          ],
+          "filas": [
+            [
+              "Explícita",
+              "Se busca y se copia o se parafrasea",
+              "La bufanda era para su hermana Rosa."
+            ],
+            [
+              "Implícita",
+              "Se deduce con una pista",
+              "Nicolás quería hacer bien su regalo, porque desenredó todo con paciencia."
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Información explícita",
+          "enunciado": "¿De qué color era la bufanda?",
+          "pasos": [
+            "Busca la palabra «bufanda» en el primer párrafo.",
+            "El texto dice: «una bufanda azul».",
+            "Respuesta: **azul**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Información implícita",
+          "enunciado": "¿Qué estación del año era?",
+          "pasos": [
+            "Pista: «donde el invierno llega temprano» y la abuela barre hojas secas.",
+            "Saber previo: en otoño las hojas caen y el frío empieza.",
+            "Inferencia: era **fin de otoño o comienzo de invierno**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Inventar datos que no tienen apoyo en el texto. Una inferencia válida siempre se puede **justificar con una frase** del relato."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Secuencia",
+      "subtituloIndice": "Ordenar los hechos de la historia",
+      "textoVoz": "Una secuencia ordena lo que pasa: inicio, desarrollo y desenlace.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "El orden de los hechos"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Todo cuento tiene tres momentos. En el **inicio** se presentan personajes, lugar y tiempo. En el **desarrollo** aparece el problema y los intentos por resolverlo. En el **desenlace** el problema se resuelve y la historia termina."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 1.1 · Secuencia de «La bufanda de Nicolás»",
+            "pie": "Los hechos siguen un orden que puedes marcar con palabras como primero, luego y finalmente.",
+            "pasos": [
+              {
+                "etiqueta": "Inicio",
+                "expresion": "Nicolás teje",
+                "detalle": "una bufanda para Rosa"
+              },
+              {
+                "etiqueta": "Desarrollo",
+                "expresion": "La lana se enreda",
+                "detalle": "y Nicolás se enoja"
+              },
+              {
+                "etiqueta": "Desarrollo",
+                "expresion": "La abuela habla",
+                "detalle": "del río y las piedras"
+              },
+              {
+                "etiqueta": "Desenlace",
+                "expresion": "Desenreda y termina",
+                "detalle": "Rosa usa la bufanda"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Ordenar hechos",
+          "enunciado": "Ordena: A. Rosa usó la bufanda. B. La lana se enredó. C. Nicolás empezó a tejer.",
+          "pasos": [
+            "Lo primero que ocurre es empezar a tejer: **C**.",
+            "Luego surge el problema del nudo: **B**.",
+            "Al final, el regalo se usa: **A**. Orden: **C, B, A**."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Palabras que ayudan",
+          "parrafos": [
+            "Para ordenar usa **primero, luego, después, más tarde, finalmente**. Para ubicar un hecho en medio, pregúntate qué pasó antes y qué pasó después."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Personajes",
+      "subtituloIndice": "Cómo son, qué sienten y por qué actúan",
+      "textoVoz": "A los personajes los conoces por lo que hacen, lo que dicen y lo que sienten.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Conocer a los personajes"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El personaje **principal** vive la mayor parte de los hechos; los **secundarios** lo acompañan o lo ayudan. Un personaje se describe por su **aspecto físico** (cómo se ve) y por su **forma de ser** (cómo piensa, siente y actúa)."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Personaje",
+            "Rol",
+            "Rasgo de su forma de ser",
+            "Frase que lo muestra"
+          ],
+          "filas": [
+            [
+              "Nicolás",
+              "Principal",
+              "Se enoja, pero persevera",
+              "«desenredó la lana hebra por hebra»"
+            ],
+            [
+              "Abuela Teresa",
+              "Secundario",
+              "Tranquila y sabia",
+              "«dijo sin dejar de barrer»"
+            ],
+            [
+              "Rosa",
+              "Secundario",
+              "Agradecida",
+              "«no se la sacó en todo el día»"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Describir con evidencia",
+          "enunciado": "¿Cómo es Nicolás?",
+          "pasos": [
+            "Rasgo: es **perseverante**.",
+            "Evidencia: desenredó la lana y tejió hasta que oscureció.",
+            "Respuesta: «Nicolás es perseverante, porque tejió hasta que oscureció»."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué Nicolás cambió de actitud después de hablar con su abuela?",
+          "respuesta": "Porque entendió que **los problemas se enfrentan con calma**. La imagen del río que sigue su camino lo animó a intentarlo otra vez."
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Describir solo con «bueno» o «malo». Mejor usa rasgos precisos (paciente, enojón, generoso) y **una frase del texto** que los muestre."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Ambiente",
+      "subtituloIndice": "Dónde, cuándo y en qué condiciones",
+      "textoVoz": "El ambiente es el lugar, el tiempo y la atmósfera en que ocurre la historia.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "El ambiente del relato"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El **lugar** dice dónde sucede; el **tiempo** dice cuándo (época, estación, momento del día); la **atmósfera** es lo que se siente: calma, tensión, frío, alegría. El autor la construye con palabras que muestran detalles."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Parte del ambiente",
+            "Pistas en el cuento",
+            "Conclusión"
+          ],
+          "filas": [
+            [
+              "Lugar",
+              "«En Lonquimay», «el patio», «la casa»",
+              "Un pueblo de zona fría, con casa y patio"
+            ],
+            [
+              "Tiempo",
+              "«el invierno llega temprano»; «hasta que oscureció»",
+              "Fin de otoño, con tardes cortas"
+            ],
+            [
+              "Atmósfera",
+              "viento, nudo, brazos cruzados",
+              "Tensa al principio, luego tranquila"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Describir el ambiente",
+          "enunciado": "Describe el ambiente del patio.",
+          "pasos": [
+            "Lugar: el patio de la casa.",
+            "Pistas: hojas secas y una abuela que barre.",
+            "Descripción: un patio **tranquilo y otoñal**."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Recuerda",
+          "parrafos": [
+            "Para describir el ambiente responde tres preguntas: ¿**dónde**?, ¿**cuándo**? y ¿**cómo se siente** el lugar?"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Problema y solución",
+      "subtituloIndice": "El nudo de la historia",
+      "textoVoz": "El problema mueve la historia y la solución la cierra.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Qué se complica y cómo se arregla"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 1.2 · De problema a solución",
+            "pie": "Casi siempre hay un intento que falla antes de la solución.",
+            "pasos": [
+              {
+                "etiqueta": "Problema",
+                "expresion": "El nudo de lana",
+                "detalle": "impide seguir tejiendo"
+              },
+              {
+                "etiqueta": "Primer intento",
+                "expresion": "Se enoja y se va",
+                "detalle": "no resuelve nada"
+              },
+              {
+                "etiqueta": "Ayuda",
+                "expresion": "La abuela lo anima",
+                "detalle": "con la imagen del río"
+              },
+              {
+                "etiqueta": "Solución",
+                "expresion": "Desenreda con paciencia",
+                "detalle": "y termina la bufanda"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El **problema** es lo que dificulta el camino del personaje. Puede ser **externo** (un nudo, la lluvia, un animal) o **interno** (un miedo, una duda, un enojo). En este cuento hay de los dos: el nudo y el enojo de Nicolás."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Distinguir problemas",
+          "enunciado": "¿Cuál es el problema interno de Nicolás?",
+          "pasos": [
+            "El problema externo es el nudo de lana.",
+            "Su enojo y su frustración están dentro de él.",
+            "Problema interno: **enojo por no poder tejer bien**."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿La solución llegó por casualidad o por una decisión de Nicolás?",
+          "respuesta": "Por una **decisión suya**: volvió, desenredó con paciencia y siguió tejiendo. La abuela solo le dio una idea."
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Opinar y comparar",
+      "subtituloIndice": "Dar razones y mirar dos textos",
+      "textoVoz": "Una opinión vale más cuando tiene una razón y una frase del texto.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Opinar con fundamento"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Opinar es decir lo que piensas sobre un hecho o personaje. Una buena opinión tiene tres partes: lo que piensas, **por qué** lo piensas y **dónde lo viste** en el texto."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Una opinión completa",
+          "enunciado": "¿Hizo bien Nicolás en volver a tejer?",
+          "pasos": [
+            "Opinión: sí hizo bien.",
+            "Razón: así pudo terminar el regalo para su hermana.",
+            "Evidencia: «desenredó la lana hebra por hebra y tejió hasta que oscureció»."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Comparar dos relatos"
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Texto B · La tortuga y el puente",
+          "parrafos": [
+            "Una tortuga quería cruzar un arroyo, pero el puente de ramas estaba roto. Probó con una piedra y se resbaló. Luego juntó palitos, uno por uno, y arregló el puente. Cruzó al anochecer, cansada y feliz."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Aspecto",
+            "La bufanda de Nicolás",
+            "La tortuga y el puente"
+          ],
+          "filas": [
+            [
+              "Personaje principal",
+              "Un niño",
+              "Una tortuga"
+            ],
+            [
+              "Problema",
+              "Un nudo de lana",
+              "Un puente roto"
+            ],
+            [
+              "Solución",
+              "Desenredar con paciencia",
+              "Reparar con palitos"
+            ],
+            [
+              "Lo que se parece",
+              "Resuelve su problema con esfuerzo",
+              "Resuelve su problema con esfuerzo"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Al comparar, busca **semejanzas** (lo que comparten) y **diferencias** (lo que cambia)."
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Práctica",
+      "subtituloIndice": "Ejercicios sobre un relato nuevo",
+      "textoVoz": "Lee el relato y responde en tu cuaderno. Revisa tus respuestas en la página siguiente.",
+      "bloques": [
+        {
+          "tipo": "recuadro",
+          "titulo": "Lectura · El faro de Matías",
+          "parrafos": [
+            "Matías vivía junto al mar, en Caldera, y cada tarde subía al faro para ayudar a su tío Hugo. Aquella noche llegó una niebla espesa y la luz del faro se apagó. Matías sintió un frío en el estómago, pero recordó el interruptor de emergencia que su tío le había enseñado. Subió corriendo los escalones, giró la palanca con ambas manos y la luz volvió a brillar sobre las olas. Cuando los pescadores regresaron al puerto, saludaron con sus gorras al niño del faro."
+          ]
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "¿Dónde vivía Matías y a quién ayudaba? (explícita)",
+            "¿Qué sintió Matías cuando se apagó la luz? ¿Qué frase lo muestra? (implícita)",
+            "Ordena: A. Los pescadores saludaron. B. Se apagó la luz. C. Matías giró la palanca.",
+            "Describe a Matías con un rasgo y una evidencia.",
+            "Describe el ambiente (lugar, momento y atmósfera) y señala el problema y la solución.",
+            "¿Fue buena idea que Matías recordara lo que su tío le enseñó? Opina con una razón."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Pista",
+          "parrafos": [
+            "En la pregunta 2, fíjate en lo que dice el cuento sobre su estómago."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 10,
+      "tituloCorto": "Respuestas",
+      "subtituloIndice": "Comprueba y sintetiza",
+      "textoVoz": "Compara tus respuestas. Si difieren, revisa qué frase usaste.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Vivía **junto al mar, en Caldera**, y ayudaba a su **tío Hugo** en el faro.",
+            "Sintió **miedo o nervios**: «sintió un frío en el estómago».",
+            "Orden: **B, C, A**.",
+            "Matías es **valiente y responsable**: subió corriendo y giró la palanca para que los barcos se orientaran.",
+            "Lugar: un faro junto al mar. Momento: una noche. Atmósfera: **tensa**, por la niebla. Problema: se apagó la luz. Solución: **Matías giró la palanca de emergencia**.",
+            "Variable. Ejemplo: «Sí, porque gracias a lo que aprendió pudo ayudar a los pescadores»."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Recuerda",
+            "Cómo se reconoce"
+          ],
+          "filas": [
+            [
+              "Explícita",
+              "Está escrita en el texto"
+            ],
+            [
+              "Implícita",
+              "Se deduce con una pista y lo que sabes"
+            ],
+            [
+              "Secuencia",
+              "Inicio, desarrollo y desenlace"
+            ],
+            [
+              "Personaje",
+              "Rasgo más frase que lo muestra"
+            ],
+            [
+              "Ambiente",
+              "Lugar, tiempo y atmósfera"
+            ],
+            [
+              "Opinión",
+              "Qué piensas, por qué y dónde lo viste"
+            ]
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia para el OA 4. Referencias de alcance: Mineduc, texto del estudiante Lenguaje y Comunicación 3.º Básico; Santillana, Casa del Saber Lenguaje y Comunicación 3.º."
+        }
+      ]
+    }
+  ]
+}

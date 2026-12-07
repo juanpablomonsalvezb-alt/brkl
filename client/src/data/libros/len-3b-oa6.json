@@ -1,0 +1,639 @@
+{
+  "id": "len-3b-oa6",
+  "oaId": "len-3b-oa6",
+  "curso": "3.º Básico",
+  "asignatura": "Lenguaje y Comunicación",
+  "capituloEtiqueta": "Capítulo 3 · Textos no literarios",
+  "fuenteMineduc": "Currículum Mineduc, Lenguaje y Comunicación 3.º Básico, OA 6. Referencias: Texto Mineduc y Casa del Saber Santillana.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Leer para qué",
+      "subtituloIndice": "De qué trata y qué palabras necesitas",
+      "textoVoz": "En esta guía vas a leer textos que informan, enseñan o comunican, y a usar sus partes para comprenderlos.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "03",
+          "etiquetaUnidad": "Módulo 2 · OA 6",
+          "titulo": "Textos no literarios"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "No todos los textos cuentan historias inventadas. Hay textos que se escriben para avisar, enseñar, contar la vida de alguien o comunicar un mensaje."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Leer cuentos y poemas.",
+            "Que un texto tiene título y párrafos.",
+            "Que algunas lecturas sirven para aprender."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Reconocer el propósito de cartas, noticias, instrucciones y textos informativos.",
+            "Usar las partes de cada texto para encontrar información.",
+            "Inferir, buscar la idea principal y comentar lo leído."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un texto **no literario** entrega información real o cumple un fin práctico. Para leerlo bien, antes de comenzar te preguntas: ¿**quién** escribe?, ¿**a quién** le escribe? y ¿**para qué**?"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Texto",
+            "Propósito",
+            "Se reconoce por"
+          ],
+          "filas": [
+            [
+              "Carta",
+              "Comunicar un mensaje a alguien",
+              "Fecha, saludo, cierre"
+            ],
+            [
+              "Noticia",
+              "Informar un hecho reciente",
+              "Titular, quién, qué, cuándo y dónde"
+            ],
+            [
+              "Texto instructivo",
+              "Enseñar a hacer algo",
+              "Materiales y pasos numerados"
+            ],
+            [
+              "Texto informativo",
+              "Explicar un tema",
+              "Subtítulos, datos e imágenes"
+            ],
+            [
+              "Biografía",
+              "Contar la vida de una persona",
+              "Fechas y hechos en orden"
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "El **propósito** guía la lectura: si buscas pasos, lees un instructivo; si quieres saber qué pasó hoy, lees una noticia."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "La carta",
+      "subtituloIndice": "Escribir y entender mensajes",
+      "textoVoz": "La carta comunica un mensaje a una persona, con partes que se repiten siempre.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Partes de una carta"
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Carta modelo",
+          "parrafos": [
+            "Valdivia, 12 de mayo de 2026. Querida Sofía:",
+            "Te escribo para contarte que en mi colegio empezamos un huerto. Plantamos lechugas, cilantro y zanahorias, y cada día un grupo las riega. Me encantaría que vinieras a verlo cuando visites a la abuela.",
+            "Un abrazo muy grande, Camila"
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Parte",
+            "Qué dice",
+            "En la carta modelo"
+          ],
+          "filas": [
+            [
+              "Lugar y fecha",
+              "Dónde y cuándo se escribió",
+              "Valdivia, 12 de mayo de 2026"
+            ],
+            [
+              "Saludo",
+              "A quién va dirigida",
+              "Querida Sofía:"
+            ],
+            [
+              "Mensaje",
+              "El contenido",
+              "El huerto del colegio"
+            ],
+            [
+              "Despedida",
+              "Cierra la carta",
+              "Un abrazo muy grande"
+            ],
+            [
+              "Firma",
+              "Quién escribe",
+              "Camila"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Propósito de la carta",
+          "enunciado": "¿Para qué escribió Camila?",
+          "pasos": [
+            "Busca la frase que dice «te escribo para».",
+            "Cuenta un hecho (el huerto) y hace una invitación.",
+            "Propósito: **contar y invitar**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Confundir la carta **informal** (a alguien cercano, lenguaje afectuoso) con la **formal** (a alguien que no conoces, lenguaje respetuoso, saludo como «Estimado señor»)."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "La noticia",
+      "subtituloIndice": "Qué pasó, quién, dónde y cuándo",
+      "textoVoz": "La noticia informa un hecho reciente de forma clara y ordenada.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Partes de una noticia"
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Noticia modelo",
+          "parrafos": [
+            "Escolares limpian la playa de Pichilemu",
+            "Más de cien estudiantes recogieron basura en la playa Principal durante la mañana del sábado. Los jóvenes juntaron 80 bolsas con botellas, envases y redes viejas. La actividad fue organizada por una escuela del sector, junto con la municipalidad. «Queremos que el mar esté limpio para todos», dijo la profesora a cargo."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Pregunta",
+            "Respuesta"
+          ],
+          "filas": [
+            [
+              "¿Qué pasó?",
+              "Limpiaron la playa"
+            ],
+            [
+              "¿Quiénes?",
+              "Más de cien estudiantes"
+            ],
+            [
+              "¿Cuándo?",
+              "El sábado en la mañana"
+            ],
+            [
+              "¿Dónde?",
+              "Playa Principal de Pichilemu"
+            ],
+            [
+              "¿Cómo?",
+              "Recogiendo 80 bolsas de basura"
+            ],
+            [
+              "¿Por qué?",
+              "Para que el mar esté limpio"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El **titular** llama la atención y resume el hecho. El **cuerpo** da los detalles. Muchas noticias incluyen la voz de una persona entre comillas, que se llama **cita**."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Elegir un buen titular",
+          "enunciado": "¿Qué titular resume mejor la noticia?",
+          "pasos": [
+            "Opción A: «Un día en la playa».",
+            "Opción B: «Escolares limpian la playa de Pichilemu».",
+            "La B responde **qué, quiénes y dónde**. Es la más completa."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Texto instructivo",
+      "subtituloIndice": "Pasos para hacer algo",
+      "textoVoz": "El texto instructivo enseña a hacer algo con pasos ordenados.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Estructura de un instructivo"
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Cómo armar un semillero",
+          "parrafos": [
+            "Materiales: 1 vaso plástico, tierra de hojas, 3 semillas de poroto, agua.",
+            "1. Haz un agujero pequeño en el fondo del vaso. 2. Llena el vaso con tierra hasta la mitad.",
+            "3. Pon las tres semillas y cúbrelas con un poco más de tierra. 4. Agrega agua con cuidado, sin inundar el vaso.",
+            "5. Deja el vaso cerca de la ventana y riega cada dos días."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Parte",
+            "Función"
+          ],
+          "filas": [
+            [
+              "Título",
+              "Dice qué vas a lograr"
+            ],
+            [
+              "Materiales",
+              "Lista de lo que necesitas"
+            ],
+            [
+              "Pasos",
+              "Instrucciones en orden, con verbos de acción"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · ¿Qué pasa si cambias el orden?",
+          "enunciado": "¿Se puede regar antes de poner las semillas?",
+          "pasos": [
+            "Los pasos tienen una secuencia: primero la tierra, luego las semillas.",
+            "Si riegas antes, no hay nada que germine todavía.",
+            "El orden importa: **cada paso depende del anterior**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Leer solo los pasos y saltarse los materiales. Primero se reúne todo lo necesario y **después** se sigue cada paso."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Texto informativo",
+      "subtituloIndice": "Idea principal y subtemas",
+      "textoVoz": "El texto informativo explica un tema con ideas que se ordenan en párrafos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Un tema, varias ideas"
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Las abejas y las flores",
+          "parrafos": [
+            "Las abejas visitan las flores para buscar néctar, un líquido dulce que usan como alimento. Mientras se posan en cada flor, el polen se les pega al cuerpo.",
+            "Cuando vuelan a otra flor, parte de ese polen cae y permite que la planta forme semillas. Por eso se dice que las abejas son polinizadoras.",
+            "Además, con el néctar fabrican miel. Una colmena puede producir varios kilos en una temporada."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Pregunta",
+            "Respuesta"
+          ],
+          "filas": [
+            [
+              "Tema",
+              "Las abejas y las flores"
+            ],
+            [
+              "Idea principal",
+              "Las abejas ayudan a las plantas al pasar polen entre flores"
+            ],
+            [
+              "Subtema 1",
+              "Cómo recogen néctar y polen"
+            ],
+            [
+              "Subtema 2",
+              "La fabricación de miel"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Idea principal",
+          "enunciado": "¿Qué idea resume todo el texto?",
+          "pasos": [
+            "Busca lo que se repite en todos los párrafos: las abejas y las plantas.",
+            "Descarta detalles como los kilos de miel.",
+            "Idea principal: **las abejas colaboran con las plantas al llevar polen**."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Qué significa «polinizadoras» según el texto?",
+          "respuesta": "Que **llevan polen de una flor a otra**, y así ayudan a formar semillas."
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Biografía y relato histórico",
+      "subtituloIndice": "Una vida y un hecho en el tiempo",
+      "textoVoz": "La biografía cuenta la vida de alguien; el relato histórico, un hecho del pasado.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Contar el pasado en orden"
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Gabriela Mistral",
+          "parrafos": [
+            "Gabriela Mistral nació en Vicuña, en 1889. De joven trabajó como maestra en escuelas rurales y escribía poemas. Publicó libros que se leyeron en muchos países. En 1945 recibió el Premio Nobel de Literatura, el primero para una persona de Latinoamérica. Falleció en 1957."
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 3.1 · Línea de tiempo de una vida",
+            "pie": "Las fechas ordenan los hechos del pasado.",
+            "pasos": [
+              {
+                "etiqueta": "1889",
+                "expresion": "Nace",
+                "detalle": "en Vicuña"
+              },
+              {
+                "etiqueta": "Juventud",
+                "expresion": "Enseña",
+                "detalle": "en escuelas rurales"
+              },
+              {
+                "etiqueta": "1945",
+                "expresion": "Gana el Nobel",
+                "detalle": "de Literatura"
+              },
+              {
+                "etiqueta": "1957",
+                "expresion": "Fallece",
+                "detalle": "a los 67 años"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Una **biografía** se escribe en tercera persona («nació», «publicó») y sigue el orden de los años. Un **relato histórico** cuenta un hecho del pasado, con lugar, fecha y protagonistas."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Calcular tiempo",
+          "enunciado": "¿Cuántos años pasaron entre su nacimiento y el Nobel?",
+          "pasos": [
+            "Resta: 1945 − 1889.",
+            "1945 − 1889 = 56.",
+            "Pasaron **56 años**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Mezclar el orden de las fechas. En una biografía, **primero** ocurre lo más antiguo."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Estrategias",
+      "subtituloIndice": "Inferir, vocabulario y comparar",
+      "textoVoz": "Hay herramientas que sirven para cualquier texto no literario.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Tres estrategias para leer mejor"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Estrategia",
+            "Cómo se hace",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              "Inferir",
+              "Une una pista del texto con lo que sabes",
+              "Si hay 80 bolsas, la playa estaba muy sucia"
+            ],
+            [
+              "Vocabulario por contexto",
+              "Lee las palabras vecinas para deducir el significado",
+              "«Néctar, un líquido dulce»: es una sustancia dulce"
+            ],
+            [
+              "Comparar",
+              "Busca semejanzas y diferencias entre dos textos",
+              "La carta busca conversar, la noticia busca informar"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Vocabulario por contexto",
+          "enunciado": "¿Qué significa «colmena» en «una colmena puede producir varios kilos»?",
+          "pasos": [
+            "Pista: las abejas fabrican miel y viven juntas.",
+            "Deducción: es el lugar donde viven y trabajan las abejas.",
+            "Significado: **casa de las abejas**."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué el instructivo usa números y la noticia usa párrafos?",
+          "respuesta": "Porque el instructivo necesita **un orden estricto de pasos**; la noticia explica hechos con detalles seguidos."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Recuerda",
+          "parrafos": [
+            "Si no entiendes una palabra, lee **la oración completa** antes de buscarla en el diccionario."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Tablas y datos",
+      "subtituloIndice": "Leer información ordenada",
+      "textoVoz": "Una tabla muestra datos en filas y columnas para comparar rápido.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Leer una tabla"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Curso",
+            "Libros leídos en mayo",
+            "Libros leídos en junio"
+          ],
+          "filas": [
+            [
+              "3.º A",
+              "24",
+              "30"
+            ],
+            [
+              "3.º B",
+              "18",
+              "25"
+            ],
+            [
+              "3.º C",
+              "20",
+              "22"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Buscar y calcular",
+          "enunciado": "¿Cuántos libros leyó 3.º B en total?",
+          "pasos": [
+            "Ubica la fila de 3.º B.",
+            "Suma las dos columnas: 18 + 25.",
+            "Total: **43 libros**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Comparar",
+          "enunciado": "¿Qué curso aumentó más su lectura?",
+          "pasos": [
+            "3.º A: 30 − 24 = 6.",
+            "3.º B: 25 − 18 = 7. 3.º C: 22 − 20 = 2.",
+            "El que más aumentó fue **3.º B**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Leer la tabla sin mirar los títulos de las columnas. Primero **lee qué mide cada columna**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Práctica",
+      "subtituloIndice": "Ejercicios con textos nuevos",
+      "textoVoz": "Lee los textos y responde en tu cuaderno. Revisa tus respuestas en la página siguiente.",
+      "bloques": [
+        {
+          "tipo": "recuadro",
+          "titulo": "Noticia · Nuevo huerto en la escuela",
+          "parrafos": [
+            "Alumnos de 3.º básico inauguraron un huerto en el patio de su escuela, en Osorno. Durante el jueves plantaron 40 lechugas y 20 betarragas. Cada curso cuidará una parte del huerto. «Vamos a cosechar en dos meses», explicó el director."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Instructivo · Preparar jugo de naranja",
+          "parrafos": [
+            "Materiales: 3 naranjas, un vaso y un exprimidor. 1. Lava las naranjas. 2. Córtalas por la mitad. 3. Exprímelas sobre el vaso. 4. Sirve y toma de inmediato."
+          ]
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "¿Dónde y cuándo inauguraron el huerto?",
+            "¿Cuántas plantas sembraron en total?",
+            "¿Qué inferencia puedes hacer de «vamos a cosechar en dos meses»?",
+            "Escribe un titular distinto para la noticia.",
+            "¿Para qué sirve el segundo texto?",
+            "Escribe los materiales del jugo y ordena los pasos: A. Exprime. B. Lava. C. Corta."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Pista",
+          "parrafos": [
+            "Para la pregunta 2 suma las lechugas y las betarragas."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 10,
+      "tituloCorto": "Respuestas",
+      "subtituloIndice": "Comprueba y sintetiza",
+      "textoVoz": "Compara tus respuestas. Si difieren, revisa en qué parte del texto buscaste.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "En el **patio de su escuela, en Osorno**, el **jueves**.",
+            "40 + 20 = **60 plantas**.",
+            "Que las plantas **tardarán dos meses en crecer** y el huerto se cuidará durante ese tiempo.",
+            "Variable. Ejemplo: «Estudiantes de Osorno plantan un huerto».",
+            "Sirve para **enseñar a preparar** jugo de naranja con pasos ordenados.",
+            "Materiales: **3 naranjas, un vaso y un exprimidor**. Orden: **B, C, A**."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Recuerda",
+            "Cómo se reconoce"
+          ],
+          "filas": [
+            [
+              "Carta",
+              "Fecha, saludo, mensaje, cierre y nombre"
+            ],
+            [
+              "Noticia",
+              "Titular y respuestas a qué, quién, cuándo, dónde"
+            ],
+            [
+              "Instructivo",
+              "Materiales y pasos en orden"
+            ],
+            [
+              "Informativo",
+              "Idea principal y subtemas"
+            ],
+            [
+              "Biografía",
+              "Vida contada en tercera persona y con fechas"
+            ]
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia para el OA 6. Referencias de alcance: Mineduc, texto del estudiante Lenguaje y Comunicación 3.º Básico; Santillana, Casa del Saber Lenguaje y Comunicación 3.º."
+        }
+      ]
+    }
+  ]
+}
