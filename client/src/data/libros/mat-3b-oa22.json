@@ -1,0 +1,481 @@
+{
+  "id": "mat-3b-oa22",
+  "oaId": "mat-3b-oa22",
+  "curso": "3.º Básico",
+  "asignatura": "Matemática",
+  "capituloEtiqueta": "Capítulo 12 · Peso",
+  "fuenteMineduc": "Currículum Mineduc, Matemática 3.º Básico, OA 22. Referencias: Texto del estudiante y Casa del Saber Santillana.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Peso en gramos y kilogramos",
+      "subtituloIndice": "De qué trata y qué palabras necesitas",
+      "textoVoz": "El peso dice qué tan pesado es algo, y se mide con balanzas usando gramos y kilogramos.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "12",
+          "etiquetaUnidad": "Peso · OA 22",
+          "titulo": "Medir el peso en gramos y kilogramos"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "En la feria se compran frutas por kilo, y en la farmacia los remedios se miden en gramos. Saber cuánto pesa algo ayuda a comprar, cocinar y comparar."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Comparar objetos por lo pesado o liviano.",
+            "Contar de 100 en 100.",
+            "Reconocer mitades y cuartos."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Medir y comparar el peso con unidades no estandarizadas.",
+            "Usar gramos y kilogramos y pasar de uno a otro.",
+            "Resolver problemas con peso."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El **peso** de un objeto indica cuánto tira hacia abajo la gravedad sobre él. Se mide con **balanzas**. Las unidades más usadas son el **gramo (g)** para objetos livianos y el **kilogramo (kg)** para objetos más pesados. **1 kg equivale a 1 000 g**."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 12.1 · Dos unidades",
+            "pie": "Un kilogramo equivale a mil gramos.",
+            "nodos": [
+              {
+                "titulo": "Gramo (g)",
+                "detalle": "Para lo liviano: un clip, una moneda, una pluma."
+              },
+              {
+                "titulo": "Kilogramo (kg)",
+                "detalle": "Para lo pesado: una bolsa de arroz, un saco de papas."
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Palabras de esta guía",
+          "parrafos": [
+            "**Balanza:** instrumento que mide el peso. **Estimar:** calcular aproximadamente. **Unidad estandarizada:** la que usan todos, como g y kg. **Unidad no estandarizada:** una cualquiera, como un cubo o una moneda."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Comparar el peso",
+      "subtituloIndice": "Más pesado, más liviano o igual",
+      "textoVoz": "Una balanza de platillos permite comparar dos objetos sin necesidad de números.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Con balanza de platillos"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En una balanza de dos platillos, el platillo que baja contiene lo más pesado, y el que sube lo más liviano. Si quedan al mismo nivel, los objetos pesan lo mismo."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Comparar dos objetos",
+          "enunciado": "En una balanza, el platillo del cuaderno baja y el del lápiz sube. ¿Qué pesa más?",
+          "pasos": [
+            "El platillo que baja tiene más peso.",
+            "Pesa más el **cuaderno**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Igual peso",
+          "enunciado": "¿Pesan lo mismo 1 kg de plumas y 1 kg de piedras?",
+          "pasos": [
+            "Los dos pesan 1 kg.",
+            "En una balanza quedarían al mismo nivel.",
+            "Pesan **lo mismo**; las plumas solo ocupan más espacio."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Cuidado",
+          "parrafos": [
+            "Un objeto más grande no siempre pesa más. Una bolsa de globos es enorme y pesa muy poco."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Unidades no estandarizadas",
+      "subtituloIndice": "Medir con cubos y monedas",
+      "textoVoz": "Antes de usar gramos, se puede medir el peso con objetos iguales y contar cuántos hacen falta.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Contar cuántos hacen falta"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Si una manzana equilibra a 8 cubos iguales, se dice que pesa «8 cubos». Pero el resultado depende del cubo que se elija. Por eso se inventaron unidades que todos usan: el gramo y el kilogramo."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Con cubos",
+          "enunciado": "Una pera equilibra 12 cubos y una naranja 9 cubos. ¿Cuál pesa más y cuánto más?",
+          "pasos": [
+            "12 > 9, pesa más la pera.",
+            "12 − 9 = 3.",
+            "La pera pesa **3 cubos más**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Distintas unidades",
+          "enunciado": "Un estuche pesa 20 cubos pequeños o 10 cubos grandes. ¿Cuál cubo pesa más?",
+          "pasos": [
+            "Con menos cubos se equilibra lo mismo.",
+            "Los cubos grandes pesan **más**."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué se necesita el gramo?",
+          "respuesta": "Porque con cubos o monedas distintas, cada persona obtiene un número diferente; con una unidad estándar todos coinciden."
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Gramos y kilogramos",
+      "subtituloIndice": "Cuánto es cada unidad",
+      "textoVoz": "Mil gramos forman un kilogramo, y esa relación sirve para pasar de una unidad a otra.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "La relación 1 kg = 1 000 g"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Cantidad",
+            "Equivale a"
+          ],
+          "filas": [
+            [
+              "1 kg",
+              "1 000 g"
+            ],
+            [
+              "½ kg (medio kilo)",
+              "500 g"
+            ],
+            [
+              "¼ kg (cuarto de kilo)",
+              "250 g"
+            ],
+            [
+              "2 kg",
+              "2 000 g"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Para tener una idea, un clip pesa alrededor de 1 g, una manzana mediana unos 150 g, y un litro de agua cerca de 1 kg. Las balanzas de cocina miden en gramos; las de la feria, en kilogramos."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · De kilogramos a gramos",
+          "enunciado": "¿Cuántos gramos son 3 kg?",
+          "pasos": [
+            "Cada kilogramo son 1 000 g.",
+            "3 · 1 000 = **3 000 g**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · De gramos a kilogramos",
+          "enunciado": "¿Cuántos kilogramos son 4 000 g?",
+          "pasos": [
+            "1 000 g hacen 1 kg.",
+            "4 000 : 1 000 = **4 kg**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 7 · Kilos y gramos juntos",
+          "enunciado": "¿Cuántos gramos son 2 kg y 300 g?",
+          "pasos": [
+            "2 kg son 2 000 g.",
+            "2 000 + 300 = **2 300 g**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Leer una balanza",
+      "subtituloIndice": "Escalas y marcas",
+      "textoVoz": "En una balanza con escala hay que leer entre qué marcas queda la aguja.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Leer la escala"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "recta_numerica",
+            "rotulo": "Figura 12.2 · Escala de 0 a 1 000 g",
+            "pie": "Cada marca vale 100 g.",
+            "min": 0,
+            "max": 1000,
+            "paso": 100,
+            "puntos": [
+              {
+                "valor": 250,
+                "etiqueta": "250 g"
+              },
+              {
+                "valor": 500,
+                "etiqueta": "500 g",
+                "color": "naranja"
+              },
+              {
+                "valor": 750,
+                "etiqueta": "750 g"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La escala muestra que 500 g está en la mitad entre 0 y 1 000 g, es decir, en medio kilo. A 250 g le corresponde un cuarto de kilo, y a 750 g, tres cuartos."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 8 · Entre dos marcas",
+          "enunciado": "Una aguja marca justo entre 300 g y 400 g. ¿Cuánto indica?",
+          "pasos": [
+            "Entre las dos marcas está la mitad: 350.",
+            "Indica **350 g**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 9 · Con fracciones",
+          "enunciado": "¿Cuántos gramos son ¾ de kilo?",
+          "pasos": [
+            "¼ de kilo son 250 g.",
+            "3 · 250 = 750.",
+            "Son **750 g**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Sumar y restar pesos",
+      "subtituloIndice": "Operar con la misma unidad",
+      "textoVoz": "Para sumar o restar pesos, se pasan a una unidad común antes de operar.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Operar con pesos"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 10 · Sumar",
+          "enunciado": "Una bolsa de pan pesa 450 g y una de queso 380 g. ¿Cuánto pesan juntas?",
+          "pasos": [
+            "450 + 380 = 830.",
+            "Pesan **830 g**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 11 · Restar",
+          "enunciado": "De un paquete de 1 kg se usaron 650 g. ¿Cuánto queda?",
+          "pasos": [
+            "1 kg son 1 000 g.",
+            "1 000 − 650 = 350.",
+            "Quedan **350 g**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 12 · Unidades mezcladas",
+          "enunciado": "Se compran 2 kg de papas y 750 g de queso. ¿Cuántos gramos pesa todo?",
+          "pasos": [
+            "2 kg son 2 000 g.",
+            "2 000 + 750 = **2 750 g**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Estimar el peso",
+      "subtituloIndice": "Cuánto pesa más o menos",
+      "textoVoz": "Estimar es dar una idea cercana del peso sin medirlo exactamente.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Comparar con objetos conocidos"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Objeto",
+            "Peso aproximado"
+          ],
+          "filas": [
+            [
+              "Clip",
+              "1 g"
+            ],
+            [
+              "Manzana mediana",
+              "150 g"
+            ],
+            [
+              "Pan marraqueta",
+              "100 g"
+            ],
+            [
+              "Bolsa de azúcar",
+              "1 kg"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 13 · Estimar con una referencia",
+          "enunciado": "Si una manzana pesa 150 g, ¿cuánto pesan más o menos 4 iguales?",
+          "pasos": [
+            "4 · 150 = 600.",
+            "Pesan alrededor de **600 g**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 14 · ¿Cuántas bolsas?",
+          "enunciado": "¿Cuántas bolsas de 250 g se necesitan para llegar a 1 kg?",
+          "pasos": [
+            "1 000 : 250 = 4.",
+            "Se necesitan **4 bolsas**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Cuidado",
+          "parrafos": [
+            "Las estimaciones son aproximadas. Si necesitas precisión, usa una balanza."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Problemas con peso",
+      "subtituloIndice": "Aplicar gramos y kilogramos",
+      "textoVoz": "Muchos problemas de cocina, compras y viajes usan el peso.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Situaciones"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 15 · Receta",
+          "enunciado": "Una receta usa 3 paquetes de 250 g de harina. ¿Cuánto pesa la harina en total?",
+          "pasos": [
+            "3 · 250 = 750.",
+            "Pesa **750 g**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 16 · Mochilas",
+          "enunciado": "La mochila de Ema pesa 4 kg y la de Pablo 3 kg 500 g. ¿Cuál pesa más y cuánto más?",
+          "pasos": [
+            "4 kg son 4 000 g y 3 kg 500 g son 3 500 g.",
+            "4 000 − 3 500 = 500.",
+            "La de Ema pesa **500 g más**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 17 · Repartir",
+          "enunciado": "Se reparten 2 kg de arroz en bolsas de 500 g. ¿Cuántas bolsas se arman?",
+          "pasos": [
+            "2 kg son 2 000 g.",
+            "2 000 : 500 = 4.",
+            "Se arman **4 bolsas**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Cierre de la guía",
+      "subtituloIndice": "Qué debes llevarte",
+      "textoVoz": "Resumen de las ideas principales sobre el peso y sus unidades.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Resumen"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Idea",
+            "Cómo se aplica"
+          ],
+          "filas": [
+            [
+              "Comparar",
+              "El platillo que baja pesa más."
+            ],
+            [
+              "Unidades",
+              "g y kg; 1 kg = 1 000 g."
+            ],
+            [
+              "Medio y cuarto",
+              "½ kg = 500 g; ¼ kg = 250 g."
+            ],
+            [
+              "Operar",
+              "Misma unidad antes de sumar o restar."
+            ]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Errores frecuentes",
+          "parrafos": [
+            "Creer que lo grande pesa más. Sumar kg con g sin convertir. Olvidar que 1 kg son 1 000 g."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Antes de seguir",
+          "parrafos": [
+            "Si puedes pasar de kilogramos a gramos y resolver un problema de peso, estás listo para los gráficos."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Currículum Mineduc, Matemática 3.º Básico, OA 22. Referencias: Texto del estudiante y Casa del Saber Santillana."
+        }
+      ]
+    }
+  ]
+}

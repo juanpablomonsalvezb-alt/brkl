@@ -1,0 +1,602 @@
+{
+  "id": "mat-3b-oa11",
+  "oaId": "mat-3b-oa11",
+  "curso": "3.º Básico",
+  "asignatura": "Matemática",
+  "capituloEtiqueta": "Capítulo 8 · Fracciones",
+  "fuenteMineduc": "Currículum Mineduc, Matemática 3.º Básico, OA 11. Referencias: Texto del estudiante y Casa del Saber Santillana.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Fracciones",
+      "subtituloIndice": "De qué trata y qué palabras necesitas",
+      "textoVoz": "Una fracción expresa una o más partes iguales de un todo o de un grupo.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "8",
+          "etiquetaUnidad": "Fracciones · OA 11",
+          "titulo": "Fracciones de uso común"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Media pizza, un cuarto de litro o tres de cuatro partes de un terreno: las fracciones describen partes iguales de algo."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Repartir en partes iguales.",
+            "Reconocer mitades y cuartos.",
+            "Sumar y restar números pequeños."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Leer y escribir fracciones de uso común.",
+            "Mostrar fracciones de un todo y de un grupo.",
+            "Comparar y ordenar fracciones de igual denominador, y también sumarlas y restarlas."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Una **fracción** se escribe con dos números separados por una línea. El de abajo, el **denominador**, dice cuántas partes de igual tamaño forman el todo. El de arriba, el **numerador**, dice cuántas de esas partes se toman. Así, [[3/4]] significa 3 partes de un todo dividido en 4 partes iguales."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 8.1 · Partes de una fracción",
+            "pie": "Se lee de arriba hacia abajo.",
+            "nodos": [
+              {
+                "titulo": "Numerador",
+                "detalle": "Partes que se toman."
+              },
+              {
+                "titulo": "Denominador",
+                "detalle": "Cantidad de partes de igual tamaño que tiene el todo."
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Palabras de esta guía",
+          "parrafos": [
+            "**Todo o entero:** lo que se divide. **Partes iguales:** trozos del mismo tamaño. **Igual denominador:** fracciones con el todo dividido en el mismo número de partes."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Qué es una fracción",
+      "subtituloIndice": "Partes iguales de un todo",
+      "textoVoz": "Para que sea una fracción, las partes deben tener el mismo tamaño.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Dividir en partes iguales"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Si una cinta se corta en 2 partes iguales, cada parte es **un medio**, [[1/2]]. Si se corta en 3, cada parte es **un tercio**, [[1/3]]. Si se corta en 4, es **un cuarto**, [[1/4]]. Cuanto más partes tiene el todo, más pequeña es cada parte."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Partes del todo",
+            "Cada parte se llama",
+            "Se escribe"
+          ],
+          "filas": [
+            [
+              "2",
+              "un medio",
+              "[[1/2]]"
+            ],
+            [
+              "3",
+              "un tercio",
+              "[[1/3]]"
+            ],
+            [
+              "4",
+              "un cuarto",
+              "[[1/4]]"
+            ],
+            [
+              "5",
+              "un quinto",
+              "[[1/5]]"
+            ],
+            [
+              "6",
+              "un sexto",
+              "[[1/6]]"
+            ],
+            [
+              "8",
+              "un octavo",
+              "[[1/8]]"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Contar partes",
+          "enunciado": "Un chocolate se divide en 6 partes iguales y se come una. ¿Qué fracción se comió?",
+          "pasos": [
+            "El todo tiene 6 partes iguales: denominador 6.",
+            "Se toma 1 parte: numerador 1.",
+            "Se comió **[[1/6]]** del chocolate."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Cuidado",
+          "parrafos": [
+            "Si las partes no son del mismo tamaño, cada una no es [[1/4]], aunque haya cuatro. Revisa siempre que sean iguales."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Leer y escribir",
+      "subtituloIndice": "Numerador y denominador",
+      "textoVoz": "Se lee primero el numerador y después el nombre del denominador.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cómo se leen"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "[[3/4]] se lee «tres cuartos». [[2/3]] se lee «dos tercios». Si el numerador es mayor que 1, el nombre de la parte va en plural."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Fracción",
+            "Se lee",
+            "Denominador"
+          ],
+          "filas": [
+            [
+              "[[2/3]]",
+              "dos tercios",
+              "3"
+            ],
+            [
+              "[[3/4]]",
+              "tres cuartos",
+              "4"
+            ],
+            [
+              "[[4/5]]",
+              "cuatro quintos",
+              "5"
+            ],
+            [
+              "[[5/8]]",
+              "cinco octavos",
+              "8"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Escribir una fracción",
+          "enunciado": "¿Cómo se escribe «cinco sextos»?",
+          "pasos": [
+            "Sextos indica 6 partes: denominador 6.",
+            "Cinco indica el numerador.",
+            "Se escribe **[[5/6]]**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Identificar términos",
+          "enunciado": "En [[7/10]], ¿qué significa cada número?",
+          "pasos": [
+            "El 10 dice que el todo tiene 10 partes iguales.",
+            "El 7 dice que se toman 7 de ellas.",
+            "Se lee «siete décimos»."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Representar un todo",
+      "subtituloIndice": "Barras y figuras",
+      "textoVoz": "Una fracción se puede dibujar pintando partes de una figura dividida en partes iguales.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Pintar partes"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "barras_comparacion",
+            "rotulo": "Figura 8.2 · Dos fracciones del mismo todo",
+            "pie": "Cada barra tiene 8 partes iguales.",
+            "totalPartes": 8,
+            "barras": [
+              {
+                "etiqueta": "3/8 pintado",
+                "pintadas": 3,
+                "color": "primario"
+              },
+              {
+                "etiqueta": "5/8 pintado",
+                "pintadas": 5,
+                "color": "naranja"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La barra de arriba muestra [[3/8]]: tres de ocho partes. La de abajo muestra [[5/8]]. Las dos juntas pintan 8 de 8 partes, es decir, el todo completo."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Fracción pintada",
+          "enunciado": "En una figura de 5 partes iguales hay 2 partes pintadas. ¿Qué fracción está pintada y cuál sin pintar?",
+          "pasos": [
+            "Pintadas: 2 de 5, es [[2/5]].",
+            "Sin pintar: 3 de 5, es [[3/5]].",
+            "Las dos fracciones suman el todo: 2 + 3 = 5."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Fracción en la recta",
+          "enunciado": "¿Qué fracción marca la cuarta marca en una recta dividida en 6 partes iguales, desde 0 hasta 1?",
+          "pasos": [
+            "La recta tiene sextos.",
+            "Se avanzaron 4 sextos.",
+            "Marca **[[4/6]]**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Fracción de un grupo",
+      "subtituloIndice": "Partes de una colección",
+      "textoVoz": "Una fracción también describe una parte de un conjunto de objetos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Calcular la fracción de un grupo"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Para hallar una fracción de un grupo, se reparte el grupo en tantas partes como diga el denominador, y se toman las que diga el numerador."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 8.3 · 3/4 de 12",
+            "pie": "Primero una parte, luego las que se piden.",
+            "pasos": [
+              {
+                "etiqueta": "Repartir",
+                "expresion": "12 : 4 = 3",
+                "detalle": "cada cuarto tiene 3"
+              },
+              {
+                "etiqueta": "Tomar",
+                "expresion": "3 · 3 = 9",
+                "detalle": "se toman tres cuartos"
+              },
+              {
+                "etiqueta": "Respuesta",
+                "expresion": "9",
+                "detalle": "tres cuartos de 12 son 9"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Un tercio",
+          "enunciado": "¿Cuánto es [[1/3]] de 15 manzanas?",
+          "pasos": [
+            "15 : 3 = 5.",
+            "[[1/3]] de 15 es **5 manzanas**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 7 · Dos tercios",
+          "enunciado": "¿Cuánto es [[2/3]] de 15 manzanas?",
+          "pasos": [
+            "Cada tercio tiene 5.",
+            "2 · 5 = 10.",
+            "[[2/3]] de 15 es **10 manzanas**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 8 · La mitad",
+          "enunciado": "¿Cuánto es [[1/2]] de 18 estudiantes?",
+          "pasos": [
+            "18 : 2 = 9.",
+            "La mitad son **9 estudiantes**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Comparar",
+      "subtituloIndice": "Igual denominador",
+      "textoVoz": "Con el mismo denominador, gana la fracción que toma más partes.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Misma parte, distinta cantidad"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Si dos fracciones tienen el mismo denominador, las partes tienen igual tamaño y basta comparar los numeradores. [[5/8]] es mayor que [[3/8]] porque 5 partes son más que 3 partes del mismo tamaño."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Comparación",
+            "Resultado"
+          ],
+          "filas": [
+            [
+              "[[3/8]] y [[5/8]]",
+              "[[3/8]] < [[5/8]]"
+            ],
+            [
+              "[[4/5]] y [[2/5]]",
+              "[[4/5]] > [[2/5]]"
+            ],
+            [
+              "[[3/6]] y [[3/6]]",
+              "[[3/6]] = [[3/6]]"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 9 · Elegir el signo",
+          "enunciado": "Completa con <, > o =: [[2/5]] ___ [[4/5]].",
+          "pasos": [
+            "Las dos tienen quintos.",
+            "Se comparan los numeradores: 2 < 4.",
+            "[[2/5]] < [[4/5]]."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Cuidado",
+          "parrafos": [
+            "Esta regla vale solo con igual denominador. No se puede comparar [[1/4]] con [[1/3]] mirando solo numeradores; ese caso se estudia más adelante."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Ordenar",
+      "subtituloIndice": "De menor a mayor",
+      "textoVoz": "Se ordenan fracciones con igual denominador ordenando sus numeradores.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Fila de fracciones"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 10 · De menor a mayor",
+          "enunciado": "Ordena [[5/6]], [[1/6]] y [[3/6]] de menor a mayor.",
+          "pasos": [
+            "Todas tienen sextos.",
+            "Los numeradores son 5, 1 y 3. En orden: 1, 3, 5.",
+            "El orden es **[[1/6]], [[3/6]], [[5/6]]**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 11 · De mayor a menor",
+          "enunciado": "Ordena [[2/8]], [[7/8]] y [[4/8]] de mayor a menor.",
+          "pasos": [
+            "Los numeradores son 2, 7 y 4. De mayor a menor: 7, 4, 2.",
+            "El orden es **[[7/8]], [[4/8]], [[2/8]]**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 12 · Cuál es la mayor",
+          "enunciado": "¿Quién comió más, Ana con [[2/6]] de un pastel o Beto con [[5/6]] del mismo pastel?",
+          "pasos": [
+            "Mismo todo y mismo denominador.",
+            "5 > 2.",
+            "Comió más **Beto**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Sumar y restar",
+      "subtituloIndice": "Con igual denominador",
+      "textoVoz": "Para sumar o restar fracciones del mismo tipo se operan los numeradores y el denominador se mantiene.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Operar solo el numerador"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Si juntas [[2/8]] y [[3/8]], juntas 2 octavos y 3 octavos, que son 5 octavos. El tamaño de la parte no cambia, por eso el denominador queda igual. Lo mismo ocurre al restar."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Operación",
+            "Cálculo",
+            "Resultado"
+          ],
+          "filas": [
+            [
+              "[[2/8]] + [[3/8]]",
+              "2 + 3 = 5",
+              "[[5/8]]"
+            ],
+            [
+              "[[1/5]] + [[3/5]]",
+              "1 + 3 = 4",
+              "[[4/5]]"
+            ],
+            [
+              "[[7/8]] − [[2/8]]",
+              "7 − 2 = 5",
+              "[[5/8]]"
+            ],
+            [
+              "[[5/6]] − [[1/6]]",
+              "5 − 1 = 4",
+              "[[4/6]]"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 13 · Sumar",
+          "enunciado": "Marta comió [[2/8]] de una pizza y Luis [[3/8]]. ¿Cuánto comieron entre los dos?",
+          "pasos": [
+            "Mismo todo y mismo denominador.",
+            "2 + 3 = 5.",
+            "Comieron **[[5/8]]** de la pizza."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 14 · Restar",
+          "enunciado": "Quedaba [[7/8]] de jugo y se bebió [[2/8]]. ¿Cuánto queda?",
+          "pasos": [
+            "7 − 2 = 5.",
+            "Quedan **[[5/8]]**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 15 · Completar el todo",
+          "enunciado": "¿Cuánto es [[3/4]] + [[1/4]]?",
+          "pasos": [
+            "3 + 1 = 4.",
+            "[[4/4]] es el todo completo.",
+            "Resulta **1 entero**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Fracciones en situaciones",
+      "subtituloIndice": "Usar fracciones en la vida diaria",
+      "textoVoz": "Las fracciones aparecen al repartir, medir y comparar.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Problemas"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 16 · Resto del todo",
+          "enunciado": "Una torta se divide en 8 partes iguales y se comen 3. ¿Qué fracción queda?",
+          "pasos": [
+            "Quedan 8 − 3 = 5 partes.",
+            "Queda **[[5/8]]** de la torta."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 17 · Grupo",
+          "enunciado": "De 20 estudiantes, [[3/4]] van de excursión. ¿Cuántos van?",
+          "pasos": [
+            "20 : 4 = 5.",
+            "3 · 5 = 15.",
+            "Van **15 estudiantes**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 18 · Comparar partes",
+          "enunciado": "Una cinta se cortó en 6 partes iguales. Ana usó 4 partes y Luis 1. ¿Quién usó más y cuánto en total?",
+          "pasos": [
+            "Ana usó [[4/6]] y Luis [[1/6]]: Ana usó más.",
+            "Entre los dos: 4 + 1 = 5, es decir, [[5/6]] de la cinta."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 10,
+      "tituloCorto": "Cierre de la guía",
+      "subtituloIndice": "Qué debes llevarte",
+      "textoVoz": "Resumen de fracciones de uso común.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Resumen"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Idea",
+            "Cómo se aplica"
+          ],
+          "filas": [
+            [
+              "Fracción",
+              "Partes iguales: numerador arriba, denominador abajo."
+            ],
+            [
+              "De un grupo",
+              "Se divide por el denominador y se multiplica por el numerador."
+            ],
+            [
+              "Comparar y ordenar",
+              "Con igual denominador, se comparan los numeradores."
+            ],
+            [
+              "Sumar y restar",
+              "Se operan los numeradores y el denominador queda."
+            ]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Errores frecuentes",
+          "parrafos": [
+            "Sumar también los denominadores. Dibujar partes de distinto tamaño. Pensar que a mayor denominador la parte es mayor."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Antes de seguir",
+          "parrafos": [
+            "Si puedes pintar una fracción, calcularla de un grupo y sumar o restar con igual denominador, estás listo para los patrones."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Currículum Mineduc, Matemática 3.º Básico, OA 11. Referencias: Texto del estudiante y Casa del Saber Santillana."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,526 @@
+{
+  "id": "mat-3b-oa3",
+  "oaId": "mat-3b-oa3",
+  "curso": "3.º Básico",
+  "asignatura": "Matemática",
+  "capituloEtiqueta": "Capítulo 2 · Comparar y ordenar números",
+  "fuenteMineduc": "Currículum Mineduc, Matemática 3.º Básico, OA 3. Referencias: Texto del estudiante y Casa del Saber Santillana.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Comparar y ordenar",
+      "subtituloIndice": "De qué trata y qué palabras necesitas",
+      "textoVoz": "Comparar números es decidir cuál es mayor, cuál es menor o si son iguales; ordenar es ponerlos en fila según su valor.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "2",
+          "etiquetaUnidad": "Comparar y ordenar · OA 3",
+          "titulo": "Comparar y ordenar números hasta 1 000"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Para saber quién tiene más figuritas, quién camina menos o cuál precio es más bajo, hay que comparar números."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Leer y escribir números hasta 1 000.",
+            "Reconocer el valor de las centenas, decenas y unidades.",
+            "Ubicar números en la recta."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Decidir cuál de dos números es mayor o menor.",
+            "Usar los signos <, > e =.",
+            "Ordenar varios números en una fila creciente o decreciente."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Dos números se comparan mirando sus cifras **de izquierda a derecha**, porque el lugar de la izquierda vale más. Primero se comparan las centenas; si empatan, las decenas; y si vuelven a empatar, las unidades."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 2.1 · Orden para comparar",
+            "pie": "Se detiene en la primera diferencia.",
+            "nodos": [
+              {
+                "titulo": "1.º Centenas",
+                "detalle": "Si son distintas, ya sabes cuál es mayor."
+              },
+              {
+                "titulo": "2.º Decenas",
+                "detalle": "Solo si las centenas son iguales."
+              },
+              {
+                "titulo": "3.º Unidades",
+                "detalle": "Solo si centenas y decenas son iguales."
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Palabras de esta guía",
+          "parrafos": [
+            "**Mayor que (>):** tiene más valor. **Menor que (<):** tiene menos valor. **Igual (=):** tiene el mismo valor. **Ordenar:** poner los números en fila, desde el más chico hasta el más grande o al revés."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Comparar con la tabla",
+      "subtituloIndice": "Centenas, decenas y unidades lado a lado",
+      "textoVoz": "Poner dos números en una tabla de posiciones ayuda a ver en qué lugar se diferencian.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Comparar cifra por cifra"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Se escriben los números uno bajo el otro, alineando centenas con centenas, decenas con decenas y unidades con unidades. La primera columna, desde la izquierda, donde las cifras son distintas, decide cuál es mayor."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Número",
+            "Centenas",
+            "Decenas",
+            "Unidades"
+          ],
+          "filas": [
+            [
+              "524",
+              "5",
+              "2",
+              "4"
+            ],
+            [
+              "458",
+              "4",
+              "5",
+              "8"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Centenas distintas",
+          "enunciado": "¿Cuál es mayor, 524 o 458?",
+          "pasos": [
+            "Centenas: 5 y 4. Como 5 es mayor que 4, ya se sabe.",
+            "No importa que 458 tenga decenas y unidades más grandes.",
+            "**524 es mayor que 458**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Con ceros",
+          "enunciado": "¿Cuál es menor, 307 o 370?",
+          "pasos": [
+            "Centenas iguales: 3 y 3.",
+            "Decenas: 0 y 7, y 0 es menor.",
+            "**307 es menor que 370**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Cuidado",
+          "parrafos": [
+            "El número con la cifra más grande no siempre es el mayor. En 524 y 458 gana el 5 de las centenas, aunque el 8 de 458 sea más grande que el 4 de 524."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Los signos < > =",
+      "subtituloIndice": "Cómo se escriben las comparaciones",
+      "textoVoz": "El signo de comparar abre su boca hacia el número mayor.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Escribir la comparación"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los signos **>** (mayor que) y **<** (menor que) se escriben entre dos números. La parte abierta del signo mira al número mayor y la punta señala al menor. Si los dos números valen lo mismo, se usa **=**."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Comparación",
+            "Se lee"
+          ],
+          "filas": [
+            [
+              "524 > 458",
+              "524 es mayor que 458"
+            ],
+            [
+              "307 < 370",
+              "307 es menor que 370"
+            ],
+            [
+              "815 = 815",
+              "815 es igual a 815"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Elegir el signo",
+          "enunciado": "Completa con <, > o =: 649 ___ 694.",
+          "pasos": [
+            "Centenas iguales: 6 y 6.",
+            "Decenas: 4 y 9, y 4 es menor que 9.",
+            "Entonces 649 es menor: **649 < 694**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Con sumas",
+          "enunciado": "Compara 300 + 40 + 5 con 345.",
+          "pasos": [
+            "300 + 40 + 5 = 345.",
+            "Los dos valen lo mismo.",
+            "**300 + 40 + 5 = 345**."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Si 250 < 520, ¿es cierto también que 520 > 250?",
+          "respuesta": "Sí. Es la misma comparación escrita desde el otro lado: el signo cambia de dirección, pero la boca sigue mirando al número mayor."
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Cuando hay empates",
+      "subtituloIndice": "Mismas centenas o mismas decenas",
+      "textoVoz": "Si las primeras cifras son iguales, se pasa al lugar siguiente hasta encontrar la diferencia.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Seguir hasta la diferencia"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 2.2 · Comparar 372 y 379",
+            "pie": "Se avanza hasta que las cifras cambian.",
+            "pasos": [
+              {
+                "etiqueta": "Centenas",
+                "expresion": "3 y 3",
+                "detalle": "empate"
+              },
+              {
+                "etiqueta": "Decenas",
+                "expresion": "7 y 7",
+                "detalle": "empate"
+              },
+              {
+                "etiqueta": "Unidades",
+                "expresion": "2 y 9",
+                "detalle": "2 es menor"
+              },
+              {
+                "etiqueta": "Resultado",
+                "expresion": "372 < 379",
+                "detalle": "gana el 379"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Empate en dos lugares",
+          "enunciado": "¿Cuál es mayor, 618 o 614?",
+          "pasos": [
+            "Centenas y decenas son iguales: 6 y 1.",
+            "Unidades: 8 y 4. Como 8 es mayor, decide.",
+            "**618 > 614**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Decenas distintas",
+          "enunciado": "Compara 650 y 605.",
+          "pasos": [
+            "Centenas iguales: 6 y 6.",
+            "Decenas: 5 y 0. Gana el 5.",
+            "**650 > 605**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 7 · Con 999 y 1 000",
+          "enunciado": "Compara 999 y 1 000.",
+          "pasos": [
+            "999 tiene tres cifras y 1 000 tiene cuatro.",
+            "Un número con más cifras es mayor.",
+            "**999 < 1 000**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Ordenar números",
+      "subtituloIndice": "Fila ascendente y fila descendente",
+      "textoVoz": "Para ordenar varios números, se busca el menor o el mayor y se repite con los que quedan.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Fila ascendente y descendente"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Ordenar **de menor a mayor** (orden ascendente) es empezar con el número más pequeño. Ordenar **de mayor a menor** (orden descendente) es empezar con el más grande. Primero se agrupan por centenas y dentro de cada grupo se ordena por decenas y unidades."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 8 · De menor a mayor",
+          "enunciado": "Ordena de menor a mayor: 436, 463, 346, 364.",
+          "pasos": [
+            "Con 3 centenas: 346 y 364. Entre ellos, 346 < 364.",
+            "Con 4 centenas: 436 y 463. Entre ellos, 436 < 463.",
+            "Orden: **346, 364, 436, 463**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 9 · De mayor a menor",
+          "enunciado": "Ordena de mayor a menor: 705, 750, 507, 570.",
+          "pasos": [
+            "Con 7 centenas: 750 > 705.",
+            "Con 5 centenas: 570 > 507.",
+            "Orden: **750, 705, 570, 507**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Cuidado",
+          "parrafos": [
+            "Al ordenar, comprueba que quedó algún número fuera. Si eran cuatro números, la lista final debe tener cuatro."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "En la recta numérica",
+      "subtituloIndice": "El que está más a la derecha es mayor",
+      "textoVoz": "En la recta, los números crecen hacia la derecha, así que se comparan por su posición.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Comparar con la recta"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "recta_numerica",
+            "rotulo": "Figura 2.3 · Entre 200 y 300",
+            "pie": "Cada marca vale 10.",
+            "min": 200,
+            "max": 300,
+            "paso": 10,
+            "puntos": [
+              {
+                "valor": 240,
+                "etiqueta": "240"
+              },
+              {
+                "valor": 270,
+                "etiqueta": "270",
+                "color": "naranja"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En esta recta cada marca vale 10. El 270 queda más a la derecha que el 240, así que es mayor. Para ubicar un número, se mira primero entre qué dos centenas está y luego cuántas decenas avanza."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 10 · Ubicar en la recta",
+          "enunciado": "¿Entre qué decenas exactas está 354?",
+          "pasos": [
+            "354 está entre 3 centenas y 4 centenas.",
+            "Tiene 5 decenas: queda después de 350.",
+            "La siguiente decena es 360.",
+            "Está entre **350 y 360**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 11 · Números entre otros",
+          "enunciado": "¿Qué números hay entre 598 y 603?",
+          "pasos": [
+            "Después de 598 viene 599.",
+            "Luego 600, 601 y 602.",
+            "Antes de 603 está 602.",
+            "Los números son **599, 600, 601 y 602**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Más grande y más pequeño",
+      "subtituloIndice": "Anterior, siguiente y números extremos",
+      "textoVoz": "Con tres cifras distintas se puede formar el mayor número y el menor número posibles.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Anterior y siguiente"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El **anterior** de un número es el que tiene una unidad menos y el **siguiente** el que tiene una unidad más. Por ejemplo, el anterior de 400 es 399 y el siguiente de 399 es 400."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 12 · El mayor con tres dígitos",
+          "enunciado": "Con las cifras 2, 8 y 5, ¿cuál es el mayor número que se puede formar?",
+          "pasos": [
+            "La cifra más grande, 8, va en las centenas.",
+            "Luego la que sigue, 5, en las decenas.",
+            "Queda el 2 en las unidades.",
+            "El mayor es **852**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 13 · El menor con tres dígitos",
+          "enunciado": "Con las cifras 2, 8 y 5, ¿cuál es el menor número que se puede formar?",
+          "pasos": [
+            "La cifra más pequeña, 2, va en las centenas.",
+            "Luego el 5 en las decenas.",
+            "Queda el 8 en las unidades.",
+            "El menor es **258**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 14 · Con un cero",
+          "enunciado": "Con las cifras 4, 0 y 6, ¿cuál es el menor número de tres cifras?",
+          "pasos": [
+            "El cero no puede ir en las centenas.",
+            "Se pone el 4 al inicio, que es la menor cifra posible ahí.",
+            "Luego 0 y 6.",
+            "El menor es **406**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Comparar en situaciones",
+      "subtituloIndice": "Decidir con números de la vida diaria",
+      "textoVoz": "Comparar sirve para elegir, ordenar y responder preguntas con datos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Problemas de comparación"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 15 · Tres colegios",
+          "enunciado": "Un colegio tiene 438 estudiantes, otro 483 y otro 384. ¿Cuál tiene más y cuál menos?",
+          "pasos": [
+            "Centenas: 4, 4 y 3. El de 384 es el menor.",
+            "Entre 438 y 483, las decenas son 3 y 8, y 8 es mayor.",
+            "Tiene más estudiantes el de **483** y menos el de **384**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 16 · Precios",
+          "enunciado": "Una polera cuesta $ 5 990 y otra $ 5 890. ¿Cuál es más barata?",
+          "pasos": [
+            "Miles iguales: 5 y 5.",
+            "Centenas: 9 y 8, y 8 es menor.",
+            "Es más barata la de **$ 5 890**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 17 · Un número que falta",
+          "enunciado": "¿Qué cifra puede ir en 4 _ 7 para que sea mayor que 457 y menor que 477?",
+          "pasos": [
+            "Debe tener 4 centenas y terminar en 7.",
+            "Si la decena es 5, queda 457: no es mayor.",
+            "Si la decena es 6, queda 467: está entre 457 y 477.",
+            "La cifra es **6**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Cierre de la guía",
+      "subtituloIndice": "Qué debes llevarte",
+      "textoVoz": "Resumen de cómo comparar y ordenar.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Resumen"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Idea",
+            "Cómo se aplica"
+          ],
+          "filas": [
+            [
+              "Comparar",
+              "De izquierda a derecha, hasta la primera cifra distinta."
+            ],
+            [
+              "Signos",
+              "> mayor que, < menor que, = igual."
+            ],
+            [
+              "Ordenar",
+              "Desde el menor hasta el mayor, o al revés, revisando todos los números."
+            ],
+            [
+              "Recta",
+              "Más a la derecha significa mayor."
+            ]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Errores frecuentes",
+          "parrafos": [
+            "Comparar desde las unidades. Pensar que la cifra más grande decide siempre. Perder un número al ordenar la lista."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Antes de seguir",
+          "parrafos": [
+            "Si puedes ordenar cuatro números de tres cifras y explicar qué lugar decidió cada comparación, estás listo para sumar y restar."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Currículum Mineduc, Matemática 3.º Básico, OA 3. Referencias: Texto del estudiante y Casa del Saber Santillana."
+        }
+      ]
+    }
+  ]
+}

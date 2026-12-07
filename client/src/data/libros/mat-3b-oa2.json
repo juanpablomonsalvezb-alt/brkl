@@ -1,0 +1,728 @@
+{
+  "id": "mat-3b-oa2",
+  "oaId": "mat-3b-oa2",
+  "curso": "3.º Básico",
+  "asignatura": "Matemática",
+  "capituloEtiqueta": "Capítulo 1 · Números hasta 1 000",
+  "fuenteMineduc": "Currículum Mineduc, Matemática 3.º Básico, OA 2. Referencias: Texto del estudiante y Casa del Saber Santillana.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Números hasta 1 000",
+      "subtituloIndice": "De qué trata y qué palabras necesitas",
+      "textoVoz": "Aquí vas a ver cómo se forman los números de tres cifras y cómo se nombran, se dibujan y se separan en partes.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "1",
+          "etiquetaUnidad": "Números hasta 1 000 · OA 2",
+          "titulo": "Leer números hasta 1 000 y representarlos"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Para contar una colección grande no hace falta ir de uno en uno: se agrupa de a diez y de a cien, y cada grupo tiene su lugar."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Contar y escribir números hasta 100.",
+            "Formar grupos de diez.",
+            "Reconocer unidades y decenas."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Nombrar y anotar números hasta mil, con cifras y con palabras.",
+            "Representarlos con bloques, dibujos y símbolos.",
+            "Descomponerlos y ubicarlos en la recta numérica."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Nuestro sistema de numeración es **posicional**: una cifra vale más o menos según el lugar en que está. En un número de tres cifras, el lugar de la derecha son las **unidades**, el del medio las **decenas** y el de la izquierda las **centenas**."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 1.1 · Los tres lugares",
+            "pie": "Cada lugar vale diez veces el de su derecha.",
+            "nodos": [
+              {
+                "titulo": "Unidades",
+                "detalle": "Se cuentan de uno en uno. Valen 1 cada una."
+              },
+              {
+                "titulo": "Decenas",
+                "detalle": "Grupos de 10 unidades. Valen 10 cada una."
+              },
+              {
+                "titulo": "Centenas",
+                "detalle": "Grupos de 10 decenas. Valen 100 cada una."
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Palabras de esta guía",
+          "parrafos": [
+            "**Unidad:** un elemento solo. **Decena:** grupo de 10 unidades. **Centena:** grupo de 10 decenas, es decir, 100 unidades. **Cifra:** cada símbolo de un número, del 0 al 9."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Agrupar de a diez",
+      "subtituloIndice": "Unidades, decenas y centenas",
+      "textoVoz": "Diez unidades forman una decena y diez decenas forman una centena.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cómo se forman los grupos"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Si juntas 10 cubitos, puedes cambiarlos por una barra de 10. Si juntas 10 barras, puedes cambiarlas por una placa de 100. A este cambio se le llama **canje**. Con tres tipos de bloques puedes armar cualquier número hasta 999."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Bloque",
+            "Qué es",
+            "Cuánto vale"
+          ],
+          "filas": [
+            [
+              "Cubito",
+              "1 unidad",
+              "1"
+            ],
+            [
+              "Barra",
+              "1 decena",
+              "10"
+            ],
+            [
+              "Placa",
+              "1 centena",
+              "100"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Hacer un canje",
+          "enunciado": "Hay 13 cubitos sueltos. ¿Cómo se representan con la menor cantidad de bloques?",
+          "pasos": [
+            "Se separan 10 cubitos y se cambian por 1 barra.",
+            "Quedan 3 cubitos sueltos.",
+            "El número se arma con **1 barra y 3 cubitos**, que es 13."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Canjear decenas",
+          "enunciado": "Hay 14 barras. ¿Cuántas placas y barras forman?",
+          "pasos": [
+            "Con 10 barras se arma 1 placa.",
+            "Sobran 14 − 10 = 4 barras.",
+            "Son **1 placa y 4 barras**, es decir, 140."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Cuidado",
+          "parrafos": [
+            "Una decena no es 1: es un grupo que vale 10. Por eso 4 barras valen 40 y no 4."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Representar un número",
+      "subtituloIndice": "Con bloques, con dibujos y con símbolos",
+      "textoVoz": "Un mismo número se puede mostrar con bloques, con un dibujo o con cifras en una tabla.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Tres formas de representar"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Representar un número es mostrarlo de una forma que se pueda ver. La forma **concreta** usa objetos que se tocan, la **pictórica** usa dibujos y la **simbólica** usa cifras. Una tabla de posiciones junta las tres: arriba el nombre del lugar, abajo cuántos grupos hay en él."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Centenas",
+            "Decenas",
+            "Unidades"
+          ],
+          "filas": [
+            [
+              "2 placas",
+              "4 barras",
+              "3 cubitos"
+            ],
+            [
+              "2",
+              "4",
+              "3"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · De los bloques al número",
+          "enunciado": "Un montón tiene 3 placas, 5 barras y 6 cubitos. ¿Qué número es?",
+          "pasos": [
+            "3 placas son 300.",
+            "5 barras son 50.",
+            "6 cubitos son 6.",
+            "Se juntan: 300 + 50 + 6 = **356**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Del número a los bloques",
+          "enunciado": "¿Cómo se arma el número 207 con bloques?",
+          "pasos": [
+            "La cifra de las centenas es 2: se usan 2 placas.",
+            "La cifra de las decenas es 0: no se usa ninguna barra.",
+            "La cifra de las unidades es 7: se usan 7 cubitos.",
+            "El número 207 se arma con **2 placas y 7 cubitos**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Cuidado",
+          "parrafos": [
+            "Cuando un lugar está vacío se escribe 0 para no cambiar el número: 207 no es lo mismo que 27."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Leer números con palabras",
+      "subtituloIndice": "Cómo se nombran las centenas, decenas y unidades",
+      "textoVoz": "Para leer un número se nombra primero la centena, luego la decena y al final la unidad.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Los nombres de las centenas"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Número",
+            "Se lee",
+            "Número",
+            "Se lee"
+          ],
+          "filas": [
+            [
+              "100",
+              "cien (ciento si sigue algo)",
+              "600",
+              "seiscientos"
+            ],
+            [
+              "200",
+              "doscientos",
+              "700",
+              "setecientos"
+            ],
+            [
+              "300",
+              "trescientos",
+              "800",
+              "ochocientos"
+            ],
+            [
+              "400",
+              "cuatrocientos",
+              "900",
+              "novecientos"
+            ],
+            [
+              "500",
+              "quinientos",
+              "1 000",
+              "mil"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Después de la centena se lee la decena y la unidad. Las decenas se llaman treinta, cuarenta, cincuenta, sesenta, setenta, ochenta y noventa. Del 10 al 29 los nombres son especiales: once, doce, trece, catorce, quince, dieciséis, diecisiete, dieciocho, diecinueve, veinte, veintiuno, veintidós y así hasta veintinueve."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Escribir con palabras",
+          "enunciado": "Escribe con palabras el número 478.",
+          "pasos": [
+            "Centena: 4, cuatrocientos.",
+            "Decena: 7, setenta.",
+            "Unidad: 8, ocho.",
+            "Se lee **cuatrocientos setenta y ocho**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Con números especiales",
+          "enunciado": "Escribe con palabras el número 612.",
+          "pasos": [
+            "Centena: seiscientos.",
+            "Los dos últimos dígitos forman 12, que se llama doce.",
+            "Se lee **seiscientos doce**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 7 · Con cien",
+          "enunciado": "¿Cómo se lee 100 y cómo se lee 104?",
+          "pasos": [
+            "Cuando el número es justo 100 se dice **cien**.",
+            "Si hay más cifras, se dice ciento: 104 es **ciento cuatro**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Cuidado",
+          "parrafos": [
+            "Se escribe quinientos, setecientos y novecientos. No se escribe cincocientos, sietecientos ni nuevecientos."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Escribir con cifras",
+      "subtituloIndice": "De las palabras al número",
+      "textoVoz": "Para escribir un número dicho con palabras se anota cada parte en su lugar.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Pasar de palabras a cifras"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 1.2 · Escribir «trescientos cuarenta y cinco»",
+            "pie": "Cada parte del nombre va a su lugar.",
+            "pasos": [
+              {
+                "etiqueta": "Centena",
+                "expresion": "300",
+                "detalle": "trescientos"
+              },
+              {
+                "etiqueta": "Decena",
+                "expresion": "40",
+                "detalle": "cuarenta"
+              },
+              {
+                "etiqueta": "Unidad",
+                "expresion": "5",
+                "detalle": "y cinco"
+              },
+              {
+                "etiqueta": "Número",
+                "expresion": "345",
+                "detalle": "se juntan las partes"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 8 · Con decena vacía",
+          "enunciado": "Escribe con cifras «ochocientos siete».",
+          "pasos": [
+            "Centena: ochocientos, es 8.",
+            "No se nombra ninguna decena: es 0.",
+            "Unidad: siete, es 7.",
+            "El número es **807**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 9 · Con unidad vacía",
+          "enunciado": "Escribe con cifras «quinientos veinte».",
+          "pasos": [
+            "Centena: quinientos, es 5.",
+            "Decena: veinte, es 2.",
+            "No se nombra ninguna unidad: es 0.",
+            "El número es **520**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 10 · Con nombre especial",
+          "enunciado": "Escribe con cifras «doscientos quince».",
+          "pasos": [
+            "Centena: doscientos, es 2.",
+            "Quince es 15: decena 1, unidad 5.",
+            "El número es **215**."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Una regla útil",
+          "parrafos": [
+            "Si el nombre no menciona un lugar (decena o unidad), ese lugar vale cero y se escribe 0."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Descomponer un número",
+      "subtituloIndice": "Cuánto vale cada cifra",
+      "textoVoz": "Un número se puede escribir como suma de lo que vale cada una de sus cifras.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "La descomposición"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "**Descomponer** es separar un número según el valor de cada cifra. Por ejemplo, en 538 el 5 está en las centenas y vale 500; el 3 está en las decenas y vale 30; el 8 está en las unidades y vale 8."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 1.3 · Descomponer 538",
+            "pie": "Se suma lo que vale cada cifra.",
+            "pasos": [
+              {
+                "etiqueta": "Centenas",
+                "expresion": "5 · 100 = 500",
+                "detalle": "la cifra 5"
+              },
+              {
+                "etiqueta": "Decenas",
+                "expresion": "3 · 10 = 30",
+                "detalle": "la cifra 3"
+              },
+              {
+                "etiqueta": "Unidades",
+                "expresion": "8 · 1 = 8",
+                "detalle": "la cifra 8"
+              },
+              {
+                "etiqueta": "Suma",
+                "expresion": "500 + 30 + 8",
+                "detalle": "vale 538"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 11 · Valor de una cifra",
+          "enunciado": "¿Cuánto vale el 7 en 972?",
+          "pasos": [
+            "El 7 está en las decenas.",
+            "Valen 7 grupos de 10.",
+            "7 · 10 = **70**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 12 · Con ceros",
+          "enunciado": "Descompón 406.",
+          "pasos": [
+            "Centenas: 4 · 100 = 400.",
+            "Decenas: 0, no aporta valor.",
+            "Unidades: 6.",
+            "406 = **400 + 6**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 13 · Misma cifra, distinto valor",
+          "enunciado": "En 333, ¿cuánto vale cada 3?",
+          "pasos": [
+            "El de la izquierda está en las centenas: 300.",
+            "El del medio está en las decenas: 30.",
+            "El de la derecha está en las unidades: 3.",
+            "Es el mismo dígito, pero vale **300, 30 y 3**."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Qué número es 600 + 20 + 4 y qué número es 600 + 4?",
+          "respuesta": "El primero es 624. El segundo es 604, porque no hay decenas y en su lugar va un 0."
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "En la recta numérica",
+      "subtituloIndice": "Ubicar números y contar saltando de a diez y de a cien",
+      "textoVoz": "En la recta numérica los números crecen hacia la derecha y se pueden contar de a diez o de a cien.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Contar saltando"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La **recta numérica** muestra los números ordenados. Para ubicar uno, primero se mira entre qué centenas está y luego cuántas decenas avanza. Si cuentas saltando de a cien, solo cambia la cifra de las centenas; si saltas de a diez, cambia la de las decenas."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "recta_numerica",
+            "rotulo": "Figura 1.4 · Saltos de cien en cien",
+            "pie": "Cada marca avanza 100 unidades desde el cero.",
+            "min": 0,
+            "max": 1000,
+            "paso": 100,
+            "puntos": [
+              {
+                "valor": 300,
+                "etiqueta": "300"
+              },
+              {
+                "valor": 700,
+                "etiqueta": "700",
+                "color": "naranja"
+              }
+            ],
+            "salto": {
+              "desde": 300,
+              "hasta": 700,
+              "etiqueta": "+400"
+            }
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 14 · Saltos de diez en diez",
+          "enunciado": "Sigue la secuencia: 340, 350, 360, ...",
+          "pasos": [
+            "Cada número tiene 10 más que el anterior.",
+            "Sigue 370, 380, 390.",
+            "Después de 390 viene **400**: 10 decenas forman 1 centena."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 15 · Contar hacia atrás",
+          "enunciado": "Retrocede de cien en cien: 900, 800, 700, ...",
+          "pasos": [
+            "Cada número tiene 100 menos.",
+            "La cifra de las centenas baja de a uno.",
+            "Siguen **600, 500 y 400**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Cuidado",
+          "parrafos": [
+            "Al pasar de 390 a 400 cambian dos cifras a la vez porque se completa una centena."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "El cero y el mil",
+      "subtituloIndice": "Lugares vacíos y el número 1 000",
+      "textoVoz": "El cero guarda el lugar vacío, y diez centenas forman el número mil.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Casos especiales"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El cero no vale nada por sí solo, pero sostiene el lugar. En 305 no hay decenas, y por eso se escribe 0 entre el 3 y el 5. Si se quitara, quedaría 35, que es un número muy distinto."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Número",
+            "Centenas",
+            "Decenas",
+            "Unidades"
+          ],
+          "filas": [
+            [
+              "305",
+              "3",
+              "0",
+              "5"
+            ],
+            [
+              "350",
+              "3",
+              "5",
+              "0"
+            ],
+            [
+              "35",
+              "0",
+              "3",
+              "5"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El número **mil** se escribe 1 000 y se forma con 10 centenas. Es el primer número de cuatro cifras. El que viene justo antes es 999, que tiene 9 centenas, 9 decenas y 9 unidades."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 16 · Formar mil",
+          "enunciado": "Hay 9 placas. ¿Cuántas placas más hacen falta para llegar a 1 000?",
+          "pasos": [
+            "1 000 son 10 placas de 100.",
+            "10 − 9 = 1.",
+            "Falta **1 placa**: 900 + 100 = 1 000."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 17 · Un número menos",
+          "enunciado": "¿Qué número está justo antes de 600?",
+          "pasos": [
+            "Antes de 600 hay que restar 1.",
+            "600 − 1 = **599**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 18 · Un número más",
+          "enunciado": "¿Qué número está justo después de 799?",
+          "pasos": [
+            "Se suma 1 a las unidades: 9 + 1 = 10.",
+            "Se forma una decena nueva, y las 10 decenas forman otra centena.",
+            "El siguiente es **800**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Usar los números",
+      "subtituloIndice": "Formar números y resolver situaciones",
+      "textoVoz": "Con tres dígitos se pueden formar varios números y cada uno tiene su valor.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Situaciones con números de tres cifras"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 19 · Formar números",
+          "enunciado": "Con las tarjetas 4, 0 y 7, ¿qué números de tres cifras se pueden formar? La tarjeta 0 no puede ir al inicio.",
+          "pasos": [
+            "Con 4 al inicio: 407 y 470.",
+            "Con 7 al inicio: 704 y 740.",
+            "El cero no puede ir primero, porque quedaría un número de dos cifras.",
+            "Los números son **407, 470, 704 y 740**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 20 · El mayor y el menor",
+          "enunciado": "Con los mismos dígitos 4, 0 y 7, ¿cuál es el número mayor y cuál el menor?",
+          "pasos": [
+            "El mayor lleva la cifra grande en el lugar más alto: 740.",
+            "El menor lleva la cifra más pequeña posible al inicio, que no es cero: 407.",
+            "El mayor es **740** y el menor es **407**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 21 · Cantidad de objetos",
+          "enunciado": "Una bodega tiene 2 cajas de 100 clavos, 3 bolsas de 10 clavos y 5 clavos sueltos. ¿Cuántos clavos hay?",
+          "pasos": [
+            "2 cajas: 200.",
+            "3 bolsas: 30.",
+            "5 sueltos: 5.",
+            "200 + 30 + 5 = **235 clavos**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 22 · Agrupar en decenas",
+          "enunciado": "Hay 120 lápices. Si se ponen 10 en cada estuche, ¿cuántos estuches se llenan?",
+          "pasos": [
+            "120 tiene 12 decenas.",
+            "Cada estuche usa una decena.",
+            "Se llenan **12 estuches**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 10,
+      "tituloCorto": "Cierre de la guía",
+      "subtituloIndice": "Qué debes llevarte",
+      "textoVoz": "Resumen de los lugares, la lectura y la descomposición de números hasta mil.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Resumen"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Idea",
+            "Cómo se aplica"
+          ],
+          "filas": [
+            [
+              "Lugares",
+              "Unidades, decenas y centenas; cada lugar vale diez veces el anterior."
+            ],
+            [
+              "Canje",
+              "10 unidades son 1 decena; 10 decenas son 1 centena."
+            ],
+            [
+              "Lectura",
+              "Se nombra centena, decena y unidad, en ese orden."
+            ],
+            [
+              "Descomposición",
+              "Se suma el valor de cada cifra: 538 = 500 + 30 + 8."
+            ],
+            [
+              "Mil",
+              "Diez centenas forman 1 000."
+            ]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Errores frecuentes",
+          "parrafos": [
+            "Escribir 3 en vez de 30 al valorar la decena. Olvidar el cero de un lugar vacío (escribir 35 por 305). Escribir «sietecientos» en vez de «setecientos»."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Antes de seguir",
+          "parrafos": [
+            "Si puedes representar un número de tres cifras con bloques, leerlo en voz alta y descomponerlo, estás listo para comparar y ordenar números."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Currículum Mineduc, Matemática 3.º Básico, OA 2. Referencias: Texto del estudiante y Casa del Saber Santillana."
+        }
+      ]
+    }
+  ]
+}

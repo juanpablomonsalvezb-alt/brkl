@@ -1,0 +1,630 @@
+{
+  "id": "mat-3b-oa8",
+  "oaId": "mat-3b-oa8",
+  "curso": "3.º Básico",
+  "asignatura": "Matemática",
+  "capituloEtiqueta": "Capítulo 5 · Tablas de multiplicar",
+  "fuenteMineduc": "Currículum Mineduc, Matemática 3.º Básico, OA 8. Referencias: Texto del estudiante y Casa del Saber Santillana.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Tablas de multiplicar",
+      "subtituloIndice": "De qué trata y qué palabras necesitas",
+      "textoVoz": "Multiplicar es sumar muchas veces la misma cantidad, y las tablas reúnen los resultados que conviene saber de memoria.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "5",
+          "etiquetaUnidad": "Tablas de multiplicar · OA 8",
+          "titulo": "Tablas de multiplicar hasta el 10"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Si cada caja trae 6 huevos y compras 4 cajas, no hace falta contar huevo por huevo: basta saber cuánto es 4 veces 6."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Sumar varias veces el mismo número.",
+            "Contar de 2 en 2, de 5 en 5 y de 10 en 10.",
+            "Formar grupos iguales."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Entender qué significa multiplicar.",
+            "Conocer las tablas del 2 al 10 con estrategias.",
+            "Resolver problemas de grupos iguales."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La **multiplicación** calcula el total de varios grupos con la misma cantidad. En 4 · 6, el 4 dice cuántos grupos hay y el 6 cuántos elementos tiene cada grupo. Se lee «4 veces 6» y es lo mismo que 6 + 6 + 6 + 6."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 5.1 · Partes de una multiplicación",
+            "pie": "Los números que se multiplican son los factores.",
+            "nodos": [
+              {
+                "titulo": "Factor",
+                "detalle": "Cuántos grupos hay."
+              },
+              {
+                "titulo": "Factor",
+                "detalle": "Cuántos hay en cada grupo."
+              },
+              {
+                "titulo": "Producto",
+                "detalle": "El total. En 4 · 6 = 24, el producto es 24."
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Palabras de esta guía",
+          "parrafos": [
+            "**Factor:** número que se multiplica. **Producto:** resultado de multiplicar. **Tabla:** lista de productos de un mismo factor. **Arreglo:** elementos ordenados en filas y columnas."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Grupos iguales",
+      "subtituloIndice": "De la suma repetida a la multiplicación",
+      "textoVoz": "Una suma donde el mismo número se repite se escribe como multiplicación.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Suma repetida"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Suma repetida",
+            "Multiplicación",
+            "Producto"
+          ],
+          "filas": [
+            [
+              "3 + 3 + 3 + 3",
+              "4 · 3",
+              "12"
+            ],
+            [
+              "5 + 5 + 5",
+              "3 · 5",
+              "15"
+            ],
+            [
+              "2 + 2 + 2 + 2 + 2 + 2",
+              "6 · 2",
+              "12"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Escribir la multiplicación",
+          "enunciado": "En una mesa hay 3 platos con 4 galletas cada uno. ¿Cuántas galletas hay?",
+          "pasos": [
+            "Hay 3 grupos de 4.",
+            "4 + 4 + 4 = 12.",
+            "Se escribe 3 · 4 = **12** galletas."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Contar saltando",
+          "enunciado": "¿Cuánto es 6 · 4 si se cuenta de 4 en 4?",
+          "pasos": [
+            "Se cuenta: 4, 8, 12, 16, 20, 24.",
+            "Se dieron 6 saltos.",
+            "6 · 4 = **24**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Cuidado",
+          "parrafos": [
+            "4 · 3 y 3 · 4 dan igual, pero cuentan historias distintas: 4 grupos de 3 o 3 grupos de 4. Lee bien cuántos grupos hay."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Arreglos",
+      "subtituloIndice": "Filas y columnas",
+      "textoVoz": "En un arreglo, filas por columnas da el total, y el orden de los factores no cambia el resultado.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Multiplicar con filas y columnas"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "modelo_area",
+            "rotulo": "Figura 5.2 · Arreglo de 6 por 4",
+            "pie": "Seis filas de cuatro puntos, o cuatro columnas de seis.",
+            "columnas": [
+              4
+            ],
+            "filas": [
+              6
+            ]
+          }
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un arreglo de 6 filas con 4 elementos tiene 6 · 4 = 24 elementos. Si lo giras, queda con 4 filas de 6, y sigue habiendo 24. Esto muestra que **el orden de los factores no cambia el producto**: 6 · 4 = 4 · 6."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Usar el orden",
+          "enunciado": "Si 3 · 8 = 24, ¿cuánto es 8 · 3?",
+          "pasos": [
+            "Cambiar el orden no cambia el producto.",
+            "8 · 3 = **24**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Una tabla ayuda a la otra",
+          "enunciado": "Sabes que 2 · 9 = 18. ¿Cómo encuentras 9 · 2?",
+          "pasos": [
+            "Es el mismo arreglo girado.",
+            "9 · 2 = **18**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Tablas del 2, 4 y 8",
+      "subtituloIndice": "Doblar y volver a doblar",
+      "textoVoz": "Cada tabla de este grupo es el doble de la anterior.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "La familia de los dobles"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Multiplicar por 2 es **doblar**. Multiplicar por 4 es doblar dos veces, y por 8 es doblar tres veces. Por eso, si conoces la tabla del 2, tienes ya la del 4 y la del 8."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Factor",
+            "2 · n",
+            "4 · n",
+            "8 · n"
+          ],
+          "filas": [
+            [
+              "3",
+              "6",
+              "12",
+              "24"
+            ],
+            [
+              "5",
+              "10",
+              "20",
+              "40"
+            ],
+            [
+              "7",
+              "14",
+              "28",
+              "56"
+            ],
+            [
+              "9",
+              "18",
+              "36",
+              "72"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Doblar dos veces",
+          "enunciado": "Calcula 4 · 7.",
+          "pasos": [
+            "El doble de 7 es 14.",
+            "El doble de 14 es 28.",
+            "4 · 7 = **28**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Doblar tres veces",
+          "enunciado": "Calcula 8 · 6.",
+          "pasos": [
+            "El doble de 6 es 12.",
+            "El doble de 12 es 24.",
+            "El doble de 24 es 48.",
+            "8 · 6 = **48**."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Sabes que 4 · 8 = 32. ¿Cuánto es 8 · 8?",
+          "respuesta": "Es el doble: 64. Multiplicar por 8 es doblar el resultado de multiplicar por 4."
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Tablas del 5 y del 10",
+      "subtituloIndice": "Contar de cinco en cinco y de diez en diez",
+      "textoVoz": "Los productos del 5 terminan en 0 o en 5, y los del 10 siempre terminan en 0.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Dos tablas con patrón"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Factor",
+            "5 · n",
+            "10 · n"
+          ],
+          "filas": [
+            [
+              "2",
+              "10",
+              "20"
+            ],
+            [
+              "4",
+              "20",
+              "40"
+            ],
+            [
+              "6",
+              "30",
+              "60"
+            ],
+            [
+              "7",
+              "35",
+              "70"
+            ],
+            [
+              "9",
+              "45",
+              "90"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Para multiplicar por 10 basta poner un cero al final del número: 10 · 7 = 70. La tabla del 5 es **la mitad de la tabla del 10**: 5 · 8 es la mitad de 10 · 8 = 80, o sea 40."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 7 · Mitad del diez",
+          "enunciado": "Calcula 5 · 6.",
+          "pasos": [
+            "10 · 6 = 60.",
+            "La mitad de 60 es 30.",
+            "5 · 6 = **30**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 8 · Reloj",
+          "enunciado": "¿Cuántos minutos son 7 grupos de 5 minutos?",
+          "pasos": [
+            "En el reloj, cada número avanza 5 minutos.",
+            "5, 10, 15, 20, 25, 30, 35.",
+            "7 · 5 = **35** minutos."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Tablas del 3, 6 y 9",
+      "subtituloIndice": "Triples, dobles de triples y el truco del nueve",
+      "textoVoz": "El 6 es el doble del 3, y la tabla del 9 tiene un patrón en sus cifras.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Tres tablas relacionadas"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Factor",
+            "3 · n",
+            "6 · n",
+            "9 · n"
+          ],
+          "filas": [
+            [
+              "2",
+              "6",
+              "12",
+              "18"
+            ],
+            [
+              "4",
+              "12",
+              "24",
+              "36"
+            ],
+            [
+              "6",
+              "18",
+              "36",
+              "54"
+            ],
+            [
+              "8",
+              "24",
+              "48",
+              "72"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La tabla del 6 es el doble de la del 3: 3 · 7 = 21 y 6 · 7 = 42. En la tabla del 9, **las dos cifras del producto suman 9**: 9 · 4 = 36 (3 + 6 = 9) y 9 · 7 = 63 (6 + 3 = 9)."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 9 · Doble del tres",
+          "enunciado": "Calcula 6 · 8 usando 3 · 8.",
+          "pasos": [
+            "3 · 8 = 24.",
+            "El doble de 24 es 48.",
+            "6 · 8 = **48**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 10 · Con el diez",
+          "enunciado": "Calcula 9 · 6 usando 10 · 6.",
+          "pasos": [
+            "10 · 6 = 60.",
+            "9 · 6 es 6 menos: 60 − 6.",
+            "9 · 6 = **54**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Cuidado",
+          "parrafos": [
+            "Sumar las cifras da 9 en los productos de la tabla del 9 hasta 9 · 10 = 90, pero no sirve para comprobar otras tablas."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "La tabla del 7",
+      "subtituloIndice": "Descomponer para construir",
+      "textoVoz": "La tabla del 7 se arma sumando productos que ya conoces.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Separar un factor"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Para 7 · 8 puedes separar el 8 en 5 + 3. Así 7 · 8 = 7 · 5 + 7 · 3, que son productos más fáciles. En el modelo de área, el rectángulo grande se parte en dos más pequeños."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "modelo_area",
+            "rotulo": "Figura 5.3 · 7 por 8 separado",
+            "pie": "Dos rectángulos: 7 por 5 y 7 por 3.",
+            "columnas": [
+              5,
+              3
+            ],
+            "filas": [
+              7
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 11 · Partir el 8",
+          "enunciado": "Calcula 7 · 8.",
+          "pasos": [
+            "8 = 5 + 3.",
+            "7 · 5 = 35 y 7 · 3 = 21.",
+            "35 + 21 = **56**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 12 · Partir el 7",
+          "enunciado": "Calcula 7 · 6 usando 5 · 6 y 2 · 6.",
+          "pasos": [
+            "7 = 5 + 2.",
+            "5 · 6 = 30 y 2 · 6 = 12.",
+            "30 + 12 = **42**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 13 · Reutilizar",
+          "enunciado": "Si 7 · 7 = 49, ¿cuánto es 7 · 8?",
+          "pasos": [
+            "8 grupos es un grupo más que 7 grupos.",
+            "49 + 7 = **56**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Casos especiales",
+      "subtituloIndice": "Multiplicar por 0 y por 1",
+      "textoVoz": "Todo número por 1 queda igual y todo número por 0 da 0.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Reglas del 0 y del 1"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Regla",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              "Número por 1 es el mismo número",
+              "1 · 8 = 8"
+            ],
+            [
+              "Número por 0 es 0",
+              "0 · 8 = 0"
+            ],
+            [
+              "El orden no importa",
+              "8 · 0 = 0 · 8 = 0"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 14 · Por uno",
+          "enunciado": "Un grupo de 9 estudiantes. ¿Cuántos hay en 1 grupo?",
+          "pasos": [
+            "1 grupo de 9 son 9.",
+            "1 · 9 = **9**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 15 · Por cero",
+          "enunciado": "Hay 0 bolsas con 5 dulces cada una. ¿Cuántos dulces hay?",
+          "pasos": [
+            "Sin bolsas no hay dulces.",
+            "0 · 5 = **0**."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué 7 · 0 = 0?",
+          "respuesta": "Porque son 7 grupos vacíos, y juntar grupos sin nada no produce nada."
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Problemas de grupos iguales",
+      "subtituloIndice": "Aplicar las tablas",
+      "textoVoz": "Para resolver problemas, hay que reconocer grupos iguales.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Situaciones con multiplicación"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 16 · Cajas",
+          "enunciado": "Cada caja tiene 8 lápices y hay 6 cajas. ¿Cuántos lápices hay?",
+          "pasos": [
+            "6 grupos de 8.",
+            "6 · 8 = 48.",
+            "Hay **48 lápices**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 17 · Cines",
+          "enunciado": "Una sala tiene 9 filas con 7 asientos. ¿Cuántos asientos tiene?",
+          "pasos": [
+            "9 · 7 = 63, porque 10 · 7 = 70 y 70 − 7 = 63.",
+            "Tiene **63 asientos**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 18 · Dos grupos",
+          "enunciado": "Hay 4 bolsas con 5 manzanas y 3 bolsas con 6 manzanas. ¿Cuántas manzanas hay?",
+          "pasos": [
+            "4 · 5 = 20.",
+            "3 · 6 = 18.",
+            "20 + 18 = **38 manzanas**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 10,
+      "tituloCorto": "Cierre de la guía",
+      "subtituloIndice": "Qué debes llevarte",
+      "textoVoz": "Resumen de significado y estrategias.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Resumen"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Idea",
+            "Cómo se aplica"
+          ],
+          "filas": [
+            [
+              "Multiplicar",
+              "Total de grupos iguales."
+            ],
+            [
+              "Orden",
+              "a · b = b · a."
+            ],
+            [
+              "Dobles",
+              "Tabla del 4 = doble del 2; tabla del 8 = doble del 4."
+            ],
+            [
+              "Cinco y diez",
+              "El 5 es la mitad del 10."
+            ],
+            [
+              "Siete",
+              "Se arma separando un factor."
+            ]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Errores frecuentes",
+          "parrafos": [
+            "Sumar en vez de multiplicar. Confundir cuántos grupos hay con cuántos hay en cada grupo. Creer que multiplicar siempre agranda: por 0 el resultado es 0."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Antes de seguir",
+          "parrafos": [
+            "Si puedes explicar cualquier producto de la tabla con una estrategia, estás listo para dividir."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Currículum Mineduc, Matemática 3.º Básico, OA 8. Referencias: Texto del estudiante y Casa del Saber Santillana."
+        }
+      ]
+    }
+  ]
+}

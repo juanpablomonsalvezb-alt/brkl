@@ -1,0 +1,648 @@
+{
+  "id": "mat-3b-oa6",
+  "oaId": "mat-3b-oa6",
+  "curso": "3.º Básico",
+  "asignatura": "Matemática",
+  "capituloEtiqueta": "Capítulo 4 · Sumar y restar",
+  "fuenteMineduc": "Currículum Mineduc, Matemática 3.º Básico, OA 6. Referencias: Texto del estudiante y Casa del Saber Santillana.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Sumar y restar hasta 1 000",
+      "subtituloIndice": "De qué trata y qué palabras necesitas",
+      "textoVoz": "Sumar junta cantidades, restar quita o compara, y las dos se pueden resolver con columnas y con cálculo mental.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "4",
+          "etiquetaUnidad": "Sumar y restar · OA 6",
+          "titulo": "Adición y sustracción de números hasta 1 000"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Comprar, repartir, comparar o completar: casi todo problema con cantidades se resuelve sumando o restando."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Sumar y restar números de dos cifras.",
+            "Reconocer unidades, decenas y centenas.",
+            "Usar la relación entre sumar y restar."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Sumar y restar números de tres cifras con y sin reserva.",
+            "Calcular mentalmente con estrategias.",
+            "Comprobar resultados y resolver problemas."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La **adición** junta o aumenta una cantidad y la **sustracción** quita, compara o busca lo que falta. En columnas, se opera siempre **de derecha a izquierda**: primero las unidades, luego las decenas y al final las centenas."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 4.1 · Partes de las operaciones",
+            "pie": "Cada operación tiene nombres para sus números.",
+            "nodos": [
+              {
+                "titulo": "Sumandos",
+                "detalle": "Los números que se suman. El resultado es la suma o total."
+              },
+              {
+                "titulo": "Minuendo",
+                "detalle": "El número del que se quita."
+              },
+              {
+                "titulo": "Sustraendo",
+                "detalle": "El número que se quita. El resultado es la diferencia."
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Palabras de esta guía",
+          "parrafos": [
+            "**Reserva:** grupo de diez que pasa al lugar siguiente al sumar. **Canje:** cambio de una unidad de un lugar por diez del lugar anterior al restar. **Operación inversa:** la que deshace a la otra."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Sumar sin reserva",
+      "subtituloIndice": "Columna por columna",
+      "textoVoz": "Cuando la suma de cada columna es menor que 10, solo se suma cifra con cifra.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Algoritmo de la suma"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 4.2 · 342 + 125",
+            "pie": "Se suma de derecha a izquierda.",
+            "pasos": [
+              {
+                "etiqueta": "Unidades",
+                "expresion": "2 + 5 = 7",
+                "detalle": "se anota 7"
+              },
+              {
+                "etiqueta": "Decenas",
+                "expresion": "4 + 2 = 6",
+                "detalle": "se anota 6"
+              },
+              {
+                "etiqueta": "Centenas",
+                "expresion": "3 + 1 = 4",
+                "detalle": "se anota 4"
+              },
+              {
+                "etiqueta": "Total",
+                "expresion": "467",
+                "detalle": "342 + 125 = 467"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Dos números",
+          "enunciado": "Calcula 513 + 264.",
+          "pasos": [
+            "Unidades: 3 + 4 = 7.",
+            "Decenas: 1 + 6 = 7.",
+            "Centenas: 5 + 2 = 7.",
+            "513 + 264 = **777**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Con ceros",
+          "enunciado": "Calcula 405 + 320.",
+          "pasos": [
+            "Unidades: 5 + 0 = 5.",
+            "Decenas: 0 + 2 = 2.",
+            "Centenas: 4 + 3 = 7.",
+            "405 + 320 = **725**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Cuidado",
+          "parrafos": [
+            "Escribe los números con cada cifra en su columna. Si un número tiene menos cifras, deja vacíos los lugares de la izquierda."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Sumar con reserva",
+      "subtituloIndice": "Cuando una columna llega a diez o más",
+      "textoVoz": "Si una columna suma 10 o más, se anota la unidad y se reserva la decena para el lugar siguiente.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Llevar una reserva"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 4.3 · 258 + 136",
+            "pie": "La reserva se suma en la columna siguiente.",
+            "pasos": [
+              {
+                "etiqueta": "Unidades",
+                "expresion": "8 + 6 = 14",
+                "detalle": "se anota 4 y se reserva 1"
+              },
+              {
+                "etiqueta": "Decenas",
+                "expresion": "5 + 3 + 1 = 9",
+                "detalle": "se anota 9"
+              },
+              {
+                "etiqueta": "Centenas",
+                "expresion": "2 + 1 = 3",
+                "detalle": "se anota 3"
+              },
+              {
+                "etiqueta": "Total",
+                "expresion": "394",
+                "detalle": "258 + 136 = 394"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Dos reservas",
+          "enunciado": "Calcula 467 + 285.",
+          "pasos": [
+            "Unidades: 7 + 5 = 12, se anota 2 y se reserva 1.",
+            "Decenas: 6 + 8 + 1 = 15, se anota 5 y se reserva 1.",
+            "Centenas: 4 + 2 + 1 = 7.",
+            "467 + 285 = **752**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Reserva en las decenas",
+          "enunciado": "Calcula 540 + 380.",
+          "pasos": [
+            "Unidades: 0 + 0 = 0.",
+            "Decenas: 4 + 8 = 12, se anota 2 y se reserva 1.",
+            "Centenas: 5 + 3 + 1 = 9.",
+            "540 + 380 = **920**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Cuidado",
+          "parrafos": [
+            "La reserva siempre es 1, porque representa un grupo de diez. No olvides sumarla en la columna siguiente."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Cálculo mental al sumar",
+      "subtituloIndice": "Estrategias sin lápiz",
+      "textoVoz": "Se puede sumar sin algoritmo descomponiendo, completando o compensando.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Tres estrategias"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Estrategia",
+            "Idea"
+          ],
+          "filas": [
+            [
+              "Descomponer",
+              "Separar cada número en centenas, decenas y unidades y sumar por partes."
+            ],
+            [
+              "Completar",
+              "Llegar a una decena o centena exacta y sumar lo que sobra."
+            ],
+            [
+              "Compensar",
+              "Redondear un número y corregir al final."
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Descomponer",
+          "enunciado": "Calcula 235 + 142.",
+          "pasos": [
+            "Centenas: 200 + 100 = 300.",
+            "Decenas: 30 + 40 = 70.",
+            "Unidades: 5 + 2 = 7.",
+            "300 + 70 + 7 = **377**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Completar",
+          "enunciado": "Calcula 380 + 45.",
+          "pasos": [
+            "Desde 380 se suman 20 para llegar a 400.",
+            "Quedan 45 − 20 = 25 por sumar.",
+            "400 + 25 = **425**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 7 · Compensar",
+          "enunciado": "Calcula 198 + 47.",
+          "pasos": [
+            "198 está a 2 de 200.",
+            "200 + 47 = 247.",
+            "Como se sumaron 2 de más, se restan: 247 − 2 = **245**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Restar sin canje",
+      "subtituloIndice": "Cuando cada cifra de arriba es mayor o igual",
+      "textoVoz": "Si en cada columna la cifra de arriba alcanza para restar, se resta cifra con cifra.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Algoritmo de la resta"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 4.4 · 785 − 432",
+            "pie": "También se resta de derecha a izquierda.",
+            "pasos": [
+              {
+                "etiqueta": "Unidades",
+                "expresion": "5 − 2 = 3",
+                "detalle": "se anota 3"
+              },
+              {
+                "etiqueta": "Decenas",
+                "expresion": "8 − 3 = 5",
+                "detalle": "se anota 5"
+              },
+              {
+                "etiqueta": "Centenas",
+                "expresion": "7 − 4 = 3",
+                "detalle": "se anota 3"
+              },
+              {
+                "etiqueta": "Resultado",
+                "expresion": "353",
+                "detalle": "785 − 432 = 353"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 8 · Sin canje",
+          "enunciado": "Calcula 698 − 245.",
+          "pasos": [
+            "Unidades: 8 − 5 = 3.",
+            "Decenas: 9 − 4 = 5.",
+            "Centenas: 6 − 2 = 4.",
+            "698 − 245 = **453**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 9 · Comprobar",
+          "enunciado": "Comprueba que 698 − 245 = 453.",
+          "pasos": [
+            "Se suma el resultado con el sustraendo: 453 + 245.",
+            "453 + 245 = 698, el número inicial.",
+            "El resultado es **correcto**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Cuidado",
+          "parrafos": [
+            "Siempre se resta el número de abajo al de arriba. No se puede restar al revés para evitar un canje."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Restar con canje",
+      "subtituloIndice": "Cuando falta en una columna",
+      "textoVoz": "Si la cifra de arriba es menor que la de abajo, se canjea una unidad del lugar vecino.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Canjear antes de restar"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 4.5 · 543 − 126",
+            "pie": "Se canjea una decena por diez unidades.",
+            "pasos": [
+              {
+                "etiqueta": "Unidades",
+                "expresion": "3 < 6, se canjea",
+                "detalle": "1 decena pasa a 10 unidades, quedan 13"
+              },
+              {
+                "etiqueta": "Unidades",
+                "expresion": "13 − 6 = 7",
+                "detalle": "se anota 7"
+              },
+              {
+                "etiqueta": "Decenas",
+                "expresion": "3 − 2 = 1",
+                "detalle": "después del canje queda 3"
+              },
+              {
+                "etiqueta": "Centenas",
+                "expresion": "5 − 1 = 4",
+                "detalle": "se anota 4"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 10 · Canje en las decenas",
+          "enunciado": "Calcula 462 − 178.",
+          "pasos": [
+            "Unidades: 2 < 8, se canjea 1 decena: 12 − 8 = 4.",
+            "Decenas: quedan 5, y 5 < 7, se canjea 1 centena: 15 − 7 = 8.",
+            "Centenas: quedan 3, y 3 − 1 = 2.",
+            "462 − 178 = **284**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 11 · Con cero",
+          "enunciado": "Calcula 500 − 237.",
+          "pasos": [
+            "No hay unidades ni decenas: se canjea 1 centena por 10 decenas.",
+            "Se canjea 1 decena por 10 unidades. Queda 4 centenas, 9 decenas y 10 unidades.",
+            "Unidades: 10 − 7 = 3. Decenas: 9 − 3 = 6. Centenas: 4 − 2 = 2.",
+            "500 − 237 = **263**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Cuidado",
+          "parrafos": [
+            "Después de un canje, la columna de la que se sacó la unidad queda con una menos. Hay que recordarlo al restar esa columna."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Operación inversa",
+      "subtituloIndice": "Comprobar con la operación contraria",
+      "textoVoz": "Sumar y restar se deshacen entre sí, y eso sirve para comprobar.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Comprobar el resultado"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Si **543 − 126 = 417**, entonces **417 + 126 = 543**. En una resta, la suma del resultado y el sustraendo debe dar el minuendo. En una suma, la resta del total y un sumando debe dar el otro sumando."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 12 · Comprobar una resta",
+          "enunciado": "Un resultado dice que 365 − 128 = 247. ¿Es correcto?",
+          "pasos": [
+            "Se comprueba: 247 + 128 = 375.",
+            "375 no es 365.",
+            "El resultado es **incorrecto**; el correcto es 237."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 13 · Encontrar un sumando",
+          "enunciado": "¿Cuánto falta para que 465 llegue a 700?",
+          "pasos": [
+            "Se busca el número que sumado a 465 da 700.",
+            "Se resuelve restando: 700 − 465 = 235.",
+            "Faltan **235**. Se comprueba: 465 + 235 = 700."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Si 250 + 130 = 380, ¿cuánto es 380 − 130?",
+          "respuesta": "Es 250. Restar un sumando al total devuelve el otro sumando."
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Propiedades",
+      "subtituloIndice": "Qué cambia y qué no al operar",
+      "textoVoz": "La suma se puede hacer en cualquier orden, pero la resta no.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Orden y agrupación"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Propiedad",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              "Cambiar el orden en la suma",
+              "120 + 80 = 80 + 120 = 200"
+            ],
+            [
+              "Agrupar distinto en la suma",
+              "(50 + 30) + 70 = 50 + (30 + 70) = 150"
+            ],
+            [
+              "Sumar cero",
+              "345 + 0 = 345"
+            ],
+            [
+              "Restar no se puede invertir",
+              "7 − 3 = 4, pero 3 − 7 no se puede en los naturales"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 14 · Agrupar para facilitar",
+          "enunciado": "Calcula 68 + 15 + 32.",
+          "pasos": [
+            "Conviene juntar 68 y 32, que suman 100.",
+            "100 + 15 = **115**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 15 · Cambiar el orden",
+          "enunciado": "Calcula 25 + 138 + 75.",
+          "pasos": [
+            "25 + 75 = 100.",
+            "100 + 138 = **238**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Cuidado",
+          "parrafos": [
+            "Cambiar el orden solo es válido en la suma. 500 − 237 no es lo mismo que 237 − 500."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Resolver problemas",
+      "subtituloIndice": "Qué operación elegir",
+      "textoVoz": "Para elegir la operación, hay que entender qué le pasa a la cantidad.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Problemas de sumar y restar"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Situación",
+            "Operación"
+          ],
+          "filas": [
+            [
+              "Juntar o aumentar",
+              "Sumar"
+            ],
+            [
+              "Quitar o disminuir",
+              "Restar"
+            ],
+            [
+              "Comparar cuánto más o menos",
+              "Restar"
+            ],
+            [
+              "Buscar lo que falta",
+              "Restar o sumar con incógnita"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 16 · Quitar",
+          "enunciado": "En una biblioteca hay 365 libros y se prestan 128. ¿Cuántos quedan?",
+          "pasos": [
+            "Se quita una cantidad: resta.",
+            "365 − 128 = 237.",
+            "Quedan **237 libros**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 17 · Comparar",
+          "enunciado": "Un curso recolectó 450 tapas y otro 380. ¿Cuántas más juntó el primero?",
+          "pasos": [
+            "Para comparar se resta.",
+            "450 − 380 = 70.",
+            "Juntó **70 tapas más**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 18 · Dos pasos",
+          "enunciado": "Una tienda tenía 245 poleras, recibió 178 y vendió 150. ¿Cuántas quedan?",
+          "pasos": [
+            "Primero se suma lo recibido: 245 + 178 = 423.",
+            "Después se resta lo vendido: 423 − 150 = 273.",
+            "Quedan **273 poleras**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 10,
+      "tituloCorto": "Cierre de la guía",
+      "subtituloIndice": "Qué debes llevarte",
+      "textoVoz": "Resumen de los algoritmos, las estrategias y la comprobación.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Resumen"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Idea",
+            "Cómo se aplica"
+          ],
+          "filas": [
+            [
+              "Suma",
+              "De derecha a izquierda; si pasa de 9, reserva 1."
+            ],
+            [
+              "Resta",
+              "De derecha a izquierda; si falta, canjea."
+            ],
+            [
+              "Mental",
+              "Descomponer, completar o compensar."
+            ],
+            [
+              "Comprobar",
+              "Sumar y restar se deshacen mutuamente."
+            ]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Errores frecuentes",
+          "parrafos": [
+            "Restar la cifra menor a la mayor sin respetar cuál es de arriba. Olvidar la reserva. Olvidar que tras un canje la columna queda con una unidad menos."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Antes de seguir",
+          "parrafos": [
+            "Si resuelves una suma y una resta con canje y las compruebas con la operación inversa, ya estás listo para las tablas de multiplicar."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Currículum Mineduc, Matemática 3.º Básico, OA 6. Referencias: Texto del estudiante y Casa del Saber Santillana."
+        }
+      ]
+    }
+  ]
+}
