@@ -4,7 +4,7 @@
   "curso": "7.º Básico",
   "asignatura": "Lengua y Literatura",
   "capituloEtiqueta": "Capítulo 1 · Analizar narraciones",
-  "fuenteMineduc": "Currículum Mineduc, Lengua y Literatura 7.º Básico, OA 3. Referencia: Texto del Estudiante Mineduc.",
+  "fuenteMineduc": "Currículum Mineduc, Lengua y Literatura 7.º Básico, OA 3. Referencia: Texto del Estudiante Mineduc y guía docente.",
   "paginas": [
     {
       "numero": 1,
@@ -256,6 +256,13 @@
           "parrafos": [
             "Pregunta siempre **qué quiere** el personaje y **qué teme**. De esa tensión salen sus decisiones y buena parte del sentido del relato."
           ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Acciones que empujan la historia",
+          "parrafos": [
+            "Mira qué provoca cada acto en los demás. La risa de Bruno hace que el protagonista suba al bote; la decisión de volver provoca los insultos y, al final, el gesto de la madre. Si quitas una acción, la cadena cambia."
+          ]
         }
       ]
     },
@@ -370,6 +377,40 @@
           "parrafos": [
             "Escribir «el autor se guardó el reloj». Quien lo guarda es el **narrador personaje**, no la persona que escribió el cuento."
           ]
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "¿Habla el narrador o un personaje?"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Forma",
+            "Cómo se reconoce",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              "Voz del narrador",
+              "Cuenta o describe",
+              "La ola golpeó el muelle."
+            ],
+            [
+              "Estilo directo",
+              "Palabras exactas del personaje, con raya o comillas",
+              "Rosa avisó: «Hoy no zarpo»."
+            ],
+            [
+              "Estilo indirecto",
+              "El narrador transmite lo dicho, con «que» o «si»",
+              "Rosa avisó que ese día no zarpaba."
+            ]
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Pasa a estilo indirecto: Pedro preguntó: «¿Vienes mañana?».",
+          "respuesta": "Pedro preguntó **si iría al día siguiente**. Cambian el verbo y la marca de tiempo."
         }
       ]
     },

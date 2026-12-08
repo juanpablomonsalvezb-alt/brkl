@@ -4,7 +4,7 @@
   "curso": "7.º Básico",
   "asignatura": "Lengua y Literatura",
   "capituloEtiqueta": "Capítulo 2 · Analizar poemas",
-  "fuenteMineduc": "Currículum Mineduc, Lengua y Literatura 7.º Básico, OA 4. Referencia: Texto del Estudiante Mineduc.",
+  "fuenteMineduc": "Currículum Mineduc, Lengua y Literatura 7.º Básico, OA 4. Referencia: Texto del Estudiante Mineduc y guía docente.",
   "paginas": [
     {
       "numero": 1,
@@ -228,6 +228,50 @@
           "parrafos": [
             "Nombra los dos elementos, busca qué comparten y explica **qué emoción o idea** produce la unión. Reconocer la figura sin interpretarla es quedarse a mitad de camino."
           ]
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Imágenes para los sentidos"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Imagen",
+            "Sentido",
+            "Ánimo que puede sugerir"
+          ],
+          "filas": [
+            [
+              "La luz gris sobre el muro",
+              "Vista",
+              "Desgano"
+            ],
+            [
+              "Un portazo a medianoche",
+              "Oído",
+              "Sobresalto"
+            ],
+            [
+              "El olor a sopa caliente",
+              "Olfato",
+              "Amparo"
+            ],
+            [
+              "La sal en los labios",
+              "Gusto",
+              "Añoranza del mar"
+            ],
+            [
+              "La baranda helada",
+              "Tacto",
+              "Soledad"
+            ]
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "En «el patio huele a tierra mojada», ¿a qué sentido apela y qué puede sugerir?",
+          "respuesta": "Al **olfato**. Puede sugerir frescura, calma o un recuerdo; los versos vecinos deciden cuál."
         }
       ]
     },
