@@ -1,0 +1,329 @@
+{
+  "id": "his-8b-oa2",
+  "oaId": "his-8b-oa2",
+  "curso": "8.º Básico",
+  "asignatura": "Historia, Geografía y Ciencias Sociales",
+  "capituloEtiqueta": "Capítulo 1 · Edad Media y Modernidad",
+  "fuenteMineduc": "Referencia: Historia, Geografía y Ciencias Sociales 8.º básico, texto del estudiante (Mineduc), guía docente (tomos 1 y 2), texto Santillana y temario oficial de exámenes libres. Redacción, ejemplos y ejercicios propios.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Del mundo medieval a la Edad Moderna",
+      "subtituloIndice": "Cuatro grandes cambios europeos ocurridos del siglo XV al XVII",
+      "textoVoz": "En este capítulo compararás la sociedad medieval y la moderna analizando el humanismo, la imprenta, la Reforma religiosa y la revolución científica.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "1",
+          "etiquetaUnidad": "Módulo 1 · Inicios de la Modernidad · OA 2",
+          "titulo": "Sociedad medieval y sociedad moderna"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Entre los siglos XV y XVII, Europa vivió cambios profundos en su manera de pensar, creer, gobernar y producir conocimiento científico, conservando también continuidades con el pasado medieval."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Reconocer el feudalismo y el rol de la Iglesia en la Edad Media",
+            "Ubicar siglos en una línea de tiempo"
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Comparar la cosmovisión medieval con el antropocentrismo humanista",
+            "Explicar el impacto de la imprenta, la Reforma y la Contrarreforma",
+            "Describir el nacimiento de la ciencia moderna y el método experimental"
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "linea_tiempo",
+            "rotulo": "Figura 1.1 · Hitos de transición a la Modernidad",
+            "pie": "Estos procesos se entrelazaron durante dos siglos transformando Europa.",
+            "hitos": [
+              {
+                "fecha": "c. 1450",
+                "titulo": "Imprenta",
+                "detalle": "Gutenberg difunde tipos móviles metálicos en Maguncia"
+              },
+              {
+                "fecha": "1517",
+                "titulo": "Reforma",
+                "detalle": "Martín Lutero cuestiona las indulgencias en Wittenberg"
+              },
+              {
+                "fecha": "1543",
+                "titulo": "Heliocentrismo",
+                "detalle": "Nicolás Copérnico publica su obra sobre el movimiento planetario"
+              },
+              {
+                "fecha": "1545-1563",
+                "titulo": "Concilio de Trento",
+                "detalle": "La Iglesia católica impulsa la Contrarreforma"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Humanismo y Renacimiento: del teocentrismo al antropocentrismo",
+      "subtituloIndice": "La persona humana situada como eje de la cultura",
+      "textoVoz": "El humanismo valoró la razón humana, las lenguas clásicas y el estudio directo de la naturaleza sin negar la fe.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cambios y continuidades en la mentalidad"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Ámbito",
+            "Edad Media (siglos V a XV)",
+            "Edad Moderna temprana (siglos XV a XVII)"
+          ],
+          "filas": [
+            [
+              "Cosmovisión",
+              "Teocentrismo: Dios como centro absoluto de toda explicación",
+              "Antropocentrismo: valoración de la razón y dignidad humana (manteniendo fe cristiana)"
+            ],
+            [
+              "Poder político",
+              "Fragmentado en feudos y señores locales",
+              "Progresiva centralización en monarquías estatales"
+            ],
+            [
+              "Arte y cultura",
+              "Enfoque simbólico y anónimo al servicio religioso",
+              "Renacimiento: perspectiva, anatomía y firma del artista (mecenas)"
+            ]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "No exagerar la ruptura",
+          "parrafos": [
+            "Los humanistas como Erasmo de Róterdam o Tomás Moro seguían siendo profundamente creyentes; el antropocentrismo no significó ateísmo, sino confianza en las capacidades racionales del ser humano."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "La imprenta de tipos móviles y la difusión de ideas",
+      "subtituloIndice": "La primera gran revolución comunicacional de Occidente",
+      "textoVoz": "Antes de 1450 los libros se copiaban a mano en monasterios; la imprenta abarató y multiplicó su circulación.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Consecuencias históricas de la imprenta"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "**Baja drástica de costos y tiempo:** imprimir cientos de ejemplares tomaba semanas en vez de años de copia manual.",
+            "**Expansión del humanismo y la ciencia:** científicos y pensadores leían y corregían trabajos de colegas en toda Europa.",
+            "**Auge de las lenguas vernáculas:** se imprimieron Biblias, panfletos y libros en alemán, francés, español o inglés, no solo en latín.",
+            "**Motor de la Reforma:** las tesis y folletos de Lutero circularon por Alemania en cuestión de semanas."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "La Reforma protestante y la quiebra religiosa",
+      "subtituloIndice": "Causas, principales corrientes y consecuencias",
+      "textoVoz": "La crítica a la venta de indulgencias y a la corrupción eclesiástica dividió a la cristiandad occidental.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Principales ramas de la Reforma"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Corriente",
+            "Figura clave",
+            "Rasgos doctrinales centrales"
+          ],
+          "filas": [
+            [
+              "Luteranismo (1517)",
+              "Martín Lutero (Alemania)",
+              "Salvación por la fe, lectura libre de la Biblia, rechazo de la autoridad papal"
+            ],
+            [
+              "Calvinismo",
+              "Juan Calvino (Suiza)",
+              "Predestinación, austeridad y valoración del trabajo cotidiano"
+            ],
+            [
+              "Anglicanismo (1534)",
+              "Enrique VIII (Inglaterra)",
+              "Ruptura política con Roma; el monarca pasa a encabezar la Iglesia de Inglaterra"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Esta división rompió la unidad religiosa medieval y desató prolongadas guerras de religión en Europa durante los siglos XVI y XVII."
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "La Contrarreforma católica y el Concilio de Trento",
+      "subtituloIndice": "Renovación interna y defensa doctrinal de la Iglesia",
+      "textoVoz": "Frente al avance protestante, la Iglesia católica convocó el Concilio de Trento para corregir abusos y reafirmar sus dogmas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Medidas principales de la Contrarreforma"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Creación de seminarios para formar mejor al clero y prohibición de vender indulgencias.",
+            "Reafirmación de los siete sacramentos, el culto a la Virgen y los santos y la autoridad del Papa.",
+            "Impulso a la Compañía de Jesús (jesuitas, fundada por Ignacio de Loyola), clave en la educación y misiones en América.",
+            "Establecimiento del Índice de Libros Prohibidos y fortalecimiento de la Inquisición."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "La Revolución Científica y el método experimental",
+      "subtituloIndice": "Observar, medir y experimentar para comprender la naturaleza",
+      "textoVoz": "En los siglos XVI y XVII la ciencia se separó de la autoridad incuestionable de los textos antiguos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Figuras y aportes decisivos"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Científico",
+            "Aporte fundamental"
+          ],
+          "filas": [
+            [
+              "Nicolás Copérnico (1543)",
+              "Propone el modelo heliocéntrico (la Tierra gira alrededor del Sol)"
+            ],
+            [
+              "Galileo Galilei (s. XVII)",
+              "Usa el telescopio, descubre lunas de Júpiter y combina observación con matemática"
+            ],
+            [
+              "Johannes Kepler",
+              "Formula las leyes de las órbitas elípticas planetarias"
+            ],
+            [
+              "Isaac Newton (1687)",
+              "Formula las leyes del movimiento y la gravitación universal"
+            ]
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué el método científico moderno transformó la manera de producir conocimiento?",
+          "respuesta": "Porque exigió comprobar hipótesis mediante observación sistemática, experimentación repetible y lenguaje matemático, en vez de aceptar una idea solo por tradición."
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Síntesis de cambios y continuidades",
+      "subtituloIndice": "Evaluar qué cambió y qué permaneció entre ambas épocas",
+      "textoVoz": "En historia nunca desaparece todo lo anterior de un día para otro.",
+      "bloques": [
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Analizar una continuidad y un cambio",
+          "enunciado": "Compara la vida campesina con la vida intelectual entre los siglos XIV y XVI.",
+          "pasos": [
+            "Cambio: en ciudades europeas surgieron imprentas, academias científicas e iglesias protestantes.",
+            "Continuidad: la mayoría de la población europea seguía viviendo en el campo, dedicada a la agricultura y sujeta a una sociedad estamental."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Práctica nueva sobre Edad Media y Modernidad",
+      "subtituloIndice": "Resuelve las cuatro actividades",
+      "textoVoz": "Aplica lo estudiado sobre humanismo, imprenta, Reforma y ciencia moderna.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Actividades"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "1. Señala dos diferencias concretas entre la mentalidad medieval y el humanismo renacentista.",
+            "2. Explica por qué la imprenta de tipos móviles fue decisiva tanto para la Reforma protestante como para la Revolución Científica.",
+            "3. Indica dos acuerdos adoptados por la Iglesia católica en el Concilio de Trento (Contrarreforma).",
+            "4. ¿Qué diferencia al modelo geocéntrico medieval del modelo heliocéntrico defendido por Copérnico y Galileo?"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Síntesis y solucionario",
+      "subtituloIndice": "Resumen del OA 2 y respuestas verificadas",
+      "textoVoz": "Revisa tus respuestas antes de pasar al Aula.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Claves para el examen"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "El humanismo promovió el antropocentrismo y la valoración de la razón sin eliminar la religiosidad.",
+            "La imprenta multiplicó libros en lenguas locales y aceleró el intercambio de ideas.",
+            "La Reforma rompió la unidad cristiana occidental y generó la Contrarreforma católica (Trento).",
+            "La Revolución Científica instauró el heliocentrismo y el método experimental basado en observación y matemática."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas de la práctica (página 8)"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Pregunta",
+            "Respuesta esperada"
+          ],
+          "filas": [
+            [
+              "1. Mentalidad",
+              "Paso del teocentrismo al antropocentrismo y valorización de la observación directa y los autores clásicos."
+            ],
+            [
+              "2. Imprenta",
+              "Permitió difundir masiva y rápidamente traducciones bíblicas, folletos reformistas y tratados científicos verificables en toda Europa."
+            ],
+            [
+              "3. Trento",
+              "Creación de seminarios para formar sacerdotes, fin de la venta de indulgencias y reafirmación de los siete sacramentos y la autoridad papal."
+            ],
+            [
+              "4. Modelos",
+              "El geocentrismo situaba a la Tierra fija en el centro del universo; el heliocentrismo sitúa al Sol como centro del sistema planetario."
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

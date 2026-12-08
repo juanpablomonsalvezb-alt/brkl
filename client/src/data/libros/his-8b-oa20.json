@@ -1,0 +1,266 @@
+{
+  "id": "his-8b-oa20",
+  "oaId": "his-8b-oa20",
+  "curso": "8.º Básico",
+  "asignatura": "Historia, Geografía y Ciencias Sociales",
+  "capituloEtiqueta": "Capítulo 10 · Regiones de Chile y América",
+  "fuenteMineduc": "Referencia: Historia, Geografía y Ciencias Sociales 8.º básico, texto del estudiante (Mineduc), guía docente (tomos 1 y 2), texto Santillana y temario oficial de exámenes libres. Redacción, ejemplos y ejercicios propios.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "¿Qué es una región geográfica?",
+      "subtituloIndice": "Criterios físicos, humanos y administrativos para organizar el territorio",
+      "textoVoz": "En este capítulo explicarás los distintos criterios que permiten definir regiones en Chile y en América.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "10",
+          "etiquetaUnidad": "Módulo 4 · Geografía · OA 20",
+          "titulo": "Criterios que definen una región"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Una región es una porción de territorio delimitada por rasgos compartidos que la distinguen de áreas vecinas. Según el criterio que uses, el mismo país puede dividirse en regiones muy diferentes."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Reconocer las cinco zonas naturales de Chile",
+            "Leer mapas políticos y físicos de América"
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Distinguir criterios físicos, culturales, económicos y político-administrativos",
+            "Dar ejemplos concretos de cada tipo de región en Chile y América",
+            "Explicar la organización político-administrativa de las 16 regiones de Chile"
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central de geografía regional",
+          "parrafos": [
+            "Las regiones **no existen solo en la naturaleza**: son construcciones geográficas útiles para estudiar, planificar o administrar un territorio según criterios específicos."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Cuatro criterios principales para definir regiones",
+      "subtituloIndice": "Físico, cultural, económico y político-administrativo",
+      "textoVoz": "Un mismo territorio puede pertenecer simultáneamente a varias regiones distintas según la variable elegida.",
+      "bloques": [
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Tipo de región",
+            "Criterios utilizados",
+            "Ejemplos en Chile y América"
+          ],
+          "filas": [
+            [
+              "Región natural / física",
+              "Clima, relieve, vegetación, suelos e hidrografía",
+              "Norte Grande de Chile, Patagonia, Cuenca Amazónica, Cordillera de los Andes"
+            ],
+            [
+              "Región cultural",
+              "Idioma común, historia compartida, tradiciones o cosmovisión",
+              "América Latina, Región Andina, zona cultural mapuche o rapa nui"
+            ],
+            [
+              "Región económica / productiva",
+              "Actividad predominante o red de intercambio",
+              "Región minera del norte chileno, eje agroindustrial del Valle Central, Mercosur"
+            ],
+            [
+              "Región político-administrativa",
+              "Límites legales trazados por el Estado para gobernar",
+              "Las 16 regiones de Chile (ej. Región de Valparaíso, Biobío, Los Lagos)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Regiones homogéneas frente a regiones funcionales",
+      "subtituloIndice": "Dos maneras complementarias de delimitar territorios",
+      "textoVoz": "Además del criterio temático, la geografía distingue si la región se define por parecerse internamente o por funcionar conectada.",
+      "bloques": [
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Dos formas de mirar una región",
+            "pie": "Ambas conviven en el análisis territorial.",
+            "nodos": [
+              {
+                "titulo": "Región homogénea (formal)",
+                "detalle": "Comparte un rasgo uniforme en toda su extensión (ej. clima desértico o idioma español)."
+              },
+              {
+                "titulo": "Región funcional (nodal)",
+                "detalle": "Se articula en torno a un centro o ciudad que concentra servicios, transporte y empleo (ej. Gran Santiago y comunas satélites)."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "La división político-administrativa de Chile",
+      "subtituloIndice": "16 regiones organizadas en provincias y comunas",
+      "textoVoz": "En Chile la regionalización busca descentralizar la administración y atender las necesidades locales.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Niveles territoriales en Chile"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "**Región (16 en total):** desde Arica y Parinacota hasta Magallanes y la Antártica Chilena (Ñuble se sumó en 2018). Cuenta con Gobernador Regional electo y Delegado Presidencial Regional.",
+            "**Provincia (56 en total):** subdivisión intermedia dentro de cada región.",
+            "**Comuna (346 en total):** unidad territorial básica administrada por una Municipalidad encabezada por un alcalde y concejo municipal."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Regiones de América según distintos criterios",
+      "subtituloIndice": "Un continente diverso visto desde múltiples mapas",
+      "textoVoz": "Si cambias el criterio de división, el mapa de América se organiza de formas distintas.",
+      "bloques": [
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Criterio en América",
+            "Regiones resultantes"
+          ],
+          "filas": [
+            [
+              "Físico-morfológico",
+              "América del Norte, América Central y el Caribe, América del Sur"
+            ],
+            [
+              "Histórico-cultural",
+              "América Anglosajona (inglés, herencia británica) y América Latina (español, portugués, francés y herencia indígena y africana)"
+            ],
+            [
+              "Biogeográfico / natural",
+              "Amazonía, Chaco, Pampas, Altiplano Andino, Patagonia"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Límites rígidos frente a zonas de transición",
+      "subtituloIndice": "Por qué las regiones naturales no terminan con una línea exacta",
+      "textoVoz": "Mientras los límites político-administrativos son líneas jurídicas precisas, las regiones climáticas o culturales cambian gradualmente.",
+      "bloques": [
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Comparar dos tipos de límite",
+          "enunciado": "Compara el límite entre la Región de Coquimbo y la Región de Valparaíso con el paso del Norte Chico a la Zona Central.",
+          "pasos": [
+            "El límite político es una línea exacta en el mapa donde cambia la administración regional.",
+            "La transición climática y vegetal entre matorral semiárido y clima mediterráneo ocurre de forma progresiva a lo largo de varios kilómetros."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Aplicar criterios regionales a tu propio entorno",
+      "subtituloIndice": "Ubicar una misma ciudad en cuatro regiones a la vez",
+      "textoVoz": "Veamos cómo una ciudad chilena pertenece simultáneamente a distintos tipos de región.",
+      "bloques": [
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Cuatro regiones para Antofagasta",
+          "enunciado": "Clasifica la ciudad de Antofagasta según cuatro criterios.",
+          "pasos": [
+            "Político-administrativa: Región de Antofagasta. Natural: Norte Grande (clima desértico costero).",
+            "Económica: macrozona minera y portuaria. Cultural: América Latina / norte pampino."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Práctica nueva sobre regiones",
+      "subtituloIndice": "Resuelve las cuatro actividades",
+      "textoVoz": "Comprueba que sabes aplicar y justificar distintos criterios regionales.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Actividades"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "1. Explica por qué un mismo territorio puede formar parte de distintas regiones al mismo tiempo.",
+            "2. Indica qué criterio (físico, cultural, económico o político-administrativo) define cada ejemplo: a) Cuenca Amazónica; b) América Latina; c) Región de Los Ríos; d) Zona vitivinícola del Valle Central.",
+            "3. Nombra las tres unidades territoriales en que se divide administrativamente Chile (de mayor a menor).",
+            "4. ¿En qué se diferencia una **región homogénea** de una **región funcional**?"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Síntesis y solucionario",
+      "subtituloIndice": "Resumen del OA 20 y respuestas verificadas",
+      "textoVoz": "Revisa tus respuestas antes de pasar al Aula.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Claves para el examen"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Una región se define según criterios físicos, culturales, económicos o político-administrativos.",
+            "Chile se divide administrativamente en 16 regiones, 56 provincias y 346 comunas.",
+            "América puede dividirse físicamente (Norte, Centro, Sur) o culturalmente (Anglosajona y Latina)."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas de la práctica (página 8)"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Pregunta",
+            "Respuesta esperada"
+          ],
+          "filas": [
+            [
+              "1. Múltiples regiones",
+              "Porque las regiones dependen del criterio elegido (clima, economía, cultura o administración estatal), cuyos límites se superponen."
+            ],
+            [
+              "2. Clasificación",
+              "a) Físico/natural; b) Cultural; c) Político-administrativo; d) Económico."
+            ],
+            [
+              "3. Chile",
+              "Región -> Provincia -> Comuna."
+            ],
+            [
+              "4. Homogénea vs. funcional",
+              "La homogénea comparte un rasgo uniforme; la funcional se organiza por flujos de transporte, trabajo y servicios en torno a un núcleo urbano."
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

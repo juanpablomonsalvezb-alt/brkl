@@ -1,0 +1,256 @@
+{
+  "id": "his-8b-oa18",
+  "oaId": "his-8b-oa18",
+  "curso": "8.º Básico",
+  "asignatura": "Historia, Geografía y Ciencias Sociales",
+  "capituloEtiqueta": "Capítulo 9 · Derechos Humanos",
+  "fuenteMineduc": "Referencia: Historia, Geografía y Ciencias Sociales 8.º básico, texto del estudiante (Mineduc), guía docente (tomos 1 y 2), texto Santillana y temario oficial de exámenes libres. Redacción, ejemplos y ejercicios propios.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "De 1789 a los Derechos Humanos actuales",
+      "subtituloIndice": "Cómo la Revolución Francesa transformó a los súbditos en ciudadanos",
+      "textoVoz": "En este capítulo analizarás la carta francesa de derechos de 1789 y su proyección actual en los derechos humanos.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "9",
+          "etiquetaUnidad": "Módulo 3 · Formación Ciudadana · OA 18",
+          "titulo": "Carta de 1789 y Derechos Humanos actuales"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "En agosto de 1789, la Asamblea Nacional francesa proclamó que las personas nacen libres e iguales en derechos, sentando las bases políticas y jurídicas de la Declaración Universal de 1948."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Comprender los principios de la Ilustración",
+            "Conocer la desigualdad estamental del Antiguo Régimen"
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Explicar los principios centrales de la Declaración de 1789",
+            "Evaluar sus alcances y limitaciones históricas (como la exclusión de mujeres y esclavizados)",
+            "Vincular 1789 con la carta universal aprobada por la ONU en 1948"
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Antes de 1789, los derechos de una persona dependían del estamento en que nacía. La Declaración proclamó que ciertos derechos pertenecen a la persona por el solo hecho de existir."
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Principios esenciales de la Declaración de 1789",
+      "subtituloIndice": "Libertad, igualdad legal, soberanía nacional y debido proceso",
+      "textoVoz": "Los 17 artículos de 1789 trasladaron directamente las ideas de Locke, Montesquieu, Rousseau y Voltaire a un documento político.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Derechos y garantías proclamados en 1789"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Artículo / principio",
+            "Significado concreto"
+          ],
+          "filas": [
+            [
+              "Art. 1 · Libertad e igualdad",
+              "Toda persona nace libre y con idénticos derechos legales, suprimiendo privilegios hereditarios"
+            ],
+            [
+              "Art. 2 · Derechos naturales",
+              "Libertad personal, seguridad jurídica, propiedad y oposición frente a la tiranía"
+            ],
+            [
+              "Art. 3 · Soberanía de la nación",
+              "El poder pertenece a la nación, nunca a un rey por derecho divino"
+            ],
+            [
+              "Art. 7 y 9 · Debido proceso",
+              "Nadie puede ser detenido arbitrariamente y toda persona se presume inocente hasta probarse su culpa"
+            ],
+            [
+              "Art. 11 · Libertad de expresión",
+              "Comunicar libremente ideas y opiniones, respondiendo por abusos fijados en la ley"
+            ],
+            [
+              "Art. 16 · Constitución y poderes",
+              "Sin garantía de derechos ni separación de poderes, una sociedad carece de verdadera Constitución"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Alcances y limitaciones históricas de 1789",
+      "subtituloIndice": "Un avance revolucionario que dejó luchas pendientes",
+      "textoVoz": "Aunque hablaba en términos universales, en la práctica de 1789 la ciudadanía plena se restringió principalmente a varones propietarios.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "La respuesta de Olympe de Gouges (1791)"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En 1791, **Olympe de Gouges** publicó un manifiesto exigiendo derechos políticos iguales para las mujeres y ciudadanas, denunciando que las mujeres habían sido excluidas de la ciudadanía política pese a compartir deberes y luchas. Asimismo, en las colonias caribeñas como Haití, personas esclavizadas lucharon para exigir que la libertad proclamada en París se aplicara también a ellas."
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "De la carta de 1789 a la carta universal de la ONU (1948)",
+      "subtituloIndice": "Cómo se amplió el concepto tras la Segunda Guerra Mundial",
+      "textoVoz": "Tras las atrocidades del siglo XX, la ONU aprobó en 1948 una carta verdaderamente universal para toda la humanidad.",
+      "bloques": [
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Aspecto",
+            "Declaración de 1789 (Francia)",
+            "Declaración Universal de 1948 (ONU)"
+          ],
+          "filas": [
+            [
+              "Alcance geográfico",
+              "Nacional (Francia), con enorme eco internacional",
+              "Universal: válida para toda persona en cualquier país"
+            ],
+            [
+              "Sujetos incluidos",
+              "En la práctica inicial, principalmente varones ciudadanos",
+              "Sin distinción de sexo, raza, idioma, religión u origen"
+            ],
+            [
+              "Tipos de derechos",
+              "Derechos civiles y políticos (libertad, voto, debido proceso)",
+              "Suma derechos económicos, sociales y culturales (educación, salud, trabajo digno)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Características de los Derechos Humanos hoy",
+      "subtituloIndice": "Cinco principios que los protegen en Chile y el mundo",
+      "textoVoz": "Hoy los derechos humanos gozan de rasgos jurídicos claros que ningún gobierno puede ignorar.",
+      "bloques": [
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "**Universales:** corresponden a todas las personas por igual en cualquier lugar.",
+            "**Inalienables:** nadie puede venderlos, renunciar a ellos ni ser despojado arbitrariamente.",
+            "**Indivisibles e interdependientes:** todos son igualmente necesarios (ej. sin educación ni salud se debilita la libertad política).",
+            "**Imprescriptibles:** nunca caducan con el paso del tiempo."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Vigencia en la vida escolar y ciudadana de Chile",
+      "subtituloIndice": "Cómo se expresan en la Constitución y leyes chilenas",
+      "textoVoz": "Muchos derechos que ejerces a diario nacieron en 1789 y se ampliaron en 1948 y en la Convención sobre los Derechos del Niño (1989).",
+      "bloques": [
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Reconocer un principio de 1789 en un caso actual",
+          "enunciado": "En un juicio actual en Chile, una persona acusada de un delito tiene derecho a defensa legal y no puede ser declarada culpable sin pruebas ante un tribunal imparcial.",
+          "pasos": [
+            "Conexión directa: corresponde a la **presunción de inocencia** y al **debido proceso** consagrados en 1789 y ratificados en 1948.",
+            "Con esta evidencia histórica confirmamos la interpretación del proceso."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Deberes ciudadanos y respeto mutuo",
+      "subtituloIndice": "Mis derechos conviven con los derechos de los demás",
+      "textoVoz": "Ya en 1789 se estableció que la libertad consiste en hacer todo aquello que no dañe a otro.",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Ejercer la libertad de expresión en redes sociales o en la sala de clases exige responsabilidad: opinar sin discriminar, sin difundir calumnias y respetando la dignidad de todas las personas."
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Práctica nueva sobre Derechos del Hombre y Derechos Humanos",
+      "subtituloIndice": "Resuelve las cuatro actividades",
+      "textoVoz": "Comprueba tu análisis histórico y ciudadano.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Actividades"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "1. Menciona tres principios políticos o jurídicos proclamados en la Declaración de 1789.",
+            "2. ¿Qué limitación histórica de 1789 denunció **Olympe de Gouges** en 1791?",
+            "3. Señala dos diferencias entre la carta francesa de 1789 y el texto universal de la ONU de 1948.",
+            "4. Explica qué significa que los derechos humanos sean **universales** e **inalienables**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Síntesis y solucionario",
+      "subtituloIndice": "Resumen del OA 18 y respuestas verificadas",
+      "textoVoz": "Revisa tus respuestas antes de pasar al Aula.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Claves para el examen"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "La Declaración de 1789 plasmó el ideario ilustrado: libertad, igualdad ante la ley, soberanía nacional, libertad de expresión y presunción de inocencia.",
+            "Tuvo límites iniciales (exclusión de mujeres y esclavizados) que motivaron luchas posteriores.",
+            "La carta universal de la ONU (1948) extendió estos derechos a toda la humanidad e incorporó derechos sociales como educación y salud."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas de la práctica (página 8)"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Pregunta",
+            "Respuesta esperada"
+          ],
+          "filas": [
+            [
+              "1. Principios 1789",
+              "Igualdad ante la ley, soberanía nacional, separación de poderes, libertad de expresión y presunción de inocencia."
+            ],
+            [
+              "2. Olympe de Gouges",
+              "La exclusión de las mujeres de la igualdad política y de la ciudadanía plena."
+            ],
+            [
+              "3. 1789 vs. 1948",
+              "1948 tiene alcance mundial sin distinción de sexo ni origen, e incorpora derechos económicos, sociales y culturales (educación, salud, trabajo)."
+            ],
+            [
+              "4. Rasgos",
+              "Universales: rigen para toda persona sin excepción. Inalienables: no pueden quitarse ni transferirse."
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,255 @@
+{
+  "id": "his-8b-oa21",
+  "oaId": "his-8b-oa21",
+  "curso": "8.º Básico",
+  "asignatura": "Historia, Geografía y Ciencias Sociales",
+  "capituloEtiqueta": "Capítulo 11 · Problemáticas regionales",
+  "fuenteMineduc": "Referencia: Historia, Geografía y Ciencias Sociales 8.º básico, texto del estudiante (Mineduc), guía docente (tomos 1 y 2), texto Santillana y temario oficial de exámenes libres. Redacción, ejemplos y ejercicios propios.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Desafíos y problemáticas de las regiones de Chile",
+      "subtituloIndice": "Conectividad, aislamiento, centralismo, demografía y migración",
+      "textoVoz": "En este capítulo analizarás las problemáticas territoriales de Chile como el aislamiento, el centralismo, los cambios demográficos y la migración.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "11",
+          "etiquetaUnidad": "Módulo 4 · Geografía · OA 21",
+          "titulo": "Conectividad, demografía y desafíos regionales"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "La geografía alargada y diversa de Chile genera oportunidades únicas, pero también brechas importantes entre el centro y las regiones extremas en conectividad, servicios, empleo y demografía."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Reconocer las 16 regiones de Chile y sus macrozonas",
+            "Leer tablas estadísticas y mapas temáticos"
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Evaluar grados de conectividad y aislamiento físico y digital en Chile",
+            "Analizar la relación centro-periferia y campo-ciudad",
+            "Interpretar indicadores demográficos (envejecimiento, natalidad y migración)"
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Comprender los problemas de tu región exige cruzar geografía física, infraestructura de transporte y datos demográficos de la población."
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Conectividad y aislamiento territorial",
+      "subtituloIndice": "Transporte físico y conectividad digital en un país extenso",
+      "textoVoz": "No todas las comunas de Chile acceden con igual facilidad a hospitales, universidades, mercados e internet.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Factores de aislamiento en Chile"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Dimensión",
+            "Ejemplo de desafío regional",
+            "Impacto en la vida cotidiana"
+          ],
+          "filas": [
+            [
+              "Conectividad física",
+              "Regiones extremas como Aysén, Magallanes, zonas cordilleranas e islas (Rapa Nui, Chiloé)",
+              "Altos costos de transporte, dependencia de barcazas o vuelos y demoras en emergencias"
+            ],
+            [
+              "Conectividad digital",
+              "Zonas rurales con baja cobertura de fibra óptica o señal móvil",
+              "Brecha en acceso a educación online, telemedicina y trámites estatales"
+            ],
+            [
+              "Acceso a bienes y servicios",
+              "Escasez de especialistas médicos o educación superior en comunas pequeñas",
+              "Obliga a las familias a trasladarse largas distancias hacia capitales regionales"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Relación centro-periferia y centralismo",
+      "subtituloIndice": "Por qué gran parte de la población y decisiones se concentran en el centro",
+      "textoVoz": "La Región Metropolitana concentra cerca del 40 % de la población nacional, gran parte del comercio y sedes institucionales.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Efectos del centralismo y la relación campo-ciudad"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "**Migración interna hacia grandes ciudades:** jóvenes de regiones o zonas rurales emigran buscando estudios universitarios y empleo diversificado.",
+            "**Sobrecarga urbana en el centro:** congestión vehicular, encarecimiento de la vivienda y contaminación atmosférica en grandes metrópolis.",
+            "**Despoblamiento rural:** envejecimiento de localidades campesinas y pérdida de oficios locales."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Indicadores demográficos clave en Chile",
+      "subtituloIndice": "Natalidad, mortalidad, envejecimiento y pirámides de población",
+      "textoVoz": "Los censos y estadísticas del INE muestran que Chile atraviesa una rápida transición hacia una población más envejecida.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Tendencias demográficas actuales y sus necesidades"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Indicador",
+            "Tendencia en Chile",
+            "Desafío para las regiones"
+          ],
+          "filas": [
+            [
+              "Esperanza de vida",
+              "Alta (sobre 80 años en promedio)",
+              "Mayor demanda de salud geriátrica, pensiones y espacios accesibles"
+            ],
+            [
+              "Tasa de natalidad",
+              "En descenso sostenido",
+              "Menor población escolar en ciertas comunas y menor fuerza laboral futura"
+            ],
+            [
+              "Distribución por edad",
+              "Base de la pirámide más angosta y cúspide más ancha",
+              "Planificar servicios equilibrando niñez y personas mayores"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Migración interna e internacional en las regiones",
+      "subtituloIndice": "Oportunidades y desafíos para el mercado laboral y los servicios",
+      "textoVoz": "Las personas migran buscando trabajo, seguridad, estudios o reunificación familiar, transformando la demografía regional.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Impacto multidimensional de la migración"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En regiones del norte (como Tarapacá y Antofagasta) y en la Región Metropolitana, la migración internacional e interna ha aportado fuerza laboral joven, diversidad cultural y emprendimiento. Al mismo tiempo, exige planificar mejor la oferta de vivienda, cupos escolares, atención primaria de salud e integración comunitaria."
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Leer mapas y datos regionales con criterio",
+      "subtituloIndice": "Cruzar densidad poblacional con infraestructura",
+      "textoVoz": "Un mapa temático permite detectar en segundos dónde se concentran las brechas territoriales.",
+      "bloques": [
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Interpretar un caso regional",
+          "enunciado": "Una comuna cordillerana de Aysén tiene baja densidad poblacional (menos de 1 hab/km²), un solo camino pavimentado y 35 % de población mayor de 60 años.",
+          "pasos": [
+            "Necesidad 1: asegurar conectividad terrestre/digital confiable y abastecimiento invernal.",
+            "Necesidad 2: fortalecer postas rurales con telemedicina y transporte subsidiado para adultos mayores."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Descentralización: propuestas para equilibrar el país",
+      "subtituloIndice": "Cómo fortalecer las regiones frente al centralismo",
+      "textoVoz": "Desde 2021 la elección democrática de Gobernadores Regionales busca acercar las decisiones presupuestarias a cada territorio.",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Otras medidas clave incluyen invertir en universidades e investigación regional, expandir fibra óptica austral y rural, mejorar el transporte público intercomunal y fomentar polos productivos fuera de Santiago."
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Práctica nueva sobre problemáticas regionales",
+      "subtituloIndice": "Resuelve las cuatro actividades",
+      "textoVoz": "Aplica conceptos de conectividad, centralismo y demografía.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Actividades"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "1. Explica con un ejemplo concreto cómo el **aislamiento geográfico** afecta el acceso a la salud o la educación en una región extrema o rural.",
+            "2. ¿Qué significa el problema **centro-periferia (centralismo)** en Chile y menciona una consecuencia para Santiago y una para las regiones?",
+            "3. Si la población de una región presenta baja natalidad y alta esperanza de vida, ¿qué dos necesidades públicas crecerán en los próximos años?",
+            "4. Señala un aporte y un desafío de planificación que genera la llegada de población migrante a una ciudad regional."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Síntesis y solucionario",
+      "subtituloIndice": "Resumen del OA 21 y respuestas verificadas",
+      "textoVoz": "Revisa tus respuestas antes de pasar al Aula.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Claves para el examen"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "El aislamiento físico y digital genera brechas en acceso a salud, educación, bienes y empleo.",
+            "El centralismo concentra población y decisiones en el centro, impulsando migración campo-ciudad.",
+            "El envejecimiento demográfico y la migración exigen planificar servicios públicos adaptados a cada región."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas de la práctica (página 8)"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Pregunta",
+            "Respuesta esperada"
+          ],
+          "filas": [
+            [
+              "1. Aislamiento",
+              "Familias de islas o localidades de Aysén deben viajar horas o depender de barcazas/vuelos para atenderse con médicos especialistas o acceder a educación superior."
+            ],
+            [
+              "2. Centralismo",
+              "Concentración demográfica, económica y política en la capital. En Santiago genera congestión y alto costo de vivienda; en regiones provoca fuga de jóvenes y menor oferta de servicios."
+            ],
+            [
+              "3. Demografía",
+              "Mayor demanda de salud para personas mayores, pensiones, cuidados y accesibilidad urbana."
+            ],
+            [
+              "4. Migración",
+              "Aporte: mano de obra joven y diversidad cultural. Desafío: ampliar oportunamente vivienda, escuelas y atención de salud."
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

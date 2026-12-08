@@ -1,0 +1,294 @@
+{
+  "id": "his-8b-oa22",
+  "oaId": "his-8b-oa22",
+  "curso": "8.º Básico",
+  "asignatura": "Historia, Geografía y Ciencias Sociales",
+  "capituloEtiqueta": "Capítulo 12 · Desarrollo y sustentabilidad",
+  "fuenteMineduc": "Referencia: Historia, Geografía y Ciencias Sociales 8.º básico, texto del estudiante (Mineduc), guía docente (tomos 1 y 2), texto Santillana y temario oficial de exámenes libres. Redacción, ejemplos y ejercicios propios.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Desarrollo humano y desarrollo sustentable en Chile",
+      "subtituloIndice": "Crecer económicamente cuidando a las personas y al medioambiente",
+      "textoVoz": "En este capítulo aplicarás los conceptos de Índice de Desarrollo Humano, ventajas comparativas, mercados internacionales y desarrollo sustentable a las regiones de Chile.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "12",
+          "etiquetaUnidad": "Módulo 4 · Geografía · OA 22",
+          "titulo": "Desarrollo humano, economía regional y sustentabilidad"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "El desarrollo de una región no se mide solo por cuánto dinero produce: exige evaluar el bienestar integral de quienes habitan allí y si sus actividades económicas protegen los ecosistemas para las futuras generaciones."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Reconocer recursos naturales renovables y no renovables de Chile",
+            "Analizar problemáticas regionales de conectividad y población"
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Interpretar el Índice de Desarrollo Humano (IDH) en sus tres dimensiones",
+            "Explicar ventajas comparativas, diversidad productiva e inserción internacional",
+            "Evaluar conflictos socioambientales desde el desarrollo sustentable"
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Crecimiento económico no basta",
+          "parrafos": [
+            "El **crecimiento económico** mide el aumento de bienes y dinero producidos (PIB); el **desarrollo** incorpora además educación, salud, equidad y cuidado ambiental."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "El Índice de Desarrollo Humano (IDH)",
+      "subtituloIndice": "Tres dimensiones para medir calidad de vida más allá del ingreso",
+      "textoVoz": "Creado por el PNUD (organismo de la ONU dedicado al desarrollo), el IDH evalúa entre 0 y 1 el bienestar de la población.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Las tres dimensiones del IDH"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Dimensión",
+            "Qué mide",
+            "Ejemplo de indicador"
+          ],
+          "filas": [
+            [
+              "Salud (vida larga y saludable)",
+              "Calidad y acceso sanitario",
+              "Esperanza de vida al nacer"
+            ],
+            [
+              "Educación (conocimiento)",
+              "Acceso y permanencia escolar",
+              "Años promedio y años esperados de escolaridad"
+            ],
+            [
+              "Nivel de vida digno (ingreso)",
+              "Capacidad material de satisfacer necesidades",
+              "Ingreso nacional bruto per cápita"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Comparar el IDH entre distintas regiones o comunas de Chile revela desigualdades internas que el promedio nacional oculta."
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Ventajas comparativas y diversidad productiva regional",
+      "subtituloIndice": "Por qué cada macrozona de Chile se especializa en distintos rubros",
+      "textoVoz": "Las condiciones de clima, relieve y recursos dotan a cada región de fortalezas específicas para producir.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Especialización productiva en Chile"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Macrozona",
+            "Ventaja comparativa principal",
+            "Productos de inserción internacional"
+          ],
+          "filas": [
+            [
+              "Norte Grande",
+              "Abundantes yacimientos minerales y altísima radiación solar",
+              "Cobre, litio, yodo y energía solar"
+            ],
+            [
+              "Norte Chico y Zona Central",
+              "Clima mediterráneo y valles fértiles",
+              "Fruta fresca (uvas, cerezas), vino, industria alimentaria y servicios"
+            ],
+            [
+              "Zona Sur",
+              "Clima templado lluvioso, bosques y praderas",
+              "Ganadería lechera, industria forestal, salmón y turismo lacustre"
+            ],
+            [
+              "Zona Austral",
+              "Patagonia, fiordos, vientos intensos y cercanía antártica",
+              "Turismo de naturaleza, ganadería ovina, pesca y energía eólica / hidrógeno verde"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Inserción en mercados internacionales y valor agregado",
+      "subtituloIndice": "El desafío de diversificar más allá de materias primas",
+      "textoVoz": "Exportar recursos naturales sin elaborar expone a las regiones a caídas bruscas de precios mundiales.",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Chile posee numerosos tratados de libre comercio que conectan sus regiones con Asia, Europa y América. Sin embargo, depender excesivamente de pocas materias primas (como cobre en bruto o celulosa) genera vulnerabilidad. Agregar **valor agregado** (innovación, tecnología, energías limpias y procesamiento local) fortalece la economía regional."
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Desarrollo sustentable: equilibrio entre tres pilares",
+      "subtituloIndice": "Satisfacer necesidades hoy sin destruir el mañana",
+      "textoVoz": "El desarrollo sustentable exige armonizar viabilidad económica, justicia social y protección ecológica.",
+      "bloques": [
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Los tres pilares de la sustentabilidad",
+            "pie": "Si falla uno de los tres pilares, el desarrollo deja de ser sustentable.",
+            "nodos": [
+              {
+                "titulo": "Pilar económico",
+                "detalle": "Generar empleo estable, innovación y riqueza regional."
+              },
+              {
+                "titulo": "Pilar social",
+                "detalle": "Asegurar salud, educación, equidad y participación comunitaria."
+              },
+              {
+                "titulo": "Pilar ambiental",
+                "detalle": "Proteger agua, suelos, aire y biodiversidad para las futuras generaciones."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Problemas socioambientales en regiones de Chile",
+      "subtituloIndice": "Evaluar críticamente los costos ecológicos de la producción",
+      "textoVoz": "Casi todas las regiones chilenas enfrentan tensiones concretas entre actividad productiva y cuidado ambiental.",
+      "bloques": [
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Problemática ambiental",
+            "Zonas afectadas frecuentes",
+            "Desafío de sustentabilidad"
+          ],
+          "filas": [
+            [
+              "Escasez hídrica y megasequía",
+              "Norte Chico y Zona Central",
+              "Priorizar consumo humano, tecnificar riego y proteger glaciares y cuencas"
+            ],
+            [
+              "Contaminación del aire por leña o industrias",
+              "Ciudades del centro-sur (ej. Temuco, Osorno, Coyhaique) y zonas industriales",
+              "Aislación térmica de viviendas, calefacción limpia y normas estrictas de emisión"
+            ],
+            [
+              "Presión sobre bordes costeros y biodiversidad",
+              "Fiordos del sur y humedales costeros",
+              "Regular acuicultura, proteger humedales urbanos y reducir residuos plásticos"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Evaluar un proyecto regional con criterio sustentable",
+      "subtituloIndice": "Cómo fundamentar un juicio crítico equilibrado",
+      "textoVoz": "Ante un proyecto productivo, conviene evaluar sus beneficios económicos junto a sus impactos sociales y ecológicos.",
+      "bloques": [
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Parque eólico en la Patagonia",
+          "enunciado": "Se propone instalar un parque de energía eólica que genera electricidad limpia y empleos técnicos locales, pero se ubica cerca de una ruta de aves migratorias.",
+          "pasos": [
+            "Análisis sustentable: aporta energía renovable (positivo), pero exige estudios de impacto ambiental y reubicación de torres para no dañar la fauna.",
+            "Juicio crítico: el proyecto solo es sustentable si resguarda la biodiversidad además de producir energía limpia."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Práctica nueva sobre desarrollo y sustentabilidad",
+      "subtituloIndice": "Resuelve las cuatro actividades",
+      "textoVoz": "Aplica IDH, ventajas comparativas y desarrollo sustentable a casos reales de Chile.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Actividades"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "1. ¿Cuáles son las **tres dimensiones** que mide el Índice de Desarrollo Humano (IDH)?",
+            "2. Da dos ejemplos de **ventajas comparativas** de regiones chilenas que permiten su inserción en mercados internacionales.",
+            "3. Explica por qué el crecimiento económico por sí solo no equivale necesariamente a **desarrollo sustentable**.",
+            "4. Identifica un problema medioambiental presente en tu región (o en Chile) y propón una medida concreta para enfrentarlo."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Síntesis y solucionario",
+      "subtituloIndice": "Resumen del OA 22 y respuestas verificadas",
+      "textoVoz": "Revisa tus respuestas antes de pasar al Aula.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Claves para el examen"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "El **IDH** mide desarrollo combinando salud, educación e ingreso digno.",
+            "Las **ventajas comparativas** explican la especialización productiva regional, pero conviene diversificar y sumar valor agregado.",
+            "El **desarrollo sustentable** equilibra economía, bienestar social y protección ambiental pensando en futuras generaciones."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas de la práctica (página 8)"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Pregunta",
+            "Respuesta esperada"
+          ],
+          "filas": [
+            [
+              "1. Dimensiones IDH",
+              "Salud (esperanza de vida), educación (escolaridad) y nivel de vida digno (ingreso)."
+            ],
+            [
+              "2. Ventajas comparativas",
+              "Radiación solar y cobre/litio en el Norte Grande; clima mediterráneo para fruta y vino en la Zona Central; vientos y turismo en Patagonia."
+            ],
+            [
+              "3. Crecimiento vs. sustentabilidad",
+              "Porque producir más dinero puede ocurrir agotando el agua, contaminando el aire o aumentando desigualdades, lo que compromete el bienestar futuro."
+            ],
+            [
+              "4. Propuesta (modelo)",
+              "Contaminación por leña en el sur: mejorar aislación térmica de viviendas y subsidiar calefacción limpia; o sequía: tecnificar riego y proteger cuencas."
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}
