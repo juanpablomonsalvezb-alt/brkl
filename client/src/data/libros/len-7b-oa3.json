@@ -1,0 +1,571 @@
+{
+  "id": "len-7b-oa3",
+  "oaId": "len-7b-oa3",
+  "curso": "7.º Básico",
+  "asignatura": "Lengua y Literatura",
+  "capituloEtiqueta": "Capítulo 1 · Analizar narraciones",
+  "fuenteMineduc": "Currículum Mineduc, Lengua y Literatura 7.º Básico, OA 3. Referencia: Texto del Estudiante Mineduc.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Leer narraciones",
+      "subtituloIndice": "Qué vas a analizar",
+      "textoVoz": "En esta guía vas a desarmar un relato para entender cómo está construido y qué dice sobre las personas.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "01",
+          "etiquetaUnidad": "Módulo 1 · OA 3",
+          "titulo": "Analizar narraciones"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Un buen lector no se queda en lo que pasa. Pregunta por qué pasa, quién lo cuenta, en qué orden y qué cambia en los personajes."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Reconocer personajes, lugar y tiempo de un cuento.",
+            "Resumir un relato con tus palabras.",
+            "Decir qué parte te llamó la atención."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Identificar el conflicto y explicar su efecto.",
+            "Analizar personajes, ambiente, narrador y orden temporal.",
+            "Relacionar el relato con tu mundo y con otras obras."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Analizar significa **separar un texto en sus partes** y explicar cómo cada una aporta al sentido total. No basta con nombrar un elemento: hay que decir **para qué sirve** en ese relato y apoyarlo con una cita o un hecho."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Los elementos que vas a observar",
+            "pie": "Cada uno responde una pregunta distinta sobre el mismo relato.",
+            "nodos": [
+              {
+                "titulo": "Conflicto",
+                "detalle": "¿Qué rompe el equilibrio?"
+              },
+              {
+                "titulo": "Personajes",
+                "detalle": "¿Quiénes son y cómo cambian?"
+              },
+              {
+                "titulo": "Narrador",
+                "detalle": "¿Quién cuenta y cuánto sabe?"
+              },
+              {
+                "titulo": "Tiempo",
+                "detalle": "¿En qué orden se cuenta?"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "La fórmula de un buen análisis",
+          "parrafos": [
+            "**Afirmación** (lo que sostienes), **evidencia** (lo que dice el texto) y **explicación** (por qué esa evidencia demuestra tu idea)."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Un relato modelo",
+      "subtituloIndice": "El cuento que usaremos",
+      "textoVoz": "Lee el cuento dos veces. En la segunda, marca dónde empieza el problema.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Lectura"
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "El reloj de la caleta",
+          "parrafos": [
+            "Cuando encontré el reloj de mi abuelo en el fondo del cajón, estaba detenido en las cinco y veinte. Mi madre me pidió que no lo tocara, y yo, que tenía doce años y poca paciencia, me lo guardé en el bolsillo.",
+            "Tres inviernos antes, el abuelo Jacinto me había llevado a la caleta antes del amanecer. Me enseñó a leer las nubes y me dijo que un pescador no sale cuando el mar avisa. Yo asentí sin escuchar.",
+            "La tarde del reloj, mis amigos propusieron cruzar en bote hasta el islote. El cielo estaba bajo y las gaviotas volaban tierra adentro. Quise decir que no, pero Bruno se rio antes de que yo abriera la boca, y me subí.",
+            "A mitad de camino sentí el reloj contra la pierna. Miré las nubes, miré a Bruno y dije que volvíamos. Remé de regreso aunque me llamaron cobarde. Una hora después, la marejada cubrió el islote entero. Esa noche mi madre no preguntó por el reloj. Lo puso sobre la mesa, le dio cuerda y me lo devolvió andando."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué crees que el reloj vuelve a funcionar al final?",
+          "respuesta": "Porque marca un **cambio en el protagonista**: ahora actúa como le enseñó el abuelo. La madre lo reconoce al entregarle el reloj. El texto no lo dice: hay que inferirlo."
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "El conflicto",
+      "subtituloIndice": "Qué mueve la historia",
+      "textoVoz": "El conflicto es el motor del relato. Sin él, no hay nada que contar.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Estructura y conflicto"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un relato suele partir de una **situación inicial** estable. Algo la altera y aparece el **conflicto**: un choque de intereses, fuerzas o deseos que crece hasta un punto de máxima tensión, el **clímax**. El **desenlace** deja una situación distinta de la inicial."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Recorrido de El reloj de la caleta",
+            "pie": "El orden lógico de los hechos, sin importar cómo se cuentan.",
+            "pasos": [
+              {
+                "etiqueta": "Inicio",
+                "expresion": "Lección del abuelo",
+                "detalle": "El niño oye sin escuchar"
+              },
+              {
+                "etiqueta": "Conflicto",
+                "expresion": "Salir o no salir",
+                "detalle": "Presión de los amigos"
+              },
+              {
+                "etiqueta": "Clímax",
+                "expresion": "Decide volver",
+                "detalle": "Enfrenta la burla"
+              },
+              {
+                "etiqueta": "Desenlace",
+                "expresion": "El reloj anda",
+                "detalle": "La madre reconoce el cambio"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Tipo de conflicto",
+            "En qué consiste",
+            "Caso posible"
+          ],
+          "filas": [
+            [
+              "Entre personajes",
+              "Chocan voluntades distintas",
+              "Dos hermanos quieren la misma herencia"
+            ],
+            [
+              "Con una fuerza externa",
+              "El personaje enfrenta algo ajeno",
+              "Una expedición atrapada por la nieve"
+            ],
+            [
+              "Interno",
+              "Dos deseos o ideas luchan dentro de alguien",
+              "Decir la verdad o conservar una amistad"
+            ],
+            [
+              "Con la sociedad",
+              "El personaje choca con normas o costumbres",
+              "Una joven quiere estudiar y su pueblo lo prohíbe"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Identificar el conflicto",
+          "enunciado": "¿Cuál es el conflicto principal del cuento modelo?",
+          "pasos": [
+            "El mar muestra señales de peligro y los amigos quieren salir igual.",
+            "El protagonista duda: quiere decir que no, pero teme la risa de Bruno.",
+            "El conflicto principal es **interno**: la prudencia aprendida contra el deseo de ser aceptado."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Confundir el conflicto con el tema. El conflicto es lo que ocurre (subir o no al bote); el **tema** es la idea de fondo (crecer es atreverse a decidir)."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Los personajes",
+      "subtituloIndice": "Rasgos, papel y evolución",
+      "textoVoz": "Un personaje se conoce por lo que hace, dice, piensa y por lo que otros dicen de él.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Analizar personajes"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Según su importancia, un personaje es **principal** (la historia gira en torno a él) o **secundario**. Según su papel, el **protagonista** busca algo y el **antagonista**, que puede ser una persona o una fuerza, se lo dificulta. Según su transformación, es **dinámico** si cambia y **estático** si permanece igual."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Dónde mirar",
+            "Pregunta",
+            "En el cuento"
+          ],
+          "filas": [
+            [
+              "Acciones",
+              "¿Qué decide hacer?",
+              "Se guarda el reloj y luego regresa remando"
+            ],
+            [
+              "Palabras",
+              "¿Qué dice o calla?",
+              "Calla al principio; después dice que volvían"
+            ],
+            [
+              "Pensamientos",
+              "¿Qué siente por dentro?",
+              "Quiso negarse antes de subir"
+            ],
+            [
+              "Relaciones",
+              "¿Cómo influyen otros?",
+              "El abuelo lo guía; Bruno lo presiona"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Evolución",
+          "enunciado": "¿Cambia el narrador protagonista?",
+          "pasos": [
+            "**Antes:** impaciente, asiente sin escuchar y cede ante la risa ajena.",
+            "**Hecho que provoca el cambio:** el roce del reloj le recuerda la lección.",
+            "**Después:** decide por su cuenta aunque lo insulten. Es un personaje **dinámico**."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Motivación",
+          "parrafos": [
+            "Pregunta siempre **qué quiere** el personaje y **qué teme**. De esa tensión salen sus decisiones y buena parte del sentido del relato."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Ambiente y costumbres",
+      "subtituloIndice": "El mundo del relato",
+      "textoVoz": "El ambiente no es un decorado: influye en lo que los personajes pueden hacer y sentir.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ambiente"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El **ambiente físico** es el lugar y el momento. El **ambiente psicológico** es la atmósfera emocional: tensión, calma, nostalgia. El **ambiente social** reúne costumbres, creencias, oficios y reglas del grupo en que viven los personajes."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Tipo",
+            "Pista en el cuento",
+            "Efecto en el sentido"
+          ],
+          "filas": [
+            [
+              "Físico",
+              "Caleta, bote, islote, cielo bajo",
+              "El mar es una amenaza real"
+            ],
+            [
+              "Social",
+              "Oficio de pescador que se hereda",
+              "El saber del abuelo vale como regla de vida"
+            ],
+            [
+              "Psicológico",
+              "Burlas, silencio, cielo cargado",
+              "Crece la tensión antes de decidir"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Muchos relatos muestran costumbres distintas de las tuyas. Antes de juzgarlas, pregúntate qué **función** cumplen en esa comunidad y qué valores expresan: respeto por los mayores, solidaridad, honor, obediencia."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Cómo cambiaría el cuento si ocurriera en una piscina temperada de una ciudad?",
+          "respuesta": "Desaparecería el peligro del mar y el saber del abuelo perdería sentido. Eso prueba que el ambiente **condiciona el conflicto**."
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "El narrador",
+      "subtituloIndice": "Quién cuenta la historia",
+      "textoVoz": "El narrador no es el autor. Es una voz creada para contar.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Narrador y autor"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El **autor** es la persona real que escribe. El **narrador** es una voz inventada que relata desde dentro o desde fuera de la historia. Una autora adulta puede crear un narrador niño, anciano o incluso un animal."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Narrador",
+            "Persona gramatical",
+            "Cuánto sabe"
+          ],
+          "filas": [
+            [
+              "Protagonista",
+              "Primera: yo remé",
+              "Su propia experiencia"
+            ],
+            [
+              "Testigo",
+              "Primera: yo lo vi",
+              "Lo que observa de otros"
+            ],
+            [
+              "Omnisciente",
+              "Tercera: él pensó",
+              "Todo, incluso pensamientos"
+            ],
+            [
+              "Observador",
+              "Tercera: él salió",
+              "Solo lo que se puede ver y oír"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Efecto del narrador",
+          "enunciado": "¿Qué aporta que el protagonista cuente su historia?",
+          "pasos": [
+            "La narración usa «encontré», «sentí», «miré»: es un narrador **protagonista**.",
+            "El lector conoce la duda interna, pero no lo que piensa Bruno.",
+            "Además, narra en pasado: el adulto recuerda y puede reconocer que entonces tenía «poca paciencia».",
+            "Efecto: la historia se siente como una **confesión** y la enseñanza parece vivida."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Escribir «el autor se guardó el reloj». Quien lo guarda es el **narrador personaje**, no la persona que escribió el cuento."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Orden del tiempo",
+      "subtituloIndice": "Saltos al pasado y al futuro",
+      "textoVoz": "Un relato puede contar los hechos en un orden distinto de como ocurrieron.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Disposición temporal"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Si los hechos se cuentan en el orden en que sucedieron, el relato es **lineal**. Cuando se vuelve atrás para contar algo anterior hay una **analepsis** o retroceso. Cuando se adelanta algo que pasará después hay una **prolepsis** o anticipación. También se puede empezar en medio de la acción."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Orden contado y orden real",
+            "pie": "El párrafo del abuelo es anterior, aunque se lea en segundo lugar.",
+            "pasos": [
+              {
+                "etiqueta": "Contado 1",
+                "expresion": "Halla el reloj",
+                "detalle": "Presente del relato"
+              },
+              {
+                "etiqueta": "Contado 2",
+                "expresion": "Lección en la caleta",
+                "detalle": "Tres inviernos antes"
+              },
+              {
+                "etiqueta": "Contado 3",
+                "expresion": "Salida en bote",
+                "detalle": "Regresa al presente"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Para qué sirve el retroceso",
+          "enunciado": "¿Qué logra el segundo párrafo?",
+          "pasos": [
+            "La marca «Tres inviernos antes» y la forma «había llevado» indican un salto al pasado.",
+            "Explica por qué el reloj y las nubes importan tanto.",
+            "Prepara el momento en que el protagonista recuerda la lección y decide volver."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Marcas que anuncian saltos: «años atrás», «recordó que», «mucho después sabría», o cambios de tiempo verbal como **había salido** (antes de otro pasado) y **volvería** (después)."
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Relacionar y valorar",
+      "subtituloIndice": "Conectar con otras obras y con tu vida",
+      "textoVoz": "Comprender a fondo incluye comparar y formar una opinión fundamentada.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Conexiones"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Muchas obras comparten **temas**, tipos de personajes o conflictos: el viaje que transforma, el sabio que aconseja, la presión del grupo. Comparar permite ver qué tiene de particular cada una."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Aspecto",
+            "El reloj de la caleta",
+            "Fábula de la liebre y la tortuga"
+          ],
+          "filas": [
+            [
+              "Presión",
+              "Los amigos se burlan",
+              "La liebre se burla"
+            ],
+            [
+              "Virtud premiada",
+              "Prudencia",
+              "Constancia"
+            ],
+            [
+              "Cambio del protagonista",
+              "Sí, madura",
+              "La tortuga no cambia"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Para **opinar sobre un personaje** no basta con «me gustó». Di si su decisión fue acertada, da una razón, apóyala con un hecho y considera qué podría responder alguien en desacuerdo."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Párrafo de análisis",
+          "enunciado": "¿Fue valiente volver?",
+          "pasos": [
+            "**Afirmación:** volver fue un acto de valentía.",
+            "**Evidencia:** el protagonista remó de regreso «aunque me llamaron cobarde».",
+            "**Explicación:** aceptar la burla era para él más difícil que seguir, y por eso decidir en contra del grupo exigía coraje."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Práctica",
+      "subtituloIndice": "Un relato nuevo",
+      "textoVoz": "Lee el relato y responde en tu cuaderno antes de mirar las respuestas.",
+      "bloques": [
+        {
+          "tipo": "recuadro",
+          "titulo": "La última función",
+          "parrafos": [
+            "Dicen en el barrio que la señora Amelia cerrará el cine el domingo. Ella barre la sala como cada noche, aunque hace meses que nadie compra boletos y sabe que no podrá pagar la luz.",
+            "Piensa en 1974, cuando las filas daban la vuelta a la esquina y su marido cortaba entradas silbando.",
+            "Su hijo le ha pedido que venda el proyector. Ella quiere ayudarlo, pero no soporta imaginar la cabina vacía. El domingo abre las puertas sin cobrar. Entran los vecinos, y al encender la máquina, Amelia anuncia que la regalará a la escuela."
+          ]
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "¿Qué tipo de narrador tiene el relato? Cita una marca.",
+            "Describe el conflicto principal y clasifícalo.",
+            "¿Hay un retroceso temporal? Indica dónde y qué aporta.",
+            "¿Cómo es el ambiente psicológico al comienzo? Justifica.",
+            "¿Amelia es un personaje dinámico o estático? Explica.",
+            "Propón un tema para el relato y apóyalo con un hecho."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 10,
+      "tituloCorto": "Respuestas",
+      "subtituloIndice": "Comprueba y sintetiza",
+      "textoVoz": "Compara tus respuestas. Lo importante es que cada una tenga apoyo en el texto.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "**Omnisciente**, en tercera persona: sabe lo que Amelia «piensa», «sabe» y «quiere».",
+            "**Interno**: desea ayudar a su hijo vendiendo el proyector, pero no soporta perder lo que el cine significa para ella.",
+            "Sí, al recordar **1974**. Muestra el pasado feliz del cine y explica por qué le cuesta desprenderse.",
+            "**Melancólico**: sala sin público, deudas y una mujer que barre sola.",
+            "**Dinámico**: pasa de aferrarse al proyector a entregarlo a la escuela.",
+            "Respuesta posible: **soltar algo querido puede darle nueva vida**, porque regala la máquina para que otros la usen."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Recuerda",
+            "Pregunta clave"
+          ],
+          "filas": [
+            [
+              "Conflicto",
+              "¿Qué choca con qué?"
+            ],
+            [
+              "Personajes",
+              "¿Qué quieren y cómo cambian?"
+            ],
+            [
+              "Ambiente",
+              "¿Cómo influye en los hechos?"
+            ],
+            [
+              "Narrador",
+              "¿Quién cuenta y cuánto sabe?"
+            ],
+            [
+              "Tiempo",
+              "¿Hay saltos y para qué?"
+            ]
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia para el OA 3. Referencia de alcance: texto escolar Mineduc de la asignatura para 7.º."
+        }
+      ]
+    }
+  ]
+}

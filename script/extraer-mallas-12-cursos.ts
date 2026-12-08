@@ -416,10 +416,10 @@ const MALLA_7B_CURADA: AsignaturaJson[] = [
     slug: "lengua-y-literatura",
     nombre: "Lengua y Literatura",
     oas: [
-      { oaCodigo: "OA 3", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Analizar las narraciones leídas para enriquecer su comprensión, considerando, cuando sea pertinente", nucleoExamen: true, estado: "pendiente" },
-      { oaCodigo: "OA 4", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Analizar los poemas leídos para enriquecer su comprensión, considerando, cuando sea pertinente", nucleoExamen: true, estado: "pendiente" },
-      { oaCodigo: "OA 9", semestre: "S2", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Analizar y evaluar textos de los medios de comunicación, como noticias, reportajes, cartas al director", nucleoExamen: true, estado: "pendiente" },
-      { oaCodigo: "OA 15", semestre: "S2", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Planificar, escribir, revisar, reescribir y editar sus textos en función del contexto, el destinatario y", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 3", oaId: "len-7b-oa3", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Analizar las narraciones leídas para enriquecer su comprensión, considerando, cuando sea pertinente", nucleoExamen: true, estado: "listo" },
+      { oaCodigo: "OA 4", oaId: "len-7b-oa4", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Analizar los poemas leídos para enriquecer su comprensión, considerando, cuando sea pertinente", nucleoExamen: true, estado: "listo" },
+      { oaCodigo: "OA 9", oaId: "len-7b-oa9", semestre: "S2", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Analizar y evaluar textos de los medios de comunicación, como noticias, reportajes, cartas al director", nucleoExamen: true, estado: "listo" },
+      { oaCodigo: "OA 15", oaId: "len-7b-oa15", semestre: "S2", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Planificar, escribir, revisar, reescribir y editar sus textos en función del contexto, el destinatario y", nucleoExamen: true, estado: "listo" },
     ],
   },
   {

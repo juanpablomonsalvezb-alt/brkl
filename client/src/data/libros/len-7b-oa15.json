@@ -1,0 +1,550 @@
+{
+  "id": "len-7b-oa15",
+  "oaId": "len-7b-oa15",
+  "curso": "7.º Básico",
+  "asignatura": "Lengua y Literatura",
+  "capituloEtiqueta": "Capítulo 4 · Planificar, escribir y editar",
+  "fuenteMineduc": "Currículum Mineduc, Lengua y Literatura 7.º Básico, OA 15. Referencia: Texto del Estudiante Mineduc.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Escribir bien",
+      "subtituloIndice": "Un proceso, no un golpe de suerte",
+      "textoVoz": "Nadie escribe perfecto a la primera. Vas a aprender a planificar, redactar, revisar y editar.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "04",
+          "etiquetaUnidad": "Módulo 2 · OA 15",
+          "titulo": "Planificar, escribir y editar"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Un texto eficaz se adapta a quien lo leerá y a lo que quieres lograr, y mejora cada vez que lo revisas."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Escribir párrafos con una idea.",
+            "Usar mayúscula inicial y punto final.",
+            "Corregir algunas faltas de ortografía."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Planificar según propósito, destinatario y contexto.",
+            "Organizar ideas con coherencia y cohesión.",
+            "Revisar, reescribir y editar tus textos."
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "El proceso de escritura",
+            "pie": "Puedes volver atrás cada vez que lo necesites.",
+            "pasos": [
+              {
+                "etiqueta": "Paso 1",
+                "expresion": "Planificar",
+                "detalle": "Decidir y buscar ideas"
+              },
+              {
+                "etiqueta": "Paso 2",
+                "expresion": "Escribir",
+                "detalle": "Hacer el borrador"
+              },
+              {
+                "etiqueta": "Paso 3",
+                "expresion": "Revisar",
+                "detalle": "Mejorar ideas y orden"
+              },
+              {
+                "etiqueta": "Paso 4",
+                "expresion": "Editar",
+                "detalle": "Corregir la forma final"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El proceso es **recursivo**: mientras redactas puedes descubrir que falta información y volver a planificar. Eso no es un error, es parte del oficio."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Meta del capítulo",
+          "parrafos": [
+            "Al final podrás tomar un borrador flojo y convertirlo en un texto claro, ordenado y correcto."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Situación comunicativa",
+      "subtituloIndice": "Para quién y para qué",
+      "textoVoz": "Antes de la primera palabra, decide a quién le hablas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Tres decisiones"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Decisión",
+            "Pregunta",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              "Propósito",
+              "¿Qué quiero lograr?",
+              "Convencer de abrir un taller"
+            ],
+            [
+              "Destinatario",
+              "¿Quién leerá?",
+              "La directora del colegio"
+            ],
+            [
+              "Contexto",
+              "¿Dónde circulará?",
+              "Una carta formal impresa"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El **registro** es el grado de formalidad. A una autoridad se le escribe con registro **formal**: trato de usted, sin muletillas ni abreviaturas de chat. A un amigo se puede usar un registro **informal**."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Adaptar el registro",
+          "enunciado": "Quieres pedir más horas de biblioteca.",
+          "pasos": [
+            "A un compañero: «Oye, ¿firmas para que abran la biblio hasta tarde?».",
+            "A la directora: «Solicitamos que la biblioteca amplíe su horario de atención».",
+            "Cambian el vocabulario, el trato y la estructura; el propósito se mantiene."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Escribes instrucciones para estudiantes de 2.º básico. ¿Cómo adaptas el texto?",
+          "respuesta": "Con **oraciones cortas**, palabras conocidas, pasos numerados y, si se puede, dibujos."
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Planificar",
+      "subtituloIndice": "Generar y ordenar ideas",
+      "textoVoz": "Planificar ahorra tiempo al redactar.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Antes del borrador"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Anota todo lo que sabes del tema, sin ordenar todavía.",
+            "Detecta lo que falta e investiga en fuentes confiables.",
+            "Registra de dónde sacaste cada dato.",
+            "Agrupa las ideas afines y descarta las que no sirven.",
+            "Arma un esquema con el orden de los párrafos."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Párrafo",
+            "Contenido del esquema: más lectura en el colegio"
+          ],
+          "filas": [
+            [
+              "Introducción",
+              "Problema y opinión propia"
+            ],
+            [
+              "Desarrollo 1",
+              "La biblioteca cierra al terminar las clases"
+            ],
+            [
+              "Desarrollo 2",
+              "Muchos no tienen un lugar tranquilo en casa"
+            ],
+            [
+              "Cierre",
+              "Propuesta concreta y agradecimiento"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La estructura depende del género: una **noticia** ordena por importancia; un **cuento**, en inicio, conflicto y desenlace; una **carta de opinión**, en tesis, argumentos y petición; un **texto informativo**, en subtemas."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Fuentes",
+          "parrafos": [
+            "Al usar información ajena, **dilo con tus palabras** o cita entre comillas e indica el autor. Copiar sin reconocerlo es plagio."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Redactar",
+      "subtituloIndice": "Párrafos y coherencia",
+      "textoVoz": "Escribe el borrador sin detenerte en cada falta.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Coherencia"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un texto es **coherente** cuando todas sus partes giran en torno a un mismo tema y las ideas avanzan sin contradecirse. Cada **párrafo** desarrolla una idea principal, expresada en una oración, y la apoya con detalles, ejemplos o razones."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Párrafo con problema",
+          "parrafos": [
+            "La biblioteca es útil. Mi perro se llama Toby. Allí se puede estudiar en silencio. El sábado fui al estadio."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Párrafo corregido",
+          "parrafos": [
+            "La biblioteca es útil porque ofrece un lugar silencioso para estudiar. Además, presta libros que muchas familias no podrían comprar. Por eso, quienes la usan pueden preparar mejor sus tareas."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Qué hacía incoherente al primer párrafo?",
+          "respuesta": "Incluía ideas sobre el **perro** y el **estadio** que no se relacionaban con el tema."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La **introducción** presenta el tema; el **desarrollo** lo explica; la **conclusión** cierra sin agregar asuntos nuevos."
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Cohesión",
+      "subtituloIndice": "Conectores y correferencia",
+      "textoVoz": "La cohesión son los lazos visibles entre oraciones.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Conectores"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Relación",
+            "Conectores",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              "Adición",
+              "además, también, asimismo",
+              "Es barato; además, es sano"
+            ],
+            [
+              "Contraste",
+              "pero, sin embargo, aunque",
+              "Llovía, sin embargo salimos"
+            ],
+            [
+              "Causa",
+              "porque, ya que, puesto que",
+              "No fui porque estaba enfermo"
+            ],
+            [
+              "Consecuencia",
+              "por lo tanto, así que, por eso",
+              "Estudió; por eso aprobó"
+            ],
+            [
+              "Orden",
+              "primero, luego, finalmente",
+              "Primero mezcla, luego hornea"
+            ],
+            [
+              "Ejemplo",
+              "por ejemplo, tal como",
+              "Hay aves, por ejemplo, el chucao"
+            ]
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Correferencia"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La **correferencia** consiste en nombrar de distintas formas algo ya mencionado para no repetirlo: pronombres (él, ella, lo), sinónimos, términos más generales o la omisión del sujeto."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Evitar repeticiones",
+          "enunciado": "«El puma es un felino. El puma vive en la cordillera. El puma caza de noche».",
+          "pasos": [
+            "Se repite tres veces «el puma».",
+            "Versión: «El puma es un felino que vive en la cordillera. Este animal caza de noche»."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Gramática al servicio",
+      "subtituloIndice": "Concordancia, tiempos y puntuación",
+      "textoVoz": "Algunas reglas evitan confusiones.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Revisa estas tres cosas"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Aspecto",
+            "Incorrecto",
+            "Correcto"
+          ],
+          "filas": [
+            [
+              "Concordancia sujeto y verbo",
+              "La gente llegaron tarde",
+              "La gente llegó tarde"
+            ],
+            [
+              "Concordancia género y número",
+              "Las árbol alto",
+              "Los árboles altos"
+            ],
+            [
+              "Haber impersonal",
+              "Habían muchas sillas",
+              "Había muchas sillas"
+            ],
+            [
+              "Tiempos verbales",
+              "Entró y saluda a todos",
+              "Entró y saludó a todos"
+            ],
+            [
+              "Coma en enumeración",
+              "Compré pan queso y té",
+              "Compré pan, queso y té"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Se usa **coma** para separar elementos de una lista, vocativos («Ana, ven») e incisos. No se separa con coma el sujeto de su verbo. El **punto seguido** une ideas cercanas en un párrafo; el **punto aparte** cambia de idea."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Tildes frecuentes",
+          "parrafos": [
+            "Agudas con tilde si terminan en n, s o vocal (camión). Graves con tilde si no terminan así (árbol). Esdrújulas siempre (página). Interrogativos con tilde: qué, cómo, dónde, cuándo."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Confundir **a ver** (mirar) con **haber** (verbo), o **hay** (existe), **ahí** (lugar) y **ay** (queja)."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Revisar y reescribir",
+      "subtituloIndice": "Mejorar el fondo",
+      "textoVoz": "Revisar no es solo buscar faltas: es preguntar si el texto logra su objetivo.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Pauta de revisión"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Pregunta",
+            "Si la respuesta es no"
+          ],
+          "filas": [
+            [
+              "¿Cumple el propósito?",
+              "Replantea la idea central"
+            ],
+            [
+              "¿El destinatario lo entenderá?",
+              "Cambia palabras y explica términos"
+            ],
+            [
+              "¿Cada párrafo tiene una idea?",
+              "Divide o une párrafos"
+            ],
+            [
+              "¿Hay conectores adecuados?",
+              "Muestra la relación entre ideas"
+            ],
+            [
+              "¿Sobra o falta algo?",
+              "Elimina o agrega información"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Deja pasar un rato antes de releer y lee en **voz alta**. Pide a otra persona que te diga qué entendió: si no coincide con lo que querías decir, **reescribe**."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · De borrador a versión mejorada",
+          "enunciado": "Borrador: «queremos biblioteca porque es bueno y es bueno para todos».",
+          "pasos": [
+            "Problemas: sin mayúscula, repite «bueno» y no explica por qué.",
+            "Versión: «Queremos que la biblioteca abra hasta las cinco, porque muchos estudiantes no tienen en casa un espacio tranquilo para hacer sus tareas»."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Editar y publicar",
+      "subtituloIndice": "La versión final",
+      "textoVoz": "Editar cuida la presentación para que el lector no tropiece.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Lista de edición"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Ortografía acentual, literal y puntual.",
+            "Mayúsculas en nombres propios y al inicio de oración.",
+            "Título claro y párrafos separados.",
+            "Márgenes, tamaño de letra y, si corresponde, imágenes con pie.",
+            "Nombre de autor y fuentes consultadas."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Carta final modelo",
+          "parrafos": [
+            "Estimada directora: Solicitamos que la biblioteca extienda su horario hasta las cinco de la tarde.",
+            "Muchos estudiantes no cuentan en su casa con un espacio silencioso. Además, a esa hora todavía hay quienes esperan el transporte.",
+            "Proponemos una marcha blanca de un mes. Agradecemos su atención. Estudiantes de 7.º básico."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El corrector del computador ayuda, pero no distingue entre «el» y «él» en todos los casos ni sabe lo que quisiste decir. La última lectura es **tuya**."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Qué partes tiene la carta modelo?",
+          "respuesta": "Saludo, petición, dos razones, propuesta, agradecimiento y firma."
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Práctica",
+      "subtituloIndice": "Aplica el proceso",
+      "textoVoz": "Trabaja en tu cuaderno y luego compara.",
+      "bloques": [
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Quieres invitar a los apoderados a una feria científica. Indica propósito, destinatario y registro.",
+            "Completa: «Quería ir al parque, ___ empezó a llover».",
+            "Reescribe sin repetir: «Mi hermana toca violín. Mi hermana ensaya los lunes».",
+            "Corrige: «Habían tres perro en la plaza».",
+            "Puntúa: «Lucía trae cuadernos lápices y reglas».",
+            "¿Qué oración sobra en un párrafo sobre reciclaje: «El vidrio se puede fundir muchas veces», «Mi color favorito es el verde», «El papel se separa del resto»?"
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Desafío de escritura",
+          "parrafos": [
+            "Escribe un párrafo de tres oraciones sobre cuidar el agua usando dos conectores."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 10,
+      "tituloCorto": "Respuestas",
+      "subtituloIndice": "Comprueba y sintetiza",
+      "textoVoz": "Hay más de una buena respuesta en varios casos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Propósito: **invitar**. Destinatario: **apoderados**. Registro: **formal** y cordial.",
+            "**pero** (también sirve «sin embargo» con la puntuación adecuada).",
+            "Posible: «Mi hermana toca violín y **ensaya** los lunes».",
+            "«**Había tres perros** en la plaza».",
+            "«Lucía trae cuadernos, lápices y reglas».",
+            "Sobra **«Mi color favorito es el verde»**."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Desafío: respuesta posible",
+          "parrafos": [
+            "«El agua dulce es escasa. Por eso conviene cerrar la llave al cepillarse. Además, una ducha corta ahorra muchos litros»."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Etapa",
+            "Pregunta guía"
+          ],
+          "filas": [
+            [
+              "Planificar",
+              "¿Para quién y para qué?"
+            ],
+            [
+              "Escribir",
+              "¿Cada párrafo tiene una idea?"
+            ],
+            [
+              "Revisar",
+              "¿Se entiende y convence?"
+            ],
+            [
+              "Editar",
+              "¿Está correcto y bien presentado?"
+            ]
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia para el OA 15. Referencia de alcance: texto escolar Mineduc de la asignatura para 7.º."
+        }
+      ]
+    }
+  ]
+}
