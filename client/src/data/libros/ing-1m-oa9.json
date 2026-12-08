@@ -1,0 +1,323 @@
+{
+  "id": "ing-1m-oa9",
+  "oaId": "ing-1m-oa9",
+  "curso": "1.º Medio",
+  "asignatura": "Inglés",
+  "capituloEtiqueta": "Chapter 1 · Reading Comprehension",
+  "fuenteMineduc": "Referencia: Inglés 1.º medio, texto del estudiante (Mineduc), guía docente (tomos 1 y 2) y temario oficial de exámenes libres. Redacción, textos modelo y ejercicios propios.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Comprensión lectora en 1.º Medio",
+      "subtituloIndice": "Abordar textos sobre trabajo, educación, artes y temas globales",
+      "textoVoz": "En este capítulo aplicarás estrategias avanzadas de lectura para comprender textos auténticos y adaptados sobre el mundo laboral, estudios y cultura.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "1",
+          "etiquetaUnidad": "Módulo 1 · Comprensión lectora · OA 9",
+          "titulo": "Ideas generales e información explícita"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "En primero medio los textos en inglés incorporan temas más amplios como oficios, aprendizaje permanente, arte y desafíos globales, junto a tiempos verbales y conectores de mayor precisión."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Aplicar skimming y scanning en textos breves",
+            "Identificar relaciones de causa-efecto con because y so"
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Captar ideas generales y detalles explícitos en textos sobre temas menos conocidos",
+            "Interpretar conectores de concesión, propósito y adición (although, so that, both)",
+            "Inferir significado por contexto y resumir en inglés propio"
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Leer con eficacia en enseñanza media implica combinar vista panorámica (**skimming**), búsqueda selectiva (**scanning**) y atención a las marcas de tiempo y conectores lógicos."
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Estrategias para temas menos conocidos",
+      "subtituloIndice": "Usar pistas estructurales antes de abrir el diccionario",
+      "textoVoz": "Cuando un texto trata un oficio o fenómeno nuevo, los subtítulos, cognados y ejemplos internos guían tu comprensión.",
+      "bloques": [
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Ruta lectora de enseñanza media",
+            "pie": "Aplica estos cuatro momentos frente a artículos de trabajo, ciencia o cultura.",
+            "pasos": [
+              {
+                "etiqueta": "1. Preview",
+                "expresion": "Title + headings",
+                "detalle": "Activa vocabulario temático previo"
+              },
+              {
+                "etiqueta": "2. Skim",
+                "expresion": "Topic sentences",
+                "detalle": "Identifica el hilo central de cada párrafo"
+              },
+              {
+                "etiqueta": "3. Scan",
+                "expresion": "Key facts",
+                "detalle": "Ubica cifras, duraciones, nombres y requisitos"
+              },
+              {
+                "etiqueta": "4. Connect",
+                "expresion": "Logic + stance",
+                "detalle": "Reconoce conectores y evalúa el mensaje"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Deducir vocabulario laboral por contexto",
+          "enunciado": "Oración: *Matías applied for a part-time job as a lifeguard because he is keen on swimming and wants to earn savings for university.*",
+          "pasos": [
+            "Pistas: *swimming* + *earn savings for university*.",
+            "Deduces que *lifeguard* es salvavidas, *part-time* es medio tiempo y *keen on* expresa gran entusiasmo."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Reconocer duración y continuidad temporal al leer",
+      "subtituloIndice": "Distinguir pasado cerrado de acciones que siguen hoy",
+      "textoVoz": "En 1.º Medio los textos combinan Past Simple con Present Perfect y used to; distinguirlos evita malinterpretar fechas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Tres marcas temporales que cambian el sentido"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Estructura en el texto",
+            "Qué significa realmente",
+            "Ejemplo original"
+          ],
+          "filas": [
+            [
+              "Past Simple + ago",
+              "Acción terminada en un momento pasado específico",
+              "She studied French five years ago."
+            ],
+            [
+              "Present Perfect + since / for",
+              "Acción que comenzó en el pasado y **continúa hoy**",
+              "He has worked as a translator since 2019."
+            ],
+            [
+              "used to + verbo",
+              "Hábito pasado que **ya no ocurre** en el presente",
+              "I used to work at a bakery, but now I teach."
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Pregunta clásica de comprensión temporal",
+          "enunciado": "Texto: *Javiera has lived in Punta Arenas for six years. Before that, she used to live in Talca.*",
+          "pasos": [
+            "Pregunta: *Where does Javiera live today?*",
+            "Respuesta: En Punta Arenas (*has lived* indica continuidad presente; *used to live* confirma que ya no vive en Talca)."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Conectores complejos: although, so that y both... and",
+      "subtituloIndice": "Seguir el giro lógico de una oración compuesta",
+      "textoVoz": "Un solo conector puede invertir el sentido esperado o indicar la finalidad exacta de una acción.",
+      "bloques": [
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Conector",
+            "Función lógica",
+            "Ejemplo en contexto"
+          ],
+          "filas": [
+            [
+              "although",
+              "Concesión / contraste (aunque)",
+              "Although the course is demanding, it opens reliable career paths."
+            ],
+            [
+              "so that",
+              "Propósito / finalidad (para que)",
+              "Arrive early so that we can review your CV together."
+            ],
+            [
+              "both ... and ...",
+              "Adición enfática (tanto ... como ...)",
+              "Both engineers and technicians collaborate on wind turbines."
+            ],
+            [
+              "first of all / and last",
+              "Secuencia discursiva (ante todo / por último)",
+              "First of all, check the requirements; and last, sign the form."
+            ]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Trampa habitual con although",
+          "parrafos": [
+            "En inglés nunca uses *although* y *but* en la misma oración (*Although it was raining, but we went* es incorrecto). Elige solo uno de los dos."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Idea general frente a datos explícitos en textos auténticos",
+      "subtituloIndice": "Extraer información de perfiles laborales y artículos",
+      "textoVoz": "Un buen lector identifica primero el tema global y luego traslada datos literales a una ficha.",
+      "bloques": [
+        {
+          "tipo": "recuadro",
+          "titulo": "Lectura modelo · Lifelong Learning Through E-Learning",
+          "parrafos": [
+            "Since 2020, thousands of young adults in Chile have joined free e-learning courses to gain new digital certificates. Although studying online requires perseverance and strong time management, learners appreciate flexible schedules. Many students work part-time during the day so that they can pay for their expenses and study at night. According to education specialists, lifelong learning helps workers adapt when new technologies transform traditional jobs."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Idea general y datos explícitos",
+          "enunciado": "Responde: 1) ¿Cuál es la idea general? 2) ¿Por qué muchos trabajan part-time?",
+          "pasos": [
+            "1) Idea general: El crecimiento del aprendizaje online flexible para obtener certificaciones y adaptarse a cambios laborales.",
+            "2) Dato explícito (tras *so that*): Para pagar sus gastos mientras estudian de noche."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Distinguir la voz del autor de las opiniones citadas",
+      "subtituloIndice": "Reconocer expresiones como According to... y In my opinion",
+      "textoVoz": "En artículos de 1.º Medio el autor suele citar a expertos o encuestas para respaldar sus argumentos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Marcas de atribución de opiniones"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Cuando lees **According to...** (según...), **Experts state that...** o **Research shows...**, el texto atribuye una idea a una fuente externa. En cambio, **In my opinion...** o **I believe...** expresan el juicio personal de quien escribe."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "En el texto anterior, ¿quién afirma que el aprendizaje permanente ayuda a adaptarse a nuevas tecnologías?",
+          "respuesta": "Los especialistas en educación (*According to education specialists*)."
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Resumir y tomar postura fundamentada",
+      "subtituloIndice": "Conectar lo leído con proyectos de vida y problemas globales",
+      "textoVoz": "Al terminar una lectura puedes condensarla en tres oraciones y expresar acuerdo o desacuerdo usando vocabulario del nivel.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Plantilla rápida de respuesta crítica"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Resume en 3 líneas (tema + dos datos clave) y cierra con tu postura: *In my opinion, ... is very reliable/useful because...* o *Although ..., I think ...*."
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Práctica nueva de comprensión lectora",
+      "subtituloIndice": "Lee el texto inédito y resuelve las cuatro actividades",
+      "textoVoz": "Aplica todas las estrategias de 1.º Medio sobre un artículo de oficios sustentables.",
+      "bloques": [
+        {
+          "tipo": "recuadro",
+          "titulo": "Texto de práctica · Young Technicians in the Atacama Desert",
+          "parrafos": [
+            "Camila has worked as a solar technician near Calama since 2022. She used to repair bicycles in her neighborhood, but she applied for a technical scholarship after high school. Although the desert sun is intense, she finds her job interesting because clean energy reduces pollution. Both Camila and her colleagues check hundreds of panels twice a week so that local towns receive reliable electricity without interruptions."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Actividades"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "1. ¿Cuál es la idea general del texto? (en una oración clara).",
+            "2. Extrae tres datos explícitos: a) ocupación actual de Camila; b) desde qué año trabaja allí; c) frecuencia con que revisan los paneles.",
+            "3. ¿A qué se dedicaba Camila antes de su trabajo actual y qué estructura verbal lo indica?",
+            "4. Identifica la oración con **although** (contraste) y la oración con **so that** (propósito)."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Síntesis y solucionario",
+      "subtituloIndice": "Resumen del OA 9 y respuestas verificadas",
+      "textoVoz": "Comprueba tus respuestas antes de pasar a la práctica del Aula.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Claves para el examen"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Combina preview, skimming y scanning para dominar textos sobre trabajo, educación y cultura.",
+            "Distingue acciones pasadas cerradas (*ago*), hábitos antiguos (*used to*) y acciones que continúan hoy (*have/has + since/for*).",
+            "Identifica conectores de 1.º Medio: *although* (contraste), *so that* (propósito) y *both... and* (adición).",
+            "Distingue siempre la opinión del autor (*In my opinion*) de las fuentes citadas (*According to*)."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas de la práctica (página 8)"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Actividad",
+            "Respuesta esperada"
+          ],
+          "filas": [
+            [
+              "1. Idea general",
+              "Camila's career transition to become a solar technician providing clean energy in northern Chile."
+            ],
+            [
+              "2. Datos explícitos",
+              "a) Solar technician; b) Since 2022; c) Twice a week."
+            ],
+            [
+              "3. Hábito pasado",
+              "Reparaba bicicletas en su barrio, indicado por la estructura 'used to repair'."
+            ],
+            [
+              "4. Conectores",
+              "Contraste: 'Although the desert sun is intense, she finds her job interesting...'. Propósito: '...so that local towns receive reliable electricity...'."
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

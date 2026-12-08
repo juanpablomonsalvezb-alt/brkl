@@ -621,13 +621,12 @@ const MALLA_1M_CURADA: AsignaturaJson[] = [
     slug: "ingles",
     nombre: "Inglés",
     oas: [
-      { oaCodigo: "OA 9", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Demostrar comprensión de ideas generales e información explícita en textos adaptados y auténticos", nucleoExamen: true, estado: "pendiente" },
-      { oaCodigo: "OA 10", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Demostrar comprensión de textos no literarios (como descripciones, artículos de revista, procedimientos", nucleoExamen: true, estado: "pendiente" },
-      { oaCodigo: "OA 13", semestre: "S2", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Escribir historias e información relevante, usando recursos multimodales que refuercen el mensaje en", nucleoExamen: true, estado: "pendiente" },
-      { oaCodigo: "OA 16", semestre: "S2", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Demostrar conocimiento y uso del lenguaje en sus textos escritos por medio de las siguientes funciones", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 9", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Demostrar comprensión de ideas generales e información explícita en textos adaptados y auténticos", nucleoExamen: true, estado: "listo", oaId: "ing-1m-oa9" },
+      { oaCodigo: "OA 10", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Demostrar comprensión de textos no literarios (como descripciones, artículos de revista, procedimientos", nucleoExamen: true, estado: "listo", oaId: "ing-1m-oa10" },
+      { oaCodigo: "OA 13", semestre: "S2", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Escribir historias e información relevante, usando recursos multimodales que refuercen el mensaje en", nucleoExamen: true, estado: "listo", oaId: "ing-1m-oa13" },
+      { oaCodigo: "OA 16", semestre: "S2", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Demostrar conocimiento y uso del lenguaje en sus textos escritos por medio de las siguientes funciones", nucleoExamen: true, estado: "listo", oaId: "ing-1m-oa16" },
     ],
-  },
-];
+  },];
 
 // Malla curada de 6.º Básico: cada guía publicada agrega su oaId y pasa a "listo".
 const MALLA_6B_CURADA: AsignaturaJson[] = [

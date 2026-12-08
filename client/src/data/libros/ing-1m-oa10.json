@@ -1,0 +1,394 @@
+{
+  "id": "ing-1m-oa10",
+  "oaId": "ing-1m-oa10",
+  "curso": "1.º Medio",
+  "asignatura": "Inglés",
+  "capituloEtiqueta": "Chapter 2 · Non-Literary Texts",
+  "fuenteMineduc": "Referencia: Inglés 1.º medio, texto del estudiante (Mineduc), guía docente (tomos 1 y 2) y temario oficial de exámenes libres. Redacción, textos modelo y ejercicios propios.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Textos no literarios del mundo real",
+      "subtituloIndice": "Avisos laborales, catálogos, biografías, reseñas y páginas web",
+      "textoVoz": "En este capítulo analizarás propósitos, hechos y opiniones, prefijos de oposición, sufijos de profesiones y adjetivos terminados en -ed e -ing.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "2",
+          "etiquetaUnidad": "Módulo 1 · Textos no literarios · OA 10",
+          "titulo": "Propósito, formación de palabras y análisis crítico"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Saber leer un aviso de empleo, un catálogo técnico o una página educativa en inglés exige reconocer su formato, distinguir datos objetivos de promesas comerciales y descifrar vocabulario derivado."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Identificar el propósito general de correos, avisos y gráficos",
+            "Reconocer sufijos -er e -ion"
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Analizar avisos laborales, catálogos y reseñas culturales",
+            "Formar antónimos con prefijos (ir-, dis-, un-) y profesiones con sufijos (-er, -or, -ist, -ian)",
+            "Diferenciar adjetivos terminados en -ed frente a -ing"
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En primero medio los textos no literarios incorporan requisitos, perfiles personales y lenguaje técnico que puedes comprender fácilmente dominando afijos y patrones léxicos."
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Avisos de empleo, catálogos y páginas educativas",
+      "subtituloIndice": "Reconocer secciones clave en segundos",
+      "textoVoz": "Cada formato no literario organiza la información en bloques predecibles.",
+      "bloques": [
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Formato",
+            "Secciones habituales en inglés",
+            "Propósito comunicativo"
+          ],
+          "filas": [
+            [
+              "Job advertisement (aviso laboral)",
+              "Position, Requirements, Schedule, Salary, How to apply",
+              "Informar vacante y atraer postulantes calificados"
+            ],
+            [
+              "Catalogue / brochure",
+              "Features, Price, Availability, Contact",
+              "Describir productos o cursos y persuadir al comprador"
+            ],
+            [
+              "Biography / cultural profile",
+              "Early life, Achievements, Legacy (voz pasiva y pasado)",
+              "Informar trayectoria e impacto de una figura"
+            ],
+            [
+              "Online review / article",
+              "Pros, Cons, Rating, Conclusion",
+              "Evaluar un servicio combinando hechos y opiniones"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Leer un aviso laboral",
+          "enunciado": "Aviso: *Part-time Library Assistant needed. Requirements: responsible, punctual, good at organizing books. Send your CV before Friday.*",
+          "pasos": [
+            "Propósito: reclutar postulantes para un trabajo de medio tiempo.",
+            "Requisitos explícitos: ser responsable, puntual y hábil organizando libros."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Prefijos negativos y sufijos de ocupaciones",
+      "subtituloIndice": "Multiplicar tu vocabulario en inglés sin memorizar listas aisladas",
+      "textoVoz": "Los prefijos cambian el significado al principio de una palabra; los sufijos definen su categoría o profesión al final.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Prefijos de oposición (antónimos)"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Prefijo",
+            "Palabra base",
+            "Antónimo formado",
+            "Significado"
+          ],
+          "filas": [
+            [
+              "ir- (antes de r)",
+              "responsible / regular",
+              "irresponsible / irregular",
+              "irresponsable / irregular"
+            ],
+            [
+              "dis-",
+              "respectful / honest / agree",
+              "disrespectful / dishonest / disagree",
+              "irrespetuoso / deshonesto / discrepar"
+            ],
+            [
+              "un-",
+              "reliable / fair / known",
+              "unreliable / unfair / unknown",
+              "poco confiable / injusto / desconocido"
+            ],
+            [
+              "in- / im-",
+              "formal / polite / patient",
+              "informal / impolite / impatient",
+              "informal / descortés / impaciente"
+            ]
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Sufijos para nombres de ocupaciones"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Sufijo",
+            "Ejemplos de ocupaciones"
+          ],
+          "filas": [
+            [
+              "-er",
+              "teacher, firefighter, designer, photographer"
+            ],
+            [
+              "-or",
+              "translator, doctor, actor, director"
+            ],
+            [
+              "-ist",
+              "pianist, scientist, journalist, tourist guide"
+            ],
+            [
+              "-ian",
+              "technician, electrician, musician, librarian"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Adjetivos terminados en -ed frente a -ing",
+      "subtituloIndice": "Una de las distinciones más evaluadas en 1.º Medio",
+      "textoVoz": "Los adjetivos con -ing describen la cualidad de una cosa o situación; los con -ed describen cómo se siente una persona.",
+      "bloques": [
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Regla de oro: -ing vs. -ed",
+            "pie": "Aplica esta distinción en reseñas, descripciones de empleos y perfiles.",
+            "nodos": [
+              {
+                "titulo": "Terminados en -ING (causa)",
+                "detalle": "Describen el objeto, trabajo o evento que provoca la emoción. Ej.: *The documentary is **interesting**.*"
+              },
+              {
+                "titulo": "Terminados en -ED (sentimiento)",
+                "detalle": "Describen la emoción que experimenta una persona. Ej.: *He is **interested** in robotics.*"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Par de adjetivos",
+            "Ejemplo con -ing (cosa / situación)",
+            "Ejemplo con -ed (persona)"
+          ],
+          "filas": [
+            [
+              "interesting / interested",
+              "Chemistry is an interesting subject.",
+              "She is interested in marine biology."
+            ],
+            [
+              "tiring / tired",
+              "Working night shifts is tiring.",
+              "The nurse felt tired after twelve hours."
+            ],
+            [
+              "boring / bored",
+              "The speech was quite boring.",
+              "The audience looked bored."
+            ],
+            [
+              "amazing / amazed",
+              "The concert was amazing.",
+              "We were amazed by the pianist."
+            ]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error clásico de hispanohablantes",
+          "parrafos": [
+            "Decir *I am boring* significa 'yo soy una persona aburrida'. Para decir 'estoy aburrido', debes escribir **I am bored**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Palabras compuestas del mundo moderno",
+      "subtituloIndice": "Unir dos palabras conocidas para crear un significado nuevo",
+      "textoVoz": "En textos laborales y tecnológicos abundan los sustantivos y adjetivos compuestos.",
+      "bloques": [
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Palabra compuesta",
+            "Partes que la forman",
+            "Significado"
+          ],
+          "filas": [
+            [
+              "part-time / full-time",
+              "part/full + time",
+              "jornada parcial / jornada completa"
+            ],
+            [
+              "lifelong",
+              "life + long",
+              "a lo largo de toda la vida"
+            ],
+            [
+              "firefighter / lifeguard",
+              "fire + fighter / life + guard",
+              "bombero / salvavidas"
+            ],
+            [
+              "wheelchair / bodyguard",
+              "wheel + chair / body + guard",
+              "silla de ruedas / guardaespaldas"
+            ],
+            [
+              "salesman / airport",
+              "sales + man / air + port",
+              "vendedor / aeropuerto"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Hecho, opinión y suficiencia en reseñas y catálogos",
+      "subtituloIndice": "Evaluar información comercial con mirada crítica",
+      "textoVoz": "En catálogos de cursos o avisos publicitarios los hechos y las opiniones aparecen mezclados.",
+      "bloques": [
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Separar hecho de opinión en un catálogo",
+          "enunciado": "Catálogo: *Our online English course lasts 12 weeks and includes 24 live lessons. It is the most exciting learning experience in Chile!*",
+          "pasos": [
+            "Hechos verificables: dura 12 semanas e incluye 24 clases en vivo.",
+            "Opinión comercial: *the most exciting learning experience* (valoración subjetiva)."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Análisis integrado de una reseña cultural",
+      "subtituloIndice": "Unir voz pasiva, sufijos y hechos-opiniones",
+      "textoVoz": "Observa cómo aparecen los recursos del OA 10 en un texto breve sobre arte.",
+      "bloques": [
+        {
+          "tipo": "recuadro",
+          "titulo": "Web Review · Violeta Parra Museum in Santiago",
+          "parrafos": [
+            "This cultural center was designed to celebrate the work of Violeta Parra, a famous Chilean musician and visual artist. Many colorful tapestries were created by her during the 1960s. Visitors are always amazed by her creativity, although some galleries get quite crowded on weekends. According to the museum website, entry is free for students every Tuesday."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Analizar la reseña",
+          "enunciado": "Identifica un sufijo de ocupación, un adjetivo -ed, un conector de contraste y un hecho.",
+          "pasos": [
+            "Ocupaciones: *musician* (-ian), *artist* (-ist). Adjetivo -ed: *amazed* (sentimiento de los visitantes).",
+            "Contraste: *although*. Hecho verificable: entrada gratuita para estudiantes los martes."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Práctica nueva de textos no literarios",
+      "subtituloIndice": "Resuelve las cuatro actividades",
+      "textoVoz": "Aplica afijos, adjetivos -ed/-ing y análisis de avisos.",
+      "bloques": [
+        {
+          "tipo": "recuadro",
+          "titulo": "Job Ad · Weekend Museum Guide",
+          "parrafos": [
+            "Our science museum is looking for a cheerful university student for a part-time job on Saturdays. Applicants must be respectful and reliable; irresponsible behavior is not accepted. You will help visitors understand interesting exhibits about space. Although the shift can be tiring, you will meet amazing scientists. Apply by email before March 20."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Actividades"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "1. ¿Cuál es el tipo de texto y su propósito principal?",
+            "2. Encuentra una palabra con **prefijo negativo** y dos palabras con **sufijo de ocupación o palabra compuesta**.",
+            "3. Explica por qué el aviso usa **interesting** y **tiring** (terminados en -ing) en vez de *interested* y *tired*.",
+            "4. Extrae dos requisitos explícitos para postular y la fecha límite."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Síntesis y solucionario",
+      "subtituloIndice": "Resumen del OA 10 y respuestas verificadas",
+      "textoVoz": "Comprueba tus respuestas antes de pasar al Aula.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Claves para el examen"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Identifica el formato y propósito de avisos laborales, catálogos, reseñas y biografías.",
+            "Usa prefijos negativos (*ir-, dis-, un-*) y sufijos de profesiones (*-er, -or, -ist, -ian*) para deducir léxico.",
+            "Usa **-ing** para describir cosas/situaciones y **-ed** para emociones de personas.",
+            "Separa siempre hechos medibles de opiniones comerciales o valorativas."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas de la práctica (página 8)"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Actividad",
+            "Respuesta esperada"
+          ],
+          "filas": [
+            [
+              "1. Tipo y propósito",
+              "Aviso laboral (job ad); busca reclutar un estudiante universitario para trabajar los sábados como guía."
+            ],
+            [
+              "2. Afijos y compuestos",
+              "Prefijo negativo: irresponsible (ir-). Ocupación/compuesto: scientist (-ist), part-time (compuesta)."
+            ],
+            [
+              "3. Adjetivos -ing",
+              "Porque describen cualidades de las exhibiciones (interesting) y del turno laboral (tiring), no el sentimiento interno de una persona."
+            ],
+            [
+              "4. Datos explícitos",
+              "Requisitos: ser alegre (cheerful), respetuoso (respectful) y confiable (reliable). Fecha límite: antes del 20 de marzo."
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

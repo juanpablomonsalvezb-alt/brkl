@@ -1,0 +1,370 @@
+{
+  "id": "ing-1m-oa16",
+  "oaId": "ing-1m-oa16",
+  "curso": "1.º Medio",
+  "asignatura": "Inglés",
+  "capituloEtiqueta": "Chapter 4 · Language Functions",
+  "fuenteMineduc": "Referencia: Inglés 1.º medio, texto del estudiante (Mineduc), guía docente (tomos 1 y 2) y temario oficial de exámenes libres. Redacción, textos modelo y ejercicios propios.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Funciones del lenguaje en 1.º Medio",
+      "subtituloIndice": "Present Perfect, cláusulas relativas, cantidades y matices descriptivos",
+      "textoVoz": "En este capítulo dominarás las estructuras clave de 1.º Medio: Present Perfect con for y since, cláusulas relativas con who/which/where, used to, cantidades y orden de adjetivos.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "4",
+          "etiquetaUnidad": "Módulo 2 · Lenguaje en uso · OA 16",
+          "titulo": "Estructuras comunicativas de 1.º Medio"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Dominar el Present Perfect, las cláusulas relativas y las expresiones de cantidad y grado te permite escribir textos precisos, conectados y naturales en inglés."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Usar pasado simple, futuro con will/going to y comparativos",
+            "Ordenar adjetivos básicos (tamaño + color)"
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Usar Present Perfect con **for**, **since** y preguntas con **How long**",
+            "Construir cláusulas relativas con **who**, **which** y **where**",
+            "Aplicar cantidades (*enough, no, thousand/million*), frecuencia (*once/twice a week*) y grado (*quite*)"
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Cada estructura responde a una necesidad real de comunicación: medir cuánto dura una experiencia, precisar de qué persona o lugar hablas o describir un objeto en detalle."
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Present Perfect: pasado conectado con el presente",
+      "subtituloIndice": "Estructura have/has + past participle",
+      "textoVoz": "Usamos Present Perfect para experiencias de vida y acciones que empezaron en el pasado y continúan o tienen efecto hoy.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Afirmativa, negativa y pregunta"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Forma",
+            "Estructura",
+            "Ejemplo original"
+          ],
+          "filas": [
+            [
+              "Afirmativa",
+              "I/You/We/They **have** + participio | He/She/It **has** + participio",
+              "I have saved enough money to buy a bicycle."
+            ],
+            [
+              "Negativa",
+              "**haven't / hasn't** + participio",
+              "She hasn't finished her scholarship application yet."
+            ],
+            [
+              "Pregunta",
+              "**Have / Has** + sujeto + participio...?",
+              "Have you ever worked as a volunteer?"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Recuerda los participios irregulares frecuentes: *be -> been, do -> done, go -> gone, see -> seen, write -> written, make -> made, take -> taken, work -> worked (regular)*."
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "How long...? For frente a Since (y contraste con Ago)",
+      "subtituloIndice": "Señalar duración exacta frente a punto de inicio",
+      "textoVoz": "For mide un lapso completo de tiempo; since marca el punto exacto en que comenzó la actividad.",
+      "bloques": [
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "For vs. Since vs. Ago",
+            "pie": "Nunca confundas estas tres expresiones temporales.",
+            "nodos": [
+              {
+                "titulo": "FOR + duración",
+                "detalle": "Cantidad de tiempo: *for 2 years, for three months, for ten minutes*."
+              },
+              {
+                "titulo": "SINCE + punto de inicio",
+                "detalle": "Momento exacto de comienzo: *since 2018, since Monday, since January*."
+              },
+              {
+                "titulo": "AGO + Past Simple",
+                "detalle": "Tiempo transcurrido desde un hecho pasado ya terminado: *I studied French five years ago*."
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Responder How long...?",
+          "enunciado": "Pregunta: *How long have you known your English teacher?*",
+          "pasos": [
+            "Con duración (**for**): *I have known her for three years.*",
+            "Con año de inicio (**since**): *I have known her since 2023.*"
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error clásico de traducción literal",
+          "parrafos": [
+            "No traduzcas 'Vivo aquí desde hace 5 años' como *I live here since 5 years*. En inglés debes usar Present Perfect + **for**: **I have lived here for 5 years**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Cláusulas relativas: who, which y where",
+      "subtituloIndice": "Agregar información esencial o adicional sin cortar la idea",
+      "textoVoz": "Los pronombres relativos unen dos oraciones en una sola frase más elegante y precisa.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Qué pronombre relativo elegir"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Pronombre",
+            "A qué se refiere",
+            "Ejemplo esencial (sin comas)",
+            "Ejemplo adicional (entre comas)"
+          ],
+          "filas": [
+            [
+              "who",
+              "Personas",
+              "Diego is the classmate **who** sits beside me.",
+              "My aunt, **who** is a pilot, flies to Lima."
+            ],
+            [
+              "which",
+              "Objetos, animales o ideas",
+              "This is the app **which** helps me practice.",
+              "The science book, **which** I borrowed yesterday, is great."
+            ],
+            [
+              "where",
+              "Lugares",
+              "Valparaíso is the city **where** my cousin studies.",
+              "Our library, **where** we meet on Fridays, is very quiet."
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Fíjate en las comas: si la información es **esencial** para identificar de quién hablas, va **sin comas**; si es un dato **adicional** que podría quitarse sin perder la identidad del sujeto, va **entre comas**."
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Cantidades, números grandes, frecuencia y grado",
+      "subtituloIndice": "Precisión al cuantificar tiempo, dinero y cualidades",
+      "textoVoz": "En primero medio amplías el manejo de números hasta el millón y modificadores de grado como quite y really.",
+      "bloques": [
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Función",
+            "Expresiones clave",
+            "Ejemplo original"
+          ],
+          "filas": [
+            [
+              "Números grandes",
+              "two thousand / one million",
+              "Over two thousand students applied for the scholarship."
+            ],
+            [
+              "Suficiencia / ausencia",
+              "enough / no + sustantivo",
+              "We have enough time, but we have no money for taxis."
+            ],
+            [
+              "Frecuencia periódica",
+              "once / twice / three times a week/month",
+              "I visit the public library twice a month."
+            ],
+            [
+              "Grado / intensidad",
+              "quite (bastante), very, really",
+              "He is quite shy at first, but really responsible."
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Posición de enough",
+          "enunciado": "Compara *enough* con sustantivo y con adjetivo.",
+          "pasos": [
+            "Antes de sustantivo: *We have **enough chairs**.* (indica cantidad suficiente).",
+            "Después de adjetivo: *The room is **warm enough**.* (indica grado suficiente)."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Describir objetos en detalle: orden de adjetivos",
+      "subtituloIndice": "Opinión, tamaño, edad, color, material y propósito",
+      "textoVoz": "Cuando describes un objeto con varios adjetivos antes del sustantivo, el inglés sigue un orden natural fijo.",
+      "bloques": [
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Orden habitual de adjetivos",
+            "pie": "No necesitas usar todos a la vez, pero respeta el orden cuando coincidan dos o tres.",
+            "pasos": [
+              {
+                "etiqueta": "1. Opinión",
+                "expresion": "nice / useful",
+                "detalle": "Valoración subjetiva"
+              },
+              {
+                "etiqueta": "2. Tamaño/Edad",
+                "expresion": "big / old / new",
+                "detalle": "Dimensión y antigüedad"
+              },
+              {
+                "etiqueta": "3. Color",
+                "expresion": "brown / silver",
+                "detalle": "Tonalidad"
+              },
+              {
+                "etiqueta": "4. Material",
+                "expresion": "wooden / metal",
+                "detalle": "De qué está hecho"
+              },
+              {
+                "etiqueta": "5. Propósito",
+                "expresion": "musical / sports",
+                "detalle": "Para qué sirve + sustantivo"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Ordenar una descripción detallada",
+          "enunciado": "Ordena: *instrument / wooden / old / an / musical*.",
+          "pasos": [
+            "Edad (*old*) -> Material (*wooden*) -> Propósito (*musical*) -> Sustantivo (*instrument*).",
+            "Resultado correcto: *an old wooden musical instrument*."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Unir ideas con precisión: although, so that y both... and",
+      "subtituloIndice": "Cohesión gramatical en oraciones compuestas",
+      "textoVoz": "Elegir el conector correcto evita ambigüedad en tus respuestas escritas.",
+      "bloques": [
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Combinar ideas con conectores",
+          "enunciado": "Une: (1) *The course is free.* (2) *Many people don't know about it.* / Une: (3) *Study hard.* (4) *You can pass the exam.*",
+          "pasos": [
+            "Con contraste: *Although the course is free, many people don't know about it.*",
+            "Con propósito: *Study hard so that you can pass the exam.*"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Práctica integral de OA 16",
+      "subtituloIndice": "Resuelve los cinco ejercicios de gramática en uso",
+      "textoVoz": "Comprueba tu dominio de Present Perfect, relativas, cantidades y orden de adjetivos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Actividades"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "1. Completa con **for** o **since**: a) *Diego has played the guitar ___ 2021.* b) *They have been friends ___ four years.*",
+            "2. Completa con el pronombre relativo correcto (**who**, **which** o **where**): a) *That is the clinic ___ my sister works.* b) *Elena is the engineer ___ designed the solar roof.* c) *The notebook, ___ I bought yesterday, has grid pages.*",
+            "3. Elige la opción correcta: *I (have lived / lived) in Temuco three years ago, and I (have worked / worked) here since March.*",
+            "4. Ordena los adjetivos: *a / metal / small / silver / lamp*.",
+            "5. Completa con **although**, **so that** o **both**: *___ Sofía and Tomás arrived early ___ they could get front seats, ___ it was raining.*"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Síntesis y solucionario",
+      "subtituloIndice": "Resumen maestro del OA 16 y respuestas verificadas",
+      "textoVoz": "Revisa tus respuestas antes de entrar al Aula.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Claves para el examen"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Present Perfect (*have/has + participio*) conecta pasado y presente; usa **for** para duración, **since** para inicio y **ago** solo con Past Simple.",
+            "Cláusulas relativas: **who** (personas), **which** (cosas) y **where** (lugares); van entre comas solo si agregan información adicional.",
+            "Cantidades y frecuencia: *enough / no*, *once/twice a week*, *quite / really*.",
+            "Orden de adjetivos: opinión -> tamaño/edad -> color -> material -> propósito -> sustantivo."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas de la práctica (página 8)"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Ejercicio",
+            "Respuesta correcta"
+          ],
+          "filas": [
+            [
+              "1. For / Since",
+              "a) since 2021; b) for four years."
+            ],
+            [
+              "2. Relativas",
+              "a) where; b) who; c) which."
+            ],
+            [
+              "3. Tiempos verbales",
+              "lived (con ago -> Past Simple) / have worked (con since -> Present Perfect)."
+            ],
+            [
+              "4. Orden adjetivos",
+              "a small silver metal lamp."
+            ],
+            [
+              "5. Conectores",
+              "Both Sofía and Tomás arrived early so that they could get front seats, although it was raining."
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}
