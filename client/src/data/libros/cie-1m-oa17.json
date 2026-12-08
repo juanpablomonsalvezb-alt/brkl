@@ -1,0 +1,374 @@
+{
+  "id": "cie-1m-oa17",
+  "oaId": "cie-1m-oa17",
+  "curso": "1.º Medio",
+  "asignatura": "Ciencias Naturales",
+  "capituloEtiqueta": "OA 17 · Eje Química · Reacciones químicas",
+  "fuenteMineduc": "Referencia curricular: manual escolar de Química para primero medio (Mineduc / SM), guías docentes (tomos 1 y 2) y temario oficial de exámenes libres. Redacción, ejemplos químicos y actividades de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Transformaciones de la materia a tu alrededor",
+      "subtituloIndice": "Ruta del objetivo",
+      "textoVoz": "Transformaciones de la materia a tu alrededor. Identifica evidencias de cambio químico, clasifica reacciones (síntesis, descomposición, sustitución, combustión, oxidación y fermentación), balancea ecuaciones y analiza factores que las influyen..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "17",
+          "etiquetaUnidad": "Eje Química · Reacciones químicas · OA 17",
+          "titulo": "Reacciones químicas cotidianas y ecuaciones químicas"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Cuando horneas pan (fermentación), enciendes una estufa a gas (combustión) o ves herrumbre formándose en una reja húmeda (oxidación de hierro), las sustancias iniciales rompen y reordenan sus enlaces químicos para originar sustancias nuevas con propiedades distintas."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Qué evalúa el OA 17",
+          "parrafos": [
+            "Reconocerás evidencias de reacción química, distinguirás reactantes y productos, clasificarás reacciones comunes, balancearás ecuaciones respetando la conservación de la materia y analizarás cómo influyen temperatura, cantidad, volumen y presión."
+          ]
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Ejes de estudio"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Evidencias observables de cambio químico frente a cambio físico.",
+            "Escritura simbólica: reactantes, productos, estados y coeficientes.",
+            "Tipos de reacciones: síntesis, descomposición, sustitución, combustión y fermentación.",
+            "Factores que modifican la velocidad de reacción e impacto ambiental."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Cómo saber que ocurrió una reacción química",
+      "subtituloIndice": "Evidencias y ecuación",
+      "textoVoz": "Cómo saber que ocurrió una reacción química. Evidencias y ecuación.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cómo saber que ocurrió una reacción química"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En un cambio físico (como fundir hielo) las moléculas siguen siendo las mismas. En una reacción química se forman sustancias nuevas, lo que suele manifestarse mediante señales observables."
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Evidencias experimentales de una reacción química"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Evidencia",
+            "Ejemplo cotidiano o de laboratorio"
+          ],
+          "filas": [
+            [
+              "Producción de gas (efervescencia)",
+              "Bicarbonato de sodio con vinagre liberando dióxido de carbono (CO2)."
+            ],
+            [
+              "Formación de precipitado",
+              "Mezclar dos disoluciones transparentes y aparecer un sólido insoluble."
+            ],
+            [
+              "Cambio de temperatura",
+              "Reacción exotérmica (libera calor, como combustión) o endotérmica (absorbe calor)."
+            ],
+            [
+              "Cambio permanente de color u olor",
+              "Oscurecimiento de una manzana cortada o maduración/fermentación."
+            ],
+            [
+              "Emisión de luz",
+              "Llama de un calefactor o quimioluminiscencia en barras luminosas."
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Expresión clave",
+          "parrafos": [
+            "Reactantes -> Productos   |   CH_4 + 2 O_2 -> CO_2 + 2 H_2O",
+            "En una ecuación balanceada hay igual número de átomos de cada elemento a ambos lados."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Clasificación cualitativa de procesos químicos",
+      "subtituloIndice": "Tipos de reacciones",
+      "textoVoz": "Clasificación cualitativa de procesos químicos. Tipos de reacciones.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Clasificación cualitativa de procesos químicos"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Principales tipos de reacciones químicas"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Tipo",
+            "Esquema general",
+            "Ejemplo concreto"
+          ],
+          "filas": [
+            [
+              "Síntesis (combinación)",
+              "A + B -> AB",
+              "2 H2 + O2 -> 2 H2O (formación de agua)."
+            ],
+            [
+              "Descomposición",
+              "AB -> A + B",
+              "2 H2O2 -> 2 H2O + O2 (agua oxigenada)."
+            ],
+            [
+              "Sustitución simple",
+              "A + BC -> AC + B",
+              "Zn + 2 HCl -> ZnCl2 + H2."
+            ],
+            [
+              "Combustión",
+              "Combustible + O2 -> CO2 + H2O + energía",
+              "Quema de metano en cocina o bencina en motor."
+            ],
+            [
+              "Oxidación / Fermentación",
+              "Transferencia electrónica / degradación biológica",
+              "Herrumbre (Fe + O2 -> óxido) y levaduras produciendo etanol y CO2."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Qué acelera una reacción y sus efectos en el entorno",
+      "subtituloIndice": "Factores e impacto",
+      "textoVoz": "Qué acelera una reacción y sus efectos en el entorno. Factores e impacto.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Qué acelera una reacción y sus efectos en el entorno"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 1 · Factores que influyen en la rapidez de una reacción",
+            "pie": "Según la teoría de colisiones, más choques eficaces entre partículas aceleran la reacción.",
+            "nodos": [
+              {
+                "titulo": "Temperatura",
+                "detalle": "Al subir la temperatura las partículas se mueven más rápido y chocan con más energía (por eso refrigerar retrasa la descomposición)."
+              },
+              {
+                "titulo": "Cantidad / concentración",
+                "detalle": "Más partículas de reactante por volumen aumentan la frecuencia de choques."
+              },
+              {
+                "titulo": "Volumen y presión (gases)",
+                "detalle": "Disminuir el volumen o aumentar la presión acerca las moléculas gaseosas y acelera la reacción."
+              },
+              {
+                "titulo": "Superficie de contacto",
+                "detalle": "Un sólido molido reacciona mucho más rápido que un bloque entero."
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Combustión incompleta y seguridad",
+          "parrafos": [
+            "Si un calefactor tiene poco oxígeno, la combustión es incompleta y genera monóxido de carbono (CO), un gas tóxico incoloro e inodoro. Ventilar ambientes evita intoxicaciones."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Balanceo por tanteo paso a paso",
+      "subtituloIndice": "Modelamiento",
+      "textoVoz": "Balanceo por tanteo paso a paso. Modelamiento.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Balanceo por tanteo paso a paso"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Balancear la oxidación del hierro",
+          "enunciado": "Balancea la ecuación: Fe + O2 -> Fe2O3",
+          "pasos": [
+            "Cuenta átomos: izquierda (1 Fe, 2 O); derecha (2 Fe, 3 O). Nunca cambies subíndices, solo coeficientes delante de cada fórmula.",
+            "Iguala los oxígenos buscando m.c.m. entre 2 y 3 (es 6): coloca 3 delante de O2 y 2 delante de Fe2O3 -> Fe + 3 O2 -> 2 Fe2O3.",
+            "Ahora hay 4 Fe a la derecha; coloca 4 delante de Fe: 4 Fe + 3 O2 -> 2 Fe2O3. Comprobación: 4 Fe y 6 O a ambos lados."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Fermentación alcohólica",
+          "enunciado": "En la elaboración del pan, las levaduras transforman glucosa (C6H12O6) en etanol (C2H5OH) y CO2.",
+          "pasos": [
+            "Reactante: glucosa. Productos: etanol y dióxido de carbono.",
+            "El CO2 gaseoso queda atrapado en la masa y hace que el pan aumente su volumen."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Ruta para analizar cualquier reacción química",
+      "subtituloIndice": "Síntesis visual",
+      "textoVoz": "Ruta para analizar cualquier reacción química. Síntesis visual.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ruta para analizar cualquier reacción química"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 2 · Cuatro pasos en reacciones químicas",
+            "pie": "Conservar los átomos a ambos lados garantiza cumplir la ley de Lavoisier.",
+            "pasos": [
+              {
+                "etiqueta": "1. Identificar",
+                "expresion": "Reactantes -> Productos",
+                "detalle": "Reconoce qué sustancias entran y qué nuevas sustancias se forman."
+              },
+              {
+                "etiqueta": "2. Clasificar",
+                "expresion": "Tipo de cambio",
+                "detalle": "Distingue síntesis, descomposición, sustitución, combustión o fermentación."
+              },
+              {
+                "etiqueta": "3. Balancear",
+                "expresion": "Solo coeficientes",
+                "detalle": "Ajusta números delante de las fórmulas sin alterar subíndices."
+              },
+              {
+                "etiqueta": "4. Evaluar",
+                "expresion": "Entorno y salud",
+                "detalle": "Analiza emisiones, eficiencia energética y medidas de seguridad."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Fallos comunes al escribir y balancear ecuaciones",
+      "subtituloIndice": "Errores frecuentes",
+      "textoVoz": "Fallos comunes al escribir y balancear ecuaciones. Errores frecuentes.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Fallos comunes al escribir y balancear ecuaciones"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Errores habituales y cómo corregirlos"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Error común",
+            "Por qué es incorrecto",
+            "Forma correcta"
+          ],
+          "filas": [
+            [
+              "Cambiar subíndices para balancear (ej. H2O a H2O2)",
+              "Cambia completamente la identidad química de la sustancia.",
+              "Ajustar solo los coeficientes estequiométricos delante de la fórmula."
+            ],
+            [
+              "Confundir cambio de estado con reacción química",
+              "Hervir agua sigue siendo H2O; no hay sustancias nuevas.",
+              "Buscar formación de sustancias nuevas con propiedades distintas."
+            ],
+            [
+              "Creer que en una combustión la materia 'desaparece'",
+              "La masa del combustible y del O2 se convierte en gases (CO2 y vapor de H2O).",
+              "La masa total de reactantes siempre iguala a la de productos."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Ejercicios de reacciones químicas",
+      "subtituloIndice": "Práctica",
+      "textoVoz": "Ejercicios de reacciones químicas. Práctica.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejercicios de reacciones químicas"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Resuelve en tu cuaderno"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Indica si cada caso es cambio físico o reacción química: A) Disolver sal en agua. B) Quemar leña en una chimenea. C) Oxidarse un clavo de hierro.",
+            "Clasifica la siguiente ecuación en síntesis, descomposición o sustitución: 2 KClO3 -> 2 KCl + 3 O2.",
+            "Balancea la ecuación de formación del amoníaco: N2 + H2 -> NH3.",
+            "¿Por qué una pastilla efervescente molida se disuelve y reacciona más rápido en agua tibia que una pastilla entera en agua fría?",
+            "¿Qué gas peligroso se forma en la combustión incompleta de un calefactor mal ventilado?"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Verifica tus respuestas",
+      "subtituloIndice": "Solucionario y cierre",
+      "textoVoz": "Verifica tus respuestas. Solucionario y cierre.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Verifica tus respuestas"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Pauta de verificación"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "A es cambio físico; B y C son reacciones químicas porque generan nuevas sustancias.",
+            "Reacción de descomposición (un solo compuesto se divide en dos sustancias más simples).",
+            "N2 + 3 H2 -> 2 NH3 (2 átomos de N y 6 átomos de H a cada lado).",
+            "Por dos factores simultáneos: moler aumenta la superficie de contacto y el agua tibia aumenta la energía cinética y la frecuencia de choques eficaces.",
+            "Monóxido de carbono (CO), altamente tóxico al bloquear el transporte de oxígeno en la sangre."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Cierre del OA 17",
+          "parrafos": [
+            "Reconocer y balancear reacciones cotidianas conecta la química simbólica con la cocina, la salud y el cuidado del aire."
+          ]
+        }
+      ]
+    }
+  ]
+}

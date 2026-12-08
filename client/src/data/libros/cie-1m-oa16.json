@@ -1,0 +1,354 @@
+{
+  "id": "cie-1m-oa16",
+  "oaId": "cie-1m-oa16",
+  "curso": "1.º Medio",
+  "asignatura": "Ciencias Naturales",
+  "capituloEtiqueta": "OA 16 · Eje Física · Astronomía en Chile",
+  "fuenteMineduc": "Referencia curricular: manual escolar de Física para primero medio (Mineduc / SM), guías docentes (tomos 1 y 2) y temario oficial de exámenes libres. Redacción, ejemplos físicos y actividades de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Por qué el norte de Chile es una ventana mundial al universo",
+      "subtituloIndice": "Ruta del objetivo",
+      "textoVoz": "Por qué el norte de Chile es una ventana mundial al universo. Explica las ventajas climáticas del norte de Chile para observar el cosmos, los instrumentos ópticos y de radio, la información de la radiación astronómica, aportes chilenos y astronomía de pueblos originarios..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "16",
+          "etiquetaUnidad": "Eje Física · Astronomía en Chile · OA 16",
+          "titulo": "Astronomía en Chile, instrumentos y cosmovisiones originarias"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El desierto de Atacama y las cumbres del norte grande y norte chico reúnen condiciones atmosféricas excepcionales que han convertido a Chile en la principal capital de observación astronómica del planeta, albergando observatorios ópticos y radiotelescopios de frontera."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Qué evalúa el OA 16",
+          "parrafos": [
+            "Fundamentarás las ventajas geográficas y climáticas del norte de Chile, distinguirás instrumentos de iniciación y profesionales, comprenderás qué revela la radiación electromagnética y reconocerás aportes de científicos chilenos y pueblos originarios."
+          ]
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Ejes de estudio"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Factores climáticos y geográficos del norte de Chile (humedad, altura, cielos despejados).",
+            "Instrumentos para iniciados (prismáticos, telescopios) y profesionales (VLT, ALMA, ELT).",
+            "Espectro electromagnético: qué información entregan luz visible, infrarrojo y ondas de radio.",
+            "Aportes de científicas y científicos chilenos y astronomía ancestral."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Cuatro factores que hacen únicos los cielos del norte",
+      "subtituloIndice": "Ventajas de Chile",
+      "textoVoz": "Cuatro factores que hacen únicos los cielos del norte. Ventajas de Chile.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cuatro factores que hacen únicos los cielos del norte"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Condiciones del norte chileno para la astronomía"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Factor",
+            "Condición en el norte de Chile",
+            "Por qué mejora la observación"
+          ],
+          "filas": [
+            [
+              "Baja humedad",
+              "Desierto hiperárido influido por la corriente fría de Humboldt y la cordillera.",
+              "El vapor de agua absorbe radiación infrarroja y de radio; aire seco da señales limpias."
+            ],
+            [
+              "Cielos despejados",
+              "Más de 300 noches despejadas al año.",
+              "Permite campañas de observación continuas y confiables."
+            ],
+            [
+              "Gran altitud",
+              "Cumbres y altiplanos entre 2400 m y 5000 m (como Chajnantor).",
+              "Menos atmósfera sobre el telescopio reduce absorción y turbulencia."
+            ],
+            [
+              "Baja contaminación lumínica",
+              "Normativa de protección de cielos oscuros y baja densidad poblacional.",
+              "Permite detectar galaxias y nebulosas sumamente tenues."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Más allá de lo que ve el ojo humano",
+      "subtituloIndice": "Instrumentos y radiación",
+      "textoVoz": "Más allá de lo que ve el ojo humano. Instrumentos y radiación.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Más allá de lo que ve el ojo humano"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los astros no solo emiten luz visible: también irradian ondas de radio, microondas, infrarrojo, ultravioleta, rayos X y rayos gamma. Cada banda revela fenómenos distintos, por lo que existen telescopios especializados."
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Instrumentos astronómicos por nivel y banda"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Instrumento",
+            "Nivel de uso",
+            "Qué capta y ejemplo en Chile"
+          ],
+          "filas": [
+            [
+              "Prismáticos y telescopios refractores/reflectores",
+              "Iniciados y aficionados",
+              "Luz visible; ideales para observar cráteres lunares, Júpiter y cúmulos estelares."
+            ],
+            [
+              "Grandes telescopios ópticos e infrarrojos",
+              "Profesional",
+              "Espejos gigantes en cerros secos (Paranal / VLT, Tololo, Las Campanas, futuro ELT)."
+            ],
+            [
+              "Radiotelescopios (interferometría)",
+              "Profesional",
+              "Ondas de radio y submilimétricas; conjunto ALMA en el llano de Chajnantor (5000 m)."
+            ],
+            [
+              "Telescopios espaciales",
+              "Profesional orbital",
+              "Observan rayos X, UV e infrarrojo sin interferencia atmosférica (ej. Hubble, James Webb)."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Aportes científicos y astronomía de pueblos originarios",
+      "subtituloIndice": "Ciencia chilena y saberes ancestrales",
+      "textoVoz": "Aportes científicos y astronomía de pueblos originarios. Ciencia chilena y saberes ancestrales.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Aportes científicos y astronomía de pueblos originarios"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 1 · Ciencia moderna y herencia astronómica en Chile",
+            "pie": "La observación del cielo en este territorio tiene miles de años de historia cultural y científica.",
+            "nodos": [
+              {
+                "titulo": "Astrónomas y astrónomos chilenos",
+                "detalle": "Figuras como María Teresa Ruiz (descubridora de la enana café Kelu-1, Premio Nacional), José Maza y Mario Hamuy (supernovas y expansión acelerada del universo)."
+              },
+              {
+                "titulo": "Cosmovisión andina (aymara / lickanantay)",
+                "detalle": "Observa tanto estrellas como 'constelaciones oscuras' (nubes de polvo de la Vía Láctea, como la llama Yacana) para guiar ciclos agrícolas y pastoriles."
+              },
+              {
+                "titulo": "Cosmovisión mapuche (Wenu Mapu)",
+                "detalle": "Relaciona astros como la Cruz del Sur (Choike) y el solsticio de invierno (We Tripantu) con la renovación de la naturaleza."
+              },
+              {
+                "titulo": "Cosmovisión rapanui",
+                "detalle": "Empleó el movimiento del Sol, las Pléyades (Matariki) y horizontes astronómicos para navegación oceánica y calendarios."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Interpretando datos de luz y ubicación de observatorios",
+      "subtituloIndice": "Modelamiento",
+      "textoVoz": "Interpretando datos de luz y ubicación de observatorios. Modelamiento.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Interpretando datos de luz y ubicación de observatorios"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Qué revela el espectro de una estrella",
+          "enunciado": "Al descomponer la luz de una estrella en un espectrógrafo aparecen líneas oscuras características de hidrógeno y helio.",
+          "pasos": [
+            "Cada elemento químico absorbe longitudes de onda únicas como una huella digital.",
+            "Así los astrónomos determinan la composición química, la temperatura y la velocidad de astros lejanos sin viajar hasta ellos."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Por qué ALMA está a 5000 metros",
+          "enunciado": "El radiotelescopio ALMA fue instalado en el llano de Chajnantor y no en una ciudad costera.",
+          "pasos": [
+            "Las ondas submilimétricas que capta ALMA son fuertemente absorbidas por el vapor de agua.",
+            "A 5000 metros en Atacama el aire es extremadamente seco y delgado, maximizando la nitidez de la señal."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Cómo estudiamos el universo desde Chile",
+      "subtituloIndice": "Síntesis visual",
+      "textoVoz": "Cómo estudiamos el universo desde Chile. Síntesis visual.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cómo estudiamos el universo desde Chile"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 2 · Cadena de observación astronómica",
+            "pie": "Proteger los cielos oscuros del norte es cuidar un patrimonio científico y cultural único.",
+            "pasos": [
+              {
+                "etiqueta": "1. Señal",
+                "expresion": "Luz y radio",
+                "detalle": "Los astros emiten radiación en distintas bandas del espectro."
+              },
+              {
+                "etiqueta": "2. Entorno",
+                "expresion": "Cielos secos",
+                "detalle": "Altura, baja humedad y oscuridad en Atacama preservan la señal."
+              },
+              {
+                "etiqueta": "3. Captura",
+                "expresion": "Óptico / Radio",
+                "detalle": "Telescopios y arreglos como ALMA recolectan y analizan datos."
+              },
+              {
+                "etiqueta": "4. Saber",
+                "expresion": "Ciencia + Cultura",
+                "detalle": "Integra descubrimientos actuales con memorias astronómicas locales."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Ideas equivocadas sobre astronomía observacional",
+      "subtituloIndice": "Errores frecuentes",
+      "textoVoz": "Ideas equivocadas sobre astronomía observacional. Errores frecuentes.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ideas equivocadas sobre astronomía observacional"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Confusiones comunes y aclaración"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Error común",
+            "Aclaración científica"
+          ],
+          "filas": [
+            [
+              "Creer que los radiotelescopios captan sonido del espacio",
+              "Captan ondas electromagnéticas de radio (luz invisible), no ondas sonoras."
+            ],
+            [
+              "Pensar que el principal factor de un telescopio es 'aumentar zoom'",
+              "Lo más importante es el diámetro de su espejo o antena para recolectar mayor cantidad de luz."
+            ],
+            [
+              "Suponer que solo la astronomía moderna observó el cielo austral",
+              "Pueblos originarios como aymara, mapuche y rapanui construyeron calendarios precisos a partir del cielo."
+            ],
+            [
+              "Ignorar el efecto de la luz artificial nocturna",
+              "La contaminación lumínica dispersa luz en la atmósfera y oculta objetos astronómicos débiles."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Ejercicios de astronomía en Chile",
+      "subtituloIndice": "Práctica",
+      "textoVoz": "Ejercicios de astronomía en Chile. Práctica.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejercicios de astronomía en Chile"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Responde con fundamento"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Menciona tres condiciones ambientales del norte de Chile que lo convierten en un lugar privilegiado para observatorios astronómicos.",
+            "¿Qué diferencia existe entre lo que capta un telescopio óptico (como VLT) y un radiotelescopio (como ALMA)?",
+            "¿Qué información sobre una estrella distante puede obtener un astrónomo al analizar el espectro de su luz?",
+            "Nombra un aporte relevante de la astronomía desarrollada por pueblos originarios presentes en Chile.",
+            "¿Por qué regular la contaminación lumínica en ciudades del norte es clave para la ciencia?"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Verifica tus respuestas",
+      "subtituloIndice": "Solucionario y cierre",
+      "textoVoz": "Verifica tus respuestas. Solucionario y cierre.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Verifica tus respuestas"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Pauta de verificación"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Baja humedad atmosférica, gran cantidad de noches despejadas al año y alta altitud con estabilidad atmosférica (además de cielos oscuros).",
+            "Un telescopio óptico capta luz visible e infrarroja mediante espejos; un radiotelescopio capta ondas de radio y submilimétricas mediante antenas.",
+            "Su composición química, temperatura superficial y si se acerca o aleja (efecto Doppler).",
+            "Por ejemplo, el calendario ligado al solsticio de invierno (We Tripantu) en el pueblo mapuche, o la lectura de constelaciones oscuras de la Vía Láctea en la tradición andina.",
+            "Porque el exceso de luz artificial dirigida hacia el cielo ilumina la atmósfera y dificulta detectar la radiación débil de estrellas y galaxias lejanas."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Cierre del OA 16",
+          "parrafos": [
+            "La astronomía en Chile une geografía excepcional, tecnología internacional, talento científico local y una profunda tradición cultural."
+          ]
+        }
+      ]
+    }
+  ]
+}

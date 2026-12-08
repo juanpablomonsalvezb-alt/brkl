@@ -1,0 +1,372 @@
+{
+  "id": "cie-1m-oa4",
+  "oaId": "cie-1m-oa4",
+  "curso": "1.º Medio",
+  "asignatura": "Ciencias Naturales",
+  "capituloEtiqueta": "OA 4 · Eje Biología · Ecología",
+  "fuenteMineduc": "Referencia curricular: manual escolar de Biología para primero medio (Mineduc / Santillana), guías docentes (tomos 1 y 2) y temario oficial de exámenes libres. Redacción, ejemplos ecológicos y actividades de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Cómo se articulan los seres vivos en la naturaleza",
+      "subtituloIndice": "Ruta del objetivo",
+      "textoVoz": "Cómo se articulan los seres vivos en la naturaleza. Explica los niveles de organización ecológica y analiza cómo las interacciones intraespecíficas e interespecíficas moldean el tamaño de las poblaciones en Chile..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "4",
+          "etiquetaUnidad": "Eje Biología · Ecología · OA 4",
+          "titulo": "Organización ecológica e interacciones en ecosistemas de Chile"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Ningún organismo vive completamente aislado. Desde los bosques templados de Valdivia hasta el desierto de Atacama y los ecosistemas marinos de la corriente de Humboldt, cada individuo forma parte de poblaciones y comunidades que interactúan constantemente con su entorno físico."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Qué evalúa el OA 4",
+          "parrafos": [
+            "Distinguirás niveles de organización (organismo, población, comunidad, ecosistema), caracterizarás depredación, competencia, comensalismo, mutualismo y parasitismo, y analizarás sus efectos en poblaciones chilenas."
+          ]
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Contenidos de esta guía"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Jerarquía ecológica: individuo, población, comunidad, ecosistema y biósfera.",
+            "Interacciones intraespecíficas versus interespecíficas.",
+            "Signo (+, -, 0) de depredación, competencia, mutualismo, comensalismo y parasitismo.",
+            "Casos reales de ecosistemas terrestres y marinos de Chile."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "De un organismo individual al ecosistema completo",
+      "subtituloIndice": "Niveles ecológicos",
+      "textoVoz": "De un organismo individual al ecosistema completo. Niveles ecológicos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "De un organismo individual al ecosistema completo"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Niveles de organización biológica en ecología"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Nivel",
+            "Definición",
+            "Ejemplo en Chile"
+          ],
+          "filas": [
+            [
+              "Organismo",
+              "Un individuo vivo capaz de realizar funciones vitales.",
+              "Un puma (Puma concolor) en Torres del Paine."
+            ],
+            [
+              "Población",
+              "Conjunto de individuos de la misma especie en un lugar y tiempo.",
+              "Todos los guanacos de un valle en Magallanes."
+            ],
+            [
+              "Comunidad",
+              "Conjunto de poblaciones de distintas especies que coexisten.",
+              "Guanacos, pumas, coirón y cóndores de la estepa."
+            ],
+            [
+              "Ecosistema",
+              "Comunidad biótica más factores abióticos (clima, suelo, agua, luz).",
+              "El humedal de Río Cruces con sus aves, plantas y agua."
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Biótico versus abiótico",
+          "parrafos": [
+            "Una comunidad incluye solo seres vivos (factores bióticos); el ecosistema suma además el medio físico-químico (factores abióticos) y sus intercambios."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Quién gana, quién pierde y quién no se altera",
+      "subtituloIndice": "Interacciones biológicas",
+      "textoVoz": "Quién gana, quién pierde y quién no se altera. Interacciones biológicas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Quién gana, quién pierde y quién no se altera"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Las interacciones pueden ocurrir entre individuos de la misma especie (intraespecíficas, como competencia por pareja o cooperación en bandadas) o entre especies distintas (interespecíficas). Estas últimas se clasifican según su efecto neto sobre cada participante."
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Clasificación de interacciones interespecíficas"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Interacción",
+            "Efecto",
+            "Descripción",
+            "Ejemplo en Chile"
+          ],
+          "filas": [
+            [
+              "Depredación",
+              "(+ / -)",
+              "Un depredador caza y consume a una presa.",
+              "Zorro culpeo cazando roedores nativos."
+            ],
+            [
+              "Parasitismo",
+              "(+ / -)",
+              "Un parásito vive a expensas de un hospedero sin matarlo de inmediato.",
+              "Quintral (planta hemiparásita) sobre cactáceas o álamos."
+            ],
+            [
+              "Competencia",
+              "(- / -)",
+              "Dos especies disputan un mismo recurso limitado.",
+              "Visón introducido y chungungo compitiendo por peces y crustáceos."
+            ],
+            [
+              "Mutualismo",
+              "(+ / +)",
+              "Ambas especies obtienen beneficio mutuo.",
+              "Picaflor chico polinizando flores de copihue o chilco."
+            ],
+            [
+              "Comensalismo",
+              "(+ / 0)",
+              "Una especie se beneficia sin perjudicar ni ayudar a la otra.",
+              "Rémoras desplazándose adheridas a tiburones o bromelias sobre ramas."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Cómo regulan las interacciones el tamaño de las poblaciones",
+      "subtituloIndice": "Dinámica poblacional",
+      "textoVoz": "Cómo regulan las interacciones el tamaño de las poblaciones. Dinámica poblacional.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cómo regulan las interacciones el tamaño de las poblaciones"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En un ecosistema equilibrado, las interacciones regulan las poblaciones. Cuando aumenta el número de presas (por ejemplo, liebres o degús), hay más alimento para los depredadores (zorros o lechuzas), cuya población crece poco después; al aumentar los depredadores, bajan las presas y el ciclo se autorregula."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 1 · Efecto de las interacciones en el tamaño poblacional",
+            "pie": "Introducir especies exóticas invasoras rompe equilibrios construidos durante milenios.",
+            "nodos": [
+              {
+                "titulo": "Control depredador-presa",
+                "detalle": "Genera oscilaciones acopladas que impiden la sobrepoblación de herbívoros."
+              },
+              {
+                "titulo": "Competencia excluyente",
+                "detalle": "Si dos especies usan exactamente el mismo nicho, una desplaza o reduce a la otra."
+              },
+              {
+                "titulo": "Red de mutualismo",
+                "detalle": "La desaparición de un polinizador reduce directamente la reproducción de la planta asociada."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Análisis de casos ecológicos chilenos",
+      "subtituloIndice": "Modelamiento",
+      "textoVoz": "Análisis de casos ecológicos chilenos. Modelamiento.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Análisis de casos ecológicos chilenos"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Especie invasora en el sur de Chile",
+          "enunciado": "La introducción del castor en Tierra del Fuego provocó la tala de bosques de lenga y el desvío de cursos de agua.",
+          "pasos": [
+            "Al no tener depredadores naturales locales que regulen su población, el castor creció sin freno.",
+            "Su actividad altera los factores abióticos (inundación de suelos) y desplaza a la comunidad nativa del bosque."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Distinguir parasitismo de depredación",
+          "enunciado": "Un quintral crece sobre un quisco absorbiendo agua y minerales, mientras que un aguilucho captura un degú.",
+          "pasos": [
+            "Quintral sobre quisco: parasitismo (+ / -), mantiene vivo al hospedero mientras extrae recursos.",
+            "Aguilucho y degú: depredación (+ / -), el depredador mata y consume a la presa."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Cómo clasificar cualquier interacción ecológica",
+      "subtituloIndice": "Síntesis visual",
+      "textoVoz": "Cómo clasificar cualquier interacción ecológica. Síntesis visual.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cómo clasificar cualquier interacción ecológica"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 2 · Clave de cuatro pasos para identificar interacciones",
+            "pie": "Evalúa siempre si pertenecen a la misma especie y cuál es el efecto sobre cada organismo.",
+            "pasos": [
+              {
+                "etiqueta": "1. Especie",
+                "expresion": "¿Igual o distinta?",
+                "detalle": "Misma especie = intraespecífica; distinta = interespecífica."
+              },
+              {
+                "etiqueta": "2. Recurso",
+                "expresion": "¿Disputan algo?",
+                "detalle": "Si ambos pierden por un recurso escaso, es competencia (- / -)."
+              },
+              {
+                "etiqueta": "3. Signos",
+                "expresion": "+ / - , + / + , + / 0",
+                "detalle": "Asigna beneficio (+), daño (-) o efecto neutro (0) a cada uno."
+              },
+              {
+                "etiqueta": "4. Impacto",
+                "expresion": "Tamaño poblacional",
+                "detalle": "Predice cómo cambia cada población si falta uno de los actores."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Confusiones comunes en ecología",
+      "subtituloIndice": "Errores frecuentes",
+      "textoVoz": "Confusiones comunes en ecología. Errores frecuentes.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Confusiones comunes en ecología"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Deslices habituales y corrección"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Error común",
+            "Corrección precisa"
+          ],
+          "filas": [
+            [
+              "Confundir población con comunidad",
+              "Población es una sola especie; comunidad reúne varias especies distintas en el mismo hábitat."
+            ],
+            [
+              "Pensar que en la competencia alguien resulta beneficiado (+ / -)",
+              "Competir gasta energía y reduce recursos para ambos bandos: es siempre (- / -)."
+            ],
+            [
+              "Llamar mutualismo al comensalismo",
+              "En mutualismo ambos ganan (+ / +); en comensalismo uno gana y al otro le resulta indiferente (+ / 0)."
+            ],
+            [
+              "Olvidar los factores abióticos en el ecosistema",
+              "Sin agua, suelo, luz ni temperatura solo describes una comunidad, no un ecosistema."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Ejercicios de organización e interacciones",
+      "subtituloIndice": "Práctica",
+      "textoVoz": "Ejercicios de organización e interacciones. Práctica.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejercicios de organización e interacciones"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Responde con precisión"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Clasifica el nivel de organización: A) Todas las araucarias del Parque Nacional Conguillío. B) Araucarias, zorros, choroyes, suelo volcánico y clima nevado de Conguillío.",
+            "El picaflor obtiene néctar de la flor del notro mientras transporta polen hacia otras flores. ¿Qué interacción es y qué signos le corresponden?",
+            "¿Por qué la competencia entre dos especies se clasifica como (- / -) incluso cuando una de ellas logra imponerse?",
+            "Dos ciervos machos luchan en época reproductiva por liderar la manada. ¿Es una interacción intraespecífica o interespecífica?",
+            "Si en un valle desaparecen los pumas por caza ilegal, ¿qué cambio inicial esperarías en la población de guanacos y luego en la vegetación?"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Verifica tus respuestas",
+      "subtituloIndice": "Solucionario y cierre",
+      "textoVoz": "Verifica tus respuestas. Solucionario y cierre.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Verifica tus respuestas"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Pauta de verificación"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "A corresponde a población (una misma especie en un área); B corresponde a ecosistema (comunidad biótica más factores abióticos).",
+            "Mutualismo (+ / +): el ave consigue energía y la planta asegura su polinización.",
+            "Porque ambas especies invierten energía y acceden a menos recursos que si no existiera el competidor.",
+            "Intraespecífica (competencia entre individuos de la misma especie).",
+            "Inicialmente aumentaría la población de guanacos por falta de depredador; luego el sobrepastoreo reduciría la vegetación disponible."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Cierre del OA 4",
+          "parrafos": [
+            "Comprender las interacciones biológicas permite explicar por qué proteger una sola especie clave ayuda a sostener todo el ecosistema."
+          ]
+        }
+      ]
+    }
+  ]
+}

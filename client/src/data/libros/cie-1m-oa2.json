@@ -1,0 +1,332 @@
+{
+  "id": "cie-1m-oa2",
+  "oaId": "cie-1m-oa2",
+  "curso": "1.º Medio",
+  "asignatura": "Ciencias Naturales",
+  "capituloEtiqueta": "OA 2 · Eje Biología · Evolución",
+  "fuenteMineduc": "Referencia curricular: manual escolar de Biología para primero medio (Mineduc / Santillana), guías docentes (tomos 1 y 2) y temario oficial de exámenes libres. Redacción, ejemplos ecológicos y actividades de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Cómo la evolución explica la diversidad biológica",
+      "subtituloIndice": "Ruta del objetivo",
+      "textoVoz": "Cómo la evolución explica la diversidad biológica. Analiza evidencias fósiles, anatómicas, embriológicas y moleculares que demuestran el origen común, los postulados de Darwin y Wallace y el proceso de especiación..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "2",
+          "etiquetaUnidad": "Eje Biología · Evolución · OA 2",
+          "titulo": "Evidencias de la evolución y selección natural"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La biodiversidad actual no surgió de manera aislada ni fija: todas las especies descienden con modificaciones de ancestros comunes durante extensos períodos geológicos de millones de años. En esta guía revisarás las pruebas empíricas de ese proceso y el mecanismo central que lo impulsa: la selección natural."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Qué evalúa el OA 2",
+          "parrafos": [
+            "Interpretarás pruebas evolutivas (fósiles, estructuras homólogas, embriología y ADN), explicarás los postulados de la selección natural, valorarás el trabajo conjunto de Darwin y Wallace y comprenderás cómo surgen nuevas especies."
+          ]
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Recorrido de estudio"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Cuatro líneas independientes de evidencia evolutiva.",
+            "Postulados de la selección natural: variación, sobreproducción, selección y adaptación.",
+            "Aportes históricos de Charles Darwin y Alfred Russel Wallace.",
+            "Especiación y separación reproductiva de poblaciones."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Cuatro evidencias independientes del parentesco",
+      "subtituloIndice": "Pruebas evolutivas",
+      "textoVoz": "Cuatro evidencias independientes del parentesco. Pruebas evolutivas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cuatro evidencias independientes del parentesco"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Evidencias clásicas y moleculares de la evolución"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Evidencia",
+            "Qué observa la ciencia",
+            "Qué demuestra"
+          ],
+          "filas": [
+            [
+              "Registro fósil",
+              "Restos y huellas en estratos rocosos ordenados en el tiempo.",
+              "Transiciones graduales y especies extintas emparentadas con las actuales."
+            ],
+            [
+              "Anatomía comparada",
+              "Estructuras homólogas (mismo origen, distinta función) y vestigiales.",
+              "Un ancestro común: brazo humano, aleta de ballena y ala de murciélago."
+            ],
+            [
+              "Embriología comparada",
+              "Similitudes en fases tempranas del desarrollo embrionario.",
+              "Vertebrados diversos comparten patrones de desarrollo heredados."
+            ],
+            [
+              "Biología molecular (ADN)",
+              "Porcentaje de coincidencia en secuencias de ADN y proteínas.",
+              "A mayor similitud genética, más reciente es el ancestro compartido."
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Homólogas versus análogas",
+          "parrafos": [
+            "Las estructuras homólogas comparten origen evolutivo (ala de ave y brazo humano). Las análogas cumplen función parecida pero tienen distinto origen (ala de insecto y ala de ave: evolución convergente)."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Darwin, Wallace y los cuatro postulados",
+      "subtituloIndice": "Selección natural",
+      "textoVoz": "Darwin, Wallace y los cuatro postulados. Selección natural.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Darwin, Wallace y los cuatro postulados"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "A mediados del siglo XIX, Charles Darwin (tras su viaje en el Beagle, incluyendo las costas de Chile y Galápagos) y Alfred Russel Wallace (desde el archipiélago malayo) formularon de manera independiente la explicación por selección natural, presentada conjuntamente en 1858 antes de la publicación de El origen de las especies en 1859."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 1 · Cuatro pilares de la selección natural",
+            "pie": "La selección natural actúa sobre individuos, pero quien evoluciona a lo largo de generaciones es la población.",
+            "nodos": [
+              {
+                "titulo": "1. Sobreproducción",
+                "detalle": "Las poblaciones producen más descendientes de los que los recursos del entorno pueden sostener."
+              },
+              {
+                "titulo": "2. Variación heredable",
+                "detalle": "Los individuos de una misma especie presentan diferencias genéticas transmisibles."
+              },
+              {
+                "titulo": "3. Selección diferencial",
+                "detalle": "Quienes poseen rasgos ventajosos en ese ambiente sobreviven y dejan más descendencia."
+              },
+              {
+                "titulo": "4. Adaptación poblacional",
+                "detalle": "Con las generaciones, aumenta la frecuencia de los rasgos favorables en la población."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Cómo una población da origen a dos especies",
+      "subtituloIndice": "Especiación",
+      "textoVoz": "Cómo una población da origen a dos especies. Especiación.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cómo una población da origen a dos especies"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Cuando una barrera geográfica (una cordillera, un río o el océano) divide a una población en dos grupos aislados, cada grupo acumula mutaciones y responde a presiones ambientales distintas. Si pasa suficiente tiempo y ambos grupos pierden la capacidad de reproducirse entre sí al reencontrarse, ha ocurrido especiación."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Pinzones y adaptación del pico",
+          "enunciado": "En distintas islas con disponibilidad diferente de semillas duras o insectos, poblaciones derivadas de un mismo ancestro desarrollaron picos de formas muy diversas.",
+          "pasos": [
+            "En islas con semillas duras sobrevivieron mejor los individuos con picos gruesos.",
+            "En islas con insectos en cortezas prosperaron los picos finos y alargados.",
+            "El aislamiento geográfico y reproductivo consolidó especies distintas."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Interpretar evidencia molecular y selección en bacterias",
+      "subtituloIndice": "Modelamiento",
+      "textoVoz": "Interpretar evidencia molecular y selección en bacterias. Modelamiento.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Interpretar evidencia molecular y selección en bacterias"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Resistencia bacteriana a antibióticos",
+          "enunciado": "Una persona interrumpe un tratamiento antibiótico antes de tiempo y meses después la infección reaparece resistente al fármaco.",
+          "pasos": [
+            "Variación previa: en la población bacteriana ya existían algunas bacterias con mutaciones que toleraban el antibiótico.",
+            "Selección: el fármaco eliminó a las sensibles y dejó sobrevivir y multiplicarse a las resistentes (no 'creó' la mutación por necesidad)."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "De la variación heredable a nuevas especies",
+      "subtituloIndice": "Síntesis visual",
+      "textoVoz": "De la variación heredable a nuevas especies. Síntesis visual.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "De la variación heredable a nuevas especies"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 2 · Mecanismo evolutivo resumido",
+            "pie": "El ambiente selecciona rasgos preexistentes; no fabrica adaptaciones a pedido.",
+            "pasos": [
+              {
+                "etiqueta": "1. Variabilidad",
+                "expresion": "Mutaciones",
+                "detalle": "Surgen diferencias genéticas al azar dentro de la población."
+              },
+              {
+                "etiqueta": "2. Presión",
+                "expresion": "Ambiente",
+                "detalle": "Escasez, depredadores o clima filtran qué variantes prosperan."
+              },
+              {
+                "etiqueta": "3. Herencia",
+                "expresion": "Mayor progenie",
+                "detalle": "Los rasgos favorables se transmiten en mayor proporción."
+              },
+              {
+                "etiqueta": "4. Divergencia",
+                "expresion": "Especiación",
+                "detalle": "El aislamiento prolongado origina especies reproductivamente distintas."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Mitos comunes sobre la evolución",
+      "subtituloIndice": "Errores frecuentes",
+      "textoVoz": "Mitos comunes sobre la evolución. Errores frecuentes.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Mitos comunes sobre la evolución"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Ideas erróneas y explicación científica"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Mito frecuente",
+            "Corrección científica"
+          ],
+          "filas": [
+            [
+              "Los individuos evolucionan durante su vida",
+              "Un individuo no cambia su ADN para adaptarse; evolucionan las poblaciones entre generaciones."
+            ],
+            [
+              "Las especies cambian 'porque necesitan' adaptarse",
+              "Las mutaciones ocurren al azar; el ambiente solo selecciona las que ya existen y resultan útiles."
+            ],
+            [
+              "La evolución implica siempre mayor complejidad",
+              "Evolucionar es cambiar en frecuencia genética; a veces se pierden órganos (como ojos en peces cavernícolas)."
+            ],
+            [
+              "Supervivencia del más fuerte físicamente",
+              "En biología 'más apto' significa quien deja mayor descendencia fértil en un entorno concreto."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Ejercicios de análisis evolutivo",
+      "subtituloIndice": "Práctica",
+      "textoVoz": "Ejercicios de análisis evolutivo. Práctica.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejercicios de análisis evolutivo"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Resuelve con fundamento"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "La aleta de un delfín y la mano de un ser humano tienen los mismos huesos en distinta proporción. ¿Se trata de estructuras homólogas o análogas? Justifica.",
+            "Si la especie X comparte 98 % de una secuencia proteica con Y y 81 % con Z, ¿con cuál comparte un ancestro común más reciente?",
+            "Explica por qué afirmar que 'las jirafas estiraron el cuello y heredaron ese estiramiento' contradice el mecanismo de selección natural.",
+            "¿Qué rol cumple el aislamiento geográfico en un proceso de especiación?",
+            "Menciona el aporte compartido por Charles Darwin y Alfred Russel Wallace en 1858."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Verifica tus respuestas",
+      "subtituloIndice": "Solucionario y cierre",
+      "textoVoz": "Verifica tus respuestas. Solucionario y cierre.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Verifica tus respuestas"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Pauta de verificación"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Estructuras homólogas: comparten un mismo plan óseo heredado de un ancestro mamífero común, aunque hoy cumplen funciones distintas.",
+            "Con la especie Y, pues una mayor coincidencia molecular indica divergencia evolutiva más reciente.",
+            "Esa idea corresponde al lamarckismo (herencia de caracteres adquiridos). La selección natural explica que ya había variación heredable en el largo del cuello y quienes alcanzaban más follaje dejaron más crías.",
+            "Impide el flujo génico entre las poblaciones separadas, permitiendo que acumulen diferencias hasta no poder cruzarse entre sí.",
+            "Ambos propusieron independientemente la evolución de las especies por medio de la selección natural."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Cierre del OA 2",
+          "parrafos": [
+            "Fósiles, anatomía, embriología y ADN convergen en una misma conclusión: toda la vida en la Tierra comparte una historia evolutiva común."
+          ]
+        }
+      ]
+    }
+  ]
+}
