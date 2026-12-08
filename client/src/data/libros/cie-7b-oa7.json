@@ -4,7 +4,7 @@
   "curso": "7.º Básico",
   "asignatura": "Ciencias Naturales",
   "capituloEtiqueta": "Las fuerzas en nuestro entorno",
-  "fuenteMineduc": "Referencia: Ciencias Naturales 7.º básico, textos del estudiante (Mineduc y Ediciones SM) y Santillana Saber Hacer. Redacción, ejemplos y ejercicios propios.",
+  "fuenteMineduc": "Referencia: Ciencias Naturales 7.º básico, textos del estudiante (Mineduc y Ediciones SM) y Santillana Saber Hacer y guía docente. Redacción, ejemplos y ejercicios propios.",
   "paginas": [
     {
       "numero": 1,
@@ -90,6 +90,15 @@
           "tipo": "pausa_reflexiva",
           "pregunta": "Un libro descansa sobre la mesa. ¿Actúan fuerzas sobre él?",
           "respuesta": "Sí: la Tierra lo atrae hacia abajo y la mesa lo sostiene hacia arriba. Ambas se equilibran."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La **fuerza neta** o resultante es el efecto conjunto de todas las fuerzas sobre un cuerpo. En una misma línea, las de igual sentido se suman y las de sentido contrario se restan. Si da 0 N, hay equilibrio."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Dos personas empujan una caja hacia la derecha con 30 N y 20 N, y el roce actúa hacia la izquierda con 15 N. ¿Cuál es la fuerza neta?",
+          "respuesta": "30 + 20 − 15 = 35 N hacia la derecha."
         }
       ]
     },
@@ -489,7 +498,7 @@
         },
         {
           "tipo": "fuente",
-          "texto": "Referencia: Ciencias Naturales 7.º básico, textos del estudiante (Mineduc y Ediciones SM) y Santillana Saber Hacer. Redacción, ejemplos y ejercicios propios."
+          "texto": "Referencia: Ciencias Naturales 7.º básico, textos del estudiante (Mineduc y Ediciones SM) y Santillana Saber Hacer y guía docente. Redacción, ejemplos y ejercicios propios."
         }
       ]
     }

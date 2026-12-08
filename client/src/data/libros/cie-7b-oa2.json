@@ -4,7 +4,7 @@
   "curso": "7.º Básico",
   "asignatura": "Ciencias Naturales",
   "capituloEtiqueta": "La formación de una nueva persona",
-  "fuenteMineduc": "Referencia: Ciencias Naturales 7.º básico, textos del estudiante (Mineduc y Ediciones SM) y Santillana Saber Hacer. Redacción, ejemplos y ejercicios propios.",
+  "fuenteMineduc": "Referencia: Ciencias Naturales 7.º básico, textos del estudiante (Mineduc y Ediciones SM) y Santillana Saber Hacer y guía docente. Redacción, ejemplos y ejercicios propios.",
   "paginas": [
     {
       "numero": 1,
@@ -181,6 +181,10 @@
             "Ovulación: 32 − 14 = día 18.",
             "Dos días antes y dos después: del día 16 al 20 del ciclo."
           ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El ciclo también se divide en torno a la ovulación. La **fase preovulatoria** va desde el día 1 hasta antes de ovular: crece un folículo y el endometrio se engrosa; su largo cambia mucho. En la **fase posovulatoria**, el folículo vacío se convierte en **cuerpo lúteo**, que libera progesterona y mantiene el endometrio; dura cerca de 14 días. Por eso la ovulación se calcula contando hacia atrás."
         }
       ]
     },
@@ -430,6 +434,15 @@
           "tipo": "pausa_reflexiva",
           "pregunta": "Clasifica como natural o artificial: Billings, DIU, píldora, temperatura basal.",
           "respuesta": "Naturales: Billings y temperatura basal. Artificiales: DIU y píldora."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La **eficacia** no es igual en todos. Implantes, DIU y cirugías están entre los más eficaces; píldoras e inyecciones dependen de usarlas a tiempo; el preservativo depende de usarlo bien cada vez; espermicidas solos y métodos naturales fallan más."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "En un ciclo de 35 días, ¿cuánto duran aproximadamente la fase posovulatoria y qué día se espera la ovulación?",
+          "respuesta": "La fase posovulatoria dura cerca de 14 días; la ovulación se espera el día 21."
         }
       ]
     },
@@ -500,7 +513,7 @@
         },
         {
           "tipo": "fuente",
-          "texto": "Referencia: Ciencias Naturales 7.º básico, textos del estudiante (Mineduc y Ediciones SM) y Santillana Saber Hacer. Redacción, ejemplos y ejercicios propios."
+          "texto": "Referencia: Ciencias Naturales 7.º básico, textos del estudiante (Mineduc y Ediciones SM) y Santillana Saber Hacer y guía docente. Redacción, ejemplos y ejercicios propios."
         }
       ]
     }

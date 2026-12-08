@@ -4,7 +4,7 @@
   "curso": "7.º Básico",
   "asignatura": "Ciencias Naturales",
   "capituloEtiqueta": "Tectónica de placas",
-  "fuenteMineduc": "Referencia: Ciencias Naturales 7.º básico, texto del estudiante (Mineduc). Redacción, ejemplos y ejercicios propios.",
+  "fuenteMineduc": "Referencia: Ciencias Naturales 7.º básico, texto del estudiante (Mineduc) y guía docente. Redacción, ejemplos y ejercicios propios.",
   "paginas": [
     {
       "numero": 1,
@@ -310,6 +310,15 @@
               "Seguir las indicaciones oficiales y proteger vías respiratorias"
             ]
           ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La magnitud se conoce popularmente como **escala de Richter**; para sismos grandes hoy se calcula la **magnitud de momento**. Se escribe con números (por ejemplo, 8,8) y es una sola por sismo. La intensidad de Mercalli usa números romanos, de I a XII, y cambia de un lugar a otro."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Un sismo se informa como magnitud 7,0 e intensidad VI en tu ciudad. ¿Cuál de los dos datos podría ser distinto en otra ciudad?",
+          "respuesta": "La intensidad VI, porque describe los efectos en un lugar; la magnitud es la misma para todo el sismo."
         }
       ]
     },
@@ -418,7 +427,7 @@
         },
         {
           "tipo": "fuente",
-          "texto": "Referencia: Ciencias Naturales 7.º básico, texto del estudiante (Mineduc). Redacción, ejemplos y ejercicios propios."
+          "texto": "Referencia: Ciencias Naturales 7.º básico, texto del estudiante (Mineduc) y guía docente. Redacción, ejemplos y ejercicios propios."
         }
       ]
     }

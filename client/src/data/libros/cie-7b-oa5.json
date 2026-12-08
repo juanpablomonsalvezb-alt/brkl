@@ -4,7 +4,7 @@
   "curso": "7.º Básico",
   "asignatura": "Ciencias Naturales",
   "capituloEtiqueta": "Virus, bacterias y hongos",
-  "fuenteMineduc": "Referencia: Ciencias Naturales 7.º básico, texto del estudiante (Mineduc). Redacción, ejemplos y ejercicios propios.",
+  "fuenteMineduc": "Referencia: Ciencias Naturales 7.º básico, texto del estudiante (Mineduc) y guía docente. Redacción, ejemplos y ejercicios propios.",
   "paginas": [
     {
       "numero": 1,
@@ -118,6 +118,38 @@
           "tipo": "pausa_reflexiva",
           "pregunta": "¿Por qué un virus no se puede ver con un microscopio escolar?",
           "respuesta": "Porque es mucho más pequeño que lo que ese aparato puede distinguir."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Bacterias y hongos son seres vivos: se nutren, obtienen energía y se reproducen."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Función",
+            "Virus",
+            "Bacterias",
+            "Hongos"
+          ],
+          "filas": [
+            [
+              "Nutrición",
+              "No se alimenta",
+              "Algunas fabrican su alimento (autótrofas) y otras lo toman del medio (heterótrofas)",
+              "Heterótrofos: digieren fuera y absorben"
+            ],
+            [
+              "Energía",
+              "No respira",
+              "Con oxígeno (aerobias) o sin él (anaerobias)",
+              "Con oxígeno; las levaduras también fermentan sin él"
+            ]
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Compara cómo obtienen alimento un hongo y un virus.",
+          "respuesta": "El hongo digiere materia fuera de su cuerpo y la absorbe; el virus no se alimenta, usa la célula que infecta."
         }
       ]
     },
@@ -475,7 +507,7 @@
         },
         {
           "tipo": "fuente",
-          "texto": "Referencia: Ciencias Naturales 7.º básico, texto del estudiante (Mineduc). Redacción, ejemplos y ejercicios propios."
+          "texto": "Referencia: Ciencias Naturales 7.º básico, texto del estudiante (Mineduc) y guía docente. Redacción, ejemplos y ejercicios propios."
         }
       ]
     }

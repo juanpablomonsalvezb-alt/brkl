@@ -4,7 +4,7 @@
   "curso": "7.º Básico",
   "asignatura": "Ciencias Naturales",
   "capituloEtiqueta": "Sexualidad y autocuidado",
-  "fuenteMineduc": "Referencia: Ciencias Naturales 7.º básico, texto del estudiante (Mineduc). Redacción, ejemplos y ejercicios propios.",
+  "fuenteMineduc": "Referencia: Ciencias Naturales 7.º básico, texto del estudiante (Mineduc) y guía docente. Redacción, ejemplos y ejercicios propios.",
   "paginas": [
     {
       "numero": 1,
@@ -215,6 +215,19 @@
           "tipo": "pausa_reflexiva",
           "pregunta": "Sentir enojo, ¿está mal?",
           "respuesta": "No. Las emociones son normales; lo que se puede elegir es cómo expresarlas."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La **autoimagen** es la idea que tienes de tu cuerpo y de tu forma de ser. Los estereotipos y las redes pueden influir en ella."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Dos conceptos que suelen mezclarse: la **identidad de género** es la vivencia interna con que cada persona se reconoce (por ejemplo, hombre o mujer), y puede coincidir o no con el sexo registrado al nacer. La **orientación sexual** se refiere a hacia quién siente alguien atracción afectiva o sexual. Toda persona merece el mismo respeto."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿En qué se distingue la identidad de género de la orientación sexual?",
+          "respuesta": "La identidad de género trata de cómo se reconoce una persona; la orientación sexual, de quiénes le atraen."
         }
       ]
     },
@@ -423,7 +436,7 @@
         },
         {
           "tipo": "fuente",
-          "texto": "Referencia: Ciencias Naturales 7.º básico, texto del estudiante (Mineduc). Redacción, ejemplos y ejercicios propios."
+          "texto": "Referencia: Ciencias Naturales 7.º básico, texto del estudiante (Mineduc) y guía docente. Redacción, ejemplos y ejercicios propios."
         }
       ]
     }
