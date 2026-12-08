@@ -1,0 +1,438 @@
+{
+  "id": "ing-7b-oa9",
+  "oaId": "ing-7b-oa9",
+  "curso": "7.º Básico",
+  "asignatura": "Inglés",
+  "capituloEtiqueta": "Chapter 1 · Getting the Idea",
+  "fuenteMineduc": "Currículum Mineduc, Inglés 7.º Básico, OA 9. Referencia de alcance: Mineduc, texto del estudiante Inglés 7.º Básico.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Entender en inglés",
+      "subtituloIndice": "De qué trata y qué necesitas",
+      "textoVoz": "No necesitas entender cada palabra para entender un texto.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "1",
+          "etiquetaUnidad": "Módulo 1 · Comprensión",
+          "titulo": "Ideas generales y datos explícitos"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Vas a leer y escuchar textos sencillos y auténticos para encontrar de qué tratan y qué datos dicen con claridad."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Saludar y describir en inglés",
+            "Preguntas con **what**, **where** y **when**"
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Reconocer la idea general",
+            "Ubicar datos explícitos"
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un texto **adaptado** fue simplificado para estudiantes. Uno **auténtico** fue creado para la vida real: un afiche, un mensaje, una noticia breve. Ambos se leen con las mismas estrategias."
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Antes de leer",
+      "subtituloIndice": "Predecir con pistas visibles",
+      "textoVoz": "Mira el título y las imágenes antes de leer la primera línea.",
+      "bloques": [
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Ruta de lectura",
+            "pie": "Cuatro momentos para comprender un texto.",
+            "pasos": [
+              {
+                "etiqueta": "Predecir",
+                "expresion": "Title + pictures",
+                "detalle": "¿De qué podría tratar?"
+              },
+              {
+                "etiqueta": "Mirar rápido",
+                "expresion": "Skimming",
+                "detalle": "Tema general"
+              },
+              {
+                "etiqueta": "Buscar",
+                "expresion": "Scanning",
+                "detalle": "Un dato puntual"
+              },
+              {
+                "etiqueta": "Comprobar",
+                "expresion": "Check",
+                "detalle": "Volver a la línea"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Predecir es adivinar con fundamento. Un título como *Night animals of Chile* y la foto de un búho anuncian fauna nocturna, no recetas ni deportes."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1",
+          "enunciado": "Título: *A school without plastic*.",
+          "pasos": [
+            "Palabras clave: **school** y **plastic**.",
+            "Predicción: una escuela que intenta dejar de usar plástico."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Una predicción equivocada es un problema?",
+          "respuesta": "No. Sirve para leer con una pregunta en mente y se corrige al avanzar."
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Idea general",
+      "subtituloIndice": "Skimming: de qué trata todo",
+      "textoVoz": "La idea general cubre todo el texto, no una sola oración.",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "**Skimming** es pasar la vista rápido por el título, la primera oración de cada párrafo y las palabras repetidas. Buscas responder: *What is the text about?*"
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Lee",
+          "parrafos": [
+            "My cousin Rayen lives in Puerto Montt. Every Saturday she volunteers at an animal shelter. She cleans the cages, feeds the dogs and walks the older ones. She says the work is tiring, but she loves it because the animals need friends."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2",
+          "enunciado": "¿Cuál es la idea general?",
+          "pasos": [
+            "*Dogs eat food.* Es un detalle suelto.",
+            "*Rayen's weekend volunteer work.* Cubre todas las oraciones.",
+            "La segunda opción es la idea general."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Elegir como idea general la primera cosa que se entiende. Comprueba que la opción sirva para todas las partes del texto."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Datos explícitos",
+      "subtituloIndice": "Scanning: encontrar lo que se pide",
+      "textoVoz": "Un dato explícito está escrito tal cual en el texto.",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "**Scanning** es recorrer el texto buscando solo una cosa: un número, un nombre, un lugar o una fecha. La palabra de la pregunta te dice qué buscar."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Question word",
+            "Busca"
+          ],
+          "filas": [
+            [
+              "What?",
+              "Una cosa o acción"
+            ],
+            [
+              "Who?",
+              "Una persona"
+            ],
+            [
+              "Where?",
+              "Un lugar"
+            ],
+            [
+              "When?",
+              "Una fecha u hora"
+            ],
+            [
+              "How many?",
+              "Una cantidad que se cuenta"
+            ],
+            [
+              "Why?",
+              "Una razón, a menudo tras **because**"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3",
+          "enunciado": "Sobre Rayen: *When does she volunteer?*",
+          "pasos": [
+            "La pregunta **When** pide un momento.",
+            "En el texto aparece *Every Saturday*.",
+            "Respuesta: *Every Saturday.*"
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4",
+          "enunciado": "*Why does she love the work?*",
+          "pasos": [
+            "**Why** pide una razón.",
+            "Después de *because* está: *the animals need friends*."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Palabras nuevas",
+      "subtituloIndice": "Cognados y contexto",
+      "textoVoz": "Muchas palabras se parecen al español, pero no todas.",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Los **cognados** son palabras parecidas en ambos idiomas y con el mismo sentido: *planet*, *energy*, *natural*, *family*, *activity*."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Parece",
+            "Pero significa"
+          ],
+          "filas": [
+            [
+              "library",
+              "biblioteca"
+            ],
+            [
+              "actually",
+              "en realidad"
+            ],
+            [
+              "carpet",
+              "alfombra"
+            ],
+            [
+              "success",
+              "éxito"
+            ],
+            [
+              "parents",
+              "padres"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Si una palabra no se parece a nada, mira lo que la rodea. En *It was freezing, so we put on gloves and scarves*, la ropa abrigada muestra que *freezing* es muchísimo frío."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5",
+          "enunciado": "*The puppy was starving and ate everything in the bowl.*",
+          "pasos": [
+            "Pista: comió todo.",
+            "*Starving* significa con mucha hambre."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Hay que detenerse en cada palabra desconocida?",
+          "respuesta": "No. Primero termina la oración; vuelve solo si la palabra es necesaria para responder."
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Escuchar",
+      "subtituloIndice": "Comprender un audio sencillo",
+      "textoVoz": "Escucha dos veces: primero el tema, después los datos.",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Al escuchar no puedes volver atrás con los ojos, así que lee las preguntas antes. En la primera escucha capta el tema; en la segunda anota datos con palabras sueltas."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Transcripción de práctica",
+          "parrafos": [
+            "Hello, listeners. This is Radio Ocean. On Friday morning, volunteers will clean Blue Bay beach. Please bring gloves and a hat. The activity starts at half past nine."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6",
+          "enunciado": "*What should people bring?*",
+          "pasos": [
+            "Antes de escuchar: espero objetos.",
+            "Se oye *gloves and a hat*.",
+            "Esos son los dos datos."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Dejar de escuchar porque se perdió una palabra. Sigue atento: la información importante suele repetirse o completarse."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Temas del año",
+      "subtituloIndice": "Pistas que se repiten",
+      "textoVoz": "Reconocer las formas verbales ayuda a ubicar cuándo ocurre algo.",
+      "bloques": [
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Pista",
+            "Qué indica",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              "last, yesterday, ago",
+              "Pasado",
+              "We visited Arica last year."
+            ],
+            [
+              "was/were + -ing",
+              "Acción en desarrollo en el pasado",
+              "I was cooking."
+            ],
+            [
+              "should / must",
+              "Consejo u obligación",
+              "You must wear a helmet."
+            ],
+            [
+              "if ...",
+              "Causa y efecto",
+              "If it rains, the river grows."
+            ],
+            [
+              "first, next, finally",
+              "Orden",
+              "First, wash the bottle."
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Estas pistas aparecen en textos sobre experiencias, salud, deporte y medio ambiente, y conectan con Ciencias, Historia o Educación Física."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 7",
+          "enunciado": "*I was riding my bike when it started to rain.*",
+          "pasos": [
+            "*Was riding*: acción que estaba ocurriendo.",
+            "*Started*: hecho que la interrumpió."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Practica",
+      "subtituloIndice": "Lee y responde",
+      "textoVoz": "Lee una vez para el tema y otra para los datos.",
+      "bloques": [
+        {
+          "tipo": "recuadro",
+          "titulo": "The night market",
+          "parrafos": [
+            "Last January, Diego and his aunt visited a night market in Valdivia. There were many food stands and a small stage. First, they tried fresh cheese. Next, they listened to a folk band. Diego bought a wooden spoon for his mother because she likes cooking. They went home at eleven."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Parte A"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "What is the text about?",
+            "Where was the market?",
+            "When did they visit it?",
+            "What did they do first?"
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Parte B"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "What did Diego buy?",
+            "Why did he buy it?",
+            "True or false: *There was a stage.*",
+            "What does *stand* mean in this text?"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Respuestas",
+      "subtituloIndice": "Corrige y repasa",
+      "textoVoz": "Marca en el texto la línea que prueba cada respuesta.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Parte A"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Diego's visit to a night market.",
+            "In Valdivia.",
+            "Last January.",
+            "They tried fresh cheese."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Parte B"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "A wooden spoon.",
+            "Because his mother likes cooking.",
+            "True.",
+            "Un puesto donde se vende."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Lista de control",
+          "parrafos": [
+            "¿Predije con el título? ¿Distinguí tema de detalle? ¿Pude señalar la línea que prueba mi respuesta?"
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia para el OA 9 de Inglés 7.º Básico. Referencias de alcance: Currículum Mineduc y texto del estudiante Mineduc."
+        }
+      ]
+    }
+  ]
+}

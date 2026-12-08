@@ -1,0 +1,489 @@
+{
+  "id": "ing-7b-oa10",
+  "oaId": "ing-7b-oa10",
+  "curso": "7.º Básico",
+  "asignatura": "Inglés",
+  "capituloEtiqueta": "Chapter 2 · Texts Around Us",
+  "fuenteMineduc": "Currículum Mineduc, Inglés 7.º Básico, OA 10. Referencia de alcance: Mineduc, texto del estudiante Inglés 7.º Básico.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Textos de la vida diaria",
+      "subtituloIndice": "De qué trata y qué necesitas",
+      "textoVoz": "Cada texto se escribe para algo: descubrir para qué te ayuda a leerlo.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "2",
+          "etiquetaUnidad": "Módulo 1 · Comprensión",
+          "titulo": "Textos no literarios"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Descripciones, instrucciones, avisos, correos, diálogos, páginas web, biografías y gráficos: cada uno tiene su forma."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Buscar la idea general",
+            "Ubicar datos explícitos"
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Reconocer propósito y tipo de texto",
+            "Relacionar ideas y expresiones"
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un texto **no literario** entrega información, orienta o convence. Antes de leerlo completo, observa su diseño: columnas, pasos numerados, saludo o ejes de un gráfico."
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Propósito",
+      "subtituloIndice": "¿Para qué se escribió?",
+      "textoVoz": "El propósito es la intención de quien escribe.",
+      "bloques": [
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Tipo",
+            "Propósito",
+            "Pistas"
+          ],
+          "filas": [
+            [
+              "Instructions",
+              "Enseñar a hacer algo",
+              "Verbos al inicio"
+            ],
+            [
+              "Advertisement",
+              "Convencer",
+              "Buy, join, free, today"
+            ],
+            [
+              "Email",
+              "Comunicarse",
+              "Hi..., saludo y firma"
+            ],
+            [
+              "Biography",
+              "Contar una vida",
+              "Born, years, past tense"
+            ],
+            [
+              "Description",
+              "Mostrar cómo es algo",
+              "Adjetivos, is, has"
+            ],
+            [
+              "Chart",
+              "Comparar datos",
+              "Números y categorías"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1",
+          "enunciado": "*Join our reading club! Free snacks every Monday!*",
+          "pasos": [
+            "Usa *Join* y signos de exclamación.",
+            "Busca que te inscribas: es un aviso para convencer."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Confundir el tema con el propósito. El tema es el club de lectura; el propósito es que te unas."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Instrucciones",
+      "subtituloIndice": "Procedimientos y orden",
+      "textoVoz": "En una instrucción importa qué se hace y en qué momento.",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Las instrucciones usan el verbo directo, sin sujeto: *cut*, *mix*, *wait*. Los conectores ordenan los pasos."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "How to plant a bean",
+            "pie": "Secuencia de un procedimiento sencillo.",
+            "pasos": [
+              {
+                "etiqueta": "First",
+                "expresion": "Fill a jar",
+                "detalle": "Algodón húmedo"
+              },
+              {
+                "etiqueta": "Next",
+                "expresion": "Add a bean",
+                "detalle": "Junto al vidrio"
+              },
+              {
+                "etiqueta": "Then",
+                "expresion": "Water it",
+                "detalle": "Poca agua"
+              },
+              {
+                "etiqueta": "Finally",
+                "expresion": "Watch it",
+                "detalle": "Anota cambios"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2",
+          "enunciado": "*Don't leave the jar in a dark box.*",
+          "pasos": [
+            "*Don't* + verbo prohíbe una acción.",
+            "El frasco no debe quedar en la oscuridad."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Qué pasa si cambias el orden de los pasos?",
+          "respuesta": "El resultado puede fallar: por eso se marcan con first, next, then y finally."
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Correos y diálogos",
+      "subtituloIndice": "Quién habla a quién",
+      "textoVoz": "Ubica quién escribe, a quién y para qué.",
+      "bloques": [
+        {
+          "tipo": "recuadro",
+          "titulo": "Email",
+          "parrafos": [
+            "From: Antonia / To: Mr. Soto / Subject: Science fair. Dear Mr. Soto, I can't come on Thursday because I have a dentist appointment. Can I present on Friday? Thank you. Antonia"
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3",
+          "enunciado": "¿Qué quiere Antonia?",
+          "pasos": [
+            "El asunto habla de la feria de ciencias.",
+            "La pregunta *Can I present on Friday?* muestra el pedido.",
+            "Quiere cambiar el día de su presentación."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Dialogue",
+          "parrafos": [
+            "A: What's wrong? B: I have a sore throat. A: You should drink warm tea. B: Good idea, thanks."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Expresión",
+            "Sirve para"
+          ],
+          "filas": [
+            [
+              "What's wrong?",
+              "Preguntar qué ocurre"
+            ],
+            [
+              "Good idea",
+              "Aceptar una sugerencia"
+            ],
+            [
+              "See you soon",
+              "Despedirse"
+            ],
+            [
+              "I'm afraid I can't",
+              "Rechazar con cortesía"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Descripciones y biografías",
+      "subtituloIndice": "Personas, lugares y vidas",
+      "textoVoz": "Adjetivos describen; fechas y verbos en pasado narran una vida.",
+      "bloques": [
+        {
+          "tipo": "recuadro",
+          "titulo": "Mini biography",
+          "parrafos": [
+            "Nadia Ríos was born in Calama in 1990. As a child, she looked at the stars every night. She studied physics and moved to La Serena. Today she works at an observatory and gives talks to students. (Personaje inventado.)"
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4",
+          "enunciado": "*Where did she move?*",
+          "pasos": [
+            "**Move** habla de cambiar de lugar de residencia.",
+            "El texto dice *moved to La Serena*."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5",
+          "enunciado": "Relaciona dos ideas del texto.",
+          "pasos": [
+            "De niña miraba las estrellas.",
+            "Hoy trabaja en un observatorio.",
+            "La segunda idea se entiende a partir del interés de la primera."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En una descripción busca **is** y **are** para cualidades, y **has** y **have** para rasgos o partes: *The library is quiet. It has big windows.*"
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Gráficos y web",
+      "subtituloIndice": "Leer datos y pantallas",
+      "textoVoz": "Un gráfico se lee desde su título y sus categorías.",
+      "bloques": [
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Favorite after-school activity",
+            "Students"
+          ],
+          "filas": [
+            [
+              "Football",
+              "12"
+            ],
+            [
+              "Music",
+              "9"
+            ],
+            [
+              "Video games",
+              "6"
+            ],
+            [
+              "Cooking",
+              "3"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6",
+          "enunciado": "*How many more students prefer music than cooking?*",
+          "pasos": [
+            "Música: 9. Cocina: 3.",
+            "9 menos 3 es 6.",
+            "Respuesta: *six more students*."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "En una web",
+            "Significa"
+          ],
+          "filas": [
+            [
+              "Home",
+              "Inicio"
+            ],
+            [
+              "Search",
+              "Buscar"
+            ],
+            [
+              "Sign up",
+              "Registrarse"
+            ],
+            [
+              "Download",
+              "Descargar"
+            ],
+            [
+              "Share",
+              "Compartir"
+            ]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Responder con el número más grande sin leer la pregunta. Revisa si pide total, diferencia o la categoría."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Relaciones",
+      "subtituloIndice": "Causa, contraste y adición",
+      "textoVoz": "Los conectores muestran cómo se unen las ideas.",
+      "bloques": [
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Conector",
+            "Relación",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              "because",
+              "Causa",
+              "I walk because it is healthy."
+            ],
+            [
+              "so",
+              "Consecuencia",
+              "It was late, so we left."
+            ],
+            [
+              "but",
+              "Contraste",
+              "It is small but heavy."
+            ],
+            [
+              "also / too",
+              "Adición",
+              "She sings and dances too."
+            ],
+            [
+              "if",
+              "Condición",
+              "If you recycle, you reduce waste."
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 7",
+          "enunciado": "*The pool is closed, so the class will run in the park.*",
+          "pasos": [
+            "*So* introduce una consecuencia.",
+            "La piscina cerrada hace que cambie el lugar."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Qué diferencia hay entre because y so?",
+          "respuesta": "Because presenta la causa; so presenta el resultado."
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Practica",
+      "subtituloIndice": "Aviso e instrucciones",
+      "textoVoz": "Decide primero qué tipo de texto es cada uno.",
+      "bloques": [
+        {
+          "tipo": "recuadro",
+          "titulo": "Text 1",
+          "parrafos": [
+            "SAVE THE PARK DAY. Saturday, 10 a.m., Central Park. Come with your family and plant a native tree. Free gloves for everyone!"
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Text 2",
+          "parrafos": [
+            "Recycled pencil holder. First, wash an empty can. Next, cover it with old paper. Then paint your name. Don't use cans with sharp edges."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Parte A"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "What is the purpose of Text 1?",
+            "When is the event?",
+            "What is free?",
+            "What can you plant?"
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Parte B"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "What type of text is Text 2?",
+            "What do you do after washing the can?",
+            "What must you avoid?",
+            "Which text invites people: 1 or 2?"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Respuestas",
+      "subtituloIndice": "Corrige y repasa",
+      "textoVoz": "Compara tus respuestas y vuelve a la línea exacta.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Parte A"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "To invite people to take part.",
+            "On Saturday at 10 a.m.",
+            "The gloves.",
+            "A native tree."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Parte B"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Instructions.",
+            "Cover it with old paper.",
+            "Cans with sharp edges.",
+            "Text 1."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Lista de control",
+          "parrafos": [
+            "¿Reconocí el tipo de texto? ¿Dije su propósito? ¿Usé conectores para relacionar ideas?"
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia para el OA 10 de Inglés 7.º Básico. Referencias de alcance: Currículum Mineduc y texto del estudiante Mineduc."
+        }
+      ]
+    }
+  ]
+}
