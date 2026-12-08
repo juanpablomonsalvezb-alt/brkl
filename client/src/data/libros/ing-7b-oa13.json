@@ -4,7 +4,7 @@
   "curso": "7.º Básico",
   "asignatura": "Inglés",
   "capituloEtiqueta": "Chapter 3 · Writing to Share",
-  "fuenteMineduc": "Currículum Mineduc, Inglés 7.º Básico, OA 13. Referencia de alcance: Mineduc, texto del estudiante Inglés 7.º Básico.",
+  "fuenteMineduc": "Currículum Mineduc, Inglés 7.º Básico, OA 13. Referencia de alcance: Mineduc, texto del estudiante Inglés 7.º Básico, y guía docente.",
   "paginas": [
     {
       "numero": 1,
@@ -347,6 +347,61 @@
     },
     {
       "numero": 8,
+      "tituloCorto": "Problemas y lecturas",
+      "subtituloIndice": "Escribir sobre el mundo y lo leído",
+      "textoVoz": "Usa tus palabras, no las del texto original.",
+      "bloques": [
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Tema",
+            "Esquema",
+            "Frases de apoyo"
+          ],
+          "filas": [
+            [
+              "Un problema global",
+              "Problema, causa, solución",
+              "The problem is... / We should..."
+            ],
+            [
+              "Un texto leído",
+              "Título, tema, dato, opinión",
+              "The text is about... / I like it because..."
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 7",
+          "enunciado": "Escribe sobre la basura en las playas.",
+          "pasos": [
+            "Problema: *There is a lot of plastic on some beaches.*",
+            "Causa: *Some people leave bottles there.*",
+            "Solución: *We should take our rubbish home.*"
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 8",
+          "enunciado": "Comenta el texto sobre pingüinos.",
+          "pasos": [
+            "*The text is about Humboldt penguins.*",
+            "*It says they eat small fish.*",
+            "*I like it because I learned where they live.*"
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Copiar frases enteras del texto leído. Anota palabras clave, ciérralo y escribe tus propias oraciones."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
       "tituloCorto": "Practica",
       "subtituloIndice": "Planea y escribe",
       "textoVoz": "Usa los modelos, pero con tus propias ideas.",
@@ -376,11 +431,22 @@
             "Compare a custom with **but**.",
             "Describe the picture you would add to your text."
           ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Parte C"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Write one problem about water and one solution with **should**.",
+            "Write a sentence that starts with *The text is about...*"
+          ]
         }
       ]
     },
     {
-      "numero": 9,
+      "numero": 10,
       "tituloCorto": "Respuestas",
       "subtituloIndice": "Corrige y repasa",
       "textoVoz": "En las respuestas abiertas, revisa claridad y coherencia.",
@@ -412,6 +478,17 @@
           ]
         },
         {
+          "tipo": "subtitulo",
+          "texto": "Parte C"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Ejemplo: Many people waste water. We should take short showers.",
+            "Ejemplo: The text is about a rainy walk near Pucón."
+          ]
+        },
+        {
           "tipo": "recuadro",
           "titulo": "Lista de control",
           "parrafos": [
@@ -420,7 +497,7 @@
         },
         {
           "tipo": "fuente",
-          "texto": "Elaboración propia para el OA 13 de Inglés 7.º Básico. Referencias de alcance: Currículum Mineduc y texto del estudiante Mineduc."
+          "texto": "Elaboración propia para el OA 13 de Inglés 7.º Básico. Referencias de alcance: Currículum Mineduc texto del estudiante Mineduc y guía docente."
         }
       ]
     }
