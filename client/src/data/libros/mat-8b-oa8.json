@@ -1,0 +1,345 @@
+{
+  "id": "mat-8b-oa8",
+  "oaId": "mat-8b-oa8",
+  "curso": "8.º Básico",
+  "asignatura": "Matemática",
+  "capituloEtiqueta": "Capítulo 5 · Ecuaciones lineales",
+  "fuenteMineduc": "Referencia: Matemática 8.º básico, texto del estudiante (Mineduc), guía docente (tomos 1 y 2), texto Santillana y temario oficial de exámenes libres. Redacción, ejemplos resueltos y diagramas propios.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Modelar y resolver ecuaciones lineales",
+      "subtituloIndice": "El equilibrio de la balanza llevado al álgebra",
+      "textoVoz": "En este capítulo aprenderás a plantear y resolver ecuaciones lineales con coeficientes enteros y racionales.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "5",
+          "etiquetaUnidad": "Módulo 2 · Álgebra y funciones · OA 8",
+          "titulo": "Ecuaciones lineales con coeficientes racionales"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Una ecuación lineal es una igualdad con una incógnita de exponente 1 que permite modelar compras, tarifas, edades y mezclas con precisión."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Resolver ecuaciones simples con naturales",
+            "Operar con números enteros y racionales"
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Despejar la incógnita en ecuaciones con paréntesis y fracciones",
+            "Resolver ecuaciones con la incógnita en ambos lados (ax + b = cx + d)",
+            "Modelar problemas cotidianos y verificar cada solución"
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Principio de equivalencia",
+          "parrafos": [
+            "Una ecuación se comporta como una balanza equilibrada: si sumas, restas, multiplicas o divides **ambos lados** por el mismo número (no nulo al multiplicar o dividir), la igualdad se conserva intacta."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Ecuaciones de uno y dos pasos en Q",
+      "subtituloIndice": "Formas ax = b, x/a = b, ax + b = c y x/a + b = c",
+      "textoVoz": "Para despejar x aplicamos operaciones inversas en sentido contrario a la prioridad habitual: primero sumas y restas, luego multiplicaciones y divisiones.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Operaciones inversas paso a paso"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Ruta de despeje",
+            "pie": "Aísla el término con x y luego despeja el coeficiente.",
+            "pasos": [
+              {
+                "etiqueta": "1. Aíslar x",
+                "expresion": "+ / -",
+                "detalle": "Neutraliza constantes sumadas o restadas"
+              },
+              {
+                "etiqueta": "2. Despejar",
+                "expresion": "× / ÷",
+                "detalle": "Divide por el coeficiente o multiplica por el denominador"
+              },
+              {
+                "etiqueta": "3. Verificar",
+                "expresion": "Reemplazar",
+                "detalle": "Comprueba que ambos lados den el mismo valor"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Forma ax + b = c con negativos",
+          "enunciado": "Resuelve 3x - 7 = -22.",
+          "pasos": [
+            "Sumamos 7 a ambos lados: 3x = -22 + 7, entonces 3x = -15.",
+            "Dividimos ambos lados por 3: x = -15 ÷ 3 = -5.",
+            "Verificación: 3(-5) - 7 = -15 - 7 = -22. ¡Correcto!"
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Forma x/a + b = c",
+          "enunciado": "Resuelve [[x/4]] + 5 = 2.",
+          "pasos": [
+            "Restamos 5 a ambos lados: [[x/4]] = 2 - 5 = -3.",
+            "Multiplicamos ambos lados por 4: x = -3 × 4 = -12.",
+            "Verificación: [[-12/4]] + 5 = -3 + 5 = 2."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Ecuaciones con paréntesis: a(x + b) = c",
+      "subtituloIndice": "Aplicar propiedad distributiva cuidando los signos",
+      "textoVoz": "Cuando un factor multiplica a un paréntesis, multiplica a cada término del interior respetando la regla de signos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Dos caminos válidos para a(x + b) = c"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Puedes aplicar primero la **propiedad distributiva** (ax + ab = c) o, si c es múltiplo exacto de a, dividir ambos lados por a desde el principio."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Distributiva con factor negativo",
+          "enunciado": "Resuelve -2(x - 6) = 10.",
+          "pasos": [
+            "Distribuimos -2 sobre x y sobre -6: -2x + 12 = 10 (cuidado: -2 × (-6) = +12).",
+            "Restamos 12 a ambos lados: -2x = 10 - 12 = -2.",
+            "Dividimos por -2: x = (-2) ÷ (-2) = 1.",
+            "Verificación: -2(1 - 6) = -2(-5) = 10."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error clásico con paréntesis",
+          "parrafos": [
+            "En 4(x + 3), un error frecuente es multiplicar solo el primer término y escribir 4x + 3. El 4 multiplica a **ambos**: 4x + 12."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Incógnita en ambos lados: ax + b = cx + d",
+      "subtituloIndice": "Agrupar términos con x a un lado y constantes al otro",
+      "textoVoz": "Cuando x aparece a izquierda y derecha, reúne todas las x en un miembro y todos los números en el otro.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Protocolo para ax + b = cx + d"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Agrupar términos semejantes",
+          "enunciado": "Resuelve 5x - 9 = 2x + 12.",
+          "pasos": [
+            "Restamos 2x a ambos lados para reunir las x a la izquierda: 3x - 9 = 12.",
+            "Sumamos 9 a ambos lados: 3x = 21.",
+            "Dividimos por 3: x = 7.",
+            "Verificación: izquierda 5(7) - 9 = 26; derecha 2(7) + 12 = 26."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Cambia la solución si agrupas las x al lado derecho en lugar del izquierdo?",
+          "respuesta": "No. El valor de x es el mismo; elegir el lado donde el coeficiente de x quede positivo suele evitar errores de signo."
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Ecuaciones con fracciones y decimales",
+      "subtituloIndice": "Multiplicar toda la ecuación por el mínimo común múltiplo",
+      "textoVoz": "Multiplicar cada término por el m.c.m. de los denominadores transforma una ecuación fraccionaria en una con coeficientes enteros.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Eliminar denominadores en un solo paso"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Ecuación con fracciones",
+          "enunciado": "Resuelve [[x/2]] + [[1/3]] = [[5/6]].",
+          "pasos": [
+            "El m.c.m. de 2, 3 y 6 es 6. Multiplicamos **todos** los términos por 6.",
+            "Queda 6([[x/2]]) + 6([[1/3]]) = 6([[5/6]]) -> 3x + 2 = 5.",
+            "Restamos 2: 3x = 3 -> x = 1.",
+            "Verificación: [[1/2]] + [[1/3]] = [[3/6]] + [[2/6]] = [[5/6]]."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Ecuación con decimales",
+          "enunciado": "Resuelve 0,5x + 1,2 = 3,7.",
+          "pasos": [
+            "Multiplicamos toda la ecuación por 10 para eliminar comas: 5x + 12 = 37.",
+            "Restamos 12: 5x = 25 -> x = 5."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Traducir enunciados cotidianos a ecuaciones",
+      "subtituloIndice": "Del lenguaje verbal al lenguaje algebraico",
+      "textoVoz": "Antes de escribir la ecuación, define explícitamente qué cantidad desconocida representa la letra x.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Diccionario algebraico esencial"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Expresión en palabras",
+            "Traducción algebraica"
+          ],
+          "filas": [
+            [
+              "Dos veces una cantidad más 5 unidades",
+              "2x + 5"
+            ],
+            [
+              "La tercera parte de un monto menos 400",
+              "x/3 - 400"
+            ],
+            [
+              "El triple de la suma de un número y 4",
+              "3(x + 4)"
+            ],
+            [
+              "Dos números consecutivos",
+              "x y x + 1"
+            ],
+            [
+              "El perímetro de un rectángulo de ancho x y largo x + 6",
+              "2x + 2(x + 6)"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 7 · Comparar dos planes de telefonía",
+          "enunciado": "El Plan A cobra $6 000 fijos más $150 por minuto adicional; el Plan B cobra $9 000 fijos más $100 por minuto adicional. ¿Con cuántos minutos adicionales ambos planes cuestan lo mismo?",
+          "pasos": [
+            "Sea x la cantidad de minutos adicionales. Igualamos ambos costos: 6 000 + 150x = 9 000 + 100x.",
+            "Restamos 100x y restamos 6 000: 50x = 3 000.",
+            "Dividimos por 50: x = 60 minutos. Ambos cuestan $15 000."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Modelamiento en geometría y ciencias",
+      "subtituloIndice": "Ecuaciones lineales aplicadas a perímetros y mezclas",
+      "textoVoz": "Las ecuaciones permiten despejar lados desconocidos cuando conoces el perímetro o la relación entre dimensiones.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Problema geométrico resuelto"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 8 · Dimensiones de una huerta rectangular",
+          "enunciado": "El largo de una huerta rectangular mide 4 metros más que el doble de su ancho. Si el perímetro total es 50 metros, ¿cuánto miden su ancho y su largo?",
+          "pasos": [
+            "Definimos x = ancho; entonces largo = 2x + 4.",
+            "El perímetro es 2(ancho + largo) = 50 -> 2(x + 2x + 4) = 50 -> 2(3x + 4) = 50.",
+            "Dividimos por 2: 3x + 4 = 25 -> 3x = 21 -> x = 7 m.",
+            "Ancho = 7 m; largo = 2(7) + 4 = 18 m. Comprobación: 2(7 + 18) = 50 m."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Errores frecuentes en ecuaciones lineales",
+      "subtituloIndice": "Cuatro descuidos que arruinan un despeje bien planteado",
+      "textoVoz": "Revisa estos errores típicos y acostúmbrate a verificar siempre tu respuesta en la ecuación original.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Laboratorio de errores"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Error común",
+            "Causa",
+            "Corrección"
+          ],
+          "filas": [
+            [
+              "Pasar +4 al otro lado manteniendo +4",
+              "Olvidó aplicar la operación inversa",
+              "Restar 4 a ambos lados"
+            ],
+            [
+              "En -3x = 12, escribir x = 12 + 3 = 15",
+              "Confundió multiplicar por -3 con restar 3",
+              "Dividir por -3: x = 12 ÷ (-3) = -4"
+            ],
+            [
+              "Multiplicar por m.c.m. solo las fracciones y no los enteros",
+              "Desequilibró la igualdad",
+              "Multiplicar absolutamente todos los términos por el m.c.m."
+            ],
+            [
+              "En 2(x - 5) = 8, escribir 2x - 5 = 8",
+              "No distribuyó el 2 al segundo término",
+              "2x - 10 = 8 -> x = 9"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Síntesis maestra del OA 8",
+      "subtituloIndice": "Claves definitivas de ecuaciones lineales",
+      "textoVoz": "Repasa el protocolo completo de modelamiento y despeje antes de practicar en el Aula.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cinco claves para el examen"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Define primero qué representa x antes de escribir la ecuación.",
+            "Aplica siempre la misma operación a ambos lados para mantener el equilibrio.",
+            "En a(x + b) = c, distribuye a a ambos términos cuidando los signos.",
+            "Con fracciones o decimales, multiplica todos los términos por el m.c.m. o por una potencia de 10.",
+            "Verifica siempre sustituyendo tu resultado en la ecuación original."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Siguiente paso",
+          "parrafos": [
+            "Resuelve los desafíos interactivos de ecuaciones en Practicar y Comprobar del Aula."
+          ]
+        }
+      ]
+    }
+  ]
+}

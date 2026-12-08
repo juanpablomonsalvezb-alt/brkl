@@ -1,0 +1,353 @@
+{
+  "id": "mat-8b-oa10",
+  "oaId": "mat-8b-oa10",
+  "curso": "8.º Básico",
+  "asignatura": "Matemática",
+  "capituloEtiqueta": "Capítulo 6 · Función afín",
+  "fuenteMineduc": "Referencia: Matemática 8.º básico, texto del estudiante (Mineduc), guía docente (tomos 1 y 2), texto Santillana y temario oficial de exámenes libres. Redacción, ejemplos resueltos y diagramas propios.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Función lineal y función afín",
+      "subtituloIndice": "Cuando un cambio constante parte desde un valor inicial",
+      "textoVoz": "En este capítulo aprenderás a analizar, graficar y modelar funciones afines con pendiente, intercepto y aplicaciones reales.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "6",
+          "etiquetaUnidad": "Módulo 2 · Álgebra y funciones · OA 10",
+          "titulo": "Función afín y cambio constante"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Una cuenta de agua con cargo fijo, el arriendo de una bicicleta con tarifa base o el interés simple responden a un modelo afín de ecuación f(x) = ax + b."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Reconocer proporcionalidad directa y = mx",
+            "Ubicar pares ordenados (x, y) en el plano cartesiano"
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Distinguir función lineal de función afín y trasladar rectas",
+            "Calcular la pendiente m = Δy / Δx desde tablas o dos puntos",
+            "Modelar tarifas, cambio constante e interés simple"
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Definición clave",
+          "parrafos": [
+            "Llamamos **función afín** a toda expresión f(x) = ax + b donde tanto la pendiente a como el coeficiente de posición b son distintos de cero. Su representación es una línea recta cuya intersección vertical ocurre en (0, b), fuera del origen."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Función lineal frente a función afín",
+      "subtituloIndice": "La traslación vertical que explica el parámetro c",
+      "textoVoz": "Sumar una constante c a una función lineal traslada su recta hacia arriba si c es positivo o hacia abajo si c es negativo.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Comparación estructural"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Característica",
+            "Función lineal f(x) = mx",
+            "Función afín f(x) = mx + c (c ≠ 0)"
+          ],
+          "filas": [
+            [
+              "Corte con el eje Y",
+              "Siempre en el origen (0, 0)",
+              "En el punto (0, c)"
+            ],
+            [
+              "Proporcionalidad directa",
+              "Sí (y / x = m es constante)",
+              "No (el cargo fijo c rompe la razón constante)"
+            ],
+            [
+              "Pendiente (inclinación)",
+              "m",
+              "m (rectas con igual m son paralelas)"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Trasladar una recta lineal",
+          "enunciado": "Compara g(x) = 2x con f(x) = 2x + 3.",
+          "pasos": [
+            "Para x = 0: g(0) = 0, mientras f(0) = 3.",
+            "Para x = 2: g(2) = 4, mientras f(2) = 7.",
+            "Cada punto de f queda exactamente 3 unidades más arriba que el de g: f es la traslación vertical de g en +3."
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "plano_cartesiano",
+            "rotulo": "Figura 6.1 · Puntos de f(x) = 2x + 1",
+            "pie": "La recta corta al eje Y en (0, 1) y sube 2 unidades por cada 1 unidad hacia la derecha.",
+            "xMin": -2,
+            "xMax": 4,
+            "yMin": -2,
+            "yMax": 8,
+            "puntos": [
+              {
+                "x": 0,
+                "y": 1,
+                "etiqueta": "(0,1)"
+              },
+              {
+                "x": 1,
+                "y": 3,
+                "etiqueta": "(1,3)"
+              },
+              {
+                "x": 2,
+                "y": 5,
+                "etiqueta": "(2,5)"
+              },
+              {
+                "x": 3,
+                "y": 7,
+                "etiqueta": "(3,7)"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "La pendiente como razón de cambio constante",
+      "subtituloIndice": "Calcular m = Δy / Δx desde una tabla o dos puntos",
+      "textoVoz": "La pendiente mide cuánto sube o baja la variable y cada vez que x aumenta en una unidad.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Fórmula de la pendiente"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Si una recta pasa por (x₁, y₁) y (x₂, y₂) con x₁ ≠ x₂, su **pendiente** es m = (y₂ - y₁) ÷ (x₂ - x₁). Cuando m > 0 la función es **creciente**; cuando m < 0 es **decreciente**."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Determinar pendiente e intercepto",
+          "enunciado": "Halla la ecuación de la recta que pasa por A(1, 5) y B(4, 11).",
+          "pasos": [
+            "Calculamos la pendiente: m = (11 - 5) ÷ (4 - 1) = 6 ÷ 3 = 2.",
+            "Sustituimos m = 2 y el punto (1, 5) en y = mx + c: 5 = 2(1) + c -> c = 3.",
+            "La función afín es f(x) = 2x + 3. Verificación con B(4, 11): 2(4) + 3 = 11."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Si en una tabla x avanza de 1 en 1 y f(x) baja de 4 en 4, ¿qué valor tiene la pendiente m?",
+          "respuesta": "m = -4. La función es decreciente porque f(x + 1) - f(x) = -4."
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Verificar si un punto pertenece al gráfico",
+      "subtituloIndice": "Evaluar coordenadas en la fórmula f(x) = mx + c",
+      "textoVoz": "Un par ordenado pertenece a la recta si al reemplazar x en la expresión se obtiene exactamente la coordenada y.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Prueba de pertenencia"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Comprobar dos puntos",
+          "enunciado": "Dada f(x) = -3x + 10, verifica si P(2, 4) y Q(5, -3) pertenecen a su gráfico.",
+          "pasos": [
+            "Para P(2, 4): evaluamos f(2) = -3(2) + 10 = -6 + 10 = 4. Coincide con y = 4 -> **P sí pertenece**.",
+            "Para Q(5, -3): evaluamos f(5) = -3(5) + 10 = -15 + 10 = -5 ≠ -3 -> **Q no pertenece**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error común al leer pares ordenados",
+          "parrafos": [
+            "En (3, 7), el primer número siempre es x (horizontal) y el segundo es y (vertical). Invertirlos arruina tanto el gráfico como el cálculo de la pendiente."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Cambio constante y forma recursiva",
+      "subtituloIndice": "Conectar f(x + 1) - f(x) = m con tablas de datos",
+      "textoVoz": "En toda función afín la diferencia entre dos valores consecutivos de la salida es siempre igual a la pendiente.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Detectar cambio constante en una tabla"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Minutos (x)",
+            "Litros en el estanque f(x)",
+            "Diferencia f(x+1) - f(x)"
+          ],
+          "filas": [
+            [
+              "0",
+              "200",
+              "Valor inicial c = 200"
+            ],
+            [
+              "1",
+              "185",
+              "185 - 200 = -15"
+            ],
+            [
+              "2",
+              "170",
+              "170 - 185 = -15"
+            ],
+            [
+              "3",
+              "155",
+              "155 - 170 = -15"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Modelar un estanque que se vacía",
+          "enunciado": "A partir de la tabla anterior, escribe f(x) y calcula cuándo quedarán 80 litros.",
+          "pasos": [
+            "Valor inicial c = 200 y cambio constante m = -15 -> f(x) = -15x + 200.",
+            "Planteamos -15x + 200 = 80 -> -15x = -120 -> x = 8 minutos."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Relación con el interés simple",
+      "subtituloIndice": "Cómo crece un ahorro cuando el interés es fijo por período",
+      "textoVoz": "El capital final bajo interés simple sigue exactamente el patrón de una función afín respecto al tiempo.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Fórmula del interés simple como recta"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Si depositas un capital inicial C₀ con un interés simple de tasa r por año, cada año ganas la misma cantidad I = C₀ · r. Al cabo de t años, el monto total es M(t) = (C₀ · r) · t + C₀, que es una función afín de t con pendiente C₀ · r e intercepto C₀."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Ahorro con interés simple",
+          "enunciado": "Un estudiante ahorra $100 000 en una libreta que paga 4 % anual de interés simple. ¿Cuánto tendrá en 5 años?",
+          "pasos": [
+            "Interés anual constante: 4 % de 100 000 = 0,04 × 100 000 = $4 000 por año.",
+            "Función afín: M(t) = 4 000t + 100 000.",
+            "Para t = 5: M(5) = 4 000(5) + 100 000 = $120 000."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Problemas de tarifas y punto de encuentro",
+      "subtituloIndice": "Comparar dos funciones afines en contexto cotidiano",
+      "textoVoz": "Dos funciones afines con distinta pendiente se cruzan en un único punto donde ambas entregan el mismo resultado.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Tarifa con cargo fijo y costo variable"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Servicio de encomiendas",
+          "enunciado": "Una empresa de despachos cobra $2 500 de tarifa base más $800 por cada kilómetro recorrido. ¿Cuál es la función de costo y cuánto se paga por 12 km?",
+          "pasos": [
+            "Cargo fijo c = 2 500, tasa por kilómetro m = 800 -> C(x) = 800x + 2 500.",
+            "Para x = 12: C(12) = 800(12) + 2 500 = 9 600 + 2 500 = $12 100."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Errores frecuentes en función afín",
+      "subtituloIndice": "Tres confusiones típicas al graficar y modelar",
+      "textoVoz": "Revisa estas alertas para evitar fallas de signos y de lectura de parámetros.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Laboratorio de errores"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Error común",
+            "Por qué falla",
+            "Corrección"
+          ],
+          "filas": [
+            [
+              "Confundir m con c en f(x) = 5 - 2x",
+              "Asumió que el primer número siempre es la pendiente",
+              "m siempre acompaña a x (m = -2) y c es el término libre (c = 5)"
+            ],
+            [
+              "Calcular pendiente como (x₂ - x₁)/(y₂ - y₁)",
+              "Invirtió el cociente",
+              "La pendiente siempre es cambio vertical sobre cambio horizontal: (y₂ - y₁)/(x₂ - x₁)"
+            ],
+            [
+              "Decir que f(x) = 3x + 2 es proporcionalidad directa",
+              "No pasa por (0, 0)",
+              "Es función afín, no lineal; f(0) = 2 ≠ 0"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Síntesis maestra del OA 10",
+      "subtituloIndice": "Claves definitivas de función afín",
+      "textoVoz": "Consolida los conceptos de pendiente, intercepto y traslación antes de pasar al Aula.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cinco claves para el examen"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "f(x) = mx + c traslada verticalmente la función lineal y = mx en c unidades.",
+            "m es la pendiente (Δy / Δx): si m > 0 sube, si m < 0 baja.",
+            "(0, c) es el punto donde la recta corta al eje Y (valor inicial o cargo fijo).",
+            "Un punto (x₀, y₀) pertenece al gráfico si y solo si f(x₀) = y₀.",
+            "El interés simple M(t) = (C₀·r)t + C₀ es una aplicación directa de la función afín."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Siguiente paso",
+          "parrafos": [
+            "Refuerza tablas, pendientes y gráficos en Practicar y Comprobar del Aula."
+          ]
+        }
+      ]
+    }
+  ]
+}

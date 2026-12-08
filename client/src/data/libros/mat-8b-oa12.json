@@ -1,0 +1,358 @@
+{
+  "id": "mat-8b-oa12",
+  "oaId": "mat-8b-oa12",
+  "curso": "8.º Básico",
+  "asignatura": "Matemática",
+  "capituloEtiqueta": "Capítulo 7 · Teorema de Pitágoras",
+  "fuenteMineduc": "Referencia: Matemática 8.º básico, texto del estudiante (Mineduc), guía docente (tomos 1 y 2), texto Santillana y temario oficial de exámenes libres. Redacción, ejemplos resueltos y diagramas propios.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "El teorema de Pitágoras",
+      "subtituloIndice": "La relación exacta entre los tres lados de un triángulo rectángulo",
+      "textoVoz": "En este capítulo analizarás el fundamento geométrico del teorema de Pitágoras y lo aplicarás para hallar distancias en el plano y el espacio.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "7",
+          "etiquetaUnidad": "Módulo 2 · Geometría · OA 12",
+          "titulo": "Teorema de Pitágoras y aplicaciones"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "En todo triángulo rectángulo, el cuadrado construido sobre la hipotenusa tiene exactamente la misma área que la suma de los cuadrados construidos sobre los dos catetos."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Calcular cuadrados y raíces cuadradas de números naturales",
+            "Reconocer ángulos rectos (90°) en triángulos"
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Identificar catetos e hipotenusa sin importar la orientación del triángulo",
+            "Despejar c, a o b desde a² + b² = c²",
+            "Resolver problemas geométricos en 2D y en cuerpos 3D"
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Fórmula fundamental",
+          "parrafos": [
+            "Si un triángulo tiene un ángulo recto (90°), sus dos lados que forman ese ángulo se llaman **catetos** (a y b) y el lado opuesto al ángulo recto (siempre el más largo) se llama **hipotenusa** (c). Se cumple siempre: **a² + b² = c²**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Comprensión visual mediante áreas",
+      "subtituloIndice": "Por qué se suman cuadrados y no longitudes",
+      "textoVoz": "Si dibujas un cuadrado sobre cada lado de un triángulo rectángulo de lados 3, 4 y 5, las áreas suman 9 + 16 = 25.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Demostración concreta con el triángulo 3-4-5"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Toma un triángulo rectángulo de catetos a = 3 cm y b = 4 cm. Sobre el primer cateto cabe un cuadrado de área 3² = 9 cm²; sobre el segundo cabe uno de área 4² = 16 cm². Al reunir ambas superficies obtenemos 9 + 16 = 25 cm², que forma exactamente un cuadrado de lado √25 = 5 cm sobre la hipotenusa."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Terna pitagórica (a, b, c)",
+            "a² + b²",
+            "c²",
+            "Verificación"
+          ],
+          "filas": [
+            [
+              "(3, 4, 5)",
+              "9 + 16 = 25",
+              "25",
+              "Cumple"
+            ],
+            [
+              "(6, 8, 10)",
+              "36 + 64 = 100",
+              "100",
+              "Múltiplo ×2 de (3, 4, 5)"
+            ],
+            [
+              "(5, 12, 13)",
+              "25 + 144 = 169",
+              "169",
+              "Cumple"
+            ],
+            [
+              "(8, 15, 17)",
+              "64 + 225 = 289",
+              "289",
+              "Cumple"
+            ]
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Un triángulo de lados 4 cm, 5 cm y 6 cm es rectángulo?",
+          "respuesta": "No. Comprobamos el recíproco del teorema: 4² + 5² = 16 + 25 = 41, mientras 6² = 36. Como 41 ≠ 36, no tiene ángulo recto."
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Calcular la hipotenusa (lado mayor)",
+      "subtituloIndice": "Cuando conoces ambos catetos",
+      "textoVoz": "Si desconoces la hipotenusa, elevas ambos catetos al cuadrado, sumas esos resultados y extraes la raíz cuadrada.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Despeje para c"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Hallar la hipotenusa c",
+            "pie": "Aplica esta ruta cuando los dos lados conocidos forman el ángulo de 90°.",
+            "pasos": [
+              {
+                "etiqueta": "1. Elevar",
+                "expresion": "a² y b²",
+                "detalle": "Calcula el cuadrado de cada cateto"
+              },
+              {
+                "etiqueta": "2. Sumar",
+                "expresion": "a² + b²",
+                "detalle": "Suma ambas áreas cuadradas"
+              },
+              {
+                "etiqueta": "3. Raíz",
+                "expresion": "c = √(a² + b²)",
+                "detalle": "Extrae la raíz cuadrada del total"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Diagonal de una cancha rectangular",
+          "enunciado": "Un patio rectangular tiene 20 m de frente y 15 m de fondo. ¿Cuánto mide su diagonal?",
+          "pasos": [
+            "La diagonal divide el rectángulo en dos triángulos rectángulos de catetos 20 m y 15 m.",
+            "c² = 20² + 15² = 400 + 225 = 625.",
+            "c = √625 = 25 m. La diagonal mide 25 metros."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Calcular un cateto desconocido",
+      "subtituloIndice": "Restar cuadrados cuando ya conoces la hipotenusa",
+      "textoVoz": "Si ya conoces la hipotenusa y un cateto, debes restar el cuadrado del cateto conocido al cuadrado de la hipotenusa.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Despeje algebraico para a o b"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Desde a² + b² = c², al restar b² a ambos lados resulta **a² = c² - b²**, por lo que a = √(c² - b²). Observa que siempre se resta al cuadrado de la **hipotenusa** (el lado mayor)."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Escalera apoyada en un muro",
+          "enunciado": "Una escalera de 13 m se apoya contra una pared vertical. Su base queda a 5 m del muro. ¿A qué altura alcanza la escalera?",
+          "pasos": [
+            "La escalera es la hipotenusa (c = 13 m) y la distancia al muro es un cateto (b = 5 m).",
+            "Despejamos la altura a: a² = 13² - 5² = 169 - 25 = 144.",
+            "a = √144 = 12 m. Alcanza 12 metros de altura."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error número 1 en pruebas de Pitágoras",
+          "parrafos": [
+            "Sumar cuando se busca un cateto: en el ejemplo anterior, √(13² + 5²) ≈ 13,9 m es físicamente imposible porque la pared superaría el largo de la propia escalera."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Recíproco del teorema de Pitágoras",
+      "subtituloIndice": "Cómo comprobar si una esquina está perfectamente a escuadra",
+      "textoVoz": "El recíproco afirma que si al elevar al cuadrado el lado mayor resulta igual que sumar los cuadrados de ambos lados restantes, existe un ángulo recto.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Verificar ángulos rectos en terreno"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En construcción y carpintería, los maestros marcan 3 m en un muro y 4 m en el muro perpendicular: si la diagonal mide exactamente 5 m, confirman que la esquina forma 90° exactos."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Clasificar si un triángulo es rectángulo",
+          "enunciado": "Un triángulo tiene lados 9 cm, 12 cm y 15 cm. ¿Es rectángulo?",
+          "pasos": [
+            "El lado mayor es 15 cm (candidato a hipotenusa): 15² = 225.",
+            "Sumamos cuadrados de los otros dos: 9² + 12² = 81 + 144 = 225.",
+            "Como 225 = 225, **sí es un triángulo rectángulo**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Aplicaciones en el plano cartesiano",
+      "subtituloIndice": "Medir la distancia entre dos puntos formando un triángulo rectángulo",
+      "textoVoz": "Cualquier segmento inclinado en el plano cartesiano es la hipotenusa de un triángulo rectángulo cuyos catetos son Δx y Δy.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Distancia entre dos puntos"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "plano_cartesiano",
+            "rotulo": "Figura 7.1 · Distancia entre A(1, 2) y B(5, 5)",
+            "pie": "El cateto horizontal mide 4 y el vertical mide 3; la distancia AB es la hipotenusa = 5.",
+            "xMin": 0,
+            "xMax": 7,
+            "yMin": 0,
+            "yMax": 7,
+            "puntos": [
+              {
+                "x": 1,
+                "y": 2,
+                "etiqueta": "A(1,2)"
+              },
+              {
+                "x": 5,
+                "y": 2,
+                "etiqueta": "C(5,2)"
+              },
+              {
+                "x": 5,
+                "y": 5,
+                "etiqueta": "B(5,5)"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Calcular distancia en el plano",
+          "enunciado": "Halla la distancia entre A(1, 2) y B(5, 5).",
+          "pasos": [
+            "Cateto horizontal: 5 - 1 = 4. Cateto vertical: 5 - 2 = 3.",
+            "d² = 4² + 3² = 16 + 9 = 25 -> d = √25 = 5 unidades."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Aplicaciones en figuras compuestas y espacio 3D",
+      "subtituloIndice": "Usar Pitágoras dos veces o en triángulos isósceles",
+      "textoVoz": "La altura de un triángulo isósceles o la diagonal interna de una caja se resuelven identificando primero el triángulo rectángulo oculto.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Dos problemas de alta exigencia"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Altura de un triángulo isósceles",
+          "enunciado": "Un triángulo isósceles tiene lados iguales de 10 cm y base de 12 cm. ¿Cuánto mide su altura y cuál es su área?",
+          "pasos": [
+            "La altura divide la base en dos mitades de 6 cm, formando dos triángulos rectángulos de hipotenusa 10 y cateto 6.",
+            "h² = 10² - 6² = 100 - 36 = 64 -> h = √64 = 8 cm.",
+            "Área del triángulo: (12 × 8) ÷ 2 = 48 cm²."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Diagonal de una caja (3D)",
+          "enunciado": "Una caja rectangular mide 4 cm de ancho, 3 cm de largo y 12 cm de alto. ¿Cuánto mide la diagonal interior entre dos esquinas opuestas?",
+          "pasos": [
+            "Paso 1 (diagonal de la base): d₁ = √(4² + 3²) = √25 = 5 cm.",
+            "Paso 2 (diagonal espacial usando d₁ y la altura 12): D = √(5² + 12²) = √(25 + 144) = √169 = 13 cm."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Errores frecuentes con Pitágoras",
+      "subtituloIndice": "Tres fallas que debes detectar antes de responder",
+      "textoVoz": "Comprueba siempre qué lado es la hipotenusa y no olvides la raíz cuadrada final.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Laboratorio de errores"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Error común",
+            "Por qué falla",
+            "Corrección"
+          ],
+          "filas": [
+            [
+              "Aplicar a² + b² = c² en cualquier triángulo",
+              "El teorema solo rige cuando existe un ángulo de 90°",
+              "Verificar primero dónde está el ángulo recto"
+            ],
+            [
+              "Olvidar extraer la raíz y responder c = 25 en lugar de 5",
+              "Confundió c² con c",
+              "Al final siempre aplicar √ para obtener la longitud"
+            ],
+            [
+              "Hacer c = a + b (por ejemplo 3 + 4 = 7)",
+              "Sumó lados en vez de áreas cuadradas",
+              "Elevar al cuadrado primero: √(3² + 4²) = 5"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Síntesis maestra del OA 12",
+      "subtituloIndice": "Resumen definitivo del teorema de Pitágoras",
+      "textoVoz": "Repasa estas cinco ideas antes de entrar a los desafíos del Aula.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cinco claves para el examen"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Identifica siempre el ángulo recto: el lado opuesto es la **hipotenusa** c (el más largo).",
+            "Para hallar la hipotenusa **sumas** cuadrados: c = √(a² + b²).",
+            "Para hallar un cateto **restas** al cuadrado de la hipotenusa: a = √(c² - b²).",
+            "Memoriza las ternas frecuentes (3, 4, 5), (5, 12, 13), (8, 15, 17) y sus múltiplos.",
+            "En problemas 2D y 3D dibuja primero el triángulo rectángulo auxiliar antes de reemplazar datos."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Siguiente paso",
+          "parrafos": [
+            "Aplica el teorema en Practicar y Comprobar del Aula."
+          ]
+        }
+      ]
+    }
+  ]
+}

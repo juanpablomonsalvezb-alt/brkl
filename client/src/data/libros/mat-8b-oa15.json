@@ -1,0 +1,391 @@
+{
+  "id": "mat-8b-oa15",
+  "oaId": "mat-8b-oa15",
+  "curso": "8.º Básico",
+  "asignatura": "Matemática",
+  "capituloEtiqueta": "Capítulo 9 · Medidas de posición",
+  "fuenteMineduc": "Referencia: Matemática 8.º básico, texto del estudiante (Mineduc), guía docente (tomos 1 y 2), texto Santillana y temario oficial de exámenes libres. Redacción, ejemplos resueltos y diagramas propios.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Medidas de posición: percentiles y cuartiles",
+      "subtituloIndice": "Ubicar cualquier dato dentro de una distribución ordenada",
+      "textoVoz": "En este capítulo aprenderás a calcular e interpretar cuartiles y percentiles, construir diagramas de cajón y comparar poblaciones.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "9",
+          "etiquetaUnidad": "Módulo 3 · Datos y probabilidades · OA 15",
+          "titulo": "Percentiles, cuartiles y diagrama de cajón"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "El promedio no siempre cuenta toda la historia: las medidas de posición dividen un conjunto ordenado de datos en partes porcentuales iguales para revelar cómo se distribuye realmente una población."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Ordenar datos y calcular la mediana y el promedio",
+            "Interpretar porcentajes en muestras estadísticas"
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Calcular e interpretar cuartiles (Q₁, Q₂, Q₃) y percentiles (Pₖ)",
+            "Construir y leer diagramas de cajón y bigotes",
+            "Comparar dos poblaciones usando dispersión y rango intercuartílico"
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Condición obligatoria inicial",
+          "parrafos": [
+            "Antes de calcular cualquier cuartil o percentil debes **ordenar todos los datos de menor a mayor**. Si los datos están desordenados, el resultado carece de sentido."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Cuartiles: dividir los datos en cuatro cuartos",
+      "subtituloIndice": "Qué significan Q₁, Q₂ y Q₃",
+      "textoVoz": "Los tres cuartiles parten el conjunto ordenado en cuatro bloques que concentran un 25 % de los datos cada uno.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Definición de los tres cuartiles"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Cuartil",
+            "Porcentaje bajo o igual a él",
+            "Equivalencia clave"
+          ],
+          "filas": [
+            [
+              "Primer cuartil (Q₁)",
+              "Al menos 25 % de los datos",
+              "Percentil 25 (P₂₅)"
+            ],
+            [
+              "Segundo cuartil (Q₂)",
+              "Al menos 50 % de los datos",
+              "Mediana (Me) y Percentil 50 (P₅₀)"
+            ],
+            [
+              "Tercer cuartil (Q₃)",
+              "Al menos 75 % de los datos",
+              "Percentil 75 (P₇₅)"
+            ]
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Rango intercuartílico (RIC)"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El **rango intercuartílico** es RIC = Q₃ - Q₁ y mide cuán disperso está el **50 % central** de los datos. Un RIC pequeño indica que la mitad central de la muestra está muy concentrada."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Calcular Q₁, Q₂, Q₃ y RIC",
+          "enunciado": "Tiempos (en minutos) de 11 corredores ordenados: 12, 14, 15, 16, 18, 20, 21, 23, 25, 28, 30.",
+          "pasos": [
+            "Total n = 11. La mediana Q₂ es el dato central (posición 6): Q₂ = 20.",
+            "Mitad inferior (12, 14, 15, 16, 18): su mediana es Q₁ = 15.",
+            "Mitad superior (21, 23, 25, 28, 30): su mediana es Q₃ = 25.",
+            "RIC = Q₃ - Q₁ = 25 - 15 = 10 minutos."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Percentiles: dividir en cien partes iguales",
+      "subtituloIndice": "Fórmula de posición para cualquier percentil Pₖ",
+      "textoVoz": "El percentil k señala el valor bajo el cual se concentra aproximadamente el k % de los datos ordenados.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cálculo paso a paso del percentil Pₖ"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Ruta para calcular Pₖ",
+            "pie": "Usa n como total de datos ordenados de menor a mayor.",
+            "pasos": [
+              {
+                "etiqueta": "1. Ordenar",
+                "expresion": "x₁ ≤ ... ≤ xₙ",
+                "detalle": "Ordena toda la muestra de menor a mayor"
+              },
+              {
+                "etiqueta": "2. Posición",
+                "expresion": "L = (k · n) / 100",
+                "detalle": "Calcula el índice de posición L"
+              },
+              {
+                "etiqueta": "3. Ubicar",
+                "expresion": "Entero o decimal",
+                "detalle": "Si L es decimal sube al entero siguiente; si es entero promedia posición L y L+1"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Calcular el percentil 30 y el percentil 80",
+          "enunciado": "Con 20 puntajes ordenados de una prueba, ¿en qué posiciones buscas P₃₀ y P₈₀?",
+          "pasos": [
+            "Para P₃₀: L = (30 × 20) ÷ 100 = 6 (entero) -> promedias el dato en posición 6 y el de posición 7.",
+            "Para P₈₀: L = (80 × 20) ÷ 100 = 16 (entero) -> promedias el dato en posición 16 y el de posición 17."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "En una evaluación de estatura pediátrica, si un niño está en el percentil P₇₅, ¿qué significa?",
+          "respuesta": "Significa que su estatura es mayor o igual que la del 75 % de los niños de su misma edad, y solo un 25 % mide más que él."
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "El diagrama de cajón y bigotes",
+      "subtituloIndice": "Resumir una distribución con cinco números clave",
+      "textoVoz": "El diagrama de cajón grafica el mínimo, Q₁, Q₂, Q₃ y el máximo sobre una misma escala numérica.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Los cinco números del diagrama de cajón"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Anatomía del diagrama de cajón",
+            "pie": "Cada tramo contiene aproximadamente el 25 % de los datos.",
+            "nodos": [
+              {
+                "titulo": "Bigote izquierdo",
+                "detalle": "Va desde el **Mínimo** hasta Q₁ (25 % inferior)."
+              },
+              {
+                "titulo": "Caja izquierda",
+                "detalle": "Va desde Q₁ hasta la mediana Q₂ (25 % bajo el centro)."
+              },
+              {
+                "titulo": "Caja derecha",
+                "detalle": "Va desde Q₂ hasta Q₃ (25 % sobre el centro)."
+              },
+              {
+                "titulo": "Bigote derecho",
+                "detalle": "Va desde Q₃ hasta el **Máximo** (25 % superior)."
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Construir el resumen de cinco números",
+          "enunciado": "Para los 11 corredores del Ejemplo 1 (12, 14, 15, 16, 18, 20, 21, 23, 25, 28, 30), escribe los 5 valores del cajón.",
+          "pasos": [
+            "Mín = 12, Q₁ = 15, Q₂ = 20, Q₃ = 25, Máx = 30.",
+            "La caja abarca desde 15 hasta 25 (concentra el 50 % central) con una línea interior exactamente en 20."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Interpretar forma y asimetría en un cajón",
+      "subtituloIndice": "Por qué un tramo más largo NO tiene más datos",
+      "textoVoz": "Cada uno de los cuatro tramos del diagrama de cajón contiene el mismo porcentaje de datos (25 %), pero en distintos anchos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Lectura experta de dispersión"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Si el bigote derecho es mucho más largo que el izquierdo, eso **no** significa que haya más personas allí: significa que ese 25 % superior está **más disperso** (más separado entre sí) que el 25 % inferior, donde los datos están más apretados."
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error clásico de lectura de cajones",
+          "parrafos": [
+            "Pensar que una caja más ancha contiene mayor porcentaje de datos. Tanto una caja angosta como una ancha contienen exactamente el **50 % central** de su propia población; lo que cambia es cuán dispersos están."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Comparar dos poblaciones con diagramas de cajón",
+      "subtituloIndice": "Decisiones basadas en mediana y dispersión",
+      "textoVoz": "Poner dos diagramas de cajón sobre la misma recta permite comparar cursos, tratamientos o equipos al instante.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejemplo comparativo resuelto"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Grupo (notas 1,0 a 7,0)",
+            "Mín / Máx",
+            "Q₁",
+            "Q₂ (Mediana)",
+            "Q₃"
+          ],
+          "filas": [
+            [
+              "8.º A",
+              "3,8 / 6,8",
+              "5,0",
+              "5,6",
+              "6,2"
+            ],
+            [
+              "8.º B",
+              "2,5 / 7,0",
+              "4,4",
+              "5,6",
+              "6,6"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Comparar 8.º A y 8.º B",
+          "enunciado": "Ambos cursos tienen la misma mediana (5,6). ¿En qué se diferencian?",
+          "pasos": [
+            "Calculamos el RIC: en 8.º A es 6,2 - 5,0 = 1,2; en 8.º B es 6,6 - 4,4 = 2,2.",
+            "8.º A es mucho más **homogéneo** (notas más parejas y ningún rojo grave bajo 3,8).",
+            "8.º B es más **disperso**: tiene notas más altas (hasta 7,0) pero también un 25 % inferior que baja hasta 2,5."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Percentiles en tablas de frecuencias acumuladas",
+      "subtituloIndice": "Ubicar medidas de posición cuando los datos vienen agrupados",
+      "textoVoz": "Con una tabla de frecuencia acumulada F encuentras el cuartil o percentil sin escribir toda la lista de datos uno por uno.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Uso de la frecuencia acumulada F"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Libros leídos al año",
+            "Frecuencia f",
+            "Frecuencia acumulada F"
+          ],
+          "filas": [
+            [
+              "1",
+              "4",
+              "4"
+            ],
+            [
+              "2",
+              "6",
+              "10"
+            ],
+            [
+              "3",
+              "5",
+              "15"
+            ],
+            [
+              "4",
+              "5",
+              "20"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Hallar Q₁ y Q₃ desde la tabla",
+          "enunciado": "En la tabla de n = 20 estudiantes, encuentra Q₁ (P₂₅) y Q₃ (P₇₅).",
+          "pasos": [
+            "Para Q₁: 25 % de 20 = 5. Buscamos posiciones 5 y 6 en F: ambas caen en el tramo F = 10, que corresponde a 2 libros -> Q₁ = 2.",
+            "Para Q₃: 75 % de 20 = 15. Posición 15 está en 3 libros y posición 16 está en 4 libros -> Q₃ = (3 + 4) ÷ 2 = 3,5 libros."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Errores frecuentes en medidas de posición",
+      "subtituloIndice": "Tres descuidos que invalidan un cálculo estadístico",
+      "textoVoz": "Comprueba siempre el orden de los datos y la diferencia entre posición y valor.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Laboratorio de errores"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Error común",
+            "Por qué está mal",
+            "Corrección"
+          ],
+          "filas": [
+            [
+              "Calcular cuartiles sin ordenar los datos",
+              "El corte del 25 % queda sobre valores arbitrarios",
+              "Ordenar de menor a mayor antes de cualquier paso"
+            ],
+            [
+              "Confundir la posición L = 6 con el valor del percentil",
+              "6 es el lugar en la lista, no el dato",
+              "Leer el sexto dato de la lista ordenada"
+            ],
+            [
+              "Creer que el bigote más largo tiene más del 25 %",
+              "Confunde dispersión con cantidad de datos",
+              "Cada cuarto concentra 25 %; mayor largo = mayor dispersión"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Síntesis maestra del OA 15",
+      "subtituloIndice": "Claves definitivas de cuartiles y percentiles",
+      "textoVoz": "Repasa estas cinco ideas antes de practicar en el Aula.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cinco claves para el examen"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Ordena siempre la muestra de menor a mayor antes de buscar Q₁, Q₂, Q₃ o Pₖ.",
+            "Q₁ = P₂₅ (25 %), Q₂ = Me = P₅₀ (50 %) y Q₃ = P₇₅ (75 %).",
+            "El rango intercuartílico RIC = Q₃ - Q₁ mide la dispersión del 50 % central.",
+            "Un diagrama de cajón sintetiza 5 números: Mín, Q₁, Q₂, Q₃ y Máx.",
+            "Al comparar poblaciones, combina la mediana (nivel típico) con el RIC (homogeneidad)."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Siguiente paso",
+          "parrafos": [
+            "Resuelve problemas de percentiles y cajones en Practicar y Comprobar del Aula."
+          ]
+        }
+      ]
+    }
+  ]
+}

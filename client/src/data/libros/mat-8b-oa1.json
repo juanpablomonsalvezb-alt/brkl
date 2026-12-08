@@ -1,0 +1,427 @@
+{
+  "id": "mat-8b-oa1",
+  "oaId": "mat-8b-oa1",
+  "curso": "8.º Básico",
+  "asignatura": "Matemática",
+  "capituloEtiqueta": "Capítulo 1 · Enteros (× y ÷)",
+  "fuenteMineduc": "Referencia: Matemática 8.º básico, texto del estudiante (Mineduc), guía docente (tomos 1 y 2), texto Santillana y temario oficial de exámenes libres. Redacción, ejemplos resueltos y diagramas propios.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Multiplicar y dividir enteros",
+      "subtituloIndice": "Signos, dirección y escala en la recta",
+      "textoVoz": "En este capítulo aprenderás a multiplicar y dividir números enteros positivos y negativos usando la regla de los signos.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "1",
+          "etiquetaUnidad": "Módulo 1 · Números · OA 1",
+          "titulo": "Multiplicación y división de números enteros"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Descensos de temperatura en la cordillera, variaciones de altitud y balances de deuda exigen multiplicar y dividir enteros sin perder el signo."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Sumar y restar enteros usando valor absoluto",
+            "Ubicar positivos y negativos en la recta"
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Interpretar productos de enteros en la recta numérica",
+            "Aplicar con seguridad la regla de los signos en productos y cocientes",
+            "Resolver problemas cotidianos con operaciones combinadas en Z"
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "recta_numerica",
+            "rotulo": "Figura 1.1 · Saltos repetidos hacia la izquierda",
+            "pie": "Multiplicar 3 por -2 equivale a dar tres saltos de 2 unidades hacia los negativos.",
+            "min": -8,
+            "max": 2,
+            "paso": 2,
+            "puntos": [
+              {
+                "valor": -6,
+                "etiqueta": "-6"
+              },
+              {
+                "valor": -4,
+                "etiqueta": "-4"
+              },
+              {
+                "valor": -2,
+                "etiqueta": "-2"
+              },
+              {
+                "valor": 0,
+                "etiqueta": "0"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Sentido del producto con signos distintos",
+      "subtituloIndice": "De la suma reiterada a la recta numérica",
+      "textoVoz": "Multiplicar un entero positivo por uno negativo repite una pérdida o un retroceso varias veces.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "¿Por qué positivo por negativo da negativo?"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Piensa en un termómetro en Coyhaique que baja 3 °C cada hora. Después de 4 horas, el cambio total es 4 × (-3) = (-3) + (-3) + (-3) + (-3) = -12 °C. La magnitud es 4 × 3 = 12 y el signo conserva el sentido de descenso."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Por la **propiedad conmutativa**, (-3) × 4 tiene exactamente el mismo resultado que 4 × (-3): -12. Así, siempre que dos factores tengan **signos distintos**, el producto es **negativo**."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Descenso de un submarino",
+          "enunciado": "Un vehículo submarino científico desciende 15 metros por minuto frente a la costa de Valparaíso. ¿Cuál es su variación de profundidad al cabo de 6 minutos?",
+          "pasos": [
+            "Representamos el descenso por minuto como -15 metros.",
+            "Multiplicamos 6 × (-15): magnitud 6 × 15 = 90, signos distintos -> resultado negativo.",
+            "Variación total: -90 metros (90 metros bajo el nivel inicial)."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Si multiplicas -1 por cualquier entero a, ¿qué le ocurre a a?",
+          "respuesta": "Cambia de signo y pasa a su opuesto -a. Por ejemplo, (-1) × 9 = -9 y (-1) × (-9) = 9."
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "¿Por qué negativo por negativo es positivo?",
+      "subtituloIndice": "Patrón numérico y regla completa de los signos",
+      "textoVoz": "Al observar patrones decrecientes se demuestra que el producto de dos enteros negativos siempre es positivo.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "El patrón que justifica (-) × (-) = (+)"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Multiplicación",
+            "Resultado",
+            "Cambio respecto a la fila anterior"
+          ],
+          "filas": [
+            [
+              "(-3) × 2",
+              "-6",
+              "Punto de partida"
+            ],
+            [
+              "(-3) × 1",
+              "-3",
+              "Sube +3"
+            ],
+            [
+              "(-3) × 0",
+              "0",
+              "Sube +3"
+            ],
+            [
+              "(-3) × (-1)",
+              "+3",
+              "Sube +3 (positivo)"
+            ],
+            [
+              "(-3) × (-2)",
+              "+6",
+              "Sube +3 (positivo)"
+            ]
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Regla general de los signos"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Signo factor 1",
+            "Signo factor 2",
+            "Signo del producto o cociente"
+          ],
+          "filas": [
+            [
+              "Positivo (+)",
+              "Positivo (+)",
+              "Positivo (+)"
+            ],
+            [
+              "Negativo (-)",
+              "Negativo (-)",
+              "Positivo (+)"
+            ],
+            [
+              "Positivo (+)",
+              "Negativo (-)",
+              "Negativo (-)"
+            ],
+            [
+              "Negativo (-)",
+              "Positivo (+)",
+              "Negativo (-)"
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Resumen mnemotécnico",
+          "parrafos": [
+            "Signos iguales dan resultado **positivo**; signos distintos dan resultado **negativo**. Esta misma regla rige tanto para multiplicar como para dividir."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Productos de varios factores enteros",
+      "subtituloIndice": "Contar factores negativos evita errores de arrastre",
+      "textoVoz": "Cuando multiplicas tres o más enteros, la cantidad de factores negativos determina el signo final.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Truco de paridad de signos negativos"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Si ningún factor es cero, puedes multiplicar los valores absolutos y contar cuántos factores son negativos: si la cantidad de negativos es **par** (2, 4, 6...), el producto es **positivo**; si es **impar** (1, 3, 5...), el producto es **negativo**."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Cuatro factores con paréntesis",
+          "enunciado": "Calcula (-2) × 5 × (-3) × (-4).",
+          "pasos": [
+            "Contamos factores negativos: hay tres (-2, -3, -4). Como 3 es impar, el resultado será negativo.",
+            "Multiplicamos magnitudes: 2 × 5 = 10; 10 × 3 = 30; 30 × 4 = 120.",
+            "Resultado final: -120."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente: confundir multiplicación con suma",
+          "parrafos": [
+            "En (-5) + (-4) el resultado es -9 (sumas dos deudas). En (-5) × (-4) el resultado es +20 (signos iguales al multiplicar). Jamás apliques el criterio de signos del producto a una adición."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "División exacta de números enteros",
+      "subtituloIndice": "La operación inversa que hereda la regla de los signos",
+      "textoVoz": "Dividir enteros equivale a buscar qué factor entero multiplicado por el divisor entrega el dividendo.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Relación directa entre dividir y multiplicar"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Como (-6) × 4 = -24, entonces (-24) ÷ 4 = -6 y (-24) ÷ (-6) = 4. Basta dividir los valores absolutos y aplicar la misma regla de signos que en el producto."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Reparto de una deuda compartida",
+          "enunciado": "Un centro de alumnos registró un saldo de -$48 000 tras un evento y 6 cursos acordaron cubrirlo en partes iguales. ¿Qué saldo asume cada curso?",
+          "pasos": [
+            "Planteamos (-48 000) ÷ 6.",
+            "Dividimos magnitudes: 48 000 ÷ 6 = 8 000. Como dividendo y divisor tienen signos distintos, el cociente es negativo.",
+            "Cada curso aporta un saldo de -$8 000."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · División de dos negativos",
+          "enunciado": "Calcula (-108) ÷ (-9).",
+          "pasos": [
+            "Dividimos 108 ÷ 9 = 12.",
+            "Signos iguales (- y -) entregan cociente positivo: +12.",
+            "Comprobación: (-9) × 12 = -108."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Cero en la división",
+          "parrafos": [
+            "0 ÷ (-7) = 0, porque (-7) × 0 = 0. En cambio, (-7) ÷ 0 **no existe**: nunca se divide por cero."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Operaciones combinadas con enteros",
+      "subtituloIndice": "Prioridad de operaciones sin perder signos",
+      "textoVoz": "En expresiones combinadas en Z se respeta la jerarquía universal: paréntesis, multiplicaciones y divisiones, y finalmente sumas y restas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Protocolo en embudo con signos"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Orden obligatorio en Z",
+            "pie": "Resuelve una sola operación por renglón y conserva los paréntesis de los negativos.",
+            "pasos": [
+              {
+                "etiqueta": "1. Paréntesis",
+                "expresion": "( )",
+                "detalle": "Calcula primero lo que está dentro"
+              },
+              {
+                "etiqueta": "2. × y ÷",
+                "expresion": "Izq. -> Der.",
+                "detalle": "Aplica regla de signos en cada producto o cociente"
+              },
+              {
+                "etiqueta": "3. + y -",
+                "expresion": "Izq. -> Der.",
+                "detalle": "Transforma restas de negativos en sumas"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Expresión combinada paso a paso",
+          "enunciado": "Evalúa (-36) ÷ 4 - (-5) × 3 + 7.",
+          "pasos": [
+            "Paso 1 (división y multiplicación): (-36) ÷ 4 = -9 y (-5) × 3 = -15. Queda -9 - (-15) + 7.",
+            "Paso 2 (restar un negativo suma su opuesto): -9 + 15 + 7.",
+            "Paso 3 (izquierda a derecha): 6 + 7 = 13."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "En -20 ÷ (-5) × 2, ¿por qué el resultado es 8 y no 2?",
+          "respuesta": "Porque división y multiplicación tienen igual prioridad y se resuelven de izquierda a derecha: -20 ÷ (-5) = 4, y 4 × 2 = 8."
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Problemas de contexto real y variación",
+      "subtituloIndice": "Traducir historias de temperatura, altura y dinero a Z",
+      "textoVoz": "Modelar una situación con enteros exige definir claramente qué sentido es positivo y qué sentido es negativo.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Taller de problemas resueltos"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Temperatura en alta montaña",
+          "enunciado": "En un refugio andino a 2 000 m de altura la temperatura es de 4 °C. Si por cada 500 m adicionales de ascenso la temperatura baja 3 °C, ¿qué temperatura habrá a 4 500 m?",
+          "pasos": [
+            "Calculamos cuántos tramos de 500 m subimos: (4 500 - 2 000) ÷ 500 = 2 500 ÷ 500 = 5 tramos.",
+            "Calculamos la variación total: 5 × (-3) = -15 °C.",
+            "Sumamos a la temperatura inicial: 4 + (-15) = -11 °C."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 7 · Balance mensual con retiros repetidos",
+          "enunciado": "Una cuenta escolar parte con $35 000, realiza 4 pagos iguales de $12 500 y recibe un abono de $20 000. ¿Cuál es el saldo final?",
+          "pasos": [
+            "Escribimos 35 000 + 4 × (-12 500) + 20 000.",
+            "Calculamos 4 × (-12 500) = -50 000.",
+            "Operamos: 35 000 - 50 000 + 20 000 = -15 000 + 20 000 = +$5 000."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Laboratorio de errores frecuentes en Z",
+      "subtituloIndice": "Detectar y corregir las tres fallas más comunes",
+      "textoVoz": "Reconocer las trampas típicas de signos te permitirá revisar tus resultados antes de entregar una prueba.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Tres errores que debes evitar siempre"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Error común",
+            "Por qué es incorrecto",
+            "Resolución correcta"
+          ],
+          "filas": [
+            [
+              "(-4) + (-6) = +10",
+              "Aplicó el criterio de signos del producto a una suma",
+              "Dos negativos que se suman se acumulan: -10"
+            ],
+            [
+              "-3 × (-2) - 5 = -11",
+              "Olvidó que (-3) × (-2) da positivo (+6)",
+              "6 - 5 = +1"
+            ],
+            [
+              "(-18) ÷ 3 × (-2) = +3",
+              "Hizo primero 3 × (-2) = -6 rompiendo el orden izquierda -> derecha",
+              "(-18) ÷ 3 = -6; luego (-6) × (-2) = +12"
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Control rápido de sensatez",
+          "parrafos": [
+            "Antes de cerrar un problema, pregúntate: si es un descenso o una deuda repetida, ¿tiene sentido que el resultado sea negativo? Si cancelo una deuda repetida o divido dos pérdidas para saber cuántas cuotas caben, ¿debe ser positivo?"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Síntesis maestra del OA 1",
+      "subtituloIndice": "Resumen definitivo de multiplicación y división en Z",
+      "textoVoz": "Repasa las cinco reglas esenciales de los números enteros antes de entrar a la práctica interactiva.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cinco claves para el examen"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Signos iguales (+ con +, - con -) producen resultado **positivo** al multiplicar o dividir.",
+            "Signos distintos (+ con -, - con +) producen resultado **negativo** al multiplicar o dividir.",
+            "En productos de varios factores no nulos, cantidad par de negativos da + y cantidad impar da -.",
+            "Todo entero multiplicado por 0 da 0; 0 dividido por cualquier entero no nulo da 0; dividir por 0 no existe.",
+            "En operaciones combinadas manda el orden: paréntesis -> × y ÷ de izquierda a derecha -> + y - de izquierda a derecha."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Listo para practicar",
+          "parrafos": [
+            "Los ejercicios de evaluación y sus pistas interactivas te esperan en las pestañas Practicar y Comprobar del Aula."
+          ]
+        }
+      ]
+    }
+  ]
+}
