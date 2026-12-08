@@ -1,0 +1,375 @@
+{
+  "id": "his-7b-oa9",
+  "oaId": "his-7b-oa9",
+  "curso": "7.º Básico",
+  "asignatura": "Historia, Geografía y Ciencias Sociales",
+  "capituloEtiqueta": "Capítulo 5 · La formación de Europa medieval",
+  "fuenteMineduc": "Currículum Mineduc, Historia, Geografía y Ciencias Sociales 7.º Básico, OA 9. Referencia: texto del estudiante SM.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Para comenzar",
+      "subtituloIndice": "De qué trata y qué vas a lograr",
+      "textoVoz": "Al fragmentarse el poder de Roma en Occidente, tres herencias se mezclaron y dieron forma a Europa.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "5",
+          "etiquetaUnidad": "Historia · OA 9",
+          "titulo": "La formación de Europa medieval"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Al fragmentarse el poder de Roma en Occidente, tres herencias se mezclaron y dieron forma a Europa."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Qué fue el Imperio romano.",
+            "Cómo se difundió el cristianismo."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Explicar cómo se fragmentó el poder imperial romano.",
+            "Reconocer la articulación de las tradiciones grecorromana, judeocristiana y germana.",
+            "Valorar el papel de la Iglesia y del Imperio carolingio."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La **Edad Media** se suele situar entre el año 476, cuando cae Roma en el oeste, y fines del siglo XV. No fue un tiempo detenido: en él se formaron reinos, lenguas e instituciones de Europa."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 5.1 · Mapa del capítulo",
+            "pie": "Ideas que se conectan.",
+            "nodos": [
+              {
+                "titulo": "Grecorromana",
+                "detalle": "Latín, derecho, filosofía"
+              },
+              {
+                "titulo": "Judeocristiana",
+                "detalle": "Un solo Dios, moral, Iglesia"
+              },
+              {
+                "titulo": "Germana",
+                "detalle": "Reyes guerreros y lealtad personal"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "La civilización europea occidental nació de la **combinación** de tradiciones, con la Iglesia como principal elemento de unidad."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Fin de Roma",
+      "subtituloIndice": "Crisis e invasiones",
+      "textoVoz": "El Imperio de Occidente se debilitó por varias causas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Una caída por etapas"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En 395 el imperio quedó dividido en Oriente y Occidente. Occidente sufrió crisis económica, disputas por el trono, dificultades para defender fronteras y la entrada de pueblos **germanos**, a quienes los romanos llamaban bárbaros. Muchos se movieron presionados por los **hunos**."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En 476 el jefe germano Odoacro depuso al último emperador de Occidente. El Imperio de Oriente, llamado **bizantino**, continuó casi mil años, hasta 1453, con capital en Constantinopla."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 5.2 · Fragmentación",
+            "pie": "Causas internas y externas se sumaron.",
+            "pasos": [
+              {
+                "etiqueta": "Antes",
+                "expresion": "un imperio",
+                "detalle": "un emperador"
+              },
+              {
+                "etiqueta": "Crisis",
+                "expresion": "presiones",
+                "detalle": "internas y externas"
+              },
+              {
+                "etiqueta": "Después",
+                "expresion": "reinos",
+                "detalle": "germanos"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Pensar que todo lo romano desapareció en 476. El latín, el derecho y la Iglesia continuaron."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Reinos germanos",
+      "subtituloIndice": "Nuevos gobiernos",
+      "textoVoz": "Varios pueblos formaron reinos en antiguas provincias.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Mosaico de reinos"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Pueblo",
+            "Territorio aproximado"
+          ],
+          "filas": [
+            [
+              "Francos",
+              "Galia (actual Francia)"
+            ],
+            [
+              "Visigodos",
+              "Península ibérica"
+            ],
+            [
+              "Ostrogodos",
+              "Península itálica"
+            ],
+            [
+              "Anglos y sajones",
+              "Britania"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los germanos tenían leyes basadas en la **costumbre** y valoraban la lealtad entre el jefe y sus guerreros. Al asentarse adoptaron poco a poco el cristianismo y usaron el latín para escribir sus leyes. Las ciudades perdieron población y la vida se volvió más rural."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Reconocer una mezcla",
+          "enunciado": "Un rey germano manda redactar en latín las costumbres de su pueblo. ¿Qué tradiciones se combinan?",
+          "pasos": [
+            "El contenido es costumbre germana.",
+            "La lengua y la forma escrita son romanas.",
+            "Es una **síntesis** germano romana."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "La Iglesia",
+      "subtituloIndice": "Un elemento de unidad",
+      "textoVoz": "La Iglesia organizó la vida religiosa y cultural.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Una institución extendida"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Con los poderes fragmentados, la **Iglesia** mantuvo una organización que cruzaba fronteras: el **papa** en Roma, obispos en las ciudades y sacerdotes en las parroquias. Marcaba el calendario, las fiestas y los momentos de la vida."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los **monasterios** fueron centros de oración y trabajo. Allí los monjes copiaban a mano libros antiguos y religiosos, lo que permitió conservar parte del saber grecolatino. Muchos seguían la regla de san Benito, que combinaba oración y trabajo."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Del judaísmo el cristianismo recibió la fe en un solo Dios y las Escrituras hebreas; añadió la creencia en Jesús como Mesías. Esa raíz explica el nombre tradición **judeocristiana**."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué una institución religiosa pudo tener tanto poder?",
+          "respuesta": "Porque tenía tierras, personas instruidas, organización extensa y autoridad moral sobre creyentes de muchos reinos."
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Carlomagno",
+      "subtituloIndice": "Un nuevo imperio",
+      "textoVoz": "El año 800 reunió corona, Iglesia y recuerdo de Roma.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "El Imperio carolingio"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los francos formaron el reino más poderoso. **Carlomagno** amplió sus territorios por gran parte de Europa occidental y en la Navidad del año **800** el papa León III le dio la corona imperial. Impulsó escuelas y una escritura clara, esfuerzo conocido como renacimiento carolingio."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Tras su muerte el imperio se repartió: el **Tratado de Verdún** (843) lo dividió entre sus nietos. Esas partes anticiparon en cierta medida futuros reinos."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Interpretar un hecho",
+          "enunciado": "¿Qué simboliza que el papa corone a un rey franco como emperador?",
+          "pasos": [
+            "El título recuerda a Roma.",
+            "Lo entrega la cabeza de la Iglesia.",
+            "El rey es germano: se unen las **tres tradiciones**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Islam y otras presiones",
+      "subtituloIndice": "Vecinos y ataques",
+      "textoVoz": "Europa se definió también en relación con otros.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Contactos y conflictos"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En el siglo VII surgió en Arabia el **islam**, predicado por Mahoma. Su expansión llegó a la península ibérica en 711, donde la presencia musulmana duró hasta 1492. Aportó avances en matemática, medicina y riego, y ayudó a conservar obras griegas."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En los siglos IX y X, las incursiones de **vikingos**, magiares y sarracenos aumentaron la inseguridad. La gente buscó protección en señores locales, lo que fortaleció el **feudalismo**."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Relación",
+            "Señor feudal",
+            "Vasallo o campesino"
+          ],
+          "filas": [
+            [
+              "Vasallaje",
+              "Entrega un feudo y protege",
+              "El vasallo promete fidelidad y ayuda militar"
+            ],
+            [
+              "Servidumbre",
+              "Da uso de tierras",
+              "El siervo trabaja y paga cargas"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Causa y efecto",
+          "enunciado": "¿Cómo influyeron las incursiones en la organización social?",
+          "pasos": [
+            "El rey no podía defender todo.",
+            "Los señores locales ofrecían castillos y protección.",
+            "A cambio obtuvieron obediencia y trabajo."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Practica",
+      "subtituloIndice": "Ejercicios para aplicar",
+      "textoVoz": "Responde en tu cuaderno antes de mirar las respuestas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejercicios"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Responde con oraciones completas y apoya cada afirmación con un dato del capítulo."
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Señala dos causas de la crisis romana en Occidente.",
+            "¿Qué aportó cada una de las tres tradiciones?",
+            "Explica el papel de los monasterios.",
+            "¿Por qué es importante la coronación del año 800?",
+            "Relaciona inseguridad y feudalismo."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Antes de revisar",
+          "parrafos": [
+            "Escribe primero tu respuesta completa. Luego compárala y corrige con otro color."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Respuestas",
+      "subtituloIndice": "Revisión y síntesis",
+      "textoVoz": "Compara tus respuestas y repasa la síntesis.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Por ejemplo, crisis interna e invasiones germanas.",
+            "Grecorromana: latín y derecho; judeocristiana: monoteísmo e Iglesia; germana: reinos y lealtad personal.",
+            "Copiaron y conservaron libros, además de ser centros religiosos y productivos.",
+            "Unió el recuerdo de Roma, la Iglesia y un rey germano.",
+            "Al faltar protección central, la gente dependió de señores locales."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Síntesis"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Concepto",
+            "Para recordar"
+          ],
+          "filas": [
+            [
+              "476",
+              "Fin del Imperio de Occidente"
+            ],
+            [
+              "Síntesis",
+              "Mezcla de tres tradiciones"
+            ],
+            [
+              "800",
+              "Coronación de Carlomagno"
+            ],
+            [
+              "Feudalismo",
+              "Orden basado en tierra y fidelidad"
+            ]
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia. Referencias de alcance: Currículum Mineduc de Historia, Geografía y Ciencias Sociales 7.º básico, OA 9, y texto del estudiante SM."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,436 @@
+{
+  "id": "his-7b-oa3",
+  "oaId": "his-7b-oa3",
+  "curso": "7.º Básico",
+  "asignatura": "Historia, Geografía y Ciencias Sociales",
+  "capituloEtiqueta": "Capítulo 2 · Estados y poder en las primeras civilizaciones",
+  "fuenteMineduc": "Currículum Mineduc, Historia, Geografía y Ciencias Sociales 7.º Básico, OA 3. Referencia: texto del estudiante SM.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Para comenzar",
+      "subtituloIndice": "De qué trata y qué vas a lograr",
+      "textoVoz": "Cuando las ciudades crecieron, alguien tuvo que organizar el agua, el trabajo y la defensa: nació el Estado.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "2",
+          "etiquetaUnidad": "Historia · OA 3",
+          "titulo": "Estados y poder en las primeras civilizaciones"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Cuando las ciudades crecieron, alguien tuvo que organizar el agua, el trabajo y la defensa: nació el Estado."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Qué fueron las aldeas neolíticas.",
+            "Qué es un excedente."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Reconocer rasgos de una civilización.",
+            "Explicar cómo se formó el Estado y en qué se apoyó el poder.",
+            "Comparar Mesopotamia, Egipto, India y China."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Hacia 3500 a. C. algunas aldeas se transformaron en ciudades. Muchas se levantaron junto a grandes ríos, que daban agua y tierras fértiles, pero exigían obras colectivas para controlar crecidas y riego."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 2.1 · Mapa del capítulo",
+            "pie": "Ideas que se conectan.",
+            "nodos": [
+              {
+                "titulo": "Ciudades",
+                "detalle": "Población numerosa y concentrada"
+              },
+              {
+                "titulo": "Estado",
+                "detalle": "Autoridad que manda y recauda"
+              },
+              {
+                "titulo": "Escritura",
+                "detalle": "Registro de cuentas y leyes"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "En las primeras civilizaciones, el **Estado** concentró el poder y lo justificó con la religión, la fuerza, la ley y la administración."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Civilización",
+      "subtituloIndice": "Qué rasgos la definen",
+      "textoVoz": "Una civilización combina ciudades, Estado y especialización.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Rasgos comunes"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los historiadores llaman **civilización** a una sociedad compleja con ciudades, gobierno organizado, grupos sociales diferenciados, especialización del trabajo, obras monumentales y, en muchos casos, **escritura**."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Civilización",
+            "Ríos",
+            "Rasgo destacado"
+          ],
+          "filas": [
+            [
+              "Mesopotamia",
+              "Tigris y Éufrates",
+              "Ciudades estado y escritura cuneiforme"
+            ],
+            [
+              "Egipto",
+              "Nilo",
+              "Faraón y escritura jeroglífica"
+            ],
+            [
+              "Valle del Indo",
+              "Indo",
+              "Ciudades planificadas"
+            ],
+            [
+              "China",
+              "Amarillo (Huang He)",
+              "Dinastías y escritura en huesos oraculares"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Que un pueblo no tenga alguno de estos rasgos no lo hace inferior: son criterios para describir un tipo de organización, no una escala de valor."
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Usar «civilizado» como sinónimo de mejor. En historia, civilización describe formas de organización social."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "El Estado",
+      "subtituloIndice": "Gobernar agua, trabajo e impuestos",
+      "textoVoz": "El Estado organizó tareas que superaban a una familia.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Por qué surge"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Construir canales, diques y graneros requería coordinar a miles de personas. Quienes dirigían esas tareas ganaron autoridad. Con el tiempo se formó el **Estado**: instituciones que dictan normas, cobran tributos, administran justicia y mandan ejércitos sobre un territorio."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 2.2 · El tributo sostiene al Estado",
+            "pie": "El excedente cambia de manos.",
+            "pasos": [
+              {
+                "etiqueta": "Campo",
+                "expresion": "cosecha",
+                "detalle": "campesinos"
+              },
+              {
+                "etiqueta": "Cobro",
+                "expresion": "tributo",
+                "detalle": "funcionarios"
+              },
+              {
+                "etiqueta": "Uso",
+                "expresion": "obras",
+                "detalle": "templos y ejército"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los **escribas** registraban cosechas, impuestos y órdenes. Saber escribir era un conocimiento reservado a pocos y daba prestigio."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Interpretar un registro",
+          "enunciado": "Una tablilla anota sacos de cebada entregados al templo. ¿Qué revela del poder?",
+          "pasos": [
+            "Hay una institución que recibe bienes.",
+            "Alguien lleva las cuentas con escritura.",
+            "Muestra un sistema organizado de **tributación**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Religión y poder",
+      "subtituloIndice": "El gobernante y los dioses",
+      "textoVoz": "La religión justificaba la autoridad.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Un poder sagrado"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En Egipto el **faraón** era considerado un dios viviente. En Mesopotamia el rey se presentaba como elegido de las divinidades. En China, la dinastía Zhou sostuvo que el soberano gobernaba por el **Mandato del Cielo** y podía perderlo si gobernaba mal."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Cuando el poder político se apoya en la religión se habla de **teocracia**. Templos, pirámides y zigurats mostraban a todos la grandeza de dioses y gobernantes. Los sacerdotes administraban tierras, rituales y calendarios."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Apoyo del poder",
+            "Cómo actúa"
+          ],
+          "filas": [
+            [
+              "Religión",
+              "Hace ver al gobernante como sagrado"
+            ],
+            [
+              "Fuerza militar",
+              "Defiende e impone órdenes"
+            ],
+            [
+              "Leyes",
+              "Fijan deberes y castigos"
+            ],
+            [
+              "Burocracia",
+              "Registra y cobra"
+            ]
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué era difícil oponerse a un faraón?",
+          "respuesta": "Porque desobedecerlo podía entenderse como ofender a los dioses, además de enfrentar a funcionarios y soldados."
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Leyes y jerarquías",
+      "subtituloIndice": "Normas escritas y sociedad desigual",
+      "textoVoz": "Las leyes ordenaban una sociedad jerárquica.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "El código de Hammurabi"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Hacia el siglo XVIII a. C., el rey babilonio **Hammurabi** hizo grabar en piedra un conjunto de casi trescientas disposiciones. Los castigos variaban según la posición social del ofendido y del culpable, por lo que no existía igualdad ante la ley."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Escribir las normas permitía conocerlas, repetirlas y vincularlas a la autoridad del rey, quien se mostraba recibiendo el poder de un dios."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 2.3 · Pirámide social simplificada",
+            "pie": "De mayor a menor poder.",
+            "nodos": [
+              {
+                "titulo": "Gobernante",
+                "detalle": "rey o faraón"
+              },
+              {
+                "titulo": "Élite",
+                "detalle": "sacerdotes, nobles, escribas"
+              },
+              {
+                "titulo": "Productores",
+                "detalle": "artesanos y campesinos"
+              },
+              {
+                "titulo": "Esclavizados",
+                "detalle": "sin libertad"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Comparar con hoy",
+          "enunciado": "¿En qué difiere el código de Hammurabi de una ley actual en Chile?",
+          "pasos": [
+            "El código castigaba distinto según el grupo social.",
+            "Hoy la Constitución declara la igualdad ante la ley.",
+            "La diferencia central es el principio de **igualdad**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Comparar",
+      "subtituloIndice": "Parecidos y diferencias",
+      "textoVoz": "Comparar con criterios evita generalizar.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cuatro casos"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Mesopotamia no fue un solo reino durante la mayor parte del tiempo, sino varias **ciudades estado**, como Ur o Uruk, que competían entre sí. Egipto, en cambio, se unificó temprano bajo un faraón. En el Indo, ciudades como Mohenjo-Daro tenían calles ordenadas y desagües, aunque su escritura aún no se descifra."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Criterio",
+            "Mesopotamia",
+            "Egipto",
+            "China antigua"
+          ],
+          "filas": [
+            [
+              "Organización",
+              "Ciudades estado y luego imperios",
+              "Reino unificado",
+              "Dinastías"
+            ],
+            [
+              "Escritura",
+              "Cuneiforme",
+              "Jeroglífica",
+              "Logográfica"
+            ],
+            [
+              "Poder",
+              "Rey elegido por dioses",
+              "Faraón divino",
+              "Mandato del Cielo"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Escribir una comparación",
+          "enunciado": "Compara el poder en Egipto y China.",
+          "pasos": [
+            "Elige el criterio: justificación del poder.",
+            "Egipto: el faraón era dios. China: el rey tenía un mandato que podía perder.",
+            "Conclusión: ambos usaban la religión, de modo distinto."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Practica",
+      "subtituloIndice": "Ejercicios para aplicar",
+      "textoVoz": "Responde en tu cuaderno antes de mirar las respuestas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejercicios"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Responde con oraciones completas y apoya cada afirmación con un dato del capítulo."
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Nombra tres rasgos de una civilización.",
+            "Explica por qué el riego favoreció la formación del Estado.",
+            "¿Cómo justificaban su autoridad faraones y reyes chinos?",
+            "¿Qué muestra el código de Hammurabi sobre la sociedad?",
+            "Compara la organización política de Mesopotamia y Egipto."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Antes de revisar",
+          "parrafos": [
+            "Escribe primero tu respuesta completa. Luego compárala y corrige con otro color."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Respuestas",
+      "subtituloIndice": "Revisión y síntesis",
+      "textoVoz": "Compara tus respuestas y repasa la síntesis.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Por ejemplo: ciudades, gobierno organizado y escritura.",
+            "Las obras exigían coordinar trabajo y quien dirigía acumuló autoridad.",
+            "El faraón se consideraba dios; el rey chino invocaba el Mandato del Cielo.",
+            "Que era jerárquica: las penas dependían de la posición social.",
+            "Mesopotamia se dividió en ciudades estado; Egipto se unificó bajo un faraón."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Síntesis"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Concepto",
+            "Para recordar"
+          ],
+          "filas": [
+            [
+              "Civilización",
+              "Sociedad compleja con ciudades y Estado"
+            ],
+            [
+              "Estado",
+              "Autoridad con leyes, tributos y ejército"
+            ],
+            [
+              "Teocracia",
+              "Poder apoyado en la religión"
+            ],
+            [
+              "Escritura",
+              "Registro y administración"
+            ]
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia. Referencias de alcance: Currículum Mineduc de Historia, Geografía y Ciencias Sociales 7.º básico, OA 3, y texto del estudiante SM."
+        }
+      ]
+    }
+  ]
+}

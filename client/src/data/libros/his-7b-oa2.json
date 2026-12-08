@@ -1,0 +1,422 @@
+{
+  "id": "his-7b-oa2",
+  "oaId": "his-7b-oa2",
+  "curso": "7.º Básico",
+  "asignatura": "Historia, Geografía y Ciencias Sociales",
+  "capituloEtiqueta": "Capítulo 1 · Agricultura y primeras aldeas",
+  "fuenteMineduc": "Currículum Mineduc, Historia, Geografía y Ciencias Sociales 7.º Básico, OA 2. Referencia: texto del estudiante SM.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Para comenzar",
+      "subtituloIndice": "De qué trata y qué vas a lograr",
+      "textoVoz": "Producir alimentos cambió la manera de habitar el planeta y abrió el camino a las ciudades.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "1",
+          "etiquetaUnidad": "Historia · OA 2",
+          "titulo": "Agricultura y primeras aldeas"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Producir alimentos cambió la manera de habitar el planeta y abrió el camino a las ciudades."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Que los primeros grupos humanos cazaban y recolectaban.",
+            "Cómo ubicar procesos en una línea de tiempo."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Explicar qué es domesticar plantas y animales.",
+            "Relacionar agricultura, sedentarismo y comercio.",
+            "Reconocer que el proceso ocurrió en varios lugares y fue lento."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Durante la mayor parte de su existencia, nuestra especie obtuvo la comida de lo que la naturaleza ofrecía. Hace unos 11.000 años, al terminar la última glaciación, algunos grupos comenzaron a cultivar y a criar animales. A ese gran cambio se le llama revolución neolítica."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 1.1 · Mapa del capítulo",
+            "pie": "Ideas que se conectan.",
+            "nodos": [
+              {
+                "titulo": "Domesticación",
+                "detalle": "Plantas y animales bajo cuidado humano"
+              },
+              {
+                "titulo": "Sedentarismo",
+                "detalle": "Vivir de forma estable en un lugar"
+              },
+              {
+                "titulo": "Comercio",
+                "detalle": "Intercambio de lo que sobra"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "La agricultura **no fue un invento de un día**: fue un proceso de miles de años que transformó la economía, la vivienda y la organización social."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Antes del cambio",
+      "subtituloIndice": "Vida nómada del Paleolítico",
+      "textoVoz": "Los cazadores recolectores se desplazaban siguiendo recursos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cazar, recolectar y moverse"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En el **Paleolítico**, las personas vivían en bandas pequeñas, de unas pocas decenas de integrantes. Se desplazaban según las estaciones, siguiendo a los animales y la maduración de frutos y semillas. Esta forma de vida se llama **nómada**."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Usaban herramientas de piedra tallada, hueso y madera, dominaban el fuego y conocían muy bien su entorno. Como cargaban todo consigo, acumulaban pocos bienes y las diferencias de riqueza eran escasas."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Aspecto",
+            "Paleolítico",
+            "Neolítico"
+          ],
+          "filas": [
+            [
+              "Alimento",
+              "Caza, pesca y recolección",
+              "Cultivo y ganadería"
+            ],
+            [
+              "Residencia",
+              "Nómada",
+              "Sedentaria"
+            ],
+            [
+              "Herramientas",
+              "Piedra tallada",
+              "Piedra pulida, cerámica, tejidos"
+            ],
+            [
+              "Población",
+              "Grupos pequeños",
+              "Aldeas cada vez mayores"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La transición coincidió con un clima más cálido y estable. En algunas regiones abundaron cereales silvestres, lo que permitió a ciertos grupos quedarse más tiempo y observar cómo germinaban las semillas."
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Domesticar",
+      "subtituloIndice": "Seleccionar plantas y animales",
+      "textoVoz": "Domesticar es modificar especies mediante selección.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Qué significa domesticar"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "**Domesticar** es controlar la reproducción de una especie y elegir, generación tras generación, a los ejemplares más útiles. Así cambian sus rasgos: espigas que no sueltan el grano, frutos más grandes o animales más dóciles."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 1.2 · Cómo se domestica una planta",
+            "pie": "La selección se repite durante siglos.",
+            "pasos": [
+              {
+                "etiqueta": "Paso 1",
+                "expresion": "recolectar",
+                "detalle": "granos silvestres"
+              },
+              {
+                "etiqueta": "Paso 2",
+                "expresion": "sembrar",
+                "detalle": "los mejores"
+              },
+              {
+                "etiqueta": "Paso 3",
+                "expresion": "repetir",
+                "detalle": "planta transformada"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Entre los primeros animales domesticados están el perro, la cabra, la oveja, el cerdo y el vacuno. En los Andes se domesticaron la llama y la alpaca. Los animales daban carne, leche, lana, cuero, abono y fuerza de trabajo."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Analizar una evidencia",
+          "enunciado": "En un yacimiento aparecen semillas mucho más grandes que las silvestres. ¿Qué se puede inferir?",
+          "pasos": [
+            "El tamaño distinto indica selección repetida.",
+            "Esa selección exige permanecer y sembrar varias temporadas.",
+            "Es un indicio de **agricultura**, que conviene confirmar con otras pruebas."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Varios focos",
+      "subtituloIndice": "La agricultura surgió en distintos lugares",
+      "textoVoz": "No hubo un solo origen.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Centros de origen"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La agricultura apareció de manera **independiente** en varias zonas. El caso más antiguo conocido es el **Creciente Fértil**, un arco de tierras del Cercano Oriente que va desde el valle del Nilo hasta Mesopotamia."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Región",
+            "Cultivos característicos"
+          ],
+          "filas": [
+            [
+              "Creciente Fértil",
+              "Trigo, cebada, lentejas"
+            ],
+            [
+              "China",
+              "Arroz y mijo"
+            ],
+            [
+              "Mesoamérica",
+              "Maíz, frijol, calabaza"
+            ],
+            [
+              "Andes",
+              "Papa, quinua"
+            ],
+            [
+              "África al sur del Sahara",
+              "Sorgo y mijo africano"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Cada pueblo aprovechó las especies disponibles en su ambiente. Por eso la dieta de las distintas civilizaciones se organizó en torno a un cultivo principal."
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Creer que la agricultura nació en un solo lugar y desde allí se copió en todo el mundo. En América se desarrolló **sin contacto** con el Cercano Oriente."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Sedentarismo",
+      "subtituloIndice": "Aldeas, excedentes y oficios",
+      "textoVoz": "Cultivar llevó a establecerse y a guardar alimento.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "De la parcela a la aldea"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Quien siembra debe cuidar el campo hasta la cosecha. Eso favoreció el **sedentarismo**: surgieron casas duraderas, corrales y depósitos. Aldeas como **Jericó** o **Çatalhöyük** reunieron a cientos o miles de habitantes."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Con buenas cosechas apareció el **excedente**, es decir, una producción mayor que la necesaria para consumir de inmediato. Guardado en vasijas de **cerámica**, permitía enfrentar malos años y alimentar a personas dedicadas a otras tareas."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 1.3 · Una cadena de consecuencias",
+            "pie": "Cada cambio favorece al siguiente.",
+            "pasos": [
+              {
+                "etiqueta": "Causa",
+                "expresion": "cultivo",
+                "detalle": "y ganadería"
+              },
+              {
+                "etiqueta": "Efecto",
+                "expresion": "excedente",
+                "detalle": "alimento guardado"
+              },
+              {
+                "etiqueta": "Resultado",
+                "expresion": "oficios",
+                "detalle": "especialización"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La **división del trabajo** permitió que hubiera alfareros, tejedores, constructores o encargados de rituales. También crecieron las diferencias sociales, porque no todos controlaban las mismas tierras ni reservas."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿El sedentarismo trajo solo ventajas?",
+          "respuesta": "No. Aumentaron la población y la seguridad alimentaria, pero también las enfermedades por convivir con animales, el trabajo pesado, los conflictos por la tierra y la desigualdad."
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Comercio",
+      "subtituloIndice": "Intercambiar lo que sobra",
+      "textoVoz": "El excedente hizo posible el comercio.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Redes de intercambio"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Ninguna aldea tenía todo. Una podía disponer de cereal y otra de sal, piedra volcánica llamada **obsidiana** o conchas. El **trueque**, intercambio directo de bienes sin moneda, conectó comunidades alejadas."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Con los productos viajaban también técnicas, semillas e ideas. El comercio exigió medir, contar y acordar equivalencias, habilidades que más tarde ayudaron al nacimiento de la escritura."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Leer una fuente material",
+          "enunciado": "En una aldea sin volcanes cercanos se hallan cuchillos de obsidiana. ¿Qué indica?",
+          "pasos": [
+            "La materia prima no está en el lugar.",
+            "Alguien la trajo desde lejos.",
+            "Es evidencia de **intercambio** entre comunidades."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Relacionar causas",
+          "enunciado": "¿Por qué sin excedente casi no hay comercio?",
+          "pasos": [
+            "Para intercambiar hay que tener algo disponible.",
+            "Si todo se consume, no queda qué ofrecer.",
+            "El excedente es condición del intercambio regular."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Practica",
+      "subtituloIndice": "Ejercicios para aplicar",
+      "textoVoz": "Responde en tu cuaderno antes de mirar las respuestas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejercicios"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Responde con oraciones completas y apoya cada afirmación con un dato del capítulo."
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Define domesticación y da un ejemplo vegetal y uno animal.",
+            "Compara la residencia y el alimento en Paleolítico y Neolítico.",
+            "Explica la relación entre excedente y división del trabajo.",
+            "¿Qué muestra que la agricultura surgiera en América y en Asia?",
+            "Señala una consecuencia negativa del sedentarismo y explícala."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Antes de revisar",
+          "parrafos": [
+            "Escribe primero tu respuesta completa. Luego compárala y corrige con otro color."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Respuestas",
+      "subtituloIndice": "Revisión y síntesis",
+      "textoVoz": "Compara tus respuestas y repasa la síntesis.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Controlar la reproducción de una especie seleccionando rasgos útiles; por ejemplo, el trigo y la cabra.",
+            "En el Paleolítico había nomadismo, caza y recolección; en el Neolítico, residencia estable, cultivo y ganado.",
+            "Al sobrar alimento, algunas personas pudieron dedicarse a otros oficios.",
+            "Que hubo focos independientes, cada uno con especies propias.",
+            "Por ejemplo, la desigualdad: quienes controlaban tierras y reservas tuvieron más poder."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Síntesis"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Concepto",
+            "Para recordar"
+          ],
+          "filas": [
+            [
+              "Revolución neolítica",
+              "Paso lento a producir alimentos"
+            ],
+            [
+              "Domesticación",
+              "Selección de plantas y animales"
+            ],
+            [
+              "Excedente",
+              "Producción que sobra y se guarda"
+            ],
+            [
+              "Trueque",
+              "Intercambio sin moneda"
+            ]
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia. Referencias de alcance: Currículum Mineduc de Historia, Geografía y Ciencias Sociales 7.º básico, OA 2, y texto del estudiante SM."
+        }
+      ]
+    }
+  ]
+}

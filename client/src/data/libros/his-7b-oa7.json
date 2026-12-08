@@ -1,0 +1,406 @@
+{
+  "id": "his-7b-oa7",
+  "oaId": "his-7b-oa7",
+  "curso": "7.º Básico",
+  "asignatura": "Historia, Geografía y Ciencias Sociales",
+  "capituloEtiqueta": "Capítulo 4 · La civilización romana y su legado",
+  "fuenteMineduc": "Currículum Mineduc, Historia, Geografía y Ciencias Sociales 7.º Básico, OA 7. Referencia: texto del estudiante SM.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Para comenzar",
+      "subtituloIndice": "De qué trata y qué vas a lograr",
+      "textoVoz": "Roma creció desde una aldea del Lacio hasta rodear el Mediterráneo, y dejó herramientas que seguimos usando.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "4",
+          "etiquetaUnidad": "Historia · OA 7",
+          "titulo": "La civilización romana y su legado"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Roma creció desde una aldea del Lacio hasta rodear el Mediterráneo, y dejó herramientas que seguimos usando."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Qué es una ciudad estado.",
+            "Cómo funcionaba la democracia en Atenas."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Relacionar derecho, burocracia, ejército e infraestructura con la expansión.",
+            "Distinguir monarquía, república e imperio.",
+            "Reconocer el legado romano."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Según la tradición, Roma se fundó en 753 a. C. a orillas del río Tíber. Pasó por una **monarquía**, una **república** desde 509 a. C. y un **imperio** desde 27 a. C."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 4.1 · Mapa del capítulo",
+            "pie": "Ideas que se conectan.",
+            "nodos": [
+              {
+                "titulo": "Derecho",
+                "detalle": "Leyes escritas y principios"
+              },
+              {
+                "titulo": "Ejército",
+                "detalle": "Legiones disciplinadas"
+              },
+              {
+                "titulo": "Infraestructura",
+                "detalle": "Caminos, puentes, acueductos"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "Roma pudo gobernar un territorio inmenso porque combinó **fuerza militar** con **leyes, funcionarios y obras** que integraban a las provincias."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "República",
+      "subtituloIndice": "Cargos, Senado y asambleas",
+      "textoVoz": "La república repartía el poder y lo limitaba en el tiempo.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Un gobierno compartido"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En la **república**, dos **cónsules** gobernaban por un año y podían frenarse mutuamente. El **Senado**, formado por antiguos magistrados, aconsejaba y tenía enorme influencia. Las asambleas de ciudadanos elegían autoridades y votaban leyes."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La sociedad se dividía entre **patricios**, de familias nobles, y **plebeyos**. Tras largos conflictos, los plebeyos lograron los **tribunos de la plebe**, con derecho a vetar decisiones, y la **Ley de las Doce Tablas** (hacia 450 a. C.), primera gran puesta por escrito del derecho romano."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 4.2 · Poderes en la república",
+            "pie": "Se controlaban entre sí.",
+            "nodos": [
+              {
+                "titulo": "Magistrados",
+                "detalle": "cónsules y otros"
+              },
+              {
+                "titulo": "Senado",
+                "detalle": "consejo"
+              },
+              {
+                "titulo": "Asambleas",
+                "detalle": "ciudadanos"
+              },
+              {
+                "titulo": "Tribunos",
+                "detalle": "defienden a la plebe"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Explicar un control",
+          "enunciado": "¿Para qué había dos cónsules anuales?",
+          "pasos": [
+            "Uno podía oponerse al otro.",
+            "El plazo corto limitaba la acumulación de poder.",
+            "Servía para evitar un nuevo rey."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Expansión",
+      "subtituloIndice": "Ejército y conquista",
+      "textoVoz": "Las legiones permitieron dominar el Mediterráneo.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Las legiones"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El ejército romano se organizaba en **legiones** de varios miles de soldados, divididas en unidades menores muy entrenadas. Además de combatir, construían campamentos, caminos y puentes."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Con las **guerras púnicas** contra Cartago (264 a 146 a. C.) Roma se impuso en el Mediterráneo occidental. Luego sumó Grecia, la Galia, Egipto y otros territorios. Los romanos llamaron al Mediterráneo «Mare Nostrum», nuestro mar."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La conquista trajo riqueza y esclavos, pero también desigualdad y guerras civiles. De esa crisis surgió el poder de un solo hombre: **Augusto** fue el primer emperador."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 4.3 · De república a imperio",
+            "pie": "La expansión tensionó las instituciones.",
+            "pasos": [
+              {
+                "etiqueta": "Causa",
+                "expresion": "conquistas",
+                "detalle": "riqueza desigual"
+              },
+              {
+                "etiqueta": "Crisis",
+                "expresion": "guerras",
+                "detalle": "civiles"
+              },
+              {
+                "etiqueta": "Cambio",
+                "expresion": "imperio",
+                "detalle": "27 a. C."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Administrar",
+      "subtituloIndice": "Derecho y burocracia",
+      "textoVoz": "Gobernar provincias exigía normas y funcionarios.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Leyes y funcionarios"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El imperio se dividía en **provincias** con gobernadores, recaudadores y registros de población. Ese cuerpo organizado de funcionarios se llama **burocracia**. Los censos servían para cobrar impuestos y reclutar."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El **derecho romano** desarrolló ideas como que las leyes deben estar escritas, que el acusado puede defenderse y que quien acusa debe probar. En 212 d. C. el emperador Caracalla concedió la ciudadanía a casi todos los habitantes libres del imperio. Siglos más tarde, el emperador **Justiniano** reunió las normas en una gran compilación."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Principio",
+            "Uso actual"
+          ],
+          "filas": [
+            [
+              "Presunción de inocencia",
+              "Nadie es culpable sin juicio"
+            ],
+            [
+              "Propiedad y contratos",
+              "Base del derecho civil"
+            ],
+            [
+              "Ley escrita y pública",
+              "Códigos y Constitución"
+            ]
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué extender la ciudadanía podía unir al imperio?",
+          "respuesta": "Porque personas de regiones distintas compartían derechos, deberes y un mismo marco legal."
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Infraestructura",
+      "subtituloIndice": "Obras que integraban",
+      "textoVoz": "Caminos y acueductos conectaban y abastecían.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ingeniería romana"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los **caminos** permitían mover tropas, mercancías y correo. Los **acueductos** llevaban agua a las ciudades aprovechando la pendiente. Usaron el **arco**, la bóveda y un tipo de hormigón para levantar puentes, termas y anfiteatros como el Coliseo."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Una **moneda** común, el **latín** en la administración y ciudades con foro y servicios parecidos favorecieron la **romanización**: la adopción de costumbres romanas, mezcladas con las locales."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Relacionar infraestructura y poder",
+          "enunciado": "¿Cómo ayudaban los caminos a controlar una provincia lejana?",
+          "pasos": [
+            "Las legiones llegaban más rápido ante una revuelta.",
+            "Las órdenes y los impuestos circulaban.",
+            "La obra era también un instrumento de **gobierno**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Cadena de causas",
+          "enunciado": "Explica por qué una ciudad con acueducto podía crecer.",
+          "pasos": [
+            "Recibía agua constante.",
+            "Sostenía más habitantes, baños y talleres.",
+            "El abastecimiento favoreció la urbanización."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Legado",
+      "subtituloIndice": "Roma en nuestro presente",
+      "textoVoz": "Idioma, leyes y obras siguen vivos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Lo que perdura"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Legado",
+            "Ejemplo hoy"
+          ],
+          "filas": [
+            [
+              "Latín",
+              "Origen del español y otras lenguas romances"
+            ],
+            [
+              "Derecho",
+              "Códigos civiles"
+            ],
+            [
+              "Instituciones",
+              "Senado y república"
+            ],
+            [
+              "Arquitectura",
+              "Arcos y cúpulas"
+            ],
+            [
+              "Religión",
+              "El cristianismo se difundió por el imperio"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El cristianismo nació en una provincia romana, fue perseguido en algunos periodos, legalizado en 313 y declarado religión oficial en 380. Su difusión aprovechó caminos y ciudades del imperio."
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Creer que los nombres iguales significan lo mismo. El Senado romano no era elegido por voto popular como el de Chile."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Practica",
+      "subtituloIndice": "Ejercicios para aplicar",
+      "textoVoz": "Responde en tu cuaderno antes de mirar las respuestas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejercicios"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Responde con oraciones completas y apoya cada afirmación con un dato del capítulo."
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Ordena y define monarquía, república e imperio en Roma.",
+            "¿Qué lograron los plebeyos?",
+            "Relaciona los caminos con la expansión.",
+            "¿Qué es la burocracia y para qué servía?",
+            "Menciona dos elementos del legado romano presentes en Chile."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Antes de revisar",
+          "parrafos": [
+            "Escribe primero tu respuesta completa. Luego compárala y corrige con otro color."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Respuestas",
+      "subtituloIndice": "Revisión y síntesis",
+      "textoVoz": "Compara tus respuestas y repasa la síntesis.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Monarquía (reyes), república (magistrados y Senado), imperio (emperador).",
+            "Tribunos de la plebe y leyes escritas como las Doce Tablas.",
+            "Permitían mover legiones y bienes, por lo que facilitaban controlar territorios.",
+            "Cuerpo de funcionarios que administraba impuestos, censos y provincias.",
+            "Por ejemplo, el idioma español y principios del derecho civil."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Síntesis"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Concepto",
+            "Para recordar"
+          ],
+          "filas": [
+            [
+              "República",
+              "Cargos temporales y Senado"
+            ],
+            [
+              "Legión",
+              "Gran unidad del ejército"
+            ],
+            [
+              "Romanización",
+              "Difusión de la cultura romana"
+            ],
+            [
+              "Derecho romano",
+              "Base de muchos sistemas legales"
+            ]
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia. Referencias de alcance: Currículum Mineduc de Historia, Geografía y Ciencias Sociales 7.º básico, OA 7, y texto del estudiante SM."
+        }
+      ]
+    }
+  ]
+}

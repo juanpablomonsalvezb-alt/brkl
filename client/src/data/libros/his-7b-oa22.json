@@ -1,0 +1,383 @@
+{
+  "id": "his-7b-oa22",
+  "oaId": "his-7b-oa22",
+  "curso": "7.º Básico",
+  "asignatura": "Historia, Geografía y Ciencias Sociales",
+  "capituloEtiqueta": "Capítulo 13 · Acción humana e impactos en el medio",
+  "fuenteMineduc": "Currículum Mineduc, Historia, Geografía y Ciencias Sociales 7.º Básico, OA 22. Referencia: texto del estudiante SM.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Para comenzar",
+      "subtituloIndice": "De qué trata y qué vas a lograr",
+      "textoVoz": "Lo que hacemos deja huella en el ambiente, y el ambiente responde sobre nuestra vida.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "13",
+          "etiquetaUnidad": "Historia · OA 22",
+          "titulo": "Acción humana e impactos en el medio"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Lo que hacemos deja huella en el ambiente, y el ambiente responde sobre nuestra vida."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Formas de adaptación al medio.",
+            "Ejemplos de transformación del paisaje."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Reconocer impactos de la acción humana.",
+            "Explicar cómo el medio afecta a las personas.",
+            "Proponer medidas de cuidado y prevención."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un **impacto ambiental** es un cambio en el medio causado por la actividad humana. Puede ser positivo o negativo, local o global, rápido o acumulativo."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 13.1 · Mapa del capítulo",
+            "pie": "Ideas que se conectan.",
+            "nodos": [
+              {
+                "titulo": "Acción",
+                "detalle": "Producir, extraer, construir"
+              },
+              {
+                "titulo": "Impacto",
+                "detalle": "Cambio en el ambiente"
+              },
+              {
+                "titulo": "Respuesta",
+                "detalle": "Riesgos y cuidado"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "Un fenómeno natural se vuelve **desastre** cuando afecta gravemente a una población vulnerable."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Impactos",
+      "subtituloIndice": "Huellas en suelo, agua y aire",
+      "textoVoz": "Distintas actividades generan distintos efectos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Principales problemas"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Actividad",
+            "Posible impacto"
+          ],
+          "filas": [
+            [
+              "Tala sin reposición",
+              "Erosión y pérdida de especies"
+            ],
+            [
+              "Riego excesivo",
+              "Escasez de agua y salinización"
+            ],
+            [
+              "Industria y transporte",
+              "Contaminación del aire"
+            ],
+            [
+              "Expansión urbana",
+              "Pérdida de suelo agrícola y humedales"
+            ],
+            [
+              "Minería",
+              "Relaves y alto consumo de agua"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La quema de carbón, petróleo y gas aumenta los **gases de efecto invernadero** y es la causa principal del **cambio climático** actual."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Cadena causal",
+          "enunciado": "Se tala una ladera. ¿Qué puede ocurrir?",
+          "pasos": [
+            "El suelo pierde raíces que lo sujetan.",
+            "La lluvia lo arrastra.",
+            "Hay **erosión** y riesgo de aluvión aguas abajo."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "En la historia",
+      "subtituloIndice": "No es un problema nuevo",
+      "textoVoz": "Sociedades antiguas también degradaron su entorno.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejemplos"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En Mesopotamia el riego salinizó suelos. En el Mediterráneo, la tala para barcos y construcciones y el pastoreo favorecieron la erosión. En zonas mayas, la presión sobre bosques y suelos, junto con sequías, habría contribuido a la crisis de varias ciudades."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La diferencia actual está en la **escala**: la industria y una población de miles de millones permiten alterar procesos de todo el planeta."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué conviene usar «habría contribuido» al hablar de los mayas?",
+          "respuesta": "Porque es una explicación apoyada en evidencias, pero todavía discutida y combinada con otras causas."
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "El medio actúa",
+      "subtituloIndice": "Amenazas naturales",
+      "textoVoz": "La naturaleza también afecta a las sociedades.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Chile, país de riesgos"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Chile enfrenta **terremotos**, **tsunamis**, erupciones volcánicas, aluviones, incendios y sequías. En 79 d. C. la erupción del Vesubio sepultó Pompeya; en 2010 un gran terremoto y tsunami golpearon el centro y sur de Chile."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 13.2 · Del fenómeno al desastre",
+            "pie": "El daño depende de la preparación.",
+            "pasos": [
+              {
+                "etiqueta": "Amenaza",
+                "expresion": "sismo",
+                "detalle": "natural"
+              },
+              {
+                "etiqueta": "Condición",
+                "expresion": "vulnerabilidad",
+                "detalle": "construcción frágil"
+              },
+              {
+                "etiqueta": "Resultado",
+                "expresion": "desastre",
+                "detalle": "daños graves"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Comparar daños",
+          "enunciado": "Dos ciudades sufren un sismo parecido y una tiene menos daños.",
+          "pasos": [
+            "La amenaza fue similar.",
+            "Cambia la calidad de la construcción y la preparación.",
+            "La **vulnerabilidad** explica la diferencia."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Cuidado",
+      "subtituloIndice": "Desarrollo sostenible",
+      "textoVoz": "Usar sin hipotecar el futuro.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Idea clave"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "**Desarrollo sostenible** es satisfacer las necesidades presentes sin comprometer las de las generaciones futuras. Combina cuidado ambiental, bienestar social y economía."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 13.3 · Escalas de acción",
+            "pie": "Todos tienen una parte.",
+            "nodos": [
+              {
+                "titulo": "Persona",
+                "detalle": "ahorrar y reciclar"
+              },
+              {
+                "titulo": "Comunidad",
+                "detalle": "cuidar espacios comunes"
+              },
+              {
+                "titulo": "Estado",
+                "detalle": "leyes y fiscalización"
+              },
+              {
+                "titulo": "Mundo",
+                "detalle": "acuerdos entre países"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En Chile existen parques y reservas nacionales, evaluación de impacto ambiental para ciertos proyectos y leyes sobre reciclaje."
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Pensar que la responsabilidad es solo individual. Las decisiones de empresas y gobiernos tienen gran peso."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Prevenir",
+      "subtituloIndice": "Actuar antes de la emergencia",
+      "textoVoz": "Prevenir reduce riesgos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Plan básico"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Identificar las amenazas del lugar donde vives.",
+            "Conocer vías de evacuación y zonas seguras.",
+            "Preparar un bolso de emergencia con agua, linterna, radio y medicamentos.",
+            "Seguir información de organismos oficiales como SENAPRED."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Decidir en la costa",
+          "enunciado": "Un sismo fuerte te impide mantenerte en pie junto al mar.",
+          "pasos": [
+            "Es una señal de posible tsunami.",
+            "No se espera a ver el agua.",
+            "Se evacúa a la zona segura apenas termina el movimiento."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Qué relación hay entre cuidar el ambiente y reducir riesgos?",
+          "respuesta": "Conservar vegetación y humedales ayuda a frenar erosión e inundaciones."
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Practica",
+      "subtituloIndice": "Ejercicios para aplicar",
+      "textoVoz": "Responde en tu cuaderno antes de mirar las respuestas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejercicios"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Responde con oraciones completas y apoya cada afirmación con un dato del capítulo."
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Define impacto ambiental y da un ejemplo.",
+            "Explica una degradación ambiental en el pasado.",
+            "Diferencia amenaza y desastre.",
+            "¿Qué es el desarrollo sostenible?",
+            "Propón dos medidas de prevención para tu hogar."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Antes de revisar",
+          "parrafos": [
+            "Escribe primero tu respuesta completa. Luego compárala y corrige con otro color."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Respuestas",
+      "subtituloIndice": "Revisión y síntesis",
+      "textoVoz": "Compara tus respuestas y repasa la síntesis.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Cambio en el medio por actividad humana; por ejemplo, contaminación del aire.",
+            "Salinización de suelos en Mesopotamia.",
+            "La amenaza es el fenómeno posible; el desastre es el daño grave sobre una población vulnerable.",
+            "Satisfacer necesidades sin comprometer a las futuras generaciones.",
+            "Respuesta abierta: bolso de emergencia, zona segura, plan familiar."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Síntesis"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Concepto",
+            "Para recordar"
+          ],
+          "filas": [
+            [
+              "Impacto",
+              "Cambio causado por la actividad humana"
+            ],
+            [
+              "Vulnerabilidad",
+              "Condición que aumenta el daño"
+            ],
+            [
+              "Sostenibilidad",
+              "Cuidar el futuro"
+            ],
+            [
+              "Prevención",
+              "Actuar antes del desastre"
+            ]
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia. Referencias de alcance: Currículum Mineduc de Historia, Geografía y Ciencias Sociales 7.º básico, OA 22, y texto del estudiante SM."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,372 @@
+{
+  "id": "his-7b-oa18",
+  "oaId": "his-7b-oa18",
+  "curso": "7.º Básico",
+  "asignatura": "Historia, Geografía y Ciencias Sociales",
+  "capituloEtiqueta": "Capítulo 9 · Conceptos políticos ayer y hoy",
+  "fuenteMineduc": "Currículum Mineduc, Historia, Geografía y Ciencias Sociales 7.º Básico, OA 18. Referencia: texto del estudiante SM.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Para comenzar",
+      "subtituloIndice": "De qué trata y qué vas a lograr",
+      "textoVoz": "Usamos palabras antiguas como ciudadanía o república, pero su significado ha cambiado.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "9",
+          "etiquetaUnidad": "Historia · OA 18",
+          "titulo": "Conceptos políticos ayer y hoy"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Usamos palabras antiguas como ciudadanía o república, pero su significado ha cambiado."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "La democracia ateniense.",
+            "La república romana y los gremios medievales."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Definir ciudadanía, democracia, derecho, república, municipio y gremio.",
+            "Compararlos entre el pasado y el presente.",
+            "Reconocer continuidades y cambios."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un concepto tiene historia. Para comparar conviene preguntar siempre lo mismo: quiénes participan, quién decide y qué derechos existen."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 9.1 · Mapa del capítulo",
+            "pie": "Ideas que se conectan.",
+            "nodos": [
+              {
+                "titulo": "Origen",
+                "detalle": "Grecia, Roma, Edad Media"
+              },
+              {
+                "titulo": "Presente",
+                "detalle": "Instituciones de Chile"
+              },
+              {
+                "titulo": "Comparar",
+                "detalle": "Continuidad y cambio"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "Una **continuidad** es lo que permanece; un **cambio**, lo que se transforma. Los conceptos conservan un núcleo y amplían o modifican su alcance."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Ciudadanía",
+      "subtituloIndice": "De privilegio a derecho",
+      "textoVoz": "La ciudadanía se ha ampliado.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Quién es ciudadano"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En Atenas era ciudadano el varón libre hijo de atenienses. En Roma había grados de ciudadanía, que se extendió con el tiempo. En Chile, la Constitución señala que son ciudadanos los chilenos que han cumplido **18 años** y no han sido condenados a pena aflictiva."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Aspecto",
+            "Antigüedad",
+            "Hoy"
+          ],
+          "filas": [
+            [
+              "Mujeres",
+              "Sin voto",
+              "Con iguales derechos políticos"
+            ],
+            [
+              "Esclavitud",
+              "Existía",
+              "Prohibida"
+            ],
+            [
+              "Participación",
+              "Directa en Atenas",
+              "Sobre todo por representantes"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Continuidad y cambio",
+          "enunciado": "Compara ciudadanía ateniense y actual.",
+          "pasos": [
+            "Continuidad: permite participar en decisiones.",
+            "Cambio: hoy incluye a mujeres y no depende del origen familiar de dos padres.",
+            "El núcleo permanece y el alcance se **amplió**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Democracia",
+      "subtituloIndice": "Directa y representativa",
+      "textoVoz": "El modo de decidir cambió.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Gobernar entre muchos"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La democracia ateniense era **directa**: el ciudadano votaba las leyes en la asamblea. Las democracias actuales son principalmente **representativas**: se elige a presidentes, parlamentarios, alcaldes y concejales. Además se exige respeto a los derechos humanos, pluralismo y separación de poderes."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 9.2 · Decisión hoy",
+            "pie": "Delegación con control.",
+            "pasos": [
+              {
+                "etiqueta": "Voto",
+                "expresion": "ciudadanos",
+                "detalle": "eligen"
+              },
+              {
+                "etiqueta": "Gobierno",
+                "expresion": "representantes",
+                "detalle": "deciden"
+              },
+              {
+                "etiqueta": "Control",
+                "expresion": "tribunales y prensa",
+                "detalle": "fiscalizan"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué hoy no se reúne toda la población a votar cada ley?",
+          "respuesta": "Porque los países tienen millones de habitantes y asuntos complejos; se delega en representantes, con mecanismos directos para ciertos casos."
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Derecho",
+      "subtituloIndice": "Normas para convivir",
+      "textoVoz": "El derecho romano dejó una base duradera.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Del pretor a la Constitución"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El **derecho** es el conjunto de normas que regulan la convivencia y que la autoridad puede hacer cumplir. Roma las puso por escrito y distinguió entre asuntos públicos y privados. Pero reconocía distintos derechos según se fuera libre o esclavo, ciudadano o extranjero."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Hoy la **Constitución** es la norma de mayor jerarquía, y los **derechos humanos** pertenecen a toda persona por el hecho de serlo."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Aplicar",
+          "enunciado": "¿Qué principio romano reconoces en un juicio actual?",
+          "pasos": [
+            "El acusado puede defenderse.",
+            "Quien acusa debe probar.",
+            "Se mantiene la idea de un **debido proceso**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "República",
+      "subtituloIndice": "La cosa pública",
+      "textoVoz": "República alude a un gobierno que es de todos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Significados"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La palabra viene del latín «res publica», la cosa pública. En Roma implicaba no tener rey, cargos temporales y colegiados, pero el poder estaba muy concentrado en las familias poderosas. Chile es una **república democrática**: las autoridades se eligen, responden de sus actos y los poderes Ejecutivo, Legislativo y Judicial están separados."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Rasgo",
+            "Roma",
+            "Chile"
+          ],
+          "filas": [
+            [
+              "Jefatura",
+              "Dos cónsules anuales",
+              "Presidente por cuatro años"
+            ],
+            [
+              "Senado",
+              "Antiguos magistrados",
+              "Elegido por votación"
+            ],
+            [
+              "Participación",
+              "Desigual según riqueza",
+              "Un voto por persona"
+            ]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Creer que república y democracia son sinónimos. Puede haber repúblicas que no sean democráticas."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Municipio y gremio",
+      "subtituloIndice": "Lo local y el trabajo",
+      "textoVoz": "Dos instituciones cercanas a la vida diaria.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Municipio"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En Roma, el «municipium» era una ciudad incorporada que conservaba cierta administración propia. Las ciudades medievales también lograron gobiernos locales. Hoy en Chile la **municipalidad**, con alcalde y concejo, administra una comuna: aseo, salud primaria, educación municipal en algunos casos y áreas verdes."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Gremio"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El **gremio medieval** controlaba un oficio y podía impedir que otros lo ejercieran. Las **asociaciones gremiales** y sindicatos actuales representan intereses de sus miembros, pero la afiliación es voluntaria y no tienen monopolio del trabajo."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Comparar gremios",
+          "enunciado": "Un colegio profesional y un gremio medieval.",
+          "pasos": [
+            "Semejanza: reúnen personas de una actividad.",
+            "Diferencia: hoy no se exige pertenecer a uno para tener libertad de trabajar.",
+            "Cambió su poder de **regulación**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Practica",
+      "subtituloIndice": "Ejercicios para aplicar",
+      "textoVoz": "Responde en tu cuaderno antes de mirar las respuestas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejercicios"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Responde con oraciones completas y apoya cada afirmación con un dato del capítulo."
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Compara quién era ciudadano en Atenas y quién lo es hoy en Chile.",
+            "Diferencia democracia directa y representativa.",
+            "¿De dónde viene la palabra república?",
+            "¿Qué hace una municipalidad?",
+            "Señala una continuidad y un cambio entre gremios medievales y actuales."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Antes de revisar",
+          "parrafos": [
+            "Escribe primero tu respuesta completa. Luego compárala y corrige con otro color."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Respuestas",
+      "subtituloIndice": "Revisión y síntesis",
+      "textoVoz": "Compara tus respuestas y repasa la síntesis.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Atenas: varones libres de padres atenienses; Chile: chilenos desde los 18 años sin pena aflictiva.",
+            "Directa: se vota cada decisión; representativa: se eligen autoridades.",
+            "Del latín res publica, la cosa pública.",
+            "Administra la comuna y presta servicios locales.",
+            "Continuidad: agrupan un sector; cambio: afiliación voluntaria sin monopolio."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Síntesis"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Concepto",
+            "Para recordar"
+          ],
+          "filas": [
+            [
+              "Ciudadanía",
+              "Pertenencia con derechos y deberes"
+            ],
+            [
+              "República",
+              "Gobierno de lo público con poderes limitados"
+            ],
+            [
+              "Municipio",
+              "Gobierno local"
+            ],
+            [
+              "Gremio",
+              "Asociación por actividad"
+            ]
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia. Referencias de alcance: Currículum Mineduc de Historia, Geografía y Ciencias Sociales 7.º básico, OA 18, y texto del estudiante SM."
+        }
+      ]
+    }
+  ]
+}

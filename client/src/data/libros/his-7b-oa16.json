@@ -1,0 +1,390 @@
+{
+  "id": "his-7b-oa16",
+  "oaId": "his-7b-oa16",
+  "curso": "7.º Básico",
+  "asignatura": "Historia, Geografía y Ciencias Sociales",
+  "capituloEtiqueta": "Capítulo 8 · Legados en las culturas latinoamericanas",
+  "fuenteMineduc": "Currículum Mineduc, Historia, Geografía y Ciencias Sociales 7.º Básico, OA 16. Referencia: texto del estudiante SM.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Para comenzar",
+      "subtituloIndice": "De qué trata y qué vas a lograr",
+      "textoVoz": "Lo que comemos, hablamos y celebramos hoy reúne herencias de muchas sociedades.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "8",
+          "etiquetaUnidad": "Historia · OA 16",
+          "titulo": "Legados en las culturas latinoamericanas"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Lo que comemos, hablamos y celebramos hoy reúne herencias de muchas sociedades."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Aportes de Grecia y Roma.",
+            "Rasgos de mayas y aztecas."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Identificar legados indígenas, europeos y africanos.",
+            "Reconocerlos en expresiones actuales.",
+            "Explicar la idea de mestizaje cultural."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Una **cultura** incluye lenguas, creencias, técnicas, artes y costumbres. En América Latina esas expresiones surgen del encuentro, muchas veces violento y desigual, entre pueblos originarios, europeos y africanos, a los que luego se sumaron otras migraciones."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 8.1 · Mapa del capítulo",
+            "pie": "Ideas que se conectan.",
+            "nodos": [
+              {
+                "titulo": "Indígena",
+                "detalle": "Lenguas, cultivos, saberes"
+              },
+              {
+                "titulo": "Europeo",
+                "detalle": "Idioma, derecho, religión"
+              },
+              {
+                "titulo": "Africano",
+                "detalle": "Ritmos, sabores, palabras"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "Un **legado** es una herencia que sigue viva y se transforma. Lo latinoamericano es una **confluencia**, no una suma de piezas separadas."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Lengua",
+      "subtituloIndice": "Palabras que viajaron",
+      "textoVoz": "El español reúne voces de muchos orígenes.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Hablar es heredar"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El español y el portugués vienen del **latín**. En América incorporaron voces originarias: del náhuatl, tomate y chocolate; del quechua, cancha y poncho; del mapudungun, pichintún y laucha; del taíno, huracán y canoa."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El español tiene además muchas palabras de origen **árabe**, como almohada o azúcar, por la larga presencia musulmana en España, y términos de origen griego como democracia."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Palabra",
+            "Procedencia"
+          ],
+          "filas": [
+            [
+              "Chocolate",
+              "Náhuatl"
+            ],
+            [
+              "Choclo",
+              "Quechua"
+            ],
+            [
+              "Guata",
+              "Mapudungun"
+            ],
+            [
+              "Aceite",
+              "Árabe"
+            ],
+            [
+              "Escuela",
+              "Griego a través del latín"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Rastrear una frase",
+          "enunciado": "«Comí choclo con aceite». ¿Qué herencias aparecen?",
+          "pasos": [
+            "Choclo es voz quechua.",
+            "Aceite es voz árabe.",
+            "La oración muestra **confluencia** de legados."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Alimentos",
+      "subtituloIndice": "Una mesa mezclada",
+      "textoVoz": "La cocina combina productos de varios continentes.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Intercambio de productos"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "América aportó al mundo maíz, papa, tomate, porotos, zapallo, ají y cacao. Desde Europa, Asia y África llegaron trigo, arroz, vid, caña de azúcar, café, vacunos, cerdos y gallinas. Este traslado se conoce como **intercambio colombino**."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 8.2 · Receta mestiza: la cazuela",
+            "pie": "Ingredientes de dos mundos.",
+            "pasos": [
+              {
+                "etiqueta": "América",
+                "expresion": "papa y zapallo",
+                "detalle": "y choclo"
+              },
+              {
+                "etiqueta": "Europa",
+                "expresion": "carne de vacuno",
+                "detalle": "o de ave"
+              },
+              {
+                "etiqueta": "Resultado",
+                "expresion": "cazuela",
+                "detalle": "plato actual"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El mismo intercambio llevó a América enfermedades como la viruela, que causaron una enorme mortandad entre la población originaria."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Puede un plato ser considerado propio si usa ingredientes de otros continentes?",
+          "respuesta": "Sí. La identidad está en la forma en que una comunidad los combina, cocina y comparte."
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Fiestas y creencias",
+      "subtituloIndice": "Celebraciones",
+      "textoVoz": "Muchas fiestas unen ritos de distinto origen.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Sincretismo"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Se llama **sincretismo** a la mezcla de creencias o ritos de distintas tradiciones. La fiesta de **La Tirana**, en Tarapacá, honra a la Virgen del Carmen con bailes de raíces andinas y otras influencias. En México, el Día de Muertos enlaza ideas prehispánicas con el calendario católico."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Pueblos originarios celebran también sus propias fiestas, como el **We Tripantu** mapuche, asociado al solsticio de invierno."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Analizar una fiesta",
+          "enunciado": "¿Qué observar para reconocer legados en una celebración?",
+          "pasos": [
+            "La fecha y el motivo.",
+            "La música, la vestimenta y la comida.",
+            "El origen de cada elemento y cómo cambió."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Arte y saberes",
+      "subtituloIndice": "Música, técnica y arquitectura",
+      "textoVoz": "Las expresiones artísticas muestran muchas raíces.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Aportes diversos"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "De África, traída por la fuerza mediante la trata de personas esclavizadas, provienen ritmos y tambores presentes en la samba, la cumbia o el candombe. De Europa llegaron la guitarra y formas de plazas e iglesias. De los pueblos originarios persisten tejidos, cerámica, cultivo en terrazas y conocimiento de plantas."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 8.3 · Dónde buscar legados",
+            "pie": "Pistas en la vida diaria.",
+            "nodos": [
+              {
+                "titulo": "Música",
+                "detalle": "instrumentos y ritmos"
+              },
+              {
+                "titulo": "Oficios",
+                "detalle": "tejido y cerámica"
+              },
+              {
+                "titulo": "Ciudad",
+                "detalle": "plaza y damero"
+              },
+              {
+                "titulo": "Leyes",
+                "detalle": "herencia romana"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Presentar lo indígena o lo africano solo como pasado. Son comunidades **vivas** que crean cultura hoy."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Método",
+      "subtituloIndice": "Reconocer un legado",
+      "textoVoz": "Hay que describir, rastrear y explicar.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Tres pasos"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Describe la expresión actual.",
+            "Rastrea su origen con una fuente confiable.",
+            "Explica qué se conserva y qué cambió."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Aplicar el método",
+          "enunciado": "El mote con huesillos.",
+          "pasos": [
+            "Es una bebida popular chilena.",
+            "El mote es de trigo, de origen asiático traído por europeos, y su nombre es quechua; el durazno llegó de Asia vía Europa.",
+            "Une lengua andina y productos llegados con la colonización."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "También el calendario, los números que usamos, de origen indio y transmitidos por los árabes, y el alfabeto latino muestran que nuestra cultura participa de herencias mucho más amplias."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Un legado se mantiene idéntico?",
+          "respuesta": "No. Cada generación lo adapta: cambian materiales, sentidos y usos."
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Practica",
+      "subtituloIndice": "Ejercicios para aplicar",
+      "textoVoz": "Responde en tu cuaderno antes de mirar las respuestas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejercicios"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Responde con oraciones completas y apoya cada afirmación con un dato del capítulo."
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Da una palabra de origen indígena y una de origen árabe.",
+            "¿Qué fue el intercambio colombino? Incluye un efecto negativo.",
+            "Define sincretismo con un ejemplo.",
+            "Señala un aporte africano.",
+            "Aplica los tres pasos a una comida de tu casa."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Antes de revisar",
+          "parrafos": [
+            "Escribe primero tu respuesta completa. Luego compárala y corrige con otro color."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Respuestas",
+      "subtituloIndice": "Revisión y síntesis",
+      "textoVoz": "Compara tus respuestas y repasa la síntesis.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Por ejemplo choclo (quechua) y aceite (árabe).",
+            "Traslado de especies y enfermedades entre continentes; la viruela diezmó a la población originaria.",
+            "Mezcla de ritos o creencias; La Tirana.",
+            "Ritmos y tambores presentes en la samba o la cumbia.",
+            "Respuesta abierta: describir, rastrear origen y explicar continuidad y cambio."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Síntesis"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Concepto",
+            "Para recordar"
+          ],
+          "filas": [
+            [
+              "Legado",
+              "Herencia que sigue viva"
+            ],
+            [
+              "Mestizaje",
+              "Mezcla biológica y cultural"
+            ],
+            [
+              "Sincretismo",
+              "Fusión de creencias"
+            ],
+            [
+              "Intercambio colombino",
+              "Traslado entre continentes"
+            ]
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia. Referencias de alcance: Currículum Mineduc de Historia, Geografía y Ciencias Sociales 7.º básico, OA 16, y texto del estudiante SM."
+        }
+      ]
+    }
+  ]
+}
