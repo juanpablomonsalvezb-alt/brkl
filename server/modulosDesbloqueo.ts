@@ -13,6 +13,7 @@ import { buscarClave4bServidor } from "./claves4bServidor";
 import { buscarClave3bServidor } from "./claves3bServidor";
 import { buscarClave7bServidor } from "./claves7bServidor";
 import { buscarClave8bServidor } from "./claves8bServidor";
+import { buscarClave1mServidor } from "./claves1mServidor";
 
 export const evaluarPruebaModuloSchema = z.object({
   levelSubjectId: z.string().min(1),
@@ -71,7 +72,7 @@ async function resolverRespuestaCorrecta(
     if (ej?.respuestaCorrecta) return ej.respuestaCorrecta;
   }
 
-  const clave5b = buscarClave5bServidor(preguntaId) ?? buscarClave6bServidor(preguntaId) ?? buscarClave4bServidor(preguntaId) ?? buscarClave3bServidor(preguntaId) ?? buscarClave7bServidor(preguntaId) ?? buscarClave8bServidor(preguntaId);
+  const clave5b = buscarClave5bServidor(preguntaId) ?? buscarClave6bServidor(preguntaId) ?? buscarClave4bServidor(preguntaId) ?? buscarClave3bServidor(preguntaId) ?? buscarClave7bServidor(preguntaId) ?? buscarClave8bServidor(preguntaId) ?? buscarClave1mServidor(preguntaId);
   if (clave5b) return clave5b.correcta;
 
   const qRes = await client.execute({
