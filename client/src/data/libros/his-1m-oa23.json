@@ -1,0 +1,334 @@
+{
+  "id": "his-1m-oa23",
+  "oaId": "his-1m-oa23",
+  "curso": "1.º Medio",
+  "asignatura": "Historia, Geografía y Ciencias Sociales",
+  "capituloEtiqueta": "OA 23 · Módulo 3 · Cambio de siglo en Chile",
+  "fuenteMineduc": "Referencia curricular: manual escolar de Historia, Geografía y Ciencias Sociales para primero medio (Mineduc / Santillana), guías docentes (tomos 1 y 2) y temario oficial de exámenes libres. Redacción, síntesis históricas y actividades de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Un mismo problema social, cinco respuestas políticas",
+      "subtituloIndice": "Ruta del objetivo",
+      "textoVoz": "Un mismo problema social, cinco respuestas políticas. Compara los fundamentos y propuestas del liberalismo, socialcristianismo, socialismo, comunismo y anarquismo frente a la cuestión social y otros conflictos contemporáneos..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "23",
+          "etiquetaUnidad": "Módulo 3 · Cambio de siglo en Chile · OA 23",
+          "titulo": "Respuestas políticas e ideológicas frente a la cuestión social"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los problemas profundos de una sociedad nunca generan una única solución automática: distintas corrientes políticas los diagnostican de manera diferente según sus valores sobre la libertad, la igualdad, la propiedad y el papel del Estado. La cuestión social en Chile y el mundo es el ejemplo clásico de esa pluralidad."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Qué evalúa el OA 23",
+          "parrafos": [
+            "Compararás las posturas y fundamentos del socialcristianismo, liberalismo, anarquismo, comunismo y socialismo frente a la cuestión social y trasladarás ese análisis a debates actuales."
+          ]
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Ejes de estudio"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Por qué los conflictos sociales suscitan proyectos políticos rivales.",
+            "Comparación sistemática de las cinco grandes corrientes ideológicas.",
+            "Expresiones concretas en el Chile de comienzos del siglo XX (Rerum Novarum, POS, mutualismo, reformas).",
+            "Vigencia del debate plural en democracia actual."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Cuadro comparativo frente a la cuestión social",
+      "subtituloIndice": "Las cinco corrientes",
+      "textoVoz": "Cuadro comparativo frente a la cuestión social. Las cinco corrientes.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cuadro comparativo frente a la cuestión social"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Cinco respuestas ideológicas ante la cuestión social"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Corriente",
+            "Diagnóstico del problema",
+            "Rol del Estado / Propiedad",
+            "Propuesta central"
+          ],
+          "filas": [
+            [
+              "Liberalismo",
+              "Falta de iniciativa individual, educación y crecimiento económico.",
+              "Estado mínimo; defensa de propiedad privada y mercado.",
+              "Educación, caridad privada y reformas graduales sin trabar el mercado."
+            ],
+            [
+              "Socialcristianismo",
+              "Abuso del capitalismo sin ética ni justicia social (Encíclica Rerum Novarum, 1891).",
+              "Estado protector subsidiario; propiedad con función social.",
+              "Salario justo, descanso dominical, sindicatos pacíficos y cooperación entre clases."
+            ],
+            [
+              "Socialismo",
+              "Desigualdad estructural generada por el capitalismo industrial.",
+              "Estado activo que regula, redistribuye o socializa sectores clave.",
+              "Leyes laborales fuertes, derechos sociales y representación parlamentaria obrera."
+            ],
+            [
+              "Comunismo",
+              "Explotación inherente a la propiedad privada de los medios de producción (Marx/Lenin).",
+              "Transformación revolucionaria y propiedad colectiva/estatal.",
+              "Superar el capitalismo mediante revolución proletaria y sociedad sin clases."
+            ],
+            [
+              "Anarquismo",
+              "Toda autoridad (Estado, capital e Iglesia) oprime la libertad humana.",
+              "Rechazo total al Estado y a los partidos electorales.",
+              "Acción directa, huelga general y autogestión comunitaria libre."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Cómo se expresaron estas corrientes en el debate nacional",
+      "subtituloIndice": "En Chile de 1900",
+      "textoVoz": "Cómo se expresaron estas corrientes en el debate nacional. En Chile de 1900.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cómo se expresaron estas corrientes en el debate nacional"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 1 · Expresiones locales de las corrientes en Chile",
+            "pie": "El debate parlamentario, eclesiástico y obrero dio origen al sistema de partidos chileno del siglo XX.",
+            "nodos": [
+              {
+                "titulo": "Encíclica Rerum Novarum (1891)",
+                "detalle": "Impulsada por el papa León XIII, inspiró en Chile a sectores conservadores sociales y más tarde a figuras como Alberto Hurtado y la Falange."
+              },
+              {
+                "titulo": "Partido Obrero Socialista (1912)",
+                "detalle": "Fundado por Luis Emilio Recabarren en Iquique; en 1922 pasó a ser el Partido Comunista de Chile."
+              },
+              {
+                "titulo": "Sociedades de resistencia anarquistas",
+                "detalle": "Activas entre portuarios, zapateros e imprenteros, defendiendo la huelga directa sin entrar al Parlamento."
+              },
+              {
+                "titulo": "Liberalismo reformista",
+                "detalle": "Sectores liberales y radicales aceptaron gradualmente leyes laborales y educación estatal para evitar estallidos sociales."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Proyección hacia los conflictos actuales",
+      "subtituloIndice": "Pluralismo democrático",
+      "textoVoz": "Proyección hacia los conflictos actuales. Pluralismo democrático.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Proyección hacia los conflictos actuales"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Hoy, frente a desafíos como pensiones, salud, cambio climático o vivienda, siguen conviviendo visiones que confían más en la iniciativa privada y los incentivos de mercado, visiones que priorizan derechos universales garantizados por el Estado y enfoques comunitarios o cooperativos. Comprender sus fundamentos permite debatir con respeto y argumentos."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Analizar sin caricaturas",
+          "parrafos": [
+            "Comparar ideologías históricamente exige identificar primero qué valor prioriza cada una (libertad individual, dignidad moral, igualdad material o autonomía sin Estado) antes de evaluar sus límites."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Identificar una corriente a partir de una fuente histórica",
+      "subtituloIndice": "Modelamiento",
+      "textoVoz": "Identificar una corriente a partir de una fuente histórica. Modelamiento.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Identificar una corriente a partir de una fuente histórica"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Lectura de un extracto de 1905",
+          "enunciado": "'No pedimos limosna ni confiamos en diputados ni ministros; solo la huelga directa y la libre asociación sin patrones ni gobierno liberarán al trabajador.'",
+          "pasos": [
+            "Pistas clave: rechazo simultáneo a diputados/gobierno (Estado) y patrones (capital), más defensa de la acción directa.",
+            "Corriente identificada: anarquismo."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Lectura de otro extracto de 1908",
+          "enunciado": "'El capital no puede existir sin el trabajo ni el trabajo sin el capital; es deber moral del patrono pagar un salario justo y del Estado amparar al débil.'",
+          "pasos": [
+            "Pistas clave: armonía entre capital y trabajo, deber moral y protección estatal inspirada en la doctrina social de la Iglesia.",
+            "Corriente identificada: socialcristianismo."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Mapa rápido de comparación política",
+      "subtituloIndice": "Síntesis visual",
+      "textoVoz": "Mapa rápido de comparación política. Síntesis visual.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Mapa rápido de comparación política"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 2 · Cómo distinguir las cinco posturas en una fuente",
+            "pie": "Fíjate siempre en tres pistas: su postura frente al Estado, la propiedad y el método de cambio.",
+            "pasos": [
+              {
+                "etiqueta": "Sin Estado",
+                "expresion": "Anarquismo",
+                "detalle": "Rechaza Estado, elecciones y propiedad capitalista; usa acción directa."
+              },
+              {
+                "etiqueta": "Revolución",
+                "expresion": "Comunismo",
+                "detalle": "Propone superar el capitalismo y socializar los medios de producción."
+              },
+              {
+                "etiqueta": "Reforma social",
+                "expresion": "Socialismo",
+                "detalle": "Busca derechos sociales, leyes laborales y redistribución vía Estado."
+              },
+              {
+                "etiqueta": "Ética / Mercado",
+                "expresion": "Socialcr. / Liberal.",
+                "detalle": "Socialcristianismo exige salario justo moral; liberalismo prioriza libertad de mercado."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Confusiones frecuentes al comparar ideologías",
+      "subtituloIndice": "Errores frecuentes",
+      "textoVoz": "Confusiones frecuentes al comparar ideologías. Errores frecuentes.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Confusiones frecuentes al comparar ideologías"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Errores comunes y precisión conceptual"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Error común",
+            "Aclaración precisa"
+          ],
+          "filas": [
+            [
+              "Confundir anarquismo con comunismo",
+              "El comunismo plantea conquistar y usar el Estado para transformar la economía; el anarquismo rechaza toda forma de Estado."
+            ],
+            [
+              "Pensar que toda la Iglesia defendía el capitalismo sin límites",
+              "Desde Rerum Novarum (1891) el socialcristianismo criticó los abusos laborales y exigió salario justo."
+            ],
+            [
+              "Creer que el liberalismo nunca evolucionó",
+              "Aunque el liberalismo clásico defendía mínima intervención, vertientes reformistas aceptaron leyes sociales y educación pública."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Ejercicios de comparación política",
+      "subtituloIndice": "Práctica",
+      "textoVoz": "Ejercicios de comparación política. Práctica.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejercicios de comparación política"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Responde con fundamento"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "¿Cuál es la diferencia fundamental entre la postura del anarquismo y la del socialismo respecto del rol del Estado?",
+            "¿Qué documento eclesiástico de 1891 dio impulso internacional al socialcristianismo frente a la cuestión social?",
+            "Explica cómo fundamentaba el liberalismo clásico su rechazo inicial a que el Estado regulara salarios y contratos.",
+            "¿Por qué se afirma que la cuestión social impulsó la transformación del sistema de partidos políticos en Chile?",
+            "Elige un problema actual (vivienda, transporte o salud) y describe brevemente dos enfoques políticos distintos para enfrentarlo."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Verifica tus respuestas",
+      "subtituloIndice": "Solucionario y cierre",
+      "textoVoz": "Verifica tus respuestas. Solucionario y cierre.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Verifica tus respuestas"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Pauta de verificación"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "El anarquismo rechaza toda existencia del Estado y la participación electoral, promoviendo autogestión y acción directa; el socialismo utiliza la acción política y estatal para redistribuir riqueza y garantizar derechos.",
+            "La encíclica Rerum Novarum emitida por León XIII en el año 1891.",
+            "Sostenía que el contrato laboral era un acuerdo privado entre individuos libres y que la intervención estatal interfería en la libertad de mercado y propiedad.",
+            "Porque surgieron partidos obreros y reformistas (Demócrata, POS/Comunista, Radical) que rompieron el monopolio de conservadores y liberales oligárquicos.",
+            "Ejemplo válido en vivienda: un enfoque liberal prioriza subsidios e incentivos a constructoras privadas; un enfoque social prioriza construcción pública directa y regulación de arriendos."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Cierre del OA 23",
+          "parrafos": [
+            "Reconocer la diversidad de respuestas políticas ante problemas comunes es esencial para participar críticamente en una sociedad democrática."
+          ]
+        }
+      ]
+    }
+  ]
+}

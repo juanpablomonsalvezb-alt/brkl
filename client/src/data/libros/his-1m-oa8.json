@@ -1,0 +1,332 @@
+{
+  "id": "his-1m-oa8",
+  "oaId": "his-1m-oa8",
+  "curso": "1.º Medio",
+  "asignatura": "Historia, Geografía y Ciencias Sociales",
+  "capituloEtiqueta": "OA 08 · Módulo 2 · República de Chile siglo XIX",
+  "fuenteMineduc": "Referencia curricular: manual escolar de Historia, Geografía y Ciencias Sociales para primero medio (Mineduc / Santillana), guías docentes (tomos 1 y 2) y temario oficial de exámenes libres. Redacción, síntesis históricas y actividades de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Cómo Chile construyó un orden republicano estable",
+      "subtituloIndice": "Ruta del objetivo",
+      "textoVoz": "Cómo Chile construyó un orden republicano estable. Analiza el debate político entre bandos en las décadas de 1820, la guerra civil de 1829-1830 (Lircay), el pensamiento portaliano y la institucionalidad de la Constitución de 1833..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "08",
+          "etiquetaUnidad": "Módulo 2 · República de Chile siglo XIX · OA 08",
+          "titulo": "Formación de la República de Chile y Constitución de 1833"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Tras la abdicación de Bernardo O'Higgins en 1823, Chile vivió un intenso período de aprendizaje político (1823-1830) donde distintas facciones debatieron qué Constitución y modelo de gobierno convenían al joven país. Esa disputa culminó en el enfrentamiento de Lircay (1830) y en la consolidación conservadora expresada en la Constitución de 1833."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Qué evalúa el OA 08",
+          "parrafos": [
+            "Distinguirás a los bandos políticos de la década de 1820 (pipiolos, pelucones, federalistas, estanqueros, o'higginistas), el rol de Ramón Freire y Diego Portales, y las características centrales de la Constitución de 1833."
+          ]
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Ejes de estudio"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Facciones políticas de los años 1820 y ensayos constitucionales (1823, 1826, 1828).",
+            "Guerra civil de 1829-1830, batalla de Lircay y ascenso conservador.",
+            "Ideario de Diego Portales: autoridad fuerte, impersonal y orden público.",
+            "Constitución de 1833: presidencialismo, ciudadanía censitaria y larga estabilidad."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Distintas visiones sobre cómo organizar Chile (1823-1830)",
+      "subtituloIndice": "Facciones y ensayos",
+      "textoVoz": "Distintas visiones sobre cómo organizar Chile (1823-1830). Facciones y ensayos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Distintas visiones sobre cómo organizar Chile (1823-1830)"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Actores políticos de la organización republicana"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Bando",
+            "Orientación principal",
+            "Propuesta clave"
+          ],
+          "filas": [
+            [
+              "Pipiolos (liberales)",
+              "Mayor libertad política y equilibrio de poderes.",
+              "Fortalecer el Congreso y limitar privilegios heredados (Constitución de 1828)."
+            ],
+            [
+              "Federalistas",
+              "Autonomía para las provincias (José Miguel Infante).",
+              "Descentralizar mediante asambleas provinciales (Leyes Federales de 1826)."
+            ],
+            [
+              "Pelucones (conservadores)",
+              "Orden, tradición y vínculo con la Iglesia católica.",
+              "Ejecutivo fuerte respaldado por la aristocracia terrateniente."
+            ],
+            [
+              "Estanqueros",
+              "Orden autoritario y estabilidad económica (Diego Portales).",
+              "Gobierno pragmático y enérgico que sometiera a los caudillos."
+            ],
+            [
+              "O'higginistas",
+              "Regreso de Bernardo O'Higgins.",
+              "Restaurar un liderazgo personal fuerte para frenar la inestabilidad."
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Por qué se habla de 'ensayos' y no solo de 'anarquía'",
+          "parrafos": [
+            "La historiografía actual valora 1823-1830 como un período de aprendizaje institucional (con avances como la abolición definitiva de la esclavitud en 1823 bajo Ramón Freire), más que un mero caos sin sentido."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "El triunfo conservador y el orden portaliano",
+      "subtituloIndice": "Lircay y Portales",
+      "textoVoz": "El triunfo conservador y el orden portaliano. Lircay y Portales.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "El triunfo conservador y el orden portaliano"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La coalición de pelucones, estanqueros y o'higginistas derrotó a los liberales (pipiolos) en la batalla de Lircay (abril de 1830). Desde el ministerio, Diego Portales promovió un Estado impersonal, fuerte y respetado por todos, subordinando a las fuerzas armadas al poder civil mediante la Guardia Nacional y la disciplina institucional."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 1 · Pilares de la Constitución de 1833",
+            "pie": "Redactada principalmente por Mariano Egaña y Manuel José Gandarillas, rigió durante más de 90 años (hasta 1925).",
+            "nodos": [
+              {
+                "titulo": "Ejecutivo muy fuerte",
+                "detalle": "Presidente elegido por 5 años con reelección inmediata (decenios), facultades extraordinarias, estado de sitio y veto."
+              },
+              {
+                "titulo": "Voto censitario",
+                "detalle": "Sufragio restringido a hombres mayores de 25 años (21 si casados), alfabetizados y con propiedad o renta."
+              },
+              {
+                "titulo": "Estado unitario y católico",
+                "detalle": "Gobierno centralizado con intendentes nombrados por el Presidente y religión católica como oficial con exclusión del culto público de otras."
+              },
+              {
+                "titulo": "Herramientas del Congreso",
+                "detalle": "Aunque débil al inicio, conservó las 'leyes periódicas' (presupuesto, contribuciones y fuerzas armadas), clave para su posterior ascenso."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Factores de la consolidación republicana chilena",
+      "subtituloIndice": "Estabilidad relativa",
+      "textoVoz": "Factores de la consolidación republicana chilena. Estabilidad relativa.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Factores de la consolidación republicana chilena"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "A diferencia de varios países vecinos azotados por guerras civiles crónicas, Chile alcanzó una notable estabilidad institucional desde 1831 (gobiernos de Prieto, Bulnes y Montt). Ello se explicó por la cohesión de la élite terrateniente, la geografía compacta del valle central, el sometimiento del ejército al poder civil y el dinamismo económico de la minería de plata (Chañarcillo) y la exportación de trigo."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Las leyes periódicas como contrapeso",
+          "enunciado": "Aunque la Constitución de 1833 daba enormes poderes al Presidente, el Congreso debía aprobar periódicamente el presupuesto de la nación.",
+          "pasos": [
+            "Si el Congreso rechazaba las leyes periódicas, el gobierno quedaba sin autorización para cobrar impuestos ni gastar.",
+            "Desde los años 1850 los sectores liberales usaron esa herramienta para fiscalizar ministros y limitar el autoritarismo presidencial."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Comparando proyectos constitucionales",
+      "subtituloIndice": "Modelamiento",
+      "textoVoz": "Comparando proyectos constitucionales. Modelamiento.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Comparando proyectos constitucionales"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Constitución liberal de 1828 vs. conservadora de 1833",
+          "enunciado": "Compara cómo concebía cada carta el equilibrio entre Presidente y Congreso.",
+          "pasos": [
+            "La Constitución de 1828 buscaba equilibrar poderes, prohibía la reelección presidencial inmediata y daba espacio a asambleas provinciales.",
+            "La Constitución de 1833 concentró atribuciones en el Presidente, permitió su reelección inmediata y reafirmó un Estado estrictamente centralizado."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Línea de tiempo de la organización republicana",
+      "subtituloIndice": "Síntesis visual",
+      "textoVoz": "Línea de tiempo de la organización republicana. Síntesis visual.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Línea de tiempo de la organización republicana"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "linea_tiempo",
+            "rotulo": "Figura 2 · De la abdicación de O'Higgins a la estabilidad de 1833",
+            "pie": "En una década Chile pasó de ensayos alternativos a un marco institucional duradero.",
+            "hitos": [
+              {
+                "fecha": "1823",
+                "titulo": "Constitución moralista y fin de la esclavitud",
+                "detalle": "Abdicación de O'Higgins; gobierno de Ramón Freire abole totalmente la esclavitud."
+              },
+              {
+                "fecha": "1826-1828",
+                "titulo": "Leyes Federales y Constitución de 1828",
+                "detalle": "Intentos descentralizador y liberal por organizar la república."
+              },
+              {
+                "fecha": "1830",
+                "titulo": "Batalla de Lircay",
+                "detalle": "Triunfo de la coalición conservadora-estanquera liderada políticamente por Portales."
+              },
+              {
+                "fecha": "1833",
+                "titulo": "Constitución de 1833",
+                "detalle": "Promulgación del marco presidencialista que rigió hasta 1925."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Confusiones habituales sobre 1823-1833",
+      "subtituloIndice": "Errores frecuentes",
+      "textoVoz": "Confusiones habituales sobre 1823-1833. Errores frecuentes.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Confusiones habituales sobre 1823-1833"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Errores comunes y precisión histórica"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Error común",
+            "Aclaración histórica"
+          ],
+          "filas": [
+            [
+              "Creer que Diego Portales fue Presidente de Chile",
+              "Nunca fue Presidente; ejerció como ministro clave bajo la presidencia de José Joaquín Prieto."
+            ],
+            [
+              "Pensar que la Constitución de 1833 estableció sufragio universal",
+              "Impuso voto censitario restringido a una minoría masculina con patrimonio y lectura."
+            ],
+            [
+              "Asumir que entre 1823 y 1830 no hubo logros políticos",
+              "Se consolidó la soberanía nacional (Chiloé en 1826), se abolió la esclavitud y se debatieron principios republicanos."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Ejercicios sobre la organización republicana",
+      "subtituloIndice": "Práctica",
+      "textoVoz": "Ejercicios sobre la organización republicana. Práctica.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejercicios sobre la organización republicana"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Resuelve con precisión"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Compara en dos líneas las propuestas principales de pipiolos y pelucones en la década de 1820.",
+            "¿Por qué la batalla de Lircay (1830) constituyó un quiebre decisivo en la vida política chilena decimonónica?",
+            "Menciona tres características institucionales de la Constitución de 1833.",
+            "¿Qué requisitos exigía la ciudadanía política bajo la Constitución de 1833?",
+            "Señala dos elementos que permitieron la relativa estabilidad institucional de Chile tras 1831 en comparación con otros países de la región."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Verifica tus respuestas",
+      "subtituloIndice": "Solucionario y cierre",
+      "textoVoz": "Verifica tus respuestas. Solucionario y cierre.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Verifica tus respuestas"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Pauta de verificación"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Los pipiolos (liberales) buscaban ampliar libertades individuales y fortalecer al Congreso; los pelucones (conservadores) priorizaban un Ejecutivo fuerte, el orden tradicional y la alianza con la Iglesia.",
+            "Porque puso fin a la supremacía liberal de los años 1820 y permitió el ascenso del proyecto conservador-portaliano que dominó durante tres décadas.",
+            "Presidencialismo fuerte con reelección inmediata, Estado unitario centralizado, voto censitario, religión católica oficial y existencia de leyes periódicas en el Congreso.",
+            "Ser hombre, mayor de 25 años (o 21 si casado), saber leer y escribir y acreditar propiedad inmueble, capital o renta mínima.",
+            "Cohesión de la élite gobernante, subordinación militar al poder civil, marco constitucional duradero y expansión de exportaciones mineras y agrícolas."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Cierre del OA 08",
+          "parrafos": [
+            "La Constitución de 1833 otorgó estabilidad temprana al Estado chileno, aunque sobre una base altamente centralizada y excluyente que luego fue reformada gradualmente."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,327 @@
+{
+  "id": "his-1m-oa3",
+  "oaId": "his-1m-oa3",
+  "curso": "1.º Medio",
+  "asignatura": "Historia, Geografía y Ciencias Sociales",
+  "capituloEtiqueta": "OA 03 · Módulo 1 · Siglo XIX y Estado-nación",
+  "fuenteMineduc": "Referencia curricular: manual escolar de Historia, Geografía y Ciencias Sociales para primero medio (Mineduc / Santillana), guías docentes (tomos 1 y 2) y temario oficial de exámenes libres. Redacción, síntesis históricas y actividades de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Cómo el nacionalismo redibujó los mapas",
+      "subtituloIndice": "Ruta del objetivo",
+      "textoVoz": "Cómo el nacionalismo redibujó los mapas. Analiza la reorganización geopolítica decimonónica en Europa y América Latina mediante el principio de soberanía nacional, procesos de unificación o separación y políticas territoriales..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "03",
+          "etiquetaUnidad": "Módulo 1 · Siglo XIX y Estado-nación · OA 03",
+          "titulo": "Surgimiento de los Estados nacionales en América y Europa"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Durante el siglo XIX se consolidó una nueva forma de organizar el poder y la pertenencia colectiva: el Estado-nación, que buscaba hacer coincidir las fronteras políticas de un Estado soberano con una comunidad cultural unida por lengua, símbolos e historia compartida."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Qué evalúa el OA 03",
+          "parrafos": [
+            "Analizarás procesos de formación nacional en Europa (Bélgica, Grecia, Italia, Alemania) y América Latina (disolución de la Gran Colombia, conflictos fronterizos, Campaña del Desierto) junto a tensiones como centralismo versus federalismo."
+          ]
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Ejes de estudio"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Conceptos de Estado, nación, soberanía y sentido de pertenencia.",
+            "Nacionalismos separatistas (Grecia, Bélgica) y unificadores (Italia, Alemania).",
+            "Fragmentación y consolidación territorial en América Latina.",
+            "Tensiones internas: centralismo, federalismo y coexistencia cultural."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Dos caminos del nacionalismo: separación y unificación",
+      "subtituloIndice": "Europa del siglo XIX",
+      "textoVoz": "Dos caminos del nacionalismo: separación y unificación. Europa del siglo XIX.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Dos caminos del nacionalismo: separación y unificación"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Casos emblemáticos de Estados-nación en Europa"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "País",
+            "Tipo de proceso",
+            "Hito histórico clave"
+          ],
+          "filas": [
+            [
+              "Grecia",
+              "Separatista (independencia)",
+              "Independencia del Imperio otomano reconocida en 1830."
+            ],
+            [
+              "Bélgica",
+              "Separatista (independencia)",
+              "Separación del Reino de los Países Bajos en 1830 con monarquía constitucional."
+            ],
+            [
+              "Italia",
+              "Unificación nacional",
+              "Proceso liderado por Piamonte-Cerdeña (Cavour, Garibaldi, Víctor Manuel II), culminado en 1861-1870."
+            ],
+            [
+              "Alemania",
+              "Unificación nacional",
+              "Proceso dirigido por Prusia y Otto von Bismarck tras guerras contra Dinamarca, Austria y Francia (1871)."
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Construir la identidad nacional",
+          "parrafos": [
+            "Los nuevos Estados impulsaron escuelas públicas, servicio militar, himnos, banderas, mapas e historias patrias para fomentar la pertenencia a una misma comunidad política."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "De los grandes virreinatos a múltiples repúblicas",
+      "subtituloIndice": "América Latina",
+      "textoVoz": "De los grandes virreinatos a múltiples repúblicas. América Latina.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "De los grandes virreinatos a múltiples repúblicas"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "A diferencia de los proyectos integradores de Simón Bolívar, las antiguas jurisdicciones coloniales hispanoamericanas se fragmentaron en repúblicas independientes que debieron definir sus fronteras, muchas veces heredando disputas territoriales."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 1 · Dinámicas territoriales en América Latina del siglo XIX",
+            "pie": "La consolidación estatal implicó definir fronteras externas y ejercer control sobre zonas interiores.",
+            "nodos": [
+              {
+                "titulo": "Disolución de la Gran Colombia (1830)",
+                "detalle": "El proyecto bolivariano se dividió en Nueva Granada (Colombia), Venezuela y Ecuador por intereses regionales."
+              },
+              {
+                "titulo": "Centralismo vs. federalismo",
+                "detalle": "Intensa disputa en México, Argentina, Colombia y Chile sobre concentrar el poder en la capital o dar autonomía provincial."
+              },
+              {
+                "titulo": "Expansión sobre territorios indígenas",
+                "detalle": "Políticas estatales como la 'Campaña del Desierto' en Argentina o la ocupación de la Araucanía en Chile subordinaron pueblos originarios."
+              },
+              {
+                "titulo": "Conflictos fronterizos",
+                "detalle": "Guerras entre vecinos como la Guerra de la Triple Alianza o la Guerra del Pacífico redefinieron límites."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Homogeneización estatal y diversidad real",
+      "subtituloIndice": "Tensiones culturales",
+      "textoVoz": "Homogeneización estatal y diversidad real. Tensiones culturales.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Homogeneización estatal y diversidad real"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El ideal de 'un Estado, una cultura' chocó con una realidad diversa: dentro de casi todas las repúblicas coexistían pueblos indígenas, lenguas regionales y tradiciones locales que a menudo fueron invisibilizadas o presionadas hacia la asimilación por el proyecto nacional homogéneo."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Por qué se fracturó la Gran Colombia",
+          "enunciado": "Entre 1819 y 1830 la Gran Colombia reunió a las actuales Colombia, Venezuela, Ecuador y Panamá, pero terminó disolviéndose.",
+          "pasos": [
+            "Factores geográficos y económicos: enormes distancias, escasas comunicaciones e intereses comerciales regionales divergentes.",
+            "Factores políticos: choque entre liderazgos locales y el centralismo de Bogotá."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Comparando mapas europeos y americanos",
+      "subtituloIndice": "Modelamiento",
+      "textoVoz": "Comparando mapas europeos y americanos. Modelamiento.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Comparando mapas europeos y americanos"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Unificación alemana e italiana versus fragmentación americana",
+          "enunciado": "Compara cómo cambió el mapa político de Europa central respecto del mapa sudamericano entre 1815 y 1871.",
+          "pasos": [
+            "En Europa central, decenas de principados y reinos pequeños se fusionaron en dos grandes Estados (Italia y Alemania).",
+            "En Sudamérica, grandes virreinatos coloniales se fragmentaron en múltiples repúblicas que luego fijaron sus fronteras por tratados o guerras."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Línea de tiempo de la formación nacional",
+      "subtituloIndice": "Síntesis visual",
+      "textoVoz": "Línea de tiempo de la formación nacional. Síntesis visual.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Línea de tiempo de la formación nacional"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "linea_tiempo",
+            "rotulo": "Figura 2 · Hitos de reorganización geopolítica decimonónica",
+            "pie": "En menos de un siglo el mapa de dos continentes cambió radicalmente.",
+            "hitos": [
+              {
+                "fecha": "1830",
+                "titulo": "Grecia, Bélgica y fin de la Gran Colombia",
+                "detalle": "Independencias europeas y fragmentación del proyecto bolivariano."
+              },
+              {
+                "fecha": "1861-1870",
+                "titulo": "Unificación italiana",
+                "detalle": "Integración de la península y anexión de Roma como capital."
+              },
+              {
+                "fecha": "1871",
+                "titulo": "Imperio alemán",
+                "detalle": "Proclamación de la unidad alemana bajo liderazgo prusiano."
+              },
+              {
+                "fecha": "1878-1885",
+                "titulo": "Avance estatal en el Cono Sur",
+                "detalle": "Campaña del Desierto en Argentina y consolidación fronteriza en Chile."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Confusiones habituales sobre Estado y nación",
+      "subtituloIndice": "Errores frecuentes",
+      "textoVoz": "Confusiones habituales sobre Estado y nación. Errores frecuentes.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Confusiones habituales sobre Estado y nación"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Errores comunes y precisión conceptual"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Error común",
+            "Aclaración precisa"
+          ],
+          "filas": [
+            [
+              "Usar Estado y nación como sinónimos exactos",
+              "Estado es la estructura política-jurídica con soberanía; nación es la comunidad unida por lazos culturales o identidad compartida."
+            ],
+            [
+              "Creer que las fronteras latinoamericanas quedaron fijas en 1810",
+              "Su delimitación tomó todo el siglo XIX mediante tratados, exploraciones y conflictos armados."
+            ],
+            [
+              "Pensar que el nacionalismo solo unió países",
+              "También separó regiones de imperios multinacionales (como Grecia del Imperio otomano o Bélgica de los Países Bajos)."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Ejercicios sobre Estados-nación",
+      "subtituloIndice": "Práctica",
+      "textoVoz": "Ejercicios sobre Estados-nación. Práctica.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejercicios sobre Estados-nación"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Responde con precisión"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Explica la diferencia conceptual entre Estado y nación.",
+            "Clasifica en proceso de unificación o de separación: Italia, Bélgica, Alemania y Grecia.",
+            "¿Qué factores explican el quiebre de la Gran Colombia hacia 1830?",
+            "¿En qué consistía la tensión entre centralismo y federalismo en las nuevas repúblicas latinoamericanas?",
+            "¿Qué impacto tuvieron las políticas de ocupación territorial como la Campaña del Desierto sobre los pueblos indígenas?"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Verifica tus respuestas",
+      "subtituloIndice": "Solucionario y cierre",
+      "textoVoz": "Verifica tus respuestas. Solucionario y cierre.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Verifica tus respuestas"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Pauta de verificación"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Estado refiere a las instituciones de gobierno, leyes y soberanía sobre un territorio; nación refiere a la comunidad humana vinculada por lengua, historia y pertenencia compartida.",
+            "Unificación: Italia y Alemania. Separación: Bélgica y Grecia.",
+            "Divergencias económicas regionales, grandes distancias geográficas y pugnas políticas entre caudillos y el gobierno central.",
+            "El centralismo concentraba decisiones y leyes en una sola autoridad capitalina; el federalismo otorgaba amplia autonomía política y fiscal a provincias o estados locales.",
+            "Implicaron sometimiento militar, despojo de tierras ancestrales, desplazamiento forzado y subordinación cultural al Estado nacional."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Cierre del OA 03",
+          "parrafos": [
+            "El siglo XIX forjó el mapa político moderno, pero también dejó desafíos duraderos de integración territorial y respeto a la diversidad cultural."
+          ]
+        }
+      ]
+    }
+  ]
+}

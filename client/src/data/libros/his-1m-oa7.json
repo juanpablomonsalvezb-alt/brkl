@@ -1,0 +1,323 @@
+{
+  "id": "his-1m-oa7",
+  "oaId": "his-1m-oa7",
+  "curso": "1.º Medio",
+  "asignatura": "Historia, Geografía y Ciencias Sociales",
+  "capituloEtiqueta": "OA 07 · Módulo 1 · Crisis del orden decimonónico",
+  "fuenteMineduc": "Referencia curricular: manual escolar de Historia, Geografía y Ciencias Sociales para primero medio (Mineduc / Santillana), guías docentes (tomos 1 y 2) y temario oficial de exámenes libres. Redacción, síntesis históricas y actividades de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "El conflicto que quebró la fe en el progreso indefinido",
+      "subtituloIndice": "Ruta del objetivo",
+      "textoVoz": "El conflicto que quebró la fe en el progreso indefinido. Analiza las causas multicausales de la Gran Guerra, su carácter de guerra total, el ingreso masivo de las mujeres al espacio laboral y el nuevo orden geopolítico de posguerra..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "07",
+          "etiquetaUnidad": "Módulo 1 · Crisis del orden decimonónico · OA 07",
+          "titulo": "La Primera Guerra Mundial y sus consecuencias globales"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Entre 1914 y 1918 la Primera Guerra Mundial transformó radicalmente el rostro del planeta. Lejos de ser una campaña breve como imaginaban los gobiernos europeos, se convirtió en una guerra total que movilizó a millones de civiles, estrenó armamento industrial devastador y destruyó cuatro imperios históricos."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Qué evalúa el OA 07",
+          "parrafos": [
+            "Identificarás sus causas multicausales (imperialismo, alianzas, nacionalismo, Paz Armada), explicarás por qué cambió la naturaleza de la guerra, valorarás el rol femenino y evaluarás sus consecuencias geopolíticas y culturales."
+          ]
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Ejes de estudio"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Antecedentes: imperialismo, carrera armamentista y sistema de alianzas.",
+            "Guerra total, trincheras, nueva tecnología bélica y movilización civil.",
+            "Incorporación masiva de las mujeres al trabajo y empuje del sufragismo.",
+            "Nuevo mapa europeo, Revolución Rusa (URSS), ascenso de EE. UU. y crisis del progreso."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Por qué estalló Europa en 1914",
+      "subtituloIndice": "Causas multicausales",
+      "textoVoz": "Por qué estalló Europa en 1914. Causas multicausales.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Por qué estalló Europa en 1914"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Factores de fondo y detonante de la Gran Guerra"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Factor",
+            "En qué consistió",
+            "Cómo alimentó la tensión"
+          ],
+          "filas": [
+            [
+              "Imperialismo",
+              "Rivalidad europea por colonias y mercados en África y Asia.",
+              "Enfrentó a potencias consolidadas (Gran Bretaña, Francia) con Alemania."
+            ],
+            [
+              "Paz Armada",
+              "Carrera armamentista acelerada entre 1871 y 1914.",
+              "Acumuló ejércitos masivos y armas industriales listas para combatir."
+            ],
+            [
+              "Sistema de alianzas",
+              "Triple Entente (Francia, Reino Unido, Rusia) vs. Triple Alianza (Alemania, Austria-Hungría, Italia).",
+              "Convirtió un conflicto regional en una guerra continental en cadena."
+            ],
+            [
+              "Nacionalismos y Balcanes",
+              "Tensiones étnicas y territoriales en Europa oriental.",
+              "El asesinato del archiduque Francisco Fernando en Sarajevo (junio 1914) fue el detonante."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Tecnología letal y transformación del rol femenino",
+      "subtituloIndice": "Guerra total y sociedad civil",
+      "textoVoz": "Tecnología letal y transformación del rol femenino. Guerra total y sociedad civil.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Tecnología letal y transformación del rol femenino"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La Gran Guerra inauguró la guerra industrial: ametralladoras, artillería pesada, gases tóxicos, tanques, submarinos y aviación multiplicaron la mortandad en los frentes de trincheras. Toda la economía se subordinó al esfuerzo bélico (retaguardia), racionando alimentos y reconvirtiendo fábricas."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Mujeres en el mundo laboral y público",
+          "parrafos": [
+            "Con millones de hombres enviados al frente, las mujeres ocuparon masivamente fábricas de municiones, transporte, oficinas, hospitales y agricultura. Esta experiencia fortaleció a los movimientos feministas y aceleró el reconocimiento del voto femenino en países como Reino Unido (1918), Alemania (1918) y Estados Unidos (1920)."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Un nuevo orden mundial tras 1918",
+      "subtituloIndice": "Consecuencias geopolíticas",
+      "textoVoz": "Un nuevo orden mundial tras 1918. Consecuencias geopolíticas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Un nuevo orden mundial tras 1918"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 1 · Cuatro transformaciones globales de posguerra",
+            "pie": "Europa perdió su hegemonía indiscutida y el siglo XX inauguró una nueva era geopolítica.",
+            "nodos": [
+              {
+                "titulo": "Fin de cuatro imperios",
+                "detalle": "Colapsaron los imperios alemán, austrohúngaro, ruso y otomano, naciendo nuevos Estados como Polonia, Checoslovaquia y Yugoslavia."
+              },
+              {
+                "titulo": "Surgimiento de la URSS",
+                "detalle": "La Revolución Rusa de 1917 derrocó al zar y dio origen al primer Estado socialista (URSS en 1922)."
+              },
+              {
+                "titulo": "Ascenso de Estados Unidos",
+                "detalle": "Sin sufrir destrucción en su suelo, EE. UU. se convirtió en principal acreedor y potencia económica mundial."
+              },
+              {
+                "titulo": "Crisis de la idea de progreso",
+                "detalle": "La ciencia y la industria, antes símbolos de bienestar, habían servido para la destrucción masiva, generando desencanto cultural."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Impacto en Chile y Tratado de Versalles",
+      "subtituloIndice": "Modelamiento",
+      "textoVoz": "Impacto en Chile y Tratado de Versalles. Modelamiento.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Impacto en Chile y Tratado de Versalles"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Efecto económico sobre el salitre chileno",
+          "enunciado": "Durante la guerra aumentó inicialmente la demanda de salitre para explosivos, pero Alemania desarrolló el salitre sintético (proceso Haber-Bosch).",
+          "pasos": [
+            "Al finalizar el conflicto en 1918, las exportaciones chilenas sufrieron una caída abrupta.",
+            "Esto demostró el alcance verdaderamente planetario de la guerra y la vulnerabilidad de economías monoexportadoras."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Tratado de Versalles (1919)",
+          "enunciado": "El tratado impuso a Alemania fuertes reparaciones económicas, pérdida de territorios y restricciones militares.",
+          "pasos": [
+            "Se creó además la Sociedad de las Naciones para buscar paz diplomática.",
+            "Sin embargo, el resentimiento y la inestabilidad de posguerra sembraron tensiones futuras."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Cronología esencial de la Gran Guerra",
+      "subtituloIndice": "Síntesis visual",
+      "textoVoz": "Cronología esencial de la Gran Guerra. Síntesis visual.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cronología esencial de la Gran Guerra"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "linea_tiempo",
+            "rotulo": "Figura 2 · Hitos de 1914 a 1919",
+            "pie": "En cinco años se derrumbó el equilibrio europeo del siglo XIX.",
+            "hitos": [
+              {
+                "fecha": "1914",
+                "titulo": "Estallido en Europa",
+                "detalle": "Atentado de Sarajevo activa las alianzas y comienza la guerra de movimientos y trincheras."
+              },
+              {
+                "fecha": "1917",
+                "titulo": "Giro decisivo",
+                "detalle": "Revolución Rusa (retiro de Rusia) e ingreso de Estados Unidos a favor de la Entente."
+              },
+              {
+                "fecha": "1918",
+                "titulo": "Armisticio",
+                "detalle": "Rendición de las Potencias Centrales en noviembre y caída de imperios."
+              },
+              {
+                "fecha": "1919",
+                "titulo": "Tratado de Versalles",
+                "detalle": "Rediseño del mapa europeo y creación de la Sociedad de las Naciones."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Confusiones habituales sobre la Gran Guerra",
+      "subtituloIndice": "Errores frecuentes",
+      "textoVoz": "Confusiones habituales sobre la Gran Guerra. Errores frecuentes.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Confusiones habituales sobre la Gran Guerra"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Errores frecuentes y precisión histórica"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Error común",
+            "Aclaración precisa"
+          ],
+          "filas": [
+            [
+              "Reducir la causa solo al atentado de Sarajevo",
+              "El atentado fue el detonante inmediato; las causas profundas eran imperialismo, nacionalismo, Paz Armada y alianzas."
+            ],
+            [
+              "Confundir la Primera con la Segunda Guerra Mundial",
+              "La Primera ocurrió entre 1914 y 1918 (trincheras, fin de imperios, Versalles); la Segunda fue entre 1939 y 1945."
+            ],
+            [
+              "Pensar que las mujeres no participaron del esfuerzo bélico",
+              "Su trabajo en fábricas, enfermería y administración sostuvo la retaguardia e impulsó derechos políticos."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Ejercicios de análisis sobre la Primera Guerra Mundial",
+      "subtituloIndice": "Práctica",
+      "textoVoz": "Ejercicios de análisis sobre la Primera Guerra Mundial. Práctica.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejercicios de análisis sobre la Primera Guerra Mundial"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Responde con fundamento"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Explica por qué se afirma que la Primera Guerra Mundial tuvo causas multicausales y no un único origen.",
+            "¿Qué significa el concepto de 'guerra total' aplicado a 1914-1918?",
+            "¿De qué manera la guerra transformó la participación de las mujeres en la sociedad y la política?",
+            "Menciona tres consecuencias geopolíticas relevantes visibles en el mapa mundial tras 1918.",
+            "¿Por qué la Gran Guerra provocó una profunda quiebre de la fe decimonónica en el progreso?"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Verifica tus respuestas",
+      "subtituloIndice": "Solucionario y cierre",
+      "textoVoz": "Verifica tus respuestas. Solucionario y cierre.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Verifica tus respuestas"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Pauta de verificación"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Porque confluyeron rivalidades imperialistas, carrera armamentista (Paz Armada), sistema rígido de alianzas y nacionalismos exacerbados, activados por el atentado de Sarajevo.",
+            "Implica la movilización completa de la población civil, la economía industrial, la propaganda y la tecnología hacia el esfuerzo bélico.",
+            "Asumieron masivamente puestos industriales, sanitarios y administrativos, demostrando autonomía pública y acelerando la conquista del sufragio femenino.",
+            "Desaparición de cuatro imperios (alemán, austrohúngaro, ruso y otomano), surgimiento de la URSS, ascenso de Estados Unidos y nacimiento de nuevos Estados europeos.",
+            "Porque demostró que el avance científico y técnico no garantizaba bienestar moral ni paz, sino que podía multiplicar la destrucción humana."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Cierre del OA 07",
+          "parrafos": [
+            "La Primera Guerra Mundial cerró definitivamente el optimismo del siglo XIX y configuró los grandes conflictos y derechos del siglo XX."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,314 @@
+{
+  "id": "his-1m-oa12",
+  "oaId": "his-1m-oa12",
+  "curso": "1.º Medio",
+  "asignatura": "Historia, Geografía y Ciencias Sociales",
+  "capituloEtiqueta": "OA 12 · Módulo 2 · Conformación territorial",
+  "fuenteMineduc": "Referencia curricular: manual escolar de Historia, Geografía y Ciencias Sociales para primero medio (Mineduc / Santillana), guías docentes (tomos 1 y 2) y temario oficial de exámenes libres. Redacción, síntesis históricas y actividades de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Conocer el territorio para poder gobernarlo",
+      "subtituloIndice": "Ruta del objetivo",
+      "textoVoz": "Conocer el territorio para poder gobernarlo. Describe cómo el Estado chileno impulsó misiones científicas, la Universidad de Chile, censos, ferrocarriles y burocracia para conocer, administrar y delimitar su territorio en el siglo XIX..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "12",
+          "etiquetaUnidad": "Módulo 2 · Conformación territorial · OA 12",
+          "titulo": "Exploración del territorio, ciencia y administración estatal"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "A comienzos del siglo XIX, el Estado chileno apenas controlaba efectivamente el espacio entre Copiapó y el río Biobío, y desconocía con precisión sus recursos naturales, su población y sus límites exactos. Durante toda la centuria desplegó una estrategia científica, estadística y de infraestructura para integrar el país."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Qué evalúa el OA 12",
+          "parrafos": [
+            "Explicarás el aporte de misiones científicas (Claudio Gay, Ignacio Domeyko, Rodulfo Philippi) y la Universidad de Chile, junto a herramientas estatales como los censos, los ferrocarriles, el telégrafo y la burocracia."
+          ]
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Ejes de estudio"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Expansión cartográfica de Chile entre inicios y fines del siglo XIX.",
+            "Misiones científicas extranjeras y fundación de la Universidad de Chile (1842).",
+            "Censos de población y estadística para administrar el país.",
+            "Redes de transporte y comunicación: ferrocarriles, puertos y telégrafo."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Naturalistas, cartógrafos y la Universidad de Chile",
+      "subtituloIndice": "Ciencia y Estado",
+      "textoVoz": "Naturalistas, cartógrafos y la Universidad de Chile. Ciencia y Estado.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Naturalistas, cartógrafos y la Universidad de Chile"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Aportes científicos al conocimiento del territorio chileno"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Actor / Institución",
+            "Origen / Hito",
+            "Contribución concreta al Estado"
+          ],
+          "filas": [
+            [
+              "Claudio Gay",
+              "Naturalista francés contratado en 1830.",
+              "Recorrió Chile elaborando mapas, catálogos de flora/fauna y su célebre obra histórica y natural sobre Chile."
+            ],
+            [
+              "Ignacio Domeyko",
+              "Científico polaco llegado en 1838.",
+              "Estudió yacimientos mineros, modernizó la enseñanza de la minería y fue rector de la U. de Chile."
+            ],
+            [
+              "Rodulfo Amando Philippi",
+              "Naturalista alemán llegado en 1851.",
+              "Exploró Atacama y el sur, dirigió el Museo Nacional de Historia Natural y clasificó miles de especies."
+            ],
+            [
+              "Universidad de Chile",
+              "Fundada en 1842 (primer rector: Andrés Bello).",
+              "Centralizó la educación nacional, promovió estudios geográficos, jurídicos y científicos sobre el país."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Censos, burocracia, ferrocarriles y telégrafo",
+      "subtituloIndice": "Administración y conectividad",
+      "textoVoz": "Censos, burocracia, ferrocarriles y telégrafo. Administración y conectividad.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Censos, burocracia, ferrocarriles y telégrafo"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 1 · Herramientas estatales para integrar el territorio",
+            "pie": "Conocer cuántos habitantes existían y conectar las regiones permitió hacer efectiva la soberanía.",
+            "nodos": [
+              {
+                "titulo": "Censos nacionales",
+                "detalle": "Desde 1835 y especialmente con la Oficina de Estadística (1843), permitieron contar población, oficios y alfabetización."
+              },
+              {
+                "titulo": "Ferrocarriles y puertos",
+                "detalle": "El tren Caldera-Copiapó (1851) y la red longitudinal hacia el sur integraron mercados, tropas y administración."
+              },
+              {
+                "titulo": "Telégrafo y correo",
+                "detalle": "Aceleraron la transmisión de órdenes desde Santiago hacia provincias lejanas en minutos en vez de semanas."
+              },
+              {
+                "titulo": "Expansión de la burocracia",
+                "detalle": "Intendentes, gobernadores, escuelas fiscales, registro civil y aduanas materializaron la presencia estatal."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "El mapa de Chile a inicios versus fines del siglo XIX",
+      "subtituloIndice": "Expansión limítrofe",
+      "textoVoz": "El mapa de Chile a inicios versus fines del siglo XIX. Expansión limítrofe.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "El mapa de Chile a inicios versus fines del siglo XIX"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Al comparar un mapa de 1810 con uno de 1890 se observan cambios drásticos: incorporación de Chiloé (1826), fundación de Fuerte Bulnes y Punta Arenas en el estrecho de Magallanes (1843-1848), colonización alemana en Valdivia y Llanquihue (desde 1850), ocupación de la Araucanía (1860-1883), anexión de Tarapacá y Antofagasta después de la Guerra del Pacífico (1879-1884), cesión de la Patagonia oriental por el Tratado de 1881 con Argentina e incorporación de Rapa Nui (1888)."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Por qué importaba la cartografía",
+          "parrafos": [
+            "Contar con mapas precisos y estudios geográficos resultaba indispensable tanto para explotar recursos mineros y agrícolas como para sustentar reclamos diplomáticos de fronteras."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Relacionando ciencia con soberanía",
+      "subtituloIndice": "Modelamiento",
+      "textoVoz": "Relacionando ciencia con soberanía. Modelamiento.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Relacionando ciencia con soberanía"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Por qué el Estado contrató a Claudio Gay",
+          "enunciado": "En 1830 el gobierno de Chile firmó un contrato con el naturalista francés Claudio Gay para recorrer las provincias durante años.",
+          "pasos": [
+            "El Estado necesitaba saber exactamente qué recursos minerales, vegetales y geográficos poseía el país.",
+            "Sus mapas y estudios sirvieron como base oficial para la planificación económica y la enseñanza escolar."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Hitos de conocimiento e integración territorial",
+      "subtituloIndice": "Síntesis visual",
+      "textoVoz": "Hitos de conocimiento e integración territorial. Síntesis visual.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Hitos de conocimiento e integración territorial"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "linea_tiempo",
+            "rotulo": "Figura 2 · Ciencia y conectividad en el siglo XIX chileno",
+            "pie": "El Estado moderno se construyó tanto con leyes como con mapas, rieles y estadísticas.",
+            "hitos": [
+              {
+                "fecha": "1830",
+                "titulo": "Misión de Claudio Gay",
+                "detalle": "Inicio del catastro científico y cartográfico del territorio nacional."
+              },
+              {
+                "fecha": "1842-1843",
+                "titulo": "U. de Chile, Estadística y Magallanes",
+                "detalle": "Fundación de la U. de Chile, Oficina de Estadística y Fuerte Bulnes."
+              },
+              {
+                "fecha": "1851",
+                "titulo": "Primer ferrocarril",
+                "detalle": "Línea Caldera-Copiapó inaugura la red ferroviaria nacional."
+              },
+              {
+                "fecha": "1881-1888",
+                "titulo": "Fronteras del siglo XIX",
+                "detalle": "Tratado con Argentina, incorporación del Norte Grande y de Rapa Nui."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Confusiones habituales sobre la conformación territorial",
+      "subtituloIndice": "Errores frecuentes",
+      "textoVoz": "Confusiones habituales sobre la conformación territorial. Errores frecuentes.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Confusiones habituales sobre la conformación territorial"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Errores comunes y precisión histórica"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Error común",
+            "Aclaración precisa"
+          ],
+          "filas": [
+            [
+              "Creer que Chile tuvo sus fronteras actuales desde 1810",
+              "El territorio cambió profundamente durante todo el siglo XIX por colonización, tratados y guerras."
+            ],
+            [
+              "Pensar que las misiones científicas fueron solo curiosidad académica",
+              "Fueron contratadas y financiadas por el Estado para identificar recursos, trazar mapas y consolidar soberanía."
+            ],
+            [
+              "Olvidar el rol del telégrafo y el ferrocarril en el control político",
+              "Además de transportar mercancías, integraron administrativamente el país y redujeron distancias."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Ejercicios sobre ciencia y territorio",
+      "subtituloIndice": "Práctica",
+      "textoVoz": "Ejercicios sobre ciencia y territorio. Práctica.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejercicios sobre ciencia y territorio"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Responde con fundamento"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "¿Por qué el Estado chileno contrató a científicos extranjeros como Claudio Gay e Ignacio Domeyko durante el siglo XIX?",
+            "¿Qué papel cumplió la Universidad de Chile desde su fundación en 1842?",
+            "Menciona dos usos concretos que tuvieron los censos de población para el gobierno decimonónico.",
+            "¿Cómo contribuyeron el ferrocarril y el telégrafo a la administración estatal del territorio?",
+            "Señala dos diferencias territoriales importantes entre el mapa de Chile en 1820 y en 1890."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Verifica tus respuestas",
+      "subtituloIndice": "Solucionario y cierre",
+      "textoVoz": "Verifica tus respuestas. Solucionario y cierre.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Verifica tus respuestas"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Pauta de verificación"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Para explorar regiones desconocidas, levantar mapas precisos, inventariar recursos minerales y naturales y fortalecer la educación científica.",
+            "Articuló la educación superior y pública, impulsó investigaciones geográficas, históricas y científicas y formó profesionales para el Estado.",
+            "Permitió conocer el número de habitantes, distribuir representación política, planificar escuelas, impuestos y políticas sanitarias.",
+            "Aceleraron la comunicación oficial, conectaron mercados regionales con puertos y facilitaron el despliegue administrativo y militar.",
+            "En 1890 Chile había incorporado el Norte Grande (Tarapacá y Antofagasta), la Araucanía, Magallanes y Rapa Nui, mientras había fijado el límite cordillerano con Argentina en 1881."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Cierre del OA 12",
+          "parrafos": [
+            "La construcción del Estado chileno en el siglo XIX dependió estrechamente del conocimiento científico, la estadística y las redes de comunicación."
+          ]
+        }
+      ]
+    }
+  ]
+}
