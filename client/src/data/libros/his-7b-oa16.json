@@ -4,7 +4,7 @@
   "curso": "7.º Básico",
   "asignatura": "Historia, Geografía y Ciencias Sociales",
   "capituloEtiqueta": "Capítulo 8 · Legados en las culturas latinoamericanas",
-  "fuenteMineduc": "Currículum Mineduc, Historia, Geografía y Ciencias Sociales 7.º Básico, OA 16. Referencia: texto del estudiante SM.",
+  "fuenteMineduc": "Currículum Mineduc, Historia, Geografía y Ciencias Sociales 7.º Básico, OA 16. Referencia: texto del estudiante y guía docente SM.",
   "paginas": [
     {
       "numero": 1,
@@ -300,6 +300,52 @@
     },
     {
       "numero": 7,
+      "tituloCorto": "Patrimonio",
+      "subtituloIndice": "Bienes que se tocan y saberes que se viven",
+      "textoVoz": "El patrimonio es la herencia que una comunidad decide cuidar.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Dos tipos de patrimonio"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El **patrimonio material** reúne bienes físicos, como construcciones, objetos o sitios. El **patrimonio inmaterial** son prácticas vivas que pasan de una generación a otra: fiestas, músicas, lenguas, oficios y conocimientos."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Material",
+            "Inmaterial"
+          ],
+          "filas": [
+            [
+              "Machu Picchu en Perú",
+              "El tango de Argentina y Uruguay"
+            ],
+            [
+              "Iglesias de Chiloé",
+              "Los bailes chinos en Chile"
+            ],
+            [
+              "Centro histórico de Quito",
+              "El Día de Muertos en México"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La **antropología** ayuda a estudiar estos legados: observa y escucha a las comunidades para entender qué significa cada práctica para quienes la realizan. Las comunidades **afrodescendientes**, como la de Arica, reconocida por la ley chilena en 2019, mantienen expresiones como el tumbe."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Una receta familiar puede ser patrimonio inmaterial?",
+          "respuesta": "Puede serlo para esa familia o comunidad, porque es un saber que se transmite; el reconocimiento oficial es otro paso."
+        }
+      ]
+    },
+    {
+      "numero": 8,
       "tituloCorto": "Practica",
       "subtituloIndice": "Ejercicios para aplicar",
       "textoVoz": "Responde en tu cuaderno antes de mirar las respuestas.",
@@ -319,7 +365,8 @@
             "¿Qué fue el intercambio colombino? Incluye un efecto negativo.",
             "Define sincretismo con un ejemplo.",
             "Señala un aporte africano.",
-            "Aplica los tres pasos a una comida de tu casa."
+            "Aplica los tres pasos a una comida de tu casa.",
+            "Clasifica como material o inmaterial: una fortaleza antigua y un canto ceremonial."
           ]
         },
         {
@@ -332,7 +379,7 @@
       ]
     },
     {
-      "numero": 8,
+      "numero": 9,
       "tituloCorto": "Respuestas",
       "subtituloIndice": "Revisión y síntesis",
       "textoVoz": "Compara tus respuestas y repasa la síntesis.",
@@ -348,7 +395,8 @@
             "Traslado de especies y enfermedades entre continentes; la viruela diezmó a la población originaria.",
             "Mezcla de ritos o creencias; La Tirana.",
             "Ritmos y tambores presentes en la samba o la cumbia.",
-            "Respuesta abierta: describir, rastrear origen y explicar continuidad y cambio."
+            "Respuesta abierta: describir, rastrear origen y explicar continuidad y cambio.",
+            "Fortaleza: material; canto: inmaterial."
           ]
         },
         {
@@ -382,7 +430,7 @@
         },
         {
           "tipo": "fuente",
-          "texto": "Elaboración propia. Referencias de alcance: Currículum Mineduc de Historia, Geografía y Ciencias Sociales 7.º básico, OA 16, y texto del estudiante SM."
+          "texto": "Elaboración propia. Referencias de alcance: Currículum Mineduc de Historia, Geografía y Ciencias Sociales 7.º básico, OA 16, y texto del estudiante y guía docente SM."
         }
       ]
     }

@@ -4,7 +4,7 @@
   "curso": "7.º Básico",
   "asignatura": "Historia, Geografía y Ciencias Sociales",
   "capituloEtiqueta": "Capítulo 2 · Estados y poder en las primeras civilizaciones",
-  "fuenteMineduc": "Currículum Mineduc, Historia, Geografía y Ciencias Sociales 7.º Básico, OA 3. Referencia: texto del estudiante SM.",
+  "fuenteMineduc": "Currículum Mineduc, Historia, Geografía y Ciencias Sociales 7.º Básico, OA 3. Referencia: texto del estudiante y guía docente SM.",
   "paginas": [
     {
       "numero": 1,
@@ -346,6 +346,69 @@
     },
     {
       "numero": 7,
+      "tituloCorto": "Sociedad y creencias",
+      "subtituloIndice": "Grupos sociales y dioses",
+      "textoVoz": "Las primeras civilizaciones fueron desiguales y adoraron a muchos dioses.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Una sociedad en niveles"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Nivel",
+            "Quiénes",
+            "Papel"
+          ],
+          "filas": [
+            [
+              "Cima",
+              "Rey o faraón",
+              "Mandar"
+            ],
+            [
+              "Élite",
+              "Sacerdotes, nobles y altos funcionarios",
+              "Administrar templos, tierras y guerra"
+            ],
+            [
+              "Intermedio",
+              "Escribas, comerciantes y artesanos",
+              "Registrar, intercambiar y fabricar"
+            ],
+            [
+              "Mayoría",
+              "Campesinos",
+              "Producir alimentos y pagar tributo"
+            ],
+            [
+              "Base",
+              "Personas esclavizadas",
+              "Trabajar sin libertad"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los límites variaban de un lugar a otro, pero en general el nacimiento marcaba la posición de cada persona."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Muchos dioses"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un rasgo extendido fue el **politeísmo**, la creencia en varias divinidades ligadas a fuerzas de la naturaleza. Cada civilización tuvo las suyas: Ra era el sol en Egipto y Enlil dominaba el aire en Mesopotamia. En China pesó además el culto a los antepasados."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Estas sociedades usaron o desarrollaron técnicas decisivas, como el riego, la rueda, el arado y el trabajo del bronce."
+        }
+      ]
+    },
+    {
+      "numero": 8,
       "tituloCorto": "Practica",
       "subtituloIndice": "Ejercicios para aplicar",
       "textoVoz": "Responde en tu cuaderno antes de mirar las respuestas.",
@@ -365,7 +428,8 @@
             "Explica por qué el riego favoreció la formación del Estado.",
             "¿Cómo justificaban su autoridad faraones y reyes chinos?",
             "¿Qué muestra el código de Hammurabi sobre la sociedad?",
-            "Compara la organización política de Mesopotamia y Egipto."
+            "Compara la organización política de Mesopotamia y Egipto.",
+            "Ordena de mayor a menor poder: campesinos, sacerdotes, faraón y personas esclavizadas."
           ]
         },
         {
@@ -378,7 +442,7 @@
       ]
     },
     {
-      "numero": 8,
+      "numero": 9,
       "tituloCorto": "Respuestas",
       "subtituloIndice": "Revisión y síntesis",
       "textoVoz": "Compara tus respuestas y repasa la síntesis.",
@@ -394,7 +458,8 @@
             "Las obras exigían coordinar trabajo y quien dirigía acumuló autoridad.",
             "El faraón se consideraba dios; el rey chino invocaba el Mandato del Cielo.",
             "Que era jerárquica: las penas dependían de la posición social.",
-            "Mesopotamia se dividió en ciudades estado; Egipto se unificó bajo un faraón."
+            "Mesopotamia se dividió en ciudades estado; Egipto se unificó bajo un faraón.",
+            "Faraón, sacerdotes, campesinos y personas esclavizadas."
           ]
         },
         {
@@ -428,7 +493,7 @@
         },
         {
           "tipo": "fuente",
-          "texto": "Elaboración propia. Referencias de alcance: Currículum Mineduc de Historia, Geografía y Ciencias Sociales 7.º básico, OA 3, y texto del estudiante SM."
+          "texto": "Elaboración propia. Referencias de alcance: Currículum Mineduc de Historia, Geografía y Ciencias Sociales 7.º básico, OA 3, y texto del estudiante y guía docente SM."
         }
       ]
     }

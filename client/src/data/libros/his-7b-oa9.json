@@ -4,7 +4,7 @@
   "curso": "7.º Básico",
   "asignatura": "Historia, Geografía y Ciencias Sociales",
   "capituloEtiqueta": "Capítulo 5 · La formación de Europa medieval",
-  "fuenteMineduc": "Currículum Mineduc, Historia, Geografía y Ciencias Sociales 7.º Básico, OA 9. Referencia: texto del estudiante SM.",
+  "fuenteMineduc": "Currículum Mineduc, Historia, Geografía y Ciencias Sociales 7.º Básico, OA 9. Referencia: texto del estudiante y guía docente SM.",
   "paginas": [
     {
       "numero": 1,
@@ -32,7 +32,7 @@
           "derechaTitulo": "Lo que vas a lograr",
           "derechaItems": [
             "Explicar cómo se fragmentó el poder imperial romano.",
-            "Reconocer la articulación de las tradiciones grecorromana, judeocristiana y germana.",
+            "Reconocer cómo se unieron lo grecorromano, lo judeocristiano y lo germano.",
             "Valorar el papel de la Iglesia y del Imperio carolingio."
           ]
         },
@@ -285,6 +285,56 @@
     },
     {
       "numero": 7,
+      "tituloCorto": "Sociedad feudal",
+      "subtituloIndice": "Tres grupos con funciones distintas",
+      "textoVoz": "La sociedad medieval se pensaba dividida en tres órdenes.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Los estamentos"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un **estamento** es un grupo social al que se pertenece sobre todo por nacimiento y que tiene deberes y privilegios propios. En la visión de la época, Dios había asignado una tarea a cada uno."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Estamento",
+            "Tarea",
+            "Condición"
+          ],
+          "filas": [
+            [
+              "Clero",
+              "Rezar",
+              "Privilegiado; se ingresaba por vocación o destino familiar"
+            ],
+            [
+              "Nobleza",
+              "Combatir y proteger",
+              "Privilegiada y dueña de tierras"
+            ],
+            [
+              "Campesinado y demás trabajadores",
+              "Producir",
+              "Sin privilegios, pagaba rentas y diezmo"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El **rey** estaba a la cabeza, pero dependía de la fidelidad de sus vasallos. El **diezmo** era la décima parte de la producción que se entregaba a la Iglesia."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Un campesino podía pasar fácilmente a la nobleza?",
+          "respuesta": "No. La movilidad era muy escasa porque el nacimiento fijaba la posición; la Iglesia ofrecía una de las pocas vías de ascenso."
+        }
+      ]
+    },
+    {
+      "numero": 8,
       "tituloCorto": "Practica",
       "subtituloIndice": "Ejercicios para aplicar",
       "textoVoz": "Responde en tu cuaderno antes de mirar las respuestas.",
@@ -304,7 +354,8 @@
             "¿Qué aportó cada una de las tres tradiciones?",
             "Explica el papel de los monasterios.",
             "¿Por qué es importante la coronación del año 800?",
-            "Relaciona inseguridad y feudalismo."
+            "Relaciona inseguridad y feudalismo.",
+            "Nombra los tres estamentos y la tarea de cada uno."
           ]
         },
         {
@@ -317,7 +368,7 @@
       ]
     },
     {
-      "numero": 8,
+      "numero": 9,
       "tituloCorto": "Respuestas",
       "subtituloIndice": "Revisión y síntesis",
       "textoVoz": "Compara tus respuestas y repasa la síntesis.",
@@ -333,7 +384,8 @@
             "Grecorromana: latín y derecho; judeocristiana: monoteísmo e Iglesia; germana: reinos y lealtad personal.",
             "Copiaron y conservaron libros, además de ser centros religiosos y productivos.",
             "Unió el recuerdo de Roma, la Iglesia y un rey germano.",
-            "Al faltar protección central, la gente dependió de señores locales."
+            "Al faltar protección central, la gente dependió de señores locales.",
+            "Clero (rezar), nobleza (combatir) y campesinado (trabajar)."
           ]
         },
         {
@@ -367,7 +419,7 @@
         },
         {
           "tipo": "fuente",
-          "texto": "Elaboración propia. Referencias de alcance: Currículum Mineduc de Historia, Geografía y Ciencias Sociales 7.º básico, OA 9, y texto del estudiante SM."
+          "texto": "Elaboración propia. Referencias de alcance: Currículum Mineduc de Historia, Geografía y Ciencias Sociales 7.º básico, OA 9, y texto del estudiante y guía docente SM."
         }
       ]
     }

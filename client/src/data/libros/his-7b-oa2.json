@@ -4,7 +4,7 @@
   "curso": "7.º Básico",
   "asignatura": "Historia, Geografía y Ciencias Sociales",
   "capituloEtiqueta": "Capítulo 1 · Agricultura y primeras aldeas",
-  "fuenteMineduc": "Currículum Mineduc, Historia, Geografía y Ciencias Sociales 7.º Básico, OA 2. Referencia: texto del estudiante SM.",
+  "fuenteMineduc": "Currículum Mineduc, Historia, Geografía y Ciencias Sociales 7.º Básico, OA 2. Referencia: texto del estudiante y guía docente SM.",
   "paginas": [
     {
       "numero": 1,
@@ -332,6 +332,55 @@
     },
     {
       "numero": 7,
+      "tituloCorto": "Causas y huellas",
+      "subtituloIndice": "Por qué se cultivó y qué efectos dejó",
+      "textoVoz": "Un cambio tan grande se explica por varias causas a la vez.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Muchas causas, no una"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Quienes investigan manejan varias **hipótesis**: un clima más templado, grupos que crecían y necesitaban más comida, y un largo aprendizaje observando las plantas. Es probable que se hayan combinado, con distinto peso según la región."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Factor",
+            "Cómo pudo influir"
+          ],
+          "filas": [
+            [
+              "Clima",
+              "Más plantas silvestres aprovechables"
+            ],
+            [
+              "Población",
+              "Más bocas que alimentar"
+            ],
+            [
+              "Conocimiento",
+              "Saber cuándo y dónde brota cada semilla"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los primeros agricultores también alteraron su entorno: despejaron bosques para sembrar, desgastaron suelos y redujeron el espacio de especies silvestres."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Otra forma de moverse"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "No todos se volvieron sedentarios. La **trashumancia** consiste en trasladar el ganado según la estación entre lugares conocidos. Familias pehuenches todavía llevan sus animales a la cordillera en verano y bajan antes del invierno."
+        }
+      ]
+    },
+    {
+      "numero": 8,
       "tituloCorto": "Practica",
       "subtituloIndice": "Ejercicios para aplicar",
       "textoVoz": "Responde en tu cuaderno antes de mirar las respuestas.",
@@ -351,7 +400,8 @@
             "Compara la residencia y el alimento en Paleolítico y Neolítico.",
             "Explica la relación entre excedente y división del trabajo.",
             "¿Qué muestra que la agricultura surgiera en América y en Asia?",
-            "Señala una consecuencia negativa del sedentarismo y explícala."
+            "Señala una consecuencia negativa del sedentarismo y explícala.",
+            "Explica por qué no basta con una sola causa para entender el origen de la agricultura."
           ]
         },
         {
@@ -364,7 +414,7 @@
       ]
     },
     {
-      "numero": 8,
+      "numero": 9,
       "tituloCorto": "Respuestas",
       "subtituloIndice": "Revisión y síntesis",
       "textoVoz": "Compara tus respuestas y repasa la síntesis.",
@@ -380,7 +430,8 @@
             "En el Paleolítico había nomadismo, caza y recolección; en el Neolítico, residencia estable, cultivo y ganado.",
             "Al sobrar alimento, algunas personas pudieron dedicarse a otros oficios.",
             "Que hubo focos independientes, cada uno con especies propias.",
-            "Por ejemplo, la desigualdad: quienes controlaban tierras y reservas tuvieron más poder."
+            "Por ejemplo, la desigualdad: quienes controlaban tierras y reservas tuvieron más poder.",
+            "Porque intervinieron a la vez clima, población y conocimiento, con distinto peso según el lugar."
           ]
         },
         {
@@ -414,7 +465,7 @@
         },
         {
           "tipo": "fuente",
-          "texto": "Elaboración propia. Referencias de alcance: Currículum Mineduc de Historia, Geografía y Ciencias Sociales 7.º básico, OA 2, y texto del estudiante SM."
+          "texto": "Elaboración propia. Referencias de alcance: Currículum Mineduc de Historia, Geografía y Ciencias Sociales 7.º básico, OA 2, y texto del estudiante y guía docente SM."
         }
       ]
     }
