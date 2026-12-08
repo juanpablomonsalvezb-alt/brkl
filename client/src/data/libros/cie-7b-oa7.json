@@ -4,7 +4,7 @@
   "curso": "7.º Básico",
   "asignatura": "Ciencias Naturales",
   "capituloEtiqueta": "Las fuerzas en nuestro entorno",
-  "fuenteMineduc": "Referencia: Ciencias Naturales 7.º básico, texto del estudiante (Mineduc). Redacción, ejemplos y ejercicios propios.",
+  "fuenteMineduc": "Referencia: Ciencias Naturales 7.º básico, textos del estudiante (Mineduc y Ediciones SM) y Santillana Saber Hacer. Redacción, ejemplos y ejercicios propios.",
   "paginas": [
     {
       "numero": 1,
@@ -257,11 +257,29 @@
           ]
         },
         {
+          "tipo": "parrafo",
+          "texto": "La ley de Hooke se escribe **F = k × x**: F es la fuerza en newton, x el estiramiento y **k** la constante elástica del resorte (N/cm o N/m). A mayor k, más rígido es el resorte. Si cuelgas una masa, F es su peso: pasa antes los gramos a kilogramos."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo resuelto",
+          "enunciado": "Al colgar 200 g, un resorte se estira 4 cm. ¿Cuál es k?",
+          "pasos": [
+            "200 g = 0,2 kg; F = 0,2 × 9,8 = 1,96 N.",
+            "k = F ÷ x = 1,96 ÷ 4 = 0,49 N/cm."
+          ]
+        },
+        {
           "tipo": "alerta",
           "titulo": "Límite",
           "parrafos": [
             "Si se sobrepasa el límite elástico, el resorte queda deformado y la proporción deja de cumplirse."
           ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Una masa de 500 g estira 7 cm un resorte. Calcula su constante elástica k.",
+          "respuesta": "F = 0,5 × 9,8 = 4,9 N; k = 4,9 ÷ 7 = 0,7 N/cm."
         }
       ]
     },
@@ -471,7 +489,7 @@
         },
         {
           "tipo": "fuente",
-          "texto": "Referencia: Ciencias Naturales 7.º básico, texto del estudiante (Mineduc). Redacción, ejemplos y ejercicios propios."
+          "texto": "Referencia: Ciencias Naturales 7.º básico, textos del estudiante (Mineduc y Ediciones SM) y Santillana Saber Hacer. Redacción, ejemplos y ejercicios propios."
         }
       ]
     }

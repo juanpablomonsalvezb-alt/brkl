@@ -3,20 +3,20 @@
   "oaId": "cie-7b-oa2",
   "curso": "7.º Básico",
   "asignatura": "Ciencias Naturales",
-  "capituloEtiqueta": "La formación de un nuevo ser humano",
-  "fuenteMineduc": "Referencia: Ciencias Naturales 7.º básico, texto del estudiante (Mineduc). Redacción, ejemplos y ejercicios propios.",
+  "capituloEtiqueta": "La formación de una nueva persona",
+  "fuenteMineduc": "Referencia: Ciencias Naturales 7.º básico, textos del estudiante (Mineduc y Ediciones SM) y Santillana Saber Hacer. Redacción, ejemplos y ejercicios propios.",
   "paginas": [
     {
       "numero": 1,
       "tituloCorto": "Inicio",
       "subtituloIndice": "Qué vas a aprender",
-      "textoVoz": "La formación de un nuevo ser humano. De una sola célula se forma una persona completa. Seguirás el camino desde el ciclo menstrual hasta el nacimiento y la lactancia.",
+      "textoVoz": "La formación de una nueva persona. De una sola célula se forma una persona completa. Seguirás el camino desde el ciclo menstrual hasta el nacimiento y la lactancia.",
       "bloques": [
         {
           "tipo": "apertura",
           "numeroCapitulo": "2",
           "etiquetaUnidad": "Ciencias Naturales",
-          "titulo": "La formación de un nuevo ser humano"
+          "titulo": "La formación de una nueva persona"
         },
         {
           "tipo": "bajada",
@@ -167,6 +167,19 @@
           "titulo": "No es un reloj exacto",
           "parrafos": [
             "La ovulación puede adelantarse o atrasarse, así que el calendario no sirve como método seguro para evitar un embarazo."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El **período fértil** reúne los días en que es más probable quedar embarazada. Como estimación escolar: la ovulación ocurre unos 14 días antes de la siguiente menstruación (día = duración del ciclo − 14) y alrededor de ella se cuentan dos días antes y dos después. Algunos textos usan tres y tres, una estimación más amplia; revisa cuál pide el enunciado."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo resuelto",
+          "enunciado": "En un ciclo de 32 días, ¿cuáles son los días fértiles estimados?",
+          "pasos": [
+            "Ovulación: 32 − 14 = día 18.",
+            "Dos días antes y dos después: del día 16 al 20 del ciclo."
           ]
         }
       ]
@@ -352,6 +365,76 @@
     },
     {
       "numero": 8,
+      "tituloCorto": "Control",
+      "subtituloIndice": "Métodos de control de natalidad",
+      "textoVoz": "Hay métodos naturales y artificiales. Solo el preservativo ayuda además a prevenir infecciones de transmisión sexual.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Métodos de control de natalidad"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los métodos **naturales** se basan en reconocer los días fértiles y evitar las relaciones sexuales en ellos. Los **artificiales** usan barreras, sustancias, dispositivos o cirugía para impedir la fecundación o la ovulación."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En Billings, el moco se ve transparente y elástico en los días fértiles. La temperatura basal sube unas décimas con la ovulación. El método del ritmo falla si el ciclo es irregular."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Método",
+            "Cómo actúa"
+          ],
+          "filas": [
+            [
+              "Naturales: del ritmo, Billings, temperatura basal",
+              "Reconocen los días fértiles por calendario, moco del cuello uterino o temperatura en reposo"
+            ],
+            [
+              "Barrera: preservativo y diafragma",
+              "Impiden que los espermatozoides lleguen al ovocito"
+            ],
+            [
+              "Químico: espermicidas",
+              "Inactivan o destruyen espermatozoides"
+            ],
+            [
+              "Hormonal: píldora, implante",
+              "Hormonas que frenan la ovulación"
+            ],
+            [
+              "Dispositivo intrauterino (DIU)",
+              "Se instala en el útero y dificulta la fecundación"
+            ],
+            [
+              "Quirúrgico: ligadura y vasectomía",
+              "Cortan o cierran las trompas o los conductos deferentes; se consideran permanentes"
+            ]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Embarazo e infecciones no son lo mismo",
+          "parrafos": [
+            "De la tabla, solo el preservativo ayuda además a prevenir infecciones de transmisión sexual. Ningún método natural protege contra ellas. Consulta en un centro de salud antes de elegir."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Una menstruación comienza el 5 de junio y el ciclo dura 30 días. Estima la fecha de ovulación y el período fértil (dos días antes y dos después).",
+          "respuesta": "Ovulación el día 16 del ciclo: 20 de junio. Período fértil: del 18 al 22 de junio."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Clasifica como natural o artificial: Billings, DIU, píldora, temperatura basal.",
+          "respuesta": "Naturales: Billings y temperatura basal. Artificiales: DIU y píldora."
+        }
+      ]
+    },
+    {
+      "numero": 9,
       "tituloCorto": "Practica",
       "subtituloIndice": "Ejercicios",
       "textoVoz": "Resuelve los ejercicios antes de mirar las respuestas.",
@@ -378,7 +461,7 @@
       ]
     },
     {
-      "numero": 9,
+      "numero": 10,
       "tituloCorto": "Respuestas",
       "subtituloIndice": "Respuestas y errores comunes",
       "textoVoz": "Compara tus respuestas y revisa los errores frecuentes.",
@@ -417,7 +500,7 @@
         },
         {
           "tipo": "fuente",
-          "texto": "Referencia: Ciencias Naturales 7.º básico, texto del estudiante (Mineduc). Redacción, ejemplos y ejercicios propios."
+          "texto": "Referencia: Ciencias Naturales 7.º básico, textos del estudiante (Mineduc y Ediciones SM) y Santillana Saber Hacer. Redacción, ejemplos y ejercicios propios."
         }
       ]
     }

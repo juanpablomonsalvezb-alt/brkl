@@ -4,7 +4,7 @@
   "curso": "7.º Básico",
   "asignatura": "Ciencias Naturales",
   "capituloEtiqueta": "Sustancias puras y mezclas",
-  "fuenteMineduc": "Referencia: Ciencias Naturales 7.º básico, texto del estudiante (Mineduc). Redacción, ejemplos y ejercicios propios.",
+  "fuenteMineduc": "Referencia: Ciencias Naturales 7.º básico, textos del estudiante (Mineduc y Ediciones SM) y Santillana Saber Hacer. Redacción, ejemplos y ejercicios propios.",
   "paginas": [
     {
       "numero": 1,
@@ -230,6 +230,24 @@
           "tipo": "pausa_reflexiva",
           "pregunta": "Agitas arena en agua y queda turbia. ¿Es homogénea?",
           "respuesta": "No. Si la dejas reposar, la arena baja al fondo. Es una mezcla heterogénea."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La **densidad** indica cuánta masa hay en cada unidad de volumen: **densidad = masa ÷ volumen**, en g/mL o kg/L. En una sustancia pura, a igual temperatura, no depende de la cantidad; en una mezcla cambia según las proporciones. Entre líquidos que no se mezclan, el menos denso queda arriba."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo resuelto",
+          "enunciado": "Una piedra de 60 g sube el agua de una probeta de 50 a 70 mL. ¿Cuál es su densidad?",
+          "pasos": [
+            "Volumen de la piedra: 70 − 50 = 20 mL.",
+            "Densidad: 60 ÷ 20 = 3 g/mL. Es mayor que la del agua (1 g/mL), por eso se hunde."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Un líquido de 120 g ocupa 150 mL y no se mezcla con el agua. Calcula su densidad e indica si queda arriba o abajo.",
+          "respuesta": "120 ÷ 150 = 0,8 g/mL. Es menor que 1 g/mL: queda sobre el agua."
         }
       ]
     },
@@ -510,7 +528,7 @@
         },
         {
           "tipo": "fuente",
-          "texto": "Referencia: Ciencias Naturales 7.º básico, texto del estudiante (Mineduc). Redacción, ejemplos y ejercicios propios."
+          "texto": "Referencia: Ciencias Naturales 7.º básico, textos del estudiante (Mineduc y Ediciones SM) y Santillana Saber Hacer. Redacción, ejemplos y ejercicios propios."
         }
       ]
     }
