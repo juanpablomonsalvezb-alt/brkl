@@ -246,6 +246,13 @@ export const CARGADORES_LIBROS_POR_OA: Record<string, CargadorCapitulo> = {
   "len-1m-oa9": () => import("./len-1m-oa9.json"),
   "len-1m-oa10": () => import("./len-1m-oa10.json"),
   "len-1m-oa14": () => import("./len-1m-oa14.json"),
+  "mat-1m-oa1": () => import("./mat-1m-oa1.json"),
+  "mat-1m-oa2": () => import("./mat-1m-oa2.json"),
+  "mat-1m-oa3": () => import("./mat-1m-oa3.json"),
+  "mat-1m-oa4": () => import("./mat-1m-oa4.json"),
+  "mat-1m-oa8": () => import("./mat-1m-oa8.json"),
+  "mat-1m-oa10": () => import("./mat-1m-oa10.json"),
+  "mat-1m-oa14": () => import("./mat-1m-oa14.json"),
 };
 
 const cacheCapitulos = new Map<string, CapituloLibroJson>();

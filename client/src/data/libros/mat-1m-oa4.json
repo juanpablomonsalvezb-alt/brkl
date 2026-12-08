@@ -1,0 +1,364 @@
+{
+  "id": "mat-1m-oa4",
+  "oaId": "mat-1m-oa4",
+  "curso": "1.º Medio",
+  "asignatura": "Matemática",
+  "capituloEtiqueta": "OA 4 · Módulo 2 · Álgebra y funciones",
+  "fuenteMineduc": "Referencia curricular: manual escolar de Matemática para primero medio (Mineduc / Santillana), guías docentes (tomos 1 y 2) y temario oficial de exámenes libres. Redacción, ejemplos resueltos y esquemas de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Dos condiciones simultáneas, una solución compartida",
+      "subtituloIndice": "Panorama del capítulo",
+      "textoVoz": "Dos condiciones simultáneas, una solución compartida. Resuelve sistemas de dos ecuaciones lineales con dos incógnitas mediante sustitución, igualación, reducción y representación gráfica en el plano cartesiano..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "4",
+          "etiquetaUnidad": "Módulo 2 · Álgebra y funciones · OA 4",
+          "titulo": "Sistemas de ecuaciones lineales 2x2"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Cuando un problema presenta dos incógnitas relacionadas por dos condiciones lineales simultáneas, formamos un sistema de ecuaciones 2x2. Resolverlo significa encontrar el par ordenado (x, y) que satisface ambas ecuaciones al mismo tiempo."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Propósito del OA 4",
+          "parrafos": [
+            "Aprenderás a resolver sistemas lineales 2x2 con los tres métodos algebraicos (sustitución, igualación y reducción) y a interpretar geométricamente cuándo existe solución única, infinitas soluciones o ninguna solución."
+          ]
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Ruta de aprendizaje"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Forma estándar ax + by = c y verificación de pares ordenados.",
+            "Métodos de sustitución, igualación y reducción (adición).",
+            "Interpretación gráfica en el plano cartesiano: secantes, paralelas y coincidentes.",
+            "Planteamiento y resolución de problemas contextualizados."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Cómo elegir la técnica más rápida",
+      "subtituloIndice": "Los tres métodos algebraicos",
+      "textoVoz": "Cómo elegir la técnica más rápida. Los tres métodos algebraicos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cómo elegir la técnica más rápida"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Comparación de métodos de resolución"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Método",
+            "Idea central",
+            "Cuándo conviene usarlo"
+          ],
+          "filas": [
+            [
+              "Sustitución",
+              "Despeja una incógnita en una ecuación y reemplázala en la otra.",
+              "Cuando alguna variable ya tiene coeficiente 1 o -1."
+            ],
+            [
+              "Igualación",
+              "Aísla una misma variable en las dos igualdades e iguala sus expresiones.",
+              "Cuando ambas ecuaciones ya vienen expresadas como y = ..."
+            ],
+            [
+              "Reducción (adición)",
+              "Multiplica ecuaciones para que una variable tenga coeficientes opuestos y suma.",
+              "Cuando las ecuaciones están ordenadas en forma ax + by = c."
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Verificación obligatoria",
+          "parrafos": [
+            "Al obtener (x, y), reemplaza ambos valores en las dos ecuaciones originales: solo es solución si cumple ambas igualdades."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Resolviendo el mismo sistema por reducción y sustitución",
+      "subtituloIndice": "Ejemplos algebraicos",
+      "textoVoz": "Resolviendo el mismo sistema por reducción y sustitución. Ejemplos algebraicos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Resolviendo el mismo sistema por reducción y sustitución"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Método de reducción",
+          "enunciado": "Resuelve el sistema: (1) 2x + y = 7 ; (2) 3x - y = 8.",
+          "pasos": [
+            "Observa que +y y -y ya son opuestos. Suma ambas ecuaciones verticalmente: 5x = 15, luego x = 3.",
+            "Reemplaza x = 3 en (1): 2(3) + y = 7 -> 6 + y = 7 -> y = 1.",
+            "Comprueba en (2): 3(3) - 1 = 8. Solución única: (3, 1)."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Método de sustitución",
+          "enunciado": "Resuelve: (1) y = 2x - 1 ; (2) x + 3y = 11.",
+          "pasos": [
+            "Sustituye y en (2): x + 3(2x - 1) = 11 -> x + 6x - 3 = 11.",
+            "Reduce y despeja: 7x = 14 -> x = 2.",
+            "Calcula y = 2(2) - 1 = 3. Solución: (2, 3)."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Cada ecuación lineal representa una recta",
+      "subtituloIndice": "Interpretación gráfica",
+      "textoVoz": "Cada ecuación lineal representa una recta. Interpretación gráfica.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cada ecuación lineal representa una recta"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Si despejas y en cada ecuación (y = mx + n), obtienes dos rectas en el plano cartesiano. El punto donde se cruzan esas dos rectas corresponde exactamente a la solución del sistema."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "plano_cartesiano",
+            "rotulo": "Figura 1 · Intersección de las rectas y = 7 - 2x e y = 3x - 8",
+            "pie": "Las rectas se cortan en el punto P(3, 1), que es la solución única del sistema.",
+            "xMin": 0,
+            "xMax": 5,
+            "yMin": -2,
+            "yMax": 7,
+            "puntos": [
+              {
+                "x": 1,
+                "y": 5,
+                "etiqueta": "(1, 5)"
+              },
+              {
+                "x": 3,
+                "y": 1,
+                "etiqueta": "Solución (3, 1)"
+              },
+              {
+                "x": 4,
+                "y": 4,
+                "etiqueta": "(4, 4)"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Solución única, sin solución e infinitas soluciones",
+      "subtituloIndice": "Tipos de solución",
+      "textoVoz": "Solución única, sin solución e infinitas soluciones. Tipos de solución.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Solución única, sin solución e infinitas soluciones"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Clasificación gráfica y algebraica de sistemas 2x2"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Tipo de sistema",
+            "Posición de las rectas",
+            "Señal algebraica",
+            "Razón de coeficientes"
+          ],
+          "filas": [
+            [
+              "Compatible determinado (1 solución)",
+              "Rectas secantes que se cortan en un punto.",
+              "Se obtiene un valor exacto para x e y.",
+              "a/d distinto de b/e"
+            ],
+            [
+              "Incompatible (sin solución)",
+              "Rectas paralelas distintas (misma pendiente, distinto corte).",
+              "Aparece una contradicción como 0 = 5.",
+              "a/d = b/e distinto de c/f"
+            ],
+            [
+              "Compatible indeterminado (infinitas)",
+              "Rectas coincidentes (una es múltiplo de la otra).",
+              "Aparece una identidad como 0 = 0.",
+              "a/d = b/e = c/f"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Reconocer un sistema sin solución",
+          "enunciado": "Analiza: (1) x + 2y = 6 ; (2) 2x + 4y = 10.",
+          "pasos": [
+            "Multiplica (1) por -2: -2x - 4y = -12.",
+            "Suma con (2): 0 = -2 (contradicción). Las rectas son paralelas y el sistema no tiene solución."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Modelar enunciados cotidianos con dos incógnitas",
+      "subtituloIndice": "Problemas aplicados",
+      "textoVoz": "Modelar enunciados cotidianos con dos incógnitas. Problemas aplicados.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Modelar enunciados cotidianos con dos incógnitas"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Entradas de teatro",
+          "enunciado": "Se vendieron 50 entradas entre público general (4000 pesos) y estudiante (2500 pesos), recaudando 162 500 pesos. ¿Cuántas entradas de cada tipo se vendieron?",
+          "pasos": [
+            "Define incógnitas: g = entradas generales, e = entradas estudiante.",
+            "Plantea el sistema: (1) g + e = 50 ; (2) 4000g + 2500e = 162 500.",
+            "Despeja g = 50 - e y reemplaza en (2): 4000(50 - e) + 2500e = 162 500 -> 200 000 - 1500e = 162 500.",
+            "Despeja: 1500e = 37 500 -> e = 25, por lo que g = 25. Se vendieron 25 de cada tipo."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Secuencia completa para resolver un problema 2x2",
+      "subtituloIndice": "Ruta visual",
+      "textoVoz": "Secuencia completa para resolver un problema 2x2. Ruta visual.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Secuencia completa para resolver un problema 2x2"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 2 · Cuatro pasos frente a un sistema 2x2",
+            "pie": "Definir claramente qué representa x e y evita confundir la respuesta final.",
+            "pasos": [
+              {
+                "etiqueta": "1. Modelar",
+                "expresion": "Definir x, y",
+                "detalle": "Escribe qué mide cada incógnita y traduce las dos condiciones."
+              },
+              {
+                "etiqueta": "2. Elegir",
+                "expresion": "Método óptimo",
+                "detalle": "Usa reducción, sustitución o igualación según los coeficientes."
+              },
+              {
+                "etiqueta": "3. Resolver",
+                "expresion": "Hallar (x, y)",
+                "detalle": "Encuentra primero una incógnita y luego sustituye para la segunda."
+              },
+              {
+                "etiqueta": "4. Verificar",
+                "expresion": "Probar en ambas",
+                "detalle": "Comprueba el par en las dos ecuaciones y redacta la respuesta."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Descuidos comunes al resolver sistemas",
+      "subtituloIndice": "Errores frecuentes",
+      "textoVoz": "Descuidos comunes al resolver sistemas. Errores frecuentes.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Descuidos comunes al resolver sistemas"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Errores a evitar y cómo prevenirlos"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Error habitual",
+            "Consecuencia",
+            "Prevención"
+          ],
+          "filas": [
+            [
+              "Sustituir la incógnita despejada en la misma ecuación",
+              "Llega a 0 = 0 aunque el sistema tenga solución única.",
+              "Reemplazar siempre en la otra ecuación del sistema."
+            ],
+            [
+              "Multiplicar solo un lado al aplicar reducción",
+              "Altera la igualdad y produce valores falsos.",
+              "Multiplicar todos los términos, incluido el término independiente."
+            ],
+            [
+              "Entregar solo el valor de x",
+              "La solución de un sistema 2x2 es un par ordenado (x, y).",
+              "Calcular ambas incógnitas y responder lo que pregunta el enunciado."
+            ],
+            [
+              "Confundir 0 = 0 con 0 = k",
+              "Invierte infinitas soluciones con sin solución.",
+              "0 = 0 es verdadero siempre (infinitas); 0 = 5 es falso (ninguna)."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Ideas clave de sistemas lineales",
+      "subtituloIndice": "Síntesis del objetivo",
+      "textoVoz": "Ideas clave de sistemas lineales. Síntesis del objetivo.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ideas clave de sistemas lineales"
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Resumen del OA 4",
+          "parrafos": [
+            "Un sistema lineal 2x2 representa dos rectas en el plano. Su intersección determina si hay una solución única (rectas secantes), ninguna solución (paralelas) o infinitas soluciones (coincidentes)."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Práctica en el Aula",
+          "parrafos": [
+            "Pon en práctica los métodos algebraicos y el reconocimiento gráfico en el módulo interactivo de Matemática 1.º Medio."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,356 @@
+{
+  "id": "mat-1m-oa14",
+  "oaId": "mat-1m-oa14",
+  "curso": "1.º Medio",
+  "asignatura": "Matemática",
+  "capituloEtiqueta": "OA 14 · Módulo 4 · Probabilidad",
+  "fuenteMineduc": "Referencia curricular: manual escolar de Matemática para primero medio (Mineduc / Santillana), guías docentes (tomos 1 y 2) y temario oficial de exámenes libres. Redacción, ejemplos resueltos y esquemas de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Combinar probabilidades de eventos unidos o sucesivos",
+      "subtituloIndice": "Panorama del capítulo",
+      "textoVoz": "Combinar probabilidades de eventos unidos o sucesivos. Calcula probabilidades de eventos simples y compuestos aplicando la regla aditiva (eventos excluyentes y no excluyentes), la regla multiplicativa (independientes y dependientes) y diagramas de árbol..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "14",
+          "etiquetaUnidad": "Módulo 4 · Probabilidad · OA 14",
+          "titulo": "Reglas aditiva y multiplicativa de la probabilidad"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En la vida diaria rara vez calculamos la probabilidad de un solo suceso aislado: a menudo necesitamos saber cuán probable es que suceda un suceso A o un suceso B (unión), o de que ocurra A y luego B (intersección). Las reglas aditiva y multiplicativa formalizan exactamente esos dos escenarios."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Alcance del OA 14",
+          "parrafos": [
+            "Dominarás las reglas de adición y multiplicación combinadas mediante árboles probabilísticos y cuadros de contingencia para resolver problemas de eventos compuestos."
+          ]
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Ejes de estudio"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Regla de Laplace y espacio muestral para eventos equiprobables.",
+            "Regla aditiva: eventos mutuamente excluyentes versus no excluyentes.",
+            "Regla multiplicativa: eventos independientes (con reposición) y dependientes (sin reposición).",
+            "Combinación de ambas reglas mediante diagramas de árbol."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Probabilidad de la unión: A o B",
+      "subtituloIndice": "Regla aditiva",
+      "textoVoz": "Probabilidad de la unión: A o B. Regla aditiva.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Probabilidad de la unión: A o B"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Cuando buscas la probabilidad de que suceda A o B (o ambos), sumas sus probabilidades individuales y restas la intersección para no contar dos veces los resultados compartidos. Si A y B no pueden ocurrir juntos (mutuamente excluyentes), su intersección vale 0."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Fórmula clave",
+          "parrafos": [
+            "P(E ∪ F) = P(E) + P(F) - P(E ∩ F)",
+            "Si A y B son mutuamente excluyentes, P(A y B) = 0 y simplemente P(A o B) = P(A) + P(B)."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Carta roja o rey en un mazo de 52",
+          "enunciado": "Al sacar una carta al azar de una baraja inglesa (52 cartas), ¿qué probabilidad existe de sacar una carta roja o un rey?",
+          "pasos": [
+            "Cartas rojas: P(R) = 26/52. Reyes: P(K) = 4/52.",
+            "No son excluyentes porque existen 2 reyes rojos: P(R y K) = 2/52.",
+            "Aplica la regla aditiva: P(R o K) = 26/52 + 4/52 - 2/52 = 28/52 = 7/13."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Probabilidad de la intersección: A y B",
+      "subtituloIndice": "Regla multiplicativa",
+      "textoVoz": "Probabilidad de la intersección: A y B. Regla multiplicativa.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Probabilidad de la intersección: A y B"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Cuando dos sucesos ocurren de manera conjunta o consecutiva (A y después B), sus probabilidades se multiplican. Debes revisar si el primer resultado altera o no las condiciones del segundo."
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Independencia versus dependencia"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Caso",
+            "Condición",
+            "Fórmula",
+            "Ejemplo clásico"
+          ],
+          "filas": [
+            [
+              "Eventos independientes",
+              "El resultado de A no modifica la probabilidad de B.",
+              "P(A y B) = P(A) · P(B)",
+              "Lanzar una moneda y luego un dado; extraer con reposición."
+            ],
+            [
+              "Eventos dependientes",
+              "El resultado de A cambia los casos posibles para B.",
+              "P(A y B) = P(A) · P(B | A)",
+              "Sacar dos bolitas de una urna sin devolver la primera."
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Extracción sin reposición",
+          "enunciado": "Una bolsa tiene 3 fichas azules y 2 verdes. Se sacan dos fichas seguidas sin devolución. ¿Cuál es la probabilidad de que ambas sean azules?",
+          "pasos": [
+            "Primera azul: P(A1) = 3/5.",
+            "Quedan 2 azules entre 4 fichas totales: P(A2 | A1) = 2/4 = 1/2.",
+            "Multiplica: P(A1 y A2) = (3/5) · (1/2) = 3/10 = 0,3 (30 %)."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Combinar multiplicación a lo largo y suma entre ramas",
+      "subtituloIndice": "Diagramas de árbol",
+      "textoVoz": "Combinar multiplicación a lo largo y suma entre ramas. Diagramas de árbol.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Combinar multiplicación a lo largo y suma entre ramas"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Cuando un experimento tiene varias etapas y más de un camino cumple lo pedido, el diagrama de árbol organiza todos los escenarios sin olvidar ninguno."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 1 · Las dos leyes del diagrama de árbol",
+            "pie": "En cada nudo, la suma de las probabilidades de las ramas salientes siempre debe ser igual a 1.",
+            "nodos": [
+              {
+                "titulo": "A lo largo de una rama",
+                "detalle": "Se MULTIPLICAN las probabilidades de las etapas sucesivas (regla multiplicativa: ocurre etapa 1 Y etapa 2)."
+              },
+              {
+                "titulo": "Entre ramas distintas",
+                "detalle": "Se SUMAN las probabilidades de las ramas favorables que cumplen la condición (regla aditiva: camino 1 O camino 2)."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Uniendo ambas reglas en un mismo problema",
+      "subtituloIndice": "Ejemplos combinados",
+      "textoVoz": "Uniendo ambas reglas en un mismo problema. Ejemplos combinados.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Uniendo ambas reglas en un mismo problema"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Exactamente una ficha azul (sin reposición)",
+          "enunciado": "En la misma bolsa de 3 azules y 2 verdes, se extraen dos fichas sin reposición. ¿Qué probabilidad existe de sacar una ficha de cada color?",
+          "pasos": [
+            "Camino 1 (Azul y luego Verde): (3/5) · (2/4) = 6/20.",
+            "Camino 2 (Verde y luego Azul): (2/5) · (3/4) = 6/20.",
+            "Como ambos caminos son excluyentes, suma sus probabilidades: 6/20 + 6/20 = 12/20 = 3/5 (60 %)."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Complemento para 'al menos uno'",
+          "enunciado": "Lanzamos dos veces un dado equilibrado. ¿Qué probabilidad existe de que aparezca mínimo un 6?",
+          "pasos": [
+            "Calcula el complemento (ningún 6 en ambos lanzamientos): (5/6) · (5/6) = 25/36.",
+            "Resta a 1: P(al menos un 6) = 1 - 25/36 = 11/36."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Comparando probabilidades compuestas",
+      "subtituloIndice": "Visualización de pesos",
+      "textoVoz": "Comparando probabilidades compuestas. Visualización de pesos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Comparando probabilidades compuestas"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "barras_comparacion",
+            "rotulo": "Figura 2 · Distribución de casos al sacar 2 fichas de (3 azules, 2 verdes) sin reposición",
+            "pie": "Sobre 20 resultados equiprobables: 6 son (A,A), 12 son de distinto color y 2 son (V,V).",
+            "totalPartes": 20,
+            "barras": [
+              {
+                "etiqueta": "Ambas azules (6/20)",
+                "pintadas": 6
+              },
+              {
+                "etiqueta": "Distinto color (12/20)",
+                "pintadas": 12
+              },
+              {
+                "etiqueta": "Ambas verdes (2/20)",
+                "pintadas": 2
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Chequeo de coherencia",
+          "parrafos": [
+            "La suma de todos los resultados posibles siempre es 1 (aquí 6/20 + 12/20 + 2/20 = 20/20 = 1) y ninguna probabilidad puede ser menor que 0 ni mayor que 1."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Cómo decidir entre sumar o multiplicar",
+      "subtituloIndice": "Ruta visual",
+      "textoVoz": "Cómo decidir entre sumar o multiplicar. Ruta visual.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cómo decidir entre sumar o multiplicar"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 3 · Decisión rápida en probabilidad",
+            "pie": "Las palabras clave 'o' e 'y' guían la operación, pero verifica siempre exclusión e independencia.",
+            "pasos": [
+              {
+                "etiqueta": "1. Leer",
+                "expresion": "¿'O' o 'Y'?",
+                "detalle": "'O' sugiere regla aditiva; 'Y' sucesivo sugiere regla multiplicativa."
+              },
+              {
+                "etiqueta": "2. Verificar",
+                "expresion": "Exclusión / Reposición",
+                "detalle": "Comprueba si hay elementos repetidos o si cambia el denominador."
+              },
+              {
+                "etiqueta": "3. Armar",
+                "expresion": "Árbol o fórmula",
+                "detalle": "Dibuja ramas cuando haya dos o más etapas encadenadas."
+              },
+              {
+                "etiqueta": "4. Revisar",
+                "expresion": "0 <= P <= 1",
+                "detalle": "Confirma que el resultado esté entre 0 y 1 y simplifica la fracción."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Trampas clásicas en probabilidad compuesta",
+      "subtituloIndice": "Errores frecuentes",
+      "textoVoz": "Trampas clásicas en probabilidad compuesta. Errores frecuentes.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Trampas clásicas en probabilidad compuesta"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Errores habituales y cómo evitarlos"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Error común",
+            "Por qué falla",
+            "Forma correcta"
+          ],
+          "filas": [
+            [
+              "Olvidar restar P(A y B) en eventos no excluyentes",
+              "Cuenta dos veces los elementos repetidos (puede dar > 1).",
+              "Aplicar P(A) + P(B) - P(A y B)."
+            ],
+            [
+              "Mantener el mismo denominador sin reposición",
+              "Al no devolver el elemento, el total disminuye en 1.",
+              "Actualizar numerador y denominador en la segunda etapa."
+            ],
+            [
+              "Olvidar el segundo orden (A,V y V,A)",
+              "'Uno de cada color' incluye ambos órdenes posibles.",
+              "Sumar la probabilidad de todas las ramas favorables."
+            ],
+            [
+              "Sumar probabilidades en lugar de multiplicarlas al pedir 'y'",
+              "P(cara y cara) no es 1/2 + 1/2 = 1.",
+              "Multiplicar: (1/2) · (1/2) = 1/4."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Ideas clave de probabilidad",
+      "subtituloIndice": "Síntesis del objetivo",
+      "textoVoz": "Ideas clave de probabilidad. Síntesis del objetivo.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ideas clave de probabilidad"
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Resumen del OA 14",
+          "parrafos": [
+            "La regla aditiva calcula uniones restando la intersección cuando existe; la regla multiplicativa encadena etapas ajustando la probabilidad condicional cuando no hay reposición. En un diagrama de árbol se multiplica a lo largo de cada rama y se suman las ramas favorables."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Práctica en el Aula",
+          "parrafos": [
+            "Ejercita eventos excluyentes, extracciones sin reposición y árboles de probabilidad en el módulo interactivo de Matemática 1.º Medio."
+          ]
+        }
+      ]
+    }
+  ]
+}

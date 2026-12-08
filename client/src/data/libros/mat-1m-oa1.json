@@ -1,0 +1,404 @@
+{
+  "id": "mat-1m-oa1",
+  "oaId": "mat-1m-oa1",
+  "curso": "1.º Medio",
+  "asignatura": "Matemática",
+  "capituloEtiqueta": "OA 1 · Módulo 1 · Números",
+  "fuenteMineduc": "Referencia curricular: manual escolar de Matemática para primero medio (Mineduc / Santillana), guías docentes (tomos 1 y 2) y temario oficial de exámenes libres. Redacción, ejemplos resueltos y esquemas de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "El conjunto Q y sus formas de escritura",
+      "subtituloIndice": "Panorama del capítulo",
+      "textoVoz": "El conjunto Q y sus formas de escritura. Domina la clasificación de racionales, la conversión entre fracciones y decimales periódicos, la jerarquía operativa y las propiedades algebraicas en Q..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "1",
+          "etiquetaUnidad": "Módulo 1 · Números · OA 1",
+          "titulo": "Operatoria simbólica con números racionales"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un número racional es aquel que puede escribirse como cociente de dos enteros a/b con denominador b distinto de cero. Dentro de este conjunto conviven los naturales, los enteros, las fracciones, los decimales finitos y los decimales infinitos periódicos o semiperiódicos."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Propósito de estudio",
+          "parrafos": [
+            "En esta guía fortalecerás el cálculo simbólico con fracciones y decimales negativos o positivos, aplicando jerarquía de paréntesis, propiedades de los números y traducción desde enunciados verbales."
+          ]
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Contenidos clave"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Clasificación de naturales, enteros y racionales en la recta numérica.",
+            "Conversión exacta de decimales finitos, periódicos y semiperiódicos a fracción.",
+            "Adición, sustracción, multiplicación y división combinadas con paréntesis.",
+            "Aplicación de conmutatividad, asociatividad y distributividad para simplificar."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "De decimal periódico o semiperiódico a fracción",
+      "subtituloIndice": "Representaciones",
+      "textoVoz": "De decimal periódico o semiperiódico a fracción. Representaciones.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "De decimal periódico o semiperiódico a fracción"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Operar con decimales periódicos redondeándolos introduce errores acumulados. Para mantener exactitud simbólica, conviene transformarlos primero en fracción irreducible."
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Reglas de conversión a fracción"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Tipo de decimal",
+            "Procedimiento",
+            "Ejemplo resuelto"
+          ],
+          "filas": [
+            [
+              "Decimal finito",
+              "Numerador sin coma; denominador 1 seguido de tantos ceros como cifras decimales.",
+              "0,35 = 35/100 = 7/20"
+            ],
+            [
+              "Periódico puro",
+              "Resta el número completo menos la parte entera; coloca un nueve por cada dígito periódico.",
+              "1,666... = (16 - 1)/9 = 15/9 = 5/3"
+            ],
+            [
+              "Semiperiódico",
+              "Resta el número completo menos lo anterior al período; divide por 9 por cada cifra periódica y 0 por cada anteperíodo.",
+              "0,2333... = (23 - 2)/90 = 21/90 = 7/30"
+            ]
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "recta_numerica",
+            "rotulo": "Figura 1 · Ubicación de racionales negativos y positivos",
+            "pie": "En la recta numérica, los racionales ocupan infinitos puntos entre dos enteros consecutivos.",
+            "min": -2,
+            "max": 2,
+            "paso": 1,
+            "puntos": [
+              {
+                "valor": -1.5,
+                "etiqueta": "-3/2"
+              },
+              {
+                "valor": -0.5,
+                "etiqueta": "-1/2"
+              },
+              {
+                "valor": 0.75,
+                "etiqueta": "3/4"
+              },
+              {
+                "valor": 1.5,
+                "etiqueta": "3/2"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Reglas exactas para sumar, restar, multiplicar y dividir",
+      "subtituloIndice": "Operatoria en Q",
+      "textoVoz": "Reglas exactas para sumar, restar, multiplicar y dividir. Operatoria en Q.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Reglas exactas para sumar, restar, multiplicar y dividir"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Al combinar fracciones con distinto denominador se igualan denominadores usando el mínimo común múltiplo de los denominadores. Para multiplicar, se multiplican numeradores entre sí y denominadores entre sí, simplificando en cruz antes para trabajar con cifras pequeñas. Para dividir por a/b, se multiplica por su inverso multiplicativo b/a."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Fórmula clave",
+          "parrafos": [
+            "p/q ± r/s = (ps ± qr)/(qs)   |   p/q : r/s = (p/q) · (s/r)",
+            "Fórmulas generales de operatoria racional (q, r, s distintos de cero)."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Jerarquía operativa",
+          "parrafos": [
+            "Respeta siempre el orden: 1) paréntesis desde adentro hacia afuera, 2) multiplicaciones y divisiones de izquierda a derecha, 3) adiciones y sustracciones de izquierda a derecha."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Simplificar antes de calcular con propiedades de Q",
+      "subtituloIndice": "Propiedades",
+      "textoVoz": "Simplificar antes de calcular con propiedades de Q. Propiedades.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Simplificar antes de calcular con propiedades de Q"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Las propiedades conmutativa, asociativa y distributiva permiten reorganizar sumas y productos para evitar cuentas extensas y reducir errores de signo."
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Propiedades operativas en los racionales"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Propiedad",
+            "Expresión simbólica",
+            "Utilidad práctica"
+          ],
+          "filas": [
+            [
+              "Conmutativa",
+              "a + b = b + a ; a · b = b · a",
+              "Reordena fracciones con igual denominador para agruparlas primero."
+            ],
+            [
+              "Asociativa",
+              "(a + b) + c = a + (b + c)",
+              "Agrupa pares cuya suma da un entero (por ejemplo, 1/4 + 3/4 = 1)."
+            ],
+            [
+              "Distributiva",
+              "m · (p + q) = m · p + m · q",
+              "Factoriza un factor común o elimina denominadores al distribuir."
+            ],
+            [
+              "Neutro e inverso",
+              "a + 0 = a ; a · (1/a) = 1",
+              "Permite cancelar términos opuestos y despejar cocientes."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Operaciones combinadas con decimales periódicos y signos",
+      "subtituloIndice": "Ejemplos modelados",
+      "textoVoz": "Operaciones combinadas con decimales periódicos y signos. Ejemplos modelados.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Operaciones combinadas con decimales periódicos y signos"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Operación mixta con paréntesis",
+          "enunciado": "Calcula el valor exacto de: (-2/3 + 0,5) : (1/6) - 1/2",
+          "pasos": [
+            "Convierte 0,5 a fracción: 1/2. Dentro del paréntesis suma -2/3 + 1/2 = (-4 + 3)/6 = -1/6.",
+            "Divide (-1/6) : (1/6) multiplicando por el inverso: (-1/6) · (6/1) = -1.",
+            "Resta 1/2 al resultado: -1 - 1/2 = -3/2."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Uso de la distributividad",
+          "enunciado": "Reduce sin sumar primero: (3/5) · (7/4) + (3/5) · (1/4)",
+          "pasos": [
+            "Identifica el factor común 3/5 y aplica la propiedad distributiva a la inversa: (3/5) · (7/4 + 1/4).",
+            "Suma dentro del paréntesis: 7/4 + 1/4 = 8/4 = 2.",
+            "Multiplica: (3/5) · 2 = 6/5."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Traducir situaciones cotidianas a expresiones racionales",
+      "subtituloIndice": "Lenguaje algebraico",
+      "textoVoz": "Traducir situaciones cotidianas a expresiones racionales. Lenguaje algebraico.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Traducir situaciones cotidianas a expresiones racionales"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Muchos problemas de examen plantean porcentajes, repartos o descuentos en lenguaje verbal. Traducir correctamente cada frase evita invertir el orden de la resta o la división."
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Diccionario rápido verbal-simbólico"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Enunciado verbal",
+            "Traducción simbólica"
+          ],
+          "filas": [
+            [
+              "Los dos tercios de una cantidad x",
+              "(2/3) · x"
+            ],
+            [
+              "La mitad de la diferencia entre a y b",
+              "(a - b) / 2"
+            ],
+            [
+              "Un cuarto menos que el triple de n",
+              "3n - 1/4"
+            ],
+            [
+              "El cociente entre tres quintos y un décimo",
+              "(3/5) : (1/10)"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Problema de presupuesto",
+          "enunciado": "Un taller destina 2/5 de su fondo a materiales y 1/3 del resto a transporte. ¿Qué fracción del fondo original queda disponible?",
+          "pasos": [
+            "Después de materiales queda 1 - 2/5 = 3/5 del fondo.",
+            "El transporte consume (1/3) · (3/5) = 1/5 del fondo total.",
+            "Lo disponible es 3/5 - 1/5 = 2/5 del fondo original."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Secuencia segura para operaciones combinadas",
+      "subtituloIndice": "Ruta visual",
+      "textoVoz": "Secuencia segura para operaciones combinadas. Ruta visual.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Secuencia segura para operaciones combinadas"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 2 · Protocolo de cuatro pasos en Q",
+            "pie": "Seguir este orden elimina la mayoría de los errores de signos y denominadores.",
+            "pasos": [
+              {
+                "etiqueta": "1. Unificar",
+                "expresion": "Todo a fracción",
+                "detalle": "Convierte decimales finitos y periódicos en fracciones irreducibles."
+              },
+              {
+                "etiqueta": "2. Paréntesis",
+                "expresion": "Adentro -> afuera",
+                "detalle": "Resuelve primero corchetes y paréntesis respetando signos."
+              },
+              {
+                "etiqueta": "3. Multiplicar",
+                "expresion": "Simplificar antes",
+                "detalle": "Cambia divisiones a multiplicación por inverso y simplifica en cruz."
+              },
+              {
+                "etiqueta": "4. Cerrar",
+                "expresion": "m.c.m. + reducir",
+                "detalle": "Suma o resta al final y expresa la fracción irreducible."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Fallos clásicos en operatoria racional",
+      "subtituloIndice": "Errores frecuentes",
+      "textoVoz": "Fallos clásicos en operatoria racional. Errores frecuentes.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Fallos clásicos en operatoria racional"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Errores a vigilar y su corrección"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Error común",
+            "Por qué es incorrecto",
+            "Forma correcta"
+          ],
+          "filas": [
+            [
+              "Sumar numeradores y denominadores: 1/2 + 1/3 = 2/5",
+              "Los denominadores indican el tamaño de la parte y no se suman.",
+              "Igualar denominador: 3/6 + 2/6 = 5/6."
+            ],
+            [
+              "Olvidar distribuir el signo menos: -(a - b) = -a - b",
+              "El signo menos afecta a todos los términos del paréntesis.",
+              "Cambiar ambos signos: -(a - b) = -a + b."
+            ],
+            [
+              "Invertir el dividendo en vez del divisor",
+              "Cambiar la primera fracción altera el cociente.",
+              "Mantener la primera fracción e invertir solo la segunda."
+            ],
+            [
+              "Redondear un decimal periódico al inicio",
+              "Se pierde exactitud en pasos intermedios.",
+              "Convertir el período a fracción con 9 antes de operar."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Ideas clave para recordar en el examen",
+      "subtituloIndice": "Síntesis del objetivo",
+      "textoVoz": "Ideas clave para recordar en el examen. Síntesis del objetivo.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ideas clave para recordar en el examen"
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Resumen del OA 1",
+          "parrafos": [
+            "Todo número racional admite escritura fraccionaria exacta. Al trabajar con operaciones combinadas, convierte los decimales periódicos a fracción, aplica la jerarquía operativa y aprovecha las propiedades conmutativa, asociativa y distributiva para simplificar antes de multiplicar."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Conexión con tu práctica",
+          "parrafos": [
+            "Pon a prueba estas reglas en la sección de práctica interactiva del Aula de Matemática 1.º Medio, donde resolverás ejercicios paso a paso con retroalimentación."
+          ]
+        }
+      ]
+    }
+  ]
+}

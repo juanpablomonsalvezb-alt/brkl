@@ -1,0 +1,375 @@
+{
+  "id": "mat-1m-oa2",
+  "oaId": "mat-1m-oa2",
+  "curso": "1.º Medio",
+  "asignatura": "Matemática",
+  "capituloEtiqueta": "OA 2 · Módulo 1 · Números",
+  "fuenteMineduc": "Referencia curricular: manual escolar de Matemática para primero medio (Mineduc / Santillana), guías docentes (tomos 1 y 2) y temario oficial de exámenes libres. Redacción, ejemplos resueltos y esquemas de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Extender las potencias a bases racionales y exponentes negativos",
+      "subtituloIndice": "Panorama del capítulo",
+      "textoVoz": "Extender las potencias a bases racionales y exponentes negativos. Comprende las potencias con base fraccionaria y exponente negativo o cero, sus propiedades operativas y su uso para modelar crecimiento y decrecimiento exponencial..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "2",
+          "etiquetaUnidad": "Módulo 1 · Números · OA 2",
+          "titulo": "Potencias con base en Q y exponentes enteros"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Cuando multiplicas repetidamente una fracción por sí misma, aparece una potencia de base racional. En 1.º Medio el exponente también puede ser cero o negativo, lo que permite expresar razones de cambio, intereses compuestos y decaimiento de sustancias de forma compacta."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Alcance del OA 2",
+          "parrafos": [
+            "Aprenderás a aplicar las propiedades de multiplicación, división y potencia de una potencia en Q, interpretar exponentes negativos y modelar fenómenos de crecimiento y decrecimiento en Ciencias y Economía."
+          ]
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Contenidos del capítulo"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Significado de exponente positivo, cero y negativo con base racional.",
+            "Propiedades de igual base, igual exponente y potencia de una potencia.",
+            "Relación entre base mayor o menor que 1 y crecimiento o decrecimiento.",
+            "Modelación paso a paso de problemas científicos y financieros."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Qué significan el exponente cero y el exponente negativo",
+      "subtituloIndice": "Exponentes enteros",
+      "textoVoz": "Qué significan el exponente cero y el exponente negativo. Exponentes enteros.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Qué significan el exponente cero y el exponente negativo"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Para cualquier base racional a/b distinta de cero, elevar a 0 siempre da 1. Elevar a un exponente entero negativo -n significa invertir la base (tomar su recíproco b/a) y cambiar el exponente a positivo n."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Fórmula clave",
+          "parrafos": [
+            "(a/b)^0 = 1   |   (a/b)^{-n} = (\\frac{b}{a})^n",
+            "Definición de exponente nulo y negativo para a, b distintos de cero."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Evaluar potencias con signo y exponente negativo",
+          "enunciado": "Calcula (-2/3)^(-3) y compáralo con -(2/3)^2.",
+          "pasos": [
+            "Invierte la base respetando su signo: (-2/3)^(-3) = (-3/2)^3.",
+            "Eleva numerador y denominador al cubo: (-27)/8 = -27/8.",
+            "En -(2/3)^2 el signo menos queda fuera del cuadrado: -(4/9) = -4/9."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Multiplicación, división y potencia de una potencia",
+      "subtituloIndice": "Propiedades operativas",
+      "textoVoz": "Multiplicación, división y potencia de una potencia. Propiedades operativas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Multiplicación, división y potencia de una potencia"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Las propiedades conocidas para enteros se transfieren directamente a bases racionales, siempre que las bases sean distintas de cero cuando aparezcan exponentes cero o negativos."
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Formulario esencial de potencias"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Propiedad",
+            "Regla simbólica",
+            "Ejemplo en Q"
+          ],
+          "filas": [
+            [
+              "Producto de igual base",
+              "a^m · a^n = a^(m+n)",
+              "(1/2)^3 · (1/2)^(-1) = (1/2)^2 = 1/4"
+            ],
+            [
+              "Cociente de igual base",
+              "a^m : a^n = a^(m-n)",
+              "(3/4)^2 : (3/4)^5 = (3/4)^(-3) = (4/3)^3"
+            ],
+            [
+              "Potencia de una potencia",
+              "(a^m)^n = a^(m·n)",
+              "((2/5)^(-1))^2 = (2/5)^(-2) = 25/4"
+            ],
+            [
+              "Producto de igual exponente",
+              "a^n · b^n = (a · b)^n",
+              "(2/3)^3 · (3/4)^3 = (1/2)^3 = 1/8"
+            ],
+            [
+              "Cociente de igual exponente",
+              "a^n : b^n = (a : b)^n",
+              "(4/5)^2 : (2/5)^2 = 2^2 = 4"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "El efecto del tamaño de la base en el tiempo",
+      "subtituloIndice": "Crecimiento y decrecimiento",
+      "textoVoz": "El efecto del tamaño de la base en el tiempo. Crecimiento y decrecimiento.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "El efecto del tamaño de la base en el tiempo"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En los modelos exponenciales de la forma C(t) = C0 · r^t, C0 es la cantidad inicial, r es el factor de cambio por período y t es el número de períodos transcurridos. El comportamiento depende por completo de si r es mayor que 1 o está entre 0 y 1."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 1 · Dos regímenes exponenciales",
+            "pie": "El mismo modelo C0 · r^t describe tanto expansión como reducción porcentual constante.",
+            "nodos": [
+              {
+                "titulo": "Crecimiento (r > 1)",
+                "detalle": "Cada período multiplica por un factor mayor que 1 (ej. r = 1,05 para un aumento del 5 % o r = 2 al duplicarse bacterias)."
+              },
+              {
+                "titulo": "Decrecimiento (0 < r < 1)",
+                "detalle": "Cada período conserva solo una fracción (ej. r = 1/2 en vida media radiactiva o r = 0,85 al perder 15 % anual)."
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Cómo hallar el factor r desde un porcentaje",
+          "parrafos": [
+            "Si una cantidad aumenta un p % por período, r = 1 + p/100. Si disminuye un p % por período, r = 1 - p/100."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Reducción de expresiones y problemas reales",
+      "subtituloIndice": "Ejemplos modelados",
+      "textoVoz": "Reducción de expresiones y problemas reales. Ejemplos modelados.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Reducción de expresiones y problemas reales"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Simplificación con exponentes negativos",
+          "enunciado": "Reduce a una sola potencia: [(2/3)^(-2) · (2/3)^5] : (2/3)^(-1)",
+          "pasos": [
+            "Dentro del corchete suma exponentes: -2 + 5 = 3, obteniendo (2/3)^3.",
+            "En la división resta exponentes cuidando el doble signo: 3 - (-1) = 4.",
+            "Resultado: (2/3)^4 = 16/81."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Decrecimiento en Ciencias",
+          "enunciado": "Una muestra médica de 80 mg de un fármaco se reduce a la mitad cada 4 horas. ¿Cuánto permanece después de 12 horas?",
+          "pasos": [
+            "Calcula el número de períodos de 4 horas: t = 12 / 4 = 3 períodos.",
+            "Aplica el modelo con factor r = 1/2: C(3) = 80 · (1/2)^3 = 80 · (1/8) = 10 mg."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Interés compuesto y depreciación",
+      "subtituloIndice": "Aplicación económica",
+      "textoVoz": "Interés compuesto y depreciación. Aplicación económica.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Interés compuesto y depreciación"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En finanzas personales, un depósito con interés compuesto capitaliza intereses sobre el saldo acumulado cada período, lo que genera una potencia de base racional mayor que 1."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Capitalización anual",
+          "enunciado": "Se invierten 100 000 pesos con una rentabilidad anual del 10 % capitalizable cada año durante 2 años.",
+          "pasos": [
+            "El factor anual es r = 1 + 10/100 = 1,1 = 11/10.",
+            "Al cabo de 2 años: 100 000 · (11/10)^2 = 100 000 · (121/100) = 121 000 pesos."
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "barras_comparacion",
+            "rotulo": "Figura 2 · Reducción a la mitad en tres períodos (base 1/2)",
+            "pie": "En cada paso la cantidad restante equivale exactamente a la mitad del período previo.",
+            "totalPartes": 8,
+            "barras": [
+              {
+                "etiqueta": "t = 0",
+                "pintadas": 8
+              },
+              {
+                "etiqueta": "t = 1",
+                "pintadas": 4
+              },
+              {
+                "etiqueta": "t = 2",
+                "pintadas": 2
+              },
+              {
+                "etiqueta": "t = 3",
+                "pintadas": 1
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Cómo reducir cualquier expresión con potencias",
+      "subtituloIndice": "Estrategia visual",
+      "textoVoz": "Cómo reducir cualquier expresión con potencias. Estrategia visual.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cómo reducir cualquier expresión con potencias"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 3 · Secuencia para simplificar potencias",
+            "pie": "Aplica propiedades antes de calcular números grandes.",
+            "pasos": [
+              {
+                "etiqueta": "1. Bases",
+                "expresion": "Igualar bases",
+                "detalle": "Expresa números compuestos en bases primas o fracciones comunes."
+              },
+              {
+                "etiqueta": "2. Potencias",
+                "expresion": "(a^m)^n",
+                "detalle": "Resuelve potencias de potencias multiplicando exponentes."
+              },
+              {
+                "etiqueta": "3. Agrupar",
+                "expresion": "Sumar / restar",
+                "detalle": "Combina productos y cocientes de igual base o igual exponente."
+              },
+              {
+                "etiqueta": "4. Evaluar",
+                "expresion": "Invertir si < 0",
+                "detalle": "Si el exponente final es negativo, invierte la base y calcula."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Trampas típicas con exponentes negativos y sumas",
+      "subtituloIndice": "Errores frecuentes",
+      "textoVoz": "Trampas típicas con exponentes negativos y sumas. Errores frecuentes.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Trampas típicas con exponentes negativos y sumas"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Errores frecuentes y su corrección"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Error",
+            "Por qué falla",
+            "Forma correcta"
+          ],
+          "filas": [
+            [
+              "Creer que a^(-n) es un número negativo",
+              "El signo menos en el exponente invierte la base, no cambia su signo.",
+              "(2/3)^(-2) = (3/2)^2 = 9/4 (positivo)."
+            ],
+            [
+              "Distribuir potencia en una suma: (a + b)^2 = a^2 + b^2",
+              "La potencia solo se distribuye en multiplicación y división.",
+              "Calcular primero la suma o usar cuadrado de binomio."
+            ],
+            [
+              "Confundir (-3)^2 con -3^2",
+              "Sin paréntesis el cuadrado afecta solo al 3, no al signo.",
+              "(-3)^2 = 9, mientras que -3^2 = -9."
+            ],
+            [
+              "Sumar exponentes al sumar potencias: 2^3 + 2^3 = 2^6",
+              "La suma de exponentes solo vale en la multiplicación.",
+              "2^3 + 2^3 = 2 · 2^3 = 2^4 = 16."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Claves finales sobre potencias en Q",
+      "subtituloIndice": "Síntesis del objetivo",
+      "textoVoz": "Claves finales sobre potencias en Q. Síntesis del objetivo.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Claves finales sobre potencias en Q"
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Resumen del OA 2",
+          "parrafos": [
+            "Un exponente negativo invierte la base racional sin alterar su signo. En problemas reales, identifica siempre la cantidad inicial C0, el factor de cambio r y el número exacto de períodos t."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Práctica en el Aula",
+          "parrafos": [
+            "Resuelve problemas de propiedades de potencias y crecimiento exponencial en el módulo interactivo de Matemática 1.º Medio."
+          ]
+        }
+      ]
+    }
+  ]
+}

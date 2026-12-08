@@ -1,0 +1,376 @@
+{
+  "id": "mat-1m-oa3",
+  "oaId": "mat-1m-oa3",
+  "curso": "1.º Medio",
+  "asignatura": "Matemática",
+  "capituloEtiqueta": "OA 3 · Módulo 1 · Álgebra",
+  "fuenteMineduc": "Referencia curricular: manual escolar de Matemática para primero medio (Mineduc / Santillana), guías docentes (tomos 1 y 2) y temario oficial de exámenes libres. Redacción, ejemplos resueltos y esquemas de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Multiplicaciones algebraicas que siguen patrones exactos",
+      "subtituloIndice": "Panorama del capítulo",
+      "textoVoz": "Multiplicaciones algebraicas que siguen patrones exactos. Desarrolla y factoriza cuadrados de binomio, sumas por su diferencia y productos con término común desde representaciones geométricas hasta la completación de cuadrados..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "3",
+          "etiquetaUnidad": "Módulo 1 · Álgebra · OA 3",
+          "titulo": "Productos notables y factorización algebraica"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los productos notables son multiplicaciones de binomios que aparecen tan a menudo en álgebra y geometría que conviene reconocer su estructura directamente, tanto para expandir productos en sumas como para factorizar sumas en productos."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Propósito del OA 3",
+          "parrafos": [
+            "Dominarás los tres productos notables esenciales mediante áreas de cuadrados y rectángulos, los aplicarás para reducir expresiones y aprenderás a completar el cuadrado de un binomio."
+          ]
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Contenidos de esta guía"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Interpretación geométrica de áreas para cada producto notable.",
+            "Cuadrado de binomio, suma por su diferencia y binomio con término común.",
+            "Factorización inversa desde polinomios hacia productos de binomios.",
+            "Completación de cuadrados para reescribir expresiones cuadráticas."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Identidades fundamentales de 1.º Medio",
+      "subtituloIndice": "Los tres patrones",
+      "textoVoz": "Identidades fundamentales de 1.º Medio. Los tres patrones.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Identidades fundamentales de 1.º Medio"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Productos notables esenciales"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Nombre",
+            "Producto",
+            "Desarrollo en suma"
+          ],
+          "filas": [
+            [
+              "Cuadrado de una suma",
+              "(a + b)^2",
+              "a^2 + 2ab + b^2"
+            ],
+            [
+              "Cuadrado de una diferencia",
+              "(a - b)^2",
+              "a^2 - 2ab + b^2"
+            ],
+            [
+              "Suma por su diferencia",
+              "(a + b)(a - b)",
+              "a^2 - b^2"
+            ],
+            [
+              "Binomios con término común",
+              "(x + a)(x + b)",
+              "x^2 + (a + b)x + ab"
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Fórmula clave",
+          "parrafos": [
+            "(a ± b)^2 = a^2 ± 2ab + b^2   |   (a+b)(a-b) = a^2 - b^2",
+            "Observa que el término central 2ab nunca desaparece en un cuadrado de binomio."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Por qué existe el término 2ab al cuadrar un binomio",
+      "subtituloIndice": "Sentido geométrico",
+      "textoVoz": "Por qué existe el término 2ab al cuadrar un binomio. Sentido geométrico.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Por qué existe el término 2ab al cuadrar un binomio"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Si construyes un cuadrado de lado (a + b) y trazas dos líneas interiores, el área total se divide en cuatro regiones: un cuadrado de área a^2, un cuadrado de área b^2 y dos rectángulos idénticos de área ab cada uno."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "modelo_area",
+            "rotulo": "Figura 1 · Descomposición de un cuadrado de lado (a + b)",
+            "pie": "Las cuatro regiones muestran visualmente a^2 + ab + ab + b^2 = a^2 + 2ab + b^2.",
+            "columnas": [
+              10,
+              3
+            ],
+            "filas": [
+              10,
+              3
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Verificación numérica",
+          "parrafos": [
+            "Prueba con a = 10 y b = 3: (10 + 3)^2 = 13^2 = 169. Usando la fórmula: 100 + 2(30) + 9 = 169. Si omitieras el 2ab obtendrías 109, que es falso."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Cómo desarrollar y reducir expresiones",
+      "subtituloIndice": "Ejemplos de expansión",
+      "textoVoz": "Cómo desarrollar y reducir expresiones. Ejemplos de expansión.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cómo desarrollar y reducir expresiones"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Cuadrado de binomio con coeficientes",
+          "enunciado": "Desarrolla (3x - 4)^2.",
+          "pasos": [
+            "Identifica a = 3x y b = 4.",
+            "Eleva el primer término: (3x)^2 = 9x^2.",
+            "Calcula el doble producto con signo menos: -2 · (3x) · 4 = -24x.",
+            "Suma el cuadrado del segundo término: + 4^2 = +16. Resultado: 9x^2 - 24x + 16."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Suma por su diferencia y reducción",
+          "enunciado": "Reduce (x + 5)(x - 5) - (x - 3)(x + 2).",
+          "pasos": [
+            "Expande el primer producto: (x + 5)(x - 5) = x^2 - 25.",
+            "Expande el segundo con término común: (x - 3)(x + 2) = x^2 - x - 6.",
+            "Resta cambiando todos los signos del segundo paréntesis: (x^2 - 25) - (x^2 - x - 6) = x - 19."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "El camino inverso: de suma a producto",
+      "subtituloIndice": "Factorización",
+      "textoVoz": "El camino inverso: de suma a producto. Factorización.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "El camino inverso: de suma a producto"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Factorizar consiste en leer las fórmulas de derecha a izquierda. Reconocer qué patrón corresponde ahorra tiempo y permite simplificar fracciones algebraicas y resolver ecuaciones."
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Pistas rápidas para factorizar"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Si ves esta forma",
+            "Verifica esto",
+            "Factorización"
+          ],
+          "filas": [
+            [
+              "Dos términos restándose: A^2 - B^2",
+              "Ambos son cuadrados perfectos.",
+              "(A + B)(A - B)"
+            ],
+            [
+              "Trinomio: A^2 ± 2AB + B^2",
+              "Extremos cuadrados y término central igual a ±2AB.",
+              "(A ± B)^2"
+            ],
+            [
+              "Trinomio: x^2 + sx + p",
+              "Busca dos enteros a y b que sumen s y multipliquen p.",
+              "(x + a)(x + b)"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Factorizar dos casos",
+          "enunciado": "Factoriza 16m^2 - 49 y x^2 - 7x + 12.",
+          "pasos": [
+            "En 16m^2 - 49, las raíces cuadradas son 4m y 7 -> (4m + 7)(4m - 7).",
+            "En x^2 - 7x + 12, buscamos dos números que sumen -7 y multipliquen +12: son -3 y -4 -> (x - 3)(x - 4)."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Transformar x^2 + bx en un cuadrado perfecto",
+      "subtituloIndice": "Completación de cuadrado",
+      "textoVoz": "Transformar x^2 + bx en un cuadrado perfecto. Completación de cuadrado.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Transformar x^2 + bx en un cuadrado perfecto"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Completar el cuadrado consiste en sumar y restar el término que falta para formar un trinomio cuadrado perfecto. Si tienes x^2 + bx, el término que completa el cuadrado es exactamente la mitad de b elevada al cuadrado: (b/2)^2."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Fórmula clave",
+          "parrafos": [
+            "x^2 + bx = (x + b/2)^2 - (b/2)^2",
+            "Identidad de completación de cuadrado para coeficiente principal igual a 1."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Completar el cuadrado paso a paso",
+          "enunciado": "Reescribe x^2 + 6x + 5 completando el cuadrado.",
+          "pasos": [
+            "Toma la mitad del coeficiente de x: 6/2 = 3, y elévala al cuadrado: 3^2 = 9.",
+            "Suma y resta 9 sin alterar la expresión: (x^2 + 6x + 9) - 9 + 5.",
+            "Factoriza el trinomio y reduce la constante: (x + 3)^2 - 4."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Árbol de decisión para elegir el patrón correcto",
+      "subtituloIndice": "Ruta visual",
+      "textoVoz": "Árbol de decisión para elegir el patrón correcto. Ruta visual.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Árbol de decisión para elegir el patrón correcto"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 2 · Cómo elegir la identidad adecuada",
+            "pie": "Cuenta términos y signos antes de operar.",
+            "pasos": [
+              {
+                "etiqueta": "1. Contar",
+                "expresion": "¿2 o 3 términos?",
+                "detalle": "Diferencia de cuadrados tiene 2; trinomios tienen 3."
+              },
+              {
+                "etiqueta": "2. Raíces",
+                "expresion": "Extremos al cuadrado",
+                "detalle": "Comprueba si el primero y el último tienen raíz exacta."
+              },
+              {
+                "etiqueta": "3. Revisar",
+                "expresion": "Término central",
+                "detalle": "Verifica si es ±2ab (cuadrado) o suma s con producto p."
+              },
+              {
+                "etiqueta": "4. Comprobar",
+                "expresion": "Expandir mentalmente",
+                "detalle": "Multiplica tu resultado para asegurar que coincide con el original."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Equivocaciones habituales en productos notables",
+      "subtituloIndice": "Errores frecuentes",
+      "textoVoz": "Equivocaciones habituales en productos notables. Errores frecuentes.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Equivocaciones habituales en productos notables"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Errores clásicos y corrección"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Error común",
+            "Ejemplo erróneo",
+            "Forma correcta"
+          ],
+          "filas": [
+            [
+              "Olvidar el doble producto 2ab",
+              "(x + 4)^2 = x^2 + 16",
+              "(x + 4)^2 = x^2 + 8x + 16"
+            ],
+            [
+              "No elevar el coeficiente al cuadrado",
+              "(3x)^2 = 3x^2",
+              "(3x)^2 = 9x^2"
+            ],
+            [
+              "Confundir suma de cuadrados con diferencia",
+              "Factorizar x^2 + 9 como (x + 3)(x - 3)",
+              "x^2 + 9 no se factoriza en los reales; (x+3)(x-3) da x^2 - 9."
+            ],
+            [
+              "Olvidar restar (b/2)^2 al completar cuadrado",
+              "x^2 + 6x = (x + 3)^2",
+              "x^2 + 6x = (x + 3)^2 - 9"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Resumen de productos notables",
+      "subtituloIndice": "Síntesis del objetivo",
+      "textoVoz": "Resumen de productos notables. Síntesis del objetivo.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Resumen de productos notables"
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Resumen del OA 3",
+          "parrafos": [
+            "Los productos notables conectan geometría de áreas con manipulación algebraica rápida. Recuerda siempre incluir el término ±2ab en cuadrados de binomio, verificar signos al restar paréntesis y restar (b/2)^2 cuando completes un cuadrado."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Práctica interactiva",
+          "parrafos": [
+            "Ejercita expansiones, factorizaciones y completación de cuadrados en la lección correspondiente del Aula."
+          ]
+        }
+      ]
+    }
+  ]
+}
