@@ -1,0 +1,375 @@
+{
+  "id": "len-1m-oa5",
+  "oaId": "len-1m-oa5",
+  "curso": "1.º Medio",
+  "asignatura": "Lengua y Literatura",
+  "capituloEtiqueta": "OA 05 · Módulo 1 · Lectura literaria",
+  "fuenteMineduc": "Referencia curricular: manual escolar de Lengua y Literatura para primero medio (Mineduc / Santillana), guías docentes (tomos 1 y 2) y temario oficial de exámenes libres. Redacción, ejemplos literarios y actividades de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Leer teatro imaginando el escenario",
+      "subtituloIndice": "Ruta del objetivo",
+      "textoVoz": "Leer teatro imaginando el escenario. Analiza obras dramáticas leídas o vistas considerando el conflicto humano, la evolución de los personajes, los presagios de la tragedia, los códigos de la puesta en escena y los vínculos intertextuales..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "05",
+          "etiquetaUnidad": "Módulo 1 · Lectura literaria · OA 05",
+          "titulo": "El texto dramático y la puesta en escena"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "A diferencia de la narrativa, el texto dramático no depende de un narrador que explique lo que ocurre: la historia se despliega directamente a través del diálogo, el monólogo y las indicaciones escénicas. Por eso se afirma que toda obra teatral posee virtualidad teatral, es decir, fue escrita para cobrar vida ante un público."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Foco de evaluación",
+          "parrafos": [
+            "Analizarás el conflicto dramático y el problema humano que encarna, la transformación de los personajes, los elementos que anuncian un destino trágico y el aporte expresivo de la puesta en escena."
+          ]
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Ejes de esta guía"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Distinguir texto dramático, obra teatral, parlamentos y acotaciones.",
+            "Identificar el conflicto dramático, su desarrollo y el dilema humano de fondo.",
+            "Reconocer claves de la tragedia: presagios, hybris, peripecia y anagnórisis.",
+            "Evaluar cómo iluminación, vestuario, escenografía, sonido y actuación construyen sentido."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Arquitectura de la acción dramática",
+      "subtituloIndice": "Estructura y conflicto",
+      "textoVoz": "Arquitectura de la acción dramática. Estructura y conflicto.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Arquitectura de la acción dramática"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El corazón del drama es el choque entre dos fuerzas en pugna: el protagonista (quien persigue un propósito) y el antagonista (persona, norma social, institución o destino que se opone). Ese enfrentamiento cristaliza un problema humano universal como la justicia, la lealtad, el abuso de poder o la libertad."
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Momentos clave de la acción dramática"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Etapa",
+            "Qué ocurre en escena",
+            "Señal textual frecuente"
+          ],
+          "filas": [
+            [
+              "Presentación del conflicto",
+              "Se muestran las fuerzas opuestas y el detonante inicial.",
+              "Diálogo tenso que revela un mandato, secreto o agravio."
+            ],
+            [
+              "Desarrollo y escalada",
+              "Los intentos de solución fracasan y los bandos se radicalizan.",
+              "Alianzas rotas, amenazas y decisiones irreversibles."
+            ],
+            [
+              "Clímax",
+              "Punto de máxima tensión donde el choque ya no puede postergarse.",
+              "Enfrentamiento directo o revelación decisiva."
+            ],
+            [
+              "Desenlace",
+              "Resolución del conflicto y consecuencias para los personajes.",
+              "Restablecimiento del orden, caída trágica o final abierto."
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Parlamentos y acotaciones",
+          "parrafos": [
+            "Los parlamentos (diálogos, monólogos y apartes) expresan lo que los personajes dicen; las acotaciones (en cursiva o entre paréntesis) indican gestos, tonos de voz, desplazamientos, luz y utilería."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Presagios, símbolos y caída del héroe",
+      "subtituloIndice": "La tragedia",
+      "textoVoz": "Presagios, símbolos y caída del héroe. La tragedia.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Presagios, símbolos y caída del héroe"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En la tradición trágica, desde Sófocles y Shakespeare hasta el teatro moderno, el protagonista enfrenta una encrucijada donde toda salida implica pérdida. Muchas veces su caída no es casual: la obra siembra hechos y símbolos que anticipan la catástrofe."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 1 · Cuatro engranajes clásicos de la tragedia",
+            "pie": "Estos conceptos permiten explicar por qué el desenlace trágico resulta a la vez conmovedor e inevitable.",
+            "nodos": [
+              {
+                "titulo": "Hybris y error trágico",
+                "detalle": "Desmesura, orgullo ciego o equivocación decisiva que desencadena la desgracia."
+              },
+              {
+                "titulo": "Presagios y símbolos",
+                "detalle": "Oráculos, sueños, tormentas, manchas de sangre o advertencias ignoradas que anuncian la ruina."
+              },
+              {
+                "titulo": "Peripecia y anagnórisis",
+                "detalle": "Giro brusco de la fortuna acompañado del reconocimiento tardío de la verdad."
+              },
+              {
+                "titulo": "Catarsis",
+                "detalle": "Impacto emocional en el espectador (compasión y temor) que invita a reflexionar sobre la condición humana."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Cómo hablan los signos no verbales del teatro",
+      "subtituloIndice": "Puesta en escena",
+      "textoVoz": "Cómo hablan los signos no verbales del teatro. Puesta en escena.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cómo hablan los signos no verbales del teatro"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Cuando un montaje sube al escenario, el director traduce y reinterpreta el texto mediante signos visuales y sonoros. Un mismo parlamento puede resultar cómico, irónico o aterrador según la luz, el ritmo de la voz o la distancia corporal entre los actores."
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Recursos de la puesta en escena"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Recurso escénico",
+            "Qué comunica al espectador",
+            "Ejemplo concreto"
+          ],
+          "filas": [
+            [
+              "Iluminación",
+              "Atmósfera emocional, paso del tiempo y foco de atención.",
+              "Un foco cenital frío que aísla al protagonista durante su confesión."
+            ],
+            [
+              "Sonido y música",
+              "Tensión psicológica, entorno físico o contraste irónico.",
+              "Latido creciente antes de una traición o silencio absoluto tras la noticia."
+            ],
+            [
+              "Vestuario y maquillaje",
+              "Época, estatus social, rasgo psicológico o transformación.",
+              "Traje impecable al inicio que termina rasgado y polvoriento en el acto final."
+            ],
+            [
+              "Escenografía y utilería",
+              "Espacio físico, encierro, poder o valor simbólico.",
+              "Una mesa desproporcionadamente larga que separa a una familia."
+            ],
+            [
+              "Actuación",
+              "Intención oculta a través de postura, mirada, pausa y entonación.",
+              "Decir 'te perdono' evitando mirar a los ojos y apretando los puños."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Análisis integrado de una escena dramática",
+      "subtituloIndice": "Modelamiento",
+      "textoVoz": "Análisis integrado de una escena dramática. Modelamiento.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Análisis integrado de una escena dramática"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Evolución de personaje y acotación",
+          "enunciado": "Acto I: 'ELENA (sonríe con calma): Esperaremos lo que diga el consejo.' Acto III: 'ELENA (golpea la mesa y apaga el farol): Nadie volverá a decidir por esta casa.'",
+          "pasos": [
+            "Evolución del personaje: Elena pasa de una postura conciliadora y obediente a una rebeldía decidida.",
+            "Aporte de la acotación: apagar el farol añade un signo visual de ruptura y oscurecimiento del vínculo con el consejo.",
+            "Problema humano: tensión entre la obediencia a la autoridad institucional y la autonomía personal."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Presagio e intertextualidad",
+          "enunciado": "En un drama contemporáneo sobre una gobernadora que prohíbe enterrar a un líder sindical, una anciana advierte que 'las leyes escritas en papel se quiebran ante la memoria de los muertos'.",
+          "pasos": [
+            "Intertextualidad: dialoga directamente con Antígona de Sófocles (ley del Estado frente a ley moral o familiar).",
+            "Función trágica: la advertencia opera como presagio del costo ético y político que pagará la gobernadora."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Del guion escrito al sentido teatral",
+      "subtituloIndice": "Síntesis visual",
+      "textoVoz": "Del guion escrito al sentido teatral. Síntesis visual.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Del guion escrito al sentido teatral"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 2 · Cómo leer un texto dramático con ojos de director",
+            "pie": "Integra siempre lo verbal (diálogos) con lo escénico (acotaciones y montaje).",
+            "pasos": [
+              {
+                "etiqueta": "1. Conflicto",
+                "expresion": "Fuerzas + Dilema",
+                "detalle": "Identifica quién se opone a quién y qué valor humano está en juego."
+              },
+              {
+                "etiqueta": "2. Personajes",
+                "expresion": "Arco + Prejuicios",
+                "detalle": "Observa su evolución, motivaciones y estereotipos de época."
+              },
+              {
+                "etiqueta": "3. Señales",
+                "expresion": "Símbolos + Presagios",
+                "detalle": "Detecta anuncios de la catástrofe y guiños intertextuales."
+              },
+              {
+                "etiqueta": "4. Escena",
+                "expresion": "Luz + Cuerpo + Voz",
+                "detalle": "Interpreta cómo las acotaciones y el montaje potencian el mensaje."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Qué evitar al comentar obras dramáticas",
+      "subtituloIndice": "Errores frecuentes",
+      "textoVoz": "Qué evitar al comentar obras dramáticas. Errores frecuentes.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Qué evitar al comentar obras dramáticas"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Deslices habituales en teatro"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Error común",
+            "Corrección necesaria"
+          ],
+          "filas": [
+            [
+              "Buscar un narrador en la obra",
+              "En teatro no hay narrador (salvo figuras excepcionales como el coro o narrador épico); la historia se muestra en acción."
+            ],
+            [
+              "Saltarse las acotaciones al leer",
+              "Las acotaciones revelan ironías, gestos contradictorios y símbolos esenciales del sentido."
+            ],
+            [
+              "Reducir la tragedia a 'un final triste'",
+              "La tragedia supone un conflicto de valores profundos, error o destino inevitable y reflexión humana."
+            ],
+            [
+              "Separar escenografía de significado",
+              "Cada elección de luz, sonido o vestuario apoya o tensa lo que expresan las palabras."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Ejercicios de análisis dramático",
+      "subtituloIndice": "Práctica",
+      "textoVoz": "Ejercicios de análisis dramático. Práctica.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejercicios de análisis dramático"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Responde con fundamento"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "En una escena, un personaje afirma: 'Estoy feliz por tu ascenso', pero la acotación señala: '(Aprieta el vaso hasta trizarlo y da la espalda)'. ¿Qué aporta la actuación al sentido del parlamento?",
+            "Menciona dos signos escénicos distintos que un director podría usar para mostrar que un protagonista se siente atrapado por su familia, sin cambiar una sola palabra del diálogo.",
+            "¿Por qué un oráculo ignorado o un sueño recurrente en el acto I cumple una función clave en una tragedia?",
+            "Si una obra teatral del siglo XVII presenta a una joven obligada a casarse por conveniencia económica de su padre, ¿cómo conectas ese conflicto con mentalidad propia de aquel período histórico y con la actualidad?",
+            "Explica la diferencia entre monólogo y aparte en un texto dramático."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Verifica tus respuestas",
+      "subtituloIndice": "Solucionario y cierre",
+      "textoVoz": "Verifica tus respuestas. Solucionario y cierre.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Verifica tus respuestas"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Pauta de corrección"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Genera ironía dramática y contradicción: el gesto revela envidia, rabia o resentimiento ocultos tras una cortesía falsa.",
+            "Ejemplos válidos: iluminación muy cerrada que encierra al personaje en un recuadro de luz, escenografía con muros estrechos o sillas dispuestas en círculo que lo rodean, sonido opresivo de puertas cerrándose.",
+            "Opera como presagio que instala tensión trágica: el espectador percibe el peligro antes que el héroe y observa cómo su ceguera acelera la caída.",
+            "Refleja una visión patriarcal donde el matrimonio era un contrato patrimonial decidido por el padre; hoy se contrasta con el reconocimiento de la autonomía personal y la igualdad de derechos.",
+            "En el monólogo el personaje habla solo (o reflexiona en voz alta sin dirigirse a otro interlocutor); en el aparte habla brevemente para el público suponiendo que los demás personajes en escena no lo escuchan."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Cierre del OA 05",
+          "parrafos": [
+            "Cada vez que leas una obra teatral, imagina las luces, las pausas y los cuerpos en movimiento: ahí reside la mitad de su significado."
+          ]
+        }
+      ]
+    }
+  ]
+}
