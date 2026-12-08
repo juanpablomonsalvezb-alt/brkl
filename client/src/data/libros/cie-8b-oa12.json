@@ -1,0 +1,336 @@
+{
+  "id": "cie-8b-oa12",
+  "oaId": "cie-8b-oa12",
+  "curso": "8.º Básico",
+  "asignatura": "Ciencias Naturales",
+  "capituloEtiqueta": "Capítulo 7 · Modelos atómicos",
+  "fuenteMineduc": "Referencia: Ciencias Naturales 8.º básico, texto del estudiante (Mineduc), guía docente (tomos 1 y 2), texto Santillana y temario oficial de exámenes libres. Redacción, ejemplos y ejercicios propios.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Historia del átomo: cómo evoluciona la ciencia",
+      "subtituloIndice": "De la esfera maciza al modelo con niveles de energía",
+      "textoVoz": "En este capítulo analizarás cómo nuevas evidencias experimentales llevaron a transformar los modelos atómicos de Dalton, Thomson, Rutherford y Bohr.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "7",
+          "etiquetaUnidad": "Módulo 3 · Química · OA 12",
+          "titulo": "Evolución de los modelos atómicos"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "La ciencia construye modelos que explican la evidencia disponible en cada época y los reemplaza o perfecciona cuando un nuevo experimento revela hechos que el modelo anterior no puede explicar."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Reconocer que la materia está compuesta por partículas microscópicas",
+            "Distinguir carga eléctrica positiva y negativa"
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Explicar los postulados de Dalton, Thomson, Rutherford y Bohr",
+            "Relacionar cada experimento clave con el cambio de modelo",
+            "Comparar semejanzas y diferencias entre los cuatro modelos clásicos"
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "linea_tiempo",
+            "rotulo": "Figura 7.1 · Evolución histórica del modelo atómico",
+            "pie": "Cada modelo surgió al descubrir evidencia experimental que el anterior no explicaba.",
+            "hitos": [
+              {
+                "fecha": "1808",
+                "titulo": "Dalton",
+                "detalle": "Esfera maciza indivisible; átomos iguales por elemento"
+              },
+              {
+                "fecha": "1897",
+                "titulo": "Thomson",
+                "detalle": "Descubre el electrón; esfera positiva con cargas negativas incrustadas"
+              },
+              {
+                "fecha": "1911",
+                "titulo": "Rutherford",
+                "detalle": "Lámina de oro: núcleo denso positivo y gran espacio vacío"
+              },
+              {
+                "fecha": "1913",
+                "titulo": "Bohr",
+                "detalle": "Electrones en niveles cuantizados de energía alrededor del núcleo"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "La teoría atómica de John Dalton (1808)",
+      "subtituloIndice": "Primer modelo científico respaldado por leyes ponderales",
+      "textoVoz": "Dalton rescató la idea filosófica griega del átomo y la transformó en una teoría científica basada en mediciones de masa.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Postulados centrales de Dalton"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Toda la materia está formada por partículas diminutas e indivisibles llamadas átomos.",
+            "Cada elemento químico se compone de átomos equivalentes entre sí en sus propiedades y masa.",
+            "Los compuestos se forman al combinarse átomos de distintos elementos en proporciones numéricas simples y fijas.",
+            "En una reacción química los átomos se reordenan, pero nunca se crean ni se destruyen."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Límite del modelo: Dalton concebía el átomo como una esfera maciza sin estructura interna, por lo que no podía explicar fenómenos eléctricos."
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "El modelo de J. J. Thomson (1897)",
+      "subtituloIndice": "El descubrimiento del electrón rompe la indivisibilidad",
+      "textoVoz": "Al experimentar con tubos de rayos catódicos, Thomson demostró que el átomo contiene partículas negativas aún más pequeñas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Evidencia experimental y propuesta"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Thomson observó que un haz de rayos catódicos se desviaba hacia la placa positiva de un campo eléctrico, concluyendo que estaba formado por partículas con carga negativa llamadas **electrones**."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Como la materia en conjunto es eléctricamente neutra, propuso un modelo de esfera con carga positiva distribuida uniformemente donde los electrones negativos estaban incrustados (conocido popularmente como 'budín de pasas')."
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "El modelo nuclear de Ernest Rutherford (1911)",
+      "subtituloIndice": "El experimento de la lámina de oro revela el vacío atómico",
+      "textoVoz": "Rutherford bombardeó una finísima lámina de oro con partículas alfa positivas y obtuvo un resultado completamente inesperado.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Qué esperaba Thomson frente a lo que observó Rutherford"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Observación en la lámina de oro",
+            "Qué demostró sobre el átomo"
+          ],
+          "filas": [
+            [
+              "La gran mayoría de las partículas alfa atravesó sin desviarse",
+              "Casi todo el volumen del átomo es **espacio vacío**"
+            ],
+            [
+              "Unas pocas se desviaron con ángulos grandes",
+              "Pasaron cerca de una zona muy concentrada con carga positiva"
+            ],
+            [
+              "Muy pocas rebotaron hacia atrás",
+              "Chocaron contra un **núcleo** diminuto, denso y positivo donde se concentra casi toda la masa"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Rutherford propuso el **modelo planetario**: núcleo central positivo rodeado por electrones girando a gran distancia. Sin embargo, la física clásica predecía que un electrón girando perdería energía y caería sobre el núcleo."
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "El modelo de Niels Bohr (1913)",
+      "subtituloIndice": "Niveles cuantizados de energía y espectros de luz",
+      "textoVoz": "Bohr resolvió la inestabilidad del modelo de Rutherford al proponer órbitas con energías específicas permitidas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Postulados del modelo de Bohr"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Los electrones giran alrededor del núcleo solo en ciertos **niveles estacionarios de energía** (capas n = 1, 2, 3...), sin emitir energía mientras permanecen en ellos.",
+            "Para saltar a un nivel más externo (de mayor energía), el electrón **absorbe** una cantidad exacta de energía.",
+            "Al regresar a un nivel interno, el electrón **emite** esa diferencia de energía en forma de luz de un color específico (explicando los espectros atómicos)."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Aporte posterior del siglo XX",
+          "parrafos": [
+            "En 1932 James Chadwick descubrió el **neutrón** (partícula sin carga en el núcleo), y el modelo mecano-cuántico actual reemplazó las órbitas fijas por **orbitales** (zonas de probabilidad donde encontrar al electrón)."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Comparación directa de los cuatro modelos",
+      "subtituloIndice": "Semejanzas, diferencias y qué explica cada uno",
+      "textoVoz": "Esta tabla sintetiza qué conservó y qué corrigió cada científico respecto a su predecesor.",
+      "bloques": [
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Modelo",
+            "Estructura propuesta",
+            "Evidencia clave",
+            "Principal limitación"
+          ],
+          "filas": [
+            [
+              "Dalton",
+              "Esfera maciza indivisible",
+              "Leyes de conservación y proporciones",
+              "No explica cargas eléctricas ni partículas subatómicas"
+            ],
+            [
+              "Thomson",
+              "Esfera positiva con electrones",
+              "Tubos de rayos catódicos",
+              "No explica rebotes en la lámina de oro"
+            ],
+            [
+              "Rutherford",
+              "Núcleo denso + corteza vacía",
+              "Dispersión de partículas alfa en oro",
+              "No explica por qué el electrón no cae al núcleo"
+            ],
+            [
+              "Bohr",
+              "Núcleo + niveles cuantizados",
+              "Espectros de emisión de luz (hidrógeno)",
+              "Insuficiente para explicar en detalle átomos con muchos electrones"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Partículas subatómicas actuales",
+      "subtituloIndice": "Protones, neutrones y electrones en el átomo neutro",
+      "textoVoz": "Hoy describimos el átomo a partir de tres partículas fundamentales con carga y ubicación precisas.",
+      "bloques": [
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Partícula",
+            "Carga eléctrica",
+            "Ubicación",
+            "Masa relativa aproximada"
+          ],
+          "filas": [
+            [
+              "Protón (p⁺)",
+              "Positiva (+1)",
+              "Núcleo",
+              "1 uma (pesado)"
+            ],
+            [
+              "Neutrón (n⁰)",
+              "Neutra (0)",
+              "Núcleo",
+              "1 uma (pesado)"
+            ],
+            [
+              "Electrón (e⁻)",
+              "Negativa (-1)",
+              "Corteza / orbitales",
+              "Casi 2 000 veces más liviano que un protón"
+            ]
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Si un átomo es eléctricamente neutro y tiene 8 protones en su núcleo, ¿cuántos electrones posee?",
+          "respuesta": "Tiene exactamente 8 electrones, porque las cargas positivas y negativas deben equilibrarse."
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Práctica nueva sobre modelos atómicos",
+      "subtituloIndice": "Responde las cuatro actividades",
+      "textoVoz": "Verifica que conectas experimentos, limitaciones y postulados.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Actividades"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "1. ¿Qué descubrimiento experimental refutó la idea de Dalton de que el átomo era indivisible?",
+            "2. En el experimento de Rutherford, ¿por qué el hecho de que casi todas las partículas alfa atravesaran la lámina de oro demostró que el átomo es mayormente espacio vacío?",
+            "3. Según Bohr, ¿qué ocurre con la energía cuando un electrón salta desde el nivel 3 hacia el nivel 1?",
+            "4. Ordena cronológicamente los aportes: a) niveles de energía; b) esfera indivisible; c) núcleo denso; d) descubrimiento del electrón."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Síntesis y solucionario",
+      "subtituloIndice": "Resumen del OA 12 y respuestas verificadas",
+      "textoVoz": "Revisa tus respuestas antes de entrar al Aula.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Claves para el examen"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Los modelos científicos son provisionales y cambian frente a nueva evidencia experimental.",
+            "Dalton propuso la esfera indivisible; Thomson incorporó el electrón; Rutherford descubrió el núcleo; Bohr propuso niveles cuantizados de energía.",
+            "En un átomo neutro el número de protones iguala al de electrones."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas de la práctica (página 8)"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Pregunta",
+            "Respuesta esperada"
+          ],
+          "filas": [
+            [
+              "1. Refutación de Dalton",
+              "El descubrimiento del electrón por J. J. Thomson mediante tubos de rayos catódicos."
+            ],
+            [
+              "2. Espacio vacío",
+              "Porque si el átomo fuera macizo, la mayoría de las partículas habría rebotado; al pasar casi todas directo, la materia se concentra en un núcleo diminuto."
+            ],
+            [
+              "3. Salto en Bohr",
+              "El electrón libera (emite) energía en forma de luz correspondiente a la diferencia entre ambos niveles."
+            ],
+            [
+              "4. Orden cronológico",
+              "b) Dalton -> d) Thomson -> c) Rutherford -> a) Bohr."
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

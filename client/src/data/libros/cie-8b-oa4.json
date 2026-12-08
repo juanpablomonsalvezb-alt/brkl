@@ -1,0 +1,323 @@
+{
+  "id": "cie-8b-oa4",
+  "oaId": "cie-8b-oa4",
+  "curso": "8.º Básico",
+  "asignatura": "Ciencias Naturales",
+  "capituloEtiqueta": "Capítulo 2 · Plantas y transporte",
+  "fuenteMineduc": "Referencia: Ciencias Naturales 8.º básico, texto del estudiante (Mineduc), guía docente (tomos 1 y 2), texto Santillana y temario oficial de exámenes libres. Redacción, ejemplos y ejercicios propios.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Las plantas como organismos activos",
+      "subtituloIndice": "Transporte interno, intercambio de gases y respuesta a estímulos",
+      "textoVoz": "En este capítulo analizarás cómo las plantas absorben agua por ósmosis, transportan savia e intercambian gases por sus estomas.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "2",
+          "etiquetaUnidad": "Módulo 1 · Biología · OA 4",
+          "titulo": "Transporte, intercambio gaseoso y respuestas en plantas"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Aunque permanecen fijas al suelo, las plantas cuentan con tejidos conductores y poros regulables que responden de manera precisa a la luz, la humedad y la gravedad."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Comprender qué necesitan las plantas para hacer fotosíntesis",
+            "Reconocer partes básicas: raíz, tallo y hojas"
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Explicar la absorción de agua por ósmosis en pelos radicales",
+            "Distinguir el transporte por xilema y floema",
+            "Explicar el rol de los estomas y comparar plantas con animales"
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Para sobrevivir, una planta debe llevar agua desde las raíces hasta las hojas más altas y repartir los azúcares fabricados en las hojas hacia todo el organismo."
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Absorción de agua y sales: ósmosis en las raíces",
+      "subtituloIndice": "Cómo sube el agua desde el suelo sin corazón ni bomba mecánica",
+      "textoVoz": "Los pelos radicales multiplican la superficie de contacto con el suelo para absorber agua por ósmosis.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "De la tierra al interior de la raíz"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En el interior de las células de la raíz suele haber mayor concentración de sales minerales que en el agua del suelo. Por **ósmosis**, el agua atraviesa la membrana hacia adentro de la raíz y avanza hacia los conductos centrales."
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Qué ocurre si el suelo es demasiado salino",
+          "parrafos": [
+            "Si se riega una planta común con agua muy salada, el suelo queda más concentrado que la raíz y el agua **sale** por ósmosis, deshidratando y marchitando la planta."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Xilema y floema: las dos carreteras vegetales",
+      "subtituloIndice": "Savia bruta hacia arriba y savia elaborada en ambos sentidos",
+      "textoVoz": "Las plantas vasculares poseen dos redes de vasos especializados con direcciones y contenidos diferentes.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Comparación entre xilema y floema"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Tejido conductor",
+            "Qué transporta",
+            "Dirección del flujo",
+            "Fuerza impulsora principal"
+          ],
+          "filas": [
+            [
+              "Xilema",
+              "Savia bruta (agua y sales minerales)",
+              "Unidireccional: desde raíces hacia hojas",
+              "Transpiración foliar y cohesión-adhesión del agua"
+            ],
+            [
+              "Floema",
+              "Savia elaborada (azúcares de la fotosíntesis)",
+              "Bidireccional: desde hojas a raíces, frutos y brotes",
+              "Diferencias de presión en células vivas del floema"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Efecto de dañar la corteza",
+          "enunciado": "Si un roedor quita un anillo completo de corteza alrededor del tronco (donde corre el floema) sin cortar el centro leñoso (xilema), ¿qué ocurre?",
+          "pasos": [
+            "El agua sigue subiendo por el xilema, pero los azúcares ya no bajan a las raíces.",
+            "Con el tiempo las raíces se quedan sin energía y el árbol termina muriendo."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Estomas: válvulas microscópicas en las hojas",
+      "subtituloIndice": "Intercambio de CO₂, O₂ y vapor de agua",
+      "textoVoz": "Los estomas están formados por dos células oclusivas que se abren o cierran según la luz y la disponibilidad de agua.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Tres procesos coordinados en los estomas"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Rol de los estomas",
+            "pie": "Por el mismo poro microscópico ocurren tres intercambios vitales.",
+            "nodos": [
+              {
+                "titulo": "Fotosíntesis (de día)",
+                "detalle": "Ingresa dióxido de carbono (CO₂) y sale oxígeno (O₂)."
+              },
+              {
+                "titulo": "Respiración celular (día y noche)",
+                "detalle": "Ingresa oxígeno y se libera dióxido de carbono."
+              },
+              {
+                "titulo": "Transpiración",
+                "detalle": "Sale vapor de agua, lo que genera la succión que impulsa el xilema."
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Cuando hace mucho calor y falta agua en el suelo, las células oclusivas pierden turgencia y **cierran el estoma** para evitar que la planta se deshidrate, aunque eso reduzca temporalmente la entrada de CO₂."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué muchos cactus del desierto abren sus estomas de noche y los cierran de día?",
+          "respuesta": "Para reducir drásticamente la pérdida de agua por transpiración bajo el calor extremo diurno."
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Respuesta a estímulos del ambiente: tropismos y nastias",
+      "subtituloIndice": "Cómo perciben la luz, la gravedad y el contacto",
+      "textoVoz": "Al igual que los animales responden al entorno, las plantas orientan su crecimiento o mueven órganos frente a estímulos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Tropismos (crecimiento dirigido) frente a nastias (movimiento rápido)"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Respuesta",
+            "Estímulo",
+            "Ejemplo concreto"
+          ],
+          "filas": [
+            [
+              "Fototropismo positivo",
+              "Luz solar",
+              "El tallo de una planta de interior se curva hacia la ventana"
+            ],
+            [
+              "Geotropismo (gravitropismo)",
+              "Gravedad",
+              "La raíz crece hacia abajo (positivo) y el tallo hacia arriba (negativo)"
+            ],
+            [
+              "Tigmotropismo",
+              "Contacto físico",
+              "Los zarcillos de una parra se enrollan alrededor de un alambre"
+            ],
+            [
+              "Nastia (fotonastia / sismonastia)",
+              "Luz o tacto (sin dirección fija)",
+              "Las hojas de la mimosa se pliegan al tocarlas; algunas flores se cierran de noche"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Comparación entre plantas y animales",
+      "subtituloIndice": "Soluciones distintas para problemas biológicos equivalentes",
+      "textoVoz": "Tanto plantas como animales deben transportar nutrientes, intercambiar gases y responder a estímulos, usando órganos diferentes.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Tabla comparativa de sistemas"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Función vital",
+            "En plantas vasculares",
+            "En animales (ser humano)"
+          ],
+          "filas": [
+            [
+              "Transporte interno",
+              "Xilema y floema (impulsados por transpiración y presión)",
+              "Sistema circulatorio con sangre bombeada por el corazón"
+            ],
+            [
+              "Intercambio gaseoso",
+              "Estomas en hojas y lenticelas en tallos",
+              "Sistema respiratorio (alvéolos pulmonares)"
+            ],
+            [
+              "Respuesta a estímulos",
+              "Hormonas vegetales, tropismos y nastias",
+              "Sistema nervioso y sistema endocrino"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Evidencia experimental: transpiración y luz",
+      "subtituloIndice": "Interpretar un experimento escolar clásico",
+      "textoVoz": "En ciencias, un experimento con grupo control permite confirmar qué factor causa un cambio observado.",
+      "bloques": [
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Experimento con bolsa transparente",
+          "enunciado": "Se cubren con bolsas plásticas selladas una rama con hojas al sol (A) y una rama similar en oscuridad (B). A las dos horas, la bolsa A tiene muchas gotitas de agua y la B casi ninguna.",
+          "pasos": [
+            "Explicación: la luz estimuló la apertura de estomas en la rama A, aumentando la **transpiración** de vapor de agua.",
+            "Conclusión: la luz regula la apertura estomática y acelera el ascenso de agua por el xilema."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Práctica nueva de fisiología vegetal",
+      "subtituloIndice": "Responde las cuatro preguntas sobre transporte y estomas",
+      "textoVoz": "Comprueba que dominas ósmosis, vasos conductores, estomas y respuestas a estímulos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Actividades"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "1. Explica en tus palabras cómo absorbe agua la raíz de una planta desde el suelo usando el concepto de **ósmosis**.",
+            "2. Completa: el ________ transporta savia bruta solo hacia arriba, mientras el ________ reparte azúcares en ambos sentidos.",
+            "3. ¿Qué le ocurre a los estomas de una planta en un día muy caluroso y seco, y cuál es la ventaja de esa reacción?",
+            "4. Un poroto germinado en una caja cerrada con un solo agujero lateral crece doblándose hacia ese orificio. ¿Qué tipo de respuesta y estímulo intervienen?"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Síntesis y solucionario",
+      "subtituloIndice": "Resumen del OA 4 y respuestas verificadas",
+      "textoVoz": "Revisa tus respuestas antes de pasar a la práctica interactiva del Aula.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Claves para el examen"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Las raíces absorben agua por **ósmosis** gracias a sus pelos radicales.",
+            "**Xilema** sube agua y sales; **floema** distribuye azúcares en ambos sentidos.",
+            "Los **estomas** regulan entrada de CO₂, salida de O₂ y pérdida de agua por transpiración.",
+            "Las plantas responden a estímulos mediante **tropismos** (crecimiento orientado) y **nastias** (movimientos reversibles)."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas de la práctica (página 8)"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Pregunta",
+            "Respuesta esperada"
+          ],
+          "filas": [
+            [
+              "1. Ósmosis",
+              "El agua pasa desde el suelo (menor concentración de solutos) hacia el interior de las células radicales (mayor concentración) a través de sus membranas."
+            ],
+            [
+              "2. Vasos conductores",
+              "xilema / floema."
+            ],
+            [
+              "3. Estomas en sequía",
+              "Se cierran al perder turgencia las células oclusivas; así evitan la deshidratación por exceso de transpiración."
+            ],
+            [
+              "4. Respuesta",
+              "Fototropismo positivo frente al estímulo de la luz."
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}
