@@ -4,7 +4,7 @@
   "curso": "7.º Básico",
   "asignatura": "Matemática",
   "capituloEtiqueta": "Capítulo 9 · Probabilidad",
-  "fuenteMineduc": "Currículum Mineduc, Matemática 7.º Básico, OA 18. Referencia: Mineduc, libro escolar del nivel.",
+  "fuenteMineduc": "Currículum Mineduc, Matemática 7.º Básico, OA 18. Referencia: Mineduc, libro escolar del nivel y guía docente.",
   "paginas": [
     {
       "numero": 1,
@@ -300,6 +300,13 @@
           "parrafos": [
             "Usar Laplace cuando los resultados no tienen la misma posibilidad, como en la tapa."
           ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Qué significa equiprobable",
+          "parrafos": [
+            "En una bolsa con 4 bolitas amarillas, 3 verdes y 1 roja, idénticas al tacto, cada bolita tiene igual opción de salir, así que P(roja) = 1/8. Los colores, en cambio, no son igual de probables."
+          ]
         }
       ]
     },
@@ -361,6 +368,15 @@
           "titulo": "Orden",
           "parrafos": [
             "CS y SC son resultados distintos: la moneda que salió cara cambia."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Leer el árbol",
+          "enunciado": "Se combinan 2 poleras (A, B) con 3 gorros (1, 2, 3).",
+          "pasos": [
+            "Se escribe cada camino: A1, A2, A3, B1, B2, B3.",
+            "Hay **6** casos; P(usar gorro 2) = 2/6 = 1/3."
           ]
         }
       ]

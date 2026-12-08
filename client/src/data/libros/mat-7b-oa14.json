@@ -4,7 +4,7 @@
   "curso": "7.º Básico",
   "asignatura": "Matemática",
   "capituloEtiqueta": "Capítulo 7 · Plano y vectores",
-  "fuenteMineduc": "Currículum Mineduc, Matemática 7.º Básico, OA 14. Referencia: Mineduc, libro escolar del nivel.",
+  "fuenteMineduc": "Currículum Mineduc, Matemática 7.º Básico, OA 14. Referencia: Mineduc, libro escolar del nivel y guía docente.",
   "paginas": [
     {
       "numero": 1,
@@ -342,6 +342,13 @@
           "titulo": "Error frecuente",
           "parrafos": [
             "Restar inicial menos final: se obtiene el vector de sentido contrario."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Componentes no son el punto de llegada",
+          "parrafos": [
+            "El vector que va de (2, 1) a (5, 3) es **(3, 2)**, no (5, 3). Las componentes miden el movimiento; solo coinciden con las coordenadas finales si la flecha parte del origen."
           ]
         }
       ]

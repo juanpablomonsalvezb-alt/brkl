@@ -4,7 +4,7 @@
   "curso": "7.º Básico",
   "asignatura": "Matemática",
   "capituloEtiqueta": "Capítulo 2 · Fracciones y decimales",
-  "fuenteMineduc": "Currículum Mineduc, Matemática 7.º Básico, OA 3. Referencia: Mineduc, libro escolar del nivel.",
+  "fuenteMineduc": "Currículum Mineduc, Matemática 7.º Básico, OA 3. Referencia: Mineduc, libro escolar del nivel y guía docente.",
   "paginas": [
     {
       "numero": 1,
@@ -176,6 +176,13 @@
           "titulo": "Error frecuente",
           "parrafos": [
             "Invertir el dividendo. La fracción que se da vuelta es la segunda."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Se invierte una sola",
+          "parrafos": [
+            "Dar vuelta las dos fracciones también es incorrecto: el dividendo se copia tal cual."
           ]
         }
       ]
@@ -424,6 +431,22 @@
           "titulo": "Dato útil",
           "parrafos": [
             "Multiplicar por un número menor que 1 achica; dividir por un número menor que 1 agranda."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 11 · Operación combinada",
+          "enunciado": "1/2 + 3/4 : 3/2.",
+          "pasos": [
+            "La división se resuelve antes que la suma: 3/4 · 2/3 = 1/2.",
+            "1/2 + 1/2 = **1**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Calcular de izquierda a derecha sin respetar la prioridad. Primero paréntesis, luego productos y cocientes, y al final sumas y restas."
           ]
         }
       ]

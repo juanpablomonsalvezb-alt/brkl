@@ -4,7 +4,7 @@
   "curso": "7.º Básico",
   "asignatura": "Matemática",
   "capituloEtiqueta": "Capítulo 3 · Porcentajes",
-  "fuenteMineduc": "Currículum Mineduc, Matemática 7.º Básico, OA 4. Referencia: Mineduc, libro escolar del nivel.",
+  "fuenteMineduc": "Currículum Mineduc, Matemática 7.º Básico, OA 4. Referencia: Mineduc, libro escolar del nivel y guía docente.",
   "paginas": [
     {
       "numero": 1,
@@ -151,6 +151,22 @@
           "titulo": "Error frecuente",
           "parrafos": [
             "Escribir 5 % como 0,5. El 5 % es 0,05."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Un solo decimal",
+          "parrafos": [
+            "0,6 no es 6 %. Completa dos cifras tras la coma, 0,60, y se lee **60 %**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo · Porcentaje con coma",
+          "enunciado": "Calcular el 2,5 % de 800.",
+          "pasos": [
+            "2,5 % = 2,5 : 100 = 0,025.",
+            "0,025 · 800 = **20**."
           ]
         }
       ]

@@ -4,7 +4,7 @@
   "curso": "7.º Básico",
   "asignatura": "Matemática",
   "capituloEtiqueta": "Capítulo 4 · Álgebra",
-  "fuenteMineduc": "Currículum Mineduc, Matemática 7.º Básico, OA 6. Referencia: Mineduc, libro escolar del nivel.",
+  "fuenteMineduc": "Currículum Mineduc, Matemática 7.º Básico, OA 6. Referencia: Mineduc, libro escolar del nivel y guía docente.",
   "paginas": [
     {
       "numero": 1,
@@ -133,6 +133,13 @@
           "parrafos": [
             "Leer 3x como treinta y tantos. Es una multiplicación: tres veces x."
           ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Al reemplazar",
+          "parrafos": [
+            "Si n = 4, la expresión 2n vale 2 · 4 = 8 y no 24. Al principio conviene anotar el punto de la multiplicación."
+          ]
         }
       ]
     },
@@ -202,6 +209,13 @@
           "titulo": "Paréntesis",
           "parrafos": [
             "Indican qué se calcula antes. Cambiarlos cambia el significado."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Frases ambiguas",
+          "parrafos": [
+            "Decir «cinco veces un número menos uno» admite 5n - 1 y 5(n - 1). Antes de traducir, aclara qué cantidad se multiplica."
           ]
         }
       ]
@@ -466,6 +480,31 @@
           "titulo": "Poder de la letra",
           "parrafos": [
             "Una igualdad escrita con letras afirma algo para todos los números."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Construir una ecuación",
+          "parrafos": [
+            "Una **ecuación** es una igualdad con una cantidad desconocida. Se construye eligiendo la letra, escribiendo cada dato como expresión e igualando lo que la situación declara equivalente."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 12 · De la frase a la ecuación",
+          "enunciado": "El triple de un número, menos 4, es 20.",
+          "pasos": [
+            "Incógnita: n.",
+            "Ecuación: **3n - 4 = 20**. Con n = 8 se cumple."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 13 · Consecutivos",
+          "enunciado": "Tres números seguidos suman 72.",
+          "pasos": [
+            "Se anotan n, n + 1 y n + 2.",
+            "Ecuación: **n + (n + 1) + (n + 2) = 72**, que se cumple con 23, 24 y 25."
           ]
         }
       ]

@@ -4,7 +4,7 @@
   "curso": "7.º Básico",
   "asignatura": "Matemática",
   "capituloEtiqueta": "Capítulo 8 · Estadística",
-  "fuenteMineduc": "Currículum Mineduc, Matemática 7.º Básico, OA 16. Referencia: Mineduc, libro escolar del nivel.",
+  "fuenteMineduc": "Currículum Mineduc, Matemática 7.º Básico, OA 16. Referencia: Mineduc, libro escolar del nivel y guía docente.",
   "paginas": [
     {
       "numero": 1,
@@ -130,6 +130,13 @@
           "parrafos": [
             "Generalizar desde muy pocas personas o desde un grupo especial."
           ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Más grande no siempre es mejor",
+          "parrafos": [
+            "Encuestar a 200 estudiantes de un solo nivel representa peor al colegio que preguntar a 40 sorteados entre todos los niveles. Importa que la muestra se parezca a la población."
+          ]
         }
       ]
     },
@@ -194,6 +201,13 @@
           "titulo": "Moda",
           "parrafos": [
             "El dato con mayor frecuencia es la moda: aquí, el bus."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Define qué se mide",
+          "parrafos": [
+            "Antes de tabular, fija la característica estudiada y categorías sin cruces. Si el total no coincide con las respuestas recogidas, revisa el registro o el instrumento."
           ]
         }
       ]
