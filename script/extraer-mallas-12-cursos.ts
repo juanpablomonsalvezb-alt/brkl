@@ -555,6 +555,80 @@ const MALLA_8B_CURADA: AsignaturaJson[] = [
   },
 ];
 
+// Malla curada de 1.º Medio: cada guía publicada agrega su oaId y pasa a "listo".
+const MALLA_1M_CURADA: AsignaturaJson[] = [
+  {
+    slug: "lengua-y-literatura",
+    nombre: "Lengua y Literatura",
+    oas: [
+      { oaCodigo: "OA 03", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Analizar las narraciones leídas para enriquecer su comprensión, considerando, cuando sea pertinente", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 05", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Analizar los textos dramáticos leídos o vistos, para enriquecer su comprensión, considerando, cuando sea", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 8", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Formular una interpretación de los textos literarios leídos o vistos, que sea coherente con su análisis", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 09", semestre: "S2", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Analizar y evaluar textos con finalidad argumentativa, como columnas de opinión, cartas, discursos y", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 10", semestre: "S2", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Analizar y evaluar textos de los medios de comunicación como noticias, reportajes, cartas al director", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 14", semestre: "S2", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Escribir, con el propósito de persuadir, textos de diversos géneros, en particular ensayos sobre los", nucleoExamen: true, estado: "pendiente" },
+    ],
+  },
+  {
+    slug: "matematica",
+    nombre: "Matemática",
+    oas: [
+      { oaCodigo: "OA 1", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Calcular operaciones con números racionales en forma simbólica", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 2", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Mostrar que comprenden las potencias de base racional y exponente entero", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 3", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Desarrollar los productos notables de manera concreta, pictórica y simbólica", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 4", semestre: "S1", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Resolver sistemas de ecuaciones lineales (2x2) relacionados con problemas de la vida diaria y de otras", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 8", semestre: "S1", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Mostrar que comprenden el concepto de homotecia", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 10", semestre: "S2", unidad: "Módulo 3", semanas: "Sem. 16–21", titulo: "Aplicar propiedades de semejanza y de proporcionalidad a modelos a escala y otras situaciones de la vida", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 14", semestre: "S2", unidad: "Módulo 3", semanas: "Sem. 16–21", titulo: "Desarrollar las reglas de las probabilidades, la regla aditiva, la regla multiplicativa y la combinación", nucleoExamen: true, estado: "pendiente" },
+    ],
+  },
+  {
+    slug: "ciencias-naturales",
+    nombre: "Ciencias Naturales",
+    oas: [
+      { oaCodigo: "OA 2", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Analizar e interpretar datos para proveer de evidencias que apoyen que la diversidad de organismos es el", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 4", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Investigar y explicar cómo se organizan e interactúan los seres vivos en diversos ecosistemas, a partir", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 6", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Desarrollar modelos que expliquen", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 8", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Explicar y evaluar los efectos de acciones humanas (conservación ambiental, cultivos, forestación y", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 10", semestre: "S1", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Explicar fenómenos del sonido perceptibles por las personas, como el eco, la resonancia y el efecto", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 11", semestre: "S1", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Explicar fenómenos luminosos, como la reflexión, la refracción, la interferencia y el efecto Doppler", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 14", semestre: "S1", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Crear modelos que expliquen los fenómenos astronómicos del sistema solar relacionados con", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 16", semestre: "S2", unidad: "Módulo 3", semanas: "Sem. 16–21", titulo: "Investigar y explicar sobre la investigación astronómica en Chile y el resto del mundo, considerando", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 17", semestre: "S2", unidad: "Módulo 3", semanas: "Sem. 16–21", titulo: "Investigar experimentalmente y explicar, usando evidencias, que la fermentación, la combustión provocada", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 20", semestre: "S2", unidad: "Módulo 3", semanas: "Sem. 16–21", titulo: "Establecer relaciones cuantitativas entre reactantes y productos en reacciones químicas (estequiometría)", nucleoExamen: true, estado: "pendiente" },
+    ],
+  },
+  {
+    slug: "historia",
+    nombre: "Historia, Geografía y Ciencias Sociales",
+    oas: [
+      { oaCodigo: "OA 01", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Explicar las ideas republicanas y liberales y su relación con las transformaciones políticas y", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 03", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Analizar cómo durante el siglo XIX la geografía política de América Latina y de Europa se reorganizó con", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 07", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Analizar el impacto de la Primera Guerra Mundial en la sociedad civil, considerando la movilización", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 08", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Analizar el período de formación de la República de Chile como un proceso que implicó el enfrentamiento", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 10", semestre: "S1", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Explicar que Chile durante el siglo XIX se insertó en los procesos de industrialización del mundo", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 12", semestre: "S1", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Describir los procesos de exploración y reconocimiento del territorio que impulsó el Estado para", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 14", semestre: "S1", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Explicar que la ocupación de la Araucanía fue una política de Estado que afectó profundamente a la", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 15", semestre: "S2", unidad: "Módulo 3", semanas: "Sem. 16–21", titulo: "Analizar la Guerra del Pacífico considerando el conflicto económico en torno al salitre, el impacto de", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 18", semestre: "S2", unidad: "Módulo 3", semanas: "Sem. 16–21", titulo: "Analizar las principales transformaciones de la sociedad en el cambio de siglo, considerando los", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 20", semestre: "S2", unidad: "Módulo 3", semanas: "Sem. 16–21", titulo: "Explicar el funcionamiento del mercado (cómo se determinan los precios y la relación entre oferta y", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 23", semestre: "S2", unidad: "Módulo 4", semanas: "Sem. 22–27", titulo: "Explicar que los problemas de una sociedad generan distintas respuestas políticas, ejemplificando a", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 24", semestre: "S2", unidad: "Módulo 4", semanas: "Sem. 22–27", titulo: "Evaluar, por medio del uso de fuentes, las relaciones de conflicto y convivencia con los pueblos", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 25", semestre: "S2", unidad: "Módulo 4", semanas: "Sem. 22–27", titulo: "Analizar el impacto del proceso de industrialización en el medio ambiente y su proyección en el", nucleoExamen: true, estado: "pendiente" },
+    ],
+  },
+  {
+    slug: "ingles",
+    nombre: "Inglés",
+    oas: [
+      { oaCodigo: "OA 9", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Demostrar comprensión de ideas generales e información explícita en textos adaptados y auténticos", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 10", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Demostrar comprensión de textos no literarios (como descripciones, artículos de revista, procedimientos", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 13", semestre: "S2", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Escribir historias e información relevante, usando recursos multimodales que refuercen el mensaje en", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 16", semestre: "S2", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Demostrar conocimiento y uso del lenguaje en sus textos escritos por medio de las siguientes funciones", nucleoExamen: true, estado: "pendiente" },
+    ],
+  },
+];
+
 // Malla curada de 6.º Básico: cada guía publicada agrega su oaId y pasa a "listo".
 const MALLA_6B_CURADA: AsignaturaJson[] = [
   {
@@ -652,6 +726,8 @@ for (const nivel of NIVELES) {
       ? MALLA_7B_CURADA
       : nivel.nivelId === "8b"
       ? MALLA_8B_CURADA
+      : nivel.nivelId === "1m"
+      ? MALLA_1M_CURADA
       : nivel.nivelId === "6b"
       ? MALLA_6B_CURADA
       : parsearTemarioUce(path.join(TEMARIOS_DIR, nivel.archivo), nivel);
