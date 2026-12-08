@@ -2711,7 +2711,8 @@
           "semanas": "Sem. 1–7",
           "titulo": "Mostrar que comprenden la multiplicación y la división de números enteros",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "mat-8b-oa1"
         },
         {
           "oaCodigo": "OA 2",
@@ -2720,7 +2721,8 @@
           "semanas": "Sem. 1–7",
           "titulo": "Utilizar las operaciones de multiplicación y división con los números racionales en el contexto de la",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "mat-8b-oa2"
         },
         {
           "oaCodigo": "OA 3",
@@ -2729,7 +2731,8 @@
           "semanas": "Sem. 1–7",
           "titulo": "Explicar la multiplicación y la división de potencias de base natural y exponente natural hasta 3, de",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "mat-8b-oa3"
         },
         {
           "oaCodigo": "OA 4",
@@ -2738,7 +2741,8 @@
           "semanas": "Sem. 1–7",
           "titulo": "Mostrar que comprenden las raíces cuadradas de números naturales",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "mat-8b-oa4"
         },
         {
           "oaCodigo": "OA 8",
@@ -2747,7 +2751,8 @@
           "semanas": "Sem. 8–15",
           "titulo": "Modelar situaciones de la vida diaria y de otras asignaturas, usando ecuaciones lineales de la forma",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "mat-8b-oa8"
         },
         {
           "oaCodigo": "OA 10",
@@ -2756,7 +2761,8 @@
           "semanas": "Sem. 8–15",
           "titulo": "Mostrar que comprenden la función afín",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "mat-8b-oa10"
         },
         {
           "oaCodigo": "OA 12",
@@ -2765,7 +2771,8 @@
           "semanas": "Sem. 8–15",
           "titulo": "Explicar, de manera concreta, pictórica y simbólica, la validez del teorema de Pitágoras y aplicar a la",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "mat-8b-oa12"
         },
         {
           "oaCodigo": "OA 13",
@@ -2774,7 +2781,8 @@
           "semanas": "Sem. 16–21",
           "titulo": "Describir la posición y el movimiento (traslaciones, rotaciones y reflexiones) de figuras 2D, de manera",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "mat-8b-oa13"
         },
         {
           "oaCodigo": "OA 15",
@@ -2783,7 +2791,8 @@
           "semanas": "Sem. 16–21",
           "titulo": "Mostrar que comprenden las medidas de posición, percentiles y cuartiles",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "mat-8b-oa15"
         },
         {
           "oaCodigo": "OA 16",
@@ -2792,7 +2801,8 @@
           "semanas": "Sem. 16–21",
           "titulo": "Evaluar la forma en que los datos están presentados",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "mat-8b-oa16"
         }
       ]
     },

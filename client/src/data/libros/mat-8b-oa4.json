@@ -1,0 +1,429 @@
+{
+  "id": "mat-8b-oa4",
+  "oaId": "mat-8b-oa4",
+  "curso": "8.º Básico",
+  "asignatura": "Matemática",
+  "capituloEtiqueta": "Capítulo 4 · Raíces cuadradas",
+  "fuenteMineduc": "Referencia: Matemática 8.º básico, texto del estudiante (Mineduc), guía docente (tomos 1 y 2), texto Santillana y temario oficial de exámenes libres. Redacción, ejemplos resueltos y diagramas propios.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "¿Qué es una raíz cuadrada?",
+      "subtituloIndice": "La operación inversa de elevar al cuadrado",
+      "textoVoz": "En este capítulo aprenderás a calcular raíces cuadradas exactas, estimar raíces no exactas y aplicarlas en geometría.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "4",
+          "etiquetaUnidad": "Módulo 1 · Números · OA 4",
+          "titulo": "Raíces cuadradas de números naturales"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Si conoces el área de un terreno cuadrado, la raíz cuadrada te entrega exactamente la medida de su lado."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Calcular cuadrados de números naturales (n²)",
+            "Calcular área y perímetro de cuadrados y rectángulos"
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Determinar raíces cuadradas exactas de cuadrados perfectos",
+            "Estimar raíces no exactas entre dos naturales consecutivos",
+            "Transformar rectángulos en cuadrados de igual área y hallar su perímetro"
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Definición formal",
+          "parrafos": [
+            "Dado un número natural n, su **raíz cuadrada** √n es el único valor mayor o igual a cero k que satisface k² = n. Por ejemplo, √49 = 7 porque 7² = 49."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Cuadrados perfectos y tabla de referencia",
+      "subtituloIndice": "Reconocer de memoria los primeros quince cuadrados perfectos",
+      "textoVoz": "Un cuadrado perfecto es el resultado de elevar un número natural al cuadrado, y su raíz cuadrada es siempre exacta.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Tabla esencial de cuadrados perfectos"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "n",
+            "n²",
+            "√(n²)",
+            "n",
+            "n²"
+          ],
+          "filas": [
+            [
+              "1",
+              "1",
+              "1",
+              "9",
+              "81"
+            ],
+            [
+              "2",
+              "4",
+              "2",
+              "10",
+              "100"
+            ],
+            [
+              "3",
+              "9",
+              "3",
+              "11",
+              "121"
+            ],
+            [
+              "4",
+              "16",
+              "4",
+              "12",
+              "144"
+            ],
+            [
+              "5",
+              "25",
+              "5",
+              "13",
+              "169"
+            ],
+            [
+              "6",
+              "36",
+              "6",
+              "14",
+              "196"
+            ],
+            [
+              "7",
+              "49",
+              "7",
+              "15",
+              "225"
+            ],
+            [
+              "8",
+              "64",
+              "8",
+              "20",
+              "400"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Raíz cuadrada de una potencia par",
+          "enunciado": "¿Cuánto vale √144 y cuánto vale √(9²)?",
+          "pasos": [
+            "Como 12 × 12 = 144, entonces √144 = 12.",
+            "Como 9² = 81, entonces √(9²) = 9: la raíz cuadrada deshace el cuadrado de un número positivo."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error clásico número 1",
+          "parrafos": [
+            "La raíz cuadrada **no** es dividir por 2. Por ejemplo, √36 = 6 (porque 6 × 6 = 36), jamás 18."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Interpretación geométrica: del área al lado",
+      "subtituloIndice": "Visualizar la raíz cuadrada en una cuadrícula",
+      "textoVoz": "En un cuadrado de área A, cada lado mide exactamente raíz cuadrada de A.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Área, lado y perímetro de un cuadrado"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "modelo_area",
+            "rotulo": "Figura 4.1 · Cuadrado de lado 14 (área 196)",
+            "pie": "Al descomponer 14 = 10 + 4 en ambos lados, la suma de áreas parciales (100 + 40 + 40 + 16 = 196) confirma √196 = 14.",
+            "columnas": [
+              10,
+              4
+            ],
+            "filas": [
+              10,
+              4
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Cercar una cancha cuadrada",
+          "enunciado": "Una plaza deportiva cuadrada tiene una superficie de 225 m². ¿Cuántos metros de reja se necesitan para cercar todo su contorno?",
+          "pasos": [
+            "Primero hallamos el lado usando la raíz cuadrada: lado = √225 = 15 m.",
+            "El perímetro de un cuadrado es 4 veces su lado: P = 4 × 15 = 60 m.",
+            "Se necesitan 60 metros de reja."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Si duplicas el lado de un cuadrado (de 5 m a 10 m), ¿su área se duplica o se cuadruplica?",
+          "respuesta": "Se cuadruplica: pasa de 25 m² a 100 m², porque (2a)² = 4a²."
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Estimar raíces cuadradas no exactas",
+      "subtituloIndice": "Acotar entre dos cuadrados perfectos consecutivos",
+      "textoVoz": "Cuando un número natural no es un cuadrado perfecto, puedes ubicar su raíz con mucha precisión en la recta numérica.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Protocolo de estimación en tres pasos"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Cómo estimar √N",
+            "pie": "Usa los dos cuadrados perfectos vecinos más cercanos a N.",
+            "pasos": [
+              {
+                "etiqueta": "1. Acotar",
+                "expresion": "a² < N < (a+1)²",
+                "detalle": "Busca el cuadrado perfecto menor y mayor"
+              },
+              {
+                "etiqueta": "2. Comparar",
+                "expresion": "Cercanía",
+                "detalle": "Ve de cuál de los dos está más cerca N"
+              },
+              {
+                "etiqueta": "3. Afinar",
+                "expresion": "Probar decimal",
+                "detalle": "Eleva al cuadrado un decimal tentativo"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Estimar √52 con un decimal",
+          "enunciado": "Ubica y estima √52.",
+          "pasos": [
+            "Cuadrados perfectos vecinos: 7² = 49 y 8² = 64, así que 7 < √52 < 8.",
+            "Como 52 está muy cerca de 49 (a 3 unidades) y lejos de 64 (a 12 unidades), probamos 7,2.",
+            "Comprobamos: 7,2² = 51,84 y 7,3² = 53,29. Como 51,84 es el más cercano a 52, √52 ≈ 7,2."
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "recta_numerica",
+            "rotulo": "Figura 4.2 · Ubicación de √52 en la recta",
+            "pie": "√52 se ubica muy cerca de 7, aproximadamente en 7,2.",
+            "min": 6,
+            "max": 9,
+            "paso": 1,
+            "puntos": [
+              {
+                "valor": 7,
+                "etiqueta": "7 = √49"
+              },
+              {
+                "valor": 7.2,
+                "etiqueta": "√52"
+              },
+              {
+                "valor": 8,
+                "etiqueta": "8 = √64"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Transformar un rectángulo en un cuadrado de igual área",
+      "subtituloIndice": "Un problema estrella del temario oficial de 8.º Básico",
+      "textoVoz": "Para hallar el lado de un cuadrado con la misma área que un rectángulo, calculas el área del rectángulo y extraes su raíz cuadrada.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Conservación del área al cambiar la forma"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Rediseñar un escenario",
+          "enunciado": "Un escenario rectangular mide 18 m de largo y 8 m de ancho. Se quiere reconstruir como un escenario cuadrado que mantenga exactamente la misma superficie. ¿Cuánto medirá cada lado y cuál será su perímetro?",
+          "pasos": [
+            "Calculamos el área del rectángulo: 18 × 8 = 144 m².",
+            "Como el nuevo escenario es cuadrado de área 144 m², su lado mide √144 = 12 m.",
+            "Su perímetro será 4 × 12 = 48 m (nota que el rectángulo original tenía perímetro 2(18 + 8) = 52 m: igual área, distinto perímetro)."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Un rectángulo mide 27 cm por 3 cm. ¿Cuánto mide el lado del cuadrado de igual área?",
+          "respuesta": "Área = 27 × 3 = 81 cm², por lo tanto el lado del cuadrado mide √81 = 9 cm."
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Propiedades útiles de raíces cuadradas",
+      "subtituloIndice": "Producto de raíces vs. suma de raíces",
+      "textoVoz": "La raíz cuadrada se distribuye sobre la multiplicación y división, pero jamás sobre la suma ni la resta.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Qué SÍ y qué NO se puede separar"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Operación",
+            "¿Se puede separar?",
+            "Comprobación numérica"
+          ],
+          "filas": [
+            [
+              "Multiplicación: √(a × b)",
+              "SÍ: √a × √b",
+              "√(4 × 9) = √36 = 6 y √4 × √9 = 2 × 3 = 6"
+            ],
+            [
+              "División: √(a ÷ b)",
+              "SÍ: √a ÷ √b",
+              "√(100 ÷ 4) = √25 = 5 y √100 ÷ √4 = 10 ÷ 2 = 5"
+            ],
+            [
+              "Suma: √(a + b)",
+              "NO: √(a+b) ≠ √a + √b",
+              "√(9 + 16) = √25 = 5, pero √9 + √16 = 3 + 4 = 7"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Calcular una raíz grande factorizando",
+          "enunciado": "Calcula √900 sin calculadora.",
+          "pasos": [
+            "Descomponemos 900 = 9 × 100.",
+            "Separamos la raíz del producto: √9 × √100 = 3 × 10 = 30."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Aplicaciones en ciencias y vida diaria",
+      "subtituloIndice": "Resolver problemas reales con raíces exactas y estimadas",
+      "textoVoz": "En física, arquitectura y jardinería aparecen raíces cuadradas para despejar longitudes o tiempos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Dos problemas aplicados"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Baldosas en un patio cuadrado",
+          "enunciado": "Se compraron 196 baldosas cuadradas de 50 cm de lado para cubrir un patio cuadrado completo. ¿Cuántos metros mide el lado del patio?",
+          "pasos": [
+            "Cantidad de baldosas por lado: √196 = 14 baldosas.",
+            "Como cada baldosa mide 0,5 m, el lado total mide 14 × 0,5 = 7 metros."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 7 · Estimar el lado de un huerto",
+          "enunciado": "Un huerto escolar cuadrado tiene 75 m². ¿Entre qué dos números enteros está la medida de su lado?",
+          "pasos": [
+            "Ubicamos 75 entre cuadrados perfectos: 8² = 64 y 9² = 81.",
+            "El lado mide entre 8 y 9 metros (cerca de 8,7 m, porque 8,7² = 75,69)."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Errores frecuentes con raíces cuadradas",
+      "subtituloIndice": "Evita las tres confusiones más comunes en el examen",
+      "textoVoz": "Reconocer estos errores te garantiza precisión en cálculos y problemas geométricos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Laboratorio de errores"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Error cometido",
+            "Por qué está mal",
+            "Corrección"
+          ],
+          "filas": [
+            [
+              "√64 = 32",
+              "Dividió por 2 en vez de buscar un número que multiplicado por sí mismo dé 64",
+              "8 × 8 = 64 -> √64 = 8"
+            ],
+            [
+              "√(36 + 64) = 6 + 8 = 14",
+              "Separó la raíz de una suma",
+              "Primero suma dentro: √100 = 10"
+            ],
+            [
+              "Responder el lado cuando piden el perímetro",
+              "No leyó la pregunta final del problema",
+              "Si lado = √A, el perímetro es 4 × √A"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Síntesis maestra del OA 4",
+      "subtituloIndice": "Resumen definitivo de raíces cuadradas",
+      "textoVoz": "Repasa las ideas esenciales antes de pasar a la práctica del Aula.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cinco claves para el examen"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "√b = a significa que a ≥ 0 y a² = b (nunca es dividir b por 2).",
+            "Domina los cuadrados perfectos hasta 15² = 225 y los múltiplos de 10 como 20² = 400 y 30² = 900.",
+            "Para estimar √N, acota entre dos cuadrados perfectos consecutivos y afina probando un decimal.",
+            "Para transformar un rectángulo de área b × h en un cuadrado equivalente, el lado del cuadrado es √(b × h).",
+            "La raíz cuadrada respeta productos y cocientes, pero nunca se distribuye en sumas ni restas."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Siguiente paso",
+          "parrafos": [
+            "Practica estimaciones y problemas geométricos en Practicar y Comprobar del Aula."
+          ]
+        }
+      ]
+    }
+  ]
+}

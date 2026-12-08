@@ -1,0 +1,370 @@
+{
+  "id": "mat-8b-oa13",
+  "oaId": "mat-8b-oa13",
+  "curso": "8.º Básico",
+  "asignatura": "Matemática",
+  "capituloEtiqueta": "Capítulo 8 · Isometrías",
+  "fuenteMineduc": "Referencia: Matemática 8.º básico, texto del estudiante (Mineduc), guía docente (tomos 1 y 2), texto Santillana y temario oficial de exámenes libres. Redacción, ejemplos resueltos y diagramas propios.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Movimientos rígidos en el plano",
+      "subtituloIndice": "Traslación, reflexión y rotación sin deformar la figura",
+      "textoVoz": "En este capítulo describirás y aplicarás traslaciones con vectores, reflexiones sobre los ejes y rotaciones en el plano cartesiano.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "8",
+          "etiquetaUnidad": "Módulo 3 · Geometría · OA 13",
+          "titulo": "Transformaciones isométricas en el plano"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Una transformación isométrica mueve una figura 2D en el plano conservando intactas sus medidas de lados, ángulos y área: la figura imagen es congruente con la original."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Ubicar puntos en los cuatro cuadrantes del plano cartesiano",
+            "Reconocer congruencia entre figuras 2D"
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Trasladar figuras usando vectores (a, b) y componer traslaciones",
+            "Reflejar puntos respecto al eje X y al eje Y",
+            "Rotar figuras en 90°, 180° y 270° respecto al origen"
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Tres isometrías fundamentales",
+            "pie": "Todas conservan forma y tamaño.",
+            "nodos": [
+              {
+                "titulo": "Traslación",
+                "detalle": "Desliza cada punto según un vector v = (a, b)."
+              },
+              {
+                "titulo": "Reflexión",
+                "detalle": "Invierte la figura como un espejo respecto a un eje."
+              },
+              {
+                "titulo": "Rotación",
+                "detalle": "Gira la figura alrededor de un centro según un ángulo y sentido."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Traslación mediante vectores",
+      "subtituloIndice": "Sumar el vector (a, b) a cada vértice de la figura",
+      "textoVoz": "Un vector de traslación indica cuántas unidades se desplaza un punto en horizontal y cuántas en vertical.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Regla algebraica de la traslación"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Si trasladas un punto P(x, y) según el vector v = (a, b), su imagen es **P'(x + a, y + b)**. Un a positivo mueve hacia la **derecha** y negativo hacia la **izquierda**; un b positivo mueve hacia **arriba** y negativo hacia **abajo**."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Trasladar un triángulo y hallar un vector",
+          "enunciado": "El punto A(-2, 3) se traslada con el vector v = (5, -4). ¿Dónde queda A'? Y si B(1, 2) pasó a B'(-3, 7), ¿cuál fue el vector?",
+          "pasos": [
+            "Para A': (-2 + 5, 3 - 4) = (3, -1).",
+            "Para el vector entre B y B', restamos imagen menos preimagen: v = (-3 - 1, 7 - 2) = (-4, 5) (4 a la izquierda y 5 arriba)."
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "plano_cartesiano",
+            "rotulo": "Figura 8.1 · Traslación de A(-2, 3) a A'(3, -1)",
+            "pie": "El vector v = (5, -4) desplaza 5 unidades a la derecha y 4 hacia abajo.",
+            "xMin": -4,
+            "xMax": 5,
+            "yMin": -3,
+            "yMax": 5,
+            "puntos": [
+              {
+                "x": -2,
+                "y": 3,
+                "etiqueta": "A(-2,3)"
+              },
+              {
+                "x": 3,
+                "y": -1,
+                "etiqueta": "A'(3,-1)"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Composición de traslaciones",
+      "subtituloIndice": "Sumar vectores equivale a aplicar dos traslaciones seguidas",
+      "textoVoz": "Cuando trasladas una figura dos veces seguidas, el movimiento total se resume en un único vector suma.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Suma de vectores v₁ + v₂"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Aplicar v₁ = (a, b) y luego v₂ = (c, d) equivale a aplicar una sola traslación con vector v_total = (a + c, b + d)."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Dos movimientos consecutivos",
+          "enunciado": "Un dron en P(2, -1) se mueve primero con v₁ = (3, 5) y luego con v₂ = (-6, 2). ¿Cuál es el vector resultante y su posición final?",
+          "pasos": [
+            "Vector resultante: v = (3 + (-6), 5 + 2) = (-3, 7).",
+            "Posición final: P'' = (2 - 3, -1 + 7) = (-1, 6)."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Qué vector deshace una traslación de v = (-4, 9) para volver exactamente al inicio?",
+          "respuesta": "El vector opuesto -v = (4, -9), porque (-4 + 4, 9 - 9) = (0, 0)."
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Reflexión (simetría axial) respecto a los ejes",
+      "subtituloIndice": "El efecto espejo sobre el eje X y sobre el eje Y",
+      "textoVoz": "Al reflejar un punto respecto a un eje, su distancia perpendicular al eje se mantiene igual pero al lado opuesto.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Reglas de coordenadas en reflexiones"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Eje de reflexión",
+            "Transformación de (x, y)",
+            "Ejemplo con P(3, 5)"
+          ],
+          "filas": [
+            [
+              "Eje X (horizontal)",
+              "(x, -y) (cambia solo el signo de y)",
+              "P'(3, -5)"
+            ],
+            [
+              "Eje Y (vertical)",
+              "(-x, y) (cambia solo el signo de x)",
+              "P'(-3, 5)"
+            ],
+            [
+              "Origen (0, 0) (simetría central)",
+              "(-x, -y) (cambian ambos signos)",
+              "P'(-3, -5)"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Reflejar un segmento",
+          "enunciado": "Refleja el segmento de extremos M(2, 4) y N(5, 1) respecto al eje Y.",
+          "pasos": [
+            "Cambiamos el signo de la coordenada x en cada extremo: M'(-2, 4) y N'(-5, 1).",
+            "Observa que la longitud del segmento no cambia, pero la orientación se invierte como en un espejo."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Rotaciones alrededor del origen",
+      "subtituloIndice": "Giros de 90°, 180° y 270° en sentido antihorario",
+      "textoVoz": "Una rotación gira cada punto alrededor de un centro fijo conservando su distancia al centro.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Convención de sentido y tabla de giros desde (0, 0)"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En matemática, un ángulo **positivo** gira en sentido **antihorario** (contrario a las agujas del reloj), y un ángulo **negativo** gira en sentido **horario**."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Rotación antihoraria desde (0, 0)",
+            "Equivalencia horaria",
+            "Regla sobre (x, y)",
+            "Ejemplo P(4, 1)"
+          ],
+          "filas": [
+            [
+              "90° antihorario",
+              "-270°",
+              "(-y, x)",
+              "P'(-1, 4)"
+            ],
+            [
+              "180°",
+              "-180°",
+              "(-x, -y)",
+              "P'(-4, -1)"
+            ],
+            [
+              "270° antihorario",
+              "-90° (90° horario)",
+              "(y, -x)",
+              "P'(1, -4)"
+            ],
+            [
+              "360°",
+              "Vuelta completa",
+              "(x, y)",
+              "P'(4, 1)"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Rotar un punto en 90° antihorario",
+          "enunciado": "Rota Q(-3, 2) en 90° antihorario respecto al origen.",
+          "pasos": [
+            "Aplicamos (x, y) -> (-y, x) con x = -3 e y = 2.",
+            "Resultado: Q'(-2, -3). (Pasó del cuadrante II al cuadrante III)."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Identificar isometrías a partir de dos figuras",
+      "subtituloIndice": "Pistas visuales para distinguir traslación, reflexión y rotación",
+      "textoVoz": "Cuando te muestran una figura y su imagen, observa la orientación de los vértices y sus coordenadas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Protocolo de reconocimiento rápido"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Si todos los vértices tienen la misma diferencia (x' - x, y' - y), es una **traslación** con ese vector.",
+            "Si la figura mantiene los vértices ordenados al revés (efecto espejo) a igual distancia de una recta, es una **reflexión**.",
+            "Si la figura giró cambiando su orientación angular alrededor de un punto fijo manteniendo distancias iguales a ese centro, es una **rotación**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Reconocer la transformación",
+          "enunciado": "A(2, 1) -> A'(-2, -1) y B(5, 3) -> B'(-5, -3). ¿Qué isometría ocurrió?",
+          "pasos": [
+            "Ambas coordenadas cambiaron de signo ((x, y) -> (-x, -y)).",
+            "Corresponde a una **rotación de 180°** respecto al origen (equivalente a una reflexión central respecto a (0, 0))."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Composición de isometrías y teselaciones",
+      "subtituloIndice": "Combinar movimientos rígidos en diseño y arquitectura",
+      "textoVoz": "Al encadenar reflexiones, traslaciones y rotaciones se construyen patrones y mosaicos sin huecos ni superposiciones.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Aplicar dos isometrías en orden"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Traslación seguida de reflexión",
+          "enunciado": "Al punto P(1, 3) se le aplica primero el vector v = (3, -4) y enseguida se refleja sobre el eje X. ¿Cuál es la imagen final?",
+          "pasos": [
+            "Paso 1 (traslación): P'(1 + 3, 3 - 4) = (4, -1).",
+            "Paso 2 (reflexión eje X, cambia signo de y): P''(4, 1)."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Da siempre lo mismo reflejar primero y trasladar después que trasladar primero y reflejar después?",
+          "respuesta": "No necesariamente. En el ejemplo anterior, reflejar primero da (1, -3) y trasladar por (3, -4) da (4, -7) ≠ (4, 1). El orden importa."
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Errores frecuentes en isometrías",
+      "subtituloIndice": "Tres confusiones clásicas de coordenadas",
+      "textoVoz": "Revisa estos errores antes de calcular imágenes en el plano.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Laboratorio de errores"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Error típico",
+            "Por qué está mal",
+            "Corrección"
+          ],
+          "filas": [
+            [
+              "Restar preimagen - imagen para hallar el vector",
+              "Entrega el vector en sentido contrario",
+              "Siempre calcular imagen - preimagen (P' - P)"
+            ],
+            [
+              "Cambiar el signo de x al reflejar en el eje X",
+              "Confundió qué coordenada cruza el eje horizontal",
+              "Al cruzar el eje X cambia y: (x, -y)"
+            ],
+            [
+              "Girar en sentido horario cuando el ángulo es +90°",
+              "Olvidó la convención antihoraria positiva",
+              "+90° es antihorario (-y, x); -90° es horario (y, -x)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Síntesis maestra del OA 13",
+      "subtituloIndice": "Claves definitivas de transformaciones isométricas",
+      "textoVoz": "Repasa las fórmulas de coordenadas antes de resolver la práctica del Aula.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cinco claves para el examen"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Las isometrías conservan medidas de lados, ángulos y área.",
+            "Traslación: P'(x + a, y + b); vector entre puntos: v = P' - P; composición suma vectores.",
+            "Reflexión eje X: (x, -y); reflexión eje Y: (-x, y).",
+            "Rotación antihoraria desde (0, 0): 90° -> (-y, x), 180° -> (-x, -y), 270° -> (y, -x).",
+            "Al componer transformaciones distintas, respeta estrictamente el orden indicado."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Siguiente paso",
+          "parrafos": [
+            "Aplica vectores, reflexiones y rotaciones en Practicar y Comprobar del Aula."
+          ]
+        }
+      ]
+    }
+  ]
+}

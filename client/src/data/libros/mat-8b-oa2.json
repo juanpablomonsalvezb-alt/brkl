@@ -1,0 +1,366 @@
+{
+  "id": "mat-8b-oa2",
+  "oaId": "mat-8b-oa2",
+  "curso": "8.º Básico",
+  "asignatura": "Matemática",
+  "capituloEtiqueta": "Capítulo 2 · Racionales (Q)",
+  "fuenteMineduc": "Referencia: Matemática 8.º básico, texto del estudiante (Mineduc), guía docente (tomos 1 y 2), texto Santillana y temario oficial de exámenes libres. Redacción, ejemplos resueltos y diagramas propios.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "El conjunto de los números racionales",
+      "subtituloIndice": "Fracciones, decimales y enteros bajo un mismo techo",
+      "textoVoz": "En este capítulo trabajarás multiplicaciones y divisiones con números racionales positivos y negativos en forma fraccionaria y decimal.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "2",
+          "etiquetaUnidad": "Módulo 1 · Números · OA 2",
+          "titulo": "Multiplicación y división de números racionales"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Todo número que puede escribirse como cociente de dos enteros con denominador distinto de cero pertenece a Q, donde conviven fracciones, decimales y enteros."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Multiplicar y dividir enteros con regla de signos",
+            "Operar fracciones y decimales positivos"
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Ubicar racionales positivos y negativos en la recta numérica",
+            "Convertir entre fracción, número mixto y decimal finito o periódico",
+            "Multiplicar y dividir racionales negativos y resolver problemas combinados"
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "recta_numerica",
+            "rotulo": "Figura 2.1 · Racionales simétricos en la recta",
+            "pie": "Tanto fracciones como decimales negativos se ubican a la izquierda del cero.",
+            "min": -2,
+            "max": 2,
+            "paso": 1,
+            "puntos": [
+              {
+                "valor": -1.5,
+                "etiqueta": "-3/2"
+              },
+              {
+                "valor": -0.5,
+                "etiqueta": "-0,5"
+              },
+              {
+                "valor": 0,
+                "etiqueta": "0"
+              },
+              {
+                "valor": 0.5,
+                "etiqueta": "0,5"
+              },
+              {
+                "valor": 1.5,
+                "etiqueta": "1,5"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Equivalencias entre fracción, mixto y decimal",
+      "subtituloIndice": "Elegir la representación más cómoda para cada cálculo",
+      "textoVoz": "Antes de multiplicar o dividir racionales, conviene expresarlos todos en el mismo formato: todos como fracción o todos como decimal finito.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Conversión rápida entre notaciones"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Formato inicial",
+            "Conversión a fracción irreducible",
+            "Equivalente decimal"
+          ],
+          "filas": [
+            [
+              "Número mixto -2 [[1/4]]",
+              "-[[9/4]] (porque 2×4+1 = 9)",
+              "-2,25"
+            ],
+            [
+              "Decimal finito 0,35",
+              "[[35/100]] = [[7/20]]",
+              "0,35"
+            ],
+            [
+              "Decimal periódico 0,333...",
+              "[[3/9]] = [[1/3]]",
+              "0,3 periódico"
+            ],
+            [
+              "Decimal semiperiódico 0,1666...",
+              "[[16-1/90]] = [[15/90]] = [[1/6]]",
+              "0,16 periódico en 6"
+            ]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Cuándo usar fracciones obligatoriamente",
+          "parrafos": [
+            "Si aparece un decimal periódico como 0,333... o 0,666..., **no lo redondees** antes de multiplicar o dividir: pásalo a fracción ([[1/3]], [[2/3]]) para obtener el valor exacto."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Cómo se pasa -1 [[3/5]] a fracción impropia sin cometer un error de signo?",
+          "respuesta": "Calcula 1 × 5 + 3 = 8 conservando el signo afuera: - [[8/5]]. Nunca hagas (-1) × 5 + 3 = -2."
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Multiplicación de fracciones con signo",
+      "subtituloIndice": "Simplificar antes de multiplicar ahorra tiempo y errores",
+      "textoVoz": "Para multiplicar fracciones se multiplican numeradores entre sí, denominadores entre sí y se aplica la regla de los signos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Algoritmo con simplificación cruzada"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Cuando ambos denominadores son distintos de cero, el producto resulta de multiplicar numeradores entre sí y denominadores entre sí: ([[p/q]]) × ([[r/s]]) = [[p·r/q·s]]. Simplificar antes de operar mantiene cifras pequeñas."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Producto de dos racionales negativos",
+          "enunciado": "Calcula (- [[6/25]]) × (- [[15/8]]).",
+          "pasos": [
+            "Signos iguales (- por -) -> el producto será positivo.",
+            "Simplificamos cruzado: 6 y 8 entre 2 quedan 3 y 4; 15 y 25 entre 5 quedan 3 y 5.",
+            "Multiplicamos los reducidos: [[3×3/5×4]] = [[9/20]]."
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "modelo_area",
+            "rotulo": "Figura 2.2 · Producto como descomposición rectangular",
+            "pie": "Descomponer los factores enteros (por ejemplo 12 × 15) facilita multiplicar antes de ubicar la coma decimal.",
+            "columnas": [
+              10,
+              2
+            ],
+            "filas": [
+              10,
+              5
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "División de fracciones e inverso multiplicativo",
+      "subtituloIndice": "Dividir por un racional equivale a multiplicar por su recíproco",
+      "textoVoz": "Todo número racional distinto de cero tiene inverso multiplicativo: al multiplicarlos se obtiene 1.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "El recíproco (inverso multiplicativo)"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El inverso multiplicativo de [[a/b]] (con a ≠ 0 y b ≠ 0) es [[b/a]], manteniendo su mismo signo. Por ejemplo, el recíproco de - [[4/7]] es - [[7/4]], porque (- [[4/7]]) × (- [[7/4]]) = +1."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · División con signo distinto",
+          "enunciado": "Calcula (- [[9/10]]) ÷ [[3/5]].",
+          "pasos": [
+            "Transformamos la división en multiplicación por el inverso de [[3/5]], que es [[5/3]]: (- [[9/10]]) × [[5/3]].",
+            "Simplificamos 9 con 3 (queda 3 y 1) y 5 con 10 (queda 1 y 2).",
+            "Aplicamos signos distintos (- por + = -): resultado - [[3/2]] = -1,5."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué el inverso multiplicativo de - [[2/3]] sigue siendo negativo (- [[3/2]])?",
+          "respuesta": "Porque el producto de un número por su inverso debe ser +1, y negativo por negativo da positivo."
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Multiplicación y división de decimales con signo",
+      "subtituloIndice": "Posición de la coma y amplificación por potencias de 10",
+      "textoVoz": "Con decimales finitos se opera igual que con naturales y al final se ubican la coma y el signo.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Reglas exactas para decimales"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Para multiplicar decimales: multiplica ignorando las comas, cuenta el total de cifras decimales entre ambos factores y coloca la coma desde la derecha, respetando la regla de los signos.",
+            "Para dividir decimales: amplifica dividendo y divisor por 10, 100 o 1 000 hasta que el divisor quede entero, divide normalmente y aplica la regla de los signos."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Producto de decimales con signo",
+          "enunciado": "Calcula (-2,4) × 0,35.",
+          "pasos": [
+            "Multiplicamos 24 × 35 = 840.",
+            "Contamos cifras decimales: 1 en 2,4 más 2 en 0,35 = 3 cifras decimales -> 0,840 = 0,84.",
+            "Signos distintos -> resultado -0,84."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · División con divisor decimal",
+          "enunciado": "Calcula (-4,5) ÷ (-0,15).",
+          "pasos": [
+            "Amplificamos ambos por 100 para quitar la coma del divisor: (-450) ÷ (-15).",
+            "Dividimos 450 ÷ 15 = 30. Signos iguales -> resultado +30."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Mezclar fracciones, decimales y enteros",
+      "subtituloIndice": "Estrategia unificada para expresiones mixtas",
+      "textoVoz": "Cuando una expresión mezcla fracciones y decimales, unificar todo en fracciones garantiza exactitud total.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Unificar formatos antes de operar"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Operación mixta con número mixto y decimal",
+          "enunciado": "Calcula (-1,2) × [[5/6]] ÷ (- [[1/4]]).",
+          "pasos": [
+            "Pasamos -1,2 a fracción: - [[12/10]] = - [[6/5]].",
+            "Resolvemos de izquierda a derecha: (- [[6/5]]) × [[5/6]] = -1.",
+            "Dividimos (-1) ÷ (- [[1/4]]) = (-1) × (-4) = +4."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente al dividir por una fracción menor que 1",
+          "parrafos": [
+            "Dividir por 0,5 o por [[1/4]] **agranda** la magnitud del número (no la achica): 10 ÷ 0,5 = 20, porque 0,5 cabe 20 veces en 10."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Problemas de contexto real con racionales",
+      "subtituloIndice": "Aplicar multiplicación y división de Q en situaciones cotidianas",
+      "textoVoz": "Los problemas de racionales combinan razones, particiones exactas y variaciones negativas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Resolución paso a paso"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Variación térmica con decimales",
+          "enunciado": "En un laboratorio de criogenia la temperatura desciende 1,75 °C cada hora durante 3 [[1/2]] horas. ¿Cuál es la variación total?",
+          "pasos": [
+            "Convertimos 3 [[1/2]] = 3,5 horas y el descenso por hora es -1,75 °C.",
+            "Multiplicamos (-1,75) × 3,5: 175 × 35 = 6 125; con 3 cifras decimales -> -6,125 °C.",
+            "La temperatura bajó 6,125 °C en total."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 7 · Fraccionar un estanque",
+          "enunciado": "Un estanque pierde [[3/4]] de litro por minuto. ¿En cuántos minutos habrá perdido 10,5 litros?",
+          "pasos": [
+            "Expresamos ambos como fracción: pérdida total - [[21/2]] litros y tasa - [[3/4]] litros/min.",
+            "Dividimos (- [[21/2]]) ÷ (- [[3/4]]) = [[21/2]] × [[4/3]] = [[7×2/1]] = 14 minutos."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Errores frecuentes con racionales",
+      "subtituloIndice": "Cómo blindar tus cálculos con fracciones y decimales",
+      "textoVoz": "Revisa los tres tropiezos clásicos de octavo básico al operar con números racionales.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Tres fallas habituales y su solución"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Error típico",
+            "Por qué falla",
+            "Procedimiento correcto"
+          ],
+          "filas": [
+            [
+              "Multiplicar en cruz en una multiplicación",
+              "Confundió multiplicación con división",
+              "Multiplicación es lineal (numerador × numerador); solo en división se invierte la segunda fracción"
+            ],
+            [
+              "Redondear 0,333... a 0,3 antes de multiplicar por 6",
+              "Introduce error (0,3 × 6 = 1,8 en vez de 2)",
+              "Convertir a [[1/3]]: [[1/3]] × 6 = 2 exacto"
+            ],
+            [
+              "Convertir -2 [[1/3]] en -[[5/3]]",
+              "Hizo (-2)×3 + 1 = -5",
+              "Mantener el signo fuera: -(2×3 + 1)/3 = -[[7/3]]"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Síntesis maestra del OA 2",
+      "subtituloIndice": "Claves definitivas de los números racionales",
+      "textoVoz": "Consolida las reglas de multiplicación y división en Q antes de ir a practicar al Aula.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cinco reglas clave para el examen"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Todo racional pertenece a Q y puede representarse como fracción, decimal o mixto según convenga.",
+            "Los decimales periódicos y semiperiódicos deben convertirse a fracción antes de operar.",
+            "En multiplicación de fracciones se multiplica en línea y conviene simplificar cruzado primero.",
+            "Dividir por un racional no nulo equivale a multiplicar por su inverso multiplicativo conservando su signo.",
+            "La regla de los signos de Z se aplica de manera idéntica a todo el conjunto Q."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Siguiente paso",
+          "parrafos": [
+            "Pon a prueba estas estrategias en las secciones Practicar y Comprobar del Aula."
+          ]
+        }
+      ]
+    }
+  ]
+}
