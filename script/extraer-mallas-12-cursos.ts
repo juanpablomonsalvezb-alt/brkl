@@ -481,6 +481,80 @@ const MALLA_7B_CURADA: AsignaturaJson[] = [
   },
 ];
 
+// Malla curada de 8.º Básico: cada guía publicada agrega su oaId y pasa a "listo".
+const MALLA_8B_CURADA: AsignaturaJson[] = [
+  {
+    slug: "lengua-y-literatura",
+    nombre: "Lengua y Literatura",
+    oas: [
+      { oaCodigo: "OA 3", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Analizar las narraciones leídas para enriquecer su comprensión, considerando, cuando sea pertinente", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 4", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Analizar los poemas leídos para enriquecer su comprensión, considerando, cuando sea pertinente", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 8", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Formular una interpretación de los textos literarios leídos o vistos, que sea coherente con su análisis", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 9", semestre: "S2", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Analizar y evaluar textos con finalidad argumentativa como columnas de opinión, cartas y discursos", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 10", semestre: "S2", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Analizar y evaluar textos de los medios de comunicación, como noticias, reportajes, cartas al director", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 16", semestre: "S2", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Planificar, escribir, revisar, reescribir y editar sus textos en función del contexto, el destinatario y", nucleoExamen: true, estado: "pendiente" },
+    ],
+  },
+  {
+    slug: "matematica",
+    nombre: "Matemática",
+    oas: [
+      { oaCodigo: "OA 1", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Mostrar que comprenden la multiplicación y la división de números enteros", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 2", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Utilizar las operaciones de multiplicación y división con los números racionales en el contexto de la", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 3", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Explicar la multiplicación y la división de potencias de base natural y exponente natural hasta 3, de", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 4", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Mostrar que comprenden las raíces cuadradas de números naturales", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 8", semestre: "S1", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Modelar situaciones de la vida diaria y de otras asignaturas, usando ecuaciones lineales de la forma", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 10", semestre: "S1", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Mostrar que comprenden la función afín", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 12", semestre: "S1", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Explicar, de manera concreta, pictórica y simbólica, la validez del teorema de Pitágoras y aplicar a la", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 13", semestre: "S2", unidad: "Módulo 3", semanas: "Sem. 16–21", titulo: "Describir la posición y el movimiento (traslaciones, rotaciones y reflexiones) de figuras 2D, de manera", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 15", semestre: "S2", unidad: "Módulo 3", semanas: "Sem. 16–21", titulo: "Mostrar que comprenden las medidas de posición, percentiles y cuartiles", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 16", semestre: "S2", unidad: "Módulo 3", semanas: "Sem. 16–21", titulo: "Evaluar la forma en que los datos están presentados", nucleoExamen: true, estado: "pendiente" },
+    ],
+  },
+  {
+    slug: "ciencias-naturales",
+    nombre: "Ciencias Naturales",
+    oas: [
+      { oaCodigo: "OA 2", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Desarrollar modelos que expliquen la relación entre la función de una célula y sus partes, considerando", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 4", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Crear modelos que expliquen que las plantas tienen estructuras especializadas para responder a estímulos", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 5", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Explicar, basándose en evidencias, la interacción de sistemas del cuerpo humano organizados por", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 7", semestre: "S1", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Analizar y evaluar, basados en evidencias los factores que contribuyen a mantener un cuerpo saludable", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 10", semestre: "S1", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Analizar un circuito eléctrico domiciliario y comparar experimentalmente los circuitos eléctricos, en", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 11", semestre: "S1", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Desarrollar modelos e investigaciones experimentales que expliquen el calor como un proceso de", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 12", semestre: "S2", unidad: "Módulo 3", semanas: "Sem. 16–21", titulo: "Investigar y analizar cómo ha evolucionado el conocimiento de la constitución de la materia", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 14", semestre: "S2", unidad: "Módulo 3", semanas: "Sem. 16–21", titulo: "Usar la tabla periódica como un modelo para predecir", nucleoExamen: true, estado: "pendiente" },
+    ],
+  },
+  {
+    slug: "historia",
+    nombre: "Historia, Geografía y Ciencias Sociales",
+    oas: [
+      { oaCodigo: "OA 2", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Comparar la sociedad medieval y moderna, considerando los cambios que implicó la ruptura de la unidad", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 3", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Caracterizar el Estado moderno considerando sus principales rasgos, como la concentración del poder en", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 4", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Caracterizar la economía mercantilista del siglo XVI, considerando fenómenos económicos como la", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 7", semestre: "S1", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Analizar y evaluar el impacto de la conquista de América en la cultura europea, considerando la", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 11", semestre: "S1", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Analizar el proceso de formación de la sociedad colonial americana considerando elementos como la", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 12", semestre: "S1", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Analizar y evaluar las formas de convivencia y los tipos de conflicto que surgen entre españoles", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 14", semestre: "S2", unidad: "Módulo 3", semanas: "Sem. 16–21", titulo: "Caracterizar la Ilustración como corriente de pensamiento basada en la razón, considerando sus", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 16", semestre: "S2", unidad: "Módulo 3", semanas: "Sem. 16–21", titulo: "Explicar la independencia de las colonias hispanoamericanas como un proceso", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 18", semestre: "S2", unidad: "Módulo 3", semanas: "Sem. 16–21", titulo: "Explicar el concepto de Derechos del Hombre y del Ciudadano difundido en el marco de la Ilustración y la", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 20", semestre: "S2", unidad: "Módulo 4", semanas: "Sem. 22–27", titulo: "Explicar los criterios que definen a una región, considerando factores físicos y humanos que la", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 21", semestre: "S2", unidad: "Módulo 4", semanas: "Sem. 22–27", titulo: "Analizar y evaluar problemáticas asociadas a la región en Chile -como los grados de conexión y de", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 22", semestre: "S2", unidad: "Módulo 4", semanas: "Sem. 22–27", titulo: "Aplicar el concepto de desarrollo para analizar diversos aspectos de las regiones en Chile, considerando", nucleoExamen: true, estado: "pendiente" },
+    ],
+  },
+  {
+    slug: "ingles",
+    nombre: "Inglés",
+    oas: [
+      { oaCodigo: "OA 9", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Demostrar comprensión de ideas generales e información explícita en textos adaptados y auténticos", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 10", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Demostrar comprensión de textos no literarios (como descripciones, artículos de revista, instrucciones", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 13", semestre: "S2", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Escribir historias e información relevante, usando recursos multimodales que refuercen el mensaje en", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 16", semestre: "S2", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Demostrar conocimiento y uso del lenguaje en sus textos escritos por medio de las siguientes funciones", nucleoExamen: true, estado: "pendiente" },
+    ],
+  },
+];
+
 // Malla curada de 6.º Básico: cada guía publicada agrega su oaId y pasa a "listo".
 const MALLA_6B_CURADA: AsignaturaJson[] = [
   {
@@ -576,6 +650,8 @@ for (const nivel of NIVELES) {
       ? MALLA_4B_CURADA
       : nivel.nivelId === "7b"
       ? MALLA_7B_CURADA
+      : nivel.nivelId === "8b"
+      ? MALLA_8B_CURADA
       : nivel.nivelId === "6b"
       ? MALLA_6B_CURADA
       : parsearTemarioUce(path.join(TEMARIOS_DIR, nivel.archivo), nivel);
