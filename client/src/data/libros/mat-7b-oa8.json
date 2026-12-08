@@ -109,6 +109,15 @@
           "parrafos": [
             "Invertir el orden de una razón. «Manzanas a peras» no es «peras a manzanas»."
           ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo C · Repartir en una razón",
+          "enunciado": "Se reparten 40 láminas entre Ema y Leo en razón 3 : 5.",
+          "pasos": [
+            "Hay 3 + 5 = 8 partes y cada una tiene 40 : 8 = 5 láminas.",
+            "Ema recibe **15** y Leo **25**."
+          ]
         }
       ]
     },
@@ -168,6 +177,13 @@
           "titulo": "Forma general",
           "parrafos": [
             "y = k · x, donde k es la constante de proporcionalidad."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Creer que sumar lo mismo conserva la proporción. Una foto de 10 por 15 cm ampliada a 15 por 20 cm se deforma, porque 10 : 15 y 15 : 20 son distintos."
           ]
         }
       ]
@@ -412,6 +428,13 @@
               "y queda a la mitad",
               "Inversa"
             ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Escala",
+          "parrafos": [
+            "En un plano a escala **1 : 200**, cada centímetro dibujado equivale a 200 cm reales. Un muro que mide 3,5 cm en el papel tiene 3,5 · 200 = 700 cm, es decir **7 m**. Para ir de la realidad al plano se divide."
           ]
         }
       ]
