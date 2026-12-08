@@ -2817,7 +2817,8 @@
           "semanas": "Sem. 1–7",
           "titulo": "Desarrollar modelos que expliquen la relación entre la función de una célula y sus partes, considerando",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "cie-8b-oa2"
         },
         {
           "oaCodigo": "OA 4",
@@ -2826,7 +2827,8 @@
           "semanas": "Sem. 1–7",
           "titulo": "Crear modelos que expliquen que las plantas tienen estructuras especializadas para responder a estímulos",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "cie-8b-oa4"
         },
         {
           "oaCodigo": "OA 5",
@@ -2835,7 +2837,8 @@
           "semanas": "Sem. 1–7",
           "titulo": "Explicar, basándose en evidencias, la interacción de sistemas del cuerpo humano organizados por",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "cie-8b-oa5"
         },
         {
           "oaCodigo": "OA 7",
@@ -2844,7 +2847,8 @@
           "semanas": "Sem. 8–15",
           "titulo": "Analizar y evaluar, basados en evidencias los factores que contribuyen a mantener un cuerpo saludable",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "cie-8b-oa7"
         },
         {
           "oaCodigo": "OA 10",
@@ -2853,7 +2857,8 @@
           "semanas": "Sem. 8–15",
           "titulo": "Analizar un circuito eléctrico domiciliario y comparar experimentalmente los circuitos eléctricos, en",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "cie-8b-oa10"
         },
         {
           "oaCodigo": "OA 11",
@@ -2862,7 +2867,8 @@
           "semanas": "Sem. 8–15",
           "titulo": "Desarrollar modelos e investigaciones experimentales que expliquen el calor como un proceso de",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "cie-8b-oa11"
         },
         {
           "oaCodigo": "OA 12",
@@ -2871,7 +2877,8 @@
           "semanas": "Sem. 16–21",
           "titulo": "Investigar y analizar cómo ha evolucionado el conocimiento de la constitución de la materia",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "cie-8b-oa12"
         },
         {
           "oaCodigo": "OA 14",
@@ -2880,7 +2887,8 @@
           "semanas": "Sem. 16–21",
           "titulo": "Usar la tabla periódica como un modelo para predecir",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "cie-8b-oa14"
         }
       ]
     },

@@ -1,0 +1,321 @@
+{
+  "id": "cie-8b-oa11",
+  "oaId": "cie-8b-oa11",
+  "curso": "8.º Básico",
+  "asignatura": "Ciencias Naturales",
+  "capituloEtiqueta": "Capítulo 6 · Calor y temperatura",
+  "fuenteMineduc": "Referencia: Ciencias Naturales 8.º básico, texto del estudiante (Mineduc), guía docente (tomos 1 y 2), texto Santillana y temario oficial de exámenes libres. Redacción, ejemplos y ejercicios propios.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Calor y temperatura no son lo mismo",
+      "subtituloIndice": "Energía en tránsito frente a agitación microscópica de partículas",
+      "textoVoz": "En este capítulo diferenciarás calor y temperatura, convertirás entre escalas térmicas y analizarás conducción, convección, radiación y cambios de estado.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "6",
+          "etiquetaUnidad": "Módulo 2 · Física · OA 11",
+          "titulo": "Calor, temperatura y transferencia de energía térmica"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Cuando tocas una taza caliente, lo que fluye hacia tu mano es calor; lo que mide el termómetro es la temperatura, relacionada con la rapidez promedio de las partículas."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Reconocer estados sólido, líquido y gaseoso de la materia",
+            "Leer temperaturas en grados Celsius (°C)"
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Diferenciar temperatura y calor a nivel de partículas",
+            "Convertir temperaturas entre Celsius, Kelvin y Fahrenheit",
+            "Explicar conducción, convección, radiación, dilatación y calor específico/latente"
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Diferencia esencial",
+          "parrafos": [
+            "**Temperatura** indica qué tan rápido se agitan en promedio las partículas que forman un objeto. **Calor (Q)** es la energía térmica que se transfiere desde un cuerpo de mayor temperatura hacia uno de menor temperatura hasta alcanzar el **equilibrio térmico**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Escalas térmicas: Celsius, Kelvin y Fahrenheit",
+      "subtituloIndice": "Cómo medir y convertir temperaturas con exactitud",
+      "textoVoz": "En ciencia internacional se usa la escala absoluta Kelvin (K), cuyo cero absoluto equivale a -273,15 °C.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Puntos de referencia y fórmulas de conversión"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Escala",
+            "Fusión del agua",
+            "Ebullición del agua",
+            "Relación con Celsius (°C)"
+          ],
+          "filas": [
+            [
+              "Celsius (°C)",
+              "0 °C",
+              "100 °C",
+              "Referencia base"
+            ],
+            [
+              "Kelvin (K)",
+              "273,15 K (≈ 273 K)",
+              "373,15 K (≈ 373 K)",
+              "T(K) = T(°C) + 273,15"
+            ],
+            [
+              "Fahrenheit (°F)",
+              "32 °F",
+              "212 °F",
+              "T(°F) = 1,8 × T(°C) + 32"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Convertir 25 °C a Kelvin y Fahrenheit",
+          "enunciado": "Convierte una temperatura ambiente de 25 °C a ambas escalas.",
+          "pasos": [
+            "En Kelvin: 25 + 273,15 = 298,15 K (aproximadamente 298 K).",
+            "En Fahrenheit: (1,8 × 25) + 32 = 45 + 32 = 77 °F."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error común con el cero",
+          "parrafos": [
+            "0 °C no significa 'ausencia total de energía térmica'; la escala Kelvin es la única donde 0 K representa el mínimo teórico de agitación molecular (cero absoluto) y no tiene valores negativos."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Tres mecanismos de propagación del calor",
+      "subtituloIndice": "Conducción, convección y radiación en la vida diaria",
+      "textoVoz": "La energía térmica viaja de tres formas distintas dependiendo de si hay contacto sólido, fluidos en movimiento o vacío.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Comparación de los tres mecanismos"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Mecanismo",
+            "Cómo ocurre",
+            "Medio requerido",
+            "Ejemplo cotidiano"
+          ],
+          "filas": [
+            [
+              "Conducción",
+              "Choque directo de partícula a partícula sin transporte de masa",
+              "Sólidos (excelente en metales)",
+              "Se calienta el mango metálico de una cuchara en sopa caliente"
+            ],
+            [
+              "Convección",
+              "Corrientes de fluido caliente que sube (menos denso) y frío que baja",
+              "Líquidos y gases",
+              "Aire caliente de una estufa circulando por una habitación"
+            ],
+            [
+              "Radiación",
+              "Ondas electromagnéticas infrarrojas",
+              "No necesita medio (viaja en el vacío)",
+              "El calor del Sol llegando a la Tierra a través del espacio"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Un termo moderno",
+          "enunciado": "¿Cómo logra un termo mantener el agua caliente durante horas?",
+          "pasos": [
+            "Doble pared con vacío intermedio bloquea **conducción** y **convección**.",
+            "Paredes internas espejadas reflejan la **radiación** térmica hacia adentro."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Equilibrio térmico y dilatación de la materia",
+      "subtituloIndice": "Por qué los puentes y rieles tienen juntas de expansión",
+      "textoVoz": "Al absorber calor, las partículas vibran con mayor amplitud, se separan ligeramente y el material se dilata.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Equilibrio térmico"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Si mezclas agua caliente con agua fría en un vaso aislado, el agua caliente cede calor y el agua fría absorbe calor hasta que ambas alcanzan una misma temperatura intermedia llamada **temperatura de equilibrio**."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Dilatación térmica"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Casi todos los sólidos, líquidos y gases aumentan su volumen al calentarse y se contraen al enfriarse. Por eso los rieles ferroviarios y puentes dejan pequeñas ranuras (juntas de dilatación) para evitar que se deformen en verano."
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Calor específico y calor latente",
+      "subtituloIndice": "Cambiar de temperatura frente a cambiar de estado",
+      "textoVoz": "Mientras un material cambia de estado (por ejemplo, hielo derritiéndose a 0 °C), absorbe calor pero su temperatura se mantiene constante.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Dos conceptos clave para cuantificar calor"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Concepto",
+            "Qué ocurre mientras absorbe calor",
+            "Ejemplo con el agua"
+          ],
+          "filas": [
+            [
+              "Calor específico (c)",
+              "Aumenta la temperatura sin cambiar de estado (Q = m · c · ΔT)",
+              "El agua tiene un calor específico altísimo (4 186 J/kg·°C), por eso la costa tiene clima más templado"
+            ],
+            [
+              "Calor latente (fusión / vaporización)",
+              "Cambia de estado (sólido->líquido o líquido->gas) a **temperatura constante**",
+              "Mientras el hielo se funde a 0 °C, toda la energía rompe enlaces y la temperatura sigue en 0 °C"
+            ]
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué en una olla con agua hirviendo a 100 °C subir al máximo la llama no hace que el agua supere los 100 °C?",
+          "respuesta": "Porque durante la ebullición el calor extra (calor latente de vaporización) se emplea en transformar agua líquida en vapor más rápido, manteniendo 100 °C constantes."
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Protección frente a temperaturas extremas",
+      "subtituloIndice": "Tecnología y adaptaciones biológicas",
+      "textoVoz": "Aislantes térmicos atrapan aire inmóvil para reducir pérdidas o ganancias de calor.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cómo funcionan los aislantes térmicos"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La lana, las plumas, el plumavit (poliestireno) y las ventanas termopanel de doble vidrio son buenos aislantes porque atrapan bolsas de aire quieto, reduciendo tanto la conducción como la convección. Así protegen hogares en el sur de Chile y a animales polares del frío extremo."
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Cálculo práctico de energía térmica",
+      "subtituloIndice": "Aplicar Q = m · c · ΔT paso a paso",
+      "textoVoz": "Veamos cómo estimar cuánto calor absorbe una masa de agua al calentarse.",
+      "bloques": [
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Calentar agua para té",
+          "enunciado": "¿Cuánto calor en calorías necesita 500 g de agua (c = 1 cal/g·°C) para pasar de 20 °C a 80 °C?",
+          "pasos": [
+            "Calculamos el cambio de temperatura: ΔT = 80 - 20 = 60 °C.",
+            "Aplicamos Q = m × c × ΔT = 500 × 1 × 60 = 30 000 calorías (30 kcal)."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Práctica nueva de calor y temperatura",
+      "subtituloIndice": "Resuelve las cuatro actividades",
+      "textoVoz": "Comprueba conversiones, propagación térmica y cambios de estado.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Actividades"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "1. Convierte 100 °C a escala Kelvin (usa 273) y 10 °C a escala Fahrenheit.",
+            "2. Indica qué mecanismo de propagación predomina en: a) calentar las manos frente a una fogata sin tocarla; b) una cuchara metálica en agua hirviendo; c) el agua caliente subiendo desde el fondo de una olla.",
+            "3. ¿Por qué el agua de una piscina demora mucho más en calentarse al sol que la arena seca de la playa?",
+            "4. Si colocas un cubito de hielo a 0 °C dentro de un vaso con jugo a 20 °C, ¿qué cuerpo cede calor y qué ocurre al alcanzar el equilibrio térmico?"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Síntesis y solucionario",
+      "subtituloIndice": "Resumen del OA 11 y respuestas verificadas",
+      "textoVoz": "Revisa tus respuestas antes de pasar al Aula.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Claves para el examen"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Temperatura mide agitación promedio de partículas; calor es energía térmica en tránsito.",
+            "Conversiones: K = °C + 273,15; °F = 1,8·°C + 32.",
+            "Propagación: conducción (contacto en sólidos), convección (fluidos) y radiación (ondas, incluso en vacío).",
+            "Durante un cambio de estado la temperatura permanece constante (calor latente)."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas de la práctica (página 8)"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Pregunta",
+            "Respuesta esperada"
+          ],
+          "filas": [
+            [
+              "1. Conversiones",
+              "100 °C = 373 K; 10 °C = (1,8 × 10) + 32 = 50 °F."
+            ],
+            [
+              "2. Propagación",
+              "a) Radiación; b) Conducción; c) Convección."
+            ],
+            [
+              "3. Calor específico",
+              "Porque el agua tiene un calor específico mucho mayor que la arena: necesita absorber mucha más energía para subir 1 °C."
+            ],
+            [
+              "4. Equilibrio",
+              "El jugo (20 °C) cede calor al hielo (0 °C) hasta que ambos alcanzan una misma temperatura intermedia de equilibrio."
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

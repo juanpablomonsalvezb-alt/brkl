@@ -1,0 +1,360 @@
+{
+  "id": "cie-8b-oa5",
+  "oaId": "cie-8b-oa5",
+  "curso": "8.º Básico",
+  "asignatura": "Ciencias Naturales",
+  "capituloEtiqueta": "Capítulo 3 · Sistemas del cuerpo",
+  "fuenteMineduc": "Referencia: Ciencias Naturales 8.º básico, texto del estudiante (Mineduc), guía docente (tomos 1 y 2), texto Santillana y temario oficial de exámenes libres. Redacción, ejemplos y ejercicios propios.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Cuatro sistemas trabajando como un solo equipo",
+      "subtituloIndice": "Nutrición celular y equilibrio interno del organismo",
+      "textoVoz": "En este capítulo analizarás el trabajo coordinado entre digestión, circulación, respiración y excreción para sostener la homeostasis.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "3",
+          "etiquetaUnidad": "Módulo 1 · Biología · OA 5",
+          "titulo": "Interacción de los sistemas del cuerpo humano"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Cada célula de tu cuerpo necesita glucosa y oxígeno para producir energía y debe eliminar sus desechos. Cuatro sistemas coordinados hacen posible ese equilibrio constante."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Identificar órganos principales de digestión, respiración y circulación",
+            "Relacionar nutrientes con funciones energéticas"
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Explicar la digestión enzimática y absorción intestinal",
+            "Describir componentes sanguíneos, ventilación alveolar y filtración en el nefrón",
+            "Evaluar riesgos del tabaco, alcohol y exceso de sodio o grasas"
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Ruta integrada de la nutrición",
+            "pie": "Ningún sistema actúa aislado: todos convergen en la sangre y las células.",
+            "pasos": [
+              {
+                "etiqueta": "Digestivo",
+                "expresion": "Enzimas",
+                "detalle": "Transforma alimentos en nutrientes simples"
+              },
+              {
+                "etiqueta": "Respiratorio",
+                "expresion": "Alvéolos",
+                "detalle": "Incorpora O₂ y expulsa CO₂"
+              },
+              {
+                "etiqueta": "Circulatorio",
+                "expresion": "Sangre",
+                "detalle": "Transporta nutrientes, gases y defensas"
+              },
+              {
+                "etiqueta": "Excretor",
+                "expresion": "Nefrón",
+                "detalle": "Filtra desechos y regula el agua"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Sistema digestivo: digestión mecánica, química y absorción",
+      "subtituloIndice": "Del alimento complejo a moléculas capaces de pasar a la sangre",
+      "textoVoz": "Las enzimas digestivas cortan nutrientes grandes en unidades pequeñas que se absorben en las vellosidades del intestino delgado.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Recorrido digestivo y enzimas clave"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Órgano",
+            "Digestión mecánica / química",
+            "Nutriente transformado"
+          ],
+          "filas": [
+            [
+              "Boca",
+              "Masticación y amilasa salival",
+              "Inicia degradación de almidón"
+            ],
+            [
+              "Estómago",
+              "Batido muscular, jugo gástrico (ácido y pepsina)",
+              "Inicia degradación de proteínas"
+            ],
+            [
+              "Intestino delgado",
+              "Enzimas pancreáticas e intestinales + bilis (emulsiona grasas)",
+              "Completa digestión y **absorbe** nutrientes hacia la sangre"
+            ],
+            [
+              "Intestino grueso",
+              "Absorción de agua y formación de heces",
+              "Recupera agua y sales"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La **bilis** (elaborada en el hígado y guardada en la vesícula) no contiene enzimas, pero divide las gotas grandes de grasa en gotitas diminutas para facilitar la acción de las lipasas."
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Sistema circulatorio: sangre, vasos y corazón",
+      "subtituloIndice": "El puente que conecta todos los órganos con cada célula",
+      "textoVoz": "La sangre transporta nutrientes, oxígeno, dióxido de carbono, desechos metabólicos y defensas por todo el cuerpo.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Células sanguíneas y sus funciones"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Componente de la sangre",
+            "Función principal"
+          ],
+          "filas": [
+            [
+              "Glóbulos rojos (eritrocitos)",
+              "Transportan oxígeno desde los pulmones hacia los tejidos mediante hemoglobina"
+            ],
+            [
+              "Glóbulos blancos (leucocitos)",
+              "Defienden el organismo frente a bacterias, virus y agentes extraños (anticuerpos)"
+            ],
+            [
+              "Plaquetas (trombocitos)",
+              "Participan en la coagulación para detener hemorragias en heridas"
+            ],
+            [
+              "Plasma",
+              "Medio líquido que transporta nutrientes absorbidos, hormonas, CO₂ y urea"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Analizar un examen de sangre",
+          "enunciado": "Un paciente presenta recuento muy bajo de plaquetas y otro presenta glóbulos rojos muy bajos.",
+          "pasos": [
+            "Con plaquetas bajas aparecen moretones y sangrado prolongado (falla coagulación).",
+            "Con glóbulos rojos bajos (anemia) llega menos oxígeno a las células, causando fatiga."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Sistema respiratorio: ventilación e intercambio alveolar",
+      "subtituloIndice": "Cómo entra el aire y difunden los gases en los pulmones",
+      "textoVoz": "La ventilación mueve aire hacia adentro y afuera gracias al diafragma y músculos intercostales; en los alvéolos ocurre la difusión gaseosa.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Inspiración, espiración y alvéolos"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Fase",
+            "Diafragma y caja torácica",
+            "Movimiento del aire"
+          ],
+          "filas": [
+            [
+              "Inspiración",
+              "El diafragma baja (se contrae) y las costillas suben -> aumenta volumen",
+              "El aire rico en O₂ entra a los pulmones"
+            ],
+            [
+              "Espiración",
+              "El diafragma sube (se relaja) y las costillas bajan -> disminuye volumen",
+              "Sale aire con mayor proporción de CO₂"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En los **alvéolos pulmonares**, rodeados por capilares muy finos, el oxígeno pasa por **difusión** desde el alvéolo hacia la sangre (donde hay menos O₂), mientras el CO₂ difunde desde la sangre al alvéolo para ser exhalado."
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error clásico sobre el aire espirado",
+          "parrafos": [
+            "El aire que exhalamos **no** es 100 % dióxido de carbono: sigue conteniendo nitrógeno y parte de oxígeno (~16 %), aunque con mucho más CO₂ (~4 %) que el aire inspirado (~0,04 %)."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Sistema excretor: el nefrón y el equilibrio del agua",
+      "subtituloIndice": "Filtrar la sangre sin perder sustancias útiles",
+      "textoVoz": "Los riñones contienen millones de nefrones que limpian la sangre de urea y regulan el volumen de agua corporal.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Tres procesos en el nefrón"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "**Filtración:** la sangre entra a alta presión al glomérulo; pasan agua, sales, glucosa y urea hacia el túbulo, pero no pasan glóbulos rojos ni proteínas grandes.",
+            "**Reabsorción:** a lo largo del túbulo renal el cuerpo recupera toda la glucosa y gran parte del agua y sales útiles de vuelta a la sangre.",
+            "**Secreción y excreción:** se eliminan desechos sobrantes formando la **orina**, que baja por los uréteres a la vejiga y sale por la uretra."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Si en un examen de orina aparece glucosa o abundantes glóbulos rojos, ¿qué indica sobre el nefrón?",
+          "respuesta": "Indica una alteración en la filtración o en la reabsorción (por ejemplo, diabetes descompensada o daño renal), pues normalmente la orina sana no contiene glucosa ni sangre."
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Equilibrio integrado (homeostasis)",
+      "subtituloIndice": "Cómo responden los cuatro sistemas cuando corres",
+      "textoVoz": "Al hacer ejercicio físico, los cuatro sistemas ajustan su ritmo de manera coordinada para sostener el equilibrio interno.",
+      "bloques": [
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Correr 400 metros",
+          "enunciado": "¿Cómo se coordinan tus sistemas durante una carrera intensa?",
+          "pasos": [
+            "Los músculos consumen más glucosa (proveniente del digestivo) y más O₂ (captado más rápido por el respiratorio).",
+            "El corazón late más veloz (circulatorio) para llevar O₂ y retirar CO₂ hacia los pulmones.",
+            "Los riñones (excretor) reabsorben más agua para compensar la pérdida por sudor."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Prevención frente a sustancias nocivas",
+      "subtituloIndice": "Impacto del tabaco, alcohol, exceso de sodio y grasas",
+      "textoVoz": "Los hábitos de consumo afectan directamente la estructura y eficiencia de los cuatro sistemas.",
+      "bloques": [
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Sustancia en exceso",
+            "Sistemas más afectados",
+            "Consecuencias principales"
+          ],
+          "filas": [
+            [
+              "Tabaco",
+              "Respiratorio y circulatorio",
+              "Destruye alvéolos (enfisema), daña cilios bronquiales y aumenta riesgo cardiovascular"
+            ],
+            [
+              "Alcohol",
+              "Digestivo (hígado), excretor y nervioso",
+              "Inflamación y cirrosis hepática, deshidratación y alteración del juicio"
+            ],
+            [
+              "Grasas saturadas",
+              "Circulatorio y digestivo",
+              "Acumulación de placas en arterias (aterosclerosis) e infartos"
+            ],
+            [
+              "Sodio (sal)",
+              "Circulatorio y excretor",
+              "Retención de líquidos, hipertensión arterial y sobrecarga renal"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Práctica nueva sobre integración de sistemas",
+      "subtituloIndice": "Resuelve las cuatro preguntas aplicadas",
+      "textoVoz": "Verifica que conectas digestión, circulación, respiración y excreción.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Actividades"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "1. ¿En qué órgano ocurre la mayor absorción de nutrientes hacia la sangre y qué estructura microscópica la facilita?",
+            "2. Relaciona cada elemento sanguíneo con su rol: a) eritrocitos; b) leucocitos; c) plaquetas.",
+            "3. Explica qué ocurre con el diafragma y la caja torácica durante la **inspiración**.",
+            "4. ¿Por qué una persona sana tiene glucosa en el filtrado inicial del nefrón pero **no** en su orina final?"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Síntesis y solucionario",
+      "subtituloIndice": "Resumen del OA 5 y respuestas verificadas",
+      "textoVoz": "Comprueba tus respuestas antes de pasar al Aula.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Claves para el examen"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Digestivo degrada alimentos con enzimas y absorbe nutrientes en el intestino delgado.",
+            "Circulatorio distribuye nutrientes, O₂, CO₂, desechos y defensas mediante sangre y vasos.",
+            "Respiratorio realiza ventilación pulmonar e intercambio gaseoso por difusión en los alvéolos.",
+            "Excretor filtra sangre en el nefrón, reabsorbe lo útil y regula agua eliminando urea.",
+            "Evitar tabaco, alcohol y excesos de sodio y grasas previene enfermedades crónicas."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas de la práctica (página 8)"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Pregunta",
+            "Respuesta esperada"
+          ],
+          "filas": [
+            [
+              "1. Absorción",
+              "En el intestino delgado, facilitada por las vellosidades y microvellosidades que aumentan la superficie de contacto."
+            ],
+            [
+              "2. Sangre",
+              "a) Transporte de O₂; b) defensa inmune; c) coagulación."
+            ],
+            [
+              "3. Inspiración",
+              "El diafragma se contrae y desciende mientras la caja torácica se expande, permitiendo el ingreso de aire."
+            ],
+            [
+              "4. Nefrón",
+              "Porque la glucosa es completamente reabsorbida en el túbulo renal y devuelta a la sangre."
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

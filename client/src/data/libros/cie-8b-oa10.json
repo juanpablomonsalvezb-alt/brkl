@@ -1,0 +1,334 @@
+{
+  "id": "cie-8b-oa10",
+  "oaId": "cie-8b-oa10",
+  "curso": "8.º Básico",
+  "asignatura": "Ciencias Naturales",
+  "capituloEtiqueta": "Capítulo 5 · Electricidad domiciliaria",
+  "fuenteMineduc": "Referencia: Ciencias Naturales 8.º básico, texto del estudiante (Mineduc), guía docente (tomos 1 y 2), texto Santillana y temario oficial de exámenes libres. Redacción, ejemplos y ejercicios propios.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Electricidad en el hogar",
+      "subtituloIndice": "Cómo funciona un circuito domiciliario y qué magnitudes lo describen",
+      "textoVoz": "En este capítulo analizarás circuitos en serie y paralelo, aplicarás la relación de Ohm y el efecto Joule y evaluarás la seguridad y eficiencia energética.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "5",
+          "etiquetaUnidad": "Módulo 2 · Física · OA 10",
+          "titulo": "Circuitos eléctricos, Ley de Ohm y eficiencia energética"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Cada vez que enciendes una lámpara o cargas un computador, interactúan voltaje, corriente y resistencia en un circuito diseñado en paralelo con múltiples dispositivos de seguridad."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Distinguir materiales conductores y aislantes eléctricos",
+            "Reconocer fuente, interruptor, cables y receptor en un circuito simple"
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Relacionar voltaje (V), corriente (I), resistencia (R), potencia (P) y energía (E)",
+            "Aplicar la Ley de Ohm y la Ley de Joule en cálculos cotidianos",
+            "Comparar circuitos en serie y paralelo y describir la seguridad domiciliaria"
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Magnitudes eléctricas base",
+          "parrafos": [
+            "Voltaje (V) en voltios (V); Intensidad de corriente (I) en amperios (A); Resistencia (R) en ohmios (Ω); Potencia (P) en vatios (W)."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Las cuatro magnitudes clave y cómo se miden",
+      "subtituloIndice": "Voltaje, corriente, resistencia y potencia",
+      "textoVoz": "Entender cada magnitud eléctrica con su unidad e instrumento te permite diagnosticar cualquier circuito.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Tabla maestra de magnitudes eléctricas"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Magnitud",
+            "Símbolo y unidad",
+            "Qué representa",
+            "Instrumento de medición"
+          ],
+          "filas": [
+            [
+              "Diferencia de potencial (voltaje)",
+              "V (voltio, V)",
+              "Energía por carga que impulsa la corriente",
+              "Voltímetro (conectado en paralelo)"
+            ],
+            [
+              "Intensidad de corriente",
+              "I (amperio, A)",
+              "Cantidad de carga que circula por segundo",
+              "Amperímetro (conectado en serie)"
+            ],
+            [
+              "Resistencia eléctrica",
+              "R (ohmio, Ω)",
+              "Oposición del material al paso de cargas",
+              "Óhmetro"
+            ],
+            [
+              "Potencia eléctrica",
+              "P (vatio, W)",
+              "Energía transformada por segundo (P = V × I)",
+              "Vatímetro"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En los hogares de Chile la red domiciliaria entrega aproximadamente **220 V** de voltaje alterno."
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Ley de Ohm y Ley de Joule",
+      "subtituloIndice": "Cálculos exactos de corriente, resistencia, potencia y energía",
+      "textoVoz": "La Ley de Ohm conecta voltaje, corriente y resistencia; la Ley de Joule cuantifica el calor y la energía disipados.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Fórmulas fundamentales"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Ley o relación",
+            "Fórmula",
+            "Despejes útiles"
+          ],
+          "filas": [
+            [
+              "Ley de Ohm",
+              "V = I × R",
+              "I = V / R   y   R = V / I"
+            ],
+            [
+              "Potencia eléctrica",
+              "P = V × I",
+              "También P = I² × R"
+            ],
+            [
+              "Energía eléctrica / Efecto Joule",
+              "E = P × t = V × I × t = I² × R × t",
+              "En cuentas de luz se mide en kWh (kilovatio-hora)"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Aplicar Ley de Ohm",
+          "enunciado": "Un hervidor conectado a 220 V tiene una resistencia de 22 Ω. ¿Qué intensidad de corriente circula y cuál es su potencia?",
+          "pasos": [
+            "Aplicamos Ohm: I = V / R = 220 / 22 = 10 A.",
+            "Calculamos potencia: P = V × I = 220 × 10 = 2 200 W (2,2 kW)."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Calcular consumo en kWh",
+          "enunciado": "Una ampolleta LED de 10 W (0,01 kW) funciona 5 horas al día durante 30 días. ¿Cuántos kWh consume?",
+          "pasos": [
+            "Tiempo total: 5 × 30 = 150 horas.",
+            "Energía: E = P × t = 0,01 kW × 150 h = 1,5 kWh."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Circuitos en serie frente a circuitos en paralelo",
+      "subtituloIndice": "Por qué las casas se cablean en paralelo y nunca en serie",
+      "textoVoz": "La forma en que se conectan los receptores cambia por completo qué ocurre si uno falla o si agregas más artefactos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Comparación directa"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Característica",
+            "Circuito en serie",
+            "Circuito en paralelo"
+          ],
+          "filas": [
+            [
+              "Caminos para la corriente",
+              "Un solo camino único",
+              "Dos o más ramas independientes"
+            ],
+            [
+              "Voltaje en cada receptor",
+              "Se reparte entre los receptores",
+              "Todos reciben el mismo voltaje total (220 V)"
+            ],
+            [
+              "Si se quema una ampolleta",
+              "Se apagan TODAS (circuito abierto)",
+              "Las demás siguen funcionando normalmente"
+            ],
+            [
+              "Uso real",
+              "Algunas guirnaldas antiguas o fusibles de protección",
+              "Instalación eléctrica domiciliaria completa"
+            ]
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Si conectas un televisor, un refrigerador y una lámpara en paralelo en casa, ¿por qué puedes apagar la lámpara sin apagar el refrigerador?",
+          "respuesta": "Porque cada rama en paralelo tiene su propio camino independiente hacia la fuente y su propio interruptor."
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Componentes y seguridad de un circuito domiciliario",
+      "subtituloIndice": "Cómo protegen el automático, el diferencial y la conexión a tierra",
+      "textoVoz": "Una instalación eléctrica segura incluye dispositivos diseñados para cortar la corriente en milisegundos ante una falla.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Elementos de seguridad en el tablero eléctrico"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "**Interruptor termomagnético (automático):** corta el suministro si hay sobrecarga o cortocircuito por exceso de corriente.",
+            "**Interruptor diferencial:** detecta fugas de corriente (por ejemplo, si una persona toca un cable pelado) y corta el circuito al instante para evitar electrocución.",
+            "**Conexión a malla de tierra (cable verde o verde-amarillo):** desvía hacia el suelo cualquier descarga en carcasas metálicas de artefactos.",
+            "**Código de colores en Chile:** fase (rojo, negro o azul), neutro (blanco) y tierra de protección (verde o verde-amarillo)."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Peligro de sobrecargar un alargador",
+          "parrafos": [
+            "Conectar varios artefactos de alta potencia (estufa, hervidor, microondas) a un mismo enchufe en paralelo suma sus corrientes (I_total = I₁ + I₂ + I₃), pudiendo sobrecalentar el cable por efecto Joule e iniciar un incendio."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Eficiencia energética en el hogar",
+      "subtituloIndice": "Consumir menos energía obteniendo la misma luz o servicio",
+      "textoVoz": "Elegir artefactos con etiqueta A+ y evitar consumos fantasma ahorra dinero y reduce emisiones.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Comparar tecnologías de iluminación"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Una ampolleta incandescente antigua de 60 W desperdicia cerca del 90 % de la energía en calor (efecto Joule) y solo un 10 % en luz. Una ampolleta LED de 9 W produce la misma iluminación gastando menos de una sexta parte de electricidad."
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Análisis de un caso domiciliario integrado",
+      "subtituloIndice": "Diagnosticar fallas y calcular consumo mensual",
+      "textoVoz": "Aplica juntas la Ley de Ohm, la conexión en paralelo y la seguridad eléctrica.",
+      "bloques": [
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Diagnóstico de una falla en casa",
+          "enunciado": "Al enchufar una plancha de 1 100 W junto con un hervidor de 2 200 W en el mismo circuito de 220 V protegido por un automático de 10 A, se corta la luz de esa pieza.",
+          "pasos": [
+            "Corriente plancha: 1 100 / 220 = 5 A. Corriente hervidor: 2 200 / 220 = 10 A.",
+            "Corriente total en paralelo: 5 + 10 = 15 A, lo que supera el límite de 10 A y hace actuar el automático por sobrecarga."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Práctica nueva de electricidad domiciliaria",
+      "subtituloIndice": "Resuelve las cuatro actividades",
+      "textoVoz": "Comprueba tus cálculos con Ohm, potencia y conceptos de seguridad.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Actividades"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "1. Por una resistencia de 44 Ω conectada a 220 V, ¿qué intensidad de corriente (en amperios) circula según la Ley de Ohm?",
+            "2. Un calefactor eléctrico funciona a 220 V con una corriente de 6 A. Calcula su potencia en vatios (W).",
+            "3. Explica dos ventajas concretas de usar circuitos en **paralelo** en una vivienda en lugar de circuitos en serie.",
+            "4. ¿Qué función específica cumple el **interruptor diferencial** y en qué se diferencia del automático termomagnético?"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Síntesis y solucionario",
+      "subtituloIndice": "Resumen del OA 10 y respuestas verificadas",
+      "textoVoz": "Revisa tus respuestas antes de pasar al Aula.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Claves para el examen"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Ley de Ohm: V = I × R; Potencia: P = V × I; Energía: E = P × t.",
+            "En serie hay un solo camino; en paralelo cada rama recibe el voltaje completo e independencia.",
+            "El automático protege contra sobrecargas y cortocircuitos; el diferencial protege a las personas contra fugas.",
+            "La eficiencia energética busca el mismo servicio con menos energía perdida en calor."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas de la práctica (página 8)"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Pregunta",
+            "Respuesta esperada"
+          ],
+          "filas": [
+            [
+              "1. Ley de Ohm",
+              "I = V / R = 220 / 44 = 5 A."
+            ],
+            [
+              "2. Potencia",
+              "P = V × I = 220 × 6 = 1 320 W."
+            ],
+            [
+              "3. Paralelo",
+              "1) Todos los artefactos reciben 220 V; 2) Si un artefacto falla o se apaga, los demás siguen funcionando."
+            ],
+            [
+              "4. Seguridad",
+              "El diferencial detecta fugas de corriente (protege a las personas); el automático corta por exceso de corriente o cortocircuito (protege el cableado)."
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}
