@@ -1,0 +1,428 @@
+{
+  "id": "ing-7b-oa13",
+  "oaId": "ing-7b-oa13",
+  "curso": "7.º Básico",
+  "asignatura": "Inglés",
+  "capituloEtiqueta": "Chapter 3 · Writing to Share",
+  "fuenteMineduc": "Currículum Mineduc, Inglés 7.º Básico, OA 13. Referencia de alcance: Mineduc, texto del estudiante Inglés 7.º Básico.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Escribir en inglés",
+      "subtituloIndice": "De qué trata y qué necesitas",
+      "textoVoz": "Escribir bien es un proceso: planear, redactar y mejorar.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "3",
+          "etiquetaUnidad": "Módulo 2 · Escritura",
+          "titulo": "Historias e información"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Vas a escribir historias y textos informativos claros, apoyados por imágenes, esquemas u otros recursos multimodales."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Presente simple y pasado simple",
+            "Conectores como **and** y **because**"
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Planear y revisar un texto",
+            "Combinar palabras e imágenes"
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un recurso **multimodal** suma otro lenguaje a las palabras: foto, dibujo, mapa, línea de tiempo, audio o video. Debe reforzar el mensaje, no adornar."
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "El proceso",
+      "subtituloIndice": "Cinco etapas",
+      "textoVoz": "Nadie escribe la versión final en el primer intento.",
+      "bloques": [
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Writing process",
+            "pie": "El camino de un borrador a una versión publicada.",
+            "pasos": [
+              {
+                "etiqueta": "Plan",
+                "expresion": "Ideas",
+                "detalle": "Para quién y para qué"
+              },
+              {
+                "etiqueta": "Draft",
+                "expresion": "Borrador",
+                "detalle": "Escribir sin frenar"
+              },
+              {
+                "etiqueta": "Revise",
+                "expresion": "Revisar",
+                "detalle": "Claridad y orden"
+              },
+              {
+                "etiqueta": "Edit",
+                "expresion": "Corregir",
+                "detalle": "Ortografía y gramática"
+              },
+              {
+                "etiqueta": "Publish",
+                "expresion": "Compartir",
+                "detalle": "Versión final"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En el plan anota palabras sueltas en inglés respondiendo *who, where, when, what* y *why*."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1",
+          "enunciado": "Plan para contar un paseo.",
+          "pasos": [
+            "Who: my class and I.",
+            "Where and when: the museum, last Tuesday.",
+            "What: saw old maps, drew one.",
+            "Why it matters: I discovered how people travelled."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Contar una historia",
+      "subtituloIndice": "Inicio, desarrollo y cierre",
+      "textoVoz": "Una historia avanza en orden y usa el pasado.",
+      "bloques": [
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Parte",
+            "Frase de apoyo"
+          ],
+          "filas": [
+            [
+              "Beginning",
+              "Last summer, ... / One day, ..."
+            ],
+            [
+              "Middle",
+              "Then... / While I was..., ..."
+            ],
+            [
+              "Problem",
+              "Suddenly, ... / But ..."
+            ],
+            [
+              "Ending",
+              "Finally, ... / In the end, ..."
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Modelo",
+          "parrafos": [
+            "One day, my brother and I went hiking near Pucón. First, we followed the river. While we were taking photos, it started to rain. Suddenly, we heard a dog. We found it under a tree and took it to its owner. In the end, we were wet but happy."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2",
+          "enunciado": "Une dos acciones con **while** y **when**.",
+          "pasos": [
+            "Acción larga: *I was reading*.",
+            "Acción corta: *the lights went out*.",
+            "*I was reading when the lights went out.*"
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Mezclar presente y pasado sin motivo: *We walk and then we saw*. Usa *We walked and then we saw*."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Escribir información",
+      "subtituloIndice": "Un párrafo con orden",
+      "textoVoz": "Una idea central y detalles que la apoyen.",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "El texto informativo explica con hechos. Parte con una **oración principal**, agrega dos o tres datos y cierra con una conclusión breve."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Modelo",
+          "parrafos": [
+            "Penguins are birds, but they cannot fly. They use their wings to swim. In Chile, Humboldt penguins live on the coast and eat small fish. We should protect their beaches."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3",
+          "enunciado": "Conecta con Ciencias: el ciclo del agua.",
+          "pasos": [
+            "Principal: *Water moves in a cycle.*",
+            "Dato: *First, the sun heats the sea.*",
+            "Dato: *Next, clouds form and rain falls.*",
+            "Cierre: *Then the cycle starts again.*"
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Una opinión puede ir en un texto informativo?",
+          "respuesta": "Sí, al final y marcada con I think; los datos deben ir primero."
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Culturas",
+      "subtituloIndice": "Mirada intercultural",
+      "textoVoz": "Puedes escribir sobre tu cultura y la de otros países.",
+      "bloques": [
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Para comparar",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              "In Chile, ... In Japan, ...",
+              "In Chile, we eat bread at tea time."
+            ],
+            [
+              "both ... and ...",
+              "Both families celebrate together."
+            ],
+            [
+              "but",
+              "They use chopsticks, but we use forks."
+            ],
+            [
+              "also",
+              "We also share food with guests."
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Describe costumbres con respeto y sin suponer que todas las personas de un país hacen lo mismo. Prefiere *many people* en vez de *everybody*."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4",
+          "enunciado": "Compara dos celebraciones.",
+          "pasos": [
+            "*In Mexico, many families remember relatives in November.*",
+            "*In Chile, many people also visit cemeteries.*",
+            "*Both customs show love for family.*"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Recursos multimodales",
+      "subtituloIndice": "Imagen, esquema y diseño",
+      "textoVoz": "El recurso visual debe decir algo que apoye al texto.",
+      "bloques": [
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Si escribes",
+            "Conviene usar"
+          ],
+          "filas": [
+            [
+              "Una historia",
+              "Viñetas en orden"
+            ],
+            [
+              "Una receta o procedimiento",
+              "Pasos numerados con dibujos"
+            ],
+            [
+              "Datos de una encuesta",
+              "Gráfico de barras"
+            ],
+            [
+              "Una vida",
+              "Línea de tiempo"
+            ],
+            [
+              "Un lugar",
+              "Mapa o foto con rótulos"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5",
+          "enunciado": "Afiche para ahorrar agua.",
+          "pasos": [
+            "Título corto: *Every drop counts!*",
+            "Dibujo de una llave cerrada.",
+            "Dos consejos con **should**.",
+            "Poco texto y letra grande."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Poner imágenes bonitas que no se relacionan con el mensaje. Cada recurso debe ayudar a entender."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Revisar",
+      "subtituloIndice": "Mejorar el borrador",
+      "textoVoz": "Lee en voz baja y busca una cosa a la vez.",
+      "bloques": [
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Revisa",
+            "Pregunta"
+          ],
+          "filas": [
+            [
+              "Sentido",
+              "¿Se entiende de principio a fin?"
+            ],
+            [
+              "Verbos",
+              "¿El tiempo es coherente?"
+            ],
+            [
+              "Sujeto",
+              "¿Cada oración tiene sujeto?"
+            ],
+            [
+              "Mayúsculas",
+              "¿I, días, meses y países?"
+            ],
+            [
+              "Puntuación",
+              "¿Punto al cerrar cada idea?"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6",
+          "enunciado": "Corrige: *yesterday i goed to the beach is very beautiful.*",
+          "pasos": [
+            "Mayúsculas: *Yesterday I*.",
+            "Pasado irregular: *went*.",
+            "Separa y agrega sujeto: *Yesterday I went to the beach. It was very beautiful.*"
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Para qué sirve que otra persona lea tu borrador?",
+          "respuesta": "Muestra partes confusas que quien escribe no nota."
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Practica",
+      "subtituloIndice": "Planea y escribe",
+      "textoVoz": "Usa los modelos, pero con tus propias ideas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Parte A"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Order: *Finally we slept. / First we cooked. / Then we sang.*",
+            "Complete: *I was walking home ______ I saw a rainbow.*",
+            "Correct: *last friday i visit my uncle.*",
+            "Which resource helps a recipe: numbered pictures or a map?"
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Parte B"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Write one beginning sentence for a story.",
+            "Write two facts about an animal.",
+            "Compare a custom with **but**.",
+            "Describe the picture you would add to your text."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Respuestas",
+      "subtituloIndice": "Corrige y repasa",
+      "textoVoz": "En las respuestas abiertas, revisa claridad y coherencia.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Parte A"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "First we cooked. Then we sang. Finally we slept.",
+            "when.",
+            "Last Friday I visited my uncle.",
+            "Numbered pictures."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Parte B"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Ejemplo: One night, I heard a strange noise in the kitchen.",
+            "Ejemplo: Owls hunt at night. They have excellent hearing.",
+            "Ejemplo: Many Britons drink tea with milk, but I drink it with lemon.",
+            "Ejemplo: A drawing of an owl on a branch under the moon."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Lista de control",
+          "parrafos": [
+            "¿Planifiqué? ¿Ordené las ideas con conectores? ¿Revisé verbos y mayúsculas? ¿Mi imagen apoya el mensaje?"
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia para el OA 13 de Inglés 7.º Básico. Referencias de alcance: Currículum Mineduc y texto del estudiante Mineduc."
+        }
+      ]
+    }
+  ]
+}

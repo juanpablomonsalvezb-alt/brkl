@@ -1,0 +1,475 @@
+{
+  "id": "ing-7b-oa16",
+  "oaId": "ing-7b-oa16",
+  "curso": "7.º Básico",
+  "asignatura": "Inglés",
+  "capituloEtiqueta": "Chapter 4 · Language in Use",
+  "fuenteMineduc": "Currículum Mineduc, Inglés 7.º Básico, OA 16. Referencia de alcance: Mineduc, texto del estudiante Inglés 7.º Básico.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "El idioma en tus textos",
+      "subtituloIndice": "De qué trata y qué necesitas",
+      "textoVoz": "Cada estructura sirve para lograr algo al comunicarte.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "4",
+          "etiquetaUnidad": "Módulo 2 · Lenguaje",
+          "titulo": "Funciones comunicativas"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Usarás en tus escritos las formas que permiten describir, narrar, aconsejar, explicar causas, contar cantidades y ordenar hechos."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Verbo **to be** y **have**",
+            "Pasado simple de verbos frecuentes"
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Elegir la estructura según la intención",
+            "Escribir oraciones correctas"
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Quiero...",
+            "Uso"
+          ],
+          "filas": [
+            [
+              "Describir a alguien",
+              "is, has, wears"
+            ],
+            [
+              "Narrar",
+              "pasado simple y continuo"
+            ],
+            [
+              "Aconsejar u ordenar",
+              "should, must, mustn't"
+            ],
+            [
+              "Explicar efectos",
+              "if + presente"
+            ],
+            [
+              "Cuantificar",
+              "some, many, a few, a little"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Sentimientos y personas",
+      "subtituloIndice": "Describir cómo es y cómo se siente",
+      "textoVoz": "El adjetivo va antes del sustantivo y no tiene plural.",
+      "bloques": [
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Para",
+            "Patrón",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              "Sentimiento",
+              "S + be/feel + adj",
+              "Sofía feels nervous."
+            ],
+            [
+              "Personalidad",
+              "S + be + adj",
+              "My uncle is patient."
+            ],
+            [
+              "Estatura",
+              "S + be + adj",
+              "They are short."
+            ],
+            [
+              "Pelo y ojos",
+              "S + has/have + adj + noun",
+              "He has curly red hair."
+            ],
+            [
+              "Accesorios",
+              "S + wears",
+              "She wears glasses."
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1",
+          "enunciado": "Ordena: *hair / long / black / She / has*.",
+          "pasos": [
+            "Sujeto y verbo: *She has*.",
+            "Largo antes que color: *long black hair*.",
+            "*She has long black hair.*"
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Escribir *eyes browns* o *He have*. Lo correcto es *brown eyes* y *He has*."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Pasado en desarrollo",
+      "subtituloIndice": "Was y were con -ing",
+      "textoVoz": "Cuenta lo que estaba pasando cuando ocurrió otra cosa.",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "**I / he / she / it** usan *was*; **you / we / they** usan *were*. Luego va el verbo con *-ing*."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Situación",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              "Dos acciones largas",
+              "While Dad was cooking, we were setting the table."
+            ],
+            [
+              "Una interrupción",
+              "She was swimming when the whistle blew."
+            ],
+            [
+              "Pregunta",
+              "What were you doing at eight?"
+            ],
+            [
+              "Negación",
+              "I wasn't sleeping."
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2",
+          "enunciado": "*While they ___ (play), it ___ (start) to snow.*",
+          "pasos": [
+            "Acción en desarrollo: *were playing*.",
+            "Hecho puntual: *started*."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Consejos y normas",
+      "subtituloIndice": "Should, must y mustn't",
+      "textoVoz": "Después de estos verbos va el verbo base, sin to.",
+      "bloques": [
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Forma",
+            "Función",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              "should",
+              "Recomendar",
+              "You should stretch before running."
+            ],
+            [
+              "shouldn't",
+              "Desaconsejar",
+              "You shouldn't skip breakfast."
+            ],
+            [
+              "must",
+              "Obligación",
+              "Cyclists must stop at red lights."
+            ],
+            [
+              "mustn't",
+              "Prohibición",
+              "You mustn't feed wild animals."
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3",
+          "enunciado": "Consejo para alguien con sueño en clases.",
+          "pasos": [
+            "Recomienda: *You should go to bed earlier.*",
+            "Desaconseja: *You shouldn't use your phone in bed.*"
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "*You should to rest* y *She musts go*. Lo correcto es *You should rest* y *She must go*."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Causa y efecto",
+      "subtituloIndice": "If en presente",
+      "textoVoz": "Sirve para decir qué pasa cuando se cumple algo.",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Patrón: **If** + presente, presente. Con *he, she, it* el verbo lleva *-s*."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Condition and result",
+            "pie": "La condición va primero y el resultado después.",
+            "pasos": [
+              {
+                "etiqueta": "Condición",
+                "expresion": "If you heat ice",
+                "detalle": "if + presente"
+              },
+              {
+                "etiqueta": "Resultado",
+                "expresion": "it melts",
+                "detalle": "presente"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4",
+          "enunciado": "Une: *Trash reaches the sea. Turtles eat it.*",
+          "pasos": [
+            "Condición: *If trash reaches the sea,*",
+            "Resultado: *turtles eat it.*"
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5",
+          "enunciado": "Cambia el orden.",
+          "pasos": [
+            "*Turtles eat trash if it reaches the sea.*",
+            "Sin coma cuando *if* va al medio."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Cantidades",
+      "subtituloIndice": "Contables y no contables",
+      "textoVoz": "Primero decide si la cosa se puede contar de una en una.",
+      "bloques": [
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Expresión",
+            "Contables (bottles)",
+            "No contables (water)"
+          ],
+          "filas": [
+            [
+              "some",
+              "some bottles",
+              "some water"
+            ],
+            [
+              "mucho",
+              "many bottles",
+              "a lot of water"
+            ],
+            [
+              "poco",
+              "a few bottles",
+              "a little water"
+            ],
+            [
+              "a lot of",
+              "a lot of bottles",
+              "a lot of water"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Con contables en plural usa **There are**; con no contables y singular usa **There is**."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6",
+          "enunciado": "*___ a little juice and ___ a few cups.*",
+          "pasos": [
+            "*Juice* no se cuenta: *There is*.",
+            "*Cups* se cuentan: *there are*."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Se puede decir many money?",
+          "respuesta": "No. Money no se cuenta: se dice much money o a lot of money."
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Ordenar y conectar",
+      "subtituloIndice": "Secuencia, adición y opción",
+      "textoVoz": "Los conectores hacen que el texto se siga sin tropiezos.",
+      "bloques": [
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Función",
+            "Palabras",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              "Orden",
+              "first, next, after that, finally",
+              "First, we swept."
+            ],
+            [
+              "Agregar",
+              "and, too, also",
+              "I like kiwis too."
+            ],
+            [
+              "Elegir",
+              "or",
+              "Tea or milk?"
+            ],
+            [
+              "Contraste",
+              "but",
+              "It's old but useful."
+            ],
+            [
+              "Causa",
+              "because",
+              "I stayed in because it was cold."
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 7",
+          "enunciado": "Escribe una rutina pasada en orden.",
+          "pasos": [
+            "*First, I packed my bag.*",
+            "*Next, I walked to school.*",
+            "*Finally, I met my friends.*"
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Repetir *and then* en cada oración. Alterna con *next* y *after that*."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Practica",
+      "subtituloIndice": "Elige y escribe",
+      "textoVoz": "Antes de responder, pregúntate qué quieres comunicar.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Parte A"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "*My sister ___ (has / have) green eyes.*",
+            "*We ___ (was / were) watching a film.*",
+            "*You ___ (should / should to) wear sunscreen.*",
+            "*If plants get no light, they ___ (die / dies).*"
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Parte B"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "*There are ___ (a few / a little) apples.*",
+            "Write a prohibition for a library.",
+            "Complete: *I was drawing ______ my friend called.*",
+            "Put in order: *finally / first*. Which starts a sequence?"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Respuestas",
+      "subtituloIndice": "Corrige y repasa",
+      "textoVoz": "Si fallaste, vuelve a la tabla de esa función.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Parte A"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Respuesta: has.",
+            "were.",
+            "should.",
+            "Respuesta: die."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Parte B"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "a few.",
+            "Ejemplo: You mustn't shout in the library.",
+            "when.",
+            "first."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Lista de control",
+          "parrafos": [
+            "¿Elegí la forma según mi intención? ¿Concordé sujeto y verbo? ¿Usé el verbo base tras should y must?"
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia para el OA 16 de Inglés 7.º Básico. Referencias de alcance: Currículum Mineduc y texto del estudiante Mineduc."
+        }
+      ]
+    }
+  ]
+}
