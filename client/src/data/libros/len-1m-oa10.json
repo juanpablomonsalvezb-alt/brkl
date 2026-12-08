@@ -1,0 +1,379 @@
+{
+  "id": "len-1m-oa10",
+  "oaId": "len-1m-oa10",
+  "curso": "1.º Medio",
+  "asignatura": "Lengua y Literatura",
+  "capituloEtiqueta": "OA 10 · Módulo 3 · Medios y ciudadanía digital",
+  "fuenteMineduc": "Referencia curricular: manual escolar de Lengua y Literatura para primero medio (Mineduc / Santillana), guías docentes (tomos 1 y 2) y temario oficial de exámenes libres. Redacción, ejemplos literarios y actividades de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Descifrar cómo los medios construyen la realidad",
+      "subtituloIndice": "Ruta del objetivo",
+      "textoVoz": "Descifrar cómo los medios construyen la realidad. Analiza noticias, reportajes, cartas al director, publicidad y publicaciones de redes sociales evaluando propósitos explícitos e implícitos, persuasión, recursos visuales, veracidad y contraste de fuentes..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "10",
+          "etiquetaUnidad": "Módulo 3 · Medios y ciudadanía digital · OA 10",
+          "titulo": "Lectura crítica de medios de comunicación"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los medios de comunicación no son espejos neutros: cada titular, fotografía, gráfico o publicación en redes elige qué mostrar, qué omitir y desde qué ángulo contar los hechos. Leer críticamente los medios te permite tomar decisiones informadas y resistir la desinformación."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Qué evalúa el OA 10",
+          "parrafos": [
+            "Identificarás propósitos explícitos e implícitos, estrategias persuasivas (humor, estereotipos, emoción), recursos no lingüísticos (imágenes, tablas, gráficos, diseño), veracidad informativa y diferencias entre fuentes."
+          ]
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Ejes de aprendizaje"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Distinguir géneros mediáticos (noticia, reportaje, carta al director, publicidad, redes).",
+            "Reconocer propósitos explícitos e implícitos y estrategias de persuasión.",
+            "Interpretar el impacto de recursos visuales, gráficos, sonoros y de diseño.",
+            "Contrastar múltiples fuentes y evaluar cómo influyen en tus opiniones y decisiones."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Lo que el medio declara y lo que busca en segundo plano",
+      "subtituloIndice": "Géneros y propósitos",
+      "textoVoz": "Lo que el medio declara y lo que busca en segundo plano. Géneros y propósitos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Lo que el medio declara y lo que busca en segundo plano"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Todo mensaje mediático combina un propósito explícito (el objetivo visible: informar una noticia, entretener o presentar un producto) con posibles propósitos implícitos (instalar una agenda, fidelizar audiencia, fomentar un consumo o influir en el voto)."
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Comparación de géneros mediáticos"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Género",
+            "Propósito explícito",
+            "Posible propósito implícito"
+          ],
+          "filas": [
+            [
+              "Noticia",
+              "Informar un hecho actual con brevedad.",
+              "Priorizar cierta alarma o enfoque a través del titular."
+            ],
+            [
+              "Reportaje",
+              "Profundizar un tema con investigación y testimonios.",
+              "Sensibilizar o instalar un debate público sostenido."
+            ],
+            [
+              "Carta al director",
+              "Expresar la opinión de un ciudadano ante un tema público.",
+              "Presionar a autoridades o responder a otra publicación."
+            ],
+            [
+              "Publicidad",
+              "Dar a conocer un bien o servicio y promover su compra.",
+              "Asociar el producto con éxito, belleza o pertenencia social."
+            ],
+            [
+              "Redes sociales",
+              "Compartir información, humor u opinión cotidiana.",
+              "Viralizar marcas, encubrir patrocinios o polarizar emociones."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Humor, emoción y estereotipos en acción",
+      "subtituloIndice": "Estrategias de persuasión",
+      "textoVoz": "Humor, emoción y estereotipos en acción. Estrategias de persuasión.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Humor, emoción y estereotipos en acción"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La publicidad y los contenidos digitales rara vez convencen solo con datos técnicos. Suelen activar atajos emocionales y culturales para captar tu atención en segundos."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 1 · Estrategias persuasivas frecuentes",
+            "pie": "Identificar el mecanismo persuasivo te permite evaluarlo sin aceptarlo automáticamente.",
+            "nodos": [
+              {
+                "titulo": "Apelación emocional",
+                "detalle": "Activa nostalgia, miedo, ternura o urgencia ('últimas horas') para reducir el análisis racional."
+              },
+              {
+                "titulo": "Uso del humor",
+                "detalle": "Genera simpatía hacia la marca o ridiculiza una postura contraria para volverla menos creíble."
+              },
+              {
+                "titulo": "Estereotipos",
+                "detalle": "Simplifica grupos sociales (por edad, género o apariencia) asociando éxito o bienestar a un único molde."
+              },
+              {
+                "titulo": "Testimonio e influencia",
+                "detalle": "Usa celebridades o creadores digitales para transferir prestigio hacia un producto o idea."
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Efecto en la autopercepción",
+          "parrafos": [
+            "Los mensajes repetitivos sobre cuerpos ideales, estilos de vida inalcanzables o tendencias pasajeras moldean cómo nos percibimos y qué creemos necesitar para encajar."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Imágenes, gráficos, diseño y audio",
+      "subtituloIndice": "Recursos no lingüísticos",
+      "textoVoz": "Imágenes, gráficos, diseño y audio. Recursos no lingüísticos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Imágenes, gráficos, diseño y audio"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En la prensa moderna y las redes sociales, el texto verbal trabaja en conjunto con elementos gráficos y sonoros. Un gráfico con el eje vertical recortado puede exagerar una diferencia mínima; una fotografía tomada desde abajo puede hacer ver a una figura pública más imponente."
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Cómo leer recursos no lingüísticos"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Recurso",
+            "Qué debes revisar críticamente"
+          ],
+          "filas": [
+            [
+              "Imágenes y encuadre",
+              "Qué queda dentro y fuera del plano, gestos seleccionados y colores dominantes."
+            ],
+            [
+              "Gráficos y tablas",
+              "Escala de los ejes, fuente de los datos, período cubierto y unidad de medida."
+            ],
+            [
+              "Mapas y diagramas",
+              "Simbología, proporciones reales y claridad en las relaciones causales."
+            ],
+            [
+              "Diseño y tipografía",
+              "Tamaño del titular, contraste de colores y jerarquía visual de lo destacado."
+            ],
+            [
+              "Efectos de audio",
+              "Música tensa, risas grabadas o ritmo acelerado que predisponen la emoción."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Comparar fuentes frente a un mismo hecho",
+      "subtituloIndice": "Veracidad y contraste",
+      "textoVoz": "Comparar fuentes frente a un mismo hecho. Veracidad y contraste.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Comparar fuentes frente a un mismo hecho"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Dos titulares sobre el mismo suceso",
+          "enunciado": "Medio A: 'Miles de vecinos marchan pacíficamente para proteger el humedal urbano'. Medio B: 'Manifestación provoca cortes de tránsito en el acceso sur durante dos horas'.",
+          "pasos": [
+            "Similitud: ambos informan sobre una misma movilización ciudadana ocurrida en la comuna.",
+            "Diferencia de enfoque: el Medio A destaca el motivo ambiental y el carácter pacífico; el Medio B prioriza la molestia vial.",
+            "Conclusión crítica: contrastar ambas versiones entrega una imagen más completa y revela el sesgo editorial de cada cobertura."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Chequeo de veracidad en redes",
+          "enunciado": "Circula una captura sin fecha ni fuente que asegura: 'Desde mañana se suspenden todas las clases por alerta solar'.",
+          "pasos": [
+            "Señales de alerta: ausencia de institución oficial, lenguaje alarmista, falta de fecha y enlace verificable.",
+            "Acción responsable: contrastar en sitios oficiales (MINEDUC, SENAPRED) antes de compartir."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Protocolo de verificación mediática",
+      "subtituloIndice": "Síntesis visual",
+      "textoVoz": "Protocolo de verificación mediática. Síntesis visual.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Protocolo de verificación mediática"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 2 · Cuatro filtros frente a una noticia o anuncio",
+            "pie": "Aplica esta secuencia especialmente cuando un contenido te genere indignación o urgencia inmediata.",
+            "pasos": [
+              {
+                "etiqueta": "1. Origen",
+                "expresion": "¿Quién publica?",
+                "detalle": "Identifica medio, autor, fecha y posibles intereses comerciales o políticos."
+              },
+              {
+                "etiqueta": "2. Intención",
+                "expresion": "Explícito + Implícito",
+                "detalle": "Distingue si busca informar, vender, persuadir o viralizar."
+              },
+              {
+                "etiqueta": "3. Forma",
+                "expresion": "Texto + Visual",
+                "detalle": "Examina titulares, fotos, gráficos y estrategias emocionales."
+              },
+              {
+                "etiqueta": "4. Contraste",
+                "expresion": "Más de una fuente",
+                "detalle": "Compara cómo cubren el mismo hecho al menos dos medios distintos."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Sesgos habituales al consumir medios",
+      "subtituloIndice": "Errores frecuentes",
+      "textoVoz": "Sesgos habituales al consumir medios. Errores frecuentes.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Sesgos habituales al consumir medios"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Trampas informativas frecuentes"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Error",
+            "Riesgo asociado",
+            "Hábito protector"
+          ],
+          "filas": [
+            [
+              "Leer solo el titular",
+              "El titular puede ser sensacionalista y contradecir el cuerpo de la nota.",
+              "Leer el texto completo y verificar las fuentes citadas."
+            ],
+            [
+              "Confundir viralidad con verdad",
+              "Miles de compartidos no garantizan exactitud informativa.",
+              "Buscar confirmación en fuentes primarias o independientes."
+            ],
+            [
+              "Ignorar el sesgo de confirmación",
+              "Creer sin filtro lo que coincide con nuestras ideas previas.",
+              "Revisar activamente una fuente con enfoque diferente."
+            ],
+            [
+              "Pasar por alto la publicidad encubierta",
+              "Tomar una reseña pagada como recomendación imparcial.",
+              "Identificar etiquetas de patrocinio o intereses de marca."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Ejercicios de análisis mediático",
+      "subtituloIndice": "Práctica",
+      "textoVoz": "Ejercicios de análisis mediático. Práctica.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejercicios de análisis mediático"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Analiza cada situación"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Un comercial de zapatillas muestra a un estudiante tímido que, al ponerse el producto, de pronto es rodeado por amigos populares mientras suena música triunfal. Identifica el propósito explícito, el implícito y la estrategia persuasiva.",
+            "¿Qué diferencia existe entre una noticia y una carta al director respecto del rol de la opinión?",
+            "Un gráfico de barras compara dos años: 98 % y 99 %, pero el eje vertical parte en 97,5 % y hace que una barra parezca cinco veces más alta que la otra. ¿Qué problema presenta este recurso no lingüístico?",
+            "Menciona dos criterios concretos para comprobar qué tan veraz y consistente resulta un reportaje publicado en internet.",
+            "Reflexiona en dos líneas: ¿cómo puede un anuncio con estereotipos físicos influir en la autopercepción de un adolescente?"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Verifica tus respuestas",
+      "subtituloIndice": "Solucionario y cierre",
+      "textoVoz": "Verifica tus respuestas. Solucionario y cierre.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Verifica tus respuestas"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Pauta de corrección"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Propósito explícito: promocionar y vender zapatillas. Propósito implícito: instalar la idea de que el consumo otorga aceptación social. Estrategias: apelación emocional (deseo de pertenencia) y estereotipo de popularidad.",
+            "La noticia busca informar un hecho de forma objetiva; la carta al director expresa deliberadamente la postura u opinión personal de un lector sobre un asunto de interés público.",
+            "Distorsiona visualmente la proporción real (escala truncada), exagerando una diferencia mínima de 1 punto porcentual para inducir una impresión engañosa.",
+            "Ejemplos válidos: verificar si cita fuentes primarias identificables y datos coherentes entre sí, comprobar fecha, autoría y respaldo en otros medios confiables.",
+            "Al presentar un único cuerpo como sinónimo de éxito o felicidad, puede generar inseguridad, insatisfacción personal y presión por consumir productos para acercarse a ese estándar artificial."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Cierre del OA 10",
+          "parrafos": [
+            "Leer los medios con ojo crítico te convierte de consumidor pasivo en ciudadano capaz de elegir con criterio."
+          ]
+        }
+      ]
+    }
+  ]
+}

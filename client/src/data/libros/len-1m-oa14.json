@@ -1,0 +1,377 @@
+{
+  "id": "len-1m-oa14",
+  "oaId": "len-1m-oa14",
+  "curso": "1.º Medio",
+  "asignatura": "Lengua y Literatura",
+  "capituloEtiqueta": "OA 14 · Módulo 3 · Escritura argumentativa",
+  "fuenteMineduc": "Referencia curricular: manual escolar de Lengua y Literatura para primero medio (Mineduc / Santillana), guías docentes (tomos 1 y 2) y temario oficial de exámenes libres. Redacción, ejemplos literarios y actividades de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Del borrador a un ensayo convincente",
+      "subtituloIndice": "Ruta del objetivo",
+      "textoVoz": "Del borrador a un ensayo convincente. Planifica, redacta y revisa ensayos persuasivos sobre temas contingentes o literarios presentando una tesis clara, evidencias pertinentes, contraargumentos, coherencia temática, conclusión consistente y citas en formato acordado..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "14",
+          "etiquetaUnidad": "Módulo 3 · Escritura argumentativa · OA 14",
+          "titulo": "Escribir un ensayo persuasivo con rigor"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Escribir un ensayo no consiste en acumular opiniones sueltas ni en copiar párrafos de internet. Es un ejercicio de pensamiento ordenado: eliges una posición frente a un tema contingente o literario, la defiendes con pruebas sólidas, anticipas objeciones y citas honestamente tus fuentes."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Requisitos del OA 14",
+          "parrafos": [
+            "Tu ensayo debe presentar una hipótesis o tesis clara, respaldarla con evidencias extraídas de textos literarios o no literarios, mantener coherencia temática, incluir una conclusión acorde a los argumentos y aplicar un formato de citas y referencias."
+          ]
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Etapas de esta guía"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Formular una tesis precisa, acotada y defendible.",
+            "Estructurar introducción, párrafos de argumento, contraargumento y conclusión.",
+            "Integrar evidencias y citas directas o indirectas sin plagio.",
+            "Mantener coherencia temática, cohesión mediante conectores y revisión final."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Arquitectura de un texto persuasivo",
+      "subtituloIndice": "Estructura del ensayo",
+      "textoVoz": "Arquitectura de un texto persuasivo. Estructura del ensayo.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Arquitectura de un texto persuasivo"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un ensayo bien construido guía al lector sin sobresaltos desde la presentación del problema hasta una conclusión que sintetiza lo demostrado."
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Partes esenciales de un ensayo escolar"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Sección",
+            "Función principal",
+            "Qué no puede faltar"
+          ],
+          "filas": [
+            [
+              "Introducción",
+              "Presentar el tema y despertar interés.",
+              "Contextualización breve y enunciado claro de la tesis o hipótesis."
+            ],
+            [
+              "Desarrollo argumentativo",
+              "Sostener la tesis con razones variadas.",
+              "Un argumento principal por párrafo + evidencia (cita, dato o ejemplo)."
+            ],
+            [
+              "Contraargumento y refutación",
+              "Mostrar madurez reconociendo una objeción válida.",
+              "Exponer la postura contraria con justicia y responderla con pruebas."
+            ],
+            [
+              "Conclusión",
+              "Cerrar de manera coherente con lo probado.",
+              "Retomar la tesis con otras palabras, sintetizar razones y proyectar impacto."
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Regla de la tesis defendible",
+          "parrafos": [
+            "Evita tesis obvias ('leer es bueno') o demasiado amplias ('la tecnología cambia el mundo'). Prefiere tesis acotadas y debatibles ('incorporar clubes de lectura electivos en enseñanza media fortalece la comprensión crítica')."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Cómo citar fuentes con honestidad académica",
+      "subtituloIndice": "Evidencias y citas",
+      "textoVoz": "Cómo citar fuentes con honestidad académica. Evidencias y citas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cómo citar fuentes con honestidad académica"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Respaldar tus argumentos con citas literarias o datos de informes eleva la credibilidad de tu ensayo y evita el plagio. En 1.º Medio basta dominar un formato consistente y claro (por ejemplo, estilo APA simplificado autor-año)."
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Formas básicas de citación"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Modalidad",
+            "Cuándo usarla",
+            "Ejemplo en estilo autor-año"
+          ],
+          "filas": [
+            [
+              "Cita directa corta",
+              "Cuando las palabras exactas del autor son insustituibles (menos de 40 palabras).",
+              "Según Pérez (2023), 'la lectura compartida amplía el vocabulario cívico' (p. 18)."
+            ],
+            [
+              "Cita indirecta (paráfrasis)",
+              "Cuando explicas la idea de otro con tus propias palabras.",
+              "Pérez (2023) sostiene que comentar lecturas en grupo enriquece el lenguaje ciudadano."
+            ],
+            [
+              "Referencia al final",
+              "Lista ordenada alfabéticamente de todas las fuentes citadas.",
+              "Pérez, M. (2023). Leer en comunidad. Santiago: Editorial Sur."
+            ]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Paráfrasis honesta",
+          "parrafos": [
+            "Cambiar dos o tres palabras por sinónimos no es parafrasear. Debes reconstruir la idea con tu propia sintaxis y mencionar siempre al autor."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Hilar las ideas sin perder el rumbo",
+      "subtituloIndice": "Coherencia y conectores",
+      "textoVoz": "Hilar las ideas sin perder el rumbo. Coherencia y conectores.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Hilar las ideas sin perder el rumbo"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La coherencia temática exige que todos los párrafos apunten a defender la misma tesis sin desviarse hacia anécdotas irrelevantes. La cohesión, a su vez, une las oraciones mediante conectores precisos que marcan la relación lógica entre ideas."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 1 · Conectores clave para escribir ensayos",
+            "pie": "Elige cada conector según la función lógica que cumple dentro del argumento.",
+            "nodos": [
+              {
+                "titulo": "Adición y orden",
+                "detalle": "Además, asimismo, en primer lugar, por otra parte (suman argumentos distintos)."
+              },
+              {
+                "titulo": "Causa y consecuencia",
+                "detalle": "Porque, dado que, por consiguiente, en consecuencia (muestran relaciones lógicas)."
+              },
+              {
+                "titulo": "Oposición y concesión",
+                "detalle": "Sin embargo, no obstante, aunque, si bien (introducen contraargumentos y refutaciones)."
+              },
+              {
+                "titulo": "Cierre y síntesis",
+                "detalle": "En síntesis, por lo tanto, en conclusión (retoman la tesis al final)."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "De la planificación al párrafo redactado",
+      "subtituloIndice": "Modelamiento",
+      "textoVoz": "De la planificación al párrafo redactado. Modelamiento.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "De la planificación al párrafo redactado"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Párrafo con contraargumento y refutación",
+          "enunciado": "Tema: uso de inteligencia artificial en tareas escolares. Tesis: la inteligencia artificial debe integrarse como herramienta de revisión guiada y no prohibirse por completo.",
+          "pasos": [
+            "Contraargumento (concesión): 'Si bien algunos docentes advierten que estas herramientas pueden incentivar la copia automática,'",
+            "Refutación con evidencia: 'una prohibición total impide enseñar criterios éticos de verificación; tal como señala Rojas (2025), los estudiantes que aprenden a auditar respuestas automatizadas detectan más errores factuales que quienes trabajan sin guía.'",
+            "Cierre vinculado a la tesis: 'Por consiguiente, educar en su uso transparente prepara mejor a los jóvenes que negar su existencia.'"
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Conclusión coherente",
+          "enunciado": "Cómo cerrar el ensayo anterior sin agregar argumentos nuevos de último minuto.",
+          "pasos": [
+            "Reafirmar la tesis con nuevas palabras: 'Integrar la tecnología con reglas claras fortalece la autonomía estudiantil.'",
+            "Sintetizar y proyectar: 'Tanto la evidencia pedagógica como la necesidad de formar lectores críticos demuestran que el desafío actual no es bloquear herramientas, sino enseñar a pensar con rigor frente a ellas.'"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Ciclo de producción de un ensayo",
+      "subtituloIndice": "Síntesis visual",
+      "textoVoz": "Ciclo de producción de un ensayo. Síntesis visual.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ciclo de producción de un ensayo"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 2 · Cuatro etapas de escritura persuasiva",
+            "pie": "Planificar cinco minutos antes de redactar ahorra reescrituras desordenadas.",
+            "pasos": [
+              {
+                "etiqueta": "1. Planificar",
+                "expresion": "Tesis + Esquema",
+                "detalle": "Define tu postura, dos o tres argumentos y una objeción a refutar."
+              },
+              {
+                "etiqueta": "2. Documentar",
+                "expresion": "Evidencias + Citas",
+                "detalle": "Reúne datos, ejemplos literarios y referencias completas."
+              },
+              {
+                "etiqueta": "3. Redactar",
+                "expresion": "Párrafos + Conectores",
+                "detalle": "Desarrolla una idea por párrafo manteniendo registro formal."
+              },
+              {
+                "etiqueta": "4. Revisar",
+                "expresion": "Coherencia + Cierre",
+                "detalle": "Verifica que la conclusión responda a la tesis y corrige ortografía."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Fallos que restan fuerza a un ensayo",
+      "subtituloIndice": "Errores frecuentes",
+      "textoVoz": "Fallos que restan fuerza a un ensayo. Errores frecuentes.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Fallos que restan fuerza a un ensayo"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Qué corregir antes de entregar"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Error frecuente",
+            "Por qué debilita el texto",
+            "Cómo corregirlo"
+          ],
+          "filas": [
+            [
+              "Introducir argumentos nuevos en la conclusión",
+              "Deja ideas sin desarrollar y rompe el cierre.",
+              "Reservar la conclusión solo para sintetizar y proyectar lo ya probado."
+            ],
+            [
+              "Saltar de tema a mitad del ensayo",
+              "Rompe la coherencia temática.",
+              "Preguntarte si cada párrafo apoya directamente la tesis inicial."
+            ],
+            [
+              "Usar ataques personales en vez de refutar",
+              "Descalificar a quien opina distinto no prueba nada.",
+              "Responder a las razones del contraargumento con datos o lógica."
+            ],
+            [
+              "Omitir el origen de datos y citas",
+              "Resta credibilidad y arriesga plagio.",
+              "Incluir autor y año en el cuerpo y la lista de referencias al final."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Taller breve de escritura ensayística",
+      "subtituloIndice": "Práctica",
+      "textoVoz": "Taller breve de escritura ensayística. Práctica.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Taller breve de escritura ensayística"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Resuelve en tu cuaderno"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Mejora esta tesis demasiado vaga para convertirla en una tesis precisa y defendible: 'Las redes sociales tienen cosas buenas y malas'.",
+            "Escribe un conector adecuado para unir estas dos ideas en un contraargumento: '_____ el horario extendido aumenta el tiempo en el colegio, no garantiza mejores aprendizajes si faltan pausas activas'.",
+            "Transforma este dato en una cita indirecta (paráfrasis) en formato autor-año: Autora: Carla Muñoz, año 2024. Idea original: 'Los barrios con áreas verdes accesibles presentan menores índices de estrés juvenil'.",
+            "Redacta una breve planificación (tesis + 2 argumentos + 1 contraargumento) sobre la pregunta: ¿Deben incluirse novelas gráficas en el plan lector escolar?",
+            "¿Por qué la conclusión de un ensayo debe mantener coherencia estricta con los argumentos presentados en el desarrollo?"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Revisa tu trabajo",
+      "subtituloIndice": "Solucionario y cierre",
+      "textoVoz": "Revisa tu trabajo. Solucionario y cierre.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Revisa tu trabajo"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Pauta de verificación"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Ejemplo válido: 'El uso sin límites de redes sociales en horario nocturno perjudica el descanso y el rendimiento escolar de los adolescentes, por lo que requiere acuerdos familiares claros'.",
+            "Conectores concesivos adecuados: 'Aunque' o 'Si bien'.",
+            "Ejemplo válido: Según Muñoz (2024), disponer de parques cercanos contribuye a disminuir el nivel de estrés en los jóvenes.",
+            "Planificación modelo: Tesis: Las novelas gráficas deben integrarse al plan lector escolar. Arg. 1: fomentan el hábito lector y la interpretación visual. Arg. 2: abordan conflictos complejos con rigor literario. Contraargumento y refutación: aunque algunos las juzgan demasiado simples, leer simultáneamente imagen y texto exige habilidades inferenciales sofisticadas.",
+            "Porque la conclusión es la consecuencia lógica del recorrido argumentativo: si contradice o ignora lo desarrollado, el texto pierde unidad y poder persuasivo."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Cierre del OA 14",
+          "parrafos": [
+            "Un ensayo sólido une voz propia, evidencia verificable y respeto por la inteligencia del lector."
+          ]
+        }
+      ]
+    }
+  ]
+}

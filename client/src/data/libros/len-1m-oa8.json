@@ -1,0 +1,371 @@
+{
+  "id": "len-1m-oa8",
+  "oaId": "len-1m-oa8",
+  "curso": "1.º Medio",
+  "asignatura": "Lengua y Literatura",
+  "capituloEtiqueta": "OA 8 · Módulo 2 · Interpretación y tradición",
+  "fuenteMineduc": "Referencia curricular: manual escolar de Lengua y Literatura para primero medio (Mineduc / Santillana), guías docentes (tomos 1 y 2) y temario oficial de exámenes libres. Redacción, ejemplos literarios y actividades de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Pasar de la opinión suelta a la interpretación sólida",
+      "subtituloIndice": "Ruta del objetivo",
+      "textoVoz": "Pasar de la opinión suelta a la interpretación sólida. Construye interpretaciones coherentes sobre textos literarios mediante una hipótesis clara, evidencias textuales, alusiones a mitos o leyendas y relación con la mentalidad de su tiempo y el entorno histórico..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "8",
+          "etiquetaUnidad": "Módulo 2 · Interpretación y tradición · OA 8",
+          "titulo": "Formular una interpretación literaria fundamentada"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Interpretar una obra literaria no consiste en adivinar una única respuesta secreta ni en decir 'me gustó' o 'me aburrió'. Interpretar es proponer una hipótesis de sentido coherente con los indicios del texto y sostenerla con citas, ejemplos y contexto histórico-cultural."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Qué evalúa el OA 8",
+          "parrafos": [
+            "Debes formular una hipótesis sobre el sentido global de la obra (desde una perspectiva personal, histórica, social o universal), respaldarla con pruebas textuales y vincularla con mitos, leyendas o la visión de mundo de su época."
+          ]
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Hoja de ruta"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Distinguir resumen, opinión personal e hipótesis de interpretación.",
+            "Aprender a seleccionar citas y ejemplos precisos que prueben tu lectura.",
+            "Reconocer huellas de mitos, leyendas, cuentos folclóricos y textos sagrados.",
+            "Articular la obra con su contexto histórico de creación y de ambientación."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Qué hace válida a una interpretación",
+      "subtituloIndice": "Hipótesis de sentido",
+      "textoVoz": "Qué hace válida a una interpretación. Hipótesis de sentido.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Qué hace válida a una interpretación"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Una hipótesis interpretativa es una afirmación discutible y profunda que responde a la pregunta: ¿qué visión sobre el ser humano, la sociedad o la historia propone esta obra? Una buena hipótesis nunca contradice los hechos explícitos del texto."
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Cuatro ángulos para enfocar tu hipótesis"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Perspectiva",
+            "Pregunta detonante",
+            "Ejemplo de núcleo interpretativo"
+          ],
+          "filas": [
+            [
+              "Personal",
+              "¿Qué experiencia humana íntima ilumina el texto?",
+              "La novela muestra que el duelo solo avanza cuando se acepta la fragilidad."
+            ],
+            [
+              "Histórica",
+              "¿Cómo dialoga el relato con los conflictos de su época?",
+              "El cuento denuncia el desarraigo provocado por la migración industrial."
+            ],
+            [
+              "Social",
+              "¿Qué relaciones de poder, clase o género cuestiona?",
+              "La obra expone cómo la apariencia de respetabilidad encubre el abuso."
+            ],
+            [
+              "Universal",
+              "¿Qué dilema humano trasciende siglos y fronteras?",
+              "El drama plantea el choque permanente entre justicia moral y obediencia."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Mitos, leyendas, folclor y textos sagrados",
+      "subtituloIndice": "Tradición mítica",
+      "textoVoz": "Mitos, leyendas, folclor y textos sagrados. Tradición mítica.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Mitos, leyendas, folclor y textos sagrados"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Muchos relatos modernos reciclan arquetipos antiguos para amplificar su significado. Cuando un texto alude a un mito o a una leyenda, transfiere al relato actual toda la carga simbólica de esa historia original."
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Fuentes tradicionales frecuentes en literatura"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Tradición",
+            "Rasgo distintivo",
+            "Ejemplo de alusión literaria"
+          ],
+          "filas": [
+            [
+              "Mito",
+              "Relato sagrado sobre orígenes, dioses o héroes fundacionales.",
+              "Llamar 'laberinto' a una ciudad opresiva evoca a Teseo y el Minotauro."
+            ],
+            [
+              "Leyenda",
+              "Historia arraigada en un lugar o comunidad con elementos sobrenaturales.",
+              "Retomar la figura del Caleuche o La Llorona para hablar de culpa o desaparición."
+            ],
+            [
+              "Cuento folclórico",
+              "Relato oral popular con pruebas, objetos mágicos y enseñanza moral.",
+              "Reescribir la estructura de los tres desafíos en una historia urbana."
+            ],
+            [
+              "Texto sagrado",
+              "Escrituras fundacionales (Biblia, Popol Vuh, etc.) con arquetipos éticos.",
+              "Aludir al diluvio, a Caín y Abel o al paraíso perdido para marcar una ruptura."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Época de producción versus época de ambientación",
+      "subtituloIndice": "Contexto y visión de mundo",
+      "textoVoz": "Época de producción versus época de ambientación. Contexto y visión de mundo.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Época de producción versus época de ambientación"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Al situar una obra en la historia conviene distinguir dos planos temporales que a veces coinciden y a veces se separan: el contexto de producción (cuándo y dónde vivió el autor) y el contexto de ambientación (en qué siglo o lugar transcurre la ficción)."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 1 · Dos planos del contexto histórico",
+            "pie": "Una novela escrita en el siglo XXI puede ambientarse en el siglo XIX para cuestionar problemas actuales desde la distancia.",
+            "nodos": [
+              {
+                "titulo": "Contexto de producción",
+                "detalle": "Condiciones políticas, artísticas e ideológicas que rodearon al autor al escribir la obra."
+              },
+              {
+                "titulo": "Contexto de ambientación",
+                "detalle": "Época, costumbres, tecnología y conflictos propios del mundo representado en la ficción."
+              },
+              {
+                "titulo": "Visión de mundo",
+                "detalle": "Conjunto de creencias sobre la vida, la muerte, la justicia y la sociedad que atraviesa la obra."
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Regla de oro de la evidencia",
+          "parrafos": [
+            "Nunca afirmes algo sobre el contexto sin mostrar en qué parte del texto aparece. Conecta cada idea histórica con una escena, diálogo o símbolo concreto."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Construcción de un párrafo interpretativo sólido",
+      "subtituloIndice": "Modelamiento",
+      "textoVoz": "Construcción de un párrafo interpretativo sólido. Modelamiento.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Construcción de un párrafo interpretativo sólido"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Hipótesis + cita + contexto",
+          "enunciado": "Interpreta un cuento donde un obrero ferroviario construye en secreto un pequeño jardín junto a los rieles oxidados.",
+          "pasos": [
+            "Hipótesis de sentido (perspectiva social): El cuento plantea que la belleza cotidiana funciona como forma de resistencia frente a la deshumanización laboral.",
+            "Evidencia textual: Cuando el protagonista afirma que 'cada brote verde desmiente el hollín del turno nocturno', el jardín opera como símbolo de dignidad.",
+            "Conexión contextual: Refleja las duras jornadas de la industrialización temprana y dialoga con el tópico del locus amoenus trasladado a un entorno hostil."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Alusión mítica",
+          "enunciado": "En una novela juvenil, una joven científica crea un algoritmo que termina vigilando y aislando a su propia creadora.",
+          "pasos": [
+            "Alusión tradicional: Actualiza el mito de Prometeo y la tradición de Frankenstein sobre los límites éticos del conocimiento sin responsabilidad.",
+            "Crítica sustentada: El texto advierte que la innovación técnica sin control comunitario puede volverse una prisión."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Fórmula de una crítica literaria coherente",
+      "subtituloIndice": "Síntesis visual",
+      "textoVoz": "Fórmula de una crítica literaria coherente. Síntesis visual.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Fórmula de una crítica literaria coherente"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 2 · Cuatro pilares de la interpretación literaria",
+            "pie": "Si falta alguno de estos eslabones, el comentario queda incompleto o sin respaldo.",
+            "pasos": [
+              {
+                "etiqueta": "1. Hipótesis",
+                "expresion": "Tesis de sentido",
+                "detalle": "Enuncia con claridad qué propone la obra sobre un tema humano o social."
+              },
+              {
+                "etiqueta": "2. Evidencia",
+                "expresion": "Cita o ejemplo",
+                "detalle": "Cita un fragmento exacto o describe una escena verificable del texto."
+              },
+              {
+                "etiqueta": "3. Profundización",
+                "expresion": "Mito / Contexto",
+                "detalle": "Vincula el pasaje con símbolos tradicionales y visión de mundo."
+              },
+              {
+                "etiqueta": "4. Cierre crítico",
+                "expresion": "Valoración",
+                "detalle": "Evalúa por qué esa mirada sigue interpelando al lector actual."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Por qué fracasan algunas interpretaciones",
+      "subtituloIndice": "Errores frecuentes",
+      "textoVoz": "Por qué fracasan algunas interpretaciones. Errores frecuentes.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Por qué fracasan algunas interpretaciones"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Fallos comunes y soluciones"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Error",
+            "Ejemplo defectuoso",
+            "Cómo mejorarlo"
+          ],
+          "filas": [
+            [
+              "Confundir gusto con interpretación",
+              "'El cuento es bueno porque es entretenido.'",
+              "Formular una afirmación sobre el sentido: 'El cuento cuestiona la obediencia ciega...'"
+            ],
+            [
+              "Sobreinterpretar sin pruebas",
+              "Inventar un simbolismo que nada en el texto sugiere.",
+              "Anclar cada inferencia en palabras, gestos o repeticiones del texto."
+            ],
+            [
+              "Citar sin explicar",
+              "Pegar una frase entre comillas y pasar al tema siguiente.",
+              "Comentar inmediatamente qué demuestra esa cita respecto de tu hipótesis."
+            ],
+            [
+              "Anacronismo acrítico",
+              "Asumir que los personajes medievales pensaban como ciudadanos actuales.",
+              "Reconocer la visión de mundo original antes de contrastarla con el presente."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Ejercicios de interpretación literaria",
+      "subtituloIndice": "Práctica",
+      "textoVoz": "Ejercicios de interpretación literaria. Práctica.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejercicios de interpretación literaria"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Aplica lo aprendido"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Clasifica cuál de estas dos frases es una hipótesis de interpretación y cuál es un resumen: A) 'El protagonista abandona el pueblo para buscar trabajo en el puerto'. B) 'El viaje del protagonista simboliza la pérdida de identidad comunitaria frente a la modernización'.",
+            "Si un poema moderno describe a un navegante que se tapa los oídos ante los anuncios luminosos de la ciudad, ¿a qué episodio mítico alude y qué sentido adquiere?",
+            "Explica la diferencia entre contexto de producción y contexto de ambientación con un ejemplo breve.",
+            "Formula una hipótesis de interpretación (en dos líneas) para un cuento donde un relojero destruye todos los relojes de una fábrica para que los vecinos vuelvan a conversar.",
+            "¿Por qué una cita textual debe ir siempre acompañada de un comentario explicativo?"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Comprueba tus respuestas",
+      "subtituloIndice": "Solucionario y cierre",
+      "textoVoz": "Comprueba tus respuestas. Solucionario y cierre.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Comprueba tus respuestas"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Pauta de verificación"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "A es un resumen de la acción; B es una hipótesis de interpretación porque propone un sentido simbólico y social del viaje.",
+            "Alude a Odiseo (Ulises) y el canto de las sirenas en la Odisea; sugiere que la publicidad moderna funciona como una tentación seductora que desvía al sujeto de su propio rumbo.",
+            "El contexto de producción es la época en que vive el autor al escribir; el de ambientación es la época en que transcurre la ficción (por ejemplo, una novela escrita en 2024 pero ambientada en la Guerra del Pacífico).",
+            "Respuesta modelo: El cuento critica la subordinación de la vida cotidiana a la productividad industrial y propone que recuperar el tiempo propio permite reconstruir los vínculos comunitarios.",
+            "Porque la cita por sí sola no demuestra nada: el lector necesita ver cómo ese fragmento específico respalda y conecta con la hipótesis defendida."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Cierre del OA 8",
+          "parrafos": [
+            "Una interpretación valiosa combina libertad creativa con rigor: te permite aportar tu mirada siempre que dialogue honestamente con la letra del texto."
+          ]
+        }
+      ]
+    }
+  ]
+}
