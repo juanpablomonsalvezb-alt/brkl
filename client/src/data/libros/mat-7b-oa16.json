@@ -1,0 +1,537 @@
+{
+  "id": "mat-7b-oa16",
+  "oaId": "mat-7b-oa16",
+  "curso": "7.º Básico",
+  "asignatura": "Matemática",
+  "capituloEtiqueta": "Capítulo 8 · Estadística",
+  "fuenteMineduc": "Currículum Mineduc, Matemática 7.º Básico, OA 16. Referencia: Mineduc, libro escolar del nivel.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Punto de partida",
+      "subtituloIndice": "De qué trata y qué necesitas",
+      "textoVoz": "Aprenderás a organizar datos de una muestra.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "8",
+          "etiquetaUnidad": "Estadística · OA 16",
+          "titulo": "Muestras, tablas de frecuencia y gráficos"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "No siempre se puede preguntar a todos. Con una buena muestra y una tabla ordenada se aprende del conjunto."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Leer tablas simples.",
+            "Calcular porcentajes."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Distinguir población y muestra.",
+            "Construir tablas de frecuencias.",
+            "Representar y leer gráficos."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La **población** es el conjunto completo que interesa; la **muestra** es la parte que se observa."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 8.1 · Del todo a la parte",
+            "pie": "La muestra debe parecerse a la población.",
+            "nodos": [
+              {
+                "titulo": "Población",
+                "detalle": "todo el colegio"
+              },
+              {
+                "titulo": "Muestra",
+                "detalle": "30 estudiantes"
+              },
+              {
+                "titulo": "Variable",
+                "detalle": "medio de transporte"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "Una muestra sirve si es **representativa** y elegida sin favoritismos."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Población y muestra",
+      "subtituloIndice": "Elegir bien",
+      "textoVoz": "Una muestra sesgada lleva a conclusiones falsas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Representatividad"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Para saber el deporte preferido de un colegio no basta preguntar en la cancha de fútbol: ese grupo no refleja al resto. Elegir **al azar** entre todos los cursos reduce el sesgo."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Identificar",
+          "enunciado": "Se encuesta a 50 de los 900 socios de una biblioteca.",
+          "pasos": [
+            "Población: los 900 socios.",
+            "Muestra: los **50** encuestados."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Variable",
+            "Tipo",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              "Color preferido",
+              "Cualitativa",
+              "azul"
+            ],
+            [
+              "Talla de ropa",
+              "Cualitativa ordinal",
+              "S, M, L"
+            ],
+            [
+              "Número de hermanos",
+              "Cuantitativa discreta",
+              "2"
+            ],
+            [
+              "Estatura",
+              "Cuantitativa continua",
+              "1,52 m"
+            ]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Generalizar desde muy pocas personas o desde un grupo especial."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Frecuencia absoluta",
+      "subtituloIndice": "Contar repeticiones",
+      "textoVoz": "Es la cantidad de veces que aparece cada dato.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Primera columna"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Se preguntó a 30 estudiantes cómo llegan al colegio. La **frecuencia absoluta** (f) cuenta cuántos eligieron cada opción."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Transporte",
+            "f"
+          ],
+          "filas": [
+            [
+              "Caminando",
+              "6"
+            ],
+            [
+              "Bus",
+              "10"
+            ],
+            [
+              "Auto",
+              "8"
+            ],
+            [
+              "Bicicleta",
+              "4"
+            ],
+            [
+              "Otro",
+              "2"
+            ],
+            [
+              "Total",
+              "30"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Control",
+          "enunciado": "Sumar todas las frecuencias.",
+          "pasos": [
+            "6 + 10 + 8 + 4 + 2.",
+            "Da **30**, igual al tamaño de la muestra."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Moda",
+          "parrafos": [
+            "El dato con mayor frecuencia es la moda: aquí, el bus."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Frecuencia relativa",
+      "subtituloIndice": "Parte del total",
+      "textoVoz": "Es la frecuencia absoluta dividida por el total.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Fracción, decimal o porcentaje"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La **frecuencia relativa** (fr) = f : n, donde n es el tamaño de la muestra. Permite comparar grupos de distinto tamaño."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Transporte",
+            "f",
+            "fr",
+            "Porcentaje"
+          ],
+          "filas": [
+            [
+              "Caminando",
+              "6",
+              "0,200",
+              "20 %"
+            ],
+            [
+              "Bus",
+              "10",
+              "0,333",
+              "33,3 %"
+            ],
+            [
+              "Auto",
+              "8",
+              "0,267",
+              "26,7 %"
+            ],
+            [
+              "Bicicleta",
+              "4",
+              "0,133",
+              "13,3 %"
+            ],
+            [
+              "Otro",
+              "2",
+              "0,067",
+              "6,7 %"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Bus",
+          "enunciado": "10 de 30.",
+          "pasos": [
+            "10 : 30 = 0,333.",
+            "Es aproximadamente **33,3 %**."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Control",
+          "parrafos": [
+            "Las frecuencias relativas suman 1 y los porcentajes 100 %, salvo redondeos."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Frecuencias acumuladas",
+      "subtituloIndice": "Hasta cierto valor",
+      "textoVoz": "Se van sumando las frecuencias en orden.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Datos con orden"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La frecuencia **acumulada** tiene sentido cuando los datos se pueden ordenar. Ejemplo: libros leídos en el mes por 20 personas."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Libros",
+            "f",
+            "F acumulada"
+          ],
+          "filas": [
+            [
+              "0",
+              "3",
+              "3"
+            ],
+            [
+              "1",
+              "8",
+              "11"
+            ],
+            [
+              "2",
+              "6",
+              "17"
+            ],
+            [
+              "3",
+              "3",
+              "20"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Leer",
+          "enunciado": "¿Cuántas personas leyeron a lo más 1 libro?",
+          "pasos": [
+            "Mirar F en la fila del 1.",
+            "Son **11 personas**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Al menos 2",
+          "enunciado": "Al total se le quitan quienes leyeron 0 o 1.",
+          "pasos": [
+            "20 - 11.",
+            "Son **9 personas**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Gráficos",
+      "subtituloIndice": "Elegir la representación",
+      "textoVoz": "Cada gráfico destaca algo distinto.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Barras y circular"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Gráfico",
+            "Sirve para"
+          ],
+          "filas": [
+            [
+              "Barras",
+              "Comparar categorías"
+            ],
+            [
+              "Circular",
+              "Mostrar partes del total"
+            ],
+            [
+              "Líneas",
+              "Ver cambios en el tiempo"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En un gráfico **circular**, el ángulo de cada sector es fr · 360°."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Sector",
+          "enunciado": "Caminando tiene fr = 0,2.",
+          "pasos": [
+            "0,2 · 360.",
+            "El sector mide **72°**."
+          ]
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Pon un título que diga qué se midió.",
+            "Rotula los ejes o agrega leyenda.",
+            "Usa escalas parejas que partan en cero en las barras."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Cortar el eje vertical y exagerar diferencias pequeñas."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Interpretar",
+      "subtituloIndice": "Concluir con prudencia",
+      "textoVoz": "Las conclusiones hablan de la muestra y estiman la población.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Del dato a la conclusión"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 7 · Estimar",
+          "enunciado": "En la muestra 20 % camina y el colegio tiene 600 estudiantes.",
+          "pasos": [
+            "0,2 · 600.",
+            "Se estima que cerca de **120** caminan."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 8 · Comparar",
+          "enunciado": "En un curso caminan 8 de 40 y en otro 6 de 20.",
+          "pasos": [
+            "8 : 40 = 20 % y 6 : 20 = 30 %.",
+            "El segundo tiene **mayor proporción** aunque sean menos."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Lenguaje",
+          "parrafos": [
+            "Usa «aproximadamente» o «se estima»: una muestra no entrega certeza."
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 8.2 · Estudio estadístico",
+            "pie": "El orden evita errores.",
+            "pasos": [
+              {
+                "etiqueta": "Preguntar",
+                "expresion": "variable",
+                "detalle": "definir"
+              },
+              {
+                "etiqueta": "Recoger",
+                "expresion": "muestra",
+                "detalle": "al azar"
+              },
+              {
+                "etiqueta": "Organizar",
+                "expresion": "tabla",
+                "detalle": "frecuencias"
+              },
+              {
+                "etiqueta": "Concluir",
+                "expresion": "gráfico",
+                "detalle": "con cautela"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Síntesis",
+      "subtituloIndice": "Lo esencial del capítulo",
+      "textoVoz": "Repasa frecuencias y gráficos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Para recordar"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Concepto",
+            "Clave"
+          ],
+          "filas": [
+            [
+              "Muestra",
+              "Parte representativa"
+            ],
+            [
+              "f",
+              "Conteo"
+            ],
+            [
+              "fr",
+              "f dividido por n"
+            ],
+            [
+              "F",
+              "Suma progresiva"
+            ]
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 8.3 · Controles",
+            "pie": "Revisa antes de concluir.",
+            "nodos": [
+              {
+                "titulo": "Suma f",
+                "detalle": "igual a n"
+              },
+              {
+                "titulo": "Suma fr",
+                "detalle": "igual a 1"
+              },
+              {
+                "titulo": "Gráfico",
+                "detalle": "título y escala"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Meta",
+          "parrafos": [
+            "Ante un gráfico pregunta siempre: ¿a quiénes se midió?"
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia para el OA 16. Alcance contrastado con el material Mineduc del nivel."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,358 @@
+{
+  "id": "his-7b-oa12",
+  "oaId": "his-7b-oa12",
+  "curso": "7.º Básico",
+  "asignatura": "Historia, Geografía y Ciencias Sociales",
+  "capituloEtiqueta": "Capítulo 6 · Europa desde el siglo XII",
+  "fuenteMineduc": "Currículum Mineduc, Historia, Geografía y Ciencias Sociales 7.º Básico, OA 12. Referencia: texto del estudiante SM.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Para comenzar",
+      "subtituloIndice": "De qué trata y qué vas a lograr",
+      "textoVoz": "Mejores cosechas, ciudades que despiertan y comerciantes activos transformaron el mundo feudal.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "6",
+          "etiquetaUnidad": "Historia · OA 12",
+          "titulo": "Europa desde el siglo XII"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Mejores cosechas, ciudades que despiertan y comerciantes activos transformaron el mundo feudal."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Qué era el feudalismo.",
+            "El papel de la Iglesia medieval."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Explicar el renacimiento urbano y comercial.",
+            "Relacionar burguesía, gremios y universidades con los cambios.",
+            "Analizar la crisis del siglo XIV."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Desde el siglo XI y con fuerza en el XII, Europa vivió un tiempo de crecimiento. Hubo más alimento, más población y más intercambios, y las ciudades recuperaron protagonismo."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 6.1 · Mapa del capítulo",
+            "pie": "Ideas que se conectan.",
+            "nodos": [
+              {
+                "titulo": "Campo",
+                "detalle": "Más producción"
+              },
+              {
+                "titulo": "Ciudad",
+                "detalle": "Comercio y oficios"
+              },
+              {
+                "titulo": "Saber",
+                "detalle": "Universidades"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "Los cambios agrícolas impulsaron el **comercio y las ciudades**, donde surgió la **burguesía**, un grupo que no encajaba en el esquema feudal."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "El campo",
+      "subtituloIndice": "Innovaciones agrícolas",
+      "textoVoz": "Las mejoras del campo permitieron alimentar a más gente.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Producir más"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Se difundieron el **arado pesado** con ruedas, la collera que permitió usar mejor el caballo, los molinos de agua y de viento y la **rotación trienal**: la tierra se divide en tres partes y cada año una descansa, en vez de la mitad."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 6.2 · Efecto en cadena",
+            "pie": "Del campo a la ciudad.",
+            "pasos": [
+              {
+                "etiqueta": "Técnica",
+                "expresion": "mejoras",
+                "detalle": "agrícolas"
+              },
+              {
+                "etiqueta": "Efecto",
+                "expresion": "excedente",
+                "detalle": "más población"
+              },
+              {
+                "etiqueta": "Resultado",
+                "expresion": "mercados",
+                "detalle": "y ciudades"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Calcular el cambio",
+          "enunciado": "Un señorío tiene 90 hectáreas. ¿Cuánto se cultiva con rotación de dos y de tres partes?",
+          "pasos": [
+            "Con dos partes se cultiva la mitad: 45 hectáreas.",
+            "Con tres se cultivan dos tercios: 60 hectáreas.",
+            "Son 15 hectáreas más cada año."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Ciudades",
+      "subtituloIndice": "Comercio y burguesía",
+      "textoVoz": "Resurgieron mercados, ferias y rutas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "El aire de la ciudad"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los excedentes se vendían en mercados y grandes **ferias**, como las de Champaña. Italia comerciaba con Oriente desde puertos como Venecia y Génova; en el norte, la **Liga Hanseática** agrupó ciudades mercantiles. Volvió a circular la moneda y aparecieron letras de cambio y bancos."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los habitantes de los **burgos** o ciudades se llamaron **burgueses**: mercaderes, artesanos y banqueros. Muchas ciudades obtuvieron **cartas** que les daban derecho a gobernarse con autoridades propias, y un siervo que permanecía en ellas un tiempo podía quedar libre."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué la burguesía no encajaba en el orden feudal?",
+          "respuesta": "Porque su riqueza venía del comercio y los oficios, no de la tierra ni de la guerra, y buscaba libertades para sus negocios."
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Gremios",
+      "subtituloIndice": "Organizar el trabajo",
+      "textoVoz": "Los gremios regulaban cada oficio.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Maestros, oficiales y aprendices"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un **gremio** reunía a quienes ejercían un mismo oficio en una ciudad. Fijaba calidad, precios, horarios y quién podía abrir taller, y ayudaba a sus miembros en la enfermedad o la vejez."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 6.3 · Escala del taller",
+            "pie": "Se avanzaba con años de práctica.",
+            "nodos": [
+              {
+                "titulo": "Aprendiz",
+                "detalle": "aprende el oficio"
+              },
+              {
+                "titulo": "Oficial",
+                "detalle": "trabaja por salario"
+              },
+              {
+                "titulo": "Maestro",
+                "detalle": "dueño del taller"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Evaluar una norma",
+          "enunciado": "Un gremio prohíbe vender pan bajo el peso acordado. ¿A quién protege?",
+          "pasos": [
+            "Al comprador, que recibe lo que paga.",
+            "A los panaderos, que evitan competencia desleal.",
+            "La norma también **limitaba** la libertad de cada productor."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Cultura",
+      "subtituloIndice": "Universidades y arte",
+      "textoVoz": "El saber se institucionalizó en las ciudades.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Universidades"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Maestros y estudiantes se organizaron en **universidades**, como Bolonia, París, Oxford o Salamanca. Enseñaban en latín artes liberales, teología, derecho y medicina. La **escolástica**, con Tomás de Aquino como figura destacada, buscó armonizar fe y razón."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En arquitectura, el **gótico** levantó catedrales altas y luminosas, con arcos apuntados, arbotantes y vitrales. También se fortalecieron las lenguas habladas por el pueblo en la literatura."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los reyes se apoyaron en la burguesía y en juristas formados en universidades para recuperar poder frente a los nobles. Aparecieron asambleas como el Parlamento inglés; la **Carta Magna** de 1215 había puesto límites al rey."
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Crisis del XIV",
+      "subtituloIndice": "Hambre, peste y guerra",
+      "textoVoz": "El siglo XIV frenó el crecimiento.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Años difíciles"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Las malas cosechas provocaron hambrunas. Desde 1347 la **peste negra** mató quizá a un tercio de la población europea. La **guerra de los Cien Años** entre Francia e Inglaterra (1337 a 1453) agravó la situación, y hubo rebeliones de campesinos y trabajadores urbanos."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Problema",
+            "Consecuencia"
+          ],
+          "filas": [
+            [
+              "Peste",
+              "Falta de mano de obra"
+            ],
+            [
+              "Guerra",
+              "Impuestos y destrucción"
+            ],
+            [
+              "Hambre",
+              "Debilidad y migraciones"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Consecuencia social",
+          "enunciado": "¿Por qué algunos campesinos pudieron exigir mejores condiciones tras la peste?",
+          "pasos": [
+            "Quedaron menos trabajadores.",
+            "Los señores los necesitaban más.",
+            "La escasez les dio **poder de negociación**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Practica",
+      "subtituloIndice": "Ejercicios para aplicar",
+      "textoVoz": "Responde en tu cuaderno antes de mirar las respuestas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejercicios"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Responde con oraciones completas y apoya cada afirmación con un dato del capítulo."
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Explica la rotación trienal.",
+            "¿Quiénes eran los burgueses y de qué vivían?",
+            "¿Qué funciones cumplía un gremio?",
+            "¿Qué se enseñaba en las universidades medievales?",
+            "Señala dos factores de la crisis del siglo XIV y una consecuencia."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Antes de revisar",
+          "parrafos": [
+            "Escribe primero tu respuesta completa. Luego compárala y corrige con otro color."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Respuestas",
+      "subtituloIndice": "Revisión y síntesis",
+      "textoVoz": "Compara tus respuestas y repasa la síntesis.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Dividir la tierra en tres y dejar descansar una parte cada año.",
+            "Habitantes de las ciudades que vivían del comercio, la artesanía y la banca.",
+            "Regular calidad, precios y acceso al oficio, y apoyar a sus miembros.",
+            "Artes liberales, teología, derecho y medicina.",
+            "Peste y guerra; por ejemplo, escasez de mano de obra."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Síntesis"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Concepto",
+            "Para recordar"
+          ],
+          "filas": [
+            [
+              "Burguesía",
+              "Grupo urbano de comercio y oficios"
+            ],
+            [
+              "Gremio",
+              "Asociación de un oficio"
+            ],
+            [
+              "Universidad",
+              "Comunidad de maestros y estudiantes"
+            ],
+            [
+              "Peste negra",
+              "Epidemia desde 1347"
+            ]
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia. Referencias de alcance: Currículum Mineduc de Historia, Geografía y Ciencias Sociales 7.º básico, OA 12, y texto del estudiante SM."
+        }
+      ]
+    }
+  ]
+}

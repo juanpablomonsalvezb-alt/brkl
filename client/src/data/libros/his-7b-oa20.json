@@ -1,0 +1,378 @@
+{
+  "id": "his-7b-oa20",
+  "oaId": "his-7b-oa20",
+  "curso": "7.º Básico",
+  "asignatura": "Historia, Geografía y Ciencias Sociales",
+  "capituloEtiqueta": "Capítulo 11 · Convivencia y conflicto entre culturas",
+  "fuenteMineduc": "Currículum Mineduc, Historia, Geografía y Ciencias Sociales 7.º Básico, OA 20. Referencia: texto del estudiante SM.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Para comenzar",
+      "subtituloIndice": "De qué trata y qué vas a lograr",
+      "textoVoz": "Las civilizaciones se relacionaron con comercio, alianzas, guerras y mezclas.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "11",
+          "etiquetaUnidad": "Historia · OA 20",
+          "titulo": "Convivencia y conflicto entre culturas"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Las civilizaciones se relacionaron con comercio, alianzas, guerras y mezclas."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Roma, Edad Media, mayas y aztecas.",
+            "Qué es la diversidad cultural."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Reconocer formas de convivencia y de conflicto.",
+            "Analizar causas y consecuencias.",
+            "Relacionarlas con situaciones actuales."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Cuando dos sociedades entran en contacto pueden comerciar, aprender, aliarse, imponerse o combatir. Con frecuencia ocurren varias cosas a la vez."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 11.1 · Mapa del capítulo",
+            "pie": "Ideas que se conectan.",
+            "nodos": [
+              {
+                "titulo": "Convivencia",
+                "detalle": "Comercio, tolerancia, alianzas"
+              },
+              {
+                "titulo": "Conflicto",
+                "detalle": "Guerra, sometimiento, persecución"
+              },
+              {
+                "titulo": "Mezcla",
+                "detalle": "Nuevas expresiones"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "El **conflicto** surge de intereses o valores opuestos; no siempre es violento y puede resolverse con **acuerdos**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Grecia y Roma",
+      "subtituloIndice": "Vecinos y rivales",
+      "textoVoz": "El mundo clásico muestra ambas caras.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Guerras e intercambio"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Las **guerras médicas** (siglo V a. C.) enfrentaron a polis griegas con Persia. Más tarde Alejandro Magno extendió la cultura griega hasta Asia, en un proceso de mezcla llamado **helenismo**."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Roma conquistó por las armas, pero también integró: respetó muchos cultos locales y entregó ciudadanía. Cuando consideraba amenazada su autoridad, reprimía con dureza, como ocurrió en Judea en el año 70."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Situación",
+            "Forma"
+          ],
+          "filas": [
+            [
+              "Culto local permitido",
+              "Convivencia"
+            ],
+            [
+              "Destrucción de Cartago",
+              "Conflicto"
+            ],
+            [
+              "Romanos adoptan arte griego",
+              "Mezcla"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Distinguir",
+          "enunciado": "Roma otorga ciudadanía a aliados.",
+          "pasos": [
+            "Hay incorporación pacífica a derechos.",
+            "Pero ocurre en un marco de dominio.",
+            "Es **integración** con relación desigual."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Edad Media",
+      "subtituloIndice": "Religiones en contacto",
+      "textoVoz": "Cristianos, musulmanes y judíos se relacionaron de muchas formas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cruzadas y fronteras"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Las **cruzadas**, desde 1096, fueron expediciones impulsadas por la Iglesia para controlar Tierra Santa. Causaron violencia contra musulmanes, judíos y también cristianos orientales, pero además intensificaron contactos comerciales."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En la península ibérica hubo periodos de coexistencia y otros de persecución. En 1492 los Reyes Católicos expulsaron a los judíos que no se convirtieran."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Puede un mismo periodo tener convivencia y conflicto?",
+          "respuesta": "Sí. Mientras ejércitos combatían en un lugar, comerciantes y sabios colaboraban en otro."
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Mesoamérica",
+      "subtituloIndice": "Alianzas y tributo",
+      "textoVoz": "Los pueblos americanos también tuvieron relaciones complejas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Dominio y comercio"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los mexicas sometieron a pueblos que debían pagar tributo, lo que generó resentimiento en varios de ellos. Tlaxcala, en cambio, no estaba sometida: era un señorío independiente, enemigo de los mexicas, y se alió con los españoles. Entre ciudades mayas hubo guerras, matrimonios de gobernantes y rutas comerciales."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 11.2 · Cómo un conflicto abre otro",
+            "pie": "Las relaciones previas importan.",
+            "pasos": [
+              {
+                "etiqueta": "Dominio",
+                "expresion": "tributo",
+                "detalle": "descontento"
+              },
+              {
+                "etiqueta": "Contacto",
+                "expresion": "españoles",
+                "detalle": "llegan"
+              },
+              {
+                "etiqueta": "Alianza",
+                "expresion": "caída",
+                "detalle": "de Tenochtitlan"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Explicar con varias causas",
+          "enunciado": "¿Por qué cayó Tenochtitlan?",
+          "pasos": [
+            "Armas y caballos españoles.",
+            "Epidemia de viruela.",
+            "Alianzas con pueblos sometidos o enemigos. Ninguna causa basta sola."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Analizar",
+      "subtituloIndice": "Un esquema para cualquier conflicto",
+      "textoVoz": "Preguntar ordena el análisis.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cuatro preguntas"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "¿Quiénes participan?",
+            "¿Qué intereses o creencias están en juego?",
+            "¿Qué formas toma la relación?",
+            "¿Qué consecuencias deja y para quién?"
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 11.3 · Respuestas posibles",
+            "pie": "De la violencia al acuerdo.",
+            "nodos": [
+              {
+                "titulo": "Imposición",
+                "detalle": "gana la fuerza"
+              },
+              {
+                "titulo": "Negociación",
+                "detalle": "se acuerda"
+              },
+              {
+                "titulo": "Mediación",
+                "detalle": "ayuda un tercero"
+              },
+              {
+                "titulo": "Tolerancia",
+                "detalle": "se acepta la diferencia"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Las fuentes suelen venir de un solo bando, muchas veces el vencedor. Comparar versiones evita repetir su punto de vista sin examinarlo."
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Explicar un conflicto diciendo que un pueblo era malo por naturaleza. Los historiadores buscan causas y contextos."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Hoy",
+      "subtituloIndice": "Aprender del pasado",
+      "textoVoz": "El diálogo y los derechos orientan los conflictos actuales.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Herramientas"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Después de la Segunda Guerra Mundial se creó la **ONU** (1945) y se proclamó la Declaración Universal de Derechos Humanos (1948). Hay tribunales internacionales, tratados y mediaciones."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En 1984 Chile y Argentina firmaron un **Tratado de Paz y Amistad** con la mediación del Vaticano, que evitó una guerra por la zona del canal Beagle."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Aplicar",
+          "enunciado": "Analiza el caso del Beagle.",
+          "pasos": [
+            "Participan dos Estados con intereses territoriales.",
+            "Hubo riesgo de guerra.",
+            "La mediación permitió un **acuerdo** pacífico."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Practica",
+      "subtituloIndice": "Ejercicios para aplicar",
+      "textoVoz": "Responde en tu cuaderno antes de mirar las respuestas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejercicios"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Responde con oraciones completas y apoya cada afirmación con un dato del capítulo."
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Da un ejemplo de convivencia y uno de conflicto en la Antigüedad.",
+            "¿Qué efectos tuvieron las cruzadas?",
+            "Explica la caída de Tenochtitlan con dos causas.",
+            "¿Por qué comparar fuentes de distintos bandos?",
+            "Propón cómo resolver un conflicto en tu curso."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Antes de revisar",
+          "parrafos": [
+            "Escribe primero tu respuesta completa. Luego compárala y corrige con otro color."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Respuestas",
+      "subtituloIndice": "Revisión y síntesis",
+      "textoVoz": "Compara tus respuestas y repasa la síntesis.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Por ejemplo, tolerancia de cultos en Roma y la destrucción de Cartago.",
+            "Violencia y también más contactos comerciales.",
+            "Alianzas indígenas y epidemias, entre otras.",
+            "Porque cada fuente tiene un punto de vista.",
+            "Respuesta abierta: escuchar, negociar y acordar con respeto."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Síntesis"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Concepto",
+            "Para recordar"
+          ],
+          "filas": [
+            [
+              "Convivencia",
+              "Relación con acuerdos y respeto"
+            ],
+            [
+              "Conflicto",
+              "Choque de intereses o valores"
+            ],
+            [
+              "Mediación",
+              "Ayuda de un tercero"
+            ],
+            [
+              "Fuente",
+              "Evidencia que tiene punto de vista"
+            ]
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia. Referencias de alcance: Currículum Mineduc de Historia, Geografía y Ciencias Sociales 7.º básico, OA 20, y texto del estudiante SM."
+        }
+      ]
+    }
+  ]
+}

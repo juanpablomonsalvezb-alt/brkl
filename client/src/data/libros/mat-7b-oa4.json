@@ -1,0 +1,518 @@
+{
+  "id": "mat-7b-oa4",
+  "oaId": "mat-7b-oa4",
+  "curso": "7.º Básico",
+  "asignatura": "Matemática",
+  "capituloEtiqueta": "Capítulo 3 · Porcentajes",
+  "fuenteMineduc": "Currículum Mineduc, Matemática 7.º Básico, OA 4. Referencia: Mineduc, libro escolar del nivel.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Punto de partida",
+      "subtituloIndice": "De qué trata y qué necesitas",
+      "textoVoz": "Aprenderás a leer y calcular porcentajes.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "3",
+          "etiquetaUnidad": "Números · OA 4",
+          "titulo": "Comprender y calcular porcentajes"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Descuentos, impuestos, baterías y encuestas hablan en porcentajes: partes de cada cien."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Operar con fracciones y decimales.",
+            "Resolver divisiones."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Representar porcentajes de varias formas.",
+            "Hallar parte, total o porcentaje.",
+            "Calcular aumentos y descuentos."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El símbolo **%** significa centésimas: 35 % es 35 de cada 100, es decir 35/100 = 0,35."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 3.1 · Tres rostros",
+            "pie": "Un mismo valor.",
+            "nodos": [
+              {
+                "titulo": "25 %",
+                "detalle": "porcentaje"
+              },
+              {
+                "titulo": "1/4",
+                "detalle": "fracción"
+              },
+              {
+                "titulo": "0,25",
+                "detalle": "decimal"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "Un porcentaje siempre es una parte **de algo**: sin el total no tiene valor concreto."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Representar",
+      "subtituloIndice": "Cambiar de forma",
+      "textoVoz": "Pasar de porcentaje a fracción o decimal facilita el cálculo.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Equivalencias útiles"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Porcentaje",
+            "Fracción",
+            "Decimal"
+          ],
+          "filas": [
+            [
+              "50 %",
+              "1/2",
+              "0,5"
+            ],
+            [
+              "25 %",
+              "1/4",
+              "0,25"
+            ],
+            [
+              "20 %",
+              "1/5",
+              "0,2"
+            ],
+            [
+              "10 %",
+              "1/10",
+              "0,1"
+            ],
+            [
+              "1 %",
+              "1/100",
+              "0,01"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Fracción a porcentaje",
+          "enunciado": "6 de 8 estudiantes llegan a pie.",
+          "pasos": [
+            "6 : 8 = 0,75.",
+            "0,75 · 100 = **75 %**."
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "barras_comparacion",
+            "rotulo": "Figura 3.2 · Cuartos",
+            "pie": "Tres cuartos equivalen al 75 por ciento.",
+            "totalPartes": 4,
+            "barras": [
+              {
+                "etiqueta": "75 %",
+                "pintadas": 3,
+                "color": "primario"
+              },
+              {
+                "etiqueta": "25 %",
+                "pintadas": 1,
+                "color": "naranja"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Escribir 5 % como 0,5. El 5 % es 0,05."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Hallar la parte",
+      "subtituloIndice": "Porcentaje de una cantidad",
+      "textoVoz": "Se multiplica el total por el porcentaje en decimal.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Parte = porcentaje por total"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · 35 % de 240",
+          "enunciado": "Un curso de talleres reúne 240 inscritos y 35 % elige música.",
+          "pasos": [
+            "35 % = 0,35.",
+            "0,35 · 240 = **84 personas**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · 12 % de 450",
+          "enunciado": "Calcular con piezas simples.",
+          "pasos": [
+            "10 % es 45 y 1 % es 4,5.",
+            "45 + 4,5 + 4,5 = **54**."
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 3.3 · Cálculo mental",
+            "pie": "Construye porcentajes sumando piezas.",
+            "pasos": [
+              {
+                "etiqueta": "10 %",
+                "expresion": "dividir por 10",
+                "detalle": "base"
+              },
+              {
+                "etiqueta": "5 %",
+                "expresion": "mitad del 10 %",
+                "detalle": "pieza"
+              },
+              {
+                "etiqueta": "15 %",
+                "expresion": "10 % + 5 %",
+                "detalle": "suma"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Truco",
+          "parrafos": [
+            "El a % de b vale lo mismo que el b % de a: el 4 % de 50 es igual al 50 % de 4."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Total y porcentaje",
+      "subtituloIndice": "Las otras dos preguntas",
+      "textoVoz": "Con dos datos se obtiene el tercero.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Qué porcentaje es"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Porcentaje",
+          "enunciado": "18 de 72 asientos están libres.",
+          "pasos": [
+            "18 : 72 = 0,25.",
+            "Está libre el **25 %**."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Cuál es el total"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Total",
+          "enunciado": "45 hojas son el 30 % de un block.",
+          "pasos": [
+            "30 % = 0,3.",
+            "45 : 0,3 = **150 hojas**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Total",
+          "enunciado": "21 puntos son el 35 % de la prueba.",
+          "pasos": [
+            "21 : 0,35.",
+            "El total es **60 puntos**."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Buscas",
+            "Cálculo"
+          ],
+          "filas": [
+            [
+              "Parte",
+              "porcentaje · total"
+            ],
+            [
+              "Porcentaje",
+              "parte : total · 100"
+            ],
+            [
+              "Total",
+              "parte : porcentaje"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Aumentos y descuentos",
+      "subtituloIndice": "Un solo factor",
+      "textoVoz": "Se puede calcular el precio final con una multiplicación.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Factor de cambio"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Descontar 15 % deja el **85 %** del precio. Agregar 19 % entrega el **119 %**."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 7 · Descuento",
+          "enunciado": "Zapatillas de 32.000 pesos con 15 % menos.",
+          "pasos": [
+            "32.000 · 0,85.",
+            "Pagas **27.200 pesos**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 8 · Impuesto",
+          "enunciado": "Producto de 5.000 pesos más IVA de 19 %.",
+          "pasos": [
+            "5.000 · 1,19.",
+            "Pagas **5.950 pesos**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 9 · Dos cambios",
+          "enunciado": "Un valor de 80 sube 20 % y luego baja 20 %.",
+          "pasos": [
+            "80 · 1,2 = 96.",
+            "96 · 0,8 = **76,8**, no vuelve a 80."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Creer que subir y bajar el mismo porcentaje se anula. El segundo se calcula sobre otro total."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Representación gráfica",
+      "subtituloIndice": "La barra del cien por ciento",
+      "textoVoz": "Una barra dividida ayuda a ordenar los datos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Barra de apoyo"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Dibuja una barra que valga **100 %** arriba y el total abajo. Si la partes en diez trozos iguales, cada uno vale 10 % en una escala y la décima parte del total en la otra."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Porcentaje",
+            "0 %",
+            "25 %",
+            "50 %",
+            "100 %"
+          ],
+          "filas": [
+            [
+              "Total de 360",
+              "0",
+              "90",
+              "180",
+              "360"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo A · Con la barra",
+          "enunciado": "El 75 % de 360 páginas.",
+          "pasos": [
+            "Cada 25 % son 90 páginas.",
+            "Tres tramos: **270 páginas**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo B · Más de 100",
+          "enunciado": "Una planta medía 40 cm y hoy mide el 150 % de eso.",
+          "pasos": [
+            "50 % de 40 son 20.",
+            "Mide **60 cm**."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Proporción",
+          "parrafos": [
+            "El porcentaje y la cantidad crecen juntos: al duplicar uno se duplica el otro."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Leer información",
+      "subtituloIndice": "Porcentajes en la vida diaria",
+      "textoVoz": "Antes de comparar porcentajes revisa sobre qué total se calculan.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Comparar con cuidado"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un 50 % de descuento en algo barato puede ahorrar menos dinero que un 10 % en algo caro. El porcentaje es **relativo** al total."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 10 · Ofertas",
+          "enunciado": "30 % sobre 4.000 pesos o 10 % sobre 20.000 pesos.",
+          "pasos": [
+            "El primero ahorra 1.200.",
+            "El segundo ahorra **2.000**: es más dinero."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Expresión",
+            "Significado"
+          ],
+          "filas": [
+            [
+              "100 %",
+              "El total completo"
+            ],
+            [
+              "200 %",
+              "El doble"
+            ],
+            [
+              "0 %",
+              "Nada"
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Gráficos circulares",
+          "parrafos": [
+            "El círculo completo representa 100 %, y cada 1 % ocupa 3,6 grados."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Síntesis",
+      "subtituloIndice": "Lo esencial del capítulo",
+      "textoVoz": "Repasa las tres preguntas del porcentaje.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Para recordar"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Idea",
+            "Clave"
+          ],
+          "filas": [
+            [
+              "Significado",
+              "Partes de cada cien"
+            ],
+            [
+              "Parte",
+              "Multiplicar"
+            ],
+            [
+              "Total",
+              "Dividir por el porcentaje"
+            ],
+            [
+              "Descuento de d %",
+              "Factor 1 menos d/100"
+            ]
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 3.4 · Ruta de resolución",
+            "pie": "Identifica primero el total.",
+            "nodos": [
+              {
+                "titulo": "Total",
+                "detalle": "¿Cuál es el 100 %?"
+              },
+              {
+                "titulo": "Dato",
+                "detalle": "Parte o porcentaje"
+              },
+              {
+                "titulo": "Respuesta",
+                "detalle": "Con unidad"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Meta",
+          "parrafos": [
+            "Verifica con una estimación: el 35 % de algo es un poco más de un tercio."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia para el OA 4. Alcance contrastado con el material Mineduc del nivel."
+        }
+      ]
+    }
+  ]
+}

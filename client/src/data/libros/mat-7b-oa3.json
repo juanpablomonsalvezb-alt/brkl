@@ -1,0 +1,502 @@
+{
+  "id": "mat-7b-oa3",
+  "oaId": "mat-7b-oa3",
+  "curso": "7.º Básico",
+  "asignatura": "Matemática",
+  "capituloEtiqueta": "Capítulo 2 · Fracciones y decimales",
+  "fuenteMineduc": "Currículum Mineduc, Matemática 7.º Básico, OA 3. Referencia: Mineduc, libro escolar del nivel.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Punto de partida",
+      "subtituloIndice": "De qué trata y qué necesitas",
+      "textoVoz": "Veremos cómo multiplicar y dividir partes de un entero.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "2",
+          "etiquetaUnidad": "Números · OA 3",
+          "titulo": "Multiplicar y dividir fracciones y decimales"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Media receta, tres cuartos de litro, precios con coma: las partes de un entero también se multiplican y dividen."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Reconocer numerador y denominador.",
+            "Multiplicar y dividir naturales."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Multiplicar y dividir fracciones.",
+            "Operar con decimales positivos.",
+            "Elegir la operación en un problema."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Una **fracción** y un **decimal** pueden expresar la misma cantidad. Elige la forma que haga más simple el cálculo."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 2.1 · Dos escrituras",
+            "pie": "Misma cantidad, distinta forma.",
+            "nodos": [
+              {
+                "titulo": "1/2",
+                "detalle": "0,5"
+              },
+              {
+                "titulo": "3/4",
+                "detalle": "0,75"
+              },
+              {
+                "titulo": "2/5",
+                "detalle": "0,4"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "Multiplicar por una fracción es tomar **una parte de** una cantidad."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Multiplicar fracciones",
+      "subtituloIndice": "Una parte de una parte",
+      "textoVoz": "Se multiplican numeradores entre sí y denominadores entre sí.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Numerador con numerador"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Calcular 2/3 de 4/5 es partir un rectángulo en 5 columnas y 3 filas: quedan 15 casillas y se marcan 8."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Producto",
+          "enunciado": "2/3 · 4/5.",
+          "pasos": [
+            "Numeradores: 2 · 4 = 8.",
+            "Denominadores: 3 · 5 = 15, resultado **8/15**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Simplificar antes",
+          "enunciado": "5/6 · 9/10.",
+          "pasos": [
+            "5 y 10 se dividen por 5; 9 y 6 por 3.",
+            "Queda 1/2 · 3/2 = **3/4**."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Con enteros y mixtos",
+          "parrafos": [
+            "Escribe un entero n como n/1. Convierte los números mixtos a fracción impropia antes de multiplicar."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Buscar denominador común para multiplicar. Eso se hace al sumar, no aquí."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Dividir fracciones",
+      "subtituloIndice": "Cuántas veces cabe",
+      "textoVoz": "Dividir pregunta cuántas veces cabe una cantidad en otra.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Sentido de la división"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "3/4 : 1/8 pregunta cuántos octavos hay en tres cuartos. Como 3/4 = 6/8, caben **6**."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El **inverso multiplicativo** de a/b es b/a: su producto da 1. Dividir por una fracción equivale a multiplicar por su inverso."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 2.2 · Dividir",
+            "pie": "Solo se invierte el divisor.",
+            "pasos": [
+              {
+                "etiqueta": "División",
+                "expresion": "2/5 : 4/7",
+                "detalle": "original"
+              },
+              {
+                "etiqueta": "Inverso",
+                "expresion": "2/5 · 7/4",
+                "detalle": "cambia el signo"
+              },
+              {
+                "etiqueta": "Simplificar",
+                "expresion": "14/20 = 7/10",
+                "detalle": "resultado"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Vasos",
+          "enunciado": "Con 3/4 de litro, ¿cuántos vasos de 1/8 se llenan?",
+          "pasos": [
+            "3/4 · 8/1 = 24/4.",
+            "Se llenan **6 vasos**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Invertir el dividendo. La fracción que se da vuelta es la segunda."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Multiplicar decimales",
+      "subtituloIndice": "Contar cifras decimales",
+      "textoVoz": "Se multiplica como con naturales y luego se ubica la coma.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Procedimiento"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Multiplica ignorando las comas.",
+            "Cuenta las cifras decimales de ambos factores.",
+            "Deja en el producto esa misma cantidad de cifras decimales."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Dos factores",
+          "enunciado": "3,4 · 2,5.",
+          "pasos": [
+            "34 · 25 = 850.",
+            "Dos decimales en total: **8,50 = 8,5**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Ceros a la izquierda",
+          "enunciado": "0,6 · 0,07.",
+          "pasos": [
+            "6 · 7 = 42.",
+            "Tres decimales: **0,042**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Área",
+          "enunciado": "Un mantel mide 2,4 m por 1,75 m.",
+          "pasos": [
+            "2,4 · 1,75 = 4,200.",
+            "Su área es **4,2 m²**."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Estimar",
+          "parrafos": [
+            "3,4 · 2,5 debe estar cerca de 3 · 3 = 9. Si obtienes 85, revisa la coma."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Dividir decimales",
+      "subtituloIndice": "Hacer entero el divisor",
+      "textoVoz": "Se amplifican ambos números por 10, 100 o 1.000.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "La misma proporción"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Si dividendo y divisor se multiplican por la misma potencia de 10, el **cociente no cambia**. Se usa para eliminar la coma del divisor."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 2.3 · 4,5 : 0,15",
+            "pie": "Se multiplica por 100 en ambos lados.",
+            "pasos": [
+              {
+                "etiqueta": "Original",
+                "expresion": "4,5 : 0,15",
+                "detalle": "divisor decimal"
+              },
+              {
+                "etiqueta": "Amplificar",
+                "expresion": "450 : 15",
+                "detalle": "por 100"
+              },
+              {
+                "etiqueta": "Cociente",
+                "expresion": "30",
+                "detalle": "resultado"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 7 · Una cifra",
+          "enunciado": "7,2 : 0,9.",
+          "pasos": [
+            "Por 10: 72 : 9.",
+            "Resultado: **8**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 8 · Entre un natural",
+          "enunciado": "9,6 : 4.",
+          "pasos": [
+            "9 : 4 da 2 y sobra 1; se baja el 6 y se pone la coma.",
+            "16 : 4 = 4, resultado **2,4**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Mover la coma solo en el divisor. Debe moverse igual en el dividendo."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Fracción y decimal",
+      "subtituloIndice": "Elegir la escritura conveniente",
+      "textoVoz": "Se puede pasar de una forma a otra antes de operar.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Mezclas de escrituras"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Cuando un cálculo combina fracciones con decimales, primero se escriben todos en **la misma forma**. Una fracción pasa a decimal dividiendo numerador por denominador."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Decimal",
+            "Fracción irreducible"
+          ],
+          "filas": [
+            [
+              "0,2",
+              "1/5"
+            ],
+            [
+              "0,6",
+              "3/5"
+            ],
+            [
+              "1,5",
+              "3/2"
+            ],
+            [
+              "0,125",
+              "1/8"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo A · Con fracciones",
+          "enunciado": "0,6 · 5/9.",
+          "pasos": [
+            "0,6 = 3/5.",
+            "3/5 · 5/9 = **1/3**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo B · Con decimales",
+          "enunciado": "3/4 : 0,5.",
+          "pasos": [
+            "3/4 = 0,75.",
+            "0,75 : 0,5 = **1,5**."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Cuándo preferir fracciones",
+          "parrafos": [
+            "Si el decimal sería infinito, como 1/3, conviene trabajar con la fracción para no perder exactitud."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Problemas",
+      "subtituloIndice": "Decidir la operación",
+      "textoVoz": "Identifica si buscas una parte, un total o cuántas veces cabe.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Qué preguntan"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Pregunta",
+            "Operación"
+          ],
+          "filas": [
+            [
+              "Parte de una cantidad",
+              "Multiplicar"
+            ],
+            [
+              "Total de grupos iguales",
+              "Multiplicar"
+            ],
+            [
+              "Cuántas porciones caben",
+              "Dividir"
+            ],
+            [
+              "Cuánto por cada uno",
+              "Dividir"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 9 · Receta",
+          "enunciado": "Se prepara 6/5 veces una receta que usa 5/2 tazas de harina.",
+          "pasos": [
+            "5/2 · 6/5 = 30/10.",
+            "Se necesitan **3 tazas**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 10 · Precio",
+          "enunciado": "Cada cuaderno vale 1.250 pesos y se compran 18.",
+          "pasos": [
+            "1.250 · 18 = 22.500.",
+            "Total: **22.500 pesos**."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Dato útil",
+          "parrafos": [
+            "Multiplicar por un número menor que 1 achica; dividir por un número menor que 1 agranda."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Síntesis",
+      "subtituloIndice": "Lo esencial del capítulo",
+      "textoVoz": "Repasa las cuatro reglas del capítulo.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Para recordar"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Operación",
+            "Clave"
+          ],
+          "filas": [
+            [
+              "Fracción por fracción",
+              "Arriba con arriba, abajo con abajo"
+            ],
+            [
+              "Fracción entre fracción",
+              "Multiplicar por el inverso"
+            ],
+            [
+              "Decimal por decimal",
+              "Contar cifras decimales"
+            ],
+            [
+              "Decimal entre decimal",
+              "Volver entero el divisor"
+            ]
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 2.4 · Antes de responder",
+            "pie": "Tres chequeos rápidos.",
+            "nodos": [
+              {
+                "titulo": "Estimar",
+                "detalle": "Tamaño esperado"
+              },
+              {
+                "titulo": "Calcular",
+                "detalle": "Regla correcta"
+              },
+              {
+                "titulo": "Interpretar",
+                "detalle": "Unidad pedida"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Meta",
+          "parrafos": [
+            "Responde siempre con la unidad que pide el problema."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia para el OA 3. Alcance contrastado con el material Mineduc del nivel."
+        }
+      ]
+    }
+  ]
+}

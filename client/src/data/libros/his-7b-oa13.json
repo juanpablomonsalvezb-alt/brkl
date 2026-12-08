@@ -1,0 +1,375 @@
+{
+  "id": "his-7b-oa13",
+  "oaId": "his-7b-oa13",
+  "curso": "7.º Básico",
+  "asignatura": "Historia, Geografía y Ciencias Sociales",
+  "capituloEtiqueta": "Capítulo 7 · Mayas y aztecas",
+  "fuenteMineduc": "Currículum Mineduc, Historia, Geografía y Ciencias Sociales 7.º Básico, OA 13. Referencia: texto del estudiante SM.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Para comenzar",
+      "subtituloIndice": "De qué trata y qué vas a lograr",
+      "textoVoz": "En Mesoamérica florecieron sociedades con ciudades, calendarios precisos y complejas redes de tributo.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "7",
+          "etiquetaUnidad": "Historia · OA 13",
+          "titulo": "Mayas y aztecas"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "En Mesoamérica florecieron sociedades con ciudades, calendarios precisos y complejas redes de tributo."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Rasgos de una civilización.",
+            "Que el maíz se domesticó en Mesoamérica."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Ubicar a mayas y aztecas en espacio y tiempo.",
+            "Describir organización política, economía y religión.",
+            "Comparar ambas civilizaciones."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "**Mesoamérica** abarca parte de México y de Centroamérica. Allí se sucedieron pueblos como olmecas y teotihuacanos antes y durante el desarrollo de mayas y aztecas."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 7.1 · Mapa del capítulo",
+            "pie": "Ideas que se conectan.",
+            "nodos": [
+              {
+                "titulo": "Mayas",
+                "detalle": "Ciudades estado en selvas y Yucatán"
+              },
+              {
+                "titulo": "Aztecas",
+                "detalle": "Imperio centrado en Tenochtitlan"
+              },
+              {
+                "titulo": "Maíz",
+                "detalle": "Base de la alimentación"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "Ambas compartieron el **maíz**, el politeísmo y las pirámides escalonadas, pero se organizaron políticamente de modo **distinto**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Mayas",
+      "subtituloIndice": "Ciudades estado",
+      "textoVoz": "Los mayas no formaron un imperio único.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Dónde y cuándo"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los mayas habitaron la península de Yucatán, Guatemala, Belice y zonas vecinas. Su periodo **clásico** va aproximadamente del 250 al 900. Ciudades como **Tikal**, **Palenque**, Copán y más tarde Chichén Itzá tenían gobiernos propios y se aliaban o combatían."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Cada ciudad era dirigida por un gobernante con funciones religiosas y militares, apoyado por nobles y sacerdotes. Debajo estaban artesanos, comerciantes, campesinos y personas esclavizadas."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Hacia el siglo IX muchas ciudades del sur fueron abandonadas. Las explicaciones combinan guerras, sequías y presión sobre el ambiente. La población maya no desapareció: hoy millones de personas hablan lenguas mayas."
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Decir que los mayas se extinguieron. Decayeron ciertas ciudades, pero el pueblo continúa."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Saber maya",
+      "subtituloIndice": "Escritura, números y calendario",
+      "textoVoz": "Registraron el tiempo con gran precisión.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Conocimientos"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Desarrollaron una **escritura** de signos que combinaba palabras y sílabas, grabada en piedra y pintada en códices. Usaron un sistema numérico de **base veinte** que incluía el **cero**."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Calendario",
+            "Duración",
+            "Uso"
+          ],
+          "filas": [
+            [
+              "Haab",
+              "365 días",
+              "Ciclo solar y agrícola"
+            ],
+            [
+              "Tzolkin",
+              "260 días",
+              "Rituales"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Leer un número maya",
+          "enunciado": "Un punto vale 1 y una barra vale 5. ¿Cuánto suman dos barras y tres puntos?",
+          "pasos": [
+            "Dos barras son 10.",
+            "Tres puntos son 3.",
+            "El total es **13**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Aztecas",
+      "subtituloIndice": "Un imperio tributario",
+      "textoVoz": "Los mexicas dominaron un amplio territorio.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Tenochtitlan"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los **mexicas**, conocidos como aztecas, fundaron **Tenochtitlan** hacia 1325 en una isla del lago Texcoco. En 1428 formaron la **Triple Alianza** con Texcoco y Tlacopan y expandieron su dominio."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "A la cabeza estaba el **tlatoani**, gobernante supremo. Había nobles, guerreros, sacerdotes, comerciantes especializados llamados pochtecas, campesinos organizados en barrios o **calpulli** y esclavos. Los pueblos sometidos entregaban **tributo** en alimentos, mantas, plumas y otros bienes."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 7.2 · Cómo se sostenía el imperio",
+            "pie": "La conquista aportaba recursos.",
+            "pasos": [
+              {
+                "etiqueta": "Guerra",
+                "expresion": "conquista",
+                "detalle": "pueblos vecinos"
+              },
+              {
+                "etiqueta": "Pago",
+                "expresion": "tributo",
+                "detalle": "periódico"
+              },
+              {
+                "etiqueta": "Centro",
+                "expresion": "capital",
+                "detalle": "obras y élite"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El imperio terminó en 1521, cuando los españoles de Hernán Cortés, aliados con pueblos enemigos de los mexicas, tomaron la capital."
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Economía",
+      "subtituloIndice": "Cultivar en la selva y en el lago",
+      "textoVoz": "Adaptaron la agricultura a cada ambiente.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Técnicas"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los mayas usaron la **roza y quema**, además de terrazas y canales. Los mexicas construyeron **chinampas**: parcelas elevadas con barro y vegetación sobre aguas poco profundas, que permitían varias cosechas al año."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Se cultivaban maíz, frijol, calabaza, ají, tomate, cacao y algodón. En los mercados, como el de Tlatelolco, se intercambiaban productos y los granos de **cacao** servían como medio de pago."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Relacionar ambiente y técnica",
+          "enunciado": "¿Por qué las chinampas resolvían un problema de Tenochtitlan?",
+          "pasos": [
+            "La ciudad estaba en un lago con poca tierra firme.",
+            "Las parcelas artificiales ampliaban el suelo cultivable.",
+            "Son una **adaptación** al medio."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Religión",
+      "subtituloIndice": "Dioses y ceremonias",
+      "textoVoz": "La religión orientaba la vida pública.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Creencias"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Ambos pueblos eran **politeístas** y asociaban sus dioses a la lluvia, el sol y el maíz. En templos sobre pirámides realizaban ofrendas, juegos rituales de pelota y también sacrificios humanos, que entendían como un modo de sostener el orden del mundo."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Criterio",
+            "Mayas",
+            "Aztecas"
+          ],
+          "filas": [
+            [
+              "Política",
+              "Ciudades estado",
+              "Imperio con capital"
+            ],
+            [
+              "Entorno",
+              "Selva y Yucatán",
+              "Valle de México"
+            ],
+            [
+              "Agricultura",
+              "Roza, terrazas, canales",
+              "Chinampas y terrazas"
+            ],
+            [
+              "Escritura",
+              "Logosilábica",
+              "Pictográfica"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Analizar sin juzgar rápido",
+          "enunciado": "¿Cómo estudiar el sacrificio humano?",
+          "pasos": [
+            "Describe la práctica con evidencias.",
+            "Explica el sentido que tenía para ellos.",
+            "Comprender **no significa aprobar**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Practica",
+      "subtituloIndice": "Ejercicios para aplicar",
+      "textoVoz": "Responde en tu cuaderno antes de mirar las respuestas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejercicios"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Responde con oraciones completas y apoya cada afirmación con un dato del capítulo."
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Diferencia la organización política de mayas y aztecas.",
+            "¿Qué rasgos destacan del sistema numérico maya?",
+            "Explica qué era una chinampa.",
+            "¿Qué importancia tenía el tributo?",
+            "Menciona dos semejanzas entre ambas civilizaciones."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Antes de revisar",
+          "parrafos": [
+            "Escribe primero tu respuesta completa. Luego compárala y corrige con otro color."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Respuestas",
+      "subtituloIndice": "Revisión y síntesis",
+      "textoVoz": "Compara tus respuestas y repasa la síntesis.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Mayas: ciudades estado; aztecas: imperio centrado en Tenochtitlan.",
+            "Base veinte y uso del cero.",
+            "Parcela artificial sobre el lago para cultivar.",
+            "Financiaba a la capital, la élite y el ejército.",
+            "Maíz como base y politeísmo, entre otras."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Síntesis"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Concepto",
+            "Para recordar"
+          ],
+          "filas": [
+            [
+              "Mayas",
+              "Ciudades estado y calendarios"
+            ],
+            [
+              "Mexicas",
+              "Capital Tenochtitlan"
+            ],
+            [
+              "Chinampas",
+              "Cultivo sobre el lago"
+            ],
+            [
+              "Tributo",
+              "Pago de pueblos sometidos"
+            ]
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia. Referencias de alcance: Currículum Mineduc de Historia, Geografía y Ciencias Sociales 7.º básico, OA 13, y texto del estudiante SM."
+        }
+      ]
+    }
+  ]
+}

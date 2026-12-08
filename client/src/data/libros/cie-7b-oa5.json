@@ -1,0 +1,483 @@
+{
+  "id": "cie-7b-oa5",
+  "oaId": "cie-7b-oa5",
+  "curso": "7.º Básico",
+  "asignatura": "Ciencias Naturales",
+  "capituloEtiqueta": "Virus, bacterias y hongos",
+  "fuenteMineduc": "Referencia: Ciencias Naturales 7.º básico, texto del estudiante (Mineduc). Redacción, ejemplos y ejercicios propios.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Inicio",
+      "subtituloIndice": "Qué vas a aprender",
+      "textoVoz": "Virus, bacterias y hongos. Hay seres diminutos que hacen pan y yogur, y otros que enferman. Aprenderás a compararlos usando modelos.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "5",
+          "etiquetaUnidad": "Ciencias Naturales",
+          "titulo": "Virus, bacterias y hongos"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Hay seres diminutos que hacen pan y yogur, y otros que enferman. Aprenderás a compararlos usando modelos."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Los seres vivos están formados por células.",
+            "Algunas enfermedades se contagian.",
+            "Lavarse las manos ayuda a la salud."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Comparar virus, bacterias y hongos.",
+            "Reconocer microorganismos útiles y dañinos.",
+            "Elegir medidas de prevención adecuadas."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un **microorganismo** es un ser vivo tan pequeño que se necesita un microscopio para verlo. Los **virus** se estudian junto a ellos, aunque no están formados por células. La mayoría de los microorganismos no nos hace daño."
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Comparar",
+      "subtituloIndice": "Tres grupos distintos",
+      "textoVoz": "Se diferencian por estructura, tamaño y forma de reproducirse.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Tres grupos distintos"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Rasgo",
+            "Virus",
+            "Bacterias",
+            "Hongos"
+          ],
+          "filas": [
+            [
+              "¿Tiene células?",
+              "No",
+              "Sí, una célula",
+              "Sí, una o muchas"
+            ],
+            [
+              "Núcleo",
+              "No tiene",
+              "No tiene (procarionte)",
+              "Sí tiene (eucarionte)"
+            ],
+            [
+              "Tamaño",
+              "Muy pequeño",
+              "Intermedio",
+              "Mayor"
+            ],
+            [
+              "Reproducción",
+              "Solo dentro de una célula",
+              "División en dos",
+              "Esporas, gemación"
+            ]
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 5.1 · Modelo de tamaños",
+            "pie": "Orientación de escala, no es un dibujo a medida.",
+            "nodos": [
+              {
+                "titulo": "Virus",
+                "detalle": "Se miden en nanómetros; microscopio electrónico"
+              },
+              {
+                "titulo": "Bacteria",
+                "detalle": "Unos pocos micrómetros"
+              },
+              {
+                "titulo": "Levadura",
+                "detalle": "Mayor que la bacteria"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un modelo sirve para destacar partes y diferencias, pero simplifica: cambia tamaños, colores y detalles reales."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué un virus no se puede ver con un microscopio escolar?",
+          "respuesta": "Porque es mucho más pequeño que lo que ese aparato puede distinguir."
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Virus",
+      "subtituloIndice": "Los virus",
+      "textoVoz": "Un virus necesita una célula para multiplicarse.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Los virus"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un virus consta de **material genético** (ADN o ARN) protegido por una cubierta de proteínas llamada **cápside**. Algunos tienen además una envoltura. No se nutre ni se reproduce por sí solo: es un **parásito intracelular obligado**."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 5.2 · Ciclo de un virus",
+            "pie": "La célula termina fabricando nuevos virus.",
+            "pasos": [
+              {
+                "etiqueta": "Unión",
+                "expresion": "adhesión",
+                "detalle": "se pega a una célula específica"
+              },
+              {
+                "etiqueta": "Entrada",
+                "expresion": "material genético",
+                "detalle": "ingresa su información"
+              },
+              {
+                "etiqueta": "Copia",
+                "expresion": "fabricación",
+                "detalle": "la célula produce partes virales"
+              },
+              {
+                "etiqueta": "Salida",
+                "expresion": "liberación",
+                "detalle": "los nuevos virus infectan otras"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Enfermedad viral",
+            "Contagio frecuente"
+          ],
+          "filas": [
+            [
+              "Resfrío e influenza",
+              "Gotitas respiratorias y manos"
+            ],
+            [
+              "COVID-19",
+              "Aire y gotitas"
+            ],
+            [
+              "Sarampión",
+              "Aire"
+            ],
+            [
+              "Hepatitis A",
+              "Agua o alimentos contaminados"
+            ]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Antibióticos",
+          "parrafos": [
+            "Los antibióticos no sirven contra los virus."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Bacterias",
+      "subtituloIndice": "Las bacterias",
+      "textoVoz": "Son células sin núcleo, muy diversas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Las bacterias"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Una bacteria es una célula **procarionte**: su material genético está en el citoplasma, sin membrana nuclear. Tiene **membrana**, generalmente una **pared** y a veces **flagelos** para moverse."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Forma",
+            "Nombre"
+          ],
+          "filas": [
+            [
+              "Esfera",
+              "Coco"
+            ],
+            [
+              "Bastón",
+              "Bacilo"
+            ],
+            [
+              "Espiral",
+              "Espirilo"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Se reproducen por **bipartición**. Si una bacteria se divide cada 20 minutos y no le faltan recursos, en una hora habrá 8."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo resuelto",
+          "enunciado": "Una bacteria se divide cada 20 minutos. ¿Cuántas hay a los 100 minutos?",
+          "pasos": [
+            "100 ÷ 20 = 5 divisiones.",
+            "2 × 2 × 2 × 2 × 2 = 32 bacterias."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Son útiles: forman yogur y queso, descomponen restos, fijan nitrógeno y en nuestro intestino ayudan a la digestión. Otras causan caries, amigdalitis estreptocócica, tuberculosis o salmonelosis."
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Hongos",
+      "subtituloIndice": "Los hongos",
+      "textoVoz": "Absorben su alimento y pueden ser unicelulares o pluricelulares.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Los hongos"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los hongos son **eucariontes** y no hacen fotosíntesis. Digieren su alimento por fuera y lo absorben. Tienen pared celular de **quitina**."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Las **levaduras** son unicelulares. Los **mohos** y las **setas** son pluricelulares y forman filamentos llamados **hifas**; el conjunto es el **micelio**."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Hongo",
+            "Importancia"
+          ],
+          "filas": [
+            [
+              "Levadura",
+              "Fermenta la masa del pan"
+            ],
+            [
+              "Penicillium",
+              "Origen de la penicilina"
+            ],
+            [
+              "Hongos descomponedores",
+              "Devuelven nutrientes al suelo"
+            ],
+            [
+              "Dermatofitos",
+              "Causan pie de atleta y tiña"
+            ]
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué conviene secarse bien los pies?",
+          "respuesta": "Porque los hongos prosperan en lugares tibios y húmedos."
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Defensa",
+      "subtituloIndice": "Prevención y tratamiento",
+      "textoVoz": "Cada tipo de agente requiere medidas apropiadas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Prevención y tratamiento"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Medida",
+            "Sirve para"
+          ],
+          "filas": [
+            [
+              "Lavado de manos con jabón",
+              "Reducir el contagio"
+            ],
+            [
+              "Vacunas",
+              "Preparar las defensas antes de la infección"
+            ],
+            [
+              "Antibióticos",
+              "Solo bacterias, con receta"
+            ],
+            [
+              "Antivirales",
+              "Algunos virus específicos"
+            ],
+            [
+              "Antimicóticos",
+              "Hongos"
+            ],
+            [
+              "Cocinar y refrigerar",
+              "Evitar proliferación en alimentos"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un **patógeno** es un agente capaz de producir enfermedad. Tomar antibióticos sin indicación o abandonar el tratamiento favorece la **resistencia bacteriana**: sobreviven las bacterias que el fármaco ya no logra eliminar."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El cuerpo también se defiende con barreras como la piel y las mucosas, y con las células del **sistema inmune**."
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Investigar",
+      "subtituloIndice": "Observar el crecimiento",
+      "textoVoz": "Un experimento seguro muestra qué favorece a los mohos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Observar el crecimiento"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Pon tres trozos iguales de pan en bolsas selladas: uno seco a temperatura ambiente, otro húmedo a temperatura ambiente y otro húmedo en el refrigerador. Observa durante una semana **sin abrir las bolsas** y luego deséchalas cerradas."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Muestra",
+            "Resultado esperado"
+          ],
+          "filas": [
+            [
+              "Seco, ambiente",
+              "Poco o nada de moho"
+            ],
+            [
+              "Húmedo, ambiente",
+              "Mayor crecimiento"
+            ],
+            [
+              "Húmedo, frío",
+              "Crecimiento lento"
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Qué concluir",
+          "parrafos": [
+            "La humedad y la temperatura influyen en el crecimiento de hongos.",
+            "Refrigerar retrasa, pero no elimina los microorganismos."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Seguridad",
+          "parrafos": [
+            "Nunca abras ni huelas un cultivo con moho."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Practica",
+      "subtituloIndice": "Ejercicios",
+      "textoVoz": "Resuelve los ejercicios antes de mirar las respuestas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejercicios para ti"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Responde en tu cuaderno sin mirar las páginas anteriores. Después revisa."
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Escribe dos diferencias entre un virus y una bacteria.",
+            "¿A qué grupo pertenece la levadura y para qué se usa?",
+            "Una bacteria se divide cada 30 minutos. ¿Cuántas habrá tras 2 horas partiendo de una?",
+            "¿Sirve un antibiótico para el resfrío? Justifica.",
+            "Nombra dos microorganismos beneficiosos y su aporte.",
+            "¿Por qué los alimentos duran más en el refrigerador?"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Respuestas",
+      "subtituloIndice": "Respuestas y errores comunes",
+      "textoVoz": "Compara tus respuestas y revisa los errores frecuentes.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Por ejemplo: el virus no es una célula y la bacteria sí; el virus solo se multiplica dentro de una célula.",
+            "Es un hongo unicelular; fermenta el pan.",
+            "4 divisiones: 16 bacterias.",
+            "No, el resfrío es viral y los antibióticos actúan contra bacterias.",
+            "Por ejemplo: bacterias del yogur y hongos descomponedores que reciclan nutrientes.",
+            "Porque el frío hace más lenta su reproducción."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Errores frecuentes",
+          "parrafos": [
+            "Creer que todos los microorganismos son dañinos.",
+            "Pensar que un virus es una bacteria pequeña."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Para recordar",
+          "parrafos": [
+            "Virus: sin células. Bacterias: procariontes. Hongos: eucariontes.",
+            "Antibióticos solo contra bacterias.",
+            "Higiene y vacunas previenen."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Referencia: Ciencias Naturales 7.º básico, texto del estudiante (Mineduc). Redacción, ejemplos y ejercicios propios."
+        }
+      ]
+    }
+  ]
+}

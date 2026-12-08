@@ -1,0 +1,431 @@
+{
+  "id": "cie-7b-oa1",
+  "oaId": "cie-7b-oa1",
+  "curso": "7.º Básico",
+  "asignatura": "Ciencias Naturales",
+  "capituloEtiqueta": "Sexualidad y autocuidado",
+  "fuenteMineduc": "Referencia: Ciencias Naturales 7.º básico, texto del estudiante (Mineduc). Redacción, ejemplos y ejercicios propios.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Inicio",
+      "subtituloIndice": "Qué vas a aprender",
+      "textoVoz": "Sexualidad y autocuidado. La sexualidad es parte de toda la vida y reúne mucho más que lo biológico. Aprenderás a mirarla de forma integral y respetuosa.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "1",
+          "etiquetaUnidad": "Ciencias Naturales",
+          "titulo": "Sexualidad y autocuidado"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "La sexualidad es parte de toda la vida y reúne mucho más que lo biológico. Aprenderás a mirarla de forma integral y respetuosa."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "El cuerpo cambia al crecer.",
+            "Las personas sienten y expresan emociones.",
+            "Todos merecemos respeto."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Explicar las dimensiones biológica, afectiva y social.",
+            "Describir cambios de la pubertad y adolescencia.",
+            "Reconocer conductas de respeto y autocuidado."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La **sexualidad** incluye cómo es y funciona tu cuerpo, lo que sientes, la manera en que te vinculas con otras personas y las normas y valores del ambiente en que creces. No se reduce a las relaciones sexuales ni a la reproducción."
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Dimensiones",
+      "subtituloIndice": "Tres dimensiones integradas",
+      "textoVoz": "Lo biológico, lo afectivo y lo social se influyen entre sí.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Tres dimensiones integradas"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 1.1 · Una mirada integral",
+            "pie": "Las tres actúan al mismo tiempo.",
+            "nodos": [
+              {
+                "titulo": "Biológica",
+                "detalle": "Cuerpo, hormonas, crecimiento, reproducción"
+              },
+              {
+                "titulo": "Afectiva",
+                "detalle": "Emociones, autoestima, vínculos"
+              },
+              {
+                "titulo": "Social",
+                "detalle": "Familia, cultura, normas, medios"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Situación",
+            "Dimensión principal"
+          ],
+          "filas": [
+            [
+              "Aparece la primera menstruación",
+              "Biológica"
+            ],
+            [
+              "Sentir atracción y nervios",
+              "Afectiva"
+            ],
+            [
+              "Opiniones familiares sobre el pololeo",
+              "Social"
+            ],
+            [
+              "Compararse con imágenes de redes",
+              "Social y afectiva"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un mismo hecho suele tocar varias. Un cambio en la voz es biológico, pero puede provocar vergüenza (afectivo) y bromas del grupo (social)."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué se dice que la sexualidad es integral?",
+          "respuesta": "Porque combina aspectos del cuerpo, de las emociones y de la convivencia, que no se pueden separar por completo."
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Pubertad",
+      "subtituloIndice": "Pubertad y adolescencia",
+      "textoVoz": "La pubertad son los cambios físicos que llevan a la madurez sexual.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Pubertad y adolescencia"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La **adolescencia** es la etapa entre la niñez y la adultez, con cambios físicos, emocionales y sociales. La **pubertad** es su parte biológica: el cerebro (hipotálamo e hipófisis) envía señales hormonales que activan ovarios o testículos."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Cambios frecuentes",
+            "En quienes tienen ovarios",
+            "En quienes tienen testículos"
+          ],
+          "filas": [
+            [
+              "Hormonas principales",
+              "Estrógenos y progesterona",
+              "Testosterona"
+            ],
+            [
+              "Cuerpo",
+              "Desarrollo mamario, caderas más anchas",
+              "Voz más grave, hombros más anchos"
+            ],
+            [
+              "Función",
+              "Ovulación y menstruación",
+              "Producción de espermatozoides y eyaculación"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En ambos casos aparecen vello corporal, estirón de crecimiento, más sudor y a veces acné."
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Cada ritmo es distinto",
+          "parrafos": [
+            "Empezar antes o después que tus compañeros suele ser normal. Si hay dudas, consulta a un profesional de salud."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Emociones",
+      "subtituloIndice": "Dimensión afectiva",
+      "textoVoz": "Reconocer emociones ayuda a decidir mejor.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Dimensión afectiva"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En esta etapa las emociones pueden sentirse con mucha intensidad. Se busca más independencia, se valora la amistad y se construye la **identidad**: la respuesta a quién soy y qué me importa."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La **autoestima** es la valoración que haces de ti. Crece cuando reconoces tus cualidades, aceptas errores y te rodeas de relaciones que te tratan bien."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 1.2 · Antes de reaccionar",
+            "pie": "Una pausa permite elegir.",
+            "pasos": [
+              {
+                "etiqueta": "Notar",
+                "expresion": "¿qué siento?",
+                "detalle": "ponerle nombre a la emoción"
+              },
+              {
+                "etiqueta": "Pensar",
+                "expresion": "¿por qué?",
+                "detalle": "identificar lo que pasó"
+              },
+              {
+                "etiqueta": "Decidir",
+                "expresion": "¿qué hago?",
+                "detalle": "elegir algo que no dañe"
+              },
+              {
+                "etiqueta": "Pedir apoyo",
+                "expresion": "¿con quién?",
+                "detalle": "hablar con alguien de confianza"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Sentir enojo, ¿está mal?",
+          "respuesta": "No. Las emociones son normales; lo que se puede elegir es cómo expresarlas."
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Relaciones",
+      "subtituloIndice": "Vínculos y consentimiento",
+      "textoVoz": "Una relación sana se basa en respeto y libertad.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Vínculos y consentimiento"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Relación sana",
+            "Señal de alerta"
+          ],
+          "filas": [
+            [
+              "Escucha y respeta límites",
+              "Controla el teléfono o las amistades"
+            ],
+            [
+              "Permite decir que no",
+              "Presiona o chantajea"
+            ],
+            [
+              "Hay confianza",
+              "Humilla o amenaza"
+            ],
+            [
+              "Cada uno mantiene sus intereses",
+              "Exige aislamiento"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El **consentimiento** es un acuerdo libre, informado y que puede retirarse en cualquier momento. No existe si hay presión, miedo, engaño o si la persona no puede decidir. La ley protege especialmente a niñas, niños y adolescentes frente a personas adultas."
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Pide ayuda",
+          "parrafos": [
+            "Si alguien te toca, presiona o pide imágenes íntimas, no es tu culpa. Cuéntalo a un adulto de confianza; en Chile existe el Fono Infancia y puedes acudir a Carabineros o a la PDI."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Entorno",
+      "subtituloIndice": "Dimensión social y redes",
+      "textoVoz": "La cultura y los medios influyen en cómo nos vemos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Dimensión social y redes"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Familia, escuela, creencias, publicidad y redes sociales transmiten ideas sobre el cuerpo y las relaciones. Algunas son **estereotipos**: generalizaciones que dicen cómo \"debe\" ser alguien, por ejemplo que solo ciertas personas pueden mostrar sensibilidad."
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Pregunta quién publica la información y con qué fin.",
+            "Compárala con fuentes de salud confiables.",
+            "Recuerda que muchas imágenes están editadas.",
+            "No compartas fotos íntimas propias ni ajenas."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los **derechos** incluyen recibir educación e información, ser tratado con dignidad, tener intimidad y no sufrir discriminación ni violencia."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Recibes por chat una foto íntima de un compañero. ¿Qué haces?",
+          "respuesta": "No la reenvías, la eliminas y avisas a un adulto de confianza para proteger a la persona afectada."
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Autocuidado",
+      "subtituloIndice": "Autocuidado y decisiones",
+      "textoVoz": "Cuidarse incluye el cuerpo, las emociones y la información.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Autocuidado y decisiones"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Área",
+            "Acciones"
+          ],
+          "filas": [
+            [
+              "Cuerpo",
+              "Higiene diaria, sueño, alimentación, controles de salud"
+            ],
+            [
+              "Emociones",
+              "Conversar, expresar límites, buscar apoyo"
+            ],
+            [
+              "Información",
+              "Consultar al equipo de salud y fuentes serias"
+            ],
+            [
+              "Convivencia",
+              "Respetar la diversidad y no burlarse"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo resuelto",
+          "enunciado": "Un amigo te presiona para hacer algo que te incomoda.",
+          "pasos": [
+            "Reconoce la incomodidad: es una señal válida.",
+            "Di que no de forma clara.",
+            "Aléjate y cuéntalo a alguien de confianza."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Decidir con responsabilidad",
+          "parrafos": [
+            "Infórmate.",
+            "Piensa en las consecuencias para ti y para otros.",
+            "Actúa de acuerdo con tus valores y respetando la ley."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Practica",
+      "subtituloIndice": "Ejercicios",
+      "textoVoz": "Resuelve los ejercicios antes de mirar las respuestas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejercicios para ti"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Responde en tu cuaderno sin mirar las páginas anteriores. Después revisa."
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Define sexualidad con tus palabras mencionando sus tres dimensiones.",
+            "Clasifica: crecimiento de vello; sentir celos; una norma familiar sobre horarios.",
+            "¿Qué diferencia hay entre pubertad y adolescencia?",
+            "Escribe dos señales de una relación que no es sana.",
+            "¿Cuándo no existe consentimiento?",
+            "Propón dos acciones de autocuidado emocional."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Respuestas",
+      "subtituloIndice": "Respuestas y errores comunes",
+      "textoVoz": "Compara tus respuestas y revisa los errores frecuentes.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Debe incluir cuerpo, emociones y vínculos y entorno social.",
+            "Biológica; afectiva; social.",
+            "La pubertad son los cambios biológicos; la adolescencia es una etapa más amplia que además incluye cambios emocionales y sociales.",
+            "Por ejemplo: control del teléfono y chantaje.",
+            "Cuando hay presión, miedo, engaño o la persona no puede decidir libremente, o cambió de opinión.",
+            "Por ejemplo: hablar con alguien de confianza y poner límites."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Errores frecuentes",
+          "parrafos": [
+            "Pensar que sexualidad significa solo relaciones sexuales.",
+            "Creer que todos deben desarrollarse a la misma edad."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Para recordar",
+          "parrafos": [
+            "Sexualidad: biológica, afectiva y social.",
+            "El respeto y el consentimiento son indispensables.",
+            "Pedir ayuda es una forma de cuidarse."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Referencia: Ciencias Naturales 7.º básico, texto del estudiante (Mineduc). Redacción, ejemplos y ejercicios propios."
+        }
+      ]
+    }
+  ]
+}

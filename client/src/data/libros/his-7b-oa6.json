@@ -1,0 +1,437 @@
+{
+  "id": "his-7b-oa6",
+  "oaId": "his-7b-oa6",
+  "curso": "7.º Básico",
+  "asignatura": "Historia, Geografía y Ciencias Sociales",
+  "capituloEtiqueta": "Capítulo 3 · La democracia en Atenas",
+  "fuenteMineduc": "Currículum Mineduc, Historia, Geografía y Ciencias Sociales 7.º Básico, OA 6. Referencia: texto del estudiante SM.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Para comenzar",
+      "subtituloIndice": "De qué trata y qué vas a lograr",
+      "textoVoz": "En Atenas los ciudadanos decidieron en asamblea: una novedad enorme, con límites que conviene mirar de frente.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "3",
+          "etiquetaUnidad": "Historia · OA 6",
+          "titulo": "La democracia en Atenas"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "En Atenas los ciudadanos decidieron en asamblea: una novedad enorme, con límites que conviene mirar de frente."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Qué es un Estado.",
+            "Que en muchos pueblos antiguos mandaba un rey."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Describir las instituciones de la democracia ateniense.",
+            "Contrastarla con otras formas de gobierno.",
+            "Evaluar sus límites y compararla con la democracia actual."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Grecia no era un país unificado, sino un conjunto de **polis**: ciudades con su territorio y gobierno propio, separadas por montañas y mar, que compartían idioma y dioses. Atenas fue una de las más influyentes, sobre todo en el siglo V a. C."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 3.1 · Mapa del capítulo",
+            "pie": "Ideas que se conectan.",
+            "nodos": [
+              {
+                "titulo": "Polis",
+                "detalle": "Ciudad estado independiente"
+              },
+              {
+                "titulo": "Ciudadano",
+                "detalle": "Hombre libre con derechos políticos"
+              },
+              {
+                "titulo": "Asamblea",
+                "detalle": "Reunión donde se vota"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "**Democracia** viene de «demos» (pueblo) y «kratos» (poder). En Atenas fue **directa**, pero solo para una minoría de la población."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Camino a la democracia",
+      "subtituloIndice": "De pocos a muchos",
+      "textoVoz": "La democracia fue el resultado de reformas sucesivas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Un proceso gradual"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Atenas tuvo primero reyes y luego una **aristocracia**, gobierno de las familias nobles. El endeudamiento de los campesinos generó fuertes tensiones. **Solón** (hacia 594 a. C.) prohibió esclavizar por deudas."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Hubo también **tiranos**, gobernantes que tomaban el poder por la fuerza. En 508 a. C. **Clístenes** reorganizó la población en diez tribus que mezclaban habitantes de distintas zonas, debilitando a las antiguas familias. Más tarde, en tiempos de **Pericles**, se pagó por ejercer cargos, para que también pudieran participar los más pobres."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 3.2 · Hitos",
+            "pie": "Cada reforma amplió la participación.",
+            "pasos": [
+              {
+                "etiqueta": "Solón",
+                "expresion": "c. 594 a. C.",
+                "detalle": "fin de esclavitud por deudas"
+              },
+              {
+                "etiqueta": "Clístenes",
+                "expresion": "508 a. C.",
+                "detalle": "diez tribus"
+              },
+              {
+                "etiqueta": "Pericles",
+                "expresion": "siglo V a. C.",
+                "detalle": "pago por cargos"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Explicar una reforma",
+          "enunciado": "¿Por qué pagar un jornal a los jurados amplió la democracia?",
+          "pasos": [
+            "Un pobre que no trabaja un día pierde su sustento.",
+            "El pago compensa esa pérdida.",
+            "Así pudo participar gente que antes no podía."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Instituciones",
+      "subtituloIndice": "Cómo se gobernaba",
+      "textoVoz": "La asamblea, el consejo y los tribunales repartían funciones.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Órganos principales"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Institución",
+            "Quiénes",
+            "Función"
+          ],
+          "filas": [
+            [
+              "Ecclesia (asamblea)",
+              "Todos los ciudadanos",
+              "Votar leyes, guerra y paz"
+            ],
+            [
+              "Bulé (consejo)",
+              "500 elegidos por sorteo",
+              "Preparar los temas"
+            ],
+            [
+              "Heliea (tribunales)",
+              "Jurados sorteados",
+              "Juzgar"
+            ],
+            [
+              "Estrategos",
+              "10 elegidos por voto",
+              "Dirigir el ejército"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Muchos cargos se asignaban por **sorteo**, porque se consideraba que cualquier ciudadano podía ejercerlos y así se evitaba que los influyentes los acapararan. Duraban poco, normalmente un año."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Existía además el **ostracismo**: la asamblea podía desterrar por diez años a quien considerara una amenaza para la democracia, sin quitarle sus bienes."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Qué ventaja y qué riesgo tiene el sorteo?",
+          "respuesta": "Ventaja: da la misma oportunidad y dificulta la compra de cargos. Riesgo: puede quedar alguien con poca preparación."
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Quién participaba",
+      "subtituloIndice": "Los límites",
+      "textoVoz": "La mayoría de los habitantes quedaba fuera.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Una ciudadanía restringida"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Eran **ciudadanos** los varones adultos libres, hijos de padres atenienses desde la ley de Pericles de 451 a. C. Quedaban excluidos las **mujeres**, los **esclavos** y los **metecos**, extranjeros residentes que pagaban impuestos pero no votaban."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 3.3 · Población de Atenas",
+            "pie": "Solo un grupo decidía.",
+            "nodos": [
+              {
+                "titulo": "Ciudadanos",
+                "detalle": "deciden"
+              },
+              {
+                "titulo": "Mujeres",
+                "detalle": "sin voto"
+              },
+              {
+                "titulo": "Metecos",
+                "detalle": "trabajan y tributan"
+              },
+              {
+                "titulo": "Esclavos",
+                "detalle": "sin libertad"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Se calcula que los ciudadanos eran una fracción pequeña del total. Además, la esclavitud dejaba tiempo libre a muchos hombres para asistir a la asamblea."
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Pensar que en Atenas «todo el pueblo» votaba. La palabra pueblo se refería solo al cuerpo de ciudadanos."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Contrastes",
+      "subtituloIndice": "Otras formas de gobierno",
+      "textoVoz": "Esparta y las monarquías orientales funcionaban distinto.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Atenas, Esparta y Persia"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "**Esparta** combinaba dos reyes, un consejo de ancianos y magistrados llamados éforos. Era una **oligarquía** militarizada, gobierno de pocos. El **Imperio persa** era una monarquía: el rey concentraba el poder y gobernaba provincias mediante sátrapas."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Criterio",
+            "Atenas",
+            "Esparta",
+            "Persia"
+          ],
+          "filas": [
+            [
+              "Quién decide",
+              "Asamblea de ciudadanos",
+              "Pocos",
+              "El rey"
+            ],
+            [
+              "Prioridad",
+              "Participación y debate",
+              "Disciplina militar",
+              "Control de un gran territorio"
+            ],
+            [
+              "Tipo",
+              "Democracia",
+              "Oligarquía",
+              "Monarquía"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Contrastar",
+          "enunciado": "¿Qué diferencia a Atenas de una monarquía oriental?",
+          "pasos": [
+            "Criterio: dónde reside la decisión.",
+            "En Atenas, en los ciudadanos; en la monarquía, en el rey.",
+            "La diferencia es la **participación** política."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Atenas y hoy",
+      "subtituloIndice": "Parecidos y diferencias",
+      "textoVoz": "La democracia actual es representativa y universal.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Comparar sin confundir"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Aspecto",
+            "Atenas",
+            "Chile actual"
+          ],
+          "filas": [
+            [
+              "Forma",
+              "Directa",
+              "Representativa"
+            ],
+            [
+              "Quién vota",
+              "Varones ciudadanos",
+              "Hombres y mujeres desde los 18 años"
+            ],
+            [
+              "Cargos",
+              "Muchos por sorteo",
+              "Principales por elección"
+            ],
+            [
+              "Derechos",
+              "Del ciudadano",
+              "Derechos humanos para toda persona"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Hoy elegimos **representantes** que deciden en nuestro nombre, aunque existen mecanismos directos como los plebiscitos. Se conserva la idea de que la autoridad debe responder ante los gobernados y que las decisiones públicas se discuten."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Reconocer un legado",
+          "enunciado": "El plebiscito nacional, ¿a qué rasgo ateniense se parece?",
+          "pasos": [
+            "La población vota directamente una propuesta.",
+            "No decide solo un representante.",
+            "Se parece a la **democracia directa**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Practica",
+      "subtituloIndice": "Ejercicios para aplicar",
+      "textoVoz": "Responde en tu cuaderno antes de mirar las respuestas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejercicios"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Responde con oraciones completas y apoya cada afirmación con un dato del capítulo."
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Explica qué es una polis.",
+            "¿Qué hacía la asamblea y quiénes la integraban?",
+            "Nombra tres grupos excluidos de la ciudadanía.",
+            "Contrasta Atenas con Esparta usando un criterio.",
+            "Menciona una semejanza y una diferencia entre la democracia ateniense y la actual."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Antes de revisar",
+          "parrafos": [
+            "Escribe primero tu respuesta completa. Luego compárala y corrige con otro color."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Respuestas",
+      "subtituloIndice": "Revisión y síntesis",
+      "textoVoz": "Compara tus respuestas y repasa la síntesis.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Una ciudad con territorio y gobierno propios.",
+            "Votaba leyes, guerra y paz; la integraban los ciudadanos.",
+            "Mujeres, esclavos y metecos.",
+            "Quién decide: en Atenas la asamblea; en Esparta un grupo reducido.",
+            "Semejanza: participación en decisiones. Diferencia: hoy es representativa y con sufragio universal."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Síntesis"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Concepto",
+            "Para recordar"
+          ],
+          "filas": [
+            [
+              "Democracia directa",
+              "Los ciudadanos votan las decisiones"
+            ],
+            [
+              "Sorteo",
+              "Forma de repartir cargos"
+            ],
+            [
+              "Metecos",
+              "Extranjeros sin derechos políticos"
+            ],
+            [
+              "Oligarquía",
+              "Gobierno de pocos"
+            ]
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia. Referencias de alcance: Currículum Mineduc de Historia, Geografía y Ciencias Sociales 7.º básico, OA 6, y texto del estudiante SM."
+        }
+      ]
+    }
+  ]
+}

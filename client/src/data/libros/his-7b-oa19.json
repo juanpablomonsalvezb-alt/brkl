@@ -1,0 +1,403 @@
+{
+  "id": "his-7b-oa19",
+  "oaId": "his-7b-oa19",
+  "curso": "7.º Básico",
+  "asignatura": "Historia, Geografía y Ciencias Sociales",
+  "capituloEtiqueta": "Capítulo 10 · Diversidad que enriquece",
+  "fuenteMineduc": "Currículum Mineduc, Historia, Geografía y Ciencias Sociales 7.º Básico, OA 19. Referencia: texto del estudiante SM.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Para comenzar",
+      "subtituloIndice": "De qué trata y qué vas a lograr",
+      "textoVoz": "Las sociedades crecen cuando distintas culturas aportan, dialogan y se respetan.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "10",
+          "etiquetaUnidad": "Historia · OA 19",
+          "titulo": "Diversidad que enriquece"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Las sociedades crecen cuando distintas culturas aportan, dialogan y se respetan."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Legados presentes en América Latina.",
+            "Que en la historia hubo muchos pueblos y creencias."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Reconocer la diversidad como fuente de riqueza cultural.",
+            "Identificar condiciones para el respeto.",
+            "Distinguir diversidad de discriminación."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "**Diversidad** es la existencia de diferencias entre personas y grupos: de origen, lengua, religión, costumbres o ideas. Todas las sociedades son diversas en algún grado y la historia muestra que el contacto genera creaciones nuevas."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 10.1 · Mapa del capítulo",
+            "pie": "Ideas que se conectan.",
+            "nodos": [
+              {
+                "titulo": "Contacto",
+                "detalle": "Encuentro entre culturas"
+              },
+              {
+                "titulo": "Intercambio",
+                "detalle": "Ideas y técnicas"
+              },
+              {
+                "titulo": "Respeto",
+                "detalle": "Igual dignidad"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "La diversidad enriquece cuando existe **respeto a la dignidad** y posibilidad real de participar; sin ello, las diferencias pueden volverse desigualdad."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "En la historia",
+      "subtituloIndice": "Ciudades que mezclan saberes",
+      "textoVoz": "Muchos avances nacieron del intercambio.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Casos"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "**Alejandría**, en Egipto, reunió a egipcios, griegos y judíos; su biblioteca fue un gran centro de estudio. En Roma convivieron pueblos de tres continentes. En la España medieval, la **Escuela de Traductores de Toledo** permitió pasar al latín obras árabes y griegas con la colaboración de cristianos, judíos y musulmanes."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Lugar",
+            "Aporte del encuentro"
+          ],
+          "filas": [
+            [
+              "Alejandría",
+              "Ciencia y traducciones"
+            ],
+            [
+              "Roma",
+              "Adopción del saber griego"
+            ],
+            [
+              "Toledo",
+              "Circulación de filosofía y medicina"
+            ],
+            [
+              "Al Ándalus",
+              "Técnicas de riego y matemática"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Explicar el aporte",
+          "enunciado": "¿Por qué traducir enriquece a una sociedad?",
+          "pasos": [
+            "Hace accesibles conocimientos de otros.",
+            "Permite discutirlos y ampliarlos.",
+            "La diferencia de lenguas se transforma en **saber compartido**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Hoy",
+      "subtituloIndice": "Chile diverso",
+      "textoVoz": "En Chile conviven pueblos originarios y migrantes.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Quiénes somos"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En Chile hay pueblos originarios reconocidos por la ley, como mapuche, aymara, rapa nui, diaguita, atacameño, quechua, colla, kawésqar, yagán y chango, además del pueblo selk'nam reconocido recientemente. También hay comunidades de descendientes de inmigrantes antiguos y personas llegadas en las últimas décadas desde Venezuela, Perú, Haití, Colombia y otros países."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Cada grupo aporta lenguas, comidas, músicas, oficios y maneras de mirar el mundo. Nadie representa por sí solo a «los chilenos»."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Qué gana un curso con estudiantes de distintos orígenes?",
+          "respuesta": "Puede comparar experiencias, aprender expresiones y revisar ideas que se daban por obvias."
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Barreras",
+      "subtituloIndice": "Estereotipos y discriminación",
+      "textoVoz": "Los prejuicios impiden aprovechar la diversidad.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Conceptos para distinguir"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Concepto",
+            "Significado"
+          ],
+          "filas": [
+            [
+              "Estereotipo",
+              "Idea simplificada sobre un grupo"
+            ],
+            [
+              "Prejuicio",
+              "Juicio previo sin conocer"
+            ],
+            [
+              "Discriminación",
+              "Trato injusto que quita derechos"
+            ],
+            [
+              "Etnocentrismo",
+              "Juzgar otras culturas desde la propia como medida"
+            ]
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 10.2 · De la idea al daño",
+            "pie": "Se puede interrumpir en cada paso.",
+            "pasos": [
+              {
+                "etiqueta": "Idea",
+                "expresion": "estereotipo",
+                "detalle": "generaliza"
+              },
+              {
+                "etiqueta": "Actitud",
+                "expresion": "prejuicio",
+                "detalle": "rechaza"
+              },
+              {
+                "etiqueta": "Acto",
+                "expresion": "discriminación",
+                "detalle": "excluye"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En Chile la **Ley 20.609** establece medidas contra la discriminación arbitraria."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Identificar",
+          "enunciado": "«Todos los de ese país son flojos».",
+          "pasos": [
+            "Atribuye un rasgo a millones de personas.",
+            "No se basa en evidencia.",
+            "Es un **estereotipo** que puede conducir a discriminar."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Interculturalidad",
+      "subtituloIndice": "Convivir y dialogar",
+      "textoVoz": "No basta estar juntos: hay que relacionarse en igualdad.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Dos ideas"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "**Multiculturalidad** describe que varias culturas comparten un espacio. **Interculturalidad** propone además diálogo, aprendizaje mutuo y trato igualitario."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 10.3 · Actitudes que ayudan",
+            "pie": "Se practican cada día.",
+            "nodos": [
+              {
+                "titulo": "Escuchar",
+                "detalle": "antes de juzgar"
+              },
+              {
+                "titulo": "Preguntar",
+                "detalle": "con respeto"
+              },
+              {
+                "titulo": "Informarse",
+                "detalle": "en buenas fuentes"
+              },
+              {
+                "titulo": "Defender",
+                "detalle": "derechos de todos"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Respetar la diversidad no obliga a aceptar prácticas que vulneren derechos humanos: la dignidad de cada persona es el límite común."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Resolver un caso",
+          "enunciado": "Un estudiante nuevo habla otro idioma.",
+          "pasos": [
+            "Se puede organizar apoyo para las tareas.",
+            "Se pueden aprender palabras de su lengua.",
+            "El curso pasa de la coexistencia al **intercambio**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Argumentar",
+      "subtituloIndice": "Defender una opinión",
+      "textoVoz": "Un buen argumento usa evidencia.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Estructura"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Tesis: lo que sostienes.",
+            "Razón: por qué.",
+            "Evidencia: un caso histórico o actual.",
+            "Conclusión: qué se desprende."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Modelo: la diversidad puede impulsar el conocimiento (tesis), porque reúne saberes distintos (razón); en Toledo se tradujeron obras que luego circularon por Europa (evidencia); por eso conviene crear espacios de colaboración (conclusión)."
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Presentar la historia de la convivencia como perfecta. En Toledo y otros lugares también hubo tensiones y persecuciones; reconocerlas hace más sólido el argumento."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Practica",
+      "subtituloIndice": "Ejercicios para aplicar",
+      "textoVoz": "Responde en tu cuaderno antes de mirar las respuestas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejercicios"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Responde con oraciones completas y apoya cada afirmación con un dato del capítulo."
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Define diversidad.",
+            "Explica un ejemplo histórico de enriquecimiento cultural.",
+            "Diferencia prejuicio y discriminación.",
+            "¿Qué agrega la interculturalidad a la multiculturalidad?",
+            "Escribe un argumento breve a favor del respeto a la diversidad."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Antes de revisar",
+          "parrafos": [
+            "Escribe primero tu respuesta completa. Luego compárala y corrige con otro color."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Respuestas",
+      "subtituloIndice": "Revisión y síntesis",
+      "textoVoz": "Compara tus respuestas y repasa la síntesis.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Existencia de diferencias entre personas y grupos.",
+            "Por ejemplo, las traducciones de Toledo difundieron saberes.",
+            "El prejuicio es un juicio previo; la discriminación es un trato injusto.",
+            "Diálogo y trato en igualdad.",
+            "Respuesta abierta con tesis, razón, evidencia y conclusión."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Síntesis"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Concepto",
+            "Para recordar"
+          ],
+          "filas": [
+            [
+              "Diversidad",
+              "Diferencias entre personas y grupos"
+            ],
+            [
+              "Estereotipo",
+              "Generalización simple"
+            ],
+            [
+              "Interculturalidad",
+              "Diálogo en igualdad"
+            ],
+            [
+              "Dignidad",
+              "Valor igual de cada persona"
+            ]
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia. Referencias de alcance: Currículum Mineduc de Historia, Geografía y Ciencias Sociales 7.º básico, OA 19, y texto del estudiante SM."
+        }
+      ]
+    }
+  ]
+}

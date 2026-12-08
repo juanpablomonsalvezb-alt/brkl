@@ -1,0 +1,579 @@
+{
+  "id": "len-7b-oa9",
+  "oaId": "len-7b-oa9",
+  "curso": "7.º Básico",
+  "asignatura": "Lengua y Literatura",
+  "capituloEtiqueta": "Capítulo 3 · Textos de los medios",
+  "fuenteMineduc": "Currículum Mineduc, Lengua y Literatura 7.º Básico, OA 9. Referencia: Texto del Estudiante Mineduc.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Leer los medios",
+      "subtituloIndice": "Qué vas a analizar",
+      "textoVoz": "Cada día recibes noticias, avisos y opiniones. Vas a aprender a leerlos con ojo crítico.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "03",
+          "etiquetaUnidad": "Módulo 2 · OA 9",
+          "titulo": "Textos de los medios de comunicación"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Los medios informan, opinan y persuaden. Un lector crítico distingue qué intención hay detrás de cada mensaje y cuánto puede confiar en él."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Reconocer una noticia y un aviso publicitario.",
+            "Buscar datos en un texto informativo.",
+            "Dar tu opinión sobre un tema."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Identificar propósito y destinatario de un texto de medios.",
+            "Separar hechos de opiniones.",
+            "Detectar estereotipos, prejuicios y señales de información falsa."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un **medio de comunicación** hace llegar mensajes a muchas personas: diario, radio, televisión, sitios web y redes sociales. Todo mensaje tiene un **emisor**, un **destinatario** y un **propósito**, y fue construido eligiendo qué mostrar y qué dejar fuera."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Tres propósitos frecuentes",
+            "pie": "Un mismo texto puede combinar más de uno.",
+            "nodos": [
+              {
+                "titulo": "Informar",
+                "detalle": "Dar a conocer hechos"
+              },
+              {
+                "titulo": "Opinar",
+                "detalle": "Defender un punto de vista"
+              },
+              {
+                "titulo": "Persuadir",
+                "detalle": "Mover a comprar o actuar"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Preguntas base",
+          "parrafos": [
+            "¿Quién lo dice? ¿A quién? ¿Para qué? ¿Con qué pruebas? Hazlas ante cualquier mensaje."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Géneros",
+      "subtituloIndice": "Noticia, reportaje, carta y columna",
+      "textoVoz": "Cada género tiene una tarea distinta.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Qué esperar de cada texto"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Género",
+            "Propósito principal",
+            "Rasgos"
+          ],
+          "filas": [
+            [
+              "Noticia",
+              "Informar un hecho reciente",
+              "Titular, entrada y cuerpo; lenguaje objetivo"
+            ],
+            [
+              "Reportaje",
+              "Profundizar en un tema",
+              "Investigación, testimonios, datos e imágenes"
+            ],
+            [
+              "Carta al director",
+              "Dar la opinión de un lector",
+              "Breve, firmada, sobre un asunto público"
+            ],
+            [
+              "Columna de opinión",
+              "Argumentar un punto de vista",
+              "Firma de quien opina, tesis y argumentos"
+            ],
+            [
+              "Publicidad",
+              "Vender un producto o servicio",
+              "Eslogan, imagen atractiva, llamado a actuar"
+            ],
+            [
+              "Propaganda",
+              "Promover una idea o conducta",
+              "Mensaje social, político o de salud"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La **noticia** responde qué pasó, quiénes participaron, cuándo, dónde, cómo y por qué. Ordena la información de lo más importante a lo secundario. El **reportaje** puede partir con una escena o una pregunta y se toma más espacio para explicar causas y consecuencias."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Un texto cuenta con entrevistas y gráficos por qué bajó la población de abejas en una región. ¿Qué género es?",
+          "respuesta": "Un **reportaje**: no solo informa un hecho, sino que investiga sus causas con fuentes y recursos visuales."
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Propósito explícito e implícito",
+      "subtituloIndice": "Lo que dice y lo que busca",
+      "textoVoz": "Algunos textos declaran su intención; otros la disimulan.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Dos niveles"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El propósito **explícito** está declarado: «Infórmate sobre la campaña». El **implícito** no se dice, pero se deduce de las palabras elegidas, las imágenes y lo que se omite. Un artículo que parece informar puede en realidad promocionar una marca."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Aviso modelo",
+          "parrafos": [
+            "Imagen: un grupo de jóvenes sonrientes en la playa, todos con la misma bebida en la mano.",
+            "Texto: «Verano Chispa. Los que la pasan bien ya la eligieron»."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Desarmar el aviso",
+          "enunciado": "¿Qué dice y qué sugiere?",
+          "pasos": [
+            "**Explícito:** existe una bebida llamada Chispa.",
+            "**Implícito:** si la tomas, tendrás amigos y diversión.",
+            "**Recurso:** apela al deseo de pertenecer a un grupo; no entrega ningún dato sobre la bebida.",
+            "**Evaluación:** persuade con emociones, no con razones sobre el producto."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Recurso persuasivo",
+            "Cómo actúa"
+          ],
+          "filas": [
+            [
+              "Eslogan",
+              "Frase corta y fácil de recordar"
+            ],
+            [
+              "Apelación emocional",
+              "Alegría, miedo, orgullo o ternura"
+            ],
+            [
+              "Testimonio de famosos",
+              "Traspasa prestigio al producto"
+            ],
+            [
+              "Imperativo",
+              "Pide actuar: prueba, ven, llama"
+            ],
+            [
+              "Hipérbole",
+              "Exagera cualidades: la mejor del universo"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Hechos y opiniones",
+      "subtituloIndice": "Separar lo comprobable",
+      "textoVoz": "Un hecho se puede verificar. Una opinión expresa lo que alguien piensa.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Dos clases de afirmaciones"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un **hecho** puede comprobarse con datos, documentos u observación. Una **opinión** es un juicio personal: puede estar bien fundamentada, pero otra persona puede pensar distinto. Los **modalizadores** son palabras que revelan la actitud del emisor."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Hecho",
+            "Opinión",
+            "Marca que delata la opinión"
+          ],
+          "filas": [
+            [
+              "La biblioteca abre a las 9.",
+              "La biblioteca abre demasiado tarde.",
+              "demasiado"
+            ],
+            [
+              "Ayer llovió en Temuco.",
+              "Ayer hizo un tiempo horrible.",
+              "horrible"
+            ],
+            [
+              "El curso tiene 32 estudiantes.",
+              "Creo que el curso es muy numeroso.",
+              "creo que, muy"
+            ],
+            [
+              "El alcalde anunció una obra.",
+              "Por fin el alcalde hizo algo útil.",
+              "por fin, útil"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Otras marcas de opinión: «en mi opinión», «me parece», «lamentablemente», «sin duda», «debería». Ojo: «sin duda» suena seguro, pero no prueba nada."
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Creer que una cifra convierte todo en hecho. «El 90 % de la gente está feliz» solo vale si se sabe **quién midió, a cuántas personas y cómo**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Leer una noticia",
+      "subtituloIndice": "Estructura y lenguaje",
+      "textoVoz": "Una buena noticia se entiende desde la primera línea.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Noticia modelo"
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Estudiantes recuperan humedal en la comuna",
+          "parrafos": [
+            "Un grupo de 45 alumnos de la escuela Los Aromos retiró este sábado 300 kilos de basura del humedal El Junco.",
+            "La jornada, apoyada por la municipalidad, duró cuatro horas. Según la profesora Paula Riquelme, a cargo de la actividad, se repetirá en marzo.",
+            "El lugar sirve de refugio a aves migratorias y en los últimos años recibía escombros."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Parte",
+            "En el ejemplo",
+            "Función"
+          ],
+          "filas": [
+            [
+              "Titular",
+              "Estudiantes recuperan humedal",
+              "Resume y atrae"
+            ],
+            [
+              "Entrada",
+              "Primer párrafo",
+              "Qué, quiénes, cuándo, dónde, cuánto"
+            ],
+            [
+              "Cuerpo",
+              "Párrafos siguientes",
+              "Detalles, fuentes y contexto"
+            ]
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿El titular podría ser «Heroicos niños salvan la naturaleza»? ¿Qué cambiaría?",
+          "respuesta": "Dejaría de ser neutro: «heroicos» y «salvan» **opinan y exageran**. La noticia mostraba una limpieza concreta, no una salvación."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Compara cómo dos medios tratan el mismo hecho: qué ponen en el titular, a quién citan y qué fotografía eligen. Las diferencias revelan un **punto de vista**."
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Cartas y columnas",
+      "subtituloIndice": "Opinión con argumentos",
+      "textoVoz": "Opinar en público exige dar razones.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Texto de opinión"
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Carta modelo",
+          "parrafos": [
+            "Señor director: En nuestro barrio no hay un solo basurero en seis cuadras.",
+            "Los vecinos terminan dejando bolsas en las esquinas y los perros las rompen. Pido a la municipalidad instalar al menos tres puntos limpios antes del invierno.",
+            "Atentamente, Rodrigo Paillal."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Componente",
+            "En la carta"
+          ],
+          "filas": [
+            [
+              "Tema",
+              "La basura en el barrio"
+            ],
+            [
+              "Tesis u opinión",
+              "Hacen falta puntos limpios"
+            ],
+            [
+              "Argumento",
+              "Sin basureros, las bolsas quedan en la calle"
+            ],
+            [
+              "Petición",
+              "Instalar tres antes del invierno"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Evaluar el argumento",
+          "enunciado": "¿Es convincente la carta?",
+          "pasos": [
+            "Parte de un **dato observable**: no hay basureros en seis cuadras.",
+            "Muestra una **consecuencia** concreta: bolsas rotas en las esquinas.",
+            "La petición se relaciona con el problema. Sería más fuerte con una cifra o una fotografía."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Al evaluar una columna, revisa si los argumentos **sostienen** la tesis, si hay datos o solo insultos y si considera posiciones contrarias."
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Estereotipos y prejuicios",
+      "subtituloIndice": "Mirar cómo se representa a las personas",
+      "textoVoz": "La publicidad y los medios simplifican a menudo a grupos enteros.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Representaciones"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un **estereotipo** es una imagen fija y simplificada de un grupo: supone que todos sus miembros son iguales. Un **prejuicio** es un juicio formado antes de conocer, generalmente desfavorable. Ambos se refuerzan cuando se repiten sin cuestionarlos."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Tipo",
+            "Ejemplo en un aviso",
+            "Pregunta crítica"
+          ],
+          "filas": [
+            [
+              "De género",
+              "Solo mujeres limpiando la casa",
+              "¿Por qué no participa un hombre?"
+            ],
+            [
+              "Etario",
+              "Ancianos que no entienden un celular",
+              "¿Todas las personas mayores son así?"
+            ],
+            [
+              "De origen o apariencia",
+              "El éxito siempre con un mismo tipo físico",
+              "¿Quiénes quedan invisibles?"
+            ],
+            [
+              "Económico",
+              "Quien tiene menos aparece como ignorante",
+              "¿Qué relación hay entre dinero y saber?"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Analizar un aviso",
+          "enunciado": "Aviso de juguetes: «Para ellos, construir. Para ellas, cuidar».",
+          "pasos": [
+            "Asigna actividades distintas según el género.",
+            "Sugiere que construir no es cosa de niñas ni cuidar de niños.",
+            "Alternativa: mostrar a niñas y niños eligiendo cualquiera de los dos juegos."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Información falsa",
+      "subtituloIndice": "Verificar antes de compartir",
+      "textoVoz": "Un mensaje atractivo puede ser falso.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Señales de alerta"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Titular alarmante o con muchas mayúsculas.",
+            "No indica autor, fecha ni fuente.",
+            "Ningún otro medio confiable lo publica.",
+            "La imagen está sacada de otro contexto.",
+            "Pide compartir con urgencia."
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Cómo verificar",
+            "pie": "Cuatro pasos antes de reenviar.",
+            "pasos": [
+              {
+                "etiqueta": "Paso 1",
+                "expresion": "Fuente",
+                "detalle": "¿Quién publica?"
+              },
+              {
+                "etiqueta": "Paso 2",
+                "expresion": "Fecha",
+                "detalle": "¿Es actual?"
+              },
+              {
+                "etiqueta": "Paso 3",
+                "expresion": "Contraste",
+                "detalle": "¿Qué dicen otros?"
+              },
+              {
+                "etiqueta": "Paso 4",
+                "expresion": "Decisión",
+                "detalle": "Compartir o no"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Recursos como el tamaño de la letra, los colores, la música, el encuadre de una foto o los gráficos también significan. Un gráfico cuyo eje no parte en cero puede hacer que una diferencia pequeña **parezca enorme**."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Recibes: «URGENTE: mañana se acaba el agua en todo Chile. Pásalo». ¿Qué haces?",
+          "respuesta": "**No compartir** hasta verificar. No tiene fuente, es alarmista y pide urgencia. Revisa medios confiables y canales oficiales."
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Práctica",
+      "subtituloIndice": "Aplica lo aprendido",
+      "textoVoz": "Responde en tu cuaderno antes de revisar.",
+      "bloques": [
+        {
+          "tipo": "recuadro",
+          "titulo": "Texto A",
+          "parrafos": [
+            "«Zapatillas Veloz. Corre como los campeones. El atleta que admiras ya no usa otra. ¡Consíguelas hoy!»"
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Texto B",
+          "parrafos": [
+            "«El municipio informó que la ciclovía de avenida Central tendrá 2 kilómetros. Las obras comenzarán en abril. A mi juicio, es la mejor decisión en años»."
+          ]
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "¿Cuál es el propósito del texto A?",
+            "Nombra dos recursos persuasivos de A.",
+            "¿Qué se sugiere de manera implícita en A?",
+            "Separa en B los hechos de la opinión.",
+            "¿Qué modalizador delata la opinión en B?",
+            "¿Qué revisarías para confiar en la información de B?"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 10,
+      "tituloCorto": "Respuestas",
+      "subtituloIndice": "Comprueba y sintetiza",
+      "textoVoz": "Revisa tus respuestas y sus razones.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "**Persuadir** para que se compren las zapatillas.",
+            "Respuesta posible: **testimonio de un atleta** y **verbo en imperativo** («consíguelas»).",
+            "Que al usarlas **rendirás como un campeón** y te parecerás al atleta.",
+            "Hechos: la ciclovía medirá 2 kilómetros y las obras parten en abril, según el municipio. Opinión: es la mejor decisión en años.",
+            "**«A mi juicio»** y el superlativo «la mejor».",
+            "La **fuente oficial**, la fecha y si otros medios confiables informan lo mismo."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Recuerda",
+            "Clave"
+          ],
+          "filas": [
+            [
+              "Propósito",
+              "Explícito e implícito"
+            ],
+            [
+              "Hecho",
+              "Se puede comprobar"
+            ],
+            [
+              "Opinión",
+              "Juicio con marcas"
+            ],
+            [
+              "Estereotipo",
+              "Imagen simplificada"
+            ],
+            [
+              "Verificar",
+              "Fuente, fecha, contraste"
+            ]
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia para el OA 9. Referencia de alcance: texto escolar Mineduc de la asignatura para 7.º."
+        }
+      ]
+    }
+  ]
+}

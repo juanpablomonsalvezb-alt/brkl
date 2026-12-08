@@ -1,0 +1,378 @@
+{
+  "id": "his-7b-oa21",
+  "oaId": "his-7b-oa21",
+  "curso": "7.º Básico",
+  "asignatura": "Historia, Geografía y Ciencias Sociales",
+  "capituloEtiqueta": "Capítulo 12 · Adaptarse y transformar el medio",
+  "fuenteMineduc": "Currículum Mineduc, Historia, Geografía y Ciencias Sociales 7.º Básico, OA 21. Referencia: texto del estudiante SM.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Para comenzar",
+      "subtituloIndice": "De qué trata y qué vas a lograr",
+      "textoVoz": "Cada civilización respondió a su entorno y, al hacerlo, lo cambió.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "12",
+          "etiquetaUnidad": "Historia · OA 21",
+          "titulo": "Adaptarse y transformar el medio"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Cada civilización respondió a su entorno y, al hacerlo, lo cambió."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Civilizaciones de los ríos y de Mesoamérica.",
+            "Leer un mapa de relieve y clima."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Reconocer adaptaciones al medio geográfico.",
+            "Explicar transformaciones del paisaje.",
+            "Analizar factores del ambiente y de la técnica."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El **medio geográfico** incluye relieve, clima, agua, suelo, flora y fauna. No determina por completo lo que hace una sociedad: ofrece posibilidades y límites que se enfrentan con técnica y organización."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 12.1 · Mapa del capítulo",
+            "pie": "Ideas que se conectan.",
+            "nodos": [
+              {
+                "titulo": "Adaptación",
+                "detalle": "Ajustarse a las condiciones"
+              },
+              {
+                "titulo": "Transformación",
+                "detalle": "Modificar el paisaje"
+              },
+              {
+                "titulo": "Técnica",
+                "detalle": "Herramientas y saberes"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "La relación es **de ida y vuelta**: el ambiente influye en la sociedad y la sociedad modifica el ambiente."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Ríos",
+      "subtituloIndice": "Controlar el agua",
+      "textoVoz": "En los grandes valles el riego fue decisivo.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Egipto y Mesopotamia"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El **Nilo** crecía cada año y dejaba un limo fértil en medio del desierto. Los egipcios ajustaron su calendario agrícola a la crecida y construyeron canales y estanques. En Mesopotamia las crecidas eran más irregulares y violentas, por lo que levantaron diques."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El riego continuo sin buen drenaje acumuló **sal** en algunos suelos mesopotámicos y redujo cosechas."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 12.2 · Intervenir tiene efectos",
+            "pie": "Una solución puede crear otro problema.",
+            "pasos": [
+              {
+                "etiqueta": "Problema",
+                "expresion": "poca lluvia",
+                "detalle": "se riega"
+              },
+              {
+                "etiqueta": "Solución",
+                "expresion": "canales",
+                "detalle": "más cosecha"
+              },
+              {
+                "etiqueta": "Efecto",
+                "expresion": "salinización",
+                "detalle": "suelo pobre"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Comparar",
+          "enunciado": "¿Por qué Egipto y Mesopotamia manejaron distinto el agua?",
+          "pasos": [
+            "El Nilo tenía una crecida más regular.",
+            "El Tigris y el Éufrates eran menos previsibles.",
+            "Cada ambiente pidió soluciones propias."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Mares y montañas",
+      "subtituloIndice": "Grecia y Roma",
+      "textoVoz": "El relieve y el mar orientaron la vida.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Grecia"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Grecia es montañosa, con poco suelo agrícola y costas recortadas. Esto favoreció polis separadas, el cultivo de vid y olivo en laderas, la navegación, el comercio y la fundación de colonias."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Roma"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los romanos modificaron intensamente el paisaje: abrieron caminos, construyeron puentes y acueductos, drenaron pantanos y parcelaron campos. También explotaron minas y bosques."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿El mar separa o une?",
+          "respuesta": "Puede hacer ambas cosas: es una barrera para quien no navega y una vía de comunicación para quien domina la navegación."
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "América",
+      "subtituloIndice": "Selvas, lagos y montañas",
+      "textoVoz": "Los pueblos americanos desarrollaron soluciones notables.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Técnicas"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Pueblo",
+            "Desafío",
+            "Respuesta"
+          ],
+          "filas": [
+            [
+              "Mayas",
+              "Selva y poca agua superficial en Yucatán",
+              "Cisternas, uso de cenotes, canales"
+            ],
+            [
+              "Aztecas",
+              "Lago",
+              "Chinampas y diques"
+            ],
+            [
+              "Incas",
+              "Pendientes andinas",
+              "Terrazas de cultivo y caminos"
+            ],
+            [
+              "Atacameños",
+              "Desierto",
+              "Riego en oasis"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Función de la terraza",
+          "enunciado": "¿Para qué sirve una terraza en una ladera?",
+          "pasos": [
+            "Crea superficies planas.",
+            "Frena el escurrimiento y la erosión.",
+            "Permite regar y cultivar en altura."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Europa medieval",
+      "subtituloIndice": "Ganar tierra al bosque",
+      "textoVoz": "La población creciente amplió los cultivos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Roturaciones"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Entre los siglos XI y XIII se talaron bosques y se desecaron pantanos para sembrar, proceso llamado **roturación**. En los Países Bajos se ganaron terrenos al mar con diques. Los molinos aprovecharon la energía del agua y del viento."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La expansión alimentó a más personas, pero redujo bosques que proveían leña, madera y caza."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 12.3 · Preguntas de análisis",
+            "pie": "Para cualquier paisaje.",
+            "nodos": [
+              {
+                "titulo": "Condición",
+                "detalle": "¿qué ofrece o limita?"
+              },
+              {
+                "titulo": "Respuesta",
+                "detalle": "¿qué técnica se usó?"
+              },
+              {
+                "titulo": "Cambio",
+                "detalle": "¿cómo quedó el paisaje?"
+              },
+              {
+                "titulo": "Efecto",
+                "detalle": "¿quién gana o pierde?"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Hoy",
+      "subtituloIndice": "Adaptación actual en Chile",
+      "textoVoz": "También hoy nos adaptamos al medio.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Casos"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En el norte se usan **atrapanieblas** y plantas desaladoras frente a la escasez de agua. En zonas sísmicas, las construcciones siguen normas **antisísmicas**. En el sur lluvioso las casas suelen tener techos inclinados."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Aplicar las preguntas",
+          "enunciado": "Atrapanieblas en la costa árida.",
+          "pasos": [
+            "Condición: poca lluvia pero niebla frecuente.",
+            "Respuesta: mallas que capturan gotas.",
+            "Cambio: se dispone de agua para riego y usos locales."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Creer que el ambiente obliga a una sola forma de vida. Pueblos distintos pueden responder de modos diferentes a condiciones parecidas."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Practica",
+      "subtituloIndice": "Ejercicios para aplicar",
+      "textoVoz": "Responde en tu cuaderno antes de mirar las respuestas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejercicios"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Responde con oraciones completas y apoya cada afirmación con un dato del capítulo."
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Explica la relación entre el Nilo y la agricultura egipcia.",
+            "¿Cómo influyó el relieve en Grecia?",
+            "Describe una técnica americana y el problema que resolvía.",
+            "¿Qué fue la roturación y qué costo tuvo?",
+            "Da un ejemplo actual de adaptación en Chile."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Antes de revisar",
+          "parrafos": [
+            "Escribe primero tu respuesta completa. Luego compárala y corrige con otro color."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Respuestas",
+      "subtituloIndice": "Revisión y síntesis",
+      "textoVoz": "Compara tus respuestas y repasa la síntesis.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "La crecida dejaba limo fértil y se aprovechaba con canales.",
+            "Favoreció polis separadas, navegación y cultivos de ladera.",
+            "Por ejemplo, terrazas para cultivar pendientes.",
+            "Despejar tierras para sembrar; se perdieron bosques.",
+            "Atrapanieblas o construcción antisísmica."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Síntesis"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Concepto",
+            "Para recordar"
+          ],
+          "filas": [
+            [
+              "Medio geográfico",
+              "Conjunto de condiciones naturales"
+            ],
+            [
+              "Adaptación",
+              "Ajuste de la sociedad"
+            ],
+            [
+              "Transformación",
+              "Cambio del paisaje"
+            ],
+            [
+              "Salinización",
+              "Acumulación de sal en el suelo"
+            ]
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia. Referencias de alcance: Currículum Mineduc de Historia, Geografía y Ciencias Sociales 7.º básico, OA 21, y texto del estudiante SM."
+        }
+      ]
+    }
+  ]
+}

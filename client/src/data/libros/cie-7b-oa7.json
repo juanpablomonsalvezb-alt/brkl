@@ -1,0 +1,479 @@
+{
+  "id": "cie-7b-oa7",
+  "oaId": "cie-7b-oa7",
+  "curso": "7.º Básico",
+  "asignatura": "Ciencias Naturales",
+  "capituloEtiqueta": "Las fuerzas en nuestro entorno",
+  "fuenteMineduc": "Referencia: Ciencias Naturales 7.º básico, texto del estudiante (Mineduc). Redacción, ejemplos y ejercicios propios.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Inicio",
+      "subtituloIndice": "Qué vas a aprender",
+      "textoVoz": "Las fuerzas en nuestro entorno. Caminar, estirar un elástico o soltar una piedra son efectos de fuerzas. Aprenderás a investigarlos midiendo.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "7",
+          "etiquetaUnidad": "Ciencias Naturales",
+          "titulo": "Las fuerzas en nuestro entorno"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Caminar, estirar un elástico o soltar una piedra son efectos de fuerzas. Aprenderás a investigarlos midiendo."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Los objetos pueden moverse o estar quietos.",
+            "Empujar y tirar cambia cosas.",
+            "Una balanza mide masa."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Reconocer los efectos de una fuerza.",
+            "Distinguir fuerza gravitacional, de roce y elástica.",
+            "Planificar una investigación experimental con variables."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Una **fuerza** es una interacción entre dos cuerpos. No se ve, pero se reconoce por lo que provoca. Siempre hay alguien que la ejerce y alguien que la recibe: tu pie sobre el balón, la Tierra sobre una manzana."
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Efectos",
+      "subtituloIndice": "Qué hace una fuerza",
+      "textoVoz": "Una fuerza puede deformar o cambiar el movimiento.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Qué hace una fuerza"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Efecto",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              "Iniciar un movimiento",
+              "Patear una pelota quieta"
+            ],
+            [
+              "Detener o frenar",
+              "Atajar un penal"
+            ],
+            [
+              "Cambiar la dirección",
+              "Golpear una pelota con una raqueta"
+            ],
+            [
+              "Deformar",
+              "Aplastar plasticina"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Las fuerzas se miden en **newton (N)** con un instrumento llamado **dinamómetro**. Para describirlas se usa una flecha o **vector**: su largo indica la intensidad, su punta el sentido y su línea la dirección."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Hay fuerzas **de contacto**, como un empujón, y fuerzas **a distancia**, como la gravedad o el magnetismo. Cuando dos fuerzas iguales actúan en sentidos opuestos sobre un cuerpo se **equilibran** y su estado de movimiento no cambia."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Un libro descansa sobre la mesa. ¿Actúan fuerzas sobre él?",
+          "respuesta": "Sí: la Tierra lo atrae hacia abajo y la mesa lo sostiene hacia arriba. Ambas se equilibran."
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Gravedad",
+      "subtituloIndice": "Fuerza gravitacional y peso",
+      "textoVoz": "La Tierra atrae a los cuerpos hacia su centro.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Fuerza gravitacional y peso"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La **fuerza gravitacional** es una atracción entre cuerpos que tienen masa. Es mayor cuando las masas son grandes y disminuye cuando los cuerpos se alejan. La que ejerce un planeta sobre un objeto se llama **peso**."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Peso",
+          "parrafos": [
+            "peso (N) = masa (kg) × g",
+            "Cerca de la superficie terrestre g es aproximadamente 9,8 N/kg."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo resuelto",
+          "enunciado": "¿Cuánto pesa una mochila de 5 kg en la Tierra?",
+          "pasos": [
+            "peso = 5 × 9,8.",
+            "El peso es 49 N."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Lugar",
+            "g aproximada (N/kg)",
+            "Peso de 10 kg"
+          ],
+          "filas": [
+            [
+              "Tierra",
+              "9,8",
+              "98 N"
+            ],
+            [
+              "Luna",
+              "1,6",
+              "16 N"
+            ],
+            [
+              "Marte",
+              "3,7",
+              "37 N"
+            ]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Masa y peso no son lo mismo",
+          "parrafos": [
+            "La masa es la cantidad de materia y no cambia de un planeta a otro. El peso es una fuerza y sí cambia."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Roce",
+      "subtituloIndice": "Fuerza de roce",
+      "textoVoz": "El roce se opone al deslizamiento entre superficies.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Fuerza de roce"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La **fuerza de roce** o fricción aparece entre superficies en contacto y actúa en sentido contrario al deslizamiento. Depende de **qué tan ásperas** son las superficies y de **cuánto se aprietan** una contra otra."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "También existe roce con el aire y con el agua. Los autos, peces y ciclistas con formas alargadas lo reducen."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Roce útil",
+            "Roce que conviene reducir"
+          ],
+          "filas": [
+            [
+              "Frenos de una bicicleta",
+              "Piezas de un motor (se usa aceite)"
+            ],
+            [
+              "Suela de las zapatillas",
+              "Cadena seca de la bicicleta"
+            ],
+            [
+              "Escribir con lápiz",
+              "Esquí sobre la nieve (se encera)"
+            ]
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué es fácil resbalar en el hielo?",
+          "respuesta": "Porque el roce entre la suela y el hielo es muy pequeño."
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Elástica",
+      "subtituloIndice": "Fuerza elástica",
+      "textoVoz": "Un resorte estirado intenta recuperar su forma.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Fuerza elástica"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un cuerpo **elástico** recupera su forma cuando dejas de deformarlo. Mientras está estirado o comprimido ejerce una **fuerza elástica** contraria a la deformación."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En un resorte, dentro de su **límite elástico**, el estiramiento es proporcional a la fuerza aplicada. Esta regularidad se llama **ley de Hooke** y es la base del dinamómetro."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Fuerza aplicada (N)",
+            "Estiramiento (cm)"
+          ],
+          "filas": [
+            [
+              "1",
+              "2"
+            ],
+            [
+              "2",
+              "4"
+            ],
+            [
+              "3",
+              "6"
+            ],
+            [
+              "5",
+              "10"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo resuelto",
+          "enunciado": "Con la tabla, ¿cuánto se estira con 4 N?",
+          "pasos": [
+            "Cada newton estira 2 cm.",
+            "4 × 2 = 8 cm."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Límite",
+          "parrafos": [
+            "Si se sobrepasa el límite elástico, el resorte queda deformado y la proporción deja de cumplirse."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Investigar",
+      "subtituloIndice": "Planificar un experimento",
+      "textoVoz": "Una investigación parte con una pregunta medible.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Planificar un experimento"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 7.1 · Ruta de la investigación",
+            "pie": "Cada paso prepara el siguiente.",
+            "pasos": [
+              {
+                "etiqueta": "Preguntar",
+                "expresion": "¿qué influye?",
+                "detalle": "una pregunta que se pueda medir"
+              },
+              {
+                "etiqueta": "Suponer",
+                "expresion": "hipótesis",
+                "detalle": "una respuesta posible y comprobable"
+              },
+              {
+                "etiqueta": "Probar",
+                "expresion": "experimento",
+                "detalle": "cambiar una sola variable"
+              },
+              {
+                "etiqueta": "Concluir",
+                "expresion": "evidencia",
+                "detalle": "comparar datos con la hipótesis"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Pregunta de ejemplo: ¿influye el tipo de superficie en la fuerza necesaria para arrastrar un bloque?"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Variable",
+            "Decisión"
+          ],
+          "filas": [
+            [
+              "Independiente",
+              "Superficie: madera, lija, género"
+            ],
+            [
+              "Dependiente",
+              "Lectura del dinamómetro en N"
+            ],
+            [
+              "Controladas",
+              "Mismo bloque, tirar lento y parejo, superficie horizontal"
+            ]
+          ]
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Engancha el dinamómetro al bloque.",
+            "Tira con rapidez constante y anota la lectura.",
+            "Repite tres veces en cada superficie.",
+            "Calcula el promedio."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Analizar",
+      "subtituloIndice": "Registrar y analizar datos",
+      "textoVoz": "El promedio reduce el efecto de errores de lectura.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Registrar y analizar datos"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Superficie",
+            "Medición 1",
+            "Medición 2",
+            "Medición 3",
+            "Promedio"
+          ],
+          "filas": [
+            [
+              "Madera",
+              "2,0 N",
+              "2,2 N",
+              "2,1 N",
+              "2,1 N"
+            ],
+            [
+              "Género",
+              "2,8 N",
+              "3,0 N",
+              "2,9 N",
+              "2,9 N"
+            ],
+            [
+              "Lija",
+              "4,1 N",
+              "3,9 N",
+              "4,0 N",
+              "4,0 N"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los datos muestran que se necesitó más fuerza sobre la lija. La conclusión es que, para este bloque, una superficie más áspera produce **más roce**."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Una buena conclusión",
+          "parrafos": [
+            "Responde la pregunta inicial.",
+            "Cita los datos como evidencia.",
+            "Reconoce limitaciones: por ejemplo, la dificultad de tirar siempre con la misma rapidez."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Qué harías para estudiar el efecto del peso del bloque?",
+          "respuesta": "Usar la misma superficie y agregar masas sobre el bloque, midiendo la fuerza en cada caso."
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Practica",
+      "subtituloIndice": "Ejercicios",
+      "textoVoz": "Resuelve los ejercicios antes de mirar las respuestas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejercicios para ti"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Responde en tu cuaderno sin mirar las páginas anteriores. Después revisa."
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Nombra tres efectos que puede tener una fuerza y da un ejemplo de cada uno.",
+            "Calcula el peso en la Tierra de un objeto de 12 kg (g = 9,8 N/kg).",
+            "¿Qué cambia y qué se mantiene si ese objeto se lleva a la Luna?",
+            "Señala dos factores que influyen en el roce.",
+            "Un resorte se estira 3 cm con 1 N. ¿Cuánto se estira con 4 N, sin superar su límite?",
+            "Quieres saber si la forma de un papel influye en el tiempo que tarda en caer. Indica las variables independiente, dependiente y una controlada."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Respuestas",
+      "subtituloIndice": "Respuestas y errores comunes",
+      "textoVoz": "Compara tus respuestas y revisa los errores frecuentes.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Por ejemplo: iniciar movimiento (patear), frenar (atajar), deformar (amasar).",
+            "117,6 N.",
+            "Se mantiene la masa (12 kg); disminuye el peso.",
+            "La aspereza de las superficies y la fuerza con que se presionan.",
+            "12 cm.",
+            "Independiente: forma del papel. Dependiente: tiempo de caída. Controlada: masa del papel o altura."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Errores frecuentes",
+          "parrafos": [
+            "Decir que el peso se mide en kilogramos: se mide en newton.",
+            "Pensar que si algo está quieto no actúan fuerzas sobre él."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Para recordar",
+          "parrafos": [
+            "Las fuerzas deforman o cambian el movimiento.",
+            "Gravedad atrae, roce se opone al deslizamiento, la elástica recupera la forma.",
+            "En un experimento se cambia una variable a la vez."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Referencia: Ciencias Naturales 7.º básico, texto del estudiante (Mineduc). Redacción, ejemplos y ejercicios propios."
+        }
+      ]
+    }
+  ]
+}

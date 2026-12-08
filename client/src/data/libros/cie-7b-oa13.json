@@ -1,0 +1,435 @@
+{
+  "id": "cie-7b-oa13",
+  "oaId": "cie-7b-oa13",
+  "curso": "7.º Básico",
+  "asignatura": "Ciencias Naturales",
+  "capituloEtiqueta": "El comportamiento de los gases",
+  "fuenteMineduc": "Referencia: Ciencias Naturales 7.º básico, texto del estudiante (Mineduc). Redacción, ejemplos y ejercicios propios.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Inicio",
+      "subtituloIndice": "Qué vas a aprender",
+      "textoVoz": "El comportamiento de los gases. Una pelota se endurece al inflarla y un globo cambia de tamaño con el calor. El modelo de partículas explica por qué.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "13",
+          "etiquetaUnidad": "Ciencias Naturales",
+          "titulo": "El comportamiento de los gases"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Una pelota se endurece al inflarla y un globo cambia de tamaño con el calor. El modelo de partículas explica por qué."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Los gases ocupan todo el recipiente.",
+            "La materia está formada por partículas.",
+            "El termómetro mide la temperatura."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Describir un gas con presión, volumen y temperatura.",
+            "Aplicar las leyes de Boyle, Charles y Gay-Lussac.",
+            "Explicar situaciones cotidianas con el modelo cinético."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un gas no tiene forma propia ni volumen fijo. Se puede **comprimir** y **expandir**, algo que casi no ocurre con líquidos y sólidos. Para entenderlo imaginamos lo que no se ve: sus partículas."
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Modelo",
+      "subtituloIndice": "Modelo cinético de los gases",
+      "textoVoz": "El gas se imagina como partículas en movimiento.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Modelo cinético de los gases"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un **gas ideal** es un modelo simplificado. Supone que las partículas son diminutas comparadas con la distancia que las separa, que se mueven sin descanso en línea recta, que no se atraen entre sí y que sus choques no hacen perder energía en total."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 13.1 · Tres variables",
+            "pie": "Con ellas se describe una cantidad fija de gas.",
+            "nodos": [
+              {
+                "titulo": "Presión (P)",
+                "detalle": "Choques contra las paredes; se mide en atm o Pa"
+              },
+              {
+                "titulo": "Volumen (V)",
+                "detalle": "Espacio del recipiente; en L o mL"
+              },
+              {
+                "titulo": "Temperatura (T)",
+                "detalle": "Rapidez media de las partículas; en kelvin"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La **temperatura** indica cuánta energía de movimiento tienen en promedio las partículas: más caliente significa partículas más rápidas. La **presión** aparece porque millones de partículas golpean las paredes."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué un olor se siente al otro lado de la sala?",
+          "respuesta": "Porque las partículas se mueven en todas direcciones y se difunden entre las del aire."
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Kelvin",
+      "subtituloIndice": "La escala Kelvin",
+      "textoVoz": "En las leyes de los gases la temperatura va en kelvin.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "La escala Kelvin"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La escala **Kelvin** comienza en el **cero absoluto**, el punto en que el movimiento de las partículas sería el mínimo posible. Por eso no tiene valores negativos."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Conversión",
+          "parrafos": [
+            "T(K) = t(°C) + 273",
+            "t(°C) = T(K) − 273"
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Situación",
+            "°C",
+            "K"
+          ],
+          "filas": [
+            [
+              "Agua se congela",
+              "0",
+              "273"
+            ],
+            [
+              "Sala de clases",
+              "20",
+              "293"
+            ],
+            [
+              "Agua hierve al nivel del mar",
+              "100",
+              "373"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo resuelto",
+          "enunciado": "Un gas está a 27 °C. Exprésalo en kelvin.",
+          "pasos": [
+            "Suma 273: 27 + 273 = 300.",
+            "La temperatura es 300 K."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Cuidado",
+          "parrafos": [
+            "Duplicar los grados Celsius no duplica la temperatura en kelvin. De 10 °C a 20 °C se pasa de 283 K a 293 K."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Boyle",
+      "subtituloIndice": "Ley de Boyle",
+      "textoVoz": "A temperatura constante, presión y volumen varían en sentido contrario.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ley de Boyle"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Si la temperatura y la cantidad de gas no cambian, al **reducir el volumen** las partículas chocan más seguido con las paredes y la presión **aumenta**. Son magnitudes inversamente proporcionales."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Ley de Boyle",
+          "parrafos": [
+            "P₁ · V₁ = P₂ · V₂"
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "P (atm)",
+            "V (L)",
+            "P · V"
+          ],
+          "filas": [
+            [
+              "1",
+              "12",
+              "12"
+            ],
+            [
+              "2",
+              "6",
+              "12"
+            ],
+            [
+              "3",
+              "4",
+              "12"
+            ],
+            [
+              "4",
+              "3",
+              "12"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo resuelto",
+          "enunciado": "Una jeringa tapada tiene 40 mL a 1 atm. Se comprime hasta 10 mL.",
+          "pasos": [
+            "Escribe: 1 · 40 = P₂ · 10.",
+            "Despeja: P₂ = 40 ÷ 10 = 4 atm."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Ocurre cuando empujas el émbolo de un inflador o cuando una burbuja sube desde el fondo de una piscina y crece porque disminuye la presión."
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Charles",
+      "subtituloIndice": "Ley de Charles",
+      "textoVoz": "A presión constante, el volumen acompaña a la temperatura.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ley de Charles"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Al calentar un gas en un recipiente que puede agrandarse, las partículas se mueven más rápido y empujan las paredes hacia afuera. El volumen **aumenta en la misma proporción** que la temperatura en kelvin."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Ley de Charles",
+          "parrafos": [
+            "V₁ / T₁ = V₂ / T₂"
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo resuelto",
+          "enunciado": "Un globo de 3 L está a 300 K. Se calienta a 400 K.",
+          "pasos": [
+            "3 / 300 = V₂ / 400.",
+            "V₂ = 3 · 400 ÷ 300 = 4 L."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Por eso una botella plástica vacía y cerrada se arruga dentro del refrigerador: el aire interior se enfría y ocupa menos espacio."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Qué le pasa a un globo aerostático al calentar su aire?",
+          "respuesta": "El aire se expande, parte sale por la abertura y el aire que queda es menos denso que el exterior, por eso el globo sube."
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Gay-Lussac",
+      "subtituloIndice": "Ley de Gay-Lussac",
+      "textoVoz": "A volumen constante, la presión acompaña a la temperatura.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ley de Gay-Lussac"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En un recipiente **rígido** el gas no puede expandirse. Al calentarlo, los choques son más frecuentes y más fuertes, así que la presión sube."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Ley de Gay-Lussac",
+          "parrafos": [
+            "P₁ / T₁ = P₂ / T₂"
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo resuelto",
+          "enunciado": "Un envase rígido tiene 2 atm a 250 K. Llega a 500 K.",
+          "pasos": [
+            "2 / 250 = P₂ / 500.",
+            "P₂ = 2 · 500 ÷ 250 = 4 atm."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Seguridad",
+          "parrafos": [
+            "Los aerosoles no deben arrojarse al fuego ni dejarse al sol: la presión interior puede romper el envase."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La olla a presión usa la misma idea: al impedir que escape el vapor, la presión sube y el agua hierve a más de 100 °C, de modo que los alimentos se cuecen antes."
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Elegir",
+      "subtituloIndice": "Elegir la ley e investigar",
+      "textoVoz": "Primero identifica qué variable permanece constante.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Elegir la ley e investigar"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Se mantiene constante",
+            "Cambian",
+            "Ley"
+          ],
+          "filas": [
+            [
+              "Temperatura",
+              "P y V (inversa)",
+              "Boyle"
+            ],
+            [
+              "Presión",
+              "V y T (directa)",
+              "Charles"
+            ],
+            [
+              "Volumen",
+              "P y T (directa)",
+              "Gay-Lussac"
+            ]
+          ]
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Anota los datos e indica la incógnita.",
+            "Reconoce la variable constante.",
+            "Convierte la temperatura a kelvin.",
+            "Reemplaza, despeja y revisa si el resultado tiene sentido."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En un experimento escolar puedes colocar un globo en la boca de una botella y sumergirla en agua caliente y luego en agua con hielo. Cambias la temperatura, observas el tamaño del globo y mantienes la misma botella y cantidad de aire."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "En ese experimento, ¿cuál es la variable dependiente?",
+          "respuesta": "El volumen o tamaño del globo."
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Practica",
+      "subtituloIndice": "Ejercicios",
+      "textoVoz": "Resuelve los ejercicios antes de mirar las respuestas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejercicios para ti"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Responde en tu cuaderno sin mirar las páginas anteriores. Después revisa."
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Convierte 77 °C a kelvin y 200 K a grados Celsius.",
+            "Un gas ocupa 8 L a 2 atm. ¿Qué presión tendrá a 4 L, con temperatura constante?",
+            "Un gas ocupa 5 L a 250 K. ¿Qué volumen tendrá a 350 K, con presión constante?",
+            "Un tanque rígido está a 3 atm y 300 K. ¿Qué presión alcanza a 360 K?",
+            "Explica con partículas por qué sube la presión al comprimir un gas.",
+            "¿Qué ley explica que un neumático marque más presión después de un viaje largo?"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Respuestas",
+      "subtituloIndice": "Respuestas y errores comunes",
+      "textoVoz": "Compara tus respuestas y revisa los errores frecuentes.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "350 K y −73 °C.",
+            "2 · 8 = P₂ · 4, entonces P₂ = 4 atm.",
+            "V₂ = 5 · 350 ÷ 250 = 7 L.",
+            "P₂ = 3 · 360 ÷ 300 = 3,6 atm.",
+            "Hay menos espacio y las partículas chocan con las paredes más veces cada segundo.",
+            "Gay-Lussac, considerando que el volumen del neumático casi no cambia."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Errores frecuentes",
+          "parrafos": [
+            "Usar grados Celsius en las fórmulas.",
+            "Pensar que las partículas se agrandan con el calor: lo que aumenta es la distancia entre ellas y su rapidez."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Para recordar",
+          "parrafos": [
+            "Boyle: T constante, P·V no cambia.",
+            "Charles: P constante, V/T no cambia.",
+            "Gay-Lussac: V constante, P/T no cambia."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Referencia: Ciencias Naturales 7.º básico, texto del estudiante (Mineduc). Redacción, ejemplos y ejercicios propios."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,518 @@
+{
+  "id": "cie-7b-oa14",
+  "oaId": "cie-7b-oa14",
+  "curso": "7.º Básico",
+  "asignatura": "Ciencias Naturales",
+  "capituloEtiqueta": "Sustancias puras y mezclas",
+  "fuenteMineduc": "Referencia: Ciencias Naturales 7.º básico, texto del estudiante (Mineduc). Redacción, ejemplos y ejercicios propios.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Inicio",
+      "subtituloIndice": "Qué vas a aprender",
+      "textoVoz": "Sustancias puras y mezclas. Casi todo lo que tocas, respiras o comes es materia combinada. Aprenderás a clasificarla y a separar sus componentes.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "14",
+          "etiquetaUnidad": "Ciencias Naturales",
+          "titulo": "Sustancias puras y mezclas"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Casi todo lo que tocas, respiras o comes es materia combinada. Aprenderás a clasificarla y a separar sus componentes."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "La materia tiene masa y ocupa un lugar.",
+            "Existen sólidos, líquidos y gases.",
+            "Algunas cosas se disuelven en agua."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Distinguir sustancias puras de mezclas.",
+            "Reconocer elementos y compuestos.",
+            "Elegir un método para separar una mezcla."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Piensa en un vaso de agua con sal. A simple vista parece una sola cosa, pero adentro hay **dos materiales** que conviven y que podrías volver a separar. Clasificar la materia consiste justamente en preguntarse cuántos componentes tiene y cómo están unidos."
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Clasificación",
+      "subtituloIndice": "Dos grandes grupos",
+      "textoVoz": "La materia se divide en sustancias puras y mezclas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Dos grandes grupos"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Una **sustancia pura** tiene una composición fija: en cualquier muestra encontrarás lo mismo y en la misma proporción. Por eso posee propiedades características, como una temperatura de ebullición o una densidad propias."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Una **mezcla** reúne dos o más sustancias que **conservan su identidad**. Sus proporciones pueden variar: una limonada puede quedar más dulce o más ácida y sigue siendo limonada."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 14.1 · Mapa de la materia",
+            "pie": "Parte siempre preguntando si hay una o varias sustancias.",
+            "nodos": [
+              {
+                "titulo": "Sustancia pura",
+                "detalle": "Composición fija: elemento o compuesto"
+              },
+              {
+                "titulo": "Mezcla",
+                "detalle": "Composición variable: homogénea o heterogénea"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Muestra",
+            "Grupo",
+            "Razón"
+          ],
+          "filas": [
+            [
+              "Cobre de un cable",
+              "Sustancia pura",
+              "Un solo tipo de átomo"
+            ],
+            [
+              "Agua destilada",
+              "Sustancia pura",
+              "Un solo compuesto"
+            ],
+            [
+              "Aire",
+              "Mezcla",
+              "Varios gases en proporción variable"
+            ],
+            [
+              "Cazuela",
+              "Mezcla",
+              "Se ven ingredientes distintos"
+            ]
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿El agua de la llave es una sustancia pura?",
+          "respuesta": "No. Trae sales y gases disueltos, así que es una mezcla, aunque se vea transparente."
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Elementos",
+      "subtituloIndice": "Elementos y compuestos",
+      "textoVoz": "Las sustancias puras pueden ser elementos o compuestos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Elementos y compuestos"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un **elemento** está formado por una sola clase de átomos y no se puede descomponer en materiales más simples mediante reacciones químicas. Ejemplos: hierro (Fe), oxígeno (O₂), carbono (C) y oro (Au)."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un **compuesto** une átomos de elementos diferentes en una proporción fija. El agua (H₂O) siempre tiene dos átomos de hidrógeno por cada átomo de oxígeno. Sus propiedades no se parecen a las de los elementos que la forman."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Compuesto",
+            "Fórmula",
+            "Elementos que lo forman"
+          ],
+          "filas": [
+            [
+              "Sal de mesa",
+              "NaCl",
+              "Sodio y cloro"
+            ],
+            [
+              "Dióxido de carbono",
+              "CO₂",
+              "Carbono y oxígeno"
+            ],
+            [
+              "Glucosa",
+              "C₆H₁₂O₆",
+              "Carbono, hidrógeno y oxígeno"
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Cómo reconocerlos en una fórmula",
+          "parrafos": [
+            "Si aparece un solo símbolo químico (N₂, Al), es un elemento.",
+            "Si aparecen dos o más símbolos distintos (NH₃, CaO), es un compuesto. Una mayúscula marca el inicio de cada símbolo."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo resuelto",
+          "enunciado": "Clasifica He, CO y Co.",
+          "pasos": [
+            "He: un solo símbolo, es un elemento (helio).",
+            "CO: dos mayúsculas, carbono y oxígeno: compuesto.",
+            "Co: una mayúscula y una minúscula, un solo símbolo: elemento (cobalto)."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Mezclas",
+      "subtituloIndice": "Homogéneas y heterogéneas",
+      "textoVoz": "Las mezclas se distinguen por su aspecto uniforme o no.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Homogéneas y heterogéneas"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En una **mezcla homogénea** o **disolución** no se distinguen las partes, ni siquiera con una lupa: tiene el mismo aspecto en todos sus puntos. El **soluto** es el componente disuelto, generalmente en menor cantidad, y el **disolvente** es el que lo disuelve."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En una **mezcla heterogénea** se pueden reconocer zonas o partes distintas, como en una ensalada, el agua con arena o el aceite sobre el vinagre."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Disolución",
+            "Soluto",
+            "Disolvente"
+          ],
+          "filas": [
+            [
+              "Suero fisiológico",
+              "Sal",
+              "Agua"
+            ],
+            [
+              "Bebida con gas",
+              "Azúcar y dióxido de carbono",
+              "Agua"
+            ],
+            [
+              "Bronce",
+              "Estaño",
+              "Cobre"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Las disoluciones no son solo líquidas: el aire es una disolución gaseosa y el bronce es una disolución sólida, llamada **aleación**."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Agitas arena en agua y queda turbia. ¿Es homogénea?",
+          "respuesta": "No. Si la dejas reposar, la arena baja al fondo. Es una mezcla heterogénea."
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Separación 1",
+      "subtituloIndice": "Separar mezclas heterogéneas",
+      "textoVoz": "Algunas mezclas se separan por tamaño, densidad o magnetismo.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Separar mezclas heterogéneas"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Separar una mezcla es un **cambio físico**: no se crean sustancias nuevas. El truco es aprovechar una propiedad en que los componentes sean distintos."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Método",
+            "Propiedad que aprovecha",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              "Tamizado",
+              "Tamaño de granos sólidos",
+              "Harina y grumos"
+            ],
+            [
+              "Filtración",
+              "Sólido que no se disuelve en un líquido",
+              "Café de grano"
+            ],
+            [
+              "Decantación",
+              "Diferencia de densidad",
+              "Agua y aceite"
+            ],
+            [
+              "Imantación",
+              "Atracción magnética",
+              "Limaduras de hierro y arena"
+            ]
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 14.2 · Filtración",
+            "pie": "El filtro deja pasar el líquido y retiene el sólido.",
+            "pasos": [
+              {
+                "etiqueta": "Verter",
+                "expresion": "mezcla",
+                "detalle": "sobre un embudo con papel filtro"
+              },
+              {
+                "etiqueta": "Retener",
+                "expresion": "residuo",
+                "detalle": "queda el sólido en el papel"
+              },
+              {
+                "etiqueta": "Recoger",
+                "expresion": "filtrado",
+                "detalle": "pasa el líquido al vaso"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo resuelto",
+          "enunciado": "Separa aceite, agua y piedrecillas.",
+          "pasos": [
+            "Primero retira las piedrecillas con un colador (tamaño).",
+            "Luego deja reposar: el aceite, menos denso, queda arriba.",
+            "Abre la llave de un embudo de decantación y recoge el agua."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Separación 2",
+      "subtituloIndice": "Separar disoluciones",
+      "textoVoz": "Las disoluciones requieren cambios de estado o diferencias de arrastre.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Separar disoluciones"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un filtro no sirve para sacar la sal disuelta, porque sus partículas pasan por los poros junto con el agua. Se necesitan otros métodos."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Método",
+            "Cómo funciona",
+            "Qué recuperas"
+          ],
+          "filas": [
+            [
+              "Evaporación",
+              "El disolvente pasa a vapor y se pierde",
+              "El sólido disuelto"
+            ],
+            [
+              "Cristalización",
+              "El sólido forma cristales al irse el disolvente",
+              "Sólido más ordenado"
+            ],
+            [
+              "Destilación",
+              "Se hierve y luego se condensa el vapor",
+              "El líquido, y queda el resto"
+            ],
+            [
+              "Cromatografía",
+              "Cada componente avanza a distinta velocidad",
+              "Manchas separadas, por ejemplo de tintas"
+            ]
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 14.3 · Destilación simple",
+            "pie": "Útil para obtener agua desde agua salada.",
+            "pasos": [
+              {
+                "etiqueta": "Calentar",
+                "expresion": "ebullición",
+                "detalle": "el agua pasa a vapor"
+              },
+              {
+                "etiqueta": "Enfriar",
+                "expresion": "condensación",
+                "detalle": "el vapor vuelve a líquido en el refrigerante"
+              },
+              {
+                "etiqueta": "Recoger",
+                "expresion": "destilado",
+                "detalle": "agua sin sal en otro recipiente"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Seguridad",
+          "parrafos": [
+            "Calentar líquidos exige la compañía de un adulto, lentes de protección y nunca tapar herméticamente el recipiente."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Investigar",
+      "subtituloIndice": "Investigar en forma experimental",
+      "textoVoz": "Una buena investigación controla variables.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Investigar en forma experimental"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Para estudiar mezclas, plantea una pregunta que puedas responder midiendo. Por ejemplo: ¿la temperatura del agua cambia la rapidez con que se disuelve el azúcar?"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Variable",
+            "En este experimento"
+          ],
+          "filas": [
+            [
+              "Independiente (la que cambias)",
+              "Temperatura del agua"
+            ],
+            [
+              "Dependiente (la que mides)",
+              "Segundos que tarda en disolverse"
+            ],
+            [
+              "Controladas (iguales)",
+              "Masa de azúcar, volumen de agua, modo de agitar"
+            ]
+          ]
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Formula una hipótesis antes de empezar.",
+            "Repite cada medición al menos tres veces.",
+            "Registra los datos en una tabla.",
+            "Concluye diciendo si los datos apoyan la hipótesis."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Si cambias a la vez la temperatura y la cantidad de azúcar, ¿qué problema hay?",
+          "respuesta": "No podrás saber cuál de los dos cambios produjo el resultado."
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Practica",
+      "subtituloIndice": "Ejercicios",
+      "textoVoz": "Resuelve los ejercicios antes de mirar las respuestas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejercicios para ti"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Responde en tu cuaderno sin mirar las páginas anteriores. Después revisa."
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Clasifica como elemento, compuesto o mezcla: plata, vinagre, amoníaco (NH₃), humo.",
+            "Indica si es homogénea o heterogénea: agua con azúcar disuelta; granola; aire limpio.",
+            "En una disolución de 5 g de sal en 200 g de agua, nombra soluto y disolvente y calcula la masa total.",
+            "¿Qué método usarías para separar clavos de hierro del aserrín?",
+            "¿Cómo recuperarías tanto la sal como el agua de una muestra de agua salada?",
+            "Una tinta negra deja manchas azul y roja en un papel con agua. ¿Qué indica?"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Respuestas",
+      "subtituloIndice": "Respuestas y errores comunes",
+      "textoVoz": "Compara tus respuestas y revisa los errores frecuentes.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Plata: elemento. Vinagre: mezcla. Amoníaco: compuesto. Humo: mezcla.",
+            "Homogénea; heterogénea; homogénea.",
+            "Soluto: sal; disolvente: agua; masa total 205 g.",
+            "Imantación con un imán.",
+            "Con destilación: el agua se condensa aparte y la sal queda en el matraz.",
+            "Que la tinta es una mezcla de pigmentos, separados por cromatografía."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Errores frecuentes",
+          "parrafos": [
+            "Creer que todo lo transparente es puro: una disolución también puede verse transparente.",
+            "Confundir compuesto con mezcla: en el compuesto los elementos están unidos químicamente y en proporción fija."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Para recordar",
+          "parrafos": [
+            "Sustancia pura: elemento o compuesto.",
+            "Mezcla: homogénea o heterogénea.",
+            "Cada método de separación usa una propiedad distinta."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Referencia: Ciencias Naturales 7.º básico, texto del estudiante (Mineduc). Redacción, ejemplos y ejercicios propios."
+        }
+      ]
+    }
+  ]
+}

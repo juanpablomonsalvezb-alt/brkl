@@ -1,0 +1,497 @@
+{
+  "id": "mat-7b-oa18",
+  "oaId": "mat-7b-oa18",
+  "curso": "7.º Básico",
+  "asignatura": "Matemática",
+  "capituloEtiqueta": "Capítulo 9 · Probabilidad",
+  "fuenteMineduc": "Currículum Mineduc, Matemática 7.º Básico, OA 18. Referencia: Mineduc, libro escolar del nivel.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Punto de partida",
+      "subtituloIndice": "De qué trata y qué necesitas",
+      "textoVoz": "Estudiaremos el azar con experimentos.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "9",
+          "etiquetaUnidad": "Probabilidad · OA 18",
+          "titulo": "Probabilidad experimental y teórica"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Una moneda no avisa qué saldrá, pero después de muchos lanzamientos aparece un patrón."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Calcular fracciones y porcentajes.",
+            "Leer tablas de frecuencia."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Reconocer experimentos aleatorios.",
+            "Estimar probabilidades con frecuencias.",
+            "Comparar con la regla de Laplace."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un experimento es **aleatorio** cuando no se puede saber de antemano cuál de sus resultados ocurrirá."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 9.1 · Dos clases",
+            "pie": "Importa si el resultado se puede anticipar.",
+            "nodos": [
+              {
+                "titulo": "Aleatorio",
+                "detalle": "lanzar un dado"
+              },
+              {
+                "titulo": "Determinístico",
+                "detalle": "soltar una piedra"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "La probabilidad mide **qué tan posible** es un suceso, entre 0 y 1."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Vocabulario del azar",
+      "subtituloIndice": "Espacio muestral y sucesos",
+      "textoVoz": "El espacio muestral reúne todos los resultados posibles.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Los nombres"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El **espacio muestral** de un dado común es {1, 2, 3, 4, 5, 6}. Un **suceso** es un grupo de resultados, por ejemplo sacar un número par: {2, 4, 6}."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Suceso en un dado",
+            "Resultados",
+            "Tipo"
+          ],
+          "filas": [
+            [
+              "Sacar menos de 7",
+              "1 a 6",
+              "Seguro"
+            ],
+            [
+              "Sacar un 9",
+              "ninguno",
+              "Imposible"
+            ],
+            [
+              "Sacar un 5",
+              "5",
+              "Posible"
+            ]
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "recta_numerica",
+            "rotulo": "Figura 9.2 · Escala de probabilidad",
+            "pie": "Cero es imposible y uno es seguro.",
+            "min": 0,
+            "max": 1,
+            "paso": 0.25,
+            "puntos": [
+              {
+                "valor": 0,
+                "etiqueta": "imposible"
+              },
+              {
+                "valor": 0.5,
+                "etiqueta": "igual chance"
+              },
+              {
+                "valor": 1,
+                "etiqueta": "seguro"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Asignar probabilidades mayores que 1 o negativas."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Frecuencia relativa",
+      "subtituloIndice": "Estimar experimentando",
+      "textoVoz": "La probabilidad experimental sale de los datos observados.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Repetir y contar"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Probabilidad **experimental** = veces que ocurre el suceso : veces que se repite el experimento."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Moneda",
+          "enunciado": "En 50 lanzamientos salen 27 caras.",
+          "pasos": [
+            "27 : 50 = 0,54.",
+            "La estimación es **54 %**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Tapa",
+          "enunciado": "Una tapa de botella cae boca arriba 5 de 20 veces.",
+          "pasos": [
+            "5 : 20 = 0,25.",
+            "Estimación: **25 %**."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Cuando no hay simetría",
+          "parrafos": [
+            "En objetos irregulares, como la tapa, experimentar es la única forma de estimar."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Muchas repeticiones",
+      "subtituloIndice": "La tendencia se estabiliza",
+      "textoVoz": "Con más ensayos la frecuencia relativa varía menos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "De pocos a muchos"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Lanzamientos",
+            "Caras",
+            "Frecuencia relativa"
+          ],
+          "filas": [
+            [
+              "10",
+              "7",
+              "0,70"
+            ],
+            [
+              "100",
+              "46",
+              "0,46"
+            ],
+            [
+              "1.000",
+              "493",
+              "0,493"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Con 10 lanzamientos el resultado puede alejarse mucho de 0,5. Con 1.000 se **acerca** a ese valor."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Leer la tabla",
+          "enunciado": "¿Qué fila da la mejor estimación?",
+          "pasos": [
+            "La que tiene más repeticiones.",
+            "La de **1.000** lanzamientos."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Creer que después de cinco caras «toca» sello. La moneda no recuerda."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Simulación",
+          "parrafos": [
+            "Una hoja de cálculo o una aplicación pueden generar miles de lanzamientos."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Regla de Laplace",
+      "subtituloIndice": "Probabilidad teórica",
+      "textoVoz": "Vale cuando todos los resultados son igualmente posibles.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Casos favorables sobre totales"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "P(suceso) = **casos favorables : casos posibles**."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Número par",
+          "enunciado": "En un dado hay 3 pares de 6 caras.",
+          "pasos": [
+            "3 : 6.",
+            "P = **1/2**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Mayor que 4",
+          "enunciado": "Favorables: 5 y 6.",
+          "pasos": [
+            "2 : 6.",
+            "P = **1/3**."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Experimental",
+            "Teórica"
+          ],
+          "filas": [
+            [
+              "Se obtiene repitiendo",
+              "Se obtiene razonando"
+            ],
+            [
+              "Cambia entre intentos",
+              "Es un valor fijo"
+            ]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Usar Laplace cuando los resultados no tienen la misma posibilidad, como en la tapa."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Diagrama de árbol",
+      "subtituloIndice": "Contar combinaciones",
+      "textoVoz": "Cada rama final es un resultado posible.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Experimentos en etapas"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 9.3 · Tres monedas",
+            "pie": "Cada lanzamiento duplica las ramas.",
+            "pasos": [
+              {
+                "etiqueta": "Primera",
+                "expresion": "2",
+                "detalle": "C o S"
+              },
+              {
+                "etiqueta": "Segunda",
+                "expresion": "4",
+                "detalle": "2 · 2"
+              },
+              {
+                "etiqueta": "Tercera",
+                "expresion": "8",
+                "detalle": "4 · 2"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Dos caras exactas",
+          "enunciado": "Con tres monedas.",
+          "pasos": [
+            "Favorables: CCS, CSC, SCC.",
+            "P = **3/8**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 7 · Moneda y dado",
+          "enunciado": "¿Cuántos resultados hay?",
+          "pasos": [
+            "2 · 6.",
+            "Hay **12** resultados."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Orden",
+          "parrafos": [
+            "CS y SC son resultados distintos: la moneda que salió cara cambia."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Interpretar",
+      "subtituloIndice": "Predecir con probabilidad",
+      "textoVoz": "La probabilidad anticipa tendencias, no resultados individuales.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cuántas veces esperar"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 8 · Predicción",
+          "enunciado": "Se lanza un dado 600 veces. ¿Cuántos seis se esperan?",
+          "pasos": [
+            "600 · 1/6.",
+            "Cerca de **100**, no exactamente."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 9 · Bolsa",
+          "enunciado": "Hay 3 bolitas rojas y 7 azules.",
+          "pasos": [
+            "P(roja) = 3 : 10.",
+            "Es **30 %**; azul es lo más probable."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Valor",
+            "Se lee"
+          ],
+          "filas": [
+            [
+              "0,05",
+              "Muy poco probable"
+            ],
+            [
+              "0,5",
+              "Tan probable como no"
+            ],
+            [
+              "0,95",
+              "Muy probable"
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Complemento",
+          "parrafos": [
+            "La probabilidad de que algo no ocurra es 1 menos la de que ocurra."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Síntesis",
+      "subtituloIndice": "Lo esencial del capítulo",
+      "textoVoz": "Repasa experimental y teórica.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Para recordar"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Idea",
+            "Clave"
+          ],
+          "filas": [
+            [
+              "Rango",
+              "De 0 a 1"
+            ],
+            [
+              "Experimental",
+              "Ocurrencias sobre repeticiones"
+            ],
+            [
+              "Laplace",
+              "Favorables sobre posibles"
+            ],
+            [
+              "Muchos ensayos",
+              "Acercan ambos valores"
+            ]
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 9.4 · Tres miradas",
+            "pie": "Se complementan.",
+            "nodos": [
+              {
+                "titulo": "Experimentar",
+                "detalle": "datos"
+              },
+              {
+                "titulo": "Razonar",
+                "detalle": "casos"
+              },
+              {
+                "titulo": "Comparar",
+                "detalle": "tendencia"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Meta",
+          "parrafos": [
+            "Di siempre de dónde salió tu probabilidad: de un experimento o de contar casos."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia para el OA 18. Alcance contrastado con el material Mineduc del nivel."
+        }
+      ]
+    }
+  ]
+}
