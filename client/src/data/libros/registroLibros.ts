@@ -6,6 +6,13 @@ import { validarCapituloLibro, type CapituloLibroJson } from "@shared/libroEdito
 type CargadorCapitulo = () => Promise<{ default: unknown }>;
 
 export const CARGADORES_LIBROS_POR_OA: Record<string, CargadorCapitulo> = {
+  "cie-7b-oa1": () => import("./cie-7b-oa1.json"),
+  "cie-7b-oa2": () => import("./cie-7b-oa2.json"),
+  "cie-7b-oa5": () => import("./cie-7b-oa5.json"),
+  "cie-7b-oa7": () => import("./cie-7b-oa7.json"),
+  "cie-7b-oa9": () => import("./cie-7b-oa9.json"),
+  "cie-7b-oa13": () => import("./cie-7b-oa13.json"),
+  "cie-7b-oa14": () => import("./cie-7b-oa14.json"),
   "mat-6b-oa2": () => import("./mat-6b-oa2.json"),
   "mat-6b-oa3": () => import("./mat-6b-oa3.json"),
   "mat-6b-oa4": () => import("./mat-6b-oa4.json"),
