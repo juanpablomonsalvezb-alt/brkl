@@ -4,7 +4,7 @@
   "curso": "7.º Básico",
   "asignatura": "Inglés",
   "capituloEtiqueta": "Chapter 1 · Getting the Idea",
-  "fuenteMineduc": "Currículum Mineduc, Inglés 7.º Básico, OA 9. Referencia de alcance: Mineduc, texto del estudiante Inglés 7.º Básico.",
+  "fuenteMineduc": "Currículum Mineduc, Inglés 7.º Básico, OA 9. Referencia de alcance: Mineduc, texto del estudiante Inglés 7.º Básico, y guía docente.",
   "paginas": [
     {
       "numero": 1,
@@ -350,6 +350,53 @@
     },
     {
       "numero": 8,
+      "tituloCorto": "Después de leer",
+      "subtituloIndice": "Confirmar, ordenar y recontar",
+      "textoVoz": "Al terminar, comprueba lo que entendiste.",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "La lectura no acaba en el último punto. Vuelve a tu predicción, relee la línea dudosa y pregunta para confirmar: *Does she mean...?* Mientras lees, también ayuda **visualizar**: imaginar la escena como si fuera una foto."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Estrategia",
+            "Qué haces"
+          ],
+          "filas": [
+            [
+              "Confirmar",
+              "Comparas tu predicción con el texto"
+            ],
+            [
+              "Organizador gráfico",
+              "Anotas tema al centro y datos alrededor"
+            ],
+            [
+              "Recontar",
+              "Dices las ideas con palabras simples, mirando tus apuntes"
+            ],
+            [
+              "Releer",
+              "Regresas solo a la parte que no quedó clara"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 8",
+          "enunciado": "Organiza el texto sobre Rayen.",
+          "pasos": [
+            "Centro: *volunteer work*.",
+            "Alrededor: *Saturday*, *animal shelter*, *clean, feed, walk*.",
+            "Recontar: *Rayen helps at a shelter on Saturdays.*"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
       "tituloCorto": "Practica",
       "subtituloIndice": "Lee y responde",
       "textoVoz": "Lee una vez para el tema y otra para los datos.",
@@ -386,11 +433,22 @@
             "True or false: *There was a stage.*",
             "What does *stand* mean in this text?"
           ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Parte C"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Read: *Pablo thinks the game is boring, but he plays it with his sister.* Draw an organizer: who, what, with whom.",
+            "Retell the night market text in two short sentences."
+          ]
         }
       ]
     },
     {
-      "numero": 9,
+      "numero": 10,
       "tituloCorto": "Respuestas",
       "subtituloIndice": "Corrige y repasa",
       "textoVoz": "Marca en el texto la línea que prueba cada respuesta.",
@@ -422,6 +480,17 @@
           ]
         },
         {
+          "tipo": "subtitulo",
+          "texto": "Parte C"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Who: Pablo. What: plays a game. With whom: his sister.",
+            "Ejemplo: Diego and his aunt went to a night market. He bought a spoon for his mother."
+          ]
+        },
+        {
           "tipo": "recuadro",
           "titulo": "Lista de control",
           "parrafos": [
@@ -430,7 +499,7 @@
         },
         {
           "tipo": "fuente",
-          "texto": "Elaboración propia para el OA 9 de Inglés 7.º Básico. Referencias de alcance: Currículum Mineduc y texto del estudiante Mineduc."
+          "texto": "Elaboración propia para el OA 9 de Inglés 7.º Básico. Referencias de alcance: Currículum Mineduc texto del estudiante Mineduc y guía docente."
         }
       ]
     }

@@ -4,7 +4,7 @@
   "curso": "7.º Básico",
   "asignatura": "Inglés",
   "capituloEtiqueta": "Chapter 2 · Texts Around Us",
-  "fuenteMineduc": "Currículum Mineduc, Inglés 7.º Básico, OA 10. Referencia de alcance: Mineduc, texto del estudiante Inglés 7.º Básico.",
+  "fuenteMineduc": "Currículum Mineduc, Inglés 7.º Básico, OA 10. Referencia de alcance: Mineduc, texto del estudiante Inglés 7.º Básico, y guía docente.",
   "paginas": [
     {
       "numero": 1,
@@ -394,6 +394,53 @@
     },
     {
       "numero": 8,
+      "tituloCorto": "Folletos, blogs y entrevistas",
+      "subtituloIndice": "Otras formas frecuentes",
+      "textoVoz": "El diseño anuncia qué vas a encontrar.",
+      "bloques": [
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Tipo",
+            "Propósito",
+            "Pistas"
+          ],
+          "filas": [
+            [
+              "Leaflet / brochure",
+              "Informar e invitar en poco espacio",
+              "Títulos cortos, listas, horarios"
+            ],
+            [
+              "Blog post",
+              "Compartir experiencias u opiniones",
+              "Fecha, primera persona, comentarios"
+            ],
+            [
+              "Interview",
+              "Conocer a una persona",
+              "Preguntas y respuestas con nombres"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En un folleto, salta de subtítulo en subtítulo hasta el dato que necesitas. En un blog separa hechos (*I visited the park*) de opiniones (*I think it is lovely*)."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 8",
+          "enunciado": "*Q: Why do you skate? A: Because it helps me relax.*",
+          "pasos": [
+            "Hay pregunta y respuesta: es una entrevista.",
+            "*Because* entrega la razón.",
+            "Skating la ayuda o lo ayuda a relajarse."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
       "tituloCorto": "Practica",
       "subtituloIndice": "Aviso e instrucciones",
       "textoVoz": "Decide primero qué tipo de texto es cada uno.",
@@ -437,11 +484,22 @@
             "What must you avoid?",
             "Which text invites people: 1 or 2?"
           ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Parte C"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Read: *May 3. Yesterday I tried climbing. I think it is exciting!* What type of text is it?",
+            "In that text, which sentence is an opinion?"
+          ]
         }
       ]
     },
     {
-      "numero": 9,
+      "numero": 10,
       "tituloCorto": "Respuestas",
       "subtituloIndice": "Corrige y repasa",
       "textoVoz": "Compara tus respuestas y vuelve a la línea exacta.",
@@ -473,6 +531,17 @@
           ]
         },
         {
+          "tipo": "subtitulo",
+          "texto": "Parte C"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "A blog post.",
+            "I think it is exciting."
+          ]
+        },
+        {
           "tipo": "recuadro",
           "titulo": "Lista de control",
           "parrafos": [
@@ -481,7 +550,7 @@
         },
         {
           "tipo": "fuente",
-          "texto": "Elaboración propia para el OA 10 de Inglés 7.º Básico. Referencias de alcance: Currículum Mineduc y texto del estudiante Mineduc."
+          "texto": "Elaboración propia para el OA 10 de Inglés 7.º Básico. Referencias de alcance: Currículum Mineduc texto del estudiante Mineduc y guía docente."
         }
       ]
     }

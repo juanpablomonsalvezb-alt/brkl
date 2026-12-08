@@ -4,7 +4,7 @@
   "curso": "7.º Básico",
   "asignatura": "Inglés",
   "capituloEtiqueta": "Chapter 4 · Language in Use",
-  "fuenteMineduc": "Currículum Mineduc, Inglés 7.º Básico, OA 16. Referencia de alcance: Mineduc, texto del estudiante Inglés 7.º Básico.",
+  "fuenteMineduc": "Currículum Mineduc, Inglés 7.º Básico, OA 16. Referencia de alcance: Mineduc, texto del estudiante Inglés 7.º Básico, y guía docente.",
   "paginas": [
     {
       "numero": 1,
@@ -317,6 +317,10 @@
           "texto": "Con contables en plural usa **There are**; con no contables y singular usa **There is**."
         },
         {
+          "tipo": "parrafo",
+          "texto": "**Much** se usa con no contables, sobre todo en preguntas y negaciones: *How much water is there?* Para contar con exactitud usa números: *There are eighty chairs and a hundred people.*"
+        },
+        {
           "tipo": "ejemplo",
           "kicker": "Ejemplo 6",
           "enunciado": "*___ a little juice and ___ a few cups.*",
@@ -370,6 +374,45 @@
               "Causa",
               "because",
               "I stayed in because it was cold."
+            ],
+            [
+              "Tiempo relativo",
+              "before, after",
+              "I stretch before the match."
+            ],
+            [
+              "Exceso",
+              "too + adj + to",
+              "It's too cold to swim."
+            ]
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Expresión común",
+            "Significado"
+          ],
+          "filas": [
+            [
+              "afraid of / angry with",
+              "con miedo a / con enojo hacia"
+            ],
+            [
+              "give advice on",
+              "aconsejar sobre"
+            ],
+            [
+              "have fun, have a good time",
+              "pasarlo bien"
+            ],
+            [
+              "make friends / plans / a mistake",
+              "hacer amistades / planes / cometer un error"
+            ],
+            [
+              "see you later, outdoors",
+              "hasta luego, al aire libre"
             ]
           ]
         },
@@ -394,6 +437,83 @@
     },
     {
       "numero": 8,
+      "tituloCorto": "Preguntar y precisar",
+      "subtituloIndice": "Do, did, adverbios y gustos",
+      "textoVoz": "Las preguntas usan un auxiliar antes del sujeto.",
+      "bloques": [
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Tiempo",
+            "Pregunta",
+            "Respuesta corta"
+          ],
+          "filas": [
+            [
+              "Presente (he, she, it)",
+              "Does Leo cook?",
+              "Yes, he does. / No, he doesn't."
+            ],
+            [
+              "Presente (I, you, we, they)",
+              "Do you two swim?",
+              "Yes, we do. / No, we don't."
+            ],
+            [
+              "Pasado",
+              "Did they win?",
+              "Yes, they did. / No, they didn't."
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Para pedir razones usa **Why...?** y responde con **because**. Tras *does* o *did* el verbo va en forma base: *Did she go?*"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Quiero señalar",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              "Cuándo o cada cuánto",
+              "We trained yesterday. I run every week."
+            ],
+            [
+              "Cómo",
+              "He speaks quietly. They sing loudly."
+            ],
+            [
+              "Cuánto",
+              "The bus is very fast. I'm a bit tired."
+            ],
+            [
+              "Una actividad como tema",
+              "Skating is fun. Waiting is boring."
+            ],
+            [
+              "Cosas cercanas o lejanas",
+              "These boots are new. Those bikes are old."
+            ],
+            [
+              "Material de un objeto",
+              "It's a wooden table."
+            ]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "*Does she plays?* o *Did you went?* Lo correcto es *Does she play?* y *Did you go?*"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
       "tituloCorto": "Practica",
       "subtituloIndice": "Elige y escribe",
       "textoVoz": "Antes de responder, pregúntate qué quieres comunicar.",
@@ -423,11 +543,24 @@
             "Complete: *I was drawing ______ my friend called.*",
             "Put in order: *finally / first*. Which starts a sequence?"
           ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Parte C"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Complete: *___ your brother play chess? No, he ___.*",
+            "Correct: *Did you saw the match?*",
+            "Complete with these or those: *___ shoes here are mine.*",
+            "Say that swimming is fun, starting with *Swimming*."
+          ]
         }
       ]
     },
     {
-      "numero": 9,
+      "numero": 10,
       "tituloCorto": "Respuestas",
       "subtituloIndice": "Corrige y repasa",
       "textoVoz": "Si fallaste, vuelve a la tabla de esa función.",
@@ -459,6 +592,19 @@
           ]
         },
         {
+          "tipo": "subtitulo",
+          "texto": "Parte C"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Does; doesn't.",
+            "Did you see the match?",
+            "These.",
+            "Swimming is fun."
+          ]
+        },
+        {
           "tipo": "recuadro",
           "titulo": "Lista de control",
           "parrafos": [
@@ -467,7 +613,7 @@
         },
         {
           "tipo": "fuente",
-          "texto": "Elaboración propia para el OA 16 de Inglés 7.º Básico. Referencias de alcance: Currículum Mineduc y texto del estudiante Mineduc."
+          "texto": "Elaboración propia para el OA 16 de Inglés 7.º Básico. Referencias de alcance: Currículum Mineduc texto del estudiante Mineduc y guía docente."
         }
       ]
     }
