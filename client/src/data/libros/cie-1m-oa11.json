@@ -1,0 +1,368 @@
+{
+  "id": "cie-1m-oa11",
+  "oaId": "cie-1m-oa11",
+  "curso": "1.º Medio",
+  "asignatura": "Ciencias Naturales",
+  "capituloEtiqueta": "OA 11 · Eje Física · Óptica y luz",
+  "fuenteMineduc": "Referencia curricular: manual escolar de Física para primero medio (Mineduc / SM), guías docentes (tomos 1 y 2) y temario oficial de exámenes libres. Redacción, ejemplos físicos y actividades de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Naturaleza dual y comportamiento de la luz",
+      "subtituloIndice": "Ruta del objetivo",
+      "textoVoz": "Naturaleza dual y comportamiento de la luz. Explica las propuestas corpuscular y ondulatoria sobre la luz, propagación rectilínea, reflexión, refracción, reflexión total interna, espejos, lentes, colores, efecto Doppler luminoso y aplicaciones..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "11",
+          "etiquetaUnidad": "Eje Física · Óptica y luz · OA 11",
+          "titulo": "La luz: modelos, espejos, lentes, colores y fenómenos ópticos"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "A diferencia del sonido, la luz es una onda electromagnética transversal capaz de viajar por el vacío a cerca de 300 000 km/s. Su estudio combina óptica geométrica (rayos, sombras, espejos y lentes) con óptica ondulatoria (difracción, interferencia y efecto Doppler en astronomía)."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Qué evalúa el OA 11",
+          "parrafos": [
+            "Describirás modelos histórico-científicos de la luz, explicarás sombras, reflexión, refracción, reflexión total interna, espejos y lentes, formación de colores y aplicaciones como telescopios y fibra óptica."
+          ]
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Contenidos de esta guía"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Modelo corpuscular (Newton), ondulatorio (Huygens/Young) y dualidad onda-partícula.",
+            "Propagación rectilínea, sombras, reflexión y espejos (planos, cóncavos, convexos).",
+            "Refracción, lentes convergentes/divergentes y reflexión total interna.",
+            "Colores de la luz, filtros, difracción, interferencia y corrimiento Doppler astronómico."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Onda, corpúsculo y viaje en línea recta",
+      "subtituloIndice": "Modelos y propagación",
+      "textoVoz": "Onda, corpúsculo y viaje en línea recta. Modelos y propagación.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Onda, corpúsculo y viaje en línea recta"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Evolución de los modelos de la luz"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Modelo",
+            "Propuesta central",
+            "Fenómenos que explica bien"
+          ],
+          "filas": [
+            [
+              "Corpuscular (Newton)",
+              "La luz consiste en diminutas partículas que viajan en línea recta.",
+              "Sombras nítidas, reflexión y efecto fotoeléctrico (fotones)."
+            ],
+            [
+              "Ondulatorio (Huygens / Young / Maxwell)",
+              "La luz es una onda electromagnética transversal.",
+              "Difracción, interferencia, refracción y polarización."
+            ],
+            [
+              "Dualidad onda-partícula",
+              "La luz exhibe propiedades de onda y de cuanto (fotón) según el experimento.",
+              "Visión moderna completa de la física."
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Propagación rectilínea",
+          "parrafos": [
+            "En un medio homogéneo la luz viaja en línea recta, lo que explica la formación de sombras (umbra) y penumbras detrás de objetos opacos."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Reflexión, refracción y reflexión total interna",
+      "subtituloIndice": "Espejos y lentes",
+      "textoVoz": "Reflexión, refracción y reflexión total interna. Espejos y lentes.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Reflexión, refracción y reflexión total interna"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Dispositivos ópticos esenciales"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Dispositivo",
+            "Fenómeno base",
+            "Comportamiento típico de la imagen"
+          ],
+          "filas": [
+            [
+              "Espejo plano",
+              "Reflexión especular (ángulo incidente = reflejado).",
+              "Imagen virtual, derecha, simétrica y de igual tamaño."
+            ],
+            [
+              "Espejo cóncavo",
+              "Reflexión convergente hacia un foco.",
+              "Puede formar imágenes reales invertidas o virtuales ampliadas (espejo de maquillaje)."
+            ],
+            [
+              "Espejo convexo",
+              "Reflexión divergente.",
+              "Siempre virtual, derecha y más pequeña; amplía campo visual (retrovisores)."
+            ],
+            [
+              "Lente convergente (biconvexa)",
+              "Refracción que junta rayos en el foco.",
+              "Corrige hipermetropía; usada en lupas y telescopios."
+            ],
+            [
+              "Lente divergente (bicóncava)",
+              "Refracción que separa rayos.",
+              "Corrige miopía; siempre forma imagen virtual, derecha y reducida."
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Reflexión total interna",
+          "parrafos": [
+            "Cuando la luz pasa de un medio más denso ópticamente a uno menos denso (ej. vidrio a aire) con un ángulo mayor al ángulo crítico, se refleja por completo sin escapar. Así transmite datos la fibra óptica."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Dispersión, filtros y efecto Doppler en astronomía",
+      "subtituloIndice": "Color y fenómenos ondulatorios",
+      "textoVoz": "Dispersión, filtros y efecto Doppler en astronomía. Color y fenómenos ondulatorios.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Dispersión, filtros y efecto Doppler en astronomía"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La luz blanca es la suma de todos los colores del espectro visible. Al atravesar un prisma se descompone (dispersión) porque cada color se refracta en un ángulo distinto (el violeta se desvía más que el rojo)."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 1 · Fenómenos ondulatorios de la luz",
+            "pie": "La luz nos entrega información química y de movimiento sobre estrellas situadas a millones de años luz.",
+            "nodos": [
+              {
+                "titulo": "Colores luz (aditivos)",
+                "detalle": "Primarios: rojo, verde y azul (RGB). Al sumarse los tres producen blanco. Un objeto se ve rojo porque refleja rojo y absorbe el resto."
+              },
+              {
+                "titulo": "Filtros de color",
+                "detalle": "Un filtro azul deja pasar solo la luz azul y absorbe las demás longitudes de onda."
+              },
+              {
+                "titulo": "Difracción e interferencia",
+                "detalle": "La luz bordea rendijas muy estrechas y sus ondas se superponen creando franjas brillantes y oscuras."
+              },
+              {
+                "titulo": "Efecto Doppler óptico",
+                "detalle": "Si una galaxia se aleja, su luz se desplaza hacia el rojo (corrimiento al rojo), prueba clave de la expansión del universo."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Aplicando principios ópticos a situaciones reales",
+      "subtituloIndice": "Modelamiento",
+      "textoVoz": "Aplicando principios ópticos a situaciones reales. Modelamiento.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Aplicando principios ópticos a situaciones reales"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Por qué un lápiz parece quebrado en un vaso de agua",
+          "enunciado": "Al sumergir un lápiz en agua, su parte sumergida parece desplazada.",
+          "pasos": [
+            "Al pasar del agua al aire, la luz aumenta su rapidez y cambia de dirección (refracción).",
+            "Nuestro cerebro prolonga los rayos en línea recta y ubica una imagen aparente desplazada."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Objeto verde iluminado con luz roja",
+          "enunciado": "¿De qué color se percibe una hoja verde pura bajo una ampolleta que solo emite luz roja?",
+          "pasos": [
+            "Una superficie verde solo refleja luz verde y absorbe los demás colores.",
+            "Al recibir únicamente luz roja, la absorbe toda y se ve negra."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Cómo distinguir cada fenómeno luminoso",
+      "subtituloIndice": "Síntesis visual",
+      "textoVoz": "Cómo distinguir cada fenómeno luminoso. Síntesis visual.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cómo distinguir cada fenómeno luminoso"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 2 · Clave rápida de óptica",
+            "pie": "Identifica si la luz rebota, cambia de medio o atraviesa una rendija.",
+            "pasos": [
+              {
+                "etiqueta": "Rebota",
+                "expresion": "Reflexión",
+                "detalle": "Mismo medio; rige espejos planos, cóncavos y convexos."
+              },
+              {
+                "etiqueta": "Cambia medio",
+                "expresion": "Refracción",
+                "detalle": "Cambia rapidez y dirección; rige lentes y dispersión en prismas."
+              },
+              {
+                "etiqueta": "Atrapa luz",
+                "expresion": "Reflexión total",
+                "detalle": "Ángulo > crítico de medio denso a menos denso (fibra óptica)."
+              },
+              {
+                "etiqueta": "Onda pura",
+                "expresion": "Difracción / Doppler",
+                "detalle": "Franjas de interferencia y corrimiento al rojo de galaxias."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Confusiones frecuentes sobre luz y color",
+      "subtituloIndice": "Errores frecuentes",
+      "textoVoz": "Confusiones frecuentes sobre luz y color. Errores frecuentes.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Confusiones frecuentes sobre luz y color"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Errores comunes y corrección"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Error común",
+            "Corrección científica"
+          ],
+          "filas": [
+            [
+              "Confundir colores primarios luz (RGB) con pigmentos",
+              "En luz los primarios son rojo, verde y azul, y su suma da blanco (síntesis aditiva)."
+            ],
+            [
+              "Pensar que la luz viaja más rápido en el agua que en el aire",
+              "La luz alcanza su rapidez máxima en el vacío; en agua o vidrio viaja más lento."
+            ],
+            [
+              "Creer que un espejo convexo agranda las imágenes",
+              "El espejo convexo siempre reduce la imagen para ofrecer un campo visual más amplio."
+            ],
+            [
+              "Suponer que la fibra óptica usa lentes internas",
+              "Funciona por sucesivas reflexiones totales internas en el núcleo de vidrio o polímero."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Ejercicios de óptica y luz",
+      "subtituloIndice": "Práctica",
+      "textoVoz": "Ejercicios de óptica y luz. Práctica.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejercicios de óptica y luz"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Responde con fundamento"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "¿Qué fenómeno luminoso permite que las señales de internet viajen kilómetros dentro de un cable de fibra óptica sin escapar por los bordes?",
+            "¿Por qué se instalan espejos convexos en esquinas de estacionamientos y retrovisores laterales?",
+            "Si una estrella distante muestra un marcado corrimiento al rojo en su espectro, ¿se está acercando o alejando de la Tierra? ¿Qué efecto lo explica?",
+            "Menciona qué tipo de lente (convergente o divergente) se utiliza para corregir la miopía.",
+            "Explica brevemente por qué percibimos el blanco cuando mezclamos haces de luz roja, verde y azul."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Verifica tus respuestas",
+      "subtituloIndice": "Solucionario y cierre",
+      "textoVoz": "Verifica tus respuestas. Solucionario y cierre.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Verifica tus respuestas"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Pauta de verificación"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "La reflexión total interna, que mantiene el haz confinado dentro del núcleo de la fibra.",
+            "Porque forman imágenes virtuales, derechas y reducidas que amplían notablemente el campo visual.",
+            "Se está alejando de la Tierra; lo explica el efecto Doppler aplicado a ondas luminosas.",
+            "Lente divergente (bicóncava), que separa ligeramente los rayos para enfocar la imagen sobre la retina.",
+            "Porque la luz sigue síntesis aditiva: la superposición de los tres primarios luz estimula los receptores del ojo produciendo la sensación de luz blanca."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Cierre del OA 11",
+          "parrafos": [
+            "La óptica explica desde el funcionamiento de tus anteojos hasta cómo los astrónomos miden la expansión del cosmos."
+          ]
+        }
+      ]
+    }
+  ]
+}

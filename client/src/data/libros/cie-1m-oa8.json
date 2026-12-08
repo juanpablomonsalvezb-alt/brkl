@@ -1,0 +1,346 @@
+{
+  "id": "cie-1m-oa8",
+  "oaId": "cie-1m-oa8",
+  "curso": "1.º Medio",
+  "asignatura": "Ciencias Naturales",
+  "capituloEtiqueta": "OA 8 · Eje Biología · Sustentabilidad",
+  "fuenteMineduc": "Referencia curricular: manual escolar de Biología para primero medio (Mineduc / Santillana), guías docentes (tomos 1 y 2) y temario oficial de exámenes libres. Redacción, ejemplos ecológicos y actividades de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Equilibrar bienestar humano y cuidado de los ecosistemas",
+      "subtituloIndice": "Ruta del objetivo",
+      "textoVoz": "Equilibrar bienestar humano y cuidado de los ecosistemas. Evalúa efectos de acciones humanas y fenómenos geológicos o climáticos sobre el equilibrio ecosistémico y los recursos renovables y no renovables, proponiendo medidas sustentables..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "8",
+          "etiquetaUnidad": "Eje Biología · Sustentabilidad · OA 8",
+          "titulo": "Impacto humano, fenómenos naturales y desarrollo sustentable"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los ecosistemas enfrentan presiones provenientes tanto de fenómenos naturales (sequías prolongadas, erupciones volcánicas, terremotos) como de decisiones humanas (deforestación, expansión urbana, agricultura intensiva o conservación ambiental). El desafío del desarrollo sustentable es satisfacer necesidades actuales sin agotar los recursos de las futuras generaciones."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Qué evalúa el OA 8",
+          "parrafos": [
+            "Analizarás consecuencias ambientales, sociales y económicas de acciones humanas y fenómenos naturales, distinguirás recursos renovables de no renovables y evaluarás medidas de adaptación y mitigación frente al cambio climático."
+          ]
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Contenidos de esta guía"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Acciones humanas de deterioro versus restauración y conservación.",
+            "Fenómenos geológicos y climáticos agravados por el cambio climático.",
+            "Recursos renovables, potencialmente renovables y no renovables.",
+            "Pilares del desarrollo sustentable y gestión de riesgos en Chile."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Renovables versus no renovables",
+      "subtituloIndice": "Recursos naturales",
+      "textoVoz": "Renovables versus no renovables. Recursos naturales.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Renovables versus no renovables"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Clasificación de los recursos naturales"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Categoría",
+            "Velocidad de reposición",
+            "Ejemplos",
+            "Riesgo principal"
+          ],
+          "filas": [
+            [
+              "Renovables inagotables",
+              "Flujo continuo a escala humana.",
+              "Energía solar, eólica y mareomotriz.",
+              "Impacto local de infraestructura mal emplazada."
+            ],
+            [
+              "Renovables biológicos",
+              "Se regeneran si se respeta su tasa natural.",
+              "Bosques nativos, pesquerías, suelo fértil, agua dulce.",
+              "Sobreexplotación que supera la capacidad de recuperación."
+            ],
+            [
+              "No renovables",
+              "Tardan millones de años en formarse (stock finito).",
+              "Cobre, litio, petróleo, carbón y gas natural.",
+              "Agotamiento y pasivos ambientales de extracción."
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Un recurso renovable también puede agotarse",
+          "parrafos": [
+            "Un bosque o una pesquería solo son renovables si la tasa de extracción es menor o igual a su tasa de regeneración natural."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Acciones humanas y fenómenos naturales",
+      "subtituloIndice": "Presiones y amenazas",
+      "textoVoz": "Acciones humanas y fenómenos naturales. Presiones y amenazas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Acciones humanas y fenómenos naturales"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Chile concentra gran diversidad climática y alta actividad sísmica y volcánica. Cuando el cambio climático intensifica la megasequía o las olas de calor, los incendios forestales y aluviones se vuelven más frecuentes y dañinos, especialmente si se han eliminado bosques nativos o humedales que amortiguaban esos riesgos."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 1 · Tres dimensiones del desarrollo sustentable",
+            "pie": "Una medida realmente sustentable busca equilibrio entre ambiente, sociedad y economía.",
+            "nodos": [
+              {
+                "titulo": "Dimensión ambiental",
+                "detalle": "Proteger biodiversidad, humedales, suelos y reducir emisiones de gases de efecto invernadero."
+              },
+              {
+                "titulo": "Dimensión social",
+                "detalle": "Promover salud pública, acceso justo al agua, diversidad cultural y urbanización segura."
+              },
+              {
+                "titulo": "Dimensión económica",
+                "detalle": "Impulsar economía circular, eficiencia energética y empleo que no destruya la base natural."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Estrategias frente al cambio climático y riesgos",
+      "subtituloIndice": "Mitigación y adaptación",
+      "textoVoz": "Estrategias frente al cambio climático y riesgos. Mitigación y adaptación.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Estrategias frente al cambio climático y riesgos"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Diferencia clave entre mitigar y adaptar"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Estrategia",
+            "Objetivo central",
+            "Ejemplos concretos en Chile"
+          ],
+          "filas": [
+            [
+              "Mitigación",
+              "Reducir las causas del calentamiento global (emisiones de GEI).",
+              "Transición a energía solar/eólica, transporte público eléctrico y reforestación con especies nativas."
+            ],
+            [
+              "Adaptación",
+              "Ajustar territorios y comunidades a impactos ya en curso.",
+              "Riego tecnificado frente a sequía, restauración de humedales urbanos contra inundaciones y alertas tempranas."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Evaluación de impactos ambientales y sociales",
+      "subtituloIndice": "Modelamiento",
+      "textoVoz": "Evaluación de impactos ambientales y sociales. Modelamiento.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Evaluación de impactos ambientales y sociales"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Reforestación con monocultivo versus bosque nativo",
+          "enunciado": "Tras un incendio en una cuenca, se propone reforestar con monocultivo exótico de rápido crecimiento o restaurar con bosque nativo.",
+          "pasos": [
+            "El monocultivo produce madera rápido (beneficio económico corto plazo), pero reduce biodiversidad, consume mucha agua y aumenta riesgo de incendios.",
+            "Restaurar bosque nativo recupera hábitats, regula el ciclo hídrico y protege el suelo a largo plazo."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Rol protector de humedales urbanos",
+          "enunciado": "Una ciudad costera decide conservar su humedal en lugar de rellenarlo para construir viviendas.",
+          "pasos": [
+            "Beneficio ecológico: refugio de aves migratorias y filtro natural de aguas.",
+            "Reducción de riesgo: absorbe marejadas y crecidas por lluvias intensas, protegiendo a la población."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Cómo evaluar una medida de sustentabilidad",
+      "subtituloIndice": "Síntesis visual",
+      "textoVoz": "Cómo evaluar una medida de sustentabilidad. Síntesis visual.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cómo evaluar una medida de sustentabilidad"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 2 · Cuatro criterios para analizar proyectos e impactos",
+            "pie": "Una decisión informada considera efectos ecológicos, sociales y de largo plazo.",
+            "pasos": [
+              {
+                "etiqueta": "1. Diagnóstico",
+                "expresion": "Causa + Recurso",
+                "detalle": "Identifica si el impacto es humano, natural o combinado."
+              },
+              {
+                "etiqueta": "2. Ecosistema",
+                "expresion": "Equilibrio",
+                "detalle": "Evalúa cómo afecta biodiversidad, agua, suelo y atmósfera."
+              },
+              {
+                "etiqueta": "3. Comunidad",
+                "expresion": "Salud + Cultura",
+                "detalle": "Considera bienestar, empleo local y respeto a la diversidad cultural."
+              },
+              {
+                "etiqueta": "4. Futuro",
+                "expresion": "Sustentabilidad",
+                "detalle": "Verifica si preserva recursos para las próximas generaciones."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Ideas simplistas sobre sustentabilidad",
+      "subtituloIndice": "Errores frecuentes",
+      "textoVoz": "Ideas simplistas sobre sustentabilidad. Errores frecuentes.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ideas simplistas sobre sustentabilidad"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Errores comunes y enfoque riguroso"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Error común",
+            "Enfoque científico correcto"
+          ],
+          "filas": [
+            [
+              "Creer que 'forestación' siempre equivale a conservación",
+              "Plantar monocultivos exóticos reemplazando bosque nativo reduce la biodiversidad."
+            ],
+            [
+              "Confundir mitigación con adaptación",
+              "Mitigar reduce emisiones; adaptar prepara a la sociedad para convivir con el clima cambiante."
+            ],
+            [
+              "Pensar que el desarrollo sustentable prohíbe toda actividad económica",
+              "Busca producir bienes y bienestar respetando los límites de regeneración de los ecosistemas."
+            ],
+            [
+              "Asumir que los desastres naturales no dependen de decisiones humanas",
+              "La amenaza puede ser natural (sismo, lluvia), pero el desastre se agrava al construir en quebradas o destruir defensas naturales."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Ejercicios de sustentabilidad y gestión ambiental",
+      "subtituloIndice": "Práctica",
+      "textoVoz": "Ejercicios de sustentabilidad y gestión ambiental. Práctica.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejercicios de sustentabilidad y gestión ambiental"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Analiza y responde"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Clasifica en renovable o no renovable: energía eólica, litio, pesquería de merluza, gas natural.",
+            "Explica cómo un recurso renovable como el agua subterránea o un bosque puede agotarse localmente.",
+            "Indica si cada medida corresponde a mitigación o adaptación: A) Instalar paneles solares en escuelas. B) Construir canales de evacuación de aguas lluvias y proteger humedales urbanos.",
+            "Menciona dos implicancias (una ambiental y una social) de la deforestación en una cuenca con pendiente.",
+            "Propón una acción concreta de urbanización sustentable para tu comuna."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Verifica tus respuestas",
+      "subtituloIndice": "Solucionario y cierre",
+      "textoVoz": "Verifica tus respuestas. Solucionario y cierre.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Verifica tus respuestas"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Pauta de verificación"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Renovables: energía eólica y pesquería de merluza (si se maneja respetando vedas). No renovables: litio y gas natural.",
+            "Cuando la velocidad de extracción o tala supera la velocidad natural de recarga o regeneración.",
+            "A es mitigación (reduce emisiones); B es adaptación (reduce vulnerabilidad frente a lluvias extremas).",
+            "Ambiental: erosión del suelo y pérdida de hábitat. Social: mayor riesgo de aluviones y menor disponibilidad de agua limpia para comunidades locales.",
+            "Ejemplos válidos: parques con flora nativa de bajo consumo hídrico, ciclovías integradas, puntos limpios de reciclaje o techos solares comunitarios."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Cierre del OA 8",
+          "parrafos": [
+            "Cuidar los ecosistemas y planificar con criterio sustentable protege tanto la biodiversidad como la calidad de vida humana."
+          ]
+        }
+      ]
+    }
+  ]
+}

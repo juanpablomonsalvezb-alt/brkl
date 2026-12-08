@@ -1,0 +1,369 @@
+{
+  "id": "cie-1m-oa10",
+  "oaId": "cie-1m-oa10",
+  "curso": "1.º Medio",
+  "asignatura": "Ciencias Naturales",
+  "capituloEtiqueta": "OA 10 · Eje Física · Ondas y sonido",
+  "fuenteMineduc": "Referencia curricular: manual escolar de Física para primero medio (Mineduc / SM), guías docentes (tomos 1 y 2) y temario oficial de exámenes libres. Redacción, ejemplos físicos y actividades de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Comprender el sonido como onda mecánica longitudinal",
+      "subtituloIndice": "Ruta del objetivo",
+      "textoVoz": "Comprender el sonido como onda mecánica longitudinal. Explica las cualidades del sonido (tono, intensidad, timbre), su rapidez de propagación, fenómenos como eco, resonancia y efecto Doppler, contaminación acústica y aplicaciones tecnológicas..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "10",
+          "etiquetaUnidad": "Eje Física · Ondas y sonido · OA 10",
+          "titulo": "El sonido: cualidades, fenómenos acústicos y tecnología"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Cada vez que vibran tus cuerdas vocales, una cuerda de guitarra o la membrana de un parlante, esa vibración comprime y descomprime las partículas del aire vecino, propagando una onda sonora. Como necesita un medio material para viajar, el sonido no se propaga en el vacío."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Qué evalúa el OA 10",
+          "parrafos": [
+            "Relacionarás tono, intensidad y timbre con frecuencia, amplitud y forma de onda; explicarás reflexión, eco, absorción, refracción, difracción, resonancia y efecto Doppler; calcularás rapidez del sonido y valorarás usos como sonar y ecógrafo."
+          ]
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Ejes de estudio"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Cualidades del sonido: tono (Hz), intensidad (dB) y timbre.",
+            "Rapidez del sonido en sólidos, líquidos y gases (v = d / t = lambda · f).",
+            "Fenómenos acústicos: eco, reverberación, resonancia, difracción y Doppler.",
+            "Contaminación acústica y aplicaciones médicas o marítimas."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Qué parámetro de la onda define cada cualidad sonora",
+      "subtituloIndice": "Cualidades y rapidez",
+      "textoVoz": "Qué parámetro de la onda define cada cualidad sonora. Cualidades y rapidez.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Qué parámetro de la onda define cada cualidad sonora"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Cualidades del sonido y su magnitud física"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Cualidad",
+            "Parámetro ondulatorio",
+            "Unidad / escala",
+            "Ejemplo perceptible"
+          ],
+          "filas": [
+            [
+              "Tono (altura)",
+              "Frecuencia (f)",
+              "Hertz (Hz)",
+              "Agudo = alta frecuencia; grave = baja frecuencia."
+            ],
+            [
+              "Intensidad (volumen)",
+              "Amplitud (A)",
+              "Decibeles (dB)",
+              "Sonido fuerte = gran amplitud; suave = pequeña amplitud."
+            ],
+            [
+              "Timbre",
+              "Forma de onda (armónicos)",
+              "Cualitativo",
+              "Permite distinguir un violín de una flauta en la misma nota."
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Expresión clave",
+          "parrafos": [
+            "v = d / t   |   v = lambda · f",
+            "En aire a 20 °C, v es cerca de 340 m/s. En general: v(sólidos) > v(líquidos) > v(gases)."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Rango audible humano",
+          "parrafos": [
+            "El oído humano percibe aproximadamente entre 20 Hz y 20 000 Hz. Por debajo están los infrasonidos y por encima los ultrasonidos (usados en ecografías)."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Reflexión, eco, resonancia y efecto Doppler",
+      "subtituloIndice": "Fenómenos acústicos",
+      "textoVoz": "Reflexión, eco, resonancia y efecto Doppler. Fenómenos acústicos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Reflexión, eco, resonancia y efecto Doppler"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Principales fenómenos del sonido"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Fenómeno",
+            "Qué ocurre con la onda",
+            "Ejemplo cotidiano"
+          ],
+          "filas": [
+            [
+              "Reflexión y eco",
+              "Rebota en una superficie rígida; hay eco si el retardo supera ~0,1 s (superficie a >= 17 m).",
+              "Gritar frente a un acantilado y oír la repetición."
+            ],
+            [
+              "Absorción",
+              "Materiales porosos transforman energía sonora en calor.",
+              "Cortinas, alfombras y paneles acústicos en estudios."
+            ],
+            [
+              "Difracción",
+              "La onda bordea obstáculos o atraviesa rendijas.",
+              "Escuchar una conversación desde otra habitación por la puerta abierta."
+            ],
+            [
+              "Resonancia",
+              "Un cuerpo vibra con máxima amplitud al recibir su frecuencia natural.",
+              "Una copa que vibra ante una nota precisa o la caja de una guitarra."
+            ],
+            [
+              "Efecto Doppler",
+              "Cambio aparente de frecuencia por movimiento relativo entre fuente y observador.",
+              "Sirena de ambulancia: más aguda al acercarse, más grave al alejarse."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Contaminación acústica, ecógrafo, sonar y estetoscopio",
+      "subtituloIndice": "Salud y tecnología",
+      "textoVoz": "Contaminación acústica, ecógrafo, sonar y estetoscopio. Salud y tecnología.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Contaminación acústica, ecógrafo, sonar y estetoscopio"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 1 · Aplicaciones tecnológicas del sonido",
+            "pie": "Controlar la reflexión y frecuencia del sonido permite ver el interior del cuerpo o del océano.",
+            "nodos": [
+              {
+                "titulo": "Ecógrafo médico",
+                "detalle": "Emite ultrasonidos (> 20 kHz) que rebotan en tejidos y construyen imágenes seguras sin radiación ionizante."
+              },
+              {
+                "titulo": "Sonar marítimo",
+                "detalle": "Mide el tiempo de ida y vuelta de un pulso sonoro en el agua para calcular profundidades o ubicar cardúmenes."
+              },
+              {
+                "titulo": "Estetoscopio",
+                "detalle": "Canaliza y amplifica ondas sonoras de baja intensidad del corazón y pulmones hacia el oído médico."
+              },
+              {
+                "titulo": "Contaminación acústica",
+                "detalle": "Exposición prolongada sobre 85 dB daña células auditivas, genera estrés y altera el descanso."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Cálculos de rapidez, longitud de onda y eco",
+      "subtituloIndice": "Modelamiento",
+      "textoVoz": "Cálculos de rapidez, longitud de onda y eco. Modelamiento.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cálculos de rapidez, longitud de onda y eco"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Cálculo de profundidad con sonar",
+          "enunciado": "Un barco emite un pulso de sonar que viaja en el agua a 1500 m/s y recibe el eco 0,4 s después. ¿Cuál es la profundidad del fondo?",
+          "pasos": [
+            "Distancia total (ida y vuelta): d_total = v · t = 1500 · 0,4 = 600 m.",
+            "Como el sonido baja y sube, divide por 2: profundidad = 600 / 2 = 300 m."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Longitud de onda de una nota musical",
+          "enunciado": "Una nota de frecuencia 680 Hz viaja en el aire a 340 m/s. Calcula su longitud de onda.",
+          "pasos": [
+            "Parte de la relación ondulatoria v = lambda · f y despeja lambda = v / f.",
+            "Sustituye los valores: lambda = 340 / 680 = 0,5 metros."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Cómo abordar problemas de sonido",
+      "subtituloIndice": "Síntesis visual",
+      "textoVoz": "Cómo abordar problemas de sonido. Síntesis visual.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cómo abordar problemas de sonido"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 2 · Cuatro claves en ejercicios de acústica",
+            "pie": "En problemas de eco recuerda siempre el factor 2 (ida y vuelta).",
+            "pasos": [
+              {
+                "etiqueta": "1. Medio",
+                "expresion": "Sólido > Líq > Gas",
+                "detalle": "La rapidez depende del medio y la temperatura, no del volumen."
+              },
+              {
+                "etiqueta": "2. Cualidad",
+                "expresion": "f / A / forma",
+                "detalle": "Tono = frecuencia; intensidad = amplitud; timbre = armónicos."
+              },
+              {
+                "etiqueta": "3. Fenómeno",
+                "expresion": "Eco / Doppler",
+                "detalle": "Acerca -> frecuencia más alta (agudo); aleja -> más baja (grave)."
+              },
+              {
+                "etiqueta": "4. Fórmula",
+                "expresion": "v = d/t = lambda·f",
+                "detalle": "Verifica unidades en metros, segundos y Hertz antes de despejar."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Confusiones clásicas sobre el sonido",
+      "subtituloIndice": "Errores frecuentes",
+      "textoVoz": "Confusiones clásicas sobre el sonido. Errores frecuentes.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Confusiones clásicas sobre el sonido"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Errores habituales y corrección"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Error común",
+            "Corrección científica"
+          ],
+          "filas": [
+            [
+              "Creer que un sonido más fuerte viaja más rápido",
+              "La amplitud cambia la intensidad (dB), no la rapidez de propagación en el mismo medio."
+            ],
+            [
+              "Olvidar dividir por 2 en problemas de eco o sonar",
+              "El tiempo medido incluye ida hasta el obstáculo y regreso al emisor."
+            ],
+            [
+              "Confundir tono alto con volumen alto",
+              "Tono alto significa sonido agudo (alta frecuencia); volumen alto significa gran amplitud."
+            ],
+            [
+              "Pensar que el sonido viaja por el espacio exterior",
+              "Es una onda mecánica: sin partículas materiales no hay propagación sonora."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Ejercicios de ondas sonoras",
+      "subtituloIndice": "Práctica",
+      "textoVoz": "Ejercicios de ondas sonoras. Práctica.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejercicios de ondas sonoras"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Resuelve con atención"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Una flauta y un piano tocan exactamente la misma nota (440 Hz) con el mismo volumen, pero los distingues al instante. ¿Qué cualidad del sonido permite diferenciarlos?",
+            "Si el sonido viaja a 340 m/s en el aire y escuchas un trueno 3 segundos después de ver el relámpago, ¿a qué distancia aproximada cayó el rayo?",
+            "Una ambulancia se aleja rápidamente de un peatón con la sirena encendida. ¿Cómo percibe el peatón el tono respecto de la frecuencia real emitida y cómo se llama este fenómeno?",
+            "¿Por qué el sonido viaja más rápido en el acero que en el aire?",
+            "Un ecógrafo utiliza ondas de 3 000 000 Hz. ¿Corresponden a infrasonido, sonido audible o ultrasonido?"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Verifica tus respuestas",
+      "subtituloIndice": "Solucionario y cierre",
+      "textoVoz": "Verifica tus respuestas. Solucionario y cierre.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Verifica tus respuestas"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Pauta de verificación"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "El timbre, determinado por la forma de onda y los armónicos propios de cada instrumento.",
+            "d = v · t = 340 m/s · 3 s = 1020 metros (aproximadamente 1 km).",
+            "Lo percibe más grave (menor frecuencia aparente) debido al efecto Doppler.",
+            "Porque en los sólidos las partículas están más juntas y fuertemente enlazadas, transmitiendo la perturbación mecánica con mayor rapidez.",
+            "Ultrasonido, ya que supera ampliamente los 20 000 Hz del límite audible humano."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Cierre del OA 10",
+          "parrafos": [
+            "El modelo ondulatorio conecta lo que escuchamos a diario con tecnologías médicas, marítimas y de protección de la salud auditiva."
+          ]
+        }
+      ]
+    }
+  ]
+}
