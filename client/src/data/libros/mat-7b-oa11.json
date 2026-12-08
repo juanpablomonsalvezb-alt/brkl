@@ -1,0 +1,489 @@
+{
+  "id": "mat-7b-oa11",
+  "oaId": "mat-7b-oa11",
+  "curso": "7.º Básico",
+  "asignatura": "Matemática",
+  "capituloEtiqueta": "Capítulo 6 · Círculo",
+  "fuenteMineduc": "Currículum Mineduc, Matemática 7.º Básico, OA 11. Referencia: Mineduc, libro escolar del nivel.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Punto de partida",
+      "subtituloIndice": "De qué trata y qué necesitas",
+      "textoVoz": "Estudiaremos las medidas del círculo.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "6",
+          "etiquetaUnidad": "Geometría · OA 11",
+          "titulo": "El círculo: perímetro y área"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Ruedas, tapas, plazas redondas: el círculo guarda una constante que aparece en todos."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Medir longitudes.",
+            "Multiplicar decimales."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Reconocer elementos del círculo.",
+            "Calcular el perímetro con π.",
+            "Calcular el área."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La **circunferencia** es la línea formada por los puntos a igual distancia de un centro. El **círculo** incluye además todo su interior."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 6.1 · Línea y región",
+            "pie": "Se miden con unidades distintas.",
+            "nodos": [
+              {
+                "titulo": "Circunferencia",
+                "detalle": "Se mide en cm"
+              },
+              {
+                "titulo": "Círculo",
+                "detalle": "Se mide en cm²"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "Todo se calcula a partir del **radio**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Elementos",
+      "subtituloIndice": "Radio, diámetro, cuerda y arco",
+      "textoVoz": "Un diámetro equivale a dos radios.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Los nombres"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Elemento",
+            "Descripción"
+          ],
+          "filas": [
+            [
+              "Radio",
+              "Une el centro con un punto del borde"
+            ],
+            [
+              "Cuerda",
+              "Segmento con extremos en el borde"
+            ],
+            [
+              "Diámetro",
+              "Cuerda que pasa por el centro"
+            ],
+            [
+              "Arco",
+              "Trozo de circunferencia"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Del radio al diámetro",
+          "enunciado": "Radio 7 cm.",
+          "pasos": [
+            "d = 2 · 7.",
+            "El diámetro es **14 cm**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Del diámetro al radio",
+          "enunciado": "Diámetro 30 m.",
+          "pasos": [
+            "r = 30 : 2.",
+            "El radio es **15 m**."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "La cuerda mayor",
+          "parrafos": [
+            "Ninguna cuerda es más larga que un diámetro."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Usar el diámetro donde la fórmula pide el radio."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Dibujar",
+      "subtituloIndice": "Con regla y compás",
+      "textoVoz": "El compás mantiene fija la distancia al centro.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Construcción"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Marca el centro con un punto.",
+            "Abre el compás según el radio, usando la regla.",
+            "Apoya la punta en el centro.",
+            "Gira sin cambiar la abertura."
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 6.2 · Para un diámetro de 8 cm",
+            "pie": "Primero se divide por dos.",
+            "pasos": [
+              {
+                "etiqueta": "Diámetro",
+                "expresion": "8 cm",
+                "detalle": "dato"
+              },
+              {
+                "etiqueta": "Radio",
+                "expresion": "4 cm",
+                "detalle": "abertura"
+              },
+              {
+                "etiqueta": "Trazo",
+                "expresion": "giro completo",
+                "detalle": "circunferencia"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Plaza",
+          "enunciado": "Una pileta tiene radio 3 m. En un plano 1 cm representa 1 m.",
+          "pasos": [
+            "Abertura: 3 cm.",
+            "El dibujo tiene **6 cm** de diámetro."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "El número pi",
+      "subtituloIndice": "Una razón constante",
+      "textoVoz": "El perímetro dividido por el diámetro da siempre lo mismo.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Descubrir π"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Si mides con un hilo el borde de objetos redondos y divides por su diámetro, obtienes valores cercanos a **3,14**. Esa razón se llama pi (π)."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Objeto (medidas aproximadas)",
+            "Borde",
+            "Diámetro",
+            "Cociente"
+          ],
+          "filas": [
+            [
+              "Moneda",
+              "7,9 cm",
+              "2,5 cm",
+              "3,16"
+            ],
+            [
+              "Plato",
+              "69 cm",
+              "22 cm",
+              "3,14"
+            ],
+            [
+              "Rueda",
+              "188 cm",
+              "60 cm",
+              "3,13"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "π tiene infinitas cifras decimales sin período. En esta guía se usa **π ≈ 3,14**."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Por qué varían",
+          "parrafos": [
+            "Las pequeñas diferencias vienen de errores al medir, no de π."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Perímetro",
+      "subtituloIndice": "Largo de la circunferencia",
+      "textoVoz": "P = π · d, o bien P = 2 · π · r.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Fórmulas"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Con radio",
+          "enunciado": "r = 5 cm.",
+          "pasos": [
+            "2 · 3,14 · 5.",
+            "P ≈ **31,4 cm**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Con diámetro",
+          "enunciado": "d = 12 m.",
+          "pasos": [
+            "3,14 · 12.",
+            "P ≈ **37,68 m**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Al revés",
+          "enunciado": "El borde mide 62,8 cm.",
+          "pasos": [
+            "r = 62,8 : (2 · 3,14).",
+            "r ≈ **10 cm**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 7 · Rueda",
+          "enunciado": "Diámetro 70 cm: avance en una vuelta.",
+          "pasos": [
+            "3,14 · 70.",
+            "Avanza ≈ **219,8 cm**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Área",
+      "subtituloIndice": "Superficie del círculo",
+      "textoVoz": "El área es pi por el radio al cuadrado.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "De sectores a un casi rectángulo"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Si cortas el círculo en muchos sectores y los alternas, se forma una figura casi rectangular de base π · r y altura r. Su área es **π · r²**."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 6.3 · Deducción",
+            "pie": "Más sectores, mejor aproximación.",
+            "pasos": [
+              {
+                "etiqueta": "Base",
+                "expresion": "π · r",
+                "detalle": "medio borde"
+              },
+              {
+                "etiqueta": "Altura",
+                "expresion": "r",
+                "detalle": "radio"
+              },
+              {
+                "etiqueta": "Área",
+                "expresion": "π · r²",
+                "detalle": "base por altura"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 8 · r = 5 cm",
+          "enunciado": "3,14 · 5 · 5.",
+          "pasos": [
+            "3,14 · 25.",
+            "A ≈ **78,5 cm²**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 9 · d = 12 m",
+          "enunciado": "Radio 6 m.",
+          "pasos": [
+            "3,14 · 36.",
+            "A ≈ **113,04 m²**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Calcular r² como 2 · r. Con r = 5 es 25, no 10."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Aplicaciones",
+      "subtituloIndice": "Figuras combinadas",
+      "textoVoz": "Suma o resta áreas según lo que quede pintado.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Anillos y partes"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 10 · Anillo",
+          "enunciado": "Radios 5 cm y 3 cm.",
+          "pasos": [
+            "3,14 · 25 menos 3,14 · 9.",
+            "Área ≈ **50,24 cm²**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 11 · Semicírculo",
+          "enunciado": "Radio 10 m.",
+          "pasos": [
+            "Círculo: 314 m².",
+            "La mitad: **157 m²**."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Quiero saber",
+            "Uso"
+          ],
+          "filas": [
+            [
+              "Cuánta cinta rodea",
+              "Perímetro"
+            ],
+            [
+              "Cuánto pasto cubre",
+              "Área"
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Unidades",
+          "parrafos": [
+            "Perímetro en unidades lineales; área en unidades cuadradas."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Síntesis",
+      "subtituloIndice": "Lo esencial del capítulo",
+      "textoVoz": "Repasa las fórmulas del círculo.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Para recordar"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Medida",
+            "Fórmula"
+          ],
+          "filas": [
+            [
+              "Diámetro",
+              "2r"
+            ],
+            [
+              "Perímetro",
+              "2 · π · r"
+            ],
+            [
+              "Área",
+              "π · r²"
+            ],
+            [
+              "π aproximado",
+              "3,14"
+            ]
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 6.4 · Chequeo",
+            "pie": "Antes de responder.",
+            "nodos": [
+              {
+                "titulo": "Radio",
+                "detalle": "¿o diámetro?"
+              },
+              {
+                "titulo": "Fórmula",
+                "detalle": "borde o superficie"
+              },
+              {
+                "titulo": "Unidad",
+                "detalle": "cm o cm²"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Meta",
+          "parrafos": [
+            "Estima: el perímetro es poco más de tres diámetros."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia para el OA 11. Alcance contrastado con el material Mineduc del nivel."
+        }
+      ]
+    }
+  ]
+}

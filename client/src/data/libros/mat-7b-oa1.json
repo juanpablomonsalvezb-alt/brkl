@@ -1,0 +1,538 @@
+{
+  "id": "mat-7b-oa1",
+  "oaId": "mat-7b-oa1",
+  "curso": "7.º Básico",
+  "asignatura": "Matemática",
+  "capituloEtiqueta": "Capítulo 1 · Enteros",
+  "fuenteMineduc": "Currículum Mineduc, Matemática 7.º Básico, OA 1. Referencia: Mineduc, libro escolar del nivel.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Punto de partida",
+      "subtituloIndice": "De qué trata y qué necesitas",
+      "textoVoz": "Los números enteros permiten contar hacia ambos lados del cero.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "1",
+          "etiquetaUnidad": "Números · OA 1",
+          "titulo": "Sumar y restar números enteros"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Temperaturas bajo cero, deudas y pisos subterráneos piden números que van hacia ambos lados del cero."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Sumar y restar números naturales.",
+            "Ubicar números en una recta."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Representar enteros y compararlos.",
+            "Sumar con igual y distinto signo.",
+            "Transformar restas en sumas."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los **enteros** reúnen a los naturales, el cero y los opuestos negativos. El signo indica hacia qué lado del cero está la cantidad."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "recta_numerica",
+            "rotulo": "Figura 1.1 · A cada lado del cero",
+            "pie": "Un número y su opuesto quedan a igual distancia del cero.",
+            "min": -6,
+            "max": 6,
+            "paso": 1,
+            "puntos": [
+              {
+                "valor": -4,
+                "etiqueta": "-4"
+              },
+              {
+                "valor": 0,
+                "etiqueta": "0"
+              },
+              {
+                "valor": 4,
+                "etiqueta": "4"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "El signo da la **dirección** y la cifra da la **distancia** desde cero."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Opuestos y valor absoluto",
+      "subtituloIndice": "Distancia al cero",
+      "textoVoz": "El valor absoluto es una distancia, por eso nunca es negativo.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Dos ideas que se usan todo el tiempo"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El **opuesto** (o inverso aditivo) de un número es el que está al otro lado del cero, a la misma distancia: el de 7 es -7 y el de -2 es 2."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El **valor absoluto**, escrito |a|, mide cuántas unidades separan a un número del cero. Así, |-9| = 9 y |9| = 9."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Número",
+            "Opuesto",
+            "Valor absoluto"
+          ],
+          "filas": [
+            [
+              "5",
+              "-5",
+              "5"
+            ],
+            [
+              "-8",
+              "8",
+              "8"
+            ],
+            [
+              "0",
+              "0",
+              "0"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Leer contextos",
+          "enunciado": "Una buceadora está 12 m bajo el nivel del mar y un dron 12 m sobre él.",
+          "pasos": [
+            "Posiciones: -12 y +12.",
+            "Son opuestos y ambos están a **12 m** del nivel del mar."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Pensar que |-9| es -9. Una distancia no puede ser negativa."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Comparar",
+      "subtituloIndice": "Orden en la recta",
+      "textoVoz": "Mientras más a la derecha, mayor es el número.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Quién es mayor"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En la recta horizontal los números crecen hacia la derecha. Todo positivo supera a todo negativo, y el cero queda entre ambos grupos."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "recta_numerica",
+            "rotulo": "Figura 1.2 · Ordenar -5, -1 y 3",
+            "pie": "De izquierda a derecha quedan de menor a mayor.",
+            "min": -6,
+            "max": 6,
+            "paso": 1,
+            "puntos": [
+              {
+                "valor": -5,
+                "etiqueta": "-5"
+              },
+              {
+                "valor": -1,
+                "etiqueta": "-1"
+              },
+              {
+                "valor": 3,
+                "etiqueta": "3"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Dos negativos",
+          "enunciado": "Comparar -15 y -3.",
+          "pasos": [
+            "-3 está más cerca del cero.",
+            "Por lo tanto **-3 > -15**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Ordenar",
+          "enunciado": "Ordenar de menor a mayor: 4, -7, 0, -2.",
+          "pasos": [
+            "Primero los negativos: -7, -2.",
+            "Luego 0 y 4: **-7 < -2 < 0 < 4**."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Pista de temperatura",
+          "parrafos": [
+            "-15 °C es más frío que -3 °C, así que -15 es menor."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Sumar con igual signo",
+      "subtituloIndice": "Avanzar en el mismo sentido",
+      "textoVoz": "Si los signos coinciden, las distancias se acumulan.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Mismo signo"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Sumar es encadenar movimientos: un positivo desplaza hacia la derecha y un negativo hacia la izquierda."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 1.3 · Igual signo",
+            "pie": "Las distancias se juntan y el signo común se mantiene.",
+            "pasos": [
+              {
+                "etiqueta": "Datos",
+                "expresion": "(-8) + (-5)",
+                "detalle": "dos negativos"
+              },
+              {
+                "etiqueta": "Distancias",
+                "expresion": "8 + 5 = 13",
+                "detalle": "valores absolutos"
+              },
+              {
+                "etiqueta": "Signo",
+                "expresion": "-13",
+                "detalle": "el común"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Deudas",
+          "enunciado": "Debes 8 mil pesos y luego 5 mil más.",
+          "pasos": [
+            "(-8) + (-5) = -13.",
+            "Debes **13 mil pesos** en total."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Positivos",
+          "enunciado": "Calcular (+6) + (+9).",
+          "pasos": [
+            "6 + 9 = 15.",
+            "El resultado es **+15**."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Signos",
+            "Resultado"
+          ],
+          "filas": [
+            [
+              "+ y +",
+              "positivo"
+            ],
+            [
+              "- y -",
+              "negativo"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Sumar con distinto signo",
+      "subtituloIndice": "Avanzar y retroceder",
+      "textoVoz": "Con signos distintos, las cantidades se compensan.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Signos diferentes"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Calcula el valor absoluto de cada sumando.",
+            "Resta el menor valor absoluto al mayor.",
+            "Escribe el signo del sumando con mayor valor absoluto."
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "recta_numerica",
+            "rotulo": "Figura 1.4 · (-7) + 12",
+            "pie": "Desde -7 se avanzan 12 unidades.",
+            "min": -8,
+            "max": 8,
+            "paso": 2,
+            "puntos": [
+              {
+                "valor": -7,
+                "etiqueta": "inicio"
+              },
+              {
+                "valor": 5,
+                "etiqueta": "final"
+              }
+            ],
+            "salto": {
+              "desde": -7,
+              "hasta": 5,
+              "etiqueta": "+12"
+            }
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Resultado positivo",
+          "enunciado": "(-7) + 12.",
+          "pasos": [
+            "12 - 7 = 5.",
+            "Domina el 12, positivo: **5**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 7 · Opuestos",
+          "enunciado": "(-6) + 6.",
+          "pasos": [
+            "6 - 6 = 0.",
+            "Un número más su opuesto da siempre **0**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Sumar 7 + 12 cuando los signos son distintos. Primero mira los signos y recién después opera."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Restar",
+      "subtituloIndice": "Sumar el opuesto",
+      "textoVoz": "Toda resta puede escribirse como una suma.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "La regla de la resta"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Restar un entero equivale a **sumar su opuesto**: a - b = a + (-b). Cambian dos cosas a la vez: la operación y el signo del segundo número."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 1.5 · -3 - (-10)",
+            "pie": "El primer número no cambia.",
+            "pasos": [
+              {
+                "etiqueta": "Original",
+                "expresion": "-3 - (-10)",
+                "detalle": "resta"
+              },
+              {
+                "etiqueta": "Reescribir",
+                "expresion": "-3 + 10",
+                "detalle": "suma el opuesto"
+              },
+              {
+                "etiqueta": "Resultado",
+                "expresion": "7",
+                "detalle": "distinto signo"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 8 · Resultado negativo",
+          "enunciado": "4 - 9.",
+          "pasos": [
+            "4 + (-9).",
+            "Resultado: **-5**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 9 · Restar un negativo",
+          "enunciado": "12 - (-4).",
+          "pasos": [
+            "12 + 4.",
+            "Resultado: **16**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Cambiar también el signo del primer número. Solo se transforma el que se resta."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Problemas",
+      "subtituloIndice": "Varias operaciones y propiedades",
+      "textoVoz": "En cadenas largas conviene agrupar por signo.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cadenas de operaciones"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La suma de enteros es **conmutativa** (el orden no altera el resultado) y **asociativa** (puedes agrupar como convenga). El cero es el elemento neutro."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 10 · Ascensor",
+          "enunciado": "Parte en el piso -15, sube 20 y baja 8.",
+          "pasos": [
+            "-15 + 20 = 5.",
+            "5 - 8 = -3: termina en el piso **-3**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 11 · Cuenta",
+          "enunciado": "Hay 25.000 pesos y se pagan 40.000.",
+          "pasos": [
+            "25.000 - 40.000 = -15.000.",
+            "El saldo es **-15.000 pesos**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 12 · Diferencia de temperatura",
+          "enunciado": "Mínima de -4 °C y máxima de 11 °C.",
+          "pasos": [
+            "11 - (-4) = 11 + 4.",
+            "La variación fue de **15 °C**."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Revisión",
+          "parrafos": [
+            "Estima el signo antes de calcular y compáralo con tu respuesta."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Síntesis",
+      "subtituloIndice": "Lo esencial del capítulo",
+      "textoVoz": "Repasa signos, valor absoluto y la regla de la resta.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Para recordar"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Situación",
+            "Qué hacer"
+          ],
+          "filas": [
+            [
+              "Comparar",
+              "El de la derecha es mayor"
+            ],
+            [
+              "Igual signo",
+              "Sumar distancias, conservar signo"
+            ],
+            [
+              "Distinto signo",
+              "Restar distancias, signo del mayor"
+            ],
+            [
+              "Restar",
+              "Sumar el opuesto"
+            ]
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 1.6 · Mapa del capítulo",
+            "pie": "Todo se apoya en la recta numérica.",
+            "nodos": [
+              {
+                "titulo": "Representar",
+                "detalle": "Recta y opuesto"
+              },
+              {
+                "titulo": "Comparar",
+                "detalle": "Posición"
+              },
+              {
+                "titulo": "Operar",
+                "detalle": "Suma y resta"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Meta",
+          "parrafos": [
+            "Antes de entregar un resultado, pregúntate si su signo tiene sentido en el contexto."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia para el OA 1. Alcance contrastado con el material Mineduc del nivel."
+        }
+      ]
+    }
+  ]
+}
