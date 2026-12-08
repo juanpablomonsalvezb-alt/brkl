@@ -1,0 +1,268 @@
+{
+  "id": "his-8b-oa3",
+  "oaId": "his-8b-oa3",
+  "curso": "8.º Básico",
+  "asignatura": "Historia, Geografía y Ciencias Sociales",
+  "capituloEtiqueta": "Capítulo 2 · El Estado moderno",
+  "fuenteMineduc": "Referencia: Historia, Geografía y Ciencias Sociales 8.º básico, texto del estudiante (Mineduc), guía docente (tomos 1 y 2), texto Santillana y temario oficial de exámenes libres. Redacción, ejemplos y ejercicios propios.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "El nacimiento del Estado moderno",
+      "subtituloIndice": "Cómo los reyes concentraron el poder tras el feudalismo",
+      "textoVoz": "En este capítulo caracterizarás el Estado moderno y sus instituciones centrales frente a la fragmentación medieval.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "2",
+          "etiquetaUnidad": "Módulo 1 · Inicios de la Modernidad · OA 3",
+          "titulo": "El Estado moderno y la centralización del poder"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Desde fines del siglo XV, monarquías como España, Francia e Inglaterra unificaron territorios, crearon impuestos permanentes y formaron ejércitos profesionales bajo la autoridad real."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Comprender el sistema feudal y el poder de los señores locales",
+            "Ubicar los inicios de la Edad Moderna"
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Explicar los seis pilares institucionales del Estado moderno",
+            "Contrastar la fragmentación feudal con la centralización monárquica",
+            "Distinguir la monarquía absoluta de la monarquía parlamentaria"
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En la Edad Media el rey era muchas veces un 'primero entre iguales' que dependía de la lealtad de los nobles feudales. En la Edad Moderna el monarca concentró la soberanía sobre todo un territorio delimitado."
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Los pilares institucionales del Estado moderno",
+      "subtituloIndice": "Seis herramientas que hicieron posible gobernar grandes reinos",
+      "textoVoz": "Concentrar el poder exigió crear burocracia, impuestos estables, diplomacia y fuerzas armadas leales al rey.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Pilares de la centralización"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Institución",
+            "Función en el Estado moderno"
+          ],
+          "filas": [
+            [
+              "Concentración del poder real",
+              "El monarca dicta leyes generales y unifica la justicia por sobre los señores locales"
+            ],
+            [
+              "Burocracia profesional",
+              "Funcionarios letrados pagados por la Corona administran las provincias"
+            ],
+            [
+              "Sistema fiscal centralizado",
+              "Impuestos permanentes financian el gobierno, obras y guerras"
+            ],
+            [
+              "Ejército permanente y profesional",
+              "Tropas a sueldo leales al rey reemplazan a las huestes feudales temporales"
+            ],
+            [
+              "Diplomacia y fronteras",
+              "Embajadores permanentes negocian alianzas, tratados y límites territoriales"
+            ],
+            [
+              "Monopolio comercial y expansión",
+              "La Corona regula rutas ultramarinas y busca nuevos territorios"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Contraste entre poder feudal y Estado moderno",
+      "subtituloIndice": "De la dispersión local a la autoridad unificada",
+      "textoVoz": "Comparar ambos modelos políticos muestra por qué cambió la vida de nobles, burgueses y campesinos.",
+      "bloques": [
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Dimensión",
+            "Feudalismo medieval",
+            "Estado moderno (siglos XV-XVII)"
+          ],
+          "filas": [
+            [
+              "Justicia y leyes",
+              "Cada señor feudal aplicaba normas en su feudo",
+              "Leyes comunes y tribunales dependientes del rey"
+            ],
+            [
+              "Defensa militar",
+              "Caballeros vasallos convocados por lealtad personal",
+              "Ejército profesional pagado con el tesoro real"
+            ],
+            [
+              "Alianza social clave",
+              "Nobleza guerrera y clero",
+              "Monarquía apoyada financieramente por la burguesía urbana"
+            ]
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué la burguesía comercial de las ciudades apoyó inicialmente el fortalecimiento de los reyes?",
+          "respuesta": "Porque un Estado unificado eliminaba peajes locales arbitrarios, unificaba monedas y daba seguridad jurídica a las rutas comerciales."
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "El absolutismo monárquico y sus teóricos",
+      "subtituloIndice": "El poder sin límites institucionales justificado por derecho divino",
+      "textoVoz": "En el siglo XVII el absolutismo alcanzó su cumbre, especialmente en la Francia de Luis XIV.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Fundamentos del absolutismo"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En una **monarquía absoluta**, el rey concentraba los poderes ejecutivo, legislativo y judicial sin estar obligado a rendir cuentas a un parlamento. Teóricos como **Jacques Bossuet** defendieron el **derecho divino** (el poder real provenía directamente de Dios), mientras **Thomas Hobbes** argumentó en *Leviatán* (1651) que un soberano fuerte era necesario para evitar la guerra civil y el caos."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "**Nicolás Maquiavelo**, ya en *El Príncipe* (1513), había separado la política de la moral religiosa, analizando cómo un gobernante construye y conserva un Estado estable."
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Una excepción clave: la monarquía parlamentaria inglesa",
+      "subtituloIndice": "Cuando el Parlamento logra limitar el poder del rey",
+      "textoVoz": "No toda Europa siguió el mismo camino: en Inglaterra las revoluciones del siglo XVII limitaron al monarca.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "El caso inglés y la Declaración de Derechos (1689)"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Tras guerras civiles y la Revolución Gloriosa de 1688, el Parlamento inglés aprobó el **Bill of Rights (1689)**, que estableció que el rey no podía suspender leyes ni cobrar nuevos impuestos sin autorización del Parlamento. Así nació la **monarquía parlamentaria**, antecedente directo del constitucionalismo moderno."
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Unificación territorial en España y Francia",
+      "subtituloIndice": "Matrimonios dinásticos, guerras y centralización",
+      "textoVoz": "La consolidación de fronteras claras impulsó la expansión ultramarina europea hacia América.",
+      "bloques": [
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Los Reyes Católicos en España",
+          "enunciado": "¿Cómo consolidaron la reina Isabel I y el rey Fernando II un Estado moderno a fines del siglo XV?",
+          "pasos": [
+            "Unieron sus coronas (1469), completaron la toma de Granada (1492), crearon instituciones centralizadas y financiaron la expedición de Cristóbal Colón.",
+            "Con ello sentaron las bases del futuro imperio hispánico en América."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Legado del Estado moderno en la actualidad",
+      "subtituloIndice": "Qué instituciones nacidas en el siglo XVI siguen existiendo hoy",
+      "textoVoz": "Aunque hoy vivimos en repúblicas democráticas y no en monarquías absolutas, varias piezas administrativas nacieron entonces.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Continuidades institucionales"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Las fronteras delimitadas, los ministerios y funcionarios públicos, el cobro centralizado de impuestos, las embajadas diplomáticas y la existencia de leyes válidas para todo el país son herencias estructurales del Estado moderno, transformadas luego por la democracia y los derechos ciudadanos."
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Práctica nueva sobre el Estado moderno",
+      "subtituloIndice": "Responde las cuatro actividades",
+      "textoVoz": "Verifica que distingues feudalismo, Estado moderno, absolutismo y monarquía parlamentaria.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Actividades"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "1. Nombra tres rasgos que diferencian al Estado moderno de la organización política feudal medieval.",
+            "2. ¿Por qué un sistema fiscal centralizado era indispensable para mantener un ejército profesional y una burocracia?",
+            "3. Explica en qué se diferenciaba la monarquía absoluta francesa de la monarquía parlamentaria inglesa del siglo XVII.",
+            "4. Menciona dos instituciones del Estado moderno que continúan presentes en los Estados democráticos actuales."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Síntesis y solucionario",
+      "subtituloIndice": "Resumen del OA 3 y respuestas verificadas",
+      "textoVoz": "Revisa tus respuestas antes de entrar al Aula.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Claves para el examen"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "El Estado moderno concentró el poder en el rey superando la fragmentación feudal.",
+            "Sus pilares fueron burocracia, sistema fiscal, ejército permanente, diplomacia y monopolio comercial.",
+            "El absolutismo (Luis XIV) concentró todos los poderes sin contrapesos; Inglaterra limitó al rey mediante el Parlamento (1689)."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas de la práctica (página 8)"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Pregunta",
+            "Respuesta esperada"
+          ],
+          "filas": [
+            [
+              "1. Rasgos",
+              "Poder centralizado en el rey, leyes unificadas, burocracia profesional, impuestos permanentes y ejército a sueldo."
+            ],
+            [
+              "2. Impuestos",
+              "Porque funcionarios y soldados profesionales requerían pagos regulares y estables que solo un tesoro centralizado podía financiar."
+            ],
+            [
+              "3. Absoluta vs. parlamentaria",
+              "En la absoluta el rey concentra todos los poderes sin límites legales; en la parlamentaria el rey debe respetar leyes e impuestos aprobados por el Parlamento."
+            ],
+            [
+              "4. Continuidades",
+              "Fronteras definidas, burocracia pública, recaudación fiscal centralizada y servicio diplomático."
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

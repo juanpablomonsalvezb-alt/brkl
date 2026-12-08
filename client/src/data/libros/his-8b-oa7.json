@@ -1,0 +1,277 @@
+{
+  "id": "his-8b-oa7",
+  "oaId": "his-8b-oa7",
+  "curso": "8.º Básico",
+  "asignatura": "Historia, Geografía y Ciencias Sociales",
+  "capituloEtiqueta": "Capítulo 4 · Impacto de la conquista",
+  "fuenteMineduc": "Referencia: Historia, Geografía y Ciencias Sociales 8.º básico, texto del estudiante (Mineduc), guía docente (tomos 1 y 2), texto Santillana y temario oficial de exámenes libres. Redacción, ejemplos y ejercicios propios.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Efectos de la conquista europea en América",
+      "subtituloIndice": "Catástrofe demográfica, transformación cultural y debates éticos",
+      "textoVoz": "En este capítulo analizarás las consecuencias profundas de la conquista para las sociedades indígenas y los debates sobre su legitimidad.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "4",
+          "etiquetaUnidad": "Módulo 2 · Conquista y Colonia · OA 7",
+          "titulo": "Impacto de la conquista y debate sobre su legitimidad"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "La conquista europea del siglo XVI significó el colapso de grandes imperios indígenas, una crisis demográfica sin precedentes y el primer debate moderno sobre la dignidad y derechos de los pueblos conquistados."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Reconocer las civilizaciones maya, azteca e inca y pueblos originarios de Chile",
+            "Comprender la expansión europea del siglo XVI"
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Explicar las causas del desplome demográfico indígena",
+            "Analizar la desestructuración económica, política y cultural indígena",
+            "Evaluar el debate de Valladolid (Las Casas frente a Sepúlveda)"
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La conquista no fue un encuentro pacífico entre iguales: implicó violencia armada, imposición política y religiosa, pero también resistencia y adaptaciones culturales indígenas."
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "El colapso demográfico indígena",
+      "subtituloIndice": "Por qué cayó drásticamente la población originaria en el siglo XVI",
+      "textoVoz": "En menos de un siglo, amplias regiones de América perdieron gran parte de su población indígena por causas combinadas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cuatro factores del desplome demográfico"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Factor",
+            "Cómo actuó sobre la población indígena"
+          ],
+          "filas": [
+            [
+              "Epidemias (viruela, sarampión, tifus, gripe)",
+              "Principal causa: los pueblos americanos carecían de defensas biológicas frente a microbios euroasiáticos"
+            ],
+            [
+              "Guerras de conquista",
+              "Bajas en combate, alianzas forzadas y destrucción de aldeas y cultivos"
+            ],
+            [
+              "Trabajo forzado (encomienda y mita)",
+              "Jornadas extenuantes en minas y lavaderos de oro provocaron agotamiento y alta mortalidad"
+            ],
+            [
+              "Desgano vital y desarraigo",
+              "Pérdida de tierras, familias y cosmovisión redujo la natalidad"
+            ]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Factor decisivo según la historiografía",
+          "parrafos": [
+            "Las armas de acero y los caballos dieron ventaja táctica en batalla, pero el factor que provocó la mayor cantidad de muertes en todo el continente fueron las **epidemias** desconocidas en América."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Desestructuración política, económica y cultural",
+      "subtituloIndice": "Cómo cambió la vida cotidiana de las comunidades originarias",
+      "textoVoz": "La imposición del orden español reorganizó el territorio, el trabajo y las creencias.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Transformaciones profundas"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "**Política:** caída de los imperios azteca (1521) e inca (1532-1533) y subordinación de autoridades locales (caciques/curacas) a la Corona.",
+            "**Económica:** introducción de la propiedad privada de tierras, moneda, tributo en dinero o trabajo y desplazamiento de cultivos ancestrales.",
+            "**Religiosa y cultural:** evangelización obligatoria, destrucción de templos antiguos (extirpación de idolatrías) y surgimiento del **sincretismo** (fusión de elementos católicos e indígenas)."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "El intercambio colombino entre dos mundos",
+      "subtituloIndice": "Cultivos, animales y cambios ecológicos en ambos continentes",
+      "textoVoz": "La conexión permanente entre América y Europa transformó la alimentación y los paisajes de todo el planeta.",
+      "bloques": [
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Desde América hacia Europa y el mundo",
+            "Desde Europa/África hacia América"
+          ],
+          "filas": [
+            [
+              "Papa, maíz, tomate, cacao, palta, porotos, zapallo, ají",
+              "Trigo, vid, olivo, caña de azúcar, arroz, cítricos"
+            ],
+            [
+              "Pavo, alpaca y llama (en menor escala)",
+              "Caballo, vaca, cerdo, oveja, gallina (y enfermedades infecciosas)"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La papa y el maíz americanos ayudaron a reducir hambrunas en Europa y Asia, mientras el caballo y el ganado transformaron radicalmente el paisaje y las estrategias de pueblos como los mapuches en Chile."
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Polémica ética sobre si fue justa la conquista",
+      "subtituloIndice": "Junta de Valladolid (1550-1551): ¿eran libres o siervos los indígenas?",
+      "textoVoz": "Dentro de la propia España surgió una polémica filosófica y jurídica decisiva sobre si era justo someter por la fuerza a los pueblos americanos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Dos posturas enfrentadas en Valladolid"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Pensador",
+            "Postura central",
+            "Argumento principal"
+          ],
+          "filas": [
+            [
+              "Juan Ginés de Sepúlveda",
+              "Justificaba la guerra de conquista y la tutela armada",
+              "Retomando a Aristóteles, afirmaba que los indígenas eran 'inferiores' y debían someterse para ser civilizados y evangelizados"
+            ],
+            [
+              "Fray Bartolomé de Las Casas",
+              "Defendía la libertad y dignidad plena de los indígenas",
+              "Afirmaba que los indígenas son seres humanos racionales con derecho a sus tierras y que la evangelización solo debía ser pacífica"
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Puente con los derechos humanos",
+          "parrafos": [
+            "Las denuncias de Las Casas y las reflexiones de Francisco de Vitoria en la Escuela de Salamanca influyeron en las **Leyes Nuevas (1542)** y son consideradas antecedentes tempranos del derecho internacional y los derechos humanos."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Resistencia y agencia indígena",
+      "subtituloIndice": "Los pueblos originarios no fueron actores pasivos",
+      "textoVoz": "Frente a la conquista existieron múltiples estrategias: resistencia armada, negociación diplomática y preservación cultural.",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "En Chile, la resistencia mapuche detuvo el avance español más allá del Biobío luego del triunfo indígena en Curalaba (1598), obligando a la Corona a establecer una frontera militar y diplomática duradera."
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Análisis de fuentes históricas del siglo XVI",
+      "subtituloIndice": "Leer testimonios de conquistadores e indígenas con ojo crítico",
+      "textoVoz": "Contrastar crónicas europeas con relatos indígenas revela perspectivas muy distintas del mismo proceso.",
+      "bloques": [
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Evaluar el sesgo de una fuente",
+          "enunciado": "Un cronista español escribe en 1545 que los indígenas fueron 'pacificados para su propio bien', mientras una carta indígena de 1560 denuncia abusos en la mita minera.",
+          "pasos": [
+            "Paso 1: Identifica quién escribe y qué intereses defiende cada autor.",
+            "Paso 2: Concluye que contrastar ambas visiones permite reconstruir el conflicto sin aceptar una versión única."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Práctica nueva sobre el impacto de la conquista",
+      "subtituloIndice": "Resuelve las cuatro actividades",
+      "textoVoz": "Comprueba tu análisis de causas demográficas, sincretismo y debate ético.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Actividades"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "1. ¿Cuál fue la principal causa del desplome demográfico indígena en el siglo XVI y qué otros dos factores lo agravaron?",
+            "2. Explica qué significa **sincretismo cultural** en el contexto de la evangelización en América.",
+            "3. Resume la diferencia central entre los argumentos de Juan Ginés de Sepúlveda y los de Bartolomé de Las Casas.",
+            "4. Menciona dos cultivos americanos que transformaron la alimentación europea y dos animales europeos que cambiaron América."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Síntesis y solucionario",
+      "subtituloIndice": "Resumen del OA 7 y respuestas verificadas",
+      "textoVoz": "Revisa tus respuestas antes de pasar al Aula.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Claves para el examen"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Las epidemias, sumadas a guerras y trabajo forzado, provocaron una catástrofe demográfica indígena.",
+            "La conquista desestructuró imperios y economías ancestrales, pero generó sincretismo y resistencia activa.",
+            "En la Junta de Valladolid (1550-1551), Las Casas defendió la humanidad y libertad indígena frente a Sepúlveda, sentando precedentes de derechos humanos."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas de la práctica (página 8)"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Pregunta",
+            "Respuesta esperada"
+          ],
+          "filas": [
+            [
+              "1. Demografía",
+              "Principal causa: epidemias (viruela, sarampión). Agravantes: guerras de conquista y trabajo forzado en encomienda y mita."
+            ],
+            [
+              "2. Sincretismo",
+              "Fusión creativa de prácticas y símbolos religiosos católicos con tradiciones y cosmovisiones indígenas."
+            ],
+            [
+              "3. Valladolid",
+              "Sepúlveda justificaba la conquista y subordinación armada; Las Casas defendía la racionalidad, libertad y evangelización exclusivamente pacífica."
+            ],
+            [
+              "4. Intercambio",
+              "De América: papa y maíz (o tomate/cacao). De Europa: caballo y vaca (o trigo/cerdo)."
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

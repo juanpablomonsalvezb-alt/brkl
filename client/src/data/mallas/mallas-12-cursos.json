@@ -2909,7 +2909,8 @@
           "semanas": "Sem. 1–7",
           "titulo": "Comparar la sociedad medieval y moderna, considerando los cambios que implicó la ruptura de la unidad",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "his-8b-oa2"
         },
         {
           "oaCodigo": "OA 3",
@@ -2918,7 +2919,8 @@
           "semanas": "Sem. 1–7",
           "titulo": "Caracterizar el Estado moderno considerando sus principales rasgos, como la concentración del poder en",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "his-8b-oa3"
         },
         {
           "oaCodigo": "OA 4",
@@ -2927,7 +2929,8 @@
           "semanas": "Sem. 1–7",
           "titulo": "Caracterizar la economía mercantilista del siglo XVI, considerando fenómenos económicos como la",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "his-8b-oa4"
         },
         {
           "oaCodigo": "OA 7",
@@ -2936,7 +2939,8 @@
           "semanas": "Sem. 8–15",
           "titulo": "Analizar y evaluar el impacto de la conquista de América en la cultura europea, considerando la",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "his-8b-oa7"
         },
         {
           "oaCodigo": "OA 11",
@@ -2945,7 +2949,8 @@
           "semanas": "Sem. 8–15",
           "titulo": "Analizar el proceso de formación de la sociedad colonial americana considerando elementos como la",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "his-8b-oa11"
         },
         {
           "oaCodigo": "OA 12",
@@ -2954,7 +2959,8 @@
           "semanas": "Sem. 8–15",
           "titulo": "Analizar y evaluar las formas de convivencia y los tipos de conflicto que surgen entre españoles",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "his-8b-oa12"
         },
         {
           "oaCodigo": "OA 14",
@@ -2963,7 +2969,8 @@
           "semanas": "Sem. 16–21",
           "titulo": "Caracterizar la Ilustración como corriente de pensamiento basada en la razón, considerando sus",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "his-8b-oa14"
         },
         {
           "oaCodigo": "OA 16",
@@ -2972,7 +2979,8 @@
           "semanas": "Sem. 16–21",
           "titulo": "Explicar la independencia de las colonias hispanoamericanas como un proceso",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "his-8b-oa16"
         },
         {
           "oaCodigo": "OA 18",
@@ -2981,7 +2989,8 @@
           "semanas": "Sem. 16–21",
           "titulo": "Explicar el concepto de Derechos del Hombre y del Ciudadano difundido en el marco de la Ilustración y la",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "his-8b-oa18"
         },
         {
           "oaCodigo": "OA 20",
@@ -2990,7 +2999,8 @@
           "semanas": "Sem. 22–27",
           "titulo": "Explicar los criterios que definen a una región, considerando factores físicos y humanos que la",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "his-8b-oa20"
         },
         {
           "oaCodigo": "OA 21",
@@ -2999,7 +3009,8 @@
           "semanas": "Sem. 22–27",
           "titulo": "Analizar y evaluar problemáticas asociadas a la región en Chile -como los grados de conexión y de",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "his-8b-oa21"
         },
         {
           "oaCodigo": "OA 22",
@@ -3008,7 +3019,8 @@
           "semanas": "Sem. 22–27",
           "titulo": "Aplicar el concepto de desarrollo para analizar diversos aspectos de las regiones en Chile, considerando",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "his-8b-oa22"
         }
       ]
     },

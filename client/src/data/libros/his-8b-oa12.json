@@ -1,0 +1,246 @@
+{
+  "id": "his-8b-oa12",
+  "oaId": "his-8b-oa12",
+  "curso": "8.º Básico",
+  "asignatura": "Historia, Geografía y Ciencias Sociales",
+  "capituloEtiqueta": "Capítulo 6 · Frontera y parlamentos",
+  "fuenteMineduc": "Referencia: Historia, Geografía y Ciencias Sociales 8.º básico, texto del estudiante (Mineduc), guía docente (tomos 1 y 2), texto Santillana y temario oficial de exámenes libres. Redacción, ejemplos y ejercicios propios.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "La frontera del Biobío: guerra, parlamentos y convivencia",
+      "subtituloIndice": "Más allá de la guerra continua: comercio y diplomacia colonial",
+      "textoVoz": "En este capítulo analizarás las formas de conflicto y convivencia entre españoles y mapuches durante el período colonial en Chile.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "6",
+          "etiquetaUnidad": "Módulo 2 · Conquista y Colonia · OA 12",
+          "titulo": "Convivencia y conflicto en la frontera colonial"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Tras el desastre de Curalaba (1598), el río Biobío se convirtió en una frontera viva donde alternaron enfrentamientos armados, comercio intenso, mestizaje y acuerdos diplomáticos llamados parlamentos."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Conocer la organización del Chile colonial y la resistencia indígena",
+            "Ubicar geográficamente el río Biobío y La Araucanía"
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Explicar por qué la frontera del Biobío fue un espacio dinámico de intercambio",
+            "Analizar la evolución desde la guerra ofensiva a la guerra defensiva y los parlamentos",
+            "Evaluar el significado político de parlamentos como el de Quilín (1641)"
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Durante mucho tiempo se presentó la Guerra de Arauco como un combate ininterrumpido de tres siglos. La historiografía actual demuestra que los períodos de **convivencia fronteriza, comercio y diplomacia** fueron tan relevantes como los enfrentamientos."
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "El quiebre de 1598 y la creación del ejército profesional",
+      "subtituloIndice": "Cómo nació la frontera estable del Biobío",
+      "textoVoz": "La victoria mapuche en Curalaba obligó a la Corona española a cambiar por completo su estrategia militar y financiera.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Consecuencias inmediatas de Curalaba (1598)"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Destrucción o abandono de las siete ciudades españolas fundadas al sur del río Biobío (excepto Chiloé y luego Valdivia).",
+            "Establecimiento de una línea de fuertes fronterizos a lo largo del río Biobío.",
+            "Creación de un **ejército profesional permanente** en Chile, financiado desde el Virreinato del Perú mediante el **Real Situado**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Guerra ofensiva, guerra defensiva y malocas/malones",
+      "subtituloIndice": "Tres dinámicas de conflicto en el siglo XVII",
+      "textoVoz": "Las estrategias españolas oscilaron entre campañas militares agresivas y esfuerzos misioneros pacíficos.",
+      "bloques": [
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Estrategia o práctica",
+            "Características principales"
+          ],
+          "filas": [
+            [
+              "Guerra ofensiva",
+              "Campañas armadas al sur del Biobío; en 1608 la Corona autorizó esclavizar indígenas capturados en guerra (derogada en 1674)"
+            ],
+            [
+              "Guerra defensiva (Luis de Valdivia, 1612)",
+              "Propuso mantener la frontera sin ataques y enviar misioneros jesuitas pacíficos; fracasó tras conflictos locales"
+            ],
+            [
+              "Malocas y malones",
+              "Incursiones rápidas de saqueo y captura de ganado o cautivos realizadas por españoles (malocas) y por grupos mapuches (malones)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Los parlamentos: diplomacia formal en la frontera",
+      "subtituloIndice": "El Parlamento de Quilín (1641) y el reconocimiento territorial",
+      "textoVoz": "Al comprobar que no podía someter militarmente a los mapuches, la Corona recurrió a reuniones diplomáticas solemnes.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "¿Qué era un parlamento?"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los **parlamentos** eran asambleas solemnes que duraban varios días, con protocolos propios de la tradición mapuche (discursos, regalos, intercambio de rehenes y comidas compartidas), donde gobernadores españoles y lonkos mapuches negociaban paz y comercio."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "El Parlamento de Quilín (1641)",
+          "parrafos": [
+            "Fue el primer gran tratado oficial: la Corona reconoció el territorio mapuche independiente al sur del río Biobío, mientras los mapuches se comprometieron a permitir el ingreso de misioneros y no aliarse con enemigos extranjeros de España."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Vida fronteriza: comercio, conchavo y mestizaje",
+      "subtituloIndice": "Un espacio poroso donde circulaban bienes, idiomas y personas",
+      "textoVoz": "En tiempos de paz la frontera funcionó como un activo mercado intercultural.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Intercambios cotidianos en la frontera"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Qué ofrecían las comunidades mapuches",
+            "Qué ofrecían españoles y criollos"
+          ],
+          "filas": [
+            [
+              "Ponchos y tejidos de lana, ganado vacuno y caballar, piñones y sal",
+              "Herramientas de hierro, cuchillos, vino, trigo, añil y adornos de plata"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Este trueque fronterizo (llamado **conchavo**) generó también vínculos familiares, bilingüismo y figuras mediadoras como los **lenguaraces** (intérpretes) y **capitanes de amigos**."
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Cambios culturales en la sociedad mapuche",
+      "subtituloIndice": "Adopción del caballo, la platería y expansión ganadera",
+      "textoVoz": "El contacto fronterizo transformó la economía y la organización política mapuche sin eliminar su autonomía.",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Los mapuches dominaron rápidamente la equitación (creando una caballería formidable), desarrollaron una refinada **platería** con monedas obtenidas en el comercio y expandieron circuitos ganaderos a ambos lados de la cordillera de los Andes (hacia las pampas)."
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Evaluar mitos y fuentes sobre la frontera",
+      "subtituloIndice": "Superar la visión simplista de 'solo guerra'",
+      "textoVoz": "Analizar tratados y actas de parlamentos muestra la complejidad real de la relación hispano-mapuche.",
+      "bloques": [
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Interpretar el valor histórico de Quilín",
+          "enunciado": "¿Por qué el Parlamento de Quilín demuestra la fuerza política y militar mapuche en el siglo XVII?",
+          "pasos": [
+            "Porque la Corona española debió negociar de igual a igual mediante tratados diplomáticos formales.",
+            "Reconoció de hecho la autonomía territorial mapuche al sur del Biobío durante más de dos siglos."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Práctica nueva sobre la frontera colonial",
+      "subtituloIndice": "Resuelve las cuatro actividades",
+      "textoVoz": "Comprueba tu comprensión sobre conflicto, parlamentos y convivencia fronteriza.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Actividades"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "1. ¿Qué hito de 1598 consolidó al río Biobío como frontera y obligó a crear un ejército profesional financiado por el Real Situado?",
+            "2. Explica la diferencia entre la **guerra ofensiva** y la **guerra defensiva** impulsada por el padre Luis de Valdivia.",
+            "3. ¿Qué acordaron españoles y mapuches en el **Parlamento de Quilín (1641)**?",
+            "4. Menciona dos ejemplos concretos de convivencia o intercambio pacífico en la frontera colonial."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Síntesis y solucionario",
+      "subtituloIndice": "Resumen del OA 12 y respuestas verificadas",
+      "textoVoz": "Revisa tus respuestas antes de pasar al Aula.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Claves para el examen"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Tras Curalaba (1598) el Biobío se volvió frontera estable con ejército profesional financiado por el Real Situado.",
+            "Coexistieron formas de conflicto (guerra ofensiva, malocas y malones) con formas de convivencia (conchavo, mestizaje y misiones).",
+            "Los parlamentos, iniciados en Quilín (1641), fueron instancias diplomáticas que reconocieron la autonomía territorial mapuche."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas de la práctica (página 8)"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Pregunta",
+            "Respuesta esperada"
+          ],
+          "filas": [
+            [
+              "1. Hito de 1598",
+              "La batalla o desastre de Curalaba."
+            ],
+            [
+              "2. Estrategias",
+              "La guerra ofensiva buscaba someter mediante ataques armados y esclavitud; la guerra defensiva proponía frenar ataques y evangelizar pacíficamente con misioneros."
+            ],
+            [
+              "3. Quilín",
+              "El reconocimiento de la autonomía territorial mapuche al sur del Biobío y el compromiso de paz, permiso a misioneros y no alianza con potencias rivales."
+            ],
+            [
+              "4. Convivencia",
+              "Comercio o conchavo (ponchos y ganado por hierro y vino), parlamentos diplomáticos, bilingüismo y mestizaje fronterizo."
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

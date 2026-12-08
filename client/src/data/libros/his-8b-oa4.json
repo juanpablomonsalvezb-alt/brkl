@@ -1,0 +1,256 @@
+{
+  "id": "his-8b-oa4",
+  "oaId": "his-8b-oa4",
+  "curso": "8.º Básico",
+  "asignatura": "Historia, Geografía y Ciencias Sociales",
+  "capituloEtiqueta": "Capítulo 3 · Economía mercantilista",
+  "fuenteMineduc": "Referencia: Historia, Geografía y Ciencias Sociales 8.º básico, texto del estudiante (Mineduc), guía docente (tomos 1 y 2), texto Santillana y temario oficial de exámenes libres. Redacción, ejemplos y ejercicios propios.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "La economía mercantilista del siglo XVI",
+      "subtituloIndice": "Metales preciosos, rutas oceánicas y expansión europea",
+      "textoVoz": "En este capítulo caracterizarás el mercantilismo, la circulación de oro y plata, la revolución de los precios y la competencia entre potencias.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "3",
+          "etiquetaUnidad": "Módulo 1 · Inicios de la Modernidad · OA 4",
+          "titulo": "La economía mercantilista y el comercio mundial"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "La llegada europea a América y la apertura de rutas hacia Asia integraron por primera vez un circuito comercial planetario regulado por los Estados bajo principios mercantilistas."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Comprender el fortalecimiento de las monarquías europeas",
+            "Ubicar rutas marítimas entre Europa, África, América y Asia"
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Definir los principios centrales del mercantilismo estatal",
+            "Explicar el rol de los metales preciosos y la revolución de los precios",
+            "Analizar el monopolio comercial y la competencia entre imperios"
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central del mercantilismo",
+          "parrafos": [
+            "El **mercantilismo** sostuvo que la riqueza y el poder de un reino se medían por las reservas de **oro y plata acumulados** que lograba acumular, por lo que el Estado debía intervenir activamente en la economía."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Principios y medidas de la política mercantilista",
+      "subtituloIndice": "Cómo intervenía el Estado para acumular riqueza",
+      "textoVoz": "Los gobiernos mercantilistas buscaron vender más al extranjero de lo que compraban para que entrara oro y plata al reino.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cinco herramientas del mercantilismo"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Medida mercantilista",
+            "En qué consistía",
+            "Objetivo perseguido"
+          ],
+          "filas": [
+            [
+              "Balanza comercial favorable",
+              "Exportar más bienes manufacturados que los importados",
+              "Atraer oro y plata hacia el tesoro nacional"
+            ],
+            [
+              "Proteccionismo aduanero",
+              "Imponer altos aranceles (impuestos) a productos extranjeros",
+              "Proteger la industria y talleres propios"
+            ],
+            [
+              "Monopolio comercial colonial",
+              "Obligar a las colonias a comerciar exclusivamente con su metrópoli",
+              "Controlar metales y materias primas americanas"
+            ],
+            [
+              "Compañías comerciales estatales",
+              "Sociedades con privilegios exclusivos (ej. Indias Orientales)",
+              "Financiar y asegurar flotas oceánicas"
+            ],
+            [
+              "Fomento a manufacturas",
+              "Apoyar talleres textiles, astilleros y minería",
+              "Vender productos con mayor valor agregado"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Expansión de rutas y economía-mundo",
+      "subtituloIndice": "Del Mediterráneo al Atlántico y el Pacífico",
+      "textoVoz": "En el siglo XVI el eje comercial se desplazó desde el mar Mediterráneo hacia el océano Atlántico.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Circuitos globales del siglo XVI"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Portugueses rodearon África para llegar a las especias de Asia; españoles conectaron América con Sevilla y también unieron Acapulco con Manila a través del océano Pacífico (el Galeón de Manila). Por primera vez bienes, plantas, personas y plata circularon conectando cuatro continentes."
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Circulación de metales preciosos y revolución de los precios",
+      "subtituloIndice": "Por qué la abundancia de plata encareció la vida en Europa",
+      "textoVoz": "Las minas americanas como Potosí (actual Bolivia) y Zacatecas (México) inyectaron toneladas de plata en la economía europea.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "¿Qué fue la revolución de los precios?"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Durante el siglo XVI los precios de alimentos y bienes básicos en Europa subieron sostenidamente (inflación). Al entrar enormes cantidades de oro y plata americanos mucho más rápido que el aumento de la producción agrícola e industrial, **el valor de cada moneda cayó** y se necesitaron más monedas para comprar el mismo pan o tela."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Consecuencia paradójica para España",
+          "enunciado": "Aunque España recibía la mayor parte de la plata americana, gran parte salía rápidamente hacia banqueros y fabricantes de otros países europeos.",
+          "pasos": [
+            "Motivo: España gastaba la plata en guerras costosas y en comprar manufacturas extranjeras en lugar de desarrollar suficiente industria propia.",
+            "Así, países con fuerte producción manufacturera y banca terminaron capitalizando buena parte de esa riqueza."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Competencia entre potencias y piratería",
+      "subtituloIndice": "Rivalidad naval por el control de rutas y colonias",
+      "textoVoz": "El monopolio ibérico despertó la competencia directa de Inglaterra, Francia y los Países Bajos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Guerras comerciales, corsarios y contrabando"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Como los mercantilistas creían que la riqueza mundial era una torta fija (si un país ganaba, otro perdía), la competencia económica derivó en guerras navales, **contrabando** en puertos americanos y ataques de **corsarios** (navegantes autorizados por una Corona rival, como Francis Drake) contra los galeones españoles."
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Banca, letras de cambio y capitalismo comercial",
+      "subtituloIndice": "Nuevos instrumentos financieros para el comercio a larga distancia",
+      "textoVoz": "Mover cofres de monedas por mares peligrosos impulsó el desarrollo de bancos, seguros marítimos y créditos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Innovaciones financieras del siglo XVI"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "**Bancos y prestamistas:** financiaron viajes de exploración y campañas reales a cambio de intereses.",
+            "**Letras de cambio:** documentos escritos que permitían cobrar dinero en otra ciudad sin transportar oro físico.",
+            "**Sociedades por acciones:** repartían el alto riesgo de las expediciones ultramarinas entre múltiples inversionistas."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Impacto en las colonias americanas",
+      "subtituloIndice": "Especialización extractiva y dependencia económica",
+      "textoVoz": "El monopolio mercantilista moldeó la economía de América Latina durante tres siglos.",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Bajo el monopolio español (supervisado por la Casa de Contratación de Sevilla), las colonias debían exportar metales preciosos y materias primas y comprar manufacturas exclusivamente a la metrópoli, restringiendo el comercio libre entre virreinatos y fomentando el contrabando."
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Práctica nueva sobre mercantilismo",
+      "subtituloIndice": "Resuelve las cuatro actividades",
+      "textoVoz": "Comprueba tu comprensión del sistema económico del siglo XVI.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Actividades"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "1. ¿Por qué el mercantilismo promovía exportar más de lo que se importaba y cobrar aranceles altos a productos extranjeros?",
+            "2. Explica con tus palabras qué provocó la **revolución de los precios** en Europa durante el siglo XVI.",
+            "3. ¿Qué relación existió entre el monopolio comercial español y el auge del contrabando y los corsarios en América?",
+            "4. Menciona dos innovaciones financieras que facilitaron el comercio internacional en esta época."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Síntesis y solucionario",
+      "subtituloIndice": "Resumen del OA 4 y respuestas verificadas",
+      "textoVoz": "Revisa tus respuestas antes de entrar al Aula.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Claves para el examen"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "El mercantilismo midió la riqueza por la acumulación de oro y plata con fuerte intervención estatal.",
+            "El eje comercial pasó del Mediterráneo al Atlántico formando una economía mundial conectada.",
+            "La llegada masiva de metales americanos provocó la revolución de los precios (inflación).",
+            "La competencia por mercados impulsó monopolios, contrabando, corsarios y nuevas instituciones bancarias."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas de la práctica (página 8)"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Pregunta",
+            "Respuesta esperada"
+          ],
+          "filas": [
+            [
+              "1. Proteccionismo",
+              "Para lograr una balanza comercial favorable que acumulara oro y plata dentro del reino y protegiera los talleres locales."
+            ],
+            [
+              "2. Revolución de los precios",
+              "La llegada masiva de oro y plata desde América aumentó el circulante monetario más rápido que la oferta de bienes, encareciendo los precios."
+            ],
+            [
+              "3. Monopolio y corsarios",
+              "Las potencias rivales excluidas del comercio legal con América recurrieron al contrabando y a corsarios para disputar esa riqueza."
+            ],
+            [
+              "4. Finanzas",
+              "Letras de cambio, bancos modernos, seguros marítimos y sociedades por acciones."
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

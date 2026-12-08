@@ -1,0 +1,266 @@
+{
+  "id": "his-8b-oa14",
+  "oaId": "his-8b-oa14",
+  "curso": "8.º Básico",
+  "asignatura": "Historia, Geografía y Ciencias Sociales",
+  "capituloEtiqueta": "Capítulo 7 · La Ilustración",
+  "fuenteMineduc": "Referencia: Historia, Geografía y Ciencias Sociales 8.º básico, texto del estudiante (Mineduc), guía docente (tomos 1 y 2), texto Santillana y temario oficial de exámenes libres. Redacción, ejemplos y ejercicios propios.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "La Ilustración: la razón frente al absolutismo",
+      "subtituloIndice": "Las ideas del siglo XVIII que fundaron el ideario republicano",
+      "textoVoz": "En este capítulo analizarás los principios de la Ilustración, sus principales pensadores y su crítica al Antiguo Régimen.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "7",
+          "etiquetaUnidad": "Módulo 3 · Ilustración e Independencias · OA 14",
+          "titulo": "La Ilustración y el proyecto republicano"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Durante el siglo XVIII (el Siglo de las Luces), pensadores europeos cuestionaron el poder absoluto de los reyes y propusieron constituciones, separación de poderes, igualdad legal y soberanía popular."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Comprender cómo funcionaba el absolutismo monárquico del siglo XVII",
+            "Reconocer el rol de la Revolución Científica"
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Explicar los principios ilustrados: razón, constitución, separación de poderes y secularización",
+            "Relacionar a Montesquieu, Rousseau, Voltaire y Locke con sus aportes",
+            "Conectar el ideario ilustrado con la república democrática actual"
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La Ilustración confió en que la **razón crítica**, la educación y la ciencia podían iluminar la sociedad para superar la ignorancia, los privilegios de nacimiento y la tiranía política."
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Crítica al Antiguo Régimen y al absolutismo",
+      "subtituloIndice": "Qué cuestionaban los ilustrados en la sociedad del siglo XVIII",
+      "textoVoz": "El Antiguo Régimen combinaba monarquía absoluta, sociedad estamental de privilegios y censura de ideas.",
+      "bloques": [
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Rasgo del Antiguo Régimen",
+            "Propuesta crítica de la Ilustración"
+          ],
+          "filas": [
+            [
+              "Monarca concentraba todos los poderes por derecho divino",
+              "Separación y equilibrio entre poderes del Estado sujetos a una Constitución"
+            ],
+            [
+              "Privilegios legales para nobleza y clero",
+              "Igualdad ante la ley para todos los ciudadanos"
+            ],
+            [
+              "Súbditos sometidos sin representación",
+              "Soberanía popular: el poder reside en la comunidad política"
+            ],
+            [
+              "Intolerancia religiosa y censura oficial",
+              "Libertad de pensamiento, expresión y secularización del Estado"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Pensadores clave del pensamiento ilustrado",
+      "subtituloIndice": "Cuatro autores cuyas ideas estructuran las democracias actuales",
+      "textoVoz": "Cada pensador aportó una pieza esencial del Estado constitucional moderno.",
+      "bloques": [
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Pensador",
+            "Obra destacada",
+            "Aporte político central"
+          ],
+          "filas": [
+            [
+              "John Locke (Inglaterra)",
+              "Tratados sobre el gobierno civil (1689)",
+              "Derechos naturales (vida, libertad, propiedad) y contrato social revocable"
+            ],
+            [
+              "Montesquieu (Francia)",
+              "El espíritu de las leyes (1748)",
+              "Separación de poderes: Ejecutivo, Legislativo y Judicial independientes"
+            ],
+            [
+              "Jean-Jacques Rousseau (Ginebra/Francia)",
+              "El contrato social (1762)",
+              "Soberanía popular y voluntad general como origen de las leyes"
+            ],
+            [
+              "Voltaire (Francia)",
+              "Cartas filosóficas y tratados",
+              "Libertad de expresión, tolerancia religiosa y crítica al fanatismo"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Además, **Denis Diderot** y **Jean le Rond d'Alembert** dirigieron **La Enciclopedia (1751-1772)** para reunir y difundir el saber científico, técnico y filosófico más allá de los círculos cerrados."
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Constitucionalismo, secularización y república",
+      "subtituloIndice": "Cómo se construye un gobierno limitado por leyes",
+      "textoVoz": "Para los ilustrados, nadie , ni siquiera el gobernante, puede estar por encima de la ley.",
+      "bloques": [
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Pilares del ideario republicano",
+            "pie": "Principios que pasaron del siglo XVIII a nuestras constituciones.",
+            "nodos": [
+              {
+                "titulo": "Constitución escrita",
+                "detalle": "Ley fundamental que fija límites a las autoridades y garantiza derechos."
+              },
+              {
+                "titulo": "Equilibrio de poderes",
+                "detalle": "Ningún órgano concentra la fuerza para gobernar, legislar y juzgar a la vez."
+              },
+              {
+                "titulo": "Secularización",
+                "detalle": "Separación progresiva entre instituciones estatales y control eclesiástico."
+              },
+              {
+                "titulo": "Ciudadanía activa",
+                "detalle": "Personas con derechos y deberes, no súbditos pasivos."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "El despotismo ilustrado: reformas sin democracia",
+      "subtituloIndice": "Todo para el pueblo, pero sin el pueblo",
+      "textoVoz": "Algunos monarcas europeos adoptaron ideas ilustradas en economía y educación sin ceder su poder absoluto.",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Reyes como Carlos III de España, Federico II de Prusia y Catalina II de Rusia impulsaron obras públicas, academias y reformas administrativas (en América las **Reformas Borbónicas**), pero rechazaron limitar su autoridad mediante parlamentos o constituciones. A esa fórmula se la llamó **despotismo ilustrado**."
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Difusión de ideas en América y tertulias criollas",
+      "subtituloIndice": "Cómo llegaron los libros prohibidos a las colonias",
+      "textoVoz": "A pesar de la censura, los textos ilustrados circularon en universidades, puertos, periódicos y salones americanos.",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Jóvenes criollos que viajaban a Europa y lectores en ciudades como Santiago, Buenos Aires, Caracas y Bogotá leyeron a Montesquieu y Rousseau, encontrando argumentos racionales para cuestionar el absolutismo y el monopolio imperial."
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Vigencia actual de la Ilustración en Chile",
+      "subtituloIndice": "Reconocer la herencia ilustrada en la vida cotidiana",
+      "textoVoz": "La organización de nuestra República actual conserva directamente las grandes instituciones pensadas en el siglo XVIII.",
+      "bloques": [
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Separación de poderes en Chile hoy",
+          "enunciado": "¿Cómo opera la idea de Montesquieu en el Estado chileno contemporáneo?",
+          "pasos": [
+            "El Poder Ejecutivo (Presidencia y ministerios) administra el país; el Poder Legislativo (Congreso Nacional) crea y aprueba leyes.",
+            "El Poder Judicial (tribunales independientes) aplica la justicia sin recibir órdenes del gobierno."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Práctica nueva sobre la Ilustración",
+      "subtituloIndice": "Resuelve las cuatro actividades",
+      "textoVoz": "Comprueba tu dominio sobre pensadores, principios y legado republicano.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Actividades"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "1. Explica por qué la **separación de poderes** propuesta por Montesquieu protege la libertad frente al absolutismo.",
+            "2. Relaciona cada concepto con su pensador principal: a) soberanía popular; b) tolerancia religiosa y libertad de expresión; c) división en tres poderes.",
+            "3. ¿Qué diferenciaba al **despotismo ilustrado** del ideario republicano pleno?",
+            "4. Menciona dos principios ilustrados que siguen vigentes en la Constitución y república actual de Chile."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Síntesis y solucionario",
+      "subtituloIndice": "Resumen del OA 14 y respuestas verificadas",
+      "textoVoz": "Revisa tus respuestas antes de pasar al Aula.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Claves para el examen"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "La Ilustración promovió la razón, la ciencia, la educación y la crítica a los privilegios estamentales.",
+            "Sus principios políticos centrales son constitución, separación de poderes, libertad, igualdad legal, soberanía popular y secularización.",
+            "Sus ideas inspiraron las revoluciones de Estados Unidos, Francia y las independencias hispanoamericanas."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas de la práctica (página 8)"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Pregunta",
+            "Respuesta esperada"
+          ],
+          "filas": [
+            [
+              "1. Separación",
+              "Porque impide que una sola autoridad concentre la creación, ejecución y juzgamiento de las leyes, evitando abusos de poder."
+            ],
+            [
+              "2. Pensadores",
+              "a) Jean-Jacques Rousseau; b) Voltaire; c) Montesquieu."
+            ],
+            [
+              "3. Despotismo ilustrado",
+              "Promovía reformas administrativas y educativas desde arriba, pero mantenía el poder absoluto del rey sin participación ni soberanía popular."
+            ],
+            [
+              "4. Vigencia",
+              "División estatal en tres poderes, igualdad jurídica, soberanía popular (elecciones) y supremacía constitucional."
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

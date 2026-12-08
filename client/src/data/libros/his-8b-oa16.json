@@ -1,0 +1,268 @@
+{
+  "id": "his-8b-oa16",
+  "oaId": "his-8b-oa16",
+  "curso": "8.º Básico",
+  "asignatura": "Historia, Geografía y Ciencias Sociales",
+  "capituloEtiqueta": "Capítulo 8 · Independencias americanas",
+  "fuenteMineduc": "Referencia: Historia, Geografía y Ciencias Sociales 8.º básico, texto del estudiante (Mineduc), guía docente (tomos 1 y 2), texto Santillana y temario oficial de exámenes libres. Redacción, ejemplos y ejercicios propios.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Las independencias de Hispanoamérica y de Chile",
+      "subtituloIndice": "Un proceso continental multicausal que dio origen a las repúblicas",
+      "textoVoz": "En este capítulo analizarás las causas continentales de la independencia americana y las etapas, hitos, cambios y continuidades de la Independencia de Chile.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "8",
+          "etiquetaUnidad": "Módulo 3 · Ilustración e Independencias · OA 16",
+          "titulo": "Independencias americanas e Independencia de Chile"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Entre 1808 y 1826 casi toda la América española pasó de formar parte de una monarquía imperial a organizarse en repúblicas independientes, en un proceso entrelazado a escala continental."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Comprender las tensiones criollas en la Colonia",
+            "Conocer los principios políticos de la Ilustración"
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Explicar la multicausalidad externa e interna del proceso emancipador",
+            "Ubicar las etapas emancipadoras chilenas y su articulación continental",
+            "Identificar cambios políticos y continuidades sociales tras la independencia"
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "linea_tiempo",
+            "rotulo": "Figura 8.1 · Etapas de la Independencia de Chile",
+            "pie": "El proceso chileno duró trece años y se conectó directamente con Argentina y Perú.",
+            "hitos": [
+              {
+                "fecha": "1810-1814",
+                "titulo": "Patria Vieja",
+                "detalle": "Primera Junta Nacional (18-sep-1810), Congreso, Carrera y desastre de Rancagua"
+              },
+              {
+                "fecha": "1814-1817",
+                "titulo": "Reconquista",
+                "detalle": "Restauración realista, represión y organización del Ejército de los Andes"
+              },
+              {
+                "fecha": "1817-1823",
+                "titulo": "Patria Nueva",
+                "detalle": "Chacabuco (1817), Proclamación (1818), Maipú (1818) y gobierno de O'Higgins"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Multicausalidad: causas externas e internas",
+      "subtituloIndice": "Por qué estallaron juntas de gobierno en casi toda América en 1810",
+      "textoVoz": "La independencia no tuvo una sola causa: combinó malestares coloniales profundos con una crisis política repentina en España.",
+      "bloques": [
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Causas externas (detonantes e influencias)",
+            "Causas internas (tensiones coloniales)"
+          ],
+          "filas": [
+            [
+              "Invasión napoleónica a España y cautiverio del rey Fernando VII (1808): vacío de poder",
+              "Descontento criollo por exclusión de los altos cargos políticos"
+            ],
+            [
+              "Difusión de ideas ilustradas y liberales",
+              "Malestar económico por el monopolio comercial y alza de impuestos (Reformas Borbónicas)"
+            ],
+            [
+              "Ejemplo de la Independencia de Estados Unidos (1776) y la Revolución Francesa (1789)",
+              "Surgimiento gradual de una identidad local americana distinta de la peninsular"
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "El detonante de 1808",
+          "parrafos": [
+            "Al quedar preso el rey Fernando VII en Francia, en España y luego en América se formaron **Juntas de Gobierno** alegando que, en ausencia del monarca, la soberanía volvía temporalmente al pueblo. Lo que comenzó como lealtad al rey derivó hacia la independencia definitiva."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Un proceso de escala continental",
+      "subtituloIndice": "Coordinación militar y política entre territorios americanos",
+      "textoVoz": "Ningún país sudamericano logró su independencia aislado: las campañas militares cruzaron cordilleras y océanos.",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "En el norte de Sudamérica, **Simón Bolívar** lideró la emancipación de Venezuela, Colombia, Ecuador y parte del Perú (Batalla de Ayacucho, 1824). En el cono sur, **San Martín** y **Bernardo O'Higgins** organizaron el **Ejército de los Andes** en Mendoza, cruzaron la cordillera en 1817 para liberar Chile y luego zarparon en la **Expedición Libertadora del Perú (1820)**."
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Patria Vieja (1810-1814) y Reconquista (1814-1817)",
+      "subtituloIndice": "Primeros ensayos autónomos y reacción realista",
+      "textoVoz": "En la Patria Vieja aparecieron las primeras instituciones propias; la derrota de Rancagua restauró brevemente el dominio español.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Hitos principales en Chile"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "**18 de septiembre de 1810:** Cabildo Abierto en Santiago instala la Primera Junta Nacional de Gobierno (presidida por Mateo de Toro y Zambrano).",
+            "**1811-1813:** Primer Congreso Nacional, ley de Libertad de Vientres (hijos de esclavas nacen libres), gobierno de José Miguel Carrera, primer periódico (*Aurora de Chile*, 1812) e Instituto Nacional (1813).",
+            "**Octubre de 1814 (Rancagua):** triunfo realista inicia la **Reconquista** (gobernadores Osorio y Marcó del Pont); la dura represión convenció a muchos criollos indecisos de buscar la independencia total."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Patria Nueva (1817-1823) y consolidación",
+      "subtituloIndice": "Triunfo militar y nacimiento de la República de Chile",
+      "textoVoz": "Las batallas de Chacabuco y Maipú sellaron la independencia militar en el territorio central.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Hitos decisivos de la Patria Nueva"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "**12 de febrero de 1817:** victoria patriota en la Batalla de Chacabuco; Bernardo O'Higgins asume como Director Supremo.",
+            "**12 de febrero de 1818:** firma y jura oficial del Acta de Independencia de Chile.",
+            "**5 de abril de 1818:** victoria definitiva en la Batalla de Maipú (abrazo de Maipú entre San Martín y O'Higgins).",
+            "**1820-1826:** Expedición Libertadora al Perú, abolición de títulos de nobleza y de la esclavitud (1823), abdicación de O'Higgins (1823) y anexión de Chiloé (1826)."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Cambios y continuidades tras la independencia",
+      "subtituloIndice": "Qué se transformó rápidamente y qué tardó décadas en cambiar",
+      "textoVoz": "Lograr la independencia política no eliminó automáticamente todas las estructuras coloniales.",
+      "bloques": [
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Cambios profundos",
+            "Continuidades coloniales"
+          ],
+          "filas": [
+            [
+              "Fin de la monarquía colonial; adopción del modelo republicano y constituciones",
+              "La hacienda y el inquilinaje siguieron dominando el campo chileno"
+            ],
+            [
+              "Libertad de comercio con potencias como Inglaterra y Estados Unidos",
+              "La élite terrateniente criolla conservó el poder social y político"
+            ],
+            [
+              "Abolición de la esclavitud (1823) y de títulos de nobleza",
+              "Fuerte influencia cultural de la Iglesia católica y desigualdad educativa"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Comparar visiones sobre el proceso emancipador",
+      "subtituloIndice": "El rol de mujeres, sectores populares y pueblos indígenas",
+      "textoVoz": "La independencia involucró a muchos más actores que los generales más famosos.",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "Mujeres como Javiera Carrera, Paula Jaraquemada y Águeda Monasterio colaboraron con redes de inteligencia, refugio y financiamiento. Peones, artesanos y soldados afrodescendientes integraron los ejércitos patriotas y realistas, mientras muchas comunidades mapuches defendieron sus tratados fronterizos de autonomía."
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Práctica nueva sobre las independencias",
+      "subtituloIndice": "Resuelve las cuatro actividades",
+      "textoVoz": "Comprueba tu comprensión de causas, etapas y cambios/continuidades.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Actividades"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "1. Nombra una causa externa y una causa interna que expliquen el estallido de las juntas de gobierno de 1810.",
+            "2. ¿Por qué afirmamos que la Independencia de Chile formó parte de un proceso **continental**?",
+            "3. Ubica cada hito en su etapa (Patria Vieja, Reconquista o Patria Nueva): a) *Aurora de Chile*; b) Batalla de Maipú; c) Batalla de Rancagua.",
+            "4. Señala un **cambio** político-económico y una **continuidad** social tras la independencia de Chile."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Síntesis y solucionario",
+      "subtituloIndice": "Resumen del OA 16 y respuestas verificadas",
+      "textoVoz": "Revisa tus respuestas antes de pasar al Aula.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Claves para el examen"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "La independencia fue multicausal: crisis de la monarquía española (1808), ideas ilustradas y descontento criollo.",
+            "Fue un proceso continental articulado por líderes y ejércitos que cruzaron fronteras (Ejército de los Andes, Expedición al Perú).",
+            "En Chile comprende Patria Vieja (1810-1814), Reconquista (1814-1817) y Patria Nueva (1817-1823).",
+            "Instauró la república y la libertad comercial, pero mantuvo estructuras agrarias y jerarquías sociales heredadas."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas de la práctica (página 8)"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Pregunta",
+            "Respuesta esperada"
+          ],
+          "filas": [
+            [
+              "1. Causas",
+              "Externa: invasión napoleónica y cautiverio de Fernando VII en 1808 (o Ilustración). Interna: exclusión política criolla y monopolio comercial."
+            ],
+            [
+              "2. Continental",
+              "Porque respondió a una crisis imperial común y requirió cooperación militar entre regiones, como el Ejército de los Andes y la Expedición Libertadora al Perú."
+            ],
+            [
+              "3. Etapas",
+              "a) Patria Vieja (1812); b) Patria Nueva (1818); c) Cierre de Patria Vieja / inicio Reconquista (1814)."
+            ],
+            [
+              "4. Cambio y continuidad",
+              "Cambio: paso a república y apertura comercial (o abolición de esclavitud). Continuidad: predominio de la hacienda y poder de la élite terrateniente."
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

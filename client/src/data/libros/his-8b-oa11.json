@@ -1,0 +1,276 @@
+{
+  "id": "his-8b-oa11",
+  "oaId": "his-8b-oa11",
+  "curso": "8.º Básico",
+  "asignatura": "Historia, Geografía y Ciencias Sociales",
+  "capituloEtiqueta": "Capítulo 5 · Sociedad colonial",
+  "fuenteMineduc": "Referencia: Historia, Geografía y Ciencias Sociales 8.º básico, texto del estudiante (Mineduc), guía docente (tomos 1 y 2), texto Santillana y temario oficial de exámenes libres. Redacción, ejemplos y ejercicios propios.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "La sociedad colonial americana",
+      "subtituloIndice": "Instituciones, economía, mestizaje y vida cotidiana",
+      "textoVoz": "En este capítulo analizarás la organización política, la sociedad estamental y mestiza, la economía colonial y los rasgos del Chile colonial.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "5",
+          "etiquetaUnidad": "Módulo 2 · Conquista y Colonia · OA 11",
+          "titulo": "Formación de la sociedad colonial americana"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Durante casi tres siglos (XVI a principios del XIX), la administración imperial española articuló virreinatos, economías extractivas, ciudades en damero y una sociedad jerárquica marcada por el mestizaje."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Comprender las consecuencias de la conquista en América",
+            "Conocer el rol del monopolio comercial mercantilista"
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Distinguir las instituciones coloniales en España y en América",
+            "Explicar el mestizaje, el sincretismo y la jerarquía social estamental",
+            "Caracterizar la hacienda, el inquilinaje y la vida cotidiana en el Chile colonial"
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La Colonia no fue un tiempo inmóvil: en ella se forjaron gran parte de las ciudades, el idioma, las fiestas, las desigualdades sociales y las identidades mestizas de Hispanoamérica."
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Instituciones políticas del Imperio español",
+      "subtituloIndice": "Cómo gobernaba el rey desde el otro lado del Atlántico",
+      "textoVoz": "Para administrar un imperio inmenso, la Corona dividió funciones entre organismos en España y autoridades en América.",
+      "bloques": [
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Institución",
+            "Ubicación",
+            "Función principal"
+          ],
+          "filas": [
+            [
+              "Rey y Consejo de Indias",
+              "España",
+              "Máxima autoridad; dictaba leyes para América y proponía funcionarios"
+            ],
+            [
+              "Casa de Contratación (Sevilla)",
+              "España",
+              "Controlaba el monopolio comercial, pasajeros y impuestos ultramarinos"
+            ],
+            [
+              "Virrey",
+              "América (Nueva España, Perú, luego Nueva Granada y Río de la Plata)",
+              "Representante directo del rey en cada virreinato"
+            ],
+            [
+              "Gobernador / Capitán General",
+              "Gobernaciones (como Chile)",
+              "Gobernaba territorios fronterizos con mando político y militar"
+            ],
+            [
+              "Real Audiencia",
+              "América",
+              "Máximo tribunal de justicia en el territorio"
+            ],
+            [
+              "Cabildo",
+              "Cada ciudad americana",
+              "Gobierno municipal local; representaba a los vecinos criollos"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Sociedad estamental, mestizaje y sincretismo",
+      "subtituloIndice": "Una pirámide rígida atravesada por el encuentro cultural",
+      "textoVoz": "El lugar de cada persona en la Colonia dependía de su origen étnico, riqueza y nacimiento.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Jerarquía social colonial"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "**Peninsulares (españoles nacidos en Europa):** ocupaban los más altos cargos políticos, militares y eclesiásticos.",
+            "**Criollos (hijos de españoles nacidos en América):** dueños de tierras y comercio local, con influencia en los cabildos pero postergados de los cargos máximos.",
+            "**Mestizos (y otros grupos mixtos):** crecieron hasta convertirse en el grupo más numeroso en Chile; trabajaban como artesanos, peones e inquilinos.",
+            "**Indígenas:** jurídicamente vasallos libres bajo tutela, obligados a tributo y trabajos como la encomienda o mita.",
+            "**Personas afrodescendientes esclavizadas:** traídas forzadamente desde África para trabajo agrícola, minero y doméstico sin libertad jurídica."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Pese a las leyes que buscaban separar grupos, el **mestizaje** biológico y el **sincretismo** cultural (en música, gastronomía, lengua y religiosidad popular) moldearon la cultura latinoamericana."
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Economía colonial y la hacienda en Chile",
+      "subtituloIndice": "De los lavaderos de oro del siglo XVI al trigo del siglo XVIII",
+      "textoVoz": "Cada región americana se especializó en rubros distintos dentro del circuito imperial.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Evolución productiva del Chile colonial"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Siglo",
+            "Actividad central en Chile",
+            "Rasgo principal"
+          ],
+          "filas": [
+            [
+              "Siglo XVI",
+              "Minería (lavaderos de oro)",
+              "Basada en mano de obra indígena mediante la encomienda"
+            ],
+            [
+              "Siglo XVII",
+              "Ganadería (sebo, cueros y charqui)",
+              "Consolidación de grandes estancias rurales exportando al Perú"
+            ],
+            [
+              "Siglo XVIII",
+              "Agricultura cerealera (trigo)",
+              "Auge de la **hacienda** en el Valle Central con inquilinos y peones"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La **hacienda** fue una gran propiedad rural casi autosuficiente que organizó la vida social del campo chileno: allí convivían el patrón terrateniente, los **inquilinos** (trabajadores residentes con pequeña parcela a cambio de trabajo) y los **peones** (trabajadores estacionales itinerantes)."
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Ciudades en damero y vida cotidiana",
+      "subtituloIndice": "La plaza mayor como corazón político, religioso y comercial",
+      "textoVoz": "Las ciudades coloniales se trazaban como un tablero de ajedrez (plano en damero) alrededor de la Plaza de Armas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Espacios de sociabilidad"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Frente a la plaza se ubicaban la iglesia principal, el cabildo y la casa del gobernador. La vida cotidiana giraba en torno a las campanas de la iglesia, las fiestas religiosas, las chinganas populares, los mercados y las tertulias criollas. La Iglesia católica además administraba escuelas, universidades, hospitales y registros de nacimiento."
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "El rol de la Iglesia y la educación colonial",
+      "subtituloIndice": "Evangelización, cultura letrada y control moral",
+      "textoVoz": "Órdenes religiosas como jesuitas, franciscanos y dominicos cumplieron un papel clave en la enseñanza y la economía.",
+      "bloques": [
+        {
+          "tipo": "parrafo",
+          "texto": "En 1738 se fundó la universidad colonial de San Felipe en la capital. La educación formal estaba reservada principalmente a hijos varones de familias acomodadas, mientras la gran mayoría de la población rural y las mujeres accedían solo a aprendizajes prácticos o religiosos."
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Comparar grupos sociales frente a una misma ley",
+      "subtituloIndice": "Por qué los criollos acumularon malestar en el siglo XVIII",
+      "textoVoz": "Las tensiones sociales de la Colonia prepararon el terreno para las crisis del siglo XIX.",
+      "bloques": [
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · El descontento criollo",
+          "enunciado": "A fines del siglo XVIII, un hacendado criollo educado en Santiago paga impuestos altos pero no puede ser nombrado gobernador ni comerciar libremente con Inglaterra.",
+          "pasos": [
+            "Tensión política: los cargos más altos se reservaban a peninsulares (reforzado por las Reformas Borbónicas).",
+            "Tensión económica: el monopolio comercial restringía sus ganancias, alimentando futuras demandas de autonomía."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Práctica nueva sobre la sociedad colonial",
+      "subtituloIndice": "Resuelve las cuatro actividades",
+      "textoVoz": "Comprueba tu dominio de instituciones, sociedad y economía colonial.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Actividades"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "1. Indica qué institución colonial administraba la justicia en América y cuál representaba a los vecinos de cada ciudad.",
+            "2. ¿Qué diferenciaba a los **peninsulares** de los **criollos** en la pirámide social colonial?",
+            "3. Describe cómo funcionaba la **hacienda** en el Chile del siglo XVIII y diferencia entre inquilino y peón.",
+            "4. ¿Cómo se organizaba el plano urbano de una ciudad colonial y qué edificios rodeaban la plaza principal?"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Síntesis y solucionario",
+      "subtituloIndice": "Resumen del OA 11 y respuestas verificadas",
+      "textoVoz": "Revisa tus respuestas antes de pasar al Aula.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Claves para el examen"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "El Imperio combinó organismos en España (Rey, Consejo de Indias, Casa de Contratación) y en América (virreyes, gobernadores, Real Audiencia y cabildos).",
+            "La sociedad era estamental y jerárquica, pero atravesada por intenso mestizaje y sincretismo cultural.",
+            "En Chile la hacienda del Valle Central, el inquilinaje y el plano urbano en damero marcaron la vida colonial."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas de la práctica (página 8)"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Pregunta",
+            "Respuesta esperada"
+          ],
+          "filas": [
+            [
+              "1. Instituciones",
+              "Justicia: Real Audiencia. Gobierno local de vecinos: Cabildo."
+            ],
+            [
+              "2. Peninsulares vs. criollos",
+              "Los peninsulares nacieron en España y acaparaban los cargos más altos; los criollos eran descendientes de españoles nacidos en América, con poder económico pero acceso político limitado."
+            ],
+            [
+              "3. Hacienda",
+              "Gran propiedad agrícola autosuficiente. El inquilino vivía fijo en la hacienda con parcela a cambio de trabajo; el peón era trabajador temporal sin residencia fija."
+            ],
+            [
+              "4. Ciudad en damero",
+              "Calles rectas en cuadrícula alrededor de la Plaza de Armas, rodeada por la iglesia principal, el cabildo y la casa de gobierno."
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}
