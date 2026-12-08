@@ -4,7 +4,7 @@
   "curso": "7.º Básico",
   "asignatura": "Historia, Geografía y Ciencias Sociales",
   "capituloEtiqueta": "Capítulo 4 · La civilización romana y su legado",
-  "fuenteMineduc": "Currículum Mineduc, Historia, Geografía y Ciencias Sociales 7.º Básico, OA 7. Referencia: texto del estudiante SM.",
+  "fuenteMineduc": "Currículum Mineduc, Historia, Geografía y Ciencias Sociales 7.º Básico, OA 7. Referencia: texto del estudiante y guía docente SM.",
   "paginas": [
     {
       "numero": 1,
@@ -316,6 +316,60 @@
     },
     {
       "numero": 7,
+      "tituloCorto": "Esclavitud y crisis",
+      "subtituloIndice": "Quién sostenía a Roma y cómo se debilitó",
+      "textoVoz": "El poder romano tuvo un costo humano y también un límite.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "La esclavitud"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Gran parte de las personas **esclavizadas** eran prisioneros de guerra o hijos de esclavas. Eran tratadas como propiedad y trabajaban en campos, minas, obras y casas. Sus condiciones variaban mucho: algunas enseñaban o llevaban cuentas y otras sufrían trabajos agotadores. Podían ser liberadas (**libertos**). Entre 73 y 71 a. C. Espartaco encabezó una gran rebelión."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "La crisis del imperio"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Problema",
+            "Efecto"
+          ],
+          "filas": [
+            [
+              "Muchos emperadores impuestos por el ejército",
+              "Inestabilidad"
+            ],
+            [
+              "Fin de las grandes conquistas",
+              "Menos riqueza y menos esclavos"
+            ],
+            [
+              "Moneda devaluada e impuestos altos",
+              "Descontento"
+            ],
+            [
+              "Presión de pueblos en las fronteras",
+              "Gastos militares"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La crisis se agudizó en el siglo III. Diocleciano repartió el mando y Constantino creó una nueva capital, Constantinopla, en 330. En 395 el imperio se dividió y en 476 cayó la parte occidental, aunque su cultura siguió viva."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué hoy rechazamos la esclavitud aunque fuera legal en Roma?",
+          "respuesta": "Porque niega la dignidad y la libertad que corresponden a toda persona."
+        }
+      ]
+    },
+    {
+      "numero": 8,
       "tituloCorto": "Practica",
       "subtituloIndice": "Ejercicios para aplicar",
       "textoVoz": "Responde en tu cuaderno antes de mirar las respuestas.",
@@ -335,7 +389,8 @@
             "¿Qué lograron los plebeyos?",
             "Relaciona los caminos con la expansión.",
             "¿Qué es la burocracia y para qué servía?",
-            "Menciona dos elementos del legado romano presentes en Chile."
+            "Menciona dos elementos del legado romano presentes en Chile.",
+            "¿De dónde provenían muchas personas esclavizadas en Roma?"
           ]
         },
         {
@@ -348,7 +403,7 @@
       ]
     },
     {
-      "numero": 8,
+      "numero": 9,
       "tituloCorto": "Respuestas",
       "subtituloIndice": "Revisión y síntesis",
       "textoVoz": "Compara tus respuestas y repasa la síntesis.",
@@ -364,7 +419,8 @@
             "Tribunos de la plebe y leyes escritas como las Doce Tablas.",
             "Permitían mover legiones y bienes, por lo que facilitaban controlar territorios.",
             "Cuerpo de funcionarios que administraba impuestos, censos y provincias.",
-            "Por ejemplo, el idioma español y principios del derecho civil."
+            "Por ejemplo, el idioma español y principios del derecho civil.",
+            "De las guerras de conquista y de haber nacido de madre esclava."
           ]
         },
         {
@@ -398,7 +454,7 @@
         },
         {
           "tipo": "fuente",
-          "texto": "Elaboración propia. Referencias de alcance: Currículum Mineduc de Historia, Geografía y Ciencias Sociales 7.º básico, OA 7, y texto del estudiante SM."
+          "texto": "Elaboración propia. Referencias de alcance: Currículum Mineduc de Historia, Geografía y Ciencias Sociales 7.º básico, OA 7, y texto del estudiante y guía docente SM."
         }
       ]
     }

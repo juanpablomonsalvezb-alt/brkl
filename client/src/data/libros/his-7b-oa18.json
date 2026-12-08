@@ -4,7 +4,7 @@
   "curso": "7.º Básico",
   "asignatura": "Historia, Geografía y Ciencias Sociales",
   "capituloEtiqueta": "Capítulo 9 · Conceptos políticos ayer y hoy",
-  "fuenteMineduc": "Currículum Mineduc, Historia, Geografía y Ciencias Sociales 7.º Básico, OA 18. Referencia: texto del estudiante SM.",
+  "fuenteMineduc": "Currículum Mineduc, Historia, Geografía y Ciencias Sociales 7.º Básico, OA 18. Referencia: texto del estudiante y guía docente SM.",
   "paginas": [
     {
       "numero": 1,
@@ -31,7 +31,7 @@
           ],
           "derechaTitulo": "Lo que vas a lograr",
           "derechaItems": [
-            "Definir ciudadanía, democracia, derecho, república, municipio y gremio.",
+            "Definir seis conceptos: ciudadanía, república, democracia, municipio, derecho y gremio.",
             "Compararlos entre el pasado y el presente.",
             "Reconocer continuidades y cambios."
           ]
@@ -364,7 +364,7 @@
         },
         {
           "tipo": "fuente",
-          "texto": "Elaboración propia. Referencias de alcance: Currículum Mineduc de Historia, Geografía y Ciencias Sociales 7.º básico, OA 18, y texto del estudiante SM."
+          "texto": "Elaboración propia. Referencias de alcance: Currículum Mineduc de Historia, Geografía y Ciencias Sociales 7.º básico, OA 18, y texto del estudiante y guía docente SM."
         }
       ]
     }
