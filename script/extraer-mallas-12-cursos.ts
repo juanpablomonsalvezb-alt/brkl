@@ -410,6 +410,77 @@ const MALLA_3B_CURADA: AsignaturaJson[] = [
   },
 ];
 
+// Malla curada de 7.º Básico: cada guía publicada agrega su oaId y pasa a "listo".
+const MALLA_7B_CURADA: AsignaturaJson[] = [
+  {
+    slug: "lengua-y-literatura",
+    nombre: "Lengua y Literatura",
+    oas: [
+      { oaCodigo: "OA 3", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Analizar las narraciones leídas para enriquecer su comprensión, considerando, cuando sea pertinente", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 4", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Analizar los poemas leídos para enriquecer su comprensión, considerando, cuando sea pertinente", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 9", semestre: "S2", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Analizar y evaluar textos de los medios de comunicación, como noticias, reportajes, cartas al director", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 15", semestre: "S2", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Planificar, escribir, revisar, reescribir y editar sus textos en función del contexto, el destinatario y", nucleoExamen: true, estado: "pendiente" },
+    ],
+  },
+  {
+    slug: "matematica",
+    nombre: "Matemática",
+    oas: [
+      { oaCodigo: "OA 1", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Mostrar que comprenden la adición y la sustracción de números enteros", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 3", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Resolver problemas que involucren la multiplicación y la división de fracciones y de decimales positivos", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 4", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Mostrar que comprenden el concepto de porcentaje", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 6", semestre: "S1", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Utilizar el lenguaje algebraico para generalizar relaciones entre números, para establecer y formular", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 8", semestre: "S1", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Mostrar que comprenden las proporciones directas e inversas", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 11", semestre: "S1", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Mostrar que comprenden el círculo", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 14", semestre: "S2", unidad: "Módulo 3", semanas: "Sem. 16–21", titulo: "Identificar puntos en el plano cartesiano, usando pares ordenados y vectores de forma concreta (juegos)", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 16", semestre: "S2", unidad: "Módulo 3", semanas: "Sem. 16–21", titulo: "Representar datos obtenidos en una muestra mediante tablas de frecuencias absolutas y relativas", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 18", semestre: "S2", unidad: "Módulo 3", semanas: "Sem. 16–21", titulo: "Explicar las probabilidades de eventos obtenidos por medio de experimentos de manera manual y/o con", nucleoExamen: true, estado: "pendiente" },
+    ],
+  },
+  {
+    slug: "ciencias-naturales",
+    nombre: "Ciencias Naturales",
+    oas: [
+      { oaCodigo: "OA 1", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Explicar los aspectos biológicos, afectivos y sociales que se integran en la sexualidad, considerando", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 2", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Explicar la formación de un nuevo individuo, considerando", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 5", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Comparar, usando modelos, microorganismos como virus, bacterias y hongos, en relación con", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 7", semestre: "S1", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Planificar y conducir una investigación experimental para proveer evidencias que expliquen los efectos", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 9", semestre: "S1", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Explicar, con el modelo de la tectónica de placas, los patrones de distribución de la actividad", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 13", semestre: "S2", unidad: "Módulo 3", semanas: "Sem. 16–21", titulo: "Investigar experimentalmente y explicar el comportamiento de gases ideales en situaciones cotidianas", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 14", semestre: "S2", unidad: "Módulo 3", semanas: "Sem. 16–21", titulo: "Investigar experimentalmente y explicar la clasificación de la materia en sustancias puras y mezclas", nucleoExamen: true, estado: "pendiente" },
+    ],
+  },
+  {
+    slug: "historia",
+    nombre: "Historia, Geografía y Ciencias Sociales",
+    oas: [
+      { oaCodigo: "OA 2", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Explicar que el surgimiento de la agricultura, la domesticación", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 3", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Explicar que, en las primeras civilizaciones, la formación de estados organizados y el ejercicio del", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 6", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Analizar las principales características de la democracia en Atenas, considerando el contraste con otras", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 7", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Relacionar las principales características de la civilización romana (derecho, organización burocrática", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 9", semestre: "S1", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Explicar que la civilización europea se conforma a partir de la fragmentación de la unidad imperial de", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 12", semestre: "S1", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Analizar las transformaciones que se producen en Europa a partir del siglo XII, considerando el", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 13", semestre: "S1", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Identificar las principales características de las civilizaciones maya y azteca, considerando las", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 16", semestre: "S2", unidad: "Módulo 3", semanas: "Sem. 16–21", titulo: "Reconocer en expresiones culturales latinoamericanas del presente la confluencia del legado de múltiples", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 18", semestre: "S2", unidad: "Módulo 3", semanas: "Sem. 16–21", titulo: "Comparar los conceptos de ciudadanía, democracia, derecho, república, municipio y gremio del mundo", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 19", semestre: "S2", unidad: "Módulo 3", semanas: "Sem. 16–21", titulo: "Reconocer el valor de la diversidad como una forma de enriquecer culturalmente a las sociedades", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 20", semestre: "S2", unidad: "Módulo 4", semanas: "Sem. 22–27", titulo: "Reconocer distintas formas de convivencia y conflicto entre culturas en las civilizaciones estudiadas, y", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 21", semestre: "S2", unidad: "Módulo 4", semanas: "Sem. 22–27", titulo: "Reconocer procesos de adaptación y transformación que se derivan de la relación entre el ser humano y el", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 22", semestre: "S2", unidad: "Módulo 4", semanas: "Sem. 22–27", titulo: "Reconocer y explicar formas en que la acción humana genera impactos en el medio y formas en las que el", nucleoExamen: true, estado: "pendiente" },
+    ],
+  },
+  {
+    slug: "ingles",
+    nombre: "Inglés",
+    oas: [
+      { oaCodigo: "OA 9", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Demostrar comprensión de ideas generales e información explícita en textos adaptados y auténticos", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 10", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Demostrar comprensión de textos no literarios (como descripciones, instrucciones, procedimientos, avisos", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 13", semestre: "S2", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Escribir historias e información relevante, usando recursos multimodales que refuercen el mensaje en", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 16", semestre: "S2", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Demostrar conocimiento y uso del lenguaje en sus textos escritos por medio de las siguientes funciones", nucleoExamen: true, estado: "pendiente" },
+    ],
+  },
+];
+
 // Malla curada de 6.º Básico: cada guía publicada agrega su oaId y pasa a "listo".
 const MALLA_6B_CURADA: AsignaturaJson[] = [
   {
@@ -503,6 +574,8 @@ for (const nivel of NIVELES) {
       ? MALLA_3B_CURADA
       : nivel.nivelId === "4b"
       ? MALLA_4B_CURADA
+      : nivel.nivelId === "7b"
+      ? MALLA_7B_CURADA
       : nivel.nivelId === "6b"
       ? MALLA_6B_CURADA
       : parsearTemarioUce(path.join(TEMARIOS_DIR, nivel.archivo), nivel);
