@@ -1,0 +1,323 @@
+{
+  "id": "his-1m-oa1",
+  "oaId": "his-1m-oa1",
+  "curso": "1.º Medio",
+  "asignatura": "Historia, Geografía y Ciencias Sociales",
+  "capituloEtiqueta": "OA 01 · Módulo 1 · Siglo XIX y Estado-nación",
+  "fuenteMineduc": "Referencia curricular: manual escolar de Historia, Geografía y Ciencias Sociales para primero medio (Mineduc / Santillana), guías docentes (tomos 1 y 2) y temario oficial de exámenes libres. Redacción, síntesis históricas y actividades de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "El ideario que transformó América y Europa",
+      "subtituloIndice": "Ruta del objetivo",
+      "textoVoz": "El ideario que transformó América y Europa. Explica cómo los principios liberales y republicanos impulsaron el constitucionalismo, el parlamentarismo, el abolicionismo, la libre asociación, el libre mercado y la ampliación de la ciudadanía..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "01",
+          "etiquetaUnidad": "Módulo 1 · Siglo XIX y Estado-nación · OA 01",
+          "titulo": "Ideario liberal y republicano decimonónico"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Tras las revoluciones atlánticas de fines del siglo XVIII (Independencia de Estados Unidos y Revolución Francesa), las ideas liberales y republicanas se expandieron por Europa y América durante todo el siglo XIX, desafiando al absolutismo monárquico y a los privilegios estamentales."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Qué evalúa el OA 01",
+          "parrafos": [
+            "Explicarás los principios republicanos y liberales (soberanía popular, separación de poderes, igualdad legal, derechos individuales) y sus expresiones concretas: constitucionalismo, parlamentarismo, abolicionismo, libre asociación y libre mercado."
+          ]
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Ejes de estudio"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Principios republicanos fundamentales frente al Antiguo Régimen.",
+            "Constitucionalismo y parlamentarismo como frenos al poder arbitrario.",
+            "Abolición de la esclavitud, libertades públicas y ampliación del sufragio.",
+            "Liberalismo económico, propiedad privada y libre mercado."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Bases políticas del orden moderno",
+      "subtituloIndice": "Principios republicanos",
+      "textoVoz": "Bases políticas del orden moderno. Principios republicanos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Bases políticas del orden moderno"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Pilares del ideario republicano y liberal"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Principio",
+            "Significado histórico",
+            "Contraste con el absolutismo"
+          ],
+          "filas": [
+            [
+              "Soberanía popular",
+              "La autoridad legítima emana de los ciudadanos y se delega mediante elecciones.",
+              "Frente al origen divino del poder real."
+            ],
+            [
+              "Separación de poderes",
+              "Ejecutivo, Legislativo y Judicial se equilibran y fiscalizan mutuamente.",
+              "Frente a la concentración total en el monarca."
+            ],
+            [
+              "Igualdad ante la ley",
+              "Las normas rigen por igual sin fueros hereditarios de nobleza.",
+              "Frente a la sociedad estamental privilegiada."
+            ],
+            [
+              "Derechos individuales",
+              "Libertad de expresión, prensa, culto, reunión y propiedad privada.",
+              "Frente a la censura y arbitrariedad estatal."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Cómo se aplicó el liberalismo en el siglo XIX",
+      "subtituloIndice": "Expresiones concretas",
+      "textoVoz": "Cómo se aplicó el liberalismo en el siglo XIX. Expresiones concretas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cómo se aplicó el liberalismo en el siglo XIX"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 1 · Manifestaciones políticas y económicas del liberalismo",
+            "pie": "El ideario liberal se expresó tanto en reformas institucionales como en movimientos sociales y económicos.",
+            "nodos": [
+              {
+                "titulo": "Constitucionalismo",
+                "detalle": "Cartas fundamentales escritas que fijan los límites de los gobernantes y garantizan derechos."
+              },
+              {
+                "titulo": "Parlamentarismo",
+                "detalle": "Fortalecimiento de asambleas representativas capaces de legislar y fiscalizar al Ejecutivo."
+              },
+              {
+                "titulo": "Movimiento abolicionista",
+                "detalle": "Lucha moral y política por suprimir la esclavitud (en Chile abolida definitivamente en 1823; en EE. UU. en 1865; en Brasil en 1888)."
+              },
+              {
+                "titulo": "Libre mercado y asociación",
+                "detalle": "Eliminación de monopolios coloniales, apertura comercial y derecho a formar partidos, clubes y gremios."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Límites iniciales y conquistas graduales",
+      "subtituloIndice": "Ampliación ciudadana",
+      "textoVoz": "Límites iniciales y conquistas graduales. Ampliación ciudadana.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Límites iniciales y conquistas graduales"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Aunque el liberalismo proclamó la igualdad jurídica, durante los primeros decenios del siglo XIX predominó el sufragio censitario: solo votaban hombres propietarios o con cierta renta y alfabetización. A lo largo del siglo, sectores medios, obreros y movimientos sufragistas lucharon por eliminar requisitos económicos y ampliar la ciudadanía política."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Oleadas revolucionarias europeas",
+          "parrafos": [
+            "Las revoluciones de 1820, 1830 y 1848 (la 'Primavera de los Pueblos') presionaron a las monarquías europeas a otorgar constituciones, libertades de prensa y mayor representación parlamentaria."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Analizando fuentes e instituciones decimonónicas",
+      "subtituloIndice": "Modelamiento",
+      "textoVoz": "Analizando fuentes e instituciones decimonónicas. Modelamiento.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Analizando fuentes e instituciones decimonónicas"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Constitución escrita y separación de poderes",
+          "enunciado": "Una carta constitucional de 1830 establece que ningún impuesto podrá cobrarse sin aprobación previa del Congreso.",
+          "pasos": [
+            "Identifica los principios: constitucionalismo y representación parlamentaria.",
+            "Explica el efecto: limita la discrecionalidad del Ejecutivo y subordina el gasto público al control ciudadano."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Liberalismo económico frente al mercantilismo",
+          "enunciado": "Las nuevas repúblicas hispanoamericanas eliminaron el monopolio comercial español y abrieron sus puertos al comercio internacional.",
+          "pasos": [
+            "Aplica el principio de libre mercado (inspirado en Adam Smith).",
+            "Permitió el ingreso de manufacturas europeas y la exportación de materias primas americanas."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Línea de hitos liberales del siglo XIX",
+      "subtituloIndice": "Síntesis visual",
+      "textoVoz": "Línea de hitos liberales del siglo XIX. Síntesis visual.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Línea de hitos liberales del siglo XIX"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "linea_tiempo",
+            "rotulo": "Figura 2 · Hitos del avance liberal y republicano",
+            "pie": "El tránsito hacia democracias representativas fue gradual y marcado por disputas políticas.",
+            "hitos": [
+              {
+                "fecha": "1823",
+                "titulo": "Abolición total en Chile",
+                "detalle": "Chile suprime definitivamente la esclavitud tras la libertad de vientres de 1811."
+              },
+              {
+                "fecha": "1830",
+                "titulo": "Revoluciones liberales",
+                "detalle": "Avance de monarquías constitucionales y cartas políticas en Europa."
+              },
+              {
+                "fecha": "1848",
+                "titulo": "Primavera de los Pueblos",
+                "detalle": "Demandas de sufragio ampliado, constituciones y soberanía nacional."
+              },
+              {
+                "fecha": "1865-1888",
+                "titulo": "Fin de la esclavitud en América",
+                "detalle": "Abolición en Estados Unidos (1865), Cuba (1886) y Brasil (1888)."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Confusiones comunes sobre el liberalismo decimonónico",
+      "subtituloIndice": "Errores frecuentes",
+      "textoVoz": "Confusiones comunes sobre el liberalismo decimonónico. Errores frecuentes.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Confusiones comunes sobre el liberalismo decimonónico"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Errores frecuentes y precisión histórica"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Error común",
+            "Precisión histórica"
+          ],
+          "filas": [
+            [
+              "Creer que el liberalismo otorgó voto universal inmediato",
+              "Al inicio restringió el voto a varones alfabetizados con renta (sufragio censitario); la ampliación fue progresiva."
+            ],
+            [
+              "Confundir república con ausencia de leyes",
+              "La república se funda precisamente en el imperio de la ley y la Constitución."
+            ],
+            [
+              "Reducir el liberalismo solo a economía",
+              "Tuvo una dimensión política (derechos, parlamento, laicismo) y una dimensión económica (libre comercio)."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Ejercicios sobre ideario liberal y republicano",
+      "subtituloIndice": "Práctica",
+      "textoVoz": "Ejercicios sobre ideario liberal y republicano. Práctica.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejercicios sobre ideario liberal y republicano"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Responde con fundamento histórico"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Explica por qué la existencia de una Constitución escrita fue una demanda central de los liberales del siglo XIX.",
+            "¿Qué diferencia al sufragio censitario de la ampliación ciudadana impulsada a fines del siglo XIX?",
+            "Menciona dos ejemplos concretos de cómo se manifestó el liberalismo en el ámbito económico durante el siglo XIX.",
+            "¿Qué principio republicano se vulnera si un gobernante cierra el Congreso y controla a los jueces?",
+            "¿Por qué el movimiento abolicionista se vincula con los principios de derechos individuales e igualdad legal?"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Verifica tus respuestas",
+      "subtituloIndice": "Solucionario y cierre",
+      "textoVoz": "Verifica tus respuestas. Solucionario y cierre.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Verifica tus respuestas"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Pauta de verificación"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Porque limita por escrito el poder de los gobernantes, fija la separación de poderes y protege los derechos individuales frente a abusos.",
+            "El sufragio censitario exigía propiedad o renta mínima para votar; la ampliación ciudadana eliminó requisitos patrimoniales e incorporó gradualmente a más sectores sociales.",
+            "Eliminación de monopolios coloniales, apertura de puertos al libre comercio, protección de la propiedad privada y libertad de empresa.",
+            "La división equilibrada entre poderes públicos y el principio de soberanía popular representativa.",
+            "Porque cuestionó la contradicción entre proclamar la libertad e igualdad natural de las personas y mantener seres humanos sometidos como propiedad."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Cierre del OA 01",
+          "parrafos": [
+            "Las instituciones constitucionales y derechos ciudadanos que conocemos hoy hunden sus raíces en las disputas liberales y republicanas del siglo XIX."
+          ]
+        }
+      ]
+    }
+  ]
+}

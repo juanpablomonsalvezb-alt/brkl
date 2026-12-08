@@ -1,0 +1,316 @@
+{
+  "id": "his-1m-oa10",
+  "oaId": "his-1m-oa10",
+  "curso": "1.º Medio",
+  "asignatura": "Historia, Geografía y Ciencias Sociales",
+  "capituloEtiqueta": "OA 10 · Módulo 2 · República de Chile siglo XIX",
+  "fuenteMineduc": "Referencia curricular: manual escolar de Historia, Geografía y Ciencias Sociales para primero medio (Mineduc / Santillana), guías docentes (tomos 1 y 2) y temario oficial de exámenes libres. Redacción, síntesis históricas y actividades de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Entre el mercado mundial y la hacienda tradicional",
+      "subtituloIndice": "Ruta del objetivo",
+      "textoVoz": "Entre el mercado mundial y la hacienda tradicional. Explica la integración de Chile al mercado atlántico mediante materias primas (trigo, plata, cobre, salitre), la persistencia de la hacienda e inquilinaje y las condiciones laborales salitreras..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "10",
+          "etiquetaUnidad": "Módulo 2 · República de Chile siglo XIX · OA 10",
+          "titulo": "Inserción económica de Chile, hacienda y ciclo salitrero"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Durante el siglo XIX Chile se conectó con la economía industrial europea y norteamericana bajo un modelo primario-exportador: vendía materias primas agrícolas y mineras al exterior e importaba bienes manufacturados. Sin embargo, este dinamismo exportador convivió con una estructura rural profundamente tradicional: la hacienda."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Qué evalúa el OA 10",
+          "parrafos": [
+            "Describirás los ciclos exportadores chilenos (trigo, plata, cobre, salitre), caracterizarás la hacienda y el inquilinaje en el Valle Central y analizarás la economía salitrera y la vida del obrero pampino."
+          ]
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Ejes de estudio"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Inserción en circuitos internacionales: potencias industriales y comercio exterior.",
+            "Ciclos de materias primas: plata, cobre, trigo-harina y auge del salitre.",
+            "La hacienda como unidad productiva y social: patrón, inquilinos y peones.",
+            "La economía salitrera: relevancia global, oficinas y condiciones de trabajo."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Materias primas chilenas en el mercado atlántico",
+      "subtituloIndice": "Ciclos exportadores",
+      "textoVoz": "Materias primas chilenas en el mercado atlántico. Ciclos exportadores.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Materias primas chilenas en el mercado atlántico"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Principales productos de exportación del siglo XIX"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Recurso",
+            "Zona clave",
+            "Mercados y auge"
+          ],
+          "filas": [
+            [
+              "Plata y cobre",
+              "Norte Chico (Chañarcillo, Tamaya)",
+              "Impulsaron la minería temprana y las exportaciones hacia Gran Bretaña desde 1830-1850."
+            ],
+            [
+              "Trigo y harina",
+              "Valle Central y frontera sur",
+              "Auge exportador hacia California y Australia durante las fiebres del oro (1848-1860)."
+            ],
+            [
+              "Salitre",
+              "Norte Grande (Tarapacá y Antofagasta)",
+              "Fertilizante agrícola y materia prima para explosivos; motor fiscal de Chile tras 1880."
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Vulnerabilidad externa",
+          "parrafos": [
+            "Al depender de pocos productos primarios sin gran industria local, los ingresos del Estado chileno quedaban expuestos a las crisis y cambios tecnológicos del mercado mundial."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Persistencia de una economía rural tradicional",
+      "subtituloIndice": "La hacienda y el inquilinaje",
+      "textoVoz": "Persistencia de una economía rural tradicional. La hacienda y el inquilinaje.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Persistencia de una economía rural tradicional"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En el Chile central, la gran propiedad rural o hacienda dominó tanto la producción agrícola como el orden social y político. Contaba con escasa mecanización, abundante mano de obra dependiente y una jerarquía paternalista encabezada por el patrón hacendado."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 1 · Estructura laboral y social de la hacienda",
+            "pie": "El inquilinaje perpetuó relaciones de dependencia personal y aseguró votos controlados para la élite rural.",
+            "nodos": [
+              {
+                "titulo": "El hacendado (patrón)",
+                "detalle": "Propietario de la tierra, concentraba autoridad económica, social y política en la zona."
+              },
+              {
+                "titulo": "Los inquilinos",
+                "detalle": "Familias residentes que recibían casa y un pequeño terreno para cultivar a cambio de trabajo obligatorio para la hacienda."
+              },
+              {
+                "titulo": "Peones o gañanes",
+                "detalle": "Trabajadores temporales y móviles contratados en cosechas o faenas puntuales, con gran precariedad."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Oro blanco en el desierto y vida obrera",
+      "subtituloIndice": "Economía salitrera",
+      "textoVoz": "Oro blanco en el desierto y vida obrera. Economía salitrera.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Oro blanco en el desierto y vida obrera"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Tras la Guerra del Pacífico, el salitre natural del desierto de Atacama se convirtió en un recurso estratégico mundial (especialmente en Europa como abono agrícola). Aunque gran parte de las oficinas pertenecían a capitales extranjeros (sobre todo británicos), el Estado chileno recaudó cuantiosos impuestos de exportación que financiaron obras públicas, ferrocarriles y educación."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Condiciones del obrero salitrero",
+          "parrafos": [
+            "En las oficinas pampinas, miles de trabajadores migrantes del centro y sur vivían en campamentos precarios con jornadas extenuantes, accidentes sin cobertura legal y pago frecuente en 'fichas' solo canjeables en la pulpería de la misma empresa."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Contrastando dos mundos económicos en un mismo país",
+      "subtituloIndice": "Modelamiento",
+      "textoVoz": "Contrastando dos mundos económicos en un mismo país. Modelamiento.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Contrastando dos mundos económicos en un mismo país"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Hacienda versus oficina salitrera",
+          "enunciado": "Compara la organización laboral del Valle Central con la del Norte Grande a fines del siglo XIX.",
+          "pasos": [
+            "En la hacienda predominaba el trabajo rural tradicional (inquilinaje), pago en especies o tierra y relaciones paternalistas estables.",
+            "En la pampa salitrera predominaba el trabajo asalariado industrial concentrado en campamentos, que favoreció la organización obrera y las primeras huelgas."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Circuito económico primario-exportador",
+      "subtituloIndice": "Síntesis visual",
+      "textoVoz": "Circuito económico primario-exportador. Síntesis visual.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Circuito económico primario-exportador"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 2 · Cómo funcionaba el modelo exportador chileno",
+            "pie": "El auge fiscal del salitre modernizó ciudades, pero mantuvo una alta dependencia externa.",
+            "pasos": [
+              {
+                "etiqueta": "1. Extracción",
+                "expresion": "Minería / Agro",
+                "detalle": "Se producen cobre, trigo y sobre todo salitre con fuerte mano de obra."
+              },
+              {
+                "etiqueta": "2. Exportación",
+                "expresion": "Mercado atlántico",
+                "detalle": "Las materias primas se embarcan hacia Europa y Norteamérica."
+              },
+              {
+                "etiqueta": "3. Recaudación",
+                "expresion": "Impuestos aduana",
+                "detalle": "El fisco financia ferrocarriles, escuelas, edificios y burocracia."
+              },
+              {
+                "etiqueta": "4. Riesgo",
+                "expresion": "Monoexportación",
+                "detalle": "La aparición del salitre sintético y crisis globales golpean toda la economía."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Confusiones sobre la economía chilena decimonónica",
+      "subtituloIndice": "Errores frecuentes",
+      "textoVoz": "Confusiones sobre la economía chilena decimonónica. Errores frecuentes.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Confusiones sobre la economía chilena decimonónica"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Errores comunes y precisión histórica"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Error común",
+            "Precisión histórica"
+          ],
+          "filas": [
+            [
+              "Creer que el Estado chileno era dueño directo de todas las salitreras",
+              "La mayoría de las oficinas quedaron en manos privadas (con fuerte presencia británica); el Estado recaudaba impuestos de exportación."
+            ],
+            [
+              "Confundir inquilino con arrendatario urbano moderno",
+              "El inquilino rural pagaba su acceso a vivienda y tierra con trabajo obligatorio para el hacendado."
+            ],
+            [
+              "Pensar que Chile se industrializó igual que Gran Bretaña en el siglo XIX",
+              "Chile se integró principalmente como proveedor de materias primas y comprador de manufacturas."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Ejercicios sobre economía decimonónica",
+      "subtituloIndice": "Práctica",
+      "textoVoz": "Ejercicios sobre economía decimonónica. Práctica.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejercicios sobre economía decimonónica"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Responde con fundamento"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "¿Qué significa que Chile se haya insertado en la economía mundial mediante un modelo primario-exportador?",
+            "Nombra tres materias primas clave exportadas por Chile durante el siglo XIX.",
+            "Explica en qué consistía el sistema de inquilinaje dentro de la hacienda del Valle Central.",
+            "¿Por qué el pago en 'fichas' en las oficinas salitreras perjudicaba a los trabajadores?",
+            "¿De qué manera obtuvo el Estado chileno grandes recursos del auge salitrero pese a la propiedad privada de las oficinas?"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Verifica tus respuestas",
+      "subtituloIndice": "Solucionario y cierre",
+      "textoVoz": "Verifica tus respuestas. Solucionario y cierre.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Verifica tus respuestas"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Pauta de verificación"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Que su comercio exterior se basó en exportar materias primas sin mayor elaboración (minerales y granos) e importar bienes industriales desde potencias capitalistas.",
+            "Trigo y harina, plata, cobre y salitre.",
+            "Sistema laboral rural donde familias campesinas recibían vivienda y un pequeño terreno en la hacienda a cambio de trabajo obligatorio para el patrón.",
+            "Porque solo servían en la pulpería de la propia oficina salitrera, fijando precios altos y limitando la libertad económica del obrero.",
+            "Mediante el cobro de impuestos aduaneros a cada quintal de salitre exportado."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Cierre del OA 10",
+          "parrafos": [
+            "Comprender la coexistencia de la pampa salitrera y la hacienda tradicional explica la estructura social que daría paso a la cuestión social."
+          ]
+        }
+      ]
+    }
+  ]
+}

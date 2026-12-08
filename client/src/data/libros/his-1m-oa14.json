@@ -1,0 +1,334 @@
+{
+  "id": "his-1m-oa14",
+  "oaId": "his-1m-oa14",
+  "curso": "1.º Medio",
+  "asignatura": "Historia, Geografía y Ciencias Sociales",
+  "capituloEtiqueta": "OA 14 · Módulo 2 · Conformación territorial",
+  "fuenteMineduc": "Referencia curricular: manual escolar de Historia, Geografía y Ciencias Sociales para primero medio (Mineduc / Santillana), guías docentes (tomos 1 y 2) y temario oficial de exámenes libres. Redacción, síntesis históricas y actividades de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Un proceso estatal que transformó la sociedad mapuche",
+      "subtituloIndice": "Ruta del objetivo",
+      "textoVoz": "Un proceso estatal que transformó la sociedad mapuche. Explica la ocupación de la Araucanía como política estatal mediante campañas militares, fundación de fuertes y ciudades, ferrocarril, remate de tierras y sistema de reducciones indígenas..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "14",
+          "etiquetaUnidad": "Módulo 2 · Conformación territorial · OA 14",
+          "titulo": "La ocupación de la Araucanía y su impacto en el pueblo mapuche"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Hasta mediados del siglo XIX, el territorio al sur del río Biobío (Wallmapu) conservaba autonomía política y económica del pueblo mapuche, reconocida en parlamentos desde el período colonial. Desde los años 1860, el Estado chileno impulsó una política sistemática de ocupación que alteró radicalmente esa realidad."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Qué evalúa el OA 14",
+          "parrafos": [
+            "Describirás las motivaciones y acciones estatales en la ocupación de la Araucanía (acción militar, fundación de ciudades, ferrocarril) y analizarás sus profundos impactos sobre el pueblo mapuche (repartición de tierras a privados y reubicación en reducciones)."
+          ]
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Ejes de estudio"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Motivaciones económicas, geopolíticas e ideológicas del Estado chileno.",
+            "Estrategia de avance: fuertes, fundación de ciudades, telégrafo y ferrocarril.",
+            "Repartición y remate de tierras ancestrales a colonos y privados.",
+            "Sistema de reducciones (Títulos de Merced) y consecuencias sociales y culturales."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Por qué el Estado decidió ocupar el territorio al sur del Biobío",
+      "subtituloIndice": "Motivaciones estatales",
+      "textoVoz": "Por qué el Estado decidió ocupar el territorio al sur del Biobío. Motivaciones estatales.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Por qué el Estado decidió ocupar el territorio al sur del Biobío"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Factores detrás de la política estatal (1860-1883)"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Dimensión",
+            "Interés del Estado chileno"
+          ],
+          "filas": [
+            [
+              "Económica",
+              "Incorporar extensas tierras fértiles para expandir la producción de trigo y ganadería tras el auge exportador."
+            ],
+            [
+              "Geopolítica",
+              "Unir territorialmente el Valle Central con Valdivia, Llanquihue y Magallanes, asegurando soberanía efectiva."
+            ],
+            [
+              "Ideológica",
+              "Visión decimonónica de 'civilización versus barbarie' que buscaba homogeneizar el territorio bajo la ley estatal."
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "De 'Pacificación' a 'Ocupación'",
+          "parrafos": [
+            "En el siglo XIX el Estado llamó oficialmente a este proceso 'Pacificación de la Araucanía'; la historiografía contemporánea prefiere el término 'Ocupación de la Araucanía' porque implicó una intervención militar sobre un territorio autónomo y poblado."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Milicia, ciudades, ferrocarril y remate de tierras",
+      "subtituloIndice": "Acciones estatales",
+      "textoVoz": "Milicia, ciudades, ferrocarril y remate de tierras. Acciones estatales.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Milicia, ciudades, ferrocarril y remate de tierras"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 1 · Cuatro instrumentos de la ocupación estatal",
+            "pie": "El avance combinó fuerza armada con infraestructura y legislación de propiedad de la tierra.",
+            "nodos": [
+              {
+                "titulo": "Avance militar y fuertes",
+                "detalle": "Plan de Cornelio Saavedra (desde 1862) y campaña final tras la Guerra del Pacífico (1881-1883) venciendo la resistencia mapuche."
+              },
+              {
+                "titulo": "Fundación de ciudades",
+                "detalle": "Creación de enclaves estratégicos como Angol, Mulchén, Collipulli, Traiguén, Victoria y Temuco (1881)."
+              },
+              {
+                "titulo": "Ferrocarril y telégrafo",
+                "detalle": "La llegada del tren y el Viaducto del Malleco (1890) aceleraron la colonización y el transporte de granos."
+              },
+              {
+                "titulo": "Tierras fiscales y colonos",
+                "detalle": "El Estado declaró fiscales las tierras ancestrales, las remató a privados chilenos y las asignó a colonos europeos."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Las reducciones y la pérdida de autonomía",
+      "subtituloIndice": "Impacto en el pueblo mapuche",
+      "textoVoz": "Las reducciones y la pérdida de autonomía. Impacto en el pueblo mapuche.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Las reducciones y la pérdida de autonomía"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Para la sociedad mapuche, las consecuencias fueron profundas y duraderas. Mediante la Comisión Radicadora de Indígenas (1884-1929), las comunidades fueron reubicadas en pequeñas porciones de tierra llamadas reducciones, amparadas por Títulos de Merced que representaron apenas alrededor del 5 % al 6 % de su territorio histórico."
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Transformaciones vividas por la sociedad mapuche"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Ámbito",
+            "Antes de la ocupación",
+            "Después de la ocupación"
+          ],
+          "filas": [
+            [
+              "Territorio y economía",
+              "Ganadería extensiva, comercio transcordillerano y autonomía territorial.",
+              "Confinamiento en pequeñas reducciones, empobrecimiento y paso a agricultura de subsistencia."
+            ],
+            [
+              "Organización política",
+              "Autoridades propias (lonkos) que negociaban parlamentos con el Estado.",
+              "Subordinación a las leyes estatales y pérdida de soberanía política."
+            ],
+            [
+              "Sociedad y cultura",
+              "Transmisión comunitaria libre de lengua (mapudungun) y ritos.",
+              "Presión asimilacionista, discriminación y migración forzada a ciudades en el siglo XX."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Lectura crítica de perspectivas históricas",
+      "subtituloIndice": "Modelamiento",
+      "textoVoz": "Lectura crítica de perspectivas históricas. Modelamiento.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Lectura crítica de perspectivas históricas"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Contrastando dos visiones del mismo proceso",
+          "enunciado": "Un periódico santiaguino de 1882 celebra la apertura de 'tierras vacías para el progreso agrícola', mientras testimonios mapuche denuncian el despojo de sus comunidades.",
+          "pasos": [
+            "Identifica el sesgo de la prensa de época: llamar 'tierras vacías' invisibiliza a la población mapuche que habitaba y producía allí.",
+            "Conecta con el presente: este conflicto territorial del siglo XIX es clave para comprender las demandas actuales de reconocimiento y tierras."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Cronología de la ocupación de la Araucanía",
+      "subtituloIndice": "Síntesis visual",
+      "textoVoz": "Cronología de la ocupación de la Araucanía. Síntesis visual.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cronología de la ocupación de la Araucanía"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "linea_tiempo",
+            "rotulo": "Figura 2 · Hitos de 1862 a 1929",
+            "pie": "El proceso combinó campañas militares con radicación legal durante varias décadas.",
+            "hitos": [
+              {
+                "fecha": "1862",
+                "titulo": "Plan de Cornelio Saavedra",
+                "detalle": "Avance de la línea de frontera desde el Biobío hacia el río Malleco."
+              },
+              {
+                "fecha": "1881",
+                "titulo": "Fundación de Temuco",
+                "detalle": "El ejército avanza al río Cautín y enfrenta el gran levantamiento mapuche de 1881."
+              },
+              {
+                "fecha": "1883",
+                "titulo": "Refundación de Villarrica",
+                "detalle": "Cierre de la campaña militar principal y control estatal del territorio."
+              },
+              {
+                "fecha": "1884-1929",
+                "titulo": "Sistema de reducciones",
+                "detalle": "Entrega de Títulos de Merced y remate de la mayoría de las tierras a privados."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Confusiones frecuentes sobre la Araucanía decimonónica",
+      "subtituloIndice": "Errores frecuentes",
+      "textoVoz": "Confusiones frecuentes sobre la Araucanía decimonónica. Errores frecuentes.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Confusiones frecuentes sobre la Araucanía decimonónica"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Errores comunes y precisión histórica"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Error común",
+            "Aclaración histórica"
+          ],
+          "filas": [
+            [
+              "Creer que la Araucanía estaba despoblada antes de 1860",
+              "Estaba habitada por una sociedad mapuche organizada con ganadería, agricultura y redes comerciales."
+            ],
+            [
+              "Pensar que el conflicto fue solo una batalla aislada",
+              "Fue una política estatal sostenida que combinó ejército, fundación de ciudades, ferrocarril y remate legal de tierras."
+            ],
+            [
+              "Asumir que las reducciones devolvieron la totalidad de las tierras ancestrales",
+              "Los Títulos de Merced cubrieron solo una pequeña fracción del territorio original."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Ejercicios sobre la ocupación de la Araucanía",
+      "subtituloIndice": "Práctica",
+      "textoVoz": "Ejercicios sobre la ocupación de la Araucanía. Práctica.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejercicios sobre la ocupación de la Araucanía"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Responde con fundamento"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Menciona dos motivaciones (una económica y una geopolítica) del Estado chileno para ocupar la Araucanía.",
+            "¿Qué papel cumplieron la fundación de ciudades y la extensión del ferrocarril en este proceso?",
+            "Explica qué fueron las reducciones indígenas y los Títulos de Merced.",
+            "¿Por qué la historiografía actual prefiere hablar de 'Ocupación de la Araucanía' en vez de 'Pacificación'?",
+            "Describe dos consecuencias sociales o económicas de la intervención estatal sobre la sociedad mapuche."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Verifica tus respuestas",
+      "subtituloIndice": "Solucionario y cierre",
+      "textoVoz": "Verifica tus respuestas. Solucionario y cierre.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Verifica tus respuestas"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Pauta de verificación"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Económica: incorporar tierras fértiles para trigo y ganadería. Geopolítica: dar continuidad territorial al país hasta el sur y ejercer soberanía efectiva.",
+            "Consolidaron el control estatal permanente, facilitaron la llegada de colonos y conectaron la producción agrícola con puertos y el centro del país.",
+            "Pequeños lotes de tierra asignados colectivamente a comunidades mapuche mediante la Comisión Radicadora, que representaron una mínima parte de su territorio ancestral.",
+            "Porque el término 'Pacificación' reflejaba la mirada oficial decimonónica, mientras 'Ocupación' da cuenta de la intervención militar y administrativa sobre un territorio autónomo.",
+            "Pérdida masiva de tierras y autonomía política, empobrecimiento al pasar de ganadería extensiva a minifundios, discriminación cultural y posterior migración hacia ciudades."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Cierre del OA 14",
+          "parrafos": [
+            "Estudiar la ocupación de la Araucanía con rigor histórico ayuda a comprender el origen de conflictos territoriales y demandas de reconocimiento que llegan hasta hoy."
+          ]
+        }
+      ]
+    }
+  ]
+}

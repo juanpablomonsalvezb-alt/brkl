@@ -1,0 +1,350 @@
+{
+  "id": "his-1m-oa24",
+  "oaId": "his-1m-oa24",
+  "curso": "1.º Medio",
+  "asignatura": "Historia, Geografía y Ciencias Sociales",
+  "capituloEtiqueta": "OA 24 · Módulo 4 · Formación ciudadana",
+  "fuenteMineduc": "Referencia curricular: manual escolar de Historia, Geografía y Ciencias Sociales para primero medio (Mineduc / Santillana), guías docentes (tomos 1 y 2) y temario oficial de exámenes libres. Redacción, síntesis históricas y actividades de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Reconocer la diversidad cultural que conforma Chile",
+      "subtituloIndice": "Ruta del objetivo",
+      "textoVoz": "Reconocer la diversidad cultural que conforma Chile. Evalúa relaciones históricas y actuales de convivencia y conflicto entre las instituciones estatales de Chile y sus pueblos originarios (Aymara, Quechua, Lickanantay, Colla, Diaguita, Rapa Nui, Mapuche, Kawésqar y Yagán)..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "24",
+          "etiquetaUnidad": "Módulo 4 · Formación ciudadana · OA 24",
+          "titulo": "Pueblos indígenas y Estado de Chile: pasado, presente y diversidad"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Chile es un país históricamente multicultural. Desde el altiplano andino y la polinesia de Rapa Nui hasta los canales australes habitan pueblos originarios con lenguas, territorios y cosmovisiones propias. Evaluar su relación histórica y actual con el Estado permite valorar la diversidad y comprender desafíos pendientes de convivencia."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Qué evalúa el OA 24",
+          "parrafos": [
+            "Distinguirás relaciones históricas de tensión y diálogo estatal con comunidades originarias reconocidos (Aymara, Quechua, Atacameño/Lickanantay, Colla, Diaguita, Rapa Nui, Mapuche, Kawésqar y Yagán) y evaluarás los desafíos actuales."
+          ]
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Ejes de estudio"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Mapa cultural de los pueblos originarios del norte, centro-sur, insular y austral.",
+            "Relaciones históricas de conflicto en el siglo XIX (chilenización, ocupación, colonización austral).",
+            "Avances institucionales contemporáneos (Ley Indígena de 1993, Convenio 169 OIT).",
+            "Valor de la interculturalidad y desafíos actuales de reconocimiento."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Pueblos originarios a lo largo del territorio chileno",
+      "subtituloIndice": "Diversidad de pueblos",
+      "textoVoz": "Pueblos originarios a lo largo del territorio chileno. Diversidad de pueblos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Pueblos originarios a lo largo del territorio chileno"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Pueblos originarios presentes en Chile (macrozonas)"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Macrozona",
+            "Pueblos",
+            "Rasgos culturales y territoriales"
+          ],
+          "filas": [
+            [
+              "Norte Grande y Chico",
+              "Aymara, Quechua, Atacameño (Lickanantay), Colla, Diaguita",
+              "Tradición andina, agricultura en terrazas, ganadería camélida, cerámica y respeto al agua y la Pachamama."
+            ],
+            [
+              "Territorio Insular",
+              "Rapa Nui",
+              "Cultura polinésica con lengua propia, patrimonio arqueológico (moái) y tradición marítima."
+            ],
+            [
+              "Centro-Sur",
+              "Mapuche",
+              "El pueblo indígena más numeroso del país; lengua mapudungun y vínculo espiritual con la tierra (Wallmapu)."
+            ],
+            [
+              "Extremo Austral",
+              "Kawésqar y Yagán",
+              "Pueblos canoeros de los canales fueguinos y patagónicos con profundo conocimiento marítimo."
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Reconocimientos recientes",
+          "parrafos": [
+            "Además de los nueve pueblos de la Ley Indígena de 1993, la legislación chilena incorporó más tarde al pueblo Chango (2020) y al pueblo Selk'nam (2023)."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "El impacto de la expansión estatal en el siglo XIX",
+      "subtituloIndice": "Conflicto y convivencia",
+      "textoVoz": "El impacto de la expansión estatal en el siglo XIX. Conflicto y convivencia.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "El impacto de la expansión estatal en el siglo XIX"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Durante la formación de los Estados nacionales decimonónicos predominó una política de homogeneización cultural que generó fuertes conflictos con los pueblos originarios en todas las macrozonas."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 1 · Procesos históricos de tensión en el siglo XIX",
+            "pie": "Pese a los conflictos, los pueblos originarios mantuvieron viva su memoria, redes y demandas.",
+            "nodos": [
+              {
+                "titulo": "Norte (Chilenización)",
+                "detalle": "Tras la Guerra del Pacífico se promovió la asimilación escolar y administrativa sobre comunidades aymara y quechua."
+              },
+              {
+                "titulo": "Rapa Nui (1888 y arriendo)",
+                "detalle": "Tras el Acuerdo de Voluntades de 1888, la isla fue arrendada a una compañía ovejera que restringió la movilidad rapanui hasta 1966."
+              },
+              {
+                "titulo": "Araucanía (Ocupación)",
+                "detalle": "Intervención militar, remate de tierras y confinamiento del pueblo mapuche en reducciones."
+              },
+              {
+                "titulo": "Extremo Sur (Colonización)",
+                "detalle": "Ganadería ovina, enfermedades introducidas y traslados forzados diezmaron a kawésqar, yaganes y selk'nam."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Avances institucionales y desafíos pendientes",
+      "subtituloIndice": "Relaciones actuales",
+      "textoVoz": "Avances institucionales y desafíos pendientes. Relaciones actuales.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Avances institucionales y desafíos pendientes"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Hitos contemporáneos de reconocimiento y convivencia"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Hito",
+            "Año",
+            "Qué aportó"
+          ],
+          "filas": [
+            [
+              "Ley Indígena N.º 19.253",
+              "1993",
+              "Reconoció legalmente a pueblos indígenas, creó la CONADI y protegió tierras y desarrollo cultural."
+            ],
+            [
+              "Convenio 169 de la OIT",
+              "Ratificado en 2008",
+              "Establece el derecho a consulta previa frente a medidas administrativas o proyectos que afecten a pueblos indígenas."
+            ],
+            [
+              "Educación intercultural bilingüe",
+              "Décadas recientes",
+              "Busca revitalizar lenguas como mapudungun, aymara, quechua y rapanui en escuelas del país."
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Desafíos vigentes",
+          "parrafos": [
+            "Persisten brechas socioeconómicas, disputas territoriales e hídricas (especialmente en el norte y la Araucanía), riesgo de pérdida lingüística y el debate sobre reconocimiento constitucional."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Evaluando fuentes sobre diversidad cultural",
+      "subtituloIndice": "Modelamiento",
+      "textoVoz": "Evaluando fuentes sobre diversidad cultural. Modelamiento.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Evaluando fuentes sobre diversidad cultural"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Asimilación versus interculturalidad",
+          "enunciado": "Compara una escuela de 1910 que prohibía hablar mapudungun o aymara en el patio con una escuela actual con programa intercultural bilingüe.",
+          "pasos": [
+            "Enfoque de 1910 (asimilación): buscaba borrar las lenguas originarias para imponer una única identidad nacional homogénea.",
+            "Enfoque actual (interculturalidad): valora las lenguas y saberes originarios como patrimonio común que enriquece a toda la sociedad."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Claves para una convivencia intercultural",
+      "subtituloIndice": "Síntesis visual",
+      "textoVoz": "Claves para una convivencia intercultural. Síntesis visual.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Claves para una convivencia intercultural"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 2 · Cuatro pilares del diálogo intercultural",
+            "pie": "La convivencia democrática se construye reconociendo la historia y respetando derechos.",
+            "pasos": [
+              {
+                "etiqueta": "1. Memoria",
+                "expresion": "Conocer historia",
+                "detalle": "Reconocer tanto los vínculos de convivencia como los conflictos pasados."
+              },
+              {
+                "etiqueta": "2. Derechos",
+                "expresion": "Consulta y tierra",
+                "detalle": "Aplicar marcos como la Ley Indígena y el Convenio 169 de la OIT."
+              },
+              {
+                "etiqueta": "3. Cultura",
+                "expresion": "Lenguas vivas",
+                "detalle": "Proteger idiomas originarios, patrimonio y conocimientos ancestrales."
+              },
+              {
+                "etiqueta": "4. Diálogo",
+                "expresion": "Respeto mutuo",
+                "detalle": "Combatir estereotipos y promover participación política efectiva."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Estereotipos a superar sobre los pueblos indígenas",
+      "subtituloIndice": "Errores frecuentes",
+      "textoVoz": "Estereotipos a superar sobre los pueblos indígenas. Errores frecuentes.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Estereotipos a superar sobre los pueblos indígenas"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Prejuicios comunes y realidad verificable"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Estereotipo frecuente",
+            "Realidad histórica y actual"
+          ],
+          "filas": [
+            [
+              "Hablar de los pueblos indígenas solo en pasado",
+              "Son comunidades vivas presentes en zonas rurales y también en todas las grandes ciudades de Chile."
+            ],
+            [
+              "Pensar que todos los pueblos indígenas tienen la misma cultura",
+              "Cada pueblo posee lengua, historia, ecología y cosmovisión propias (andina, polinésica, mapuche, austral)."
+            ],
+            [
+              "Reducir la interculturalidad a un desfile folclórico anual",
+              "La interculturalidad implica respeto cotidiano, derechos, preservación lingüística y diálogo en igualdad."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Ejercicios sobre diversidad y pueblos originarios",
+      "subtituloIndice": "Práctica",
+      "textoVoz": "Ejercicios sobre diversidad y pueblos originarios. Práctica.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejercicios sobre diversidad y pueblos originarios"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Responde con fundamento"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Nombra dos pueblos originarios del norte de Chile y dos pueblos canoeros del extremo austral.",
+            "Explica un ejemplo histórico de conflicto entre el Estado chileno y un pueblo indígena durante el siglo XIX.",
+            "¿Qué estableció el Convenio 169 de la OIT ratificado por Chile en 2008?",
+            "¿En qué se diferencia una política de asimilación cultural de una política de interculturalidad?",
+            "Señala dos aportes concretos de la diversidad cultural de los pueblos originarios a la sociedad chilena actual."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Verifica tus respuestas",
+      "subtituloIndice": "Solucionario y cierre",
+      "textoVoz": "Verifica tus respuestas. Solucionario y cierre.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Verifica tus respuestas"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Pauta de verificación"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Norte: Aymara, Quechua, Lickanantay/Atacameño, Colla o Diaguita. Austral: Kawésqar y Yagán.",
+            "Por ejemplo, la ocupación de la Araucanía y el sistema de reducciones sobre el pueblo mapuche, o las restricciones vividas en Rapa Nui tras el arriendo de la isla a una compañía ovejera.",
+            "El reconocimiento de derechos colectivos de pueblos indígenas y el deber estatal de realizar consulta previa ante medidas que los afecten directamente.",
+            "La asimilación busca homogeneizar borrando lenguas y costumbres propias; la interculturalidad promueve el respeto, la preservación y el diálogo horizontal entre culturas.",
+            "Riqueza lingüística y patrimonial, saberes ancestrales de manejo sustentable del agua y la biodiversidad, gastronomía, medicina tradicional y astronomía."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Cierre del OA 24",
+          "parrafos": [
+            "Valorar la diversidad cultural y dialogar honestamente sobre la historia fortalece la democracia y la cohesión social de Chile."
+          ]
+        }
+      ]
+    }
+  ]
+}

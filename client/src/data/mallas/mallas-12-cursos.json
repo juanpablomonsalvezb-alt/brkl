@@ -3331,7 +3331,8 @@
           "semanas": "Sem. 1–7",
           "titulo": "Explicar las ideas republicanas y liberales y su relación con las transformaciones políticas y",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "his-1m-oa1"
         },
         {
           "oaCodigo": "OA 03",
@@ -3340,7 +3341,8 @@
           "semanas": "Sem. 1–7",
           "titulo": "Analizar cómo durante el siglo XIX la geografía política de América Latina y de Europa se reorganizó con",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "his-1m-oa3"
         },
         {
           "oaCodigo": "OA 07",
@@ -3349,7 +3351,8 @@
           "semanas": "Sem. 1–7",
           "titulo": "Analizar el impacto de la Primera Guerra Mundial en la sociedad civil, considerando la movilización",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "his-1m-oa7"
         },
         {
           "oaCodigo": "OA 08",
@@ -3358,7 +3361,8 @@
           "semanas": "Sem. 1–7",
           "titulo": "Analizar el período de formación de la República de Chile como un proceso que implicó el enfrentamiento",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "his-1m-oa8"
         },
         {
           "oaCodigo": "OA 10",
@@ -3367,7 +3371,8 @@
           "semanas": "Sem. 8–15",
           "titulo": "Explicar que Chile durante el siglo XIX se insertó en los procesos de industrialización del mundo",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "his-1m-oa10"
         },
         {
           "oaCodigo": "OA 12",
@@ -3376,7 +3381,8 @@
           "semanas": "Sem. 8–15",
           "titulo": "Describir los procesos de exploración y reconocimiento del territorio que impulsó el Estado para",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "his-1m-oa12"
         },
         {
           "oaCodigo": "OA 14",
@@ -3385,7 +3391,8 @@
           "semanas": "Sem. 8–15",
           "titulo": "Explicar que la ocupación de la Araucanía fue una política de Estado que afectó profundamente a la",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "his-1m-oa14"
         },
         {
           "oaCodigo": "OA 15",
@@ -3394,7 +3401,8 @@
           "semanas": "Sem. 16–21",
           "titulo": "Analizar la Guerra del Pacífico considerando el conflicto económico en torno al salitre, el impacto de",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "his-1m-oa15"
         },
         {
           "oaCodigo": "OA 18",
@@ -3403,7 +3411,8 @@
           "semanas": "Sem. 16–21",
           "titulo": "Analizar las principales transformaciones de la sociedad en el cambio de siglo, considerando los",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "his-1m-oa18"
         },
         {
           "oaCodigo": "OA 20",
@@ -3412,7 +3421,8 @@
           "semanas": "Sem. 16–21",
           "titulo": "Explicar el funcionamiento del mercado (cómo se determinan los precios y la relación entre oferta y",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "his-1m-oa20"
         },
         {
           "oaCodigo": "OA 23",
@@ -3421,7 +3431,8 @@
           "semanas": "Sem. 22–27",
           "titulo": "Explicar que los problemas de una sociedad generan distintas respuestas políticas, ejemplificando a",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "his-1m-oa23"
         },
         {
           "oaCodigo": "OA 24",
@@ -3430,7 +3441,8 @@
           "semanas": "Sem. 22–27",
           "titulo": "Evaluar, por medio del uso de fuentes, las relaciones de conflicto y convivencia con los pueblos",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "his-1m-oa24"
         },
         {
           "oaCodigo": "OA 25",
@@ -3439,7 +3451,8 @@
           "semanas": "Sem. 22–27",
           "titulo": "Analizar el impacto del proceso de industrialización en el medio ambiente y su proyección en el",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "his-1m-oa25"
         }
       ]
     },
