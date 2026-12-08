@@ -1,0 +1,349 @@
+{
+  "id": "len-8b-oa3",
+  "oaId": "len-8b-oa3",
+  "curso": "8.º Básico",
+  "asignatura": "Lengua y Literatura",
+  "capituloEtiqueta": "Capítulo 1 · Narraciones",
+  "fuenteMineduc": "Referencia: Lengua y Literatura 8.º básico, texto del estudiante (Mineduc), guía docente (tomos 1 y 2), texto Santillana y temario oficial de exámenes libres. Redacción, fragmentos modelo y ejercicios propios.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Leer narraciones en profundidad",
+      "subtituloIndice": "Más allá del resumen de la trama",
+      "textoVoz": "En este capítulo analizarás narraciones considerando conflicto, personajes, narrador, símbolos, tópicos literarios y disposición temporal.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "1",
+          "etiquetaUnidad": "Módulo 1 · Lectura literaria · OA 3",
+          "titulo": "Análisis profundo de narraciones"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Comprender un cuento o una novela en octavo básico exige examinar cómo evolucionan los personajes, qué voz cuenta la historia y en qué orden se disponen los acontecimientos."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Reconocer inicio, desarrollo y desenlace de un relato",
+            "Identificar personajes principales y secundarios"
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Distinguir con claridad al narrador del autor real",
+            "Reconocer personajes tipo, símbolos y tópicos literarios",
+            "Analizar la disposición temporal (analepsis y prolepsis) y los prejuicios del relato"
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Una narración construye un mundo ficticio con reglas propias. Al analizarla, conectas un fragmento particular con el sentido global de la obra y con las preguntas de nuestra época."
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Conflicto, evolución de personajes y narrador",
+      "subtituloIndice": "Quién cuenta los hechos y cómo cambian quienes los viven",
+      "textoVoz": "El conflicto mueve la historia, los personajes cambian al enfrentarlo y el narrador es la voz ficticia creada por el autor.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Autor real frente a narrador ficticio"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El **autor** es la persona de carne y hueso que escribió el libro en una fecha y lugar determinados. El **narrador**, en cambio, es una creación literaria que existe solo dentro del relato: puede ser protagonista, testigo, omnisciente o de conocimiento relativo."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Elemento narrativo",
+            "Qué debes observar al analizar",
+            "Pregunta clave"
+          ],
+          "filas": [
+            [
+              "Conflicto",
+              "Fuerza u obstáculo que enfrenta el protagonista (interno o externo)",
+              "¿Qué tensión impide que todo siga igual?"
+            ],
+            [
+              "Evolución",
+              "Cambio en valores, miedos o decisiones del personaje",
+              "¿En qué es distinto al final respecto al inicio?"
+            ],
+            [
+              "Relación fragmento-total",
+              "Función de una escena específica dentro de la trama completa",
+              "¿Cómo prepara o explica este pasaje el desenlace?"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Narrador no es autor",
+          "enunciado": "En una novela escrita por una autora chilena contemporánea, quien narra en primera persona es un marino del siglo XIX.",
+          "pasos": [
+            "La autora es la escritora real del siglo XXI.",
+            "El narrador protagonista es un personaje ficticio del siglo XIX cuya visión y vocabulario pertenecen a esa época."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Personajes tipo, símbolos y tópicos literarios",
+      "subtituloIndice": "Patrones culturales que reaparecen en distintas épocas",
+      "textoVoz": "A lo largo de la historia literaria se repiten figuras reconocibles, objetos cargados de sentido y temas universales.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Tres claves de la tradición narrativa"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Recurso",
+            "Definición precisa",
+            "Ejemplos clásicos"
+          ],
+          "filas": [
+            [
+              "Personaje tipo",
+              "Figura con rasgos fijos y reconocibles en muchas obras",
+              "El pícaro, el avaro, la madrastra, el seductor, el sabio anciano"
+            ],
+            [
+              "Símbolo",
+              "Objeto, animal o lugar que representa una idea abstracta más profunda",
+              "Un puente (cambio), una llave (libertad), la niebla (incertidumbre)"
+            ],
+            [
+              "Tópico literario",
+              "Tema o motivo recurrente heredado de la tradición cultural",
+              "Carpe diem (aprovecha el día), locus amoenus (lugar apacible), el viaje del héroe, ubi sunt (¿dónde están?)"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Identificar símbolo y personaje tipo",
+          "enunciado": "En un relato, un comerciante guarda sus monedas bajo llave mientras ignora el hambre de su sobrino; al final, la cerradura oxidada no cede y queda encerrado en su propia bóveda.",
+          "pasos": [
+            "Personaje tipo: el **avaro**, definido por su apego extremo al dinero.",
+            "Símbolo: la cerradura oxidada representa el aislamiento provocado por su propia codicia."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Disposición temporal del relato",
+      "subtituloIndice": "Cómo el orden de los hechos crea suspenso o memoria",
+      "textoVoz": "El orden en que ocurrieron los hechos en la historia no siempre coincide con el orden en que el narrador los cuenta.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Tres formas de iniciar y dos saltos temporales"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Manejo del tiempo narrativo",
+            "pie": "Compara el orden cronológico con el orden artístico del relato.",
+            "nodos": [
+              {
+                "titulo": "Ab ovo (desde el huevo)",
+                "detalle": "Relata linealmente desde el comienzo hasta el final."
+              },
+              {
+                "titulo": "In media res",
+                "detalle": "Comienza en medio de la acción y luego explica cómo se llegó allí."
+              },
+              {
+                "titulo": "In extrema res",
+                "detalle": "Parte por el final o desenlace y reconstruye el pasado."
+              },
+              {
+                "titulo": "Analepsis y prolepsis",
+                "detalle": "Analepsis salta al pasado (flashback breve o racconto extenso); prolepsis anticipa el futuro (flashforward)."
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Para detectar saltos temporales fíjate en **marcas léxicas y gramaticales**: conectores como *años antes*, *aquella mañana remota*, *tiempo después* y cambios de tiempo verbal (del pretérito perfecto simple al pretérito pluscuamperfecto: *había guardado*)."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Detectar una analepsis",
+          "enunciado": "Fragmento: *Al abrir la maleta en la estación de Osorno, Clara recordó el invierno en que su abuelo había tallado aquel caballo de madera.*",
+          "pasos": [
+            "Marca verbal y léxica: *recordó* y *había tallado* (pluscuamperfecto).",
+            "La narración pausa el presente de la estación para retroceder al pasado: se trata de una **analepsis** (flashback)."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Prejuicios, estereotipos y creencias en el relato",
+      "subtituloIndice": "Leer con distancia crítica las ideas de una época",
+      "textoVoz": "Toda narración refleja creencias de su contexto; reconocer estereotipos permite dialogar críticamente con la obra.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Distinguir estereotipo y prejuicio"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un **estereotipo** es una imagen simplificada y fija que se atribuye a todo un grupo (por ejemplo, suponer que todas las personas mayores rechazan la tecnología). Un **prejuicio** es un juicio previo, generalmente negativo, que se formula sin conocer a la persona."
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "No confundir el prejuicio de un personaje con la postura de la obra",
+          "parrafos": [
+            "Que un personaje exprese una creencia discriminatoria no implica que la obra la apruebe: muchas veces el relato muestra ese prejuicio justamente para cuestionarlo."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué conviene conectar los estereotipos de un cuento antiguo con la actualidad?",
+          "respuesta": "Porque permite evaluar qué creencias cambiaron con la historia y cuáles siguen vigentes en nuestra sociedad."
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Relación entre fragmento, obra completa e intertextualidad",
+      "subtituloIndice": "Leer una escena conectada con el resto del año",
+      "textoVoz": "Un episodio breve cobra sentido completo cuando se vincula con el conflicto mayor y con otros textos leídos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Conectar las partes con el todo"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Cuando analizas un fragmento, pregúntate si introduce un conflicto, revela una contradicción de un personaje o anticipa el desenlace. Además, comparar temas en común con otras lecturas del año (como el miedo a lo desconocido o la lealtad) profundiza tu interpretación."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Analizar un fragmento en su contexto",
+          "enunciado": "En una novela de aventuras, el capítulo 2 dedica dos páginas a mostrar cómo el protagonista miente por primera vez para encajar en un grupo.",
+          "pasos": [
+            "Función respecto al total: aunque parece una escena menor, siembra el dilema de honestidad que explotará en el clímax.",
+            "Con esta revisión confirmamos la coherencia con el propósito del texto."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Modelo de análisis integrado",
+      "subtituloIndice": "Aplicar todas las categorías a un microrrelato original",
+      "textoVoz": "Observa cómo se analizan conflicto, narrador, tiempo y símbolo en un relato breve completo.",
+      "bloques": [
+        {
+          "tipo": "recuadro",
+          "titulo": "Relato modelo · El reloj del muelle",
+          "parrafos": [
+            "Cuando sonó la sirena del último transbordador en Puerto Varas, Mateo supo que ya no alcanzaría a subir. Hacía exactamente tres años había prometido a su hermana regresar antes de que terminara el verano. Miró el reloj detenido en su muñeca, heredado de su padre, y comprendió que postergar sus decisiones siempre terminaba decidiendo por él. Guardó el reloj en el bolsillo y caminó de vuelta al pueblo dispuesto a escribir la carta que había evitado."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Radiografía del relato",
+          "enunciado": "Identifica narrador, disposición temporal, símbolo y evolución de Mateo.",
+          "pasos": [
+            "Narrador: heterodiegético (tercera persona) con acceso a los pensamientos de Mateo.",
+            "Tiempo: inicia en el desenlace de la pérdida del barco e introduce una **analepsis** (*Hacía exactamente tres años había prometido...*).",
+            "Símbolo y evolución: el reloj detenido simboliza su estancamiento; guardarlo marca su decisión de asumir responsabilidad."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Práctica de análisis narrativo",
+      "subtituloIndice": "Lee el fragmento original y responde las cuatro preguntas",
+      "textoVoz": "Pon a prueba tus herramientas de análisis sobre un cuento breve inédito.",
+      "bloques": [
+        {
+          "tipo": "recuadro",
+          "titulo": "Texto de práctica · La casa de las persianas cerradas",
+          "parrafos": [
+            "En el barrio todos aseguraban que don Ernesto era un viejo egoísta porque jamás prestaba sus herramientas ni saludaba en la esquina. Nadie recordaba que, veinte años atrás, un incendio había destruido su taller y desde entonces desconfiaba de cualquier visita. Una tarde de lluvia intensa, la bicicleta de Sofía se rompió justo frente a su reja. Don Ernesto abrió la puerta sin sonreír, sacó una llave inglesa brillante y ajustó la cadena en silencio. Al despedirse, dejó la persiana de la ventana abierta por primera vez en décadas."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Actividades"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "1. ¿Qué prejuicio o estereotipo mantenía el barrio sobre don Ernesto?",
+            "2. Identifica la marca léxica y verbal que introduce una **analepsis** en el relato.",
+            "3. ¿Qué simboliza que don Ernesto deje la persiana abierta al final?",
+            "4. Explica brevemente qué evolución experimenta el personaje desde el inicio hasta el cierre."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Síntesis y solucionario",
+      "subtituloIndice": "Resumen del OA 3 y respuestas verificadas",
+      "textoVoz": "Comprueba tus respuestas y consolida las categorías clave del análisis narrativo.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Claves para el examen"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Distingue siempre **autor** (persona real) de **narrador** (voz ficticia del relato).",
+            "Analiza conflicto, evolución de personajes y vínculo entre cada fragmento y la obra total.",
+            "Reconoce personajes tipo, símbolos y tópicos literarios heredados de la tradición.",
+            "Identifica la disposición temporal (*ab ovo*, *in media res*, *in extrema res*) y saltos como analepsis y prolepsis mediante marcas verbales."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas de la práctica (página 8)"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Pregunta",
+            "Respuesta esperada"
+          ],
+          "filas": [
+            [
+              "1. Prejuicio",
+              "El barrio lo juzgaba como un viejo egoísta sin conocer su historia ni su dolor pasado."
+            ],
+            [
+              "2. Analepsis",
+              "Las marcas 'veinte años atrás' y el verbo en pluscuamperfecto 'había destruido'."
+            ],
+            [
+              "3. Símbolo",
+              "La persiana abierta simboliza apertura hacia los demás y superación parcial del encierro y la desconfianza."
+            ],
+            [
+              "4. Evolución",
+              "Pasa del aislamiento defensivo a un gesto concreto de ayuda que modifica su relación con el entorno."
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

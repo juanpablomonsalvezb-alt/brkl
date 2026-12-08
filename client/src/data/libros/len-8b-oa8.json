@@ -1,0 +1,325 @@
+{
+  "id": "len-8b-oa8",
+  "oaId": "len-8b-oa8",
+  "curso": "8.º Básico",
+  "asignatura": "Lengua y Literatura",
+  "capituloEtiqueta": "Capítulo 3 · Interpretación literaria",
+  "fuenteMineduc": "Referencia: Lengua y Literatura 8.º básico, texto del estudiante (Mineduc), guía docente (tomos 1 y 2), texto Santillana y temario oficial de exámenes libres. Redacción, fragmentos modelo y ejercicios propios.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Formular una interpretación literaria",
+      "subtituloIndice": "Construir un sentido coherente con evidencia del texto",
+      "textoVoz": "En este capítulo aprenderás a formular interpretaciones literarias fundamentadas considerando dilemas, visión de mundo y contexto histórico.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "3",
+          "etiquetaUnidad": "Módulo 1 · Interpretación literaria · OA 8",
+          "titulo": "Interpretación, dilema y visión de mundo"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Interpretar una obra literaria significa explicar su sentido profundo uniendo tu análisis textual, tu experiencia y el contexto histórico en que se sitúa."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Analizar conflicto, narrador y personajes en relatos",
+            "Reconocer lenguaje figurado en poemas"
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Formular una hipótesis de lectura coherente con marcas textuales",
+            "Tomar postura fundada frente a un dilema ético o humano de la obra",
+            "Vincular el relato con las creencias culturales de su época"
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Resumir cuenta **qué pasó**; interpretar explica **qué significa** lo que pasó y por qué importa para comprender al ser humano."
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "De la comprensión literal a la interpretación",
+      "subtituloIndice": "Tres pilares que sostienen una interpretación sólida",
+      "textoVoz": "Una buena interpretación no se inventa al azar: se apoya en el texto, en el contexto y en tu reflexión crítica.",
+      "bloques": [
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Pilares de la interpretación literaria",
+            "pie": "Toda interpretación consistente articula estas tres fuentes.",
+            "nodos": [
+              {
+                "titulo": "Evidencia textual",
+                "detalle": "Citas, acciones de personajes, símbolos y desenlace de la obra."
+              },
+              {
+                "titulo": "Visión de mundo",
+                "detalle": "Valores, miedos y creencias de la época de creación o ambientación."
+              },
+              {
+                "titulo": "Experiencia del lector",
+                "detalle": "Tus conocimientos previos y tu postura crítica ante el dilema."
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Resumen frente a interpretación",
+          "enunciado": "En una novela, un joven oculta libros prohibidos en un sótano durante un régimen autoritario.",
+          "pasos": [
+            "Resumen (literal): El protagonista esconde libros para que la policía no los encuentre.",
+            "Interpretación (profunda): La obra plantea que preservar la memoria escrita es una forma de resistencia frente al miedo y la censura."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Dilemas literarios y posicionamiento personal",
+      "subtituloIndice": "Cómo fundamentar tu postura frente a decisiones difíciles",
+      "textoVoz": "Un dilema ocurre cuando un personaje debe elegir entre dos valores que chocan, sin una salida fácil.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Analizar un dilema en tres pasos"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Identifica las dos fuerzas o valores en conflicto (por ejemplo: lealtad familiar frente a justicia, o seguridad personal frente a decir la verdad).",
+            "Evalúa las consecuencias que tuvo la decisión del personaje dentro de la historia.",
+            "Formula tu propia postura indicando qué habrías hecho o si respaldas al personaje, dando al menos dos razones ligadas al texto y a tu experiencia."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente al opinar sobre un dilema",
+          "parrafos": [
+            "Responder solo 'estoy de acuerdo porque sí' o 'hizo mal porque era injusto' sin citar acciones concretas del texto debilita por completo tu fundamentación."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Visión de mundo y contexto histórico",
+      "subtituloIndice": "Entender la época para no juzgar fuera de contexto",
+      "textoVoz": "Cada obra dialoga con el tiempo en que fue creada y con el período histórico en que se ambientan sus hechos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Contexto de producción frente a contexto de ambientación"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Concepto",
+            "Qué abarca",
+            "Ejemplo orientador"
+          ],
+          "filas": [
+            [
+              "Contexto de producción",
+              "Época, sociedad y cultura en que vivió el autor al escribir la obra",
+              "Una novela escrita en el siglo XIX refleja debates de la industrialización"
+            ],
+            [
+              "Contexto de ambientación",
+              "Período histórico donde transcurre la ficción",
+              "Una novela escrita hoy puede ambientarse en el Chile colonial"
+            ],
+            [
+              "Visión de mundo",
+              "Conjunto de creencias sobre la justicia, el destino, el amor o la naturaleza",
+              "Concebir el destino como inevitable frente a defender la libertad individual"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Leer la visión de mundo",
+          "enunciado": "En un relato ambientado en una aldea medieval, los vecinos atribuyen una sequía a un castigo sobrenatural, mientras una aprendiz observa el cauce seco del río.",
+          "pasos": [
+            "La visión de mundo mayoritaria explica la naturaleza desde lo mágico-religioso.",
+            "la aprendiz representa el surgimiento de la observación racional."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Estructura de un párrafo interpretativo sólido",
+      "subtituloIndice": "Cómo redactar tu interpretación en pruebas y trabajos",
+      "textoVoz": "Una fórmula clara de tres pasos garantiza que tu respuesta interpretativa sea convincente y completa.",
+      "bloques": [
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Fórmula de respuesta interpretativa",
+            "pie": "Usa esta secuencia para responder preguntas abiertas del examen.",
+            "pasos": [
+              {
+                "etiqueta": "1. Tesis",
+                "expresion": "Idea central",
+                "detalle": "Afirma qué sentido o mensaje construye la obra"
+              },
+              {
+                "etiqueta": "2. Evidencia",
+                "expresion": "Marca textual",
+                "detalle": "Respalda con acciones, símbolos o contexto de la obra"
+              },
+              {
+                "etiqueta": "3. Postura",
+                "expresion": "Valoración",
+                "detalle": "Conecta el dilema con tu reflexión personal"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Párrafo interpretativo modelo",
+          "enunciado": "Pregunta: ¿Qué refleja el silencio final de la protagonista en un cuento sobre migración?",
+          "pasos": [
+            "Tesis: Su silencio refleja el desarraigo de vivir entre dos culturas sin pertenecer del todo a ninguna.",
+            "Evidencia: Cuando recuerda su idioma natal pero responde en la lengua nueva, el relato muestra esa fractura identitaria.",
+            "Postura: Esto dialoga con la experiencia actual de muchos jóvenes migrantes que construyen una identidad híbrida."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Coherencia entre análisis e interpretación",
+      "subtituloIndice": "Evitar sobreinterpretaciones sin respaldo textual",
+      "textoVoz": "Interpretar no es decir cualquier cosa: si el texto contradice tu idea, debes ajustar tu hipótesis.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Prueba de coherencia"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Antes de dar por válida tu interpretación, pregúntate: ¿existen al menos dos pistas en el relato o poema que apoyen mi lectura? ¿Hay algún hecho central del desenlace que la contradiga?"
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Si un personaje se sacrifica para salvar a su comunidad, ¿sería coherente interpretar que la obra promueve el egoísmo?",
+          "respuesta": "No, porque la evidencia central del texto apunta justamente al valor opuesto (solidaridad y sacrificio). Una interpretación debe ser coherente con el análisis."
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Estudio de caso interpretativo",
+      "subtituloIndice": "Dilema y contexto en un texto breve original",
+      "textoVoz": "Lee este texto modelo y observa cómo se integra dilema, visión de mundo y postura.",
+      "bloques": [
+        {
+          "tipo": "recuadro",
+          "titulo": "Fragmento modelo · El mapa de los pescadores",
+          "parrafos": [
+            "En la caleta de 1950, don Julio descubrió una bahía rica en locos que nadie conocía. Sus vecinos atravesaban un invierno sin pesca y apenas tenían para comprar harina. Si revelaba el lugar, temía que embarcaciones grandes de la ciudad arrasaran el banco en pocas semanas; si callaba, las familias de la caleta pasarían hambre. Al amanecer, reunió solo a los cinco botes pequeños del pueblo y les propuso extraer únicamente lo necesario cada mes."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Interpretación completa",
+          "enunciado": "Analiza el dilema, la visión de mundo y formula una postura.",
+          "pasos": [
+            "Dilema: proteger un recurso natural frágil frente a responder a una necesidad económica urgente.",
+            "Visión de mundo: refleja el cuidado comunitario de los oficios artesanales frente a la extracción sin límite.",
+            "Postura: La decisión de don Julio es admirable porque busca un equilibrio entre solidaridad inmediata y sustentabilidad futura."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Práctica de interpretación literaria",
+      "subtituloIndice": "Lee el texto inédito y formula tu interpretación fundada",
+      "textoVoz": "Aplica la fórmula tesis + evidencia + postura sobre este relato original.",
+      "bloques": [
+        {
+          "tipo": "recuadro",
+          "titulo": "Texto de práctica · La biblioteca del desierto",
+          "parrafos": [
+            "A comienzos del siglo XX, en una oficina salitrera del norte de Chile, Elena organizó una pequeña estantería con libros prestados para los hijos de los obreros. El administrador de la oficina le advirtió que leer demasiado distraía a los jóvenes de las faenas diarias y le pidió cerrar la sala. Elena sabía que desobedecer podía costarle su vivienda en el campamento, pero dejó la puerta sin candado cada noche para que quienes quisieran estudiar pudieran entrar con una vela."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Actividades"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "1. ¿Cuál es el dilema concreto que enfrenta Elena?",
+            "2. ¿Qué visión de mundo representa el administrador frente a la que representa Elena en ese contexto histórico?",
+            "3. Formula una interpretación en 3 o 4 líneas sobre el sentido del gesto final (*dejar la puerta sin candado con una vela*).",
+            "4. Expresa tu postura personal sobre la decisión de Elena respaldándola con dos razones."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Síntesis y solucionario",
+      "subtituloIndice": "Claves del OA 8 y respuestas modelo",
+      "textoVoz": "Revisa tus respuestas y verifica los criterios de una buena interpretación literaria.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Claves para el examen"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Interpretar explica el **sentido profundo** de una obra, no solo el orden superficial de los hechos.",
+            "Toda interpretación debe ser **coherente** con las marcas textuales analizadas.",
+            "Identifica los valores en choque de un **dilema** y fundamenta tu postura personal.",
+            "Vincular el texto con las creencias culturales y la época histórica de creación y ambientación."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas de la práctica (página 8)"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Pregunta",
+            "Respuesta esperada"
+          ],
+          "filas": [
+            [
+              "1. Dilema",
+              "Obedecer al administrador para conservar su vivienda o defender el derecho a leer y educarse de los hijos de los obreros."
+            ],
+            [
+              "2. Visiones de mundo",
+              "El administrador ve a los jóvenes solo como mano de obra subordinada; Elena concibe la lectura como herramienta de dignidad y libertad."
+            ],
+            [
+              "3. Interpretación",
+              "La puerta sin candado y la vela simbolizan el conocimiento como luz compartida que sobrevive incluso bajo restricciones."
+            ],
+            [
+              "4. Postura (modelo)",
+              "Respaldo la decisión de Elena porque priorizó la educación comunitaria y buscó una vía silenciosa y valiente para sostenerla."
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

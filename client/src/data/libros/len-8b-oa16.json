@@ -1,0 +1,406 @@
+{
+  "id": "len-8b-oa16",
+  "oaId": "len-8b-oa16",
+  "curso": "8.º Básico",
+  "asignatura": "Lengua y Literatura",
+  "capituloEtiqueta": "Capítulo 6 · Escritura y edición",
+  "fuenteMineduc": "Referencia: Lengua y Literatura 8.º básico, texto del estudiante (Mineduc), guía docente (tomos 1 y 2), texto Santillana y temario oficial de exámenes libres. Redacción, fragmentos modelo y ejercicios propios.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Escribir, revisar y editar con propósito",
+      "subtituloIndice": "La escritura de calidad nace en la reescritura",
+      "textoVoz": "En este capítulo dominarás las cinco etapas de producción escrita: planificar, redactar, revisar, reescribir y editar textos claros y cohesionados.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "6",
+          "etiquetaUnidad": "Módulo 2 · Escritura · OA 16",
+          "titulo": "Planificación, escritura, revisión y edición"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Escribir bien no consiste en lograr un texto perfecto al primer intento, sino en planificar según el destinatario, ordenar ideas con cohesión y pulir cada versión."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Organizar párrafos con introducción, desarrollo y cierre",
+            "Usar puntuación básica y conectores simples"
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Adecuar el registro y tono al propósito y destinatario",
+            "Mejorar la cohesión mediante conectores y correferencia",
+            "Aplicar una lista de revisión para reescribir y editar textos propios"
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Ciclo completo de escritura",
+            "pie": "Cada etapa cumple una tarea distinta para evitar bloqueos y errores.",
+            "pasos": [
+              {
+                "etiqueta": "1. Planificar",
+                "expresion": "Propósito + mapa",
+                "detalle": "Define lector, registro e ideas clave"
+              },
+              {
+                "etiqueta": "2. Escribir",
+                "expresion": "Borrador",
+                "detalle": "Desarrolla párrafos siguiendo tu plan"
+              },
+              {
+                "etiqueta": "3. Revisar",
+                "expresion": "Coherencia",
+                "detalle": "Evalúa claridad, orden y argumentos"
+              },
+              {
+                "etiqueta": "4. Reescribir",
+                "expresion": "Cohesión",
+                "detalle": "Reorganiza frases y mejora conectores"
+              },
+              {
+                "etiqueta": "5. Editar",
+                "expresion": "Norma",
+                "detalle": "Corrige tildes, puntuación y ortografía"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Adecuación: propósito, destinatario y registro",
+      "subtituloIndice": "Elegir el lenguaje apropiado para cada situación comunicativa",
+      "textoVoz": "No escribes igual un mensaje a un amigo que una carta formal al director de un liceo o un artículo informativo.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Registro formal frente a registro informal"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Situación comunicativa",
+            "Registro adecuado",
+            "Rasgos esperados"
+          ],
+          "filas": [
+            [
+              "Carta al director o solicitud escolar",
+              "Formal",
+              "Vocabulario preciso, tratamiento respetuoso, cero muletillas ni abreviaturas"
+            ],
+            [
+              "Artículo informativo o ensayo breve",
+              "Formal objetivo",
+              "Tercera persona o primera plural, datos citados, conectores lógicos"
+            ],
+            [
+              "Mensaje entre compañeros",
+              "Informal",
+              "Trato cercano, expresiones cotidianas, brevedad"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Ajustar un texto al destinatario",
+          "enunciado": "Borrador informal para una solicitud formal: *Hola profe, pásenos la cancha el viernes porque sí, vale.*",
+          "pasos": [
+            "Reescritura adecuada: *Estimada profesora: solicitamos autorización para utilizar la cancha este viernes entre las 15:00 y 16:30 con el fin de ensayar el campeonato escolar. Muchas gracias.*",
+            "Con esta revisión confirmamos la coherencia con el propósito del texto."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Coherencia y progresión temática",
+      "subtituloIndice": "Que cada párrafo aporte información nueva sin salirse del tema",
+      "textoVoz": "Un texto coherente mantiene un hilo conductor claro y ordena sus ideas de forma lógica.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Tres reglas de coherencia textual"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "**Unidad temática:** cada párrafo desarrolla una sola idea principal reconocible.",
+            "**Progresión temática:** cada oración retoma algo ya conocido y agrega un dato nuevo sin dar vueltas en círculo.",
+            "**No contradicción:** las afirmaciones del cierre concuerdan con los datos y la postura planteados al comienzo."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error común en borradores escolares",
+          "parrafos": [
+            "Saltar de un tema a otro dentro del mismo párrafo (por ejemplo, pasar de la historia del reciclaje a una anécdota de vacaciones) rompe la coherencia. Usa punto y aparte cuando cambias de subtema."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Cohesión: conectores y correferencia",
+      "subtituloIndice": "Tejer las oraciones sin repeticiones pesadas",
+      "textoVoz": "La cohesión une las partes del texto mediante conectores precisos, sinónimos y pronombres.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Conectores precisos por función"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Relación lógica",
+            "Conectores útiles",
+            "Ejemplo en contexto"
+          ],
+          "filas": [
+            [
+              "Causa",
+              "porque, debido a que, ya que",
+              "Suspendimos la salida debido a que llovió intensamente."
+            ],
+            [
+              "Consecuencia",
+              "por lo tanto, en consecuencia, así que",
+              "Aumentó el caudal; por lo tanto, cerraron el sendero."
+            ],
+            [
+              "Contraste / concesión",
+              "sin embargo, no obstante, aunque",
+              "El camino era largo; sin embargo, llegamos antes del atardecer."
+            ],
+            [
+              "Orden y cierre",
+              "en primer lugar, además, finalmente",
+              "En primer lugar revisa los datos; finalmente edita la puntuación."
+            ]
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Correferencia y pronominalización"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Para evitar repetir la misma palabra cuatro veces (*el libro... el libro... el libro*), usa **sinónimos o expresiones equivalentes** (*la obra*, *este volumen*), **pronombres** (*este*, *lo*, *su*) o **elipsis** (omitir el sujeto cuando se sobreentiende)."
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Puntuación estratégica y claridad sintáctica",
+      "subtituloIndice": "Cómo la coma, el punto y el punto y coma ordenan el pensamiento",
+      "textoVoz": "La puntuación no es adorno ni pausa arbitraria para respirar: define límites exactos entre ideas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Reglas esenciales de puntuación en 8.º Básico"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Signo",
+            "Uso clave",
+            "Error que evita"
+          ],
+          "filas": [
+            [
+              "Punto y seguido",
+              "Separa oraciones completas dentro de un mismo párrafo",
+              "Evita párrafos de diez líneas sin un solo punto"
+            ],
+            [
+              "Coma en conectores",
+              "Aísla *sin embargo*, *además*, *por lo tanto*",
+              "Aporta claridad en cambios de dirección lógica"
+            ],
+            [
+              "Nunca entre sujeto y verbo",
+              "Incorrecto: *Los estudiantes de octavo, ganaron el premio.*",
+              "Correcto: *Los estudiantes de octavo ganaron el premio.*"
+            ],
+            [
+              "Dos puntos",
+              "Introducen enumeraciones, citas o explicaciones directas",
+              "Ordena ejemplos sin acumular 'y' repetidos"
+            ]
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué está mal puesta la coma en *La biblioteca del colegio, abre a las ocho*?",
+          "respuesta": "Porque separa artificialmente el sujeto (*La biblioteca del colegio*) de su verbo principal (*abre*)."
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Acentuación y ortografía en la etapa de edición",
+      "subtituloIndice": "Revisar tildes diacríticas y concordancia antes de entregar",
+      "textoVoz": "Una lectura final enfocada solo en ortografía y concordancia elimina errores fáciles de prevenir.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Tildes diacríticas que más se confunden"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Con tilde",
+            "Sin tilde",
+            "Ejemplo contrastado"
+          ],
+          "filas": [
+            [
+              "él (pronombre)",
+              "el (artículo)",
+              "Él trajo el mapa nuevo."
+            ],
+            [
+              "tú (pronombre)",
+              "tu (posesivo)",
+              "Tú ordenaste tu escritorio."
+            ],
+            [
+              "sí (afirmación / pronombre)",
+              "si (condición)",
+              "Si estudias, sí aprobarás."
+            ],
+            [
+              "más (cantidad)",
+              "mas (pero)",
+              "Quería más tiempo, mas sonó el timbre."
+            ],
+            [
+              "qué / cómo / cuándo (pregunta o exclamación)",
+              "que / como / cuando (relativo)",
+              "¿Cuándo llegaste? Cuando empezó a llover."
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Editar tildes y concordancia",
+          "enunciado": "Borrador: *El dijo que si vendria si tu traes mas cuadernos para el grupos.*",
+          "pasos": [
+            "Edición: *Él dijo que sí vendría si tú traes más cuadernos para el grupo.*",
+            "Con esta revisión confirmamos la coherencia con el propósito del texto."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Reescritura en vivo: del borrador a la versión final",
+      "subtituloIndice": "Ver cómo mejora un párrafo paso a paso",
+      "textoVoz": "Comparar el antes y el después muestra el impacto real de revisar y reescribir.",
+      "bloques": [
+        {
+          "tipo": "recuadro",
+          "titulo": "Borrador inicial (con fallas de cohesión y puntuación)",
+          "parrafos": [
+            "El reciclaje es bueno. El reciclaje ayuda al planeta y el reciclaje reduce la basura en las ciudades, ademas las personas, deben separar el plastico y el vidrio pero muchas veces no lo hacen porque no hay basureros cerca."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Aplicar revisión, reescritura y edición",
+          "enunciado": "Mejora el borrador anterior eliminando repeticiones y corrigiendo puntuación y tildes.",
+          "pasos": [
+            "Cohesión: reemplazamos las repeticiones de *el reciclaje* usando *esta práctica* y elipsis.",
+            "Puntuación y ortografía: eliminamos la coma entre sujeto y verbo (*las personas, deben*), agregamos tildes (*además*, *plástico*) y dividimos en dos oraciones claras.",
+            "Versión final: *El reciclaje protege el planeta y reduce la basura urbana. Además, aunque las personas deben separar el plástico y el vidrio, muchas veces no lo hacen debido a la falta de puntos limpios cercanos.*"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Práctica de revisión y edición",
+      "subtituloIndice": "Corrige y mejora este texto aplicando el proceso completo",
+      "textoVoz": "Resuelve las cuatro tareas sobre el borrador de práctica.",
+      "bloques": [
+        {
+          "tipo": "recuadro",
+          "titulo": "Borrador de práctica",
+          "parrafos": [
+            "La lectura digital, tiene varias ventajas para los jovenes. La lectura digital permite llevar muchos libros en una mochila liviana y la lectura digital facilita buscar palabras rapido sin embargo algunos lectores prefieren el papel porque el papel cansa menos la vista, tu que opinas."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Actividades"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "1. Identifica y corrige las **dos fallas de puntuación** del borrador (incluyendo la coma entre sujeto y verbo y el cierre interrogativo).",
+            "2. Corrige las **cuatro palabras que requieren tilde** en el texto.",
+            "3. Mejora la **cohesión** eliminando las repeticiones innecesarias de *la lectura digital* y *el papel* mediante correferencia.",
+            "4. Reescribe el párrafo completo en su versión editada final."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Síntesis y solucionario",
+      "subtituloIndice": "Resumen del OA 16 y versión final verificada",
+      "textoVoz": "Comprueba tu edición con la respuesta modelo antes de pasar al Aula.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Claves para el examen"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Sigue las cinco etapas: planificar, redactar borrador, revisar coherencia, reescribir cohesión y editar norma.",
+            "Ajusta siempre el registro (formal o informal) al propósito y destinatario.",
+            "Evita repeticiones pesadas usando conectores precisos, sinónimos, pronombres y elipsis.",
+            "Nunca pongas coma entre sujeto y verbo, y revisa tildes diacríticas (*él/el, tú/tu, sí/si, más/mas*) al editar."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas de la práctica (página 8)"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Actividad",
+            "Respuesta esperada"
+          ],
+          "filas": [
+            [
+              "1. Puntuación",
+              "Quitar coma entre sujeto y verbo ('La lectura digital tiene...'); poner punto o punto y coma antes de 'sin embargo,' y signos de interrogación en '¿tú qué opinas?'."
+            ],
+            [
+              "2. Tildes faltantes",
+              "jóvenes, rápido, tú, qué."
+            ],
+            [
+              "3. Correferencia",
+              "Reemplazar repeticiones por 'esta modalidad', 'también', 'ese formato' o elipsis."
+            ],
+            [
+              "4. Versión final modelo",
+              "La lectura digital tiene varias ventajas para los jóvenes: permite llevar muchos libros en una mochila liviana y facilita buscar palabras rápido. Sin embargo, algunos lectores prefieren el papel porque este formato cansa menos la vista. ¿Tú qué opinas?"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

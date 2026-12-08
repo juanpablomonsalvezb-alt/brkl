@@ -1,0 +1,333 @@
+{
+  "id": "len-8b-oa9",
+  "oaId": "len-8b-oa9",
+  "curso": "8.º Básico",
+  "asignatura": "Lengua y Literatura",
+  "capituloEtiqueta": "Capítulo 4 · Argumentación",
+  "fuenteMineduc": "Referencia: Lengua y Literatura 8.º básico, texto del estudiante (Mineduc), guía docente (tomos 1 y 2), texto Santillana y temario oficial de exámenes libres. Redacción, fragmentos modelo y ejercicios propios.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Leer y evaluar textos argumentativos",
+      "subtituloIndice": "Tesis, argumentos, hechos, opiniones y modos verbales",
+      "textoVoz": "En este capítulo analizarás columnas de opinión, cartas y discursos para evaluar su postura, sus argumentos y el uso intencionado de los modos verbales.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "4",
+          "etiquetaUnidad": "Módulo 2 · Argumentación · OA 9",
+          "titulo": "Análisis de textos argumentativos"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "A diario leemos columnas, cartas al director y discursos que buscan convencernos. Evaluarlos con rigor te permite distinguir argumentos sólidos de simples opiniones."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Reconocer el tema y el propósito de un texto no literario",
+            "Identificar ideas principales y secundarias"
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Identificar la tesis del autor y los argumentos que la respaldan",
+            "Separar hechos verificables de opiniones y juicios de valor",
+            "Interpretar la intención de los modos indicativo, subjuntivo e imperativo"
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un **texto argumentativo** defiende un punto de vista discutible (tesis) apoyándose en razones, datos o ejemplos (argumentos) para persuadir o convencer al lector."
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Estructura básica: tesis, argumentos y respaldos",
+      "subtituloIndice": "Cómo desarmar una columna de opinión o carta",
+      "textoVoz": "La tesis responde qué defiende el autor; los argumentos responden por qué debería aceptarse esa postura.",
+      "bloques": [
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Arquitectura de la argumentación",
+            "pie": "Verifica que cada afirmación del autor tenga respaldo real.",
+            "nodos": [
+              {
+                "titulo": "Tesis (postura)",
+                "detalle": "Afirmación debatible que el autor sostiene sobre un tema."
+              },
+              {
+                "titulo": "Argumentos",
+                "detalle": "Razones lógicas, causales o éticas que justifican la tesis."
+              },
+              {
+                "titulo": "Respaldos",
+                "detalle": "Datos, estudios, citas de expertos o ejemplos verificables."
+              },
+              {
+                "titulo": "Contraargumento",
+                "detalle": "Objeción contraria que el autor menciona para refutarla."
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Extraer tesis y argumento",
+          "enunciado": "Carta: *Nuestro municipio debe crear ciclovías protegidas cerca de los colegios. Estudios de seguridad vial demuestran que las pistas segregadas reducen en más de un 40 % los accidentes escolares.*",
+          "pasos": [
+            "Tesis: El municipio debe construir ciclovías protegidas junto a los colegios.",
+            "Argumento con respaldo: Evidencia de seguridad vial sobre reducción de accidentes escolares."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Hecho frente a opinión en la argumentación",
+      "subtituloIndice": "Por qué un buen argumento mezcla ambos con transparencia",
+      "textoVoz": "Los hechos se prueban con evidencia externa; las opiniones expresan valoración, deseo o interpretación personal.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Criterio de verificación"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Tipo de enunciado",
+            "Cómo reconocerlo",
+            "Ejemplo en una columna"
+          ],
+          "filas": [
+            [
+              "Hecho",
+              "Puede comprobarse como verdadero o falso con datos o registros",
+              "La biblioteca comunal atiende de lunes a sábado entre 9:00 y 18:00."
+            ],
+            [
+              "Opinión",
+              "Expresa juicio de valor, preferencia o recomendación",
+              "Ese horario es insuficiente y resulta poco amigable para las familias."
+            ]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Trampa frecuente en columnas y redes",
+          "parrafos": [
+            "Presentar una opinión con tono seguro y autoritario ('Es evidente para todos que...') no la transforma en hecho. Busca siempre el dato comprobable."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "La intención de los modos verbales",
+      "subtituloIndice": "Indicativo, subjuntivo e imperativo al servicio de la persuasión",
+      "textoVoz": "El modo verbal que elige un autor revela si presenta algo como certeza, como posibilidad o como un llamado directo a actuar.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Los tres modos verbales y su efecto retórico"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Modo verbal",
+            "Qué expresa",
+            "Intención en un texto argumentativo",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              "Indicativo",
+              "Hechos reales, certezas o acciones comprobables",
+              "Dar objetividad, firmeza y credibilidad a los datos",
+              "El consumo eléctrico **aumentó** un 12 % este invierno."
+            ],
+            [
+              "Subjuntivo",
+              "Deseos, dudas, hipótesis o posibilidades",
+              "Mostrar escenarios posibles, advertencias o anhelos",
+              "Ojalá **cuidemos** el humedal antes de que **sea** tarde."
+            ],
+            [
+              "Imperativo",
+              "Órdenes, consejos, invitaciones o exhortaciones",
+              "Interpelar directamente al lector para que actúe",
+              "**Separa** tus residuos y **exige** puntos limpios."
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Interpretar el cambio de modo verbal",
+          "enunciado": "Discurso: *Las cifras confirman que el río perdió caudal (indicativo). Si no actuemos... perdón, si no actuamos hoy, quizá falte agua en una década (subjuntivo). Defiendan nuestra cuenca (imperativo).*",
+          "pasos": [
+            "Indicativo (*confirman*, *perdió*): instala un hecho incuestionable.",
+            "Subjuntivo (*falte*): proyecta una posibilidad alarmante para sensibilizar.",
+            "Imperativo (*Defiendan*): llama directamente a la acción ciudadana."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Tipos de argumentos y calidad del razonamiento",
+      "subtituloIndice": "Distinguir argumentos racionales de apelaciones emocionales",
+      "textoVoz": "Evaluar un texto argumentativo implica revisar si sus razones son pertinentes y suficientes.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Tipos frecuentes de argumentos"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "**Por datos o evidencia:** cita cifras, mediciones o investigaciones verificables.",
+            "**Por autoridad:** respalda la tesis con la opinión de especialistas o instituciones reconocidas.",
+            "**Por causa-efecto:** muestra qué consecuencias concretas produce una medida.",
+            "**Por ejemplo o analogía:** ilustra la tesis mediante un caso real comparable."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué atacar personalmente a quien piensa distinto no es un argumento válido?",
+          "respuesta": "Porque desvía la discusión de las ideas hacia la persona (falacia *ad hominem*) sin refutar ninguna razón."
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Formular tu postura personal frente a lo leído",
+      "subtituloIndice": "Dialogar críticamente con el autor",
+      "textoVoz": "Después de analizar la columna o discurso, puedes estar de acuerdo, en desacuerdo o parcialmente de acuerdo, siempre dando argumentos propios.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cómo redactar tu postura personal"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Evita frases vacías. Indica claramente: 1) qué punto del autor aceptas o cuestionas; 2) dos argumentos propios (uno basado en datos o consecuencias y otro en valores o experiencia); 3) un cierre concreto."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Postura crítica fundamentada",
+          "enunciado": "Frente a una columna que propone eliminar las tareas escolares por completo:",
+          "pasos": [
+            "Postura: Concuerdo parcialmente, porque el exceso de tareas quita descanso familiar, pero las prácticas breves de 15 minutos ayudan a consolidar lectura y matemática sin sobrecargar.",
+            "Con esta revisión confirmamos la coherencia con el propósito del texto."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Análisis modelo de una carta al director",
+      "subtituloIndice": "Identificar tesis, hecho-opinión y modos verbales",
+      "textoVoz": "Observa cómo se analizan todos los elementos del OA 9 en una carta real simulada.",
+      "bloques": [
+        {
+          "tipo": "recuadro",
+          "titulo": "Carta modelo · Más árboles nativos en las plazas",
+          "parrafos": [
+            "Señor Director: Durante el último verano, las estaciones meteorológicas de nuestra región registraron cuatro olas de calor sobre 35 °C. Sin embargo, varias plazas recién remodeladas reemplazaron árboles por cemento. Resulta lamentable que las obras urbanas ignoren la sombra natural. Ojalá las autoridades prioricen especies nativas como quillayes y peumos que requieren menos riego. Vecinos y municipios, protejan el arbolado urbano hoy mismo. Atentamente, Sofía Paredes."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Radiografía argumentativa",
+          "enunciado": "Desglosa tesis, hecho, opinión y modos verbales.",
+          "pasos": [
+            "Tesis: Se debe priorizar la plantación y protección de árboles nativos en las plazas.",
+            "Hecho: cuatro olas de calor sobre 35 °C. Opinión: 'Resulta lamentable que...'.",
+            "Modos verbales: indicativo (*registraron*) para dar evidencia; subjuntivo (*prioricen*) para expresar deseo; imperativo (*protejan*) para llamar a la acción."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Práctica de evaluación argumentativa",
+      "subtituloIndice": "Lee la columna breve y responde las cuatro preguntas",
+      "textoVoz": "Aplica tus conocimientos sobre tesis, hechos, opiniones y modos verbales.",
+      "bloques": [
+        {
+          "tipo": "recuadro",
+          "titulo": "Columna de práctica · Pantallas antes de dormir",
+          "parrafos": [
+            "Según encuestas de salud adolescente, más del 65 % de los estudiantes revisa el celular durante los treinta minutos previos a acostarse. La luz azul de las pantallas retrasa la producción de melatonina y reduce el sueño profundo. Por eso, considero urgente que las familias establezcan un horario sin teléfonos después de las diez de la noche. Quizá al principio cueste cambiar la rutina y algunos reclamen, pero el descanso mejora el ánimo y el rendimiento escolar. Apaguen las notificaciones una hora antes de dormir y comprueben la diferencia."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Actividades"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "1. ¿Cuál es la tesis principal que defiende quien escribe la columna?",
+            "2. Extrae un **hecho** verificable y una **opinión** del texto.",
+            "3. Identifica un verbo en **indicativo**, uno en **subjuntivo** y uno en **imperativo**, explicando la intención de cada uno.",
+            "4. Escribe tu postura personal (acuerdo, desacuerdo o acuerdo parcial) con un argumento propio."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Síntesis y solucionario",
+      "subtituloIndice": "Resumen del OA 9 y respuestas verificadas",
+      "textoVoz": "Comprueba tus respuestas y repasa las claves del análisis argumentativo.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Claves para el examen"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Identifica siempre la **tesis** (postura debatible) y sepárala de los **argumentos** y respaldos.",
+            "Distingue **hecho** (comprobable) de **opinión** (valoración personal).",
+            "Analiza los **modos verbales**: indicativo (certeza/hecho), subjuntivo (deseo/posibilidad/duda) e imperativo (orden/invitación a actuar).",
+            "Fundamenta siempre tu postura personal con razones claras y pertinentes."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas de la práctica (página 8)"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Pregunta",
+            "Respuesta esperada"
+          ],
+          "filas": [
+            [
+              "1. Tesis",
+              "Las familias deben establecer un horario sin teléfonos antes de dormir (después de las 22:00) para proteger el descanso."
+            ],
+            [
+              "2. Hecho y opinión",
+              "Hecho: más del 65 % revisa el celular antes de dormir (o efecto de luz azul en melatonina). Opinión: 'considero urgente que las familias...'."
+            ],
+            [
+              "3. Modos verbales",
+              "Indicativo: 'retrasa/reduce' (presentar evidencia); Subjuntivo: 'cueste/reclamen' (anticipar posible dificultad); Imperativo: 'Apaguen/comprueben' (invitar a actuar)."
+            ],
+            [
+              "4. Postura (modelo)",
+              "Estoy de acuerdo porque descansar bien mejora la concentración al día siguiente; dejar el cargador fuera del dormitorio facilita cumplirlo."
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,369 @@
+{
+  "id": "len-8b-oa4",
+  "oaId": "len-8b-oa4",
+  "curso": "8.º Básico",
+  "asignatura": "Lengua y Literatura",
+  "capituloEtiqueta": "Capítulo 2 · Poemas",
+  "fuenteMineduc": "Referencia: Lengua y Literatura 8.º básico, texto del estudiante (Mineduc), guía docente (tomos 1 y 2), texto Santillana y temario oficial de exámenes libres. Redacción, fragmentos modelo y ejercicios propios.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Leer poesía con todos los sentidos",
+      "subtituloIndice": "Cómo el lenguaje poético crea imágenes, ritmo y emoción",
+      "textoVoz": "En este capítulo analizarás poemas examinando el lenguaje sensorial, el lenguaje figurado y el efecto de las repeticiones.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "2",
+          "etiquetaUnidad": "Módulo 1 · Lectura literaria · OA 4",
+          "titulo": "Análisis e interpretación de poemas"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Un poema condensa emociones e ideas mediante imágenes sensoriales, figuras literarias y repeticiones sonoras o estructurales que potencian su sentido."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Reconocer versos, estrofas y rima básica",
+            "Identificar metáforas y comparaciones simples"
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Distinguir hablante lírico, objeto lírico y temple de ánimo",
+            "Interpretar cómo el poema apela a los sentidos y usa lenguaje figurado",
+            "Explicar el efecto expresivo de las repeticiones de sonidos, palabras o estructuras"
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Así como la narrativa tiene narrador, la poesía tiene **hablante lírico**: una voz ficticia que expresa sentimientos, recuerdos o reflexiones frente a un objeto lírico."
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Hablante, temple de ánimo y apelación a los sentidos",
+      "subtituloIndice": "Las imágenes sensoriales que despiertan el poema",
+      "textoVoz": "Los poetas eligen palabras concretas que activan la vista, el oído, el tacto, el olfato o el gusto para sugerir estados de ánimo.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Imágenes sensoriales y estados de ánimo"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Sentido apelado",
+            "Ejemplo de verso original",
+            "Estado de ánimo que sugiere"
+          ],
+          "filas": [
+            [
+              "Vista",
+              "El cobre tibio de la tarde cae sobre los tejados.",
+              "Calma o nostalgia"
+            ],
+            [
+              "Oído",
+              "Golpea el granizo como tambores sobre el zinc.",
+              "Tensión o alerta"
+            ],
+            [
+              "Tacto",
+              "Una brisa áspera muerde mis dedos cansados.",
+              "Intemperie o fatiga"
+            ],
+            [
+              "Olfato / gusto",
+              "Huele a pan recién partido y lluvia en la tierra seca.",
+              "Hogar y consuelo"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Conectar imagen con temple de ánimo",
+          "enunciado": "Versos: *En el patio vacío, solo cruje una hoja seca bajo la luz gris.*",
+          "pasos": [
+            "Imágenes: visual (*patio vacío*, *luz gris*) y auditiva (*cruje una hoja seca*).",
+            "Temple de ánimo sugerido: soledad y melancolía."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Lenguaje figurado: más allá del sentido literal",
+      "subtituloIndice": "Cómo interpretar metáforas, personificaciones y antítesis",
+      "textoVoz": "El lenguaje figurado desvía las palabras de su significado de diccionario para iluminar asociaciones nuevas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Seis figuras literarias clave de octavo básico"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Figura literaria",
+            "Cómo funciona",
+            "Ejemplo original"
+          ],
+          "filas": [
+            [
+              "Metáfora",
+              "Identifica dos realidades sin usar 'como'",
+              "El río es una cinta de plata en el valle."
+            ],
+            [
+              "Comparación (símil)",
+              "Relaciona dos elementos mediante nexo (como, cual, parece)",
+              "Tu risa brota como agua clara."
+            ],
+            [
+              "Personificación",
+              "Atribuye acciones humanas a objetos o naturaleza",
+              "El viento suspira detrás de la ventana."
+            ],
+            [
+              "Hipérbole",
+              "Exagera deliberadamente para intensificar",
+              "Te esperé mil inviernos en la esquina."
+            ],
+            [
+              "Sinestesia",
+              "Mezcla sensaciones de sentidos distintos",
+              "Una voz dulce y azul llenó la sala."
+            ],
+            [
+              "Antítesis",
+              "Contrapone dos ideas opuestas en el mismo verso",
+              "Arde en el hielo tu silencio."
+            ]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente al analizar figuras",
+          "parrafos": [
+            "No basta con ponerle nombre a una figura (por ejemplo, decir 'hay metáfora'). Siempre debes explicar **qué significa** y **qué efecto produce** en el poema."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "El efecto de las repeticiones en poesía",
+      "subtituloIndice": "Sonidos, palabras y estructuras que construyen ritmo e intensidad",
+      "textoVoz": "En un poema nada se repite por descuido: las repeticiones crean musicalidad, enfatizan obsesiones y ordenan ideas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cuatro formas de repetición y su efecto"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Tipo de repetición",
+            "En qué consiste",
+            "Efecto expresivo habitual"
+          ],
+          "filas": [
+            [
+              "Anáfora",
+              "Repite una o más palabras al inicio de varios versos",
+              "Refuerza insistencia, urgencia o enumeración emotiva"
+            ],
+            [
+              "Aliteración",
+              "Repite un mismo sonido consonántico en un verso",
+              "Imita sonidos reales (viento, agua, pasos) y crea musicalidad"
+            ],
+            [
+              "Paralelismo",
+              "Repite la misma estructura sintáctica en versos seguidos",
+              "Da equilibrio, simetría y refuerza contrastes"
+            ],
+            [
+              "Estribillo",
+              "Repite un verso o estrofa completa a intervalos",
+              "Fija el tema central en la memoria como un coro"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Interpretar anáfora y aliteración",
+          "enunciado": "Versos: *Vuelve la sombra al muro, / vuelve el silencio al puerto, / susurra el sur sobre la sal.*",
+          "pasos": [
+            "Anáfora (*Vuelve... / vuelve...*): transmite sensación de ciclo inevitable y retorno insistente.",
+            "Aliteración del sonido /s/ (*susurra el sur sobre la sal*): reproduce el silbido suave del viento costero."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Interpretar un poema completo paso a paso",
+      "subtituloIndice": "Método en cuatro pasos para no quedarte en lo superficial",
+      "textoVoz": "Leer dos veces en voz alta y desarmar imágenes y repeticiones revela el sentido profundo de cualquier poema.",
+      "bloques": [
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Ruta de lectura poética",
+            "pie": "Aplica estos cuatro pasos antes de responder preguntas de interpretación.",
+            "pasos": [
+              {
+                "etiqueta": "1. Escuchar",
+                "expresion": "Voz alta",
+                "detalle": "Percibe ritmo, pausas y temple de ánimo"
+              },
+              {
+                "etiqueta": "2. Sentidos",
+                "expresion": "Imágenes",
+                "detalle": "Subraya colores, sonidos y texturas"
+              },
+              {
+                "etiqueta": "3. Figuras",
+                "expresion": "Sentido figurado",
+                "detalle": "Traduce qué sugiere cada metáfora o símbolo"
+              },
+              {
+                "etiqueta": "4. Sentido global",
+                "expresion": "Tema central",
+                "detalle": "Integra el mensaje y vincúlalo con otras obras"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Un poema tiene siempre una única interpretación rígida?",
+          "respuesta": "No, admite matices, pero toda interpretación válida debe apoyarse en evidencia textual concreta del propio poema."
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Poema modelo comentado",
+      "subtituloIndice": "Análisis integrado de sentidos, figuras y repeticiones",
+      "textoVoz": "Observa cómo se fundamenta una lectura poética con citas precisas.",
+      "bloques": [
+        {
+          "tipo": "recuadro",
+          "titulo": "Poema modelo · Puerto en invierno",
+          "parrafos": [
+            "Cae la lluvia gris sobre los botes dormidos, / cae sin prisa sobre el muelle de madera tibia. / El mar respira lento, gigante fatigado, / mientras una lámpara pequeña guarda el fuego del puerto. / Silba el sur, silba el sur entre las redes vacías."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Comentario fundamentado",
+          "enunciado": "Analiza personificación, antítesis visual y repeticiones en *Puerto en invierno*.",
+          "pasos": [
+            "Personificación: *botes dormidos* y *El mar respira lento* otorgan calma humana al paisaje portuario.",
+            "Contraste sensorial: el gris frío de la lluvia se opone al *fuego* y la *madera tibia* de la lámpara (refugio frente al invierno).",
+            "Repeticiones: la anáfora *Cae... / cae...* sugiere persistencia tranquila de la lluvia, y *Silba el sur* imita el viento con el sonido /s/."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Conectar poemas con otras lecturas del año",
+      "subtituloIndice": "Reconocer temas universales entre distintos géneros",
+      "textoVoz": "Un poema puede dialogar con un cuento o una novela cuando ambos exploran la memoria, el viaje o el amor.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Diálogo intertextual"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Si en narrativa analizaste el tópico del viaje o la nostalgia por el lugar de origen, en poesía reaparecen las mismas inquietudes expresadas a través de imágenes condensadas. Comparar cómo dos textos abordan un mismo tema enriquece tu comprensión cultural."
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Práctica de análisis poético",
+      "subtituloIndice": "Lee el poema inédito y responde las cuatro preguntas",
+      "textoVoz": "Aplica lo aprendido identificando imágenes, figuras y el efecto de las repeticiones.",
+      "bloques": [
+        {
+          "tipo": "recuadro",
+          "titulo": "Poema de práctica · Tren del sur",
+          "parrafos": [
+            "Corre el tren de hierro por la pampa oscura, / corre rompiendo el silencio de la noche quieta. / Sus ventanas son estrellas pequeñas que viajan sin pausa, / y el viento helado canta en los rieles dormidos. / Lejos queda la casa, lejos queda el verano."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Actividades"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "1. ¿A qué dos sentidos apelan principalmente los versos 1, 2 y 4? Cita una expresión para cada uno.",
+            "2. Identifica una **metáfora** y una **personificación** en el poema y explica qué significa cada una.",
+            "3. Señala dos ejemplos de **repetición** (anáfora o paralelismo) y explica qué efecto producen.",
+            "4. ¿Cuál es el temple de ánimo predominante del hablante lírico?"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Síntesis y solucionario",
+      "subtituloIndice": "Resumen del OA 4 y respuestas verificadas",
+      "textoVoz": "Revisa tus respuestas y verifica las herramientas esenciales del análisis lírico.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Claves para el examen"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "El **hablante lírico** es la voz ficticia del poema; el **temple de ánimo** es la emoción que transmite.",
+            "Identifica imágenes sensoriales (vista, oído, tacto, olfato, gusto) y cómo construyen atmósfera.",
+            "Al reconocer metáfora, personificación, hipérbole, sinestesia o antítesis, explica siempre su sentido y efecto.",
+            "Las repeticiones (anáfora, aliteración, paralelismo, estribillo) aportan ritmo, énfasis y musicalidad."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas de la práctica (página 8)"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Pregunta",
+            "Respuesta esperada"
+          ],
+          "filas": [
+            [
+              "1. Sentidos",
+              "Vista ('pampa oscura', 'estrellas pequeñas'), oído ('rompiendo el silencio', 'canta') y tacto ('viento helado')."
+            ],
+            [
+              "2. Figuras",
+              "Metáfora: 'Sus ventanas son estrellas pequeñas' (luces del tren brillando en la oscuridad). Personificación: 'viento helado canta' o 'rieles dormidos'."
+            ],
+            [
+              "3. Repeticiones",
+              "Anáfora 'Corre... / corre...' (sensación de movimiento continuo) y paralelismo 'Lejos queda la casa, lejos queda el verano' (énfasis en la distancia y pérdida)."
+            ],
+            [
+              "4. Temple de ánimo",
+              "Nostalgia y melancolía por alejarse del hogar y de un tiempo cálido."
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}
