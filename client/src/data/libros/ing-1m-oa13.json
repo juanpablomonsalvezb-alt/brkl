@@ -1,0 +1,354 @@
+{
+  "id": "ing-1m-oa13",
+  "oaId": "ing-1m-oa13",
+  "curso": "1.º Medio",
+  "asignatura": "Inglés",
+  "capituloEtiqueta": "Chapter 3 · Multimodal Writing",
+  "fuenteMineduc": "Referencia: Inglés 1.º medio, texto del estudiante (Mineduc), guía docente (tomos 1 y 2) y temario oficial de exámenes libres. Redacción, textos modelo y ejercicios propios.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Escribir textos multimodales en 1.º Medio",
+      "subtituloIndice": "Articular opiniones, procesos, cultura y recursos visuales",
+      "textoVoz": "En este capítulo aprenderás a planificar y escribir relatos, perfiles culturales e informes en inglés usando conectores avanzados, voz pasiva y apoyo multimodal.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "3",
+          "etiquetaUnidad": "Módulo 2 · Expresión escrita · OA 13",
+          "titulo": "Escritura multimodal de historias e información"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Escribir en primero medio exige organizar párrafos con mayor cohesión, citar opiniones externas, describir procesos culturales y reforzar el mensaje mediante recursos multimodales pertinentes."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Seguir las 5 etapas del proceso de escritura",
+            "Usar conectores básicos de secuencia (first, next, finally)"
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Redactar sobre experiencias personales, oficios, artes y problemas globales",
+            "Integrar voz pasiva en pasado, hábitos pasados (used to) y necesidades (need to / needn't)",
+            "Citar opiniones con According to... y reforzar textos con recursos multimodales"
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un texto bien escrito en enseñanza media combina estructura clara, vocabulario temático preciso y un elemento visual (gráfico, infografía, línea de tiempo o galería) que aporte datos concretos."
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Organizar un texto informativo o de opinión",
+      "subtituloIndice": "Introducción con gancho, desarrollo cohesionado y cierre",
+      "textoVoz": "Usar conectores variados de secuencia y contraste hace que tus párrafos fluyan con naturalidad.",
+      "bloques": [
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Estructura de un artículo breve",
+            "pie": "Aplica estos cuatro bloques en ensayos cortos, reseñas o blogs.",
+            "pasos": [
+              {
+                "etiqueta": "Title",
+                "expresion": "Catchy + clear",
+                "detalle": "Anuncia tema y enfoque en menos de 8 palabras"
+              },
+              {
+                "etiqueta": "Introduction",
+                "expresion": "Context + thesis",
+                "detalle": "Presenta el tema y tu postura inicial"
+              },
+              {
+                "etiqueta": "Body",
+                "expresion": "First of all / Also",
+                "detalle": "Desarrolla hechos, procesos y fuentes (According to...)"
+              },
+              {
+                "etiqueta": "Conclusion",
+                "expresion": "And last / Summary",
+                "detalle": "Sintetiza y propone una recomendación final"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Conectores de 1.º Medio",
+            "Uso en el párrafo",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              "First of all, ...",
+              "Iniciar el primer punto",
+              "First of all, students need reliable internet access."
+            ],
+            [
+              "And then / Next, ...",
+              "Continuar un proceso",
+              "And then they upload their final draft."
+            ],
+            [
+              "Although / However",
+              "Introducir contraste",
+              "Although the ticket was cheap, the exhibition was world-class."
+            ],
+            [
+              "Both ... and ...",
+              "Sumar dos elementos clave",
+              "Both music and painting preserve local heritage."
+            ],
+            [
+              "And last, ...",
+              "Cerrar la enumeración",
+              "And last, check spelling before publishing."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Describir procesos y obras culturales con voz pasiva",
+      "subtituloIndice": "Enfocar la atención en la obra o producto y no solo en quien lo hizo",
+      "textoVoz": "Para escribir sobre arte, inventos o manufacturas en inglés se usa frecuentemente la voz pasiva en pasado.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Fórmula de la voz pasiva en pasado"
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Estructura clave",
+          "parrafos": [
+            "Sujeto (obra u objeto) + **was / were** + **participio pasado** (+ **by** + autor). Ejemplo: *This mural **was painted by** local teenagers in 2024.*"
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Voz activa (foco en la persona)",
+            "Voz pasiva (foco en la obra o proceso)"
+          ],
+          "filas": [
+            [
+              "Pablo Neruda wrote these poems.",
+              "These poems **were written by** Pablo Neruda."
+            ],
+            [
+              "A Chilean engineer designed the bridge.",
+              "The bridge **was designed by** a Chilean engineer."
+            ],
+            [
+              "Local artisans made these wooden flutes.",
+              "These wooden flutes **were made by** local artisans."
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Transformar una ficha cultural a voz pasiva",
+          "enunciado": "Datos: *La canción 'Gracias a la Vida' / componer / Violeta Parra / 1966.*",
+          "pasos": [
+            "En singular usamos **was** + participio *composed*.",
+            "Oración escrita: *The song 'Gracias a la Vida' was composed by Violeta Parra in 1966.*"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Describir hábitos pasados y necesidades actuales",
+      "subtituloIndice": "Usar used to y need to / needn't en narraciones y consejos",
+      "textoVoz": "Contrastar cómo eran las cosas antes con las necesidades de hoy enriquece cualquier artículo.",
+      "bloques": [
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Función",
+            "Estructura",
+            "Ejemplo original"
+          ],
+          "filas": [
+            [
+              "Hábito pasado que cambió",
+              "used to + verbo base",
+              "People used to send paper letters once a month."
+            ],
+            [
+              "Negativo de hábito pasado",
+              "didn't use to + verbo base",
+              "Our town didn't use to have solar street lamps."
+            ],
+            [
+              "Necesidad / obligación suave",
+              "need to + verbo base",
+              "You need to practice pronunciation every day."
+            ],
+            [
+              "Ausencia de necesidad",
+              "needn't + verbo base (sin 'to')",
+              "You needn't bring a dictionary; the lab has tablets."
+            ]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Dos errores frecuentes en escritura",
+          "parrafos": [
+            "1) En negativo se escribe *didn't **use** to* (sin la d final). 2) Después de **needn't** nunca va *to*: escribe *You needn't worry*, jamás *You needn't to worry*."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Citar fuentes y fundamentar opiniones",
+      "subtituloIndice": "Combinar According to... con In my opinion...",
+      "textoVoz": "Respaldar tu postura con un dato o institución eleva la calidad de tus textos escritos.",
+      "bloques": [
+        {
+          "tipo": "recuadro",
+          "titulo": "Modelo de texto informativo con postura · Green Jobs for Our Future",
+          "parrafos": [
+            "First of all, climate change is creating thousands of new green jobs around the world. According to recent energy reports, solar and wind industries need both engineers and skilled technicians. In the past, many coastal towns used to depend only on coal power plants. Today, clean energy stations are built so that communities breathe cleaner air. In my opinion, high schools should offer technical workshops because young people need to prepare for sustainable careers."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Revisar los recursos del modelo",
+          "enunciado": "¿Qué cuatro recursos de 1.º Medio integra el párrafo?",
+          "pasos": [
+            "1) Conector de inicio (*First of all*) y de propósito (*so that*). 2) Fuente citada (*According to...*) y postura propia (*In my opinion...*).",
+            "3) Contraste histórico con *used to* y necesidad con *need to*."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Integrar recursos multimodales con sentido",
+      "subtituloIndice": "Cómo diseñar el complemento visual de tu texto",
+      "textoVoz": "En primero medio el apoyo multimodal debe reforzar los argumentos o datos clave de tu escrito.",
+      "bloques": [
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Género escrito",
+            "Recurso multimodal recomendado",
+            "Cómo integrarlo"
+          ],
+          "filas": [
+            [
+              "Perfil de una obra o artista",
+              "Ficha con imagen, fecha y pie en voz pasiva",
+              "Include 'Painted by...' caption under the artwork"
+            ],
+            [
+              "Artículo sobre empleo o educación",
+              "Infografía comparativa (antes vs. hoy)",
+              "Pair 'used to' with old icons and 'today' with digital icons"
+            ],
+            [
+              "Reporte de problema global",
+              "Gráfico de barras + mapa",
+              "Reference the numbers directly with 'According to the chart...'"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Editar borradores de nivel medio",
+      "subtituloIndice": "Checklist de cinco puntos para textos en inglés",
+      "textoVoz": "Antes de entregar, revisa verbos, cláusulas relativas, puntuación y vocabulario preciso.",
+      "bloques": [
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Verifica participios irregulares en voz pasiva (*written, built, made, sung, painted*).",
+            "Revisa que *needn't* no lleve *to* y que *didn't use to* no lleve *d* extra.",
+            "Asegura variedad de conectores (*although, so that, both... and, first of all, and last*).",
+            "Comprueba mayúsculas en nacionalidades, días, meses, idiomas (*English, French*) y el pronombre *I*.",
+            "Revisa que cada recurso visual tenga un título o pie de foto breve en inglés."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Práctica nueva de escritura y edición",
+      "subtituloIndice": "Resuelve las tres tareas de producción escrita",
+      "textoVoz": "Practicarás voz pasiva, hábitos pasados, necesidades y redacción breve.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Actividades"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "1. Reescribe en voz pasiva en pasado: *Gabriela Mistral wrote this famous poem in 1922.*",
+            "2. Corrige los tres errores de este borrador: *I didn't used to liked reading, although but now I needn't to force myself because I enjoy e-books.*",
+            "3. Redacta un párrafo breve en inglés (4 a 5 oraciones) sobre un cambio positivo en la educación o el trabajo actual, usando al menos **used to**, **so that** y **In my opinion**, e indica qué recurso multimodal agregarías."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Síntesis y solucionario",
+      "subtituloIndice": "Resumen del OA 13 y respuestas verificadas",
+      "textoVoz": "Comprueba tus respuestas antes de pasar al Aula.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Claves para el examen"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Planifica con título, introducción, desarrollo con conectores (*first of all, although, so that, and last*) y cierre.",
+            "Usa voz pasiva (*was/were + participio + by*) para destacar obras y procesos.",
+            "Usa *used to* para hábitos pasados y *need to / needn't* para necesidades.",
+            "Cita fuentes con *According to...* y acompaña tu texto con un recurso multimodal coherente."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas de la práctica (página 8)"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Actividad",
+            "Respuesta esperada"
+          ],
+          "filas": [
+            [
+              "1. Voz pasiva",
+              "This famous poem was written by Gabriela Mistral in 1922."
+            ],
+            [
+              "2. Edición",
+              "I didn't use to like reading, although now I needn't force myself because I enjoy e-books."
+            ],
+            [
+              "3. Párrafo modelo",
+              "Years ago, students used to search only in paper encyclopedias. Today, schools provide reliable e-learning platforms so that learners can study from any town. According to teachers, digital tools improve research skills. In my opinion, combining books and technology is ideal. Multimodal support: a before-and-after infographic."
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}
