@@ -4,7 +4,7 @@
   "curso": "7.º Básico",
   "asignatura": "Ciencias Naturales",
   "capituloEtiqueta": "Sustancias puras y mezclas",
-  "fuenteMineduc": "Referencia: Ciencias Naturales 7.º básico, textos del estudiante (Mineduc y Ediciones SM) y Santillana Saber Hacer. Redacción, ejemplos y ejercicios propios.",
+  "fuenteMineduc": "Referencia: Ciencias Naturales 7.º básico, textos del estudiante (Mineduc y Ediciones SM) y Santillana Saber Hacer y guía docente. Redacción, ejemplos y ejercicios propios.",
   "paginas": [
     {
       "numero": 1,
@@ -458,6 +458,36 @@
           "tipo": "pausa_reflexiva",
           "pregunta": "Si cambias a la vez la temperatura y la cantidad de azúcar, ¿qué problema hay?",
           "respuesta": "No podrás saber cuál de los dos cambios produjo el resultado."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "**Separar mezclas en la industria.** Estos métodos también se usan a gran escala."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Actividad",
+            "Cómo se separa"
+          ],
+          "filas": [
+            [
+              "Aguas servidas",
+              "Rejas que retienen basura (tamizado), reposo para que bajen sólidos (decantación), filtros y desinfección"
+            ],
+            [
+              "Minería",
+              "Se muele la roca, se clasifica por tamaño y se separa el mineral útil, por ejemplo con burbujas que arrastran las partículas de cobre (flotación)"
+            ],
+            [
+              "Metalurgia",
+              "Se funde el material: el metal, más denso, queda abajo y la escoria arriba"
+            ]
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Una planta de aguas servidas deja reposar el agua en grandes estanques. ¿Qué método es y qué propiedad usa?",
+          "respuesta": "Decantación: los sólidos más densos que el agua bajan al fondo."
         }
       ]
     },
@@ -528,7 +558,7 @@
         },
         {
           "tipo": "fuente",
-          "texto": "Referencia: Ciencias Naturales 7.º básico, textos del estudiante (Mineduc y Ediciones SM) y Santillana Saber Hacer. Redacción, ejemplos y ejercicios propios."
+          "texto": "Referencia: Ciencias Naturales 7.º básico, textos del estudiante (Mineduc y Ediciones SM) y Santillana Saber Hacer y guía docente. Redacción, ejemplos y ejercicios propios."
         }
       ]
     }

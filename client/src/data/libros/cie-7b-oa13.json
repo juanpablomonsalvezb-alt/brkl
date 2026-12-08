@@ -4,7 +4,7 @@
   "curso": "7.º Básico",
   "asignatura": "Ciencias Naturales",
   "capituloEtiqueta": "El comportamiento de los gases",
-  "fuenteMineduc": "Referencia: Ciencias Naturales 7.º básico, textos del estudiante (Mineduc y Ediciones SM) y Santillana Saber Hacer. Redacción, ejemplos y ejercicios propios.",
+  "fuenteMineduc": "Referencia: Ciencias Naturales 7.º básico, textos del estudiante (Mineduc y Ediciones SM) y Santillana Saber Hacer y guía docente. Redacción, ejemplos y ejercicios propios.",
   "paginas": [
     {
       "numero": 1,
@@ -59,7 +59,7 @@
         },
         {
           "tipo": "parrafo",
-          "texto": "Del movimiento de las partículas salen cuatro propiedades: **compresión** (reducen su volumen al presionarlos), **expansión** (ocupan todo el espacio disponible), **difusión** (se dispersan y se mezclan con otros gases) y **efusión** (escapan por orificios muy pequeños, como el aire de un globo pinchado con una aguja)."
+          "texto": "Del movimiento de las partículas salen varias propiedades: **compresión** (reducen su volumen al presionarlos), **expansión** (ocupan todo el espacio disponible), **difusión** (se dispersan y se mezclan con otros gases) y **efusión** (escapan por orificios muy pequeños, como el aire de un globo pinchado con una aguja). También tienen **fluidez**: pueden correr por tubos, porque sus partículas se desplazan con libertad."
         },
         {
           "tipo": "figura",
@@ -431,7 +431,7 @@
         },
         {
           "tipo": "fuente",
-          "texto": "Referencia: Ciencias Naturales 7.º básico, textos del estudiante (Mineduc y Ediciones SM) y Santillana Saber Hacer. Redacción, ejemplos y ejercicios propios."
+          "texto": "Referencia: Ciencias Naturales 7.º básico, textos del estudiante (Mineduc y Ediciones SM) y Santillana Saber Hacer y guía docente. Redacción, ejemplos y ejercicios propios."
         }
       ]
     }
