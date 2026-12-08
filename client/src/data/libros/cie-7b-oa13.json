@@ -4,7 +4,7 @@
   "curso": "7.º Básico",
   "asignatura": "Ciencias Naturales",
   "capituloEtiqueta": "El comportamiento de los gases",
-  "fuenteMineduc": "Referencia: Ciencias Naturales 7.º básico, texto del estudiante (Mineduc). Redacción, ejemplos y ejercicios propios.",
+  "fuenteMineduc": "Referencia: Ciencias Naturales 7.º básico, textos del estudiante (Mineduc y Ediciones SM) y Santillana Saber Hacer. Redacción, ejemplos y ejercicios propios.",
   "paginas": [
     {
       "numero": 1,
@@ -56,6 +56,10 @@
         {
           "tipo": "parrafo",
           "texto": "Un **gas ideal** es un modelo simplificado. Supone que las partículas son diminutas comparadas con la distancia que las separa, que se mueven sin descanso en línea recta, que no se atraen entre sí y que sus choques no hacen perder energía en total."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Del movimiento de las partículas salen cuatro propiedades: **compresión** (reducen su volumen al presionarlos), **expansión** (ocupan todo el espacio disponible), **difusión** (se dispersan y se mezclan con otros gases) y **efusión** (escapan por orificios muy pequeños, como el aire de un globo pinchado con una aguja)."
         },
         {
           "tipo": "figura",
@@ -427,7 +431,7 @@
         },
         {
           "tipo": "fuente",
-          "texto": "Referencia: Ciencias Naturales 7.º básico, texto del estudiante (Mineduc). Redacción, ejemplos y ejercicios propios."
+          "texto": "Referencia: Ciencias Naturales 7.º básico, textos del estudiante (Mineduc y Ediciones SM) y Santillana Saber Hacer. Redacción, ejemplos y ejercicios propios."
         }
       ]
     }
