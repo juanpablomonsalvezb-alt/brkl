@@ -4,7 +4,7 @@
   "curso": "7.º Básico",
   "asignatura": "Lengua y Literatura",
   "capituloEtiqueta": "Capítulo 3 · Textos de los medios",
-  "fuenteMineduc": "Currículum Mineduc, Lengua y Literatura 7.º Básico, OA 9. Referencia: Texto del Estudiante Mineduc.",
+  "fuenteMineduc": "Currículum Mineduc, Lengua y Literatura 7.º Básico, OA 9. Referencia: Texto del Estudiante Mineduc y guía docente.",
   "paginas": [
     {
       "numero": 1,
@@ -422,6 +422,14 @@
             "Sugiere que construir no es cosa de niñas ni cuidar de niños.",
             "Alternativa: mostrar a niñas y niños eligiendo cualquiera de los dos juegos."
           ]
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "A quién afecta lo que se difunde"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Revisa cómo se nombra a mujeres y hombres. Si de una alcaldesa se comenta la ropa y de un alcalde sus proyectos, el público puede tomar menos en serio el trabajo de ella. Un titular que presenta a todos los jóvenes varones como violentos también daña: genera desconfianza hacia personas que no hicieron nada. En redes sociales el efecto crece, porque se comparte y comenta muchas veces."
         }
       ]
     },
@@ -483,6 +491,22 @@
           "tipo": "pausa_reflexiva",
           "pregunta": "Recibes: «URGENTE: mañana se acaba el agua en todo Chile. Pásalo». ¿Qué haces?",
           "respuesta": "**No compartir** hasta verificar. No tiene fuente, es alarmista y pide urgencia. Revisa medios confiables y canales oficiales."
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Imágenes, gráficos y tablas"
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Léelos junto al texto",
+          "parrafos": [
+            "Primero mira el título, las unidades y la fuente. Después pregunta si la foto, gráfico, tabla, mapa o diagrama **repite**, **amplía** o **contradice** lo escrito."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Un titular dice «Nadie usa la biblioteca», pero su gráfico muestra 120 préstamos en marzo y 150 en abril. ¿Qué concluyes?",
+          "respuesta": "El gráfico **contradice** el titular: sí se usa y los préstamos subieron en 30."
         }
       ]
     },
