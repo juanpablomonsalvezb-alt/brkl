@@ -1,0 +1,330 @@
+{
+  "id": "mat-8b-oa3",
+  "oaId": "mat-8b-oa3",
+  "curso": "8.º Básico",
+  "asignatura": "Matemática",
+  "capituloEtiqueta": "Capítulo 3 · Potencias",
+  "fuenteMineduc": "Referencia: Matemática 8.º básico, texto del estudiante (Mineduc), guía docente (tomos 1 y 2), texto Santillana y temario oficial de exámenes libres. Redacción, ejemplos resueltos y diagramas propios.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Potencias: multiplicar un factor repetido",
+      "subtituloIndice": "Base, exponente y crecimiento rápido",
+      "textoVoz": "En este capítulo explicarás y aplicarás la multiplicación, división y potencia de una potencia con base y exponente natural.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "3",
+          "etiquetaUnidad": "Módulo 1 · Números · OA 3",
+          "titulo": "Multiplicación y división de potencias"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Las potencias condensan multiplicaciones repetidas del mismo factor y modelan fenómenos que crecen en cadena, como divisiones celulares o árboles de decisión."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Calcular potencias de base 10 y cuadrados pequeños",
+            "Aplicar la multiplicación y división de naturales"
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Multiplicar y dividir potencias de igual base",
+            "Multiplicar y dividir potencias de igual exponente",
+            "Aplicar potencia de una potencia y resolver problemas reales"
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Definición fundamental",
+          "parrafos": [
+            "Si a y n son números naturales, aⁿ significa multiplicar la base a por sí misma n veces. Por ejemplo, 2³ = 2 × 2 × 2 = 8 (nunca 2 × 3)."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Multiplicación de potencias de igual base",
+      "subtituloIndice": "Por qué los exponentes se suman",
+      "textoVoz": "Al multiplicar dos potencias con la misma base, conservas la base y sumas los exponentes.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Demostración concreta de la propiedad"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Desarrolla 3² × 3³: el primer factor es 3 × 3 (2 factores) y el segundo es 3 × 3 × 3 (3 factores). En total hay 2 + 3 = 5 factores iguales a 3, es decir, 3⁵ = 243."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Regla de igual base (producto)",
+          "parrafos": [
+            "aᵐ × aⁿ = aᵐ⁺ⁿ. Se conserva la base intacta y se suman los exponentes."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Producto con igual base",
+          "enunciado": "Expresa como una sola potencia y calcula 4² × 4¹.",
+          "pasos": [
+            "Ambas potencias tienen base 4.",
+            "Conservamos la base y sumamos exponentes: 4²⁺¹ = 4³.",
+            "Valor numérico: 4 × 4 × 4 = 64."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error clásico número 1",
+          "parrafos": [
+            "No multipliques las bases entre sí: 3² × 3³ es 3⁵, jamás 9⁵. La base representa el factor que se repite y no cambia."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Multiplicación de potencias de igual exponente",
+      "subtituloIndice": "Reagrupar factores con la propiedad conmutativa",
+      "textoVoz": "Si dos potencias tienen bases distintas pero el mismo exponente, multiplicas las bases y conservas el exponente.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Por qué funciona aⁿ × bⁿ = (a × b)ⁿ"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Observa 2³ × 5³ = (2 × 2 × 2) × (5 × 5 × 5). Reordenando en parejas obtenemos (2 × 5) × (2 × 5) × (2 × 5) = 10³ = 1 000."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Cálculo mental ultrarrápido",
+          "enunciado": "Calcula 2³ × 5³ y 3² × 4² usando la propiedad.",
+          "pasos": [
+            "En 2³ × 5³: igual exponente 3 -> (2 × 5)³ = 10³ = 1 000.",
+            "En 3² × 4²: igual exponente 2 -> (3 × 4)² = 12² = 144."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Puedes aplicar directamente una propiedad a 2³ × 3²?",
+          "respuesta": "No, porque ni las bases (2 y 3) ni los exponentes (3 y 2) son iguales. En ese caso se calcula cada potencia por separado: 8 × 9 = 72."
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "División de potencias de igual base",
+      "subtituloIndice": "Simplificar factores repetidos restando exponentes",
+      "textoVoz": "Cuando divides dos potencias con la misma base, conservas la base y restas los exponentes.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "De la fracción simplificada a la resta de exponentes"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En 5³ ÷ 5² = (5 × 5 × 5) ÷ (5 × 5), se cancelan dos factores 5 del numerador con dos del denominador, quedando 5¹ = 5. Es decir, 5³⁻² = 5¹."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "El significado del exponente 0"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "¿Qué pasa cuando el dividendo y el divisor son iguales, como 7³ ÷ 7³? Por un lado, todo número distinto de cero dividido por sí mismo es 1. Por la propiedad de división, 7³ ÷ 7³ = 7³⁻³ = 7⁰. Por eso, para toda base natural a ≠ 0, **a⁰ = 1**."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · División con igual base",
+          "enunciado": "Reduce a una sola potencia 6⁵ ÷ 6² y 9³ ÷ 9³.",
+          "pasos": [
+            "6⁵ ÷ 6² = 6⁵⁻² = 6³ = 216.",
+            "9³ ÷ 9³ = 9³⁻³ = 9⁰ = 1."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "División de potencias de igual exponente",
+      "subtituloIndice": "Dividir bases y conservar el exponente común",
+      "textoVoz": "Al dividir potencias que comparten el mismo exponente, divides las bases y mantienes ese exponente.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Regla aⁿ ÷ bⁿ = (a ÷ b)ⁿ"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Comprueba con 12² ÷ 4²: 144 ÷ 16 = 9. Aplicando la propiedad: (12 ÷ 4)² = 3² = 9. Ambas vías entregan exactamente el mismo resultado, pero la propiedad evita multiplicar números grandes."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Simplificar antes de elevar",
+          "enunciado": "Calcula 24³ ÷ 8³ sin calcular 24³.",
+          "pasos": [
+            "Tienen el mismo exponente 3 -> agrupamos las bases: (24 ÷ 8)³.",
+            "Dividimos dentro del paréntesis: 24 ÷ 8 = 3.",
+            "Calculamos 3³ = 27."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Potencia de una potencia",
+      "subtituloIndice": "Cuando una potencia completa es la base de otra potencia",
+      "textoVoz": "Al elevar una potencia a otro exponente, conservas la base y multiplicas los exponentes.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Regla (aᵐ)ⁿ = aᵐ·ⁿ"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Desarrolla (2³)²: significa multiplicar 2³ por sí mismo 2 veces, es decir, 2³ × 2³ = 2³⁺³ = 2⁶ = 64. Como se repite el exponente 3 dos veces, el nuevo exponente es 3 × 2 = 6."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Comparar (3²)³ con 3² × 3³",
+          "enunciado": "Calcula ambas expresiones y explica por qué son distintas.",
+          "pasos": [
+            "(3²)³ = 3²ˣ³ = 3⁶ = 729 (potencia de potencia: se multiplican los exponentes).",
+            "3² × 3³ = 3²⁺³ = 3⁵ = 243 (producto de igual base: se suman los exponentes)."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "No confundas suma con multiplicación de exponentes",
+          "parrafos": [
+            "En aᵐ × aⁿ los exponentes se **suman**; en (aᵐ)ⁿ los exponentes se **multiplican**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Aplicaciones geométricas y crecimiento exponencial",
+      "subtituloIndice": "Áreas, volúmenes y procesos que se duplican o triplican",
+      "textoVoz": "Las potencias de exponente 2 y 3 representan áreas de cuadrados, volúmenes de cubos y multiplicación en cadena.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Problemas resueltos de la vida real"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Volumen de un bloque cúbico",
+          "enunciado": "Un contenedor cúbico de bodega mide 4 metros de arista. Si se apilan 4² contenedores idénticos, ¿cuál es el volumen total expresado como potencia?",
+          "pasos": [
+            "Un bloque cúbico de 4 m por lado ocupa 4³ m³.",
+            "El volumen de 4² cubos es 4² × 4³ = 4²⁺³ = 4⁵ m³.",
+            "En metros cúbicos: 4⁵ = 1 024 m³."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 7 · Cadena de mensajes",
+          "enunciado": "Una campaña de reciclaje envía un mensaje a 3 delegados en el minuto 1; cada uno lo reenvía a 3 personas nuevas en el minuto 2, y cada nuevo receptor lo reenvía a 3 personas en el minuto 3. ¿Cuántas personas reciben el mensaje en el minuto 3?",
+          "pasos": [
+            "Minuto 1: 3¹ = 3.",
+            "Minuto 2: 3 × 3 = 3² = 9. Minuto 3: 3² × 3 = 3³ = 27 personas."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Tabla maestra de propiedades y errores frecuentes",
+      "subtituloIndice": "Un mapa único para no mezclar reglas",
+      "textoVoz": "Consulta esta tabla comparativa para decidir en segundos qué propiedad corresponde a cada ejercicio.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Resumen comparativo de propiedades"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Operación",
+            "Condición",
+            "Propiedad",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              "Multiplicación",
+              "Igual base",
+              "aᵐ × aⁿ = aᵐ⁺ⁿ",
+              "5² × 5³ = 5⁵"
+            ],
+            [
+              "Multiplicación",
+              "Igual exponente",
+              "aⁿ × bⁿ = (a × b)ⁿ",
+              "2³ × 3³ = 6³"
+            ],
+            [
+              "División",
+              "Igual base",
+              "aᵐ ÷ aⁿ = aᵐ⁻ⁿ",
+              "7⁵ ÷ 7² = 7³"
+            ],
+            [
+              "División",
+              "Igual exponente",
+              "aⁿ ÷ bⁿ = (a ÷ b)ⁿ",
+              "18² ÷ 6² = 3²"
+            ],
+            [
+              "Potencia de potencia",
+              "Un exponente sobre otro",
+              "(aᵐ)ⁿ = aᵐ·ⁿ",
+              "(2³)² = 2⁶"
+            ]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Trampa con sumas de potencias",
+          "parrafos": [
+            "No existe propiedad para sumar exponentes en una suma: 2³ + 2² **no** es 2⁵. En sumas y restas debes calcular cada potencia primero: 8 + 4 = 12."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Síntesis maestra del OA 3",
+      "subtituloIndice": "Resumen definitivo de potencias de base natural",
+      "textoVoz": "Repasa estas cinco ideas centrales antes de resolver los ejercicios del Aula.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Claves para el examen"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "aⁿ multiplica la base a por sí misma n veces; nunca multipliques base por exponente.",
+            "Producto de igual base suma exponentes; división de igual base resta exponentes.",
+            "Producto o división de igual exponente opera las bases y mantiene el exponente.",
+            "Potencia de una potencia multiplica los exponentes.",
+            "Para toda base natural no nula, a¹ = a y a⁰ = 1, y en sumas de potencias se calcula cada término aparte."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Siguiente paso",
+          "parrafos": [
+            "Refuerza estas propiedades en Practicar y Comprobar del Aula."
+          ]
+        }
+      ]
+    }
+  ]
+}

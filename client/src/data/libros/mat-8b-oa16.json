@@ -1,0 +1,351 @@
+{
+  "id": "mat-8b-oa16",
+  "oaId": "mat-8b-oa16",
+  "curso": "8.º Básico",
+  "asignatura": "Matemática",
+  "capituloEtiqueta": "Capítulo 10 · Evaluación de gráficos",
+  "fuenteMineduc": "Referencia: Matemática 8.º básico, texto del estudiante (Mineduc), guía docente (tomos 1 y 2), texto Santillana y temario oficial de exámenes libres. Redacción, ejemplos resueltos y diagramas propios.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Evaluar gráficos y leer datos con ojo crítico",
+      "subtituloIndice": "No todos los gráficos representan la realidad de manera justa",
+      "textoVoz": "En este capítulo aprenderás a elegir el gráfico más adecuado para cada conjunto de datos y a detectar manipulaciones visuales.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "10",
+          "etiquetaUnidad": "Módulo 3 · Datos y probabilidades · OA 16",
+          "titulo": "Evaluación crítica de gráficos"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Los mismos datos pueden verse muy distintos según el tipo de gráfico o la escala elegida. Evaluar gráficos te protege de conclusiones engañosas en noticias, redes y publicidad."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Construir e interpretar gráficos de barras, líneas y circulares",
+            "Calcular porcentajes y medidas de posición"
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Seleccionar el gráfico pertinente según el tipo de variable y propósito",
+            "Comparar fortalezas y debilidades de distintos gráficos",
+            "Detectar manipulaciones frecuentes como ejes truncados o escalas irregulares"
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "barras_comparacion",
+            "rotulo": "Figura 10.1 · Comparación proporcional sobre una misma escala",
+            "pie": "Cuando cada barra se mide sobre el mismo total desde cero, la comparación visual es fiel a los datos.",
+            "totalPartes": 10,
+            "barras": [
+              {
+                "etiqueta": "Ciencias (40 %)",
+                "pintadas": 4
+              },
+              {
+                "etiqueta": "Deportes (35 %)",
+                "pintadas": 4
+              },
+              {
+                "etiqueta": "Música (20 %)",
+                "pintadas": 2
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Elegir el gráfico adecuado según los datos",
+      "subtituloIndice": "Cada tipo de gráfico responde a una pregunta diferente",
+      "textoVoz": "Antes de graficar, identifica si tu variable es categórica, numérica continua o evolutiva en el tiempo.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Guía de selección de gráficos"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Tipo de gráfico",
+            "Cuándo conviene usarlo",
+            "Fortaleza principal",
+            "Limitación"
+          ],
+          "filas": [
+            [
+              "Barras",
+              "Comparar categorías discretas",
+              "Lectura inmediata de diferencias",
+              "No muestra evolución continua"
+            ],
+            [
+              "Líneas",
+              "Mostrar cambios a lo largo del tiempo",
+              "Destaca tendencias, alzas y bajas",
+              "No sirve para categorías sin orden"
+            ],
+            [
+              "Circular (torta)",
+              "Mostrar partes de un 100 % total",
+              "Visualiza proporciones del todo",
+              "Confuso con muchas categorías parecidas"
+            ],
+            [
+              "Histograma",
+              "Datos numéricos agrupados en intervalos",
+              "Muestra forma de la distribución",
+              "Oculta valores individuales exactos"
+            ],
+            [
+              "Diagrama de cajón",
+              "Comparar medianas y dispersión de grupos",
+              "Resume 5 medidas en poco espacio",
+              "No muestra frecuencias exactas"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Justificar la elección del gráfico",
+          "enunciado": "Quieres mostrar cómo varió la temperatura máxima de Temuco durante los 12 meses del año. ¿Gráfico circular o de líneas?",
+          "pasos": [
+            "El tiempo es una variable secuencial donde importa ver la tendencia estacional.",
+            "El gráfico de **líneas** es el adecuado; un gráfico circular no tiene sentido porque las temperaturas mensuales no son partes de un 100 %."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Los mismos datos en dos gráficos distintos",
+      "subtituloIndice": "Qué gana y qué pierde cada representación",
+      "textoVoz": "Cambiar de gráfico resalta ciertos patrones mientras oculta otros detalles.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Comparación sobre un mismo conjunto de datos"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Supón que registras el medio de transporte de 200 estudiantes: bus (90), caminata (60), bicicleta (30) y auto (20)."
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "En un **gráfico circular** ves al instante que bus (45 %) y caminata (30 %) suman tres cuartos del colegio (75 %), pero cuesta notar la diferencia exacta en personas entre bicicleta y auto.",
+            "En un **gráfico de barras** comparas con exactitud cuántas personas más usan bicicleta que auto (30 - 20 = 10), aunque debes sumar las barras para saber el total."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Si necesitas comparar las notas de tres cursos distintos al mismo tiempo (mediana y dispersión), ¿qué gráfico es superior a uno circular?",
+          "respuesta": "Tres **diagramas de cajón** paralelos sobre la misma escala, porque muestran al instante mediana, mínimo, máximo y dispersión de cada curso."
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Manipulación 1: el eje vertical truncado",
+      "subtituloIndice": "La trampa visual más frecuente en medios y avisos",
+      "textoVoz": "Cuando el eje vertical no empieza en cero, una diferencia pequeña parece gigantesca a simple vista.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cómo funciona el truncamiento del eje Y"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Aumento exagerado de ventas",
+          "enunciado": "Una marca subió de 96 a 99 puntos de satisfacción (un alza real de apenas 3,1 %). Si el gráfico corta el eje Y para empezar en 95, la barra de 99 mide 4 unidades de alto y la de 96 mide 1 unidad.",
+          "pasos": [
+            "Visualmente la segunda barra parece **cuatro veces más grande**, induciendo a creer que la satisfacción se cuadruplicó.",
+            "Corrección: iniciar el eje vertical en 0 o advertir claramente un corte de escala con doble línea quebrada."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Regla de oro al mirar barras",
+          "parrafos": [
+            "En un gráfico de barras el eje vertical **siempre debe comenzar en 0**, porque el ojo humano interpreta la altura de la barra como proporcional al valor."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Manipulación 2: escalas irregulares y tiempo incompleto",
+      "subtituloIndice": "Saltos desiguales en los ejes distorsionan pendientes",
+      "textoVoz": "Si el eje horizontal salta intervalos desiguales de años o el eje vertical cambia de paso, la pendiente del gráfico miente.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Detectar ejes con pasos desiguales"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Saltos tramposos en el eje temporal",
+          "enunciado": "Un gráfico de líneas coloca las marcas 2018, 2019, 2020 y 2025 a la misma distancia horizontal entre sí.",
+          "pasos": [
+            "Un aumento acumulado en 5 años (2020 a 2025) queda comprimido en el mismo ancho que 1 año (2019 a 2020), haciendo parecer que hubo un disparo repentino.",
+            "Corrección: mantener siempre una escala proporcional al tiempo real."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Manipulación 3: pictogramas 2D/3D y omisión de base",
+      "subtituloIndice": "Duplicar el alto y el ancho cuadruplica el área",
+      "textoVoz": "Agrandar un ícono en dos dimensiones o inclinar un gráfico 3D engaña la percepción de proporciones.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Trampas de área y perspectiva"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "**Pictogramas desproporcionados:** si un valor es el doble que otro (20 vs 10) y dibujas un ícono del doble de alto **y** doble de ancho, su área resulta **4 veces mayor** (2 × 2 = 4), exagerando la diferencia.",
+            "**Gráficos circulares en 3D inclinados:** las porciones ubicadas adelante se ven artificialmente más grandes que las del fondo aunque representen el mismo porcentaje.",
+            "**Porcentajes sin tamaño de muestra:** decir «subió 100 %» impresiona mucho, pero si pasó de 1 a 2 casos, el cambio real es mínimo."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Evaluar un titular engañoso",
+          "enunciado": "Un afiche muestra un gráfico circular 3D donde la porción del 32 % (adelante) ocupa visualmente más superficie que la del 36 % (atrás).",
+          "pasos": [
+            "Diagnóstico: la perspectiva 3D agranda artificialmente el sector frontal y distorsiona los ángulos reales.",
+            "Solución: reemplazar por un gráfico circular 2D plano o por barras ordenadas desde cero."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Protocolo de auditoría de gráficos en 5 pasos",
+      "subtituloIndice": "Lista rápida para evaluar cualquier gráfico de prueba o prensa",
+      "textoVoz": "Aplica esta auditoría de cinco preguntas cada vez que enfrentes un gráfico en un examen o noticia.",
+      "bloques": [
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Auditoría de gráficos",
+            "pie": "Verifica estos cinco puntos antes de aceptar la conclusión de un gráfico.",
+            "pasos": [
+              {
+                "etiqueta": "1. Título y fuente",
+                "expresion": "¿Qué mide?",
+                "detalle": "Revisa unidad, año y origen de datos"
+              },
+              {
+                "etiqueta": "2. Eje en cero",
+                "expresion": "¿Parte en 0?",
+                "detalle": "Comprueba si las barras están truncadas"
+              },
+              {
+                "etiqueta": "3. Escala regular",
+                "expresion": "¿Pasos iguales?",
+                "detalle": "Revisa intervalos de X e Y"
+              },
+              {
+                "etiqueta": "4. Tipo pertinente",
+                "expresion": "¿Calza?",
+                "detalle": "Evalúa si otro gráfico sería más claro"
+              },
+              {
+                "etiqueta": "5. Muestra real",
+                "expresion": "¿Cuántos datos?",
+                "detalle": "Verifica que no oculte el total n"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Auditar un gráfico escolar",
+          "enunciado": "Un gráfico de barras compara el puntaje promedio de dos talleres (6,1 y 6,4) con eje Y desde 6,0 hasta 6,5 y sin indicar cuántos alumnos asistieron.",
+          "pasos": [
+            "Falla 1: eje truncado en 6,0 exagera la diferencia (0,3 puntos parece una brecha enorme).",
+            "Falla 2: omite el tamaño de la muestra n y la dispersión de cada taller."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Errores frecuentes al construir y leer gráficos",
+      "subtituloIndice": "Tres hábitos que debes corregir",
+      "textoVoz": "Evita estas fallas al diseñar o interpretar representaciones estadísticas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Laboratorio de errores"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Error frecuente",
+            "Por qué es incorrecto",
+            "Buena práctica"
+          ],
+          "filas": [
+            [
+              "Usar gráfico circular cuando los porcentajes suman 140 %",
+              "El círculo exige categorías excluyentes que sumen 100 %",
+              "Usar gráfico de barras cuando alguien puede marcar más de una opción"
+            ],
+            [
+              "Unir categorías no ordenadas con una línea (ej. perros, gatos, aves)",
+              "La línea sugiere una evolución continua inexistente",
+              "Usar barras separadas para variables nominales"
+            ],
+            [
+              "Confiar en la altura visual sin leer los números del eje",
+              "El eje puede estar truncado o invertido",
+              "Leer siempre primero la escala numérica de ambos ejes"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Síntesis maestra del OA 16",
+      "subtituloIndice": "Claves definitivas para evaluar gráficos",
+      "textoVoz": "Consolida tu criterio estadístico antes de pasar a la práctica del Aula.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cinco claves para el examen"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Barras comparan categorías; líneas muestran evolución temporal; circulares muestran partes de un 100 %; cajones comparan medianas y dispersión.",
+            "Un gráfico de barras honesto siempre inicia su eje vertical en 0.",
+            "Ambos ejes deben mantener intervalos constantes y proporcionales.",
+            "Evita gráficos 3D y pictogramas escalados en dos dimensiones porque distorsionan el área real.",
+            "Revisa siempre título, unidades, escala y tamaño de muestra antes de sacar conclusiones."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Siguiente paso",
+          "parrafos": [
+            "Pon a prueba tu ojo crítico en Practicar y Comprobar del Aula."
+          ]
+        }
+      ]
+    }
+  ]
+}
