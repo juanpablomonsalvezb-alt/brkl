@@ -1,0 +1,307 @@
+{
+  "id": "cie-8b-oa7",
+  "oaId": "cie-8b-oa7",
+  "curso": "8.º Básico",
+  "asignatura": "Ciencias Naturales",
+  "capituloEtiqueta": "Capítulo 4 · Vida saludable",
+  "fuenteMineduc": "Referencia: Ciencias Naturales 8.º básico, texto del estudiante (Mineduc), guía docente (tomos 1 y 2), texto Santillana y temario oficial de exámenes libres. Redacción, ejemplos y ejercicios propios.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Salud integral: más que ausencia de enfermedad",
+      "subtituloIndice": "Bienestar físico, mental y social en la adolescencia",
+      "textoVoz": "En este capítulo evaluarás con evidencia los factores que sostienen un cuerpo saludable y diseñarás un plan realista de autocuidado.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "4",
+          "etiquetaUnidad": "Módulo 2 · Biología · OA 7",
+          "titulo": "Alimentación balanceada, ejercicio y vida saludable"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "La salud abarca el bienestar físico, emocional y social. Mantenerla requiere equilibrar lo que comes, cuánto te mueves, cuánto duermes y evitar sustancias adictivas."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Reconocer nutrientes básicos (carbohidratos, proteínas, lípidos, vitaminas)",
+            "Conocer los efectos del tabaco y alcohol en los órganos"
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Calcular y relacionar requerimientos energéticos según edad, sexo y actividad",
+            "Evaluar dietas usando evidencia nutricional y sellos de advertencia",
+            "Diseñar un plan integral de alimentación, ejercicio y prevención"
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Definición de salud (OMS)",
+          "parrafos": [
+            "Estar sano implica equilibrio integral en lo **físico**, **emocional** y **social**, mucho más allá de no presentar síntomas ni dolencias."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Nutrientes y energía en la dieta balanceada",
+      "subtituloIndice": "Qué aporta cada grupo de alimentos y en qué proporción",
+      "textoVoz": "Una dieta equilibrada combina energía, materiales de construcción y reguladores biológicos según tus necesidades.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Los grandes grupos de nutrientes"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Nutriente",
+            "Función principal",
+            "Fuentes saludables"
+          ],
+          "filas": [
+            [
+              "Carbohidratos complejos",
+              "Energía sostenida para cerebro y músculos",
+              "Avena, arroz integral, legumbres, pan integral"
+            ],
+            [
+              "Proteínas",
+              "Reparar y construir tejidos, enzimas y defensas",
+              "Legumbres, pescado, huevos, pollo, frutos secos"
+            ],
+            [
+              "Lípidos saludables",
+              "Reserva energética, membranas celulares y vitaminas",
+              "Palta, aceite de oliva, nueces, pescados grasos"
+            ],
+            [
+              "Vitaminas, minerales y fibra",
+              "Regular procesos celulares y tránsito intestinal",
+              "Frutas, verduras variadas y agua potable"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En Chile, los **sellos negros de advertencia** (Alto en azúcares, sodio, grasas saturadas o calorías) permiten comparar envases en segundos y elegir alimentos menos ultraprocesados."
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Requerimiento energético y balance calórico",
+      "subtituloIndice": "Cómo influyen edad, sexo, estatura, peso y actividad física",
+      "textoVoz": "Dos personas de la misma edad pueden necesitar cantidades distintas de energía diaria según su cuerpo y nivel de movimiento.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Tasa metabólica basal (TMB) y gasto diario"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La **tasa metabólica basal (TMB)** es la energía mínima que tu organismo gasta en reposo solo para respirar, mantener la temperatura y hacer latir el corazón. A ese gasto se suma la energía consumida por tu actividad física diaria."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Balance energético",
+            "pie": "Compara las calorías ingeridas con las gastadas cada día.",
+            "nodos": [
+              {
+                "titulo": "Equilibrio",
+                "detalle": "Ingesta ≈ Gasto -> peso estable y energía disponible para crecer."
+              },
+              {
+                "titulo": "Superávit prolongado",
+                "detalle": "Ingesta muy superior al gasto -> acumulación excesiva de tejido adiposo."
+              },
+              {
+                "titulo": "Déficit prolongado",
+                "detalle": "Ingesta muy inferior al gasto -> fatiga, desnutrición y retraso en el crecimiento."
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Cuidado con las dietas restrictivas extremas",
+          "parrafos": [
+            "En octavo básico estás en pleno crecimiento. Saltarse comidas o eliminar grupos completos de nutrientes sin indicación médica daña músculos, huesos y concentración."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Actividad física regular y beneficios comprobados",
+      "subtituloIndice": "Por qué moverse beneficia al corazón y al cerebro",
+      "textoVoz": "Practicar al menos 60 minutos diarios de actividad moderada o vigorosa fortalece todos los sistemas del cuerpo.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Evidencia de los beneficios del ejercicio"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "**Sistema circulatorio y respiratorio:** el corazón bombea más sangre por latido y mejora la capacidad pulmonar.",
+            "**Sistema locomotor:** fortalece densidad ósea y masa muscular en desarrollo.",
+            "**Bienestar mental:** libera endorfinas, reduce el estrés y mejora la calidad del sueño.",
+            "**Metabolismo:** regula la glucosa en sangre y disminuye el riesgo futuro de diabetes tipo 2."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Prevención del consumo de tabaco, alcohol y drogas",
+      "subtituloIndice": "Riesgos reales sobre un cerebro adolescente en desarrollo",
+      "textoVoz": "El cerebro termina de madurar pasados los veinte años; exponerse a sustancias adictivas en la adolescencia genera daños más profundos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Por qué la prevención es clave en octavo básico"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Sustancia",
+            "Efecto inmediato",
+            "Riesgo a mediano y largo plazo"
+          ],
+          "filas": [
+            [
+              "Tabaco / vapeadores",
+              "Nicotina eleva pulso y genera rápida dependencia",
+              "Daño pulmonar crónico, pérdida de capacidad física y cáncer"
+            ],
+            [
+              "Alcohol",
+              "Disminuye reflejos, coordinación y control de impulsos",
+              "Daño hepático, accidentes y alteración de memoria y aprendizaje"
+            ],
+            [
+              "Otras drogas (ej. marihuana)",
+              "Altera percepción, atención y tiempo de reacción",
+              "Dependencia, menor rendimiento escolar y riesgos de salud mental"
+            ]
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Son inocuos los cigarrillos electrónicos (vapeadores) frente al cigarrillo tradicional?",
+          "respuesta": "No. Contienen nicotina altamente adictiva y aerosoles químicos que irritan y dañan el tejido pulmonar."
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Factores protectores y redes de apoyo",
+      "subtituloIndice": "Tomar decisiones autónomas frente a la presión de pares",
+      "textoVoz": "El autocuidado también incluye habilidades sociales para decir no con seguridad y buscar apoyo cuando hace falta.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Construir un entorno protector"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Practicar deportes o talleres artísticos, dormir entre 8 y 10 horas, conversar con adultos de confianza y elegir amistades que respeten tus límites son factores protectores demostrados por la evidencia científica."
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Diseñar un plan personal de vida saludable",
+      "subtituloIndice": "Ejemplo concreto y medible para una semana escolar",
+      "textoVoz": "Un buen plan combina metas alcanzables de alimentación, hidratación, movimiento y descanso.",
+      "bloques": [
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Evaluar y mejorar un menú diario",
+          "enunciado": "Un estudiante desayuna solo bebida azucarada, almuerza papas fritas con salchicha y pasa 5 horas sentado frente a pantallas sin hacer deporte.",
+          "pasos": [
+            "Diagnóstico: exceso de azúcares, sodio y grasas saturadas; déficit de fibra, proteínas de calidad, agua y actividad física.",
+            "Mejora concreta: desayuno con avena, fruta y leche/yogur; almuerzo con legumbres y ensalada; agua natural y 60 minutos de caminata o deporte diario."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Práctica nueva de vida saludable",
+      "subtituloIndice": "Aplica evidencia científica a cuatro casos",
+      "textoVoz": "Responde las preguntas evaluando dieta, gasto energético y prevención.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Actividades"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "1. ¿Por qué un adolescente que entrena natación 2 horas al día tiene un requerimiento calórico distinto al de un compañero sedentario de igual estatura?",
+            "2. Señala dos beneficios físicos y dos beneficios mentales del ejercicio regular.",
+            "3. Explica dos razones basadas en evidencia biológica para evitar el consumo de alcohol y vapeadores durante la adolescencia.",
+            "4. Propón un plan breve de tres acciones concretas para mejorar tu propia rutina semanal (alimentación, movimiento y sueño)."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Síntesis y solucionario",
+      "subtituloIndice": "Resumen del OA 7 y respuestas verificadas",
+      "textoVoz": "Comprueba tus respuestas antes de entrar al Aula.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Claves para el examen"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "La salud integra bienestar físico, mental y social.",
+            "El requerimiento energético depende de TMB (edad, sexo, peso, estatura) más actividad física.",
+            "Una dieta balanceada prioriza alimentos frescos, agua, proteínas, carbohidratos complejos y evita exceso de sellos negros.",
+            "Evitar tabaco, vapeadores, alcohol y drogas protege el cerebro y los órganos en desarrollo."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas de la práctica (página 8)"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Pregunta",
+            "Respuesta esperada"
+          ],
+          "filas": [
+            [
+              "1. Gasto energético",
+              "Porque al entrenar 2 horas diarias su gasto por actividad física se suma a la TMB, exigiendo mayor aporte calórico y de nutrientes."
+            ],
+            [
+              "2. Beneficios",
+              "Físicos: mejor capacidad cardiovascular y huesos/músculos fuertes. Mentales: menor estrés y mejor sueño/ánimo."
+            ],
+            [
+              "3. Prevención",
+              "El cerebro adolescente sigue madurando (mayor vulnerabilidad a adicción y pérdida de memoria) y el aerosol/humo daña directamente los pulmones."
+            ],
+            [
+              "4. Plan (modelo)",
+              "Tomar agua en vez de bebidas azucaradas, caminar o practicar deporte 60 min diarios y dormir 8 a 9 horas sin pantallas antes de acostarse."
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

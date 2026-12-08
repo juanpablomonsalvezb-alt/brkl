@@ -1,0 +1,357 @@
+{
+  "id": "cie-8b-oa14",
+  "oaId": "cie-8b-oa14",
+  "curso": "8.º Básico",
+  "asignatura": "Ciencias Naturales",
+  "capituloEtiqueta": "Capítulo 8 · Tabla periódica y enlaces",
+  "fuenteMineduc": "Referencia: Ciencias Naturales 8.º básico, texto del estudiante (Mineduc), guía docente (tomos 1 y 2), texto Santillana y temario oficial de exámenes libres. Redacción, ejemplos y ejercicios propios.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "La tabla periódica: el mapa predictivo de los elementos",
+      "subtituloIndice": "Ordenar por número atómico Z permite predecir propiedades y enlaces",
+      "textoVoz": "En este capítulo usarás la tabla periódica como modelo para predecir propiedades físicas y los tipos de enlace químico entre elementos.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "8",
+          "etiquetaUnidad": "Módulo 3 · Química · OA 14",
+          "titulo": "Tabla periódica y enlaces químicos"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "La tabla periódica no es una lista para memorizar sin sentido: es un sistema ordenado por número atómico creciente que revela patrones de brillo, conductividad y reactividad."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Reconocer protones, neutrones y electrones en el átomo",
+            "Distinguir elementos químicos de compuestos"
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Interpretar número atómico (Z), masa atómica, grupos y períodos",
+            "Diferenciar metales, no metales y metaloides según sus propiedades",
+            "Anticipar si dos elementos forman uniones iónicas o enlaces covalentes polares o apolares"
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Criterio de ordenamiento actual",
+          "parrafos": [
+            "Los elementos se ordenan de izquierda a derecha y de arriba abajo según su **número atómico (Z)** creciente, que corresponde al total de protones presentes en el núcleo atómico."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Número atómico (Z), masa atómica (A), grupos y períodos",
+      "subtituloIndice": "Leer toda la información de una casilla periódica",
+      "textoVoz": "Cada casilla indica identidad del elemento y su ubicación en fila y columna revela su estructura electrónica.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Estructura de la tabla periódica"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Concepto",
+            "Qué indica",
+            "Ejemplo con el Oxígeno (O)"
+          ],
+          "filas": [
+            [
+              "Número atómico (Z)",
+              "Cantidad de protones (y de electrones si es neutro)",
+              "Z = 8 (8 protones y 8 electrones)"
+            ],
+            [
+              "Número másico / masa atómica",
+              "Suma de protones + neutrones (promedio isotópico en la tabla)",
+              "≈ 16 uma (8 protones + 8 neutrones)"
+            ],
+            [
+              "Períodos (7 filas horizontales)",
+              "Cantidad de niveles de energía (capas) ocupados por electrones",
+              "Período 2 (2 niveles de energía)"
+            ],
+            [
+              "Grupos o familias (18 columnas)",
+              "Elementos con igual cantidad de **electrones de valencia** y propiedades químicas similares",
+              "Grupo 16 (6 electrones de valencia)"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Calcular neutrones desde Z y A",
+          "enunciado": "El sodio (Na) tiene Z = 11 y número másico A = 23. ¿Cuántos protones, electrones y neutrones tiene un átomo neutro de sodio?",
+          "pasos": [
+            "Protones = Z = 11; al ser neutro, electrones = 11.",
+            "Neutrones = A - Z = 23 - 11 = 12 neutrones."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Metales, no metales y metaloides",
+      "subtituloIndice": "Tres grandes regiones con propiedades físicas contrastantes",
+      "textoVoz": "Con solo mirar en qué zona de la tabla se ubica un elemento puedes anticipar si brilla y conduce electricidad.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Propiedades comparadas"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Propiedad",
+            "Metales (izquierda y centro)",
+            "No metales (derecha superior)",
+            "Metaloides (escalera intermedia)"
+          ],
+          "filas": [
+            [
+              "Brillo",
+              "Brillo metálico característico",
+              "Opacos, sin brillo metálico",
+              "Apariencia intermedia"
+            ],
+            [
+              "Conductividad eléctrica y térmica",
+              "Excelentes conductores (ej. cobre, plata)",
+              "Malos conductores / aislantes (ej. azufre, oxígeno)",
+              "Semiconductores (ej. silicio, germanio)"
+            ],
+            [
+              "Estado a temperatura ambiente",
+              "Sólidos (excepto mercurio, líquido)",
+              "Gases, sólidos quebradizos o bromo líquido",
+              "Sólidos"
+            ],
+            [
+              "Tendencia al enlazarse",
+              "Ceden electrones formando cationes (+)",
+              "Captan o comparten electrones",
+              "Comportamiento variable"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Chile es líder mundial en producción de **cobre (Cu, metal)** y **litio (Li, metal alcalino del grupo 1)**, fundamentales para cables eléctricos y baterías recargables."
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Electrones de valencia y regla del octeto",
+      "subtituloIndice": "Por qué los átomos se unen formando enlaces químicos",
+      "textoVoz": "Los gases nobles del grupo 18 son muy estables; el resto de los elementos se enlaza para completar su última capa.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Estabilidad electrónica"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los electrones ubicados en el nivel más externo se llaman **electrones de valencia**. Los gases nobles (como helio, neón y argón) tienen su capa externa completa y casi no reaccionan. Los demás átomos buscan alcanzar esa misma estabilidad (8 electrones externos en la mayoría de los casos, o 2 en hidrógeno y helio) cediendo, ganando o compartiendo electrones."
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Enlace iónico: transferencia de electrones",
+      "subtituloIndice": "Unión electrostática entre un metal y un no metal",
+      "textoVoz": "Cuando un metal cede electrones a un no metal se forman iones de carga opuesta que se atraen con fuerza.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cómo se forma la sal común (NaCl)"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Formación del enlace iónico",
+            "pie": "Ocurre típicamente entre elementos de extremos opuestos de la tabla.",
+            "pasos": [
+              {
+                "etiqueta": "Sodio (metal)",
+                "expresion": "Pierde 1 e⁻",
+                "detalle": "Se convierte en catión Na⁺"
+              },
+              {
+                "etiqueta": "Cloro (no metal)",
+                "expresion": "Gana 1 e⁻",
+                "detalle": "Se convierte en anión Cl⁻"
+              },
+              {
+                "etiqueta": "Atracción",
+                "expresion": "Na⁺ + Cl⁻",
+                "detalle": "Forman una red cristalina sólida NaCl"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los compuestos iónicos suelen ser sólidos cristalinos con puntos de fusión altos y conducen electricidad cuando están disueltos en agua o fundidos (porque los iones pueden moverse)."
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Enlace covalente: compartir electrones",
+      "subtituloIndice": "Unión entre no metales en moléculas polares y apolares",
+      "textoVoz": "Dos no metales tienen tendencia similar a atraer electrones, por lo que los comparten en vez de transferirlos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Covalente apolar frente a covalente polar"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Tipo de enlace covalente",
+            "Cómo se comparten los electrones",
+            "Ejemplos cotidianos"
+          ],
+          "filas": [
+            [
+              "Covalente apolar",
+              "Se comparten equitativamente entre átomos iguales o de igual atracción",
+              "Oxígeno (O₂), hidrógeno (H₂), nitrógeno (N₂)"
+            ],
+            [
+              "Covalente polar",
+              "Un átomo atrae con más fuerza el par compartido creando polos parciales",
+              "Agua (H₂O), cloruro de hidrógeno (HCl)"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Predecir el tipo de enlace usando la tabla",
+          "enunciado": "Predice qué enlace forman: a) Magnesio (metal, grupo 2) con Oxígeno (no metal, grupo 16); b) Dos átomos de Cloro (no metal, grupo 17).",
+          "pasos": [
+            "a) Metal + no metal -> **enlace iónico** (MgO).",
+            "b) Dos átomos idénticos de no metal -> **enlace covalente apolar** (Cl₂)."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Tendencias y familias notables",
+      "subtituloIndice": "Reconocer alcalinos, halógenos y gases nobles",
+      "textoVoz": "Los elementos de un mismo grupo reaccionan de forma parecida porque comparten la misma cantidad de electrones de valencia.",
+      "bloques": [
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Familia (grupo)",
+            "Ejemplos",
+            "Rasgo químico destacado"
+          ],
+          "filas": [
+            [
+              "Grupo 1 (Metales alcalinos)",
+              "Li, Na, K",
+              "1 electrón de valencia; muy reactivos con agua"
+            ],
+            [
+              "Grupo 2 (Alcalinotérreos)",
+              "Mg, Ca",
+              "2 electrones de valencia; presentes en minerales y huesos"
+            ],
+            [
+              "Grupo 17 (Halógenos)",
+              "F, Cl, Br",
+              "7 electrones de valencia; forman sales con metales"
+            ],
+            [
+              "Grupo 18 (Gases nobles)",
+              "He, Ne, Ar",
+              "Capa externa completa; químicamente inertes"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Práctica nueva de tabla periódica y enlaces",
+      "subtituloIndice": "Resuelve las cuatro actividades",
+      "textoVoz": "Aplica número atómico, propiedades de metales y predicción de enlaces.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Actividades"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "1. Un átomo neutro de carbono (C) tiene Z = 6 y número másico A = 12. Indica su cantidad de protones, electrones y neutrones.",
+            "2. ¿Por qué el litio (Li) y el potasio (K), ubicados ambos en el Grupo 1, presentan un comportamiento químico semejante?",
+            "3. Clasifica el enlace esperado como iónico, covalente polar o covalente apolar: a) KBr (potasio + bromo); b) O₂ (oxígeno + oxígeno); c) H₂O (hidrógeno + oxígeno).",
+            "4. Un elemento desconocido es opaco, quebradizo en estado sólido y mal conductor eléctrico. ¿En qué zona de la tabla periódica lo ubicarías?"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Síntesis y solucionario",
+      "subtituloIndice": "Resumen del OA 14 y respuestas verificadas",
+      "textoVoz": "Comprueba tus respuestas antes de pasar al Aula.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Claves para el examen"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "La tabla se ordena por **número atómico Z** creciente; filas son períodos (niveles) y columnas son grupos (electrones de valencia).",
+            "Metales (izquierda/centro) brillan y conducen; no metales (derecha) son aislantes; metaloides son semiconductores.",
+            "Metal + no metal forma **enlace iónico** (transferencia); no metal + no metal forma **enlace covalente** (compartición polar o apolar)."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas de la práctica (página 8)"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Pregunta",
+            "Respuesta esperada"
+          ],
+          "filas": [
+            [
+              "1. Carbono",
+              "6 protones, 6 electrones y 6 neutrones (12 - 6)."
+            ],
+            [
+              "2. Grupo 1",
+              "Porque ambos tienen 1 electrón de valencia en su última capa, lo que les da reactividad similar."
+            ],
+            [
+              "3. Enlaces",
+              "a) KBr = iónico (metal + no metal); b) O₂ = covalente apolar; c) H₂O = covalente polar."
+            ],
+            [
+              "4. Ubicación",
+              "En la zona derecha superior de la tabla periódica (región de los no metales)."
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

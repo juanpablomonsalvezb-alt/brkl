@@ -1,0 +1,358 @@
+{
+  "id": "cie-8b-oa2",
+  "oaId": "cie-8b-oa2",
+  "curso": "8.º Básico",
+  "asignatura": "Ciencias Naturales",
+  "capituloEtiqueta": "Capítulo 1 · La célula",
+  "fuenteMineduc": "Referencia: Ciencias Naturales 8.º básico, texto del estudiante (Mineduc), guía docente (tomos 1 y 2), texto Santillana y temario oficial de exámenes libres. Redacción, ejemplos y ejercicios propios.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "La célula: unidad de la vida",
+      "subtituloIndice": "Cómo la forma y las partes de cada célula explican su función",
+      "textoVoz": "En este capítulo analizarás células procariontes y eucariontes, sus organelos principales y cómo se especializan en distintos tejidos.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "1",
+          "etiquetaUnidad": "Módulo 1 · Biología · OA 2",
+          "titulo": "La célula, sus organelos y especialización"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Todos los seres vivos están formados por células. Cada estructura interna cumple una tarea precisa, y la abundancia de ciertos organelos define el trabajo de cada tipo celular."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Reconocer que los tejidos están formados por células",
+            "Distinguir organismos unicelulares y pluricelulares"
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Comparar células procariontes con eucariontes animales y vegetales",
+            "Relacionar cada organelo con su función biológica",
+            "Explicar la especialización de neuronas, fibras musculares, células intestinales y vegetales"
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Teoría celular en tres ideas",
+          "parrafos": [
+            "Cada ser vivo se compone de células que constituyen su base estructural y de funcionamiento, y toda nueva célula surge a partir de otra anterior."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Procariontes frente a eucariontes",
+      "subtituloIndice": "La gran frontera evolutiva: tener o no núcleo delimitado",
+      "textoVoz": "Tanto procariontes como eucariontes comparten membrana plasmática, citoplasma, ribosomas y material genético, pero organizan su ADN de modo distinto.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Comparación estructural"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Característica",
+            "Célula procarionte (bacterias)",
+            "Célula eucarionte (animales, plantas, hongos)"
+          ],
+          "filas": [
+            [
+              "Núcleo con membrana",
+              "No posee (ADN libre en el nucleoide)",
+              "Sí posee núcleo definido que resguarda el ADN"
+            ],
+            [
+              "Organelos con membrana",
+              "No posee mitocondrias ni cloroplastos",
+              "Posee mitocondrias, retículo, Golgi y otros"
+            ],
+            [
+              "Tamaño habitual",
+              "Muy pequeña (1 a 10 micrómetros)",
+              "Mayor complejidad y tamaño (10 a 100 micrómetros)"
+            ],
+            [
+              "Estructuras comunes",
+              "Membrana plasmática, citoplasma, ribosomas y ADN",
+              "Membrana plasmática, citoplasma, ribosomas y ADN"
+            ]
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Significa que una bacteria no tiene ADN por carecer de núcleo?",
+          "respuesta": "No. Toda bacteria tiene ADN circular que dirige sus funciones, solo que se encuentra disperso en el citoplasma sin una envoltura nuclear."
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Célula eucarionte animal frente a vegetal",
+      "subtituloIndice": "Tres estructuras exclusivas que distinguen a la célula vegetal",
+      "textoVoz": "Las células vegetales comparten casi todos los organelos con las animales, pero suman pared celular, cloroplastos y una gran vacuola central.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Organelos esenciales y su trabajo"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Estructura",
+            "Función principal",
+            "Presencia"
+          ],
+          "filas": [
+            [
+              "Membrana plasmática",
+              "Regula el ingreso y salida selectiva de sustancias",
+              "Todas las células"
+            ],
+            [
+              "Núcleo",
+              "Contiene el ADN y coordina la actividad y diferenciación celular",
+              "Eucariontes"
+            ],
+            [
+              "Mitocondria",
+              "Libera energía química (ATP) mediante respiración celular",
+              "Eucariontes animal y vegetal"
+            ],
+            [
+              "Ribosomas y retículo",
+              "Sintetizan proteínas y lípidos celulares",
+              "Ribosomas en todas; retículo en eucariontes"
+            ],
+            [
+              "Aparato de Golgi",
+              "Modifica, empaqueta y distribuye proteínas hacia su destino",
+              "Eucariontes"
+            ],
+            [
+              "Cloroplastos",
+              "Realizan la fotosíntesis usando energía lumínica",
+              "Vegetales y algas"
+            ],
+            [
+              "Pared celular y vacuola central",
+              "Dan rigidez estructural y almacenan agua manteniendo turgencia",
+              "Vegetales (pared también en hongos y bacterias)"
+            ]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente en pruebas de biología",
+          "parrafos": [
+            "Creer que las células vegetales no tienen mitocondrias porque hacen fotosíntesis. Las plantas necesitan **ambos**: cloroplastos para fabricar glucosa y mitocondrias para obtener energía de ella día y noche."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Especialización celular: forma sigue a función",
+      "subtituloIndice": "Por qué una neurona no se parece a una fibra muscular",
+      "textoVoz": "Aunque todas las células de tu cuerpo tienen el mismo ADN en su núcleo, cada tipo activa distintos genes y desarrolla organelos acordes a su trabajo.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cinco células especializadas y sus rasgos"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Tipo celular",
+            "Rasgo estructural destacado",
+            "Organelos abundantes y función"
+          ],
+          "filas": [
+            [
+              "Neurona",
+              "Prolongaciones largas (axón y dendritas)",
+              "Conduce impulsos eléctricos rápidos entre zonas del cuerpo"
+            ],
+            [
+              "Fibra muscular",
+              "Forma alargada con proteínas contráctiles",
+              "Gran cantidad de **mitocondrias** por su altísimo gasto energético"
+            ],
+            [
+              "Célula intestinal (enterocito)",
+              "Microvellosidades en su membrana",
+              "Aumenta enormemente la superficie para absorber nutrientes"
+            ],
+            [
+              "Célula pancreática",
+              "Abundante retículo rugoso y aparato de Golgi",
+              "Fabrica y secreta enzimas digestivas e insulina"
+            ],
+            [
+              "Célula de raíz vegetal",
+              "Pelos radicales y sin cloroplastos",
+              "Absorbe agua y sales bajo tierra (no recibe luz solar)"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Deducir la función de una célula desconocida",
+          "enunciado": "Al microscopio observas una célula animal repleta de mitocondrias y alargada.",
+          "pasos": [
+            "La gran cantidad de mitocondrias indica un altísimo consumo de energía.",
+            "Concluyes que probablemente corresponde a una célula muscular (como la del corazón o músculo esquelético)."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "El núcleo como director de la diferenciación",
+      "subtituloIndice": "Un mismo manual genético con capítulos distintos abiertos",
+      "textoVoz": "El núcleo guarda las instrucciones completas del organismo, pero cada tejido lee solo las instrucciones necesarias para su especialidad.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Experimentos clásicos sobre el núcleo"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Si a un alga unicelular se le extrae el núcleo, la célula sobrevive pocos días sin poder regenerarse ni dividirse; si se trasplanta el núcleo de otra especie emparentada, el alga adopta la forma dictada por el nuevo núcleo. Esto demuestra que el núcleo dirige la identidad y las funciones celulares."
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Transporte a través de la membrana plasmática",
+      "subtituloIndice": "Cómo entran nutrientes y salen desechos de cada célula",
+      "textoVoz": "La membrana plasmática es semipermeable: permite el paso libre de ciertas moléculas pequeñas y controla activamente el resto.",
+      "bloques": [
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Mecanismos de intercambio celular",
+            "pie": "Sin transporte de membrana ninguna célula podría nutrirse.",
+            "nodos": [
+              {
+                "titulo": "Difusión simple",
+                "detalle": "Paso pasivo desde mayor a menor concentración sin gastar energía (ej. O₂ y CO₂)."
+              },
+              {
+                "titulo": "Ósmosis",
+                "detalle": "Movimiento de agua a través de una membrana hacia la zona con mayor concentración de solutos."
+              },
+              {
+                "titulo": "Transporte activo",
+                "detalle": "Paso en contra del gradiente que requiere energía (ATP) y proteínas transportadoras."
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Ósmosis en células vegetales",
+          "enunciado": "¿Por qué una lechuga marchita recupera firmeza al remojarla en agua pura?",
+          "pasos": [
+            "El agua ingresa por **ósmosis** al interior de las células donde hay más solutos disueltos.",
+            "La vacuola central se llena y presiona contra la pared celular devolviendo la turgencia."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Modelos celulares en la práctica científica",
+      "subtituloIndice": "Ventajas y límites de representar células con modelos",
+      "textoVoz": "Un modelo ayuda a explicar procesos invisibles al ojo humano, aunque siempre simplifica la realidad.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Evaluar un modelo de célula"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un dibujo o maqueta escolar permite visualizar la posición relativa del núcleo, la membrana y los organelos, pero tiene limitaciones: suele mostrar la célula estática y en dos dimensiones, cuando en realidad es tridimensional, microscópica y está en movimiento constante."
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Práctica nueva de Biología celular",
+      "subtituloIndice": "Resuelve las cuatro actividades sobre la célula",
+      "textoVoz": "Comprueba tu comprensión de organelos, tipos celulares y modelos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Actividades"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "1. Indica dos diferencias estructurales entre una bacteria (procarionte) y una célula de hoja de espinaca (eucarionte vegetal).",
+            "2. Explica por qué una célula de la raíz de una planta tiene pared celular y vacuola, pero carece de cloroplastos.",
+            "3. ¿Qué dos organelos esperarías encontrar muy desarrollados en una célula pancreática dedicada a secretar enzimas?",
+            "4. Un glóbulo rojo maduro en humanos pierde su núcleo para cargar más hemoglobina. ¿Por qué no puede dividirse para formar nuevos glóbulos rojos?"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Síntesis y solucionario",
+      "subtituloIndice": "Resumen del OA 2 y respuestas verificadas",
+      "textoVoz": "Revisa tus respuestas y verifica las ideas centrales antes de practicar en el Aula.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Claves para el examen"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Procariontes carecen de núcleo delimitado y organelos membranosos; eucariontes sí los poseen.",
+            "La célula vegetal suma pared celular, cloroplastos y gran vacuola central, además de conservar mitocondrias.",
+            "El núcleo almacena la mayor parte del ADN y comanda la diferenciación celular.",
+            "La forma y los organelos de cada célula especializada reflejan exactamente su función."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas de la práctica (página 8)"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Pregunta",
+            "Respuesta esperada"
+          ],
+          "filas": [
+            [
+              "1. Procarionte vs. vegetal",
+              "La bacteria no tiene núcleo con membrana ni organelos membranosos (cloroplastos/mitocondrias); la célula de espinaca sí los tiene."
+            ],
+            [
+              "2. Raíz sin cloroplastos",
+              "Porque crece bajo tierra sin luz solar, de modo que no realiza fotosíntesis; sí necesita pared y vacuola para absorber agua."
+            ],
+            [
+              "3. Célula pancreática",
+              "Retículo endoplasmático rugoso (síntesis de proteínas) y aparato de Golgi (empaquetamiento y secreción)."
+            ],
+            [
+              "4. Glóbulo rojo sin núcleo",
+              "Porque al carecer de núcleo y ADN no posee las instrucciones necesarias para reproducirse por división celular."
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}
