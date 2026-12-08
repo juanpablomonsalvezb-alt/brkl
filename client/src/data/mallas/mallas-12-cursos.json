@@ -2286,84 +2286,93 @@
       "oas": [
         {
           "oaCodigo": "OA 1",
+          "oaId": "mat-7b-oa1",
           "semestre": "S1",
           "unidad": "Módulo 1",
           "semanas": "Sem. 1–7",
-          "titulo": "Mostrar que comprenden la adición y la sustracción de números enteros",
+          "titulo": "Sumar y restar números enteros",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 3",
+          "oaId": "mat-7b-oa3",
           "semestre": "S1",
           "unidad": "Módulo 1",
           "semanas": "Sem. 1–7",
-          "titulo": "Resolver problemas que involucren la multiplicación y la división de fracciones y de decimales positivos",
+          "titulo": "Multiplicar y dividir fracciones y decimales",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 4",
+          "oaId": "mat-7b-oa4",
           "semestre": "S1",
           "unidad": "Módulo 1",
           "semanas": "Sem. 1–7",
-          "titulo": "Mostrar que comprenden el concepto de porcentaje",
+          "titulo": "Comprender y calcular porcentajes",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 6",
+          "oaId": "mat-7b-oa6",
           "semestre": "S1",
           "unidad": "Módulo 2",
           "semanas": "Sem. 8–15",
-          "titulo": "Utilizar el lenguaje algebraico para generalizar relaciones entre números, para establecer y formular",
+          "titulo": "Lenguaje algebraico y generalización",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 8",
+          "oaId": "mat-7b-oa8",
           "semestre": "S1",
           "unidad": "Módulo 2",
           "semanas": "Sem. 8–15",
-          "titulo": "Mostrar que comprenden las proporciones directas e inversas",
+          "titulo": "Proporcionalidad directa e inversa",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 11",
+          "oaId": "mat-7b-oa11",
           "semestre": "S1",
           "unidad": "Módulo 2",
           "semanas": "Sem. 8–15",
-          "titulo": "Mostrar que comprenden el círculo",
+          "titulo": "El círculo: perímetro y área",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 14",
+          "oaId": "mat-7b-oa14",
           "semestre": "S2",
           "unidad": "Módulo 3",
           "semanas": "Sem. 16–21",
-          "titulo": "Identificar puntos en el plano cartesiano, usando pares ordenados y vectores de forma concreta (juegos)",
+          "titulo": "Plano cartesiano y vectores",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 16",
+          "oaId": "mat-7b-oa16",
           "semestre": "S2",
           "unidad": "Módulo 3",
           "semanas": "Sem. 16–21",
-          "titulo": "Representar datos obtenidos en una muestra mediante tablas de frecuencias absolutas y relativas",
+          "titulo": "Muestras, tablas de frecuencia y gráficos",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 18",
+          "oaId": "mat-7b-oa18",
           "semestre": "S2",
           "unidad": "Módulo 3",
           "semanas": "Sem. 16–21",
-          "titulo": "Explicar las probabilidades de eventos obtenidos por medio de experimentos de manera manual y/o con",
+          "titulo": "Probabilidad experimental y teórica",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         }
       ]
     },

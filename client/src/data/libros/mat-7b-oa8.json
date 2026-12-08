@@ -1,0 +1,488 @@
+{
+  "id": "mat-7b-oa8",
+  "oaId": "mat-7b-oa8",
+  "curso": "7.º Básico",
+  "asignatura": "Matemática",
+  "capituloEtiqueta": "Capítulo 5 · Proporcionalidad",
+  "fuenteMineduc": "Currículum Mineduc, Matemática 7.º Básico, OA 8. Referencia: Mineduc, libro escolar del nivel.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Punto de partida",
+      "subtituloIndice": "De qué trata y qué necesitas",
+      "textoVoz": "Compararemos dos maneras en que cambian las cantidades.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "5",
+          "etiquetaUnidad": "Álgebra · OA 8",
+          "titulo": "Proporcionalidad directa e inversa"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Más panes cuestan más; más personas pintando demoran menos. Dos formas distintas de depender."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Calcular razones y cocientes.",
+            "Ubicar puntos en el plano."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Distinguir proporción directa e inversa.",
+            "Usar la constante de proporcionalidad.",
+            "Representar con tablas y gráficos."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Dos magnitudes son **proporcionales** cuando se relacionan mediante una constante fija: un cociente o un producto."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 5.1 · Dos tipos",
+            "pie": "La constante cambia de forma.",
+            "nodos": [
+              {
+                "titulo": "Directa",
+                "detalle": "y / x constante"
+              },
+              {
+                "titulo": "Inversa",
+                "detalle": "x · y constante"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "Antes de calcular, decide si al duplicar una magnitud la otra se **duplica** o se **divide por dos**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Razón y proporción",
+      "subtituloIndice": "Comparar por división",
+      "textoVoz": "Una proporción es la igualdad de dos razones.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Razón"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La **razón** entre a y b es el cociente a : b. Si hay 6 manzanas y 8 peras, la razón es 6 : 8, equivalente a 3 : 4."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En una **proporción** a/b = c/d se cumple a · d = b · c, llamado producto cruzado."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Comprobar",
+          "enunciado": "¿Es proporción 2/5 = 8/20?",
+          "pasos": [
+            "2 · 20 = 40.",
+            "5 · 8 = 40, entonces **sí**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Término desconocido",
+          "enunciado": "3/4 = x/28.",
+          "pasos": [
+            "4x = 3 · 28 = 84.",
+            "x = **21**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Invertir el orden de una razón. «Manzanas a peras» no es «peras a manzanas»."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Proporción directa",
+      "subtituloIndice": "Crecen en el mismo factor",
+      "textoVoz": "El cociente entre las magnitudes no cambia.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cociente constante"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Kilos (x)",
+            "1",
+            "2",
+            "4",
+            "11"
+          ],
+          "filas": [
+            [
+              "Precio (y)",
+              "850",
+              "1.700",
+              "3.400",
+              "9.350"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En cada columna y : x = **850**. Esa constante es el precio de un kilo y permite escribir y = 850x."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Precio",
+          "enunciado": "¿Cuánto cuestan 4 kg?",
+          "pasos": [
+            "850 · 4.",
+            "Cuestan **3.400 pesos**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Rendimiento",
+          "enunciado": "Un auto recorre 450 km con 3 estanques pequeños iguales.",
+          "pasos": [
+            "450 : 3 = 150 km cada uno.",
+            "Con 5 recorre **750 km**."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Forma general",
+          "parrafos": [
+            "y = k · x, donde k es la constante de proporcionalidad."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Gráfico directo",
+      "subtituloIndice": "Recta desde el origen",
+      "textoVoz": "Una proporción directa se ve como una recta que parte en (0, 0).",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "En el plano"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "plano_cartesiano",
+            "rotulo": "Figura 5.2 · y = 2x",
+            "pie": "Los puntos se alinean con el origen.",
+            "rango": 8,
+            "puntos": [
+              {
+                "x": 1,
+                "y": 2,
+                "etiqueta": "A"
+              },
+              {
+                "x": 2,
+                "y": 4,
+                "etiqueta": "B"
+              },
+              {
+                "x": 3,
+                "y": 6,
+                "etiqueta": "C"
+              }
+            ],
+            "recta": {
+              "pendiente": 2,
+              "intercepto": 0,
+              "etiqueta": "y = 2x"
+            }
+          }
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Si no hay horas trabajadas, no hay piezas: por eso la recta pasa por el **origen**."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Leer la constante",
+          "enunciado": "El punto (3, 6) pertenece a una directa.",
+          "pasos": [
+            "k = 6 : 3.",
+            "La constante es **2**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Creer que toda recta es proporcional. Si no pasa por (0, 0), no lo es."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Proporción inversa",
+      "subtituloIndice": "Una sube y la otra baja",
+      "textoVoz": "El producto entre las magnitudes no cambia.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Producto constante"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Personas (x)",
+            "1",
+            "2",
+            "3",
+            "6"
+          ],
+          "filas": [
+            [
+              "Días (y)",
+              "24",
+              "12",
+              "8",
+              "4"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En cada columna x · y = **24**: es el trabajo total medido en días de una persona."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Obreros",
+          "enunciado": "6 personas tardan 20 días. ¿Cuánto demoran 8 al mismo ritmo?",
+          "pasos": [
+            "Constante: 6 · 20 = 120.",
+            "120 : 8 = **15 días**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 7 · Velocidad",
+          "enunciado": "A 120 km/h el viaje dura 1 hora. ¿Cuánto a 60 km/h?",
+          "pasos": [
+            "Distancia: 120 km.",
+            "120 : 60 = **2 horas**."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Forma general",
+          "parrafos": [
+            "x · y = k, o bien y = k / x."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Gráfico inverso",
+      "subtituloIndice": "Una curva",
+      "textoVoz": "La proporción inversa se representa con una curva decreciente.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "En el plano"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "plano_cartesiano",
+            "rotulo": "Figura 5.3 · x · y = 8",
+            "pie": "La curva baja sin tocar los ejes.",
+            "rango": 10,
+            "puntos": [
+              {
+                "x": 1,
+                "y": 8,
+                "etiqueta": "A"
+              },
+              {
+                "x": 2,
+                "y": 4,
+                "etiqueta": "B"
+              },
+              {
+                "x": 4,
+                "y": 2,
+                "etiqueta": "C"
+              },
+              {
+                "x": 8,
+                "y": 1,
+                "etiqueta": "D"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La curva se llama **hipérbola**: se acerca a los ejes, pero ninguna magnitud llega a ser cero."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 8 · Reconocer",
+          "enunciado": "Puntos (2, 12), (3, 8), (4, 6).",
+          "pasos": [
+            "Productos: 24, 24 y 24.",
+            "Es proporción **inversa**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 9 · No proporcional",
+          "enunciado": "Edad 10 y estatura 140; edad 20 y estatura 170.",
+          "pasos": [
+            "Cocientes distintos y productos distintos.",
+            "**No** hay proporcionalidad."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Resolver problemas",
+      "subtituloIndice": "Elegir el modelo",
+      "textoVoz": "Primero se identifica la relación y después se calcula.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Pasos"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Nombra las dos magnitudes.",
+            "Pregunta qué ocurre al duplicar una.",
+            "Halla la constante con los datos conocidos.",
+            "Usa la constante para el dato pedido."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 10 · Llaves",
+          "enunciado": "12 llaves llenan un estanque en 10 horas. ¿Y 15 llaves?",
+          "pasos": [
+            "Inversa: 12 · 10 = 120.",
+            "120 : 15 = **8 horas**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 11 · Copias",
+          "enunciado": "3 máquinas iguales hacen 24 piezas por minuto. Se quiere saber cuántas hacen 5.",
+          "pasos": [
+            "Directa: 24 : 3 = 8 piezas por máquina.",
+            "Con 5 máquinas son **40 piezas**."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Al duplicar x",
+            "Tipo"
+          ],
+          "filas": [
+            [
+              "y se duplica",
+              "Directa"
+            ],
+            [
+              "y queda a la mitad",
+              "Inversa"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Síntesis",
+      "subtituloIndice": "Lo esencial del capítulo",
+      "textoVoz": "Repasa constantes y gráficos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Para recordar"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Tipo",
+            "Constante",
+            "Gráfico"
+          ],
+          "filas": [
+            [
+              "Directa",
+              "y : x",
+              "Recta por el origen"
+            ],
+            [
+              "Inversa",
+              "x · y",
+              "Curva decreciente"
+            ]
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 5.4 · Decisión",
+            "pie": "Tres pasos antes de operar.",
+            "pasos": [
+              {
+                "etiqueta": "Magnitudes",
+                "expresion": "identificar",
+                "detalle": "unidades"
+              },
+              {
+                "etiqueta": "Tipo",
+                "expresion": "directa o inversa",
+                "detalle": "probar con el doble"
+              },
+              {
+                "etiqueta": "Constante",
+                "expresion": "k",
+                "detalle": "calcular"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Meta",
+          "parrafos": [
+            "Comprueba que el resultado crezca o disminuya como esperas."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia para el OA 8. Alcance contrastado con el material Mineduc del nivel."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,541 @@
+{
+  "id": "mat-7b-oa14",
+  "oaId": "mat-7b-oa14",
+  "curso": "7.º Básico",
+  "asignatura": "Matemática",
+  "capituloEtiqueta": "Capítulo 7 · Plano y vectores",
+  "fuenteMineduc": "Currículum Mineduc, Matemática 7.º Básico, OA 14. Referencia: Mineduc, libro escolar del nivel.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Punto de partida",
+      "subtituloIndice": "De qué trata y qué necesitas",
+      "textoVoz": "Aprenderás a ubicar puntos y describir movimientos.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "7",
+          "etiquetaUnidad": "Geometría · OA 14",
+          "titulo": "Plano cartesiano y vectores"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Para decir dónde está algo y hacia dónde se mueve bastan dos números ordenados."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Ubicar enteros en la recta.",
+            "Sumar y restar enteros."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Ubicar puntos en cuatro cuadrantes.",
+            "Describir desplazamientos con vectores.",
+            "Trasladar puntos y figuras."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El **plano cartesiano** se forma con dos rectas numéricas perpendiculares que se cruzan en el **origen** (0, 0)."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "plano_cartesiano",
+            "rotulo": "Figura 7.1 · Ejes",
+            "pie": "La horizontal es x y la vertical es y.",
+            "rango": 5,
+            "puntos": [
+              {
+                "x": 0,
+                "y": 0,
+                "etiqueta": "O"
+              },
+              {
+                "x": 3,
+                "y": 2,
+                "etiqueta": "P"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "Un par ordenado indica primero cuánto en **horizontal** y luego cuánto en **vertical**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Pares ordenados",
+      "subtituloIndice": "El orden importa",
+      "textoVoz": "(x, y) no es lo mismo que (y, x).",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cómo ubicar"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Parte del origen.",
+            "Avanza x unidades: derecha si es positivo, izquierda si es negativo.",
+            "Desde ahí sube si y es positivo o baja si es negativo.",
+            "Marca el punto y ponle nombre."
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "plano_cartesiano",
+            "rotulo": "Figura 7.2 · Cambiar el orden",
+            "pie": "A y B usan las mismas cifras en distinto orden.",
+            "rango": 5,
+            "puntos": [
+              {
+                "x": 4,
+                "y": 1,
+                "etiqueta": "A (4, 1)"
+              },
+              {
+                "x": 1,
+                "y": 4,
+                "etiqueta": "B (1, 4)"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Ubicar",
+          "enunciado": "El punto C (-3, 2).",
+          "pasos": [
+            "Tres unidades a la izquierda.",
+            "Dos unidades arriba."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Moverse primero en vertical. La primera coordenada siempre es horizontal."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Cuadrantes",
+      "subtituloIndice": "Cuatro regiones",
+      "textoVoz": "Los signos de las coordenadas indican el cuadrante.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Mapa de signos"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Cuadrante",
+            "Signo de x",
+            "Signo de y",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              "I",
+              "+",
+              "+",
+              "(2, 3)"
+            ],
+            [
+              "II",
+              "-",
+              "+",
+              "(-2, 3)"
+            ],
+            [
+              "III",
+              "-",
+              "-",
+              "(-2, -3)"
+            ],
+            [
+              "IV",
+              "+",
+              "-",
+              "(2, -3)"
+            ]
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "plano_cartesiano",
+            "rotulo": "Figura 7.3 · Un punto por cuadrante",
+            "pie": "Se recorren contra las agujas del reloj.",
+            "rango": 5,
+            "puntos": [
+              {
+                "x": 2,
+                "y": 3,
+                "etiqueta": "I"
+              },
+              {
+                "x": -2,
+                "y": 3,
+                "etiqueta": "II"
+              },
+              {
+                "x": -2,
+                "y": -3,
+                "etiqueta": "III"
+              },
+              {
+                "x": 2,
+                "y": -3,
+                "etiqueta": "IV"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Sobre un eje",
+          "enunciado": "El punto (0, -4).",
+          "pasos": [
+            "No se mueve en horizontal.",
+            "Está sobre el eje y, sin cuadrante."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Ejes",
+          "parrafos": [
+            "Si y = 0 el punto está en el eje x; si x = 0, en el eje y."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Vectores",
+      "subtituloIndice": "Flechas con dirección",
+      "textoVoz": "Un vector indica cuánto y hacia dónde moverse.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Qué es un vector"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un **vector** es un segmento orientado. Tiene **módulo** (longitud), **dirección** (la inclinación de su recta) y **sentido** (hacia dónde apunta la flecha)."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Se anota con sus componentes: v = (a, b), donde a es el cambio horizontal y b el vertical."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 7.4 · Leer componentes",
+            "pie": "Los signos indican el sentido.",
+            "nodos": [
+              {
+                "titulo": "a positivo",
+                "detalle": "derecha"
+              },
+              {
+                "titulo": "a negativo",
+                "detalle": "izquierda"
+              },
+              {
+                "titulo": "b positivo",
+                "detalle": "arriba"
+              },
+              {
+                "titulo": "b negativo",
+                "detalle": "abajo"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Leer",
+          "enunciado": "El vector (-4, 2).",
+          "pasos": [
+            "Cuatro unidades a la izquierda.",
+            "Dos unidades hacia arriba."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Confundir un vector con un punto. El vector describe un cambio, no una posición."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Del punto A al punto B",
+      "subtituloIndice": "Restar coordenadas",
+      "textoVoz": "El vector desplazamiento es final menos inicial.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Regla"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Para ir de A (x₁, y₁) a B (x₂, y₂) se usa v = (x₂ - x₁, y₂ - y₁)."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Positivo",
+          "enunciado": "De (1, 3) a (4, -2).",
+          "pasos": [
+            "x: 4 - 1 = 3.",
+            "y: -2 - 3 = -5, entonces v = **(3, -5)**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Con negativos",
+          "enunciado": "De (3, 2) a (-1, 4).",
+          "pasos": [
+            "x: -1 - 3 = -4.",
+            "y: 4 - 2 = 2, entonces v = **(-4, 2)**."
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "plano_cartesiano",
+            "rotulo": "Figura 7.5 · De A a B",
+            "pie": "El movimiento va desde A hacia B.",
+            "rango": 5,
+            "puntos": [
+              {
+                "x": 1,
+                "y": 3,
+                "etiqueta": "A"
+              },
+              {
+                "x": 4,
+                "y": -2,
+                "etiqueta": "B"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Restar inicial menos final: se obtiene el vector de sentido contrario."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Trasladar puntos",
+      "subtituloIndice": "Sumar componentes",
+      "textoVoz": "La imagen se obtiene sumando el vector al punto.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Punto más vector"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Un punto",
+          "enunciado": "Trasladar P (2, 1) con v = (3, 4).",
+          "pasos": [
+            "x: 2 + 3 = 5.",
+            "y: 1 + 4 = 5, imagen **(5, 5)**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 7 · Con signo negativo",
+          "enunciado": "Trasladar (-3, 2) con v = (5, -6).",
+          "pasos": [
+            "x: -3 + 5 = 2.",
+            "y: 2 - 6 = -4, imagen **(2, -4)**."
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 7.6 · Traslación",
+            "pie": "Cada coordenada por separado.",
+            "pasos": [
+              {
+                "etiqueta": "Punto",
+                "expresion": "(2, 1)",
+                "detalle": "inicial"
+              },
+              {
+                "etiqueta": "Vector",
+                "expresion": "(3, 4)",
+                "detalle": "movimiento"
+              },
+              {
+                "etiqueta": "Imagen",
+                "expresion": "(5, 5)",
+                "detalle": "final"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Imagen",
+          "parrafos": [
+            "El punto de llegada se nombra con apóstrofo: P pasa a P′."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Trasladar figuras",
+      "subtituloIndice": "Mismo vector para todos",
+      "textoVoz": "La figura conserva forma y tamaño.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Triángulos y más"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Trasladar una figura es aplicar **el mismo vector** a cada vértice. No gira, no se estira ni cambia de orientación."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Vértice",
+            "Original",
+            "Con (4, 1)"
+          ],
+          "filas": [
+            [
+              "A",
+              "(-3, 0)",
+              "(1, 1)"
+            ],
+            [
+              "B",
+              "(-1, 0)",
+              "(3, 1)"
+            ],
+            [
+              "C",
+              "(-2, 2)",
+              "(2, 3)"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 8 · Comprobar",
+          "enunciado": "La base AB antes y después.",
+          "pasos": [
+            "Antes mide 2 unidades.",
+            "Después, de (1, 1) a (3, 1), también mide 2."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 9 · Dos traslados",
+          "enunciado": "Primero (2, 0) y luego (1, -3).",
+          "pasos": [
+            "Se suman los vectores.",
+            "Equivale a un solo vector **(3, -3)**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Síntesis",
+      "subtituloIndice": "Lo esencial del capítulo",
+      "textoVoz": "Repasa pares, cuadrantes y vectores.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Para recordar"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Idea",
+            "Clave"
+          ],
+          "filas": [
+            [
+              "Par ordenado",
+              "Horizontal y después vertical"
+            ],
+            [
+              "Vector de A a B",
+              "Final menos inicial"
+            ],
+            [
+              "Traslación",
+              "Punto más vector"
+            ],
+            [
+              "Figura",
+              "Mismo vector a cada vértice"
+            ]
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 7.7 · Mapa",
+            "pie": "Tres habilidades.",
+            "nodos": [
+              {
+                "titulo": "Ubicar",
+                "detalle": "pares"
+              },
+              {
+                "titulo": "Describir",
+                "detalle": "vectores"
+              },
+              {
+                "titulo": "Mover",
+                "detalle": "traslaciones"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Meta",
+          "parrafos": [
+            "Dibuja siempre: el gráfico delata un signo equivocado."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia para el OA 14. Alcance contrastado con el material Mineduc del nivel."
+        }
+      ]
+    }
+  ]
+}

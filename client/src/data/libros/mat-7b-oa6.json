@@ -1,0 +1,531 @@
+{
+  "id": "mat-7b-oa6",
+  "oaId": "mat-7b-oa6",
+  "curso": "7.º Básico",
+  "asignatura": "Matemática",
+  "capituloEtiqueta": "Capítulo 4 · Álgebra",
+  "fuenteMineduc": "Currículum Mineduc, Matemática 7.º Básico, OA 6. Referencia: Mineduc, libro escolar del nivel.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Punto de partida",
+      "subtituloIndice": "De qué trata y qué necesitas",
+      "textoVoz": "Usaremos letras para describir relaciones entre números.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "4",
+          "etiquetaUnidad": "Álgebra · OA 6",
+          "titulo": "Lenguaje algebraico y generalización"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Una sola expresión puede resumir infinitos cálculos parecidos. Esa es la fuerza de usar letras."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Operar con números.",
+            "Reconocer secuencias simples."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Traducir frases a expresiones.",
+            "Describir patrones con una regla.",
+            "Reducir términos semejantes."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En álgebra una **letra** representa un número que puede variar o que aún no conocemos."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 4.1 · De palabras a símbolos",
+            "pie": "Tres niveles de la misma idea.",
+            "pasos": [
+              {
+                "etiqueta": "Frase",
+                "expresion": "el doble de un número",
+                "detalle": "lenguaje diario"
+              },
+              {
+                "etiqueta": "Letra",
+                "expresion": "n",
+                "detalle": "el número"
+              },
+              {
+                "etiqueta": "Expresión",
+                "expresion": "2n",
+                "detalle": "lenguaje algebraico"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Idea central",
+          "parrafos": [
+            "Generalizar es pasar de **varios casos** a una regla que sirve para todos."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Vocabulario",
+      "subtituloIndice": "Partes de una expresión",
+      "textoVoz": "Cada término tiene un coeficiente y una parte literal.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Anatomía de 3x + 5"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Parte",
+            "En 3x + 5",
+            "Qué es"
+          ],
+          "filas": [
+            [
+              "Término",
+              "3x y 5",
+              "Sumandos separados"
+            ],
+            [
+              "Coeficiente",
+              "3",
+              "Número que multiplica"
+            ],
+            [
+              "Variable",
+              "x",
+              "Letra"
+            ],
+            [
+              "Constante",
+              "5",
+              "Número solo"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Entre número y letra no se escribe el punto: 3 · x se anota **3x**, y 1 · x se anota simplemente x."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Identificar",
+          "enunciado": "En 7a - 2b + 9.",
+          "pasos": [
+            "Términos: 7a, -2b y 9.",
+            "Coeficientes 7 y -2; constante **9**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Leer 3x como treinta y tantos. Es una multiplicación: tres veces x."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Traducir",
+      "subtituloIndice": "De frases a símbolos",
+      "textoVoz": "Fíjate en el orden de las operaciones que describe la frase.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Diccionario básico"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Frase",
+            "Expresión"
+          ],
+          "filas": [
+            [
+              "Un número aumentado en 4",
+              "n + 4"
+            ],
+            [
+              "Un número disminuido en 4",
+              "n - 4"
+            ],
+            [
+              "El triple de un número",
+              "3n"
+            ],
+            [
+              "La mitad de un número",
+              "n/2"
+            ],
+            [
+              "El cuadrado de un número",
+              "n²"
+            ],
+            [
+              "El sucesor de un número",
+              "n + 1"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Doble de una suma",
+          "enunciado": "El doble de la suma entre a y 5.",
+          "pasos": [
+            "Primero la suma: (a + 5).",
+            "Luego el doble: **2(a + 5)**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Suma de un doble",
+          "enunciado": "La suma entre el doble de a y 5.",
+          "pasos": [
+            "Primero el doble: 2a.",
+            "Después se suma: **2a + 5**."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Paréntesis",
+          "parrafos": [
+            "Indican qué se calcula antes. Cambiarlos cambia el significado."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Valorizar",
+      "subtituloIndice": "Reemplazar la letra",
+      "textoVoz": "Al sustituir la variable por un número, la expresión toma un valor.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Calcular el valor"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Sustituye cada letra por el número, usando paréntesis.",
+            "Resuelve multiplicaciones y divisiones.",
+            "Resuelve sumas y restas."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Una variable",
+          "enunciado": "3n + 1 cuando n = 7.",
+          "pasos": [
+            "3 · 7 + 1.",
+            "El valor es **22**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Dos variables",
+          "enunciado": "El perímetro 2(l + a) con l = 8 y a = 5.",
+          "pasos": [
+            "2 · (8 + 5).",
+            "El perímetro es **26**."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "n",
+            "3n + 1"
+          ],
+          "filas": [
+            [
+              "1",
+              "4"
+            ],
+            [
+              "2",
+              "7"
+            ],
+            [
+              "3",
+              "10"
+            ],
+            [
+              "7",
+              "22"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Patrones",
+      "subtituloIndice": "Encontrar la regla",
+      "textoVoz": "Se observa cuánto cambia una secuencia de una posición a la siguiente.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "De los casos a la fórmula"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Con fósforos se arman cuadrados en fila: el primero usa 4 y cada nuevo cuadrado agrega **3**."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Cuadrados (n)",
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "filas": [
+            [
+              "Fósforos",
+              "4",
+              "7",
+              "10",
+              "13"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Regla",
+          "enunciado": "Buscar la expresión para n cuadrados.",
+          "pasos": [
+            "La secuencia sube de 3 en 3: aparece 3n.",
+            "Para que n = 1 dé 4 falta 1: **3n + 1**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 7 · Otra secuencia",
+          "enunciado": "Valores 8, 13, 18, 23.",
+          "pasos": [
+            "Sube de 5 en 5: 5n.",
+            "Como 5 · 1 = 5, falta 3: **5n + 3**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Probar la regla solo con la primera posición. Verifica al menos dos o tres."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Términos semejantes",
+      "subtituloIndice": "Reducir expresiones",
+      "textoVoz": "Solo se juntan términos con la misma parte literal.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Qué se puede sumar"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Son **semejantes** los términos que tienen las mismas letras con los mismos exponentes. Se suman sus coeficientes y la parte literal se mantiene."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 8 · Una letra",
+          "enunciado": "5x + 2x - 3x.",
+          "pasos": [
+            "Coeficientes: 5 + 2 - 3 = 4.",
+            "Resultado: **4x**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 9 · Dos letras",
+          "enunciado": "6a + 4b - 2a + b.",
+          "pasos": [
+            "Con a: 4a. Con b: 5b.",
+            "Resultado: **4a + 5b**."
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 4.2 · Agrupar",
+            "pie": "Cada familia por separado.",
+            "nodos": [
+              {
+                "titulo": "Con x",
+                "detalle": "3x y 8x"
+              },
+              {
+                "titulo": "Con y",
+                "detalle": "2y y -y"
+              },
+              {
+                "titulo": "Solo números",
+                "detalle": "4 y -9"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Escribir 4a + 5b como 9ab. Son términos distintos."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Fórmulas",
+      "subtituloIndice": "Relaciones que se repiten",
+      "textoVoz": "Las fórmulas de geometría son generalizaciones algebraicas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Álgebra conocida"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Situación",
+            "Expresión"
+          ],
+          "filas": [
+            [
+              "Perímetro de cuadrado de lado a",
+              "4a"
+            ],
+            [
+              "Área de rectángulo",
+              "b · h"
+            ],
+            [
+              "Número par",
+              "2n"
+            ],
+            [
+              "Número impar",
+              "2n + 1"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 10 · Tarifa",
+          "enunciado": "Un taxi ficticio cobra 400 pesos fijos más 150 por cada tramo t.",
+          "pasos": [
+            "Expresión: 400 + 150t.",
+            "Con t = 10 se pagan **1.900 pesos**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 11 · Propiedad",
+          "enunciado": "Sumar en cualquier orden.",
+          "pasos": [
+            "Con números: 3 + 4 = 4 + 3.",
+            "En general: **a + b = b + a**."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Poder de la letra",
+          "parrafos": [
+            "Una igualdad escrita con letras afirma algo para todos los números."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Síntesis",
+      "subtituloIndice": "Lo esencial del capítulo",
+      "textoVoz": "Repasa traducción, valorización y reducción.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Para recordar"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Acción",
+            "Clave"
+          ],
+          "filas": [
+            [
+              "Traducir",
+              "Respetar el orden de la frase"
+            ],
+            [
+              "Valorizar",
+              "Sustituir con paréntesis"
+            ],
+            [
+              "Generalizar",
+              "Mirar cuánto cambia"
+            ],
+            [
+              "Reducir",
+              "Solo semejantes"
+            ]
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 4.3 · Descubrir una regla",
+            "pie": "Observa, propone y comprueba.",
+            "pasos": [
+              {
+                "etiqueta": "Observa",
+                "expresion": "casos",
+                "detalle": "tabla"
+              },
+              {
+                "etiqueta": "Propone",
+                "expresion": "expresión",
+                "detalle": "letra n"
+              },
+              {
+                "etiqueta": "Comprueba",
+                "expresion": "otro caso",
+                "detalle": "verificación"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Meta",
+          "parrafos": [
+            "Toda regla propuesta se prueba con un caso que no usaste para crearla."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia para el OA 6. Alcance contrastado con el material Mineduc del nivel."
+        }
+      ]
+    }
+  ]
+}
