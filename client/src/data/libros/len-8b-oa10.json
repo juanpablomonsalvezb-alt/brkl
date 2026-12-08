@@ -1,0 +1,332 @@
+{
+  "id": "len-8b-oa10",
+  "oaId": "len-8b-oa10",
+  "curso": "8.º Básico",
+  "asignatura": "Lengua y Literatura",
+  "capituloEtiqueta": "Capítulo 5 · Medios de comunicación",
+  "fuenteMineduc": "Referencia: Lengua y Literatura 8.º básico, texto del estudiante (Mineduc), guía docente (tomos 1 y 2), texto Santillana y temario oficial de exámenes libres. Redacción, fragmentos modelo y ejercicios propios.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Leer los medios de comunicación con criterio",
+      "subtituloIndice": "Noticias, reportajes, publicidad y redes sociales",
+      "textoVoz": "En este capítulo aprenderás a evaluar propósitos explícitos e implícitos, suficiencia de información, recursos gráficos y comparación de fuentes.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "5",
+          "etiquetaUnidad": "Módulo 2 · Medios de comunicación · OA 10",
+          "titulo": "Evaluación crítica de textos mediáticos"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Cada día nos informamos a través de noticias, reportajes, avisos y redes sociales. Leerlos críticamente significa revisar qué dicen, qué omiten y cómo usan las imágenes."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Reconocer las partes de una noticia y la diferencia hecho-opinión",
+            "Interpretar gráficos y tablas simples"
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Distinguir propósitos explícitos e implícitos en textos mediáticos",
+            "Detectar estereotipos, prejuicios y falta de información suficiente",
+            "Evaluar imágenes, gráficos y comparar cómo dos fuentes cubren un mismo hecho"
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Ningún medio es un espejo neutral: al elegir un titular, una fotografía o una cifra, cada emisor construye una mirada particular sobre la realidad."
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Propósitos explícitos e implícitos",
+      "subtituloIndice": "Lo que el texto declara abiertamente y lo que busca entre líneas",
+      "textoVoz": "Un texto mediático puede declarar un propósito informativo mientras persigue una intención persuasiva o comercial.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Dos niveles de intención comunicativa"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Nivel",
+            "Definición",
+            "Ejemplo concreto"
+          ],
+          "filas": [
+            [
+              "Propósito explícito",
+              "Finalidad declarada directamente en el formato o mensaje",
+              "Un artículo en redes titulado '5 consejos para hidratarte al correr' informa hábitos de salud."
+            ],
+            [
+              "Propósito implícito",
+              "Intención no declarada que se deduce por pistas (marca, tono, omisiones)",
+              "Al final solo muestra botellas de una marca patrocinadora: busca vender ese producto."
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Detectar propósito implícito",
+          "enunciado": "Un aviso muestra a jóvenes exitosos usando una mochila costosa con el lema 'Lidera tu año escolar'.",
+          "pasos": [
+            "Propósito explícito: presentar características de una mochila.",
+            "Propósito implícito: asociar el éxito académico y social con comprar esa marca específica."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Suficiencia de información y verificación",
+      "subtituloIndice": "Preguntarse qué datos faltan para confiar en una noticia",
+      "textoVoz": "Un texto puede no mentir abiertamente, pero resultar insuficiente si omite fuentes, fechas o contexto clave.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Checklist de suficiencia informativa"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "**¿Responde las preguntas básicas?** Qué ocurrió, quiénes participan, cuándo, dónde y por qué.",
+            "**¿Cita fuentes verificables?** Instituciones, personas identificadas o documentos públicos (no solo 'dicen en redes').",
+            "**¿Entrega contexto completo?** Por ejemplo, si menciona un porcentaje, ¿indica sobre cuántos casos se calculó?",
+            "**¿Incluye más de una mirada?** En temas polémicos, ¿escucha a las distintas partes involucradas?"
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Cuidado con titulares virales sin fuente",
+          "parrafos": [
+            "Un titular llamativo en redes sociales sin fecha, sin autor y sin fuente comprobable es insuficiente para informar un hecho."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Estereotipos y prejuicios en publicidad y medios",
+      "subtituloIndice": "Reconocer simplificaciones que refuerzan desigualdades",
+      "textoVoz": "La publicidad y algunas notas reproducen estereotipos de género, edad, origen o aspecto físico.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Tipos frecuentes de estereotipos mediáticos"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Ámbito",
+            "Ejemplo de estereotipo frecuente",
+            "Cómo cuestionarlo"
+          ],
+          "filas": [
+            [
+              "Género",
+              "Mostrar solo mujeres en avisos de limpieza y solo hombres en tecnología",
+              "Revisar si el rol representado excluye artificialmente a otras personas"
+            ],
+            [
+              "Edad",
+              "Retratar siempre a adolescentes como irresponsables o a adultos mayores como incapaces",
+              "Contrastar con la diversidad real de cada grupo etario"
+            ],
+            [
+              "Territorio / origen",
+              "Asociar un acento o región únicamente a humor o atraso",
+              "Exigir representación respetuosa y contextualizada"
+            ]
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué la publicidad recurre con tanta frecuencia a estereotipos?",
+          "respuesta": "Porque en pocos segundos busca atajos visuales rápidos, aunque eso simplifique en exceso y refuerce prejuicios sociales."
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Función de imágenes, gráficos, tablas y mapas",
+      "subtituloIndice": "Cómo interactúa lo visual con el texto escrito",
+      "textoVoz": "En los medios modernos el sentido nace de la combinación entre palabras y recursos gráficos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Evaluar la relación texto-recurso visual"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un gráfico, mapa o fotografía puede cumplir tres funciones: **complementar** (agrega datos nuevos), **ejemplificar** (ilustra lo dicho) o **enfatizar emocionalmente** (orienta la reacción del lector). Evalúa siempre si la imagen corresponde realmente al hecho y si el gráfico mantiene escalas honestas."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Evaluar un mapa en un reportaje",
+          "enunciado": "Un reportaje sobre sequía en la zona central incluye un mapa con colores por comuna y una tabla de milímetros de lluvia caídos en los últimos cinco años.",
+          "pasos": [
+            "Función: el mapa permite ubicar geográficamente las zonas más afectadas y la tabla aporta evidencia cuantitativa que el texto resume.",
+            "Con esta revisión confirmamos la coherencia con el propósito del texto."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Comparar dos fuentes sobre un mismo hecho",
+      "subtituloIndice": "Mismo acontecimiento, distinto enfoque y énfasis",
+      "textoVoz": "Contrastar dos medios sobre una misma noticia revela cómo el titular, el vocabulario y la selección de datos moldean la percepción.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejemplo comparativo de cobertura"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Aspecto comparado",
+            "Medio A",
+            "Medio B"
+          ],
+          "filas": [
+            [
+              "Titular",
+              "Nuevo paseo peatonal revitaliza el centro histórico",
+              "Cierre vehicular en el centro genera congestión en hora punta"
+            ],
+            [
+              "Dato destacado",
+              "Aumentó en 30 % el flujo de caminantes y familias",
+              "Conductores reportan 12 minutos extra en sus traslados"
+            ],
+            [
+              "Enfoque",
+              "Prioriza beneficio urbano y peatonal",
+              "Prioriza impacto en tránsito automovilístico"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Ninguno de los dos medios inventó el hecho, pero cada uno seleccionó un ángulo distinto. Leer ambas fuentes te da una comprensión mucho más completa."
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Análisis integrado de una publicación mediática",
+      "subtituloIndice": "Evaluar suficiencia, enfoque y propósito",
+      "textoVoz": "Observa cómo se aplica el protocolo crítico a una nota breve.",
+      "bloques": [
+        {
+          "tipo": "recuadro",
+          "titulo": "Publicación modelo · ¡El nuevo jugo que duplica tu energía escolar!",
+          "parrafos": [
+            "Estudiantes de todo el país ya prefieren el jugo RayoAzul antes de estudiar. En un video con miles de reproducciones, un famoso jugador afirma que le da energía instantánea. ¡No te quedes atrás y pruébalo en el recreo!"
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Evaluación crítica",
+          "enunciado": "Evalúa propósito, hechos vs. opiniones y suficiencia de información.",
+          "pasos": [
+            "Propósito explícito: recomendar una bebida; implícito: persuadir mediante presión social ('no te quedes atrás').",
+            "Suficiencia: muy baja; no entrega tabla nutricional, azúcar ni estudios que respalden que 'duplique la energía'."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Práctica de análisis de medios",
+      "subtituloIndice": "Compara las dos notas y responde las cuatro preguntas",
+      "textoVoz": "Aplica todas las herramientas del capítulo en un caso real simulado.",
+      "bloques": [
+        {
+          "tipo": "recuadro",
+          "titulo": "Nota 1 (Diario local) · Escuelas amplían talleres deportivos",
+          "parrafos": [
+            "Este lunes la municipalidad informó que 14 escuelas públicas sumarán dos horas semanales de básquetbol y atletismo desde abril, beneficiando a 1 200 estudiantes. La medida incluye una tabla comparativa con el aumento de actividad física escolar."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Nota 2 (Red social vecinal) · ¿Deporte sin camarines nuevos?",
+          "parrafos": [
+            "Muy lindo anunciar más talleres deportivos, pero nadie dice que al menos tres gimnasios tienen duchas en mal estado desde el año pasado. Ojalá reparen la infraestructura antes de tomarse fotos inaugurando nada."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Actividades"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "1. ¿Cuál es el hecho común que abordan ambas publicaciones y en qué se diferencia su enfoque?",
+            "2. Identifica una expresión de **hecho** en la Nota 1 y una de **opinión** en la Nota 2.",
+            "3. ¿Qué función cumple la tabla mencionada en la Nota 1?",
+            "4. ¿Qué información faltaría en la Nota 2 para evaluar con mayor solidez su reclamo?"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Síntesis y solucionario",
+      "subtituloIndice": "Resumen del OA 10 y respuestas verificadas",
+      "textoVoz": "Revisa tus respuestas y consolida tu lectura crítica de medios.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Claves para el examen"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Distingue **propósito explícito** (lo declarado) de **propósito implícito** (intención oculta o comercial).",
+            "Separa hechos verificables de opiniones y detecta **estereotipos** o prejuicios.",
+            "Evalúa la **suficiencia de la información**: fuentes, datos, fechas y diversidad de miradas.",
+            "Analiza cómo imágenes, gráficos y tablas complementan o condicionan el texto, y compara distintas fuentes sobre un mismo hecho."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas de la práctica (página 8)"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Pregunta",
+            "Respuesta esperada"
+          ],
+          "filas": [
+            [
+              "1. Hecho y enfoque",
+              "Hecho común: ampliación de talleres deportivos en escuelas públicas. Nota 1 destaca la cobertura y cifras; Nota 2 enfatiza carencias de infraestructura."
+            ],
+            [
+              "2. Hecho y opinión",
+              "Hecho (Nota 1): 14 escuelas sumarán dos horas semanales para 1 200 estudiantes. Opinión (Nota 2): 'Muy lindo anunciar...' / 'Ojalá reparen...'."
+            ],
+            [
+              "3. Función de la tabla",
+              "Complementar y respaldar con datos comparativos el impacto esperado en actividad física escolar."
+            ],
+            [
+              "4. Suficiencia",
+              "Nombrar específicamente qué escuelas presentan fallas, cuándo se reportaron y si existe respuesta oficial o presupuesto de reparación."
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}
