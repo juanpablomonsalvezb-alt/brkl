@@ -1,0 +1,454 @@
+{
+  "id": "ing-8b-oa9",
+  "oaId": "ing-8b-oa9",
+  "curso": "8.º Básico",
+  "asignatura": "Inglés",
+  "capituloEtiqueta": "Chapter 1 · Reading Strategies",
+  "fuenteMineduc": "Referencia: Inglés 8.º básico, textos del estudiante y cuaderno de actividades (Mineduc, líneas INGBC e INGPC), guías docentes y temario oficial de exámenes libres. Redacción, ejemplos y ejercicios propios.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Leer textos del mundo actual",
+      "subtituloIndice": "De qué trata este capítulo y qué lograrás",
+      "textoVoz": "En octavo básico leerás textos breves sobre tecnología, viajes, culturas y medioambiente para captar su tema central y sus datos exactos.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "1",
+          "etiquetaUnidad": "Módulo 1 · Comprensión lectora",
+          "titulo": "Ideas generales e información explícita"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Aprenderás a comprender textos adaptados y auténticos en inglés sobre temas actuales, extraer datos puntuales, resumir lo leído y expresar tu postura con claridad."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Identificar el tema general con **skimming**",
+            "Ubicar datos clave con **scanning** y *wh-questions*"
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Resumir un texto breve en 3 o 4 oraciones propias",
+            "Completar tablas y esquemas con información explícita",
+            "Expresar acuerdo o desacuerdo con fundamentos"
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Leer en inglés no significa traducir palabra por palabra. En textos digitales o impresos sobre **tecnología**, **culturas del mundo**, **viajes** o **cuidado del planeta**, primero miras el panorama completo y luego buscas los datos precisos."
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Estrategias antes y durante la lectura",
+      "subtituloIndice": "Predecir, skimming y scanning en textos digitales",
+      "textoVoz": "Antes de leer cada oración, observa el titular, las etiquetas y las palabras transparentes para anticipar el contenido.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ruta de lectura en cuatro fases"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Secuencia lectora",
+            "pie": "Aplica estos cuatro pasos frente a cualquier artículo o publicación breve.",
+            "pasos": [
+              {
+                "etiqueta": "Anticipar",
+                "expresion": "Headline + visuals",
+                "detalle": "Formula una hipótesis del tema"
+              },
+              {
+                "etiqueta": "Barrido global",
+                "expresion": "Skimming",
+                "detalle": "Lee títulos y primeras líneas"
+              },
+              {
+                "etiqueta": "Búsqueda fina",
+                "expresion": "Scanning",
+                "detalle": "Ubica fechas, cifras y nombres"
+              },
+              {
+                "etiqueta": "Síntesis",
+                "expresion": "Summary + stance",
+                "detalle": "Resume y opina con respaldo"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En sitios web, blogs escolares y artículos breves, el **encabezado** y los **subtítulos** concentran la idea principal. Si ves palabras como *smartphone*, *digital tool*, *solar* o *festival*, tu cerebro activa vocabulario previo antes de leer la primera línea."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Anticipar antes de leer",
+          "enunciado": "Titular de un blog estudiantil: *Clean Bikes for Santiago Students*.",
+          "pasos": [
+            "Reconoces las palabras clave **clean**, **bikes** y **students**.",
+            "Predices que el texto trata sobre un programa escolar de bicicletas ecológicas en Santiago.",
+            "Al leer el primer párrafo confirmas o ajustas esa hipótesis."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Debes detenerte cada vez que aparece una palabra desconocida?",
+          "respuesta": "No. Primero termina el párrafo para entender la idea general y luego usa el contexto para deducir las palabras realmente importantes."
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Idea general frente a detalle específico",
+      "subtituloIndice": "Cómo distinguir el tema central de una oración suelta",
+      "textoVoz": "La idea general abarca todo el párrafo o artículo, mientras que un detalle solo responde por un dato concreto.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Distinguir lo central de lo secundario"
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Texto de estudio · Digital Classroom in Valdivia",
+          "parrafos": [
+            "At Liceo del Sur in Valdivia, eighth graders use shared tablets during science workshops. They download interactive maps, record short audio notes and compare river temperatures with students in Punta Arenas. Teachers say these tools save paper and make teamwork faster."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Elegir la idea general correcta",
+          "enunciado": "¿Qué enunciado resume mejor el texto anterior?",
+          "pasos": [
+            "Opción A: *Students record short audio notes.* Solo nombra una actividad aislada.",
+            "Opción B: *Eighth graders in Valdivia use tablets to work together in science.* Cubre el lugar, el recurso y el beneficio.",
+            "Por lo tanto, la opción B expresa la **idea general**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Trampa habitual en pruebas",
+          "parrafos": [
+            "Muchos estudiantes marcan una alternativa solo porque repite palabras exactas del texto. Una frase literal puede ser un simple detalle y no el tema completo."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Información explícita en tablas y esquemas",
+      "subtituloIndice": "Trasladar datos literales sin perder precisión",
+      "textoVoz": "La información explícita aparece escrita directamente en el texto y permite completar fichas, tablas o esquemas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Completar organizadores con datos del texto"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Cuando un ejercicio pide llenar una tabla con *Who*, *Where*, *When*, *What* o *How many*, vuelve a la línea exacta y copia el dato sin inventar detalles extra."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Pregunta guía",
+            "Qué buscas en el texto",
+            "Dato en el texto de Valdivia"
+          ],
+          "filas": [
+            [
+              "Who?",
+              "Quién realiza la acción",
+              "Eighth graders at Liceo del Sur"
+            ],
+            [
+              "Where?",
+              "Lugar principal",
+              "Valdivia (y contacto con Punta Arenas)"
+            ],
+            [
+              "What tool?",
+              "Recurso tecnológico usado",
+              "Shared tablets"
+            ],
+            [
+              "Why useful?",
+              "Beneficio mencionado",
+              "Save paper and make teamwork faster"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Pregunta de búsqueda rápida",
+          "enunciado": "Pregunta: *What do students compare with Punta Arenas?*",
+          "pasos": [
+            "Localizas la palabra *Punta Arenas* en la segunda oración.",
+            "Justo antes aparece *compare river temperatures*.",
+            "Respuesta explícita: *They compare river temperatures.*"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Condición, causa y efecto al leer",
+      "subtituloIndice": "Reconocer conectores que unen dos ideas",
+      "textoVoz": "Los conectores muestran si una oración explica una causa, una consecuencia o una condición futura.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Pistas lógicas dentro del texto"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En octavo básico los textos conectan hechos con palabras clave como **because** (causa), **so** (efecto o resultado) e **if** (condición). Detectarlas evita confundir qué provoca qué."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Relación lógica",
+            "Conector frecuente",
+            "Ejemplo original"
+          ],
+          "filas": [
+            [
+              "Causa",
+              "because",
+              "We switched to e-books because paper was expensive."
+            ],
+            [
+              "Efecto / resultado",
+              "so",
+              "The Wi-Fi failed, so we read the printed guide."
+            ],
+            [
+              "Condición",
+              "if",
+              "If students charge the laptops, the class starts on time."
+            ],
+            [
+              "Contraste",
+              "but / however",
+              "The app is free, but it needs an internet connection."
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Identificar causa y efecto",
+          "enunciado": "Oración: *If our school installs solar panels, we will spend less electricity.*",
+          "pasos": [
+            "La parte introducida por **if** es la condición: instalar paneles solares.",
+            "La segunda parte con **will** es el resultado esperado: gastar menos electricidad."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "En *She missed the bus, so she arrived late*, ¿cuál fue la causa y cuál fue el efecto?",
+          "respuesta": "La causa fue perder el bus (*missed the bus*) y el efecto fue llegar tarde (*arrived late*), introducido por **so**."
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Resumir en 3 o 4 oraciones propias",
+      "subtituloIndice": "Condensar un texto sin copiarlo entero",
+      "textoVoz": "Un buen resumen reúne el tema, dos datos esenciales y la conclusión en tres o cuatro oraciones simples.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cómo armar un resumen claro en inglés"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Estructura del resumen breve",
+            "pie": "Usa esta plantilla mental para resumir cualquier lectura de octavo básico.",
+            "nodos": [
+              {
+                "titulo": "1. Tema central",
+                "detalle": "Nombra de qué trata el texto en una frase corta."
+              },
+              {
+                "titulo": "2. Hecho clave A",
+                "detalle": "Incluye el primer dato o acción importante."
+              },
+              {
+                "titulo": "3. Hecho clave B",
+                "detalle": "Agrega un segundo dato relevante o consecuencia."
+              },
+              {
+                "titulo": "4. Cierre",
+                "detalle": "Indica la conclusión o impacto final."
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Lectura modelo · Festival of Lights in Japan",
+          "parrafos": [
+            "Every autumn, many towns in Japan organize lantern walks near local parks. Families build paper lamps with recycled materials and write wishes for peace on each side. At sunset, hundreds of visitors walk together while local musicians play traditional flutes. The event helps neighbors meet and celebrates community care."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Resumen en 3 oraciones",
+          "enunciado": "Redacta un resumen breve del texto anterior.",
+          "pasos": [
+            "Oración 1 (tema): *This text describes an autumn lantern walk in Japan.*",
+            "Oración 2 (datos): *Families make recycled paper lamps and write wishes on them.*",
+            "Oración 3 (cierre): *People walk together at sunset to celebrate community life.*"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Expresar acuerdo o desacuerdo con postura",
+      "subtituloIndice": "Conectar lo leído con tu vida y opinar en inglés",
+      "textoVoz": "Después de comprender un texto, puedes manifestar si estás de acuerdo o en desacuerdo y dar una razón breve.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Plantear una postura clara"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En los exámenes y actividades de octavo básico no basta con responder *yes* o *no*. Conviene usar fórmulas de acuerdo o desacuerdo seguidas de **because**."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Intención",
+            "Expresión útil en inglés",
+            "Ejemplo completo"
+          ],
+          "filas": [
+            [
+              "Acuerdo",
+              "I agree with... because...",
+              "I agree with using tablets because they save paper."
+            ],
+            [
+              "Acuerdo parcial",
+              "I partly agree, but...",
+              "I partly agree, but screens can distract students."
+            ],
+            [
+              "Desacuerdo",
+              "I disagree with... because...",
+              "I disagree with banning phones because we use dictionaries."
+            ],
+            [
+              "Conexión local",
+              "In my city / In Chile...",
+              "In my city, many schools also recycle notebooks."
+            ]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error común al opinar",
+          "parrafos": [
+            "Escribir *I am agree* es incorrecto en inglés. **Agree** y **disagree** son verbos, así que se usan directo sin *am*: escribe **I agree** o **I disagree**."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Cómo corregirías la frase *I am disagree because it is expensive*?",
+          "respuesta": "Quitando *am*: *I disagree because it is expensive.*"
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Práctica guiada de comprensión",
+      "subtituloIndice": "Lee el texto y resuelve los ejercicios nuevos",
+      "textoVoz": "Aplica todas las estrategias de lectura en un texto original sobre intercambio cultural y tecnología.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Lectura de práctica"
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Texto · Pen Pals Across the Pacific",
+          "parrafos": [
+            "Last semester, a school in La Serena started a digital exchange with students in Auckland, New Zealand. Every two weeks, both classes upload short videos to a private learning site. Chilean students talk about coastal ecosystems, and New Zealand students share Maori songs and rugby training. If the connection is stable, they also chat live for twenty minutes. Most students enjoy the project because they practice real English with teenagers their own age."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Actividades"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "1. ¿Cuál es la idea general del texto? (responde en una oración).",
+            "2. Completa los datos explícitos: a) Ciudades participantes; b) Frecuencia de los videos; c) Duración del chat en vivo.",
+            "3. Identifica una oración con condición (**if**) y una con causa (**because**).",
+            "4. Escribe una postura personal en inglés (acuerdo o desacuerdo) sobre tener un intercambio digital en tu curso."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Síntesis y solucionario",
+      "subtituloIndice": "Resumen del capítulo y respuestas de la práctica",
+      "textoVoz": "Revisa tus respuestas y verifica los cuatro pilares de la comprensión lectora en inglés.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ideas clave para el examen"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Anticipa el tema usando titulares, imágenes y vocabulario conocido antes de leer.",
+            "Distingue siempre entre idea general (cubre todo el texto) y detalle específico (dato puntual).",
+            "Usa **because** (causa), **so** (efecto) e **if** (condición) para seguir la lógica del texto.",
+            "Para opinar usa **I agree** o **I disagree** (nunca *I am agree*) más una razón breve."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas de la práctica (página 8)"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Actividad",
+            "Respuesta esperada"
+          ],
+          "filas": [
+            [
+              "1. Idea general",
+              "A digital cultural exchange between students from La Serena and Auckland to practice English."
+            ],
+            [
+              "2. Datos explícitos",
+              "a) La Serena y Auckland; b) Every two weeks; c) Twenty minutes."
+            ],
+            [
+              "3. Conectores",
+              "Condición: If the connection is stable, they also chat live... / Causa: ...because they practice real English..."
+            ],
+            [
+              "4. Postura (modelo)",
+              "I agree with digital exchanges because students learn about other cultures and improve their English."
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

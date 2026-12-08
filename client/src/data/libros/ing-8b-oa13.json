@@ -1,0 +1,401 @@
+{
+  "id": "ing-8b-oa13",
+  "oaId": "ing-8b-oa13",
+  "curso": "8.º Básico",
+  "asignatura": "Inglés",
+  "capituloEtiqueta": "Chapter 3 · Multimodal Writing",
+  "fuenteMineduc": "Referencia: Inglés 8.º básico, textos del estudiante y cuaderno de actividades (Mineduc, líneas INGBC e INGPC), guías docentes y temario oficial de exámenes libres. Redacción, ejemplos y ejercicios propios.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Escribir historias e información en inglés",
+      "subtituloIndice": "Comunicar ideas claras con apoyo visual y digital",
+      "textoVoz": "En este capítulo aprenderás a planificar, redactar y enriquecer textos escritos en inglés usando recursos multimodales.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "3",
+          "etiquetaUnidad": "Módulo 2 · Expresión escrita",
+          "titulo": "Historias, opiniones y textos multimodales"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Aprenderás a escribir relatos, descripciones de experiencias personales y textos informativos breves sobre otras culturas o problemas globales, apoyándote en recursos multimodales."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Ordenar párrafos simples con conectores básicos",
+            "Reconocer la estructura de una historia breve"
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Planificar y redactar textos con introducción, desarrollo y cierre",
+            "Fundamentar gustos y opiniones con **because**",
+            "Integrar recursos multimodales que refuercen el mensaje"
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un texto **multimodal** combina palabras escritas con imágenes, íconos, líneas de tiempo, gráficos o pies de foto. El recurso visual no es un adorno: ayuda a que el lector comprenda tu mensaje más rápido."
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "El proceso de escritura en cinco etapas",
+      "subtituloIndice": "Nunca empieces a escribir el texto definitivo sin plan",
+      "textoVoz": "Los buenos escritores en inglés siguen cinco pasos ordenados: planear, hacer borrador, revisar, editar y publicar.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cinco pasos para escribir sin bloquearte"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Ciclo de escritura",
+            "pie": "Dedica dos minutos a planificar antes de escribir la primera oración.",
+            "pasos": [
+              {
+                "etiqueta": "Plan",
+                "expresion": "Brainstorm",
+                "detalle": "Define tema, lector e ideas clave"
+              },
+              {
+                "etiqueta": "Draft",
+                "expresion": "First version",
+                "detalle": "Escribe oraciones completas sin frenar"
+              },
+              {
+                "etiqueta": "Revise",
+                "expresion": "Check ideas",
+                "detalle": "Verifica orden, conectores y sentido"
+              },
+              {
+                "etiqueta": "Edit",
+                "expresion": "Fix language",
+                "detalle": "Corrige verbos, mayúsculas y puntuación"
+              },
+              {
+                "etiqueta": "Publish",
+                "expresion": "Final + visuals",
+                "detalle": "Agrega título y apoyo multimodal"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Plan rápido de un texto cultural",
+          "enunciado": "Tema: Una celebración tradicional de Chile para un blog internacional.",
+          "pasos": [
+            "Who / Where: Families in Chiloé, southern Chile.",
+            "What happens: Minga (community work to move a house or harvest potatoes) + shared curanto.",
+            "Visual support: 3-step photo strip with short English captions."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Cuál es la diferencia entre **revisar (revise)** y **editar (edit)**?",
+          "respuesta": "Revisar mejora las ideas y el orden del texto; editar corrige ortografía, gramática, puntuación y mayúsculas."
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Estructura de un texto claro",
+      "subtituloIndice": "Introducción, desarrollo con secuencia y cierre",
+      "textoVoz": "Organizar tus ideas en tres bloques hace que cualquier lector entienda tu relato o informe desde la primera línea.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Las tres partes de un texto bien armado"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Sección",
+            "Qué debe contener",
+            "Frases de inicio útiles"
+          ],
+          "filas": [
+            [
+              "Title + Introduction",
+              "Presenta el tema, lugar o experiencia",
+              "Last month I visited... / This article is about..."
+            ],
+            [
+              "Body (desarrollo)",
+              "Ordena hechos o argumentos con conectores",
+              "First,... Second,... Next,... After that,..."
+            ],
+            [
+              "Conclusion (cierre)",
+              "Resume la experiencia, opina o aconseja",
+              "Finally,... In conclusion, I recommend..."
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Modelo de experiencia personal · My First Coding Workshop",
+          "parrafos": [
+            "Last Saturday, I attended a free robotics workshop in Concepción. First, the instructors showed us how small sensors work. Second, my team built a mini car with recycled cardboard. Next, we wrote simple commands on a laptop to make it turn left and right. Finally, every group tested its prototype on a wooden track. I felt proud because our car finished the whole route without stopping."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Verificar la secuencia",
+          "enunciado": "¿Qué palabras guían el orden del relato anterior?",
+          "pasos": [
+            "Aparecen **First**, **Second**, **Next** y **Finally**, marcando cuatro pasos claros.",
+            "El cierre expresa una emoción y su razón usando **because**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Expresar gustos, preferencias y opiniones",
+      "subtituloIndice": "Fundamentar tu punto de vista en inglés",
+      "textoVoz": "En octavo básico debes explicar por qué prefieres algo o qué opinas de un problema global usando estructuras precisas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Opinar con respaldo (Why? -> because...)"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Para compartir gustos o posturas sobre otras culturas, tecnología o cuidado ambiental, combina un verbo de preferencia o juicio con **because**."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Propósito",
+            "Estructura modelo",
+            "Ejemplo completo"
+          ],
+          "filas": [
+            [
+              "Gusto fuerte",
+              "I love / enjoy + verbo-ing",
+              "I enjoy learning about Japanese architecture because it uses natural wood."
+            ],
+            [
+              "Preferencia",
+              "I prefer X to Y because...",
+              "I prefer cycling to driving because bikes do not pollute."
+            ],
+            [
+              "Opinión",
+              "I think / I find X + adjetivo",
+              "I find reusable bottles very practical because they last for years."
+            ],
+            [
+              "Emoción",
+              "I feel happy / worried because...",
+              "I feel worried about ocean plastic because it harms marine animals."
+            ]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente en escritura",
+          "parrafos": [
+            "Después de *enjoy*, *love* o *hate*, no olvides la terminación **-ing** si sigue una acción: escribe *I enjoy reading*, no *I enjoy read*."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Elegir el recurso multimodal correcto",
+      "subtituloIndice": "Cada tipo de contenido pide un apoyo visual distinto",
+      "textoVoz": "Un gráfico, una línea de tiempo o un afiche cumplen funciones diferentes según lo que quieras comunicar.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Guía de recursos multimodales"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Qué vas a escribir",
+            "Recurso multimodal ideal",
+            "Qué debe incluir el texto"
+          ],
+          "filas": [
+            [
+              "Biografía o historia",
+              "Línea de tiempo ilustrada",
+              "Fechas breves y verbos en pasado"
+            ],
+            [
+              "Encuesta o problema global",
+              "Gráfico de barras o circular",
+              "Porcentajes y oraciones comparativas"
+            ],
+            [
+              "Campaña o consejo escolar",
+              "Afiche / infografía digital",
+              "Título llamativo, íconos y lista corta"
+            ],
+            [
+              "Receta o tutorial",
+              "Secuencia de fotos numeradas",
+              "Imperativos y conectores First, Next, Finally"
+            ],
+            [
+              "Viaje o cultura extranjera",
+              "Mapa anotado o galería",
+              "Ubicaciones y pies de foto (captions)"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Emparejar texto y recurso",
+          "enunciado": "Quieres escribir sobre cómo ahorrar agua en casa y mostrar cuánta agua ahorra cada hábito.",
+          "pasos": [
+            "Recurso elegido: un **gráfico de barras** comparando litros ahorrados por semana.",
+            "Texto de apoyo: 4 consejos breves en imperativo vinculados a cada barra."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué un pie de foto (*caption*) debe ser breve?",
+          "respuesta": "Porque resume en una sola línea qué muestra la imagen sin repetir todo el párrafo principal."
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Escribir sobre problemas globales y otras culturas",
+      "subtituloIndice": "Vocabulario temático y párrafos informativos",
+      "textoVoz": "Los temas interdisciplinarios y globales se escriben con datos claros, vocabulario preciso y propuestas concretas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Modelo informativo sobre un problema global"
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Blog Post · Too Much E-Waste at School?",
+          "parrafos": [
+            "Every year, millions of old chargers, headphones and keyboards end up in the trash. This electronic waste contains metals that can pollute soil and water. First, students can repair cables instead of buying new ones right away. Next, schools can place an e-waste box near the library. Finally, a certified recycling center can collect those devices once a month. I think small school actions matter because they build responsible habits."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Analizar el borrador informativo",
+          "enunciado": "¿Qué cuatro elementos hacen sólido este texto?",
+          "pasos": [
+            "1) Presenta el problema global con claridad (residuos electrónicos).",
+            "2) Usa conectores de secuencia (**First**, **Next**, **Finally**) para proponer soluciones.",
+            "3) Cierra con una opinión fundamentada (**I think... because...**)."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Revisar y editar antes de entregar",
+      "subtituloIndice": "Lista de control para eliminar errores típicos",
+      "textoVoz": "Una revisión rápida de cinco puntos corrige la mayoría de los errores de gramática y ortografía en inglés.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Checklist de edición en inglés"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Mayúsculas obligatorias: inicio de oración, pronombre **I**, días (*Monday*), meses (*October*), países y nacionalidades (*Chile*, *French*).",
+            "Consistencia de tiempo verbal: no saltes de pasado a presente sin motivo dentro de un mismo relato.",
+            "Sujeto expreso: en inglés casi toda oración necesita sujeto (*It is sunny*, nunca *Is sunny*).",
+            "Conectores variados: usa *first, second, next, finally, because, so, but* en vez de repetir solo *and*.",
+            "Puntuación: punto final en cada idea completa y coma después de *First,*, *Next,* y *Finally,*."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Editar un borrador con errores",
+          "enunciado": "Borrador: *on friday i went to valparaíso. is a colorful city and i enjoy walk near the hills.*",
+          "pasos": [
+            "Corrección 1 (mayúsculas): *On Friday I went to Valparaíso.*",
+            "Corrección 2 (sujeto + gerundio): *It is a colorful city, and I enjoy walking near the hills.*"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Práctica de escritura y edición",
+      "subtituloIndice": "Planifica, corrige y redacta tu propio texto",
+      "textoVoz": "Resuelve estos tres ejercicios para practicar edición, conectores de secuencia y escritura multimodal.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Actividades"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "1. Edita y corrige los 4 errores de esta oración: *in november i love visit my grandparents in chiloe because is very peaceful.*",
+            "2. Ordena estas cuatro ideas usando **First**, **Second**, **Next** y **Finally** para describir cómo crear un póster digital: (a) add two clear pictures; (b) choose a short title; (c) check spelling and share it; (d) write three key facts.",
+            "3. Redacta un párrafo breve en inglés (4 a 5 oraciones) sobre una costumbre de otro país o un hábito ecológico, incluyendo una opinión con **because** y proponiendo qué recurso multimodal agregarías."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Síntesis y solucionario",
+      "subtituloIndice": "Claves finales y respuestas modelo",
+      "textoVoz": "Revisa tus correcciones y compara tu párrafo con el modelo de referencia.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Claves para escribir mejor en 8.º Básico"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Sigue siempre las 5 etapas: *Plan -> Draft -> Revise -> Edit -> Publish*.",
+            "Organiza tus párrafos con introducción, secuencia clara y cierre con opinión fundamentada.",
+            "Verifica sujeto explícito (*It is*), mayúsculas (*I*, meses, días) y gerundio tras *love/enjoy*.",
+            "Elige un recurso multimodal que aporte información real (gráfico, línea de tiempo, mapa o afiche)."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas de la práctica (página 8)"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Actividad",
+            "Respuesta esperada"
+          ],
+          "filas": [
+            [
+              "1. Edición",
+              "In November, I love visiting my grandparents in Chiloé because it is very peaceful."
+            ],
+            [
+              "2. Secuencia",
+              "First, choose a short title. Second, write three key facts. Next, add two clear pictures. Finally, check spelling and share it."
+            ],
+            [
+              "3. Párrafo modelo",
+              "In South Korea, many families separate food waste from plastic every day. First, they wash containers. Next, they use special bins. I think this habit is great because it keeps cities cleaner. Multimodal support: an illustrated recycling chart."
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}
