@@ -1,0 +1,426 @@
+{
+  "id": "cie-7b-oa9",
+  "oaId": "cie-7b-oa9",
+  "curso": "7.º Básico",
+  "asignatura": "Ciencias Naturales",
+  "capituloEtiqueta": "Tectónica de placas",
+  "fuenteMineduc": "Referencia: Ciencias Naturales 7.º básico, texto del estudiante (Mineduc). Redacción, ejemplos y ejercicios propios.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Inicio",
+      "subtituloIndice": "Qué vas a aprender",
+      "textoVoz": "Tectónica de placas. Chile tiembla y tiene muchos volcanes. La razón está bajo tus pies, en enormes placas que se mueven lentamente.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "9",
+          "etiquetaUnidad": "Ciencias Naturales",
+          "titulo": "Tectónica de placas"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Chile tiembla y tiene muchos volcanes. La razón está bajo tus pies, en enormes placas que se mueven lentamente."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "La Tierra tiene continentes y océanos.",
+            "En Chile ocurren sismos.",
+            "Un volcán expulsa lava."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Describir las capas de la Tierra.",
+            "Explicar los tipos de límites entre placas.",
+            "Relacionar las placas con sismos y volcanes."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los sismos y volcanes no se reparten al azar. Al marcarlos en un planisferio aparecen **franjas** bien definidas. Ese orden se entiende con el modelo de **placas** que verás aquí."
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Capas",
+      "subtituloIndice": "El interior de la Tierra",
+      "textoVoz": "La Tierra tiene capas con distinta composición y comportamiento.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "El interior de la Tierra"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Capa",
+            "Características"
+          ],
+          "filas": [
+            [
+              "Corteza",
+              "Delgada y rígida; continental u oceánica"
+            ],
+            [
+              "Manto",
+              "Roca caliente que fluye muy lentamente en parte"
+            ],
+            [
+              "Núcleo externo",
+              "Metal líquido, sobre todo hierro"
+            ],
+            [
+              "Núcleo interno",
+              "Metal sólido por la enorme presión"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Según su comportamiento, la **litosfera** reúne la corteza y la parte superior rígida del manto. Debajo está la **astenosfera**, más caliente y deformable."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La litosfera no es una cáscara entera: está partida en **placas tectónicas** que se desplazan sobre la astenosfera algunos centímetros por año, parecido a lo que crecen tus uñas."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué no sentimos ese movimiento?",
+          "respuesta": "Porque es extremadamente lento. Solo notamos la liberación brusca de energía en un sismo."
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Evidencias",
+      "subtituloIndice": "Deriva continental y evidencias",
+      "textoVoz": "Wegener propuso que los continentes estuvieron unidos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Deriva continental y evidencias"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "A comienzos del siglo XX, **Alfred Wegener** planteó que los continentes formaron un solo supercontinente, **Pangea**, y que luego se separaron. No logró explicar qué los movía, por eso tardó en ser aceptado."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Evidencia",
+            "Qué muestra"
+          ],
+          "filas": [
+            [
+              "Forma de las costas",
+              "Sudamérica y África encajan"
+            ],
+            [
+              "Fósiles",
+              "Las mismas especies a ambos lados del océano"
+            ],
+            [
+              "Rocas",
+              "Cordones de rocas similares que continúan"
+            ],
+            [
+              "Fondo marino",
+              "Rocas más jóvenes cerca de las dorsales"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Hoy se sabe que el calor interno produce **corrientes de convección** en el manto: material caliente sube, se enfría y baja. Junto con el peso de las placas que se hunden, esto impulsa el movimiento."
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Modelo científico",
+          "parrafos": [
+            "Una teoría se fortalece cuando muchas evidencias independientes apuntan a lo mismo."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Límites",
+      "subtituloIndice": "Límites entre placas",
+      "textoVoz": "En los bordes las placas se separan, chocan o se deslizan.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Límites entre placas"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 9.1 · Tres tipos de límite",
+            "pie": "El movimiento relativo define lo que ocurre.",
+            "nodos": [
+              {
+                "titulo": "Divergente",
+                "detalle": "Se separan; surge magma y nueva corteza"
+              },
+              {
+                "titulo": "Convergente",
+                "detalle": "Se acercan; subducción o montañas"
+              },
+              {
+                "titulo": "Transformante",
+                "detalle": "Se deslizan de costado; sismos"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Límite",
+            "Ejemplo",
+            "Resultado"
+          ],
+          "filas": [
+            [
+              "Divergente",
+              "Dorsal del Atlántico",
+              "Fondo oceánico nuevo"
+            ],
+            [
+              "Convergente",
+              "Nazca y Sudamericana",
+              "Fosa, volcanes y cordillera"
+            ],
+            [
+              "Convergente continental",
+              "India y Eurasia",
+              "Himalaya"
+            ],
+            [
+              "Transformante",
+              "Falla de San Andrés",
+              "Sismos frecuentes"
+            ]
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Si en las dorsales se crea corteza, ¿por qué la Tierra no crece?",
+          "respuesta": "Porque en las zonas de subducción la corteza oceánica vuelve al manto."
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Chile",
+      "subtituloIndice": "Chile y la subducción",
+      "textoVoz": "La placa de Nazca se hunde bajo la Sudamericana.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Chile y la subducción"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Frente a la costa chilena, la **placa de Nazca**, oceánica y más densa, se mete bajo la **placa Sudamericana**. Esto se llama **subducción**. En el extremo sur participa además la placa Antártica."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 9.2 · Efectos de la subducción",
+            "pie": "Un mismo proceso explica varios rasgos del paisaje.",
+            "pasos": [
+              {
+                "etiqueta": "Hundimiento",
+                "expresion": "fosa",
+                "detalle": "se forma la fosa de Atacama"
+              },
+              {
+                "etiqueta": "Fricción",
+                "expresion": "sismos",
+                "detalle": "la energía se acumula y se libera"
+              },
+              {
+                "etiqueta": "Fusión",
+                "expresion": "magma",
+                "detalle": "sube y alimenta volcanes"
+              },
+              {
+                "etiqueta": "Compresión",
+                "expresion": "relieve",
+                "detalle": "se levanta la cordillera de los Andes"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En 1960 ocurrió en Valdivia el sismo de mayor magnitud registrado instrumentalmente, 9,5. En 2010 otro gran terremoto afectó la zona centro sur."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El **Cinturón de Fuego del Pacífico** rodea ese océano y concentra gran parte de la actividad sísmica y volcánica del planeta."
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Sismos",
+      "subtituloIndice": "Sismos, tsunamis y volcanes",
+      "textoVoz": "La energía acumulada se libera como ondas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Sismos, tsunamis y volcanes"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El **hipocentro** es el punto interior donde comienza la ruptura; el **epicentro** es el punto de la superficie justo encima. La **magnitud** mide la energía liberada y la **intensidad** (escala de Mercalli) describe los efectos en un lugar."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Si un sismo bajo el mar desplaza bruscamente el fondo, puede generar un **tsunami**: olas muy largas que ganan altura al llegar a la costa."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un **volcán** es una abertura por donde salen magma, gases y cenizas. El magma que llega a la superficie se llama **lava**."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Situación",
+            "Qué hacer"
+          ],
+          "filas": [
+            [
+              "Durante un sismo",
+              "Agacharse, cubrirse y afirmarse lejos de vidrios"
+            ],
+            [
+              "Sismo fuerte en la costa",
+              "Evacuar a pie hacia zonas altas"
+            ],
+            [
+              "Erupción",
+              "Seguir las indicaciones oficiales y proteger vías respiratorias"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Modelar",
+      "subtituloIndice": "Usar modelos",
+      "textoVoz": "Un modelo representa algo que no podemos observar directo.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Usar modelos"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Puedes modelar placas con dos esponjas o dos láminas de plasticina sobre una bandeja. Sepáralas, empújalas y deslízalas, y dibuja lo que observas."
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Divergente: queda un espacio entre las láminas.",
+            "Convergente con distinta densidad o grosor: una pasa bajo la otra.",
+            "Convergente de igual tipo: ambas se arrugan y levantan.",
+            "Transformante: se rozan y avanzan a saltos."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Límites del modelo",
+          "parrafos": [
+            "La plasticina no tiene el calor ni la escala de la Tierra.",
+            "El tiempo del modelo son segundos; el real son millones de años."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Qué patrón verías al marcar sismos y volcanes en un mapa?",
+          "respuesta": "Se alinean principalmente a lo largo de los bordes de las placas."
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Practica",
+      "subtituloIndice": "Ejercicios",
+      "textoVoz": "Resuelve los ejercicios antes de mirar las respuestas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejercicios para ti"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Responde en tu cuaderno sin mirar las páginas anteriores. Después revisa."
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Ordena de afuera hacia adentro: manto, núcleo interno, corteza, núcleo externo.",
+            "Menciona dos evidencias de que los continentes estuvieron unidos.",
+            "¿Qué tipo de límite existe entre la placa de Nazca y la Sudamericana?",
+            "¿Qué diferencia hay entre hipocentro y epicentro?",
+            "Explica por qué hay volcanes en la cordillera chilena.",
+            "Estás en la playa y un sismo te impide mantenerte en pie. ¿Qué debes hacer al terminar?"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Respuestas",
+      "subtituloIndice": "Respuestas y errores comunes",
+      "textoVoz": "Compara tus respuestas y revisa los errores frecuentes.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Corteza, manto, núcleo externo, núcleo interno.",
+            "Por ejemplo: costas que encajan y fósiles iguales en distintos continentes.",
+            "Convergente, con subducción.",
+            "El hipocentro está en el interior; el epicentro, en la superficie sobre él.",
+            "La placa que se hunde libera agua que favorece la fusión de roca del manto; el magma asciende.",
+            "Evacuar de inmediato hacia una zona alta, sin esperar el aviso."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Errores frecuentes",
+          "parrafos": [
+            "Creer que los continentes flotan sobre el mar: se mueven como parte de las placas.",
+            "Confundir magnitud con intensidad."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Para recordar",
+          "parrafos": [
+            "La litosfera está dividida en placas.",
+            "Los límites son divergentes, convergentes o transformantes.",
+            "La subducción explica sismos y volcanes en Chile."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Referencia: Ciencias Naturales 7.º básico, texto del estudiante (Mineduc). Redacción, ejemplos y ejercicios propios."
+        }
+      ]
+    }
+  ]
+}

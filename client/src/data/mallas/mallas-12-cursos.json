@@ -2377,66 +2377,73 @@
       "oas": [
         {
           "oaCodigo": "OA 1",
+          "oaId": "cie-7b-oa1",
           "semestre": "S1",
           "unidad": "Módulo 1",
           "semanas": "Sem. 1–7",
-          "titulo": "Explicar los aspectos biológicos, afectivos y sociales que se integran en la sexualidad, considerando",
+          "titulo": "Dimensiones de la sexualidad y autocuidado",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 2",
+          "oaId": "cie-7b-oa2",
           "semestre": "S1",
           "unidad": "Módulo 1",
           "semanas": "Sem. 1–7",
-          "titulo": "Explicar la formación de un nuevo individuo, considerando",
+          "titulo": "Fecundación, desarrollo prenatal y lactancia",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 5",
+          "oaId": "cie-7b-oa5",
           "semestre": "S1",
           "unidad": "Módulo 1",
           "semanas": "Sem. 1–7",
-          "titulo": "Comparar, usando modelos, microorganismos como virus, bacterias y hongos, en relación con",
+          "titulo": "Comparación de virus, bacterias y hongos",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 7",
+          "oaId": "cie-7b-oa7",
           "semestre": "S1",
           "unidad": "Módulo 2",
           "semanas": "Sem. 8–15",
-          "titulo": "Planificar y conducir una investigación experimental para proveer evidencias que expliquen los efectos",
+          "titulo": "Efectos de las fuerzas gravitacional, de roce y elástica",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 9",
+          "oaId": "cie-7b-oa9",
           "semestre": "S1",
           "unidad": "Módulo 2",
           "semanas": "Sem. 8–15",
-          "titulo": "Explicar, con el modelo de la tectónica de placas, los patrones de distribución de la actividad",
+          "titulo": "Tectónica de placas, sismos y volcanes",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 13",
+          "oaId": "cie-7b-oa13",
           "semestre": "S2",
           "unidad": "Módulo 3",
           "semanas": "Sem. 16–21",
-          "titulo": "Investigar experimentalmente y explicar el comportamiento de gases ideales en situaciones cotidianas",
+          "titulo": "Gases ideales y sus leyes",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         },
         {
           "oaCodigo": "OA 14",
+          "oaId": "cie-7b-oa14",
           "semestre": "S2",
           "unidad": "Módulo 3",
           "semanas": "Sem. 16–21",
-          "titulo": "Investigar experimentalmente y explicar la clasificación de la materia en sustancias puras y mezclas",
+          "titulo": "Clasificación de la materia y separación de mezclas",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo"
         }
       ]
     },

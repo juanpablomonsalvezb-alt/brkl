@@ -1,0 +1,425 @@
+{
+  "id": "cie-7b-oa2",
+  "oaId": "cie-7b-oa2",
+  "curso": "7.º Básico",
+  "asignatura": "Ciencias Naturales",
+  "capituloEtiqueta": "La formación de un nuevo ser humano",
+  "fuenteMineduc": "Referencia: Ciencias Naturales 7.º básico, texto del estudiante (Mineduc). Redacción, ejemplos y ejercicios propios.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Inicio",
+      "subtituloIndice": "Qué vas a aprender",
+      "textoVoz": "La formación de un nuevo ser humano. De una sola célula se forma una persona completa. Seguirás el camino desde el ciclo menstrual hasta el nacimiento y la lactancia.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "2",
+          "etiquetaUnidad": "Ciencias Naturales",
+          "titulo": "La formación de un nuevo ser humano"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "De una sola célula se forma una persona completa. Seguirás el camino desde el ciclo menstrual hasta el nacimiento y la lactancia."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "El cuerpo está formado por células.",
+            "La pubertad prepara para reproducirse.",
+            "Los embarazos duran varios meses."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Explicar el ciclo menstrual.",
+            "Describir la fecundación y el desarrollo prenatal.",
+            "Valorar los cuidados del embarazo y la lactancia."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un nuevo individuo comienza cuando se unen dos células especiales llamadas **gametos**: el **ovocito** (u óvulo) y el **espermatozoide**. Cada uno aporta la mitad de la información genética."
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Órganos",
+      "subtituloIndice": "Órganos reproductores",
+      "textoVoz": "Cada sistema produce y transporta gametos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Órganos reproductores"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Órgano",
+            "Función"
+          ],
+          "filas": [
+            [
+              "Ovarios",
+              "Producen ovocitos y hormonas"
+            ],
+            [
+              "Trompas de Falopio",
+              "Lugar habitual de la fecundación"
+            ],
+            [
+              "Útero",
+              "Allí se implanta y crece el embrión"
+            ],
+            [
+              "Vagina",
+              "Conducto que comunica con el exterior"
+            ]
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Órgano",
+            "Función"
+          ],
+          "filas": [
+            [
+              "Testículos",
+              "Producen espermatozoides y testosterona"
+            ],
+            [
+              "Epidídimo",
+              "Los espermatozoides maduran"
+            ],
+            [
+              "Conductos deferentes",
+              "Los transportan"
+            ],
+            [
+              "Próstata y vesículas seminales",
+              "Aportan líquidos del semen"
+            ],
+            [
+              "Pene",
+              "Contiene la uretra por donde sale el semen"
+            ]
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Dónde maduran los espermatozoides?",
+          "respuesta": "En el epidídimo."
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Ciclo",
+      "subtituloIndice": "El ciclo menstrual",
+      "textoVoz": "El ciclo prepara el útero para un posible embarazo.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "El ciclo menstrual"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El ciclo se cuenta desde el primer día de una menstruación hasta el día antes de la siguiente. Suele durar cerca de **28 días**, aunque varía entre personas, sobre todo en los primeros años."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 2.1 · Un ciclo de 28 días",
+            "pie": "Los días son orientativos.",
+            "pasos": [
+              {
+                "etiqueta": "Menstruación",
+                "expresion": "días 1 a 5",
+                "detalle": "se elimina el revestimiento del útero"
+              },
+              {
+                "etiqueta": "Preparación",
+                "expresion": "días 6 a 13",
+                "detalle": "madura un folículo y el endometrio engrosa"
+              },
+              {
+                "etiqueta": "Ovulación",
+                "expresion": "cerca del día 14",
+                "detalle": "el ovario libera un ovocito"
+              },
+              {
+                "etiqueta": "Espera",
+                "expresion": "días 15 a 28",
+                "detalle": "el endometrio se mantiene listo"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Las hormonas de la hipófisis (**FSH** y **LH**) y del ovario (**estrógenos** y **progesterona**) coordinan estas fases. Si no hay fecundación, bajan las hormonas y comienza otra menstruación."
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "No es un reloj exacto",
+          "parrafos": [
+            "La ovulación puede adelantarse o atrasarse, así que el calendario no sirve como método seguro para evitar un embarazo."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Fecundación",
+      "subtituloIndice": "Fecundación e implantación",
+      "textoVoz": "Los gametos se unen y forman un cigoto.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Fecundación e implantación"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La **fecundación** ocurre normalmente en una trompa de Falopio: un solo espermatozoide ingresa al ovocito y se unen sus núcleos. Se forma el **cigoto**, con 46 cromosomas, 23 de cada progenitor."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 2.2 · Primeros días",
+            "pie": "El cigoto avanza mientras se divide.",
+            "pasos": [
+              {
+                "etiqueta": "Cigoto",
+                "expresion": "1 célula",
+                "detalle": "se forma en la trompa"
+              },
+              {
+                "etiqueta": "Mórula",
+                "expresion": "muchas células",
+                "detalle": "aspecto de esfera compacta"
+              },
+              {
+                "etiqueta": "Blastocisto",
+                "expresion": "con cavidad",
+                "detalle": "llega al útero"
+              },
+              {
+                "etiqueta": "Implantación",
+                "expresion": "cerca del día 7",
+                "detalle": "se fija en el endometrio"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El **sexo cromosómico** depende del cromosoma sexual del espermatozoide: X o Y, ya que el ovocito siempre aporta X."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Si un cigoto tiene 46 cromosomas, ¿cuántos aportó el ovocito?",
+          "respuesta": "Aportó 23 cromosomas."
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Desarrollo",
+      "subtituloIndice": "Embrión, feto y placenta",
+      "textoVoz": "El desarrollo prenatal dura unas 40 semanas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Embrión, feto y placenta"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Etapa",
+            "Tiempo aproximado",
+            "Qué ocurre"
+          ],
+          "filas": [
+            [
+              "Embrión",
+              "Hasta la semana 8",
+              "Se forman los órganos principales; el corazón late"
+            ],
+            [
+              "Feto",
+              "Semana 9 al parto",
+              "Los órganos crecen y maduran"
+            ],
+            [
+              "Parto",
+              "Cerca de la semana 40",
+              "Nace el bebé"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La **placenta** permite pasar oxígeno y nutrientes desde la madre y retirar desechos, sin que las sangres se mezclen directamente. El **cordón umbilical** une al feto con la placenta. El **líquido amniótico** amortigua golpes y mantiene la temperatura."
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Sustancias que atraviesan",
+          "parrafos": [
+            "Alcohol, tabaco, drogas, algunos medicamentos y ciertos virus pueden llegar al feto y dañarlo."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Cuidados",
+      "subtituloIndice": "Embarazo, parto y lactancia",
+      "textoVoz": "El cuidado comienza antes de nacer.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Embarazo, parto y lactancia"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Controles de salud periódicos.",
+            "Alimentación equilibrada y ácido fólico según indicación.",
+            "Evitar alcohol, tabaco y drogas.",
+            "No automedicarse.",
+            "Apoyo emocional y de la familia."
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 2.3 · Fases del parto",
+            "pie": "El proceso es acompañado por el equipo de salud.",
+            "pasos": [
+              {
+                "etiqueta": "Dilatación",
+                "expresion": "contracciones",
+                "detalle": "se abre el cuello del útero"
+              },
+              {
+                "etiqueta": "Expulsión",
+                "expresion": "nacimiento",
+                "detalle": "sale el bebé"
+              },
+              {
+                "etiqueta": "Alumbramiento",
+                "expresion": "placenta",
+                "detalle": "se expulsa la placenta"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La **leche materna** entrega nutrientes y **anticuerpos**, y favorece el vínculo afectivo. La recomendación sanitaria es lactancia exclusiva durante los primeros seis meses, cuando es posible. La primera leche, el **calostro**, es muy rica en defensas."
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Responsabilidad",
+      "subtituloIndice": "Decisiones responsables",
+      "textoVoz": "Tener hijos implica cuidado y compromiso.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Decisiones responsables"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Criar exige tiempo, afecto, recursos y corresponsabilidad de los progenitores. En la adolescencia, un embarazo puede traer riesgos de salud y dificultar los estudios, por eso importa informarse bien."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los métodos de regulación de la fertilidad tienen distinta eficacia. El **preservativo** es además el que ayuda a prevenir infecciones de transmisión sexual. La abstinencia es la forma que evita por completo ambos riesgos de contacto sexual. El personal de salud orienta de manera confidencial."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Quién es responsable del cuidado de un bebé?",
+          "respuesta": "Ambos progenitores, con apoyo de su familia y de la comunidad."
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Practica",
+      "subtituloIndice": "Ejercicios",
+      "textoVoz": "Resuelve los ejercicios antes de mirar las respuestas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejercicios para ti"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Responde en tu cuaderno sin mirar las páginas anteriores. Después revisa."
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Ordena: implantación, ovulación, fecundación, cigoto.",
+            "¿En qué órgano ocurre habitualmente la fecundación?",
+            "Un ciclo comienza el 3 de abril y dura 28 días. ¿Qué día comienza el siguiente?",
+            "Nombra dos funciones de la placenta.",
+            "¿Desde cuándo se habla de feto?",
+            "Menciona dos beneficios de la leche materna."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Respuestas",
+      "subtituloIndice": "Respuestas y errores comunes",
+      "textoVoz": "Compara tus respuestas y revisa los errores frecuentes.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Ovulación, fecundación, cigoto, implantación.",
+            "En la trompa de Falopio.",
+            "El 1 de mayo.",
+            "Pasar oxígeno y nutrientes al feto y retirar sus desechos.",
+            "Desde la semana 9.",
+            "Entrega nutrientes y anticuerpos; favorece el vínculo."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Errores frecuentes",
+          "parrafos": [
+            "Creer que la ovulación siempre ocurre el día 14.",
+            "Pensar que la sangre de la madre y la del feto se mezclan."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Para recordar",
+          "parrafos": [
+            "Gametos se unen y forman el cigoto.",
+            "Implantación, embrión, feto y parto.",
+            "Controles, entorno sin sustancias dañinas y lactancia protegen."
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Referencia: Ciencias Naturales 7.º básico, texto del estudiante (Mineduc). Redacción, ejemplos y ejercicios propios."
+        }
+      ]
+    }
+  ]
+}
