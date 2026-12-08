@@ -4,7 +4,7 @@
   "curso": "7.º Básico",
   "asignatura": "Matemática",
   "capituloEtiqueta": "Capítulo 6 · Círculo",
-  "fuenteMineduc": "Currículum Mineduc, Matemática 7.º Básico, OA 11. Referencia: Mineduc, libro escolar del nivel.",
+  "fuenteMineduc": "Currículum Mineduc, Matemática 7.º Básico, OA 11. Referencia: Mineduc, libro escolar del nivel y guía docente.",
   "paginas": [
     {
       "numero": 1,
@@ -63,6 +63,13 @@
           "titulo": "Idea central",
           "parrafos": [
             "Todo se calcula a partir del **radio**."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Lugar geométrico",
+          "parrafos": [
+            "Es el conjunto de todos los puntos que cumplen una condición. La circunferencia es el lugar de los puntos del plano que están a una distancia r del centro; el círculo reúne los que están a r o menos."
           ]
         }
       ]
@@ -357,6 +364,22 @@
           "titulo": "Error frecuente",
           "parrafos": [
             "Calcular r² como 2 · r. Con r = 5 es 25, no 10."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Estimar antes de calcular",
+          "enunciado": "Círculo de radio 5 cm comparado con cuadrados.",
+          "pasos": [
+            "El cuadrado que lo rodea tiene lado 10 y área 100 cm²; el inscrito, 50 cm².",
+            "El área del círculo está entre ambas: cerca de **75 cm²**."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Estimar el borde",
+          "parrafos": [
+            "El perímetro es mayor que el de un hexágono regular inscrito (6 radios) y menor que el del cuadrado exterior (8 radios)."
           ]
         }
       ]

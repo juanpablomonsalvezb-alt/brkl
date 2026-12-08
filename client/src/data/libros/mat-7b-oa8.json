@@ -4,7 +4,7 @@
   "curso": "7.º Básico",
   "asignatura": "Matemática",
   "capituloEtiqueta": "Capítulo 5 · Proporcionalidad",
-  "fuenteMineduc": "Currículum Mineduc, Matemática 7.º Básico, OA 8. Referencia: Mineduc, libro escolar del nivel.",
+  "fuenteMineduc": "Currículum Mineduc, Matemática 7.º Básico, OA 8. Referencia: Mineduc, libro escolar del nivel y guía docente.",
   "paginas": [
     {
       "numero": 1,
@@ -373,6 +373,13 @@
             "Cocientes distintos y productos distintos.",
             "**No** hay proporcionalidad."
           ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Bajar no basta",
+          "parrafos": [
+            "Un gráfico descendente no asegura proporción inversa. En (1, 10), (2, 8) y (3, 6) los productos son 10, 16 y 18: no hay constante."
+          ]
         }
       ]
     },
@@ -435,6 +442,13 @@
           "titulo": "Escala",
           "parrafos": [
             "En un plano a escala **1 : 200**, cada centímetro dibujado equivale a 200 cm reales. Un muro que mide 3,5 cm en el papel tiene 3,5 · 200 = 700 cm, es decir **7 m**. Para ir de la realidad al plano se divide."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Contextos engañosos",
+          "parrafos": [
+            "Que dos datos cambien juntos no los vuelve proporcionales. Si hoy una niña tiene 10 años y su madre 35, al cumplir 20 la hija, la madre tendrá 45 y no 70."
           ]
         }
       ]

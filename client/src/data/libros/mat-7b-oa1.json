@@ -4,7 +4,7 @@
   "curso": "7.º Básico",
   "asignatura": "Matemática",
   "capituloEtiqueta": "Capítulo 1 · Enteros",
-  "fuenteMineduc": "Currículum Mineduc, Matemática 7.º Básico, OA 1. Referencia: Mineduc, libro escolar del nivel.",
+  "fuenteMineduc": "Currículum Mineduc, Matemática 7.º Básico, OA 1. Referencia: Mineduc, libro escolar del nivel y guía docente.",
   "paginas": [
     {
       "numero": 1,
@@ -132,6 +132,14 @@
           "parrafos": [
             "Pensar que |-9| es -9. Una distancia no puede ser negativa."
           ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Modelo con fichas",
+          "parrafos": [
+            "Cada ficha azul vale +1 y cada roja vale -1. Un par azul y roja se anula, igual que avanzar un paso y devolverlo.",
+            "Con 3 azules y 5 rojas se anulan tres pares y sobran 2 rojas: 3 + (-5) = -2."
+          ]
         }
       ]
     },
@@ -197,6 +205,13 @@
           "titulo": "Pista de temperatura",
           "parrafos": [
             "-15 °C es más frío que -3 °C, así que -15 es menor."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Ojo al dibujar la recta",
+          "parrafos": [
+            "No anotes los negativos como si contaras de izquierda a derecha. El -1 va pegado al cero y, hacia la izquierda, siguen -2, -3 y los demás."
           ]
         }
       ]
@@ -273,6 +288,13 @@
               "- y -",
               "negativo"
             ]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "No es la regla del producto",
+          "parrafos": [
+            "«Menos con menos da más» pertenece a la multiplicación. Al sumar dos negativos el total sigue siendo negativo: (-4) + (-3) = -7."
           ]
         }
       ]
@@ -460,6 +482,22 @@
           "titulo": "Revisión",
           "parrafos": [
             "Estima el signo antes de calcular y compáralo con tu respuesta."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 13 · Varios signos",
+          "enunciado": "3 - (-5) + (-8).",
+          "pasos": [
+            "Cada resta se escribe como suma del opuesto: 3 + 5 + (-8).",
+            "8 + (-8) = **0**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Tratar (-5) - (-6) como una suma y responder -11. Lo correcto es (-5) + 6 = **1**. Distingue el signo de la operación del signo de cada número."
           ]
         }
       ]
