@@ -1,0 +1,345 @@
+{
+  "id": "mat-1m-oa10",
+  "oaId": "mat-1m-oa10",
+  "curso": "1.º Medio",
+  "asignatura": "Matemática",
+  "capituloEtiqueta": "OA 10 · Módulo 3 · Geometría",
+  "fuenteMineduc": "Referencia curricular: manual escolar de Matemática para primero medio (Mineduc / Santillana), guías docentes (tomos 1 y 2) y temario oficial de exámenes libres. Redacción, ejemplos resueltos y esquemas de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Proporciones exactas en mapas, planos y triángulos rectángulos",
+      "subtituloIndice": "Panorama del capítulo",
+      "textoVoz": "Proporciones exactas en mapas, planos y triángulos rectángulos. Aplica criterios de semejanza de triángulos, escalas de planos y mapas, factores de ampliación o reducción y las relaciones métricas del teorema de Euclides..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "10",
+          "etiquetaUnidad": "Módulo 3 · Geometría · OA 10",
+          "titulo": "Semejanza, modelos a escala y teorema de Euclides"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Llamamos semejantes a dos figuras geométricas cuando conservan idéntica forma: sus ángulos correspondientes son congruentes y sus lados homólogos mantienen una razón constante. Esta idea sustenta la lectura de planos arquitectónicos, mapas geográficos y las relaciones métricas del triángulo rectángulo descubiertas por Euclides."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Alcance del OA 10",
+          "parrafos": [
+            "Calcularás medidas reales a partir de modelos a escala y viceversa, determinarás factores de aumento o reducción y aplicarás las relaciones de Euclides en situaciones geométricas y cotidianas."
+          ]
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Contenidos de esta guía"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Criterios de semejanza de triángulos (AA, LAL, LLL) y razón de semejanza.",
+            "Escalas numéricas (1 : n) y conversión cuidada de unidades (cm, m, km).",
+            "Factores de aumento y reducción en fotografías, planos y maquetas.",
+            "Teorema de Euclides: altura y catetos en función de las proyecciones."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Criterios para asegurar proporcionalidad",
+      "subtituloIndice": "Semejanza de triángulos",
+      "textoVoz": "Criterios para asegurar proporcionalidad. Semejanza de triángulos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Criterios para asegurar proporcionalidad"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Tres criterios clásicos de semejanza"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Criterio",
+            "Condición suficiente",
+            "Aplicación frecuente"
+          ],
+          "filas": [
+            [
+              "AA (Ángulo-Ángulo)",
+              "Dos pares de ángulos correspondientes congruentes.",
+              "Triángulos con rectas paralelas o sombras solares."
+            ],
+            [
+              "LAL (Lado-Ángulo-Lado)",
+              "Dos pares de lados proporcionales y el ángulo comprendido igual.",
+              "Triángulos encajados que comparten un vértice."
+            ],
+            [
+              "LLL (Lado-Lado-Lado)",
+              "Los tres pares de lados homólogos guardan la misma razón.",
+              "Verificación de maquetas o piezas a escala."
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Regla de correspondencia",
+          "parrafos": [
+            "Al plantear una proporción entre lados, empareja siempre los lados opuestos a ángulos iguales (por ejemplo, hipotenusa con hipotenusa, lado menor con lado menor)."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "De la medida en el plano a la medida real",
+      "subtituloIndice": "Modelos a escala",
+      "textoVoz": "De la medida en el plano a la medida real. Modelos a escala.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "De la medida en el plano a la medida real"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Una escala se define como el cociente entre la longitud en el dibujo (o modelo) y la longitud real, expresadas en la misma unidad. Una escala 1 : 500 indica que 1 cm en el plano equivale a 500 cm (es decir, 5 metros) en la realidad."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Fórmula clave",
+          "parrafos": [
+            "Escala = Medida en el modelo / Medida real",
+            "Si la razón es menor que 1 es reducción (planos); si es mayor que 1 es ampliación (microscopía)."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Calcular distancia real en un mapa",
+          "enunciado": "En un mapa a escala 1 : 250 000, dos ciudades están separadas por 6 cm. ¿A cuántos kilómetros están en la realidad?",
+          "pasos": [
+            "Multiplica por el factor de escala: distancia real = 6 cm · 250 000 = 1 500 000 cm.",
+            "Convierte centímetros a kilómetros dividiendo por 100 000 (1 km = 100 000 cm): 1 500 000 / 100 000 = 15 km."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Relaciones métricas en el triángulo rectángulo",
+      "subtituloIndice": "Teorema de Euclides",
+      "textoVoz": "Relaciones métricas en el triángulo rectángulo. Teorema de Euclides.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Relaciones métricas en el triángulo rectángulo"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Cuando en un triángulo rectángulo trazas la altura hc desde el ángulo recto hasta la hipotenusa c, esta queda dividida en dos proyecciones: p (bajo el cateto a) y q (bajo el cateto b), de modo que c = p + q. Como se forman tres triángulos semejantes entre sí, surgen dos relaciones clave."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Fórmula clave",
+          "parrafos": [
+            "h_c^2 = p · q   |   a^2 = p · c   |   b^2 = q · c",
+            "Teorema de Euclides referido a la altura (hc) y a cada cateto (a y b)."
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 1 · Las tres fórmulas de Euclides",
+            "pie": "Todas provienen directamente de la semejanza de los triángulos interiores.",
+            "nodos": [
+              {
+                "titulo": "Teorema de la altura",
+                "detalle": "El cuadrado de la altura sobre la hipotenusa iguala el producto de las proyecciones: hc^2 = p · q."
+              },
+              {
+                "titulo": "Teorema del cateto",
+                "detalle": "El cuadrado de cada cateto iguala el producto de su proyección por la hipotenusa completa: a^2 = p · c y b^2 = q · c."
+              },
+              {
+                "titulo": "Relación de área",
+                "detalle": "Como el área es (a · b)/2 y también (c · hc)/2, siempre se cumple hc = (a · b) / c."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Escalas y Euclides en problemas concretos",
+      "subtituloIndice": "Ejemplos modelados",
+      "textoVoz": "Escalas y Euclides en problemas concretos. Ejemplos modelados.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Escalas y Euclides en problemas concretos"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Determinar la escala de una maqueta",
+          "enunciado": "Un edificio de 36 metros de altura se representa en una maqueta de 24 cm. ¿Cuál es la escala?",
+          "pasos": [
+            "Iguala unidades a centímetros: 36 m = 3600 cm.",
+            "Divide modelo sobre realidad y simplifica: 24 / 3600 = 1 / 150. La escala es 1 : 150."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Aplicar Euclides para altura y cateto",
+          "enunciado": "Dado un triángulo rectángulo cuyas proyecciones p y q sobre el lado mayor miden 4 cm y 9 cm respectivamente. Calcula la altura hc y el cateto a asociado a p.",
+          "pasos": [
+            "Altura: hc^2 = p · q = 4 · 9 = 36 -> hc = 6 cm.",
+            "Hipotenusa total: c = p + q = 4 + 9 = 13 cm.",
+            "Cateto a: a^2 = p · c = 4 · 13 = 52 -> a = raíz cuadrada de 52 (aproximadamente 7,21 cm)."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Factores en imágenes y objetos reales",
+      "subtituloIndice": "Ampliación y reducción",
+      "textoVoz": "Factores en imágenes y objetos reales. Ampliación y reducción.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Factores en imágenes y objetos reales"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En diseño gráfico, fotografía o biología, una ampliación 10 : 1 indica que el dibujo mide diez veces más que el objeto real. Si una imagen se imprime al 75 % de su tamaño original, el factor de reducción es 0,75 = 3/4."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Medición indirecta con sombras",
+          "enunciado": "Un poste vertical de 2 m proyecta una sombra de 1,5 m al mismo tiempo que un árbol cercano proyecta una sombra de 6 m. ¿Cuál es la altura del árbol?",
+          "pasos": [
+            "Por criterio AA (ángulo recto y rayos solares paralelos), ambos triángulos son semejantes.",
+            "Plantea la proporción: h / 2 = 6 / 1,5 -> h / 2 = 4 -> h = 8 metros."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Cómo elegir la herramienta geométrica correcta",
+      "subtituloIndice": "Ruta visual",
+      "textoVoz": "Cómo elegir la herramienta geométrica correcta. Ruta visual.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cómo elegir la herramienta geométrica correcta"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 2 · Secuencia de resolución en proporcionalidad geométrica",
+            "pie": "Unificar unidades al principio evita errores por factores de 100 o 1000.",
+            "pasos": [
+              {
+                "etiqueta": "1. Unidades",
+                "expresion": "Misma unidad",
+                "detalle": "Convierte metros o kilómetros a centímetros antes de calcular escalas."
+              },
+              {
+                "etiqueta": "2. Forma",
+                "expresion": "Semejanza / Rectángulo",
+                "detalle": "Identifica si hay triángulos semejantes o altura sobre hipotenusa."
+              },
+              {
+                "etiqueta": "3. Fórmula",
+                "expresion": "Proporción / Euclides",
+                "detalle": "Escribe la razón correcta o hc^2 = pq, a^2 = pc."
+              },
+              {
+                "etiqueta": "4. Sentido",
+                "expresion": "Verificar orden",
+                "detalle": "Confirma que la medida real sea coherente con la escala dada."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Deslices comunes en escalas y Euclides",
+      "subtituloIndice": "Errores frecuentes",
+      "textoVoz": "Deslices comunes en escalas y Euclides. Errores frecuentes.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Deslices comunes en escalas y Euclides"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Errores habituales y cómo corregirlos"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Error común",
+            "Por qué falla",
+            "Forma correcta"
+          ],
+          "filas": [
+            [
+              "Dividir centímetros por metros sin convertir",
+              "Mezcla unidades distintas y entrega una escala falsa.",
+              "Pasar ambos datos a la misma unidad (por ejemplo, cm)."
+            ],
+            [
+              "Usar Euclides en un triángulo que no es rectángulo",
+              "Las fórmulas hc^2 = pq exigen ángulo de 90 grados y altura sobre la hipotenusa.",
+              "Verificar el ángulo recto antes de aplicar Euclides."
+            ],
+            [
+              "Confundir la proyección p con la hipotenusa c",
+              "En a^2 = p · c se usa la hipotenusa completa c = p + q.",
+              "Sumar p + q primero para obtener c."
+            ],
+            [
+              "Olvidar extraer la raíz cuadrada al final",
+              "hc^2 = 36 da el cuadrado de la altura, no la altura.",
+              "Calcular la raíz cuadrada: hc = 6."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Claves finales del OA 10",
+      "subtituloIndice": "Síntesis del objetivo",
+      "textoVoz": "Claves finales del OA 10. Síntesis del objetivo.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Claves finales del OA 10"
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Resumen del OA 10",
+          "parrafos": [
+            "Semejanza, escalas y teorema de Euclides comparten una misma base: la proporcionalidad de segmentos. Igualar unidades en escalas y distinguir correctamente proyecciones, altura e hipotenusa asegura resultados exactos."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Práctica en el Aula",
+          "parrafos": [
+            "Aplica escalas y teorema de Euclides en los problemas interactivos del módulo de Geometría de 1.º Medio."
+          ]
+        }
+      ]
+    }
+  ]
+}

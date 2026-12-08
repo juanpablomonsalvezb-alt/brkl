@@ -1,0 +1,383 @@
+{
+  "id": "mat-1m-oa8",
+  "oaId": "mat-1m-oa8",
+  "curso": "1.º Medio",
+  "asignatura": "Matemática",
+  "capituloEtiqueta": "OA 8 · Módulo 3 · Geometría",
+  "fuenteMineduc": "Referencia curricular: manual escolar de Matemática para primero medio (Mineduc / Santillana), guías docentes (tomos 1 y 2) y temario oficial de exámenes libres. Redacción, ejemplos resueltos y esquemas de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Ampliar, reducir e invertir figuras manteniendo su forma",
+      "subtituloIndice": "Panorama del capítulo",
+      "textoVoz": "Ampliar, reducir e invertir figuras manteniendo su forma. Comprende la homotecia desde su centro y razón k, sus propiedades métricas, su relación con la perspectiva y los instrumentos ópticos, y su construcción paso a paso..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "8",
+          "etiquetaUnidad": "Módulo 3 · Geometría · OA 8",
+          "titulo": "Homotecia y transformaciones proporcionales"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Una homotecia transforma una figura en otra semejante multiplicando todas las distancias desde un punto fijo llamado centro de homotecia O por un número real distinto de cero llamado razón de homotecia k. Este principio explica desde la proyección de cine hasta la formación de imágenes en la retina del ojo humano."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Propósito del OA 8",
+          "parrafos": [
+            "Aprenderás a describir homotecias por su centro y factor k, construir imágenes y preimágenes, calcular longitudes y áreas homotéticas, y relacionarlas con la óptica y la perspectiva."
+          ]
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Ejes de estudio"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Definición geométrica: centro O, rayos desde O y razón k = OA' / OA.",
+            "Clasificación según el signo y valor absoluto de k (directa e inversa).",
+            "Propiedades invariantes: paralelismo de lados, ángulos iguales y razón de áreas k^2.",
+            "Conexión con la cámara oscura, el ojo humano y el dibujo en perspectiva."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Cómo determina k el tamaño y la orientación",
+      "subtituloIndice": "Razón de homotecia",
+      "textoVoz": "Cómo determina k el tamaño y la orientación. Razón de homotecia.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cómo determina k el tamaño y la orientación"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El signo de k indica de qué lado del centro O queda la imagen A', mientras que el valor absoluto |k| indica si la figura se amplía, se reduce o conserva su tamaño."
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Efecto de la razón de homotecia k"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Rango de k",
+            "Tipo de homotecia",
+            "Posición respecto de O",
+            "Tamaño de la imagen"
+          ],
+          "filas": [
+            [
+              "k > 1",
+              "Directa",
+              "Mismo lado que la preimagen",
+              "Ampliación"
+            ],
+            [
+              "0 < k < 1",
+              "Directa",
+              "Mismo lado que la preimagen",
+              "Reducción"
+            ],
+            [
+              "k = 1",
+              "Identidad",
+              "Coincide con la original",
+              "Igual tamaño"
+            ],
+            [
+              "-1 < k < 0",
+              "Inversa",
+              "Lado opuesto de O (invertida)",
+              "Reducción invertida"
+            ],
+            [
+              "k < -1",
+              "Inversa",
+              "Lado opuesto de O (invertida)",
+              "Ampliación invertida"
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Fórmula clave",
+          "parrafos": [
+            "k = OA'/OA   |   Lado' = |k| · Lado   |   Área' = k^2 · Área",
+            "Las longitudes se multiplican por |k|, mientras que las áreas se multiplican por k^2."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Homotecia centrada en el origen y propiedades invariantes",
+      "subtituloIndice": "Propiedades y plano",
+      "textoVoz": "Homotecia centrada en el origen y propiedades invariantes. Propiedades y plano.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Homotecia centrada en el origen y propiedades invariantes"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Toda homotecia conserva la medida de los ángulos interiores y transforma cada segmento en otro segmento paralelo. Además, cuando el centro de homotecia es el origen O(0, 0) del plano cartesiano, basta multiplicar cada coordenada por k: (x, y) -> (kx, ky)."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "plano_cartesiano",
+            "rotulo": "Figura 1 · Ampliación homotética de factor k = 2 centrada en O(0,0)",
+            "pie": "El vértice A(1, 2) se transforma en A'(2, 4) sobre el mismo rayo que nace en O.",
+            "xMin": 0,
+            "xMax": 5,
+            "yMin": 0,
+            "yMax": 5,
+            "puntos": [
+              {
+                "x": 0,
+                "y": 0,
+                "etiqueta": "O(0,0)"
+              },
+              {
+                "x": 1,
+                "y": 2,
+                "etiqueta": "A(1,2)"
+              },
+              {
+                "x": 2,
+                "y": 4,
+                "etiqueta": "A'(2,4)"
+              },
+              {
+                "x": 2,
+                "y": 1,
+                "etiqueta": "B(2,1)"
+              },
+              {
+                "x": 4,
+                "y": 2,
+                "etiqueta": "B'(4,2)"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "El ojo humano, la cámara oscura y el punto de fuga",
+      "subtituloIndice": "Óptica y perspectiva",
+      "textoVoz": "El ojo humano, la cámara oscura y el punto de fuga. Óptica y perspectiva.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "El ojo humano, la cámara oscura y el punto de fuga"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En una cámara oscura o en el ojo humano, los rayos de luz que provienen de un objeto pasan por un orificio o por el cristalino (centro de homotecia O) y se cruzan hacia el lado opuesto, proyectando sobre la retina una imagen reducida e invertida: una inversión homotética donde k toma valores entre -1 y 0."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 2 · Aplicaciones reales de la homotecia",
+            "pie": "La geometría homotética conecta el arte, la visión y la tecnología.",
+            "nodos": [
+              {
+                "titulo": "Ojo humano",
+                "detalle": "El cristalino actúa como centro O; proyecta una imagen invertida (-1 < k < 0) que el cerebro interpreta derecha."
+              },
+              {
+                "titulo": "Proyector de cine",
+                "detalle": "El foco de luz amplía la película sobre la pantalla lejana (|k| mucho mayor que 1)."
+              },
+              {
+                "titulo": "Perspectiva artística",
+                "detalle": "El punto de fuga cumple el rol de centro O desde donde nacen rayos que reducen los objetos lejanos."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Cálculo de razón, longitudes, áreas y coordenadas",
+      "subtituloIndice": "Ejemplos modelados",
+      "textoVoz": "Cálculo de razón, longitudes, áreas y coordenadas. Ejemplos modelados.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cálculo de razón, longitudes, áreas y coordenadas"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Hallar la razón k desde medidas",
+          "enunciado": "Desde un centro O, el vértice P está a 4 cm y su imagen P' está a 10 cm en el lado opuesto de O. ¿Cuál es la razón k?",
+          "pasos": [
+            "Calcula el cociente de distancias: |k| = OP' / OP = 10 / 4 = 2,5.",
+            "Como P' está al lado opuesto de O, la homotecia es inversa, luego k = -2,5."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Perímetro y área homotéticos",
+          "enunciado": "Un triángulo de perímetro 18 cm y área 12 cm^2 recibe una homotecia de razón k = -3. Calcula el perímetro y área de la imagen.",
+          "pasos": [
+            "El perímetro se multiplica por |k| = 3: Perímetro' = 3 · 18 = 54 cm.",
+            "El área se multiplica por k^2 = (-3)^2 = 9: Área' = 9 · 12 = 108 cm^2."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Cómo trazar una homotecia con regla",
+      "subtituloIndice": "Construcción paso a paso",
+      "textoVoz": "Cómo trazar una homotecia con regla. Construcción paso a paso.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cómo trazar una homotecia con regla"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Construir la imagen con centro distinto del origen",
+          "enunciado": "Centro O(1, 1), punto A(3, 2) y razón k = 2. Determina las coordenadas de A'.",
+          "pasos": [
+            "Calcula el vector desde O hasta A: OA = (3 - 1, 2 - 1) = (2, 1).",
+            "Multiplica ese vector por k = 2: OA' = (4, 2).",
+            "Suma al centro O(1, 1): A' = (1 + 4, 1 + 2) = (5, 3)."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Cómo hallar el centro O si te dan la figura y su imagen",
+          "parrafos": [
+            "Une con rectas cada vértice A con su imagen A', B con B' y C con C'. El punto único donde concurren todas esas rectas es el centro de homotecia O."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Procedimiento para construir o analizar una homotecia",
+      "subtituloIndice": "Ruta visual",
+      "textoVoz": "Procedimiento para construir o analizar una homotecia. Ruta visual.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Procedimiento para construir o analizar una homotecia"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 3 · Cuatro pasos en problemas de homotecia",
+            "pie": "Aplica esta secuencia tanto en construcciones con regla como en el plano cartesiano.",
+            "pasos": [
+              {
+                "etiqueta": "1. Centro",
+                "expresion": "Ubicar O",
+                "detalle": "Identifica el centro dado o traza rectas AA' y BB' para encontrarlo."
+              },
+              {
+                "etiqueta": "2. Rayos",
+                "expresion": "Trazar OA",
+                "detalle": "Mide la distancia desde O hasta cada vértice original."
+              },
+              {
+                "etiqueta": "3. Factor",
+                "expresion": "Aplicar k",
+                "detalle": "Multiplica por |k|; si k < 0 mide hacia el lado opuesto de O."
+              },
+              {
+                "etiqueta": "4. Verificar",
+                "expresion": "Paralelismo",
+                "detalle": "Comprueba que los lados homólogos resulten paralelos y proporcionales."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Confusiones comunes al aplicar homotecias",
+      "subtituloIndice": "Errores frecuentes",
+      "textoVoz": "Confusiones comunes al aplicar homotecias. Errores frecuentes.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Confusiones comunes al aplicar homotecias"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Errores habituales y su corrección"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Error común",
+            "Por qué falla",
+            "Forma correcta"
+          ],
+          "filas": [
+            [
+              "Multiplicar el área por |k| en vez de k^2",
+              "El área crece en dos dimensiones (largo y ancho).",
+              "Usar siempre Área' = k^2 · Área."
+            ],
+            [
+              "Medir OA' desde A en lugar de desde O",
+              "Todas las distancias homotéticas se miden desde el centro O.",
+              "Medir siempre desde O hasta A y desde O hasta A'."
+            ],
+            [
+              "Multiplicar coordenadas por k cuando O no es (0,0)",
+              "Solo (x, y) -> (kx, ky) sirve si el centro es el origen.",
+              "Trasladar respecto de O: O + k · (A - O)."
+            ],
+            [
+              "Pensar que k negativo significa 'reducción'",
+              "El signo negativo solo indica inversión de lado; k = -3 amplía.",
+              "Mirar |k| para el tamaño y el signo para la orientación."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Claves finales de homotecia",
+      "subtituloIndice": "Síntesis del objetivo",
+      "textoVoz": "Claves finales de homotecia. Síntesis del objetivo.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Claves finales de homotecia"
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Resumen del OA 8",
+          "parrafos": [
+            "La homotecia preserva la forma, los ángulos y el paralelismo. Recuerda que el signo de k define la orientación (directa o inversa), |k| define la escala lineal y k^2 la escala de áreas."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Práctica en el Aula",
+          "parrafos": [
+            "Ejercita cálculos de razón k, áreas homotéticas y coordenadas en la lección interactiva de Matemática 1.º Medio."
+          ]
+        }
+      ]
+    }
+  ]
+}
