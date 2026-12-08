@@ -332,6 +332,13 @@
             "20 - 11.",
             "Son **9 personas**."
           ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Relativa acumulada",
+          "parrafos": [
+            "Es F dividida por n. En la tabla de libros, hasta 1 libro hay 11 : 20 = 0,55: el **55 %** leyó a lo más uno. En la última fila siempre vale 1, o sea 100 %."
+          ]
         }
       ]
     },

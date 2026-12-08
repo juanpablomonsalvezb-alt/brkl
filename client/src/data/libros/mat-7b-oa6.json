@@ -389,6 +389,22 @@
           "parrafos": [
             "Escribir 4a + 5b como 9ab. Son términos distintos."
           ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Quitar paréntesis",
+          "parrafos": [
+            "Con un **+** delante, los signos de adentro se quedan igual. Con un **-** delante, todos se invierten. Con un número delante, ese factor multiplica a cada término: 3(x + 2) = 3x + 6."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo C · Signo menos",
+          "enunciado": "Reducir 9m - (4m - 7).",
+          "pasos": [
+            "Cambian ambos signos: 9m - 4m + 7.",
+            "Resultado: **5m + 7**."
+          ]
         }
       ]
     },

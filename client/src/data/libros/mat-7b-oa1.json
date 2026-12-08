@@ -120,7 +120,7 @@
         {
           "tipo": "ejemplo",
           "kicker": "Ejemplo 1 · Leer contextos",
-          "enunciado": "Una buceadora está 12 m bajo el nivel del mar y un dron 12 m sobre él.",
+          "enunciado": "Una buceadora está 12 m de profundidad y un dron vuela 12 m por encima del agua.",
           "pasos": [
             "Posiciones: -12 y +12.",
             "Son opuestos y ambos están a **12 m** del nivel del mar."
