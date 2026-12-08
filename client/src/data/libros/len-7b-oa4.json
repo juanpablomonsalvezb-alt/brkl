@@ -1,0 +1,560 @@
+{
+  "id": "len-7b-oa4",
+  "oaId": "len-7b-oa4",
+  "curso": "7.º Básico",
+  "asignatura": "Lengua y Literatura",
+  "capituloEtiqueta": "Capítulo 2 · Analizar poemas",
+  "fuenteMineduc": "Currículum Mineduc, Lengua y Literatura 7.º Básico, OA 4. Referencia: Texto del Estudiante Mineduc.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Leer poemas",
+      "subtituloIndice": "Qué vas a analizar",
+      "textoVoz": "Un poema dice mucho en pocas palabras. Vas a aprender a escucharlo y a explicar lo que sugiere.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "02",
+          "etiquetaUnidad": "Módulo 1 · OA 4",
+          "titulo": "Analizar poemas"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Leer poesía es atender a las imágenes, al sonido y a la voz que habla, para descubrir una manera particular de mirar el mundo."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Distinguir un poema de un cuento.",
+            "Reconocer versos, estrofas y rimas.",
+            "Notar que algunas frases no se entienden al pie de la letra."
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Identificar al hablante lírico y su actitud.",
+            "Interpretar figuras literarias y símbolos.",
+            "Explicar cómo el ritmo y la repetición aportan al sentido."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un poema no se resuelve como un acertijo con una sola respuesta. Una **interpretación** es válida cuando puede apoyarse en palabras concretas del texto y no contradice otras partes de él."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Término",
+            "Qué es"
+          ],
+          "filas": [
+            [
+              "Verso",
+              "Cada línea del poema"
+            ],
+            [
+              "Estrofa",
+              "Conjunto de versos separado de otros por un espacio"
+            ],
+            [
+              "Hablante lírico",
+              "Voz ficticia que se expresa en el poema"
+            ],
+            [
+              "Objeto lírico",
+              "Aquello o aquel sobre lo que habla"
+            ],
+            [
+              "Motivo lírico",
+              "Tema o experiencia que provoca la expresión"
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Antes de empezar",
+          "parrafos": [
+            "Lee el poema en voz alta al menos dos veces. El oído descubre pausas y repeticiones que la vista pasa por alto."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Un poema modelo",
+      "subtituloIndice": "El texto que usaremos",
+      "textoVoz": "Escucha el poema. Fíjate en qué palabras se repiten.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Lectura"
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Casa sin ventanas abiertas",
+          "parrafos": [
+            "Vuelvo a la casa donde el pan crecía,\ny el pan ya no se acuerda de mi nombre.",
+            "La puerta bosteza al verme llegar,\nla mesa es un campo después de la siega.",
+            "Vuelvo y la escalera cruje, cruje,\ncomo una abuela contando monedas.",
+            "Solo el limonero, terco y amarillo,\nenciende en el patio mil soles pequeños."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En este poema alguien regresa a una casa que ya no es la misma. No se dice «siento tristeza»: la tristeza se **construye con imágenes** como el pan que olvida o la mesa vacía como un campo cosechado."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Qué elemento de la casa parece resistir el paso del tiempo?",
+          "respuesta": "El **limonero**. Mientras todo parece apagado, sigue «terco» y lleno de frutos, comparados con soles. Puede representar la esperanza o la memoria viva."
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "La voz del poema",
+      "subtituloIndice": "Hablante lírico y actitud",
+      "textoVoz": "El hablante lírico no es el poeta. Es la voz que el poeta crea.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Quién habla y a quién"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El **autor** es quien escribe; el **hablante lírico** es la voz que se escucha dentro del poema. Esa voz puede ser un niño, un árbol o alguien muy distinto del poeta."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Actitud",
+            "Qué hace el hablante",
+            "Señal habitual"
+          ],
+          "filas": [
+            [
+              "Enunciativa",
+              "Describe o cuenta algo con cierta distancia",
+              "Tercera persona: «el río pasa»"
+            ],
+            [
+              "Apostrófica",
+              "Se dirige a un tú",
+              "Vocativos y órdenes: «mar, escúchame»"
+            ],
+            [
+              "Carmínica",
+              "Expresa su interior",
+              "Primera persona: «me duele», «recuerdo»"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Reconocer al hablante",
+          "enunciado": "¿Quién habla en «Casa sin ventanas abiertas»?",
+          "pasos": [
+            "El verbo «vuelvo» está en primera persona.",
+            "La voz conocía la casa: recuerda el pan y se lamenta de ser olvidada.",
+            "Es un hablante que **regresa a su hogar de antes** y expresa nostalgia, con actitud predominantemente carmínica."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Decir «el poeta volvió a su casa». No sabemos si le ocurrió. Escribe «el **hablante** regresa a una casa»."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Figuras de sentido",
+      "subtituloIndice": "Comparación, metáfora y personificación",
+      "textoVoz": "El lenguaje figurado relaciona cosas distintas para que las veas de otro modo.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Lenguaje figurado"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El lenguaje **literal** significa lo que dice. El **figurado** sugiere algo más. Las figuras literarias son los procedimientos con que se logra ese efecto."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Figura",
+            "En qué consiste",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              "Comparación",
+              "Relaciona dos cosas con «como», «cual» o «parece»",
+              "Cruje como una abuela contando"
+            ],
+            [
+              "Metáfora",
+              "Identifica una cosa con otra sin nexo comparativo",
+              "La mesa es un campo después de la siega"
+            ],
+            [
+              "Personificación",
+              "Atribuye acciones humanas a lo que no lo es",
+              "La puerta bosteza"
+            ],
+            [
+              "Hipérbole",
+              "Exagera para intensificar",
+              "Mil soles pequeños"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Interpretar una metáfora",
+          "enunciado": "«La mesa es un campo después de la siega»",
+          "pasos": [
+            "**Términos:** la mesa y un campo recién cosechado.",
+            "**Rasgo común:** ambos quedaron vacíos después de haber estado llenos.",
+            "**Sentido:** hubo abundancia y compañía; ahora no queda nada. La imagen transmite **ausencia**."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Tres pasos",
+          "parrafos": [
+            "Nombra los dos elementos, busca qué comparten y explica **qué emoción o idea** produce la unión. Reconocer la figura sin interpretarla es quedarse a mitad de camino."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Sonido y ritmo",
+      "subtituloIndice": "Repetición, anáfora, aliteración y rima",
+      "textoVoz": "La poesía también significa por cómo suena.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Recursos sonoros y de construcción"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Recurso",
+            "Qué es",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              "Reiteración",
+              "Repetir una palabra o frase",
+              "La escalera cruje, cruje"
+            ],
+            [
+              "Anáfora",
+              "Repetir al comienzo de varios versos",
+              "Nadie en la sala / nadie en el patio"
+            ],
+            [
+              "Aliteración",
+              "Repetir un sonido cercano",
+              "El susurro suave de los sauces"
+            ],
+            [
+              "Onomatopeya",
+              "Imitar un ruido con palabras",
+              "El tictac del reloj"
+            ],
+            [
+              "Rima consonante",
+              "Coinciden todos los sonidos desde la última vocal acentuada",
+              "Camino / destino"
+            ],
+            [
+              "Rima asonante",
+              "Coinciden solo las vocales",
+              "Casa / rama"
+            ],
+            [
+              "Hipérbaton",
+              "Alterar el orden habitual de la oración",
+              "De la tarde cae la luz"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El **ritmo** nace de las pausas, los acentos, el largo de los versos y las repeticiones. Un poema puede no rimar y tener un ritmo muy marcado: son los **versos libres**, como los del poema modelo."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Efecto de una repetición",
+          "enunciado": "«La escalera cruje, cruje»",
+          "pasos": [
+            "Se repite el verbo seguido.",
+            "Suena como pasos, uno tras otro, en una casa silenciosa.",
+            "Efecto: se **alarga el momento** y se hace notar que no hay otros ruidos."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Símbolos y visión",
+      "subtituloIndice": "Del detalle al sentido total",
+      "textoVoz": "Algunas palabras se cargan de un significado que va más allá de la cosa.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Símbolo y visión de mundo"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un **símbolo** es un elemento concreto que representa una idea: el camino puede ser la vida; el invierno, la vejez o la pérdida. Su significado depende del poema donde aparece, así que revisa qué palabras lo rodean."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Elemento",
+            "Qué sugiere en este poema",
+            "Pista"
+          ],
+          "filas": [
+            [
+              "Pan",
+              "Vida familiar y cuidado",
+              "Antes crecía en la casa"
+            ],
+            [
+              "Puerta",
+              "Una casa cansada",
+              "Bosteza"
+            ],
+            [
+              "Limonero",
+              "Algo que persiste",
+              "Terco, enciende soles"
+            ],
+            [
+              "Amarillo y soles",
+              "Luz y calor",
+              "Contrastan con el abandono"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La **visión de mundo** es la forma de entender la vida que el poema deja ver: cómo mira el tiempo, la naturaleza, el amor o la comunidad. Aquí, el tiempo cambia lo que amamos, pero algo permanece y vale la pena mirarlo."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Contraste",
+          "parrafos": [
+            "Cuando un poema opone dos imágenes (casa apagada y limonero luminoso), pregunta qué gana cada una al estar junto a la otra."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Estrofa y poema",
+      "subtituloIndice": "Relacionar las partes",
+      "textoVoz": "Cada estrofa aporta un paso. Juntas forman un recorrido.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Del fragmento al todo"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Recorrido del poema modelo",
+            "pie": "Cómo avanza la emoción estrofa por estrofa.",
+            "pasos": [
+              {
+                "etiqueta": "Estrofa 1",
+                "expresion": "Regreso",
+                "detalle": "El olvido del pan"
+              },
+              {
+                "etiqueta": "Estrofa 2",
+                "expresion": "Vacío",
+                "detalle": "Puerta cansada y mesa sola"
+              },
+              {
+                "etiqueta": "Estrofa 3",
+                "expresion": "Memoria",
+                "detalle": "El crujido evoca a una abuela"
+              },
+              {
+                "etiqueta": "Estrofa 4",
+                "expresion": "Resistencia",
+                "detalle": "El limonero ilumina"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Al comentar un verso, explica siempre **cómo se conecta con el conjunto**. El último verso suele reforzar, resumir o dar vuelta lo anterior. En este caso, la palabra «Solo» anuncia un giro."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Comentario completo",
+          "enunciado": "¿Qué sentimiento domina el poema?",
+          "pasos": [
+            "**Afirmación:** domina una nostalgia que no cae del todo en desesperanza.",
+            "**Evidencia:** el pan olvida al hablante, pero el limonero «enciende» soles.",
+            "**Explicación:** las primeras imágenes muestran pérdida y la última ofrece una luz que permanece."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Qué cambiaría si el poema terminara en la tercera estrofa?",
+          "respuesta": "Quedaría solo la sensación de pérdida. El cierre con el limonero **abre una salida** y cambia el sentido total."
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Poema y contexto",
+      "subtituloIndice": "Conectar y opinar",
+      "textoVoz": "Un poema conversa con tu experiencia y con otros textos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Dialogar con el poema"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Para interpretar puedes usar lo que sabes sobre la época o la vida del autor, y también tu propia experiencia. Estos apoyos **enriquecen** la lectura, pero no reemplazan lo que dicen los versos."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La poesía popular chilena, como la **décima** de los cantores a lo poeta, usa estrofas de diez versos con rima y trata temas como el campo, el amor o la historia. Los romances y muchas canciones actuales comparten con la poesía el ritmo y las imágenes."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Pregunta para comparar dos poemas",
+            "Qué observar"
+          ],
+          "filas": [
+            [
+              "¿Tratan el mismo motivo?",
+              "Regreso, amor, naturaleza, muerte"
+            ],
+            [
+              "¿Con qué actitud?",
+              "Lamento, celebración, reclamo"
+            ],
+            [
+              "¿Qué imágenes usan?",
+              "Campos de sentido repetidos"
+            ],
+            [
+              "¿Qué visión dejan?",
+              "Esperanza, resignación, asombro"
+            ]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Cuidado",
+          "parrafos": [
+            "«Cada uno entiende lo que quiere» no es un análisis. Tu lectura puede ser personal, pero necesita **versos que la sostengan**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Práctica",
+      "subtituloIndice": "Un poema nuevo",
+      "textoVoz": "Lee dos veces y responde en tu cuaderno.",
+      "bloques": [
+        {
+          "tipo": "recuadro",
+          "titulo": "Lluvia de abril",
+          "parrafos": [
+            "Ven, lluvia, ven descalza por mi calle,\nven con tus dedos finos a llamarme.",
+            "Los techos son tambores de la tarde,\nel gato es una nube que se arrolla.",
+            "Yo guardo en un frasco tu rumor,\npor si el verano seca mi canción."
+          ]
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "¿A quién se dirige el hablante y qué actitud predomina?",
+            "Identifica una personificación y explica su efecto.",
+            "Interpreta la metáfora «los techos son tambores de la tarde».",
+            "¿Qué recurso se repite en los dos primeros versos?",
+            "¿Qué puede simbolizar el frasco?",
+            "Escribe el motivo lírico y la visión sobre la lluvia, con una evidencia."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 10,
+      "tituloCorto": "Respuestas",
+      "subtituloIndice": "Comprueba y sintetiza",
+      "textoVoz": "Compara tus respuestas con estas y revisa las evidencias que usaste.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Se dirige a la **lluvia**; predomina la actitud **apostrófica** («Ven, lluvia»).",
+            "«Ven descalza» o «con tus dedos finos»: la lluvia parece una **visitante cercana** y delicada.",
+            "Techos y tambores comparten el **sonido de los golpes**; la tarde suena a ritmo y fiesta.",
+            "La **repetición de «ven»**, que insiste en el llamado y marca el ritmo.",
+            "El deseo de **conservar un recuerdo** o una fuente de inspiración para los tiempos difíciles.",
+            "Motivo: la llegada de la lluvia. La ve como compañía que inspira: guarda su rumor por si le falta su «canción»."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Recuerda",
+            "Clave"
+          ],
+          "filas": [
+            [
+              "Hablante lírico",
+              "Voz del poema, no el autor"
+            ],
+            [
+              "Figura",
+              "Reconocer e interpretar"
+            ],
+            [
+              "Sonido",
+              "Qué efecto produce"
+            ],
+            [
+              "Símbolo",
+              "Cosa que representa una idea"
+            ],
+            [
+              "Sentido total",
+              "Cómo se unen las estrofas"
+            ]
+          ]
+        },
+        {
+          "tipo": "fuente",
+          "texto": "Elaboración propia para el OA 4. Referencia de alcance: texto escolar Mineduc de la asignatura para 7.º."
+        }
+      ]
+    }
+  ]
+}
