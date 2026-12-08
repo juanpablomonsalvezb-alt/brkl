@@ -547,10 +547,10 @@ const MALLA_8B_CURADA: AsignaturaJson[] = [
     slug: "ingles",
     nombre: "Inglés",
     oas: [
-      { oaCodigo: "OA 9", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Demostrar comprensión de ideas generales e información explícita en textos adaptados y auténticos", nucleoExamen: true, estado: "pendiente" },
-      { oaCodigo: "OA 10", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Demostrar comprensión de textos no literarios (como descripciones, artículos de revista, instrucciones", nucleoExamen: true, estado: "pendiente" },
-      { oaCodigo: "OA 13", semestre: "S2", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Escribir historias e información relevante, usando recursos multimodales que refuercen el mensaje en", nucleoExamen: true, estado: "pendiente" },
-      { oaCodigo: "OA 16", semestre: "S2", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Demostrar conocimiento y uso del lenguaje en sus textos escritos por medio de las siguientes funciones", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 9", oaId: "ing-8b-oa9", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Demostrar comprensión de ideas generales e información explícita en textos adaptados y auténticos", nucleoExamen: true, estado: "listo" },
+      { oaCodigo: "OA 10", oaId: "ing-8b-oa10", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Demostrar comprensión de textos no literarios (como descripciones, artículos de revista, instrucciones", nucleoExamen: true, estado: "listo" },
+      { oaCodigo: "OA 13", oaId: "ing-8b-oa13", semestre: "S2", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Escribir historias e información relevante, usando recursos multimodales que refuercen el mensaje en", nucleoExamen: true, estado: "listo" },
+      { oaCodigo: "OA 16", oaId: "ing-8b-oa16", semestre: "S2", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Demostrar conocimiento y uso del lenguaje en sus textos escritos por medio de las siguientes funciones", nucleoExamen: true, estado: "listo" },
     ],
   },
 ];

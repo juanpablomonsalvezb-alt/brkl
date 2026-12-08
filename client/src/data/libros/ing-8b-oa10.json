@@ -1,0 +1,455 @@
+{
+  "id": "ing-8b-oa10",
+  "oaId": "ing-8b-oa10",
+  "curso": "8.º Básico",
+  "asignatura": "Inglés",
+  "capituloEtiqueta": "Chapter 2 · Non-Literary Texts",
+  "fuenteMineduc": "Referencia: Inglés 8.º básico, textos del estudiante y cuaderno de actividades (Mineduc, líneas INGBC e INGPC), guías docentes y temario oficial de exámenes libres. Redacción, ejemplos y ejercicios propios.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Leer textos no literarios reales",
+      "subtituloIndice": "Cómo abordar artículos, correos, avisos y gráficos",
+      "textoVoz": "En este capítulo aprenderás a identificar el propósito de un texto no literario, separar hechos de opiniones y reconocer sufijos clave.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "2",
+          "etiquetaUnidad": "Módulo 1 · Textos no literarios",
+          "titulo": "Propósito, relaciones y vocabulario en uso"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Aprenderás a analizar textos reales en inglés como artículos de revista, sitios web, correos, avisos, biografías, instrucciones y gráficos, diferenciando hechos de opiniones."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Reconocer tipos de texto por su formato",
+            "Identificar ideas generales y datos explícitos"
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Determinar el propósito comunicativo de un texto",
+            "Distinguir hechos comprobables de opiniones personales",
+            "Usar conectores y sufijos **-er** e **-ion** para ampliar vocabulario"
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Todos los días encuentras textos no literarios en inglés: un aviso de aplicación, una reseña de videojuego, un correo informativo o un gráfico ambiental. Cada formato tiene pistas visibles que delatan su finalidad."
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Tipos de texto y propósito comunicativo",
+      "subtituloIndice": "Qué busca lograr cada formato no literario",
+      "textoVoz": "Antes de analizar los detalles, pregúntate para qué se escribió el texto: informar, instruir, convencer o contar una vida.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Mapa de propósitos y pistas visuales"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Tipo de texto",
+            "Propósito principal",
+            "Pistas típicas en inglés"
+          ],
+          "filas": [
+            [
+              "Artículo / página web",
+              "Informar o explicar un tema",
+              "Title, subheadings, dates, data"
+            ],
+            [
+              "Instrucciones / receta",
+              "Guiar pasos en orden",
+              "First, next, then, verbos en imperativo"
+            ],
+            [
+              "Aviso publicitario",
+              "Convencer o invitar",
+              "Join now!, Free!, Best price!, signos de exclamación"
+            ],
+            [
+              "Email / mensaje",
+              "Comunicarse con un destinatario",
+              "Subject, Dear..., Best regards"
+            ],
+            [
+              "Biografía",
+              "Relatar hitos de una persona",
+              "Born in..., fechas, verbos en pasado"
+            ],
+            [
+              "Gráfico / tabla",
+              "Comparar cifras visualmente",
+              "Axes, percentages, labels"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Descubrir el propósito",
+          "enunciado": "Texto: *Download EcoRoute today! Find the fastest bike path in seconds. Free for students!*",
+          "pasos": [
+            "Usa verbos en imperativo (*Download*, *Find*) y promesas llamativas (*fastest*, *Free*).",
+            "No cuenta una historia ni da pasos de experimento: su propósito es **convencer** de descargar la app."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Cuál es la diferencia entre el **tema** y el **propósito** de un texto?",
+          "respuesta": "El tema dice de qué habla el texto (por ejemplo, bicicletas); el propósito dice para qué fue escrito (informar, instruir o convencer)."
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Diferenciar hecho y opinión",
+      "subtituloIndice": "Cómo separar datos verificables de juicios personales",
+      "textoVoz": "Un hecho se puede comprobar con evidencia; una opinión refleja lo que alguien siente, cree o valora.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Hecho (fact) frente a opinión (opinion)"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Regla para distinguirlos",
+            "pie": "Aplica esta prueba rápida sobre cualquier oración de un artículo o reseña.",
+            "nodos": [
+              {
+                "titulo": "Hecho (Fact)",
+                "detalle": "Se verifica con fechas, medidas o registros objetivos. Ej.: *Chile has over 4 000 km of coastline.*"
+              },
+              {
+                "titulo": "Opinión (Opinion)",
+                "detalle": "Depende del punto de vista o gusto personal. Ej.: *Southern beaches are the most relaxing places.*"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Señales de opinión en inglés",
+            "Ejemplo de opinión",
+            "Versión convertida en hecho"
+          ],
+          "filas": [
+            [
+              "I think / I believe / In my view",
+              "I think online classes are better.",
+              "Online classes use digital platforms."
+            ],
+            [
+              "Adjetivos valorativos (best, boring, amazing)",
+              "This museum is amazing.",
+              "The museum opened in 2015."
+            ],
+            [
+              "Modales de recomendación (should)",
+              "Everyone should learn coding.",
+              "Coding is taught in 8th grade."
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Clasificar enunciados",
+          "enunciado": "En una reseña de revista: (1) *The battery lasts twelve hours.* (2) *The design looks super cool.*",
+          "pasos": [
+            "Enunciado 1 se puede medir con un reloj: es un **hecho**.",
+            "Enunciado 2 depende del gusto de quien escribe (*super cool*): es una **opinión**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Cuidado con las opiniones disfrazadas",
+          "parrafos": [
+            "Que una frase no empiece con *I think* no la convierte automáticamente en hecho. *History is the hardest subject* sigue siendo una opinión."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Secuencia, causa-efecto y condición",
+      "subtituloIndice": "Conectores clave de octavo básico",
+      "textoVoz": "Conectores como so, then, until, also y maybe ordenan el tiempo, suman ideas o expresan posibilidad.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cinco conectores imprescindibles del OA 10"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Conector",
+            "Función",
+            "Ejemplo original"
+          ],
+          "filas": [
+            [
+              "so",
+              "Consecuencia / resultado",
+              "The lab was full, so we moved to room 4."
+            ],
+            [
+              "then",
+              "Secuencia temporal (luego)",
+              "Save the file, then send it by email."
+            ],
+            [
+              "until",
+              "Límite de tiempo (hasta que)",
+              "Wait until the green light turns on."
+            ],
+            [
+              "also",
+              "Adición (también / además)",
+              "The blog offers videos and also includes quizzes."
+            ],
+            [
+              "maybe",
+              "Posibilidad / duda (quizás)",
+              "Maybe the train will arrive five minutes early."
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Elegir el conector exacto",
+          "enunciado": "Oración: *Keep stirring the mixture ___ it becomes smooth.*",
+          "pasos": [
+            "Se indica un límite de tiempo que marca cuándo parar de revolver.",
+            "El conector correcto es **until**."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué *so* y *because* no son intercambiables?",
+          "respuesta": "Porque **because** introduce la causa y **so** introduce la consecuencia. Cambiar uno por otro invierte el sentido lógico."
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Formación de palabras: sufijos -er e -ion",
+      "subtituloIndice": "Cómo deducir vocabulario nuevo desde la raíz",
+      "textoVoz": "Los sufijos transforman una palabra conocida en otra: -er forma comparativos y -ion convierte verbos en sustantivos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Sufijo -er en comparaciones"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Cuando agregas **-er** a un adjetivo corto, comparas dos elementos (*fast -> faster*, *cold -> colder*, *safe -> safer*). Si termina en consonante + **y**, cambia la **y** por **i** (*easy -> easier*)."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Sufijo -ion (y -tion / -ation) para crear sustantivos"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Muchos verbos en inglés se transforman en sustantivos abstractos al sumar **-ion**. Reconocer la raíz te permite entender cientos de palabras técnicas sin diccionario."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Verbo base",
+            "Sustantivo con -ion",
+            "Significado en español"
+          ],
+          "filas": [
+            [
+              "inform",
+              "information",
+              "información"
+            ],
+            [
+              "communicate",
+              "communication",
+              "comunicación"
+            ],
+            [
+              "celebrate",
+              "celebration",
+              "celebración"
+            ],
+            [
+              "pollute",
+              "pollution",
+              "contaminación"
+            ],
+            [
+              "invent",
+              "invention",
+              "invención"
+            ],
+            [
+              "protect",
+              "protection",
+              "protección"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Deducir una palabra con sufijo",
+          "enunciado": "En un artículo lees: *Water conservation starts at home.*",
+          "pasos": [
+            "Retiras el sufijo **-ation** y reconoces la raíz *conserve* (conservar).",
+            "Concluyes que *conservation* significa conservación o cuidado del agua."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Leer gráficos, tablas y biografías breves",
+      "subtituloIndice": "Extraer conclusiones exactas sin distorsionar datos",
+      "textoVoz": "En gráficos y biografías debes fijarte en las unidades, fechas y comparaciones exactas antes de responder.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Interpretar datos numéricos en inglés"
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Encuesta escolar · How Students Practice English (100 students)",
+          "parrafos": [
+            "Music lyrics: 42 students | Short videos: 31 students | Video games: 19 students | Printed magazines: 8 students."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Comparar datos de una tabla",
+          "enunciado": "¿Qué afirmación es verdadera según los datos?",
+          "pasos": [
+            "Afirmación A: *Printed magazines are more popular than video games.* Falso (8 < 19).",
+            "Afirmación B: *Music lyrics are the most popular option, with 11 more votes than short videos.* Verdadero (42 - 31 = 11)."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente en gráficos",
+          "parrafos": [
+            "No confundas cantidad total con diferencia. Si preguntan *How many more...?*, debes restar los dos valores."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Análisis integrado de una página web",
+      "subtituloIndice": "Unir propósito, hecho-opinión y conectores",
+      "textoVoz": "Veamos cómo funcionan juntas todas las herramientas del capítulo en un texto auténtico simulado.",
+      "bloques": [
+        {
+          "tipo": "recuadro",
+          "titulo": "Web Article · Smart Compost Bins in Temuco",
+          "parrafos": [
+            "Last year, three public schools in Temuco installed smart compost bins in their gardens. Sensors measure humidity and temperature until the organic waste turns into rich soil. Students check the data on a tablet and also write weekly reports. Many teachers believe this is the smartest environmental project in the region. If more schools copy this model, cities will reduce organic trash faster."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Radiografía completa del texto",
+          "enunciado": "Identifica propósito, un hecho, una opinión, un comparativo con **-er** y un conector de adición.",
+          "pasos": [
+            "Propósito: informar sobre un proyecto escolar de compostaje inteligente.",
+            "Hecho: *Three public schools in Temuco installed smart compost bins.* / Opinión: *Many teachers believe this is the smartest...*",
+            "Comparativo con -er: **faster** (más rápido). Conector de adición: **also**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Práctica nueva de textos no literarios",
+      "subtituloIndice": "Resuelve las cuatro actividades sobre el texto",
+      "textoVoz": "Lee el aviso y la nota breve para comprobar tu dominio de propósito, hechos, conectores y sufijos.",
+      "bloques": [
+        {
+          "tipo": "recuadro",
+          "titulo": "Texto A · Email informativo",
+          "parrafos": [
+            "Subject: Science Fair Registration | Dear students, our annual Science Fair takes place on Friday, October 16. First, choose a partner. Then register your invention on the school website until Tuesday at 5 p.m. Last year, 64 projects participated, so please sign up early. In my opinion, this fair is the best opportunity to share creative ideas. Best regards, Prof. Morales."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejercicios"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "1. ¿Cuál es el tipo de texto y su propósito principal?",
+            "2. Escribe un **hecho** y una **opinión** tomados del correo.",
+            "3. Indica qué función cumple cada conector destacado: **then**, **until** y **so**.",
+            "4. Encuentra una palabra terminada en **-ion** en el texto y escribe el verbo base del que deriva."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Síntesis y solucionario",
+      "subtituloIndice": "Resumen del capítulo y respuestas verificadas",
+      "textoVoz": "Comprueba tus respuestas y repasa los conceptos clave antes de pasar a la práctica del Aula.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Resumen para el examen"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "El formato del texto (saludo, imperativos, fechas o cifras) revela su **propósito**.",
+            "Un **hecho** se comprueba objetivamente; una **opinión** expresa valoración o creencia.",
+            "Domina los conectores **so** (efecto), **then** (luego), **until** (hasta que), **also** (también) y **maybe** (quizás).",
+            "Usa el sufijo **-er** para comparativos y **-ion** para reconocer sustantivos derivados de verbos."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas de la práctica (página 8)"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Actividad",
+            "Respuesta esperada"
+          ],
+          "filas": [
+            [
+              "1. Tipo y propósito",
+              "Email informativo; busca informar la fecha e instruir cómo inscribirse en la feria científica."
+            ],
+            [
+              "2. Hecho y opinión",
+              "Hecho: 64 projects participated last year (o la fecha October 16). Opinión: In my opinion, this fair is the best opportunity..."
+            ],
+            [
+              "3. Conectores",
+              "then = secuencia; until = límite de tiempo; so = consecuencia/resultado."
+            ],
+            [
+              "4. Sufijo -ion",
+              "Registration (de register) o invention (de invent) u opinion."
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

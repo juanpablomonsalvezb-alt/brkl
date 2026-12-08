@@ -1,0 +1,483 @@
+{
+  "id": "ing-8b-oa16",
+  "oaId": "ing-8b-oa16",
+  "curso": "8.º Básico",
+  "asignatura": "Inglés",
+  "capituloEtiqueta": "Chapter 4 · Language Functions",
+  "fuenteMineduc": "Referencia: Inglés 8.º básico, textos del estudiante y cuaderno de actividades (Mineduc, líneas INGBC e INGPC), guías docentes y temario oficial de exámenes libres. Redacción, ejemplos y ejercicios propios.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "El idioma en acción al escribir",
+      "subtituloIndice": "Las funciones gramaticales clave de octavo básico",
+      "textoVoz": "En este capítulo dominarás las estructuras esenciales de octavo básico para cuantificar, comparar, describir, hablar del futuro y plantear condiciones.",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "4",
+          "etiquetaUnidad": "Módulo 2 · Lenguaje en uso",
+          "titulo": "Funciones comunicativas en textos escritos"
+        },
+        {
+          "tipo": "bajada",
+          "texto": "Aprenderás a usar con precisión cantidades, ordinales, preferencias, comparativos y superlativos, preposiciones de tiempo y dirección, planes futuros, predicciones y condiciones."
+        },
+        {
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Usar presente simple y pasado simple en oraciones cortas",
+            "Describir personas y lugares con adjetivos básicos"
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Cuantificar con *a lot of, several, all the* y números ordinales",
+            "Comparar con **-er / more** y **the -est / the most**",
+            "Expresar planes y predicciones con *going to*, *present continuous*, *will* y *if*"
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La gramática sirve para comunicar intenciones concretas. Si sabes qué función necesitas cumplir al escribir, elegir la estructura correcta se vuelve natural y seguro."
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Cantidades, números grandes y ordinales",
+      "subtituloIndice": "Contar, enumerar y señalar orden con exactitud",
+      "textoVoz": "Para hablar de cuántas personas o cosas hay, combina cuantificadores con números cardinales y ordinales.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cuantificadores y números en contexto"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Función",
+            "Expresión en inglés",
+            "Ejemplo original"
+          ],
+          "filas": [
+            [
+              "Gran cantidad",
+              "a lot of + sustantivo",
+              "There are a lot of cyclists on the coastal path."
+            ],
+            [
+              "Totalidad",
+              "all the + sustantivo",
+              "All the classrooms have natural light."
+            ],
+            [
+              "Varios / varias",
+              "several + plural",
+              "Several students brought reusable cups."
+            ],
+            [
+              "Números grandes",
+              "hundred / thousand",
+              "The library received two hundred and fifty new books."
+            ],
+            [
+              "Orden (ordinales)",
+              "first, second, third, fourth",
+              "Camila finished in second place; Diego was third."
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Elegir entre cardinal y ordinal",
+          "enunciado": "Completa: *Our team won ___ prize in the robotics contest.* (1.º)",
+          "pasos": [
+            "Indica posición en un orden, no cantidad.",
+            "Se usa el número ordinal: **first** (*won first prize*)."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente con ordinales",
+          "parrafos": [
+            "Recuerda que 1.º, 2.º y 3.º son irregulares (**first**, **second**, **third**); desde el 4.º se agrega **-th** (*fourth*, *fifth*, *tenth*)."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Gustos, preferencias, comparativos y superlativos",
+      "subtituloIndice": "Expresar valoraciones y comparar dos o más elementos",
+      "textoVoz": "Usa gerundios para expresar gustos, comparativos para contrastar dos cosas y superlativos para destacar el extremo de un grupo.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Gustos y preferencias"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Con **love, enjoy, hate, don't mind** se usa verbo terminado en **-ing** (*I don't mind waking up early*). Para expresar un deseo futuro cortés usa **would like to** (*I'd like to visit Rapa Nui*)."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Comparativos (2 elementos) y superlativos (3 o más)"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Tipo de adjetivo",
+            "Comparativo (+ than)",
+            "Superlativo (the + ...)"
+          ],
+          "filas": [
+            [
+              "Corto (1 sílaba): tall, fast",
+              "taller than / faster than",
+              "the tallest / the fastest"
+            ],
+            [
+              "Termina en -y: busy, easy",
+              "busier than / easier than",
+              "the busiest / the easiest"
+            ],
+            [
+              "Largo (2+ sílabas): expensive, modern",
+              "more expensive than",
+              "the most expensive"
+            ],
+            [
+              "Irregulares: good / bad",
+              "better than / worse than",
+              "the best / the worst"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Comparar mercados de la ciudad",
+          "enunciado": "Compara dos tiendas y destaca la mejor de toda la ciudad.",
+          "pasos": [
+            "Dos tiendas: *Market A is **cheaper than** Market B.*",
+            "Grupo completo: *Market A is **the best** market in town, and Market C is **the most expensive**.*"
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué es incorrecto escribir *more taller* o *the most best*?",
+          "respuesta": "Porque mezclan dos formas de comparación al mismo tiempo. Usa solo **taller** y **the best**."
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Preposiciones de tiempo y de dirección",
+      "subtituloIndice": "Ubicar cuándo ocurre algo y hacia dónde se mueve",
+      "textoVoz": "Las preposiciones in, on y at precisan el tiempo; into, out of, from y to describen trayectos y dirección.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Tiempo: in, on, at"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Pirámide de preposiciones de tiempo",
+            "pie": "De lo más amplio a lo más exacto.",
+            "nodos": [
+              {
+                "titulo": "IN (amplio)",
+                "detalle": "Meses, años, estaciones: *in December, in 2027, in winter*."
+              },
+              {
+                "titulo": "ON (día exacto)",
+                "detalle": "Días y fechas: *on Saturday, on May 21*."
+              },
+              {
+                "titulo": "AT (hora exacta)",
+                "detalle": "Horas y momentos puntuales: *at 10:00 o'clock, at noon*."
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Dirección y movimiento"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Preposición",
+            "Movimiento",
+            "Ejemplo original"
+          ],
+          "filas": [
+            [
+              "into",
+              "Hacia adentro de un espacio",
+              "She walked into the bank."
+            ],
+            [
+              "out of",
+              "Hacia afuera de un espacio",
+              "He came out of the bookstore."
+            ],
+            [
+              "from ... to ...",
+              "Origen y destino",
+              "We walked from the station to the museum."
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Combinar tiempo y dirección",
+          "enunciado": "Completa: *The train leaves ___ 8:30 ___ Monday, going ___ Talca ___ Chillán.*",
+          "pasos": [
+            "Tiempo: hora exacta -> **at** 8:30; día de la semana -> **on** Monday.",
+            "Dirección: origen y destino -> **from** Talca **to** Chillán."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Planes futuros, predicciones y primera condicional",
+      "subtituloIndice": "Elegir entre going to, present continuous y will",
+      "textoVoz": "En inglés no existe una sola forma de hablar del futuro: depende de si es una intención, una cita fija o una predicción.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Tres formas de hablar del futuro"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Estructura",
+            "Cuándo usarla",
+            "Ejemplo original"
+          ],
+          "filas": [
+            [
+              "be going to + verbo",
+              "Planes e intenciones decididas",
+              "I am going to study astronomy next year."
+            ],
+            [
+              "Present continuous (futuro)",
+              "Citas o arreglos ya agendados",
+              "My aunt is arriving tomorrow morning."
+            ],
+            [
+              "will + verbo base",
+              "Predicciones futuras lejanas o espontáneas",
+              "Humans will build solar stations on Mars."
+            ]
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Condiciones reales con If (First Conditional)"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Para expresar que una acción presente provocará un resultado futuro probable, usa **If + presente simple, ... will + verbo base**."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Construir una primera condicional",
+          "enunciado": "Condición: comprar un auto solar. Resultado: ahorrar energía.",
+          "pasos": [
+            "Cláusula con *if* en presente: *If my family buys a solar car,*",
+            "Resultado con *will*: *we will save a lot of energy.*",
+            "Oración completa: *If my family buys a solar car, we will save a lot of energy.*"
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error clásico en la condicional",
+          "parrafos": [
+            "Nunca pongas **will** justo después de **if**. Escribe *If it rains, we will stay inside*, nunca *If it will rain...*."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Describir objetos, lugares y personas con precisión",
+      "subtituloIndice": "Orden de adjetivos, nacionalidades y detalles visuales",
+      "textoVoz": "En inglés los adjetivos van antes del sustantivo y siguen un orden natural, como tamaño antes de color.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Describir con claridad"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Recurso descriptivo",
+            "Regla práctica",
+            "Ejemplo original"
+          ],
+          "filas": [
+            [
+              "Orden de adjetivos",
+              "Opinión / tamaño + color + sustantivo",
+              "It is a **big brown** wooden cabin."
+            ],
+            [
+              "Nacionalidades",
+              "Siempre con mayúscula",
+              "They are **French** and **Chilean** artists."
+            ],
+            [
+              "Identificar personas",
+              "the man in (ropa) / the woman with (rasgo)",
+              "The woman **with** glasses is our guide."
+            ],
+            [
+              "Evaluar un lugar",
+              "location / accommodation / destination",
+              "The accommodation was clean and quiet."
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Describir una foto de viaje",
+          "enunciado": "Une los datos: edificio grande y blanco; guía canadiense con mochila azul.",
+          "pasos": [
+            "Ordena tamaño antes de color: *the big white building*.",
+            "Agrega nacionalidad con mayúscula y rasgo con *with*: *our Canadian guide with a blue backpack.*"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Expresiones frecuentes, compuestos y frecuencia",
+      "subtituloIndice": "Naturalidad en textos cotidianos y digitales",
+      "textoVoz": "Combinar adverbios de frecuencia, verbos compuestos y expresiones comunes hace que tu inglés suene fluido.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Expresiones útiles, phrasal verbs y frecuencia"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Categoría",
+            "Ejemplos clave",
+            "Uso en oración"
+          ],
+          "filas": [
+            [
+              "Verbos compuestos / frases",
+              "get on, get off, look at, arrive at",
+              "Get off the bus at the second stop."
+            ],
+            [
+              "Léxico digital / compuesto",
+              "download, upload, website, smartphone",
+              "Let's upload our photos to the class website."
+            ],
+            [
+              "Adverbios de frecuencia",
+              "always, usually, sometimes, never",
+              "I sometimes visit my cousins in the countryside."
+            ],
+            [
+              "Secuencia",
+              "first, next, then, finally",
+              "First, open the app; then click download."
+            ]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Posición del adverbio de frecuencia",
+          "parrafos": [
+            "Los adverbios **always, sometimes, never** van **antes** del verbo principal (*I never forget my keys*), pero **después** del verbo *be* (*She is always punctual*)."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Práctica integral de funciones del idioma",
+      "subtituloIndice": "Aplica las estructuras de octavo básico",
+      "textoVoz": "Completa y corrige estos cinco ejercicios que cubren las funciones evaluadas en el examen libre.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejercicios"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "1. Completa con el comparativo o superlativo correcto: a) *A train is ___ (fast) than a bicycle.* b) *That museum is ___ (interesting) place in the city.*",
+            "2. Completa con **in**, **on** o **at**: *The concert starts ___ 7:30 p.m. ___ Friday ___ November.*",
+            "3. Completa la primera condicional: *If we ___ (recycle) glass bottles, our neighborhood ___ (be) cleaner.*",
+            "4. Ordena los adjetivos y corrige las mayúsculas: *a / blue / small / suitcase* y *they are french tourists.*",
+            "5. Elige la opción correcta: *I don't mind (help / helping) my sister, and I (always go / go always) to the library on Tuesdays.*"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Síntesis y solucionario",
+      "subtituloIndice": "Resumen maestro de OA 16 y respuestas verificadas",
+      "textoVoz": "Revisa tus respuestas y confirma que dominas cada función comunicativa del año.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Resumen rápido para el examen"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Cantidades y orden: *a lot of, several, all the*, ordinales (*first, second, third*).",
+            "Gustos y comparaciones: *love/enjoy/don't mind + -ing*; *-er / more... than*; *the -est / the most*.",
+            "Tiempo y dirección: *in* (mes/año), *on* (día), *at* (hora); *into, out of, from, to*.",
+            "Futuro y condición: *going to* (plan), *present continuous* (cita), *will* (predicción), *If + presente, will + verbo*."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Respuestas de la práctica (página 8)"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Ejercicio",
+            "Respuesta correcta"
+          ],
+          "filas": [
+            [
+              "1. Comparativo y superlativo",
+              "a) faster; b) the most interesting."
+            ],
+            [
+              "2. Preposiciones de tiempo",
+              "at 7:30 p.m. on Friday in November."
+            ],
+            [
+              "3. Primera condicional",
+              "If we recycle glass bottles, our neighborhood will be cleaner."
+            ],
+            [
+              "4. Adjetivos y nacionalidad",
+              "a small blue suitcase / They are French tourists."
+            ],
+            [
+              "5. Gerundio y frecuencia",
+              "helping / always go."
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}
