@@ -1,0 +1,263 @@
+{
+  "id": "mat-3m-oa3",
+  "oaId": "mat-3m-oa3",
+  "curso": "3.º Medio",
+  "asignatura": "Matemática",
+  "capituloEtiqueta": "OA 3 · Módulo 1 · Funciones y Modelamiento",
+  "fuenteMineduc": "Referencia curricular: manual escolar de Matemática 3.º y 4.º Medio (Mineduc / Santillana), guías docentes y temario oficial de exámenes libres. Redacción, ejemplos resueltos y esquemas de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Portada de la guía",
+      "subtituloIndice": "Portada",
+      "textoVoz": "Portada de la guía. Interpretar parámetros de modelos exponenciales y logarítmicos, proyectar valores y evaluar el dominio pertinente al contexto..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "3",
+          "etiquetaUnidad": "Módulo 1 · Funciones y Modelamiento · OA 3",
+          "titulo": "Modelos Exponenciales y Logarítmicos"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Muchos fenómenos reales no crecen sumando una cantidad fija cada hora, sino multiplicándose por un factor constante: un cultivo de bacterias que se duplica, el capital con interés compuesto o la desintegración de un isótopo radiactivo."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En esta guía trabajarás la función exponencial f(x) = a · b^x y su función inversa, la función logarítmica g(x) = log_b(x), para hacer proyecciones y despejar tiempos."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Meta de aprendizaje",
+          "parrafos": [
+            "Distinguirás crecimiento y decrecimiento exponencial, usarás logaritmos para hallar exponentes desconocidos y analizarás dónde tiene sentido cada modelo."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "La función exponencial f(x) = a · b^x",
+      "subtituloIndice": "Concepto",
+      "textoVoz": "La función exponencial f(x) = a · b^x. Módulo 1 · Funciones y Modelamiento.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "La función exponencial f(x) = a · b^x"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Qué significa cada parámetro"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En el modelo f(x) = a · b^x (siendo a > 0, b > 0 y b ≠ 1), el número a representa el valor inicial cuando x = 0, mientras que b es el factor de cambio por cada unidad que aumenta x."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Si b > 1, el modelo describe un crecimiento exponencial (por ejemplo, b = 1,08 indica un aumento del 8% por período). Si 0 < b < 1, describe un decrecimiento exponencial (por ejemplo, b = 0,85 indica una pérdida del 15% por período)."
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Comportamiento según la base b"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Condición en b",
+            "Tipo de proceso",
+            "Ejemplo cotidiano"
+          ],
+          "filas": [
+            [
+              "b > 1 (ej. b = 2)",
+              "Crecimiento exponencial",
+              "Duplicación celular o interés compuesto"
+            ],
+            [
+              "0 < b < 1 (ej. b = 0,5)",
+              "Decrecimiento exponencial",
+              "Vida media de medicamentos o enfriamiento"
+            ],
+            [
+              "Asíntota horizontal",
+              "y = 0 (el valor se acerca sin tocar cero)",
+              "Concentración residual de un fármaco"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Ejemplo resuelto: proyección de crecimiento",
+      "subtituloIndice": "Ejemplo",
+      "textoVoz": "Ejemplo resuelto: proyección de crecimiento. Módulo 1 · Funciones y Modelamiento.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejemplo resuelto: proyección de crecimiento"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Población de microalgas en un biorreactor",
+          "enunciado": "Un cultivo inicia con 500 células y aumenta un 20% cada hora. Modela la población P(t) y calcula cuántas células habrá a las 3 horas.",
+          "pasos": [
+            "Paso 1: Identifica el valor inicial a = 500 y el factor de crecimiento b = 1 + 0,20 = 1,20.",
+            "Paso 2: Escribe el modelo: P(t) = 500 · (1,2)^t, para t >= 0.",
+            "Paso 3: Evalúa en t = 3: (1,2)^3 = 1,728.",
+            "Paso 4: Multiplica: P(3) = 500 · 1,728 = 864 células.",
+            "Conclusión: Al cabo de 3 horas el biorreactor contiene 864 células."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "La función logarítmica como inversa",
+      "subtituloIndice": "Concepto",
+      "textoVoz": "La función logarítmica como inversa. Módulo 1 · Funciones y Modelamiento.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "La función logarítmica como inversa"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Despejar el tiempo en un modelo exponencial"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La relación fundamental conecta ambas funciones: y = b^x equivale a x = log_b(y), con y > 0. Por eso el logaritmo responde la pregunta: ¿a qué exponente debo elevar b para obtener y?"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En contextos reales, las escalas logarítmicas (como la escala de Richter para sismos o el pH en química) comprimen rangos gigantescos de valores en números manejables."
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Propiedades operativas esenciales"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Propiedad",
+            "Expresión",
+            "Uso práctico"
+          ],
+          "filas": [
+            [
+              "Producto",
+              "log_b(M · N) = log_b(M) + log_b(N)",
+              "Transforma multiplicaciones en sumas"
+            ],
+            [
+              "Cociente",
+              "log_b(M / N) = log_b(M) - log_b(N)",
+              "Transforma divisiones en restas"
+            ],
+            [
+              "Potencia",
+              "log_b(M^k) = k · log_b(M)",
+              "Permite bajar un exponente incógnito"
+            ],
+            [
+              "Cambio de base",
+              "log_b(x) = log(x) / log(b)",
+              "Evalúa cualquier base con calculadora"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Ejemplo resuelto: hallar el tiempo con logaritmos",
+      "subtituloIndice": "Ejemplo",
+      "textoVoz": "Ejemplo resuelto: hallar el tiempo con logaritmos. Módulo 1 · Funciones y Modelamiento.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejemplo resuelto: hallar el tiempo con logaritmos"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "¿Cuándo se duplica una inversión?",
+          "enunciado": "Un fondo de ahorro crece según C(t) = 100 · (1,1)^t (en miles de pesos), con t en años. ¿En cuántos años alcanza 200 mil pesos?",
+          "pasos": [
+            "Paso 1: Plantea la ecuación: 200 = 100 · (1,1)^t.",
+            "Paso 2: Divide por 100 ambos lados: 2 = (1,1)^t.",
+            "Paso 3: Aplica logaritmo en base 10: log(2) = t · log(1,1).",
+            "Paso 4: Despeja t = log(2) / log(1,1) ≈ 0,3010 / 0,0414 ≈ 7,27 años.",
+            "Conclusión: El capital se duplica aproximadamente a los 7,3 años."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Dominio pertinente y límites del modelo",
+      "subtituloIndice": "Concepto",
+      "textoVoz": "Dominio pertinente y límites del modelo. Módulo 1 · Funciones y Modelamiento.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Dominio pertinente y límites del modelo"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "barras_comparacion",
+            "rotulo": "Crecimiento exponencial 1 · 2^t frente a lineal 1 + 2t en t = 4 (escala de 24)",
+            "pie": "Representación proporcional en escala de 24 unidades.",
+            "totalPartes": 24,
+            "barras": [
+              {
+                "etiqueta": "Exponencial (16)",
+                "pintadas": 16,
+                "color": "primario"
+              },
+              {
+                "etiqueta": "Lineal (9)",
+                "pintadas": 8,
+                "color": "naranja"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Validez del modelo",
+          "parrafos": [
+            "Aunque matemáticamente f(x) = a · b^x acepta cualquier número real x, en un fenómeno real como un cultivo biológico el dominio se restringe a t >= 0 y hasta que los recursos se agotan."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Síntesis final",
+      "subtituloIndice": "Cierre",
+      "textoVoz": "Síntesis final. Módulo 1 · Funciones y Modelamiento.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Síntesis final"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Claves de la guía"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "En f(x) = a · b^x, a es el valor inicial y b determina si crece (b > 1) o decrece (0 < b < 1).",
+            "La función logarítmica g(x) = log_b(x) exige argumento estrictamente positivo (x > 0).",
+            "La propiedad log(M^k) = k · log(M) es la llave para despejar incógnitas en el exponente.",
+            "Siempre verifica si el intervalo de tiempo tiene sentido físico o económico en el problema."
+          ]
+        }
+      ]
+    }
+  ]
+}

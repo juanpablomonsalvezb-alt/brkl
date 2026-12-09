@@ -1,0 +1,277 @@
+{
+  "id": "mat-3m-oa2",
+  "oaId": "mat-3m-oa2",
+  "curso": "3.º Medio",
+  "asignatura": "Matemática",
+  "capituloEtiqueta": "OA 2 · Módulo 1 · Estadística y Probabilidad",
+  "fuenteMineduc": "Referencia curricular: manual escolar de Matemática 3.º y 4.º Medio (Mineduc / Santillana), guías docentes y temario oficial de exámenes libres. Redacción, ejemplos resueltos y esquemas de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Portada de la guía",
+      "subtituloIndice": "Portada",
+      "textoVoz": "Portada de la guía. Calcular e interpretar rango, varianza, desviación estándar y probabilidad condicional mediante tablas de doble entrada y árboles..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "2",
+          "etiquetaUnidad": "Módulo 1 · Estadística y Probabilidad · OA 2",
+          "titulo": "Dispersión y Probabilidad Condicional"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Dos cursos pueden tener exactamente el mismo promedio en un ensayo (por ejemplo, 5,8), pero historias muy distintas: en uno casi todos sacaron entre 5,5 y 6,1; en el otro hay notas desde 3,0 hasta 7,0. El promedio por sí solo no basta para decidir."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En esta guía estudiarás dos herramientas clave para analizar la incertidumbre: las medidas de dispersión (qué tan separados están los datos respecto al promedio) y la probabilidad condicional (cómo cambia la probabilidad de un evento cuando ya ocurrió otro)."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Propósito",
+          "parrafos": [
+            "Compararás conjuntos de datos mediante rango, desviación estándar y coeficiente de variación, y calcularás probabilidades condicionales usando tablas de contingencia."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Medidas de dispersión: medir la variabilidad",
+      "subtituloIndice": "Concepto",
+      "textoVoz": "Medidas de dispersión: medir la variabilidad. Módulo 1 · Estadística y Probabilidad.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Medidas de dispersión: medir la variabilidad"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Rango, varianza y desviación estándar"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El rango mide la distancia total desde el dato menor hasta el mayor: R = x_max - x_min. Es simple, pero sensible a datos extremos."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La varianza (sigma^2) promedia los cuadrados de las distancias de cada dato respecto a la media aritmética (x_barra). Su raíz cuadrada es la desviación estándar (sigma), que queda expresada en la misma unidad que los datos originales."
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Resumen de medidas de dispersión"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Medida",
+            "Qué indica",
+            "Interpretación clave"
+          ],
+          "filas": [
+            [
+              "Rango (R)",
+              "Amplitud total entre máximo y mínimo",
+              "Mayor rango sugiere extremos más lejanos"
+            ],
+            [
+              "Varianza (sigma^2)",
+              "Promedio de desviaciones al cuadrado",
+              "Siempre mayor o igual a cero; unidades al cuadrado"
+            ],
+            [
+              "Desviación estándar (sigma)",
+              "Raíz cuadrada de la varianza",
+              "Menor sigma indica datos más homogéneos y estables"
+            ],
+            [
+              "Coeficiente de variación (CV)",
+              "Cociente sigma / promedio (en %)",
+              "Permite comparar dispersión entre grupos con medias distintas"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Ejemplo resuelto: comparar dos máquinas",
+      "subtituloIndice": "Ejemplo",
+      "textoVoz": "Ejemplo resuelto: comparar dos máquinas. Módulo 1 · Estadística y Probabilidad.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejemplo resuelto: comparar dos máquinas"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "¿Qué línea de envasado es más pareja?",
+          "enunciado": "Una cooperativa mide el contenido (en mL) de 4 botellas de jugo en dos máquinas. Máquina A: 498, 500, 500, 502. Máquina B: 490, 496, 504, 510.",
+          "pasos": [
+            "Paso 1: Calcula el promedio de ambas. En A: (498+500+500+502)/4 = 500 mL. En B: (490+496+504+510)/4 = 500 mL.",
+            "Paso 2: Calcula desviaciones al cuadrado en A: (-2)^2 + 0^2 + 0^2 + 2^2 = 8. Varianza A = 8/4 = 2; desviación estándar A = raiz(2) ≈ 1,41 mL.",
+            "Paso 3: Calcula desviaciones al cuadrado en B: (-10)^2 + (-4)^2 + 4^2 + 10^2 = 232. Varianza B = 232/4 = 58; desviación estándar B = raiz(58) ≈ 7,62 mL.",
+            "Paso 4: Decide con evidencia: ambas promedian 500 mL, pero la máquina A es mucho más homogénea y confiable.",
+            "Conclusión: La máquina A (sigma ≈ 1,41 mL) entrega envases más estables que la máquina B (sigma ≈ 7,62 mL)."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Probabilidad condicional: nueva información",
+      "subtituloIndice": "Concepto",
+      "textoVoz": "Probabilidad condicional: nueva información. Módulo 1 · Estadística y Probabilidad.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Probabilidad condicional: nueva información"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Reducir el espacio muestral"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La probabilidad condicional P(A|B) cuantifica qué tan probable resulta A una vez confirmado el suceso B. Su fórmula es P(A|B) = P(A y B) / P(B), siempre que P(B) > 0."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Conocer que ocurrió B achica el universo de casos posibles: ahora el denominador ya no es el total general, sino únicamente los casos donde se cumple B."
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Cuidado con el orden",
+          "parrafos": [
+            "En general P(A|B) no es igual a P(B|A). Por ejemplo, la probabilidad de llevar paraguas dado que llueve suele ser alta, mientras que la probabilidad de que llueva dado que alguien lleva paraguas puede ser distinta."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Tablas de doble entrada y árboles",
+      "subtituloIndice": "Ejemplo",
+      "textoVoz": "Tablas de doble entrada y árboles. Módulo 1 · Estadística y Probabilidad.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Tablas de doble entrada y árboles"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Encuesta a 100 estudiantes sobre taller y transporte"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Medio de transporte",
+            "Taller Robótica",
+            "Taller Teatro",
+            "Total"
+          ],
+          "filas": [
+            [
+              "Bicicleta",
+              "24",
+              "16",
+              "40"
+            ],
+            [
+              "Transporte público",
+              "36",
+              "24",
+              "60"
+            ],
+            [
+              "Total",
+              "60",
+              "40",
+              "100"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Calcular P(Robótica | Bicicleta)",
+          "enunciado": "A partir de la tabla anterior, calcula la probabilidad de que un estudiante elegido al azar esté en Robótica, sabiendo que llega en bicicleta.",
+          "pasos": [
+            "Paso 1: Restringe el universo a la fila 'Bicicleta', cuyo total es 40 estudiantes.",
+            "Paso 2: Cuenta cuántos de esos 40 pertenecen a Robótica: 24 estudiantes.",
+            "Paso 3: Divide casos favorables sobre el nuevo total: P(Robótica | Bicicleta) = 24 / 40 = 0,60 (60%).",
+            "Conclusión: La probabilidad condicional es 60%. Como P(Robótica) global también es 60/100 = 60%, ambos eventos resultan independientes en esta encuesta."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Visualizar la partición condicional",
+      "subtituloIndice": "Concepto",
+      "textoVoz": "Visualizar la partición condicional. Módulo 1 · Estadística y Probabilidad.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Visualizar la partición condicional"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "barras_comparacion",
+            "rotulo": "Distribución entre los 40 estudiantes que usan bicicleta (escala de 20)",
+            "pie": "Representación proporcional en escala de 20 unidades.",
+            "totalPartes": 20,
+            "barras": [
+              {
+                "etiqueta": "Robótica (60%)",
+                "pintadas": 12,
+                "color": "primario"
+              },
+              {
+                "etiqueta": "Teatro (40%)",
+                "pintadas": 8,
+                "color": "naranja"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Cuando P(A|B) = P(A), decimos que A y B son eventos independientes: saber que ocurrió B no modifica la probabilidad de A. Si cambian, los eventos son dependientes."
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Cierre y síntesis clave",
+      "subtituloIndice": "Cierre",
+      "textoVoz": "Cierre y síntesis clave. Módulo 1 · Estadística y Probabilidad.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cierre y síntesis clave"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Ideas para recordar"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Menor desviación estándar implica mayor homogeneidad alrededor de la media.",
+            "El coeficiente de variación (CV = sigma / promedio) permite comparar grupos en distintas escalas.",
+            "En P(A|B), el denominador es el total del evento condicionante B, nunca el universo completo.",
+            "Dos eventos son independientes si y solo si P(A y B) = P(A) · P(B)."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Para el Aula",
+          "parrafos": [
+            "En los ejercicios interactivos del Aula aplicarás desviación estándar y tablas de doble entrada para justificar decisiones."
+          ]
+        }
+      ]
+    }
+  ]
+}

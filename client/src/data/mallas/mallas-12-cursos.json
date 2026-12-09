@@ -3949,7 +3949,8 @@
           "semanas": "Sem. 1–7",
           "titulo": "Tomar decisiones en situaciones de incerteza con medidas de dispersión y probabilidad condicional",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "mat-3m-oa2"
         },
         {
           "oaCodigo": "OA 3",
@@ -3958,7 +3959,8 @@
           "semanas": "Sem. 1–7",
           "titulo": "Aplicar modelos matemáticos de crecimiento y decrecimiento exponencial y logarítmico",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "mat-3m-oa3"
         },
         {
           "oaCodigo": "OA 4",
@@ -3967,7 +3969,8 @@
           "semanas": "Sem. 8–15",
           "titulo": "Resolver problemas de geometría euclidiana con relaciones métricas en la circunferencia",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "mat-3m-oa4"
         }
       ]
     },
