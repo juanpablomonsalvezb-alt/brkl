@@ -92,9 +92,10 @@ export async function sembrarLecciones7bSql(
   for (const asig of ASIGNATURAS_7B) {
     const lsId = lsBySlug.get(asig.slug);
     if (!lsId || asig.lecciones.length === 0) continue;
-    for (const def of asig.lecciones) {
+    for (let idx = 0; idx < asig.lecciones.length; idx++) {
+      const def = asig.lecciones[idx];
       const payload = JSON.stringify(aLeccionPublica7b(def, asig.nombre));
-      const orden = Number(def.codigo.replace(/\D/g, ""));
+      const orden = idx + 1;
       await c.execute({
         sql: `INSERT INTO universal_lessons
                 (id, oa_id, level_subject_id, learning_objective_id, knowledge_item_id, version, sort_order, payload_json, updated_at)

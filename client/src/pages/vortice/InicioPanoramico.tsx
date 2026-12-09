@@ -230,7 +230,7 @@ export function InicioPanoramico({ datos, nombre, linkSiguiente, aEvaluacion, re
                     <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 8 }}>
                       <span style={{ fontSize: 12, fontWeight: 700, color: mod.desbloqueado ? "#1A4B8C" : "#6B7280", display: "inline-flex", alignItems: "center", gap: 5 }}>
                         {mod.desbloqueado ? <Unlock size={13} /> : <Lock size={13} />}
-                        Módulo {mod.numero}
+                        {/^m[oó]dulo\s+\d+/i.test(mod.nombreMod) ? mod.nombreMod : `Módulo ${mod.numero} · ${mod.nombreMod}`}
                       </span>
                       <span
                         style={{
