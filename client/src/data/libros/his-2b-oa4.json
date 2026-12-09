@@ -1,0 +1,158 @@
+{
+  "id": "his-2b-oa4",
+  "oaId": "his-2b-oa4",
+  "curso": "2.º Básico",
+  "asignatura": "Historia, Geografía y Ciencias Sociales",
+  "capituloEtiqueta": "OA 4 · Módulo 1 · Pueblos Originarios y Diversidad",
+  "fuenteMineduc": "Referencia curricular: Casa del Saber 2.º Básico (Santillana), texto escolar oficial y guías docentes del nivel (Mineduc) y temario de exámenes libres. Redacción, ejemplos y actividades de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Portada de la guía",
+      "subtituloIndice": "Portada",
+      "textoVoz": "Portada de la guía. Valorar el aporte cultural, gastronómico, arquitectónico y científico de distintas comunidades migrantes a lo largo de la historia y hoy..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "4",
+          "etiquetaUnidad": "Módulo 1 · Pueblos Originarios y Diversidad · OA 4",
+          "titulo": "Aportes de Inmigrantes a la Sociedad Chilena"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "A lo largo de su historia y también hoy, Chile ha recibido familias llegadas desde Alemania, Italia, Croacia, Palestina, China, Perú, Venezuela, Colombia y muchos otros países."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En esta guía conocerás cómo las personas migrantes han enriquecido nuestra música, comida, arquitectura y barrios."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Meta de aprendizaje",
+          "parrafos": [
+            "Identificarás aportes concretos de comunidades inmigrantes del pasado y del presente, promoviendo el respeto y la buena acogida."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Huellas de inmigrantes en Chile",
+      "subtituloIndice": "Concepto",
+      "textoVoz": "Huellas de inmigrantes en Chile. Módulo 1 · Pueblos Originarios y Diversidad.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Huellas de inmigrantes en Chile"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Aportes diversos en distintas regiones"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Comunidad",
+            "Regiones destacadas",
+            "Aportes visibles hoy"
+          ],
+          "filas": [
+            [
+              "Alemana",
+              "Los Ríos y Los Lagos (Valdivia, Puerto Varas)",
+              "Kuchen, arquitectura en madera y bomberos voluntarios"
+            ],
+            [
+              "Italiana y croata",
+              "Valparaíso, Santiago, Antofagasta y Magallanes",
+              "Pastas, heladerías, comercio y arquitectura portuaria"
+            ],
+            [
+              "Árabe y asiática",
+              "Todo Chile (especialmente centro y norte)",
+              "Comercio textil, comida árabe y gastronomía china"
+            ],
+            [
+              "Latinoamericana actual",
+              "Todas las regiones de Chile",
+              "Gastronomía peruana, arepas, música, salud y emprendimientos"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Ejemplo guiado: valorar la buena convivencia",
+      "subtituloIndice": "Ejemplo",
+      "textoVoz": "Ejemplo guiado: valorar la buena convivencia. Módulo 1 · Pueblos Originarios y Diversidad.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejemplo guiado: valorar la buena convivencia"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Dar la bienvenida a un compañero nuevo",
+          "enunciado": "Llega al curso una estudiante nueva desde otro país que habla con palabras distintas y conoce juegos nuevos.",
+          "pasos": [
+            "Paso 1: Recíbela con respeto e invítala a participar en el recreo.",
+            "Paso 2: Comparte tus juegos chilenos y aprende con curiosidad sus costumbres y palabras.",
+            "Paso 3: Rechaza cualquier burla por su acento o lugar de origen.",
+            "Conclusión: La diversidad cultural hace nuestra escuela y nuestro país más ricos y solidarios."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Práctica de convivencia",
+      "subtituloIndice": "Practica",
+      "textoVoz": "Práctica de convivencia. Módulo 1 · Pueblos Originarios y Diversidad.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Práctica de convivencia"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Valora la diversidad"
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Desafío 1: Nombra dos comidas o costumbres de otros países que hoy disfrutamos habitualmente en Chile.",
+          "respuesta": "Orientación: Por ejemplo: kuchen, pastas, ceviche, arepas o arroz chaufán."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Desafío 2: Explica qué significa ser 'inmigrante' y por qué todas las personas merecen trato respetuoso.",
+          "respuesta": "Orientación: Inmigrante es quien se muda a residir en otra nación distinta a donde nació."
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Cierre y palabras clave",
+      "subtituloIndice": "Cierre",
+      "textoVoz": "Cierre y palabras clave. Módulo 1 · Pueblos Originarios y Diversidad.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cierre y palabras clave"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Conceptos clave"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Inmigrante: persona que llega a vivir a un país diferente del que nació.",
+            "Diversidad cultural: convivencia de diferentes tradiciones, acentos, comidas y músicas.",
+            "Respeto e inclusión: tratar a todas las personas con igual dignidad sin discriminación."
+          ]
+        }
+      ]
+    }
+  ]
+}

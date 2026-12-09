@@ -1,0 +1,153 @@
+{
+  "id": "his-2b-oa2",
+  "oaId": "his-2b-oa2",
+  "curso": "2.º Básico",
+  "asignatura": "Historia, Geografía y Ciencias Sociales",
+  "capituloEtiqueta": "OA 2 · Módulo 1 · Pueblos Originarios y Diversidad",
+  "fuenteMineduc": "Referencia curricular: Casa del Saber 2.º Básico (Santillana), texto escolar oficial y guías docentes del nivel (Mineduc) y temario de exámenes libres. Redacción, ejemplos y actividades de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Portada de la guía",
+      "subtituloIndice": "Portada",
+      "textoVoz": "Portada de la guía. Reconocer que los pueblos indígenas son parte viva del Chile actual, valorando sus lenguas, celebraciones y oficios..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "2",
+          "etiquetaUnidad": "Módulo 1 · Pueblos Originarios y Diversidad · OA 2",
+          "titulo": "Pueblos Indígenas Presentes Hoy en Chile"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los pueblos originarios no pertenecen solo al pasado: hoy viven en ciudades y comunidades rurales a lo largo de todo Chile, manteniendo vivas sus lenguas, tejidos, música y ceremonias."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En esta guía conocerás expresiones culturales actuales de pueblos como mapuche, aimara y rapa nui."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Meta de aprendizaje",
+          "parrafos": [
+            "Valorarás la continuidad cultural de los pueblos indígenas hoy y el respeto por sus lenguas y tradiciones."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Culturas vivas en el presente",
+      "subtituloIndice": "Concepto",
+      "textoVoz": "Culturas vivas en el presente. Módulo 1 · Pueblos Originarios y Diversidad.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Culturas vivas en el presente"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Expresiones culturales vigentes"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Pueblo",
+            "Lengua",
+            "Tradiciones vivas hoy"
+          ],
+          "filas": [
+            [
+              "Mapuche",
+              "Mapudungún",
+              "We Tripantu (año nuevo en solsticio de invierno), telares, platería y música con kultrún"
+            ],
+            [
+              "Aimara",
+              "Aimara",
+              "Machaq Mara (año nuevo andino), tejidos de alpaca y música con zampoñas"
+            ],
+            [
+              "Rapa Nui",
+              "Rapa nui",
+              "Fiesta Tapati, tallado en madera y danzas tradicionales en Isla de Pascua"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Ejemplo guiado: valorar el respeto intercultural",
+      "subtituloIndice": "Ejemplo",
+      "textoVoz": "Ejemplo guiado: valorar el respeto intercultural. Módulo 1 · Pueblos Originarios y Diversidad.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejemplo guiado: valorar el respeto intercultural"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Celebrar el nuevo ciclo solar en junio",
+          "enunciado": "Cada mes de junio, en el solsticio de invierno, distintos pueblos originarios celebran la renovación de la naturaleza.",
+          "pasos": [
+            "Paso 1: El pueblo mapuche celebra el We Tripantu (nueva salida del Sol).",
+            "Paso 2: El pueblo aimara celebra el Machaq Mara en el norte.",
+            "Paso 3: Conocer y respetar estas fechas fortalece la convivencia entre todas las culturas de Chile.",
+            "Conclusión: Chile es un país diverso donde conviven tradiciones ancestrales y vida contemporánea."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Práctica de diversidad",
+      "subtituloIndice": "Practica",
+      "textoVoz": "Práctica de diversidad. Módulo 1 · Pueblos Originarios y Diversidad.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Práctica de diversidad"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Reconoce culturas vivas"
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Desafío 1: ¿Por qué es incorrecto hablar de los pueblos mapuche, aimara o rapa nui solo en tiempo pasado?",
+          "respuesta": "Orientación: Millones de personas y comunidades mantienen vivas sus culturas hoy en Chile."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Desafío 2: Menciona una lengua originaria que se habla actualmente en nuestro país.",
+          "respuesta": "Orientación: Por ejemplo: mapudungún, aimara o rapa nui."
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Cierre y palabras clave",
+      "subtituloIndice": "Cierre",
+      "textoVoz": "Cierre y palabras clave. Módulo 1 · Pueblos Originarios y Diversidad.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cierre y palabras clave"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Para recordar"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Interculturalidad: diálogo respetuoso entre distintas culturas que comparten un país.",
+            "We Tripantu: celebración mapuche del nuevo ciclo de la naturaleza en junio.",
+            "Patrimonio vivo: lenguas, música, tejidos y saberes transmitidos de generación en generación."
+          ]
+        }
+      ]
+    }
+  ]
+}

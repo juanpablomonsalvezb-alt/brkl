@@ -1,0 +1,135 @@
+{
+  "id": "mat-2b-oa5",
+  "oaId": "mat-2b-oa5",
+  "curso": "2.º Básico",
+  "asignatura": "Matemática",
+  "capituloEtiqueta": "OA 5 · Módulo 1 · Números hasta 100",
+  "fuenteMineduc": "Referencia curricular: Casa del Saber 2.º Básico (Santillana), texto escolar oficial y guías docentes del nivel (Mineduc) y temario de exámenes libres. Redacción, ejemplos resueltos y esquemas de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Portada de la guía",
+      "subtituloIndice": "Portada",
+      "textoVoz": "Portada de la guía. Separar un número en decenas y unidades o en otras sumas equivalentes para facilitar el cálculo mental..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "5",
+          "etiquetaUnidad": "Módulo 1 · Números hasta 100 · OA 5",
+          "titulo": "Componer y Descomponer Números hasta 100"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Desarmar un número en partes más pequeñas hace que sumar y restar en la cabeza sea rapidísimo. Por ejemplo, 56 puede verse como 50 + 6, pero también como 40 + 16."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En esta guía aprenderás a componer (juntar) y descomponer (separar) números hasta 100."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Qué aprenderás",
+          "parrafos": [
+            "Separar un número en decenas y unidades o en otras sumas equivalentes para facilitar el cálculo mental."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Idea central y ejemplos claros",
+      "subtituloIndice": "Concepto",
+      "textoVoz": "Idea central y ejemplos claros. Módulo 1 · Números hasta 100.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Idea central y ejemplos claros"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Formas de descomponer un mismo número"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Tipo",
+            "Cómo funciona",
+            "Ejemplo con 45"
+          ],
+          "filas": [
+            [
+              "Canónica (decenas + unidades)",
+              "Separa el valor de cada cifra",
+              "45 = 40 + 5"
+            ],
+            [
+              "Flexible (otras sumas)",
+              "Reparte las decenas de otra forma",
+              "45 = 30 + 15 = 20 + 25"
+            ],
+            [
+              "Composición",
+              "Junta las partes para formar el total",
+              "60 + 8 = 68"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Ejemplo resuelto paso a paso",
+      "subtituloIndice": "Ejemplo",
+      "textoVoz": "Ejemplo resuelto paso a paso. Módulo 1 · Números hasta 100.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejemplo resuelto paso a paso"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Descomponer 72 de dos formas distintas",
+          "enunciado": "Encuentra dos descomposiciones aditivas válidas para el número 72.",
+          "pasos": [
+            "Paso 1 (Forma canónica): Separa 7 decenas y 2 unidades -> 70 + 2 = 72.",
+            "Paso 2 (Forma flexible): Pasa 1 decena (10) a las unidades -> 60 + 12 = 72.",
+            "Paso 3: Comprueba ambas sumas: 70 + 2 = 72 y 60 + 12 = 72.",
+            "Conclusión: Un mismo número admite muchas descomposiciones que suman exactamente lo mismo."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Resumen para recordar",
+      "subtituloIndice": "Cierre",
+      "textoVoz": "Resumen para recordar. Módulo 1 · Números hasta 100.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Resumen para recordar"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Ideas clave"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Descomponer en decenas y unidades ayuda a sumar rápido mentalmente.",
+            "Componer es el camino inverso: reunir partes para formar un total.",
+            "Cambiar 1 decena por 10 unidades mantiene intacta la cantidad total.",
+            "Verifica siempre sumando las partes para asegurarte de volver al número original."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Practica en el Aula",
+          "parrafos": [
+            "En el apartado Práctica del Aula encontrarás ejercicios interactivos con pistas para dominar este objetivo."
+          ]
+        }
+      ]
+    }
+  ]
+}

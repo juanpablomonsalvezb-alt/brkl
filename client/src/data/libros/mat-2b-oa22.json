@@ -1,0 +1,175 @@
+{
+  "id": "mat-2b-oa22",
+  "oaId": "mat-2b-oa22",
+  "curso": "2.º Básico",
+  "asignatura": "Matemática",
+  "capituloEtiqueta": "OA 22 · Módulo 4 · Datos y Gráficos",
+  "fuenteMineduc": "Referencia curricular: Casa del Saber 2.º Básico (Santillana), texto escolar oficial y guías docentes del nivel (Mineduc) y temario de exámenes libres. Redacción, ejemplos resueltos y esquemas de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Portada de la guía",
+      "subtituloIndice": "Portada",
+      "textoVoz": "Portada de la guía. Leer títulos, ejes y escalas (por ejemplo, cada símbolo vale 2) en pictogramas y gráficos de barras para comparar datos..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "22",
+          "etiquetaUnidad": "Módulo 4 · Datos y Gráficos · OA 22",
+          "titulo": "Pictogramas con Escala y Gráficos de Barras"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un gráfico transforma una tabla de números en una imagen fácil de entender al instante: con solo mirar qué barra es más alta o cuántos dibujos hay, descubres qué opción ganó."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En esta guía aprenderás a leer gráficos de barras simples y pictogramas con escala."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Qué aprenderás",
+          "parrafos": [
+            "Leer títulos, ejes y escalas (por ejemplo, cada símbolo vale 2) en pictogramas y gráficos de barras para comparar datos."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Idea central y ejemplos claros",
+      "subtituloIndice": "Concepto",
+      "textoVoz": "Idea central y ejemplos claros. Módulo 4 · Datos y Gráficos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Idea central y ejemplos claros"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Partes de un pictograma y un gráfico de barras"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Elemento",
+            "Qué nos informa",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              "Título",
+              "De qué trata el gráfico",
+              "Libros leídos en abril"
+            ],
+            [
+              "Clave o escala",
+              "Cuánto vale cada dibujo del pictograma",
+              "Cada estrella = 2 libros"
+            ],
+            [
+              "Ejes y barras",
+              "Categorías y altura proporcional a cada cantidad",
+              "Barra más alta = mayor frecuencia"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Ejemplo resuelto paso a paso",
+      "subtituloIndice": "Ejemplo",
+      "textoVoz": "Ejemplo resuelto paso a paso. Módulo 4 · Datos y Gráficos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejemplo resuelto paso a paso"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Interpretar un pictograma con escala 2",
+          "enunciado": "En un pictograma cada dibujo de manzana representa 2 manzanas vendidas. Si el lunes hay 4 dibujos y el martes hay 6 dibujos, ¿cuántas manzanas se vendieron cada día?",
+          "pasos": [
+            "Paso 1: Lee la clave primero: cada dibujo vale 2 manzanas (no 1).",
+            "Paso 2 (Lunes): 4 dibujos x 2 = 8 manzanas.",
+            "Paso 3 (Martes): 6 dibujos x 2 = 12 manzanas (4 más que el lunes).",
+            "Conclusión: Se vendieron 8 manzanas el lunes y 12 el martes (20 en total)."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Esquema visual",
+      "subtituloIndice": "Concepto",
+      "textoVoz": "Esquema visual. Módulo 4 · Datos y Gráficos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Esquema visual"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "barras_comparacion",
+            "rotulo": "Manzanas vendidas lunes (8) frente a martes (12)",
+            "pie": "Representación proporcional en escala de 20 unidades.",
+            "totalPartes": 20,
+            "barras": [
+              {
+                "etiqueta": "Lunes (8)",
+                "pintadas": 8,
+                "color": "primario"
+              },
+              {
+                "etiqueta": "Martes (12)",
+                "pintadas": 12,
+                "color": "naranja"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Ojo para no equivocarse",
+          "parrafos": [
+            "No cuentes dibujos como '1' cuando la leyenda indica otra escala."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Resumen para recordar",
+      "subtituloIndice": "Cierre",
+      "textoVoz": "Resumen para recordar. Módulo 4 · Datos y Gráficos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Resumen para recordar"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Ideas clave"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Mira SIEMPRE la clave del pictograma antes de contar: un símbolo puede valer 2, 5 o 10.",
+            "En un gráfico de barras, la barra más larga representa la mayor cantidad.",
+            "Un buen gráfico siempre lleva título claro y nombres en cada categoría.",
+            "No cuentes dibujos como '1' cuando la leyenda indica otra escala."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Practica en el Aula",
+          "parrafos": [
+            "En el apartado Práctica del Aula encontrarás ejercicios interactivos con pistas para dominar este objetivo."
+          ]
+        }
+      ]
+    }
+  ]
+}

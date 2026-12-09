@@ -1,0 +1,159 @@
+{
+  "id": "cie-2b-oa12",
+  "oaId": "cie-2b-oa12",
+  "curso": "2.º Básico",
+  "asignatura": "Ciencias Naturales",
+  "capituloEtiqueta": "OA 12 · Módulo 4 · Tiempo Atmosférico y Estaciones",
+  "fuenteMineduc": "Referencia curricular: Casa del Saber 2.º Básico (Santillana), texto escolar oficial y guías docentes del nivel (Mineduc) y temario de exámenes libres. Redacción, ejemplos y actividades de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Portada de la guía",
+      "subtituloIndice": "Portada",
+      "textoVoz": "Portada de la guía. Identificar fenómenos atmosféricos diarios y los instrumentos básicos (termómetro, pluviómetro y veleta) usados para observarlos..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "12",
+          "etiquetaUnidad": "Módulo 4 · Tiempo Atmosférico y Estaciones · OA 12",
+          "titulo": "El Tiempo Atmosférico y Cómo Medirlo"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Antes de salir de casa miramos por la ventana: ¿hace calor o frío?, ¿sopla viento fuerte?, ¿está despejado o va a llover? Todo eso describe el tiempo atmosférico de ese día."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En esta guía aprenderás sus elementos principales y los instrumentos que usan los meteorólogos para medirlo."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Qué aprenderás",
+          "parrafos": [
+            "Describirás el tiempo atmosférico observando temperatura, viento, nubosidad y precipitaciones."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Elementos del tiempo atmosférico e instrumentos",
+      "subtituloIndice": "Concepto",
+      "textoVoz": "Elementos del tiempo atmosférico e instrumentos. Módulo 4 · Tiempo Atmosférico y Estaciones.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Elementos del tiempo atmosférico e instrumentos"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Qué medimos y con qué instrumento"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Elemento",
+            "Qué describe",
+            "Instrumento de medición"
+          ],
+          "filas": [
+            [
+              "Temperatura",
+              "Cuán frío o cálido está el aire (°C)",
+              "Termómetro ambiental"
+            ],
+            [
+              "Precipitaciones",
+              "Agua que cae del cielo como gotas, nieve o granizo",
+              "Pluviómetro (mide milímetros de lluvia)"
+            ],
+            [
+              "Viento",
+              "Movimiento del aire (dirección y fuerza)",
+              "Veleta (dirección) y anemómetro (velocidad)"
+            ],
+            [
+              "Nubosidad",
+              "Cantidad de nubes que cubren el cielo",
+              "Observación directa (despejado, parcial, nublado)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Ejemplo guiado: leer un pronóstico del tiempo",
+      "subtituloIndice": "Ejemplo",
+      "textoVoz": "Ejemplo guiado: leer un pronóstico del tiempo. Módulo 4 · Tiempo Atmosférico y Estaciones.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejemplo guiado: leer un pronóstico del tiempo"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Preparar la mochila según el pronóstico",
+          "enunciado": "El pronóstico para mañana en Puerto Montt indica: mínima 6 °C, máxima 12 °C, lluvia abundante y viento fuerte.",
+          "pasos": [
+            "Paso 1: Revisa la temperatura (entre 6 °C y 12 °C): será un día fresco.",
+            "Paso 2: Observa las precipitaciones y viento: habrá lluvia intensa y ráfagas.",
+            "Paso 3: Elige vestimenta adecuada: chaqueta impermeable, botas de agua y bufanda (mejor que paraguas frágil por el viento).",
+            "Conclusión: Observar el tiempo atmosférico nos ayuda a cuidarnos y planificar nuestras actividades."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Práctica meteorológica",
+      "subtituloIndice": "Practica",
+      "textoVoz": "Práctica meteorológica. Módulo 4 · Tiempo Atmosférico y Estaciones.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Práctica meteorológica"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Conviértete en observador del tiempo"
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Desafío 1: ¿Qué instrumento usarías para saber cuánta lluvia cayó durante una tormenta en el patio?",
+          "respuesta": "Orientación: Su nombre viene de 'pluvia' (lluvia)."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Desafío 2: Explica la diferencia entre lluvia y granizo.",
+          "respuesta": "Orientación: Una cae en gotas líquidas y el otro cae en bolitas sólidas de hielo."
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Cierre y palabras clave",
+      "subtituloIndice": "Cierre",
+      "textoVoz": "Cierre y palabras clave. Módulo 4 · Tiempo Atmosférico y Estaciones.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cierre y palabras clave"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Glosario"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Tiempo atmosférico: condiciones del aire en un lugar y momento determinados.",
+            "Termómetro: instrumento que mide la temperatura en grados Celsius.",
+            "Pluviómetro: recipiente graduado que mide la cantidad de agua caída por lluvia.",
+            "Veleta: instrumento que gira con el viento para señalar desde qué dirección sopla."
+          ]
+        }
+      ]
+    }
+  ]
+}

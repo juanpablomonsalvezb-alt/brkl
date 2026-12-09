@@ -1,0 +1,215 @@
+{
+  "id": "len-2b-oa1",
+  "oaId": "len-2b-oa1",
+  "curso": "2.º Básico",
+  "asignatura": "Lenguaje y Comunicación",
+  "capituloEtiqueta": "OA 1 · Módulo 1 · Lectura Fluida y Comprensión",
+  "fuenteMineduc": "Referencia curricular: Casa del Saber 2.º Básico (Santillana), texto escolar oficial y guías docentes del nivel (Mineduc) y temario de exámenes libres. Redacción, lecturas y actividades de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Portada de la guía",
+      "subtituloIndice": "Portada",
+      "textoVoz": "Portada de la guía. Reconocer y leer con fluidez palabras con diptongos, hiatos, grupos consonánticos (bl, pr, tr) y dígrafos especiales como gue-gui, que-qui, ce-ci o ge-gi..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "1",
+          "etiquetaUnidad": "Módulo 1 · Lectura Fluida y Comprensión · OA 1",
+          "titulo": "Leer con Claridad: Vocales, Sílabas y Sonidos"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Leer en voz alta es como tocar una canción: cuando conoces bien cómo suenan las combinaciones de letras, las palabras salen fluidas y entiendes de inmediato lo que cuenta la historia."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En esta guía practicarás vocales juntas (diptongos e hiatos), parejas de consonantes como 'br', 'pl' y 'tr', y sonidos especiales como 'ce-ci', 'que-qui' y 'gue-gui'."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Qué aprenderás",
+          "parrafos": [
+            "Leerás palabras complejas sin tropezar, separarás sílabas con seguridad y respetarás pausas en puntos y comas."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Vocales juntas: diptongos e hiatos",
+      "subtituloIndice": "Concepto",
+      "textoVoz": "Vocales juntas: diptongos e hiatos. Módulo 1 · Lectura Fluida y Comprensión.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Vocales juntas: diptongos e hiatos"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Las vocales abiertas (fuertes) son a, e, o; las vocales cerradas (débiles) son i, u. Cuando una abierta y una cerrada van juntas sin tilde en la cerrada, forman un diptongo en la misma sílaba: cie-lo, a-gua, pue-blo."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Cuando van dos vocales abiertas juntas, o una cerrada con tilde junto a una abierta, se separan en sílabas distintas formando un hiato: le-ón, ma-íz, rí-o."
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Ejemplos para practicar en voz alta"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Tipo",
+            "Cómo suena",
+            "Ejemplos separados en sílabas"
+          ],
+          "filas": [
+            [
+              "Diptongo",
+              "Dos vocales en un solo golpe de voz",
+              "puer-ta, au-to, ciu-dad, nie-ve"
+            ],
+            [
+              "Hiato",
+              "Dos vocales en dos golpes de voz",
+              "ca-no-a, po-e-ta, ba-úl, frí-o"
+            ],
+            [
+              "Grupo consonántico",
+              "Dos consonantes unidas antes de la vocal",
+              "pla-za, tren, bru-ja, flo-res"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Combinaciones especiales: ce-ci, que-qui, gue-gui",
+      "subtituloIndice": "Concepto",
+      "textoVoz": "Combinaciones especiales: ce-ci, que-qui, gue-gui. Módulo 1 · Lectura Fluida y Comprensión.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Combinaciones especiales: ce-ci, que-qui, gue-gui"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Sonidos que cambian según la vocal"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Combinación",
+            "Sonido",
+            "Palabras de ejemplo"
+          ],
+          "filas": [
+            [
+              "ce - ci",
+              "Suave (como s en Chile)",
+              "ce-re-za, ci-gue-ña, cie-lo"
+            ],
+            [
+              "que - qui",
+              "Fuerte (la u no suena)",
+              "que-so, quin-ce, par-que"
+            ],
+            [
+              "ge - gi",
+              "Fuerte (como j)",
+              "ge-la-ti-na, gi-ra-sol, ma-gia"
+            ],
+            [
+              "gue - gui",
+              "Suave (la u no suena)",
+              "gui-ta-rra, man-gue-ra, ju-gue-te"
+            ]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Truco de la diéresis",
+          "parrafos": [
+            "Cuando ves dos puntitos sobre la u (güe, güi), la u sí se pronuncia: pin-güi-no, pa-ra-güe-ro."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Ejemplo guiado: leer respetando signos",
+      "subtituloIndice": "Ejemplo",
+      "textoVoz": "Ejemplo guiado: leer respetando signos. Módulo 1 · Lectura Fluida y Comprensión.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejemplo guiado: leer respetando signos"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Lectura en voz alta de un microcuento",
+          "enunciado": "Lee con calma: 'En el parque del pueblo, un pingüino de juguete cayó cerca del río frío. ¡Qué sorpresa se llevó Sofía!'",
+          "pasos": [
+            "Paso 1: Ubica palabras con combinaciones especiales: parque (que), pueblo (pue + blo), pingüino (güi), juguete (gue), río frío (hiatos).",
+            "Paso 2: Haz una pausa breve en la coma y una pausa larga en el punto.",
+            "Paso 3: Lee la última oración con entusiasmo porque lleva signos de exclamación.",
+            "Conclusión: Pronunciar cada sílaba con claridad y respetar los signos hace que la lectura se entienda mejor."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Práctica de lectura",
+      "subtituloIndice": "Practica",
+      "textoVoz": "Práctica de lectura. Módulo 1 · Lectura Fluida y Comprensión.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Práctica de lectura"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Juega con los sonidos"
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Desafío 1: Separa en sílabas y di si tienen diptongo o hiato: 'tierra' y 'baúl'.",
+          "respuesta": "Orientación: En 'baúl' la u lleva tilde, por eso se separa de la a."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Desafío 2: Elige la palabra bien escrita para nombrar el instrumento musical: 'gitarra' o 'guitarra'.",
+          "respuesta": "Orientación: Recuerda que para sonido suave con i se escribe 'gui'."
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Cierre y palabras clave",
+      "subtituloIndice": "Cierre",
+      "textoVoz": "Cierre y palabras clave. Módulo 1 · Lectura Fluida y Comprensión.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cierre y palabras clave"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Para recordar"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Diptongo: dos vocales que se pronuncian en la misma sílaba (agua, cielo).",
+            "Hiato: dos vocales juntas que se separan en sílabas distintas (león, río).",
+            "En que-qui y gue-gui la u es muda; en güe-güi la u sí suena.",
+            "Leer con pausas en comas y puntos ayuda a comprender mejor."
+          ]
+        }
+      ]
+    }
+  ]
+}

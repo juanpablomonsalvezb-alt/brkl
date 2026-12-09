@@ -1,0 +1,154 @@
+{
+  "id": "len-2b-oa7",
+  "oaId": "len-2b-oa7",
+  "curso": "2.º Básico",
+  "asignatura": "Lenguaje y Comunicación",
+  "capituloEtiqueta": "OA 7 · Módulo 2 · Textos No Literarios y Escritura",
+  "fuenteMineduc": "Referencia curricular: Casa del Saber 2.º Básico (Santillana), texto escolar oficial y guías docentes del nivel (Mineduc) y temario de exámenes libres. Redacción, lecturas y actividades de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Portada de la guía",
+      "subtituloIndice": "Portada",
+      "textoVoz": "Portada de la guía. Distinguir cartas, recetas o instrucciones y artículos informativos, ubicando datos clave en títulos, subtítulos e imágenes..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "7",
+          "etiquetaUnidad": "Módulo 2 · Textos No Literarios y Escritura · OA 7",
+          "titulo": "Leer Cartas, Instrucciones y Artículos Informativos"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "No todo lo que leemos son cuentos inventados. También leemos cartas de amigos, recetas de cocina, reglas de juegos y artículos sobre animales reales. Esos textos se llaman textos no literarios porque informan, enseñan o comunican hechos reales."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En esta guía aprenderás a reconocer el propósito de cada texto no literario y a encontrar rápidamente los datos importantes."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Qué aprenderás",
+          "parrafos": [
+            "Diferenciarás cartas, textos instructivos y artículos informativos, y usarás sus partes para responder preguntas."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Tres textos no literarios muy útiles",
+      "subtituloIndice": "Concepto",
+      "textoVoz": "Tres textos no literarios muy útiles. Módulo 2 · Textos No Literarios y Escritura.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Tres textos no literarios muy útiles"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Para qué sirve cada texto"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Tipo de texto",
+            "Propósito principal",
+            "Partes características"
+          ],
+          "filas": [
+            [
+              "Carta o nota",
+              "Comunicarse con una persona específica",
+              "Fecha, saludo, mensaje, despedida y firma"
+            ],
+            [
+              "Instructivo (receta o juego)",
+              "Explicar pasos ordenados para lograr algo",
+              "Título, materiales o ingredientes y pasos numerados"
+            ],
+            [
+              "Artículo informativo",
+              "Enseñar datos reales sobre un tema",
+              "Título, subtítulos, párrafos e imágenes con pie"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Ejemplo guiado: leer un texto instructivo",
+      "subtituloIndice": "Ejemplo",
+      "textoVoz": "Ejemplo guiado: leer un texto instructivo. Módulo 2 · Textos No Literarios y Escritura.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejemplo guiado: leer un texto instructivo"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Seguir pasos en orden para hacer un marcapáginas",
+          "enunciado": "Materiales: rectángulo de cartulina, lápices de colores y cinta. Pasos: 1) Dibuja tu animal favorito. 2) Haz un agujero arriba. 3) Pasa la cinta y haz un nudo.",
+          "pasos": [
+            "Paso 1: Revisa los materiales antes de empezar para verificar que tienes todo.",
+            "Paso 2: Sigue los pasos en el orden numérico (primero dibujar, luego perforar, al final poner la cinta).",
+            "Paso 3: Observa los verbos que indican acción clara: 'dibuja', 'haz', 'pasa'.",
+            "Conclusión: Si alteras el orden de las instrucciones, el objeto no queda bien terminado."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Práctica con textos reales",
+      "subtituloIndice": "Practica",
+      "textoVoz": "Práctica con textos reales. Módulo 2 · Textos No Literarios y Escritura.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Práctica con textos reales"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Identifica cada texto"
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Desafío 1: Si quieres aprender cómo viven los pudúes en el sur de Chile, ¿qué texto te sirve más: una carta, una receta o un artículo informativo?",
+          "respuesta": "Orientación: Busca el texto creado para entregar datos reales sobre un tema."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Desafío 2: Señala tres elementos esenciales al escribir una carta a un amigo.",
+          "respuesta": "Orientación: Piensa en cómo empiezas, qué cuentas y cómo firmas al final."
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Cierre y vocabulario clave",
+      "subtituloIndice": "Cierre",
+      "textoVoz": "Cierre y vocabulario clave. Módulo 2 · Textos No Literarios y Escritura.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cierre y vocabulario clave"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Para recordar"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Texto no literario: texto basado en la realidad para informar, instruir o comunicarse.",
+            "Destinatario: persona a quien va dirigida una carta o nota.",
+            "Subtítulo: título pequeño que indica de qué trata cada parte de un artículo.",
+            "Verbos de acción: palabras como cortar, doblar o mezclar que guían las instrucciones."
+          ]
+        }
+      ]
+    }
+  ]
+}

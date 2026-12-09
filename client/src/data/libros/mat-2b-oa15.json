@@ -1,0 +1,140 @@
+{
+  "id": "mat-2b-oa15",
+  "oaId": "mat-2b-oa15",
+  "curso": "2.º Básico",
+  "asignatura": "Matemática",
+  "capituloEtiqueta": "OA 15 · Módulo 3 · Geometría y Medición",
+  "fuenteMineduc": "Referencia curricular: Casa del Saber 2.º Básico (Santillana), texto escolar oficial y guías docentes del nivel (Mineduc) y temario de exámenes libres. Redacción, ejemplos resueltos y esquemas de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Portada de la guía",
+      "subtituloIndice": "Portada",
+      "textoVoz": "Portada de la guía. Reconocer las propiedades de triángulos, cuadrados, rectángulos y círculos según número de lados rectos, curvos y vértices..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "15",
+          "etiquetaUnidad": "Módulo 3 · Geometría y Medición · OA 15",
+          "titulo": "Figuras Planas: Círculos, Triángulos, Cuadrados y Rectángulos"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Señales de tránsito, ventanas, relojes y escuadras tienen formas planas llamadas figuras 2D (tienen solo largo y ancho, como un dibujo en papel)."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En esta guía compararás triángulos, cuadrados, rectángulos y círculos contando sus lados y vértices."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Qué aprenderás",
+          "parrafos": [
+            "Reconocer las propiedades de triángulos, cuadrados, rectángulos y círculos según número de lados rectos, curvos y vértices."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Idea central y ejemplos claros",
+      "subtituloIndice": "Concepto",
+      "textoVoz": "Idea central y ejemplos claros. Módulo 3 · Geometría y Medición.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Idea central y ejemplos claros"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Características de las figuras 2D principales"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Figura 2D",
+            "Lados",
+            "Vértices (esquinas)"
+          ],
+          "filas": [
+            [
+              "Triángulo",
+              "3 lados rectos",
+              "3 vértices"
+            ],
+            [
+              "Cuadrado",
+              "4 lados rectos TODOS de igual medida",
+              "4 vértices"
+            ],
+            [
+              "Rectángulo",
+              "4 lados rectos (lados opuestos iguales)",
+              "4 vértices"
+            ],
+            [
+              "Círculo",
+              "1 borde curvo cerrado (sin lados rectos)",
+              "0 vértices"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Ejemplo resuelto paso a paso",
+      "subtituloIndice": "Ejemplo",
+      "textoVoz": "Ejemplo resuelto paso a paso. Módulo 3 · Geometría y Medición.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejemplo resuelto paso a paso"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Comparar un cuadrado con un rectángulo",
+          "enunciado": "¿En qué se parecen y en qué se diferencian un cuadrado y un rectángulo?",
+          "pasos": [
+            "Paso 1 (Semejanzas): Ambos tienen 4 lados rectos y 4 vértices con esquinas rectas.",
+            "Paso 2 (Diferencia): En el cuadrado los 4 lados miden exactamente igual; en el rectángulo común hay dos lados más largos y dos más cortos.",
+            "Paso 3: Recuerda que si giras un cuadrado sigue siendo un cuadrado (no deja de serlo por estar inclinado).",
+            "Conclusión: Contar lados y comparar longitudes permite clasificar toda figura 2D con seguridad."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Resumen para recordar",
+      "subtituloIndice": "Cierre",
+      "textoVoz": "Resumen para recordar. Módulo 3 · Geometría y Medición.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Resumen para recordar"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Ideas clave"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Un vértice es el punto donde se unen dos lados rectos.",
+            "El círculo no tiene vértices ni lados rectos, solo línea curva.",
+            "Rotar una figura 2D no cambia qué figura es.",
+            "No confundas figuras planas (2D) con cuerpos con volumen (3D)."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Practica en el Aula",
+          "parrafos": [
+            "En el apartado Práctica del Aula encontrarás ejercicios interactivos con pistas para dominar este objetivo."
+          ]
+        }
+      ]
+    }
+  ]
+}

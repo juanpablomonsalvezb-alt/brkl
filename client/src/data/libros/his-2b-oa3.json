@@ -1,0 +1,158 @@
+{
+  "id": "his-2b-oa3",
+  "oaId": "his-2b-oa3",
+  "curso": "2.º Básico",
+  "asignatura": "Historia, Geografía y Ciencias Sociales",
+  "capituloEtiqueta": "OA 3 · Módulo 1 · Pueblos Originarios y Diversidad",
+  "fuenteMineduc": "Referencia curricular: Casa del Saber 2.º Básico (Santillana), texto escolar oficial y guías docentes del nivel (Mineduc) y temario de exámenes libres. Redacción, ejemplos y actividades de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Portada de la guía",
+      "subtituloIndice": "Portada",
+      "textoVoz": "Portada de la guía. Identificar en la vida diaria chilena la herencia indígena en el idioma, la cocina, la medicina natural y las artes..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "3",
+          "etiquetaUnidad": "Módulo 1 · Pueblos Originarios y Diversidad · OA 3",
+          "titulo": "Aportes de los Pueblos Originarios a Nuestra Vida"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Cuando comes humitas con choclo, tomas una agüita de boldo o dices 'guagua', 'pololo' o 'cancha', estás usando tesoros culturales heredados de los pueblos originarios."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En esta guía descubrirás cuántos aportes indígenas forman parte de nuestra identidad chilena cotidiana."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Qué aprenderás",
+          "parrafos": [
+            "Reconocerás palabras, alimentos, hierbas medicinales y técnicas artesanales de origen indígena presentes hoy."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Herencia indígena en lo cotidiano",
+      "subtituloIndice": "Concepto",
+      "textoVoz": "Herencia indígena en lo cotidiano. Módulo 1 · Pueblos Originarios y Diversidad.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Herencia indígena en lo cotidiano"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Ejemplos de aportes a la sociedad chilena"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Ámbito",
+            "Ejemplos cotidianos",
+            "Origen cultural"
+          ],
+          "filas": [
+            [
+              "Palabras",
+              "Guagua, choclo, palta, pololo, cancha, pichintún",
+              "Quechua y mapudungún"
+            ],
+            [
+              "Alimentos",
+              "Papas, maíz, quínoa, porotos, zapallo, piñones, charquicán",
+              "Agricultura andina y mapuche"
+            ],
+            [
+              "Plantas medicinales",
+              "Boldo, matico, bailahuén, canelo",
+              "Sabiduría herbolaria ancestral"
+            ],
+            [
+              "Artesanía",
+              "Tejido a telar, cerámica diaguita y platería mapuche",
+              "Oficios tradicionales"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Ejemplo guiado: descubrir raíces en la mesa",
+      "subtituloIndice": "Ejemplo",
+      "textoVoz": "Ejemplo guiado: descubrir raíces en la mesa. Módulo 1 · Pueblos Originarios y Diversidad.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejemplo guiado: descubrir raíces en la mesa"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Un almuerzo lleno de historia",
+          "enunciado": "En casa preparan charquicán con papas, zapallo, choclo y porotos verdes.",
+          "pasos": [
+            "Paso 1: Identifica ingredientes originarios de América: papa, zapallo, choclo y porotos.",
+            "Paso 2: Reconoce el nombre 'charquicán', derivado de 'charqui' (carne seca del mundo andino).",
+            "Paso 3: Valora cómo los saberes agrícolas de siglos pasados siguen alimentándonos hoy.",
+            "Conclusión: Nuestra comida y forma de hablar muestran el encuentro vivo de culturas."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Práctica cultural",
+      "subtituloIndice": "Practica",
+      "textoVoz": "Práctica cultural. Módulo 1 · Pueblos Originarios y Diversidad.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Práctica cultural"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Descubre nuestra herencia"
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Desafío 1: Elige tres palabras de origen indígena que uses normalmente y explica qué significan.",
+          "respuesta": "Orientación: Por ejemplo: guagua, palta, cancha, choclo o pichintún."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Desafío 2: Nombra una planta medicinal tradicional chilena y para qué suele usarse en infusión.",
+          "respuesta": "Orientación: Por ejemplo, el boldo para el dolor de estómago o el matico para heridas."
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Cierre y palabras clave",
+      "subtituloIndice": "Cierre",
+      "textoVoz": "Cierre y palabras clave. Módulo 1 · Pueblos Originarios y Diversidad.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cierre y palabras clave"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Ideas clave"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Mestizaje cultural: encuentro e intercambio de costumbres, idiomas y alimentos.",
+            "Herbolaria: conocimiento tradicional sobre plantas con propiedades curativas.",
+            "Identidad chilena: suma de raíces indígenas, hispanas y aportes de inmigrantes."
+          ]
+        }
+      ]
+    }
+  ]
+}

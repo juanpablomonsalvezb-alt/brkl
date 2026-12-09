@@ -1,0 +1,140 @@
+{
+  "id": "mat-2b-oa16",
+  "oaId": "mat-2b-oa16",
+  "curso": "2.º Básico",
+  "asignatura": "Matemática",
+  "capituloEtiqueta": "OA 16 · Módulo 3 · Geometría y Medición",
+  "fuenteMineduc": "Referencia curricular: Casa del Saber 2.º Básico (Santillana), texto escolar oficial y guías docentes del nivel (Mineduc) y temario de exámenes libres. Redacción, ejemplos resueltos y esquemas de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Portada de la guía",
+      "subtituloIndice": "Portada",
+      "textoVoz": "Portada de la guía. Identificar cubos, paralelepípedos, cilindros, conos y esferas en objetos cotidianos describiendo sus elementos..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "16",
+          "etiquetaUnidad": "Módulo 3 · Geometría y Medición · OA 16",
+          "titulo": "Cuerpos 3D: Esferas, Conos, Cubos y Paralelepípedos"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Una caja de zapatos, un dado, una pelota de fútbol y un barquillo de helado ocupan espacio: tienen largo, ancho y alto. Se llaman figuras 3D o cuerpos geométricos."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En esta guía explorarás sus caras, aristas y vértices y verás cuáles pueden rodar."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Qué aprenderás",
+          "parrafos": [
+            "Identificar cubos, paralelepípedos, cilindros, conos y esferas en objetos cotidianos describiendo sus elementos."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Idea central y ejemplos claros",
+      "subtituloIndice": "Concepto",
+      "textoVoz": "Idea central y ejemplos claros. Módulo 3 · Geometría y Medición.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Idea central y ejemplos claros"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Elementos de los cuerpos 3D"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Figura 3D",
+            "Caras",
+            "¿Rueda o solo se desliza?"
+          ],
+          "filas": [
+            [
+              "Cubo (dado)",
+              "6 caras cuadradas planas iguales",
+              "Solo se desliza (8 vértices, 12 aristas)"
+            ],
+            [
+              "Paralelepípedo (caja)",
+              "6 caras rectangulares planas",
+              "Solo se desliza (8 vértices, 12 aristas)"
+            ],
+            [
+              "Esfera (pelota)",
+              "1 superficie totalmente curva",
+              "Rueda en cualquier dirección (0 vértices)"
+            ],
+            [
+              "Cono (gorro de fiesta)",
+              "1 cara plana circular y 1 superficie curva",
+              "Rueda y se apoya en su base circular"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Ejemplo resuelto paso a paso",
+      "subtituloIndice": "Ejemplo",
+      "textoVoz": "Ejemplo resuelto paso a paso. Módulo 3 · Geometría y Medición.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejemplo resuelto paso a paso"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Relacionar caras de un cuerpo 3D con figuras 2D",
+          "enunciado": "Si pintas una cara de un cubo y la estampas en una hoja, ¿qué figura 2D aparece marcada?",
+          "pasos": [
+            "Paso 1: Observa las 6 caras del cubo: todas son cuadradas.",
+            "Paso 2: Al estampar una cara plana sobre papel, deja una huella plana 2D.",
+            "Paso 3: La huella es un cuadrado; si estampas la base de un cono aparece un círculo.",
+            "Conclusión: Las caras planas de los cuerpos 3D son figuras 2D."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Resumen para recordar",
+      "subtituloIndice": "Cierre",
+      "textoVoz": "Resumen para recordar. Módulo 3 · Geometría y Medición.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Resumen para recordar"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Ideas clave"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Los cuerpos 3D tienen volumen (largo, ancho y alto).",
+            "Los cuerpos con superficies curvas (esfera, cono, cilindro) pueden rodar.",
+            "Arista es el borde donde se juntan dos caras; vértice es la esquina donde se juntan aristas.",
+            "Un cuadrado (2D) es plano; un cubo (3D) tiene 6 caras cuadradas."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Practica en el Aula",
+          "parrafos": [
+            "En el apartado Práctica del Aula encontrarás ejercicios interactivos con pistas para dominar este objetivo."
+          ]
+        }
+      ]
+    }
+  ]
+}
