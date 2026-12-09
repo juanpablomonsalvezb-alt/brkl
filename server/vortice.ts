@@ -12,6 +12,7 @@ import { buildOverview, canViewReflection, type ContinuationNotice, type Overvie
 import { obtenerEvaluacionesDeCierre } from "@shared/clasificacionEvaluacion";
 import { mapearProcesoAEstadoE2 } from "@shared/cruceEvaluacionMapa";
 import { moduloSiguienteAbierto, type EstadoE2 } from "@shared/progresion";
+import { nombreVisibleAsignatura } from "@shared/nombreAsignatura";
 import { isEvaluationAvailable, isModuleAvailable, type CalendarConfig } from "./calendarUtils";
 import { resolveCalendarConfig } from "./calendarConfig";
 import { esEntornoEstrictoEsquema } from "./saludEsquema";
@@ -273,7 +274,7 @@ export async function loadVorticeInput(
 
   const input: OverviewSubjectInput[] = rows.map((r) => ({
     levelSubjectId: r.levelSubjectId,
-    subjectName: r.subjectName,
+    subjectName: nombreVisibleAsignatura(r.levelId, r.subjectSlug, r.subjectName),
     subjectSlug: r.subjectSlug,
     deliveryMode: r.deliveryMode,
     aulaProgreso: aulaProgresoPorLs.get(r.levelSubjectId) ?? null,

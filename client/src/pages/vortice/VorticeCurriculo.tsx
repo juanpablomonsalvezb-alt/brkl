@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { VorticeShell } from "@/components/vortice/VorticeShell";
 import { SinSesion } from "./SinSesion";
 import { useInicioDatos } from "./useInicioDatos";
+import { nombreVisibleAsignatura } from "@shared/nombreAsignatura";
 import "./vortice.css";
 import "./curriculo.css";
 
@@ -119,7 +120,7 @@ export default function VorticeCurriculo() {
               disabled={cargando || !curriculo?.asignaturas.length}
             >
               {curriculo?.asignaturas.map(({ slug, nombre: nombreAsignatura }) => (
-                <option key={slug} value={slug}>{nombreAsignatura}</option>
+                <option key={slug} value={slug}>{nombreVisibleAsignatura(gradoSeleccionado, slug, nombreAsignatura)}</option>
               ))}
             </select>
           </div>
@@ -132,7 +133,7 @@ export default function VorticeCurriculo() {
         ) : asignatura ? (
           <>
             <section className="vx-card vx-curriculo-detalle" aria-labelledby="vx-curriculo-asignatura-titulo">
-              <h2 id="vx-curriculo-asignatura-titulo">{asignatura.nombre}</h2>
+              <h2 id="vx-curriculo-asignatura-titulo">{nombreVisibleAsignatura(gradoSeleccionado, asignatura.slug, asignatura.nombre)}</h2>
               {asignatura.descripcion && <p className="vx-curriculo-descripcion">{asignatura.descripcion}</p>}
             </section>
 

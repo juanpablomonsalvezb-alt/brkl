@@ -216,7 +216,7 @@ const NIVELES = [
     titleNivel: "Exámenes Libres 7° Básico",
     intro:
       "Séptimo básico marca el salto a contenidos más abstractos. Nuestro modelo asincrónico permite dedicar más tiempo a lo difícil y pasar rápido lo ya dominado — algo imposible en una sala con 35 estudiantes al mismo ritmo.",
-    asignaturas: ["Lengua y Literatura", "Matemática", "Ciencias Naturales", "Historia, Geografía y Cs. Sociales", "Inglés"],
+    asignaturas: ["Lengua y Literatura", "Matemática", "Ciencias Naturales: Biología, Física y Química", "Historia, Geografía y Cs. Sociales", "Inglés"],
     foco: "Álgebra inicial, método científico y análisis de fuentes históricas: los tres pilares nuevos de este nivel, cada uno con video, pódcast y práctica autocorregida.",
   },
   {
@@ -225,7 +225,7 @@ const NIVELES = [
     titleNivel: "Exámenes Libres 8° Básico",
     intro:
       "Octavo básico es el cierre de la enseñanza básica y la antesala de la media. Con Barkley se prepara completo desde casa: cada lección con video y pódcast, evaluaciones por unidad y un asesor humano que monitorea el avance.",
-    asignaturas: ["Lengua y Literatura", "Matemática", "Ciencias Naturales", "Historia, Geografía y Cs. Sociales", "Inglés"],
+    asignaturas: ["Lengua y Literatura", "Matemática", "Ciencias Naturales: Biología, Física y Química", "Historia, Geografía y Cs. Sociales", "Inglés"],
     foco: "Consolidamos las bases para la enseñanza media: ecuaciones, física y química introductorias, y escritura argumentativa.",
   },
   {
@@ -234,8 +234,8 @@ const NIVELES = [
     titleNivel: "Exámenes Libres 1° Medio",
     intro:
       "Primero medio inaugura la enseñanza media y sube la exigencia. El Aprendizaje por Dominio de Barkley evita el problema clásico de este nivel: arrastrar vacíos de básica que explotan en las pruebas. Aquí nadie avanza sin dominar la unidad anterior.",
-    asignaturas: ["Lengua y Literatura", "Matemática", "Biología, Física y Química", "Historia, Geografía y Cs. Sociales", "Inglés"],
-    foco: "Las ciencias se separan en biología, física y química — cada una con su propia ruta de lecciones y evaluaciones.",
+    asignaturas: ["Lengua y Literatura", "Matemática", "Ciencias Naturales: Biología, Física y Química", "Historia, Geografía y Cs. Sociales", "Inglés"],
+    foco: "Ciencias Naturales integra Biología, Física y Química en un solo curso ordenado en tres bloques, con lecciones y práctica autocorregida en cada uno.",
   },
   {
     slug: "2-medio",
@@ -243,7 +243,7 @@ const NIVELES = [
     titleNivel: "Exámenes Libres 2° Medio",
     intro:
       "Segundo medio completa la formación general común. Estudiando con Barkley, tu hijo o hija rinde los exámenes libres del MINEDUC con preparación estructurada: temario oficial completo, práctica autocorregida y tutoría cuando de verdad la necesita.",
-    asignaturas: ["Lengua y Literatura", "Matemática", "Biología, Física y Química", "Historia, Geografía y Cs. Sociales", "Inglés"],
+    asignaturas: ["Lengua y Literatura", "Matemática", "Ciencias Naturales: Biología, Física y Química", "Historia, Geografía y Cs. Sociales", "Inglés"],
     foco: "Nivel clave para deportistas y artistas de alto rendimiento: la flexibilidad total permite compatibilizar entrenamiento o giras con el avance académico.",
   },
   {

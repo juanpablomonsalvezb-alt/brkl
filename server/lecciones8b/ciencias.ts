@@ -262,7 +262,7 @@ export const LECCIONES_8B_CIENCIAS: Leccion8b[] = [
     oaId: "cie-8b-oa7",
     codigo: "OA 7",
     titulo: "Alimentación, ejercicio y vida saludable",
-    modulo: "Módulo 2 · Biología",
+    modulo: "Módulo 1 · Biología",
     objetivo: "Evaluar factores de un cuerpo saludable y proponer un plan de alimentación, ejercicio y prevención.",
     vocabulario: [
       { termino: "Tasa metabólica basal", definicion: "Energía mínima diaria que gasta el organismo en reposo para funciones vitales.", ejemplo: "Varía según edad, sexo, estatura y peso." },
