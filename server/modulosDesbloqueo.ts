@@ -11,6 +11,7 @@ import { buscarClave5bServidor } from "./claves5bServidor";
 import { buscarClave6bServidor } from "./claves6bServidor";
 import { buscarClave4bServidor } from "./claves4bServidor";
 import { buscarClave3bServidor } from "./claves3bServidor";
+import { buscarClaveInglesServidor } from "./catalogoIngles1a4";
 import { buscarClave7bServidor } from "./claves7bServidor";
 import { buscarClave8bServidor } from "./claves8bServidor";
 import { buscarClave1mServidor } from "./claves1mServidor";
@@ -76,7 +77,7 @@ async function resolverRespuestaCorrecta(
     if (ej?.respuestaCorrecta) return ej.respuestaCorrecta;
   }
 
-  const clave5b = buscarClave5bServidor(preguntaId) ?? buscarClave6bServidor(preguntaId) ?? buscarClave4bServidor(preguntaId) ?? buscarClave3bServidor(preguntaId) ?? buscarClave7bServidor(preguntaId) ?? buscarClave8bServidor(preguntaId) ?? buscarClave1mServidor(preguntaId) ?? buscarClave2mServidor(preguntaId) ?? buscarClave3mServidor(preguntaId) ?? buscarClave4mServidor(preguntaId) ?? buscarClave2bServidor(preguntaId);
+  const clave5b = buscarClave5bServidor(preguntaId) ?? buscarClave6bServidor(preguntaId) ?? buscarClave4bServidor(preguntaId) ?? buscarClave3bServidor(preguntaId) ?? buscarClave7bServidor(preguntaId) ?? buscarClave8bServidor(preguntaId) ?? buscarClave1mServidor(preguntaId) ?? buscarClave2mServidor(preguntaId) ?? buscarClave3mServidor(preguntaId) ?? buscarClave4mServidor(preguntaId) ?? buscarClave2bServidor(preguntaId) ?? buscarClaveInglesServidor(preguntaId);
   if (clave5b) return clave5b.correcta;
 
   const qRes = await client.execute({
