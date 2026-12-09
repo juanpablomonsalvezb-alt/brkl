@@ -1,0 +1,327 @@
+{
+  "id": "cie-2m-oa10",
+  "oaId": "cie-2m-oa10",
+  "curso": "2.º Medio",
+  "asignatura": "Ciencias Naturales",
+  "capituloEtiqueta": "OA 10 · Eje Física · Dinámica y fuerzas",
+  "fuenteMineduc": "Referencia curricular: manual escolar de Física para primero y segundo medio (Mineduc / SM), guías docentes (tomos 1 y 2) y temario oficial de exámenes libres de segundo medio. Redacción, ejemplos físicos y actividades de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Por qué cambian el movimiento o el reposo de los cuerpos",
+      "subtituloIndice": "Ruta del objetivo",
+      "textoVoz": "Por qué cambian el movimiento o el reposo de los cuerpos. Explica el carácter vectorial de las fuerzas, construye diagramas de cuerpo libre para calcular la fuerza neta y aplica las tres leyes de Newton a situaciones cotidianas..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "10",
+          "etiquetaUnidad": "Eje Física · Dinámica y fuerzas · OA 10",
+          "titulo": "Fuerzas, leyes de Newton y diagrama de cuerpo libre"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Cada vez que un bus frena bruscamente y te inclinas hacia adelante, o cuando empujas una caja sobre el piso, actúan fuerzas: interacciones entre dos cuerpos que se representan mediante vectores (con magnitud en Newton, dirección y sentido)."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Qué evalúa el OA 10",
+          "parrafos": [
+            "Caracterizarás las fuerzas como interacciones vectoriales, construirás diagramas de cuerpo libre (DCL) para hallar la fuerza neta y aplicarás las tres leyes de Newton al movimiento cotidiano."
+          ]
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Ejes de estudio"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Fuerzas frecuentes: peso (P = m·g), normal (N), roce (fr), tensión (T) y aplicada (F).",
+            "Diagrama de cuerpo libre (DCL) y cálculo de fuerza neta (F_neta).",
+            "Primera ley (inercia), segunda ley (F_neta = m · a) y tercera ley (acción y reacción).",
+            "Aplicación a frenado, aceleración y cambios de dirección."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Cómo representar todas las fuerzas sobre un objeto",
+      "subtituloIndice": "Fuerzas y DCL",
+      "textoVoz": "Cómo representar todas las fuerzas sobre un objeto. Fuerzas y DCL.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cómo representar todas las fuerzas sobre un objeto"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Fuerzas clásicas en un diagrama de cuerpo libre"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Fuerza",
+            "Dirección y sentido",
+            "Origen físico"
+          ],
+          "filas": [
+            [
+              "Peso (P = m · g)",
+              "Vertical hacia abajo (centro de la Tierra).",
+              "Atracción gravitatoria (en la Tierra g es aprox. 9,8 o 10 m/s^2)."
+            ],
+            [
+              "Normal (N)",
+              "Perpendicular a la superficie de apoyo, hacia afuera.",
+              "Respuesta de contacto de una mesa, piso o plano inclinado."
+            ],
+            [
+              "Roce (fr)",
+              "Paralela a la superficie, opuesta al movimiento o tendencia.",
+              "Rugosidad microscópica entre superficies en contacto."
+            ],
+            [
+              "Tensión (T)",
+              "A lo largo de una cuerda o cable, tirando del cuerpo.",
+              "Transmisión de fuerza a través de un hilo tenso."
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Fuerza neta (resultante)",
+          "parrafos": [
+            "En una misma línea, fuerzas con igual sentido se suman y fuerzas opuestas se restan. Si F_neta = 0, el cuerpo está en equilibrio (reposo o velocidad constante)."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Los pilares de la dinámica clásica",
+      "subtituloIndice": "Las tres leyes de Newton",
+      "textoVoz": "Los pilares de la dinámica clásica. Las tres leyes de Newton.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Los pilares de la dinámica clásica"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 1 · Las tres leyes del movimiento de Isaac Newton",
+            "pie": "Juntas explican desde el uso del cinturón de seguridad hasta el despegue de cohetes.",
+            "nodos": [
+              {
+                "titulo": "1.ª Ley (Inercia)",
+                "detalle": "Si F_neta = 0, un cuerpo en reposo sigue en reposo y uno en movimiento sigue con velocidad constante en línea recta."
+              },
+              {
+                "titulo": "2.ª Ley (F_neta = m · a)",
+                "detalle": "Una fuerza neta distinta de cero produce aceleración en su misma dirección: a = F_neta / m (más masa -> menor aceleración)."
+              },
+              {
+                "titulo": "3.ª Ley (Acción y reacción)",
+                "detalle": "Si A ejerce fuerza sobre B, B ejerce simultáneamente una fuerza de igual magnitud y sentido opuesto sobre A (actúan en cuerpos DISTINTOS)."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Cálculo de fuerza neta y aceleración con DCL",
+      "subtituloIndice": "Modelamiento",
+      "textoVoz": "Cálculo de fuerza neta y aceleración con DCL. Modelamiento.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cálculo de fuerza neta y aceleración con DCL"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Caja arrastrada sobre un piso con roce",
+          "enunciado": "Una persona empuja una caja de 5 kg hacia la derecha con 30 N mientras el piso ejerce un roce de 10 N hacia la izquierda. Calcula la fuerza neta y la aceleración.",
+          "pasos": [
+            "En el eje vertical, el peso (50 N abajo) y la normal (50 N arriba) se equilibran -> suma vertical = 0.",
+            "En el eje horizontal: F_neta = 30 N - 10 N = 20 N hacia la derecha.",
+            "Por 2.ª Ley de Newton: a = F_neta / m = 20 / 5 = 4 m/s^2 hacia la derecha."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Cinturón de seguridad y 1.ª Ley",
+          "enunciado": "¿Por qué al frenar bruscamente un auto los pasajeros tienden a seguir hacia adelante?",
+          "pasos": [
+            "Los frenos aplican fuerza sobre el vehículo para detenerlo, pero por inercia el cuerpo del pasajero tiende a mantener su velocidad anterior.",
+            "El cinturón ejerce la fuerza neta necesaria para desacelerar al pasajero de forma segura junto al asiento."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Procedimiento de cuatro pasos en dinámica",
+      "subtituloIndice": "Síntesis visual",
+      "textoVoz": "Procedimiento de cuatro pasos en dinámica. Síntesis visual.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Procedimiento de cuatro pasos en dinámica"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 2 · Cómo resolver cualquier problema de leyes de Newton",
+            "pie": "Aislar el cuerpo en un DCL evita mezclar fuerzas que actúan sobre objetos distintos.",
+            "pasos": [
+              {
+                "etiqueta": "1. Aislar",
+                "expresion": "Elegir cuerpo",
+                "detalle": "Dibuja solo las fuerzas que actúan SOBRE el objeto analizado."
+              },
+              {
+                "etiqueta": "2. Sumar",
+                "expresion": "Eje X y Eje Y",
+                "detalle": "Calcula la fuerza neta restando opuestas y sumando colineales."
+              },
+              {
+                "etiqueta": "3. Aplicar",
+                "expresion": "F_neta = m · a",
+                "detalle": "Si F_neta = 0 -> velocidad constante; si no -> hay aceleración."
+              },
+              {
+                "etiqueta": "4. Revisar",
+                "expresion": "Unidades SI",
+                "detalle": "Masa en kg, aceleración en m/s^2 y fuerza en Newton (N)."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Dos magnitudes que nunca debes confundir",
+      "subtituloIndice": "Masa versus peso",
+      "textoVoz": "Dos magnitudes que nunca debes confundir. Masa versus peso.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Dos magnitudes que nunca debes confundir"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La masa (m, en kilogramos) mide la cantidad de materia e inercia de un cuerpo y NO cambia si viajas a la Luna. El peso (P = m · g, en Newton) es la fuerza gravitatoria que ejerce el planeta sobre esa masa y sí cambia según la gravedad local."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Par acción-reacción no se anula",
+          "parrafos": [
+            "Aunque acción y reacción tienen igual módulo y sentidos opuestos, nunca se cancelan entre sí porque actúan sobre dos cuerpos diferentes (por ejemplo, pie empuja al suelo hacia atrás y suelo empuja al pie hacia adelante)."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Confusiones clásicas sobre fuerzas",
+      "subtituloIndice": "Errores frecuentes",
+      "textoVoz": "Confusiones clásicas sobre fuerzas. Errores frecuentes.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Confusiones clásicas sobre fuerzas"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Errores habituales y corrección"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Error común",
+            "Corrección científica"
+          ],
+          "filas": [
+            [
+              "Creer que un objeto en movimiento siempre necesita una fuerza neta activa",
+              "Por 1.ª Ley, si F_neta = 0 un cuerpo sigue moviéndose a velocidad constante."
+            ],
+            [
+              "Pensar que el peso y la normal forman un par acción-reacción",
+              "Ambas actúan sobre el MISMO cuerpo; los pares de 3.ª Ley actúan sobre cuerpos distintos."
+            ],
+            [
+              "Medir el peso en kilogramos en física",
+              "En el Sistema Internacional la masa va en kg y el peso (fuerza) en Newton (N)."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Ejercicios de leyes de Newton y DCL",
+      "subtituloIndice": "Práctica",
+      "textoVoz": "Ejercicios de leyes de Newton y DCL. Práctica.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejercicios de leyes de Newton y DCL"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Resuelve con atención"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Sobre un carro de 4 kg actúan 25 N hacia la derecha y 9 N de roce hacia la izquierda. Calcula la fuerza neta y su aceleración.",
+            "Un trineo se desliza sobre hielo sin roce a velocidad constante de 6 m/s en línea recta. ¿Cuánto vale la fuerza neta horizontal sobre él?",
+            "Si un astronauta tiene una masa de 60 kg en la Tierra (g = 10 m/s^2), ¿cuál es su peso en la Tierra y cuál sería su masa en la Luna?",
+            "Al remar en un bote, el remo empuja el agua hacia atrás y el bote avanza hacia adelante. ¿Qué ley de Newton explica este impulso?",
+            "Dibuja mentalmente el DCL de un libro en reposo sobre una mesa horizontal e indica qué dos fuerzas actúan y por qué se equilibran."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Verifica tus respuestas",
+      "subtituloIndice": "Solucionario y cierre",
+      "textoVoz": "Verifica tus respuestas. Solucionario y cierre.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Verifica tus respuestas"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Pauta de verificación"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "F_neta = 25 - 9 = 16 N hacia la derecha; a = 16 / 4 = 4 m/s^2 hacia la derecha.",
+            "0 N: según la 1.ª Ley de Newton, moverse a velocidad constante en línea recta implica fuerza neta nula.",
+            "Peso en la Tierra = 60 · 10 = 600 N. Su masa en la Luna sigue siendo 60 kg (la masa no depende de la gravedad).",
+            "La 3.ª Ley de Newton (acción y reacción): el agua ejerce sobre el remo y el bote una fuerza de igual magnitud hacia adelante.",
+            "Actúan el peso (vertical hacia abajo) y la fuerza normal de la mesa (vertical hacia arriba); tienen igual magnitud y sentidos opuestos, dando F_neta = 0."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Cierre del OA 10",
+          "parrafos": [
+            "El diagrama de cuerpo libre y las tres leyes de Newton permiten predecir y explicar cualquier cambio de movimiento cotidiano."
+          ]
+        }
+      ]
+    }
+  ]
+}

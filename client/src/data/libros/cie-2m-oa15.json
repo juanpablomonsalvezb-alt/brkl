@@ -1,0 +1,361 @@
+{
+  "id": "cie-2m-oa15",
+  "oaId": "cie-2m-oa15",
+  "curso": "2.º Medio",
+  "asignatura": "Ciencias Naturales",
+  "capituloEtiqueta": "OA 15 · Eje Química · Disoluciones químicas",
+  "fuenteMineduc": "Referencia curricular: manual escolar de Química para primero y segundo medio (Mineduc / SM), guías docentes (tomos 1 y 2) y temario oficial de exámenes libres de segundo medio. Redacción, ejemplos químicos y actividades de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Mezclas homogéneas en el laboratorio y la vida diaria",
+      "subtituloIndice": "Ruta del objetivo",
+      "textoVoz": "Mezclas homogéneas en el laboratorio y la vida diaria. Explica los componentes y estados de las soluciones, analiza factores de solubilidad y conductividad eléctrica, y calcula concentraciones porcentuales, molaridad y diluciones..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "15",
+          "etiquetaUnidad": "Eje Química · Disoluciones químicas · OA 15",
+          "titulo": "Soluciones químicas, solubilidad, concentración y diluciones"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El aire que respiras, el agua de mar, el suero fisiológico y una aleación de bronce son ejemplos de soluciones químicas: mezclas homogéneas formadas por al menos dos componentes (soluto y solvente) que presentan una sola fase uniforme."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Qué evalúa el OA 15",
+          "parrafos": [
+            "Identificarás soluto y solvente en soluciones sólidas, líquidas y gaseosas, explicarás conductividad eléctrica y solubilidad según temperatura, y calcularás concentraciones (% m/m, % m/v, % v/v, molaridad) y diluciones."
+          ]
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Ejes de estudio"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Componentes (soluto y solvente) y estados físicos de las soluciones.",
+            "Solubilidad (insaturada, saturada, sobresaturada) y efecto de la temperatura.",
+            "Conductividad eléctrica: electrolitos versus no electrolitos.",
+            "Cálculos de concentración porcentual, molaridad (M) y diluciones (C1·V1 = C2·V2)."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Soluciones sólidas, líquidas y gaseosas",
+      "subtituloIndice": "Estados y propiedades",
+      "textoVoz": "Soluciones sólidas, líquidas y gaseosas. Estados y propiedades.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Soluciones sólidas, líquidas y gaseosas"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Ejemplos cotidianos de soluciones según estado físico"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Estado de la solución",
+            "Ejemplo",
+            "Solvente (mayor prop.)",
+            "Soluto (menor prop.)"
+          ],
+          "filas": [
+            [
+              "Gaseosa",
+              "Aire atmosférico",
+              "Nitrógeno (N2 ~78 %)",
+              "Oxígeno (O2 ~21 %), argón, CO2."
+            ],
+            [
+              "Líquida",
+              "Suero fisiológico / bebida gasificada",
+              "Agua (H2O)",
+              "Cloruro de sodio (NaCl) / CO2 disuelto."
+            ],
+            [
+              "Sólida (aleación)",
+              "Bronce o acero",
+              "Cobre / Hierro",
+              "Estaño / Carbono."
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Conductividad eléctrica",
+          "parrafos": [
+            "Una solución acuosa conduce corriente eléctrica si el soluto se disocia en iones libres (electrolito, como sal de mesa NaCl). Si el soluto permanece como moléculas neutras (no electrolito, como azúcar), no conduce electricidad."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Cuánto soluto admite un solvente",
+      "subtituloIndice": "Solubilidad y temperatura",
+      "textoVoz": "Cuánto soluto admite un solvente. Solubilidad y temperatura.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cuánto soluto admite un solvente"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La solubilidad es la cantidad máxima de soluto que puede disolverse en una cantidad fija de solvente (usualmente 100 g de agua) a una temperatura determinada. En la mayoría de los sólidos iónicos la solubilidad aumenta al subir la temperatura; en los gases disueltos en agua (como el CO2 de una gaseosa o el O2 de un río), ocurre lo contrario: al aumentar la temperatura disminuye la solubilidad."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 1 · Tipos de soluciones según saturación",
+            "pie": "La temperatura y la presión (en gases) modifican el límite máximo de disolución.",
+            "nodos": [
+              {
+                "titulo": "Insaturada",
+                "detalle": "Contiene menos soluto del máximo permitido; aún puede disolver más."
+              },
+              {
+                "titulo": "Saturada",
+                "detalle": "Contiene exactamente la cantidad máxima disoluble a esa temperatura; si agregas más, precipita al fondo."
+              },
+              {
+                "titulo": "Sobresaturada",
+                "detalle": "Contiene temporalmente más soluto del límite normal (obtenida enfriando suavemente una solución saturada caliente); es inestable."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Fórmulas cuantitativas esenciales de 2.º Medio",
+      "subtituloIndice": "Unidades de concentración",
+      "textoVoz": "Fórmulas cuantitativas esenciales de 2.º Medio. Unidades de concentración.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Fórmulas cuantitativas esenciales de 2.º Medio"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Formulario de concentración y dilución"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Unidad",
+            "Expresión matemática",
+            "Qué indica"
+          ],
+          "filas": [
+            [
+              "% masa/masa (% m/m)",
+              "(g soluto / g solución) · 100",
+              "Gramos de soluto por cada 100 g de solución total."
+            ],
+            [
+              "% masa/volumen (% m/v)",
+              "(g soluto / mL solución) · 100",
+              "Gramos de soluto por cada 100 mL de solución."
+            ],
+            [
+              "% volumen/volumen (% v/v)",
+              "(mL soluto / mL solución) · 100",
+              "mL de soluto líquido por cada 100 mL de solución."
+            ],
+            [
+              "Molaridad (M)",
+              "M = n_soluto (mol) / V_solución (L)",
+              "Moles de soluto disueltos en 1 litro de solución."
+            ],
+            [
+              "Dilución",
+              "C1 · V1 = C2 · V2",
+              "Al agregar solvente cambia el volumen y baja la concentración, pero la cantidad de soluto se conserva."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Cálculos de % m/m, molaridad y dilución",
+      "subtituloIndice": "Modelamiento",
+      "textoVoz": "Cálculos de % m/m, molaridad y dilución. Modelamiento.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cálculos de % m/m, molaridad y dilución"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Porcentaje masa/masa",
+          "enunciado": "Se disuelven 20 g de sal en 80 g de agua. Calcula el % m/m de la solución.",
+          "pasos": [
+            "Calcula la masa total de la solución (soluto + solvente): 20 g + 80 g = 100 g.",
+            "Aplica la fórmula: % m/m = (20 / 100) · 100 = 20 % m/m."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Dilución de laboratorio",
+          "enunciado": "Tienes 100 mL de una solución 2 M y agregas agua hasta completar 400 mL. ¿Cuál es la nueva molaridad C2?",
+          "pasos": [
+            "Aplica C1 · V1 = C2 · V2 -> 2 M · 100 mL = C2 · 400 mL.",
+            "Despeja C2 = 200 / 400 = 0,5 M (al cuadruplicar el volumen, la concentración se divide por 4)."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Ruta segura para problemas de concentraciones",
+      "subtituloIndice": "Síntesis visual",
+      "textoVoz": "Ruta segura para problemas de concentraciones. Síntesis visual.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ruta segura para problemas de concentraciones"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 2 · Cuatro pasos en cálculos de soluciones",
+            "pie": "Distinguir masa de solvente de masa total de solución evita el error más frecuente.",
+            "pasos": [
+              {
+                "etiqueta": "1. Separar",
+                "expresion": "Soluto vs. Solución",
+                "detalle": "Masa de solución = masa de soluto + masa de solvente."
+              },
+              {
+                "etiqueta": "2. Unidades",
+                "expresion": "g, mL, L, mol",
+                "detalle": "En molaridad pasa siempre el volumen a litros (mL / 1000)."
+              },
+              {
+                "etiqueta": "3. Fórmula",
+                "expresion": "% / M / C1V1",
+                "detalle": "Usa C1·V1 = C2·V2 cada vez que agregues solvente para diluir."
+              },
+              {
+                "etiqueta": "4. Sentido",
+                "expresion": "C2 < C1",
+                "detalle": "Verifica que al diluir la nueva concentración resulte menor."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Trampas típicas en disoluciones",
+      "subtituloIndice": "Errores frecuentes",
+      "textoVoz": "Trampas típicas en disoluciones. Errores frecuentes.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Trampas típicas en disoluciones"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Errores habituales y cómo evitarlos"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Error común",
+            "Por qué falla",
+            "Forma correcta"
+          ],
+          "filas": [
+            [
+              "Dividir por la masa de solvente en vez de la solución",
+              "20 g de sal en 80 g de agua no es 20/80 = 25 %.",
+              "Sumar 20 + 80 = 100 g de solución -> 20/100 = 20 % m/m."
+            ],
+            [
+              "Usar mililitros directamente en la fórmula de molaridad",
+              "La molaridad se define en mol por LITRO.",
+              "Convertir mL a litros dividiendo por 1000."
+            ],
+            [
+              "Pensar que calentar agua disuelve más gas O2 o CO2",
+              "Al calentar, los gases escapan con mayor facilidad (por eso una gaseosa tibia pierde gas rápido).",
+              "La solubilidad de gases disminuye al subir la temperatura."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Ejercicios de soluciones químicas",
+      "subtituloIndice": "Práctica",
+      "textoVoz": "Ejercicios de soluciones químicas. Práctica.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejercicios de soluciones químicas"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Resuelve en tu cuaderno"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "En una botella de vinagre (ácido acético al 5 % en agua), señala qué componente actúa como soluto y qué componente como solvente.",
+            "Explica por qué el agua con sal de mesa (NaCl) enciende una ampolleta en un circuito de prueba, mientras el agua con azúcar no lo hace.",
+            "Se disuelven 15 g de azúcar en 135 g de agua. Calcula la concentración en % m/m.",
+            "Calcula la molaridad (M) de una solución que contiene 0,5 moles de NaCl disueltos en 250 mL de solución.",
+            "¿Qué volumen final V2 se obtiene si se diluyen 50 mL de ácido 4 M hasta alcanzar una concentración de 1 M?"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Verifica tus respuestas",
+      "subtituloIndice": "Solucionario y cierre",
+      "textoVoz": "Verifica tus respuestas. Solucionario y cierre.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Verifica tus respuestas"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Pauta de verificación"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Soluto: ácido acético (menor proporción). Solvente: agua (mayor proporción).",
+            "Porque el NaCl es un electrolito que se disocia en iones Na+ y Cl- capaces de transportar carga eléctrica; el azúcar no forma iones en agua.",
+            "Masa total de solución = 15 + 135 = 150 g; % m/m = (15 / 150) · 100 = 10 % m/m.",
+            "Volumen en litros = 250 / 1000 = 0,25 L; M = 0,5 mol / 0,25 L = 2 M.",
+            "4 M · 50 mL = 1 M · V2 -> V2 = 200 mL (se deben agregar 150 mL de agua)."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Cierre del OA 15",
+          "parrafos": [
+            "Dominar solubilidad, conductividad y cálculos de concentración te permite interpretar etiquetas, preparar mezclas y analizar muestras químicas con rigor."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,333 @@
+{
+  "id": "cie-2m-oa8",
+  "oaId": "cie-2m-oa8",
+  "curso": "2.º Medio",
+  "asignatura": "Ciencias Naturales",
+  "capituloEtiqueta": "OA 8 · Eje Biología · Biotecnología",
+  "fuenteMineduc": "Referencia curricular: manual escolar de Biología para primero y segundo medio (Mineduc / Santillana), guías docentes (tomos 1 y 2) y temario oficial de exámenes libres de segundo medio. Redacción, síntesis científicas y actividades de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Cómo la biotecnología transforma medicina e industria",
+      "subtituloIndice": "Ruta del objetivo",
+      "textoVoz": "Cómo la biotecnología transforma medicina e industria. Explica conceptos y aplicaciones de la manipulación genética (insulina, vacunas, enzimas, biocombustibles, transgénicos y terapia génica) evaluando sus implicancias éticas, sociales y ambientales..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "8",
+          "etiquetaUnidad": "Eje Biología · Biotecnología · OA 8",
+          "titulo": "Ingeniería genética, biotecnología y bioética"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La humanidad utiliza seres vivos desde hace milenios para hacer pan, yogur o vino (biotecnología tradicional). Hoy, la ingeniería genética permite leer, cortar y transferir genes precisos entre organismos para producir insulina humana, vacunas seguras, enzimas biodegradables y cultivos resistentes."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Qué evalúa el OA 8",
+          "parrafos": [
+            "Explicarás con ejemplos cotidianos ingeniería genética, transgénicos, terapia génica y biotecnología (fármacos, vacunas, detergentes, biocombustibles) y evaluarás sus beneficios, riesgos e implicancias éticas y ambientales."
+          ]
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Ejes de estudio"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Conceptos clave: ADN recombinante, organismo transgénico y terapia génica.",
+            "Aplicaciones en salud: insulina recombinante, fármacos y vacunas modernas.",
+            "Aplicaciones cotidianas e industriales: enzimas para detergentes, textiles y biocombustibles.",
+            "Debate bioético, económico y ambiental de la manipulación genética."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Qué significa cada término biotecnológico",
+      "subtituloIndice": "Conceptos fundamentales",
+      "textoVoz": "Qué significa cada término biotecnológico. Conceptos fundamentales.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Qué significa cada término biotecnológico"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Glosario operativo de ingeniería genética"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Concepto",
+            "Explicación clara",
+            "Ejemplo concreto"
+          ],
+          "filas": [
+            [
+              "Biotecnología",
+              "Uso de organismos vivos o sus moléculas para elaborar bienes o servicios.",
+              "Levaduras en fermentación o bacterias productoras de fármacos."
+            ],
+            [
+              "Ingeniería genética",
+              "Conjunto de técnicas para modificar o transferir segmentos de ADN con precisión.",
+              "Insertar un gen humano en una bacteria mediante un plásmido."
+            ],
+            [
+              "Organismo transgénico (OGM)",
+              "Organismo que porta un gen proveniente de otra especie.",
+              "Maíz resistente a ciertas plagas o bacterias que fabrican insulina."
+            ],
+            [
+              "Terapia génica",
+              "Introducción o edición de material genético en células de un paciente para tratar una enfermedad hereditaria.",
+              "Corrección de genes defectuosos en trastornos sanguíneos o inmunológicos."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "De la farmacia a la lavadora y el transporte",
+      "subtituloIndice": "Aplicaciones cotidianas",
+      "textoVoz": "De la farmacia a la lavadora y el transporte. Aplicaciones cotidianas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "De la farmacia a la lavadora y el transporte"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 1 · Cuatro ámbitos donde actúa la biotecnología moderna",
+            "pie": "Gran parte de la biotecnología actual está presente en productos de uso diario.",
+            "nodos": [
+              {
+                "titulo": "Insulina y fármacos",
+                "detalle": "Bacterias modificadas producen insulina humana pura, abundante y con menos reacciones alérgicas que la antigua insulina animal."
+              },
+              {
+                "titulo": "Vacunas modernas",
+                "detalle": "Vacunas recombinantes y de ARN mensajero entrenan al sistema inmune sin necesidad de inyectar el patógeno vivo completo."
+              },
+              {
+                "titulo": "Detergentes y vestuario",
+                "detalle": "Enzimas biotecnológicas (proteasas, lipasas, celulasas) remueven manchas en agua fría y suavizan telas ahorrando energía y químicos."
+              },
+              {
+                "titulo": "Biocombustibles",
+                "detalle": "Microorganismos fermentan biomasa vegetal o algas para obtener bioetanol o biodiésel con menor huella fósil."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Beneficios, riesgos y dilemas sociales",
+      "subtituloIndice": "Evaluación bioética",
+      "textoVoz": "Beneficios, riesgos y dilemas sociales. Evaluación bioética.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Beneficios, riesgos y dilemas sociales"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Balance crítico de la manipulación genética"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Dimensión",
+            "Oportunidades y beneficios",
+            "Riesgos y debates éticos"
+          ],
+          "filas": [
+            [
+              "Salud",
+              "Tratamientos para enfermedades antes incurables y vacunas rápidas.",
+              "Alto costo y acceso desigual entre países o familias."
+            ],
+            [
+              "Agricultura y ambiente",
+              "Cultivos con menor uso de pesticidas o tolerantes a sequía.",
+              "Pérdida de biodiversidad local y dependencia de semillas patentadas."
+            ],
+            [
+              "Ética humana",
+              "Prevención de enfermedades genéticas graves (terapia somática).",
+              "Límites estrictos contra la edición genética con fines no médicos o discriminatorios."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Cómo se fabrica insulina humana recombinante",
+      "subtituloIndice": "Modelamiento",
+      "textoVoz": "Cómo se fabrica insulina humana recombinante. Modelamiento.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cómo se fabrica insulina humana recombinante"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Producción de insulina en bacterias",
+          "enunciado": "Explica en tres pasos cómo una bacteria Escherichia coli logra fabricar insulina humana.",
+          "pasos": [
+            "Se aísla el gen humano que codifica la insulina y se corta con enzimas de restricción.",
+            "Se inserta ese gen en un plásmido bacteriano (ADN circular) formando ADN recombinante y se introduce en bacterias.",
+            "Al reproducirse en biorreactores, las bacterias leen el gen humano (porque el código genético es universal) y sintetizan insulina pura."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Ruta del ADN recombinante",
+      "subtituloIndice": "Síntesis visual",
+      "textoVoz": "Ruta del ADN recombinante. Síntesis visual.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ruta del ADN recombinante"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 2 · Principio básico de la ingeniería genética",
+            "pie": "Funciona porque todos los seres vivos comparten el mismo código genético.",
+            "pasos": [
+              {
+                "etiqueta": "1. Aislar",
+                "expresion": "Gen de interés",
+                "detalle": "Se identifica la secuencia de ADN que codifica la proteína deseada."
+              },
+              {
+                "etiqueta": "2. Insertar",
+                "expresion": "Vector / plásmido",
+                "detalle": "Se une el gen al ADN de un vector formando ADN recombinante."
+              },
+              {
+                "etiqueta": "3. Expresar",
+                "expresion": "Célula huésped",
+                "detalle": "El organismo modificado produce la enzima, fármaco o rasgo."
+              },
+              {
+                "etiqueta": "4. Evaluar",
+                "expresion": "Bioética y control",
+                "detalle": "Se fiscaliza seguridad sanitaria, ambiental y acceso equitativo."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Confusiones frecuentes sobre transgénicos y biotecnología",
+      "subtituloIndice": "Errores frecuentes",
+      "textoVoz": "Confusiones frecuentes sobre transgénicos y biotecnología. Errores frecuentes.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Confusiones frecuentes sobre transgénicos y biotecnología"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Errores comunes y aclaración científica"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Error común",
+            "Aclaración científica"
+          ],
+          "filas": [
+            [
+              "Creer que toda biotecnología implica modificar genes",
+              "La fermentación de yogur, pan o compostaje es biotecnología tradicional sin ingeniería genética."
+            ],
+            [
+              "Pensar que comer un alimento transgénico modifica el ADN humano",
+              "El sistema digestivo degrada todo ADN ingerido en nucleótidos simples, igual que el de cualquier alimento."
+            ],
+            [
+              "Asumir que todo avance genético es automáticamente bueno o malo",
+              "Cada aplicación debe evaluarse caso a caso según evidencia sanitaria, ambiental y ética."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Ejercicios de biotecnología y bioética",
+      "subtituloIndice": "Práctica",
+      "textoVoz": "Ejercicios de biotecnología y bioética. Práctica.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejercicios de biotecnología y bioética"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Responde con fundamento"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "¿Qué propiedad biológica fundamental compartida por bacterias y humanos permite fabricar insulina humana en bacterias?",
+            "Distingue con un ejemplo la diferencia entre biotecnología tradicional e ingeniería genética moderna.",
+            "¿Qué beneficio ambiental aporta el uso de enzimas biotecnológicas en detergentes domésticos?",
+            "Explica en dos líneas en qué consiste la terapia génica.",
+            "Menciona un beneficio y una preocupación ética o económica asociados a los cultivos transgénicos."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Verifica tus respuestas",
+      "subtituloIndice": "Solucionario y cierre",
+      "textoVoz": "Verifica tus respuestas. Solucionario y cierre.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Verifica tus respuestas"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Pauta de verificación"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "La universalidad del código genético: la maquinaria celular de una bacteria lee los mismos codones del ADN que una célula humana.",
+            "Tradicional: fermentar leche con bacterias para hacer yogur sin alterar su ADN. Moderna: insertar un gen humano en bacterias para fabricar insulina recombinante.",
+            "Permiten lavar eficazmente con agua fría y menos sustancias químicas agresivas, reduciendo consumo energético y contaminación del agua.",
+            "Es una estrategia médica que introduce o corrige material genético en células de un paciente para tratar o curar enfermedades de origen genético.",
+            "Beneficio: mayor resistencia a plagas o sequía y menor pérdida de cosechas. Preocupación: dependencia económica de semillas patentadas o eventual reducción de biodiversidad de variedades locales."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Cierre del OA 8",
+          "parrafos": [
+            "Comprender cómo funciona la ingeniería genética te permite participar con criterio científico y ético en los debates tecnológicos del siglo XXI."
+          ]
+        }
+      ]
+    }
+  ]
+}
