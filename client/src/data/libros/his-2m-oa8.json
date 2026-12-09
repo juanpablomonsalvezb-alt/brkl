@@ -1,0 +1,314 @@
+{
+  "id": "his-2m-oa8",
+  "oaId": "his-2m-oa8",
+  "curso": "2.º Medio",
+  "asignatura": "Historia, Geografía y Ciencias Sociales",
+  "capituloEtiqueta": "OA 08 · Módulo 1 · Guerra Fría",
+  "fuenteMineduc": "Referencia curricular: manual escolar de Historia, Geografía y Ciencias Sociales para segundo medio (Mineduc / SM), y temario oficial de exámenes libres de segundo medio. Redacción, síntesis históricas y actividades de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Un conflicto global sin choque directo entre superpotencias",
+      "subtituloIndice": "Ruta del objetivo",
+      "textoVoz": "Un conflicto global sin choque directo entre superpotencias. Analiza la Guerra Fría (1947-1991) como enfrentamiento ideológico entre Estados Unidos y la URSS bajo amenaza nuclear, sus conflictos locales y su expresión en política, ciencia, deporte y cultura..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "08",
+          "etiquetaUnidad": "Módulo 1 · Guerra Fría · OA 08",
+          "titulo": "La Guerra Fría: mundo bipolar, amenaza nuclear y cultura"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Entre 1947 y 1991 el planeta vivió dividido en dos bloques ideológicos antagónicos: el bloque occidental capitalista bajo liderazgo estadounidense y el bloque socialista encabezado por la Unión Soviética. Se llamó 'Guerra Fría' porque nunca llegaron a una guerra directa abierta entre sí debido al temor a la destrucción nuclear mutua, pero se enfrentaron en casi todos los rincones y esferas de la vida humana."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Qué evalúa el OA 08",
+          "parrafos": [
+            "Compararás los proyectos ideológicos de EE. UU. y la URSS, reconocerás la división geopolítica del mundo, explicarás el equilibrio del terror nuclear y darás ejemplos de cómo la Guerra Fría impactó conflictos locales, política, cultura, deporte y ciencia."
+          ]
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Ejes de estudio"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Proyectos antagónicos: capitalismo liberal (OTAN, Plan Marshall) vs. socialismo soviético (Pacto de Varsovia).",
+            "Amenaza nuclear y crisis emblemáticas (Muro de Berlín 1961, Crisis de los Misiles en Cuba 1962).",
+            "Conflictos locales por poder interpuesto (Corea, Vietnam, Medio Oriente).",
+            "Competencia en la carrera espacial, ciencias, Juegos Olímpicos, cine y música."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Comparación ideológica, económica y militar",
+      "subtituloIndice": "Dos bloques rivales",
+      "textoVoz": "Comparación ideológica, económica y militar. Dos bloques rivales.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Comparación ideológica, económica y militar"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Bloque Occidental versus Bloque Soviético"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Ámbito",
+            "Estados Unidos (Bloque Occidental)",
+            "URSS (Bloque Oriental)"
+          ],
+          "filas": [
+            [
+              "Sistema político",
+              "Democracia representativa pluripartidista (aunque apoyó dictaduras aliadas).",
+              "Régimen de partido único (Partido Comunista) y control estatal."
+            ],
+            [
+              "Modelo económico",
+              "Capitalismo, propiedad privada y libre mercado.",
+              "Economía planificada centralmente y propiedad estatal."
+            ],
+            [
+              "Alianza militar",
+              "OTAN (1949).",
+              "Pacto de Varsovia (1955)."
+            ],
+            [
+              "Plan económico",
+              "Plan Marshall (reconstrucción de Europa Occidental).",
+              "COMECON (integración económica socialista)."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Carrera espacial, deporte, ciencia y cultura",
+      "subtituloIndice": "Esferas de competencia",
+      "textoVoz": "Carrera espacial, deporte, ciencia y cultura. Esferas de competencia.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Carrera espacial, deporte, ciencia y cultura"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 1 · Más allá de las armas: cuatro arenas de la Guerra Fría",
+            "pie": "Cada triunfo científico o deportivo se usaba como propaganda para demostrar superioridad del sistema.",
+            "nodos": [
+              {
+                "titulo": "Carrera espacial",
+                "detalle": "La URSS lanzó el Sputnik (1957) y a Yuri Gagarin (1961); EE. UU. respondió llegando a la Luna con el Apolo 11 (1969)."
+              },
+              {
+                "titulo": "Deporte olímpico",
+                "detalle": "Juegos Olímpicos (como boicots de Moscú 1980 y Los Ángeles 1984) y duelos de ajedrez (Fischer vs. Spassky) se volvieron batallas simbólicas."
+              },
+              {
+                "titulo": "Ciencia y tecnología",
+                "detalle": "El financiamiento militar impulsó satélites, computación temprana, energía nuclear y los orígenes de internet (ARPANET)."
+              },
+              {
+                "titulo": "Cultura y propaganda",
+                "detalle": "Cine de espías, historietas, radio, música y literatura difundieron valores e imágenes del enemigo en ambos bandos."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Cuando la Guerra Fría se volvió caliente",
+      "subtituloIndice": "Escenarios locales y amenaza nuclear",
+      "textoVoz": "Cuando la Guerra Fría se volvió caliente. Escenarios locales y amenaza nuclear.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cuando la Guerra Fría se volvió caliente"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Aunque Europa evitó una guerra abierta tras 1945, Asia, África y América Latina vivieron conflictos sangrientos ligados a esta rivalidad: la Guerra de Corea (1950-1953), la Guerra de Vietnam (1955-1975) y la intervención en revoluciones y golpes de Estado. El punto de máximo peligro ocurrió en octubre de 1962 durante la Crisis de los Misiles en Cuba, cuando el mundo estuvo al borde de una guerra nuclear."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "El Muro de Berlín (1961-1989)",
+          "parrafos": [
+            "Levantado por Alemania Oriental en 1961 para frenar la fuga de ciudadanos hacia Berlín Occidental, el muro se convirtió en el símbolo físico más visible de la división bipolar del mundo."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Por qué la carrera espacial fue un episodio político",
+      "subtituloIndice": "Modelamiento",
+      "textoVoz": "Por qué la carrera espacial fue un episodio político. Modelamiento.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Por qué la carrera espacial fue un episodio político"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Sputnik (1957) y Apolo 11 (1969)",
+          "enunciado": "Explica por qué ambos bloques invirtieron fortunas en conquistar el espacio exterior.",
+          "pasos": [
+            "Dimensión tecnológica-militar: los mismos cohetes capaces de poner satélites en órbita podían lanzar misiles intercontinentales.",
+            "Dimensión propagandística: mostraba ante el mundo cuál modelo económico y educativo lograba mayores hazañas científicas."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Cronología clave de la Guerra Fría",
+      "subtituloIndice": "Síntesis visual",
+      "textoVoz": "Cronología clave de la Guerra Fría. Síntesis visual.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cronología clave de la Guerra Fría"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "linea_tiempo",
+            "rotulo": "Figura 2 · Hitos de la confrontación bipolar",
+            "pie": "Cuatro décadas de tensión alternaron momentos críticos con períodos de distensión.",
+            "hitos": [
+              {
+                "fecha": "1947-1949",
+                "titulo": "Inicio y alianzas",
+                "detalle": "Plan Marshall, Doctrina Truman, división de Alemania y creación de la OTAN."
+              },
+              {
+                "fecha": "1957-1961",
+                "titulo": "Sputnik y Muro de Berlín",
+                "detalle": "Arranque de la carrera espacial y construcción del muro en Berlín."
+              },
+              {
+                "fecha": "1962",
+                "titulo": "Crisis de los Misiles",
+                "detalle": "Máxima tensión nuclear entre Kennedy y Jrushchov por misiles soviéticos en Cuba."
+              },
+              {
+                "fecha": "1969-1975",
+                "titulo": "Apolo 11 y fin de Vietnam",
+                "detalle": "Llegada estadounidense a la Luna y retirada de EE. UU. de Vietnam."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Confusiones frecuentes sobre la Guerra Fría",
+      "subtituloIndice": "Errores frecuentes",
+      "textoVoz": "Confusiones frecuentes sobre la Guerra Fría. Errores frecuentes.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Confusiones frecuentes sobre la Guerra Fría"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Errores comunes y precisión histórica"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Error común",
+            "Aclaración histórica"
+          ],
+          "filas": [
+            [
+              "Creer que durante la Guerra Fría no hubo guerras con muertos",
+              "No hubo choque directo EE. UU.-URSS, pero sí guerras devastadoras en Corea, Vietnam y otros escenarios locales."
+            ],
+            [
+              "Pensar que afectó solo a diplomáticos y militares",
+              "Transformó la ciencia, el deporte, el cine, la vida cotidiana y la política interna de países como Chile."
+            ],
+            [
+              "Confundir la OTAN con la ONU",
+              "La ONU es un organismo mundial por la paz; la OTAN es una alianza militar occidental nacida en la Guerra Fría."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Ejercicios sobre la Guerra Fría",
+      "subtituloIndice": "Práctica",
+      "textoVoz": "Ejercicios sobre la Guerra Fría. Práctica.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejercicios sobre la Guerra Fría"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Responde con precisión"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "¿Por qué se denominó 'Guerra Fría' a la rivalidad entre Estados Unidos y la URSS?",
+            "Compara dos diferencias fundamentales entre el modelo del bloque occidental y el del bloque soviético.",
+            "¿Qué episodio de 1962 puso al mundo más cerca de un enfrentamiento nuclear directo?",
+            "Da dos ejemplos concretos de cómo la Guerra Fría se manifestó fuera del campo militar (en ciencia, deporte o cultura).",
+            "¿Por qué el Muro de Berlín se convirtió en el símbolo central de este período?"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Verifica tus respuestas",
+      "subtituloIndice": "Solucionario y cierre",
+      "textoVoz": "Verifica tus respuestas. Solucionario y cierre.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Verifica tus respuestas"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Pauta de verificación"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Porque ambas superpotencias mantuvieron una tensión permanente y rivalidad global sin llegar a un enfrentamiento bélico directo abierto entre sí debido a la disuasión nuclear.",
+            "El bloque occidental promovía capitalismo de mercado y pluripartidismo (OTAN); el bloque soviético impulsaba economía estatal planificada y partido único comunista (Pacto de Varsovia).",
+            "La Crisis de los Misiles en Cuba (octubre de 1962).",
+            "Carrera espacial (Sputnik, Apolo 11), boicots y rivalidades en los Juegos Olímpicos, propaganda en cine y literatura, y desarrollo de tecnologías como satélites y ARPANET.",
+            "Porque materializó físicamente en medio de Europa la separación ideológica, política y cotidiana entre los dos bloques rivales."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Cierre del OA 08",
+          "parrafos": [
+            "Comprender la lógica bipolar de la Guerra Fría es la llave para entender la historia política de América Latina y Chile en la segunda mitad del siglo XX."
+          ]
+        }
+      ]
+    }
+  ]
+}

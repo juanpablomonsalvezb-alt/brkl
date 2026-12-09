@@ -1,0 +1,319 @@
+{
+  "id": "his-2m-oa17",
+  "oaId": "his-2m-oa17",
+  "curso": "2.º Medio",
+  "asignatura": "Historia, Geografía y Ciencias Sociales",
+  "capituloEtiqueta": "OA 17 · Módulo 3 · Quiebre democrático y dictadura",
+  "fuenteMineduc": "Referencia curricular: manual escolar de Historia, Geografía y Ciencias Sociales para segundo medio (Mineduc / SM), y temario oficial de exámenes libres de segundo medio. Redacción, síntesis históricas y actividades de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "El giro radical desde el Estado empresario al mercado",
+      "subtituloIndice": "Ruta del objetivo",
+      "textoVoz": "El giro radical desde el Estado empresario al mercado. Caracteriza las reformas neoliberales aplicadas durante la dictadura (Estado subsidiario, privatizaciones, apertura comercial, plan laboral, AFP e Isapres) y evalúa sus impactos sociales y económicos..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "17",
+          "etiquetaUnidad": "Módulo 3 · Quiebre democrático y dictadura · OA 17",
+          "titulo": "Implantación del modelo neoliberal en Chile y sus consecuencias"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "A partir de 1975 la dictadura militar abandonó el modelo industrializador estatal (ISI) que Chile había seguido desde 1939 e implantó un modelo económico neoliberal diseñado por economistas chilenos formados en la Universidad de Chicago (los 'Chicago Boys'). Estas reformas transformaron profundamente el trabajo, las pensiones, la salud, la educación y el consumo."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Qué evalúa el OA 17",
+          "parrafos": [
+            "Caracterizarás los pilares del modelo neoliberal (Estado subsidiario, reducción del gasto social, privatizaciones, apertura comercial y flexibilización laboral) y evaluarás sus resultados económicos y consecuencias sociales hasta el presente."
+          ]
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Ejes de estudio"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Fin del modelo ISI y principio del Estado subsidiario.",
+            "Privatización de empresas públicas y apertura unilateral al comercio exterior.",
+            "Reformas sociales y laborales: Plan Laboral (1979), AFP, Isapres y municipalización escolar.",
+            "Crisis económica de 1982 y balance de crecimiento, consumo y desigualdad."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Transformación estructural del Estado y los servicios",
+      "subtituloIndice": "Pilares de la reforma",
+      "textoVoz": "Transformación estructural del Estado y los servicios. Pilares de la reforma.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Transformación estructural del Estado y los servicios"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Principales reformas neoliberales aplicadas entre 1975 y 1989"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Ámbito",
+            "Medida aplicada",
+            "Cambio respecto del modelo anterior"
+          ],
+          "filas": [
+            [
+              "Rol del Estado",
+              "Estado subsidiario y recorte del gasto fiscal.",
+              "El Estado se retira de producir bienes y prioriza la iniciativa privada."
+            ],
+            [
+              "Comercio exterior",
+              "Rebaja drástica de aranceles y apertura comercial.",
+              "Mayor acceso a bienes importados, pero quiebra de parte de la industria local."
+            ],
+            [
+              "Empresas públicas",
+              "Privatización de empresas estatales (electricidad, telecomunicaciones, acero, bancos).",
+              "Redujo el tamaño del sector público (salvo CODELCO, que siguió estatal)."
+            ],
+            [
+              "Trabajo",
+              "Plan Laboral de 1979.",
+              "Flexibilizó contratos y despidos y limitó la negociación colectiva y la huelga."
+            ],
+            [
+              "Seguridad social y educación",
+              "Creación de AFP (1980), Isapres (1981) y subvención escolar municipal/privada.",
+              "Introdujo capitalización individual y proveedores privados en pensiones, salud y educación."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Logros macroeconómicos y costos sociales",
+      "subtituloIndice": "Balance económico y social",
+      "textoVoz": "Logros macroeconómicos y costos sociales. Balance económico y social.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Logros macroeconómicos y costos sociales"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 1 · Dos caras del impacto del modelo neoliberal en Chile",
+            "pie": "Evaluar históricamente este modelo exige analizar tanto indicadores económicos como bienestar social.",
+            "nodos": [
+              {
+                "titulo": "Apertura y diversificación",
+                "detalle": "Desde mediados de los años 80 creció la exportación de fruta, salmón, celulosa, vino y cobre, controlándose la inflación."
+              },
+              {
+                "titulo": "Disponibilidad de bienes",
+                "detalle": "El descenso de aranceles masificó el acceso a electrodomésticos, vestuario y tecnología importada."
+              },
+              {
+                "titulo": "Crisis de 1982 y desempleo",
+                "detalle": "La deuda externa y quiebras bancarias dispararon el desempleo por sobre el 20 % y la pobreza superó el 40 % en los años 80."
+              },
+              {
+                "titulo": "Desigualdad y precariedad",
+                "detalle": "Debilitamiento sindical, brechas en calidad de salud y educación, y pensiones desiguales bajo capitalización individual."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Analizando la crisis de 1982",
+      "subtituloIndice": "Modelamiento",
+      "textoVoz": "Analizando la crisis de 1982. Modelamiento.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Analizando la crisis de 1982"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Crisis económica de 1982 y paradoja estatal",
+          "enunciado": "En 1982 quebraron los principales bancos privados chilenos y el PIB cayó cerca de un 14 %.",
+          "pasos": [
+            "Causas: endeudamiento privado en dólares, tipo de cambio fijo artificial y alza mundial de tasas de interés.",
+            "Respuesta: paradójicamente, el Estado debió intervenir y rescatar la banca privada, además de crear programas de empleo de emergencia (PEM y POJH) con sueldos mínimos."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Del modelo ISI al modelo neoliberal",
+      "subtituloIndice": "Síntesis visual",
+      "textoVoz": "Del modelo ISI al modelo neoliberal. Síntesis visual.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Del modelo ISI al modelo neoliberal"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 2 · Contraste entre ambos modelos económicos chilenos",
+            "pie": "Comprender este viraje explica muchos de los debates económicos actuales de Chile.",
+            "pasos": [
+              {
+                "etiqueta": "1939-1973",
+                "expresion": "Modelo ISI",
+                "detalle": "Estado empresario (CORFO), aranceles altos y servicios sociales estatales."
+              },
+              {
+                "etiqueta": "1975-1981",
+                "expresion": "Shock neoliberal",
+                "detalle": "Privatizaciones, apertura arancelaria, Plan Laboral, AFP e Isapres."
+              },
+              {
+                "etiqueta": "1982-1984",
+                "expresion": "Crisis y rescate",
+                "detalle": "Caída severa del PIB, alto desempleo y detonante de protestas nacionales."
+              },
+              {
+                "etiqueta": "1985 en adelante",
+                "expresion": "Exportación",
+                "detalle": "Crecimiento exportador con persistentes debates sobre equidad social."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Un modelo que sigue en debate",
+      "subtituloIndice": "Proyección al presente",
+      "textoVoz": "Un modelo que sigue en debate. Proyección al presente.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Un modelo que sigue en debate"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los gobiernos democráticos desde 1990 mantuvieron la apertura comercial y los equilibrios fiscales, pero aumentaron significativamente el gasto social, reduciendo la pobreza desde más de 40 % a cifras de un dígito, mientras continúan los debates sobre pensiones, salud, educación y derechos laborales."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Pregunta clave de evaluación",
+          "parrafos": [
+            "Al evaluar el modelo neoliberal en una prueba, presenta siempre evidencia tanto de sus efectos macroeconómicos (exportaciones, acceso a bienes) como de sus impactos sociales (desigualdad, debilitamiento laboral, crisis de 1982)."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Confusiones frecuentes sobre las reformas económicas",
+      "subtituloIndice": "Errores frecuentes",
+      "textoVoz": "Confusiones frecuentes sobre las reformas económicas. Errores frecuentes.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Confusiones frecuentes sobre las reformas económicas"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Errores comunes y precisión histórica"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Error común",
+            "Aclaración histórica"
+          ],
+          "filas": [
+            [
+              "Creer que la dictadura privatizó CODELCO",
+              "La gran minería del cobre nacionalizada en 1971 permaneció en manos del Estado a través de CODELCO."
+            ],
+            [
+              "Pensar que el modelo generó crecimiento continuo sin crisis",
+              "En 1982-1983 Chile sufrió una de las recesiones más graves de su historia con enorme cesantía."
+            ],
+            [
+              "Confundir 'Estado subsidiario' con 'Estado inexistente'",
+              "El Estado siguió regulando el marco legal y rescató a la banca en 1982, pero cedió al sector privado la provisión de servicios y empresas."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Ejercicios sobre el modelo neoliberal en Chile",
+      "subtituloIndice": "Práctica",
+      "textoVoz": "Ejercicios sobre el modelo neoliberal en Chile. Práctica.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejercicios sobre el modelo neoliberal en Chile"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Responde con precisión"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Explica en qué consiste el principio de 'Estado subsidiario' frente al Estado empresario del modelo ISI.",
+            "¿Qué efectos produjo la rebaja drástica de aranceles sobre el consumo y sobre la industria nacional chilena?",
+            "Menciona dos cambios importantes introducidos por el Plan Laboral de 1979 y por la creación de las AFP en 1980.",
+            "¿Qué consecuencias sociales inmediatas provocó la crisis económica de 1982 en Chile?",
+            "Formula un breve balance equilibrado (un aspecto positivo y un costo social) de las transformaciones económicas de este período."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Verifica tus respuestas",
+      "subtituloIndice": "Solucionario y cierre",
+      "textoVoz": "Verifica tus respuestas. Solucionario y cierre.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Verifica tus respuestas"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Pauta de verificación"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "El Estado subsidiario limita su intervención económica a aquello que el sector privado no puede o no quiere realizar, a diferencia del modelo ISI donde el Estado creaba industrias estratégicas.",
+            "Abarató y masificó bienes importados para los consumidores, pero expuso a la industria manufacturera local a fuerte competencia provocando el cierre de muchas fábricas.",
+            "El Plan Laboral flexibilizó despidos y restringió huelgas y negociación colectiva; las AFP reemplazaron el sistema de reparto por cuentas individuales administradas por privados.",
+            "Desempleo superior al 20 %, aumento agudo de la pobreza, programas de emergencia (PEM y POJH) y estallido de las jornadas de protesta nacional.",
+            "Aspecto positivo: control inflacionario, apertura comercial y diversificación exportadora. Costo social: elevada desigualdad, debilitamiento de derechos laborales y segmentación en salud, educación y pensiones."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Cierre del OA 17",
+          "parrafos": [
+            "Entender las reformas neoliberales de los años 70 y 80 entrega claves directas para debatir con fundamento sobre la economía chilena actual."
+          ]
+        }
+      ]
+    }
+  ]
+}

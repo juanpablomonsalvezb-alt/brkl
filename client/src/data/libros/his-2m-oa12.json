@@ -1,0 +1,309 @@
+{
+  "id": "his-2m-oa12",
+  "oaId": "his-2m-oa12",
+  "curso": "2.º Medio",
+  "asignatura": "Historia, Geografía y Ciencias Sociales",
+  "capituloEtiqueta": "OA 12 · Módulo 2 · Chile a mediados del siglo XX",
+  "fuenteMineduc": "Referencia curricular: manual escolar de Historia, Geografía y Ciencias Sociales para segundo medio (Mineduc / SM), y temario oficial de exámenes libres de segundo medio. Redacción, síntesis históricas y actividades de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "El desafío social de un país que se volvió urbano",
+      "subtituloIndice": "Ruta del objetivo",
+      "textoVoz": "El desafío social de un país que se volvió urbano. Caracteriza la pobreza estructural del Chile de mediados del siglo XX, el impacto de la migración campo-ciudad (poblaciones callampa, segregación urbana, tomas) y los proyectos reformistas para enfrentarla..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "12",
+          "etiquetaUnidad": "Módulo 2 · Chile a mediados del siglo XX · OA 12",
+          "titulo": "Pobreza, migración campo-ciudad y transformaciones urbanas en Chile"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "A mediados del siglo XX Chile exhibía agudos contrastes: mientras avanzaba la democratización política y la industrialización estatal, persistían altos índices de pobreza, desnutrición infantil, baja escolaridad rural y un déficit habitacional masivo agravado por la llegada constante de familias campesinas a las grandes ciudades."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Qué evalúa el OA 12",
+          "parrafos": [
+            "Caracterizarás los indicadores de precariedad del Chile de 1950-1970, evaluarás las consecuencias urbanas de la migración campo-ciudad (crecimiento explosivo, poblaciones callampa, segregación y tomas de terreno) y comprenderás las políticas sociales que buscaron responder a ellas."
+          ]
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Ejes de estudio"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Indicadores sociodemográficos de precariedad (desnutrición, mortalidad infantil, marginalidad).",
+            "Migración campo-ciudad: por qué las familias dejaban el agro tradicional.",
+            "Impacto urbano: poblaciones callampa, segregación socioespacial y tomas de terreno.",
+            "Respuestas estatales y populares: CORVI, Operación Sitio, reforma agraria y promoción popular."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Dos realidades conectadas entre campo y ciudad",
+      "subtituloIndice": "Precariedad y migración",
+      "textoVoz": "Dos realidades conectadas entre campo y ciudad. Precariedad y migración.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Dos realidades conectadas entre campo y ciudad"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Factores de expulsión rural y consecuencias urbanas (1940-1970)"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Dimensión",
+            "Qué ocurría en Chile"
+          ],
+          "filas": [
+            [
+              "Estancamiento rural",
+              "Bajos salarios agrícolas, persistencia del latifundio y falta de escuelas o salud en el campo."
+            ],
+            [
+              "Atracción urbana",
+              "Búsqueda de empleos en fábricas (modelo ISI), comercio, servicios y educación para los hijos."
+            ],
+            [
+              "Déficit habitacional",
+              "Las ciudades (Santiago, Valparaíso, Concepción) no tenían viviendas suficientes ni alcantarillado para los recién llegados."
+            ],
+            [
+              "Poblaciones callampa y tomas",
+              "Surgieron asentamientos precarios sin servicios básicos en riberas y periferias, junto a tomas organizadas como La Victoria (1957)."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Cómo respondió la sociedad y el Estado",
+      "subtituloIndice": "Segregación y políticas públicas",
+      "textoVoz": "Cómo respondió la sociedad y el Estado. Segregación y políticas públicas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cómo respondió la sociedad y el Estado"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 1 · Respuestas frente a la crisis urbana y la pobreza",
+            "pie": "La cuestión de la vivienda digna se transformó en una demanda central de la ciudadanía.",
+            "nodos": [
+              {
+                "titulo": "Segregación urbana",
+                "detalle": "Sectores acomodados se desplazaron hacia el oriente de Santiago mientras sectores populares quedaron concentrados en la periferia sur, norte y poniente."
+              },
+              {
+                "titulo": "Políticas de vivienda",
+                "detalle": "Creación de la CORVI (1953), Ministerio de Vivienda (1965) y programas como Operación Sitio (lotes con servicios básicos)."
+              },
+              {
+                "titulo": "Salud y nutrición",
+                "detalle": "El Servicio Nacional de Salud (1952) y programas de entrega de leche redujeron progresivamente la mortalidad y desnutrición infantil."
+              },
+              {
+                "titulo": "Organización de pobladores",
+                "detalle": "Juntas de vecinos, centros de madres y comités de allegados convirtieron a los pobladores en un nuevo actor social clave."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Analizando el impacto de la toma de La Victoria (1957)",
+      "subtituloIndice": "Modelamiento",
+      "textoVoz": "Analizando el impacto de la toma de La Victoria (1957). Modelamiento.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Analizando el impacto de la toma de La Victoria (1957)"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Organización poblacional y derecho a la vivienda",
+          "enunciado": "En octubre de 1957, cientos de familias del Zanjón de la Aguada ocuparon organizadamente terrenos al sur de Santiago fundando la población La Victoria.",
+          "pasos": [
+            "Causa inmediata: hacinamiento extremo, incendios y ausencia de soluciones habitacionales oportunas.",
+            "Significado histórico: inauguró el movimiento organizado de pobladores que presionó al Estado para construir viviendas sociales y servicios básicos."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "De la migración a la transformación de la ciudad",
+      "subtituloIndice": "Síntesis visual",
+      "textoVoz": "De la migración a la transformación de la ciudad. Síntesis visual.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "De la migración a la transformación de la ciudad"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 2 · Cadena socioespacial del Chile de mediados del siglo XX",
+            "pie": "Entender este ciclo explica la forma actual de las grandes ciudades chilenas.",
+            "pasos": [
+              {
+                "etiqueta": "1. Campo",
+                "expresion": "Pobreza rural",
+                "detalle": "Bajos ingresos y falta de oportunidades expulsan familias campesinas."
+              },
+              {
+                "etiqueta": "2. Migración",
+                "expresion": "Hacia ciudades",
+                "detalle": "Chile pasa a ser un país mayoritariamente urbano desde los años 40-50."
+              },
+              {
+                "etiqueta": "3. Periferia",
+                "expresion": "Segregación",
+                "detalle": "Crecen poblaciones callampa y tomas organizadas sin servicios básicos."
+              },
+              {
+                "etiqueta": "4. Respuesta",
+                "expresion": "SNS + MINVU",
+                "detalle": "El Estado amplía políticas de salud, nutrición y vivienda social."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Frenar la desigualdad desde su raíz rural",
+      "subtituloIndice": "Reforma Agraria y contexto",
+      "textoVoz": "Frenar la desigualdad desde su raíz rural. Reforma Agraria y contexto.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Frenar la desigualdad desde su raíz rural"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El diagnóstico de que el latifundio improductivo agravaba tanto la pobreza campesina como la escasez de alimentos en las ciudades llevó a los gobiernos de Alessandri (1962), Frei Montalva (1967) y Allende (1970-1973) a impulsar sucesivas fases de Reforma Agraria y sindicalización campesina."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Vigencia del fenómeno",
+          "parrafos": [
+            "Aunque hoy los indicadores de salud y escolaridad mejoraron drásticamente respecto de 1950, la segregación socioespacial de las ciudades chilenas sigue siendo una huella directa de este proceso."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Confusiones frecuentes sobre la pobreza y urbanización",
+      "subtituloIndice": "Errores frecuentes",
+      "textoVoz": "Confusiones frecuentes sobre la pobreza y urbanización. Errores frecuentes.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Confusiones frecuentes sobre la pobreza y urbanización"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Errores comunes y precisión histórica"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Error común",
+            "Aclaración histórica"
+          ],
+          "filas": [
+            [
+              "Creer que las 'poblaciones callampa' eran barrios consolidados con servicios",
+              "Se les llamó así porque aparecían rápidamente de un día para otro en terrenos periféricos sin agua potable ni alcantarillado."
+            ],
+            [
+              "Pensar que el Estado no hizo nada frente a la salud infantil",
+              "La creación del SNS (1952) y programas de leche y vacunación lograron bajar drásticamente la mortalidad infantil en las décadas siguientes."
+            ],
+            [
+              "Separar la pobreza urbana de la crisis del campo",
+              "Ambas estaban conectadas directamente a través de la migración campo-ciudad."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Ejercicios sobre pobreza y migración campo-ciudad",
+      "subtituloIndice": "Práctica",
+      "textoVoz": "Ejercicios sobre pobreza y migración campo-ciudad. Práctica.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejercicios sobre pobreza y migración campo-ciudad"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Responde con fundamento"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Menciona tres indicadores de precariedad social presentes en el Chile de mediados del siglo XX.",
+            "¿Qué factores impulsaron la migración masiva desde el campo hacia ciudades como Santiago o Concepción?",
+            "Explica qué fueron las 'poblaciones callampa' y cómo se relacionaron con la segregación urbana.",
+            "¿Qué papel cumplieron los comités de pobladores y tomas como La Victoria (1957)?",
+            "Nombra dos instituciones o políticas públicas creadas entre 1950 y 1965 para enfrentar la salud infantil y el déficit de vivienda."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Verifica tus respuestas",
+      "subtituloIndice": "Solucionario y cierre",
+      "textoVoz": "Verifica tus respuestas. Solucionario y cierre.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Verifica tus respuestas"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Pauta de verificación"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Alta mortalidad infantil, desnutrición, déficit habitacional agudo, bajo poder adquisitivo y falta de acceso a agua potable o alcantarillado.",
+            "El estancamiento y bajos salarios del agro tradicional (expulsión) sumados a la oferta de empleos industriales, servicios y educación en las ciudades (atracción).",
+            "Asentamientos espontáneos muy precarios en la periferia urbana sin servicios básicos; concentraron a los sectores populares en zonas alejadas, profundizando la segregación socioespacial.",
+            "Organizaron a familias sin casa para visibilizar la emergencia habitacional y exigir al Estado soluciones de vivienda y urbanización.",
+            "El Servicio Nacional de Salud (SNS, 1952) para salud y nutrición, y la CORVI (1953) / Ministerio de Vivienda y Urbanismo (1965) con Operación Sitio para vivienda."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Cierre del OA 12",
+          "parrafos": [
+            "Comprender la migración campo-ciudad explica tanto el origen de nuestras políticas sociales como la geografía urbana de Chile hoy."
+          ]
+        }
+      ]
+    }
+  ]
+}

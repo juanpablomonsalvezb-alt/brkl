@@ -1,0 +1,314 @@
+{
+  "id": "his-2m-oa4",
+  "oaId": "his-2m-oa4",
+  "curso": "2.º Medio",
+  "asignatura": "Historia, Geografía y Ciencias Sociales",
+  "capituloEtiqueta": "OA 04 · Módulo 1 · Siglo XX global",
+  "fuenteMineduc": "Referencia curricular: manual escolar de Historia, Geografía y Ciencias Sociales para segundo medio (Mineduc / SM), y temario oficial de exámenes libres de segundo medio. Redacción, síntesis históricas y actividades de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "El orden mundial que nació tras 1945",
+      "subtituloIndice": "Ruta del objetivo",
+      "textoVoz": "El orden mundial que nació tras 1945. Evalúa los efectos históricos de la Segunda Guerra Mundial: ascenso bipolar de EE. UU. y la URSS, declive europeo, descolonización, conferencias de paz, creación de la ONU y Declaración Universal de DD. HH..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "04",
+          "etiquetaUnidad": "Módulo 1 · Siglo XX global · OA 04",
+          "titulo": "Segunda Guerra Mundial, ONU, Derechos Humanos y descolonización"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La Segunda Guerra Mundial (1939-1945) fue el conflicto más destructivo de la historia humana, dejando más de 50 millones de muertos, el horror del Holocausto (Shoá) y el estreno de las bombas atómicas en Hiroshima y Nagasaki. De sus cenizas surgió una nueva arquitectura política y ética internacional."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Qué evalúa el OA 04",
+          "parrafos": [
+            "Evaluarás las consecuencias geopolíticas y jurídicas de 1945: el mundo bipolar (Estados Unidos y la URSS), la pérdida de hegemonía europea, la descolonización de Asia y África, las conferencias de paz, la ONU y la carta universal de Derechos Humanos (1948)."
+          ]
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Ejes de estudio"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Declive de Europa occidental y emergencia de dos superpotencias rivales.",
+            "Conferencias de Yalta y Potsdam y división inicial de Alemania.",
+            "Creación de la ONU (1945) y Declaración Universal de DD. HH. (1948).",
+            "Inicio de la descolonización en Asia y África."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Un mundo rediseñado tras 1945",
+      "subtituloIndice": "Consecuencias geopolíticas",
+      "textoVoz": "Un mundo rediseñado tras 1945. Consecuencias geopolíticas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Un mundo rediseñado tras 1945"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 1 · Cuatro consecuencias estructurales de la Segunda Guerra Mundial",
+            "pie": "En pocos años Europa cedió el liderazgo mundial y los imperios coloniales comenzaron a desmoronarse.",
+            "nodos": [
+              {
+                "titulo": "Bipolaridad EE. UU. - URSS",
+                "detalle": "Ambas superpotencias emergieron con enorme poder militar e ideológico (capitalismo liberal vs. comunismo soviético)."
+              },
+              {
+                "titulo": "Pérdida de hegemonía europea",
+                "detalle": "Ciudades e industrias europeas devastadas; Alemania fue dividida en zonas de ocupación y luego en RFA y RDA."
+              },
+              {
+                "titulo": "ONU y DD. HH. (1945-1948)",
+                "detalle": "nació la entidad mundial de Naciones Unidas para preservar la paz y se proclamó la Declaración Universal de Derechos Humanos."
+              },
+              {
+                "titulo": "Descolonización",
+                "detalle": "Debilitamiento de potencias coloniales y principios de autodeterminación impulsaron independencias en India (1947), Indonesia y África."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Yalta, Potsdam, Núremberg y la ONU",
+      "subtituloIndice": "Conferencias y marco ético",
+      "textoVoz": "Yalta, Potsdam, Núremberg y la ONU. Conferencias y marco ético.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Yalta, Potsdam, Núremberg y la ONU"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Acuerdos clave de posguerra"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Hito",
+            "Año",
+            "Decisión fundamental"
+          ],
+          "filas": [
+            [
+              "Conferencias de Yalta y Potsdam",
+              "1945",
+              "Acordaron la división de Alemania y Berlín, la desnazificación y las esferas de influencia en Europa."
+            ],
+            [
+              "Carta de San Francisco (ONU)",
+              "1945",
+              "Creación de la ONU (Asamblea General y Consejo de Seguridad) para reemplazar a la fallida Sociedad de las Naciones."
+            ],
+            [
+              "Juicios de Núremberg y Tokio",
+              "1945-1948",
+              "Establecieron el principio de responsabilidad penal individual por crímenes de lesa humanidad y genocidio."
+            ],
+            [
+              "Declaración Universal de DD. HH.",
+              "1948",
+              "Reconoció la dignidad inherente y derechos inalienables de toda persona sin distinción alguna."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "El fin de los imperios europeos en Asia y África",
+      "subtituloIndice": "Descolonización",
+      "textoVoz": "El fin de los imperios europeos en Asia y África. Descolonización.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "El fin de los imperios europeos en Asia y África"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Europa no pudo sostener moral ni económicamente sus colonias tras combatir contra el totalitarismo. Movimientos independentistas pacíficos (como Mahatma Gandhi en India) y luchas anticoloniales armadas (como en Argelia y Vietnam) dieron nacimiento a decenas de nuevos Estados soberanos, muchos de los cuales conformaron el Movimiento de Países No Alineados (Conferencia de Bandung, 1955)."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Vínculo con el Holocausto",
+          "parrafos": [
+            "El exterminio sistemático de seis millones de judíos y otras minorías por el régimen nazi impulsó a la comunidad internacional a tipificar el genocidio y crear un marco jurídico universal de Derechos Humanos."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Relacionando 1945 con la actualidad",
+      "subtituloIndice": "Modelamiento",
+      "textoVoz": "Relacionando 1945 con la actualidad. Modelamiento.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Relacionando 1945 con la actualidad"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Por qué nació la Declaración de 1948",
+          "enunciado": "Hasta 1945, lo que un Estado hacía con sus propios ciudadanos solía considerarse un asunto interno sin intervención exterior.",
+          "pasos": [
+            "Tras los crímenes del nazismo, la humanidad acordó que la soberanía estatal tiene un límite infranqueable: la dignidad humana.",
+            "La Declaración de 1948 fijó un estándar común que hoy sustenta constituciones y tratados internacionales."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Línea de tiempo de la inmediata posguerra",
+      "subtituloIndice": "Síntesis visual",
+      "textoVoz": "Línea de tiempo de la inmediata posguerra. Síntesis visual.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Línea de tiempo de la inmediata posguerra"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "linea_tiempo",
+            "rotulo": "Figura 2 · Hitos fundacionales del orden de posguerra",
+            "pie": "En una década se sentaron las bases geopolíticas y éticas del mundo contemporáneo.",
+            "hitos": [
+              {
+                "fecha": "1945",
+                "titulo": "Fin de la guerra y creación de la ONU",
+                "detalle": "Yalta, Potsdam, bombas atómicas y fundación de Naciones Unidas."
+              },
+              {
+                "fecha": "1947",
+                "titulo": "Independencia de India",
+                "detalle": "Hito emblemático del inicio de la descolonización en Asia."
+              },
+              {
+                "fecha": "1948",
+                "titulo": "Declaración Universal de DD. HH.",
+                "detalle": "Aprobada en París el 10 de diciembre como ideal común de todos los pueblos."
+              },
+              {
+                "fecha": "1955",
+                "titulo": "Conferencia de Bandung",
+                "detalle": "Países recién independizados de Asia y África rechazan el colonialismo."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Confusiones frecuentes sobre posguerra",
+      "subtituloIndice": "Errores frecuentes",
+      "textoVoz": "Confusiones frecuentes sobre posguerra. Errores frecuentes.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Confusiones frecuentes sobre posguerra"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Errores comunes y precisión histórica"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Error común",
+            "Aclaración histórica"
+          ],
+          "filas": [
+            [
+              "Confundir la Sociedad de las Naciones (1919) con la ONU (1945)",
+              "La primera nació tras la Primera Guerra Mundial y fracasó; la ONU surgió tras la Segunda Guerra Mundial."
+            ],
+            [
+              "Pensar que la descolonización ocurrió en América Latina en 1945",
+              "América Latina se independizó en el siglo XIX; la descolonización de posguerra ocurrió en Asia y África."
+            ],
+            [
+              "Creer que Estados Unidos y la URSS siguieron aliados tras 1945",
+              "Solo fueron aliados circunstanciales contra el Eje; al vencer en 1945 chocaron ideológicamente dando inicio a la Guerra Fría."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Ejercicios sobre consecuencias de la Segunda Guerra Mundial",
+      "subtituloIndice": "Práctica",
+      "textoVoz": "Ejercicios sobre consecuencias de la Segunda Guerra Mundial. Práctica.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejercicios sobre consecuencias de la Segunda Guerra Mundial"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Responde con fundamento"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "¿Qué significó el paso de una hegemonía europea multipolar a un orden mundial bipolar tras 1945?",
+            "Explica la importancia histórica de los Juicios de Núremberg y de la carta universal de Derechos Humanos de 1948.",
+            "¿Qué decisiones centrales se adoptaron en las conferencias de Yalta y Potsdam de 1945?",
+            "Menciona dos factores que aceleraron la descolonización de Asia y África después de la Segunda Guerra Mundial.",
+            "¿Qué finalidad principal motivó la creación de la ONU en 1945?"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Verifica tus respuestas",
+      "subtituloIndice": "Solucionario y cierre",
+      "textoVoz": "Verifica tus respuestas. Solucionario y cierre.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Verifica tus respuestas"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Pauta de verificación"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Que Europa quedó devastada y perdió su predominio global, mientras Estados Unidos y la URSS emergieron como las dos superpotencias dominantes.",
+            "Núremberg estableció responsabilidad penal por crímenes de lesa humanidad y genocidio; la Declaración de 1948 consagró derechos universales e inalienables como límite al poder estatal.",
+            "La división y ocupación de Alemania y Berlín, la desnazificación, el diseño de la ONU y las áreas de influencia aliadas en Europa.",
+            "El debilitamiento económico y militar de potencias coloniales europeas, el principio de autodeterminación de los pueblos y el auge de movimientos nacionalistas locales.",
+            "Mantener la paz y seguridad internacionales, fomentar la cooperación entre Estados y promover el respeto a los Derechos Humanos."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Cierre del OA 04",
+          "parrafos": [
+            "El orden jurídico de la ONU, los Derechos Humanos y el mapa independiente de Asia y África son herencia directa de 1945."
+          ]
+        }
+      ]
+    }
+  ]
+}

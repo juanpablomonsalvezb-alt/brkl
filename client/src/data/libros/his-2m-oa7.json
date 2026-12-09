@@ -1,0 +1,314 @@
+{
+  "id": "his-2m-oa7",
+  "oaId": "his-2m-oa7",
+  "curso": "2.º Medio",
+  "asignatura": "Historia, Geografía y Ciencias Sociales",
+  "capituloEtiqueta": "OA 07 · Módulo 2 · Chile a mediados del siglo XX",
+  "fuenteMineduc": "Referencia curricular: manual escolar de Historia, Geografía y Ciencias Sociales para segundo medio (Mineduc / SM), y temario oficial de exámenes libres de segundo medio. Redacción, síntesis históricas y actividades de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Cuando la democracia chilena abrió sus puertas",
+      "subtituloIndice": "Ruta del objetivo",
+      "textoVoz": "Cuando la democracia chilena abrió sus puertas. Evalúa cómo la conquista del sufragio femenino, el protagonismo juvenil y obrero, la expansión educativa y los medios de masas ampliaron la democracia chilena a mediados del siglo XX..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "07",
+          "etiquetaUnidad": "Módulo 2 · Chile a mediados del siglo XX · OA 07",
+          "titulo": "Democratización en Chile: voto femenino, nuevos actores y cultura de masas"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Entre las décadas de 1930 y 1970 la sociedad chilena vivió una profunda democratización: millones de personas antes excluidas de la vida pública (mujeres, campesinos, obreros y jóvenes) se incorporaron a la ciudadanía electoral, a la educación y al consumo cultural masivo."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Qué evalúa el OA 07",
+          "parrafos": [
+            "Valorarás la lucha por el sufragio femenino (1934 municipal y 1949 pleno), la expansión de la educación, la incorporación de nuevos actores sociales y el impacto democratizador de la cultura de masas (radio, cine, prensa, televisión y deporte)."
+          ]
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Ejes de estudio"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Movimiento feminista chileno (MEMCh, Elena Caffarena) y conquista del voto femenino.",
+            "Ampliación del padrón electoral: cédula única (1958), voto a analfabetos y mayores de 18 (1970).",
+            "Nuevos actores sociales: clase media, obreros organizados, estudiantes y campesinos.",
+            "Cultura de masas: radio, revistas, cine, fútbol y televisión integrando al país."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Hitos legales de la inclusión ciudadana",
+      "subtituloIndice": "Voto femenino y ampliación electoral",
+      "textoVoz": "Hitos legales de la inclusión ciudadana. Voto femenino y ampliación electoral.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Hitos legales de la inclusión ciudadana"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Reformas electorales que ampliaron la democracia chilena"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Año",
+            "Reforma clave",
+            "Impacto democrático"
+          ],
+          "filas": [
+            [
+              "1934",
+              "Voto femenino en elecciones municipales.",
+              "Primer paso legal de participación electoral de las mujeres en Chile."
+            ],
+            [
+              "1949",
+              "Voto femenino pleno (presidenciales y parlamentarias).",
+              "Conquista tras décadas de lucha del MEMCh y organizaciones feministas (ejercido en 1952)."
+            ],
+            [
+              "1958",
+              "Cédula única electoral.",
+              "Garantizó el voto secreto y puso freno al cohecho (compra de votos) en campos y ciudades."
+            ],
+            [
+              "1970",
+              "Sufragio para mayores de 18 años y personas analfabetas.",
+              "Alcanzó el sufragio verdaderamente universal en Chile."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Radio, cine, educación y protagonismo juvenil",
+      "subtituloIndice": "Cultura de masas y nuevos actores",
+      "textoVoz": "Radio, cine, educación y protagonismo juvenil. Cultura de masas y nuevos actores.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Radio, cine, educación y protagonismo juvenil"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 1 · Motores culturales y sociales de mediados del siglo XX",
+            "pie": "La cultura dejó de ser privilegio exclusivo de la élite y se volvió experiencia compartida.",
+            "nodos": [
+              {
+                "titulo": "Radio y televisión",
+                "detalle": "La radio (desde los años 30) y la TV (impulsada en el Mundial de Fútbol de 1962) conectaron en vivo noticias, música y debates a todo el país."
+              },
+              {
+                "titulo": "Cine, revistas y deporte",
+                "detalle": "Salas de cine barriales, revistas masivas y clubes deportivos crearon nuevos espacios de sociabilidad popular y clase media."
+              },
+              {
+                "titulo": "Juventud y universidades",
+                "detalle": "La reforma universitaria (1967) y los movimientos estudiantiles convirtieron a los jóvenes en protagonistas políticos y culturales."
+              },
+              {
+                "titulo": "Educación pública",
+                "detalle": "El lema 'Gobernar es educar' (Pedro Aguirre Cerda) expandió liceos, escuelas técnicas y alfabetización."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Impacto de la cédula única y el voto femenino",
+      "subtituloIndice": "Modelamiento",
+      "textoVoz": "Impacto de la cédula única y el voto femenino. Modelamiento.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Impacto de la cédula única y el voto femenino"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Cómo la cédula única cambió el campo chileno",
+          "enunciado": "Antes de 1958 cada partido imprimía su propio voto, facilitando que patrones o operadores controlaran por quién votaban los inquilinos.",
+          "pasos": [
+            "Al introducir una sola papeleta oficial estatal entregada en cámara secreta, se protegió la libertad real del votante.",
+            "Esto permitió que nuevos partidos y proyectos reformistas crecieran electoralmente en zonas rurales."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Línea de tiempo de la ampliación democrática",
+      "subtituloIndice": "Síntesis visual",
+      "textoVoz": "Línea de tiempo de la ampliación democrática. Síntesis visual.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Línea de tiempo de la ampliación democrática"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "linea_tiempo",
+            "rotulo": "Figura 2 · Hitos de democratización chilena (1935-1970)",
+            "pie": "En tres décadas y media el padrón electoral chileno se multiplicó varias veces.",
+            "hitos": [
+              {
+                "fecha": "1935",
+                "titulo": "Fundación del MEMCh",
+                "detalle": "Movimiento Pro-Emancipación de las Mujeres de Chile liderado por Elena Caffarena."
+              },
+              {
+                "fecha": "1949",
+                "titulo": "Sufragio femenino pleno",
+                "detalle": "Promulgado bajo el gobierno de Gabriel González Videla."
+              },
+              {
+                "fecha": "1958-1962",
+                "titulo": "Cédula única y Mundial 62",
+                "detalle": "Fin del cohecho electoral y masificación de la televisión en Chile."
+              },
+              {
+                "fecha": "1970",
+                "titulo": "Sufragio universal",
+                "detalle": "Incorporación de jóvenes de 18 años y ciudadanos no alfabetizados."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Más allá de la urna",
+      "subtituloIndice": "Protagonismo femenino",
+      "textoVoz": "Más allá de la urna. Protagonismo femenino.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Más allá de la urna"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Las mujeres no solo conquistaron el derecho a votar: ingresaron crecientemente a las universidades, al servicio público, a los sindicatos, al Congreso y a la literatura (culminando simbólicamente con el Premio Nobel de Literatura a Gabriela Mistral en 1945)."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Por qué se habla de 'democratización'",
+          "parrafos": [
+            "Porque el poder político, el acceso a la educación y la cultura dejaron de concentrarse en una pequeña minoría masculina propietaria."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Confusiones frecuentes sobre el siglo XX chileno",
+      "subtituloIndice": "Errores frecuentes",
+      "textoVoz": "Confusiones frecuentes sobre el siglo XX chileno. Errores frecuentes.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Confusiones frecuentes sobre el siglo XX chileno"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Errores comunes y precisión histórica"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Error común",
+            "Aclaración histórica"
+          ],
+          "filas": [
+            [
+              "Creer que las mujeres votaron por primera vez en 1949",
+              "En 1934 obtuvieron el voto municipal (ejercido en 1935); en 1949 obtuvieron el voto pleno presidencial y parlamentario (ejercido en 1952)."
+            ],
+            [
+              "Pensar que el voto femenino fue una concesión sin lucha previa",
+              "Fue resultado de décadas de organización feminista (Círculos de Lectura, Partido Cívico Femenino, MEMCh, FEChIF)."
+            ],
+            [
+              "Subestimar el rol político de la radio y la prensa popular",
+              "Los medios masivos difundieron información cívica y permitieron participar a sectores antes aislados."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Ejercicios sobre democratización y cultura de masas",
+      "subtituloIndice": "Práctica",
+      "textoVoz": "Ejercicios sobre democratización y cultura de masas. Práctica.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejercicios sobre democratización y cultura de masas"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Responde con precisión"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Explica la diferencia entre el hito electoral femenino de 1934 y el de 1949.",
+            "¿Qué problema electoral ayudó a combatir la creación de la cédula única en 1958?",
+            "¿Qué papel cumplió el MEMCh y figuras como Elena Caffarena en la ampliación ciudadana?",
+            "Señala dos formas en que la radio, el cine o la televisión contribuyeron a integrar culturalmente al Chile de mediados del siglo XX.",
+            "¿Qué reforma constitucional de 1970 completó el sufragio universal en Chile?"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Verifica tus respuestas",
+      "subtituloIndice": "Solucionario y cierre",
+      "textoVoz": "Verifica tus respuestas. Solucionario y cierre.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Verifica tus respuestas"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Pauta de verificación"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "En 1934 las mujeres obtuvieron voto solo en elecciones municipales; en 1949 lograron el sufragio pleno para elecciones presidenciales y parlamentarias.",
+            "Combatió el cohecho (compra y control de votos) al asegurar una papeleta única estatal y secreto real del sufragio.",
+            "Organizaron a miles de mujeres de distintos sectores sociales exigiendo derechos civiles, laborales y políticos hasta conquistar el sufragio pleno.",
+            "Difundieron noticias, música, debates políticos y eventos compartidos como el Mundial de 1962 a lo largo de todo el país, creando una cultura común.",
+            "La extensión del derecho a voto a personas mayores de 18 años y a personas analfabetas."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Cierre del OA 07",
+          "parrafos": [
+            "La democracia chilena actual es fruto de largas luchas sociales por ampliar el voto, la educación y el acceso compartido a la cultura."
+          ]
+        }
+      ]
+    }
+  ]
+}
