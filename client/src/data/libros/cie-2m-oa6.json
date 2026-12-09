@@ -1,0 +1,332 @@
+{
+  "id": "cie-2m-oa6",
+  "oaId": "cie-2m-oa6",
+  "curso": "2.º Medio",
+  "asignatura": "Ciencias Naturales",
+  "capituloEtiqueta": "OA 6 · Eje Biología · Genética y división celular",
+  "fuenteMineduc": "Referencia curricular: manual escolar de Biología para primero y segundo medio (Mineduc / Santillana), guías docentes (tomos 1 y 2) y temario oficial de exámenes libres de segundo medio. Redacción, síntesis científicas y actividades de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Cómo se hereda y se controla la división de las células",
+      "subtituloIndice": "Ruta del objetivo",
+      "textoVoz": "Cómo se hereda y se controla la división de las células. Explica la relación entre ADN, genes y cromosomas, compara mitosis y meiosis en la transmisión genética y analiza anomalías como tumores, cáncer y trisomías..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "6",
+          "etiquetaUnidad": "Eje Biología · Genética y división celular · OA 6",
+          "titulo": "Material genético, mitosis, meiosis y control celular"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Todos los organismos pluricelulares crecemos, reparamos heridas y transmitimos rasgos a nuestros descendientes gracias a la división celular ordenada. Comprender la diferencia entre mitosis y meiosis, así como qué sucede cuando fallan los frenos del ciclo celular, es esencial en la biología moderna."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Qué evalúa el OA 6",
+          "parrafos": [
+            "Distinguirás ADN, genes y cromosomas, explicarás las fases del ciclo celular, compararás mitosis y meiosis en plantas y animales y analizarás consecuencias del descontrol celular (tumores, cáncer) y errores meióticos (trisomías)."
+          ]
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Ejes de estudio"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Jerarquía genética: ADN, gen, cromatina y cromosoma.",
+            "Ciclo celular (interfase G1, S, G2 y fase M) y puntos de control.",
+            "Comparación rigurosa entre mitosis y meiosis.",
+            "Pérdida de control proliferativo (tumores, cáncer) y no disyunción (trisomías)."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Organización del genoma y preparación para dividirse",
+      "subtituloIndice": "ADN y ciclo celular",
+      "textoVoz": "Organización del genoma y preparación para dividirse. ADN y ciclo celular.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Organización del genoma y preparación para dividirse"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Niveles de organización del material genético"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Concepto",
+            "Definición precisa"
+          ],
+          "filas": [
+            [
+              "ADN",
+              "Molécula de doble hélice formada por nucleótidos (A, T, C, G) que almacena la información hereditaria."
+            ],
+            [
+              "Gen",
+              "Segmento específico de ADN que contiene instrucciones para producir una proteína o ARN funcional."
+            ],
+            [
+              "Cromosoma",
+              "Estructura altamente compactada de ADN y proteínas (histonas) visible durante la división celular."
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Etapas de la interfase",
+          "parrafos": [
+            "Antes de dividirse, la célula pasa por G1 (crecimiento), fase S (duplicación exacta del ADN) y G2 (preparación final). Puntos de control bioquímicos revisan que no haya ADN dañado antes de continuar."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Dos mecanismos con propósitos biológicos distintos",
+      "subtituloIndice": "Mitosis versus meiosis",
+      "textoVoz": "Dos mecanismos con propósitos biológicos distintos. Mitosis versus meiosis.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Dos mecanismos con propósitos biológicos distintos"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Comparación entre mitosis y meiosis"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Criterio",
+            "Mitosis",
+            "Meiosis"
+          ],
+          "filas": [
+            [
+              "Tipo de células donde ocurre",
+              "Células somáticas (piel, hueso, raíces, hojas).",
+              "Células germinales para formar gametos (óvulos, espermatozoides, polen)."
+            ],
+            [
+              "Número de divisiones",
+              "1 división nuclear.",
+              "2 divisiones sucesivas (Meiosis I y Meiosis II)."
+            ],
+            [
+              "Células hijas producidas",
+              "2 células diploides (2n) genéticamente idénticas.",
+              "4 células haploides (n) genéticamente distintas entre sí."
+            ],
+            [
+              "Variabilidad genética",
+              "No genera variabilidad (clones exactos).",
+              "Sí genera variabilidad (entrecruzamiento o crossing-over y permutación cromosómica)."
+            ],
+            [
+              "Función principal",
+              "Crecimiento, regeneración y reparación de tejidos.",
+              "Reproducción sexual manteniendo constante el número cromosómico de la especie."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Cáncer y alteraciones cromosómicas (trisomías)",
+      "subtituloIndice": "Anomalías celulares",
+      "textoVoz": "Cáncer y alteraciones cromosómicas (trisomías). Anomalías celulares.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cáncer y alteraciones cromosómicas (trisomías)"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 1 · Dos fallas biológicas clave en la división celular",
+            "pie": "La precisión del ciclo celular protege tanto al individuo (evitando tumores) como a la descendencia.",
+            "nodos": [
+              {
+                "titulo": "Tumor benigno versus cáncer",
+                "detalle": "Si mutan genes que regulan los puntos de control, las células se dividen sin freno formando un tumor; si además invaden otros tejidos (metástasis), se habla de cáncer."
+              },
+              {
+                "titulo": "No disyunción y trisomías",
+                "detalle": "Si durante la meiosis un par de cromosomas no se separa bien, un gameto queda con un cromosoma extra; al fecundarse surge una trisomía (ej. trisomía del par 21 o síndrome de Down)."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Contando cromosomas en mitosis y meiosis",
+      "subtituloIndice": "Modelamiento",
+      "textoVoz": "Contando cromosomas en mitosis y meiosis. Modelamiento.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Contando cromosomas en mitosis y meiosis"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Especie con 2n = 46 cromosomas (ser humano)",
+          "enunciado": "Compara el número de cromosomas tras una mitosis en la piel versus una meiosis en las gónadas.",
+          "pasos": [
+            "En mitosis (piel): una célula diploide (46) duplica su ADN en fase S y genera 2 células hijas con 46 cromosomas cada una.",
+            "En meiosis (gónadas): una célula diploide (46) genera 4 gametos haploides con 23 cromosomas cada uno; al unirse óvulo (23) + espermatozoide (23) se restablece el cigoto diploide de 46."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Fases de la división mitótica (PMAT)",
+      "subtituloIndice": "Síntesis visual",
+      "textoVoz": "Fases de la división mitótica (PMAT). Síntesis visual.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Fases de la división mitótica (PMAT)"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 2 · Cuatro etapas de la mitosis (PMAT)",
+            "pie": "Luego de la telofase ocurre la citocinesis, que divide el citoplasma en dos células hijas.",
+            "pasos": [
+              {
+                "etiqueta": "Profase",
+                "expresion": "Condensación",
+                "detalle": "La cromatina se condensa en cromosomas visibles y desaparece la envoltura nuclear."
+              },
+              {
+                "etiqueta": "Metafase",
+                "expresion": "Plano ecuatorial",
+                "detalle": "Los cromosomas se alinean ordenadamente en el centro de la célula."
+              },
+              {
+                "etiqueta": "Anafase",
+                "expresion": "Separación",
+                "detalle": "Las cromátidas hermanas se separan hacia polos opuestos."
+              },
+              {
+                "etiqueta": "Telofase",
+                "expresion": "Dos núcleos",
+                "detalle": "Se reorganizan dos envolturas nucleares y los cromosomas se descondensan."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Confusiones clásicas sobre división celular",
+      "subtituloIndice": "Errores frecuentes",
+      "textoVoz": "Confusiones clásicas sobre división celular. Errores frecuentes.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Confusiones clásicas sobre división celular"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Errores comunes y precisión biológica"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Error común",
+            "Corrección científica"
+          ],
+          "filas": [
+            [
+              "Creer que el ADN se duplica durante la mitosis",
+              "La replicación del ADN ocurre antes, en la fase S de la interfase."
+            ],
+            [
+              "Pensar que la meiosis produce células idénticas",
+              "Produce 4 células haploides distintas gracias al entrecruzamiento y la permutación cromosómica."
+            ],
+            [
+              "Confundir tumor benigno con cáncer maligno",
+              "El tumor benigno permanece localizado; el cáncer maligno invade tejidos vecinos y puede hacer metástasis."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Ejercicios de genética y división celular",
+      "subtituloIndice": "Práctica",
+      "textoVoz": "Ejercicios de genética y división celular. Práctica.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejercicios de genética y división celular"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Resuelve con precisión"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Si una planta tiene células de hoja con 2n = 16 cromosomas, ¿cuántos cromosomas tendrá cada célula hija tras una mitosis y cuántos tendrá cada grano de polen tras meiosis?",
+            "¿En qué etapa del ciclo celular se duplica el ADN antes de iniciar la división?",
+            "Menciona los dos mecanismos de la meiosis que generan variabilidad genética en los gametos.",
+            "Explica por qué la falla de los puntos de control del ciclo celular puede originar un cáncer.",
+            "¿Qué error durante la meiosis explica el origen de una trisomía como la del par 21?"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Verifica tus respuestas",
+      "subtituloIndice": "Solucionario y cierre",
+      "textoVoz": "Verifica tus respuestas. Solucionario y cierre.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Verifica tus respuestas"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Pauta de verificación"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Tras mitosis: 16 cromosomas (diploide 2n). En el grano de polen tras meiosis: 8 cromosomas (haploide n).",
+            "En la fase S (síntesis) de la interfase.",
+            "El entrecruzamiento (crossing-over) en profase I y la permutación cromosómica (distribución aleatoria) en metafase I.",
+            "Porque impide detener la división de células con ADN dañado o activar su muerte programada (apoptosis), permitiendo proliferación descontrolada e invasión de tejidos.",
+            "La no disyunción cromosómica: un par de cromosomas homólogos o cromátidas no se separa adecuadamente, generando un gameto con un cromosoma adicional."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Cierre del OA 6",
+          "parrafos": [
+            "Mitosis, meiosis y puntos de control explican la continuidad de la vida, la diversidad entre hermanos y el origen celular de enfermedades como el cáncer."
+          ]
+        }
+      ]
+    }
+  ]
+}

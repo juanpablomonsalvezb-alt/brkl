@@ -657,12 +657,12 @@ const MALLA_2M_CURADA: AsignaturaJson[] = [
     slug: "ciencias-naturales",
     nombre: "Ciencias Naturales",
     oas: [
-      { oaCodigo: "OA 3", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Explicar que la sexualidad humana y la reproducción son aspectos fundamentales de la vida del ser", nucleoExamen: true, estado: "pendiente" },
-      { oaCodigo: "OA 6", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Investigar y argumentar, en base a evidencias, que el material genético se transmite de generación en", nucleoExamen: true, estado: "pendiente" },
-      { oaCodigo: "OA 8", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Investigar y explicar las aplicaciones que han surgido a raíz de la manipulación genética para generar", nucleoExamen: true, estado: "pendiente" },
-      { oaCodigo: "OA 10", semestre: "S2", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Explicar, por medio de investigaciones experimentales, los efectos que tiene una fuerza neta sobre un", nucleoExamen: true, estado: "pendiente" },
-      { oaCodigo: "OA 13", semestre: "S2", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Demostrar que comprenden que el conocimiento del Universo cambia y aumenta a partir de nuevas", nucleoExamen: true, estado: "pendiente" },
-      { oaCodigo: "OA 15", semestre: "S2", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Explicar, por medio de modelos y la experimentación, las propiedades de las soluciones en ejemplos", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 3", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Explicar que la sexualidad humana y la reproducción son aspectos fundamentales de la vida del ser", nucleoExamen: true, estado: "listo", oaId: "cie-2m-oa3" },
+      { oaCodigo: "OA 6", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Investigar y argumentar, en base a evidencias, que el material genético se transmite de generación en", nucleoExamen: true, estado: "listo", oaId: "cie-2m-oa6" },
+      { oaCodigo: "OA 8", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Investigar y explicar las aplicaciones que han surgido a raíz de la manipulación genética para generar", nucleoExamen: true, estado: "listo", oaId: "cie-2m-oa8" },
+      { oaCodigo: "OA 10", semestre: "S2", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Explicar, por medio de investigaciones experimentales, los efectos que tiene una fuerza neta sobre un", nucleoExamen: true, estado: "listo", oaId: "cie-2m-oa10" },
+      { oaCodigo: "OA 13", semestre: "S2", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Demostrar que comprenden que el conocimiento del Universo cambia y aumenta a partir de nuevas", nucleoExamen: true, estado: "listo", oaId: "cie-2m-oa13" },
+      { oaCodigo: "OA 15", semestre: "S2", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Explicar, por medio de modelos y la experimentación, las propiedades de las soluciones en ejemplos", nucleoExamen: true, estado: "listo", oaId: "cie-2m-oa15" },
     ],
   },
   {

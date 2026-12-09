@@ -1,0 +1,335 @@
+{
+  "id": "cie-2m-oa13",
+  "oaId": "cie-2m-oa13",
+  "curso": "2.º Medio",
+  "asignatura": "Ciencias Naturales",
+  "capituloEtiqueta": "OA 13 · Eje Física · Cosmología",
+  "fuenteMineduc": "Referencia curricular: manual escolar de Física para primero y segundo medio (Mineduc / SM), guías docentes (tomos 1 y 2) y temario oficial de exámenes libres de segundo medio. Redacción, ejemplos físicos y actividades de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "La ciencia cambia cuando surgen nuevas evidencias",
+      "subtituloIndice": "Ruta del objetivo",
+      "textoVoz": "La ciencia cambia cuando surgen nuevas evidencias. Comprende cómo cambió el conocimiento del Universo desde el modelo geocéntrico y heliocéntrico hasta la cosmología moderna del Big Bang basada en nuevas evidencias..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "13",
+          "etiquetaUnidad": "Eje Física · Cosmología · OA 13",
+          "titulo": "Historia de los modelos cosmológicos y Big Bang"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Durante más de mil años se creyó que la Tierra permanecía inmóvil en el centro del cosmos. Observar con mejores instrumentos, medir con mayor precisión y contrastar hipótesis con datos obligó a reemplazar ese modelo por el heliocentrismo y, en el siglo XX, por el modelo de un Universo dinámico en expansión: el Big Bang."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Qué evalúa el OA 13",
+          "parrafos": [
+            "Compararás el modelo geocéntrico (Ptolomeo) con el heliocéntrico (Copérnico), distinguirás los aportes de Tycho Brahe, Kepler, Galileo y Newton, y explicarás cualitativamente la evolución del Universo según el Big Bang."
+          ]
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Ejes de estudio"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Modelo geocéntrico (Aristóteles y Ptolomeo): alcances y limitaciones.",
+            "Revolución copernicana y aportes de Brahe, Kepler, Galileo y Newton.",
+            "Evidencias del Big Bang: expansión (Hubble) y radiación cósmica de fondo.",
+            "Naturaleza tentativa y acumulativa del conocimiento científico."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Dos visiones históricas del sistema solar",
+      "subtituloIndice": "Geocentrismo vs. Heliocentrismo",
+      "textoVoz": "Dos visiones históricas del sistema solar. Geocentrismo vs. Heliocentrismo.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Dos visiones históricas del sistema solar"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Comparación de modelos históricos del Universo"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Modelo",
+            "Representantes",
+            "Propuesta central",
+            "Limitación clave"
+          ],
+          "filas": [
+            [
+              "Geocéntrico",
+              "Aristóteles, Claudio Ptolomeo",
+              "La Tierra inmóvil al centro; Sol, Luna y planetas giran en círculos (epiciclos).",
+              "Necesitaba complicados epiciclos para explicar el movimiento retrógrado y fallaba ante fases completas de Venus."
+            ],
+            [
+              "Heliocéntrico",
+              "Nicolás Copérnico (1543)",
+              "El Sol al centro y los planetas (incluida la Tierra) orbitan a su alrededor.",
+              "Originalmente asumió órbitas circulares perfectas y creyó al Sol centro del universo entero."
+            ],
+            [
+              "Modelo moderno",
+              "Kepler, Newton, Hubble, Lemaître",
+              "Órbitas elípticas regidas por gravedad; el Sol es solo una estrella más en una galaxia en expansión.",
+              "Aún investiga materia oscura y energía oscura con telescopios actuales."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "De las mediciones de Brahe a la gravitación de Newton",
+      "subtituloIndice": "Científicos clave",
+      "textoVoz": "De las mediciones de Brahe a la gravitación de Newton. Científicos clave.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "De las mediciones de Brahe a la gravitación de Newton"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 1 · Cuatro aportes decisivos entre los siglos XVI y XVII",
+            "pie": "El avance astronómico combinó observaciones precisas, telescopios y leyes matemáticas.",
+            "nodos": [
+              {
+                "titulo": "Tycho Brahe",
+                "detalle": "Reunió las mediciones más precisas a simple vista de las posiciones planetarias (y observó una supernova, probando que el cielo sí cambia)."
+              },
+              {
+                "titulo": "Johannes Kepler",
+                "detalle": "Usando los datos de Brahe demostró que las órbitas planetarias son elipses, no círculos perfectos."
+              },
+              {
+                "titulo": "Galileo Galilei",
+                "detalle": "Apuntó el telescopio al cielo (1609): descubrió lunas orbitando Júpiter, cráteres lunares y fases completas de Venus que refutaban el geocentrismo."
+              },
+              {
+                "titulo": "Isaac Newton",
+                "detalle": "Explicó el porqué físico de las órbitas con la Ley de Gravitación Universal: la misma fuerza que hace caer una manzana mantiene a los planetas en órbita."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Un Universo en expansión con historia evolutiva",
+      "subtituloIndice": "Teoría del Big Bang",
+      "textoVoz": "Un Universo en expansión con historia evolutiva. Teoría del Big Bang.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Un Universo en expansión con historia evolutiva"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En el siglo XX, Georges Lemaître propuso que el Universo se expandió desde un estado inicial extremadamente denso y caliente aproximadamente trece mil ochocientos millones de años atrás (Big Bang). Esta teoría no describe una explosión en un espacio vacío previo, sino la expansión del propio espacio-tiempo."
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Evidencias observacionales que respaldan el Big Bang"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Evidencia",
+            "Qué se observa",
+            "Qué demuestra"
+          ],
+          "filas": [
+            [
+              "Ley de Hubble (1929)",
+              "Corrimiento al rojo de galaxias lejanas (cuanto más lejos, más rápido se alejan).",
+              "El Universo está actualmente en expansión."
+            ],
+            [
+              "Radiación cósmica de fondo (1964)",
+              "Brillo de microondas uniforme proveniente de todas las direcciones del cielo.",
+              "Eco térmico remanente de cuando el Universo primitivo se enfrió y volvió transparente."
+            ],
+            [
+              "Abundancia de elementos ligeros",
+              "Predominio cósmico de hidrógeno (~75 %) y helio (~25 %).",
+              "Coincide exactamente con la nucleosíntesis predicha en los primeros minutos."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Cómo la evidencia refuta un modelo",
+      "subtituloIndice": "Modelamiento",
+      "textoVoz": "Cómo la evidencia refuta un modelo. Modelamiento.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cómo la evidencia refuta un modelo"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Las lunas de Júpiter observadas por Galileo",
+          "enunciado": "En 1610 Galileo observó cuatro satélites girando claramente alrededor de Júpiter.",
+          "pasos": [
+            "El modelo geocéntrico sostenía que TODOS los cuerpos celestes debían girar alrededor de la Tierra.",
+            "Las lunas jovianas demostraron con evidencia directa que existían otros centros de órbita en el sistema solar."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Línea histórica de los modelos del Universo",
+      "subtituloIndice": "Síntesis visual",
+      "textoVoz": "Línea histórica de los modelos del Universo. Síntesis visual.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Línea histórica de los modelos del Universo"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "linea_tiempo",
+            "rotulo": "Figura 2 · Transformación de la astronomía a través de los siglos",
+            "pie": "Cada modelo incorporó las observaciones disponibles hasta que nuevas pruebas exigieron superarlo.",
+            "hitos": [
+              {
+                "fecha": "Siglo II d. C.",
+                "titulo": "Ptolomeo (Geocentrismo)",
+                "detalle": "Tierra al centro y órbitas circulares con epiciclos."
+              },
+              {
+                "fecha": "1543",
+                "titulo": "Copérnico (Heliocentrismo)",
+                "detalle": "Propone al Sol en el centro del sistema planetario."
+              },
+              {
+                "fecha": "1609-1687",
+                "titulo": "Galileo, Kepler y Newton",
+                "detalle": "Telescopio, órbitas elípticas y Ley de Gravitación Universal."
+              },
+              {
+                "fecha": "1929-1964",
+                "titulo": "Hubble y Big Bang",
+                "detalle": "Expansión galáctica y detección de la radiación cósmica de fondo."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Ideas equivocadas sobre cosmología",
+      "subtituloIndice": "Errores frecuentes",
+      "textoVoz": "Ideas equivocadas sobre cosmología. Errores frecuentes.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ideas equivocadas sobre cosmología"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Errores comunes y precisión científica"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Error común",
+            "Aclaración científica"
+          ],
+          "filas": [
+            [
+              "Imaginar el Big Bang como una bomba que estalló en un punto del espacio",
+              "Fue la expansión rápida del propio espacio y tiempo desde un estado ultradenso y caliente."
+            ],
+            [
+              "Creer que Copérnico demostró órbitas elípticas",
+              "Copérnico aún usaba órbitas circulares; fue Johannes Kepler quien descubrió las elipses."
+            ],
+            [
+              "Pensar que el Sol es el centro del Universo",
+              "Nuestro astro solar ocupa el centro del sistema planetario local, pero está ubicado en un brazo periférico de la Vía Láctea."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Ejercicios sobre modelos del Universo",
+      "subtituloIndice": "Práctica",
+      "textoVoz": "Ejercicios sobre modelos del Universo. Práctica.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejercicios sobre modelos del Universo"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Responde con fundamento"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "¿Cuál es la diferencia fundamental entre el modelo geocéntrico de Ptolomeo y el modelo heliocéntrico de Copérnico?",
+            "Menciona dos observaciones telescópicas de Galileo Galilei que debilitaron el modelo geocéntrico.",
+            "¿Qué aporte unificó las leyes de movimiento terrestre y planetario en 1687?",
+            "¿Qué descubrió Edwin Hubble en 1929 al estudiar el espectro de galaxias distantes y cómo apoya al Big Bang?",
+            "Explica brevemente qué demuestra el paso del geocentrismo al Big Bang sobre la naturaleza de la ciencia."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Verifica tus respuestas",
+      "subtituloIndice": "Solucionario y cierre",
+      "textoVoz": "Verifica tus respuestas. Solucionario y cierre.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Verifica tus respuestas"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Pauta de verificación"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "El geocéntrico sitúa a la Tierra inmóvil en el centro del cosmos; el heliocéntrico ubica al Sol en el centro y a la Tierra orbitando alrededor de él.",
+            "Las cuatro lunas orbitando Júpiter (probando que no todo gira en torno a la Tierra) y las fases completas de Venus (incompatibles con Ptolomeo).",
+            "La Ley de Gravitación Universal formulada por Isaac Newton.",
+            "Descubrió que las galaxias lejanas muestran corrimiento al rojo y se alejan más rápido cuanto más distantes están, demostrando que el Universo se expande.",
+            "Demuestra que el conocimiento científico no es un dogma inmóvil, sino un proceso dinámico que revisa y mejora sus modelos a medida que surgen nuevas evidencias y tecnologías."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Cierre del OA 13",
+          "parrafos": [
+            "Mirar la historia de la cosmología muestra cómo la evidencia empírica y el pensamiento matemático amplían continuamente nuestra comprensión del Universo."
+          ]
+        }
+      ]
+    }
+  ]
+}
