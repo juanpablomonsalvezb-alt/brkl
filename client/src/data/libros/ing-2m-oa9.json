@@ -1,0 +1,345 @@
+{
+  "id": "ing-2m-oa9",
+  "oaId": "ing-2m-oa9",
+  "curso": "2.º Medio",
+  "asignatura": "Inglés",
+  "capituloEtiqueta": "OA 9 · Módulo 1 · Comprensión lectora",
+  "fuenteMineduc": "Referencia curricular: manual escolar de Inglés para segundo medio (Mineduc / SM), guías docentes (tomos 1 y 2) y temario oficial de exámenes libres. Redacción, textos modelo y ejercicios de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Leer textos auténticos sobre temas globales",
+      "subtituloIndice": "Ruta del objetivo",
+      "textoVoz": "Leer textos auténticos sobre temas globales. Comprende ideas generales, información explícita, secuencia de tiempos verbales avanzados y conectores lógicos en textos de 2.º Medio..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "9",
+          "etiquetaUnidad": "Módulo 1 · Comprensión lectora · OA 9",
+          "titulo": "Reading Comprehension: Globalization, Tech and Sustainability"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En 2.º Medio los textos en inglés abordan cuatro grandes ejes temáticos: **globalization**, **technology and its effects**, **leaders and role models**, y **sustainable development**. Para comprenderlos con seguridad necesitas combinar lectura panorámica (*skimming*), búsqueda de datos (*scanning*) e interpretación de tiempos compuestos y conectores."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Qué evalúa el OA 9",
+          "parrafos": [
+            "Identificarás la idea general y detalles explícitos, reconocerás acciones continuas (*have been working*) o anteriores a otro pasado (*had lost*), y seguirás conectores como *neither... nor...*, *as a result*, *though* y *unless*."
+          ]
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Recorrido de estudio"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Vocabulario temático de globalización, tecnología, liderazgo y sustentabilidad.",
+            "Lectura de marcas temporales: Present Perfect Continuous y Past Perfect.",
+            "Interpretación de conectores de consecuencia, concesión y exclusión.",
+            "Práctica de comprensión con texto original y solucionario."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Palabras clave de las cuatro unidades de 2.º Medio",
+      "subtituloIndice": "Vocabulario temático",
+      "textoVoz": "Palabras clave de las cuatro unidades de 2.º Medio. Vocabulario temático.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Palabras clave de las cuatro unidades de 2.º Medio"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Léxico esencial para leer sin trabas"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Eje temático",
+            "Expresiones frecuentes",
+            "Significado útil"
+          ],
+          "filas": [
+            [
+              "Globalization",
+              "global issues, water shortage, abroad, brands",
+              "Problemas globales, escasez hídrica, en el extranjero, marcas."
+            ],
+            [
+              "Technology",
+              "privacy, cloud, streaming, up to date, out of date",
+              "Privacidad, nube, transmisión en línea, actualizado / obsoleto."
+            ],
+            [
+              "Role models",
+              "role model, courageous, hardworking, achieve, I'd rather",
+              "Modelo a seguir, valiente, esforzado, lograr, preferiría."
+            ],
+            [
+              "Sustainability",
+              "carbon footprint, greenhouse effect, solar panel, look after",
+              "Huella de carbono, efecto invernadero, panel solar, cuidar."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Distinguir qué pasó primero y qué sigue en curso",
+      "subtituloIndice": "Tiempos al leer",
+      "textoVoz": "Distinguir qué pasó primero y qué sigue en curso. Tiempos al leer.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Distinguir qué pasó primero y qué sigue en curso"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Dos tiempos verbales clave en textos de 2.º Medio"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Tiempo verbal",
+            "Forma",
+            "Qué te indica al leer"
+          ],
+          "filas": [
+            [
+              "Present Perfect Continuous",
+              "have/has been + verbo-ing",
+              "Acción que empezó en el pasado y sigue ocurriendo o acaba de terminar."
+            ],
+            [
+              "Past Perfect",
+              "had + participio pasado",
+              "Acción que ocurrió ANTES que otra acción también en el pasado."
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Orden cronológico con Past Perfect",
+          "enunciado": "Lee: *Diego missed the bus because he had forgotten his transit card at home.*",
+          "pasos": [
+            "Acción 1 (más antigua, Past Perfect): *had forgotten his transit card* (primero olvidó la tarjeta).",
+            "Acción 2 (posterior, Past Simple): *missed the bus* (después perdió el bus)."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Cómo enlazan ideas los textos de 2.º Medio",
+      "subtituloIndice": "Conectores lógicos",
+      "textoVoz": "Cómo enlazan ideas los textos de 2.º Medio. Conectores lógicos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cómo enlazan ideas los textos de 2.º Medio"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 1 · Conectores de alta frecuencia en lectura",
+            "pie": "Reconocer el conector aclara al instante si el párrafo suma, niega, condiciona o concluye.",
+            "nodos": [
+              {
+                "titulo": "neither... nor...",
+                "detalle": "Niega ambas opciones a la vez: *Neither Carla nor Mateo watched the broadcast.* (Ninguno de los dos la vio)."
+              },
+              {
+                "titulo": "as a result",
+                "detalle": "Introduce una consecuencia directa: *Rainfall increased; as a result, the valley recovered.*"
+              },
+              {
+                "titulo": "unless",
+                "detalle": "Condición negativa ('a menos que'): *Emissions will rise unless cities expand clean transit.*"
+              },
+              {
+                "titulo": "though / as soon as",
+                "detalle": "*Though* marca contraste suave ('sin embargo / aunque'); *as soon as* indica inmediatez ('tan pronto como')."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Lectura guiada de un artículo breve original",
+      "subtituloIndice": "Modelamiento",
+      "textoVoz": "Lectura guiada de un artículo breve original. Modelamiento.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Lectura guiada de un artículo breve original"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Texto sobre energía limpia",
+          "enunciado": "*Coastal towns in northern Chile have been installing solar panels since 2021. Before that project began, local schools had paid high electricity bills every winter. As a result, families now save energy and lower their carbon footprint.*",
+          "pasos": [
+            "Idea general: la instalación de paneles solares en pueblos costeros redujo cuentas eléctricas y huella de carbono.",
+            "Continuidad (*have been installing since 2021*): el proyecto continúa activo hasta hoy.",
+            "Antecedente previo (*had paid*): los altos cobros ocurrieron antes de iniciar el proyecto solar."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Protocolo de lectura en cuatro pasos",
+      "subtituloIndice": "Síntesis visual",
+      "textoVoz": "Protocolo de lectura en cuatro pasos. Síntesis visual.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Protocolo de lectura en cuatro pasos"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 2 · Estrategia lectora para pruebas de 2.º Medio",
+            "pie": "Aplica esta ruta antes de responder preguntas de comprensión.",
+            "pasos": [
+              {
+                "etiqueta": "1. Skim",
+                "expresion": "Topic + gist",
+                "detalle": "Lee título y primera oración de cada párrafo para captar el tema."
+              },
+              {
+                "etiqueta": "2. Timeline",
+                "expresion": "Had vs. Have been",
+                "detalle": "Ordena qué ocurrió primero y qué continúa en el presente."
+              },
+              {
+                "etiqueta": "3. Links",
+                "expresion": "Neither / Unless",
+                "detalle": "Presta atención a negaciones dobles y condiciones negativas."
+              },
+              {
+                "etiqueta": "4. Verify",
+                "expresion": "Scan evidence",
+                "detalle": "Confirma cada alternativa directamente en una línea del texto."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Trampas habituales en comprensión lectora",
+      "subtituloIndice": "Errores frecuentes",
+      "textoVoz": "Trampas habituales en comprensión lectora. Errores frecuentes.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Trampas habituales en comprensión lectora"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Confusiones frecuentes y corrección"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Error común",
+            "Corrección precisa"
+          ],
+          "filas": [
+            [
+              "Interpretar *neither A nor B* como 'ambos'",
+              "*Neither... nor...* significa 'ni A ni B' (ninguno de los dos)."
+            ],
+            [
+              "Leer *unless* como 'si'",
+              "*Unless* equivale a *if not* ('a menos que')."
+            ],
+            [
+              "Confundir *look for* con *look after*",
+              "*Look for* = buscar; *look after* = cuidar o velar por."
+            ],
+            [
+              "Suponer que *out of date* es positivo",
+              "*Up to date* = actualizado; *out of date* = anticuado o vencido."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Reading Check (Texto original)",
+      "subtituloIndice": "Práctica",
+      "textoVoz": "Reading Check (Texto original). Práctica.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Reading Check (Texto original)"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Lee el siguiente texto breve: *Valeria has been volunteering at a community repair hub for two years. Neither she nor her neighbors throw away broken laptops anymore. Before the hub opened, most residents had replaced devices every eighteen months. Unless people learn basic repair habits, electronic waste will keep growing worldwide.*"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Responde en español o inglés según el texto"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "¿Sigue Valeria participando como voluntaria hoy? ¿Qué estructura verbal lo demuestra?",
+            "¿Qué ocurría con los dispositivos antes de abrir el centro comunitario de reparación?",
+            "Según *Neither she nor her neighbors throw away broken laptops*, ¿quién bota computadores dañados?",
+            "¿Qué advierte la última oración introducida por *Unless*?",
+            "¿Qué significa la palabra compuesta *worldwide* en este contexto?"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Revisa tus respuestas",
+      "subtituloIndice": "Solucionario y cierre",
+      "textoVoz": "Revisa tus respuestas. Solucionario y cierre.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Revisa tus respuestas"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Pauta de verificación"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Sí, continúa participando hoy; lo demuestra el Present Perfect Continuous (*has been volunteering for two years*).",
+            "La mayoría de los vecinos reemplazaba sus dispositivos cada dieciocho meses (*had replaced*, Past Perfect).",
+            "Ninguno de ellos: ni Valeria ni sus vecinos botan computadores averiados.",
+            "Que los residuos electrónicos seguirán aumentando a nivel mundial a menos que las personas aprendan hábitos básicos de reparación.",
+            "En todo el mundo / a escala mundial."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Cierre del OA 9",
+          "parrafos": [
+            "Dominar tiempos compuestos y conectores como *neither... nor...* y *unless* te permite leer textos auténticos de 2.º Medio con precisión."
+          ]
+        }
+      ]
+    }
+  ]
+}

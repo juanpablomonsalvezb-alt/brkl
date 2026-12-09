@@ -1,0 +1,353 @@
+{
+  "id": "ing-2m-oa10",
+  "oaId": "ing-2m-oa10",
+  "curso": "2.º Medio",
+  "asignatura": "Inglés",
+  "capituloEtiqueta": "OA 10 · Módulo 1 · Textos no literarios",
+  "fuenteMineduc": "Referencia curricular: manual escolar de Inglés para segundo medio (Mineduc / SM), guías docentes (tomos 1 y 2) y temario oficial de exámenes libres. Redacción, textos modelo y ejercicios de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Leer textos informativos y argumentativos en inglés",
+      "subtituloIndice": "Ruta del objetivo",
+      "textoVoz": "Leer textos informativos y argumentativos en inglés. Comprende artículos, noticias, biografías, reseñas, discursos y gráficos identificando propósito, importancia, relaciones problema-solución, modismos y conectores..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "10",
+          "etiquetaUnidad": "Módulo 1 · Textos no literarios · OA 10",
+          "titulo": "Non-Literary Texts: Purpose, Problem-Solution and Idioms"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En 2.º Medio leerás textos no literarios variados: artículos de revista, noticias, discursos, reseñas tecnológicas, biografías de líderes, catálogos y gráficos. Además de ubicar datos, deberás identificar su propósito comunicativo, las relaciones de importancia o problema-solución y el sentido de expresiones idiomáticas."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Qué evalúa el OA 10",
+          "parrafos": [
+            "Identificarás propósito del texto, idea principal y detalles, relaciones de problema-solución e importancia, frases idiomáticas y colocaciones (*phrasal verbs* y palabras compuestas)."
+          ]
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Contenidos de esta guía"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Propósitos de géneros no literarios (informar, persuadir, reseñar, instruir).",
+            "Señales de estructura problema-solución y jerarquía de importancia.",
+            "Expresiones idiomáticas, *phrasal verbs* y palabras compuestas del nivel.",
+            "Análisis de gráficos, reseñas y discursos breves."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Cómo reconocer rápidamente el fin de un texto",
+      "subtituloIndice": "Géneros y propósitos",
+      "textoVoz": "Cómo reconocer rápidamente el fin de un texto. Géneros y propósitos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cómo reconocer rápidamente el fin de un texto"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Propósito típico según género no literario"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Género",
+            "Propósito dominante",
+            "Pistas textuales"
+          ],
+          "filas": [
+            [
+              "News article / Report",
+              "Informar un hecho actual con datos.",
+              "Titular, fechas, citas de fuentes, cifras."
+            ],
+            [
+              "Review (reseña)",
+              "Evaluar ventajas y desventajas de un producto o app.",
+              "*Advantage, disadvantage, convenient, efficient, I recommend.*"
+            ],
+            [
+              "Speech (discurso)",
+              "Inspirar o persuadir a una audiencia.",
+              "Uso de *we*, preguntas retóricas, citas de líderes."
+            ],
+            [
+              "Biography",
+              "Narrar trayectoria y logros de un personaje destacado.",
+              "Años, verbos en pasado, *achieve, influential, contribution.*"
+            ],
+            [
+              "Procedure / Guide",
+              "Indicar pasos para resolver una tarea.",
+              "Imperativos, *first, next, finally, make sure.*"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Marcadores que organizan textos informativos",
+      "subtituloIndice": "Problema-solución e importancia",
+      "textoVoz": "Marcadores que organizan textos informativos. Problema-solución e importancia.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Marcadores que organizan textos informativos"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Señales estructurales en textos no literarios"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Relación",
+            "Palabras señal en inglés",
+            "Ejemplo original"
+          ],
+          "filas": [
+            [
+              "Problema",
+              "issue, shortage, threat, challenge, drawback",
+              "*Water shortage is a serious challenge in dry valleys.*"
+            ],
+            [
+              "Solución",
+              "solution, measure, strategy, tackle, prevent",
+              "*One practical measure is reusing greywater for parks.*"
+            ],
+            [
+              "Importancia",
+              "essential, crucial, above all, primarily, key",
+              "*Above all, protecting privacy online requires strong passwords.*"
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Lectura de gráficos y tablas",
+          "parrafos": [
+            "Antes de leer las preguntas sobre un gráfico en inglés, revisa el título, las etiquetas de ejes, las unidades (%, USD, tons) y las tendencias (*rise, decline, remain steady*)."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Expresiones de 2.º Medio que no se traducen palabra por palabra",
+      "subtituloIndice": "Idioms y colocaciones",
+      "textoVoz": "Expresiones de 2.º Medio que no se traducen palabra por palabra. Idioms y colocaciones.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Expresiones de 2.º Medio que no se traducen palabra por palabra"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 1 · Combinaciones frecuentes en 2.º Medio",
+            "pie": "Aprender estas expresiones en bloque evita traducciones literales erróneas.",
+            "nodos": [
+              {
+                "titulo": "I'm pleased with / I'd rather",
+                "detalle": "*I'm pleased with the outcome* (estoy satisfecho con); *I'd rather walk* (preferiría caminar)."
+              },
+              {
+                "titulo": "look for / look after / belong to",
+                "detalle": "*Look for* (buscar), *look after* (cuidar), *belong to* (pertenecer a)."
+              },
+              {
+                "titulo": "go global / think globally",
+                "detalle": "Expandirse internacionalmente / analizar problemas con perspectiva mundial."
+              },
+              {
+                "titulo": "make decisions / shape personality",
+                "detalle": "Tomar decisiones / moldear la personalidad (colocaciones verbo + sustantivo)."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Analizando una reseña tecnológica",
+      "subtituloIndice": "Modelamiento",
+      "textoVoz": "Analizando una reseña tecnológica. Modelamiento.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Analizando una reseña tecnológica"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Problema, solución y valoración",
+          "enunciado": "*Cloud storage has made everyday teamwork much more convenient. However, privacy threats remain a major issue when users share weak passwords. To tackle this risk, experts recommend two-step verification and regular updates.*",
+          "pasos": [
+            "Propósito: informar sobre una ventaja tecnológica y advertir una medida de seguridad.",
+            "Problema detectado: amenazas a la privacidad por contraseñas débiles (*privacy threats*).",
+            "Solución propuesta: verificación en dos pasos y actualizaciones frecuentes (*to tackle this risk...*)."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Mapa rápido de lectura no literaria",
+      "subtituloIndice": "Síntesis visual",
+      "textoVoz": "Mapa rápido de lectura no literaria. Síntesis visual.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Mapa rápido de lectura no literaria"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 2 · Cuatro filtros para textos no literarios",
+            "pie": "Úsalo con noticias, reseñas, biografías y discursos.",
+            "pasos": [
+              {
+                "etiqueta": "1. Genre",
+                "expresion": "Who & why?",
+                "detalle": "Identifica si informa, instruye, reseña o busca persuadir."
+              },
+              {
+                "etiqueta": "2. Main idea",
+                "expresion": "Core claim",
+                "detalle": "Resume en una línea el punto central sin detalles accesorios."
+              },
+              {
+                "etiqueta": "3. Structure",
+                "expresion": "Problem -> Fix",
+                "detalle": "Localiza el problema planteado y las soluciones sugeridas."
+              },
+              {
+                "etiqueta": "4. Idioms",
+                "expresion": "Chunk meaning",
+                "detalle": "Interpreta *phrasal verbs* y colocaciones en contexto."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Fallos comunes al leer artículos y reseñas",
+      "subtituloIndice": "Errores frecuentes",
+      "textoVoz": "Fallos comunes al leer artículos y reseñas. Errores frecuentes.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Fallos comunes al leer artículos y reseñas"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Errores habituales y cómo corregirlos"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Error común",
+            "Corrección precisa"
+          ],
+          "filas": [
+            [
+              "Traducir *make decisions* como *do decisions*",
+              "En inglés la colocación fija es *make a decision*."
+            ],
+            [
+              "Confundir *not at all* con 'todo'",
+              "*Not at all* enfatiza una negación ('para nada / en absoluto')."
+            ],
+            [
+              "Tomar un ejemplo secundario como idea principal",
+              "La idea principal engloba todos los párrafos del texto."
+            ],
+            [
+              "Ignorar el tono valorativo de una reseña",
+              "Palabras como *convenient, efficient, drawback* revelan la evaluación del autor."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Análisis de un discurso breve original",
+      "subtituloIndice": "Práctica",
+      "textoVoz": "Análisis de un discurso breve original. Práctica.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Análisis de un discurso breve original"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Lee el fragmento: *Good morning, everyone. Plastic pollution along our seashore is not a distant problem at all; it threatens marine life every single day. Above all, we need to look after coastal ecosystems before the damage becomes irreversible. First, schools can ban single-use bottles. Second, municipalities should support local recycling hubs.*"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Responde según el texto"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "¿A qué género no literario pertenece este texto y cuál es su propósito?",
+            "¿Cuál es el problema central expuesto?",
+            "¿Qué dos soluciones concretas se proponen?",
+            "¿Qué función cumplen las expresiones *not... at all* y *Above all*?",
+            "¿Qué significa *look after coastal ecosystems*?"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Verifica tus respuestas",
+      "subtituloIndice": "Solucionario y cierre",
+      "textoVoz": "Verifica tus respuestas. Solucionario y cierre.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Verifica tus respuestas"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Pauta de verificación"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Es un discurso breve (*speech*) con el propósito de concientizar y persuadir a actuar contra la contaminación plástica.",
+            "La contaminación por plástico en el borde costero (*seashore*) que amenaza la vida marina.",
+            "Prohibir botellas desechables en escuelas y apoyar centros locales de reciclaje desde los municipios.",
+            "*Not... at all* refuerza enfáticamente que el problema no es lejano; *Above all* destaca la prioridad más importante.",
+            "Cuidar / proteger los ecosistemas costeros."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Cierre del OA 10",
+          "parrafos": [
+            "Identificar propósito, estructura problema-solución y colocaciones clave te permite dominar cualquier texto no literario del nivel."
+          ]
+        }
+      ]
+    }
+  ]
+}
