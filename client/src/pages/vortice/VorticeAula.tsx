@@ -272,7 +272,10 @@ export default function VorticeAula() {
 
   const [pasoSimple, setPasoSimple] = useState<PasoSimple>("estudiar");
   const [formatoEstudio, setFormatoEstudio] = useState<FormatoEstudio>("libro");
-  const libroMineduc = useMemo(() => obtenerLibroMineducParaOa(leccion?.oaId), [leccion?.oaId]);
+  const libroMineduc = useMemo(() => {
+    const resuelto = obtenerLibroMineducParaOa(leccion?.oaId);
+    return resuelto?.pdfUrlEfectiva ? resuelto : null;
+  }, [leccion?.oaId]);
   useEffect(() => {
     if (formatoEstudio === "libro_mineduc" && !libroMineduc) {
       setFormatoEstudio("libro");
@@ -1105,11 +1108,10 @@ export default function VorticeAula() {
                       />
                     )}
 
-                    {formatoEstudio === "libro_mineduc" && libroMineduc && (
+                    {formatoEstudio === "libro_mineduc" && libroMineduc && libroMineduc.pdfUrlEfectiva && (
                       <Suspense fallback={<div className="vx-aula-card">Cargando visor del libro...</div>}>
                         <VisorLibro
                           pdfUrl={libroMineduc.pdfUrlEfectiva}
-                          enlaceOficial={libroMineduc.libro.enlaceOficial}
                           titulo={libroMineduc.libro.titulo}
                           subtituloLibro={libroMineduc.libro.editorial}
                           unidadActual={libroMineduc.rango.unidad}

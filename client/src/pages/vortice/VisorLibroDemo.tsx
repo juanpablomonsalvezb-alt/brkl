@@ -70,11 +70,10 @@ export default function VisorLibroDemo() {
           </label>
         </div>
 
-        {resuelto && (
+        {resuelto && resuelto.pdfUrlEfectiva && (
           <Suspense fallback={<div style={{ padding: 24 }}>Cargando visor...</div>}>
             <VisorLibro
               pdfUrl={resuelto.pdfUrlEfectiva}
-              enlaceOficial={resuelto.libro.enlaceOficial}
               titulo={resuelto.libro.titulo}
               subtituloLibro={resuelto.libro.editorial}
               unidadActual={resuelto.rango.unidad}

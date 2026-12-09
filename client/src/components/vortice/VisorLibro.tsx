@@ -1,9 +1,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import {
-  BookOpen,
   ChevronLeft,
   ChevronRight,
-  ExternalLink,
   List,
   Maximize2,
   Minimize2,
@@ -21,10 +19,10 @@ import "./visor-libro.css";
 pdfjsLib.GlobalWorkerOptions.workerSrc = pdfWorkerUrl;
 
 export interface VisorLibroProps {
-  /** URL del PDF (null cuando solo se ofrece referencia al portal oficial MINEDUC). */
-  pdfUrl: string | null;
-  /** Enlace oficial de respaldo (Currículum Nacional / Catálogo MINEDUC). */
-  enlaceOficial: string;
+  /** URL directa del PDF (con soporte de HTTP Range Requests 206). */
+  pdfUrl: string;
+  /** Enlace oficial de referencia (opcional). */
+  enlaceOficial?: string;
   /** Título del libro escolar. */
   titulo: string;
   /** Código o editorial para contexto del estudiante. */
@@ -196,7 +194,6 @@ function MiniaturaPagina({
 
 export default function VisorLibro({
   pdfUrl,
-  enlaceOficial,
   titulo,
   subtituloLibro,
   unidadActual,
@@ -255,14 +252,8 @@ export default function VisorLibro({
     return () => document.removeEventListener("fullscreenchange", onFs);
   }, []);
 
-  // Carga bajo demanda con pdf.js (HTTP Range Requests; nunca descarga todo el tomo de una vez).
+  // Carga bajo demanda con pdf.js (solo HTTP Range Requests 206; nunca descarga el tomo entero).
   const cargarDocumento = useCallback(() => {
-    if (!pdfUrl) {
-      setPdfDoc(null);
-      setCargandoDoc(false);
-      setErrorDoc(null);
-      return () => {};
-    }
     let cancelado = false;
     setCargandoDoc(true);
     setErrorDoc(null);
@@ -270,8 +261,8 @@ export default function VisorLibro({
     const loadingTask = pdfjsLib.getDocument({
       url: pdfUrl,
       disableAutoFetch: true,
-      disableStream: false,
-      rangeChunkSize: 65536,
+      disableStream: true,
+      rangeChunkSize: 262144,
     });
 
     loadingTask.promise
@@ -412,53 +403,6 @@ export default function VisorLibro({
     const tope = pantallaCompleta ? 860 : 720;
     return Math.min(tope, libre);
   }, [anchoContenedor, pantallaCompleta]);
-
-  // Estado cuando no hay PDF alojado (licencia pendiente -> referencia limpia al portal oficial)
-  if (!pdfUrl) {
-    return (
-      <section className="vl-shell" aria-label={`Referencia al ${titulo}`}>
-        <div className="vl-topbar">
-          <div className="vl-brand">
-            <span className="vl-brand-kicker">{unidadActual}</span>
-            <h2 className="vl-brand-titulo">{titulo}</h2>
-          </div>
-        </div>
-        <div className="vl-estado-box">
-          <BookOpen size={36} style={{ color: "#1A4B8C" }} aria-hidden="true" />
-          <h3 className="vl-estado-titulo">
-            {leccionActual} · Páginas {paginaInicial} a {paginaFinal}
-          </h3>
-          <p className="vl-estado-desc">
-            Este tomo corresponde al Texto del Estudiante oficial del MINEDUC ({subtituloLibro ?? "edición oficial"}).
-            Para respetar los derechos editoriales, puedes abrirlo directamente en el portal oficial de Currículum
-            Nacional y ubicarte en las páginas <strong>{paginaInicial} a {paginaFinal}</strong>.
-          </p>
-          {subtemas.length > 0 && (
-            <div style={{ width: "100%", textAlign: "left", background: "#FFFFFF", border: "1px solid #E5DFD4", borderRadius: 12, padding: 14 }}>
-              <p className="vl-sec-label">Dónde encontrar cada subtema en el libro</p>
-              <ul style={{ margin: "6px 0 0", paddingLeft: 18, fontSize: 13.5, lineHeight: 1.6 }}>
-                {subtemas.map((s) => (
-                  <li key={s.titulo}>
-                    {s.titulo} (pág. {s.pagina})
-                  </li>
-                ))}
-              </ul>
-            </div>
-          )}
-          <a
-            href={enlaceOficial}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="vl-btn vl-btn-primario"
-            style={{ textDecoration: "none", padding: "0 16px", height: 38 }}
-          >
-            <ExternalLink size={15} />
-            Abrir en Currículum Nacional (MINEDUC)
-          </a>
-        </div>
-      </section>
-    );
-  }
 
   return (
     <section
@@ -703,25 +647,14 @@ export default function VisorLibro({
               </div>
             ) : errorDoc || !pdfDoc ? (
               <div className="vl-estado-box" role="alert">
-                <h3 className="vl-estado-titulo">No pudimos abrir el libro aquí</h3>
+                <h3 className="vl-estado-titulo">No pudimos cargar el libro</h3>
                 <p className="vl-estado-desc">
-                  {errorDoc ?? "El archivo del libro no está disponible en este momento."} Puedes reintentar o consultarlo
-                  en el portal oficial del MINEDUC (páginas {paginaInicial} a {paginaFinal}).
+                  {errorDoc ?? "Revisa tu conexión e intenta abrirlo nuevamente."}
                 </p>
                 <div style={{ display: "flex", flexWrap: "wrap", gap: 10, justifyContent: "center" }}>
                   <button type="button" className="vl-btn vl-btn-primario" onClick={() => cargarDocumento()}>
                     Reintentar
                   </button>
-                  <a
-                    href={enlaceOficial}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="vl-btn"
-                    style={{ textDecoration: "none" }}
-                  >
-                    <ExternalLink size={14} />
-                    Abrir en Currículum Nacional
-                  </a>
                 </div>
               </div>
             ) : (
