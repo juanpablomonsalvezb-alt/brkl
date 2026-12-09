@@ -280,7 +280,8 @@
           "semanas": "Sem. 1–7",
           "titulo": "Leer textos significativos que incluyan palabras con hiatos y diptongos, con grupos consonánticos y con",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "len-2b-oa1"
         },
         {
           "oaCodigo": "OA 5",
@@ -289,7 +290,8 @@
           "semanas": "Sem. 1–7",
           "titulo": "Demostrar comprensión de las narraciones leídas",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "len-2b-oa5"
         },
         {
           "oaCodigo": "OA 7",
@@ -298,7 +300,8 @@
           "semanas": "Sem. 8–15",
           "titulo": "Leer y comprender textos no literarios (cartas, notas, instrucciones y artículos informativos) para",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "len-2b-oa7"
         },
         {
           "oaCodigo": "OA 17",
@@ -307,7 +310,8 @@
           "semanas": "Sem. 8–15",
           "titulo": "Escribir, revisar y editar sus textos para satisfacer un propósito y transmitir sus ideas con claridad",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "len-2b-oa17"
         }
       ]
     },
@@ -322,7 +326,8 @@
           "semanas": "Sem. 1–7",
           "titulo": "Leer números del 0 al 100 y representarlos en forma concreta, pictórica y simbólica",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "mat-2b-oa2"
         },
         {
           "oaCodigo": "OA 3",
@@ -331,7 +336,8 @@
           "semanas": "Sem. 1–7",
           "titulo": "Comparar y ordenar números del 0 al 100 de menor a mayor y viceversa, usando material concreto y monedas",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "mat-2b-oa3"
         },
         {
           "oaCodigo": "OA 5",
@@ -340,7 +346,8 @@
           "semanas": "Sem. 1–7",
           "titulo": "Componer y descomponer números del 0 a 100 de manera aditiva, en forma concreta, pictórica y simbólica",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "mat-2b-oa5"
         },
         {
           "oaCodigo": "OA 7",
@@ -349,7 +356,8 @@
           "semanas": "Sem. 1–7",
           "titulo": "Identificar las unidades y decenas en números del 0 al 100, representando las cantidades de acuerdo a su",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "mat-2b-oa7"
         },
         {
           "oaCodigo": "OA 9",
@@ -358,7 +366,8 @@
           "semanas": "Sem. 8–15",
           "titulo": "Demostrar que comprende la adición y la sustracción en el ámbito del 0 al 100",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "mat-2b-oa9"
         },
         {
           "oaCodigo": "OA 11",
@@ -367,7 +376,8 @@
           "semanas": "Sem. 8–15",
           "titulo": "Demostrar que comprende la multiplicación",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "mat-2b-oa11"
         },
         {
           "oaCodigo": "OA 12",
@@ -376,7 +386,8 @@
           "semanas": "Sem. 8–15",
           "titulo": "Crear, representar y continuar una variedad de patrones numéricos y completar los elementos faltantes",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "mat-2b-oa12"
         },
         {
           "oaCodigo": "OA 13",
@@ -385,7 +396,8 @@
           "semanas": "Sem. 16–21",
           "titulo": "Demostrar, explicar y registrar la igualdad y desigualdad en forma concreta y pictórica del 0 al 20",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "mat-2b-oa13"
         },
         {
           "oaCodigo": "OA 15",
@@ -394,7 +406,8 @@
           "semanas": "Sem. 16–21",
           "titulo": "Describir, comparar y construir figuras 2D (triángulos, cuadrados, rectángulos y círculos) con material",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "mat-2b-oa15"
         },
         {
           "oaCodigo": "OA 16",
@@ -403,7 +416,8 @@
           "semanas": "Sem. 16–21",
           "titulo": "Describir, comparar y construir figuras 3D (cubos, paralelepípedos, esferas y conos) con diversos",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "mat-2b-oa16"
         },
         {
           "oaCodigo": "OA 19",
@@ -412,7 +426,8 @@
           "semanas": "Sem. 22–27",
           "titulo": "Determinar la longitud de objetos, usando unidades de medidas no estandarizadas y unidades",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "mat-2b-oa19"
         },
         {
           "oaCodigo": "OA 20",
@@ -421,7 +436,8 @@
           "semanas": "Sem. 22–27",
           "titulo": "Recolectar y registrar datos para responder preguntas estadísticas sobre juegos con monedas y dados",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "mat-2b-oa20"
         },
         {
           "oaCodigo": "OA 22",
@@ -430,7 +446,8 @@
           "semanas": "Sem. 22–27",
           "titulo": "Construir, leer e interpretar pictogramas con escala y gráficos de barra simple",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "mat-2b-oa22"
         }
       ]
     },
@@ -445,7 +462,8 @@
           "semanas": "Sem. 1–7",
           "titulo": "Observar y comparar las características de las etapas del ciclo de vida de distintos animales",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "cie-2b-oa3"
         },
         {
           "oaCodigo": "OA 5",
@@ -454,7 +472,8 @@
           "semanas": "Sem. 1–7",
           "titulo": "Observar e identificar algunos animales nativos que se encuentran en peligro de extinción, así como el",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "cie-2b-oa5"
         },
         {
           "oaCodigo": "OA 7",
@@ -463,7 +482,8 @@
           "semanas": "Sem. 1–7",
           "titulo": "Identificar la ubicación y explicar la función de algunas partes del cuerpo que son fundamentales para",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "cie-2b-oa7"
         },
         {
           "oaCodigo": "OA 8",
@@ -472,7 +492,8 @@
           "semanas": "Sem. 8–15",
           "titulo": "Explicar la importancia de la actividad física para el desarrollo de los músculos y el fortalecimiento",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "cie-2b-oa8"
         },
         {
           "oaCodigo": "OA 9",
@@ -481,7 +502,8 @@
           "semanas": "Sem. 8–15",
           "titulo": "Observar y describir, por medio de la investigación experimental, algunas características del agua, como",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "cie-2b-oa9"
         },
         {
           "oaCodigo": "OA 11",
@@ -490,7 +512,8 @@
           "semanas": "Sem. 8–15",
           "titulo": "Describir el ciclo del agua en la naturaleza, reconociendo que el agua es un recurso preciado y",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "cie-2b-oa11"
         },
         {
           "oaCodigo": "OA 12",
@@ -499,7 +522,8 @@
           "semanas": "Sem. 16–21",
           "titulo": "Reconocer y describir algunas características del tiempo atmosférico, como precipitaciones (lluvia",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "cie-2b-oa12"
         },
         {
           "oaCodigo": "OA 14",
@@ -508,7 +532,8 @@
           "semanas": "Sem. 16–21",
           "titulo": "Describir la relación de los cambios del tiempo atmosférico con las estaciones del año y sus efectos",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "cie-2b-oa14"
         }
       ]
     },
@@ -523,7 +548,8 @@
           "semanas": "Sem. 1–7",
           "titulo": "Describir los modos de vida de algunos pueblos originarios de Chile en el período precolombino",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "his-2b-oa1"
         },
         {
           "oaCodigo": "OA 2",
@@ -532,7 +558,8 @@
           "semanas": "Sem. 1–7",
           "titulo": "Comparar el modo de vida y expresiones culturales de pueblos indígenas presentes en Chile actual (como",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "his-2b-oa2"
         },
         {
           "oaCodigo": "OA 3",
@@ -541,7 +568,8 @@
           "semanas": "Sem. 1–7",
           "titulo": "Distinguir los diversos aportes a la sociedad chilena proveniente de los pueblos originarios (palabras",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "his-2b-oa3"
         },
         {
           "oaCodigo": "OA 4",
@@ -550,7 +578,8 @@
           "semanas": "Sem. 8–15",
           "titulo": "Reconocer y dar ejemplos de la influencia y los aportes de inmigrantes de distintas naciones europeas",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "his-2b-oa4"
         },
         {
           "oaCodigo": "OA 7",
@@ -559,7 +588,8 @@
           "semanas": "Sem. 8–15",
           "titulo": "Ubicar Chile, Santiago, la propia región y su capital en el globo terráqueo o en mapas, y describir la",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "his-2b-oa7"
         },
         {
           "oaCodigo": "OA 8",
@@ -568,7 +598,8 @@
           "semanas": "Sem. 8–15",
           "titulo": "Clasificar y caracterizar algunos paisajes de Chile según su ubicación en la zona norte, centro y sur",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "his-2b-oa8"
         },
         {
           "oaCodigo": "OA 14",
@@ -577,7 +608,8 @@
           "semanas": "Sem. 16–21",
           "titulo": "Conocer, proponer, aplicar y explicar la importancia de algunas normas necesarias para: cuidarse, cuidar",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "his-2b-oa14"
         },
         {
           "oaCodigo": "OA 15",
@@ -586,7 +618,8 @@
           "semanas": "Sem. 16–21",
           "titulo": "Identificar la labor que cumplen en beneficio de la comunidad servicios como los medios de transporte y",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "his-2b-oa15"
         }
       ]
     }

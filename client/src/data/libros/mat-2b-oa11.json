@@ -1,0 +1,135 @@
+{
+  "id": "mat-2b-oa11",
+  "oaId": "mat-2b-oa11",
+  "curso": "2.º Básico",
+  "asignatura": "Matemática",
+  "capituloEtiqueta": "OA 11 · Módulo 2 · Operaciones y Patrones",
+  "fuenteMineduc": "Referencia curricular: Casa del Saber 2.º Básico (Santillana), texto escolar oficial y guías docentes del nivel (Mineduc) y temario de exámenes libres. Redacción, ejemplos resueltos y esquemas de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Portada de la guía",
+      "subtituloIndice": "Portada",
+      "textoVoz": "Portada de la guía. Representar multiplicaciones con grupos iguales, matrices de filas y columnas y resolver problemas cotidianos..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "11",
+          "etiquetaUnidad": "Módulo 2 · Operaciones y Patrones · OA 11",
+          "titulo": "Introducción a la Multiplicación como Suma Reiterada"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Si tienes 4 cajas y en cada caja hay 5 lápices, puedes sumar 5 + 5 + 5 + 5, o usar un atajo súper práctico llamado multiplicación: 4 veces 5, que se escribe 4 x 5 = 20."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En esta guía descubrirás cómo multiplicar con grupos iguales y arreglos rectangulares."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Qué aprenderás",
+          "parrafos": [
+            "Representar multiplicaciones con grupos iguales, matrices de filas y columnas y resolver problemas cotidianos."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Idea central y ejemplos claros",
+      "subtituloIndice": "Concepto",
+      "textoVoz": "Idea central y ejemplos claros. Módulo 2 · Operaciones y Patrones.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Idea central y ejemplos claros"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "De suma repetida a multiplicación"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Situación",
+            "Suma iterada",
+            "Multiplicación"
+          ],
+          "filas": [
+            [
+              "3 bolsas con 2 manzanas",
+              "2 + 2 + 2 = 6",
+              "3 x 2 = 6"
+            ],
+            [
+              "4 manos con 5 dedos",
+              "5 + 5 + 5 + 5 = 20",
+              "4 x 5 = 20"
+            ],
+            [
+              "6 monedas de $10",
+              "10+10+10+10+10+10 = 60",
+              "6 x 10 = 60"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Ejemplo resuelto paso a paso",
+      "subtituloIndice": "Ejemplo",
+      "textoVoz": "Ejemplo resuelto paso a paso. Módulo 2 · Operaciones y Patrones.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejemplo resuelto paso a paso"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Contar sillas en filas iguales",
+          "enunciado": "En una sala hay 3 filas con 5 sillas cada una. ¿Cuántas sillas hay en total?",
+          "pasos": [
+            "Paso 1: Identifica grupos iguales: 3 filas y 5 sillas en cada fila.",
+            "Paso 2: Escribe la suma iterada: 5 + 5 + 5 = 15.",
+            "Paso 3: Expresa como multiplicación: 3 x 5 = 15 sillas.",
+            "Conclusión: Hay 15 sillas en la sala (y 5 x 3 también da 15)."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Resumen para recordar",
+      "subtituloIndice": "Cierre",
+      "textoVoz": "Resumen para recordar. Módulo 2 · Operaciones y Patrones.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Resumen para recordar"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Ideas clave"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Multiplicar solo sirve cuando cada grupo contiene exactamente igual cantidad.",
+            "El símbolo 'x' se lee 'veces' o 'por'.",
+            "Propiedad conmutativa: cambiar el orden de los factores no altera el producto (3 x 5 = 5 x 3).",
+            "No confundas 3 x 5 (15) con 3 + 5 (8)."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Practica en el Aula",
+          "parrafos": [
+            "En el apartado Práctica del Aula encontrarás ejercicios interactivos con pistas para dominar este objetivo."
+          ]
+        }
+      ]
+    }
+  ]
+}

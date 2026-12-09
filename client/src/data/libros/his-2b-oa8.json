@@ -1,0 +1,159 @@
+{
+  "id": "his-2b-oa8",
+  "oaId": "his-2b-oa8",
+  "curso": "2.º Básico",
+  "asignatura": "Historia, Geografía y Ciencias Sociales",
+  "capituloEtiqueta": "OA 8 · Módulo 2 · Geografía de Chile y Convivencia",
+  "fuenteMineduc": "Referencia curricular: Casa del Saber 2.º Básico (Santillana), texto escolar oficial y guías docentes del nivel (Mineduc) y temario de exámenes libres. Redacción, ejemplos y actividades de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Portada de la guía",
+      "subtituloIndice": "Portada",
+      "textoVoz": "Portada de la guía. Comparar los paisajes de la zona norte, zona central, zona sur y zona austral identificando elementos naturales y hechos por las personas..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "8",
+          "etiquetaUnidad": "Módulo 2 · Geografía de Chile y Convivencia · OA 8",
+          "titulo": "Paisajes de Chile: Norte, Centro y Sur"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Viajar de norte a sur por Chile es como recorrer varios mundos en un solo país: desde el desierto más seco del planeta y valles soleados hasta bosques verdes, lagos, volcanes y glaciares milenarios."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En esta guía clasificarás los paisajes de Chile y distinguirás sus elementos naturales y culturales."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Meta de aprendizaje",
+          "parrafos": [
+            "Reconocerás cómo cambian el clima, la vegetación y las construcciones humanas en las grandes zonas de Chile."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Las grandes zonas naturales de Chile",
+      "subtituloIndice": "Concepto",
+      "textoVoz": "Las grandes zonas naturales de Chile. Módulo 2 · Geografía de Chile y Convivencia.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Las grandes zonas naturales de Chile"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Viaje por los paisajes chilenos"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Zona",
+            "Clima y relieve",
+            "Vegetación y vida"
+          ],
+          "filas": [
+            [
+              "Zona Norte",
+              "Muy seco y soleado; desierto, altiplano y pampa",
+              "Cactus, tamarugos, llamas y flamencos"
+            ],
+            [
+              "Zona Central",
+              "Templado con cuatro estaciones marcadas; valles fértiles",
+              "Palmas chilenas, espinos, viñedos y grandes ciudades"
+            ],
+            [
+              "Zona Sur",
+              "Lluvioso y fresco; ríos caudalosos, lagos y volcanes",
+              "Bosques verdes de araucarias, robles y copihues"
+            ],
+            [
+              "Zona Austral",
+              "Muy frío y ventoso; islas, fiordos, pampa y glaciares",
+              "Lenga, coigüe, guanacos y glaciares"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Ejemplo guiado: elementos naturales frente a culturales",
+      "subtituloIndice": "Ejemplo",
+      "textoVoz": "Ejemplo guiado: elementos naturales frente a culturales. Módulo 2 · Geografía de Chile y Convivencia.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejemplo guiado: elementos naturales frente a culturales"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Observar una fotografía de Puerto Varas",
+          "enunciado": "En la foto se ve el lago Llanquihue, el volcán Osorno nevado, casas de madera y un muelle con botes.",
+          "pasos": [
+            "Paso 1: Identifica elementos NATURALES (creados por la naturaleza): el lago, el volcán y la nieve.",
+            "Paso 2: Identifica elementos CULTURALES (hechos por las personas): las casas de madera, el muelle y los botes.",
+            "Paso 3: Clasifica la zona: por el lago, el volcán y el clima lluvioso corresponde a la Zona Sur.",
+            "Conclusión: Todo paisaje combina naturaleza y obras humanas adaptadas al clima del lugar."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Práctica de paisajes",
+      "subtituloIndice": "Practica",
+      "textoVoz": "Práctica de paisajes. Módulo 2 · Geografía de Chile y Convivencia.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Práctica de paisajes"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Explora Chile"
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Desafío 1: Explica por qué las casas de la Zona Sur suelen tener techos muy inclinados, mientras en el Norte muchas tienen techos planos.",
+          "respuesta": "Orientación: Piensa en la lluvia abundante del sur frente a la escasez de lluvias en el desierto."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Desafío 2: Menciona dos elementos naturales y dos elementos culturales que veas cerca de tu casa.",
+          "respuesta": "Orientación: Naturales: cerros, árboles, río. Culturales: calles, puentes, edificios."
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Cierre y palabras clave",
+      "subtituloIndice": "Cierre",
+      "textoVoz": "Cierre y palabras clave. Módulo 2 · Geografía de Chile y Convivencia.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cierre y palabras clave"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Palabras clave"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Elemento natural: relieve, agua, clima y vegetación creados por la naturaleza.",
+            "Elemento cultural: puentes, caminos, casas y puertos construidos por las personas.",
+            "Cordillera de los Andes: gran cadena montañosa que recorre todo Chile por el este.",
+            "Glaciar: enorme masa de hielo acumulada durante siglos en zonas frías."
+          ]
+        }
+      ]
+    }
+  ]
+}

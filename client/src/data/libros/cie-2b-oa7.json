@@ -1,0 +1,159 @@
+{
+  "id": "cie-2b-oa7",
+  "oaId": "cie-2b-oa7",
+  "curso": "2.º Básico",
+  "asignatura": "Ciencias Naturales",
+  "capituloEtiqueta": "OA 7 · Módulo 2 · Cuerpo Humano y Vida Saludable",
+  "fuenteMineduc": "Referencia curricular: Casa del Saber 2.º Básico (Santillana), texto escolar oficial y guías docentes del nivel (Mineduc) y temario de exámenes libres. Redacción, ejemplos y actividades de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Portada de la guía",
+      "subtituloIndice": "Portada",
+      "textoVoz": "Portada de la guía. Reconocer dónde se ubican los órganos vitales principales y cómo trabajan en equipo para mantenernos vivos y en movimiento..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "7",
+          "etiquetaUnidad": "Módulo 2 · Cuerpo Humano y Vida Saludable · OA 7",
+          "titulo": "Órganos Vitales: Corazón, Pulmones, Estómago y Esqueleto"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Dentro de tu cuerpo funciona un equipo increíble las 24 horas del día: tu corazón late sin descansar, tus pulmones toman aire, tu estómago digiere la comida y tus huesos y músculos te permiten correr y saltar."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En esta guía ubicarás estos órganos fundamentales y aprenderás qué tarea cumple cada uno."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Qué aprenderás",
+          "parrafos": [
+            "Identificarás la ubicación y función esencial del corazón, pulmones, estómago, esqueleto y músculos."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "El gran equipo de tu cuerpo",
+      "subtituloIndice": "Concepto",
+      "textoVoz": "El gran equipo de tu cuerpo. Módulo 2 · Cuerpo Humano y Vida Saludable.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "El gran equipo de tu cuerpo"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Dónde están y qué hacen"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Parte del cuerpo",
+            "Ubicación",
+            "Función principal"
+          ],
+          "filas": [
+            [
+              "Corazón",
+              "En el pecho, levemente hacia la izquierda",
+              "Bombea sangre a todo el cuerpo llevando oxígeno y nutrientes"
+            ],
+            [
+              "Pulmones",
+              "En el pecho, protegidos por las costillas",
+              "Toman el oxígeno del aire al inspirar y botan aire al espirar"
+            ],
+            [
+              "Estómago",
+              "En el abdomen, bajo las costillas",
+              "Mezcla y transforma los alimentos para aprovechar sus nutrientes"
+            ],
+            [
+              "Esqueleto y músculos",
+              "En todo el cuerpo",
+              "Los huesos sostienen y protegen; los músculos producen el movimiento"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Ejemplo guiado: qué pasa cuando corres",
+      "subtituloIndice": "Ejemplo",
+      "textoVoz": "Ejemplo guiado: qué pasa cuando corres. Módulo 2 · Cuerpo Humano y Vida Saludable.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejemplo guiado: qué pasa cuando corres"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Observar el trabajo en equipo al jugar",
+          "enunciado": "Después de correr una carrera en el patio, notas que respiras más rápido y tu corazón late más fuerte.",
+          "pasos": [
+            "Paso 1: Tus músculos trabajaron mucho para mover los huesos de tus piernas.",
+            "Paso 2: Para seguir moviéndose, los músculos necesitan más oxígeno y energía.",
+            "Paso 3: Los pulmones toman aire más rápido y el corazón bombea sangre más veloz para llevar ese oxígeno.",
+            "Conclusión: Todos los órganos colaboran coordinadamente para responder a lo que haces."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Práctica del cuerpo humano",
+      "subtituloIndice": "Practica",
+      "textoVoz": "Práctica del cuerpo humano. Módulo 2 · Cuerpo Humano y Vida Saludable.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Práctica del cuerpo humano"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Ubica y explica"
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Desafío 1: ¿Qué huesos protegen como una jaula al corazón y a los pulmones?",
+          "respuesta": "Orientación: Están en tu pecho y se sienten al tocar los costados."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Desafío 2: Explica la diferencia entre la función de los huesos y la función de los músculos.",
+          "respuesta": "Orientación: Unos dan soporte rígido y protección; los otros se contraen y estiran para moverse."
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Cierre y palabras clave",
+      "subtituloIndice": "Cierre",
+      "textoVoz": "Cierre y palabras clave. Módulo 2 · Cuerpo Humano y Vida Saludable.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cierre y palabras clave"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Para recordar"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Corazón: órgano muscular que impulsa la sangre por todo el cuerpo.",
+            "Pulmones: órganos encargados de la respiración.",
+            "Estómago: órgano que tritura y mezcla los alimentos en la digestión.",
+            "Esqueleto: conjunto de huesos que sostiene el cuerpo y protege órganos delicados."
+          ]
+        }
+      ]
+    }
+  ]
+}

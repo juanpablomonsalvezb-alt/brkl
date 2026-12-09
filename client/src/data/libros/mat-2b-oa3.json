@@ -1,0 +1,135 @@
+{
+  "id": "mat-2b-oa3",
+  "oaId": "mat-2b-oa3",
+  "curso": "2.º Básico",
+  "asignatura": "Matemática",
+  "capituloEtiqueta": "OA 3 · Módulo 1 · Números hasta 100",
+  "fuenteMineduc": "Referencia curricular: Casa del Saber 2.º Básico (Santillana), texto escolar oficial y guías docentes del nivel (Mineduc) y temario de exámenes libres. Redacción, ejemplos resueltos y esquemas de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Portada de la guía",
+      "subtituloIndice": "Portada",
+      "textoVoz": "Portada de la guía. Comparar números de dos cifras mirando primero las decenas y luego las unidades, y ordenarlos en la recta numérica..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "3",
+          "etiquetaUnidad": "Módulo 1 · Números hasta 100 · OA 3",
+          "titulo": "Comparar y Ordenar Números hasta 100"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "¿Qué tiene más figuritas: un álbum con 58 láminas o uno con 62? Comparar y ordenar números te permite saber rápido qué cantidad es mayor, menor o igual."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En esta guía usarás los signos > (mayor que), < (menor que) e = (igual) junto con monedas y la recta numérica."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Qué aprenderás",
+          "parrafos": [
+            "Comparar números de dos cifras mirando primero las decenas y luego las unidades, y ordenarlos en la recta numérica."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Idea central y ejemplos claros",
+      "subtituloIndice": "Concepto",
+      "textoVoz": "Idea central y ejemplos claros. Módulo 1 · Números hasta 100.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Idea central y ejemplos claros"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Signos para comparar cantidades"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Signo",
+            "Se lee",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              ">",
+              "Mayor que (la boca abierta mira al mayor)",
+              "74 > 47"
+            ],
+            [
+              "<",
+              "Menor que (la punta señala al menor)",
+              "29 < 35"
+            ],
+            [
+              "=",
+              "Igual a (ambos valen exactamente lo mismo)",
+              "50 = 5 decenas"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Ejemplo resuelto paso a paso",
+      "subtituloIndice": "Ejemplo",
+      "textoVoz": "Ejemplo resuelto paso a paso. Módulo 1 · Números hasta 100.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejemplo resuelto paso a paso"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ordenar tres puntajes de menor a mayor",
+          "enunciado": "Ordena los puntajes 63, 49 y 61 desde el menor hasta el mayor.",
+          "pasos": [
+            "Paso 1: Compara primero las decenas (4, 6 y 6). El menor tiene 4 decenas -> 49 va primero.",
+            "Paso 2: Entre 63 y 61 empatan en decenas (6); desempata mirando las unidades: 1 < 3.",
+            "Paso 3: Escribe el orden final: 49 < 61 < 63.",
+            "Conclusión: De menor a mayor el orden correcto es 49, 61 y 63."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Resumen para recordar",
+      "subtituloIndice": "Cierre",
+      "textoVoz": "Resumen para recordar. Módulo 1 · Números hasta 100.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Resumen para recordar"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Ideas clave"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Compara siempre las decenas primero; solo si son iguales mira las unidades.",
+            "En la recta numérica, los números crecen hacia la derecha.",
+            "Un número de dos cifras siempre es mayor que uno de una sola cifra.",
+            "No te confundas con 59 y 61: aunque 9 es mayor que 1, 6 decenas ganan a 5 decenas."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Practica en el Aula",
+          "parrafos": [
+            "En el apartado Práctica del Aula encontrarás ejercicios interactivos con pistas para dominar este objetivo."
+          ]
+        }
+      ]
+    }
+  ]
+}

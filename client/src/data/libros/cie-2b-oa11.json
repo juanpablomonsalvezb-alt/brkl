@@ -1,0 +1,159 @@
+{
+  "id": "cie-2b-oa11",
+  "oaId": "cie-2b-oa11",
+  "curso": "2.º Básico",
+  "asignatura": "Ciencias Naturales",
+  "capituloEtiqueta": "OA 11 · Módulo 3 · El Agua y sus Propiedades",
+  "fuenteMineduc": "Referencia curricular: Casa del Saber 2.º Básico (Santillana), texto escolar oficial y guías docentes del nivel (Mineduc) y temario de exámenes libres. Redacción, ejemplos y actividades de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Portada de la guía",
+      "subtituloIndice": "Portada",
+      "textoVoz": "Portada de la guía. Explicar evaporación, condensación, precipitación y retorno a ríos y mares, valorando el agua dulce como recurso escaso..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "11",
+          "etiquetaUnidad": "Módulo 3 · El Agua y sus Propiedades · OA 11",
+          "titulo": "El Ciclo del Agua y su Cuidado Diario"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El agua de la lluvia que hoy moja tu ventana pudo haber estado hace semanas en el océano Pacífico o en la nieve de la cordillera. El agua viaja sin parar en un gran circuito llamado ciclo del agua."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En esta guía recorrerás las cuatro etapas del ciclo del agua y aprenderás cómo cuidarla cada día."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Meta de aprendizaje",
+          "parrafos": [
+            "Explicarás el viaje continuo del agua en la naturaleza y practicarás hábitos diarios de ahorro de agua."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Las cuatro etapas del ciclo del agua",
+      "subtituloIndice": "Concepto",
+      "textoVoz": "Las cuatro etapas del ciclo del agua. Módulo 3 · El Agua y sus Propiedades.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Las cuatro etapas del ciclo del agua"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "El viaje interminable del agua"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Etapa",
+            "Qué sucede",
+            "Motor principal"
+          ],
+          "filas": [
+            [
+              "1. Evaporación",
+              "El agua líquida de mares y ríos sube al aire como vapor",
+              "Calor del Sol"
+            ],
+            [
+              "2. Condensación",
+              "El vapor se enfría en altura y forma gotitas que crean las nubes",
+              "Enfriamiento en la atmósfera"
+            ],
+            [
+              "3. Precipitación",
+              "Las gotas crecen y caen como lluvia, nieve o granizo",
+              "Peso de las gotas (gravedad)"
+            ],
+            [
+              "4. Retorno / escurrimiento",
+              "El agua baja por ríos y suelos de vuelta a lagos y océanos",
+              "Relieve y gravedad"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Ejemplo guiado: ahorrar agua en casa",
+      "subtituloIndice": "Ejemplo",
+      "textoVoz": "Ejemplo guiado: ahorrar agua en casa. Módulo 3 · El Agua y sus Propiedades.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejemplo guiado: ahorrar agua en casa"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Pequeños gestos que salvan cientos de litros",
+          "enunciado": "Aunque gran parte del planeta tiene agua, casi toda es salada en los océanos y muy poca es agua dulce disponible.",
+          "pasos": [
+            "Paso 1: Cierra la llave mientras te cepillas los dientes o te enjabonas las manos.",
+            "Paso 2: Toma duchas breves en lugar de baños largos de tina.",
+            "Paso 3: Avisa de inmediato a un adulto si ves una llave goteando y riega plantas al atardecer.",
+            "Conclusión: Cuidar cada gota asegura agua limpia para las personas, animales y plantas."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Práctica del ciclo del agua",
+      "subtituloIndice": "Practica",
+      "textoVoz": "Práctica del ciclo del agua. Módulo 3 · El Agua y sus Propiedades.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Práctica del ciclo del agua"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Sigue el viaje de la gota"
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Desafío 1: ¿Qué papel cumple el Sol al comienzo del ciclo del agua?",
+          "respuesta": "Orientación: Sin su calor, el agua líquida no subiría como vapor."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Desafío 2: Menciona tres acciones que puedes hacer hoy mismo en tu hogar para no desperdiciar agua.",
+          "respuesta": "Orientación: Piensa en el baño, la cocina y el jardín."
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Cierre y palabras clave",
+      "subtituloIndice": "Cierre",
+      "textoVoz": "Cierre y palabras clave. Módulo 3 · El Agua y sus Propiedades.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cierre y palabras clave"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Glosario del agua"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Evaporación: paso de agua líquida a vapor por efecto del calor.",
+            "Condensación: formación de nubes al enfriarse el vapor húmedo en altura.",
+            "Precipitación: descenso del agua nubosa como gotas, copos de nieve o granizos.",
+            "Agua dulce: agua sin sal de ríos, lagos y glaciares que usamos para vivir."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "id": "mat-2b-oa12",
+  "oaId": "mat-2b-oa12",
+  "curso": "2.º Básico",
+  "asignatura": "Matemática",
+  "capituloEtiqueta": "OA 12 · Módulo 2 · Operaciones y Patrones",
+  "fuenteMineduc": "Referencia curricular: Casa del Saber 2.º Básico (Santillana), texto escolar oficial y guías docentes del nivel (Mineduc) y temario de exámenes libres. Redacción, ejemplos resueltos y esquemas de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Portada de la guía",
+      "subtituloIndice": "Portada",
+      "textoVoz": "Portada de la guía. Identificar la regla de formación (sumar o restar un valor constante) y completar números faltantes en secuencias..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "12",
+          "etiquetaUnidad": "Módulo 2 · Operaciones y Patrones · OA 12",
+          "titulo": "Patrones Numéricos y Secuencias"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un patrón numérico es una fila de números que sigue una regla secreta siempre igual: por ejemplo, sumar 2 en cada paso (2, 4, 6, 8...) o restar 5 cada vez (30, 25, 20, 15...)."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En esta guía aprenderás a descubrir la regla y completar cualquier secuencia numérica."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Qué aprenderás",
+          "parrafos": [
+            "Identificar la regla de formación (sumar o restar un valor constante) y completar números faltantes en secuencias."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Idea central y ejemplos claros",
+      "subtituloIndice": "Concepto",
+      "textoVoz": "Idea central y ejemplos claros. Módulo 2 · Operaciones y Patrones.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Idea central y ejemplos claros"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Tipos de patrones numéricos"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Tipo",
+            "Cómo cambia",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              "Creciente (avanza)",
+              "Suma la misma cantidad en cada salto",
+              "10, 15, 20, 25, 30 (regla: +5)"
+            ],
+            [
+              "Decreciente (retrocede)",
+              "Resta la misma cantidad en cada salto",
+              "40, 36, 32, 28, 24 (regla: -4)"
+            ],
+            [
+              "En tabla del 100",
+              "Bajar una fila suma 10; avanzar a la derecha suma 1",
+              "12, 22, 32, 42 (regla: +10)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Ejemplo resuelto paso a paso",
+      "subtituloIndice": "Ejemplo",
+      "textoVoz": "Ejemplo resuelto paso a paso. Módulo 2 · Operaciones y Patrones.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejemplo resuelto paso a paso"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Descubrir la regla y completar la secuencia",
+          "enunciado": "Encuentra los dos números que faltan en: 14, 17, 20, __, 26, __.",
+          "pasos": [
+            "Paso 1: Observa la diferencia entre vecinos: de 14 a 17 sube 3; de 17 a 20 sube 3.",
+            "Paso 2: Confirma que la regla es 'sumar 3' en cada paso.",
+            "Paso 3: Aplica la regla: 20 + 3 = 23; verifica 23 + 3 = 26; luego 26 + 3 = 29.",
+            "Conclusión: Los números faltantes son 23 y 29."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Resumen para recordar",
+      "subtituloIndice": "Cierre",
+      "textoVoz": "Resumen para recordar. Módulo 2 · Operaciones y Patrones.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Resumen para recordar"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Ideas clave"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Revisa al menos dos saltos seguidos para estar seguro de la regla del patrón.",
+            "Si los números suben, la regla suma; si bajan, la regla resta.",
+            "Saltar sumando dos, cinco o diez prepara el camino hacia la multiplicación.",
+            "Comprueba el número que viene después del espacio vacío para confirmar tu regla."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Practica en el Aula",
+          "parrafos": [
+            "En el apartado Práctica del Aula encontrarás ejercicios interactivos con pistas para dominar este objetivo."
+          ]
+        }
+      ]
+    }
+  ]
+}

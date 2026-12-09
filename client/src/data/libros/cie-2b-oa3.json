@@ -1,0 +1,159 @@
+{
+  "id": "cie-2b-oa3",
+  "oaId": "cie-2b-oa3",
+  "curso": "2.º Básico",
+  "asignatura": "Ciencias Naturales",
+  "capituloEtiqueta": "OA 3 · Módulo 1 · Animales y Hábitats",
+  "fuenteMineduc": "Referencia curricular: Casa del Saber 2.º Básico (Santillana), texto escolar oficial y guías docentes del nivel (Mineduc) y temario de exámenes libres. Redacción, ejemplos y actividades de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Portada de la guía",
+      "subtituloIndice": "Portada",
+      "textoVoz": "Portada de la guía. Reconocer cómo nacen, crecen y cambian distintos animales, diferenciando el desarrollo directo de la metamorfosis..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "3",
+          "etiquetaUnidad": "Módulo 1 · Animales y Hábitats · OA 3",
+          "titulo": "Ciclos de Vida de los Animales"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Todos los animales nacen, crecen, se reproducen y envejecen, pero no todos cambian de la misma manera. Un cachorro de perro nace muy parecido a sus padres, mientras que una oruga se transforma en mariposa."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En esta guía compararás los ciclos de vida de mamíferos, aves, insectos y anfibios."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Qué aprenderás",
+          "parrafos": [
+            "Distinguirás animales que crecen sin cambiar mucho de forma de aquellos que viven una metamorfosis completa."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Cómo cambian distintos animales",
+      "subtituloIndice": "Concepto",
+      "textoVoz": "Cómo cambian distintos animales. Módulo 1 · Animales y Hábitats.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cómo cambian distintos animales"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Comparación de ciclos de vida"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Grupo",
+            "Cómo nace",
+            "Cambios durante el crecimiento"
+          ],
+          "filas": [
+            [
+              "Mamíferos (perro, pudú)",
+              "Cría viva desde la madre",
+              "Crece de tamaño y toma leche materna; mantiene forma similar"
+            ],
+            [
+              "Aves (gallina, cóndor)",
+              "Desde un huevo con cáscara",
+              "El polluelo cambia plumón por plumas y aprende a volar"
+            ],
+            [
+              "Insectos (mariposa)",
+              "Desde un huevo pequeño",
+              "Metamorfosis: huevo -> larva (oruga) -> pupa (crisálida) -> adulto"
+            ],
+            [
+              "Anfibios (rana)",
+              "Desde huevos en el agua",
+              "Metamorfosis: renacuajo con cola y branquias -> rana con patas y pulmones"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Ejemplo guiado: comparar rana y perro",
+      "subtituloIndice": "Ejemplo",
+      "textoVoz": "Ejemplo guiado: comparar rana y perro. Módulo 1 · Animales y Hábitats.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejemplo guiado: comparar rana y perro"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Dos caminos para llegar a adulto",
+          "enunciado": "Compara cómo cambia una rana frente a un cachorro de perro desde que nacen hasta ser adultos.",
+          "pasos": [
+            "Paso 1: Observa el nacimiento: la rana nace de un huevo en el agua; el perro nace vivo de su madre.",
+            "Paso 2: Observa los cambios: el renacuajo pierde la cola, le crecen patas y cambia de vivir en el agua a vivir en tierra y agua (metamorfosis).",
+            "Paso 3: En cambio, el cachorro solo aumenta de tamaño y fuerza manteniendo sus cuatro patas.",
+            "Conclusión: Algunos animales sufren grandes transformaciones (metamorfosis) y otros conservan una forma parecida."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Práctica de observación",
+      "subtituloIndice": "Practica",
+      "textoVoz": "Práctica de observación. Módulo 1 · Animales y Hábitats.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Práctica de observación"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Compara ciclos de vida"
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Desafío 1: Ordena las 4 etapas de la mariposa: adulto, huevo, pupa (crisálida), oruga.",
+          "respuesta": "Orientación: Siempre comienza con el huevo y la pupa ocurre antes de abrir las alas."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Desafío 2: Explica una diferencia entre un renacuajo y una rana adulta.",
+          "respuesta": "Orientación: Fíjate en la cola, las patas y cómo respira."
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Cierre y palabras clave",
+      "subtituloIndice": "Cierre",
+      "textoVoz": "Cierre y palabras clave. Módulo 1 · Animales y Hábitats.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cierre y palabras clave"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Glosario"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Ciclo de vida: conjunto de etapas desde el nacimiento hasta la etapa adulta y reproducción.",
+            "Metamorfosis: cambio profundo de forma y cuerpo durante el crecimiento de ranas o mariposas.",
+            "Ovíparo: animal que nace a partir de un huevo (aves, ranas, mariposas).",
+            "Vivíparo: animal que nace vivo del vientre de su madre (mayoría de mamíferos)."
+          ]
+        }
+      ]
+    }
+  ]
+}

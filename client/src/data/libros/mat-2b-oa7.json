@@ -1,0 +1,135 @@
+{
+  "id": "mat-2b-oa7",
+  "oaId": "mat-2b-oa7",
+  "curso": "2.º Básico",
+  "asignatura": "Matemática",
+  "capituloEtiqueta": "OA 7 · Módulo 1 · Números hasta 100",
+  "fuenteMineduc": "Referencia curricular: Casa del Saber 2.º Básico (Santillana), texto escolar oficial y guías docentes del nivel (Mineduc) y temario de exámenes libres. Redacción, ejemplos resueltos y esquemas de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Portada de la guía",
+      "subtituloIndice": "Portada",
+      "textoVoz": "Portada de la guía. Explicar por qué un mismo dígito vale distinto según ocupe el lugar de las unidades (U) o las decenas (D)..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "7",
+          "etiquetaUnidad": "Módulo 1 · Números hasta 100 · OA 7",
+          "titulo": "Valor Posicional: Unidades y Decenas"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Mira los números 25 y 52: usan exactamente las mismas cifras (2 y 5), pero valen muy distinto. ¿Por qué? Porque en nuestro sistema numérico, el lugar donde está cada cifra cambia su valor."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En esta guía dominarás la tabla posicional de decenas (D) y unidades (U)."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Qué aprenderás",
+          "parrafos": [
+            "Explicar por qué un mismo dígito vale distinto según ocupe el lugar de las unidades (U) o las decenas (D)."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Idea central y ejemplos claros",
+      "subtituloIndice": "Concepto",
+      "textoVoz": "Idea central y ejemplos claros. Módulo 1 · Números hasta 100.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Idea central y ejemplos claros"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Tabla de valor posicional"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Posición",
+            "Cuánto vale cada dígito",
+            "Ejemplo en 68"
+          ],
+          "filas": [
+            [
+              "Decenas (D)",
+              "Grupos de 10 unidades",
+              "El 6 vale 60 unidades (6D)"
+            ],
+            [
+              "Unidades (U)",
+              "Elementos sueltos de 1 en 1",
+              "El 8 vale 8 unidades (8U)"
+            ],
+            [
+              "Equivalencia clave",
+              "1 decena = 10 unidades",
+              "10 monedas de $1 = 1 moneda de $10"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Ejemplo resuelto paso a paso",
+      "subtituloIndice": "Ejemplo",
+      "textoVoz": "Ejemplo resuelto paso a paso. Módulo 1 · Números hasta 100.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejemplo resuelto paso a paso"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Comparar el valor del 5 en 53 y en 35",
+          "enunciado": "Determina cuánto vale el dígito 5 en 53 y cuánto vale en 35.",
+          "pasos": [
+            "Paso 1: Ubica 53 en la tabla: 5 está en las Decenas (D) -> vale 50 unidades.",
+            "Paso 2: Ubica 35 en la tabla: 5 está en las Unidades (U) -> vale 5 unidades.",
+            "Paso 3: Compara: el 5 en 53 vale diez veces más que el 5 en 35.",
+            "Conclusión: El valor de una cifra depende siempre de la columna que ocupa."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Resumen para recordar",
+      "subtituloIndice": "Cierre",
+      "textoVoz": "Resumen para recordar. Módulo 1 · Números hasta 100.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Resumen para recordar"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Ideas clave"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Cada decena equivale exactamente a 10 unidades.",
+            "En un número de dos cifras, la izquierda muestra decenas y la derecha unidades.",
+            "El número 100 equivale a 10 decenas juntas (1 centena).",
+            "No digas que en 84 el 8 vale '8': por estar en las decenas vale 80."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Practica en el Aula",
+          "parrafos": [
+            "En el apartado Práctica del Aula encontrarás ejercicios interactivos con pistas para dominar este objetivo."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "id": "his-2b-oa1",
+  "oaId": "his-2b-oa1",
+  "curso": "2.º Básico",
+  "asignatura": "Historia, Geografía y Ciencias Sociales",
+  "capituloEtiqueta": "OA 1 · Módulo 1 · Pueblos Originarios y Diversidad",
+  "fuenteMineduc": "Referencia curricular: Casa del Saber 2.º Básico (Santillana), texto escolar oficial y guías docentes del nivel (Mineduc) y temario de exámenes libres. Redacción, ejemplos y actividades de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Portada de la guía",
+      "subtituloIndice": "Portada",
+      "textoVoz": "Portada de la guía. Distinguir modos de vida nómade y sedentario en pueblos del norte, centro, sur y zona austral de Chile..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "1",
+          "etiquetaUnidad": "Módulo 1 · Pueblos Originarios y Diversidad · OA 1",
+          "titulo": "Pueblos Originarios de Chile: Nómades y Sedentarios"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Mucho antes de que existieran las ciudades actuales, diversos pueblos originarios habitaron el desierto, los valles, los bosques lluviosos y los canales del extremo sur de Chile, aprendiendo a vivir en armonía con cada paisaje."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En esta guía conocerás la diferencia entre pueblos nómades y sedentarios y cómo obtenían alimento y vivienda."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Qué aprenderás",
+          "parrafos": [
+            "Compararás el modo de vida de pueblos como aimaras, atacameños, diaguitas, mapuches, changos, selk'nam y yaganes."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Nómades y sedentarios en el territorio",
+      "subtituloIndice": "Concepto",
+      "textoVoz": "Nómades y sedentarios en el territorio. Módulo 1 · Pueblos Originarios y Diversidad.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Nómades y sedentarios en el territorio"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Dos formas de habitar la naturaleza"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Modo de vida",
+            "Cómo obtenían alimento",
+            "Ejemplos en Chile"
+          ],
+          "filas": [
+            [
+              "Sedentario",
+              "Cultivaban la tierra (agricultura) y criaban animales; vivían en aldeas fijas",
+              "Aimara, atacameño, diaguita, mapuche, rapa nui"
+            ],
+            [
+              "Nómade",
+              "Se trasladaban buscando caza, pesca y recolección; armaban refugios ligeros",
+              "Chango (costa norte), selk'nam, kawésqar, yagán (extremo sur)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Ejemplo guiado: adaptarse al paisaje",
+      "subtituloIndice": "Ejemplo",
+      "textoVoz": "Ejemplo guiado: adaptarse al paisaje. Módulo 1 · Pueblos Originarios y Diversidad.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejemplo guiado: adaptarse al paisaje"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Comparar al pueblo aimara con el pueblo chango",
+          "enunciado": "Compara cómo vivían los aimaras en el altiplano frente a los changos en la costa del norte.",
+          "pasos": [
+            "Paso 1: Los aimaras eran sedentarios en altura: construían terrazas de cultivo para papas y quinua y criaban llamas y alpacas.",
+            "Paso 2: Los changos eran nómades costeros: pescaban y cazaban lobos marinos usando balsas de cuero inflado.",
+            "Paso 3: Cada pueblo creó herramientas y viviendas ingeniosas aprovechando exactamente lo que ofrecía su entorno.",
+            "Conclusión: El paisaje influyó directamente en la vivienda, el vestuario y la alimentación de cada pueblo."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Práctica histórica",
+      "subtituloIndice": "Practica",
+      "textoVoz": "Práctica histórica. Módulo 1 · Pueblos Originarios y Diversidad.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Práctica histórica"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Explora nuestros orígenes"
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Desafío 1: Explica la diferencia entre un pueblo nómade y un pueblo sedentario.",
+          "respuesta": "Orientación: Uno se traslada buscando alimento y el otro vive en un lugar fijo cultivando."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Desafío 2: Nombra un pueblo originario del norte y uno del sur de Chile.",
+          "respuesta": "Orientación: Por ejemplo: aimara o diaguita en el norte; mapuche o yagán en el sur."
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Cierre y palabras clave",
+      "subtituloIndice": "Cierre",
+      "textoVoz": "Cierre y palabras clave. Módulo 1 · Pueblos Originarios y Diversidad.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cierre y palabras clave"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Glosario"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Sedentario: pueblo que vive en un lugar estable practicando agricultura y ganadería.",
+            "Nómade: pueblo que viaja periódicamente entre territorios para cazar, pescar y recolectar.",
+            "Terrazas de cultivo: escalones hechos en laderas de cerros para sembrar aprovechando el agua.",
+            "Ruka: vivienda tradicional del pueblo mapuche."
+          ]
+        }
+      ]
+    }
+  ]
+}
