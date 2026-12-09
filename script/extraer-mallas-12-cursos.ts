@@ -628,6 +628,75 @@ const MALLA_1M_CURADA: AsignaturaJson[] = [
     ],
   },];
 
+const MALLA_2M_CURADA: AsignaturaJson[] = [
+  {
+    slug: "lengua-y-literatura",
+    nombre: "Lengua y Literatura",
+    oas: [
+      { oaCodigo: "OA 03", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Analizar las narraciones leídas para enriquecer su comprensión, considerando, cuando sea pertinente", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 05", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Analizar los textos dramáticos leídos o vistos, para enriquecer su comprensión, considerando, cuando sea", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 8", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Formular una interpretación de los textos literarios leídos o vistos, que sea coherente con su análisis", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 9", semestre: "S2", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Analizar y evaluar textos con finalidad argumentativa como columnas de opinión, cartas al director", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 10", semestre: "S2", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Analizar y evaluar textos de los medios de comunicación, como noticias, reportajes, cartas al director", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 14", semestre: "S2", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Escribir, con el propósito de persuadir, textos de diversos géneros, en particular ensayos sobre los", nucleoExamen: true, estado: "pendiente" },
+    ],
+  },
+  {
+    slug: "matematica",
+    nombre: "Matemática",
+    oas: [
+      { oaCodigo: "OA 1", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Realizar cálculos y estimaciones que involucren operaciones con números reales", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 2", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Mostrar que comprenden las relaciones entre potencias, raíces enésimas y logaritmos", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 3", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Objetivo curricular MINEDUC", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 5", semestre: "S2", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Mostrar que comprenden la inversa de una función", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 8", semestre: "S2", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Mostrar que comprenden las razones trigonométricas de seno, coseno y tangente en triángulos rectángulos", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 11", semestre: "S2", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Objetivo curricular MINEDUC", nucleoExamen: true, estado: "pendiente" },
+    ],
+  },
+  {
+    slug: "ciencias-naturales",
+    nombre: "Ciencias Naturales",
+    oas: [
+      { oaCodigo: "OA 3", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Explicar que la sexualidad humana y la reproducción son aspectos fundamentales de la vida del ser", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 6", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Investigar y argumentar, en base a evidencias, que el material genético se transmite de generación en", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 8", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Investigar y explicar las aplicaciones que han surgido a raíz de la manipulación genética para generar", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 10", semestre: "S2", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Explicar, por medio de investigaciones experimentales, los efectos que tiene una fuerza neta sobre un", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 13", semestre: "S2", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Demostrar que comprenden que el conocimiento del Universo cambia y aumenta a partir de nuevas", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 15", semestre: "S2", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Explicar, por medio de modelos y la experimentación, las propiedades de las soluciones en ejemplos", nucleoExamen: true, estado: "pendiente" },
+    ],
+  },
+  {
+    slug: "historia",
+    nombre: "Historia, Geografía y Ciencias Sociales",
+    oas: [
+      { oaCodigo: "OA 02", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Analizar la crisis del Estado liberal decimonónico a comienzos del siglo XX, considerando la Gran", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 04", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Evaluar las consecuencias de la Segunda Guerra Mundial, considerando el surgimiento de Estados Unidos y", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 07", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Evaluar cómo la participación de nuevos actores sociales y la expansión de la cultura de masas a", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 08", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Analizar la Guerra Fría como la confrontación ideológica de dos proyectos antagónicos que, bajo la", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 10", semestre: "S1", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Caracterizar el contexto de movilización social en América Latina como un escenario de tensión", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 11", semestre: "S1", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Analizar los principales procesos que marcaron el fin de la Guerra Fría, considerando la crisis de la", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 12", semestre: "S1", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Caracterizar la extendida pobreza y precariedad de la sociedad chilena de mediados de siglo (magros", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 15", semestre: "S1", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Analizar y comparar críticamente distintas interpretaciones historiográficas sobre el golpe de Estado de", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 16", semestre: "S2", unidad: "Módulo 3", semanas: "Sem. 16–21", titulo: "Explicar que durante la dictadura militar se suprimió́ el Estado de Derecho y se violaron", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 17", semestre: "S2", unidad: "Módulo 3", semanas: "Sem. 16–21", titulo: "Caracterizar el modelo económico neoliberal implementado en Chile durante el régimen o dictadura", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 19", semestre: "S2", unidad: "Módulo 3", semanas: "Sem. 16–21", titulo: "Explicar los factores que incidieron en el proceso de recuperación de la democracia durante la década de", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 20", semestre: "S2", unidad: "Módulo 4", semanas: "Sem. 22–27", titulo: "Analizar la transición a la democracia como un proceso marcado por el plebiscito de 1988, la búsqueda de", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 22", semestre: "S2", unidad: "Módulo 4", semanas: "Sem. 22–27", titulo: "Analizar el concepto de Derechos Humanos, considerando características como su universalidad", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 25", semestre: "S2", unidad: "Módulo 4", semanas: "Sem. 22–27", titulo: "Reconocer la diversidad inherente a las sociedades como manifestación de la libertad y de la dignidad", nucleoExamen: true, estado: "pendiente" },
+    ],
+  },
+  {
+    slug: "ingles",
+    nombre: "Inglés",
+    oas: [
+      { oaCodigo: "OA 9", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Demostrar comprensión de ideas generales e información explícita en textos adaptados y auténticos", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 10", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Demostrar comprensión de textos no literarios (como descripciones, artículos de revistas", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 13", semestre: "S2", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Escribir historias e información relevante, usando recursos multimodales que refuercen el mensaje en", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 16", semestre: "S2", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Demostrar conocimiento y uso del lenguaje en sus textos escritos por medio de las siguientes funciones", nucleoExamen: true, estado: "pendiente" },
+    ],
+  },
+];
+
 // Malla curada de 6.º Básico: cada guía publicada agrega su oaId y pasa a "listo".
 const MALLA_6B_CURADA: AsignaturaJson[] = [
   {
