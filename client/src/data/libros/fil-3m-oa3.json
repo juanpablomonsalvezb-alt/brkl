@@ -1,0 +1,182 @@
+{
+  "id": "fil-3m-oa3",
+  "oaId": "fil-3m-oa3",
+  "curso": "3.º Medio",
+  "asignatura": "Filosofía",
+  "capituloEtiqueta": "OA 3 · Módulo 1 · Origen y Sentido de la Filosofía",
+  "fuenteMineduc": "Referencia curricular: manual escolar de Filosofía para enseñanza media superior (Mineduc / SM y Santillana), guías docentes y temario oficial de exámenes libres. Redacción, diálogos y actividades de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Portada de la guía",
+      "subtituloIndice": "Portada",
+      "textoVoz": "Portada de la guía. Analizar los problemas centrales de la ontología comparando posturas clásicas y contemporáneas sobre qué es lo real..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "3",
+          "etiquetaUnidad": "Módulo 1 · Origen y Sentido de la Filosofía · OA 3",
+          "titulo": "Ontología: El Ser y Qué Existe"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "¿Todo lo que percibimos existe tal como se muestra? ¿Somos la misma persona pese a cambiar cada año? Estas preguntas pertenecen a la ontología, la rama de la filosofía que estudia el ser y la estructura de la realidad."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En esta guía recorrerás debates clásicos desde Heráclito, Parménides y Platón hasta la pregunta actual por lo real en la era de los entornos virtuales."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Meta de aprendizaje",
+          "parrafos": [
+            "Distinguirás apariencia y realidad, permanencia y cambio, y analizarás problemas ontológicos aplicados al presente."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Permanencia frente a cambio",
+      "subtituloIndice": "Concepto",
+      "textoVoz": "Permanencia frente a cambio. Módulo 1 · Origen y Sentido de la Filosofía.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Permanencia frente a cambio"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Grandes posiciones ontológicas clásicas"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Filósofo",
+            "Tesis sobre la realidad",
+            "Imagen o concepto clave"
+          ],
+          "filas": [
+            [
+              "Heráclito",
+              "La realidad está en devenir y cambio constante",
+              "Nadie se baña dos veces en el mismo río"
+            ],
+            [
+              "Parménides",
+              "El ser verdadero es uno, eterno e inmutable",
+              "Los sentidos engañan al mostrar cambio"
+            ],
+            [
+              "Platón",
+              "Distingue mundo sensible (cambiante) y mundo inteligible (Ideas)",
+              "Alegoría de la caverna"
+            ],
+            [
+              "Aristóteles",
+              "Lo real es la sustancia concreta (materia y forma unidas)",
+              "Hilemorfismo y cambio de potencia a acto"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Ejemplo guiado: analizar un dilema ontológico",
+      "subtituloIndice": "Ejemplo",
+      "textoVoz": "Ejemplo guiado: analizar un dilema ontológico. Módulo 1 · Origen y Sentido de la Filosofía.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejemplo guiado: analizar un dilema ontológico"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "La paradoja del barco de Teseo",
+          "enunciado": "Si a un barco antiguo se le reemplazan gradualmente todas sus tablas hasta que no queda ninguna original, ¿sigue siendo el mismo barco?",
+          "pasos": [
+            "Paso 1: Identifica el problema ontológico: la identidad a través del cambio.",
+            "Paso 2: Aplica la mirada de Heráclito: todo fluye; la identidad es una forma en transformación.",
+            "Paso 3: Aplica el criterio aristotélico de forma y función: la continuidad de su estructura y propósito sostiene su identidad pese al recambio material.",
+            "Conclusión: La ontología clarifica qué criterios usamos para decir que algo 'es' o 'permanece siendo lo mismo'."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Realidad física y realidad virtual hoy",
+      "subtituloIndice": "Concepto",
+      "textoVoz": "Realidad física y realidad virtual hoy. Módulo 1 · Origen y Sentido de la Filosofía.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Realidad física y realidad virtual hoy"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Hoy convivimos con avatares, monedas digitales y relaciones mediadas por pantallas. Aunque no tengan peso físico, producen efectos reales en emociones, leyes y economía, renovando la vieja pregunta sobre qué grados de realidad existen."
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Ontología y vida cotidiana",
+          "parrafos": [
+            "Distinguir entre lo ilusorio y lo real no es un juego abstracto: define cómo valoramos experiencias, vínculos y verdad."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Práctica ontológica",
+      "subtituloIndice": "Practica",
+      "textoVoz": "Práctica ontológica. Módulo 1 · Origen y Sentido de la Filosofía.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Práctica ontológica"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Interroga lo real"
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Desafío 1: Compara cómo explicarían Platón y Aristóteles qué hace que un árbol sea un árbol.",
+          "respuesta": "Orientación: Contrasta Ideas separadas frente a forma presente en la materia."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Desafío 2: Argumenta si una amistad desarrollada exclusivamente por internet es 'menos real' o simplemente 'otra forma de realidad'.",
+          "respuesta": "Orientación: Define primero qué criterios usas para llamar real a un vínculo."
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Cierre y vocabulario clave",
+      "subtituloIndice": "Cierre",
+      "textoVoz": "Cierre y vocabulario clave. Módulo 1 · Origen y Sentido de la Filosofía.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cierre y vocabulario clave"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Glosario ontológico"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Ontología: disciplina filosófica que estudia el ser y los modos de existencia.",
+            "Devenir: proceso continuo de cambio y transformación de las cosas.",
+            "Sustancia: en Aristóteles, ser concreto compuesto de materia y forma.",
+            "Alegoría de la caverna: relato platónico sobre el tránsito de la apariencia a la comprensión racional."
+          ]
+        }
+      ]
+    }
+  ]
+}

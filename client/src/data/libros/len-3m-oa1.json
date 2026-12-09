@@ -1,0 +1,205 @@
+{
+  "id": "len-3m-oa1",
+  "oaId": "len-3m-oa1",
+  "curso": "3.º Medio",
+  "asignatura": "Lengua y Literatura",
+  "capituloEtiqueta": "OA 1 · Módulo 1 · Interpretación Literaria y Crítica",
+  "fuenteMineduc": "Referencia curricular: manual escolar oficial para enseñanza media superior (Mineduc / SM), guías docentes y temario oficial de exámenes libres. Redacción, análisis y actividades de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Portada de la guía",
+      "subtituloIndice": "Portada",
+      "textoVoz": "Portada de la guía. Interpretar obras narrativas, líricas y dramáticas vinculando narrador, tiempo, símbolos y contexto histórico-cultural..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "1",
+          "etiquetaUnidad": "Módulo 1 · Interpretación Literaria y Crítica · OA 1",
+          "titulo": "Interpretación Literaria Fundamentada"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Interpretar una obra literaria no equivale a resumir qué ocurrió ni a emitir una impresión sin pruebas: consiste en proponer un sentido profundo y sostenerlo con marcas concretas del texto."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En esta guía aprenderás a relacionar decisiones estéticas (tipo de narrador, saltos temporales, figuras retóricas y símbolos) con los conflictos humanos y el contexto cultural de la obra."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Propósito",
+          "parrafos": [
+            "Formularás hipótesis interpretativas sólidas respaldadas por citas breves y análisis de recursos literarios."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Recursos literarios que construyen sentido",
+      "subtituloIndice": "Concepto",
+      "textoVoz": "Recursos literarios que construyen sentido. Módulo 1 · Interpretación Literaria y Crítica.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Recursos literarios que construyen sentido"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Claves para leer más allá de la trama"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Recurso",
+            "Qué observar",
+            "Efecto interpretativo"
+          ],
+          "filas": [
+            [
+              "Focalización y narrador",
+              "Quién percibe y desde qué distancia",
+              "Limita o amplía la empatía y la sospecha del lector"
+            ],
+            [
+              "Anacronías temporales",
+              "Analepsis (recuerdo) y prolepsis (anticipo)",
+              "Revela traumas, culpas o destinos inevitables"
+            ],
+            [
+              "Símbolos y motivos",
+              "Objetos, espacios o climas recurrentes",
+              "Condensa conflictos psicológicos o sociales"
+            ],
+            [
+              "Intertextualidad",
+              "Diálogo con mitos u otras obras previas",
+              "Reinterpreta tradiciones desde un presente crítico"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Ejemplo guiado: construir una interpretación",
+      "subtituloIndice": "Ejemplo",
+      "textoVoz": "Ejemplo guiado: construir una interpretación. Módulo 1 · Interpretación Literaria y Crítica.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejemplo guiado: construir una interpretación"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "De la observación textual a la tesis interpretativa",
+          "enunciado": "En un relato breve, un personaje anciano repara relojes detenidos mientras la ciudad se moderniza aceleradamente y el narrador en primera persona repite tres veces la imagen del polvo acumulado.",
+          "pasos": [
+            "Paso 1: Identifica el motivo central: relojes detenidos y polvo persistente.",
+            "Paso 2: Relaciona el recurso con el conflicto: el reloj simboliza el deseo de detener un tiempo que lo margina.",
+            "Paso 3: Formula la tesis: 'La obsesión por arreglar relojes refleja la resistencia del protagonista frente al olvido social.'",
+            "Paso 4: Respalda con evidencia del texto (la repetición del polvo y la mirada íntima en primera persona).",
+            "Conclusión: Una interpretación clara une tesis, recurso literario y evidencia verificable."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Estructura de una respuesta interpretativa",
+      "subtituloIndice": "Concepto",
+      "textoVoz": "Estructura de una respuesta interpretativa. Módulo 1 · Interpretación Literaria y Crítica.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Estructura de una respuesta interpretativa"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "barras_comparacion",
+            "rotulo": "Componentes de un comentario literario sólido (escala 10)",
+            "pie": "Representación proporcional en escala de 10 unidades.",
+            "totalPartes": 10,
+            "barras": [
+              {
+                "etiqueta": "Tesis interpretativa clara",
+                "pintadas": 3,
+                "color": "primario"
+              },
+              {
+                "etiqueta": "Análisis de recursos y citas",
+                "pintadas": 4,
+                "color": "naranja"
+              },
+              {
+                "etiqueta": "Vínculo con contexto humano",
+                "pintadas": 3,
+                "color": "primario"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Evita el simple resumen",
+          "parrafos": [
+            "Contar qué hizo cada personaje solo describe la superficie. Pregúntate siempre por qué el autor eligió esa voz, ese orden o esa metáfora."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Práctica guiada",
+      "subtituloIndice": "Practica",
+      "textoVoz": "Práctica guiada. Módulo 1 · Interpretación Literaria y Crítica.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Práctica guiada"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Ejercita tu análisis"
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Desafío 1: Explica qué efecto distinto produce narrar una injusticia desde un testigo lejano frente a un narrador protagonista.",
+          "respuesta": "Orientación: Compara distancia emocional y acceso a pensamientos internos."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Desafío 2: Señala cómo una analepsis (salto al pasado) puede resignificar una decisión que parecía fría en el presente.",
+          "respuesta": "Orientación: Piensa en qué información oculta revela el recuerdo."
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Cierre y vocabulario clave",
+      "subtituloIndice": "Cierre",
+      "textoVoz": "Cierre y vocabulario clave. Módulo 1 · Interpretación Literaria y Crítica.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cierre y vocabulario clave"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Glosario literario"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Focalización: ángulo de percepción desde el cual se filtra lo narrado.",
+            "Analepsis: interrupción del orden cronológico para evocar un hecho pasado.",
+            "Intertextualidad: relación explícita o implícita entre dos o más textos.",
+            "Tesis interpretativa: afirmación discutible y fundamentada sobre el sentido de una obra."
+          ]
+        }
+      ]
+    }
+  ]
+}

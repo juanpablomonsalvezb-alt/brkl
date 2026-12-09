@@ -1,0 +1,210 @@
+{
+  "id": "len-3m-oa3",
+  "oaId": "len-3m-oa3",
+  "curso": "3.º Medio",
+  "asignatura": "Lengua y Literatura",
+  "capituloEtiqueta": "OA 3 · Módulo 1 · Interpretación Literaria y Crítica",
+  "fuenteMineduc": "Referencia curricular: manual escolar oficial para enseñanza media superior (Mineduc / SM), guías docentes y temario oficial de exámenes libres. Redacción, análisis y actividades de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Portada de la guía",
+      "subtituloIndice": "Portada",
+      "textoVoz": "Portada de la guía. Distinguir tesis, argumentos, recursos persuasivos, calidad de fuentes y posibles falacias en textos no literarios..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "3",
+          "etiquetaUnidad": "Módulo 1 · Interpretación Literaria y Crítica · OA 3",
+          "titulo": "Lectura Crítica de Géneros No Literarios"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Cada día leemos columnas de opinión, editoriales, informes científicos y reportajes que buscan informarnos o convencernos. Leer críticamente exige revisar qué sostiene el emisor, qué pruebas ofrece y qué deja fuera."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En esta guía aprenderás a desarmar la estructura argumentativa de un texto no literario y a detectar sesgos, recursos retóricos y falacias frecuentes."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Meta de aprendizaje",
+          "parrafos": [
+            "Evaluarás la solidez de los argumentos, la confiabilidad de las fuentes y la intención comunicativa en textos públicos."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Anatomía del texto argumentativo",
+      "subtituloIndice": "Concepto",
+      "textoVoz": "Anatomía del texto argumentativo. Módulo 1 · Interpretación Literaria y Crítica.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Anatomía del texto argumentativo"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Piezas clave para evaluar un discurso"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Elemento",
+            "Pregunta guía",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              "Tesis",
+              "¿Qué postura defiende el autor?",
+              "El transporte público nocturno debe ampliarse."
+            ],
+            [
+              "Base y garantía",
+              "¿Qué razones y principios la sostienen?",
+              "Reduce accidentes y favorece a trabajadores por turnos."
+            ],
+            [
+              "Respaldo",
+              "¿Qué datos, estudios o cifras la prueban?",
+              "Estadísticas municipales de movilidad nocturna."
+            ],
+            [
+              "Contraargumento",
+              "¿Qué objeción anticipa y refuta?",
+              "El costo operativo se compensa con menor congestión."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Detectar falacias y sesgos persuasivos",
+      "subtituloIndice": "Concepto",
+      "textoVoz": "Detectar falacias y sesgos persuasivos. Módulo 1 · Interpretación Literaria y Crítica.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Detectar falacias y sesgos persuasivos"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Una falacia es un razonamiento aparentemente convincente pero lógicamente inválido. Reconocerlas te protege frente a manipulaciones en debates públicos y medios."
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Falacias comunes en el debate público"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Falacia",
+            "En qué consiste",
+            "Cómo identificarla"
+          ],
+          "filas": [
+            [
+              "Ad hominem",
+              "Ataca a la persona en vez de refutar su idea",
+              "'Su propuesta no sirve porque es muy joven.'"
+            ],
+            [
+              "Falso dilema",
+              "Reduce un problema complejo a dos extremos",
+              "'O prohíbes toda tecnología o pierdes la educación.'"
+            ],
+            [
+              "Generalización apresurada",
+              "Concluye una regla general desde pocos casos",
+              "'Conocí dos buses atrasados; todo el sistema falla.'"
+            ],
+            [
+              "Apelación a la autoridad",
+              "Cita una figura famosa fuera de su especialidad",
+              "'Un actor famoso dice que esa dieta cura todo.'"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Ejemplo guiado: auditar una columna",
+      "subtituloIndice": "Ejemplo",
+      "textoVoz": "Ejemplo guiado: auditar una columna. Módulo 1 · Interpretación Literaria y Crítica.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejemplo guiado: auditar una columna"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Evaluar respaldo y sesgo en un texto de opinión",
+          "enunciado": "Una columna afirma: 'Las bibliotecas físicas están muertas porque nadie menor de veinte años lee papel; los datos sobran cuando basta mirar el metro'.",
+          "pasos": [
+            "Paso 1: Identifica la tesis: las bibliotecas físicas serían obsoletas.",
+            "Paso 2: Evalúa el respaldo: no cita cifras ni encuestas, solo una observación casual.",
+            "Paso 3: Detecta la falacia: generalización apresurada y desprecio por evidencia verificable.",
+            "Paso 4: Formula una crítica fundamentada exigiendo estadísticas reales de préstamos y uso comunitario.",
+            "Conclusión: La postura carece de respaldo verificable y confunde impresión personal con evidencia."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Práctica de lectura crítica",
+      "subtituloIndice": "Practica",
+      "textoVoz": "Práctica de lectura crítica. Módulo 1 · Interpretación Literaria y Crítica.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Práctica de lectura crítica"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Aplica criterios críticos"
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Desafío 1: Identifica qué falacia aparece en: 'Si no apruebas esta reforma tal como está, demuestras que no te importa el país'.",
+          "respuesta": "Orientación: Observa si reduce el debate a solo dos opciones extremas."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Desafío 2: Propón dos criterios concretos para verificar si una cifra citada en un reportaje es confiable.",
+          "respuesta": "Orientación: Considera origen del estudio, fecha y metodología."
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Cierre y vocabulario clave",
+      "subtituloIndice": "Cierre",
+      "textoVoz": "Cierre y vocabulario clave. Módulo 1 · Interpretación Literaria y Crítica.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cierre y vocabulario clave"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Conceptos clave"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Respaldo: evidencia empírica, cifra o estudio que valida una razón.",
+            "Sesgo: inclinación sistemática que selecciona solo datos favorables a una postura.",
+            "Falacia: error de razonamiento con apariencia de argumento válido.",
+            "Contraargumentación: examen honesto de objeciones contrarias para fortalecer la tesis."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "id": "fil-3m-oa1",
+  "oaId": "fil-3m-oa1",
+  "curso": "3.º Medio",
+  "asignatura": "Filosofía",
+  "capituloEtiqueta": "OA 1 · Módulo 1 · Origen y Sentido de la Filosofía",
+  "fuenteMineduc": "Referencia curricular: manual escolar de Filosofía para enseñanza media superior (Mineduc / SM y Santillana), guías docentes y temario oficial de exámenes libres. Redacción, diálogos y actividades de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Portada de la guía",
+      "subtituloIndice": "Portada",
+      "textoVoz": "Portada de la guía. Distinguir preguntas filosóficas de preguntas empíricas o cotidianas, reconociendo el asombro y la actitud crítica como motores del pensar..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "1",
+          "etiquetaUnidad": "Módulo 1 · Origen y Sentido de la Filosofía · OA 1",
+          "titulo": "El Asombro y el Quehacer Filosófico"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Filosofar comienza cuando dejamos de dar por obvio lo que nos rodea. Ya en la Grecia antigua, Platón y Aristóteles observaron que el asombro ante el mundo y nuestra propia existencia impulsa las preguntas más profundas."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En esta guía comprenderás qué distingue a una pregunta filosófica, por qué la filosofía dialoga con las ciencias y la vida cotidiana, y cómo se cultiva una actitud crítica y rigurosa."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Propósito",
+          "parrafos": [
+            "Reconocerás los rasgos del quehacer filosófico (asombro, duda, universalidad y argumentación) y diferenciarás preguntas filosóficas de consultas meramente fácticas."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Qué caracteriza a una pregunta filosófica",
+      "subtituloIndice": "Concepto",
+      "textoVoz": "Qué caracteriza a una pregunta filosófica. Módulo 1 · Origen y Sentido de la Filosofía.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Qué caracteriza a una pregunta filosófica"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Comparación de tipos de preguntas"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Tipo de pregunta",
+            "Cómo se responde",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              "Cotidiana / práctica",
+              "Con un dato inmediato o decisión puntual",
+              "¿A qué hora pasa el próximo bus?"
+            ],
+            [
+              "Científica / empírica",
+              "Con medición, experimento y observación",
+              "¿A qué temperatura hierve el agua en altura?"
+            ],
+            [
+              "Filosófica",
+              "Con análisis conceptual, crítica y argumentos",
+              "¿Qué hace justa a una ley o valiosa a una vida?"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Las preguntas filosóficas son abiertas (no se cierran con una sola medición), radicales (indagan los fundamentos últimos) y universales (involucran la experiencia humana más allá de un caso aislado)."
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Orígenes del filosofar: asombro, duda y situaciones límite",
+      "subtituloIndice": "Concepto",
+      "textoVoz": "Orígenes del filosofar: asombro, duda y situaciones límite. Módulo 1 · Origen y Sentido de la Filosofía.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Orígenes del filosofar: asombro, duda y situaciones límite"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Karl Jaspers identificó tres fuentes permanentes de la filosofía: el asombro frente a la realidad (como destacaron Platón y Aristóteles), la duda metódica que examina nuestras certezas (como impulsó Descartes) y las situaciones límite como el dolor, la libertad o la finitud humana."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "barras_comparacion",
+            "rotulo": "Pilares del ejercicio filosófico (escala 12)",
+            "pie": "Representación proporcional en escala de 12 unidades.",
+            "totalPartes": 12,
+            "barras": [
+              {
+                "etiqueta": "Asombro y pregunta",
+                "pintadas": 4,
+                "color": "primario"
+              },
+              {
+                "etiqueta": "Duda y examen crítico",
+                "pintadas": 4,
+                "color": "naranja"
+              },
+              {
+                "etiqueta": "Diálogo argumentado",
+                "pintadas": 4,
+                "color": "primario"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Ejemplo guiado: transformar un tema en pregunta filosófica",
+      "subtituloIndice": "Ejemplo",
+      "textoVoz": "Ejemplo guiado: transformar un tema en pregunta filosófica. Módulo 1 · Origen y Sentido de la Filosofía.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejemplo guiado: transformar un tema en pregunta filosófica"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "De dato tecnológico a problema filosófico",
+          "enunciado": "Tema: uso de algoritmos que recomiendan qué música escuchar y qué noticias leer.",
+          "pasos": [
+            "Paso 1: Pregunta fáctica (no filosófica): '¿Cuántas horas al día usan redes los jóvenes?'",
+            "Paso 2: Eleva el foco hacia el fundamento humano (libertad y autonomía).",
+            "Paso 3: Formula la pregunta filosófica: '¿Seguimos eligiendo libremente cuando un algoritmo moldea de antemano nuestros deseos?'",
+            "Conclusión: La pregunta filosófica interroga el sentido de la libertad y exige argumentos conceptuales."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Práctica reflexiva",
+      "subtituloIndice": "Practica",
+      "textoVoz": "Práctica reflexiva. Módulo 1 · Origen y Sentido de la Filosofía.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Práctica reflexiva"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Ejercita el asombro crítico"
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Desafío 1: Explica por qué la filosofía no busca 'ganar una pelea' sino examinar razones junto a otros.",
+          "respuesta": "Orientación: Recuerda el sentido del diálogo socrático y la búsqueda de verdad."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Desafío 2: Formula una pregunta filosófica a partir de la existencia de la inteligencia artificial.",
+          "respuesta": "Orientación: Puedes indagar sobre conciencia, creatividad o responsabilidad moral."
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Cierre y vocabulario clave",
+      "subtituloIndice": "Cierre",
+      "textoVoz": "Cierre y vocabulario clave. Módulo 1 · Origen y Sentido de la Filosofía.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cierre y vocabulario clave"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Conceptos clave"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Asombro: capacidad de admirarse y cuestionar lo que parece habitual.",
+            "Duda metódica: suspensión provisional de creencias para examinar su fundamento.",
+            "Mayéutica: método socrático que ayuda a descubrir ideas mediante preguntas guiadas.",
+            "Situación límite: experiencia inevitable de la existencia que despierta reflexión profunda."
+          ]
+        }
+      ]
+    }
+  ]
+}

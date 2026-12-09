@@ -1,0 +1,208 @@
+{
+  "id": "len-3m-oa6",
+  "oaId": "len-3m-oa6",
+  "curso": "3.º Medio",
+  "asignatura": "Lengua y Literatura",
+  "capituloEtiqueta": "OA 6 · Módulo 2 · Comunidades Digitales y Escritura",
+  "fuenteMineduc": "Referencia curricular: manual escolar oficial para enseñanza media superior (Mineduc / SM), guías docentes y temario oficial de exámenes libres. Redacción, análisis y actividades de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Portada de la guía",
+      "subtituloIndice": "Portada",
+      "textoVoz": "Portada de la guía. Planificar, redactar y revisar ensayos breves o comentarios críticos con progresión temática, conectores precisos y registro apropiado..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "6",
+          "etiquetaUnidad": "Módulo 2 · Comunidades Digitales y Escritura · OA 6",
+          "titulo": "Producción de Textos Coherentes y Cohesionados"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Comunicar con claridad una interpretación literaria o una postura frente a un dilema social requiere dominar la escritura como proceso: planificar antes de escribir, organizar párrafos con cohesión y revisar con ojo crítico."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En esta guía trabajarás herramientas concretas para pasar de ideas sueltas a un texto claro, convincente y bien editado."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Meta de aprendizaje",
+          "parrafos": [
+            "Estructurarás textos analíticos con introducción, desarrollo argumentado y conclusión, empleando mecanismos de cohesión y citas adecuadas."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Coherencia y cohesión textual",
+      "subtituloIndice": "Concepto",
+      "textoVoz": "Coherencia y cohesión textual. Módulo 2 · Comunidades Digitales y Escritura.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Coherencia y cohesión textual"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La coherencia asegura que todas las ideas respondan a un propósito común sin contradecirse y avancen lógicamente (progresión temática). La cohesión entrega las piezas lingüísticas que enlazan oraciones y párrafos: conectores, pronombres y sinónimos que evitan repeticiones torpes."
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Mecanismos esenciales de cohesión"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Mecanismo",
+            "Función",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              "Correferencia",
+              "Retoma un referente sin repetir la misma palabra",
+              "La autora plantea... Ella sostiene... Su ensayo demuestra..."
+            ],
+            [
+              "Conectores causales",
+              "Explican motivos o causas",
+              "Debido a que, puesto que, dado que"
+            ],
+            [
+              "Conectores concesivos",
+              "Reconocen una objeción sin perder la tesis",
+              "Aunque, si bien, a pesar de que"
+            ],
+            [
+              "Conectores conclusivos",
+              "Sintetizan el cierre argumentativo",
+              "Por consiguiente, en síntesis, en definitiva"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Ejemplo guiado: planificar y mejorar un párrafo",
+      "subtituloIndice": "Ejemplo",
+      "textoVoz": "Ejemplo guiado: planificar y mejorar un párrafo. Módulo 2 · Comunidades Digitales y Escritura.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejemplo guiado: planificar y mejorar un párrafo"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "De borrador desordenado a párrafo cohesionado",
+          "enunciado": "Borrador inicial: 'Las áreas verdes son buenas. Hacen bajar el calor. También la gente camina más. Las ciudades deben poner árboles.'",
+          "pasos": [
+            "Paso 1: Define la oración guía con tesis clara (Las áreas verdes urbanas cumplen un rol climático y sanitario clave).",
+            "Paso 2: Conecta causas y beneficios con marcadores precisos ('Por una parte, reducen las islas de calor; por otra, incentivan la caminata cotidiana').",
+            "Paso 3: Agrega cierre propositivo ('En consecuencia, invertir en arbolado público constituye una prioridad de salud urbana').",
+            "Conclusión: El texto gana fluidez, precisión léxica y fuerza persuasiva sin perder claridad."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Ciclo de escritura y revisión",
+      "subtituloIndice": "Concepto",
+      "textoVoz": "Ciclo de escritura y revisión. Módulo 2 · Comunidades Digitales y Escritura.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ciclo de escritura y revisión"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "barras_comparacion",
+            "rotulo": "Distribución recomendada del tiempo al escribir un ensayo breve (escala 10)",
+            "pie": "Representación proporcional en escala de 10 unidades.",
+            "totalPartes": 10,
+            "barras": [
+              {
+                "etiqueta": "Planificación y esquema",
+                "pintadas": 3,
+                "color": "primario"
+              },
+              {
+                "etiqueta": "Redacción del borrador",
+                "pintadas": 4,
+                "color": "naranja"
+              },
+              {
+                "etiqueta": "Revisión y edición final",
+                "pintadas": 3,
+                "color": "primario"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Regla de oro al revisar",
+          "parrafos": [
+            "Lee tu texto en voz alta: donde te falta aire suele faltar un punto seguido; donde tropieza el sentido suele faltar un conector preciso."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Práctica de producción textual",
+      "subtituloIndice": "Practica",
+      "textoVoz": "Práctica de producción textual. Módulo 2 · Comunidades Digitales y Escritura.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Práctica de producción textual"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Edita y fortalece textos"
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Desafío 1: Une estas dos ideas con un conector concesivo adecuado: 'La inteligencia artificial agiliza búsquedas' / 'No reemplaza el criterio humano para verificar fuentes'.",
+          "respuesta": "Orientación: Prueba iniciar con 'Si bien...' o 'Aunque...'."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Desafío 2: Propón un esquema de tres párrafos (introducción, desarrollo y cierre) para defender la importancia de los clubes de lectura juveniles.",
+          "respuesta": "Orientación: Anota una sola idea central por párrafo."
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Cierre y vocabulario clave",
+      "subtituloIndice": "Cierre",
+      "textoVoz": "Cierre y vocabulario clave. Módulo 2 · Comunidades Digitales y Escritura.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cierre y vocabulario clave"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Conceptos clave"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Progresión temática: avance ordenado que combina información conocida con aportes nuevos.",
+            "Correferencia: sustitución léxica o pronominal que evita repeticiones innecesarias.",
+            "Registro formal: selección vocabular precisa y sintaxis cuidada acorde a contextos académicos.",
+            "Reescritura: mejora profunda de estructura y claridad tras revisar el borrador."
+          ]
+        }
+      ]
+    }
+  ]
+}

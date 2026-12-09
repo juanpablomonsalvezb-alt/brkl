@@ -1,0 +1,201 @@
+{
+  "id": "edc-3m-oa4",
+  "oaId": "edc-3m-oa4",
+  "curso": "3.º Medio",
+  "asignatura": "Educación Ciudadana",
+  "capituloEtiqueta": "OA 4 · Módulo 1 · Democracia, Justicia y Estado",
+  "fuenteMineduc": "Referencia curricular: manual escolar de Educación Ciudadana para enseñanza media superior (Mineduc / SM) y temario oficial de exámenes libres. Redacción, casos y actividades de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Portada de la guía",
+      "subtituloIndice": "Portada",
+      "textoVoz": "Portada de la guía. Comprender el rol económico del Estado, tipos de impuestos, fallas de mercado y financiamiento de bienes públicos..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "4",
+          "etiquetaUnidad": "Módulo 1 · Democracia, Justicia y Estado · OA 4",
+          "titulo": "Estado, Mercado y Políticas Públicas"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "¿Qué debe proveer el mercado y qué corresponde regular o financiar al Estado? Ese debate atraviesa decisiones cotidianas sobre salud, transporte, pensiones, salarios mínimos y protección ambiental."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En esta guía analizarás cómo interactúan Estado y mercado, cómo se financian las políticas públicas mediante impuestos y qué significa corregir fallas de mercado."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Propósito",
+          "parrafos": [
+            "Evaluarás argumentos económicos sobre impuestos, regulación de monopolios y provisión de bienes públicos con enfoque ciudadano."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Roles económicos del Estado en una economía mixta",
+      "subtituloIndice": "Concepto",
+      "textoVoz": "Roles económicos del Estado en una economía mixta. Módulo 1 · Democracia, Justicia y Estado.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Roles económicos del Estado en una economía mixta"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Funciones económicas estatales clave"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Función",
+            "Problema que aborda",
+            "Ejemplo en Chile"
+          ],
+          "filas": [
+            [
+              "Regulación",
+              "Monopolios, colusión o externalidades negativas",
+              "Fiscalía Nacional Económica y normas ambientales"
+            ],
+            [
+              "Provisión de bienes públicos",
+              "Servicios esenciales que el mercado no cubre universalmente",
+              "Alumbrado, infraestructura vial, escuelas públicas"
+            ],
+            [
+              "Redistribución",
+              "Desigualdad de ingresos y vulnerabilidad social",
+              "Subsidios focalizados, pensiones garantizadas"
+            ],
+            [
+              "Estabilidad macroeconómica",
+              "Inflación y ciclos económicos bruscos",
+              "Autonomía del Banco Central y regla fiscal"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Impuestos y presupuesto público",
+      "subtituloIndice": "Concepto",
+      "textoVoz": "Impuestos y presupuesto público. Módulo 1 · Democracia, Justicia y Estado.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Impuestos y presupuesto público"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El Estado financia hospitales, escuelas, seguridad e infraestructura principalmente mediante tributos. Los impuestos directos (como el impuesto a la renta) gravan ingresos o patrimonio y suelen ser progresivos (quien gana más aporta una tasa mayor); los impuestos indirectos (como el IVA del 19%) gravan el consumo de bienes y servicios."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "barras_comparacion",
+            "rotulo": "Esquema simplificado de instrumentos de política pública (escala 12)",
+            "pie": "Representación proporcional en escala de 12 unidades.",
+            "totalPartes": 12,
+            "barras": [
+              {
+                "etiqueta": "Recaudación tributaria",
+                "pintadas": 4,
+                "color": "primario"
+              },
+              {
+                "etiqueta": "Inversión social e infraestructura",
+                "pintadas": 5,
+                "color": "naranja"
+              },
+              {
+                "etiqueta": "Regulación y fiscalización",
+                "pintadas": 3,
+                "color": "primario"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Ejemplo guiado: externalidad negativa",
+      "subtituloIndice": "Ejemplo",
+      "textoVoz": "Ejemplo guiado: externalidad negativa. Módulo 1 · Democracia, Justicia y Estado.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejemplo guiado: externalidad negativa"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Analizar una falla de mercado ambiental",
+          "enunciado": "Una industria abarata sus costos descargando humo sin filtros, generando enfermedades respiratorias en el barrio vecino.",
+          "pasos": [
+            "Paso 1: Identifica la falla de mercado: externalidad negativa (un tercero paga un costo que no está en el precio del producto).",
+            "Paso 2: Evalúa herramientas estatales: norma de emisión máxima, fiscalización o impuesto verde por tonelada emitida.",
+            "Paso 3: Concluye: la regulación incentiva tecnologías limpias y protege la salud pública.",
+            "Conclusión: Corregir externalidades alinea el incentivo económico con el bienestar colectivo."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Práctica económica ciudadana",
+      "subtituloIndice": "Practica",
+      "textoVoz": "Práctica económica ciudadana. Módulo 1 · Democracia, Justicia y Estado.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Práctica económica ciudadana"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Evalúa políticas públicas"
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Desafío 1: Explica la diferencia entre un impuesto progresivo y uno regresivo en relación con el ingreso familiar.",
+          "respuesta": "Orientación: Compara el porcentaje del ingreso que paga una familia de bajos ingresos frente a una de altos ingresos."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Desafío 2: Señala por qué la colusión entre empresas perjudica a los consumidores y cómo actúa la institucionalidad frente a ella.",
+          "respuesta": "Orientación: Piensa en competencia real, precios artificiales y sanciones."
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Cierre y vocabulario clave",
+      "subtituloIndice": "Cierre",
+      "textoVoz": "Cierre y vocabulario clave. Módulo 1 · Democracia, Justicia y Estado.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cierre y vocabulario clave"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Conceptos clave"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Economía mixta: sistema que combina iniciativa privada con regulación y provisión pública estatal.",
+            "Externalidad negativa: daño colateral de una actividad económica sobre terceros no compensados.",
+            "Impuesto progresivo: tributo cuya tasa aumenta conforme crece el nivel de ingresos.",
+            "Colusión: acuerdo ilegal entre competidores para fijar precios o repartirse el mercado."
+          ]
+        }
+      ]
+    }
+  ]
+}

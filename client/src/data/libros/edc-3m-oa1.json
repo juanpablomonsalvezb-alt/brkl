@@ -1,0 +1,159 @@
+{
+  "id": "edc-3m-oa1",
+  "oaId": "edc-3m-oa1",
+  "curso": "3.º Medio",
+  "asignatura": "Educación Ciudadana",
+  "capituloEtiqueta": "OA 1 · Módulo 1 · Democracia, Justicia y Estado",
+  "fuenteMineduc": "Referencia curricular: manual escolar de Educación Ciudadana para enseñanza media superior (Mineduc / SM) y temario oficial de exámenes libres. Redacción, casos y actividades de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Portada de la guía",
+      "subtituloIndice": "Portada",
+      "textoVoz": "Portada de la guía. Reconocer soberanía popular, separación de poderes, pluralismo y ciudadanía activa frente a los desafíos actuales..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "1",
+          "etiquetaUnidad": "Módulo 1 · Democracia, Justicia y Estado · OA 1",
+          "titulo": "Democracia, Estado de Derecho y Ciudadanía"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La democracia va mucho más allá de emitir un voto cada cuatro años: implica límites al poder mediante la ley, respeto por las minorías, elecciones competitivas y ciudadanos informados capaces de deliberar."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En esta guía estudiarás los atributos esenciales del régimen democrático y los riesgos que hoy lo tensionan, como la desafección política y la desinformación."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Propósito",
+          "parrafos": [
+            "Distinguirás los atributos de la democracia, la separación de poderes del Estado y las dimensiones civil, política y social de la ciudadanía."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Atributos fundamentales de la democracia",
+      "subtituloIndice": "Concepto",
+      "textoVoz": "Atributos fundamentales de la democracia. Módulo 1 · Democracia, Justicia y Estado.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Atributos fundamentales de la democracia"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Pilares del régimen democrático"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Atributo",
+            "Qué garantiza",
+            "Ejemplo concreto"
+          ],
+          "filas": [
+            [
+              "Soberanía popular",
+              "El poder reside en la ciudadanía",
+              "Elecciones periódicas, libres e informadas"
+            ],
+            [
+              "Estado de derecho",
+              "Gobernantes y ciudadanos se someten a la ley",
+              "Control constitucional y tribunales independientes"
+            ],
+            [
+              "Separación de poderes",
+              "Evita la concentración abusiva de autoridad",
+              "Ejecutivo, Legislativo y Judicial con contrapesos"
+            ],
+            [
+              "Pluralismo",
+              "Convivencia pacífica de ideas y partidos diversos",
+              "Libertad de asociación y de prensa"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Ejemplo guiado: evaluar un conflicto institucional",
+      "subtituloIndice": "Ejemplo",
+      "textoVoz": "Ejemplo guiado: evaluar un conflicto institucional. Módulo 1 · Democracia, Justicia y Estado.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejemplo guiado: evaluar un conflicto institucional"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Contrapesos en acción",
+          "enunciado": "Un gobierno propone una medida administrativa que excede las facultades que le entrega la ley. ¿Qué principios democráticos actúan para corregirlo?",
+          "pasos": [
+            "Paso 1: Actúa el principio de legalidad (Estado de derecho): ninguna autoridad puede actuar fuera de la Constitución y las leyes.",
+            "Paso 2: Opera la separación de poderes: Contraloría o tribunales independientes revisan la legalidad del acto.",
+            "Paso 3: La ciudadanía y la prensa libre ejercen control público y rendición de cuentas.",
+            "Conclusión: Los frenos y contrapesos protegen los derechos ciudadanos frente a eventuales abusos de poder."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Práctica ciudadana",
+      "subtituloIndice": "Practica",
+      "textoVoz": "Práctica ciudadana. Módulo 1 · Democracia, Justicia y Estado.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Práctica ciudadana"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Analiza la democracia actual"
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Desafío 1: Explica por qué el pluralismo exige proteger los derechos de las minorías aunque exista una mayoría electoral.",
+          "respuesta": "Orientación: Piensa en la diferencia entre democracia constitucional y tiranía de la mayoría."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Desafío 2: Señala dos causas que explican la baja participación electoral juvenil y una medida para fortalecerla.",
+          "respuesta": "Orientación: Considera educación cívica, confianza institucional y canales locales."
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Cierre y vocabulario clave",
+      "subtituloIndice": "Cierre",
+      "textoVoz": "Cierre y vocabulario clave. Módulo 1 · Democracia, Justicia y Estado.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cierre y vocabulario clave"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Conceptos clave"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Estado de derecho: sujeción estricta de toda autoridad y persona al marco jurídico vigente.",
+            "Contrapesos institucionales: mecanismos de control recíproco entre los poderes públicos.",
+            "Probidad: ejercicio honesto y transparente de la función pública orientado al interés general.",
+            "Pluralismo político: reconocimiento legítimo de distintas visiones de sociedad en competencia pacífica."
+          ]
+        }
+      ]
+    }
+  ]
+}

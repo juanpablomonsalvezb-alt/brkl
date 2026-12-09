@@ -1,0 +1,163 @@
+{
+  "id": "edc-3m-oa5",
+  "oaId": "edc-3m-oa5",
+  "curso": "3.º Medio",
+  "asignatura": "Educación Ciudadana",
+  "capituloEtiqueta": "OA 5 · Módulo 2 · Derechos Humanos, Participación y Territorio",
+  "fuenteMineduc": "Referencia curricular: manual escolar de Educación Ciudadana para enseñanza media superior (Mineduc / SM) y temario oficial de exámenes libres. Redacción, casos y actividades de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Portada de la guía",
+      "subtituloIndice": "Portada",
+      "textoVoz": "Portada de la guía. Comprender las características de los derechos humanos, su evolución histórica y los organismos encargados de protegerlos..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "5",
+          "etiquetaUnidad": "Módulo 2 · Derechos Humanos, Participación y Territorio · OA 5",
+          "titulo": "Derechos Humanos: Reconocimiento y Exigibilidad"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Tras las atrocidades de la Segunda Guerra Mundial, la comunidad internacional promulgó en 1948 la carta universal de garantías fundamentales (ONU) para afirmar que toda persona posee igual dignidad y derechos inalienables."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En esta guía revisarás los principios de los derechos humanos, las obligaciones del Estado frente a ellos y los organismos que velan por su cumplimiento."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Propósito",
+          "parrafos": [
+            "Reconocerás las características esenciales de los derechos humanos y analizarás mecanismos concretos para defenderlos y exigirlos."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Características y obligaciones estatales",
+      "subtituloIndice": "Concepto",
+      "textoVoz": "Características y obligaciones estatales. Módulo 2 · Derechos Humanos, Participación y Territorio.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Características y obligaciones estatales"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Rasgos esenciales de los derechos humanos"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Principio",
+            "Significado",
+            "Consecuencia práctica"
+          ],
+          "filas": [
+            [
+              "Universalidad",
+              "Corresponden a toda persona sin distinción",
+              "Nadie queda excluido por origen, género o creencia"
+            ],
+            [
+              "Inalienabilidad",
+              "No se pueden vender, renunciar ni arrebatar arbitrariamente",
+              "Ningún contrato puede anular la dignidad humana"
+            ],
+            [
+              "Indivisibilidad",
+              "Todos los derechos tienen igual jerarquía",
+              "Los derechos civiles y los sociales se refuerzan mutuamente"
+            ],
+            [
+              "Imprescriptibilidad",
+              "Los crímenes graves contra DD.HH. no caducan con el tiempo",
+              "La justicia puede perseguirlos sin plazo de vencimiento"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Frente a los derechos humanos, el Estado tiene tres deberes jurídicos: respetar (no vulnerarlos), proteger (impedir que terceros los vulneren) y garantizar (crear condiciones reales para ejercerlos)."
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Ejemplo guiado: organismos de protección",
+      "subtituloIndice": "Ejemplo",
+      "textoVoz": "Ejemplo guiado: organismos de protección. Módulo 2 · Derechos Humanos, Participación y Territorio.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejemplo guiado: organismos de protección"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ruta nacional e internacional de exigibilidad",
+          "enunciado": "Un grupo de personas denuncia una vulneración sistemática de derechos y agota las instancias judiciales locales sin obtener reparación.",
+          "pasos": [
+            "Paso 1: En el plano interno actúan los tribunales chilenos y organismos autónomos nacionales como el INDH o la Defensoría de la Niñez.",
+            "Paso 2: Agotados los recursos internos, puede acudirse al Sistema Interamericano (Comisión y Corte Interamericana de Derechos Humanos).",
+            "Paso 3: Las sentencias internacionales obligan al Estado a reparar y adecuar normas para evitar repetición.",
+            "Conclusión: Los tratados ratificados por Chile integran un sistema multinivel de protección."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Práctica de derechos humanos",
+      "subtituloIndice": "Practica",
+      "textoVoz": "Práctica de derechos humanos. Módulo 2 · Derechos Humanos, Participación y Territorio.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Práctica de derechos humanos"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Reflexiona con enfoque de derechos"
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Desafío 1: Explica la diferencia entre el deber estatal de 'respetar' y el deber de 'garantizar' un derecho como la educación.",
+          "respuesta": "Orientación: Respetar significa no impedir; garantizar implica asegurar acceso efectivo."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Desafío 2: Señala por qué el tratado internacional sobre niñez (1989) reconoce a niñas, niños y adolescentes como sujetos de derechos y no solo objetos de protección.",
+          "respuesta": "Orientación: Considera el principio de autonomía progresiva y derecho a ser oído."
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Cierre y vocabulario clave",
+      "subtituloIndice": "Cierre",
+      "textoVoz": "Cierre y vocabulario clave. Módulo 2 · Derechos Humanos, Participación y Territorio.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cierre y vocabulario clave"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Conceptos clave"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Dignidad humana: valor inherente que posee cada ser humano desde su nacimiento.",
+            "Exigibilidad: capacidad jurídica y ciudadana de reclamar el cumplimiento de un derecho ante autoridades.",
+            "Tratado internacional: acuerdo vinculante entre Estados que, ratificado, obliga al Estado chileno.",
+            "Sistema Interamericano: red regional (CIDH y Corte IDH) que supervisa el respeto a la Convención Americana."
+          ]
+        }
+      ]
+    }
+  ]
+}

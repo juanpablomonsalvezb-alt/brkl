@@ -1,0 +1,212 @@
+{
+  "id": "cie-3m-m2-oa1",
+  "oaId": "cie-3m-m2-oa1",
+  "curso": "3.º Medio",
+  "asignatura": "Ciencias para la Ciudadanía",
+  "capituloEtiqueta": "M2 OA 1 · Módulo 2 · Seguridad, Prevención y Autocuidado",
+  "fuenteMineduc": "Referencia curricular: manual escolar oficial del módulo científico para media superior (Mineduc) y temario oficial de exámenes libres. Redacción, ejemplos y esquemas de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Portada de la guía",
+      "subtituloIndice": "Portada",
+      "textoVoz": "Portada de la guía. Interpretar etiquetas y pictogramas SGA, reconocer mezclas peligrosas en el hogar y aplicar normas de manipulación segura..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "21",
+          "etiquetaUnidad": "Módulo 2 · Seguridad, Prevención y Autocuidado · M2 OA 1",
+          "titulo": "Química Cotidiana: Beneficios y Riesgos"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Detergentes, cloro, medicamentos, solventes de pintura y pilas forman parte de nuestra rutina diaria. Aunque resuelven tareas útiles de limpieza, salud y energía, su mal uso puede provocar intoxicaciones o quemaduras."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En esta guía aprenderás a leer el rotulado internacional de seguridad química (SGA), identificar incompatibilidades peligrosas y manejar residuos domésticos de manera responsable."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Propósito",
+          "parrafos": [
+            "Reconocerás pictogramas de peligro, explicarás por qué ciertas mezclas domésticas son tóxicas y diseñarás protocolos básicos de seguridad."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Pictogramas SGA y lectura de etiquetas",
+      "subtituloIndice": "Concepto",
+      "textoVoz": "Pictogramas SGA y lectura de etiquetas. Módulo 2 · Seguridad, Prevención y Autocuidado.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Pictogramas SGA y lectura de etiquetas"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El Sistema Globalmente Armonizado (SGA) unifica en todo el mundo los símbolos de advertencia en envases químicos mediante rombos de borde rojo. Leer la etiqueta antes de abrir un producto previene la mayoría de los accidentes domésticos."
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Peligros frecuentes en productos cotidianos"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Categoría SGA",
+            "Qué advierte",
+            "Ejemplos habituales"
+          ],
+          "filas": [
+            [
+              "Inflamable",
+              "Puede encenderse con chispas o calor",
+              "Alcohol gel, aerosoles, diluyentes, acetona"
+            ],
+            [
+              "Corrosivo",
+              "Daña tejidos vivos y corroe metales",
+              "Destapacañerías alcalinos, ácido muriático"
+            ],
+            [
+              "Toxicidad aguda",
+              "Peligroso al inhalar, ingerir o tocar",
+              "Plaguicidas, raticidas, ciertos solventes"
+            ],
+            [
+              "Peligro ambiental",
+              "Contamina cursos de agua y fauna acuática",
+              "Pilas, aceites usados, restos de pintura"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Mezclas incompatibles en el hogar",
+      "subtituloIndice": "Concepto",
+      "textoVoz": "Mezclas incompatibles en el hogar. Módulo 2 · Seguridad, Prevención y Autocuidado.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Mezclas incompatibles en el hogar"
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Nunca mezcles cloro con ácidos o amoníaco",
+          "parrafos": [
+            "Combinar hipoclorito de sodio (cloro doméstico) con ácido muriático o vinagre libera gas cloro, altamente irritante para las vías respiratorias. Mezclarlo con amoníaco genera cloraminas tóxicas."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Otra regla esencial es jamás trasvasar líquidos de limpieza a botellas de bebidas: esa práctica origina con frecuencia intoxicaciones accidentales en la infancia."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "barras_comparacion",
+            "rotulo": "Causas frecuentes de incidentes químicos domésticos prevenibles (escala 10)",
+            "pie": "Representación proporcional en escala de 10 unidades.",
+            "totalPartes": 10,
+            "barras": [
+              {
+                "etiqueta": "Mezclas incompatibles",
+                "pintadas": 4,
+                "color": "primario"
+              },
+              {
+                "etiqueta": "Envases sin rótulo",
+                "pintadas": 3,
+                "color": "naranja"
+              },
+              {
+                "etiqueta": "Almacenaje al alcance de niños",
+                "pintadas": 3,
+                "color": "primario"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Ejemplo guiado: protocolo seguro de limpieza",
+      "subtituloIndice": "Ejemplo",
+      "textoVoz": "Ejemplo guiado: protocolo seguro de limpieza. Módulo 2 · Seguridad, Prevención y Autocuidado.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejemplo guiado: protocolo seguro de limpieza"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Evaluar una práctica de desinfección",
+          "enunciado": "Una persona planea limpiar un baño cerrado mezclando cloro con un limpiador antisarro ácido para 'potenciar el efecto'. ¿Qué riesgo existe y qué alternativa segura debe usar?",
+          "pasos": [
+            "Paso 1: Identifica los reactivos: hipoclorito de sodio (básico/oxidante) más limpiador ácido.",
+            "Paso 2: Explica la reacción peligrosa: se desprende gas cloro irritante que en un espacio cerrado puede causar daño pulmonar agudo.",
+            "Paso 3: Define la práctica segura: usar un solo producto a la vez, enjuagar con agua abundante entre aplicaciones, ventilar el baño y usar guantes.",
+            "Conclusión: Nunca se combinan desinfectantes distintos; la eficacia depende de la dosis y el tiempo de contacto, no de mezclas riesgosas."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Práctica de seguridad química",
+      "subtituloIndice": "Practica",
+      "textoVoz": "Práctica de seguridad química. Módulo 2 · Seguridad, Prevención y Autocuidado.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Práctica de seguridad química"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Aplica normas de autocuidado"
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Desafío 1: Señala tres reglas básicas para almacenar medicamentos y productos de limpieza en una vivienda.",
+          "respuesta": "Orientación: Considera envase original, altura y ventilación."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Desafío 2: Explica por qué las pilas agotadas y medicamentos vencidos no deben botarse en la basura común ni al desagüe.",
+          "respuesta": "Orientación: Piensa en metales pesados y contaminación de aguas subterráneas."
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Cierre y vocabulario clave",
+      "subtituloIndice": "Cierre",
+      "textoVoz": "Cierre y vocabulario clave. Módulo 2 · Seguridad, Prevención y Autocuidado.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cierre y vocabulario clave"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Términos esenciales"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Pictograma SGA: símbolo estandarizado que comunica peligros químicos de forma visual.",
+            "Hoja de Datos de Seguridad (HDS): documento técnico con riesgos, primeros auxilios y manejo de una sustancia.",
+            "Incompatibilidad química: reacción peligrosa entre dos productos que genera gases tóxicos o calor excesivo.",
+            "Disposición segura: entrega de residuos peligrosos en puntos limpios o farmacias autorizadas."
+          ]
+        }
+      ]
+    }
+  ]
+}

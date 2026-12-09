@@ -1,0 +1,158 @@
+{
+  "id": "edc-3m-oa7",
+  "oaId": "edc-3m-oa7",
+  "curso": "3.º Medio",
+  "asignatura": "Educación Ciudadana",
+  "capituloEtiqueta": "OA 7 · Módulo 2 · Derechos Humanos, Participación y Territorio",
+  "fuenteMineduc": "Referencia curricular: manual escolar de Educación Ciudadana para enseñanza media superior (Mineduc / SM) y temario oficial de exámenes libres. Redacción, casos y actividades de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Portada de la guía",
+      "subtituloIndice": "Portada",
+      "textoVoz": "Portada de la guía. Analizar la organización político-administrativa de Chile, la descentralización y los conflictos socioambientales en el espacio geográfico..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "7",
+          "etiquetaUnidad": "Módulo 2 · Derechos Humanos, Participación y Territorio · OA 7",
+          "titulo": "Territorio, Administración y Espacio Geográfico"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El territorio no es solo un mapa físico: es un espacio construido por decisiones políticas, actividades económicas, memorias culturales y relaciones con el medio ambiente."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En esta guía comprenderás cómo se organiza administrativamente Chile (regiones, provincias y comunas), qué desafíos plantea la centralización y cómo se abordan conflictos territoriales."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Propósito",
+          "parrafos": [
+            "Analizarás la estructura político-administrativa de Chile y evaluarás tensiones entre desarrollo productivo, equidad regional y sustentabilidad."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Organización político-administrativa de Chile",
+      "subtituloIndice": "Concepto",
+      "textoVoz": "Organización político-administrativa de Chile. Módulo 2 · Derechos Humanos, Participación y Territorio.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Organización político-administrativa de Chile"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Niveles territoriales del Estado unitario"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Nivel",
+            "Autoridad electa / clave",
+            "Funciones principales"
+          ],
+          "filas": [
+            [
+              "Nacional",
+              "Presidencia y Congreso Nacional",
+              "Leyes generales, defensa, presupuesto y políticas nacionales"
+            ],
+            [
+              "Regional (16 regiones)",
+              "Gobernador/a Regional y Consejo Regional (CORE)",
+              "Desarrollo regional, inversión territorial y planificación"
+            ],
+            [
+              "Comunal (346 comunas)",
+              "Alcalde/sa y Concejo Municipal",
+              "Aseo, tránsito local, áreas verdes, permisos y apoyo comunitario"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Chile es un Estado unitario cuya administración busca avanzar hacia una mayor descentralización, transfiriendo competencias y recursos a los gobiernos regionales para reducir brechas entre la capital y las regiones."
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Ejemplo guiado: analizar un conflicto territorial",
+      "subtituloIndice": "Ejemplo",
+      "textoVoz": "Ejemplo guiado: analizar un conflicto territorial. Módulo 2 · Derechos Humanos, Participación y Territorio.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejemplo guiado: analizar un conflicto territorial"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Uso del agua en una cuenca agrícola",
+          "enunciado": "En una cuenca con sequía prolongada compiten el consumo humano rural, la agricultura familiar y grandes proyectos extractivos.",
+          "pasos": [
+            "Paso 1: Identifica los actores territoriales (comunidades locales, municipios, empresas y Estado).",
+            "Paso 2: Reconoce las dimensiones en tensión: económica (empleo e inversión), social (acceso al agua potable) y ambiental (caudal ecológico).",
+            "Paso 3: Evalúa vías de solución: prioridad legal al consumo humano, ordenamiento territorial y mesas de gobernanza de cuenca.",
+            "Conclusión: Planificar el territorio exige equilibrar desarrollo económico, justicia social y límites ecológicos."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Práctica territorial",
+      "subtituloIndice": "Practica",
+      "textoVoz": "Práctica territorial. Módulo 2 · Derechos Humanos, Participación y Territorio.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Práctica territorial"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Examina la geografía ciudadana"
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Desafío 1: Señala dos problemas que genera el exceso de centralización en un país largo y diverso como Chile.",
+          "respuesta": "Orientación: Piensa en acceso a especialistas de salud, empleo y decisiones locales."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Desafío 2: Distingue la función del Gobernador Regional frente a la del Alcalde en tu comuna.",
+          "respuesta": "Orientación: Compara escala regional de inversión frente a gestión directa de servicios locales."
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Cierre y vocabulario clave",
+      "subtituloIndice": "Cierre",
+      "textoVoz": "Cierre y vocabulario clave. Módulo 2 · Derechos Humanos, Participación y Territorio.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cierre y vocabulario clave"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Conceptos clave"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Territorio: espacio geográfico apropiado, organizado y significado por una comunidad y un Estado.",
+            "Descentralización: traspaso de poder de decisión y recursos desde el nivel central hacia regiones y municipios.",
+            "Ordenamiento territorial: planificación pública del uso del suelo para armonizar vivienda, industria y naturaleza.",
+            "Conflicto socioambiental: disputa entre actores por el acceso, uso o impacto sobre recursos naturales."
+          ]
+        }
+      ]
+    }
+  ]
+}
