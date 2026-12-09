@@ -1,0 +1,324 @@
+{
+  "id": "len-2m-oa10",
+  "oaId": "len-2m-oa10",
+  "curso": "2.º Medio",
+  "asignatura": "Lengua y Literatura",
+  "capituloEtiqueta": "OA 10 · Módulo 3 · Medios y discurso público",
+  "fuenteMineduc": "Referencia curricular: manual escolar de Lengua y Literatura para segundo medio (Mineduc / Santillana), guías docentes (tomos 1 y 2) y temario oficial de exámenes libres. Redacción, ejemplos literarios y actividades de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Desarmar textos mediáticos en su forma y contenido",
+      "subtituloIndice": "Ruta del objetivo",
+      "textoVoz": "Desarmar textos mediáticos en su forma y contenido. Evalúa noticias, reportajes, cartas al director, propaganda y crónicas analizando evidencias omitidas, estrategias persuasivas y recursos lingüísticos y no lingüísticos..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "10",
+          "etiquetaUnidad": "Módulo 3 · Medios y discurso público · OA 10",
+          "titulo": "Medios de comunicación: propaganda, crónicas y recursos discursivos"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En 2.º Medio profundizarás el análisis crítico de los medios incorporando géneros como la propaganda y la crónica, revisando no solo qué pruebas muestra un medio sino qué evidencias omite, y examinando recursos lingüísticos concretos (imperativos, extranjerismos, expresiones populares y figuras literarias)."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Qué evalúa el OA 10",
+          "parrafos": [
+            "Justificarás con ejemplos propósitos explícitos e implícitos, evaluarás evidencias entregadas u omitidas, describirás recursos lingüísticos y no lingüísticos y compararás distintas fuentes sobre un mismo acontecimiento."
+          ]
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Ejes de estudio"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Publicidad versus propaganda; noticia versus crónica periodística.",
+            "Detección de evidencias entregadas y datos estratégicamente omitidos.",
+            "Recursos lingüísticos (imperativo, extranjerismos, modismos, intertextualidad, modalización).",
+            "Recursos no lingüísticos (diseño, color, encuadre, audio) y comparación de fuentes."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Propaganda versus publicidad y crónica versus noticia",
+      "subtituloIndice": "Géneros clave",
+      "textoVoz": "Propaganda versus publicidad y crónica versus noticia. Géneros clave.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Propaganda versus publicidad y crónica versus noticia"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Distinciones fundamentales de 2.º Medio"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Género",
+            "Finalidad central",
+            "Rasgo distintivo"
+          ],
+          "filas": [
+            [
+              "Publicidad",
+              "Comercial: promover la compra de un bien o servicio.",
+              "Destaca beneficios de marca, precios o estatus de consumo."
+            ],
+            [
+              "Propaganda",
+              "Ideológica, política o cívica: difundir valores, conductas o posturas.",
+              "Busca adhesión a una causa (ej. campaña de vacunación o candidatura)."
+            ],
+            [
+              "Noticia",
+              "Informar un hecho reciente con brevedad y objetividad.",
+              "Responde qué, quién, cuándo, dónde y por qué en pirámide invertida."
+            ],
+            [
+              "Crónica",
+              "Relatar hechos reales en orden temporal con mirada interpretativa y estilo literario.",
+              "Combina rigor periodístico con descripciones, escenas y voz del cronista."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Cómo el lenguaje mediático captura e influye",
+      "subtituloIndice": "Recursos lingüísticos",
+      "textoVoz": "Cómo el lenguaje mediático captura e influye. Recursos lingüísticos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cómo el lenguaje mediático captura e influye"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 1 · Recursos lingüísticos frecuentes en medios y propaganda",
+            "pie": "En 2.º Medio debes analizar conjuntamente lo visual (no lingüístico) y lo verbal (lingüístico).",
+            "nodos": [
+              {
+                "titulo": "Modo imperativo",
+                "detalle": "Órdenes o llamados directos a actuar: *¡Súmate hoy!*, *Cuida el agua*, *Descubre tu estilo*."
+              },
+              {
+                "titulo": "Expresiones populares y extranjerismos",
+                "detalle": "Modismos locales para crear cercanía ('al tiro', 'bacán') o anglicismos ('sale', 'trendy', 'fitness') para proyectar modernidad."
+              },
+              {
+                "titulo": "Figuras literarias e intertextualidad",
+                "detalle": "Metáforas, juegos de palabras o guiños a películas, canciones y refranes conocidos."
+              },
+              {
+                "titulo": "Modalizaciones y omisión de evidencia",
+                "detalle": "Presentar datos parciales sin mencionar fuentes, costos o excepciones relevantes."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Analizando una campaña de propaganda y una omisión de datos",
+      "subtituloIndice": "Modelamiento",
+      "textoVoz": "Analizando una campaña de propaganda y una omisión de datos. Modelamiento.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Analizando una campaña de propaganda y una omisión de datos"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Campaña de seguridad vial",
+          "enunciado": "Un afiche muestra un volante roto sobre fondo negro con el texto: '¡Deja el celular ahora! Un segundo offline vale una vida.'",
+          "pasos": [
+            "Género y propósito: propaganda cívica con propósito explícito de prevenir accidentes por distracción al volante.",
+            "Recursos lingüísticos: modo imperativo ('¡Deja!'), extranjerismo ('offline') y contraste metafórico ('un segundo... una vida').",
+            "Recursos no lingüísticos: fondo negro y volante roto intensifican la alerta emocional."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Evidencia omitida en una noticia",
+          "enunciado": "Un portal titula: 'Las ventas del nuevo suplemento crecieron 300 % este mes', sin mencionar que pasó de 10 a 40 frascos ni citar estudios médicos.",
+          "pasos": [
+            "Evidencia entregada: un porcentaje llamativo (300 %).",
+            "Evidencia omitida: la base numérica real (muy pequeña) y pruebas científicas de eficacia."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Auditoría integral de un mensaje mediático",
+      "subtituloIndice": "Síntesis visual",
+      "textoVoz": "Auditoría integral de un mensaje mediático. Síntesis visual.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Auditoría integral de un mensaje mediático"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 2 · Cuatro dimensiones de lectura mediática",
+            "pie": "Integrar estos cuatro planos revela cómo se construye el efecto sobre la audiencia.",
+            "pasos": [
+              {
+                "etiqueta": "1. Fin",
+                "expresion": "Propósito + Género",
+                "detalle": "Distingue propaganda, publicidad, crónica o noticia con ejemplos."
+              },
+              {
+                "etiqueta": "2. Evidencia",
+                "expresion": "Qué dice / omite",
+                "detalle": "Pregunta qué cifras, voces o fuentes faltan en el relato."
+              },
+              {
+                "etiqueta": "3. Recursos",
+                "expresion": "Verbal + Visual",
+                "detalle": "Analiza imperativos, extranjerismos, diseño, fotos y audio."
+              },
+              {
+                "etiqueta": "4. Contraste",
+                "expresion": "Otras fuentes",
+                "detalle": "Compara coberturas y evalúa su efecto en tus decisiones."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Cómo influyen los medios en nuestras opiniones",
+      "subtituloIndice": "Impacto en la audiencia",
+      "textoVoz": "Cómo influyen los medios en nuestras opiniones. Impacto en la audiencia.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cómo influyen los medios en nuestras opiniones"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La selección de qué temas ocupan la portada (agenda) y qué palabras describen a los protagonistas moldea silenciosamente lo que consideramos urgente, normal o deseable. Ejercitar una mirada reflexiva te permite elegir conscientemente qué consumir, compartir y creer."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Pregunta poderosa ante cualquier noticia",
+          "parrafos": [
+            "¿A quién se entrevistó en esta nota y qué voces involucradas quedaron fuera?"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Confusiones habituales sobre medios",
+      "subtituloIndice": "Errores frecuentes",
+      "textoVoz": "Confusiones habituales sobre medios. Errores frecuentes.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Confusiones habituales sobre medios"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Errores comunes y precisión conceptual"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Error común",
+            "Corrección precisa"
+          ],
+          "filas": [
+            [
+              "Usar propaganda y publicidad como sinónimos",
+              "La publicidad vende productos o servicios; la propaganda promueve ideas, valores o causas sociales/políticas."
+            ],
+            [
+              "Creer que una crónica inventa hechos como un cuento",
+              "La crónica usa recursos literarios para narrar, pero se basa en hechos reales investigados."
+            ],
+            [
+              "Analizar solo las fotos olvidando los recursos verbales",
+              "Imperativos, extranjerismos, ironías y modalizadores son igualmente decisivos."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Ejercicios de análisis mediático",
+      "subtituloIndice": "Práctica",
+      "textoVoz": "Ejercicios de análisis mediático. Práctica.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejercicios de análisis mediático"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Analiza y responde"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Clasifica en publicidad o propaganda: A) Campaña del Ministerio de Salud para donar sangre. B) Aviso de una bebida isotónica con descuento 2x1.",
+            "Identifica dos recursos lingüísticos presentes en el eslogan: '¡Atrévete a vivir un verano full outdoor, sin límites!'",
+            "¿Qué diferencia a una crónica periodística de una noticia breve tradicional?",
+            "Un reportaje sobre un proyecto minero solo entrevista a ejecutivos de la empresa y omite a vecinos y científicos locales. ¿Qué criterio del OA 10 falla aquí?",
+            "Explica por qué un aviso juvenil suele mezclar expresiones populares locales con palabras en inglés."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Verifica tus respuestas",
+      "subtituloIndice": "Solucionario y cierre",
+      "textoVoz": "Verifica tus respuestas. Solucionario y cierre.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Verifica tus respuestas"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Pauta de verificación"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "A es propaganda (promueve una conducta solidaria de salud pública sin fin comercial); B es publicidad (busca vender un producto).",
+            "Modo imperativo ('¡Atrévete!') y extranjerismos ('full outdoor'), además de la hipérbole 'sin límites'.",
+            "La noticia informa de manera concisa y objetiva los hechos esenciales; la crónica desarrolla los hechos reales con relato cronológico, escenas descriptivas y estilo expresivo del autor.",
+            "Falla el equilibrio y la completitud de evidencias (omisión de fuentes y perspectivas relevantes del conflicto).",
+            "Los modismos generan cercanía e identificación con el grupo juvenil, mientras los extranjerismos proyectan modernidad, estatus o tendencia global."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Cierre del OA 10",
+          "parrafos": [
+            "Leer medios con atención a lo que dicen, cómo lo dicen y qué omiten fortalece tu autonomía ciudadana."
+          ]
+        }
+      ]
+    }
+  ]
+}

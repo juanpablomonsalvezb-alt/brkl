@@ -1,0 +1,323 @@
+{
+  "id": "len-2m-oa3",
+  "oaId": "len-2m-oa3",
+  "curso": "2.º Medio",
+  "asignatura": "Lengua y Literatura",
+  "capituloEtiqueta": "OA 03 · Módulo 1 · Narrativa contemporánea",
+  "fuenteMineduc": "Referencia curricular: manual escolar de Lengua y Literatura para segundo medio (Mineduc / Santillana), guías docentes (tomos 1 y 2) y temario oficial de exámenes libres. Redacción, ejemplos literarios y actividades de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Cómo operan los relatos contemporáneos",
+      "subtituloIndice": "Ruta del objetivo",
+      "textoVoz": "Cómo operan los relatos contemporáneos. Analiza relatos complejos atendiendo a conflictos, dilemas de personajes, visión del narrador, caja china, historias paralelas, indicios, flashback e intertextualidad..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "03",
+          "etiquetaUnidad": "Módulo 1 · Narrativa contemporánea · OA 03",
+          "titulo": "Estructuras y recursos de la narrativa en 2.º Medio"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En 2.º Medio la narrativa despliega arquitecturas más sofisticadas que la línea cronológica tradicional: historias encajadas dentro de otras historias, tramas simultáneas que se cruzan al final, pistas sutiles sembradas desde el inicio y narradores subjetivos que condicionan todo lo que percibe el lector."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Qué evalúa el OA 03",
+          "parrafos": [
+            "Analizarás conflictos y motivaciones de personajes, la influencia de la mirada del narrador, recursos narrativos clave (flashback, indicios, caja china, historia paralela), símbolos, prejuicios de época e intertextualidad."
+          ]
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Ejes de estudio"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Conflictos, evolución, convicciones y dilemas éticos de los personajes.",
+            "Visión del narrador y efectos de la focalización subjetiva.",
+            "Recursos estructurales: flashback, indicios, caja china e historia paralela.",
+            "Personajes tipo, símbolos, tópicos, prejuicios culturales e intertextualidad."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Caja china, historia paralela, indicios y flashback",
+      "subtituloIndice": "Recursos estructurales",
+      "textoVoz": "Caja china, historia paralela, indicios y flashback. Recursos estructurales.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Caja china, historia paralela, indicios y flashback"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Cuatro técnicas narrativas fundamentales de 2.º Medio"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Recurso",
+            "Cómo funciona",
+            "Efecto estético y narrativo"
+          ],
+          "filas": [
+            [
+              "Caja china (relato enmarcado)",
+              "Un relato principal contiene en su interior otro relato contado por un personaje.",
+              "Multiplica puntos de vista y crea capas de sentido (como en Las mil y una noches)."
+            ],
+            [
+              "Historia paralela",
+              "Dos o más tramas avanzan en alternancia (en lugares o épocas distintas).",
+              "Genera contrastes temáticos y tensión hasta que las líneas convergen."
+            ],
+            [
+              "Indicios",
+              "Pistas sutiles (objetos, frases, gestos) que cobran sentido pleno al final.",
+              "Construye verosimilitud y recompensa la relectura atenta."
+            ],
+            [
+              "Flashback",
+              "Salto breve hacia el pasado que interrumpe el presente narrativo.",
+              "Revela un trauma, secreto o motivación decisiva del personaje."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Cómo la mirada del narrador moldea el relato",
+      "subtituloIndice": "Narrador y personajes",
+      "textoVoz": "Cómo la mirada del narrador moldea el relato. Narrador y personajes.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cómo la mirada del narrador moldea el relato"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Incluso cuando un relato usa tercera persona, el narrador adopta una focalización: puede saberlo todo (cero/omnisciente), filtrar los hechos por la conciencia de un personaje (interna) o limitarse a registrar conductas visibles como una cámara (externa). Cuando el narrador es poco fiable o está marcado por prejuicios, el lector debe leer entre líneas."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Analizar un fragmento dentro del todo",
+          "parrafos": [
+            "Pregúntate siempre si el episodio elegido introduce un indicio clave, marca un punto de giro en el dilema del protagonista o refleja en miniatura el conflicto central de la novela."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Símbolos, tópicos, estereotipos e intertextualidad",
+      "subtituloIndice": "Tradición y crítica cultural",
+      "textoVoz": "Símbolos, tópicos, estereotipos e intertextualidad. Tradición y crítica cultural.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Símbolos, tópicos, estereotipos e intertextualidad"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 1 · Dimensiones culturales del análisis narrativo",
+            "pie": "Conectar la obra con su época y con otras obras profundiza la comprensión.",
+            "nodos": [
+              {
+                "titulo": "Personajes tipo y ruptura",
+                "detalle": "Reconoce arquetipos (el avaro, el pícaro, el seductor) y observa cuando un autor moderno los subvierte."
+              },
+              {
+                "titulo": "Símbolos y tópicos",
+                "detalle": "Elementos cargados de sentido (el laberinto, el viaje, la sombra) y motivos como tempus fugit o ubi sunt."
+              },
+              {
+                "titulo": "Creencias y estereotipos",
+                "detalle": "Identifica prejuicios propios de la época de escritura y evalúa su resonancia actual."
+              },
+              {
+                "titulo": "Intertextualidad",
+                "detalle": "Citas, parodias o diálogos explícitos con relatos míticos, clásicos o contemporáneos."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Detectando caja china, indicios e historia paralela",
+      "subtituloIndice": "Modelamiento",
+      "textoVoz": "Detectando caja china, indicios e historia paralela. Modelamiento.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Detectando caja china, indicios e historia paralela"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Relato enmarcado e indicio",
+          "enunciado": "En un tren nocturno, un pasajero relata a otro la historia de un relojero que escondió una carta tras el péndulo; al despedirse, el oyente nota en la muñeca del viajero exactamente el mismo reloj grabado.",
+          "pasos": [
+            "Caja china: el diálogo en el tren enmarca el relato interior del relojero.",
+            "Indicio y giro final: el reloj grabado revela que el narrador del tren era en realidad el protagonista de su propia historia."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Historia paralela",
+          "enunciado": "Los capítulos impares narran la búsqueda de una médica en 1920 y los pares siguen a su bisnieta restaurando un diario en 2026.",
+          "pasos": [
+            "Estructura paralela: alterna dos épocas separadas por un siglo.",
+            "Efecto: permite contrastar el rol social de la mujer en ambas épocas y unir ambas líneas al descubrir el secreto del diario."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Protocolo de lectura narrativa avanzada",
+      "subtituloIndice": "Síntesis visual",
+      "textoVoz": "Protocolo de lectura narrativa avanzada. Síntesis visual.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Protocolo de lectura narrativa avanzada"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 2 · Cuatro pasos para analizar narrativa de 2.º Medio",
+            "pie": "Aplica esta secuencia en preguntas de desarrollo y selección múltiple.",
+            "pasos": [
+              {
+                "etiqueta": "1. Arquitectura",
+                "expresion": "Caja china / Paralela",
+                "detalle": "Identifica saltos temporales, historias paralelas e indicios."
+              },
+              {
+                "etiqueta": "2. Mirada",
+                "expresion": "Focalización",
+                "detalle": "Explica cómo la visión del narrador sesga o limita lo narrado."
+              },
+              {
+                "etiqueta": "3. Personajes",
+                "expresion": "Dilemas + Vínculos",
+                "detalle": "Analiza contradicciones entre lo que dicen y lo que hacen."
+              },
+              {
+                "etiqueta": "4. Cultura",
+                "expresion": "Época + Intertexto",
+                "detalle": "Evalúa estereotipos, símbolos y diálogos con otras obras."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Confusiones habituales en narrativa compleja",
+      "subtituloIndice": "Errores frecuentes",
+      "textoVoz": "Confusiones habituales en narrativa compleja. Errores frecuentes.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Confusiones habituales en narrativa compleja"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Errores comunes y precisión analítica"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Error común",
+            "Corrección precisa"
+          ],
+          "filas": [
+            [
+              "Confundir caja china con historia paralela",
+              "En caja china un relato está DENTRO del otro (un personaje cuenta una historia); en historia paralela dos tramas corren en alternancia."
+            ],
+            [
+              "Llamar indicio a un hecho explícito ya resuelto",
+              "El indicio es una pista sutil que anticipa o explica un giro posterior sin declararlo abiertamente."
+            ],
+            [
+              "Aceptar sin filtro lo que opina un narrador en primera persona",
+              "Un narrador subjetivo puede ocultar datos, mentir o tener prejuicios."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Ejercicios de análisis narrativo",
+      "subtituloIndice": "Práctica",
+      "textoVoz": "Ejercicios de análisis narrativo. Práctica.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejercicios de análisis narrativo"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Responde con fundamento"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Una novela alterna capítulos sobre un pescador en Chiloé y capítulos sobre una oceanógrafa en Valparaíso cuyas vidas se cruzan al final. ¿Qué recurso estructural utiliza?",
+            "En un cuento policial, el protagonista menciona al pasar en la página 1 que el mayordomo era zurdo; al final se descubre que el golpe vino desde la izquierda. ¿Qué recurso narrativo cumplió ese detalle inicial?",
+            "Explica en dos líneas en qué consiste la técnica de la caja china y qué efecto produce en el lector.",
+            "¿Cómo influye un narrador de focalización interna (centrado en un solo personaje celoso) en la imagen que recibe el lector de los demás personajes?",
+            "Menciona un ejemplo de cómo una obra actual puede reescribir un personaje tipo clásico rompiendo el estereotipo."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Verifica tus respuestas",
+      "subtituloIndice": "Solucionario y cierre",
+      "textoVoz": "Verifica tus respuestas. Solucionario y cierre.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Verifica tus respuestas"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Pauta de verificación"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Historia paralela: desarrolla dos líneas narrativas simultáneas en alternancia hasta hacerlas converger.",
+            "Indicio: una pista temprana aparentemente menor que resulta decisiva para resolver el misterio.",
+            "Consiste en insertar una historia dentro de otra narrada por un personaje; multiplica perspectivas, profundiza el misterio y conecta niveles narrativos.",
+            "Sesga la percepción del lector hacia las sospechas del protagonista, obligándolo a leer con cautela para distinguir hechos de celos subjetivos.",
+            "Ejemplo válido: presentar a una madrastra solidaria o a un detective que falla por exceso de confianza, cuestionando el molde tradicional."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Cierre del OA 03",
+          "parrafos": [
+            "Reconocer la arquitectura interna del relato te convierte en un lector capaz de disfrutar y explicar obras complejas."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -633,12 +633,12 @@ const MALLA_2M_CURADA: AsignaturaJson[] = [
     slug: "lengua-y-literatura",
     nombre: "Lengua y Literatura",
     oas: [
-      { oaCodigo: "OA 03", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Analizar las narraciones leídas para enriquecer su comprensión, considerando, cuando sea pertinente", nucleoExamen: true, estado: "pendiente" },
-      { oaCodigo: "OA 05", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Analizar los textos dramáticos leídos o vistos, para enriquecer su comprensión, considerando, cuando sea", nucleoExamen: true, estado: "pendiente" },
-      { oaCodigo: "OA 8", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Formular una interpretación de los textos literarios leídos o vistos, que sea coherente con su análisis", nucleoExamen: true, estado: "pendiente" },
-      { oaCodigo: "OA 9", semestre: "S2", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Analizar y evaluar textos con finalidad argumentativa como columnas de opinión, cartas al director", nucleoExamen: true, estado: "pendiente" },
-      { oaCodigo: "OA 10", semestre: "S2", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Analizar y evaluar textos de los medios de comunicación, como noticias, reportajes, cartas al director", nucleoExamen: true, estado: "pendiente" },
-      { oaCodigo: "OA 14", semestre: "S2", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Escribir, con el propósito de persuadir, textos de diversos géneros, en particular ensayos sobre los", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 03", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Analizar las narraciones leídas para enriquecer su comprensión, considerando, cuando sea pertinente", nucleoExamen: true, estado: "listo", oaId: "len-2m-oa3" },
+      { oaCodigo: "OA 05", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Analizar los textos dramáticos leídos o vistos, para enriquecer su comprensión, considerando, cuando sea", nucleoExamen: true, estado: "listo", oaId: "len-2m-oa5" },
+      { oaCodigo: "OA 8", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Formular una interpretación de los textos literarios leídos o vistos, que sea coherente con su análisis", nucleoExamen: true, estado: "listo", oaId: "len-2m-oa8" },
+      { oaCodigo: "OA 9", semestre: "S2", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Analizar y evaluar textos con finalidad argumentativa como columnas de opinión, cartas al director", nucleoExamen: true, estado: "listo", oaId: "len-2m-oa9" },
+      { oaCodigo: "OA 10", semestre: "S2", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Analizar y evaluar textos de los medios de comunicación, como noticias, reportajes, cartas al director", nucleoExamen: true, estado: "listo", oaId: "len-2m-oa10" },
+      { oaCodigo: "OA 14", semestre: "S2", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Escribir, con el propósito de persuadir, textos de diversos géneros, en particular ensayos sobre los", nucleoExamen: true, estado: "listo", oaId: "len-2m-oa14" },
     ],
   },
   {
