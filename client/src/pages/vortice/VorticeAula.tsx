@@ -3,7 +3,7 @@
 // - Escenario central enfocado en 3 pasos claros: 1. Estudiar · 2. Practicar · 3. Comprobar.
 // - Dentro de "1. Estudiar", panorama completo UDL situado: Libro Editorial (activo por defecto),
 //   Video, Presentación, Infografía y Audio (mostrando recurso real cuando existe o tarjeta limpia en producción).
-import { useEffect, useMemo, useRef, useState } from "react";
+import { Suspense, lazy, useEffect, useMemo, useRef, useState } from "react";
 import { Link, useLocation, useRoute } from "wouter";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { youtubeVideoId } from "@/lib/youtubeVideo";
@@ -41,6 +41,9 @@ import {
 import { VorticeNavegacionMovil } from "@/components/vortice/VorticeShell";
 import GuiaEstudioModulo from "@/components/vortice/GuiaEstudioModulo";
 import BorradorDigital from "@/components/vortice/BorradorDigital";
+import { obtenerLibroMineducParaOa } from "@/data/libros-mineduc/registroMineduc";
+
+const VisorLibro = lazy(() => import("@/components/vortice/VisorLibro"));
 import "./vortice.css";
 import "./aula-limpia.css";
 
@@ -82,8 +85,15 @@ interface PracticaRespuestaEstado {
   explicacion: string | null;
 }
 
+const ORDEN_NIVELES = ["1b", "2b", "3b", "4b", "5b", "6b", "7b", "8b", "1m", "2m", "3m", "4m"];
+
+function indiceOrdenNivel(levelId: string): number {
+  const idx = ORDEN_NIVELES.indexOf(levelId.toLowerCase());
+  return idx >= 0 ? idx : 99;
+}
+
 type PasoSimple = "estudiar" | "practicar" | "comprobar";
-type FormatoEstudio = "libro" | "video" | "presentacion" | "infografia" | "audio";
+type FormatoEstudio = "libro" | "libro_mineduc" | "video" | "presentacion" | "infografia" | "audio";
 
 function pasoDbASimple(p: PasoLeccion): PasoSimple {
   if (p === "intentalo") return "practicar";
@@ -226,6 +236,30 @@ export default function VorticeAula() {
   const asignaturasDisponibles = pilotoQuery.data?.asignaturasDisponibles ?? [];
   const mapaProgreso = pilotoQuery.data?.progreso ?? {};
 
+  const cursosDisponibles = useMemo(() => {
+    const mapa = new Map<string, { levelId: string; nivel: string; asignaturas: AsignaturaResumen[] }>();
+    for (const asig of asignaturasDisponibles) {
+      const clave = asig.levelId.toLowerCase();
+      const grupo = mapa.get(clave) ?? { levelId: asig.levelId, nivel: asig.nivel, asignaturas: [] };
+      grupo.asignaturas.push(asig);
+      mapa.set(clave, grupo);
+    }
+    return Array.from(mapa.values()).sort((a, b) => indiceOrdenNivel(a.levelId) - indiceOrdenNivel(b.levelId));
+  }, [asignaturasDisponibles]);
+
+  const cursoActivoId = useMemo(() => {
+    const activo = asignaturaActiva?.levelId?.toLowerCase();
+    if (activo && cursosDisponibles.some((c) => c.levelId.toLowerCase() === activo)) {
+      return activo;
+    }
+    return cursosDisponibles[0]?.levelId.toLowerCase() ?? "";
+  }, [asignaturaActiva?.levelId, cursosDisponibles]);
+
+  const asignaturasDelCursoActivo = useMemo(() => {
+    const grupo = cursosDisponibles.find((c) => c.levelId.toLowerCase() === cursoActivoId);
+    return grupo ? grupo.asignaturas : asignaturasDisponibles;
+  }, [cursosDisponibles, cursoActivoId, asignaturasDisponibles]);
+
   const oaReciente = Object.values(mapaProgreso)
     .filter((p) => lecciones.some((l) => l.oaId === p.oaId))
     .sort((a, b) => String(b.updatedAt).localeCompare(String(a.updatedAt)))[0]?.oaId;
@@ -238,6 +272,12 @@ export default function VorticeAula() {
 
   const [pasoSimple, setPasoSimple] = useState<PasoSimple>("estudiar");
   const [formatoEstudio, setFormatoEstudio] = useState<FormatoEstudio>("libro");
+  const libroMineduc = useMemo(() => obtenerLibroMineducParaOa(leccion?.oaId), [leccion?.oaId]);
+  useEffect(() => {
+    if (formatoEstudio === "libro_mineduc" && !libroMineduc) {
+      setFormatoEstudio("libro");
+    }
+  }, [formatoEstudio, libroMineduc]);
   const [idxPractica, setIdxPractica] = useState(0);
   const [respPractica, setRespPractica] = useState<Record<string, PracticaRespuestaEstado>>({});
   const [nivelPistaPorEj, setNivelPistaPorEj] = useState<Record<string, 1 | 2 | 3>>({});
@@ -617,21 +657,56 @@ export default function VorticeAula() {
         <div className={`vx-aula-body ${sidebarAbierto ? "" : "sin-sidebar"}`}>
           {sidebarAbierto && (
             <aside className="vx-aula-sidebar" aria-label="Índice de capítulos">
-              {asignaturasDisponibles.length > 1 && (
+              {cursosDisponibles.length > 1 && (
                 <>
-                  <p className="vx-aula-sidebar-label">Asignatura</p>
+                  <label htmlFor="vx-aula-curso-select" className="vx-aula-sidebar-label">
+                    Curso
+                  </label>
                   <select
+                    id="vx-aula-curso-select"
+                    className="vx-aula-asig-select"
+                    style={{ marginBottom: 10 }}
+                    value={cursoActivoId}
+                    onChange={(e) => {
+                      const nuevoCurso = e.target.value;
+                      const grupo = cursosDisponibles.find((c) => c.levelId.toLowerCase() === nuevoCurso);
+                      const primera = grupo?.asignaturas[0];
+                      if (!primera) return;
+                      setLevelSubjectSeleccionado(primera.levelSubjectId);
+                      setOaElegido(null);
+                      setPruebaModuloIdx(null);
+                      hidratacionRef.current = null;
+                      setLocation(`/vortice/aula?levelSubjectId=${encodeURIComponent(primera.levelSubjectId)}`);
+                    }}
+                  >
+                    {cursosDisponibles.map((curso) => (
+                      <option key={curso.levelId} value={curso.levelId.toLowerCase()}>
+                        {curso.nivel} ({curso.asignaturas.length} asig.)
+                      </option>
+                    ))}
+                  </select>
+                </>
+              )}
+
+              {asignaturasDelCursoActivo.length > 1 && (
+                <>
+                  <label htmlFor="vx-aula-asig-select" className="vx-aula-sidebar-label">
+                    Asignatura
+                  </label>
+                  <select
+                    id="vx-aula-asig-select"
                     className="vx-aula-asig-select"
                     value={asignaturaActiva?.levelSubjectId ?? levelSubjectSeleccionado ?? ""}
                     onChange={(e) => {
                       const nuevoLs = e.target.value;
                       setLevelSubjectSeleccionado(nuevoLs);
                       setOaElegido(null);
+                      setPruebaModuloIdx(null);
                       hidratacionRef.current = null;
                       setLocation(`/vortice/aula?levelSubjectId=${encodeURIComponent(nuevoLs)}`);
                     }}
                   >
-                    {asignaturasDisponibles.map((asig) => (
+                    {asignaturasDelCursoActivo.map((asig) => (
                       <option key={asig.levelSubjectId} value={asig.levelSubjectId}>
                         {asig.asignatura} ({asig.totalLecciones})
                       </option>
@@ -950,6 +1025,21 @@ export default function VorticeAula() {
                         <BookOpen size={15} />
                         Libro Editorial
                       </button>
+                      {libroMineduc && (
+                        <button
+                          type="button"
+                          role="tab"
+                          aria-selected={formatoEstudio === "libro_mineduc"}
+                          className={`vx-aula-formato-btn ${formatoEstudio === "libro_mineduc" ? "activo" : ""}`}
+                          onClick={() => setFormatoEstudio("libro_mineduc")}
+                        >
+                          <BookOpen size={15} />
+                          Libro MINEDUC
+                          <span className="vx-aula-formato-tag">
+                            pp. {libroMineduc.rango.desde}-{libroMineduc.rango.hasta}
+                          </span>
+                        </button>
+                      )}
                       <button
                         type="button"
                         role="tab"
@@ -1013,6 +1103,25 @@ export default function VorticeAula() {
                           }
                         }}
                       />
+                    )}
+
+                    {formatoEstudio === "libro_mineduc" && libroMineduc && (
+                      <Suspense fallback={<div className="vx-aula-card">Cargando visor del libro...</div>}>
+                        <VisorLibro
+                          pdfUrl={libroMineduc.pdfUrlEfectiva}
+                          enlaceOficial={libroMineduc.libro.enlaceOficial}
+                          titulo={libroMineduc.libro.titulo}
+                          subtituloLibro={libroMineduc.libro.editorial}
+                          unidadActual={libroMineduc.rango.unidad}
+                          leccionActual={libroMineduc.rango.leccion}
+                          paginaInicial={libroMineduc.rango.desde}
+                          paginaFinal={libroMineduc.rango.hasta}
+                          paginasImpresas={libroMineduc.libro.paginasImpresas}
+                          desfase={libroMineduc.libro.desfase}
+                          subtemas={libroMineduc.rango.subtemas}
+                          unidades={libroMineduc.libro.unidades}
+                        />
+                      </Suspense>
                     )}
 
                     {formatoEstudio === "video" && (
