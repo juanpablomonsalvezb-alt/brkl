@@ -1,0 +1,152 @@
+{
+  "id": "mat-4m-oa3",
+  "oaId": "mat-4m-oa3",
+  "curso": "4.º Medio",
+  "asignatura": "Matemática",
+  "capituloEtiqueta": "OA 3 · Módulo 2 · Modelamiento con Funciones",
+  "fuenteMineduc": "Referencia curricular: manual escolar oficial de matemática para media superior (Mineduc / Santillana) y temario oficial de exámenes libres. Redacción, ejemplos resueltos y esquemas de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Portada de la guía",
+      "subtituloIndice": "Portada",
+      "textoVoz": "Portada de la guía. Seleccionar el tipo de función adecuado según patrón de cambio, interpretar amplitud y período en modelos periódicos y validar proyecciones..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "3",
+          "etiquetaUnidad": "Módulo 2 · Modelamiento con Funciones · OA 3",
+          "titulo": "Modelos de Crecimiento, Decrecimiento y Periodicidad"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Las mareas del océano, la variación de horas de luz a lo largo del año y el movimiento de una rueda de la fortuna se repiten en ciclos regulares: son fenómenos periódicos que se modelan con funciones trigonométricas como seno y coseno."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En esta guía compararás modelos de potencia, exponenciales y periódicos para elegir la función más fiel a cada fenómeno."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Propósito",
+          "parrafos": [
+            "Reconocerás amplitud, período y desplazamiento vertical en funciones sinusoidales y compararás distintos modelos de cambio."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Familias de modelos funcionales",
+      "subtituloIndice": "Concepto",
+      "textoVoz": "Familias de modelos funcionales. Módulo 2 · Modelamiento con Funciones.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Familias de modelos funcionales"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Cómo elegir el modelo adecuado"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Familia",
+            "Forma general",
+            "Fenómeno característico"
+          ],
+          "filas": [
+            [
+              "Función potencia",
+              "f(x) = a · x^n",
+              "Relaciones geométricas de área (n=2) o volumen (n=3)"
+            ],
+            [
+              "Exponencial",
+              "f(x) = a · b^x",
+              "Crecimiento porcentual o decaimiento radiactivo"
+            ],
+            [
+              "Sinusoidal (periódica)",
+              "f(t) = A · sen(B · t) + D",
+              "Mareas, temperatura estacional, ondas sonoras"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Parámetros de una función periódica",
+      "subtituloIndice": "Concepto",
+      "textoVoz": "Parámetros de una función periódica. Módulo 2 · Modelamiento con Funciones.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Parámetros de una función periódica"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En f(t) = A · sen(B · t) + D (con A > 0 y B > 0), D es el valor medio u línea de equilibrio, A es la amplitud (mitad de la distancia entre el máximo y el mínimo) y el período T = 2·pi / B indica cuánto tarda en completarse un ciclo entero."
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Máximo y mínimo inmediatos",
+          "parrafos": [
+            "Como sen(u) oscila siempre entre -1 y 1, el valor máximo del modelo es D + A y el valor mínimo es D - A."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Ejemplo resuelto: modelar la altura de una marea",
+      "subtituloIndice": "Ejemplo",
+      "textoVoz": "Ejemplo resuelto: modelar la altura de una marea. Módulo 2 · Modelamiento con Funciones.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejemplo resuelto: modelar la altura de una marea"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Determinar amplitud, línea media y período",
+          "enunciado": "En un puerto la altura del mar oscila entre 1 m (marea baja) y 5 m (marea alta), completando un ciclo cada 12 horas.",
+          "pasos": [
+            "Paso 1: Calcula el valor medio D = (5 + 1) / 2 = 3 metros.",
+            "Paso 2: Calcula la amplitud A = (5 - 1) / 2 = 2 metros.",
+            "Paso 3: Calcula B a partir del período T = 12 h: B = 2·pi / 12 = pi / 6.",
+            "Paso 4: Escribe el modelo: h(t) = 2 · sen((pi / 6) · t) + 3.",
+            "Conclusión: El modelo h(t) oscila exactamente entre 1 m y 5 m y repite su ciclo cada 12 horas."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Cierre y síntesis",
+      "subtituloIndice": "Cierre",
+      "textoVoz": "Cierre y síntesis. Módulo 2 · Modelamiento con Funciones.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cierre y síntesis"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Claves para modelar"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Amplitud A = (máximo - mínimo) / 2; línea media D = (máximo + mínimo) / 2.",
+            "El período T mide la duración de una oscilación completa.",
+            "En curvas potenciales del tipo f(x) = a · x^n con exponente par, el gráfico es simétrico respecto al eje Y.",
+            "Validar un modelo implica contrastar sus predicciones con datos reales observados."
+          ]
+        }
+      ]
+    }
+  ]
+}

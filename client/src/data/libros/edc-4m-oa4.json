@@ -1,0 +1,159 @@
+{
+  "id": "edc-4m-oa4",
+  "oaId": "edc-4m-oa4",
+  "curso": "4.º Medio",
+  "asignatura": "Educación Ciudadana",
+  "capituloEtiqueta": "OA 4 · Módulo 1 · Institucionalidad, Desarrollo y Trabajo",
+  "fuenteMineduc": "Referencia curricular: manual escolar oficial del área ciudadana para media superior (Mineduc / SM) y temario oficial de exámenes libres. Redacción, casos y actividades de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Portada de la guía",
+      "subtituloIndice": "Portada",
+      "textoVoz": "Portada de la guía. Reconocer deberes y garantías del Código del Trabajo chileno, prevención de riesgos, negociación colectiva y rol de la Dirección del Trabajo..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "4",
+          "etiquetaUnidad": "Módulo 1 · Institucionalidad, Desarrollo y Trabajo · OA 4",
+          "titulo": "Derechos Laborales y Mundo del Trabajo en Chile"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Muchos estudiantes de 4.º Medio tendrán pronto su primer empleo o práctica laboral. Conocer tus derechos laborales, leer bien un contrato y saber qué son las cotizaciones previsionales te protege frente a abusos e informalidad."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En esta guía revisarás los pilares del derecho laboral en Chile y los organismos que fiscalizan su cumplimiento."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Propósito",
+          "parrafos": [
+            "Identificarás cláusulas esenciales del contrato de trabajo, garantías de jornada y seguridad social, y vías de reclamo ante la Inspección del Trabajo."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Garantías laborales esenciales en Chile",
+      "subtituloIndice": "Concepto",
+      "textoVoz": "Garantías laborales esenciales en Chile. Módulo 1 · Institucionalidad, Desarrollo y Trabajo.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Garantías laborales esenciales en Chile"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Derechos básicos del trabajador dependiente"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Derecho / garantía",
+            "En qué consiste",
+            "Resguardo clave"
+          ],
+          "filas": [
+            [
+              "Contrato escrito",
+              "Establece funciones, lugar, jornada y remuneración",
+              "Debe escriturarse dentro de plazo legal (15 días; 5 si es por obra o <30 días)"
+            ],
+            [
+              "Remuneración y jornada",
+              "Sueldo nunca inferior al ingreso mínimo y límites de jornada semanal",
+              "Pago puntual y horas extras con recargo legal"
+            ],
+            [
+              "Seguridad social",
+              "Cotizaciones de salud, pensión, seguro de cesantía y accidentes laborales",
+              "Protege ante enfermedad, vejez, desempleo y accidentes"
+            ],
+            [
+              "Derechos colectivos",
+              "Libertad sindical y negociación colectiva reglada",
+              "Equilibra la relación entre trabajadores y empleadores"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Ejemplo guiado: detectar informalidad laboral",
+      "subtituloIndice": "Ejemplo",
+      "textoVoz": "Ejemplo guiado: detectar informalidad laboral. Módulo 1 · Institucionalidad, Desarrollo y Trabajo.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejemplo guiado: detectar informalidad laboral"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Qué hacer ante un trabajo con horario fijo sin contrato",
+          "enunciado": "A una joven recién egresada le exigen cumplir horario de 9 a 18 horas bajo jefatura directa, pero le piden emitir boleta de honorarios sin cotizaciones ni vacaciones.",
+          "pasos": [
+            "Paso 1: Reconoce el principio de primacía de la realidad: si existe subordinación, dependencia y horario fijo, corresponde relación laboral con contrato.",
+            "Paso 2: Identifica qué derechos pierde con informalidad encubierta (vacaciones, seguro de accidentes laborales, fuero, indemnización y cotizaciones).",
+            "Paso 3: Conoce la vía institucional: orientación o denuncia ante la Dirección del Trabajo (Inspección del Trabajo).",
+            "Conclusión: La formalidad laboral protege el presente y el futuro previsional de cada trabajador."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Práctica laboral",
+      "subtituloIndice": "Practica",
+      "textoVoz": "Práctica laboral. Módulo 1 · Institucionalidad, Desarrollo y Trabajo.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Práctica laboral"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Prepárate para tu primer empleo"
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Desafío 1: Señala tres elementos obligatorios que siempre debes revisar antes de firmar un contrato de trabajo.",
+          "respuesta": "Orientación: Revisa remuneración, jornada y descripción de funciones."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Desafío 2: Explica por qué los derechos laborales son irrenunciables mientras dura el contrato.",
+          "respuesta": "Orientación: Piensa en la asimetría de poder negociador entre un trabajador individual y una empresa."
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Cierre y vocabulario clave",
+      "subtituloIndice": "Cierre",
+      "textoVoz": "Cierre y vocabulario clave. Módulo 1 · Institucionalidad, Desarrollo y Trabajo.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cierre y vocabulario clave"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Glosario laboral"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Subordinación y dependencia: rasgo distintivo del empleo asalariado (órdenes, horario y supervisión).",
+            "Dirección del Trabajo: servicio público encargado de fiscalizar el cumplimiento de leyes laborales.",
+            "Seguro de accidentes laborales: cobertura obligatoria pagada por el empleador ante accidentes de trabajo o trayecto.",
+            "Sindicato: organización autónoma de trabajadores para representar sus intereses y negociar colectivamente."
+          ]
+        }
+      ]
+    }
+  ]
+}
