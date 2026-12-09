@@ -1,0 +1,357 @@
+{
+  "id": "ing-2m-oa16",
+  "oaId": "ing-2m-oa16",
+  "curso": "2.º Medio",
+  "asignatura": "Inglés",
+  "capituloEtiqueta": "OA 16 · Módulo 2 · Uso del lenguaje",
+  "fuenteMineduc": "Referencia curricular: manual escolar de Inglés para segundo medio (Mineduc / SM), guías docentes (tomos 1 y 2) y temario oficial de exámenes libres. Redacción, textos modelo y ejercicios de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Dominar la gramática esencial de 2.º Medio",
+      "subtituloIndice": "Ruta del objetivo",
+      "textoVoz": "Dominar la gramática esencial de 2.º Medio. Aplica las estructuras clave de 2.º Medio: cuantificadores, prefijos negativos, pronombres reflexivos, Present Perfect Continuous, Past Perfect, Reported Speech y Second Conditional..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "16",
+          "etiquetaUnidad": "Módulo 2 · Uso del lenguaje · OA 16",
+          "titulo": "Grammar in Action: Perfect Tenses, Reported Speech & Conditionals"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El OA 16 concentra las herramientas gramaticales que te permiten expresar matices avanzados en inglés: hablar de acciones recientes prolongadas, ordenar dos hechos pasados, reportar lo que alguien dijo e imaginar escenarios hipotéticos o dar consejos."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Qué evalúa el OA 16",
+          "parrafos": [
+            "Usarás *a few / few / little*, prefijos (*im-, in-, il-*), reflexivos (*himself*), *Present Perfect Continuous*, *Past Perfect*, *Reported Speech* y *Second Conditional* (*If I were you, I would...*)."
+          ]
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Mapa de estructuras"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Cuantificadores (*few / a few / little*), frecuencia (*How often*) y grado (*rather*).",
+            "Prefijos de negación (*impolite, incomplete, illegal*) y pronombres reflexivos.",
+            "Present Perfect Continuous y Past Perfect en contraste.",
+            "Reported Speech y Second Conditional para hipótesis y consejos."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Precisión léxica y morfológica",
+      "subtituloIndice": "Cuantificadores, prefijos y reflexivos",
+      "textoVoz": "Precisión léxica y morfológica. Cuantificadores, prefijos y reflexivos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Precisión léxica y morfológica"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Cuantificadores y prefijos de 2.º Medio"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Categoría",
+            "Regla clave",
+            "Ejemplo original"
+          ],
+          "filas": [
+            [
+              "a few / few (contables)",
+              "*a few* = algunos (positivo); *few* = muy pocos (insuficiente).",
+              "*A few students joined, so we started. / Few seats remained.*"
+            ],
+            [
+              "a little / little (incontables)",
+              "*little* indica cantidad escasa con sustantivos incontables.",
+              "*There is little water left in the tank.*"
+            ],
+            [
+              "Prefijos negativos",
+              "*im-* (ante p/m), *il-* (ante l), *in-* (otros adjetivos).",
+              "*polite -> impolite; legal -> illegal; complete -> incomplete.*"
+            ],
+            [
+              "Pronombres reflexivos",
+              "El sujeto y el objeto son la misma persona (*myself, himself, herself, themselves*).",
+              "*Martín cooked dinner by himself.*"
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Frecuencia y grado",
+          "parrafos": [
+            "Pregunta frecuencia con *How often do you...?* y responde con *usually, often, regularly*. Para matizar grado usa *rather* ('bastante'): *The exam was rather demanding.*"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Dos tiempos perfectos indispensables",
+      "subtituloIndice": "Present Perfect Continuous y Past Perfect",
+      "textoVoz": "Dos tiempos perfectos indispensables. Present Perfect Continuous y Past Perfect.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Dos tiempos perfectos indispensables"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Estructura y uso de ambos tiempos"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Tiempo",
+            "Fórmula",
+            "Ejemplo original"
+          ],
+          "filas": [
+            [
+              "Present Perfect Continuous",
+              "have / has + been + verbo-ing",
+              "*We have been practicing for two months.* (Empezó antes y sigue o recién terminó)."
+            ],
+            [
+              "Past Perfect",
+              "had + participio pasado",
+              "*She felt relieved because she had saved the file.* (Pasado anterior a otro pasado)."
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Contrastando dos pasados",
+          "enunciado": "Une: (1) *The train left.* (2) *We arrived at the station.*",
+          "pasos": [
+            "Identifica qué pasó primero: primero partió el tren (*had left*).",
+            "Oración final: *When we arrived at the station, the train had already left.*"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Informar lo que otra persona dijo o pidió",
+      "subtituloIndice": "Reported Speech",
+      "textoVoz": "Informar lo que otra persona dijo o pidió. Reported Speech.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Informar lo que otra persona dijo o pidió"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Cuando cuentas lo que alguien dijo (*reported speech*), normalmente los tiempos verbales retroceden un paso hacia el pasado (*backshift*) y los pronombres se ajustan al hablante."
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Cambios básicos en estilo indirecto"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Direct Speech (cita literal)",
+            "Reported Speech (estilo indirecto)"
+          ],
+          "filas": [
+            [
+              "Present Simple: *'I live in Valdivia.'*",
+              "Past Simple: *Ana said (that) she lived in Valdivia.*"
+            ],
+            [
+              "Past Simple / Present Perfect: *'I finished the lab.'*",
+              "Past Perfect: *Lucas said he had finished the lab.*"
+            ],
+            [
+              "Imperativo / orden: *'Close the window.'*",
+              "*told + persona + to + verbo*: *The teacher told us to close the window.*"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Situaciones hipotéticas y consejos",
+      "subtituloIndice": "Second Conditional",
+      "textoVoz": "Situaciones hipotéticas y consejos. Second Conditional.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Situaciones hipotéticas y consejos"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El *Second Conditional* describe situaciones imaginarias, poco probables en el presente o consejos amables. Su fórmula fija es **If + Past Simple, ... would + verbo base**."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Dar consejo con If I were you",
+          "enunciado": "Tu amigo duda si postular a una beca de programación.",
+          "pasos": [
+            "Condición hipotética (con *were* en registro estándar): *If I were you,*",
+            "Resultado imaginario (*would + verbo base*): *I would apply before Friday.*"
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Orden flexible de las cláusulas",
+          "parrafos": [
+            "Puedes invertir el orden sin coma: *He would travel abroad if he spoke French.* Nunca pongas *would* dentro de la cláusula con *if*."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Guía rápida de las 4 estructuras centrales",
+      "subtituloIndice": "Síntesis visual",
+      "textoVoz": "Guía rápida de las 4 estructuras centrales. Síntesis visual.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Guía rápida de las 4 estructuras centrales"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 1 · Cuatro pilares gramaticales del OA 16",
+            "pie": "Dominar estas cuatro fórmulas cubre la mayor parte de los ítems de uso del lenguaje en 2.º Medio.",
+            "nodos": [
+              {
+                "titulo": "Have/has been + -ing",
+                "detalle": "Duración continua desde el pasado hasta ahora (*for 3 weeks / all morning*)."
+              },
+              {
+                "titulo": "Had + past participle",
+                "detalle": "El pasado del pasado: marca qué acción ocurrió primero."
+              },
+              {
+                "titulo": "Said + backshift / told + to",
+                "detalle": "Reporta declaraciones (retrocediendo el tiempo) o pedidos (*told me to wait*)."
+              },
+              {
+                "titulo": "If + Past Simple, would + V",
+                "detalle": "Hipótesis irreales y consejos (*If I had more time, I would learn Japanese*)."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Fallos gramaticales que debes evitar",
+      "subtituloIndice": "Errores frecuentes",
+      "textoVoz": "Fallos gramaticales que debes evitar. Errores frecuentes.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Fallos gramaticales que debes evitar"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Trampas clásicas y forma correcta"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Error común",
+            "Forma correcta"
+          ],
+          "filas": [
+            [
+              "*If I would have money, I would travel.*",
+              "*If I had money, I would travel.* (Sin *would* tras *if*)."
+            ],
+            [
+              "*She said me to study.*",
+              "*She told me to study.* (*tell* lleva objeto personal; *say* no)."
+            ],
+            [
+              "*There are little chairs.*",
+              "*There are few chairs.* (*little* solo con incontables; *few* con contables)."
+            ],
+            [
+              "*He hurt hisself.*",
+              "*He hurt himself.* (Forma correcta: *himself / themselves*)."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Ejercicios de aplicación gramatical",
+      "subtituloIndice": "Práctica",
+      "textoVoz": "Ejercicios de aplicación gramatical. Práctica.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejercicios de aplicación gramatical"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Completa o transforma en inglés"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Elige *few* o *little*: A) *We have ______ time before the train leaves.* B) *______ students knew the answer.*",
+            "Forma el opuesto usando prefijos (*im-, in-, il-*): *polite*, *legal*, *complete*.",
+            "Completa con Present Perfect Continuous: *Sofía ____________ (train) for the marathon since March.*",
+            "Pasa a Reported Speech: *'I finished the science project,' Diego said.* -> *Diego said he ____________.*",
+            "Completa el Second Conditional: *If I ______ (be) you, I ______ (talk) to the counselor.*"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Verifica tus respuestas",
+      "subtituloIndice": "Solucionario y cierre",
+      "textoVoz": "Verifica tus respuestas. Solucionario y cierre.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Verifica tus respuestas"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Pauta de verificación"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "A) *little* (*time* es incontable). B) *Few* (*students* es contable plural).",
+            "*impolite*, *illegal*, *incomplete*.",
+            "*has been training*.",
+            "*Diego said he had finished the science project.*",
+            "*If I were you, I would talk to the counselor.*"
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Cierre del OA 16",
+          "parrafos": [
+            "Con estas estructuras puedes contar historias con orden temporal claro, reportar mensajes y expresar hipótesis con precisión."
+          ]
+        }
+      ]
+    }
+  ]
+}

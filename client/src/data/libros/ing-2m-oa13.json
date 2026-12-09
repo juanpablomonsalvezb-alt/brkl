@@ -1,0 +1,332 @@
+{
+  "id": "ing-2m-oa13",
+  "oaId": "ing-2m-oa13",
+  "curso": "2.º Medio",
+  "asignatura": "Inglés",
+  "capituloEtiqueta": "OA 13 · Módulo 2 · Expresión escrita",
+  "fuenteMineduc": "Referencia curricular: manual escolar de Inglés para segundo medio (Mineduc / SM), guías docentes (tomos 1 y 2) y temario oficial de exámenes libres. Redacción, textos modelo y ejercicios de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Comunicar opiniones y proyectos en inglés con claridad",
+      "subtituloIndice": "Ruta del objetivo",
+      "textoVoz": "Comunicar opiniones y proyectos en inglés con claridad. Redacta textos breves informativos, reseñas y opiniones con apoyo multimodal sobre experiencias, cultura, ciencia, tecnología y desafíos globales..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "13",
+          "etiquetaUnidad": "Módulo 2 · Expresión escrita · OA 13",
+          "titulo": "Writing Multimodal Texts on Global and Cultural Topics"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Escribir en 2.º Medio consiste en compartir experiencias, opiniones fundamentadas e información interdisciplinaria (ciencia, historia, sustentabilidad o tecnología) organizando párrafos claros y apoyándolos con títulos, viñetas, recuadros o descripciones visuales."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Qué evalúa el OA 13",
+          "parrafos": [
+            "Expresarás opiniones y preferencias sobre culturas, problemas globales o temas de otras asignaturas, estructurando párrafos coherentes con vocabulario del nivel y recursos multimodales."
+          ]
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Ejes de esta guía"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Estructura de un párrafo de opinión y de una reseña o infografía bilingüe.",
+            "Fórmulas para expresar opinión, acuerdo, desacuerdo y preferencia (*I'd rather*).",
+            "Integración de recursos multimodales (titulares, subtítulos, pies de imagen, datos).",
+            "Planificación, borrador y revisión ortográfica y gramatical."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Fórmulas clave para tomar postura en inglés",
+      "subtituloIndice": "Expresar opinión y preferencia",
+      "textoVoz": "Fórmulas clave para tomar postura en inglés. Expresar opinión y preferencia.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Fórmulas clave para tomar postura en inglés"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Banco de expresiones para escribir opiniones"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Función",
+            "Expresiones útiles",
+            "Ejemplo original"
+          ],
+          "filas": [
+            [
+              "Dar opinión",
+              "I believe that..., In my view..., From my perspective...",
+              "*I believe that solar energy is essential for dry regions.*"
+            ],
+            [
+              "Acuerdo / desacuerdo",
+              "I agree with..., I disagree with..., I partly agree...",
+              "*I disagree with banning smartphones completely at school.*"
+            ],
+            [
+              "Preferencia",
+              "I'd rather + verbo base (than...)",
+              "*I'd rather repair my phone than buy a new one.*"
+            ],
+            [
+              "Dar razones y cierre",
+              "First, Moreover, As a result, In short...",
+              "*As a result, students learn practical habits.*"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Cómo potenciar tu texto con organización visual",
+      "subtituloIndice": "Recursos multimodales",
+      "textoVoz": "Cómo potenciar tu texto con organización visual. Recursos multimodales.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cómo potenciar tu texto con organización visual"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un texto multimodal combina escritura clara con elementos visuales o gráficos que refuerzan el mensaje: un titular llamativo (*catchy headline*), subtítulos informativos, una imagen o icono con pie explicativo (*caption*) y cifras destacadas."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 1 · Cuatro piezas de un post o afiche informativo en inglés",
+            "pie": "Imagen y texto deben complementarse, no repetirse mecánicamente.",
+            "nodos": [
+              {
+                "titulo": "Headline (Titular)",
+                "detalle": "Breve y directo: *Small Habits, Smaller Carbon Footprint*."
+              },
+              {
+                "titulo": "Lead + Body",
+                "detalle": "Presenta el tema, dos datos o argumentos y una preferencia clara."
+              },
+              {
+                "titulo": "Visual + Caption",
+                "detalle": "Foto, ícono o gráfico acompañado de una frase que explica qué muestra."
+              },
+              {
+                "titulo": "Call to action",
+                "detalle": "Cierre práctico: *Start by carrying a reusable bottle every day!*"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "De un borrador simple a un texto de 2.º Medio",
+      "subtituloIndice": "Modelamiento",
+      "textoVoz": "De un borrador simple a un texto de 2.º Medio. Modelamiento.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "De un borrador simple a un texto de 2.º Medio"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Reseña sobre tecnología y privacidad",
+          "enunciado": "Escribe un párrafo breve expresando tu opinión sobre las aplicaciones de streaming y redes sociales.",
+          "pasos": [
+            "Postura inicial: *In my view, streaming platforms and social media offer convenient access to global culture.*",
+            "Contraste y argumento: *However, I believe that teenagers must protect their privacy online and avoid spending every free hour on screens.*",
+            "Preferencia y cierre: *Personally, I'd rather follow educational channels than watch endless ads.*"
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Texto interdisciplinario sobre un líder",
+          "enunciado": "Presenta brevemente a un referente científico o cultural.",
+          "pasos": [
+            "Identificación: *María Teresa Ruiz is an influential Chilean astronomer whom many young students admire.*",
+            "Aporte: *She discovered a brown dwarf star and has been inspiring future scientists for decades.*"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Lista de chequeo antes de entregar tu texto",
+      "subtituloIndice": "Cohesión y revisión",
+      "textoVoz": "Lista de chequeo antes de entregar tu texto. Cohesión y revisión.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Lista de chequeo antes de entregar tu texto"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 2 · Cuatro pasos de escritura en inglés",
+            "pie": "Dedicar dos minutos a revisar verbos y conectores eleva mucho la calidad del texto.",
+            "pasos": [
+              {
+                "etiqueta": "1. Plan",
+                "expresion": "Topic + stance",
+                "detalle": "Define tema, destinatario y dos ideas de apoyo."
+              },
+              {
+                "etiqueta": "2. Draft",
+                "expresion": "Clear sentences",
+                "detalle": "Escribe oraciones con sujeto explícito y conectores variados."
+              },
+              {
+                "etiqueta": "3. Enrich",
+                "expresion": "Visual + vocab",
+                "detalle": "Agrega titular, pie de imagen y léxico del nivel."
+              },
+              {
+                "etiqueta": "4. Proofread",
+                "expresion": "Verbs + spelling",
+                "detalle": "Revisa *I'd rather + base*, tiempos pasados y mayúsculas."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Deslices típicos al escribir en inglés",
+      "subtituloIndice": "Errores frecuentes",
+      "textoVoz": "Deslices típicos al escribir en inglés. Errores frecuentes.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Deslices típicos al escribir en inglés"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Errores comunes de redacción y corrección"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Error común",
+            "Forma correcta"
+          ],
+          "filas": [
+            [
+              "Escribir *I'd rather to go*",
+              "*I'd rather go* (nunca lleva *to* después de *would rather*)."
+            ],
+            [
+              "Escribir *I am agree with you*",
+              "*I agree with you* (*agree* es verbo principal, no adjetivo)."
+            ],
+            [
+              "Omitir el sujeto (*Is very important*)",
+              "*It is very important* (en inglés toda oración finita lleva sujeto)."
+            ],
+            [
+              "Escribir *persons* o *childs*",
+              "Plurales irregulares: *people*, *children*."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Escribir sobre costumbres de otros países con respeto",
+      "subtituloIndice": "Tema cultural",
+      "textoVoz": "Escribir sobre costumbres de otros países con respeto. Tema cultural.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Escribir sobre costumbres de otros países con respeto"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Al redactar sobre otras culturas evita generalizaciones o estereotipos (*all people in X are...*). Prefiere expresiones precisas como *Many families celebrate...*, *A well-known tradition is...* o *One fascinating aspect of this culture is...*."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Tip de contraste cultural",
+          "parrafos": [
+            "Conecta la cultura descrita con Chile usando *Unlike...* (a diferencia de) o *Similar to...* (similar a)."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Taller breve de escritura",
+      "subtituloIndice": "Práctica",
+      "textoVoz": "Taller breve de escritura. Práctica.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Taller breve de escritura"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Resuelve en inglés"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Corrige los errores en estas dos oraciones: A) *I am agree with solar energy.* B) *I'd rather to use a bicycle.*",
+            "Escribe un titular (*headline*) y un pie de imagen (*caption*) en inglés para un afiche escolar sobre reciclaje.",
+            "Redacta dos oraciones expresando tu preferencia sobre estudiar con libros impresos o plataformas digitales usando *I'd rather... than...*.",
+            "Une estas dos ideas con un conector adecuado (*as a result* o *however*): *Online shopping is very convenient. ______ , it creates extra packaging waste.*",
+            "Escribe un párrafo breve (3 a 4 oraciones) presentando a un *role model* que admires e indicando por qué."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Verifica tus respuestas",
+      "subtituloIndice": "Solucionario y cierre",
+      "textoVoz": "Verifica tus respuestas. Solucionario y cierre.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Verifica tus respuestas"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Pauta de verificación"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "A) *I agree with solar energy.* B) *I'd rather use a bicycle.*",
+            "Ejemplo modelo: Headline: *Recycle Today, Protect Tomorrow*. Caption: *Students sorting paper and bottles in the school courtyard.*",
+            "Ejemplo modelo: *I'd rather read printed guides for deep study than read on a small phone screen. Still, digital quizzes help me practice faster.*",
+            "*However* (expresa contraste entre conveniencia y generación de residuos).",
+            "Respuesta modelo: *My role model is Gabriela Mistral. She was a creative and courageous Chilean writer who achieved the Nobel Prize in Literature. I believe that her work continues to inspire teachers and students worldwide.*"
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Cierre del OA 13",
+          "parrafos": [
+            "Combinar ideas ordenadas, conectores precisos y apoyo visual convierte tus textos en inglés en mensajes claros y memorables."
+          ]
+        }
+      ]
+    }
+  ]
+}
