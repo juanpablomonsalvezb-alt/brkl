@@ -1,0 +1,168 @@
+{
+  "id": "mat-4m-oa1",
+  "oaId": "mat-4m-oa1",
+  "curso": "4.º Medio",
+  "asignatura": "Matemática",
+  "capituloEtiqueta": "OA 1 · Módulo 1 · Matemática Financiera y Probabilidad",
+  "fuenteMineduc": "Referencia curricular: manual escolar oficial de matemática para media superior (Mineduc / Santillana) y temario oficial de exámenes libres. Redacción, ejemplos resueltos y esquemas de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Portada de la guía",
+      "subtituloIndice": "Portada",
+      "textoVoz": "Portada de la guía. Comparar ofertas de ahorro, inversión y créditos evaluando tasas de interés, capitalización, CAE y costo total..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "1",
+          "etiquetaUnidad": "Módulo 1 · Matemática Financiera y Probabilidad · OA 1",
+          "titulo": "Decisiones Financieras e Interés Compuesto"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Elegir una cuenta de ahorro, comparar dos créditos o interpretar la Carga Anual Equivalente (CAE) son decisiones cotidianas que impactan directamente tu presupuesto futuro."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En esta guía dominarás el cálculo de interés simple y compuesto, la comparación de alternativas de financiamiento y los criterios cuantitativos para decidir con responsabilidad."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Propósito",
+          "parrafos": [
+            "Calcularás montos finales bajo interés simple y compuesto y evaluarás el costo total real de créditos y cuotas."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Interés simple frente a interés compuesto",
+      "subtituloIndice": "Concepto",
+      "textoVoz": "Interés simple frente a interés compuesto. Módulo 1 · Matemática Financiera y Probabilidad.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Interés simple frente a interés compuesto"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Comparación de modelos de capitalización"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Modelo",
+            "Fórmula",
+            "Comportamiento del capital"
+          ],
+          "filas": [
+            [
+              "Interés simple",
+              "M = C · (1 + r · n)",
+              "Los intereses se calculan siempre sobre el capital inicial C"
+            ],
+            [
+              "Interés compuesto",
+              "M = C · (1 + r)^n",
+              "Los intereses se suman al capital y generan nuevos intereses"
+            ],
+            [
+              "CAE (Carga Anual Equivalente)",
+              "Porcentaje anual estandarizado",
+              "Integra tasa, seguros y comisiones para comparar créditos"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Ejemplo resuelto: comparar ahorro simple y compuesto",
+      "subtituloIndice": "Ejemplo",
+      "textoVoz": "Ejemplo resuelto: comparar ahorro simple y compuesto. Módulo 1 · Matemática Financiera y Probabilidad.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejemplo resuelto: comparar ahorro simple y compuesto"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Depósito a 3 años al 10% anual",
+          "enunciado": "Una persona deposita $200.000 durante 3 años a una tasa del 10% anual (r = 0,10). Compara el monto final con interés simple frente a interés compuesto.",
+          "pasos": [
+            "Paso 1 (Interés simple): M_simple = 200.000 · (1 + 0,10 · 3) = 200.000 · 1,30 = $260.000.",
+            "Paso 2 (Interés compuesto): M_compuesto = 200.000 · (1,10)^3 = 200.000 · 1,331 = $266.200.",
+            "Paso 3: Compara ambos resultados: la capitalización compuesta genera $6.200 adicionales en solo 3 años, y la brecha crece aceleradamente en plazos largos.",
+            "Conclusión: El interés compuesto favorece al ahorrante en plazos largos, pero encarece rápidamente las deudas morosas."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Evaluar créditos: plazo, cuota y costo total",
+      "subtituloIndice": "Concepto",
+      "textoVoz": "Evaluar créditos: plazo, cuota y costo total. Módulo 1 · Matemática Financiera y Probabilidad.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Evaluar créditos: plazo, cuota y costo total"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "barras_comparacion",
+            "rotulo": "Composición del costo total de un crédito de consumo a largo plazo (escala 12)",
+            "pie": "Representación proporcional en escala de 12 unidades.",
+            "totalPartes": 12,
+            "barras": [
+              {
+                "etiqueta": "Capital solicitado",
+                "pintadas": 8,
+                "color": "primario"
+              },
+              {
+                "etiqueta": "Intereses y seguros",
+                "pintadas": 4,
+                "color": "naranja"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Criterio clave al cotizar créditos",
+          "parrafos": [
+            "A igual monto y plazo, siempre conviene el crédito con menor CAE y menor Costo Total del Crédito (CTC), no necesariamente el que anuncia una cuota pequeña a muchos años."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Cierre y síntesis",
+      "subtituloIndice": "Cierre",
+      "textoVoz": "Cierre y síntesis. Módulo 1 · Matemática Financiera y Probabilidad.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cierre y síntesis"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Ideas clave"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Interés simple crece linealmente; interés compuesto crece exponencialmente.",
+            "La tasa r y el número de períodos n deben estar expresados en la misma unidad de tiempo (meses o años).",
+            "La CAE permite comparar objetivamente créditos de distintas instituciones en igualdad de plazo y monto.",
+            "Alargar innecesariamente las cuotas reduce el pago mensual pero incrementa el costo total pagado."
+          ]
+        }
+      ]
+    }
+  ]
+}

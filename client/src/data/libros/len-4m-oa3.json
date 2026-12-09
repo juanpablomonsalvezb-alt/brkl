@@ -1,0 +1,154 @@
+{
+  "id": "len-4m-oa3",
+  "oaId": "len-4m-oa3",
+  "curso": "4.º Medio",
+  "asignatura": "Lengua y Literatura",
+  "capituloEtiqueta": "OA 3 · Módulo 1 · Interpretación Comparada y Crítica",
+  "fuenteMineduc": "Referencia curricular: manual escolar oficial del área literaria para media superior (Mineduc / SM) y temario oficial de exámenes libres. Redacción, análisis y actividades de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Portada de la guía",
+      "subtituloIndice": "Portada",
+      "textoVoz": "Portada de la guía. Contrastar fuentes, identificar posicionamientos ideológicos, evaluar evidencia empírica y refutar argumentos débiles..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "3",
+          "etiquetaUnidad": "Módulo 1 · Interpretación Comparada y Crítica · OA 3",
+          "titulo": "Evaluación Crítica de Géneros No Literarios"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Al egresar de enseñanza media enfrentarás discursos públicos complejos: programas de gobierno, ensayos universitarios, informes técnicos y debates mediáticos. Evaluarlos críticamente es una herramienta de autonomía intelectual."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En esta guía profundizarás criterios para juzgar la calidad de la evidencia, los implícitos ideológicos y la consistencia interna de los textos no literarios."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Meta de aprendizaje",
+          "parrafos": [
+            "Evaluarás suficiencia, pertinencia y aceptabilidad de los argumentos en textos públicos complejos."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Tres criterios para evaluar un argumento",
+      "subtituloIndice": "Concepto",
+      "textoVoz": "Tres criterios para evaluar un argumento. Módulo 1 · Interpretación Comparada y Crítica.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Tres criterios para evaluar un argumento"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Prueba de calidad argumentativa (ARS)"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Criterio",
+            "Qué evalúa",
+            "Cuándo falla"
+          ],
+          "filas": [
+            [
+              "Aceptabilidad",
+              "¿Las premisas son verdaderas o confiables?",
+              "Cuando usa datos falsos, desactualizados o sesgados"
+            ],
+            [
+              "Relevancia",
+              "¿Las razones se conectan realmente con la tesis?",
+              "Cuando desvía el tema con ataques personales o emociones"
+            ],
+            [
+              "Suficiencia",
+              "¿Las pruebas alcanzan para sostener la conclusión?",
+              "Cuando generaliza a partir de un solo caso aislado"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Ejemplo guiado: aplicar la prueba ARS",
+      "subtituloIndice": "Ejemplo",
+      "textoVoz": "Ejemplo guiado: aplicar la prueba ARS. Módulo 1 · Interpretación Comparada y Crítica.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejemplo guiado: aplicar la prueba ARS"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Auditar un editorial sobre jornada laboral",
+          "enunciado": "Un editorial sostiene que reducir la jornada laboral quebraría todas las empresas basándose únicamente en la opinión anónima de un empresario y sin revisar estudios de productividad.",
+          "pasos": [
+            "Paso 1 (Aceptabilidad): Una opinión anónima no es fuente verificable ni representativa.",
+            "Paso 2 (Relevancia): La preocupación por costos es pertinente, pero requiere datos concretos.",
+            "Paso 3 (Suficiencia): Un único testimonio resulta totalmente insuficiente para concluir un colapso generalizado.",
+            "Conclusión: El editorial incumple aceptabilidad y suficiencia; requiere contraste con estudios empíricos y experiencias comparadas."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Práctica de evaluación crítica",
+      "subtituloIndice": "Practica",
+      "textoVoz": "Práctica de evaluación crítica. Módulo 1 · Interpretación Comparada y Crítica.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Práctica de evaluación crítica"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Aplica los criterios ARS"
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Desafío 1: Explica qué criterio (aceptabilidad, relevancia o suficiencia) falla cuando alguien defiende una política educativa citando solo la experiencia de su propio hermano.",
+          "respuesta": "Orientación: Un solo caso personal no basta para probar una regla general."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Desafío 2: Describe cómo el vocabulario connotativo (adjetivos valorativos) delata el posicionamiento del emisor en una noticia aparentemente neutra.",
+          "respuesta": "Orientación: Compara 'manifestantes reclaman' frente a 'agitadores perturban'."
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Cierre y vocabulario clave",
+      "subtituloIndice": "Cierre",
+      "textoVoz": "Cierre y vocabulario clave. Módulo 1 · Interpretación Comparada y Crítica.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cierre y vocabulario clave"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Conceptos clave"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Aceptabilidad: grado de veracidad y respaldo verificable de una premisa.",
+            "Relevancia: vínculo lógico directo entre las razones y la tesis defendida.",
+            "Suficiencia: peso y cantidad adecuados de evidencia para justificar la conclusión.",
+            "Connotación: carga valorativa o emocional implícita en ciertas elecciones léxicas."
+          ]
+        }
+      ]
+    }
+  ]
+}

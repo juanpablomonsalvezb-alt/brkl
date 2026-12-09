@@ -4185,7 +4185,8 @@
           "semanas": "Sem. 1–7",
           "titulo": "Formular interpretaciones comparadas de obras literarias sobre un mismo tema",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "len-4m-oa1"
         },
         {
           "oaCodigo": "OA 3",
@@ -4194,7 +4195,8 @@
           "semanas": "Sem. 1–7",
           "titulo": "Evaluar críticamente textos de diversos géneros no literarios",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "len-4m-oa3"
         },
         {
           "oaCodigo": "OA 5",
@@ -4203,7 +4205,8 @@
           "semanas": "Sem. 8–15",
           "titulo": "Producir textos coherentes y cohesionados para comunicar análisis y posturas",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "len-4m-oa5"
         }
       ]
     },
@@ -4218,7 +4221,8 @@
           "semanas": "Sem. 1–7",
           "titulo": "Fundamentar decisiones financieras y económicas con tasas, intereses y créditos",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "mat-4m-oa1"
         },
         {
           "oaCodigo": "OA 2",
@@ -4227,7 +4231,8 @@
           "semanas": "Sem. 1–7",
           "titulo": "Fundamentar decisiones en situaciones de incerteza con distribuciones de probabilidad",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "mat-4m-oa2"
         },
         {
           "oaCodigo": "OA 3",
@@ -4236,7 +4241,8 @@
           "semanas": "Sem. 8–15",
           "titulo": "Construir modelos de crecimiento, decrecimiento y periodicidad con funciones",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "mat-4m-oa3"
         }
       ]
     },
@@ -4251,7 +4257,8 @@
           "semanas": "Sem. 1–7",
           "titulo": "Diseñar proyectos locales basados en evidencia científica para proteger el ambiente",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "cie-4m-oa2"
         },
         {
           "oaCodigo": "OA 3",
@@ -4260,7 +4267,8 @@
           "semanas": "Sem. 8–15",
           "titulo": "Modelar los efectos del cambio climático en ecosistemas y componentes del planeta",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "cie-4m-oa3"
         }
       ]
     },
@@ -4275,7 +4283,8 @@
           "semanas": "Sem. 1–7",
           "titulo": "Evaluar características y funcionamiento de la institucionalidad democrática",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "edc-4m-oa1"
         },
         {
           "oaCodigo": "OA 3",
@@ -4284,7 +4293,8 @@
           "semanas": "Sem. 1–7",
           "titulo": "Analizar el impacto de modelos de desarrollo y políticas económicas",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "edc-4m-oa3"
         },
         {
           "oaCodigo": "OA 4",
@@ -4293,7 +4303,8 @@
           "semanas": "Sem. 1–7",
           "titulo": "Comprender la importancia de los derechos laborales en Chile",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "edc-4m-oa4"
         },
         {
           "oaCodigo": "OA 5",
@@ -4302,7 +4313,8 @@
           "semanas": "Sem. 8–15",
           "titulo": "Relacionar libertad, igualdad y solidaridad en la convivencia democrática",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "edc-4m-oa5"
         },
         {
           "oaCodigo": "OA 6",
@@ -4311,7 +4323,8 @@
           "semanas": "Sem. 8–15",
           "titulo": "Evaluar oportunidades y riesgos de los medios de comunicación masiva y redes",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "edc-4m-oa6"
         }
       ]
     },
@@ -4326,7 +4339,8 @@
           "semanas": "Sem. 1–7",
           "titulo": "Explicar alcances, límites y fines del quehacer filosófico",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "fil-4m-oa1"
         },
         {
           "oaCodigo": "OA 2",
@@ -4335,7 +4349,8 @@
           "semanas": "Sem. 1–7",
           "titulo": "Formular preguntas filosóficas referidas a la praxis: ética y política",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "fil-4m-oa2"
         },
         {
           "oaCodigo": "OA 4",
@@ -4344,7 +4359,8 @@
           "semanas": "Sem. 8–15",
           "titulo": "Evaluar tipos de argumentos en textos filosóficos y fundamentar posturas",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "fil-4m-oa4"
         },
         {
           "oaCodigo": "OA 5",
@@ -4353,7 +4369,8 @@
           "semanas": "Sem. 8–15",
           "titulo": "Evaluar el impacto de ideas filosóficas de ontología, epistemología y ética",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "fil-4m-oa5"
         }
       ]
     },
@@ -4368,7 +4385,8 @@
           "semanas": "Sem. 1–7",
           "titulo": "Comprender información relevante para un propósito específico en textos",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "ing-4m-oa1"
         },
         {
           "oaCodigo": "OA 3",
@@ -4377,7 +4395,8 @@
           "semanas": "Sem. 1–7",
           "titulo": "Utilizar conocimiento del inglés en comprensión y producción de textos",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "ing-4m-oa3"
         },
         {
           "oaCodigo": "OA 4",
@@ -4386,7 +4405,8 @@
           "semanas": "Sem. 8–15",
           "titulo": "Producir y comprender con fluidez textos orales y escritos claros",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "ing-4m-oa4"
         }
       ]
     }

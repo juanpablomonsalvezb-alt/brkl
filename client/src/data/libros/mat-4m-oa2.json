@@ -1,0 +1,170 @@
+{
+  "id": "mat-4m-oa2",
+  "oaId": "mat-4m-oa2",
+  "curso": "4.º Medio",
+  "asignatura": "Matemática",
+  "capituloEtiqueta": "OA 2 · Módulo 1 · Matemática Financiera y Probabilidad",
+  "fuenteMineduc": "Referencia curricular: manual escolar oficial de matemática para media superior (Mineduc / Santillana) y temario oficial de exámenes libres. Redacción, ejemplos resueltos y esquemas de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Portada de la guía",
+      "subtituloIndice": "Portada",
+      "textoVoz": "Portada de la guía. Modelar experimentos aleatorios discretos y continuos, calcular esperanza matemática y analizar probabilidades bajo la curva normal..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "2",
+          "etiquetaUnidad": "Módulo 1 · Matemática Financiera y Probabilidad · OA 2",
+          "titulo": "Distribuciones de Probabilidad y Decisiones"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Desde el control de calidad en fábricas hasta los puntajes estandarizados y seguros de salud, la teoría de probabilidades modela fenómenos aleatorios con regularidades sorprendentes."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En esta guía trabajarás el valor esperado (esperanza matemática), la distribución binomial para ensayos repetidos y la distribución normal con su regla empírica."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Meta de aprendizaje",
+          "parrafos": [
+            "Calcularás esperanzas matemáticas, reconocerás situaciones binomiales y usarás la simetría de la curva normal para interpretar probabilidades."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Distribución binomial y distribución normal",
+      "subtituloIndice": "Concepto",
+      "textoVoz": "Distribución binomial y distribución normal. Módulo 1 · Matemática Financiera y Probabilidad.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Distribución binomial y distribución normal"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Modelos probabilísticos clave en 4.º Medio"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Modelo",
+            "Cuándo aplicarlo",
+            "Parámetros principales"
+          ],
+          "filas": [
+            [
+              "Valor esperado E(X)",
+              "Evaluar ganancia o pérdida promedio a largo plazo",
+              "Suma de cada valor x_i por su probabilidad P(x_i)"
+            ],
+            [
+              "Binomial B(n, p)",
+              "n ensayos independientes con dos resultados (éxito/fracaso) y probabilidad fija p",
+              "Número de ensayos n y probabilidad de éxito p"
+            ],
+            [
+              "Normal N(mu, sigma)",
+              "Variables continuas simétricas (estaturas, tiempos, errores de medición)",
+              "Media mu y desviación estándar sigma"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Ejemplo resuelto: esperanza matemática y regla empírica",
+      "subtituloIndice": "Ejemplo",
+      "textoVoz": "Ejemplo resuelto: esperanza matemática y regla empírica. Módulo 1 · Matemática Financiera y Probabilidad.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejemplo resuelto: esperanza matemática y regla empírica"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Evaluar si una rifa es justa y leer una curva normal",
+          "enunciado": "Un boleto cuesta $1.000. Hay 10% de probabilidad de ganar $6.000 y 90% de ganar $0. ¿Cuál es el premio esperado por boleto?",
+          "pasos": [
+            "Paso 1: Multiplica cada resultado por su probabilidad: E(X) = 6.000 · 0,10 + 0 · 0,90.",
+            "Paso 2: Calcula: E(X) = 600 + 0 = $600.",
+            "Paso 3: Compara con el costo del boleto ($1.000): la ganancia neta esperada es -$400 por boleto.",
+            "Conclusión: En promedio, por cada boleto de $1.000 el comprador recupera $600 y aporta $400 al fondo organizador."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Regla empírica de la distribución normal",
+      "subtituloIndice": "Concepto",
+      "textoVoz": "Regla empírica de la distribución normal. Módulo 1 · Matemática Financiera y Probabilidad.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Regla empírica de la distribución normal"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En cualquier distribución normal con media mu y desviación estándar sigma, aproximadamente el 68% de los datos se ubica entre mu - sigma y mu + sigma, el 95% dentro de dos desviaciones estándar y el 99,7% dentro de tres desviaciones estándar."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "barras_comparacion",
+            "rotulo": "Porcentaje aproximado de datos bajo la curva normal (escala 20)",
+            "pie": "Representación proporcional en escala de 20 unidades.",
+            "totalPartes": 20,
+            "barras": [
+              {
+                "etiqueta": "Dentro de 1 sigma (~68%)",
+                "pintadas": 14,
+                "color": "primario"
+              },
+              {
+                "etiqueta": "Entre 1 y 2 sigma (~27%)",
+                "pintadas": 5,
+                "color": "naranja"
+              },
+              {
+                "etiqueta": "Más de 2 sigma (~5%)",
+                "pintadas": 1,
+                "color": "primario"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Cierre y síntesis",
+      "subtituloIndice": "Cierre",
+      "textoVoz": "Cierre y síntesis. Módulo 1 · Matemática Financiera y Probabilidad.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cierre y síntesis"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Ideas clave"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "La esperanza E(X) resume el resultado promedio esperado tras muchas repeticiones.",
+            "Una distribución binomial exige ensayos independientes con probabilidad constante p de éxito.",
+            "La curva normal es simétrica respecto a su media mu (que coincide con mediana y moda).",
+            "Estandarizar con Z = (X - mu) / sigma permite comparar datos de escalas diferentes."
+          ]
+        }
+      ]
+    }
+  ]
+}
