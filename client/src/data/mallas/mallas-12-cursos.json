@@ -3905,7 +3905,7 @@
           "semestre": "S1",
           "unidad": "Módulo 1",
           "semanas": "Sem. 1–7",
-          "titulo": "Formular interpretaciones surgidas de sus análisis literarios, considerando",
+          "titulo": "Formular interpretaciones surgidas de sus análisis literarios",
           "nucleoExamen": true,
           "estado": "pendiente"
         },
@@ -3914,7 +3914,7 @@
           "semestre": "S1",
           "unidad": "Módulo 1",
           "semanas": "Sem. 1–7",
-          "titulo": "Analizar críticamente textos de diversos géneros discursivos no literarios orales, escritos y",
+          "titulo": "Analizar críticamente textos de diversos géneros discursivos no literarios",
           "nucleoExamen": true,
           "estado": "pendiente"
         },
@@ -3923,7 +3923,7 @@
           "semestre": "S2",
           "unidad": "Módulo 2",
           "semanas": "Sem. 8–15",
-          "titulo": "Analizar críticamente los géneros discursivos surgidos en diversas comunidades digitales (post, tweet",
+          "titulo": "Analizar críticamente los géneros discursivos surgidos en diversas comunidades digitales",
           "nucleoExamen": true,
           "estado": "pendiente"
         },
@@ -3932,7 +3932,7 @@
           "semestre": "S2",
           "unidad": "Módulo 2",
           "semanas": "Sem. 8–15",
-          "titulo": "Producir textos (orales, escritos o audiovisuales) coherentes y cohesionados, para comunicar sus",
+          "titulo": "Producir textos coherentes y cohesionados para comunicar análisis e interpretaciones",
           "nucleoExamen": true,
           "estado": "pendiente"
         }
@@ -3947,7 +3947,7 @@
           "semestre": "S1",
           "unidad": "Módulo 1",
           "semanas": "Sem. 1–7",
-          "titulo": "Tomar decisiones en situaciones de incerteza que involucren el análisis de datos estadísticos con",
+          "titulo": "Tomar decisiones en situaciones de incerteza con medidas de dispersión y probabilidad condicional",
           "nucleoExamen": true,
           "estado": "pendiente"
         },
@@ -3956,7 +3956,7 @@
           "semestre": "S1",
           "unidad": "Módulo 1",
           "semanas": "Sem. 1–7",
-          "titulo": "Aplicar modelos matemáticos que describen fenómenos o situaciones de crecimiento y decrecimiento, que",
+          "titulo": "Aplicar modelos matemáticos de crecimiento y decrecimiento exponencial y logarítmico",
           "nucleoExamen": true,
           "estado": "pendiente"
         },
@@ -3965,16 +3965,49 @@
           "semestre": "S2",
           "unidad": "Módulo 2",
           "semanas": "Sem. 8–15",
-          "titulo": "Resolver problemas de geometría euclidiana que involucran relaciones métricas entre ángulos, arcos",
+          "titulo": "Resolver problemas de geometría euclidiana con relaciones métricas en la circunferencia",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        }
+      ]
+    },
+    {
+      "slug": "ciencias-para-la-ciudadania",
+      "nombre": "Ciencias para la Ciudadanía",
+      "oas": [
+        {
+          "oaCodigo": "M1 OA 1",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Factores biológicos, ambientales y sociales que influyen en la salud humana",
           "nucleoExamen": true,
           "estado": "pendiente"
         },
         {
-          "oaCodigo": "OA 1",
+          "oaCodigo": "M1 OA 3",
+          "semestre": "S1",
+          "unidad": "Módulo 1",
+          "semanas": "Sem. 1–7",
+          "titulo": "Transmisión de agentes infecciosos y medidas de prevención en salud pública",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "M2 OA 1",
           "semestre": "S2",
           "unidad": "Módulo 2",
           "semanas": "Sem. 8–15",
-          "titulo": "Analizar, sobre la base de la investigación, factores biológicos, ambientales y sociales que influyen en",
+          "titulo": "Sustancias químicas de uso cotidiano en el hogar y el trabajo: beneficios y riesgos",
+          "nucleoExamen": true,
+          "estado": "pendiente"
+        },
+        {
+          "oaCodigo": "M2 OA 3",
+          "semestre": "S2",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Riesgos de origen natural o antrópico y estrategias de prevención y autocuidado",
           "nucleoExamen": true,
           "estado": "pendiente"
         }
@@ -3989,7 +4022,7 @@
           "semestre": "S1",
           "unidad": "Módulo 1",
           "semanas": "Sem. 1–7",
-          "titulo": "Identificar los fundamentos, atributos y dimensiones de la democracia y la ciudadanía, considerando las",
+          "titulo": "Fundamentos, atributos y dimensiones de la democracia y la ciudadanía",
           "nucleoExamen": true,
           "estado": "pendiente"
         },
@@ -3998,7 +4031,7 @@
           "semestre": "S1",
           "unidad": "Módulo 1",
           "semanas": "Sem. 1–7",
-          "titulo": "Investigar, a partir de casos de interés público, los mecanismos de acceso a la justicia y las",
+          "titulo": "Mecanismos de acceso a la justicia y resguardo de derechos en Chile",
           "nucleoExamen": true,
           "estado": "pendiente"
         },
@@ -4007,7 +4040,7 @@
           "semestre": "S1",
           "unidad": "Módulo 1",
           "semanas": "Sem. 1–7",
-          "titulo": "Evaluar las relaciones entre el Estado y el mercado, considerando temas como sueldos justos",
+          "titulo": "Relaciones entre el Estado y el mercado: impuestos, políticas públicas y empleo",
           "nucleoExamen": true,
           "estado": "pendiente"
         },
@@ -4016,7 +4049,7 @@
           "semestre": "S2",
           "unidad": "Módulo 2",
           "semanas": "Sem. 8–15",
-          "titulo": "Promover el reconocimiento, la defensa y exigibilidad de los derechos humanos en la vida",
+          "titulo": "Reconocimiento, defensa y exigibilidad de los derechos humanos",
           "nucleoExamen": true,
           "estado": "pendiente"
         },
@@ -4025,7 +4058,7 @@
           "semestre": "S2",
           "unidad": "Módulo 2",
           "semanas": "Sem. 8–15",
-          "titulo": "Reflexionar personal y grupalmente sobre diversas formas de participación y su aporte",
+          "titulo": "Formas de participación ciudadana y su aporte al bien común",
           "nucleoExamen": true,
           "estado": "pendiente"
         },
@@ -4034,7 +4067,7 @@
           "semestre": "S2",
           "unidad": "Módulo 2",
           "semanas": "Sem. 8–15",
-          "titulo": "Distinguir relaciones políticas, económicas y socioculturales que configuran el territorio en distintas",
+          "titulo": "Relaciones políticas, económicas y socioculturales que configuran el espacio geográfico",
           "nucleoExamen": true,
           "estado": "pendiente"
         }
@@ -4049,7 +4082,7 @@
           "semestre": "S1",
           "unidad": "Módulo 1",
           "semanas": "Sem. 1–7",
-          "titulo": "Describir las características del quehacer filosófico, considerando el problema de su origen y sentido",
+          "titulo": "Características del quehacer filosófico y el asombro como origen",
           "nucleoExamen": true,
           "estado": "pendiente"
         },
@@ -4058,7 +4091,7 @@
           "semestre": "S1",
           "unidad": "Módulo 1",
           "semanas": "Sem. 1–7",
-          "titulo": "Formular preguntas filosóficas referidas al ser y la naturaleza de la realidad que sean significativas",
+          "titulo": "Preguntas filosóficas sobre el ser y la naturaleza de la realidad (ontología)",
           "nucleoExamen": true,
           "estado": "pendiente"
         },
@@ -4067,7 +4100,7 @@
           "semestre": "S2",
           "unidad": "Módulo 2",
           "semanas": "Sem. 8–15",
-          "titulo": "Formular preguntas filosóficas referidas al conocimiento, la ciencia y la verdad que sean significativas",
+          "titulo": "Preguntas filosóficas sobre el conocimiento, la ciencia y la verdad (epistemología)",
           "nucleoExamen": true,
           "estado": "pendiente"
         },
@@ -4076,7 +4109,7 @@
           "semestre": "S2",
           "unidad": "Módulo 2",
           "semanas": "Sem. 8–15",
-          "titulo": "Aplicar principios y herramientas elementales de argumentación por escrito, considerando la consistencia",
+          "titulo": "Principios y herramientas elementales de argumentación filosófica",
           "nucleoExamen": true,
           "estado": "pendiente"
         }
@@ -4090,8 +4123,8 @@
           "oaCodigo": "OA 1",
           "semestre": "S1",
           "unidad": "Módulo 1",
-          "semanas": "Sem. 1–15",
-          "titulo": "Comprender información central de textos escritos en contextos relacionados con sus intereses e",
+          "semanas": "Sem. 1–7",
+          "titulo": "Comprender información central de textos escritos en contextos cotidianos y laborales",
           "nucleoExamen": true,
           "estado": "pendiente"
         },
@@ -4099,17 +4132,17 @@
           "oaCodigo": "OA 3",
           "semestre": "S1",
           "unidad": "Módulo 1",
-          "semanas": "Sem. 1–15",
-          "titulo": "Utilizar su conocimiento del inglés en la comprensión y producción de textos escritos breves y claros",
+          "semanas": "Sem. 1–7",
+          "titulo": "Utilizar conocimiento del inglés en la comprensión y producción de textos escritos",
           "nucleoExamen": true,
           "estado": "pendiente"
         },
         {
           "oaCodigo": "OA 4",
-          "semestre": "S1",
-          "unidad": "Módulo 1",
-          "semanas": "Sem. 1–15",
-          "titulo": "Producir y comprender con fluidez textos escritos breves y claros en situaciones comunicativas que",
+          "semestre": "S2",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Producir y comprender con fluidez textos escritos breves y claros",
           "nucleoExamen": true,
           "estado": "pendiente"
         }
@@ -4125,8 +4158,8 @@
           "oaCodigo": "OA 1",
           "semestre": "S1",
           "unidad": "Módulo 1",
-          "semanas": "Sem. 1–15",
-          "titulo": "Formular interpretaciones de obras que aborden un mismo tema o problema, comparando",
+          "semanas": "Sem. 1–7",
+          "titulo": "Formular interpretaciones comparadas de obras literarias sobre un mismo tema",
           "nucleoExamen": true,
           "estado": "pendiente"
         },
@@ -4134,17 +4167,17 @@
           "oaCodigo": "OA 3",
           "semestre": "S1",
           "unidad": "Módulo 1",
-          "semanas": "Sem. 1–15",
-          "titulo": "Evaluar críticamente textos de diversos géneros no literarios (orales, escritos y audiovisuales)",
+          "semanas": "Sem. 1–7",
+          "titulo": "Evaluar críticamente textos de diversos géneros no literarios",
           "nucleoExamen": true,
           "estado": "pendiente"
         },
         {
           "oaCodigo": "OA 5",
-          "semestre": "S1",
-          "unidad": "Módulo 1",
-          "semanas": "Sem. 1–15",
-          "titulo": "Producir textos (orales, escritos o audiovisuales) coherentes y cohesionados para comunicar sus análisis",
+          "semestre": "S2",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Producir textos coherentes y cohesionados para comunicar análisis y posturas",
           "nucleoExamen": true,
           "estado": "pendiente"
         }
@@ -4158,8 +4191,8 @@
           "oaCodigo": "OA 1",
           "semestre": "S1",
           "unidad": "Módulo 1",
-          "semanas": "Sem. 1–15",
-          "titulo": "Fundamentar decisiones en el ámbito financiero y económico personal o comunitario, a partir de modelos",
+          "semanas": "Sem. 1–7",
+          "titulo": "Fundamentar decisiones financieras y económicas con tasas, intereses y créditos",
           "nucleoExamen": true,
           "estado": "pendiente"
         },
@@ -4167,17 +4200,17 @@
           "oaCodigo": "OA 2",
           "semestre": "S1",
           "unidad": "Módulo 1",
-          "semanas": "Sem. 1–15",
-          "titulo": "Fundamentar decisiones en situaciones de incerteza, a partir del análisis crítico de datos estadísticos",
+          "semanas": "Sem. 1–7",
+          "titulo": "Fundamentar decisiones en situaciones de incerteza con distribuciones de probabilidad",
           "nucleoExamen": true,
           "estado": "pendiente"
         },
         {
           "oaCodigo": "OA 3",
-          "semestre": "S1",
-          "unidad": "Módulo 1",
-          "semanas": "Sem. 1–15",
-          "titulo": "Construir modelos de situaciones o fenómenos de crecimiento, decrecimiento y periódicos que involucren",
+          "semestre": "S2",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Construir modelos de crecimiento, decrecimiento y periodicidad con funciones",
           "nucleoExamen": true,
           "estado": "pendiente"
         }
@@ -4191,17 +4224,17 @@
           "oaCodigo": "OA 2",
           "semestre": "S1",
           "unidad": "Módulo 1",
-          "semanas": "Sem. 1–15",
-          "titulo": "Diseñar proyectos locales, basados en evidencia científica, para la protección y utilización sostenible",
+          "semanas": "Sem. 1–7",
+          "titulo": "Diseñar proyectos locales basados en evidencia científica para proteger el ambiente",
           "nucleoExamen": true,
           "estado": "pendiente"
         },
         {
           "oaCodigo": "OA 3",
-          "semestre": "S1",
-          "unidad": "Módulo 1",
-          "semanas": "Sem. 1–15",
-          "titulo": "Modelar los efectos del cambio climático en diversos ecosistemas y sus componentes biológicos, físicos y",
+          "semestre": "S2",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Modelar los efectos del cambio climático en ecosistemas y componentes del planeta",
           "nucleoExamen": true,
           "estado": "pendiente"
         }
@@ -4212,47 +4245,47 @@
       "nombre": "Educación Ciudadana",
       "oas": [
         {
-          "oaCodigo": "OA 01",
+          "oaCodigo": "OA 1",
           "semestre": "S1",
           "unidad": "Módulo 1",
           "semanas": "Sem. 1–7",
-          "titulo": "Evaluar las características y funcionamiento de la institucionalidad democrática, las formas de",
+          "titulo": "Evaluar características y funcionamiento de la institucionalidad democrática",
           "nucleoExamen": true,
           "estado": "pendiente"
         },
         {
-          "oaCodigo": "OA 03",
+          "oaCodigo": "OA 3",
           "semestre": "S1",
           "unidad": "Módulo 1",
           "semanas": "Sem. 1–7",
-          "titulo": "Analizar el impacto de diversos modelos de desarrollo y las políticas económicas en la vida cotidiana y",
+          "titulo": "Analizar el impacto de modelos de desarrollo y políticas económicas",
           "nucleoExamen": true,
           "estado": "pendiente"
         },
         {
-          "oaCodigo": "OA 04",
+          "oaCodigo": "OA 4",
           "semestre": "S1",
           "unidad": "Módulo 1",
           "semanas": "Sem. 1–7",
-          "titulo": "Comprender la importancia de los derechos laborales en Chile, considerando las principales tendencias",
+          "titulo": "Comprender la importancia de los derechos laborales en Chile",
           "nucleoExamen": true,
           "estado": "pendiente"
         },
         {
-          "oaCodigo": "OA 05",
+          "oaCodigo": "OA 5",
           "semestre": "S2",
           "unidad": "Módulo 2",
           "semanas": "Sem. 8–15",
-          "titulo": "Objetivo curricular MINEDUC",
+          "titulo": "Relacionar libertad, igualdad y solidaridad en la convivencia democrática",
           "nucleoExamen": true,
           "estado": "pendiente"
         },
         {
-          "oaCodigo": "OA 06",
+          "oaCodigo": "OA 6",
           "semestre": "S2",
           "unidad": "Módulo 2",
           "semanas": "Sem. 8–15",
-          "titulo": "Evaluar oportunidades y riesgos de los medios de comunicación masiva y del uso de las nuevas tecnologías",
+          "titulo": "Evaluar oportunidades y riesgos de los medios de comunicación masiva y redes",
           "nucleoExamen": true,
           "estado": "pendiente"
         }
@@ -4267,7 +4300,7 @@
           "semestre": "S1",
           "unidad": "Módulo 1",
           "semanas": "Sem. 1–7",
-          "titulo": "Explicar los alcances, límites y fines del quehacer filosófico, considerando sus aportes al conocimiento",
+          "titulo": "Explicar alcances, límites y fines del quehacer filosófico",
           "nucleoExamen": true,
           "estado": "pendiente"
         },
@@ -4276,7 +4309,7 @@
           "semestre": "S1",
           "unidad": "Módulo 1",
           "semanas": "Sem. 1–7",
-          "titulo": "Formular preguntas filosóficas referidas a la praxis que sean significativas para su vida, considerando",
+          "titulo": "Formular preguntas filosóficas referidas a la praxis: ética y política",
           "nucleoExamen": true,
           "estado": "pendiente"
         },
@@ -4285,7 +4318,7 @@
           "semestre": "S2",
           "unidad": "Módulo 2",
           "semanas": "Sem. 8–15",
-          "titulo": "Evaluar diferentes tipos de argumentos presentes en textos filosóficos y fundamentar su validez o",
+          "titulo": "Evaluar tipos de argumentos en textos filosóficos y fundamentar posturas",
           "nucleoExamen": true,
           "estado": "pendiente"
         },
@@ -4294,7 +4327,7 @@
           "semestre": "S2",
           "unidad": "Módulo 2",
           "semanas": "Sem. 8–15",
-          "titulo": "Evaluar el impacto de ideas filosóficas relacionadas con la ontología, la epistemología y la ética en",
+          "titulo": "Evaluar el impacto de ideas filosóficas de ontología, epistemología y ética",
           "nucleoExamen": true,
           "estado": "pendiente"
         }
@@ -4308,8 +4341,8 @@
           "oaCodigo": "OA 1",
           "semestre": "S1",
           "unidad": "Módulo 1",
-          "semanas": "Sem. 1–15",
-          "titulo": "Comprender información relevante para un propósito específico en textos orales y escritos en contextos",
+          "semanas": "Sem. 1–7",
+          "titulo": "Comprender información relevante para un propósito específico en textos",
           "nucleoExamen": true,
           "estado": "pendiente"
         },
@@ -4317,17 +4350,17 @@
           "oaCodigo": "OA 3",
           "semestre": "S1",
           "unidad": "Módulo 1",
-          "semanas": "Sem. 1–15",
-          "titulo": "Utilizar su conocimiento del inglés en la comprensión y producción de textos orales y escritos claros",
+          "semanas": "Sem. 1–7",
+          "titulo": "Utilizar conocimiento del inglés en comprensión y producción de textos",
           "nucleoExamen": true,
           "estado": "pendiente"
         },
         {
           "oaCodigo": "OA 4",
-          "semestre": "S1",
-          "unidad": "Módulo 1",
-          "semanas": "Sem. 1–15",
-          "titulo": "Producir y comprender con fluidez textos orales y escritos claros en situaciones comunicativas que",
+          "semestre": "S2",
+          "unidad": "Módulo 2",
+          "semanas": "Sem. 8–15",
+          "titulo": "Producir y comprender con fluidez textos orales y escritos claros",
           "nucleoExamen": true,
           "estado": "pendiente"
         }
