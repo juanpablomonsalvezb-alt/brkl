@@ -1,0 +1,207 @@
+{
+  "id": "cie-3m-m1-oa3",
+  "oaId": "cie-3m-m1-oa3",
+  "curso": "3.º Medio",
+  "asignatura": "Ciencias para la Ciudadanía",
+  "capituloEtiqueta": "M1 OA 3 · Módulo 1 · Bienestar y Salud",
+  "fuenteMineduc": "Referencia curricular: manual escolar oficial del módulo científico para media superior (Mineduc) y temario oficial de exámenes libres. Redacción, ejemplos y esquemas de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Portada de la guía",
+      "subtituloIndice": "Portada",
+      "textoVoz": "Portada de la guía. Comparar bacterias, virus, hongos y protozoos, interpretar curvas epidemiológicas y fundamentar la importancia de la vacunación y la higiene..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "13",
+          "etiquetaUnidad": "Módulo 1 · Bienestar y Salud · M1 OA 3",
+          "titulo": "Agentes Infecciosos y Salud Pública"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Cada año los sistemas de salud vigilan brotes de influenza, infecciones gastrointestinales y resistencia a antibióticos. Comprender cómo se transmiten los patógenos permite proteger tanto la salud personal como la comunitaria."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En esta guía diferenciarás los principales agentes infecciosos, analizarás vías de contagio y evaluarás con evidencia el impacto de las vacunas y el uso responsable de antibióticos."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Meta de aprendizaje",
+          "parrafos": [
+            "Distinguirás tipos de patógenos, interpretarás vías de transmisión y justificarás medidas de prevención individual y colectiva."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Tipos de agentes infecciosos",
+      "subtituloIndice": "Concepto",
+      "textoVoz": "Tipos de agentes infecciosos. Módulo 1 · Bienestar y Salud.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Tipos de agentes infecciosos"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Comparación de patógenos principales"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Agente",
+            "Estructura básica",
+            "Ejemplo y tratamiento habitual"
+          ],
+          "filas": [
+            [
+              "Bacterias",
+              "Células procariontes con metabolismo propio",
+              "Tuberculosis, faringitis estreptocócica; antibióticos prescritos"
+            ],
+            [
+              "Virus",
+              "Material genético envuelto en cápside; requieren célula huésped",
+              "Influenza, sarampión, VIH; prevención con vacunas y antivirales"
+            ],
+            [
+              "Hongos",
+              "Eucariontes unicelulares o multicelulares",
+              "Candidiasis, pie de atleta; antimicóticos"
+            ],
+            [
+              "Protozoos",
+              "Eucariontes unicelulares parásitos",
+              "Malaria, enfermedad de Chagas; antiparasitarios y control de vectores"
+            ]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Antibióticos y virus",
+          "parrafos": [
+            "Los antibióticos actúan sobre estructuras bacterianas y no tienen efecto alguno contra los virus. Automedicarse con antibióticos favorece la aparición de bacterias resistentes."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Cadena de transmisión e inmunidad",
+      "subtituloIndice": "Concepto",
+      "textoVoz": "Cadena de transmisión e inmunidad. Módulo 1 · Bienestar y Salud.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cadena de transmisión e inmunidad"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los patógenos se propagan por contacto directo, gotículas respiratorias, agua o alimentos contaminados, y vectores biológicos como mosquitos o vinchucas. Cortar cualquier eslabón de esa cadena detiene el brote."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Las vacunas entrenan al sistema inmune adaptativo (linfocitos B y T de memoria) mediante antígenos inactivados o fragmentos seguros, logrando inmunidad individual y protección colectiva (inmunidad de rebaño) cuando la cobertura supera umbrales altos."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "barras_comparacion",
+            "rotulo": "Cobertura vacunal necesaria para frenar brotes muy contagiosos (escala 10)",
+            "pie": "Representación proporcional en escala de 10 unidades.",
+            "totalPartes": 10,
+            "barras": [
+              {
+                "etiqueta": "Población inmunizada (90%)",
+                "pintadas": 9,
+                "color": "primario"
+              },
+              {
+                "etiqueta": "Susceptibles protegidos (10%)",
+                "pintadas": 1,
+                "color": "naranja"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Ejemplo guiado: interpretar un brote estacional",
+      "subtituloIndice": "Ejemplo",
+      "textoVoz": "Ejemplo guiado: interpretar un brote estacional. Módulo 1 · Bienestar y Salud.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejemplo guiado: interpretar un brote estacional"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Análisis de datos epidemiológicos",
+          "enunciado": "En una ciudad, los casos semanales de infección respiratoria viral pasaron de 120 a 680 en tres semanas de invierno, concentrándose en salas poco ventiladas.",
+          "pasos": [
+            "Paso 1: Reconoce la vía principal de contagio (aerosoles y gotículas en espacios cerrados).",
+            "Paso 2: Descarta antibióticos como medida de control porque el agente es viral.",
+            "Paso 3: Selecciona medidas efectivas de corte de transmisión (ventilación cruzada, lavado de manos, mascarilla en personas sintomáticas y vacunación preventiva).",
+            "Conclusión: La combinación de ventilación, higiene respiratoria y vacunación reduce drásticamente la velocidad de contagio."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Práctica de evaluación científica",
+      "subtituloIndice": "Practica",
+      "textoVoz": "Práctica de evaluación científica. Módulo 1 · Bienestar y Salud.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Práctica de evaluación científica"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Aplica criterios epidemiológicos"
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Desafío 1: Explica por qué suspender un tratamiento antibiótico antes de tiempo promueve la resistencia bacteriana.",
+          "respuesta": "Orientación: Piensa en qué bacterias sobreviven primero cuando la dosis baja prematuramente."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Desafío 2: Diferencia cómo protege la inmunidad de rebaño a bebés o personas inmunocomprometidas que no pueden vacunarse.",
+          "respuesta": "Orientación: Relaciona alta cobertura vacunal con menor circulación del patógeno."
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Cierre y vocabulario clave",
+      "subtituloIndice": "Cierre",
+      "textoVoz": "Cierre y vocabulario clave. Módulo 1 · Bienestar y Salud.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cierre y vocabulario clave"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Glosario esencial"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Patógeno: microorganismo o partícula capaz de causar enfermedad infecciosa.",
+            "Vector biológico: organismo (como un insecto) que transporta un patógeno entre huéspedes.",
+            "Resistencia antimicrobiana: capacidad de bacterias de sobrevivir a fármacos diseñados para eliminarlas.",
+            "Inmunidad de rebaño: protección indirecta de la comunidad cuando una alta proporción está inmunizada."
+          ]
+        }
+      ]
+    }
+  ]
+}

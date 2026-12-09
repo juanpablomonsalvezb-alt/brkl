@@ -1,0 +1,208 @@
+{
+  "id": "cie-3m-m2-oa3",
+  "oaId": "cie-3m-m2-oa3",
+  "curso": "3.º Medio",
+  "asignatura": "Ciencias para la Ciudadanía",
+  "capituloEtiqueta": "M2 OA 3 · Módulo 2 · Seguridad, Prevención y Autocuidado",
+  "fuenteMineduc": "Referencia curricular: manual escolar oficial del módulo científico para media superior (Mineduc) y temario oficial de exámenes libres. Redacción, ejemplos y esquemas de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Portada de la guía",
+      "subtituloIndice": "Portada",
+      "textoVoz": "Portada de la guía. Diferenciar amenaza, vulnerabilidad y riesgo, comprender fenómenos geofísicos e hidrometeorológicos en Chile y proponer medidas de mitigación..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "23",
+          "etiquetaUnidad": "Módulo 2 · Seguridad, Prevención y Autocuidado · M2 OA 3",
+          "titulo": "Gestión de Riesgos Naturales y Antrópicos"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Chile se ubica sobre el margen convergente entre las placas de Nazca y Sudamericana y presenta relieves abruptos con alta variabilidad climática. Terremotos, tsunamis, erupciones volcánicas, aluviones e incendios forestales forman parte de nuestra geografía."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En esta guía comprenderás que los desastres no son simplemente 'naturales': el riesgo depende tanto de la amenaza física como de nuestra vulnerabilidad y capacidad de preparación."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Meta de aprendizaje",
+          "parrafos": [
+            "Aplicarás la relación Riesgo = Amenaza x Vulnerabilidad para analizar amenazas del territorio chileno y diseñar planes familiares y escolares de respuesta."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Amenaza, vulnerabilidad y riesgo",
+      "subtituloIndice": "Concepto",
+      "textoVoz": "Amenaza, vulnerabilidad y riesgo. Módulo 2 · Seguridad, Prevención y Autocuidado.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Amenaza, vulnerabilidad y riesgo"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Tres conceptos que no son sinónimos"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La amenaza es la probabilidad de que ocurra un fenómeno potencialmente destructivo (un sismo, una crecida de río o un incendio). La vulnerabilidad refleja cuán expuesta o frágil está una comunidad (construcción precaria, viviendas en quebradas, falta de vías de evacuación)."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El riesgo surge de la interacción entre ambos factores: no podemos impedir que tiemble, pero sí podemos reducir drásticamente el riesgo mediante normas sísmicas, ordenamiento territorial y educación preventiva."
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Principales amenazas en Chile"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Origen",
+            "Fenómenos característicos",
+            "Medida clave de mitigación"
+          ],
+          "filas": [
+            [
+              "Geofísico",
+              "Sismos, tsunamis, erupciones volcánicas",
+              "Norma sísmica, zonas de seguridad sobre cota 30 m"
+            ],
+            [
+              "Hidrometeorológico",
+              "Aluviones, inundaciones, sequías prolongadas",
+              "No construir en quebradas, limpieza de cauces"
+            ],
+            [
+              "Antrópico / mixto",
+              "Incendios forestales, derrames industriales",
+              "Cortafuegos, manejo de vegetación, fiscalización"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Ciclo de gestión del riesgo",
+      "subtituloIndice": "Concepto",
+      "textoVoz": "Ciclo de gestión del riesgo. Módulo 2 · Seguridad, Prevención y Autocuidado.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ciclo de gestión del riesgo"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Una gestión moderna de desastres actúa en tres fases continuas: antes (prevención, mitigación y preparación con simulacros y kit de emergencia), durante (respuesta coordinada y evacuación hacia zonas seguras) y después (rehabilitación y reconstrucción más resiliente)."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "barras_comparacion",
+            "rotulo": "Componentes del enfoque preventivo frente a emergencias (escala 12)",
+            "pie": "Representación proporcional en escala de 12 unidades.",
+            "totalPartes": 12,
+            "barras": [
+              {
+                "etiqueta": "Prevención y planificación",
+                "pintadas": 5,
+                "color": "primario"
+              },
+              {
+                "etiqueta": "Respuesta y evacuación",
+                "pintadas": 4,
+                "color": "naranja"
+              },
+              {
+                "etiqueta": "Recuperación resiliente",
+                "pintadas": 3,
+                "color": "primario"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Ejemplo guiado: reducir el riesgo de aluvión",
+      "subtituloIndice": "Ejemplo",
+      "textoVoz": "Ejemplo guiado: reducir el riesgo de aluvión. Módulo 2 · Seguridad, Prevención y Autocuidado.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejemplo guiado: reducir el riesgo de aluvión"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Diagnóstico territorial en zona precordillerana",
+          "enunciado": "Una localidad ubicada en la desembocadura de una quebrada seca registra lluvias intensas con isoterma cero alta (llueve donde normalmente nieva).",
+          "pasos": [
+            "Paso 1: Identifica la amenaza: remoción en masa o aluvión por saturación de suelos en pendiente.",
+            "Paso 2: Identifica la vulnerabilidad: viviendas emplazadas en el cauce natural y ausencia de alarmas tempranas.",
+            "Paso 3: Propone acciones de mitigación: obras de contención, zonificación que prohíba habitar el cauce y rutas de evacuación hacia terrenos altos.",
+            "Conclusión: Bajar la vulnerabilidad transforma un evento extremo en una emergencia manejable sin pérdida de vidas."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Práctica de prevención y autocuidado",
+      "subtituloIndice": "Practica",
+      "textoVoz": "Práctica de prevención y autocuidado. Módulo 2 · Seguridad, Prevención y Autocuidado.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Práctica de prevención y autocuidado"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Evalúa escenarios reales"
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Desafío 1: Explica por qué un sismo de igual magnitud puede causar daños leves en una ciudad y catástrofes en otra.",
+          "respuesta": "Orientación: Usa los conceptos de vulnerabilidad estructural y preparación comunitaria."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Desafío 2: Indica cuatro elementos indispensables en un kit familiar de emergencia para 72 horas.",
+          "respuesta": "Orientación: Incluye agua, iluminación, comunicación y botiquín."
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Cierre y vocabulario clave",
+      "subtituloIndice": "Cierre",
+      "textoVoz": "Cierre y vocabulario clave. Módulo 2 · Seguridad, Prevención y Autocuidado.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cierre y vocabulario clave"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Conceptos clave"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Amenaza: fenómeno natural o humano con potencial de causar daño.",
+            "Vulnerabilidad: grado de exposición y fragilidad de personas e infraestructura.",
+            "Resiliencia: capacidad de una comunidad para resistir, adaptarse y recuperarse tras un evento adverso.",
+            "Mitigación: medidas estructurales y educativas para disminuir impactos futuros."
+          ]
+        }
+      ]
+    }
+  ]
+}

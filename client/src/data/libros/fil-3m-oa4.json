@@ -1,0 +1,200 @@
+{
+  "id": "fil-3m-oa4",
+  "oaId": "fil-3m-oa4",
+  "curso": "3.º Medio",
+  "asignatura": "Filosofía",
+  "capituloEtiqueta": "OA 4 · Módulo 2 · Conocimiento y Argumentación",
+  "fuenteMineduc": "Referencia curricular: manual escolar de Filosofía para enseñanza media superior (Mineduc / SM y Santillana), guías docentes y temario oficial de exámenes libres. Redacción, diálogos y actividades de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Portada de la guía",
+      "subtituloIndice": "Portada",
+      "textoVoz": "Portada de la guía. Contrastar racionalismo, empirismo y criticismo, y comprender criterios de verdad y demarcación científica..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "4",
+          "etiquetaUnidad": "Módulo 2 · Conocimiento y Argumentación · OA 4",
+          "titulo": "Epistemología: Conocimiento, Ciencia y Verdad"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "¿Cómo sabemos que lo que creemos es verdadero? ¿Basta con observar o necesitamos además principios de la razón? La epistemología examina cómo conocemos, qué distingue a la ciencia de la pseudociencia y cuáles son los límites del saber."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En esta guía estudiarás el debate entre racionalismo, empirismo y síntesis kantiana, junto con las principales teorías de la verdad."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Propósito",
+          "parrafos": [
+            "Evaluarás distintas fuentes del conocimiento y aplicarás criterios rigurosos para distinguir conocimiento fundamentado de mera opinión."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Corrientes sobre el origen del conocimiento",
+      "subtituloIndice": "Concepto",
+      "textoVoz": "Corrientes sobre el origen del conocimiento. Módulo 2 · Conocimiento y Argumentación.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Corrientes sobre el origen del conocimiento"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Racionalismo, empirismo y criticismo"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Corriente",
+            "Fuente principal del saber",
+            "Representante clave"
+          ],
+          "filas": [
+            [
+              "Racionalismo",
+              "La razón y las ideas claras y distintas",
+              "René Descartes (duda metódica, cogito)"
+            ],
+            [
+              "Empirismo",
+              "La experiencia sensorial y la observación",
+              "John Locke y David Hume (mente como hoja en blanco)"
+            ],
+            [
+              "Criticismo",
+              "Síntesis entre datos sensibles y estructuras de la razón",
+              "Immanuel Kant"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Verdad y método científico",
+      "subtituloIndice": "Concepto",
+      "textoVoz": "Verdad y método científico. Módulo 2 · Conocimiento y Argumentación.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Verdad y método científico"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En filosofía suelen analizarse tres criterios de verdad: correspondencia (el enunciado coincide con los hechos), coherencia (no contradice el sistema de proposiciones aceptadas) y consenso o utilidad pragmática."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En filosofía de la ciencia, Karl Popper propuso la falsabilidad como criterio de demarcación: una teoría es científica si arriesga predicciones que podrían ser refutadas mediante evidencia empírica."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "barras_comparacion",
+            "rotulo": "Condiciones clásicas del conocimiento (creencia verdadera justificada, escala 9)",
+            "pie": "Representación proporcional en escala de 9 unidades.",
+            "totalPartes": 9,
+            "barras": [
+              {
+                "etiqueta": "Creencia asumida",
+                "pintadas": 3,
+                "color": "primario"
+              },
+              {
+                "etiqueta": "Verdad contrastable",
+                "pintadas": 3,
+                "color": "naranja"
+              },
+              {
+                "etiqueta": "Justificación racional",
+                "pintadas": 3,
+                "color": "primario"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Ejemplo guiado: ciencia frente a pseudociencia",
+      "subtituloIndice": "Ejemplo",
+      "textoVoz": "Ejemplo guiado: ciencia frente a pseudociencia. Módulo 2 · Conocimiento y Argumentación.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejemplo guiado: ciencia frente a pseudociencia"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Aplicar el criterio de falsabilidad",
+          "enunciado": "Compara dos afirmaciones: (A) 'Los metales se dilatan al aumentar la temperatura' frente a (B) 'Un amuleto invisible trae suerte, y si falla es porque dudaste'.",
+          "pasos": [
+            "Paso 1: Evalúa si (A) puede ponerse a prueba: sí, basta calentar una barra metálica y medir su longitud.",
+            "Paso 2: Evalúa si (B) admite refutación: no, porque siempre ofrece una excusa inmunizada contra toda prueba.",
+            "Paso 3: Concluye según Popper: (A) es un enunciado científico falsable; (B) carece de carácter científico.",
+            "Conclusión: La fortaleza de la ciencia no es ser infalible, sino someter sus hipótesis a pruebas que pueden corregirlas."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Práctica epistemológica",
+      "subtituloIndice": "Practica",
+      "textoVoz": "Práctica epistemológica. Módulo 2 · Conocimiento y Argumentación.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Práctica epistemológica"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Examina cómo conocemos"
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Desafío 1: Explica con tus palabras la diferencia entre 'tener una opinión' y 'poseer conocimiento justificado'.",
+          "respuesta": "Orientación: Usa las tres condiciones clásicas: creencia, verdad y justificación."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Desafío 2: Menciona por qué Hume cuestionó que la costumbre baste para demostrar con certeza absoluta que el sol saldrá mañana.",
+          "respuesta": "Orientación: Relaciona experiencia pasada con el problema de la inducción."
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Cierre y vocabulario clave",
+      "subtituloIndice": "Cierre",
+      "textoVoz": "Cierre y vocabulario clave. Módulo 2 · Conocimiento y Argumentación.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cierre y vocabulario clave"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Glosario epistemológico"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Epistemología: rama filosófica que estudia el conocimiento, su validez y los métodos científicos.",
+            "Falsabilidad: posibilidad de diseñar una observación que refute una hipótesis si es falsa.",
+            "Empirismo: postura que funda todo conocimiento del mundo en la experiencia sensible.",
+            "Escepticismo: actitud que cuestiona la posibilidad de alcanzar certezas absolutas."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,214 @@
+{
+  "id": "cie-3m-m1-oa1",
+  "oaId": "cie-3m-m1-oa1",
+  "curso": "3.º Medio",
+  "asignatura": "Ciencias para la Ciudadanía",
+  "capituloEtiqueta": "M1 OA 1 · Módulo 1 · Bienestar y Salud",
+  "fuenteMineduc": "Referencia curricular: manual escolar oficial del módulo científico para media superior (Mineduc) y temario oficial de exámenes libres. Redacción, ejemplos y esquemas de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Portada de la guía",
+      "subtituloIndice": "Portada",
+      "textoVoz": "Portada de la guía. Explicar la interacción entre determinantes biológicos, hábitos cotidianos y entorno social en el bienestar físico y mental..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "11",
+          "etiquetaUnidad": "Módulo 1 · Bienestar y Salud · M1 OA 1",
+          "titulo": "Salud Integral y Factores de Riesgo"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La salud no es simplemente la ausencia de enfermedad: la Organización Mundial de la Salud la entiende como un equilibrio dinámico que abarca lo biológico, lo psicológico y lo social."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En esta guía examinarás cómo interactúan la genética, el ambiente que respiramos, los hábitos de descanso y alimentación, y el acceso a servicios de salud en nuestra vida cotidiana."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Propósito",
+          "parrafos": [
+            "Clasificarás determinantes de salud, distinguirás factores modificables de no modificables y evaluarás decisiones preventivas con evidencia."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Determinantes de la salud humana",
+      "subtituloIndice": "Concepto",
+      "textoVoz": "Determinantes de la salud humana. Módulo 1 · Bienestar y Salud.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Determinantes de la salud humana"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Cuatro dimensiones interconectadas"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Cada enfermedad o estado de bienestar resulta de múltiples causas combinadas. Un antecedente genético puede elevar el riesgo de hipertensión, pero la dieta, la actividad física y el manejo del estrés influyen decisivamente en si aparece o no."
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Clasificación de determinantes de salud"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Dimensión",
+            "Ejemplos concretos",
+            "¿Es modificable?"
+          ],
+          "filas": [
+            [
+              "Biológica",
+              "Carga genética, edad, sexo biológico",
+              "Principalmente no modificable"
+            ],
+            [
+              "Estilos de vida",
+              "Sueño, alimentación, actividad física, consumo de sustancias",
+              "Altamente modificable"
+            ],
+            [
+              "Entorno físico",
+              "Calidad del aire, agua potable, ruido urbano, vivienda",
+              "Modificable con políticas públicas"
+            ],
+            [
+              "Sistema de salud",
+              "Acceso oportuno a vacunación, control preventivo y atención",
+              "Modificable colectivamente"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Estrés, sueño y salud mental juvenil",
+      "subtituloIndice": "Concepto",
+      "textoVoz": "Estrés, sueño y salud mental juvenil. Módulo 1 · Bienestar y Salud.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Estrés, sueño y salud mental juvenil"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Durante la adolescencia, el cerebro reorganiza conexiones clave para regular emociones y consolidar aprendizajes. Dormir menos de 8 horas de manera crónica eleva el cortisol, debilita la memoria de trabajo y aumenta la irritabilidad."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Del mismo modo, el consumo temprano de alcohol, tabaco o vapeadores afecta el desarrollo pulmonar y neurológico, generando dependencia y reduciendo el rendimiento físico."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "barras_comparacion",
+            "rotulo": "Peso relativo aproximado de factores sobre la salud poblacional (modelo Lalonde, escala 10)",
+            "pie": "Representación proporcional en escala de 10 unidades.",
+            "totalPartes": 10,
+            "barras": [
+              {
+                "etiqueta": "Estilos de vida",
+                "pintadas": 4,
+                "color": "primario"
+              },
+              {
+                "etiqueta": "Biología humana",
+                "pintadas": 3,
+                "color": "naranja"
+              },
+              {
+                "etiqueta": "Entorno y sistema",
+                "pintadas": 3,
+                "color": "primario"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Ejemplo guiado: analizar un caso de salud",
+      "subtituloIndice": "Ejemplo",
+      "textoVoz": "Ejemplo guiado: analizar un caso de salud. Módulo 1 · Bienestar y Salud.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejemplo guiado: analizar un caso de salud"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Evaluar factores de riesgo en una comuna",
+          "enunciado": "En un barrio industrial con altos niveles de material particulado PM2,5 se observa un aumento de crisis asmáticas en escolares que además pasan muchas horas en interiores con humo de tabaco.",
+          "pasos": [
+            "Paso 1: Identifica el factor ambiental externo (contaminación atmosférica por PM2,5).",
+            "Paso 2: Identifica el factor conductual modificable (exposición a humo intradomiciliario).",
+            "Paso 3: Distingue la predisposición biológica (hiperreactividad bronquial).",
+            "Paso 4: Propone medidas complementarias (espacios libres de humo en el hogar y alerta ambiental comunitaria).",
+            "Conclusión: La prevención eficaz combina hábitos saludables individuales con mejoras en el ambiente compartido."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Práctica de análisis",
+      "subtituloIndice": "Practica",
+      "textoVoz": "Práctica de análisis. Módulo 1 · Bienestar y Salud.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Práctica de análisis"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Aplica el enfoque multidimensional"
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Desafío 1: Señala dos factores modificables y uno no modificable relacionados con la salud cardiovascular.",
+          "respuesta": "Orientación: Distingue entre herencia familiar y hábitos diarios."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Desafío 2: Explica por qué la falta crónica de sueño afecta tanto la salud mental como la inmunidad.",
+          "respuesta": "Orientación: Considera el rol del descanso en la regulación hormonal y cerebral."
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Cierre y vocabulario clave",
+      "subtituloIndice": "Cierre",
+      "textoVoz": "Cierre y vocabulario clave. Módulo 1 · Bienestar y Salud.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cierre y vocabulario clave"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Conceptos clave"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Determinante social de salud: condición del entorno donde las personas nacen, estudian y trabajan.",
+            "Factor de riesgo: rasgo o exposición que incrementa la probabilidad de enfermar.",
+            "Factor protector: hábito o condición comunitaria que fortalece el bienestar.",
+            "Prevención primaria: acciones destinadas a evitar la aparición de enfermedades antes de que ocurran."
+          ]
+        }
+      ]
+    }
+  ]
+}
