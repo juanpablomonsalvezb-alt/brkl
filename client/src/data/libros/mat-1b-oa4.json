@@ -1,0 +1,135 @@
+{
+  "id": "mat-1b-oa4",
+  "oaId": "mat-1b-oa4",
+  "curso": "1.º Básico",
+  "asignatura": "Matemática",
+  "capituloEtiqueta": "OA 4 · Módulo 1 · Números hasta 20",
+  "fuenteMineduc": "Referencia curricular: Casa del Saber 1.º Básico (Santillana), texto escolar oficial y guías docentes del nivel (Mineduc) y temario de exámenes libres. Redacción, ejemplos resueltos y esquemas de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Portada de la guía",
+      "subtituloIndice": "Portada",
+      "textoVoz": "Portada de la guía. Ubicar y ordenar cantidades hasta veinte en forma creciente y decreciente sobre la cinta numérica..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "4",
+          "etiquetaUnidad": "Módulo 1 · Números hasta 20 · OA 4",
+          "titulo": "Comparar y Ordenar Números hasta 20"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "¿Quién juntó más bolitas: Emilia con 13 o Tomás con 17? Comparar números nos dice al tiro qué grupo tiene más elementos."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En esta guía ordenarás cantidades hasta 20 de menor a mayor y al revés."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Qué aprenderás",
+          "parrafos": [
+            "Ubicar y ordenar cantidades hasta veinte en forma creciente y decreciente sobre la cinta numérica."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Idea central y ejemplos",
+      "subtituloIndice": "Concepto",
+      "textoVoz": "Idea central y ejemplos. Módulo 1 · Números hasta 20.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Idea central y ejemplos"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Cómo comparar cantidades hasta 20"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Relación",
+            "Qué significa",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              "Mayor que",
+              "Tiene más elementos",
+              "18 es mayor que 12"
+            ],
+            [
+              "Menor que",
+              "Tiene menos elementos",
+              "7 es menor que 11"
+            ],
+            [
+              "Igual a",
+              "Tienen exactamente la misma cantidad",
+              "10 es igual a 10"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Ejemplo resuelto paso a paso",
+      "subtituloIndice": "Ejemplo",
+      "textoVoz": "Ejemplo resuelto paso a paso. Módulo 1 · Números hasta 20.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejemplo resuelto paso a paso"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ordenar 15, 8 y 12 de menor a mayor",
+          "enunciado": "Ordena los números 15, 8 y 12 desde el más pequeño hasta el más grande.",
+          "pasos": [
+            "Paso 1: Busca el número más pequeño: 8 (tiene solo una cifra).",
+            "Paso 2: Entre 12 y 15, 12 viene antes al contar hacia adelante.",
+            "Paso 3: Escribe la fila ordenada: 8, 12, 15.",
+            "Conclusión: De menor a mayor el orden es 8, 12 y 15."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Resumen para recordar",
+      "subtituloIndice": "Cierre",
+      "textoVoz": "Resumen para recordar. Módulo 1 · Números hasta 20.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Resumen para recordar"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Ideas clave"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Al contar hacia adelante, los números se hacen cada vez mayores.",
+            "Todo número del 10 al 20 es mayor que cualquier número del 0 al 9.",
+            "En la cinta numérica, el número más a la derecha es el mayor.",
+            "Lee bien si te piden ordenar subiendo o bajando."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Practica en el Aula",
+          "parrafos": [
+            "En el apartado Práctica del Aula encontrarás ejercicios interactivos con pistas para este objetivo."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "id": "mat-1b-oa3",
+  "oaId": "mat-1b-oa3",
+  "curso": "1.º Básico",
+  "asignatura": "Matemática",
+  "capituloEtiqueta": "OA 3 · Módulo 1 · Números hasta 20",
+  "fuenteMineduc": "Referencia curricular: Casa del Saber 1.º Básico (Santillana), texto escolar oficial y guías docentes del nivel (Mineduc) y temario de exámenes libres. Redacción, ejemplos resueltos y esquemas de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Portada de la guía",
+      "subtituloIndice": "Portada",
+      "textoVoz": "Portada de la guía. Reconocer y representar números del 0 al 20 usando material concreto, marcos de diez y símbolos..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "3",
+          "etiquetaUnidad": "Módulo 1 · Números hasta 20 · OA 3",
+          "titulo": "Leer y Representar Números del 0 al 20"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Contar tus dedos, las fichas de un juego o los días hasta tu cumpleaños usa los números del 0 al 20. Podemos mostrar cada número con porotos, puntitos o su cifra."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En esta guía aprenderás a leer y representar cantidades del 0 al 20."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Qué aprenderás",
+          "parrafos": [
+            "Reconocer y representar números del 0 al 20 usando material concreto, marcos de diez y símbolos."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Idea central y ejemplos",
+      "subtituloIndice": "Concepto",
+      "textoVoz": "Idea central y ejemplos. Módulo 1 · Números hasta 20.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Idea central y ejemplos"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Tres modos de mostrar el mismo número"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Forma",
+            "Qué usas",
+            "Ejemplo con 14"
+          ],
+          "filas": [
+            [
+              "Concreta",
+              "Porotos, bloques o tapitas",
+              "10 tapitas juntas y 4 sueltas"
+            ],
+            [
+              "Pictórica",
+              "Dibujos en un marco de diez",
+              "Un marco lleno (10) y 4 puntitos más"
+            ],
+            [
+              "Simbólica",
+              "Cifras y palabras",
+              "14 -> catorce"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Ejemplo resuelto paso a paso",
+      "subtituloIndice": "Ejemplo",
+      "textoVoz": "Ejemplo resuelto paso a paso. Módulo 1 · Números hasta 20.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejemplo resuelto paso a paso"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Mostrar el número 16 en marcos de diez",
+          "enunciado": "Representa el número 16 usando marcos de diez casillas.",
+          "pasos": [
+            "Paso 1: Llena completamente el primer marco con 10 fichas.",
+            "Paso 2: En el segundo marco coloca 6 fichas adicionales.",
+            "Paso 3: Comprueba contando: 10 y 6 forman 16 (dieciséis).",
+            "Conclusión: Un marco completo (10) más 6 fichas representan exactamente 16."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Resumen para recordar",
+      "subtituloIndice": "Cierre",
+      "textoVoz": "Resumen para recordar. Módulo 1 · Números hasta 20.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Resumen para recordar"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Ideas clave"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "El cero (0) indica que no hay ningún elemento.",
+            "Agrupar de a 10 ayuda a contar rápido sin equivocarse.",
+            "Los números del 11 al 20 tienen dos cifras.",
+            "Señala cada objeto una sola vez mientras cuentas."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Practica en el Aula",
+          "parrafos": [
+            "En el apartado Práctica del Aula encontrarás ejercicios interactivos con pistas para este objetivo."
+          ]
+        }
+      ]
+    }
+  ]
+}

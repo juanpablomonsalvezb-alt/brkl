@@ -1,0 +1,158 @@
+{
+  "id": "len-1b-oa13",
+  "oaId": "len-1b-oa13",
+  "curso": "1.º Básico",
+  "asignatura": "Lenguaje y Comunicación",
+  "capituloEtiqueta": "OA 13 · Módulo 2 · Comprensión y Escritura Inicial",
+  "fuenteMineduc": "Referencia curricular: Casa del Saber 1.º Básico (Santillana), texto escolar oficial y guías docentes del nivel (Mineduc) y temario de exámenes libres. Redacción, lecturas y actividades de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Portada de la guía",
+      "subtituloIndice": "Portada",
+      "textoVoz": "Portada de la guía. Escribir palabras y oraciones simples respetando separación entre palabras, mayúscula inicial y punto final..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "13",
+          "etiquetaUnidad": "Módulo 2 · Comprensión y Escritura Inicial · OA 13",
+          "titulo": "Escribir Mis Primeras Palabras y Oraciones"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Escribir te permite dejar recados cariñosos, hacer listas de compras, rotular tus dibujos y contar lo que sientes. ¡No hace falta escribir perfecto al primer intento para empezar a disfrutarlo!"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En esta guía practicarás separar bien las palabras y armar oraciones cortitas y claras."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Qué aprenderás",
+          "parrafos": [
+            "Escribirás palabras y oraciones breves dejando espacios entre palabras y usando mayúscula inicial y punto."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Trucos para que tu escritura se entienda",
+      "subtituloIndice": "Concepto",
+      "textoVoz": "Trucos para que tu escritura se entienda. Módulo 2 · Comprensión y Escritura Inicial.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Trucos para que tu escritura se entienda"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Cuatro amigos de la escritura"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Truco",
+            "Cómo aplicarlo",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              "Espacio entre palabras",
+              "Deja un dedito de espacio entre cada palabra",
+              "El gato duerme (no 'Elgatoduerme')"
+            ],
+            [
+              "Mayúscula al inicio",
+              "Empieza con letra grande",
+              "Mi mamá sonríe."
+            ],
+            [
+              "Punto al final",
+              "Pon un puntito al terminar la idea",
+              "Hoy jugué en el patio."
+            ],
+            [
+              "Escuchar los sonidos",
+              "Di la palabra lento antes de escribirla",
+              "so-pa -> sopa"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Ejemplo guiado: separar palabras pegadas",
+      "subtituloIndice": "Ejemplo",
+      "textoVoz": "Ejemplo guiado: separar palabras pegadas. Módulo 2 · Comprensión y Escritura Inicial.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejemplo guiado: separar palabras pegadas"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Dar aire a una oración",
+          "enunciado": "Separa correctamente las palabras en: 'elperrocorre' y agrega mayúscula y punto.",
+          "pasos": [
+            "Paso 1: Identifica las tres palabras: 'el', 'perro', 'corre'.",
+            "Paso 2: Escríbelas dejando espacio entre cada una y pon mayúscula al inicio: 'El perro corre'.",
+            "Paso 3: Coloca el punto final: 'El perro corre.'",
+            "Conclusión: Dejar espacios claros hace que cualquier persona pueda leer tu mensaje."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Práctica de escritura",
+      "subtituloIndice": "Practica",
+      "textoVoz": "Práctica de escritura. Módulo 2 · Comprensión y Escritura Inicial.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Práctica de escritura"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "A escribir"
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Desafío 1: Haz una lista de 3 frutas que te gusten escribiendo cada una en una línea.",
+          "respuesta": "Orientación: Por ejemplo: manzana, pera, uva."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Desafío 2: Escribe una oración corta sobre tu animal favorito empezando con mayúscula y cerrando con punto.",
+          "respuesta": "Orientación: Por ejemplo: 'El perro salta alto.'"
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Cierre",
+      "subtituloIndice": "Cierre",
+      "textoVoz": "Cierre. Módulo 2 · Comprensión y Escritura Inicial.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cierre"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Ideas clave"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Dejar espacio entre palabras evita que queden pegadas.",
+            "Usar mayúscula inicial y punto final ordena tus ideas.",
+            "Escribir listas, tarjetas y recados es una excelente forma de practicar cada día."
+          ]
+        }
+      ]
+    }
+  ]
+}

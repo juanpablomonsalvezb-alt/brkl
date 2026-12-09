@@ -1,0 +1,135 @@
+{
+  "id": "mat-1b-oa11",
+  "oaId": "mat-1b-oa11",
+  "curso": "1.º Básico",
+  "asignatura": "Matemática",
+  "capituloEtiqueta": "OA 11 · Módulo 2 · Sumas, Restas y Patrones",
+  "fuenteMineduc": "Referencia curricular: Casa del Saber 1.º Básico (Santillana), texto escolar oficial y guías docentes del nivel (Mineduc) y temario de exámenes libres. Redacción, ejemplos resueltos y esquemas de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Portada de la guía",
+      "subtituloIndice": "Portada",
+      "textoVoz": "Portada de la guía. Identificar el núcleo que se repite en secuencias de colores, formas o ritmos y continuar patrones numéricos simples..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "11",
+          "etiquetaUnidad": "Módulo 2 · Sumas, Restas y Patrones · OA 11",
+          "titulo": "Patrones Repetitivos y Numéricos"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un collar con cuentas roja, azul, roja, azul sigue un patrón repetitivo: siempre se repite el mismo bloquecito. También hay patrones con palmas y con números hasta 20."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En esta guía aprenderás a descubrir qué sigue en cada secuencia."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Qué aprenderás",
+          "parrafos": [
+            "Identificar el núcleo que se repite en secuencias de colores, formas o ritmos y continuar patrones numéricos simples."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Idea central y ejemplos",
+      "subtituloIndice": "Concepto",
+      "textoVoz": "Idea central y ejemplos. Módulo 2 · Sumas, Restas y Patrones.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Idea central y ejemplos"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Ejemplos de patrones en 1.º Básico"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Tipo de patrón",
+            "Secuencia",
+            "Qué se repite o regla"
+          ],
+          "filas": [
+            [
+              "AB (dos elementos)",
+              "estrella, luna, estrella, luna...",
+              "Núcleo: estrella, luna"
+            ],
+            [
+              "AAB (tres elementos)",
+              "rojo, rojo, verde, rojo, rojo, verde...",
+              "Núcleo: rojo, rojo, verde"
+            ],
+            [
+              "Numérico hasta 20",
+              "2, 4, 6, 8, 10, 12...",
+              "Regla: sumar 2 cada vez"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Ejemplo resuelto paso a paso",
+      "subtituloIndice": "Ejemplo",
+      "textoVoz": "Ejemplo resuelto paso a paso. Módulo 2 · Sumas, Restas y Patrones.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejemplo resuelto paso a paso"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Completar un patrón de figuras y uno de números",
+          "enunciado": "Descubre el elemento siguiente en: (1) círculo, triángulo, cuadrado, círculo, triángulo, ___; (2) 5, 7, 9, 11, ___.",
+          "pasos": [
+            "Paso 1: En (1) identifica el núcleo que se repite: círculo, triángulo, cuadrado -> sigue CUADRADO.",
+            "Paso 2: En (2) mira el salto entre vecinos: de 5 a 7 suma 2; de 7 a 9 suma 2.",
+            "Paso 3: Aplica +2 al último número: 11 + 2 = 13.",
+            "Conclusión: Los elementos que continúan son cuadrado y 13."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Resumen para recordar",
+      "subtituloIndice": "Cierre",
+      "textoVoz": "Resumen para recordar. Módulo 2 · Sumas, Restas y Patrones.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Resumen para recordar"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Ideas clave"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Encierra en un círculo el bloque que se repite (núcleo) para no perderte.",
+            "Los patrones pueden ser de colores, tamaños, sonidos, movimientos o números.",
+            "En patrones numéricos revisa si suben (suman) o bajan (restan).",
+            "Lee la secuencia completa desde el principio para comprobar si suena y se ve pareja."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Practica en el Aula",
+          "parrafos": [
+            "En el apartado Práctica del Aula encontrarás ejercicios interactivos con pistas para este objetivo."
+          ]
+        }
+      ]
+    }
+  ]
+}

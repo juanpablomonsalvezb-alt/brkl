@@ -1,0 +1,153 @@
+{
+  "id": "his-1b-oa14",
+  "oaId": "his-1b-oa14",
+  "curso": "1.º Básico",
+  "asignatura": "Historia, Geografía y Ciencias Sociales",
+  "capituloEtiqueta": "OA 14 · Módulo 2 · Mi País, Paisajes y Comunidad",
+  "fuenteMineduc": "Referencia curricular: Casa del Saber 1.º Básico (Santillana), texto escolar oficial y guías docentes del nivel (Mineduc) y temario de exámenes libres. Redacción, ejemplos y actividades de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Portada de la guía",
+      "subtituloIndice": "Portada",
+      "textoVoz": "Portada de la guía. Reconocer conductas que evitan accidentes y favorecen la amistad, el respeto y el cuidado mutuo..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "14",
+          "etiquetaUnidad": "Módulo 2 · Mi País, Paisajes y Comunidad · OA 14",
+          "titulo": "Normas de Convivencia y Autocuidado"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Saludar con amabilidad, esperar tu turno en el resbalín y dar la mano a un adulto al cruzar la calle son normas sencillas que nos mantienen seguros y contentos."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En esta guía practicarás normas de convivencia y autocuidado para cada día."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Qué aprenderás",
+          "parrafos": [
+            "Aplicarás normas básicas para convivir con respeto y evitar peligros en el hogar, la escuela y la calle."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Normas que nos cuidan todos los días",
+      "subtituloIndice": "Concepto",
+      "textoVoz": "Normas que nos cuidan todos los días. Módulo 2 · Mi País, Paisajes y Comunidad.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Normas que nos cuidan todos los días"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Buenos acuerdos para vivir mejor"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Lugar",
+            "Norma clave",
+            "Para qué sirve"
+          ],
+          "filas": [
+            [
+              "En la familia",
+              "Guardar juguetes, pedir por favor y dar las gracias",
+              "Mantener el hogar seguro y agradable"
+            ],
+            [
+              "En la escuela",
+              "Levantar la mano, escuchar al compañero y no empujar",
+              "Aprender en paz y cuidar a todos"
+            ],
+            [
+              "En la calle",
+              "Cruzar de la mano de un adulto por el paso de cebra",
+              "Evitar accidentes con autos"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Ejemplo guiado: resolver un conflicto conversando",
+      "subtituloIndice": "Ejemplo",
+      "textoVoz": "Ejemplo guiado: resolver un conflicto conversando. Módulo 2 · Mi País, Paisajes y Comunidad.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejemplo guiado: resolver un conflicto conversando"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Dos amigos quieren el mismo columpio",
+          "enunciado": "Matías y Emma llegan al mismo tiempo al único columpio libre de la plaza.",
+          "pasos": [
+            "Paso 1: Evitan empujarse o gritar porque podrían lastimarse.",
+            "Paso 2: Conversan con calma y acuerdan turnarse contando hasta 20 cada uno.",
+            "Paso 3: Ambos disfrutan el juego manteniendo su amistad.",
+            "Conclusión: Turnarse y dialogar resuelve conflictos sin dañar a nadie."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Práctica",
+      "subtituloIndice": "Practica",
+      "textoVoz": "Práctica. Módulo 2 · Mi País, Paisajes y Comunidad.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Práctica"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Elige la buena norma"
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Desafío 1: ¿Qué debes hacer si ves un enchufe eléctrico o una olla caliente en la cocina?",
+          "respuesta": "Orientación: Mantenerte alejado y nunca tocarlos."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Desafío 2: Menciona dos palabras mágicas de respeto que ayudan a convivir bien.",
+          "respuesta": "Orientación: Por favor, gracias, perdón o permiso."
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Cierre",
+      "subtituloIndice": "Cierre",
+      "textoVoz": "Cierre. Módulo 2 · Mi País, Paisajes y Comunidad.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cierre"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Para recordar"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Las normas protegen nuestra seguridad y hacen feliz la convivencia.",
+            "Conversar y turnarse es siempre mejor que empujar o enojarse.",
+            "En la calle cruza siempre acompañado de un adulto por el paso peatonal."
+          ]
+        }
+      ]
+    }
+  ]
+}
