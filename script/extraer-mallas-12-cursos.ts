@@ -645,12 +645,12 @@ const MALLA_2M_CURADA: AsignaturaJson[] = [
     slug: "matematica",
     nombre: "Matemática",
     oas: [
-      { oaCodigo: "OA 1", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Realizar cálculos y estimaciones que involucren operaciones con números reales", nucleoExamen: true, estado: "pendiente" },
-      { oaCodigo: "OA 2", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Mostrar que comprenden las relaciones entre potencias, raíces enésimas y logaritmos", nucleoExamen: true, estado: "pendiente" },
-      { oaCodigo: "OA 3", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Objetivo curricular MINEDUC", nucleoExamen: true, estado: "pendiente" },
-      { oaCodigo: "OA 5", semestre: "S2", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Mostrar que comprenden la inversa de una función", nucleoExamen: true, estado: "pendiente" },
-      { oaCodigo: "OA 8", semestre: "S2", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Mostrar que comprenden las razones trigonométricas de seno, coseno y tangente en triángulos rectángulos", nucleoExamen: true, estado: "pendiente" },
-      { oaCodigo: "OA 11", semestre: "S2", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Objetivo curricular MINEDUC", nucleoExamen: true, estado: "pendiente" },
+      { oaCodigo: "OA 1", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Realizar cálculos y estimaciones que involucren operaciones con números reales", nucleoExamen: true, estado: "listo", oaId: "mat-2m-oa1" },
+      { oaCodigo: "OA 2", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Mostrar que comprenden las relaciones entre potencias, raíces enésimas y logaritmos", nucleoExamen: true, estado: "listo", oaId: "mat-2m-oa2" },
+      { oaCodigo: "OA 3", semestre: "S1", unidad: "Módulo 1", semanas: "Sem. 1–7", titulo: "Objetivo curricular MINEDUC", nucleoExamen: true, estado: "listo", oaId: "mat-2m-oa3" },
+      { oaCodigo: "OA 5", semestre: "S2", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Mostrar que comprenden la inversa de una función", nucleoExamen: true, estado: "listo", oaId: "mat-2m-oa5" },
+      { oaCodigo: "OA 8", semestre: "S2", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Mostrar que comprenden las razones trigonométricas de seno, coseno y tangente en triángulos rectángulos", nucleoExamen: true, estado: "listo", oaId: "mat-2m-oa8" },
+      { oaCodigo: "OA 11", semestre: "S2", unidad: "Módulo 2", semanas: "Sem. 8–15", titulo: "Objetivo curricular MINEDUC", nucleoExamen: true, estado: "listo", oaId: "mat-2m-oa11" },
     ],
   },
   {

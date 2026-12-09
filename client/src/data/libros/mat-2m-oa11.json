@@ -1,0 +1,338 @@
+{
+  "id": "mat-2m-oa11",
+  "oaId": "mat-2m-oa11",
+  "curso": "2.º Medio",
+  "asignatura": "Matemática",
+  "capituloEtiqueta": "OA 11 · Módulo 4 · Probabilidad y combinatoria",
+  "fuenteMineduc": "Referencia curricular: manual escolar de Matemática para segundo medio (Mineduc / Santillana), guías docentes (tomos 1 y 2) y temario oficial de exámenes libres. Redacción, ejemplos resueltos y esquemas de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Contar con precisión para calcular probabilidades exactas",
+      "subtituloIndice": "Panorama del capítulo",
+      "textoVoz": "Contar con precisión para calcular probabilidades exactas. Aplica el principio multiplicativo, permutaciones, variaciones y combinaciones sencillas para contar casos posibles y favorables en problemas de probabilidad..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "11",
+          "etiquetaUnidad": "Módulo 4 · Probabilidad y combinatoria · OA 11",
+          "titulo": "Permutaciones, combinatoria y cálculo de probabilidades"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Cuando las situaciones de azar involucran claves, podios, equipos o sorteos con muchos elementos, escribir todos los casos posibles a mano es inviable. Las técnicas de conteo (principio multiplicativo, permutaciones y combinaciones) permiten contar exactamente los casos totales y favorables para aplicar la regla de Laplace."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Propósito del OA 11",
+          "parrafos": [
+            "Distinguirás cuándo importa el orden de selección (permutaciones y variaciones) y cuándo no importa (combinaciones), usando factoriales (n!) para calcular probabilidades."
+          ]
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Contenidos de esta guía"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Principio multiplicativo y notación factorial (n!).",
+            "Permutaciones lineales (P_n = n!) cuando se ordenan todos los elementos.",
+            "Variaciones sin repetición (importa el orden, se eligen r de n).",
+            "Combinaciones (no importa el orden) y su aplicación directa a probabilidades."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Cómo saber si usar permutación, variación o combinación",
+      "subtituloIndice": "Las tres técnicas",
+      "textoVoz": "Cómo saber si usar permutación, variación o combinación. Las tres técnicas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cómo saber si usar permutación, variación o combinación"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Cuadro comparativo de técnicas de conteo (sin repetición)"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Técnica",
+            "¿Importa el orden?",
+            "¿Usa todos los elementos?",
+            "Fórmula"
+          ],
+          "filas": [
+            [
+              "Permutación (P_n)",
+              "Sí importa",
+              "Sí (r = n)",
+              "P_n = n! = n · (n-1) · ... · 1"
+            ],
+            [
+              "Variación (V(n, r))",
+              "Sí importa",
+              "No (r < n)",
+              "V(n, r) = n! / (n - r)!"
+            ],
+            [
+              "Combinación (C(n, r))",
+              "No importa",
+              "No (r <= n)",
+              "C(n, r) = n! / (r! · (n - r)!)"
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Convenio de factorial",
+          "parrafos": [
+            "Por definición matemática 0! = 1 y 1! = 1. Ejemplos rápidos: 3! = 6, 4! = 24, 5! = 120, 6! = 720."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Podios versus comités",
+      "subtituloIndice": "Ejemplos de conteo",
+      "textoVoz": "Podios versus comités. Ejemplos de conteo.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Podios versus comités"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Importa el orden (podio de 3 entre 6 atletas)",
+          "enunciado": "En una carrera de 6 corredoras, ¿de cuántas maneras distintas pueden repartirse oro, plata y bronce?",
+          "pasos": [
+            "Sí importa el orden (oro no es igual a bronce) y se eligen 3 de 6 -> Variación V(6, 3).",
+            "Calcula por principio multiplicativo: 6 · 5 · 4 = 120 podios distintos."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · NO importa el orden (comité de 3 entre 6 personas)",
+          "enunciado": "De un grupo de 6 estudiantes se elige un comité de 3 sin cargos diferenciados. ¿Cuántos comités distintos existen?",
+          "pasos": [
+            "No importa el orden (el trío Ana-Beto-Cata es el mismo que Cata-Ana-Beto) -> Combinación C(6, 3).",
+            "Divide la variación por 3! = 6: C(6, 3) = (6 · 5 · 4) / (3 · 2 · 1) = 120 / 6 = 20 comités."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Casos favorables sobre casos totales",
+      "subtituloIndice": "Probabilidad con combinatoria",
+      "textoVoz": "Casos favorables sobre casos totales. Probabilidad con combinatoria.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Casos favorables sobre casos totales"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Una vez dominado el conteo, la probabilidad de un evento equiprobable se calcula dividiendo el número de agrupaciones favorables por el número total de agrupaciones posibles."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Probabilidad de elegir dos representantes específicas",
+          "enunciado": "En un grupo de 5 estudiantes (3 mujeres y 2 hombres) se escoge al azar una pareja para exponer. ¿Qué probabilidad existe de que ambas sean mujeres?",
+          "pasos": [
+            "Casos totales (parejas sin orden entre 5): C(5, 2) = (5 · 4) / 2 = 10.",
+            "Casos favorables (parejas de mujeres entre 3): C(3, 2) = (3 · 2) / 2 = 3.",
+            "Probabilidad: 3 / 10 = 0,3 (30 %)."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Claves, patentes y anagramas sencillos",
+      "subtituloIndice": "Permutaciones con repetición",
+      "textoVoz": "Claves, patentes y anagramas sencillos. Permutaciones con repetición.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Claves, patentes y anagramas sencillos"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 1 · Casos frecuentes de conteo en exámenes",
+            "pie": "Pregunta siempre si los dígitos o letras pueden repetirse.",
+            "nodos": [
+              {
+                "titulo": "Con repetición (claves)",
+                "detalle": "Una clave de 3 dígitos (0 al 9) con repetición tiene 10 · 10 · 10 = 1000 opciones."
+              },
+              {
+                "titulo": "Sin repetición (fila)",
+                "detalle": "Ordenar 4 libros distintos en un estante tiene P_4 = 4! = 24 formas."
+              },
+              {
+                "titulo": "Subconjunto sin orden",
+                "detalle": "Elegir 2 sabores distintos entre 5 helados tiene C(5, 2) = 10 mezclas."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Árbol de decisión para conteo y probabilidad",
+      "subtituloIndice": "Ruta visual",
+      "textoVoz": "Árbol de decisión para conteo y probabilidad. Ruta visual.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Árbol de decisión para conteo y probabilidad"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 2 · Cuatro preguntas para elegir la fórmula correcta",
+            "pie": "La pregunta clave número 1 es siempre: ¿cambia el resultado si intercambio dos elegidos?",
+            "pasos": [
+              {
+                "etiqueta": "1. Orden",
+                "expresion": "¿Importa orden?",
+                "detalle": "Si NO importa -> Combinación C(n, r)."
+              },
+              {
+                "etiqueta": "2. Cantidad",
+                "expresion": "¿Todos o parte?",
+                "detalle": "Si importa orden y van todos -> P_n = n!; si es parte -> V(n, r)."
+              },
+              {
+                "etiqueta": "3. Repetición",
+                "expresion": "¿Puede repetir?",
+                "detalle": "Si se permite repetir -> principio multiplicativo n^r."
+              },
+              {
+                "etiqueta": "4. Laplace",
+                "expresion": "Favorables / Total",
+                "detalle": "Usa la misma técnica arriba y abajo al calcular la probabilidad."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Crecimiento rápido de las permutaciones",
+      "subtituloIndice": "Visualización",
+      "textoVoz": "Crecimiento rápido de las permutaciones. Visualización.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Crecimiento rápido de las permutaciones"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "barras_comparacion",
+            "rotulo": "Figura 3 · Comparación de permutaciones P_n para n = 1, 2, 3 y 4",
+            "pie": "Pasar de 3 a 4 elementos cuadruplica el número de ordenamientos (de 6 a 24).",
+            "totalPartes": 24,
+            "barras": [
+              {
+                "etiqueta": "1! = 1",
+                "pintadas": 1
+              },
+              {
+                "etiqueta": "2! = 2",
+                "pintadas": 2
+              },
+              {
+                "etiqueta": "3! = 6",
+                "pintadas": 6
+              },
+              {
+                "etiqueta": "4! = 24",
+                "pintadas": 24
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Trampas comunes en combinatoria",
+      "subtituloIndice": "Errores frecuentes",
+      "textoVoz": "Trampas comunes en combinatoria. Errores frecuentes.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Trampas comunes en combinatoria"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Errores habituales y cómo evitarlos"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Error común",
+            "Por qué falla",
+            "Forma correcta"
+          ],
+          "filas": [
+            [
+              "Usar variación en un comité sin cargos",
+              "Cuenta cada grupo r! veces repetidas.",
+              "Dividir por r! usando combinación C(n, r)."
+            ],
+            [
+              "Sumar en vez de multiplicar en etapas sucesivas",
+              "3 camisas y 4 pantalones dan 3 · 4 = 12 tenidas, no 7.",
+              "Multiplicar opciones independientes de cada etapa."
+            ],
+            [
+              "Calcular 0! = 0",
+              "Haría indefinidas fórmulas como C(n, n) = n! / (n! · 0!).",
+              "Recordar que 0! = 1 por definición."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Ideas clave del OA 11",
+      "subtituloIndice": "Síntesis del objetivo",
+      "textoVoz": "Ideas clave del OA 11. Síntesis del objetivo.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ideas clave del OA 11"
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Resumen del OA 11",
+          "parrafos": [
+            "Antes de contar decide si importa el orden y si hay repetición: permutaciones y variaciones ordenan, mientras las combinaciones agrupan sin orden. Aplicadas en numerador y denominador entregan probabilidades exactas."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Práctica en el Aula",
+          "parrafos": [
+            "Resuelve problemas de permutaciones, combinaciones y azar en el módulo interactivo de Matemática 2.º Medio."
+          ]
+        }
+      ]
+    }
+  ]
+}

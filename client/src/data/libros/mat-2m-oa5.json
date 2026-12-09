@@ -1,0 +1,318 @@
+{
+  "id": "mat-2m-oa5",
+  "oaId": "mat-2m-oa5",
+  "curso": "2.º Medio",
+  "asignatura": "Matemática",
+  "capituloEtiqueta": "OA 5 · Módulo 2 · Álgebra y funciones",
+  "fuenteMineduc": "Referencia curricular: manual escolar de Matemática para segundo medio (Mineduc / Santillana), guías docentes (tomos 1 y 2) y temario oficial de exámenes libres. Redacción, ejemplos resueltos y esquemas de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Deshacer paso a paso lo que hizo una función",
+      "subtituloIndice": "Panorama del capítulo",
+      "textoVoz": "Deshacer paso a paso lo que hizo una función. Comprende la inversa de una función mediante la metáfora de la máquina, tablas, reflexión gráfica respecto de y = x y cálculo algebraico para funciones lineales y cuadráticas restringidas..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "5",
+          "etiquetaUnidad": "Módulo 2 · Álgebra y funciones · OA 5",
+          "titulo": "La función inversa: máquina, reflexión y cálculo"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Si una función f actúa como una máquina que transforma una entrada x en una salida y = f(x) (por ejemplo, convertir grados Celsius a Fahrenheit), su función inversa f^(-1) es la máquina que realiza exactamente el recorrido opuesto: toma la salida y y devuelve la entrada original x."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Propósito del OA 5",
+          "parrafos": [
+            "Representarás funciones inversas en tablas y gráficos (por simetría respecto de la diagonal y = x), comprenderás cuándo una función cuadrática necesita restringir su dominio y calcularás la expresión algebraica de f^(-1)(x)."
+          ]
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Contenidos de esta guía"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Metáfora de la máquina inversa e intercambio de dominio y recorrido.",
+            "Propiedad gráfica: simetría axial respecto de la recta identidad y = x.",
+            "Método algebraico para despejar la inversa de funciones lineales y afines.",
+            "Inversa de funciones cuadráticas mediante restricción de dominio (raíz cuadrada)."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Intercambiar (x, y) por (y, x)",
+      "subtituloIndice": "Tablas y reflexión gráfica",
+      "textoVoz": "Intercambiar (x, y) por (y, x). Tablas y reflexión gráfica.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Intercambiar (x, y) por (y, x)"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Si el punto (a, b) pertenece al gráfico de f, entonces el punto simétrico (b, a) pertenece obligatoriamente al gráfico de f^(-1). Geométricamente, esto significa que la gráfica de f^(-1) es el reflejo exacto de f sobre la recta diagonal y = x."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "plano_cartesiano",
+            "rotulo": "Figura 1 · Puntos simétricos de f(x) = 2x + 1 y su inversa respecto de y = x",
+            "pie": "Cada punto (x, y) de f refleja exactamente en (y, x) de f^(-1): (0,1)->(1,0) y (2,5)->(5,2).",
+            "xMin": 0,
+            "xMax": 6,
+            "yMin": 0,
+            "yMax": 6,
+            "puntos": [
+              {
+                "x": 0,
+                "y": 1,
+                "etiqueta": "f(0,1)"
+              },
+              {
+                "x": 1,
+                "y": 0,
+                "etiqueta": "inv(1,0)"
+              },
+              {
+                "x": 2,
+                "y": 5,
+                "etiqueta": "f(2,5)"
+              },
+              {
+                "x": 5,
+                "y": 2,
+                "etiqueta": "inv(5,2)"
+              },
+              {
+                "x": 3,
+                "y": 3,
+                "etiqueta": "eje y=x"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Tres pasos para hallar la ecuación de f^(-1)(x)",
+      "subtituloIndice": "Cálculo algebraico",
+      "textoVoz": "Tres pasos para hallar la ecuación de f^(-1)(x). Cálculo algebraico.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Tres pasos para hallar la ecuación de f^(-1)(x)"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Inversa de una función lineal afín",
+          "enunciado": "Encuentra la función inversa de f(x) = 3x - 6.",
+          "pasos": [
+            "Paso 1: escribe y = 3x - 6.",
+            "Paso 2: despeja x en función de y: y + 6 = 3x -> x = (y + 6) / 3.",
+            "Paso 3: intercambia las letras x e y para escribir la inversa: f^(-1)(x) = (x + 6) / 3 = x/3 + 2."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Comprobación inmediata",
+          "parrafos": [
+            "Componer una función con su inversa siempre devuelve el valor inicial: si f(4) = 3(4) - 6 = 6, entonces f^(-1)(6) = (6 + 6)/3 = 4."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Por qué se restringe el dominio de f(x) = ax^2",
+      "subtituloIndice": "Inversa de cuadráticas",
+      "textoVoz": "Por qué se restringe el dominio de f(x) = ax^2. Inversa de cuadráticas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Por qué se restringe el dominio de f(x) = ax^2"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Para que una función admita inversa, cada salida y debe provenir de una sola entrada x (función inyectiva o uno a uno). En f(x) = x^2 sin restricción, tanto x = 3 como x = -3 producen y = 9; por eso se restringe su dominio a una sola rama (habitualmente x >= 0) para que tenga inversa única."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Inversa de una función cuadrática restringida",
+          "enunciado": "Determina la inversa de f(x) = x^2 + 4 definida para dominio x >= 0.",
+          "pasos": [
+            "Escribe y = x^2 + 4 (observa que el recorrido es y >= 4).",
+            "Despeja x: x^2 = y - 4 -> como x >= 0, tomamos la raíz positiva x = raíz(y - 4).",
+            "Intercambia variables: f^(-1)(x) = raíz(x - 4), con dominio x >= 4."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Escalas térmicas y conversión de unidades",
+      "subtituloIndice": "Aplicaciones cotidianas",
+      "textoVoz": "Escalas térmicas y conversión de unidades. Aplicaciones cotidianas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Escalas térmicas y conversión de unidades"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · De Celsius a Fahrenheit y viceversa",
+          "enunciado": "La función F(C) = 1,8 · C + 32 convierte grados Celsius a Fahrenheit. Halla la función inversa C(F).",
+          "pasos": [
+            "Despeja C: F - 32 = 1,8 · C -> C = (F - 32) / 1,8.",
+            "Verifica con agua hirviendo: F(100) = 212 y C(212) = (212 - 32)/1,8 = 100 °C."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Procedimiento completo para hallar una inversa",
+      "subtituloIndice": "Ruta visual",
+      "textoVoz": "Procedimiento completo para hallar una inversa. Ruta visual.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Procedimiento completo para hallar una inversa"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 2 · Cuatro pasos para calcular y validar f^(-1)",
+            "pie": "Despejar con cuidado el orden inverso de operaciones garantiza el resultado.",
+            "pasos": [
+              {
+                "etiqueta": "1. Revisar",
+                "expresion": "¿Es uno a uno?",
+                "detalle": "En cuadráticas restringe el dominio a una rama desde el vértice."
+              },
+              {
+                "etiqueta": "2. Despejar",
+                "expresion": "Aislar x",
+                "detalle": "Deshaz sumas, productos y potencias en orden inverso."
+              },
+              {
+                "etiqueta": "3. Nombrar",
+                "expresion": "Cambiar x <-> y",
+                "detalle": "Escribe f^(-1)(x) junto a su nuevo dominio (= recorrido de f)."
+              },
+              {
+                "etiqueta": "4. Probar",
+                "expresion": "f^(-1)(f(a)) = a",
+                "detalle": "Evalúa un número sencillo para verificar que vuelve al inicio."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Intercambio exacto de conjuntos",
+      "subtituloIndice": "Dominio y recorrido",
+      "textoVoz": "Intercambio exacto de conjuntos. Dominio y recorrido.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Intercambio exacto de conjuntos"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 3 · Relación entre dominio y recorrido",
+            "pie": "Lo que entra en f sale de f^(-1), y lo que sale de f entra en f^(-1).",
+            "nodos": [
+              {
+                "titulo": "Dominio de f^(-1)",
+                "detalle": "Coincide exactamente con el recorrido (conjunto de salidas) de la función original f."
+              },
+              {
+                "titulo": "Recorrido de f^(-1)",
+                "detalle": "Coincide exactamente con el dominio (conjunto de entradas) de la función original f."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Confusiones clásicas sobre la función inversa",
+      "subtituloIndice": "Errores frecuentes",
+      "textoVoz": "Confusiones clásicas sobre la función inversa. Errores frecuentes.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Confusiones clásicas sobre la función inversa"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Errores habituales y cómo evitarlos"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Error común",
+            "Por qué falla",
+            "Forma correcta"
+          ],
+          "filas": [
+            [
+              "Confundir f^(-1)(x) con el recíproco 1 / f(x)",
+              "El superíndice -1 en funciones indica inversa funcional, no potencia negativa.",
+              "Despejar x en y = f(x); para f(x)=2x+1 la inversa es (x-1)/2, no 1/(2x+1)."
+            ],
+            [
+              "Invertir operaciones en el orden equivocado",
+              "Si f multiplica por 3 y luego suma 6, la inversa primero resta 6 y luego divide por 3.",
+              "Despejar paso a paso desde la operación más externa."
+            ],
+            [
+              "Olvidar restringir el dominio de una cuadrática",
+              "Sin restricción la parábola completa no tiene inversa funcional.",
+              "Restringir a x >= h (o x <= h) desde el vértice."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Ideas clave del OA 5",
+      "subtituloIndice": "Síntesis del objetivo",
+      "textoVoz": "Ideas clave del OA 5. Síntesis del objetivo.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ideas clave del OA 5"
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Resumen del OA 5",
+          "parrafos": [
+            "La función inversa revierte la acción de f, intercambia cada par (x, y) por (y, x) reflejando el gráfico en la diagonal y = x, y requiere restringir el dominio en funciones cuadráticas para mantener unicidad."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Práctica en el Aula",
+          "parrafos": [
+            "Calcula inversas de funciones lineales, cuadráticas y de conversión en el módulo interactivo de Matemática 2.º Medio."
+          ]
+        }
+      ]
+    }
+  ]
+}

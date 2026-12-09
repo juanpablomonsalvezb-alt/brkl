@@ -1,0 +1,342 @@
+{
+  "id": "mat-2m-oa8",
+  "oaId": "mat-2m-oa8",
+  "curso": "2.º Medio",
+  "asignatura": "Matemática",
+  "capituloEtiqueta": "OA 8 · Módulo 3 · Trigonometría",
+  "fuenteMineduc": "Referencia curricular: manual escolar de Matemática para segundo medio (Mineduc / Santillana), guías docentes (tomos 1 y 2) y temario oficial de exámenes libres. Redacción, ejemplos resueltos y esquemas de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Medir alturas y distancias inaccesibles mediante ángulos",
+      "subtituloIndice": "Panorama del capítulo",
+      "textoVoz": "Medir alturas y distancias inaccesibles mediante ángulos. Comprende las razones trigonométricas en triángulos rectángulos a partir de la semejanza, calcula lados y ángulos desconocidos y resuelve problemas geométricos y cotidianos..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "8",
+          "etiquetaUnidad": "Módulo 3 · Trigonometría · OA 8",
+          "titulo": "Razones trigonométricas: seno, coseno y tangente"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Por semejanza de triángulos (criterio AA), todos los triángulos rectángulos que comparten un mismo ángulo agudo alfa tienen exactamente las mismas proporciones entre sus lados. Esas razones constantes se llaman seno, coseno y tangente, y permiten medir montañas, rampas, edificios y órbitas."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Propósito del OA 8",
+          "parrafos": [
+            "Dominarás las definiciones de seno, coseno y tangente respecto de cada ángulo agudo, conocerás los valores exactos de 30°, 45° y 60° y resolverás triángulos rectángulos en problemas reales."
+          ]
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Contenidos de esta guía"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Identificación de hipotenusa, cateto opuesto y cateto adyacente según el ángulo.",
+            "Definiciones de sen(alfa), cos(alfa) y tan(alfa) y regla nemotécnica SOH-CAH-TOA.",
+            "Valores exactos para ángulos notables (30°, 45° y 60°).",
+            "Ángulos de elevación y depresión en problemas cotidianos y científicos."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Seno, coseno y tangente en el triángulo rectángulo",
+      "subtituloIndice": "Definiciones esenciales",
+      "textoVoz": "Seno, coseno y tangente en el triángulo rectángulo. Definiciones esenciales.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Seno, coseno y tangente en el triángulo rectángulo"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Las tres razones trigonométricas fundamentales"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Razón",
+            "Definición",
+            "Relación clave"
+          ],
+          "filas": [
+            [
+              "Seno: sen(alfa)",
+              "Cateto opuesto / Hipotenusa",
+              "Siempre menor que 1 para ángulos agudos (SOH)."
+            ],
+            [
+              "Coseno: cos(alfa)",
+              "Cateto adyacente / Hipotenusa",
+              "Siempre menor que 1 para ángulos agudos (CAH)."
+            ],
+            [
+              "Tangente: tan(alfa)",
+              "Cateto opuesto / Cateto adyacente",
+              "Equivale a sen(alfa) / cos(alfa) (TOA)."
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Ojo con el ángulo de referencia",
+          "parrafos": [
+            "La hipotenusa es siempre el lado opuesto al ángulo de 90°. En cambio, qué cateto es 'opuesto' y cuál es 'adyacente' depende por completo de cuál de los dos ángulos agudos elijas como referencia."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Valores exactos de 30°, 45° y 60°",
+      "subtituloIndice": "Ángulos notables",
+      "textoVoz": "Valores exactos de 30°, 45° y 60°. Ángulos notables.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Valores exactos de 30°, 45° y 60°"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Tabla de razones trigonométricas exactas"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Ángulo",
+            "sen(alfa)",
+            "cos(alfa)",
+            "tan(alfa)"
+          ],
+          "filas": [
+            [
+              "30°",
+              "1 / 2",
+              "raíz(3) / 2",
+              "raíz(3) / 3"
+            ],
+            [
+              "45°",
+              "raíz(2) / 2",
+              "raíz(2) / 2",
+              "1"
+            ],
+            [
+              "60°",
+              "raíz(3) / 2",
+              "1 / 2",
+              "raíz(3)"
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Relación complementaria",
+          "parrafos": [
+            "Como los dos ángulos agudos suman 90°, siempre se cumple que sen(30°) = cos(60°) = 1/2 y sen(60°) = cos(30°) = raíz(3)/2."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Calcular un lado desconocido y un ángulo de elevación",
+      "subtituloIndice": "Ejemplos modelados",
+      "textoVoz": "Calcular un lado desconocido y un ángulo de elevación. Ejemplos modelados.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Calcular un lado desconocido y un ángulo de elevación"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Altura de una rampa",
+          "enunciado": "Una rampa de acceso mide 8 metros de largo (hipotenusa) y forma un ángulo de 30° con el suelo horizontal. ¿Qué altura alcanza?",
+          "pasos": [
+            "Respecto de 30°, buscas el cateto opuesto (altura h) y conoces la hipotenusa (8 m) -> usa seno.",
+            "Plantea: sen(30°) = h / 8 -> 1/2 = h / 8 -> h = 4 metros."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Distancia a la base de un faro",
+          "enunciado": "Desde un bote se observa la cima de un faro de 30 m de altura con un ángulo de elevación de 45°. ¿A qué distancia horizontal está el bote?",
+          "pasos": [
+            "Respecto de 45°, conoces el cateto opuesto (30 m) y buscas el adyacente (d) -> usa tangente.",
+            "Plantea: tan(45°) = 30 / d -> 1 = 30 / d -> d = 30 metros."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Interpretar la línea visual horizontal",
+      "subtituloIndice": "Elevación y depresión",
+      "textoVoz": "Interpretar la línea visual horizontal. Elevación y depresión.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Interpretar la línea visual horizontal"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 1 · Ángulos visuales en problemas aplicados",
+            "pie": "Ambos ángulos se miden siempre respecto de una recta HORIZONTAL que pasa por el ojo del observador.",
+            "nodos": [
+              {
+                "titulo": "Ángulo de elevación",
+                "detalle": "Se forma entre la horizontal y la visual hacia ARRIBA (mirar un avión o la cima de una torre)."
+              },
+              {
+                "titulo": "Ángulo de depresión",
+                "detalle": "Se forma entre la horizontal y la visual hacia ABAJO (mirar un barco desde un acantilado); por paralelas iguala al ángulo de elevación desde abajo."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Cómo elegir la razón correcta en cada problema",
+      "subtituloIndice": "Ruta visual",
+      "textoVoz": "Cómo elegir la razón correcta en cada problema. Ruta visual.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cómo elegir la razón correcta en cada problema"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 2 · Cuatro pasos para resolver triángulos rectángulos",
+            "pie": "Dibujar el triángulo y rotular opuesto, adyacente e hipotenusa evita el 90 % de los errores.",
+            "pasos": [
+              {
+                "etiqueta": "1. Dibujar",
+                "expresion": "Triángulo 90°",
+                "detalle": "Ubica el ángulo recto, el ángulo agudo y los datos conocidos."
+              },
+              {
+                "etiqueta": "2. Rotular",
+                "expresion": "O, A, H",
+                "detalle": "Etiqueta opuesto, adyacente e hipotenusa respecto del ángulo."
+              },
+              {
+                "etiqueta": "3. Elegir",
+                "expresion": "SOH-CAH-TOA",
+                "detalle": "Escoge la razón que conecta el dato conocido con la incógnita."
+              },
+              {
+                "etiqueta": "4. Despejar",
+                "expresion": "Calcular lado",
+                "detalle": "Despeja cuidadosamente y verifica que los catetos sean menores que H."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Conexión entre Pitágoras y trigonometría",
+      "subtituloIndice": "Identidad fundamental",
+      "textoVoz": "Conexión entre Pitágoras y trigonometría. Identidad fundamental.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Conexión entre Pitágoras y trigonometría"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Al dividir el teorema de Pitágoras (a^2 + b^2 = c^2) por el cuadrado de la hipotenusa c^2, aparece la identidad trigonométrica más célebre de la matemática: sen^2(alfa) + cos^2(alfa) = 1. Con ella puedes calcular cos(alfa) si solo te dan sen(alfa)."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Hallar coseno desde seno",
+          "enunciado": "Si en un triángulo rectángulo sen(alfa) = 3/5, calcula cos(alfa) y tan(alfa).",
+          "pasos": [
+            "Usa sen^2(alfa) + cos^2(alfa) = 1 -> (3/5)^2 + cos^2(alfa) = 1 -> cos^2(alfa) = 1 - 9/25 = 16/25.",
+            "Como es un ángulo agudo (positivo): cos(alfa) = 4/5, y tan(alfa) = (3/5) / (4/5) = 3/4."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Trampas típicas en trigonometría",
+      "subtituloIndice": "Errores frecuentes",
+      "textoVoz": "Trampas típicas en trigonometría. Errores frecuentes.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Trampas típicas en trigonometría"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Errores habituales y cómo evitarlos"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Error común",
+            "Por qué falla",
+            "Forma correcta"
+          ],
+          "filas": [
+            [
+              "Medir el ángulo de depresión respecto de la pared vertical",
+              "Cambia el ángulo agudo por su complemento.",
+              "Medir siempre elevación y depresión desde la horizontal."
+            ],
+            [
+              "Invertir el despeje cuando la incógnita está abajo",
+              "Si sen(30°) = 5 / x, x no es 5 · sen(30°).",
+              "Despejar multiplicando por x y dividiendo: x = 5 / sen(30°) = 10."
+            ],
+            [
+              "Usar SOH-CAH-TOA en triángulos sin ángulo de 90°",
+              "Estas razones directas requieren un triángulo rectángulo.",
+              "Trazar primero una altura que forme triángulos rectángulos."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Ideas clave del OA 8",
+      "subtituloIndice": "Síntesis del objetivo",
+      "textoVoz": "Ideas clave del OA 8. Síntesis del objetivo.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ideas clave del OA 8"
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Resumen del OA 8",
+          "parrafos": [
+            "Seno, coseno y tangente dependen únicamente del ángulo agudo por semejanza de triángulos. Rotular opuesto, adyacente e hipotenusa respecto del ángulo elegido y memorizar 30°, 45° y 60° resuelve la gran mayoría de los problemas."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Práctica en el Aula",
+          "parrafos": [
+            "Resuelve problemas de trigonometría, alturas y ángulos de elevación en la lección interactiva de Matemática 2.º Medio."
+          ]
+        }
+      ]
+    }
+  ]
+}

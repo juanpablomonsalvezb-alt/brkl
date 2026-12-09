@@ -1,0 +1,355 @@
+{
+  "id": "mat-2m-oa2",
+  "oaId": "mat-2m-oa2",
+  "curso": "2.º Medio",
+  "asignatura": "Matemática",
+  "capituloEtiqueta": "OA 2 · Módulo 1 · Números reales",
+  "fuenteMineduc": "Referencia curricular: manual escolar de Matemática para segundo medio (Mineduc / Santillana), guías docentes (tomos 1 y 2) y temario oficial de exámenes libres. Redacción, ejemplos resueltos y esquemas de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Tres lenguajes para una misma relación",
+      "subtituloIndice": "Panorama del capítulo",
+      "textoVoz": "Tres lenguajes para una misma relación. Conecta potencias de exponente fraccionario, raíces enésimas y logaritmos, aplicando sus propiedades operativas en problemas científicos y cotidianos..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "2",
+          "etiquetaUnidad": "Módulo 1 · Números reales · OA 2",
+          "titulo": "Potencias de exponente racional, raíces enésimas y logaritmos"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Potencias, raíces enésimas y logaritmos no son temas aislados: son tres formas distintas de mirar la misma igualdad b^x = y. La potencia busca el resultado y, la raíz busca la base b y el logaritmo busca el exponente x."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Propósito del OA 2",
+          "parrafos": [
+            "Convertirás entre potencias de exponente racional, raíces enésimas y logaritmos, aplicarás propiedades logarítmicas (producto, cociente, potencia y cambio de base) y resolverás problemas aplicados."
+          ]
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Contenidos de esta guía"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Equivalencia entre raíz enésima y potencia de exponente fraccionario.",
+            "Definición y restricciones del logaritmo: log_b(y) = x <-> b^x = y.",
+            "Propiedades de los logaritmos (suma, resta, exponente y cambio de base).",
+            "Escalas logarítmicas en sismología (Richter), acústica (dB) y química (pH)."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Raíces enésimas como potencias fraccionarias",
+      "subtituloIndice": "Puente entre registros",
+      "textoVoz": "Raíces enésimas como potencias fraccionarias. Puente entre registros.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Raíces enésimas como potencias fraccionarias"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Una raíz enésima equivale siempre a una potencia cuyo denominador del exponente es el índice de la raíz: raíz_n(a^m) = a^(m/n). Gracias a esto, todas las propiedades de potencias se aplican directamente a las raíces."
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Triángulo de equivalencias entre potencia, raíz y logaritmo"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Potencia",
+            "Raíz enésima",
+            "Logaritmo"
+          ],
+          "filas": [
+            [
+              "2^3 = 8",
+              "raíz_3(8) = 2",
+              "log_2(8) = 3"
+            ],
+            [
+              "10^2 = 100",
+              "raíz_2(100) = 10",
+              "log(100) = 2"
+            ],
+            [
+              "3^(-2) = 1/9",
+              "9^(-1/2) = 1/3",
+              "log_3(1/9) = -2"
+            ],
+            [
+              "5^0 = 1",
+              "1^(1/5) = 1",
+              "log_5(1) = 0"
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Condiciones de existencia de log_b(y)",
+          "parrafos": [
+            "La base b debe ser positiva y distinta de 1 (b > 0, b != 1), y el argumento y debe ser estrictamente positivo (y > 0). Cuando no se escribe base (log y), se sobreentiende base 10."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Transformar multiplicaciones en sumas",
+      "subtituloIndice": "Propiedades de logaritmos",
+      "textoVoz": "Transformar multiplicaciones en sumas. Propiedades de logaritmos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Transformar multiplicaciones en sumas"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Formulario operativo de logaritmos (M, N > 0)"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Propiedad",
+            "Regla",
+            "Ejemplo resuelto"
+          ],
+          "filas": [
+            [
+              "Logaritmo de un producto",
+              "log_b(M · N) = log_b(M) + log_b(N)",
+              "log_2(4 · 8) = log_2(4) + log_2(8) = 2 + 3 = 5"
+            ],
+            [
+              "Logaritmo de un cociente",
+              "log_b(M / N) = log_b(M) - log_b(N)",
+              "log_3(27 / 9) = log_3(27) - log_3(9) = 3 - 2 = 1"
+            ],
+            [
+              "Logaritmo de una potencia",
+              "log_b(M^k) = k · log_b(M)",
+              "log_5(25^4) = 4 · log_5(25) = 4 · 2 = 8"
+            ],
+            [
+              "Logaritmo de la base y de 1",
+              "log_b(b) = 1 ; log_b(1) = 0",
+              "log_7(7) = 1 ; log_7(1) = 0"
+            ],
+            [
+              "Cambio de base",
+              "log_b(M) = log_c(M) / log_c(b)",
+              "log_4(8) = log_2(8) / log_2(4) = 3 / 2"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Cálculos exactos y reducción de expresiones",
+      "subtituloIndice": "Ejemplos modelados",
+      "textoVoz": "Cálculos exactos y reducción de expresiones. Ejemplos modelados.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cálculos exactos y reducción de expresiones"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Evaluar logaritmo con raíz y fracción",
+          "enunciado": "Calcula el valor exacto de log_2(raíz(8) / 16).",
+          "pasos": [
+            "Expresa todo como potencia de base 2: raíz(8) = (2^3)^(1/2) = 2^(3/2), y 16 = 2^4.",
+            "Divide potencias de igual base: 2^(3/2) / 2^4 = 2^(3/2 - 4) = 2^(-5/2).",
+            "Aplica log_2(2^(-5/2)) = -5/2."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Compactar a un solo logaritmo",
+          "enunciado": "Reduce: 2 · log(3) + log(4) - log(6).",
+          "pasos": [
+            "Sube el coeficiente como exponente: log(3^2) + log(4) - log(6) = log(9) + log(4) - log(6).",
+            "Combina producto y cociente: log((9 · 4) / 6) = log(36 / 6) = log(6)."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Escalas logarítmicas en sismología y química",
+      "subtituloIndice": "Aplicaciones reales",
+      "textoVoz": "Escalas logarítmicas en sismología y química. Aplicaciones reales.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Escalas logarítmicas en sismología y química"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En fenómenos que varían por millones de veces (como la energía de terremotos en Chile, la intensidad sonora en decibeles o la acidez pH), los científicos usan logaritmos en base 10 para manejar escalas cómodas."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Escala de pH en Química",
+          "enunciado": "El pH se define como pH = -log([H+]). Si una disolución tiene concentración [H+] = 10^(-4) mol/L, ¿cuál es su pH?",
+          "pasos": [
+            "Sustituye en la fórmula: pH = -log(10^(-4)).",
+            "Como log(10^(-4)) = -4, se obtiene pH = -(-4) = 4 (disolución ácida)."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Cómo resolver cualquier ecuación o cálculo logarítmico",
+      "subtituloIndice": "Ruta visual",
+      "textoVoz": "Cómo resolver cualquier ecuación o cálculo logarítmico. Ruta visual.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cómo resolver cualquier ecuación o cálculo logarítmico"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 1 · Estrategia de cuatro pasos con logaritmos",
+            "pie": "Pasar a forma exponencial resuelve de inmediato la mayoría de los ejercicios.",
+            "pasos": [
+              {
+                "etiqueta": "1. Verificar",
+                "expresion": "b > 0, y > 0",
+                "detalle": "Comprueba que base y argumento cumplan las condiciones."
+              },
+              {
+                "etiqueta": "2. Unificar",
+                "expresion": "Potencias",
+                "detalle": "Convierte raíces en exponentes fraccionarios y bases comunes."
+              },
+              {
+                "etiqueta": "3. Aplicar",
+                "expresion": "Propiedades",
+                "detalle": "Expande o compacta sumas, restas y coeficientes."
+              },
+              {
+                "etiqueta": "4. Traducir",
+                "expresion": "b^x = y",
+                "detalle": "Si buscas un valor, reescribe como potencia y despeja x."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Qué despeja cada operación",
+      "subtituloIndice": "Comparación visual",
+      "textoVoz": "Qué despeja cada operación. Comparación visual.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Qué despeja cada operación"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 2 · Las tres preguntas de la relación b^x = y",
+            "pie": "Recordar qué incógnita busca cada símbolo evita confusiones de registro.",
+            "nodos": [
+              {
+                "titulo": "Potencia (b^x = ?)",
+                "detalle": "Conoces base b y exponente x; calculas el resultado y."
+              },
+              {
+                "titulo": "Raíz enésima (raíz_x(y) = ?)",
+                "detalle": "Conoces exponente x y resultado y; recuperas la base b."
+              },
+              {
+                "titulo": "Logaritmo (log_b(y) = ?)",
+                "detalle": "Conoces base b y resultado y; recuperas el exponente x."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Fallos típicos en logaritmos",
+      "subtituloIndice": "Errores frecuentes",
+      "textoVoz": "Fallos típicos en logaritmos. Errores frecuentes.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Fallos típicos en logaritmos"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Errores habituales y corrección"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Error común",
+            "Ejemplo erróneo",
+            "Forma correcta"
+          ],
+          "filas": [
+            [
+              "Distribuir logaritmo en una suma",
+              "log(a + b) = log(a) + log(b)",
+              "log(a) + log(b) equivale a log(a · b), nunca a log(a + b)."
+            ],
+            [
+              "Dividir argumentos al dividir logaritmos",
+              "log(100) / log(10) = log(10)",
+              "log(100) / log(10) = 2 / 1 = 2; la resta es la que divide argumentos."
+            ],
+            [
+              "Calcular logaritmo de 0 o negativos",
+              "log(-10) = -1",
+              "En los reales el argumento debe ser estrictamente positivo (> 0)."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Ideas clave del OA 2",
+      "subtituloIndice": "Síntesis del objetivo",
+      "textoVoz": "Ideas clave del OA 2. Síntesis del objetivo.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ideas clave del OA 2"
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Resumen del OA 2",
+          "parrafos": [
+            "Potencias fraccionarias, raíces enésimas y logaritmos son tres vistas de b^x = y. Recuerda que el logaritmo convierte productos en sumas, cocientes en restas y exponentes en factores multiplicativos."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Práctica en el Aula",
+          "parrafos": [
+            "Resuelve ejercicios de conversión y propiedades de logaritmos en la lección interactiva de Matemática 2.º Medio."
+          ]
+        }
+      ]
+    }
+  ]
+}
