@@ -1,12 +1,65 @@
-import { defineConfig } from "vite";
+import { defineConfig, type Plugin } from "vite";
 import react from "@vitejs/plugin-react";
 import tailwindcss from "@tailwindcss/vite";
+import fs from "node:fs";
+import os from "node:os";
 import path from "path";
 import runtimeErrorOverlay from "@replit/vite-plugin-runtime-error-modal";
 import { metaImagesPlugin } from "./vite-plugin-meta-images";
 
+/**
+ * Solo en desarrollo local (`vite dev`): sirve un PDF de prueba desde ~/Downloads/7ºbasico/
+ * con soporte real de HTTP Range Requests (206 Partial Content) para probar VisorLibro sin
+ * guardar PDFs pesados en el repositorio. No tiene ningún efecto en `vite build`.
+ */
+function devLocalMineducPdfPlugin(): Plugin {
+  const dir7b = path.join(os.homedir(), "Downloads", "7ºbasico");
+  return {
+    name: "dev-local-mineduc-pdf",
+    apply: "serve",
+    configureServer(server) {
+      server.middlewares.use("/__dev_pdf__", (req, res, next) => {
+        const clean = (req.url ?? "").split("?")[0].replace(/^\/+/, "");
+        if (!/^[A-Z0-9_-]+\.pdf$/i.test(clean)) return next();
+        const filePath = path.join(dir7b, clean);
+        if (!fs.existsSync(filePath)) {
+          res.statusCode = 404;
+          res.end("PDF local de desarrollo no encontrado");
+          return;
+        }
+        const stat = fs.statSync(filePath);
+        const total = stat.size;
+        const range = req.headers.range;
+        res.setHeader("Content-Type", "application/pdf");
+        res.setHeader("Accept-Ranges", "bytes");
+        res.setHeader("Cache-Control", "no-store");
+        if (range) {
+          const match = /bytes=(\d*)-(\d*)/.exec(range);
+          const start = match?.[1] ? parseInt(match[1], 10) : 0;
+          const end = match?.[2] ? Math.min(parseInt(match[2], 10), total - 1) : Math.min(start + 131071, total - 1);
+          if (start >= total || end < start) {
+            res.statusCode = 416;
+            res.setHeader("Content-Range", `bytes */${total}`);
+            res.end();
+            return;
+          }
+          res.statusCode = 206;
+          res.setHeader("Content-Range", `bytes ${start}-${end}/${total}`);
+          res.setHeader("Content-Length", String(end - start + 1));
+          fs.createReadStream(filePath, { start, end }).pipe(res);
+          return;
+        }
+        res.statusCode = 200;
+        res.setHeader("Content-Length", String(total));
+        fs.createReadStream(filePath).pipe(res);
+      });
+    },
+  };
+}
+
 export default defineConfig({
   plugins: [
+    devLocalMineducPdfPlugin(),
     react(),
     // runtimeErrorOverlay(), // Temporalmente deshabilitado - podría estar causando el error
     tailwindcss(),
@@ -62,6 +115,12 @@ export default defineConfig({
     allowedHosts: true,
     fs: {
       strict: true,
+      allow: [
+        path.resolve(import.meta.dirname),
+        ...(fs.existsSync(path.resolve(import.meta.dirname, "node_modules"))
+          ? [fs.realpathSync(path.resolve(import.meta.dirname, "node_modules"))]
+          : []),
+      ],
       deny: ["**/.*"],
     },
   },

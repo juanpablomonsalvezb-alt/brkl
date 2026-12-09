@@ -79,6 +79,7 @@ const VorticeApoyo = lazy(() => import("@/pages/vortice/VorticeApoyo"));
 const VorticeSimulador = lazy(() => import("@/pages/vortice/VorticeSimulador"));
 const VorticeAula = lazy(() => import("@/pages/vortice/VorticeAula"));
 const AulaRevisionOa26 = import.meta.env.DEV ? lazy(() => import("@/pages/vortice/AulaRevisionOa26")) : null;
+const VisorLibroDemo = import.meta.env.DEV ? lazy(() => import("@/pages/vortice/VisorLibroDemo")) : null;
 const VorticeMapa = lazy(() => import("@/pages/vortice/VorticeMapa"));
 const VorticeMiAno = lazy(() => import("@/pages/vortice/VorticeMiAno"));
 const VorticeEvaluacion = lazy(() => import("@/pages/vortice/VorticeEvaluacion"));
@@ -156,6 +157,7 @@ function Router() {
       <Route path="/vortice/apoyo" component={VorticeApoyo} />
       <Route path="/vortice/simulador" component={VorticeSimulador} />
       {AulaRevisionOa26 && <Route path="/vortice/aula/revision/oa26" component={AulaRevisionOa26} />}
+      {VisorLibroDemo && <Route path="/vortice/visor-demo" component={VisorLibroDemo} />}
       <Route path="/mallas" component={MallasCurriculares} />
       <Route path="/vortice/mallas" component={MallasCurriculares} />
       <Route path="/vortice/aula" component={VorticeAula} />
