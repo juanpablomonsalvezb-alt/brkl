@@ -4126,7 +4126,8 @@
           "semanas": "Sem. 1–7",
           "titulo": "Comprender información central de textos escritos en contextos cotidianos y laborales",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "ing-3m-oa1"
         },
         {
           "oaCodigo": "OA 3",
@@ -4135,7 +4136,8 @@
           "semanas": "Sem. 1–7",
           "titulo": "Utilizar conocimiento del inglés en la comprensión y producción de textos escritos",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "ing-3m-oa3"
         },
         {
           "oaCodigo": "OA 4",
@@ -4144,7 +4146,8 @@
           "semanas": "Sem. 8–15",
           "titulo": "Producir y comprender con fluidez textos escritos breves y claros",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "ing-3m-oa4"
         }
       ]
     }
