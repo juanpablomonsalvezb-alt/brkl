@@ -1,0 +1,281 @@
+{
+  "id": "ing-3m-oa4",
+  "oaId": "ing-3m-oa4",
+  "curso": "3.º Medio",
+  "asignatura": "Inglés",
+  "capituloEtiqueta": "OA 4 · Módulo 2 · Writing & Cultural Identity",
+  "fuenteMineduc": "Referencia curricular: manual escolar de Inglés 3.º y 4.º Medio (Mineduc / Santillana), guías docentes y temario oficial de exámenes libres. Redacción, ejemplos y actividades de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Portada de la guía",
+      "subtituloIndice": "Portada",
+      "textoVoz": "Portada de la guía. Planificar, redactar y revisar párrafos coherentes en inglés adecuando registro, conectores y estructura al propósito comunicativo..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "4",
+          "etiquetaUnidad": "Módulo 2 · Writing & Cultural Identity · OA 4",
+          "titulo": "Writing Clear Paragraphs with Identity"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Escribir en inglés con fluidez no requiere oraciones largas ni rebuscadas: requiere claridad, orden lógico y conciencia de a quién le escribes."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En esta guía trabajarás el modelo de párrafo estructurado (topic sentence, supporting sentences y concluding sentence) para expresar tradiciones locales, metas personales o puntos de vista frente a otras culturas."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Propósito",
+          "parrafos": [
+            "Al finalizar podrás planificar, redactar y autoevaluar un párrafo en inglés de 70 a 100 palabras con cohesión y registro apropiado."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Anatomía de un párrafo efectivo",
+      "subtituloIndice": "Concepto",
+      "textoVoz": "Anatomía de un párrafo efectivo. Módulo 2 · Writing & Cultural Identity.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Anatomía de un párrafo efectivo"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Tres piezas que dan fluidez"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Todo párrafo informativo o de opinión en inglés se sostiene en tres partes claras: una oración temática (topic sentence) que anuncia la idea central, dos o tres oraciones de desarrollo (supporting sentences) con ejemplos o razones, y una oración de cierre (concluding sentence) que sintetiza el aporte."
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Estructura del párrafo modelo"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Parte",
+            "Función",
+            "Ejemplo sobre identidad cultural"
+          ],
+          "filas": [
+            [
+              "Topic sentence",
+              "Presenta el tema y foco",
+              "Neighborhood fairs reflect the culinary diversity of southern Chile."
+            ],
+            [
+              "Supporting detail 1",
+              "Aporta ejemplo concreto",
+              "For instance, families share fresh bread, berries and handmade crafts every Saturday."
+            ],
+            [
+              "Supporting detail 2",
+              "Agrega contraste o razón",
+              "Moreover, visiting travelers learn local words while exchanging their own recipes."
+            ],
+            [
+              "Concluding sentence",
+              "Cierra y refuerza la idea",
+              "In short, these weekly markets strengthen identity through everyday dialogue."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Adecuar registro: público y propósito",
+      "subtituloIndice": "Concepto",
+      "textoVoz": "Adecuar registro: público y propósito. Módulo 2 · Writing & Cultural Identity.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Adecuar registro: público y propósito"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "No escribimos igual un correo a un profesor extranjero que un comentario en un foro de música juvenil. Antes de redactar, define el trío PAC: Purpose (propósito), Audience (público) y Context (contexto)."
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Registro formal frente a informal"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Rasgo",
+            "Registro formal (carta o ensayo)",
+            "Registro informal (blog o mensaje)"
+          ],
+          "filas": [
+            [
+              "Saludo",
+              "Dear Coordinator,",
+              "Hi everyone!"
+            ],
+            [
+              "Contracciones",
+              "Evitar (do not, cannot)",
+              "Permitidas (don't, can't)"
+            ],
+            [
+              "Conectores",
+              "Furthermore / Therefore / In conclusion",
+              "Also / So / Anyway"
+            ],
+            [
+              "Cierre",
+              "Sincerely, / Best regards,",
+              "See you soon!"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Ejemplo guiado: del esquema al párrafo",
+      "subtituloIndice": "Ejemplo",
+      "textoVoz": "Ejemplo guiado: del esquema al párrafo. Módulo 2 · Writing & Cultural Identity.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejemplo guiado: del esquema al párrafo"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Planificar y redactar sobre una tradición local",
+          "enunciado": "Escribe un párrafo breve para un blog escolar internacional explicando una costumbre de tu comunidad.",
+          "pasos": [
+            "Paso 1 (PAC): Propósito informar; público estudiantes de otros países; registro semiformal.",
+            "Paso 2 (Topic sentence): 'In my town, autumn harvest festivals bring neighbors together around music and traditional food.'",
+            "Paso 3 (Desarrollo con conectores): 'First, local musicians perform folk songs in the central square. In addition, elders teach young people how to prepare seasonal dishes.'",
+            "Paso 4 (Cierre): 'Overall, this celebration keeps our heritage alive while welcoming visitors from abroad.'",
+            "Conclusión: Un párrafo cohesivo de 4 oraciones claras, conectores variados y sentido completo."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Lista de revisión antes de entregar",
+      "subtituloIndice": "Concepto",
+      "textoVoz": "Lista de revisión antes de entregar. Módulo 2 · Writing & Cultural Identity.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Lista de revisión antes de entregar"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Checklist de edición en 4 pasos"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Unidad: ¿todas las oraciones hablan del tema anunciado en la primera línea?",
+            "Cohesión: ¿usaste al menos dos conectores distintos (First, However, In addition, Therefore)?",
+            "Gramática base: ¿concuerdan sujeto y verbo (she writes / they write) y el tiempo verbal se mantiene estable?",
+            "Puntuación y mayúsculas: ¿cada oración parte con mayúscula y termina con punto?"
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "barras_comparacion",
+            "rotulo": "Criterios de evaluación de un párrafo escrito",
+            "pie": "Representación proporcional en escala de 10 unidades.",
+            "totalPartes": 10,
+            "barras": [
+              {
+                "etiqueta": "Estructura y propósito",
+                "pintadas": 4,
+                "color": "primario"
+              },
+              {
+                "etiqueta": "Conectores y fluidez",
+                "pintadas": 3,
+                "color": "naranja"
+              },
+              {
+                "etiqueta": "Vocabulario y ortografía",
+                "pintadas": 3,
+                "color": "primario"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Práctica de producción escrita",
+      "subtituloIndice": "Practica",
+      "textoVoz": "Práctica de producción escrita. Módulo 2 · Writing & Cultural Identity.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Práctica de producción escrita"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Construye y revisa tu texto"
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Desafío 1: Identifica cuál oración sobra en un párrafo sobre reciclaje escolar: (a) Our school sorted paper and plastic. (b) Students built three colorful bins. (c) My cousin bought a bicycle yesterday.",
+          "respuesta": "Orientación: Busca la oración que rompe la unidad temática."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Desafío 2: Reescribe esta oración en registro formal evitando contracciones: 'I can't attend the meeting, so I'll send my notes.'",
+          "respuesta": "Orientación: Reemplaza can't por cannot, so por therefore y I'll por I will."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Desafío 3: Redacta un párrafo de 4 oraciones en inglés sobre un lugar representativo de tu región, incluyendo topic sentence, dos detalles y cierre.",
+          "respuesta": "Orientación: Usa al menos dos conectores como First, Moreover o Overall."
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Síntesis final",
+      "subtituloIndice": "Cierre",
+      "textoVoz": "Síntesis final. Módulo 2 · Writing & Cultural Identity.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Síntesis final"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Vocabulario de escritura"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Topic sentence: primera oración que fija la idea guía del párrafo.",
+            "Cohesion: enlace fluido entre oraciones mediante conectores y referentes.",
+            "Register: nivel de formalidad elegido según destinatario y situación.",
+            "Proofreading: revisión final de gramática, ortografía y claridad."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Recuerda",
+          "parrafos": [
+            "Escribir bien en inglés es un proceso en tres tiempos: planificar ideas, redactar con conectores claros y revisar antes de entregar."
+          ]
+        }
+      ]
+    }
+  ]
+}

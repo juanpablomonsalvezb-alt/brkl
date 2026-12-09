@@ -1,0 +1,262 @@
+{
+  "id": "ing-3m-oa3",
+  "oaId": "ing-3m-oa3",
+  "curso": "3.º Medio",
+  "asignatura": "Inglés",
+  "capituloEtiqueta": "OA 3 · Módulo 1 · Reading & Global Perspectives",
+  "fuenteMineduc": "Referencia curricular: manual escolar de Inglés 3.º y 4.º Medio (Mineduc / Santillana), guías docentes y temario oficial de exámenes libres. Redacción, ejemplos y actividades de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Portada de la guía",
+      "subtituloIndice": "Portada",
+      "textoVoz": "Portada de la guía. Analizar vocabulario específico, estructuras gramaticales clave y redactar resúmenes claros que comuniquen una postura fundamentada..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "3",
+          "etiquetaUnidad": "Módulo 1 · Reading & Global Perspectives · OA 3",
+          "titulo": "Critical Reading and Summarizing"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Leer con mirada crítica en inglés consiste en preguntarte quién escribe, con qué propósito y qué evidencia respalda su opinión. Esto resulta indispensable al revisar noticias sobre inteligencia artificial, empleo juvenil o medio ambiente."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En esta guía aprenderás a distinguir hechos de opiniones, reconocer estructuras como la voz pasiva y los modales de recomendación, y sintetizar un artículo sin copiar frases completas."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Meta de aprendizaje",
+          "parrafos": [
+            "Analizarás un artículo breve en inglés, identificarás su audiencia y propósito, y construirás un resumen propio con postura argumentada."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Hechos, opiniones y propósito",
+      "subtituloIndice": "Concepto",
+      "textoVoz": "Hechos, opiniones y propósito. Módulo 1 · Reading & Global Perspectives.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Hechos, opiniones y propósito"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Cómo detectar la intención del texto"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un hecho (fact) puede comprobarse con datos o registros: 'Solar panels generated 18% of local electricity in 2024'. Una opinión (opinion) expresa una valoración o juicio: 'Cities should invest faster in clean transport'."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Identificar el público objetivo (audience) y el propósito (to inform, to persuade, to compare) te ayuda a evaluar cuán neutral o persuasivo es el artículo."
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Marcadores lingüísticos frecuentes"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Recurso",
+            "Señales en inglés",
+            "Efecto comunicativo"
+          ],
+          "filas": [
+            [
+              "Voz pasiva",
+              "is produced / was designed / are recycled",
+              "Enfoca la atención en el proceso más que en la persona"
+            ],
+            [
+              "Verbos modales",
+              "should / must / ought to / might",
+              "Expresa recomendación, obligación o posibilidad"
+            ],
+            [
+              "Expresiones de postura",
+              "In my view / Evidence suggests / Critics argue",
+              "Presenta y contrasta puntos de vista"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Artículo breve: Screen Time or Smart Time?",
+      "subtituloIndice": "Concepto",
+      "textoVoz": "Artículo breve: Screen Time or Smart Time?. Módulo 1 · Reading & Global Perspectives.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Artículo breve: Screen Time or Smart Time?"
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Article Excerpt",
+          "parrafos": [
+            "Digital platforms are used daily by teenagers to study languages, edit videos and coordinate school projects. However, sleep researchers warn that late-night notifications interrupt deep rest and lower concentration the next morning. Several schools in Uruguay and Canada introduced phone-free study blocks during class hours. In my view, banning devices completely is unrealistic; instead, students should be taught clear habits to balance online research with offline focus."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Cómo elaborar un resumen paso a paso",
+      "subtituloIndice": "Ejemplo",
+      "textoVoz": "Cómo elaborar un resumen paso a paso. Módulo 1 · Reading & Global Perspectives.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cómo elaborar un resumen paso a paso"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Del artículo al resumen crítico",
+          "enunciado": "Resume el fragmento Screen Time or Smart Time? en tres oraciones manteniendo objetividad y agregando tu postura.",
+          "pasos": [
+            "Paso 1: Señala el tema y el beneficio inicial (Teens rely on digital tools for learning and creative tasks).",
+            "Paso 2: Incorpora el problema respaldado por evidencia (Yet late-night alerts harm sleep quality and focus).",
+            "Paso 3: Sintetiza la solución propuesta (Rather than total bans, balanced digital habits are recommended).",
+            "Paso 4: Suma una postura personal breve con conector (From my perspective, phone-free study blocks help because they reduce distractions).",
+            "Conclusión: Un resumen fiel, breve, parafraseado y con postura propia bien fundamentada."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Estructuras útiles para argumentar",
+      "subtituloIndice": "Concepto",
+      "textoVoz": "Estructuras útiles para argumentar. Módulo 1 · Reading & Global Perspectives.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Estructuras útiles para argumentar"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Fórmulas breves para construir postura crítica"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "To introduce the topic: The article examines how...",
+            "To report evidence: According to researchers, ...",
+            "To contrast views: On the one hand..., on the other hand...",
+            "To state your stance: I agree with... because... / I partly disagree since..."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Regla de oro del resumen",
+          "parrafos": [
+            "Un buen resumen tiene aproximadamente un tercio de la extensión del original, conserva las ideas clave y usa tus propias palabras."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Equilibrio de un buen resumen crítico",
+      "subtituloIndice": "Concepto",
+      "textoVoz": "Equilibrio de un buen resumen crítico. Módulo 1 · Reading & Global Perspectives.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Equilibrio de un buen resumen crítico"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "barras_comparacion",
+            "rotulo": "Distribución recomendada en una respuesta crítica breve",
+            "pie": "Representación proporcional en escala de 10 unidades.",
+            "totalPartes": 10,
+            "barras": [
+              {
+                "etiqueta": "Síntesis del artículo",
+                "pintadas": 4,
+                "color": "primario"
+              },
+              {
+                "etiqueta": "Postura personal clara",
+                "pintadas": 3,
+                "color": "naranja"
+              },
+              {
+                "etiqueta": "Razón o ejemplo propio",
+                "pintadas": 3,
+                "color": "primario"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Práctica de análisis crítico",
+      "subtituloIndice": "Practica",
+      "textoVoz": "Práctica de análisis crítico. Módulo 1 · Reading & Global Perspectives.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Práctica de análisis crítico"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Ejercita tu lectura crítica"
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Desafío 1: Identifica una oración en voz pasiva dentro del texto Screen Time or Smart Time? y explica qué proceso destaca.",
+          "respuesta": "Orientación: Busca la estructura 'are + participio pasado' o 'should be + participio'."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Desafío 2: Clasifica como Fact u Opinion: 'Banning devices completely is unrealistic.' Justifica en una línea.",
+          "respuesta": "Orientación: Fíjate en la frase introductoria 'In my view'."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Desafío 3: Redacta en inglés una oración de postura personal usando 'should' y 'because' sobre el uso del celular en horarios de estudio.",
+          "respuesta": "Orientación: Sigue el modelo: Students should ... because ..."
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Cierre y vocabulario clave",
+      "subtituloIndice": "Cierre",
+      "textoVoz": "Cierre y vocabulario clave. Módulo 1 · Reading & Global Perspectives.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cierre y vocabulario clave"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Términos clave"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Summary: síntesis breve que conserva solo lo esencial del texto fuente.",
+            "Passive voice: estructura centrada en la acción recibida (are used, should be taught).",
+            "Modal verb: verbo auxiliar que matiza recomendación o posibilidad (should, might).",
+            "Audience: grupo de lectores al que se dirige el texto.",
+            "Critical stance: posición personal fundamentada en evidencia y razones."
+          ]
+        }
+      ]
+    }
+  ]
+}

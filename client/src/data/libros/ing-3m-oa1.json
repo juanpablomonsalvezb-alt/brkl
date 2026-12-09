@@ -1,0 +1,298 @@
+{
+  "id": "ing-3m-oa1",
+  "oaId": "ing-3m-oa1",
+  "curso": "3.º Medio",
+  "asignatura": "Inglés",
+  "capituloEtiqueta": "OA 1 · Módulo 1 · Reading & Global Perspectives",
+  "fuenteMineduc": "Referencia curricular: manual escolar de Inglés 3.º y 4.º Medio (Mineduc / Santillana), guías docentes y temario oficial de exámenes libres. Redacción, ejemplos y actividades de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Portada de la guía",
+      "subtituloIndice": "Portada",
+      "textoVoz": "Portada de la guía. Identificar ideas centrales, detalles relevantes y conectores en artículos, perfiles y reseñas breves en inglés..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "1",
+          "etiquetaUnidad": "Módulo 1 · Reading & Global Perspectives · OA 1",
+          "titulo": "Central Ideas Across Cultures"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Leer en inglés en 3.º Medio significa mucho más que traducir palabra por palabra: implica captar el mensaje central de un artículo sobre tecnología, música, voluntariado o vida urbana y compararlo con nuestra propia realidad en Chile."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En esta guía aprenderás a localizar la tesis principal (main idea), distinguir evidencia clave (supporting details), clasificar datos en organizadores gráficos y reconocer cómo los conectores enlazan argumentos."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Lo que lograrás",
+          "parrafos": [
+            "Al terminar, podrás leer un texto informativo en inglés de nivel intermedio, extraer su idea central en una tabla comparativa y completar enunciados con conectores precisos."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Antes de leer: activar pistas",
+      "subtituloIndice": "Concepto",
+      "textoVoz": "Antes de leer: activar pistas. Módulo 1 · Reading & Global Perspectives.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Antes de leer: activar pistas"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Skimming y Scanning aplicados"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Antes de leer cada línea, explora el titular, los subtítulos y las cifras. Esa primera mirada rápida se llama skimming y responde una sola pregunta: ¿de qué trata este texto en general?"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Luego aplica scanning cuando buscas un dato puntual, como una fecha, un porcentaje o el nombre de un programa juvenil."
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Dos estrategias de lectura veloz"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Estrategia",
+            "Qué buscas",
+            "Dónde mirar primero"
+          ],
+          "filas": [
+            [
+              "Skimming",
+              "Tema global y propósito del autor",
+              "Título, primer párrafo y oración final"
+            ],
+            [
+              "Scanning",
+              "Dato exacto (año, cifra, lugar, nombre)",
+              "Mayúsculas, números y palabras clave"
+            ],
+            [
+              "Context clues",
+              "Sentido aproximado de una palabra nueva",
+              "Oración anterior y posterior al término"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Lectura breve: Youth Innovation Hubs",
+      "subtituloIndice": "Concepto",
+      "textoVoz": "Lectura breve: Youth Innovation Hubs. Módulo 1 · Reading & Global Perspectives.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Lectura breve: Youth Innovation Hubs"
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Reading Passage",
+          "parrafos": [
+            "Across cities like Melbourne, Helsinki and Valparaíso, high school students are transforming empty public spaces into creative media labs. Although each city faces different budgets, young organizers share a clear goal: giving peers free access to audio studios, coding workshops and bilingual libraries. In Helsinki, municipal libraries lend cameras and musical instruments to teenagers every afternoon. Meanwhile, a youth collective in Valparaíso refurbished an old warehouse into a weekend study hub where students mentor younger neighbors. Consequently, school attendance in nearby neighborhoods has grown steadily over the past three years."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Observa cómo cada oración cumple un rol: la primera anuncia la idea central (jóvenes creando espacios comunitarios de aprendizaje); las siguientes aportan ejemplos concretos de Helsinki y Valparaíso; la última muestra la consecuencia verificable."
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Organizar la información leída",
+      "subtituloIndice": "Ejemplo",
+      "textoVoz": "Organizar la información leída. Módulo 1 · Reading & Global Perspectives.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Organizar la información leída"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Cómo construir un organizador comparativo",
+          "enunciado": "Clasifica los datos del texto Youth Innovation Hubs en una matriz de comparación cultural.",
+          "pasos": [
+            "Paso 1: Identifica la idea central global (young people create free learning hubs in different cities).",
+            "Paso 2: Extrae qué ofrece Helsinki (public libraries lend cameras and instruments).",
+            "Paso 3: Extrae qué hace Valparaíso (a refurbished warehouse for weekend study and peer mentoring).",
+            "Paso 4: Registra el impacto común (higher attendance and stronger community ties).",
+            "Conclusión: La matriz evidencia similitudes (acceso gratuito y liderazgo juvenil) y diferencias (gestión municipal frente a colectivo vecinal)."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Conectores para unir y contrastar ideas",
+      "subtituloIndice": "Concepto",
+      "textoVoz": "Conectores para unir y contrastar ideas. Módulo 1 · Reading & Global Perspectives.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Conectores para unir y contrastar ideas"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los conectores (linking words) funcionan como señales de tránsito dentro del párrafo: avisan si el autor va a sumar un ejemplo, introducir un contraste o explicar un resultado."
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Conectores esenciales de 3.º Medio"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Función",
+            "Conectores en inglés",
+            "Ejemplo breve"
+          ],
+          "filas": [
+            [
+              "Contraste",
+              "Although / However / Meanwhile",
+              "Although funds were limited, the lab opened on time."
+            ],
+            [
+              "Causa",
+              "Because / Since / Due to",
+              "Attendance rose because mentoring was free."
+            ],
+            [
+              "Consecuencia",
+              "Consequently / Therefore / As a result",
+              "The studio stayed open; therefore, more teens joined."
+            ],
+            [
+              "Adición",
+              "Moreover / In addition / Furthermore",
+              "They offer books; moreover, they host coding clubs."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Mapa visual de comprensión",
+      "subtituloIndice": "Concepto",
+      "textoVoz": "Mapa visual de comprensión. Módulo 1 · Reading & Global Perspectives.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Mapa visual de comprensión"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "barras_comparacion",
+            "rotulo": "Peso de cada pista al identificar la idea central",
+            "pie": "Representación proporcional en escala de 10 unidades.",
+            "totalPartes": 10,
+            "barras": [
+              {
+                "etiqueta": "Titular y oración inicial",
+                "pintadas": 4,
+                "color": "primario"
+              },
+              {
+                "etiqueta": "Ejemplos repetidos",
+                "pintadas": 3,
+                "color": "naranja"
+              },
+              {
+                "etiqueta": "Conectores de cierre",
+                "pintadas": 3,
+                "color": "primario"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Evita elegir como idea central un detalle curioso que aparece solo una vez. La idea central cubre todo el artículo."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Práctica de lectura y conectores",
+      "subtituloIndice": "Practica",
+      "textoVoz": "Práctica de lectura y conectores. Módulo 1 · Reading & Global Perspectives.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Práctica de lectura y conectores"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Aplica lo aprendido"
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Desafío 1: Según el texto Youth Innovation Hubs, ¿cuál es el propósito compartido por los jóvenes de Helsinki y Valparaíso?",
+          "respuesta": "Orientación: Revisa la segunda oración del texto."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Desafío 2: Completa la oración con el conector adecuado (Although / Consequently / Because): '____ the warehouse was old, students repaired it together.'",
+          "respuesta": "Orientación: Observa que hay una relación de contraste entre las dos ideas."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Desafío 3: Menciona una diferencia concreta entre el modelo de Helsinki y el de Valparaíso usando tus propias palabras.",
+          "respuesta": "Orientación: Fíjate quién administra cada espacio."
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Síntesis y vocabulario clave",
+      "subtituloIndice": "Cierre",
+      "textoVoz": "Síntesis y vocabulario clave. Módulo 1 · Reading & Global Perspectives.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Síntesis y vocabulario clave"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Vocabulario esencial de la guía"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Main idea: mensaje central que sostiene todo un texto.",
+            "Supporting detail: dato, ejemplo o cifra que respalda la idea principal.",
+            "Refurbish: renovar o restaurar un lugar antiguo para darle nuevo uso.",
+            "Peer mentoring: acompañamiento académico entre pares de edad similar.",
+            "Linking word: conector que marca contraste, causa, adición o consecuencia."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Clave para el examen",
+          "parrafos": [
+            "Cuando compares dos culturas en un texto en inglés, separa siempre qué tienen en común (shared goal) y qué cambia según el contexto local."
+          ]
+        }
+      ]
+    }
+  ]
+}
