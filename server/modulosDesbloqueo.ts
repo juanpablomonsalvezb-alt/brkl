@@ -15,6 +15,8 @@ import { buscarClave7bServidor } from "./claves7bServidor";
 import { buscarClave8bServidor } from "./claves8bServidor";
 import { buscarClave1mServidor } from "./claves1mServidor";
 import { buscarClave2mServidor } from "./claves2mServidor";
+import { buscarClave3mServidor } from "./claves3mServidor";
+import { buscarClave4mServidor } from "./claves4mServidor";
 
 export const evaluarPruebaModuloSchema = z.object({
   levelSubjectId: z.string().min(1),
