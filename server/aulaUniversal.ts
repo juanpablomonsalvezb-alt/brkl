@@ -31,6 +31,7 @@ import { buscarClave2mServidor } from "./claves2mServidor";
 import { buscarClave3mServidor } from "./claves3mServidor";
 import { buscarClave4mServidor } from "./claves4mServidor";
 import { buscarClave2bServidor } from "./claves2bServidor";
+import { buscarClave1bServidor } from "./claves1bServidor";
 
 export interface ProgresoLeccionDTO {
   oaId: string;
@@ -161,7 +162,7 @@ export async function evaluarEjercicioPracticaMultiCurso(
   const piloto = evaluarEjercicioPractica(oaId, preguntaId, opcionId);
   if (piloto.ok || piloto.status === 400) return piloto;
 
-  const clave5b = buscarClave5bServidor(preguntaId) ?? buscarClave6bServidor(preguntaId) ?? buscarClave4bServidor(preguntaId) ?? buscarClave3bServidor(preguntaId) ?? buscarClave7bServidor(preguntaId) ?? buscarClave8bServidor(preguntaId) ?? buscarClave1mServidor(preguntaId) ?? buscarClave2mServidor(preguntaId) ?? buscarClave3mServidor(preguntaId) ?? buscarClave4mServidor(preguntaId) ?? buscarClave2bServidor(preguntaId) ?? buscarClaveInglesServidor(preguntaId);
+  const clave5b = buscarClave5bServidor(preguntaId) ?? buscarClave6bServidor(preguntaId) ?? buscarClave4bServidor(preguntaId) ?? buscarClave3bServidor(preguntaId) ?? buscarClave7bServidor(preguntaId) ?? buscarClave8bServidor(preguntaId) ?? buscarClave1mServidor(preguntaId) ?? buscarClave2mServidor(preguntaId) ?? buscarClave3mServidor(preguntaId) ?? buscarClave4mServidor(preguntaId) ?? buscarClave2bServidor(preguntaId) ?? buscarClave1bServidor(preguntaId) ?? buscarClaveInglesServidor(preguntaId);
   if (clave5b) {
     const correcta = clave5b.correcta === opcionId;
     return {
@@ -223,7 +224,7 @@ export async function registrarComprobacionProceso(
     const detalle: Record<string, boolean> = {};
     let aciertos = 0;
     for (const ej of leccion.ejerciciosComprobacion) {
-      const clave5b = buscarClave5bServidor(ej.id) ?? buscarClave6bServidor(ej.id) ?? buscarClave4bServidor(ej.id) ?? buscarClave3bServidor(ej.id) ?? buscarClave7bServidor(ej.id) ?? buscarClave8bServidor(ej.id) ?? buscarClave1mServidor(ej.id) ?? buscarClave2mServidor(ej.id) ?? buscarClave3mServidor(ej.id) ?? buscarClave4mServidor(ej.id) ?? buscarClave2bServidor(ej.id) ?? buscarClaveInglesServidor(ej.id);
+      const clave5b = buscarClave5bServidor(ej.id) ?? buscarClave6bServidor(ej.id) ?? buscarClave4bServidor(ej.id) ?? buscarClave3bServidor(ej.id) ?? buscarClave7bServidor(ej.id) ?? buscarClave8bServidor(ej.id) ?? buscarClave1mServidor(ej.id) ?? buscarClave2mServidor(ej.id) ?? buscarClave3mServidor(ej.id) ?? buscarClave4mServidor(ej.id) ?? buscarClave2bServidor(ej.id) ?? buscarClave1bServidor(ej.id) ?? buscarClaveInglesServidor(ej.id);
       if (clave5b) {
         const ok = parsed.data.respuestas[ej.id] === clave5b.correcta;
         detalle[ej.id] = ok;

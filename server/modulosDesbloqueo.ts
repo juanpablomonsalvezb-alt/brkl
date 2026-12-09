@@ -19,6 +19,7 @@ import { buscarClave2mServidor } from "./claves2mServidor";
 import { buscarClave3mServidor } from "./claves3mServidor";
 import { buscarClave4mServidor } from "./claves4mServidor";
 import { buscarClave2bServidor } from "./claves2bServidor";
+import { buscarClave1bServidor } from "./claves1bServidor";
 
 export const evaluarPruebaModuloSchema = z.object({
   levelSubjectId: z.string().min(1),
@@ -77,7 +78,7 @@ async function resolverRespuestaCorrecta(
     if (ej?.respuestaCorrecta) return ej.respuestaCorrecta;
   }
 
-  const clave5b = buscarClave5bServidor(preguntaId) ?? buscarClave6bServidor(preguntaId) ?? buscarClave4bServidor(preguntaId) ?? buscarClave3bServidor(preguntaId) ?? buscarClave7bServidor(preguntaId) ?? buscarClave8bServidor(preguntaId) ?? buscarClave1mServidor(preguntaId) ?? buscarClave2mServidor(preguntaId) ?? buscarClave3mServidor(preguntaId) ?? buscarClave4mServidor(preguntaId) ?? buscarClave2bServidor(preguntaId) ?? buscarClaveInglesServidor(preguntaId);
+  const clave5b = buscarClave5bServidor(preguntaId) ?? buscarClave6bServidor(preguntaId) ?? buscarClave4bServidor(preguntaId) ?? buscarClave3bServidor(preguntaId) ?? buscarClave7bServidor(preguntaId) ?? buscarClave8bServidor(preguntaId) ?? buscarClave1mServidor(preguntaId) ?? buscarClave2mServidor(preguntaId) ?? buscarClave3mServidor(preguntaId) ?? buscarClave4mServidor(preguntaId) ?? buscarClave2bServidor(preguntaId) ?? buscarClave1bServidor(preguntaId) ?? buscarClaveInglesServidor(preguntaId);
   if (clave5b) return clave5b.correcta;
 
   const qRes = await client.execute({
