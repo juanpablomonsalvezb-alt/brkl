@@ -1,0 +1,336 @@
+{
+  "id": "mat-2m-oa1",
+  "oaId": "mat-2m-oa1",
+  "curso": "2.º Medio",
+  "asignatura": "Matemática",
+  "capituloEtiqueta": "OA 1 · Módulo 1 · Números reales",
+  "fuenteMineduc": "Referencia curricular: manual escolar de Matemática para segundo medio (Mineduc / Santillana), guías docentes (tomos 1 y 2) y temario oficial de exámenes libres. Redacción, ejemplos resueltos y esquemas de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Ampliar la recta numérica a los reales (R)",
+      "subtituloIndice": "Panorama del capítulo",
+      "textoVoz": "Ampliar la recta numérica a los reales (R). Comprende el conjunto de los números reales (racionales e irracionales), descompone y reduce raíces cuadradas y enésimas, y opera con propiedades exactas..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "1",
+          "etiquetaUnidad": "Módulo 1 · Números reales · OA 1",
+          "titulo": "Números reales y operatoria con raíces"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Al medir el segmento diagonal de un cuadrado unitario de lado 1 aparece raíz de 2, un número con infinitas cifras decimales no periódicas que no puede escribirse como fracción de enteros. Uniendo los números racionales (Q) con estos irracionales (I) se forma el gran conjunto real R, que completa por entero la recta numérica."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Propósito del OA 1",
+          "parrafos": [
+            "Dominarás la descomposición de raíces, las propiedades de multiplicación y división radical, la reducción de términos semejantes y la estimación de raíces en la recta real."
+          ]
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Contenidos de esta guía"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Distinción entre números racionales (Q) e irracionales (I) dentro de R.",
+            "Propiedades de multiplicación, división y descomposición de raíces.",
+            "Suma y resta de radicales semejantes y racionalización básica.",
+            "Estimación y ubicación de raíces en la recta numérica."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Reglas exactas para multiplicar, dividir y descomponer",
+      "subtituloIndice": "Propiedades de raíces",
+      "textoVoz": "Reglas exactas para multiplicar, dividir y descomponer. Propiedades de raíces.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Reglas exactas para multiplicar, dividir y descomponer"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Propiedades fundamentales (para radicandos positivos)"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Propiedad",
+            "Expresión",
+            "Ejemplo resuelto"
+          ],
+          "filas": [
+            [
+              "Producto de igual índice",
+              "raíz(p) · raíz(q) = raíz(p · q)",
+              "raíz(2) · raíz(8) = raíz(16) = 4"
+            ],
+            [
+              "Cociente de igual índice",
+              "raíz(p) / raíz(q) = raíz(p / q)",
+              "raíz(50) / raíz(2) = raíz(25) = 5"
+            ],
+            [
+              "Descomposición factorial",
+              "raíz(k^2 · m) = k · raíz(m)",
+              "raíz(72) = raíz(36 · 2) = 6 · raíz(2)"
+            ],
+            [
+              "Raíz de una raíz",
+              "raíz_m(raíz_n(x)) = raíz_(m·n)(x)",
+              "raíz(raíz_3(64)) = raíz_6(64) = 2"
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Cuidado con sumas bajo la raíz",
+          "parrafos": [
+            "La raíz NO se distribuye en la suma ni en la resta: raíz(9 + 16) = raíz(25) = 5, mientras que raíz(9) + raíz(16) = 3 + 4 = 7."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Ubicar raíces irracionales entre enteros",
+      "subtituloIndice": "Estimación y recta real",
+      "textoVoz": "Ubicar raíces irracionales entre enteros. Estimación y recta real.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ubicar raíces irracionales entre enteros"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Para estimar raíz(n) sin calculadora, encierra n entre los dos cuadrados perfectos más cercanos. Como 4 < 7 < 9, sabemos que raíz(7) está entre 2 y 3 (más cerca de 2,65)."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "recta_numerica",
+            "rotulo": "Figura 1 · Ubicación aproximada de raíces en la recta real",
+            "pie": "Cada raíz irracional ocupa un punto exacto entre dos enteros consecutivos.",
+            "min": 0,
+            "max": 4,
+            "paso": 1,
+            "puntos": [
+              {
+                "valor": 1.41,
+                "etiqueta": "raíz(2)"
+              },
+              {
+                "valor": 2.24,
+                "etiqueta": "raíz(5)"
+              },
+              {
+                "valor": 3.16,
+                "etiqueta": "raíz(10)"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Combinar raíces con racionales",
+      "subtituloIndice": "Suma, resta y racionalización",
+      "textoVoz": "Combinar raíces con racionales. Suma, resta y racionalización.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Combinar raíces con racionales"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Solo pueden sumarse o restarse directamente raíces que tengan el mismo índice y el mismo radicando (radicales semejantes), tal como se reducen términos en álgebra. Por eso primero se descompone cada raíz al máximo."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Reducir sumas descomponiendo primero",
+          "enunciado": "Reduce a su mínima expresión: raíz(50) + raíz(18) - 2 · raíz(8).",
+          "pasos": [
+            "Descompone extrayendo el mayor cuadrado perfecto de cada término: 5 · raíz(2) + 3 · raíz(2) - 2 · (2 · raíz(2)).",
+            "Opera coeficientes de raíz(2): (5 + 3 - 4) · raíz(2) = 4 · raíz(2)."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Racionalizar un denominador simple",
+          "enunciado": "Elimina la raíz del denominador en 6 / raíz(3).",
+          "pasos": [
+            "Multiplica numerador y denominador por raíz(3): (6 · raíz(3)) / (raíz(3) · raíz(3)).",
+            "Simplifica el denominador entero: (6 · raíz(3)) / 3 = 2 · raíz(3)."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Raíces exactas en perímetros y diagonales",
+      "subtituloIndice": "Aplicaciones geométricas",
+      "textoVoz": "Raíces exactas en perímetros y diagonales. Aplicaciones geométricas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Raíces exactas en perímetros y diagonales"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Diagonal de un terreno rectangular",
+          "enunciado": "Un patio mide 4 m de ancho y 6 m de largo. Expresa la longitud exacta de su diagonal.",
+          "pasos": [
+            "Por Pitágoras: d = raíz(4^2 + 6^2) = raíz(16 + 36) = raíz(52).",
+            "Descompone 52 = 4 · 13: d = 2 · raíz(13) metros (aproximadamente 7,21 m)."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Secuencia segura para operar con raíces",
+      "subtituloIndice": "Ruta visual",
+      "textoVoz": "Secuencia segura para operar con raíces. Ruta visual.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Secuencia segura para operar con raíces"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 2 · Cuatro pasos en operatoria radical",
+            "pie": "Descomponer primero vuelve visibles las raíces semejantes.",
+            "pasos": [
+              {
+                "etiqueta": "1. Factorizar",
+                "expresion": "Cuadrado perfecto",
+                "detalle": "Busca el mayor divisor cuadrado (4, 9, 16, 25, 36...)."
+              },
+              {
+                "etiqueta": "2. Extraer",
+                "expresion": "k · raíz(m)",
+                "detalle": "Saca el factor con raíz exacta fuera del signo radical."
+              },
+              {
+                "etiqueta": "3. Agrupar",
+                "expresion": "Semejantes",
+                "detalle": "Suma o resta coeficientes que compartan igual raíz."
+              },
+              {
+                "etiqueta": "4. Racionalizar",
+                "expresion": "Sin raíz abajo",
+                "detalle": "Si queda raíz en el denominador, amplifica para simplificar."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Racional o irracional tras operar",
+      "subtituloIndice": "Claves de clasificación",
+      "textoVoz": "Racional o irracional tras operar. Claves de clasificación.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Racional o irracional tras operar"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 3 · Resultados posibles al operar en R",
+            "pie": "El producto o cociente de dos irracionales a veces puede dar un número racional.",
+            "nodos": [
+              {
+                "titulo": "Racional + Irracional",
+                "detalle": "Siempre resulta irracional (ej. 3 + raíz(2))."
+              },
+              {
+                "titulo": "Irracional · Irracional",
+                "detalle": "Puede ser racional (raíz(2) · raíz(8) = 4) o irracional (raíz(2) · raíz(3) = raíz(6))."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Fallos clásicos en raíces",
+      "subtituloIndice": "Errores frecuentes",
+      "textoVoz": "Fallos clásicos en raíces. Errores frecuentes.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Fallos clásicos en raíces"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Errores habituales y cómo corregirlos"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Error común",
+            "Ejemplo incorrecto",
+            "Forma correcta"
+          ],
+          "filas": [
+            [
+              "Sumar radicandos directamente",
+              "raíz(2) + raíz(3) = raíz(5)",
+              "No son semejantes; queda expresado como raíz(2) + raíz(3)."
+            ],
+            [
+              "Distribuir raíz sobre suma",
+              "raíz(x^2 + 9) = x + 3",
+              "No se puede separar una suma dentro de una raíz."
+            ],
+            [
+              "Olvidar multiplicar el factor que ya estaba afuera",
+              "3 · raíz(8) = 2 · raíz(2)",
+              "3 · (2 · raíz(2)) = 6 · raíz(2)."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Ideas clave del OA 1",
+      "subtituloIndice": "Síntesis del objetivo",
+      "textoVoz": "Ideas clave del OA 1. Síntesis del objetivo.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ideas clave del OA 1"
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Resumen del OA 1",
+          "parrafos": [
+            "Los números reales reúnen racionales e irracionales. Para operar con exactitud descompón cada raíz extrayendo cuadrados perfectos, aplica propiedades solo en productos o cocientes y agrupa únicamente radicales semejantes."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Práctica en el Aula",
+          "parrafos": [
+            "Ejercita descomposición, estimación y operatoria con raíces en la lección interactiva de Matemática 2.º Medio."
+          ]
+        }
+      ]
+    }
+  ]
+}

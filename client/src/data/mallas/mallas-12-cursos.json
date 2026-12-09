@@ -3581,7 +3581,8 @@
           "semanas": "Sem. 1–7",
           "titulo": "Realizar cálculos y estimaciones que involucren operaciones con números reales",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "mat-2m-oa1"
         },
         {
           "oaCodigo": "OA 2",
@@ -3590,7 +3591,8 @@
           "semanas": "Sem. 1–7",
           "titulo": "Mostrar que comprenden las relaciones entre potencias, raíces enésimas y logaritmos",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "mat-2m-oa2"
         },
         {
           "oaCodigo": "OA 3",
@@ -3599,7 +3601,8 @@
           "semanas": "Sem. 1–7",
           "titulo": "Objetivo curricular MINEDUC",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "mat-2m-oa3"
         },
         {
           "oaCodigo": "OA 5",
@@ -3608,7 +3611,8 @@
           "semanas": "Sem. 8–15",
           "titulo": "Mostrar que comprenden la inversa de una función",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "mat-2m-oa5"
         },
         {
           "oaCodigo": "OA 8",
@@ -3617,7 +3621,8 @@
           "semanas": "Sem. 8–15",
           "titulo": "Mostrar que comprenden las razones trigonométricas de seno, coseno y tangente en triángulos rectángulos",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "mat-2m-oa8"
         },
         {
           "oaCodigo": "OA 11",
@@ -3626,7 +3631,8 @@
           "semanas": "Sem. 8–15",
           "titulo": "Objetivo curricular MINEDUC",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "mat-2m-oa11"
         }
       ]
     },

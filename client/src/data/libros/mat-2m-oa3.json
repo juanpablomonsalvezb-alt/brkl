@@ -1,0 +1,356 @@
+{
+  "id": "mat-2m-oa3",
+  "oaId": "mat-2m-oa3",
+  "curso": "2.º Medio",
+  "asignatura": "Matemática",
+  "capituloEtiqueta": "OA 3 · Módulo 2 · Álgebra y funciones",
+  "fuenteMineduc": "Referencia curricular: manual escolar de Matemática para segundo medio (Mineduc / Santillana), guías docentes (tomos 1 y 2) y temario oficial de exámenes libres. Redacción, ejemplos resueltos y esquemas de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Curvas parabólicas en física, geometría y economía",
+      "subtituloIndice": "Panorama del capítulo",
+      "textoVoz": "Curvas parabólicas en física, geometría y economía. Analiza la relación cuadrática y = a·x^2 + b·x + c determinando concavidad, vértice, eje de simetría, ceros, regiones de inecuaciones y aplicaciones en física y economía..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "3",
+          "etiquetaUnidad": "Módulo 2 · Álgebra y funciones · OA 3",
+          "titulo": "Función cuadrática, parábolas y modelación"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La trayectoria de una pelota lanzada al aire, el arco de un puente colgante y la maximización de ingresos en economía siguen curvas simétricas llamadas parábolas, descritas por expresiones cuadráticas y = a·x^2 + b·x + c con coeficiente a distinto de 0."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Propósito del OA 3",
+          "parrafos": [
+            "Reconocerás todos los elementos gráficos de una parábola (concavidad, vértice, eje de simetría e intersecciones con los ejes), resolverás problemas de máximos y mínimos y analizarás regiones de inecuaciones cuadráticas."
+          ]
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Contenidos de esta guía"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Significado de los parámetros a, b y c en f(x) = ax^2 + bx + c.",
+            "Vértice, eje de simetría, corte con el eje Y y ceros con el eje X.",
+            "Discriminante (b^2 - 4ac) y número de intersecciones con el eje X.",
+            "Modelación de máximos/mínimos y regiones de y < ax^2 + bx + c o y > ax^2 + bx + c."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Qué revela cada parámetro de y = a·x^2 + b·x + c",
+      "subtituloIndice": "Elementos de la parábola",
+      "textoVoz": "Qué revela cada parámetro de y = a·x^2 + b·x + c. Elementos de la parábola.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Qué revela cada parámetro de y = a·x^2 + b·x + c"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Elementos esenciales de una función cuadrática"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Elemento",
+            "Fórmula o regla",
+            "Interpretación gráfica"
+          ],
+          "filas": [
+            [
+              "Concavidad (signo de a)",
+              "a > 0 abre hacia arriba (mínimo); a < 0 abre hacia abajo (máximo).",
+              "Define si el vértice es el punto más bajo o más alto."
+            ],
+            [
+              "Corte con eje Y",
+              "Evaluar x = 0 -> punto (0, c).",
+              "Altura donde la curva cruza el eje vertical."
+            ],
+            [
+              "Eje de simetría",
+              "Recta vertical x = -b / (2a).",
+              "Divide la parábola en dos mitades exactamente simétricas."
+            ],
+            [
+              "Vértice V(h, k)",
+              "h = -b / (2a) ; k = f(h).",
+              "Punto extremo (máximo o mínimo) de la función."
+            ],
+            [
+              "Ceros (corte eje X)",
+              "Resolver ax^2 + bx + c = 0 (fórmula o factorización).",
+              "Dependen del discriminante D = b^2 - 4ac (2, 1 o 0 cortes)."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Parábola f(x) = x^2 - 4x + 3 paso a paso",
+      "subtituloIndice": "Gráfica en el plano",
+      "textoVoz": "Parábola f(x) = x^2 - 4x + 3 paso a paso. Gráfica en el plano.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Parábola f(x) = x^2 - 4x + 3 paso a paso"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "plano_cartesiano",
+            "rotulo": "Figura 1 · Puntos clave de f(x) = x^2 - 4x + 3",
+            "pie": "Concavidad hacia arriba (a = 1 > 0), corte Y en (0, 3), ceros en (1, 0) y (3, 0), vértice mínimo en (2, -1).",
+            "xMin": -1,
+            "xMax": 5,
+            "yMin": -2,
+            "yMax": 5,
+            "puntos": [
+              {
+                "x": 0,
+                "y": 3,
+                "etiqueta": "Y(0,3)"
+              },
+              {
+                "x": 1,
+                "y": 0,
+                "etiqueta": "x1(1,0)"
+              },
+              {
+                "x": 2,
+                "y": -1,
+                "etiqueta": "V(2,-1)"
+              },
+              {
+                "x": 3,
+                "y": 0,
+                "etiqueta": "x2(3,0)"
+              },
+              {
+                "x": 4,
+                "y": 3,
+                "etiqueta": "(4,3)"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Signo del discriminante D = b^2 - 4ac",
+          "parrafos": [
+            "Si D > 0 la parábola intersecta el eje horizontal X en dos raíces reales; si D = 0 toca al eje X en 1 solo punto (el vértice); si D < 0 no corta al eje X."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Máximo de altura y análisis de regiones",
+      "subtituloIndice": "Ejemplos modelados",
+      "textoVoz": "Máximo de altura y análisis de regiones. Ejemplos modelados.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Máximo de altura y análisis de regiones"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Altura máxima de un proyectil",
+          "enunciado": "La altura h (en metros) de un balón tras t segundos es h(t) = -5t^2 + 20t + 1. ¿En qué instante alcanza su altura máxima y cuánto mide?",
+          "pasos": [
+            "Como a = -5 < 0, la parábola abre hacia abajo y el vértice es un máximo.",
+            "Calcula el instante del vértice: t = -b / (2a) = -20 / (2 · (-5)) = 2 segundos.",
+            "Evalúa h(2) = -5(4) + 20(2) + 1 = -20 + 40 + 1 = 21 metros."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Regiones de inecuación cuadrática",
+          "enunciado": "Determina si el punto P(2, 1) pertenece a la región y > x^2 - 4x + 3.",
+          "pasos": [
+            "Sustituye x = 2 e y = 1 en la desigualdad: 1 > 2^2 - 4(2) + 3 -> 1 > 4 - 8 + 3 -> 1 > -1.",
+            "Como 1 > -1 es verdadero, P(2, 1) está en la región interior (por encima de la parábola)."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Cómo desplazar f(x) = ax^2",
+      "subtituloIndice": "Forma canónica y traslaciones",
+      "textoVoz": "Cómo desplazar f(x) = ax^2. Forma canónica y traslaciones.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cómo desplazar f(x) = ax^2"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Escribir una función cuadrática en formato canónico y = a·(x - h)^2 + k permite leer el vértice V(h, k) de inmediato: h desplaza horizontalmente la curva y k la desplaza verticalmente."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 2 · Efecto visual de los parámetros en a(x - h)^2 + k",
+            "pie": "Variar a cambia apertura y concavidad; variar h y k traslada el vértice sin deformar la curva.",
+            "nodos": [
+              {
+                "titulo": "Parámetro a",
+                "detalle": "Cuanto mayor es |a|, más angosta (cerrada) es la parábola; su signo define si abre arriba o abajo."
+              },
+              {
+                "titulo": "Traslación h",
+                "detalle": "(x - 3)^2 mueve 3 unidades a la derecha; (x + 3)^2 mueve 3 unidades a la izquierda."
+              },
+              {
+                "titulo": "Traslación k",
+                "detalle": "+k sube la parábola k unidades; -k la baja k unidades."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Secuencia para graficar cualquier parábola",
+      "subtituloIndice": "Ruta visual",
+      "textoVoz": "Secuencia para graficar cualquier parábola. Ruta visual.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Secuencia para graficar cualquier parábola"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 3 · Cuatro pasos para analizar una función cuadrática",
+            "pie": "Con el vértice y dos pares de puntos simétricos la curva queda completamente definida.",
+            "pasos": [
+              {
+                "etiqueta": "1. Concavidad",
+                "expresion": "Signo de a",
+                "detalle": "Determina si abre hacia arriba (mínimo) o abajo (máximo)."
+              },
+              {
+                "etiqueta": "2. Vértice",
+                "expresion": "h = -b/(2a)",
+                "detalle": "Calcula eje de simetría h y ordenada k = f(h)."
+              },
+              {
+                "etiqueta": "3. Cortes",
+                "expresion": "Eje Y y eje X",
+                "detalle": "Ubica (0, c) y resuelve ax^2 + bx + c = 0."
+              },
+              {
+                "etiqueta": "4. Región",
+                "expresion": "Probar punto",
+                "detalle": "En inecuaciones, prueba un punto (ej. el vértice desplazado) para sombrear."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Ingresos y áreas máximas",
+      "subtituloIndice": "Modelación económica",
+      "textoVoz": "Ingresos y áreas máximas. Modelación económica.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ingresos y áreas máximas"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Maximizar el área de un corral",
+          "enunciado": "Con 40 m de malla se cerca un rectángulo de ancho x y largo (20 - x). ¿Qué dimensiones dan el área máxima?",
+          "pasos": [
+            "Plantea la función área: A(x) = x(20 - x) = -x^2 + 20x.",
+            "El vértice ocurre en x = -20 / (2 · (-1)) = 10 m, dando un cuadrado de 10 m por 10 m con área máxima de 100 m^2."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Descuidos comunes en funciones cuadráticas",
+      "subtituloIndice": "Errores frecuentes",
+      "textoVoz": "Descuidos comunes en funciones cuadráticas. Errores frecuentes.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Descuidos comunes en funciones cuadráticas"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Errores habituales y cómo corregirlos"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Error común",
+            "Por qué falla",
+            "Forma correcta"
+          ],
+          "filas": [
+            [
+              "Olvidar el signo menos en h = -b/(2a)",
+              "Invierte el lado del eje de simetría.",
+              "Aplicar siempre el signo menos delante de b."
+            ],
+            [
+              "Confundir (x - 2)^2 con traslado a la izquierda",
+              "El vértice se anula cuando x = +2 (hacia la derecha).",
+              "Igualar a cero el interior del paréntesis: x - 2 = 0 -> x = 2."
+            ],
+            [
+              "Creer que toda parábola corta al eje X",
+              "Si el discriminante D < 0 no tiene raíces reales.",
+              "Revisar D = b^2 - 4ac antes de buscar cortes con X."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Ideas clave del OA 3",
+      "subtituloIndice": "Síntesis del objetivo",
+      "textoVoz": "Ideas clave del OA 3. Síntesis del objetivo.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ideas clave del OA 3"
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Resumen del OA 3",
+          "parrafos": [
+            "La función cuadrática modela trayectorias, áreas e ingresos mediante parábolas simétricas. Identificar concavidad, vértice V(-b/2a, f(h)), corte Y y discriminante entrega una lectura completa de su comportamiento."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Práctica en el Aula",
+          "parrafos": [
+            "Ejercita cálculos de vértice, cortes con ejes y modelación cuadrática en el módulo interactivo de Matemática 2.º Medio."
+          ]
+        }
+      ]
+    }
+  ]
+}
