@@ -1,0 +1,267 @@
+{
+  "id": "mat-3m-oa4",
+  "oaId": "mat-3m-oa4",
+  "curso": "3.º Medio",
+  "asignatura": "Matemática",
+  "capituloEtiqueta": "OA 4 · Módulo 2 · Geometría Euclidiana",
+  "fuenteMineduc": "Referencia curricular: manual escolar de Matemática 3.º y 4.º Medio (Mineduc / Santillana), guías docentes y temario oficial de exámenes libres. Redacción, ejemplos resueltos y esquemas de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Portada de la guía",
+      "subtituloIndice": "Portada",
+      "textoVoz": "Portada de la guía. Aplicar teoremas de ángulos inscritos, del centro, semiinscritos y teoremas de cuerdas, secantes y tangentes en problemas reales..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "4",
+          "etiquetaUnidad": "Módulo 2 · Geometría Euclidiana · OA 4",
+          "titulo": "Relaciones Métricas en la Circunferencia"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Desde el diseño de rotondas, puentes en arco y engranajes hasta la óptica de lentes y telescopios, la circunferencia concentra relaciones exactas entre ángulos y segmentos."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En esta guía dominarás los teoremas de ángulos en la circunferencia y las relaciones métricas entre cuerdas, secantes y tangentes."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Propósito",
+          "parrafos": [
+            "Calcularás medidas angulares y longitudes desconocidas en configuraciones circulares usando teoremas fundamentales de geometría euclidiana."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Elementos y ángulos en la circunferencia",
+      "subtituloIndice": "Concepto",
+      "textoVoz": "Elementos y ángulos en la circunferencia. Módulo 2 · Geometría Euclidiana.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Elementos y ángulos en la circunferencia"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Del ángulo del centro al ángulo inscrito"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un ángulo del centro tiene su vértice en el centro O y mide exactamente lo mismo que el arco que subtiende. Un ángulo inscrito ubica su vértice en el borde circular, trazado por dos cuerdas, y equivale a la mitad del arco que abarca."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Como consecuencia directa (Teorema de Tales en la circunferencia), todo ángulo inscrito que subtiende un diámetro (arco de 180 grados) mide exactamente 90 grados."
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Teoremas de ángulos en la circunferencia"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Tipo de ángulo",
+            "Ubicación del vértice",
+            "Relación con los arcos"
+          ],
+          "filas": [
+            [
+              "Ángulo del centro",
+              "En el centro O",
+              "Mide igual al arco subtendido: alfa = arco AB"
+            ],
+            [
+              "Ángulo inscrito",
+              "Sobre la circunferencia",
+              "Mide la mitad del arco: beta = (arco AB) / 2"
+            ],
+            [
+              "Ángulo interior",
+              "Dentro de la circunferencia (cruce de cuerdas)",
+              "Semisuma de arcos: (arco AB + arco CD) / 2"
+            ],
+            [
+              "Ángulo exterior",
+              "Fuera de la circunferencia (secantes o tangentes)",
+              "Semidiferencia de arcos: (arco mayor - arco menor) / 2"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Ejemplo resuelto: ángulos inscritos y del centro",
+      "subtituloIndice": "Ejemplo",
+      "textoVoz": "Ejemplo resuelto: ángulos inscritos y del centro. Módulo 2 · Geometría Euclidiana.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejemplo resuelto: ángulos inscritos y del centro"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Determinar ángulos en un arco de diseño",
+          "enunciado": "En un círculo con centro O, el ángulo central AOB alcanza 110 grados. Calcula el ángulo inscrito ACB que subtiende el mismo arco AB.",
+          "pasos": [
+            "Paso 1: Como el ángulo del centro mide 110 grados, el arco AB también mide 110 grados.",
+            "Paso 2: El ángulo inscrito ACB subtiende ese mismo arco AB.",
+            "Paso 3: Aplica el teorema del ángulo inscrito: ACB = 110 / 2 = 55 grados.",
+            "Conclusión: El ángulo inscrito ACB mide 55 grados."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Relaciones métricas: cuerdas, secantes y tangentes",
+      "subtituloIndice": "Concepto",
+      "textoVoz": "Relaciones métricas: cuerdas, secantes y tangentes. Módulo 2 · Geometría Euclidiana.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Relaciones métricas: cuerdas, secantes y tangentes"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Productos de segmentos que se conservan"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Además de ángulos, la semejanza de triángulos dentro de la circunferencia genera tres igualdades métricas extraordinariamente útiles para calcular longitudes."
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Teoremas métricos de segmentos"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Teorema",
+            "Configuración",
+            "Fórmula"
+          ],
+          "filas": [
+            [
+              "De las cuerdas",
+              "Dos cuerdas se cruzan en P interior",
+              "PA · PB = PC · PD"
+            ],
+            [
+              "De las secantes",
+              "Dos secantes salen de P exterior",
+              "PA · PB = PC · PD (segmento exterior por segmento total)"
+            ],
+            [
+              "Secante y tangente",
+              "Una tangente PT y una secante PAB desde P exterior",
+              "PT^2 = PA · PB"
+            ],
+            [
+              "Radio y tangente",
+              "Radio al punto de tangencia T",
+              "El radio OT es perpendicular (90 grados) a la tangente"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Ejemplo resuelto: teorema de las cuerdas y tangente",
+      "subtituloIndice": "Ejemplo",
+      "textoVoz": "Ejemplo resuelto: teorema de las cuerdas y tangente. Módulo 2 · Geometría Euclidiana.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejemplo resuelto: teorema de las cuerdas y tangente"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Calcular un tramo faltante en un túnel circular",
+          "enunciado": "Dos vigas representadas por cuerdas se cruzan en un punto P dentro de una sección circular. En la primera viga los tramos miden 4 m y 9 m; en la segunda, un tramo mide 6 m. ¿Cuánto mide el cuarto tramo x?",
+          "pasos": [
+            "Paso 1: Aplica el teorema de las cuerdas: PA · PB = PC · PD.",
+            "Paso 2: Sustituye los datos conocidos: 4 · 9 = 6 · x.",
+            "Paso 3: Resuelve la ecuación: 36 = 6x, por lo tanto x = 6 m.",
+            "Conclusión: El cuarto segmento mide 6 metros."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Proporción angular en la circunferencia",
+      "subtituloIndice": "Concepto",
+      "textoVoz": "Proporción angular en la circunferencia. Módulo 2 · Geometría Euclidiana.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Proporción angular en la circunferencia"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "barras_comparacion",
+            "rotulo": "Comparación entre arco completo (360°), diámetro (180°) y ángulo inscrito en diámetro (90°)",
+            "pie": "Representación proporcional en escala de 12 unidades.",
+            "totalPartes": 12,
+            "barras": [
+              {
+                "etiqueta": "Semicircunferencia (180°)",
+                "pintadas": 6,
+                "color": "primario"
+              },
+              {
+                "etiqueta": "Ángulo inscrito recto (90°)",
+                "pintadas": 3,
+                "color": "naranja"
+              },
+              {
+                "etiqueta": "Cuadrante restante (90°)",
+                "pintadas": 3,
+                "color": "primario"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "En el teorema de las secantes, recuerda multiplicar el segmento exterior por el segmento TOTAL hasta el segundo corte, no por el tramo interior."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Cierre y síntesis",
+      "subtituloIndice": "Cierre",
+      "textoVoz": "Cierre y síntesis. Módulo 2 · Geometría Euclidiana.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cierre y síntesis"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Resumen de teoremas clave"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Ángulo inscrito = mitad del ángulo central sobre idéntico arco.",
+            "Todo ángulo inscrito sobre un diámetro mide 90 grados.",
+            "Cuerdas interiores: producto de tramos de una cuerda igual al de la otra.",
+            "Tangente y secante exterior: cuadrado de la tangente igual al producto del segmento exterior por la secante completa."
+          ]
+        }
+      ]
+    }
+  ]
+}
