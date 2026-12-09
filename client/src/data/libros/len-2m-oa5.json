@@ -1,0 +1,327 @@
+{
+  "id": "len-2m-oa5",
+  "oaId": "len-2m-oa5",
+  "curso": "2.º Medio",
+  "asignatura": "Lengua y Literatura",
+  "capituloEtiqueta": "OA 05 · Módulo 1 · Drama y escena",
+  "fuenteMineduc": "Referencia curricular: manual escolar de Lengua y Literatura para segundo medio (Mineduc / Santillana), guías docentes (tomos 1 y 2) y temario oficial de exámenes libres. Redacción, ejemplos literarios y actividades de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Cómo se construye la atmósfera en el teatro",
+      "subtituloIndice": "Ruta del objetivo",
+      "textoVoz": "Cómo se construye la atmósfera en el teatro. Analiza obras dramáticas considerando el conflicto humano, la evolución de los personajes, la construcción de la atmósfera teatral, la puesta en escena y la intertextualidad..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "05",
+          "etiquetaUnidad": "Módulo 1 · Drama y escena · OA 05",
+          "titulo": "Textos dramáticos, atmósfera y lenguaje escénico"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Además de enfrentar fuerzas opuestas a través del diálogo, toda obra dramática crea una atmósfera: un clima emocional y sensorial (opresivo, inquietante, festivo, melancólico o absurdo) que envuelve al espectador y potencia el sentido profundo del conflicto humano."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Qué evalúa el OA 05",
+          "parrafos": [
+            "Analizarás el conflicto dramático, la evolución psicológica de los personajes, cómo se construye la atmósfera mediante diálogos, monólogos, acciones y acotaciones, el aporte de la puesta en escena y las relaciones intertextuales."
+          ]
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Ejes de estudio"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Conflicto dramático y dilema humano universal o social.",
+            "Construcción de la atmósfera teatral (ritmo, silencios, acotaciones, espacio).",
+            "Evolución de los personajes principales, prejuicios y visión de época.",
+            "Puesta en escena (luz, sonido, vestuario, escenografía, actuación) e intertextualidad."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Cuatro ingredientes que crean el clima escénico",
+      "subtituloIndice": "La atmósfera teatral",
+      "textoVoz": "Cuatro ingredientes que crean el clima escénico. La atmósfera teatral.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cuatro ingredientes que crean el clima escénico"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Cómo construye atmósfera el dramaturgo"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Recurso",
+            "Qué observar al leer",
+            "Tipo de atmósfera que genera"
+          ],
+          "filas": [
+            [
+              "Diálogos y silencios",
+              "Frases cortas, interrupciones, pausas largas o dobles sentidos.",
+              "Tensión, desconfianza, incomunicación o vértigo."
+            ],
+            [
+              "Monólogos",
+              "Confesiones íntimas, dudas obsesivas o ironía frente al público.",
+              "Angustia psicológica, soledad o complicidad reflexiva."
+            ],
+            [
+              "Acciones físicas",
+              "Caminar en círculos, cerrar persianas, revisar el reloj sin cesar.",
+              "Encierro, urgencia, amenaza inminente."
+            ],
+            [
+              "Acotaciones",
+              "Indicaciones de penumbra, lluvia persistente, ecos o temperatura.",
+              "Clima sombrío, decadente, onírico o festivo."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Del texto escrito al montaje vivo",
+      "subtituloIndice": "Personajes y puesta en escena",
+      "textoVoz": "Del texto escrito al montaje vivo. Personajes y puesta en escena.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Del texto escrito al montaje vivo"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los personajes dramáticos se revelan por el contraste entre lo que declaran, lo que otros dicen de ellos y cómo reaccionan bajo presión. En el montaje, iluminación, sonido, vestuario, escenografía y actuación pueden reforzar esa atmósfera o resignificar la obra para el público contemporáneo."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 1 · Signos de la puesta en escena al servicio del sentido",
+            "pie": "Cada decisión escénica interpreta el texto original.",
+            "nodos": [
+              {
+                "titulo": "Iluminación",
+                "detalle": "Sombras alargadas, contraluz o focos crudos marcan poder, culpa o vulnerabilidad."
+              },
+              {
+                "titulo": "Sonido y música",
+                "detalle": "Ruidos ambientales (gotera, sirenas, viento) intensifican la atmósfera psicológica."
+              },
+              {
+                "titulo": "Vestuario y escenografía",
+                "detalle": "Colores, desgaste de ropa y muebles desproporcionados expresan clase, época o encierro."
+              },
+              {
+                "titulo": "Actuación",
+                "detalle": "Postura corporal, proximidad física, pausas y volumen revelan intenciones ocultas."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Analizando atmósfera y evolución de personaje",
+      "subtituloIndice": "Modelamiento",
+      "textoVoz": "Analizando atmósfera y evolución de personaje. Modelamiento.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Analizando atmósfera y evolución de personaje"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Atmósfera opresiva en una escena familiar",
+          "enunciado": "Acotación: *(Comedor en penumbra. Solo se oye el tic-tac acelerado de un reloj. NADIA cierra con llave la ventana mientras su padre permanece inmóvil de espaldas).* Diálogo: 'NADIA: Ya no queda aire aquí. PADRE (sin volverse): Nadie te pidió que abrieras.'",
+          "pasos": [
+            "Atmósfera: opresiva, asfixiante y autoritaria, creada por la penumbra, el reloj acelerado y el cuerpo rígido del padre.",
+            "Conflicto humano: choque generacional entre el deseo de libertad de Nadia y el control rígido familiar."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Intertextualidad dramática",
+          "enunciado": "Una obra chilena contemporánea ambientada en un pueblo minero retoma a dos jóvenes de familias rivales cuya alianza termina en tragedia.",
+          "pasos": [
+            "Intertextualidad: dialoga con Romeo y Julieta de Shakespeare.",
+            "Aporte: actualiza un tópico clásico para denunciar fracturas sociales o territoriales del presente."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Ruta de análisis dramático en 2.º Medio",
+      "subtituloIndice": "Síntesis visual",
+      "textoVoz": "Ruta de análisis dramático en 2.º Medio. Síntesis visual.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ruta de análisis dramático en 2.º Medio"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 2 · Cuatro lentes para comentar teatro",
+            "pie": "Nunca separes lo que se dice de cómo se dice y del espacio donde ocurre.",
+            "pasos": [
+              {
+                "etiqueta": "1. Conflicto",
+                "expresion": "Fuerzas + Problema",
+                "detalle": "Identifica el choque central y el dilema ético o social."
+              },
+              {
+                "etiqueta": "2. Personajes",
+                "expresion": "Evolución + Época",
+                "detalle": "Evalúa cambios psicológicos, prejuicios y motivaciones."
+              },
+              {
+                "etiqueta": "3. Atmósfera",
+                "expresion": "Ritmo + Acotación",
+                "detalle": "Describe el clima emocional creado por pausas, acciones y espacio."
+              },
+              {
+                "etiqueta": "4. Escena",
+                "expresion": "Montaje + Intertexto",
+                "detalle": "Explica cómo luz, sonido y referentes literarios enriquecen la obra."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Prejuicios históricos y lectura actual",
+      "subtituloIndice": "Época y vigencia",
+      "textoVoz": "Prejuicios históricos y lectura actual. Época y vigencia.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Prejuicios históricos y lectura actual"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Al analizar dramas clásicos o del siglo XX (como obras de Ibsen, García Lorca o dramaturgia chilena), detecta las normas sociales de su tiempo (honra familiar, roles de género, desigualdad de clase) y pregúntate qué aspectos siguen interpelando a la sociedad actual."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Pregunta clave de examen",
+          "parrafos": [
+            "Cuando te pidan explicar el efecto de una acotación o recurso escénico, conecta siempre el signo concreto (ej. luz fría, silencio prolongado) con la emoción o significado que produce en el espectador."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Fallos comunes al analizar teatro",
+      "subtituloIndice": "Errores frecuentes",
+      "textoVoz": "Fallos comunes al analizar teatro. Errores frecuentes.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Fallos comunes al analizar teatro"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Errores habituales y corrección"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Error común",
+            "Corrección precisa"
+          ],
+          "filas": [
+            [
+              "Confundir atmósfera con lugar geográfico",
+              "El lugar es 'una cocina'; la atmósfera es el clima emocional ('opresiva', 'tensa', 'cálida')."
+            ],
+            [
+              "Ignorar pausas y silencios indicados en acotaciones",
+              "En teatro un silencio largo puede comunicar más temor o culpa que diez líneas de diálogo."
+            ],
+            [
+              "Describir el vestuario sin interpretar su sentido",
+              "Explica qué revela el vestuario sobre estatus, cambio interior o época."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Ejercicios de análisis dramático",
+      "subtituloIndice": "Práctica",
+      "textoVoz": "Ejercicios de análisis dramático. Práctica.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejercicios de análisis dramático"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Responde con precisión"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Explica la diferencia entre el espacio físico de una escena y la atmósfera de la obra.",
+            "Lee la acotación: *(Llueve con fuerza contra los vidrios; la lámpara parpadea dos veces antes de apagarse mientras Clara retrocede hacia la puerta)*. ¿Qué atmósfera construye y con qué recursos?",
+            "Si un protagonista comienza la obra defendiendo ciegamente las reglas de su empresa y en el acto final entrega las pruebas de corrupción a la prensa, ¿qué aspecto del personaje estás analizando?",
+            "¿Cómo podría el diseño sonoro intensificar una escena de interrogatorio sin agregar ninguna línea al guion?",
+            "Menciona un ejemplo de prejuicio social que aparezca con frecuencia en obras dramáticas clásicas y contrástalo con el presente."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Verifica tus respuestas",
+      "subtituloIndice": "Solucionario y cierre",
+      "textoVoz": "Verifica tus respuestas. Solucionario y cierre.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Verifica tus respuestas"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Pauta de verificación"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "El espacio físico es el lugar concreto donde transcurre la acción; la atmósfera es el clima emocional y sensorial que envuelve la escena.",
+            "Construye una atmósfera de suspenso, vulnerabilidad y amenaza mediante sonido (lluvia intensa), iluminación inestable (parpadeo y oscuridad) y movimiento corporal (retroceso).",
+            "La evolución del personaje principal y la transformación de sus convicciones frente a un dilema ético.",
+            "Mediante un zumbido eléctrico constante, ecos metálicos, golpes rítmicos crecientes o silencios abruptos que aumenten la presión psicológica.",
+            "Ejemplo válido: la subordinación de las decisiones de la mujer a la autoridad paterna o marital (como en Casa de muñecas o La casa de Bernarda Alba), hoy cuestionada por el principio de autonomía e igualdad."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Cierre del OA 05",
+          "parrafos": [
+            "Leer la atmósfera, las acotaciones y la evolución de los personajes te permite captar toda la fuerza viva del teatro."
+          ]
+        }
+      ]
+    }
+  ]
+}
