@@ -668,7 +668,7 @@ export default function VorticeAula() {
                         ) : (
                           <Lock size={12} style={{ color: "#B8531E" }} />
                         )}
-                        Módulo {idxMod + 1} · {nombreModulo}
+                        {/^m[oó]dulo\s+\d+/i.test(nombreModulo) ? nombreModulo : `Módulo ${idxMod + 1} · ${nombreModulo}`}
                       </span>
                       <span style={{ fontSize: 10.5, fontWeight: 700, color: desbloqueado ? "#1A4B8C" : "#6B7280" }}>
                         {pctAprobado >= 70 ? `${pctAprobado}%` : desbloqueado ? "Abierto" : "Bloqueado"}
