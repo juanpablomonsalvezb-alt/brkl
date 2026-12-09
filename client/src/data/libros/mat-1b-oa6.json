@@ -1,0 +1,140 @@
+{
+  "id": "mat-1b-oa6",
+  "oaId": "mat-1b-oa6",
+  "curso": "1.º Básico",
+  "asignatura": "Matemática",
+  "capituloEtiqueta": "OA 6 · Módulo 1 · Números hasta 20",
+  "fuenteMineduc": "Referencia curricular: Casa del Saber 1.º Básico (Santillana), texto escolar oficial y guías docentes del nivel (Mineduc) y temario de exámenes libres. Redacción, ejemplos resueltos y esquemas de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Portada de la guía",
+      "subtituloIndice": "Portada",
+      "textoVoz": "Portada de la guía. Representar descomposiciones aditivas de números hasta 20 usando diagramas de partes y todo..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "6",
+          "etiquetaUnidad": "Módulo 1 · Números hasta 20 · OA 6",
+          "titulo": "Componer y Descomponer Números hasta 20"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El número 10 puede armarse de muchas formas amigas: 5 y 5, 6 y 4, 7 y 3, o 8 y 2. Conocer estas parejas hace que sumar sea súper fácil."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En esta guía jugarás a componer y descomponer números hasta 20."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Qué aprenderás",
+          "parrafos": [
+            "Representar descomposiciones aditivas de números hasta 20 usando diagramas de partes y todo."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Idea central y ejemplos",
+      "subtituloIndice": "Concepto",
+      "textoVoz": "Idea central y ejemplos. Módulo 1 · Números hasta 20.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Idea central y ejemplos"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Parejas que forman el 10 (amigos del 10)"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Parte 1",
+            "Parte 2",
+            "Todo formado"
+          ],
+          "filas": [
+            [
+              "9",
+              "1",
+              "9 + 1 = 10"
+            ],
+            [
+              "8",
+              "2",
+              "8 + 2 = 10"
+            ],
+            [
+              "7",
+              "3",
+              "7 + 3 = 10"
+            ],
+            [
+              "6",
+              "4",
+              "6 + 4 = 10 (y 5 + 5 = 10)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Ejemplo resuelto paso a paso",
+      "subtituloIndice": "Ejemplo",
+      "textoVoz": "Ejemplo resuelto paso a paso. Módulo 1 · Números hasta 20.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejemplo resuelto paso a paso"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Descomponer 14 de dos maneras",
+          "enunciado": "Reparte 14 flores en dos floreros de dos formas distintas.",
+          "pasos": [
+            "Paso 1 (Forma 1): Pon 10 flores en un florero y 4 en el otro -> 10 + 4 = 14.",
+            "Paso 2 (Forma 2): Pon 7 flores en cada florero -> 7 + 7 = 14.",
+            "Paso 3: Comprueba que en ambos casos el total sigue siendo 14.",
+            "Conclusión: Un mismo número puede separarse en distintas parejas que suman igual."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Resumen para recordar",
+      "subtituloIndice": "Cierre",
+      "textoVoz": "Resumen para recordar. Módulo 1 · Números hasta 20.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Resumen para recordar"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Ideas clave"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Memorizar las parejas que forman 10 ayuda mucho a calcular rápido.",
+            "Componer es juntar partes; descomponer es separar un total en partes.",
+            "Todo número del 11 al 19 puede separarse en 10 más las unidades sueltas.",
+            "Siempre suma tus dos partes para comprobar que vuelves al todo."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Practica en el Aula",
+          "parrafos": [
+            "En el apartado Práctica del Aula encontrarás ejercicios interactivos con pistas para este objetivo."
+          ]
+        }
+      ]
+    }
+  ]
+}

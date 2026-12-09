@@ -1,0 +1,159 @@
+{
+  "id": "cie-1b-oa9",
+  "oaId": "cie-1b-oa9",
+  "curso": "1.º Básico",
+  "asignatura": "Ciencias Naturales",
+  "capituloEtiqueta": "OA 9 · Módulo 3 · Cambios en Materiales y Ciclo Diario",
+  "fuenteMineduc": "Referencia curricular: Casa del Saber 1.º Básico (Santillana), texto escolar oficial y guías docentes del nivel (Mineduc) y temario de exámenes libres. Redacción, ejemplos y actividades de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Portada de la guía",
+      "subtituloIndice": "Portada",
+      "textoVoz": "Portada de la guía. Predecir y describir qué ocurre cuando doblamos, calentamos, mojamos o exponemos al sol materiales como plasticina, papel, hielo o tela..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "9",
+          "etiquetaUnidad": "Módulo 3 · Cambios en Materiales y Ciclo Diario · OA 9",
+          "titulo": "Cómo Cambian los Materiales con Fuerza, Calor, Luz y Agua"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Si aprietas plasticina cambia de forma; si dejas mantequilla al sol se derrite; si mojas una hoja de papel se ablanda y se arruga. Los materiales reaccionan de distintas maneras ante fuerza, calor, luz y agua."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En esta guía explorarás esos cambios."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Qué aprenderás",
+          "parrafos": [
+            "Describirás cómo reaccionan diferentes materiales frente a fuerza, calor, luz solar y agua."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Cuatro factores que transforman materiales",
+      "subtituloIndice": "Concepto",
+      "textoVoz": "Cuatro factores que transforman materiales. Módulo 3 · Cambios en Materiales y Ciclo Diario.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cuatro factores que transforman materiales"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Qué produce cada acción"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Factor",
+            "Ejemplo de cambio observado",
+            "¿Vuelve fácil a su forma?"
+          ],
+          "filas": [
+            [
+              "Fuerza",
+              "Apretar plasticina o estirar un elástico",
+              "El elástico vuelve; la plasticina queda moldeada"
+            ],
+            [
+              "Calor",
+              "Derretir chocolate, mantequilla o hielo",
+              "Pasan de duros (sólidos) a blandos o líquidos"
+            ],
+            [
+              "Agua",
+              "Mojar papel, esponja o tierra seca",
+              "El papel se ablanda y rompe; la esponja absorbe agua"
+            ],
+            [
+              "Luz del Sol",
+              "Dejar cartulina de color varios días al sol",
+              "Los colores se destiñen y aclaran"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Ejemplo guiado: comparar un elástico con una ramita seca",
+      "subtituloIndice": "Ejemplo",
+      "textoVoz": "Ejemplo guiado: comparar un elástico con una ramita seca. Módulo 3 · Cambios en Materiales y Ciclo Diario.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejemplo guiado: comparar un elástico con una ramita seca"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Aplicar fuerza a dos objetos",
+          "enunciado": "Aplicas fuerza doblando un elástico de goma y una ramita seca de árbol.",
+          "pasos": [
+            "Paso 1: El elástico se estira y al soltarlo recupera su forma original (es elástico).",
+            "Paso 2: La ramita seca es rígida y al doblarla demasiado se quiebra en dos.",
+            "Paso 3: Concluye que la misma fuerza produce efectos muy distintos según el material.",
+            "Conclusión: Observar cómo cambia un material ayuda a cuidarlo y usarlo mejor."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Práctica",
+      "subtituloIndice": "Practica",
+      "textoVoz": "Práctica. Módulo 3 · Cambios en Materiales y Ciclo Diario.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Práctica"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Predice el cambio"
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Desafío 1: ¿Qué le ocurre a un helado si lo dejas olvidado en una mesa al sol en verano?",
+          "respuesta": "Orientación: El calor lo transforma en líquido."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Desafío 2: ¿Por qué no debemos dejar libros de papel bajo la lluvia?",
+          "respuesta": "Orientación: El papel absorbe agua, se arruga y puede romperse."
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Cierre",
+      "subtituloIndice": "Cierre",
+      "textoVoz": "Cierre. Módulo 3 · Cambios en Materiales y Ciclo Diario.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cierre"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Ideas clave"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "La fuerza puede estirar, moldear, aplastar o quebrar un material.",
+            "El calor derrite materiales como hielo, cera o chocolate.",
+            "La luz solar intensa puede desteñir telas y papeles.",
+            "El agua ablanda papeles y moja materiales permeables."
+          ]
+        }
+      ]
+    }
+  ]
+}

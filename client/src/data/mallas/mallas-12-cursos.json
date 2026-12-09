@@ -11,7 +11,8 @@
           "semanas": "Sem. 1–7",
           "titulo": "Identificar los sonidos que componen las palabras (conciencia fonológica), reconociendo, separando y",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "len-1b-oa3"
         },
         {
           "oaCodigo": "OA 4",
@@ -20,7 +21,8 @@
           "semanas": "Sem. 1–7",
           "titulo": "Leer palabras aisladas y en contexto, aplicando su conocimiento de la correspondencia letra-sonido en",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "len-1b-oa4"
         },
         {
           "oaCodigo": "OA 8",
@@ -29,7 +31,8 @@
           "semanas": "Sem. 1–7",
           "titulo": "Demostrar comprensión de narraciones que aborden temas que les sean familiares",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "len-1b-oa8"
         },
         {
           "oaCodigo": "OA 10",
@@ -38,7 +41,8 @@
           "semanas": "Sem. 8–15",
           "titulo": "Leer independientemente y comprender textos no literarios escritos con oraciones simples (cartas, notas",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "len-1b-oa10"
         },
         {
           "oaCodigo": "OA 13",
@@ -47,7 +51,8 @@
           "semanas": "Sem. 8–15",
           "titulo": "Experimentar con la escritura para comunicar hechos, ideas y sentimientos, entre otros",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "len-1b-oa13"
         }
       ]
     },
@@ -62,7 +67,8 @@
           "semanas": "Sem. 1–7",
           "titulo": "Leer números del 0 al 20 y representarlos en forma concreta, pictórica y simbólica",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "mat-1b-oa3"
         },
         {
           "oaCodigo": "OA 4",
@@ -71,7 +77,8 @@
           "semanas": "Sem. 1–7",
           "titulo": "Comparar y ordenar números del 0 al 20 de menor a mayor y/o viceversa, utilizando material concreto y/o",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "mat-1b-oa4"
         },
         {
           "oaCodigo": "OA 6",
@@ -80,7 +87,8 @@
           "semanas": "Sem. 1–7",
           "titulo": "Componer y descomponer números del 0 al 20 de manera aditiva de forma concreta, pictórica y simbólica",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "mat-1b-oa6"
         },
         {
           "oaCodigo": "OA 8",
@@ -89,7 +97,8 @@
           "semanas": "Sem. 1–7",
           "titulo": "Determinar las unidades y decenas en números del 0 al 20, agrupando de a 10 de manera concreta",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "mat-1b-oa8"
         },
         {
           "oaCodigo": "OA 9",
@@ -98,7 +107,8 @@
           "semanas": "Sem. 8–15",
           "titulo": "Demostrar que comprenden la adición y la sustracción de números del 0 a 20, progresivamente de 0 a 5, de",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "mat-1b-oa9"
         },
         {
           "oaCodigo": "OA 11",
@@ -107,7 +117,8 @@
           "semanas": "Sem. 8–15",
           "titulo": "Reconocer, describir, crear y continuar patrones repetitivos (sonidos, figuras, ritmos…) y patrones",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "mat-1b-oa11"
         },
         {
           "oaCodigo": "OA 13",
@@ -116,7 +127,8 @@
           "semanas": "Sem. 8–15",
           "titulo": "Describir la posición de objetos y personas en relación a sí mismos y a otros objetos y personas, usando",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "mat-1b-oa13"
         },
         {
           "oaCodigo": "OA 18",
@@ -125,7 +137,8 @@
           "semanas": "Sem. 16–21",
           "titulo": "Identificar y comparar la longitud de objetos, usando palabras como largo y corto",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "mat-1b-oa18"
         },
         {
           "oaCodigo": "OA 19",
@@ -134,7 +147,8 @@
           "semanas": "Sem. 16–21",
           "titulo": "Recolectar y registrar datos para responder preguntas estadísticas sobre sí mismo y el entorno, usando",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "mat-1b-oa19"
         },
         {
           "oaCodigo": "OA 20",
@@ -143,7 +157,8 @@
           "semanas": "Sem. 16–21",
           "titulo": "Construir, leer e interpretar pictogramas",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "mat-1b-oa20"
         }
       ]
     },
@@ -158,7 +173,8 @@
           "semanas": "Sem. 1–7",
           "titulo": "Reconocer y observar, por medio de la exploración, que los seres vivos crecen, responden a estímulos del",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "cie-1b-oa1"
         },
         {
           "oaCodigo": "OA 5",
@@ -167,7 +183,8 @@
           "semanas": "Sem. 1–7",
           "titulo": "Reconocer y comparar diversas plantas y animales de nuestro país, considerando las características",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "cie-1b-oa5"
         },
         {
           "oaCodigo": "OA 6",
@@ -176,7 +193,8 @@
           "semanas": "Sem. 1–7",
           "titulo": "Identificar y describir la ubicación y la función de los sentidos, proponiendo medidas para protegerlos",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "cie-1b-oa6"
         },
         {
           "oaCodigo": "OA 8",
@@ -185,7 +203,8 @@
           "semanas": "Sem. 8–15",
           "titulo": "Explorar y describir diferentes tipos de materiales en diversos objetos, clasificándolos según sus",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "cie-1b-oa8"
         },
         {
           "oaCodigo": "OA 9",
@@ -194,7 +213,8 @@
           "semanas": "Sem. 8–15",
           "titulo": "Observar y describir los cambios que se producen en los materiales al aplicarles fuerza, luz, calor y",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "cie-1b-oa9"
         },
         {
           "oaCodigo": "OA 11",
@@ -203,7 +223,8 @@
           "semanas": "Sem. 8–15",
           "titulo": "Describir y registrar el ciclo diario y las diferencias entre el día y la noche, a partir de la",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "cie-1b-oa11"
         }
       ]
     },
@@ -218,7 +239,8 @@
           "semanas": "Sem. 1–7",
           "titulo": "Secuenciar acontecimientos y actividades de la vida cotidiana, personal y familiar, utilizando",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "his-1b-oa2"
         },
         {
           "oaCodigo": "OA 6",
@@ -227,7 +249,8 @@
           "semanas": "Sem. 1–7",
           "titulo": "Conocer expresiones culturales locales y nacionales (como comidas, flores y animales típicos, música y",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "his-1b-oa6"
         },
         {
           "oaCodigo": "OA 9",
@@ -236,7 +259,8 @@
           "semanas": "Sem. 1–7",
           "titulo": "Identificar a Chile en mapas, incluyendo la Cordillera de los Andes, el océano Pacífico, la ciudad de",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "his-1b-oa9"
         },
         {
           "oaCodigo": "OA 10",
@@ -245,7 +269,8 @@
           "semanas": "Sem. 8–15",
           "titulo": "Observar y describir paisajes de su entorno local, utilizando vocabulario geográfico adecuado (país",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "his-1b-oa10"
         },
         {
           "oaCodigo": "OA 14",
@@ -254,7 +279,8 @@
           "semanas": "Sem. 8–15",
           "titulo": "Explicar y aplicar algunas normas para la buena convivencia y para la seguridad y el autocuidado en su",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "his-1b-oa14"
         },
         {
           "oaCodigo": "OA 15",
@@ -263,7 +289,8 @@
           "semanas": "Sem. 8–15",
           "titulo": "Identificar la labor que cumplen, en beneficio de la comunidad, instituciones como la escuela, la",
           "nucleoExamen": true,
-          "estado": "pendiente"
+          "estado": "listo",
+          "oaId": "his-1b-oa15"
         }
       ]
     }
