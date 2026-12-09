@@ -1,0 +1,309 @@
+{
+  "id": "his-2m-oa16",
+  "oaId": "his-2m-oa16",
+  "curso": "2.º Medio",
+  "asignatura": "Historia, Geografía y Ciencias Sociales",
+  "capituloEtiqueta": "OA 16 · Módulo 3 · Quiebre democrático y dictadura",
+  "fuenteMineduc": "Referencia curricular: manual escolar de Historia, Geografía y Ciencias Sociales para segundo medio (Mineduc / SM), y temario oficial de exámenes libres de segundo medio. Redacción, síntesis históricas y actividades de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Estado de Derecho suprimido y solidaridad frente al terror",
+      "subtituloIndice": "Ruta del objetivo",
+      "textoVoz": "Estado de Derecho suprimido y solidaridad frente al terror. Explica cómo la dictadura militar (1973-1990) suprimió el Estado de Derecho y violó sistemáticamente los Derechos Humanos, reconociendo el rol de instituciones civiles y religiosas que defendieron a las víctimas..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "16",
+          "etiquetaUnidad": "Módulo 3 · Quiebre democrático y dictadura · OA 16",
+          "titulo": "Supresión del Estado de Derecho y defensa de los Derechos Humanos"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Entre 1973 y 1990 la Junta Militar encabezada por Augusto Pinochet suprimió el Estado de Derecho en Chile. En ese contexto, organismos estatales cometieron violaciones sistemáticas a los Derechos Humanos, mientras diversas organizaciones civiles, religiosas y de familiares arriesgaron su seguridad para proteger a las víctimas y documentar los hechos."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Qué evalúa el OA 16",
+          "parrafos": [
+            "Explicarás cómo se suprimió el Estado de Derecho desde 1973, caracterizarás los atropellos sistemáticos contra las garantías humanas (DINA, CNI) y valorarás el trabajo de defensa de instituciones como el Comité Pro Paz, la Vicaría de la Solidaridad y agrupaciones de familiares."
+          ]
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Ejes de estudio"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Medidas de supresión del Estado de Derecho (clausura del Congreso, censura, toque de queda).",
+            "Violaciones sistemáticas a los DD. HH. mediante organismos represivos (DINA y CNI).",
+            "Defensa de víctimas: Comité Pro Paz, Vicaría de la Solidaridad, CODEPU y AFDD.",
+            "Informes oficiales de verdad (Informe Rettig 1991 e Informe Valech 2004/2011)."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Qué libertades y poderes fueron eliminados",
+      "subtituloIndice": "Supresión del Estado de Derecho",
+      "textoVoz": "Qué libertades y poderes fueron eliminados. Supresión del Estado de Derecho.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Qué libertades y poderes fueron eliminados"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Quiebre de las garantías democráticas desde 1973"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Pilar del Estado de Derecho",
+            "Situación bajo la dictadura militar"
+          ],
+          "filas": [
+            [
+              "Separación de poderes",
+              "Clausura del Congreso Nacional; la Junta Militar concentró poderes Ejecutivo y Legislativo."
+            ],
+            [
+              "Pluralismo político",
+              "Proscripción o receso de partidos políticos, clausura de registros electorales y prohibición sindical."
+            ],
+            [
+              "Libertades públicas",
+              "Toque de queda, estado de sitio, censura de prensa, radio y libros, e intervención de universidades."
+            ],
+            [
+              "Protección judicial",
+              "Detenciones sin orden judicial y rechazo generalizado de recursos de amparo por los tribunales de la época."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Represión estatal versus solidaridad civil y religiosa",
+      "subtituloIndice": "Violaciones y defensa de víctimas",
+      "textoVoz": "Represión estatal versus solidaridad civil y religiosa. Violaciones y defensa de víctimas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Represión estatal versus solidaridad civil y religiosa"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 1 · Instituciones que defendieron los Derechos Humanos en dictadura",
+            "pie": "Su archivo riguroso de denuncias permitió años después establecer la verdad judicial e histórica.",
+            "nodos": [
+              {
+                "titulo": "Comité Pro Paz (1973-1975)",
+                "detalle": "Organismo ecuménico (iglesias católica, luterana, metodista, ortodoxa y comunidad judía) que dio defensa legal y apoyo social inicial."
+              },
+              {
+                "titulo": "Vicaría de la Solidaridad (1976-1992)",
+                "detalle": "Creada por el Arzobispado de Santiago (cardenal Raúl Silva Henríquez) tras la disolución del Comité Pro Paz; presentó miles de recursos de amparo."
+              },
+              {
+                "titulo": "Agrupaciones de Familiares (AFDD / AFEP)",
+                "detalle": "Madres, esposas e hijos que buscaron incansablemente a detenidos desaparecidos y ejecutados políticos."
+              },
+              {
+                "titulo": "Organismos civiles (CChDH / CODEPU)",
+                "detalle": "Comisión Chilena de Derechos Humanos y abogados civiles que documentaron tortura, exilio y persecución."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Los organismos represivos y los informes de verdad",
+      "subtituloIndice": "Verdad y memoria",
+      "textoVoz": "Los organismos represivos y los informes de verdad. Verdad y memoria.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Los organismos represivos y los informes de verdad"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Organismos como la DINA (1974-1977) y luego la CNI (1977-1990) operaron centros secretos de detención y tortura y coordinaron acciones incluso fuera de Chile. Ya en democracia, las comisiones oficiales acreditaron estas violaciones: el Informe Rettig (1991) documentó a detenidos desaparecidos y ejecutados políticos, y los Informes Valech (2004 y 2011) acreditaron a decenas de miles de víctimas de prisión política y tortura."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Por qué se habla de violaciones 'sistemáticas'",
+          "parrafos": [
+            "Porque no fueron excesos aislados de individuos, sino una política organizada con recursos públicos, cadenas de mando y centros clandestinos orientados a eliminar la disidencia."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Rol histórico de la Vicaría de la Solidaridad",
+      "subtituloIndice": "Modelamiento",
+      "textoVoz": "Rol histórico de la Vicaría de la Solidaridad. Modelamiento.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Rol histórico de la Vicaría de la Solidaridad"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Valor jurídico del archivo de la Vicaría",
+          "enunciado": "Aunque durante los años 70 y 80 la mayoría de los recursos de amparo eran rechazados, los abogados de la Vicaría siguieron presentándolos cada día.",
+          "pasos": [
+            "Dejaban constancia escrita inmediata de fecha, lugar y testigos de cada detención.",
+            "Décadas después, esos expedientes sirvieron como prueba irrefutable en comisiones de verdad y juicios por crímenes de lesa humanidad."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Línea de tiempo de la defensa de los DD. HH.",
+      "subtituloIndice": "Síntesis visual",
+      "textoVoz": "Línea de tiempo de la defensa de los DD. HH.. Síntesis visual.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Línea de tiempo de la defensa de los DD. HH."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "linea_tiempo",
+            "rotulo": "Figura 2 · Hitos de resistencia ética y verdad (1973-2004)",
+            "pie": "La defensa de la dignidad humana sostuvo la esperanza democrática durante toda la dictadura.",
+            "hitos": [
+              {
+                "fecha": "Oct. 1973",
+                "titulo": "Comité Pro Paz",
+                "detalle": "Iglesias y comunidades religiosas se unen para asistir a perseguidos."
+              },
+              {
+                "fecha": "1976",
+                "titulo": "Vicaría de la Solidaridad",
+                "detalle": "Asistencia jurídica, médica y documental continua hasta el retorno democrático."
+              },
+              {
+                "fecha": "1991",
+                "titulo": "Informe Rettig",
+                "detalle": "Comisión Nacional de Verdad y Reconciliación acredita muertos y desaparecidos."
+              },
+              {
+                "fecha": "2004",
+                "titulo": "Informe Valech",
+                "detalle": "Reconocimiento oficial de víctimas de prisión política y tortura."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Confusiones frecuentes sobre este período",
+      "subtituloIndice": "Errores frecuentes",
+      "textoVoz": "Confusiones frecuentes sobre este período. Errores frecuentes.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Confusiones frecuentes sobre este período"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Errores comunes y precisión histórica"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Error común",
+            "Aclaración histórica"
+          ],
+          "filas": [
+            [
+              "Pensar que no existió defensa interna de las víctimas durante la dictadura",
+              "Instituciones religiosas, civiles y agrupaciones de familiares trabajaron activamente desde 1973."
+            ],
+            [
+              "Confundir el Informe Rettig con el Informe Valech",
+              "Rettig (1991) investigó fallecidos y desaparecidos; Valech (2004/2011) investigó prisión política y tortura."
+            ],
+            [
+              "Creer que el Estado de Derecho puede mantenerse sin Congreso ni libertades",
+              "Sin separación de poderes, prensa libre ni protección judicial no existe Estado de Derecho."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Ejercicios sobre Estado de Derecho y Derechos Humanos",
+      "subtituloIndice": "Práctica",
+      "textoVoz": "Ejercicios sobre Estado de Derecho y Derechos Humanos. Práctica.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejercicios sobre Estado de Derecho y Derechos Humanos"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Responde con fundamento"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Menciona tres medidas concretas mediante las cuales la dictadura militar suprimió el Estado de Derecho en Chile.",
+            "¿Por qué la historiografía y los informes oficiales califican las violaciones a los DD. HH. de 1973-1990 como sistemáticas?",
+            "¿Qué papel cumplieron la Vicaría de la Solidaridad junto al Comité Pro Paz durante la dictadura?",
+            "Explica la diferencia entre lo investigado por el Informe Rettig (1991) y el Informe Valech (2004).",
+            "¿Qué importancia tuvo la labor de las agrupaciones de familiares de víctimas para la memoria y justicia en Chile?"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Verifica tus respuestas",
+      "subtituloIndice": "Solucionario y cierre",
+      "textoVoz": "Verifica tus respuestas. Solucionario y cierre.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Verifica tus respuestas"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Pauta de verificación"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Clausura del Congreso Nacional, proscripción de partidos políticos, censura de prensa, toque de queda y detención sin orden judicial.",
+            "Porque respondieron a una estructura organizada con agencias estatales (DINA, CNI), centros clandestinos y recursos públicos contra opositores.",
+            "Entregaron defensa jurídica (recursos de amparo), asistencia social y médica a perseguidos y documentaron sistemáticamente las denuncias.",
+            "El Informe Rettig acreditó a personas ejecutadas políticas y detenidas desaparecidas; el Informe Valech acreditó a sobrevivientes de prisión política y tortura.",
+            "Mantuvieron viva la búsqueda de verdad, impidieron el olvido y aportaron testimonios fundamentales para las políticas de reparación y justicia."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Cierre del OA 16",
+          "parrafos": [
+            "Conocer esta historia reafirma el compromiso ético de resguardar siempre el Estado de Derecho y los Derechos Humanos."
+          ]
+        }
+      ]
+    }
+  ]
+}

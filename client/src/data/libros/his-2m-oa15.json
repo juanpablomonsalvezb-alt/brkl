@@ -1,0 +1,310 @@
+{
+  "id": "his-2m-oa15",
+  "oaId": "his-2m-oa15",
+  "curso": "2.º Medio",
+  "asignatura": "Historia, Geografía y Ciencias Sociales",
+  "capituloEtiqueta": "OA 15 · Módulo 3 · Quiebre democrático y dictadura",
+  "fuenteMineduc": "Referencia curricular: manual escolar de Historia, Geografía y Ciencias Sociales para segundo medio (Mineduc / SM), y temario oficial de exámenes libres de segundo medio. Redacción, síntesis históricas y actividades de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Comprender un proceso complejo desde múltiples miradas",
+      "subtituloIndice": "Ruta del objetivo",
+      "textoVoz": "Comprender un proceso complejo desde múltiples miradas. Analiza y compara críticamente distintas interpretaciones historiográficas sobre las causas internas y externas que condujeron el quiebre institucional ocurrido el 11 de septiembre de 1973..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "15",
+          "etiquetaUnidad": "Módulo 3 · Quiebre democrático y dictadura · OA 15",
+          "titulo": "El quiebre de la democracia en 1973 e interpretaciones históricas"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El 11 de septiembre de 1973 las Fuerzas Armadas y Carabineros encabezaron un golpe de Estado que derrocó al gobierno constitucional del Presidente Salvador Allende, interrumpiendo una larga trayectoria democrática en Chile. Los historiadores han debatido intensamente qué combinación de factores políticos, económicos, sociales y externos explica ese quiebre."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Qué evalúa el OA 15",
+          "parrafos": [
+            "Compararás críticamente distintas lecturas históricas sobre el quiebre de 1973, reconociendo que ningún factor aislado lo explica por sí solo y que el rigor histórico se apoya en fuentes y evidencias."
+          ]
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Ejes de estudio"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Contexto previo: polarización política de los años 60-70 y proyectos excluyentes.",
+            "Factores internos: crisis económica (inflación, desabastecimiento, paros) y choque institucional.",
+            "Factores externos: Guerra Fría e intervención encubierta de Estados Unidos.",
+            "Comparación de posturas historiográficas con criterio crítico."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Qué enfatizan las distintas lecturas historiográficas",
+      "subtituloIndice": "Cuatro ejes de interpretación",
+      "textoVoz": "Qué enfatizan las distintas lecturas historiográficas. Cuatro ejes de interpretación.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Qué enfatizan las distintas lecturas historiográficas"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Principales interpretaciones sobre el quiebre de 1973"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Enfoque interpretativo",
+            "Factor principal que destaca",
+            "Evidencias que suele citar"
+          ],
+          "filas": [
+            [
+              "Polarización política e ideológica",
+              "Pérdida de consensos básicos y radicalización de proyectos excluyentes.",
+              "Choque entre Ejecutivo, Congreso, Contraloría y violencia política callejera."
+            ],
+            [
+              "Crisis económica y social",
+              "Inflación desbordada, desabastecimiento, mercado negro y paralizaciones gremiales.",
+              "Paro de camioneros (1972-1973), colas, boicot empresarial y caída productiva."
+            ],
+            [
+              "Contexto externo (Guerra Fría)",
+              "Intervención política, financiera y mediática de Estados Unidos contra la vía chilena al socialismo.",
+              "Documentos desclasificados de EE. UU. y Doctrina de Seguridad Nacional."
+            ],
+            [
+              "Visión multicausal integrada",
+              "Combinación simultánea de fractura interna, crisis económica y presión externa.",
+              "Cruza fuentes diplomáticas, económicas, parlamentarias y testimoniales."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "De la erosión institucional al 11 de septiembre",
+      "subtituloIndice": "Contexto del quiebre",
+      "textoVoz": "De la erosión institucional al 11 de septiembre. Contexto del quiebre.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "De la erosión institucional al 11 de septiembre"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 1 · Tensiones acumuladas entre 1970 y 1973",
+            "pie": "La historiografía contemporánea destaca la importancia de cuidar los acuerdos democráticos ante crisis agudas.",
+            "nodos": [
+              {
+                "titulo": "Tres tercios sin acuerdos",
+                "detalle": "Derecha, centro (DC) e izquierda (UP) adoptaron proyectos globales rígidos con escasa disposición a pactar."
+              },
+              {
+                "titulo": "Tensiones entre poderes",
+                "detalle": "Enfrentamiento abierto entre la presidencia de Allende, la mayoría opositora del Congreso y el Poder Judicial."
+              },
+              {
+                "titulo": "Influencia de la Guerra Fría",
+                "detalle": "Tanto la presión de Washington como la polarización regional tras Cuba radicalizaron las posturas locales."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Cómo comparar dos fuentes historiográficas",
+      "subtituloIndice": "Modelamiento",
+      "textoVoz": "Cómo comparar dos fuentes historiográficas. Modelamiento.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cómo comparar dos fuentes historiográficas"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Contrastando dos textos de historiadores",
+          "enunciado": "Autor A afirma que 'el colapso provino ante todo del financiamiento encubierto estadounidense a paros y oposición'. Autor B sostiene que 'el factor decisivo fue la incapacidad de los partidos chilenos de alcanzar un pacto democrático en 1973'.",
+          "pasos": [
+            "Diferencia central: el Autor A prioriza la causalidad externa (Guerra Fría); el Autor B prioriza la responsabilidad política interna.",
+            "Evaluación crítica: ambos enfoques aportan evidencias documentadas; una comprensión madura integra ambos planos sin reducir el proceso a una sola causa."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Protocolo para analizar interpretaciones históricas",
+      "subtituloIndice": "Síntesis visual",
+      "textoVoz": "Protocolo para analizar interpretaciones históricas. Síntesis visual.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Protocolo para analizar interpretaciones históricas"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 2 · Cómo evaluar fuentes sobre 1973 con rigor",
+            "pie": "En historia, interpretar no es inventar: es argumentar con fuentes verificables.",
+            "pasos": [
+              {
+                "etiqueta": "1. Identificar",
+                "expresion": "Autor + Época",
+                "detalle": "Revisa quién escribe, desde qué disciplina y en qué año."
+              },
+              {
+                "etiqueta": "2. Tesis",
+                "expresion": "Causa central",
+                "detalle": "Detecta si prioriza lo político, lo económico o lo internacional."
+              },
+              {
+                "etiqueta": "3. Pruebas",
+                "expresion": "Fuentes citadas",
+                "detalle": "Evalúa si respalda su postura con documentos, cifras o testimonios."
+              },
+              {
+                "etiqueta": "4. Contrastar",
+                "expresion": "Multicausalidad",
+                "detalle": "Compara dos o más lecturas para construir una visión equilibrada."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "El valor de la solución pacífica de conflictos",
+      "subtituloIndice": "Lección democrática",
+      "textoVoz": "El valor de la solución pacífica de conflictos. Lección democrática.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "El valor de la solución pacífica de conflictos"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Más allá de las diferencias legítimas entre interpretaciones históricas, existe un amplio consenso democrático actual: las crisis políticas, por profundas que sean, deben resolverse por vías institucionales, electorales y pacíficas, nunca mediante el quiebre de la democracia ni la violencia."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Distinguir explicación de justificación",
+          "parrafos": [
+            "Explicar las causas históricas que condujeron a un quiebre democrático no equivale a justificar el golpe ni las violaciones a los Derechos Humanos que vinieron después."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Confusiones comunes al estudiar 1973",
+      "subtituloIndice": "Errores frecuentes",
+      "textoVoz": "Confusiones comunes al estudiar 1973. Errores frecuentes.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Confusiones comunes al estudiar 1973"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Errores habituales y enfoque riguroso"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Error común",
+            "Enfoque historiográfico riguroso"
+          ],
+          "filas": [
+            [
+              "Buscar una sola causa única para 1973",
+              "Fue un proceso multicausal donde convergieron factores políticos, económicos, sociales y de Guerra Fría."
+            ],
+            [
+              "Confundir una interpretación historiográfica con un hecho aislado",
+              "El hecho es el hecho del 11 de septiembre de 1973; las interpretaciones debaten el peso relativo de sus causas."
+            ],
+            [
+              "Descartar fuentes que no coinciden con la propia opinión",
+              "El análisis crítico exige leer y contrastar fuentes diversas con evidencias."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Ejercicios de análisis historiográfico",
+      "subtituloIndice": "Práctica",
+      "textoVoz": "Ejercicios de análisis historiográfico. Práctica.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejercicios de análisis historiográfico"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Responde con fundamento"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "¿Por qué existen diversas lecturas históricas acerca del quiebre de 1973?",
+            "Menciona dos factores internos (políticos o económicos) que agravaron la crisis chilena entre 1972 y 1973.",
+            "¿Qué evidencia respalda la interpretación que destaca la influencia externa de la Guerra Fría?",
+            "Explica la diferencia entre explicar históricamente una causa y justificar el quiebre democrático.",
+            "¿Qué enseñanza cívica deja el estudio de la polarización previa a 1973 para la democracia actual?"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Verifica tus respuestas",
+      "subtituloIndice": "Solucionario y cierre",
+      "textoVoz": "Verifica tus respuestas. Solucionario y cierre.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Verifica tus respuestas"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Pauta de verificación"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Porque fue un proceso sumamente complejo y traumático en que cada historiador pondera de distinta manera el peso de factores internos, económicos y externos según sus preguntas y fuentes.",
+            "La extrema polarización política sin acuerdos entre poderes del Estado, la alta inflación, el desabastecimiento y los paros gremiales prolongados.",
+            "Documentos desclasificados del gobierno estadounidense que muestran financiamiento encubierto a oposición y medios, presión económica y difusión de la Doctrina de Seguridad Nacional.",
+            "Explicar consiste en reconstruir con evidencias qué factores provocaron un hecho; justificar implica aprobar moral o políticamente ese hecho.",
+            "La necesidad de cuidar el diálogo político, respetar la institucionalidad democrática y resolver las diferencias siempre por vías pacíficas y electorales."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Cierre del OA 15",
+          "parrafos": [
+            "Contrastar interpretaciones con rigor fortalece el pensamiento histórico y el compromiso con la democracia."
+          ]
+        }
+      ]
+    }
+  ]
+}

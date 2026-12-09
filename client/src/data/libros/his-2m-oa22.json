@@ -1,0 +1,319 @@
+{
+  "id": "his-2m-oa22",
+  "oaId": "his-2m-oa22",
+  "curso": "2.º Medio",
+  "asignatura": "Historia, Geografía y Ciencias Sociales",
+  "capituloEtiqueta": "OA 22 · Módulo 4 · Formación ciudadana y DD. HH.",
+  "fuenteMineduc": "Referencia curricular: manual escolar de Historia, Geografía y Ciencias Sociales para segundo medio (Mineduc / SM), y temario oficial de exámenes libres de segundo medio. Redacción, síntesis históricas y actividades de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Derechos que pertenecen a toda persona por igual",
+      "subtituloIndice": "Ruta del objetivo",
+      "textoVoz": "Derechos que pertenecen a toda persona por igual. Analiza el concepto de Derechos Humanos, sus atributos esenciales (universalidad, indivisibilidad, interdependencia, imprescriptibilidad), su institucionalidad nacional e internacional y los grupos de especial protección..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "22",
+          "etiquetaUnidad": "Módulo 4 · Formación ciudadana y DD. HH. · OA 22",
+          "titulo": "Derechos Humanos: atributos, resguardo y grupos de especial protección"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los Derechos Humanos son facultades y garantías inherentes a todos los seres humanos por el solo hecho de ser personas, sin distinción de origen, género, edad, religión, idioma o situación económica. Su propósito es asegurar una vida digna y poner límites claros al poder del Estado."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Qué evalúa el OA 22",
+          "parrafos": [
+            "Dominarás los principios de los DD. HH. (universalidad, indivisibilidad, interdependencia, imprescriptibilidad e inalienabilidad), distinguirás los organismos nacionales e internacionales que los resguardan y reconocerás a los grupos de especial protección."
+          ]
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Ejes de estudio"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Atributos esenciales de los Derechos Humanos.",
+            "Institucionalidad internacional (ONU, Corte IDH) y nacional (INDH, Defensoría de la Niñez, tribunales).",
+            "Grupos de especial protección (niñez, mujeres, pueblos indígenas, personas mayores, discapacidad, migrantes).",
+            "Deberes del Estado: respetar, proteger y garantizar."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Cinco principios que definen a los Derechos Humanos",
+      "subtituloIndice": "Atributos esenciales",
+      "textoVoz": "Cinco principios que definen a los Derechos Humanos. Atributos esenciales.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cinco principios que definen a los Derechos Humanos"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Características fundamentales de los Derechos Humanos"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Atributo",
+            "Significado operativo",
+            "Ejemplo concreto"
+          ],
+          "filas": [
+            [
+              "Universalidad",
+              "Corresponden a todas las personas del planeta sin excepción ni discriminación.",
+              "Un niño migrante tiene el mismo derecho a educación y salud que uno nacido en el país."
+            ],
+            [
+              "Inalienabilidad",
+              "Nadie puede renunciar a ellos ni ser despojado legítimamente de ellos.",
+              "Ningún contrato laboral puede pactar esclavitud ni renuncia a la dignidad."
+            ],
+            [
+              "Indivisibilidad",
+              "Todos los derechos (civiles, políticos, económicos, sociales y culturales) tienen igual jerarquía.",
+              "No se puede sacrificar la libertad de expresión a cambio de vivienda ni viceversa."
+            ],
+            [
+              "Interdependencia",
+              "El cumplimiento de un derecho facilita o condiciona a otros.",
+              "Sin acceso a agua limpia y salud adecuada se dificulta ejercer el derecho a la educación."
+            ],
+            [
+              "Imprescriptibilidad",
+              "Los crímenes graves contra los DD. HH. no prescriben con el paso del tiempo.",
+              "Los delitos de lesa humanidad pueden ser investigados y juzgados sin límite temporal."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Quién protege los DD. HH. en Chile y el mundo",
+      "subtituloIndice": "Institucionalidad de resguardo",
+      "textoVoz": "Quién protege los DD. HH. en Chile y el mundo. Institucionalidad de resguardo.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Quién protege los DD. HH. en Chile y el mundo"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 1 · Red nacional e internacional de protección de DD. HH.",
+            "pie": "Cuando la justicia interna falla, existen instancias internacionales vinculantes.",
+            "nodos": [
+              {
+                "titulo": "Sistema ONU",
+                "detalle": "Alto Comisionado de DD. HH., Consejo de DD. HH. y tratados como el tratado internacional por los derechos de la infancia (1989)."
+              },
+              {
+                "titulo": "Sistema Interamericano (OEA)",
+                "detalle": "Comisión Interamericana (CIDH) y Corte Interamericana de Derechos Humanos (Corte IDH), cuyas sentencias obligan a los Estados parte."
+              },
+              {
+                "titulo": "Instituciones en Chile",
+                "detalle": "Instituto Nacional de Derechos Humanos (INDH), Defensoría de la Niñez, Subsecretaría de DD. HH. y Tribunales de Justicia (recurso de protección y amparo)."
+              },
+              {
+                "titulo": "Grupos de especial protección",
+                "detalle": "Niños, niñas y adolescentes, mujeres, personas mayores, personas con discapacidad, pueblos indígenas y migrantes requieren medidas reforzadas por vulnerabilidad histórica."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Aplicando interdependencia y protección especial",
+      "subtituloIndice": "Modelamiento",
+      "textoVoz": "Aplicando interdependencia y protección especial. Modelamiento.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Aplicando interdependencia y protección especial"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Accesibilidad universal en una escuela",
+          "enunciado": "Una escuela construye rampas y adapta material en braille para estudiantes con discapacidad.",
+          "pasos": [
+            "Grupo de especial protección: personas con discapacidad (tratado internacional sobre inclusión y discapacidad).",
+            "Interdependencia: garantizar accesibilidad física permite ejercer efectivamente el derecho a la educación y a la participación comunitaria."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Tres obligaciones del Estado frente a los DD. HH.",
+      "subtituloIndice": "Síntesis visual",
+      "textoVoz": "Tres obligaciones del Estado frente a los DD. HH.. Síntesis visual.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Tres obligaciones del Estado frente a los DD. HH."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Figura 2 · Deberes jurídicos del Estado",
+            "pie": "Los Estados no solo deben abstenerse de abusar; también deben crear condiciones activas de dignidad.",
+            "pasos": [
+              {
+                "etiqueta": "1. Respetar",
+                "expresion": "No vulnerar",
+                "detalle": "Sus agentes (policía, autoridades) nunca deben cometer abusos."
+              },
+              {
+                "etiqueta": "2. Proteger",
+                "expresion": "Prevenir daños",
+                "detalle": "Impedir que terceros (particulares o empresas) vulneren derechos."
+              },
+              {
+                "etiqueta": "3. Garantizar",
+                "expresion": "Hacer efectivos",
+                "detalle": "Proveer escuelas, hospitales, justicia y políticas inclusivas."
+              },
+              {
+                "etiqueta": "4. Reparar",
+                "expresion": "Verdad y sanción",
+                "detalle": "Investigar vulneraciones, sancionar responsables y reparar víctimas."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Cómo defender derechos en Chile",
+      "subtituloIndice": "Mecanismos ciudadanos",
+      "textoVoz": "Cómo defender derechos en Chile. Mecanismos ciudadanos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cómo defender derechos en Chile"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En Chile cualquier persona puede interponer un **recurso de amparo** si sufre detención ilegal o amenaza a su libertad personal, y un **recurso de protección** ante una Corte de Apelaciones frente a actos arbitrarios o ilegales que vulneren garantías constitucionales."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Por qué existen grupos de especial protección",
+          "parrafos": [
+            "Reconocer protecciones reforzadas a niños, mujeres, personas mayores o con discapacidad no crea privilegios injustos: compensa desigualdades estructurales para lograr igualdad real."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Confusiones frecuentes sobre Derechos Humanos",
+      "subtituloIndice": "Errores frecuentes",
+      "textoVoz": "Confusiones frecuentes sobre Derechos Humanos. Errores frecuentes.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Confusiones frecuentes sobre Derechos Humanos"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Errores comunes y aclaración jurídica"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Error común",
+            "Aclaración precisa"
+          ],
+          "filas": [
+            [
+              "Creer que los DD. HH. son un regalo que el gobierno puede quitar cuando quiera",
+              "Son inherentes a la dignidad humana; el Estado los reconoce y garantiza, no los concede por capricho."
+            ],
+            [
+              "Pensar que los crímenes de lesa humanidad caducan tras algunos años",
+              "Son imprescriptibles según el derecho internacional de los Derechos Humanos."
+            ],
+            [
+              "Confundir igualdad con tratar a todos exactamente igual sin considerar barreras",
+              "La equidad exige medidas de especial protección cuando existen barreras físicas, etarias o sociales."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Ejercicios sobre Derechos Humanos",
+      "subtituloIndice": "Práctica",
+      "textoVoz": "Ejercicios sobre Derechos Humanos. Práctica.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejercicios sobre Derechos Humanos"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Responde con precisión"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Explica con un ejemplo cotidiano el atributo de interdependencia de los Derechos Humanos.",
+            "¿Qué significa que los crímenes graves contra los Derechos Humanos sean imprescriptibles?",
+            "Nombra dos instituciones chilenas y una internacional encargadas de promover o proteger los Derechos Humanos.",
+            "¿Por qué los niños, niñas y adolescentes y las personas con discapacidad son considerados grupos de especial protección?",
+            "¿Qué acción judicial constitucional puede presentar una persona en Chile si es privada ilegalmente de su libertad?"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Verifica tus respuestas",
+      "subtituloIndice": "Solucionario y cierre",
+      "textoVoz": "Verifica tus respuestas. Solucionario y cierre.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Verifica tus respuestas"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Pauta de verificación"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Significa que los derechos dependen entre sí: por ejemplo, garantizar alimentación adecuada y salud permite ejercer efectivamente el derecho a la educación.",
+            "Que no caducan con el paso del tiempo y pueden ser investigados y juzgados en cualquier momento.",
+            "Chilenas: Instituto Nacional de Derechos Humanos (INDH), Defensoría de la Niñez y Tribunales de Justicia. Internacionales: ONU (Alto Comisionado) o Corte Interamericana de DD. HH.",
+            "Porque enfrentan situaciones de mayor vulnerabilidad o barreras históricas que requieren medidas reforzadas para asegurar el ejercicio efectivo de sus derechos.",
+            "El recurso de amparo (habeas corpus)."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Cierre del OA 22",
+          "parrafos": [
+            "Conocer tus derechos y las instituciones que los protegen es la herramienta central de la ciudadanía activa."
+          ]
+        }
+      ]
+    }
+  ]
+}

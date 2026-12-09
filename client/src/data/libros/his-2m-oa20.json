@@ -1,0 +1,314 @@
+{
+  "id": "his-2m-oa20",
+  "oaId": "his-2m-oa20",
+  "curso": "2.º Medio",
+  "asignatura": "Historia, Geografía y Ciencias Sociales",
+  "capituloEtiqueta": "OA 20 · Módulo 3 · Retorno a la democracia",
+  "fuenteMineduc": "Referencia curricular: manual escolar de Historia, Geografía y Ciencias Sociales para segundo medio (Mineduc / SM), y temario oficial de exámenes libres de segundo medio. Redacción, síntesis históricas y actividades de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Reconstruir la democracia paso a paso",
+      "subtituloIndice": "Ruta del objetivo",
+      "textoVoz": "Reconstruir la democracia paso a paso. Analiza la transición democrática desde el plebiscito de 1988: reformas constitucionales de 1989 y 2005, tensiones cívico-militares, democracia de acuerdos y políticas de verdad y reparación en DD. HH..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "20",
+          "etiquetaUnidad": "Módulo 3 · Retorno a la democracia · OA 20",
+          "titulo": "La transición a la democracia: acuerdos, reformas y reparación"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El triunfo del No en octubre de 1988 abrió un complejo proceso de transición a la democracia. Asumir el gobierno en marzo de 1990 (Patricio Aylwin) significó reconstruir instituciones representativas, negociar reformas a la Constitución de 1980, enfrentar tensiones cívico-militares y avanzar en verdad, justicia y reparación frente a los atropellos cometidos contra derechos fundamentales."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Qué evalúa el OA 20",
+          "parrafos": [
+            "Analizarás las características centrales de la transición: las 54 reformas constitucionales de 1989, la 'democracia de los acuerdos', los enclaves autoritarios y las tensiones cívico-militares, el consenso democrático y las políticas de reparación en DD. HH."
+          ]
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Ejes de estudio"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Negociación de 1989 (54 reformas constitucionales) y elección de Patricio Aylwin.",
+            "Enclaves autoritarios heredados y tensiones cívico-militares de los años 90.",
+            "Política de acuerdos, reducción de la pobreza y reformas constitucionales de 2005.",
+            "Políticas de verdad, memoria y reparación en Derechos Humanos."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Qué límites heredó la democracia y cómo se reformaron",
+      "subtituloIndice": "Enclaves y acuerdos",
+      "textoVoz": "Qué límites heredó la democracia y cómo se reformaron. Enclaves y acuerdos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Qué límites heredó la democracia y cómo se reformaron"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Hitos institucionales de la transición democrática"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Hito",
+            "Año",
+            "Significado histórico"
+          ],
+          "filas": [
+            [
+              "Plebiscito de 54 reformas constitucionales",
+              "Julio 1989",
+              "Acuerdo entre gobierno militar y oposición que facilitó reformar la Constitución, amplió el Senado electo y reconoció tratados de DD. HH."
+            ],
+            [
+              "Asunción de Patricio Aylwin",
+              "Marzo 1990",
+              "Primer presidente electo democráticamente tras 17 años; inauguró la 'democracia de los acuerdos'."
+            ],
+            [
+              "Tensiones cívico-militares",
+              "1990-1998",
+              "Pinochet continuó como Comandante en Jefe hasta 1998; episodios de presión como el 'ejercicio de enlace' (1990) y el 'boinazo' (1993)."
+            ],
+            [
+              "Reformas constitucionales de 2005",
+              "2005",
+              "Bajo Ricardo Lagos quedaron suprimidos tanto los senadores designados como los vitalicios y se restituyó la facultad presidencial de remover comandantes en jefe."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Políticas de Derechos Humanos en democracia",
+      "subtituloIndice": "Verdad y reparación",
+      "textoVoz": "Políticas de Derechos Humanos en democracia. Verdad y reparación.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Políticas de Derechos Humanos en democracia"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 1 · Cuatro pilares de las políticas de reparación en DD. HH.",
+            "pie": "Enfrentar las heridas del pasado fue indispensable para consolidar una cultura democrática.",
+            "nodos": [
+              {
+                "titulo": "Comisiones de Verdad",
+                "detalle": "Comisión Rettig (1991) y Comisiones Valech (2004 y 2011) establecieron la verdad oficial del Estado."
+              },
+              {
+                "titulo": "Reparación material y salud",
+                "detalle": "Pensiones de reparación, becas educativas para hijos de víctimas y programa de salud PRAIS."
+              },
+              {
+                "titulo": "Justicia penal",
+                "detalle": "A partir de fines de los años 90 avanzaron los procesos judiciales contra responsables de crímenes de lesa humanidad (imprescriptibles)."
+              },
+              {
+                "titulo": "Sitios de memoria",
+                "detalle": "Creación de memoriales, Parque por la Paz Villa Grimaldi y Museo de la Memoria y DD. HH. (2010)."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Evaluando la 'democracia de los acuerdos'",
+      "subtituloIndice": "Modelamiento",
+      "textoVoz": "Evaluando la 'democracia de los acuerdos'. Modelamiento.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Evaluando la 'democracia de los acuerdos'"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Luces y sombras de la transición pactada",
+          "enunciado": "Historiadores debaten las fortalezas y límites de la transición chilena de los años 90.",
+          "pasos": [
+            "Fortalezas destacadas: evitó nuevos quiebres violentos, consolidó el respeto a las elecciones libres, redujo fuertemente la pobreza y eliminó progresivamente enclaves autoritarios.",
+            "Límites señalados: lentitud inicial en reformas institucionales y en justicia plena por DD. HH., persistencia de la desigualdad y desafección ciudadana posterior."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Línea de tiempo de la transición chilena",
+      "subtituloIndice": "Síntesis visual",
+      "textoVoz": "Línea de tiempo de la transición chilena. Síntesis visual.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Línea de tiempo de la transición chilena"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "linea_tiempo",
+            "rotulo": "Figura 2 · Consolidación democrática (1989-2010)",
+            "pie": "La transición fue un proceso gradual de negociación, memoria y reformas.",
+            "hitos": [
+              {
+                "fecha": "1989-1990",
+                "titulo": "Reformas y retorno",
+                "detalle": "54 reformas constitucionales, elección de diciembre 1989 y asunción de Aylwin."
+              },
+              {
+                "fecha": "1991",
+                "titulo": "Informe Rettig",
+                "detalle": "El Estado reconoce oficialmente las violaciones a los DD. HH. y pide perdón."
+              },
+              {
+                "fecha": "1998-2004",
+                "titulo": "Juicios e Informe Valech",
+                "detalle": "Avance de causas judiciales por DD. HH. y reconocimiento a víctimas de tortura."
+              },
+              {
+                "fecha": "2005-2010",
+                "titulo": "Reformas 2005 y Museo",
+                "detalle": "Fin de senadores designados e inauguración del Museo de la Memoria."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "La democracia representativa como valor compartido",
+      "subtituloIndice": "Consenso democrático",
+      "textoVoz": "La democracia representativa como valor compartido. Consenso democrático.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "La democracia representativa como valor compartido"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Uno de los logros más relevantes de la transición fue reconstruir un consenso transversal entre izquierda, centro y derecha en torno a la democracia representativa, la alternancia pacífica en el poder y el respeto a los Derechos Humanos como piso común."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Reforma al artículo 5 de la Constitución en 1989",
+          "parrafos": [
+            "Estableció expresamente el deber de los órganos del Estado de respetar y promover los derechos esenciales garantizados por la Constitución y los tratados internacionales vigentes ratificados por Chile."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Confusiones frecuentes sobre la transición",
+      "subtituloIndice": "Errores frecuentes",
+      "textoVoz": "Confusiones frecuentes sobre la transición. Errores frecuentes.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Confusiones frecuentes sobre la transición"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Errores comunes y precisión histórica"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Error común",
+            "Aclaración histórica"
+          ],
+          "filas": [
+            [
+              "Pensar que en marzo de 1990 desaparecieron de golpe todos los enclaves de 1980",
+              "Senadores designados, inamovilidad de comandantes y el sistema binominal persistieron años hasta ser reformados en 2005 y 2015."
+            ],
+            [
+              "Creer que no hubo tensiones con las Fuerzas Armadas tras 1990",
+              "Existieron episodios de tensión como el 'ejercicio de enlace' (1990) y el 'boinazo' (1993) vinculados a investigaciones judiciales."
+            ],
+            [
+              "Reducir la reparación en DD. HH. solo a dinero",
+              "Incluye verdad oficial, justicia penal, atención en salud (PRAIS), educación y sitios de memoria."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Ejercicios sobre la transición a la democracia",
+      "subtituloIndice": "Práctica",
+      "textoVoz": "Ejercicios sobre la transición a la democracia. Práctica.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejercicios sobre la transición a la democracia"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Responde con fundamento"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "¿Qué importancia tuvo el plebiscito de julio de 1989 que aprobó 54 reformas constitucionales antes de las elecciones presidenciales?",
+            "Menciona dos 'enclaves autoritarios' que permanecieron durante los años 90 y fueron eliminados con las reformas de 2005.",
+            "¿Qué episodios reflejaron las tensiones cívico-militares durante la primera década de transición?",
+            "Señala tres medidas concretas de reparación y memoria en Derechos Humanos impulsadas en democracia.",
+            "¿Por qué se afirma que la transición consolidó un consenso en torno a la democracia representativa?"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Verifica tus respuestas",
+      "subtituloIndice": "Solucionario y cierre",
+      "textoVoz": "Verifica tus respuestas. Solucionario y cierre.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Verifica tus respuestas"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Pauta de verificación"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Suavizó mecanismos rígidos de la Constitución de 1980, amplió el Senado elegido democráticamente y consagró el deber estatal de respetar tratados internacionales de DD. HH.",
+            "Los senadores designados y vitalicios, y la imposibilidad presidencial de remover jefes castrenses.",
+            "La permanencia de Augusto Pinochet en la Comandancia en Jefe hasta 1998 y presiones militares como el 'ejercicio de enlace' (1990) y el 'boinazo' (1993).",
+            "Comisiones Rettig y Valech, pensiones y becas de reparación, programa de salud PRAIS, juicios penales y el Museo de la Memoria y DD. HH..",
+            "Porque las distintas fuerzas políticas acordaron resolver sus diferencias mediante elecciones libres, diálogo parlamentario y alternancia pacífica."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Cierre del OA 20",
+          "parrafos": [
+            "La transición demuestra que la democracia no es un estado definitivo automático, sino una obra que se cuida y perfecciona cada generación."
+          ]
+        }
+      ]
+    }
+  ]
+}

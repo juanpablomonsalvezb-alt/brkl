@@ -1,0 +1,319 @@
+{
+  "id": "his-2m-oa19",
+  "oaId": "his-2m-oa19",
+  "curso": "2.º Medio",
+  "asignatura": "Historia, Geografía y Ciencias Sociales",
+  "capituloEtiqueta": "OA 19 · Módulo 3 · Retorno a la democracia",
+  "fuenteMineduc": "Referencia curricular: manual escolar de Historia, Geografía y Ciencias Sociales para segundo medio (Mineduc / SM), y temario oficial de exámenes libres de segundo medio. Redacción, síntesis históricas y actividades de elaboración propia.",
+  "paginas": [
+    {
+      "numero": 1,
+      "tituloCorto": "Cómo la sociedad chilena abrió camino al plebiscito de 1988",
+      "subtituloIndice": "Ruta del objetivo",
+      "textoVoz": "Cómo la sociedad chilena abrió camino al plebiscito de 1988. Explica los factores que hicieron posible recuperar la democracia en los años 80: crisis económica de 1982, protestas nacionales, rearticulación política, mediación eclesial, defensa de DD. HH. y presión internacional..",
+      "bloques": [
+        {
+          "tipo": "apertura",
+          "numeroCapitulo": "19",
+          "etiquetaUnidad": "Módulo 3 · Retorno a la democracia · OA 19",
+          "titulo": "Recuperación de la democracia en la década de 1980"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La salida de la dictadura no ocurrió por azar ni por la acción de un solo grupo. Durante la década de 1980 confluyeron la profunda crisis económica de 1982, masivas jornadas de protesta ciudadana, la reorganización de los partidos de oposición, la labor mediadora ejercida por la Iglesia Católica y la presión diplomática internacional."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Qué evalúa el OA 19",
+          "parrafos": [
+            "Explicarás de forma multicausal cómo se articuló el retorno a la democracia en los años 80, reconociendo el aporte de movimientos sociales, partidos opositores, la Iglesia Católica, organismos de DD. HH. y la comunidad internacional."
+          ]
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Ejes de estudio"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Impacto político de la crisis económica de 1982 y descontento transversal.",
+            "Jornadas de Protesta Nacional (desde mayo de 1983) y movimientos sociales.",
+            "Rearticulación política: Alianza Democrática, MDP, Acuerdo Nacional (1985) y Concertación.",
+            "Mediación de la Iglesia Católica, organismos de DD. HH. y apoyo internacional."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "tituloCorto": "Cinco fuerzas que debilitaron a la dictadura",
+      "subtituloIndice": "Factores convergentes",
+      "textoVoz": "Cinco fuerzas que debilitaron a la dictadura. Factores convergentes.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cinco fuerzas que debilitaron a la dictadura"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Actores y procesos clave de los años 1980"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Factor / Actor",
+            "Acción desplegada en los años 80",
+            "Efecto político"
+          ],
+          "filas": [
+            [
+              "Crisis económica de 1982",
+              "Caída productiva, quiebras y desempleo masivo.",
+              "Quebró el apoyo de sectores medios y gremios que antes respaldaban al régimen."
+            ],
+            [
+              "Protestas nacionales (1983-1986)",
+              "Convocadas inicialmente por trabajadores del cobre (CTC), con cacerolazos y marchas.",
+              "Devolvió el protagonismo público a la ciudadanía venciendo el miedo."
+            ],
+            [
+              "Rearticulación política",
+              "Alianza Democrática (centro-izquierda moderada), MDP (izquierda rupturista) y Acuerdo Nacional (1985).",
+              "Articuló una alternativa unitaria para derrotar al régimen por vía electoral."
+            ],
+            [
+              "Iglesia Católica y DD. HH.",
+              "Cardenal Juan Francisco Fresno impulsó el Acuerdo Nacional (1985); Vicaría denunció abusos.",
+              "Abrió puentes de diálogo y legitimidad ética frente al autoritarismo."
+            ],
+            [
+              "Comunidad internacional",
+              "Condenas de la ONU, presión de Europa y giro de EE. UU. hacia salidas democráticas.",
+              "Aisló diplomáticamente a la dictadura y financió observación electoral en 1988."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "De la protesta callejera a la Concertación por el No",
+      "subtituloIndice": "Camino al plebiscito",
+      "textoVoz": "De la protesta callejera a la Concertación por el No. Camino al plebiscito.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "De la protesta callejera a la Concertación por el No"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Figura 1 · Estrategia opositora que llevó al triunfo de 1988",
+            "pie": "La unidad de 17 partidos diversos demostró la fuerza de la salida pacífica y electoral.",
+            "nodos": [
+              {
+                "titulo": "Constitución de 1980",
+                "detalle": "Fijó un itinerario que contemplaba un plebiscito en 1988 sobre la continuidad de Pinochet por 8 años más."
+              },
+              {
+                "titulo": "Inscripción electoral masiva",
+                "detalle": "Pese a la desconfianza inicial, millones de chilenos se inscribieron en los nuevos registros electorales."
+              },
+              {
+                "titulo": "Concertación de Partidos por el No",
+                "detalle": "Coalición amplia (DC, PS, PPD, PR y otros) que unió campaña territorial y la innovadora Franja del No en TV."
+              },
+              {
+                "titulo": "Observación y conteo paralelo",
+                "detalle": "Apoderados de mesa, comité por elecciones libres y observadores extranjeros aseguraron la transparencia del 5 de octubre de 1988."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Por qué fue decisiva la diversidad de actores",
+      "subtituloIndice": "Modelamiento",
+      "textoVoz": "Por qué fue decisiva la diversidad de actores. Modelamiento.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Por qué fue decisiva la diversidad de actores"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Sinergia entre protesta, Iglesia y partidos",
+          "enunciado": "Explica cómo se complementaron los movimientos sociales con la negociación política en los años 80.",
+          "pasos": [
+            "Las protestas de pobladores, estudiantes, mujeres y trabajadores demostraron que el régimen había perdido respaldo mayoritario.",
+            "La Iglesia y los partidos canalizaron esa energía hacia una propuesta institucional pacífica que ganó el plebiscito del 5 de octubre de 1988 con cerca del 55 % por el No."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Línea de tiempo hacia la recuperación democrática",
+      "subtituloIndice": "Síntesis visual",
+      "textoVoz": "Línea de tiempo hacia la recuperación democrática. Síntesis visual.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Línea de tiempo hacia la recuperación democrática"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "linea_tiempo",
+            "rotulo": "Figura 2 · Ruta de 1982 a 1988",
+            "pie": "Seis años de movilización, diálogo y organización ciudadana abrieron la transición.",
+            "hitos": [
+              {
+                "fecha": "1982-1983",
+                "titulo": "Crisis y primeras protestas",
+                "detalle": "Recesión severa y Primera Jornada de Protesta Nacional (mayo 1983)."
+              },
+              {
+                "fecha": "1985",
+                "titulo": "Acuerdo Nacional",
+                "detalle": "Pacto amplio por la transición plena a la democracia promovido por la Iglesia."
+              },
+              {
+                "fecha": "1987",
+                "titulo": "Visita papal y registros",
+                "detalle": "Visita de Juan Pablo II, legalización de partidos e inscripción electoral masiva."
+              },
+              {
+                "fecha": "5 oct. 1988",
+                "titulo": "Triunfo del No",
+                "detalle": "La ciudadanía rechaza la continuidad de Pinochet en el plebiscito nacional."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Voces que mantuvieron viva la democracia",
+      "subtituloIndice": "Rol de mujeres y cultura",
+      "textoVoz": "Voces que mantuvieron viva la democracia. Rol de mujeres y cultura.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Voces que mantuvieron viva la democracia"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Agrupaciones de mujeres (como Mujeres por la Vida bajo el lema 'Democracia tanto en el país como en cada hogar'), músicos del canto nuevo y rock chileno, revistas opositoras y estudiantes universitarios construyeron una cultura democrática que preparó el ánimo ciudadano para el plebiscito."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Clave del éxito de 1988",
+          "parrafos": [
+            "Transformar un plebiscito diseñado por la propia Constitución de 1980 en una votación legítima, masiva y fiscalizada permitió una salida pacífica del autoritarismo."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Confusiones frecuentes sobre los años 80",
+      "subtituloIndice": "Errores frecuentes",
+      "textoVoz": "Confusiones frecuentes sobre los años 80. Errores frecuentes.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Confusiones frecuentes sobre los años 80"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Errores comunes y precisión histórica"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Error común",
+            "Aclaración histórica"
+          ],
+          "filas": [
+            [
+              "Creer que toda la oposición estuvo de acuerdo desde el principio",
+              "Hubo un intenso debate entre quienes apostaban por la vía electoral (Alianza Democrática) y quienes inicialmente buscaban ruptura más radical (MDP)."
+            ],
+            [
+              "Pensar que el plebiscito de 1988 eligió directamente al nuevo Presidente",
+              "El plebiscito de 1988 definió Sí o No a la continuidad de Pinochet; al ganar el No, se convocó a elecciones presidenciales y parlamentarias en diciembre de 1989."
+            ],
+            [
+              "Subestimar el rol de la presión internacional",
+              "Las condenas por DD. HH. y la observación internacional fueron decisivas para resguardar la limpieza del plebiscito."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Ejercicios sobre recuperación de la democracia",
+      "subtituloIndice": "Práctica",
+      "textoVoz": "Ejercicios sobre recuperación de la democracia. Práctica.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ejercicios sobre recuperación de la democracia"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Responde con fundamento"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "¿Cómo conectó la crisis económica de 1982 con el surgimiento de las Jornadas de Protesta Nacional de 1983?",
+            "¿Qué papel mediador cumplió la Iglesia Católica chilena mediante el Acuerdo Nacional de 1985?",
+            "Explica por qué fue clave la inscripción electoral masiva y la creación de la coalición opositora Concertación por el No.",
+            "¿Qué función cumplió la comunidad internacional durante el proceso de 1988?",
+            "¿Qué decidió exactamente el plebiscito del 5 de octubre de 1988 y qué ocurrió al año siguiente?"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Verifica tus respuestas",
+      "subtituloIndice": "Solucionario y cierre",
+      "textoVoz": "Verifica tus respuestas. Solucionario y cierre.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Verifica tus respuestas"
+        },
+        {
+          "tipo": "subtitulo_h3",
+          "texto": "Pauta de verificación"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "El desplome económico y el desempleo masivo golpearon a sectores populares y medios, quebrando la base de apoyo del régimen y detonando movilizaciones masivas.",
+            "Convocó a partidos de derecha democrática, centro e izquierda moderada para acordar bases mínimas de retorno pacífico a la democracia.",
+            "Permitió unir a 17 partidos con diversas ideologías en torno a una salida electoral pacífica, fiscalizar las mesas y superar el miedo ciudadano.",
+            "Presionó diplomáticamente por el respeto a los DD. HH. y envió observadores y apoyo para asegurar elecciones limpias y transparentes.",
+            "Rechazó la continuidad de Augusto Pinochet por ocho años más; ello obligó a convocar a elecciones presidenciales y parlamentarias libres en diciembre de 1989."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Cierre del OA 19",
+          "parrafos": [
+            "El retorno democrático vivido en Chile fue una conquista colectiva construida con movilización pacífica, unidad política y solidaridad internacional."
+          ]
+        }
+      ]
+    }
+  ]
+}
