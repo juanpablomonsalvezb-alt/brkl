@@ -2442,13 +2442,13 @@
     },
     {
       "slug": "ciencias-naturales",
-      "nombre": "Ciencias Naturales",
+      "nombre": "Ciencias Naturales: Biología, Física y Química",
       "oas": [
         {
           "oaCodigo": "OA 1",
           "oaId": "cie-7b-oa1",
           "semestre": "S1",
-          "unidad": "Módulo 1",
+          "unidad": "Módulo 1 · Biología",
           "semanas": "Sem. 1–7",
           "titulo": "Dimensiones de la sexualidad y autocuidado",
           "nucleoExamen": true,
@@ -2458,7 +2458,7 @@
           "oaCodigo": "OA 2",
           "oaId": "cie-7b-oa2",
           "semestre": "S1",
-          "unidad": "Módulo 1",
+          "unidad": "Módulo 1 · Biología",
           "semanas": "Sem. 1–7",
           "titulo": "Fecundación, desarrollo prenatal y lactancia",
           "nucleoExamen": true,
@@ -2468,7 +2468,7 @@
           "oaCodigo": "OA 5",
           "oaId": "cie-7b-oa5",
           "semestre": "S1",
-          "unidad": "Módulo 1",
+          "unidad": "Módulo 1 · Biología",
           "semanas": "Sem. 1–7",
           "titulo": "Comparación de virus, bacterias y hongos",
           "nucleoExamen": true,
@@ -2478,7 +2478,7 @@
           "oaCodigo": "OA 7",
           "oaId": "cie-7b-oa7",
           "semestre": "S1",
-          "unidad": "Módulo 2",
+          "unidad": "Módulo 2 · Física",
           "semanas": "Sem. 8–15",
           "titulo": "Efectos de las fuerzas gravitacional, de roce y elástica",
           "nucleoExamen": true,
@@ -2488,7 +2488,7 @@
           "oaCodigo": "OA 9",
           "oaId": "cie-7b-oa9",
           "semestre": "S1",
-          "unidad": "Módulo 2",
+          "unidad": "Módulo 2 · Física",
           "semanas": "Sem. 8–15",
           "titulo": "Tectónica de placas, sismos y volcanes",
           "nucleoExamen": true,
@@ -2498,7 +2498,7 @@
           "oaCodigo": "OA 13",
           "oaId": "cie-7b-oa13",
           "semestre": "S2",
-          "unidad": "Módulo 3",
+          "unidad": "Módulo 3 · Química",
           "semanas": "Sem. 16–21",
           "titulo": "Gases ideales y sus leyes",
           "nucleoExamen": true,
@@ -2508,7 +2508,7 @@
           "oaCodigo": "OA 14",
           "oaId": "cie-7b-oa14",
           "semestre": "S2",
-          "unidad": "Módulo 3",
+          "unidad": "Módulo 3 · Química",
           "semanas": "Sem. 16–21",
           "titulo": "Clasificación de la materia y separación de mezclas",
           "nucleoExamen": true,
@@ -2874,12 +2874,12 @@
     },
     {
       "slug": "ciencias-naturales",
-      "nombre": "Ciencias Naturales",
+      "nombre": "Ciencias Naturales: Biología, Física y Química",
       "oas": [
         {
           "oaCodigo": "OA 2",
           "semestre": "S1",
-          "unidad": "Módulo 1",
+          "unidad": "Módulo 1 · Biología",
           "semanas": "Sem. 1–7",
           "titulo": "Desarrollar modelos que expliquen la relación entre la función de una célula y sus partes, considerando",
           "nucleoExamen": true,
@@ -2889,7 +2889,7 @@
         {
           "oaCodigo": "OA 4",
           "semestre": "S1",
-          "unidad": "Módulo 1",
+          "unidad": "Módulo 1 · Biología",
           "semanas": "Sem. 1–7",
           "titulo": "Crear modelos que expliquen que las plantas tienen estructuras especializadas para responder a estímulos",
           "nucleoExamen": true,
@@ -2899,7 +2899,7 @@
         {
           "oaCodigo": "OA 5",
           "semestre": "S1",
-          "unidad": "Módulo 1",
+          "unidad": "Módulo 1 · Biología",
           "semanas": "Sem. 1–7",
           "titulo": "Explicar, basándose en evidencias, la interacción de sistemas del cuerpo humano organizados por",
           "nucleoExamen": true,
@@ -2909,7 +2909,7 @@
         {
           "oaCodigo": "OA 7",
           "semestre": "S1",
-          "unidad": "Módulo 2",
+          "unidad": "Módulo 1 · Biología",
           "semanas": "Sem. 8–15",
           "titulo": "Analizar y evaluar, basados en evidencias los factores que contribuyen a mantener un cuerpo saludable",
           "nucleoExamen": true,
@@ -2919,7 +2919,7 @@
         {
           "oaCodigo": "OA 10",
           "semestre": "S1",
-          "unidad": "Módulo 2",
+          "unidad": "Módulo 2 · Física",
           "semanas": "Sem. 8–15",
           "titulo": "Analizar un circuito eléctrico domiciliario y comparar experimentalmente los circuitos eléctricos, en",
           "nucleoExamen": true,
@@ -2929,7 +2929,7 @@
         {
           "oaCodigo": "OA 11",
           "semestre": "S1",
-          "unidad": "Módulo 2",
+          "unidad": "Módulo 2 · Física",
           "semanas": "Sem. 8–15",
           "titulo": "Desarrollar modelos e investigaciones experimentales que expliquen el calor como un proceso de",
           "nucleoExamen": true,
@@ -2939,7 +2939,7 @@
         {
           "oaCodigo": "OA 12",
           "semestre": "S2",
-          "unidad": "Módulo 3",
+          "unidad": "Módulo 3 · Química",
           "semanas": "Sem. 16–21",
           "titulo": "Investigar y analizar cómo ha evolucionado el conocimiento de la constitución de la materia",
           "nucleoExamen": true,
@@ -2949,7 +2949,7 @@
         {
           "oaCodigo": "OA 14",
           "semestre": "S2",
-          "unidad": "Módulo 3",
+          "unidad": "Módulo 3 · Química",
           "semanas": "Sem. 16–21",
           "titulo": "Usar la tabla periódica como un modelo para predecir",
           "nucleoExamen": true,
@@ -3276,12 +3276,12 @@
     },
     {
       "slug": "ciencias-naturales",
-      "nombre": "Ciencias Naturales",
+      "nombre": "Ciencias Naturales: Biología, Física y Química",
       "oas": [
         {
           "oaCodigo": "OA 2",
           "semestre": "S1",
-          "unidad": "Módulo 1",
+          "unidad": "Módulo 1 · Biología",
           "semanas": "Sem. 1–7",
           "titulo": "Analizar e interpretar datos para proveer de evidencias que apoyen que la diversidad de organismos es el",
           "nucleoExamen": true,
@@ -3291,7 +3291,7 @@
         {
           "oaCodigo": "OA 4",
           "semestre": "S1",
-          "unidad": "Módulo 1",
+          "unidad": "Módulo 1 · Biología",
           "semanas": "Sem. 1–7",
           "titulo": "Investigar y explicar cómo se organizan e interactúan los seres vivos en diversos ecosistemas, a partir",
           "nucleoExamen": true,
@@ -3301,7 +3301,7 @@
         {
           "oaCodigo": "OA 6",
           "semestre": "S1",
-          "unidad": "Módulo 1",
+          "unidad": "Módulo 1 · Biología",
           "semanas": "Sem. 1–7",
           "titulo": "Desarrollar modelos que expliquen",
           "nucleoExamen": true,
@@ -3311,7 +3311,7 @@
         {
           "oaCodigo": "OA 8",
           "semestre": "S1",
-          "unidad": "Módulo 1",
+          "unidad": "Módulo 1 · Biología",
           "semanas": "Sem. 1–7",
           "titulo": "Explicar y evaluar los efectos de acciones humanas (conservación ambiental, cultivos, forestación y",
           "nucleoExamen": true,
@@ -3321,7 +3321,7 @@
         {
           "oaCodigo": "OA 10",
           "semestre": "S1",
-          "unidad": "Módulo 2",
+          "unidad": "Módulo 2 · Física",
           "semanas": "Sem. 8–15",
           "titulo": "Explicar fenómenos del sonido perceptibles por las personas, como el eco, la resonancia y el efecto",
           "nucleoExamen": true,
@@ -3331,7 +3331,7 @@
         {
           "oaCodigo": "OA 11",
           "semestre": "S1",
-          "unidad": "Módulo 2",
+          "unidad": "Módulo 2 · Física",
           "semanas": "Sem. 8–15",
           "titulo": "Explicar fenómenos luminosos, como la reflexión, la refracción, la interferencia y el efecto Doppler",
           "nucleoExamen": true,
@@ -3341,7 +3341,7 @@
         {
           "oaCodigo": "OA 14",
           "semestre": "S1",
-          "unidad": "Módulo 2",
+          "unidad": "Módulo 2 · Física",
           "semanas": "Sem. 8–15",
           "titulo": "Crear modelos que expliquen los fenómenos astronómicos del sistema solar relacionados con",
           "nucleoExamen": true,
@@ -3351,7 +3351,7 @@
         {
           "oaCodigo": "OA 16",
           "semestre": "S2",
-          "unidad": "Módulo 3",
+          "unidad": "Módulo 2 · Física",
           "semanas": "Sem. 16–21",
           "titulo": "Investigar y explicar sobre la investigación astronómica en Chile y el resto del mundo, considerando",
           "nucleoExamen": true,
@@ -3361,7 +3361,7 @@
         {
           "oaCodigo": "OA 17",
           "semestre": "S2",
-          "unidad": "Módulo 3",
+          "unidad": "Módulo 3 · Química",
           "semanas": "Sem. 16–21",
           "titulo": "Investigar experimentalmente y explicar, usando evidencias, que la fermentación, la combustión provocada",
           "nucleoExamen": true,
@@ -3371,7 +3371,7 @@
         {
           "oaCodigo": "OA 20",
           "semestre": "S2",
-          "unidad": "Módulo 3",
+          "unidad": "Módulo 3 · Química",
           "semanas": "Sem. 16–21",
           "titulo": "Establecer relaciones cuantitativas entre reactantes y productos en reacciones químicas (estequiometría)",
           "nucleoExamen": true,
@@ -3698,12 +3698,12 @@
     },
     {
       "slug": "ciencias-naturales",
-      "nombre": "Ciencias Naturales",
+      "nombre": "Ciencias Naturales: Biología, Física y Química",
       "oas": [
         {
           "oaCodigo": "OA 3",
           "semestre": "S1",
-          "unidad": "Módulo 1",
+          "unidad": "Módulo 1 · Biología",
           "semanas": "Sem. 1–7",
           "titulo": "Explicar que la sexualidad humana y la reproducción son aspectos fundamentales de la vida del ser",
           "nucleoExamen": true,
@@ -3713,7 +3713,7 @@
         {
           "oaCodigo": "OA 6",
           "semestre": "S1",
-          "unidad": "Módulo 1",
+          "unidad": "Módulo 1 · Biología",
           "semanas": "Sem. 1–7",
           "titulo": "Investigar y argumentar, en base a evidencias, que el material genético se transmite de generación en",
           "nucleoExamen": true,
@@ -3723,7 +3723,7 @@
         {
           "oaCodigo": "OA 8",
           "semestre": "S1",
-          "unidad": "Módulo 1",
+          "unidad": "Módulo 1 · Biología",
           "semanas": "Sem. 1–7",
           "titulo": "Investigar y explicar las aplicaciones que han surgido a raíz de la manipulación genética para generar",
           "nucleoExamen": true,
@@ -3733,7 +3733,7 @@
         {
           "oaCodigo": "OA 10",
           "semestre": "S2",
-          "unidad": "Módulo 2",
+          "unidad": "Módulo 2 · Física",
           "semanas": "Sem. 8–15",
           "titulo": "Explicar, por medio de investigaciones experimentales, los efectos que tiene una fuerza neta sobre un",
           "nucleoExamen": true,
@@ -3743,7 +3743,7 @@
         {
           "oaCodigo": "OA 13",
           "semestre": "S2",
-          "unidad": "Módulo 2",
+          "unidad": "Módulo 2 · Física",
           "semanas": "Sem. 8–15",
           "titulo": "Demostrar que comprenden que el conocimiento del Universo cambia y aumenta a partir de nuevas",
           "nucleoExamen": true,
@@ -3753,7 +3753,7 @@
         {
           "oaCodigo": "OA 15",
           "semestre": "S2",
-          "unidad": "Módulo 2",
+          "unidad": "Módulo 3 · Química",
           "semanas": "Sem. 8–15",
           "titulo": "Explicar, por medio de modelos y la experimentación, las propiedades de las soluciones en ejemplos",
           "nucleoExamen": true,

@@ -83,10 +83,10 @@ export default function Dashboard() {
 
   // All levels together from 7° Básico to 4° Medio
   const allLevels = [
-    { id: "7b", label: "7° Básico", subjects: ["Lengua y Literatura", "Matemática", "Ciencias Naturales", "Historia, Geografía y C. Sociales", "Inglés"], sessions: 15 },
-    { id: "8b", label: "8° Básico", subjects: ["Lengua y Literatura", "Matemática", "Ciencias Naturales", "Historia, Geografía y C. Sociales", "Inglés"], sessions: 15 },
-    { id: "1m", label: "1° Medio", subjects: ["Lengua y Literatura", "Matemática", "Ciencias Naturales (Bio, Fis, Quim)", "Historia, Geografía y C. Sociales", "Inglés"], sessions: 15 },
-    { id: "2m", label: "2° Medio", subjects: ["Lengua y Literatura", "Matemática", "Ciencias Naturales (Bio, Fis, Quim)", "Historia, Geografía y C. Sociales", "Inglés"], sessions: 15 },
+    { id: "7b", label: "7° Básico", subjects: ["Lengua y Literatura", "Matemática", "Ciencias Naturales: Biología, Física y Química", "Historia, Geografía y C. Sociales", "Inglés"], sessions: 15 },
+    { id: "8b", label: "8° Básico", subjects: ["Lengua y Literatura", "Matemática", "Ciencias Naturales: Biología, Física y Química", "Historia, Geografía y C. Sociales", "Inglés"], sessions: 15 },
+    { id: "1m", label: "1° Medio", subjects: ["Lengua y Literatura", "Matemática", "Ciencias Naturales: Biología, Física y Química", "Historia, Geografía y C. Sociales", "Inglés"], sessions: 15 },
+    { id: "2m", label: "2° Medio", subjects: ["Lengua y Literatura", "Matemática", "Ciencias Naturales: Biología, Física y Química", "Historia, Geografía y C. Sociales", "Inglés"], sessions: 15 },
     { id: "3m", label: "3° Medio", subjects: ["Lengua y Literatura", "Matemática", "Educación Ciudadana", "Filosofía", "Ciencias para la Ciudadanía", "Inglés"], sessions: 15 },
     { id: "4m", label: "4° Medio", subjects: ["Lengua y Literatura", "Matemática", "Educación Ciudadana", "Filosofía", "Ciencias para la Ciudadanía", "Inglés"], sessions: 15 },
   ];

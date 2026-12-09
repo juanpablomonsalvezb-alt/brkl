@@ -12,7 +12,7 @@ import { LECCIONES_2M_INGLES } from "./lecciones2m/ingles";
 export const ASIGNATURAS_2M: readonly { slug: string; nombre: string; lecciones: Leccion2m[] }[] = [
   { slug: "matematica", nombre: "Matemática", lecciones: LECCIONES_2M_MATEMATICA },
   { slug: "lengua-y-literatura", nombre: "Lengua y Literatura", lecciones: LECCIONES_2M_LENGUAJE },
-  { slug: "ciencias-naturales", nombre: "Ciencias Naturales", lecciones: LECCIONES_2M_CIENCIAS },
+  { slug: "ciencias-naturales", nombre: "Ciencias Naturales: Biología, Física y Química", lecciones: LECCIONES_2M_CIENCIAS },
   { slug: "historia", nombre: "Historia, Geografía y Ciencias Sociales", lecciones: LECCIONES_2M_HISTORIA },
   { slug: "ingles", nombre: "Inglés", lecciones: LECCIONES_2M_INGLES },
 ];

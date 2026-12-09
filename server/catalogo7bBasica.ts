@@ -12,7 +12,7 @@ import { LECCIONES_7B_INGLES } from "./lecciones7b/ingles";
 export const ASIGNATURAS_7B: readonly { slug: string; nombre: string; lecciones: Leccion7b[] }[] = [
   { slug: "matematica", nombre: "Matemática", lecciones: LECCIONES_7B_MATEMATICA },
   { slug: "lengua-y-literatura", nombre: "Lengua y Literatura", lecciones: LECCIONES_7B_LENGUAJE },
-  { slug: "ciencias-naturales", nombre: "Ciencias Naturales", lecciones: LECCIONES_7B_CIENCIAS },
+  { slug: "ciencias-naturales", nombre: "Ciencias Naturales: Biología, Física y Química", lecciones: LECCIONES_7B_CIENCIAS },
   { slug: "historia", nombre: "Historia, Geografía y Ciencias Sociales", lecciones: LECCIONES_7B_HISTORIA },
   { slug: "ingles", nombre: "Inglés", lecciones: LECCIONES_7B_INGLES },
 ];

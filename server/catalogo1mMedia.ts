@@ -12,7 +12,7 @@ import { LECCIONES_1M_INGLES } from "./lecciones1m/ingles";
 export const ASIGNATURAS_1M: readonly { slug: string; nombre: string; lecciones: Leccion1m[] }[] = [
   { slug: "matematica", nombre: "Matemática", lecciones: LECCIONES_1M_MATEMATICA },
   { slug: "lengua-y-literatura", nombre: "Lengua y Literatura", lecciones: LECCIONES_1M_LENGUAJE },
-  { slug: "ciencias-naturales", nombre: "Ciencias Naturales", lecciones: LECCIONES_1M_CIENCIAS },
+  { slug: "ciencias-naturales", nombre: "Ciencias Naturales: Biología, Física y Química", lecciones: LECCIONES_1M_CIENCIAS },
   { slug: "historia", nombre: "Historia, Geografía y Ciencias Sociales", lecciones: LECCIONES_1M_HISTORIA },
   { slug: "ingles", nombre: "Inglés", lecciones: LECCIONES_1M_INGLES },
 ];
