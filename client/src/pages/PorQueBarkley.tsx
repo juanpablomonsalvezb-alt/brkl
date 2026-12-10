@@ -11,6 +11,40 @@ import { CONTROLES_CALCULADORA, DIAS_LECTIVOS, MESES_LECTIVOS, MIEDOS, MOTORES, 
 import {
   C, FONT_DISPLAY, FONT_UI, Insignia, MicroCta, Numero, Pestanas, RENGLONES, Reveal, Seccion, TABULAR, idPanel, tarjeta, useIdCorto, usePageMeta,
 } from "@/components/paginas-confianza/ui";
+import {
+  BloqueConfianzaPie,
+  BloqueFaqGeo,
+  ResumenRespuestaGeo,
+  TablaComparativaGeo,
+  type FaqItemGeo,
+} from "@/components/paginas-confianza/BloquesGeo";
+
+const FAQS_POR_QUE: readonly FaqItemGeo[] = [
+  {
+    q: "¿Cómo funciona un colegio online sin clases por Zoom en Chile?",
+    a: "Un colegio online 100 % asincrónico reemplaza las videollamadas obligatorias por lecciones estructuradas disponibles 24/7. En Barkley cada objetivo combina guía editorial, libro MINEDUC integrado, práctica con pistas y evaluación de dominio al 70 %.",
+  },
+  {
+    q: "¿Cuánto se ahorra al cambiar del colegio presencial a Barkley?",
+    a: "Al eliminar transporte escolar, uniformes, útiles presenciales y clases particulares de refuerzo, una familia promedio ahorra entre $1.200.000 y $2.500.000 brutos al año y recupera más de 180 horas de traslados.",
+  },
+  {
+    q: "¿Qué pasa si mi hijo sufrió bullying o ansiedad escolar?",
+    a: "Estudiar desde casa elimina la exposición diaria a violencia escolar y sobrecarga sensorial. El estudiante retoma su ritmo en un entorno tranquilo, con metas claras por módulo y sin comparaciones frente a un curso.",
+  },
+  {
+    q: "¿El apoderado necesita saber todas las materias para acompañar al alumno?",
+    a: "No. La explicación paso a paso, los ejercicios con pistas graduadas y las evaluaciones están dentro de la plataforma Vórtice. El rol del apoderado es sostener la rutina semanal y revisar el avance en el portal.",
+  },
+  {
+    q: "¿Cómo se asegura que mi hijo realmente aprenda sin horario obligatorio?",
+    a: "Cada asignatura se divide en 4 módulos anuales y el sistema Umbral™ solo desbloquea el siguiente módulo cuando el estudiante demuestra al menos 70 % de dominio real en la evaluación.",
+  },
+  {
+    q: "¿Sirve Barkley para deportistas, familias que viajan o turnos laborales?",
+    a: "Sí. Al ser 100 % asincrónico y accesible desde cualquier región de Chile o el extranjero, el horario de estudio se adapta a entrenamientos, viajes o turnos de trabajo sin perder clases.",
+  },
+];
 
 const BASE_MIEDOS = "miedos";
 const ESTILO = `
@@ -52,7 +86,7 @@ function Hero() {
             Entendemos lo que sientes cada marzo
           </p>
           <h1 style={{ fontFamily: FONT_DISPLAY, fontSize: "clamp(27px,4.5vw,46px)", fontWeight: 500, lineHeight: 1.07, letterSpacing: "-0.02em", color: "#fff", margin: "0 0 20px", textWrap: "balance" as React.CSSProperties["textWrap"] }}>
-            De la angustia escolar a la tranquilidad de aprender en casa, con 92 % de aprobación promedio en Exámenes Libres.
+            Colegio online en Chile sin Zoom (2026): 7 miedos, ahorro y resultados
           </h1>
           <p style={{ fontFamily: FONT_UI, fontSize: "clamp(16px,1.9vw,19px)", lineHeight: 1.65, color: "#cfe0f5", margin: "0 0 26px", maxWidth: 560 }}>
             Más del 70 % de las denuncias escolares en Chile son por violencia y maltrato, y más del 60 % de los padres nota ansiedad escolar en sus hijos. Descubre cómo Barkley resuelve de raíz los 7 grandes miedos de las familias chilenas.
@@ -101,8 +135,8 @@ function MatrizMiedos() {
   const p = { fontFamily: FONT_UI, fontSize: 16, lineHeight: 1.65, color: C.text, margin: 0 } as const;
   return (
     <Seccion
-      id="miedos" numero="01" etiqueta="Siete miedos, siete respuestas" titulo="Elige lo que más te preocupa"
-      intro="Cada tarjeta se abre en tres partes: lo que muestra el país, lo que viven las familias y lo que hace Barkley al respecto."
+      id="miedos" numero="01" etiqueta="Siete miedos, siete respuestas" titulo="¿Cómo resuelve un colegio online asincrónico los 7 miedos escolares?"
+      intro="Cada preocupación familiar se responde en tres columnas: el dato real en Chile, lo que viven los padres y el mecanismo concreto con que Barkley lo resuelve."
     >
       <Reveal>
         <Pestanas
@@ -169,8 +203,8 @@ function Calculadora() {
   const horas = v.traslado * DIAS_LECTIVOS;
   return (
     <Seccion
-      id="calculadora" numero="02" etiqueta="Tu propio cálculo" fondo="papel" titulo="Cuánto te cuesta hoy el colegio presencial"
-      intro="Mueve cada control hasta tu gasto real. El resultado se actualiza al instante y todos los supuestos están a la vista."
+      id="calculadora" numero="02" etiqueta="Tu propio cálculo" fondo="papel" titulo="¿Cuánto te cuesta hoy el colegio presencial frente a estudiar online?"
+      intro="Mueve cada control hasta tu gasto mensual real en transporte, uniformes y clases particulares. El cálculo estima al instante el ahorro bruto anual y las horas de traslado recuperadas."
     >
       <Reveal>
         <div className="pq-calc">
@@ -230,8 +264,8 @@ function TarjetaMotor({ nombre, lema, descripcion }: { nombre: string; lema: str
 function Motores() {
   return (
     <Seccion
-      id="motores" numero="03" etiqueta="Lo que hay detrás" titulo="Cuatro motores que trabajan por tu hijo"
-      intro="Cada uno responde a una de las preocupaciones anteriores. Toca una tarjeta para darla vuelta."
+      id="motores" numero="04" etiqueta="Lo que hay detrás" titulo="¿Qué motores pedagógicos trabajan dentro de Barkley?"
+      intro="Barkley combina 4 motores internos (dominio al 70 %, ruta semanal, práctica guiada y seguimiento real) para reemplazar las horas pasivas de sala por aprendizaje verificable."
     >
       <Reveal>
         <div className="pq-motores">{MOTORES.map((m) => <TarjetaMotor key={m.id} nombre={m.nombre} lema={m.lema} descripcion={m.descripcion} />)}</div>
@@ -262,8 +296,8 @@ function Cierre() {
 
 export default function PorQueBarkley() {
   usePageMeta(
-    "Por qué Barkley: 7 miedos escolares y su solución",
-    "Los siete miedos de las familias chilenas, cómo los resuelve Barkley y una calculadora de ahorro y tiempo recuperado frente al colegio presencial.",
+    "Colegio online Chile sin Zoom (2026): costos y ahorro",
+    "Cómo funciona un colegio online 100 % asincrónico en Chile: solución a los 7 miedos escolares, calculadora de ahorro anual y 92 % de aprobación en Exámenes Libres.",
     "/por-que-barkley",
   );
   return (
@@ -272,9 +306,51 @@ export default function PorQueBarkley() {
       <SiteHeader overlay={false} />
       <main>
         <Hero />
+        <ResumenRespuestaGeo
+          respuesta="Un colegio online sin Zoom en Chile permite estudiar de 1.º Básico a 4.º Medio de forma 100 % asincrónica, eliminando traslados, bullying y gastos de marzo. En Barkley cada módulo exige 70 % de dominio antes de avanzar, logrando 92 % de aprobación promedio en Exámenes Libres MINEDUC."
+          puntosClave={[
+            { cifra: "7 miedos", texto: "escolares abordados con método concreto y seguimiento." },
+            { cifra: "0 h Zoom", texto: "sin videollamadas rígidas ni horarios impuestos." },
+            { cifra: "92 %", texto: "aprobación promedio en Exámenes Libres (2023-2025)." },
+            { cifra: "+180 h/año", texto: "recuperadas en traslados al estudiar desde casa." },
+          ]}
+        />
         <MatrizMiedos />
         <Calculadora />
+        <TablaComparativaGeo
+          id="comparativa-modelos"
+          numero="03"
+          etiqueta="Comparación de modalidades"
+          titulo="¿Qué diferencia a Barkley del colegio presencial y del colegio por Zoom?"
+          intro="Estudiar online no es replicar una sala tradicional frente a una cámara. Esta tabla resume las diferencias prácticas del día a día para la familia."
+          columnas={["Aspecto", "Colegio presencial", "Colegio online por Zoom", "Barkley (100 % asincrónico)"]}
+          filas={[
+            ["Jornada y traslados", "6 a 8 h en sala + 1 a 2 h de traslado", "4 a 6 h conectado a cámara en horario fijo", "2 a 3 h enfocadas, en el horario que elijas"],
+            ["Gastos adicionales", "Furgón, uniformes, útiles y colaciones", "Sin furgón, pero exige conexión estable en vivo", "Sin furgón ni uniformes; acceso 24/7"],
+            ["Ritmo de aprendizaje", "Todos avanzan al ritmo del curso", "Avanza al ritmo de la clase en vivo", "Dominio por módulo (70 % antes de pasar)"],
+            ["Certificación oficial", "Certificado anual del establecimiento", "Exámenes Libres MINEDUC", "Exámenes Libres MINEDUC (inscripción gratis)"],
+          ]}
+        />
         <Motores />
+        <BloqueFaqGeo
+          schemaId="por-que-barkley"
+          titulo="¿Qué dudas tienen las familias antes de cambiarse a colegio online?"
+          intro="Preguntas concretas sobre rutina diaria, ahorro real, rol del apoderado y certificación ante el MINEDUC."
+          items={FAQS_POR_QUE}
+        />
+        <BloqueConfianzaPie
+          fuentes={[
+            { etiqueta: "Superintendencia de Educación · Estadísticas de denuncias escolares", href: "https://www.supereduc.cl/" },
+            { etiqueta: "Portal Ayuda MINEDUC · Validación de Estudios", href: "https://www.ayudamineduc.cl/" },
+            { etiqueta: "Currículum Nacional · Bases Curriculares vigentes", href: "https://www.curriculumnacional.cl/" },
+          ]}
+          relacionadas={[
+            { titulo: "Exámenes Libres Chile (2026) y resultados", href: "/examenes-libres-y-resultados" },
+            { titulo: "Colegio online para TEA, dislexia y TDAH", href: "/neurodivergentes" },
+            { titulo: "Cómo preparar Exámenes Libres y PAES", href: "/prepara-tus-examenes" },
+            { titulo: "Cobertura por región en todo Chile", href: "/colegio-online-chile/" },
+          ]}
+        />
         <Cierre />
       </main>
     </div>
