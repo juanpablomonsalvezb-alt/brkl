@@ -1022,6 +1022,26 @@ export default function VorticeAula() {
                 {pasoSimple === "estudiar" && (
                   <>
                     <div className="vx-aula-formatos" role="tablist" aria-label="Formatos de estudio del capítulo">
+                      {libroMineduc && (
+                        <button
+                          type="button"
+                          role="tab"
+                          aria-selected={formatoEstudio === "libro_mineduc"}
+                          className={`vx-aula-formato-btn vx-aula-formato-mineduc ${formatoEstudio === "libro_mineduc" ? "activo" : ""}`}
+                          onClick={() => setFormatoEstudio("libro_mineduc")}
+                        >
+                          <img
+                            src="/logos/mineduc-emblema.png"
+                            alt=""
+                            aria-hidden="true"
+                            className="vx-aula-logo-mineduc"
+                          />
+                          Libro MINEDUC
+                          <span className="vx-aula-formato-tag">
+                            pp. {libroMineduc.rango.desde}-{libroMineduc.rango.hasta}
+                          </span>
+                        </button>
+                      )}
                       <button
                         type="button"
                         role="tab"
@@ -1032,21 +1052,6 @@ export default function VorticeAula() {
                         <BookOpen size={15} />
                         Guía
                       </button>
-                      {libroMineduc && (
-                        <button
-                          type="button"
-                          role="tab"
-                          aria-selected={formatoEstudio === "libro_mineduc"}
-                          className={`vx-aula-formato-btn ${formatoEstudio === "libro_mineduc" ? "activo" : ""}`}
-                          onClick={() => setFormatoEstudio("libro_mineduc")}
-                        >
-                          <BookOpen size={15} />
-                          Libro MINEDUC
-                          <span className="vx-aula-formato-tag">
-                            pp. {libroMineduc.rango.desde}-{libroMineduc.rango.hasta}
-                          </span>
-                        </button>
-                      )}
                       <button
                         type="button"
                         role="tab"
@@ -1055,8 +1060,29 @@ export default function VorticeAula() {
                         onClick={() => setFormatoEstudio("video")}
                       >
                         <Film size={15} />
-                        Video
+                        Videos
                         {!videoUrl && <span className="vx-aula-formato-tag">Próximamente</span>}
+                      </button>
+                      <button
+                        type="button"
+                        role="tab"
+                        aria-selected={formatoEstudio === "audio"}
+                        className={`vx-aula-formato-btn ${formatoEstudio === "audio" ? "activo" : ""}`}
+                        onClick={() => setFormatoEstudio("audio")}
+                      >
+                        <Headphones size={15} />
+                        Podcast
+                        {!audioUrl && <span className="vx-aula-formato-tag">Voz guía</span>}
+                      </button>
+                      <button
+                        type="button"
+                        role="tab"
+                        aria-selected={formatoEstudio === "infografia"}
+                        className={`vx-aula-formato-btn ${formatoEstudio === "infografia" ? "activo" : ""}`}
+                        onClick={() => setFormatoEstudio("infografia")}
+                      >
+                        <ImageIcon size={15} />
+                        Infografías
                       </button>
                       {presentacionUrl && (
                         <button
@@ -1070,27 +1096,6 @@ export default function VorticeAula() {
                           Presentación
                         </button>
                       )}
-                      <button
-                        type="button"
-                        role="tab"
-                        aria-selected={formatoEstudio === "infografia"}
-                        className={`vx-aula-formato-btn ${formatoEstudio === "infografia" ? "activo" : ""}`}
-                        onClick={() => setFormatoEstudio("infografia")}
-                      >
-                        <ImageIcon size={15} />
-                        Infografía
-                      </button>
-                      <button
-                        type="button"
-                        role="tab"
-                        aria-selected={formatoEstudio === "audio"}
-                        className={`vx-aula-formato-btn ${formatoEstudio === "audio" ? "activo" : ""}`}
-                        onClick={() => setFormatoEstudio("audio")}
-                      >
-                        <Headphones size={15} />
-                        Podcast
-                        {!audioUrl && <span className="vx-aula-formato-tag">Voz guía</span>}
-                      </button>
                     </div>
 
                     {formatoEstudio === "libro" && (
