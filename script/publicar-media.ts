@@ -137,13 +137,48 @@ async function subirAR2(opts: {
   }
 }
 
-// Flujo por OA: tres recursos multimedia o el OA se omite. Los videos ya aprobados en Studio se registran por URL.
+// Flujo por OA: clásico (1 video + 1 podcast + 1 infografía) o completo (2 videos verticales YouTube Oculto + 1 podcast YouTube Oculto + 3 infografías WebP en R2).
 async function publicarLote(archivo: string, aplicar: boolean) {
   const registro: RegistroLote = JSON.parse(fs.readFileSync(archivo, "utf8"));
-  const listos = [];
+  type ItemListo =
+    | { modo: "clasico"; oaId: string; video: string; podcast: string; imagen: string; imagenAlojada: string | null }
+    | { modo: "completo"; oaId: string; video1: string; video2: string; podcast: string; imagenes: Array<{ archivo: string; alojada: string | null }> };
+  const listos: ItemListo[] = [];
   const enlaces = new Set<string>();
   for (const [oaId, { recursos }] of Object.entries(registro)) {
     if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(oaId)) throw Error(`Identificador no válido: ${oaId}`);
+    const esCompleto = Boolean(recursos.video1 || recursos.video2 || recursos.infografia1);
+    if (esCompleto) {
+      const video1 = youtubeVideoId(recursos.video1?.url ?? "");
+      const video2 = youtubeVideoId(recursos.video2?.url ?? "");
+      const podcast = youtubeVideoId(recursos.podcast?.url ?? "");
+      for (const id of [video1, video2, podcast]) {
+        if (!id) continue;
+        if (enlaces.has(id)) throw Error(`El enlace de YouTube ${id} se repite en el lote (${oaId}).`);
+        enlaces.add(id);
+      }
+      const imgs = [recursos.infografia1, recursos.infografia2, recursos.infografia3];
+      const faltanImgs = imgs.some((r) => !r?.archivo || !fs.existsSync(r.archivo));
+      if (!video1 || !video2 || !podcast || faltanImgs) {
+        console.log(
+          `${oaId}: pendiente de ${[
+            !video1 && "enlace YouTube Oculto de video1",
+            !video2 && "enlace YouTube Oculto de video2",
+            !podcast && "enlace YouTube Oculto de podcast",
+            faltanImgs && "3 infografías WebP",
+          ].filter(Boolean).join(", ")}`,
+        );
+        continue;
+      }
+      const imagenes = imgs.map((r) => {
+        if (!r?.archivo || path.extname(r.archivo) !== ".webp") throw Error(`Infografía no válida (.webp requerida): ${oaId}`);
+        return { archivo: r.archivo, alojada: enlaceBlobPublico(r.url) };
+      });
+      listos.push({ modo: "completo", oaId, video1, video2, podcast, imagenes });
+      console.log(`${oaId}: listo para registrar 2 videos verticales (YouTube) + 1 podcast (YouTube) + 3 infografías (R2).`);
+      continue;
+    }
+
     const video = youtubeVideoId(recursos.video?.url ?? "");
     const podcast = youtubeVideoId(recursos.podcast?.url ?? "");
     for (const id of [video, podcast]) {
@@ -158,7 +193,7 @@ async function publicarLote(archivo: string, aplicar: boolean) {
     }
     if (path.extname(imagen) !== ".webp") throw Error(`Recursos no válidos: ${oaId}`);
     const imagenAlojada = enlaceBlobPublico(recursos.infografia?.url);
-    listos.push({ oaId, video, podcast, imagen, imagenAlojada });
+    listos.push({ modo: "clasico", oaId, video, podcast, imagen, imagenAlojada });
     console.log(`${oaId}: listo para guardar los tres recursos multimedia.`);
   }
   if (!aplicar || !listos.length) return;
@@ -167,7 +202,8 @@ async function publicarLote(archivo: string, aplicar: boolean) {
   const { R2_ACCOUNT_ID: accountId, R2_BUCKET: bucket, R2_ACCESS_KEY_ID: accessKeyId, R2_SECRET_ACCESS_KEY: secretAccessKey,
     R2_PUBLIC_URL: base, TURSO_DATABASE_URL: url, TURSO_AUTH_TOKEN: authToken } = process.env;
   if (!url || !authToken) throw Error("Falta la configuración de Turso.");
-  if (listos.some(o => !o.imagenAlojada) && (!accountId || !bucket || !accessKeyId || !secretAccessKey || !base)) {
+  const necesitaR2 = listos.some((o) => o.modo === "clasico" ? !o.imagenAlojada : o.imagenes.some((i) => !i.alojada));
+  if (necesitaR2 && (!accountId || !bucket || !accessKeyId || !secretAccessKey || !base)) {
     throw Error("Falta configurar R2 o registrar el enlace de la infografía ya alojada en Vercel Blob.");
   }
   if (base && new URL(base).protocol !== "https:") throw Error("R2_PUBLIC_URL debe usar HTTPS.");
@@ -181,7 +217,8 @@ async function publicarLote(archivo: string, aplicar: boolean) {
       const payload = JSON.parse(String(rows[0].payload_json));
       if (!payload.apoyos || !["video", "podcast"].every(p => payload.puertas?.[p])) throw Error(`Estructura incompleta para ${oaId}.`);
     }
-    for (const { oaId, video, podcast, imagen, imagenAlojada } of listos) {
+    for (const item of listos) {
+      const { oaId } = item;
       const servir = async (file: string, contentType: string, alojado: string | null) => {
         const servido = async (publicUrl: string) => {
           const res = await fetch(publicUrl, { method: "HEAD", redirect: "error", signal: AbortSignal.timeout(10000) });
@@ -201,7 +238,50 @@ async function publicarLote(archivo: string, aplicar: boolean) {
         }
         return publicUrl;
       };
-      const imagenUrl = await servir(imagen, "image/webp", imagenAlojada);
+      if (item.modo === "completo") {
+        const urlsInf = [];
+        for (const img of item.imagenes) {
+          urlsInf.push(await servir(img.archivo, "image/webp", img.alojada));
+        }
+        const videosJson = JSON.stringify([
+          { titulo: "Parte 1", url: `https://youtu.be/${item.video1}`, orientacion: "vertical" },
+          { titulo: "Parte 2", url: `https://youtu.be/${item.video2}`, orientacion: "vertical" },
+        ]);
+        const infografiasJson = JSON.stringify([
+          { titulo: "Parte 1", url: urlsInf[0] },
+          { titulo: "Parte 2", url: urlsInf[1] },
+          { titulo: "Parte 3", url: urlsInf[2] },
+        ]);
+        const { rowsAffected } = await db.execute({
+          sql: `UPDATE universal_lessons
+            SET payload_json = json_set(
+              payload_json,
+              '$.puertas.video.mediaUrl', ?,
+              '$.puertas.video.orientacion', 'vertical',
+              '$.puertas.video.videos', json(?),
+              '$.puertas.podcast.mediaUrl', ?,
+              '$.apoyos.infografiaUrl', ?,
+              '$.apoyos.infografias', json(?)
+            ), updated_at = ?
+            WHERE oa_id = ? AND json_type(payload_json, '$.apoyos') = 'object'
+              AND json_type(payload_json, '$.puertas.video') = 'object'
+              AND json_type(payload_json, '$.puertas.podcast') = 'object'`,
+          args: [
+            `https://youtu.be/${item.video1}`,
+            videosJson,
+            `https://youtu.be/${item.podcast}`,
+            urlsInf[0],
+            infografiasJson,
+            Math.floor(Date.now() / 1000),
+            oaId,
+          ],
+        });
+        if (rowsAffected !== 1) throw Error(`No se pudo registrar ${oaId}.`);
+        console.log(`${oaId}: paquete completo (2 videos verticales + 1 podcast + 3 infografías) registrado en Vórtice.`);
+        continue;
+      }
+
+      const imagenUrl = await servir(item.imagen, "image/webp", item.imagenAlojada);
       const { rowsAffected } = await db.execute({
         sql: `UPDATE universal_lessons
           SET payload_json = json_set(payload_json, '$.puertas.video.mediaUrl', ?, '$.puertas.podcast.mediaUrl', ?,
@@ -209,7 +289,7 @@ async function publicarLote(archivo: string, aplicar: boolean) {
           WHERE oa_id = ? AND json_type(payload_json, '$.apoyos') = 'object'
             AND json_type(payload_json, '$.puertas.video') = 'object'
             AND json_type(payload_json, '$.puertas.podcast') = 'object'`,
-        args: [`https://youtu.be/${video}`, `https://youtu.be/${podcast}`, imagenUrl, Math.floor(Date.now() / 1000), oaId],
+        args: [`https://youtu.be/${item.video}`, `https://youtu.be/${item.podcast}`, imagenUrl, Math.floor(Date.now() / 1000), oaId],
       });
       if (rowsAffected !== 1) throw Error(`No se pudo registrar ${oaId}.`);
       console.log(`${oaId}: tres recursos multimedia registrados en Vórtice.`);

@@ -28,11 +28,21 @@ const NOMBRES_CURSO = {
 const NOMBRES_ASIGNATURA = {
   matematica: 'Matemática',
   ciencias: 'Ciencias Naturales',
+  'ciencias-naturales': 'Ciencias Naturales',
+  'ciencias-para-la-ciudadania': 'Ciencias para la Ciudadanía',
   historia: 'Historia, Geografía y Ciencias Sociales',
   lenguaje: 'Lenguaje y Comunicación',
+  'lengua-y-literatura': 'Lengua y Literatura',
   ingles: 'Inglés',
   filosofia: 'Filosofía',
   ciudadana: 'Educación Ciudadana',
+  'educacion-ciudadana': 'Educación Ciudadana',
+};
+
+const ALIAS_ASIGNATURA = {
+  ciencias: ['ciencias', 'ciencias-naturales', 'ciencias-para-la-ciudadania'],
+  lenguaje: ['lenguaje', 'lengua-y-literatura'],
+  ciudadana: ['ciudadana', 'educacion-ciudadana'],
 };
 
 function partirTitulo(texto) {
@@ -76,7 +86,8 @@ if (!existsSync(rutaCat)) {
 }
 
 const catalogo = JSON.parse(readFileSync(rutaCat, 'utf8'));
-const librosAsig = (catalogo.asignaturas ?? []).filter(a => a.asignaturaSlug === asigSlug);
+const slugsAceptados = ALIAS_ASIGNATURA[asigSlug] ?? [asigSlug];
+const librosAsig = (catalogo.asignaturas ?? []).filter(a => slugsAceptados.includes(a.asignaturaSlug));
 if (!librosAsig.length) {
   const disponibles = [...new Set((catalogo.asignaturas ?? []).map(a => a.asignaturaSlug))].join(', ');
   console.error(`El curso "${curso}" no tiene libro MINEDUC para "${asigSlug}". Disponibles: ${disponibles}`);

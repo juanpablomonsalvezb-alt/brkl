@@ -9,17 +9,19 @@ const [, , input, output = 'media-vortice/lote-preparado'] = process.argv;
 if (!input) throw Error('Indica un JSON con curso, asignatura, módulo y objetivos.');
 const lote = JSON.parse(readFileSync(input, 'utf8'));
 if (output === '--enlace') {
-  const [, , , , id, tipo, url] = process.argv;
+  const [, , , , id, tipo, urlCruda] = process.argv;
   const objetivo = lote.objetivos.find(oa => oa.id === id);
-  if (!objetivo || !['video', 'podcast'].includes(tipo) || !/^https:\/\/youtu\.be\/[\w-]{11}$/.test(url ?? '')) {
-    throw Error('Usa --enlace <oa_id> <video|podcast> https://youtu.be/<id>.');
+  const ytMatch = (urlCruda ?? '').match(/^https:\/\/(?:youtu\.be\/|(?:www\.)?youtube\.com\/(?:shorts\/|watch\?v=))([\w-]{11})(?:[?&].*)?$/);
+  const url = ytMatch ? `https://youtu.be/${ytMatch[1]}` : null;
+  if (!objetivo || !['video', 'video1', 'video2', 'podcast'].includes(tipo) || !url) {
+    throw Error('Usa --enlace <oa_id> <video|video1|video2|podcast> https://youtu.be/<id>.');
   }
   const recurso = objetivo.recursos[tipo] ?? {};
   if (recurso.url && recurso.url !== url) throw Error(`${id} ya tiene otro enlace de ${tipo}. Revisa el lote antes de reemplazarlo.`);
   objetivo.recursos[tipo] = { ...recurso, url };
   writeFileSync(`${input}.tmp`, `${JSON.stringify(lote, null, 2)}\n`);
   renameSync(`${input}.tmp`, input);
-  console.log(`${id}: enlace de ${tipo} guardado.`);
+  console.log(`${id}: enlace de ${tipo} guardado (${url}).`);
   process.exit(0);
 }
 const { curso, asignatura, modulo, objetivos } = lote;
@@ -33,7 +35,10 @@ const color = (grupo, nombre, campo) => {
 const colorCurso = color('cursos', curso, 'colorCurso');
 const colorAsignatura = color('asignaturas', asignatura, 'colorAsignatura');
 const plantilla = 'barkley-v5';
-const tipos = ['video', 'podcast', 'infografia'];
+const esPaqueteCompleto = lote.paquete === 'completo' || objetivos.some(oa => oa.recursos && ('video1' in oa.recursos || 'video2' in oa.recursos || 'infografia1' in oa.recursos));
+const tipos = esPaqueteCompleto
+  ? ['video1', 'video2', 'podcast', 'infografia1', 'infografia2', 'infografia3']
+  : ['video', 'podcast', 'infografia'];
 const ids = new Set();
 if (!curso || !asignatura || !Number.isInteger(modulo) || modulo < 1 || !Array.isArray(objetivos) || !objetivos.length ||
     ![colorCurso, colorAsignatura].every(color => /^#[\da-f]{6}$/i.test(color))) throw Error('Datos del lote incompletos.');
@@ -77,7 +82,7 @@ async function portada(dest, titulo, podcast) {
 }
 
 async function producir(tipo, archivo, dest, miniatura, outro, recurso) {
-  if (tipo === 'infografia') {
+  if (tipo.startsWith('infografia')) {
     await sharp(archivo).resize({ width: 1920, withoutEnlargement: true }).webp({ quality: 91 }).toFile(dest);
   } else if (tipo === 'podcast') {
     const original = ffprobe(archivo);
@@ -117,11 +122,15 @@ for (const oa of objetivos) {
   const fila = { titulo, recursos: {} };
   for (const tipo of tipos) {
     const recurso = oa.recursos[tipo] ?? {};
-    const destino = ['video', 'podcast'].includes(tipo) ? 'youtube_no_listado' : 'almacenamiento_https';
+    const esVideoVertical = tipo === 'video1' || tipo === 'video2';
+    const destino = ['video', 'video1', 'video2', 'podcast'].includes(tipo) ? 'youtube_no_listado' : 'almacenamiento_https';
     const miniatura = destino === 'youtube_no_listado' ? path.join(dir, `portada-${tipo}.jpg`) : null;
+    const tituloPortada = esVideoVertical
+      ? [...oa.titulo.slice(0, 2), tipo === 'video1' ? 'Parte 1 de 2' : 'Parte 2 de 2']
+      : oa.titulo;
     if (miniatura && (anterior[oa.id]?.recursos[tipo]?.identidad !== identidad || !existsSync(miniatura))) {
       const temp = `${miniatura}.tmp.jpg`;
-      await portada(temp, oa.titulo, tipo === 'podcast');
+      await portada(temp, tituloPortada, tipo === 'podcast');
       renameSync(temp, miniatura);
     }
     if (!recurso.archivo || !existsSync(recurso.archivo)) {
@@ -129,10 +138,11 @@ for (const oa of objetivos) {
       continue;
     }
     const fuente = path.resolve(recurso.archivo);
+    // Los videos verticales 9:16 no llevan el outro horizontal 16:9.
     const outro = tipo === 'video' && !recurso.url && recurso.outroConfirmado !== true ? lote.outro : null;
     if (tipo === 'video' && !recurso.url && recurso.outroConfirmado !== true && !outro) throw Error(`Indica el outro del lote o confirma que ${oa.id} ya lo tiene.`);
     const firma = huella([identidad, tipo, hash(readFileSync(fuente)), outro ? [hash(readFileSync(outro)), recurso.corteFin, recurso.recorte] : null]);
-    const ext = { video: 'mp4', podcast: 'mp4', infografia: 'webp' }[tipo];
+    const ext = tipo.startsWith('infografia') ? 'webp' : 'mp4';
     const final = path.join(dir, `${tipo}.${ext}`);
     if (anterior[oa.id]?.recursos[tipo]?.firma !== firma || !existsSync(final)) {
       const temp = path.join(dir, `${tipo}.tmp.${ext}`);

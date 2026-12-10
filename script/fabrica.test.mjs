@@ -254,7 +254,7 @@ test('paquete completo MINEDUC: genera 2 videos verticales + 1 podcast + 3 infog
   assert.match(seco.stdout, /infografia2\(pp\.58-63→PDF 60-65\)/);
   assert.match(seco.stdout, /infografia3\(pp\.64-69→PDF 66-71\)/);
 
-  const real = correr(['--aplicar']);
+  const real = correr(['--aplicar', '--sin-preparar']);
   assert.equal(real.status, 0, real.stderr);
   const llamadas = readFileSync(log, 'utf8').split('\n').filter(Boolean).map(l => JSON.parse(l));
   assert.equal(contar(llamadas, 'create'), 1);
