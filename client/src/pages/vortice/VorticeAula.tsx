@@ -1047,7 +1047,7 @@ export default function VorticeAula() {
                         onClick={() => setFormatoEstudio("libro")}
                       >
                         <BookOpen size={15} />
-                        Libro Editorial
+                        Guía
                       </button>
                       {libroMineduc && (
                         <button
@@ -1172,10 +1172,10 @@ export default function VorticeAula() {
                             <Film size={36} style={{ color: "var(--vx-primary, #1A4B8C)", margin: "0 auto" }} />
                             <h3>Video explicativo en producción</h3>
                             <p>
-                              Aquí se mostrará el video de <strong>{leccion.titulo}</strong>. Mientras tanto, puedes estudiar en el Modo Libro Editorial.
+                              Aquí se mostrará el video de <strong>{leccion.titulo}</strong>. Mientras tanto, puedes estudiar en la Guía.
                             </p>
                             <button type="button" className="vx-aula-btn-primario" onClick={() => setFormatoEstudio("libro")}>
-                              Volver al Libro Editorial
+                              Volver a la Guía
                             </button>
                           </div>
                         )}
@@ -1198,10 +1198,10 @@ export default function VorticeAula() {
                             <Presentation size={36} style={{ color: "var(--vx-accent, #B8531E)", margin: "0 auto" }} />
                             <h3>Presentación visual en producción</h3>
                             <p>
-                              Aquí quedará disponible la presentación interactiva por diapositivas de <strong>{leccion.titulo}</strong>. Mientras tanto puedes estudiar el contenido completo en el Libro Editorial.
+                              Aquí quedará disponible la presentación interactiva por diapositivas de <strong>{leccion.titulo}</strong>. Mientras tanto puedes estudiar el contenido completo en la Guía.
                             </p>
                             <button type="button" className="vx-aula-btn-primario" onClick={() => setFormatoEstudio("libro")}>
-                              Volver al Libro Editorial
+                              Volver a la Guía
                             </button>
                           </div>
                         )}
@@ -1424,7 +1424,7 @@ export default function VorticeAula() {
                         })}
                         {resComprueba && (
                           <p style={{ fontSize: 13.5, marginTop: 6, color: resComprueba.detalle[ej.id] ? "var(--vx-primary, #1A4B8C)" : "#B8531E" }}>
-                            {resComprueba.detalle[ej.id] ? "Respuesta lograda." : "Conviene repasar esta pregunta en el Libro Editorial."}
+                            {resComprueba.detalle[ej.id] ? "Respuesta lograda." : "Conviene repasar esta pregunta en la Guía."}
                             {resComprueba.explicaciones?.[ej.id] ? ` ${resComprueba.explicaciones[ej.id]}` : ""}
                           </p>
                         )}
@@ -1444,7 +1444,7 @@ export default function VorticeAula() {
                         <strong>
                           {resComprueba.estado === "logrado"
                             ? "Capítulo logrado. Ya puedes avanzar al siguiente tema."
-                            : "Buen intento. Revisa el Libro Editorial y vuelve a comprobar cuando te sientas listo."}
+                            : "Buen intento. Revisa la Guía y vuelve a comprobar cuando te sientas listo."}
                         </strong>
                       </div>
                     )}

@@ -316,7 +316,7 @@ export default function MallasCurriculares() {
               Malla detallada de {mallaActual.nombre} en preparación
             </h3>
             <p className="mx-auto mt-2 max-w-xl text-sm text-[#5A6273]">
-              El calendario semestral y las fechas oficiales de Exámenes Libres MINEDUC 2026 ya están definidos arriba. El desglose por OA y los capítulos en Modo Libro Editorial se publicarán progresivamente siguiendo el modelo de 5.º Básico.
+              El calendario semestral y las fechas oficiales de Exámenes Libres MINEDUC 2026 ya están definidos arriba. El desglose por OA y las Guías de estudio se publicarán progresivamente siguiendo el modelo de 5.º Básico.
             </p>
           </section>
         )}
