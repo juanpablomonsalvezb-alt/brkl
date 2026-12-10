@@ -20,10 +20,34 @@ export function normalizarUrlYouTube(valor) {
 }
 
 export function tituloYouTube(tipo, tituloBase) {
-  if (tipo === 'podcast') return `Podcast | ${tituloBase}`;
-  if (tipo === 'video1') return `Parte 1 | ${tituloBase}`;
-  if (tipo === 'video2') return `Parte 2 | ${tituloBase}`;
-  return tituloBase;
+  const prefijo =
+    tipo === 'podcast'
+      ? 'Podcast | '
+      : tipo === 'video1'
+        ? 'Parte 1 | '
+        : tipo === 'video2'
+          ? 'Parte 2 | '
+          : '';
+  let candidato = `${prefijo}${tituloBase}`.replace(/\s+/g, ' ').trim();
+  if (candidato.length <= 100) return candidato;
+
+  const abreviaciones = [
+    ['Ciencias Naturales', 'Ciencias'],
+    ['Ciencias para la Ciudadanía', 'Ciencias'],
+    ['Lenguaje y Comunicación', 'Lenguaje'],
+    ['Lengua y Literatura', 'Lenguaje'],
+    ['Historia, Geografía y Ciencias Sociales', 'Historia'],
+    ['Educación Ciudadana', 'Ed. Ciudadana'],
+    [' · Módulo ', ' · M'],
+    [' Básico', ''],
+    [' Medio', 'M'],
+  ];
+  for (const [largo, corto] of abreviaciones) {
+    if (candidato.length <= 100) break;
+    candidato = candidato.replace(largo, corto).replace(/\s+/g, ' ').trim();
+  }
+  if (candidato.length <= 100) return candidato;
+  return candidato.slice(0, 99).trimEnd().replace(/[\s|·,:;-]+$/, '') + '…';
 }
 
 export function descripcionYouTube(lote, oaId, tipo, tituloBase) {

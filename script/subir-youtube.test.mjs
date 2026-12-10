@@ -25,12 +25,17 @@ test('normalizarUrlYouTube acepta youtu.be, shorts, watch y embed y rechaza enla
   assert.equal(normalizarUrlYouTube('https://youtu.be/corto'), null);
 });
 
-test('tituloYouTube y descripcionYouTube distinguen video1, video2, video clásico y podcast', () => {
+test('tituloYouTube y descripcionYouTube distinguen video1, video2, video clásico y podcast y respetan tope de 100 caracteres', () => {
   const base = 'La célula | Ciencias Naturales 8.º Básico · Módulo 1';
   assert.equal(tituloYouTube('video1', base), `Parte 1 | ${base}`);
   assert.equal(tituloYouTube('video2', base), `Parte 2 | ${base}`);
   assert.equal(tituloYouTube('podcast', base), `Podcast | ${base}`);
   assert.equal(tituloYouTube('video', base), base);
+
+  const largo = 'Lección 3: La célula, unidad fundamental de la vida | Ciencias Naturales 8.º Básico · Módulo 1';
+  const tLargo = tituloYouTube('video1', largo);
+  assert.ok(tLargo.length <= 100, `Esperado <= 100 chars, obtuvo ${tLargo.length}: ${tLargo}`);
+  assert.equal(tLargo, 'Parte 1 | Lección 3: La célula, unidad fundamental de la vida | Ciencias 8.º Básico · Módulo 1');
 
   const desc = descripcionYouTube({ curso: '8.º Básico', asignatura: 'Ciencias Naturales', modulo: 1 }, 'cie-8b-oa2', 'video1', base);
   assert.match(desc, /Video vertical · Parte 1 de 2/);
