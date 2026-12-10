@@ -1,16 +1,14 @@
-/* Visor de libro escolar Vórtice (Opción C: PDF íntegro + tramo acotado por defecto) */
+/* Visor minimalista de libro escolar MINEDUC (Vórtice) */
 .vl-shell {
   display: flex;
   flex-direction: column;
-  height: min(84vh, 860px);
-  max-height: calc(100vh - 96px);
-  min-height: 540px;
-  background: #FAF8F5;
-  border: 1px solid #DDD7CC;
-  border-radius: 20px;
+  height: calc(100vh - 152px);
+  min-height: 580px;
+  background: #F2EFE9;
+  border: 1px solid #E2DCD2;
+  border-radius: 14px;
   overflow: hidden;
   color: #14171F;
-  box-shadow: 0 10px 30px rgba(20, 23, 31, 0.06);
 }
 
 .vl-shell:fullscreen {
@@ -20,66 +18,87 @@
   max-height: 100vh;
 }
 
-/* Barra superior */
+/* Una sola barra superior delgada y despejada */
 .vl-topbar {
-  display: flex;
-  flex-wrap: wrap;
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
   align-items: center;
-  justify-content: space-between;
-  gap: 10px 14px;
-  padding: 12px 16px;
+  gap: 8px;
+  min-height: 44px;
+  padding: 5px 12px;
   background: #FFFFFF;
-  border-bottom: 1px solid #E8E2D7;
+  border-bottom: 1px solid #EAE4DA;
+  z-index: 30;
 }
 
-.vl-brand {
+.vl-topbar-izq {
   display: flex;
-  flex-direction: column;
-  gap: 2px;
+  align-items: center;
+  gap: 8px;
   min-width: 0;
 }
 
-.vl-brand-kicker {
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  color: #B8531E;
+.vl-topbar-centro {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
 }
 
-.vl-brand-titulo {
-  margin: 0;
-  font-family: "Newsreader", Georgia, serif;
-  font-size: 17px;
-  font-weight: 600;
-  color: #14171F;
-  line-height: 1.25;
+.vl-topbar-der {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 6px;
 }
 
-/* Interruptor Opción C: Solo tu lección vs Libro completo */
+.vl-zoom-grupo {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+}
+
+/* Línea de progreso ultrafina al borde inferior de la barra */
+.vl-progreso-linea {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -1px;
+  height: 2px;
+  background: transparent;
+  pointer-events: none;
+}
+
+.vl-progreso-fill {
+  height: 100%;
+  background: #1A4B8C;
+  transition: width 0.2s ease;
+}
+
+/* Interruptor compacto: Lección vs Todo */
 .vl-modo-switch {
   display: inline-flex;
   align-items: center;
-  background: #F1ECE3;
-  padding: 3px;
+  background: #F3EFE8;
+  padding: 2px;
   border-radius: 999px;
-  border: 1px solid #E3DCD0;
+  border: 1px solid #E5DFD5;
   gap: 2px;
 }
 
 .vl-modo-btn {
   display: inline-flex;
   align-items: center;
-  gap: 6px;
   border: none;
   background: transparent;
-  color: #4A5262;
-  font-size: 12.5px;
+  color: #525A6B;
+  font-size: 12px;
   font-weight: 600;
-  padding: 6px 12px;
+  padding: 4px 10px;
   border-radius: 999px;
   cursor: pointer;
-  transition: background 0.16s ease, color 0.16s ease, box-shadow 0.16s ease;
+  transition: background 0.14s ease, color 0.14s ease;
   white-space: nowrap;
 }
 
@@ -89,39 +108,45 @@
 }
 
 .vl-modo-btn.activo {
-  background: #1A4B8C;
-  color: #FFFFFF;
-  box-shadow: 0 2px 6px rgba(26, 75, 140, 0.24);
+  background: #FFFFFF;
+  color: #1A4B8C;
+  box-shadow: 0 1px 3px rgba(20, 23, 31, 0.1);
 }
 
-/* Herramientas de lectura */
-.vl-controles {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 6px;
-}
-
+/* Botones mínimos y silenciosos */
 .vl-btn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: 5px;
-  height: 34px;
-  padding: 0 10px;
-  border-radius: 10px;
-  border: 1px solid #DDD7CC;
+  height: 30px;
+  padding: 0 9px;
+  border-radius: 8px;
+  border: 1px solid #E2DCD2;
   background: #FFFFFF;
-  color: #1F2430;
-  font-size: 12.5px;
+  color: #252B37;
+  font-size: 12px;
   font-weight: 600;
   cursor: pointer;
-  transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+  transition: background 0.14s ease, border-color 0.14s ease, color 0.14s ease;
+  white-space: nowrap;
+}
+
+.vl-btn-ghost {
+  border-color: transparent;
+  background: transparent;
+}
+
+.vl-btn-icon {
+  width: 30px;
+  padding: 0;
+  border-color: transparent;
+  background: transparent;
 }
 
 .vl-btn:hover:not(:disabled) {
-  background: #F4EFE6;
-  border-color: #C9C0B1;
+  background: #F3EFE8;
+  border-color: #DCD5C9;
 }
 
 .vl-btn:focus-visible {
@@ -130,13 +155,13 @@
 }
 
 .vl-btn:disabled {
-  opacity: 0.42;
+  opacity: 0.35;
   cursor: not-allowed;
 }
 
 .vl-btn.activo {
   background: #EBF2FB;
-  border-color: #1A4B8C;
+  border-color: #C3D8F3;
   color: #1A4B8C;
 }
 
@@ -152,58 +177,171 @@
 }
 
 .vl-zoom-pill {
-  min-width: 48px;
+  min-width: 40px;
   text-align: center;
-  font-size: 12px;
-  font-weight: 700;
-  color: #3D4554;
+  font-size: 11.5px;
+  font-weight: 600;
+  color: #4A5262;
   font-variant-numeric: tabular-nums;
 }
 
-/* Banda de aviso cuando está fuera de la lección actual en modo Libro completo */
+.vl-pag-grupo {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.vl-pag-input {
+  width: 46px;
+  height: 28px;
+  border: 1px solid #DDD7CC;
+  border-radius: 7px;
+  text-align: center;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: #14171F;
+  background: #FAF8F5;
+  font-variant-numeric: tabular-nums;
+  -moz-appearance: textfield;
+}
+
+.vl-pag-input::-webkit-outer-spin-button,
+.vl-pag-input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.vl-pag-texto {
+  font-size: 12px;
+  color: #5C6475;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Banda sutil si hojea fuera del rango de la lección */
 .vl-banner-fuera {
   display: flex;
-  flex-wrap: wrap;
   align-items: center;
-  justify-content: space-between;
-  gap: 10px;
-  padding: 9px 16px;
+  justify-content: center;
+  gap: 12px;
+  padding: 5px 14px;
   background: #FFF6ED;
   border-bottom: 1px solid #F0D4BC;
-  font-size: 13px;
+  font-size: 12px;
   color: #7A3410;
 }
 
-/* Cuerpo: panel lateral fijo + escritorio del libro con scroll interno */
-.vl-body {
-  display: grid;
-  grid-template-columns: 278px minmax(0, 1fr);
+.vl-banner-link {
+  border: none;
+  background: transparent;
+  color: #1A4B8C;
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: underline;
+  cursor: pointer;
+  padding: 0;
+}
+
+/* Escenario principal: 100% ancho dedicado al libro */
+.vl-stage-wrap {
+  position: relative;
+  display: flex;
+  flex-direction: column;
   flex: 1;
+  min-width: 0;
   min-height: 0;
   overflow: hidden;
+  background: #F2EFE9;
 }
 
-.vl-body.sin-panel {
-  grid-template-columns: minmax(0, 1fr);
+.vl-stage {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 16px 56px 28px;
+  overflow: auto;
+  overscroll-behavior: contain;
 }
 
-/* Panel lateral (Mapa del libro + Miniaturas) fijo con su propio scroll */
-.vl-sidebar {
+/* Flechas laterales flotantes sobre los márgenes del escritorio */
+.vl-edge-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 10;
+  width: 40px;
+  height: 40px;
+  border-radius: 999px;
+  border: 1px solid rgba(20, 23, 31, 0.12);
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(6px);
+  color: #1F2430;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 4px 14px rgba(20, 23, 31, 0.08);
+  transition: background 0.15s ease, transform 0.15s ease, opacity 0.15s ease;
+}
+
+.vl-edge-prev {
+  left: 12px;
+}
+
+.vl-edge-next {
+  right: 12px;
+}
+
+.vl-edge-arrow:hover:not(:disabled) {
+  background: #FFFFFF;
+  color: #1A4B8C;
+  transform: translateY(-50%) scale(1.06);
+}
+
+.vl-edge-arrow:disabled {
+  opacity: 0.22;
+  cursor: default;
+  box-shadow: none;
+}
+
+/* Drawer flotante del índice (solo aparece si el usuario lo abre) */
+.vl-drawer-backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(20, 23, 31, 0.22);
+  z-index: 20;
+}
+
+.vl-drawer {
+  position: absolute;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  width: 296px;
+  max-width: 86vw;
+  z-index: 25;
   display: flex;
   flex-direction: column;
   background: #FAF8F5;
-  border-right: 1px solid #E8E2D7;
-  height: 100%;
-  min-height: 0;
-  overflow: hidden;
+  border-right: 1px solid #E2DCD2;
+  box-shadow: 12px 0 32px rgba(20, 23, 31, 0.14);
+}
+
+.vl-drawer-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 8px 10px;
+  border-bottom: 1px solid #EAE4DA;
 }
 
 .vl-sidebar-tabs {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 4px;
-  padding: 10px 12px 8px;
-  border-bottom: 1px solid #EAE4D9;
+  flex: 1;
 }
 
 .vl-stab {
@@ -212,8 +350,8 @@
   color: #525A6B;
   font-size: 12px;
   font-weight: 700;
-  padding: 6px 8px;
-  border-radius: 8px;
+  padding: 5px 8px;
+  border-radius: 7px;
   cursor: pointer;
 }
 
@@ -232,28 +370,27 @@
   gap: 12px;
 }
 
-/* Tarjeta destacada: De aquí hasta aquí corresponde a tu lección */
 .vl-tramo-card {
   background: #FFFFFF;
-  border: 1.5px solid #C7DBF5;
-  border-left: 4px solid #1A4B8C;
-  border-radius: 12px;
-  padding: 11px 12px;
+  border: 1px solid #D5E3F5;
+  border-left: 3px solid #1A4B8C;
+  border-radius: 10px;
+  padding: 9px 11px;
 }
 
 .vl-tramo-etiqueta {
   display: inline-block;
-  font-size: 10.5px;
+  font-size: 10px;
   font-weight: 800;
   text-transform: uppercase;
   letter-spacing: 0.06em;
   color: #1A4B8C;
-  margin-bottom: 4px;
+  margin-bottom: 2px;
 }
 
 .vl-tramo-titulo {
-  margin: 0 0 4px;
-  font-size: 13.5px;
+  margin: 0 0 2px;
+  font-size: 13px;
   font-weight: 700;
   color: #14171F;
 }
@@ -261,13 +398,12 @@
 .vl-tramo-rango {
   margin: 0;
   font-size: 12px;
-  color: #4A5262;
-  line-height: 1.4;
+  color: #525A6B;
 }
 
 .vl-sec-label {
   margin: 2px 0 4px;
-  font-size: 11px;
+  font-size: 10.5px;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.05em;
@@ -277,7 +413,7 @@
 .vl-lista-subtemas {
   display: flex;
   flex-direction: column;
-  gap: 4px;
+  gap: 3px;
 }
 
 .vl-subtema-btn {
@@ -287,15 +423,15 @@
   gap: 8px;
   width: 100%;
   text-align: left;
-  padding: 8px 10px;
-  border-radius: 10px;
+  padding: 7px 9px;
+  border-radius: 8px;
   border: 1px solid transparent;
   background: transparent;
   color: #1F2430;
   font-size: 12.5px;
   line-height: 1.35;
   cursor: pointer;
-  transition: background 0.14s ease, border-color 0.14s ease;
+  transition: background 0.14s ease;
 }
 
 .vl-subtema-btn:hover {
@@ -344,17 +480,11 @@
   flex-direction: column;
   align-items: center;
   gap: 4px;
-  padding: 6px;
-  border-radius: 10px;
+  padding: 5px;
+  border-radius: 8px;
   border: 1.5px solid #E5DFD4;
   background: #FFFFFF;
   cursor: pointer;
-  transition: border-color 0.15s ease, transform 0.15s ease;
-}
-
-.vl-thumb-btn:hover {
-  border-color: #9EBCE3;
-  transform: translateY(-1px);
 }
 
 .vl-thumb-btn.activo {
@@ -365,7 +495,7 @@
 .vl-thumb-canvas {
   width: 100%;
   height: auto;
-  border-radius: 4px;
+  border-radius: 3px;
   background: #F3EFE8;
   display: block;
 }
@@ -377,171 +507,49 @@
   font-variant-numeric: tabular-nums;
 }
 
-/* Escritorio del libro (solo esta zona hace scroll interno) */
-.vl-stage-wrap {
-  display: flex;
-  flex-direction: column;
-  background: radial-gradient(circle at 50% 25%, #F6F2EA 0%, #EAE3D6 100%);
-  min-width: 0;
-  min-height: 0;
-  height: 100%;
-  overflow: hidden;
-  position: relative;
-}
-
-.vl-stage {
-  flex: 1;
-  min-height: 0;
+/* Página del libro limpia, grande y sin etiquetas encima */
+.vl-book {
   display: flex;
   align-items: flex-start;
   justify-content: center;
-  padding: 20px 18px;
-  overflow: auto;
-  overscroll-behavior: contain;
-}
-
-/* Libro (una página centrada dentro del área con scroll propio) */
-.vl-book {
-  display: flex;
-  align-items: stretch;
-  justify-content: center;
-  margin: auto;
-  perspective: 1600px;
-  gap: 0;
-  transition: transform 0.24s ease;
+  margin: 0 auto;
 }
 
 .vl-book.vl-anim-next {
-  animation: vlTurnNext 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+  animation: vlTurnNext 0.22s ease-out;
 }
 
 .vl-book.vl-anim-prev {
-  animation: vlTurnPrev 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+  animation: vlTurnPrev 0.22s ease-out;
 }
 
 @keyframes vlTurnNext {
-  0% { opacity: 0.72; transform: translateX(18px) rotateY(-4deg); }
-  100% { opacity: 1; transform: translateX(0) rotateY(0deg); }
+  0% { opacity: 0.78; transform: translateX(12px); }
+  100% { opacity: 1; transform: translateX(0); }
 }
 
 @keyframes vlTurnPrev {
-  0% { opacity: 0.72; transform: translateX(-18px) rotateY(4deg); }
-  100% { opacity: 1; transform: translateX(0) rotateY(0deg); }
+  0% { opacity: 0.78; transform: translateX(-12px); }
+  100% { opacity: 1; transform: translateX(0); }
 }
 
 .vl-page-frame {
   position: relative;
   background: #FFFFFF;
   box-shadow:
-    0 12px 28px rgba(20, 23, 31, 0.14),
-    0 2px 6px rgba(20, 23, 31, 0.08);
-  border-radius: 4px;
+    0 10px 28px rgba(20, 23, 31, 0.12),
+    0 1px 4px rgba(20, 23, 31, 0.06);
+  border-radius: 3px;
   overflow: hidden;
   line-height: 0;
 }
 
-.vl-book.doble .vl-page-frame.izq {
-  border-top-right-radius: 0;
-  border-bottom-right-radius: 0;
-  box-shadow:
-    -6px 12px 26px rgba(20, 23, 31, 0.13),
-    inset -14px 0 22px -12px rgba(20, 23, 31, 0.22);
-}
-
-.vl-book.doble .vl-page-frame.der {
-  border-top-left-radius: 0;
-  border-bottom-left-radius: 0;
-  box-shadow:
-    6px 12px 26px rgba(20, 23, 31, 0.13),
-    inset 14px 0 22px -12px rgba(20, 23, 31, 0.22);
-}
-
 .vl-page-canvas {
   display: block;
-  max-width: 100%;
   height: auto;
 }
 
-.vl-page-badge {
-  position: absolute;
-  bottom: 8px;
-  right: 10px;
-  background: rgba(20, 23, 31, 0.72);
-  color: #FFFFFF;
-  font-size: 11px;
-  font-weight: 700;
-  padding: 3px 8px;
-  border-radius: 999px;
-  line-height: 1.2;
-  font-variant-numeric: tabular-nums;
-  pointer-events: none;
-}
-
-.vl-page-frame.en-leccion::after {
-  content: "";
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  height: 3px;
-  background: #1A4B8C;
-}
-
-/* Barra inferior de navegación */
-.vl-footer {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 10px;
-  padding: 10px 16px;
-  background: #FFFFFF;
-  border-top: 1px solid #E8E2D7;
-}
-
-.vl-nav-grupo {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-}
-
-.vl-pag-input {
-  width: 56px;
-  height: 32px;
-  border: 1px solid #D5CEC2;
-  border-radius: 8px;
-  text-align: center;
-  font-size: 13px;
-  font-weight: 700;
-  color: #14171F;
-  background: #FAF8F5;
-  font-variant-numeric: tabular-nums;
-}
-
-.vl-pag-texto {
-  font-size: 12.5px;
-  color: #4A5262;
-  font-variant-numeric: tabular-nums;
-}
-
-.vl-progreso-barra {
-  flex: 1;
-  min-width: 120px;
-  max-width: 260px;
-  height: 6px;
-  border-radius: 999px;
-  background: #EAE4D9;
-  overflow: hidden;
-}
-
-.vl-progreso-fill {
-  height: 100%;
-  background: #1A4B8C;
-  border-radius: 999px;
-  transition: width 0.2s ease;
-}
-
-/* Estados cargando / error / solo enlace oficial */
+/* Estados cargando / error */
 .vl-estado-box {
   display: flex;
   flex-direction: column;
@@ -549,31 +557,31 @@
   justify-content: center;
   text-align: center;
   gap: 12px;
-  padding: 40px 24px;
-  max-width: 520px;
+  padding: 36px 20px;
+  max-width: 480px;
   margin: auto;
 }
 
 .vl-estado-titulo {
   margin: 0;
   font-family: "Newsreader", Georgia, serif;
-  font-size: 21px;
+  font-size: 20px;
   color: #14171F;
 }
 
 .vl-estado-desc {
   margin: 0;
-  font-size: 14px;
-  line-height: 1.55;
+  font-size: 13.5px;
+  line-height: 1.5;
   color: #4A5262;
 }
 
 .vl-skeleton-libro {
-  width: 340px;
+  width: 420px;
   max-width: 85vw;
   aspect-ratio: 3 / 4;
-  border-radius: 8px;
-  background: linear-gradient(90deg, #EFEAE0 25%, #FAF7F2 50%, #EFEAE0 75%);
+  border-radius: 6px;
+  background: linear-gradient(90deg, #E8E2D7 25%, #F6F3EC 50%, #E8E2D7 75%);
   background-size: 200% 100%;
   animation: vlShimmer 1.3s infinite linear;
 }
@@ -583,41 +591,115 @@
   100% { background-position: -200% 0; }
 }
 
-/* Responsive móvil / tablet */
-@media (max-width: 1023px) {
+/* Temas de confort del Aula (Sepia y Noche) */
+.vx-aula-shell[data-tema-lectura="sepia"] .vl-shell,
+.vx-aula-shell[data-tema-lectura="sepia"] .vl-stage-wrap {
+  background: #EAE0C9;
+  border-color: #DCD0B5;
+}
+
+.vx-aula-shell[data-tema-lectura="sepia"] .vl-topbar {
+  background: #FBF5E6;
+  border-color: #DFD2B5;
+}
+
+.vx-aula-shell[data-tema-lectura="noche"] .vl-shell,
+.vx-aula-shell[data-tema-lectura="noche"] .vl-stage-wrap {
+  background: #0F172A;
+  border-color: #26344C;
+  color: #E5ECF6;
+}
+
+.vx-aula-shell[data-tema-lectura="noche"] .vl-topbar {
+  background: #172235;
+  border-color: #26344C;
+}
+
+.vx-aula-shell[data-tema-lectura="noche"] .vl-btn {
+  background: transparent;
+  color: #DCE5F2;
+  border-color: #2E3D57;
+}
+
+.vx-aula-shell[data-tema-lectura="noche"] .vl-btn-ghost,
+.vx-aula-shell[data-tema-lectura="noche"] .vl-btn-icon {
+  border-color: transparent;
+}
+
+.vx-aula-shell[data-tema-lectura="noche"] .vl-btn:hover:not(:disabled) {
+  background: #22324D;
+}
+
+.vx-aula-shell[data-tema-lectura="noche"] .vl-btn-primario {
+  background: #2563EB;
+  border-color: #2563EB;
+  color: #FFFFFF;
+}
+
+.vx-aula-shell[data-tema-lectura="noche"] .vl-modo-switch {
+  background: #0F172A;
+  border-color: #2E3D57;
+}
+
+.vx-aula-shell[data-tema-lectura="noche"] .vl-modo-btn {
+  color: #9FB0C9;
+}
+
+.vx-aula-shell[data-tema-lectura="noche"] .vl-modo-btn.activo {
+  background: #22324D;
+  color: #FFFFFF;
+}
+
+.vx-aula-shell[data-tema-lectura="noche"] .vl-pag-input {
+  background: #0F172A;
+  border-color: #2E3D57;
+  color: #FFFFFF;
+}
+
+.vx-aula-shell[data-tema-lectura="noche"] .vl-pag-texto,
+.vx-aula-shell[data-tema-lectura="noche"] .vl-zoom-pill {
+  color: #A8B7CE;
+}
+
+.vx-aula-shell[data-tema-lectura="noche"] .vl-edge-arrow {
+  background: rgba(23, 34, 53, 0.88);
+  border-color: #2E3D57;
+  color: #E5ECF6;
+}
+
+/* Responsive móvil y tablet */
+@media (max-width: 900px) {
+  .vl-hide-sm {
+    display: none;
+  }
+}
+
+@media (max-width: 639px) {
   .vl-shell {
-    height: calc(100vh - 24px);
-    max-height: calc(100vh - 24px);
+    height: calc(100vh - 120px);
     min-height: 480px;
-  }
-
-  .vl-body {
-    grid-template-columns: minmax(0, 1fr);
-    grid-template-rows: auto minmax(0, 1fr);
-  }
-
-  .vl-sidebar {
-    border-right: none;
-    border-bottom: 1px solid #E8E2D7;
-    height: auto;
-    max-height: 240px;
-  }
-
-  .vl-stage {
-    padding: 12px 10px;
+    border-radius: 10px;
   }
 
   .vl-topbar {
-    padding: 10px 12px;
+    grid-template-columns: auto 1fr auto;
+    padding: 5px 8px;
+    gap: 4px;
   }
 
-  .vl-brand-titulo {
-    font-size: 15px;
+  .vl-hide-xs,
+  .vl-zoom-grupo,
+  .vl-edge-arrow {
+    display: none;
   }
 
   .vl-modo-btn {
-    padding: 5px 10px;
-    font-size: 12px;
+    padding: 4px 7px;
+    font-size: 11px;
+  }
+
+  .vl-stage {
+    padding: 10px 8px 20px;
   }
 }
 

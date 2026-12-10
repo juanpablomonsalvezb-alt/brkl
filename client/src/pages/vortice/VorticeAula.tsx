@@ -281,6 +281,25 @@ export default function VorticeAula() {
       setFormatoEstudio("libro");
     }
   }, [formatoEstudio, libroMineduc]);
+
+  // Al abrir el Libro MINEDUC, colapsa el índice lateral del aula para dar foco total a la lectura
+  // y evita doble menú lateral. Restaura el estado previo al salir del visor.
+  const modoVisorMineduc = pasoSimple === "estudiar" && formatoEstudio === "libro_mineduc" && Boolean(libroMineduc);
+  const sidebarPrevioMineducRef = useRef<boolean | null>(null);
+  useEffect(() => {
+    if (modoVisorMineduc) {
+      setSidebarAbierto((prev) => {
+        if (sidebarPrevioMineducRef.current === null) {
+          sidebarPrevioMineducRef.current = prev;
+        }
+        return false;
+      });
+    } else if (sidebarPrevioMineducRef.current !== null) {
+      const previo = sidebarPrevioMineducRef.current;
+      sidebarPrevioMineducRef.current = null;
+      setSidebarAbierto(previo);
+    }
+  }, [modoVisorMineduc]);
   const [idxPractica, setIdxPractica] = useState(0);
   const [respPractica, setRespPractica] = useState<Record<string, PracticaRespuestaEstado>>({});
   const [nivelPistaPorEj, setNivelPistaPorEj] = useState<Record<string, 1 | 2 | 3>>({});
@@ -819,7 +838,7 @@ export default function VorticeAula() {
             </aside>
           )}
 
-          <main className="vx-aula-main">
+          <main className={`vx-aula-main ${modoVisorMineduc ? "modo-lector-mineduc" : ""}`}>
             {avisoBloqueo && (
               <div
                 className="vx-aula-card"
@@ -934,7 +953,9 @@ export default function VorticeAula() {
                   const siguienteEnModulo = posEnModulo >= 0 && posEnModulo + 1 < contenidosDelModulo.length
                     ? contenidosDelModulo[posEnModulo + 1]
                     : null;
-                  const modoLibroFoco = pasoSimple === "estudiar" && formatoEstudio === "libro";
+                  const modoLibroFoco =
+                    pasoSimple === "estudiar" && (formatoEstudio === "libro" || formatoEstudio === "libro_mineduc");
+                  if (modoVisorMineduc) return null;
                   return (
                     <div className={`vx-aula-cabecera ${modoLibroFoco ? "compacta" : ""}`}>
                       <div
