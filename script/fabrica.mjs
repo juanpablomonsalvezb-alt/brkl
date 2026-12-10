@@ -239,9 +239,9 @@ function main() {
     delete estado.oas[id].piezas[tipo];
   }
 
-  const usarPrepararClasico = paquete === 'clasico' && !op['sin-preparar'];
+  const usarOutroHorizontal = paquete === 'clasico' && !op['sin-preparar'];
   const outro = (lote.outro ?? path.join(homedir(), 'Downloads/outro_vortice_16x9.mp4')).replace(/^~(?=\/)/, homedir());
-  if (op.aplicar && usarPrepararClasico && !existsSync(outro)) throw new Salida(`Falta el outro: ${outro}. Indica lote.outro o usa --sin-preparar.`);
+  if (op.aplicar && usarOutroHorizontal && !existsSync(outro)) throw new Salida(`Falta el outro: ${outro}. Indica lote.outro o usa --sin-preparar.`);
 
   let respaldado = false;
   const cambiarLote = cambio => {
@@ -477,37 +477,30 @@ function main() {
     return 75;
   }
   if (espera) console.log('Quedan piezas en espera: repite el mismo comando más tarde.');
-  if (!usarPrepararClasico) {
-    if (paquete === 'completo') {
-      const resumen = path.join(salida, 'resumen-paquete.json');
-      escribir(resumen, json({
-        curso: lote.curso,
-        asignatura: lote.asignatura,
-        paquete,
-        actualizadoEn: new Date().toISOString(),
-        objetivos: objetivos.map(oa => ({
-          id: oa.id,
-          titulo: oa.titulo.join(' '),
-          piezas: estado.oas[oa.id]?.piezas ?? {},
-        })),
-      }));
-      console.log(`Resumen del paquete (2 videos verticales + 1 podcast + 3 infografías) guardado en ${resumen}`);
-    }
-    return 0;
-  }
+  if (op['sin-preparar']) return 0;
 
-  cambiarLote(actual => !actual.outro && (actual.outro = outro));
+  if (usarOutroHorizontal) {
+    cambiarLote(actual => !actual.outro && (actual.outro = outro));
+  }
   const preparar = spawnSync(process.execPath, [path.join(repo, 'script/preparar-lote-vortice.mjs'), path.resolve(rutaLote), salida], { stdio: 'inherit' });
   if (preparar.status !== 0) throw new Salida('Falló la preparación del lote.');
   const registro = path.join(salida, 'registro.json');
+  const prefijoTitulo = tipo => (tipo === 'podcast' ? 'Podcast | ' : tipo === 'video1' ? 'Parte 1 | ' : tipo === 'video2' ? 'Parte 2 | ' : '');
   const subir = Object.entries(leer(registro)).flatMap(([id, fila]) => Object.entries(fila.recursos)
     .filter(([, r]) => r.destino === 'youtube_no_listado' && r.estado === 'listo_para_subir')
-    .map(([tipo, r]) => [`${id} · ${tipo}`, `Archivo: ${r.archivo}`, `Miniatura: ${r.miniatura}`,
-      `Título: ${tipo === 'podcast' ? 'Podcast | ' : ''}${fila.titulo}`, 'Visibilidad: Oculto',
-      `Registrar: node script/preparar-lote-vortice.mjs ${rutaLote} --enlace ${id} ${tipo} https://youtu.be/<id>`].join('\n')));
+    .map(([tipo, r]) => [
+      `${id} · ${tipo}`,
+      'Canal YouTube: @barkleyonline1',
+      'Visibilidad: Oculto',
+      `Archivo: ${r.archivo}`,
+      `Miniatura: ${r.miniatura}`,
+      `Título: ${prefijoTitulo(tipo)}${fila.titulo}`,
+      `Registrar: node script/preparar-lote-vortice.mjs ${rutaLote} --enlace ${id} ${tipo} https://youtu.be/<id>`,
+    ].join('\n')));
   const lista = path.join(salida, 'subir-youtube.txt');
-  escribir(lista, subir.length ? `${subir.join('\n\n')}\n` : 'No hay piezas pendientes de subir.\n');
-  console.log(`Paso siguiente: sube a YouTube lo indicado en ${lista}, registra los enlaces, repite este comando y simula con:\nnode --import tsx script/publicar-media.ts --lote ${registro}`);
+  const cabeceraYt = '=== SUBIR COMO OCULTO AL CANAL OFICIAL DE YOUTUBE DE BARKLEY (@barkleyonline1) ===\n\n';
+  escribir(lista, subir.length ? `${cabeceraYt}${subir.join('\n\n')}\n` : 'No hay piezas pendientes de subir a YouTube.\n');
+  console.log(`Paso siguiente: sube como OCULTO al canal de YouTube de Barkley (@barkleyonline1) lo indicado en ${lista}, registra cada enlace y publica con:\nnode --import tsx script/publicar-media.ts --lote ${registro}`);
   return 0;
 }
 
