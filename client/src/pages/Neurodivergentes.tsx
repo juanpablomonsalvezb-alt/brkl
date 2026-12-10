@@ -4,11 +4,19 @@
  * (15-oct-2026). Regla de la guía: no prometer funciones sin validar. Por eso
  * las imágenes se rotulan como ilustración referencial y hay un bloque de límites.
  */
-import { useEffect, useState } from "react";
+import { useEffect } from "react";
 import { motion } from "framer-motion";
 import { ArrowUpRight, Check, AlertTriangle, ExternalLink } from "lucide-react";
 import { SiteHeader } from "@/components/SiteHeader";
 import { PRECIOS } from "@shared/precios";
+import {
+  BloqueConfianzaPie,
+  BloqueFaqGeo,
+  ResumenRespuestaGeo,
+  TEMA_NEURO,
+  TablaComparativaGeo,
+  type FaqItemGeo,
+} from "@/components/paginas-confianza/BloquesGeo";
 
 const NAVY = "#003366";
 const GOLD = "#FFC548";
@@ -185,7 +193,7 @@ const NO_CAMBIA = [
   ["Mismo valor", `${PRECIOS.escolar} al mes (${PRECIOS.escolarPagos}). Los apoyos no tienen costo adicional.`],
 ];
 
-const FAQS = [
+const FAQS: readonly FaqItemGeo[] = [
   { q: "¿Esto es una terapia o un tratamiento?", a: "No. Es un formato de estudio que se acomoda a cómo aprende tu hijo, no una terapia ni un tratamiento clínico. El acompañamiento profesional (psicopedagogo, terapeuta ocupacional, neurólogo) sigue siendo el de tu confianza; Barkley no lo reemplaza." },
   { q: "¿Rinde los mismos exámenes que el resto?", a: "Sí. El contenido es el temario oficial MINEDUC completo y la validación es la misma: Exámenes Libres. Se adapta la forma de aprender, nunca la exigencia académica ni el nivel del contenido." },
   { q: "¿Necesito un diagnóstico o un informe para matricular?", a: "No lo pedimos. En el formulario de inscripción puedes indicar el perfil de tu hijo, y la conversación con el asesor define qué apoyos activar." },
@@ -193,27 +201,6 @@ const FAQS = [
   { q: "¿Y si el diagnóstico de mi hijo es otro?", a: "Hoy esta página cubre TEA, dislexia y TDAH. Si el perfil es otro, por ejemplo discapacidad intelectual, sensorial o motriz, todavía no tenemos acomodaciones automáticas y preferimos decirlo antes de que te inscribas. Escríbenos y revisamos el caso." },
   { q: "¿Tengo que hacer de profesor en la casa?", a: "No. Tu rol es del entorno, no del contenido: armar un espacio de estudio cómodo, sostener las pausas y acompañar el checklist diario. Diseñar el material, adaptarlo y corregir es trabajo del equipo pedagógico de Barkley." },
 ];
-
-function Faq() {
-  const [open, setOpen] = useState<number | null>(0);
-  return (
-    <div style={{ maxWidth: 780, margin: "0 auto" }}>
-      {FAQS.map((f, i) => (
-        <div key={f.q} style={{ borderBottom: "1px solid #dfe6ef" }}>
-          <button
-            onClick={() => setOpen(open === i ? null : i)}
-            aria-expanded={open === i}
-            style={{ width: "100%", textAlign: "left", background: "none", border: "none", padding: "20px 0", cursor: "pointer", display: "flex", gap: 16, justifyContent: "space-between", fontFamily: FONT }}
-          >
-            <span style={{ fontSize: 17, fontWeight: 600, color: NAVY, lineHeight: 1.4 }}>{f.q}</span>
-            <span style={{ color: SLATE, fontSize: 22, lineHeight: 1 }}>{open === i ? "−" : "+"}</span>
-          </button>
-          {open === i && <p style={{ margin: "0 0 20px", fontSize: 15.5, lineHeight: 1.7 }}>{f.a}</p>}
-        </div>
-      ))}
-    </div>
-  );
-}
 
 const COMPARA = [
   { n: "TEA", ref: "#tea", c: "#2f6fd6", ve: "Orden previsible, pasos explícitos, lenguaje concreto y anticipación.", no: "Que la plataforma resuelve todas las necesidades sensoriales o de comunicación." },
@@ -224,7 +211,14 @@ const COMPARA = [
 export default function Neurodivergentes() {
   useEffect(() => {
     const prev = document.title;
-    document.title = "Cómo trabajamos con TEA, dislexia y TDAH — Barkley Instituto";
+    document.title = "Colegio online para TEA, TDAH y dislexia (2026) | Barkley";
+    const desc = document.querySelector('meta[name="description"]');
+    if (desc) {
+      desc.setAttribute(
+        "content",
+        "Cómo trabaja Barkley Instituto con estudiantes con TEA, dislexia y TDAH en Chile: secuencia de 5 pasos, 0 clases obligatorias por Zoom, mismo temario MINEDUC y sin recargo.",
+      );
+    }
     return () => {
       document.title = prev;
     };
@@ -242,7 +236,7 @@ export default function Neurodivergentes() {
               Para familias neurodivergentes
             </p>
             <h1 style={{ fontSize: "clamp(32px,5.4vw,54px)", fontWeight: 800, color: NAVY, margin: "0 0 20px", lineHeight: 1.15, textWrap: "balance" as any }}>
-              Cómo trabajamos con estudiantes con TEA, dislexia y TDAH
+              Colegio online para estudiantes con TEA, dislexia y TDAH (2026)
             </h1>
             <p style={{ fontSize: 18, color: TEXT, margin: "0 auto 32px", maxWidth: 680 }}>
               Muchas familias nos preguntan el <strong style={{ color: NAVY }}>cómo</strong>. Aquí lo explicamos paso a paso:
@@ -263,6 +257,17 @@ export default function Neurodivergentes() {
         </div>
       </section>
 
+      <ResumenRespuestaGeo
+        tema={TEMA_NEURO}
+        respuesta="Un colegio online para estudiantes con TEA, dislexia o TDAH en Chile adapta el entorno de aprendizaje sin recortar el currículum oficial del MINEDUC. En Barkley cada actividad sigue siempre los mismos 5 pasos previsibles, sin clases por Zoom ni recargos por apoyos."
+        puntosClave={[
+          { cifra: "3 perfiles", texto: "diseñados con criterios explícitos: TEA, dislexia y TDAH." },
+          { cifra: "5 pasos fijos", texto: "me ubico, comprendo, practico, compruebo y continúo." },
+          { cifra: "0 h Zoom", texto: "sin sobrecarga sensorial ni cámara obligatoria." },
+          { cifra: `${PRECIOS.escolar}/mes`, texto: "mismo arancel escolar, sin cobros extra por apoyos." },
+        ]}
+      />
+
       {/* SECUENCIA COMÚN */}
       <section style={{ padding: "70px 24px", background: "#fff" }}>
         <div style={{ maxWidth: 1100, margin: "0 auto" }}>
@@ -270,7 +275,7 @@ export default function Neurodivergentes() {
             <div style={{ textAlign: "center", marginBottom: 44 }}>
               <p style={{ fontSize: 14, fontWeight: 700, color: SLATE, textTransform: "uppercase", letterSpacing: "0.06em", margin: "0 0 12px" }}>La base común</p>
               <h2 style={{ fontSize: "clamp(26px,3.8vw,38px)", fontWeight: 700, color: NAVY, margin: "0 0 14px", lineHeight: 1.25 }}>
-                Una misma secuencia en cada actividad
+                ¿Cuál es la secuencia de 5 pasos en cada actividad?
               </h2>
               <p style={{ maxWidth: 640, margin: "0 auto" }}>
                 La consistencia reduce la incertidumbre. Por eso no hay tres plataformas separadas: hay una sola, con los apoyos que cada estudiante necesita.
@@ -357,33 +362,18 @@ export default function Neurodivergentes() {
       ))}
 
       {/* COMPARACIÓN PARA FAMILIAS */}
-      <section style={{ padding: "90px 24px", background: "#fafaf9" }}>
-        <div style={{ maxWidth: 1100, margin: "0 auto" }}>
-          <Reveal>
-            <div style={{ textAlign: "center", marginBottom: 44 }}>
-              <p style={{ fontSize: 14, fontWeight: 700, color: SLATE, textTransform: "uppercase", letterSpacing: "0.06em", margin: "0 0 12px" }}>De un vistazo</p>
-              <h2 style={{ fontSize: "clamp(26px,3.8vw,38px)", fontWeight: 700, color: NAVY, margin: 0, lineHeight: 1.25 }}>
-                Qué verás en la actividad, y qué no prometemos
-              </h2>
-            </div>
-          </Reveal>
-          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(290px, 1fr))", gap: 22 }}>
-            {COMPARA.map((c, i) => (
-              <Reveal key={c.n} delay={i * 0.08}>
-                <div style={{ background: "#fff", borderRadius: 16, padding: "28px 24px", height: "100%", boxShadow: "0 4px 20px rgba(0,0,0,0.06)" }}>
-                  <a href={c.ref} style={{ fontSize: 20, fontWeight: 800, color: c.c, textDecoration: "none" }}>{c.n}</a>
-                  <p style={{ fontSize: 12.5, fontWeight: 800, color: "#00875a", textTransform: "uppercase", letterSpacing: "0.05em", margin: "16px 0 4px", display: "flex", alignItems: "center", gap: 6 }}>
-                    <Check size={14} /> Cómo se refleja
-                  </p>
-                  <p style={{ fontSize: 14.5, margin: 0 }}>{c.ve}</p>
-                  <p style={{ fontSize: 12.5, fontWeight: 800, color: "#c0392b", textTransform: "uppercase", letterSpacing: "0.05em", margin: "16px 0 4px" }}>Qué no prometemos</p>
-                  <p style={{ fontSize: 14.5, margin: 0 }}>{c.no}</p>
-                </div>
-              </Reveal>
-            ))}
-          </div>
-        </div>
-      </section>
+      <TablaComparativaGeo
+        id="comparacion-perfiles"
+        etiqueta="De un vistazo"
+        titulo="¿Qué cambia por perfil y qué límites decimos de frente?"
+        intro="No prometemos funciones sin validar ni terapias clínicas. Esta tabla resume exactamente qué cambia en la actividad para TEA, dislexia y TDAH, y qué queda fuera del alcance de la plataforma."
+        columnas={["Perfil", "Prioridad en la actividad", "Cómo se refleja en Barkley", "Qué no prometemos"]}
+        filas={COMPARA.map((c) => {
+          const perfil = PERFILES.find((p) => p.nombre.startsWith(c.n))!;
+          return [c.n, perfil.prioridad, c.ve, c.no];
+        })}
+        tema={TEMA_NEURO}
+      />
 
       {/* LO QUE NO CAMBIA */}
       <section style={{ padding: "80px 24px", background: NAVY }}>
@@ -413,7 +403,7 @@ export default function Neurodivergentes() {
         <div style={{ maxWidth: 900, margin: "0 auto" }}>
           <Reveal>
             <p style={{ fontSize: 14, fontWeight: 700, color: SLATE, textTransform: "uppercase", letterSpacing: "0.06em", margin: "0 0 12px" }}>Un día posible</p>
-            <h2 style={{ fontSize: "clamp(26px,3.8vw,38px)", fontWeight: 700, color: NAVY, margin: "0 0 28px", lineHeight: 1.25 }}>Jornada sugerida: foco y pausa, sin horario rígido</h2>
+            <h2 style={{ fontSize: "clamp(26px,3.8vw,38px)", fontWeight: 700, color: NAVY, margin: "0 0 28px", lineHeight: 1.25 }}>¿Cómo es una jornada sugerida de estudio sin horario rígido?</h2>
           </Reveal>
           <div style={{ display: "flex", flexDirection: "column", gap: 1, background: "#dfe6ef", border: "1px solid #dfe6ef", borderRadius: 14, overflow: "hidden" }}>
             {JORNADA.map(([n, d, t]) => (
@@ -464,14 +454,28 @@ export default function Neurodivergentes() {
       </section>
 
       {/* PREGUNTAS FRECUENTES */}
-      <section style={{ padding: "90px 24px", background: "#fff" }}>
-        <div style={{ maxWidth: 900, margin: "0 auto" }}>
-          <Reveal>
-            <h2 style={{ fontSize: "clamp(26px,3.8vw,38px)", fontWeight: 700, color: NAVY, margin: "0 0 28px", lineHeight: 1.25, textAlign: "center" }}>Preguntas frecuentes</h2>
-            <Faq />
-          </Reveal>
-        </div>
-      </section>
+      <BloqueFaqGeo
+        schemaId="neurodivergentes"
+        titulo="¿Qué preguntan las familias sobre TEA, dislexia y TDAH en Barkley?"
+        intro="Aclaraciones directas sobre diagnóstico, combinación de perfiles, rol del apoderado y exámenes oficiales."
+        items={FAQS}
+        tema={TEMA_NEURO}
+      />
+
+      <BloqueConfianzaPie
+        tema={TEMA_NEURO}
+        fuentes={[
+          { etiqueta: "CAST · Universal Design for Learning Guidelines 3.0", href: "https://udlguidelines.cast.org/" },
+          { etiqueta: "Ley 21.545 (Ley TEA) · Biblioteca del Congreso Nacional", href: "https://www.bcn.cl/leychile/navegar?idNorma=1190123" },
+          { etiqueta: "TEACCH Autism Program · UNC Chapel Hill", href: "https://teacch.com/" },
+        ]}
+        relacionadas={[
+          { titulo: "Exámenes Libres Chile (2026) y resultados", href: "/examenes-libres-y-resultados" },
+          { titulo: "Colegio online sin Zoom: costos y ahorro", href: "/por-que-barkley" },
+          { titulo: "Cómo preparar Exámenes Libres y PAES", href: "/prepara-tus-examenes" },
+          { titulo: "Colegio online por región en Chile", href: "/colegio-online-chile/" },
+        ]}
+      />
 
       {/* TEXTO PARA FAMILIAS + AVISO */}
       <section style={{ padding: "80px 24px", background: "#fafaf9" }}>

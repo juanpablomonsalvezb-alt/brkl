@@ -42,7 +42,10 @@ function fijarIdentidad(args: { url: string; esHome: boolean }) {
   }
   if (!args.esHome) {
     document.head.querySelectorAll('script[type="application/ld+json"]').forEach((s) => {
-      if (/"@type"\s*:\s*"FAQPage"/.test(s.textContent || "")) s.remove();
+      if (s.getAttribute("data-page-faq") === "true") return;
+      if (s.getAttribute("data-home-faq") === "true" || /"@type"\s*:\s*"FAQPage"/.test(s.textContent || "")) {
+        s.remove();
+      }
     });
     // La imagen del hero de la home competía por ancho de banda con el LCP real de cada página.
     document.head.querySelectorAll('link[rel="preload"][as="image"]').forEach((l) => l.remove());

@@ -202,43 +202,48 @@ function esc(s: string): string {
 
 function generarHtmlRegion(r: RegionSeo, idx: number): string {
   const url = `https://www.barkleyinstituto.cl/colegio-online-chile/${r.slug}/`;
-  const title = `Colegio Online en ${r.nombreCorto} y Exámenes Libres 2027 | Barkley`;
-  const desc = `Colegio online 100 % asincrónico en ${r.nombre} (${r.capital} y comunas). Preparación oficial para Exámenes Libres MINEDUC 2027, de 1.º Básico a 4.º Medio, con mallas en PDF.`;
+  const title = `Colegio Online ${r.nombreCorto} (2027): Exámenes Libres`;
+  const desc = `Colegio online 100 % asincrónico en ${r.nombre} (${r.capital} y comunas). Preparación oficial para Exámenes Libres MINEDUC 2027, 1.º Básico a 4.º Medio, sin Zoom.`;
   const vecinas = [
     REGIONES[(idx - 1 + REGIONES.length) % REGIONES.length],
     REGIONES[(idx + 1) % REGIONES.length],
     REGIONES[(idx + 2) % REGIONES.length],
   ];
 
+  const faqsRegion = [
+    {
+      q: `¿Cómo funcionan los Exámenes Libres MINEDUC 2027 en ${r.nombreCorto}?`,
+      a: `La inscripción es gratuita a través del portal oficial de Ayuda MINEDUC. Según el domicilio declarado en ${r.nombreCorto}, la SECREDUC regional (${r.secreducCiudad}) asigna el establecimiento examinador más cercano para rendir las pruebas.`,
+    },
+    {
+      q: `¿Puedo estudiar en Barkley si vivo en ${r.comunas.slice(0, 3).join(", ")} u otra comuna de ${r.nombreCorto}?`,
+      a: `Sí. Barkley Instituto es 100 % online y asincrónico: los 12 cursos (1.º Básico a 4.º Medio), guías editoriales, libros MINEDUC y evaluaciones funcionan igual en todas las comunas de ${r.nombre}.`,
+    },
+    {
+      q: "¿Cuándo comienzan las clases y cuándo se rinden los Exámenes Libres 2027?",
+      a: "El año académico en Barkley comienza oficialmente el 1 de marzo de 2027. En el calendario MINEDUC, 4.º Medio y NEE rinden en septiembre (2.º período) y 1.º Básico a 3.º Medio en octubre (3.º período).",
+    },
+    {
+      q: `¿La certificación obtenida en ${r.nombreCorto} sirve para la PAES y universidades?`,
+      a: "Sí. Los certificados anuales y la Licencia de Enseñanza Media emitidos por el MINEDUC tienen plena validez legal en todo Chile y habilitan para rendir la PAES y postular a educación superior.",
+    },
+    {
+      q: "¿Cuál es la exigencia de aprobación en Barkley frente al MINEDUC?",
+      a: "El MINEDUC exige 60 % (nota 4,0) para aprobar el Examen Libre. En Barkley cada uno de los 4 módulos anuales se aprueba con 70 % o más (sistema Umbral™) para llegar con 10 puntos de respaldo al examen.",
+    },
+  ];
+
   const faqJson = JSON.stringify({
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: `¿Cómo funcionan los Exámenes Libres MINEDUC 2027 en ${r.nombreCorto}?`,
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: `La inscripción es gratuita a través del portal oficial de Ayuda MINEDUC. Según el domicilio declarado en ${r.nombreCorto}, la SECREDUC regional (${r.secreducCiudad}) asigna el establecimiento examinador más cercano para rendir las pruebas.`,
-        },
+    mainEntity: faqsRegion.map((f) => ({
+      "@type": "Question",
+      name: f.q,
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: f.a,
       },
-      {
-        "@type": "Question",
-        name: `¿Puedo estudiar en Barkley si vivo en ${r.comunas.slice(0, 3).join(", ")} u otra comuna de ${r.nombreCorto}?`,
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: `Sí. Barkley Instituto es 100 % online y asincrónico: el currículum, las guías editoriales, los videos, podcasts y evaluaciones funcionan exactamente igual en todas las comunas de ${r.nombre}.`,
-        },
-      },
-      {
-        "@type": "Question",
-        name: "¿Cuándo comienzan las clases y cuándo se rinden los Exámenes Libres 2027?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "El año académico en Barkley comienza oficialmente el 1 de marzo de 2027. En el calendario MINEDUC, 4.º Medio y NEE rinden en el 2.º período (septiembre) y 1.º Básico a 3.º Medio en el 3.º período (octubre).",
-        },
-      },
-    ],
+    })),
   });
 
   const breadcrumbJson = JSON.stringify({
@@ -309,6 +314,20 @@ function generarHtmlRegion(r: RegionSeo, idx: number): string {
     .faq b { display: block; color: #003366; font-size: 16px; margin-bottom: 6px; }
     .links-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
     .links-row a { background: #f3f4f6; color: #003366; text-decoration: none; font-weight: 600; font-size: 13.5px; padding: 8px 16px; border-radius: 999px; }
+    .geo-box { background: #F6F8FB; border: 1px solid #D3DBE8; border-left: 4px solid #003366; border-radius: 14px; padding: 20px 22px; margin: 0 0 28px; }
+    .geo-lbl { font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #003366; margin-bottom: 8px; }
+    .geo-list { list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 10px; margin-top: 12px; }
+    .geo-list li { background: #fff; border: 1px solid #D3DBE8; border-radius: 10px; padding: 10px 12px; font-size: 13.5px; line-height: 1.5; }
+    .geo-list strong { color: #003366; }
+    .tbl-wrap { overflow-x: auto; border: 1px solid #D3DBE8; border-radius: 12px; margin: 14px 0 24px; }
+    table { width: 100%; border-collapse: collapse; font-size: 14.5px; min-width: 540px; }
+    th { background: #003366; color: #fff; text-align: left; padding: 11px 14px; font-size: 12.5px; text-transform: uppercase; letter-spacing: 0.04em; }
+    td { padding: 11px 14px; border-top: 1px solid #e5e7eb; vertical-align: top; }
+    tr:nth-child(even) td { background: #F6F8FB; }
+    ol.pasos { padding-left: 20px; margin: 12px 0 22px; }
+    ol.pasos li { margin-bottom: 10px; font-size: 15.5px; }
+    .trust-box { background: #F6F8FB; border: 1px solid #D3DBE8; border-radius: 14px; padding: 18px 20px; margin-top: 32px; font-size: 14px; }
+    .trust-box a { color: #003366; font-weight: 600; }
     footer { background: #003366; color: rgba(255,255,255,0.78); text-align: center; padding: 24px; font-size: 13px; }
     footer a { color: #FFC548; text-decoration: none; }
   </style>
@@ -332,42 +351,80 @@ function generarHtmlRegion(r: RegionSeo, idx: number): string {
     </div>
   </header>
   <main>
-    <h2>Por qué familias de ${esc(r.nombreCorto)} eligen Barkley Instituto</h2>
+    <div class="geo-box">
+      <div class="geo-lbl">Respuesta directa</div>
+      <p style="margin-bottom: 0; color: #0B2545; font-weight: 500;">Un colegio online en ${esc(r.nombreCorto)} permite cursar de 1.º Básico a 4.º Medio desde casa y certificar el año mediante Exámenes Libres gratuitos del MINEDUC (sede asignada por SECREDUC ${esc(r.secreducCiudad)}). En Barkley el estudio es 100 % asincrónico, con 4 módulos por asignatura y exigencia del 70 % antes de avanzar.</p>
+      <ul class="geo-list">
+        <li><strong>12 cursos:</strong> de 1.º Básico a 4.º Medio con mallas 2027 en PDF.</li>
+        <li><strong>70 % vs. 60 %:</strong> dominio interno Umbral™ frente al mínimo MINEDUC.</li>
+        <li><strong>0 h Zoom:</strong> sin clases en vivo rígidas ni traslados en ${esc(r.capital)}.</li>
+        <li><strong>SECREDUC ${esc(r.secreducCiudad)}:</strong> asigna sede oficial gratuita según tu comuna.</li>
+      </ul>
+    </div>
+
+    <h2>¿Por qué familias de ${esc(r.nombreCorto)} eligen un colegio online asincrónico?</h2>
     <p>${esc(r.contextoLocal)}</p>
     <p>${esc(r.beneficioClave)}</p>
 
-    <h2>Cobertura en comunas de ${esc(r.nombreCorto)}</h2>
-    <p>Nuestra plataforma Vórtice funciona igual en toda la región, sin diferencia de precio ni de calidad académica:</p>
+    <h2>¿Qué comunas de ${esc(r.nombreCorto)} cubre Barkley Instituto?</h2>
+    <p>Nuestra plataforma Vórtice funciona igual en toda la ${esc(r.nombre)}, sin diferencia de precio ni de calidad académica entre la capital regional y sectores rurales:</p>
     <div class="chips">
       ${r.comunas.map((c) => `<span class="chip">${esc(c)}</span>`).join("")}
     </div>
 
+    <h2>¿Cómo funcionan los Exámenes Libres MINEDUC en ${esc(r.nombreCorto)}?</h2>
+    <p>La validación oficial de estudios es gratuita en el portal de Ayuda MINEDUC y se rinde una vez al año. La SECREDUC de ${esc(r.secreducCiudad)} asigna el establecimiento examinador más cercano al domicilio declarado en tu comuna.</p>
     <div class="callout">
-      <strong>Exámenes Libres MINEDUC en ${esc(r.nombreCorto)}:</strong> la inscripción es gratuita en el portal oficial de Ayuda MINEDUC. La Secretaría Ministerial de Educación (SECREDUC ${esc(r.secreducCiudad)}) asigna el establecimiento examinador más cercano al domicilio declarado en tu comuna.
+      <strong>Calendario de referencia:</strong> en Barkley el año escolar 2027 comienza el <strong>1 de marzo</strong>; en el MINEDUC, 4.º Medio y NEE rinden en septiembre y 1.º Básico a 3.º Medio en octubre.
     </div>
 
-    <h2>Planificación anual 2027 y exigencia real</h2>
-    <p>El año escolar 2027 en Barkley inicia oficialmente el <strong>1 de marzo</strong>. Cada asignatura se organiza en 4 módulos secuenciales que se desbloquean al aprobar la evaluación final del módulo con <strong>70 % o más</strong> (por sobre el 60 % exigido por el MINEDUC).</p>
+    <h2>¿Qué diferencia hay entre colegio presencial, colegio con Zoom y Barkley en ${esc(r.nombreCorto)}?</h2>
+    <p>Las tres alternativas conducen a certificación oficial en Chile, pero cambian en tiempo de traslado, exigencia por contenido y flexibilidad familiar.</p>
+    <div class="tbl-wrap">
+      <table>
+        <thead>
+          <tr><th>Criterio</th><th>Colegio presencial</th><th>Online con Zoom</th><th>Barkley (asincrónico)</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Horarios y traslados</strong></td><td>6-8 h + traslados en ${esc(r.capital)}</td><td>Horarios fijos frente a cámara</td><td>2-3 h diarias a tu ritmo (24/7)</td></tr>
+          <tr><td><strong>Exigencia de avance</strong></td><td>Avanza por calendario del curso</td><td>Avanza por calendario en vivo</td><td>70 % mínimo por módulo (Umbral™)</td></tr>
+          <tr><td><strong>Material escolar</strong></td><td>Textos físicos + útiles de marzo</td><td>Diapositivas en videollamada</td><td>410 guías + visor de textos MINEDUC</td></tr>
+          <tr><td><strong>Certificación oficial</strong></td><td>Establecimiento presencial</td><td>Exámenes Libres MINEDUC</td><td>Exámenes Libres MINEDUC (gratis)</td></tr>
+        </tbody>
+      </table>
+    </div>
 
-    <h2>Preguntas frecuentes en ${esc(r.nombreCorto)}</h2>
-    <div class="faq">
-      <b>¿Dónde rinde el Examen Libre un estudiante de ${esc(r.nombreCorto)}?</b>
-      <p>El MINEDUC asigna un establecimiento examinador dentro de la ${esc(r.nombre)} según el domicilio registrado al inscribir al estudiante. Todo el estudio anual ocurre desde casa en Barkley.</p>
-    </div>
-    <div class="faq">
-      <b>¿La certificación tiene validez en todo Chile?</b>
-      <p>Sí. Los certificados anuales y la Licencia de Enseñanza Media emitidos por el MINEDUC tienen plena validez legal en todo el país y permiten rendir la PAES.</p>
-    </div>
-    <div class="faq">
-      <b>¿Qué incluye la plataforma para 1.º Básico a 4.º Medio?</b>
-      <p>Libro Editorial interactivo (con Modo Día, Sepia y Noche), lectura en voz alta, videos, podcasts, infografías, práctica guiada con pistas y pruebas por módulo.</p>
-    </div>
+    <h2>¿Cuáles son los 4 pasos para estudiar y validar el año en ${esc(r.nombreCorto)}?</h2>
+    <p>El proceso anual combina preparación estructurada en casa con inscripción gratuita ante el Ministerio de Educación.</p>
+    <ol class="pasos">
+      <li><strong>Eliges tu curso (1.º Básico a 4.º Medio):</strong> accedes a las mallas 2027 ordenadas mes a mes en la plataforma Vórtice.</li>
+      <li><strong>Inscribes el Examen Libre en Ayuda MINEDUC:</strong> trámite 100 % gratuito donde declaras tu domicilio en ${esc(r.nombreCorto)}.</li>
+      <li><strong>Apruebas los 4 módulos con 70 % o más:</strong> estudias con guías, textos MINEDUC, práctica con pistas y evaluaciones por módulo.</li>
+      <li><strong>Rindes y certificas tu año:</strong> la SECREDUC ${esc(r.secreducCiudad)} informa sede y fechas; al aprobar con 60 % o más obtienes tu certificado oficial.</li>
+    </ol>
+
+    <h2>Preguntas frecuentes sobre colegio online en ${esc(r.nombreCorto)}</h2>
+    ${faqsRegion
+      .map(
+        (f) => `<div class="faq">
+      <b>${esc(f.q)}</b>
+      <p>${esc(f.a)}</p>
+    </div>`,
+      )
+      .join("\n    ")}
+
+    <aside class="trust-box" aria-label="Autoría y fuentes oficiales">
+      <p style="margin-bottom: 8px;"><strong>Revisado por:</strong> Dirección Académica de Barkley Instituto (Juan Pablo Monsálvez, Profesor de Estado UdeC) · <strong>Actualizado:</strong> diciembre de 2026.</p>
+      <p style="margin-bottom: 0;"><strong>Fuentes oficiales:</strong> <a href="https://www.ayudamineduc.cl/" target="_blank" rel="noopener noreferrer">Ayuda MINEDUC</a> · <a href="https://www.curriculumnacional.cl/" target="_blank" rel="noopener noreferrer">Currículum Nacional UCE</a> · <a href="https://www.bcn.cl/leychile/" target="_blank" rel="noopener noreferrer">Decreto Exento 2272 (BCN)</a></p>
+    </aside>
 
     <h2>Explora más recursos 2027</h2>
     <div class="links-row">
       <a href="/colegio-online-chile/">Todas las regiones de Chile</a>
+      <a href="/examenes-libres-y-resultados">Exámenes Libres y resultados (92 %)</a>
+      <a href="/prepara-tus-examenes">Cómo preparar Exámenes Libres</a>
+      <a href="/neurodivergentes">TEA, dislexia y TDAH</a>
       <a href="/mallas">Mallas Curriculares 2027</a>
-      <a href="/blog/fechas-examenes-libres-mineduc-2027/">Fechas Exámenes Libres 2027</a>
       ${vecinas.map((v) => `<a href="/colegio-online-chile/${v.slug}/">Colegio Online ${esc(v.nombreCorto)}</a>`).join("")}
     </div>
   </main>

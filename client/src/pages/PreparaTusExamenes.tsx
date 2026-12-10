@@ -17,6 +17,14 @@ import { useEffect, useMemo, useState } from "react";
 import { motion, useInView } from "framer-motion";
 import { useRef } from "react";
 import { Check, X, Clock, Calendar, Brain, ArrowRight } from "lucide-react";
+import {
+  BloqueConfianzaPie,
+  BloqueFaqGeo,
+  ResumenRespuestaGeo,
+  TEMA_CALIDO,
+  TablaComparativaGeo,
+  type FaqItemGeo,
+} from "@/components/paginas-confianza/BloquesGeo";
 
 const PAPER = "#FBF6EC";
 const PAPER_DEEP = "#F2E9D8";
@@ -254,54 +262,45 @@ function RecuperacionDemo() {
 }
 
 /* ─── FAQ ─────────────────────────────────────────────────────────────── */
-const FAQS = [
-  { q: "¿Cuál es la diferencia entre Exámenes Libres, PAES y una prueba global de colegio?", a: "Los Exámenes Libres validan tu nivel escolar completo ante el MINEDUC sin asistir a un colegio tradicional. La PAES es la prueba de acceso a la educación superior, aparte de la validación escolar. Una prueba global de colegio es una evaluación acumulativa interna, propia de cada establecimiento — no la define el Ministerio." },
-  { q: "¿Estas técnicas sirven para cualquiera de las tres?", a: "Sí. La evidencia sobre repetición espaciada y recuperación activa no depende del tipo de prueba — depende de cómo funciona la memoria. Lo que cambia entre Exámenes Libres, PAES y pruebas de colegio es el temario y el formato, no la forma de estudiar para retener." },
-  { q: "¿Cuántas semanas antes debería empezar?", a: "Idealmente 8. Con menos tiempo el plan se comprime a diagnóstico rápido y simulacros, que es mejor que nada pero deja menos margen para reforzar vacíos grandes." },
-  { q: "¿Esto reemplaza estudiar con un profesor o tutor?", a: "No. Es el método — cómo distribuir y practicar el estudio. Barkley aplica exactamente este mismo principio (repetición espaciada, dominio antes de avanzar) con un tutor real haciendo seguimiento, no solo una guía." },
+const FAQS: readonly FaqItemGeo[] = [
+  {
+    q: "¿Cuál es la diferencia entre Exámenes Libres, PAES y una prueba global de colegio?",
+    a: "Los Exámenes Libres validan tu nivel escolar completo ante el MINEDUC sin asistir a un colegio tradicional. La PAES es la prueba de acceso a la educación superior administrada por el DEMRE, aparte de la validación escolar. Una prueba global es una evaluación interna propia de cada colegio.",
+  },
+  {
+    q: "¿Estas técnicas sirven para Exámenes Libres, PAES y pruebas de colegio?",
+    a: "Sí. La evidencia científica sobre repetición espaciada y recuperación activa depende de cómo consolida recuerdos la memoria humana, no del tipo de examen. Lo que cambia entre cada prueba es el temario y el formato, no el método de estudio.",
+  },
+  {
+    q: "¿Cuántas semanas antes debería empezar a preparar los Exámenes Libres?",
+    a: "Lo ideal es planificar al menos 8 semanas de repaso estructurado después de cubrir el temario del año. Con menos de 4 semanas el plan se comprime a diagnóstico rápido, ataque de vacíos críticos y simulacros cronometrados.",
+  },
+  {
+    q: "¿Por qué releer y subrayar funcionan peor que practicar preguntas?",
+    a: "En la revisión de Dunlosky et al. (2013), releer y subrayar obtuvieron evidencia baja porque generan ilusión de dominio: el cerebro reconoce el texto al verlo, pero no entrena recuperarlo sin ayuda en el examen.",
+  },
+  {
+    q: "¿Cuánto tiempo diario conviene estudiar con repetición espaciada?",
+    a: "Dos bloques enfocados de 30 a 45 minutos al día con pausas reales rinden más que una maratón de 5 horas el día anterior. Espaciar las sesiones fuerza la recuperación en distintos días y fija el aprendizaje a largo plazo.",
+  },
+  {
+    q: "¿Esto reemplaza estudiar con una plataforma guiada o un tutor?",
+    a: "No: esta página enseña el método para distribuir y practicar tu estudio. Barkley aplica exactamente el mismo principio (recuperación activa, repaso espaciado y dominio al 70 % por módulo) sobre todo el currículum oficial del MINEDUC.",
+  },
 ];
-
-function Faq() {
-  const [open, setOpen] = useState<number | null>(0);
-  return (
-    <div>
-      {FAQS.map((f, i) => (
-        <div key={f.q} style={{ borderBottom: `1px solid ${RULE}` }}>
-          <button
-            onClick={() => setOpen(open === i ? null : i)}
-            style={{ width: "100%", textAlign: "left", background: "none", border: "none", padding: "20px 0", display: "flex", justifyContent: "space-between", alignItems: "center", gap: 16, cursor: "pointer" }}
-          >
-            <span style={{ fontFamily: DISPLAY, fontSize: 17, fontWeight: 500, color: INK }}>{f.q}</span>
-            <ArrowRight style={{ width: 16, height: 16, color: GOLD, flexShrink: 0, transform: open === i ? "rotate(90deg)" : "none", transition: "transform .2s" }} />
-          </button>
-          {open === i && (
-            <motion.p
-              initial={{ opacity: 0, y: -6 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.3 }}
-              style={{ margin: "0 0 24px", fontSize: 15.5, lineHeight: 1.8, color: INK_SOFT, maxWidth: 640 }}
-            >
-              {f.a}
-            </motion.p>
-          )}
-        </div>
-      ))}
-    </div>
-  );
-}
 
 /* ─── Página ─────────────────────────────────────────────────────────── */
 export default function PreparaTusExamenes() {
   useEffect(() => {
-    document.title = "Prepara tus Exámenes — Exámenes Libres, PAES y pruebas globales | Barkley";
+    document.title = "Cómo preparar Exámenes Libres y PAES (2026) | Barkley";
     const desc = document.querySelector('meta[name="description"]');
-    if (desc) desc.setAttribute("content", "Cuenta regresiva a fechas oficiales, generador de plan de estudio y técnicas con evidencia real (Dunlosky et al.) para Exámenes Libres MINEDUC, PAES y pruebas globales.");
+    if (desc) desc.setAttribute("content", "Guía y herramientas gratuitas para preparar Exámenes Libres MINEDUC y PAES 2026: cuenta regresiva, generador de plan por semanas y evidencia de Dunlosky et al.");
     const canonical = document.querySelector('link[rel="canonical"]');
     if (canonical) canonical.setAttribute("href", "https://www.barkleyinstituto.cl/prepara-tus-examenes");
     const ogUrl = document.querySelector('meta[property="og:url"]');
     if (ogUrl) ogUrl.setAttribute("content", "https://www.barkleyinstituto.cl/prepara-tus-examenes");
     const ogTitle = document.querySelector('meta[property="og:title"]');
-    if (ogTitle) ogTitle.setAttribute("content", "Prepara tus Exámenes — Exámenes Libres, PAES y pruebas globales | Barkley");
+    if (ogTitle) ogTitle.setAttribute("content", "Cómo preparar Exámenes Libres y PAES (2026) | Barkley");
 
     const id = "prepara-examenes-fonts";
     if (!document.getElementById(id)) {
@@ -332,25 +331,36 @@ export default function PreparaTusExamenes() {
             Exámenes Libres · PAES · Pruebas globales
           </p>
           <h1 style={{ fontFamily: DISPLAY, fontSize: "clamp(34px,6vw,58px)", fontWeight: 500, color: INK, margin: "0 0 20px", lineHeight: 1.08, letterSpacing: "-0.02em", fontVariationSettings: "'SOFT' 30" }}>
-            Prepárate con el método que la evidencia respalda, no con más horas la última semana
+            Cómo preparar Exámenes Libres MINEDUC y PAES (2026)
           </h1>
           <p style={{ fontSize: "clamp(16px,2vw,19px)", color: INK_SOFT, maxWidth: 620, margin: 0, lineHeight: 1.7 }}>
-            Cuenta regresiva a las fechas oficiales, un plan de estudio armado según el tiempo que te queda,
-            y una comparación en vivo entre releer y recuperar de memoria — la técnica con más respaldo
+            Cuenta regresiva a las fechas oficiales, un plan de estudio armado según las semanas que te quedan
+            y una demostración práctica entre releer y recuperar de memoria, la técnica con mayor respaldo
             científico real.
           </p>
         </div>
       </section>
 
-      <Section num="01" kicker="Cuánto tiempo te queda" title="Fechas oficiales, no estimaciones">
+      <ResumenRespuestaGeo
+        tema={TEMA_CALIDO}
+        respuesta="Preparar Exámenes Libres MINEDUC y la PAES de forma efectiva consiste en combinar diagnóstico temprano, recuperación activa y repetición espaciada durante al menos 8 semanas. Según Dunlosky et al. (2013), practicar preguntas de memoria supera ampliamente a releer o subrayar apuntes."
+        puntosClave={[
+          { cifra: "8 semanas", texto: "horizonte recomendado para cubrir diagnóstico, refuerzo y simulacros." },
+          { cifra: "2 técnicas top", texto: "recuperación activa y repetición espaciada (alta evidencia científica)." },
+          { cifra: "3 fechas 2026", texto: "Exámenes Libres (sep y oct) y PAES Regular (30 nov - 2 dic)." },
+          { cifra: "70 % dominio", texto: "exigencia por módulo en Barkley frente al 60 % mínimo MINEDUC." },
+        ]}
+      />
+
+      <Section num="01" kicker="Cuánto tiempo te queda" title="¿Cuándo son las fechas oficiales de Exámenes Libres y PAES 2026?">
         <CuentaRegresivaDemo />
       </Section>
 
-      <Section num="02" kicker="Tu plan, según tus semanas" title="Ajusta el tiempo y mira cómo cambia el plan">
+      <Section num="02" kicker="Tu plan, según tus semanas" title="¿Cómo armar un plan de estudio según cuántas semanas te quedan?">
         <PlanGeneradorDemo />
       </Section>
 
-      <Section num="03" kicker="Evidencia · Dunlosky et al. 2013" title="Pruébalo tú mismo: releer vs. recuperar">
+      <Section num="03" kicker="Evidencia · Dunlosky et al. 2013" title="¿Qué técnica retiene más: releer apuntes o recuperar de memoria?">
         <RecuperacionDemo />
       </Section>
 
@@ -358,7 +368,7 @@ export default function PreparaTusExamenes() {
       <section style={{ background: INK, color: PAPER, padding: "clamp(56px,9vw,96px) 24px" }}>
         <div style={{ maxWidth: 1080, margin: "0 auto" }}>
           <h2 style={{ fontFamily: DISPLAY, fontSize: "clamp(26px,4.2vw,42px)", fontWeight: 400, margin: "0 0 12px", lineHeight: 1.15, fontVariationSettings: "'SOFT' 30" }}>
-            Lo que dice la evidencia
+            ¿Qué técnicas de estudio funcionan mejor según la evidencia científica?
           </h2>
           <p style={{ color: "rgba(251,246,236,.62)", margin: "0 0 44px", maxWidth: 620, fontSize: 15.5 }}>
             Dunlosky et al. (2013), la revisión más citada sobre técnicas de estudio, analizó 10 técnicas comunes.
@@ -407,15 +417,44 @@ export default function PreparaTusExamenes() {
         </div>
       </section>
 
+      <TablaComparativaGeo
+        id="comparativa-tecnicas"
+        etiqueta="Resumen científico · Dunlosky et al. (2013)"
+        titulo="¿Cuál es la eficacia comparada de las 4 técnicas de estudio más usadas?"
+        intro="La revisión de Dunlosky et al. clasificó la utilidad real de las técnicas más comunes en alta, moderada o baja según resultados medidos en retención y rendimiento."
+        columnas={["Técnica de estudio", "Nivel de evidencia", "Por qué funciona o falla", "Cómo aplicarla"]}
+        filas={[
+          ["Recuperación activa (practice testing)", "Alta", "Obliga al cerebro a reconstruir la respuesta sin mirar el texto.", "Resolver preguntas y simulacros con el libro cerrado."],
+          ["Repetición espaciada (distributed practice)", "Alta", "Consolidar en varias sesiones separadas multiplica la retención.", "Repasar a los 2, 7 y 21 días en bloques cortos."],
+          ["Releer apuntes o capítulos", "Baja", "Produce familiaridad visual, no memoria recuperable en examen.", "Sustituir la segunda lectura por preguntas de autoevaluación."],
+          ["Subrayar o destacar texto", "Baja", "Actividad pasiva con impacto mínimo en pruebas de comprensión.", "Convertir cada idea clave en una pregunta de práctica."],
+        ]}
+        tema={TEMA_CALIDO}
+      />
+
       {/* FAQ */}
-      <section style={{ padding: "clamp(56px,9vw,104px) 24px", borderTop: `1px solid ${RULE}` }}>
-        <div style={{ maxWidth: 1080, margin: "0 auto" }}>
-          <h2 style={{ fontFamily: DISPLAY, fontSize: "clamp(26px,4.2vw,42px)", fontWeight: 400, margin: "0 0 36px", lineHeight: 1.15, fontVariationSettings: "'SOFT' 30" }}>
-            Preguntas frecuentes
-          </h2>
-          <Faq />
-        </div>
-      </section>
+      <BloqueFaqGeo
+        schemaId="prepara-tus-examenes"
+        titulo="¿Qué preguntas surgen al planificar Exámenes Libres y la PAES?"
+        intro="Respuestas concretas sobre tiempos de preparación, técnicas de memoria y diferencias entre cada examen oficial."
+        items={FAQS}
+        tema={TEMA_CALIDO}
+      />
+
+      <BloqueConfianzaPie
+        tema={TEMA_CALIDO}
+        fuentes={[
+          { etiqueta: "Dunlosky et al. (2013) · Psychological Science in the Public Interest", href: "https://journals.sagepub.com/doi/10.1177/1529100612453266" },
+          { etiqueta: "Calendario Exámenes Libres · Ayuda MINEDUC", href: "https://www.ayudamineduc.cl/" },
+          { etiqueta: "Calendario oficial PAES · DEMRE", href: "https://demre.cl/" },
+        ]}
+        relacionadas={[
+          { titulo: "Exámenes Libres Chile (2026): temarios y 92 % aprobación", href: "/examenes-libres-y-resultados" },
+          { titulo: "Colegio online sin Zoom: costos y ahorro", href: "/por-que-barkley" },
+          { titulo: "Colegio online para TEA, dislexia y TDAH", href: "/neurodivergentes" },
+          { titulo: "Terminar el colegio siendo adulto en Chile", href: "/blog/terminar-el-colegio-siendo-adulto" },
+        ]}
+      />
 
       {/* CTA */}
       <section style={{ background: PAPER_DEEP, padding: "clamp(52px,8vw,88px) 24px", borderTop: `1px solid ${RULE}` }}>

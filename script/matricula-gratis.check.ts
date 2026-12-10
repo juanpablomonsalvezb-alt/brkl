@@ -27,7 +27,7 @@ for (const archivo of archivos) {
   assert.doesNotMatch(sinDerecho, OFERTA, `${archivo}: sigue ofreciendo matrícula gratis`);
   if (luego !== texto) { cambiados++; assert.match(luego, /Matrícula(\*\*:)? \$30\.000/, archivo); }
 }
-assert.equal(cambiados, 5, "portada, neurodivergentes, reembolso, llms.txt y blog");
+assert.equal(cambiados, 4, "portada, reembolso, llms.txt y blog");
 assert.match(vencerMatriculaGratis(aplicarPrecios(readFileSync("client/public/prerendered/reembolso.html", "utf8")), despues),
   /Matrícula \$30\.000\. Quienes se inscribieron hasta el 31 de diciembre de 2026 no pagan matrícula\./);
 // Ningún otro archivo público menciona el plazo sin pasar por la función.

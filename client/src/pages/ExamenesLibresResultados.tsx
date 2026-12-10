@@ -14,6 +14,40 @@ import {
 import {
   C, FONT_DISPLAY, FONT_UI, Insignia, MicroCta, Pestanas, RENGLONES, Reveal, Seccion, TABULAR, idPanel, tarjeta, useEnVista, usePageMeta,
 } from "@/components/paginas-confianza/ui";
+import {
+  BloqueConfianzaPie,
+  BloqueFaqGeo,
+  ResumenRespuestaGeo,
+  TablaComparativaGeo,
+  type FaqItemGeo,
+} from "@/components/paginas-confianza/BloquesGeo";
+
+const FAQS_EXAMENES: readonly FaqItemGeo[] = [
+  {
+    q: "¿Qué son los Exámenes Libres en Chile y quién los valida?",
+    a: "Los Exámenes Libres (Validación de Estudios) son evaluaciones oficiales y gratuitas administradas por el Ministerio de Educación de Chile (MINEDUC). Permiten certificar cualquier curso de 1.º Básico a 4.º Medio con el mismo certificado oficial que un colegio tradicional.",
+  },
+  {
+    q: "¿Cuál es el porcentaje mínimo para aprobar un Examen Libre ante el MINEDUC?",
+    a: "El MINEDUC exige un 60 % de logro (nota 4,0) para aprobar cada asignatura rendida. En Barkley entrenamos todo el año con exigencia Umbral™ del 70 % por módulo, lo que entrega 10 puntos de colchón antes del examen oficial.",
+  },
+  {
+    q: "¿Cuántos estudiantes de Barkley aprueban sus Exámenes Libres?",
+    a: "El promedio histórico de aprobación entre los inscritos en Barkley es de 92 % (92,2 % exacto en el trienio 2023-2025: 90,8 % en 2023, 92,4 % en 2024 y 93,5 % en 2025).",
+  },
+  {
+    q: "¿Qué asignaturas evalúa el MINEDUC según el curso?",
+    a: "De 1.º a 4.º Básico se rinden Lenguaje, Matemática, Ciencias Naturales e Historia. Desde 5.º Básico a 2.º Medio se suma Inglés, y en 3.º y 4.º Medio se rinden Lengua y Literatura, Matemática, Educación Ciudadana, Filosofía, Ciencias para la Ciudadanía e Inglés.",
+  },
+  {
+    q: "¿El certificado de Exámenes Libres sirve para rendir la PAES y entrar a la universidad?",
+    a: "Sí. La Licencia de Enseñanza Media obtenida por Validación de Estudios ante el MINEDUC tiene validez legal en todo Chile y habilita para rendir la PAES y postular a universidades, institutos profesionales y CFT.",
+  },
+  {
+    q: "¿Cuánto cuesta inscribirse a los Exámenes Libres en el MINEDUC?",
+    a: "La inscripción oficial en el portal de Ayuda MINEDUC es 100 % gratuita. En Barkley pagas solo por la plataforma de estudio, los 12 cursos alineados al temario oficial, las evaluaciones formativas al 70 % y el acompañamiento durante el año.",
+  },
+];
 
 const BASE_NIVELES = "niveles";
 const ESTILO_RESPONSIVO = `
@@ -70,7 +104,7 @@ function Hero() {
               Aprobar con tranquilidad es consecuencia de entrenar con un estándar superior
             </p>
             <h1 style={{ fontFamily: FONT_DISPLAY, fontSize: "clamp(27px,4.5vw,48px)", fontWeight: 500, lineHeight: 1.08, letterSpacing: "-0.02em", color: "#fff", margin: "0 0 20px", textWrap: "balance" as React.CSSProperties["textWrap"] }}>
-              92 % de aprobación promedio en Exámenes Libres (2023–2025) y contenidos 100 % alineados a los temarios del MINEDUC.
+              Exámenes Libres en Chile (2026): temarios MINEDUC y 92 % de aprobación
             </h1>
             <p style={{ fontFamily: FONT_UI, fontSize: "clamp(16px,1.9vw,19px)", lineHeight: 1.65, color: "#cfe0f5", margin: "0 0 26px", maxWidth: 560 }}>
               Del total de estudiantes que se inscriben en Barkley, un <strong style={{ color: "#fff" }}>92 % promedio aprueba sus Exámenes Libres</strong> ({pct1(RESULTADOS[0].valor)} % en 2023, {pct1(RESULTADOS[1].valor)} % en 2024 y {pct1(RESULTADOS[2].valor)} % en 2025).
@@ -181,8 +215,8 @@ function Simulador() {
 function Escaner() {
   return (
     <Seccion
-      id="escaner" numero="01" etiqueta="Resultado y causa" titulo={`El Ministerio pide ${EXIGENCIA_MINEDUC} %. Barkley entrena todo el año al ${EXIGENCIA_UMBRAL} %.`}
-      intro={`Dos métricas distintas: cuántos inscritos aprueban (el resultado) y cuánta exigencia se practica durante el año (la causa). Ese colchón de +${COLCHON} puntos es lo que explica el resultado.`}
+      id="escaner" numero="01" etiqueta="Resultado y causa" titulo={`¿Por qué aprueba el ${PROMEDIO_APROBACION} % en Exámenes Libres con exigencia del ${EXIGENCIA_UMBRAL} %?`}
+      intro={`Porque el MINEDUC exige ${EXIGENCIA_MINEDUC} % para aprobar el examen final y en Barkley entrenamos todo el año al ${EXIGENCIA_UMBRAL} % en cada módulo. Ese colchón de +${COLCHON} puntos impide arrastrar vacíos hasta octubre.`}
     >
       <Reveal>
         <div className="bk-doble"><Historico /><Simulador /></div>
@@ -199,8 +233,8 @@ function Explorador() {
   const nivel = NIVELES_TEMARIO.find((n) => n.id === id)!;
   return (
     <Seccion
-      id="temarios" numero="02" etiqueta="Apego curricular" fondo="papel" titulo="Qué evalúa el MINEDUC en tu curso, y cómo lo cubre Barkley"
-      intro="Elige el ciclo. Barkley se concentra en lo que sí evalúa el Examen Libre (Validación de Estudios del MINEDUC)."
+      id="temarios" numero="02" etiqueta="Apego curricular" fondo="papel" titulo="¿Qué evalúa el MINEDUC en Exámenes Libres por cada curso?"
+      intro="El MINEDUC publica temarios oficiales por nivel desde 1.º Básico hasta 4.º Medio (4 a 6 asignaturas según ciclo). Elige tu ciclo para ver las asignaturas oficiales y cómo las cubre Barkley."
     >
       <Reveal>
         <Pestanas
@@ -237,8 +271,8 @@ function RutaFases() {
   const fase = FASES[i];
   return (
     <Seccion
-      id="ruta" numero="03" etiqueta="Del temario al examen" titulo="Cuatro pasos hasta el día del examen"
-      intro="Cuatro pasos que acompañan al alumno todo el año, desde el temario oficial hasta el día del examen."
+      id="ruta" numero="04" etiqueta="Del temario al examen" titulo="¿Cuáles son los 4 pasos para rendir Exámenes Libres en Chile?"
+      intro="Preparar y aprobar los Exámenes Libres sigue 4 pasos concretos durante el año: diagnóstico inicial, estudio modular al 70 %, simulacros con formato oficial y rendición ante el establecimiento asignado por el MINEDUC."
     >
       <Reveal>
         <ol className="bk-fases-rail" style={{ listStyle: "none", margin: 0, padding: 0, counterReset: "fase" }}>
@@ -314,8 +348,8 @@ function CierreCta() {
 
 export default function ExamenesLibresResultados() {
   usePageMeta(
-    "Exámenes Libres: 92 % de aprobación y temarios MINEDUC | Barkley",
-    "92 % de aprobación promedio en Exámenes Libres (2023–2025), exigencia Umbral™ del 70 % frente al 60 % del MINEDUC y apego a los temarios oficiales por ciclo.",
+    "Exámenes Libres Chile (2026): 92 % aprobación | Barkley",
+    "Exámenes Libres MINEDUC en Chile (2026): 92 % de aprobación promedio (2023-2025), exigencia Umbral™ del 70 % frente al 60 % oficial y temarios por ciclo.",
     "/examenes-libres-y-resultados",
   );
   return (
@@ -324,9 +358,52 @@ export default function ExamenesLibresResultados() {
       <SiteHeader overlay={false} />
       <main>
         <Hero />
+        <ResumenRespuestaGeo
+          respuesta="Los Exámenes Libres en Chile son la evaluación oficial y gratuita del MINEDUC para validar de 1.º Básico a 4.º Medio sin asistir a un colegio presencial. En Barkley, el 92 % promedio de los inscritos aprueba sus exámenes (trienio 2023-2025) entrenando cada módulo al 70 % de exigencia frente al 60 % oficial."
+          puntosClave={[
+            { cifra: "92 %", texto: "aprobación promedio en Exámenes Libres (2023-2025)." },
+            { cifra: "70 % vs. 60 %", texto: "exigencia interna Umbral™ frente al mínimo MINEDUC." },
+            { cifra: "12 cursos", texto: "cubiertos de 1.º Básico a 4.º Medio con 410 guías alineadas a la UCE." },
+            { cifra: "$0 MINEDUC", texto: "la inscripción al examen oficial es gratuita en Ayuda MINEDUC." },
+          ]}
+        />
         <Escaner />
         <Explorador />
+        <TablaComparativaGeo
+          id="comparativa"
+          numero="03"
+          etiqueta="Comparación directa"
+          titulo="¿Cómo se compara estudiar solo, en colegio con Zoom o en Barkley?"
+          intro="Las tres vías llevan al mismo examen oficial del MINEDUC, pero cambian radicalmente en exigencia diaria, flexibilidad horaria y seguimiento por objetivo de aprendizaje."
+          columnas={["Criterio", "Estudiar por tu cuenta", "Colegio online con Zoom", "Barkley (100 % asincrónico)"]}
+          filas={[
+            ["Exigencia por contenido", "Sin umbral fijo antes de octubre", "Avanza por calendario grupal", "70 % mínimo por módulo (Umbral™)"],
+            ["Horarios diarios", "Flexible, pero sin estructura semanal", "Clases fijas frente a cámara", "100 % asincrónico, a tu ritmo"],
+            ["Material alineado al temario UCE", "Búsqueda manual de libros y guías", "Guías o presentaciones del profesor", "410 guías + visor de libros MINEDUC"],
+            ["Seguimiento de avance", "Depende 100 % del apoderado", "Asistencia a videollamadas", "Avance real por OA y simulacros"],
+          ]}
+          nota="La certificación oficial en todos los casos la emite exclusivamente el Ministerio de Educación de Chile tras aprobar el examen."
+        />
         <RutaFases />
+        <BloqueFaqGeo
+          schemaId="examenes-libres"
+          titulo="¿Qué preguntan más las familias sobre Exámenes Libres en Chile?"
+          intro="Respuestas breves y directas sobre validez legal, porcentajes de exigencia, asignaturas evaluadas e inscripción oficial."
+          items={FAQS_EXAMENES}
+        />
+        <BloqueConfianzaPie
+          fuentes={[
+            { etiqueta: "Portal oficial Ayuda MINEDUC (Validación de Estudios)", href: "https://www.ayudamineduc.cl/" },
+            { etiqueta: "Temarios oficiales UCE · Currículum Nacional", href: "https://www.curriculumnacional.cl/" },
+            { etiqueta: "Decreto Exento 2272 (Biblioteca del Congreso Nacional)", href: "https://www.bcn.cl/leychile/" },
+          ]}
+          relacionadas={[
+            { titulo: "Cómo preparar Exámenes Libres y PAES (2026)", href: "/prepara-tus-examenes" },
+            { titulo: "Colegio online sin Zoom: costos y ahorro", href: "/por-que-barkley" },
+            { titulo: "Colegio online para TEA, dislexia y TDAH", href: "/neurodivergentes" },
+            { titulo: "Colegio online por región en Chile", href: "/colegio-online-chile/" },
+          ]}
+        />
         <CierreCta />
       </main>
     </div>
