@@ -282,24 +282,7 @@ export default function VorticeAula() {
     }
   }, [formatoEstudio, libroMineduc]);
 
-  // Al abrir el Libro MINEDUC, colapsa el índice lateral del aula para dar foco total a la lectura
-  // y evita doble menú lateral. Restaura el estado previo al salir del visor.
   const modoVisorMineduc = pasoSimple === "estudiar" && formatoEstudio === "libro_mineduc" && Boolean(libroMineduc);
-  const sidebarPrevioMineducRef = useRef<boolean | null>(null);
-  useEffect(() => {
-    if (modoVisorMineduc) {
-      setSidebarAbierto((prev) => {
-        if (sidebarPrevioMineducRef.current === null) {
-          sidebarPrevioMineducRef.current = prev;
-        }
-        return false;
-      });
-    } else if (sidebarPrevioMineducRef.current !== null) {
-      const previo = sidebarPrevioMineducRef.current;
-      sidebarPrevioMineducRef.current = null;
-      setSidebarAbierto(previo);
-    }
-  }, [modoVisorMineduc]);
   const [idxPractica, setIdxPractica] = useState(0);
   const [respPractica, setRespPractica] = useState<Record<string, PracticaRespuestaEstado>>({});
   const [nivelPistaPorEj, setNivelPistaPorEj] = useState<Record<string, 1 | 2 | 3>>({});
@@ -1153,6 +1136,7 @@ export default function VorticeAula() {
                           desfase={libroMineduc.libro.desfase}
                           subtemas={libroMineduc.rango.subtemas}
                           unidades={libroMineduc.libro.unidades}
+                          onCerrar={() => setFormatoEstudio("libro")}
                         />
                       </Suspense>
                     )}

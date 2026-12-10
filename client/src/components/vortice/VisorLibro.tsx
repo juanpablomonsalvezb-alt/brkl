@@ -1,10 +1,13 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import {
+  ArrowLeft,
   ChevronLeft,
   ChevronRight,
   List,
   Maximize2,
   Minimize2,
+  MoveHorizontal,
+  RectangleVertical,
   RotateCcw,
   X,
   ZoomIn,
@@ -42,6 +45,8 @@ export interface VisorLibroProps {
   subtemas?: SubtemaLibro[];
   /** Unidades completas del tomo (para el modo "Libro completo"). */
   unidades?: UnidadIndiceLibro[];
+  /** Callback para cerrar el lector a pantalla completa y volver al aula. */
+  onCerrar?: () => void;
 }
 
 function CargadorLibro({
@@ -77,6 +82,8 @@ function PdfCanvasPage({
   desfase,
   escala,
   anchoBase,
+  altoBase,
+  ajuste,
   maxPag,
 }: {
   pdfDoc: PDFDocumentProxy;
@@ -84,6 +91,8 @@ function PdfCanvasPage({
   desfase: number;
   escala: number;
   anchoBase: number;
+  altoBase: number;
+  ajuste: "pagina" | "ancho";
   maxPag: number;
 }) {
   const canvasRef = useRef<HTMLCanvasElement | null>(null);
@@ -106,7 +115,10 @@ function PdfCanvasPage({
       .then((page) => {
         if (cancelado || !canvasRef.current) return;
         const baseViewport = page.getViewport({ scale: 1 });
-        const fitScale = (anchoBase / baseViewport.width) * escala;
+        const escalaAncho = anchoBase / baseViewport.width;
+        const escalaAlto = altoBase / baseViewport.height;
+        const baseScale = ajuste === "pagina" ? Math.min(escalaAncho, escalaAlto) : escalaAncho;
+        const fitScale = baseScale * escala;
         const dpr = Math.min(window.devicePixelRatio || 1, 2);
         const viewport = page.getViewport({ scale: fitScale });
         const hiDpiViewport = page.getViewport({ scale: fitScale * dpr });
@@ -150,7 +162,7 @@ function PdfCanvasPage({
         // Ignorar cancelación limpia
       }
     };
-  }, [pdfDoc, paginaImpresa, desfase, escala, anchoBase, maxPag]);
+  }, [pdfDoc, paginaImpresa, desfase, escala, anchoBase, altoBase, ajuste, maxPag]);
 
   return (
     <div className={`vl-page-frame ${!yaPintoAlguna ? "vl-page-inicial" : ""}`}>
@@ -250,6 +262,7 @@ export default function VisorLibro({
   desfase,
   subtemas = [],
   unidades = [],
+  onCerrar,
 }: VisorLibroProps) {
   const shellRef = useRef<HTMLDivElement | null>(null);
   const stageRef = useRef<HTMLDivElement | null>(null);
@@ -260,6 +273,7 @@ export default function VisorLibro({
   const [errorDoc, setErrorDoc] = useState<string | null>(null);
 
   const [modo, setModo] = useState<"leccion" | "completo">("leccion");
+  const [ajuste, setAjuste] = useState<"pagina" | "ancho">("pagina");
   const [paginaActual, setPaginaActual] = useState<number>(paginaInicial);
   const [inputPag, setInputPag] = useState<string>(String(paginaInicial));
   const [zoom, setZoom] = useState<number>(1);
@@ -268,7 +282,20 @@ export default function VisorLibro({
   const [tabPanel, setTabPanel] = useState<"indice" | "miniaturas">("indice");
   const [pantallaCompleta, setPantallaCompleta] = useState<boolean>(false);
   const [animDir, setAnimDir] = useState<"next" | "prev" | null>(null);
-  const [anchoContenedor, setAnchoContenedor] = useState<number>(980);
+  const [tamEscenario, setTamEscenario] = useState<{ ancho: number; alto: number }>(() => ({
+    ancho: typeof window !== "undefined" ? window.innerWidth : 1200,
+    alto: typeof window !== "undefined" ? Math.max(480, window.innerHeight - 44) : 760,
+  }));
+
+  // Bloquea el scroll del documento de fondo mientras el lector está a pantalla total.
+  useEffect(() => {
+    if (!onCerrar) return;
+    const prevOverflow = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    return () => {
+      document.body.style.overflow = prevOverflow;
+    };
+  }, [onCerrar]);
 
   // Al cambiar de lección (props), reubicar automáticamente al inicio del nuevo OA.
   useEffect(() => {
@@ -278,13 +305,16 @@ export default function VisorLibro({
     setPanelAbierto(false);
   }, [paginaInicial, paginaFinal, pdfUrl]);
 
-  // Medición en vivo del ancho real del escenario (incluye colapso/apertura del sidebar del aula).
+  // Medición en vivo de ancho y alto reales del escenario de lectura.
   useEffect(() => {
     const el = stageRef.current;
     if (!el) return;
     const actualizar = () => {
       if (stageRef.current) {
-        setAnchoContenedor(stageRef.current.clientWidth);
+        setTamEscenario({
+          ancho: stageRef.current.clientWidth,
+          alto: stageRef.current.clientHeight,
+        });
       }
     };
     actualizar();
@@ -399,13 +429,17 @@ export default function VisorLibro({
         setZoom((z) => Math.min(2.0, +(z + 0.15).toFixed(2)));
       } else if (e.key === "-") {
         setZoom((z) => Math.max(0.7, +(z - 0.15).toFixed(2)));
-      } else if (e.key === "Escape" && panelAbierto) {
-        setPanelAbierto(false);
+      } else if (e.key === "Escape") {
+        if (panelAbierto) {
+          setPanelAbierto(false);
+        } else if (!document.fullscreenElement && onCerrar) {
+          onCerrar();
+        }
       }
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, [siguiente, anterior, panelAbierto]);
+  }, [siguiente, anterior, panelAbierto, onCerrar]);
 
   const alternarModo = (nuevo: "leccion" | "completo") => {
     setModo(nuevo);
@@ -451,24 +485,44 @@ export default function VisorLibro({
     return arr;
   }, [modo, paginaInicial, paginaFinal, paginaActual, paginasImpresas]);
 
-  // Página grande y legible por defecto: ocupa cómodamente el espacio central sin encogerse.
+  // Ajuste inteligente: "pagina" encaja la hoja completa sin cortar; "ancho" maximiza tamaño de letra.
   const anchoBasePagina = useMemo(() => {
-    const esMovil = anchoContenedor < 640;
-    const margenLateral = esMovil ? 16 : 112;
-    const libre = Math.max(290, anchoContenedor - margenLateral);
-    const tope = pantallaCompleta ? 1040 : 900;
+    const esMovil = tamEscenario.ancho < 640;
+    const margenLateral = esMovil ? 16 : 120;
+    const libre = Math.max(290, tamEscenario.ancho - margenLateral);
+    const tope = ajuste === "ancho" ? (pantallaCompleta ? 1080 : 960) : 1120;
     return Math.min(tope, libre);
-  }, [anchoContenedor, pantallaCompleta]);
+  }, [tamEscenario.ancho, pantallaCompleta, ajuste]);
+
+  const altoBasePagina = useMemo(() => {
+    return Math.max(360, tamEscenario.alto - 28);
+  }, [tamEscenario.alto]);
 
   return (
     <section
       ref={shellRef}
-      className="vl-shell"
+      className={`vl-shell ${onCerrar ? "vl-overlay-total" : ""}`}
       aria-label={`Visor de ${titulo}`}
     >
-      {/* Una sola barra ultra-limpia: Índice + Alcance | Paginación | Zoom + Pantalla completa */}
+      {/* Una sola barra superior para toda la pantalla: Volver + Índice + Alcance | Paginación | Ajuste + Zoom + Pantalla completa */}
       <header className="vl-topbar">
         <div className="vl-topbar-izq">
+          {onCerrar && (
+            <>
+              <button
+                type="button"
+                className="vl-btn vl-btn-volver"
+                onClick={onCerrar}
+                aria-label="Volver al aula"
+                title="Volver al aula (Esc)"
+              >
+                <ArrowLeft size={15} />
+                <span>Volver</span>
+              </button>
+              <span className="vl-sep" aria-hidden="true" />
+            </>
+          )}
+
           <button
             type="button"
             className={`vl-btn vl-btn-ghost ${panelAbierto ? "activo" : ""}`}
@@ -550,6 +604,20 @@ export default function VisorLibro({
         </form>
 
         <div className="vl-topbar-der">
+          <button
+            type="button"
+            className="vl-btn vl-btn-ghost vl-hide-xs"
+            onClick={() => {
+              setAjuste((a) => (a === "pagina" ? "ancho" : "pagina"));
+              setZoom(1);
+            }}
+            aria-label={ajuste === "pagina" ? "Ajustar al ancho de lectura" : "Ver página entera"}
+            title={ajuste === "pagina" ? "Cambiar a ajustar al ancho" : "Cambiar a página entera"}
+          >
+            {ajuste === "pagina" ? <MoveHorizontal size={15} /> : <RectangleVertical size={15} />}
+            <span className="vl-hide-sm">{ajuste === "pagina" ? "Ajustar ancho" : "Página entera"}</span>
+          </button>
+
           <div className="vl-zoom-grupo">
             <button
               type="button"
@@ -826,6 +894,8 @@ export default function VisorLibro({
                 desfase={desfase}
                 escala={zoom}
                 anchoBase={anchoBasePagina}
+                altoBase={altoBasePagina}
+                ajuste={ajuste}
                 maxPag={maxPag}
               />
             </div>
