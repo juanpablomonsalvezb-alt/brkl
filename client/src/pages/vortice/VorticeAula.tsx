@@ -1130,7 +1130,17 @@ export default function VorticeAula() {
                     )}
 
                     {formatoEstudio === "libro_mineduc" && libroMineduc && libroMineduc.pdfUrlEfectiva && (
-                      <Suspense fallback={<div className="vx-aula-card">Cargando visor del libro...</div>}>
+                      <Suspense
+                        fallback={
+                          <div className="vx-visor-cargando" role="status" aria-live="polite">
+                            <span className="vx-visor-spinner" aria-hidden="true" />
+                            <p className="vx-visor-cargando-titulo">Cargando libro MINEDUC...</p>
+                            <p className="vx-visor-cargando-desc">
+                              Preparando la página {libroMineduc.rango.desde} de tu lección.
+                            </p>
+                          </div>
+                        }
+                      >
                         <VisorLibro
                           pdfUrl={libroMineduc.pdfUrlEfectiva}
                           titulo={libroMineduc.libro.titulo}

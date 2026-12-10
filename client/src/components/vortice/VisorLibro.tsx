@@ -44,21 +44,51 @@ export interface VisorLibroProps {
   unidades?: UnidadIndiceLibro[];
 }
 
+function CargadorLibro({
+  mensaje,
+  detalle,
+  compacto = false,
+}: {
+  mensaje: string;
+  detalle?: string;
+  compacto?: boolean;
+}) {
+  return (
+    <div className={`vl-loader ${compacto ? "compacto" : ""}`} role="status" aria-live="polite">
+      <div className="vl-loader-book" aria-hidden="true">
+        <span className="vl-loader-cover izq" />
+        <span className="vl-loader-cover der" />
+        <span className="vl-loader-page p1" />
+        <span className="vl-loader-page p2" />
+        <span className="vl-loader-page p3" />
+      </div>
+      <p className="vl-loader-titulo">{mensaje}</p>
+      {detalle && <p className="vl-loader-detalle">{detalle}</p>}
+      <div className="vl-loader-bar" aria-hidden="true">
+        <span className="vl-loader-bar-indet" />
+      </div>
+    </div>
+  );
+}
+
 function PdfCanvasPage({
   pdfDoc,
   paginaImpresa,
   desfase,
   escala,
   anchoBase,
+  maxPag,
 }: {
   pdfDoc: PDFDocumentProxy;
   paginaImpresa: number;
   desfase: number;
   escala: number;
   anchoBase: number;
+  maxPag: number;
 }) {
   const canvasRef = useRef<HTMLCanvasElement | null>(null);
   const [cargandoPag, setCargandoPag] = useState(true);
+  const [yaPintoAlguna, setYaPintoAlguna] = useState(false);
 
   useEffect(() => {
     let cancelado = false;
@@ -92,7 +122,16 @@ function PdfCanvasPage({
 
         renderTask = page.render({ canvasContext: ctx, viewport: hiDpiViewport, canvas });
         return renderTask.promise.then(() => {
-          if (!cancelado) setCargandoPag(false);
+          if (!cancelado) {
+            setCargandoPag(false);
+            setYaPintoAlguna(true);
+            // Precarga silenciosa de la página siguiente para que avanzar sea instantáneo.
+            const sigImpresa = paginaImpresa + 1;
+            const sigPdf = sigImpresa + desfase;
+            if (sigImpresa <= maxPag && sigPdf >= 1 && sigPdf <= pdfDoc.numPages) {
+              pdfDoc.getPage(sigPdf).catch(() => {});
+            }
+          }
         });
       })
       .catch((err: unknown) => {
@@ -111,16 +150,28 @@ function PdfCanvasPage({
         // Ignorar cancelación limpia
       }
     };
-  }, [pdfDoc, paginaImpresa, desfase, escala, anchoBase]);
+  }, [pdfDoc, paginaImpresa, desfase, escala, anchoBase, maxPag]);
 
   return (
-    <div className="vl-page-frame">
+    <div className={`vl-page-frame ${!yaPintoAlguna ? "vl-page-inicial" : ""}`}>
       <canvas
         ref={canvasRef}
         className="vl-page-canvas"
         aria-label={`Página impresa ${paginaImpresa} del libro`}
-        style={{ opacity: cargandoPag ? 0.55 : 1, transition: "opacity 0.16s ease" }}
+        style={{
+          opacity: cargandoPag ? (yaPintoAlguna ? 0.35 : 0) : 1,
+          transition: "opacity 0.18s ease",
+        }}
       />
+      {cargandoPag && (
+        <div className="vl-page-overlay">
+          <CargadorLibro
+            compacto={yaPintoAlguna}
+            mensaje={`Cargando página ${paginaImpresa}...`}
+            detalle={yaPintoAlguna ? undefined : "Preparando el texto escolar MINEDUC..."}
+          />
+        </div>
+      )}
     </div>
   );
 }
@@ -263,7 +314,7 @@ export default function VisorLibro({
       url: pdfUrl,
       disableAutoFetch: true,
       disableStream: true,
-      rangeChunkSize: 262144,
+      rangeChunkSize: 524288,
     });
 
     loadingTask.promise
@@ -746,9 +797,11 @@ export default function VisorLibro({
           }}
         >
           {cargandoDoc ? (
-            <div className="vl-estado-box" role="status" aria-live="polite">
-              <div className="vl-skeleton-libro" />
-              <p className="vl-estado-desc">Abriendo pág. {paginaInicial}...</p>
+            <div className="vl-estado-box">
+              <CargadorLibro
+                mensaje="Cargando libro MINEDUC..."
+                detalle={`Abriendo página ${paginaInicial}. Esto puede tardar unos segundos la primera vez.`}
+              />
             </div>
           ) : errorDoc || !pdfDoc ? (
             <div className="vl-estado-box" role="alert">
@@ -767,11 +820,13 @@ export default function VisorLibro({
               }`}
             >
               <PdfCanvasPage
+                key={pdfUrl}
                 pdfDoc={pdfDoc}
                 paginaImpresa={paginaActual}
                 desfase={desfase}
                 escala={zoom}
                 anchoBase={anchoBasePagina}
+                maxPag={maxPag}
               />
             </div>
           )}
