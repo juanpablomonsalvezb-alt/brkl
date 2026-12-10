@@ -21,6 +21,7 @@ import { youtubeVideoId } from "../client/src/lib/youtubeVideo";
 const MEDIA_DIR = path.resolve(process.cwd(), "media-vortice");
 const MANIFEST_PATH = path.join(MEDIA_DIR, ".publicados.json");
 const ENV_MEDIA_PATH = path.resolve(process.cwd(), ".env.media");
+const ENV_R2_PATH = path.resolve(process.cwd(), ".env.r2");
 
 type RecursoLote = { url?: string | null; archivo?: string };
 type RegistroLote = Record<string, { recursos: Record<string, RecursoLote | undefined> }>;
@@ -199,6 +200,7 @@ async function publicarLote(archivo: string, aplicar: boolean) {
   if (!aplicar || !listos.length) return;
 
   cargarEnvLocal(ENV_MEDIA_PATH);
+  cargarEnvLocal(ENV_R2_PATH);
   const { R2_ACCOUNT_ID: accountId, R2_BUCKET: bucket, R2_ACCESS_KEY_ID: accessKeyId, R2_SECRET_ACCESS_KEY: secretAccessKey,
     R2_PUBLIC_URL: base, TURSO_DATABASE_URL: url, TURSO_AUTH_TOKEN: authToken } = process.env;
   if (!url || !authToken) throw Error("Falta la configuración de Turso.");
@@ -309,6 +311,7 @@ async function main() {
   }
   const dryRun = process.argv.includes("--dry-run");
   cargarEnvLocal(ENV_MEDIA_PATH);
+  cargarEnvLocal(ENV_R2_PATH);
 
   if (!fs.existsSync(MEDIA_DIR)) {
     fs.mkdirSync(MEDIA_DIR, { recursive: true });
