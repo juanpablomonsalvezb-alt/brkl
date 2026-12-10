@@ -145,3 +145,61 @@ test('portadas: colores por tabla, respeta los del lote y avisa si faltan', () =
   assert.notEqual(explicito('#000000'), tabla.identidad);
   assert.match(preparar('falta', { asignatura: 'Filosofía' }).stderr, /Sin color para "Filosofía"/);
 });
+
+test('modo fuente mineduc: recorta PDF oficial del OA, arma prompt del libro y respeta --tipos', () => {
+  const dir = mkdtempSync(path.join(tmpdir(), 'fabrica-mineduc-'));
+  mkdirSync(path.join(dir, 'client/src/data/libros-mineduc'), { recursive: true });
+  const pdfFalso = path.join(dir, 'MATSM26E7B.pdf');
+  writeFileSync(pdfFalso, '%PDF-1.4\ncontenido simulado libro mineduc\n');
+  writeFileSync(path.join(dir, 'client/src/data/libros-mineduc/7b.json'), JSON.stringify({
+    curso: '7b',
+    asignaturas: [{
+      libroId: 'mat-7b-mineduc-2026',
+      asignaturaSlug: 'matematica',
+      titulo: 'Texto del Estudiante · Matemática 7.º Básico',
+      codigoMineduc: 'MATSM26E7B',
+      editorial: 'SM',
+      pdfUrl: pdfFalso,
+      enlaceOficial: 'https://www.curriculumnacional.cl/',
+      paginasTotales: 148,
+      paginasImpresas: 144,
+      desfase: 2,
+      unidades: [{ titulo: 'Unidad 1 · Números', desde: 6, hasta: 49 }],
+      oas: {
+        'mat-7b-oa1': { desde: 8, hasta: 24, unidad: 'Unidad 1 · Números', leccion: 'Lección 1 · Números enteros' },
+      },
+    }],
+  }));
+  const lote = path.join(dir, 'lote-mineduc-7b-mat.json');
+  writeFileSync(lote, JSON.stringify({
+    fuente: 'mineduc',
+    curso: '7.º Básico',
+    asignatura: 'Matemática',
+    modulo: 1,
+    objetivos: [{ id: 'mat-7b-oa1', titulo: ['Números enteros'], recursos: {} }],
+  }));
+  const log = path.join(dir, 'llamadas.log');
+  writeFileSync(log, '');
+  const correr = (args) => spawnSync(process.execPath, [path.join(aqui, 'fabrica.mjs'), lote, ...args], {
+    cwd: dir,
+    encoding: 'utf8',
+    env: { ...process.env, NOTEBOOKLM_BIN: path.join(aqui, 'prueba/notebooklm-falso.mjs'), FALSO_LOG: log, FABRICA_PRUEBA_SIN_VALIDAR: '1' },
+  });
+
+  const seco = correr([]);
+  assert.equal(seco.status, 0, seco.stderr);
+  assert.match(seco.stdout, /MATSM26E7B pp\. 8-24 -> PDF 10-26/);
+
+  const real = correr(['--tipos', 'video', '--aplicar', '--sin-preparar']);
+  assert.equal(real.status, 0, real.stderr);
+  const llamadas = readFileSync(log, 'utf8').split('\n').filter(Boolean).map(l => JSON.parse(l));
+  assert.equal(contar(llamadas, 'create'), 1);
+  assert.equal(llamadas.find(a => a[0] === 'create')[1], 'Vórtice MINEDUC mat-7b-oa1');
+  const addCall = llamadas.find(a => a[0] === 'source' && a[1] === 'add');
+  assert.match(addCall[2], /mineduc-mat-7b-oa1\.pdf$/);
+  assert.equal(contar(llamadas, 'generate'), 1);
+  assert.equal(llamadas.find(a => a[0] === 'generate')[1], 'video');
+  const promptTxt = readFileSync(path.join(dir, 'media-vortice/notebooklm/mat-7b-oa1/prompt-video.txt'), 'utf8');
+  assert.match(promptTxt, /Texto del Estudiante oficial del MINEDUC/);
+  assert.match(promptTxt, /páginas 8 a 24/);
+});

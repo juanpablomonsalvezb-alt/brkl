@@ -2,8 +2,15 @@ Fábrica Multimedia Vórtice
 
 Nombre corto: Fábrica Vórtice. Este es el flujo de producción por OA.
 
-1. Preparar una guía revisada y usarla como fuente del cuaderno de ese OA.
-   Pedir un video horizontal, un podcast y una infografía. La guía es el material de lectura.
+1. Preparar la fuente del OA para NotebookLM:
+   - Modo libros MINEDUC (recomendado para todos los cursos): genera el lote con
+     `node script/generar-lote-mineduc.mjs <curso> <asignatura>` y corre
+     `node script/fabrica.mjs <lote.json> --aplicar` (o `--oa <id>` / `--tipos video`).
+     El script descarga el PDF oficial desde R2 en caché local, recorta con qpdf
+     solo las páginas exactas del OA y lo sube como única fuente del cuaderno
+     `Vórtice MINEDUC <oa_id>`.
+   - Modo guía propia (piloto/compatibilidad): `--fuente guia` usa `client/src/data/libros/<oa_id>.json`.
+   Pedir un video horizontal, un podcast y una infografía.
    Descargar un archivo por tipo. Una pieza programada queda pendiente en el registro.
 
    Instrucción común para NotebookLM:

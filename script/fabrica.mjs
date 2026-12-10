@@ -1,12 +1,12 @@
 import { execFileSync, spawnSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
-import { copyFileSync, existsSync, mkdirSync, readFileSync, renameSync, rmSync, statSync, writeFileSync } from 'node:fs';
+import { copyFileSync, existsSync, mkdirSync, readdirSync, readFileSync, renameSync, rmSync, statSync, writeFileSync } from 'node:fs';
 import { homedir } from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parseArgs } from 'node:util';
 
-// Uso: node script/fabrica.mjs <lote.json> [--oa <id>] [--aplicar] [--reintentar <id>:<tipo>] [--sin-preparar] [--permitir-guia-corta (solo pruebas)]
+// Uso: node script/fabrica.mjs <lote.json> [--fuente mineduc|guia] [--tipos video,podcast,infografia] [--oa <id>] [--aplicar] [--reintentar <id>:<tipo>] [--sin-preparar]
 // Se ejecuta desde la raíz del repositorio. Sin --aplicar no llama a notebooklm ni escribe nada.
 const repo = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const CUPO = /quota|daily limit|RESOURCE_EXHAUSTED|\b429\b|rate limit/i;
@@ -49,6 +49,71 @@ function guia(libro) {
   ].filter(Boolean).join('\n\n') + '\n';
 }
 
+function cargarIndiceMineduc() {
+  const localDir = path.resolve('client/src/data/libros-mineduc');
+  const dir = existsSync(localDir) ? localDir : path.join(repo, 'client/src/data/libros-mineduc');
+  const indice = new Map();
+  if (!existsSync(dir)) return indice;
+  for (const archivo of readdirSync(dir).filter(f => f.endsWith('.json')).sort()) {
+    const cat = leer(path.join(dir, archivo));
+    for (const libro of cat.asignaturas ?? []) {
+      for (const [oaId, rango] of Object.entries(libro.oas ?? {})) {
+        indice.set(oaId.toLowerCase(), { libro, rango });
+      }
+    }
+  }
+  return indice;
+}
+
+function asegurarPdfEnCache(libro) {
+  const url = libro.pdfUrl;
+  if (!url) throw new Salida(`El libro ${libro.codigoMineduc} no tiene pdfUrl configurada.`);
+  if (!/^https?:\/\//i.test(url)) {
+    const rutaLocal = url.startsWith('file://') ? fileURLToPath(url) : path.resolve(url);
+    if (!existsSync(rutaLocal)) throw new Salida(`No existe el PDF local: ${rutaLocal}`);
+    return rutaLocal;
+  }
+  const cacheDir = path.resolve('media-vortice/cache-libros');
+  mkdirSync(cacheDir, { recursive: true });
+  const destino = path.join(cacheDir, `${libro.codigoMineduc}.pdf`);
+  if (existsSync(destino) && statSync(destino).size > 1024) return destino;
+  const temp = `${destino}.tmp`;
+  rmSync(temp, { force: true });
+  const r = spawnSync('curl', [
+    '-fsSL',
+    '-A', 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/131.0 Safari/537.36',
+    '-o', temp,
+    url,
+  ], { encoding: 'utf8' });
+  if (r.status !== 0 || !existsSync(temp) || statSync(temp).size < 1024) {
+    rmSync(temp, { force: true });
+    throw new Salida(`No se pudo descargar ${url}: ${(r.stderr || '').trim()}`);
+  }
+  renameSync(temp, destino);
+  return destino;
+}
+
+function recortarPdfMineduc(oaId, { libro, rango }, dirDestino) {
+  const pdfDesde = rango.desde + libro.desfase;
+  const pdfHasta = rango.hasta + libro.desfase;
+  const destino = path.join(dirDestino, `mineduc-${oaId}.pdf`);
+  const origen = asegurarPdfEnCache(libro);
+  if (SIN_VALIDAR) {
+    copyFileSync(origen, destino);
+    return { archivo: destino, sha: createHash('sha256').update(readFileSync(destino)).digest('hex'), pdfDesde, pdfHasta };
+  }
+  const temp = `${destino}.tmp`;
+  rmSync(temp, { force: true });
+  const r = spawnSync('qpdf', ['--empty', '--pages', origen, `${pdfDesde}-${pdfHasta}`, '--', temp], { encoding: 'utf8' });
+  // qpdf devuelve 0 (ok) o 3 (ok con advertencias menores de estructura PDF).
+  if ((r.status !== 0 && r.status !== 3) || !existsSync(temp) || statSync(temp).size < 256) {
+    rmSync(temp, { force: true });
+    throw new Salida(`Error recortando ${libro.codigoMineduc} (págs. PDF ${pdfDesde}-${pdfHasta}) con qpdf: ${(r.stderr || '').trim()}`);
+  }
+  renameSync(temp, destino);
+  return { archivo: destino, sha: createHash('sha256').update(readFileSync(destino)).digest('hex'), pdfDesde, pdfHasta };
+}
+
 function validar(tipo, file) {
   const bytes = existsSync(file) ? statSync(file).size : 0;
   if (!bytes) throw new Salida(`Descarga vacía o ausente: ${file}`);
@@ -65,16 +130,28 @@ function validar(tipo, file) {
 function main() {
   const { values: op, positionals } = parseArgs({ allowPositionals: true, options: {
     oa: { type: 'string' }, aplicar: { type: 'boolean' }, reintentar: { type: 'string', multiple: true }, 'sin-preparar': { type: 'boolean' },
-    'permitir-guia-corta': { type: 'boolean' },
+    'permitir-guia-corta': { type: 'boolean' }, fuente: { type: 'string' }, tipos: { type: 'string' },
   } });
   const [rutaLote] = positionals;
-  if (!rutaLote || positionals.length > 1) throw new Salida('Uso: node script/fabrica.mjs <lote.json> [--oa <id>] [--aplicar] [--reintentar <id>:<tipo>] [--sin-preparar]');
+  if (!rutaLote || positionals.length > 1) throw new Salida('Uso: node script/fabrica.mjs <lote.json> [--fuente mineduc|guia] [--tipos video,podcast,infografia] [--oa <id>] [--aplicar] [--reintentar <id>:<tipo>] [--sin-preparar]');
   if (op.aplicar && !SIN_VALIDAR && spawnSync('ffprobe', ['-version']).status !== 0) throw new Salida('Falta ffprobe: instala ffmpeg antes de usar --aplicar.');
   let lote = leer(rutaLote);
+  const fuente = (op.fuente ?? lote.fuente ?? 'guia').toLowerCase();
+  if (fuente !== 'guia' && fuente !== 'mineduc') throw new Salida(`--fuente inválida: "${fuente}". Usa "mineduc" o "guia".`);
+  if (fuente === 'mineduc' && op.aplicar && !SIN_VALIDAR && spawnSync('qpdf', ['--version']).status !== 0) {
+    throw new Salida('Falta qpdf: instala qpdf para recortar páginas del libro MINEDUC.');
+  }
+  const tiposActivos = op.tipos
+    ? op.tipos.split(',').map(t => t.trim()).filter(Boolean)
+    : Object.keys(TIPOS);
+  if (!tiposActivos.length || tiposActivos.some(t => !(t in TIPOS))) {
+    throw new Salida(`--tipos inválidos: usa combinaciones de ${Object.keys(TIPOS).join(', ')}.`);
+  }
   if (!lote.curso || !lote.asignatura || !Array.isArray(lote.objetivos) ||
       lote.objetivos.some(oa => !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(oa.id) || !oa.recursos)) throw new Salida('Datos del lote incompletos.');
   const objetivos = lote.objetivos.filter(oa => !op.oa || oa.id === op.oa);
   if (!objetivos.length) throw new Salida(`El lote no tiene el OA ${op.oa}.`);
+  const indiceMineduc = fuente === 'mineduc' ? cargarIndiceMineduc() : null;
 
   const salida = path.resolve('media-vortice', `lote-${path.basename(rutaLote, '.json').replace(/^lote-/, '')}`);
   const rutaEstado = path.join(salida, 'fabrica-estado.json');
@@ -135,36 +212,73 @@ function main() {
   // Fase 1: pedir todas las piezas de todos los OA.
   for (const oa of objetivos) {
     const previo = estado.oas[oa.id];
-    const faltan = Object.keys(TIPOS).filter(t => !previo?.piezas[t] && !oa.recursos[t]?.archivo && !oa.recursos[t]?.url);
-    const rutaLibro = path.resolve('client/src/data/libros', `${oa.id}.json`);
-    if (!existsSync(rutaLibro)) {
-      if (faltan.length) console.warn(`AVISO ${oa.id}: falta la guía ${rutaLibro}. Se omite.`);
-      continue;
+    const faltan = tiposActivos.filter(t => !previo?.piezas[t] && !oa.recursos[t]?.archivo && !oa.recursos[t]?.url);
+
+    let archivoFuente = null;
+    let tituloFuente = null;
+    let tituloCuaderno = null;
+    let sha = null;
+    let instruccion = null;
+
+    if (fuente === 'mineduc') {
+      const entrada = indiceMineduc.get(oa.id.toLowerCase());
+      if (!entrada) {
+        if (faltan.length) console.warn(`AVISO ${oa.id}: no tiene libro MINEDUC registrado. Se omite.`);
+        continue;
+      }
+      const { libro, rango } = entrada;
+      const pdfDesde = rango.desde + libro.desfase;
+      const pdfHasta = rango.hasta + libro.desfase;
+      if (!faltan.length) continue;
+      if (!op.aplicar) {
+        console.log(`${oa.id}: en seco (libro MINEDUC ${libro.codigoMineduc} pp. ${rango.desde}-${rango.hasta} -> PDF ${pdfDesde}-${pdfHasta}), se pedirían ${faltan.join(', ')}.`);
+        continue;
+      }
+      if (pausa) { porPedir = true; continue; }
+
+      const dir = path.resolve('media-vortice/notebooklm', oa.id);
+      mkdirSync(dir, { recursive: true });
+      const recorte = recortarPdfMineduc(oa.id, entrada, dir);
+      archivoFuente = recorte.archivo;
+      sha = recorte.sha;
+      tituloFuente = `Libro MINEDUC ${oa.id} (pp. ${rango.desde}-${rango.hasta})`;
+      tituloCuaderno = `Vórtice MINEDUC ${oa.id}`;
+      instruccion = `Usa solamente las páginas ${rango.desde} a ${rango.hasta} del Texto del Estudiante oficial del MINEDUC de ${lote.curso}, ${lote.asignatura} (${rango.unidad}, ${rango.leccion}, ${oa.id}: ${oa.titulo.join(' ')}). Explica en español latinoamericano, claro y cercano para el nivel del curso. Sigue la secuencia del libro, conserva sus definiciones, ejemplos, datos y resultados, e incluye una comprobación breve cuando el formato lo permita.`;
+    } else {
+      const rutaLibro = path.resolve('client/src/data/libros', `${oa.id}.json`);
+      if (!existsSync(rutaLibro)) {
+        if (faltan.length) console.warn(`AVISO ${oa.id}: falta la guía ${rutaLibro}. Se omite.`);
+        continue;
+      }
+      const libro = leer(rutaLibro);
+      const texto = guia(libro);
+      sha = createHash('sha256').update(texto).digest('hex');
+      if (previo?.guia?.fuenteId && previo.guia.sha !== sha) console.warn(`AVISO ${oa.id}: la guía cambió después de subirla. No se vuelve a subir.`);
+      if (!faltan.length) continue;
+      const paginas = libro.paginas.length;
+      if (paginas < 8 && !op['permitir-guia-corta']) { console.warn(`AVISO ${oa.id}: guía de ${paginas} páginas: mínimo 8. No se pide nada.`); continue; }
+      if (paginas > 10 && !oa.id.startsWith('len-')) console.warn(`AVISO ${oa.id}: guía de ${paginas} páginas: máximo recomendado 10.`);
+      if (!op.aplicar) { console.log(`${oa.id}: en seco, se pedirían ${faltan.join(', ')}.`); continue; }
+      if (pausa) { porPedir = true; continue; }
+
+      const dir = path.resolve('media-vortice/notebooklm', oa.id);
+      mkdirSync(dir, { recursive: true });
+      archivoFuente = path.join(dir, `guia-${oa.id}.md`);
+      escribir(archivoFuente, texto);
+      tituloFuente = `Guía ${oa.id}`;
+      tituloCuaderno = `Vórtice ${oa.id}`;
+      instruccion = comun.replace('[curso, asignatura, módulo y OA]', `${lote.curso}, ${lote.asignatura}, módulo ${lote.modulo} y ${oa.id} (${oa.titulo.join(' ')})`);
     }
-    const libro = leer(rutaLibro);
-    const texto = guia(libro);
-    const sha = createHash('sha256').update(texto).digest('hex');
-    if (previo?.guia?.fuenteId && previo.guia.sha !== sha) console.warn(`AVISO ${oa.id}: la guía cambió después de subirla. No se vuelve a subir.`);
-    if (!faltan.length) continue;
-    const paginas = libro.paginas.length;
-    if (paginas < 8 && !op['permitir-guia-corta']) { console.warn(`AVISO ${oa.id}: guía de ${paginas} páginas: mínimo 8. No se pide nada.`); continue; }
-    if (paginas > 10 && !oa.id.startsWith('len-')) console.warn(`AVISO ${oa.id}: guía de ${paginas} páginas: máximo recomendado 10.`);
-    if (!op.aplicar) { console.log(`${oa.id}: en seco, se pedirían ${faltan.join(', ')}.`); continue; }
-    if (pausa) { porPedir = true; continue; }
 
     const dir = path.resolve('media-vortice/notebooklm', oa.id);
-    mkdirSync(dir, { recursive: true });
-    const md = path.join(dir, `guia-${oa.id}.md`);
-    escribir(md, texto);
     const e = estado.oas[oa.id] ??= { cuaderno: null, guia: null, piezas: {} };
     if (!e.cuaderno) {
-      const titulo = `Vórtice ${oa.id}`;
       cuadernos ??= nb(['list', '--json'], d => Array.isArray(d.notebooks)).notebooks;
-      e.cuaderno = cuadernos.find(c => c.title === titulo)?.id ?? nb(['create', titulo, '--json'], d => typeof d.notebook?.id === 'string').notebook.id;
+      e.cuaderno = cuadernos.find(c => c.title === tituloCuaderno)?.id ?? nb(['create', tituloCuaderno, '--json'], d => typeof d.notebook?.id === 'string').notebook.id;
       guardar();
     }
     if (!e.guia?.fuenteId) {
-      const { source } = nb(['source', 'add', md, '-n', e.cuaderno, '--type', 'file', '--title', `Guía ${oa.id}`, '--timeout', '120', '--json'],
+      const { source } = nb(['source', 'add', archivoFuente, '-n', e.cuaderno, '--type', 'file', '--title', tituloFuente, '--timeout', '120', '--json'],
         d => typeof d.source?.id === 'string');
       e.guia = { sha, fuenteId: source.id, lista: false };
       guardar();
@@ -177,11 +291,10 @@ function main() {
         console.warn(`AVISO ${oa.id}: la guía quedó en estado ${r.status} (${r.error ?? 'sin detalle'}). Repite el comando para volver a subirla.`);
         continue;
       }
-      if (r.status === 'timeout') { console.log(`${oa.id}: la guía sigue en proceso.`); espera = true; continue; }
+      if (r.status === 'timeout') { console.log(`${oa.id}: la fuente sigue en proceso.`); espera = true; continue; }
       e.guia.lista = true;
       guardar();
     }
-    const instruccion = comun.replace('[curso, asignatura, módulo y OA]', `${lote.curso}, ${lote.asignatura}, módulo ${lote.modulo} y ${oa.id} (${oa.titulo.join(' ')})`);
     for (const tipo of faltan) {
       const { cli, flags, linea } = TIPOS[tipo];
       const prompt = path.join(dir, `prompt-${tipo}.txt`);
