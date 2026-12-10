@@ -256,13 +256,21 @@ async function main() {
   const pythonBin = resolverPythonPlaywright();
 
   if (args.login) {
-    execFileSync(pythonBin, [PYTHON_SCRIPT, 'login', '--canal', args.canal], { stdio: 'inherit' });
+    try {
+      execFileSync(pythonBin, [PYTHON_SCRIPT, 'login', '--canal', args.canal], { stdio: 'inherit' });
+    } catch (err) {
+      process.exit(err.status || 1);
+    }
     return;
   }
   if (args.verificar) {
     const pyArgs = [PYTHON_SCRIPT, 'verificar', '--canal', args.canal];
     if (args.visible) pyArgs.push('--visible');
-    execFileSync(pythonBin, pyArgs, { stdio: 'inherit' });
+    try {
+      execFileSync(pythonBin, pyArgs, { stdio: 'inherit' });
+    } catch (err) {
+      process.exit(err.status || 1);
+    }
     return;
   }
 

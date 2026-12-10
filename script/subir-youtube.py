@@ -313,14 +313,13 @@ def clear_and_type_textbox(page: Page, selector: str, value: str) -> None:
 
 def wait_for_video_url(page: Page, timeout_s: int = 45) -> str:
     deadline = time.time() + timeout_s
+    selector = 'a[href*="youtu.be/"], a[href*="youtube.com/shorts/"], a[href*="youtube.com/watch"]'
     while time.time() < deadline:
         try:
-            hrefs = page.evaluate(
-                """() => Array.from(document.querySelectorAll('a[href*="youtu.be/"], a[href*="youtube.com/shorts/"], a[href*="youtube.com/watch"]'))
-                    .map(a => a.getAttribute('href') || a.href || '')
-                    .filter(Boolean)"""
-            )
-            for href in hrefs:
+            anchors = page.locator(selector)
+            count = anchors.count()
+            for idx in range(count):
+                href = anchors.nth(idx).get_attribute("href")
                 vid = extract_video_id(href)
                 if vid:
                     return f"https://youtu.be/{vid}"
@@ -362,14 +361,10 @@ def wait_for_upload_finished(page: Page, timeout_s: int = 600) -> None:
     last_status = ""
     while time.time() < deadline:
         try:
-            status_text = page.evaluate(
-                """() => {
-                    const labels = Array.from(document.querySelectorAll(
-                        'ytcp-video-upload-progress .progress-label, .progress-label.ytcp-video-upload-progress'
-                    ));
-                    return labels.map(el => (el.textContent || '').trim()).filter(Boolean).join(' | ');
-                }"""
-            )
+            texts = page.locator(
+                "ytcp-video-upload-progress .progress-label, span.progress-label"
+            ).all_inner_texts()
+            status_text = " | ".join(t.strip() for t in texts if t and t.strip())
             if status_text and status_text != last_status:
                 log(f"  progreso: {status_text}")
                 last_status = status_text
