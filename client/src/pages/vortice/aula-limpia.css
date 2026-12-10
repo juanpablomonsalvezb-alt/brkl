@@ -771,6 +771,62 @@
   }
 }
 
+.vx-visor-cargando {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: min(64vh, 540px);
+  border-radius: 14px;
+  border: 1px solid #E2DCD2;
+  background: #F2EFE9;
+  text-align: center;
+  padding: 32px 20px;
+}
+
+.vx-visor-spinner {
+  width: 34px;
+  height: 34px;
+  border-radius: 999px;
+  border: 3px solid #D9D2C5;
+  border-top-color: #1A4B8C;
+  animation: vxVisorSpin 0.8s linear infinite;
+}
+
+@keyframes vxVisorSpin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.vx-visor-cargando-titulo {
+  margin: 4px 0 0;
+  font-family: "Newsreader", Georgia, serif;
+  font-size: 18px;
+  font-weight: 600;
+  color: #14171F;
+}
+
+.vx-visor-cargando-desc {
+  margin: 0;
+  font-size: 13px;
+  color: #525A6B;
+}
+
+.vx-aula-shell[data-tema-lectura="noche"] .vx-visor-cargando {
+  background: #0F172A;
+  border-color: #26344C;
+}
+
+.vx-aula-shell[data-tema-lectura="noche"] .vx-visor-cargando-titulo {
+  color: #F1F5F9;
+}
+
+.vx-aula-shell[data-tema-lectura="noche"] .vx-visor-cargando-desc {
+  color: #9FB0C9;
+}
+
 .vx-aula-cabecera.compacta {
   margin-bottom: 10px;
 }

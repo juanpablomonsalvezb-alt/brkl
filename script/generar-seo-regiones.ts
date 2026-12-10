@@ -110,7 +110,7 @@ const REGIONES: RegionSeo[] = [
     comunas: ["Talca", "Curicó", "Linares", "Constitución", "Cauquenes", "Parral", "San Javier"],
     zona: "Zona Central",
     contextoLocal: "En Talca, Curicó, Linares y comunas agrícolas del Maule, el acceso a colegios con programas inclusivos o preparación personalizada suele implicar largos viajes diarios.",
-    beneficioClave: "Con Barkley el estudiante cuenta con Libro Editorial, audio, video, infografías y práctica guiada desde casa, con el mismo estándar académico en toda la región.",
+    beneficioClave: "Con Barkley el estudiante cuenta con Guías de estudio, libro MINEDUC, audio, video, infografías y práctica guiada desde casa, con el mismo estándar académico en toda la región.",
     secreducCiudad: "Talca",
   },
   {
