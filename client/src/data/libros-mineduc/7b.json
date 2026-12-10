@@ -7,17 +7,37 @@
       "titulo": "Texto del Estudiante · Matemática 7.º Básico",
       "codigoMineduc": "MATSM26E7B",
       "editorial": "Edición especial MINEDUC (SM)",
-      "pdfUrl": null,
+      "pdfUrl": "https://pub-ad4fc10b506e4a40b982c72a01c4b1d2.r2.dev/libros-mineduc/7b/MATSM26E7B.pdf",
       "enlaceOficial": "https://www.curriculumnacional.cl/estudiantes/Educacion-General/Matematica-7-basico",
       "paginasTotales": 148,
       "paginasImpresas": 144,
       "desfase": 2,
       "unidades": [
-        { "titulo": "Unidad 1 · Números", "desde": 6, "hasta": 49 },
-        { "titulo": "Unidad 2 · Álgebra y funciones", "desde": 50, "hasta": 73 },
-        { "titulo": "Unidad 3 · Geometría", "desde": 74, "hasta": 115 },
-        { "titulo": "Unidad 4 · Probabilidad y estadística", "desde": 116, "hasta": 139 },
-        { "titulo": "Glosario y simbología", "desde": 140, "hasta": 144 }
+        {
+          "titulo": "Unidad 1 · Números",
+          "desde": 6,
+          "hasta": 49
+        },
+        {
+          "titulo": "Unidad 2 · Álgebra y funciones",
+          "desde": 50,
+          "hasta": 73
+        },
+        {
+          "titulo": "Unidad 3 · Geometría",
+          "desde": 74,
+          "hasta": 115
+        },
+        {
+          "titulo": "Unidad 4 · Probabilidad y estadística",
+          "desde": 116,
+          "hasta": 139
+        },
+        {
+          "titulo": "Glosario y simbología",
+          "desde": 140,
+          "hasta": 144
+        }
       ],
       "oas": {
         "mat-7b-oa1": {
@@ -26,11 +46,26 @@
           "unidad": "Unidad 1 · Números",
           "leccion": "Lección 1: Números enteros",
           "subtemas": [
-            { "titulo": "Números enteros (ℤ)", "pagina": 8 },
-            { "titulo": "Orden y comparación en ℤ", "pagina": 13 },
-            { "titulo": "Adición en ℤ", "pagina": 16 },
-            { "titulo": "Sustracción en ℤ", "pagina": 20 },
-            { "titulo": "Ejercicios combinados y aplicaciones", "pagina": 23 }
+            {
+              "titulo": "Números enteros (ℤ)",
+              "pagina": 8
+            },
+            {
+              "titulo": "Orden y comparación en ℤ",
+              "pagina": 13
+            },
+            {
+              "titulo": "Adición en ℤ",
+              "pagina": 16
+            },
+            {
+              "titulo": "Sustracción en ℤ",
+              "pagina": 20
+            },
+            {
+              "titulo": "Ejercicios combinados y aplicaciones",
+              "pagina": 23
+            }
           ]
         },
         "mat-7b-oa3": {
@@ -39,10 +74,22 @@
           "unidad": "Unidad 1 · Números",
           "leccion": "Lección 2: Fracciones y números decimales",
           "subtemas": [
-            { "titulo": "Multiplicación y división de decimales", "pagina": 25 },
-            { "titulo": "Multiplicación de fracciones", "pagina": 30 },
-            { "titulo": "División de fracciones", "pagina": 33 },
-            { "titulo": "Operaciones combinadas y problemas", "pagina": 36 }
+            {
+              "titulo": "Multiplicación y división de decimales",
+              "pagina": 25
+            },
+            {
+              "titulo": "Multiplicación de fracciones",
+              "pagina": 30
+            },
+            {
+              "titulo": "División de fracciones",
+              "pagina": 33
+            },
+            {
+              "titulo": "Operaciones combinadas y problemas",
+              "pagina": 36
+            }
           ]
         },
         "mat-7b-oa4": {
@@ -51,8 +98,14 @@
           "unidad": "Unidad 1 · Números",
           "leccion": "Lección 3: Porcentajes",
           "subtemas": [
-            { "titulo": "Representación de porcentajes", "pagina": 40 },
-            { "titulo": "Cálculo de porcentajes", "pagina": 42 }
+            {
+              "titulo": "Representación de porcentajes",
+              "pagina": 40
+            },
+            {
+              "titulo": "Cálculo de porcentajes",
+              "pagina": 42
+            }
           ]
         },
         "mat-7b-oa6": {
@@ -61,8 +114,14 @@
           "unidad": "Unidad 2 · Álgebra y funciones",
           "leccion": "Lección 4: Álgebra",
           "subtemas": [
-            { "titulo": "Lenguaje algebraico", "pagina": 52 },
-            { "titulo": "Reducción y valorización de expresiones", "pagina": 54 }
+            {
+              "titulo": "Lenguaje algebraico",
+              "pagina": 52
+            },
+            {
+              "titulo": "Reducción y valorización de expresiones",
+              "pagina": 54
+            }
           ]
         },
         "mat-7b-oa8": {
@@ -71,10 +130,22 @@
           "unidad": "Unidad 2 · Álgebra y funciones",
           "leccion": "Lección 5: Relaciones proporcionales",
           "subtemas": [
-            { "titulo": "Razones y proporciones", "pagina": 58 },
-            { "titulo": "Proporcionalidad directa", "pagina": 62 },
-            { "titulo": "Proporcionalidad inversa", "pagina": 66 },
-            { "titulo": "Aplicaciones de proporcionalidad", "pagina": 70 }
+            {
+              "titulo": "Razones y proporciones",
+              "pagina": 58
+            },
+            {
+              "titulo": "Proporcionalidad directa",
+              "pagina": 62
+            },
+            {
+              "titulo": "Proporcionalidad inversa",
+              "pagina": 66
+            },
+            {
+              "titulo": "Aplicaciones de proporcionalidad",
+              "pagina": 70
+            }
           ]
         },
         "mat-7b-oa14": {
@@ -83,8 +154,14 @@
           "unidad": "Unidad 3 · Geometría",
           "leccion": "Lección 6: Posición y desplazamiento",
           "subtemas": [
-            { "titulo": "Plano cartesiano", "pagina": 76 },
-            { "titulo": "Vectores", "pagina": 80 }
+            {
+              "titulo": "Plano cartesiano",
+              "pagina": 76
+            },
+            {
+              "titulo": "Vectores",
+              "pagina": 80
+            }
           ]
         },
         "mat-7b-oa11": {
@@ -93,9 +170,18 @@
           "unidad": "Unidad 3 · Geometría",
           "leccion": "Lección 7: Círculo y circunferencia",
           "subtemas": [
-            { "titulo": "Círculo y circunferencia", "pagina": 83 },
-            { "titulo": "Perímetro de la circunferencia", "pagina": 86 },
-            { "titulo": "Área del círculo", "pagina": 90 }
+            {
+              "titulo": "Círculo y circunferencia",
+              "pagina": 83
+            },
+            {
+              "titulo": "Perímetro de la circunferencia",
+              "pagina": 86
+            },
+            {
+              "titulo": "Área del círculo",
+              "pagina": 90
+            }
           ]
         },
         "mat-7b-oa16": {
@@ -104,9 +190,18 @@
           "unidad": "Unidad 4 · Probabilidad y estadística",
           "leccion": "Lección 9: Organización y representación de datos",
           "subtemas": [
-            { "titulo": "Población y muestra", "pagina": 118 },
-            { "titulo": "Tablas de frecuencia", "pagina": 121 },
-            { "titulo": "Uso de gráficos", "pagina": 125 }
+            {
+              "titulo": "Población y muestra",
+              "pagina": 118
+            },
+            {
+              "titulo": "Tablas de frecuencia",
+              "pagina": 121
+            },
+            {
+              "titulo": "Uso de gráficos",
+              "pagina": 125
+            }
           ]
         },
         "mat-7b-oa18": {
@@ -115,9 +210,18 @@
           "unidad": "Unidad 4 · Probabilidad y estadística",
           "leccion": "Lección 10: Probabilidad",
           "subtemas": [
-            { "titulo": "Experimentos aleatorios", "pagina": 130 },
-            { "titulo": "Probabilidades y frecuencia relativa", "pagina": 132 },
-            { "titulo": "Cálculo y comparación de probabilidades", "pagina": 135 }
+            {
+              "titulo": "Experimentos aleatorios",
+              "pagina": 130
+            },
+            {
+              "titulo": "Probabilidades y frecuencia relativa",
+              "pagina": 132
+            },
+            {
+              "titulo": "Cálculo y comparación de probabilidades",
+              "pagina": 135
+            }
           ]
         }
       }
@@ -128,17 +232,37 @@
       "titulo": "Texto del Estudiante · Ciencias Naturales 7.º Básico",
       "codigoMineduc": "CNASM26E7B",
       "editorial": "Edición especial MINEDUC (SM)",
-      "pdfUrl": null,
+      "pdfUrl": "https://pub-ad4fc10b506e4a40b982c72a01c4b1d2.r2.dev/libros-mineduc/7b/CNASM26E7B.pdf",
       "enlaceOficial": "https://www.curriculumnacional.cl/estudiantes/Educacion-General/Ciencias-Naturales-7-basico",
       "paginasTotales": 164,
       "paginasImpresas": 160,
       "desfase": 2,
       "unidades": [
-        { "titulo": "Unidad 1 · La materia en nuestras vidas", "desde": 6, "hasta": 37 },
-        { "titulo": "Unidad 2 · Las fuerzas y la Tierra", "desde": 38, "hasta": 79 },
-        { "titulo": "Unidad 3 · ¿Cómo se defiende nuestro cuerpo?", "desde": 80, "hasta": 111 },
-        { "titulo": "Unidad 4 · Salud sexual y reproducción", "desde": 112, "hasta": 153 },
-        { "titulo": "Glosario y bibliografía", "desde": 154, "hasta": 160 }
+        {
+          "titulo": "Unidad 1 · La materia en nuestras vidas",
+          "desde": 6,
+          "hasta": 37
+        },
+        {
+          "titulo": "Unidad 2 · Las fuerzas y la Tierra",
+          "desde": 38,
+          "hasta": 79
+        },
+        {
+          "titulo": "Unidad 3 · ¿Cómo se defiende nuestro cuerpo?",
+          "desde": 80,
+          "hasta": 111
+        },
+        {
+          "titulo": "Unidad 4 · Salud sexual y reproducción",
+          "desde": 112,
+          "hasta": 153
+        },
+        {
+          "titulo": "Glosario y bibliografía",
+          "desde": 154,
+          "hasta": 160
+        }
       ],
       "oas": {
         "cie-7b-oa14": {
@@ -147,8 +271,14 @@
           "unidad": "Unidad 1 · La materia en nuestras vidas",
           "leccion": "Lección 1: Sustancias puras y mezclas",
           "subtemas": [
-            { "titulo": "Sustancias puras y mezclas", "pagina": 8 },
-            { "titulo": "Métodos de separación de mezclas", "pagina": 16 }
+            {
+              "titulo": "Sustancias puras y mezclas",
+              "pagina": 8
+            },
+            {
+              "titulo": "Métodos de separación de mezclas",
+              "pagina": 16
+            }
           ]
         },
         "cie-7b-oa13": {
@@ -157,8 +287,14 @@
           "unidad": "Unidad 1 · La materia en nuestras vidas",
           "leccion": "Lección 2: Las leyes de los gases",
           "subtemas": [
-            { "titulo": "Propiedades y teoría cinética molecular", "pagina": 24 },
-            { "titulo": "Leyes de Boyle, Charles y Gay-Lussac", "pagina": 28 }
+            {
+              "titulo": "Propiedades y teoría cinética molecular",
+              "pagina": 24
+            },
+            {
+              "titulo": "Leyes de Boyle, Charles y Gay-Lussac",
+              "pagina": 28
+            }
           ]
         },
         "cie-7b-oa7": {
@@ -167,7 +303,10 @@
           "unidad": "Unidad 2 · Las fuerzas y la Tierra",
           "leccion": "Lección 3: Las fuerzas en nuestro entorno",
           "subtemas": [
-            { "titulo": "Fuerza gravitacional, de roce y elástica", "pagina": 40 }
+            {
+              "titulo": "Fuerza gravitacional, de roce y elástica",
+              "pagina": 40
+            }
           ]
         },
         "cie-7b-oa9": {
@@ -176,8 +315,14 @@
           "unidad": "Unidad 2 · Las fuerzas y la Tierra",
           "leccion": "Lección 4: Movimiento de la Tierra",
           "subtemas": [
-            { "titulo": "Deriva continental y tectónica de placas", "pagina": 52 },
-            { "titulo": "Sismos y volcanes en Chile y el mundo", "pagina": 56 }
+            {
+              "titulo": "Deriva continental y tectónica de placas",
+              "pagina": 52
+            },
+            {
+              "titulo": "Sismos y volcanes en Chile y el mundo",
+              "pagina": 56
+            }
           ]
         },
         "cie-7b-oa5": {
@@ -186,8 +331,14 @@
           "unidad": "Unidad 3 · ¿Cómo se defiende nuestro cuerpo?",
           "leccion": "Lección 6: Microorganismos y virus, ¿amigos o enemigos?",
           "subtemas": [
-            { "titulo": "Células procariontes, eucariontes y virus", "pagina": 82 },
-            { "titulo": "Efectos beneficiosos y perjudiciales", "pagina": 90 }
+            {
+              "titulo": "Células procariontes, eucariontes y virus",
+              "pagina": 82
+            },
+            {
+              "titulo": "Efectos beneficiosos y perjudiciales",
+              "pagina": 90
+            }
           ]
         },
         "cie-7b-oa1": {
@@ -196,7 +347,10 @@
           "unidad": "Unidad 4 · Salud sexual y reproducción",
           "leccion": "Lección 8: Sexualidad y autocuidado",
           "subtemas": [
-            { "titulo": "Dimensiones de la sexualidad y pubertad", "pagina": 114 }
+            {
+              "titulo": "Dimensiones de la sexualidad y pubertad",
+              "pagina": 114
+            }
           ]
         },
         "cie-7b-oa2": {
@@ -205,9 +359,18 @@
           "unidad": "Unidad 4 · Salud sexual y reproducción",
           "leccion": "Lección 8: Reproducción, ciclo menstrual y control de natalidad",
           "subtemas": [
-            { "titulo": "Ciclo menstrual y días fértiles", "pagina": 122 },
-            { "titulo": "Gametos y fecundación", "pagina": 127 },
-            { "titulo": "Métodos anticonceptivos y responsabilidad", "pagina": 130 }
+            {
+              "titulo": "Ciclo menstrual y días fértiles",
+              "pagina": 122
+            },
+            {
+              "titulo": "Gametos y fecundación",
+              "pagina": 127
+            },
+            {
+              "titulo": "Métodos anticonceptivos y responsabilidad",
+              "pagina": 130
+            }
           ]
         }
       }
@@ -218,17 +381,37 @@
       "titulo": "Texto del Estudiante · Historia, Geografía y Cs. Sociales 7.º Básico",
       "codigoMineduc": "HISSM26E7B",
       "editorial": "Edición especial MINEDUC (SM)",
-      "pdfUrl": null,
+      "pdfUrl": "https://pub-ad4fc10b506e4a40b982c72a01c4b1d2.r2.dev/libros-mineduc/7b/HISSM26E7B.pdf",
       "enlaceOficial": "https://www.curriculumnacional.cl/estudiantes/Educacion-General/Historia-Geografia-y-Ciencias-Sociales-7-basico",
       "paginasTotales": 172,
       "paginasImpresas": 168,
       "desfase": 2,
       "unidades": [
-        { "titulo": "Unidad 1 · Primeras sociedades agrícolas y civilizaciones", "desde": 6, "hasta": 45 },
-        { "titulo": "Unidad 2 · La Antigüedad clásica", "desde": 46, "hasta": 87 },
-        { "titulo": "Unidad 3 · La Edad Media", "desde": 88, "hasta": 127 },
-        { "titulo": "Unidad 4 · Civilizaciones de América", "desde": 128, "hasta": 165 },
-        { "titulo": "Glosario y bibliografía", "desde": 166, "hasta": 168 }
+        {
+          "titulo": "Unidad 1 · Primeras sociedades agrícolas y civilizaciones",
+          "desde": 6,
+          "hasta": 45
+        },
+        {
+          "titulo": "Unidad 2 · La Antigüedad clásica",
+          "desde": 46,
+          "hasta": 87
+        },
+        {
+          "titulo": "Unidad 3 · La Edad Media",
+          "desde": 88,
+          "hasta": 127
+        },
+        {
+          "titulo": "Unidad 4 · Civilizaciones de América",
+          "desde": 128,
+          "hasta": 165
+        },
+        {
+          "titulo": "Glosario y bibliografía",
+          "desde": 166,
+          "hasta": 168
+        }
       ],
       "oas": {
         "his-7b-oa2": {
@@ -237,8 +420,14 @@
           "unidad": "Unidad 1 · Primeras sociedades agrícolas y civilizaciones",
           "leccion": "Lección 1: El surgimiento de la agricultura",
           "subtemas": [
-            { "titulo": "Paleolítico y revolución neolítica", "pagina": 14 },
-            { "titulo": "Expansión agrícola, acumulación y comercio", "pagina": 18 }
+            {
+              "titulo": "Paleolítico y revolución neolítica",
+              "pagina": 14
+            },
+            {
+              "titulo": "Expansión agrícola, acumulación y comercio",
+              "pagina": 18
+            }
           ]
         },
         "his-7b-oa21": {
@@ -247,7 +436,10 @@
           "unidad": "Unidad 1 · Primeras sociedades agrícolas y civilizaciones",
           "leccion": "Lección 1: Relación ser humano y medio",
           "subtemas": [
-            { "titulo": "Adaptación, trashumancia y pueblos originarios", "pagina": 24 }
+            {
+              "titulo": "Adaptación, trashumancia y pueblos originarios",
+              "pagina": 24
+            }
           ]
         },
         "his-7b-oa22": {
@@ -256,7 +448,10 @@
           "unidad": "Unidad 1 · Primeras sociedades agrícolas y civilizaciones",
           "leccion": "Lección 1: El impacto de la agricultura",
           "subtemas": [
-            { "titulo": "Impacto de la agricultura: proyección al presente", "pagina": 26 }
+            {
+              "titulo": "Impacto de la agricultura: proyección al presente",
+              "pagina": 26
+            }
           ]
         },
         "his-7b-oa3": {
@@ -265,8 +460,14 @@
           "unidad": "Unidad 1 · Primeras sociedades agrícolas y civilizaciones",
           "leccion": "Lección 2: Las primeras civilizaciones",
           "subtemas": [
-            { "titulo": "Ciudad y organización social y política", "pagina": 34 },
-            { "titulo": "Metalurgia, contabilidad y escritura", "pagina": 38 }
+            {
+              "titulo": "Ciudad y organización social y política",
+              "pagina": 34
+            },
+            {
+              "titulo": "Metalurgia, contabilidad y escritura",
+              "pagina": 38
+            }
           ]
         },
         "his-7b-oa6": {
@@ -275,9 +476,18 @@
           "unidad": "Unidad 2 · La Antigüedad clásica",
           "leccion": "Lección 1: La democracia ateniense",
           "subtemas": [
-            { "titulo": "Formas de gobierno en el mundo griego", "pagina": 50 },
-            { "titulo": "Características y límites de la democracia ateniense", "pagina": 54 },
-            { "titulo": "Democracia ateniense y democracias actuales", "pagina": 62 }
+            {
+              "titulo": "Formas de gobierno en el mundo griego",
+              "pagina": 50
+            },
+            {
+              "titulo": "Características y límites de la democracia ateniense",
+              "pagina": 54
+            },
+            {
+              "titulo": "Democracia ateniense y democracias actuales",
+              "pagina": 62
+            }
           ]
         },
         "his-7b-oa7": {
@@ -286,9 +496,18 @@
           "unidad": "Unidad 2 · La Antigüedad clásica",
           "leccion": "Lección 2: La civilización romana",
           "subtemas": [
-            { "titulo": "República, crisis e Imperio", "pagina": 66 },
-            { "titulo": "Derecho, infraestructura y esclavitud", "pagina": 74 },
-            { "titulo": "Expansión del cristianismo y caída de Roma", "pagina": 82 }
+            {
+              "titulo": "República, crisis e Imperio",
+              "pagina": 66
+            },
+            {
+              "titulo": "Derecho, infraestructura y esclavitud",
+              "pagina": 74
+            },
+            {
+              "titulo": "Expansión del cristianismo y caída de Roma",
+              "pagina": 82
+            }
           ]
         },
         "his-7b-oa9": {
@@ -297,8 +516,14 @@
           "unidad": "Unidad 3 · La Edad Media",
           "leccion": "Lección 1: La conformación de Europa",
           "subtemas": [
-            { "titulo": "Reinos germánicos y tradiciones culturales", "pagina": 92 },
-            { "titulo": "Feudalismo y rol de la Iglesia católica", "pagina": 98 }
+            {
+              "titulo": "Reinos germánicos y tradiciones culturales",
+              "pagina": 92
+            },
+            {
+              "titulo": "Feudalismo y rol de la Iglesia católica",
+              "pagina": 98
+            }
           ]
         },
         "his-7b-oa19": {
@@ -307,7 +532,10 @@
           "unidad": "Unidad 3 · La Edad Media",
           "leccion": "Lección 1: Riqueza cultural en la Edad Media",
           "subtemas": [
-            { "titulo": "Riqueza cultural y civilización europea medieval", "pagina": 104 }
+            {
+              "titulo": "Riqueza cultural y civilización europea medieval",
+              "pagina": 104
+            }
           ]
         },
         "his-7b-oa12": {
@@ -316,8 +544,14 @@
           "unidad": "Unidad 3 · La Edad Media",
           "leccion": "Lección 2: Transformaciones de los últimos siglos medievales",
           "subtemas": [
-            { "titulo": "Innovaciones agrícolas, demografía y comercio", "pagina": 112 },
-            { "titulo": "Renacimiento urbano y universidades", "pagina": 118 }
+            {
+              "titulo": "Innovaciones agrícolas, demografía y comercio",
+              "pagina": 112
+            },
+            {
+              "titulo": "Renacimiento urbano y universidades",
+              "pagina": 118
+            }
           ]
         },
         "his-7b-oa18": {
@@ -326,7 +560,10 @@
           "unidad": "Unidad 3 · La Edad Media",
           "leccion": "Lección 2: Ciudad medieval, municipio y gremio",
           "subtemas": [
-            { "titulo": "Ciudad medieval: municipio y gremio", "pagina": 120 }
+            {
+              "titulo": "Ciudad medieval: municipio y gremio",
+              "pagina": 120
+            }
           ]
         },
         "his-7b-oa13": {
@@ -335,8 +572,14 @@
           "unidad": "Unidad 4 · Civilizaciones de América",
           "leccion": "Lección 1: Las civilizaciones americanas",
           "subtemas": [
-            { "titulo": "Mayas y aztecas: sociedad, ciudades y agricultura", "pagina": 132 },
-            { "titulo": "Tecnología y comercio mesoamericano", "pagina": 138 }
+            {
+              "titulo": "Mayas y aztecas: sociedad, ciudades y agricultura",
+              "pagina": 132
+            },
+            {
+              "titulo": "Tecnología y comercio mesoamericano",
+              "pagina": 138
+            }
           ]
         },
         "his-7b-oa20": {
@@ -345,8 +588,14 @@
           "unidad": "Unidad 4 · Civilizaciones de América",
           "leccion": "Lección 1: Relaciones entre pueblos y convivencia",
           "subtemas": [
-            { "titulo": "Relaciones entre pueblos mesoamericanos", "pagina": 142 },
-            { "titulo": "Imperio inca y otros pueblos", "pagina": 148 }
+            {
+              "titulo": "Relaciones entre pueblos mesoamericanos",
+              "pagina": 142
+            },
+            {
+              "titulo": "Imperio inca y otros pueblos",
+              "pagina": 148
+            }
           ]
         },
         "his-7b-oa16": {
@@ -355,8 +604,14 @@
           "unidad": "Unidad 4 · Civilizaciones de América",
           "leccion": "Lección 2: Latinoamérica",
           "subtemas": [
-            { "titulo": "Patrimonio inmaterial y material en América Latina", "pagina": 154 },
-            { "titulo": "Confluencia de herencias en Chile", "pagina": 160 }
+            {
+              "titulo": "Patrimonio inmaterial y material en América Latina",
+              "pagina": 154
+            },
+            {
+              "titulo": "Confluencia de herencias en Chile",
+              "pagina": 160
+            }
           ]
         }
       }
@@ -367,16 +622,32 @@
       "titulo": "Texto del Estudiante · Lengua y Literatura 7.º Básico",
       "codigoMineduc": "LYLSA26E7B",
       "editorial": "Edición especial MINEDUC (Santillana)",
-      "pdfUrl": null,
+      "pdfUrl": "https://pub-ad4fc10b506e4a40b982c72a01c4b1d2.r2.dev/libros-mineduc/7b/LYLSA26E7B.pdf",
       "enlaceOficial": "https://www.curriculumnacional.cl/estudiantes/Educacion-General/Lengua-y-Literatura-7-basico",
       "paginasTotales": 180,
       "paginasImpresas": 176,
       "desfase": 2,
       "unidades": [
-        { "titulo": "Unidad 1 · ¿Qué me hace sentir bien?", "desde": 6, "hasta": 43 },
-        { "titulo": "Unidad 2 · ¿Cómo construimos comunidad?", "desde": 44, "hasta": 87 },
-        { "titulo": "Unidad 3 · Somos naturaleza", "desde": 88, "hasta": 133 },
-        { "titulo": "Unidad 4 · ¿Qué nos cuenta el mundo?", "desde": 134, "hasta": 173 }
+        {
+          "titulo": "Unidad 1 · ¿Qué me hace sentir bien?",
+          "desde": 6,
+          "hasta": 43
+        },
+        {
+          "titulo": "Unidad 2 · ¿Cómo construimos comunidad?",
+          "desde": 44,
+          "hasta": 87
+        },
+        {
+          "titulo": "Unidad 3 · Somos naturaleza",
+          "desde": 88,
+          "hasta": 133
+        },
+        {
+          "titulo": "Unidad 4 · ¿Qué nos cuenta el mundo?",
+          "desde": 134,
+          "hasta": 173
+        }
       ],
       "oas": {
         "len-7b-oa3": {
@@ -385,8 +656,14 @@
           "unidad": "Unidad 1 · ¿Qué me hace sentir bien?",
           "leccion": "Lecciones 1 y 2: Análisis de narraciones",
           "subtemas": [
-            { "titulo": "Lección 1: Tener un amigo", "pagina": 10 },
-            { "titulo": "Lección 2: Confiar y compartir", "pagina": 18 }
+            {
+              "titulo": "Lección 1: Tener un amigo",
+              "pagina": 10
+            },
+            {
+              "titulo": "Lección 2: Confiar y compartir",
+              "pagina": 18
+            }
           ]
         },
         "len-7b-oa15": {
@@ -395,8 +672,14 @@
           "unidad": "Unidad 2 · ¿Cómo construimos comunidad?",
           "leccion": "Lección 4: Produzco mis textos y Ojo con el lenguaje",
           "subtemas": [
-            { "titulo": "Planificar, escribir y editar", "pagina": 81 },
-            { "titulo": "Ojo con el lenguaje", "pagina": 82 }
+            {
+              "titulo": "Planificar, escribir y editar",
+              "pagina": 81
+            },
+            {
+              "titulo": "Ojo con el lenguaje",
+              "pagina": 82
+            }
           ]
         },
         "len-7b-oa4": {
@@ -405,8 +688,14 @@
           "unidad": "Unidad 3 · Somos naturaleza",
           "leccion": "Lección 3: En la creación literaria (poesía)",
           "subtemas": [
-            { "titulo": "Modelamiento de lectura poética", "pagina": 114 },
-            { "titulo": "Investigación literaria", "pagina": 119 }
+            {
+              "titulo": "Modelamiento de lectura poética",
+              "pagina": 114
+            },
+            {
+              "titulo": "Investigación literaria",
+              "pagina": 119
+            }
           ]
         },
         "len-7b-oa9": {
@@ -415,8 +704,14 @@
           "unidad": "Unidad 4 · ¿Qué nos cuenta el mundo?",
           "leccion": "Lecciones 3 y 4: Medios de comunicación",
           "subtemas": [
-            { "titulo": "Mentiras y verdades", "pagina": 156 },
-            { "titulo": "Representaciones de vida y hechos vs. opiniones", "pagina": 164 }
+            {
+              "titulo": "Mentiras y verdades",
+              "pagina": 156
+            },
+            {
+              "titulo": "Representaciones de vida y hechos vs. opiniones",
+              "pagina": 164
+            }
           ]
         }
       }
@@ -427,17 +722,37 @@
       "titulo": "Student's Book · English 7th Grade",
       "codigoMineduc": "INGCC26E7B",
       "editorial": "Edición especial MINEDUC (Cal y Canto)",
-      "pdfUrl": null,
+      "pdfUrl": "https://pub-ad4fc10b506e4a40b982c72a01c4b1d2.r2.dev/libros-mineduc/7b/INGCC26E7B.pdf",
       "enlaceOficial": "https://www.curriculumnacional.cl/estudiantes/Educacion-General/Ingles-7-basico",
       "paginasTotales": 84,
       "paginasImpresas": 80,
       "desfase": 2,
       "unidades": [
-        { "titulo": "Unit 1 · Feelings and opinions", "desde": 6, "hasta": 21 },
-        { "titulo": "Unit 2 · Healthy habits", "desde": 22, "hasta": 37 },
-        { "titulo": "Unit 3 · Sports and free-time activities", "desde": 38, "hasta": 53 },
-        { "titulo": "Unit 4 · Green issues", "desde": 54, "hasta": 69 },
-        { "titulo": "Reading Bank, Glossary & Verbs", "desde": 70, "hasta": 79 }
+        {
+          "titulo": "Unit 1 · Feelings and opinions",
+          "desde": 6,
+          "hasta": 21
+        },
+        {
+          "titulo": "Unit 2 · Healthy habits",
+          "desde": 22,
+          "hasta": 37
+        },
+        {
+          "titulo": "Unit 3 · Sports and free-time activities",
+          "desde": 38,
+          "hasta": 53
+        },
+        {
+          "titulo": "Unit 4 · Green issues",
+          "desde": 54,
+          "hasta": 69
+        },
+        {
+          "titulo": "Reading Bank, Glossary & Verbs",
+          "desde": 70,
+          "hasta": 79
+        }
       ],
       "oas": {
         "ing-7b-oa9": {
@@ -446,8 +761,14 @@
           "unidad": "Unit 1 · Feelings and opinions",
           "leccion": "Lessons 1 & 2: Colorful feelings / Good times!",
           "subtemas": [
-            { "titulo": "Lesson 1: Colorful feelings", "pagina": 9 },
-            { "titulo": "Lesson 2: Good times!", "pagina": 15 }
+            {
+              "titulo": "Lesson 1: Colorful feelings",
+              "pagina": 9
+            },
+            {
+              "titulo": "Lesson 2: Good times!",
+              "pagina": 15
+            }
           ]
         },
         "ing-7b-oa10": {
@@ -456,8 +777,14 @@
           "unidad": "Unit 2 · Healthy habits",
           "leccion": "Lessons 1 & 2: Stay healthy! / You are what you eat",
           "subtemas": [
-            { "titulo": "Lesson 1: Stay healthy! (articles & tips)", "pagina": 25 },
-            { "titulo": "Lesson 2: You are what you eat", "pagina": 31 }
+            {
+              "titulo": "Lesson 1: Stay healthy! (articles & tips)",
+              "pagina": 25
+            },
+            {
+              "titulo": "Lesson 2: You are what you eat",
+              "pagina": 31
+            }
           ]
         },
         "ing-7b-oa16": {
@@ -466,8 +793,14 @@
           "unidad": "Unit 3 · Sports and free-time activities",
           "leccion": "Lessons 1 & 2: Time out! / Sports highlights",
           "subtemas": [
-            { "titulo": "Lesson 1: Ongoing actions in the past", "pagina": 41 },
-            { "titulo": "Lesson 2: Interrupted actions (when/while)", "pagina": 47 }
+            {
+              "titulo": "Lesson 1: Ongoing actions in the past",
+              "pagina": 41
+            },
+            {
+              "titulo": "Lesson 2: Interrupted actions (when/while)",
+              "pagina": 47
+            }
           ]
         },
         "ing-7b-oa13": {
@@ -476,8 +809,14 @@
           "unidad": "Unit 4 · Green issues",
           "leccion": "Lessons 1 & 2: Are you aware? / Go green!",
           "subtemas": [
-            { "titulo": "Lesson 1: Proposal on environmental problems", "pagina": 57 },
-            { "titulo": "Lesson 2: Green leaflet & sequencing", "pagina": 63 }
+            {
+              "titulo": "Lesson 1: Proposal on environmental problems",
+              "pagina": 57
+            },
+            {
+              "titulo": "Lesson 2: Green leaflet & sequencing",
+              "pagina": 63
+            }
           ]
         }
       }
