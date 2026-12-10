@@ -1,0 +1,749 @@
+{
+  "curso": "6b",
+  "asignaturas": [
+    {
+      "libroId": "cie-6b-mineduc-2026",
+      "asignaturaSlug": "ciencias",
+      "titulo": "Texto del Estudiante · Ciencias Naturales 6.º Básico",
+      "codigoMineduc": "CNASA26E6B",
+      "editorial": "Edición especial MINEDUC (Santillana)",
+      "pdfUrl": "https://pub-ad4fc10b506e4a40b982c72a01c4b1d2.r2.dev/libros-mineduc/6b/CNASA26E6B.pdf",
+      "enlaceOficial": "https://www.curriculumnacional.cl/estudiantes/Educacion-General/Ciencias-Naturales-6-basico",
+      "paginasTotales": 204,
+      "paginasImpresas": 200,
+      "desfase": 2,
+      "unidades": [
+        {
+          "titulo": "Unidad 1 · Reproducción y pubertad",
+          "desde": 6,
+          "hasta": 45
+        },
+        {
+          "titulo": "Unidad 2 · La Tierra y los seres vivos",
+          "desde": 46,
+          "hasta": 109
+        },
+        {
+          "titulo": "Unidad 3 · Energía y recursos energéticos",
+          "desde": 110,
+          "hasta": 153
+        },
+        {
+          "titulo": "Unidad 4 · La materia que nos rodea",
+          "desde": 154,
+          "hasta": 195
+        },
+        {
+          "titulo": "Glosario y bibliografía",
+          "desde": 196,
+          "hasta": 200
+        }
+      ],
+      "oas": {
+        "cie-6b-oa5": {
+          "desde": 8,
+          "hasta": 19,
+          "unidad": "Unidad 1 · Reproducción y pubertad",
+          "leccion": "Lección 1 · Sistema reproductor humano",
+          "subtemas": [
+            {
+              "titulo": "Sistema reproductor humano y pubertad",
+              "pagina": 8
+            },
+            {
+              "titulo": "Evaluación ¿Cómo voy?",
+              "pagina": 18
+            }
+          ]
+        },
+        "cie-6b-oa6": {
+          "desde": 20,
+          "hasta": 43,
+          "unidad": "Unidad 1 · Reproducción y pubertad",
+          "leccion": "Lección 2 · ¿Cómo cuidar nuestro cuerpo durante la pubertad?",
+          "subtemas": [
+            {
+              "titulo": "Cuidado corporal, actividad física e higiene",
+              "pagina": 20
+            },
+            {
+              "titulo": "Evaluación ¿Cómo voy?",
+              "pagina": 38
+            },
+            {
+              "titulo": "Síntesis y ¿Qué aprendí?",
+              "pagina": 41
+            }
+          ]
+        },
+        "cie-6b-oa16": {
+          "desde": 48,
+          "hasta": 64,
+          "unidad": "Unidad 2 · La Tierra y los seres vivos",
+          "leccion": "Lección 1 · Las capas de la Tierra",
+          "subtemas": [
+            {
+              "titulo": "Atmósfera, hidrósfera y litósfera",
+              "pagina": 48
+            }
+          ]
+        },
+        "cie-6b-oa18": {
+          "desde": 65,
+          "hasta": 77,
+          "unidad": "Unidad 2 · La Tierra y los seres vivos",
+          "leccion": "Lección 1 · Formación y erosión del suelo",
+          "subtemas": [
+            {
+              "titulo": "El suelo, erosión y cuidado",
+              "pagina": 65
+            },
+            {
+              "titulo": "Evaluación ¿Cómo voy?",
+              "pagina": 76
+            }
+          ]
+        },
+        "cie-6b-oa1": {
+          "desde": 78,
+          "hasta": 90,
+          "unidad": "Unidad 2 · La Tierra y los seres vivos",
+          "leccion": "Lección 2 · Los seres vivos y sus interacciones (Fotosíntesis)",
+          "subtemas": [
+            {
+              "titulo": "Fotosíntesis y requerimientos de las plantas",
+              "pagina": 78
+            }
+          ]
+        },
+        "cie-6b-oa2": {
+          "desde": 91,
+          "hasta": 107,
+          "unidad": "Unidad 2 · La Tierra y los seres vivos",
+          "leccion": "Lección 2 · Cadenas y redes alimentarias",
+          "subtemas": [
+            {
+              "titulo": "Flujo de materia y energía en redes tróficas",
+              "pagina": 91
+            },
+            {
+              "titulo": "Evaluación ¿Cómo voy?",
+              "pagina": 102
+            },
+            {
+              "titulo": "Síntesis y ¿Qué aprendí?",
+              "pagina": 105
+            }
+          ]
+        },
+        "cie-6b-oa8": {
+          "desde": 112,
+          "hasta": 131,
+          "unidad": "Unidad 3 · Energía y recursos energéticos",
+          "leccion": "Lección 1 · ¿Qué es la energía?",
+          "subtemas": [
+            {
+              "titulo": "Manifestaciones y transformaciones de la energía",
+              "pagina": 112
+            },
+            {
+              "titulo": "Evaluación ¿Cómo voy?",
+              "pagina": 130
+            }
+          ]
+        },
+        "cie-6b-oa11": {
+          "desde": 132,
+          "hasta": 151,
+          "unidad": "Unidad 3 · Energía y recursos energéticos",
+          "leccion": "Lección 2 · Fuentes de energía",
+          "subtemas": [
+            {
+              "titulo": "Recursos energéticos renovables y no renovables",
+              "pagina": 132
+            },
+            {
+              "titulo": "Evaluación ¿Cómo voy?",
+              "pagina": 146
+            },
+            {
+              "titulo": "Síntesis y ¿Qué aprendí?",
+              "pagina": 149
+            }
+          ]
+        },
+        "cie-6b-oa13": {
+          "desde": 156,
+          "hasta": 193,
+          "unidad": "Unidad 4 · La materia que nos rodea",
+          "leccion": "Lecciones 1 y 2 · La materia y sus cambios de estado",
+          "subtemas": [
+            {
+              "titulo": "La materia y sus estados",
+              "pagina": 156
+            },
+            {
+              "titulo": "Los cambios de estado de la materia",
+              "pagina": 168
+            },
+            {
+              "titulo": "Síntesis y ¿Qué aprendí?",
+              "pagina": 191
+            }
+          ]
+        }
+      }
+    },
+    {
+      "libroId": "ing-6b-mineduc-2026",
+      "asignaturaSlug": "ingles",
+      "titulo": "Student's Book · English 6.º Básico",
+      "codigoMineduc": "INGSA26E6B",
+      "editorial": "Edición especial MINEDUC (Santillana)",
+      "pdfUrl": "https://pub-ad4fc10b506e4a40b982c72a01c4b1d2.r2.dev/libros-mineduc/6b/INGSA26E6B.pdf",
+      "enlaceOficial": "https://www.curriculumnacional.cl/estudiantes/Educacion-General/Ingles-6-basico",
+      "paginasTotales": 132,
+      "paginasImpresas": 128,
+      "desfase": 2,
+      "unidades": [
+        {
+          "titulo": "Unit 1 · Artistic inspirations",
+          "desde": 6,
+          "hasta": 31
+        },
+        {
+          "titulo": "Unit 2 · World festivals",
+          "desde": 32,
+          "hasta": 59
+        },
+        {
+          "titulo": "Unit 3 · Climate action",
+          "desde": 60,
+          "hasta": 85
+        },
+        {
+          "titulo": "Unit 4 · Foreign friends",
+          "desde": 86,
+          "hasta": 113
+        },
+        {
+          "titulo": "Glossary and cutouts",
+          "desde": 114,
+          "hasta": 128
+        }
+      ],
+      "oas": {
+        "ing-6b-oa5": {
+          "desde": 6,
+          "hasta": 31,
+          "unidad": "Unit 1 · Artistic inspirations",
+          "leccion": "Reading informational texts about artistic expressions",
+          "subtemas": [
+            {
+              "titulo": "Lesson 1 · Some artistic expressions",
+              "pagina": 8
+            },
+            {
+              "titulo": "Lesson 2 · Everybody can make art",
+              "pagina": 18
+            },
+            {
+              "titulo": "Review",
+              "pagina": 30
+            }
+          ]
+        },
+        "ing-6b-oa6": {
+          "desde": 32,
+          "hasta": 59,
+          "unidad": "Unit 2 · World festivals",
+          "leccion": "Comprehending different text types",
+          "subtemas": [
+            {
+              "titulo": "Lesson 1 · Chilean festivals",
+              "pagina": 34
+            },
+            {
+              "titulo": "Lesson 2 · World-famous celebrations",
+              "pagina": 44
+            },
+            {
+              "titulo": "Story Time & Review",
+              "pagina": 52
+            }
+          ]
+        },
+        "ing-6b-oa8": {
+          "desde": 60,
+          "hasta": 85,
+          "unidad": "Unit 3 · Climate action",
+          "leccion": "Reacting to what you read",
+          "subtemas": [
+            {
+              "titulo": "Lesson 1 · Green issues",
+              "pagina": 62
+            },
+            {
+              "titulo": "Literary Corner & Think Green",
+              "pagina": 68
+            },
+            {
+              "titulo": "Lesson 2 · Time to act",
+              "pagina": 72
+            }
+          ]
+        },
+        "ing-6b-oa14": {
+          "desde": 16,
+          "hasta": 43,
+          "unidad": "Units 1 & 2 · Writing models",
+          "leccion": "Writing following a model",
+          "subtemas": [
+            {
+              "titulo": "Unit 1 · Writing section",
+              "pagina": 16
+            },
+            {
+              "titulo": "Unit 1 · Project",
+              "pagina": 28
+            },
+            {
+              "titulo": "Unit 2 · Writing section",
+              "pagina": 42
+            }
+          ]
+        },
+        "ing-6b-oa15": {
+          "desde": 86,
+          "hasta": 113,
+          "unidad": "Unit 4 · Foreign friends",
+          "leccion": "Writing to communicate ideas",
+          "subtemas": [
+            {
+              "titulo": "Lesson 1 · Around the world",
+              "pagina": 88
+            },
+            {
+              "titulo": "Writing section",
+              "pagina": 96
+            },
+            {
+              "titulo": "Lesson 2 · Inspiring stories & Project",
+              "pagina": 98
+            }
+          ]
+        }
+      }
+    },
+    {
+      "libroId": "len-6b-mineduc-2026",
+      "asignaturaSlug": "lenguaje",
+      "titulo": "Texto del Estudiante · Lenguaje y Comunicación 6.º Básico",
+      "codigoMineduc": "LYCSM26E6B",
+      "editorial": "Edición especial MINEDUC (SM)",
+      "pdfUrl": "https://pub-ad4fc10b506e4a40b982c72a01c4b1d2.r2.dev/libros-mineduc/6b/LYCSM26E6B.pdf",
+      "enlaceOficial": "https://www.curriculumnacional.cl/estudiantes/Educacion-General/Lenguaje-y-Comunicacion-6-basico",
+      "paginasTotales": 243,
+      "paginasImpresas": 240,
+      "desfase": 2,
+      "unidades": [
+        {
+          "titulo": "Unidad 1 · El poder de la aventura, la imaginación y la creatividad",
+          "desde": 6,
+          "hasta": 67
+        },
+        {
+          "titulo": "Unidad 2 · El medioambiente y su protección",
+          "desde": 68,
+          "hasta": 127
+        },
+        {
+          "titulo": "Unidad 3 · El ser humano y su vínculo con el cosmos",
+          "desde": 128,
+          "hasta": 189
+        },
+        {
+          "titulo": "Unidad 4 · Respetar las diferencias y la igualdad de derechos",
+          "desde": 190,
+          "hasta": 240
+        }
+      ],
+      "oas": {
+        "len-6b-oa4": {
+          "desde": 8,
+          "hasta": 60,
+          "unidad": "Unidad 1 · El poder de la aventura, la imaginación y la creatividad",
+          "leccion": "Lecciones 1 a 3 · Análisis de narraciones",
+          "subtemas": [
+            {
+              "titulo": "Lección 1 · Juegos e imaginación",
+              "pagina": 8
+            },
+            {
+              "titulo": "Lección 2 · Creatividad e innovación",
+              "pagina": 22
+            },
+            {
+              "titulo": "Lección 3 · Aventuras y viajes en el tiempo",
+              "pagina": 36
+            }
+          ]
+        },
+        "len-6b-oa5": {
+          "desde": 100,
+          "hasta": 127,
+          "unidad": "Unidad 2 · El medioambiente y su protección",
+          "leccion": "Lección 6 · Conectándonos con la naturaleza (Poemas)",
+          "subtemas": [
+            {
+              "titulo": "Lectura y análisis de poemas",
+              "pagina": 100
+            },
+            {
+              "titulo": "Síntesis y evaluación de unidad",
+              "pagina": 116
+            }
+          ]
+        },
+        "len-6b-oa6": {
+          "desde": 70,
+          "hasta": 99,
+          "unidad": "Unidad 2 · El medioambiente y su protección",
+          "leccion": "Lecciones 4 y 5 · Textos no literarios",
+          "subtemas": [
+            {
+              "titulo": "Lección 4 · El ser humano y la naturaleza",
+              "pagina": 70
+            },
+            {
+              "titulo": "Lección 5 · La conservación de la biodiversidad",
+              "pagina": 86
+            }
+          ]
+        },
+        "len-6b-oa7": {
+          "desde": 190,
+          "hasta": 230,
+          "unidad": "Unidad 4 · Respetar las diferencias y la igualdad de derechos",
+          "leccion": "Lecciones 10 y 11 · Evaluar información",
+          "subtemas": [
+            {
+              "titulo": "Lección 10 · Somos iguales",
+              "pagina": 192
+            },
+            {
+              "titulo": "Lección 11 · Mujeres activistas",
+              "pagina": 208
+            },
+            {
+              "titulo": "Síntesis y evaluación",
+              "pagina": 226
+            }
+          ]
+        },
+        "len-6b-oa14": {
+          "desde": 146,
+          "hasta": 182,
+          "unidad": "Unidad 3 · El ser humano y su vínculo con el cosmos",
+          "leccion": "Lecciones 8 y 9 · Escritura de narraciones",
+          "subtemas": [
+            {
+              "titulo": "Lección 8 · Distintas creencias sobre el cielo",
+              "pagina": 146
+            },
+            {
+              "titulo": "Lección 9 · Historias de vida",
+              "pagina": 162
+            }
+          ]
+        },
+        "len-6b-oa15": {
+          "desde": 128,
+          "hasta": 145,
+          "unidad": "Unidad 3 · El ser humano y su vínculo con el cosmos",
+          "leccion": "Lección 7 · Investigando el universo (Artículos informativos)",
+          "subtemas": [
+            {
+              "titulo": "Lectura y escritura de artículos informativos",
+              "pagina": 130
+            }
+          ]
+        }
+      }
+    },
+    {
+      "libroId": "mat-6b-t1-mineduc-2026",
+      "asignaturaSlug": "matematica",
+      "titulo": "Texto del Estudiante · Matemática 6.º Básico (Tomo 1)",
+      "codigoMineduc": "MATME26E6B",
+      "editorial": "Sumo Primero · MINEDUC / CMM U. de Chile",
+      "pdfUrl": "https://pub-ad4fc10b506e4a40b982c72a01c4b1d2.r2.dev/libros-mineduc/6b/MATME26E6B.pdf",
+      "enlaceOficial": "https://www.curriculumnacional.cl/estudiantes/Educacion-General/Matematica-6-basico",
+      "paginasTotales": 260,
+      "paginasImpresas": 256,
+      "desfase": 2,
+      "unidades": [
+        {
+          "titulo": "Unidad 1 · Operatoria, ángulos y área de paralelepípedos",
+          "desde": 8,
+          "hasta": 95
+        },
+        {
+          "titulo": "Unidad 2 · Triángulos, múltiplos, decimales y volumen",
+          "desde": 96,
+          "hasta": 221
+        },
+        {
+          "titulo": "Glosario y solucionario",
+          "desde": 222,
+          "hasta": 256
+        }
+      ],
+      "oas": {
+        "mat-6b-oa2": {
+          "desde": 10,
+          "hasta": 29,
+          "unidad": "Unidad 1 · Operatoria y geometría",
+          "leccion": "Capítulos 1 y 2 · Operatoria combinada",
+          "subtemas": [
+            {
+              "titulo": "Operatoria combinada",
+              "pagina": 10
+            },
+            {
+              "titulo": "Ejercicios y problemas",
+              "pagina": 20
+            },
+            {
+              "titulo": "Pensando cómo calcular",
+              "pagina": 24
+            }
+          ]
+        },
+        "mat-6b-oa16": {
+          "desde": 30,
+          "hasta": 51,
+          "unidad": "Unidad 1 · Operatoria y geometría",
+          "leccion": "Capítulo 3 · Ángulos",
+          "subtemas": [
+            {
+              "titulo": "Clasificación de ángulos",
+              "pagina": 30
+            },
+            {
+              "titulo": "Relaciones entre ángulos",
+              "pagina": 40
+            },
+            {
+              "titulo": "Ángulos entre dos rectas que se cortan",
+              "pagina": 45
+            }
+          ]
+        },
+        "mat-6b-oa18": {
+          "desde": 73,
+          "hasta": 87,
+          "unidad": "Unidad 1 · Operatoria y geometría",
+          "leccion": "Capítulo 5 · Área de cubos y paralelepípedos",
+          "subtemas": [
+            {
+              "titulo": "Redes de paralelepípedos",
+              "pagina": 73
+            },
+            {
+              "titulo": "Área de paralelepípedos",
+              "pagina": 77
+            },
+            {
+              "titulo": "Área de cubos y problemas",
+              "pagina": 81
+            }
+          ]
+        },
+        "mat-6b-oa19": {
+          "desde": 190,
+          "hasta": 209,
+          "unidad": "Unidad 2 · Decimales y volumen",
+          "leccion": "Capítulo 10 · Volumen",
+          "subtemas": [
+            {
+              "titulo": "Fórmulas de volumen",
+              "pagina": 191
+            },
+            {
+              "titulo": "Grandes y pequeños volúmenes",
+              "pagina": 195
+            },
+            {
+              "titulo": "Capacidad y problemas",
+              "pagina": 205
+            }
+          ]
+        }
+      }
+    },
+    {
+      "libroId": "mat-6b-t2-mineduc-2026",
+      "asignaturaSlug": "matematica",
+      "titulo": "Texto del Estudiante · Matemática 6.º Básico (Tomo 2)",
+      "codigoMineduc": "MATME26E6B_1",
+      "editorial": "Sumo Primero · MINEDUC / CMM U. de Chile",
+      "pdfUrl": "https://pub-ad4fc10b506e4a40b982c72a01c4b1d2.r2.dev/libros-mineduc/6b/MATME26E6B_1.pdf",
+      "enlaceOficial": "https://www.curriculumnacional.cl/estudiantes/Educacion-General/Matematica-6-basico",
+      "paginasTotales": 220,
+      "paginasImpresas": 216,
+      "desfase": 2,
+      "unidades": [
+        {
+          "titulo": "Unidad 3 · Fracciones, ecuaciones y razones",
+          "desde": 8,
+          "hasta": 105
+        },
+        {
+          "titulo": "Unidad 4 · Porcentajes, datos y experimentos aleatorios",
+          "desde": 106,
+          "hasta": 175
+        },
+        {
+          "titulo": "Glosario y solucionario",
+          "desde": 176,
+          "hasta": 216
+        }
+      ],
+      "oas": {
+        "mat-6b-oa5": {
+          "desde": 10,
+          "hasta": 15,
+          "unidad": "Unidad 3 · Fracciones, ecuaciones y razones",
+          "leccion": "Capítulo 11 · Fracciones y números mixtos",
+          "subtemas": [
+            {
+              "titulo": "Equivalencias entre fracciones impropias y números mixtos",
+              "pagina": 10
+            }
+          ]
+        },
+        "mat-6b-oa8": {
+          "desde": 16,
+          "hasta": 45,
+          "unidad": "Unidad 3 · Fracciones, ecuaciones y razones",
+          "leccion": "Capítulos 11 y 12 · Adición y sustracción de fracciones y mixtos",
+          "subtemas": [
+            {
+              "titulo": "Adición de fracciones y números mixtos",
+              "pagina": 16
+            },
+            {
+              "titulo": "Sustracción de fracciones y números mixtos",
+              "pagina": 21
+            },
+            {
+              "titulo": "Operatoria con decimales y fracciones",
+              "pagina": 31
+            }
+          ]
+        },
+        "mat-6b-oa11": {
+          "desde": 46,
+          "hasta": 69,
+          "unidad": "Unidad 3 · Fracciones, ecuaciones y razones",
+          "leccion": "Capítulo 13 · Expresiones algebraicas, patrones y ecuaciones",
+          "subtemas": [
+            {
+              "titulo": "Expresiones algebraicas y patrones",
+              "pagina": 46
+            },
+            {
+              "titulo": "Ecuaciones de primer grado",
+              "pagina": 53
+            },
+            {
+              "titulo": "Ecuaciones en una balanza y problemas",
+              "pagina": 63
+            }
+          ]
+        },
+        "mat-6b-oa3": {
+          "desde": 70,
+          "hasta": 95,
+          "unidad": "Unidad 3 · Fracciones, ecuaciones y razones",
+          "leccion": "Capítulo 14 · Razones",
+          "subtemas": [
+            {
+              "titulo": "Razón como medida unitaria",
+              "pagina": 70
+            },
+            {
+              "titulo": "Razón como comparación por cociente",
+              "pagina": 80
+            },
+            {
+              "titulo": "Razones equivalentes y problemas",
+              "pagina": 91
+            }
+          ]
+        },
+        "mat-6b-oa4": {
+          "desde": 108,
+          "hasta": 119,
+          "unidad": "Unidad 4 · Porcentajes, datos y azar",
+          "leccion": "Capítulo 15 · Porcentajes",
+          "subtemas": [
+            {
+              "titulo": "Porcentajes como razón",
+              "pagina": 108
+            },
+            {
+              "titulo": "Relación entre porcentajes y fracciones",
+              "pagina": 113
+            },
+            {
+              "titulo": "Ejercicios y problemas",
+              "pagina": 118
+            }
+          ]
+        },
+        "mat-6b-oa24": {
+          "desde": 120,
+          "hasta": 142,
+          "unidad": "Unidad 4 · Porcentajes, datos y azar",
+          "leccion": "Capítulo 16 · Datos",
+          "subtemas": [
+            {
+              "titulo": "Distribución de los datos",
+              "pagina": 120
+            },
+            {
+              "titulo": "Gráfico de barras dobles",
+              "pagina": 126
+            },
+            {
+              "titulo": "Gráfico circular",
+              "pagina": 133
+            }
+          ]
+        },
+        "mat-6b-oa23": {
+          "desde": 143,
+          "hasta": 165,
+          "unidad": "Unidad 4 · Porcentajes, datos y azar",
+          "leccion": "Capítulo 17 · Experimentos aleatorios",
+          "subtemas": [
+            {
+              "titulo": "Tendencia de resultados en experimentos aleatorios",
+              "pagina": 143
+            },
+            {
+              "titulo": "Resultados posibles de un experimento aleatorio",
+              "pagina": 154
+            },
+            {
+              "titulo": "Ejercicios y problemas",
+              "pagina": 162
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

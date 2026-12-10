@@ -1,0 +1,811 @@
+{
+  "curso": "4b",
+  "asignaturas": [
+    {
+      "libroId": "cie-4b-mineduc-2026",
+      "asignaturaSlug": "ciencias",
+      "titulo": "Texto del Estudiante · Ciencias Naturales 4.º Básico",
+      "codigoMineduc": "CNASA26E4B",
+      "editorial": "Edición especial MINEDUC (Santillana)",
+      "pdfUrl": "https://pub-ad4fc10b506e4a40b982c72a01c4b1d2.r2.dev/libros-mineduc/4b/CNASA26E4B.pdf",
+      "enlaceOficial": "https://www.curriculumnacional.cl/estudiantes/Educacion-General/Ciencias-Naturales-4-basico",
+      "paginasTotales": 203,
+      "paginasImpresas": 199,
+      "desfase": 2,
+      "unidades": [
+        {
+          "titulo": "Unidad 1 · La Tierra en movimiento",
+          "desde": 6,
+          "hasta": 43
+        },
+        {
+          "titulo": "Unidad 2 · La materia y las fuerzas",
+          "desde": 44,
+          "hasta": 91
+        },
+        {
+          "titulo": "Unidad 3 · Sistema locomotor y sistema nervioso",
+          "desde": 92,
+          "hasta": 135
+        },
+        {
+          "titulo": "Unidad 4 · ¿Cómo son los ecosistemas?",
+          "desde": 136,
+          "hasta": 187
+        },
+        {
+          "titulo": "Glosario y bibliografía",
+          "desde": 188,
+          "hasta": 199
+        }
+      ],
+      "oas": {
+        "cie-4b-oa15": {
+          "desde": 8,
+          "hasta": 17,
+          "unidad": "Unidad 1 · La Tierra en movimiento",
+          "leccion": "Lección 1 · ¿Cómo es nuestro planeta?",
+          "subtemas": [
+            {
+              "titulo": "Capas internas de la Tierra",
+              "pagina": 8
+            },
+            {
+              "titulo": "Evaluación ¿Cómo voy?",
+              "pagina": 16
+            }
+          ]
+        },
+        "cie-4b-oa16": {
+          "desde": 18,
+          "hasta": 41,
+          "unidad": "Unidad 1 · La Tierra en movimiento",
+          "leccion": "Lección 2 · La Tierra, un planeta muy activo",
+          "subtemas": [
+            {
+              "titulo": "Placas tectónicas, sismos, tsunamis y volcanes",
+              "pagina": 18
+            },
+            {
+              "titulo": "Evaluación ¿Cómo voy?",
+              "pagina": 36
+            },
+            {
+              "titulo": "Síntesis y ¿Qué aprendí?",
+              "pagina": 39
+            }
+          ]
+        },
+        "cie-4b-oa10": {
+          "desde": 46,
+          "hasta": 71,
+          "unidad": "Unidad 2 · La materia y las fuerzas",
+          "leccion": "Lecciones 1 y 2 · La materia y sus estados",
+          "subtemas": [
+            {
+              "titulo": "¿Qué es la materia?",
+              "pagina": 46
+            },
+            {
+              "titulo": "Los estados de la materia",
+              "pagina": 56
+            },
+            {
+              "titulo": "Evaluación ¿Cómo voy?",
+              "pagina": 70
+            }
+          ]
+        },
+        "cie-4b-oa6": {
+          "desde": 94,
+          "hasta": 113,
+          "unidad": "Unidad 3 · Sistema locomotor y sistema nervioso",
+          "leccion": "Lección 1 · Nuestro cuerpo en movimiento",
+          "subtemas": [
+            {
+              "titulo": "Sistema locomotor, huesos y músculos",
+              "pagina": 94
+            },
+            {
+              "titulo": "Evaluación ¿Cómo voy?",
+              "pagina": 112
+            }
+          ]
+        },
+        "cie-4b-oa7": {
+          "desde": 114,
+          "hasta": 133,
+          "unidad": "Unidad 3 · Sistema locomotor y sistema nervioso",
+          "leccion": "Lección 2 · ¿Cómo reacciona nuestro cuerpo a los estímulos?",
+          "subtemas": [
+            {
+              "titulo": "Sistema nervioso y respuesta a estímulos",
+              "pagina": 114
+            },
+            {
+              "titulo": "Evaluación ¿Cómo voy?",
+              "pagina": 128
+            },
+            {
+              "titulo": "Síntesis y ¿Qué aprendí?",
+              "pagina": 131
+            }
+          ]
+        },
+        "cie-4b-oa1": {
+          "desde": 138,
+          "hasta": 157,
+          "unidad": "Unidad 4 · ¿Cómo son los ecosistemas?",
+          "leccion": "Lección 1 · Conozcamos los ecosistemas",
+          "subtemas": [
+            {
+              "titulo": "Elementos vivos y no vivos del ecosistema",
+              "pagina": 138
+            },
+            {
+              "titulo": "Evaluación ¿Cómo voy?",
+              "pagina": 156
+            }
+          ]
+        },
+        "cie-4b-oa2": {
+          "desde": 158,
+          "hasta": 169,
+          "unidad": "Unidad 4 · ¿Cómo son los ecosistemas?",
+          "leccion": "Lección 2 · Adaptaciones de plantas y animales",
+          "subtemas": [
+            {
+              "titulo": "¿Cómo es la vida en los ecosistemas?",
+              "pagina": 158
+            }
+          ]
+        },
+        "cie-4b-oa3": {
+          "desde": 170,
+          "hasta": 185,
+          "unidad": "Unidad 4 · ¿Cómo son los ecosistemas?",
+          "leccion": "Lección 2 · Cadenas alimentarias",
+          "subtemas": [
+            {
+              "titulo": "Interacciones y cadenas alimentarias",
+              "pagina": 170
+            },
+            {
+              "titulo": "Evaluación ¿Cómo voy?",
+              "pagina": 180
+            },
+            {
+              "titulo": "Síntesis y ¿Qué aprendí?",
+              "pagina": 183
+            }
+          ]
+        }
+      }
+    },
+    {
+      "libroId": "his-4b-mineduc-2026",
+      "asignaturaSlug": "historia",
+      "titulo": "Texto del Estudiante · Historia, Geografía y Ciencias Sociales 4.º Básico",
+      "codigoMineduc": "HISSM26E4B",
+      "editorial": "Edición especial MINEDUC (SM)",
+      "pdfUrl": "https://pub-ad4fc10b506e4a40b982c72a01c4b1d2.r2.dev/libros-mineduc/4b/HISSM26E4B.pdf",
+      "enlaceOficial": "https://www.curriculumnacional.cl/estudiantes/Educacion-General/Historia-Geografia-y-Ciencias-Sociales-4-basico",
+      "paginasTotales": 196,
+      "paginasImpresas": 192,
+      "desfase": 2,
+      "unidades": [
+        {
+          "titulo": "Unidad 1 · Paisajes y recursos naturales de América",
+          "desde": 6,
+          "hasta": 51
+        },
+        {
+          "titulo": "Unidad 2 · Las grandes civilizaciones americanas: mayas, aztecas e incas",
+          "desde": 52,
+          "hasta": 99
+        },
+        {
+          "titulo": "Unidad 3 · Legado y presente de las civilizaciones y pueblos originarios",
+          "desde": 100,
+          "hasta": 133
+        },
+        {
+          "titulo": "Unidad 4 · Organización democrática, derechos y participación en Chile",
+          "desde": 134,
+          "hasta": 183
+        },
+        {
+          "titulo": "Glosario y recortables",
+          "desde": 184,
+          "hasta": 192
+        }
+      ],
+      "oas": {
+        "his-4b-oa8": {
+          "desde": 10,
+          "hasta": 24,
+          "unidad": "Unidad 1 · Paisajes y recursos naturales de América",
+          "leccion": "Lección 1 · Paisajes del continente americano",
+          "subtemas": [
+            {
+              "titulo": "Coordenadas y paisajes de América",
+              "pagina": 10
+            }
+          ]
+        },
+        "his-4b-oa10": {
+          "desde": 25,
+          "hasta": 31,
+          "unidad": "Unidad 1 · Paisajes y recursos naturales de América",
+          "leccion": "Lección 1 · Comparar paisajes de mi región y de América",
+          "subtemas": [
+            {
+              "titulo": "Comparación de paisajes americanos",
+              "pagina": 25
+            }
+          ]
+        },
+        "his-4b-oa9": {
+          "desde": 32,
+          "hasta": 51,
+          "unidad": "Unidad 1 · Paisajes y recursos naturales de América",
+          "leccion": "Lección 2 · Recursos naturales en América",
+          "subtemas": [
+            {
+              "titulo": "Recursos naturales y desarrollo sostenible",
+              "pagina": 32
+            },
+            {
+              "titulo": "Síntesis y evaluación",
+              "pagina": 50
+            }
+          ]
+        },
+        "his-4b-oa4": {
+          "desde": 56,
+          "hasta": 99,
+          "unidad": "Unidad 2 · Las grandes civilizaciones americanas",
+          "leccion": "Lecciones 1 y 2 · Civilizaciones Maya, Azteca e Inca",
+          "subtemas": [
+            {
+              "titulo": "Lección 1 · Civilizaciones Maya y Azteca",
+              "pagina": 56
+            },
+            {
+              "titulo": "Lección 2 · Civilización Inca",
+              "pagina": 78
+            },
+            {
+              "titulo": "Síntesis y evaluación",
+              "pagina": 98
+            }
+          ]
+        },
+        "his-4b-oa12": {
+          "desde": 138,
+          "hasta": 151,
+          "unidad": "Unidad 4 · Organización democrática y derechos",
+          "leccion": "Lección 1 · Derechos fundamentales de las personas",
+          "subtemas": [
+            {
+              "titulo": "Derechos en la vida cotidiana",
+              "pagina": 138
+            }
+          ]
+        },
+        "his-4b-oa11": {
+          "desde": 152,
+          "hasta": 183,
+          "unidad": "Unidad 4 · Organización democrática y derechos",
+          "leccion": "Lecciones 2 y 3 · Organización política y democrática de Chile",
+          "subtemas": [
+            {
+              "titulo": "Autoridades de Chile y democracia",
+              "pagina": 152
+            },
+            {
+              "titulo": "Participación en la comunidad escolar",
+              "pagina": 164
+            },
+            {
+              "titulo": "Síntesis y evaluación",
+              "pagina": 182
+            }
+          ]
+        }
+      }
+    },
+    {
+      "libroId": "ing-4b-mineduc-2026",
+      "asignaturaSlug": "ingles",
+      "titulo": "Student's Book · English 4.º Básico",
+      "codigoMineduc": "INGSA26E4B",
+      "editorial": "Edición especial MINEDUC (Santillana)",
+      "pdfUrl": "https://pub-ad4fc10b506e4a40b982c72a01c4b1d2.r2.dev/libros-mineduc/4b/INGSA26E4B.pdf",
+      "enlaceOficial": "https://www.curriculumnacional.cl/estudiantes/Educacion-General/Ingles-4-basico",
+      "paginasTotales": 132,
+      "paginasImpresas": 128,
+      "desfase": 2,
+      "unidades": [
+        {
+          "titulo": "Unit 1 · Around town",
+          "desde": 6,
+          "hasta": 25
+        },
+        {
+          "titulo": "Unit 2 · Around the world",
+          "desde": 26,
+          "hasta": 45
+        },
+        {
+          "titulo": "Unit 3 · The universe",
+          "desde": 46,
+          "hasta": 65
+        },
+        {
+          "titulo": "Unit 4 · Minibeasts",
+          "desde": 66,
+          "hasta": 85
+        },
+        {
+          "titulo": "Unit 5 · Summer camp",
+          "desde": 86,
+          "hasta": 105
+        },
+        {
+          "titulo": "Unit 6 · Story world",
+          "desde": 106,
+          "hasta": 128
+        }
+      ],
+      "oas": {
+        "ing-4b-u1": {
+          "desde": 6,
+          "hasta": 25,
+          "unidad": "Unit 1 · Around town",
+          "leccion": "Lessons 1 & 2 · My town & My house"
+        },
+        "ing-4b-u2": {
+          "desde": 26,
+          "hasta": 45,
+          "unidad": "Unit 2 · Around the world",
+          "leccion": "Lessons 1 & 2 · Where are you from?"
+        },
+        "ing-4b-u3": {
+          "desde": 46,
+          "hasta": 65,
+          "unidad": "Unit 3 · The universe",
+          "leccion": "Lessons 1 & 2 · Our solar system & In space"
+        },
+        "ing-4b-u4": {
+          "desde": 66,
+          "hasta": 85,
+          "unidad": "Unit 4 · Minibeasts",
+          "leccion": "Lessons 1 & 2 · Small creatures"
+        },
+        "ing-4b-u5": {
+          "desde": 86,
+          "hasta": 105,
+          "unidad": "Unit 5 · Summer camp",
+          "leccion": "Lessons 1 & 2 · Summer camp activities"
+        },
+        "ing-4b-u6": {
+          "desde": 106,
+          "hasta": 125,
+          "unidad": "Unit 6 · Story world",
+          "leccion": "Lessons 1 & 2 · Story characters"
+        }
+      }
+    },
+    {
+      "libroId": "len-4b-mineduc-2026",
+      "asignaturaSlug": "lenguaje",
+      "titulo": "Texto del Estudiante · Lenguaje y Comunicación 4.º Básico",
+      "codigoMineduc": "LYCME26E4B",
+      "editorial": "Leo Primero · MINEDUC",
+      "pdfUrl": "https://pub-ad4fc10b506e4a40b982c72a01c4b1d2.r2.dev/libros-mineduc/4b/LYCME26E4B.pdf",
+      "enlaceOficial": "https://www.curriculumnacional.cl/estudiantes/Educacion-General/Lenguaje-y-Comunicacion-4-basico",
+      "paginasTotales": 308,
+      "paginasImpresas": 304,
+      "desfase": 2,
+      "unidades": [
+        {
+          "titulo": "Lecciones 1 a 6 · Viajes, aventuras y lugares lejanos",
+          "desde": 4,
+          "hasta": 78
+        },
+        {
+          "titulo": "Lecciones 7 a 12 · Sueños, misterios y animales",
+          "desde": 79,
+          "hasta": 153
+        },
+        {
+          "titulo": "Lecciones 13 a 18 · Leyendas, ciudad y personajes",
+          "desde": 154,
+          "hasta": 228
+        },
+        {
+          "titulo": "Lecciones 19 a 24 · Planeta, personas y paisajes",
+          "desde": 229,
+          "hasta": 304
+        }
+      ],
+      "oas": {
+        "len-4b-oa4": {
+          "desde": 4,
+          "hasta": 78,
+          "unidad": "Lecciones 1 a 6 · Narraciones",
+          "leccion": "Comprensión de narraciones, leyendas y cuentos",
+          "subtemas": [
+            {
+              "titulo": "Lección 1 · Un viaje sorpresivo",
+              "pagina": 4
+            },
+            {
+              "titulo": "Lección 3 · Aventuras salvajes",
+              "pagina": 29
+            },
+            {
+              "titulo": "Lección 6 · Historias de lugares lejanos",
+              "pagina": 67
+            }
+          ]
+        },
+        "len-4b-oa5": {
+          "desde": 42,
+          "hasta": 116,
+          "unidad": "Lecciones 4 a 9 · Poesía y lenguaje figurado",
+          "leccion": "Poemas y lenguaje figurado",
+          "subtemas": [
+            {
+              "titulo": "Lección 4 · El universo canta",
+              "pagina": 42
+            },
+            {
+              "titulo": "Lección 5 · Sueños en el aire",
+              "pagina": 54
+            },
+            {
+              "titulo": "Lección 9 · Historias misteriosas",
+              "pagina": 104
+            }
+          ]
+        },
+        "len-4b-oa6": {
+          "desde": 129,
+          "hasta": 253,
+          "unidad": "Lecciones 11 a 20 · Textos no literarios",
+          "leccion": "Lectura de textos informativos y artículos",
+          "subtemas": [
+            {
+              "titulo": "Lección 11 · Animales extraordinarios",
+              "pagina": 129
+            },
+            {
+              "titulo": "Lección 19 · ¡Salvemos a las abejas!",
+              "pagina": 229
+            }
+          ]
+        },
+        "len-4b-oa17": {
+          "desde": 254,
+          "hasta": 304,
+          "unidad": "Lecciones 21 a 24 · Escritura y edición",
+          "leccion": "Escribir, revisar y editar textos",
+          "subtemas": [
+            {
+              "titulo": "Lección 21 · Cuidemos al planeta",
+              "pagina": 254
+            },
+            {
+              "titulo": "Lección 23 · Un mundo mejor",
+              "pagina": 279
+            },
+            {
+              "titulo": "Lección 24 · Paisajes extraordinarios",
+              "pagina": 292
+            }
+          ]
+        }
+      }
+    },
+    {
+      "libroId": "mat-4b-t1-mineduc-2026",
+      "asignaturaSlug": "matematica",
+      "titulo": "Texto del Estudiante · Matemática 4.º Básico (Tomo 1)",
+      "codigoMineduc": "MATME26E4B",
+      "editorial": "Sumo Primero · MINEDUC / CMM U. de Chile",
+      "pdfUrl": "https://pub-ad4fc10b506e4a40b982c72a01c4b1d2.r2.dev/libros-mineduc/4b/MATME26E4B.pdf",
+      "enlaceOficial": "https://www.curriculumnacional.cl/estudiantes/Educacion-General/Matematica-4-basico",
+      "paginasTotales": 220,
+      "paginasImpresas": 216,
+      "desfase": 2,
+      "unidades": [
+        {
+          "titulo": "Unidad 1 · Números hasta 10 000, adición, sustracción y longitud",
+          "desde": 8,
+          "hasta": 95
+        },
+        {
+          "titulo": "Unidad 2 · Multiplicación, división, área, ángulos y patrones",
+          "desde": 96,
+          "hasta": 187
+        },
+        {
+          "titulo": "Glosario y solucionario",
+          "desde": 188,
+          "hasta": 216
+        }
+      ],
+      "oas": {
+        "mat-4b-oa1": {
+          "desde": 10,
+          "hasta": 23,
+          "unidad": "Unidad 1 · Números hasta 10 000",
+          "leccion": "Capítulo 1 · Números hasta 10 000",
+          "subtemas": [
+            {
+              "titulo": "Representación y valor posicional",
+              "pagina": 10
+            },
+            {
+              "titulo": "Comparación y orden",
+              "pagina": 17
+            }
+          ]
+        },
+        "mat-4b-oa3": {
+          "desde": 24,
+          "hasta": 50,
+          "unidad": "Unidad 1 · Números hasta 10 000",
+          "leccion": "Capítulo 2 · Adiciones y sustracciones hasta 1 000",
+          "subtemas": [
+            {
+              "titulo": "Adiciones de números de 3 dígitos",
+              "pagina": 24
+            },
+            {
+              "titulo": "Sustracciones de números de 3 dígitos",
+              "pagina": 31
+            },
+            {
+              "titulo": "Redondeo y estimación",
+              "pagina": 42
+            }
+          ]
+        },
+        "mat-4b-oa22": {
+          "desde": 70,
+          "hasta": 88,
+          "unidad": "Unidad 1 · Medición",
+          "leccion": "Capítulo 5 · Longitud (metros y centímetros)",
+          "subtemas": [
+            {
+              "titulo": "¿Cómo medir? y kilómetro",
+              "pagina": 72
+            },
+            {
+              "titulo": "Conversión de unidades de medida",
+              "pagina": 81
+            }
+          ]
+        },
+        "mat-4b-oa5": {
+          "desde": 98,
+          "hasta": 111,
+          "unidad": "Unidad 2 · Multiplicación y división",
+          "leccion": "Capítulo 6 · Multiplicación (hasta 3 cifras por 1 cifra)",
+          "subtemas": [
+            {
+              "titulo": "Multiplicación por decenas y centenas",
+              "pagina": 98
+            },
+            {
+              "titulo": "Multiplicar 1 dígito por 2 y 3 dígitos",
+              "pagina": 100
+            }
+          ]
+        },
+        "mat-4b-oa7": {
+          "desde": 130,
+          "hasta": 135,
+          "unidad": "Unidad 2 · Multiplicación y división",
+          "leccion": "Capítulo 8 · Resolviendo diversos problemas (incluye dinero)",
+          "subtemas": [
+            {
+              "titulo": "Problemas con operaciones y dinero",
+              "pagina": 130
+            }
+          ]
+        },
+        "mat-4b-oa23": {
+          "desde": 136,
+          "hasta": 155,
+          "unidad": "Unidad 2 · Medición",
+          "leccion": "Capítulo 9 · Área de rectángulos y cuadrados",
+          "subtemas": [
+            {
+              "titulo": "Concepto de área",
+              "pagina": 137
+            },
+            {
+              "titulo": "Área de rectángulos y cuadrados",
+              "pagina": 143
+            },
+            {
+              "titulo": "Área de figuras compuestas",
+              "pagina": 147
+            }
+          ]
+        },
+        "mat-4b-oa13": {
+          "desde": 172,
+          "hasta": 178,
+          "unidad": "Unidad 2 · Patrones y álgebra",
+          "leccion": "Capítulo 11 · Patrones numéricos en tablas",
+          "subtemas": [
+            {
+              "titulo": "Cantidades que cambian juntas siguiendo un patrón",
+              "pagina": 173
+            }
+          ]
+        }
+      }
+    },
+    {
+      "libroId": "mat-4b-t2-mineduc-2026",
+      "asignaturaSlug": "matematica",
+      "titulo": "Texto del Estudiante · Matemática 4.º Básico (Tomo 2)",
+      "codigoMineduc": "MATME26E4B_1",
+      "editorial": "Sumo Primero · MINEDUC / CMM U. de Chile",
+      "pdfUrl": "https://pub-ad4fc10b506e4a40b982c72a01c4b1d2.r2.dev/libros-mineduc/4b/MATME26E4B_1.pdf",
+      "enlaceOficial": "https://www.curriculumnacional.cl/estudiantes/Educacion-General/Matematica-4-basico",
+      "paginasTotales": 220,
+      "paginasImpresas": 216,
+      "desfase": 2,
+      "unidades": [
+        {
+          "titulo": "Unidad 3 · División, volumen, simetría, decimales y datos",
+          "desde": 8,
+          "hasta": 111
+        },
+        {
+          "titulo": "Unidad 4 · Fracciones, ecuaciones, isometrías y vistas",
+          "desde": 112,
+          "hasta": 186
+        },
+        {
+          "titulo": "Glosario y solucionario",
+          "desde": 187,
+          "hasta": 216
+        }
+      ],
+      "oas": {
+        "mat-4b-oa6": {
+          "desde": 10,
+          "hasta": 35,
+          "unidad": "Unidad 3 · División",
+          "leccion": "Capítulo 12 · División por una cifra",
+          "subtemas": [
+            {
+              "titulo": "Reglas de división",
+              "pagina": 10
+            },
+            {
+              "titulo": "Algoritmo de la división",
+              "pagina": 24
+            },
+            {
+              "titulo": "Divisiones con cocientes de 2 dígitos",
+              "pagina": 27
+            }
+          ]
+        },
+        "mat-4b-oa17": {
+          "desde": 59,
+          "hasta": 71,
+          "unidad": "Unidad 3 · Geometría",
+          "leccion": "Capítulo 14 · Simetría",
+          "subtemas": [
+            {
+              "titulo": "Figuras con líneas de simetría",
+              "pagina": 60
+            },
+            {
+              "titulo": "Dibujando figuras simétricas",
+              "pagina": 62
+            },
+            {
+              "titulo": "Simetría en cuadriláteros y triángulos",
+              "pagina": 64
+            }
+          ]
+        },
+        "mat-4b-oa27": {
+          "desde": 92,
+          "hasta": 104,
+          "unidad": "Unidad 3 · Datos y probabilidades",
+          "leccion": "Capítulo 16 · Datos (encuestas, pictogramas y gráficos)",
+          "subtemas": [
+            {
+              "titulo": "Encuestas y registro de datos",
+              "pagina": 92
+            },
+            {
+              "titulo": "Diagrama de puntos y gráficos",
+              "pagina": 100
+            }
+          ]
+        },
+        "mat-4b-oa8": {
+          "desde": 114,
+          "hasta": 125,
+          "unidad": "Unidad 4 · Fracciones",
+          "leccion": "Capítulo 17 · Fracciones",
+          "subtemas": [
+            {
+              "titulo": "Representación de fracciones",
+              "pagina": 114
+            },
+            {
+              "titulo": "Estructura de las fracciones y fracción de un conjunto",
+              "pagina": 120
+            }
+          ]
+        },
+        "mat-4b-oa9": {
+          "desde": 126,
+          "hasta": 130,
+          "unidad": "Unidad 4 · Fracciones",
+          "leccion": "Capítulo 17 · Adición y sustracción de fracciones",
+          "subtemas": [
+            {
+              "titulo": "Adición y sustracción de fracciones",
+              "pagina": 126
+            },
+            {
+              "titulo": "Ejercicios y problemas",
+              "pagina": 129
+            }
+          ]
+        },
+        "mat-4b-oa14": {
+          "desde": 131,
+          "hasta": 138,
+          "unidad": "Unidad 4 · Patrones y álgebra",
+          "leccion": "Capítulo 18 · Ecuaciones e inecuaciones",
+          "subtemas": [
+            {
+              "titulo": "Ecuaciones de adición y sustracción",
+              "pagina": 132
+            },
+            {
+              "titulo": "Inecuaciones",
+              "pagina": 135
+            }
+          ]
+        },
+        "mat-4b-oa18": {
+          "desde": 139,
+          "hasta": 155,
+          "unidad": "Unidad 4 · Geometría",
+          "leccion": "Capítulo 19 · Transformaciones isométricas",
+          "subtemas": [
+            {
+              "titulo": "Traslación",
+              "pagina": 139
+            },
+            {
+              "titulo": "Reflexión",
+              "pagina": 142
+            },
+            {
+              "titulo": "Rotación",
+              "pagina": 146
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

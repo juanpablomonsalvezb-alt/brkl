@@ -1,0 +1,751 @@
+{
+  "curso": "3b",
+  "asignaturas": [
+    {
+      "libroId": "cie-3b-mineduc-2026",
+      "asignaturaSlug": "ciencias",
+      "titulo": "Texto del Estudiante · Ciencias Naturales 3.º Básico",
+      "codigoMineduc": "CNASA26E3B",
+      "editorial": "Edición especial MINEDUC (Santillana)",
+      "pdfUrl": "https://pub-ad4fc10b506e4a40b982c72a01c4b1d2.r2.dev/libros-mineduc/3b/CNASA26E3B.pdf",
+      "enlaceOficial": "https://www.curriculumnacional.cl/estudiantes/Educacion-General/Ciencias-Naturales-3-basico",
+      "paginasTotales": 201,
+      "paginasImpresas": 197,
+      "desfase": 2,
+      "unidades": [
+        {
+          "titulo": "Unidad 1 · El sistema solar",
+          "desde": 6,
+          "hasta": 43
+        },
+        {
+          "titulo": "Unidad 2 · Descubriendo la luz y el sonido",
+          "desde": 44,
+          "hasta": 87
+        },
+        {
+          "titulo": "Unidad 3 · Las plantas",
+          "desde": 88,
+          "hasta": 131
+        },
+        {
+          "titulo": "Unidad 4 · Alimentación saludable",
+          "desde": 132,
+          "hasta": 171
+        },
+        {
+          "titulo": "Glosario y bibliografía",
+          "desde": 172,
+          "hasta": 197
+        }
+      ],
+      "oas": {
+        "cie-3b-oa11": {
+          "desde": 8,
+          "hasta": 25,
+          "unidad": "Unidad 1 · El sistema solar",
+          "leccion": "Lección 1 · ¿Qué hay en el sistema solar?",
+          "subtemas": [
+            {
+              "titulo": "Componentes del sistema solar",
+              "pagina": 8
+            },
+            {
+              "titulo": "Evaluación ¿Cómo voy?",
+              "pagina": 24
+            }
+          ]
+        },
+        "cie-3b-oa12": {
+          "desde": 26,
+          "hasta": 41,
+          "unidad": "Unidad 1 · El sistema solar",
+          "leccion": "Lección 2 · ¿Cómo se mueve la Tierra?",
+          "subtemas": [
+            {
+              "titulo": "Rotación y traslación de la Tierra",
+              "pagina": 26
+            },
+            {
+              "titulo": "Evaluación ¿Cómo voy?",
+              "pagina": 36
+            },
+            {
+              "titulo": "Síntesis y ¿Qué aprendí?",
+              "pagina": 39
+            }
+          ]
+        },
+        "cie-3b-oa10": {
+          "desde": 66,
+          "hasta": 85,
+          "unidad": "Unidad 2 · Descubriendo la luz y el sonido",
+          "leccion": "Lección 2 · ¿Qué es el sonido?",
+          "subtemas": [
+            {
+              "titulo": "El sonido y sus características",
+              "pagina": 66
+            },
+            {
+              "titulo": "Evaluación ¿Cómo voy?",
+              "pagina": 80
+            },
+            {
+              "titulo": "Síntesis y ¿Qué aprendí?",
+              "pagina": 83
+            }
+          ]
+        },
+        "cie-3b-oa2": {
+          "desde": 90,
+          "hasta": 100,
+          "unidad": "Unidad 3 · Las plantas",
+          "leccion": "Lección 1 · El mundo de las plantas",
+          "subtemas": [
+            {
+              "titulo": "Plantas de Chile: nativas y cultivadas",
+              "pagina": 90
+            }
+          ]
+        },
+        "cie-3b-oa4": {
+          "desde": 101,
+          "hasta": 111,
+          "unidad": "Unidad 3 · Las plantas",
+          "leccion": "Lección 1 · Importancia de las plantas",
+          "subtemas": [
+            {
+              "titulo": "Importancia de las plantas y cuidado",
+              "pagina": 101
+            },
+            {
+              "titulo": "Evaluación ¿Cómo voy?",
+              "pagina": 110
+            }
+          ]
+        },
+        "cie-3b-oa5": {
+          "desde": 112,
+          "hasta": 129,
+          "unidad": "Unidad 3 · Las plantas",
+          "leccion": "Lección 2 · Los desechos como recursos",
+          "subtemas": [
+            {
+              "titulo": "Recursos, desechos y las tres R",
+              "pagina": 112
+            },
+            {
+              "titulo": "Evaluación ¿Cómo voy?",
+              "pagina": 124
+            },
+            {
+              "titulo": "Síntesis y ¿Qué aprendí?",
+              "pagina": 127
+            }
+          ]
+        },
+        "cie-3b-oa6": {
+          "desde": 134,
+          "hasta": 169,
+          "unidad": "Unidad 4 · Alimentación saludable",
+          "leccion": "Lecciones 1 y 2 · Alimentos y hábitos saludables",
+          "subtemas": [
+            {
+              "titulo": "Los alimentos",
+              "pagina": 134
+            },
+            {
+              "titulo": "¿Cómo alimentarnos de forma saludable?",
+              "pagina": 148
+            },
+            {
+              "titulo": "Síntesis y ¿Qué aprendí?",
+              "pagina": 167
+            }
+          ]
+        }
+      }
+    },
+    {
+      "libroId": "his-3b-mineduc-2026",
+      "asignaturaSlug": "historia",
+      "titulo": "Texto del Estudiante · Historia, Geografía y Ciencias Sociales 3.º Básico",
+      "codigoMineduc": "HISSA26E3B",
+      "editorial": "Edición especial MINEDUC (Santillana)",
+      "pdfUrl": "https://pub-ad4fc10b506e4a40b982c72a01c4b1d2.r2.dev/libros-mineduc/3b/HISSA26E3B.pdf",
+      "enlaceOficial": "https://www.curriculumnacional.cl/estudiantes/Educacion-General/Historia-Geografia-y-Ciencias-Sociales-3-basico",
+      "paginasTotales": 188,
+      "paginasImpresas": 184,
+      "desfase": 2,
+      "unidades": [
+        {
+          "titulo": "Unidad 1 · ¿Cómo podemos conocer el planeta Tierra?",
+          "desde": 8,
+          "hasta": 47
+        },
+        {
+          "titulo": "Unidad 2 · ¿Cómo vivían los antiguos griegos y qué nos legaron?",
+          "desde": 48,
+          "hasta": 95
+        },
+        {
+          "titulo": "Unidad 3 · ¿Cómo vivían los antiguos romanos y cuál es su legado?",
+          "desde": 96,
+          "hasta": 145
+        },
+        {
+          "titulo": "Unidad 4 · ¿Cómo aportamos a la vida en comunidad?",
+          "desde": 146,
+          "hasta": 181
+        },
+        {
+          "titulo": "Glosario y referencias",
+          "desde": 182,
+          "hasta": 184
+        }
+      ],
+      "oas": {
+        "his-3b-oa7": {
+          "desde": 10,
+          "hasta": 31,
+          "unidad": "Unidad 1 · ¿Cómo podemos conocer el planeta Tierra?",
+          "leccion": "Lecciones 1 y 2 · Continentes, océanos y líneas imaginarias",
+          "subtemas": [
+            {
+              "titulo": "¿Cómo nos localizamos en nuestro entorno?",
+              "pagina": 10
+            },
+            {
+              "titulo": "¿Cómo nos orientamos en el planeta?",
+              "pagina": 20
+            }
+          ]
+        },
+        "his-3b-oa8": {
+          "desde": 32,
+          "hasta": 47,
+          "unidad": "Unidad 1 · ¿Cómo podemos conocer el planeta Tierra?",
+          "leccion": "Lección 3 · ¿Por qué hay tantos paisajes distintos en la Tierra?",
+          "subtemas": [
+            {
+              "titulo": "Zonas climáticas y paisajes de la Tierra",
+              "pagina": 32
+            }
+          ]
+        },
+        "his-3b-oa3": {
+          "desde": 80,
+          "hasta": 145,
+          "unidad": "Unidades 2 y 3 · Grecia y Roma",
+          "leccion": "Legado de antiguos griegos y romanos",
+          "subtemas": [
+            {
+              "titulo": "¿Cuál es el legado de los antiguos griegos?",
+              "pagina": 80
+            },
+            {
+              "titulo": "¿Qué tenemos de los antiguos romanos en nuestras vidas?",
+              "pagina": 132
+            }
+          ]
+        },
+        "his-3b-oa4": {
+          "desde": 50,
+          "hasta": 131,
+          "unidad": "Unidades 2 y 3 · Grecia y Roma",
+          "leccion": "Modos de vida en la Antigüedad y hoy",
+          "subtemas": [
+            {
+              "titulo": "¿Cómo vivían los antiguos griegos?",
+              "pagina": 66
+            },
+            {
+              "titulo": "¿Cómo vivían los antiguos romanos?",
+              "pagina": 112
+            }
+          ]
+        },
+        "his-3b-oa14": {
+          "desde": 148,
+          "hasta": 181,
+          "unidad": "Unidad 4 · ¿Cómo aportamos a la vida en comunidad?",
+          "leccion": "Lecciones 1 a 3 · Convivencia, derechos de niñas y niños e instituciones",
+          "subtemas": [
+            {
+              "titulo": "Buena convivencia",
+              "pagina": 148
+            },
+            {
+              "titulo": "Protección especial de los derechos de los niños",
+              "pagina": 158
+            },
+            {
+              "titulo": "Papel de las instituciones en la sociedad",
+              "pagina": 172
+            }
+          ]
+        }
+      }
+    },
+    {
+      "libroId": "ing-3b-mineduc-2026",
+      "asignaturaSlug": "ingles",
+      "titulo": "Student's Book · English 3.º Básico",
+      "codigoMineduc": "INGSA26E3B",
+      "editorial": "Edición especial MINEDUC (Santillana)",
+      "pdfUrl": "https://pub-ad4fc10b506e4a40b982c72a01c4b1d2.r2.dev/libros-mineduc/3b/INGSA26E3B.pdf",
+      "enlaceOficial": "https://www.curriculumnacional.cl/estudiantes/Educacion-General/Ingles-3-basico",
+      "paginasTotales": 132,
+      "paginasImpresas": 128,
+      "desfase": 2,
+      "unidades": [
+        {
+          "titulo": "Unit 1 · Time for school",
+          "desde": 6,
+          "hasta": 25
+        },
+        {
+          "titulo": "Unit 2 · Sports and free-time activities",
+          "desde": 26,
+          "hasta": 45
+        },
+        {
+          "titulo": "Unit 3 · Seasons come and go",
+          "desde": 46,
+          "hasta": 65
+        },
+        {
+          "titulo": "Unit 4 · Wild animals",
+          "desde": 66,
+          "hasta": 85
+        },
+        {
+          "titulo": "Unit 5 · Transport",
+          "desde": 86,
+          "hasta": 105
+        },
+        {
+          "titulo": "Unit 6 · Summer fun",
+          "desde": 106,
+          "hasta": 128
+        }
+      ],
+      "oas": {
+        "ing-3b-u1": {
+          "desde": 6,
+          "hasta": 25,
+          "unidad": "Unit 1 · Time for school",
+          "leccion": "Lessons 1 & 2 · School & subjects"
+        },
+        "ing-3b-u2": {
+          "desde": 26,
+          "hasta": 45,
+          "unidad": "Unit 2 · Sports and free-time activities",
+          "leccion": "Lessons 1 & 2 · Sports & free time"
+        },
+        "ing-3b-u3": {
+          "desde": 46,
+          "hasta": 65,
+          "unidad": "Unit 3 · Seasons come and go",
+          "leccion": "Lessons 1 & 2 · Weather & seasons"
+        },
+        "ing-3b-u4": {
+          "desde": 66,
+          "hasta": 85,
+          "unidad": "Unit 4 · Wild animals",
+          "leccion": "Lessons 1 & 2 · Nature park & abilities"
+        },
+        "ing-3b-u5": {
+          "desde": 86,
+          "hasta": 105,
+          "unidad": "Unit 5 · Transport",
+          "leccion": "Lessons 1 & 2 · Means of transport"
+        },
+        "ing-3b-u6": {
+          "desde": 106,
+          "hasta": 125,
+          "unidad": "Unit 6 · Summer fun",
+          "leccion": "Lessons 1 & 2 · Fun activities"
+        }
+      }
+    },
+    {
+      "libroId": "len-3b-mineduc-2026",
+      "asignaturaSlug": "lenguaje",
+      "titulo": "Texto del Estudiante · Lenguaje y Comunicación 3.º Básico",
+      "codigoMineduc": "LYCME26E3B",
+      "editorial": "Leo Primero · MINEDUC",
+      "pdfUrl": "https://pub-ad4fc10b506e4a40b982c72a01c4b1d2.r2.dev/libros-mineduc/3b/LYCME26E3B.pdf",
+      "enlaceOficial": "https://www.curriculumnacional.cl/estudiantes/Educacion-General/Lenguaje-y-Comunicacion-3-basico",
+      "paginasTotales": 308,
+      "paginasImpresas": 304,
+      "desfase": 2,
+      "unidades": [
+        {
+          "titulo": "Lecciones 1 a 6 · Lugares, ideas y universo",
+          "desde": 4,
+          "hasta": 78
+        },
+        {
+          "titulo": "Lecciones 7 a 12 · Animales, ayuda y huella ecológica",
+          "desde": 79,
+          "hasta": 154
+        },
+        {
+          "titulo": "Lecciones 13 a 18 · Planeta, tradición oral y fiestas",
+          "desde": 155,
+          "hasta": 228
+        },
+        {
+          "titulo": "Lecciones 19 a 24 · Viajes, estaciones e inventos",
+          "desde": 229,
+          "hasta": 304
+        }
+      ],
+      "oas": {
+        "len-3b-oa4": {
+          "desde": 4,
+          "hasta": 78,
+          "unidad": "Lecciones 1 a 6 · Narraciones",
+          "leccion": "Comprensión de narraciones y cuentos",
+          "subtemas": [
+            {
+              "titulo": "Lección 1 · Mis lugares preferidos",
+              "pagina": 4
+            },
+            {
+              "titulo": "Lección 4 · Aventura espacial",
+              "pagina": 42
+            }
+          ]
+        },
+        "len-3b-oa5": {
+          "desde": 167,
+          "hasta": 240,
+          "unidad": "Lecciones 14 a 19 · Poemas y tradición oral",
+          "leccion": "Poemas y lenguaje figurado",
+          "subtemas": [
+            {
+              "titulo": "Lección 14 · Tesoros de la tradición oral",
+              "pagina": 167
+            },
+            {
+              "titulo": "Lección 17 · Nos movemos con el viento",
+              "pagina": 204
+            }
+          ]
+        },
+        "len-3b-oa6": {
+          "desde": 79,
+          "hasta": 166,
+          "unidad": "Lecciones 7 a 13 · Textos no literarios",
+          "leccion": "Lectura de textos informativos y noticias",
+          "subtemas": [
+            {
+              "titulo": "Lección 12 · Huella ecológica",
+              "pagina": 142
+            },
+            {
+              "titulo": "Lección 13 · Protegemos el planeta",
+              "pagina": 155
+            }
+          ]
+        },
+        "len-3b-oa17": {
+          "desde": 241,
+          "hasta": 304,
+          "unidad": "Lecciones 20 a 24 · Escritura y revisión",
+          "leccion": "Escribir, revisar y editar textos",
+          "subtemas": [
+            {
+              "titulo": "Lección 22 · Animales geniales",
+              "pagina": 267
+            },
+            {
+              "titulo": "Lección 24 · Inventos y más inventos",
+              "pagina": 292
+            }
+          ]
+        }
+      }
+    },
+    {
+      "libroId": "mat-3b-t1-mineduc-2026",
+      "asignaturaSlug": "matematica",
+      "titulo": "Texto del Estudiante · Matemática 3.º Básico (Tomo 1)",
+      "codigoMineduc": "MATME26E3B",
+      "editorial": "Sumo Primero · MINEDUC / CMM U. de Chile",
+      "pdfUrl": "https://pub-ad4fc10b506e4a40b982c72a01c4b1d2.r2.dev/libros-mineduc/3b/MATME26E3B.pdf",
+      "enlaceOficial": "https://www.curriculumnacional.cl/estudiantes/Educacion-General/Matematica-3-basico",
+      "paginasTotales": 212,
+      "paginasImpresas": 208,
+      "desfase": 2,
+      "unidades": [
+        {
+          "titulo": "Unidad 1 · Números hasta 1 000, adición, sustracción y patrones",
+          "desde": 8,
+          "hasta": 97
+        },
+        {
+          "titulo": "Unidad 2 · Tiempo, tablas de multiplicar y división",
+          "desde": 98,
+          "hasta": 191
+        },
+        {
+          "titulo": "Glosario y solucionario",
+          "desde": 192,
+          "hasta": 208
+        }
+      ],
+      "oas": {
+        "mat-3b-oa2": {
+          "desde": 11,
+          "hasta": 19,
+          "unidad": "Unidad 1 · Números hasta 1 000",
+          "leccion": "Capítulo 1 · Leer y representar números hasta 1 000",
+          "subtemas": [
+            {
+              "titulo": "Números mayores que 100",
+              "pagina": 12
+            }
+          ]
+        },
+        "mat-3b-oa5": {
+          "desde": 20,
+          "hasta": 25,
+          "unidad": "Unidad 1 · Números hasta 1 000",
+          "leccion": "Capítulo 1 · Unidades, decenas y centenas",
+          "subtemas": [
+            {
+              "titulo": "Valor posicional hasta 1 000",
+              "pagina": 20
+            }
+          ]
+        },
+        "mat-3b-oa3": {
+          "desde": 26,
+          "hasta": 34,
+          "unidad": "Unidad 1 · Números hasta 1 000",
+          "leccion": "Capítulo 1 · Comparar y ordenar hasta 1 000",
+          "subtemas": [
+            {
+              "titulo": "Signos > y <",
+              "pagina": 26
+            },
+            {
+              "titulo": "Números en tu vida diaria y problemas",
+              "pagina": 30
+            }
+          ]
+        },
+        "mat-3b-oa6": {
+          "desde": 35,
+          "hasta": 79,
+          "unidad": "Unidad 1 · Adición y sustracción",
+          "leccion": "Capítulos 2 y 3 · Sumar y restar hasta 1 000",
+          "subtemas": [
+            {
+              "titulo": "Adición en forma vertical",
+              "pagina": 35
+            },
+            {
+              "titulo": "Sustracción en forma vertical",
+              "pagina": 60
+            }
+          ]
+        },
+        "mat-3b-oa12": {
+          "desde": 80,
+          "hasta": 88,
+          "unidad": "Unidad 1 · Patrones",
+          "leccion": "Capítulo 4 · Patrones numéricos",
+          "subtemas": [
+            {
+              "titulo": "Patrones en la tabla del 100",
+              "pagina": 81
+            },
+            {
+              "titulo": "Cantidades que cambian juntas",
+              "pagina": 86
+            }
+          ]
+        },
+        "mat-3b-oa8": {
+          "desde": 115,
+          "hasta": 142,
+          "unidad": "Unidad 2 · Multiplicación y división",
+          "leccion": "Capítulo 6 · Tablas de multiplicar hasta 10",
+          "subtemas": [
+            {
+              "titulo": "Tablas del 2, 5, 10, 3 y 4",
+              "pagina": 115
+            },
+            {
+              "titulo": "Tablas del 6, 7, 8, 9 y 1",
+              "pagina": 126
+            },
+            {
+              "titulo": "Problemas de multiplicación",
+              "pagina": 139
+            }
+          ]
+        },
+        "mat-3b-oa10": {
+          "desde": 143,
+          "hasta": 161,
+          "unidad": "Unidad 2 · Multiplicación y división",
+          "leccion": "Capítulo 7 · Problemas de aplicación y dinero",
+          "subtemas": [
+            {
+              "titulo": "Estrategias y problemas",
+              "pagina": 143
+            },
+            {
+              "titulo": "Problemas 1 y 2",
+              "pagina": 159
+            }
+          ]
+        },
+        "mat-3b-oa9": {
+          "desde": 162,
+          "hasta": 183,
+          "unidad": "Unidad 2 · Multiplicación y división",
+          "leccion": "Capítulo 8 · División con las tablas",
+          "subtemas": [
+            {
+              "titulo": "Repartir equitativamente",
+              "pagina": 162
+            },
+            {
+              "titulo": "Agrupar y división con 1 y 0",
+              "pagina": 171
+            },
+            {
+              "titulo": "Ejercicios y problemas",
+              "pagina": 180
+            }
+          ]
+        }
+      }
+    },
+    {
+      "libroId": "mat-3b-t2-mineduc-2026",
+      "asignaturaSlug": "matematica",
+      "titulo": "Texto del Estudiante · Matemática 3.º Básico (Tomo 2)",
+      "codigoMineduc": "MATME26E3B_1",
+      "editorial": "Sumo Primero · MINEDUC / CMM U. de Chile",
+      "pdfUrl": "https://pub-ad4fc10b506e4a40b982c72a01c4b1d2.r2.dev/libros-mineduc/3b/MATME26E3B_1.pdf",
+      "enlaceOficial": "https://www.curriculumnacional.cl/estudiantes/Educacion-General/Matematica-3-basico",
+      "paginasTotales": 172,
+      "paginasImpresas": 168,
+      "desfase": 2,
+      "unidades": [
+        {
+          "titulo": "Unidad 3 · Localización, figuras 3D/2D, perímetro y triángulos",
+          "desde": 8,
+          "hasta": 79
+        },
+        {
+          "titulo": "Unidad 4 · Datos, fracciones y masa",
+          "desde": 80,
+          "hasta": 135
+        },
+        {
+          "titulo": "Glosario y solucionario",
+          "desde": 136,
+          "hasta": 168
+        }
+      ],
+      "oas": {
+        "mat-3b-oa15": {
+          "desde": 19,
+          "hasta": 38,
+          "unidad": "Unidad 3 · Geometría",
+          "leccion": "Capítulo 10 · Figuras y cuerpos geométricos (3D y 2D)",
+          "subtemas": [
+            {
+              "titulo": "Paralelepípedos, cubos y sus redes",
+              "pagina": 22
+            },
+            {
+              "titulo": "Pirámides y cuerpos redondos",
+              "pagina": 29
+            },
+            {
+              "titulo": "Ejercicios y problemas",
+              "pagina": 36
+            }
+          ]
+        },
+        "mat-3b-oa21": {
+          "desde": 39,
+          "hasta": 56,
+          "unidad": "Unidad 3 · Medición",
+          "leccion": "Capítulo 11 · Perímetro",
+          "subtemas": [
+            {
+              "titulo": "Perímetro de un rectángulo y cuadrado",
+              "pagina": 41
+            },
+            {
+              "titulo": "Perímetro de otras figuras",
+              "pagina": 47
+            },
+            {
+              "titulo": "Ejercicios y problemas",
+              "pagina": 54
+            }
+          ]
+        },
+        "mat-3b-oa25": {
+          "desde": 82,
+          "hasta": 102,
+          "unidad": "Unidad 4 · Datos y probabilidades",
+          "leccion": "Capítulo 13 · Representando datos (pictogramas y gráficos)",
+          "subtemas": [
+            {
+              "titulo": "Representación con gráfico de barras",
+              "pagina": 83
+            },
+            {
+              "titulo": "Construcción de gráficos y recolección de datos",
+              "pagina": 85
+            }
+          ]
+        },
+        "mat-3b-oa11": {
+          "desde": 103,
+          "hasta": 112,
+          "unidad": "Unidad 4 · Fracciones",
+          "leccion": "Capítulo 14 · Fracciones de uso común",
+          "subtemas": [
+            {
+              "titulo": "Representación de fracciones",
+              "pagina": 103
+            },
+            {
+              "titulo": "Comparación de fracciones",
+              "pagina": 110
+            }
+          ]
+        },
+        "mat-3b-oa22": {
+          "desde": 113,
+          "hasta": 127,
+          "unidad": "Unidad 4 · Medición",
+          "leccion": "Capítulo 15 · Masa (gramos y kilogramos)",
+          "subtemas": [
+            {
+              "titulo": "¿Cómo representar la masa?",
+              "pagina": 114
+            },
+            {
+              "titulo": "Tamaño, masa y problemas",
+              "pagina": 122
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

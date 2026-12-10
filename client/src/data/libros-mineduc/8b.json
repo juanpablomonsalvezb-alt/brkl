@@ -1,0 +1,866 @@
+{
+  "curso": "8b",
+  "asignaturas": [
+    {
+      "libroId": "mat-8b-mineduc-2026",
+      "asignaturaSlug": "matematica",
+      "titulo": "Texto del Estudiante · Matemática 8.º Básico",
+      "codigoMineduc": "MATSA26E8B",
+      "editorial": "Edición especial MINEDUC (Santillana)",
+      "pdfUrl": "https://pub-ad4fc10b506e4a40b982c72a01c4b1d2.r2.dev/libros-mineduc/8b/MATSA26E8B.pdf",
+      "enlaceOficial": "https://www.curriculumnacional.cl/estudiantes/Educacion-General/Matematica-8-basico",
+      "paginasTotales": 164,
+      "paginasImpresas": 160,
+      "desfase": 2,
+      "unidades": [
+        {
+          "titulo": "Unidad 1 · Números",
+          "desde": 6,
+          "hasta": 47
+        },
+        {
+          "titulo": "Unidad 2 · Álgebra y funciones",
+          "desde": 48,
+          "hasta": 83
+        },
+        {
+          "titulo": "Unidad 3 · Geometría",
+          "desde": 84,
+          "hasta": 119
+        },
+        {
+          "titulo": "Unidad 4 · Probabilidad y estadística",
+          "desde": 120,
+          "hasta": 155
+        },
+        {
+          "titulo": "Glosario y créditos",
+          "desde": 156,
+          "hasta": 160
+        }
+      ],
+      "oas": {
+        "mat-8b-oa1": {
+          "desde": 8,
+          "hasta": 15,
+          "unidad": "Unidad 1 · Números",
+          "leccion": "Lección 1: Números enteros (ℤ)",
+          "subtemas": [
+            {
+              "titulo": "Multiplicación de números enteros",
+              "pagina": 8
+            },
+            {
+              "titulo": "División de números enteros",
+              "pagina": 12
+            }
+          ]
+        },
+        "mat-8b-oa2": {
+          "desde": 16,
+          "hasta": 29,
+          "unidad": "Unidad 1 · Números",
+          "leccion": "Lección 2: Números racionales (ℚ)",
+          "subtemas": [
+            {
+              "titulo": "El conjunto de los números racionales",
+              "pagina": 16
+            },
+            {
+              "titulo": "Adición y sustracción en ℚ",
+              "pagina": 22
+            },
+            {
+              "titulo": "Multiplicación y división en ℚ",
+              "pagina": 26
+            }
+          ]
+        },
+        "mat-8b-oa3": {
+          "desde": 30,
+          "hasta": 37,
+          "unidad": "Unidad 1 · Números",
+          "leccion": "Lección 3: Potencias",
+          "subtemas": [
+            {
+              "titulo": "Multiplicación de potencias",
+              "pagina": 30
+            },
+            {
+              "titulo": "División de potencias",
+              "pagina": 34
+            }
+          ]
+        },
+        "mat-8b-oa4": {
+          "desde": 38,
+          "hasta": 45,
+          "unidad": "Unidad 1 · Números",
+          "leccion": "Lección 3: Raíz cuadrada y variaciones porcentuales",
+          "subtemas": [
+            {
+              "titulo": "Raíz cuadrada",
+              "pagina": 38
+            },
+            {
+              "titulo": "Variaciones porcentuales",
+              "pagina": 42
+            }
+          ]
+        },
+        "mat-8b-oa8": {
+          "desde": 50,
+          "hasta": 63,
+          "unidad": "Unidad 2 · Álgebra y funciones",
+          "leccion": "Lección 1: Expresiones algebraicas, ecuaciones e inecuaciones",
+          "subtemas": [
+            {
+              "titulo": "Operaciones con expresiones algebraicas",
+              "pagina": 50
+            },
+            {
+              "titulo": "Ecuaciones",
+              "pagina": 54
+            },
+            {
+              "titulo": "Inecuaciones",
+              "pagina": 60
+            }
+          ]
+        },
+        "mat-8b-oa10": {
+          "desde": 64,
+          "hasta": 82,
+          "unidad": "Unidad 2 · Álgebra y funciones",
+          "leccion": "Lección 2: Funciones",
+          "subtemas": [
+            {
+              "titulo": "Concepto y representación de una función",
+              "pagina": 64
+            },
+            {
+              "titulo": "Función lineal",
+              "pagina": 70
+            },
+            {
+              "titulo": "Función afín",
+              "pagina": 76
+            }
+          ]
+        },
+        "mat-8b-oa12": {
+          "desde": 86,
+          "hasta": 97,
+          "unidad": "Unidad 3 · Geometría",
+          "leccion": "Lección 1: Teorema de Pitágoras",
+          "subtemas": [
+            {
+              "titulo": "Teorema de Pitágoras",
+              "pagina": 86
+            },
+            {
+              "titulo": "Aplicaciones del teorema de Pitágoras",
+              "pagina": 92
+            }
+          ]
+        },
+        "mat-8b-oa13": {
+          "desde": 98,
+          "hasta": 115,
+          "unidad": "Unidad 3 · Geometría",
+          "leccion": "Lección 2: Transformaciones isométricas",
+          "subtemas": [
+            {
+              "titulo": "Traslación",
+              "pagina": 98
+            },
+            {
+              "titulo": "Rotación",
+              "pagina": 102
+            },
+            {
+              "titulo": "Reflexión",
+              "pagina": 106
+            },
+            {
+              "titulo": "Composición de transformaciones",
+              "pagina": 110
+            },
+            {
+              "titulo": "Transformaciones en el espacio",
+              "pagina": 114
+            }
+          ]
+        },
+        "mat-8b-oa15": {
+          "desde": 130,
+          "hasta": 139,
+          "unidad": "Unidad 4 · Probabilidad y estadística",
+          "leccion": "Lección 1: Medidas de posición",
+          "subtemas": [
+            {
+              "titulo": "Medidas de posición (percentiles y cuartiles)",
+              "pagina": 130
+            }
+          ]
+        },
+        "mat-8b-oa16": {
+          "desde": 122,
+          "hasta": 129,
+          "unidad": "Unidad 4 · Probabilidad y estadística",
+          "leccion": "Lección 1: Representaciones gráficas",
+          "subtemas": [
+            {
+              "titulo": "Representaciones gráficas y evaluación crítica",
+              "pagina": 122
+            }
+          ]
+        }
+      }
+    },
+    {
+      "libroId": "cie-8b-mineduc-2026",
+      "asignaturaSlug": "ciencias-naturales",
+      "titulo": "Texto del Estudiante · Ciencias Naturales 8.º Básico",
+      "codigoMineduc": "CNASM26E8B",
+      "editorial": "Edición especial MINEDUC (SM)",
+      "pdfUrl": "https://pub-ad4fc10b506e4a40b982c72a01c4b1d2.r2.dev/libros-mineduc/8b/CNASM26E8B.pdf",
+      "enlaceOficial": "https://www.curriculumnacional.cl/estudiantes/Educacion-General/Ciencias-Naturales-8-basico",
+      "paginasTotales": 164,
+      "paginasImpresas": 160,
+      "desfase": 2,
+      "unidades": [
+        {
+          "titulo": "Unidad 1 · Nutrición y salud",
+          "desde": 6,
+          "hasta": 49
+        },
+        {
+          "titulo": "Unidad 2 · Célula: unidad de vida",
+          "desde": 50,
+          "hasta": 83
+        },
+        {
+          "titulo": "Unidad 3 · La energía en nuestro planeta",
+          "desde": 84,
+          "hasta": 119
+        },
+        {
+          "titulo": "Unidad 4 · La materia más allá de lo visible",
+          "desde": 120,
+          "hasta": 155
+        },
+        {
+          "titulo": "Glosario y bibliografía",
+          "desde": 156,
+          "hasta": 160
+        }
+      ],
+      "oas": {
+        "cie-8b-oa5": {
+          "desde": 8,
+          "hasta": 33,
+          "unidad": "Unidad 1 · Nutrición y salud",
+          "leccion": "Lección 1: Nuestro cuerpo, un todo organizado",
+          "subtemas": [
+            {
+              "titulo": "Interacción de sistemas corporales",
+              "pagina": 8
+            }
+          ]
+        },
+        "cie-8b-oa7": {
+          "desde": 34,
+          "hasta": 49,
+          "unidad": "Unidad 1 · Nutrición y salud",
+          "leccion": "Lección 2: Cuidemos nuestra salud",
+          "subtemas": [
+            {
+              "titulo": "Alimentación, ejercicio y vida saludable",
+              "pagina": 34
+            },
+            {
+              "titulo": "Síntesis de unidad",
+              "pagina": 48
+            }
+          ]
+        },
+        "cie-8b-oa2": {
+          "desde": 52,
+          "hasta": 69,
+          "unidad": "Unidad 2 · Célula: unidad de vida",
+          "leccion": "Lección 3: La célula, unidad fundamental de la vida",
+          "subtemas": [
+            {
+              "titulo": "Estructura y especialización celular",
+              "pagina": 52
+            }
+          ]
+        },
+        "cie-8b-oa4": {
+          "desde": 70,
+          "hasta": 83,
+          "unidad": "Unidad 2 · Célula: unidad de vida",
+          "leccion": "Lección 4: El mundo de las plantas",
+          "subtemas": [
+            {
+              "titulo": "Transporte, gases y respuestas en plantas",
+              "pagina": 70
+            },
+            {
+              "titulo": "Síntesis de unidad",
+              "pagina": 82
+            }
+          ]
+        },
+        "cie-8b-oa10": {
+          "desde": 86,
+          "hasta": 101,
+          "unidad": "Unidad 3 · La energía en nuestro planeta",
+          "leccion": "Lección 5: La corriente eléctrica",
+          "subtemas": [
+            {
+              "titulo": "Circuitos eléctricos, Ohm y eficiencia",
+              "pagina": 86
+            }
+          ]
+        },
+        "cie-8b-oa11": {
+          "desde": 102,
+          "hasta": 119,
+          "unidad": "Unidad 3 · La energía en nuestro planeta",
+          "leccion": "Lección 6: ¡Qué calor!",
+          "subtemas": [
+            {
+              "titulo": "Calor, temperatura y transferencia térmica",
+              "pagina": 102
+            },
+            {
+              "titulo": "Síntesis de unidad",
+              "pagina": 118
+            }
+          ]
+        },
+        "cie-8b-oa12": {
+          "desde": 122,
+          "hasta": 139,
+          "unidad": "Unidad 4 · La materia más allá de lo visible",
+          "leccion": "Lección 7: La composición de la materia",
+          "subtemas": [
+            {
+              "titulo": "Evolución de los modelos atómicos",
+              "pagina": 122
+            }
+          ]
+        },
+        "cie-8b-oa14": {
+          "desde": 140,
+          "hasta": 155,
+          "unidad": "Unidad 4 · La materia más allá de lo visible",
+          "leccion": "Lección 8: Organización de la materia",
+          "subtemas": [
+            {
+              "titulo": "Tabla periódica y enlaces químicos",
+              "pagina": 140
+            },
+            {
+              "titulo": "Síntesis de unidad",
+              "pagina": 154
+            }
+          ]
+        }
+      }
+    },
+    {
+      "libroId": "his-8b-mineduc-2026",
+      "asignaturaSlug": "historia",
+      "titulo": "Texto del Estudiante · Historia, Geografía y Cs. Sociales 8.º Básico",
+      "codigoMineduc": "HISSM26E8B",
+      "editorial": "Edición especial MINEDUC (SM)",
+      "pdfUrl": "https://pub-ad4fc10b506e4a40b982c72a01c4b1d2.r2.dev/libros-mineduc/8b/HISSM26E8B.pdf",
+      "enlaceOficial": "https://www.curriculumnacional.cl/estudiantes/Educacion-General/Historia-Geografia-y-Ciencias-Sociales-8-basico",
+      "paginasTotales": 180,
+      "paginasImpresas": 176,
+      "desfase": 2,
+      "unidades": [
+        {
+          "titulo": "Unidad 1 · Los inicios de la modernidad",
+          "desde": 6,
+          "hasta": 51
+        },
+        {
+          "titulo": "Unidad 2 · Formación de la sociedad americana",
+          "desde": 52,
+          "hasta": 89
+        },
+        {
+          "titulo": "Unidad 3 · Ilustración e independencia",
+          "desde": 90,
+          "hasta": 131
+        },
+        {
+          "titulo": "Unidad 4 · Sociedad y territorio: la región",
+          "desde": 132,
+          "hasta": 169
+        },
+        {
+          "titulo": "Glosario y atlas",
+          "desde": 170,
+          "hasta": 176
+        }
+      ],
+      "oas": {
+        "his-8b-oa2": {
+          "desde": 8,
+          "hasta": 27,
+          "unidad": "Unidad 1 · Los inicios de la modernidad",
+          "leccion": "Lección 1: Bases de la Edad Moderna",
+          "subtemas": [
+            {
+              "titulo": "Humanismo y Renacimiento",
+              "pagina": 14
+            },
+            {
+              "titulo": "Ruptura de la unidad religiosa",
+              "pagina": 18
+            },
+            {
+              "titulo": "Imprenta y revolución científica",
+              "pagina": 20
+            }
+          ]
+        },
+        "his-8b-oa3": {
+          "desde": 28,
+          "hasta": 41,
+          "unidad": "Unidad 1 · Los inicios de la modernidad",
+          "leccion": "Lección 2: El Estado moderno",
+          "subtemas": [
+            {
+              "titulo": "Centralización del poder",
+              "pagina": 32
+            },
+            {
+              "titulo": "Ejércitos profesionales y burocracia",
+              "pagina": 38
+            }
+          ]
+        },
+        "his-8b-oa4": {
+          "desde": 42,
+          "hasta": 50,
+          "unidad": "Unidad 1 · Los inicios de la modernidad",
+          "leccion": "Lección 2: Expansión europea y mercantilismo",
+          "subtemas": [
+            {
+              "titulo": "La expansión europea",
+              "pagina": 42
+            },
+            {
+              "titulo": "El mercantilismo y revolución de precios",
+              "pagina": 44
+            }
+          ]
+        },
+        "his-8b-oa7": {
+          "desde": 54,
+          "hasta": 63,
+          "unidad": "Unidad 2 · Formación de la sociedad americana",
+          "leccion": "Lección 1: Expansión y debate sobre la población indígena",
+          "subtemas": [
+            {
+              "titulo": "Ampliación del mundo conocido",
+              "pagina": 58
+            },
+            {
+              "titulo": "Debate en torno a la población indígena",
+              "pagina": 62
+            }
+          ]
+        },
+        "his-8b-oa11": {
+          "desde": 64,
+          "hasta": 73,
+          "unidad": "Unidad 2 · Formación de la sociedad americana",
+          "leccion": "Lección 1: Formación de la sociedad colonial",
+          "subtemas": [
+            {
+              "titulo": "Administración y formas de trabajo colonial",
+              "pagina": 64
+            },
+            {
+              "titulo": "Mestizaje y evangelización",
+              "pagina": 68
+            }
+          ]
+        },
+        "his-8b-oa12": {
+          "desde": 74,
+          "hasta": 88,
+          "unidad": "Unidad 2 · Formación de la sociedad americana",
+          "leccion": "Lección 2: Sociedad colonial en Chile y frontera",
+          "subtemas": [
+            {
+              "titulo": "Guerra de Arauco y sociedad de frontera",
+              "pagina": 76
+            },
+            {
+              "titulo": "Mundo rural y patrimonio colonial",
+              "pagina": 82
+            }
+          ]
+        },
+        "his-8b-oa14": {
+          "desde": 92,
+          "hasta": 107,
+          "unidad": "Unidad 3 · Ilustración e independencia",
+          "leccion": "Lección 1: Ilustración y su influencia",
+          "subtemas": [
+            {
+              "titulo": "Tolerancia, poderes del Estado y soberanía",
+              "pagina": 96
+            },
+            {
+              "titulo": "Ilustración y revoluciones",
+              "pagina": 104
+            }
+          ]
+        },
+        "his-8b-oa18": {
+          "desde": 108,
+          "hasta": 111,
+          "unidad": "Unidad 3 · Ilustración e independencia",
+          "leccion": "Lección 1: Derechos fundamentales",
+          "subtemas": [
+            {
+              "titulo": "Derechos fundamentales",
+              "pagina": 108
+            },
+            {
+              "titulo": "La ampliación de los derechos",
+              "pagina": 110
+            }
+          ]
+        },
+        "his-8b-oa16": {
+          "desde": 112,
+          "hasta": 130,
+          "unidad": "Unidad 3 · Ilustración e independencia",
+          "leccion": "Lección 2: Independencia de América y de Chile",
+          "subtemas": [
+            {
+              "titulo": "Causas de la independencia",
+              "pagina": 116
+            },
+            {
+              "titulo": "Independencia en América y en Chile",
+              "pagina": 118
+            },
+            {
+              "titulo": "Modelo republicano",
+              "pagina": 122
+            }
+          ]
+        },
+        "his-8b-oa20": {
+          "desde": 134,
+          "hasta": 149,
+          "unidad": "Unidad 4 · Sociedad y territorio: la región",
+          "leccion": "Lección 1: La región geográfica",
+          "subtemas": [
+            {
+              "titulo": "El concepto de región",
+              "pagina": 138
+            },
+            {
+              "titulo": "Regiones naturales y regionalización en Chile",
+              "pagina": 144
+            }
+          ]
+        },
+        "his-8b-oa21": {
+          "desde": 150,
+          "hasta": 161,
+          "unidad": "Unidad 4 · Sociedad y territorio: la región",
+          "leccion": "Lección 2: Desafíos demográficos y de conectividad",
+          "subtemas": [
+            {
+              "titulo": "Situación demográfica",
+              "pagina": 152
+            },
+            {
+              "titulo": "Conexión y aislamiento regional",
+              "pagina": 158
+            }
+          ]
+        },
+        "his-8b-oa22": {
+          "desde": 154,
+          "hasta": 169,
+          "unidad": "Unidad 4 · Sociedad y territorio: la región",
+          "leccion": "Lección 2: Desarrollo humano y desarrollo sostenible",
+          "subtemas": [
+            {
+              "titulo": "Economía y desarrollo regional",
+              "pagina": 154
+            },
+            {
+              "titulo": "Diversidad productiva y desarrollo sostenible",
+              "pagina": 162
+            }
+          ]
+        }
+      }
+    },
+    {
+      "libroId": "len-8b-mineduc-2026",
+      "asignaturaSlug": "lengua-y-literatura",
+      "titulo": "Texto del Estudiante · Lengua y Literatura 8.º Básico",
+      "codigoMineduc": "LYLSA26E8B",
+      "editorial": "Edición especial MINEDUC (Santillana)",
+      "pdfUrl": "https://pub-ad4fc10b506e4a40b982c72a01c4b1d2.r2.dev/libros-mineduc/8b/LYLSA26E8B.pdf",
+      "enlaceOficial": "https://www.curriculumnacional.cl/estudiantes/Educacion-General/Lengua-y-Literatura-8-basico",
+      "paginasTotales": 180,
+      "paginasImpresas": 176,
+      "desfase": 2,
+      "unidades": [
+        {
+          "titulo": "Unidad 1 · ¿Dónde empieza el amor?",
+          "desde": 6,
+          "hasta": 45
+        },
+        {
+          "titulo": "Unidad 2 · ¿Es todo como parece?",
+          "desde": 46,
+          "hasta": 87
+        },
+        {
+          "titulo": "Unidad 3 · ¿Qué queda del pasado?",
+          "desde": 88,
+          "hasta": 131
+        },
+        {
+          "titulo": "Unidad 4 · ¿Hacia dónde va el futuro?",
+          "desde": 132,
+          "hasta": 173
+        },
+        {
+          "titulo": "Referencias",
+          "desde": 174,
+          "hasta": 176
+        }
+      ],
+      "oas": {
+        "len-8b-oa4": {
+          "desde": 8,
+          "hasta": 27,
+          "unidad": "Unidad 1 · ¿Dónde empieza el amor?",
+          "leccion": "Lecciones 1 y 2: Poesía y visiones del amor",
+          "subtemas": [
+            {
+              "titulo": "Lección 1: En un instante mágico",
+              "pagina": 10
+            },
+            {
+              "titulo": "Lección 2: En un rincón cotidiano",
+              "pagina": 18
+            }
+          ]
+        },
+        "len-8b-oa3": {
+          "desde": 48,
+          "hasta": 71,
+          "unidad": "Unidad 2 · ¿Es todo como parece?",
+          "leccion": "Lecciones 1 y 2: Análisis de narraciones y misterio",
+          "subtemas": [
+            {
+              "titulo": "Lección 1: Lo que no queremos ver",
+              "pagina": 50
+            },
+            {
+              "titulo": "Lección 2: Lo que debemos descifrar",
+              "pagina": 62
+            }
+          ]
+        },
+        "len-8b-oa10": {
+          "desde": 72,
+          "hasta": 84,
+          "unidad": "Unidad 2 · ¿Es todo como parece?",
+          "leccion": "Lecciones 3 y 4: Evaluación crítica de textos mediáticos",
+          "subtemas": [
+            {
+              "titulo": "Lección 3: Lo que vemos distinto",
+              "pagina": 72
+            },
+            {
+              "titulo": "Lección 4: Lo que nos quieren hacer creer",
+              "pagina": 76
+            }
+          ]
+        },
+        "len-8b-oa8": {
+          "desde": 90,
+          "hasta": 117,
+          "unidad": "Unidad 3 · ¿Qué queda del pasado?",
+          "leccion": "Lecciones 1 a 3: Dilemas, héroes y visiones de mundo",
+          "subtemas": [
+            {
+              "titulo": "Lección 1: Aventuras que atraviesan el tiempo",
+              "pagina": 92
+            },
+            {
+              "titulo": "Lección 2: Heroísmos revisitados",
+              "pagina": 104
+            },
+            {
+              "titulo": "Lección 3: Historias de vidas y de pueblos",
+              "pagina": 110
+            }
+          ]
+        },
+        "len-8b-oa9": {
+          "desde": 134,
+          "hasta": 159,
+          "unidad": "Unidad 4 · ¿Hacia dónde va el futuro?",
+          "leccion": "Lecciones 1 a 3: Textos argumentativos y mundo distópico",
+          "subtemas": [
+            {
+              "titulo": "Lección 1: Hacia un mundo distópico",
+              "pagina": 136
+            },
+            {
+              "titulo": "Lección 2: Más allá de lo imaginado",
+              "pagina": 148
+            },
+            {
+              "titulo": "Lección 3: A donde anhelamos llegar",
+              "pagina": 152
+            }
+          ]
+        },
+        "len-8b-oa16": {
+          "desde": 160,
+          "hasta": 168,
+          "unidad": "Unidad 4 · ¿Hacia dónde va el futuro?",
+          "leccion": "Lección 4: Planificación, escritura y edición",
+          "subtemas": [
+            {
+              "titulo": "Lección 4: En la ruta de nuestras acciones",
+              "pagina": 160
+            },
+            {
+              "titulo": "Produzco mis textos y Ojo con el lenguaje",
+              "pagina": 165
+            }
+          ]
+        }
+      }
+    },
+    {
+      "libroId": "ing-8b-mineduc-2026",
+      "asignaturaSlug": "ingles",
+      "titulo": "Student's Book · English 8.º Básico",
+      "codigoMineduc": "INGPC26E8B",
+      "editorial": "Edición especial MINEDUC",
+      "pdfUrl": "https://pub-ad4fc10b506e4a40b982c72a01c4b1d2.r2.dev/libros-mineduc/8b/INGPC26E8B.pdf",
+      "enlaceOficial": "https://www.curriculumnacional.cl/estudiantes/Educacion-General/Ingles-8-basico",
+      "paginasTotales": 124,
+      "paginasImpresas": 120,
+      "desfase": 2,
+      "unidades": [
+        {
+          "titulo": "Unit 1 · Artful Expressions",
+          "desde": 6,
+          "hasta": 31
+        },
+        {
+          "titulo": "Unit 2 · Discoveries",
+          "desde": 32,
+          "hasta": 57
+        },
+        {
+          "titulo": "Unit 3 · Technology & Innovation",
+          "desde": 58,
+          "hasta": 83
+        },
+        {
+          "titulo": "Unit 4 · Equality and Diversity",
+          "desde": 84,
+          "hasta": 109
+        },
+        {
+          "titulo": "Reading Bank & Glossary",
+          "desde": 110,
+          "hasta": 120
+        }
+      ],
+      "oas": {
+        "ing-8b-oa9": {
+          "desde": 8,
+          "hasta": 30,
+          "unidad": "Unit 1 · Artful Expressions",
+          "leccion": "Lessons 1 & 2: Art is everywhere / Different art expressions",
+          "subtemas": [
+            {
+              "titulo": "Lesson 1: Art is everywhere",
+              "pagina": 10
+            },
+            {
+              "titulo": "Lesson 2: Different art expressions",
+              "pagina": 18
+            }
+          ]
+        },
+        "ing-8b-oa10": {
+          "desde": 34,
+          "hasta": 56,
+          "unidad": "Unit 2 · Discoveries",
+          "leccion": "Lessons 1 & 2: Discoveries and inventions",
+          "subtemas": [
+            {
+              "titulo": "Lesson 1: Discoveries and inventions",
+              "pagina": 36
+            },
+            {
+              "titulo": "Lesson 2: Archeological discoveries",
+              "pagina": 44
+            }
+          ]
+        },
+        "ing-8b-oa16": {
+          "desde": 60,
+          "hasta": 82,
+          "unidad": "Unit 3 · Technology & Innovation",
+          "leccion": "Lessons 1 & 2: Technology, sustainability and language functions",
+          "subtemas": [
+            {
+              "titulo": "Lesson 1: Technology and sustainability",
+              "pagina": 62
+            },
+            {
+              "titulo": "Lesson 2: Technology at home",
+              "pagina": 70
+            }
+          ]
+        },
+        "ing-8b-oa13": {
+          "desde": 86,
+          "hasta": 108,
+          "unidad": "Unit 4 · Equality and Diversity",
+          "leccion": "Lessons 1 & 2: Multimodal writing on equality and diversity",
+          "subtemas": [
+            {
+              "titulo": "Lesson 1: What is diversity?",
+              "pagina": 88
+            },
+            {
+              "titulo": "Lesson 2: Diversity and discrimination",
+              "pagina": 96
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

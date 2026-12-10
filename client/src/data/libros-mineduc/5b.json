@@ -1,0 +1,733 @@
+{
+  "curso": "5b",
+  "asignaturas": [
+    {
+      "libroId": "cie-5b-mineduc-2026",
+      "asignaturaSlug": "ciencias",
+      "titulo": "Texto del Estudiante · Ciencias Naturales 5.º Básico",
+      "codigoMineduc": "CNASA26E5B",
+      "editorial": "Edición especial MINEDUC (Santillana)",
+      "pdfUrl": "https://pub-ad4fc10b506e4a40b982c72a01c4b1d2.r2.dev/libros-mineduc/5b/CNASA26E5B.pdf",
+      "enlaceOficial": "https://www.curriculumnacional.cl/estudiantes/Educacion-General/Ciencias-Naturales-5-basico",
+      "paginasTotales": 201,
+      "paginasImpresas": 197,
+      "desfase": 2,
+      "unidades": [
+        {
+          "titulo": "Unidad 1 · El agua en el planeta",
+          "desde": 6,
+          "hasta": 47
+        },
+        {
+          "titulo": "Unidad 2 · Seres vivos y alimentación",
+          "desde": 48,
+          "hasta": 91
+        },
+        {
+          "titulo": "Unidad 3 · ¿Cómo prevenir enfermedades?",
+          "desde": 92,
+          "hasta": 141
+        },
+        {
+          "titulo": "Unidad 4 · La electricidad en nuestra vida",
+          "desde": 142,
+          "hasta": 185
+        },
+        {
+          "titulo": "Glosario y bibliografía",
+          "desde": 186,
+          "hasta": 197
+        }
+      ],
+      "oas": {
+        "cie-5b-oa12": {
+          "desde": 8,
+          "hasta": 23,
+          "unidad": "Unidad 1 · El agua en el planeta",
+          "leccion": "Lección 1 · ¿Cómo se distribuye el agua en la Tierra?",
+          "subtemas": [
+            {
+              "titulo": "Distribución del agua dulce y salada",
+              "pagina": 8
+            },
+            {
+              "titulo": "Evaluación ¿Cómo voy?",
+              "pagina": 22
+            }
+          ]
+        },
+        "cie-5b-oa14": {
+          "desde": 24,
+          "hasta": 45,
+          "unidad": "Unidad 1 · El agua en el planeta",
+          "leccion": "Lección 2 · ¿Cómo podemos cuidar el agua del planeta?",
+          "subtemas": [
+            {
+              "titulo": "Actividad humana y cuidado del agua",
+              "pagina": 24
+            },
+            {
+              "titulo": "Evaluación ¿Cómo voy?",
+              "pagina": 40
+            },
+            {
+              "titulo": "Síntesis y ¿Qué aprendí?",
+              "pagina": 43
+            }
+          ]
+        },
+        "cie-5b-oa1": {
+          "desde": 50,
+          "hasta": 65,
+          "unidad": "Unidad 2 · Seres vivos y alimentación",
+          "leccion": "Lección 1 · ¿Cómo se organizan los seres vivos?",
+          "subtemas": [
+            {
+              "titulo": "Niveles de organización biológica",
+              "pagina": 50
+            },
+            {
+              "titulo": "Evaluación ¿Cómo voy?",
+              "pagina": 64
+            }
+          ]
+        },
+        "cie-5b-oa5": {
+          "desde": 66,
+          "hasta": 89,
+          "unidad": "Unidad 2 · Seres vivos y alimentación",
+          "leccion": "Lección 2 · ¿Qué alimentos consumimos?",
+          "subtemas": [
+            {
+              "titulo": "Nutrientes y alimentación saludable",
+              "pagina": 66
+            },
+            {
+              "titulo": "Evaluación ¿Cómo voy?",
+              "pagina": 84
+            },
+            {
+              "titulo": "Síntesis y ¿Qué aprendí?",
+              "pagina": 87
+            }
+          ]
+        },
+        "cie-5b-oa6": {
+          "desde": 94,
+          "hasta": 111,
+          "unidad": "Unidad 3 · ¿Cómo prevenir enfermedades?",
+          "leccion": "Lección 1 · ¿Qué consecuencias tiene el consumo de cigarrillos?",
+          "subtemas": [
+            {
+              "titulo": "Efectos del cigarrillo en el organismo",
+              "pagina": 94
+            },
+            {
+              "titulo": "Evaluación ¿Cómo voy?",
+              "pagina": 110
+            }
+          ]
+        },
+        "cie-5b-oa7": {
+          "desde": 112,
+          "hasta": 139,
+          "unidad": "Unidad 3 · ¿Cómo prevenir enfermedades?",
+          "leccion": "Lección 2 · El mundo de lo microscópico",
+          "subtemas": [
+            {
+              "titulo": "Microorganismos beneficiosos y dañinos",
+              "pagina": 112
+            },
+            {
+              "titulo": "Evaluación ¿Cómo voy?",
+              "pagina": 134
+            },
+            {
+              "titulo": "Síntesis y ¿Qué aprendí?",
+              "pagina": 137
+            }
+          ]
+        },
+        "cie-5b-oa10": {
+          "desde": 144,
+          "hasta": 183,
+          "unidad": "Unidad 4 · La electricidad en nuestra vida",
+          "leccion": "Lecciones 1 y 2 · Energía eléctrica y circuitos",
+          "subtemas": [
+            {
+              "titulo": "¿Cómo se genera la energía eléctrica?",
+              "pagina": 144
+            },
+            {
+              "titulo": "¿Por qué es importante la energía eléctrica?",
+              "pagina": 166
+            },
+            {
+              "titulo": "Síntesis y ¿Qué aprendí?",
+              "pagina": 181
+            }
+          ]
+        }
+      }
+    },
+    {
+      "libroId": "ing-5b-mineduc-2026",
+      "asignaturaSlug": "ingles",
+      "titulo": "Student's Book · English 5.º Básico",
+      "codigoMineduc": "INGSA26E5B",
+      "editorial": "Edición especial MINEDUC (Santillana)",
+      "pdfUrl": "https://pub-ad4fc10b506e4a40b982c72a01c4b1d2.r2.dev/libros-mineduc/5b/INGSA26E5B.pdf",
+      "enlaceOficial": "https://www.curriculumnacional.cl/estudiantes/Educacion-General/Ingles-5-basico",
+      "paginasTotales": 132,
+      "paginasImpresas": 128,
+      "desfase": 2,
+      "unidades": [
+        {
+          "titulo": "Unit 1 · Traveling",
+          "desde": 6,
+          "hasta": 31
+        },
+        {
+          "titulo": "Unit 2 · Cultures and traditions",
+          "desde": 32,
+          "hasta": 59
+        },
+        {
+          "titulo": "Unit 3 · Languages",
+          "desde": 60,
+          "hasta": 85
+        },
+        {
+          "titulo": "Unit 4 · Jobs",
+          "desde": 86,
+          "hasta": 113
+        },
+        {
+          "titulo": "Glossary and cutouts",
+          "desde": 114,
+          "hasta": 128
+        }
+      ],
+      "oas": {
+        "ing-5b-oa1": {
+          "desde": 6,
+          "hasta": 17,
+          "unidad": "Unit 1 · Traveling",
+          "leccion": "Lesson 1 · Exploring our country",
+          "subtemas": [
+            {
+              "titulo": "Vocabulary: transport and places",
+              "pagina": 8
+            },
+            {
+              "titulo": "Literary Corner & Writing",
+              "pagina": 14
+            }
+          ]
+        },
+        "ing-5b-oa12": {
+          "desde": 18,
+          "hasta": 31,
+          "unidad": "Unit 1 · Traveling",
+          "leccion": "Lesson 2 · A small world",
+          "subtemas": [
+            {
+              "titulo": "Describing places",
+              "pagina": 18
+            },
+            {
+              "titulo": "Story Time: The museum mission!",
+              "pagina": 24
+            },
+            {
+              "titulo": "Project & Review",
+              "pagina": 28
+            }
+          ]
+        },
+        "ing-5b-oa5": {
+          "desde": 32,
+          "hasta": 43,
+          "unidad": "Unit 2 · Cultures and traditions",
+          "leccion": "Lesson 1 · Homeland",
+          "subtemas": [
+            {
+              "titulo": "Reading about places and homeland",
+              "pagina": 34
+            },
+            {
+              "titulo": "Literary Corner & Writing",
+              "pagina": 40
+            }
+          ]
+        },
+        "ing-5b-oa13": {
+          "desde": 44,
+          "hasta": 59,
+          "unidad": "Unit 2 · Cultures and traditions",
+          "leccion": "Lesson 2 · Different countries, different cultures",
+          "subtemas": [
+            {
+              "titulo": "Daily routines and traditions",
+              "pagina": 44
+            },
+            {
+              "titulo": "Story Time & Review",
+              "pagina": 50
+            }
+          ]
+        },
+        "ing-5b-oa6": {
+          "desde": 60,
+          "hasta": 71,
+          "unidad": "Unit 3 · Languages",
+          "leccion": "Lesson 1 · How do you say...?",
+          "subtemas": [
+            {
+              "titulo": "Reading comprehension",
+              "pagina": 62
+            },
+            {
+              "titulo": "Literary Corner & Writing",
+              "pagina": 68
+            }
+          ]
+        },
+        "ing-5b-oa14": {
+          "desde": 72,
+          "hasta": 85,
+          "unidad": "Unit 3 · Languages",
+          "leccion": "Lesson 2 · Learning new languages",
+          "subtemas": [
+            {
+              "titulo": "Writing and practicing expressions",
+              "pagina": 72
+            },
+            {
+              "titulo": "Story Time & Review",
+              "pagina": 78
+            }
+          ]
+        },
+        "ing-5b-oa7": {
+          "desde": 86,
+          "hasta": 97,
+          "unidad": "Unit 4 · Jobs",
+          "leccion": "Lesson 1 · What do you do?",
+          "subtemas": [
+            {
+              "titulo": "Reading dialogues and descriptions",
+              "pagina": 88
+            },
+            {
+              "titulo": "Literary Corner & Writing",
+              "pagina": 94
+            }
+          ]
+        },
+        "ing-5b-oa15": {
+          "desde": 98,
+          "hasta": 113,
+          "unidad": "Unit 4 · Jobs",
+          "leccion": "Lesson 2 · Unusual occupations & Review",
+          "subtemas": [
+            {
+              "titulo": "Reading & Writing review",
+              "pagina": 98
+            },
+            {
+              "titulo": "Project & Visual Synthesis",
+              "pagina": 108
+            }
+          ]
+        }
+      }
+    },
+    {
+      "libroId": "mat-5b-t1-mineduc-2026",
+      "asignaturaSlug": "matematica",
+      "titulo": "Texto del Estudiante · Matemática 5.º Básico (Tomo 1)",
+      "codigoMineduc": "MATME26E5B",
+      "editorial": "Sumo Primero · MINEDUC / CMM U. de Chile",
+      "pdfUrl": "https://pub-ad4fc10b506e4a40b982c72a01c4b1d2.r2.dev/libros-mineduc/5b/MATME26E5B.pdf",
+      "enlaceOficial": "https://www.curriculumnacional.cl/estudiantes/Educacion-General/Matematica-5-basico",
+      "paginasTotales": 228,
+      "paginasImpresas": 224,
+      "desfase": 2,
+      "unidades": [
+        {
+          "titulo": "Unidad 1 · Grandes números, multiplicación, longitud y división",
+          "desde": 8,
+          "hasta": 109
+        },
+        {
+          "titulo": "Unidad 2 · Decimales, patrones, fracciones y datos",
+          "desde": 110,
+          "hasta": 195
+        },
+        {
+          "titulo": "Glosario y solucionario",
+          "desde": 196,
+          "hasta": 224
+        }
+      ],
+      "oas": {
+        "mat-5b-oa1": {
+          "desde": 10,
+          "hasta": 37,
+          "unidad": "Unidad 1 · Números y operaciones",
+          "leccion": "Capítulo 1 · Números grandes",
+          "subtemas": [
+            {
+              "titulo": "Números mayores que 10 000",
+              "pagina": 10
+            },
+            {
+              "titulo": "Lectura, escritura y formación",
+              "pagina": 13
+            },
+            {
+              "titulo": "Comparación, orden y reglas",
+              "pagina": 19
+            }
+          ]
+        },
+        "mat-5b-oa3": {
+          "desde": 38,
+          "hasta": 52,
+          "unidad": "Unidad 1 · Números y operaciones",
+          "leccion": "Capítulo 2 · Multiplicación",
+          "subtemas": [
+            {
+              "titulo": "Multiplicación por decenas y estimación",
+              "pagina": 38
+            },
+            {
+              "titulo": "Algoritmo de la multiplicación",
+              "pagina": 46
+            },
+            {
+              "titulo": "Ejercicios y problemas",
+              "pagina": 50
+            }
+          ]
+        },
+        "mat-5b-oa19": {
+          "desde": 56,
+          "hasta": 79,
+          "unidad": "Unidad 1 · Medición",
+          "leccion": "Capítulo 4 · Longitud",
+          "subtemas": [
+            {
+              "titulo": "Metros, centímetros y milímetros",
+              "pagina": 56
+            },
+            {
+              "titulo": "Kilómetros y metros",
+              "pagina": 69
+            },
+            {
+              "titulo": "Conversión de unidades de longitud",
+              "pagina": 73
+            }
+          ]
+        },
+        "mat-5b-oa4": {
+          "desde": 80,
+          "hasta": 100,
+          "unidad": "Unidad 1 · Números y operaciones",
+          "leccion": "Capítulo 5 · División",
+          "subtemas": [
+            {
+              "titulo": "División de números de 2 y 3 dígitos",
+              "pagina": 80
+            },
+            {
+              "titulo": "Divisiones con cero en el cociente",
+              "pagina": 93
+            },
+            {
+              "titulo": "Resolviendo problemas",
+              "pagina": 95
+            }
+          ]
+        },
+        "oa10": {
+          "desde": 112,
+          "hasta": 121,
+          "unidad": "Unidad 2 · Fracciones y decimales",
+          "leccion": "Capítulo 6 · Números decimales (décimos, centésimos y milésimos)",
+          "subtemas": [
+            {
+              "titulo": "Cómo representar los números decimales",
+              "pagina": 113
+            },
+            {
+              "titulo": "Estructura de los números decimales",
+              "pagina": 118
+            }
+          ]
+        },
+        "oa11": {
+          "desde": 122,
+          "hasta": 129,
+          "unidad": "Unidad 2 · Fracciones y decimales",
+          "leccion": "Capítulo 6 · Comparar y ordenar decimales",
+          "subtemas": [
+            {
+              "titulo": "Relación entre números naturales y decimales",
+              "pagina": 122
+            }
+          ]
+        },
+        "mat-5b-oa12": {
+          "desde": 130,
+          "hasta": 136,
+          "unidad": "Unidad 2 · Fracciones y decimales",
+          "leccion": "Capítulo 6 · Adiciones y sustracciones de números decimales",
+          "subtemas": [
+            {
+              "titulo": "Adiciones y sustracciones de decimales",
+              "pagina": 130
+            },
+            {
+              "titulo": "Ejercicios y problemas",
+              "pagina": 134
+            }
+          ]
+        },
+        "mat-5b-oa14": {
+          "desde": 137,
+          "hasta": 141,
+          "unidad": "Unidad 2 · Patrones y álgebra",
+          "leccion": "Capítulo 7 · Patrones",
+          "subtemas": [
+            {
+              "titulo": "Cantidades que cambian juntas",
+              "pagina": 137
+            },
+            {
+              "titulo": "Problemas de patrones",
+              "pagina": 141
+            }
+          ]
+        },
+        "oa7": {
+          "desde": 148,
+          "hasta": 162,
+          "unidad": "Unidad 2 · Fracciones y decimales",
+          "leccion": "Capítulo 8 · Fracciones propias, equivalencia y comparación",
+          "subtemas": [
+            {
+              "titulo": "Fracciones equivalentes",
+              "pagina": 148
+            },
+            {
+              "titulo": "Comparación de fracciones",
+              "pagina": 154
+            }
+          ]
+        },
+        "oa8": {
+          "desde": 142,
+          "hasta": 147,
+          "unidad": "Unidad 2 · Fracciones y decimales",
+          "leccion": "Capítulo 8 · Fracciones impropias y números mixtos",
+          "subtemas": [
+            {
+              "titulo": "Fracciones mayores que 1 y números mixtos",
+              "pagina": 143
+            }
+          ]
+        },
+        "oa13": {
+          "desde": 163,
+          "hasta": 170,
+          "unidad": "Unidad 2 · Fracciones y decimales",
+          "leccion": "Capítulo 8 · Relación y problemas con fracciones y decimales",
+          "subtemas": [
+            {
+              "titulo": "Relación entre fracciones y decimales",
+              "pagina": 163
+            },
+            {
+              "titulo": "Ejercicios y problemas",
+              "pagina": 166
+            }
+          ]
+        },
+        "mat-5b-oa24": {
+          "desde": 171,
+          "hasta": 188,
+          "unidad": "Unidad 2 · Datos y probabilidades",
+          "leccion": "Capítulo 9 · Datos, tablas y gráficos",
+          "subtemas": [
+            {
+              "titulo": "Organización de datos en tablas",
+              "pagina": 173
+            },
+            {
+              "titulo": "Gráficos de barras",
+              "pagina": 177
+            },
+            {
+              "titulo": "Gráficos de líneas",
+              "pagina": 179
+            }
+          ]
+        }
+      }
+    },
+    {
+      "libroId": "mat-5b-t2-mineduc-2026",
+      "asignaturaSlug": "matematica",
+      "titulo": "Texto del Estudiante · Matemática 5.º Básico (Tomo 2)",
+      "codigoMineduc": "MATME26E5B_1",
+      "editorial": "Sumo Primero · MINEDUC / CMM U. de Chile",
+      "pdfUrl": "https://pub-ad4fc10b506e4a40b982c72a01c4b1d2.r2.dev/libros-mineduc/5b/MATME26E5B_1.pdf",
+      "enlaceOficial": "https://www.curriculumnacional.cl/estudiantes/Educacion-General/Matematica-5-basico",
+      "paginasTotales": 228,
+      "paginasImpresas": 224,
+      "desfase": 2,
+      "unidades": [
+        {
+          "titulo": "Unidad 3 · Paralelismo, azar, operatoria combinada y media",
+          "desde": 8,
+          "hasta": 109
+        },
+        {
+          "titulo": "Unidad 4 · Congruencia, ecuaciones, fracciones y áreas",
+          "desde": 110,
+          "hasta": 194
+        },
+        {
+          "titulo": "Glosario y solucionario",
+          "desde": 195,
+          "hasta": 224
+        }
+      ],
+      "oas": {
+        "mat-5b-oa17": {
+          "desde": 10,
+          "hasta": 44,
+          "unidad": "Unidad 3 · Geometría",
+          "leccion": "Capítulo 10 · Paralelismo y perpendicularidad en figuras y cuerpos",
+          "subtemas": [
+            {
+              "titulo": "Líneas rectas perpendiculares y paralelas",
+              "pagina": 12
+            },
+            {
+              "titulo": "Caras y aristas en cuerpos geométricos",
+              "pagina": 31
+            },
+            {
+              "titulo": "Ejercicios y problemas",
+              "pagina": 38
+            }
+          ]
+        },
+        "mat-5b-oa6": {
+          "desde": 63,
+          "hasta": 83,
+          "unidad": "Unidad 3 · Números y operaciones",
+          "leccion": "Capítulo 12 · Operatoria combinada",
+          "subtemas": [
+            {
+              "titulo": "Cálculo con números naturales",
+              "pagina": 63
+            },
+            {
+              "titulo": "Representando situaciones y propiedades",
+              "pagina": 69
+            },
+            {
+              "titulo": "Ejercicios y problemas",
+              "pagina": 82
+            }
+          ]
+        },
+        "mat-5b-oa23": {
+          "desde": 84,
+          "hasta": 101,
+          "unidad": "Unidad 3 · Datos y probabilidades",
+          "leccion": "Capítulo 13 · Media (promedio)",
+          "subtemas": [
+            {
+              "titulo": "La media o promedio",
+              "pagina": 86
+            },
+            {
+              "titulo": "Examinar datos usando la media",
+              "pagina": 94
+            },
+            {
+              "titulo": "Ejercicios y problemas",
+              "pagina": 100
+            }
+          ]
+        },
+        "mat-5b-oa18": {
+          "desde": 112,
+          "hasta": 132,
+          "unidad": "Unidad 4 · Geometría",
+          "leccion": "Capítulo 14 · Congruencia y transformaciones isométricas",
+          "subtemas": [
+            {
+              "titulo": "Congruencia de triángulos y cuadriláteros",
+              "pagina": 112
+            },
+            {
+              "titulo": "Traslación, reflexión y rotación en el plano",
+              "pagina": 123
+            },
+            {
+              "titulo": "Ejercicios y problemas",
+              "pagina": 130
+            }
+          ]
+        },
+        "mat-5b-oa15": {
+          "desde": 133,
+          "hasta": 143,
+          "unidad": "Unidad 4 · Patrones y álgebra",
+          "leccion": "Capítulo 15 · Ecuaciones e inecuaciones",
+          "subtemas": [
+            {
+              "titulo": "Ecuaciones de adición, sustracción y multiplicación",
+              "pagina": 133
+            },
+            {
+              "titulo": "Inecuaciones",
+              "pagina": 140
+            },
+            {
+              "titulo": "Ejercicios y problemas",
+              "pagina": 142
+            }
+          ]
+        },
+        "mat-5b-oa22": {
+          "desde": 154,
+          "hasta": 186,
+          "unidad": "Unidad 4 · Medición",
+          "leccion": "Capítulo 17 · Área de cuadriláteros y triángulos",
+          "subtemas": [
+            {
+              "titulo": "Área del paralelogramo",
+              "pagina": 159
+            },
+            {
+              "titulo": "Área del triángulo",
+              "pagina": 168
+            },
+            {
+              "titulo": "Área del trapecio y polígonos",
+              "pagina": 175
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

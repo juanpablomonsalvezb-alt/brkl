@@ -1,0 +1,555 @@
+{
+  "curso": "4m",
+  "asignaturas": [
+    {
+      "libroId": "mat-4m-mineduc-2026",
+      "asignaturaSlug": "matematica",
+      "titulo": "Texto del Estudiante · Matemática 4.º Medio",
+      "codigoMineduc": "MATSA26E3M",
+      "editorial": "Edición especial MINEDUC (Santillana)",
+      "pdfUrl": "https://pub-ad4fc10b506e4a40b982c72a01c4b1d2.r2.dev/libros-mineduc/3-4m/MATSA26E3M.pdf",
+      "enlaceOficial": "https://www.curriculumnacional.cl/estudiantes/Educacion-General/Matematica-4-medio",
+      "paginasTotales": 164,
+      "paginasImpresas": 78,
+      "desfase": 84,
+      "unidades": [
+        {
+          "titulo": "Unidad 1 · Decisiones en el ámbito económico",
+          "desde": 1,
+          "hasta": 23
+        },
+        {
+          "titulo": "Unidad 2 · Función potencia, seno y coseno",
+          "desde": 24,
+          "hasta": 51
+        },
+        {
+          "titulo": "Unidad 3 · Modelos binomial y normal",
+          "desde": 52,
+          "hasta": 78
+        }
+      ],
+      "oas": {
+        "mat-4m-oa1": {
+          "desde": 2,
+          "hasta": 23,
+          "unidad": "Unidad 1 · Decisiones en el ámbito económico",
+          "leccion": "Lecciones 1 y 2: Economía personal, créditos e indicadores",
+          "subtemas": [
+            {
+              "titulo": "Sueldo líquido, créditos y ahorro",
+              "pagina": 2
+            },
+            {
+              "titulo": "IPC, inflación y tipos de cambio",
+              "pagina": 12
+            }
+          ]
+        },
+        "mat-4m-oa3": {
+          "desde": 26,
+          "hasta": 51,
+          "unidad": "Unidad 2 · Función potencia, seno y coseno",
+          "leccion": "Lecciones 3 y 4: Crecimiento, decrecimiento y periodicidad",
+          "subtemas": [
+            {
+              "titulo": "Modelos con la función potencia",
+              "pagina": 26
+            },
+            {
+              "titulo": "Modelos con funciones seno y coseno",
+              "pagina": 38
+            }
+          ]
+        },
+        "mat-4m-oa2": {
+          "desde": 54,
+          "hasta": 75,
+          "unidad": "Unidad 3 · Modelos binomial y normal",
+          "leccion": "Lecciones 5 y 6: Distribuciones binomial y normal",
+          "subtemas": [
+            {
+              "titulo": "Distribución de Bernoulli y binomial",
+              "pagina": 54
+            },
+            {
+              "titulo": "Distribución normal y estándar",
+              "pagina": 64
+            }
+          ]
+        }
+      }
+    },
+    {
+      "libroId": "cie-4m-mineduc-2026",
+      "asignaturaSlug": "ciencias-para-la-ciudadania",
+      "titulo": "Texto del Estudiante · Ciencias para la Ciudadanía 4.º Medio",
+      "codigoMineduc": "CPCSM26E3M",
+      "editorial": "Edición especial MINEDUC (SM)",
+      "pdfUrl": "https://pub-ad4fc10b506e4a40b982c72a01c4b1d2.r2.dev/libros-mineduc/3-4m/CPCSM26E3M.pdf",
+      "enlaceOficial": "https://www.curriculumnacional.cl/estudiantes/Educacion-General/Ciencias-para-la-Ciudadania-4-medio",
+      "paginasTotales": 202,
+      "paginasImpresas": 96,
+      "desfase": 102,
+      "unidades": [
+        {
+          "titulo": "Módulo 3 · Ambiente y sostenibilidad",
+          "desde": 1,
+          "hasta": 45
+        },
+        {
+          "titulo": "Módulo 4 · Tecnología y sociedad",
+          "desde": 46,
+          "hasta": 96
+        }
+      ],
+      "oas": {
+        "cie-4m-oa3": {
+          "desde": 2,
+          "hasta": 23,
+          "unidad": "Módulo 3 · Ambiente y sostenibilidad",
+          "leccion": "Lección 1: Cambio climático y mitigación",
+          "subtemas": [
+            {
+              "titulo": "Evidencias del cambio climático",
+              "pagina": 6
+            },
+            {
+              "titulo": "Gases de efecto invernadero y fenómenos extremos",
+              "pagina": 10
+            },
+            {
+              "titulo": "Medidas globales y nacionales de mitigación",
+              "pagina": 18
+            }
+          ]
+        },
+        "cie-4m-oa2": {
+          "desde": 24,
+          "hasta": 45,
+          "unidad": "Módulo 3 · Ambiente y sostenibilidad",
+          "leccion": "Lección 2: Protección ambiental y desarrollo sostenible",
+          "subtemas": [
+            {
+              "titulo": "Desarrollo sostenible",
+              "pagina": 26
+            },
+            {
+              "titulo": "Problemas socioambientales y proyectos locales",
+              "pagina": 32
+            }
+          ]
+        }
+      }
+    },
+    {
+      "libroId": "edc-4m-mineduc-2026",
+      "asignaturaSlug": "educacion-ciudadana",
+      "titulo": "Texto del Estudiante · Educación Ciudadana 3.º y 4.º Medio",
+      "codigoMineduc": "EDCSM26E3M",
+      "editorial": "Edición especial MINEDUC (SM)",
+      "pdfUrl": "https://pub-ad4fc10b506e4a40b982c72a01c4b1d2.r2.dev/libros-mineduc/3-4m/EDCSM26E3M.pdf",
+      "enlaceOficial": "https://www.curriculumnacional.cl/estudiantes/Educacion-General/Educacion-Ciudadana-4-medio",
+      "paginasTotales": 124,
+      "paginasImpresas": 120,
+      "desfase": 2,
+      "unidades": [
+        {
+          "titulo": "Unidad 1 · Democracia y ciudadanía",
+          "desde": 6,
+          "hasta": 33
+        },
+        {
+          "titulo": "Unidad 2 · Derechos Humanos y acceso a la justicia",
+          "desde": 34,
+          "hasta": 59
+        },
+        {
+          "titulo": "Unidad 3 · Estado, mercado y participación",
+          "desde": 60,
+          "hasta": 87
+        },
+        {
+          "titulo": "Unidad 4 · Territorio y participación",
+          "desde": 88,
+          "hasta": 113
+        }
+      ],
+      "oas": {
+        "edc-4m-oa1": {
+          "desde": 8,
+          "hasta": 32,
+          "unidad": "Unidad 1 · Democracia y ciudadanía",
+          "leccion": "Institucionalidad democrática y controles públicos",
+          "subtemas": [
+            {
+              "titulo": "Estado y democracia",
+              "pagina": 16
+            },
+            {
+              "titulo": "Corrupción y desafíos democráticos",
+              "pagina": 26
+            }
+          ]
+        },
+        "edc-4m-oa5": {
+          "desde": 36,
+          "hasta": 47,
+          "unidad": "Unidad 2 · Derechos Humanos y acceso a la justicia",
+          "leccion": "Libertad, igualdad y solidaridad en democracia",
+          "subtemas": [
+            {
+              "titulo": "Dignidad y derechos humanos",
+              "pagina": 38
+            },
+            {
+              "titulo": "Promoción y exigibilidad",
+              "pagina": 44
+            }
+          ]
+        },
+        "edc-4m-oa4": {
+          "desde": 62,
+          "hasta": 71,
+          "unidad": "Unidad 3 · Estado, mercado y participación",
+          "leccion": "Derechos laborales, sueldos justos y probidad",
+          "subtemas": [
+            {
+              "titulo": "Productividad y sueldos justos",
+              "pagina": 66
+            },
+            {
+              "titulo": "Carga tributaria y probidad",
+              "pagina": 68
+            }
+          ]
+        },
+        "edc-4m-oa3": {
+          "desde": 72,
+          "hasta": 86,
+          "unidad": "Unidad 3 · Estado, mercado y participación",
+          "leccion": "Modelos de desarrollo, comercio justo y sustentabilidad",
+          "subtemas": [
+            {
+              "titulo": "Comercio justo y desarrollo sustentable",
+              "pagina": 72
+            },
+            {
+              "titulo": "Desarrollo y pueblos originarios",
+              "pagina": 74
+            }
+          ]
+        },
+        "edc-4m-oa6": {
+          "desde": 88,
+          "hasta": 112,
+          "unidad": "Unidad 4 · Territorio y participación",
+          "leccion": "Participación ciudadana, comunidad y opinión pública",
+          "subtemas": [
+            {
+              "titulo": "Justicia territorial y ambiental",
+              "pagina": 94
+            },
+            {
+              "titulo": "Participación democrática en comunidades",
+              "pagina": 102
+            }
+          ]
+        }
+      }
+    },
+    {
+      "libroId": "fil-4m-mineduc-2026",
+      "asignaturaSlug": "filosofia",
+      "titulo": "Texto del Estudiante · Filosofía 4.º Medio",
+      "codigoMineduc": "FILSM26E3M",
+      "editorial": "Edición especial MINEDUC (SM)",
+      "pdfUrl": "https://pub-ad4fc10b506e4a40b982c72a01c4b1d2.r2.dev/libros-mineduc/3-4m/FILSM26E3M.pdf",
+      "enlaceOficial": "https://www.curriculumnacional.cl/estudiantes/Educacion-General/Filosofia-4-medio",
+      "paginasTotales": 221,
+      "paginasImpresas": 109,
+      "desfase": 108,
+      "unidades": [
+        {
+          "titulo": "Unidad 1 · Filosofía aquí y ahora",
+          "desde": 2,
+          "hasta": 27
+        },
+        {
+          "titulo": "Unidad 2 · Ética y evaluación de nuestros actos",
+          "desde": 28,
+          "hasta": 53
+        },
+        {
+          "titulo": "Unidad 3 · Ética y política hoy",
+          "desde": 54,
+          "hasta": 77
+        },
+        {
+          "titulo": "Unidad 4 · Filosofía, vida y viaje",
+          "desde": 78,
+          "hasta": 109
+        }
+      ],
+      "oas": {
+        "fil-4m-oa1": {
+          "desde": 4,
+          "hasta": 26,
+          "unidad": "Unidad 1 · Filosofía aquí y ahora",
+          "leccion": "Lecciones 1 a 3: Alcances, límites y fines de la filosofía",
+          "subtemas": [
+            {
+              "titulo": "¿Podemos filosofar hoy?",
+              "pagina": 4
+            },
+            {
+              "titulo": "¿Para qué filosofar?",
+              "pagina": 12
+            },
+            {
+              "titulo": "¿Es necesario filosofar aquí y ahora?",
+              "pagina": 20
+            }
+          ]
+        },
+        "fil-4m-oa2": {
+          "desde": 30,
+          "hasta": 52,
+          "unidad": "Unidad 2 · Ética y evaluación de nuestros actos",
+          "leccion": "Lecciones 1 a 3: Ética, política y dilemas éticos",
+          "subtemas": [
+            {
+              "titulo": "¿Cómo evaluamos nuestros actos?",
+              "pagina": 30
+            },
+            {
+              "titulo": "¿Debemos actuar éticamente?",
+              "pagina": 38
+            },
+            {
+              "titulo": "¿Qué son los dilemas éticos?",
+              "pagina": 46
+            }
+          ]
+        },
+        "fil-4m-oa4": {
+          "desde": 56,
+          "hasta": 76,
+          "unidad": "Unidad 3 · Ética y política hoy",
+          "leccion": "Lecciones 1 a 3: Evaluación de argumentos y diversidad",
+          "subtemas": [
+            {
+              "titulo": "¿Desde dónde pensamos el mundo?",
+              "pagina": 56
+            },
+            {
+              "titulo": "Diversidad y feminismos",
+              "pagina": 64
+            },
+            {
+              "titulo": "Necesidad de argumentar",
+              "pagina": 72
+            }
+          ]
+        },
+        "fil-4m-oa5": {
+          "desde": 80,
+          "hasta": 101,
+          "unidad": "Unidad 4 · Filosofía, vida y viaje",
+          "leccion": "Lecciones 1 a 3: Impacto de las ideas filosóficas hoy",
+          "subtemas": [
+            {
+              "titulo": "Vida, viaje y autoconocimiento",
+              "pagina": 80
+            },
+            {
+              "titulo": "Vida, arte y tecnología",
+              "pagina": 88
+            },
+            {
+              "titulo": "Trabajo y alteridad",
+              "pagina": 96
+            }
+          ]
+        }
+      }
+    },
+    {
+      "libroId": "len-4m-mineduc-2026",
+      "asignaturaSlug": "lengua-y-literatura",
+      "titulo": "Texto del Estudiante · Lengua y Literatura 4.º Medio",
+      "codigoMineduc": "LYLSM26E3M",
+      "editorial": "Edición especial MINEDUC (SM)",
+      "pdfUrl": "https://pub-ad4fc10b506e4a40b982c72a01c4b1d2.r2.dev/libros-mineduc/3-4m/LYLSM26E3M.pdf",
+      "enlaceOficial": "https://www.curriculumnacional.cl/estudiantes/Educacion-General/Lengua-y-Literatura-4-medio",
+      "paginasTotales": 260,
+      "paginasImpresas": 125,
+      "desfase": 132,
+      "unidades": [
+        {
+          "titulo": "Unidad 1 · Decisiones, pasiones y razones",
+          "desde": 2,
+          "hasta": 31
+        },
+        {
+          "titulo": "Unidad 2 · Individuos y estructuras",
+          "desde": 32,
+          "hasta": 63
+        },
+        {
+          "titulo": "Unidad 3 · Desplazamientos",
+          "desde": 64,
+          "hasta": 95
+        },
+        {
+          "titulo": "Unidad 4 · Desplazamientos y migraciones",
+          "desde": 96,
+          "hasta": 125
+        }
+      ],
+      "oas": {
+        "len-4m-oa1": {
+          "desde": 4,
+          "hasta": 15,
+          "unidad": "Unidad 1 · Decisiones, pasiones y razones",
+          "leccion": "Interpretación comparada de obras literarias",
+          "subtemas": [
+            {
+              "titulo": "Crimen y castigo (el manga)",
+              "pagina": 5
+            },
+            {
+              "titulo": "Interpretación considerando valores y creencias",
+              "pagina": 14
+            }
+          ]
+        },
+        "len-4m-oa3": {
+          "desde": 34,
+          "hasta": 60,
+          "unidad": "Unidad 2 · Individuos y estructuras",
+          "leccion": "Evaluación crítica de géneros no literarios y discursos",
+          "subtemas": [
+            {
+              "titulo": "1984 y El Big Brother amable",
+              "pagina": 35
+            },
+            {
+              "titulo": "Inteligencia artificial e ideologías",
+              "pagina": 52
+            }
+          ]
+        },
+        "len-4m-oa5": {
+          "desde": 66,
+          "hasta": 118,
+          "unidad": "Unidades 3 y 4 · Desplazamientos y ensayos",
+          "leccion": "Producción de ensayos y textos académicos",
+          "subtemas": [
+            {
+              "titulo": "La nieta del señor Linh y Americanah",
+              "pagina": 67
+            },
+            {
+              "titulo": "Contexto y taller de producción escrita",
+              "pagina": 89
+            },
+            {
+              "titulo": "Rapa Nui y escritura argumentativa",
+              "pagina": 109
+            }
+          ]
+        }
+      }
+    },
+    {
+      "libroId": "ing-4m-mineduc-2026",
+      "asignaturaSlug": "ingles",
+      "titulo": "Student's Book · High School English 4.º Medio",
+      "codigoMineduc": "INGSA26E3M",
+      "editorial": "Edición especial MINEDUC (Santillana)",
+      "pdfUrl": "https://pub-ad4fc10b506e4a40b982c72a01c4b1d2.r2.dev/libros-mineduc/3-4m/INGSA26E3M.pdf",
+      "enlaceOficial": "https://www.curriculumnacional.cl/estudiantes/Educacion-General/Ingles-4-medio",
+      "paginasTotales": 156,
+      "paginasImpresas": 87,
+      "desfase": 66,
+      "unidades": [
+        {
+          "titulo": "Unit 1 · What Makes a Story Worth Telling?",
+          "desde": 1,
+          "hasta": 13
+        },
+        {
+          "titulo": "Unit 2 · How Does Technology Affect Us?",
+          "desde": 14,
+          "hasta": 27
+        },
+        {
+          "titulo": "Unit 3 · Working for Money or for the World?",
+          "desde": 28,
+          "hasta": 41
+        },
+        {
+          "titulo": "Unit 4 · Our Sustainable Environment",
+          "desde": 42,
+          "hasta": 55
+        },
+        {
+          "titulo": "Glossaries & Extra Readings",
+          "desde": 56,
+          "hasta": 87
+        }
+      ],
+      "oas": {
+        "ing-4m-oa1": {
+          "desde": 2,
+          "hasta": 26,
+          "unidad": "Units 1 & 2 · Stories & Technology",
+          "leccion": "Reading for specific purposes",
+          "subtemas": [
+            {
+              "titulo": "Unit 1: Resonating with human experience",
+              "pagina": 2
+            },
+            {
+              "titulo": "Unit 2: Technological future & benefits",
+              "pagina": 16
+            }
+          ]
+        },
+        "ing-4m-oa3": {
+          "desde": 30,
+          "hasta": 41,
+          "unidad": "Unit 3 · Work & Society",
+          "leccion": "Grammar and discourse for critical expression",
+          "subtemas": [
+            {
+              "titulo": "Lesson 1: Working for Money?",
+              "pagina": 30
+            },
+            {
+              "titulo": "Lesson 2: Working to Help Our World?",
+              "pagina": 34
+            }
+          ]
+        },
+        "ing-4m-oa4": {
+          "desde": 44,
+          "hasta": 55,
+          "unidad": "Unit 4 · Our Sustainable Environment",
+          "leccion": "Fluent written and oral texts for future paths",
+          "subtemas": [
+            {
+              "titulo": "Lesson 1: What Our Planet Does for Us",
+              "pagina": 44
+            },
+            {
+              "titulo": "Lesson 2: What We Can Do for Our Planet",
+              "pagina": 48
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

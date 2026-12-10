@@ -1,0 +1,851 @@
+{
+  "curso": "2m",
+  "asignaturas": [
+    {
+      "libroId": "mat-2m-mineduc-2026",
+      "asignaturaSlug": "matematica",
+      "titulo": "Texto del Estudiante · Matemática 2.º Medio",
+      "codigoMineduc": "MATSA26E2M",
+      "editorial": "Edición especial MINEDUC (Santillana)",
+      "pdfUrl": "https://pub-ad4fc10b506e4a40b982c72a01c4b1d2.r2.dev/libros-mineduc/2m/MATSA26E2M.pdf",
+      "enlaceOficial": "https://www.curriculumnacional.cl/estudiantes/Educacion-General/Matematica-2-medio",
+      "paginasTotales": 188,
+      "paginasImpresas": 184,
+      "desfase": 2,
+      "unidades": [
+        {
+          "titulo": "Unidad 1 · Números",
+          "desde": 6,
+          "hasta": 49
+        },
+        {
+          "titulo": "Unidad 2 · Álgebra y funciones",
+          "desde": 50,
+          "hasta": 89
+        },
+        {
+          "titulo": "Unidad 3 · Geometría",
+          "desde": 90,
+          "hasta": 123
+        },
+        {
+          "titulo": "Unidad 4 · Probabilidad y estadística",
+          "desde": 124,
+          "hasta": 157
+        },
+        {
+          "titulo": "Glosario y anexos",
+          "desde": 158,
+          "hasta": 184
+        }
+      ],
+      "oas": {
+        "mat-2m-oa1": {
+          "desde": 8,
+          "hasta": 31,
+          "unidad": "Unidad 1 · Números",
+          "leccion": "Lección 1: Números reales (ℝ)",
+          "subtemas": [
+            {
+              "titulo": "Números reales en el entorno",
+              "pagina": 8
+            },
+            {
+              "titulo": "Raíces",
+              "pagina": 12
+            },
+            {
+              "titulo": "Aproximación y representación en ℝ",
+              "pagina": 24
+            },
+            {
+              "titulo": "Operaciones con números reales",
+              "pagina": 28
+            }
+          ]
+        },
+        "mat-2m-oa2": {
+          "desde": 32,
+          "hasta": 48,
+          "unidad": "Unidad 1 · Números",
+          "leccion": "Lección 2: Potencias, raíces y logaritmos",
+          "subtemas": [
+            {
+              "titulo": "Potencias y raíces",
+              "pagina": 32
+            },
+            {
+              "titulo": "Logaritmos",
+              "pagina": 36
+            }
+          ]
+        },
+        "mat-2m-oa3": {
+          "desde": 52,
+          "hasta": 71,
+          "unidad": "Unidad 2 · Álgebra y funciones",
+          "leccion": "Lección 1: Función cuadrática",
+          "subtemas": [
+            {
+              "titulo": "Ecuación cuadrática",
+              "pagina": 52
+            },
+            {
+              "titulo": "Función cuadrática y su gráfica",
+              "pagina": 60
+            },
+            {
+              "titulo": "Desplazamientos de la gráfica",
+              "pagina": 68
+            }
+          ]
+        },
+        "mat-2m-oa5": {
+          "desde": 72,
+          "hasta": 88,
+          "unidad": "Unidad 2 · Álgebra y funciones",
+          "leccion": "Lección 2: Función inversa",
+          "subtemas": [
+            {
+              "titulo": "Concepto de función inversa",
+              "pagina": 72
+            },
+            {
+              "titulo": "Condiciones para tener inversa",
+              "pagina": 76
+            },
+            {
+              "titulo": "Inversas lineal, afín y cuadrática",
+              "pagina": 80
+            }
+          ]
+        },
+        "mat-2m-oa8": {
+          "desde": 92,
+          "hasta": 122,
+          "unidad": "Unidad 3 · Geometría",
+          "leccion": "Lecciones 1 y 2: Razones trigonométricas y aplicaciones",
+          "subtemas": [
+            {
+              "titulo": "Razones trigonométricas",
+              "pagina": 92
+            },
+            {
+              "titulo": "Valores de razones trigonométricas",
+              "pagina": 100
+            },
+            {
+              "titulo": "Ángulos de elevación y depresión",
+              "pagina": 108
+            },
+            {
+              "titulo": "Descomposición vectorial y problemas",
+              "pagina": 112
+            }
+          ]
+        },
+        "mat-2m-oa11": {
+          "desde": 126,
+          "hasta": 156,
+          "unidad": "Unidad 4 · Probabilidad y estadística",
+          "leccion": "Lecciones 1 y 2: Técnicas de conteo y probabilidades",
+          "subtemas": [
+            {
+              "titulo": "Permutaciones y variaciones",
+              "pagina": 126
+            },
+            {
+              "titulo": "Combinaciones",
+              "pagina": 134
+            },
+            {
+              "titulo": "Cálculo de probabilidades",
+              "pagina": 140
+            }
+          ]
+        }
+      }
+    },
+    {
+      "libroId": "cie-2m-bio-mineduc-2026",
+      "asignaturaSlug": "ciencias-naturales",
+      "titulo": "Texto del Estudiante · Biología 2.º Medio",
+      "codigoMineduc": "BIOSA26E2M",
+      "editorial": "Edición especial MINEDUC (Santillana)",
+      "pdfUrl": "https://pub-ad4fc10b506e4a40b982c72a01c4b1d2.r2.dev/libros-mineduc/2m/BIOSA26E2M.pdf",
+      "enlaceOficial": "https://www.curriculumnacional.cl/estudiantes/Educacion-General/Biologia-2-medio",
+      "paginasTotales": 188,
+      "paginasImpresas": 86,
+      "desfase": 96,
+      "unidades": [
+        {
+          "titulo": "Unidad 1 · Control de procesos corporales",
+          "desde": 2,
+          "hasta": 31
+        },
+        {
+          "titulo": "Unidad 2 · Sexualidad responsable",
+          "desde": 32,
+          "hasta": 51
+        },
+        {
+          "titulo": "Unidad 3 · Transmisión y manipulación del ADN",
+          "desde": 52,
+          "hasta": 86
+        }
+      ],
+      "oas": {
+        "cie-2m-oa3": {
+          "desde": 34,
+          "hasta": 50,
+          "unidad": "Unidad 2 · Sexualidad responsable",
+          "leccion": "Lecciones 1 y 2: Sexualidad, responsabilidad y autocuidado",
+          "subtemas": [
+            {
+              "titulo": "La sexualidad y sus dimensiones",
+              "pagina": 34
+            },
+            {
+              "titulo": "Responsabilidad, embarazo e ITS",
+              "pagina": 42
+            }
+          ]
+        },
+        "cie-2m-oa6": {
+          "desde": 54,
+          "hasta": 69,
+          "unidad": "Unidad 3 · Transmisión y manipulación del ADN",
+          "leccion": "Lección 1: Transmisión genética, mitosis y meiosis",
+          "subtemas": [
+            {
+              "titulo": "ADN, genes y cromosomas",
+              "pagina": 58
+            },
+            {
+              "titulo": "Ciclo celular y mitosis",
+              "pagina": 60
+            },
+            {
+              "titulo": "Meiosis",
+              "pagina": 64
+            }
+          ]
+        },
+        "cie-2m-oa8": {
+          "desde": 70,
+          "hasta": 80,
+          "unidad": "Unidad 3 · Transmisión y manipulación del ADN",
+          "leccion": "Lección 2: Manipulación de los genes y biotecnología",
+          "subtemas": [
+            {
+              "titulo": "La biotecnología y sus aplicaciones",
+              "pagina": 72
+            },
+            {
+              "titulo": "Aspectos bioéticos y sociales",
+              "pagina": 76
+            }
+          ]
+        }
+      }
+    },
+    {
+      "libroId": "cie-2m-fis-mineduc-2026",
+      "asignaturaSlug": "ciencias-naturales",
+      "titulo": "Texto del Estudiante · Física 2.º Medio",
+      "codigoMineduc": "FISSM26E2M",
+      "editorial": "Edición especial MINEDUC (SM)",
+      "pdfUrl": "https://pub-ad4fc10b506e4a40b982c72a01c4b1d2.r2.dev/libros-mineduc/2m/FISSM26E2M.pdf",
+      "enlaceOficial": "https://www.curriculumnacional.cl/estudiantes/Educacion-General/Fisica-2-medio",
+      "paginasTotales": 148,
+      "paginasImpresas": 64,
+      "desfase": 82,
+      "unidades": [
+        {
+          "titulo": "Unidad 1 · El movimiento y las fuerzas",
+          "desde": 1,
+          "hasta": 36
+        },
+        {
+          "titulo": "Unidad 2 · Modelos y teorías sobre el universo",
+          "desde": 37,
+          "hasta": 64
+        }
+      ],
+      "oas": {
+        "cie-2m-oa10": {
+          "desde": 20,
+          "hasta": 35,
+          "unidad": "Unidad 1 · El movimiento y las fuerzas",
+          "leccion": "Lección 2: Fuerzas y leyes de Newton",
+          "subtemas": [
+            {
+              "titulo": "Tipos de fuerzas en nuestro entorno",
+              "pagina": 22
+            },
+            {
+              "titulo": "¿Cómo representar las fuerzas?",
+              "pagina": 28
+            },
+            {
+              "titulo": "Newton y mecánica clásica",
+              "pagina": 30
+            }
+          ]
+        },
+        "cie-2m-oa13": {
+          "desde": 40,
+          "hasta": 57,
+          "unidad": "Unidad 2 · Modelos y teorías sobre el universo",
+          "leccion": "Lecciones 1 y 2: Modelos del universo y Big Bang",
+          "subtemas": [
+            {
+              "titulo": "Evolución de los modelos del universo",
+              "pagina": 40
+            },
+            {
+              "titulo": "La teoría del Big Bang",
+              "pagina": 48
+            }
+          ]
+        }
+      }
+    },
+    {
+      "libroId": "cie-2m-qui-mineduc-2026",
+      "asignaturaSlug": "ciencias-naturales",
+      "titulo": "Texto del Estudiante · Química 2.º Medio",
+      "codigoMineduc": "QUISM26E2M",
+      "editorial": "Edición especial MINEDUC (SM)",
+      "pdfUrl": "https://pub-ad4fc10b506e4a40b982c72a01c4b1d2.r2.dev/libros-mineduc/2m/QUISM26E2M.pdf",
+      "enlaceOficial": "https://www.curriculumnacional.cl/estudiantes/Educacion-General/Quimica-2-medio",
+      "paginasTotales": 182,
+      "paginasImpresas": 84,
+      "desfase": 92,
+      "unidades": [
+        {
+          "titulo": "Unidad 1 · Soluciones químicas",
+          "desde": 2,
+          "hasta": 39
+        },
+        {
+          "titulo": "Unidad 2 · Química orgánica",
+          "desde": 40,
+          "hasta": 84
+        }
+      ],
+      "oas": {
+        "cie-2m-oa15": {
+          "desde": 4,
+          "hasta": 38,
+          "unidad": "Unidad 1 · Soluciones químicas",
+          "leccion": "Lecciones 1 y 2: Soluciones, solubilidad y concentración",
+          "subtemas": [
+            {
+              "titulo": "Componentes y clasificación de soluciones",
+              "pagina": 4
+            },
+            {
+              "titulo": "Factores de solubilidad",
+              "pagina": 16
+            },
+            {
+              "titulo": "Unidades físicas y químicas de concentración",
+              "pagina": 22
+            },
+            {
+              "titulo": "Preparación y diluciones",
+              "pagina": 34
+            }
+          ]
+        }
+      }
+    },
+    {
+      "libroId": "his-2m-mineduc-2026",
+      "asignaturaSlug": "historia",
+      "titulo": "Texto del Estudiante · Historia, Geografía y Cs. Sociales 2.º Medio",
+      "codigoMineduc": "HISSM26E2M",
+      "editorial": "Edición especial MINEDUC (SM)",
+      "pdfUrl": "https://pub-ad4fc10b506e4a40b982c72a01c4b1d2.r2.dev/libros-mineduc/2m/HISSM26E2M.pdf",
+      "enlaceOficial": "https://www.curriculumnacional.cl/estudiantes/Educacion-General/Historia-Geografia-y-Ciencias-Sociales-2-medio",
+      "paginasTotales": 220,
+      "paginasImpresas": 216,
+      "desfase": 2,
+      "unidades": [
+        {
+          "titulo": "Unidad 1 · Primera mitad del siglo XX",
+          "desde": 6,
+          "hasta": 57
+        },
+        {
+          "titulo": "Unidad 2 · La Guerra Fría y América Latina",
+          "desde": 58,
+          "hasta": 113
+        },
+        {
+          "titulo": "Unidad 3 · Chile desde 1973 a la democracia",
+          "desde": 114,
+          "hasta": 165
+        },
+        {
+          "titulo": "Unidad 4 · Democracia, DD. HH. y diversidad",
+          "desde": 166,
+          "hasta": 211
+        },
+        {
+          "titulo": "Glosario y bibliografía",
+          "desde": 212,
+          "hasta": 216
+        }
+      ],
+      "oas": {
+        "his-2m-oa2": {
+          "desde": 8,
+          "hasta": 23,
+          "unidad": "Unidad 1 · Primera mitad del siglo XX",
+          "leccion": "Lección 1: Crisis del Estado liberal, totalitarismos y populismo",
+          "subtemas": [
+            {
+              "titulo": "Surgimiento de totalitarismos",
+              "pagina": 16
+            },
+            {
+              "titulo": "Populismo latinoamericano y nuevos modelos",
+              "pagina": 20
+            }
+          ]
+        },
+        "his-2m-oa4": {
+          "desde": 24,
+          "hasta": 39,
+          "unidad": "Unidad 1 · Primera mitad del siglo XX",
+          "leccion": "Lección 2: Segunda Guerra Mundial, ONU y descolonización",
+          "subtemas": [
+            {
+              "titulo": "Desarrollo y consecuencias de la guerra",
+              "pagina": 28
+            },
+            {
+              "titulo": "Descolonización y ONU / DD. HH.",
+              "pagina": 34
+            }
+          ]
+        },
+        "his-2m-oa7": {
+          "desde": 40,
+          "hasta": 56,
+          "unidad": "Unidad 1 · Primera mitad del siglo XX",
+          "leccion": "Lección 3: Chile en la primera mitad del siglo XX",
+          "subtemas": [
+            {
+              "titulo": "Nuevo rol del Estado y democratización",
+              "pagina": 44
+            },
+            {
+              "titulo": "Voto femenino y cultura de masas",
+              "pagina": 48
+            }
+          ]
+        },
+        "his-2m-oa8": {
+          "desde": 60,
+          "hasta": 75,
+          "unidad": "Unidad 2 · La Guerra Fría y América Latina",
+          "leccion": "Lección 1: La Guerra Fría",
+          "subtemas": [
+            {
+              "titulo": "Confrontación ideológica y amenaza nuclear",
+              "pagina": 64
+            },
+            {
+              "titulo": "Escenarios y ámbitos culturales",
+              "pagina": 68
+            }
+          ]
+        },
+        "his-2m-oa12": {
+          "desde": 78,
+          "hasta": 85,
+          "unidad": "Unidad 2 · La Guerra Fría y América Latina",
+          "leccion": "Lección 2: Pobreza, migración y transformaciones urbanas",
+          "subtemas": [
+            {
+              "titulo": "Pobreza y marginalidad",
+              "pagina": 80
+            },
+            {
+              "titulo": "Migración campo-ciudad y urbanización",
+              "pagina": 82
+            }
+          ]
+        },
+        "his-2m-oa10": {
+          "desde": 86,
+          "hasta": 95,
+          "unidad": "Unidad 2 · La Guerra Fría y América Latina",
+          "leccion": "Lección 2: América Latina en la Guerra Fría y dictaduras",
+          "subtemas": [
+            {
+              "titulo": "Entre revolución y reforma",
+              "pagina": 86
+            },
+            {
+              "titulo": "Dictaduras del Cono Sur",
+              "pagina": 92
+            }
+          ]
+        },
+        "his-2m-oa11": {
+          "desde": 96,
+          "hasta": 112,
+          "unidad": "Unidad 2 · La Guerra Fría y América Latina",
+          "leccion": "Lección 3: El fin de la Guerra Fría y globalización",
+          "subtemas": [
+            {
+              "titulo": "Crisis y fin de la URSS",
+              "pagina": 98
+            }
+          ]
+        },
+        "his-2m-oa15": {
+          "desde": 116,
+          "hasta": 131,
+          "unidad": "Unidad 3 · Chile desde 1973 a la democracia",
+          "leccion": "Lección 1: Quiebre democrático en 1973 e interpretaciones",
+          "subtemas": [
+            {
+              "titulo": "Proyectos políticos 1958-1973",
+              "pagina": 118
+            },
+            {
+              "titulo": "Interpretaciones sobre el golpe de Estado",
+              "pagina": 130
+            }
+          ]
+        },
+        "his-2m-oa17": {
+          "desde": 132,
+          "hasta": 147,
+          "unidad": "Unidad 3 · Chile desde 1973 a la democracia",
+          "leccion": "Lección 2: Implantación del modelo neoliberal",
+          "subtemas": [
+            {
+              "titulo": "Nueva institucionalidad política",
+              "pagina": 134
+            },
+            {
+              "titulo": "El modelo neoliberal y sus reformas",
+              "pagina": 138
+            }
+          ]
+        },
+        "his-2m-oa16": {
+          "desde": 148,
+          "hasta": 163,
+          "unidad": "Unidad 3 · Chile desde 1973 a la democracia",
+          "leccion": "Lección 3: Dictadura militar y defensa de los DD. HH.",
+          "subtemas": [
+            {
+              "titulo": "Supresión del Estado de derecho",
+              "pagina": 150
+            },
+            {
+              "titulo": "Defensa de los derechos humanos",
+              "pagina": 160
+            }
+          ]
+        },
+        "his-2m-oa19": {
+          "desde": 168,
+          "hasta": 177,
+          "unidad": "Unidad 4 · Democracia, DD. HH. y diversidad",
+          "leccion": "Lección 1: Recuperación de la democracia en los 80",
+          "subtemas": [
+            {
+              "titulo": "Articulación política",
+              "pagina": 172
+            },
+            {
+              "titulo": "¿Cómo finalizó la Dictadura?",
+              "pagina": 177
+            }
+          ]
+        },
+        "his-2m-oa20": {
+          "desde": 178,
+          "hasta": 181,
+          "unidad": "Unidad 4 · Democracia, DD. HH. y diversidad",
+          "leccion": "Lección 1: Transición a la democracia y reparación",
+          "subtemas": [
+            {
+              "titulo": "La transición a la democracia",
+              "pagina": 178
+            },
+            {
+              "titulo": "Políticas de reparación",
+              "pagina": 181
+            }
+          ]
+        },
+        "his-2m-oa22": {
+          "desde": 182,
+          "hasta": 195,
+          "unidad": "Unidad 4 · Democracia, DD. HH. y diversidad",
+          "leccion": "Lección 2: Derechos humanos y Estado de derecho",
+          "subtemas": [
+            {
+              "titulo": "Características y resguardo de los DD. HH.",
+              "pagina": 186
+            },
+            {
+              "titulo": "Grupos de especial protección",
+              "pagina": 190
+            }
+          ]
+        },
+        "his-2m-oa25": {
+          "desde": 196,
+          "hasta": 211,
+          "unidad": "Unidad 4 · Democracia, DD. HH. y diversidad",
+          "leccion": "Lección 3: Diversidad, inclusión y no discriminación",
+          "subtemas": [
+            {
+              "titulo": "Diversidad e inclusión",
+              "pagina": 198
+            }
+          ]
+        }
+      }
+    },
+    {
+      "libroId": "len-2m-mineduc-2026",
+      "asignaturaSlug": "lengua-y-literatura",
+      "titulo": "Texto del Estudiante · Lengua y Literatura 2.º Medio",
+      "codigoMineduc": "LYLSA26E2M",
+      "editorial": "Edición especial MINEDUC (Santillana)",
+      "pdfUrl": "https://pub-ad4fc10b506e4a40b982c72a01c4b1d2.r2.dev/libros-mineduc/2m/LYLSA26E2M.pdf",
+      "enlaceOficial": "https://www.curriculumnacional.cl/estudiantes/Educacion-General/Lengua-y-Literatura-2-medio",
+      "paginasTotales": 180,
+      "paginasImpresas": 176,
+      "desfase": 2,
+      "unidades": [
+        {
+          "titulo": "Unidad 1 · La ruta que tú caminas",
+          "desde": 6,
+          "hasta": 47
+        },
+        {
+          "titulo": "Unidad 2 · Quién dijo que todo está perdido",
+          "desde": 48,
+          "hasta": 93
+        },
+        {
+          "titulo": "Unidad 3 · Construyendo vínculos",
+          "desde": 94,
+          "hasta": 133
+        },
+        {
+          "titulo": "Unidad 4 · Aquí estoy yo",
+          "desde": 134,
+          "hasta": 176
+        }
+      ],
+      "oas": {
+        "len-2m-oa3": {
+          "desde": 8,
+          "hasta": 25,
+          "unidad": "Unidad 1 · La ruta que tú caminas",
+          "leccion": "Lecciones 1 y 2: Estructuras y recursos de la narrativa",
+          "subtemas": [
+            {
+              "titulo": "Lección 1: El lugar de la partida",
+              "pagina": 8
+            },
+            {
+              "titulo": "Lección 2: Viaje en el tiempo",
+              "pagina": 18
+            }
+          ]
+        },
+        "len-2m-oa5": {
+          "desde": 50,
+          "hasta": 73,
+          "unidad": "Unidad 2 · Quién dijo que todo está perdido",
+          "leccion": "Lecciones 1 y 2: Textos dramáticos y conflicto",
+          "subtemas": [
+            {
+              "titulo": "Lección 1: ¿Cuándo actuar?",
+              "pagina": 50
+            },
+            {
+              "titulo": "Lección 2: Intentando acercarnos",
+              "pagina": 66
+            }
+          ]
+        },
+        "len-2m-oa9": {
+          "desde": 74,
+          "hasta": 92,
+          "unidad": "Unidad 2 · Quién dijo que todo está perdido",
+          "leccion": "Lección 3 y cierre: Evaluación argumentativa",
+          "subtemas": [
+            {
+              "titulo": "Lección 3: Desafíos de ayer y hoy",
+              "pagina": 74
+            }
+          ]
+        },
+        "len-2m-oa8": {
+          "desde": 96,
+          "hasta": 113,
+          "unidad": "Unidad 3 · Construyendo vínculos",
+          "leccion": "Lecciones 1 y 2: Interpretaciones literarias críticas",
+          "subtemas": [
+            {
+              "titulo": "Lección 1: ¿Individuos o prójimos?",
+              "pagina": 96
+            },
+            {
+              "titulo": "Lección 2: Búsquedas y encuentros",
+              "pagina": 104
+            }
+          ]
+        },
+        "len-2m-oa14": {
+          "desde": 114,
+          "hasta": 128,
+          "unidad": "Unidad 3 · Construyendo vínculos",
+          "leccion": "Lección 3: Produce tu ensayo persuasivo",
+          "subtemas": [
+            {
+              "titulo": "Nuestra convivencia: Produce tu ensayo",
+              "pagina": 114
+            }
+          ]
+        },
+        "len-2m-oa10": {
+          "desde": 136,
+          "hasta": 168,
+          "unidad": "Unidad 4 · Aquí estoy yo",
+          "leccion": "Lecciones 1 a 3: Medios de comunicación y crónicas",
+          "subtemas": [
+            {
+              "titulo": "Lección 1: Con el horizonte en la mirada",
+              "pagina": 136
+            },
+            {
+              "titulo": "Lección 3: Aprendiendo a vivir",
+              "pagina": 150
+            }
+          ]
+        }
+      }
+    },
+    {
+      "libroId": "ing-2m-mineduc-2026",
+      "asignaturaSlug": "ingles",
+      "titulo": "Student's Book · English 2.º Medio",
+      "codigoMineduc": "INGSM26E2M",
+      "editorial": "Edición especial MINEDUC (SM)",
+      "pdfUrl": "https://pub-ad4fc10b506e4a40b982c72a01c4b1d2.r2.dev/libros-mineduc/2m/INGSM26E2M.pdf",
+      "enlaceOficial": "https://www.curriculumnacional.cl/estudiantes/Educacion-General/Ingles-2-medio",
+      "paginasTotales": 116,
+      "paginasImpresas": 112,
+      "desfase": 2,
+      "unidades": [
+        {
+          "titulo": "Unit 1 · Global World",
+          "desde": 6,
+          "hasta": 29
+        },
+        {
+          "titulo": "Unit 2 · Technology Around Us",
+          "desde": 30,
+          "hasta": 53
+        },
+        {
+          "titulo": "Unit 3 · Outstanding People",
+          "desde": 54,
+          "hasta": 77
+        },
+        {
+          "titulo": "Unit 4 · Sustainable Development",
+          "desde": 78,
+          "hasta": 101
+        },
+        {
+          "titulo": "Glossary & Reading Texts",
+          "desde": 102,
+          "hasta": 112
+        }
+      ],
+      "oas": {
+        "ing-2m-oa9": {
+          "desde": 8,
+          "hasta": 29,
+          "unidad": "Unit 1 · Global World",
+          "leccion": "Lessons 1 & 2: Going Global & Global Issues",
+          "subtemas": [
+            {
+              "titulo": "Lesson 1: Going Global",
+              "pagina": 8
+            },
+            {
+              "titulo": "Lesson 2: Global Issues",
+              "pagina": 16
+            }
+          ]
+        },
+        "ing-2m-oa10": {
+          "desde": 32,
+          "hasta": 53,
+          "unidad": "Unit 2 · Technology Around Us",
+          "leccion": "Lessons 1 & 2: Everyday Technology & Always Connected",
+          "subtemas": [
+            {
+              "titulo": "Lesson 1: Everyday Technology",
+              "pagina": 32
+            },
+            {
+              "titulo": "Lesson 2: Always Connected",
+              "pagina": 40
+            }
+          ]
+        },
+        "ing-2m-oa13": {
+          "desde": 56,
+          "hasta": 77,
+          "unidad": "Unit 3 · Outstanding People",
+          "leccion": "Lessons 1 & 2: Leadership Skills & Remarkable People",
+          "subtemas": [
+            {
+              "titulo": "Lesson 1: Leadership Skills",
+              "pagina": 56
+            },
+            {
+              "titulo": "Lesson 2: Remarkable People",
+              "pagina": 64
+            }
+          ]
+        },
+        "ing-2m-oa16": {
+          "desde": 80,
+          "hasta": 101,
+          "unidad": "Unit 4 · Sustainable Development",
+          "leccion": "Lessons 1 & 2: Pollution Problems & Clean Energy",
+          "subtemas": [
+            {
+              "titulo": "Lesson 1: Pollution Problems",
+              "pagina": 80
+            },
+            {
+              "titulo": "Lesson 2: Clean Energy",
+              "pagina": 88
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

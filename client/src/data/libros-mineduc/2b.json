@@ -1,0 +1,719 @@
+{
+  "curso": "2b",
+  "asignaturas": [
+    {
+      "libroId": "cie-2b-mineduc-2026",
+      "asignaturaSlug": "ciencias",
+      "titulo": "Texto del Estudiante · Ciencias Naturales 2.º Básico",
+      "codigoMineduc": "CNASM26E2B",
+      "editorial": "Edición especial MINEDUC (SM)",
+      "pdfUrl": "https://pub-ad4fc10b506e4a40b982c72a01c4b1d2.r2.dev/libros-mineduc/2b/CNASM26E2B.pdf",
+      "enlaceOficial": "https://www.curriculumnacional.cl/estudiantes/Educacion-General/Ciencias-Naturales-2-basico",
+      "paginasTotales": 204,
+      "paginasImpresas": 200,
+      "desfase": 2,
+      "unidades": [
+        {
+          "titulo": "Unidad 1 · Cuidemos nuestro cuerpo",
+          "desde": 8,
+          "hasta": 51
+        },
+        {
+          "titulo": "Unidad 2 · Animales en peligro",
+          "desde": 52,
+          "hasta": 101
+        },
+        {
+          "titulo": "Unidad 3 · El agua, fuente de vida",
+          "desde": 102,
+          "hasta": 151
+        },
+        {
+          "titulo": "Unidad 4 · El tiempo atmosférico",
+          "desde": 152,
+          "hasta": 195
+        },
+        {
+          "titulo": "Glosario",
+          "desde": 196,
+          "hasta": 200
+        }
+      ],
+      "oas": {
+        "cie-2b-oa7": {
+          "desde": 8,
+          "hasta": 33,
+          "unidad": "Unidad 1 · Cuidemos nuestro cuerpo",
+          "leccion": "Órganos vitales: corazón, pulmones, estómago y esqueleto",
+          "subtemas": [
+            {
+              "titulo": "Ubicación y función de órganos del cuerpo",
+              "pagina": 10
+            }
+          ]
+        },
+        "cie-2b-oa8": {
+          "desde": 34,
+          "hasta": 51,
+          "unidad": "Unidad 1 · Cuidemos nuestro cuerpo",
+          "leccion": "Actividad física para un cuerpo fuerte",
+          "subtemas": [
+            {
+              "titulo": "Beneficios de la actividad física",
+              "pagina": 34
+            }
+          ]
+        },
+        "cie-2b-oa3": {
+          "desde": 52,
+          "hasta": 77,
+          "unidad": "Unidad 2 · Animales en peligro",
+          "leccion": "Ciclos de vida de los animales",
+          "subtemas": [
+            {
+              "titulo": "Animales vertebrados, invertebrados y ciclos de vida",
+              "pagina": 54
+            }
+          ]
+        },
+        "cie-2b-oa5": {
+          "desde": 78,
+          "hasta": 101,
+          "unidad": "Unidad 2 · Animales en peligro",
+          "leccion": "Animales nativos de Chile y cuidado de su hábitat",
+          "subtemas": [
+            {
+              "titulo": "Hábitats y especies nativas en peligro",
+              "pagina": 78
+            }
+          ]
+        },
+        "cie-2b-oa9": {
+          "desde": 102,
+          "hasta": 127,
+          "unidad": "Unidad 3 · El agua, fuente de vida",
+          "leccion": "Propiedades del agua y sus estados",
+          "subtemas": [
+            {
+              "titulo": "Características y estados del agua",
+              "pagina": 104
+            }
+          ]
+        },
+        "cie-2b-oa11": {
+          "desde": 128,
+          "hasta": 151,
+          "unidad": "Unidad 3 · El agua, fuente de vida",
+          "leccion": "El ciclo del agua y su cuidado diario",
+          "subtemas": [
+            {
+              "titulo": "Ciclo del agua en la naturaleza",
+              "pagina": 128
+            }
+          ]
+        },
+        "cie-2b-oa12": {
+          "desde": 152,
+          "hasta": 173,
+          "unidad": "Unidad 4 · El tiempo atmosférico",
+          "leccion": "El tiempo atmosférico y cómo medirlo",
+          "subtemas": [
+            {
+              "titulo": "Temperatura, viento y precipitaciones",
+              "pagina": 154
+            }
+          ]
+        },
+        "cie-2b-oa14": {
+          "desde": 174,
+          "hasta": 195,
+          "unidad": "Unidad 4 · El tiempo atmosférico",
+          "leccion": "Las estaciones del año y los seres vivos",
+          "subtemas": [
+            {
+              "titulo": "Cambios estacionales en animales y plantas",
+              "pagina": 174
+            }
+          ]
+        }
+      }
+    },
+    {
+      "libroId": "his-2b-mineduc-2026",
+      "asignaturaSlug": "historia",
+      "titulo": "Texto del Estudiante · Historia, Geografía y Ciencias Sociales 2.º Básico",
+      "codigoMineduc": "HISSM26E2B",
+      "editorial": "Edición especial MINEDUC (SM)",
+      "pdfUrl": "https://pub-ad4fc10b506e4a40b982c72a01c4b1d2.r2.dev/libros-mineduc/2b/HISSM26E2B.pdf",
+      "enlaceOficial": "https://www.curriculumnacional.cl/estudiantes/Educacion-General/Historia-Geografia-y-Ciencias-Sociales-2-basico",
+      "paginasTotales": 154,
+      "paginasImpresas": 152,
+      "desfase": 1,
+      "unidades": [
+        {
+          "titulo": "Unidad 1 · Los paisajes chilenos",
+          "desde": 6,
+          "hasta": 39
+        },
+        {
+          "titulo": "Unidad 2 · Los pueblos originarios en Chile",
+          "desde": 40,
+          "hasta": 77
+        },
+        {
+          "titulo": "Unidad 3 · Chile, una sociedad mestiza y multicultural",
+          "desde": 78,
+          "hasta": 109
+        },
+        {
+          "titulo": "Unidad 4 · Vivimos en comunidad",
+          "desde": 110,
+          "hasta": 139
+        },
+        {
+          "titulo": "Glosario y atlas",
+          "desde": 140,
+          "hasta": 152
+        }
+      ],
+      "oas": {
+        "his-2b-oa7": {
+          "desde": 6,
+          "hasta": 21,
+          "unidad": "Unidad 1 · Los paisajes chilenos",
+          "leccion": "Ubicar Chile, Santiago y mi región en el mapa",
+          "subtemas": [
+            {
+              "titulo": "Ubicación de Chile y sus regiones",
+              "pagina": 8
+            }
+          ]
+        },
+        "his-2b-oa8": {
+          "desde": 22,
+          "hasta": 39,
+          "unidad": "Unidad 1 · Los paisajes chilenos",
+          "leccion": "Paisajes de Chile: Norte, Centro y Sur",
+          "subtemas": [
+            {
+              "titulo": "Zonas naturales y paisajes de Chile",
+              "pagina": 22
+            }
+          ]
+        },
+        "his-2b-oa1": {
+          "desde": 40,
+          "hasta": 61,
+          "unidad": "Unidad 2 · Los pueblos originarios en Chile",
+          "leccion": "Pueblos originarios: nómades y sedentarios",
+          "subtemas": [
+            {
+              "titulo": "Modos de vida nómade y sedentario",
+              "pagina": 42
+            }
+          ]
+        },
+        "his-2b-oa2": {
+          "desde": 62,
+          "hasta": 77,
+          "unidad": "Unidad 2 · Los pueblos originarios en Chile",
+          "leccion": "Pueblos indígenas presentes hoy en Chile",
+          "subtemas": [
+            {
+              "titulo": "Presencia actual de los pueblos originarios",
+              "pagina": 62
+            }
+          ]
+        },
+        "his-2b-oa3": {
+          "desde": 78,
+          "hasta": 93,
+          "unidad": "Unidad 3 · Chile, una sociedad mestiza y multicultural",
+          "leccion": "Aportes de los pueblos originarios a nuestra vida",
+          "subtemas": [
+            {
+              "titulo": "Herencia cultural indígena y mestizaje",
+              "pagina": 80
+            }
+          ]
+        },
+        "his-2b-oa4": {
+          "desde": 94,
+          "hasta": 109,
+          "unidad": "Unidad 3 · Chile, una sociedad mestiza y multicultural",
+          "leccion": "Aportes de inmigrantes a la sociedad chilena",
+          "subtemas": [
+            {
+              "titulo": "Diversidad y aportes de inmigrantes",
+              "pagina": 94
+            }
+          ]
+        },
+        "his-2b-oa14": {
+          "desde": 110,
+          "hasta": 124,
+          "unidad": "Unidad 4 · Vivimos en comunidad",
+          "leccion": "Normas para cuidarnos y convivir bien",
+          "subtemas": [
+            {
+              "titulo": "Normas de convivencia y autocuidado",
+              "pagina": 112
+            }
+          ]
+        },
+        "his-2b-oa15": {
+          "desde": 125,
+          "hasta": 139,
+          "unidad": "Unidad 4 · Vivimos en comunidad",
+          "leccion": "Servicios de mi comunidad",
+          "subtemas": [
+            {
+              "titulo": "Transporte, comunicación y servicios de ayuda",
+              "pagina": 125
+            }
+          ]
+        }
+      }
+    },
+    {
+      "libroId": "ing-2b-mineduc-2026",
+      "asignaturaSlug": "ingles",
+      "titulo": "Student's Book · English 2.º Básico",
+      "codigoMineduc": "INGME26E2B",
+      "editorial": "Edición especial MINEDUC",
+      "pdfUrl": "https://pub-ad4fc10b506e4a40b982c72a01c4b1d2.r2.dev/libros-mineduc/2b/INGME26E2B.pdf",
+      "enlaceOficial": "https://www.curriculumnacional.cl/estudiantes/Educacion-General/Ingles-2-basico",
+      "paginasTotales": 154,
+      "paginasImpresas": 152,
+      "desfase": 1,
+      "unidades": [
+        {
+          "titulo": "Unit 1 · Wild animals",
+          "desde": 4,
+          "hasta": 19
+        },
+        {
+          "titulo": "Unit 2 · Sports and free time",
+          "desde": 20,
+          "hasta": 35
+        },
+        {
+          "titulo": "Unit 3 · My clothes",
+          "desde": 36,
+          "hasta": 51
+        },
+        {
+          "titulo": "Unit 4 · Jobs and professions",
+          "desde": 52,
+          "hasta": 67
+        },
+        {
+          "titulo": "Unit 5 · My classmates",
+          "desde": 68,
+          "hasta": 83
+        },
+        {
+          "titulo": "Unit 6 · My city",
+          "desde": 84,
+          "hasta": 99
+        },
+        {
+          "titulo": "Unit 7 · Festivities",
+          "desde": 100,
+          "hasta": 115
+        },
+        {
+          "titulo": "Unit 8 · Musical instruments",
+          "desde": 116,
+          "hasta": 152
+        }
+      ],
+      "oas": {
+        "ing-2b-u1": {
+          "desde": 4,
+          "hasta": 19,
+          "unidad": "Unit 1 · Wild animals",
+          "leccion": "Wild animals"
+        },
+        "ing-2b-u2": {
+          "desde": 20,
+          "hasta": 35,
+          "unidad": "Unit 2 · Sports and free time",
+          "leccion": "Sports and free time"
+        },
+        "ing-2b-u3": {
+          "desde": 36,
+          "hasta": 51,
+          "unidad": "Unit 3 · My clothes",
+          "leccion": "My clothes"
+        },
+        "ing-2b-u4": {
+          "desde": 52,
+          "hasta": 67,
+          "unidad": "Unit 4 · Jobs and professions",
+          "leccion": "Jobs and professions"
+        },
+        "ing-2b-u5": {
+          "desde": 68,
+          "hasta": 83,
+          "unidad": "Unit 5 · My classmates",
+          "leccion": "My classmates"
+        },
+        "ing-2b-u6": {
+          "desde": 84,
+          "hasta": 99,
+          "unidad": "Unit 6 · My city",
+          "leccion": "My city"
+        },
+        "ing-2b-u7": {
+          "desde": 100,
+          "hasta": 115,
+          "unidad": "Unit 7 · Festivities",
+          "leccion": "Festivities"
+        },
+        "ing-2b-u8": {
+          "desde": 116,
+          "hasta": 127,
+          "unidad": "Unit 8 · Musical instruments",
+          "leccion": "Musical instruments"
+        }
+      }
+    },
+    {
+      "libroId": "len-2b-t1-mineduc-2026",
+      "asignaturaSlug": "lenguaje",
+      "titulo": "Texto del Estudiante · Lenguaje y Comunicación 2.º Básico (Tomo 1)",
+      "codigoMineduc": "LYCME26E2B",
+      "editorial": "Leo Primero · MINEDUC",
+      "pdfUrl": "https://pub-ad4fc10b506e4a40b982c72a01c4b1d2.r2.dev/libros-mineduc/2b/LYCME26E2B.pdf",
+      "enlaceOficial": "https://www.curriculumnacional.cl/estudiantes/Educacion-General/Lenguaje-y-Comunicacion-2-basico",
+      "paginasTotales": 252,
+      "paginasImpresas": 248,
+      "desfase": 2,
+      "unidades": [
+        {
+          "titulo": "Lecciones 1 a 6 · Insectos, viajes y curiosidades",
+          "desde": 4,
+          "hasta": 123
+        },
+        {
+          "titulo": "Lecciones 7 a 12 · Enseñanzas, poemas y celebraciones",
+          "desde": 124,
+          "hasta": 248
+        }
+      ],
+      "oas": {
+        "len-2b-oa1": {
+          "desde": 4,
+          "hasta": 63,
+          "unidad": "Lecciones 1 a 3 · Lectura fluida",
+          "leccion": "Leer con claridad: vocales, sílabas y sonidos",
+          "subtemas": [
+            {
+              "titulo": "Lección 1 · Insectos sorprendentes",
+              "pagina": 4
+            },
+            {
+              "titulo": "Lección 2 · ¡Vamos de viaje!",
+              "pagina": 24
+            }
+          ]
+        },
+        "len-2b-oa5": {
+          "desde": 124,
+          "hasta": 203,
+          "unidad": "Lecciones 7 a 10 · Cuentos y fábulas",
+          "leccion": "Comprender cuentos y fábulas",
+          "subtemas": [
+            {
+              "titulo": "Lección 7 · Una hermosa enseñanza",
+              "pagina": 124
+            },
+            {
+              "titulo": "Lección 9 · Historias emplumadas",
+              "pagina": 164
+            }
+          ]
+        }
+      }
+    },
+    {
+      "libroId": "len-2b-t2-mineduc-2026",
+      "asignaturaSlug": "lenguaje",
+      "titulo": "Texto del Estudiante · Lenguaje y Comunicación 2.º Básico (Tomo 2)",
+      "codigoMineduc": "LYCME26E2B_1",
+      "editorial": "Leo Primero · MINEDUC",
+      "pdfUrl": "https://pub-ad4fc10b506e4a40b982c72a01c4b1d2.r2.dev/libros-mineduc/2b/LYCME26E2B_1.pdf",
+      "enlaceOficial": "https://www.curriculumnacional.cl/estudiantes/Educacion-General/Lenguaje-y-Comunicacion-2-basico",
+      "paginasTotales": 252,
+      "paginasImpresas": 248,
+      "desfase": 2,
+      "unidades": [
+        {
+          "titulo": "Lecciones 13 a 18 · Leyendas, cuidado y dinosaurios",
+          "desde": 4,
+          "hasta": 123
+        },
+        {
+          "titulo": "Lecciones 19 a 24 · Historias, alimentación y universo",
+          "desde": 124,
+          "hasta": 248
+        }
+      ],
+      "oas": {
+        "len-2b-oa7": {
+          "desde": 84,
+          "hasta": 183,
+          "unidad": "Lecciones 17 a 21 · Textos no literarios",
+          "leccion": "Leer cartas, instrucciones y artículos informativos",
+          "subtemas": [
+            {
+              "titulo": "Lección 18 · Dinosaurios maravillosos",
+              "pagina": 104
+            },
+            {
+              "titulo": "Lección 20 · ¿Cómo nos alimentamos?",
+              "pagina": 144
+            }
+          ]
+        },
+        "len-2b-oa17": {
+          "desde": 184,
+          "hasta": 248,
+          "unidad": "Lecciones 22 a 24 · Escritura y revisión",
+          "leccion": "Escribir, revisar y mejorar mis textos",
+          "subtemas": [
+            {
+              "titulo": "Lección 22 · Un viaje por el universo",
+              "pagina": 184
+            },
+            {
+              "titulo": "Lección 24 · Gente de la tierra",
+              "pagina": 226
+            }
+          ]
+        }
+      }
+    },
+    {
+      "libroId": "mat-2b-t1-mineduc-2026",
+      "asignaturaSlug": "matematica",
+      "titulo": "Texto del Estudiante · Matemática 2.º Básico (Tomo 1)",
+      "codigoMineduc": "MATME26E2B",
+      "editorial": "Sumo Primero · MINEDUC / CMM U. de Chile",
+      "pdfUrl": "https://pub-ad4fc10b506e4a40b982c72a01c4b1d2.r2.dev/libros-mineduc/2b/MATME26E2B.pdf",
+      "enlaceOficial": "https://www.curriculumnacional.cl/estudiantes/Educacion-General/Matematica-2-basico",
+      "paginasTotales": 172,
+      "paginasImpresas": 168,
+      "desfase": 2,
+      "unidades": [
+        {
+          "titulo": "Unidad 1 · Números hasta 100, adición y sustracción vertical",
+          "desde": 6,
+          "hasta": 69
+        },
+        {
+          "titulo": "Unidad 2 · Longitud, tablas y gráficos, igualdad y operatoria",
+          "desde": 70,
+          "hasta": 129
+        },
+        {
+          "titulo": "Glosario y solucionario",
+          "desde": 130,
+          "hasta": 168
+        }
+      ],
+      "oas": {
+        "mat-2b-oa2": {
+          "desde": 8,
+          "hasta": 12,
+          "unidad": "Unidad 1 · Números hasta 100",
+          "leccion": "Capítulo 1 · Leer y representar números del 0 al 100"
+        },
+        "mat-2b-oa7": {
+          "desde": 13,
+          "hasta": 16,
+          "unidad": "Unidad 1 · Números hasta 100",
+          "leccion": "Capítulo 1 · Valor posicional: unidades y decenas"
+        },
+        "mat-2b-oa3": {
+          "desde": 17,
+          "hasta": 20,
+          "unidad": "Unidad 1 · Números hasta 100",
+          "leccion": "Capítulo 1 · Comparar y ordenar números hasta 100"
+        },
+        "mat-2b-oa5": {
+          "desde": 21,
+          "hasta": 37,
+          "unidad": "Unidad 1 · Números hasta 100",
+          "leccion": "Capítulos 1 y 2 · Componer y descomponer números hasta 100",
+          "subtemas": [
+            {
+              "titulo": "Pensando cómo calcular",
+              "pagina": 27
+            }
+          ]
+        },
+        "mat-2b-oa9": {
+          "desde": 38,
+          "hasta": 61,
+          "unidad": "Unidad 1 · Adición y sustracción",
+          "leccion": "Capítulos 3 y 4 · Adición y sustracción hasta 100",
+          "subtemas": [
+            {
+              "titulo": "Adición en forma vertical",
+              "pagina": 38
+            },
+            {
+              "titulo": "Sustracción en forma vertical",
+              "pagina": 50
+            }
+          ]
+        },
+        "mat-2b-oa19": {
+          "desde": 72,
+          "hasta": 89,
+          "unidad": "Unidad 2 · Medición",
+          "leccion": "Capítulo 5 · Longitud en centímetros y metros",
+          "subtemas": [
+            {
+              "titulo": "Cómo comparar y representar longitudes",
+              "pagina": 73
+            },
+            {
+              "titulo": "Metros y ejercicios",
+              "pagina": 81
+            }
+          ]
+        },
+        "mat-2b-oa20": {
+          "desde": 90,
+          "hasta": 95,
+          "unidad": "Unidad 2 · Datos",
+          "leccion": "Capítulo 6 · Recolectar y registrar datos en tablas",
+          "subtemas": [
+            {
+              "titulo": "Pictogramas y tablas de conteo",
+              "pagina": 90
+            }
+          ]
+        },
+        "mat-2b-oa22": {
+          "desde": 96,
+          "hasta": 100,
+          "unidad": "Unidad 2 · Datos",
+          "leccion": "Capítulo 6 · Pictogramas y gráficos de barras",
+          "subtemas": [
+            {
+              "titulo": "Gráficos de barras y problemas",
+              "pagina": 96
+            }
+          ]
+        },
+        "mat-2b-oa13": {
+          "desde": 101,
+          "hasta": 107,
+          "unidad": "Unidad 2 · Patrones y álgebra",
+          "leccion": "Capítulo 7 · Igualdad y desigualdad con balanzas",
+          "subtemas": [
+            {
+              "titulo": "Equilibrio en la balanza",
+              "pagina": 101
+            },
+            {
+              "titulo": "Igualdad y desigualdad",
+              "pagina": 104
+            }
+          ]
+        }
+      }
+    },
+    {
+      "libroId": "mat-2b-t2-mineduc-2026",
+      "asignaturaSlug": "matematica",
+      "titulo": "Texto del Estudiante · Matemática 2.º Básico (Tomo 2)",
+      "codigoMineduc": "MATME26E2B_1",
+      "editorial": "Sumo Primero · MINEDUC / CMM U. de Chile",
+      "pdfUrl": "https://pub-ad4fc10b506e4a40b982c72a01c4b1d2.r2.dev/libros-mineduc/2b/MATME26E2B_1.pdf",
+      "enlaceOficial": "https://www.curriculumnacional.cl/estudiantes/Educacion-General/Matematica-2-basico",
+      "paginasTotales": 172,
+      "paginasImpresas": 168,
+      "desfase": 2,
+      "unidades": [
+        {
+          "titulo": "Unidad 3 · Adiciones/sustracciones, figuras geométricas y patrones",
+          "desde": 6,
+          "hasta": 59
+        },
+        {
+          "titulo": "Unidad 4 · Multiplicación, tablas del 2, 5 y 10 y cuerpos 3D",
+          "desde": 60,
+          "hasta": 111
+        },
+        {
+          "titulo": "Glosario y solucionario",
+          "desde": 112,
+          "hasta": 168
+        }
+      ],
+      "oas": {
+        "mat-2b-oa15": {
+          "desde": 19,
+          "hasta": 41,
+          "unidad": "Unidad 3 · Geometría",
+          "leccion": "Capítulo 10 · Figuras geométricas 2D",
+          "subtemas": [
+            {
+              "titulo": "Triángulos y cuadriláteros",
+              "pagina": 21
+            },
+            {
+              "titulo": "Rectángulos, cuadrados y círculos",
+              "pagina": 29
+            }
+          ]
+        },
+        "mat-2b-oa12": {
+          "desde": 42,
+          "hasta": 50,
+          "unidad": "Unidad 3 · Patrones y álgebra",
+          "leccion": "Capítulo 11 · Patrones numéricos",
+          "subtemas": [
+            {
+              "titulo": "Patrones numéricos y secuencias",
+              "pagina": 42
+            }
+          ]
+        },
+        "mat-2b-oa11": {
+          "desde": 62,
+          "hasta": 91,
+          "unidad": "Unidad 4 · Multiplicación",
+          "leccion": "Capítulos 12 y 13 · Multiplicar y tablas del 2, 5 y 10",
+          "subtemas": [
+            {
+              "titulo": "Multiplicar como suma reiterada",
+              "pagina": 62
+            },
+            {
+              "titulo": "Tablas del 2, 5 y 10",
+              "pagina": 78
+            }
+          ]
+        },
+        "mat-2b-oa16": {
+          "desde": 92,
+          "hasta": 103,
+          "unidad": "Unidad 4 · Geometría",
+          "leccion": "Capítulo 14 · Cuerpos 3D",
+          "subtemas": [
+            {
+              "titulo": "Esferas, conos, cubos y paralelepípedos",
+              "pagina": 92
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
