@@ -203,3 +203,74 @@ test('modo fuente mineduc: recorta PDF oficial del OA, arma prompt del libro y r
   assert.match(promptTxt, /Texto del Estudiante oficial del MINEDUC/);
   assert.match(promptTxt, /páginas 8 a 24/);
 });
+
+test('paquete completo MINEDUC: genera 2 videos verticales + 1 podcast + 3 infografías con recortes separados', () => {
+  const dir = mkdtempSync(path.join(tmpdir(), 'fabrica-completo-'));
+  mkdirSync(path.join(dir, 'client/src/data/libros-mineduc'), { recursive: true });
+  const pdfFalso = path.join(dir, 'CNASM26E8B.pdf');
+  writeFileSync(pdfFalso, '%PDF-1.4\nciencias 8b simulado\n');
+  writeFileSync(path.join(dir, 'client/src/data/libros-mineduc/8b.json'), JSON.stringify({
+    curso: '8b',
+    asignaturas: [{
+      libroId: 'cie-8b-mineduc-2026',
+      asignaturaSlug: 'ciencias',
+      titulo: 'Texto del Estudiante · Ciencias Naturales 8.º Básico',
+      codigoMineduc: 'CNASM26E8B',
+      editorial: 'SM',
+      pdfUrl: pdfFalso,
+      enlaceOficial: 'https://www.curriculumnacional.cl/',
+      paginasTotales: 196,
+      paginasImpresas: 192,
+      desfase: 2,
+      unidades: [{ titulo: 'Unidad 2 · Célula', desde: 46, hasta: 89 }],
+      oas: {
+        'cie-8b-oa2': { desde: 52, hasta: 69, unidad: 'Unidad 2 · Célula', leccion: 'Lección 3: La célula' },
+      },
+    }],
+  }));
+  const lote = path.join(dir, 'lote-8b-cie.json');
+  writeFileSync(lote, JSON.stringify({
+    fuente: 'mineduc',
+    paquete: 'completo',
+    curso: '8.º Básico',
+    asignatura: 'Ciencias Naturales',
+    modulo: 1,
+    objetivos: [{ id: 'cie-8b-oa2', titulo: ['La célula, sus organelos y especialización'], recursos: {} }],
+  }));
+  const log = path.join(dir, 'llamadas.log');
+  writeFileSync(log, '');
+  const correr = (args) => spawnSync(process.execPath, [path.join(aqui, 'fabrica.mjs'), lote, ...args], {
+    cwd: dir,
+    encoding: 'utf8',
+    env: { ...process.env, NOTEBOOKLM_BIN: path.join(aqui, 'prueba/notebooklm-falso.mjs'), FALSO_LOG: log, FABRICA_PRUEBA_SIN_VALIDAR: '1' },
+  });
+
+  const seco = correr([]);
+  assert.equal(seco.status, 0, seco.stderr);
+  assert.match(seco.stdout, /video1\(pp\.52-60→PDF 54-62\)/);
+  assert.match(seco.stdout, /video2\(pp\.61-69→PDF 63-71\)/);
+  assert.match(seco.stdout, /podcast\(pp\.52-69→PDF 54-71\)/);
+  assert.match(seco.stdout, /infografia1\(pp\.52-57→PDF 54-59\)/);
+  assert.match(seco.stdout, /infografia2\(pp\.58-63→PDF 60-65\)/);
+  assert.match(seco.stdout, /infografia3\(pp\.64-69→PDF 66-71\)/);
+
+  const real = correr(['--aplicar']);
+  assert.equal(real.status, 0, real.stderr);
+  const llamadas = readFileSync(log, 'utf8').split('\n').filter(Boolean).map(l => JSON.parse(l));
+  assert.equal(contar(llamadas, 'create'), 1);
+  // 6 fuentes recortadas distintas (v1, v2, completo, i1, i2, i3)
+  assert.equal(llamadas.filter(a => a[0] === 'source' && a[1] === 'add').length, 6);
+  // 6 artefactos: 2 videos short (sin --style), 1 audio, 3 infographics
+  const gens = llamadas.filter(a => a[0] === 'generate');
+  assert.equal(gens.length, 6);
+  const videos = gens.filter(a => a[1] === 'video');
+  assert.equal(videos.length, 2);
+  for (const v of videos) {
+    assert.ok(v.includes('--format') && v.includes('short'));
+    assert.ok(!v.includes('--style'));
+  }
+  assert.equal(gens.filter(a => a[1] === 'audio').length, 1);
+  assert.equal(gens.filter(a => a[1] === 'infographic').length, 3);
+  const loteFinal = JSON.parse(readFileSync(lote, 'utf8'));
+  assert.deepEqual(Object.keys(loteFinal.objetivos[0].recursos).sort(), ['infografia1', 'infografia2', 'infografia3', 'podcast', 'video1', 'video2']);
+});
