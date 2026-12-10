@@ -58,16 +58,20 @@ Nombre corto: Fábrica Vórtice. Este es el flujo de producción por OA.
    Los originales se conservan. El MP4 del podcast usa la portada fija de auriculares.
    Se genera una infografía WebP. Los PDF anteriores se mantienen como archivos de trabajo.
 
-3. En el canal oficial @barkleyonline1, cargar desde Studio solo las entradas
-   de YouTube pendientes. Usar el archivo y la miniatura indicados en el registro.
-   El campo titulo da el título del video. Para el MP4 del podcast, anteponer
-   «Podcast | » para distinguirlo. Guardar cada pieza como Oculto y confirmar la
-   audiencia del lote en Studio. Si la carga se interrumpe, buscar el archivo o
-   título en Studio antes de iniciar otra. Registrar cada enlace confirmado:
-
-   node script/preparar-lote-vortice.mjs <lote.json> --enlace <oa_id> <video|podcast> <url-corta>
-   Al repetir, la preparación reconoce enlaces existentes y no vuelve a generar
-   un MP4 si siguen iguales el archivo y la portada. No pegar enlaces de borrador.
+3. Subida automática al canal oficial @barkleyonline1 en visibilidad Oculto:
+   a) Primera vez (solo una vez por equipo): abrir sesión persistente en Chrome y elegir @barkleyonline1:
+      npm run youtube:login
+      (Comprobar sesión vigente: npm run youtube:verificar)
+   b) Simular y subir automáticamente los MP4 pendientes (video1, video2, podcast o video clásico)
+      como Oculto, con título, descripción, miniatura y audiencia "No es contenido creado para niños":
+      npm run youtube:subir -- <lote.json> [--oa <id>] [--aplicar] [--visible]
+      Cada enlace confirmado se registra al instante en el lote y en registro.json (reanudable si hay cortes).
+   c) Pipeline completo en un solo comando (NotebookLM + YouTube Oculto + R2/Turso):
+      npm run fabrica:auto -- <lote.json> [--oa <id>] [--aplicar] [--visible] [--solo-publicar]
+   d) Alternativa manual: cargar desde Studio como Oculto usando subir-youtube.txt y registrar con:
+      node script/preparar-lote-vortice.mjs <lote.json> --enlace <oa_id> <video|video1|video2|podcast> <url-corta>
+      Al repetir, la preparación reconoce enlaces existentes y no vuelve a generar
+      un MP4 si siguen iguales el archivo y la portada. No pegar enlaces de borrador.
 
 4. Simular la publicación del lote en Vórtice:
 
