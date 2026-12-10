@@ -6,6 +6,7 @@ import {
   Maximize2,
   Minimize2,
   RotateCcw,
+  X,
   ZoomIn,
   ZoomOut,
 } from "lucide-react";
@@ -48,16 +49,12 @@ function PdfCanvasPage({
   paginaImpresa,
   desfase,
   escala,
-  claseExtra,
-  enLeccion,
   anchoBase,
 }: {
   pdfDoc: PDFDocumentProxy;
   paginaImpresa: number;
   desfase: number;
   escala: number;
-  claseExtra?: string;
-  enLeccion: boolean;
   anchoBase: number;
 }) {
   const canvasRef = useRef<HTMLCanvasElement | null>(null);
@@ -117,14 +114,13 @@ function PdfCanvasPage({
   }, [pdfDoc, paginaImpresa, desfase, escala, anchoBase]);
 
   return (
-    <div className={`vl-page-frame ${claseExtra ?? ""} ${enLeccion ? "en-leccion" : ""}`}>
+    <div className="vl-page-frame">
       <canvas
         ref={canvasRef}
         className="vl-page-canvas"
         aria-label={`Página impresa ${paginaImpresa} del libro`}
         style={{ opacity: cargandoPag ? 0.55 : 1, transition: "opacity 0.16s ease" }}
       />
-      <span className="vl-page-badge">Pág. {paginaImpresa}</span>
     </div>
   );
 }
@@ -195,7 +191,6 @@ function MiniaturaPagina({
 export default function VisorLibro({
   pdfUrl,
   titulo,
-  subtituloLibro,
   unidadActual,
   leccionActual,
   paginaInicial,
@@ -213,37 +208,43 @@ export default function VisorLibro({
   const [cargandoDoc, setCargandoDoc] = useState(Boolean(pdfUrl));
   const [errorDoc, setErrorDoc] = useState<string | null>(null);
 
-  // Opción C: por defecto "leccion" (rango acotado); botón opcional "completo"
   const [modo, setModo] = useState<"leccion" | "completo">("leccion");
   const [paginaActual, setPaginaActual] = useState<number>(paginaInicial);
   const [inputPag, setInputPag] = useState<string>(String(paginaInicial));
   const [zoom, setZoom] = useState<number>(1);
-  const [panelAbierto, setPanelAbierto] = useState<boolean>(() =>
-    typeof window !== "undefined" ? window.innerWidth >= 1024 : false,
-  );
+  // Siempre cerrado por defecto: lectura minimalista y sin doble menú lateral.
+  const [panelAbierto, setPanelAbierto] = useState<boolean>(false);
   const [tabPanel, setTabPanel] = useState<"indice" | "miniaturas">("indice");
   const [pantallaCompleta, setPantallaCompleta] = useState<boolean>(false);
   const [animDir, setAnimDir] = useState<"next" | "prev" | null>(null);
-  const [anchoContenedor, setAnchoContenedor] = useState<number>(860);
+  const [anchoContenedor, setAnchoContenedor] = useState<number>(980);
 
-  // Al cambiar de lección (props), reubicar automáticamente al inicio del nuevo OA en modo lección.
+  // Al cambiar de lección (props), reubicar automáticamente al inicio del nuevo OA.
   useEffect(() => {
     setModo("leccion");
     setPaginaActual(paginaInicial);
     setInputPag(String(paginaInicial));
+    setPanelAbierto(false);
   }, [paginaInicial, paginaFinal, pdfUrl]);
 
-  // Responsivo y ancho disponible para ajustar la página con nitidez.
+  // Medición en vivo del ancho real del escenario (incluye colapso/apertura del sidebar del aula).
   useEffect(() => {
+    const el = stageRef.current;
+    if (!el) return;
     const actualizar = () => {
       if (stageRef.current) {
         setAnchoContenedor(stageRef.current.clientWidth);
       }
     };
     actualizar();
+    if (typeof ResizeObserver !== "undefined") {
+      const ro = new ResizeObserver(actualizar);
+      ro.observe(el);
+      return () => ro.disconnect();
+    }
     window.addEventListener("resize", actualizar);
     return () => window.removeEventListener("resize", actualizar);
-  }, [panelAbierto, pantallaCompleta]);
+  }, [pantallaCompleta]);
 
   // Estado de Fullscreen
   useEffect(() => {
@@ -311,10 +312,11 @@ export default function VisorLibro({
       const clamped = Math.max(minPag, Math.min(maxPag, destino));
       if (dir) {
         setAnimDir(dir);
-        window.setTimeout(() => setAnimDir(null), 290);
+        window.setTimeout(() => setAnimDir(null), 240);
       }
       setPaginaActual(clamped);
       setInputPag(String(clamped));
+      stageRef.current?.scrollTo({ top: 0, behavior: "smooth" });
     },
     [minPag, maxPag],
   );
@@ -331,7 +333,7 @@ export default function VisorLibro({
     }
   }, [paginaActual, minPag, irAPagina]);
 
-  // Atajos de teclado (flechas, zoom, Escape).
+  // Atajos de teclado (flechas, zoom, Escape para cerrar drawer).
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       const tag = (e.target as HTMLElement | null)?.tagName;
@@ -343,14 +345,16 @@ export default function VisorLibro({
         e.preventDefault();
         anterior();
       } else if (e.key === "+" || e.key === "=") {
-        setZoom((z) => Math.min(1.8, +(z + 0.15).toFixed(2)));
+        setZoom((z) => Math.min(2.0, +(z + 0.15).toFixed(2)));
       } else if (e.key === "-") {
         setZoom((z) => Math.max(0.7, +(z - 0.15).toFixed(2)));
+      } else if (e.key === "Escape" && panelAbierto) {
+        setPanelAbierto(false);
       }
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, [siguiente, anterior]);
+  }, [siguiente, anterior, panelAbierto]);
 
   const alternarModo = (nuevo: "leccion" | "completo") => {
     setModo(nuevo);
@@ -375,7 +379,6 @@ export default function VisorLibro({
   const posRelativa = Math.max(1, paginaActual - minPag + 1);
   const pctProgreso = Math.min(100, Math.round((posRelativa / totalTramo) * 100));
 
-  // Subtema activo según la página actual
   const subtemaActivoIdx = useMemo(() => {
     let idx = -1;
     for (let i = 0; i < subtemas.length; i++) {
@@ -384,7 +387,6 @@ export default function VisorLibro({
     return idx;
   }, [subtemas, paginaActual]);
 
-  // Miniaturas acotadas a una ventana cómoda alrededor de la página actual (máx. 18 páginas a la vez)
   const paginasMiniaturas = useMemo(() => {
     if (modo === "leccion") {
       const arr: number[] = [];
@@ -398,9 +400,12 @@ export default function VisorLibro({
     return arr;
   }, [modo, paginaInicial, paginaFinal, paginaActual, paginasImpresas]);
 
+  // Página grande y legible por defecto: ocupa cómodamente el espacio central sin encogerse.
   const anchoBasePagina = useMemo(() => {
-    const libre = Math.max(280, anchoContenedor - 44);
-    const tope = pantallaCompleta ? 860 : 720;
+    const esMovil = anchoContenedor < 640;
+    const margenLateral = esMovil ? 16 : 112;
+    const libre = Math.max(290, anchoContenedor - margenLateral);
+    const tope = pantallaCompleta ? 1040 : 900;
     return Math.min(tope, libre);
   }, [anchoContenedor, pantallaCompleta]);
 
@@ -410,330 +415,366 @@ export default function VisorLibro({
       className="vl-shell"
       aria-label={`Visor de ${titulo}`}
     >
+      {/* Una sola barra ultra-limpia: Índice + Alcance | Paginación | Zoom + Pantalla completa */}
       <header className="vl-topbar">
-        <div className="vl-brand">
-          <span className="vl-brand-kicker">
-            {unidadActual} · {subtituloLibro ?? "Texto escolar"}
-          </span>
-          <h2 className="vl-brand-titulo">{titulo}</h2>
-        </div>
-
-        <div className="vl-modo-switch" role="group" aria-label="Alcance de lectura del libro">
+        <div className="vl-topbar-izq">
           <button
             type="button"
-            className={`vl-modo-btn ${modo === "leccion" ? "activo" : ""}`}
-            onClick={() => alternarModo("leccion")}
-            aria-pressed={modo === "leccion"}
-          >
-            Tu lección (págs. {paginaInicial}-{paginaFinal})
-          </button>
-          <button
-            type="button"
-            className={`vl-modo-btn ${modo === "completo" ? "activo" : ""}`}
-            onClick={() => alternarModo("completo")}
-            aria-pressed={modo === "completo"}
-          >
-            Libro completo ({paginasImpresas} págs.)
-          </button>
-        </div>
-
-        <div className="vl-controles">
-          <button
-            type="button"
-            className={`vl-btn ${panelAbierto ? "activo" : ""}`}
+            className={`vl-btn vl-btn-ghost ${panelAbierto ? "activo" : ""}`}
             onClick={() => setPanelAbierto((v) => !v)}
-            aria-label={panelAbierto ? "Ocultar índice lateral" : "Mostrar índice lateral"}
-            title="Índice y miniaturas"
+            aria-label={panelAbierto ? "Ocultar índice del libro" : "Mostrar índice del libro"}
+            aria-expanded={panelAbierto}
+            title="Índice y miniaturas del libro"
           >
             <List size={15} />
-            <span>Índice</span>
+            <span className="vl-hide-xs">Índice</span>
           </button>
 
-          <button
-            type="button"
-            className="vl-btn"
-            onClick={() => setZoom((z) => Math.max(0.7, +(z - 0.15).toFixed(2)))}
-            aria-label="Alejar"
-            disabled={zoom <= 0.7}
-          >
-            <ZoomOut size={15} />
-          </button>
-          <span className="vl-zoom-pill" aria-live="polite">
-            {Math.round(zoom * 100)}%
-          </span>
-          <button
-            type="button"
-            className="vl-btn"
-            onClick={() => setZoom((z) => Math.min(1.8, +(z + 0.15).toFixed(2)))}
-            aria-label="Acercar"
-            disabled={zoom >= 1.8}
-          >
-            <ZoomIn size={15} />
-          </button>
-          {zoom !== 1 && (
+          <div className="vl-modo-switch" role="group" aria-label="Alcance de lectura">
             <button
               type="button"
-              className="vl-btn"
-              onClick={() => setZoom(1)}
-              aria-label="Restablecer zoom a 100%"
-              title="Ajustar"
+              className={`vl-modo-btn ${modo === "leccion" ? "activo" : ""}`}
+              onClick={() => alternarModo("leccion")}
+              aria-pressed={modo === "leccion"}
             >
-              <RotateCcw size={14} />
+              Lección ({paginaInicial}-{paginaFinal})
             </button>
-          )}
+            <button
+              type="button"
+              className={`vl-modo-btn ${modo === "completo" ? "activo" : ""}`}
+              onClick={() => alternarModo("completo")}
+              aria-pressed={modo === "completo"}
+            >
+              Todo ({paginasImpresas})
+            </button>
+          </div>
+        </div>
+
+        <form
+          className="vl-topbar-centro"
+          onSubmit={(e) => {
+            e.preventDefault();
+            const parsed = Number.parseInt(inputPag, 10);
+            if (!Number.isNaN(parsed)) irAPagina(parsed);
+          }}
+        >
+          <button
+            type="button"
+            className="vl-btn vl-btn-icon"
+            onClick={anterior}
+            disabled={paginaActual <= minPag}
+            aria-label="Página anterior"
+            title="Página anterior (←)"
+          >
+            <ChevronLeft size={16} />
+          </button>
+          <div className="vl-pag-grupo">
+            <input
+              id="vl-pag-input"
+              className="vl-pag-input"
+              type="number"
+              min={minPag}
+              max={maxPag}
+              value={inputPag}
+              onChange={(e) => setInputPag(e.target.value)}
+              onBlur={() => {
+                const parsed = Number.parseInt(inputPag, 10);
+                if (!Number.isNaN(parsed)) irAPagina(parsed);
+                else setInputPag(String(paginaActual));
+              }}
+              aria-label="Número de página impresa"
+            />
+            <span className="vl-pag-texto">/ {maxPag}</span>
+          </div>
+          <button
+            type="button"
+            className="vl-btn vl-btn-icon"
+            onClick={siguiente}
+            disabled={paginaActual >= maxPag}
+            aria-label="Página siguiente"
+            title="Página siguiente (→)"
+          >
+            <ChevronRight size={16} />
+          </button>
+        </form>
+
+        <div className="vl-topbar-der">
+          <div className="vl-zoom-grupo">
+            <button
+              type="button"
+              className="vl-btn vl-btn-icon"
+              onClick={() => setZoom((z) => Math.max(0.7, +(z - 0.15).toFixed(2)))}
+              aria-label="Alejar"
+              title="Alejar (-)"
+              disabled={zoom <= 0.7}
+            >
+              <ZoomOut size={15} />
+            </button>
+            <span className="vl-zoom-pill" aria-live="polite">
+              {Math.round(zoom * 100)}%
+            </span>
+            <button
+              type="button"
+              className="vl-btn vl-btn-icon"
+              onClick={() => setZoom((z) => Math.min(2.0, +(z + 0.15).toFixed(2)))}
+              aria-label="Acercar"
+              title="Acercar (+)"
+              disabled={zoom >= 2.0}
+            >
+              <ZoomIn size={15} />
+            </button>
+            {zoom !== 1 && (
+              <button
+                type="button"
+                className="vl-btn vl-btn-icon"
+                onClick={() => setZoom(1)}
+                aria-label="Restablecer zoom a 100%"
+                title="Ajustar al ancho"
+              >
+                <RotateCcw size={14} />
+              </button>
+            )}
+          </div>
 
           <button
             type="button"
             className={`vl-btn ${pantallaCompleta ? "activo" : "vl-btn-primario"}`}
             onClick={toggleFullscreen}
             aria-label={pantallaCompleta ? "Salir de pantalla completa" : "Ver en pantalla completa"}
-            title={pantallaCompleta ? "Salir de pantalla completa (Esc)" : "Ver en pantalla completa"}
+            title={pantallaCompleta ? "Salir de pantalla completa (Esc)" : "Pantalla completa"}
           >
             {pantallaCompleta ? <Minimize2 size={15} /> : <Maximize2 size={15} />}
-            <span>{pantallaCompleta ? "Salir" : "Pantalla completa"}</span>
+            <span className="vl-hide-sm">{pantallaCompleta ? "Salir" : "Pantalla completa"}</span>
           </button>
+        </div>
+
+        <div className="vl-progreso-linea" aria-hidden="true">
+          <div className="vl-progreso-fill" style={{ width: `${pctProgreso}%` }} />
         </div>
       </header>
 
       {modo === "completo" && !enRangoLeccion && (
         <div className="vl-banner-fuera" role="status">
           <span>
-            Estás hojeando fuera de tu lección actual (<strong>{leccionActual}</strong> corresponde a las páginas{" "}
-            <strong>{paginaInicial} a {paginaFinal}</strong>).
+            Fuera de tu lección ({paginaInicial}-{paginaFinal})
           </span>
           <button
             type="button"
-            className="vl-btn vl-btn-primario"
+            className="vl-banner-link"
             onClick={() => irAPagina(paginaInicial, "prev")}
           >
-            Volver a mi lección (pág. {paginaInicial})
+            Volver a pág. {paginaInicial}
           </button>
         </div>
       )}
 
-      <div className={`vl-body ${panelAbierto ? "" : "sin-panel"}`}>
+      {/* Área central 100% dedicada al libro; índice abre como drawer flotante solo bajo demanda */}
+      <div className="vl-stage-wrap">
         {panelAbierto && (
-          <aside className="vl-sidebar" aria-label="Mapa del libro y miniaturas">
-            <div className="vl-sidebar-tabs" role="tablist">
-              <button
-                type="button"
-                role="tab"
-                aria-selected={tabPanel === "indice"}
-                className={`vl-stab ${tabPanel === "indice" ? "activo" : ""}`}
-                onClick={() => setTabPanel("indice")}
-              >
-                Mapa del libro
-              </button>
-              <button
-                type="button"
-                role="tab"
-                aria-selected={tabPanel === "miniaturas"}
-                className={`vl-stab ${tabPanel === "miniaturas" ? "activo" : ""}`}
-                onClick={() => setTabPanel("miniaturas")}
-              >
-                Miniaturas
-              </button>
-            </div>
-
-            <div className="vl-sidebar-scroll">
-              {tabPanel === "indice" ? (
-                <>
-                  <div className="vl-tramo-card">
-                    <span className="vl-tramo-etiqueta">Tramo de tu lección actual</span>
-                    <p className="vl-tramo-titulo">{leccionActual}</p>
-                    <p className="vl-tramo-rango">
-                      De la <strong>pág. {paginaInicial}</strong> hasta la <strong>pág. {paginaFinal}</strong> corresponde a
-                      este contenido.
-                    </p>
-                  </div>
-
-                  {subtemas.length > 0 && (
-                    <div>
-                      <p className="vl-sec-label">Subtemas de esta lección</p>
-                      <div className="vl-lista-subtemas">
-                        {subtemas.map((sub, i) => {
-                          const activo = enRangoLeccion && i === subtemaActivoIdx;
-                          return (
-                            <button
-                              key={sub.titulo}
-                              type="button"
-                              className={`vl-subtema-btn ${activo ? "activo" : ""}`}
-                              onClick={() => irAPagina(sub.pagina)}
-                            >
-                              <span>{sub.titulo}</span>
-                              <span className="vl-subtema-pag">p. {sub.pagina}</span>
-                            </button>
-                          );
-                        })}
-                      </div>
-                    </div>
-                  )}
-
-                  {unidades.length > 0 && (
-                    <div>
-                      <p className="vl-sec-label">
-                        {modo === "completo" ? "Todas las unidades del tomo" : "Otras secciones del tomo"}
-                      </p>
-                      <div className="vl-lista-subtemas">
-                        {unidades.map((u) => {
-                          const esActual = u.titulo === unidadActual;
-                          const activa = paginaActual >= u.desde && paginaActual <= u.hasta;
-                          return (
-                            <button
-                              key={u.titulo}
-                              type="button"
-                              className={`vl-subtema-btn ${activa ? "activo" : ""}`}
-                              onClick={() => {
-                                if (modo === "leccion" && (u.desde < paginaInicial || u.desde > paginaFinal)) {
-                                  setModo("completo");
-                                }
-                                setPaginaActual(u.desde);
-                                setInputPag(String(u.desde));
-                              }}
-                            >
-                              <span>
-                                {u.titulo}
-                                {esActual && <span className="vl-unidad-chip">Actual</span>}
-                              </span>
-                              <span className="vl-subtema-pag">
-                                {u.desde}-{u.hasta}
-                              </span>
-                            </button>
-                          );
-                        })}
-                      </div>
-                    </div>
-                  )}
-                </>
-              ) : pdfDoc ? (
-                <div className="vl-thumbs-grid">
-                  {paginasMiniaturas.map((p) => (
-                    <MiniaturaPagina
-                      key={p}
-                      pdfDoc={pdfDoc}
-                      paginaImpresa={p}
-                      desfase={desfase}
-                      activa={p === paginaActual}
-                      onIr={() => irAPagina(p)}
-                    />
-                  ))}
-                </div>
-              ) : (
-                <p style={{ fontSize: 12.5, color: "#6B7280" }}>Cargando miniaturas...</p>
-              )}
-            </div>
-          </aside>
-        )}
-
-        <div className="vl-stage-wrap">
-          <div
-            ref={stageRef}
-            className="vl-stage"
-            onTouchStart={(e) => {
-              touchStartX.current = e.touches[0]?.clientX ?? null;
-            }}
-            onTouchEnd={(e) => {
-              if (touchStartX.current === null) return;
-              const dx = (e.changedTouches[0]?.clientX ?? 0) - touchStartX.current;
-              touchStartX.current = null;
-              if (dx < -48) siguiente();
-              else if (dx > 48) anterior();
-            }}
-          >
-            {cargandoDoc ? (
-              <div className="vl-estado-box" role="status" aria-live="polite">
-                <div className="vl-skeleton-libro" />
-                <p className="vl-estado-desc">Abriendo {leccionActual} (pág. {paginaInicial})...</p>
-              </div>
-            ) : errorDoc || !pdfDoc ? (
-              <div className="vl-estado-box" role="alert">
-                <h3 className="vl-estado-titulo">No pudimos cargar el libro</h3>
-                <p className="vl-estado-desc">
-                  {errorDoc ?? "Revisa tu conexión e intenta abrirlo nuevamente."}
-                </p>
-                <div style={{ display: "flex", flexWrap: "wrap", gap: 10, justifyContent: "center" }}>
-                  <button type="button" className="vl-btn vl-btn-primario" onClick={() => cargarDocumento()}>
-                    Reintentar
+          <>
+            <div
+              className="vl-drawer-backdrop"
+              onClick={() => setPanelAbierto(false)}
+              aria-hidden="true"
+            />
+            <aside className="vl-drawer" aria-label="Índice y miniaturas del libro">
+              <div className="vl-drawer-head">
+                <div className="vl-sidebar-tabs" role="tablist">
+                  <button
+                    type="button"
+                    role="tab"
+                    aria-selected={tabPanel === "indice"}
+                    className={`vl-stab ${tabPanel === "indice" ? "activo" : ""}`}
+                    onClick={() => setTabPanel("indice")}
+                  >
+                    Índice
+                  </button>
+                  <button
+                    type="button"
+                    role="tab"
+                    aria-selected={tabPanel === "miniaturas"}
+                    className={`vl-stab ${tabPanel === "miniaturas" ? "activo" : ""}`}
+                    onClick={() => setTabPanel("miniaturas")}
+                  >
+                    Miniaturas
                   </button>
                 </div>
+                <button
+                  type="button"
+                  className="vl-btn vl-btn-icon"
+                  onClick={() => setPanelAbierto(false)}
+                  aria-label="Cerrar índice"
+                >
+                  <X size={15} />
+                </button>
               </div>
-            ) : (
-              <div
-                className={`vl-book simple ${
-                  animDir === "next" ? "vl-anim-next" : animDir === "prev" ? "vl-anim-prev" : ""
-                }`}
-              >
-                <PdfCanvasPage
-                  pdfDoc={pdfDoc}
-                  paginaImpresa={paginaActual}
-                  desfase={desfase}
-                  escala={zoom}
-                  enLeccion={paginaActual >= paginaInicial && paginaActual <= paginaFinal}
-                  anchoBase={anchoBasePagina}
-                />
+
+              <div className="vl-sidebar-scroll">
+                {tabPanel === "indice" ? (
+                  <>
+                    <div className="vl-tramo-card">
+                      <span className="vl-tramo-etiqueta">Tu lección</span>
+                      <p className="vl-tramo-titulo">{leccionActual}</p>
+                      <p className="vl-tramo-rango">
+                        Págs. {paginaInicial} a {paginaFinal}
+                      </p>
+                    </div>
+
+                    {subtemas.length > 0 && (
+                      <div>
+                        <p className="vl-sec-label">Subtemas</p>
+                        <div className="vl-lista-subtemas">
+                          {subtemas.map((sub, i) => {
+                            const activo = enRangoLeccion && i === subtemaActivoIdx;
+                            return (
+                              <button
+                                key={sub.titulo}
+                                type="button"
+                                className={`vl-subtema-btn ${activo ? "activo" : ""}`}
+                                onClick={() => {
+                                  irAPagina(sub.pagina);
+                                  setPanelAbierto(false);
+                                }}
+                              >
+                                <span>{sub.titulo}</span>
+                                <span className="vl-subtema-pag">p. {sub.pagina}</span>
+                              </button>
+                            );
+                          })}
+                        </div>
+                      </div>
+                    )}
+
+                    {unidades.length > 0 && (
+                      <div>
+                        <p className="vl-sec-label">Unidades del tomo</p>
+                        <div className="vl-lista-subtemas">
+                          {unidades.map((u) => {
+                            const esActual = u.titulo === unidadActual;
+                            const activa = paginaActual >= u.desde && paginaActual <= u.hasta;
+                            return (
+                              <button
+                                key={u.titulo}
+                                type="button"
+                                className={`vl-subtema-btn ${activa ? "activo" : ""}`}
+                                onClick={() => {
+                                  if (modo === "leccion" && (u.desde < paginaInicial || u.desde > paginaFinal)) {
+                                    setModo("completo");
+                                  }
+                                  setPaginaActual(u.desde);
+                                  setInputPag(String(u.desde));
+                                  setPanelAbierto(false);
+                                  stageRef.current?.scrollTo({ top: 0, behavior: "smooth" });
+                                }}
+                              >
+                                <span>
+                                  {u.titulo}
+                                  {esActual && <span className="vl-unidad-chip">Actual</span>}
+                                </span>
+                                <span className="vl-subtema-pag">
+                                  {u.desde}-{u.hasta}
+                                </span>
+                              </button>
+                            );
+                          })}
+                        </div>
+                      </div>
+                    )}
+                  </>
+                ) : pdfDoc ? (
+                  <div className="vl-thumbs-grid">
+                    {paginasMiniaturas.map((p) => (
+                      <MiniaturaPagina
+                        key={p}
+                        pdfDoc={pdfDoc}
+                        paginaImpresa={p}
+                        desfase={desfase}
+                        activa={p === paginaActual}
+                        onIr={() => {
+                          irAPagina(p);
+                          setPanelAbierto(false);
+                        }}
+                      />
+                    ))}
+                  </div>
+                ) : (
+                  <p style={{ fontSize: 12.5, color: "#6B7280" }}>Cargando miniaturas...</p>
+                )}
               </div>
-            )}
-          </div>
+            </aside>
+          </>
+        )}
 
-          <footer className="vl-footer">
-            <div className="vl-nav-grupo">
-              <button
-                type="button"
-                className="vl-btn"
-                onClick={anterior}
-                disabled={paginaActual <= minPag}
-                aria-label="Página anterior"
-              >
-                <ChevronLeft size={16} />
-                <span>Anterior</span>
-              </button>
-              <button
-                type="button"
-                className="vl-btn vl-btn-primario"
-                onClick={siguiente}
-                disabled={paginaActual >= maxPag}
-                aria-label="Página siguiente"
-              >
-                <span>Siguiente</span>
-                <ChevronRight size={16} />
-              </button>
-            </div>
-
-            <form
-              className="vl-nav-grupo"
-              onSubmit={(e) => {
-                e.preventDefault();
-                const parsed = Number.parseInt(inputPag, 10);
-                if (!Number.isNaN(parsed)) irAPagina(parsed);
-              }}
+        {/* Flechas laterales discretas para pasar de página sin quitar altura al libro */}
+        {!cargandoDoc && pdfDoc && (
+          <>
+            <button
+              type="button"
+              className="vl-edge-arrow vl-edge-prev"
+              onClick={anterior}
+              disabled={paginaActual <= minPag}
+              aria-label="Página anterior"
+              title="Página anterior (←)"
             >
-              <label htmlFor="vl-pag-input" className="vl-pag-texto">
-                Página
-              </label>
-              <input
-                id="vl-pag-input"
-                className="vl-pag-input"
-                type="number"
-                min={minPag}
-                max={maxPag}
-                value={inputPag}
-                onChange={(e) => setInputPag(e.target.value)}
-                onBlur={() => {
-                  const parsed = Number.parseInt(inputPag, 10);
-                  if (!Number.isNaN(parsed)) irAPagina(parsed);
-                  else setInputPag(String(paginaActual));
-                }}
-                aria-label="Número de página impresa"
-              />
-              <span className="vl-pag-texto">
-                de {maxPag} ({modo === "leccion" ? "lección" : "libro"})
-              </span>
-            </form>
+              <ChevronLeft size={22} />
+            </button>
+            <button
+              type="button"
+              className="vl-edge-arrow vl-edge-next"
+              onClick={siguiente}
+              disabled={paginaActual >= maxPag}
+              aria-label="Página siguiente"
+              title="Página siguiente (→)"
+            >
+              <ChevronRight size={22} />
+            </button>
+          </>
+        )}
 
-            <div className="vl-progreso-barra" aria-hidden="true">
-              <div className="vl-progreso-fill" style={{ width: `${pctProgreso}%` }} />
+        <div
+          ref={stageRef}
+          className="vl-stage"
+          onTouchStart={(e) => {
+            touchStartX.current = e.touches[0]?.clientX ?? null;
+          }}
+          onTouchEnd={(e) => {
+            if (touchStartX.current === null) return;
+            const dx = (e.changedTouches[0]?.clientX ?? 0) - touchStartX.current;
+            touchStartX.current = null;
+            if (dx < -48) siguiente();
+            else if (dx > 48) anterior();
+          }}
+        >
+          {cargandoDoc ? (
+            <div className="vl-estado-box" role="status" aria-live="polite">
+              <div className="vl-skeleton-libro" />
+              <p className="vl-estado-desc">Abriendo pág. {paginaInicial}...</p>
             </div>
-          </footer>
+          ) : errorDoc || !pdfDoc ? (
+            <div className="vl-estado-box" role="alert">
+              <h3 className="vl-estado-titulo">No pudimos cargar el libro</h3>
+              <p className="vl-estado-desc">
+                {errorDoc ?? "Revisa tu conexión e intenta abrirlo nuevamente."}
+              </p>
+              <button type="button" className="vl-btn vl-btn-primario" onClick={() => cargarDocumento()}>
+                Reintentar
+              </button>
+            </div>
+          ) : (
+            <div
+              className={`vl-book simple ${
+                animDir === "next" ? "vl-anim-next" : animDir === "prev" ? "vl-anim-prev" : ""
+              }`}
+            >
+              <PdfCanvasPage
+                pdfDoc={pdfDoc}
+                paginaImpresa={paginaActual}
+                desfase={desfase}
+                escala={zoom}
+                anchoBase={anchoBasePagina}
+              />
+            </div>
+          )}
         </div>
       </div>
     </section>

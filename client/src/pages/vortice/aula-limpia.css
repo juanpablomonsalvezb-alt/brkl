@@ -751,6 +751,26 @@
   padding: 14px 28px 88px;
 }
 
+.vx-aula-main.modo-lector-mineduc {
+  max-width: 1400px;
+  padding: 8px 20px 18px;
+}
+
+.vx-aula-main.modo-lector-mineduc .vx-aula-stepper {
+  margin-bottom: 6px;
+}
+
+.vx-aula-main.modo-lector-mineduc .vx-aula-formatos {
+  margin-bottom: 8px;
+  padding-bottom: 6px;
+}
+
+@media (max-width: 639px) {
+  .vx-aula-main.modo-lector-mineduc {
+    padding: 6px 8px 14px;
+  }
+}
+
 .vx-aula-cabecera.compacta {
   margin-bottom: 10px;
 }
