@@ -272,6 +272,12 @@ export default function VorticeAula() {
 
   const [pasoSimple, setPasoSimple] = useState<PasoSimple>("estudiar");
   const [formatoEstudio, setFormatoEstudio] = useState<FormatoEstudio>("libro");
+  const [videoActivoIdx, setVideoActivoIdx] = useState(0);
+  const [infografiaActivaIdx, setInfografiaActivaIdx] = useState(0);
+  useEffect(() => {
+    setVideoActivoIdx(0);
+    setInfografiaActivaIdx(0);
+  }, [leccion?.oaId]);
   const libroMineduc = useMemo(() => {
     const resuelto = obtenerLibroMineducParaOa(leccion?.oaId);
     return resuelto?.pdfUrlEfectiva ? resuelto : null;
@@ -535,11 +541,34 @@ export default function VorticeAula() {
 
   const mediosPiloto = mediosPilotoMatematica5b.get(leccion.oaId);
   const videoUrl = leccion.puertas.video?.mediaUrl ?? (mediosPiloto ? `https://youtu.be/${mediosPiloto.videoId}` : null);
-  const youtubeId = videoUrl ? youtubeVideoId(videoUrl) : null;
+  const videosLista =
+    leccion.puertas.video?.videos && leccion.puertas.video.videos.length > 0
+      ? leccion.puertas.video.videos
+      : videoUrl
+        ? [
+            {
+              titulo: leccion.titulo,
+              url: videoUrl,
+              orientacion: leccion.puertas.video?.orientacion ?? (/\/shorts\//i.test(videoUrl) ? "vertical" : "horizontal"),
+            },
+          ]
+        : [];
+  const videoActivo = videosLista[videoActivoIdx] ?? videosLista[0] ?? null;
+  const youtubeId = videoActivo ? youtubeVideoId(videoActivo.url) : null;
+  const videoEsVertical = Boolean(
+    videoActivo && (videoActivo.orientacion === "vertical" || /\/shorts\//i.test(videoActivo.url)),
+  );
   const presentacionUrl = leccion.puertas.presentacion?.mediaUrl ?? null;
   const audioUrl = leccion.puertas.podcast?.mediaUrl ?? (mediosPiloto ? `https://youtu.be/${mediosPiloto.podcastId}` : null);
   const podcastYoutubeId = audioUrl ? youtubeVideoId(audioUrl) : null;
   const infografiaUrl = leccion.apoyos.infografiaUrl ?? mediosPiloto?.infografia;
+  const infografiasLista =
+    leccion.apoyos.infografias && leccion.apoyos.infografias.length > 0
+      ? leccion.apoyos.infografias
+      : infografiaUrl
+        ? [{ titulo: leccion.titulo, url: infografiaUrl }]
+        : [];
+  const infografiaActiva = infografiasLista[infografiaActivaIdx] ?? infografiasLista[0] ?? null;
   const ejercicioActual = leccion.ejerciciosPractica[idxPractica] ?? leccion.ejerciciosPractica[0];
   const respActual = ejercicioActual ? respPractica[ejercicioActual.id] : undefined;
   const nivelPistaActual = ejercicioActual ? nivelPistaPorEj[ejercicioActual.id] : undefined;
@@ -783,8 +812,9 @@ export default function VorticeAula() {
                             <Circle size={15} style={{ color: "#9AA1AE", flexShrink: 0, marginTop: 2 }} />
                           )}
                           <span>
-                            <span className="vx-aula-item-codigo">Contenido {idxItem + 1} de {items.length}</span>
-                            <span className="vx-aula-item-titulo">{item.titulo}</span>
+                            <span className="vx-aula-item-titulo">
+                              <strong className="vx-aula-item-num">Contenido {idxItem + 1}:</strong> {item.titulo}
+                            </span>
                           </span>
                         </button>
                       );
@@ -952,7 +982,7 @@ export default function VorticeAula() {
                         }}
                       >
                         <p className="vx-aula-kicker" style={{ margin: 0 }}>
-                          {leccion.modulo} · Contenido {posEnModulo >= 0 ? posEnModulo + 1 : 1} de {contenidosDelModulo.length || 1}
+                          {leccion.modulo} · Contenido {posEnModulo >= 0 ? posEnModulo + 1 : 1}: {leccion.titulo}
                         </p>
                         {siguienteEnModulo ? (
                           <button
@@ -968,7 +998,7 @@ export default function VorticeAula() {
                               cursor: "pointer",
                             }}
                           >
-                            Siguiente: {siguienteEnModulo.titulo} →
+                            Siguiente: Contenido {posEnModulo + 2}: {siguienteEnModulo.titulo} →
                           </button>
                         ) : (
                           <span style={{ fontSize: 12, fontWeight: 600, color: "#B8531E" }}>
@@ -1061,7 +1091,11 @@ export default function VorticeAula() {
                       >
                         <Film size={15} />
                         Videos
-                        {!videoUrl && <span className="vx-aula-formato-tag">Próximamente</span>}
+                        {videosLista.length > 1 ? (
+                          <span className="vx-aula-formato-tag">{videosLista.length}</span>
+                        ) : videosLista.length === 0 ? (
+                          <span className="vx-aula-formato-tag">Próximamente</span>
+                        ) : null}
                       </button>
                       <button
                         type="button"
@@ -1083,6 +1117,9 @@ export default function VorticeAula() {
                       >
                         <ImageIcon size={15} />
                         Infografías
+                        {infografiasLista.length > 1 && (
+                          <span className="vx-aula-formato-tag">{infografiasLista.length}</span>
+                        )}
                       </button>
                       {presentacionUrl && (
                         <button
@@ -1148,30 +1185,58 @@ export default function VorticeAula() {
 
                     {formatoEstudio === "video" && (
                       <div className="vx-aula-card">
-                        {youtubeId ? (
+                        {videoActivo ? (
                           <>
-                            <iframe
-                              src={`https://www.youtube-nocookie.com/embed/${youtubeId}?playsinline=1`}
-                              title={`Video: ${leccion.titulo}`}
-                              allow="encrypted-media; picture-in-picture"
-                              allowFullScreen
-                              referrerPolicy="strict-origin-when-cross-origin"
-                              style={{ display: "block", width: "100%", aspectRatio: "16 / 9", border: 0, borderRadius: 12 }}
-                            />
-                            <p>
-                              <a href={`https://www.youtube.com/watch?v=${youtubeId}`} target="_blank" rel="noopener noreferrer">
-                                Ver en YouTube
-                              </a>
-                            </p>
+                            {videosLista.length > 1 && (
+                              <div className="vx-media-selector" role="tablist" aria-label="Videos del contenido">
+                                {videosLista.map((v, idx) => (
+                                  <button
+                                    key={`${v.url}-${idx}`}
+                                    type="button"
+                                    role="tab"
+                                    aria-selected={idx === videoActivoIdx}
+                                    className={`vx-media-pill ${idx === videoActivoIdx ? "activo" : ""}`}
+                                    onClick={() => setVideoActivoIdx(idx)}
+                                  >
+                                    Video {idx + 1}: {v.titulo}
+                                  </button>
+                                ))}
+                              </div>
+                            )}
+                            <div className={videoEsVertical ? "vx-video-vertical-wrap" : "vx-video-horizontal-wrap"}>
+                              {youtubeId ? (
+                                <iframe
+                                  src={`https://www.youtube-nocookie.com/embed/${youtubeId}?playsinline=1`}
+                                  title={`Video: ${videoActivo.titulo}`}
+                                  allow="encrypted-media; picture-in-picture"
+                                  allowFullScreen
+                                  referrerPolicy="strict-origin-when-cross-origin"
+                                  className={videoEsVertical ? "vx-video-frame-vertical" : "vx-video-frame-horizontal"}
+                                />
+                              ) : (
+                                <video
+                                  key={videoActivo.url}
+                                  controls
+                                  playsInline
+                                  src={videoActivo.url}
+                                  className={videoEsVertical ? "vx-video-frame-vertical" : "vx-video-frame-horizontal"}
+                                />
+                              )}
+                            </div>
+                            {youtubeId && (
+                              <p style={{ marginTop: 10, textAlign: videoEsVertical ? "center" : "left" }}>
+                                <a href={`https://www.youtube.com/watch?v=${youtubeId}`} target="_blank" rel="noopener noreferrer">
+                                  Ver en YouTube
+                                </a>
+                              </p>
+                            )}
                           </>
-                        ) : videoUrl ? (
-                          <video controls src={videoUrl} style={{ width: "100%", borderRadius: 12 }} />
                         ) : (
                           <div className="vx-aula-placeholder">
                             <Film size={36} style={{ color: "var(--vx-primary, #1A4B8C)", margin: "0 auto" }} />
-                            <h3>Video explicativo en producción</h3>
+                            <h3>Videos explicativos en producción</h3>
                             <p>
-                              Aquí se mostrará el video de <strong>{leccion.titulo}</strong>. Mientras tanto, puedes estudiar en la Guía.
+                              Aquí se mostrarán los videos de <strong>{leccion.titulo}</strong>. Mientras tanto, puedes estudiar en el Libro MINEDUC o la Guía.
                             </p>
                             <button type="button" className="vx-aula-btn-primario" onClick={() => setFormatoEstudio("libro")}>
                               Volver a la Guía
@@ -1212,10 +1277,38 @@ export default function VorticeAula() {
                         <h2 style={{ fontFamily: "Newsreader, Georgia, serif", fontSize: 22, marginTop: 0 }}>
                           Síntesis visual · {leccion.titulo}
                         </h2>
-                        {infografiaUrl && (
-                          <a href={infografiaUrl} target="_blank" rel="noopener noreferrer" aria-label="Abrir infografía en tamaño completo">
-                            <img src={infografiaUrl} alt={`Infografía: ${leccion.titulo}`} loading="lazy" style={{ width: "100%", borderRadius: 12 }} />
-                          </a>
+                        {infografiasLista.length > 1 && (
+                          <div className="vx-media-selector" role="tablist" aria-label="Infografías del contenido">
+                            {infografiasLista.map((inf, idx) => (
+                              <button
+                                key={`${inf.url}-${idx}`}
+                                type="button"
+                                role="tab"
+                                aria-selected={idx === infografiaActivaIdx}
+                                className={`vx-media-pill ${idx === infografiaActivaIdx ? "activo" : ""}`}
+                                onClick={() => setInfografiaActivaIdx(idx)}
+                              >
+                                Infografía {idx + 1}: {inf.titulo}
+                              </button>
+                            ))}
+                          </div>
+                        )}
+                        {infografiaActiva && (
+                          <div style={{ marginBottom: 18 }}>
+                            <a
+                              href={infografiaActiva.url}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              aria-label={`Abrir ${infografiaActiva.titulo} en tamaño completo`}
+                            >
+                              <img
+                                src={infografiaActiva.url}
+                                alt={`Infografía: ${infografiaActiva.titulo}`}
+                                loading="lazy"
+                                style={{ width: "100%", borderRadius: 12, display: "block" }}
+                              />
+                            </a>
+                          </div>
                         )}
                         <div style={{ display: "grid", gap: 12, gridTemplateColumns: "repeat(auto-fit, minmax(220px, 1fr))", marginBottom: 18 }}>
                           {leccion.apoyos.mapaMental.map((m) => (

@@ -863,6 +863,71 @@
   flex-shrink: 0;
 }
 
+.vx-aula-item-num {
+  color: var(--vx-primary, #1A4B8C);
+  font-weight: 700;
+}
+
+/* Selector multi-video (2 videos verticales) y multi-infografía (3 infografías) */
+.vx-media-selector {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.vx-media-pill {
+  border: 1px solid #DDD7CC;
+  background: #FAF8F5;
+  color: #2A3140;
+  font-size: 12.5px;
+  font-weight: 600;
+  padding: 6px 12px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background 0.14s ease, border-color 0.14s ease, color 0.14s ease;
+}
+
+.vx-media-pill:hover {
+  background: #F1ECE3;
+}
+
+.vx-media-pill.activo {
+  background: #1A4B8C;
+  border-color: #1A4B8C;
+  color: #FFFFFF;
+}
+
+.vx-video-horizontal-wrap {
+  width: 100%;
+}
+
+.vx-video-frame-horizontal {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 0;
+  border-radius: 12px;
+  background: #0B1020;
+}
+
+.vx-video-vertical-wrap {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+.vx-video-frame-vertical {
+  display: block;
+  width: min(380px, 100%);
+  aspect-ratio: 9 / 16;
+  max-height: 76vh;
+  border: 0;
+  border-radius: 16px;
+  background: #0B1020;
+  box-shadow: 0 10px 28px rgba(20, 23, 31, 0.14);
+}
+
 .vx-libro-embebido {
   min-height: auto !important;
   background: transparent !important;

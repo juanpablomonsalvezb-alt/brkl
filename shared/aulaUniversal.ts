@@ -69,6 +69,17 @@ export interface EjemploResuelto {
   errorFrecuente: string;
 }
 
+export interface VideoItemLeccion {
+  titulo: string;
+  url: string;
+  orientacion?: "vertical" | "horizontal";
+}
+
+export interface InfografiaItemLeccion {
+  titulo: string;
+  url: string;
+}
+
 export interface PuertaDetalle {
   tipo: PuertaAprendizaje;
   etiqueta: string;
@@ -77,6 +88,10 @@ export interface PuertaDetalle {
   transcripcion: string;
   /** M-R06: URL de archivo multimedia real. Si es null/ausente en video, podcast o presentacion, la puerta se oculta en UI. */
   mediaUrl?: string | null;
+  /** Orientación del video principal (vertical 9:16 o horizontal 16:9). */
+  orientacion?: "vertical" | "horizontal";
+  /** Múltiples videos por Contenido (ej. Video 1 y Video 2 verticales desde Libro MINEDUC). */
+  videos?: readonly VideoItemLeccion[];
   explorarConfig?: {
     titulo: string;
     descripcion: string;
@@ -96,6 +111,8 @@ export interface ApoyosLeccion {
   mapaMental: readonly { nodo: string; detalle: string }[];
   infografiaResumen: readonly string[];
   infografiaUrl?: string | null;
+  /** Múltiples infografías por Contenido (ej. 3 infografías por bloque del Libro MINEDUC). */
+  infografias?: readonly InfografiaItemLeccion[];
   tarjetas: readonly TarjetaRepaso[];
 }
 

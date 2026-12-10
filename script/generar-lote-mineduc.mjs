@@ -109,6 +109,7 @@ const nombreAsignatura =
 
 const lote = {
   fuente: 'mineduc',
+  paquete: 'completo',
   curso: NOMBRES_CURSO[curso] ?? curso,
   asignatura: nombreAsignatura,
   modulo: op.modulo ? Number(op.modulo) || op.modulo : 1,
