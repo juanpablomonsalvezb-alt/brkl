@@ -1,0 +1,645 @@
+{
+  "curso": "1b",
+  "asignaturas": [
+    {
+      "libroId": "cie-1b-mineduc-2026",
+      "asignaturaSlug": "ciencias",
+      "titulo": "Texto del Estudiante · Ciencias Naturales 1.º Básico",
+      "codigoMineduc": "CNASA26E1B",
+      "editorial": "Edición especial MINEDUC (Santillana)",
+      "pdfUrl": "https://pub-ad4fc10b506e4a40b982c72a01c4b1d2.r2.dev/libros-mineduc/1b/CNASA26E1B.pdf",
+      "enlaceOficial": "https://www.curriculumnacional.cl/estudiantes/Educacion-General/Ciencias-Naturales-1-basico",
+      "paginasTotales": 188,
+      "paginasImpresas": 184,
+      "desfase": 2,
+      "unidades": [
+        {
+          "titulo": "Unidad 1 · Los sentidos y el cuidado del cuerpo",
+          "desde": 6,
+          "hasta": 45
+        },
+        {
+          "titulo": "Unidad 2 · ¿Qué seres vivos me rodean?",
+          "desde": 46,
+          "hasta": 99
+        },
+        {
+          "titulo": "Unidad 3 · ¿Cómo son los materiales que nos rodean?",
+          "desde": 100,
+          "hasta": 137
+        },
+        {
+          "titulo": "Unidad 4 · ¿Qué efectos provoca el Sol en nuestro planeta?",
+          "desde": 138,
+          "hasta": 169
+        },
+        {
+          "titulo": "Glosario y recortables",
+          "desde": 170,
+          "hasta": 184
+        }
+      ],
+      "oas": {
+        "cie-1b-oa6": {
+          "desde": 6,
+          "hasta": 45,
+          "unidad": "Unidad 1 · Los sentidos y el cuidado del cuerpo",
+          "leccion": "Los cinco sentidos y cómo cuidarlos",
+          "subtemas": [
+            {
+              "titulo": "Órganos de los sentidos y hábitos saludables",
+              "pagina": 8
+            }
+          ]
+        },
+        "cie-1b-oa1": {
+          "desde": 46,
+          "hasta": 69,
+          "unidad": "Unidad 2 · ¿Qué seres vivos me rodean?",
+          "leccion": "Lección 1 · Seres vivos y lo no vivo",
+          "subtemas": [
+            {
+              "titulo": "Características de los seres vivos",
+              "pagina": 48
+            }
+          ]
+        },
+        "cie-1b-oa5": {
+          "desde": 70,
+          "hasta": 99,
+          "unidad": "Unidad 2 · ¿Qué seres vivos me rodean?",
+          "leccion": "Plantas y animales de Chile",
+          "subtemas": [
+            {
+              "titulo": "Animales y plantas del entorno y Chile",
+              "pagina": 70
+            }
+          ]
+        },
+        "cie-1b-oa8": {
+          "desde": 100,
+          "hasta": 119,
+          "unidad": "Unidad 3 · ¿Cómo son los materiales que nos rodean?",
+          "leccion": "Materiales y sus propiedades",
+          "subtemas": [
+            {
+              "titulo": "Tipos y propiedades de materiales",
+              "pagina": 102
+            }
+          ]
+        },
+        "cie-1b-oa9": {
+          "desde": 120,
+          "hasta": 137,
+          "unidad": "Unidad 3 · ¿Cómo son los materiales que nos rodean?",
+          "leccion": "Cambios en los materiales con fuerza, calor, luz y agua",
+          "subtemas": [
+            {
+              "titulo": "Efectos sobre los materiales",
+              "pagina": 120
+            }
+          ]
+        },
+        "cie-1b-oa11": {
+          "desde": 138,
+          "hasta": 169,
+          "unidad": "Unidad 4 · ¿Qué efectos provoca el Sol en nuestro planeta?",
+          "leccion": "El día, la noche y el ciclo diario",
+          "subtemas": [
+            {
+              "titulo": "Ciclo diario y estaciones del año",
+              "pagina": 140
+            }
+          ]
+        }
+      }
+    },
+    {
+      "libroId": "his-1b-mineduc-2026",
+      "asignaturaSlug": "historia",
+      "titulo": "Texto del Estudiante · Historia, Geografía y Ciencias Sociales 1.º Básico",
+      "codigoMineduc": "HISSM26E1B",
+      "editorial": "Edición especial MINEDUC (SM)",
+      "pdfUrl": "https://pub-ad4fc10b506e4a40b982c72a01c4b1d2.r2.dev/libros-mineduc/1b/HISSM26E1B.pdf",
+      "enlaceOficial": "https://www.curriculumnacional.cl/estudiantes/Educacion-General/Historia-Geografia-y-Ciencias-Sociales-1-basico",
+      "paginasTotales": 154,
+      "paginasImpresas": 152,
+      "desfase": 1,
+      "unidades": [
+        {
+          "titulo": "Unidad 1 · Contamos historias",
+          "desde": 6,
+          "hasta": 39
+        },
+        {
+          "titulo": "Unidad 2 · Vivimos en comunidad",
+          "desde": 40,
+          "hasta": 69
+        },
+        {
+          "titulo": "Unidad 3 · Chile y sus paisajes",
+          "desde": 70,
+          "hasta": 105
+        },
+        {
+          "titulo": "Unidad 4 · Diversidad cultural en Chile y el mundo",
+          "desde": 106,
+          "hasta": 133
+        },
+        {
+          "titulo": "Glosario y atlas",
+          "desde": 134,
+          "hasta": 152
+        }
+      ],
+      "oas": {
+        "his-1b-oa2": {
+          "desde": 6,
+          "hasta": 39,
+          "unidad": "Unidad 1 · Contamos historias",
+          "leccion": "Antes, ahora y después: ordenar el tiempo",
+          "subtemas": [
+            {
+              "titulo": "Secuenciar acciones, días y meses",
+              "pagina": 8
+            }
+          ]
+        },
+        "his-1b-oa14": {
+          "desde": 40,
+          "hasta": 54,
+          "unidad": "Unidad 2 · Vivimos en comunidad",
+          "leccion": "Normas de convivencia y autocuidado",
+          "subtemas": [
+            {
+              "titulo": "Normas en el hogar, escuela y calle",
+              "pagina": 42
+            }
+          ]
+        },
+        "his-1b-oa15": {
+          "desde": 55,
+          "hasta": 69,
+          "unidad": "Unidad 2 · Vivimos en comunidad",
+          "leccion": "Instituciones y trabajadores de mi comunidad",
+          "subtemas": [
+            {
+              "titulo": "Oficios, profesiones e instituciones",
+              "pagina": 55
+            }
+          ]
+        },
+        "his-1b-oa9": {
+          "desde": 70,
+          "hasta": 87,
+          "unidad": "Unidad 3 · Chile y sus paisajes",
+          "leccion": "Chile en el mapa: cordillera, mar y Santiago",
+          "subtemas": [
+            {
+              "titulo": "Ubicación de Chile y su capital",
+              "pagina": 72
+            }
+          ]
+        },
+        "his-1b-oa10": {
+          "desde": 88,
+          "hasta": 105,
+          "unidad": "Unidad 3 · Chile y sus paisajes",
+          "leccion": "Paisajes de mi entorno local",
+          "subtemas": [
+            {
+              "titulo": "Elementos naturales y culturales del paisaje",
+              "pagina": 88
+            }
+          ]
+        },
+        "his-1b-oa6": {
+          "desde": 106,
+          "hasta": 133,
+          "unidad": "Unidad 4 · Diversidad cultural en Chile y el mundo",
+          "leccion": "Tradiciones y símbolos de Chile",
+          "subtemas": [
+            {
+              "titulo": "Símbolos patrios y celebraciones",
+              "pagina": 108
+            }
+          ]
+        }
+      }
+    },
+    {
+      "libroId": "ing-1b-mineduc-2026",
+      "asignaturaSlug": "ingles",
+      "titulo": "Student's Book · English 1.º Básico",
+      "codigoMineduc": "INGME26E1B",
+      "editorial": "Edición especial MINEDUC",
+      "pdfUrl": "https://pub-ad4fc10b506e4a40b982c72a01c4b1d2.r2.dev/libros-mineduc/1b/INGME26E1B.pdf",
+      "enlaceOficial": "https://www.curriculumnacional.cl/estudiantes/Educacion-General/Ingles-1-basico",
+      "paginasTotales": 154,
+      "paginasImpresas": 152,
+      "desfase": 1,
+      "unidades": [
+        {
+          "titulo": "Unit 1 · Me and my family",
+          "desde": 4,
+          "hasta": 19
+        },
+        {
+          "titulo": "Unit 2 · At school",
+          "desde": 20,
+          "hasta": 35
+        },
+        {
+          "titulo": "Unit 3 · My body",
+          "desde": 36,
+          "hasta": 51
+        },
+        {
+          "titulo": "Unit 4 · Domestic animals and pets",
+          "desde": 52,
+          "hasta": 67
+        },
+        {
+          "titulo": "Unit 5 · Food",
+          "desde": 68,
+          "hasta": 83
+        },
+        {
+          "titulo": "Unit 6 · My house",
+          "desde": 84,
+          "hasta": 99
+        },
+        {
+          "titulo": "Unit 7 · The weather",
+          "desde": 100,
+          "hasta": 115
+        },
+        {
+          "titulo": "Unit 8 · Toys and games",
+          "desde": 116,
+          "hasta": 152
+        }
+      ],
+      "oas": {
+        "ing-1b-u1": {
+          "desde": 4,
+          "hasta": 19,
+          "unidad": "Unit 1 · Me and my family",
+          "leccion": "Me and my family"
+        },
+        "ing-1b-u2": {
+          "desde": 20,
+          "hasta": 35,
+          "unidad": "Unit 2 · At school",
+          "leccion": "At school"
+        },
+        "ing-1b-u3": {
+          "desde": 36,
+          "hasta": 51,
+          "unidad": "Unit 3 · My body",
+          "leccion": "My body"
+        },
+        "ing-1b-u4": {
+          "desde": 52,
+          "hasta": 67,
+          "unidad": "Unit 4 · Domestic animals and pets",
+          "leccion": "Domestic animals"
+        },
+        "ing-1b-u5": {
+          "desde": 68,
+          "hasta": 83,
+          "unidad": "Unit 5 · Food",
+          "leccion": "Food"
+        },
+        "ing-1b-u6": {
+          "desde": 84,
+          "hasta": 99,
+          "unidad": "Unit 6 · My house",
+          "leccion": "My house"
+        },
+        "ing-1b-u7": {
+          "desde": 100,
+          "hasta": 115,
+          "unidad": "Unit 7 · The weather",
+          "leccion": "The weather"
+        },
+        "ing-1b-u8": {
+          "desde": 116,
+          "hasta": 127,
+          "unidad": "Unit 8 · Toys and games",
+          "leccion": "Toys and games"
+        }
+      }
+    },
+    {
+      "libroId": "len-1b-t1-mineduc-2026",
+      "asignaturaSlug": "lenguaje",
+      "titulo": "Texto del Estudiante · Lenguaje y Comunicación 1.º Básico (Tomo 1)",
+      "codigoMineduc": "LYCME26E1B",
+      "editorial": "Leo Primero · MINEDUC",
+      "pdfUrl": "https://pub-ad4fc10b506e4a40b982c72a01c4b1d2.r2.dev/libros-mineduc/1b/LYCME26E1B.pdf",
+      "enlaceOficial": "https://www.curriculumnacional.cl/estudiantes/Educacion-General/Lenguaje-y-Comunicacion-1-basico",
+      "paginasTotales": 252,
+      "paginasImpresas": 248,
+      "desfase": 2,
+      "unidades": [
+        {
+          "titulo": "Lecciones 1 a 6 · Vocales y primeras consonantes",
+          "desde": 4,
+          "hasta": 123
+        },
+        {
+          "titulo": "Lecciones 7 a 12 · Palabras, oraciones y cuentos",
+          "desde": 124,
+          "hasta": 248
+        }
+      ],
+      "oas": {
+        "len-1b-oa3": {
+          "desde": 4,
+          "hasta": 63,
+          "unidad": "Lecciones 1 a 3 · Conciencia fonológica",
+          "leccion": "Descubrir sílabas, rimas y sonidos",
+          "subtemas": [
+            {
+              "titulo": "Lección 1 · ¡Podemos volar! (Vocales)",
+              "pagina": 4
+            },
+            {
+              "titulo": "Lección 2 · Un regalo inesperado",
+              "pagina": 24
+            }
+          ]
+        },
+        "len-1b-oa4": {
+          "desde": 64,
+          "hasta": 163,
+          "unidad": "Lecciones 4 a 8 · Lectura inicial",
+          "leccion": "Leer palabras y oraciones breves",
+          "subtemas": [
+            {
+              "titulo": "Lección 4 · ¡Alas en el cielo!",
+              "pagina": 64
+            },
+            {
+              "titulo": "Lección 7 · Fiesta de colores",
+              "pagina": 124
+            }
+          ]
+        },
+        "len-1b-oa8": {
+          "desde": 164,
+          "hasta": 248,
+          "unidad": "Lecciones 9 a 12 · Cuentos familiares",
+          "leccion": "Comprender cuentos familiares",
+          "subtemas": [
+            {
+              "titulo": "Lección 9 · Casas diferentes",
+              "pagina": 164
+            },
+            {
+              "titulo": "Lección 12 · ¡Te muestro mi hogar!",
+              "pagina": 226
+            }
+          ]
+        }
+      }
+    },
+    {
+      "libroId": "len-1b-t2-mineduc-2026",
+      "asignaturaSlug": "lenguaje",
+      "titulo": "Texto del Estudiante · Lenguaje y Comunicación 1.º Básico (Tomo 2)",
+      "codigoMineduc": "LYCME26E1B_1",
+      "editorial": "Leo Primero · MINEDUC",
+      "pdfUrl": "https://pub-ad4fc10b506e4a40b982c72a01c4b1d2.r2.dev/libros-mineduc/1b/LYCME26E1B_1.pdf",
+      "enlaceOficial": "https://www.curriculumnacional.cl/estudiantes/Educacion-General/Lenguaje-y-Comunicacion-1-basico",
+      "paginasTotales": 252,
+      "paginasImpresas": 248,
+      "desfase": 2,
+      "unidades": [
+        {
+          "titulo": "Lecciones 13 a 18 · Amistad, naturaleza y espacio",
+          "desde": 4,
+          "hasta": 123
+        },
+        {
+          "titulo": "Lecciones 19 a 24 · Tierra, viajes y escritura",
+          "desde": 124,
+          "hasta": 248
+        }
+      ],
+      "oas": {
+        "len-1b-oa10": {
+          "desde": 4,
+          "hasta": 123,
+          "unidad": "Lecciones 13 a 18 · Textos funcionales",
+          "leccion": "Leer notas, invitaciones e instrucciones",
+          "subtemas": [
+            {
+              "titulo": "Lección 13 · ¡Viva la amistad!",
+              "pagina": 4
+            },
+            {
+              "titulo": "Lección 15 · ¡Vamos a la fiesta!",
+              "pagina": 44
+            }
+          ]
+        },
+        "len-1b-oa13": {
+          "desde": 124,
+          "hasta": 248,
+          "unidad": "Lecciones 19 a 24 · Escritura inicial",
+          "leccion": "Escribir mis primeras palabras y oraciones",
+          "subtemas": [
+            {
+              "titulo": "Lección 19 · ¿Qué nos da la Tierra?",
+              "pagina": 124
+            },
+            {
+              "titulo": "Lección 24 · ¡Llegamos a la meta!",
+              "pagina": 224
+            }
+          ]
+        }
+      }
+    },
+    {
+      "libroId": "mat-1b-t1-mineduc-2026",
+      "asignaturaSlug": "matematica",
+      "titulo": "Texto del Estudiante · Matemática 1.º Básico (Tomo 1)",
+      "codigoMineduc": "MATME26E1B",
+      "editorial": "Sumo Primero · MINEDUC / CMM U. de Chile",
+      "pdfUrl": "https://pub-ad4fc10b506e4a40b982c72a01c4b1d2.r2.dev/libros-mineduc/1b/MATME26E1B.pdf",
+      "enlaceOficial": "https://www.curriculumnacional.cl/estudiantes/Educacion-General/Matematica-1-basico",
+      "paginasTotales": 164,
+      "paginasImpresas": 160,
+      "desfase": 2,
+      "unidades": [
+        {
+          "titulo": "Unidad 1 · Números hasta 10, adición y sustracción hasta 10",
+          "desde": 6,
+          "hasta": 95
+        },
+        {
+          "titulo": "Unidad 2 · Formas, números hasta 20, patrones y espacio",
+          "desde": 96,
+          "hasta": 138
+        },
+        {
+          "titulo": "Glosario y solucionario",
+          "desde": 139,
+          "hasta": 160
+        }
+      ],
+      "oas": {
+        "mat-1b-oa3": {
+          "desde": 12,
+          "hasta": 34,
+          "unidad": "Unidad 1 · Números hasta 10",
+          "leccion": "Capítulo 1 · Leer y representar números",
+          "subtemas": [
+            {
+              "titulo": "Números del 1 al 5",
+              "pagina": 15
+            },
+            {
+              "titulo": "Números del 6 al 10 y el cero",
+              "pagina": 25
+            }
+          ]
+        },
+        "mat-1b-oa4": {
+          "desde": 35,
+          "hasta": 40,
+          "unidad": "Unidad 1 · Números hasta 10",
+          "leccion": "Capítulo 1 · Comparar y ordenar números"
+        },
+        "mat-1b-oa6": {
+          "desde": 41,
+          "hasta": 47,
+          "unidad": "Unidad 1 · Números hasta 10",
+          "leccion": "Capítulo 2 · Componer y descomponer números"
+        },
+        "mat-1b-oa8": {
+          "desde": 106,
+          "hasta": 123,
+          "unidad": "Unidad 2 · Números mayores a 10",
+          "leccion": "Capítulo 7 · Unidades y decenas hasta 20",
+          "subtemas": [
+            {
+              "titulo": "Números hasta 20",
+              "pagina": 106
+            },
+            {
+              "titulo": "Números mayores a 20 y problemas",
+              "pagina": 116
+            }
+          ]
+        },
+        "mat-1b-oa11": {
+          "desde": 124,
+          "hasta": 127,
+          "unidad": "Unidad 2 · Patrones",
+          "leccion": "Capítulo 8 · Patrones repetitivos y numéricos",
+          "subtemas": [
+            {
+              "titulo": "Completando secuencias",
+              "pagina": 124
+            }
+          ]
+        },
+        "mat-1b-oa13": {
+          "desde": 128,
+          "hasta": 131,
+          "unidad": "Unidad 2 · Espacio",
+          "leccion": "Capítulo 9 · Ubicación espacial",
+          "subtemas": [
+            {
+              "titulo": "Ubicando objetos en la sala",
+              "pagina": 128
+            }
+          ]
+        }
+      }
+    },
+    {
+      "libroId": "mat-1b-t2-mineduc-2026",
+      "asignaturaSlug": "matematica",
+      "titulo": "Texto del Estudiante · Matemática 1.º Básico (Tomo 2)",
+      "codigoMineduc": "MATME26E1B_1",
+      "editorial": "Sumo Primero · MINEDUC / CMM U. de Chile",
+      "pdfUrl": "https://pub-ad4fc10b506e4a40b982c72a01c4b1d2.r2.dev/libros-mineduc/1b/MATME26E1B_1.pdf",
+      "enlaceOficial": "https://www.curriculumnacional.cl/estudiantes/Educacion-General/Matematica-1-basico",
+      "paginasTotales": 124,
+      "paginasImpresas": 120,
+      "desfase": 2,
+      "unidades": [
+        {
+          "titulo": "Unidad 3 · Adiciones y sustracciones hasta 20",
+          "desde": 6,
+          "hasta": 53
+        },
+        {
+          "titulo": "Unidad 4 · Datos, pictogramas, longitudes y figuras",
+          "desde": 54,
+          "hasta": 89
+        },
+        {
+          "titulo": "Glosario y solucionario",
+          "desde": 90,
+          "hasta": 120
+        }
+      ],
+      "oas": {
+        "mat-1b-oa9": {
+          "desde": 8,
+          "hasta": 45,
+          "unidad": "Unidad 3 · Adiciones y sustracciones hasta 20",
+          "leccion": "Capítulos 10 a 12 · Sumar y restar hasta 20",
+          "subtemas": [
+            {
+              "titulo": "Adiciones hasta 20",
+              "pagina": 8
+            },
+            {
+              "titulo": "Sustracciones hasta 20",
+              "pagina": 22
+            },
+            {
+              "titulo": "Problemas de adiciones y sustracciones",
+              "pagina": 36
+            }
+          ]
+        },
+        "mat-1b-oa19": {
+          "desde": 56,
+          "hasta": 58,
+          "unidad": "Unidad 4 · Datos y pictogramas",
+          "leccion": "Capítulo 13 · Recolectar y registrar datos (tablas de conteo)"
+        },
+        "mat-1b-oa20": {
+          "desde": 59,
+          "hasta": 62,
+          "unidad": "Unidad 4 · Datos y pictogramas",
+          "leccion": "Capítulo 13 · Leer y construir pictogramas simples"
+        },
+        "mat-1b-oa18": {
+          "desde": 63,
+          "hasta": 75,
+          "unidad": "Unidad 4 · Medición",
+          "leccion": "Capítulo 14 · Comparando tamaños y longitudes",
+          "subtemas": [
+            {
+              "titulo": "Comparando longitudes",
+              "pagina": 63
+            },
+            {
+              "titulo": "Comparando líquido y superficies",
+              "pagina": 69
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

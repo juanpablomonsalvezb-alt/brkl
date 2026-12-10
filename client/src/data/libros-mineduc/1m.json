@@ -1,0 +1,900 @@
+{
+  "curso": "1m",
+  "asignaturas": [
+    {
+      "libroId": "mat-1m-mineduc-2026",
+      "asignaturaSlug": "matematica",
+      "titulo": "Texto del Estudiante · Matemática 1.º Medio",
+      "codigoMineduc": "MATSA26E1M",
+      "editorial": "Edición especial MINEDUC (Santillana)",
+      "pdfUrl": "https://pub-ad4fc10b506e4a40b982c72a01c4b1d2.r2.dev/libros-mineduc/1m/MATSA26E1M.pdf",
+      "enlaceOficial": "https://www.curriculumnacional.cl/estudiantes/Educacion-General/Matematica-1-medio",
+      "paginasTotales": 188,
+      "paginasImpresas": 184,
+      "desfase": 2,
+      "unidades": [
+        {
+          "titulo": "Unidad 1 · Números",
+          "desde": 6,
+          "hasta": 47
+        },
+        {
+          "titulo": "Unidad 2 · Álgebra y funciones",
+          "desde": 48,
+          "hasta": 91
+        },
+        {
+          "titulo": "Unidad 3 · Geometría",
+          "desde": 92,
+          "hasta": 125
+        },
+        {
+          "titulo": "Unidad 4 · Probabilidad y estadística",
+          "desde": 126,
+          "hasta": 157
+        },
+        {
+          "titulo": "Glosario y anexos",
+          "desde": 158,
+          "hasta": 184
+        }
+      ],
+      "oas": {
+        "mat-1m-oa1": {
+          "desde": 8,
+          "hasta": 29,
+          "unidad": "Unidad 1 · Números",
+          "leccion": "Lección 1: Operatoria en los números racionales",
+          "subtemas": [
+            {
+              "titulo": "El conjunto de los números racionales (ℚ)",
+              "pagina": 8
+            },
+            {
+              "titulo": "Adición y sustracción en ℚ",
+              "pagina": 12
+            },
+            {
+              "titulo": "Multiplicación y división en ℚ",
+              "pagina": 18
+            },
+            {
+              "titulo": "Operaciones combinadas",
+              "pagina": 24
+            }
+          ]
+        },
+        "mat-1m-oa2": {
+          "desde": 30,
+          "hasta": 46,
+          "unidad": "Unidad 1 · Números",
+          "leccion": "Lección 2: Potencias",
+          "subtemas": [
+            {
+              "titulo": "Potencias de base y exponente entero",
+              "pagina": 30
+            },
+            {
+              "titulo": "Potencias de base racional y exponente entero",
+              "pagina": 34
+            },
+            {
+              "titulo": "Multiplicación y división de potencias",
+              "pagina": 38
+            },
+            {
+              "titulo": "Crecimiento y decrecimiento exponencial",
+              "pagina": 42
+            }
+          ]
+        },
+        "mat-1m-oa3": {
+          "desde": 50,
+          "hasta": 67,
+          "unidad": "Unidad 2 · Álgebra y funciones",
+          "leccion": "Lección 1: Productos notables y factorización",
+          "subtemas": [
+            {
+              "titulo": "Cuadrado y cubo de un binomio",
+              "pagina": 50
+            },
+            {
+              "titulo": "Suma por su diferencia",
+              "pagina": 58
+            },
+            {
+              "titulo": "Producto de binomios con término común",
+              "pagina": 62
+            }
+          ]
+        },
+        "mat-1m-oa4": {
+          "desde": 68,
+          "hasta": 90,
+          "unidad": "Unidad 2 · Álgebra y funciones",
+          "leccion": "Lección 2: Sistemas de ecuaciones lineales 2x2",
+          "subtemas": [
+            {
+              "titulo": "Ecuación lineal con dos incógnitas",
+              "pagina": 68
+            },
+            {
+              "titulo": "Método gráfico",
+              "pagina": 74
+            },
+            {
+              "titulo": "Método de igualación",
+              "pagina": 78
+            },
+            {
+              "titulo": "Método de sustitución",
+              "pagina": 82
+            },
+            {
+              "titulo": "Método de reducción",
+              "pagina": 86
+            }
+          ]
+        },
+        "mat-1m-oa8": {
+          "desde": 94,
+          "hasta": 107,
+          "unidad": "Unidad 3 · Geometría",
+          "leccion": "Lección 1: Homotecia",
+          "subtemas": [
+            {
+              "titulo": "Concepto de homotecia y propiedades",
+              "pagina": 94
+            },
+            {
+              "titulo": "Homotecia vectorial",
+              "pagina": 102
+            }
+          ]
+        },
+        "mat-1m-oa10": {
+          "desde": 108,
+          "hasta": 124,
+          "unidad": "Unidad 3 · Geometría",
+          "leccion": "Lección 2: Semejanza y Teorema de Euclides",
+          "subtemas": [
+            {
+              "titulo": "Semejanza de figuras",
+              "pagina": 108
+            },
+            {
+              "titulo": "Criterios de semejanza de triángulos",
+              "pagina": 112
+            },
+            {
+              "titulo": "Teorema de Euclides",
+              "pagina": 118
+            }
+          ]
+        },
+        "mat-1m-oa14": {
+          "desde": 140,
+          "hasta": 156,
+          "unidad": "Unidad 4 · Probabilidad y estadística",
+          "leccion": "Lección 2: Reglas de la probabilidad",
+          "subtemas": [
+            {
+              "titulo": "Unión e intersección de eventos",
+              "pagina": 140
+            },
+            {
+              "titulo": "Regla aditiva de la probabilidad",
+              "pagina": 144
+            },
+            {
+              "titulo": "Regla multiplicativa de la probabilidad",
+              "pagina": 150
+            }
+          ]
+        }
+      }
+    },
+    {
+      "libroId": "cie-1m-bio-mineduc-2026",
+      "asignaturaSlug": "ciencias-naturales",
+      "titulo": "Texto del Estudiante · Biología 1.º Medio",
+      "codigoMineduc": "BIOSA26E1M",
+      "editorial": "Edición especial MINEDUC (Santillana)",
+      "pdfUrl": "https://pub-ad4fc10b506e4a40b982c72a01c4b1d2.r2.dev/libros-mineduc/1m/BIOSA26E1M.pdf",
+      "enlaceOficial": "https://www.curriculumnacional.cl/estudiantes/Educacion-General/Biologia-1-medio",
+      "paginasTotales": 188,
+      "paginasImpresas": 92,
+      "desfase": 2,
+      "unidades": [
+        {
+          "titulo": "Unidad 1 · Evolución y selección natural",
+          "desde": 6,
+          "hasta": 35
+        },
+        {
+          "titulo": "Unidad 2 · Ecosistemas y flujo de energía",
+          "desde": 36,
+          "hasta": 65
+        },
+        {
+          "titulo": "Unidad 3 · Impacto humano y sustentabilidad",
+          "desde": 66,
+          "hasta": 92
+        }
+      ],
+      "oas": {
+        "cie-1m-oa2": {
+          "desde": 8,
+          "hasta": 34,
+          "unidad": "Unidad 1 · Evolución y selección natural",
+          "leccion": "Lecciones 1 y 2: Evidencias de evolución y selección natural",
+          "subtemas": [
+            {
+              "titulo": "La evolución y sus evidencias",
+              "pagina": 8
+            },
+            {
+              "titulo": "El viaje de Darwin y selección natural",
+              "pagina": 24
+            }
+          ]
+        },
+        "cie-1m-oa4": {
+          "desde": 38,
+          "hasta": 49,
+          "unidad": "Unidad 2 · Ecosistemas y flujo de energía",
+          "leccion": "Lección 1: Poblaciones, comunidades e interacciones",
+          "subtemas": [
+            {
+              "titulo": "Organizando la vida",
+              "pagina": 40
+            },
+            {
+              "titulo": "Interacciones en los ecosistemas",
+              "pagina": 44
+            }
+          ]
+        },
+        "cie-1m-oa6": {
+          "desde": 50,
+          "hasta": 64,
+          "unidad": "Unidad 2 · Ecosistemas y flujo de energía",
+          "leccion": "Lección 2: Producción y uso de la energía",
+          "subtemas": [
+            {
+              "titulo": "Energía en los ecosistemas",
+              "pagina": 52
+            },
+            {
+              "titulo": "Fotosíntesis y respiración",
+              "pagina": 54
+            }
+          ]
+        },
+        "cie-1m-oa8": {
+          "desde": 68,
+          "hasta": 92,
+          "unidad": "Unidad 3 · Impacto humano y sustentabilidad",
+          "leccion": "Lecciones 1 y 2: Impacto humano y vida sustentable",
+          "subtemas": [
+            {
+              "titulo": "Impacto humano y natural en ecosistemas",
+              "pagina": 68
+            },
+            {
+              "titulo": "Desarrollo sustentable y conservación",
+              "pagina": 82
+            }
+          ]
+        }
+      }
+    },
+    {
+      "libroId": "cie-1m-fis-mineduc-2026",
+      "asignaturaSlug": "ciencias-naturales",
+      "titulo": "Texto del Estudiante · Física 1.º Medio",
+      "codigoMineduc": "FISSM26E1M",
+      "editorial": "Edición especial MINEDUC (SM)",
+      "pdfUrl": "https://pub-ad4fc10b506e4a40b982c72a01c4b1d2.r2.dev/libros-mineduc/1m/FISSM26E1M.pdf",
+      "enlaceOficial": "https://www.curriculumnacional.cl/estudiantes/Educacion-General/Fisica-1-medio",
+      "paginasTotales": 148,
+      "paginasImpresas": 78,
+      "desfase": 2,
+      "unidades": [
+        {
+          "titulo": "Unidad 1 · Los fenómenos sonoros",
+          "desde": 7,
+          "hasta": 38
+        },
+        {
+          "titulo": "Unidad 2 · La luz y su aplicación en astronomía",
+          "desde": 39,
+          "hasta": 78
+        }
+      ],
+      "oas": {
+        "cie-1m-oa10": {
+          "desde": 10,
+          "hasta": 37,
+          "unidad": "Unidad 1 · Los fenómenos sonoros",
+          "leccion": "Lecciones 1 y 2: Modelo ondulatorio y sonido",
+          "subtemas": [
+            {
+              "titulo": "Modelo ondulatorio",
+              "pagina": 10
+            },
+            {
+              "titulo": "El sonido y sus cualidades",
+              "pagina": 22
+            },
+            {
+              "titulo": "Aplicaciones tecnológicas del sonido",
+              "pagina": 30
+            }
+          ]
+        },
+        "cie-1m-oa11": {
+          "desde": 42,
+          "hasta": 57,
+          "unidad": "Unidad 2 · La luz y su aplicación en astronomía",
+          "leccion": "Lección 1: Naturaleza y comportamiento de la luz",
+          "subtemas": [
+            {
+              "titulo": "Teorías sobre la luz",
+              "pagina": 42
+            },
+            {
+              "titulo": "Espectro electromagnético",
+              "pagina": 46
+            },
+            {
+              "titulo": "Propagación y aplicaciones ópticas",
+              "pagina": 50
+            }
+          ]
+        },
+        "cie-1m-oa16": {
+          "desde": 58,
+          "hasta": 69,
+          "unidad": "Unidad 2 · La luz y su aplicación en astronomía",
+          "leccion": "Lección 2: Observación astronómica en Chile",
+          "subtemas": [
+            {
+              "titulo": "Tecnologías para observación astronómica",
+              "pagina": 58
+            },
+            {
+              "titulo": "Centros astronómicos en Chile",
+              "pagina": 62
+            },
+            {
+              "titulo": "Cosmovisiones originarias",
+              "pagina": 68
+            }
+          ]
+        },
+        "cie-1m-oa14": {
+          "desde": 70,
+          "hasta": 77,
+          "unidad": "Unidad 2 · La luz y su aplicación en astronomía",
+          "leccion": "Lección 2: Sistema solar, Tierra y Luna",
+          "subtemas": [
+            {
+              "titulo": "Componentes del sistema solar",
+              "pagina": 70
+            },
+            {
+              "titulo": "Movimientos de la Tierra y la Luna",
+              "pagina": 72
+            }
+          ]
+        }
+      }
+    },
+    {
+      "libroId": "cie-1m-qui-mineduc-2026",
+      "asignaturaSlug": "ciencias-naturales",
+      "titulo": "Texto del Estudiante · Química 1.º Medio",
+      "codigoMineduc": "QUISM26E1M",
+      "editorial": "Edición especial MINEDUC (SM)",
+      "pdfUrl": "https://pub-ad4fc10b506e4a40b982c72a01c4b1d2.r2.dev/libros-mineduc/1m/QUISM26E1M.pdf",
+      "enlaceOficial": "https://www.curriculumnacional.cl/estudiantes/Educacion-General/Quimica-1-medio",
+      "paginasTotales": 182,
+      "paginasImpresas": 88,
+      "desfase": 2,
+      "unidades": [
+        {
+          "titulo": "Unidad 1 · Reacciones químicas",
+          "desde": 6,
+          "hasta": 45
+        },
+        {
+          "titulo": "Unidad 2 · Estequiometría de reacción",
+          "desde": 46,
+          "hasta": 88
+        }
+      ],
+      "oas": {
+        "cie-1m-oa17": {
+          "desde": 8,
+          "hasta": 44,
+          "unidad": "Unidad 1 · Reacciones químicas",
+          "leccion": "Lecciones 1 y 2: Reacciones químicas cotidianas y ecuaciones",
+          "subtemas": [
+            {
+              "titulo": "Características de las reacciones químicas",
+              "pagina": 8
+            },
+            {
+              "titulo": "Representación de reacciones químicas",
+              "pagina": 22
+            },
+            {
+              "titulo": "Clasificación y reacciones cotidianas",
+              "pagina": 28
+            },
+            {
+              "titulo": "Conservación de la materia",
+              "pagina": 40
+            }
+          ]
+        },
+        "cie-1m-oa20": {
+          "desde": 48,
+          "hasta": 88,
+          "unidad": "Unidad 2 · Estequiometría de reacción",
+          "leccion": "Lecciones 1 y 2: Leyes ponderales, mol y estequiometría",
+          "subtemas": [
+            {
+              "titulo": "Balance de ecuaciones y leyes ponderales",
+              "pagina": 50
+            },
+            {
+              "titulo": "Magnitudes atómicas y molares",
+              "pagina": 61
+            },
+            {
+              "titulo": "Estequiometría y rendimiento",
+              "pagina": 68
+            }
+          ]
+        }
+      }
+    },
+    {
+      "libroId": "his-1m-mineduc-2026",
+      "asignaturaSlug": "historia",
+      "titulo": "Texto del Estudiante · Historia, Geografía y Cs. Sociales 1.º Medio",
+      "codigoMineduc": "HISSA26E1M",
+      "editorial": "Edición especial MINEDUC (Santillana)",
+      "pdfUrl": "https://pub-ad4fc10b506e4a40b982c72a01c4b1d2.r2.dev/libros-mineduc/1m/HISSA26E1M.pdf",
+      "enlaceOficial": "https://www.curriculumnacional.cl/estudiantes/Educacion-General/Historia-Geografia-y-Ciencias-Sociales-1-medio",
+      "paginasTotales": 204,
+      "paginasImpresas": 200,
+      "desfase": 2,
+      "unidades": [
+        {
+          "titulo": "Unidad 1 · Conformación del Estado nación",
+          "desde": 6,
+          "hasta": 47
+        },
+        {
+          "titulo": "Unidad 2 · El nuevo orden contemporáneo",
+          "desde": 48,
+          "hasta": 103
+        },
+        {
+          "titulo": "Unidad 3 · Expansión territorial de Chile",
+          "desde": 104,
+          "hasta": 147
+        },
+        {
+          "titulo": "Unidad 4 · El funcionamiento del mercado",
+          "desde": 148,
+          "hasta": 183
+        },
+        {
+          "titulo": "Habilidades, glosario y bibliografía",
+          "desde": 184,
+          "hasta": 200
+        }
+      ],
+      "oas": {
+        "his-1m-oa1": {
+          "desde": 8,
+          "hasta": 21,
+          "unidad": "Unidad 1 · Conformación del Estado nación",
+          "leccion": "Lección 1: Ideas liberales y republicanas en el siglo XIX",
+          "subtemas": [
+            {
+              "titulo": "Ideas liberales y republicanas",
+              "pagina": 8
+            }
+          ]
+        },
+        "his-1m-oa3": {
+          "desde": 22,
+          "hasta": 33,
+          "unidad": "Unidad 1 · Conformación del Estado nación",
+          "leccion": "Lección 2: Surgimiento del Estado nación en Europa y América",
+          "subtemas": [
+            {
+              "titulo": "Estado nación en Europa y América",
+              "pagina": 22
+            }
+          ]
+        },
+        "his-1m-oa8": {
+          "desde": 34,
+          "hasta": 46,
+          "unidad": "Unidad 1 · Conformación del Estado nación",
+          "leccion": "Lección 3: Conformación del Estado nación en Chile",
+          "subtemas": [
+            {
+              "titulo": "República de Chile y Constitución de 1833",
+              "pagina": 34
+            }
+          ]
+        },
+        "his-1m-oa10": {
+          "desde": 50,
+          "hasta": 65,
+          "unidad": "Unidad 2 · El nuevo orden contemporáneo",
+          "leccion": "Lección 1: Industrialización e inserción económica de Chile",
+          "subtemas": [
+            {
+              "titulo": "Impacto de la industrialización",
+              "pagina": 50
+            }
+          ]
+        },
+        "his-1m-oa25": {
+          "desde": 50,
+          "hasta": 65,
+          "unidad": "Unidad 2 · El nuevo orden contemporáneo",
+          "leccion": "Lección 1: Industrialización, ambiente y desarrollo sostenible",
+          "subtemas": [
+            {
+              "titulo": "Industrialización y medioambiente",
+              "pagina": 50
+            }
+          ]
+        },
+        "his-1m-oa7": {
+          "desde": 66,
+          "hasta": 83,
+          "unidad": "Unidad 2 · El nuevo orden contemporáneo",
+          "leccion": "Lección 2: Primera mitad del siglo XX y Gran Guerra",
+          "subtemas": [
+            {
+              "titulo": "Primera Guerra Mundial y orden global",
+              "pagina": 66
+            }
+          ]
+        },
+        "his-1m-oa18": {
+          "desde": 84,
+          "hasta": 94,
+          "unidad": "Unidad 2 · El nuevo orden contemporáneo",
+          "leccion": "Lección 3: Transformaciones de fines del siglo XIX y cuestión social",
+          "subtemas": [
+            {
+              "titulo": "Cuestión social y movimiento obrero",
+              "pagina": 84
+            }
+          ]
+        },
+        "his-1m-oa23": {
+          "desde": 92,
+          "hasta": 102,
+          "unidad": "Unidad 2 · El nuevo orden contemporáneo",
+          "leccion": "Lección 3: Respuestas políticas a la cuestión social",
+          "subtemas": [
+            {
+              "titulo": "Respuestas frente a la cuestión social",
+              "pagina": 92
+            }
+          ]
+        },
+        "his-1m-oa12": {
+          "desde": 106,
+          "hasta": 117,
+          "unidad": "Unidad 3 · Expansión territorial de Chile",
+          "leccion": "Lección 1: Exploración y reconocimiento del territorio",
+          "subtemas": [
+            {
+              "titulo": "Exploración científica y administración estatal",
+              "pagina": 106
+            }
+          ]
+        },
+        "his-1m-oa15": {
+          "desde": 118,
+          "hasta": 127,
+          "unidad": "Unidad 3 · Expansión territorial de Chile",
+          "leccion": "Lección 2: La Guerra del Pacífico y sus consecuencias",
+          "subtemas": [
+            {
+              "titulo": "Guerra del Pacífico",
+              "pagina": 118
+            }
+          ]
+        },
+        "his-1m-oa14": {
+          "desde": 128,
+          "hasta": 138,
+          "unidad": "Unidad 3 · Expansión territorial de Chile",
+          "leccion": "Lección 3: Expansión hacia el sur y ocupación de La Araucanía",
+          "subtemas": [
+            {
+              "titulo": "Expansión hacia el sur y pueblo mapuche",
+              "pagina": 128
+            }
+          ]
+        },
+        "his-1m-oa24": {
+          "desde": 136,
+          "hasta": 146,
+          "unidad": "Unidad 3 · Expansión territorial de Chile",
+          "leccion": "Lección 3: Presente de los pueblos originarios y Estado de Chile",
+          "subtemas": [
+            {
+              "titulo": "Pueblos originarios y convivencia hoy",
+              "pagina": 136
+            }
+          ]
+        },
+        "his-1m-oa20": {
+          "desde": 150,
+          "hasta": 182,
+          "unidad": "Unidad 4 · El funcionamiento del mercado",
+          "leccion": "Lecciones 1 y 2: El mercado y factores que lo alteran",
+          "subtemas": [
+            {
+              "titulo": "Papel del mercado en la economía",
+              "pagina": 150
+            },
+            {
+              "titulo": "Alteraciones del mercado",
+              "pagina": 166
+            }
+          ]
+        }
+      }
+    },
+    {
+      "libroId": "len-1m-mineduc-2026",
+      "asignaturaSlug": "lengua-y-literatura",
+      "titulo": "Texto del Estudiante · Lengua y Literatura 1.º Medio",
+      "codigoMineduc": "LYLSA26E1M",
+      "editorial": "Edición especial MINEDUC (Santillana)",
+      "pdfUrl": "https://pub-ad4fc10b506e4a40b982c72a01c4b1d2.r2.dev/libros-mineduc/1m/LYLSA26E1M.pdf",
+      "enlaceOficial": "https://www.curriculumnacional.cl/estudiantes/Educacion-General/Lengua-y-Literatura-1-medio",
+      "paginasTotales": 180,
+      "paginasImpresas": 176,
+      "desfase": 2,
+      "unidades": [
+        {
+          "titulo": "Unidad 1 · Caminos alternativos",
+          "desde": 6,
+          "hasta": 49
+        },
+        {
+          "titulo": "Unidad 2 · Un mundo en movimiento",
+          "desde": 50,
+          "hasta": 97
+        },
+        {
+          "titulo": "Unidad 3 · El impulso de narrar",
+          "desde": 98,
+          "hasta": 133
+        },
+        {
+          "titulo": "Unidad 4 · Imaginar el futuro",
+          "desde": 134,
+          "hasta": 173
+        },
+        {
+          "titulo": "Referencias",
+          "desde": 174,
+          "hasta": 176
+        }
+      ],
+      "oas": {
+        "len-1m-oa3": {
+          "desde": 8,
+          "hasta": 27,
+          "unidad": "Unidad 1 · Caminos alternativos",
+          "leccion": "Lecciones 1 y 2: Análisis de narraciones literarias",
+          "subtemas": [
+            {
+              "titulo": "Lección 1: En la naturaleza",
+              "pagina": 8
+            },
+            {
+              "titulo": "Lección 2: En la ciudad",
+              "pagina": 18
+            }
+          ]
+        },
+        "len-1m-oa10": {
+          "desde": 28,
+          "hasta": 45,
+          "unidad": "Unidad 1 · Caminos alternativos",
+          "leccion": "Lecciones 3 a 5: Lectura crítica de medios y reportaje",
+          "subtemas": [
+            {
+              "titulo": "Lección 3: En el camino de las soluciones",
+              "pagina": 28
+            },
+            {
+              "titulo": "Lección 5: En el camino de las redes",
+              "pagina": 42
+            }
+          ]
+        },
+        "len-1m-oa5": {
+          "desde": 52,
+          "hasta": 73,
+          "unidad": "Unidad 2 · Un mundo en movimiento",
+          "leccion": "Lecciones 1 y 2: Texto dramático y lectura",
+          "subtemas": [
+            {
+              "titulo": "Lección 1: El viaje personal",
+              "pagina": 52
+            },
+            {
+              "titulo": "Lección 2: La necesidad de movernos",
+              "pagina": 66
+            }
+          ]
+        },
+        "len-1m-oa8": {
+          "desde": 100,
+          "hasta": 123,
+          "unidad": "Unidad 3 · El impulso de narrar",
+          "leccion": "Lecciones 1 a 4: Interpretación literaria fundamentada",
+          "subtemas": [
+            {
+              "titulo": "Lección 1: El don de la palabra",
+              "pagina": 100
+            },
+            {
+              "titulo": "Lección 3: Una historia que nos mueva",
+              "pagina": 114
+            }
+          ]
+        },
+        "len-1m-oa9": {
+          "desde": 136,
+          "hasta": 163,
+          "unidad": "Unidad 4 · Imaginar el futuro",
+          "leccion": "Lecciones 1 a 3: Análisis crítico de textos argumentativos",
+          "subtemas": [
+            {
+              "titulo": "Lección 1: Una mirada hacia el futuro",
+              "pagina": 136
+            },
+            {
+              "titulo": "Lección 2: El futuro es hoy",
+              "pagina": 150
+            }
+          ]
+        },
+        "len-1m-oa14": {
+          "desde": 168,
+          "hasta": 172,
+          "unidad": "Unidad 4 · Imaginar el futuro",
+          "leccion": "Lección 5: Produce tu ensayo persuasivo",
+          "subtemas": [
+            {
+              "titulo": "Produce tu ensayo",
+              "pagina": 168
+            },
+            {
+              "titulo": "Modelamiento",
+              "pagina": 169
+            }
+          ]
+        }
+      }
+    },
+    {
+      "libroId": "ing-1m-mineduc-2026",
+      "asignaturaSlug": "ingles",
+      "titulo": "Student's Book · English 1.º Medio",
+      "codigoMineduc": "INGSA26E1M",
+      "editorial": "Edición especial MINEDUC (Santillana)",
+      "pdfUrl": "https://pub-ad4fc10b506e4a40b982c72a01c4b1d2.r2.dev/libros-mineduc/1m/INGSA26E1M.pdf",
+      "enlaceOficial": "https://www.curriculumnacional.cl/estudiantes/Educacion-General/Ingles-1-medio",
+      "paginasTotales": 116,
+      "paginasImpresas": 112,
+      "desfase": 2,
+      "unidades": [
+        {
+          "titulo": "Unit 1 · Jobs",
+          "desde": 6,
+          "hasta": 27
+        },
+        {
+          "titulo": "Unit 2 · Education and Lifelong Learning",
+          "desde": 28,
+          "hasta": 49
+        },
+        {
+          "titulo": "Unit 3 · The Arts",
+          "desde": 50,
+          "hasta": 71
+        },
+        {
+          "titulo": "Unit 4 · Traditions and Festivities",
+          "desde": 72,
+          "hasta": 95
+        },
+        {
+          "titulo": "Glossary & Extra Resources",
+          "desde": 96,
+          "hasta": 112
+        }
+      ],
+      "oas": {
+        "ing-1m-oa9": {
+          "desde": 8,
+          "hasta": 27,
+          "unidad": "Unit 1 · Jobs",
+          "leccion": "Lessons 1 & 2: Job opportunities and working around the world",
+          "subtemas": [
+            {
+              "titulo": "Lesson 1: Exploring Job Opportunities",
+              "pagina": 8
+            },
+            {
+              "titulo": "Lesson 2: Working Around The World",
+              "pagina": 16
+            }
+          ]
+        },
+        "ing-1m-oa10": {
+          "desde": 30,
+          "hasta": 49,
+          "unidad": "Unit 2 · Education and Lifelong Learning",
+          "leccion": "Lesson 1 & 2: The importance of learning",
+          "subtemas": [
+            {
+              "titulo": "Lesson 1: The Importance of Learning",
+              "pagina": 30
+            }
+          ]
+        },
+        "ing-1m-oa13": {
+          "desde": 52,
+          "hasta": 71,
+          "unidad": "Unit 3 · The Arts",
+          "leccion": "Lessons 1 & 2: Arts for self-expression and multimodal writing",
+          "subtemas": [
+            {
+              "titulo": "Lesson 1: Arts for self-expression",
+              "pagina": 52
+            },
+            {
+              "titulo": "Lesson 2: Getting Deeper into Arts",
+              "pagina": 60
+            }
+          ]
+        },
+        "ing-1m-oa16": {
+          "desde": 74,
+          "hasta": 95,
+          "unidad": "Unit 4 · Traditions and Festivities",
+          "leccion": "Lessons 1 & 2: Chile, traditions and language functions",
+          "subtemas": [
+            {
+              "titulo": "Lesson 1: Chile: A Land Full of Festivities",
+              "pagina": 74
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,607 @@
+{
+  "curso": "3m",
+  "asignaturas": [
+    {
+      "libroId": "mat-3m-mineduc-2026",
+      "asignaturaSlug": "matematica",
+      "titulo": "Texto del Estudiante · Matemática 3.º Medio",
+      "codigoMineduc": "MATSA26E3M",
+      "editorial": "Edición especial MINEDUC (Santillana)",
+      "pdfUrl": "https://pub-ad4fc10b506e4a40b982c72a01c4b1d2.r2.dev/libros-mineduc/3-4m/MATSA26E3M.pdf",
+      "enlaceOficial": "https://www.curriculumnacional.cl/estudiantes/Educacion-General/Matematica-3-medio",
+      "paginasTotales": 164,
+      "paginasImpresas": 80,
+      "desfase": 2,
+      "unidades": [
+        {
+          "titulo": "Unidad 1 · Dispersión y probabilidades condicionales",
+          "desde": 6,
+          "hasta": 29
+        },
+        {
+          "titulo": "Unidad 2 · Funciones exponencial y logarítmica",
+          "desde": 30,
+          "hasta": 57
+        },
+        {
+          "titulo": "Unidad 3 · La circunferencia y sus elementos",
+          "desde": 58,
+          "hasta": 80
+        }
+      ],
+      "oas": {
+        "mat-3m-oa2": {
+          "desde": 8,
+          "hasta": 29,
+          "unidad": "Unidad 1 · Dispersión y probabilidades condicionales",
+          "leccion": "Lecciones 1 y 2: Medidas de dispersión y probabilidad condicional",
+          "subtemas": [
+            {
+              "titulo": "Medidas de dispersión (no agrupados y agrupados)",
+              "pagina": 8
+            },
+            {
+              "titulo": "Probabilidades condicionales y árbol",
+              "pagina": 20
+            }
+          ]
+        },
+        "mat-3m-oa3": {
+          "desde": 32,
+          "hasta": 57,
+          "unidad": "Unidad 2 · Funciones exponencial y logarítmica",
+          "leccion": "Lecciones 3 y 4: Modelos exponenciales y logarítmicos",
+          "subtemas": [
+            {
+              "titulo": "Función exponencial",
+              "pagina": 32
+            },
+            {
+              "titulo": "Función logarítmica",
+              "pagina": 44
+            }
+          ]
+        },
+        "mat-3m-oa4": {
+          "desde": 60,
+          "hasta": 79,
+          "unidad": "Unidad 3 · La circunferencia y sus elementos",
+          "leccion": "Lecciones 5 y 6: Ángulos y segmentos en la circunferencia",
+          "subtemas": [
+            {
+              "titulo": "Ángulos en circunferencias",
+              "pagina": 60
+            },
+            {
+              "titulo": "Segmentos: cuerdas, secantes y tangentes",
+              "pagina": 70
+            }
+          ]
+        }
+      }
+    },
+    {
+      "libroId": "cie-3m-mineduc-2026",
+      "asignaturaSlug": "ciencias-para-la-ciudadania",
+      "titulo": "Texto del Estudiante · Ciencias para la Ciudadanía 3.º Medio",
+      "codigoMineduc": "CPCSM26E3M",
+      "editorial": "Edición especial MINEDUC (SM)",
+      "pdfUrl": "https://pub-ad4fc10b506e4a40b982c72a01c4b1d2.r2.dev/libros-mineduc/3-4m/CPCSM26E3M.pdf",
+      "enlaceOficial": "https://www.curriculumnacional.cl/estudiantes/Educacion-General/Ciencias-para-la-Ciudadania-3-medio",
+      "paginasTotales": 202,
+      "paginasImpresas": 98,
+      "desfase": 2,
+      "unidades": [
+        {
+          "titulo": "Módulo 1 · Bienestar y salud",
+          "desde": 6,
+          "hasta": 51
+        },
+        {
+          "titulo": "Módulo 2 · Seguridad, prevención y autocuidado",
+          "desde": 52,
+          "hasta": 98
+        }
+      ],
+      "oas": {
+        "cie-3m-m1-oa1": {
+          "desde": 8,
+          "hasta": 29,
+          "unidad": "Módulo 1 · Bienestar y salud",
+          "leccion": "Lección 1: ¿Qué factores influyen en la salud humana?",
+          "subtemas": [
+            {
+              "titulo": "Nutrición, actividad física y drogas",
+              "pagina": 10
+            },
+            {
+              "titulo": "Factores ambientales y rayos UV",
+              "pagina": 22
+            }
+          ]
+        },
+        "cie-3m-m1-oa3": {
+          "desde": 30,
+          "hasta": 51,
+          "unidad": "Módulo 1 · Bienestar y salud",
+          "leccion": "Lección 2: ¿Cómo prevenir agentes infecciosos?",
+          "subtemas": [
+            {
+              "titulo": "Agentes infecciosos y virus respiratorios",
+              "pagina": 32
+            },
+            {
+              "titulo": "ITS y prevención",
+              "pagina": 44
+            }
+          ]
+        },
+        "cie-3m-m2-oa3": {
+          "desde": 54,
+          "hasta": 75,
+          "unidad": "Módulo 2 · Seguridad, prevención y autocuidado",
+          "leccion": "Lección 1: Gestión de riesgos naturales y antrópicos",
+          "subtemas": [
+            {
+              "titulo": "Sequía, incendios y volcanes",
+              "pagina": 56
+            },
+            {
+              "titulo": "Sismos, tsunamis y aluviones",
+              "pagina": 62
+            }
+          ]
+        },
+        "cie-3m-m2-oa1": {
+          "desde": 76,
+          "hasta": 97,
+          "unidad": "Módulo 2 · Seguridad, prevención y autocuidado",
+          "leccion": "Lección 2: Productos químicos de uso cotidiano",
+          "subtemas": [
+            {
+              "titulo": "Composición y reactividad en el hogar",
+              "pagina": 78
+            },
+            {
+              "titulo": "Manipulación, almacenaje y eliminación",
+              "pagina": 84
+            }
+          ]
+        }
+      }
+    },
+    {
+      "libroId": "edc-3m-mineduc-2026",
+      "asignaturaSlug": "educacion-ciudadana",
+      "titulo": "Texto del Estudiante · Educación Ciudadana 3.º Medio",
+      "codigoMineduc": "EDCSM26E3M",
+      "editorial": "Edición especial MINEDUC (SM)",
+      "pdfUrl": "https://pub-ad4fc10b506e4a40b982c72a01c4b1d2.r2.dev/libros-mineduc/3-4m/EDCSM26E3M.pdf",
+      "enlaceOficial": "https://www.curriculumnacional.cl/estudiantes/Educacion-General/Educacion-Ciudadana-3-medio",
+      "paginasTotales": 124,
+      "paginasImpresas": 120,
+      "desfase": 2,
+      "unidades": [
+        {
+          "titulo": "Unidad 1 · Democracia y ciudadanía",
+          "desde": 6,
+          "hasta": 33
+        },
+        {
+          "titulo": "Unidad 2 · Derechos Humanos y acceso a la justicia",
+          "desde": 34,
+          "hasta": 59
+        },
+        {
+          "titulo": "Unidad 3 · Estado, mercado y participación",
+          "desde": 60,
+          "hasta": 87
+        },
+        {
+          "titulo": "Unidad 4 · Territorio y participación",
+          "desde": 88,
+          "hasta": 113
+        },
+        {
+          "titulo": "Glosario y bibliografía",
+          "desde": 114,
+          "hasta": 120
+        }
+      ],
+      "oas": {
+        "edc-3m-oa1": {
+          "desde": 8,
+          "hasta": 32,
+          "unidad": "Unidad 1 · Democracia y ciudadanía",
+          "leccion": "Lecciones 1 y 2: Democracia, Estado de Derecho y desafíos",
+          "subtemas": [
+            {
+              "titulo": "Fundamentos y atributos de la democracia",
+              "pagina": 8
+            },
+            {
+              "titulo": "Desafíos para la democracia",
+              "pagina": 20
+            }
+          ]
+        },
+        "edc-3m-oa5": {
+          "desde": 36,
+          "hasta": 47,
+          "unidad": "Unidad 2 · Derechos Humanos y acceso a la justicia",
+          "leccion": "Lección 1: Derechos Humanos: reconocimiento y exigibilidad",
+          "subtemas": [
+            {
+              "titulo": "Dignidad y principios de los DD. HH.",
+              "pagina": 38
+            },
+            {
+              "titulo": "Defensa y exigibilidad",
+              "pagina": 44
+            }
+          ]
+        },
+        "edc-3m-oa2": {
+          "desde": 48,
+          "hasta": 58,
+          "unidad": "Unidad 2 · Derechos Humanos y acceso a la justicia",
+          "leccion": "Lección 2: Acceso a la justicia y sistema judicial",
+          "subtemas": [
+            {
+              "titulo": "Poder Judicial en Chile",
+              "pagina": 50
+            },
+            {
+              "titulo": "Acceso a la justicia y juicio oral",
+              "pagina": 52
+            }
+          ]
+        },
+        "edc-3m-oa4": {
+          "desde": 62,
+          "hasta": 75,
+          "unidad": "Unidad 3 · Estado, mercado y participación",
+          "leccion": "Lección 1: Estado, mercado y políticas públicas",
+          "subtemas": [
+            {
+              "titulo": "Rol del Estado en la economía",
+              "pagina": 62
+            },
+            {
+              "titulo": "Carga tributaria, probidad y comercio justo",
+              "pagina": 68
+            }
+          ]
+        },
+        "edc-3m-oa6": {
+          "desde": 76,
+          "hasta": 86,
+          "unidad": "Unidad 3 · Estado, mercado y participación",
+          "leccion": "Lección 2: Participación ciudadana y bien común",
+          "subtemas": [
+            {
+              "titulo": "Perspectivas sobre participación",
+              "pagina": 78
+            },
+            {
+              "titulo": "Participación y bien común",
+              "pagina": 84
+            }
+          ]
+        },
+        "edc-3m-oa7": {
+          "desde": 90,
+          "hasta": 112,
+          "unidad": "Unidad 4 · Territorio y participación",
+          "leccion": "Lecciones 1 y 2: Territorio y participación comunitaria",
+          "subtemas": [
+            {
+              "titulo": "Configuración y justicia territorial",
+              "pagina": 90
+            },
+            {
+              "titulo": "Participación democrática en comunidades",
+              "pagina": 102
+            }
+          ]
+        }
+      }
+    },
+    {
+      "libroId": "fil-3m-mineduc-2026",
+      "asignaturaSlug": "filosofia",
+      "titulo": "Texto del Estudiante · Filosofía 3.º Medio",
+      "codigoMineduc": "FILSM26E3M",
+      "editorial": "Edición especial MINEDUC (SM)",
+      "pdfUrl": "https://pub-ad4fc10b506e4a40b982c72a01c4b1d2.r2.dev/libros-mineduc/3-4m/FILSM26E3M.pdf",
+      "enlaceOficial": "https://www.curriculumnacional.cl/estudiantes/Educacion-General/Filosofia-3-medio",
+      "paginasTotales": 221,
+      "paginasImpresas": 105,
+      "desfase": 2,
+      "unidades": [
+        {
+          "titulo": "Unidad 1 · Cuestionar para comprender",
+          "desde": 6,
+          "hasta": 31
+        },
+        {
+          "titulo": "Unidad 2 · Realidad, libertad y sentido de la vida",
+          "desde": 32,
+          "hasta": 57
+        },
+        {
+          "titulo": "Unidad 3 · Ciencia, conocimiento y verdad",
+          "desde": 58,
+          "hasta": 81
+        },
+        {
+          "titulo": "Unidad 4 · Diálogo y verdad",
+          "desde": 82,
+          "hasta": 105
+        }
+      ],
+      "oas": {
+        "fil-3m-oa1": {
+          "desde": 8,
+          "hasta": 30,
+          "unidad": "Unidad 1 · Cuestionar para comprender",
+          "leccion": "Lecciones 1 a 3: ¿Qué es la filosofía y cuál es su origen?",
+          "subtemas": [
+            {
+              "titulo": "¿Qué es la filosofía?",
+              "pagina": 8
+            },
+            {
+              "titulo": "Origen y ramas de la filosofía",
+              "pagina": 16
+            },
+            {
+              "titulo": "Herramientas para filosofar",
+              "pagina": 24
+            }
+          ]
+        },
+        "fil-3m-oa3": {
+          "desde": 34,
+          "hasta": 56,
+          "unidad": "Unidad 2 · Realidad, libertad y sentido de la vida",
+          "leccion": "Lecciones 1 a 3: Ontología, sentido y libertad",
+          "subtemas": [
+            {
+              "titulo": "¿Cuántos sentidos tiene la vida?",
+              "pagina": 34
+            },
+            {
+              "titulo": "¿Existe la nada? y existencialismo",
+              "pagina": 42
+            },
+            {
+              "titulo": "¿Somos realmente libres?",
+              "pagina": 50
+            }
+          ]
+        },
+        "fil-3m-oa4": {
+          "desde": 60,
+          "hasta": 80,
+          "unidad": "Unidad 3 · Ciencia, conocimiento y verdad",
+          "leccion": "Lecciones 1 a 3: Epistemología, ciencia y verdad",
+          "subtemas": [
+            {
+              "titulo": "¿Qué es el conocimiento?",
+              "pagina": 60
+            },
+            {
+              "titulo": "¿Qué es la ciencia?",
+              "pagina": 68
+            },
+            {
+              "titulo": "Conocimiento y ética",
+              "pagina": 76
+            }
+          ]
+        },
+        "fil-3m-oa6": {
+          "desde": 84,
+          "hasta": 104,
+          "unidad": "Unidad 4 · Diálogo y verdad",
+          "leccion": "Lecciones 1 a 3: Lógica, diálogo y argumentación",
+          "subtemas": [
+            {
+              "titulo": "¿Verdad o verdades? e inferencias",
+              "pagina": 84
+            },
+            {
+              "titulo": "Diálogo, debate y lenguaje",
+              "pagina": 92
+            }
+          ]
+        }
+      }
+    },
+    {
+      "libroId": "len-3m-mineduc-2026",
+      "asignaturaSlug": "lengua-y-literatura",
+      "titulo": "Texto del Estudiante · Lengua y Literatura 3.º Medio",
+      "codigoMineduc": "LYLSM26E3M",
+      "editorial": "Edición especial MINEDUC (SM)",
+      "pdfUrl": "https://pub-ad4fc10b506e4a40b982c72a01c4b1d2.r2.dev/libros-mineduc/3-4m/LYLSM26E3M.pdf",
+      "enlaceOficial": "https://www.curriculumnacional.cl/estudiantes/Educacion-General/Lengua-y-Literatura-3-medio",
+      "paginasTotales": 260,
+      "paginasImpresas": 129,
+      "desfase": 2,
+      "unidades": [
+        {
+          "titulo": "Unidad 1 · Hechos y emociones",
+          "desde": 6,
+          "hasta": 35
+        },
+        {
+          "titulo": "Unidad 2 · Identidad",
+          "desde": 36,
+          "hasta": 67
+        },
+        {
+          "titulo": "Unidad 3 · Transformaciones",
+          "desde": 68,
+          "hasta": 95
+        },
+        {
+          "titulo": "Unidad 4 · Decisiones y desafíos",
+          "desde": 96,
+          "hasta": 129
+        }
+      ],
+      "oas": {
+        "len-3m-oa1": {
+          "desde": 8,
+          "hasta": 27,
+          "unidad": "Unidad 1 · Hechos y emociones",
+          "leccion": "Lectura literaria y clave de interpretación",
+          "subtemas": [
+            {
+              "titulo": "Casa tomada e interpretación de cuento",
+              "pagina": 9
+            },
+            {
+              "titulo": "Recado confidencial a los chilenos",
+              "pagina": 18
+            }
+          ]
+        },
+        "len-3m-oa3": {
+          "desde": 50,
+          "hasta": 60,
+          "unidad": "Unidad 2 · Identidad",
+          "leccion": "Lectura crítica de géneros no literarios",
+          "subtemas": [
+            {
+              "titulo": "¿Las tradiciones definen la identidad?",
+              "pagina": 50
+            },
+            {
+              "titulo": "Dilemas éticos y postura crítica",
+              "pagina": 56
+            }
+          ]
+        },
+        "len-3m-oa4": {
+          "desde": 83,
+          "hasta": 92,
+          "unidad": "Unidad 3 · Transformaciones",
+          "leccion": "Géneros discursivos, medios y argumentación",
+          "subtemas": [
+            {
+              "titulo": "Lectura no literaria y medios",
+              "pagina": 83
+            },
+            {
+              "titulo": "Leer críticamente la argumentación",
+              "pagina": 89
+            }
+          ]
+        },
+        "len-3m-oa6": {
+          "desde": 98,
+          "hasta": 124,
+          "unidad": "Unidad 4 · Decisiones y desafíos",
+          "leccion": "Interpretación y talleres de producción de textos",
+          "subtemas": [
+            {
+              "titulo": "Cuestión de ubicación y taller",
+              "pagina": 99
+            },
+            {
+              "titulo": "Producción coherente y cohesionada",
+              "pagina": 110
+            }
+          ]
+        }
+      }
+    },
+    {
+      "libroId": "ing-3m-mineduc-2026",
+      "asignaturaSlug": "ingles",
+      "titulo": "Student's Book · High School English 3.º Medio",
+      "codigoMineduc": "INGSA26E3M",
+      "editorial": "Edición especial MINEDUC (Santillana)",
+      "pdfUrl": "https://pub-ad4fc10b506e4a40b982c72a01c4b1d2.r2.dev/libros-mineduc/3-4m/INGSA26E3M.pdf",
+      "enlaceOficial": "https://www.curriculumnacional.cl/estudiantes/Educacion-General/Ingles-3-medio",
+      "paginasTotales": 156,
+      "paginasImpresas": 62,
+      "desfase": 2,
+      "unidades": [
+        {
+          "titulo": "Unit 1 · What Makes Us Succeed?",
+          "desde": 6,
+          "hasta": 19
+        },
+        {
+          "titulo": "Unit 2 · Why Is Media Literacy Important?",
+          "desde": 20,
+          "hasta": 33
+        },
+        {
+          "titulo": "Unit 3 · How Do Languages Shape Our World?",
+          "desde": 34,
+          "hasta": 47
+        },
+        {
+          "titulo": "Unit 4 · What Impact Do Trends Have?",
+          "desde": 48,
+          "hasta": 62
+        }
+      ],
+      "oas": {
+        "ing-3m-oa1": {
+          "desde": 8,
+          "hasta": 19,
+          "unidad": "Unit 1 · What Makes Us Succeed?",
+          "leccion": "Lessons 1 & 2: Central ideas across cultures",
+          "subtemas": [
+            {
+              "titulo": "Lesson 1: An Act of Kindness",
+              "pagina": 8
+            },
+            {
+              "titulo": "Lesson 2: Taking on a Challenge",
+              "pagina": 12
+            }
+          ]
+        },
+        "ing-3m-oa3": {
+          "desde": 22,
+          "hasta": 33,
+          "unidad": "Unit 2 · Why Is Media Literacy Important?",
+          "leccion": "Lessons 1 & 2: Critical reading and media literacy",
+          "subtemas": [
+            {
+              "titulo": "Lesson 1: Discern Between Fact and Fiction",
+              "pagina": 22
+            },
+            {
+              "titulo": "Lesson 2: The Impact of Advertisements",
+              "pagina": 26
+            }
+          ]
+        },
+        "ing-3m-oa4": {
+          "desde": 36,
+          "hasta": 60,
+          "unidad": "Unit 3 & 4 · Languages, Identity and Trends",
+          "leccion": "Writing clear paragraphs with identity",
+          "subtemas": [
+            {
+              "titulo": "Unit 3: Reflecting Our Values and Beliefs",
+              "pagina": 36
+            },
+            {
+              "titulo": "Unit 4: The Impact of Trends",
+              "pagina": 50
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
