@@ -855,6 +855,14 @@
   font-size: 12.5px;
 }
 
+.vx-aula-logo-mineduc {
+  height: 18px;
+  width: auto;
+  display: block;
+  border-radius: 2px;
+  flex-shrink: 0;
+}
+
 .vx-libro-embebido {
   min-height: auto !important;
   background: transparent !important;
