@@ -5,11 +5,14 @@ import { homedir } from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parseArgs } from 'node:util';
+import { PAQUETE_CONTENIDO, PIEZAS_CONTENIDO, paginasContenido, validarVideoHorizontal } from './fabrica-contenido.mjs';
+import { tituloYouTube } from './subir-youtube.mjs';
 
 // Uso:
-//   node script/fabrica.mjs <lote.json> [--fuente mineduc|guia] [--paquete completo|clasico] [--tipos ...] [--oa <id>] [--aplicar] [--reintentar <id>:<pieza>] [--sin-preparar]
+//   node script/fabrica.mjs <lote.json> [--fuente mineduc|guia] [--paquete contenido|completo|clasico] [--tipos ...] [--oa <id>] [--aplicar] [--reintentar <id>:<pieza>] [--sin-preparar]
 // - Paquete `clasico`: 1 video horizontal + 1 podcast + 1 infografía (compatible con lotes piloto).
-// - Paquete `completo` (estándar MINEDUC): 2 videos verticales (9:16) + 1 podcast + 3 infografías por Contenido.
+// - Paquete `contenido`: 2 videos horizontales + 1 podcast + 2 infografías desde MINEDUC.
+// - Paquete `completo` (histórico): 2 videos verticales (9:16) + 1 podcast + 3 infografías por Contenido.
 // Sin --aplicar corre en seco: no llama a notebooklm ni escribe archivos.
 const repo = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const CUPO = /quota|daily limit|RESOURCE_EXHAUSTED|\b429\b|rate limit/i;
@@ -65,6 +68,19 @@ const TIPOS = {
 const PAQUETES = {
   clasico: ['video', 'podcast', 'infografia'],
   completo: ['video1', 'video2', 'podcast', 'infografia1', 'infografia2', 'infografia3'],
+  [PAQUETE_CONTENIDO]: PIEZAS_CONTENIDO,
+};
+
+const TIPOS_CONTENIDO = {
+  ...TIPOS,
+  video1: { ...TIPOS.video1, flags: TIPOS.video.flags,
+    linea: 'Video horizontal 16:9 (parte 1 de 2). Explica solamente la primera parte del contenido.' },
+  video2: { ...TIPOS.video2, flags: TIPOS.video.flags,
+    linea: 'Video horizontal 16:9 (parte 2 de 2). Explica solamente la segunda parte del contenido.' },
+  infografia1: { ...TIPOS.infografia1, tramo: 'v1',
+    linea: 'Infografía horizontal (parte 1 de 2). Sintetiza esta primera parte y usa texto legible en celular.' },
+  infografia2: { ...TIPOS.infografia2, tramo: 'v2',
+    linea: 'Infografía horizontal (parte 2 de 2). Sintetiza esta segunda parte y usa texto legible en celular.' },
 };
 
 class Salida extends Error { constructor(mensaje, codigo = 1) { super(mensaje); this.codigo = codigo; } }
@@ -198,27 +214,33 @@ function validar(tipo, file) {
 
 function main() {
   const { values: op, positionals } = parseArgs({ allowPositionals: true, options: {
-    oa: { type: 'string' }, aplicar: { type: 'boolean' }, reintentar: { type: 'string', multiple: true }, 'sin-preparar': { type: 'boolean' },
+    oa: { type: 'string' }, salida: { type: 'string' }, aplicar: { type: 'boolean' }, reintentar: { type: 'string', multiple: true }, 'sin-preparar': { type: 'boolean' },
     'permitir-guia-corta': { type: 'boolean' }, fuente: { type: 'string' }, paquete: { type: 'string' }, tipos: { type: 'string' },
   } });
   const [rutaLote] = positionals;
   if (!rutaLote || positionals.length > 1) {
-    throw new Salida('Uso: node script/fabrica.mjs <lote.json> [--fuente mineduc|guia] [--paquete completo|clasico] [--tipos ...] [--oa <id>] [--aplicar] [--reintentar <id>:<pieza>] [--sin-preparar]');
+    throw new Salida('Uso: node script/fabrica.mjs <lote.json> [--fuente mineduc|guia] [--paquete contenido|completo|clasico] [--tipos ...] [--oa <id>] [--aplicar] [--reintentar <id>:<pieza>] [--sin-preparar]');
   }
   if (op.aplicar && !SIN_VALIDAR && spawnSync('ffprobe', ['-version']).status !== 0) throw new Salida('Falta ffprobe: instala ffmpeg antes de usar --aplicar.');
   let lote = leer(rutaLote);
   const fuente = (op.fuente ?? lote.fuente ?? 'guia').toLowerCase();
   if (fuente !== 'guia' && fuente !== 'mineduc') throw new Salida(`--fuente inválida: "${fuente}". Usa "mineduc" o "guia".`);
   const paquete = (op.paquete ?? lote.paquete ?? 'clasico').toLowerCase();
-  if (!(paquete in PAQUETES)) throw new Salida(`--paquete inválido: "${paquete}". Usa "completo" o "clasico".`);
+  if (!Object.hasOwn(PAQUETES, paquete)) throw new Salida(`Paquete inválido: "${paquete}". Usa contenido, completo o clasico.`);
+  const esContenido = paquete === PAQUETE_CONTENIDO;
+  if ((esContenido || lote.paquete === PAQUETE_CONTENIDO) && (lote.paquete !== paquete || fuente !== 'mineduc')) {
+    throw new Salida('El paquete contenido requiere un lote propio con fuente MINEDUC. Usa generar-lote-mineduc.mjs.');
+  }
+  const definiciones = esContenido ? TIPOS_CONTENIDO : TIPOS;
   if (fuente === 'mineduc' && op.aplicar && !SIN_VALIDAR && spawnSync('qpdf', ['--version']).status !== 0) {
     throw new Salida('Falta qpdf: instala qpdf para recortar páginas del libro MINEDUC.');
   }
   const tiposActivos = op.tipos
     ? op.tipos.split(',').map(t => t.trim()).filter(Boolean)
     : PAQUETES[paquete];
-  if (!tiposActivos.length || tiposActivos.some(t => !(t in TIPOS))) {
-    throw new Salida(`--tipos inválidos: usa combinaciones de ${Object.keys(TIPOS).join(', ')}.`);
+  const permitidos = esContenido ? PIEZAS_CONTENIDO : Object.keys(TIPOS);
+  if (!tiposActivos.length || new Set(tiposActivos).size !== tiposActivos.length || tiposActivos.some(t => !permitidos.includes(t))) {
+    throw new Salida(`--tipos inválidos: usa combinaciones de ${permitidos.join(', ')}.`);
   }
   if (!lote.curso || !lote.asignatura || !Array.isArray(lote.objetivos) ||
       lote.objetivos.some(oa => !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(oa.id) || !oa.recursos)) throw new Salida('Datos del lote incompletos.');
@@ -226,9 +248,18 @@ function main() {
   if (!objetivos.length) throw new Salida(`El lote no tiene el OA ${op.oa}.`);
   const indiceMineduc = fuente === 'mineduc' ? cargarIndiceMineduc() : null;
 
-  const salida = path.resolve('media-vortice', `lote-${path.basename(rutaLote, '.json').replace(/^lote-/, '')}`);
+  const nombreLote = path.basename(rutaLote, '.json');
+  const salida = op.salida ? path.resolve(op.salida) : esContenido
+    ? path.join(path.dirname(path.resolve(rutaLote)), nombreLote)
+    : path.resolve('media-vortice', `lote-${nombreLote.replace(/^lote-/, '')}`);
+  const carpetaNotebookLM = oaId => esContenido
+    ? path.join(salida, 'notebooklm', oaId)
+    : path.resolve('media-vortice/notebooklm', oaId);
   const rutaEstado = path.join(salida, 'fabrica-estado.json');
-  const estado = existsSync(rutaEstado) ? leer(rutaEstado) : { pausaCupo: null, oas: {} };
+  const estado = existsSync(rutaEstado) ? leer(rutaEstado) : { pausaCupo: null, oas: {}, ...(esContenido && { paquete }) };
+  if ((esContenido || estado.paquete === PAQUETE_CONTENIDO) && estado.paquete !== paquete) {
+    throw new Salida('El directorio de salida pertenece a otro paquete. Usa otra ruta con --salida.');
+  }
   const guardar = () => { mkdirSync(salida, { recursive: true }); escribir(rutaEstado, json(estado)); };
   const hoy = new Date().toLocaleDateString('sv');
   const pausa = estado.pausaCupo === hoy;
@@ -239,9 +270,9 @@ function main() {
     delete estado.oas[id].piezas[tipo];
   }
 
-  const usarOutroHorizontal = paquete === 'clasico' && !op['sin-preparar'];
+  const usarOutroHorizontal = (paquete === 'clasico' || esContenido) && !op['sin-preparar'];
   const outro = (lote.outro ?? path.join(homedir(), 'Downloads/outro_vortice_16x9.mp4')).replace(/^~(?=\/)/, homedir());
-  if (op.aplicar && usarOutroHorizontal && !existsSync(outro)) throw new Salida(`Falta el outro: ${outro}. Indica lote.outro o usa --sin-preparar.`);
+  if (op.aplicar && usarOutroHorizontal && !esContenido && !existsSync(outro)) throw new Salida(`Falta el outro: ${outro}. Indica lote.outro o usa --sin-preparar.`);
 
   let respaldado = false;
   const cambiarLote = cambio => {
@@ -276,7 +307,7 @@ function main() {
 
   const comun = readFileSync(path.join(repo, 'docs/vortice/piloto/flujo-multimedia.txt'), 'utf8')
     .match(/Instrucción común para NotebookLM:\s*«([^»]+)»/)?.[1].replace(/\s+/g, ' ');
-  if (!comun) throw new Salida('No se encontró la instrucción común en flujo-multimedia.txt.');
+  if (fuente === 'guia' && !comun) throw new Salida('No se encontró la instrucción común en flujo-multimedia.txt.');
 
   let cuadernos = null;
   let espera = false;
@@ -294,11 +325,21 @@ function main() {
         continue;
       }
       const { libro, rango } = entrada;
-      const tramos = calcularTramosMineduc(oa, rango);
+      const tramos = esContenido ? paginasContenido(oa) : calcularTramosMineduc(oa, rango);
+      let identidadFuente;
+      if (esContenido) {
+        if (oa.fuenteMineduc.codigo !== libro.codigoMineduc || tramos.completo[0] !== rango.desde || tramos.completo[1] !== rango.hasta) {
+          throw new Salida(`${oa.id}: el tramo del lote difiere del catálogo MINEDUC. Vuelve a generar el lote.`);
+        }
+        identidadFuente = JSON.stringify([libro.codigoMineduc, libro.pdfUrl, libro.desfase, tramos]);
+        if (previo && previo.identidadFuente !== identidadFuente) {
+          throw new Salida(`${oa.id}: cambiaron las páginas del estado anterior. Usa otra ruta de salida para generar de nuevo.`);
+        }
+      }
       if (!faltan.length) continue;
       if (!op.aplicar) {
         const detalle = faltan.map(t => {
-          const [d, h] = tramos[TIPOS[t].tramo];
+          const [d, h] = tramos[definiciones[t].tramo];
           return `${t}(pp.${d}-${h}→PDF ${d + libro.desfase}-${h + libro.desfase})`;
         }).join(', ');
         console.log(`${oa.id}: en seco (libro MINEDUC ${libro.codigoMineduc} pp. ${rango.desde}-${rango.hasta} -> PDF ${rango.desde + libro.desfase}-${rango.hasta + libro.desfase}), se pedirían: ${detalle}.`);
@@ -306,11 +347,11 @@ function main() {
       }
       if (pausa) { porPedir = true; continue; }
 
-      const dir = path.resolve('media-vortice/notebooklm', oa.id);
+      const dir = carpetaNotebookLM(oa.id);
       mkdirSync(dir, { recursive: true });
-      const e = estado.oas[oa.id] ??= { cuaderno: null, fuentes: {}, piezas: {} };
+      const e = estado.oas[oa.id] ??= { cuaderno: null, fuentes: {}, piezas: {}, identidadFuente };
       e.fuentes ??= {};
-      const tituloCuaderno = `Vórtice MINEDUC ${oa.id}`;
+      const tituloCuaderno = esContenido ? `Vórtice ${nombreLote} ${oa.id}` : `Vórtice MINEDUC ${oa.id}`;
       if (!e.cuaderno) {
         cuadernos ??= nb(['list', '--json'], d => Array.isArray(d.notebooks)).notebooks;
         e.cuaderno = cuadernos.find(c => c.title === tituloCuaderno)?.id ?? nb(['create', tituloCuaderno, '--json'], d => typeof d.notebook?.id === 'string').notebook.id;
@@ -318,7 +359,7 @@ function main() {
       }
 
       // Sube solo los tramos PDF necesarios para las piezas faltantes.
-      const tramosNecesarios = [...new Set(faltan.map(t => TIPOS[t].tramo))];
+      const tramosNecesarios = [...new Set(faltan.map(t => definiciones[t].tramo))];
       let fuenteBloqueada = false;
       for (const claveTramo of tramosNecesarios) {
         const [impDesde, impHasta] = tramos[claveTramo];
@@ -356,10 +397,13 @@ function main() {
       if (fuenteBloqueada) continue;
 
       for (const tipo of faltan) {
-        const { cli, flags, linea, tramo } = TIPOS[tipo];
+        const { cli, flags, linea, tramo } = definiciones[tipo];
         const f = e.fuentes[tramo];
         const [impDesde, impHasta] = tramos[tramo];
-        const instruccion = `Usa solamente las páginas ${impDesde} a ${impHasta} del Texto del Estudiante oficial del MINEDUC de ${lote.curso}, ${lote.asignatura} (${rango.unidad}, ${rango.leccion}, ${oa.id}: ${oa.titulo.join(' ')}). Explica en español latinoamericano, claro y cercano para el nivel del curso. Sigue la secuencia del libro, conserva sus definiciones, ejemplos, datos y resultados, e incluye una comprobación breve cuando el formato lo permita.`;
+        const contexto = esContenido
+          ? `Módulo ${lote.modulo} · Contenido: ${oa.tituloContenido}`
+          : `${rango.unidad}, ${rango.leccion}, ${oa.id}: ${oa.titulo.join(' ')}`;
+        const instruccion = `Usa solamente las páginas ${impDesde} a ${impHasta} del Texto del Estudiante oficial del MINEDUC de ${lote.curso}, ${lote.asignatura} (${contexto}). Explica en español latinoamericano, claro y cercano para el nivel del curso. Sigue la secuencia del libro, conserva sus definiciones, ejemplos, datos y resultados, e incluye una comprobación breve cuando el formato lo permita.`;
         const prompt = path.join(dir, `prompt-${tipo}.txt`);
         escribir(prompt, `${instruccion}\n${linea}\n`);
         const r = nb(['generate', cli, '-n', e.cuaderno, '-s', f.fuenteId, ...flags, '--language', 'es_419', '--prompt-file', prompt, '--no-wait', '--retry', '0', '--json'],
@@ -434,7 +478,7 @@ function main() {
   for (const oa of objetivos) {
     const e = estado.oas[oa.id];
     for (const [tipo, p] of Object.entries(e?.piezas ?? {})) {
-      if (!(tipo in TIPOS)) continue;
+      if (!Object.hasOwn(TIPOS, tipo) || (esContenido && !tiposActivos.includes(tipo))) continue;
       if (p.estado === 'descargada' && existsSync(p.archivo)) { if (op.aplicar) anotar(oa.id, tipo, p.archivo); continue; }
       if (p.estado === 'fallida') { console.warn(`AVISO ${oa.id}: ${tipo} fallida. Usa --reintentar ${oa.id}:${tipo}.`); continue; }
       if (!op.aplicar) { console.log(`${oa.id}: en seco, ${tipo} pendiente de descarga.`); continue; }
@@ -451,8 +495,8 @@ function main() {
         continue;
       }
       if (r.status !== 'completed') { console.log(`${oa.id}: ${tipo} en espera (${r.status}).`); espera = true; continue; }
-      const { cli, ext } = TIPOS[tipo];
-      const dir = path.resolve('media-vortice/notebooklm', oa.id);
+      const { cli, ext } = definiciones[tipo];
+      const dir = carpetaNotebookLM(oa.id);
       mkdirSync(dir, { recursive: true });
       const final = path.join(dir, `${oa.id}_${tipo}.${ext}`);
       const temp = path.join(dir, `${oa.id}_${tipo}.tmp.${ext}`);
@@ -461,7 +505,14 @@ function main() {
       try {
         nb(['download', cli, temp, '-n', e.cuaderno, '-a', p.artefactoId, '--no-clobber', '--json'], d => d.status === 'downloaded' && !d.error);
         validar(tipo, temp);
+        if (esContenido && !SIN_VALIDAR && cli === 'video') validarVideoHorizontal(temp);
         renameSync(temp, final);
+      } catch (error) {
+        if (!error.videoVertical) throw error;
+        p.estado = 'fallida';
+        guardar();
+        console.warn(`AVISO ${oa.id}: ${tipo} fue generado en orientación incorrecta. Usa --reintentar ${oa.id}:${tipo}.`);
+        continue;
       } finally { rmSync(temp, { force: true }); }
       Object.assign(p, { estado: 'descargada', archivo: final });
       guardar();
@@ -479,14 +530,15 @@ function main() {
   if (espera) console.log('Quedan piezas en espera: repite el mismo comando más tarde.');
   if (op['sin-preparar']) return 0;
 
-  if (usarOutroHorizontal) {
+  if (usarOutroHorizontal && existsSync(outro)) {
     cambiarLote(actual => !actual.outro && (actual.outro = outro));
   }
-  const preparar = spawnSync(process.execPath, [path.join(repo, 'script/preparar-lote-vortice.mjs'), path.resolve(rutaLote), salida], { stdio: 'inherit' });
+  const prepararArgs = [path.join(repo, 'script/preparar-lote-vortice.mjs'), path.resolve(rutaLote), salida];
+  if (op.oa) prepararArgs.push('--oa', op.oa);
+  const preparar = spawnSync(process.execPath, prepararArgs, { stdio: 'inherit' });
   if (preparar.status !== 0) throw new Salida('Falló la preparación del lote.');
   const registro = path.join(salida, 'registro.json');
-  const prefijoTitulo = tipo => (tipo === 'podcast' ? 'Podcast | ' : tipo === 'video1' ? 'Parte 1 | ' : tipo === 'video2' ? 'Parte 2 | ' : '');
-  const subir = Object.entries(leer(registro)).flatMap(([id, fila]) => Object.entries(fila.recursos)
+  const subir = Object.entries(leer(registro)).filter(([id]) => !op.oa || id === op.oa).flatMap(([id, fila]) => Object.entries(fila.recursos)
     .filter(([, r]) => r.destino === 'youtube_no_listado' && r.estado === 'listo_para_subir')
     .map(([tipo, r]) => [
       `${id} · ${tipo}`,
@@ -494,7 +546,7 @@ function main() {
       'Visibilidad: Oculto',
       `Archivo: ${r.archivo}`,
       `Miniatura: ${r.miniatura}`,
-      `Título: ${prefijoTitulo(tipo)}${fila.titulo}`,
+      `Título: ${tituloYouTube(tipo, fila.titulo, lote.paquete)}`,
       `Registrar: node script/preparar-lote-vortice.mjs ${rutaLote} --enlace ${id} ${tipo} https://youtu.be/<id>`,
     ].join('\n')));
   const lista = path.join(salida, 'subir-youtube.txt');

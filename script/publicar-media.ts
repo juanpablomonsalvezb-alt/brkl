@@ -17,14 +17,24 @@ import path from "node:path";
 import { createClient } from "@libsql/client";
 import { assertEscrituraAutorizada } from "../server/dbGuard";
 import { youtubeVideoId } from "../client/src/lib/youtubeVideo";
+import { PAQUETE_CONTENIDO, PIEZAS_CONTENIDO, paginasContenido } from "./fabrica-contenido.mjs";
 
 const MEDIA_DIR = path.resolve(process.cwd(), "media-vortice");
 const MANIFEST_PATH = path.join(MEDIA_DIR, ".publicados.json");
 const ENV_MEDIA_PATH = path.resolve(process.cwd(), ".env.media");
 const ENV_R2_PATH = path.resolve(process.cwd(), ".env.r2");
 
-type RecursoLote = { url?: string | null; archivo?: string };
-type RegistroLote = Record<string, { recursos: Record<string, RecursoLote | undefined> }>;
+type RangoPaginas = [number, number];
+type FuenteMineduc = { libro: string; codigo: string; desde: number; hasta: number };
+type RecursoLote = { url?: string | null; archivo?: string; paginas?: RangoPaginas; orientacion?: "horizontal" };
+type FilaLote = {
+  paquete?: string;
+  titulo?: string;
+  fuenteMineduc?: FuenteMineduc;
+  cortesVideo?: [RangoPaginas, RangoPaginas];
+  recursos: Record<string, RecursoLote | undefined>;
+};
+type RegistroLote = Record<string, FilaLote>;
 
 function enlaceBlobPublico(valor: string | null | undefined): string | null {
   if (!valor) return null;
@@ -138,35 +148,62 @@ async function subirAR2(opts: {
   }
 }
 
-// Flujo por OA: clásico (1 video + 1 podcast + 1 infografía) o completo (2 videos verticales YouTube Oculto + 1 podcast YouTube Oculto + 3 infografías WebP en R2).
-async function publicarLote(archivo: string, aplicar: boolean) {
+// Cada contenido se escribe junto con todas las piezas de su paquete.
+async function publicarLote(archivo: string, aplicar: boolean, oaFiltro?: string, estricto = false) {
   const registro: RegistroLote = JSON.parse(fs.readFileSync(archivo, "utf8"));
   type ItemListo =
     | { modo: "clasico"; oaId: string; video: string; podcast: string; imagen: string; imagenAlojada: string | null }
-    | { modo: "completo"; oaId: string; video1: string; video2: string; podcast: string; imagenes: Array<{ archivo: string; alojada: string | null }> };
+    | { modo: "completo" | "contenido"; oaId: string; video1: string; video2: string; podcast: string;
+        imagenes: Array<{ archivo: string; alojada: string | null }>;
+        mineduc: (FuenteMineduc & { paginas: Record<string, RangoPaginas> }) | null };
   const listos: ItemListo[] = [];
   const enlaces = new Set<string>();
-  for (const [oaId, { recursos }] of Object.entries(registro)) {
+  const seleccion = Object.entries(registro).filter(([id]) => !oaFiltro || oaFiltro === id);
+  if (oaFiltro && !seleccion.length) throw Error(`El registro no contiene ${oaFiltro}.`);
+  for (const [oaId, fila] of seleccion) {
+    const { recursos } = fila;
     if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(oaId)) throw Error(`Identificador no válido: ${oaId}`);
-    const esCompleto = Boolean(recursos.video1 || recursos.video2 || recursos.infografia1);
-    if (esCompleto) {
+    const esContenido = fila.paquete === PAQUETE_CONTENIDO;
+    const esDoble = esContenido || Boolean(recursos.video1 || recursos.video2 || recursos.infografia1);
+    if (esDoble) {
+      let mineduc = null;
+      if (esContenido) {
+        if (!/^Módulo \d+ · Contenido: \S/.test(fila.titulo ?? "") ||
+            Object.keys(recursos).some(tipo => !PIEZAS_CONTENIDO.includes(tipo))) {
+          throw Error(`${oaId}: registro del paquete contenido incompatible.`);
+        }
+        const fuenteMineduc = fila.fuenteMineduc;
+        if (!fuenteMineduc) throw Error(`${oaId}: falta el tramo MINEDUC.`);
+        const { v1, v2, completo } = paginasContenido({ id: oaId, fuenteMineduc, cortesVideo: fila.cortesVideo });
+        const paginas: Record<string, RangoPaginas> = { video1: v1, video2: v2, podcast: completo, infografia1: v1, infografia2: v2 };
+        for (const [tipo, rango] of Object.entries(paginas)) {
+          if (recursos[tipo] && JSON.stringify(recursos[tipo]?.paginas) !== JSON.stringify(rango)) {
+            throw Error(`${oaId}: páginas MINEDUC incorrectas en ${tipo}.`);
+          }
+        }
+        mineduc = { ...fuenteMineduc, paginas };
+      }
       const video1 = youtubeVideoId(recursos.video1?.url ?? "");
       const video2 = youtubeVideoId(recursos.video2?.url ?? "");
+      const formatoVideosValidado = !esContenido || [recursos.video1, recursos.video2].every(
+        r => r?.orientacion === "horizontal" && !/\/shorts\//i.test(r.url ?? ""),
+      );
       const podcast = youtubeVideoId(recursos.podcast?.url ?? "");
       for (const id of [video1, video2, podcast]) {
         if (!id) continue;
         if (enlaces.has(id)) throw Error(`El enlace de YouTube ${id} se repite en el lote (${oaId}).`);
         enlaces.add(id);
       }
-      const imgs = [recursos.infografia1, recursos.infografia2, recursos.infografia3];
-      const faltanImgs = imgs.some((r) => !r?.archivo || !fs.existsSync(r.archivo));
-      if (!video1 || !video2 || !podcast || faltanImgs) {
+      const imgs = esContenido ? [recursos.infografia1, recursos.infografia2] : [recursos.infografia1, recursos.infografia2, recursos.infografia3];
+      const faltanImgs = imgs.flatMap((r, indice) => !r?.archivo || !fs.existsSync(r.archivo) ? [`infografía ${indice + 1} (WebP)`] : []);
+      if (!video1 || !video2 || !podcast || faltanImgs.length || !formatoVideosValidado) {
         console.log(
           `${oaId}: pendiente de ${[
             !video1 && "enlace YouTube Oculto de video1",
             !video2 && "enlace YouTube Oculto de video2",
             !podcast && "enlace YouTube Oculto de podcast",
-            faltanImgs && "3 infografías WebP",
+            !formatoVideosValidado && "validar orientación horizontal de ambos videos",
+            ...faltanImgs,
           ].filter(Boolean).join(", ")}`,
         );
         continue;
@@ -175,8 +212,8 @@ async function publicarLote(archivo: string, aplicar: boolean) {
         if (!r?.archivo || path.extname(r.archivo) !== ".webp") throw Error(`Infografía no válida (.webp requerida): ${oaId}`);
         return { archivo: r.archivo, alojada: enlaceBlobPublico(r.url) };
       });
-      listos.push({ modo: "completo", oaId, video1, video2, podcast, imagenes });
-      console.log(`${oaId}: listo para registrar 2 videos verticales (YouTube) + 1 podcast (YouTube) + 3 infografías (R2).`);
+      listos.push({ modo: esContenido ? "contenido" : "completo", oaId, video1, video2, podcast, imagenes, mineduc });
+      console.log(`${oaId}: listo para registrar 2 videos ${esContenido ? "horizontales" : "verticales"} (YouTube) + 1 podcast (YouTube) + ${imagenes.length} infografías (R2).`);
       continue;
     }
 
@@ -196,6 +233,9 @@ async function publicarLote(archivo: string, aplicar: boolean) {
     const imagenAlojada = enlaceBlobPublico(recursos.infografia?.url);
     listos.push({ modo: "clasico", oaId, video, podcast, imagen, imagenAlojada });
     console.log(`${oaId}: listo para guardar los tres recursos multimedia.`);
+  }
+  if (aplicar && (estricto || oaFiltro) && (!listos.length || listos.length !== seleccion.length)) {
+    throw Error("Hay contenidos con piezas pendientes. Completa el registro antes de publicar.");
   }
   if (!aplicar || !listos.length) return;
 
@@ -240,46 +280,45 @@ async function publicarLote(archivo: string, aplicar: boolean) {
         }
         return publicUrl;
       };
-      if (item.modo === "completo") {
+      if (item.modo !== "clasico") {
         const urlsInf = [];
         for (const img of item.imagenes) {
           urlsInf.push(await servir(img.archivo, "image/webp", img.alojada));
         }
-        const videosJson = JSON.stringify([
-          { titulo: "Parte 1", url: `https://youtu.be/${item.video1}`, orientacion: "vertical" },
-          { titulo: "Parte 2", url: `https://youtu.be/${item.video2}`, orientacion: "vertical" },
-        ]);
-        const infografiasJson = JSON.stringify([
-          { titulo: "Parte 1", url: urlsInf[0] },
-          { titulo: "Parte 2", url: urlsInf[1] },
-          { titulo: "Parte 3", url: urlsInf[2] },
-        ]);
+        const orientacion = item.modo === "contenido" ? "horizontal" : "vertical";
+        const videosJson = JSON.stringify([item.video1, item.video2].map((video, i) => ({
+          titulo: `Parte ${i + 1}`, url: `https://youtu.be/${video}`, orientacion,
+        })));
+        const infografiasJson = JSON.stringify(urlsInf.map((url, i) => ({ titulo: `Parte ${i + 1}`, url })));
+        const metadataSql = item.mineduc ? ", '$.apoyos.fuenteMultimediaMineduc', json(?)" : "";
         const { rowsAffected } = await db.execute({
           sql: `UPDATE universal_lessons
             SET payload_json = json_set(
-              payload_json,
+              json_remove(payload_json, '$.apoyos.fuenteMultimediaMineduc'),
               '$.puertas.video.mediaUrl', ?,
-              '$.puertas.video.orientacion', 'vertical',
+              '$.puertas.video.orientacion', ?,
               '$.puertas.video.videos', json(?),
               '$.puertas.podcast.mediaUrl', ?,
               '$.apoyos.infografiaUrl', ?,
-              '$.apoyos.infografias', json(?)
+              '$.apoyos.infografias', json(?)${metadataSql}
             ), updated_at = ?
             WHERE oa_id = ? AND json_type(payload_json, '$.apoyos') = 'object'
               AND json_type(payload_json, '$.puertas.video') = 'object'
               AND json_type(payload_json, '$.puertas.podcast') = 'object'`,
           args: [
             `https://youtu.be/${item.video1}`,
+            orientacion,
             videosJson,
             `https://youtu.be/${item.podcast}`,
             urlsInf[0],
             infografiasJson,
+            ...(item.mineduc ? [JSON.stringify(item.mineduc)] : []),
             Math.floor(Date.now() / 1000),
             oaId,
           ],
         });
         if (rowsAffected !== 1) throw Error(`No se pudo registrar ${oaId}.`);
-        console.log(`${oaId}: paquete completo (2 videos verticales + 1 podcast + 3 infografías) registrado en Vórtice.`);
+        console.log(`${oaId}: 2 videos (${orientacion}) + 1 podcast + ${urlsInf.length} infografías registrados en Vórtice.`);
         continue;
       }
 
@@ -305,8 +344,13 @@ async function main() {
   const lote = process.argv.indexOf("--lote");
   if (lote !== -1) {
     const archivo = process.argv[lote + 1];
-    if (!archivo || archivo.startsWith("--")) throw Error("Usa --lote <registro.json> [--aplicar].");
-    await publicarLote(archivo, process.argv.includes("--aplicar") && !process.argv.includes("--dry-run"));
+    const oa = process.argv.indexOf("--oa");
+    const oaFiltro = oa < 0 ? undefined : process.argv[oa + 1];
+    if (!archivo || archivo.startsWith("--") || (oa >= 0 && (!oaFiltro || oaFiltro.startsWith("--")))) {
+      throw Error("Usa --lote <registro.json> [--oa <id>] [--aplicar] [--estricto].");
+    }
+    await publicarLote(archivo, process.argv.includes("--aplicar") && !process.argv.includes("--dry-run"),
+      oaFiltro, process.argv.includes("--estricto"));
     return;
   }
   const dryRun = process.argv.includes("--dry-run");

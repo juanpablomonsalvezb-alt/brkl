@@ -274,3 +274,87 @@ test('paquete completo MINEDUC: genera 2 videos verticales + 1 podcast + 3 infog
   const loteFinal = JSON.parse(readFileSync(lote, 'utf8'));
   assert.deepEqual(Object.keys(loteFinal.objetivos[0].recursos).sort(), ['infografia1', 'infografia2', 'infografia3', 'podcast', 'video1', 'video2']);
 });
+
+test('paquete contenido usa tres fuentes, dos videos exploradores horizontales y dos infografías', () => {
+  const e = escenario(['cie-8b-oa2']);
+  const pdf = path.join(e.dir, 'CNASM26E8B.pdf');
+  writeFileSync(pdf, '%PDF-1.4\ntexto simulado\n');
+  const libros = path.join(e.dir, 'client/src/data/libros-mineduc');
+  mkdirSync(libros, { recursive: true });
+  const fuenteMineduc = { libro: 'Ciencias Naturales 8.º Básico', codigo: 'CNASM26E8B', desde: 52, hasta: 69 };
+  writeFileSync(path.join(libros, '8b.json'), JSON.stringify({ asignaturas: [{
+    codigoMineduc: fuenteMineduc.codigo, pdfUrl: pdf, desfase: 2, oas: {
+      'cie-8b-oa2': { desde: 52, hasta: 69 },
+    },
+  }] }));
+  const objetivo = {
+    id: 'cie-8b-oa2', titulo: ['La célula'], tituloContenido: 'La célula',
+    fuenteMineduc, cortesVideo: [[52, 58], [59, 69]], recursos: {},
+  };
+  const lotePath = path.join(e.dir, 'lote-x.json');
+  writeFileSync(lotePath, JSON.stringify({ ...e.lote(), fuente: 'mineduc', paquete: 'contenido', objetivos: [objetivo] }));
+
+  const seco = e.correr([]);
+  assert.equal(seco.status, 0, seco.stderr);
+  assert.match(seco.stdout, /video1\(pp\.52-58→PDF 54-60\)/);
+  assert.match(seco.stdout, /video2\(pp\.59-69→PDF 61-71\)/);
+  assert.match(seco.stdout, /podcast\(pp\.52-69→PDF 54-71\)/);
+  assert.match(seco.stdout, /infografia1\(pp\.52-58→PDF 54-60\)/);
+  assert.match(seco.stdout, /infografia2\(pp\.59-69→PDF 61-71\)/);
+  assert.equal(e.correr(['--tipos', 'infografia3']).status, 1);
+
+  const real = e.correr();
+  assert.equal(real.status, 0, real.stderr);
+  const llamadas = e.llamadas();
+  assert.equal(llamadas.filter(a => a[0] === 'source' && a[1] === 'add').length, 3);
+  const gens = llamadas.filter(a => a[0] === 'generate');
+  assert.deepEqual(gens.map(a => a[1]), ['video', 'video', 'audio', 'infographic', 'infographic']);
+  assert.equal(gens[0][gens[0].indexOf('-s') + 1], gens[3][gens[3].indexOf('-s') + 1]);
+  assert.equal(gens[1][gens[1].indexOf('-s') + 1], gens[4][gens[4].indexOf('-s') + 1]);
+  for (const g of gens.slice(0, 2)) {
+    assert.equal(g[g.indexOf('--format') + 1], 'explainer');
+    const prompt = readFileSync(g[g.indexOf('--prompt-file') + 1], 'utf8');
+    assert.match(prompt, /Módulo 1 · Contenido: La célula/);
+    assert.match(prompt, /horizontal 16:9/);
+  }
+  assert.deepEqual(Object.keys(e.lote().objetivos[0].recursos), ['video1', 'video2', 'podcast', 'infografia1', 'infografia2']);
+  assert.equal(e.correr().status, 0);
+  assert.deepEqual(e.llamadas(), llamadas);
+});
+
+test('publicador conserva el corte de cinco piezas y exige ambas infografías para un contenido seleccionado', () => {
+  const e = escenario(['cie-8b-oa2']);
+  const archivo = path.join(e.dir, 'registro.json');
+  const imagen1 = path.join(e.dir, 'parte1.webp');
+  const imagen2 = path.join(e.dir, 'parte2.webp');
+  writeFileSync(imagen1, 'WebP simulado 1');
+  const fila = {
+    paquete: 'contenido', titulo: 'Módulo 1 · Contenido: La célula',
+    fuenteMineduc: { libro: 'Ciencias Naturales 8.º Básico', codigo: 'CNASM26E8B', desde: 52, hasta: 69 },
+    cortesVideo: [[52, 58], [59, 69]],
+    recursos: {
+      video1: { url: 'https://youtu.be/AAAAAAAAAAA', paginas: [52, 58], orientacion: 'horizontal' },
+      video2: { url: 'https://youtu.be/BBBBBBBBBBB', paginas: [59, 69], orientacion: 'horizontal' },
+      podcast: { url: 'https://youtu.be/CCCCCCCCCCC', paginas: [52, 69] },
+      infografia1: { archivo: imagen1, paginas: [52, 58] },
+      infografia2: { archivo: imagen2, paginas: [59, 69] },
+    },
+  };
+  const guardarRegistro = () => writeFileSync(archivo, JSON.stringify({ 'cie-8b-oa2': fila, 'otra-leccion': { recursos: {} } }));
+  guardarRegistro();
+  const publicar = (...args) => spawnSync(process.execPath, ['--import', 'tsx',
+    path.join(aqui, 'publicar-media.ts'), '--lote', archivo, '--oa', 'cie-8b-oa2', ...args],
+  { cwd: path.join(aqui, '..'), encoding: 'utf8' });
+
+  const pendiente = publicar('--aplicar');
+  assert.equal(pendiente.status, 1);
+  assert.match(pendiente.stdout, /pendiente de infografía 2/);
+  assert.doesNotMatch(pendiente.stdout, /otra-leccion/);
+  writeFileSync(imagen2, 'WebP simulado 2');
+  const listo = publicar();
+  assert.equal(listo.status, 0, listo.stderr);
+  assert.match(listo.stdout, /2 videos horizontales .*1 podcast .*2 infografías/);
+  fila.recursos.infografia2.paginas = [59, 68];
+  guardarRegistro();
+  assert.match(publicar().stderr, /páginas MINEDUC incorrectas en infografia2/);
+});
