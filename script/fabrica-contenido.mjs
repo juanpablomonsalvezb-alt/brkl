@@ -3,6 +3,20 @@ import { execFileSync } from 'node:child_process';
 export const PAQUETE_CONTENIDO = 'contenido';
 export const PIEZAS_CONTENIDO = ['video1', 'video2', 'podcast', 'infografia1', 'infografia2'];
 
+// Corte de los dos videos en un cambio de tema: usa el inicio de subtema más cercano a la mitad.
+// Si no hay subtemas útiles o el corte deja una parte con menos de 25 % de las páginas, cae a la mitad.
+export function cortePorTema({ desde, hasta, subtemas = [] }) {
+  const total = hasta - desde + 1;
+  const mitad = desde + total / 2;
+  const inicios = subtemas
+    .filter(t => !/s[ií]ntesis/i.test(t.titulo) && Number.isSafeInteger(t.pagina) && t.pagina > desde && t.pagina <= hasta)
+    .map(t => t.pagina)
+    .filter(b => Math.min(b - desde, hasta - b + 1) >= total * 0.25);
+  if (!inicios.length) return null;
+  const b = inicios.reduce((mejor, x) => (Math.abs(x - mitad) < Math.abs(mejor - mitad) ? x : mejor));
+  return [[desde, b - 1], [b, hasta]];
+}
+
 export function paginasContenido(oa) {
   const fuente = oa.fuenteMineduc;
   const { libro, codigo, desde, hasta } = fuente ?? {};
