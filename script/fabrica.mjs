@@ -7,6 +7,7 @@ import { fileURLToPath } from 'node:url';
 import { parseArgs } from 'node:util';
 import { PAQUETE_CONTENIDO, PIEZAS_CONTENIDO, paginasContenido, validarVideoHorizontal } from './fabrica-contenido.mjs';
 import { tituloYouTube } from './subir-youtube.mjs';
+import { candidatosAceptados, categoriaDe, ESPERA_REINTENTO, proximaCuota, reservarGeneracion } from './fabrica-cuota.mjs';
 
 // Uso:
 //   node script/fabrica.mjs <lote.json> [--fuente mineduc|guia] [--paquete contenido|completo|clasico] [--tipos ...] [--oa <id>] [--aplicar] [--reintentar <id>:<pieza>] [--sin-preparar]
@@ -252,21 +253,32 @@ function main() {
   const salida = op.salida ? path.resolve(op.salida) : esContenido
     ? path.join(path.dirname(path.resolve(rutaLote)), nombreLote)
     : path.resolve('media-vortice', `lote-${nombreLote.replace(/^lote-/, '')}`);
+  const huellaSalida = createHash('sha256').update(salida).digest('hex').slice(0, 12);
   const carpetaNotebookLM = oaId => esContenido
     ? path.join(salida, 'notebooklm', oaId)
     : path.resolve('media-vortice/notebooklm', oaId);
   const rutaEstado = path.join(salida, 'fabrica-estado.json');
+  if (esContenido && op.aplicar) reservarGeneracion(salida);
   const estado = existsSync(rutaEstado) ? leer(rutaEstado) : { pausaCupo: null, oas: {}, ...(esContenido && { paquete }) };
   if ((esContenido || estado.paquete === PAQUETE_CONTENIDO) && estado.paquete !== paquete) {
     throw new Salida('El directorio de salida pertenece a otro paquete. Usa otra ruta con --salida.');
   }
   const guardar = () => { mkdirSync(salida, { recursive: true }); escribir(rutaEstado, json(estado)); };
   const hoy = new Date().toLocaleDateString('sv');
-  const pausa = estado.pausaCupo === hoy;
+  const pausa = !esContenido && estado.pausaCupo === hoy;
+  let proximoReintento = null;
+  const anotarReintento = fecha => { proximoReintento = Math.min(proximoReintento ?? fecha, fecha); };
+  const bloqueosCupo = new Map();
 
+  const reintentosConfirmados = new Set();
   for (const par of op.reintentar ?? []) {
     const [id, tipo] = par.split(':');
-    if (estado.oas[id]?.piezas[tipo]?.estado !== 'fallida') throw new Salida(`--reintentar ${par}: no hay una pieza fallida con ese nombre.`);
+    const pieza = estado.oas[id]?.piezas[tipo];
+    if (esContenido && pieza?.estado === 'solicitando') {
+      reintentosConfirmados.add(par);
+      continue;
+    }
+    if (pieza?.estado !== 'fallida') throw new Salida(`--reintentar ${par}: no hay una pieza fallida con ese nombre.`);
     delete estado.oas[id].piezas[tipo];
   }
 
@@ -284,7 +296,7 @@ function main() {
   };
   const anotar = (id, tipo, archivo) => cambiarLote(actual => {
     const recursos = actual.objetivos.find(oa => oa.id === id)?.recursos;
-    if (!recursos || recursos[tipo]?.archivo) return false;
+    if (!recursos || (recursos[tipo]?.archivo && (!esContenido || existsSync(recursos[tipo].archivo)))) return false;
     recursos[tipo] = { ...recursos[tipo], archivo };
     return true;
   });
@@ -298,11 +310,95 @@ function main() {
     const detalle = dato ? [dato.code, dato.message, dato.error].filter(v => typeof v === 'string').join(' ') : `${r.stdout}\n${r.stderr}`.trim();
     if (SESION.test(detalle)) throw new Salida('Sesión de NotebookLM vencida: corre notebooklm login.');
     if (CUPO.test(detalle)) {
-      estado.pausaCupo = hoy;
-      guardar();
-      throw new Salida(`Cupo diario de NotebookLM: ${detalle}. Repite mañana el mismo comando.`, 75);
+      if (!esContenido) {
+        estado.pausaCupo = hoy;
+        guardar();
+      }
+      const error = new Salida(`Cuota de NotebookLM: ${detalle}.`, 75);
+      error.dato = dato;
+      throw error;
     }
     throw new Salida(`Respuesta inesperada de notebooklm ${args.slice(0, 2).join(' ')} (código ${r.status}): ${(detalle || r.stdout).slice(0, 500)}`);
+  }
+
+  let uso;
+  function consultarCuota() {
+    try {
+      uso = nb(['usage', '--categories', '--json'], d => typeof d.available === 'boolean');
+      if (uso.available) {
+        estado.pausaCupo = null;
+        const ventanas = (uso.windows ?? []).map(w => `${w.kind}: ${w.used_percent}% usado`);
+        if (ventanas.length) console.log(`Cuota de NotebookLM · ${ventanas.join(' · ')}`);
+      }
+    } catch (error) {
+      if (error.codigo !== 75 && /Sesión de NotebookLM/.test(error.message)) throw error;
+      uso = null;
+      console.warn('No se pudo consultar la cuota de NotebookLM; se respetarán las respuestas del servicio.');
+    }
+  }
+
+  const artefactos = (e, cli) => nb(['artifact', 'list', '-n', e.cuaderno, '--type', cli, '--json'],
+    d => Array.isArray(d.artifacts)).artifacts;
+  function guardarPedido(e, tipo, id) {
+    e.piezas[tipo] = { estado: 'pedida', tareaId: id, artefactoId: null, archivo: null, pedidaEn: new Date().toISOString() };
+    guardar();
+  }
+  function recuperar(oaId, e, tipo, recientes) {
+    const p = e.piezas[tipo];
+    const candidatos = candidatosAceptados(recientes, p.idsPrevios, e.piezas);
+    if (candidatos.length > 1) {
+      throw new Salida(`${oaId}: hay varios artefactos candidatos para ${tipo}. Verifica el cuaderno antes de volver a pedirlo.`);
+    }
+    if (candidatos.length === 0) return false;
+    guardarPedido(e, tipo, candidatos[0].id);
+    console.log(`${oaId}: ${tipo} recuperada con su identificador de NotebookLM.`);
+    return true;
+  }
+
+  function pedirContenido(oa, e, tipo, fuenteId, prompt) {
+    const { cli, flags } = definiciones[tipo];
+    const categoria = categoriaDe(cli, flags);
+    if (uso === undefined) consultarCuota();
+    const bloqueadaHasta = bloqueosCupo.get(categoria) ?? proximaCuota(uso, categoria);
+    if (bloqueadaHasta) {
+      anotarReintento(bloqueadaHasta);
+      return false;
+    }
+    let previos;
+    try { previos = artefactos(e, cli); }
+    catch (error) {
+      if (error.codigo !== 75) throw error;
+      anotarReintento(Date.now() + ESPERA_REINTENTO);
+      return false;
+    }
+    e.piezas[tipo] = { estado: 'solicitando', idsPrevios: previos.map(a => a.id), solicitadaEn: new Date().toISOString(),
+      reintentarDesde: null };
+    guardar();
+    try {
+      const r = nb(['generate', cli, '-n', e.cuaderno, '-s', fuenteId, ...flags, '--language', 'es_419',
+        '--prompt-file', prompt, '--no-wait', '--retry', '0', '--json'],
+        d => typeof d.task_id === 'string' && d.task_id && !d.error && d.status !== 'failed');
+      guardarPedido(e, tipo, r.task_id);
+      return true;
+    } catch (error) {
+      if (error.codigo !== 75) throw error;
+      // Una respuesta de cuota puede venir después de que el servicio aceptó la solicitud.
+      const reintento = Date.now() + ESPERA_REINTENTO;
+      e.piezas[tipo].reintentarDesde = reintento;
+      guardar();
+      if (typeof error.dato?.task_id === 'string' && error.dato.task_id && error.dato.status !== 'failed') {
+        guardarPedido(e, tipo, error.dato.task_id);
+      } else {
+        try { recuperar(oa.id, e, tipo, artefactos(e, cli)); }
+        catch (lectura) { if (lectura.codigo !== 75) throw lectura; }
+      }
+      consultarCuota();
+      const siguiente = proximaCuota(uso, categoria) ?? reintento;
+      bloqueosCupo.set(categoria, siguiente);
+      anotarReintento(siguiente);
+      console.log(`${oa.id}: cuota temporal para ${categoria}; se conservan las piezas aceptadas.`);
+      return false;
+    }
   }
 
   const comun = readFileSync(path.join(repo, 'docs/vortice/piloto/flujo-multimedia.txt'), 'utf8')
@@ -313,10 +409,42 @@ function main() {
   let espera = false;
   let porPedir = false;
 
+  // Resuelve solicitudes interrumpidas antes de pedir otra pieza del mismo tipo.
+  if (esContenido && op.aplicar) {
+    for (const oa of objetivos) {
+      const e = estado.oas[oa.id];
+      for (const [tipo, p] of Object.entries(e?.piezas ?? {})) {
+        if (!Object.hasOwn(definiciones, tipo) || p.estado !== 'solicitando') continue;
+        const { cli } = definiciones[tipo];
+        try {
+          if (recuperar(oa.id, e, tipo, artefactos(e, cli))) continue;
+        } catch (error) {
+          if (error.codigo !== 75) throw error;
+          anotarReintento(Date.now() + ESPERA_REINTENTO);
+          continue;
+        }
+        const par = `${oa.id}:${tipo}`;
+        if (!Number.isFinite(p.reintentarDesde) && !reintentosConfirmados.has(par)) {
+          throw new Salida(`${par}: aceptación incierta. Verifica el cuaderno; si no existe la pieza, usa --reintentar ${par}.`);
+        }
+        const despues = p.reintentarDesde ?? Date.parse(p.solicitadaEn) + ESPERA_REINTENTO;
+        if (Date.now() < despues) {
+          anotarReintento(despues);
+          continue;
+        }
+        delete e.piezas[tipo];
+        guardar();
+      }
+    }
+  }
+
   // Fase 1: preparar fuentes (guía o recortes PDF MINEDUC) y pedir todas las piezas faltantes.
   for (const oa of objetivos) {
     const previo = estado.oas[oa.id];
-    const faltan = tiposActivos.filter(t => !previo?.piezas[t] && !oa.recursos[t]?.archivo && !oa.recursos[t]?.url);
+    const faltan = tiposActivos.filter(t => {
+      const archivo = oa.recursos[t]?.archivo;
+      return !previo?.piezas[t] && !(archivo && (!esContenido || existsSync(archivo))) && !oa.recursos[t]?.url;
+    });
 
     if (fuente === 'mineduc') {
       const entrada = indiceMineduc.get(oa.id.toLowerCase());
@@ -346,53 +474,73 @@ function main() {
         continue;
       }
       if (pausa) { porPedir = true; continue; }
+      if (esContenido) {
+        if (uso === undefined) consultarCuota();
+        const posibles = faltan.filter(tipo => {
+          const { cli, flags } = definiciones[tipo];
+          const categoria = categoriaDe(cli, flags);
+          const bloqueo = Object.entries(previo?.piezas ?? {}).some(([otra, p]) =>
+            p.estado === 'solicitando' && definiciones[otra]?.cli === cli);
+          const siguiente = bloqueosCupo.get(categoria) ?? proximaCuota(uso, categoria);
+          if (siguiente) anotarReintento(siguiente);
+          return !bloqueo && !siguiente;
+        });
+        faltan.splice(0, faltan.length, ...posibles);
+        if (!faltan.length) continue;
+      }
 
       const dir = carpetaNotebookLM(oa.id);
       mkdirSync(dir, { recursive: true });
       const e = estado.oas[oa.id] ??= { cuaderno: null, fuentes: {}, piezas: {}, identidadFuente };
       e.fuentes ??= {};
-      const tituloCuaderno = esContenido ? `Vórtice ${nombreLote} ${oa.id}` : `Vórtice MINEDUC ${oa.id}`;
-      if (!e.cuaderno) {
-        cuadernos ??= nb(['list', '--json'], d => Array.isArray(d.notebooks)).notebooks;
-        e.cuaderno = cuadernos.find(c => c.title === tituloCuaderno)?.id ?? nb(['create', tituloCuaderno, '--json'], d => typeof d.notebook?.id === 'string').notebook.id;
-        guardar();
-      }
-
-      // Sube solo los tramos PDF necesarios para las piezas faltantes.
-      const tramosNecesarios = [...new Set(faltan.map(t => definiciones[t].tramo))];
+      const tituloCuaderno = esContenido ? `Vórtice ${nombreLote} ${oa.id} · ${huellaSalida}` : `Vórtice MINEDUC ${oa.id}`;
       let fuenteBloqueada = false;
-      for (const claveTramo of tramosNecesarios) {
-        const [impDesde, impHasta] = tramos[claveTramo];
-        let f = e.fuentes[claveTramo];
-        if (!f?.fuenteId) {
-          const recorte = recortarTramoPdf(oa.id, claveTramo, libro, impDesde, impHasta, dir);
-          const rotulo = claveTramo === 'completo' ? 'completo' : claveTramo;
-          const { source } = nb(
-            ['source', 'add', recorte.archivo, '-n', e.cuaderno, '--type', 'file', '--title', `Libro MINEDUC ${oa.id} ${rotulo} (pp. ${impDesde}-${impHasta})`, '--timeout', '120', '--json'],
-            d => typeof d.source?.id === 'string',
-          );
-          f = { sha: recorte.sha, fuenteId: source.id, lista: false, desde: impDesde, hasta: impHasta };
-          e.fuentes[claveTramo] = f;
+      try {
+        if (!e.cuaderno) {
+          cuadernos ??= nb(['list', '--json'], d => Array.isArray(d.notebooks)).notebooks;
+          e.cuaderno = cuadernos.find(c => c.title === tituloCuaderno)?.id ?? nb(['create', tituloCuaderno, '--json'], d => typeof d.notebook?.id === 'string').notebook.id;
           guardar();
         }
-        if (!f.lista) {
-          const r = nb(['source', 'wait', f.fuenteId, '-n', e.cuaderno, '--timeout', '600', '--json'], d => ['ready', 'timeout', 'error', 'not_found'].includes(d.status));
-          if (['error', 'not_found'].includes(r.status)) {
-            delete e.fuentes[claveTramo];
+
+        // Sube solo los tramos PDF necesarios para las piezas faltantes.
+        const tramosNecesarios = [...new Set(faltan.map(t => definiciones[t].tramo))];
+        for (const claveTramo of tramosNecesarios) {
+          const [impDesde, impHasta] = tramos[claveTramo];
+          let f = e.fuentes[claveTramo];
+          if (!f?.fuenteId) {
+            const recorte = recortarTramoPdf(oa.id, claveTramo, libro, impDesde, impHasta, dir);
+            const rotulo = claveTramo === 'completo' ? 'completo' : claveTramo;
+            const { source } = nb(
+              ['source', 'add', recorte.archivo, '-n', e.cuaderno, '--type', 'file', '--title', `Libro MINEDUC ${oa.id} ${rotulo} (pp. ${impDesde}-${impHasta})`, '--timeout', '120', '--json'],
+              d => typeof d.source?.id === 'string',
+            );
+            f = { sha: recorte.sha, fuenteId: source.id, lista: false, desde: impDesde, hasta: impHasta };
+            e.fuentes[claveTramo] = f;
             guardar();
-            console.warn(`AVISO ${oa.id}: la fuente ${claveTramo} quedó en estado ${r.status} (${r.error ?? 'sin detalle'}). Repite el comando para volver a subirla.`);
-            fuenteBloqueada = true;
-            continue;
           }
-          if (r.status === 'timeout') {
-            console.log(`${oa.id}: la fuente ${claveTramo} sigue en proceso.`);
-            espera = true;
-            fuenteBloqueada = true;
-            continue;
+          if (!f.lista) {
+            const r = nb(['source', 'wait', f.fuenteId, '-n', e.cuaderno, '--timeout', '600', '--json'], d => ['ready', 'timeout', 'error', 'not_found'].includes(d.status));
+            if (['error', 'not_found'].includes(r.status)) {
+              delete e.fuentes[claveTramo];
+              guardar();
+              console.warn(`AVISO ${oa.id}: la fuente ${claveTramo} quedó en estado ${r.status} (${r.error ?? 'sin detalle'}). Repite el comando para volver a subirla.`);
+              fuenteBloqueada = true;
+              continue;
+            }
+            if (r.status === 'timeout') {
+              console.log(`${oa.id}: la fuente ${claveTramo} sigue en proceso.`);
+              espera = true;
+              fuenteBloqueada = true;
+              continue;
+            }
+            f.lista = true;
+            guardar();
           }
-          f.lista = true;
-          guardar();
         }
+      } catch (error) {
+        if (!esContenido || error.codigo !== 75) throw error;
+        anotarReintento(Date.now() + ESPERA_REINTENTO);
+        continue;
       }
       if (fuenteBloqueada) continue;
 
@@ -406,10 +554,13 @@ function main() {
         const instruccion = `Usa solamente las páginas ${impDesde} a ${impHasta} del Texto del Estudiante oficial del MINEDUC de ${lote.curso}, ${lote.asignatura} (${contexto}). Explica en español latinoamericano, claro y cercano para el nivel del curso. Sigue la secuencia del libro, conserva sus definiciones, ejemplos, datos y resultados, e incluye una comprobación breve cuando el formato lo permita.`;
         const prompt = path.join(dir, `prompt-${tipo}.txt`);
         escribir(prompt, `${instruccion}\n${linea}\n`);
-        const r = nb(['generate', cli, '-n', e.cuaderno, '-s', f.fuenteId, ...flags, '--language', 'es_419', '--prompt-file', prompt, '--no-wait', '--retry', '0', '--json'],
-          d => typeof d.task_id === 'string' && d.task_id && !d.error && d.status !== 'failed');
-        e.piezas[tipo] = { estado: 'pedida', tareaId: r.task_id, artefactoId: null, archivo: null, pedidaEn: new Date().toISOString() };
-        guardar();
+        if (esContenido) {
+          if (!pedirContenido(oa, e, tipo, f.fuenteId, prompt)) continue;
+        } else {
+          const r = nb(['generate', cli, '-n', e.cuaderno, '-s', f.fuenteId, ...flags, '--language', 'es_419', '--prompt-file', prompt, '--no-wait', '--retry', '0', '--json'],
+            d => typeof d.task_id === 'string' && d.task_id && !d.error && d.status !== 'failed');
+          guardarPedido(e, tipo, r.task_id);
+        }
         console.log(`${oa.id}: ${tipo} pedida (pp. ${impDesde}-${impHasta}).`);
       }
       continue;
@@ -480,14 +631,31 @@ function main() {
     for (const [tipo, p] of Object.entries(e?.piezas ?? {})) {
       if (!Object.hasOwn(TIPOS, tipo) || (esContenido && !tiposActivos.includes(tipo))) continue;
       if (p.estado === 'descargada' && existsSync(p.archivo)) { if (op.aplicar) anotar(oa.id, tipo, p.archivo); continue; }
+      if (p.estado === 'solicitando') continue;
       if (p.estado === 'fallida') { console.warn(`AVISO ${oa.id}: ${tipo} fallida. Usa --reintentar ${oa.id}:${tipo}.`); continue; }
       if (!op.aplicar) { console.log(`${oa.id}: en seco, ${tipo} pendiente de descarga.`); continue; }
-      let r = nb(['artifact', 'poll', p.tareaId, '-n', e.cuaderno, '--json'], d => typeof d.task_id === 'string' && typeof d.status === 'string');
-      if (!pausa && ['pending', 'in_progress'].includes(r.status)) {
-        r = nb(['artifact', 'wait', p.tareaId, '-n', e.cuaderno, '--timeout', '1800', '--interval', '30', '--json'],
-          d => typeof d.artifact_id === 'string' && ['completed', 'failed', 'timeout'].includes(d.status));
+      let r;
+      try {
+        r = nb(['artifact', 'poll', p.tareaId, '-n', e.cuaderno, '--json'], d => typeof d.task_id === 'string' && typeof d.status === 'string');
+        if (!pausa && ['pending', 'in_progress'].includes(r.status)) {
+          r = nb(['artifact', 'wait', p.tareaId, '-n', e.cuaderno, '--timeout', '1800', '--interval', '30', '--json'],
+            d => typeof d.artifact_id === 'string' && ['completed', 'failed', 'timeout'].includes(d.status));
+        }
+      } catch (error) {
+        if (!esContenido || error.codigo !== 75) throw error;
+        anotarReintento(Date.now() + ESPERA_REINTENTO);
+        continue;
       }
       if (r.status === 'failed') {
+        if (esContenido && CUPO.test(r.error ?? '')) {
+          if (!uso) consultarCuota();
+          const { cli, flags } = definiciones[tipo];
+          const categoria = categoriaDe(cli, flags);
+          anotarReintento(proximaCuota(uso, categoria) ?? Date.now() + ESPERA_REINTENTO);
+          delete e.piezas[tipo];
+          guardar();
+          continue;
+        }
         p.estado = 'fallida';
         if (CUPO.test(r.error ?? '')) estado.pausaCupo = hoy;
         guardar();
@@ -508,6 +676,10 @@ function main() {
         if (esContenido && !SIN_VALIDAR && cli === 'video') validarVideoHorizontal(temp);
         renameSync(temp, final);
       } catch (error) {
+        if (esContenido && error.codigo === 75) {
+          anotarReintento(Date.now() + ESPERA_REINTENTO);
+          continue;
+        }
         if (!error.videoVertical) throw error;
         p.estado = 'fallida';
         guardar();
@@ -523,12 +695,29 @@ function main() {
 
   if (!op.aplicar) { console.log('En seco: no se llamó a notebooklm ni se escribieron archivos. Agrega --aplicar para ejecutar.'); return 0; }
   if (op.reintentar) guardar();
-  if (estado.pausaCupo === hoy && (porPedir || espera || !pausa)) {
+  if (!esContenido && estado.pausaCupo === hoy && (porPedir || espera || !pausa)) {
     console.log('Pausa por cupo diario: repite mañana el mismo comando.');
     return 75;
   }
   if (espera) console.log('Quedan piezas en espera: repite el mismo comando más tarde.');
-  if (op['sin-preparar']) return 0;
+  let pendientesContenido = false;
+  if (esContenido) {
+    const faltan = lote.objetivos.filter(oa => !op.oa || oa.id === op.oa).flatMap(oa =>
+      tiposActivos.filter(tipo => !oa.recursos[tipo]?.url && !existsSync(oa.recursos[tipo]?.archivo ?? ''))
+        .map(tipo => [oa.id, tipo, estado.oas[oa.id]?.piezas[tipo]?.estado]));
+    pendientesContenido = faltan.length > 0;
+    if (espera || faltan.some(([, , estadoPieza]) => estadoPieza === 'pedida')) {
+      anotarReintento(Date.now() + ESPERA_REINTENTO);
+    }
+    estado.proximoReintento = pendientesContenido && proximoReintento ? new Date(proximoReintento).toISOString() : null;
+    if (pendientesContenido || existsSync(rutaEstado)) guardar();
+    if (pendientesContenido) console.log(`Piezas pendientes: ${faltan.map(([id, tipo]) => `${id}:${tipo}`).join(', ')}.`);
+    if (faltan.some(([, , estadoPieza]) => estadoPieza === 'fallida')) {
+      throw new Salida('Hay piezas fallidas. Corrígelas o usa --reintentar antes de publicar.');
+    }
+    if (pendientesContenido && !proximoReintento) throw new Salida('Hay piezas sin fuente apta para generar.');
+  }
+  if (op['sin-preparar']) return pendientesContenido ? 75 : 0;
 
   if (usarOutroHorizontal && existsSync(outro)) {
     cambiarLote(actual => !actual.outro && (actual.outro = outro));
@@ -552,6 +741,10 @@ function main() {
   const lista = path.join(salida, 'subir-youtube.txt');
   const cabeceraYt = '=== SUBIR COMO OCULTO AL CANAL OFICIAL DE YOUTUBE DE BARKLEY (@barkleyonline1) ===\n\n';
   escribir(lista, subir.length ? `${cabeceraYt}${subir.join('\n\n')}\n` : 'No hay piezas pendientes de subir a YouTube.\n');
+  if (pendientesContenido) {
+    console.log(`Reanudación prevista: ${estado.proximoReintento}. Repite el mismo comando para completar el lote.`);
+    return 75;
+  }
   console.log(`Paso siguiente: sube como OCULTO al canal de YouTube de Barkley (@barkleyonline1) lo indicado en ${lista}, registra cada enlace y publica con:\nnode --import tsx script/publicar-media.ts --lote ${registro}`);
   return 0;
 }

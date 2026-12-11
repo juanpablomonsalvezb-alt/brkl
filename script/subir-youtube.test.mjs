@@ -222,3 +222,55 @@ test('parsearArgs y ejecutarAutopublicacion coordinan los 3 pasos en orden y res
     rmSync(tmp, { recursive: true, force: true });
   }
 });
+
+test('fabrica:auto publica la fila completa durante la espera y exige cinco piezas por fila', async () => {
+  const tmp = mkdtempSync(path.join(tmpdir(), 'auto-cuota-'));
+  try {
+    const lotePath = path.join(tmp, 'lote.json');
+    const salida = path.join(tmp, 'listos');
+    mkdirSync(salida);
+    const id = 'cie-8b-oa2';
+    const otroId = 'cie-8b-oa4';
+    writeFileSync(lotePath, JSON.stringify({ paquete: 'contenido', objetivos: [{ id }, { id: otroId }] }));
+    const args = parsearArgsAuto([lotePath, '--salida', salida, '--aplicar', '--esperar-cuota']);
+    const orden = [];
+    let corridas = 0;
+    const registro = {};
+    const preparar = para => {
+      const recursos = {};
+      for (const tipo of ['video1', 'video2', 'podcast', 'infografia1', 'infografia2']) {
+        const archivo = path.join(salida, `${para}-${tipo}`);
+        writeFileSync(archivo, tipo);
+        recursos[tipo] = { archivo };
+      }
+      registro[para] = { recursos };
+      writeFileSync(path.join(salida, 'registro.json'), JSON.stringify(registro));
+    };
+    const deps = {
+      execFn: (_bin, argv) => {
+        if (argv[0].endsWith('fabrica.mjs')) {
+          orden.push('fabrica');
+          if (++corridas === 1) {
+            preparar(id);
+            throw Object.assign(new Error('cuota'), { status: 75 });
+          }
+          preparar(otroId);
+        } else {
+          orden.push(`publicar:${argv[argv.indexOf('--oa') + 1]}`);
+          assert.ok(argv.includes('--estricto'));
+        }
+      },
+      esperarFn: async ms => { orden.push('esperar'); assert.ok(ms > 0); },
+      subirFn: async ({ oa }) => { orden.push(`youtube:${oa}`); return { exitCode: 0 }; },
+    };
+    await ejecutarAutopublicacion(args, deps);
+    assert.deepEqual(orden, ['fabrica', `youtube:${id}`, `publicar:${id}`, 'esperar', 'fabrica', `youtube:${otroId}`, `publicar:${otroId}`]);
+
+    rmSync(path.join(salida, `${otroId}-infografia2`));
+    await assert.rejects(ejecutarAutopublicacion({ ...args, esperarCuota: false, soloPublicar: true }, {
+      ...deps, execFn: () => {}, subirFn: () => assert.fail('No debe cargar un contenido incompleto'),
+    }), /Piezas pendientes antes de publicar.*infografia2/);
+  } finally {
+    rmSync(tmp, { recursive: true, force: true });
+  }
+});
