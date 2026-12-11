@@ -5,9 +5,9 @@ import { fileURLToPath } from 'node:url';
 import { CANAL_OFICIAL, ejecutarSubidaYouTube, resolverDirectorioSalida } from './subir-youtube.mjs';
 
 // Pipeline completo de punta a punta para un lote MINEDUC de Vórtice:
-//   1. NotebookLM + empaquetado (2 videos verticales + 1 podcast + 3 infografías)
+//   1. NotebookLM + empaquetado (2 videos horizontales + 1 podcast + 2 infografías)
 //   2. Subida automática a YouTube (@barkleyonline1) en visibilidad Oculto + registro de enlaces
-//   3. Publicación de las 3 infografías WebP en Cloudflare R2 + actualización de Turso
+//   3. Publicación de las infografías WebP en Cloudflare R2 + actualización de Turso
 //
 // Uso:
 //   npm run fabrica:auto -- <lote.json> [--oa <id>] [--aplicar] [--visible] [--solo-publicar]
@@ -33,7 +33,10 @@ export function parsearArgsAuto(argv) {
     else if (a === '--visible') args.visible = true;
     else if (a === '--solo-publicar' || a === '--sin-notebooklm') args.soloPublicar = true;
     else if (a === '--omitir-verificacion-canal') args.omitirVerificacionCanal = true;
-    else if (a === '--oa') args.oa = argv[++i] ?? null;
+    else if (a === '--oa') {
+      args.oa = argv[++i];
+      if (!args.oa || args.oa.startsWith('--')) throw Error('Indica el identificador del contenido después de --oa.');
+    }
     else if (a === '--salida') args.salida = argv[++i] ?? null;
     else if (a === '--canal') args.canal = argv[++i] ?? CANAL_OFICIAL;
     else if (!a.startsWith('--') && !args.lotePath) args.lotePath = a;
@@ -55,7 +58,7 @@ export async function ejecutarAutopublicacion(args, deps = {}) {
   // Paso 1: Fábrica NotebookLM + empaquetado
   if (!args.soloPublicar) {
     console.log('\n=== PASO 1/3 · NotebookLM + Empaquetado ===');
-    const fabricaArgs = [FABRICA_SCRIPT, absLote];
+    const fabricaArgs = [FABRICA_SCRIPT, absLote, '--salida', salidaDir];
     if (args.oa) fabricaArgs.push('--oa', args.oa);
     if (args.aplicar) fabricaArgs.push('--aplicar');
     execFn(process.execPath, fabricaArgs, { stdio: 'inherit' });
@@ -84,7 +87,8 @@ export async function ejecutarAutopublicacion(args, deps = {}) {
     throw new Error(`No existe ${registroPath} para publicar en Vórtice.`);
   }
   const pubArgs = ['--import', 'tsx', PUBLICAR_SCRIPT, '--lote', registroPath];
-  if (args.aplicar) pubArgs.push('--aplicar');
+  if (args.oa) pubArgs.push('--oa', args.oa);
+  if (args.aplicar) pubArgs.push('--aplicar', '--estricto');
   execFn(process.execPath, pubArgs, { stdio: 'inherit' });
 
   console.log(

@@ -3,17 +3,24 @@ import { execFileSync } from 'node:child_process';
 import { copyFileSync, existsSync, mkdirSync, readFileSync, renameSync, rmSync, statSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import sharp from 'sharp';
+import { PAQUETE_CONTENIDO, PIEZAS_CONTENIDO, paginasContenido, validarVideoHorizontal } from './fabrica-contenido.mjs';
 
 // Uso: node script/preparar-lote-vortice.mjs <lote.json> [directorio de salida]
-const [, , input, output = 'media-vortice/lote-preparado'] = process.argv;
+const [, , input, dirSalida, ...opciones] = process.argv;
 if (!input) throw Error('Indica un JSON con curso, asignatura, módulo y objetivos.');
 const lote = JSON.parse(readFileSync(input, 'utf8'));
+const esContenido = lote.paquete === PAQUETE_CONTENIDO;
+const output = dirSalida ?? (esContenido
+  ? path.join(path.dirname(input), path.basename(input, '.json'))
+  : 'media-vortice/lote-preparado');
+if (esContenido && lote.fuente !== 'mineduc') throw Error('El paquete contenido requiere fuente MINEDUC.');
 if (output === '--enlace') {
   const [, , , , id, tipo, urlCruda] = process.argv;
   const objetivo = lote.objetivos.find(oa => oa.id === id);
   const ytMatch = (urlCruda ?? '').match(/^https:\/\/(?:youtu\.be\/|(?:www\.)?youtube\.com\/(?:shorts\/|watch\?v=))([\w-]{11})(?:[?&].*)?$/);
   const url = ytMatch ? `https://youtu.be/${ytMatch[1]}` : null;
-  if (!objetivo || !['video', 'video1', 'video2', 'podcast'].includes(tipo) || !url) {
+  const youtube = esContenido ? ['video1', 'video2', 'podcast'] : ['video', 'video1', 'video2', 'podcast'];
+  if (!objetivo || !youtube.includes(tipo) || !url || (esContenido && /\/shorts\//i.test(urlCruda))) {
     throw Error('Usa --enlace <oa_id> <video|video1|video2|podcast> https://youtu.be/<id>.');
   }
   const recurso = objetivo.recursos[tipo] ?? {};
@@ -35,8 +42,8 @@ const color = (grupo, nombre, campo) => {
 const colorCurso = color('cursos', curso, 'colorCurso');
 const colorAsignatura = color('asignaturas', asignatura, 'colorAsignatura');
 const plantilla = 'barkley-v5';
-const esPaqueteCompleto = lote.paquete === 'completo' || objetivos.some(oa => oa.recursos && ('video1' in oa.recursos || 'video2' in oa.recursos || 'infografia1' in oa.recursos));
-const tipos = esPaqueteCompleto
+const esPaqueteCompleto = !esContenido && ( lote.paquete === 'completo' || objetivos.some(oa => oa.recursos && ('video1' in oa.recursos || 'video2' in oa.recursos || 'infografia1' in oa.recursos)));
+const tipos = esContenido ? PIEZAS_CONTENIDO : esPaqueteCompleto
   ? ['video1', 'video2', 'podcast', 'infografia1', 'infografia2', 'infografia3']
   : ['video', 'podcast', 'infografia'];
 const ids = new Set();
@@ -46,22 +53,36 @@ for (const oa of objetivos) {
   if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(oa.id) || ids.has(oa.id) || !Array.isArray(oa.titulo) ||
       !oa.titulo.length || oa.titulo.length > 3 || oa.titulo.some(l => typeof l !== 'string' || !l.trim()) ||
       !oa.recursos || Object.keys(oa.recursos).some(k => !tipos.includes(k) && k !== 'presentacion')) throw Error(`Revisa el OA ${oa.id}.`);
+  if (esContenido) {
+    if (typeof oa.tituloContenido !== 'string' || !oa.tituloContenido.trim()) throw Error(`${oa.id}: falta tituloContenido.`);
+    paginasContenido(oa);
+  }
   ids.add(oa.id);
   for (const r of Object.values(oa.recursos)) {
-    if (r?.url && new URL(r.url).protocol !== 'https:') throw Error(`El enlace de ${oa.id} debe usar HTTPS.`);
+    if (r?.url && (new URL(r.url).protocol !== 'https:' || (esContenido && /\/shorts\//i.test(r.url)))) {
+      throw Error(`${oa.id}: indica un enlace HTTPS de una pieza con el formato del lote.`);
+    }
   }
 }
 
+const [filtro, oaId] = opciones;
+if (opciones.length && (opciones.length !== 2 || filtro !== '--oa' || !ids.has(oaId))) {
+  throw Error('Usa <lote.json> <directorio de salida> [--oa <id presente en el lote>].');
+}
+const seleccion = objetivos.filter(oa => !oaId || oa.id === oaId);
 const raiz = path.resolve(output);
 const registro = path.join(raiz, 'registro.json');
 const anterior = existsSync(registro) ? JSON.parse(readFileSync(registro, 'utf8')) : {};
+if (Object.values(anterior).some(fila => (fila.paquete === PAQUETE_CONTENIDO) !== esContenido)) {
+  throw Error('El registro de salida pertenece a otro paquete. Indica otro directorio.');
+}
 const logo = await sharp('client/public/logos/barkley_isotipo_B_navy.svg').trim().resize(60, 60, { fit: 'inside' }).png().toBuffer();
 const xml = value => String(value).replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;');
 const hash = data => createHash('sha256').update(data).digest('hex');
 const huella = value => hash(JSON.stringify(value));
 const ffprobe = file => JSON.parse(execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'stream=codec_type:format=duration', '-of', 'json', file], { encoding: 'utf8' }));
 
-async function portada(dest, titulo, podcast) {
+async function portada(dest, titulo, podcast, etiqueta) {
   const icono = podcast ? `<g transform="translate(858 420) scale(2.59)" fill="none" stroke="#FFF4E9" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 36v-5a26 26 0 0 1 52 0v5"/><rect x="3" y="32" width="13" height="22" rx="5"/><rect x="44" y="32" width="13" height="22" rx="5"/></g><text x="873" y="613" font-size="28" letter-spacing="3">PODCAST</text>` : '';
   const size = Math.min(73, Math.floor(1490 / Math.max(...titulo.map(l => l.length))));
   const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
@@ -75,7 +96,7 @@ async function portada(dest, titulo, podcast) {
       <text x="80" y="216" font-size="32" fill="${colorCurso}">${xml(curso)}</text>
       <text x="322" y="216" font-size="${Math.min(32, Math.floor(1250 / asignatura.length))}" fill="${colorAsignatura}">${xml(asignatura)}</text>
       <text x="80" y="350" font-size="${size}">${titulo.map((l, i) => `<tspan x="80" dy="${i ? Math.min(88, size + 14) : 0}">${xml(l)}</tspan>`).join('')}</text>
-      <text x="82" y="573" font-size="31" letter-spacing="2">MÓDULO ${modulo}</text>${icono}
+      <text x="82" y="573" font-size="31" letter-spacing="2">${xml(etiqueta ?? `MÓDULO ${modulo}`)}</text>${icono}
     </g>
   </svg>`;
   await sharp(Buffer.from(svg)).composite([{ input: logo, left: 85, top: 67 }]).jpeg({ quality: 92 }).toFile(dest);
@@ -114,33 +135,48 @@ async function producir(tipo, archivo, dest, miniatura, outro, recurso) {
   }
 }
 
-for (const oa of objetivos) {
+for (const oa of seleccion) {
   const dir = path.join(raiz, oa.id);
   mkdirSync(dir, { recursive: true });
-  const titulo = `${oa.titulo.join(' ')} | ${asignatura} ${curso} · Módulo ${modulo}`;
-  const identidad = huella([plantilla, logo.toString('base64'), curso, asignatura, colorCurso, colorAsignatura, modulo, oa.titulo]);
-  const fila = { titulo, recursos: {} };
+  const titulo = esContenido
+    ? `Módulo ${modulo} · Contenido: ${oa.tituloContenido.trim()}`
+    : `${oa.titulo.join(' ')} | ${asignatura} ${curso} · Módulo ${modulo}`;
+  const identidadBase = [plantilla, logo.toString('base64'), curso, asignatura, colorCurso, colorAsignatura, modulo, oa.titulo];
+  const tramos = esContenido ? paginasContenido(oa) : null;
+  const fila = { titulo, ...(tramos && { paquete: PAQUETE_CONTENIDO, fuenteMineduc: oa.fuenteMineduc, cortesVideo: [tramos.v1, tramos.v2] }), recursos: {} };
   for (const tipo of tipos) {
     const recurso = oa.recursos[tipo] ?? {};
-    const esVideoVertical = tipo === 'video1' || tipo === 'video2';
+    const esVideoDoble = tipo === 'video1' || tipo === 'video2';
+    const esVideoHorizontal = tipo === 'video' || (esContenido && esVideoDoble);
+    const parte = tipo.endsWith('1') ? 1 : 2;
+    const paginas = tramos?.[tipo === 'podcast' ? 'completo' : `v${parte}`];
     const destino = ['video', 'video1', 'video2', 'podcast'].includes(tipo) ? 'youtube_no_listado' : 'almacenamiento_https';
     const miniatura = destino === 'youtube_no_listado' ? path.join(dir, `portada-${tipo}.jpg`) : null;
-    const tituloPortada = esVideoVertical
-      ? [...oa.titulo.slice(0, 2), tipo === 'video1' ? 'Parte 1 de 2' : 'Parte 2 de 2']
-      : oa.titulo;
+    const tituloPortada = esContenido
+      ? [`Contenido: ${oa.titulo[0]}`, ...oa.titulo.slice(1)]
+      : esVideoDoble ? [...oa.titulo.slice(0, 2), `Parte ${parte} de 2`] : oa.titulo;
+    const etiqueta = esContenido ? `Módulo ${modulo}${esVideoDoble ? ` · Video ${parte} de 2` : ''}` : undefined;
+    const identidad = huella(esContenido ? [...identidadBase, titulo, etiqueta, oa.fuenteMineduc, paginas] : identidadBase);
+    const datos = { destino, miniatura, identidad, ...(paginas && { paginas }), url: recurso.url ?? null };
     if (miniatura && (anterior[oa.id]?.recursos[tipo]?.identidad !== identidad || !existsSync(miniatura))) {
       const temp = `${miniatura}.tmp.jpg`;
-      await portada(temp, tituloPortada, tipo === 'podcast');
+      await portada(temp, tituloPortada, tipo === 'podcast', etiqueta);
       renameSync(temp, miniatura);
     }
     if (!recurso.archivo || !existsSync(recurso.archivo)) {
-      fila.recursos[tipo] = { estado: recurso.url ? 'enlace_registrado' : 'falta_fuente', destino, miniatura, identidad, url: recurso.url ?? null };
+      if (esContenido && esVideoDoble && recurso.url) throw Error(`${oa.id}: falta el archivo horizontal de ${tipo} para comprobar su orientación.`);
+      fila.recursos[tipo] = { ...datos, estado: recurso.url ? 'enlace_registrado' : 'falta_fuente' };
       continue;
     }
     const fuente = path.resolve(recurso.archivo);
-    // Los videos verticales 9:16 no llevan el outro horizontal 16:9.
-    const outro = tipo === 'video' && !recurso.url && recurso.outroConfirmado !== true ? lote.outro : null;
-    if (tipo === 'video' && !recurso.url && recurso.outroConfirmado !== true && !outro) throw Error(`Indica el outro del lote o confirma que ${oa.id} ya lo tiene.`);
+    if (esContenido && esVideoDoble) validarVideoHorizontal(fuente, recurso.recorte);
+    if (esContenido && tipo.startsWith('infografia')) {
+      const { width, height } = await sharp(fuente).metadata();
+      if (!(width > height)) throw Error(`${oa.id}: se requiere una infografía horizontal en ${tipo}.`);
+    }
+    const necesitaOutro = esVideoHorizontal && recurso.outroConfirmado !== true && (esContenido || !recurso.url);
+    const outro = necesitaOutro ? lote.outro : null;
+    if (necesitaOutro && !outro) throw Error(`Indica el outro del lote o confirma que ${oa.id} (${tipo}) ya lo tiene.`);
     const firma = huella([identidad, tipo, hash(readFileSync(fuente)), outro ? [hash(readFileSync(outro)), recurso.corteFin, recurso.recorte] : null]);
     const ext = tipo.startsWith('infografia') ? 'webp' : 'mp4';
     const final = path.join(dir, `${tipo}.${ext}`);
@@ -149,8 +185,8 @@ for (const oa of objetivos) {
       try { await producir(tipo, fuente, temp, miniatura, outro, recurso); renameSync(temp, final); }
       finally { rmSync(temp, { force: true }); }
     }
-    fila.recursos[tipo] = { estado: recurso.url ? 'enlace_registrado' : 'listo_para_subir', destino, archivo: final,
-      bytes: statSync(final).size, miniatura, identidad, firma, url: recurso.url ?? null };
+    fila.recursos[tipo] = { ...datos, estado: recurso.url ? 'enlace_registrado' : 'listo_para_subir', archivo: final,
+      bytes: statSync(final).size, firma, ...(esContenido && esVideoDoble && { orientacion: 'horizontal' }) };
   }
   anterior[oa.id] = fila;
   writeFileSync(`${registro}.tmp`, `${JSON.stringify(anterior, null, 2)}\n`);

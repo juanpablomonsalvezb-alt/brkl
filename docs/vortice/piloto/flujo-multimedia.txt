@@ -1,97 +1,85 @@
 Fábrica Multimedia Vórtice
 
-Nombre corto: Fábrica Vórtice. Este es el flujo de producción por OA.
+Flujo vigente por módulo y contenido. Los títulos visibles usan «Módulo N»
+y «Contenido: [título del contenido]». El oa_id vincula cada contenido con la
+lección y con las páginas del libro.
 
-1. Preparar la fuente del OA para NotebookLM:
-   - Modo libros MINEDUC (recomendado para todos los cursos): genera el lote con
-     `node script/generar-lote-mineduc.mjs <curso> <asignatura>` y corre
-     `node script/fabrica.mjs <lote.json> --aplicar` (o `--oa <id>` / `--tipos video`).
-     El script descarga el PDF oficial desde R2 en caché local, recorta con qpdf
-     solo las páginas exactas del OA y lo sube como única fuente del cuaderno
-     `Vórtice MINEDUC <oa_id>`.
-   - Modo guía propia (piloto/compatibilidad): `--fuente guia` usa `client/src/data/libros/<oa_id>.json`.
-   Pedir un video horizontal, un podcast y una infografía.
-   Descargar un archivo por tipo. Una pieza programada queda pendiente en el registro.
+Fuente y piezas
 
-   Instrucción común para NotebookLM:
-   «Usa solamente la guía de [curso, asignatura, módulo y OA]. Explica en
-   español latinoamericano, con el vocabulario de la guía y el nivel del curso.
-   Sigue la secuencia del capítulo. Usa sus ejemplos y conserva los datos y
-   resultados. Incluye una comprobación breve cuando el formato lo permita».
-   Video: explicación horizontal. Podcast: conversación que se entiende sin
-   imágenes. Infografía:
-   síntesis horizontal legible en teléfono y con pocos bloques de texto.
+La fuente es el libro MINEDUC registrado para el contenido en
+client/src/data/libros-mineduc/<curso>.json. El lote usa el tramo preciso del
+libro y la Fábrica recorta los PDF antes de enviarlos a NotebookLM.
 
-   Comando automático (pasos 1 y 2, en seco salvo --aplicar; salida 75 es cupo diario):
+- Video 1 horizontal (16:9): primera parte del tramo.
+- Video 2 horizontal (16:9): segunda parte consecutiva del tramo.
+- Podcast: todo el tramo, comprensible sin imágenes.
+- Infografías 1 y 2: una por cada parte, en el orden de los videos, legibles en celular.
 
-   npm run fabrica -- <lote.json> [--oa <id>] [--aplicar] [--reintentar <id>:<tipo>] [--sin-preparar]
+En NotebookLM usar las páginas asignadas a cada pieza, con español
+latinoamericano y vocabulario del curso. Mantener la secuencia, los datos y
+los resultados del libro. Revisar el cierre de los videos y usar el outro
+horizontal oficial.
 
-   Sube la guía desde client/src/data/libros/<oa>.json, pide las piezas faltantes,
-   las descarga, las anota en el lote, prepara y deja subir-youtube.txt. Se puede
-   repetir: no vuelve a pedir lo ya pedido. Sesión vencida: notebooklm login.
-   Usa NOTEBOOKLM_BIN; si falta, ~/.notebooklm-venv/bin/notebooklm; si no existe,
-   notebooklm del PATH. Con --aplicar requiere ffprobe.
-   La guía debe tener entre 8 y 10 páginas: con menos de 8 no se pide nada para
-   ese OA; con más de 10 solo avisa. Excepción: las guías de Lenguaje (id len-)
-   incluyen textos de lectura y pueden tener más de 10; el mínimo de 8 sigue.
-   (--permitir-guia-corta es solo para pruebas.)
+Preparar y publicar
 
-2. Crear un lote JSON siguiendo media-vortice/lote-matematica-5b-m1.json.
-   Definir curso, asignatura y modulo. colorCurso y colorAsignatura (#RRGGBB) son
-   opcionales: si faltan se toman por nombre de docs/vortice/piloto/colores-portadas.json
-   (paleta aprobada); si el lote los trae, se respetan.
-   Cada objetivo tiene id (el oa_id de Vórtice), titulo (una a tres líneas)
-   y recursos.video/podcast/infografia. Cada recurso puede tener
-   archivo (ruta local) y url (enlace confirmado). Marcar outroConfirmado: true
-   en los videos finales o indicar la ruta 'outro' en el lote para anexarlo.
-   El outro oficial de clases es outro_vortice_16x9.mp4. En este Mac está en
-   ~/Downloads/outro_vortice_16x9.mp4. Verifica el cierre de cada fuente antes
-   de unirlo. Si trae una placa final de Gemini, indica el segundo de corte
-   en recursos.video.corteFin. Solo usa recursos.video.recorte si los márgenes
-   ya fueron revisados. Verifica el último diálogo y el primer cuadro del outro.
+1. Generar y revisar el manifiesto del paquete contenido:
 
-   node script/preparar-lote-vortice.mjs media-vortice/lote-matematica-5b-m1.json media-vortice/lote-piloto-final
+   node script/generar-lote-mineduc.mjs <curso> <asignatura> [--modulo <n>] [--salida <lote.json>]
 
-   El registro queda en media-vortice/lote-piloto-final/registro.json.
-   Se reutilizan resultados cuando coinciden el contenido y la plantilla.
-   Cada OA tiene tres entradas, con fuente pendiente, listo para subir o enlace registrado.
-   Los originales se conservan. El MP4 del podcast usa la portada fija de auriculares.
-   Se genera una infografía WebP. Los PDF anteriores se mantienen como archivos de trabajo.
+   Seleccionar el número de módulo con --modulo. Si el Aula en producción
+   difiere del catálogo local, ajustar el manifiesto para que coincida con
+   las lecciones publicadas. El identificador sigue siendo el oa_id. El
+   manifiesto usa fuenteMineduc para el libro y tramo de páginas; cortesVideo
+   permite ajustar la división en dos tramos consecutivos.
 
-3. Subida automática al canal oficial @barkleyonline1 en visibilidad Oculto:
-   a) Primera vez (solo una vez por equipo): abrir sesión persistente en Chrome y elegir @barkleyonline1:
-      npm run youtube:login
-      (Comprobar sesión vigente: npm run youtube:verificar)
-   b) Simular y subir automáticamente los MP4 pendientes (video1, video2, podcast o video clásico)
-      como Oculto, con título, descripción, miniatura y audiencia "No es contenido creado para niños":
-      npm run youtube:subir -- <lote.json> [--oa <id>] [--aplicar] [--visible]
-      Cada enlace confirmado se registra al instante en el lote y en registro.json (reanudable si hay cortes).
-   c) Pipeline completo en un solo comando (NotebookLM + YouTube Oculto + R2/Turso):
-      npm run fabrica:auto -- <lote.json> [--oa <id>] [--aplicar] [--visible] [--solo-publicar]
-   d) Alternativa manual: cargar desde Studio como Oculto usando subir-youtube.txt y registrar con:
-      node script/preparar-lote-vortice.mjs <lote.json> --enlace <oa_id> <video|video1|video2|podcast> <url-corta>
-      Al repetir, la preparación reconoce enlaces existentes y no vuelve a generar
-      un MP4 si siguen iguales el archivo y la portada. No pegar enlaces de borrador.
+2. Simular el plan de generación. Para ejecutar solo la generación y
+   preparación, agregar --aplicar:
 
-4. Simular la publicación del lote en Vórtice:
+   npm run fabrica -- <lote.json> [--oa <id>]
 
-   node --import tsx script/publicar-media.ts --lote media-vortice/lote-piloto-final/registro.json
+   La Fábrica recorta los PDF con qpdf, prepara las peticiones de NotebookLM,
+   guarda los IDs de las piezas programadas y descarga los resultados. Repetir
+   el comando permite retomar el estado. Si devuelve 75, continuar cuando se
+   restablezca el cupo diario de NotebookLM.
 
-   El comando explica qué OA está listo o qué pieza le falta. Para publicar en un
-   entorno autorizado añadir --aplicar, con la configuración de R2 y Turso en
-   .env.media. El publicador comprueba los tipos de archivo servidos desde R2 y
-   registra juntas las tres URLs de cada OA. Las imágenes externas se guardan con claves
-   que incluyen la huella de su contenido, de modo que se pueden reutilizar si
-   hubo un corte después de subirlos.
+3. Verificar la sesión de YouTube del canal oficial @barkleyonline1:
 
-5. Verificar desde la lección, en escritorio y celular, la guía, el video,
-   el podcast y la infografía. Confirmar que corresponden al OA y que los dos embeds
-   permiten reproducir el contenido desde Vórtice.
+   npm run youtube:verificar
 
-Dependencias de preparación: Node, Sharp, FFmpeg/FFprobe.
-NotebookLM y YouTube Studio son pasos de navegador. Los pasos locales y el
-registro en Vórtice se ejecutan por comandos; no requieren una interacción por
-archivo. La publicación efectiva requiere un destino R2 y una base configurados.
+   Para configurar la sesión en este equipo, usar npm run youtube:login.
+   El pipeline registra cada enlace confirmado de YouTube como Oculto. Ante
+   una interrupción, comprobar el estado de la carga en Studio antes de repetirla.
 
-El piloto de Matemática 5.º básico, Módulo 1, usa cuatro WebP incluidos en el
-sitio (1,08 MB en total), con los videos y podcasts alojados en YouTube.
+4. Con R2 y Turso configurados y respaldados para el entorno autorizado,
+   ejecutar la cadena completa:
+
+   npm run fabrica:auto -- <lote.json> [--oa <id>] --aplicar
+
+   El pipeline genera y prepara, registra los enlaces de YouTube y publica
+   las infografías en R2 y las cinco piezas juntas en Vórtice. --oa limita
+   los tres pasos a un solo contenido. Para continuar
+   una publicación de archivos ya preparados, usar --solo-publicar. El
+   publicador también permite inspeccionar un registro en seco:
+
+   node --import tsx script/publicar-media.ts --lote <salida>/registro.json
+
+5. Comprobar la lección en producción, en escritorio y celular. Revisar
+   títulos, correspondencia con el contenido, orden de los dos videos y de
+   las dos infografías, y reproducción del podcast y de ambos videos.
+
+Lotes anteriores
+
+Los registros del piloto clásico (1 video, 1 podcast y 1 infografía) y del
+paquete experimental de seis piezas conservan su compatibilidad. Para producir
+el formato vigente, usar un manifiesto y un directorio de trabajo propios.
+Los videos verticales del experimento se vuelven a generar en 16:9.
+
+Dependencias: Node, Sharp, FFmpeg/FFprobe, qpdf, NotebookLM CLI y Chrome
+con sesión en YouTube Studio.
+
+Las guías propias del piloto clásico se pueden procesar con --fuente guia.
+Instrucción común para NotebookLM:
+«Usa solamente la guía de [curso, asignatura, módulo y OA]. Explica en
+español latinoamericano, con el vocabulario de la guía y el nivel del curso.
+Sigue la secuencia del capítulo. Usa sus ejemplos y conserva los datos y
+resultados. Incluye una comprobación breve cuando el formato lo permita».

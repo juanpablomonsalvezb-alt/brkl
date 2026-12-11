@@ -17,6 +17,7 @@ Sirve para no releer lo que no cambió: `git diff --stat <commit> -- <rutas del 
 | interfaz | `client/src/pages/vortice/`, `client/src/components/vortice/`, `CoursePlayer.tsx`, `AcademicCopilot.tsx` | `819764b` (2026-11-26) | visto en pantalla con datos simulados; ver límites en `areas/interfaz.md` |
 
 ## Registro reciente
+- 2026-12-11: la Fábrica MINEDUC incorpora el paquete `contenido` y conserva los paquetes históricos. El pipeline propaga el filtro de contenido hasta la publicación.
 - 2026-11-30, rama local de fechas: validación de lotes, guardado atómico y recálculo en la edición individual de enlaces. Regresión en `script/fecha-liberacion.check.ts`.
 - 2026-11-30: Vórtice en producción (`main` `ec620c3`, PR 16). En `mejoras/dic`, local y sin revisión del arquitecto: límite de envíos (`0008`), matrícula gratis con vencimiento y año académico con fecha de liberación en `shared/`.
 - 2026-11-29, rama integrada local: paridad de esquema idempotente (`server/migrarTodo.ts`, `script/migrar-todo.ts`), fechas por defecto en segundos, 429 sin JSON y portales en la rama Replit. Sin aplicar a ninguna base real. Pendiente de revisión del arquitecto.

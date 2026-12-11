@@ -217,7 +217,7 @@ test('parsearArgs y ejecutarAutopublicacion coordinan los 3 pasos en orden y res
 
     assert.equal(pasos.length, 2);
     assert.equal(pasos[0], 'subir:cie-8b-oa2:false');
-    assert.match(pasos[1], /publicar-media\.ts --lote .*registro\.json$/);
+    assert.match(pasos[1], /publicar-media\.ts --lote .*registro\.json --oa cie-8b-oa2$/);
   } finally {
     rmSync(tmp, { recursive: true, force: true });
   }

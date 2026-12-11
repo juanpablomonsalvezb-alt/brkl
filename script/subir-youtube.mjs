@@ -4,6 +4,7 @@ import { homedir, tmpdir } from 'node:os';
 import path from 'node:path';
 import readline from 'node:readline';
 import { fileURLToPath } from 'node:url';
+import { PAQUETE_CONTENIDO } from './fabrica-contenido.mjs';
 
 export const CANAL_OFICIAL = '@barkleyonline1';
 export const TIPOS_YOUTUBE = ['video1', 'video2', 'video', 'podcast'];
@@ -19,7 +20,13 @@ export function normalizarUrlYouTube(valor) {
   return m ? `https://youtu.be/${m[1]}` : null;
 }
 
-export function tituloYouTube(tipo, tituloBase) {
+export function tituloYouTube(tipo, tituloBase, paquete) {
+  if (paquete === PAQUETE_CONTENIDO) {
+    const sufijo = tipo === 'podcast' ? ' · Podcast' : ` · Video ${tipo === 'video1' ? 1 : 2}`;
+    const base = tituloBase.replace(/\s+/g, ' ').trim();
+    const limite = 100 - sufijo.length;
+    return `${base.length > limite ? base.slice(0, limite - 1).trimEnd() + '…' : base}${sufijo}`;
+  }
   const prefijo =
     tipo === 'podcast'
       ? 'Podcast | '
@@ -50,19 +57,21 @@ export function tituloYouTube(tipo, tituloBase) {
   return candidato.slice(0, 99).trimEnd().replace(/[\s|·,:;-]+$/, '') + '…';
 }
 
-export function descripcionYouTube(lote, oaId, tipo, tituloBase) {
+export function descripcionYouTube(lote, oaId, tipo, tituloBase, paginas) {
+  const orientacion = lote.paquete === PAQUETE_CONTENIDO ? 'horizontal' : 'vertical';
   const etiqueta =
     tipo === 'podcast'
       ? 'Podcast explicativo'
       : tipo === 'video1'
-        ? 'Video vertical · Parte 1 de 2'
+        ? `Video ${orientacion} · Parte 1 de 2`
         : tipo === 'video2'
-          ? 'Video vertical · Parte 2 de 2'
+          ? `Video ${orientacion} · Parte 2 de 2`
           : 'Video explicativo';
   return [
     `${etiqueta} · Barkley Instituto`,
     `${lote.curso} · ${lote.asignatura} · Módulo ${lote.modulo}`,
     tituloBase,
+    ...(paginas ? [`Fuente: Texto del Estudiante MINEDUC, páginas ${paginas.join('–')}.`] : []),
     `Referencia interna: ${oaId}`,
   ].join('\n');
 }
@@ -99,9 +108,19 @@ export function construirPlanYouTube({
       faltantes.push({ oa: oa.id, motivo: 'Sin entrada en registro.json' });
       continue;
     }
-    for (const tipo of TIPOS_YOUTUBE) {
+    const esContenido = lote.paquete === PAQUETE_CONTENIDO;
+    if (esContenido && fila.paquete !== lote.paquete) throw Error(`${oa.id}: prepara un registro del paquete contenido antes de subirlo.`);
+    const tipos = esContenido ? ['video1', 'video2', 'podcast'] : TIPOS_YOUTUBE;
+    for (const tipo of tipos) {
       const rec = fila.recursos?.[tipo];
-      if (!rec || rec.destino !== 'youtube_no_listado') continue;
+      if (!rec || rec.destino !== 'youtube_no_listado') {
+        if (esContenido) faltantes.push({ oa: oa.id, tipo, motivo: 'Falta preparar la pieza' });
+        continue;
+      }
+      if (esContenido && tipo !== 'podcast' && rec.orientacion !== 'horizontal') {
+        faltantes.push({ oa: oa.id, tipo, motivo: 'Falta validar el video horizontal' });
+        continue;
+      }
       if (rec.url) {
         yaRegistrados.push({ oa: oa.id, tipo, url: rec.url });
         continue;
@@ -121,8 +140,8 @@ export function construirPlanYouTube({
         archivo: path.resolve(rec.archivo),
         bytes,
         miniatura: rec.miniatura && exists(rec.miniatura) ? path.resolve(rec.miniatura) : null,
-        titulo: tituloYouTube(tipo, fila.titulo),
-        descripcion: descripcionYouTube(lote, oa.id, tipo, fila.titulo),
+        titulo: tituloYouTube(tipo, fila.titulo, lote.paquete),
+        descripcion: descripcionYouTube(lote, oa.id, tipo, fila.titulo, rec.paginas),
         canalEsperado: canal,
         visibilidad: 'UNLISTED',
         madeForKids: false,
@@ -152,7 +171,10 @@ export function parsearArgs(argv) {
     else if (a === '--login') args.login = true;
     else if (a === '--verificar') args.verificar = true;
     else if (a === '--omitir-verificacion-canal') args.omitirVerificacionCanal = true;
-    else if (a === '--oa') args.oa = argv[++i] ?? null;
+    else if (a === '--oa') {
+      args.oa = argv[++i];
+      if (!args.oa || args.oa.startsWith('--')) throw Error('Indica el identificador del contenido después de --oa.');
+    }
     else if (a === '--salida') args.salida = argv[++i] ?? null;
     else if (a === '--canal') args.canal = argv[++i] ?? CANAL_OFICIAL;
     else if (!a.startsWith('--') && !args.lotePath) args.lotePath = a;
@@ -165,8 +187,10 @@ function registrarEnlaceEnLote(lotePath, oa, tipo, url, exec = execFileSync) {
   exec(process.execPath, [PREPARAR_SCRIPT, lotePath, '--enlace', oa, tipo, url], { stdio: 'inherit' });
 }
 
-function refrescarPreparacion(lotePath, salidaDir, exec = execFileSync) {
-  exec(process.execPath, [PREPARAR_SCRIPT, lotePath, salidaDir], { stdio: 'inherit' });
+function refrescarPreparacion(lotePath, salidaDir, exec = execFileSync, oa) {
+  const args = [PREPARAR_SCRIPT, lotePath, salidaDir];
+  if (oa) args.push('--oa', oa);
+  exec(process.execPath, args, { stdio: 'inherit' });
 }
 
 export async function ejecutarSubidaYouTube({
@@ -187,12 +211,12 @@ export async function ejecutarSubidaYouTube({
   const salidaDir = resolverDirectorioSalida(absLote, salida);
   const registroPath = path.join(salidaDir, 'registro.json');
 
-  if (!existsSync(registroPath)) {
-    console.log(`Generando registro del lote en ${salidaDir}...`);
-    refrescarPreparacion(absLote, salidaDir, execFn);
+  const lote = JSON.parse(readFileSync(absLote, 'utf8'));
+  if (!existsSync(registroPath) || lote.paquete === PAQUETE_CONTENIDO) {
+    console.log(`Preparando registro del lote en ${salidaDir}...`);
+    refrescarPreparacion(absLote, salidaDir, execFn, oa);
   }
 
-  const lote = JSON.parse(readFileSync(absLote, 'utf8'));
   const registro = JSON.parse(readFileSync(registroPath, 'utf8'));
   const plan = construirPlanYouTube({ lote, registro, oaFiltro: oa, canal });
 
@@ -245,7 +269,7 @@ export async function ejecutarSubidaYouTube({
         }
         if (evento.ok && evento.oa && evento.tipo && evento.url) {
           const urlNorm = normalizarUrlYouTube(evento.url);
-          if (!urlNorm) {
+          if (!urlNorm || (lote.paquete === PAQUETE_CONTENIDO && /\/shorts\//i.test(evento.url))) {
             fallos.push({ ...evento, motivo: `URL inválida devuelta por YouTube: ${evento.url}` });
             return;
           }
@@ -265,7 +289,7 @@ export async function ejecutarSubidaYouTube({
     });
 
     if (subidos.length > 0) {
-      refrescarPreparacion(absLote, salidaDir, execFn);
+      refrescarPreparacion(absLote, salidaDir, execFn, oa);
     }
 
     console.log(`\nResumen YouTube (@barkleyonline1 · Oculto): ${subidos.length} subido(s), ${fallos.length} fallo(s).`);

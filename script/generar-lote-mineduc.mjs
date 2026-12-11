@@ -2,6 +2,8 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parseArgs } from 'node:util';
+import { tsImport } from 'tsx/esm/api';
+import { PAQUETE_CONTENIDO, paginasContenido } from './fabrica-contenido.mjs';
 
 // Genera un lote JSON listo para `node script/fabrica.mjs <lote.json> --aplicar` usando solo
 // los textos escolares oficiales MINEDUC registrados en `client/src/data/libros-mineduc/<curso>.json`.
@@ -60,7 +62,7 @@ function partirTitulo(texto) {
     }
   }
   if (actual) lineas.push(actual);
-  return lineas.slice(0, 3);
+  return lineas.length > 3 ? [...lineas.slice(0, 2), lineas.slice(2).join(' ')] : lineas;
 }
 
 const { values: op, positionals } = parseArgs({
@@ -94,22 +96,59 @@ if (!librosAsig.length) {
   process.exit(1);
 }
 
-const rutaSalida = path.resolve(op.salida ?? path.join('media-vortice', `lote-mineduc-${curso}-${asigSlug}.json`));
+const modulo = Number(op.modulo ?? 1);
+if (!Number.isSafeInteger(modulo) || modulo < 1) throw Error('--modulo debe ser un entero positivo.');
+const rutaSalida = path.resolve(op.salida ?? path.join('media-vortice', `lote-mineduc-${curso}-${asigSlug}-m${modulo}.json`));
 const previo = existsSync(rutaSalida) ? JSON.parse(readFileSync(rutaSalida, 'utf8')) : null;
-const recursosPrevios = new Map((previo?.objetivos ?? []).map(o => [o.id, o.recursos ?? {}]));
+if (previo && (previo.paquete !== PAQUETE_CONTENIDO || previo.modulo !== modulo)) {
+  throw Error(`Ya existe un lote de otro paquete o módulo en ${rutaSalida}. Indica otra ruta con --salida.`);
+}
+const objetivosPrevios = new Map((previo?.objetivos ?? []).map(oa => [oa.id, oa]));
+const mallas = JSON.parse(readFileSync(path.join(repo, 'client/src/data/mallas/mallas-12-cursos.json'), 'utf8'));
+const idsModulo = new Set((mallas[curso] ?? []).flatMap(asig => asig.oas)
+  .filter(oa => Number(oa.unidad?.match(/^Módulo\s+(\d+)/i)?.[1]) === modulo)
+  .map(oa => oa.oaId));
+
+let leccionesAula;
+if (curso === '5b') {
+  const [piloto, otras] = await Promise.all([
+    tsImport('../server/aulaUniversalCatalogo.ts', import.meta.url),
+    tsImport('../server/catalogo5bOtrasAsignaturas.ts', import.meta.url),
+  ]);
+  leccionesAula = [...piloto.obtenerLeccionesPilotoPublicas(), ...otras.DEFINICIONES_5B_OTRAS_ASIGNATURAS];
+} else {
+  const sufijo = curso.endsWith('b') ? 'Basica' : 'Media';
+  const moduloCatalogo = await tsImport(`../server/catalogo${curso}${sufijo}.ts`, import.meta.url);
+  leccionesAula = moduloCatalogo[`ASIGNATURAS_${curso.toUpperCase()}`].flatMap(asig => asig.lecciones);
+}
+const titulosAula = new Map(leccionesAula.map(o => [o.oaId, o.titulo]));
 
 const objetivos = [];
 for (const libro of librosAsig) {
   for (const [oaId, rango] of Object.entries(libro.oas ?? {})) {
-    // Excluir unidades futuras de Inglés 1B-4B sin lección activa si no están sembradas
-    if (/^ing-[1-4]b-u\d+$/i.test(oaId)) continue;
-    objetivos.push({
+    if (!idsModulo.has(oaId)) continue;
+    const rutaGuia = path.join(repo, 'client/src/data/libros', `${oaId}.json`);
+    const apertura = existsSync(rutaGuia) && JSON.parse(readFileSync(rutaGuia, 'utf8')).paginas[0]?.bloques?.find(b => b.tipo === 'apertura');
+    const anterior = objetivosPrevios.get(oaId);
+    const tituloContenido = anterior?.tituloContenido ?? titulosAula.get(oaId) ?? (apertura?.titulo || rango.leccion.replace(/^(?:Lección|Lesson|Capítulo)\s+\d+\s*[·:–—-]\s*/i, ''));
+    const fuenteMineduc = { libro: libro.titulo, codigo: libro.codigoMineduc, desde: rango.desde, hasta: rango.hasta };
+    if (anterior && Object.keys(anterior.recursos ?? {}).length &&
+        Object.keys(fuenteMineduc).some(k => anterior.fuenteMineduc?.[k] !== fuenteMineduc[k])) {
+      throw Error(`${oaId}: cambió el tramo MINEDUC del lote previo. Usa otra ruta para preparar las piezas con las páginas vigentes.`);
+    }
+    const objetivo = {
+      ...anterior,
       id: oaId,
-      titulo: partirTitulo(rango.leccion),
-      recursos: recursosPrevios.get(oaId) ?? {},
-    });
+      titulo: partirTitulo(tituloContenido),
+      tituloContenido,
+      fuenteMineduc,
+      recursos: anterior?.recursos ?? {},
+    };
+    paginasContenido(objetivo);
+    objetivos.push(objetivo);
   }
 }
+if (!objetivos.length) throw Error(`No hay contenidos con páginas MINEDUC para el Módulo ${modulo} en ${curso} · ${asigSlug}.`);
 
 const nombreAsignatura =
   asigSlug === 'lenguaje' && ['7b', '8b', '1m', '2m', '3m', '4m'].includes(curso)
@@ -119,16 +158,17 @@ const nombreAsignatura =
       : NOMBRES_ASIGNATURA[asigSlug] ?? asigSlug;
 
 const lote = {
+  ...previo,
   fuente: 'mineduc',
-  paquete: 'completo',
+  paquete: PAQUETE_CONTENIDO,
   curso: NOMBRES_CURSO[curso] ?? curso,
   asignatura: nombreAsignatura,
-  modulo: op.modulo ? Number(op.modulo) || op.modulo : 1,
+  modulo,
   objetivos,
 };
 
 mkdirSync(path.dirname(rutaSalida), { recursive: true });
 writeFileSync(rutaSalida, `${JSON.stringify(lote, null, 2)}\n`);
-console.log(`Lote MINEDUC generado: ${rutaSalida} (${objetivos.length} OAs de ${lote.asignatura} · ${lote.curso})`);
+console.log(`Lote MINEDUC generado: ${rutaSalida} (${objetivos.length} contenidos de ${lote.asignatura} · ${lote.curso})`);
 console.log(`Prueba en seco: node script/fabrica.mjs ${path.relative(process.cwd(), rutaSalida)}`);
 console.log(`Ejecución real: node script/fabrica.mjs ${path.relative(process.cwd(), rutaSalida)} --aplicar`);

@@ -1,5 +1,6 @@
 # Memoria técnica viva de Vórtice
 
+- 2026-12-11: paquete MINEDUC de Vórtice por módulo y contenido, con 2 videos horizontales, 1 podcast y 2 infografías. Procedimiento y reanudación en [Fábrica Multimedia](piloto/flujo-multimedia.txt).
 **Actualizar al cerrar cada tarea importante. Es la única fuente del estado actual.** (El `HANDOFF.md` del 2026-11-21 es histórico.) Última actualización: 2026-11-30.
 
 ## Estado actual · 2026-11-30
