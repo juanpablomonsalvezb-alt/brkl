@@ -415,3 +415,14 @@ test('publicador conserva el corte de cinco piezas y exige ambas infografías pa
   guardarRegistro();
   assert.match(publicar().stderr, /páginas MINEDUC incorrectas en infografia2/);
 });
+
+test('corte de videos: cae en un cambio de tema y cubre el tramo completo', async () => {
+  const { cortePorTema, paginasContenido } = await import('./fabrica-contenido.mjs');
+  const subtemas = [{ titulo: 'A', pagina: 10 }, { titulo: 'B', pagina: 14 }, { titulo: 'Síntesis de unidad', pagina: 18 }];
+  assert.deepEqual(cortePorTema({ desde: 10, hasta: 19, subtemas }), [[10, 13], [14, 19]]);
+  // sin subtemas útiles o corte muy desbalanceado: mitad de páginas
+  assert.equal(cortePorTema({ desde: 10, hasta: 19, subtemas: [{ titulo: 'A', pagina: 10 }] }), null);
+  assert.equal(cortePorTema({ desde: 10, hasta: 29, subtemas: [{ titulo: 'B', pagina: 11 }] }), null);
+  const oa = { id: 'x-1', fuenteMineduc: { libro: 'L', codigo: 'C', desde: 10, hasta: 19 }, cortesVideo: cortePorTema({ desde: 10, hasta: 19, subtemas }) };
+  assert.deepEqual(paginasContenido(oa).v2, [14, 19]);
+});

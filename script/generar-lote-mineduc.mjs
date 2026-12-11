@@ -3,7 +3,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parseArgs } from 'node:util';
 import { tsImport } from 'tsx/esm/api';
-import { PAQUETE_CONTENIDO, paginasContenido } from './fabrica-contenido.mjs';
+import { PAQUETE_CONTENIDO, cortePorTema, paginasContenido } from './fabrica-contenido.mjs';
 
 // Genera un lote JSON listo para `node script/fabrica.mjs <lote.json> --aplicar` usando solo
 // los textos escolares oficiales MINEDUC registrados en `client/src/data/libros-mineduc/<curso>.json`.
@@ -144,6 +144,9 @@ for (const libro of librosAsig) {
       fuenteMineduc,
       recursos: anterior?.recursos ?? {},
     };
+    // Piezas ya generadas conservan su corte; los contenidos nuevos cortan en un cambio de tema.
+    const corte = anterior?.cortesVideo ?? cortePorTema({ ...fuenteMineduc, subtemas: rango.subtemas });
+    if (corte) objetivo.cortesVideo = corte;
     paginasContenido(objetivo);
     objetivos.push(objetivo);
   }
