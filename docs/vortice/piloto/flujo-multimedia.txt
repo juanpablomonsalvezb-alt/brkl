@@ -39,8 +39,9 @@ Preparar y publicar
 
    La Fábrica recorta los PDF con qpdf, prepara las peticiones de NotebookLM,
    guarda los IDs de las piezas programadas y descarga los resultados. Repetir
-   el comando permite retomar el estado. Si devuelve 75, continuar cuando se
-   restablezca el cupo diario de NotebookLM.
+   el comando permite retomar el estado. El paquete contenido consulta el cupo
+   vigente de NotebookLM y recupera las piezas aceptadas durante una pausa.
+   La salida 75 indica que hay piezas por retomar.
 
 3. Verificar la sesión de YouTube del canal oficial @barkleyonline1:
 
@@ -54,6 +55,10 @@ Preparar y publicar
    ejecutar la cadena completa:
 
    npm run fabrica:auto -- <lote.json> [--oa <id>] --aplicar
+
+   Para esperar una renovación del cupo y reanudar en el mismo proceso,
+   agregar --esperar-cuota. La subida automática usa la sesión del perfil
+   dedicado de YouTube configurada con npm run youtube:login.
 
    El pipeline genera y prepara, registra los enlaces de YouTube y publica
    las infografías en R2 y las cinco piezas juntas en Vórtice. --oa limita

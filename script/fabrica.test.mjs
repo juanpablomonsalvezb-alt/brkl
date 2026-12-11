@@ -275,7 +275,7 @@ test('paquete completo MINEDUC: genera 2 videos verticales + 1 podcast + 3 infog
   assert.deepEqual(Object.keys(loteFinal.objetivos[0].recursos).sort(), ['infografia1', 'infografia2', 'infografia3', 'podcast', 'video1', 'video2']);
 });
 
-test('paquete contenido usa tres fuentes, dos videos exploradores horizontales y dos infografías', () => {
+function escenarioContenido() {
   const e = escenario(['cie-8b-oa2']);
   const pdf = path.join(e.dir, 'CNASM26E8B.pdf');
   writeFileSync(pdf, '%PDF-1.4\ntexto simulado\n');
@@ -293,7 +293,12 @@ test('paquete contenido usa tres fuentes, dos videos exploradores horizontales y
   };
   const lotePath = path.join(e.dir, 'lote-x.json');
   writeFileSync(lotePath, JSON.stringify({ ...e.lote(), fuente: 'mineduc', paquete: 'contenido', objetivos: [objetivo] }));
+  const estado = path.join(e.dir, 'lote-x/fabrica-estado.json');
+  return { ...e, estado: () => JSON.parse(readFileSync(estado, 'utf8')), rutaEstado: estado };
+}
 
+test('paquete contenido usa tres fuentes, dos videos explicativos horizontales y dos infografías', () => {
+  const e = escenarioContenido();
   const seco = e.correr([]);
   assert.equal(seco.status, 0, seco.stderr);
   assert.match(seco.stdout, /video1\(pp\.52-58→PDF 54-60\)/);
@@ -320,6 +325,58 @@ test('paquete contenido usa tres fuentes, dos videos exploradores horizontales y
   assert.deepEqual(Object.keys(e.lote().objetivos[0].recursos), ['video1', 'video2', 'podcast', 'infografia1', 'infografia2']);
   assert.equal(e.correr().status, 0);
   assert.deepEqual(e.llamadas(), llamadas);
+});
+
+test('cuota por categoría no bloquea las otras piezas y se reevalúa el mismo día', () => {
+  const e = escenarioContenido();
+  const r = e.correr(undefined, { FALSA_CATEGORIA_BLOQUEADA: 'video_overview' });
+  assert.equal(r.status, 75, r.stderr);
+  assert.ok(Date.parse(e.estado().proximoReintento) > Date.now());
+  assert.ok(e.llamadas().some(a => a.join(' ') === 'usage --categories --json'));
+  assert.deepEqual(e.llamadas().filter(a => a[0] === 'generate').map(a => a[1]), ['audio', 'infographic', 'infographic']);
+
+  const reanudado = e.correr();
+  assert.equal(reanudado.status, 0, reanudado.stderr);
+  assert.deepEqual(e.llamadas().filter(a => a[0] === 'generate').map(a => a[1]),
+    ['audio', 'infographic', 'infographic', 'video', 'video']);
+  assert.equal(e.estado().proximoReintento, null);
+});
+
+test('recupera y descarga un video aceptado cuando la respuesta de generación indica cuota', () => {
+  const e = escenarioContenido();
+  const r = e.correr(undefined, { FALSO_CUPO_ACEPTADO: '1' });
+  assert.equal(r.status, 75, r.stderr);
+  const primero = e.estado().oas['cie-8b-oa2'].piezas.video1;
+  assert.equal(primero.estado, 'descargada');
+  assert.equal(primero.tareaId, 'tarea-video-1');
+  assert.match(r.stdout, /video1 recuperada/);
+  assert.ok(e.lote().objetivos[0].recursos.video1.archivo);
+  assert.ok(!e.lote().objetivos[0].recursos.video2);
+
+  const reanudado = e.correr();
+  assert.equal(reanudado.status, 0, reanudado.stderr);
+  assert.equal(e.estado().oas['cie-8b-oa2'].piezas.video1.tareaId, primero.tareaId);
+  assert.equal(e.llamadas().filter(a => a[0] === 'generate' && a.some(x => x.endsWith('/prompt-video1.txt'))).length, 1);
+});
+
+test('solicitud interrumpida requiere confirmar el reintento si NotebookLM no muestra un artefacto', () => {
+  const e = escenarioContenido();
+  const generado = e.correr(['--aplicar', '--sin-preparar', '--tipos', 'podcast']);
+  assert.equal(generado.status, 0, generado.stderr);
+  const estado = e.estado();
+  estado.oas['cie-8b-oa2'].piezas.video1 = {
+    estado: 'solicitando', idsPrevios: [], solicitadaEn: '2000-01-01T00:00:00Z', reintentarDesde: null,
+  };
+  writeFileSync(e.rutaEstado, JSON.stringify(estado));
+  const args = ['--aplicar', '--sin-preparar', '--tipos', 'video1'];
+  const pendiente = e.correr(args);
+  assert.equal(pendiente.status, 1);
+  assert.match(pendiente.stderr, /aceptación incierta/);
+  assert.equal(e.llamadas().filter(a => a[0] === 'generate').length, 1);
+
+  const reintentado = e.correr([...args, '--reintentar', 'cie-8b-oa2:video1']);
+  assert.equal(reintentado.status, 0, reintentado.stderr);
+  assert.equal(e.estado().oas['cie-8b-oa2'].piezas.video1.estado, 'descargada');
 });
 
 test('publicador conserva el corte de cinco piezas y exige ambas infografías para un contenido seleccionado', () => {
