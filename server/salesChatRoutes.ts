@@ -99,12 +99,7 @@ El año de preparación va de marzo a octubre, cuando se rinden los Exámenes Li
 Cupos limitados para el ciclo académico 2027 — actualmente NO hay matrícula disponible para el año en
 curso, solo reserva de cupo (sin pago) para 2027.
 
-=== MODALIDAD DE ADULTOS (18 años o más) ===
-Se organiza en niveles agrupados, no año por año: Educación Básica de Adultos (3 niveles, equivale a
-1°-8° básico) y Educación Media de Adultos (2 niveles: 1°-2° medio y 3°-4° medio).
-Precio: ${PRECIOS.adultos}/mes, o ${PRECIOS.adultosAnual} pago único anual (${PRECIOS.descuentoAdultos} descuento, ahorra ${PRECIOS.adultosAhorroAnual}).
-Requisito: 18 años o más y haber completado el nivel anterior al que se desea validar.
-La licencia obtenida es la misma que entrega un colegio tradicional, sirve para postular a la PAES.
+La oferta se limita a 1° básico a 4° medio. No ofrecemos validación para adultos. Si consultan por ella, acláralo sin cotizar ni ofrecer inscripción.
 
 === DIFERENCIA CLAVE ===
 Umbral™ bloquea contenido (exige dominio real). Brújula™ no bloquea nada, solo sugiere ritmo.
@@ -132,7 +127,7 @@ const TOOLS = [
         properties: {
           nombre: { type: "string", description: "Nombre de la persona interesada" },
           email: { type: "string", description: "Correo electrónico de la persona interesada" },
-          nivel: { type: "string", description: "Nivel o modalidad de interés si se mencionó (ej: '7° básico', 'adultos', 'no especificado')" },
+          nivel: { type: "string", description: "Nivel o modalidad de interés si se mencionó (ej: '7° básico', 'no especificado')" },
         },
         required: ["nombre", "email"],
       },

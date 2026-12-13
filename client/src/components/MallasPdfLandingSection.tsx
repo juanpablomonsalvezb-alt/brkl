@@ -125,7 +125,7 @@ export default function MallasPdfLandingSection() {
                 fontWeight: 700,
                 letterSpacing: "0.14em",
                 textTransform: "uppercase",
-                color: "#9a6f12",
+                color: "#175887",
               }}
             >
               Planificación Anual · Admisión 2027
@@ -177,7 +177,7 @@ export default function MallasPdfLandingSection() {
               fontWeight: 700,
               letterSpacing: "0.14em",
               textTransform: "uppercase",
-              color: "#9a6f12",
+              color: "#175887",
             }}
           >
             Enseñanza Básica (1.º a 8.º Básico)
@@ -203,7 +203,7 @@ export default function MallasPdfLandingSection() {
               fontWeight: 700,
               letterSpacing: "0.14em",
               textTransform: "uppercase",
-              color: "#9a6f12",
+              color: "#175887",
             }}
           >
             Enseñanza Media (1.º a 4.º Medio)

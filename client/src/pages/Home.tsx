@@ -1,16 +1,5 @@
-/**
- * Clon estructural + visual de https://www.isb.be/ (International School of Brussels).
- * Colores EXACTOS extraídos del CSS fuente real (main.css, tema Finalsite default_25):
- * navy #003366, rojo #FF3D37, dorado #FFC548, morado #861fce, verde #00b273, rosa #fe76b4.
- * Los íconos decorativos reales usan fuentes propietarias (bpa-font-icons / IcoMoon,
- * licenciadas a Finalsite) — no se pueden copiar. Se reemplazan por formas SVG
- * equivalentes (círculo, triángulo, estrella, corazón, flor, flecha) en los mismos
- * colores y misma posición/tamaño relativo — mismo lenguaje visual, sin robar el asset.
- * Estructura real: header con logo cuadrado + menú hamburguesa, hero full-bleed con
- * columna de formas decorativas a la derecha, intro con palabras+forma inline,
- * panel "Cuatro pilares" con bloque de color sólido + foto, fact-boxes negros con
- * glifo grande de color, programa highlights, footer navy con formas orgánicas.
- */
+import { CabeceraInstituto, InicioInstituto } from "@/components/Instituto";
+import { BarkleyPortada, type AccionPortada } from "@/components/BarkleyPortada";
 import { PRECIOS, matriculaGratisVigente } from "@shared/precios";
 import BloqueValor from "@/components/BloqueValor";
 import { useState, useEffect, useRef, lazy, Suspense } from "react";
@@ -133,7 +122,7 @@ export function IaBarkleyChatWidget({ script = IA_BARKLEY_SCRIPT, width = 440 }:
 
   const Bubble = ({ role, text }: { role: "student" | "ia"; text: string }) =>
     role === "student" ? (
-      <div style={{ alignSelf: "flex-end", maxWidth: "82%", width: "fit-content", background: GOLD, color: NAVY, borderRadius: "14px 14px 3px 14px", padding: "10px 14px", fontSize: 14, fontWeight: 600, wordBreak: "break-word", whiteSpace: "pre-wrap" }}>
+      <div style={{ alignSelf: "flex-end", maxWidth: "82%", width: "fit-content", background: CELESTE, color: NAVY, borderRadius: "14px 14px 3px 14px", padding: "10px 14px", fontSize: 14, fontWeight: 600, wordBreak: "break-word", whiteSpace: "pre-wrap" }}>
         {text}
       </div>
     ) : (
@@ -151,7 +140,7 @@ export function IaBarkleyChatWidget({ script = IA_BARKLEY_SCRIPT, width = 440 }:
       style={{ width: "100%", maxWidth: width, minWidth: 0, boxSizing: "border-box", background: "#fff", borderRadius: 20, boxShadow: "0 24px 60px rgba(0,0,0,0.35)", overflow: "hidden" }}
     >
       <div style={{ background: NAVY, padding: "14px 18px", display: "flex", alignItems: "center", gap: 10 }}>
-        <div style={{ width: 34, height: 34, borderRadius: "50%", background: GOLD, display: "flex", alignItems: "center", justifyContent: "center", fontWeight: 800, color: NAVY, fontSize: 14, flexShrink: 0 }}>IA</div>
+        <div style={{ width: 34, height: 34, borderRadius: "50%", background: CELESTE, display: "flex", alignItems: "center", justifyContent: "center", fontWeight: 800, color: NAVY, fontSize: 14, flexShrink: 0 }}>IA</div>
         <div>
           <p style={{ color: "#fff", fontWeight: 700, fontSize: 14, margin: 0 }}>IA Barkley</p>
           <p style={{ color: "#8fb0d9", fontSize: 11, margin: 0, display: "flex", alignItems: "center", gap: 5 }}>
@@ -181,10 +170,10 @@ function IaBarkleyDemo() {
 
 const NAVY = "#003366";
 const RED = "#FF3D37";
-const GOLD = "#FFC548";
+const CELESTE = "#a7dcff";
 const PURPLE = "#861fce";
 const GREEN = "#00b273";
-const PINK = "#fe76b4";
+const SKY = "#78b8e2";
 const TEXT = "#3a4656";
 const FONT = "'Instrument Sans', system-ui, sans-serif";
 // Azul apagado real usado en titulares grandes e intro (no el navy puro de marca)
@@ -193,7 +182,7 @@ const SLATE = "#5b7ba3";
 const BLOCK_BLUE = "#4a7be0";
 const PURPLE_PANEL = "#861fce"; // morado saturado real del panel "Latest News" (medido en vivo)
 const NAVY_DEEP = "#00264d"; // navy profundo: reemplaza a los casi negros
-const GOLD_DARK = "#9a6f12"; // dorado oscuro para kickers sobre fondo claro (AA sobre blanco)
+const AZUL_TEXTO = "#175887"; // azul profundo para kickers sobre fondo claro (AA sobre blanco)
 const MIST = "#f4f6f9"; // único fondo claro alterno (el otro es blanco)
 const LINE = "#e3e8ef";
 const SERIF = "'Newsreader', Georgia, serif";
@@ -229,13 +218,6 @@ function ShapeFastForward({ color, size = 40 }: { color: string; size?: number }
 }
 const SHAPES = [ShapeCircle, ShapeTriangle, ShapeStar, ShapeHeart, ShapeFlower, ShapeArrow];
 
-const HERO_PHOTO = "/images/hero-estudiante.webp";
-
-// Solo Básica y Media en el módulo de niveles del home — Validación de Adultos existe como
-// producto pero no se anuncia con el mismo peso: mezclarlo en primer scroll con el mismo tamaño
-// que Básica/Media puede leerse como "colegio remedial" a ojos de un apoderado buscando algo
-// aspiracional para su hijo. Los competidores (Colegio Online LAT, Instituto Virtual de Chile)
-// separan la marca de adultos de la marca K-12 por la misma razón.
 const NIVELES = [
   { title: "Enseñanza Básica", sub: "1° a 4° Básico", img: "/images/camino-basica-1-4.webp", href: "/plataforma/basica-1-4" },
   { title: "Enseñanza Básica", sub: "5° a 8° Básico", img: "/images/camino-basica-5-8.webp", href: "/plataforma/basica-5-8" },
@@ -271,24 +253,24 @@ interface Faq { id: string; question: string; answer: string; sortOrder: number;
 function AdmisionSection({ anchorId }: { anchorId?: string }) {
   return (
     <section id={anchorId} data-admision style={{ background: NAVY, position: "relative", overflow: "hidden", padding: SEC_PAD, borderTop: "1px solid rgba(255,255,255,.08)" }}>
-      <div style={{ position: "absolute", top: -60, right: -60, opacity: 0.12 }}><ShapeFlower color="#FFC548" size={220} /></div>
+      <div style={{ position: "absolute", top: -60, right: -60, opacity: 0.12 }}><ShapeFlower color="#a7dcff" size={220} /></div>
       <div style={{ maxWidth: 1180, margin: "0 auto", position: "relative", display: "flex", flexWrap: "wrap", gap: 44, alignItems: "center" }}>
         <div style={{ flex: "1 1 380px", minWidth: 280 }}>
-          <span style={{ display: "inline-block", background: GOLD, color: NAVY, fontSize: 13, fontWeight: 700, letterSpacing: "0.14em", textTransform: "uppercase", padding: "7px 18px", borderRadius: 999, marginBottom: 20 }}>
+          <span style={{ display: "inline-block", background: CELESTE, color: NAVY, fontSize: 13, fontWeight: 700, letterSpacing: "0.14em", textTransform: "uppercase", padding: "7px 18px", borderRadius: 999, marginBottom: 20 }}>
             Admisión 2027
           </span>
           <h2 style={{ ...H2S, color: "#fff", margin: "0 0 16px" }}>
             Inscríbete ahora.
           </h2>
           <p style={{ fontSize: "clamp(18px,2.4vw,23px)", fontWeight: 600, color: "rgba(255,255,255,.88)", margin: "0 0 6px", lineHeight: 1.4 }}>
-            Sin compromiso, sin costo hoy — <span style={{ color: GOLD }}>pagas a partir de enero 2027</span>.
+            Sin compromiso, sin costo hoy — <span style={{ color: CELESTE }}>pagas a partir de enero 2027</span>.
           </p>
           <p style={{ fontSize: 16, color: "rgba(255,255,255,.78)", margin: 0, lineHeight: 1.6 }}>Cupos limitados para el año académico 2027. No hay matrícula disponible para el año en curso.</p>
-          <a href="/neurodivergentes" style={{ display: "inline-flex", alignItems: "center", gap: 8, marginTop: 22, color: GOLD, fontWeight: 700, fontSize: 15, textDecoration: "underline", textUnderlineOffset: 4 }}>
+          <a href="/neurodivergentes" style={{ display: "inline-flex", alignItems: "center", gap: 8, marginTop: 22, color: CELESTE, fontWeight: 700, fontSize: 15, textDecoration: "underline", textUnderlineOffset: 4 }}>
             ¿Tu hijo tiene TEA, dislexia o TDAH? Mira cómo trabajamos <ArrowUpRight size={16} />
           </a>
         </div>
-        <div style={{ flex: "1 1 460px", minWidth: 300, maxWidth: 560, background: "#fff", borderRadius: 16, padding: "44px 40px", boxShadow: "0 32px 80px rgba(0,0,0,0.35)", border: `1px solid rgba(255,255,255,0.08)` }}>
+        <div style={{ flex: "1 1 460px", minWidth: "min(300px,100%)", maxWidth: 560, background: "#fff", borderRadius: 16, padding: "44px 40px", boxShadow: "0 32px 80px rgba(0,0,0,0.35)", border: `1px solid rgba(255,255,255,0.08)` }}>
           <InscripcionForm />
         </div>
       </div>
@@ -323,7 +305,7 @@ function ConsultaSection() {
           <h2 style={{ ...H2S, color: NAVY, margin: "0 0 14px" }}>¿Tienes una pregunta?</h2>
           <p style={{ fontSize: 18, lineHeight: 1.6, color: TEXT, margin: 0 }}>Escríbenos sin compromiso. Esto es solo una consulta: no te inscribe en Barkley.</p>
         </div>
-        <div style={{ flex: "1 1 460px", minWidth: 300, maxWidth: 560, background: "#fff", borderRadius: 16, padding: "36px 32px", border: `1px solid ${LINE}`, boxShadow: "0 1px 2px rgba(0,38,77,.04), 0 8px 24px rgba(0,38,77,.06)" }}>
+        <div style={{ flex: "1 1 460px", minWidth: "min(300px,100%)", maxWidth: 560, background: "#fff", borderRadius: 16, padding: "36px 32px", border: `1px solid ${LINE}`, boxShadow: "0 1px 2px rgba(0,38,77,.04), 0 8px 24px rgba(0,38,77,.06)" }}>
           {st === "ok" ? (
             <div style={{ display: "flex", flexDirection: "column", gap: 12, padding: "24px 0" }}>
               <Check style={{ width: 32, height: 32, color: NAVY }} />
@@ -336,7 +318,7 @@ function ConsultaSection() {
               <input type="email" value={f.email} onChange={(e) => setF({ ...f, email: e.target.value })} placeholder="Correo electrónico" aria-label="Correo electrónico" maxLength={200} style={inp} data-testid="consulta-email" />
               <select value={f.level} onChange={(e) => setF({ ...f, level: e.target.value })} aria-label="Curso" style={{ ...inp, cursor: "pointer" }} data-testid="consulta-level">
                 <option value="">Curso (opcional)</option>
-                {["1° Básico","2° Básico","3° Básico","4° Básico","5° Básico","6° Básico","7° Básico","8° Básico","1° Medio","2° Medio","3° Medio","4° Medio","Validación adulto"].map((l) => <option key={l} value={l}>{l}</option>)}
+                {["1° Básico","2° Básico","3° Básico","4° Básico","5° Básico","6° Básico","7° Básico","8° Básico","1° Medio","2° Medio","3° Medio","4° Medio"].map((l) => <option key={l} value={l}>{l}</option>)}
               </select>
               <textarea value={f.message} onChange={(e) => setF({ ...f, message: e.target.value })} placeholder="Tu consulta" aria-label="Tu consulta" rows={4} maxLength={2000} style={{ ...inp, resize: "vertical" }} data-testid="consulta-message" />
               {st === "error" && <p role="alert" style={{ color: RED, fontSize: 14, margin: 0 }}>{err}</p>}
@@ -357,7 +339,7 @@ function ConsultaSection() {
  * consentimiento. Si la medición falla, no pasa nada — nunca debe romper el
  * formulario, que es lo único que de verdad importa acá.
  */
-function medir(step: "llega_pagina" | "ve_formulario" | "empieza_formulario" | "envia_formulario" | "reaccion_like" | "reaccion_dislike") {
+function medir(step: AccionPortada | "llega_pagina" | "ve_formulario" | "empieza_formulario" | "envia_formulario" | "reaccion_like" | "reaccion_dislike") {
   try {
     let sid = sessionStorage.getItem("bk_sid");
     if (!sid) {
@@ -509,7 +491,7 @@ function InscripcionForm() {
           {stepId === "level" && (
             <select autoFocus value={level} onChange={e=>setLevel(e.target.value)} style={{ ...inp, cursor: "pointer" }} data-testid="select-level">
               <option value="">Selecciona un nivel</option>
-              {["1° Básico","2° Básico","3° Básico","4° Básico","5° Básico","6° Básico","7° Básico","8° Básico","1° Medio","2° Medio","3° Medio","4° Medio","Validación adulto"].map(l=><option key={l} value={l}>{l}</option>)}
+              {["1° Básico","2° Básico","3° Básico","4° Básico","5° Básico","6° Básico","7° Básico","8° Básico","1° Medio","2° Medio","3° Medio","4° Medio"].map(l=><option key={l} value={l}>{l}</option>)}
             </select>
           )}
           {stepId === "learningProfile" && (
@@ -524,7 +506,7 @@ function InscripcionForm() {
           )}
           {stepId === "confirmYear" && (
             <div style={{ display: "flex", flexDirection: "column", gap: 14 }}>
-              <div style={{ background: "#fff8ea", border: `1px solid ${GOLD}`, borderRadius: 10, padding: "16px 18px" }}>
+              <div style={{ background: "#eef6fc", border: `1px solid ${CELESTE}`, borderRadius: 10, padding: "16px 18px" }}>
                 <p style={{ margin: 0, fontSize: 15, fontWeight: 700, color: NAVY }}>Cupos disponibles solo para Admisión 2027.</p>
                 <p style={{ margin: "6px 0 0", fontSize: 14, color: TEXT }}>No hay matrícula disponible para el año en curso (2026). Esta postulación reserva un cupo para el ciclo académico que comienza en 2027.</p>
               </div>
@@ -556,7 +538,7 @@ function InscripcionForm() {
           type="button"
           onClick={goNext}
           disabled={st==="loading" || !requiredOk}
-          style={{ display: "inline-flex", alignItems: "center", justifyContent: "center", gap: 8, fontSize: 16, fontWeight: 700, background: GOLD, color: NAVY, border: "none", borderRadius: 999, padding: "14px 28px", cursor: requiredOk ? "pointer" : "not-allowed", fontFamily: FONT, opacity: (st==="loading" || !requiredOk) ? 0.5 : 1 }}
+          style={{ display: "inline-flex", alignItems: "center", justifyContent: "center", gap: 8, fontSize: 16, fontWeight: 700, background: CELESTE, color: NAVY, border: "none", borderRadius: 999, padding: "14px 28px", cursor: requiredOk ? "pointer" : "not-allowed", fontFamily: FONT, opacity: (st==="loading" || !requiredOk) ? 0.5 : 1 }}
         >
           {st==="loading" ? <Loader2 style={{ width: 18, height: 18 }} className="animate-spin" /> : isLast ? <>Quiero inscribirme <ArrowUpRight style={{ width: 18, height: 18 }} /></> : <>Siguiente <ArrowUpRight style={{ width: 18, height: 18 }} /></>}
         </button>
@@ -695,7 +677,7 @@ const METODO_HERRAMIENTAS = [
     name: "Umbral™",
     role: "Entender antes de seguir",
     text: "Practicas hasta sentirte seguro. Con 70% o más, se abre la unidad que viene.",
-    color: "#edaa2f",
+    color: "#377fae",
     href: "/como-funciona-umbral/",
   },
   {
@@ -723,18 +705,18 @@ function MetodoModule() {
         <Reveal>
           <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 380px), 1fr))", gap: "clamp(32px,6vw,82px)", alignItems: "center", marginBottom: 64 }}>
             <div>
-              <p style={{ color: GOLD_DARK, fontSize: 13, fontWeight: 700, letterSpacing: "0.14em", textTransform: "uppercase", margin: "0 0 16px" }}>Nuestro método · lo que nos hace distintos</p>
+              <p style={{ color: AZUL_TEXTO, fontSize: 13, fontWeight: 700, letterSpacing: "0.14em", textTransform: "uppercase", margin: "0 0 16px" }}>Nuestro método · lo que nos hace distintos</p>
               <h2 style={{ ...H2S, maxWidth: 590, color: NAVY, margin: "0 0 22px" }}>
-                Aprender a tu ritmo se siente distinto.
+                Qué ocurre cuando una lección cuesta más de lo previsto
               </h2>
               <p style={{ maxWidth: 540, fontSize: 18, lineHeight: 1.6, color: TEXT, margin: 0 }}>
-                Hay días en que todo fluye. Y otros, en que cuesta. Por eso, en Barkley tienes herramientas para aprender, volver a intentar y sentirte acompañado en el camino.
+                El estudiante puede revisar la explicación y consultar sus dudas. La evaluación de cada contenido indica qué necesita reforzar antes de continuar. La familia puede revisar el avance por asignatura en su portal.
               </p>
             </div>
             <div style={{ position: "relative", maxWidth: 560, width: "100%", justifySelf: "center" }}>
               <img src="/images/metodologia-asincronica.webp" alt="Estudiante aprendiendo desde casa, a su propio ritmo" loading="lazy" style={{ width: "100%", aspectRatio: "1.38", objectFit: "cover", objectPosition: "50% 30%", display: "block", borderRadius: 16 }} />
               <svg viewBox="0 0 150 90" aria-hidden="true" style={{ position: "absolute", width: 118, height: 72, top: -28, right: -24, overflow: "visible" }}>
-                <path d="M18 65c26-43 68-51 112-23" fill="none" stroke="#edaa2f" strokeWidth="4" strokeLinecap="round" strokeDasharray="1 10" />
+                <path d="M18 65c26-43 68-51 112-23" fill="none" stroke="#377fae" strokeWidth="4" strokeLinecap="round" strokeDasharray="1 10" />
                 <path d="m117 31 14 10-17 4" fill="none" stroke="#ed6f55" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" />
                 <path d="m32 12 5 10 11 2-8 7 2 11-10-6-10 6 2-11-8-7 11-2z" fill="#ed6f55" />
               </svg>
@@ -776,7 +758,7 @@ function ResultadosModule() {
       <a href="/examenes-libres-y-resultados" data-testid="modulo-resultados"
         style={{ display: "grid", gap: 28, maxWidth: 1180, margin: "0 auto", textDecoration: "none", gridTemplateColumns: "repeat(auto-fit, minmax(240px, 1fr))", alignItems: "end" }}>
         <div style={{ gridColumn: "1 / -1" }}>
-          <p style={{ fontFamily: FONT, fontSize: 13, fontWeight: 700, letterSpacing: "0.14em", textTransform: "uppercase", color: GOLD, margin: "0 0 8px" }}>Cero sorpresas</p>
+          <p style={{ fontFamily: FONT, fontSize: 13, fontWeight: 700, letterSpacing: "0.14em", textTransform: "uppercase", color: CELESTE, margin: "0 0 8px" }}>Cero sorpresas</p>
           <h2 style={{ fontFamily: "'Newsreader', Georgia, serif", fontSize: "clamp(24px,3.6vw,36px)", fontWeight: 500, color: "#fff", margin: 0, lineHeight: 1.15 }}>Resultados y temario, a la vista</h2>
         </div>
         <div>
@@ -787,7 +769,7 @@ function ResultadosModule() {
           <div style={dato}>100%</div>
           <p style={rotulo}>alineado a los temarios oficiales del MINEDUC, de 1° Básico a 4° Medio.</p>
         </div>
-        <span style={{ fontFamily: FONT, fontWeight: 700, fontSize: 15, color: NAVY, background: GOLD, padding: "13px 20px", borderRadius: 10, justifySelf: "start", minHeight: 46, display: "inline-flex", alignItems: "center" }}>Ver el detalle →</span>
+        <span style={{ fontFamily: FONT, fontWeight: 700, fontSize: 15, color: NAVY, background: CELESTE, padding: "13px 20px", borderRadius: 10, justifySelf: "start", minHeight: 46, display: "inline-flex", alignItems: "center" }}>Ver el detalle →</span>
       </a>
     </section>
   );
@@ -848,7 +830,7 @@ function BarraInscripcion() {
           >
             <MessageCircle style={{ width: 20, height: 20, color: "#fff" }} />
           </button>
-          <a href="#inscripcion" style={{ background: GOLD, color: NAVY, textDecoration: "none", fontWeight: 700, fontSize: 14.5, borderRadius: 999, padding: "12px 18px", whiteSpace: "nowrap", flexShrink: 0 }}>
+          <a href="/admision#inscripcion" style={{ background: CELESTE, color: NAVY, textDecoration: "none", fontWeight: 700, fontSize: 14.5, borderRadius: 999, padding: "12px 18px", whiteSpace: "nowrap", flexShrink: 0 }}>
             Reservar cupo →
           </a>
         </motion.div>
@@ -858,12 +840,13 @@ function BarraInscripcion() {
 }
 
 export default function Home() {
-  useIdioma("es", "/");
+  const ruta = window.location.pathname.replace(/\/$/, "") || "/";
+  useIdioma("es", ruta);
   const [callOpen, setCallOpen] = useState(false);
   const [showBackTop, setShowBackTop] = useState(false);
   // En móvil ya están la barra de reserva y el chat; en escritorio va sobre la burbuja del chat.
   const esMovil = useIsMobile();
-  const { data: faqs } = useQuery<Faq[]>({ queryKey: ["/api/faqs"], staleTime: 5*60*1000 });
+  const { data: faqs } = useQuery<Faq[]>({ queryKey: ["/api/faqs"], enabled: ruta === "/familias", staleTime: 5*60*1000 });
 
   // Botón flotante de volver arriba: aparece tras pasar una pantalla de scroll,
   // visible en toda la página (no solo al llegar al footer) y en cualquier dispositivo.
@@ -897,7 +880,7 @@ export default function Home() {
   return (
     <div className="bk-landing" style={{ backgroundColor: "#fff", color: TEXT, fontFamily: FONT, fontSize: 16, lineHeight: 1.6 }}>
 
-      <ReactionWidget />
+
 
       {/* Organization schema: le da a buscadores e IA una entidad de marca clara
           (nombre, logo) en vez de solo texto — mejora que te citen por nombre. */}
@@ -911,7 +894,7 @@ export default function Home() {
             alternateName: "Barkley",
             url: "https://www.barkleyinstituto.cl/",
             logo: "https://www.barkleyinstituto.cl/og-image.jpg",
-            description: "Colegio 100% online y asíncrono en Chile, de 1° básico a 4° medio, con validación oficial MINEDUC.",
+            description: "Colegio 100% online y asíncrono en Chile, de 1° básico a 4° medio, con preparación para exámenes libres del MINEDUC.",
             address: { "@type": "PostalAddress", addressCountry: "CL" },
             areaServed: { "@type": "Country", name: "Chile" },
             sameAs: [INSTAGRAM_URL, TIKTOK_URL, "https://www.youtube.com/@barkleyonline1"],
@@ -919,7 +902,7 @@ export default function Home() {
         }}
       />
 
-      {faqs && faqs.length > 0 && (
+      {ruta === "/familias" && faqs && faqs.length > 0 && (
         // FAQPage schema: permite a buscadores e IA (ChatGPT, Perplexity, Google AI
         // Overviews) extraer preguntas/respuestas directamente sin tener que
         // interpretar el acordeón visual.
@@ -941,107 +924,9 @@ export default function Home() {
         />
       )}
 
-      <SiteHeader />
+      <CabeceraInstituto ruta={ruta} />
 
-      {/* === HERO — como el real: marco blanco de 15px alrededor, foto a la izquierda,
-          columna derecha con bloque azul (doble triángulo dorado cortado por el borde)
-          y bloque morado saturado (pinwheel rosa), texto de paneles abajo-izquierda === */}
-      <section data-hero="sec" style={{ position: "relative", display: "flex", gap: 15, padding: 15, background: "#fff", height: "min(885px,88vh)", boxSizing: "border-box" }}>
-        {/* Variante móvil del hero. En desktop es foto a la izquierda + columna de
-            paneles de 314px a la derecha; bajo 760px eso deja la foto como una
-            franja inservible, así que se apila: foto vertical grande arriba y los
-            dos accesos como banda horizontal compacta abajo. Va en media query con
-            !important porque el hero está compuesto con estilos inline. */}
-        <style>{`
-          @media (max-width: 760px) {
-            [data-hero="sec"] { flex-direction: column !important; height: auto !important; padding: 10px !important; gap: 10px !important; }
-            [data-hero="foto"] { min-height: 68vh !important; border-radius: 4px; }
-            [data-hero="texto"] { left: 22px !important; right: 22px !important; bottom: 26px !important; }
-            [data-hero="titulo"] { font-size: 37px !important; line-height: 1.08 !important; }
-            [data-hero="panels"] { width: auto !important; flex-direction: row !important; gap: 10px !important; }
-            [data-hero="panel"] { flex: 1 1 0 !important; min-height: 152px !important; }
-            /* position:relative — el adorno va en absolute y, sin esto, se pinta
-               por encima del texto y lo vuelve ilegible en el panel angosto. */
-            [data-hero="panel"] > div:last-child { position: relative; padding: 14px 14px !important; font-size: 17px !important; }
-            [data-hero="deco"] { transform: scale(0.42); transform-origin: top right; }
-          }
-        `}</style>
-        <div data-hero="foto" style={{ flex: 1, position: "relative", overflow: "hidden" }}>
-          {/* srcSet: el original es 1800px y en móvil se bajaba entero (86KB)
-              compitiendo con el bundle JS por ancho de banda — es el elemento
-              que define el LCP, así que el móvil ahora recibe 29KB. */}
-          <img
-            src={HERO_PHOTO}
-            srcSet="/images/hero-estudiante-900.webp 900w, /images/hero-estudiante-1400.webp 1400w, /images/hero-estudiante.webp 1800w"
-            sizes="(max-width: 760px) 100vw, 70vw"
-            alt=""
-            fetchPriority="high"
-            decoding="async"
-            style={{ width: "100%", height: "100%", position: "absolute", inset: 0, objectFit: "cover", filter: "saturate(0.85)" }}
-          />
-          <div style={{ position: "absolute", inset: 0, background: "linear-gradient(180deg, rgba(0,51,102,0) 45%, rgba(20,35,55,0.6) 100%)" }} />
-          {/* Un solo titular gigante real (sin eyebrow separado — la etiqueta real ES el h1), flechas prev/next circulares bottom-right junto al texto */}
-          <motion.div initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8, delay: 0.2, ease: "easeOut" }}
-            data-hero="texto" style={{ position: "absolute", left: 45, right: 40, bottom: 42, color: "#fff", display: "flex", justifyContent: "space-between", alignItems: "flex-end" }}>
-            <div style={{ maxWidth: 780 }}>
-              <h1 data-hero="titulo" style={{ fontSize: "clamp(36px,5vw,69px)", fontWeight: 600, margin: 0, lineHeight: 1.05 }}>El colegio online donde nadie avanza sin entender</h1>
-              <div style={{ display: "flex", flexWrap: "wrap", gap: 12, marginTop: 20 }}>
-                <a href="/asi-esta-construido"
-                  style={{ display: "inline-flex", alignItems: "center", gap: 10, fontSize: 16, fontWeight: 600, color: NAVY, background: GOLD, border: "none", borderRadius: 999, padding: "13px 26px", cursor: "pointer", fontFamily: FONT, textDecoration: "none" }}>
-                  <span style={{ display: "inline-flex", width: 22, height: 22, borderRadius: "50%", background: NAVY, color: GOLD, alignItems: "center", justifyContent: "center", fontSize: 11 }}>→</span>
-                  Ver cómo funciona
-                </a>
-                <a href="/es-para-mi-hijo/"
-                  style={{ display: "inline-flex", alignItems: "center", gap: 10, fontSize: 16, fontWeight: 600, color: "#fff", background: "rgba(255,255,255,0.12)", border: "1.5px solid rgba(255,255,255,0.5)", borderRadius: 999, padding: "13px 26px", textDecoration: "none", fontFamily: FONT, backdropFilter: "blur(4px)" }}>
-                  ¿Es para mi hijo? Haz el test →
-                </a>
-              </div>
-            </div>
-            <div style={{ gap: 10, flexShrink: 0 }} className="hidden md:flex">
-              <button aria-label="Anterior" style={{ width: 48, height: 48, borderRadius: "50%", border: "1.5px solid #fff", background: "none", color: "#fff", cursor: "pointer", fontSize: 18 }}>‹</button>
-              <button aria-label="Siguiente" style={{ width: 48, height: 48, borderRadius: "50%", border: "1.5px solid #fff", background: "none", color: "#fff", cursor: "pointer", fontSize: 18 }}>›</button>
-            </div>
-          </motion.div>
-        </div>
-        <div data-hero="panels" style={{ width: 314, display: "flex", flexDirection: "column", gap: 0 }}>
-          <motion.a href="#plataforma" data-hero="panel" whileHover={{ opacity: 0.9 }} transition={{ duration: 0.25 }} style={{ flex: 1, background: BLOCK_BLUE, position: "relative", textDecoration: "none", overflow: "hidden", display: "flex", flexDirection: "column", justifyContent: "flex-end" }}>
-            {/* Doble triángulo SÓLIDO dorado gigante, cortado por el borde derecho — patrón real (▶▶, no chevrón) */}
-            <motion.div data-hero="deco" whileHover={{ x: 6 }} transition={{ duration: 0.3 }} style={{ position: "absolute", top: "6%", right: -40 }}>
-              <svg width="230" height="190" viewBox="0 0 230 190">
-                <polygon points="10,20 105,95 10,170" fill={GOLD} />
-                <polygon points="115,20 210,95 115,170" fill={GOLD} />
-              </svg>
-            </motion.div>
-            <div style={{ padding: "28px 26px", display: "flex", justifyContent: "space-between", alignItems: "flex-end", color: "#fff", fontWeight: 500, fontSize: 26, lineHeight: 1.25 }}>
-              <span>Cómo<br />Funciona</span> <ArrowUpRight style={{ width: 26, height: 26, marginBottom: 6 }} />
-            </div>
-          </motion.a>
-          {/* Pinwheel de 4 cuartos rosa arriba, sobre morado saturado real (#861FCE), texto blanco */}
-          <motion.a href="#precio" data-hero="panel" whileHover={{ opacity: 0.9 }} transition={{ duration: 0.25 }} style={{ flex: 1, background: PURPLE_PANEL, position: "relative", textDecoration: "none", overflow: "hidden", display: "flex", flexDirection: "column", justifyContent: "flex-end" }}>
-            <motion.div data-hero="deco" whileHover={{ rotate: 8 }} transition={{ duration: 0.4 }} style={{ position: "absolute", top: 12, right: -26, width: 190, height: 190, display: "grid", gridTemplateColumns: "1fr 1fr", gridTemplateRows: "1fr 1fr", gap: 8 }}>
-              {/* Un solo path (cuarto de disco, pivote en la esquina interior) espejado en las 4 celdas → pinwheel */}
-              <svg viewBox="0 0 50 50"><path d="M50,50 L50,0 A50,50 0 0,0 0,50 Z" fill={PINK} /></svg>
-              <svg viewBox="0 0 50 50" style={{ transform: "scaleX(-1)" }}><path d="M50,50 L50,0 A50,50 0 0,0 0,50 Z" fill={PINK} /></svg>
-              <svg viewBox="0 0 50 50" style={{ transform: "scaleY(-1)" }}><path d="M50,50 L50,0 A50,50 0 0,0 0,50 Z" fill={PINK} /></svg>
-              <svg viewBox="0 0 50 50" style={{ transform: "scale(-1,-1)" }}><path d="M50,50 L50,0 A50,50 0 0,0 0,50 Z" fill={PINK} /></svg>
-            </motion.div>
-            <div style={{ padding: "28px 26px", display: "flex", justifyContent: "space-between", alignItems: "flex-end", color: "#fff", fontWeight: 500, fontSize: 26, lineHeight: 1.25 }}>
-              <span>Precio y<br />Admisión</span> <ArrowUpRight style={{ width: 26, height: 26, marginBottom: 6 }} />
-            </div>
-          </motion.a>
-        </div>
-      </section>
-
-      {/* === VALOR — inmediatamente bajo el hero === */}
-      <BloqueValor />
-
-      {/* Pestaña vertical fija al borde derecho, siempre visible — patrón real .sticky--cta--nav */}
-      {/* Sin `display` inline: lo define la clase (hidden md:flex). Con el inline
-          puesto, `hidden` nunca ganaba y la pestaña asomaba en móvil, sobresaliendo
-          25px del borde y provocando scroll horizontal. */}
-      <div style={{ position: "fixed", right: 0, top: "45%", zIndex: 25, flexDirection: "column" }} className="hidden md:flex">
-        <a href="#inscripcion" style={{ background: NAVY, color: "#fff", textDecoration: "none", fontWeight: 700, fontSize: 13, letterSpacing: "0.14em", padding: "18px 10px", borderRadius: "8px 0 0 8px", boxShadow: "0 4px 14px rgba(0,51,102,0.35)", writingMode: "vertical-rl", textOrientation: "mixed" }}>INSCRIBIRSE</a>
-      </div>
+      {ruta === "/" && <InicioInstituto medir={medir} />}
 
       {/* Botón flotante "volver arriba" — aparece tras pasar una pantalla de scroll,
           visible en cualquier dispositivo (a diferencia de la insignia del footer,
@@ -1055,186 +940,33 @@ export default function Home() {
             animate={{ opacity: 1, scale: 1 }}
             exit={{ opacity: 0, scale: 0.8 }}
             transition={{ duration: 0.2 }}
-            style={{ position: "fixed", right: 24, bottom: "calc(24px + 48px + 12px)", zIndex: 30, width: 48, height: 48, borderRadius: "50%", background: NAVY, border: `2px solid ${GOLD}`, cursor: "pointer", display: "flex", alignItems: "center", justifyContent: "center", boxShadow: "0 4px 14px rgba(0,51,102,0.35)" }}
+            style={{ position: "fixed", right: 24, bottom: "calc(24px + 48px + 12px)", zIndex: 30, width: 48, height: 48, borderRadius: "50%", background: NAVY, border: `2px solid ${CELESTE}`, cursor: "pointer", display: "flex", alignItems: "center", justifyContent: "center", boxShadow: "0 4px 14px rgba(0,51,102,0.35)" }}
           >
             <ArrowUpRight style={{ width: 20, height: 20, color: "#fff", transform: "rotate(-45deg)" }} />
           </motion.button>
         )}
       </AnimatePresence>
 
-      {/* IntroVideo retirado: era una plantilla de motion graphics genérica (texto
-          grande sobre gradiente, gráfico de barras, dial de porcentaje) sin ninguna
-          toma de la plataforma real ni calidez — no está a la altura de las portadas
-          ilustradas de los niveles. Vuelve a entrar cuando haya plataforma real que
-          filmar, o un reemplazo animado con el mismo estilo de las portadas. */}
-
-      {/* === INTRO === */}
+      {ruta === "/colegio" && <main>
+      <BarkleyPortada medir={medir} />
+      <MetodoModule />
       <section id="nosotros" style={{ maxWidth: 1180, margin: "0 auto", padding: SEC_PAD, textAlign: "left" }}>
         <Reveal>
           <p style={{ fontFamily: SERIF, fontSize: "clamp(26px,3.6vw,42px)", fontWeight: 500, lineHeight: 1.3, letterSpacing: "-0.01em", color: NAVY, margin: 0 }}>
-            Somos un colegio <span style={{ color: GOLD_DARK }}>100% asincrónico</span> en Chile para
-            estudiantes desde 1° básico hasta 4° medio, ofreciendo una
-            preparación rigurosa y culturalmente cercana para rendir exámenes libres ante personas de todo Chile.
+            ¿Qué pasa si una lección le cuesta más de lo previsto? En Barkley, tu hijo puede volver a estudiarla y pedir ayuda. <span style={{ color: AZUL_TEXTO }}>Avanza cuando demuestra que comprendió.</span>
           </p>
         </Reveal>
         <Reveal delay={0.08}>
           <p style={{ fontSize: 16, lineHeight: 1.6, color: TEXT, marginTop: 22, maxWidth: 620 }}>
-            Con un <a href="/neurodivergentes" style={{ color: NAVY, fontWeight: 700, textDecoration: "underline", textDecorationColor: GOLD, textUnderlineOffset: 3 }}>apoyos pensados para cada perfil</a> — TEA, dislexia o TDAH — sin ser un curso aparte: es la misma materia, con la puerta de entrada que cada uno necesita.
+            Conoce los <a href="/neurodivergentes" style={{ color: NAVY, fontWeight: 700, textDecoration: "underline", textDecorationColor: CELESTE, textUnderlineOffset: 3 }}>apoyos pensados para cada perfil</a> para que estudiantes con TEA, dislexia o TDAH puedan trabajar los mismos contenidos a su ritmo.
           </p>
         </Reveal>
       </section>
 
-      {/* === LAS PREGUNTAS QUE IMPORTAN — ocho preguntas para familias, respuesta en panel integrado === */}
-      <PreguntasQueImportan />
-
-      {/* === INSCRIPCIÓN (1 de 3) — arriba, después de las preguntas === */}
-      <AdmisionSection />
-
-      {/* === EL MÉTODO — módulo dedicado, el gancho central === */}
-      <MetodoModule />
-
-      {/* === BARKLEY TV — playlist en loop, siempre corriendo === */}
-      <Suspense fallback={<div style={{ background: NAVY_DEEP, minHeight: 520 }} />}>
-        <BarkleyTVSection />
-      </Suspense>
-
-      {/* === COLEGIOS CON EL MISMO MÉTODO — registro editorial con escudos heráldicos propios === */}
-      <section id="referentes" style={{ background: MIST, padding: SEC_PAD }}>
-        <div style={{ maxWidth: 1180, margin: "0 auto", display: "flex", flexWrap: "wrap", gap: 56, alignItems: "flex-start" }}>
-          {/* Columna editorial izquierda */}
-          <Reveal>
-            <div style={{ flex: "1 1 340px", minWidth: "min(300px, 100%)", maxWidth: 440 }}>
-              <p style={{ fontSize: 13, fontWeight: 700, color: GOLD_DARK, textTransform: "uppercase", letterSpacing: "0.14em", margin: "0 0 14px" }}>No estamos solos en esto</p>
-              <h2 style={{ ...H2S, color: NAVY, margin: "0 0 20px" }}>
-                El mismo método,<br />en <em style={{ fontStyle: "normal", color: GOLD_DARK }}>cuatro colegios</em><br />del mundo.
-              </h2>
-              <p style={{ fontSize: 16, color: TEXT, lineHeight: 1.6, margin: "0 0 28px" }}>
-                El Aprendizaje por Dominio no es un experimento: forma a miles de estudiantes en colegios online acreditados de Estados Unidos y Reino Unido. Barkley lo aplica al temario oficial chileno.
-              </p>
-              <div style={{ display: "flex", gap: 28 }}>
-                {[["4", "colegios"], ["3", "países"], ["1", "método"]].map(([n, l]) => (
-                  <div key={l}>
-                    <p style={{ fontSize: 40, fontWeight: 800, color: NAVY, margin: 0, lineHeight: 1 }}>{n}</p>
-                    <p style={{ fontSize: 13, fontWeight: 700, color: SLATE, textTransform: "uppercase", letterSpacing: "0.08em", margin: "6px 0 0" }}>{l}</p>
-                  </div>
-                ))}
-              </div>
-            </div>
-          </Reveal>
-          {/* Registro institucional derecha */}
-          <div style={{ flex: "1 1 520px", minWidth: "min(300px, 100%)" }}>
-            {[
-              { logo: "/images/colegios/acellus-white.webp", pad: "16px 14px", nombre: "Acellus Academy", meta: "Estados Unidos · Acreditado WASC", dato: "Mastery Learning en más de 6.000 escuelas" },
-              { logo: "/images/colegios/apex-icon.webp", pad: "10px", nombre: "Apex Learning Virtual School", meta: "Estados Unidos · Acreditado Cognia", dato: "Currículum mastery-based de secundaria" },
-              { logo: "/images/colegios/edmentum-white.webp", pad: "20px 14px", nombre: "Edmentum EdOptions Academy", meta: "Estados Unidos · Acreditado Cognia", dato: "Colegio online K-12 por dominio" },
-              { logo: "/images/colegios/wolsey-hall-white.svg", pad: "16px 12px", nombre: "Wolsey Hall Oxford", meta: "Reino Unido · Fundado en 1894", dato: "Homeschooling 100% asincrónico" },
-            ].map((c, i) => (
-              <Reveal key={c.nombre} delay={i * 0.08}>
-                <motion.div whileHover={{ x: 8 }} transition={{ duration: 0.25 }}
-                  /* flexWrap: la placa del logo mide 128px y no encoge; en pantallas de
-                     ~320px el texto ya no cabe en la misma línea y desbordaba. */
-                  style={{ display: "flex", alignItems: "center", flexWrap: "wrap", gap: 24, padding: "26px 8px", borderBottom: i < 3 ? `1px solid ${LINE}` : "none" }}>
-                  <span style={{ fontSize: 15, fontWeight: 700, color: "#8b99ab", minWidth: 30 }}>{String(i + 1).padStart(2, "0")}</span>
-                  {/* Logotipo oficial de la institución sobre placa navy */}
-                  <div style={{ width: 128, height: 64, flexShrink: 0, background: NAVY, borderRadius: 12, border: `1px solid ${LINE}`, display: "flex", alignItems: "center", justifyContent: "center", padding: c.pad, boxSizing: "border-box" }}>
-                    <img src={c.logo} alt={`Logo ${c.nombre}`} loading="lazy" style={{ maxWidth: "100%", maxHeight: "100%", objectFit: "contain", display: "block" }} />
-                  </div>
-                  <div style={{ minWidth: 0 }}>
-                    <p style={{ fontSize: "clamp(17px,2vw,21px)", fontWeight: 700, color: NAVY, margin: "0 0 3px", lineHeight: 1.25 }}>{c.nombre}</p>
-                    <p style={{ fontSize: 12.5, fontWeight: 700, color: GOLD_DARK, textTransform: "uppercase", letterSpacing: "0.1em", margin: "0 0 5px" }}>{c.meta}</p>
-                    <p style={{ fontSize: 15, lineHeight: 1.5, color: TEXT, margin: 0 }}>{c.dato}</p>
-                  </div>
-                </motion.div>
-              </Reveal>
-            ))}
-            <p style={{ fontSize: 12, color: "#6b7788", margin: "16px 0 0", textAlign: "right" }}>
-              Los logotipos pertenecen a sus respectivas instituciones y se muestran solo como referencia del método.
-            </p>
-          </div>
-        </div>
-      </section>
-
-      {/* === POR DENTRO — índice interactivo a las páginas de detalle === */}
-      <PorDentroHub />
-
-      {/* === NIVELES — panel azul sólido detrás + botón dorado debajo, como el real === */}
-      <section id="metodo" style={{ background: "#fff", padding: "clamp(72px, 9vw, 112px) 24px 0", textAlign: "center" }}>
-        <p style={{ fontSize: 13, fontWeight: 700, color: GOLD_DARK, textTransform: "uppercase", letterSpacing: "0.14em", margin: "0 0 8px" }}>De 1° básico a 4° medio</p>
-        {/* h2 slate 600 — como "Our Learning Journey" real (no navy bold) */}
-        <h2 style={{ ...H2S, color: NAVY, margin: "0 0 48px" }}>Nuestro camino de aprendizaje</h2>
-      </section>
-      <section style={{ background: NAVY, padding: "0 24px clamp(40px,5vw,56px)" }}>
-        <div style={{ maxWidth: 1180, margin: "0 auto", transform: "translateY(-24px)" }}>
-          {/* Con solo 2 tarjetas no deben estirarse a llenar el ancho — tamaño fijo, centradas */}
-          <div style={{ display: "flex", flexWrap: "wrap", gap: 24, justifyContent: "center" }}>
-            {NIVELES.map((n, i) => (
-              <Reveal key={n.sub} delay={i * 0.1} style={{ flex: "0 1 300px", width: 300, maxWidth: 300 }}>
-                {/* Tarjetas altas tipo retrato con overlay navy denso abajo, título 26px sobre subtítulo+flecha — patrón real */}
-                <motion.a href={n.href} whileHover={{ scale: 1.01 }} transition={{ duration: 0.25, ease: "easeInOut" }} style={{ textDecoration: "none", color: NAVY, position: "relative", overflow: "hidden", display: "block" }}>
-                  <img src={n.img} alt={`${n.title} ${n.sub}`} loading="lazy" style={{ width: "100%", aspectRatio: "1/1", objectFit: "cover", display: "block" }} />
-                </motion.a>
-              </Reveal>
-            ))}
-          </div>
-          <div style={{ textAlign: "center", marginTop: 32 }}>
-            <motion.a href="#plataforma" whileHover={{ scale: 1.05 }} transition={{ duration: 0.2 }} style={{ display: "inline-flex", alignItems: "center", gap: 8, background: GOLD, color: NAVY, textDecoration: "none", fontWeight: 600, fontSize: 14, letterSpacing: "0.08em", textTransform: "uppercase", borderRadius: 999, padding: "18px 36px" }}>Aprendizaje en Barkley <ArrowUpRight style={{ width: 16, height: 16 }} /></motion.a>
-          </div>
-        </div>
-      </section>
-
-      {/* === INSCRIPCIÓN (2 de 3) — a mitad de página; la última va al final con el ancla #inscripcion === */}
-      <AdmisionSection />
-
-      {/* === INCLUSIVO — Para todos, adaptado a cada uno === */}
-      <section style={{ padding: SEC_PAD, background: MIST }}>
-        <div style={{ maxWidth: 1180, margin: "0 auto" }}>
-          <Reveal>
-            <div style={{ textAlign: "center", marginBottom: 56 }}>
-              <p style={{ fontSize: 13, fontWeight: 700, color: GOLD_DARK, textTransform: "uppercase", letterSpacing: "0.14em", margin: "0 0 8px" }}>Inclusión real</p>
-              <h2 style={{ ...H2S, color: NAVY, margin: "0 0 24px" }}>Para todos. Adaptado a cada uno.</h2>
-              <p style={{ fontSize: 17, color: TEXT, maxWidth: 640, margin: "0 auto", lineHeight: 1.6 }}>Barkley es un colegio para todos. Si tienes TDAH, eres deportista de alto rendimiento, tienes una necesidad educativa especial o necesitas flexibilidad para exámenes libres, la tecnología y metodología ya están diseñadas para ti.</p>
-            </div>
-          </Reveal>
-          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(260px, 1fr))", gap: 20 }}>
-            {INCLUSIVOS.map((inc, i) => {
-              const Icon = inc.icon;
-              return (
-                <Reveal key={inc.title} delay={i * 0.1}>
-                  <a
-                    href={inc.url}
-                    className="bk-card-link"
-                    style={{
-                      ...CARD,
-                      padding: 28,
-                      textDecoration: "none",
-                      color: "inherit",
-                      height: "100%",
-                      display: "flex",
-                      flexDirection: "column",
-                    }}
-                  >
-                    <div style={{ display: "flex", alignItems: "center", gap: 12, marginBottom: 16 }}>
-                      <Icon size={28} color={GOLD_DARK} strokeWidth={2} />
-                      <h3 style={{ fontSize: 19, fontWeight: 700, color: NAVY, margin: 0, lineHeight: 1.25 }}>{inc.title}</h3>
-                    </div>
-                    <p style={{ fontSize: 15, color: TEXT, margin: 0, lineHeight: 1.6, flex: 1 }}>{inc.desc}</p>
-                    <div style={{ marginTop: 16, display: "flex", alignItems: "center", gap: 8, color: NAVY, fontSize: 14, fontWeight: 600 }}>
-                      Leer más <ArrowUpRight size={14} />
-                    </div>
-                  </a>
-                </Reveal>
-              );
-            })}
-          </div>
-        </div>
-      </section>
-
-      <ResultadosModule />
-
       {/* === PROGRAMAS === */}
       <section id="plataforma" style={{ background: "#fff", padding: SEC_PAD }}>
         <div style={{ maxWidth: 1180, margin: "0 auto" }}>
-          <p style={{ fontSize: 13, fontWeight: 700, color: GOLD_DARK, textTransform: "uppercase", letterSpacing: "0.14em", margin: "0 0 8px" }}>Descubre y experimenta</p>
+          <p style={{ fontSize: 13, fontWeight: 700, color: AZUL_TEXTO, textTransform: "uppercase", letterSpacing: "0.14em", margin: "0 0 8px" }}>Descubre y experimenta</p>
           <h2 style={{ ...H2S, color: NAVY, margin: "0 0 24px" }}>La plataforma, por dentro</h2>
 
           {/* Tour virtual narrado: recorrido real por el dashboard del alumno y el portal del apoderado */}
@@ -1243,12 +975,12 @@ export default function Home() {
               {/* CTA a la demo REAL de la plataforma — lección completa + dashboards alumno y familia */}
               <div style={{ ...CARD, marginTop: 0, padding: "22px 24px", display: "flex", flexWrap: "wrap", alignItems: "center", justifyContent: "space-between", gap: 16 }}>
                 <div>
-                  <p style={{ fontSize: 19, fontWeight: 700, color: NAVY, margin: "0 0 3px" }}>¿Quieres verla por dentro de verdad?</p>
+                  <p style={{ fontSize: 19, fontWeight: 700, color: NAVY, margin: "0 0 3px" }}>Prueba Vórtice en familia</p>
                   <p style={{ fontSize: 15, color: TEXT, margin: 0 }}>Entra a una cuenta de ejemplo con una lección completa — como alumno o como familia.</p>
                 </div>
                 <div style={{ display: "flex", gap: 10, flexShrink: 0 }}>
                   <a href="https://barkley-platform.vercel.app/demo/student" target="_blank" rel="noopener noreferrer"
-                    style={{ textDecoration: "none", background: GOLD, color: NAVY, fontWeight: 700, fontSize: 15, borderRadius: 999, padding: "12px 22px", display: "inline-flex", alignItems: "center", gap: 8 }}>
+                    style={{ textDecoration: "none", background: CELESTE, color: NAVY, fontWeight: 700, fontSize: 15, borderRadius: 999, padding: "12px 22px", display: "inline-flex", alignItems: "center", gap: 8 }}>
                     Entrar a la demo <ArrowUpRight style={{ width: 16, height: 16 }} />
                   </a>
                 </div>
@@ -1265,12 +997,12 @@ export default function Home() {
             {PROGRAMAS.map((p, i) => (
               <Reveal key={p.title} delay={i * 0.05}>
                 <a href={p.href} {...(p.href.startsWith("http") ? { target: "_blank", rel: "noopener noreferrer" } : {})} style={{ textDecoration: "none", color: TEXT, display: "flex", flexDirection: i % 2 === 0 ? "row" : "row-reverse", flexWrap: "wrap", gap: 40, alignItems: "center" }}>
-                  <div style={{ flex: "1 1 420px", minWidth: 280, overflow: "hidden", borderRadius: 16 }}>
+                  <div className="bk-pantalla" style={{ flex: "1 1 420px", minWidth: "min(280px,100%)", overflow: "hidden", borderRadius: 16 }}>
                     <motion.img src={p.img} alt={p.title} loading="lazy" whileHover={{ scale: 1.05 }} transition={{ duration: 0.4, ease: "easeInOut" }}
                       style={{ width: "100%", aspectRatio: "16/10", objectFit: "cover", display: "block" }} />
                   </div>
                   <div style={{ flex: "1 1 320px", minWidth: 260 }}>
-                    <p style={{ fontSize: 13, fontWeight: 700, color: GOLD_DARK, textTransform: "uppercase", letterSpacing: "0.14em", margin: "0 0 6px" }}>{p.title}</p>
+                    <p style={{ fontSize: 13, fontWeight: 700, color: AZUL_TEXTO, textTransform: "uppercase", letterSpacing: "0.14em", margin: "0 0 6px" }}>{p.title}</p>
                     <h3 style={{ fontSize: "clamp(22px,2.4vw,30px)", fontWeight: 700, color: NAVY, margin: "0 0 12px" }}>{p.sub}</h3>
                     <p style={{ fontSize: 16, lineHeight: 1.6, margin: "0 0 16px" }}>{p.text}</p>
                   </div>
@@ -1286,9 +1018,9 @@ export default function Home() {
         <div style={{ maxWidth: 1180, margin: "0 auto", display: "flex", flexWrap: "wrap", gap: 56, alignItems: "center" }}>
           <Reveal>
             <div style={{ flex: "1 1 420px", minWidth: "min(300px, 100%)", maxWidth: 520 }}>
-              <p style={{ fontSize: 13, fontWeight: 700, color: GOLD_DARK, textTransform: "uppercase", letterSpacing: "0.14em", margin: "0 0 10px" }}>Cuando de verdad lo necesita</p>
+              <p style={{ fontSize: 13, fontWeight: 700, color: AZUL_TEXTO, textTransform: "uppercase", letterSpacing: "0.14em", margin: "0 0 10px" }}>Cuando de verdad lo necesita</p>
               <h2 style={{ ...H2S, color: NAVY, margin: "0 0 18px" }}>
-                <em style={{ fontStyle: "normal", color: GOLD_DARK }}>IA Barkley</em>: el tutor que aparece solo cuando toca.
+                <em style={{ fontStyle: "normal", color: AZUL_TEXTO }}>IA Barkley</em>: el tutor que aparece solo cuando toca.
               </h2>
               <p style={{ fontSize: 16, color: TEXT, lineHeight: 1.6, margin: "0 0 16px" }}>
                 No es un chat libre para copiar respuestas. IA Barkley se activa cuando el sistema detecta reprobación real — dos intentos fallidos y menos de 70% en una unidad — y explica el concepto con paciencia, sin resolver la evaluación por el estudiante.
@@ -1312,11 +1044,40 @@ export default function Home() {
         </div>
       </section>
 
+      <Suspense fallback={null}><BarkleyTVSection /></Suspense>
+      </main>}
+      {ruta === "/formacion" && <main>
+      <section id="metodo" style={{ background: "#fff", padding: "clamp(72px, 9vw, 112px) 24px 0", textAlign: "center" }}>
+        <p style={{ fontSize: 13, fontWeight: 700, color: AZUL_TEXTO, textTransform: "uppercase", letterSpacing: "0.14em", margin: "0 0 8px" }}>De 1° básico a 4° medio</p>
+        {/* h2 slate 600 — como "Our Learning Journey" real (no navy bold) */}
+        <h2 style={{ ...H2S, color: NAVY, margin: "0 0 48px" }}>Nuestro camino de aprendizaje</h2>
+      </section>
+      <section style={{ background: NAVY, padding: "0 24px clamp(40px,5vw,56px)" }}>
+        <div style={{ maxWidth: 1180, margin: "0 auto", transform: "translateY(-24px)" }}>
+          {/* Con solo 2 tarjetas no deben estirarse a llenar el ancho — tamaño fijo, centradas */}
+          <div style={{ display: "flex", flexWrap: "wrap", gap: 24, justifyContent: "center" }}>
+            {NIVELES.map((n, i) => (
+              <Reveal key={n.sub} delay={i * 0.1} style={{ flex: "0 1 300px", width: 300, maxWidth: "100%" }}>
+                {/* Tarjetas altas tipo retrato con overlay navy denso abajo, título 26px sobre subtítulo+flecha — patrón real */}
+                <motion.a href={n.href} whileHover={{ scale: 1.01 }} transition={{ duration: 0.25, ease: "easeInOut" }} style={{ textDecoration: "none", color: NAVY, position: "relative", overflow: "hidden", display: "block" }}>
+                  <img src={n.img} alt={`${n.title} ${n.sub}`} loading="lazy" style={{ width: "100%", aspectRatio: "1/1", objectFit: "cover", display: "block" }} />
+                </motion.a>
+              </Reveal>
+            ))}
+          </div>
+          <div style={{ textAlign: "center", marginTop: 32 }}>
+            <motion.a href="/colegio#plataforma" whileHover={{ scale: 1.05 }} transition={{ duration: 0.2 }} style={{ display: "inline-flex", alignItems: "center", gap: 8, background: CELESTE, color: NAVY, textDecoration: "none", fontWeight: 600, fontSize: 14, letterSpacing: "0.08em", textTransform: "uppercase", borderRadius: 999, padding: "18px 36px" }}>Aprendizaje en Barkley <ArrowUpRight style={{ width: 16, height: 16 }} /></motion.a>
+          </div>
+        </div>
+      </section>
+
+      <MallasPdfLandingSection />
+      <ResultadosModule />
       {/* === CALENDARIO ACADÉMICO — hitos del año de preparación === */}
       <section id="calendario" style={{ background: "#fff", padding: SEC_PAD }}>
         <div style={{ maxWidth: 1180, margin: "0 auto" }}>
           <Reveal>
-            <p style={{ fontSize: 13, fontWeight: 700, color: GOLD_DARK, textTransform: "uppercase", letterSpacing: "0.14em", margin: "0 0 8px", textAlign: "center" }}>Fechas claras, sin letra chica</p>
+            <p style={{ fontSize: 13, fontWeight: 700, color: AZUL_TEXTO, textTransform: "uppercase", letterSpacing: "0.14em", margin: "0 0 8px", textAlign: "center" }}>Fechas claras, sin letra chica</p>
             <h2 style={{ ...H2S, color: NAVY, margin: "0 0 48px", textAlign: "center" }}>Calendario académico 2026–2027</h2>
           </Reveal>
           <div style={{ position: "relative" }}>
@@ -1330,11 +1091,11 @@ export default function Home() {
             ].map((h, i) => (
               <Reveal key={h.titulo} delay={i * 0.06}>
                 <div style={{ display: "flex", gap: 24, marginBottom: 36, position: "relative" }}>
-                  <div style={{ flexShrink: 0, width: 44, height: 44, borderRadius: "50%", background: i === 4 ? GOLD_DARK : NAVY, color: "#fff", display: "flex", alignItems: "center", justifyContent: "center", fontWeight: 800, fontSize: 15, zIndex: 1 }}>
+                  <div style={{ flexShrink: 0, width: 44, height: 44, borderRadius: "50%", background: i === 4 ? AZUL_TEXTO : NAVY, color: "#fff", display: "flex", alignItems: "center", justifyContent: "center", fontWeight: 800, fontSize: 15, zIndex: 1 }}>
                     {String(i + 1).padStart(2, "0")}
                   </div>
                   <div>
-                    <p style={{ fontSize: 13, fontWeight: 700, color: GOLD_DARK, textTransform: "uppercase", letterSpacing: "0.14em", margin: "6px 0 4px" }}>{h.fecha}</p>
+                    <p style={{ fontSize: 13, fontWeight: 700, color: AZUL_TEXTO, textTransform: "uppercase", letterSpacing: "0.14em", margin: "6px 0 4px" }}>{h.fecha}</p>
                     <p style={{ fontSize: 20, fontWeight: 700, color: NAVY, margin: "0 0 4px" }}>{h.titulo}</p>
                     <p style={{ fontSize: 16, lineHeight: 1.6, color: TEXT, margin: 0, maxWidth: 560 }}>{h.texto}</p>
                   </div>
@@ -1344,23 +1105,23 @@ export default function Home() {
           </div>
           <Reveal delay={0.24}>
             <div style={{ background: MIST, border: `1px solid ${LINE}`, borderRadius: 16, padding: "32px 36px", marginTop: 40, marginBottom: 28 }}>
-              <p style={{ fontSize: 13, fontWeight: 700, color: GOLD_DARK, textTransform: "uppercase", letterSpacing: "0.14em", margin: "0 0 6px" }}>Fechas oficiales MINEDUC 2026</p>
+              <p style={{ fontSize: 13, fontWeight: 700, color: AZUL_TEXTO, textTransform: "uppercase", letterSpacing: "0.14em", margin: "0 0 6px" }}>Fechas oficiales MINEDUC 2026</p>
               <p style={{ fontSize: 20, fontWeight: 700, color: NAVY, margin: "0 0 18px" }}>Períodos de inscripción y rendición de Exámenes Libres (menores de 18 años)</p>
               <div style={{ display: "flex", flexWrap: "wrap", gap: 20, marginBottom: 22 }}>
                 <div style={{ ...CARD, flex: "1 1 260px", padding: "20px 22px" }}>
-                  <p style={{ fontSize: 13, fontWeight: 700, color: GOLD_DARK, textTransform: "uppercase", letterSpacing: "0.06em", margin: "0 0 8px", lineHeight: 1.4 }}>Primer período · todos los cursos y NEE</p>
+                  <p style={{ fontSize: 13, fontWeight: 700, color: AZUL_TEXTO, textTransform: "uppercase", letterSpacing: "0.06em", margin: "0 0 8px", lineHeight: 1.4 }}>Primer período · todos los cursos y NEE</p>
                   <p style={{ fontSize: 16, lineHeight: 1.6, color: TEXT, margin: "0 0 4px" }}><strong style={{ color: NAVY }}>Inscripción:</strong> 6 al 29 de abril de 2026</p>
                   <p style={{ fontSize: 16, lineHeight: 1.6, color: TEXT, margin: "0 0 4px" }}><strong style={{ color: NAVY }}>Rendición:</strong> 8 al 19 de junio de 2026</p>
                   <p style={{ fontSize: 16, lineHeight: 1.6, color: TEXT, margin: 0 }}><strong style={{ color: NAVY }}>Resultados:</strong> 27 de julio de 2026</p>
                 </div>
                 <div style={{ ...CARD, flex: "1 1 260px", padding: "20px 22px" }}>
-                  <p style={{ fontSize: 13, fontWeight: 700, color: GOLD_DARK, textTransform: "uppercase", letterSpacing: "0.06em", margin: "0 0 8px", lineHeight: 1.4 }}>Segundo período · solo 4° medio y NEE</p>
+                  <p style={{ fontSize: 13, fontWeight: 700, color: AZUL_TEXTO, textTransform: "uppercase", letterSpacing: "0.06em", margin: "0 0 8px", lineHeight: 1.4 }}>Segundo período · solo 4° medio y NEE</p>
                   <p style={{ fontSize: 16, lineHeight: 1.6, color: TEXT, margin: "0 0 4px" }}><strong style={{ color: NAVY }}>Inscripción:</strong> 12 de mayo al 17 de julio de 2026</p>
                   <p style={{ fontSize: 16, lineHeight: 1.6, color: TEXT, margin: "0 0 4px" }}><strong style={{ color: NAVY }}>Rendición:</strong> 21 de septiembre al 2 de octubre de 2026</p>
                   <p style={{ fontSize: 16, lineHeight: 1.6, color: TEXT, margin: 0 }}><strong style={{ color: NAVY }}>Resultados:</strong> 27 de octubre de 2026</p>
                 </div>
                 <div style={{ ...CARD, flex: "1 1 260px", padding: "20px 22px" }}>
-                  <p style={{ fontSize: 13, fontWeight: 700, color: GOLD_DARK, textTransform: "uppercase", letterSpacing: "0.06em", margin: "0 0 8px", lineHeight: 1.4 }}>Tercer período · todos los cursos excepto 4° medio y NEE</p>
+                  <p style={{ fontSize: 13, fontWeight: 700, color: AZUL_TEXTO, textTransform: "uppercase", letterSpacing: "0.06em", margin: "0 0 8px", lineHeight: 1.4 }}>Tercer período · todos los cursos excepto 4° medio y NEE</p>
                   <p style={{ fontSize: 16, lineHeight: 1.6, color: TEXT, margin: "0 0 4px" }}><strong style={{ color: NAVY }}>Inscripción:</strong> mismo plazo del primer período (6 al 29 de abril)</p>
                   <p style={{ fontSize: 16, lineHeight: 1.6, color: TEXT, margin: "0 0 4px" }}><strong style={{ color: NAVY }}>Rendición:</strong> 19 al 30 de octubre de 2026</p>
                   <p style={{ fontSize: 16, lineHeight: 1.6, color: TEXT, margin: 0 }}><strong style={{ color: NAVY }}>Resultados:</strong> 20 de noviembre de 2026</p>
@@ -1387,162 +1148,62 @@ export default function Home() {
         </div>
       </section>
 
-      {/* === URGENCIA — cupos limitados + primer pago en enero 2027 === */}
-      <section style={{ background: NAVY, padding: "clamp(40px,5vw,56px) 24px", position: "relative", overflow: "hidden" }}>
-        <div style={{ position: "absolute", top: -40, left: -40, opacity: 0.3 }}><ShapeFlower color="#ffffff14" size={160} /></div>
-        <div style={{ maxWidth: 900, margin: "0 auto", position: "relative", display: "flex", flexWrap: "wrap", alignItems: "center", justifyContent: "center", gap: 24, textAlign: "center" }}>
-          <div style={{ display: "flex", alignItems: "center", gap: 14 }}>
-            <span style={{ display: "inline-flex", alignItems: "center", justifyContent: "center", width: 46, height: 46, borderRadius: "50%", background: GOLD, flexShrink: 0 }}>
-              <Hourglass style={{ width: 22, height: 22, color: NAVY }} strokeWidth={2.4} />
-            </span>
-            <div style={{ textAlign: "left" }}>
-              <p style={{ fontSize: 13, fontWeight: 700, color: GOLD, textTransform: "uppercase", letterSpacing: "0.14em", margin: "0 0 2px" }}>Cupos limitados — proceso 2027</p>
-              <p style={{ fontSize: "clamp(17px,2.4vw,22px)", fontWeight: 700, color: "#fff", margin: 0, lineHeight: 1.3 }}>
-                Reserva tu cupo ahora. <span style={{ color: GOLD }}>Pagas a partir de enero 2027.</span>
-              </p>
-            </div>
-          </div>
-          <motion.a whileHover={{ scale: 1.05 }} transition={{ duration: 0.2 }} href="#inscripcion"
-            style={{ flexShrink: 0, fontSize: 15, fontWeight: 700, color: NAVY, background: GOLD, textDecoration: "none", borderRadius: 999, padding: "13px 28px", display: "inline-flex", alignItems: "center", gap: 8 }}>
-            Reservar mi cupo <ArrowUpRight style={{ width: 17, height: 17 }} />
-          </motion.a>
-        </div>
-      </section>
-
-      {/* === Reseñas de Google — solo remite al perfil, sin citar textos ===
-          Decisión del usuario (24-sep-2026): no mostrar reseñas en el sitio,
-          solo el enlace al perfil de Google. Sin aggregateRating en el JSON-LD:
-          Google no admite estrellas autoasignadas para organizaciones. */}
-      <section style={{ maxWidth: 1180, margin: "0 auto", padding: "40px 24px 0" }}>
-        <a href="https://g.page/r/CU_3TsueqIXYEBM" target="_blank" rel="noopener noreferrer"
-          style={{ display: "flex", flexWrap: "wrap", alignItems: "center", justifyContent: "center", gap: "8px 14px", textDecoration: "none", border: `1px solid ${LINE}`, borderRadius: 999, padding: "14px 24px", maxWidth: 520, margin: "0 auto" }}>
-          <span style={{ fontSize: 15, fontWeight: 600, color: TEXT }}>¿Qué opinan las familias?</span>
-          <span style={{ fontSize: 15, fontWeight: 700, color: NAVY, textDecoration: "underline", textDecorationColor: GOLD, textUnderlineOffset: 4 }}>
-            Lee nuestras reseñas en Google →
-          </span>
-        </a>
-      </section>
-
-      {/* === Banner test "¿Es para mi hijo?" — segundo punto de acceso, entre precios y FAQ === */}
-      <section style={{ maxWidth: 1180, margin: "0 auto", padding: "0 24px 56px" }}>
-        <Reveal>
-          <a href="/es-para-mi-hijo/" style={{ display: "flex", flexWrap: "wrap", alignItems: "center", justifyContent: "space-between", gap: 20, background: NAVY, borderRadius: 16, padding: "30px 36px", textDecoration: "none" }}>
-            <div>
-              <p style={{ color: GOLD, fontSize: 13, fontWeight: 700, textTransform: "uppercase", letterSpacing: "0.14em", margin: "0 0 8px" }}>Test gratuito · 3 minutos</p>
-              <p style={{ color: "#fff", fontSize: "clamp(19px,2.6vw,26px)", fontWeight: 700, margin: 0 }}>¿Es Barkley la opción correcta para tu hijo?</p>
-            </div>
-            <span style={{ display: "inline-flex", alignItems: "center", gap: 10, background: GOLD, color: NAVY, fontWeight: 700, fontSize: 15, padding: "13px 26px", borderRadius: 999, whiteSpace: "nowrap" }}>
-              Hacer el test →
-            </span>
-          </a>
-        </Reveal>
-      </section>
-
-      {/* === FAQ — banner a la página dedicada /preguntas-frecuentes ===
-          El acordeón completo se movió a su propia ruta (perf: no aportaba
-          al LCP y pesaba el bundle inicial). El FAQPage JSON-LD arriba en
-          este archivo se mantiene para SEO/IA, no depende de este banner. === */}
-      {faqs && faqs.length > 0 && (
-        <section style={{ maxWidth: 1180, margin: "0 auto", padding: "0 24px 56px" }}>
-          <Reveal>
-            <a href="/preguntas-frecuentes" style={{ display: "flex", flexWrap: "wrap", alignItems: "center", justifyContent: "space-between", gap: 20, background: MIST, border: `1px solid ${LINE}`, borderRadius: 16, padding: "30px 36px", textDecoration: "none" }}>
-              <div>
-                <p style={{ color: GOLD_DARK, fontSize: 13, fontWeight: 700, textTransform: "uppercase", letterSpacing: "0.14em", margin: "0 0 8px" }}>{faqs.length} preguntas resueltas</p>
-                <p style={{ color: NAVY, fontSize: "clamp(19px,2.6vw,26px)", fontWeight: 700, margin: 0 }}>Preguntas frecuentes</p>
-              </div>
-              <span style={{ display: "inline-flex", alignItems: "center", gap: 10, background: NAVY, color: "#fff", fontWeight: 700, fontSize: 15, padding: "13px 26px", borderRadius: 999, whiteSpace: "nowrap" }}>
-                Ver todas →
-              </span>
-            </a>
-          </Reveal>
-        </section>
-      )}
-
-      {/* === SIN LÍMITES — remate del argumento "por qué no hay Zoom" justo antes
-          del CTA final, con link a la página dedicada /sin-limites. Antes vivía
-          a mitad de scroll, repitiendo el mismo punto que PILARES 20 segundos
-          después — acá funciona como resumen + invitación a profundizar. === */}
-      <section style={{ background: NAVY, padding: SEC_PAD, position: "relative", overflow: "hidden" }}>
-        <div style={{ maxWidth: 900, margin: "0 auto", textAlign: "center" }}>
-          <Reveal>
-            <span style={{ display: "inline-block", background: "rgba(255,197,72,0.15)", color: GOLD, fontSize: 13, fontWeight: 700, letterSpacing: "0.14em", textTransform: "uppercase", padding: "7px 18px", borderRadius: 999, marginBottom: 20 }}>
-              Por qué somos distintos
-            </span>
-            <h2 style={{ ...H2S, color: "#fff", margin: "0 0 20px" }}>
-              Aprende sin estar atrapado.
-            </h2>
-            <p style={{ fontSize: 17, color: "rgba(255,255,255,.78)", margin: "0 auto 36px", maxWidth: 620, lineHeight: 1.6 }}>
-              Muchos colegios online solo trasladaron la sala de clases a Zoom: mismo horario fijo, mismo profesor exponiendo, misma sala llena. Eso no es libertad — es la misma jaula, con wifi. En Barkley el tutor da feedback, no dirige una clase a 40 personas a la vez.
-            </p>
-            <a href="/sin-limites" style={{ display: "inline-flex", alignItems: "center", gap: 8, background: GOLD, color: NAVY, textDecoration: "none", fontWeight: 700, fontSize: 15, letterSpacing: "0.02em", borderRadius: 999, padding: "16px 32px" }}>
-              Ver el fundamento completo <ArrowUpRight size={16} />
-            </a>
-          </Reveal>
-        </div>
-      </section>
-
-      {/* === NEURODIVERGENTES: intro a /neurodivergentes === */}
+      </main>}
+      {ruta === "/familias" && <main>
+      <div id="faq"><PreguntasQueImportan /></div>
+      <PorDentroHub />
+      {/* === INCLUSIVO — Para todos, adaptado a cada uno === */}
       <section style={{ padding: SEC_PAD, background: MIST }}>
         <div style={{ maxWidth: 1180, margin: "0 auto" }}>
           <Reveal>
-            <div style={{ textAlign: "center", maxWidth: 720, margin: "0 auto 40px" }}>
-              <p style={{ fontSize: 13, fontWeight: 700, color: GOLD_DARK, textTransform: "uppercase", letterSpacing: "0.14em", margin: "0 0 12px" }}>Para familias neurodivergentes</p>
-              <h2 style={{ ...H2S, color: NAVY, margin: "0 0 16px" }}>
-                ¿Cómo aprende en Barkley un estudiante con TEA, dislexia o TDAH?
-              </h2>
-              <p style={{ fontSize: 17, color: TEXT, margin: 0, lineHeight: 1.6 }}>
-                Muchas familias nos preguntan el cómo. Una sola plataforma, una secuencia clara en cada actividad y los apoyos que cada estudiante necesita.
-              </p>
+            <div style={{ textAlign: "center", marginBottom: 56 }}>
+              <p style={{ fontSize: 13, fontWeight: 700, color: AZUL_TEXTO, textTransform: "uppercase", letterSpacing: "0.14em", margin: "0 0 8px" }}>Inclusión real</p>
+              <h2 style={{ ...H2S, color: NAVY, margin: "0 0 24px" }}>Para todos. Adaptado a cada uno.</h2>
+              <p style={{ fontSize: 17, color: TEXT, maxWidth: 640, margin: "0 auto", lineHeight: 1.6 }}>Barkley es un colegio para todos. Si tienes TDAH, eres deportista de alto rendimiento, tienes una necesidad educativa especial o necesitas flexibilidad para exámenes libres, la tecnología y metodología ya están diseñadas para ti.</p>
             </div>
           </Reveal>
-          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(240px, 1fr))", gap: 20, marginBottom: 36 }}>
-            {[
-              { n: "TEA", c: "#2f6fd6", d: "Previsibilidad: siempre se sabe qué viene después." },
-              { n: "Dislexia", c: "#7b5ad8", d: "Acceso al contenido, sin bajar el objetivo." },
-              { n: "TDAH", c: "#e8801a", d: "Tareas pequeñas y un primer paso claro." },
-            ].map((x) => (
-              <a key={x.n} href={`/neurodivergentes#${x.n === "TEA" ? "tea" : x.n === "Dislexia" ? "dislexia" : "tdah"}`} className="bk-card-link" style={{ ...CARD, textDecoration: "none", padding: "26px 24px", borderTop: `4px solid ${x.c}` }}>
-                <h3 style={{ fontSize: 20, fontWeight: 700, color: x.c, margin: "0 0 6px" }}>{x.n}</h3>
-                <p style={{ fontSize: 15, color: TEXT, margin: 0, lineHeight: 1.6 }}>{x.d}</p>
-              </a>
-            ))}
-          </div>
-          <div style={{ textAlign: "center" }}>
-            <a href="/neurodivergentes" style={{ display: "inline-flex", alignItems: "center", gap: 8, background: NAVY, color: "#fff", textDecoration: "none", fontWeight: 700, fontSize: 15, borderRadius: 999, padding: "16px 32px" }}>
-              Ver cómo trabajamos <ArrowUpRight size={16} />
-            </a>
+          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(260px, 1fr))", gap: 20 }}>
+            {INCLUSIVOS.map((inc, i) => {
+              const Icon = inc.icon;
+              return (
+                <Reveal key={inc.title} delay={i * 0.1}>
+                  <a
+                    href={inc.url}
+                    className="bk-card-link"
+                    style={{
+                      ...CARD,
+                      padding: 28,
+                      textDecoration: "none",
+                      color: "inherit",
+                      height: "100%",
+                      display: "flex",
+                      flexDirection: "column",
+                    }}
+                  >
+                    <div style={{ display: "flex", alignItems: "center", gap: 12, marginBottom: 16 }}>
+                      <Icon size={28} color={AZUL_TEXTO} strokeWidth={2} />
+                      <h3 style={{ fontSize: 19, fontWeight: 700, color: NAVY, margin: 0, lineHeight: 1.25 }}>{inc.title}</h3>
+                    </div>
+                    <p style={{ fontSize: 15, color: TEXT, margin: 0, lineHeight: 1.6, flex: 1 }}>{inc.desc}</p>
+                    <div style={{ marginTop: 16, display: "flex", alignItems: "center", gap: 8, color: NAVY, fontSize: 14, fontWeight: 600 }}>
+                      Leer más <ArrowUpRight size={14} />
+                    </div>
+                  </a>
+                </Reveal>
+              );
+            })}
           </div>
         </div>
       </section>
 
-      {/* === MALLAS CURRICULARES 2027 (PDF POR CURSO) === */}
-      <MallasPdfLandingSection />
-
-      {/* === INSCRIPCIÓN (3 de 3) === */}
-      <AdmisionSection anchorId="inscripcion" />
-
-      {/* === CONSULTAS — separado de la inscripción === */}
       <ConsultaSection />
-
+      </main>}
+      {ruta === "/admision" && <main>
+      <BloqueValor />
+      <AdmisionSection anchorId="inscripcion" />
       <ReaccionEnLinea />
-
-      {/* === FOOTER — navy sólido + formas orgánicas, como el real === */}
-      <footer style={{ backgroundColor: NAVY, color: "#fff", padding: "56px 24px 24px", position: "relative", overflow: "hidden" }}>
-        <div style={{ position: "absolute", top: 30, left: -30, opacity: 0.5 }}><ShapeFlower color="#00b27355" size={120} /></div>
-        <div style={{ position: "absolute", bottom: 40, left: 60, opacity: 0.6 }}><ShapeCircle color="#00b27377" size={40} /></div>
-        {/* Insignia circular "Volver arriba" rotando, como .back-top real */}
-        <button aria-label="Volver arriba" onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
-          style={{ position: "absolute", right: 24, bottom: 24, width: 80, height: 80, borderRadius: "50%", background: "none", border: "1px solid rgba(255,255,255,0.4)", cursor: "pointer", display: "flex", alignItems: "center", justifyContent: "center" }} className="hidden md:flex">
-          <motion.div animate={{ rotate: 360 }} transition={{ duration: 14, repeat: Infinity, ease: "linear" }} style={{ position: "absolute", inset: 0 }}>
-            <svg width="80" height="80" viewBox="0 0 80 80">
-              <path id="topPath" d="M 40,40 m -32,0 a 32,32 0 1,1 64,0 a 32,32 0 1,1 -64,0" fill="none" />
-              <text fontSize="9" fontWeight="700" fill="#fff" letterSpacing="2">
-                <textPath href="#topPath">VOLVER ARRIBA · VOLVER ARRIBA ·</textPath>
-              </text>
-            </svg>
-          </motion.div>
-          <ArrowUpRight style={{ width: 20, height: 20, color: "#fff", transform: "rotate(-45deg)" }} />
-        </button>
+      </main>}
+      <footer style={{ backgroundColor: NAVY_DEEP, color: "#fff", padding: "56px 24px" }}>
         <div style={{ maxWidth: 1280, margin: "0 auto", display: "flex", flexWrap: "wrap", gap: 32, position: "relative" }}>
           <div style={{ flex: "1 1 240px" }}>
             <p style={{ fontSize: 18, fontWeight: 700, margin: "0 0 8px" }}>Barkley Online</p>
@@ -1562,8 +1223,8 @@ export default function Home() {
           <div style={{ flex: "1 1 180px" }}>
             <p style={{ fontSize: 14, fontWeight: 700, margin: "0 0 10px" }}>Enlaces útiles</p>
             <ul style={{ listStyle: "none", padding: 0, margin: 0, display: "flex", flexDirection: "column", gap: 6, fontSize: 14, opacity: 0.85 }}>
-              <li><a href="#metodo" style={{ color: "#fff" }}>El método</a></li>
-              <li><a href="#plataforma" style={{ color: "#fff" }}>La plataforma</a></li>
+              <li><a href="/colegio#metodo-barkley" style={{ color: "#fff" }}>El método</a></li>
+              <li><a href="/colegio#plataforma" style={{ color: "#fff" }}>La plataforma</a></li>
               <li><a href="/neurodivergentes" style={{ color: "#fff" }}>Neurodivergentes</a></li>
               <li><a href="/como-funciona-umbral/" style={{ color: "#fff" }}>Cómo funciona Umbral™</a></li>
               <li><a href="/como-funciona-brujula/" style={{ color: "#fff" }}>Cómo funciona Brújula™</a></li>
@@ -1572,7 +1233,7 @@ export default function Home() {
               <li><a href="/guia-examenes-libres/" style={{ color: "#fff" }}>Guía de Exámenes Libres</a></li>
               <li><a href="/blog/" style={{ color: "#fff" }}>Blog</a></li>
               <li><a href="/preguntas-frecuentes" style={{ color: "#fff" }}>Preguntas frecuentes</a></li>
-              <li><a href="#inscripcion" style={{ color: "#fff" }}>Inscripción</a></li>
+              <li><a href="/admision#inscripcion" style={{ color: "#fff" }}>Inscripción</a></li>
             </ul>
           </div>
           <div style={{ flex: "1 1 220px" }}>
@@ -1601,7 +1262,7 @@ export default function Home() {
 
       <ReservationDialog open={callOpen} onOpenChange={setCallOpen} />
       <SalesChatbot />
-      <BarraInscripcion />
+      {ruta === "/admision" && <BarraInscripcion />}
     </div>
   );
 }

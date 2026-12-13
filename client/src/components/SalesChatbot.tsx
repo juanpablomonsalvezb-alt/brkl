@@ -7,7 +7,7 @@ import { ScrollArea } from "./ui/scroll-area";
 import { cn } from "@/lib/utils";
 
 const NAVY = "#003366";
-const GOLD = "#FFC548";
+const CELESTE = "#a7dcff";
 const RED = "#FF3D37";
 
 interface Message {
@@ -114,7 +114,7 @@ export default function SalesChatbot() {
               onClick={() => setIsOpen(true)}
               aria-label="Abrir chat con Barkley"
               className="h-12 w-12 rounded-full"
-              style={{ background: NAVY, border: `2px solid ${GOLD}`, boxShadow: "0 4px 14px rgba(0,51,102,0.35)" }}
+              style={{ background: NAVY, border: `2px solid ${CELESTE}`, boxShadow: "0 4px 14px rgba(0,51,102,0.35)" }}
             >
               <MessageCircle className="w-5 h-5 text-white" />
             </Button>
@@ -136,7 +136,7 @@ export default function SalesChatbot() {
               <div className="flex items-center gap-3">
                 <div
                   className="w-10 h-10 rounded-lg flex items-center justify-center font-extrabold text-white"
-                  style={{ background: NAVY, border: `2px solid ${GOLD}` }}
+                  style={{ background: NAVY, border: `2px solid ${CELESTE}` }}
                 >
                   BK
                 </div>

@@ -131,7 +131,6 @@ const TITULO_POST = {
   "dislexia-estudiar-en-casa": "Dislexia y estudio en casa: menos presión, mismo nivel",
   "aprendizaje-por-dominio-que-es": "Aprendizaje por Dominio: nadie avanza sin entender",
   "colegio-para-deportistas-alto-rendimiento": "Colegio para deportistas de alto rendimiento",
-  "terminar-el-colegio-siendo-adulto": "Terminar el colegio siendo adulto, en Chile",
   "como-inscribirse-examenes-libres-mineduc": "Cómo inscribirse a exámenes libres MINEDUC paso a paso",
   "ansiedad-escolar-y-aula-tradicional": "Ansiedad escolar: rendir mejor sin exposición constante",
   "paes-despues-de-cuarto-medio": "PAES después de 4° medio: qué necesitas y cuándo",
@@ -262,7 +261,7 @@ const NIVELES = [
     intro:
       "Cuarto medio es la meta: la licencia de enseñanza media. Rendir los exámenes libres de 4° medio con Barkley significa llegar a la fecha oficial con el temario completo dominado — y con la licencia, quedan abiertas la PAES y la educación superior.",
     asignaturas: ["Lengua y Literatura", "Matemática", "Ciencias (plan común)", "Educación Ciudadana", "Filosofía", "Inglés"],
-    foco: "El nivel más buscado por adultos que retoman estudios y jóvenes que necesitan terminar su escolaridad por vía flexible. La licencia obtenida es la misma que entrega un colegio tradicional.",
+    foco: "Una ruta flexible para jóvenes que cursan su último año de enseñanza media. La licencia obtenida es la misma que entrega un colegio tradicional.",
   },
 ];
 

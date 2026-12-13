@@ -45,12 +45,6 @@ const courseOptions = [
   { value: "2medio", label: "2° Medio", type: "menores", planGroup: "media1" },
   { value: "3medio", label: "3° Medio", type: "menores", planGroup: "media2" },
   { value: "4medio", label: "4° Medio", type: "menores", planGroup: "media2" },
-  // Adultos
-  { value: "adultos_nivel1_basica", label: "Nivel 1 Básica (1° a 4° Básico)", type: "adultos", planGroup: "adultos_basica" },
-  { value: "adultos_nivel2_basica", label: "Nivel 2 Básica (5° y 6° Básico)", type: "adultos", planGroup: "adultos_basica" },
-  { value: "adultos_nivel3_basica", label: "Nivel 3 Básica (7° y 8° Básico)", type: "adultos", planGroup: "adultos_basica" },
-  { value: "adultos_nivel1_media", label: "Nivel 1 Media (1° y 2° Medio)", type: "adultos", planGroup: "adultos_media1" },
-  { value: "adultos_nivel2_media", label: "Nivel 2 Media (3° y 4° Medio)", type: "adultos", planGroup: "adultos_media2" },
 ];
 
 
@@ -500,15 +494,7 @@ export function ReservationDialog({ open, onOpenChange }: ReservationDialogProps
                     <div className="px-2 py-1.5 text-sm font-semibold text-[#A51C30]">
                       Menores de 18 años
                     </div>
-                    {courseOptions.filter(c => c.type === "menores").map((course) => (
-                      <SelectItem key={course.value} value={course.value}>
-                        {course.label}
-                      </SelectItem>
-                    ))}
-                    <div className="px-2 py-1.5 text-sm font-semibold text-[#A51C30] border-t mt-2 pt-2">
-                      Educación de Adultos
-                    </div>
-                    {courseOptions.filter(c => c.type === "adultos").map((course) => (
+                    {courseOptions.map((course) => (
                       <SelectItem key={course.value} value={course.value}>
                         {course.label}
                       </SelectItem>

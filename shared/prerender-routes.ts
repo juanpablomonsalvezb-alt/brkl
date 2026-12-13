@@ -3,6 +3,7 @@
 // script/build.ts y api/index.ts. Al agregar una ruta acá, sumarla también a
 // los rewrites de vercel.json hacia /api/handler.js.
 export const PRERENDER_ROUTES = [
+  "/colegio", "/formacion", "/familias", "/admision",
   "/",
   "/sin-limites",
   "/neurodivergentes",
@@ -33,5 +34,4 @@ export function snapshotFile(route: string): string {
 // En Vercel se borran de dist/public: un estático tiene prioridad sobre el rewrite de vercel.json.
 export const ESTATICOS_CON_VIGENCIA: Record<string, string> = {
   "/llms.txt": "llms.txt",
-  "/blog/terminar-el-colegio-siendo-adulto": "blog/terminar-el-colegio-siendo-adulto/index.html",
 };

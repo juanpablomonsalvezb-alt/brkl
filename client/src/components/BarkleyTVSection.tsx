@@ -7,7 +7,7 @@ import { ArrowDown, Youtube } from "lucide-react";
 // peso al bundle inicial que sí bloquea el primer pintado. Cargado vía
 // React.lazy() desde Home.tsx, queda en su propio chunk descargado después.
 const NAVY = "#003366";
-const GOLD = "#FFC548";
+const CELESTE = "#a7dcff";
 const CANAL = "https://www.youtube.com/@barkleyonline1";
 
 function Reveal({ children, delay = 0, style }: { children: React.ReactNode; delay?: number; style?: React.CSSProperties }) {
@@ -99,7 +99,7 @@ export default function BarkleyTVSection() {
     <section id="barkley-tv" style={{ background: "#00264d", padding: "clamp(72px, 9vw, 112px) 24px" }}>
       <div style={{ maxWidth: 1180, margin: "0 auto", textAlign: "center" }}>
         <Reveal>
-          <p style={{ fontSize: 13, fontWeight: 700, color: GOLD, textTransform: "uppercase", letterSpacing: "0.14em", margin: "0 0 10px" }}>Barkley TV</p>
+          <p style={{ fontSize: 13, fontWeight: 700, color: CELESTE, textTransform: "uppercase", letterSpacing: "0.14em", margin: "0 0 10px" }}>Barkley TV</p>
           <h2 style={{ fontFamily: "'Newsreader', Georgia, serif", fontSize: "clamp(32px, 4.2vw, 52px)", fontWeight: 600, lineHeight: 1.08, letterSpacing: "-0.01em", color: "#fff", margin: "0 0 14px" }}>Todo sobre Barkley, sin pausa.</h2>
           <p style={{ fontSize: 16, lineHeight: 1.6, color: "rgba(255,255,255,0.78)", maxWidth: 560, margin: "0 auto 32px" }}>
             Umbral™, Brújula™, el Programa Adaptativo y más. Elige un video de la lista o déjalo corriendo solo.
@@ -114,12 +114,12 @@ export default function BarkleyTVSection() {
                 position: "absolute", inset: "-14px",
                 borderRadius: 44,
                 background: "linear-gradient(155deg, #003366, #00264d)",
-                boxShadow: `0 0 0 1px rgba(255,197,72,0.25), 0 30px 70px rgba(0,0,0,0.6)`,
+                boxShadow: `0 0 0 1px rgba(122,193,242,0.25), 0 30px 70px rgba(0,0,0,0.6)`,
               }} />
               <div style={{
                 position: "relative", width: "100%", aspectRatio: "9 / 16",
                 borderRadius: 32, overflow: "hidden",
-                border: `2px solid rgba(255,197,72,0.4)`,
+                border: `2px solid rgba(122,193,242,0.4)`,
                 background: "#000",
               }}>
                 <div style={{ position: "absolute", top: 10, left: "50%", transform: "translateX(-50%)", width: 60, height: 5, borderRadius: 999, background: "rgba(255,255,255,0.25)", zIndex: 2 }} />
@@ -148,13 +148,13 @@ export default function BarkleyTVSection() {
                       onClick={() => setActiveId(v.id)}
                       style={{
                         display: "flex", alignItems: "center", gap: 10, width: "100%", textAlign: "left",
-                        background: active ? "rgba(255,197,72,0.14)" : "transparent",
+                        background: active ? "rgba(122,193,242,0.14)" : "transparent",
                         border: "none", borderRadius: 10, padding: "10px 12px", marginBottom: 2,
                         cursor: "pointer", fontFamily: "inherit",
                       }}
                     >
-                      <span style={{ flexShrink: 0, width: 8, height: 8, borderRadius: "50%", background: active ? GOLD : "rgba(255,255,255,0.25)" }} />
-                      <span style={{ fontSize: 14.5, fontWeight: active ? 700 : 500, color: active ? GOLD : "rgba(255,255,255,0.78)", lineHeight: 1.4 }}>{v.title}</span>
+                      <span style={{ flexShrink: 0, width: 8, height: 8, borderRadius: "50%", background: active ? CELESTE : "rgba(255,255,255,0.25)" }} />
+                      <span style={{ fontSize: 14.5, fontWeight: active ? 700 : 500, color: active ? CELESTE : "rgba(255,255,255,0.78)", lineHeight: 1.4 }}>{v.title}</span>
                     </button>
                   );
                 })}
@@ -165,12 +165,12 @@ export default function BarkleyTVSection() {
                 onClick={scrollListDown}
                 style={{
                   position: "absolute", bottom: 8, right: 8, width: 34, height: 34, borderRadius: "50%",
-                  background: NAVY, border: `1px solid ${GOLD}`, cursor: "pointer",
+                  background: NAVY, border: `1px solid ${CELESTE}`, cursor: "pointer",
                   display: "flex", alignItems: "center", justifyContent: "center",
                   boxShadow: "0 4px 14px rgba(0,0,0,0.4)",
                 }}
               >
-                <ArrowDown style={{ width: 16, height: 16, color: GOLD }} />
+                <ArrowDown style={{ width: 16, height: 16, color: CELESTE }} />
               </button>
               <div style={{ position: "absolute", bottom: 0, left: 0, right: 0, height: 40, borderRadius: "0 0 16px 16px", background: "linear-gradient(to top, #00264d, rgba(0,38,77,0))", pointerEvents: "none" }} />
             </div>

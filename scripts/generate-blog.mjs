@@ -42,7 +42,6 @@ const RELACIONADOS = {
   "dislexia-estudiar-en-casa": ["adaptativo", "guia", "3-basico"],
   "aprendizaje-por-dominio-que-es": ["guia", "5-basico", "1-medio"],
   "colegio-para-deportistas-alto-rendimiento": ["guia", "2-medio", "8-basico"],
-  "terminar-el-colegio-siendo-adulto": ["4-medio", "3-medio", "guia"],
   "como-inscribirse-examenes-libres-mineduc": ["guia", "8-basico", "4-medio"],
   "ansiedad-escolar-y-aula-tradicional": ["adaptativo", "guia", "6-basico"],
   "paes-despues-de-cuarto-medio": ["4-medio", "3-medio", "guia"],
@@ -167,24 +166,6 @@ const POSTS = [
     faqs: [
       { q: "¿Un deportista de alto rendimiento puede rendir exámenes libres igual que cualquier estudiante?", a: "Sí, el trámite MINEDUC es el mismo — lo que cambia es la flexibilidad de cuándo estudiar el contenido previo." },
       { q: "¿Qué pasa si hay que viajar justo en fecha de evaluación de unidad?", a: "Las evaluaciones de unidad se rinden dentro de la plataforma cuando el estudiante esté listo, no en una fecha fija de curso." },
-    ],
-  },
-  {
-    slug: "terminar-el-colegio-siendo-adulto",
-    title: "Terminar el colegio siendo adulto, en Chile",
-    desc: "Guía práctica para adultos que quieren completar su escolaridad y obtener la licencia de enseñanza media a través de exámenes libres.",
-    date: "2026-06-21",
-    body: `
-      <h2>No hay límite de edad para terminar el colegio</h2>
-      <p>Muchos adultos asumen que retomar el colegio después de los 20, 30 o 40 años ya no es una opción formal. En Chile sí lo es: los exámenes libres MINEDUC no tienen límite de edad superior — el único requisito es haber completado el nivel anterior al que se quiere validar.</p>
-      <h2>Por qué el formato presencial no funciona para un adulto</h2>
-      <p>Volver a una sala de clases con adolescentes, en un horario que compite con un trabajo de jornada completa, es la principal barrera práctica para un adulto. Un formato 100% asincrónico elimina ese problema de raíz: se estudia de noche, los fines de semana, o en los tiempos que el trabajo deja libres.</p>
-      <h2>Qué se obtiene al final</h2>
-      <p>La licencia de enseñanza media obtenida por exámenes libres es la misma licencia que entrega cualquier colegio tradicional — habilita para rendir la PAES y postular a educación superior en igualdad de condiciones.</p>
-    `,
-    faqs: [
-      { q: "¿Hay edad máxima para rendir exámenes libres en Chile?", a: "No. El único requisito es tener 18 años o más (para la modalidad de adultos) y haber completado el nivel anterior al que se desea validar." },
-      { q: "¿La licencia obtenida por examen libre sirve para postular a la PAES?", a: "Sí, es la misma licencia de enseñanza media que entrega un colegio tradicional." },
     ],
   },
   {

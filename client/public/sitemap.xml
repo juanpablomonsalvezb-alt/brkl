@@ -214,12 +214,6 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.barkleyinstituto.cl/blog/terminar-el-colegio-siendo-adulto/</loc>
-    <lastmod>2026-09-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://www.barkleyinstituto.cl/blog/como-inscribirse-examenes-libres-mineduc/</loc>
     <lastmod>2026-08-29</lastmod>
     <changefreq>yearly</changefreq>
@@ -469,4 +463,8 @@
   <url><loc>https://www.barkleyinstituto.cl/colegio-online-chile/los-lagos/</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.barkleyinstituto.cl/colegio-online-chile/aysen/</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.barkleyinstituto.cl/colegio-online-chile/magallanes/</loc><lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.barkleyinstituto.cl/colegio</loc></url>
+  <url><loc>https://www.barkleyinstituto.cl/formacion</loc></url>
+  <url><loc>https://www.barkleyinstituto.cl/familias</loc></url>
+  <url><loc>https://www.barkleyinstituto.cl/admision</loc></url>
 </urlset>

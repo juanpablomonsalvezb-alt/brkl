@@ -26,7 +26,6 @@ const PERFILES = [
   { titulo: "Chronic illness", texto: "School that fits around treatments and hospital stays." },
   { titulo: "Athletes & artists", texto: "Training and competitions no longer compete with a school timetable." },
   { titulo: "Families on the move", texto: "The official Chilean curriculum from anywhere in the world." },
-  { titulo: "Adults (18+)", texto: "A second chance to finish school, on their own schedule." },
 ];
 
 const FORMATOS = ["Video", "Podcast", "Infographics", "Reports", "Mind maps", "Slides", "Quizzes", "Assessments"];
@@ -41,7 +40,7 @@ const ACOMPANAMIENTO = [
 export default function HomeEn() {
   usePageMeta({
     title: "Barkley Online School · Chile's 100% asynchronous online school",
-    description: "Barkley is a 100% asynchronous online school in Chile for grades 1–12 and adults, built on mastery learning and designed for every learner — including students with ADHD, dyslexia and autism.",
+    description: "Barkley is a 100% asynchronous online school in Chile for grades 1–12, built on mastery learning and designed for every learner — including students with ADHD, dyslexia and autism.",
     ogLocale: "en_US",
   });
   useIdioma("en", "/en");
@@ -190,15 +189,13 @@ export default function HomeEn() {
             <Eyebrow color={GOLD}>Levels & tuition</Eyebrow>
             <H2 color="#fff">Affordable by design</H2>
             <p style={{ fontSize: 16, lineHeight: 1.7, opacity: 0.9, margin: 0 }}>
-              Primary (grades 1–8) and secondary (grades 9–12) follow Chile's official curriculum. Adults aged 18+ can finish school through their own
-              programme. The school year runs from March to October, when students sit their official exams.
+              Primary (grades 1–8) and secondary (grades 9–12) follow Chile's official curriculum. The school year runs from March to October, when students sit their official exams.
             </p>
           </Reveal>
           <Reveal delay={0.1} style={{ flex: "1 1 360px" }}>
             <div style={{ background: "#fff", color: NAVY, borderRadius: 20, padding: 30 }}>
               {[
                 ["School programme (grades 1–12)", `${MONTOS.escolarMes} / month`],
-                ["Adult programme (18+)", `${MONTOS.adultosMes} / month`],
                 ["A full school year, per student", MONTOS.escolarAnio],
               ].map(([k, v]) => (
                 <div key={k} style={{ display: "flex", justifyContent: "space-between", gap: 16, padding: "14px 0", borderBottom: "1px solid #e8edf3" }}>

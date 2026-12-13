@@ -18,7 +18,7 @@ import { ArrowUpRight, Check, Circle, Heart, Star, Triangle } from "lucide-react
 
 const NAVY = "#003366";
 const NAVY_DEEP = "#00264d";
-const GOLD = "#FFC548";
+const CELESTE = "#a7dcff";
 const TEXT = "#3a4656";
 const SLATE = "#5b7ba3";
 const FONT = "'Instrument Sans', system-ui, sans-serif";
@@ -36,7 +36,7 @@ export const POR_DENTRO = [
     resumen: "Así lo hacen los colegios 100% online serios del mundo: contenido autoguiado por dominio y un adulto en casa con un rol claro, cuyas horas bajan con la edad.",
     puntos: ["Acompaña, no enseña ni corrige", "Horas que bajan gradualmente por ciclo", "Asesor humano y Portal Familia siempre activos"],
     Icon: Heart,
-    color: "#fe76b4",
+    color: "#78b8e2",
   },
   {
     href: "/asi-esta-construido",
@@ -50,7 +50,7 @@ export const POR_DENTRO = [
     resumen: "Cada lección trae 2 videos, un pódcast, infografía, guía descargable y evaluación. Si el estudiante se traba, aparece IA Barkley.",
     puntos: ["Unidades en orden, bloqueadas por dominio", "Seis formatos en cada lección", "Libre en el día a día, firme en el calendario"],
     Icon: Triangle,
-    color: GOLD,
+    color: CELESTE,
   },
   {
     href: "/todo-incluido",
@@ -89,9 +89,9 @@ const CSS = `
 .pdh-mob { display: none; }
 .pdh-tab { transition: background .25s ease, color .25s ease; }
 .pdh-tab:hover:not([aria-selected="true"]) { background: #f4f6f9; }
-.pdh-tab:focus-visible, .pdh-cta:focus-visible, .pdh-dot:focus-visible { outline: 3px solid ${GOLD}; outline-offset: 3px; }
+.pdh-tab:focus-visible, .pdh-cta:focus-visible, .pdh-dot:focus-visible { outline: 3px solid ${CELESTE}; outline-offset: 3px; }
 .pdh-cta { transition: transform .2s ease, box-shadow .2s ease; }
-.pdh-cta:hover { transform: translateY(-2px); box-shadow: 0 10px 24px rgba(255,197,72,.35); }
+.pdh-cta:hover { transform: translateY(-2px); box-shadow: 0 10px 24px rgba(122,193,242,.35); }
 .pdh-track { display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding: 0 24px; padding: 4px 24px 8px; margin: 0 -24px; scrollbar-width: none; }
 .pdh-card { transition: opacity .25s ease; }
 @media (prefers-reduced-motion: reduce) { .pdh-card, .pdh-tab, .pdh-cta, .pdh-dot { transition: none !important; } .pdh-cta:hover { transform: none; } }
@@ -115,7 +115,7 @@ function Panel({ item, compact = false, oculto = false }: { item: Item; compact?
         <h3 style={{ fontSize: compact ? 22 : "clamp(24px,2.6vw,32px)", fontWeight: 700, lineHeight: 1.18, margin: "0 0 22px", maxWidth: 520 }}>{item.titulo}</h3>
 
         <div style={{ display: "flex", alignItems: "baseline", gap: 16, flexWrap: "wrap", paddingBottom: 20, marginBottom: 20, borderBottom: "1px solid rgba(255,255,255,0.14)" }}>
-          <span style={{ fontSize: compact ? 48 : "clamp(56px,6.5vw,84px)", fontWeight: 800, lineHeight: 0.95, color: GOLD, letterSpacing: "-0.03em" }}>{item.stat}</span>
+          <span style={{ fontSize: compact ? 48 : "clamp(56px,6.5vw,84px)", fontWeight: 800, lineHeight: 0.95, color: CELESTE, letterSpacing: "-0.03em" }}>{item.stat}</span>
           <span style={{ fontSize: 14.5, lineHeight: 1.5, color: "rgba(255,255,255,0.78)", maxWidth: 240 }}>{item.statLabel}</span>
         </div>
 
@@ -131,7 +131,7 @@ function Panel({ item, compact = false, oculto = false }: { item: Item; compact?
             </li>
           ))}
         </ul>
-        <a className="pdh-cta" href={item.href} tabIndex={oculto ? -1 : undefined} style={{ marginTop: "auto", alignSelf: "flex-start", display: "inline-flex", alignItems: "center", gap: 8, background: GOLD, color: NAVY, textDecoration: "none", fontWeight: 700, fontSize: 15, borderRadius: 999, padding: "13px 24px" }}>
+        <a className="pdh-cta" href={item.href} tabIndex={oculto ? -1 : undefined} style={{ marginTop: "auto", alignSelf: "flex-start", display: "inline-flex", alignItems: "center", gap: 8, background: CELESTE, color: NAVY, textDecoration: "none", fontWeight: 700, fontSize: 15, borderRadius: 999, padding: "13px 24px" }}>
           Leer más <span style={{ fontWeight: 500, opacity: 0.8 }}>· {item.tab}</span> <ArrowUpRight style={{ width: 17, height: 17 }} />
         </a>
       </div>
@@ -192,9 +192,9 @@ export default function PorDentroHub() {
           style={{ display: "flex", flexWrap: "wrap", alignItems: "flex-end", justifyContent: "space-between", gap: 20, marginBottom: 48 }}
         >
           <div style={{ maxWidth: 640 }}>
-            <p style={{ fontSize: 13, fontWeight: 700, color: "#9a6f12", textTransform: "uppercase", letterSpacing: "0.14em", margin: "0 0 12px" }}>Conoce Barkley por dentro</p>
+            <p style={{ fontSize: 13, fontWeight: 700, color: "#175887", textTransform: "uppercase", letterSpacing: "0.14em", margin: "0 0 12px" }}>Conoce Barkley por dentro</p>
             <h2 style={{ fontFamily: "'Newsreader', Georgia, serif", fontSize: "clamp(32px, 4.2vw, 52px)", fontWeight: 600, color: NAVY, margin: 0, lineHeight: 1.08, letterSpacing: "-0.01em" }}>
-              Lo que un apoderado pregunta <em style={{ fontStyle: "normal", color: "#9a6f12" }}>antes de inscribir</em>.
+              Lo que un apoderado pregunta <em style={{ fontStyle: "normal", color: "#175887" }}>antes de inscribir</em>.
             </h2>
           </div>
           <p style={{ fontSize: 16, color: TEXT, maxWidth: 320, margin: 0, lineHeight: 1.6 }}>

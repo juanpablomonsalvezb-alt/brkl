@@ -38,7 +38,7 @@ function EscenaVortice({ color }: { color: string }) {
 
       <rect x="132" y="108" width="256" height="190" rx="14" fill="#fff" />
       <path d="M132 122a14 14 0 0 1 14-14h228a14 14 0 0 1 14 14v18H132z" fill="#00264d" />
-      <circle cx="150" cy="124" r="3.4" fill="#f5bf52" /><circle cx="162" cy="124" r="3.4" fill="#e76e83" /><circle cx="174" cy="124" r="3.4" fill="#3ec9a0" />
+      <circle cx="150" cy="124" r="3.4" fill="#6eb4e2" /><circle cx="162" cy="124" r="3.4" fill="#e76e83" /><circle cx="174" cy="124" r="3.4" fill="#3ec9a0" />
       <rect x="146" y="152" width="62" height="132" rx="8" fill="#eef4fb" />
       {[0, 1, 2, 3].map((i) => (
         <g key={i}>
@@ -176,7 +176,7 @@ function EscenaTogether({ color }: { color: string }) {
   const loop = useLoop();
   const personas = [
     { x: 110, y: 205, piel: "#f2c9a8", ropa: "#3978d4" },
-    { x: 215, y: 170, piel: "#d9a67e", ropa: "#edaa2f" },
+    { x: 215, y: 170, piel: "#d9a67e", ropa: "#377fae" },
     { x: 305, y: 170, piel: "#f5d3b5", ropa: "#299d72" },
     { x: 410, y: 205, piel: "#c58f68", ropa: "#7a5fd0" },
   ];

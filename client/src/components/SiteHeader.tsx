@@ -11,7 +11,7 @@ import { motion, AnimatePresence } from "framer-motion";
 
 const NAVY = "#003366";
 const RED = "#FF3D37";
-const GOLD = "#FFC548";
+const CELESTE = "#a7dcff";
 const FONT = "'Instrument Sans', system-ui, sans-serif";
 
 type Idioma = "es" | "en";
@@ -98,7 +98,7 @@ const BARRA_CSS = `
 .barra-redes { display: flex; justify-content: flex-end; align-items: center; gap: 2px; }
 .barra-red { display: flex; align-items: center; justify-content: center; width: 32px; height: 32px; border-radius: 50%; color: #fff; opacity: .85; transition: opacity .2s ease, background .2s ease; }
 .barra-red:hover { opacity: 1; background: rgba(255,255,255,.12); }
-.barra-red:focus-visible, .barra-portales a:focus-visible { outline: 2px solid #FFC548; outline-offset: 2px; }
+.barra-red:focus-visible, .barra-portales a:focus-visible { outline: 2px solid #a7dcff; outline-offset: 2px; }
 @media (max-width: 599px) {
   .barra-sup { grid-template-columns: auto 1fr; padding: 6px 8px 6px 4px; }
   .barra-vacia, .barra-portales svg { display: none; }
@@ -123,7 +123,7 @@ const BARRA_CSS = `
 function SelectorIdioma({ idioma }: { idioma: Idioma }) {
   const estilo = (activo: boolean): React.CSSProperties => ({
     fontFamily: FONT, fontSize: 12, fontWeight: 700, letterSpacing: "0.06em", textDecoration: "none",
-    padding: "4px 9px", borderRadius: 999, color: activo ? NAVY : "#fff", background: activo ? "#FFC548" : "transparent",
+    padding: "4px 9px", borderRadius: 999, color: activo ? NAVY : "#fff", background: activo ? "#a7dcff" : "transparent",
   });
   return (
     <nav aria-label={idioma === "en" ? "Language" : "Idioma"} className="barra-idioma" style={{ display: "flex", alignItems: "center", gap: 2, border: "1.5px solid rgba(255,255,255,0.35)", borderRadius: 999, padding: 2, marginRight: 8 }}>
@@ -188,7 +188,7 @@ export function SiteHeader({ overlay = true, idioma = "es" }: { overlay?: boolea
           display: inline-block;
         }
         .barkley-nav-link:hover {
-          color: ${GOLD};
+          color: ${CELESTE};
           transform: translateX(3px);
         }
         @media (max-width: 760px) {
@@ -238,7 +238,7 @@ export function SiteHeader({ overlay = true, idioma = "es" }: { overlay?: boolea
               <div className="barkley-nav-grid">
                 {groups.map((g) => (
                   <div key={g.titulo}>
-                    <p style={{ margin: "0 0 14px", fontSize: 11.5, fontWeight: 700, letterSpacing: "0.14em", textTransform: "uppercase", color: GOLD }}>
+                    <p style={{ margin: "0 0 14px", fontSize: 11.5, fontWeight: 700, letterSpacing: "0.14em", textTransform: "uppercase", color: CELESTE }}>
                       {g.titulo}
                     </p>
                     <div style={{ display: "flex", flexDirection: "column", gap: 14 }}>

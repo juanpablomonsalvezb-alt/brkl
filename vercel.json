@@ -7,6 +7,7 @@
     }
   },
   "redirects": [
+    { "source": "/blog/terminar-el-colegio-siendo-adulto{/}?", "destination": "/guia-examenes-libres/", "permanent": true },
     {
       "source": "/tour-plataforma",
       "destination": "/asi-esta-construido",
@@ -211,6 +212,7 @@
     }
   ],
   "rewrites": [
+    {"source": "/(colegio|formacion|familias|admision)", "destination": "/api/handler.js"},
     {
       "source": "/api/(.*)",
       "destination": "/api/handler.js"
@@ -289,10 +291,6 @@
     },
     {
       "source": "/llms.txt",
-      "destination": "/api/handler.js"
-    },
-    {
-      "source": "/blog/terminar-el-colegio-siendo-adulto{/}?",
       "destination": "/api/handler.js"
     },
     {

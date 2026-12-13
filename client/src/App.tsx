@@ -131,6 +131,10 @@ function Router() {
     <Suspense fallback={null}>
     <Switch>
       <Route path="/" component={Home} />
+      <Route path="/colegio" component={Home} />
+      <Route path="/formacion" component={Home} />
+      <Route path="/familias" component={Home} />
+      <Route path="/admision" component={Home} />
       <Route path="/plataforma/:nivel" component={PlataformaNivel} />
       <Route path="/en" component={HomeEn} />
       <Route path="/en/support" component={SupportEn} />

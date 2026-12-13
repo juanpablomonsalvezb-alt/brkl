@@ -12,8 +12,8 @@ import { ArrowUpRight, ArrowDown, Plus, Minus } from "lucide-react";
 
 const NOCHE = "#00264d";
 const MARFIL = "#f4f6f9";
-const LIMA = "#FFC548";
-const SALVIA = "#9a6f12";
+const CELESTE = "#a7dcff";
+const SALVIA = "#175887";
 const AZUL = "#003366";
 const AZUL_2 = "#0b4585";
 const FONT = "'Instrument Sans', system-ui, sans-serif";
@@ -136,7 +136,7 @@ export default function PreguntasQueImportan() {
       style={{ background: NOCHE, color: MARFIL, fontFamily: FONT, padding: "clamp(72px,9vw,112px) 24px", position: "relative", overflow: "hidden" }}
     >
       <style>{`
-        .pqi :focus-visible { outline: 3px solid ${LIMA}; outline-offset: 3px; }
+        .pqi :focus-visible { outline: 3px solid ${CELESTE}; outline-offset: 3px; }
         .pqi-grid { display: grid; gap: 28px; grid-template-columns: 1fr; }
         .pqi-cards { display: grid; gap: 12px; grid-template-columns: 1fr; }
         @media (min-width: 900px) {
@@ -152,15 +152,15 @@ export default function PreguntasQueImportan() {
 
       {/* Trazo de recorrido: decoración, no información */}
       <svg aria-hidden="true" viewBox="0 0 1200 600" preserveAspectRatio="none" style={{ position: "absolute", inset: 0, width: "100%", height: "100%", opacity: 0.14, pointerEvents: "none" }}>
-        <path d="M-20 520 C 220 420, 340 560, 560 430 S 900 180, 1220 260" fill="none" stroke={LIMA} strokeWidth="1.5" strokeDasharray="3 9" />
-        <circle cx="560" cy="430" r="5" fill={LIMA} />
-        <circle cx="1020" cy="215" r="5" fill={LIMA} />
+        <path d="M-20 520 C 220 420, 340 560, 560 430 S 900 180, 1220 260" fill="none" stroke={CELESTE} strokeWidth="1.5" strokeDasharray="3 9" />
+        <circle cx="560" cy="430" r="5" fill={CELESTE} />
+        <circle cx="1020" cy="215" r="5" fill={CELESTE} />
       </svg>
 
       <div style={{ maxWidth: 1180, margin: "0 auto", position: "relative" }}>
         {/* A. Entrada */}
         <header style={{ maxWidth: 760, marginBottom: "clamp(40px,6vw,64px)" }}>
-          <p style={{ fontSize: 13, fontWeight: 700, letterSpacing: "0.14em", color: LIMA, margin: "0 0 18px" }}>
+          <p style={{ fontSize: 13, fontWeight: 700, letterSpacing: "0.14em", color: CELESTE, margin: "0 0 18px" }}>
             UNA CONVERSACIÓN SOBRE APRENDER
           </p>
           <h2 id="preguntas-titulo" style={{ fontFamily: "'Newsreader', Georgia, serif", fontSize: "clamp(32px, 4.2vw, 52px)", fontWeight: 600, lineHeight: 1.08, letterSpacing: "-0.01em", color: "#fff", margin: "0 0 24px" }}>
@@ -173,7 +173,7 @@ export default function PreguntasQueImportan() {
                 whileInView={{ scaleX: 1 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.8, delay: 0.2, ease: [0.22, 1, 0.36, 1] }}
-                style={{ position: "absolute", left: 0, right: 0, bottom: "0.02em", height: "0.12em", background: LIMA, transformOrigin: "left", borderRadius: 4 }}
+                style={{ position: "absolute", left: 0, right: 0, bottom: "0.02em", height: "0.12em", background: CELESTE, transformOrigin: "left", borderRadius: 4 }}
               />
             </span>
             .
@@ -185,7 +185,7 @@ export default function PreguntasQueImportan() {
           <button
             type="button"
             onClick={() => escenarioRef.current?.scrollIntoView({ behavior: reducir ? "auto" : "smooth", block: "start" })}
-            style={{ display: "inline-flex", alignItems: "center", gap: 10, background: LIMA, color: NOCHE, border: "none", borderRadius: 999, padding: "15px 28px", fontFamily: FONT, fontWeight: 700, fontSize: 15, cursor: "pointer" }}
+            style={{ display: "inline-flex", alignItems: "center", gap: 10, background: CELESTE, color: NOCHE, border: "none", borderRadius: 999, padding: "15px 28px", fontFamily: FONT, fontWeight: 700, fontSize: 15, cursor: "pointer" }}
           >
             Explorar las preguntas <ArrowDown size={17} />
           </button>
@@ -267,16 +267,16 @@ export default function PreguntasQueImportan() {
                       style={{
                         textAlign: "left", width: "100%", height: "100%", cursor: "pointer", fontFamily: FONT,
                         // Seleccionada: fondo lima con texto oscuro, para que destaque sobre el fondo noche.
-                        background: sel ? LIMA : AZUL, color: sel ? NOCHE : MARFIL,
-                        border: `1.5px solid ${sel ? LIMA : "rgba(255,255,255,0.08)"}`,
-                        boxShadow: sel ? "0 14px 36px rgba(255,197,72,0.25)" : "none",
+                        background: sel ? CELESTE : AZUL, color: sel ? NOCHE : MARFIL,
+                        border: `1.5px solid ${sel ? CELESTE : "rgba(255,255,255,0.08)"}`,
+                        boxShadow: sel ? "0 14px 36px rgba(122,193,242,0.25)" : "none",
                         borderRadius: 16, padding: "18px 20px", display: "flex", flexDirection: "column", gap: 8,
                       }}
                     >
                       <span style={{ display: "flex", alignItems: "center", flexWrap: "wrap", columnGap: 10, rowGap: 2, fontSize: 12.5, fontWeight: 700, letterSpacing: "0.1em", textTransform: "uppercase", color: sel ? NOCHE : "rgba(255,255,255,.7)" }}>
                         <span style={{ display: "inline-flex", alignItems: "center", gap: 8 }}>
                           {num(i)}
-                          <span aria-hidden="true" style={{ width: 6, height: 6, borderRadius: 999, background: sel ? NOCHE : vistas.has(i) ? LIMA : "transparent", border: `1px solid ${sel ? NOCHE : LIMA}` }} />
+                          <span aria-hidden="true" style={{ width: 6, height: 6, borderRadius: 999, background: sel ? NOCHE : vistas.has(i) ? CELESTE : "transparent", border: `1px solid ${sel ? NOCHE : CELESTE}` }} />
                         </span>
                         <span>{q.tema}</span>
                       </span>
@@ -300,7 +300,7 @@ export default function PreguntasQueImportan() {
             </p>
           </div>
           <div style={{ display: "flex", flexWrap: "wrap", gap: 12 }}>
-            <a href="/asi-esta-construido" style={{ display: "inline-flex", alignItems: "center", gap: 8, background: LIMA, color: NOCHE, textDecoration: "none", fontWeight: 700, fontSize: 15, borderRadius: 999, padding: "15px 26px" }}>
+            <a href="/asi-esta-construido" style={{ display: "inline-flex", alignItems: "center", gap: 8, background: CELESTE, color: NOCHE, textDecoration: "none", fontWeight: 700, fontSize: 15, borderRadius: 999, padding: "15px 26px" }}>
               Conoce cómo funciona Barkley <ArrowUpRight size={16} />
             </a>
             <a href="/#metodo" style={{ display: "inline-flex", alignItems: "center", gap: 8, color: MARFIL, textDecoration: "none", fontWeight: 600, fontSize: 15, borderRadius: 999, padding: "14px 24px", border: `1.5px solid rgba(255,255,255,0.4)` }}>
