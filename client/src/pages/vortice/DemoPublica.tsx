@@ -1,3 +1,6 @@
+import { InicioContenido, RutaContenido, TramosContenido, type EtapaContenido, type PaginasContenido, type TramoContenido } from "@/components/vortice/RutaContenido";
+import { ActividadDemo, recorridoCiencias } from "./ActividadesDemoCiencias";
+import "./aula-limpia.css";
 import { lazy, Suspense, useEffect, useState } from "react";
 import { Link, useRoute } from "wouter";
 import { VorticeShell } from "@/components/vortice/VorticeShell";
@@ -39,6 +42,7 @@ const etiquetas: Record<string, string> = {
 
 function ModuloDemo() {
   const [contenido, seleccionar] = useState(contenidos[0]);
+  const [etapa, setEtapa] = useState<EtapaContenido>("ubicar");
   const [tipo, cambiarTipo] = useState("video1");
   const [tramo, setTramo] = useState<number[] | null>(null);
   const libro = obtenerLibroMineducParaOa(contenido.id);
@@ -48,6 +52,26 @@ function ModuloDemo() {
     setTramo(paginas);
     cambiarTipo("libro");
   }
+  function estudiar(id: string) {
+    setTramo(null);
+    cambiarTipo(id);
+    setEtapa("estudiar");
+  }
+  const recorrido = recorridoCiencias[contenido.id as keyof typeof recorridoCiencias];
+  const tramos: TramoContenido[] = [1, 2].map(numero => {
+    const video = `video${numero}`;
+    const infografia = `infografia${numero}`;
+    const [desde, hasta] = contenido.recursos.find(r => r.tipo === video)!.paginas;
+    const paginas: PaginasContenido = [desde, hasta];
+    return {
+      titulo: `Tramo ${numero}`, paginas,
+      recursos: [
+        { titulo: etiquetas[video], abrir: () => estudiar(video) },
+        { titulo: "Leer en el MINEDUC", abrir: () => abrirLibro([desde, hasta]) },
+        { titulo: etiquetas[infografia], abrir: () => estudiar(infografia) },
+      ],
+    };
+  });
   const etiqueta = etiquetas[tipo];
   return (
     <div className="vx-editorial mx-auto w-full max-w-4xl px-4 py-6">
@@ -61,13 +85,25 @@ function ModuloDemo() {
           setTramo(null);
           seleccionar(contenidos.find(c => c.id === e.target.value)!);
           cambiarTipo("video1");
+          setEtapa("ubicar");
         }}>
           {contenidos.map(c => <option key={c.id} value={c.id}>{c.titulo}</option>)}
         </select>
       </label>
-      <section className="vx-paper my-5 rounded-2xl border p-4 sm:p-6" aria-label="Recursos del contenido">
+      <div className="mt-5"><RutaContenido etapa={etapa} cambiar={setEtapa} /></div>
+      {etapa === "ubicar" && (
+        <InicioContenido objetivo={recorrido.objetivo} pregunta={recorrido.inicio} inicioEnVideo
+          empezar={() => estudiar("video1")} leer={() => estudiar("guia")} />
+      )}
+      {(etapa === "practicar" || etapa === "comprobar") && (
+        <ActividadDemo key={contenido.id + etapa} actividad={recorrido[etapa]} comprobacion={etapa === "comprobar"}
+          seguir={() => setEtapa("comprobar")} revisar={() => estudiar("guia")} />
+      )}
+      {etapa === "estudiar" && <section className="vx-paper my-5 rounded-2xl border p-4 sm:p-6" aria-label="Recursos del contenido">
+        {tipo !== "libro" && <TramosContenido tramos={tramos} />}
+        <p className="mb-2 text-sm">Recursos de consulta para todo el contenido</p>
         <div className="mb-5 flex flex-wrap gap-2" aria-label="Elegir recurso" role="group">
-          {["guia", "libro", ...contenido.recursos.map(r => r.tipo)].map(id => <button type="button" key={id} aria-pressed={id === tipo}
+          {["guia", "libro", "podcast"].map(id => <button type="button" key={id} aria-pressed={id === tipo}
             className="rounded-full border px-4 py-2 font-semibold aria-pressed:bg-[#193f78] aria-pressed:text-white"
             onClick={() => { setTramo(null); cambiarTipo(id); }}>{etiquetas[id]}</button>)}
         </div>
@@ -96,7 +132,8 @@ function ModuloDemo() {
             Abrir la infografía en tamaño completo
           </a>
         )}
-      </section>
+        <button type="button" className="vx-aula-btn-primario mt-5" onClick={() => setEtapa("practicar")}>Ir a «Practico»</button>
+      </section>}
     </div>
   );
 }
