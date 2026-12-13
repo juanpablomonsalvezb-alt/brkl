@@ -976,10 +976,10 @@ export default function Home() {
               <div style={{ ...CARD, marginTop: 0, padding: "22px 24px", display: "flex", flexWrap: "wrap", alignItems: "center", justifyContent: "space-between", gap: 16 }}>
                 <div>
                   <p style={{ fontSize: 19, fontWeight: 700, color: NAVY, margin: "0 0 3px" }}>Prueba Vórtice en familia</p>
-                  <p style={{ fontSize: 15, color: TEXT, margin: 0 }}>Entra a una cuenta de ejemplo con una lección completa — como alumno o como familia.</p>
+                  <p style={{ fontSize: 15, color: TEXT, margin: 0 }}>Explora la guía interactiva de fracciones de 5.º básico, tal como se estudia en Vórtice, a tu ritmo y sin iniciar sesión.</p>
                 </div>
                 <div style={{ display: "flex", gap: 10, flexShrink: 0 }}>
-                  <a href="https://barkley-platform.vercel.app/demo/student" target="_blank" rel="noopener noreferrer"
+                  <a href="/vortice/demo" target="_blank" rel="noopener noreferrer"
                     style={{ textDecoration: "none", background: CELESTE, color: NAVY, fontWeight: 700, fontSize: 15, borderRadius: 999, padding: "12px 22px", display: "inline-flex", alignItems: "center", gap: 8 }}>
                     Entrar a la demo <ArrowUpRight style={{ width: 16, height: 16 }} />
                   </a>

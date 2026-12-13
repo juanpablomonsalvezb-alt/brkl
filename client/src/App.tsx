@@ -78,6 +78,7 @@ const VorticePortafolio = lazy(() => import("@/pages/vortice/VorticePortafolio")
 const VorticeApoyo = lazy(() => import("@/pages/vortice/VorticeApoyo"));
 const VorticeSimulador = lazy(() => import("@/pages/vortice/VorticeSimulador"));
 const VorticeAula = lazy(() => import("@/pages/vortice/VorticeAula"));
+const DemoPublica = lazy(() => import("@/pages/vortice/DemoPublica"));
 const AulaRevisionOa26 = import.meta.env.DEV ? lazy(() => import("@/pages/vortice/AulaRevisionOa26")) : null;
 const VisorLibroDemo = import.meta.env.DEV ? lazy(() => import("@/pages/vortice/VisorLibroDemo")) : null;
 const VorticeMapa = lazy(() => import("@/pages/vortice/VorticeMapa"));
@@ -152,6 +153,7 @@ function Router() {
       <Route path="/por-que-barkley" component={PorQueBarkley} />
       <Route path="/electivos" component={Electivos} />
       <Route path="/dashboard" component={Dashboard} />
+      <Route path="/vortice/demo" component={DemoPublica} />
       <Route path="/vortice/admin" component={VorticeAdmin} />
       <Route path="/vortice" component={VorticeInicio} />
       <Route path="/vortice/semana" component={VorticeSemana} />
