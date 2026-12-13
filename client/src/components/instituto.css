@@ -96,3 +96,21 @@
 .bi-intro nav{font-size:14px;gap:12px}
 }
 @media(max-width:480px){.bi-controles{top:-42px;bottom:auto}}
+.bi-historia .bi-label{font-size:clamp(12px,1.04vw,16px);letter-spacing:.11em;color:#c8eaff}
+.bi-imagen[data-historia="2"]{object-position:78% 34%}
+@media(max-width:700px){
+.bi-historia .bi-label{font-size:11px;gap:8px;letter-spacing:.075em}
+.bi-historia .bi-label:before{width:18px}
+.bi-imagen[data-historia="2"]{height:min(68%,140vw);object-position:78% 36%;mask-image:linear-gradient(#000 76%,transparent)}
+}
+@media(max-width:365px){
+.bi-historia .bi-label:before{display:none}
+.bi-historia .bi-label{letter-spacing:.04em}
+}
+@media(min-width:701px) and (max-aspect-ratio: 6/5){
+.bi-hero:has(.bi-imagen[data-historia="2"]){background:#061e33;padding-top:clamp(390px,53vw,580px)}
+.bi-hero .bi-imagen[data-historia="2"]{height:clamp(510px,72vw,780px);object-position:82% 32%;mask-image:linear-gradient(#000 80%,transparent)}
+.bi-hero:has(.bi-imagen[data-historia="2"]):after{background:linear-gradient(180deg,#031b33ea,transparent 33%,transparent 54%,#061e33 85%);height:clamp(510px,72vw,780px)}
+.bi-hero:has(.bi-imagen[data-historia="2"]) .bi-historia{padding-block:20px 36px}
+.bi-hero:has(.bi-imagen[data-historia="2"]) .bi-historia>div:first-child{max-width:75%}
+}

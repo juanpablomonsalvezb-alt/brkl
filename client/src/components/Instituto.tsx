@@ -4,7 +4,7 @@ import type { AccionPortada } from "./BarkleyPortada";
 import "./instituto.css";
 
 const secciones = [
-  ["/colegio", "El colegio", "Cómo se estudia en Barkley", "El estudiante elige a qué hora estudiar. El colegio organiza los contenidos, comprueba lo aprendido y ofrece apoyo para continuar."],
+  ["/colegio", "El colegio", "Cómo se estudia en Barkley", "Barkley es un colegio 100 % asincrónico. No hay clases en vivo. Cada estudiante organiza su horario, revisa las lecciones y practica con el apoyo de un tutor."],
   ["/formacion", "Formación académica", "De primero básico a cuarto medio", "Consulta las asignaturas y la malla de cada curso. Barkley prepara para rendir exámenes libres ante el MINEDUC."],
   ["/familias", "Familias", "Acompañar desde casa", "Qué apoyo necesita un estudiante, cómo seguir su progreso y dónde pedir orientación."],
   ["/admision", "Admisión 2027", "Admisión y aranceles", "Revisa el valor anual, las opciones de pago y los pasos para solicitar un cupo."],
@@ -65,19 +65,19 @@ export function CabeceraInstituto({ruta}:{ruta:string}) {
 }
 
 const historias=[
-  {titulo:<>El tiempo de<br/><em>aprender.</em></>,texto:"En Barkley, cada estudiante organiza su horario y avanza cuando demuestra que comprendió. Un tutor acompaña el proceso, desde 1.º básico hasta 4.º medio.",accion:"Conoce el colegio",href:"/colegio",img:"/images/barkley-estudio.webp",seccion:"Nuestro modelo"},
+  {titulo:<>El tiempo de<br/><em>aprender.</em></>,texto:"Tu hijo elige cuándo estudiar y puede repetir cada lección. Avanza cuando demuestra que comprendió, con el apoyo de un tutor desde 1.º básico hasta 4.º medio.",accion:"Conoce el colegio",href:"/colegio",img:"/images/barkley-estudio.webp",seccion:"Nuestro modelo"},
   {titulo:<>Dentro de<br/><em>una lección.</em></>,texto:"¿Por qué dos cuartos equivalen a un medio? Explora una actividad de Matemática y descubre qué ocurre cuando necesitas otro intento.",accion:"Probar la actividad",href:"/colegio#clase-barkley",img:"/images/metodologia-asincronica.webp",seccion:"Una clase por dentro"},
-  {titulo:<>Estudiar<br/><em>en familia.</em></>,texto:"¿Cuánta ayuda necesita tu hijo? Conoce el papel del adulto en casa y las herramientas para seguir su avance por asignatura.",accion:"Orientación para familias",href:"/familias",img:"/images/acompanamiento.webp",seccion:"Apoyo en casa"}
+  {titulo:<>Estudiar<br/><em>en familia.</em></>,texto:"Tu hijo estudia sin conectarse a una clase en vivo. Conoce qué apoyo necesita en casa y cómo seguir su avance por asignatura.",accion:"Orientación para familias",href:"/familias",img:"/images/barkley-apoyo-en-casa.webp",seccion:"Apoyo en casa"}
 ];
 export function InicioInstituto({medir}:{medir:(evento:AccionPortada)=>void}){
   const [indice,cambiar]=useState(0);
   const h=historias[indice];
   return <main className="bi-home">
     <section className="bi-hero" aria-label="Conoce Barkley">
-      <img key={h.img} className="bi-imagen" src={h.img} fetchPriority="high" alt=""/>
+      <img key={h.img} className="bi-imagen" data-historia={indice} src={h.img} fetchPriority="high" alt=""/>
       <div className="bi-wrap bi-historia">
         <div aria-live="polite" key={indice}>
-          <p className="bi-label">Colegio online en Chile</p>
+          <p className="bi-label">100 % asincrónico · Sin clases en vivo</p>
           <h1>{h.titulo}</h1>
           <p>{h.texto}</p>
           <a className="bi-cta" href={h.href} onClick={()=>{if(indice===1)medir("explora_clase")}}>{h.accion} <ArrowRight/></a>

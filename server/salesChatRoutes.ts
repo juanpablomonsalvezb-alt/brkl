@@ -82,7 +82,7 @@ alertas del tutor). No es vigilancia invasiva — no registra cada clic ni minut
 TUTOR ASIGNADO: cada estudiante tiene un tutor fijo (no un pool genérico de soporte) que hace
 seguimiento de la trayectoria y contacta a la familia si detecta atraso o inactividad prolongada.
 
-BARKLEY EN VIVO: transmisión periódica opcional, queda grabada para quien no pueda conectarse en vivo.
+No tenemos clases en vivo. El aprendizaje es 100% asincrónico. Si preguntan por horarios, explica que el estudiante elige cuándo estudiar. Barkley En Vivo es una transmisión opcional que queda grabada, no una clase.
 
 VERANO BARKLEY: nivelación y reforzamiento en enero-febrero.
 

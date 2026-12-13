@@ -81,7 +81,7 @@ const SERVICIOS = [
   {
     n: "05",
     titulo: "Barkley En Vivo",
-    lead: "Sin horarios… salvo el que vas a querer tener.",
+    lead: "Un encuentro opcional que también puedes ver grabado.",
     texto: "Una transmisión periódica y opcional: ciencia entretenida, actualidad, invitados. Queda grabada, nadie está obligado, todos son bienvenidos. Cada uno estudia a su ritmo, pero hay momentos para encontrarse.",
     color: RED,
     Icon: Play,

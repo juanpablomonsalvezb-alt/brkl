@@ -78,7 +78,7 @@ const PREGUNTAS: Pregunta[] = [
     tema: "Flexibilidad familiar",
     pregunta: "¿Y si estudiar no tuviera que organizar toda la vida de tu familia?",
     idea: "La vida familiar tiene horarios, responsabilidades y ritmos distintos. Una propuesta educativa flexible puede ayudar a distribuir el tiempo de estudio de una manera más compatible con la realidad de cada hogar.",
-    conexion: "Al no depender de clases en vivo obligatorias a una hora fija, el modelo asincrónico permite organizar cuándo acceder al aprendizaje, respetando plazos y exigencias académicas. Flexibilidad no significa ausencia de planificación: requiere una rutina realista y expectativas claras.",
+    conexion: "En Barkley no hay clases en vivo. Cada estudiante elige cuándo estudiar y debe cumplir los plazos y las exigencias académicas. Flexibilidad no significa ausencia de planificación: requiere una rutina realista y expectativas claras.",
     ejemplo: "La familia puede construir una rutina de estudio que encaje con sus días, reservando momentos para aprender, descansar, compartir y realizar otras actividades.",
     cierre: "Más flexibilidad necesita una buena estructura.",
     cta: { label: "Descubre cómo funciona la modalidad", href: "/preguntas-frecuentes" },
