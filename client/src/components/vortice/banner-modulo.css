@@ -1,86 +1,29 @@
 .vx-banner-modulo {
-  --banner-base: #122d4d;
-  --banner-luz: #315b85;
-  --banner-acento: #b9dcff;
-  position: relative;
-  isolation: isolate;
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch;
   overflow: hidden;
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) clamp(112px, 29%, 235px);
-  align-items: center;
-  min-height: 158px;
-  gap: 12px;
-  margin-bottom: 18px;
-  padding: 18px clamp(16px, 3vw, 34px);
-  border-radius: 20px;
-  background:
-    radial-gradient(ellipse at right center, var(--banner-luz), transparent 60%),
-    var(--banner-base);
-  color: #fff;
+  margin: 8px 0 24px;
+  background: #f5f3ef;
+  border-block: 1px solid #c4c9c6;
 }
-
-.vx-banner-modulo[data-asignatura^="ciencias"] {
-  --banner-base: #103b40;
-  --banner-luz: #276b65;
-  --banner-acento: #b7eee1;
-}
-.vx-banner-modulo:is([data-asignatura="lenguaje"], [data-asignatura="filosofia"], [data-asignatura="artes"]) {
-  --banner-base: #382652;
-  --banner-luz: #65487f;
-  --banner-acento: #e5ccff;
-}
-.vx-banner-modulo:is([data-asignatura="historia"], [data-asignatura="educacion-ciudadana"]) {
-  --banner-base: #502c3a;
-  --banner-luz: #814d58;
-  --banner-acento: #f9d4dd;
-}
-
+.vx-banner-modulo-texto { align-self: center; padding: clamp(18px,3vw,38px); }
 .vx-banner-modulo-texto p {
-  margin: 0 0 7px;
-  color: var(--banner-acento);
-  font-size: 0.875rem;
-  font-weight: 650;
+  margin: 0 0 12px;
+  color: #38554e;
+  font: 650 .74rem/1.5 system-ui,sans-serif;
+  letter-spacing: .08em;
+  text-transform: uppercase;
 }
 .vx-banner-modulo-texto h2 {
   margin: 0;
-  color: #fff;
-  font-family: Newsreader, Georgia, serif;
-  font-size: clamp(1.55rem, 3.2vw, 2.75rem);
-  font-weight: 550;
-  line-height: 1.12;
+  color: #142b3a;
+  font: 500 clamp(1.8rem,3.8vw,3.4rem)/1.04 Newsreader,Georgia,serif;
+  text-wrap: balance;
   overflow-wrap: anywhere;
 }
-
-.vx-banner-modulo-arte {
-  position: relative;
-  display: grid;
-  place-items: center;
-}
-.vx-banner-modulo-arte::before {
-  content: "";
-  position: absolute;
-  z-index: -1;
-  width: 78%;
-  aspect-ratio: 1;
-  border: 1px solid rgb(255 255 255 / .22);
-  border-radius: 50%;
-  box-shadow: 0 0 0 14px rgb(255 255 255 / .07), 0 0 0 30px rgb(255 255 255 / .03);
-}
-.vx-banner-modulo-arte img {
-  width: 100%;
-  height: clamp(86px, 14vw, 145px);
-  object-fit: contain;
-}
-.vx-banner-modulo-arte svg {
-  width: 45%;
-  height: auto;
-  color: var(--banner-acento);
-}
-
-@media (max-width: 520px) {
-  .vx-banner-modulo {
-    min-height: 112px;
-    grid-template-columns: minmax(0, 1fr) 95px;
-    border-radius: 15px;
-  }
+.vx-banner-foto { width: 36%; min-height: 115px; object-fit: cover; }
+@media(max-width:520px) {
+  .vx-banner-foto { width: 29%; }
+  .vx-banner-modulo-texto { padding: 16px 12px; }
 }
