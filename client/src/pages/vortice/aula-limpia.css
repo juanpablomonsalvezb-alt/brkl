@@ -1023,3 +1023,12 @@
 .vx-aula-shell[data-tema-lectura="noche"] .vx-libro-fullscreen {
   background: #111827 !important;
 }
+
+.vx-aula-stepper.vx-ruta-contenido {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+@media (max-width: 520px) {
+  .vx-aula-stepper.vx-ruta-contenido {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

@@ -108,6 +108,10 @@ export interface TarjetaRepaso {
 }
 
 export interface ApoyosLeccion {
+  fuenteMultimediaMineduc?: {
+    codigo: string;
+    paginas: Partial<Record<"video1" | "video2" | "podcast" | "infografia1" | "infografia2", readonly [number, number]>>;
+  };
   mapaMental: readonly { nodo: string; detalle: string }[];
   infografiaResumen: readonly string[];
   infografiaUrl?: string | null;

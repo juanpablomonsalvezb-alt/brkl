@@ -1,3 +1,4 @@
+import { InicioContenido, RutaContenido, TramosContenido, type EtapaContenido, type PaginasContenido, type TramoContenido } from "@/components/vortice/RutaContenido";
 // Aula Universal Limpia de Vórtice (arquitectura Khan Academy + Coursera):
 // - Índice lateral plegable con selector de asignatura y lista de capítulos por unidad.
 // - Escenario central enfocado en 3 pasos claros: 1. Estudiar · 2. Practicar · 3. Comprobar.
@@ -92,16 +93,18 @@ function indiceOrdenNivel(levelId: string): number {
   return idx >= 0 ? idx : 99;
 }
 
-type PasoSimple = "estudiar" | "practicar" | "comprobar";
+type PasoSimple = EtapaContenido;
 type FormatoEstudio = "libro" | "libro_mineduc" | "video" | "presentacion" | "infografia" | "audio";
 
 function pasoDbASimple(p: PasoLeccion): PasoSimple {
+  if (p === "me_ubico") return "ubicar";
   if (p === "intentalo") return "practicar";
   if (p === "comprueba") return "comprobar";
   return "estudiar";
 }
 
 function pasoSimpleADb(p: PasoSimple): PasoLeccion {
+  if (p === "ubicar") return "me_ubico";
   if (p === "practicar") return "intentalo";
   if (p === "comprobar") return "comprueba";
   return "aprende";
@@ -270,11 +273,13 @@ export default function VorticeAula() {
   const siguienteLeccion = indiceActual >= 0 && indiceActual + 1 < lecciones.length ? lecciones[indiceActual + 1] : null;
   const progresoActual = leccion ? mapaProgreso[leccion.oaId] ?? null : null;
 
-  const [pasoSimple, setPasoSimple] = useState<PasoSimple>("estudiar");
+  const [pasoSimple, setPasoSimple] = useState<PasoSimple>("ubicar");
   const [formatoEstudio, setFormatoEstudio] = useState<FormatoEstudio>("libro");
+  const [rangoLibro, setRangoLibro] = useState<PaginasContenido | null>(null);
   const [videoActivoIdx, setVideoActivoIdx] = useState(0);
   const [infografiaActivaIdx, setInfografiaActivaIdx] = useState(0);
   useEffect(() => {
+    setRangoLibro(null);
     setVideoActivoIdx(0);
     setInfografiaActivaIdx(0);
   }, [leccion?.oaId]);
@@ -324,7 +329,7 @@ export default function VorticeAula() {
     setRespComprueba({});
     setResComprueba(null);
     setErrorAccion(null);
-    setPasoSimple(progresoActual ? pasoDbASimple(progresoActual.pasoActual) : "estudiar");
+    setPasoSimple(progresoActual ? pasoDbASimple(progresoActual.pasoActual) : "ubicar");
   }, [leccion, progresoActual]);
 
   const guardarProgresoMutation = useMutation({
@@ -569,6 +574,28 @@ export default function VorticeAula() {
         ? [{ titulo: leccion.titulo, url: infografiaUrl }]
         : [];
   const infografiaActiva = infografiasLista[infografiaActivaIdx] ?? infografiasLista[0] ?? null;
+  function comenzarEstudio(formato: FormatoEstudio) {
+    setRangoLibro(null);
+    setFormatoEstudio(formato);
+    setVideoActivoIdx(0);
+    cambiarPaso("estudiar");
+  }
+  const fuente = leccion.apoyos.fuenteMultimediaMineduc;
+  const tramos: TramoContenido[] = ([1, 2] as const).flatMap((parte) => {
+    const paginas = fuente?.paginas?.[`video${parte}`];
+    if (!paginas || !videosLista[parte - 1]) return [];
+    const recursos: TramoContenido["recursos"][number][] = [
+      { titulo: `Video ${parte}`, abrir: () => { setVideoActivoIdx(parte - 1); setFormatoEstudio("video"); } },
+    ];
+    if (libroMineduc?.libro.codigoMineduc === fuente?.codigo && paginas[0] >= libroMineduc.rango.desde && paginas[1] <= libroMineduc.rango.hasta) {
+      recursos.push({ titulo: "Leer en el MINEDUC", abrir: () => { setRangoLibro(paginas); setFormatoEstudio("libro_mineduc"); } });
+    }
+    const paginasInfografia = fuente?.paginas?.[`infografia${parte}`];
+    if (infografiasLista[parte - 1] && paginasInfografia?.[0] === paginas[0] && paginasInfografia[1] === paginas[1]) {
+      recursos.push({ titulo: `Infografía ${parte}`, abrir: () => { setInfografiaActivaIdx(parte - 1); setFormatoEstudio("infografia"); } });
+    }
+    return [{ titulo: `Tramo ${parte}`, paginas, recursos }];
+  });
   const ejercicioActual = leccion.ejerciciosPractica[idxPractica] ?? leccion.ejerciciosPractica[0];
   const respActual = ejercicioActual ? respPractica[ejercicioActual.id] : undefined;
   const nivelPistaActual = ejercicioActual ? nivelPistaPorEj[ejercicioActual.id] : undefined;
@@ -1009,39 +1036,19 @@ export default function VorticeAula() {
                       {!modoLibroFoco && (
                         <>
                           <h1 className="vx-aula-h1">{leccion.titulo}</h1>
-                          <p className="vx-aula-objetivo">{leccion.objetivo}</p>
+                          {pasoSimple !== "ubicar" && <p className="vx-aula-objetivo">{leccion.objetivo}</p>}
                         </>
                       )}
                     </div>
                   );
                 })()}
 
-                <nav className="vx-aula-stepper" aria-label="Pasos del capítulo">
-                  <button
-                    type="button"
-                    className={`vx-aula-step-btn ${pasoSimple === "estudiar" ? "activo" : ""}`}
-                    onClick={() => cambiarPaso("estudiar")}
-                  >
-                    <BookOpen size={16} />
-                    1. Estudiar
-                  </button>
-                  <button
-                    type="button"
-                    className={`vx-aula-step-btn ${pasoSimple === "practicar" ? "activo" : ""}`}
-                    onClick={() => cambiarPaso("practicar")}
-                  >
-                    <Pencil size={16} />
-                    2. Practicar
-                  </button>
-                  <button
-                    type="button"
-                    className={`vx-aula-step-btn ${pasoSimple === "comprobar" ? "activo" : ""}`}
-                    onClick={() => cambiarPaso("comprobar")}
-                  >
-                    <CheckCircle2 size={16} />
-                    3. Comprobar
-                  </button>
-                </nav>
+                <RutaContenido etapa={pasoSimple} cambiar={cambiarPaso} />
+                {pasoSimple === "ubicar" && (
+                  <InicioContenido objetivo={leccion.objetivo} inicioEnVideo={videosLista.length > 0 && !/^[1-4]b$/i.test(asignaturaActiva?.levelId ?? "")}
+                    empezar={() => comenzarEstudio(videosLista.length && !/^[1-4]b$/i.test(asignaturaActiva?.levelId ?? "") ? "video" : "libro")}
+                    leer={() => comenzarEstudio("libro")} />
+                )}
 
                 {errorAccion && (
                   <div className="vx-aula-card" style={{ borderColor: "#C85A32", background: "#FFF6F2", padding: "14px 18px" }}>
@@ -1051,6 +1058,8 @@ export default function VorticeAula() {
 
                 {pasoSimple === "estudiar" && (
                   <>
+                    {!modoVisorMineduc && <TramosContenido tramos={tramos} />}
+                    {!modoVisorMineduc && <p className="mb-2 text-sm">Elige cómo estudiar este contenido. Puedes cambiar de recurso cuando lo necesites.</p>}
                     <div className="vx-aula-formatos" role="tablist" aria-label="Formatos de estudio del capítulo">
                       {libroMineduc && (
                         <button
@@ -1058,7 +1067,7 @@ export default function VorticeAula() {
                           role="tab"
                           aria-selected={formatoEstudio === "libro_mineduc"}
                           className={`vx-aula-formato-btn vx-aula-formato-mineduc ${formatoEstudio === "libro_mineduc" ? "activo" : ""}`}
-                          onClick={() => setFormatoEstudio("libro_mineduc")}
+                          onClick={() => { setRangoLibro(null); setFormatoEstudio("libro_mineduc"); }}
                         >
                           <img
                             src="/logos/mineduc-emblema.png"
@@ -1172,11 +1181,11 @@ export default function VorticeAula() {
                           subtituloLibro={libroMineduc.libro.editorial}
                           unidadActual={libroMineduc.rango.unidad}
                           leccionActual={libroMineduc.rango.leccion}
-                          paginaInicial={libroMineduc.rango.desde}
-                          paginaFinal={libroMineduc.rango.hasta}
+                          paginaInicial={rangoLibro?.[0] ?? libroMineduc.rango.desde}
+                          paginaFinal={rangoLibro?.[1] ?? libroMineduc.rango.hasta}
                           paginasImpresas={libroMineduc.libro.paginasImpresas}
                           desfase={libroMineduc.libro.desfase}
-                          subtemas={libroMineduc.rango.subtemas}
+                          subtemas={libroMineduc.rango.subtemas?.filter(s => !rangoLibro || (s.pagina >= rangoLibro[0] && s.pagina <= rangoLibro[1]))}
                           unidades={libroMineduc.libro.unidades}
                           onCerrar={() => setFormatoEstudio("libro")}
                         />
@@ -1538,6 +1547,9 @@ export default function VorticeAula() {
                             ? "Capítulo logrado. Ya puedes avanzar al siguiente tema."
                             : "Buen intento. Revisa la Guía y vuelve a comprobar cuando te sientas listo."}
                         </strong>
+                        {resComprueba.estado !== "logrado" && (
+                          <button type="button" className="vx-aula-btn-suave ml-2" onClick={() => comenzarEstudio("libro")}>Repasar en la guía</button>
+                        )}
                       </div>
                     )}
 

@@ -18,6 +18,7 @@ interface ResumenFamilia {
   overview: { level: { id: string; name: string } | null };
   month: string;
   studyDays: number;
+  acompanamiento?: { leccionesIniciadas: number; leccionesLogradas: number };
   evaluationsInReview: { title: string; subjectName: string; completedAt: string | null }[];
   brujula: ResumenBrujulaApoderado;
 }
@@ -188,6 +189,14 @@ export default function FamiliaVista() {
                 ))}
               </ul>
             )}
+          </section>
+        )}
+
+        {data?.acompanamiento && (
+          <section className="vx-card mb-4">
+            <header><h2><BookOpen aria-hidden="true" />Actividad y aprendizaje</h2></header>
+            <p>Contenidos iniciados <strong>{data.acompanamiento.leccionesIniciadas}</strong></p>
+            <p>Contenidos con comprobación lograda <strong>{data.acompanamiento.leccionesLogradas}</strong></p>
           </section>
         )}
 
