@@ -636,7 +636,7 @@ h1{font-size:2rem;line-height:1.2}a{color:#173a83}
     <!-- Precarga la foto del hero: es el elemento LCP y sin esto solo empieza
          a descargarse cuando React monta, ya con el JS descargado y ejecutado. -->
     <link rel="preload" as="image" href="/images/barkley-estudio.webp" fetchpriority="high">
-    <script type="module" crossorigin src="/assets/index-CrTVSUeU.js"></script>
+    <script type="module" crossorigin src="/assets/index-QBePJdnX.js"></script>
     <link rel="modulepreload" crossorigin href="/assets/react-g8vXLZhv.js">
     <link rel="modulepreload" crossorigin href="/assets/query-D4MLmO1g.js">
     <link rel="modulepreload" crossorigin href="/assets/radix-BPTP4Klk.js">
@@ -644,7 +644,7 @@ h1{font-size:2rem;line-height:1.2}a{color:#173a83}
     <link rel="modulepreload" crossorigin href="/assets/charts-eQzdydnq.js">
     <link rel="modulepreload" crossorigin href="/assets/icons-Bf385_K6.js">
     <link rel="modulepreload" crossorigin href="/assets/motion-a5uicU1D.js">
-    <link rel="stylesheet" crossorigin href="/assets/index-BFKjO7uq.css">
+    <link rel="stylesheet" crossorigin href="/assets/index-DAqDU7Q3.css">
   </head>
   <body>
     <div id="root"></div>

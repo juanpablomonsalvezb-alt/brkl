@@ -1,3 +1,4 @@
+import { BannerModulo } from "@/components/vortice/BannerModulo";
 import { InicioContenido, RutaContenido, TramosContenido, type EtapaContenido, type PaginasContenido, type TramoContenido } from "@/components/vortice/RutaContenido";
 // Aula Universal Limpia de Vórtice (arquitectura Khan Academy + Coursera):
 // - Índice lateral plegable con selector de asignatura y lista de capítulos por unidad.
@@ -987,6 +988,12 @@ export default function VorticeAula() {
               </div>
             ) : (
               <>
+                {!modoVisorMineduc && (
+                  <BannerModulo modulo={leccion.modulo || "Módulo de estudio"}
+                    asignatura={asignaturaActiva?.asignatura ?? leccion.asignatura ?? "Aula"}
+                    curso={asignaturaActiva?.nivel ?? leccion.curso}
+                    slug={asignaturaActiva?.slug} media={asignaturaActiva?.levelId.endsWith("m")} />
+                )}
                 {(() => {
                   const contenidosDelModulo = lecciones.filter((l) => (l.modulo || "Unidad 1") === (leccion.modulo || "Unidad 1"));
                   const posEnModulo = contenidosDelModulo.findIndex((l) => l.oaId === leccion.oaId);
@@ -1009,7 +1016,7 @@ export default function VorticeAula() {
                         }}
                       >
                         <p className="vx-aula-kicker" style={{ margin: 0 }}>
-                          {leccion.modulo} · Contenido {posEnModulo >= 0 ? posEnModulo + 1 : 1}: {leccion.titulo}
+                          Contenido {posEnModulo >= 0 ? posEnModulo + 1 : 1}: {leccion.titulo}
                         </p>
                         {siguienteEnModulo ? (
                           <button

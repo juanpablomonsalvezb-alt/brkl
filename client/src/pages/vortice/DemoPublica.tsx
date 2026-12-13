@@ -1,3 +1,4 @@
+import { BannerModulo } from "@/components/vortice/BannerModulo";
 import { InicioContenido, RutaContenido, TramosContenido, type EtapaContenido, type PaginasContenido, type TramoContenido } from "@/components/vortice/RutaContenido";
 import { ActividadDemo, recorridoCiencias } from "./ActividadesDemoCiencias";
 import "./aula-limpia.css";
@@ -76,10 +77,10 @@ function ModuloDemo() {
   return (
     <div className="vx-editorial mx-auto w-full max-w-4xl px-4 py-6">
       <Link className="underline" href={inicio}>Volver a mi inicio</Link>
-      <header className="my-6">
-        <p>Ciencias Naturales · 8.º básico</p>
-        <h1 className="vx-serif text-4xl">Módulo 1 · Biología</h1>
-      </header>
+      <div className="mt-5">
+        <h1 className="sr-only">Aula de muestra de Vórtice</h1>
+        <BannerModulo modulo="Módulo 1 · Biología" asignatura="Ciencias Naturales" curso="8.º básico" />
+      </div>
       <label className="grid gap-2 font-semibold">Contenido
         <select className="w-full rounded-lg border bg-white p-3" value={contenido.id} onChange={e => {
           setTramo(null);
