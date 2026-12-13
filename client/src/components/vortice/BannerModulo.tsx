@@ -1,4 +1,3 @@
-
 import { miniaturaAsignatura } from "./miniaturaAsignatura";
 import "./banner-modulo.css";
 
@@ -16,13 +15,15 @@ export function BannerModulo({ modulo, asignatura, curso, slug, media }: {
   media?: boolean;
 }) {
   const arte = miniaturaAsignatura(slug ?? "", asignatura, media ? "media" : null);
+  const foto = arte && fotos[arte];
+  const archivo = foto === "ciencias" ? "microscopio-biologia.webp" : `asig-${foto}.jpg`;
   return (
     <section className="vx-banner-modulo" data-asignatura={arte ?? undefined} aria-label={modulo}>
       <div className="vx-banner-modulo-texto">
         <p>{[asignatura, curso].filter(Boolean).join(" · ")}</p>
         <h2>{modulo}</h2>
       </div>
-      {arte && fotos[arte] && <img className="vx-banner-foto" src={`/images/vortice/asig-${fotos[arte]}.jpg`} alt="" />}
+      {foto && <img className="vx-banner-foto" src={`/images/vortice/${archivo}`} alt="" />}
     </section>
   );
 }
