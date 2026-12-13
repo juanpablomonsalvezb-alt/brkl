@@ -405,7 +405,7 @@ function articleHtml(p) {
     </nav>
 
     <div class="cta-box">
-      <p><strong>¿Quieres ver cómo funciona Barkley por dentro?</strong><br>Explora una guía interactiva del aula Vórtice, sin iniciar sesión.</p>
+      <p><strong>¿Quieres ver cómo funciona Barkley por dentro?</strong><br>Entra al inicio del estudiante y explora un módulo de Ciencias en Vórtice, sin iniciar sesión.</p>
       <a class="btn-gold" href="/vortice/demo">Probar la demo gratis →</a>
     </div>
 

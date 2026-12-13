@@ -15,7 +15,8 @@ import "./inicio.css";
 type Asignatura = VorticeOverview["subjects"][number];
 
 interface Props {
-  datos: ReturnType<typeof useInicioDatos>;
+  datos?: ReturnType<typeof useInicioDatos>;
+  muestra?: VorticeOverview;
   nombre: string | null;
   linkSiguiente: string;
   aEvaluacion: boolean;
@@ -33,8 +34,8 @@ const tinte = (nombre: string, i: number) => {
   return TINTES.find(([r]) => r.test(n))?.[1] ?? ORDEN[i % ORDEN.length];
 };
 
-export function InicioPanoramico({ datos, nombre, linkSiguiente, aEvaluacion, repasosTotal, hrefAsignatura, miniatura }: Props) {
-  const ov = datos.overview.data;
+export function InicioPanoramico({ datos, muestra, nombre, linkSiguiente, aEvaluacion, repasosTotal, hrefAsignatura, miniatura }: Props) {
+  const ov = muestra ?? datos?.overview.data;
   const siguiente = ov?.nextStep;
   const [asigRutaId, setAsigRutaId] = useState<string | null>(null);
   const modulosEstadoQuery = useQuery<{ modulosAprobados: Record<string, number> }>({
@@ -44,9 +45,10 @@ export function InicioPanoramico({ datos, nombre, linkSiguiente, aEvaluacion, re
       if (!res.ok) return { modulosAprobados: {} };
       return res.json();
     },
+    enabled: !muestra,
     staleTime: 30_000,
   });
-  const modulosAprobados = modulosEstadoQuery.data?.modulosAprobados ?? {};
+  const modulosAprobados = (!muestra && modulosEstadoQuery.data?.modulosAprobados) || {};
 
   const asigRutaActiva = useMemo(() => {
     const lista = ov?.subjects ?? [];
@@ -80,12 +82,12 @@ export function InicioPanoramico({ datos, nombre, linkSiguiente, aEvaluacion, re
     s.deliveryMode === "aula_universal" && (s.aulaProgreso?.total ?? 0) > 0,
   );
   const tieneAsignaturas = !!ov?.subjects.length;
-  const inicioVacio = datos.overview.isSuccess && !tieneAsignaturas && !siguiente;
+  const inicioVacio = datos?.overview.isSuccess && !tieneAsignaturas && !siguiente;
   const escena = ov?.track ?? "basica-5-8";
-  const mapa = datos.mapa.data?.disponible ? datos.mapa.data.resumen : null;
-  const bloques = datos.bloques.data?.bloques ?? [];
+  const mapa = datos?.mapa.data?.disponible ? datos?.mapa.data.resumen : null;
+  const bloques = datos?.bloques.data?.bloques ?? [];
   const hechos = bloques.filter((b) => b.completado).length;
-  const examen = datos.panel.data?.proximaEvaluacion;
+  const examen = datos?.panel.data?.proximaEvaluacion;
   const enPractica = mapa ? mapa.enPractica + mapa.porReforzar + mapa.porComprobar : 0;
 
   return (
@@ -101,10 +103,10 @@ export function InicioPanoramico({ datos, nombre, linkSiguiente, aEvaluacion, re
         )}
         <div className="ini-saludo">
           <h1 id="ini-saludo" className="ini-hola">{saludoEstudiante(new Date().getHours(), nombre)}{inicioVacio ? "" : ". Tu siguiente paso"}</h1>
-          {datos.overview.isLoading ? (
+          {datos?.overview.isLoading ? (
             <div aria-busy="true"><Skeleton className="h-32 w-80 max-w-full rounded-2xl bg-white/20" /></div>
-          ) : datos.overview.isError ? (
-            <StateBlock tipo="error" texto="No pudimos cargar tu siguiente paso." onReintentar={() => datos.overview.refetch()} />
+          ) : datos?.overview.isError ? (
+            <StateBlock tipo="error" texto="No pudimos cargar tu siguiente paso." onReintentar={() => datos?.overview.refetch()} />
           ) : siguiente ? (
             <>
               <h2 id="ini-paso" className="ini-titulo">{siguiente.subjectName}</h2>
@@ -136,10 +138,10 @@ export function InicioPanoramico({ datos, nombre, linkSiguiente, aEvaluacion, re
       <div className="ini-cuerpo">
         {!inicioVacio && <section id="asignaturas" aria-labelledby="ini-asignaturas">
           <h2 id="ini-asignaturas" className="ini-seccion">Mis asignaturas</h2>
-          {datos.overview.isLoading ? (
+          {datos?.overview.isLoading ? (
             <div className="ini-grid" aria-busy="true">{[0, 1, 2, 3].map((i) => <Skeleton key={i} className="aspect-[3/4] w-full rounded-[26px] bg-white" />)}</div>
-          ) : datos.overview.isError ? (
-            <div className="ini-panel"><StateBlock tipo="error" texto="No pudimos cargar tus asignaturas." onReintentar={() => datos.overview.refetch()} /></div>
+          ) : datos?.overview.isError ? (
+            <div className="ini-panel"><StateBlock tipo="error" texto="No pudimos cargar tus asignaturas." onReintentar={() => datos?.overview.refetch()} /></div>
           ) : !ov?.subjects.length ? (
             <div className="ini-panel"><p>Tus cursos aparecerán aquí apenas queden asignados a tu nivel.</p></div>
           ) : (
@@ -284,10 +286,10 @@ export function InicioPanoramico({ datos, nombre, linkSiguiente, aEvaluacion, re
           </section>
         )}
 
-        <div className="ini-dos">
+        {!muestra && <div className="ini-dos">
           <section className="ini-panel ini-oscuro" aria-labelledby="ini-se">
             <h2 id="ini-se">Lo que sé</h2>
-            {datos.mapa.isLoading ? (
+            {datos?.mapa.isLoading ? (
               <Skeleton className="h-16 w-full rounded-xl bg-white/20" />
             ) : (
               <ul className="ini-cifras">
@@ -306,7 +308,7 @@ export function InicioPanoramico({ datos, nombre, linkSiguiente, aEvaluacion, re
             </div>
             <div className="ini-fila">
               {bloques.length > 0 && <ol className="ini-puntos" aria-hidden="true">{bloques.map((b, i) => <li key={b.id} data-hecho={b.completado}>{i + 1}</li>)}</ol>}
-              <p>{datos.bloques.isLoading ? "Cargando bloques" : datos.bloques.isError ? "No pudimos cargar tus bloques" : bloques.length ? `${hechos} de ${bloques.length} bloques de la semana` : "Sin bloques esta semana"}</p>
+              <p>{datos?.bloques.isLoading ? "Cargando bloques" : datos?.bloques.isError ? "No pudimos cargar tus bloques" : bloques.length ? `${hechos} de ${bloques.length} bloques de la semana` : "Sin bloques esta semana"}</p>
             </div>
             {examen && (
               <p className="ini-examen">
@@ -318,7 +320,7 @@ export function InicioPanoramico({ datos, nombre, linkSiguiente, aEvaluacion, re
               {!inicioVacio && <Link className="ini-enlace" href="/vortice/apoyo">Pedir ayuda a mi tutor</Link>}
             </div>
           </section>
-        </div>
+        </div>}
       </div>
     </div>
   );

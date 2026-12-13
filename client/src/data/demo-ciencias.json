@@ -1,0 +1,94 @@
+[
+  {
+    "id": "cie-8b-oa5",
+    "titulo": "Interacción de sistemas del cuerpo humano",
+    "recursos": [
+      {
+        "tipo": "video1",
+        "url": "https://pub-ad4fc10b506e4a40b982c72a01c4b1d2.r2.dev/demo-vortice/cie-8b-oa5/video1-1952c905f0b00e0e.mp4",
+        "paginas": [
+          8,
+          20
+        ]
+      },
+      {
+        "tipo": "video2",
+        "url": "https://pub-ad4fc10b506e4a40b982c72a01c4b1d2.r2.dev/demo-vortice/cie-8b-oa5/video2-5be1ceef35c20475.mp4",
+        "paginas": [
+          21,
+          33
+        ]
+      },
+      {
+        "tipo": "podcast",
+        "url": "https://pub-ad4fc10b506e4a40b982c72a01c4b1d2.r2.dev/demo-vortice/cie-8b-oa5/podcast-7afde6d162c32caa.m4a",
+        "paginas": [
+          8,
+          33
+        ]
+      },
+      {
+        "tipo": "infografia1",
+        "url": "https://pub-ad4fc10b506e4a40b982c72a01c4b1d2.r2.dev/demo-vortice/cie-8b-oa5/infografia1-41eadba68f6ca92c.webp",
+        "paginas": [
+          8,
+          20
+        ]
+      },
+      {
+        "tipo": "infografia2",
+        "url": "https://pub-ad4fc10b506e4a40b982c72a01c4b1d2.r2.dev/demo-vortice/cie-8b-oa5/infografia2-ce9a975663bb726b.webp",
+        "paginas": [
+          21,
+          33
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cie-8b-oa2",
+    "titulo": "La célula, sus organelos y especialización",
+    "recursos": [
+      {
+        "tipo": "video1",
+        "url": "https://pub-ad4fc10b506e4a40b982c72a01c4b1d2.r2.dev/demo-vortice/cie-8b-oa2/video1-b34e35ca5403b7b1.mp4",
+        "paginas": [
+          52,
+          60
+        ]
+      },
+      {
+        "tipo": "video2",
+        "url": "https://pub-ad4fc10b506e4a40b982c72a01c4b1d2.r2.dev/demo-vortice/cie-8b-oa2/video2-ae2ede4a9f788a35.mp4",
+        "paginas": [
+          61,
+          69
+        ]
+      },
+      {
+        "tipo": "podcast",
+        "url": "https://pub-ad4fc10b506e4a40b982c72a01c4b1d2.r2.dev/demo-vortice/cie-8b-oa2/podcast-ffdb162e750f57ce.m4a",
+        "paginas": [
+          52,
+          69
+        ]
+      },
+      {
+        "tipo": "infografia1",
+        "url": "https://pub-ad4fc10b506e4a40b982c72a01c4b1d2.r2.dev/demo-vortice/cie-8b-oa2/infografia1-5b20e3d4e9ee47ae.webp",
+        "paginas": [
+          52,
+          60
+        ]
+      },
+      {
+        "tipo": "infografia2",
+        "url": "https://pub-ad4fc10b506e4a40b982c72a01c4b1d2.r2.dev/demo-vortice/cie-8b-oa2/infografia2-e7ac18a9c992c480.webp",
+        "paginas": [
+          61,
+          69
+        ]
+      }
+    ]
+  }
+]

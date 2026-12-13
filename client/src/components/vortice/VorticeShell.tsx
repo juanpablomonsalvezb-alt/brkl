@@ -36,6 +36,7 @@ interface VorticeShellProps {
   claseRaiz?: string;
   /** Menú superior flotante en vez de barra lateral (Inicio del estudiante). */
   flotante?: boolean;
+  navegacion?: ItemNav[];
   children: ReactNode;
 }
 
@@ -131,16 +132,17 @@ export function VorticeShell({
   salirHref,
   claseRaiz,
   flotante,
+  navegacion,
   children,
 }: VorticeShellProps) {
   const [cuentaAbierta, setCuentaAbierta] = useState(false);
   const esEstudiante = variante === "estudiante";
-  const items = esEstudiante ? NAV_ESTUDIANTE : NAV_FAMILIA;
+  const items = navegacion ?? (esEstudiante ? NAV_ESTUDIANTE : NAV_FAMILIA);
   const raiz = claseRaiz
     ? claseRaiz.split(/\s+/).includes("vx") ? claseRaiz : `vx ${claseRaiz}`
     : "vx";
   const inicial = nombre?.trim().charAt(0).toLocaleUpperCase() || (esEstudiante ? "E" : "A");
-  const hrefMarca = esEstudiante ? "/vortice" : "/familia";
+  const hrefMarca = navegacion?.[0]?.href ?? (esEstudiante ? "/vortice" : "/familia");
 
   return (
     <div className={flotante ? `${raiz} vx-flotante` : raiz} data-tramo={tramo ?? undefined}>
@@ -185,7 +187,12 @@ export function VorticeShell({
         </div>
       </aside>
 
-      <VorticeNavegacionMovil variante={variante} activo={activo} salirHref={salirHref} />
+      {navegacion ? (
+        <nav className="vx-barra no-print" aria-label="Secciones" data-variante={variante}>
+          {items.map(item => <EnlaceNav key={item.id} item={item} activo={item.id === activo} />)}
+          <a className="vx-enlace-nav" href={salirHref}><LogOut size={20} />Salir</a>
+        </nav>
+      ) : <VorticeNavegacionMovil variante={variante} activo={activo} salirHref={salirHref} />}
       <main id="contenido" tabIndex={-1} className="vx-main">{children}</main>
     </div>
   );

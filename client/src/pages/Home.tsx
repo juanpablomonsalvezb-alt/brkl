@@ -976,7 +976,7 @@ export default function Home() {
               <div style={{ ...CARD, marginTop: 0, padding: "22px 24px", display: "flex", flexWrap: "wrap", alignItems: "center", justifyContent: "space-between", gap: 16 }}>
                 <div>
                   <p style={{ fontSize: 19, fontWeight: 700, color: NAVY, margin: "0 0 3px" }}>Prueba Vórtice en familia</p>
-                  <p style={{ fontSize: 15, color: TEXT, margin: 0 }}>Explora la guía interactiva de fracciones de 5.º básico, tal como se estudia en Vórtice, a tu ritmo y sin iniciar sesión.</p>
+                  <p style={{ fontSize: 15, color: TEXT, margin: 0 }}>Entra como estudiante de 8.º básico y prueba los videos, podcasts e infografías del módulo de Biología.</p>
                 </div>
                 <div style={{ display: "flex", gap: 10, flexShrink: 0 }}>
                   <a href="/vortice/demo" target="_blank" rel="noopener noreferrer"

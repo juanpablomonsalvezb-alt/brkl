@@ -153,7 +153,7 @@ function Router() {
       <Route path="/por-que-barkley" component={PorQueBarkley} />
       <Route path="/electivos" component={Electivos} />
       <Route path="/dashboard" component={Dashboard} />
-      <Route path="/vortice/demo" component={DemoPublica} />
+      <Route path="/vortice/demo/:modulo?" component={DemoPublica} />
       <Route path="/vortice/admin" component={VorticeAdmin} />
       <Route path="/vortice" component={VorticeInicio} />
       <Route path="/vortice/semana" component={VorticeSemana} />
