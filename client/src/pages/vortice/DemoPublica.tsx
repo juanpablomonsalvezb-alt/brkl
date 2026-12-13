@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { lazy, Suspense, useEffect, useState } from "react";
 import { Link, useRoute } from "wouter";
 import { VorticeShell } from "@/components/vortice/VorticeShell";
 import contenidos from "@/data/demo-ciencias.json";
@@ -6,6 +6,11 @@ import type { VorticeOverview, NextStep } from "@shared/vortice";
 import { InicioPanoramico } from "./InicioPanoramico";
 import "./vortice.css";
 import "./vortice-editorial.css";
+
+import { obtenerLibroMineducParaOa } from "@/data/libros-mineduc/registroMineduc";
+
+const Guia = lazy(() => import("./GuiaDemoCiencias"));
+const Visor = lazy(() => import("@/components/vortice/VisorLibro"));
 
 const inicio = "/vortice/demo";
 const modulo = inicio + "/modulo-1";
@@ -29,13 +34,20 @@ const muestra: VorticeOverview = {
   nextStep: siguiente, totals: { totalItems, completedItems: 0, percent: 0 },
 };
 const etiquetas: Record<string, string> = {
-  video1: "Video 1", video2: "Video 2", podcast: "Podcast", infografia1: "Infografía 1", infografia2: "Infografía 2",
+  guia: "Guía de estudio", libro: "Libro MINEDUC", video1: "Video 1", video2: "Video 2", podcast: "Podcast", infografia1: "Infografía 1", infografia2: "Infografía 2",
 };
 
 function ModuloDemo() {
   const [contenido, seleccionar] = useState(contenidos[0]);
   const [tipo, cambiarTipo] = useState("video1");
-  const recurso = contenido.recursos.find(r => r.tipo === tipo)!;
+  const [tramo, setTramo] = useState<number[] | null>(null);
+  const libro = obtenerLibroMineducParaOa(contenido.id);
+  const recurso = contenido.recursos.find(r => r.tipo === tipo);
+  const paginasLibro = tramo ?? (libro ? [libro.rango.desde, libro.rango.hasta] : []);
+  function abrirLibro(paginas: number[]) {
+    setTramo(paginas);
+    cambiarTipo("libro");
+  }
   const etiqueta = etiquetas[tipo];
   return (
     <div className="vx-editorial mx-auto w-full max-w-4xl px-4 py-6">
@@ -46,6 +58,7 @@ function ModuloDemo() {
       </header>
       <label className="grid gap-2 font-semibold">Contenido
         <select className="w-full rounded-lg border bg-white p-3" value={contenido.id} onChange={e => {
+          setTramo(null);
           seleccionar(contenidos.find(c => c.id === e.target.value)!);
           cambiarTipo("video1");
         }}>
@@ -54,13 +67,26 @@ function ModuloDemo() {
       </label>
       <section className="vx-paper my-5 rounded-2xl border p-4 sm:p-6" aria-label="Recursos del contenido">
         <div className="mb-5 flex flex-wrap gap-2" aria-label="Elegir recurso" role="group">
-          {contenido.recursos.map(r => <button type="button" key={r.tipo} aria-pressed={r.tipo === tipo}
+          {["guia", "libro", ...contenido.recursos.map(r => r.tipo)].map(id => <button type="button" key={id} aria-pressed={id === tipo}
             className="rounded-full border px-4 py-2 font-semibold aria-pressed:bg-[#193f78] aria-pressed:text-white"
-            onClick={() => cambiarTipo(r.tipo)}>{etiquetas[r.tipo]}</button>)}
+            onClick={() => { setTramo(null); cambiarTipo(id); }}>{etiquetas[id]}</button>)}
         </div>
         <h2 className="vx-serif text-2xl">{etiqueta} · {contenido.titulo}</h2>
-        <p className="mb-4">Texto del estudiante MINEDUC · páginas {recurso.paginas.join("–")}</p>
-        {tipo.startsWith("video") ? (
+        {recurso && <button type="button" className="mb-4 underline" onClick={() => abrirLibro(recurso.paginas)}>
+          Leer las páginas {recurso.paginas.join("–")} del libro MINEDUC
+        </button>}
+        {tipo === "guia" ? (
+          <Suspense fallback={<p>Cargando guía…</p>}><Guia key={contenido.id} oa={contenido.id} /></Suspense>
+        ) : tipo === "libro" && libro?.pdfUrlEfectiva ? (
+          <Suspense fallback={<p>Cargando libro…</p>}>
+            <Visor key={contenido.id + paginasLibro.join("-")} pdfUrl={libro.pdfUrlEfectiva}
+              titulo={libro.libro.titulo} subtituloLibro={libro.libro.editorial} unidadActual={libro.rango.unidad}
+              leccionActual={libro.rango.leccion} paginaInicial={paginasLibro[0]} paginaFinal={paginasLibro[1]}
+              paginasImpresas={libro.libro.paginasImpresas} desfase={libro.libro.desfase} unidades={libro.libro.unidades}
+              subtemas={libro.rango.subtemas?.filter(s => s.pagina >= paginasLibro[0] && s.pagina <= paginasLibro[1])}
+              onCerrar={() => cambiarTipo("guia")} />
+          </Suspense>
+        ) : !recurso ? <p>Libro no disponible.</p> : tipo.startsWith("video") ? (
           <video key={recurso.url} controls playsInline preload="metadata" className="aspect-video w-full rounded-lg bg-black" src={recurso.url} aria-label={etiqueta} />
         ) : tipo === "podcast" ? (
           <audio key={recurso.url} controls preload="metadata" className="w-full" src={recurso.url} aria-label={etiqueta} />
