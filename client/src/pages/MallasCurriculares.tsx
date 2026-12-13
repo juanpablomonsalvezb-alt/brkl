@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
 import { Link } from "wouter";
-import { ArrowLeft, BookOpen, Calendar, CheckCircle2, Clock, Printer } from "lucide-react";
+import { ArrowLeft, BookOpen, Calendar, CheckCircle2, Clock, Download } from "lucide-react";
 import {
   MALLAS_CURRICULARES,
   type MallaNivelAnual,
@@ -83,25 +83,25 @@ export default function MallasCurriculares() {
               Inicio Barkley
             </Link>
           </div>
-          <button
-            type="button"
-            onClick={() => window.print()}
+          <a
+            href={`/mallas-pdf/malla-${nivelId.replace("b", "-basico").replace("m", "-medio")}.pdf`}
+            download
             className="inline-flex items-center gap-2 rounded-full border border-[#DDD7CC] bg-white px-4 py-2 text-sm font-medium text-[#1F2430] transition hover:bg-[#F3EFE8]"
           >
-            <Printer className="h-4 w-4" />
+            <Download className="h-4 w-4" />
             Descargar PDF
-          </button>
+          </a>
         </div>
 
         <header className="mb-8 rounded-3xl border border-[#E6E0D6] bg-white p-6 shadow-sm sm:p-8">
           <p className="mb-2 text-xs font-semibold uppercase tracking-[0.14em] text-[#B8531E]">
-            Planificación Macro Anual · MINEDUC 2026
+            Planificación anual · Barkley 2027
           </p>
           <h1 className="font-serif text-3xl font-semibold tracking-tight text-[#14171F] sm:text-4xl">
             Mallas Curriculares Anuales
           </h1>
           <p className="mt-3 max-w-3xl text-justify text-base leading-relaxed text-[#464E5F]">
-            Organización semestral oficial de Barkley Instituto para todos los cursos de 1.º Básico a 4.º Medio, alineada a las Guías Digitales del Docente MINEDUC 2026 y al calendario real de Exámenes Libres.
+            Todas las asignaturas desarrollan contenidos de marzo a agosto. El repaso comienza el 1 de septiembre y termina el 15 de octubre, excepto en 4.º medio, que cierra el 15 de septiembre.
           </p>
 
           <div className="mt-6 flex flex-wrap gap-2 print:hidden" role="tablist" aria-label="Seleccionar curso">
@@ -264,7 +264,7 @@ export default function MallasCurriculares() {
                       <thead>
                         <tr className="border-b border-[#E6E0D6] text-xs uppercase tracking-wider text-[#5A6273]">
                           <th className="py-2 pr-3">Sem.</th>
-                          <th className="py-2 pr-3">Unidad y semanas</th>
+                          <th className="py-2 pr-3">Módulo y período</th>
                           <th className="py-2 pr-3">OA</th>
                           <th className="py-2 pr-3">Capítulo / Objetivo</th>
                           <th className="py-2 text-right">Estado en Vórtice</th>
@@ -275,7 +275,7 @@ export default function MallasCurriculares() {
                           <tr key={`${asig.slug}-${oa.oaCodigo}`} className="border-b border-[#F1ECE3] last:border-b-0">
                             <td className="py-3 pr-3 font-semibold text-[#1A4B8C]">{oa.semestre}</td>
                             <td className="py-3 pr-3 text-[#464E5F]">
-                              {oa.unidad} · {oa.semanas}
+                              {oa.unidad} · {oa.periodo}
                             </td>
                             <td className="py-3 pr-3 font-mono text-xs font-semibold text-[#14171F]">{oa.oaCodigo}</td>
                             <td className="py-3 pr-3 text-[#1F2430]">
@@ -316,7 +316,7 @@ export default function MallasCurriculares() {
               Malla detallada de {mallaActual.nombre} en preparación
             </h3>
             <p className="mx-auto mt-2 max-w-xl text-sm text-[#5A6273]">
-              El calendario semestral y las fechas oficiales de Exámenes Libres MINEDUC 2026 ya están definidos arriba. El desglose por OA y las Guías de estudio se publicarán progresivamente siguiendo el modelo de 5.º Básico.
+              El calendario de estudio se indica arriba. El desglose por OA y las Guías de estudio se publicarán progresivamente siguiendo el modelo de 5.º Básico.
             </p>
           </section>
         )}

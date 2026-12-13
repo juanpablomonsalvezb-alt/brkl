@@ -1,6 +1,4 @@
-// Fuente de verdad estructurada de las 12 Mallas Curriculares Anuales Macro de Vórtice.
-// Alineada a los 12 Temarios UCE MINEDUC 2026 y al Calendario Oficial de Exámenes Libres
-// (inicio 1 de marzo; 1.ºB-3.ºM: 19 al 30 oct; 4.ºM y NEE: 21 sep al 2 oct).
+// Planificación interna 2027. Los objetivos y módulos de Vórtice conservan su orden original.
 import mallasJson from "./mallas-12-cursos.json";
 
 export type NivelIdMalla =
@@ -14,7 +12,7 @@ export interface ItemOaMalla {
   oaId?: string;
   semestre: SemestreMalla;
   unidad: string;
-  semanas: string;
+  periodo: string;
   titulo: string;
   nucleoExamen: boolean;
   estado: "listo" | "pendiente";
@@ -46,67 +44,41 @@ export interface MallaNivelAnual {
   asignaturas: readonly AsignaturaMalla[];
 }
 
-const CALENDARIO_REGULAR_1B_3M: readonly BloqueCalendarioMalla[] = [
-  {
-    etiqueta: "Semestre 1",
-    fechas: "1 de marzo al 19 de junio",
-    duracion: "15 semanas",
-    foco: "Módulos 1 y 2 · Núcleo base de todas las asignaturas + cierre semestral",
-  },
-  {
-    etiqueta: "Receso de invierno",
-    fechas: "22 de junio al 3 de julio",
-    duracion: "2 semanas",
-    foco: "Descanso o nivelación opcional mediante Ruta de Rescate",
-  },
-  {
-    etiqueta: "Semestre 2",
-    fechas: "6 de julio al 25 de septiembre",
-    duracion: "12 semanas",
-    foco: "Módulos 3 y 4 · Cobertura del 100 % de los contenidos del Temario UCE",
-  },
-  {
-    etiqueta: "Cierre y Simulacros",
-    fechas: "28 de septiembre al 16 de octubre",
-    duracion: "2,5 semanas",
-    foco: "Sin materia nueva · Simulacros cronometrados + repaso de errores",
-  },
-  {
-    etiqueta: "Rendición Oficial",
-    fechas: "19 al 30 de octubre de 2026",
-    duracion: "2 semanas",
-    foco: "Exámenes Libres MINEDUC presenciales (3.º Período regular)",
-  },
-];
+// Las semanas de la extracción original no son un calendario anual. La cantidad
+// de módulos de cada asignatura determina la duración de sus bloques de estudio.
+const periodos: Record<number, readonly string[]> = {
+  2: ["Marzo a junio", "Julio y agosto"],
+  3: ["Marzo y abril", "Mayo y junio", "Julio y agosto"],
+  4: ["Marzo y abril", "Mayo y junio", "Julio", "Agosto"],
+};
 
-const CALENDARIO_4M_NEE: readonly BloqueCalendarioMalla[] = [
-  {
-    etiqueta: "Semestre 1",
-    fechas: "1 de marzo al 29 de mayo",
-    duracion: "13 semanas",
-    foco: "Módulos 1 y 2 · Núcleo base prioritario para 4.º Medio y NEE",
-  },
-  {
-    etiqueta: "Semestre 2",
-    fechas: "1 de junio al 28 de agosto",
-    duracion: "12 semanas",
-    foco: "Módulos 3 y 4 · Cobertura completa del Temario UCE",
-  },
-  {
-    etiqueta: "Cierre y Simulacros",
-    fechas: "31 de agosto al 18 de septiembre",
-    duracion: "2,5 semanas",
-    foco: "Repaso focalizado y simulacros cronometrados antes de rendir",
-  },
-  {
-    etiqueta: "Rendición Oficial",
-    fechas: "21 de septiembre al 2 de octubre de 2026",
-    duracion: "2 semanas",
-    foco: "Exámenes Libres MINEDUC presenciales (2.º Período · 4.º Medio y NEE)",
-  },
-];
+function planificar(asig: (typeof mallasJson)[NivelIdMalla][number]): AsignaturaMalla {
+  const unidades = [...new Set(asig.oas.map(oa => oa.unidad))];
+  const bloques = periodos[unidades.length];
+  if (!bloques) throw new Error("Revisar distribución de módulos de " + asig.nombre);
+  return {
+    ...asig,
+    oas: asig.oas.map(({semanas: _semanas, ...oa}) => {
+      const i = unidades.indexOf(oa.unidad);
+      return {
+        ...oa,
+        periodo: bloques[i],
+        semestre: i < Math.ceil(unidades.length / 2) ? "S1" : "S2",
+        estado: oa.estado === "listo" ? "listo" : "pendiente",
+      };
+    }),
+  };
+}
 
-const DATA_POR_NIVEL = mallasJson as Record<NivelIdMalla, AsignaturaMalla[]>;
+function calendario(cuartoMedio: boolean): BloqueCalendarioMalla[] {
+  return [
+    { etiqueta: "Semestre 1", fechas: "Marzo a junio", duracion: "4 meses", foco: "Estudio de los primeros contenidos y práctica por asignatura." },
+    { etiqueta: "Semestre 2", fechas: "Julio y agosto", duracion: "2 meses", foco: "Desarrollo de los últimos módulos. Los contenidos nuevos terminan el 31 de agosto." },
+    { etiqueta: "Repaso y consolidación", fechas: cuartoMedio ? "1 al 15 de septiembre" : "1 de septiembre al 15 de octubre",
+      duracion: cuartoMedio ? "Primera quincena" : "Mes y medio",
+      foco: "Todas las asignaturas. Revisión de dificultades, práctica y simulacros, sin contenidos nuevos." },
+  ];
+}
 
 function crearMallaNivel(
   nivelId: NivelIdMalla,
@@ -114,21 +86,16 @@ function crearMallaNivel(
   ciclo: "Educación Básica" | "Educación Media",
   esCuartoMedio = false,
 ): MallaNivelAnual {
-  const asignaturas = DATA_POR_NIVEL[nivelId] ?? [];
+  const asignaturas = mallasJson[nivelId].map(planificar);
   return {
     nivelId,
     nombre,
     ciclo,
-    periodoExamen: esCuartoMedio
-      ? "21 de septiembre al 2 de octubre de 2026 (2.º Período)"
-      : "19 al 30 de octubre de 2026 (3.º Período regular)",
-    inscripcionExamen: "12 de mayo al 17 de julio de 2026 (Ayuda Mineduc con ClaveÚnica)",
-    resultadosExamen: esCuartoMedio ? "27 de octubre de 2026" : "20 de noviembre de 2026",
-    reglasPrueba:
-      ciclo === "Educación Básica"
-        ? "Pruebas presenciales por asignatura (25 preguntas, 90 min). Se permite calculadora en Matemática y diccionario en Inglés desde 5.º Básico."
-        : "Pruebas presenciales por asignatura según Temario UCE MINEDUC 2026. Planificación alineada a Bases Curriculares vigentes y PAES.",
-    calendario: esCuartoMedio ? CALENDARIO_4M_NEE : CALENDARIO_REGULAR_1B_3M,
+    periodoExamen: "Según calendario oficial del MINEDUC para 2027",
+    inscripcionExamen: "Consultar el portal Ayuda Mineduc",
+    resultadosExamen: "Según el período de rendición",
+    reglasPrueba: "Las fechas de esta malla corresponden al programa de Barkley. El MINEDUC determina las fechas y condiciones del examen.",
+    calendario: calendario(esCuartoMedio),
     estadoMalla: asignaturas.length > 0 ? "completa" : "en_construccion",
     asignaturas,
   };

@@ -1141,7 +1141,7 @@ export default function Home() {
             <div style={{ textAlign: "center" }}>
               <a href="/docs/malla-curricular-barkley.pdf" download
                 style={{ display: "inline-flex", alignItems: "center", gap: 8, textDecoration: "none", color: NAVY, border: `1.5px solid ${NAVY}`, borderRadius: 999, padding: "12px 26px", fontSize: 15, fontWeight: 700 }}>
-                <Download style={{ width: 17, height: 17 }} /> Descargar folleto y malla curricular (PDF)
+                <Download style={{ width: 17, height: 17 }} /> Descargar las 12 mallas curriculares (PDF)
               </a>
             </div>
           </Reveal>

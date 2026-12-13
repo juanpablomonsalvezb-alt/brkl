@@ -420,7 +420,7 @@ export default function AdminPlanificacionGantt() {
                     <li key={c.oaCodigo} style={{ color: "var(--vx-ink)" }}>
                       <strong>{c.titulo}</strong>{" "}
                       <span style={{ color: "var(--vx-muted)", fontSize: 12 }}>
-                        (ref. interna {c.oaCodigo} · {c.semanas})
+                        (ref. interna {c.oaCodigo} · {c.periodo})
                       </span>
                       {esDenso && (
                         <span style={{ marginLeft: 8, padding: "1px 7px", borderRadius: 999, background: "#FFF3EE", color: "#B8531E", fontSize: 11, fontWeight: 700 }}>

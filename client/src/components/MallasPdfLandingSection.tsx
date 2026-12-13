@@ -144,7 +144,7 @@ export default function MallasPdfLandingSection() {
               Descarga la Malla Curricular 2027 de tu curso
             </h2>
             <p style={{ margin: 0, fontSize: 16, color: "#3a4656", lineHeight: 1.6 }}>
-              Revisa mes a mes las unidades de cada asignatura alineadas al temario oficial de Exámenes Libres MINEDUC, desde 1.º Básico hasta 4.º Medio.
+              En todas las asignaturas, los contenidos se estudian de marzo a agosto. Del 1 de septiembre al 15 de octubre se trabaja solo en repaso y consolidación. En 4.º medio, el repaso finaliza el 15 de septiembre.
             </p>
           </div>
           <a
