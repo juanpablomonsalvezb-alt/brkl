@@ -14,8 +14,7 @@ const pesos = (valor: number) => "$" + valor.toLocaleString("es-CL");
 
 export function RutaPaesPortada() {
   const [nivel, setNivel] = useState("4.º medio");
-  const [elegidas, elegir] = useState<string[]>(["CL", "M1"]);
-  const [confirmar, setConfirmar] = useState(false);
+  const [elegidas, elegir] = useState<string[]>([]);
   const [anual, setAnual] = useState(false);
   const [colegio, setColegio] = useState(false);
   const fecha = new Intl.DateTimeFormat("sv-SE", { timeZone:"America/Santiago" }).format(new Date());
@@ -28,26 +27,19 @@ export function RutaPaesPortada() {
   const escolar = colegio && lista ? (anual ? ESCOLAR_NUMEROS.pagoUnico : ESCOLAR_NUMEROS.listaAnual) : 0;
   const regular = lista + (colegio && lista ? ESCOLAR_NUMEROS.listaAnual : 0);
   function cambiar(id:string) {
-    setConfirmar(false);
-    if ((id === "CL" || id === "M1") && elegidas.includes(id)) { setConfirmar(true); return; }
-    const proximas = new Set(elegidas);
-    if (proximas.has(id)) proximas.delete(id);
-    else {
-      proximas.add(id);
-      if (["CL","M1","M2"].includes(id)) { proximas.add("CL"); proximas.add("M1"); }
-    }
-    elegir([...proximas]);
+    elegir(actuales => actuales.includes(id)
+      ? actuales.filter(prueba => prueba !== id)
+      : [...actuales, id]);
   }
   const seleccion = pruebas.filter(([id])=>elegidas.includes(id)).map(([id])=>id).join(", ");
   const correo = "mailto:admisiones@barkleyinstituto.cl?subject="+encodeURIComponent("Consulta Ruta PAES 2027")+"&body="+encodeURIComponent("Quiero consultar por Ruta PAES para "+nivel+". Pruebas: "+seleccion+". Modalidad: "+(anual?"pago anual":"cuotas")+". "+(colegio?"Con colegio.":"Solo módulo.")+" Total estimado sin matrícula: "+pesos(modulo+escolar)+".");
   return <section id="ruta-paes" className="rp-portada" aria-labelledby="rp-titulo"><div className="bi-wrap">
-    <header><p className="bi-label">3.º y 4.º medio · Propuesta 2027</p><h2 id="rp-titulo">Ruta PAES</h2><p>Elige las pruebas que necesitas preparar y compara el valor del módulo solo o junto al colegio.</p></header>
+    <header><p className="bi-label">3.º y 4.º medio · Propuesta 2027</p><h2 id="rp-titulo">Ruta PAES</h2><p>Elige de una a cinco pruebas para preparar con Barkley y compara el valor del módulo solo o junto al colegio.</p></header>
     <div className="rp-layout"><div className="rp-opciones">
       <label className="rp-nivel">Curso del estudiante <select value={nivel} onChange={e=>setNivel(e.target.value)}><option>3.º medio</option><option>4.º medio</option></select></label>
       <fieldset><legend>Elige tus pruebas</legend>
       {pruebas.map(([id,nombre,tipo,valor])=><label className="rp-prueba" key={id}><input type="checkbox" checked={elegidas.includes(id)} onChange={()=>cambiar(id)}/><span>{nombre}<small>{tipo}</small></span><strong>{pesos(valor)}<small>al mes</small></strong></label>)}</fieldset>
-      {confirmar && <div className="rp-aviso" role="group" aria-label="Confirmar cambio">¿Ya tienes cubiertas Lectora y M1? Al quitarlas también se retira M2.<div><button onClick={()=>{elegir(elegidas.filter(id=>!["CL","M1","M2"].includes(id)));setConfirmar(false)}}>Sí, quitarlas</button> <button onClick={()=>setConfirmar(false)}>Conservarlas</button></div></div>}
-      <p>Lectora y M1 se seleccionan juntas. Elige Ciencias o Historia según tu carrera y revisa si también exige M2.</p>
+      <p>Competencia Lectora y M1 son obligatorias para rendir la PAES. En Barkley puedes preparar cualquiera por separado, incluso solo M2 o una electiva.</p>
     </div><aside className="rp-resumen" aria-live="polite"><p>Tu estimación · {nivel}</p>
       <h3>{pesos(modulo + escolar)}</h3><p>Total {colegio?"con colegio":"del módulo"} · sin matrícula</p>
       {regular>modulo+escolar && <p><s>{pesos(regular)}</s> · Ahorras {pesos(regular-modulo-escolar)}</p>}
