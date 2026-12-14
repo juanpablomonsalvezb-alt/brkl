@@ -3,7 +3,7 @@ import { motion, AnimatePresence, useReducedMotion } from "framer-motion";
 import { ArrowUpRight } from "lucide-react";
 
 type Herramienta = {
-  id: "asincrono" | "vortice" | "umbral" | "brujula" | "together";
+  id: "vortice" | "umbral" | "brujula" | "together";
   name: string;
   role: string;
   text: string;
@@ -219,30 +219,9 @@ function EscenaTogether({ color }: { color: string }) {
   );
 }
 
-function EscenaAsincrona({ color }: { color: string }) {
-  const reduce = useReducedMotion();
-  return <g>
-    <circle cx="260" cy="172" r="110" fill="#143a60" stroke="#87b8d6" strokeWidth="1.5"/>
-    {Array.from({length: 60}, (_, i) => <path key={i} d={i % 5 ? "M260 71v4" : "M260 71v12"}
-      transform={`rotate(${i * 6} 260 172)`} stroke={i % 5 ? "#77a1bc" : "#fff"} strokeWidth={i % 5 ? 1 : 2.5}/>)}
-    <motion.g style={{transformOrigin:"260px 172px"}} animate={reduce ? {rotate:55} : {rotate:[-65,-65,55,55,115,115]}}
-      transition={{duration:8,repeat:reduce ? 0 : Infinity, ease:"easeInOut"}}>
-      <path d="M260 172v-76" stroke={color} strokeLinecap="round" strokeWidth="5"/>
-    </motion.g>
-    <path d="M260 172l-35 24" stroke="white" strokeLinecap="round" strokeWidth="6"/>
-    <circle cx="260" cy="172" r="8" fill="#eef7fb"/>
-    {["Estudia", "Pausa", "Retoma"].map((label,i)=><g key={label} transform={`translate(${70+132*i} 314)`}>
-      <rect width="116" height="39" rx="19" fill="#153a5c" stroke="#7799b2"/>
-      <motion.rect width="116" height="39" rx="19" fill={color} animate={reduce ? {opacity:0.22} : {opacity:[0.08,0.55,0.08]}}
-        transition={{duration:4,delay:1.33*i,repeat:reduce ? 0 : Infinity}}/>
-      <text x="58" y="25" textAnchor="middle" fill="white" fontSize="16" fontFamily={SANS}>{label}</text>
-    </g>)}
-  </g>;
-}
+const ESCENAS = { vortice: EscenaVortice, umbral: EscenaUmbral, brujula: EscenaBrujula, together: EscenaTogether };
 
-const ESCENAS = { asincrono: EscenaAsincrona, vortice: EscenaVortice, umbral: EscenaUmbral, brujula: EscenaBrujula, together: EscenaTogether };
-
-export function Escenario({ h }: { h: Pick<Herramienta, "id" | "name" | "color"> }) {
+function Escenario({ h }: { h: Herramienta }) {
   const Escena = ESCENAS[h.id];
   return (
     <svg viewBox="0 0 520 390" role="img" aria-label={`Ilustración de ${h.name}`} style={{ width: "100%", height: "100%", display: "block" }}>

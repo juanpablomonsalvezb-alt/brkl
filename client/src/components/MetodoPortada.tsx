@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { ArrowUpRight } from "lucide-react";
-import { Escenario } from "./MetodoHerramientas";
+import { EsculturaMetodo } from "./EsculturaMetodo";
 import "./metodo-portada.css";
 
 const pilares = [
@@ -23,7 +23,7 @@ export function MetodoPortada() {
       </div>
       <div className="bk-metodo-panel">
         <div className="bk-metodo-arte" key={pilar.id}>
-          <Escenario h={{ ...pilar, color: "#64bbcb" }} />
+          <EsculturaMetodo id={pilar.id} />
         </div>
         <div className="bk-metodo-copy" aria-live="polite">
           <p className="bi-label">{pilar.name}</p>
