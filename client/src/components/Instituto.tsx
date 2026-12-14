@@ -2,6 +2,9 @@ import { useEffect, useState } from "react";
 import { ArrowRight, ArrowUpRight, ArrowLeft, Menu, X, ChevronDown } from "lucide-react";
 import type { AccionPortada } from "./BarkleyPortada";
 import "./instituto.css";
+import BloqueValor from "./BloqueValor";
+import { RutaPaesPortada } from "./RutaPaesPortada";
+import { MetodoPortada } from "./MetodoPortada";
 
 const secciones = [
   ["/colegio", "El colegio", "Cómo se estudia en Barkley", "Barkley es un colegio 100 % asincrónico. No hay clases en vivo. Cada estudiante organiza su horario, revisa las lecciones y practica con el apoyo de un tutor."],
@@ -100,6 +103,9 @@ export function InicioInstituto({medir}:{medir:(evento:AccionPortada)=>void}){
       <img src="/images/metodologia-asincronica.webp" loading="lazy" alt="Estudiante trabajando desde casa"/>
       <div><p className="bi-label">En el aula · Ciencias Naturales</p><h2>¿Cómo trabajan juntos los sistemas del cuerpo humano?</h2><p>Entra como estudiante de 8.º básico, abre el módulo de Biología y explora sus videos, podcasts e infografías.</p><a className="bi-cta" href="/vortice/demo" onClick={()=>medir("explora_clase")}>Explorar la demo de Vórtice <ArrowRight/></a></div>
     </div></section>
+    <MetodoPortada />
+    <BloqueValor />
+    <RutaPaesPortada />
     <section className="bi-wrap bi-academia"><div><p className="bi-label">Admisión 2027</p><h2>Antes de elegir</h2><p>Revisa el calendario, los costos y el acompañamiento que necesitará tu hijo en casa.</p></div>
       <div><a href="/admision#precio" onClick={()=>medir("consulta_arancel")}>Aranceles y matrícula <ArrowRight/></a><a href="/formacion#calendario">Calendario académico <ArrowRight/></a><a href="/es-para-mi-hijo/" onClick={()=>medir("abre_test")}>¿Es Barkley para mi hijo? <ArrowRight/></a><a href="/familias#consultas">Hacer una consulta <ArrowRight/></a></div>
     </section>

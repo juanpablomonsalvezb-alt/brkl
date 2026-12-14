@@ -1,0 +1,149 @@
+.vx-aula-repaso {
+  display: grid;
+  gap: 1rem;
+}
+
+.vx-repaso-actividad h2 {
+  font-family: Newsreader, Georgia, serif;
+  font-size: 1.5rem;
+  margin: 0 0 0.4rem;
+}
+
+.vx-repaso-actividad h3 {
+  font-size: 1rem;
+  margin: 0 0 0.6rem;
+}
+
+.vx-repaso-actividad p,
+.vx-aula-repaso-bloqueado {
+  color: var(--vx-muted, #525a6b);
+}
+
+.vx-aula-repaso-bloqueado {
+  font-size: 0.82rem;
+  margin: 0.25rem 0 0.45rem;
+}
+
+.vx-repaso-rosco-interior {
+  aspect-ratio: 1;
+  margin: 0.5rem auto 1rem;
+  position: relative;
+  width: min(100%, 17rem);
+}
+
+.vx-repaso-rosco {
+  inset: 0;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  position: absolute;
+}
+
+.vx-repaso-rosco li {
+  position: absolute;
+  transform: translate(-50%, -50%);
+}
+
+.vx-repaso-rosco button {
+  background: var(--vx-surface, #fff);
+  border: 1px solid var(--vx-line-strong, #bdc7d8);
+  border-radius: 50%;
+  color: inherit;
+  cursor: pointer;
+  font-weight: 700;
+  height: 2.8rem;
+  width: 2.8rem;
+}
+
+.vx-repaso-rosco button[data-estado="resuelta"] {
+  background: #245f45;
+  border-color: #245f45;
+  color: white;
+}
+
+.vx-repaso-rosco button[data-estado="intento"] {
+  border-color: #bd7138;
+  border-style: dashed;
+}
+
+.vx-repaso-rosco button[aria-pressed="true"] {
+  outline: 2px solid var(--vx-primary, #1a4b8c);
+  outline-offset: 3px;
+}
+
+.vx-repaso-rosco-avance {
+  left: 50%;
+  margin: 0;
+  pointer-events: none;
+  position: absolute;
+  text-align: center;
+  top: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.vx-repaso-rosco-avance strong {
+  display: block;
+  font-size: 1.35rem;
+}
+
+.vx-repaso-actividad form input {
+  background: var(--vx-surface, #fff);
+  border: 1px solid var(--vx-line-strong, #bdc7d8);
+  border-radius: 10px;
+  color: inherit;
+  display: block;
+  margin-top: 0.5rem;
+  min-height: 44px;
+  padding: 0.5rem 0.75rem;
+  width: 100%;
+}
+
+.vx-repaso-respuesta {
+  margin: 0.55rem 0;
+  min-height: 1.15em;
+}
+
+.vx-repaso-acciones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.vx-repaso-secuencia {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+  margin-top: 1rem;
+}
+
+.vx-repaso-secuencia ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.vx-repaso-secuencia ol {
+  margin: 0;
+  padding-left: 1.3rem;
+}
+
+.vx-repaso-secuencia li {
+  margin-bottom: 0.45rem;
+}
+
+.vx-repaso-secuencia ol .vx-aula-btn-suave {
+  display: flex;
+  margin-top: 0.2rem;
+}
+
+.vx-aula-repaso button:focus-visible,
+.vx-repaso-actividad form input:focus-visible {
+  outline: 2px solid var(--vx-primary, #1a4b8c);
+  outline-offset: 3px;
+}
+
+.vx-aula-repaso button:disabled,
+.vx-aula-repaso-acceso:disabled {
+  cursor: not-allowed;
+  opacity: 0.65;
+}

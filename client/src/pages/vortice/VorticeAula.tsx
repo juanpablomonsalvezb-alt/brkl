@@ -43,11 +43,14 @@ import {
 import { VorticeNavegacionMovil } from "@/components/vortice/VorticeShell";
 import GuiaEstudioModulo from "@/components/vortice/GuiaEstudioModulo";
 import BorradorDigital from "@/components/vortice/BorradorDigital";
+import RepasoBiologia8b from "@/components/vortice/RepasoBiologia8b";
 import { obtenerLibroMineducParaOa } from "@/data/libros-mineduc/registroMineduc";
 
 const VisorLibro = lazy(() => import("@/components/vortice/VisorLibro"));
 import "./vortice.css";
 import "./aula-limpia.css";
+
+const CONTENIDOS_REPASO_BIOLOGIA = ["cie-8b-oa2", "cie-8b-oa4", "cie-8b-oa5"];
 
 interface ProgresoLeccionDTO extends GuardarProgresoLeccionInput {
   oaId: string;
@@ -303,6 +306,7 @@ export default function VorticeAula() {
   const [verBorrador, setVerBorrador] = useState(false);
   const [errorAccion, setErrorAccion] = useState<string | null>(null);
   const [avisoBloqueo, setAvisoBloqueo] = useState<string | null>(null);
+  const [repasoAbierto, setRepasoAbierto] = useState(false);
   const [pruebaModuloIdx, setPruebaModuloIdx] = useState<number | null>(null);
   const [respPruebaMod, setRespPruebaMod] = useState<Record<string, string>>({});
   const [resPruebaMod, setResPruebaMod] = useState<{ pct: number; aprobado: boolean } | null>(null);
@@ -329,6 +333,7 @@ export default function VorticeAula() {
     setNivelPistaPorEj({});
     setRespComprueba({});
     setResComprueba(null);
+    setRepasoAbierto(false);
     setErrorAccion(null);
     setPasoSimple(progresoActual ? pasoDbASimple(progresoActual.pasoActual) : "ubicar");
   }, [leccion, progresoActual]);
@@ -428,6 +433,7 @@ export default function VorticeAula() {
   };
 
   const navegarAOa = (nuevoOaId: string, nuevoLs?: string | null) => {
+    setRepasoAbierto(false);
     hidratacionRef.current = null;
     setOaElegido(nuevoOaId);
     const lsEfectivo = nuevoLs !== undefined ? nuevoLs : levelSubjectSeleccionado;
@@ -460,6 +466,29 @@ export default function VorticeAula() {
   }, [leccion, leccionesAgrupadas]);
 
   const leccionActualBloqueada = !estaModuloDesbloqueado(indiceModuloDeLeccion);
+  const indiceRepaso = leccionesAgrupadas.findIndex(([, items]) =>
+    CONTENIDOS_REPASO_BIOLOGIA.every(id => items.some(item => item.oaId === id)),
+  );
+  const comprobacionesRepaso = CONTENIDOS_REPASO_BIOLOGIA.filter(id => mapaProgreso[id]?.practicaLograda).length;
+  const repasoDisponible = indiceRepaso >= 0 && estaModuloDesbloqueado(indiceRepaso) &&
+    comprobacionesRepaso === CONTENIDOS_REPASO_BIOLOGIA.length;
+  const repasoActivo = repasoAbierto && repasoDisponible;
+
+  function abrirRepaso() {
+    voz.detener();
+    setAvisoBloqueo(null);
+    setPruebaModuloIdx(null);
+    setRepasoAbierto(true);
+  }
+
+  function abrirPruebaModulo(indice: number) {
+    setAvisoBloqueo(null);
+    setRepasoAbierto(false);
+    setRespPruebaMod({});
+    setResPruebaMod(null);
+    setPruebaModuloIdx(indice);
+  }
+
 
   const evaluarPruebaModuloMutation = useMutation({
     mutationFn: async (payload: { levelSubjectId: string; moduleIndex: number; respuestas: Record<string, string> }) => {
@@ -812,7 +841,7 @@ export default function VorticeAula() {
                       </span>
                     </div>
                     {items.map((item, idxItem) => {
-                      const activo = item.oaId === leccion.oaId && pruebaModuloIdx === null;
+                      const activo = item.oaId === leccion.oaId && pruebaModuloIdx === null && !repasoActivo;
                       const lograda = Boolean(mapaProgreso[item.oaId]?.practicaLograda);
                       return (
                         <button
@@ -847,15 +876,25 @@ export default function VorticeAula() {
                         </button>
                       );
                     })}
+                    {idxMod === indiceRepaso && (
+                      <>
+                        <button type="button" className={`vx-aula-item-oa vx-aula-repaso-acceso ${repasoActivo ? "activo" : ""}`}
+                          disabled={!repasoDisponible} aria-describedby={repasoDisponible ? undefined : "vx-repaso-requisito"}
+                          aria-current={repasoActivo ? "page" : undefined} onClick={abrirRepaso}>
+                          {!repasoDisponible && <Lock size={14} aria-hidden="true" />}
+                          Repaso interactivo · Opcional
+                        </button>
+                        {!repasoDisponible && (
+                          <p className="vx-aula-repaso-bloqueado" id="vx-repaso-requisito">
+                            Completa Compruebo en los tres contenidos ({comprobacionesRepaso}/{CONTENIDOS_REPASO_BIOLOGIA.length}).
+                          </p>
+                        )}
+                      </>
+                    )}
                     {desbloqueado && (
                       <button
                         type="button"
-                        onClick={() => {
-                          setAvisoBloqueo(null);
-                          setRespPruebaMod({});
-                          setResPruebaMod(null);
-                          setPruebaModuloIdx(idxMod);
-                        }}
+                        onClick={() => abrirPruebaModulo(idxMod)}
                         style={{
                           width: "100%",
                           marginTop: 6,
@@ -879,7 +918,7 @@ export default function VorticeAula() {
             </aside>
           )}
 
-          <main className={`vx-aula-main ${modoVisorMineduc ? "modo-lector-mineduc" : ""}`}>
+          <main className={`vx-aula-main ${modoVisorMineduc && !repasoActivo ? "modo-lector-mineduc" : ""}`}>
             {avisoBloqueo && (
               <div
                 className="vx-aula-card"
@@ -898,7 +937,9 @@ export default function VorticeAula() {
               </div>
             )}
 
-            {pruebaModuloIdx !== null ? (
+            {repasoActivo ? (
+              <RepasoBiologia8b volver={() => setRepasoAbierto(false)} abrirPrueba={() => abrirPruebaModulo(indiceRepaso)} />
+            ) : pruebaModuloIdx !== null ? (
               (() => {
                 const grupo = leccionesAgrupadas[pruebaModuloIdx];
                 const items = grupo?.[1] ?? [];
@@ -1560,6 +1601,11 @@ export default function VorticeAula() {
                       </div>
                     )}
 
+                    {repasoDisponible && indiceModuloDeLeccion === indiceRepaso && (
+                      <button className="vx-aula-btn-suave" type="button" onClick={abrirRepaso}>
+                        Abrir repaso interactivo opcional
+                      </button>
+                    )}
                     <div className="vx-aula-footer-nav">
                       <button type="button" className="vx-aula-btn-suave" onClick={() => cambiarPaso("practicar")}>
                         <ArrowLeft size={15} />
