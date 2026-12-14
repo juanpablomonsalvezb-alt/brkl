@@ -1,4 +1,3 @@
-import { useState } from "react";
 import { ArrowUpRight } from "lucide-react";
 import { EsculturaMetodo } from "./EsculturaMetodo";
 import "./metodo-portada.css";
@@ -12,25 +11,20 @@ const pilares = [
 ] as const;
 
 export function MetodoPortada() {
-  const [indice, elegir] = useState(0);
-  const pilar = pilares[indice];
   return <section className="bk-metodo" aria-labelledby="bk-metodo-title">
     <div className="bi-wrap">
       <p className="bi-label">El método Barkley</p>
       <h2 id="bk-metodo-title">Así se aprende en Barkley.</h2>
-      <div className="bk-metodo-nav" aria-label="Explorar el método" role="group">
-        {pilares.map((item, i) => <button key={item.id} type="button" aria-pressed={i === indice} onClick={() => elegir(i)}>{item.name}</button>)}
-      </div>
-      <div className="bk-metodo-panel">
-        <div className="bk-metodo-arte" key={pilar.id}>
-          <EsculturaMetodo id={pilar.id} />
-        </div>
-        <div className="bk-metodo-copy" aria-live="polite">
-          <p className="bi-label">{pilar.name}</p>
-          <h3>{pilar.title}</h3>
-          <p>{pilar.text}</p>
-          <a href={pilar.href}>{pilar.link} <ArrowUpRight size={17} aria-hidden="true"/></a>
-        </div>
+      <div className="bk-metodo-bloques">
+        {pilares.map(pilar => <section className="bk-metodo-panel" id={`metodo-${pilar.id}`} key={pilar.id} aria-labelledby={`titulo-${pilar.id}`}>
+          <div className="bk-metodo-arte"><EsculturaMetodo id={pilar.id} /></div>
+          <div className="bk-metodo-copy">
+            <p className="bi-label">{pilar.name}</p>
+            <h3 id={`titulo-${pilar.id}`}>{pilar.title}</h3>
+            <p>{pilar.text}</p>
+            <a href={pilar.href}>{pilar.link} <ArrowUpRight size={17} aria-hidden="true"/></a>
+          </div>
+        </section>)}
       </div>
     </div>
   </section>;

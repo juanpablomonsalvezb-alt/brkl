@@ -1,9 +1,6 @@
 .bk-metodo {background:#f4f7f8;color:#102e47;padding:clamp(48px,7vw,104px) 0;border-bottom:1px solid #d1dce1}
 .bk-metodo h2,.bk-metodo h3 {font-family:Georgia,serif;font-weight:400;letter-spacing:-.045em;text-wrap:balance}
 .bk-metodo h2 {font-size:clamp(2.4rem,5vw,4.6rem);line-height:1.04;margin:.3em 0 .55em}
-.bk-metodo-nav {display:flex;flex-wrap:wrap;gap:6px 18px;border-bottom:1px solid #c1cfd7;margin-bottom:clamp(18px,3vw,32px)}
-.bk-metodo-nav button {color:#34536a;padding:10px 2px 12px;background:transparent;border:0;border-bottom:3px solid transparent;font:inherit;cursor:pointer}
-.bk-metodo-nav button[aria-pressed=true] {border-color:#17697a;color:#102e47;font-weight:700}
 .bk-metodo button:focus-visible,.bk-metodo a:focus-visible {outline:3px solid #246880;outline-offset:3px}
 .bk-metodo-panel {display:grid;grid-template-columns:1.05fr 1fr;background:#fff;border:1px solid #cbd8df;border-radius:12px;overflow:hidden;box-shadow:0 16px 38px -25px #102e4755}
 .bk-metodo-arte {display:grid;place-items:center;background:radial-gradient(ellipse at 30% 10%,#285674 0%,#122f4b 55%,#0b233a);aspect-ratio:4/3}
@@ -20,3 +17,6 @@
 .bk-escultura button{display:grid;place-items:center;border-radius:50%;background:transparent;border:1px solid #93adb8;color:#fff;width:36px;height:36px;cursor:pointer}
 @media(prefers-reduced-motion:reduce){.bk-escultura button{display:none}}
 .bk-metodo .bi-label{color:#335872}
+.bk-metodo-bloques{display:grid;gap:clamp(24px,4vw,56px)}
+.bk-metodo-panel{scroll-margin-top:72px}
+@media(min-width:701px){.bk-metodo-panel:nth-child(even) .bk-metodo-arte{grid-column:2;grid-row:1}.bk-metodo-panel:nth-child(even) .bk-metodo-copy{grid-column:1;grid-row:1}}
