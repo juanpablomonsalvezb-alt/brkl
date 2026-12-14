@@ -1,3 +1,4 @@
+import { leerSeleccionPaes } from "@/data/rutaPaes";
 import { CabeceraInstituto, InicioInstituto } from "@/components/Instituto";
 import { BarkleyPortada, type AccionPortada } from "@/components/BarkleyPortada";
 import { PRECIOS, matriculaGratisVigente } from "@shared/precios";
@@ -369,10 +370,11 @@ type StepId = "name" | "email" | "level" | "learningProfile" | "confirmYear";
 const STEPS: StepId[] = ["name", "email", "level", "learningProfile", "confirmYear"];
 
 function InscripcionForm() {
+  const [paes] = useState(() => leerSeleccionPaes(window.location.search));
   const [step, setStep] = useState(0);
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
-  const [level, setLevel] = useState("");
+  const [level, setLevel] = useState(paes?.nivel ?? "");
   const [learningProfile, setLearningProfile] = useState("");
   const [confirmedYear, setConfirmedYear] = useState(false);
   const [st, setSt] = useState<"idle"|"loading"|"success"|"error"|"duplicate">("idle");
@@ -407,7 +409,7 @@ function InscripcionForm() {
   const submit = async () => {
     setSt("loading"); setErr("");
     try {
-      const res = await fetch("/api/waitlist", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ email, name: name||undefined, levelInterest: level||undefined, learningProfileInterest: learningProfile||undefined, cohortYear: "2027" }) });
+      const res = await fetch("/api/waitlist", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ email, name: name||undefined, levelInterest: level||undefined, notes: paes?.resumen, learningProfileInterest: learningProfile||undefined, cohortYear: "2027" }) });
       const d = await res.json().catch(() => ({}));
       if (!res.ok) { setErr(d.message||"Error"); setSt("error"); return; }
       setSt(d.alreadySubscribed ? "duplicate" : "success");
@@ -457,6 +459,7 @@ function InscripcionForm() {
           {step + 1} / {STEPS.length}
         </span>
       </div>
+      {paes && <div aria-label="Selección Ruta PAES" style={{ padding: 16, borderLeft: "3px solid #187676", background: "#eef6f5", color: NAVY }}><strong>Tu inscripción en Ruta PAES</strong><p>{paes.resumen}</p></div>}
       {/* Barra de progreso — señal de avance, clave en formularios multi-paso */}
       <div style={{ display: "flex", gap: 6, marginTop: -16 }}>
         {STEPS.map((s, i) => (
@@ -491,7 +494,7 @@ function InscripcionForm() {
           {stepId === "level" && (
             <select autoFocus value={level} onChange={e=>setLevel(e.target.value)} style={{ ...inp, cursor: "pointer" }} data-testid="select-level">
               <option value="">Selecciona un nivel</option>
-              {["1° Básico","2° Básico","3° Básico","4° Básico","5° Básico","6° Básico","7° Básico","8° Básico","1° Medio","2° Medio","3° Medio","4° Medio"].map(l=><option key={l} value={l}>{l}</option>)}
+              {(paes ? ["3° Medio","4° Medio"] : ["1° Básico","2° Básico","3° Básico","4° Básico","5° Básico","6° Básico","7° Básico","8° Básico","1° Medio","2° Medio","3° Medio","4° Medio"]).map(l=><option key={l} value={l}>{l}</option>)}
             </select>
           )}
           {stepId === "learningProfile" && (
