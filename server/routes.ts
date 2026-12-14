@@ -411,6 +411,7 @@ export async function registerRoutes(
         Nombre: parsed.data.name,
         Correo: parsed.data.email,
         Nivel: parsed.data.levelInterest,
+        "Selección de la familia": parsed.data.notes,
         "Perfil Adaptativo": parsed.data.learningProfileInterest,
       });
       await Promise.all([aviso, puedeConfirmar && sendConfirmationEmail(parsed.data.email, parsed.data.name || "")]);

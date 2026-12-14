@@ -3,13 +3,8 @@ import { ArrowUpRight } from "lucide-react";
 import { ESCOLAR_NUMEROS, PRECIOS } from "@shared/precios";
 import "./ruta-paes-portada.css";
 
-const pruebas = [
-  ["CL", "Competencia Lectora", "Obligatoria", 15000],
-  ["M1", "Competencia Matemática 1", "Obligatoria", 19990],
-  ["CIE", "Ciencias", "Electiva", 15000],
-  ["HIS", "Historia y Ciencias Sociales", "Electiva", 15000],
-  ["M2", "Competencia Matemática 2", "Adicional según carrera", 15000],
-] as const;
+import { pruebas } from "@/data/rutaPaes";
+
 const pesos = (valor: number) => "$" + valor.toLocaleString("es-CL");
 
 export function RutaPaesPortada() {
@@ -31,14 +26,18 @@ export function RutaPaesPortada() {
       ? actuales.filter(prueba => prueba !== id)
       : [...actuales, id]);
   }
-  const seleccion = pruebas.filter(([id])=>elegidas.includes(id)).map(([id])=>id).join(", ");
-  const correo = "mailto:admisiones@barkleyinstituto.cl?subject="+encodeURIComponent("Consulta Ruta PAES 2027")+"&body="+encodeURIComponent("Quiero consultar por Ruta PAES para "+nivel+". Pruebas: "+seleccion+". Modalidad: "+(anual?"pago anual":"cuotas")+". "+(colegio?"Con colegio.":"Solo módulo.")+" Total estimado sin matrícula: "+pesos(modulo+escolar)+".");
+  const parametros = new URLSearchParams({
+    programa: "ruta-paes", curso: nivel.startsWith("3") ? "3" : "4",
+    pago: anual ? "anual" : "cuotas", colegio: colegio ? "1" : "0",
+  });
+  elegidas.forEach(id => parametros.append("prueba", id));
+  const inscripcion = "/admision?" + parametros.toString() + "#inscripcion";
   return <section id="ruta-paes" className="rp-portada" aria-labelledby="rp-titulo"><div className="bi-wrap">
     <header><p className="bi-label">3.º y 4.º medio · Propuesta 2027</p><h2 id="rp-titulo">Ruta PAES</h2><p>Elige de una a cinco pruebas para preparar con Barkley y compara el valor del módulo solo o junto al colegio.</p></header>
     <div className="rp-layout"><div className="rp-opciones">
       <label className="rp-nivel">Curso del estudiante <select value={nivel} onChange={e=>setNivel(e.target.value)}><option>3.º medio</option><option>4.º medio</option></select></label>
       <fieldset><legend>Elige tus pruebas</legend>
-      {pruebas.map(([id,nombre,tipo,valor])=><label className="rp-prueba" key={id}><input type="checkbox" checked={elegidas.includes(id)} onChange={()=>cambiar(id)}/><span>{nombre}<small>{tipo}</small></span><strong>{pesos(valor)}<small>al mes</small></strong></label>)}</fieldset>
+      {pruebas.map(([id,nombre,tipo])=><label className="rp-prueba" key={id}><input type="checkbox" checked={elegidas.includes(id)} onChange={()=>cambiar(id)}/><span>{nombre}<small>{tipo}</small></span></label>)}</fieldset>
       <p>Competencia Lectora y M1 son obligatorias para rendir la PAES. En Barkley puedes preparar cualquiera por separado, incluso solo M2 o una electiva.</p>
     </div><aside className="rp-resumen" aria-live="polite"><p>Tu estimación · {nivel}</p>
       <h3>{pesos(modulo + escolar)}</h3><p>Total {colegio?"con colegio":"del módulo"} · sin matrícula</p>
@@ -48,7 +47,7 @@ export function RutaPaesPortada() {
       <dl><div><dt>Módulo en cuotas</dt><dd>{cuotas} × {pesos(mensual)}</dd></div><div><dt>Total módulo {porcentaje>0 && 'con '+porcentaje+' % de descuento'}</dt><dd>{pesos(modulo)}</dd></div>{colegio && <div><dt>Colegio · {anual?"anual":ESCOLAR_NUMEROS.mesesMensual+" cuotas"}</dt><dd>{pesos(escolar)}</dd></div>}</dl>
       <p>{preventa?"Hasta el 31 de enero de 2027, el pago anticipado considera 15 % en Ruta PAES.":"El pago anticipado considera 10 % en Ruta PAES."} El colegio tiene su propio descuento anual del 10 %.</p>
       <p>Matrícula de referencia {PRECIOS.matricula}, una sola vez cuando corresponda.</p>
-      {lista>0?<a href={correo}>Consultar esta selección <ArrowUpRight size={17}/></a>:<button disabled>Consultar esta selección</button>}
+      {lista>0?<a href={inscripcion}>Inscribirme en Ruta PAES <ArrowUpRight size={17}/></a>:<button disabled>Inscribirme en Ruta PAES</button>}
     </aside></div>
     <details><summary>Fechas, cambios de pruebas y Sprint PAES</summary><p>El módulo contempla nueve cuotas entre marzo y noviembre de 2027. Quienes ingresen después del inicio pagan los meses restantes. Hasta el 30 de abril se pueden agregar o quitar pruebas. Después solo se agregan, con cobro desde el mes siguiente.</p><p>Sprint PAES es independiente: octubre y noviembre, dos cuotas de $44.990 ($89.980 en total).</p></details>
     <p className="rp-nota">Simulación con valores y fechas propuestos para 2027. Barkley prepara para exámenes libres, cuya certificación corresponde al MINEDUC. La familia realiza y paga la inscripción PAES directamente en DEMRE. La preparación no garantiza puntajes.</p>
