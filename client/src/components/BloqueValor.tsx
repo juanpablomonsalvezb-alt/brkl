@@ -129,7 +129,7 @@ export default function BloqueValor() {
           </p>
 
           <div className="bv-cta-caja">
-            <a className="bv-cta" href="#inscripcion">Inscribirme</a>
+            <a className="bv-cta" href="/admision#inscripcion">Inscribirme</a>
           </div>
         </div>
 
