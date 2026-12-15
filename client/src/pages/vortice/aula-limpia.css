@@ -1032,3 +1032,158 @@
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
+
+/* === Pantalla de carga moderna del Aula (emblema orbital Barkley) === */
+.vx-aula-cargando-wrap {
+  min-height: 76vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 28px 20px;
+}
+
+.vx-aula-cargando-card {
+  width: 100%;
+  max-width: 400px;
+  background: linear-gradient(180deg, #ffffff 0%, #f8fafd 100%);
+  border: 1px solid #e2e8f0;
+  border-radius: 24px;
+  padding: 40px 32px 34px;
+  text-align: center;
+  box-shadow:
+    0 20px 45px rgba(13, 33, 66, 0.08),
+    0 2px 6px rgba(13, 33, 66, 0.04);
+}
+
+.vx-aula-orbita {
+  position: relative;
+  width: 88px;
+  height: 88px;
+  margin: 0 auto 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.vx-aula-orbita-halo {
+  position: absolute;
+  inset: -6px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(26, 75, 140, 0.14) 0%, rgba(255, 197, 72, 0.06) 55%, transparent 72%);
+  animation: vxOrbitaPulso 2.4s ease-in-out infinite;
+}
+
+.vx-aula-orbita-aro {
+  position: absolute;
+  border-radius: 50%;
+  border: 2.5px solid transparent;
+}
+
+.vx-aula-orbita-aro-ext {
+  inset: 0;
+  border-top-color: #1a4b8c;
+  border-right-color: rgba(26, 75, 140, 0.25);
+  animation: vxOrbitaGiro 1.35s cubic-bezier(0.55, 0.15, 0.45, 0.85) infinite;
+}
+
+.vx-aula-orbita-aro-int {
+  inset: 9px;
+  border-bottom-color: #ffc548;
+  border-left-color: rgba(255, 197, 72, 0.35);
+  animation: vxOrbitaGiroInv 1.9s linear infinite;
+}
+
+.vx-aula-orbita-nucleo {
+  position: relative;
+  z-index: 1;
+  width: 50px;
+  height: 50px;
+  border-radius: 16px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 4px 12px rgba(13, 33, 66, 0.08);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.vx-aula-cargando-titulo {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 800;
+  color: #0d2142;
+  letter-spacing: -0.01em;
+}
+
+.vx-aula-cargando-sub {
+  margin: 6px 0 20px;
+  font-size: 13.5px;
+  color: #64748b;
+  line-height: 1.45;
+}
+
+.vx-aula-cargando-barra {
+  position: relative;
+  height: 5px;
+  width: 100%;
+  max-width: 240px;
+  margin: 0 auto;
+  border-radius: 999px;
+  background: #e6edf7;
+  overflow: hidden;
+}
+
+.vx-aula-cargando-barra-luz {
+  position: absolute;
+  inset: 0;
+  width: 45%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #1a4b8c 0%, #3b82f6 55%, #ffc548 100%);
+  animation: vxBarraDesliza 1.5s ease-in-out infinite;
+}
+
+@keyframes vxOrbitaGiro {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes vxOrbitaGiroInv {
+  to {
+    transform: rotate(-360deg);
+  }
+}
+
+@keyframes vxOrbitaPulso {
+  0%, 100% {
+    transform: scale(0.95);
+    opacity: 0.7;
+  }
+  50% {
+    transform: scale(1.08);
+    opacity: 1;
+  }
+}
+
+@keyframes vxBarraDesliza {
+  0% {
+    transform: translateX(-110%);
+  }
+  100% {
+    transform: translateX(250%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .vx-aula-orbita-halo,
+  .vx-aula-orbita-aro-ext,
+  .vx-aula-orbita-aro-int,
+  .vx-aula-cargando-barra-luz {
+    animation: none;
+  }
+  .vx-aula-cargando-barra-luz {
+    width: 60%;
+    transform: translateX(30%);
+  }
+}
