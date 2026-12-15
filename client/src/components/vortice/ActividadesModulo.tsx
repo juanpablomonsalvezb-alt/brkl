@@ -1,5 +1,5 @@
 import { useMemo, useState } from "react";
-import { ArrowLeft, CheckCircle2, Grid3X3, Layers, Link2, RotateCcw, Sparkles } from "lucide-react";
+import { ArrowLeft, CheckCircle2, Gamepad2, Grid3X3, Layers, Link2, RotateCcw, Sparkles, Trophy } from "lucide-react";
 import {
   generarGrillaSopa,
   normalizarRespuesta,
@@ -505,61 +505,80 @@ export default function ActividadesModulo({ paquete, volver, abrirPrueba }: Prop
   }
 
   return (
-    <section className="vx-act-contenedor" aria-label={`Actividades didácticas Módulo ${paquete.modulo}`}>
-      <div className="vx-act-header">
-        <button type="button" className="vx-act-volver" onClick={volver}>
-          <ArrowLeft size={15} /> Volver al contenido
-        </button>
-        <span className="vx-act-progreso">
-          Actividades completadas: <strong>{totalCompletados}</strong> / 4
-        </span>
-      </div>
-
-      <p className="vx-aula-kicker">
-        Cierre lúdico · {paquete.asignatura} {paquete.curso} · Módulo {paquete.modulo}
-      </p>
-      <h1 className="vx-aula-h1">Actividades didácticas: {paquete.tituloModulo}</h1>
-      <p className="vx-act-bajada">
-        Repasa el módulo a tu ritmo y sin cronómetro antes de rendir la evaluación final.
-      </p>
-
-      <div className="vx-act-tabs" role="tablist" aria-label="Juegos de repaso del módulo">
-        {PESTANAS.map(({ id, titulo, subtitulo, Icono }) => (
-          <button
-            key={id}
-            type="button"
-            role="tab"
-            aria-selected={juegoActivo === id}
-            onClick={() => setJuegoActivo(id)}
-            className={`vx-act-tab ${juegoActivo === id ? "activo" : ""} ${completados[id] ? "hecho" : ""}`}
-          >
-            <Icono size={16} />
-            <span>
-              <strong>{titulo}</strong>
-              <small>{completados[id] ? "Completado" : subtitulo}</small>
-            </span>
+    <section className={`vx-act-contenedor vx-act-tema-${juegoActivo}`} aria-label={`Actividades didácticas Módulo ${paquete.modulo}`}>
+      <header className="vx-act-hero">
+        <div className="vx-act-header">
+          <button type="button" className="vx-act-volver" onClick={volver}>
+            <ArrowLeft size={15} /> Volver al contenido
           </button>
-        ))}
-      </div>
+          <div className="vx-act-racha" aria-label={`Actividades completadas: ${totalCompletados} de 4`}>
+            <Trophy size={15} />
+            <span>
+              <strong>{totalCompletados}</strong> / 4 desafíos
+            </span>
+            <div className="vx-act-medallas" aria-hidden="true">
+              {PESTANAS.map(({ id }) => (
+                <span key={id} className={`vx-act-medalla ${completados[id] ? "ganada" : ""}`} />
+              ))}
+            </div>
+          </div>
+        </div>
 
-      {juegoActivo === "rosco" && (
-        <RoscoJuego paquete={paquete} onCompletar={() => marcarCompletado("rosco")} />
-      )}
-      {juegoActivo === "parejas" && (
-        <ParejasJuego paquete={paquete} onCompletar={() => marcarCompletado("parejas")} />
-      )}
-      {juegoActivo === "clasificador" && (
-        <ClasificadorJuego paquete={paquete} onCompletar={() => marcarCompletado("clasificador")} />
-      )}
-      {juegoActivo === "sopa" && (
-        <SopaJuego paquete={paquete} onCompletar={() => marcarCompletado("sopa")} />
-      )}
+        <div className="vx-act-hero-body">
+          <span className="vx-act-badge">
+            <Gamepad2 size={14} /> Zona de práctica lúdica · Módulo {paquete.modulo}
+          </span>
+          <h1 className="vx-act-titulo">{paquete.tituloModulo}</h1>
+          <p className="vx-act-bajada">
+            {paquete.asignatura} · {paquete.curso} · Entrena los conceptos clave con 4 dinámicas distintas, sin cronómetro.
+          </p>
+        </div>
+      </header>
 
-      <div className="vx-act-footer">
-        <p>¿Listo para demostrar lo que aprendiste en este módulo?</p>
-        <button type="button" className="vx-act-btn-pri" onClick={abrirPrueba}>
-          Ir a Prueba final Módulo {paquete.modulo} (≥ 70 %)
-        </button>
+      <div className="vx-act-cuerpo">
+        <div className="vx-act-tabs" role="tablist" aria-label="Juegos de repaso del módulo">
+          {PESTANAS.map(({ id, titulo, subtitulo, Icono }) => (
+            <button
+              key={id}
+              type="button"
+              role="tab"
+              aria-selected={juegoActivo === id}
+              onClick={() => setJuegoActivo(id)}
+              className={`vx-act-tab vx-act-tab-${id} ${juegoActivo === id ? "activo" : ""} ${completados[id] ? "hecho" : ""}`}
+            >
+              <span className="vx-act-tab-icono">
+                <Icono size={18} />
+              </span>
+              <span className="vx-act-tab-texto">
+                <strong>{titulo}</strong>
+                <small>{completados[id] ? "✓ Completado" : subtitulo}</small>
+              </span>
+            </button>
+          ))}
+        </div>
+
+        {juegoActivo === "rosco" && (
+          <RoscoJuego paquete={paquete} onCompletar={() => marcarCompletado("rosco")} />
+        )}
+        {juegoActivo === "parejas" && (
+          <ParejasJuego paquete={paquete} onCompletar={() => marcarCompletado("parejas")} />
+        )}
+        {juegoActivo === "clasificador" && (
+          <ClasificadorJuego paquete={paquete} onCompletar={() => marcarCompletado("clasificador")} />
+        )}
+        {juegoActivo === "sopa" && (
+          <SopaJuego paquete={paquete} onCompletar={() => marcarCompletado("sopa")} />
+        )}
+
+        <div className="vx-act-footer">
+          <div>
+            <strong>¿Ya calentaste motores?</strong>
+            <p>Cuando te sientas seguro, pasa a la evaluación integradora del módulo.</p>
+          </div>
+          <button type="button" className="vx-act-btn-cta" onClick={abrirPrueba}>
+            Ir a Prueba final Módulo {paquete.modulo} (≥ 70 %)
+          </button>
+        </div>
       </div>
     </section>
   );
