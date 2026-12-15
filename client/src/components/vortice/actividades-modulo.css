@@ -1,21 +1,17 @@
-/* Identidad visual contrastante para la Zona de Actividades Didácticas (~40 % distinta a las lecciones editoriales) */
+/* Estética minimalista en gris perla + verde salvia/esmeralda oscuro (#0F766E) + grafito.
+   Contrasta limpiamente con las lecciones editoriales (marfil + azul marino) sin ruido visual. */
 
 .vx-act-contenedor {
-  background: #f1f5fb;
-  border: 2px solid #d4deef;
-  border-radius: 22px;
+  background: #f6f7f9;
+  border: 1px solid #e5e7eb;
+  border-radius: 20px;
   overflow: hidden;
-  box-shadow: 0 12px 32px rgba(15, 39, 77, 0.1);
 }
 
-/* Cabecera oscura tipo escenario de desafío */
 .vx-act-hero {
-  background:
-    radial-gradient(circle at 88% 18%, rgba(255, 197, 72, 0.22) 0%, transparent 46%),
-    radial-gradient(circle at 12% 85%, rgba(56, 189, 248, 0.16) 0%, transparent 42%),
-    linear-gradient(135deg, #0d2142 0%, #173668 55%, #272262 100%);
-  color: #f8fafc;
-  padding: 22px 28px 26px;
+  background: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+  padding: 22px 28px 20px;
 }
 
 .vx-act-header {
@@ -23,211 +19,129 @@
   align-items: center;
   justify-content: space-between;
   gap: 12px;
-  flex-wrap: wrap;
-  margin-bottom: 18px;
+  margin-bottom: 14px;
 }
 
 .vx-act-volver {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  background: rgba(255, 255, 255, 0.12);
-  border: 1px solid rgba(255, 255, 255, 0.24);
+  background: transparent;
+  border: 1px solid #e5e7eb;
   border-radius: 999px;
-  padding: 6px 14px;
-  font-size: 13px;
+  padding: 5px 12px;
+  font-size: 12.5px;
   font-weight: 600;
-  color: #ffffff;
+  color: #4b5563;
   cursor: pointer;
-  transition: background 0.15s;
+  transition: background 0.15s, color 0.15s;
 }
 
 .vx-act-volver:hover {
-  background: rgba(255, 255, 255, 0.22);
+  background: #f3f4f6;
+  color: #111827;
 }
 
 .vx-act-racha {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  font-size: 13px;
-  color: #fef3c7;
-  background: rgba(15, 23, 42, 0.42);
-  border: 1px solid rgba(255, 197, 72, 0.38);
-  padding: 6px 14px;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: #0f766e;
+  background: #f0fdfa;
+  border: 1px solid #ccfbf1;
+  padding: 4px 11px;
   border-radius: 999px;
 }
 
 .vx-act-medallas {
   display: inline-flex;
-  gap: 5px;
-  margin-left: 4px;
+  gap: 4px;
 }
 
 .vx-act-medalla {
-  width: 10px;
-  height: 10px;
+  width: 7px;
+  height: 7px;
   border-radius: 50%;
-  background: rgba(255, 255, 255, 0.25);
-  transition: background 0.2s, transform 0.2s;
+  background: #cbd5e1;
+  transition: background 0.2s;
 }
 
 .vx-act-medalla.ganada {
-  background: #ffc548;
-  box-shadow: 0 0 8px rgba(255, 197, 72, 0.7);
-  transform: scale(1.15);
+  background: #0f766e;
 }
 
-.vx-act-badge {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  font-size: 11.5px;
-  font-weight: 700;
+.vx-act-kicker {
+  margin: 0 0 4px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
   text-transform: uppercase;
-  letter-spacing: 0.08em;
-  color: #0d2142;
-  background: #ffc548;
-  padding: 4px 12px;
-  border-radius: 999px;
-  margin-bottom: 10px;
+  color: #0f766e;
 }
 
 .vx-act-titulo {
   margin: 0;
-  font-size: clamp(22px, 2.8vw, 29px);
-  font-weight: 800;
-  line-height: 1.2;
-  color: #ffffff;
-  letter-spacing: -0.01em;
-}
-
-.vx-act-bajada {
-  font-size: 14.5px;
-  color: #cbd5e1;
-  margin: 8px 0 0;
+  font-size: clamp(20px, 2.4vw, 25px);
+  font-weight: 700;
+  line-height: 1.25;
+  color: #111827;
+  letter-spacing: -0.02em;
 }
 
 .vx-act-cuerpo {
-  padding: 22px 26px 26px;
+  padding: 20px 26px 26px;
 }
 
-/* Selector de juegos con acento temático propio por dinámica */
+/* Segmented control minimalista */
 .vx-act-tabs {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 12px;
+  gap: 4px;
+  padding: 4px;
+  border-radius: 12px;
+  background: #eaedf1;
   margin-bottom: 20px;
 }
 
 .vx-act-tab {
-  display: flex;
-  align-items: center;
-  gap: 11px;
-  padding: 13px 14px;
-  border-radius: 14px;
-  border: 2px solid #dde5f2;
-  background: #ffffff;
-  color: #1e293b;
-  text-align: left;
-  cursor: pointer;
-  box-shadow: 0 3px 0 #dde5f2;
-  transition: transform 0.12s, border-color 0.15s, box-shadow 0.15s, background 0.15s;
-}
-
-.vx-act-tab:hover {
-  transform: translateY(-2px);
-}
-
-.vx-act-tab-icono {
-  width: 36px;
-  height: 36px;
-  border-radius: 10px;
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  gap: 7px;
+  padding: 9px 12px;
+  border-radius: 9px;
+  border: none;
+  background: transparent;
+  color: #4b5563;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s, box-shadow 0.15s;
+}
+
+.vx-act-tab:hover:not(.activo) {
+  color: #111827;
+}
+
+.vx-act-tab.activo {
+  background: #ffffff;
+  color: #0f766e;
+  box-shadow: 0 1px 3px rgba(17, 24, 39, 0.08);
+}
+
+.vx-act-tab-ok {
+  color: #0f766e;
   flex-shrink: 0;
 }
 
-.vx-act-tab-rosco .vx-act-tab-icono {
-  background: #fef3c7;
-  color: #b45309;
-}
-.vx-act-tab-parejas .vx-act-tab-icono {
-  background: #ccfbf1;
-  color: #0f766e;
-}
-.vx-act-tab-clasificador .vx-act-tab-icono {
-  background: #ede9fe;
-  color: #6d28d9;
-}
-.vx-act-tab-sopa .vx-act-tab-icono {
-  background: #ffedd5;
-  color: #c2410c;
-}
-
-.vx-act-tab-rosco.activo {
-  border-color: #d97706;
-  background: #fffbeb;
-  box-shadow: 0 3px 0 #d97706;
-}
-.vx-act-tab-parejas.activo {
-  border-color: #0d9488;
-  background: #f0fdfa;
-  box-shadow: 0 3px 0 #0d9488;
-}
-.vx-act-tab-clasificador.activo {
-  border-color: #7c3aed;
-  background: #f5f3ff;
-  box-shadow: 0 3px 0 #7c3aed;
-}
-.vx-act-tab-sopa.activo {
-  border-color: #ea580c;
-  background: #fff7ed;
-  box-shadow: 0 3px 0 #ea580c;
-}
-
-.vx-act-tab-texto {
-  display: flex;
-  flex-direction: column;
-  gap: 2px;
-}
-
-.vx-act-tab strong {
-  font-size: 13.5px;
-  line-height: 1.2;
-}
-
-.vx-act-tab small {
-  font-size: 11.5px;
-  color: #64748b;
-}
-
-.vx-act-tab.hecho:not(.activo) {
-  border-color: #34d399;
-  background: #ecfdf5;
-}
-
-/* Tablero principal del juego */
+/* Superficie limpia de cada actividad */
 .vx-act-panel {
-  border: 2px solid #d9e3f3;
-  border-radius: 18px;
-  padding: 22px;
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  padding: 24px;
   background: #ffffff;
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.8), 0 6px 18px rgba(15, 39, 77, 0.05);
-}
-
-.vx-act-tema-rosco .vx-act-panel {
-  border-top: 5px solid #d97706;
-}
-.vx-act-tema-parejas .vx-act-panel {
-  border-top: 5px solid #0d9488;
-}
-.vx-act-tema-clasificador .vx-act-panel {
-  border-top: 5px solid #7c3aed;
-}
-.vx-act-tema-sopa .vx-act-panel {
-  border-top: 5px solid #ea580c;
 }
 
 .vx-act-barra {
@@ -236,157 +150,159 @@
   justify-content: space-between;
   gap: 12px;
   flex-wrap: wrap;
-  font-size: 13.5px;
-  color: #334155;
-  margin-bottom: 16px;
+  font-size: 13px;
+  color: #6b7280;
+  margin-bottom: 18px;
   padding-bottom: 12px;
-  border-bottom: 1px dashed #dce3ef;
+  border-bottom: 1px solid #f3f4f6;
+}
+
+.vx-act-barra strong {
+  color: #111827;
 }
 
 .vx-act-instruccion {
-  font-size: 14.5px;
-  color: #334155;
-  margin: 0 0 16px;
+  font-size: 14px;
+  color: #4b5563;
+  margin: 0 0 18px;
 }
 
 .vx-act-etiqueta {
-  font-size: 11.5px;
-  font-weight: 800;
+  font-size: 11px;
+  font-weight: 700;
   text-transform: uppercase;
-  letter-spacing: 0.07em;
-  color: #173668;
-  margin: 0 0 8px;
+  letter-spacing: 0.06em;
+  color: #0f766e;
+  margin: 0 0 10px;
 }
 
 .vx-act-btn-pri {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  padding: 10px 20px;
-  border-radius: 12px;
+  padding: 9px 18px;
+  border-radius: 10px;
   border: none;
-  background: #173668;
+  background: #0f766e;
   color: #ffffff;
   font-size: 13.5px;
-  font-weight: 700;
+  font-weight: 600;
   cursor: pointer;
-  box-shadow: 0 3px 0 #0b1c39;
-  transition: transform 0.1s;
+  transition: background 0.15s;
 }
 
 .vx-act-btn-pri:hover:not(:disabled) {
-  transform: translateY(-1px);
+  background: #115e59;
 }
 
 .vx-act-btn-pri:disabled {
-  opacity: 0.45;
+  opacity: 0.4;
   cursor: not-allowed;
-  box-shadow: none;
 }
 
 .vx-act-btn-sec {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  padding: 8px 14px;
-  border-radius: 12px;
-  border: 1.5px solid #cbd5e1;
-  background: #f8fafc;
-  color: #1e293b;
-  font-size: 13px;
-  font-weight: 700;
+  padding: 7px 13px;
+  border-radius: 10px;
+  border: 1px solid #e5e7eb;
+  background: #ffffff;
+  color: #374151;
+  font-size: 12.5px;
+  font-weight: 600;
   cursor: pointer;
+  transition: background 0.15s;
 }
 
-/* Rosco estilo tablero de fichas */
+.vx-act-btn-sec:hover {
+  background: #f9fafb;
+}
+
+/* Rosco minimalista */
 .vx-rosco-letras {
   display: flex;
   flex-wrap: wrap;
-  gap: 10px;
+  gap: 8px;
   justify-content: center;
-  padding: 14px;
-  border-radius: 16px;
-  background: linear-gradient(180deg, #0f274d 0%, #193b70 100%);
-  margin-bottom: 18px;
+  margin-bottom: 22px;
 }
 
 .vx-rosco-letra {
-  width: 44px;
-  height: 44px;
+  width: 38px;
+  height: 38px;
   border-radius: 50%;
-  border: 2px solid rgba(255, 255, 255, 0.35);
-  background: rgba(255, 255, 255, 0.14);
-  color: #ffffff;
-  font-weight: 800;
-  font-size: 16px;
+  border: 1.5px solid #d1d5db;
+  background: #ffffff;
+  color: #374151;
+  font-weight: 700;
+  font-size: 14px;
   cursor: pointer;
-  box-shadow: 0 3px 0 rgba(0, 0, 0, 0.28);
-  transition: transform 0.14s, background 0.14s, border-color 0.14s;
+  transition: border-color 0.15s, background 0.15s, color 0.15s;
 }
 
 .vx-rosco-letra.actual {
-  border-color: #ffffff;
-  background: #ffc548;
-  color: #0d2142;
-  transform: scale(1.16);
-  box-shadow: 0 0 0 4px rgba(255, 197, 72, 0.32), 0 4px 10px rgba(0, 0, 0, 0.25);
+  border-color: #0f766e;
+  background: #0f766e;
+  color: #ffffff;
+  box-shadow: 0 0 0 4px #ccfbf1;
 }
 
 .vx-rosco-letra.correcto {
-  border-color: #6ee7b7;
-  background: #10b981;
-  color: #ffffff;
+  border-color: #99f6e4;
+  background: #f0fdfa;
+  color: #0f766e;
 }
 
 .vx-rosco-letra.fallo {
-  border-color: #fca5a5;
-  background: #dc2626;
-  color: #ffffff;
+  border-color: #fecaca;
+  background: #fef2f2;
+  color: #b91c1c;
 }
 
 .vx-rosco-tarjeta {
-  background: #fffdf7;
-  border: 2px solid #fde68a;
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
   border-radius: 14px;
-  padding: 18px 20px;
+  padding: 20px;
 }
 
 .vx-rosco-pista {
-  font-size: 16.5px;
-  font-weight: 500;
-  color: #0f172a;
-  line-height: 1.5;
-  margin: 0 0 14px;
+  font-size: 16px;
+  color: #111827;
+  line-height: 1.55;
+  margin: 0 0 16px;
 }
 
 .vx-rosco-form {
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 12px;
 }
 
 .vx-rosco-input {
   width: 100%;
-  padding: 12px 15px;
-  border-radius: 12px;
-  border: 2px solid #cbd5e1;
-  font-size: 15.5px;
-  color: #0f172a;
+  padding: 11px 14px;
+  border-radius: 10px;
+  border: 1px solid #d1d5db;
+  font-size: 15px;
+  color: #111827;
   background: #ffffff;
 }
 
 .vx-rosco-input:focus {
   outline: none;
-  border-color: #d97706;
+  border-color: #0f766e;
+  box-shadow: 0 0 0 3px #ccfbf1;
 }
 
 .vx-rosco-acciones {
   display: flex;
-  gap: 10px;
+  gap: 8px;
   flex-wrap: wrap;
 }
 
-/* Parejas tipo fichas táctiles */
+/* Parejas minimalistas */
 .vx-parejas-grid {
   display: grid;
   grid-template-columns: 1fr 1.35fr;
@@ -396,7 +312,7 @@
 .vx-parejas-col {
   display: flex;
   flex-direction: column;
-  gap: 9px;
+  gap: 8px;
 }
 
 .vx-pareja-btn {
@@ -404,138 +320,130 @@
   align-items: center;
   gap: 8px;
   text-align: left;
-  padding: 12px 15px;
-  border-radius: 12px;
-  border: 2px solid #dce5f1;
-  border-left: 5px solid #0d9488;
-  background: #f8fafc;
-  color: #0f172a;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid #e5e7eb;
+  background: #f9fafb;
+  color: #111827;
   font-size: 13.5px;
-  font-weight: 700;
+  font-weight: 600;
   cursor: pointer;
-  box-shadow: 0 2px 0 #dce5f1;
-  transition: transform 0.1s, border-color 0.14s, background 0.14s;
+  transition: border-color 0.15s, background 0.15s;
 }
 
 .vx-pareja-btn.def {
-  border-left-width: 2px;
-  font-weight: 500;
-  line-height: 1.4;
   background: #ffffff;
+  font-weight: 400;
+  color: #374151;
+  line-height: 1.45;
 }
 
 .vx-pareja-btn.seleccionada {
-  border-color: #0d9488;
-  background: #ccfbf1;
-  color: #115e59;
-  transform: translateX(3px);
+  border-color: #0f766e;
+  background: #f0fdfa;
+  color: #0f766e;
 }
 
 .vx-pareja-btn.disponible:hover {
-  border-color: #0d9488;
+  border-color: #0f766e;
   background: #f0fdfa;
 }
 
 .vx-pareja-btn.resuelta {
-  border-color: #34d399;
-  border-left-color: #059669;
-  background: #ecfdf5;
-  color: #065f46;
+  border-color: #ccfbf1;
+  background: #f0fdfa;
+  color: #115e59;
   cursor: default;
-  box-shadow: none;
 }
 
-/* Clasificador tipo mazo de cartas */
+/* Clasificador minimalista */
 .vx-clasif-card {
-  background: linear-gradient(180deg, #faf8ff 0%, #ffffff 100%);
-  border: 2px solid #ddd6fe;
-  border-radius: 16px;
-  padding: 22px;
-  box-shadow: 0 8px 0 #ede9fe;
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  padding: 24px;
 }
 
 .vx-clasif-texto {
-  font-size: 17.5px;
-  font-weight: 700;
-  color: #1e1b4b;
-  margin: 0 0 18px;
-  line-height: 1.45;
+  font-size: 16.5px;
+  font-weight: 600;
+  color: #111827;
+  margin: 0 0 20px;
+  line-height: 1.5;
   text-align: center;
 }
 
 .vx-clasif-cats {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 12px;
+  gap: 10px;
 }
 
 .vx-clasif-cat-btn {
-  padding: 14px 14px;
-  border-radius: 14px;
-  border: 2px solid #7c3aed;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid #d1d5db;
   background: #ffffff;
-  color: #5b21b6;
+  color: #111827;
   font-size: 13.5px;
-  font-weight: 800;
+  font-weight: 600;
   cursor: pointer;
-  box-shadow: 0 3px 0 #7c3aed;
-  transition: transform 0.12s, background 0.15s, color 0.15s;
+  transition: border-color 0.15s, background 0.15s, color 0.15s;
 }
 
 .vx-clasif-cat-btn:hover:not(:disabled) {
-  background: #7c3aed;
-  color: #ffffff;
-  transform: translateY(-2px);
+  border-color: #0f766e;
+  background: #f0fdfa;
+  color: #0f766e;
 }
 
-/* Sopa estilo tablero de mesa */
+/* Sopa minimalista clara */
 .vx-sopa-layout {
   display: grid;
-  grid-template-columns: minmax(260px, 400px) 1fr;
-  gap: 22px;
+  grid-template-columns: minmax(260px, 380px) 1fr;
+  gap: 24px;
   align-items: start;
 }
 
 .vx-sopa-grid {
   display: grid;
-  gap: 5px;
-  background: #1e293b;
-  padding: 12px;
-  border-radius: 16px;
-  box-shadow: 0 6px 16px rgba(15, 23, 42, 0.16);
+  gap: 4px;
+  background: #f3f4f6;
+  padding: 10px;
+  border-radius: 14px;
+  border: 1px solid #e5e7eb;
 }
 
 .vx-sopa-celda {
   aspect-ratio: 1;
-  border: none;
-  border-radius: 7px;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
   background: #ffffff;
-  color: #0f172a;
-  font-weight: 800;
-  font-size: 14.5px;
+  color: #1f2937;
+  font-weight: 700;
+  font-size: 13.5px;
   cursor: pointer;
   display: flex;
   align-items: center;
   justify-content: center;
-  box-shadow: 0 2px 0 #94a3b8;
-  transition: transform 0.08s, background 0.12s;
+  transition: background 0.12s, border-color 0.12s;
 }
 
 .vx-sopa-celda:hover {
-  background: #ffedd5;
+  background: #f0fdfa;
+  border-color: #99f6e4;
 }
 
 .vx-sopa-celda.inicio {
-  background: #ea580c;
+  background: #0f766e;
+  border-color: #0f766e;
   color: #ffffff;
-  box-shadow: 0 2px 0 #9a3412;
-  transform: scale(1.06);
 }
 
 .vx-sopa-celda.hallada {
-  background: #10b981;
-  color: #ffffff;
-  box-shadow: 0 2px 0 #047857;
+  background: #ccfbf1;
+  border-color: #5eead4;
+  color: #115e59;
 }
 
 .vx-sopa-pistas ul {
@@ -544,81 +452,82 @@
   padding: 0;
   display: flex;
   flex-direction: column;
-  gap: 9px;
+  gap: 8px;
 }
 
 .vx-sopa-pistas li {
-  background: #fffaf5;
-  border: 1.5px solid #fed7aa;
-  border-radius: 12px;
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
   padding: 10px 13px;
   font-size: 13px;
 }
 
 .vx-sopa-pistas li.ok {
-  border-color: #34d399;
-  background: #ecfdf5;
+  border-color: #99f6e4;
+  background: #f0fdfa;
 }
 
 .vx-sopa-pistas li strong {
   display: inline-flex;
   align-items: center;
   gap: 5px;
-  color: #065f46;
+  color: #0f766e;
   font-size: 13px;
 }
 
 .vx-sopa-pistas li p {
   margin: 4px 0 0;
-  color: #475569;
-  line-height: 1.4;
+  color: #4b5563;
+  line-height: 1.45;
 }
 
 .vx-sopa-guiones {
-  font-size: 11.5px;
-  font-weight: 800;
-  color: #c2410c;
-  background: #ffedd5;
-  padding: 2px 9px;
+  font-size: 11px;
+  font-weight: 600;
+  color: #0f766e;
+  background: #f0fdfa;
+  border: 1px solid #ccfbf1;
+  padding: 1px 8px;
   border-radius: 999px;
 }
 
 /* Avisos y cierre */
 .vx-act-aviso {
   margin: 14px 0 0;
-  padding: 12px 15px;
-  border-radius: 12px;
+  padding: 11px 14px;
+  border-radius: 10px;
   font-size: 13.5px;
-  font-weight: 600;
+  font-weight: 500;
 }
 
 .vx-act-aviso.ok {
-  background: #ecfdf5;
-  border: 1.5px solid #34d399;
-  color: #065f46;
+  background: #f0fdfa;
+  border: 1px solid #99f6e4;
+  color: #115e59;
 }
 
 .vx-act-aviso.error {
   background: #fef2f2;
-  border: 1.5px solid #fca5a5;
+  border: 1px solid #fecaca;
   color: #991b1b;
 }
 
 .vx-act-aviso.paso {
-  background: #eff6ff;
-  border: 1.5px solid #93c5fd;
-  color: #1e40af;
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  color: #374151;
 }
 
 .vx-act-resumen {
   display: flex;
   align-items: flex-start;
   gap: 12px;
-  padding: 16px 18px;
-  border-radius: 14px;
-  background: #ecfdf5;
-  border: 2px solid #34d399;
-  color: #065f46;
+  padding: 16px;
+  border-radius: 12px;
+  background: #f0fdfa;
+  border: 1px solid #99f6e4;
+  color: #115e59;
   margin-top: 14px;
 }
 
@@ -628,56 +537,49 @@
 }
 
 .vx-act-footer {
-  margin-top: 22px;
-  padding: 18px 20px;
-  border-radius: 16px;
+  margin-top: 20px;
+  padding: 14px 18px;
+  border-radius: 12px;
   background: #ffffff;
-  border: 1.5px solid #d4deef;
+  border: 1px solid #e5e7eb;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 14px;
+  gap: 12px;
   flex-wrap: wrap;
 }
 
-.vx-act-footer strong {
-  display: block;
-  font-size: 14.5px;
-  color: #0d2142;
-}
-
 .vx-act-footer p {
-  margin: 2px 0 0;
-  font-size: 13px;
-  color: #475569;
+  margin: 0;
+  font-size: 13.5px;
+  color: #4b5563;
 }
 
 .vx-act-btn-cta {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  padding: 11px 20px;
-  border-radius: 12px;
+  padding: 9px 16px;
+  border-radius: 10px;
   border: none;
-  background: #ffc548;
-  color: #0d2142;
-  font-size: 13.5px;
-  font-weight: 800;
+  background: #111827;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 600;
   cursor: pointer;
-  box-shadow: 0 3px 0 #c9921d;
-  transition: transform 0.12s;
+  transition: background 0.15s;
 }
 
 .vx-act-btn-cta:hover {
-  transform: translateY(-1px);
+  background: #1f2937;
 }
 
-/* Botón destacado en el menú lateral del Aula */
+/* Botón limpio en el menú lateral del Aula (contraste suave en verde salvia) */
 .vx-aula-item-oa.vx-aula-repaso-acceso {
-  background: linear-gradient(135deg, #122c55 0%, #272262 100%);
-  color: #ffffff;
-  border: 1.5px solid #ffc548;
-  font-weight: 700;
+  background: #f0fdfa;
+  color: #0f766e;
+  border: 1px solid #99f6e4;
+  font-weight: 600;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -685,26 +587,33 @@
 }
 
 .vx-aula-item-oa.vx-aula-repaso-acceso:hover {
-  background: linear-gradient(135deg, #193b70 0%, #342d7e 100%);
+  background: #ccfbf1;
 }
 
 .vx-aula-item-oa.vx-aula-repaso-acceso.activo {
-  box-shadow: 0 0 0 3px rgba(255, 197, 72, 0.45);
+  background: #0f766e;
+  color: #ffffff;
+  border-color: #0f766e;
 }
 
 .vx-aula-repaso-chip {
   font-size: 10.5px;
-  font-weight: 800;
+  font-weight: 600;
   padding: 2px 7px;
   border-radius: 999px;
-  background: #ffc548;
-  color: #0d2142;
+  background: #ccfbf1;
+  color: #115e59;
   white-space: nowrap;
+}
+
+.vx-aula-item-oa.vx-aula-repaso-acceso.activo .vx-aula-repaso-chip {
+  background: rgba(255, 255, 255, 0.2);
+  color: #ffffff;
 }
 
 @media (max-width: 820px) {
   .vx-act-hero {
-    padding: 18px 16px 20px;
+    padding: 18px 16px;
   }
   .vx-act-cuerpo {
     padding: 16px 14px 18px;

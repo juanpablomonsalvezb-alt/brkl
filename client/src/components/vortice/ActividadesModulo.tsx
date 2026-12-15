@@ -1,5 +1,5 @@
 import { useMemo, useState } from "react";
-import { ArrowLeft, CheckCircle2, Gamepad2, Grid3X3, Layers, Link2, RotateCcw, Sparkles, Trophy } from "lucide-react";
+import { ArrowLeft, CheckCircle2, Grid3X3, Layers, Link2, RotateCcw, Sparkles } from "lucide-react";
 import {
   generarGrillaSopa,
   normalizarRespuesta,
@@ -505,17 +505,14 @@ export default function ActividadesModulo({ paquete, volver, abrirPrueba }: Prop
   }
 
   return (
-    <section className={`vx-act-contenedor vx-act-tema-${juegoActivo}`} aria-label={`Actividades didácticas Módulo ${paquete.modulo}`}>
+    <section className="vx-act-contenedor" aria-label={`Actividades didácticas Módulo ${paquete.modulo}`}>
       <header className="vx-act-hero">
         <div className="vx-act-header">
           <button type="button" className="vx-act-volver" onClick={volver}>
-            <ArrowLeft size={15} /> Volver al contenido
+            <ArrowLeft size={14} /> Volver al contenido
           </button>
           <div className="vx-act-racha" aria-label={`Actividades completadas: ${totalCompletados} de 4`}>
-            <Trophy size={15} />
-            <span>
-              <strong>{totalCompletados}</strong> / 4 desafíos
-            </span>
+            <span>{totalCompletados}/4</span>
             <div className="vx-act-medallas" aria-hidden="true">
               {PESTANAS.map(({ id }) => (
                 <span key={id} className={`vx-act-medalla ${completados[id] ? "ganada" : ""}`} />
@@ -524,35 +521,26 @@ export default function ActividadesModulo({ paquete, volver, abrirPrueba }: Prop
           </div>
         </div>
 
-        <div className="vx-act-hero-body">
-          <span className="vx-act-badge">
-            <Gamepad2 size={14} /> Zona de práctica lúdica · Módulo {paquete.modulo}
-          </span>
-          <h1 className="vx-act-titulo">{paquete.tituloModulo}</h1>
-          <p className="vx-act-bajada">
-            {paquete.asignatura} · {paquete.curso} · Entrena los conceptos clave con 4 dinámicas distintas, sin cronómetro.
-          </p>
-        </div>
+        <p className="vx-act-kicker">
+          Repaso interactivo · {paquete.asignatura} · Módulo {paquete.modulo}
+        </p>
+        <h1 className="vx-act-titulo">{paquete.tituloModulo}</h1>
       </header>
 
       <div className="vx-act-cuerpo">
         <div className="vx-act-tabs" role="tablist" aria-label="Juegos de repaso del módulo">
-          {PESTANAS.map(({ id, titulo, subtitulo, Icono }) => (
+          {PESTANAS.map(({ id, titulo, Icono }) => (
             <button
               key={id}
               type="button"
               role="tab"
               aria-selected={juegoActivo === id}
               onClick={() => setJuegoActivo(id)}
-              className={`vx-act-tab vx-act-tab-${id} ${juegoActivo === id ? "activo" : ""} ${completados[id] ? "hecho" : ""}`}
+              className={`vx-act-tab ${juegoActivo === id ? "activo" : ""} ${completados[id] ? "hecho" : ""}`}
             >
-              <span className="vx-act-tab-icono">
-                <Icono size={18} />
-              </span>
-              <span className="vx-act-tab-texto">
-                <strong>{titulo}</strong>
-                <small>{completados[id] ? "✓ Completado" : subtitulo}</small>
-              </span>
+              <Icono size={15} />
+              <span>{titulo}</span>
+              {completados[id] && <CheckCircle2 size={14} className="vx-act-tab-ok" aria-label="Completado" />}
             </button>
           ))}
         </div>
@@ -571,10 +559,7 @@ export default function ActividadesModulo({ paquete, volver, abrirPrueba }: Prop
         )}
 
         <div className="vx-act-footer">
-          <div>
-            <strong>¿Ya calentaste motores?</strong>
-            <p>Cuando te sientas seguro, pasa a la evaluación integradora del módulo.</p>
-          </div>
+          <p>¿Listo para evaluar este módulo?</p>
           <button type="button" className="vx-act-btn-cta" onClick={abrirPrueba}>
             Ir a Prueba final Módulo {paquete.modulo} (≥ 70 %)
           </button>
