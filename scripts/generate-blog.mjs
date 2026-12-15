@@ -47,6 +47,9 @@ const RELACIONADOS = {
   "paes-despues-de-cuarto-medio": ["4-medio", "3-medio", "guia"],
   "adulto-acompanante-examenes-libres-basica": ["1-basico", "2-basico", "3-basico"],
   "educacion-asincronica-que-es": ["guia", "1-medio", "5-basico"],
+  "nem-examenes-libres-chile": ["4-medio", "3-medio", "guia"],
+  "colegio-online-rbd-vs-examenes-libres": ["guia", "8-basico", "1-medio"],
+  "socializacion-colegio-online-chile": ["adaptativo", "guia", "7-basico"],
 };
 
 // Meta compartida por todas las páginas estáticas. Sin max-image-preview:large
@@ -269,6 +272,96 @@ const POSTS = [
       { q: "¿Qué son las horas asincrónicas?", a: "Las horas de estudio que el estudiante hace por su cuenta con material ya preparado, sin una clase en vivo al otro lado. Se contraponen a las horas sincrónicas (con horario fijo)." },
       { q: "¿Educación asincrónica es lo mismo que clases grabadas nada más?", a: "Incluye clases grabadas, pero también evaluación con reintento, seguimiento de avance y apoyo cuando se necesita — no es solo un video subido." },
       { q: "¿Qué colegios en el mundo usan este modelo?", a: "Acellus Academy en EE.UU. y plataformas como Edmentum/Apex Learning en EE.UU. y Reino Unido son referentes reales de este método con estudiantes de todas las edades." },
+    ],
+  },
+  {
+    slug: "nem-examenes-libres-chile",
+    title: "NEM y Exámenes Libres en Chile: guía 1.º a 4.º Medio",
+    desc: "Cómo se construye el NEM cuando validas estudios con Exámenes Libres, qué pasa con los años cursados en un colegio y cómo afecta tu postulación PAES.",
+    date: "2026-12-15",
+    body: `
+      <h2>¿Los Exámenes Libres cuentan para el NEM?</h2>
+      <p><strong>Sí: las calificaciones del examen oficial quedan registradas como notas de ese año de Enseñanza Media.</strong> El NEM es el promedio de las notas de 1.º a 4.º Medio, así que un año validado con Exámenes Libres entra en ese cálculo igual que un año cursado en un colegio. Antes de postular, confirma tu caso en el DEMRE.</p>
+      <h2>¿Cómo se calcula el NEM si mezclo colegio y Exámenes Libres?</h2>
+      <p>Las notas de los años cursados en un colegio se conservan. Los años validados aportan la nota que obtuviste en el examen. Al terminar 4.º Medio, el promedio de los cuatro años forma tu NEM.</p>
+      <table>
+        <thead><tr><th>Situación</th><th>De dónde sale la nota del año</th></tr></thead>
+        <tbody>
+          <tr><td>Año cursado en colegio</td><td>Promedio anual del colegio</td></tr>
+          <tr><td>Año validado con Exámenes Libres</td><td>Calificaciones del examen oficial MINEDUC</td></tr>
+          <tr><td>Mezcla de ambos</td><td>Promedio de los cuatro años</td></tr>
+        </tbody>
+      </table>
+      <h2>¿Por qué importa estudiar bien para el examen?</h2>
+      <p>Como la nota del examen es la nota del año, prepararse bien también sube tu NEM. En Barkley cada contenido se aprueba con un mínimo de 70 % antes de avanzar, así llegas al examen sin vacíos.</p>
+      <h2>¿Qué hago si mi hijo ya está en 3.º o 4.º Medio?</h2>
+      <p>Revisa con tiempo las fechas del examen y el calendario de postulación a la universidad. La <a href="/blog/examenes-libres-4-medio-paes-2027/">guía de 4.º Medio y PAES</a> detalla los plazos.</p>
+    `,
+    faqs: [
+      { q: "¿Los Exámenes Libres cuentan para el NEM?", a: "Sí. Las calificaciones del examen oficial quedan como notas de ese año de Enseñanza Media y entran en el promedio que forma el NEM." },
+      { q: "¿Pierdo las notas de los años que cursé en un colegio?", a: "No. Se conservan y se promedian con los años que valides con Exámenes Libres." },
+      { q: "¿Puedo dar la PAES si valido 4.º Medio con Exámenes Libres?", a: "Sí. El certificado oficial del MINEDUC permite rendir la PAES y postular a la educación superior." },
+      { q: "¿Dónde confirmo mi caso particular?", a: "En el DEMRE y en el Portal de Ayuda MINEDUC, que son las fuentes oficiales para postulación y validación de estudios." },
+    ],
+  },
+  {
+    slug: "colegio-online-rbd-vs-examenes-libres",
+    title: "Colegio online con RBD vs. Exámenes Libres MINEDUC",
+    desc: "Qué es el RBD, por qué un colegio online asincrónico no lo tiene y cómo se valida igual el año escolar con Exámenes Libres del MINEDUC.",
+    date: "2026-12-15",
+    body: `
+      <h2>¿Qué es el RBD y por qué lo preguntan?</h2>
+      <p><strong>El RBD es el Rol Base de Datos que el MINEDUC asigna a cada establecimiento reconocido.</strong> Un colegio con RBD certifica por sí mismo el año escolar. Un programa de preparación para Exámenes Libres no lo tiene, porque quien certifica es el Ministerio mediante un examen oficial.</p>
+      <h2>¿Cuál es la diferencia real entre ambos caminos?</h2>
+      <table>
+        <thead><tr><th></th><th>Colegio con RBD</th><th>Exámenes Libres (Barkley prepara)</th></tr></thead>
+        <tbody>
+          <tr><td>Quién certifica el año</td><td>El colegio</td><td>El MINEDUC, con examen oficial</td></tr>
+          <tr><td>Asistencia</td><td>Obligatoria, con horarios</td><td>No exige asistencia</td></tr>
+          <tr><td>Ritmo</td><td>El del curso</td><td>El del estudiante</td></tr>
+          <tr><td>Certificado</td><td>Del establecimiento</td><td>Oficial del MINEDUC</td></tr>
+        </tbody>
+      </table>
+      <h2>¿El certificado vale lo mismo?</h2>
+      <p>Sí. El certificado de estudios validados tiene validez legal para continuar en un colegio tradicional, rendir la PAES y postular a la educación superior.</p>
+      <h2>¿Cómo se inscribe el examen?</h2>
+      <p>La inscripción se hace en el Portal de Ayuda MINEDUC. Revisa los pasos en la <a href="/blog/como-inscribirse-examenes-libres-mineduc/">guía de inscripción</a>.</p>
+    `,
+    faqs: [
+      { q: "¿Barkley tiene RBD?", a: "No. Barkley es un programa asincrónico que prepara para los Exámenes Libres. Quien certifica el año es el MINEDUC." },
+      { q: "¿El certificado de Exámenes Libres es oficial?", a: "Sí. Lo emite el Ministerio de Educación y tiene la misma validez legal que el de un colegio." },
+      { q: "¿Puedo volver a un colegio tradicional después?", a: "Sí. El certificado acredita el curso aprobado para matricularte en un colegio al año siguiente." },
+      { q: "¿Debo asistir a clases para validar el año?", a: "No. Lo que se evalúa es el examen oficial, no la asistencia." },
+    ],
+  },
+  {
+    slug: "socializacion-colegio-online-chile",
+    title: "Socialización en colegio online: cómo funciona en Chile",
+    desc: "Un colegio online asincrónico no aísla al estudiante: libera tiempo para deportes, talleres y amistades elegidas. Así se organiza la vida social.",
+    date: "2026-12-15",
+    body: `
+      <h2>¿Un estudiante de colegio online queda aislado?</h2>
+      <p><strong>No necesariamente: la socialización deja de depender de la sala de clases y pasa a espacios que la familia elige.</strong> Al estudiar de forma asincrónica se ahorran traslados y tiempos muertos, y ese tiempo se usa en actividades con otras personas de su edad.</p>
+      <h2>¿Dónde socializa en la práctica?</h2>
+      <table>
+        <thead><tr><th>Espacio</th><th>Qué aporta</th></tr></thead>
+        <tbody>
+          <tr><td>Deportes y clubes</td><td>Trabajo en equipo y rutina semanal</td></tr>
+          <tr><td>Talleres de arte y música</td><td>Intereses compartidos</td></tr>
+          <tr><td>Scouts y grupos comunitarios</td><td>Vínculos estables con pares</td></tr>
+          <tr><td>Amigos del barrio y familia</td><td>Relaciones cotidianas</td></tr>
+        </tbody>
+      </table>
+      <h2>¿Y si el estudiante viene de una mala experiencia?</h2>
+      <p>Para quienes sufrieron acoso o ansiedad escolar, elegir con quién y dónde socializar es parte de la recuperación. Lee más en <a href="/blog/ansiedad-escolar-y-aula-tradicional/">ansiedad escolar y aula tradicional</a>.</p>
+      <h2>¿Qué debe hacer el adulto acompañante?</h2>
+      <p>Planificar al menos dos actividades sociales a la semana, fuera de casa y con otros niños o jóvenes. El estudio queda resuelto en pocas horas diarias; el resto del día es para vivir.</p>
+    `,
+    faqs: [
+      { q: "¿Un colegio online asincrónico tiene vida social?", a: "Sí, pero fuera de la plataforma: deportes, talleres, scouts y amistades que elige la familia." },
+      { q: "¿Interactúa con otros estudiantes dentro de Barkley?", a: "El foco de Barkley es el aprendizaje académico asincrónico. La socialización se organiza en espacios externos." },
+      { q: "¿Sirve para estudiantes con ansiedad escolar o bullying?", a: "Sí. Evita las clases masivas y permite elegir ambientes seguros para socializar." },
+      { q: "¿Cuánto tiempo libre queda para socializar?", a: "La mayoría avanza con 2 a 3 horas diarias de estudio enfocado, por lo que queda tiempo para actividades sociales." },
     ],
   },
 ];
