@@ -159,6 +159,8 @@ Barkley prepara para rendirlos; no los administra ni entrega la certificación.
 - [El MINEDUC Redujo la Violencia Escolar 20 Puntos — Pero Solo en 156 Comunas](https://www.barkleyinstituto.cl/blog/programa-acsa-violencia-escolar-mineduc/): análisis del programa ACSA (MINEDUC/UNICEF), datos oficiales y su límite de cobertura geográfica.
 - [Cómo Funciona Brújula™](https://www.barkleyinstituto.cl/como-funciona-brujula/): calendario de ritmo sugerido, recalculable a demanda, anclado a la fecha real del Examen Libre — complementa a Umbral™ (que bloquea contenido) dando dirección, no obligación.
 - [Prueba Brújula™ con un Ejemplo](https://www.barkleyinstituto.cl/demo-brujula/): simulación interactiva con datos de ejemplo (no cuenta real) que muestra cómo se calcula y recalcula el ritmo ante un imprevisto.
+- [Colegio online con RBD vs. Exámenes Libres MINEDUC](https://www.barkleyinstituto.cl/blog/colegio-online-rbd-vs-examenes-libres/)
+- [Socialización en colegio online: cómo funciona en Chile](https://www.barkleyinstituto.cl/blog/socializacion-colegio-online-chile/)
 
 ## Videos (YouTube)
 
