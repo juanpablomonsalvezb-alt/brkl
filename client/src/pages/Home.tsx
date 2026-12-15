@@ -885,25 +885,7 @@ export default function Home() {
 
 
 
-      {/* Organization schema: le da a buscadores e IA una entidad de marca clara
-          (nombre, logo) en vez de solo texto — mejora que te citen por nombre. */}
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "EducationalOrganization",
-            name: "Barkley Online",
-            alternateName: "Barkley",
-            url: "https://www.barkleyinstituto.cl/",
-            logo: "https://www.barkleyinstituto.cl/og-image.jpg",
-            description: "Colegio 100% online y asíncrono en Chile, de 1° básico a 4° medio, con preparación para exámenes libres del MINEDUC.",
-            address: { "@type": "PostalAddress", addressCountry: "CL" },
-            areaServed: { "@type": "Country", name: "Chile" },
-            sameAs: [INSTAGRAM_URL, TIKTOK_URL, "https://www.youtube.com/@barkleyonline1"],
-          }),
-        }}
-      />
+      {/* EducationalOrganization JSON-LD vive de forma única en client/index.html (<head>). */}
 
       {ruta === "/familias" && faqs && faqs.length > 0 && (
         // FAQPage schema: permite a buscadores e IA (ChatGPT, Perplexity, Google AI
