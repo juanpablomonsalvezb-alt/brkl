@@ -895,7 +895,8 @@ export default function VorticeAula() {
                         aria-current={actividadesModuloIdx === idxMod && repasoActivo ? "page" : undefined}
                         onClick={() => abrirActividadesModulo(idxMod)}
                       >
-                        Actividades didácticas · Repaso del módulo
+                        <span>Actividades didácticas</span>
+                        <span className="vx-aula-repaso-chip">4 juegos</span>
                       </button>
                     )}
                     {desbloqueado && (
