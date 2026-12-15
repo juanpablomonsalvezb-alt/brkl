@@ -543,8 +543,22 @@ export default function VorticeAula() {
   if (pilotoQuery.isLoading) {
     return (
       <div className="vx-aula-shell">
-        <div className="vx-aula-main">
-          <div className="vx-aula-card">Cargando tu Aula de Estudio...</div>
+        <div className="vx-aula-cargando-wrap" role="status" aria-live="polite" aria-busy="true">
+          <div className="vx-aula-cargando-card">
+            <div className="vx-aula-orbita" aria-hidden="true">
+              <span className="vx-aula-orbita-halo" />
+              <span className="vx-aula-orbita-aro vx-aula-orbita-aro-ext" />
+              <span className="vx-aula-orbita-aro vx-aula-orbita-aro-int" />
+              <span className="vx-aula-orbita-nucleo">
+                <img src="/logos/barkley_isotipo_B_navy.svg" alt="" width={28} height={28} />
+              </span>
+            </div>
+            <h2 className="vx-aula-cargando-titulo">Preparando tu Aula de Estudio</h2>
+            <p className="vx-aula-cargando-sub">Organizando tus módulos, libros y progreso...</p>
+            <div className="vx-aula-cargando-barra" aria-hidden="true">
+              <span className="vx-aula-cargando-barra-luz" />
+            </div>
+          </div>
         </div>
       </div>
     );
