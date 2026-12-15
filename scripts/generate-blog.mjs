@@ -47,7 +47,6 @@ const RELACIONADOS = {
   "paes-despues-de-cuarto-medio": ["4-medio", "3-medio", "guia"],
   "adulto-acompanante-examenes-libres-basica": ["1-basico", "2-basico", "3-basico"],
   "educacion-asincronica-que-es": ["guia", "1-medio", "5-basico"],
-  "nem-examenes-libres-chile": ["4-medio", "3-medio", "guia"],
   "colegio-online-rbd-vs-examenes-libres": ["guia", "8-basico", "1-medio"],
   "socializacion-colegio-online-chile": ["adaptativo", "guia", "7-basico"],
 };
@@ -272,36 +271,6 @@ const POSTS = [
       { q: "¿Qué son las horas asincrónicas?", a: "Las horas de estudio que el estudiante hace por su cuenta con material ya preparado, sin una clase en vivo al otro lado. Se contraponen a las horas sincrónicas (con horario fijo)." },
       { q: "¿Educación asincrónica es lo mismo que clases grabadas nada más?", a: "Incluye clases grabadas, pero también evaluación con reintento, seguimiento de avance y apoyo cuando se necesita — no es solo un video subido." },
       { q: "¿Qué colegios en el mundo usan este modelo?", a: "Acellus Academy en EE.UU. y plataformas como Edmentum/Apex Learning en EE.UU. y Reino Unido son referentes reales de este método con estudiantes de todas las edades." },
-    ],
-  },
-  {
-    slug: "nem-examenes-libres-chile",
-    title: "NEM y Exámenes Libres en Chile: guía 1.º a 4.º Medio",
-    desc: "Cómo se construye el NEM cuando validas estudios con Exámenes Libres, qué pasa con los años cursados en un colegio y cómo afecta tu postulación PAES.",
-    date: "2026-12-15",
-    body: `
-      <h2>¿Los Exámenes Libres cuentan para el NEM?</h2>
-      <p><strong>Sí: las calificaciones del examen oficial quedan registradas como notas de ese año de Enseñanza Media.</strong> El NEM es el promedio de las notas de 1.º a 4.º Medio, así que un año validado con Exámenes Libres entra en ese cálculo igual que un año cursado en un colegio. Antes de postular, confirma tu caso en el DEMRE.</p>
-      <h2>¿Cómo se calcula el NEM si mezclo colegio y Exámenes Libres?</h2>
-      <p>Las notas de los años cursados en un colegio se conservan. Los años validados aportan la nota que obtuviste en el examen. Al terminar 4.º Medio, el promedio de los cuatro años forma tu NEM.</p>
-      <table>
-        <thead><tr><th>Situación</th><th>De dónde sale la nota del año</th></tr></thead>
-        <tbody>
-          <tr><td>Año cursado en colegio</td><td>Promedio anual del colegio</td></tr>
-          <tr><td>Año validado con Exámenes Libres</td><td>Calificaciones del examen oficial MINEDUC</td></tr>
-          <tr><td>Mezcla de ambos</td><td>Promedio de los cuatro años</td></tr>
-        </tbody>
-      </table>
-      <h2>¿Por qué importa estudiar bien para el examen?</h2>
-      <p>Como la nota del examen es la nota del año, prepararse bien también sube tu NEM. En Barkley cada contenido se aprueba con un mínimo de 70 % antes de avanzar, así llegas al examen sin vacíos.</p>
-      <h2>¿Qué hago si mi hijo ya está en 3.º o 4.º Medio?</h2>
-      <p>Revisa con tiempo las fechas del examen y el calendario de postulación a la universidad. La <a href="/blog/examenes-libres-4-medio-paes-2027/">guía de 4.º Medio y PAES</a> detalla los plazos.</p>
-    `,
-    faqs: [
-      { q: "¿Los Exámenes Libres cuentan para el NEM?", a: "Sí. Las calificaciones del examen oficial quedan como notas de ese año de Enseñanza Media y entran en el promedio que forma el NEM." },
-      { q: "¿Pierdo las notas de los años que cursé en un colegio?", a: "No. Se conservan y se promedian con los años que valides con Exámenes Libres." },
-      { q: "¿Puedo dar la PAES si valido 4.º Medio con Exámenes Libres?", a: "Sí. El certificado oficial del MINEDUC permite rendir la PAES y postular a la educación superior." },
-      { q: "¿Dónde confirmo mi caso particular?", a: "En el DEMRE y en el Portal de Ayuda MINEDUC, que son las fuentes oficiales para postulación y validación de estudios." },
     ],
   },
   {
