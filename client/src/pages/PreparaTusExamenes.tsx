@@ -319,7 +319,7 @@ export default function PreparaTusExamenes() {
             <div style={{ width: 40, height: 40, background: INK, borderRadius: 5, color: PAPER, fontWeight: 700, fontSize: 15, display: "flex", alignItems: "center", justifyContent: "center", fontFamily: DISPLAY }}>BK</div>
             <span style={{ fontWeight: 500, color: INK, fontSize: 14, lineHeight: 1.25 }}>The Barkley<br />Online School</span>
           </a>
-          <a href="/#inscripcion" style={{ background: RED, color: "#fff", textDecoration: "none", fontWeight: 600, fontSize: 14, padding: "10px 22px", borderRadius: 999 }}>Inscribirse</a>
+          <a href="/admision#inscripcion" style={{ background: RED, color: "#fff", textDecoration: "none", fontWeight: 600, fontSize: 14, padding: "10px 22px", borderRadius: 999 }}>Inscribirse</a>
         </div>
       </header>
 
@@ -471,7 +471,7 @@ export default function PreparaTusExamenes() {
             <a href="/together" style={{ display: "inline-flex", alignItems: "center", gap: 8, background: INK, color: "#fff", textDecoration: "none", fontWeight: 700, fontSize: 15, padding: "14px 26px", borderRadius: 999 }}>
               Estudiar acompañado ahora <ArrowRight style={{ width: 16, height: 16 }} />
             </a>
-            <a href="/#inscripcion" style={{ display: "inline-flex", alignItems: "center", gap: 8, background: RED, color: "#fff", textDecoration: "none", fontWeight: 700, fontSize: 15, padding: "14px 30px", borderRadius: 999 }}>
+            <a href="/admision#inscripcion" style={{ display: "inline-flex", alignItems: "center", gap: 8, background: RED, color: "#fff", textDecoration: "none", fontWeight: 700, fontSize: 15, padding: "14px 30px", borderRadius: 999 }}>
               Conocer Barkley <ArrowRight style={{ width: 16, height: 16 }} />
             </a>
           </div>

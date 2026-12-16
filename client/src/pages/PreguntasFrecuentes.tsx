@@ -92,24 +92,22 @@ export default function PreguntasFrecuentes() {
         </div>
       </section>
 
-      <section style={{ maxWidth: 900, margin: "0 auto", padding: "56px 24px 80px" }}>
+      <section style={{ maxWidth: 900, margin: "0 auto", padding: "40px 24px 80px" }}>
         {faqs && faqs.length > 0 ? (
-          <Reveal>
-            <Accordion type="single" collapsible>
-              {faqs.map((f) => (
-                <AccordionItem key={f.id} value={f.id} style={{ borderTop: "1px solid #eef1f5", borderBottom: "none" }}>
-                  <AccordionTrigger style={{ fontSize: 16, fontWeight: 600, color: NAVY, padding: "16px 0", textAlign: "left" }} className="hover:no-underline">
-                    {f.question}
-                  </AccordionTrigger>
-                  {/* forceMount: la respuesta queda en el HTML aunque esté cerrada (con hidden),
-                      así buscadores e IA la leen sin abrir el acordeón. */}
-                  <AccordionContent forceMount style={{ fontSize: 15, opacity: 0.85, paddingBottom: 16 }}>
-                    {f.answer}
-                  </AccordionContent>
-                </AccordionItem>
-              ))}
-            </Accordion>
-          </Reveal>
+          <Accordion type="single" collapsible>
+            {faqs.map((f) => (
+              <AccordionItem key={f.id} value={f.id} style={{ borderTop: "1px solid #eef1f5", borderBottom: "none" }}>
+                <AccordionTrigger style={{ fontSize: 16, fontWeight: 600, color: NAVY, padding: "16px 0", textAlign: "left" }} className="hover:no-underline">
+                  {f.question}
+                </AccordionTrigger>
+                {/* forceMount: la respuesta queda en el HTML aunque esté cerrada (con hidden),
+                    así buscadores e IA la leen sin abrir el acordeón. */}
+                <AccordionContent forceMount style={{ fontSize: 15, opacity: 0.85, paddingBottom: 16 }}>
+                  {f.answer}
+                </AccordionContent>
+              </AccordionItem>
+            ))}
+          </Accordion>
         ) : (
           <p style={{ textAlign: "center", color: SLATE }}>Cargando preguntas…</p>
         )}
@@ -125,7 +123,7 @@ export default function PreguntasFrecuentes() {
               Escríbenos y te respondemos directo.
             </p>
             <a
-              href="/#inscripcion"
+              href="/admision#inscripcion"
               style={{ display: "inline-flex", alignItems: "center", gap: 8, background: GOLD, color: NAVY, textDecoration: "none", fontWeight: 700, fontSize: 15, letterSpacing: "0.04em", borderRadius: 999, padding: "18px 36px" }}
             >
               Ir al formulario de inscripción

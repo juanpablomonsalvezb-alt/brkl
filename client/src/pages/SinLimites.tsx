@@ -315,7 +315,7 @@ export default function SinLimites() {
               Conoce cómo Barkley adapta la educación a su ritmo, no al revés.
             </p>
             <motion.a
-              href="/#inscripcion"
+              href="/admision#inscripcion"
               whileHover={{ scale: 1.05 }}
               style={{ display: "inline-flex", alignItems: "center", gap: 8, background: GOLD, color: NAVY, textDecoration: "none", fontWeight: 700, fontSize: 15, letterSpacing: "0.04em", borderRadius: 999, padding: "18px 36px" }}
             >

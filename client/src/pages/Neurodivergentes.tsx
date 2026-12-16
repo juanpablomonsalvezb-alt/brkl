@@ -211,7 +211,7 @@ const COMPARA = [
 export default function Neurodivergentes() {
   useEffect(() => {
     const prev = document.title;
-    document.title = "Colegio online para TEA, TDAH y dislexia (2026) | Barkley";
+    document.title = "Colegio online para TEA, TDAH y dislexia (2027) | Barkley";
     const desc = document.querySelector('meta[name="description"]');
     if (desc) {
       desc.setAttribute(
@@ -236,7 +236,7 @@ export default function Neurodivergentes() {
               Para familias neurodivergentes
             </p>
             <h1 style={{ fontSize: "clamp(32px,5.4vw,54px)", fontWeight: 800, color: NAVY, margin: "0 0 20px", lineHeight: 1.15, textWrap: "balance" as any }}>
-              Colegio online para estudiantes con TEA, dislexia y TDAH (2026)
+              Colegio online para estudiantes con TEA, dislexia y TDAH (2027)
             </h1>
             <p style={{ fontSize: 18, color: TEXT, margin: "0 auto 32px", maxWidth: 680 }}>
               Muchas familias nos preguntan el <strong style={{ color: NAVY }}>cómo</strong>. Aquí lo explicamos paso a paso:
@@ -470,7 +470,7 @@ export default function Neurodivergentes() {
           { etiqueta: "TEACCH Autism Program · UNC Chapel Hill", href: "https://teacch.com/" },
         ]}
         relacionadas={[
-          { titulo: "Exámenes Libres Chile (2026) y resultados", href: "/examenes-libres-y-resultados" },
+          { titulo: "Exámenes Libres Chile (2027) y resultados", href: "/examenes-libres-y-resultados" },
           { titulo: "Colegio online sin Zoom: costos y ahorro", href: "/por-que-barkley" },
           { titulo: "Cómo preparar Exámenes Libres y PAES", href: "/prepara-tus-examenes" },
           { titulo: "Colegio online por región en Chile", href: "/colegio-online-chile/" },
@@ -508,7 +508,7 @@ export default function Neurodivergentes() {
               Cuéntanos su situación y revisamos juntos si Barkley es el entorno adecuado.
             </p>
             <motion.a
-              href="/#inscripcion"
+              href="/admision#inscripcion"
               whileHover={{ scale: 1.05 }}
               style={{ display: "inline-flex", alignItems: "center", gap: 8, background: GOLD, color: NAVY, textDecoration: "none", fontWeight: 700, fontSize: 15, letterSpacing: "0.04em", borderRadius: 999, padding: "18px 36px" }}
             >

@@ -348,7 +348,7 @@ export function ServiciosSection() {
                   No es un preuniversitario aparte. Si estás en 4° medio, cada mes rindes un ensayo con formato oficial PAES, para que llegues a la prueba real sabiendo exactamente cómo te está yendo — sin pagar un servicio adicional.
                 </p>
                 <a
-                  href="/#inscripcion"
+                  href="/admision#inscripcion"
                   style={{ display: "inline-block", marginTop: 4, background: RED, color: "#fff", fontWeight: 700, fontSize: 15, padding: "14px 28px", borderRadius: 999, textDecoration: "none" }}
                 >
                   Reservar cupo 2027 →

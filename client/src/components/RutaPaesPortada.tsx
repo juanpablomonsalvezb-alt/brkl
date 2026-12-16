@@ -9,7 +9,9 @@ const pesos = (valor: number) => "$" + valor.toLocaleString("es-CL");
 
 export function RutaPaesPortada() {
   const [nivel, setNivel] = useState("4.º medio");
-  const [elegidas, elegir] = useState<string[]>([]);
+  const [elegidas, elegir] = useState<string[]>(() =>
+    pruebas.filter(([, , tipo]) => tipo.toLowerCase().includes("obligat")).map(([id]) => id),
+  );
   const [anual, setAnual] = useState(false);
   const [colegio, setColegio] = useState(false);
   const fecha = new Intl.DateTimeFormat("sv-SE", { timeZone:"America/Santiago" }).format(new Date());
@@ -50,6 +52,6 @@ export function RutaPaesPortada() {
       {lista>0?<a href={inscripcion}>Inscribirme en Ruta PAES <ArrowUpRight size={17}/></a>:<button disabled>Inscribirme en Ruta PAES</button>}
     </aside></div>
     <details><summary>Fechas, cambios de pruebas y Sprint PAES</summary><p>El módulo contempla nueve cuotas entre marzo y noviembre de 2027. Quienes ingresen después del inicio pagan los meses restantes. Hasta el 30 de abril se pueden agregar o quitar pruebas. Después solo se agregan, con cobro desde el mes siguiente.</p><p>Sprint PAES es independiente: octubre y noviembre, dos cuotas de $44.990 ($89.980 en total).</p></details>
-    <p className="rp-nota">Simulación con valores y fechas propuestos para 2027. Barkley prepara para exámenes libres, cuya certificación corresponde al MINEDUC. La familia realiza y paga la inscripción PAES directamente en DEMRE. La preparación no garantiza puntajes.</p>
+    <p className="rp-nota">Valores y fechas referenciales para Admisión 2027. Barkley prepara para exámenes libres, cuya certificación corresponde al MINEDUC. La familia realiza y paga la inscripción PAES directamente en DEMRE. La preparación no garantiza puntajes.</p>
   </div></section>;
 }
