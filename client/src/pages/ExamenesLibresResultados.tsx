@@ -115,7 +115,7 @@ function Hero() {
               <Insignia tono="oscuro"><ShieldCheck size={16} aria-hidden /> Exigencia Umbral™: {EXIGENCIA_UMBRAL} % vs. {EXIGENCIA_MINEDUC} % MINEDUC</Insignia>
               <Insignia tono="oscuro"><ShieldCheck size={16} aria-hidden /> 100 % temarios oficiales MINEDUC</Insignia>
             </div>
-            <MicroCta href="/#inscripcion" tono="oscuro">Quiero inscribir a mi hijo</MicroCta>
+            <MicroCta href="/admision#inscripcion" tono="oscuro">Quiero inscribir a mi hijo</MicroCta>
           </Reveal>
         </div>
         <Reveal delay={0.12}><Acta /></Reveal>
@@ -220,7 +220,7 @@ function Escaner() {
     >
       <Reveal>
         <div className="bk-doble"><Historico /><Simulador /></div>
-        <div style={{ marginTop: 28 }}><MicroCta href="/#inscripcion">Inscribir a mi hijo</MicroCta></div>
+        <div style={{ marginTop: 28 }}><MicroCta href="/admision#inscripcion">Inscribir a mi hijo</MicroCta></div>
       </Reveal>
     </Seccion>
   );
@@ -317,7 +317,7 @@ function RutaFases() {
             </button>
           </div>
         </div>
-        <div style={{ marginTop: 26 }}><MicroCta href="/#inscripcion">Inscribir a mi hijo</MicroCta></div>
+        <div style={{ marginTop: 26 }}><MicroCta href="/admision#inscripcion">Inscribir a mi hijo</MicroCta></div>
       </Reveal>
     </Seccion>
   );
@@ -337,7 +337,7 @@ function CierreCta() {
             Inscríbete sin compromiso y sin costo hoy, o escríbenos si prefieres resolver una duda antes.
           </p>
           <div style={{ display: "flex", justifyContent: "center", gap: 14, flexWrap: "wrap" }}>
-            <MicroCta href="/#inscripcion" tono="oscuro">Inscribirme</MicroCta>
+            <MicroCta href="/admision#inscripcion" tono="oscuro">Inscribirme</MicroCta>
             <a href="/#consultas" style={{ fontFamily: FONT_UI, fontWeight: 700, fontSize: 15, color: "#fff", textDecoration: "underline", textUnderlineOffset: 4, display: "inline-flex", alignItems: "center", minHeight: 46 }}>Tengo una consulta</a>
           </div>
         </Reveal>

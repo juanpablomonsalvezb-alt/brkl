@@ -226,7 +226,7 @@ function Calculadora() {
               Cálculo: furgón y particulares × {MESES_LECTIVOS} meses lectivos, más uniformes y útiles de un año, y horas de traslado × {DIAS_LECTIVOS} días de clases.
               Es un ahorro bruto: no descuenta la mensualidad de Barkley.
             </p>
-            <MicroCta href="/#inscripcion" tono="oscuro">Quiero ese tiempo y ese ahorro</MicroCta>
+            <MicroCta href="/admision#inscripcion" tono="oscuro">Quiero ese tiempo y ese ahorro</MicroCta>
           </div>
         </div>
       </Reveal>
@@ -285,7 +285,7 @@ function Cierre() {
           </h2>
           <p style={{ fontFamily: FONT_UI, fontSize: 17, color: "#cfe0f5", margin: "0 0 30px", lineHeight: 1.6 }}>Inscribe a tu hijo hoy o escríbenos si prefieres conversar primero.</p>
           <div style={{ display: "flex", justifyContent: "center", gap: 14, flexWrap: "wrap" }}>
-            <MicroCta href="/#inscripcion" tono="oscuro">Inscribirme</MicroCta>
+            <MicroCta href="/admision#inscripcion" tono="oscuro">Inscribirme</MicroCta>
             <a href="/#consultas" style={{ fontFamily: FONT_UI, fontWeight: 700, fontSize: 15, color: "#fff", textDecoration: "underline", textUnderlineOffset: 4, display: "inline-flex", alignItems: "center", minHeight: 46 }}>Tengo una consulta</a>
           </div>
         </Reveal>

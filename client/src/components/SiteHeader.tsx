@@ -34,7 +34,7 @@ const NAV_GROUPS_ES: NavGroup[] = [
   {
     titulo: "Académico 2027",
     items: [
-      { label: "Mallas Curriculares 2027 (PDF)", href: "/#mallas-2027" },
+      { label: "Mallas Curriculares 2027 (PDF)", href: "/formacion#mallas-2027" },
       { label: "Calendario Académico", href: "/#calendario" },
       { label: "Todo Incluido y Electivos", href: "/todo-incluido" },
     ],
@@ -42,7 +42,7 @@ const NAV_GROUPS_ES: NavGroup[] = [
   {
     titulo: "Admisión y Ayuda",
     items: [
-      { label: "Valores y Admisión 2027", href: "/#inscripcion" },
+      { label: "Valores y Admisión 2027", href: "/admision#inscripcion" },
       { label: "Preguntas Frecuentes", href: "/preguntas-frecuentes" },
       { label: "Consultas", href: "/#consultas" },
     ],
@@ -203,15 +203,15 @@ export function SiteHeader({ overlay = true, idioma = "es" }: { overlay?: boolea
       `}</style>
       <div style={{ display: "flex", alignItems: "flex-start", justifyContent: "space-between" }}>
         <a href={en ? "/en" : "/"} data-hdr="logo" style={{ display: "flex", alignItems: "center", gap: 14, textDecoration: "none", padding: "30px 0 0 45px" }}>
-          <div data-hdr="logo-box" style={{ width: 84, height: 84, background: "rgba(0,32,61,0.45)", border: "2px solid #fff", borderRadius: 2, display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0, padding: 12 }}>
+          <div data-hdr="logo-box" style={{ width: 84, height: 84, background: overlay ? "rgba(0,32,61,0.45)" : NAVY, border: overlay ? "2px solid #fff" : `2px solid ${NAVY}`, borderRadius: 2, display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0, padding: 12 }}>
             <img src="/logos/barkley_isotipo_B_navy.svg" alt="Barkley" style={{ width: "100%", height: "100%", objectFit: "contain", filter: "brightness(0) invert(1)" }} />
           </div>
-          <span data-hdr="logo-text" style={{ color: "#fff", fontWeight: 600, fontSize: 19, lineHeight: 1.35, textShadow: "0 1px 10px rgba(0,20,50,0.55)" }}>Barkley<br />{en ? "Online School" : "Colegio Online"}</span>
+          <span data-hdr="logo-text" style={{ color: overlay ? "#fff" : NAVY, fontWeight: 700, fontSize: 19, lineHeight: 1.35, textShadow: overlay ? "0 1px 10px rgba(0,20,50,0.55)" : "none" }}>Barkley<br />{en ? "Online School" : "Colegio Online"}</span>
         </a>
         <div data-hdr="controls" style={{ display: "flex", alignItems: "center", justifyContent: "flex-end", gap: 18, background: "#fff", padding: "24px 28px", boxSizing: "border-box", flexShrink: 0 }}>
-          <a href={en ? "/en/support" : "/#mallas-2027"} data-hdr="solo-desktop" style={{ fontSize: 13.5, fontWeight: 700, color: NAVY, textDecoration: "none", letterSpacing: "0.04em" }}>{en ? "CURRICULUM" : "MALLAS 2027"}</a>
+          <a href={en ? "/en/support" : "/formacion#mallas-2027"} data-hdr="solo-desktop" style={{ fontSize: 13.5, fontWeight: 700, color: NAVY, textDecoration: "none", letterSpacing: "0.04em" }}>{en ? "CURRICULUM" : "MALLAS 2027"}</a>
           <span data-hdr="solo-desktop" style={{ width: 1, height: 20, background: "#d8dee6" }} />
-          <a href={en ? "/en/support" : "/#inscripcion"} data-hdr="solo-desktop" style={{ fontSize: 13.5, fontWeight: 700, color: RED, textDecoration: "none", letterSpacing: "0.04em" }}>{en ? "GIVE" : "ADMISIÓN 2027"}</a>
+          <a href={en ? "/en/support" : "/admision#inscripcion"} data-hdr="solo-desktop" style={{ fontSize: 13.5, fontWeight: 700, color: RED, textDecoration: "none", letterSpacing: "0.04em" }}>{en ? "GIVE" : "ADMISIÓN 2027"}</a>
           <span data-hdr="solo-desktop" style={{ width: 1, height: 20, background: "#d8dee6" }} />
           <button aria-label={en ? (menuOpen ? "Close menu" : "Open menu") : menuOpen ? "Cerrar menú" : "Abrir menú"} onClick={() => setMenuOpen(o => !o)}
             style={{ background: "none", border: "none", cursor: "pointer", display: "flex", alignItems: "center", gap: 8, color: NAVY, fontFamily: FONT, fontSize: 14, fontWeight: 700, letterSpacing: "0.05em" }}>
@@ -254,7 +254,7 @@ export function SiteHeader({ overlay = true, idioma = "es" }: { overlay?: boolea
             </div>
 
             <div style={{ maxWidth: 1040, width: "100%", margin: "36px auto 0", paddingTop: 22, borderTop: "1px solid rgba(255,255,255,0.16)", display: "flex", flexWrap: "wrap", alignItems: "center", gap: 14 }}>
-              <a href={en ? "/en/support" : "/#inscripcion"} onClick={() => setMenuOpen(false)} style={{ display: "inline-flex", alignItems: "center", gap: 8, textDecoration: "none", background: RED, color: "#fff", borderRadius: 999, padding: "12px 26px", fontSize: 15, fontWeight: 700 }}>
+              <a href={en ? "/en/support" : "/admision#inscripcion"} onClick={() => setMenuOpen(false)} style={{ display: "inline-flex", alignItems: "center", gap: 8, textDecoration: "none", background: RED, color: "#fff", borderRadius: 999, padding: "12px 26px", fontSize: 15, fontWeight: 700 }}>
                 {en ? "Support our mission" : "Postular Admisión 2027"}
                 <ArrowUpRight size={16} />
               </a>

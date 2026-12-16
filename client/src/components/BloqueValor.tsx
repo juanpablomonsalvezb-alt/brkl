@@ -53,7 +53,8 @@ const CSS = `
 .bv-matricula { margin-top: 16px; border: 1.5px dashed rgba(122,193,242,.7); border-radius: 12px; padding: 12px 16px; }
 .bv-matricula strong { display: block; font-size: 14.4px; color: var(--celeste); letter-spacing: .02em; }
 .bv-matricula span { display: block; margin-top: 4px; font-size: 13.5px; line-height: 1.5; color: rgba(255,255,255,.85); }
-.bv-cta { display: block; text-align: center; background: var(--celeste); color: var(--azul); font-weight: 700; font-size: 16px; text-decoration: none; border-radius: 999px; padding: 16px; }
+.bv-cta { display: block; text-align: center; background: #ffffff; color: var(--azul); font-weight: 800; font-size: 16px; text-decoration: none; border-radius: 999px; padding: 16px; box-shadow: 0 4px 14px rgba(0,0,0,.18); transition: background 140ms ease, transform 140ms ease; }
+.bv-cta:hover { background: #f0f6fc; transform: translateY(-1px); }
 .bv-cta-caja { margin-top: auto; padding-top: 18px; }
 .bv-cta:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
 .bv-tablero { background: #fff; border: 1px solid var(--linea); border-radius: 16px; box-shadow: 0 1px 2px rgba(0,38,77,.04), 0 8px 24px rgba(0,38,77,.06); overflow: hidden; display: flex; flex-direction: column; }
