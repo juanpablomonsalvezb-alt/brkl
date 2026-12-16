@@ -1,21 +1,21 @@
 import {
   Bot, ClipboardCheck, DoorOpen, Gift, LayoutDashboard, Lightbulb,
-  LineChart, Route, UserRound, Users,
+  LineChart, Route, ShieldCheck, UserRound, Users,
 } from "lucide-react";
 import { PRECIOS, matriculaGratisVigente } from "@shared/precios";
 
 const CUOTAS = ["Mar", "Abr", "May", "Jun", "Jul", "Ago", "Sep"];
 
 const SERVICIOS = [
-  { Icono: LayoutDashboard, nombre: "Vórtice", que: "Plataforma de aprendizaje", detalle: "Asignaturas, unidades, videos, actividades y progreso académico en un solo lugar." },
-  { Icono: DoorOpen, nombre: "Umbral", que: "Aprendizaje por dominio", detalle: "El estudiante demuestra que comprendió antes de avanzar." },
-  { Icono: UserRound, nombre: "Tutor humano", que: "Acompañamiento personal", detalle: "Un tutor acompaña al estudiante durante su proceso académico." },
-  { Icono: Bot, nombre: "Tutor IA", que: "Asistencia académica con inteligencia artificial", detalle: "Apoyo para resolver dudas, comprender contenidos y continuar aprendiendo." },
-  { Icono: Lightbulb, nombre: "IABarkley", que: "Inteligencia pedagógica", detalle: "Recursos y organización pedagógica orientados a facilitar la comprensión y el aprendizaje." },
-  { Icono: LineChart, nombre: "Seguimiento académico", que: "Monitoreo del progreso", detalle: "Seguimiento del avance del estudiante y detección de necesidades de apoyo." },
-  { Icono: Users, nombre: "Portal Familia", que: "Seguimiento para apoderados", detalle: "La familia puede consultar y acompañar el progreso académico del estudiante." },
-  { Icono: Route, nombre: "Ruta académica", que: "Programa organizado por asignaturas y unidades", detalle: "Una ruta de aprendizaje estructurada para avanzar de forma ordenada." },
-  { Icono: ClipboardCheck, nombre: "Evaluaciones", que: "Evaluación y comprobación de aprendizaje", detalle: "Actividades para comprobar comprensión, identificar dificultades y reforzar conocimientos." },
+  { Icono: LayoutDashboard, nombre: "Todo el material incluido", que: "Aula Vórtice · Sin comprar libros aparte", detalle: "Textos del Estudiante oficiales del MINEDUC integrados, guías, videos, podcasts e infografías en un solo lugar." },
+  { Icono: DoorOpen, nombre: "No avanza con vacíos", que: "Sistema Umbral · Dominio mínimo 70 %", detalle: "Tu hijo demuestra que comprendió antes de pasar al siguiente bloque. Si necesita repasar, repite sin presión." },
+  { Icono: UserRound, nombre: "Acompañamiento humano", que: "Tutor asignado", detalle: "Un tutor acompaña el proceso académico de tu hijo y orienta cuando aparece una dificultad real." },
+  { Icono: Bot, nombre: "Apoyo al instante ante dudas", que: "Tutor IA pedagógico", detalle: "Destraba conceptos paso a paso cuando surge una duda, sin regalar respuestas." },
+  { Icono: Lightbulb, nombre: "Adaptado a su ritmo cognitivo", que: "Inteligencia pedagógica Barkley", detalle: "Bloques cortos, modo Confort, lectura en audio y recursos visuales para distintas formas de aprender." },
+  { Icono: Users, nombre: "Visibilidad real para apoderados", que: "Portal Familia", detalle: "Sabes exactamente qué estudió y con qué nivel de dominio, sin tener que perseguirlo ni adivinar." },
+  { Icono: Route, nombre: "Plan semanal claro y flexible", que: "Ruta académica MINEDUC", detalle: "Secuencia ordenada por módulos y contenidos alineada al temario oficial de 1.º básico a 4.º medio." },
+  { Icono: ClipboardCheck, nombre: "Práctica antes del examen", que: "Evaluaciones y ensayos", detalle: "Comprobaciones por contenido, actividades didácticas y pruebas integradoras de módulo." },
+  { Icono: LineChart, nombre: "Seguimiento preventivo", que: "Monitoreo continuo", detalle: "Detectamos a tiempo si lleva días sin avanzar para retomar el ritmo antes de acumular atrasos." },
 ];
 
 /* Bloque comercial: precio (área A) y servicios incluidos (área B).
@@ -56,6 +56,9 @@ const CSS = `
 .bv-cta { display: block; text-align: center; background: #ffffff; color: var(--azul); font-weight: 800; font-size: 16px; text-decoration: none; border-radius: 999px; padding: 16px; box-shadow: 0 4px 14px rgba(0,0,0,.18); transition: background 140ms ease, transform 140ms ease; }
 .bv-cta:hover { background: #f0f6fc; transform: translateY(-1px); }
 .bv-cta-caja { margin-top: auto; padding-top: 18px; }
+.bv-garantia { margin-top: 14px; padding: 12px 14px; border-radius: 12px; background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.18); display: flex; gap: 10px; align-items: flex-start; font-size: 13px; line-height: 1.5; color: rgba(255,255,255,.88); }
+.bv-garantia svg { flex-shrink: 0; color: var(--celeste); margin-top: 2px; }
+.bv-garantia strong { color: #fff; }
 .bv-cta:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
 .bv-tablero { background: #fff; border: 1px solid var(--linea); border-radius: 16px; box-shadow: 0 1px 2px rgba(0,38,77,.04), 0 8px 24px rgba(0,38,77,.06); overflow: hidden; display: flex; flex-direction: column; }
 .bv-tablero > h3 { font-size: clamp(21.6px,2.16vw,27px); color: var(--azul); padding: 28px 26px 22px; border-bottom: 1px solid var(--linea); line-height: 1.15; }
@@ -131,6 +134,12 @@ export default function BloqueValor() {
 
           <div className="bv-cta-caja">
             <a className="bv-cta" href="/admision#inscripcion">Inscribirme</a>
+            <div className="bv-garantia">
+              <ShieldCheck size={18} aria-hidden />
+              <span>
+                <strong>Sin amarres (derecho a retracto):</strong> si tu hijo no se adapta, pagas solo los días utilizados en el mes. Incluye los textos MINEDUC sin compras aparte.
+              </span>
+            </div>
           </div>
         </div>
 

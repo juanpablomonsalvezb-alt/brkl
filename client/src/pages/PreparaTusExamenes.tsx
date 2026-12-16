@@ -14,6 +14,7 @@
  * Lexend, papel cálido) — coherencia de familia visual entre páginas de gancho.
  */
 import { useEffect, useMemo, useState } from "react";
+import { SiteHeader } from "@/components/SiteHeader";
 import { motion, useInView } from "framer-motion";
 import { useRef } from "react";
 import { Check, X, Clock, Calendar, Brain, ArrowRight } from "lucide-react";
@@ -292,15 +293,15 @@ const FAQS: readonly FaqItemGeo[] = [
 /* ─── Página ─────────────────────────────────────────────────────────── */
 export default function PreparaTusExamenes() {
   useEffect(() => {
-    document.title = "Cómo preparar Exámenes Libres y PAES (2026) | Barkley";
+    document.title = "Cómo preparar Exámenes Libres y PAES (2027) | Barkley";
     const desc = document.querySelector('meta[name="description"]');
-    if (desc) desc.setAttribute("content", "Guía y herramientas gratuitas para preparar Exámenes Libres MINEDUC y PAES 2026: cuenta regresiva, generador de plan por semanas y evidencia de Dunlosky et al.");
+    if (desc) desc.setAttribute("content", "Guía y herramientas gratuitas para preparar Exámenes Libres MINEDUC y PAES 2027: generador de plan por semanas y evidencia de Dunlosky et al.");
     const canonical = document.querySelector('link[rel="canonical"]');
     if (canonical) canonical.setAttribute("href", "https://www.barkleyinstituto.cl/prepara-tus-examenes");
     const ogUrl = document.querySelector('meta[property="og:url"]');
     if (ogUrl) ogUrl.setAttribute("content", "https://www.barkleyinstituto.cl/prepara-tus-examenes");
     const ogTitle = document.querySelector('meta[property="og:title"]');
-    if (ogTitle) ogTitle.setAttribute("content", "Cómo preparar Exámenes Libres y PAES (2026) | Barkley");
+    if (ogTitle) ogTitle.setAttribute("content", "Cómo preparar Exámenes Libres y PAES (2027) | Barkley");
 
     const id = "prepara-examenes-fonts";
     if (!document.getElementById(id)) {
@@ -313,25 +314,17 @@ export default function PreparaTusExamenes() {
 
   return (
     <div style={{ background: PAPER, color: INK, fontFamily: BODY, fontSize: 16, lineHeight: 1.75, minHeight: "100vh" }}>
-      <header style={{ padding: "20px 24px", borderBottom: `1px solid ${RULE}` }}>
-        <div style={{ maxWidth: 1080, margin: "0 auto", display: "flex", alignItems: "center", justifyContent: "space-between", gap: 16 }}>
-          <a href="/" style={{ display: "flex", alignItems: "center", gap: 11, textDecoration: "none" }}>
-            <div style={{ width: 40, height: 40, background: INK, borderRadius: 5, color: PAPER, fontWeight: 700, fontSize: 15, display: "flex", alignItems: "center", justifyContent: "center", fontFamily: DISPLAY }}>BK</div>
-            <span style={{ fontWeight: 500, color: INK, fontSize: 14, lineHeight: 1.25 }}>The Barkley<br />Online School</span>
-          </a>
-          <a href="/admision#inscripcion" style={{ background: RED, color: "#fff", textDecoration: "none", fontWeight: 600, fontSize: 14, padding: "10px 22px", borderRadius: 999 }}>Inscribirse</a>
-        </div>
-      </header>
+      <SiteHeader overlay={false} />
 
       {/* Hero */}
       <section style={{ padding: "clamp(56px,10vw,116px) 24px clamp(40px,7vw,76px)", position: "relative", overflow: "hidden" }}>
         <div style={{ position: "absolute", top: "-14%", right: "-6%", width: 420, height: 420, borderRadius: "50%", background: `radial-gradient(circle, ${GOLD}22 0%, transparent 68%)`, pointerEvents: "none" }} />
         <div style={{ maxWidth: 860, margin: "0 auto", position: "relative" }}>
           <p style={{ fontSize: 13, fontWeight: 600, letterSpacing: "0.16em", textTransform: "uppercase", color: RED, margin: "0 0 16px" }}>
-            Exámenes Libres · PAES · Pruebas globales
+            Exámenes Libres · PAES · Admisión 2027
           </p>
           <h1 style={{ fontFamily: DISPLAY, fontSize: "clamp(34px,6vw,58px)", fontWeight: 500, color: INK, margin: "0 0 20px", lineHeight: 1.08, letterSpacing: "-0.02em", fontVariationSettings: "'SOFT' 30" }}>
-            Cómo preparar Exámenes Libres MINEDUC y PAES (2026)
+            Cómo preparar Exámenes Libres MINEDUC y PAES (2027)
           </h1>
           <p style={{ fontSize: "clamp(16px,2vw,19px)", color: INK_SOFT, maxWidth: 620, margin: 0, lineHeight: 1.7 }}>
             Cuenta regresiva a las fechas oficiales, un plan de estudio armado según las semanas que te quedan
@@ -347,12 +340,12 @@ export default function PreparaTusExamenes() {
         puntosClave={[
           { cifra: "8 semanas", texto: "horizonte recomendado para cubrir diagnóstico, refuerzo y simulacros." },
           { cifra: "2 técnicas top", texto: "recuperación activa y repetición espaciada (alta evidencia científica)." },
-          { cifra: "3 fechas 2026", texto: "Exámenes Libres (sep y oct) y PAES Regular (30 nov - 2 dic)." },
+          { cifra: "2 a 3 períodos", texto: "Exámenes Libres MINEDUC (sep y oct) y PAES Regular (nov-dic)." },
           { cifra: "70 % dominio", texto: "exigencia por módulo en Barkley frente al 60 % mínimo MINEDUC." },
         ]}
       />
 
-      <Section num="01" kicker="Cuánto tiempo te queda" title="¿Cuándo son las fechas oficiales de Exámenes Libres y PAES 2026?">
+      <Section num="01" kicker="Calendario de referencia" title="¿Cuándo son las fechas de Exámenes Libres y PAES?">
         <CuentaRegresivaDemo />
       </Section>
 
@@ -478,8 +471,18 @@ export default function PreparaTusExamenes() {
         </div>
       </section>
 
-      <footer style={{ padding: "24px", textAlign: "center", borderTop: `1px solid ${RULE}` }}>
-        <p style={{ fontSize: 12.5, color: INK_SOFT, margin: 0 }}>Barkley Online · The Barkley Online School</p>
+      <footer style={{ padding: "28px 24px", textAlign: "center", borderTop: `1px solid ${RULE}`, background: "#003366", color: "rgba(255,255,255,0.8)" }}>
+        <p style={{ fontSize: 13, margin: "0 0 8px" }}>
+          Barkley Online · Colegio 100 % asincrónico en Chile ·{" "}
+          <a href="mailto:admisiones@barkleyinstituto.cl" style={{ color: "#FFC548", textDecoration: "none" }}>
+            admisiones@barkleyinstituto.cl
+          </a>
+        </p>
+        <p style={{ fontSize: 12.5, margin: 0, display: "flex", gap: 16, justifyContent: "center", flexWrap: "wrap" }}>
+          <a href="/privacidad" style={{ color: "#fff", textDecoration: "none" }}>Privacidad</a>
+          <a href="/terminos" style={{ color: "#fff", textDecoration: "none" }}>Términos de uso</a>
+          <a href="/reembolso" style={{ color: "#fff", textDecoration: "none" }}>Reembolso</a>
+        </p>
       </footer>
     </div>
   );
