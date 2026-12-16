@@ -1,9 +1,262 @@
-.rp-portada{padding:clamp(50px,7vw,96px) 0;background:#fbfaf7;color:#142f45;scroll-margin-top:80px}
-.rp-portada header{max-width:680px;margin-bottom:30px}.rp-portada .bi-label{color:#366076}
-.rp-portada h2,.rp-resumen h3{font:400 clamp(2.8rem,5vw,4.6rem)/1.06 Georgia,serif;letter-spacing:-.045em;margin:.18em 0}
-.rp-portada p{line-height:1.6}.rp-layout{display:grid;grid-template-columns:1.2fr 1fr;gap:clamp(18px,4vw,60px);align-items:start}
-.rp-portada fieldset{border:0;padding:0;margin:18px 0}.rp-portada legend,.rp-nivel{font-weight:650}.rp-nivel{display:flex;align-items:center;justify-content:space-between}.rp-nivel select,.rp-aviso button{background:white;border:1px solid #a7b6bc;padding:8px 12px;border-radius:4px}
-.rp-prueba{display:flex;align-items:center;gap:12px;padding:16px 0;border-bottom:1px solid #d3dcdc;cursor:pointer}.rp-prueba strong{margin-left:auto;text-align:right;font-variant-numeric:tabular-nums}.rp-prueba small{display:block;font-size:.8rem;font-weight:400;color:#496066}.rp-portada input{accent-color:#187676}
-.rp-resumen{background:#123449;color:#f2f7f7;padding:clamp(22px,3vw,38px);border-radius:12px}.rp-resumen h3{color:inherit}.rp-resumen p{font-size:.9rem;margin:.5em 0}.rp-resumen fieldset label{display:inline-flex;align-items:center;gap:5px;margin-right:15px;padding-top:6px}
-.rp-resumen dl>div{display:flex;justify-content:space-between;gap:16px;border-top:1px solid #59717a;padding:9px 0}.rp-resumen dd{margin:0;white-space:nowrap;font-variant-numeric:tabular-nums}.rp-resumen dl{margin:16px 0}.rp-resumen a,.rp-resumen button{display:inline-flex;align-items:center;gap:12px;background:#d4ece8;color:#183946;padding:12px 18px;border-radius:4px;margin-top:14px;font-weight:650;text-decoration:none}.rp-resumen button:disabled{opacity:.55}.rp-portada details{margin-top:28px;border-block:1px solid #d3dcdc;padding:16px 0}.rp-portada summary{cursor:pointer;font-weight:650}.rp-nota,.rp-opciones>p{font-size:.9rem;color:#445b64;max-width:850px}.rp-aviso{background:#e2efed;padding:14px}.rp-aviso button{margin-top:8px}
-@media(max-width:730px){.rp-layout{grid-template-columns:1fr}.rp-portada h2{font-size:3rem}.rp-prueba{gap:8px}}
+/* Mismas dimensiones, ancho máximo (1180px), grilla (460px + 1fr), radios (16px)
+   y escala tipográfica que el módulo Programa Académico Integral (BloqueValor.tsx). */
+.rp-portada {
+  padding: clamp(72px, 9vw, 112px) 24px;
+  background: #fbfaf7;
+  color: #142f45;
+  scroll-margin-top: 80px;
+}
+
+.rp-portada .bi-wrap {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 0;
+}
+
+.rp-portada header {
+  max-width: 680px;
+  margin-bottom: 24px;
+}
+
+.rp-portada .bi-label {
+  color: #366076;
+}
+
+.rp-portada h2 {
+  font-family: "Newsreader", Georgia, serif;
+  font-weight: 600;
+  font-size: clamp(27px, 2.88vw, 34.2px);
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+  margin: 0.18em 0;
+}
+
+.rp-resumen h3 {
+  font-family: "Newsreader", Georgia, serif;
+  font-weight: 600;
+  font-size: clamp(50.4px, 5.4vw, 68.4px);
+  line-height: 1;
+  letter-spacing: -0.02em;
+  font-variant-numeric: tabular-nums lining-nums;
+  margin: 6px 0 8px;
+  color: inherit;
+}
+
+.rp-portada p {
+  line-height: 1.6;
+}
+
+.rp-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 460px) minmax(0, 1fr);
+  gap: 24px;
+  align-items: stretch;
+}
+
+.rp-resumen {
+  order: -1;
+  background: #003366;
+  color: #ffffff;
+  padding: clamp(24px, 3vw, 36px);
+  border-radius: 16px;
+  display: flex;
+  flex-direction: column;
+}
+
+.rp-resumen p {
+  font-size: 14px;
+  margin: 0.45em 0;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.rp-resumen fieldset {
+  border: 0;
+  padding: 0;
+  margin: 14px 0;
+}
+
+.rp-resumen fieldset label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-right: 16px;
+  padding-top: 6px;
+  font-size: 14px;
+}
+
+.rp-resumen dl {
+  margin: 16px 0;
+}
+
+.rp-resumen dl > div {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.22);
+  padding: 10px 0;
+  font-size: 14px;
+}
+
+.rp-resumen dd {
+  margin: 0;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+}
+
+.rp-resumen a,
+.rp-resumen button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  background: #ffffff;
+  color: #003366;
+  padding: 16px;
+  border-radius: 999px;
+  border: none;
+  margin-top: auto;
+  padding-top: 16px;
+  font-size: 16px;
+  font-weight: 800;
+  text-decoration: none;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.18);
+  cursor: pointer;
+}
+
+.rp-resumen button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.rp-opciones {
+  background: #ffffff;
+  border: 1px solid #e3e8ef;
+  border-radius: 16px;
+  box-shadow: 0 1px 2px rgba(0, 38, 77, 0.04), 0 8px 24px rgba(0, 38, 77, 0.06);
+  padding: clamp(24px, 3vw, 32px);
+  display: flex;
+  flex-direction: column;
+}
+
+.rp-portada fieldset {
+  border: 0;
+  padding: 0;
+  margin: 18px 0;
+}
+
+.rp-portada legend,
+.rp-nivel {
+  font-weight: 700;
+  color: #003366;
+}
+
+.rp-resumen legend {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 13.5px;
+}
+
+.rp-nivel {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #e3e8ef;
+}
+
+.rp-nivel select,
+.rp-aviso button {
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-size: 14px;
+  color: #003366;
+}
+
+.rp-prueba {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 15px 0;
+  border-bottom: 1px solid #e3e8ef;
+  cursor: pointer;
+  font-weight: 600;
+  color: #003366;
+}
+
+.rp-prueba strong {
+  margin-left: auto;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.rp-prueba small {
+  display: block;
+  font-size: 0.82rem;
+  font-weight: 400;
+  color: #496066;
+}
+
+.rp-portada input {
+  accent-color: #003366;
+}
+
+.rp-resumen input {
+  accent-color: #a7dcff;
+}
+
+.rp-portada details {
+  margin-top: 24px;
+  border-block: 1px solid #e3e8ef;
+  padding: 16px 0;
+}
+
+.rp-portada summary {
+  cursor: pointer;
+  font-weight: 700;
+  color: #003366;
+}
+
+.rp-nota,
+.rp-opciones > p {
+  font-size: 0.9rem;
+  color: #445b64;
+  max-width: 850px;
+}
+
+.rp-aviso {
+  background: #e2efed;
+  padding: 14px;
+}
+
+.rp-aviso button {
+  margin-top: 8px;
+}
+
+@media (max-width: 1099px) {
+  .rp-portada .bi-wrap {
+    max-width: 760px;
+  }
+  .rp-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .rp-resumen {
+    order: 0;
+  }
+}
+
+@media (max-width: 600px) {
+  .rp-portada {
+    padding: 56px 16px;
+  }
+  .rp-resumen,
+  .rp-opciones {
+    padding: 24px 18px;
+  }
+  .rp-prueba {
+    gap: 8px;
+  }
+}
