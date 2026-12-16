@@ -1221,18 +1221,9 @@ export default function Home() {
               <li><a href="/admision#inscripcion" style={{ color: "#fff" }}>Inscripción</a></li>
             </ul>
           </div>
-          <div style={{ flex: "1 1 240px" }}>
-            <p style={{ fontSize: 14, fontWeight: 700, margin: "0 0 10px" }}>Validación oficial y contacto</p>
-            <p style={{ fontSize: 13, margin: "0 0 8px", opacity: 0.8 }}>Preparación para Exámenes Libres ante el Ministerio de Educación de Chile (MINEDUC).</p>
-            <p style={{ fontSize: 13, margin: "0 0 6px", opacity: 0.85 }}>
-              Contacto:{" "}
-              <a href="mailto:admisiones@barkleyinstituto.cl" style={{ color: "#fff", textDecoration: "underline" }}>
-                admisiones@barkleyinstituto.cl
-              </a>
-            </p>
-            <p style={{ fontSize: 12.5, margin: 0, opacity: 0.72 }}>
-              Dirección Académica: Juan Pablo Monsálvez, Profesor de Estado (UdeC) · Chile.
-            </p>
+          <div style={{ flex: "1 1 220px" }}>
+            <p style={{ fontSize: 14, fontWeight: 700, margin: "0 0 10px" }}>Validación oficial</p>
+            <p style={{ fontSize: 13, margin: 0, opacity: 0.75 }}>Preparación para Exámenes Libres ante el Ministerio de Educación de Chile (MINEDUC).</p>
           </div>
           <div style={{ flex: "1 1 100%", marginTop: 8 }}>
             <p style={{ fontSize: 14, fontWeight: 700, margin: "0 0 10px" }}>Exámenes libres por nivel</p>

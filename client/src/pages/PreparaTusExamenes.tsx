@@ -474,8 +474,8 @@ export default function PreparaTusExamenes() {
       <footer style={{ padding: "28px 24px", textAlign: "center", borderTop: `1px solid ${RULE}`, background: "#003366", color: "rgba(255,255,255,0.8)" }}>
         <p style={{ fontSize: 13, margin: "0 0 8px" }}>
           Barkley Online · Colegio 100 % asincrónico en Chile ·{" "}
-          <a href="mailto:admisiones@barkleyinstituto.cl" style={{ color: "#FFC548", textDecoration: "none" }}>
-            admisiones@barkleyinstituto.cl
+          <a href="/admision#inscripcion" style={{ color: "#FFC548", textDecoration: "none" }}>
+            Admisión 2027
           </a>
         </p>
         <p style={{ fontSize: 12.5, margin: 0, display: "flex", gap: 16, justifyContent: "center", flexWrap: "wrap" }}>
