@@ -408,7 +408,7 @@ export function BloqueFaqGeo({
 
 /** Punto 10: bloque de confianza con autor real, fecha de actualización, fuentes oficiales y páginas relacionadas. */
 export function BloqueConfianzaPie({
-  autor = "Dirección Académica de Barkley Instituto (Juan Pablo Monsálvez, Profesor de Estado UdeC)",
+  autor = "Dirección Académica de Barkley Instituto",
   actualizado = "Diciembre de 2026",
   fuentes,
   relacionadas,
