@@ -68,7 +68,7 @@ export function CabeceraInstituto({ruta}:{ruta:string}) {
 }
 
 const historias=[
-  {titulo:<>El tiempo de<br/><em>aprender.</em></>,texto:"Tu hijo elige cuándo estudiar y puede repetir cada lección. Avanza cuando demuestra que comprendió, con el apoyo de un tutor desde 1.º básico hasta 4.º medio.",accion:"Conoce el colegio",href:"/colegio",img:"/images/barkley-estudio.webp",seccion:"Nuestro modelo"},
+  {titulo:<>El tiempo de<br/><em>aprender.</em></>,texto:"Tu hijo elige cuándo estudiar y puede repetir cada lección. Avanza cuando demuestra que comprendió, con el apoyo de un tutor desde 1.º básico hasta 4.º medio.",accion:"Conoce el colegio",href:"/colegio",img:"/images/barkley-estudio.webp?v=2",seccion:"Nuestro modelo"},
   {titulo:<>Dentro de<br/><em>una lección.</em></>,texto:"¿Por qué dos cuartos equivalen a un medio? Explora una actividad de Matemática y descubre qué ocurre cuando necesitas otro intento.",accion:"Probar la actividad",href:"/colegio#clase-barkley",img:"/images/metodologia-asincronica.webp",seccion:"Una clase por dentro"},
   {titulo:<>Estudiar<br/><em>en familia.</em></>,texto:"Tu hijo estudia sin conectarse a una clase en vivo. Conoce qué apoyo necesita en casa y cómo seguir su avance por asignatura.",accion:"Orientación para familias",href:"/familias",img:"/images/barkley-apoyo-en-casa.webp",seccion:"Apoyo en casa"}
 ];
