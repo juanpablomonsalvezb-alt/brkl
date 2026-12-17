@@ -35,18 +35,18 @@ function TarjetaCursoPdf({ item }: { item: CursoPdfItem }) {
         gap: 10,
         padding: "16px 18px",
         borderRadius: 16,
-        background: "#FFFFFF",
-        border: "1px solid #e3e8ef",
-        boxShadow: "0 1px 2px rgba(0,38,77,.04), 0 8px 24px rgba(0,38,77,.06)",
-        color: "#003366",
+        background: "#FAF7F2",
+        border: "1px solid #D6C7B0",
+        boxShadow: "0 1px 2px rgba(15,45,86,.04), 0 8px 24px rgba(15,45,86,.06)",
+        color: "#0F2D56",
       }}
     >
       <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: 10 }}>
         <div>
-          <div style={{ fontSize: 18, fontWeight: 700, color: "#003366", lineHeight: 1.2 }}>
+          <div style={{ fontSize: 18, fontWeight: 700, color: "#0F2D56", lineHeight: 1.2 }}>
             {item.nombre}
           </div>
-          <div style={{ fontSize: 14.5, color: "#3a4656", marginTop: 3 }}>
+          <div style={{ fontSize: 14.5, color: "#2C3E57", marginTop: 3 }}>
             {item.asignaturas} · Plan 2027
           </div>
         </div>
@@ -63,8 +63,8 @@ function TarjetaCursoPdf({ item }: { item: CursoPdfItem }) {
             gap: 5,
             padding: "7px 12px",
             borderRadius: 999,
-            background: "#f4f6f9",
-            color: "#003366",
+            background: "#E8DCC9",
+            color: "#0F2D56",
             fontSize: 13.5,
             fontWeight: 700,
             textDecoration: "none",
@@ -80,13 +80,13 @@ function TarjetaCursoPdf({ item }: { item: CursoPdfItem }) {
         style={{
           fontSize: 14.5,
           fontWeight: 600,
-          color: "#003366",
+          color: "#0F2D56",
           textDecoration: "none",
           display: "inline-flex",
           alignItems: "center",
           gap: 4,
           paddingTop: 8,
-          borderTop: "1px solid #e3e8ef",
+          borderTop: "1px solid #D6C7B0",
         }}
       >
         Ver temario Exámenes Libres {item.nombre}
@@ -101,9 +101,9 @@ export default function MallasPdfLandingSection() {
     <section
       id="mallas-2027"
       style={{
-        background: "#ffffff",
+        background: "#F3EBE0",
         padding: "clamp(72px, 9vw, 112px) 24px",
-        borderTop: "1px solid #e3e8ef",
+        borderTop: "1px solid #D6C7B0",
       }}
     >
       <div style={{ maxWidth: 1180, margin: "0 auto" }}>
@@ -125,7 +125,7 @@ export default function MallasPdfLandingSection() {
                 fontWeight: 700,
                 letterSpacing: "0.14em",
                 textTransform: "uppercase",
-                color: "#175887",
+                color: "#B83E14",
               }}
             >
               Planificación Anual · Admisión 2027
@@ -137,13 +137,13 @@ export default function MallasPdfLandingSection() {
                 fontSize: "clamp(32px, 4.2vw, 52px)",
                 fontWeight: 600,
                 letterSpacing: "-0.01em",
-                color: "#003366",
+                color: "#0F2D56",
                 lineHeight: 1.08,
               }}
             >
               Descarga la Malla Curricular 2027 de tu curso
             </h2>
-            <p style={{ margin: 0, fontSize: 16, color: "#3a4656", lineHeight: 1.6 }}>
+            <p style={{ margin: 0, fontSize: 16, color: "#2C3E57", lineHeight: 1.6 }}>
               En todas las asignaturas, los contenidos se estudian de marzo a agosto. Del 1 de septiembre al 15 de octubre se trabaja solo en repaso y consolidación. En 4.º medio, el repaso finaliza el 15 de septiembre.
             </p>
           </div>
@@ -155,9 +155,9 @@ export default function MallasPdfLandingSection() {
               gap: 6,
               padding: "11px 20px",
               borderRadius: 999,
-              border: "1.5px solid #003366",
-              background: "#FFFFFF",
-              color: "#003366",
+              border: "1.5px solid #0F2D56",
+              background: "#FAF7F2",
+              color: "#0F2D56",
               fontSize: 15,
               fontWeight: 700,
               textDecoration: "none",
@@ -177,7 +177,7 @@ export default function MallasPdfLandingSection() {
               fontWeight: 700,
               letterSpacing: "0.14em",
               textTransform: "uppercase",
-              color: "#175887",
+              color: "#0F2D56",
             }}
           >
             Enseñanza Básica (1.º a 8.º Básico)
@@ -203,7 +203,7 @@ export default function MallasPdfLandingSection() {
               fontWeight: 700,
               letterSpacing: "0.14em",
               textTransform: "uppercase",
-              color: "#175887",
+              color: "#0F2D56",
             }}
           >
             Enseñanza Media (1.º a 4.º Medio)

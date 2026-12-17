@@ -53,47 +53,47 @@
 }
 
 :root {
-  /* Sistema visual extraído de isb.be (International School of Brussels) real:
-     navy #003366, rojo #FF3D37, dorado #FFC548, fondo blanco, texto #525252,
-     Poppins. Colegio serio de verdad, no agencia creativa. */
-  --background: 0 0% 100%;
-  --foreground: 0 0% 32%;
+  /* Paleta Barkley 60 / 30 / 10:
+     60 % Sand #E8DCC9 (superficies dominantes), 30 % Navy Blue #0F2D56 (estructura y texto),
+     10 % Tangerine #F05A28 (acentos y llamados a la acción). */
+  --background: 37 40% 85%;
+  --foreground: 215 70% 20%;
 
-  --card: 0 0% 100%;
-  --card-foreground: 0 0% 32%;
+  --card: 37 45% 96%;
+  --card-foreground: 215 70% 20%;
 
-  --popover: 0 0% 100%;
-  --popover-foreground: 0 0% 32%;
+  --popover: 37 45% 96%;
+  --popover-foreground: 215 70% 20%;
 
-  --primary: 210 100% 20%;
+  --primary: 215 70% 20%;
   --primary-foreground: 0 0% 100%;
 
-  --secondary: 1.8 100% 61%;
+  --secondary: 15 87% 55%;
   --secondary-foreground: 0 0% 100%;
 
-  --muted: 210 20% 96%;
-  --muted-foreground: 0 0% 40%;
+  --muted: 37 38% 91%;
+  --muted-foreground: 215 33% 26%;
 
-  --accent: 41 100% 64%;
-  --accent-foreground: 210 100% 20%;
+  --accent: 15 87% 55%;
+  --accent-foreground: 0 0% 100%;
 
-  --destructive: 1.8 100% 61%;
+  --destructive: 15 87% 55%;
   --destructive-foreground: 0 0% 100%;
 
-  --border: 210 20% 88%;
-  --input: 210 20% 88%;
-  --ring: 210 100% 20%;
+  --border: 36 28% 76%;
+  --input: 36 28% 76%;
+  --ring: 15 87% 55%;
 
   --radius: 12px;
 
-  --sidebar: 210 100% 20%;
+  --sidebar: 215 70% 20%;
   --sidebar-foreground: 0 0% 100%;
-  --sidebar-primary: 41 100% 64%;
-  --sidebar-primary-foreground: 210 100% 20%;
-  --sidebar-accent: 210 100% 25%;
+  --sidebar-primary: 15 87% 55%;
+  --sidebar-primary-foreground: 0 0% 100%;
+  --sidebar-accent: 215 62% 26%;
   --sidebar-accent-foreground: 0 0% 100%;
-  --sidebar-border: 210 100% 30%;
-  --sidebar-ring: 41 100% 64%;
+  --sidebar-border: 215 55% 30%;
+  --sidebar-ring: 15 87% 55%;
 }
 
 @layer base {
@@ -228,7 +228,7 @@ html[data-cta-bar] .bk-chat-burbuja {
 .bk-landing a:focus-visible,
 .bk-landing button:focus-visible,
 .bk-landing [role="tab"]:focus-visible {
-  outline: 3px solid #FFC548;
+  outline: 3px solid #F05A28;
   outline-offset: 3px;
 }
 .bk-card-link {
