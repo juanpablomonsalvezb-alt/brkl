@@ -10,12 +10,12 @@ import { useRef, useState } from "react";
 import { motion, AnimatePresence, useReducedMotion } from "framer-motion";
 import { ArrowUpRight, ArrowDown, Plus, Minus } from "lucide-react";
 
-const NOCHE = "#00264d";
-const MARFIL = "#f4f6f9";
-const CELESTE = "#a7dcff";
-const SALVIA = "#175887";
-const AZUL = "#003366";
-const AZUL_2 = "#0b4585";
+const NOCHE = "#0F2D56";
+const MARFIL = "#E8DCC9";
+const CELESTE = "#F05A28";
+const SALVIA = "#0F2D56";
+const AZUL = "#0F2D56";
+const AZUL_2 = "#163B6E";
 const FONT = "'Instrument Sans', system-ui, sans-serif";
 
 type Pregunta = {

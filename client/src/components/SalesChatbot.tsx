@@ -6,9 +6,9 @@ import { Input } from "./ui/input";
 import { ScrollArea } from "./ui/scroll-area";
 import { cn } from "@/lib/utils";
 
-const NAVY = "#003366";
-const CELESTE = "#a7dcff";
-const RED = "#FF3D37";
+const NAVY = "#0F2D56";
+const CELESTE = "#E8DCC9";
+const RED = "#F05A28";
 
 interface Message {
   id: string;

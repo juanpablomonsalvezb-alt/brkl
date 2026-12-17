@@ -169,29 +169,29 @@ function IaBarkleyDemo() {
   return <IaBarkleyChatWidget />;
 }
 
-const NAVY = "#003366";
-const RED = "#FF3D37";
-const CELESTE = "#a7dcff";
-const PURPLE = "#861fce";
-const GREEN = "#00b273";
-const SKY = "#78b8e2";
-const TEXT = "#3a4656";
+const NAVY = "#0F2D56";
+const RED = "#F05A28";
+const CELESTE = "#E8DCC9";
+const PURPLE = "#0F2D56";
+const GREEN = "#F05A28";
+const SKY = "#E8DCC9";
+const TEXT = "#2C3E57";
 const FONT = "'Instrument Sans', system-ui, sans-serif";
-// Azul apagado real usado en titulares grandes e intro (no el navy puro de marca)
-const SLATE = "#5b7ba3";
-// Paneles de color sólido reales del hero (más claros que navy/morado de marca)
-const BLOCK_BLUE = "#4a7be0";
-const PURPLE_PANEL = "#861fce"; // morado saturado real del panel "Latest News" (medido en vivo)
-const NAVY_DEEP = "#00264d"; // navy profundo: reemplaza a los casi negros
-const AZUL_TEXTO = "#175887"; // azul profundo para kickers sobre fondo claro (AA sobre blanco)
-const MIST = "#f4f6f9"; // único fondo claro alterno (el otro es blanco)
-const LINE = "#e3e8ef";
+// Azul apagado real usado en titulares grandes e intro
+const SLATE = "#4A607A";
+// Paneles de color sólido del sistema 60/30/10
+const BLOCK_BLUE = "#0F2D56";
+const PURPLE_PANEL = "#0F2D56";
+const NAVY_DEEP = "#0F2D56";
+const AZUL_TEXTO = "#0F2D56";
+const MIST = "#E8DCC9"; // 60 % Sand dominante
+const LINE = "#D6C7B0";
 const SERIF = "'Newsreader', Georgia, serif";
 // Titular de sección unificado (serif); el color se pone en cada uso.
 const H2S = { fontFamily: SERIF, fontSize: "clamp(32px, 4.2vw, 52px)", fontWeight: 600, lineHeight: 1.08, letterSpacing: "-0.01em" } as const;
 const SEC_PAD = "clamp(72px, 9vw, 112px) 24px";
 // Tarjeta unificada: radio 16, borde y sombra suave.
-const CARD = { background: "#fff", border: `1px solid ${LINE}`, borderRadius: 16, boxShadow: "0 1px 2px rgba(0,38,77,.04), 0 8px 24px rgba(0,38,77,.06)" } as const;
+const CARD = { background: "#FAF7F2", border: `1px solid ${LINE}`, borderRadius: 16, boxShadow: "0 1px 2px rgba(15,45,86,.04), 0 8px 24px rgba(15,45,86,.06)" } as const;
 
 // Íconos reales de Lucide (ya en el proyecto) en vez de SVG dibujados a mano —
 // el font-icon real de isb.be (bpa-font-icons/IcoMoon) es un asset de tema Finalsite
@@ -254,7 +254,7 @@ interface Faq { id: string; question: string; answer: string; sortOrder: number;
 function AdmisionSection({ anchorId }: { anchorId?: string }) {
   return (
     <section id={anchorId} data-admision style={{ background: NAVY, position: "relative", overflow: "hidden", padding: SEC_PAD, borderTop: "1px solid rgba(255,255,255,.08)" }}>
-      <div style={{ position: "absolute", top: -60, right: -60, opacity: 0.12 }}><ShapeFlower color="#a7dcff" size={220} /></div>
+      <div style={{ position: "absolute", top: -60, right: -60, opacity: 0.12 }}><ShapeFlower color="#E8DCC9" size={220} /></div>
       <div style={{ maxWidth: 1180, margin: "0 auto", position: "relative", display: "flex", flexWrap: "wrap", gap: 44, alignItems: "center" }}>
         <div style={{ flex: "1 1 380px", minWidth: 280 }}>
           <span style={{ display: "inline-block", background: CELESTE, color: NAVY, fontSize: 13, fontWeight: 700, letterSpacing: "0.14em", textTransform: "uppercase", padding: "7px 18px", borderRadius: 999, marginBottom: 20 }}>
@@ -833,7 +833,7 @@ function BarraInscripcion() {
           >
             <MessageCircle style={{ width: 20, height: 20, color: "#fff" }} />
           </button>
-          <a href="/admision#inscripcion" style={{ background: CELESTE, color: NAVY, textDecoration: "none", fontWeight: 700, fontSize: 14.5, borderRadius: 999, padding: "12px 18px", whiteSpace: "nowrap", flexShrink: 0 }}>
+          <a href="/admision#inscripcion" style={{ background: RED, color: "#fff", textDecoration: "none", fontWeight: 700, fontSize: 14.5, borderRadius: 999, padding: "12px 18px", whiteSpace: "nowrap", flexShrink: 0 }}>
             Reservar cupo →
           </a>
         </motion.div>
@@ -881,7 +881,7 @@ export default function Home() {
   }, []);
 
   return (
-    <div className="bk-landing" style={{ backgroundColor: "#fff", color: TEXT, fontFamily: FONT, fontSize: 16, lineHeight: 1.6 }}>
+    <div className="bk-landing" style={{ backgroundColor: "#E8DCC9", color: TEXT, fontFamily: FONT, fontSize: 16, lineHeight: 1.6 }}>
 
 
 
@@ -1059,7 +1059,7 @@ export default function Home() {
       <MallasPdfLandingSection />
       <ResultadosModule />
       {/* === CALENDARIO ACADÉMICO — hitos del año de preparación === */}
-      <section id="calendario" style={{ background: "#fff", padding: SEC_PAD }}>
+      <section id="calendario" style={{ background: "#F3EBE0", padding: SEC_PAD }}>
         <div style={{ maxWidth: 1180, margin: "0 auto" }}>
           <Reveal>
             <p style={{ fontSize: 13, fontWeight: 700, color: AZUL_TEXTO, textTransform: "uppercase", letterSpacing: "0.14em", margin: "0 0 8px", textAlign: "center" }}>Fechas claras, sin letra chica</p>

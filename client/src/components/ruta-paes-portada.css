@@ -1,9 +1,10 @@
 /* Mismas dimensiones, ancho máximo (1180px), grilla (460px + 1fr), radios (16px)
-   y escala tipográfica que el módulo Programa Académico Integral (BloqueValor.tsx). */
+   y escala tipográfica que el módulo Programa Académico Integral (BloqueValor.tsx).
+   Paleta 60 / 30 / 10: Sand #E8DCC9 · Navy Blue #0F2D56 · Tangerine #F05A28. */
 .rp-portada {
   padding: clamp(72px, 9vw, 112px) 24px;
-  background: #fbfaf7;
-  color: #142f45;
+  background: #F3EBE0;
+  color: #0F2D56;
   scroll-margin-top: 80px;
 }
 
@@ -19,7 +20,7 @@
 }
 
 .rp-portada .bi-label {
-  color: #366076;
+  color: #0F2D56;
 }
 
 .rp-portada h2 {
@@ -55,7 +56,7 @@
 
 .rp-resumen {
   order: -1;
-  background: #003366;
+  background: #0F2D56;
   color: #ffffff;
   padding: clamp(24px, 3vw, 36px);
   border-radius: 16px;
@@ -66,7 +67,7 @@
 .rp-resumen p {
   font-size: 14px;
   margin: 0.45em 0;
-  color: rgba(255, 255, 255, 0.85);
+  color: rgba(232, 220, 201, 0.9);
 }
 
 .rp-resumen fieldset {
@@ -92,7 +93,7 @@
   display: flex;
   justify-content: space-between;
   gap: 16px;
-  border-top: 1px solid rgba(255, 255, 255, 0.22);
+  border-top: 1px solid rgba(232, 220, 201, 0.25);
   padding: 10px 0;
   font-size: 14px;
 }
@@ -111,8 +112,8 @@
   justify-content: center;
   gap: 10px;
   width: 100%;
-  background: #ffffff;
-  color: #003366;
+  background: #F05A28;
+  color: #ffffff;
   padding: 16px;
   border-radius: 999px;
   border: none;
@@ -121,8 +122,15 @@
   font-size: 16px;
   font-weight: 800;
   text-decoration: none;
-  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.18);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.2);
   cursor: pointer;
+  transition: background 140ms ease, transform 140ms ease;
+}
+
+.rp-resumen a:hover,
+.rp-resumen button:hover:not(:disabled) {
+  background: #D94A1B;
+  transform: translateY(-1px);
 }
 
 .rp-resumen button:disabled {
@@ -131,10 +139,10 @@
 }
 
 .rp-opciones {
-  background: #ffffff;
-  border: 1px solid #e3e8ef;
+  background: #FAF7F2;
+  border: 1px solid #D6C7B0;
   border-radius: 16px;
-  box-shadow: 0 1px 2px rgba(0, 38, 77, 0.04), 0 8px 24px rgba(0, 38, 77, 0.06);
+  box-shadow: 0 1px 2px rgba(15, 45, 86, 0.04), 0 8px 24px rgba(15, 45, 86, 0.06);
   padding: clamp(24px, 3vw, 32px);
   display: flex;
   flex-direction: column;
@@ -149,11 +157,11 @@
 .rp-portada legend,
 .rp-nivel {
   font-weight: 700;
-  color: #003366;
+  color: #0F2D56;
 }
 
 .rp-resumen legend {
-  color: rgba(255, 255, 255, 0.9);
+  color: #E8DCC9;
   font-size: 13.5px;
 }
 
@@ -163,17 +171,17 @@
   justify-content: space-between;
   gap: 12px;
   padding-bottom: 16px;
-  border-bottom: 1px solid #e3e8ef;
+  border-bottom: 1px solid #D6C7B0;
 }
 
 .rp-nivel select,
 .rp-aviso button {
   background: #ffffff;
-  border: 1px solid #cbd5e1;
+  border: 1px solid #C5B49B;
   padding: 8px 12px;
   border-radius: 8px;
   font-size: 14px;
-  color: #003366;
+  color: #0F2D56;
 }
 
 .rp-prueba {
@@ -181,10 +189,10 @@
   align-items: center;
   gap: 12px;
   padding: 15px 0;
-  border-bottom: 1px solid #e3e8ef;
+  border-bottom: 1px solid #D6C7B0;
   cursor: pointer;
   font-weight: 600;
-  color: #003366;
+  color: #0F2D56;
 }
 
 .rp-prueba strong {
@@ -197,39 +205,40 @@
   display: block;
   font-size: 0.82rem;
   font-weight: 400;
-  color: #496066;
+  color: #2C3E57;
 }
 
 .rp-portada input {
-  accent-color: #003366;
+  accent-color: #0F2D56;
 }
 
 .rp-resumen input {
-  accent-color: #a7dcff;
+  accent-color: #F05A28;
 }
 
 .rp-portada details {
   margin-top: 24px;
-  border-block: 1px solid #e3e8ef;
+  border-block: 1px solid #D6C7B0;
   padding: 16px 0;
 }
 
 .rp-portada summary {
   cursor: pointer;
   font-weight: 700;
-  color: #003366;
+  color: #0F2D56;
 }
 
 .rp-nota,
 .rp-opciones > p {
   font-size: 0.9rem;
-  color: #445b64;
+  color: #2C3E57;
   max-width: 850px;
 }
 
 .rp-aviso {
-  background: #e2efed;
+  background: #E8DCC9;
   padding: 14px;
+  border-radius: 8px;
 }
 
 .rp-aviso button {
