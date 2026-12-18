@@ -5,7 +5,7 @@ type Pilar = "asincrono" | "brujula" | "together" | "vortice" | "umbral";
 type Punto = [number, number, number];
 type Cara = { puntos: Punto[]; color: string; fondo: number };
 const TAU = Math.PI * 2;
-const tinta = "#1C4375", niquel = "#CBBCA6", papel = "#E8DCC9", cobre = "#F05A28";
+const tinta = "#132D52", niquel = "#B6C9DF", papel = "#E9F0F8", cobre = "#0284C7";
 const secuencias: Record<Pilar, string[]> = {
   asincrono: ["Estudiar por la mañana", "Hacer una pausa", "Retomar por la tarde"],
   brujula: ["Organizar la semana", "Mover un bloque de estudio", "Retomar el plan"],

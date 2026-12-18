@@ -169,29 +169,29 @@ function IaBarkleyDemo() {
   return <IaBarkleyChatWidget />;
 }
 
-const NAVY = "#0F2D56";
-const RED = "#F05A28";
-const CELESTE = "#E8DCC9";
-const PURPLE = "#0F2D56";
-const GREEN = "#F05A28";
-const SKY = "#E8DCC9";
-const TEXT = "#2C3E57";
+const NAVY = "#0A192F";
+const RED = "#0284C7";
+const CELESTE = "#E9F0F8";
+const PURPLE = "#0A192F";
+const GREEN = "#0284C7";
+const SKY = "#E9F0F8";
+const TEXT = "#324966";
 const FONT = "'Instrument Sans', system-ui, sans-serif";
 // Azul apagado real usado en titulares grandes e intro
-const SLATE = "#4A607A";
-// Paneles de color sólido del sistema 60/30/10
-const BLOCK_BLUE = "#0F2D56";
-const PURPLE_PANEL = "#0F2D56";
-const NAVY_DEEP = "#0F2D56";
-const AZUL_TEXTO = "#0F2D56";
-const MIST = "#E8DCC9"; // 60 % Sand dominante
-const LINE = "#D6C7B0";
+const SLATE = "#4A6382";
+// Paneles de color sólido del sistema 60/30/10 (Opción 06: Hielo / Medianoche / Cian)
+const BLOCK_BLUE = "#0A192F";
+const PURPLE_PANEL = "#0A192F";
+const NAVY_DEEP = "#0A192F";
+const AZUL_TEXTO = "#0369A1";
+const MIST = "#F5F8FC"; // 60 % Hielo dominante
+const LINE = "#CFDCEB";
 const SERIF = "'Newsreader', Georgia, serif";
 // Titular de sección unificado (serif); el color se pone en cada uso.
 const H2S = { fontFamily: SERIF, fontSize: "clamp(32px, 4.2vw, 52px)", fontWeight: 600, lineHeight: 1.08, letterSpacing: "-0.01em" } as const;
 const SEC_PAD = "clamp(72px, 9vw, 112px) 24px";
 // Tarjeta unificada: radio 16, borde y sombra suave.
-const CARD = { background: "#FAF7F2", border: `1px solid ${LINE}`, borderRadius: 16, boxShadow: "0 1px 2px rgba(15,45,86,.04), 0 8px 24px rgba(15,45,86,.06)" } as const;
+const CARD = { background: "#FFFFFF", border: `1px solid ${LINE}`, borderRadius: 16, boxShadow: "0 1px 2px rgba(10,25,47,.04), 0 8px 24px rgba(10,25,47,.06)" } as const;
 
 // Íconos reales de Lucide (ya en el proyecto) en vez de SVG dibujados a mano —
 // el font-icon real de isb.be (bpa-font-icons/IcoMoon) es un asset de tema Finalsite
@@ -881,7 +881,7 @@ export default function Home() {
   }, []);
 
   return (
-    <div className="bk-landing" style={{ backgroundColor: "var(--bk-60, #FAF8F4)", color: "var(--bk-ink-soft, #33475F)", fontFamily: FONT, fontSize: 16, lineHeight: 1.6 }}>
+    <div className="bk-landing" style={{ backgroundColor: "#F5F8FC", color: TEXT, fontFamily: FONT, fontSize: 16, lineHeight: 1.6 }}>
 
 
 
@@ -1059,7 +1059,7 @@ export default function Home() {
       <MallasPdfLandingSection />
       <ResultadosModule />
       {/* === CALENDARIO ACADÉMICO — hitos del año de preparación === */}
-      <section id="calendario" style={{ background: "#F3EBE0", padding: SEC_PAD }}>
+      <section id="calendario" style={{ background: "#E9F0F8", padding: SEC_PAD }}>
         <div style={{ maxWidth: 1180, margin: "0 auto" }}>
           <Reveal>
             <p style={{ fontSize: 13, fontWeight: 700, color: AZUL_TEXTO, textTransform: "uppercase", letterSpacing: "0.14em", margin: "0 0 8px", textAlign: "center" }}>Fechas claras, sin letra chica</p>
@@ -1188,7 +1188,7 @@ export default function Home() {
       <AdmisionSection anchorId="inscripcion" />
       <ReaccionEnLinea />
       </main>}
-      <footer style={{ backgroundColor: "var(--bk-30, #0B2545)", color: "#fff", padding: "64px 24px 48px", borderTop: "1px solid rgba(255,255,255,0.14)" }}>
+      <footer style={{ backgroundColor: "#0A192F", color: "#fff", padding: "64px 24px 48px", borderTop: "1px solid rgba(255,255,255,0.14)" }}>
         <div style={{ maxWidth: 1280, margin: "0 auto", display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(210px, 1fr))", gap: 36, position: "relative" }}>
           <div>
             <p style={{ fontFamily: SERIF, fontSize: 22, fontWeight: 600, margin: "0 0 8px", letterSpacing: "-0.02em" }}>Barkley Online</p>
@@ -1229,7 +1229,7 @@ export default function Home() {
           <div>
             <p style={{ fontSize: 12, fontWeight: 700, letterSpacing: "0.14em", textTransform: "uppercase", color: CELESTE, margin: "0 0 14px" }}>Validación oficial</p>
             <p style={{ fontSize: 13.5, lineHeight: 1.65, margin: "0 0 16px", color: "rgba(232,220,201,0.82)" }}>Preparación oficial para Exámenes Libres ante el Ministerio de Educación de Chile (MINEDUC).</p>
-            <a href="/admision#inscripcion" style={{ display: "inline-flex", alignItems: "center", gap: 8, padding: "10px 18px", borderRadius: 999, background: "var(--bk-10, #FF5A36)", color: "#fff", fontSize: 13.5, fontWeight: 700, textDecoration: "none" }}>
+            <a href="/admision#inscripcion" style={{ display: "inline-flex", alignItems: "center", gap: 8, padding: "10px 18px", borderRadius: 999, background: "#0284C7", color: "#fff", fontSize: 13.5, fontWeight: 700, textDecoration: "none" }}>
               Admisión 2027 <ArrowUpRight style={{ width: 15, height: 15 }} />
             </a>
           </div>

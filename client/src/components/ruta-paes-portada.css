@@ -1,8 +1,8 @@
-/* Ruta PAES · Panel editorial unificado (inspirado en Ancla) · 60 % Sand · 30 % Navy · 10 % Tangerine */
+/* Ruta PAES · Panel editorial unificado (Ancla) · Paleta 06: 60 % Hielo #F5F8FC · 30 % Medianoche #0A192F · 10 % Cian #0284C7 */
 .rp-portada {
   padding: clamp(72px, 8.5vw, 112px) 24px;
-  background: var(--bk-60-soft, #F2EFE8);
-  color: var(--bk-30, #0B2545);
+  background: #E9F0F8;
+  color: #0A192F;
   scroll-margin-top: 80px;
 }
 
@@ -18,7 +18,7 @@
 }
 
 .rp-cabeza .bi-label {
-  color: var(--bk-30, #0B2545);
+  color: #0A192F;
 }
 
 .rp-cabeza h2 {
@@ -38,11 +38,11 @@
 
 /* Tarjeta unificada Navy */
 .rp-ancla {
-  background: radial-gradient(ellipse at 85% 0%, rgba(255, 255, 255, 0.08), transparent 55%), var(--bk-30, #0B2545);
+  background: radial-gradient(ellipse at 85% 0%, rgba(2, 132, 199, 0.14), transparent 55%), #0A192F;
   color: #ffffff;
   border-radius: 24px;
   overflow: hidden;
-  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.16), 0 28px 70px -28px rgba(var(--bk-30-rgb, 11, 37, 69), 0.48);
+  box-shadow: inset 0 0 0 1px rgba(233, 240, 248, 0.18), 0 28px 70px -28px rgba(10, 25, 47, 0.5);
 }
 
 .rp-ancla-top {
@@ -121,8 +121,8 @@
 }
 
 .rp-segmento button[aria-pressed="true"] {
-  background: var(--bk-card, #FFFFFF);
-  color: var(--bk-30, #0B2545);
+  background: #FFFFFF;
+  color: #0A192F;
   font-weight: 700;
 }
 
@@ -210,13 +210,13 @@
 
 .rp-item[data-activa] .rp-check,
 .rp-colegio-toggle[data-activa] .rp-check {
-  background: var(--bk-10, #FF5A36);
-  border-color: var(--bk-10, #FF5A36);
+  background: #0284C7;
+  border-color: #0284C7;
 }
 
 .rp-item:has(input:focus-visible),
 .rp-colegio-toggle:has(input:focus-visible) {
-  outline: 3px solid #F05A28;
+  outline: 3px solid #0284C7;
   outline-offset: 2px;
 }
 
@@ -307,7 +307,7 @@
 }
 
 .rp-garantia svg {
-  color: var(--bk-10, #FF5A36);
+  color: #0284C7;
   flex-shrink: 0;
 }
 
@@ -316,7 +316,7 @@
   align-items: center;
   justify-content: center;
   gap: 10px;
-  background: var(--bk-10, #FF5A36);
+  background: #0284C7;
   color: #ffffff;
   padding: 14px 26px;
   border-radius: 999px;
@@ -324,13 +324,13 @@
   font-size: 15.5px;
   font-weight: 800;
   text-decoration: none;
-  box-shadow: 0 8px 24px -8px rgba(0, 0, 0, 0.35);
+  box-shadow: 0 8px 24px -8px rgba(2, 132, 199, 0.5);
   cursor: pointer;
   transition: background 180ms cubic-bezier(.23, 1, .32, 1), transform 180ms cubic-bezier(.23, 1, .32, 1);
 }
 
 .rp-cta:hover:not(:disabled) {
-  background: var(--bk-10-hover, #E04422);
+  background: #0369A1;
   transform: translateY(-1px);
   text-decoration: none;
 }

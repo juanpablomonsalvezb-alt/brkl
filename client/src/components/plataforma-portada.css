@@ -1,10 +1,10 @@
-/* Bloque PlataformaPortada (escena panorámica viva estilo Prado) · 60 % Sand · 30 % Navy · 10 % Tangerine */
+/* Bloque PlataformaPortada · Paleta 06 (60 % Hielo #F5F8FC · 30 % Medianoche #0A192F · 10 % Cian #0284C7) */
 .pp-sec {
   position: relative;
   overflow: hidden;
   padding: clamp(84px, 9.5vw, 132px) 0 clamp(76px, 8vw, 112px);
   color: #ffffff;
-  background: var(--bk-30, #0B2545);
+  background: #0A192F;
 }
 
 .pp-fondo {
@@ -16,9 +16,9 @@
 
 .pp-fondo img {
   width: 100%;
-  height: 118%;
+  height: 106%;
   object-fit: cover;
-  object-position: center 45%;
+  object-position: center 42%;
   display: block;
 }
 
@@ -27,7 +27,7 @@
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(180deg, rgba(var(--bk-30-rgb, 11, 37, 69), 0.72) 0%, rgba(var(--bk-30-rgb, 11, 37, 69), 0.42) 48%, var(--bk-60-soft, #F2EFE8) 98%, var(--bk-60-soft, #F2EFE8) 100%);
+    linear-gradient(180deg, rgba(10, 25, 47, 0.62) 0%, rgba(10, 25, 47, 0.25) 45%, rgba(233, 240, 248, 0.88) 92%, #E9F0F8 100%);
 }
 
 .pp-contenido {
@@ -43,7 +43,7 @@
 
 .pp-cabeza .bi-label {
   justify-content: center;
-  color: #E8DCC9;
+  color: #E9F0F8;
 }
 
 .pp-cabeza h2 {
@@ -51,7 +51,7 @@
   letter-spacing: -0.04em;
   margin: 0;
   color: #ffffff;
-  text-shadow: 0 4px 28px rgba(10, 31, 61, 0.35);
+  text-shadow: 0 4px 28px rgba(6, 16, 33, 0.45);
 }
 
 .pp-lead {
@@ -59,12 +59,12 @@
   max-width: 600px;
   font-size: clamp(16.5px, 1.25vw, 19.5px);
   line-height: 1.6;
-  color: rgba(255, 255, 255, 0.92);
-  text-shadow: 0 2px 16px rgba(10, 31, 61, 0.35);
+  color: rgba(255, 255, 255, 0.94);
+  text-shadow: 0 2px 16px rgba(6, 16, 33, 0.4);
 }
 
 .pp-lead strong {
-  color: #E8DCC9;
+  color: #E9F0F8;
   font-weight: 700;
 }
 
@@ -73,16 +73,16 @@
   gap: 6px;
   padding: 5px;
   border-radius: 999px;
-  background: rgba(10, 31, 61, 0.65);
+  background: rgba(6, 16, 33, 0.68);
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
-  box-shadow: inset 0 0 0 1px rgba(232, 220, 201, 0.28), 0 12px 30px -12px rgba(0, 0, 0, 0.45);
+  box-shadow: inset 0 0 0 1px rgba(233, 240, 248, 0.26), 0 12px 30px -12px rgba(0, 0, 0, 0.45);
 }
 
 .pp-switch button {
   border: 0;
   background: transparent;
-  color: rgba(232, 220, 201, 0.9);
+  color: rgba(233, 240, 248, 0.9);
   font: 600 13.5px/1 'Instrument Sans', system-ui, sans-serif;
   padding: 11px 18px;
   border-radius: 999px;
@@ -91,8 +91,8 @@
 }
 
 .pp-switch button[aria-selected="true"] {
-  background: var(--bk-card, #FFFFFF);
-  color: var(--bk-30, #0B2545);
+  background: #FFFFFF;
+  color: #0A192F;
   font-weight: 700;
 }
 
@@ -100,11 +100,11 @@
 .pp-ventana {
   max-width: 1120px;
   margin: 0 auto;
-  background: var(--bk-card, #FFFFFF);
-  color: var(--bk-30, #0B2545);
+  background: #FFFFFF;
+  color: #0A192F;
   border-radius: 22px;
   overflow: hidden;
-  box-shadow: inset 0 0 0 1px var(--bk-line, #E2DCD0), 0 36px 90px -24px rgba(var(--bk-30-rgb, 11, 37, 69), 0.5);
+  box-shadow: inset 0 0 0 1px #CFDCEB, 0 36px 90px -24px rgba(10, 25, 47, 0.5);
 }
 
 .pp-barra {
@@ -113,8 +113,8 @@
   justify-content: space-between;
   gap: 14px;
   padding: 14px 20px;
-  background: var(--bk-60-soft, #F2EFE8);
-  border-bottom: 1px solid var(--bk-line, #E2DCD0);
+  background: #E9F0F8;
+  border-bottom: 1px solid #CFDCEB;
 }
 
 .pp-puntos {
@@ -126,13 +126,13 @@
   width: 9px;
   height: 9px;
   border-radius: 50%;
-  background: #C5B49B;
+  background: #B8C9DE;
   display: block;
 }
 
 .pp-url {
   font: 500 12.5px/1 ui-monospace, SFMono-Regular, Menlo, monospace;
-  color: #2C3E57;
+  color: #324966;
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
@@ -144,8 +144,9 @@
   text-transform: uppercase;
   padding: 6px 11px;
   border-radius: 999px;
-  background: #E8DCC9;
-  color: #0F2D56;
+  background: #F5F8FC;
+  border: 1px solid #CFDCEB;
+  color: #0A192F;
   flex-shrink: 0;
 }
 
@@ -161,8 +162,8 @@
 }
 
 .pp-sidebar {
-  background: var(--bk-60-soft, #F2EFE8);
-  border: 1px solid var(--bk-line, #E2DCD0);
+  background: #F5F8FC;
+  border: 1px solid #CFDCEB;
   border-radius: 14px;
   padding: 20px;
 }
@@ -172,13 +173,13 @@
   font: 700 11.5px/1.3 'Instrument Sans', system-ui, sans-serif;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  color: var(--bk-10-text, #C43B1B);
+  color: #0369A1;
 }
 
 .pp-sidebar h3 {
   margin: 0 0 16px;
   font: 600 22px/1.18 Newsreader, Georgia, serif;
-  color: var(--bk-30, #0B2545);
+  color: #0A192F;
 }
 
 .pp-modulos {
@@ -195,24 +196,24 @@
   gap: 10px;
   padding: 12px 13px;
   border-radius: 10px;
-  background: #FAF7F2;
-  border: 1px solid #D6C7B0;
+  background: #FFFFFF;
+  border: 1px solid #CFDCEB;
   font-size: 13.5px;
-  color: #0F2D56;
+  color: #0A192F;
 }
 
 .pp-modulos li[data-estado="actual"] {
-  background: var(--bk-30, #0B2545);
-  border-color: var(--bk-30, #0B2545);
+  background: #0A192F;
+  border-color: #0A192F;
   color: #ffffff;
 }
 
 .pp-modulos li[data-estado="actual"] svg {
-  color: var(--bk-10, #FF5A36);
+  color: #0284C7;
 }
 
 .pp-modulos li[data-estado="hecho"] svg {
-  color: #0F2D56;
+  color: #0284C7;
 }
 
 .pp-modulos li[data-estado="pendiente"] {
@@ -250,29 +251,29 @@
   gap: 6px;
   padding: 9px 14px;
   border-radius: 999px;
-  background: #F3EBE0;
-  border: 1px solid #D6C7B0;
+  background: #F5F8FC;
+  border: 1px solid #CFDCEB;
   font: 600 13px/1 'Instrument Sans', system-ui, sans-serif;
-  color: #0F2D56;
+  color: #0A192F;
   cursor: pointer;
   transition: background 160ms ease, color 160ms ease, border-color 160ms ease, transform 160ms ease;
 }
 
 .pp-rec:hover:not(.activo) {
-  background: #E8DCC9;
+  background: #E9F0F8;
   transform: translateY(-1px);
 }
 
 .pp-rec.activo {
-  background: var(--bk-30, #0B2545);
-  border-color: var(--bk-30, #0B2545);
+  background: #0A192F;
+  border-color: #0A192F;
   color: #ffffff;
 }
 
 .pp-leccion {
   flex: 1;
   background: #ffffff;
-  border: 1px solid #D6C7B0;
+  border: 1px solid #CFDCEB;
   border-radius: 14px;
   padding: clamp(20px, 2.6vw, 28px);
   display: flex;
@@ -284,19 +285,19 @@
 .pp-leccion h4 {
   margin: 0 0 10px;
   font: 600 clamp(22px, 2.1vw, 29px)/1.18 Newsreader, Georgia, serif;
-  color: #0F2D56;
+  color: #0A192F;
 }
 
 .pp-leccion p:not(.pp-kicker) {
   margin: 0;
   font-size: 15px;
   line-height: 1.6;
-  color: #2C3E57;
+  color: #324966;
 }
 
 .pp-progreso {
   padding-top: 16px;
-  border-top: 1px solid #E8DCC9;
+  border-top: 1px solid #E9F0F8;
 }
 
 .pp-progreso > div:first-child {
@@ -305,26 +306,26 @@
   align-items: baseline;
   margin-bottom: 8px;
   font-size: 13.5px;
-  color: #2C3E57;
+  color: #324966;
 }
 
 .pp-progreso strong {
   font-size: 18px;
   font-variant-numeric: tabular-nums;
-  color: #0F2D56;
+  color: #0A192F;
 }
 
 .pp-progreso small {
   display: block;
   margin-top: 8px;
   font-size: 12.5px;
-  color: #4A607A;
+  color: #4A6382;
 }
 
 .pp-track {
   height: 7px;
   border-radius: 999px;
-  background: #E8DCC9;
+  background: #E9F0F8;
   overflow: hidden;
 }
 
@@ -332,7 +333,7 @@
   display: block;
   height: 100%;
   border-radius: 999px;
-  background: var(--bk-10, #FF5A36);
+  background: #0284C7;
 }
 
 /* Vista Portal Familia */
@@ -344,8 +345,8 @@
 }
 
 .pp-kpi {
-  background: #F3EBE0;
-  border: 1px solid #D6C7B0;
+  background: #F5F8FC;
+  border: 1px solid #CFDCEB;
   border-radius: 14px;
   padding: 18px 20px;
 }
@@ -356,7 +357,7 @@
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.08em;
-  color: #4A607A;
+  color: #4A6382;
 }
 
 .pp-kpi strong {
@@ -365,14 +366,14 @@
   gap: 7px;
   margin: 6px 0 4px;
   font: 600 24px/1.15 Newsreader, Georgia, serif;
-  color: #0F2D56;
+  color: #0A192F;
   font-variant-numeric: tabular-nums;
 }
 
 .pp-kpi small {
   display: block;
   font-size: 13px;
-  color: #2C3E57;
+  color: #324966;
 }
 
 .pp-fam-grid {
@@ -383,7 +384,7 @@
 
 .pp-materia {
   background: #ffffff;
-  border: 1px solid #D6C7B0;
+  border: 1px solid #CFDCEB;
   border-radius: 14px;
   padding: 16px 18px;
 }
@@ -394,20 +395,20 @@
   align-items: baseline;
   margin-bottom: 10px;
   font-size: 15px;
-  color: #0F2D56;
+  color: #0A192F;
 }
 
 .pp-materia-head span {
   font-weight: 700;
   font-variant-numeric: tabular-nums;
-  color: var(--bk-10-text, #C43B1B);
+  color: #0369A1;
 }
 
 .pp-materia small {
   display: block;
   margin-top: 8px;
   font-size: 12.5px;
-  color: #4A607A;
+  color: #4A6382;
 }
 
 .pp-pie {
@@ -421,7 +422,7 @@
 .pp-pie > span {
   font-size: 13.5px;
   font-weight: 500;
-  color: var(--bk-30, #0B2545);
+  color: #0A192F;
 }
 
 @media (max-width: 860px) {

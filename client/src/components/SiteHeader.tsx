@@ -9,9 +9,9 @@ import { useState } from "react";
 import { Menu, X, User, Instagram, Youtube, ArrowUpRight } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 
-const NAVY = "#0F2D56";
-const RED = "#F05A28";
-const CELESTE = "#E8DCC9";
+const NAVY = "#0A192F";
+const RED = "#0284C7";
+const CELESTE = "#E9F0F8";
 const FONT = "'Instrument Sans', system-ui, sans-serif";
 
 type Idioma = "es" | "en";
@@ -92,13 +92,13 @@ function TikTokIcon({ size = 16 }: { size?: number }) {
 // derecha). Móvil (<600px): portales a la izquierda y redes a la derecha, sin
 // íconos de usuario, para que todo quepa en una línea.
 const BARRA_CSS = `
-.barra-sup { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; padding: 6px 16px; background: #0A1F3D; }
+.barra-sup { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; padding: 6px 16px; background: #061021; }
 .barra-portales { display: flex; align-items: center; font-size: 13px; font-weight: 700; letter-spacing: .04em; }
 .barra-portales a { display: flex; align-items: center; gap: 8px; color: #fff; text-decoration: none; padding: 0 20px; }
 .barra-redes { display: flex; justify-content: flex-end; align-items: center; gap: 2px; }
 .barra-red { display: flex; align-items: center; justify-content: center; width: 32px; height: 32px; border-radius: 50%; color: #fff; opacity: .85; transition: opacity .2s ease, background .2s ease; }
 .barra-red:hover { opacity: 1; background: rgba(255,255,255,.12); }
-.barra-red:focus-visible, .barra-portales a:focus-visible { outline: 2px solid #F05A28; outline-offset: 2px; }
+.barra-red:focus-visible, .barra-portales a:focus-visible { outline: 2px solid #0284C7; outline-offset: 2px; }
 @media (max-width: 599px) {
   .barra-sup { grid-template-columns: auto 1fr; padding: 6px 8px 6px 4px; }
   .barra-vacia, .barra-portales svg { display: none; }
@@ -208,7 +208,7 @@ export function SiteHeader({ overlay = true, idioma = "es" }: { overlay?: boolea
           </div>
           <span data-hdr="logo-text" style={{ color: overlay ? "#fff" : NAVY, fontWeight: 700, fontSize: 19, lineHeight: 1.35, textShadow: overlay ? "0 1px 10px rgba(0,20,50,0.55)" : "none" }}>Barkley<br />{en ? "Online School" : "Colegio Online"}</span>
         </a>
-        <div data-hdr="controls" style={{ display: "flex", alignItems: "center", justifyContent: "flex-end", gap: 18, background: "#FAF7F2", padding: "24px 28px", boxSizing: "border-box", flexShrink: 0 }}>
+        <div data-hdr="controls" style={{ display: "flex", alignItems: "center", justifyContent: "flex-end", gap: 18, background: "#FFFFFF", padding: "24px 28px", boxSizing: "border-box", flexShrink: 0 }}>
           <a href={en ? "/en/support" : "/formacion#mallas-2027"} data-hdr="solo-desktop" style={{ fontSize: 13.5, fontWeight: 700, color: NAVY, textDecoration: "none", letterSpacing: "0.04em" }}>{en ? "CURRICULUM" : "MALLAS 2027"}</a>
           <span data-hdr="solo-desktop" style={{ width: 1, height: 20, background: "#d8dee6" }} />
           <a href={en ? "/en/support" : "/admision#inscripcion"} data-hdr="solo-desktop" style={{ fontSize: 13.5, fontWeight: 700, color: RED, textDecoration: "none", letterSpacing: "0.04em" }}>{en ? "GIVE" : "ADMISIÓN 2027"}</a>

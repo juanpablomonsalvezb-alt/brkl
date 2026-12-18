@@ -21,7 +21,7 @@ const SERVICIOS = [
 /* Bloque comercial: precio (área A) y servicios incluidos (área B).
    El calendario mar–oct muestra que se pagan siete cuotas y que octubre va incluido. */
 const CSS = `
-.bv { --azul:var(--bk-30,#0B2545); --arena:var(--bk-60,#FAF8F4); --naranja:var(--bk-10,#FF5A36); --naranja-hover:var(--bk-10-hover,#E04422); --papel:var(--bk-60,#FAF8F4); --linea:var(--bk-line,#E2DCD0); --tinta:var(--bk-ink-soft,#33475F);
+.bv { --azul:#0A192F; --arena:#E9F0F8; --naranja:#0284C7; --naranja-hover:#0369A1; --papel:#F5F8FC; --linea:#CFDCEB; --tinta:#324966;
   background: var(--papel); padding: clamp(72px,9vw,112px) 24px; scroll-margin-top: 8px; }
 .bv *, .bv *::before { box-sizing: border-box; }
 .bv-marco { max-width: 1180px; margin: 0 auto; display: grid; grid-template-columns: minmax(0,460px) minmax(0,1fr); gap: 24px; align-items: stretch; }
@@ -60,13 +60,13 @@ const CSS = `
 .bv-garantia svg { flex-shrink: 0; color: var(--arena); margin-top: 2px; }
 .bv-garantia strong { color: #fff; }
 .bv-cta:focus-visible { outline: 3px solid var(--arena); outline-offset: 3px; }
-.bv-tablero { background: var(--bk-card,#FFFFFF); border: 1px solid var(--linea); border-radius: 16px; box-shadow: 0 1px 2px rgba(15,45,86,.04), 0 8px 24px rgba(15,45,86,.06); overflow: hidden; display: flex; flex-direction: column; }
+.bv-tablero { background: #FFFFFF; border: 1px solid var(--linea); border-radius: 16px; box-shadow: 0 1px 2px rgba(10,25,47,.04), 0 8px 24px rgba(10,25,47,.06); overflow: hidden; display: flex; flex-direction: column; }
 .bv-tablero > h3 { font-size: clamp(21.6px,2.16vw,27px); color: var(--azul); padding: 28px 26px 22px; border-bottom: 1px solid var(--linea); line-height: 1.15; }
 .bv-lista { list-style: none; flex: 1; display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); grid-auto-rows: 1fr; }
 .bv-lista li { display: flex; flex-direction: column; padding: 30px 22px 24px; border-right: 1px solid var(--linea); border-bottom: 1px solid var(--linea); margin: 0 -1px -1px 0; }
 .bv-icono { align-self: flex-start; display: inline-flex; width: 46px; height: 46px; border-radius: 12px; background: var(--arena); color: var(--azul); align-items: center; justify-content: center; }
 .bv-lista h4 { margin: 14px 0 2px; font-size: 18px; font-weight: 700; color: var(--azul); line-height: 1.2; }
-.bv-que { font-size: 13.5px; font-weight: 700; color: var(--bk-10-text,#C43B1B); line-height: 1.4; }
+.bv-que { font-size: 13.5px; font-weight: 700; color: #0369A1; line-height: 1.4; }
 .bv-detalle { margin-top: 10px; font-size: 14.5px; line-height: 1.6; color: var(--tinta); }
 @media (max-width: 1099px) {
   .bv-marco { grid-template-columns: minmax(0,1fr); max-width: 760px; }

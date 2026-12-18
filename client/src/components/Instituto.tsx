@@ -7,7 +7,6 @@ import BloqueValor from "./BloqueValor";
 import { RutaPaesPortada } from "./RutaPaesPortada";
 import { MetodoPortada } from "./MetodoPortada";
 import { PlataformaPortada } from "./PlataformaPortada";
-import { SelectorPaletasPreview } from "./SelectorPaletasPreview";
 
 const secciones = [
   ["/colegio", "El colegio", "Cómo se estudia en Barkley", "Barkley es un colegio 100 % asincrónico. No hay clases en vivo. Cada estudiante organiza su horario, revisa las lecciones y practica con el apoyo de un tutor."],
@@ -213,6 +212,5 @@ export function InicioInstituto({medir}:{medir:(evento:AccionPortada)=>void}){
         </div>
       </div>
     </section>
-    <SelectorPaletasPreview />
   </main>;
 }

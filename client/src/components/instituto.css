@@ -1,4 +1,4 @@
-.bk-landing{--ink:var(--bk-30,#0B2545);--ink-deep:var(--bk-30-deep,#071A33);--ink-rgb:var(--bk-30-rgb,11,37,69);--ink-soft:var(--bk-ink-soft,#33475F);--sand:var(--bk-60,#FAF8F4);--sand-soft:var(--bk-60-soft,#F2EFE8);--card-bg:var(--bk-card,#FFFFFF);--line:var(--bk-line,#E2DCD0);--tangerine:var(--bk-10,#FF5A36);--tangerine-hover:var(--bk-10-hover,#E04422);--tangerine-text:var(--bk-10-text,#C43B1B);--blue:var(--sand);--serif:Newsreader,Georgia,serif;--paper:var(--sand);--ease:cubic-bezier(.23,1,.32,1);background:var(--sand)}
+.bk-landing{--ink:#0A192F;--ink-deep:#061021;--ink-rgb:10,25,47;--ink-soft:#324966;--sand:#F5F8FC;--sand-soft:#E9F0F8;--card-bg:#FFFFFF;--line:#CFDCEB;--tangerine:#0284C7;--tangerine-hover:#0369A1;--tangerine-text:#0369A1;--blue:#E9F0F8;--serif:Newsreader,Georgia,serif;--paper:#F5F8FC;--ease:cubic-bezier(.23,1,.32,1);background:var(--sand)}
 .bi-wrap{width:min(87%,1480px);margin-inline:auto}
 .bi-head{position:absolute;inset:0 0 auto;z-index:20;color:white}
 .bi-head a,.bi-home a,.bi-intro a{color:inherit;text-decoration:none;display:inline-flex;align-items:center;gap:10px}
@@ -40,7 +40,7 @@
 .bi-historia h1+p,.bi-home h2+p,.bi-intro h1+p{max-width:510px;font-size:clamp(17px,1.35vw,21px);line-height:1.55;margin:22px 0 28px;text-wrap:pretty}
 
 /* Botón CTA unificado en píldora con microinteracción de flecha */
-.bi-home .bi-cta{background:var(--tangerine);color:#fff;font-weight:700;font-size:16px;gap:16px;padding:15px 26px;border-radius:999px;box-shadow:0 8px 24px -8px rgba(240,90,40,.52);transition:background .2s var(--ease),transform .2s var(--ease)}
+.bi-home .bi-cta{background:var(--tangerine);color:#fff;font-weight:700;font-size:16px;gap:16px;padding:15px 26px;border-radius:999px;box-shadow:0 8px 24px -8px rgba(2,132,199,.52);transition:background .2s var(--ease),transform .2s var(--ease)}
 .bi-home .bi-cta:hover{background:var(--tangerine-hover);text-decoration:none;transform:translateY(-1px)}
 .bi-cta svg{width:20px;transition:transform .2s var(--ease)}
 .bi-home .bi-cta:hover svg{transform:translateX(4px)}
@@ -78,7 +78,7 @@
 .bi-etapa-info h3{margin:0 0 6px;font:500 clamp(24px,2.1vw,32px)/1.1 var(--serif);letter-spacing:-.02em;color:#fff}
 .bi-etapa-info p{margin:0;font-size:14.5px;line-height:1.45;color:rgba(232,220,201,.9)}
 .bi-etapa-orb{width:44px;height:44px;border-radius:50%;flex-shrink:0;display:grid;place-items:center;background:rgba(255,255,255,.14);backdrop-filter:blur(8px);box-shadow:inset 0 0 0 1px rgba(232,220,201,.36);color:#fff;transition:background .22s var(--ease),transform .22s var(--ease),box-shadow .22s var(--ease)}
-.bi-etapa-card:hover .bi-etapa-orb{background:var(--tangerine);box-shadow:0 8px 20px -6px rgba(240,90,40,.6);transform:translate(2px,-2px)}
+.bi-etapa-card:hover .bi-etapa-orb{background:var(--tangerine);box-shadow:0 8px 20px -6px rgba(2,132,199,.58);transform:translate(2px,-2px)}
 
 /* Cierre fotográfico inmersivo "Antes de elegir" */
 .bi-cierre-sec{background:var(--sand);padding:clamp(56px,7vw,96px) 0 clamp(72px,8vw,112px)}
