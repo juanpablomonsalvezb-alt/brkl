@@ -881,7 +881,7 @@ export default function Home() {
   }, []);
 
   return (
-    <div className="bk-landing" style={{ backgroundColor: "#E8DCC9", color: TEXT, fontFamily: FONT, fontSize: 16, lineHeight: 1.6 }}>
+    <div className="bk-landing" style={{ backgroundColor: "var(--bk-60, #FAF8F4)", color: "var(--bk-ink-soft, #33475F)", fontFamily: FONT, fontSize: 16, lineHeight: 1.6 }}>
 
 
 
@@ -1188,7 +1188,7 @@ export default function Home() {
       <AdmisionSection anchorId="inscripcion" />
       <ReaccionEnLinea />
       </main>}
-      <footer style={{ backgroundColor: NAVY_DEEP, color: "#fff", padding: "64px 24px 48px", borderTop: "1px solid rgba(232,220,201,0.16)" }}>
+      <footer style={{ backgroundColor: "var(--bk-30, #0B2545)", color: "#fff", padding: "64px 24px 48px", borderTop: "1px solid rgba(255,255,255,0.14)" }}>
         <div style={{ maxWidth: 1280, margin: "0 auto", display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(210px, 1fr))", gap: 36, position: "relative" }}>
           <div>
             <p style={{ fontFamily: SERIF, fontSize: 22, fontWeight: 600, margin: "0 0 8px", letterSpacing: "-0.02em" }}>Barkley Online</p>
@@ -1229,7 +1229,7 @@ export default function Home() {
           <div>
             <p style={{ fontSize: 12, fontWeight: 700, letterSpacing: "0.14em", textTransform: "uppercase", color: CELESTE, margin: "0 0 14px" }}>Validación oficial</p>
             <p style={{ fontSize: 13.5, lineHeight: 1.65, margin: "0 0 16px", color: "rgba(232,220,201,0.82)" }}>Preparación oficial para Exámenes Libres ante el Ministerio de Educación de Chile (MINEDUC).</p>
-            <a href="/admision#inscripcion" style={{ display: "inline-flex", alignItems: "center", gap: 8, padding: "10px 18px", borderRadius: 999, background: RED, color: "#fff", fontSize: 13.5, fontWeight: 700, textDecoration: "none" }}>
+            <a href="/admision#inscripcion" style={{ display: "inline-flex", alignItems: "center", gap: 8, padding: "10px 18px", borderRadius: 999, background: "var(--bk-10, #FF5A36)", color: "#fff", fontSize: 13.5, fontWeight: 700, textDecoration: "none" }}>
               Admisión 2027 <ArrowUpRight style={{ width: 15, height: 15 }} />
             </a>
           </div>
@@ -1243,7 +1243,7 @@ export default function Home() {
             })}
           </div>
         </div>
-        <div style={{ maxWidth: 1280, margin: "28px auto 0", paddingTop: 20, borderTop: "1px solid rgba(232,220,201,0.15)", display: "flex", justifyContent: "space-between", flexWrap: "wrap", gap: 12, position: "relative" }}>
+        <div style={{ maxWidth: 1280, margin: "28px auto 0", paddingTop: 20, paddingRight: 64, borderTop: "1px solid rgba(255,255,255,0.15)", display: "flex", justifyContent: "space-between", flexWrap: "wrap", gap: 12, position: "relative" }}>
           <p style={{ fontSize: 13, opacity: 0.65, margin: 0 }}>© {new Date().getFullYear()} Barkley Online</p>
           <div style={{ display: "flex", gap: 16, fontSize: 13, opacity: 0.85 }}>
             <a href="/privacidad" style={{ color: "#fff" }}>Privacidad</a>
