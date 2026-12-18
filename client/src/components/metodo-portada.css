@@ -1,22 +1,59 @@
-.bk-metodo {background:#F3EBE0;color:#0F2D56;padding:clamp(48px,7vw,104px) 0;border-bottom:1px solid #D6C7B0}
+/* Método Barkley · paleta 60/30/10: Sand #E8DCC9 · Navy #0F2D56 · Tangerine #F05A28 */
+.bk-metodo {position:relative;background:#F3EBE0;color:#0F2D56;border-bottom:1px solid #D6C7B0}
 .bk-metodo h2,.bk-metodo h3 {font-family:Georgia,serif;font-weight:400;letter-spacing:-.045em;text-wrap:balance}
-.bk-metodo h2 {font-size:clamp(2.4rem,5vw,4.6rem);line-height:1.04;margin:.3em 0 .55em}
+.bk-metodo h2 {font-size:clamp(2.4rem,5vw,4.6rem);line-height:1.04;margin:.3em 0 0}
 .bk-metodo button:focus-visible,.bk-metodo a:focus-visible {outline:3px solid #F05A28;outline-offset:3px}
+.bk-metodo .bi-label{color:#0F2D56}
+.bk-metodo-num{font-variant-numeric:tabular-nums;color:#B83E14;margin-right:2px}
+
+/* Tarjeta de cada pilar */
 .bk-metodo-panel {display:grid;grid-template-columns:1.05fr 1fr;background:#FAF7F2;border:1px solid #D6C7B0;border-radius:12px;overflow:hidden;box-shadow:0 16px 38px -25px rgba(15,45,86,.28)}
-.bk-metodo-arte {display:grid;place-items:center;background:radial-gradient(ellipse at 30% 10%,#1C457A 0%,#0F2D56 60%,#0A1F3D);aspect-ratio:4/3}
-.bk-metodo-copy {align-self:center;padding:clamp(24px,4vw,65px)}
-.bk-metodo h3 {font-size:clamp(2rem,3.5vw,3.65rem);line-height:1.07;margin:.3em 0}
+.bk-metodo-arte {display:block;position:relative;aspect-ratio:4/3;background:radial-gradient(ellipse at 28% 0%,#1E4980 0%,#143869 40%,#0F2D56 75%,#0A1F3D)}
+.bk-metodo-copy {align-self:center;padding:clamp(24px,3.6vw,60px)}
+.bk-metodo h3 {font-size:clamp(2rem,3.2vw,3.4rem);line-height:1.07;margin:.3em 0}
 .bk-metodo-copy>p:not(.bi-label) {line-height:1.65;font-size:1.08rem;color:#2C3E57;margin:1em 0 1.4em}
-.bk-metodo-copy a {display:inline-flex;align-items:center;gap:8px;color:#0F2D56;font-weight:700;text-underline-offset:5px;border-bottom:2px solid #F05A28;padding-bottom:2px}
-@media(max-width:700px){.bk-metodo-panel{grid-template-columns:1fr}.bk-metodo-nav{gap:0 16px}.bk-metodo-nav button{font-size:.95rem}.bk-metodo-arte{aspect-ratio:16/10}}
-.bk-metodo-arte{display:block;position:relative;background:radial-gradient(ellipse at 28% 0%,#1E4980 0%,#143869 40%,#0F2D56 75%,#0A1F3D)}
+.bk-metodo-copy a {display:inline-flex;align-items:center;gap:8px;color:#0F2D56;font-weight:700;text-decoration:none;border-bottom:2px solid #F05A28;padding-bottom:2px}
+
+/* Escultura animada */
 .bk-escultura{position:absolute;inset:0;margin:0;display:flex;flex-direction:column}
 .bk-escultura canvas{display:block;min-height:0;width:100%;flex:1}
 .bk-escultura figcaption{display:flex;align-items:center;gap:14px;border-top:1px solid rgba(232,220,201,.28);margin:0 7%;padding:12px 0 15px;color:#E8DCC9;font:500 clamp(.82rem,1.1vw,1rem)/1.3 system-ui,sans-serif}
 .bk-fases{display:flex;gap:4px;margin-left:auto}.bk-fases i{width:12px;height:2px;background:rgba(232,220,201,.38)}.bk-fases i[data-activa=true]{background:#F05A28}
 .bk-escultura button{display:grid;place-items:center;border-radius:50%;background:transparent;border:1px solid rgba(232,220,201,.6);color:#E8DCC9;width:36px;height:36px;cursor:pointer}
 @media(prefers-reduced-motion:reduce){.bk-escultura button{display:none}}
-.bk-metodo .bi-label{color:#0F2D56}
-.bk-metodo-bloques{display:grid;gap:clamp(24px,4vw,56px)}
-.bk-metodo-panel{scroll-margin-top:72px}
-@media(min-width:701px){.bk-metodo-panel:nth-child(even) .bk-metodo-arte{grid-column:2;grid-row:1}.bk-metodo-panel:nth-child(even) .bk-metodo-copy{grid-column:1;grid-row:1}}
+
+/* Cabecera con contador y paginador */
+.bk-metodo-cabeza{display:flex;align-items:flex-end;justify-content:space-between;gap:24px}
+.bk-metodo-paginador{display:flex;align-items:center;gap:14px;flex-shrink:0;padding-bottom:10px}
+.bk-metodo-contador{font:500 15px/1 system-ui,sans-serif;font-variant-numeric:tabular-nums;color:#4A607A;letter-spacing:.06em}
+.bk-metodo-contador strong{font:400 34px/1 Georgia,serif;color:#0F2D56;letter-spacing:-.02em;margin-right:4px}
+.bk-metodo-paginador nav{display:flex;gap:6px}
+.bk-metodo-paginador nav button{width:26px;height:4px;border:0;border-radius:2px;background:#C5B49B;cursor:pointer;padding:0;transition:background .2s ease,width .2s ease}
+.bk-metodo-paginador nav button[aria-current]{background:#F05A28;width:40px}
+.bk-metodo-flecha{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;border:1px solid #0F2D56;background:transparent;color:#0F2D56;cursor:pointer}
+.bk-metodo-flecha:disabled{opacity:.3;cursor:default}
+
+/* Escritorio: sección fija con desplazamiento lateral */
+.bk-metodo-h{position:relative}
+.bk-metodo-fijo{position:sticky;top:0;height:100svh;display:flex;flex-direction:column;justify-content:center;gap:clamp(18px,3vh,34px);overflow:hidden}
+.bk-metodo-ventana{overflow:hidden;padding-inline:6.5%}
+.bk-metodo-pista{display:flex;gap:28px;will-change:transform}
+.bk-metodo-h .bk-metodo-panel{flex:0 0 min(1020px,74vw);height:min(560px,calc(100svh - 300px))}
+.bk-metodo-h .bk-metodo-arte{aspect-ratio:auto;height:100%}
+.bk-metodo-h .bk-metodo-panel:nth-child(even) .bk-metodo-arte{grid-column:2;grid-row:1}
+.bk-metodo-h .bk-metodo-panel:nth-child(even) .bk-metodo-copy{grid-column:1;grid-row:1}
+.bk-metodo-barra{height:2px;background:#D6C7B0;border-radius:2px;overflow:hidden}
+.bk-metodo-barra span{display:block;height:100%;background:#F05A28;transform-origin:left}
+
+/* Celular, tablet o movimiento reducido: carrusel nativo para deslizar */
+.bk-metodo-d{padding:clamp(48px,7vw,104px) 0}
+.bk-metodo-d .bk-metodo-cabeza{margin-bottom:clamp(20px,3vw,36px)}
+.bk-metodo-carrusel{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:6.5%;padding:4px 6.5% 18px;scrollbar-width:none;overscroll-behavior-x:contain}
+.bk-metodo-carrusel::-webkit-scrollbar{display:none}
+.bk-metodo-d .bk-metodo-panel{flex:0 0 min(880px,86%);scroll-snap-align:start}
+@media(max-width:900px){
+  .bk-metodo-d .bk-metodo-panel{grid-template-columns:1fr;flex-basis:86%}
+  .bk-metodo-d .bk-metodo-arte{aspect-ratio:16/10}
+  .bk-metodo-cabeza{flex-direction:column;align-items:flex-start;gap:14px}
+}
+@media(max-width:700px){.bk-metodo-d .bk-metodo-copy{padding:22px 20px 26px}.bk-metodo h3{font-size:1.9rem}}
