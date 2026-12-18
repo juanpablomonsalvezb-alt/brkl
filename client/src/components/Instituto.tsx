@@ -5,6 +5,7 @@ import "./instituto.css";
 import BloqueValor from "./BloqueValor";
 import { RutaPaesPortada } from "./RutaPaesPortada";
 import { MetodoPortada } from "./MetodoPortada";
+import { PlataformaPortada } from "./PlataformaPortada";
 
 const secciones = [
   ["/colegio", "El colegio", "Cómo se estudia en Barkley", "Barkley es un colegio 100 % asincrónico. No hay clases en vivo. Cada estudiante organiza su horario, revisa las lecciones y practica con el apoyo de un tutor."],
@@ -93,21 +94,35 @@ export function InicioInstituto({medir}:{medir:(evento:AccionPortada)=>void}){
       </div>
       <div className="bi-wrap bi-tabs">{historias.map((item,i)=><button key={item.href} aria-pressed={i===indice} onClick={()=>cambiar(i)}><span>0{i+1}</span>{item.seccion}</button>)}</div>
     </section>
-    <section className="bi-wrap bi-academia">
-      <div><p className="bi-label">Formación académica</p><h2>El recorrido escolar</h2>
-      <p>Elige el curso de tu hijo para revisar qué estudiará y cómo se prepara para los exámenes libres del MINEDUC.</p>
-      <a href="/formacion#mallas-2027">Ver las mallas curriculares 2027 <ArrowRight/></a></div>
-      <div>{[["Primer ciclo básico","1.º a 4.º básico","basica-1-4"],["Segundo ciclo básico","5.º a 8.º básico","basica-5-8"],["Enseñanza media","1.º a 4.º medio","media"]].map(([nivel,curso,url])=><a key={url} href={"/plataforma/"+url}><span>{nivel}<small>{curso}</small></span><ArrowUpRight/></a>)}</div>
-    </section>
-    <section className="bi-practica"><div className="bi-wrap">
-      <img src="/images/metodologia-asincronica.webp" loading="lazy" alt="Estudiante trabajando desde casa"/>
-      <div><p className="bi-label">En el aula · Ciencias Naturales</p><h2>¿Cómo trabajan juntos los sistemas del cuerpo humano?</h2><p>Entra como estudiante de 8.º básico, abre el módulo de Biología y explora sus videos, podcasts e infografías.</p><a className="bi-cta" href="/vortice/demo" onClick={()=>medir("explora_clase")}>Explorar la demo de Vórtice <ArrowRight/></a></div>
-    </div></section>
+    <div className="bi-hoja-inicio">
+      <section className="bi-wrap bi-academia">
+        <div><p className="bi-label">Formación académica</p><h2>El recorrido escolar</h2>
+        <p>Elige el curso de tu hijo para revisar qué estudiará y cómo se prepara para los exámenes libres del MINEDUC.</p>
+        <a href="/formacion#mallas-2027">Ver las mallas curriculares 2027 <ArrowRight/></a></div>
+        <div>{[["Primer ciclo básico","1.º a 4.º básico","basica-1-4"],["Segundo ciclo básico","5.º a 8.º básico","basica-5-8"],["Enseñanza media","1.º a 4.º medio","media"]].map(([nivel,curso,url])=><a key={url} href={"/plataforma/"+url}><span>{nivel}<small>{curso}</small></span><ArrowUpRight/></a>)}</div>
+      </section>
+    </div>
+    <PlataformaPortada medir={medir} />
     <MetodoPortada />
     <BloqueValor />
     <RutaPaesPortada />
-    <section className="bi-wrap bi-academia"><div><p className="bi-label">Admisión 2027</p><h2>Antes de elegir</h2><p>Revisa el calendario, los costos y el acompañamiento que necesitará tu hijo en casa.</p></div>
-      <div><a href="/admision#precio" onClick={()=>medir("consulta_arancel")}>Aranceles y matrícula <ArrowRight/></a><a href="/formacion#calendario">Calendario académico <ArrowRight/></a><a href="/es-para-mi-hijo/" onClick={()=>medir("abre_test")}>¿Es Barkley para mi hijo? <ArrowRight/></a><a href="/familias#consultas">Hacer una consulta <ArrowRight/></a></div>
+    <section className="bi-cierre-sec" aria-labelledby="bi-cierre-titulo">
+      <div className="bi-wrap">
+        <div className="bi-cierre">
+          <div className="bi-cierre-copy">
+            <p className="bi-label">Admisión 2027</p>
+            <h2 id="bi-cierre-titulo">Antes de elegir.</h2>
+            <p>Revisa los aranceles, el calendario oficial y el acompañamiento en casa antes de reservar un cupo. Sin pagos hoy ni letra chica.</p>
+            <a className="bi-cta" href="/admision#inscripcion">Postular Admisión 2027 <ArrowRight/></a>
+          </div>
+          <div className="bi-cierre-grid">
+            <a href="/admision#precio" onClick={()=>medir("consulta_arancel")}><span><strong>Aranceles y matrícula</strong><small>Cuotas, pago anual y retracto</small></span><ArrowUpRight/></a>
+            <a href="/formacion#calendario"><span><strong>Calendario académico</strong><small>Fechas del año y MINEDUC</small></span><ArrowUpRight/></a>
+            <a href="/es-para-mi-hijo/" onClick={()=>medir("abre_test")}><span><strong>¿Es Barkley para mi hijo?</strong><small>Evaluación rápida en 2 minutos</small></span><ArrowUpRight/></a>
+            <a href="/familias#consultas"><span><strong>Hacer una consulta</strong><small>Escríbenos sin compromiso</small></span><ArrowUpRight/></a>
+          </div>
+        </div>
+      </div>
     </section>
   </main>;
 }

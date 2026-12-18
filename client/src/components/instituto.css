@@ -1,4 +1,4 @@
-.bk-landing{--ink:#0F2D56;--sand:#E8DCC9;--sand-soft:#F3EBE0;--tangerine:#F05A28;--tangerine-hover:#D94A1B;--blue:#E8DCC9;--serif:Newsreader,Georgia,serif;--paper:#E8DCC9;background:var(--sand)}
+.bk-landing{--ink:#0F2D56;--sand:#E8DCC9;--sand-soft:#F3EBE0;--tangerine:#F05A28;--tangerine-hover:#D94A1B;--blue:#E8DCC9;--serif:Newsreader,Georgia,serif;--paper:#E8DCC9;--ease:cubic-bezier(.23,1,.32,1);background:var(--sand)}
 .bi-wrap{width:min(87%,1480px);margin-inline:auto}
 .bi-head{position:absolute;inset:0 0 auto;z-index:20;color:white}
 .bi-head a,.bi-home a,.bi-intro a{color:inherit;text-decoration:none;display:inline-flex;align-items:center;gap:10px}
@@ -8,47 +8,81 @@
 .bi-utility span{margin-right:auto;opacity:.88}
 .bi-utility a{gap:5px;color:#fff}
 .bi-utility svg{width:14px;height:14px}
-.bi-nav{display:flex;align-items:center;justify-content:space-between;padding:24px 0;border-bottom:1px solid rgba(232,220,201,.36)}
-.bi-nav .bi-marca{font:500 43px/.98 var(--serif);letter-spacing:-2px;text-decoration:none;gap:15px}
+
+/* Barra de navegación flotante tipo píldora (inspirada en Taveira & Sodré) */
+.bi-nav{display:flex;align-items:center;justify-content:space-between;padding:22px 0}
+.bi-nav .bi-marca{font:500 40px/.98 var(--serif);letter-spacing:-2px;text-decoration:none;gap:14px}
 .bi-marca small{font:650 10px/1.2 system-ui;letter-spacing:.245em;text-transform:uppercase;display:block;margin-top:3px}
-.bi-marca img{width:56px;height:56px;border:1px solid #E8DCC9;padding:8px;filter:brightness(0) invert(1)}
-.bi-nav nav{display:flex;align-items:center;gap:clamp(22px,3vw,60px);font-size:16px;font-weight:550}
-.bi-nav nav a:last-child{padding:11px 19px;border:1px solid var(--tangerine);background:var(--tangerine);color:#fff;border-radius:4px;transition:background .18s ease,border-color .18s ease}
-.bi-nav nav a:last-child:hover{background:var(--tangerine-hover);border-color:var(--tangerine-hover);color:#fff;text-decoration:none}
+.bi-marca img{width:52px;height:52px;border:1px solid rgba(232,220,201,.7);border-radius:10px;padding:8px;filter:brightness(0) invert(1);background:rgba(10,31,61,.35)}
+.bi-nav nav{display:flex;align-items:center;gap:clamp(16px,2vw,30px);font-size:15px;font-weight:550;padding:7px 8px 7px 26px;border-radius:999px;background:rgba(10,31,61,.6);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:inset 0 0 0 1px rgba(232,220,201,.24),0 12px 32px -14px rgba(0,0,0,.45)}
+.bi-nav nav a{transition:color .18s var(--ease)}
+.bi-nav nav a:not(:last-child):hover{color:#E8DCC9;text-decoration:none}
+.bi-nav nav a:last-child{padding:10px 20px;border:0;background:var(--tangerine);color:#fff;border-radius:999px;font-weight:700;gap:6px;transition:background .18s var(--ease),transform .18s var(--ease)}
+.bi-nav nav a:last-child:hover{background:var(--tangerine-hover);color:#fff;text-decoration:none}
+.bi-nav nav a:last-child svg{transition:transform .2s var(--ease)}
+.bi-nav nav a:last-child:hover svg{transform:translate(2px,-2px)}
 .bi-nav nav a[aria-current]{text-decoration:underline;text-underline-offset:6px}
-.bi-nav nav svg{width:18px}
+.bi-nav nav svg{width:16px}
 .bi-nav button{display:none}
-.bi-hero{position:relative;isolation:isolate;min-height:clamp(710px,93svh,1000px);display:flex;flex-direction:column;padding-top:155px;background:#0F2D56;color:#fff}
+
+/* Hero con base preparada para la hoja arena solapada (inspirada en Voca) */
+.bi-hero{position:relative;isolation:isolate;min-height:clamp(740px,95svh,1020px);display:flex;flex-direction:column;padding-top:155px;padding-bottom:46px;background:#0F2D56;color:#fff}
 .bi-imagen,.bi-hero:after{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:66% center;z-index:-2}
-.bi-hero:after{content:'';z-index:-1;background:linear-gradient(0deg,rgba(15,45,86,.92),transparent 31%,transparent 73%,rgba(10,31,61,.95)),linear-gradient(90deg,rgba(15,45,86,.94),rgba(15,45,86,.72) 34%,transparent 76%)}
-.bi-historia{display:flex;align-items:center;justify-content:space-between;flex:1;padding-block:clamp(48px,6vh,100px)}
+.bi-hero:after{content:'';z-index:-1;background:linear-gradient(0deg,rgba(15,45,86,.94),transparent 34%,transparent 73%,rgba(10,31,61,.95)),linear-gradient(90deg,rgba(15,45,86,.94),rgba(15,45,86,.72) 34%,transparent 76%)}
+.bi-historia{display:flex;align-items:center;justify-content:space-between;flex:1;padding-block:clamp(44px,5.5vh,92px)}
 .bi-historia>div:first-child{max-width:58%}
 .bi-label{display:flex;gap:14px;align-items:center;color:#E8DCC9;font:650 12px/1.6 system-ui;text-transform:uppercase;letter-spacing:.18em;margin:0 0 22px}
 .bi-label:before{content:"";width:36px;height:2px;background:var(--tangerine)}
 .bi-historia h1,.bi-intro h1,.bi-home h2{font:400 clamp(75px,7.7vw,140px)/.97 var(--serif);letter-spacing:-.046em;margin:0;text-wrap:balance}
 .bi-historia h1 em{color:#E8DCC9}
 .bi-historia h1+p,.bi-home h2+p,.bi-intro h1+p{max-width:510px;font-size:clamp(17px,1.35vw,21px);line-height:1.55;margin:22px 0 28px;text-wrap:pretty}
-.bi-home .bi-cta{background:var(--tangerine);color:#fff;font-weight:700;font-size:16px;gap:24px;padding:15px 24px;border-radius:4px;transition:background .2s}
-.bi-home .bi-cta:hover{background:var(--tangerine-hover);text-decoration:none}
-.bi-cta svg{width:22px}
+
+/* Botón CTA unificado en píldora con microinteracción de flecha */
+.bi-home .bi-cta{background:var(--tangerine);color:#fff;font-weight:700;font-size:16px;gap:16px;padding:15px 26px;border-radius:999px;box-shadow:0 8px 24px -8px rgba(240,90,40,.5);transition:background .2s var(--ease),transform .2s var(--ease)}
+.bi-home .bi-cta:hover{background:var(--tangerine-hover);text-decoration:none;transform:translateY(-1px)}
+.bi-cta svg{width:20px;transition:transform .2s var(--ease)}
+.bi-home .bi-cta:hover svg{transform:translateX(4px)}
+
 .bi-controles{align-self:flex-end;display:flex;gap:12px;align-items:center}
 .bi-controles span{font-size:14px;font-variant-numeric:tabular-nums;margin-right:10px;color:#E8DCC9}
-.bi-controles button{display:grid;place-items:center;border-radius:50%;width:48px;height:48px;border:1px solid rgba(232,220,201,.7);background:rgba(15,45,86,.45);color:#fff}
+.bi-controles button{display:grid;place-items:center;border-radius:50%;width:48px;height:48px;border:1px solid rgba(232,220,201,.7);background:rgba(15,45,86,.45);color:#fff;transition:background .2s var(--ease),color .2s var(--ease)}
 .bi-controles button:hover{background:#E8DCC9;color:var(--ink)}
 .bi-tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:36px}
-.bi-tabs button{text-align:left;font-size:clamp(16px,1.3vw,21px);font-weight:550;border-top:1px solid rgba(232,220,201,.48);padding:22px 0 30px;position:relative;color:#fff}
+.bi-tabs button{text-align:left;font-size:clamp(16px,1.3vw,21px);font-weight:550;border-top:1px solid rgba(232,220,201,.48);padding:22px 0 26px;position:relative;color:#fff;cursor:pointer}
 .bi-tabs button[aria-pressed=true]:before{content:"";position:absolute;top:-2px;left:0;right:0;height:4px;background:var(--tangerine)}
 .bi-tabs span{font-size:13px;color:#E8DCC9;margin-right:16px;letter-spacing:.08em}
-.bi-academia,.bi-practica>div{display:grid;grid-template-columns:1fr 1fr;gap:9%;padding-block:clamp(65px,8vw,140px);align-items:center;color:var(--ink)}
+
+/* Hoja arena solapada sobre la base del hero (Voca) */
+.bi-hoja-inicio{position:relative;z-index:2;margin-top:-32px;background:var(--sand);border-radius:32px 32px 0 0;box-shadow:0 -18px 44px rgba(10,31,61,.26)}
+
+.bi-academia,.bi-practica>div{display:grid;grid-template-columns:1fr 1fr;gap:9%;padding-block:clamp(68px,8vw,132px);align-items:center;color:var(--ink)}
 .bi-home h2,.bi-intro h1{font-size:clamp(44px,4.55vw,88px);line-height:1.04}
 .bi-academia .bi-label{color:var(--ink)}
 .bi-academia>div:first-child a{font-weight:700;color:var(--ink);border-bottom:2px solid var(--tangerine);padding-bottom:2px}
-.bi-academia>div+div a{width:100%;justify-content:space-between;border-top:1px solid #C5B49B;padding:20px 0;font:500 clamp(23px,2.1vw,38px)/1.15 var(--serif);letter-spacing:-.02em;color:var(--ink)}
+.bi-academia>div:first-child a svg{transition:transform .2s var(--ease)}
+.bi-academia>div:first-child a:hover svg{transform:translateX(3px)}
+.bi-academia>div+div a{width:100%;justify-content:space-between;border-top:1px solid #C5B49B;padding:22px 0;font:500 clamp(23px,2.1vw,38px)/1.15 var(--serif);letter-spacing:-.02em;color:var(--ink);transition:padding-left .2s var(--ease)}
+.bi-academia>div+div a:hover{padding-left:6px;text-decoration:none}
 .bi-academia>div+div a:last-child{border-bottom:1px solid #C5B49B}
 .bi-academia small{display:block;font:450 15px/1.5 system-ui;margin-top:7px;color:#2C3E57}
+
+/* Bloque de cierre redondeado "Antes de elegir" (inspirado en pre-footer ProfitizeBuild) */
+.bi-cierre-sec{background:var(--sand);padding:clamp(56px,7vw,96px) 0 clamp(72px,8vw,112px)}
+.bi-cierre{background:radial-gradient(ellipse at 12% 95%,rgba(240,90,40,.16),transparent 52%),#0F2D56;color:#fff;border-radius:28px;padding:clamp(34px,4.8vw,64px);box-shadow:inset 0 0 0 1px rgba(232,220,201,.2),0 28px 70px -28px rgba(10,31,61,.45);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(30px,4.5vw,60px);align-items:center}
+.bi-cierre-copy .bi-label{color:#E8DCC9;margin-bottom:16px}
+.bi-cierre-copy h2{font-size:clamp(38px,4vw,64px);line-height:1.04;color:#fff}
+.bi-cierre-copy p:not(.bi-label){color:rgba(232,220,201,.9);font-size:clamp(16px,1.25vw,19px);line-height:1.6;margin:16px 0 28px;max-width:460px}
+.bi-cierre-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.bi-cierre-grid a{display:flex;align-items:flex-start;justify-content:space-between;gap:14px;padding:22px 20px;border-radius:16px;background:rgba(255,255,255,.06);box-shadow:inset 0 0 0 1px rgba(232,220,201,.18);color:#fff;text-decoration:none;transition:background .2s var(--ease),transform .2s var(--ease),box-shadow .2s var(--ease)}
+.bi-cierre-grid a:hover{background:rgba(232,220,201,.13);box-shadow:inset 0 0 0 1px rgba(232,220,201,.4);transform:translateY(-2px);text-decoration:none}
+.bi-cierre-grid strong{display:block;font:600 18px/1.25 Newsreader,Georgia,serif;color:#fff}
+.bi-cierre-grid small{display:block;margin-top:5px;font:450 13.5px/1.45 'Instrument Sans',system-ui,sans-serif;color:rgba(232,220,201,.82)}
+.bi-cierre-grid svg{flex-shrink:0;width:18px;height:18px;color:#F05A28;margin-top:2px;transition:transform .2s var(--ease)}
+.bi-cierre-grid a:hover svg{transform:translate(2px,-2px)}
+
 .bi-practica,.bi-inner,.bi-intro{background:var(--ink);color:white}
 .bi-practica>div{color:white}
-.bi-practica img{width:100%;aspect-ratio:1.15;object-fit:cover;border-radius:4px}
+.bi-practica img{width:100%;aspect-ratio:1.15;object-fit:cover;border-radius:12px}
 .bi-inner{position:relative}
 .bi-intro{padding:22px 0 54px}
 .bi-intro .bi-label{margin-top:48px}
@@ -62,12 +96,14 @@
 @keyframes bi-copy{from{opacity:0;transform:translateY(12px)}}
 }
 @media(max-width:960px){
-.bi-nav button{display:flex;align-items:center;gap:10px;font-weight:600}
-.bi-nav nav{display:none}
-.bi-nav nav[data-open=true]{display:flex;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;padding:5px 6% 25px;background:var(--ink);box-shadow:0 18px 32px rgba(10,31,61,.35)}
+.bi-nav button{display:flex;align-items:center;gap:10px;font-weight:600;padding:10px 16px;border-radius:999px;background:rgba(10,31,61,.65);color:#fff;border:1px solid rgba(232,220,201,.28)}
+.bi-nav nav{display:none;border-radius:0;backdrop-filter:none;box-shadow:none}
+.bi-nav nav[data-open=true]{display:flex;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;padding:10px 6% 25px;background:var(--ink);box-shadow:0 18px 32px rgba(10,31,61,.35)}
 .bi-nav nav a{padding:15px 0}
+.bi-nav nav a:last-child{margin-top:10px;justify-content:center}
 .bi-historia h1{font-size:clamp(54px,8vw,76px)}
 .bi-controles span{display:none}
+.bi-cierre{grid-template-columns:1fr}
 }
 @media(max-width:700px){
 .bi-wrap{width:88%}
@@ -77,7 +113,7 @@
 .bi-nav .bi-marca{font-size:32px;gap:10px}
 .bi-marca small{font-size:8px;letter-spacing:.2em}
 .bi-marca img{width:42px;height:42px;padding:6px}
-.bi-hero{min-height:max(740px,95svh);padding-top:clamp(294px,42svh,430px)}
+.bi-hero{min-height:max(740px,95svh);padding-top:clamp(294px,42svh,430px);padding-bottom:44px}
 .bi-imagen{height:68%;object-position:79% 40%}
 .bi-hero:after{background:linear-gradient(0deg,#0F2D56 32%,rgba(15,45,86,.92) 42%,transparent 67%,rgba(10,31,61,.88) 96%)}
 .bi-historia{align-items:flex-end;position:relative;padding:16px 0 32px}
@@ -85,14 +121,17 @@
 .bi-label{font-size:10px;margin-bottom:13px}
 .bi-historia h1{font-size:clamp(49px,13.7vw,76px)}
 .bi-historia h1+p{margin:15px 0 21px;font-size:16px}
-.bi-home .bi-cta{font-size:14px;padding:11px 16px;gap:12px}
+.bi-home .bi-cta{font-size:14.5px;padding:13px 20px;gap:12px}
 .bi-controles{gap:6px;position:absolute;right:0;bottom:35px}
 .bi-controles button{width:38px;height:38px}
 .bi-controles svg{width:19px}
 .bi-tabs{gap:10px}
 .bi-tabs button{font-size:12px;padding:13px 0 20px;line-height:1.35}
 .bi-tabs span{display:none}
+.bi-hoja-inicio{margin-top:-24px;border-radius:24px 24px 0 0}
 .bi-academia,.bi-practica>div{grid-template-columns:1fr;gap:36px;padding-block:54px}
+.bi-cierre{border-radius:22px;padding:28px 20px}
+.bi-cierre-grid{grid-template-columns:1fr}
 .bi-intro nav{font-size:14px;gap:12px}
 }
 @media(max-width:480px){.bi-controles{top:-42px;bottom:auto}}
