@@ -169,29 +169,29 @@ function IaBarkleyDemo() {
   return <IaBarkleyChatWidget />;
 }
 
-const NAVY = "#0F2D56";
-const RED = "#F05A28";
-const CELESTE = "#E8DCC9";
-const PURPLE = "#0F2D56";
-const GREEN = "#F05A28";
-const SKY = "#E8DCC9";
-const TEXT = "#2C3E57";
+const NAVY = "#0A192F";
+const RED = "#0284C7";
+const CELESTE = "#E9F0F8";
+const PURPLE = "#0A192F";
+const GREEN = "#0284C7";
+const SKY = "#E9F0F8";
+const TEXT = "#324966";
 const FONT = "'Instrument Sans', system-ui, sans-serif";
 // Azul apagado real usado en titulares grandes e intro
-const SLATE = "#4A607A";
-// Paneles de color sólido del sistema 60/30/10
-const BLOCK_BLUE = "#0F2D56";
-const PURPLE_PANEL = "#0F2D56";
-const NAVY_DEEP = "#0F2D56";
-const AZUL_TEXTO = "#0F2D56";
-const MIST = "#E8DCC9"; // 60 % Sand dominante
-const LINE = "#D6C7B0";
+const SLATE = "#4A6382";
+// Paneles de color sólido del sistema 60/30/10 (Opción 06: Hielo / Medianoche / Cian)
+const BLOCK_BLUE = "#0A192F";
+const PURPLE_PANEL = "#0A192F";
+const NAVY_DEEP = "#0A192F";
+const AZUL_TEXTO = "#0369A1";
+const MIST = "#F5F8FC"; // 60 % Hielo dominante
+const LINE = "#CFDCEB";
 const SERIF = "'Newsreader', Georgia, serif";
 // Titular de sección unificado (serif); el color se pone en cada uso.
 const H2S = { fontFamily: SERIF, fontSize: "clamp(32px, 4.2vw, 52px)", fontWeight: 600, lineHeight: 1.08, letterSpacing: "-0.01em" } as const;
 const SEC_PAD = "clamp(72px, 9vw, 112px) 24px";
 // Tarjeta unificada: radio 16, borde y sombra suave.
-const CARD = { background: "#FAF7F2", border: `1px solid ${LINE}`, borderRadius: 16, boxShadow: "0 1px 2px rgba(15,45,86,.04), 0 8px 24px rgba(15,45,86,.06)" } as const;
+const CARD = { background: "#FFFFFF", border: `1px solid ${LINE}`, borderRadius: 16, boxShadow: "0 1px 2px rgba(10,25,47,.04), 0 8px 24px rgba(10,25,47,.06)" } as const;
 
 // Íconos reales de Lucide (ya en el proyecto) en vez de SVG dibujados a mano —
 // el font-icon real de isb.be (bpa-font-icons/IcoMoon) es un asset de tema Finalsite
@@ -881,7 +881,7 @@ export default function Home() {
   }, []);
 
   return (
-    <div className="bk-landing" style={{ backgroundColor: "#E8DCC9", color: TEXT, fontFamily: FONT, fontSize: 16, lineHeight: 1.6 }}>
+    <div className="bk-landing" style={{ backgroundColor: "#F5F8FC", color: TEXT, fontFamily: FONT, fontSize: 16, lineHeight: 1.6 }}>
 
 
 
@@ -925,9 +925,9 @@ export default function Home() {
             animate={{ opacity: 1, scale: 1 }}
             exit={{ opacity: 0, scale: 0.8 }}
             transition={{ duration: 0.2 }}
-            style={{ position: "fixed", right: 24, bottom: "calc(24px + 48px + 12px)", zIndex: 30, width: 48, height: 48, borderRadius: "50%", background: NAVY, border: `2px solid ${CELESTE}`, cursor: "pointer", display: "flex", alignItems: "center", justifyContent: "center", boxShadow: "0 4px 14px rgba(0,51,102,0.35)" }}
+            style={{ position: "fixed", right: 16, bottom: "calc(16px + 44px + 10px)", zIndex: 30, width: 42, height: 42, borderRadius: "50%", background: "rgba(15,45,86,0.88)", backdropFilter: "blur(8px)", border: `1.5px solid rgba(232,220,201,0.45)`, cursor: "pointer", display: "flex", alignItems: "center", justifyContent: "center", boxShadow: "0 4px 14px rgba(10,31,61,0.3)" }}
           >
-            <ArrowUpRight style={{ width: 20, height: 20, color: "#fff", transform: "rotate(-45deg)" }} />
+            <ArrowUpRight style={{ width: 18, height: 18, color: "#fff", transform: "rotate(-45deg)" }} />
           </motion.button>
         )}
       </AnimatePresence>
@@ -1059,7 +1059,7 @@ export default function Home() {
       <MallasPdfLandingSection />
       <ResultadosModule />
       {/* === CALENDARIO ACADÉMICO — hitos del año de preparación === */}
-      <section id="calendario" style={{ background: "#F3EBE0", padding: SEC_PAD }}>
+      <section id="calendario" style={{ background: "#E9F0F8", padding: SEC_PAD }}>
         <div style={{ maxWidth: 1180, margin: "0 auto" }}>
           <Reveal>
             <p style={{ fontSize: 13, fontWeight: 700, color: AZUL_TEXTO, textTransform: "uppercase", letterSpacing: "0.14em", margin: "0 0 8px", textAlign: "center" }}>Fechas claras, sin letra chica</p>
@@ -1188,55 +1188,63 @@ export default function Home() {
       <AdmisionSection anchorId="inscripcion" />
       <ReaccionEnLinea />
       </main>}
-      <footer style={{ backgroundColor: NAVY_DEEP, color: "#fff", padding: "56px 24px" }}>
-        <div style={{ maxWidth: 1280, margin: "0 auto", display: "flex", flexWrap: "wrap", gap: 32, position: "relative" }}>
-          <div style={{ flex: "1 1 240px" }}>
-            <p style={{ fontSize: 18, fontWeight: 700, margin: "0 0 8px" }}>Barkley Online</p>
-            <p style={{ fontSize: 14, margin: 0, lineHeight: 1.8, opacity: 0.85 }}>Colegio 100% asincrónico · Chile</p>
-            <div style={{ display: "flex", gap: 14, marginTop: 14 }}>
-              <a href={INSTAGRAM_URL} target="_blank" rel="me noreferrer" aria-label="Instagram de Barkley Online" style={{ color: "#fff", opacity: 0.85, display: "flex" }}>
-                <Instagram style={{ width: 20, height: 20 }} />
+      <footer style={{ backgroundColor: "#0A192F", color: "#fff", padding: "64px 24px 48px", borderTop: "1px solid rgba(255,255,255,0.14)" }}>
+        <div style={{ maxWidth: 1280, margin: "0 auto", display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(210px, 1fr))", gap: 36, position: "relative" }}>
+          <div>
+            <p style={{ fontFamily: SERIF, fontSize: 22, fontWeight: 600, margin: "0 0 8px", letterSpacing: "-0.02em" }}>Barkley Online</p>
+            <p style={{ fontSize: 14, margin: 0, lineHeight: 1.7, color: "rgba(232,220,201,0.84)" }}>Colegio 100 % asincrónico · Chile. De 1.º básico a 4.º medio.</p>
+            <div style={{ display: "flex", gap: 10, marginTop: 18 }}>
+              <a href={INSTAGRAM_URL} target="_blank" rel="me noreferrer" aria-label="Instagram de Barkley Online" style={{ color: "#fff", width: 38, height: 38, borderRadius: 10, border: "1px solid rgba(232,220,201,0.24)", background: "rgba(255,255,255,0.05)", display: "flex", alignItems: "center", justifyContent: "center" }}>
+                <Instagram style={{ width: 18, height: 18 }} />
               </a>
-              <a href={TIKTOK_URL} target="_blank" rel="me noreferrer" aria-label="TikTok de Barkley Online" style={{ color: "#fff", opacity: 0.85, display: "flex" }}>
-                <TikTokIcon style={{ width: 20, height: 20 }} />
+              <a href={TIKTOK_URL} target="_blank" rel="me noreferrer" aria-label="TikTok de Barkley Online" style={{ color: "#fff", width: 38, height: 38, borderRadius: 10, border: "1px solid rgba(232,220,201,0.24)", background: "rgba(255,255,255,0.05)", display: "flex", alignItems: "center", justifyContent: "center" }}>
+                <TikTokIcon style={{ width: 18, height: 18 }} />
               </a>
-              <a href={YOUTUBE_URL} target="_blank" rel="me noreferrer" aria-label="YouTube de Barkley Online" style={{ color: "#fff", opacity: 0.85, display: "flex" }}>
-                <Youtube style={{ width: 20, height: 20 }} />
+              <a href={YOUTUBE_URL} target="_blank" rel="me noreferrer" aria-label="YouTube de Barkley Online" style={{ color: "#fff", width: 38, height: 38, borderRadius: 10, border: "1px solid rgba(232,220,201,0.24)", background: "rgba(255,255,255,0.05)", display: "flex", alignItems: "center", justifyContent: "center" }}>
+                <Youtube style={{ width: 18, height: 18 }} />
               </a>
             </div>
           </div>
-          <div style={{ flex: "1 1 180px" }}>
-            <p style={{ fontSize: 14, fontWeight: 700, margin: "0 0 10px" }}>Enlaces útiles</p>
-            <ul style={{ listStyle: "none", padding: 0, margin: 0, display: "flex", flexDirection: "column", gap: 6, fontSize: 14, opacity: 0.85 }}>
+          <div>
+            <p style={{ fontSize: 12, fontWeight: 700, letterSpacing: "0.14em", textTransform: "uppercase", color: CELESTE, margin: "0 0 14px" }}>El colegio</p>
+            <ul style={{ listStyle: "none", padding: 0, margin: 0, display: "flex", flexDirection: "column", gap: 8, fontSize: 14, opacity: 0.9 }}>
               <li><a href="/colegio#metodo-barkley" style={{ color: "#fff" }}>El método</a></li>
               <li><a href="/colegio#plataforma" style={{ color: "#fff" }}>La plataforma</a></li>
               <li><a href="/neurodivergentes" style={{ color: "#fff" }}>Neurodivergentes</a></li>
               <li><a href="/como-funciona-umbral/" style={{ color: "#fff" }}>Cómo funciona Umbral™</a></li>
               <li><a href="/como-funciona-brujula/" style={{ color: "#fff" }}>Cómo funciona Brújula™</a></li>
               <li><a href="/demo-brujula/" style={{ color: "#fff" }}>Prueba Brújula™ (demo)</a></li>
+            </ul>
+          </div>
+          <div>
+            <p style={{ fontSize: 12, fontWeight: 700, letterSpacing: "0.14em", textTransform: "uppercase", color: CELESTE, margin: "0 0 14px" }}>Admisión y ayuda</p>
+            <ul style={{ listStyle: "none", padding: 0, margin: 0, display: "flex", flexDirection: "column", gap: 8, fontSize: 14, opacity: 0.9 }}>
               <li><a href="/es-para-mi-hijo/" style={{ color: "#fff" }}>¿Es Barkley para tu hijo? (test)</a></li>
               <li><a href="/guia-examenes-libres/" style={{ color: "#fff" }}>Guía de Exámenes Libres</a></li>
               <li><a href="/blog/" style={{ color: "#fff" }}>Blog</a></li>
               <li><a href="/preguntas-frecuentes" style={{ color: "#fff" }}>Preguntas frecuentes</a></li>
-              <li><a href="/admision#inscripcion" style={{ color: "#fff" }}>Inscripción</a></li>
+              <li><a href="/admision#inscripcion" style={{ color: "#fff" }}>Inscripción 2027</a></li>
             </ul>
           </div>
-          <div style={{ flex: "1 1 220px" }}>
-            <p style={{ fontSize: 14, fontWeight: 700, margin: "0 0 10px" }}>Validación oficial</p>
-            <p style={{ fontSize: 13, margin: 0, opacity: 0.75 }}>Preparación para Exámenes Libres ante el Ministerio de Educación de Chile (MINEDUC).</p>
-          </div>
-          <div style={{ flex: "1 1 100%", marginTop: 8 }}>
-            <p style={{ fontSize: 14, fontWeight: 700, margin: "0 0 10px" }}>Exámenes libres por nivel</p>
-            <div style={{ display: "flex", flexWrap: "wrap", gap: "8px 18px", fontSize: 13, opacity: 0.85 }}>
-              {["1-basico|1° Básico", "2-basico|2° Básico", "3-basico|3° Básico", "4-basico|4° Básico", "5-basico|5° Básico", "6-basico|6° Básico", "7-basico|7° Básico", "8-basico|8° Básico", "1-medio|1° Medio", "2-medio|2° Medio", "3-medio|3° Medio", "4-medio|4° Medio"].map((item) => {
-                const [slug, label] = item.split("|");
-                return <a key={slug} href={`/examenes-libres-${slug}/`} style={{ color: "#fff" }}>{label}</a>;
-              })}
-            </div>
+          <div>
+            <p style={{ fontSize: 12, fontWeight: 700, letterSpacing: "0.14em", textTransform: "uppercase", color: CELESTE, margin: "0 0 14px" }}>Validación oficial</p>
+            <p style={{ fontSize: 13.5, lineHeight: 1.65, margin: "0 0 16px", color: "rgba(232,220,201,0.82)" }}>Preparación oficial para Exámenes Libres ante el Ministerio de Educación de Chile (MINEDUC).</p>
+            <a href="/admision#inscripcion" style={{ display: "inline-flex", alignItems: "center", gap: 8, padding: "10px 18px", borderRadius: 999, background: "#0284C7", color: "#fff", fontSize: 13.5, fontWeight: 700, textDecoration: "none" }}>
+              Admisión 2027 <ArrowUpRight style={{ width: 15, height: 15 }} />
+            </a>
           </div>
         </div>
-        <div style={{ maxWidth: 1280, margin: "32px auto 0", paddingTop: 20, borderTop: "1px solid rgba(255,255,255,0.15)", display: "flex", justifyContent: "space-between", flexWrap: "wrap", gap: 12, position: "relative" }}>
-          <p style={{ fontSize: 13, opacity: 0.6, margin: 0 }}>© {new Date().getFullYear()} Barkley Online</p>
+        <div style={{ maxWidth: 1280, margin: "36px auto 0", paddingTop: 24, borderTop: "1px solid rgba(232,220,201,0.15)" }}>
+          <p style={{ fontSize: 12, fontWeight: 700, letterSpacing: "0.12em", textTransform: "uppercase", color: CELESTE, margin: "0 0 12px" }}>Exámenes libres por nivel</p>
+          <div style={{ display: "flex", flexWrap: "wrap", gap: "8px 18px", fontSize: 13, opacity: 0.85 }}>
+            {["1-basico|1° Básico", "2-basico|2° Básico", "3-basico|3° Básico", "4-basico|4° Básico", "5-basico|5° Básico", "6-basico|6° Básico", "7-basico|7° Básico", "8-basico|8° Básico", "1-medio|1° Medio", "2-medio|2° Medio", "3-medio|3° Medio", "4-medio|4° Medio"].map((item) => {
+              const [slug, label] = item.split("|");
+              return <a key={slug} href={`/examenes-libres-${slug}/`} style={{ color: "#fff" }}>{label}</a>;
+            })}
+          </div>
+        </div>
+        <div style={{ maxWidth: 1280, margin: "28px auto 0", paddingTop: 20, paddingRight: 64, borderTop: "1px solid rgba(255,255,255,0.15)", display: "flex", justifyContent: "space-between", flexWrap: "wrap", gap: 12, position: "relative" }}>
+          <p style={{ fontSize: 13, opacity: 0.65, margin: 0 }}>© {new Date().getFullYear()} Barkley Online</p>
           <div style={{ display: "flex", gap: 16, fontSize: 13, opacity: 0.85 }}>
             <a href="/privacidad" style={{ color: "#fff" }}>Privacidad</a>
             <a href="/terminos" style={{ color: "#fff" }}>Términos de uso</a>

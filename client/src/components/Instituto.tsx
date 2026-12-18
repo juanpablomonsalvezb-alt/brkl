@@ -1,10 +1,12 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
+import { AnimatePresence, motion, useReducedMotion, useScroll, useTransform } from "framer-motion";
 import { ArrowRight, ArrowUpRight, ArrowLeft, Menu, X, ChevronDown } from "lucide-react";
 import type { AccionPortada } from "./BarkleyPortada";
 import "./instituto.css";
 import BloqueValor from "./BloqueValor";
 import { RutaPaesPortada } from "./RutaPaesPortada";
 import { MetodoPortada } from "./MetodoPortada";
+import { PlataformaPortada } from "./PlataformaPortada";
 
 const secciones = [
   ["/colegio", "El colegio", "Cómo se estudia en Barkley", "Barkley es un colegio 100 % asincrónico. No hay clases en vivo. Cada estudiante organiza su horario, revisa las lecciones y practica con el apoyo de un tutor."],
@@ -18,6 +20,33 @@ const destinos: Record<string, string> = {
   "metodo-barkley":"colegio", plataforma:"colegio", "ia-barkley":"colegio",
   nosotros:"colegio", referentes:"colegio", "clase-barkley":"colegio", "resultados-modulo":"formacion",
 };
+
+const ETAPAS = [
+  {
+    num: "01",
+    rango: "1.º a 4.º básico",
+    nivel: "Primer ciclo básico",
+    resumen: "4 asignaturas · Hábito de estudio y comprensión sin apuro.",
+    img: "/images/etapa-basica-1-4.webp?v=2",
+    url: "/plataforma/basica-1-4",
+  },
+  {
+    num: "02",
+    rango: "5.º a 8.º básico",
+    nivel: "Segundo ciclo básico",
+    resumen: "5 asignaturas · Autonomía guiada y dominio real por módulo.",
+    img: "/images/etapa-basica-5-8.webp?v=2",
+    url: "/plataforma/basica-5-8",
+  },
+  {
+    num: "03",
+    rango: "1.º a 4.º medio",
+    nivel: "Enseñanza media",
+    resumen: "Validación MINEDUC + preparación PAES integrada.",
+    img: "/images/etapa-media.webp?v=2",
+    url: "/plataforma/media",
+  },
+];
 
 export function CabeceraInstituto({ruta}:{ruta:string}) {
   const [abierto, abrir] = useState(false);
@@ -72,13 +101,38 @@ const historias=[
   {titulo:<>Dentro de<br/><em>una lección.</em></>,texto:"¿Por qué dos cuartos equivalen a un medio? Explora una actividad de Matemática y descubre qué ocurre cuando necesitas otro intento.",accion:"Probar la actividad",href:"/colegio#clase-barkley",img:"/images/metodologia-asincronica.webp",seccion:"Una clase por dentro"},
   {titulo:<>Estudiar<br/><em>en familia.</em></>,texto:"Tu hijo estudia sin conectarse a una clase en vivo. Conoce qué apoyo necesita en casa y cómo seguir su avance por asignatura.",accion:"Orientación para familias",href:"/familias",img:"/images/barkley-apoyo-en-casa.webp",seccion:"Apoyo en casa"}
 ];
+
 export function InicioInstituto({medir}:{medir:(evento:AccionPortada)=>void}){
   const [indice,cambiar]=useState(0);
   const h=historias[indice];
+  const reducir = useReducedMotion();
+  const heroRef = useRef<HTMLElement>(null);
+  const { scrollYProgress: heroScroll } = useScroll({ target: heroRef, offset: ["start start", "end start"] });
+  const heroImgY = useTransform(heroScroll, [0, 1], reducir ? ["0%", "0%"] : ["0%", "14%"]);
+  const heroImgScale = useTransform(heroScroll, [0, 1], reducir ? [1, 1] : [1, 1.07]);
+  const heroCopyY = useTransform(heroScroll, [0, 1], reducir ? [0, 0] : [0, 48]);
+  const heroCopyOpacity = useTransform(heroScroll, [0, 0.85], reducir ? [1, 1] : [1, 0.35]);
+
   return <main className="bi-home">
-    <section className="bi-hero" aria-label="Conoce Barkley">
-      <img key={h.img} className="bi-imagen" data-historia={indice} src={h.img} fetchPriority="high" alt=""/>
-      <div className="bi-wrap bi-historia">
+    <section ref={heroRef} className="bi-hero" aria-label="Conoce Barkley">
+      <div className="bi-hero-media" aria-hidden="true">
+        <AnimatePresence mode="sync" initial={false}>
+          <motion.img
+            key={h.img}
+            className="bi-imagen"
+            data-historia={indice}
+            src={h.img}
+            fetchPriority="high"
+            alt=""
+            style={{ y: heroImgY, scale: heroImgScale }}
+            initial={reducir ? false : { opacity: 0.25 }}
+            animate={{ opacity: 1 }}
+            exit={reducir ? undefined : { opacity: 0 }}
+            transition={{ duration: 0.65, ease: [0.23, 1, 0.32, 1] }}
+          />
+        </AnimatePresence>
+      </div>
+      <motion.div className="bi-wrap bi-historia" style={{ y: heroCopyY, opacity: heroCopyOpacity }}>
         <div aria-live="polite" key={indice}>
           <p className="bi-label">100 % asincrónico · Sin clases en vivo</p>
           <h1>{h.titulo}</h1>
@@ -90,24 +144,73 @@ export function InicioInstituto({medir}:{medir:(evento:AccionPortada)=>void}){
           <button aria-label="Historia anterior" onClick={()=>cambiar((indice+2)%3)}><ArrowLeft/></button>
           <button aria-label="Historia siguiente" onClick={()=>cambiar((indice+1)%3)}><ArrowRight/></button>
         </div>
-      </div>
+      </motion.div>
       <div className="bi-wrap bi-tabs">{historias.map((item,i)=><button key={item.href} aria-pressed={i===indice} onClick={()=>cambiar(i)}><span>0{i+1}</span>{item.seccion}</button>)}</div>
     </section>
-    <section className="bi-wrap bi-academia">
-      <div><p className="bi-label">Formación académica</p><h2>El recorrido escolar</h2>
-      <p>Elige el curso de tu hijo para revisar qué estudiará y cómo se prepara para los exámenes libres del MINEDUC.</p>
-      <a href="/formacion#mallas-2027">Ver las mallas curriculares 2027 <ArrowRight/></a></div>
-      <div>{[["Primer ciclo básico","1.º a 4.º básico","basica-1-4"],["Segundo ciclo básico","5.º a 8.º básico","basica-5-8"],["Enseñanza media","1.º a 4.º medio","media"]].map(([nivel,curso,url])=><a key={url} href={"/plataforma/"+url}><span>{nivel}<small>{curso}</small></span><ArrowUpRight/></a>)}</div>
-    </section>
-    <section className="bi-practica"><div className="bi-wrap">
-      <img src="/images/metodologia-asincronica.webp" loading="lazy" alt="Estudiante trabajando desde casa"/>
-      <div><p className="bi-label">En el aula · Ciencias Naturales</p><h2>¿Cómo trabajan juntos los sistemas del cuerpo humano?</h2><p>Entra como estudiante de 8.º básico, abre el módulo de Biología y explora sus videos, podcasts e infografías.</p><a className="bi-cta" href="/vortice/demo" onClick={()=>medir("explora_clase")}>Explorar la demo de Vórtice <ArrowRight/></a></div>
-    </div></section>
+
+    {/* Hoja arena que sube cubriendo el hero con galería fotográfica real de las 3 etapas */}
+    <div className="bi-hoja-inicio">
+      <section className="bi-wrap bi-etapas" aria-labelledby="bi-etapas-titulo">
+        <div className="bi-etapas-cabeza">
+          <div>
+            <p className="bi-label">Formación académica</p>
+            <h2 id="bi-etapas-titulo">El recorrido escolar</h2>
+          </div>
+          <div className="bi-etapas-meta">
+            <p>Elige la etapa de tu hijo para ver qué estudiará y cómo se prepara para los exámenes libres del MINEDUC.</p>
+            <a href="/formacion#mallas-2027">Ver las mallas curriculares 2027 <ArrowRight size={17}/></a>
+          </div>
+        </div>
+        <div className="bi-etapas-grid">
+          {ETAPAS.map((etapa, i) => (
+            <motion.a
+              key={etapa.url}
+              href={etapa.url}
+              className="bi-etapa-card"
+              initial={reducir ? false : { opacity: 0, y: 36 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, amount: 0.2 }}
+              transition={{ duration: 0.6, delay: i * 0.1, ease: [0.23, 1, 0.32, 1] }}
+            >
+              <img src={etapa.img} loading="lazy" alt={`${etapa.nivel} (${etapa.rango})`} />
+              <span className="bi-etapa-pill">{etapa.num} · {etapa.rango}</span>
+              <div className="bi-etapa-info">
+                <div>
+                  <h3>{etapa.nivel}</h3>
+                  <p>{etapa.resumen}</p>
+                </div>
+                <span className="bi-etapa-orb" aria-hidden="true"><ArrowUpRight size={19} /></span>
+              </div>
+            </motion.a>
+          ))}
+        </div>
+      </section>
+    </div>
+
+    <PlataformaPortada medir={medir} />
     <MetodoPortada />
     <BloqueValor />
     <RutaPaesPortada />
-    <section className="bi-wrap bi-academia"><div><p className="bi-label">Admisión 2027</p><h2>Antes de elegir</h2><p>Revisa el calendario, los costos y el acompañamiento que necesitará tu hijo en casa.</p></div>
-      <div><a href="/admision#precio" onClick={()=>medir("consulta_arancel")}>Aranceles y matrícula <ArrowRight/></a><a href="/formacion#calendario">Calendario académico <ArrowRight/></a><a href="/es-para-mi-hijo/" onClick={()=>medir("abre_test")}>¿Es Barkley para mi hijo? <ArrowRight/></a><a href="/familias#consultas">Hacer una consulta <ArrowRight/></a></div>
+
+    {/* Cierre fotográfico inmersivo con tarjetas de vidrio translúcido */}
+    <section className="bi-cierre-sec" aria-labelledby="bi-cierre-titulo">
+      <div className="bi-wrap">
+        <div className="bi-cierre">
+          <img className="bi-cierre-bg" src="/images/barkley-apoyo-en-casa.webp" loading="lazy" alt="" aria-hidden="true" />
+          <div className="bi-cierre-copy">
+            <p className="bi-label">Admisión 2027</p>
+            <h2 id="bi-cierre-titulo">Antes de elegir.</h2>
+            <p>Revisa los aranceles, el calendario oficial y el acompañamiento en casa antes de reservar un cupo. Sin pagos hoy ni letra chica.</p>
+            <a className="bi-cta" href="/admision#inscripcion">Postular Admisión 2027 <ArrowRight/></a>
+          </div>
+          <div className="bi-cierre-grid">
+            <a href="/admision#precio" onClick={()=>medir("consulta_arancel")}><span><strong>Aranceles y matrícula</strong><small>Cuotas, pago anual y retracto</small></span><ArrowUpRight/></a>
+            <a href="/formacion#calendario"><span><strong>Calendario académico</strong><small>Fechas del año y MINEDUC</small></span><ArrowUpRight/></a>
+            <a href="/es-para-mi-hijo/" onClick={()=>medir("abre_test")}><span><strong>¿Es Barkley para mi hijo?</strong><small>Evaluación rápida en 2 minutos</small></span><ArrowUpRight/></a>
+            <a href="/familias#consultas"><span><strong>Hacer una consulta</strong><small>Escríbenos sin compromiso</small></span><ArrowUpRight/></a>
+          </div>
+        </div>
+      </div>
     </section>
   </main>;
 }

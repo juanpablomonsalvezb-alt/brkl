@@ -53,47 +53,47 @@
 }
 
 :root {
-  /* Paleta Barkley 60 / 30 / 10:
-     60 % Sand #E8DCC9 (superficies dominantes), 30 % Navy Blue #0F2D56 (estructura y texto),
-     10 % Tangerine #F05A28 (acentos y llamados a la acción). */
-  --background: 37 40% 85%;
-  --foreground: 215 70% 20%;
+  /* Paleta Barkley 60 / 30 / 10 (Opción 06 · Hielo, Medianoche y Cian):
+     60 % Hielo #F5F8FC (superficies dominantes), 30 % Azul Medianoche #0A192F (estructura y texto),
+     10 % Cian Eléctrico #0284C7 (acentos y llamados a la acción). */
+  --background: 214 54% 97%;
+  --foreground: 216 65% 11%;
 
-  --card: 37 45% 96%;
-  --card-foreground: 215 70% 20%;
+  --card: 0 0% 100%;
+  --card-foreground: 216 65% 11%;
 
-  --popover: 37 45% 96%;
-  --popover-foreground: 215 70% 20%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 216 65% 11%;
 
-  --primary: 215 70% 20%;
+  --primary: 216 65% 11%;
   --primary-foreground: 0 0% 100%;
 
-  --secondary: 15 87% 55%;
+  --secondary: 200 98% 39%;
   --secondary-foreground: 0 0% 100%;
 
-  --muted: 37 38% 91%;
-  --muted-foreground: 215 33% 26%;
+  --muted: 212 50% 95%;
+  --muted-foreground: 213 34% 30%;
 
-  --accent: 15 87% 55%;
+  --accent: 200 98% 39%;
   --accent-foreground: 0 0% 100%;
 
-  --destructive: 15 87% 55%;
+  --destructive: 0 78% 52%;
   --destructive-foreground: 0 0% 100%;
 
-  --border: 36 28% 76%;
-  --input: 36 28% 76%;
-  --ring: 15 87% 55%;
+  --border: 212 42% 87%;
+  --input: 212 42% 87%;
+  --ring: 200 98% 39%;
 
   --radius: 12px;
 
-  --sidebar: 215 70% 20%;
+  --sidebar: 216 65% 11%;
   --sidebar-foreground: 0 0% 100%;
-  --sidebar-primary: 15 87% 55%;
+  --sidebar-primary: 200 98% 39%;
   --sidebar-primary-foreground: 0 0% 100%;
-  --sidebar-accent: 215 62% 26%;
+  --sidebar-accent: 215 55% 18%;
   --sidebar-accent-foreground: 0 0% 100%;
-  --sidebar-border: 215 55% 30%;
-  --sidebar-ring: 15 87% 55%;
+  --sidebar-border: 215 48% 24%;
+  --sidebar-ring: 200 98% 39%;
 }
 
 @layer base {
@@ -228,7 +228,7 @@ html[data-cta-bar] .bk-chat-burbuja {
 .bk-landing a:focus-visible,
 .bk-landing button:focus-visible,
 .bk-landing [role="tab"]:focus-visible {
-  outline: 3px solid #F05A28;
+  outline: 3px solid #0284C7;
   outline-offset: 3px;
 }
 .bk-card-link {
