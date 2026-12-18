@@ -78,7 +78,7 @@ export function PlataformaPortada({ medir }: { medir: (evento: AccionPortada) =>
     <section ref={secRef} className="pp-sec" aria-labelledby="pp-titulo">
       <div className="pp-fondo" aria-hidden="true">
         <motion.img
-          src="/images/escena-plataforma-andes.webp"
+          src="/images/escena-plataforma-andes.webp?v=2"
           alt=""
           loading="lazy"
           style={{ y: bgY }}
