@@ -8,8 +8,8 @@
 
 /* Tarjeta de cada pilar */
 .bk-metodo-panel {display:grid;grid-template-columns:1.12fr 1fr;background:#FFFFFF;border:1px solid #CFDCEB;border-radius:20px;overflow:hidden;box-shadow:0 24px 54px -26px rgba(10,25,47,.28)}
-.bk-metodo-arte {display:block;position:relative;min-height:360px;background:#071224;overflow:hidden}
-.bk-metodo-copy {align-self:center;padding:clamp(24px,3.6vw,56px)}
+.bk-metodo-arte {display:block;position:relative;min-width:0;min-height:360px;background:#071224;overflow:hidden}
+.bk-metodo-copy {align-self:center;min-width:0;padding:clamp(24px,3.6vw,56px)}
 .bk-metodo h3 {font-size:clamp(1.9rem,3vw,3.1rem);line-height:1.08;margin:.3em 0}
 .bk-metodo-copy>p:not(.bi-label) {line-height:1.65;font-size:1.05rem;color:#324966;margin:1em 0 1.5em}
 .bk-metodo-copy a {display:inline-flex;align-items:center;gap:8px;color:#0A192F;font-weight:700;text-decoration:none;border-bottom:2px solid #0284C7;padding-bottom:3px;transition:color .18s ease,gap .18s ease}
@@ -267,14 +267,20 @@
 .bk-metodo-carrusel::-webkit-scrollbar{display:none}
 .bk-metodo-d .bk-metodo-panel{flex:0 0 min(880px,86%);scroll-snap-align:start}
 @media(max-width:900px){
-  .bk-metodo-d .bk-metodo-panel{grid-template-columns:1fr;flex-basis:88%}
-  .bk-metodo-d .bk-metodo-arte{min-height:330px}
+  .bk-metodo-d .bk-metodo-panel{grid-template-columns:minmax(0,1fr);flex-basis:88%}
+  .bk-metodo-d .bk-metodo-arte{min-height:0;height:auto}
+  .bk-metodo-d .bka-canvas{position:relative;inset:auto;min-height:345px;height:auto;gap:14px}
   .bk-metodo-cabeza{flex-direction:column;align-items:flex-start;gap:14px}
 }
 @media(max-width:700px){
   .bk-metodo-d .bk-metodo-copy{padding:20px 18px 24px}
-  .bk-metodo .bi-label{white-space:nowrap;font-size:11.5px}
+  .bk-metodo .bi-label{font-size:11.5px}
   .bk-metodo h3{font-size:1.8rem}
-  .bka-canvas{padding:16px 15px 14px}
-  .bka-vtab-inner{font-size:10.5px}
+  .bka-canvas{padding:16px 14px 14px}
+  .bka-stage{gap:11px}
+  .bka-ring-wrap,.bka-ring-svg{width:108px;height:108px}
+  .bka-ring-center strong{font-size:19px}
+  .bka-vtab{padding:7px 4px}
+  .bka-vtab-inner{font-size:10.5px;gap:4px}
+  .bka-vtab-inner svg{display:none}
 }

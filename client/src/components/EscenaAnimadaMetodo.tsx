@@ -250,8 +250,8 @@ function AnimTogether({ fase }: { fase: number }) {
 /* ─── 04 · VÓRTICE™ ─── */
 function AnimVortice({ fase }: { fase: number }) {
   const tabs = [
-    { id: 0, label: "Libro MINEDUC", Icono: BookOpen },
-    { id: 1, label: "Video y Podcast", Icono: fase === 1 ? Headphones : Video },
+    { id: 0, label: "Libro", Icono: BookOpen },
+    { id: 1, label: "Audio / Video", Icono: fase === 1 ? Headphones : Video },
     { id: 2, label: "Práctica", Icono: CheckCircle2 },
   ];
 
