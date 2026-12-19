@@ -75,12 +75,12 @@ function ModuloDemo() {
   });
   const etiqueta = etiquetas[tipo];
   return (
-    <div className="vx-editorial mx-auto w-full max-w-5xl px-4 py-4">
-      <div className="mb-3 flex flex-wrap items-center justify-between gap-3">
-        <Link className="text-sm font-medium text-[var(--vx-primary,#0369A1)] underline underline-offset-4" href={inicio}>← Volver a mi inicio</Link>
-        <label className="flex items-center gap-2 text-sm font-semibold text-[var(--vx-ink,#0A192F)]">
-          <span>Contenido:</span>
-          <select className="rounded-lg border border-[var(--vx-line,#CFDCEB)] bg-white px-3 py-1.5 text-sm font-medium text-[var(--vx-ink,#0A192F)]" value={contenido.id} onChange={e => {
+    <div className="vx-editorial mx-auto w-full max-w-5xl px-4 pb-6 pt-[82px] sm:pt-[92px]">
+      <div className="mb-3 flex flex-wrap items-center justify-between gap-2 sm:gap-3">
+        <Link className="shrink-0 text-sm font-medium text-[var(--vx-primary,#0369A1)] underline underline-offset-4" href={inicio}>← Volver a mi inicio</Link>
+        <label className="flex min-w-0 max-w-full flex-1 items-center gap-2 text-sm font-semibold text-[var(--vx-ink,#0A192F)] sm:flex-initial">
+          <span className="shrink-0">Contenido:</span>
+          <select className="min-w-0 flex-1 truncate rounded-lg border border-[var(--vx-line,#CFDCEB)] bg-white px-3 py-1.5 text-sm font-medium text-[var(--vx-ink,#0A192F)] sm:flex-initial" value={contenido.id} onChange={e => {
             setTramo(null);
             seleccionar(contenidos.find(c => c.id === e.target.value)!);
             cambiarTipo("video1");
