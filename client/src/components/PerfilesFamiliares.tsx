@@ -153,7 +153,7 @@ export function PerfilesFamiliares() {
             </p>
           </div>
 
-          <div className="flex flex-wrap gap-2.5 mb-6" role="tablist" aria-label="Perfiles familiares">
+          <div className="grid grid-cols-2 gap-2 sm:flex sm:flex-wrap sm:gap-2.5 mb-6" role="tablist" aria-label="Perfiles familiares">
             {(Object.keys(PERFILES) as PerfilId[]).map((id) => {
               const { label, Icono } = PERFILES[id];
               const activo = perfil === id;
@@ -164,16 +164,17 @@ export function PerfilesFamiliares() {
                   role="tab"
                   aria-selected={activo}
                   onClick={() => setPerfil(id)}
-                  className="inline-flex items-center gap-2 rounded-full px-4 py-2.5 text-sm font-semibold transition-all active:scale-[0.98]"
+                  className="inline-flex items-center justify-center sm:justify-start gap-2 rounded-2xl sm:rounded-full px-3 py-2.5 sm:px-4 text-xs sm:text-sm font-semibold transition-all active:scale-[0.98]"
                   style={{
                     border: `1.5px solid ${activo ? "#0A192F" : "#CFDCEB"}`,
                     background: activo ? "#0A192F" : "#F5F8FC",
                     color: activo ? "#FFFFFF" : "#0A192F",
                     cursor: "pointer",
+                    minHeight: 44,
                   }}
                 >
-                  <Icono size={15} aria-hidden="true" />
-                  {label}
+                  <Icono size={15} className="shrink-0" aria-hidden="true" />
+                  <span className="truncate">{label}</span>
                 </button>
               );
             })}
@@ -299,7 +300,7 @@ export function PerfilesFamiliares() {
                 Colegio presencial tradicional vs. Barkley Instituto.
               </h2>
             </div>
-            <div className="flex flex-wrap gap-2" role="tablist" aria-label="Criterios de comparación">
+            <div className="grid grid-cols-2 gap-2 sm:flex sm:flex-wrap" role="tablist" aria-label="Criterios de comparación">
               {(Object.keys(COMPARATIVA) as CriterioId[]).map((id) => {
                 const activo = criterio === id;
                 return (
@@ -309,12 +310,13 @@ export function PerfilesFamiliares() {
                     role="tab"
                     aria-selected={activo}
                     onClick={() => setCriterio(id)}
-                    className="rounded-full px-3.5 py-2 text-xs sm:text-sm font-semibold transition-colors"
+                    className="rounded-xl sm:rounded-full px-3.5 py-2 text-xs sm:text-sm font-semibold transition-colors"
                     style={{
-                      border: `1px solid ${activo ? "#0284C7" : "#CFDCEB"}`,
-                      background: activo ? "#E0F2FE" : "#FFFFFF",
-                      color: activo ? "#0369A1" : "#324966",
+                      border: `1.5px solid ${activo ? "#0A192F" : "#CFDCEB"}`,
+                      background: activo ? "#0A192F" : "#FFFFFF",
+                      color: activo ? "#FFFFFF" : "#0A192F",
                       cursor: "pointer",
+                      minHeight: 40,
                     }}
                   >
                     {COMPARATIVA[id].label}
@@ -346,19 +348,29 @@ export function PerfilesFamiliares() {
                 key={fila.aspecto}
                 className="grid gap-3 md:grid-cols-[minmax(0,0.85fr)_minmax(0,1fr)_minmax(0,1.15fr)] md:gap-6 items-start"
                 style={{
-                  padding: "18px 22px",
+                  padding: "18px 20px",
                   borderTop: idx === 0 ? "none" : "1px solid #E9F0F8",
                   background: idx % 2 === 1 ? "#F8FBFE" : "#FFFFFF",
                 }}
               >
-                <strong style={{ fontSize: 15, color: "#0A192F" }}>{fila.aspecto}</strong>
-                <div style={{ display: "flex", gap: 8, alignItems: "flex-start", fontSize: 14.5, color: "#4A6382" }}>
-                  <Minus size={16} style={{ flexShrink: 0, marginTop: 3, color: "#94A3B8" }} aria-hidden="true" />
-                  <span>{fila.tradicional}</span>
+                <strong style={{ fontSize: 15.5, color: "#0A192F" }}>{fila.aspecto}</strong>
+                <div>
+                  <span className="md:hidden block text-[11px] font-bold uppercase tracking-wider text-slate-500 mb-1">
+                    Colegio tradicional
+                  </span>
+                  <div style={{ display: "flex", gap: 8, alignItems: "flex-start", fontSize: 14.5, color: "#4A6382" }}>
+                    <Minus size={16} style={{ flexShrink: 0, marginTop: 3, color: "#94A3B8" }} aria-hidden="true" />
+                    <span>{fila.tradicional}</span>
+                  </div>
                 </div>
-                <div style={{ display: "flex", gap: 8, alignItems: "flex-start", fontSize: 14.5, color: "#0A192F", fontWeight: 500 }}>
-                  <Check size={16} style={{ flexShrink: 0, marginTop: 3, color: "#0284C7" }} aria-hidden="true" />
-                  <span>{fila.barkley}</span>
+                <div className="rounded-xl bg-[#F0F9FF] p-3 md:bg-transparent md:p-0">
+                  <span className="md:hidden block text-[11px] font-bold uppercase tracking-wider text-[#0369A1] mb-1">
+                    Barkley Instituto
+                  </span>
+                  <div style={{ display: "flex", gap: 8, alignItems: "flex-start", fontSize: 14.5, color: "#0A192F", fontWeight: 500 }}>
+                    <Check size={16} style={{ flexShrink: 0, marginTop: 3, color: "#0284C7" }} aria-hidden="true" />
+                    <span>{fila.barkley}</span>
+                  </div>
                 </div>
               </div>
             ))}

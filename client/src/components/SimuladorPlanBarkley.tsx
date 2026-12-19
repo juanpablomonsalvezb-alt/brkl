@@ -99,6 +99,28 @@ export function SimuladorPlanBarkley() {
         </div>
 
         <div className="grid gap-6 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,0.85fr)] items-stretch">
+          {/* Resumen instantáneo en móvil al tocar cualquier opción */}
+          <div
+            className="flex lg:hidden items-center justify-between gap-3 rounded-2xl px-4 py-3.5"
+            style={{ background: "#0A192F", color: "#FFFFFF", boxShadow: "0 10px 26px rgba(10,25,47,0.16)" }}
+          >
+            <div>
+              <span style={{ display: "block", fontSize: 11.5, color: "#BAE6FD", fontWeight: 700, textTransform: "uppercase", letterSpacing: "0.05em" }}>
+                {info.label} · {hijos} {hijos === 1 ? "estudiante" : "estudiantes"}
+              </span>
+              <strong style={{ fontFamily: "'Newsreader', Georgia, serif", fontSize: 26, fontWeight: 600, lineHeight: 1.1 }}>
+                {pago === "cuotas" ? `${clp(totalCuotas)}/mes` : clp(totalAnual)}
+              </strong>
+            </div>
+            <a
+              href="/admision#inscripcion"
+              className="shrink-0 rounded-full px-4 py-2 text-xs font-bold"
+              style={{ background: "#0284C7", color: "#FFFFFF", textDecoration: "none" }}
+            >
+              Postular →
+            </a>
+          </div>
+
           {/* Controles */}
           <div
             style={{
@@ -130,14 +152,14 @@ export function SimuladorPlanBarkley() {
                       style={{
                         padding: "13px 15px",
                         borderRadius: 14,
-                        border: `1.5px solid ${activo ? "#0284C7" : "#CFDCEB"}`,
-                        background: activo ? "#E0F2FE" : "#F5F8FC",
-                        color: "#0A192F",
+                        border: `1.5px solid ${activo ? "#0A192F" : "#CFDCEB"}`,
+                        background: activo ? "#0A192F" : "#F5F8FC",
+                        color: activo ? "#FFFFFF" : "#0A192F",
                         cursor: "pointer",
                       }}
                     >
                       <strong style={{ display: "block", fontSize: 15, fontWeight: 700 }}>{ETAPAS[id].label}</strong>
-                      <span style={{ display: "block", fontSize: 12.5, color: "#324966", marginTop: 2 }}>{ETAPAS[id].rango}</span>
+                      <span style={{ display: "block", fontSize: 12.5, color: activo ? "#BAE6FD" : "#324966", marginTop: 2 }}>{ETAPAS[id].rango}</span>
                     </button>
                   );
                 })}
@@ -209,9 +231,9 @@ export function SimuladorPlanBarkley() {
                         style={{
                           padding: "11px 10px",
                           borderRadius: 12,
-                          border: `1.5px solid ${activo ? "#0284C7" : "#CFDCEB"}`,
-                          background: activo ? "#E0F2FE" : "#FFFFFF",
-                          color: "#0A192F",
+                          border: `1.5px solid ${activo ? "#0A192F" : "#CFDCEB"}`,
+                          background: activo ? "#0A192F" : "#FFFFFF",
+                          color: activo ? "#FFFFFF" : "#0A192F",
                           fontWeight: 700,
                           fontSize: 14.5,
                           cursor: "pointer",

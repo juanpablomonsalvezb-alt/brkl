@@ -217,7 +217,7 @@ export function PlataformaPortada({ medir }: { medir: (evento: AccionPortada) =>
                             transition={{ duration: 0.5, ease: [0.23, 1, 0.32, 1] }}
                           />
                         </div>
-                        <small>Sin horarios fijos · Haz clic en las pestañas de arriba para explorar cada recurso</small>
+                        <small>Sin horarios fijos · Explora las pestañas de arriba para ver cada recurso</small>
                       </div>
                     </motion.div>
                   </AnimatePresence>

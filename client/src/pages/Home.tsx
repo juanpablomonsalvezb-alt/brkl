@@ -1236,15 +1236,15 @@ export default function Home() {
           </div>
         </div>
         <div style={{ maxWidth: 1280, margin: "36px auto 0", paddingTop: 24, borderTop: "1px solid rgba(232,220,201,0.15)" }}>
-          <p style={{ fontSize: 12, fontWeight: 700, letterSpacing: "0.12em", textTransform: "uppercase", color: CELESTE, margin: "0 0 12px" }}>Exámenes libres por nivel</p>
-          <div style={{ display: "flex", flexWrap: "wrap", gap: "8px 18px", fontSize: 13, opacity: 0.85 }}>
-            {["1-basico|1° Básico", "2-basico|2° Básico", "3-basico|3° Básico", "4-basico|4° Básico", "5-basico|5° Básico", "6-basico|6° Básico", "7-basico|7° Básico", "8-basico|8° Básico", "1-medio|1° Medio", "2-medio|2° Medio", "3-medio|3° Medio", "4-medio|4° Medio"].map((item) => {
+          <p style={{ fontSize: 12, fontWeight: 700, letterSpacing: "0.12em", textTransform: "uppercase", color: CELESTE, margin: "0 0 14px" }}>Exámenes libres por nivel</p>
+          <div style={{ display: "flex", flexWrap: "wrap", gap: "8px 10px", fontSize: 13 }}>
+            {["1-basico|1.º Básico", "2-basico|2.º Básico", "3-basico|3.º Básico", "4-basico|4.º Básico", "5-basico|5.º Básico", "6-basico|6.º Básico", "7-basico|7.º Básico", "8-basico|8.º Básico", "1-medio|1.º Medio", "2-medio|2.º Medio", "3-medio|3.º Medio", "4-medio|4.º Medio"].map((item) => {
               const [slug, label] = item.split("|");
-              return <a key={slug} href={`/examenes-libres-${slug}/`} style={{ color: "#fff" }}>{label}</a>;
+              return <a key={slug} href={`/examenes-libres-${slug}/`} style={{ color: "#fff", textDecoration: "none", padding: "7px 12px", borderRadius: 999, background: "rgba(255,255,255,0.08)", border: "1px solid rgba(255,255,255,0.14)", display: "inline-flex", alignItems: "center", minHeight: 36 }}>{label}</a>;
             })}
           </div>
         </div>
-        <div style={{ maxWidth: 1280, margin: "28px auto 0", paddingTop: 20, paddingRight: 64, borderTop: "1px solid rgba(255,255,255,0.15)", display: "flex", justifyContent: "space-between", flexWrap: "wrap", gap: 12, position: "relative" }}>
+        <div style={{ maxWidth: 1280, margin: "28px auto 0", paddingTop: 20, paddingBottom: "calc(56px + env(safe-area-inset-bottom, 0px))", paddingRight: 64, borderTop: "1px solid rgba(255,255,255,0.15)", display: "flex", justifyContent: "space-between", flexWrap: "wrap", gap: 12, position: "relative" }}>
           <p style={{ fontSize: 13, opacity: 0.65, margin: 0 }}>© {new Date().getFullYear()} Barkley Instituto</p>
           <div style={{ display: "flex", gap: 16, fontSize: 13, opacity: 0.85 }}>
             <a href="/privacidad" style={{ color: "#fff" }}>Privacidad</a>
