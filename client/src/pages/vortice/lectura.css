@@ -42,12 +42,14 @@
 :root[data-vx-contraste="alto"] .ve,
 :root[data-vx-contraste="alto"] .vx-editorial {
   --vx-ink: #000000;
-  --vx-ink-soft: #2B2A28;
-  --vx-muted: #46453F;
-  --vx-line: #8A8880;
-  --vx-line-strong: #46453F;
+  --vx-ink-soft: #1E293B;
+  --vx-muted: #334155;
+  --vx-line: #64748B;
+  --vx-line-strong: #1E293B;
   --vx-card: #FFFFFF;
   --vx-bg: #FFFFFF;
+  --vx-surface: #FFFFFF;
+  --vx-side: #FFFFFF;
 }
 
 :root[data-vx-contraste="alto"] :is(.vx-card, .vx-paper, .ve-hoja) {

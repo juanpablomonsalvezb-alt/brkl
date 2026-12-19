@@ -1,3 +1,5 @@
+import { Check } from "lucide-react";
+
 export type EtapaContenido = "ubicar" | "estudiar" | "practicar" | "comprobar";
 export type PaginasContenido = readonly [number, number];
 
@@ -6,14 +8,37 @@ const etapas: ReadonlyArray<[EtapaContenido, string]> = [
 ];
 
 export function RutaContenido({ etapa, cambiar }: { etapa: EtapaContenido; cambiar: (etapa: EtapaContenido) => void }) {
-  return <nav className="vx-aula-stepper vx-ruta-contenido" aria-label="Recorrido del contenido">
-    {etapas.map(([id, titulo], i) => (
-      <button key={id} type="button" aria-current={id === etapa ? "step" : undefined}
-        className={`vx-aula-step-btn ${id === etapa ? "activo" : ""}`} onClick={() => cambiar(id)}>
-        {i + 1}. {titulo}
-      </button>
-    ))}
-  </nav>;
+  const indice = Math.max(0, etapas.findIndex(([id]) => id === etapa));
+  const porcentaje = ((indice + 1) / etapas.length) * 100;
+  return (
+    <div className="space-y-2">
+      <nav className="vx-aula-stepper vx-ruta-contenido" aria-label="Recorrido del contenido">
+        {etapas.map(([id, titulo], i) => {
+          const actual = id === etapa;
+          const previa = i < indice;
+          return (
+            <button key={id} type="button" aria-current={actual ? "step" : undefined}
+              className={`vx-aula-step-btn ${actual ? "activo" : ""}`} onClick={() => cambiar(id)}>
+              {previa ? (
+                <span aria-hidden="true" className="inline-flex h-4 w-4 items-center justify-center rounded-full bg-[var(--vx-primary-soft,#E0F2FE)] text-[var(--vx-primary,#0369A1)]">
+                  <Check size={11} strokeWidth={3} />
+                </span>
+              ) : (
+                <span aria-hidden="true" className="text-xs font-semibold opacity-70">{i + 1}.</span>
+              )}
+              <span>{titulo}</span>
+            </button>
+          );
+        })}
+      </nav>
+      <div className="h-1 w-full overflow-hidden rounded-full bg-[var(--vx-line,#CFDCEB)]" aria-hidden="true">
+        <div
+          className="h-full rounded-full bg-[var(--vx-primary-2,#0284C7)] transition-all duration-300"
+          style={{ width: `${porcentaje}%` }}
+        />
+      </div>
+    </div>
+  );
 }
 
 export function InicioContenido({ objetivo, pregunta, empezar, leer, inicioEnVideo }: {
@@ -43,13 +68,15 @@ export interface TramoContenido {
 }
 export function TramosContenido({ tramos }: { tramos: readonly TramoContenido[] }) {
   if (!tramos.length) return null;
-  return <section aria-label="Tramos de estudio" className="mb-4 grid gap-3 sm:grid-cols-2">
+  return <section aria-label="Tramos de estudio" className="mb-3 grid gap-2.5 sm:grid-cols-2">
     {tramos.map(({ titulo, paginas, recursos }, i) => (
-      <div className="vx-aula-card" key={i}>
-        <h3 className="font-semibold">{titulo}</h3>
-        <p className="mb-2 text-sm">MINEDUC · páginas {paginas.join("–")}</p>
-        <div className="flex flex-wrap gap-2">
-          {recursos.map(r => <button type="button" key={r.titulo} className="vx-aula-btn-suave" onClick={r.abrir}>{r.titulo}</button>)}
+      <div className="rounded-xl border border-[var(--vx-line,#CFDCEB)] bg-[var(--vx-bg,#F5F8FC)] p-3" key={i}>
+        <div className="mb-2 flex items-baseline justify-between gap-2">
+          <h3 className="text-sm font-semibold text-[var(--vx-ink,#0A192F)]">{titulo}</h3>
+          <span className="text-xs text-[var(--vx-muted,#4A6382)]">MINEDUC · pp. {paginas.join("–")}</span>
+        </div>
+        <div className="flex flex-wrap gap-1.5">
+          {recursos.map(r => <button type="button" key={r.titulo} className="vx-aula-btn-suave !h-8 !px-3 !text-xs" onClick={r.abrir}>{r.titulo}</button>)}
         </div>
       </div>
     ))}
