@@ -437,11 +437,31 @@
 }
 
 @media (max-width: 600px) {
+  .pp-cuerpo {
+    padding: 18px 16px;
+  }
   .pp-switch {
     display: grid;
     grid-template-columns: 1fr;
-    border-radius: 18px;
+    border-radius: 16px;
     width: 100%;
     max-width: 340px;
+  }
+  .pp-switch button {
+    border-radius: 12px;
+  }
+  .pp-recursos {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+    padding-bottom: 2px;
+  }
+  .pp-recursos::-webkit-scrollbar {
+    display: none;
+  }
+  .pp-rec {
+    flex-shrink: 0;
+    white-space: nowrap;
   }
 }

@@ -7,6 +7,10 @@ import BloqueValor from "./BloqueValor";
 import { RutaPaesPortada } from "./RutaPaesPortada";
 import { MetodoPortada } from "./MetodoPortada";
 import { PlataformaPortada } from "./PlataformaPortada";
+import { PerfilesFamiliares } from "./PerfilesFamiliares";
+import { SimuladorPlanBarkley } from "./SimuladorPlanBarkley";
+import { DiagnosticoRapido } from "./DiagnosticoRapido";
+import { TransicionModulo } from "./TransicionModulo";
 
 const secciones = [
   ["/colegio", "El colegio", "Cómo se estudia en Barkley", "Barkley es un colegio 100 % asincrónico. No hay clases en vivo. Cada estudiante organiza su horario, revisa las lecciones y practica con el apoyo de un tutor."],
@@ -98,7 +102,7 @@ export function CabeceraInstituto({ruta}:{ruta:string}) {
 
 const historias=[
   {titulo:<>El tiempo de<br/><em>aprender.</em></>,texto:"Tu hijo elige cuándo estudiar y puede repetir cada lección. Avanza cuando demuestra que comprendió, con el apoyo de un tutor desde 1.º básico hasta 4.º medio.",accion:"Conoce el colegio",href:"/colegio",img:"/images/barkley-estudio.webp?v=2",seccion:"Nuestro modelo"},
-  {titulo:<>Dentro de<br/><em>una lección.</em></>,texto:"¿Por qué dos cuartos equivalen a un medio? Explora una actividad de Matemática y descubre qué ocurre cuando necesitas otro intento.",accion:"Probar la actividad",href:"/colegio#clase-barkley",img:"/images/metodologia-asincronica.webp",seccion:"Una clase por dentro"},
+  {titulo:<>Dentro de<br/><em>una lección.</em></>,texto:"¿Por qué dos cuartos equivalen a un medio? Explora una actividad de Matemática y descubre qué ocurre cuando necesitas otro intento.",accion:"Probar la actividad",href:"/colegio#clase-barkley",img:"/images/metodologia-asincronica.webp",seccion:"Una clase"},
   {titulo:<>Estudiar<br/><em>en familia.</em></>,texto:"Tu hijo estudia sin conectarse a una clase en vivo. Conoce qué apoyo necesita en casa y cómo seguir su avance por asignatura.",accion:"Orientación para familias",href:"/familias",img:"/images/barkley-apoyo-en-casa.webp",seccion:"Apoyo en casa"}
 ];
 
@@ -187,12 +191,16 @@ export function InicioInstituto({medir}:{medir:(evento:AccionPortada)=>void}){
       </section>
     </div>
 
-    <PlataformaPortada medir={medir} />
+    <TransicionModulo><PlataformaPortada medir={medir} /></TransicionModulo>
+    <TransicionModulo><PerfilesFamiliares /></TransicionModulo>
     <MetodoPortada />
-    <BloqueValor />
-    <RutaPaesPortada />
+    <TransicionModulo><SimuladorPlanBarkley /></TransicionModulo>
+    <TransicionModulo><BloqueValor /></TransicionModulo>
+    <TransicionModulo><RutaPaesPortada /></TransicionModulo>
+    <TransicionModulo><DiagnosticoRapido /></TransicionModulo>
 
     {/* Cierre fotográfico inmersivo con tarjetas de vidrio translúcido */}
+    <TransicionModulo>
     <section className="bi-cierre-sec" aria-labelledby="bi-cierre-titulo">
       <div className="bi-wrap">
         <div className="bi-cierre">
@@ -212,5 +220,6 @@ export function InicioInstituto({medir}:{medir:(evento:AccionPortada)=>void}){
         </div>
       </div>
     </section>
+    </TransicionModulo>
   </main>;
 }

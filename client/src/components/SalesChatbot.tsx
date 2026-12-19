@@ -7,8 +7,8 @@ import { ScrollArea } from "./ui/scroll-area";
 import { cn } from "@/lib/utils";
 
 const NAVY = "#0A192F";
-const CELESTE = "#E9F0F8";
-const RED = "#0284C7";
+const CYAN = "#0284C7";
+const CYAN_DARK = "#0369A1";
 
 interface Message {
   id: string;
@@ -17,12 +17,13 @@ interface Message {
 }
 
 const WELCOME_MESSAGE =
-  "Hola, soy el asistente de Barkley Online. Puedo responderte sobre Umbral™, Brújula™, el Programa Adaptativo, precios y cómo funciona el colegio. ¿Qué te gustaría saber?";
+  "Hola, soy el asistente de Barkley Instituto. Puedo responderte sobre Exámenes Libres MINEDUC, el aula Vórtice, NEM, Ruta PAES, aranceles y derecho a retracto. ¿Qué te gustaría saber?";
 
 const SUGGESTIONS_INICIALES = [
-  "¿Cómo funciona Umbral™?",
-  "¿Cuánto cuesta?",
-  "¿Y si mi hijo tiene TDAH o dislexia?",
+  "¿Cómo funcionan los Exámenes Libres MINEDUC?",
+  "¿Qué pasa con el NEM y la PAES?",
+  "¿Cuánto cuesta el año y cómo funciona el retracto?",
+  "¿Sirve para estudiantes con TDAH o TEA?",
 ];
 
 const EVENTO_ABRIR = "barkley:abrir-chat";
@@ -112,11 +113,11 @@ export default function SalesChatbot() {
           >
             <Button
               onClick={() => setIsOpen(true)}
-              aria-label="Abrir chat con Barkley"
-              className="h-11 w-11 rounded-full"
-              style={{ background: "rgba(15,45,86,0.92)", backdropFilter: "blur(8px)", border: `1.5px solid rgba(232,220,201,0.5)`, boxShadow: "0 4px 14px rgba(10,31,61,0.3)" }}
+              aria-label="Abrir asistente de Barkley Instituto"
+              className="h-12 w-12 rounded-full transition-transform hover:scale-105 active:scale-95"
+              style={{ background: "rgba(10,25,47,0.95)", backdropFilter: "blur(10px)", border: "1.5px solid rgba(56,189,248,0.55)", boxShadow: "0 10px 28px rgba(10,25,47,0.34)" }}
             >
-              <MessageCircle className="w-[18px] h-[18px] text-white" />
+              <MessageCircle className="w-[19px] h-[19px] text-white" />
             </Button>
           </motion.div>
         )}
@@ -125,24 +126,24 @@ export default function SalesChatbot() {
       <AnimatePresence>
         {isOpen && (
           <motion.div
-            initial={{ opacity: 0, y: 100, scale: 0.9 }}
+            initial={{ opacity: 0, y: 100, scale: 0.94 }}
             animate={{ opacity: 1, y: 0, scale: 1 }}
-            exit={{ opacity: 0, y: 100, scale: 0.9 }}
+            exit={{ opacity: 0, y: 100, scale: 0.94 }}
             transition={{ type: "spring", damping: 26, stiffness: 320 }}
-            className="fixed right-6 w-[380px] max-w-[calc(100vw-32px)] bg-white rounded-2xl shadow-2xl overflow-hidden z-50 flex flex-col"
-            style={{ bottom: "calc(1.5rem + var(--cta-bar, 0px))", height: "min(560px, calc(100dvh - 3rem - var(--cta-bar, 0px)))", boxShadow: "0 20px 60px rgba(0,51,102,0.28)" }}
+            className="fixed right-6 w-[380px] max-w-[calc(100vw-32px)] bg-white rounded-2xl overflow-hidden z-50 flex flex-col border border-[#CFDCEB]"
+            style={{ bottom: "calc(1.5rem + var(--cta-bar, 0px))", height: "min(560px, calc(100dvh - 3rem - var(--cta-bar, 0px)))", boxShadow: "0 24px 64px rgba(10,25,47,0.28)" }}
           >
             <div className="p-4 flex items-center justify-between" style={{ background: NAVY }}>
               <div className="flex items-center gap-3">
                 <div
-                  className="w-10 h-10 rounded-lg flex items-center justify-center font-extrabold text-white"
-                  style={{ background: NAVY, border: `2px solid ${CELESTE}` }}
+                  className="w-10 h-10 rounded-xl flex items-center justify-center font-extrabold text-white"
+                  style={{ background: "rgba(2,132,199,0.22)", border: `1.5px solid ${CYAN}` }}
                 >
                   BK
                 </div>
                 <div>
-                  <h3 className="font-bold text-white text-[15px] leading-tight">Barkley Online</h3>
-                  <p className="text-xs text-white/70">Asistente virtual</p>
+                  <h3 className="font-bold text-white text-[15px] leading-tight">Barkley Instituto</h3>
+                  <p className="text-xs text-sky-200/90">Asistente de Admisión 2027</p>
                 </div>
               </div>
               <Button
@@ -193,9 +194,10 @@ export default function SalesChatbot() {
                     {SUGGESTIONS_INICIALES.map((s) => (
                       <button
                         key={s}
+                        type="button"
                         onClick={() => handleSendMessage(s)}
-                        className="text-xs px-3 py-1.5 rounded-full border transition-colors"
-                        style={{ borderColor: NAVY, color: NAVY }}
+                        className="text-left text-xs px-3 py-1.5 rounded-full border transition-colors hover:bg-[#E9F0F8]"
+                        style={{ borderColor: "#CFDCEB", color: NAVY, background: "#F5F8FC" }}
                       >
                         {s}
                       </button>
@@ -238,16 +240,20 @@ export default function SalesChatbot() {
                 <Button
                   onClick={() => handleSendMessage()}
                   disabled={!inputValue.trim() || isTyping}
-                  style={{ background: RED }}
+                  style={{ background: CYAN }}
                   className="text-white hover:opacity-90"
                 >
                   <Send className="w-4 h-4" />
                 </Button>
               </div>
-              <p className="text-[11px] text-slate-400 mt-2 text-center">
-                Respuestas basadas en información real de Barkley — para casos específicos, escribe a{" "}
+              <p className="text-[11px] text-slate-500 mt-2 text-center">
+                Información oficial de Barkley Instituto ·{" "}
+                <a href="/admision#inscripcion" style={{ color: CYAN_DARK }} className="font-semibold underline">
+                  Postular 2027
+                </a>{" "}
+                ·{" "}
                 <a href="mailto:notificaciones@barkleyinstituto.cl" style={{ color: NAVY }} className="underline">
-                  notificaciones@barkleyinstituto.cl
+                  Correo directo
                 </a>
               </p>
             </div>
