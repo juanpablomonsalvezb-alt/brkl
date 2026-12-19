@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
-import { ArrowRight, Brain, Check, Compass, Globe, Minus, Trophy } from "lucide-react";
+import { ArrowRight, Brain, Compass, Globe, Trophy } from "lucide-react";
 
 type PerfilId = "deporte" | "neuro" | "viajes" | "paes";
 
@@ -72,52 +72,10 @@ const PERFILES: Record<PerfilId, {
   },
 };
 
-type CriterioId = "validez" | "ritmo" | "familia" | "costo";
-
-const COMPARATIVA: Record<CriterioId, {
-  label: string;
-  filas: { aspecto: string; tradicional: string; barkley: string }[];
-}> = {
-  validez: {
-    label: "Validez MINEDUC",
-    filas: [
-      { aspecto: "Certificación oficial", tradicional: "Colegio con RBD presencial y asistencia mínima.", barkley: "Preparación para Validación de Estudios (Exámenes Libres MINEDUC)." },
-      { aspecto: "Continuidad y PAES", tradicional: "Certificado anual de promoción y NEM.", barkley: "Certificado oficial MINEDUC válido para volver a colegio o rendir PAES." },
-      { aspecto: "Textos escolares", tradicional: "Lista anual de libros y útiles externos.", barkley: "Textos oficiales MINEDUC integrados dentro de Vórtice sin costo extra." },
-    ],
-  },
-  ritmo: {
-    label: "Ritmo y bienestar",
-    filas: [
-      { aspecto: "Jornada diaria", tradicional: "7 a 8 horas fijas + traslados diarios.", barkley: "2 a 3 horas de estudio enfocado en el horario que mejor rinde tu hijo." },
-      { aspecto: "Cuando no entiende", tradicional: "El curso sigue avanzando con vacíos.", barkley: "Sistema Umbral: repite la lección hasta lograr dominio real (70 %+)." },
-      { aspecto: "Entorno emocional", tradicional: "Exposición a ruido, sobrecarga o bullying.", barkley: "Espacio seguro en casa con modo Confort y tutor humano." },
-    ],
-  },
-  familia: {
-    label: "Control familiar",
-    filas: [
-      { aspecto: "Visibilidad del avance", tradicional: "Reuniones de apoderados cada 2 o 3 meses.", barkley: "Portal Familia actualizado por módulo, asignatura y constancia semanal." },
-      { aspecto: "Alertas tempranas", tradicional: "Te enteras cuando ya llegó una mala nota.", barkley: "Seguimiento preventivo para retomar el ritmo antes de acumular atrasos." },
-      { aspecto: "Rol del apoderado", tradicional: "Traslados, materiales y tareas nocturnas.", barkley: "Acompañar la rutina con claridad, sin tener que ser profesor particular." },
-    ],
-  },
-  costo: {
-    label: "Costo y flexibilidad",
-    filas: [
-      { aspecto: "Estructura anual", tradicional: "Matrícula + 10 cuotas + transporte + uniformes.", barkley: "7 cuotas (marzo a septiembre) + octubre gratis + todo el material incluido." },
-      { aspecto: "Si no se adapta", tradicional: "Contratos anuales rígidos difíciles de terminar.", barkley: "Derecho a retracto transparente: solo pagas los días utilizados del mes." },
-      { aspecto: "Pago anticipado", tradicional: "Descuentos poco frecuentes.", barkley: "10 % de descuento directo por pago anual anticipado." },
-    ],
-  },
-};
-
 export function PerfilesFamiliares() {
   const [perfil, setPerfil] = useState<PerfilId>("deporte");
-  const [criterio, setCriterio] = useState<CriterioId>("validez");
   const reducir = useReducedMotion();
   const actual = PERFILES[perfil];
-  const comp = COMPARATIVA[criterio];
 
   return (
     <section
@@ -129,7 +87,7 @@ export function PerfilesFamiliares() {
         borderTop: "1px solid #CFDCEB",
       }}
     >
-      <div style={{ maxWidth: 1180, margin: "0 auto", display: "grid", gap: 64 }}>
+      <div style={{ maxWidth: 1180, margin: "0 auto" }}>
         {/* Bloque 1: Un día en Barkley según tu realidad */}
         <div>
           <div style={{ maxWidth: 680, marginBottom: 28 }}>
@@ -280,101 +238,6 @@ export function PerfilesFamiliares() {
               </div>
             </motion.div>
           </AnimatePresence>
-        </div>
-
-        {/* Bloque 2: Comparativa Sobria Tradicional vs Barkley */}
-        <div id="comparativa">
-          <div className="flex flex-wrap items-end justify-between gap-4 mb-6">
-            <div style={{ maxWidth: 620 }}>
-              <p style={{ margin: "0 0 8px", fontSize: 12.5, fontWeight: 700, letterSpacing: "0.14em", textTransform: "uppercase", color: "#0369A1" }}>Decisión informada</p>
-              <h2
-                style={{
-                  fontFamily: "'Newsreader', Georgia, serif",
-                  fontSize: "clamp(26px, 3.6vw, 38px)",
-                  fontWeight: 500,
-                  color: "#0A192F",
-                  lineHeight: 1.1,
-                  margin: 0,
-                }}
-              >
-                Colegio presencial tradicional vs. Barkley Instituto.
-              </h2>
-            </div>
-            <div className="grid grid-cols-2 gap-2 sm:flex sm:flex-wrap" role="tablist" aria-label="Criterios de comparación">
-              {(Object.keys(COMPARATIVA) as CriterioId[]).map((id) => {
-                const activo = criterio === id;
-                return (
-                  <button
-                    key={id}
-                    type="button"
-                    role="tab"
-                    aria-selected={activo}
-                    onClick={() => setCriterio(id)}
-                    className="rounded-xl sm:rounded-full px-3.5 py-2 text-xs sm:text-sm font-semibold transition-colors"
-                    style={{
-                      border: `1.5px solid ${activo ? "#0A192F" : "#CFDCEB"}`,
-                      background: activo ? "#0A192F" : "#FFFFFF",
-                      color: activo ? "#FFFFFF" : "#0A192F",
-                      cursor: "pointer",
-                      minHeight: 40,
-                    }}
-                  >
-                    {COMPARATIVA[id].label}
-                  </button>
-                );
-              })}
-            </div>
-          </div>
-
-          <div
-            style={{
-              border: "1px solid #CFDCEB",
-              borderRadius: 20,
-              overflow: "hidden",
-              background: "#FFFFFF",
-              boxShadow: "0 10px 28px rgba(10,25,47,0.04)",
-            }}
-          >
-            <div
-              className="hidden md:grid grid-cols-[minmax(0,0.85fr)_minmax(0,1fr)_minmax(0,1.15fr)]"
-              style={{ background: "#0A192F", color: "#FFFFFF", padding: "14px 22px", fontSize: 13, fontWeight: 700, letterSpacing: "0.04em", textTransform: "uppercase" }}
-            >
-              <span>Aspecto</span>
-              <span style={{ color: "#94A3B8" }}>Colegio tradicional</span>
-              <span style={{ color: "#7DD3FC" }}>Barkley Instituto</span>
-            </div>
-            {comp.filas.map((fila, idx) => (
-              <div
-                key={fila.aspecto}
-                className="grid gap-3 md:grid-cols-[minmax(0,0.85fr)_minmax(0,1fr)_minmax(0,1.15fr)] md:gap-6 items-start"
-                style={{
-                  padding: "18px 20px",
-                  borderTop: idx === 0 ? "none" : "1px solid #E9F0F8",
-                  background: idx % 2 === 1 ? "#F8FBFE" : "#FFFFFF",
-                }}
-              >
-                <strong style={{ fontSize: 15.5, color: "#0A192F" }}>{fila.aspecto}</strong>
-                <div>
-                  <span className="md:hidden block text-[11px] font-bold uppercase tracking-wider text-slate-500 mb-1">
-                    Colegio tradicional
-                  </span>
-                  <div style={{ display: "flex", gap: 8, alignItems: "flex-start", fontSize: 14.5, color: "#4A6382" }}>
-                    <Minus size={16} style={{ flexShrink: 0, marginTop: 3, color: "#94A3B8" }} aria-hidden="true" />
-                    <span>{fila.tradicional}</span>
-                  </div>
-                </div>
-                <div className="rounded-xl bg-[#F0F9FF] p-3 md:bg-transparent md:p-0">
-                  <span className="md:hidden block text-[11px] font-bold uppercase tracking-wider text-[#0369A1] mb-1">
-                    Barkley Instituto
-                  </span>
-                  <div style={{ display: "flex", gap: 8, alignItems: "flex-start", fontSize: 14.5, color: "#0A192F", fontWeight: 500 }}>
-                    <Check size={16} style={{ flexShrink: 0, marginTop: 3, color: "#0284C7" }} aria-hidden="true" />
-                    <span>{fila.barkley}</span>
-                  </div>
-                </div>
-              </div>
-            ))}
-          </div>
         </div>
       </div>
     </section>
