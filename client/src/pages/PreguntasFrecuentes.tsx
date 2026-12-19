@@ -9,6 +9,17 @@ import { motion } from "framer-motion";
 import { Search, ShieldCheck, X } from "lucide-react";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { SiteHeader } from "@/components/SiteHeader";
+import { PRECIOS } from "@shared/precios";
+
+const FAQS_RESPALDO: Faq[] = [
+  { id: "fb-1", sortOrder: 1, question: "¿Están reconocidos por el MINEDUC? ¿Cómo funcionan los Exámenes Libres?", answer: "Barkley Instituto no es un colegio presencial con RBD tradicional: somos un programa escolar 100 % asincrónico que prepara a estudiantes de 1.º básico a 4.º medio para la Validación de Estudios (Exámenes Libres) ante el Ministerio de Educación de Chile (MINEDUC)." },
+  { id: "fb-2", sortOrder: 2, question: "¿El certificado oficial sirve para volver a un colegio tradicional o rendir la PAES?", answer: "Sí. Al aprobar la Validación de Estudios, el MINEDUC emite el certificado oficial de promoción y la Licencia de Enseñanza Media, totalmente válidos para reintegrarse a un colegio presencial, rendir la PAES e ingresar a la educación superior." },
+  { id: "fb-3", sortOrder: 3, question: "¿Qué pasa con el NEM en Enseñanza Media (1.º a 4.º medio)?", answer: "En Exámenes Libres el certificado oficial consigna las calificaciones obtenidas en la evaluación ministerial, que constituyen la base de tu NEM. En 3.º y 4.º medio, Barkley integra además la Ruta PAES." },
+  { id: "fb-4", sortOrder: 4, question: "Si no hay clases en vivo, ¿qué hace mi hijo cuando no entiende una materia?", answer: "Dentro de Vórtice cuenta con videos breves, guías paso a paso, podcast de repaso, textos oficiales MINEDUC, un Tutor IA pedagógico disponible 24/7 y acompañamiento humano de un tutor asignado." },
+  { id: "fb-5", sortOrder: 5, question: "¿Sirve para estudiantes con TDAH, TEA, ansiedad escolar o deportistas?", answer: "Sí. Al ser 100 % asincrónico, permite estudiar en bloques cortos, sin sobrecarga sensorial ni horarios rígidos, con modo Confort, Alto Contraste y lectura en audio." },
+  { id: "fb-6", sortOrder: 6, question: "¿Cómo puedo monitorear como apoderado si realmente está estudiando?", answer: "A través de Portal Familia ves su constancia semanal, el porcentaje de dominio por asignatura y las alertas preventivas del tutor, sin tener que adivinar ni perseguirlo." },
+  { id: "fb-7", sortOrder: 7, question: "¿Cuál es el valor anual y cómo funciona el derecho a retracto?", answer: `El programa escolar tiene un arancel regular de ${PRECIOS.escolarAnualLista} en 7 cuotas de ${PRECIOS.escolar} (marzo a septiembre, octubre gratis) o pago anual anticipado de ${PRECIOS.escolarAnual} (${PRECIOS.descuentoAnual} de descuento). Cuenta con derecho a retracto transparente: solo se cobran los días utilizados del mes.` },
+];
 
 const NAVY = "#0A192F";
 const ICE = "#F5F8FC";
@@ -69,7 +80,8 @@ function useDocumentMeta() {
 
 export default function PreguntasFrecuentes() {
   useDocumentMeta();
-  const { data: faqs } = useQuery<Faq[]>({ queryKey: ["/api/faqs"], staleTime: 5 * 60 * 1000 });
+  const { data: faqsApi, isError } = useQuery<Faq[]>({ queryKey: ["/api/faqs"], staleTime: 5 * 60 * 1000, retry: 1 });
+  const faqs = faqsApi && faqsApi.length > 0 ? faqsApi : isError ? FAQS_RESPALDO : undefined;
   const [busqueda, setBusqueda] = useState("");
   const [filtro, setFiltro] = useState("todas");
 

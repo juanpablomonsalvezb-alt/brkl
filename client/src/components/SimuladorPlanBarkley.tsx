@@ -78,7 +78,7 @@ export function SimuladorPlanBarkley() {
     >
       <div style={{ maxWidth: 1180, margin: "0 auto" }}>
         <div style={{ maxWidth: 680, marginBottom: 32 }}>
-          <p className="bi-label" style={{ marginBottom: 10 }}>Transparencia total · Simulador 2027</p>
+          <p style={{ margin: "0 0 10px", fontSize: 12.5, fontWeight: 700, letterSpacing: "0.14em", textTransform: "uppercase", color: "#0369A1" }}>Transparencia total · Simulador 2027</p>
           <h2
             id="sim-titulo"
             style={{
@@ -326,8 +326,8 @@ export function SimuladorPlanBarkley() {
             <div>
               <a
                 href="/admision#inscripcion"
-                className="inline-flex w-full items-center justify-center gap-2 rounded-full px-6 py-3.5 text-[15px] font-bold text-white transition-transform hover:-translate-y-0.5 active:scale-[0.98]"
-                style={{ background: "#0284C7", textDecoration: "none", boxShadow: "0 8px 22px rgba(2,132,199,0.35)" }}
+                className="inline-flex w-full items-center justify-center gap-2 rounded-full px-6 py-3.5 text-[15px] font-bold transition-transform hover:-translate-y-0.5 active:scale-[0.98]"
+                style={{ background: "#0284C7", color: "#FFFFFF", textDecoration: "none", boxShadow: "0 8px 22px rgba(2,132,199,0.35)" }}
               >
                 Postular Admisión 2027 <ArrowRight size={17} />
               </a>

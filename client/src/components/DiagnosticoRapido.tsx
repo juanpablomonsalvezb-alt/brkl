@@ -86,7 +86,7 @@ export function DiagnosticoRapido() {
     >
       <div style={{ maxWidth: 880, margin: "0 auto" }}>
         <div style={{ textAlign: "center", marginBottom: 28 }}>
-          <p className="bi-label" style={{ marginBottom: 10 }}>Orientación en 30 segundos</p>
+          <p style={{ margin: "0 0 10px", fontSize: 12.5, fontWeight: 700, letterSpacing: "0.14em", textTransform: "uppercase", color: "#0369A1" }}>Orientación en 30 segundos</p>
           <h2
             id="diag-titulo"
             style={{
@@ -200,15 +200,15 @@ export function DiagnosticoRapido() {
                 <div className="flex flex-wrap items-center gap-3">
                   <a
                     href="/vortice/demo"
-                    className="inline-flex items-center gap-2 rounded-full px-6 py-3 text-sm font-bold text-white"
-                    style={{ background: "#0A192F", textDecoration: "none" }}
+                    className="inline-flex items-center gap-2 rounded-full px-6 py-3 text-sm font-bold"
+                    style={{ background: "#0A192F", color: "#FFFFFF", textDecoration: "none" }}
                   >
                     Probar Vórtice ahora <ArrowRight size={16} />
                   </a>
                   <a
                     href="/admision#inscripcion"
-                    className="inline-flex items-center gap-2 rounded-full px-6 py-3 text-sm font-bold text-white"
-                    style={{ background: "#0284C7", textDecoration: "none" }}
+                    className="inline-flex items-center gap-2 rounded-full px-6 py-3 text-sm font-bold"
+                    style={{ background: "#0284C7", color: "#FFFFFF", textDecoration: "none" }}
                   >
                     Postular Admisión 2027 <ArrowRight size={16} />
                   </a>

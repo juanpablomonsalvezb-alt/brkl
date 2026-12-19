@@ -133,7 +133,7 @@ export function PerfilesFamiliares() {
         {/* Bloque 1: Un día en Barkley según tu realidad */}
         <div>
           <div style={{ maxWidth: 680, marginBottom: 28 }}>
-            <p className="bi-label" style={{ marginBottom: 10 }}>Personalizado a tu casa</p>
+            <p style={{ margin: "0 0 10px", fontSize: 12.5, fontWeight: 700, letterSpacing: "0.14em", textTransform: "uppercase", color: "#0369A1" }}>Personalizado a tu casa</p>
             <h2
               id="perfiles-titulo"
               style={{
@@ -285,7 +285,7 @@ export function PerfilesFamiliares() {
         <div id="comparativa">
           <div className="flex flex-wrap items-end justify-between gap-4 mb-6">
             <div style={{ maxWidth: 620 }}>
-              <p className="bi-label" style={{ marginBottom: 8 }}>Decisión informada</p>
+              <p style={{ margin: "0 0 8px", fontSize: 12.5, fontWeight: 700, letterSpacing: "0.14em", textTransform: "uppercase", color: "#0369A1" }}>Decisión informada</p>
               <h2
                 style={{
                   fontFamily: "'Newsreader', Georgia, serif",
