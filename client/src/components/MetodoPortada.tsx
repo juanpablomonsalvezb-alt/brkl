@@ -86,21 +86,21 @@ function EscenaMetodo({ pilar, activo }: { pilar: (typeof pilares)[number]; acti
   const animar = !reducir && !pausado;
 
   return (
-    <figure className="bk-escena" data-pausado={pausado ? "true" : undefined} data-activo={activo ? "true" : undefined}>
+    <figure className="bk-met-escena" data-pausado={pausado ? "true" : undefined} data-activo={activo ? "true" : undefined}>
       <img
-        className={`bk-escena-img${animar ? " bk-escena-mov" : ""}`}
+        className={`bk-met-escena-img${animar ? " bk-met-escena-mov" : ""}`}
         src={pilar.img}
         alt={pilar.alt}
         loading="lazy"
         decoding="async"
       />
-      <div className="bk-escena-velo" aria-hidden="true" />
-      <div className="bk-escena-brillo" aria-hidden="true" />
+      <div className="bk-met-escena-velo" aria-hidden="true" />
+      <div className="bk-met-escena-brillo" aria-hidden="true" />
 
       {!reducir && (
         <button
           type="button"
-          className="bk-escena-toggle"
+          className="bk-met-escena-toggle"
           onClick={() => setPausado((p) => !p)}
           aria-label={pausado ? `Reanudar movimiento de ${pilar.name}` : `Pausar movimiento de ${pilar.name}`}
         >
@@ -108,7 +108,7 @@ function EscenaMetodo({ pilar, activo }: { pilar: (typeof pilares)[number]; acti
         </button>
       )}
 
-      <figcaption className="bk-escena-hud">
+      <figcaption className="bk-met-escena-hud">
         <div className="bk-hud-top">
           <span className="bk-hud-badge">
             <i className="bk-hud-dot" aria-hidden="true" />

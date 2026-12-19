@@ -16,20 +16,20 @@
 .bk-metodo-copy a:hover {color:#0369A1;gap:11px}
 
 /* Escena fotográfica cinematográfica + Ken Burns + HUD cristal */
-.bk-escena {position:absolute;inset:0;margin:0;overflow:hidden;background:#0A192F}
-.bk-escena-img {position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.03);will-change:transform}
-.bk-escena-mov {animation:bk-ken-burns 18s ease-in-out infinite alternate}
+.bk-met-escena {position:absolute;inset:0;width:100%;height:100%;margin:0;overflow:hidden;background:#0A192F}
+.bk-met-escena-img {position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.03);will-change:transform}
+.bk-met-escena-mov {animation:bk-ken-burns 18s ease-in-out infinite alternate}
 @keyframes bk-ken-burns {
   0% { transform: scale(1.02) translate3d(0%, 0%, 0); }
   50% { transform: scale(1.09) translate3d(-1.4%, -0.8%, 0); }
   100% { transform: scale(1.05) translate3d(1.2%, -1.2%, 0); }
 }
-.bk-escena-velo {position:absolute;inset:0;background:linear-gradient(180deg, rgba(10,25,47,0.12) 0%, rgba(10,25,47,0.08) 42%, rgba(10,25,47,0.78) 100%);pointer-events:none}
-.bk-escena-brillo {position:absolute;inset:0;background:radial-gradient(circle at 82% 18%, rgba(56,189,248,0.22), transparent 46%);mix-blend-mode:screen;pointer-events:none}
-.bk-escena-toggle {position:absolute;top:14px;right:14px;z-index:4;width:34px;height:34px;border-radius:999px;border:1px solid rgba(255,255,255,0.28);background:rgba(10,25,47,0.52);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);color:#FFFFFF;display:grid;place-items:center;cursor:pointer;transition:background .16s ease,transform .16s ease}
-.bk-escena-toggle:hover {background:rgba(10,25,47,0.78);transform:scale(1.06)}
+.bk-met-escena-velo {position:absolute;inset:0;background:linear-gradient(180deg, rgba(10,25,47,0.12) 0%, rgba(10,25,47,0.08) 42%, rgba(10,25,47,0.78) 100%);pointer-events:none}
+.bk-met-escena-brillo {position:absolute;inset:0;background:radial-gradient(circle at 82% 18%, rgba(56,189,248,0.22), transparent 46%);mix-blend-mode:screen;pointer-events:none}
+.bk-met-escena-toggle {position:absolute;top:14px;right:14px;z-index:4;width:34px;height:34px;border-radius:999px;border:1px solid rgba(255,255,255,0.28);background:rgba(10,25,47,0.52);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);color:#FFFFFF;display:grid;place-items:center;cursor:pointer;transition:background .16s ease,transform .16s ease}
+.bk-met-escena-toggle:hover {background:rgba(10,25,47,0.78);transform:scale(1.06)}
 
-.bk-escena-hud {position:absolute;left:16px;right:16px;bottom:16px;z-index:3;padding:14px 16px;border-radius:14px;background:rgba(10,25,47,0.68);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid rgba(186,230,253,0.24);box-shadow:0 12px 30px rgba(0,0,0,0.28);color:#FFFFFF;display:grid;gap:8px}
+.bk-met-escena-hud {position:absolute;left:16px;right:16px;bottom:16px;z-index:3;padding:14px 16px;border-radius:14px;background:rgba(10,25,47,0.68);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid rgba(186,230,253,0.24);box-shadow:0 12px 30px rgba(0,0,0,0.28);color:#FFFFFF;display:grid;gap:8px}
 .bk-hud-top {display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px}
 .bk-hud-badge {display:inline-flex;align-items:center;gap:7px;font:700 11.5px/1 system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#BAE6FD}
 .bk-hud-dot {width:7px;height:7px;border-radius:50%;background:#38BDF8;box-shadow:0 0 10px #38BDF8;animation:bk-pulso 2.2s ease-in-out infinite}
@@ -40,8 +40,8 @@
 .bk-hud-nota {margin:0;font:500 12.5px/1.4 system-ui,sans-serif;color:rgba(241,245,249,0.88)}
 
 @media(prefers-reduced-motion:reduce){
-  .bk-escena-mov,.bk-hud-dot{animation:none}
-  .bk-escena-toggle{display:none}
+  .bk-met-escena-mov,.bk-hud-dot{animation:none}
+  .bk-met-escena-toggle{display:none}
 }
 
 /* Cabecera con contador y paginador */
@@ -81,5 +81,5 @@
 @media(max-width:700px){
   .bk-metodo-d .bk-metodo-copy{padding:22px 20px 26px}
   .bk-metodo h3{font-size:1.85rem}
-  .bk-escena-hud{left:12px;right:12px;bottom:12px;padding:12px 14px}
+  .bk-met-escena-hud{left:12px;right:12px;bottom:12px;padding:12px 14px}
 }
