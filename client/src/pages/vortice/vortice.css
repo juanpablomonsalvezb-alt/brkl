@@ -49,7 +49,7 @@
   font-weight: 500;
   letter-spacing: 0.28em;
   margin-top: 6px;
-  color: var(--vx-clay);
+  color: var(--vx-primary);
 }
 .vx-nav { display: grid; gap: 3px; }
 .vx-nav a {
