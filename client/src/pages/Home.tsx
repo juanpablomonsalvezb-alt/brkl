@@ -552,121 +552,6 @@ function InscripcionForm() {
   );
 }
 
-// Micro-feedback lúdico de un clic: la única señal de interés real que teníamos
-// antes eran las visitas (número frío, sin decir si a la gente le sirvió lo que
-// vio). Aparece tras un tiempo en página o al detectar intención de salida
-// (mouse hacia la barra del navegador) — nunca modal invasivo, se puede
-// ignorar sin fricción, y no vuelve a aparecer en la misma sesión.
-const REACCION_CAJA: React.CSSProperties = { position: "fixed", left: 20, bottom: "calc(20px + var(--cta-bar, 0px))", zIndex: 30, background: "#fff", borderRadius: 18, padding: "18px 20px", boxShadow: "0 12px 40px rgba(0,20,60,0.18)", maxWidth: 280, border: "1px solid #eef0f3" };
-
-function useReaccion() {
-  const [yaMostrada] = useState(() => {
-    try { return !!sessionStorage.getItem("bk_reaccion_shown"); } catch { return false; }
-  });
-  const [answered, setAnswered] = useState(false);
-  const [cerrada, setCerrada] = useState(false);
-  const react = (liked: boolean) => {
-    medir(liked ? "reaccion_like" : "reaccion_dislike");
-    setAnswered(true);
-    try { sessionStorage.setItem("bk_reaccion_shown", "1"); } catch { /* sin storage */ }
-  };
-  const dismiss = () => {
-    try { sessionStorage.setItem("bk_reaccion_shown", "1"); } catch { /* sin storage */ }
-    setCerrada(true);
-  };
-  return { yaMostrada, answered, cerrada, react, dismiss };
-}
-
-function ReaccionContenido({ answered, react, dismiss }: { answered: boolean; react: (liked: boolean) => void; dismiss: () => void }) {
-  return !answered ? (
-            <>
-              <button aria-label="Cerrar" onClick={dismiss} style={{ position: "absolute", top: 8, right: 10, background: "none", border: "none", cursor: "pointer", fontSize: 15, color: "#c5c5c5", lineHeight: 1 }}>✕</button>
-              <p style={{ fontSize: 14.5, fontWeight: 600, color: NAVY, margin: "0 0 14px", paddingRight: 14 }}>¿Te sirvió lo que viste?</p>
-              <div style={{ display: "flex", gap: 10 }}>
-                <button onClick={() => react(true)} style={{ flex: 1, display: "flex", flexDirection: "column", alignItems: "center", gap: 4, background: "#f5f5f5", border: "none", borderRadius: 12, padding: "12px 8px", cursor: "pointer", fontFamily: FONT, transition: "transform 0.15s ease, background 0.15s ease" }}
-                  onMouseEnter={e => { e.currentTarget.style.background = "#eafaf0"; e.currentTarget.style.transform = "scale(1.05)"; }}
-                  onMouseLeave={e => { e.currentTarget.style.background = "#f5f5f5"; e.currentTarget.style.transform = "scale(1)"; }}>
-                  <span style={{ fontSize: 26 }}>😊</span>
-                  <span style={{ fontSize: 12, fontWeight: 600, color: "#3a3a3a" }}>Sí, me sirvió</span>
-                </button>
-                <button onClick={() => react(false)} style={{ flex: 1, display: "flex", flexDirection: "column", alignItems: "center", gap: 4, background: "#f5f5f5", border: "none", borderRadius: 12, padding: "12px 8px", cursor: "pointer", fontFamily: FONT, transition: "transform 0.15s ease, background 0.15s ease" }}
-                  onMouseEnter={e => { e.currentTarget.style.background = "#fdf0ef"; e.currentTarget.style.transform = "scale(1.05)"; }}
-                  onMouseLeave={e => { e.currentTarget.style.background = "#f5f5f5"; e.currentTarget.style.transform = "scale(1)"; }}>
-                  <span style={{ fontSize: 26 }}>😐</span>
-                  <span style={{ fontSize: 12, fontWeight: 600, color: "#3a3a3a" }}>No mucho</span>
-                </button>
-              </div>
-            </>
-) : (
-    <p style={{ fontSize: 14, fontWeight: 600, color: NAVY, margin: 0, textAlign: "center", padding: "6px 0" }}>Gracias 💛</p>
-  );
-}
-
-// Escritorio: tarjeta flotante tras 25 s o intención de salida.
-// Móvil: nunca flota (competía con la barra de reserva y el chat por el
-// tercio inferior de la pantalla); ReaccionEnLinea la muestra dentro de la página.
-function ReactionWidget() {
-  const { yaMostrada, answered, cerrada, react, dismiss } = useReaccion();
-  const [visible, setVisible] = useState(false);
-  const shownRef = useRef(false);
-
-  useEffect(() => {
-    if (yaMostrada || window.matchMedia("(max-width: 767px)").matches) return;
-
-    const show = () => {
-      if (shownRef.current) return;
-      shownRef.current = true;
-      setVisible(true);
-    };
-
-    const timer = setTimeout(show, 25000);
-
-    const onExitIntent = (e: MouseEvent) => {
-      if (e.clientY <= 0) show();
-    };
-    document.addEventListener("mouseleave", onExitIntent);
-
-    return () => {
-      clearTimeout(timer);
-      document.removeEventListener("mouseleave", onExitIntent);
-    };
-  }, [yaMostrada]);
-
-  useEffect(() => {
-    if (!answered) return;
-    const t = setTimeout(() => setVisible(false), 1400);
-    return () => clearTimeout(t);
-  }, [answered]);
-
-  return (
-    <AnimatePresence>
-      {visible && !cerrada && (
-        <motion.div
-          initial={{ opacity: 0, y: 20, scale: 0.95 }}
-          animate={{ opacity: 1, y: 0, scale: 1 }}
-          exit={{ opacity: 0, y: 20, scale: 0.95 }}
-          transition={{ duration: 0.3, ease: [0.22, 1, 0.36, 1] }}
-          style={REACCION_CAJA}
-        >
-          <ReaccionContenido answered={answered} react={react} dismiss={dismiss} />
-        </motion.div>
-      )}
-    </AnimatePresence>
-  );
-}
-
-function ReaccionEnLinea() {
-  const { yaMostrada, answered, cerrada, react, dismiss } = useReaccion();
-  if (yaMostrada || cerrada) return null;
-  return (
-    <div className="md:hidden" style={{ padding: "8px 16px 40px", display: "flex", justifyContent: "center" }}>
-      <div style={{ ...REACCION_CAJA, position: "relative", left: "auto", bottom: "auto", maxWidth: 360, width: "100%" }}>
-        <ReaccionContenido answered={answered} react={react} dismiss={dismiss} />
-      </div>
-    </div>
-  );
-}
-
 const METODO_HERRAMIENTAS = [
   {
     id: "vortice" as const,
@@ -1187,12 +1072,11 @@ export default function Home() {
       {ruta === "/admision" && <main>
       <BloqueValor />
       <AdmisionSection anchorId="inscripcion" />
-      <ReaccionEnLinea />
       </main>}
       <footer style={{ backgroundColor: "#0A192F", color: "#fff", padding: "64px 24px 48px", borderTop: "1px solid rgba(255,255,255,0.14)" }}>
         <div style={{ maxWidth: 1280, margin: "0 auto", display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(210px, 1fr))", gap: 36, position: "relative" }}>
           <div>
-            <p style={{ fontFamily: SERIF, fontSize: 22, fontWeight: 600, margin: "0 0 8px", letterSpacing: "-0.02em" }}>Barkley Online</p>
+            <p style={{ fontFamily: SERIF, fontSize: 22, fontWeight: 600, margin: "0 0 8px", letterSpacing: "-0.02em" }}>Barkley Instituto</p>
             <p style={{ fontSize: 14, margin: 0, lineHeight: 1.7, color: "rgba(232,220,201,0.84)" }}>Colegio 100 % asincrónico · Chile. De 1.º básico a 4.º medio.</p>
             <div style={{ display: "flex", gap: 10, marginTop: 18 }}>
               <a href={INSTAGRAM_URL} target="_blank" rel="me noreferrer" aria-label="Instagram de Barkley Online" style={{ color: "#fff", width: 38, height: 38, borderRadius: 10, border: "1px solid rgba(232,220,201,0.24)", background: "rgba(255,255,255,0.05)", display: "flex", alignItems: "center", justifyContent: "center" }}>
