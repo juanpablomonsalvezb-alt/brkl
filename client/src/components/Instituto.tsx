@@ -10,6 +10,7 @@ import { PlataformaPortada } from "./PlataformaPortada";
 import { PerfilesFamiliares } from "./PerfilesFamiliares";
 import { SimuladorPlanBarkley } from "./SimuladorPlanBarkley";
 import { DiagnosticoRapido } from "./DiagnosticoRapido";
+import { TransicionModulo } from "./TransicionModulo";
 
 const secciones = [
   ["/colegio", "El colegio", "Cómo se estudia en Barkley", "Barkley es un colegio 100 % asincrónico. No hay clases en vivo. Cada estudiante organiza su horario, revisa las lecciones y practica con el apoyo de un tutor."],
@@ -190,15 +191,16 @@ export function InicioInstituto({medir}:{medir:(evento:AccionPortada)=>void}){
       </section>
     </div>
 
-    <PlataformaPortada medir={medir} />
-    <PerfilesFamiliares />
+    <TransicionModulo><PlataformaPortada medir={medir} /></TransicionModulo>
+    <TransicionModulo><PerfilesFamiliares /></TransicionModulo>
     <MetodoPortada />
-    <SimuladorPlanBarkley />
-    <BloqueValor />
-    <RutaPaesPortada />
-    <DiagnosticoRapido />
+    <TransicionModulo><SimuladorPlanBarkley /></TransicionModulo>
+    <TransicionModulo><BloqueValor /></TransicionModulo>
+    <TransicionModulo><RutaPaesPortada /></TransicionModulo>
+    <TransicionModulo><DiagnosticoRapido /></TransicionModulo>
 
     {/* Cierre fotográfico inmersivo con tarjetas de vidrio translúcido */}
+    <TransicionModulo>
     <section className="bi-cierre-sec" aria-labelledby="bi-cierre-titulo">
       <div className="bi-wrap">
         <div className="bi-cierre">
@@ -218,5 +220,6 @@ export function InicioInstituto({medir}:{medir:(evento:AccionPortada)=>void}){
         </div>
       </div>
     </section>
+    </TransicionModulo>
   </main>;
 }
