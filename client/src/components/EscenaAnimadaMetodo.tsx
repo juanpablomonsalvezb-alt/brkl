@@ -1,344 +1,186 @@
-import { useState } from "react";
-import { motion, useReducedMotion } from "framer-motion";
-import { Pause, Play } from "lucide-react";
+import { useEffect, useRef, useState } from "react";
+import {
+  BookOpen,
+  CheckCircle2,
+  Compass,
+  FileText,
+  Headphones,
+  Image as ImageIcon,
+  Lock,
+  PlayCircle,
+  Sparkles,
+  Unlock,
+  Users,
+} from "lucide-react";
+import { AnimatedBeam } from "@/components/magicui/animated-beam";
+import { AnimatedCircularProgressBar } from "@/components/magicui/animated-circular-progress-bar";
+import { AnimatedList } from "@/components/magicui/animated-list";
+import { BorderBeam } from "@/components/magicui/border-beam";
+import { OrbitingCircles } from "@/components/magicui/orbiting-circles";
+import { Ripple } from "@/components/magicui/ripple";
 
 export type PilarMetodoId = "asincrono" | "brujula" | "together" | "vortice" | "umbral";
 
 const SUBTITULOS: Record<PilarMetodoId, string> = {
-  asincrono: "Estudia a tu hora · Mañana, tarde o noche",
-  brujula: "Dirección clara cada semana",
-  together: "Acompañado · En silencio y foco",
-  vortice: "Todos los recursos en un solo centro",
+  asincrono: "Tu horario, sin clases en vivo",
+  brujula: "Conexión clara de toda tu semana",
+  together: "Foco compartido en silencio",
+  vortice: "Todos los recursos orbitando un solo centro",
   umbral: "70 % de dominio abre el siguiente paso",
 };
 
-/* ─── 01 · ASINCRÓNICO: Arco del día (mañana → tarde → noche) ─── */
-function IconoAsincrono({ animar }: { animar: boolean }) {
+/* ─── 01 · ASINCRÓNICO: Magic UI AnimatedList + BorderBeam ─── */
+const MOMENTOS = [
+  { hora: "09:00", titulo: "Ciencias · La célula", meta: "25 min · En casa" },
+  { hora: "11:30", titulo: "Entrenamiento / Pausa", meta: "Sin inasistencias" },
+  { hora: "16:00", titulo: "Matemática · Bloque 2", meta: "30 min · A tu ritmo" },
+  { hora: "18:15", titulo: "Podcast de repaso", meta: "5 min · Sin pantalla" },
+];
+
+function EscenaAsincrono() {
   return (
-    <svg className="bka-svg" viewBox="0 0 320 210" aria-hidden="true">
-      <defs>
-        <linearGradient id="g-arco" x1="0%" y1="0%" x2="100%" y2="0%">
-          <stop offset="0%" stopColor="#38BDF8" stopOpacity="0.25" />
-          <stop offset="50%" stopColor="#38BDF8" stopOpacity="1" />
-          <stop offset="100%" stopColor="#0284C7" stopOpacity="0.3" />
-        </linearGradient>
-        <radialGradient id="g-sol" cx="50%" cy="50%" r="50%">
-          <stop offset="0%" stopColor="#FFFFFF" />
-          <stop offset="45%" stopColor="#38BDF8" />
-          <stop offset="100%" stopColor="#0284C7" stopOpacity="0" />
-        </radialGradient>
-      </defs>
-
-      {/* Horizonte */}
-      <line x1="28" y1="162" x2="292" y2="162" stroke="rgba(186,230,253,0.22)" strokeWidth="1.5" />
-
-      {/* Arco guía */}
-      <path
-        d="M 46 162 A 114 114 0 0 1 274 162"
-        fill="none"
-        stroke="rgba(186,230,253,0.14)"
-        strokeWidth="2.5"
-        strokeDasharray="4 6"
-      />
-
-      {/* Arco luminoso que se traza */}
-      <motion.path
-        d="M 46 162 A 114 114 0 0 1 274 162"
-        fill="none"
-        stroke="url(#g-arco)"
-        strokeWidth="3.5"
-        strokeLinecap="round"
-        initial={{ pathLength: 0.15 }}
-        animate={animar ? { pathLength: [0.15, 0.52, 0.96, 0.15] } : { pathLength: 0.72 }}
-        transition={{ duration: 7, repeat: Infinity, ease: "easeInOut" }}
-      />
-
-      {/* 3 momentos elegibles del día */}
-      {[
-        { cx: 74, cy: 96, t: "AM" },
-        { cx: 160, cy: 48, t: "PM" },
-        { cx: 246, cy: 96, t: "TARDE" },
-      ].map((p, i) => (
-        <g key={p.t}>
-          <motion.circle
-            cx={p.cx}
-            cy={p.cy}
-            r="16"
-            fill="rgba(56,189,248,0.14)"
-            animate={animar ? { scale: [0.85, 1.25, 0.85], opacity: [0.25, 0.75, 0.25] } : undefined}
-            transition={{ duration: 3.5, delay: i * 1.1, repeat: Infinity, ease: "easeInOut" }}
-            style={{ transformOrigin: `${p.cx}px ${p.cy}px` }}
-          />
-          <circle cx={p.cx} cy={p.cy} r="5.5" fill="#E0F2FE" stroke="#0284C7" strokeWidth="2" />
-        </g>
-      ))}
-
-      {/* Orbe de luz que recorre el día */}
-      <motion.g
-        animate={animar ? { rotate: [-62, 0, 62, -62] } : { rotate: 0 }}
-        transition={{ duration: 7, repeat: Infinity, ease: "easeInOut" }}
-        style={{ transformOrigin: "160px 162px" }}
-      >
-        <circle cx="160" cy="48" r="22" fill="url(#g-sol)" opacity="0.7" />
-        <circle cx="160" cy="48" r="6.5" fill="#FFFFFF" />
-      </motion.g>
-    </svg>
+    <div className="bkm-wrap bkm-list-wrap">
+      <div className="bkm-list-shell">
+        <AnimatedList delay={1700} className="gap-2.5">
+          {MOMENTOS.map((m) => (
+            <div key={m.hora} className="bkm-list-item">
+              <span className="bkm-list-time">{m.hora}</span>
+              <div className="bkm-list-text">
+                <strong>{m.titulo}</strong>
+                <small>{m.meta}</small>
+              </div>
+              <CheckCircle2 size={16} color="#38BDF8" style={{ flexShrink: 0 }} />
+            </div>
+          ))}
+        </AnimatedList>
+      </div>
+      <BorderBeam size={110} duration={7} colorFrom="#38BDF8" colorTo="#0284C7" borderWidth={1.5} />
+    </div>
   );
 }
 
-/* ─── 02 · BRÚJULA™: Aguja magnética encontrando el norte ─── */
-function IconoBrujula({ animar }: { animar: boolean }) {
+/* ─── 02 · BRÚJULA™: Magic UI AnimatedBeam ─── */
+function EscenaBrujula() {
+  const contRef = useRef<HTMLDivElement>(null);
+  const centroRef = useRef<HTMLDivElement>(null);
+  const lunRef = useRef<HTMLDivElement>(null);
+  const marRef = useRef<HTMLDivElement>(null);
+  const mieRef = useRef<HTMLDivElement>(null);
+  const jueRef = useRef<HTMLDivElement>(null);
+  const vieRef = useRef<HTMLDivElement>(null);
+
   return (
-    <svg className="bka-svg" viewBox="0 0 260 220" aria-hidden="true">
-      <defs>
-        <linearGradient id="g-aguja" x1="0%" y1="0%" x2="0%" y2="100%">
-          <stop offset="0%" stopColor="#38BDF8" />
-          <stop offset="100%" stopColor="#0284C7" />
-        </linearGradient>
-      </defs>
+    <div ref={contRef} className="bkm-wrap bkm-beam-wrap">
+      <div className="bkm-beam-col">
+        <div ref={lunRef} className="bkm-node">Lun</div>
+        <div ref={marRef} className="bkm-node">Mar</div>
+        <div ref={mieRef} className="bkm-node">Mié</div>
+      </div>
 
-      {/* Halo exterior respirando */}
-      <motion.circle
-        cx="130"
-        cy="110"
-        r="86"
-        fill="none"
-        stroke="rgba(56,189,248,0.22)"
-        strokeWidth="1.5"
-        animate={animar ? { scale: [0.96, 1.04, 0.96], opacity: [0.25, 0.65, 0.25] } : undefined}
-        transition={{ duration: 4.5, repeat: Infinity, ease: "easeInOut" }}
-        style={{ transformOrigin: "130px 110px" }}
-      />
+      <div ref={centroRef} className="bkm-node-center" aria-label="Brújula">
+        <Compass size={26} color="#38BDF8" />
+      </div>
 
-      {/* Dial de precisión */}
-      <circle cx="130" cy="110" r="72" fill="rgba(15,35,66,0.72)" stroke="rgba(186,230,253,0.3)" strokeWidth="1.8" />
-      <circle cx="130" cy="110" r="56" fill="none" stroke="rgba(186,230,253,0.14)" strokeWidth="1" strokeDasharray="3 5" />
+      <div className="bkm-beam-col">
+        <div ref={jueRef} className="bkm-node">Jue</div>
+        <div ref={vieRef} className="bkm-node bkm-node-ok">Vie ✓</div>
+      </div>
 
-      {/* Puntos cardinales limpios */}
-      <circle cx="130" cy="46" r="3.5" fill="#38BDF8" />
-      <circle cx="130" cy="174" r="2" fill="rgba(186,230,253,0.4)" />
-      <circle cx="66" cy="110" r="2" fill="rgba(186,230,253,0.4)" />
-      <circle cx="194" cy="110" r="2" fill="rgba(186,230,253,0.4)" />
-
-      {/* Aguja magnética: oscila suavemente y fija el rumbo al Norte */}
-      <motion.g
-        animate={animar ? { rotate: [-42, 16, -6, 0, 0, 28, -42] } : { rotate: 0 }}
-        transition={{ duration: 6.5, repeat: Infinity, ease: "easeInOut" }}
-        style={{ transformOrigin: "130px 110px" }}
-      >
-        <polygon points="130,54 139,110 130,104 121,110" fill="url(#g-aguja)" />
-        <polygon points="130,166 138,110 130,116 122,110" fill="rgba(203,213,225,0.35)" />
-        <circle cx="130" cy="110" r="6" fill="#FFFFFF" stroke="#0284C7" strokeWidth="2.5" />
-      </motion.g>
-    </svg>
+      <AnimatedBeam containerRef={contRef} fromRef={lunRef} toRef={centroRef} curvature={-35} duration={3.2} gradientStartColor="#38BDF8" gradientStopColor="#0284C7" pathColor="rgba(186,230,253,0.22)" />
+      <AnimatedBeam containerRef={contRef} fromRef={marRef} toRef={centroRef} curvature={0} duration={3.6} delay={0.4} gradientStartColor="#38BDF8" gradientStopColor="#0284C7" pathColor="rgba(186,230,253,0.22)" />
+      <AnimatedBeam containerRef={contRef} fromRef={mieRef} toRef={centroRef} curvature={35} duration={3.4} delay={0.8} gradientStartColor="#38BDF8" gradientStopColor="#0284C7" pathColor="rgba(186,230,253,0.22)" />
+      <AnimatedBeam containerRef={contRef} fromRef={centroRef} toRef={jueRef} curvature={-28} duration={3.2} delay={0.6} gradientStartColor="#38BDF8" gradientStopColor="#0284C7" pathColor="rgba(186,230,253,0.22)" />
+      <AnimatedBeam containerRef={contRef} fromRef={centroRef} toRef={vieRef} curvature={28} duration={3.5} delay={1.0} gradientStartColor="#38BDF8" gradientStopColor="#0284C7" pathColor="rgba(186,230,253,0.22)" />
+    </div>
   );
 }
 
-/* ─── 03 · TOGETHER™: Presencias serenas en armonía ─── */
-function IconoTogether({ animar }: { animar: boolean }) {
-  const nodos = [
-    { x: 130, y: 42 },
-    { x: 196, y: 84 },
-    { x: 172, y: 160 },
-    { x: 88, y: 160 },
-    { x: 64, y: 84 },
-  ];
-
+/* ─── 03 · TOGETHER™: Magic UI Ripple ─── */
+function EscenaTogether() {
   return (
-    <svg className="bka-svg" viewBox="0 0 260 210" aria-hidden="true">
-      {/* Anillo de conexión serena */}
-      <circle cx="130" cy="108" r="66" fill="none" stroke="rgba(186,230,253,0.16)" strokeWidth="1.5" />
-
-      {/* Ondas de foco desde el centro */}
-      {[0, 1].map((i) => (
-        <motion.circle
-          key={i}
-          cx="130"
-          cy="108"
-          r="24"
-          fill="none"
-          stroke="rgba(56,189,248,0.42)"
-          strokeWidth="1.5"
-          animate={animar ? { scale: [0.8, 2.7], opacity: [0.65, 0] } : undefined}
-          transition={{ duration: 4.2, delay: i * 2.1, repeat: Infinity, ease: "easeOut" }}
-          style={{ transformOrigin: "130px 108px" }}
-        />
-      ))}
-
-      {/* Líneas sutiles hacia el centro */}
-      {nodos.map((n, i) => (
-        <line key={`l-${i}`} x1="130" y1="108" x2={n.x} y2={n.y} stroke="rgba(125,211,252,0.18)" strokeWidth="1.2" />
-      ))}
-
-      {/* Centro compartido */}
-      <circle cx="130" cy="108" r="14" fill="rgba(2,132,199,0.32)" stroke="#38BDF8" strokeWidth="2" />
-      <circle cx="130" cy="108" r="5" fill="#FFFFFF" />
-
-      {/* 5 estudiantes estudiando en calma y sincronía */}
-      {nodos.map((n, i) => (
-        <motion.g
-          key={i}
-          animate={animar ? { y: [0, i % 2 === 0 ? -5 : 5, 0] } : undefined}
-          transition={{ duration: 3.4 + i * 0.25, repeat: Infinity, ease: "easeInOut" }}
-        >
-          <circle cx={n.x} cy={n.y} r="13" fill="rgba(15,35,66,0.85)" stroke="rgba(56,189,248,0.65)" strokeWidth="1.8" />
-          <circle cx={n.x} cy={n.y} r="4.5" fill="#BAE6FD" />
-        </motion.g>
-      ))}
-    </svg>
+    <div className="bkm-wrap bkm-ripple-wrap">
+      <Ripple mainCircleSize={92} mainCircleOpacity={0.34} numCircles={5} />
+      <div className="bkm-ripple-core">
+        <Users size={24} color="#38BDF8" />
+        <strong>En compañía</strong>
+        <small>Sin cámara · Sin chat</small>
+      </div>
+    </div>
   );
 }
 
-/* ─── 04 · VÓRTICE™: Órbitas luminosas convergiendo en un solo núcleo ─── */
-function IconoVortice({ animar }: { animar: boolean }) {
+/* ─── 04 · VÓRTICE™: Magic UI OrbitingCircles ─── */
+function EscenaVortice() {
   return (
-    <svg className="bka-svg" viewBox="0 0 260 220" aria-hidden="true">
-      <defs>
-        <radialGradient id="g-nucleo" cx="50%" cy="50%" r="50%">
-          <stop offset="0%" stopColor="#FFFFFF" />
-          <stop offset="40%" stopColor="#38BDF8" />
-          <stop offset="100%" stopColor="#0284C7" stopOpacity="0" />
-        </radialGradient>
-      </defs>
+    <div className="bkm-wrap bkm-orbit-wrap">
+      <div className="bkm-orbit-core">
+        <Sparkles size={20} color="#FFFFFF" />
+      </div>
 
-      {/* 3 anillos orbitales girando con fluidez */}
-      <motion.g
-        animate={animar ? { rotate: 360 } : undefined}
-        transition={{ duration: 18, repeat: Infinity, ease: "linear" }}
-        style={{ transformOrigin: "130px 110px" }}
-      >
-        <ellipse cx="130" cy="110" rx="84" ry="38" fill="none" stroke="rgba(56,189,248,0.45)" strokeWidth="1.8" transform="rotate(-24 130 110)" />
-        <circle cx="206" cy="76" r="4.5" fill="#BAE6FD" />
-      </motion.g>
+      <OrbitingCircles radius={56} duration={16} iconSize={34}>
+        <span className="bkm-orb-icon" title="Libro MINEDUC"><BookOpen size={15} /></span>
+        <span className="bkm-orb-icon" title="Guía"><FileText size={15} /></span>
+        <span className="bkm-orb-icon" title="Videos"><PlayCircle size={15} /></span>
+      </OrbitingCircles>
 
-      <motion.g
-        animate={animar ? { rotate: -360 } : undefined}
-        transition={{ duration: 14, repeat: Infinity, ease: "linear" }}
-        style={{ transformOrigin: "130px 110px" }}
-      >
-        <ellipse cx="130" cy="110" rx="76" ry="32" fill="none" stroke="rgba(2,132,199,0.75)" strokeWidth="2" transform="rotate(32 130 110)" />
-        <circle cx="64" cy="70" r="5" fill="#38BDF8" />
-      </motion.g>
-
-      <motion.g
-        animate={animar ? { rotate: 360 } : undefined}
-        transition={{ duration: 11, repeat: Infinity, ease: "linear" }}
-        style={{ transformOrigin: "130px 110px" }}
-      >
-        <ellipse cx="130" cy="110" rx="58" ry="58" fill="none" stroke="rgba(186,230,253,0.22)" strokeWidth="1.4" strokeDasharray="6 8" />
-        <circle cx="130" cy="52" r="4" fill="#FFFFFF" />
-      </motion.g>
-
-      {/* Núcleo central radiante */}
-      <motion.circle
-        cx="130"
-        cy="110"
-        r="34"
-        fill="url(#g-nucleo)"
-        animate={animar ? { scale: [0.9, 1.15, 0.9], opacity: [0.7, 1, 0.7] } : undefined}
-        transition={{ duration: 3.2, repeat: Infinity, ease: "easeInOut" }}
-        style={{ transformOrigin: "130px 110px" }}
-      />
-      <circle cx="130" cy="110" r="10" fill="#FFFFFF" />
-    </svg>
+      <OrbitingCircles radius={104} duration={24} reverse iconSize={36}>
+        <span className="bkm-orb-icon" title="Podcast"><Headphones size={16} /></span>
+        <span className="bkm-orb-icon" title="Infografías"><ImageIcon size={16} /></span>
+        <span className="bkm-orb-icon" title="Práctica"><CheckCircle2 size={16} /></span>
+        <span className="bkm-orb-icon" title="Libro"><BookOpen size={16} /></span>
+      </OrbitingCircles>
+    </div>
   );
 }
 
-/* ─── 05 · UMBRAL™: Compuerta de luz que se abre al alcanzar el 70 % ─── */
-function IconoUmbral({ animar }: { animar: boolean }) {
+/* ─── 05 · UMBRAL™: Magic UI AnimatedCircularProgressBar + BorderBeam ─── */
+function EscenaUmbral() {
+  const valores = [58, 70, 88];
+  const [idx, setIdx] = useState(0);
+
+  useEffect(() => {
+    const t = window.setInterval(() => setIdx((i) => (i + 1) % valores.length), 2200);
+    return () => window.clearInterval(t);
+  }, []);
+
+  const valor = valores[idx];
+  const abierto = valor >= 70;
+
   return (
-    <svg className="bka-svg" viewBox="0 0 280 210" aria-hidden="true">
-      <defs>
-        <linearGradient id="g-luz" x1="50%" y1="0%" x2="50%" y2="100%">
-          <stop offset="0%" stopColor="#38BDF8" stopOpacity="0.9" />
-          <stop offset="100%" stopColor="#0284C7" stopOpacity="0.05" />
-        </linearGradient>
-      </defs>
-
-      {/* Haz de luz interior que se ilumina cuando el portal se abre */}
-      <motion.polygon
-        points="112,38 168,38 206,184 74,184"
-        fill="url(#g-luz)"
-        animate={animar ? { opacity: [0.12, 0.12, 0.85, 0.85, 0.12] } : { opacity: 0.75 }}
-        transition={{ duration: 5.5, times: [0, 0.35, 0.55, 0.85, 1], repeat: Infinity, ease: "easeInOut" }}
+    <div className="bkm-wrap bkm-umbral-wrap">
+      <AnimatedCircularProgressBar
+        max={100}
+        min={0}
+        value={valor}
+        gaugePrimaryColor={abierto ? "#38BDF8" : "#0284C7"}
+        gaugeSecondaryColor="rgba(186,230,253,0.16)"
+        className="size-36 text-3xl text-white"
       />
-
-      {/* Marco arquitectónico del umbral */}
-      <path d="M 96 184 L 96 38 L 184 38 L 184 184" fill="none" stroke="rgba(186,230,253,0.45)" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" />
-
-      {/* Hoja izquierda y derecha que se deslizan al superar el 70 % */}
-      <motion.rect
-        x="98"
-        y="40"
-        width="41"
-        height="142"
-        rx="2"
-        fill="rgba(15,35,66,0.92)"
-        stroke="rgba(56,189,248,0.35)"
-        strokeWidth="1.2"
-        animate={animar ? { x: [0, 0, -34, -34, 0] } : { x: -30 }}
-        transition={{ duration: 5.5, times: [0, 0.35, 0.58, 0.85, 1], repeat: Infinity, ease: [0.22, 1, 0.36, 1] }}
-      />
-      <motion.rect
-        x="141"
-        y="40"
-        width="41"
-        height="142"
-        rx="2"
-        fill="rgba(15,35,66,0.92)"
-        stroke="rgba(56,189,248,0.35)"
-        strokeWidth="1.2"
-        animate={animar ? { x: [0, 0, 34, 34, 0] } : { x: 30 }}
-        transition={{ duration: 5.5, times: [0, 0.35, 0.58, 0.85, 1], repeat: Infinity, ease: [0.22, 1, 0.36, 1] }}
-      />
-
-      {/* Barra inferior de dominio que sube hasta abrir el umbral */}
-      <rect x="64" y="194" width="152" height="5" rx="99" fill="rgba(255,255,255,0.14)" />
-      <motion.rect
-        x="64"
-        y="194"
-        height="5"
-        rx="99"
-        fill="#38BDF8"
-        animate={animar ? { width: [26, 112, 140, 140, 26] } : { width: 134 }}
-        transition={{ duration: 5.5, times: [0, 0.35, 0.58, 0.85, 1], repeat: Infinity, ease: "easeInOut" }}
-      />
-      {/* Marca del 70 % */}
-      <line x1="170" y1="190" x2="170" y2="203" stroke="#FFFFFF" strokeWidth="2" strokeLinecap="round" />
-    </svg>
+      <div className={`bkm-umbral-pill${abierto ? " unlocked" : ""}`}>
+        {abierto ? <Unlock size={14} color="#38BDF8" /> : <Lock size={14} color="#94A3B8" />}
+        <span>{abierto ? "Módulo siguiente abierto" : "Umbral mínimo: 70 %"}</span>
+        {abierto && <BorderBeam size={60} duration={4} colorFrom="#38BDF8" colorTo="#0284C7" borderWidth={1.5} />}
+      </div>
+    </div>
   );
 }
 
 export function EscenaAnimadaMetodo({ id, activo }: { id: PilarMetodoId; activo: boolean }) {
-  const reducir = !!useReducedMotion();
-  const [pausado, setPausado] = useState(false);
-  const animar = !reducir && !pausado;
-
   return (
     <div className="bka-canvas" data-activo={activo ? "true" : undefined}>
       <div className="bka-aurora-1" aria-hidden="true" />
       <div className="bka-aurora-2" aria-hidden="true" />
 
       <div className="bka-body">
-        {id === "asincrono" && <IconoAsincrono animar={animar} />}
-        {id === "brujula" && <IconoBrujula animar={animar} />}
-        {id === "together" && <IconoTogether animar={animar} />}
-        {id === "vortice" && <IconoVortice animar={animar} />}
-        {id === "umbral" && <IconoUmbral animar={animar} />}
+        {id === "asincrono" && <EscenaAsincrono />}
+        {id === "brujula" && <EscenaBrujula />}
+        {id === "together" && <EscenaTogether />}
+        {id === "vortice" && <EscenaVortice />}
+        {id === "umbral" && <EscenaUmbral />}
       </div>
 
       <div className="bka-footer">
         <span className="bka-fase-label">{SUBTITULOS[id]}</span>
-        {!reducir && (
-          <button
-            type="button"
-            className="bka-pause"
-            onClick={() => setPausado((p) => !p)}
-            aria-label={pausado ? "Reanudar animación" : "Pausar animación"}
-          >
-            {pausado ? <Play size={12} /> : <Pause size={12} />}
-          </button>
-        )}
       </div>
     </div>
   );
