@@ -7,6 +7,9 @@ import BloqueValor from "./BloqueValor";
 import { RutaPaesPortada } from "./RutaPaesPortada";
 import { MetodoPortada } from "./MetodoPortada";
 import { PlataformaPortada } from "./PlataformaPortada";
+import { PerfilesFamiliares } from "./PerfilesFamiliares";
+import { SimuladorPlanBarkley } from "./SimuladorPlanBarkley";
+import { DiagnosticoRapido } from "./DiagnosticoRapido";
 
 const secciones = [
   ["/colegio", "El colegio", "Cómo se estudia en Barkley", "Barkley es un colegio 100 % asincrónico. No hay clases en vivo. Cada estudiante organiza su horario, revisa las lecciones y practica con el apoyo de un tutor."],
@@ -188,9 +191,12 @@ export function InicioInstituto({medir}:{medir:(evento:AccionPortada)=>void}){
     </div>
 
     <PlataformaPortada medir={medir} />
+    <PerfilesFamiliares />
     <MetodoPortada />
+    <SimuladorPlanBarkley />
     <BloqueValor />
     <RutaPaesPortada />
+    <DiagnosticoRapido />
 
     {/* Cierre fotográfico inmersivo con tarjetas de vidrio translúcido */}
     <section className="bi-cierre-sec" aria-labelledby="bi-cierre-titulo">

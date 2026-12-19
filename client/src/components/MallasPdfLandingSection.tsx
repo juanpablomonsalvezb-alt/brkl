@@ -1,4 +1,5 @@
-import { ArrowUpRight, FileDown } from "lucide-react";
+import { useState } from "react";
+import { ArrowUpRight, FileDown, PlayCircle } from "lucide-react";
 
 interface CursoPdfItem {
   nombre: string;
@@ -97,6 +98,11 @@ function TarjetaCursoPdf({ item }: { item: CursoPdfItem }) {
 }
 
 export default function MallasPdfLandingSection() {
+  const [etapa, setEtapa] = useState<"todos" | "b14" | "b58" | "media">("todos");
+  const basicaFiltrada =
+    etapa === "b14" ? BASICA_PDFS.slice(0, 4) : etapa === "b58" ? BASICA_PDFS.slice(4) : etapa === "media" ? [] : BASICA_PDFS;
+  const mediaFiltrada = etapa === "b14" || etapa === "b58" ? [] : MEDIA_PDFS;
+
   return (
     <section
       id="mallas-2027"
@@ -147,29 +153,83 @@ export default function MallasPdfLandingSection() {
               En todas las asignaturas, los contenidos se estudian de marzo a agosto. Del 1 de septiembre al 15 de octubre se trabaja solo en repaso y consolidación. En 4.º medio, el repaso finaliza el 15 de septiembre.
             </p>
           </div>
-          <a
-            href="/mallas"
-            style={{
-              display: "inline-flex",
-              alignItems: "center",
-              gap: 6,
-              padding: "11px 20px",
-              borderRadius: 999,
-              border: "1.5px solid #0A192F",
-              background: "#FFFFFF",
-              color: "#0A192F",
-              fontSize: 15,
-              fontWeight: 700,
-              textDecoration: "none",
-              whiteSpace: "nowrap",
-            }}
-          >
-            Explorar mallas en línea
-            <ArrowUpRight size={15} />
-          </a>
+          <div style={{ display: "flex", flexWrap: "wrap", gap: 10 }}>
+            <a
+              href="/vortice/demo"
+              style={{
+                display: "inline-flex",
+                alignItems: "center",
+                gap: 6,
+                padding: "11px 20px",
+                borderRadius: 999,
+                background: "#0284C7",
+                color: "#FFFFFF",
+                fontSize: 14.5,
+                fontWeight: 700,
+                textDecoration: "none",
+                whiteSpace: "nowrap",
+              }}
+            >
+              <PlayCircle size={16} />
+              Ver lección real en Vórtice
+            </a>
+            <a
+              href="/mallas"
+              style={{
+                display: "inline-flex",
+                alignItems: "center",
+                gap: 6,
+                padding: "11px 20px",
+                borderRadius: 999,
+                border: "1.5px solid #0A192F",
+                background: "#FFFFFF",
+                color: "#0A192F",
+                fontSize: 14.5,
+                fontWeight: 700,
+                textDecoration: "none",
+                whiteSpace: "nowrap",
+              }}
+            >
+              Explorar mallas en línea
+              <ArrowUpRight size={15} />
+            </a>
+          </div>
         </div>
 
-        <div style={{ marginBottom: 28 }}>
+        <div style={{ display: "flex", flexWrap: "wrap", gap: 8, marginBottom: 26 }} role="tablist" aria-label="Filtrar mallas por etapa">
+          {([
+            ["todos", "Todos los cursos (12)"],
+            ["b14", "1.º a 4.º Básico"],
+            ["b58", "5.º a 8.º Básico"],
+            ["media", "1.º a 4.º Medio"],
+          ] as const).map(([id, label]) => {
+            const activo = etapa === id;
+            return (
+              <button
+                key={id}
+                type="button"
+                role="tab"
+                aria-selected={activo}
+                onClick={() => setEtapa(id)}
+                style={{
+                  padding: "8px 16px",
+                  borderRadius: 999,
+                  border: `1.5px solid ${activo ? "#0A192F" : "#CFDCEB"}`,
+                  background: activo ? "#0A192F" : "#FFFFFF",
+                  color: activo ? "#FFFFFF" : "#0A192F",
+                  fontSize: 13.5,
+                  fontWeight: 600,
+                  cursor: "pointer",
+                }}
+              >
+                {label}
+              </button>
+            );
+          })}
+        </div>
+
+        {basicaFiltrada.length > 0 && (
+        <div style={{ marginBottom: mediaFiltrada.length > 0 ? 28 : 0 }}>
           <p
             style={{
               margin: "0 0 12px",
@@ -180,7 +240,7 @@ export default function MallasPdfLandingSection() {
               color: "#0A192F",
             }}
           >
-            Enseñanza Básica (1.º a 8.º Básico)
+            Enseñanza Básica ({etapa === "b14" ? "1.º a 4.º Básico" : etapa === "b58" ? "5.º a 8.º Básico" : "1.º a 8.º Básico"})
           </p>
           <div
             style={{
@@ -189,12 +249,14 @@ export default function MallasPdfLandingSection() {
               gap: 12,
             }}
           >
-            {BASICA_PDFS.map((item) => (
+            {basicaFiltrada.map((item) => (
               <TarjetaCursoPdf key={item.href} item={item} />
             ))}
           </div>
         </div>
+        )}
 
+        {mediaFiltrada.length > 0 && (
         <div>
           <p
             style={{
@@ -215,11 +277,12 @@ export default function MallasPdfLandingSection() {
               gap: 12,
             }}
           >
-            {MEDIA_PDFS.map((item) => (
+            {mediaFiltrada.map((item) => (
               <TarjetaCursoPdf key={item.href} item={item} />
             ))}
           </div>
         </div>
+        )}
       </div>
     </section>
   );

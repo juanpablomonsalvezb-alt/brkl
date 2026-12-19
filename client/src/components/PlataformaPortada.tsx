@@ -8,6 +8,19 @@ import type { AccionPortada } from "./BarkleyPortada";
 import "./plataforma-portada.css";
 
 type Vista = "vortice" | "familia";
+type SubVistaFamilia = "avance" | "alertas" | "fechas";
+
+const ALERTAS_FAMILIA = [
+  { tipo: "ok", titulo: "Ciencias Naturales · Módulo 1 aprobado (92 %)", detalle: "Superó el umbral de 70 % en el primer intento. Siguiente: Módulo 2.", fecha: "Ayer" },
+  { tipo: "aviso", titulo: "Matemática · 2 días sin avanzar", detalle: "Seguimiento preventivo: sugerimos un bloque breve de 25 min hoy.", fecha: "Hoy · 09:30" },
+  { tipo: "ok", titulo: "Comentario del tutor asignado", detalle: "«Excelente comprensión en la guía de células. Mantener ritmo de 4 días/semana.»", fecha: "Hace 3 días" },
+];
+
+const FECHAS_FAMILIA = [
+  { hito: "Inscripción Exámenes Libres MINEDUC", ventana: "Abril – Mayo", estado: "Guía paso a paso lista en tu portal" },
+  { hito: "Evaluaciones integradoras por módulo", ventana: "Marzo – Septiembre", estado: "4 de 6 módulos en calendario" },
+  { hito: "Ensayos finales y repaso de cierre", ventana: "Octubre (incluido gratis)", estado: "Preparación enfocada pre-examen" },
+];
 
 const RECURSOS = [
   {
@@ -66,6 +79,7 @@ const MATERIAS_FAMILIA = [
 
 export function PlataformaPortada({ medir }: { medir: (evento: AccionPortada) => void }) {
   const [vista, setVista] = useState<Vista>("vortice");
+  const [subFamilia, setSubFamilia] = useState<SubVistaFamilia>("avance");
   const [recId, setRecId] = useState<(typeof RECURSOS)[number]["id"]>("libro");
   const reducir = useReducedMotion();
   const secRef = useRef<HTMLElement>(null);
@@ -219,42 +233,120 @@ export function PlataformaPortada({ medir }: { medir: (evento: AccionPortada) =>
                 exit={reducir ? undefined : { opacity: 0, y: -8 }}
                 transition={{ duration: 0.25, ease: [0.23, 1, 0.32, 1] }}
               >
-                <div className="pp-fam-top">
-                  <div className="pp-kpi">
-                    <span>Constancia semanal</span>
-                    <strong>4 de 5 días</strong>
-                    <small>Ritmo acorde a su meta de octubre</small>
-                  </div>
-                  <div className="pp-kpi">
-                    <span>Promedio de dominio</span>
-                    <strong>85,5 %</strong>
-                    <small>Sobre el umbral mínimo de 70 %</small>
-                  </div>
-                  <div className="pp-kpi">
-                    <span>Acompañamiento</span>
-                    <strong><UserCheck size={18} aria-hidden="true" /> Tutor asignado</strong>
-                    <small>Sin alertas de atraso esta semana</small>
-                  </div>
-                </div>
-
-                <div className="pp-fam-grid">
-                  {MATERIAS_FAMILIA.map((m) => (
-                    <div key={m.nombre} className="pp-materia">
-                      <div className="pp-materia-head">
-                        <strong>{m.nombre}</strong>
-                        <span>{m.avance} %</span>
-                      </div>
-                      <div className="pp-track" aria-hidden="true">
-                        <motion.span
-                          initial={{ width: 0 }}
-                          animate={{ width: `${m.avance}%` }}
-                          transition={{ duration: 0.55, ease: [0.23, 1, 0.32, 1] }}
-                        />
-                      </div>
-                      <small>{m.estado}</small>
-                    </div>
+                <div className="pp-recursos" role="tablist" aria-label="Explorar secciones de Portal Familia" style={{ marginBottom: 16 }}>
+                  {([
+                    ["avance", "Avance semanal"],
+                    ["alertas", "Alertas y tutor"],
+                    ["fechas", "Fechas MINEDUC"],
+                  ] as const).map(([id, label]) => (
+                    <button
+                      key={id}
+                      type="button"
+                      role="tab"
+                      aria-selected={subFamilia === id}
+                      className={subFamilia === id ? "pp-rec activo" : "pp-rec"}
+                      onClick={() => setSubFamilia(id)}
+                    >
+                      {label}
+                    </button>
                   ))}
                 </div>
+
+                {subFamilia === "avance" && (
+                  <>
+                    <div className="pp-fam-top">
+                      <div className="pp-kpi">
+                        <span>Constancia semanal</span>
+                        <strong>4 de 5 días</strong>
+                        <small>Ritmo acorde a su meta de octubre</small>
+                      </div>
+                      <div className="pp-kpi">
+                        <span>Promedio de dominio</span>
+                        <strong>85,5 %</strong>
+                        <small>Sobre el umbral mínimo de 70 %</small>
+                      </div>
+                      <div className="pp-kpi">
+                        <span>Acompañamiento</span>
+                        <strong><UserCheck size={18} aria-hidden="true" /> Tutor asignado</strong>
+                        <small>Sin alertas de atraso esta semana</small>
+                      </div>
+                    </div>
+
+                    <div className="pp-fam-grid">
+                      {MATERIAS_FAMILIA.map((m) => (
+                        <div key={m.nombre} className="pp-materia">
+                          <div className="pp-materia-head">
+                            <strong>{m.nombre}</strong>
+                            <span>{m.avance} %</span>
+                          </div>
+                          <div className="pp-track" aria-hidden="true">
+                            <motion.span
+                              initial={{ width: 0 }}
+                              animate={{ width: `${m.avance}%` }}
+                              transition={{ duration: 0.55, ease: [0.23, 1, 0.32, 1] }}
+                            />
+                          </div>
+                          <small>{m.estado}</small>
+                        </div>
+                      ))}
+                    </div>
+                  </>
+                )}
+
+                {subFamilia === "alertas" && (
+                  <div style={{ display: "grid", gap: 12 }}>
+                    {ALERTAS_FAMILIA.map((a) => (
+                      <div
+                        key={a.titulo}
+                        style={{
+                          padding: "14px 16px",
+                          borderRadius: 14,
+                          border: `1px solid ${a.tipo === "aviso" ? "#BAE6FD" : "#CFDCEB"}`,
+                          background: a.tipo === "aviso" ? "#F0F9FF" : "#FFFFFF",
+                          display: "flex",
+                          flexWrap: "wrap",
+                          justifyContent: "space-between",
+                          gap: 8,
+                        }}
+                      >
+                        <div>
+                          <strong style={{ display: "block", fontSize: 14.5, color: "#0A192F" }}>{a.titulo}</strong>
+                          <p style={{ margin: "4px 0 0", fontSize: 13.5, color: "#324966" }}>{a.detalle}</p>
+                        </div>
+                        <span style={{ fontSize: 12, fontWeight: 700, color: "#0369A1" }}>{a.fecha}</span>
+                      </div>
+                    ))}
+                  </div>
+                )}
+
+                {subFamilia === "fechas" && (
+                  <div style={{ display: "grid", gap: 12 }}>
+                    {FECHAS_FAMILIA.map((f) => (
+                      <div
+                        key={f.hito}
+                        style={{
+                          padding: "14px 16px",
+                          borderRadius: 14,
+                          border: "1px solid #CFDCEB",
+                          background: "#FFFFFF",
+                          display: "flex",
+                          flexWrap: "wrap",
+                          justifyContent: "space-between",
+                          alignItems: "center",
+                          gap: 10,
+                        }}
+                      >
+                        <div>
+                          <strong style={{ display: "block", fontSize: 14.5, color: "#0A192F" }}>{f.hito}</strong>
+                          <span style={{ fontSize: 13, color: "#4A6382" }}>{f.estado}</span>
+                        </div>
+                        <span style={{ padding: "5px 12px", borderRadius: 999, background: "#E0F2FE", color: "#0369A1", fontSize: 12.5, fontWeight: 700 }}>
+                          {f.ventana}
+                        </span>
+                      </div>
+                    ))}
+                  </div>
+                )}
               </motion.div>
             )}
           </AnimatePresence>

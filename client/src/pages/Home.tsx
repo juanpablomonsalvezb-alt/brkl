@@ -28,6 +28,7 @@ import { useQuery } from "@tanstack/react-query";
 import { motion, AnimatePresence } from "framer-motion";
 import { ReservationDialog } from "@/components/ReservationDialog";
 import SalesChatbot, { abrirChat } from "@/components/SalesChatbot";
+import { MicroUXPremium } from "@/components/MicroUXPremium";
 import { useIsMobile } from "@/hooks/use-mobile";
 // Code-splitting: sección debajo del hero, no aporta al LCP, sacada del
 // bundle inicial (ver client/src/components/BarkleyTVSection.tsx).
@@ -1244,7 +1245,7 @@ export default function Home() {
           </div>
         </div>
         <div style={{ maxWidth: 1280, margin: "28px auto 0", paddingTop: 20, paddingRight: 64, borderTop: "1px solid rgba(255,255,255,0.15)", display: "flex", justifyContent: "space-between", flexWrap: "wrap", gap: 12, position: "relative" }}>
-          <p style={{ fontSize: 13, opacity: 0.65, margin: 0 }}>© {new Date().getFullYear()} Barkley Online</p>
+          <p style={{ fontSize: 13, opacity: 0.65, margin: 0 }}>© {new Date().getFullYear()} Barkley Instituto</p>
           <div style={{ display: "flex", gap: 16, fontSize: 13, opacity: 0.85 }}>
             <a href="/privacidad" style={{ color: "#fff" }}>Privacidad</a>
             <a href="/terminos" style={{ color: "#fff" }}>Términos de uso</a>
@@ -1254,6 +1255,7 @@ export default function Home() {
       </footer>
 
       <ReservationDialog open={callOpen} onOpenChange={setCallOpen} />
+      <MicroUXPremium mostrarBarraContextual={ruta === "/"} />
       <SalesChatbot />
       {ruta === "/admision" && <BarraInscripcion />}
     </div>
