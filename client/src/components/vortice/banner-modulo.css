@@ -1,29 +1,31 @@
 .vx-banner-modulo {
   display: flex;
   justify-content: space-between;
-  align-items: stretch;
+  align-items: center;
   overflow: hidden;
-  margin: 8px 0 24px;
-  background: #f5f3ef;
-  border-block: 1px solid #c4c9c6;
+  margin: 4px 0 14px;
+  background: var(--vx-card, #FFFFFF);
+  border: 1px solid var(--vx-line, #CFDCEB);
+  border-radius: 16px;
+  box-shadow: var(--vx-shadow-sm, 0 1px 2px rgba(10, 25, 47, 0.04));
 }
-.vx-banner-modulo-texto { align-self: center; padding: clamp(18px,3vw,38px); }
+.vx-banner-modulo-texto { align-self: center; padding: 14px 22px; }
 .vx-banner-modulo-texto p {
-  margin: 0 0 12px;
-  color: #38554e;
-  font: 650 .74rem/1.5 system-ui,sans-serif;
-  letter-spacing: .08em;
+  margin: 0 0 4px;
+  color: var(--vx-primary, #0369A1);
+  font: 700 .72rem/1.3 system-ui,sans-serif;
+  letter-spacing: .1em;
   text-transform: uppercase;
 }
 .vx-banner-modulo-texto h2 {
   margin: 0;
-  color: #142b3a;
-  font: 500 clamp(1.8rem,3.8vw,3.4rem)/1.04 Newsreader,Georgia,serif;
+  color: var(--vx-ink, #0A192F);
+  font: 500 clamp(1.35rem,2.3vw,1.95rem)/1.12 Newsreader,Georgia,serif;
   text-wrap: balance;
   overflow-wrap: anywhere;
 }
-.vx-banner-foto { width: 36%; min-height: 115px; object-fit: cover; }
+.vx-banner-foto { width: 22%; height: 84px; object-fit: cover; flex-shrink: 0; }
 @media(max-width:520px) {
-  .vx-banner-foto { width: 29%; }
-  .vx-banner-modulo-texto { padding: 16px 12px; }
+  .vx-banner-foto { width: 26%; height: 74px; }
+  .vx-banner-modulo-texto { padding: 12px 14px; }
 }

@@ -75,23 +75,24 @@ function ModuloDemo() {
   });
   const etiqueta = etiquetas[tipo];
   return (
-    <div className="vx-editorial mx-auto w-full max-w-4xl px-4 py-6">
-      <Link className="underline" href={inicio}>Volver a mi inicio</Link>
-      <div className="mt-5">
-        <h1 className="sr-only">Aula de muestra de Vórtice</h1>
-        <BannerModulo modulo="Módulo 1 · Biología" asignatura="Ciencias Naturales" curso="8.º básico" />
+    <div className="vx-editorial mx-auto w-full max-w-5xl px-4 pb-6 pt-[82px] sm:pt-[92px]">
+      <div className="mb-3 flex flex-wrap items-center justify-between gap-2 sm:gap-3">
+        <Link className="shrink-0 text-sm font-medium text-[var(--vx-primary,#0369A1)] underline underline-offset-4" href={inicio}>← Volver a mi inicio</Link>
+        <label className="flex min-w-0 max-w-full flex-1 items-center gap-2 text-sm font-semibold text-[var(--vx-ink,#0A192F)] sm:flex-initial">
+          <span className="shrink-0">Contenido:</span>
+          <select className="min-w-0 flex-1 truncate rounded-lg border border-[var(--vx-line,#CFDCEB)] bg-white px-3 py-1.5 text-sm font-medium text-[var(--vx-ink,#0A192F)] sm:flex-initial" value={contenido.id} onChange={e => {
+            setTramo(null);
+            seleccionar(contenidos.find(c => c.id === e.target.value)!);
+            cambiarTipo("video1");
+            setEtapa("ubicar");
+          }}>
+            {contenidos.map(c => <option key={c.id} value={c.id}>{c.titulo}</option>)}
+          </select>
+        </label>
       </div>
-      <label className="grid gap-2 font-semibold">Contenido
-        <select className="w-full rounded-lg border bg-white p-3" value={contenido.id} onChange={e => {
-          setTramo(null);
-          seleccionar(contenidos.find(c => c.id === e.target.value)!);
-          cambiarTipo("video1");
-          setEtapa("ubicar");
-        }}>
-          {contenidos.map(c => <option key={c.id} value={c.id}>{c.titulo}</option>)}
-        </select>
-      </label>
-      <div className="mt-5"><RutaContenido etapa={etapa} cambiar={setEtapa} /></div>
+      <h1 className="sr-only">Aula de muestra de Vórtice</h1>
+      <BannerModulo modulo="Módulo 1 · Biología" asignatura="Ciencias Naturales" curso="8.º básico" />
+      <div className="mt-3"><RutaContenido etapa={etapa} cambiar={setEtapa} /></div>
       {etapa === "ubicar" && (
         <InicioContenido objetivo={recorrido.objetivo} pregunta={recorrido.inicio} inicioEnVideo
           empezar={() => estudiar("video1")} leer={() => estudiar("guia")} />
@@ -100,18 +101,20 @@ function ModuloDemo() {
         <ActividadDemo key={contenido.id + etapa} actividad={recorrido[etapa]} comprobacion={etapa === "comprobar"}
           seguir={() => setEtapa("comprobar")} revisar={() => estudiar("guia")} />
       )}
-      {etapa === "estudiar" && <section className="vx-paper my-5 rounded-2xl border p-4 sm:p-6" aria-label="Recursos del contenido">
+      {etapa === "estudiar" && <section className="vx-paper my-4 rounded-2xl border p-4 sm:p-5" aria-label="Recursos del contenido">
         {tipo !== "libro" && <TramosContenido tramos={tramos} />}
-        <p className="mb-2 text-sm">Recursos de consulta para todo el contenido</p>
-        <div className="mb-5 flex flex-wrap gap-2" aria-label="Elegir recurso" role="group">
-          {["guia", "libro", "podcast"].map(id => <button type="button" key={id} aria-pressed={id === tipo}
-            className="rounded-full border px-4 py-2 font-semibold aria-pressed:bg-[#193f78] aria-pressed:text-white"
-            onClick={() => { setTramo(null); cambiarTipo(id); }}>{etiquetas[id]}</button>)}
+        <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
+          <div className="flex flex-wrap items-center gap-1.5" aria-label="Elegir recurso" role="group">
+            <span className="mr-1 text-xs font-semibold uppercase tracking-wider text-[var(--vx-muted,#4A6382)]">Consulta:</span>
+            {["guia", "libro", "podcast"].map(id => <button type="button" key={id} aria-pressed={id === tipo}
+              className="rounded-full border border-[var(--vx-line,#CFDCEB)] bg-white px-3.5 py-1.5 text-sm font-semibold text-[var(--vx-ink,#0A192F)] transition-colors aria-pressed:border-[#0A192F] aria-pressed:bg-[#0A192F] aria-pressed:text-white"
+              onClick={() => { setTramo(null); cambiarTipo(id); }}>{etiquetas[id]}</button>)}
+          </div>
+          {recurso && <button type="button" className="text-sm font-medium text-[var(--vx-primary,#0369A1)] underline underline-offset-4" onClick={() => abrirLibro(recurso.paginas)}>
+            Ver págs. {recurso.paginas.join("–")} en libro MINEDUC
+          </button>}
         </div>
-        <h2 className="vx-serif text-2xl">{etiqueta} · {contenido.titulo}</h2>
-        {recurso && <button type="button" className="mb-4 underline" onClick={() => abrirLibro(recurso.paginas)}>
-          Leer las páginas {recurso.paginas.join("–")} del libro MINEDUC
-        </button>}
+        <h2 className="vx-serif mb-3 text-xl sm:text-2xl">{etiqueta} · {contenido.titulo}</h2>
         {tipo === "guia" ? (
           <Suspense fallback={<p>Cargando guía…</p>}><Guia key={contenido.id} oa={contenido.id} /></Suspense>
         ) : tipo === "libro" && libro?.pdfUrlEfectiva ? (
@@ -149,7 +152,7 @@ export default function DemoPublica() {
   }, [enModulo]);
   return (
     <VorticeShell variante="estudiante" activo={enModulo ? "aula" : "inicio"} nombre="Estudiante de muestra"
-      detalle="8.º básico" tramo={muestra.track} salirHref="/" navegacion={navegacion} flotante={!enModulo}>
+      detalle="8.º básico" tramo={muestra.track} salirHref="/" navegacion={navegacion} flotante>
       {enModulo ? <ModuloDemo /> : <InicioPanoramico muestra={muestra} nombre="Estudiante" linkSiguiente={modulo}
         aEvaluacion={false} repasosTotal={0} hrefAsignatura={() => modulo} miniatura={() => "ciencias-naturales"} />}
     </VorticeShell>
