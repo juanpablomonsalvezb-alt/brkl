@@ -50,6 +50,7 @@ const CSS = `
   position: relative;
   z-index: 66;
   width: 100%;
+  background: transparent;
   overflow: visible;
 }
 .bk-navidad-cinta {
@@ -67,7 +68,7 @@ const CSS = `
   font-weight: 600;
   letter-spacing: 0.02em;
   text-align: center;
-  border-bottom: 1px solid rgba(246, 201, 86, 0.32);
+  border-bottom: none;
 }
 .bk-navidad-saludo {
   display: inline-flex;
@@ -126,16 +127,18 @@ const CSS = `
   left: 0;
   right: 0;
   top: 100%;
-  height: 58px;
+  height: 76px;
+  background: transparent;
   pointer-events: none;
-  overflow: hidden;
+  overflow: visible;
   z-index: 66;
 }
 .bk-navidad-svg {
   width: 100%;
-  min-width: 720px;
-  height: 58px;
+  height: 76px;
   display: block;
+  background: transparent;
+  overflow: visible;
 }
 .bk-luz-grupo {
   transform-box: fill-box;
@@ -182,7 +185,7 @@ const CSS = `
   }
   .bk-navidad-guirnalda,
   .bk-navidad-svg {
-    height: 48px;
+    height: 62px;
   }
 }
 @media (prefers-reduced-motion: reduce) {
@@ -237,7 +240,7 @@ export function AdornoNavidad() {
         <div className="bk-navidad-guirnalda" aria-hidden="true">
           <svg
             className="bk-navidad-svg"
-            viewBox="0 0 1440 58"
+            viewBox="0 0 1440 76"
             preserveAspectRatio="xMidYMin slice"
           >
             <path
