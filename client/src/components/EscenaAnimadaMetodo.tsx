@@ -1,123 +1,95 @@
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState, type ComponentType } from "react";
 import { useInView, useReducedMotion } from "framer-motion";
-import {
-  ArrowRight, BookOpen, CalendarDays, Check, Clock3, LockOpen, Moon,
-  Pause, Play, PlayCircle, Sun, Sunset, Users, VideoOff, MessageSquareOff,
-} from "lucide-react";
+import { Pause, Play } from "lucide-react";
 
 export type PilarMetodoId = "asincrono" | "brujula" | "together" | "vortice" | "umbral";
 
-const SUBTITULOS: Record<PilarMetodoId, string> = {
-  asincrono: "Elige cuándo aprender",
-  brujula: "Organiza y ajusta tu semana",
-  together: "Tiempo de estudio compartido",
-  vortice: "Todo lo que necesitas para tu lección",
-  umbral: "Tu aprendizaje abre el siguiente paso",
-};
-
 function Asincrono() {
-  const momentos = [
-    { nombre: "Mañana", hora: "08:30", tarea: "Comenzar", icono: Sun },
-    { nombre: "Tarde", hora: "16:00", tarea: "Retomar", icono: Sunset },
-    { nombre: "Noche", hora: "20:00", tarea: "Repasar", icono: Moon },
-  ];
   return (
     <div className="bka-day">
-      <div className="bka-day-sky" />
-      <div className="bka-day-orbit"><span /></div>
-      <div className="bka-day-cards">
-        {momentos.map(({ nombre, hora, tarea, icono: Icono }, i) => (
-          <div className="bka-time-card" key={nombre} style={{ "--i": i } as React.CSSProperties}>
-            <Icono size={22} />
-            <small>{nombre}</small>
-            <strong>{hora}</strong>
-            <span>{tarea}</span>
-          </div>
-        ))}
-      </div>
-      <div className="bka-status"><Check size={13} /> Tu avance queda guardado</div>
+      <div className="bka-day-photo bka-day-morning" />
+      <div className="bka-day-photo bka-day-evening" />
+      <div className="bka-day-shade" />
+      <div className="bka-day-path" />
+      <div className="bka-day-light"><span /></div>
     </div>
   );
 }
 
 function Brujula() {
   return (
-    <div className="bka-calendar bka-surface">
-      <div className="bka-panel-header">
-        <span><CalendarDays size={17} /> Mi semana</span>
-        <span className="bka-status"><Check size={12} /> Flexible</span>
-      </div>
-      <div className="bka-week">
-        {["Lun", "Mar", "Mié", "Jue", "Vie"].map((dia) => <span key={dia}>{dia}</span>)}
-        <div className="bka-week-grid">
-          <span className="bka-week-block bka-block-one">Lenguaje</span>
-          <span className="bka-week-block bka-block-two">Ciencias</span>
-          <span className="bka-week-block bka-move-block">Matemática</span>
-          <span className="bka-week-block bka-block-four">Repaso</span>
+    <div className="bka-compass-stage">
+      <div className="bka-compass-shadow" />
+      <div className="bka-compass">
+        <div className="bka-compass-face">
+          <div className="bka-compass-ticks" />
+          <div className="bka-compass-track" />
+          <div className="bka-compass-needle"><i /><span /></div>
+          <div className="bka-compass-center" />
         </div>
       </div>
-      <div className="bka-calendar-note"><span className="bka-dot" /> Ajusta un bloque al día que te acomode</div>
+      <div className="bka-compass-reflection" />
     </div>
   );
 }
 
-function Together() {
+function Together({ animar, reducir }: { animar: boolean; reducir: boolean }) {
+  const video = useRef<HTMLVideoElement>(null);
+  useEffect(() => {
+    const elemento = video.current;
+    if (!elemento) return;
+    if (animar) void elemento.play().catch(() => {});
+    else elemento.pause();
+  }, [animar]);
   return (
-    <div className="bka-focus">
-      <img src="/together/escenas/thumbs/cabana.jpg" alt="" loading="lazy" decoding="async" />
-      <div className="bka-focus-shade" />
-      <div className="bka-focus-top">
-        <span><Users size={16} /> Sala de estudio</span>
-        <span className="bka-focus-dot" />
-      </div>
-      <div className="bka-focus-timer">
-        <div className="bka-clock">
-          <Clock3 size={16} />
-          <strong>15:00</strong>
-          <small>Concentración</small>
-        </div>
-      </div>
-      <div className="bka-focus-bottom"><span><VideoOff size={16} /> Sin cámara</span><span><MessageSquareOff size={16} /> Sin chat</span></div>
+    <div className="bka-together">
+      <video ref={video} className="bka-together-photo" muted loop playsInline preload="none"
+        src={reducir ? undefined : "/together/portada.mp4"}
+        poster="/together/escenas/thumbs/cabana-metodo.jpg" />
+      <div className="bka-together-shade" />
+      <div className="bka-together-halo" />
+      <div className="bka-together-orbs"><i /><i /><i /></div>
     </div>
   );
 }
+
+const RECURSOS = [
+  { clase: "bka-resource-math", image: "matematica-400.webp" },
+  { clase: "bka-resource-language", image: "lenguaje-400.webp" },
+  { clase: "bka-resource-science", image: "ciencias-naturales-400.webp" },
+];
 
 function Vortice() {
   return (
-    <div className="bka-lesson bka-surface">
-      <div className="bka-panel-header"><span><BookOpen size={17} /> Mi aula</span><span className="bka-status"><Check size={12} /> Guardado</span></div>
-      <div className="bka-lesson-content">
-        <img src="/images/vortice/asignaturas/matematica-400.webp" alt="" decoding="async" loading="lazy" />
-        <div className="bka-lesson-title"><small>Matemática</small><strong>Fracciones</strong><span>Continúa donde quedaste</span></div>
+    <div className="bka-vortex-stage">
+      <div className="bka-vortex-shadow" />
+      <div className="bka-vortex-orbit" />
+      <div className="bka-vortex-core">
+        {RECURSOS.map(({ clase, image }) => (
+          <div key={clase} className={`bka-resource ${clase}`}>
+            <img src={`/images/vortice/asignaturas/${image}`} alt="" loading="lazy" decoding="async" />
+          </div>
+        ))}
       </div>
-      <div className="bka-lesson-steps">
-        <div><BookOpen size={17} /><span>Aprende</span></div>
-        <div><PlayCircle size={17} /><span>Practica</span></div>
-        <div><Check size={17} /><span>Comprueba</span></div>
-      </div>
-      <div className="bka-lesson-progress"><span /></div>
     </div>
   );
 }
 
 function Umbral() {
   return (
-    <div className="bka-mastery bka-surface">
-      <div className="bka-panel-header"><span><Check size={17} /> Comprueba lo aprendido</span></div>
-      <div className="bka-mastery-score"><strong>70<span>%</span></strong><small>Umbral de dominio</small></div>
-      <div className="bka-mastery-bars">
-        {Array.from({ length: 10 }, (_, i) => <span key={i} data-filled={i < 7} style={{ "--i": i } as React.CSSProperties} />)}
+    <div className="bka-portal-stage">
+      <div className="bka-portal-floor" />
+      <div className="bka-portal-rays" />
+      <div className="bka-portal">
+        <div className="bka-portal-interior"><div /></div>
+        <div className="bka-portal-door"><i /></div>
       </div>
-      <div className="bka-mastery-next">
-        <span className="bka-mastery-icon"><LockOpen size={22} /></span>
-        <div><small>Dominio alcanzado</small><strong>Siguiente módulo</strong></div>
-        <ArrowRight size={20} />
-      </div>
+      <div className="bka-portal-threshold" />
     </div>
   );
 }
 
-const ESCENAS = { asincrono: Asincrono, brujula: Brujula, together: Together, vortice: Vortice, umbral: Umbral };
+const ESCENAS: Record<PilarMetodoId, ComponentType<{ animar: boolean; reducir: boolean }>> = { asincrono: Asincrono, brujula: Brujula, together: Together, vortice: Vortice, umbral: Umbral };
 
 export function EscenaAnimadaMetodo({ id, activo }: { id: PilarMetodoId; activo: boolean }) {
   const reducir = !!useReducedMotion();
@@ -129,16 +101,13 @@ export function EscenaAnimadaMetodo({ id, activo }: { id: PilarMetodoId; activo:
 
   return (
     <div ref={ref} className="bka-canvas" data-scene={id} data-running={animar}>
-      <div className="bka-body" aria-hidden="true"><Escena /></div>
-      <div className="bka-footer">
-        <span className="bka-fase-label">{SUBTITULOS[id]}</span>
-        {!reducir && (
-          <button type="button" className="bka-pause" onClick={() => setPausado((p) => !p)}
-            aria-label={pausado ? "Reanudar animación" : "Pausar animación"}>
-            {pausado ? <Play size={14} /> : <Pause size={14} />}
-          </button>
-        )}
-      </div>
+      <div className="bka-body" aria-hidden="true"><Escena animar={animar} reducir={reducir} /></div>
+      {!reducir && (
+        <button type="button" className="bka-pause" onClick={() => setPausado((p) => !p)}
+          aria-label={pausado ? "Reanudar animación" : "Pausar animación"}>
+          {pausado ? <Play size={15} aria-hidden="true" /> : <Pause size={15} aria-hidden="true" />}
+        </button>
+      )}
     </div>
   );
 }
