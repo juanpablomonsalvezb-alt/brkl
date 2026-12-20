@@ -11,7 +11,7 @@ import { PerfilesFamiliares } from "./PerfilesFamiliares";
 import { SimuladorPlanBarkley } from "./SimuladorPlanBarkley";
 import { DiagnosticoRapido } from "./DiagnosticoRapido";
 import { TransicionModulo } from "./TransicionModulo";
-import { CintaNavidad, GuirnaldaNavidad } from "./AdornoNavidad";
+import { AdornoNavidad } from "./AdornoNavidad";
 
 const secciones = [
   ["/colegio", "El colegio", "Cómo se estudia en Barkley", "Barkley es un colegio 100 % asincrónico. No hay clases en vivo. Cada estudiante organiza su horario, revisa las lecciones y practica con el apoyo de un tutor."],
@@ -55,7 +55,6 @@ const ETAPAS = [
 
 export function CabeceraInstituto({ruta}:{ruta:string}) {
   const [abierto, abrir] = useState(false);
-  const [mostrarNavidad, setMostrarNavidad] = useState(true);
   const pagina = secciones.find(s=>s[0]===ruta);
   useEffect(()=>{
     const anterior=document.title;
@@ -80,7 +79,7 @@ export function CabeceraInstituto({ruta}:{ruta:string}) {
   },[pagina,ruta]);
   return <>
     <header className={'bi-head'+(pagina?' bi-inner':'')} onKeyDown={e=>{if(e.key==='Escape') abrir(false)}}>
-      {mostrarNavidad && <CintaNavidad onCerrar={()=>setMostrarNavidad(false)} />}
+      <AdornoNavidad />
       <div className="bi-utility"><div className="bi-wrap">
         <span>Chile &nbsp; / &nbsp; Educación escolar asincrónica</span>
         <a href="/api/portal/alumno">Portal alumno <ArrowUpRight/></a>
@@ -94,7 +93,6 @@ export function CabeceraInstituto({ruta}:{ruta:string}) {
           {secciones.map(([url,nombre])=><a key={url} href={url} aria-current={ruta===url?"page":undefined}>{nombre}{url==="/admision"&&<ArrowUpRight/>}</a>)}
         </nav>
       </div>
-      {mostrarNavidad && <GuirnaldaNavidad />}
     </header>
     {pagina && <section className="bi-intro"><div className="bi-wrap">
       <a href="/"><ArrowLeft size={16}/> Inicio</a>
