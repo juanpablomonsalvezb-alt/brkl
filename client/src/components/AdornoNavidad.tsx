@@ -60,19 +60,24 @@ const CSS = `
   justify-content: center;
   flex-wrap: wrap;
   gap: 8px 14px;
-  padding: 10px 44px 11px 16px;
-  background-color: #6B1422;
+  min-height: 54px;
+  padding: 12px 46px 13px 16px;
+  background-color: #5C0F1D;
   background-image:
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='44' viewBox='0 0 120 44'%3E%3Cg fill='none' stroke='%23FDE68A' stroke-opacity='0.18' stroke-width='1'%3E%3Cpath d='M18 10v10M13 15h10M14.5 11.5l7 7M21.5 11.5l-7 7'/%3E%3Cpath d='M84 22v8M80 26h8M81.2 23.2l5.6 5.6M86.8 23.2l-5.6 5.6'/%3E%3C/g%3E%3Cg fill='%23FDE68A' fill-opacity='0.28'%3E%3Ccircle cx='52' cy='11' r='1.3'/%3E%3Ccircle cx='106' cy='14' r='1.1'/%3E%3Ccircle cx='36' cy='33' r='1.2'/%3E%3Ccircle cx='68' cy='34' r='1'/%3E%3C/g%3E%3C/svg%3E"),
-    linear-gradient(90deg, #2D0910 0%, #6E1423 24%, #8B1C2D 50%, #6E1423 76%, #2D0910 100%);
-  color: #FFF9EC;
+    linear-gradient(90deg, rgba(20, 4, 8, 0.22) 0%, rgba(45, 7, 15, 0.45) 30%, rgba(45, 7, 15, 0.45) 70%, rgba(20, 4, 8, 0.22) 100%),
+    url("/images/navidad-franja.webp");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: #FFFDF7;
   font-family: 'Instrument Sans', system-ui, sans-serif;
-  font-size: 13.5px;
+  font-size: 14px;
   font-weight: 600;
   letter-spacing: 0.02em;
   text-align: center;
-  border-top: 2px solid rgba(246, 201, 86, 0.55);
-  box-shadow: inset 0 -10px 18px rgba(20, 4, 8, 0.25);
+  text-shadow: 0 1px 10px rgba(0, 0, 0, 0.55);
+  border-top: 2px solid rgba(246, 201, 86, 0.6);
+  box-shadow: inset 0 -10px 18px rgba(15, 3, 6, 0.3);
 }
 .bk-navidad-saludo {
   display: inline-flex;
@@ -81,15 +86,10 @@ const CSS = `
 }
 .bk-navidad-cinta strong {
   font-family: 'Newsreader', Georgia, serif;
-  font-size: 16.5px;
+  font-size: 18px;
   font-weight: 600;
   color: #FDE68A;
   letter-spacing: 0.01em;
-}
-.bk-navidad-pino {
-  display: inline-flex;
-  align-items: center;
-  flex-shrink: 0;
 }
 .bk-navidad-btn-luz {
   display: inline-flex;
@@ -218,20 +218,11 @@ export function AdornoNavidad() {
       <div className="bk-navidad-wrap" data-noche={luzApagada ? "true" : undefined} role="region" aria-label="Saludo de Navidad">
         <div className="bk-navidad-cinta">
           <span className="bk-navidad-saludo">
-            <span className="bk-navidad-pino" aria-hidden="true">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
-                <path d="M12 2L14 7H10L12 2Z" fill="#F6C956" />
-                <path d="M12 5L17 12H7L12 5Z" fill="#2E7D52" />
-                <path d="M12 10L18.5 18H5.5L12 10Z" fill="#226341" />
-                <rect x="10.5" y="18" width="3" height="3.5" rx="0.8" fill="#92400E" />
-                <circle cx="10.5" cy="13.5" r="1.1" fill="#FDE68A" />
-                <circle cx="14" cy="15.5" r="1.1" fill="#EF4444" />
-              </svg>
-            </span>
+            <Sparkles size={15} color="#FDE68A" aria-hidden="true" style={{ flexShrink: 0 }} />
             <span>
               <strong>Feliz Navidad</strong> a toda nuestra comunidad
             </span>
-            <Sparkles size={14} color="#FDE68A" aria-hidden="true" style={{ flexShrink: 0 }} />
+            <Sparkles size={15} color="#FDE68A" aria-hidden="true" style={{ flexShrink: 0 }} />
           </span>
 
           <button
