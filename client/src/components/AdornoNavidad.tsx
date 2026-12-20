@@ -163,9 +163,6 @@ const CSS = `
 .bk-luz-halo {
   animation: bk-nav-halo 2.5s ease-in-out var(--tw-del, 0s) infinite;
 }
-.bk-navidad-wrap[data-noche="true"] .bk-luz-foco {
-  filter: brightness(1.35) saturate(1.2);
-}
 .bk-navidad-wrap[data-noche="true"] .bk-luz-halo {
   animation-name: bk-nav-halo-noche;
 }
@@ -174,16 +171,16 @@ const CSS = `
   100% { transform: rotate(var(--rot, 5deg)); }
 }
 @keyframes bk-nav-twinkle {
-  0%, 100% { opacity: 1; filter: brightness(1.2); }
-  45%, 60% { opacity: 0.32; filter: brightness(0.7); }
+  0%, 100% { opacity: 1; }
+  45%, 60% { opacity: 0.36; }
 }
 @keyframes bk-nav-halo {
-  0%, 100% { opacity: 0.8; transform: scale(1.1); }
-  45%, 60% { opacity: 0.04; transform: scale(0.7); }
+  0%, 100% { opacity: 0.78; transform: scale(1.06); }
+  45%, 60% { opacity: 0.04; transform: scale(0.75); }
 }
 @keyframes bk-nav-halo-noche {
-  0%, 100% { opacity: 1; transform: scale(1.65); }
-  45%, 60% { opacity: 0.08; transform: scale(0.75); }
+  0%, 100% { opacity: 1; transform: scale(1.45); }
+  45%, 60% { opacity: 0.08; transform: scale(0.8); }
 }
 @media (max-width: 640px) {
   .bk-navidad-cinta {
@@ -255,6 +252,28 @@ export function AdornoNavidad() {
             viewBox="0 0 1440 76"
             preserveAspectRatio="xMidYMin slice"
           >
+            <defs>
+              <radialGradient id="nav-g-1" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stopColor="#8FD5A6" stopOpacity="0.92" />
+                <stop offset="50%" stopColor="#8FD5A6" stopOpacity="0.35" />
+                <stop offset="100%" stopColor="#8FD5A6" stopOpacity="0" />
+              </radialGradient>
+              <radialGradient id="nav-g-2" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stopColor="#6AA8F8" stopOpacity="0.95" />
+                <stop offset="50%" stopColor="#6AA8F8" stopOpacity="0.38" />
+                <stop offset="100%" stopColor="#6AA8F8" stopOpacity="0" />
+              </radialGradient>
+              <radialGradient id="nav-g-3" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stopColor="#EE3B3B" stopOpacity="0.96" />
+                <stop offset="50%" stopColor="#EE3B3B" stopOpacity="0.4" />
+                <stop offset="100%" stopColor="#EE3B3B" stopOpacity="0" />
+              </radialGradient>
+              <radialGradient id="nav-g-4" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stopColor="#F6C956" stopOpacity="0.96" />
+                <stop offset="50%" stopColor="#F6C956" stopOpacity="0.4" />
+                <stop offset="100%" stopColor="#F6C956" stopOpacity="0" />
+              </radialGradient>
+            </defs>
             <path
               d="M 0 6 Q 180 32 360 8 Q 540 32 720 8 Q 900 32 1080 8 Q 1260 32 1440 8"
               fill="none"
@@ -282,14 +301,13 @@ export function AdornoNavidad() {
                     <circle
                       cx="0"
                       cy="17"
-                      r="16"
-                      fill={luz.glow}
+                      r="24"
+                      fill={`url(#nav-g-${luz.grupo})`}
                       className="bk-luz-halo"
                       style={
                         {
                           "--tw-del": twDelay,
                           transformOrigin: "0px 17px",
-                          filter: "blur(6px)",
                         } as React.CSSProperties
                       }
                     />
