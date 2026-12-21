@@ -737,24 +737,28 @@ function BarraInscripcion({ ruta }: { ruta: string }) {
           key="barra-desktop"
           initial={{ opacity: 0, y: 24 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: 24 }}
           transition={{ duration: 0.28, ease: [0.22, 1, 0.36, 1] }}
-          style={{ position: "fixed", left: 24, bottom: 20, zIndex: 40, background: "rgba(15,45,86,0.96)", border: "1px solid rgba(232,220,201,0.28)", boxShadow: "0 14px 36px rgba(10,31,61,0.34)", borderRadius: 999, padding: "8px 10px 8px 18px", display: "flex", alignItems: "center", gap: 14, fontFamily: FONT, color: "#fff" }}
+          style={{ position: "fixed", left: 0, right: 0, bottom: 16, zIndex: 44, display: "flex", justifyContent: "center", pointerEvents: "none", fontFamily: FONT }}
         >
-          <span style={{ width: 8, height: 8, borderRadius: "50%", background: "#38BDF8", flexShrink: 0 }} aria-hidden="true" />
-          <div style={{ lineHeight: 1.2 }}>
-            <p style={{ margin: 0, fontSize: 13, fontWeight: 700, color: "#fff" }}>Admisión 2027</p>
-            <p style={{ margin: 0, fontSize: 12, color: "rgba(232,220,201,0.9)" }}>{sub}</p>
-          </div>
-          <a href={hrefCta} style={{ background: RED, color: "#fff", textDecoration: "none", fontWeight: 700, fontSize: 13.5, borderRadius: 999, padding: "10px 18px", whiteSpace: "nowrap", flexShrink: 0 }}>
-            Postular ahora →
-          </a>
-          <button
-            type="button"
-            aria-label="Cerrar aviso de postulación"
-            onClick={() => setCerrada(true)}
-            style={{ background: "transparent", border: "none", color: "rgba(255,255,255,0.65)", cursor: "pointer", padding: 6, fontSize: 16, lineHeight: 1, display: "flex", alignItems: "center" }}
+          <div
+            style={{ pointerEvents: "auto", background: "rgba(15,45,86,0.96)", border: "1px solid rgba(232,220,201,0.28)", boxShadow: "0 14px 36px rgba(10,31,61,0.34)", borderRadius: 999, padding: "8px 10px 8px 18px", display: "flex", alignItems: "center", gap: 14, color: "#fff" }}
           >
-            ×
-          </button>
+            <span style={{ width: 8, height: 8, borderRadius: "50%", background: "#38BDF8", flexShrink: 0 }} aria-hidden="true" />
+            <div style={{ lineHeight: 1.2 }}>
+              <p style={{ margin: 0, fontSize: 13, fontWeight: 700, color: "#fff" }}>Admisión 2027</p>
+              <p style={{ margin: 0, fontSize: 12, color: "rgba(232,220,201,0.9)" }}>{sub}</p>
+            </div>
+            <a href={hrefCta} style={{ background: RED, color: "#fff", textDecoration: "none", fontWeight: 700, fontSize: 13.5, borderRadius: 999, padding: "10px 18px", whiteSpace: "nowrap", flexShrink: 0 }}>
+              Postular ahora →
+            </a>
+            <button
+              type="button"
+              aria-label="Cerrar aviso de postulación"
+              onClick={() => setCerrada(true)}
+              style={{ background: "transparent", border: "none", color: "rgba(255,255,255,0.65)", cursor: "pointer", padding: 6, fontSize: 16, lineHeight: 1, display: "flex", alignItems: "center" }}
+            >
+              ×
+            </button>
+          </div>
         </motion.div>
       )}
     </AnimatePresence>
