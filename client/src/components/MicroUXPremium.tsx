@@ -56,7 +56,7 @@ export function MicroUXPremium({ mostrarBarraContextual = true }: { mostrarBarra
               style={{
                 position: "fixed",
                 left: 16,
-                bottom: "calc(16px + env(safe-area-inset-bottom, 0px))",
+                bottom: "calc(16px + var(--cta-bar, 0px) + env(safe-area-inset-bottom, 0px))",
                 zIndex: 45,
                 display: "inline-flex",
                 alignItems: "center",
