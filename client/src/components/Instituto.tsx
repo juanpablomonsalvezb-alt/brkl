@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { AnimatePresence, motion, useReducedMotion, useScroll, useTransform } from "framer-motion";
-import { ArrowRight, ArrowUpRight, ArrowLeft, Menu, X, ChevronDown } from "lucide-react";
+import { ArrowRight, ArrowUpRight, ArrowLeft, Menu, X, ChevronDown, CheckCircle2 } from "lucide-react";
+import { matriculaGratisVigente } from "../../../shared/precios";
 import type { AccionPortada } from "./BarkleyPortada";
 import "./instituto.css";
 import BloqueValor from "./BloqueValor";
@@ -66,12 +67,16 @@ export function CabeceraInstituto({ruta}:{ruta:string}) {
     }
     const ir=()=>{
       const id=location.hash.slice(1);
+      if(id && document.getElementById(id)) {
+        requestAnimationFrame(()=>document.getElementById(id)?.scrollIntoView({ behavior: "smooth" }));
+        return;
+      }
       const destino=Object.hasOwn(destinos,id) ? destinos[id] : null;
       if(destino && ruta!=="/"+destino) {
         location.replace("/"+destino+location.search+location.hash);
         return;
       }
-      if(id) requestAnimationFrame(()=>document.getElementById(id)?.scrollIntoView());
+      if(id) requestAnimationFrame(()=>document.getElementById(id)?.scrollIntoView({ behavior: "smooth" }));
     };
     ir();
     window.addEventListener("hashchange",ir);
@@ -143,7 +148,14 @@ export function InicioInstituto({medir}:{medir:(evento:AccionPortada)=>void}){
           <p className="bi-label">100 % asincrónico · Sin clases en vivo</p>
           <h1>{h.titulo}</h1>
           <p>{h.texto}</p>
-          <a className="bi-cta" href={h.href} onClick={()=>{if(indice===1)medir("explora_clase")}}>{h.accion} <ArrowRight/></a>
+          <div className="bi-hero-ctas">
+            <a className="bi-cta" href="#inscripcion">Postular Admisión 2027 <ArrowRight/></a>
+            <a className="bi-cta-sec" href={h.href} onClick={()=>{if(indice===1)medir("explora_clase")}}>{h.accion} <ArrowUpRight size={17}/></a>
+          </div>
+          <p className="bi-hero-trust">
+            <CheckCircle2 size={15} aria-hidden="true" />
+            <span>{matriculaGratisVigente() ? "Sin pago hoy · Matrícula $0 hasta el 31 dic · Te responde un asesor" : "Sin pago hoy · Arancel recién en enero 2027 · Te responde un asesor"}</span>
+          </p>
         </div>
         <div className="bi-controles">
           <span>0{indice+1} &nbsp; / &nbsp; 03</span>
@@ -211,7 +223,7 @@ export function InicioInstituto({medir}:{medir:(evento:AccionPortada)=>void}){
             <p className="bi-label">Admisión 2027</p>
             <h2 id="bi-cierre-titulo">Antes de elegir.</h2>
             <p>Revisa los aranceles, el calendario oficial y el acompañamiento en casa antes de reservar un cupo. Sin pagos hoy ni letra chica.</p>
-            <a className="bi-cta" href="/admision#inscripcion">Postular Admisión 2027 <ArrowRight/></a>
+            <a className="bi-cta" href="#inscripcion">Reservar cupo 2027 sin costo <ArrowRight/></a>
           </div>
           <div className="bi-cierre-grid">
             <a href="/admision#precio" onClick={()=>medir("consulta_arancel")}><span><strong>Aranceles y matrícula</strong><small>Cuotas, pago anual y retracto</small></span><ArrowUpRight/></a>
