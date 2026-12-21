@@ -60,8 +60,8 @@ const CSS = `
   justify-content: center;
   flex-wrap: wrap;
   gap: 8px 14px;
-  min-height: 54px;
-  padding: 12px 46px 13px 16px;
+  min-height: 98px;
+  padding: 14px 46px 58px 16px;
   background-color: #5C0F1D;
   background-image:
     linear-gradient(90deg, rgba(20, 4, 8, 0.22) 0%, rgba(45, 7, 15, 0.45) 30%, rgba(45, 7, 15, 0.45) 70%, rgba(20, 4, 8, 0.22) 100%),
@@ -118,8 +118,7 @@ const CSS = `
 .bk-navidad-cerrar {
   position: absolute;
   right: 10px;
-  top: 50%;
-  transform: translateY(-50%);
+  top: 14px;
   width: 26px;
   height: 26px;
   border-radius: 999px;
@@ -138,8 +137,8 @@ const CSS = `
   position: absolute;
   left: 0;
   right: 0;
-  top: 100%;
-  height: 76px;
+  bottom: -14px;
+  height: 72px;
   background: transparent;
   pointer-events: none;
   overflow: visible;
@@ -147,7 +146,7 @@ const CSS = `
 }
 .bk-navidad-svg {
   width: 100%;
-  height: 76px;
+  height: 72px;
   display: block;
   background: transparent;
   overflow: visible;
@@ -185,16 +184,23 @@ const CSS = `
 @media (max-width: 640px) {
   .bk-navidad-cinta {
     font-size: 12px;
-    padding: 7px 36px 8px 12px;
+    min-height: 88px;
+    padding: 10px 36px 50px 12px;
     gap: 6px 8px;
+  }
+  .bk-navidad-cerrar {
+    top: 10px;
   }
   .bk-navidad-btn-luz {
     font-size: 11.5px;
     padding: 3px 9px;
   }
-  .bk-navidad-guirnalda,
+  .bk-navidad-guirnalda {
+    bottom: -12px;
+    height: 58px;
+  }
   .bk-navidad-svg {
-    height: 62px;
+    height: 58px;
   }
 }
 @media (prefers-reduced-motion: reduce) {
