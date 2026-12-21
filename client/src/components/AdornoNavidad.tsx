@@ -150,11 +150,14 @@ const CSS = `
   display: block;
   background: transparent;
   overflow: visible;
+  transform-origin: 50% 0%;
+  animation: bk-nav-guirnalda 5.2s cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite alternate;
+  will-change: transform;
 }
 .bk-luz-grupo {
   transform-box: fill-box;
   transform-origin: 50% 0%;
-  animation: bk-nav-sway var(--sway-dur, 4.2s) ease-in-out var(--sway-del, 0s) infinite alternate;
+  animation: bk-nav-sway var(--sway-dur, 3.8s) cubic-bezier(0.45, 0.05, 0.55, 0.95) var(--sway-del, 0s) infinite alternate;
 }
 .bk-luz-foco {
   animation: bk-nav-twinkle 2.5s ease-in-out var(--tw-del, 0s) infinite;
@@ -165,9 +168,14 @@ const CSS = `
 .bk-navidad-wrap[data-noche="true"] .bk-luz-halo {
   animation-name: bk-nav-halo-noche;
 }
+@keyframes bk-nav-guirnalda {
+  0% { transform: translate3d(-4px, 0, 0) scaleY(0.96) rotate(-0.35deg); }
+  50% { transform: translate3d(0px, 2px, 0) scaleY(1.04) rotate(0deg); }
+  100% { transform: translate3d(4px, 0, 0) scaleY(0.97) rotate(0.35deg); }
+}
 @keyframes bk-nav-sway {
-  0% { transform: rotate(calc(var(--rot, 5deg) * -1)); }
-  100% { transform: rotate(var(--rot, 5deg)); }
+  0% { transform: rotate(calc(var(--rot, 8deg) * -1.45)); }
+  100% { transform: rotate(calc(var(--rot, 8deg) * 1.45)); }
 }
 @keyframes bk-nav-twinkle {
   0%, 100% { opacity: 1; }
@@ -204,7 +212,7 @@ const CSS = `
   }
 }
 @media (prefers-reduced-motion: reduce) {
-  .bk-luz-grupo, .bk-luz-foco, .bk-luz-halo { animation: none; }
+  .bk-navidad-svg, .bk-luz-grupo, .bk-luz-foco, .bk-luz-halo { animation: none; }
 }
 `;
 
