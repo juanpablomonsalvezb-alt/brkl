@@ -133,7 +133,9 @@ export default function BloqueValor() {
           </p>
 
           <div className="bv-cta-caja">
-            <a className="bv-cta" href="/admision#inscripcion">Inscribirme</a>
+            <a className="bv-cta" href="#inscripcion">
+              {matriculaGratisVigente() ? "Asegurar matrícula $0 →" : "Reservar cupo 2027 →"}
+            </a>
             <div className="bv-garantia">
               <ShieldCheck size={18} aria-hidden />
               <span>

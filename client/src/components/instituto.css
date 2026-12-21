@@ -40,8 +40,13 @@
 .bi-historia h1+p,.bi-home h2+p,.bi-intro h1+p{max-width:510px;font-size:clamp(17px,1.35vw,21px);line-height:1.55;margin:22px 0 28px;text-wrap:pretty}
 
 /* Botón CTA unificado en píldora con microinteracción de flecha */
-.bi-home .bi-cta{background:var(--tangerine);color:#fff;font-weight:700;font-size:16px;gap:16px;padding:15px 26px;border-radius:999px;box-shadow:0 8px 24px -8px rgba(2,132,199,.52);transition:background .2s var(--ease),transform .2s var(--ease)}
+.bi-hero-ctas{display:flex;flex-wrap:wrap;align-items:center;gap:12px}
+.bi-home .bi-cta{background:var(--tangerine);color:#fff;font-weight:700;font-size:16px;gap:14px;padding:15px 26px;border-radius:999px;box-shadow:0 8px 24px -8px rgba(2,132,199,.52);transition:background .2s var(--ease),transform .2s var(--ease)}
 .bi-home .bi-cta:hover{background:var(--tangerine-hover);text-decoration:none;transform:translateY(-1px)}
+.bi-cta-sec{display:inline-flex;align-items:center;gap:10px;padding:14px 22px;border-radius:999px;border:1.5px solid rgba(232,220,201,.55);background:rgba(15,45,86,.42);color:#fff;font-weight:600;font-size:15px;text-decoration:none;transition:background .2s var(--ease),border-color .2s var(--ease),transform .2s var(--ease)}
+.bi-cta-sec:hover{background:rgba(232,220,201,.16);border-color:#E8DCC9;text-decoration:none;transform:translateY(-1px)}
+.bi-hero-trust{display:inline-flex;align-items:center;gap:8px;margin:14px 0 0 !important;font-size:13px !important;line-height:1.4 !important;color:rgba(232,220,201,.92);font-weight:500;max-width:100% !important}
+.bi-hero-trust svg{color:#38BDF8;flex-shrink:0}
 .bi-cta svg{width:20px;transition:transform .2s var(--ease)}
 .bi-home .bi-cta:hover svg{transform:translateX(4px)}
 
@@ -137,7 +142,9 @@
 .bi-label{font-size:10px;margin-bottom:13px}
 .bi-historia h1{font-size:clamp(49px,13.7vw,76px)}
 .bi-historia h1+p{margin:15px 0 21px;font-size:16px}
-.bi-home .bi-cta{font-size:14.5px;padding:13px 20px;gap:12px}
+.bi-home .bi-cta{font-size:14.5px;padding:13px 20px;gap:10px}
+.bi-cta-sec{font-size:13.5px;padding:12px 16px;gap:8px}
+.bi-hero-trust{font-size:12px !important;margin-top:12px !important}
 .bi-controles{gap:6px;position:absolute;right:0;bottom:35px}
 .bi-controles button{width:38px;height:38px}
 .bi-controles svg{width:19px}

@@ -243,7 +243,7 @@ const INCLUSIVOS = [
 // Acá solo lo que es genuinamente nuevo en esta sección.
 const PROGRAMAS = [
   { title: "Certificación", sub: "Exámenes libres MINEDUC", text: "Validación oficial ante el Ministerio de Educación de Chile, desde 1° básico a 4° medio.", img: "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=700&q=75", href: "https://www.ayudamineduc.cl/ficha/examenes-libres-menores-de-18-anos-11" },
-  { title: "Familias", sub: "Portal Familia", text: "Transparencia total, sin preguntar cómo le fue: promedio general, avance por asignatura, días de estudio del mes y tutorías tomadas, en un panel que se actualiza solo. Lee los mensajes del asesor y ve qué entregas están en revisión — todo en modo observador, sin interferir en su proceso.", img: "/images/portal-familia.webp", href: "#inscripcion" },
+  { title: "Familias", sub: "Portal Familia", text: "Transparencia total, sin preguntar cómo le fue: promedio general, avance por asignatura, días de estudio del mes y tutorías tomadas, en un panel que se actualiza solo. Lee los mensajes del asesor y ve qué entregas están en revisión — todo en modo observador, sin interferir en su proceso.", img: "/images/portal-familia.webp", href: "/admision#inscripcion" },
 ];
 
 // Servicios que vienen incluidos en la matrícula, más allá de las clases. Se
@@ -547,7 +547,9 @@ function InscripcionForm() {
           {st==="loading" ? <Loader2 style={{ width: 18, height: 18 }} className="animate-spin" /> : isLast ? <>Quiero inscribirme <ArrowUpRight style={{ width: 18, height: 18 }} /></> : <>Siguiente <ArrowUpRight style={{ width: 18, height: 18 }} /></>}
         </button>
       </div>
-      <p style={{ fontSize: 13, opacity: 0.6, margin: 0 }}>Reserva ahora, sin costo — pagas a partir de enero 2027</p>
+      <p style={{ fontSize: 13, opacity: 0.72, margin: 0 }}>
+        {matriculaGratisVigente() ? "Sin pago hoy · Matrícula $0 hasta el 31 dic · Arancel desde enero 2027" : "Sin pago hoy · Arancel recién a partir de enero 2027"}
+      </p>
     </div>
   );
 }
@@ -664,15 +666,19 @@ function ResultadosModule() {
   );
 }
 
-function BarraInscripcion() {
+function BarraInscripcion({ ruta }: { ruta: string }) {
   const [pasoHero, setPasoHero] = useState(false);
   const [formVisible, setFormVisible] = useState(false);
+  const [cerrada, setCerrada] = useState(false);
   const [movil, setMovil] = useState(() => window.matchMedia("(max-width: 767px)").matches);
+  const tieneFormLocal = ruta === "/" || ruta === "/admision";
+  const hrefCta = tieneFormLocal ? "#inscripcion" : "/admision#inscripcion";
+  const sub = matriculaGratisVigente() ? "Matrícula $0 hasta 31 dic · Sin pago hoy" : "Reserva sin costo hoy";
 
   useEffect(() => {
     const mq = window.matchMedia("(max-width: 767px)");
     const onMq = () => setMovil(mq.matches);
-    const onScroll = () => setPasoHero(window.scrollY > window.innerHeight * 0.8);
+    const onScroll = () => setPasoHero(window.scrollY > window.innerHeight * (mq.matches ? 0.65 : 0.8));
     onScroll();
     mq.addEventListener("change", onMq);
     window.addEventListener("scroll", onScroll, { passive: true });
@@ -687,41 +693,68 @@ function BarraInscripcion() {
       window.removeEventListener("scroll", onScroll);
       io.disconnect();
     };
-  }, []);
+  }, [ruta]);
 
-  const visible = movil && pasoHero && !formVisible;
+  const visible = pasoHero && !formVisible && !cerrada;
   useEffect(() => {
-    document.documentElement.style.setProperty("--cta-bar", visible ? "72px" : "0px");
-    document.documentElement.toggleAttribute("data-cta-bar", visible);
+    const barraMovil = visible && movil;
+    document.documentElement.style.setProperty("--cta-bar", barraMovil ? "72px" : "0px");
+    document.documentElement.toggleAttribute("data-cta-bar", barraMovil);
     return () => {
       document.documentElement.style.removeProperty("--cta-bar");
       document.documentElement.removeAttribute("data-cta-bar");
     };
-  }, [visible]);
+  }, [visible, movil]);
 
   return (
     <AnimatePresence>
-      {visible && (
+      {visible && movil && (
         <motion.div
+          key="barra-movil"
           initial={{ y: 90 }} animate={{ y: 0 }} exit={{ y: 90 }}
           transition={{ duration: 0.3, ease: [0.22, 1, 0.36, 1] }}
-          style={{ position: "fixed", left: 0, right: 0, bottom: 0, zIndex: 40, background: "#fff", borderTop: "1px solid #e8ecf1", boxShadow: "0 -6px 24px rgba(0,20,60,0.1)", padding: "10px 16px calc(10px + env(safe-area-inset-bottom))", display: "flex", alignItems: "center", gap: 12, fontFamily: FONT }}
+          style={{ position: "fixed", left: 0, right: 0, bottom: 0, zIndex: 40, background: "#fff", borderTop: "1px solid #e8ecf1", boxShadow: "0 -6px 24px rgba(0,20,60,0.1)", padding: "10px 14px calc(10px + env(safe-area-inset-bottom))", display: "flex", alignItems: "center", gap: 10, fontFamily: FONT }}
         >
           <div style={{ flex: 1, minWidth: 0, lineHeight: 1.25 }}>
             <p style={{ margin: 0, fontSize: 13.5, fontWeight: 700, color: NAVY, whiteSpace: "nowrap" }}>Admisión 2027</p>
-            <p style={{ margin: 0, fontSize: 13, color: TEXT, whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>Reserva sin costo hoy</p>
+            <p style={{ margin: 0, fontSize: 12.5, color: TEXT, whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>{sub}</p>
           </div>
           <button
             type="button"
             aria-label="Abrir chat con Barkley"
             onClick={abrirChat}
-            style={{ width: 48, height: 48, borderRadius: "50%", background: NAVY, border: "none", display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0, cursor: "pointer" }}
+            style={{ width: 44, height: 44, borderRadius: "50%", background: NAVY, border: "none", display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0, cursor: "pointer" }}
           >
-            <MessageCircle style={{ width: 20, height: 20, color: "#fff" }} />
+            <MessageCircle style={{ width: 19, height: 19, color: "#fff" }} />
           </button>
-          <a href="/admision#inscripcion" style={{ background: RED, color: "#fff", textDecoration: "none", fontWeight: 700, fontSize: 14.5, borderRadius: 999, padding: "12px 18px", whiteSpace: "nowrap", flexShrink: 0 }}>
-            Reservar cupo →
+          <a href={hrefCta} style={{ background: RED, color: "#fff", textDecoration: "none", fontWeight: 700, fontSize: 14, borderRadius: 999, padding: "12px 16px", whiteSpace: "nowrap", flexShrink: 0 }}>
+            Postular →
           </a>
+        </motion.div>
+      )}
+      {visible && !movil && (
+        <motion.div
+          key="barra-desktop"
+          initial={{ opacity: 0, y: 24 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: 24 }}
+          transition={{ duration: 0.28, ease: [0.22, 1, 0.36, 1] }}
+          style={{ position: "fixed", left: 24, bottom: 20, zIndex: 40, background: "rgba(15,45,86,0.96)", border: "1px solid rgba(232,220,201,0.28)", boxShadow: "0 14px 36px rgba(10,31,61,0.34)", borderRadius: 999, padding: "8px 10px 8px 18px", display: "flex", alignItems: "center", gap: 14, fontFamily: FONT, color: "#fff" }}
+        >
+          <span style={{ width: 8, height: 8, borderRadius: "50%", background: "#38BDF8", flexShrink: 0 }} aria-hidden="true" />
+          <div style={{ lineHeight: 1.2 }}>
+            <p style={{ margin: 0, fontSize: 13, fontWeight: 700, color: "#fff" }}>Admisión 2027</p>
+            <p style={{ margin: 0, fontSize: 12, color: "rgba(232,220,201,0.9)" }}>{sub}</p>
+          </div>
+          <a href={hrefCta} style={{ background: RED, color: "#fff", textDecoration: "none", fontWeight: 700, fontSize: 13.5, borderRadius: 999, padding: "10px 18px", whiteSpace: "nowrap", flexShrink: 0 }}>
+            Postular ahora →
+          </a>
+          <button
+            type="button"
+            aria-label="Cerrar aviso de postulación"
+            onClick={() => setCerrada(true)}
+            style={{ background: "transparent", border: "none", color: "rgba(255,255,255,0.65)", cursor: "pointer", padding: 6, fontSize: 16, lineHeight: 1, display: "flex", alignItems: "center" }}
+          >
+            ×
+          </button>
         </motion.div>
       )}
     </AnimatePresence>
@@ -797,7 +830,12 @@ export default function Home() {
 
       <CabeceraInstituto ruta={ruta} />
 
-      {ruta === "/" && <InicioInstituto medir={medir} />}
+      {ruta === "/" && (
+        <>
+          <InicioInstituto medir={medir} />
+          <AdmisionSection anchorId="inscripcion" />
+        </>
+      )}
 
       {/* Botón flotante "volver arriba" — aparece tras pasar una pantalla de scroll,
           visible en cualquier dispositivo (a diferencia de la insignia del footer,
@@ -1141,7 +1179,7 @@ export default function Home() {
       <ReservationDialog open={callOpen} onOpenChange={setCallOpen} />
       <MicroUXPremium mostrarBarraContextual={ruta === "/"} />
       <SalesChatbot />
-      {ruta === "/admision" && <BarraInscripcion />}
+      <BarraInscripcion ruta={ruta} />
     </div>
   );
 }
