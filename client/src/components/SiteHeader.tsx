@@ -193,20 +193,16 @@ export function SiteHeader({ overlay = true, idioma = "es" }: { overlay?: boolea
         }
         @media (max-width: 760px) {
           [data-hdr="controls"] { width: auto !important; padding: 14px 16px !important; gap: 10px !important; }
-          [data-hdr="logo"] { padding: 16px 0 0 16px !important; gap: 10px !important; }
-          [data-hdr="logo-box"] { width: 56px !important; height: 56px !important; }
-          [data-hdr="logo-text"] { font-size: 14px !important; }
+          [data-hdr="logo"] { padding: 14px 0 14px 16px !important; gap: 10px !important; }
+          [data-hdr="logo-img"] { width: clamp(158px, 48vw, 215px) !important; }
           [data-hdr="solo-desktop"] { display: none !important; }
           .barkley-nav-grid { grid-template-columns: 1fr; gap: 26px; margin-top: 16px; }
           .barkley-nav-link { font-size: 18px; }
         }
       `}</style>
       <div style={{ display: "flex", alignItems: "flex-start", justifyContent: "space-between" }}>
-        <a href={en ? "/en" : "/"} data-hdr="logo" style={{ display: "flex", alignItems: "center", gap: 14, textDecoration: "none", padding: "30px 0 0 45px" }}>
-          <div data-hdr="logo-box" style={{ width: 84, height: 84, background: overlay ? "rgba(0,32,61,0.45)" : NAVY, border: overlay ? "2px solid #fff" : `2px solid ${NAVY}`, borderRadius: 2, display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0, padding: 12 }}>
-            <img src="/logos/barkley_isotipo_B_navy.svg" alt="Barkley" style={{ width: "100%", height: "100%", objectFit: "contain", filter: "brightness(0) invert(1)" }} />
-          </div>
-          <span data-hdr="logo-text" style={{ color: overlay ? "#fff" : NAVY, fontWeight: 700, fontSize: 19, lineHeight: 1.35, textShadow: overlay ? "0 1px 10px rgba(0,20,50,0.55)" : "none" }}>Barkley<br />{en ? "Online School" : "Colegio Online"}</span>
+        <a href={en ? "/en" : "/"} data-hdr="logo" style={{ display: "flex", alignItems: "center", gap: 14, textDecoration: "none", padding: "22px 0 22px 45px" }}>
+          <img data-hdr="logo-img" src={`/logos/barkley_logo${en ? "_en" : ""}_${overlay ? "blanco" : "navy"}.svg`} alt={en ? "Barkley Online School" : "Barkley Colegio Online"} width={265} height={60} style={{ width: 265, height: "auto", filter: overlay ? "drop-shadow(0 0 3px rgba(0,20,50,0.55)) drop-shadow(0 1px 12px rgba(0,20,50,0.6))" : "none" }} />
         </a>
         <div data-hdr="controls" style={{ display: "flex", alignItems: "center", justifyContent: "flex-end", gap: 18, background: "#FFFFFF", padding: "24px 28px", boxSizing: "border-box", flexShrink: 0 }}>
           <a href={en ? "/en/support" : "/formacion#mallas-2027"} data-hdr="solo-desktop" style={{ fontSize: 13.5, fontWeight: 700, color: NAVY, textDecoration: "none", letterSpacing: "0.04em" }}>{en ? "CURRICULUM" : "MALLAS 2027"}</a>

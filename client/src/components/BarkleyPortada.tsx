@@ -1,7 +1,6 @@
-import { useRef, useState } from "react";
-import { AnimatePresence, motion, useMotionValueEvent, useReducedMotion, useScroll } from "framer-motion";
+import { useState } from "react";
+import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
 import { Check, Play } from "lucide-react";
-import { irAFraccion, useScrollFijo } from "@/hooks/use-scroll-fijo";
 import "./barkley-portada.css";
 
 const pasos = [
@@ -14,25 +13,13 @@ export type AccionPortada = "explora_clase" | "consulta_arancel" | "abre_test" |
 export function BarkleyPortada({ medir }: { medir: (accion: AccionPortada) => void }) {
   const [paso, cambiar] = useState(0);
   const [respuesta, elegir] = useState("");
-  const fija = useScrollFijo();
   const reducir = !!useReducedMotion();
-  const escena = useRef<HTMLElement>(null);
-  const { scrollYProgress } = useScroll({ target: escena, offset: ["start start", "end end"] });
-
-  // En escritorio, el paso lo decide el scroll: la sección queda fija y la lección avanza al bajar.
-  useMotionValueEvent(scrollYProgress, "change", (p) => {
-    if (!fija) return;
-    const siguiente = Math.min(pasos.length - 1, Math.floor(p * pasos.length));
-    if (siguiente !== paso) { cambiar(siguiente); elegir(""); }
-  });
-
   const elegirPaso = (i: number) => {
-    if (fija) irAFraccion(escena.current, (i + 0.5) / pasos.length, reducir);
     cambiar(i); elegir("");
   };
 
   return <>
-    <section ref={escena} className="bk-clase-escena" data-fija={fija || undefined} id="clase-barkley" aria-labelledby="bk-ejemplo">
+    <section className="bk-clase-escena" id="clase-barkley" aria-labelledby="bk-ejemplo">
       <div className="bk-clase">
         <div className="bk-clase-texto">
           <p className="bk-etiqueta">El método en práctica  /  Matemática</p>
@@ -62,7 +49,6 @@ export function BarkleyPortada({ medir }: { medir: (accion: AccionPortada) => vo
               {paso===0 ? <><span className="bk-entero"/>1 entero</> : <><span className="bk-disco bk-cuartos"/>{paso===1 || respuesta!=="2/4" ? (paso===1 ? "2/4" : "?") : <strong><Check/> ½ = 2/4</strong>}</>}
             </div>
           </div>
-          {fija && <div className="bk-riel" aria-hidden="true">{pasos.map((_, i) => <i key={i} data-activo={i <= paso || undefined} />)}</div>}
         </div>
       </div>
     </section>

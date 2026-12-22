@@ -1,8 +1,7 @@
-import { useEffect, useRef, useState } from "react";
-import { motion, useMotionValueEvent, useReducedMotion, useScroll, useTransform } from "framer-motion";
+import { useRef, useState } from "react";
+import { useReducedMotion } from "framer-motion";
 import { ArrowLeft, ArrowRight, ArrowUpRight } from "lucide-react";
 import { EscenaAnimadaMetodo, type PilarMetodoId } from "./EscenaAnimadaMetodo";
-import { irAFraccion, useScrollFijo } from "@/hooks/use-scroll-fijo";
 import "./metodo-portada.css";
 
 const pilares: readonly {
@@ -58,9 +57,9 @@ const pilares: readonly {
 const TOTAL = pilares.length;
 const dos = (n: number) => String(n).padStart(2, "0");
 
-function Panel({ pilar, i, activo, onFocus }: { pilar: (typeof pilares)[number]; i: number; activo: boolean; onFocus?: () => void }) {
+function Panel({ pilar, i, activo }: { pilar: (typeof pilares)[number]; i: number; activo: boolean }) {
   return (
-    <section className="bk-metodo-panel" id={`metodo-${pilar.id}`} aria-labelledby={`titulo-${pilar.id}`} onFocus={onFocus}>
+    <section className="bk-metodo-panel" id={`metodo-${pilar.id}`} aria-labelledby={`titulo-${pilar.id}`}>
       <div className="bk-metodo-arte">
         <EscenaAnimadaMetodo id={pilar.id} activo={activo} />
       </div>
@@ -74,63 +73,8 @@ function Panel({ pilar, i, activo, onFocus }: { pilar: (typeof pilares)[number];
   );
 }
 
-/** Escritorio: la sección queda fija y los 5 pilares pasan de lado mientras se baja. */
-function MetodoHorizontal() {
-  const seccion = useRef<HTMLElement>(null);
-  const pista = useRef<HTMLDivElement>(null);
-  const distancia = useRef(0);
-  const [alto, setAlto] = useState(0);
-  const [activo, setActivo] = useState(0);
-  const reducir = !!useReducedMotion();
-  const { scrollYProgress } = useScroll({ target: seccion, offset: ["start start", "end end"] });
-  const x = useTransform(scrollYProgress, (p) => -p * distancia.current);
-
-  useEffect(() => {
-    const el = pista.current;
-    if (!el) return;
-    const medir = () => {
-      distancia.current = Math.max(0, el.scrollWidth - el.clientWidth);
-      setAlto(distancia.current);
-    };
-    medir();
-    const ro = new ResizeObserver(medir);
-    ro.observe(el);
-    return () => ro.disconnect();
-  }, []);
-
-  useMotionValueEvent(scrollYProgress, "change", (p) => setActivo(Math.min(TOTAL - 1, Math.round(p * (TOTAL - 1)))));
-  const ir = (i: number) => irAFraccion(seccion.current, i / (TOTAL - 1), reducir);
-
-  return (
-    <section ref={seccion} className="bk-metodo bk-metodo-h" aria-labelledby="bk-metodo-title" style={{ height: `calc(100svh + ${alto}px)` }}>
-      <div className="bk-metodo-fijo">
-        <div className="bi-wrap bk-metodo-cabeza">
-          <div>
-            <p className="bi-label">El método Barkley</p>
-            <h2 id="bk-metodo-title">Así se aprende en Barkley.</h2>
-          </div>
-          <div className="bk-metodo-paginador">
-            <span className="bk-metodo-contador" aria-hidden="true"><strong>{dos(activo + 1)}</strong> / {dos(TOTAL)}</span>
-            <nav aria-label="Pilares del método">
-              {pilares.map((p, i) => (
-                <button key={p.id} type="button" aria-label={p.name} aria-current={i === activo ? "step" : undefined} onClick={() => ir(i)} />
-              ))}
-            </nav>
-          </div>
-        </div>
-        <div className="bk-metodo-ventana">
-          <motion.div ref={pista} className="bk-metodo-pista" style={{ x }}>
-            {pilares.map((p, i) => <Panel key={p.id} pilar={p} i={i} activo={i === activo} onFocus={() => ir(i)} />)}
-          </motion.div>
-        </div>
-        <div className="bi-wrap"><div className="bk-metodo-barra"><motion.span style={{ scaleX: scrollYProgress }} /></div></div>
-      </div>
-    </section>
-  );
-}
-
-/** Celular, tablet o "reducir movimiento": carrusel nativo para deslizar con el dedo. */
-function MetodoDeslizable() {
+/** Carrusel nativo: se pasa con flechas o deslizando, sin retener el desplazamiento de la página. */
+export function MetodoPortada() {
   const pista = useRef<HTMLDivElement>(null);
   const [activo, setActivo] = useState(0);
   const reducir = !!useReducedMotion();
@@ -147,7 +91,10 @@ function MetodoDeslizable() {
   };
   const alDeslizar = () => {
     const el = pista.current;
-    if (el) setActivo(Math.min(TOTAL - 1, Math.round(el.scrollLeft / Math.max(1, paso() + 16))));
+    if (!el) return;
+    // En pantallas anchas la última tarjeta no llega al borde izquierdo: manda el final del recorrido.
+    const alFinal = el.scrollLeft >= el.scrollWidth - el.clientWidth - 2;
+    setActivo(alFinal ? TOTAL - 1 : Math.min(TOTAL - 1, Math.round(el.scrollLeft / Math.max(1, paso() + 16))));
   };
   return (
     <section className="bk-metodo bk-metodo-d" aria-labelledby="bk-metodo-title">
@@ -167,8 +114,4 @@ function MetodoDeslizable() {
       </div>
     </section>
   );
-}
-
-export function MetodoPortada() {
-  return useScrollFijo() ? <MetodoHorizontal /> : <MetodoDeslizable />;
 }

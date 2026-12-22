@@ -101,28 +101,13 @@
 .bk-metodo-paginador{display:flex;align-items:center;gap:14px;flex-shrink:0;padding-bottom:10px}
 .bk-metodo-contador{font:500 15px/1 system-ui,sans-serif;font-variant-numeric:tabular-nums;color:#4A607A;letter-spacing:.06em}
 .bk-metodo-contador strong{font:500 34px/1 'Newsreader',Georgia,serif;color:#0A192F;letter-spacing:-.02em;margin-right:4px}
-.bk-metodo-paginador nav{display:flex;gap:6px}
-.bk-metodo-paginador nav button{width:26px;height:4px;border:0;border-radius:2px;background:#CFDCEB;cursor:pointer;padding:0;transition:background .2s ease,width .2s ease}
-.bk-metodo-paginador nav button[aria-current]{background:#0284C7;width:40px}
 .bk-metodo-flecha{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;border:1px solid #0A192F;background:transparent;color:#0A192F;cursor:pointer}
 .bk-metodo-flecha:disabled{opacity:.3;cursor:default}
 
-/* Escritorio: sección fija con desplazamiento lateral */
-.bk-metodo-h{position:relative}
-.bk-metodo-fijo{position:sticky;top:0;height:100svh;display:flex;flex-direction:column;justify-content:center;gap:clamp(18px,3vh,34px);overflow:hidden}
-.bk-metodo-ventana{overflow:hidden;padding-inline:6.5%}
-.bk-metodo-pista{display:flex;gap:28px;will-change:transform}
-.bk-metodo-h .bk-metodo-panel{flex:0 0 min(1040px,76vw);height:min(540px,calc(100svh - 290px))}
-.bk-metodo-h .bk-metodo-arte{min-height:0;height:100%}
-.bk-metodo-h .bk-metodo-panel:nth-child(even) .bk-metodo-arte{grid-column:2;grid-row:1}
-.bk-metodo-h .bk-metodo-panel:nth-child(even) .bk-metodo-copy{grid-column:1;grid-row:1}
-.bk-metodo-barra{height:3px;background:#CFDCEB;border-radius:999px;overflow:hidden}
-.bk-metodo-barra span{display:block;height:100%;background:linear-gradient(90deg, #0284C7 0%, #38BDF8 100%);transform-origin:left}
-
-/* Celular, tablet o movimiento reducido: carrusel nativo para deslizar */
+/* Carrusel nativo para deslizar */
 .bk-metodo-d{padding:clamp(48px,7vw,104px) 0}
 .bk-metodo-d .bk-metodo-cabeza{margin-bottom:clamp(20px,3vw,36px)}
-.bk-metodo-carrusel{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:6.5%;padding:4px 6.5% 18px;scrollbar-width:none;overscroll-behavior-x:contain}
+.bk-metodo-carrusel{--orilla:max(6.5%,calc((100% - 1480px)/2));display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:var(--orilla);padding:4px var(--orilla) 18px;scrollbar-width:none;overscroll-behavior-x:contain}
 .bk-metodo-carrusel::-webkit-scrollbar{display:none}
 .bk-metodo-d .bk-metodo-panel{flex:0 0 min(880px,86%);scroll-snap-align:start}
 @media(max-width:900px){

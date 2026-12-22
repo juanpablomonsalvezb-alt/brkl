@@ -92,7 +92,7 @@ export function CabeceraInstituto({ruta}:{ruta:string}) {
         <a href="/en" lang="en">EN</a>
       </div></div>
       <div className="bi-nav bi-wrap">
-        <a href="/" className="bi-marca" aria-label="Barkley, inicio"><img alt="" src="/logos/barkley_isotipo_B_navy.svg"/><span>Barkley<small>Colegio Online</small></span></a>
+        <a href="/" className="bi-marca" aria-label="Barkley, inicio"><img alt="" src="/logos/barkley_logo_blanco.svg" width={265} height={60}/></a>
         <button aria-controls="bi-navegacion" aria-expanded={abierto} onClick={()=>abrir(!abierto)}>{abierto?<X/>:<Menu/>} Menú</button>
         <nav id="bi-navegacion" aria-label="Principal" data-open={abierto}>
           {[...secciones.slice(0,-1),["/vortice/demo","Demo Vórtice"],...secciones.slice(-1)].map(([url,nombre])=><a key={url} href={url} aria-current={ruta===url?"page":undefined}>{nombre}{url==="/admision"&&<ArrowUpRight/>}</a>)}
@@ -192,7 +192,7 @@ export function InicioInstituto({medir}:{medir:(evento:AccionPortada)=>void}){
               viewport={{ once: true, amount: 0.2 }}
               transition={{ duration: 0.6, delay: i * 0.1, ease: [0.23, 1, 0.32, 1] }}
             >
-              <img src={etapa.img} loading="lazy" alt={`${etapa.nivel} (${etapa.rango})`} />
+              <img src={etapa.img} loading="lazy" decoding="async" alt={`${etapa.nivel} (${etapa.rango})`} />
               <span className="bi-etapa-pill">{etapa.num} · {etapa.rango}</span>
               <div className="bi-etapa-info">
                 <div>
@@ -220,7 +220,7 @@ export function InicioInstituto({medir}:{medir:(evento:AccionPortada)=>void}){
     <section className="bi-cierre-sec" aria-labelledby="bi-cierre-titulo">
       <div className="bi-wrap">
         <div className="bi-cierre">
-          <img className="bi-cierre-bg" src="/images/barkley-apoyo-en-casa.webp" loading="lazy" alt="" aria-hidden="true" />
+          <img className="bi-cierre-bg" src="/images/barkley-apoyo-en-casa.webp" loading="lazy" decoding="async" alt="" aria-hidden="true" />
           <div className="bi-cierre-copy">
             <p className="bi-label">Admisión 2027</p>
             <h2 id="bi-cierre-titulo">Antes de elegir.</h2>

@@ -553,7 +553,7 @@ export default function VorticeAula() {
               <span className="vx-aula-orbita-aro vx-aula-orbita-aro-ext" />
               <span className="vx-aula-orbita-aro vx-aula-orbita-aro-int" />
               <span className="vx-aula-orbita-nucleo">
-                <img src="/logos/barkley_isotipo_B_navy.svg" alt="" width={28} height={28} />
+                <img src="/logos/barkley_sello_navy.svg" alt="" width={28} height={28} />
               </span>
             </div>
             <h2 className="vx-aula-cargando-titulo">Preparando tu Aula de Estudio</h2>
