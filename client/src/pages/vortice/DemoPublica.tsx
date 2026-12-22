@@ -1,5 +1,6 @@
 import { BannerModulo } from "@/components/vortice/BannerModulo";
 import { InicioContenido, RutaContenido, TramosContenido, type EtapaContenido, type PaginasContenido, type TramoContenido } from "@/components/vortice/RutaContenido";
+import { etapasLogradas } from "@/components/vortice/etapasLogradas";
 import { ActividadDemo, recorridoCiencias } from "./ActividadesDemoCiencias";
 import "./aula-limpia.css";
 import { lazy, Suspense, useEffect, useState } from "react";
@@ -44,6 +45,8 @@ const etiquetas: Record<string, string> = {
 function ModuloDemo() {
   const [contenido, seleccionar] = useState(contenidos[0]);
   const [etapa, setEtapa] = useState<EtapaContenido>("ubicar");
+  const [cerradas, setCerradas] = useState<ReadonlySet<EtapaContenido>>(new Set());
+  const [resueltas, setResueltas] = useState<ReadonlySet<string>>(new Set());
   const [tipo, cambiarTipo] = useState("video1");
   const [tramo, setTramo] = useState<number[] | null>(null);
   const libro = obtenerLibroMineducParaOa(contenido.id);
@@ -58,6 +61,10 @@ function ModuloDemo() {
     cambiarTipo(id);
     setEtapa("estudiar");
   }
+  const cerrar = (e: EtapaContenido) => setCerradas((previas) => new Set(previas).add(e));
+  const logradas = etapasLogradas({
+    cerradas, ejercicios: ["practicar"], correctos: resueltas, comprobado: resueltas.has("comprobar"),
+  });
   const recorrido = recorridoCiencias[contenido.id as keyof typeof recorridoCiencias];
   const tramos: TramoContenido[] = [1, 2].map(numero => {
     const video = `video${numero}`;
@@ -84,6 +91,8 @@ function ModuloDemo() {
             setTramo(null);
             seleccionar(contenidos.find(c => c.id === e.target.value)!);
             cambiarTipo("video1");
+            setCerradas(new Set());
+            setResueltas(new Set());
             setEtapa("ubicar");
           }}>
             {contenidos.map(c => <option key={c.id} value={c.id}>{c.titulo}</option>)}
@@ -92,13 +101,14 @@ function ModuloDemo() {
       </div>
       <h1 className="sr-only">Aula de muestra de Vórtice</h1>
       <BannerModulo modulo="Módulo 1 · Biología" asignatura="Ciencias Naturales" curso="8.º básico" />
-      <div className="mt-3"><RutaContenido etapa={etapa} cambiar={setEtapa} /></div>
+      <div className="mt-3"><RutaContenido etapa={etapa} logradas={logradas} cambiar={setEtapa} /></div>
       {etapa === "ubicar" && (
         <InicioContenido objetivo={recorrido.objetivo} pregunta={recorrido.inicio} inicioEnVideo
-          empezar={() => estudiar("video1")} leer={() => estudiar("guia")} />
+          empezar={() => { cerrar("ubicar"); estudiar("video1"); }} leer={() => { cerrar("ubicar"); estudiar("guia"); }} />
       )}
       {(etapa === "practicar" || etapa === "comprobar") && (
         <ActividadDemo key={contenido.id + etapa} actividad={recorrido[etapa]} comprobacion={etapa === "comprobar"}
+          lograr={() => setResueltas((previas) => new Set(previas).add(etapa))}
           seguir={() => setEtapa("comprobar")} revisar={() => estudiar("guia")} />
       )}
       {etapa === "estudiar" && <section className="vx-paper my-4 rounded-2xl border p-4 sm:p-5" aria-label="Recursos del contenido">
@@ -136,7 +146,7 @@ function ModuloDemo() {
             Abrir la infografía en tamaño completo
           </a>
         )}
-        <button type="button" className="vx-aula-btn-primario mt-5" onClick={() => setEtapa("practicar")}>Ir a «Practico»</button>
+        <button type="button" className="vx-aula-btn-primario mt-5" onClick={() => { cerrar("estudiar"); setEtapa("practicar"); }}>Terminé de estudiar, ir a «Practico»</button>
       </section>}
     </div>
   );

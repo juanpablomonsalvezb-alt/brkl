@@ -1,32 +1,36 @@
 import { Check } from "lucide-react";
+import type { EtapaContenido } from "./etapasLogradas";
 
-export type EtapaContenido = "ubicar" | "estudiar" | "practicar" | "comprobar";
+export type { EtapaContenido };
 export type PaginasContenido = readonly [number, number];
 
 const etapas: ReadonlyArray<[EtapaContenido, string]> = [
   ["ubicar", "Me ubico"], ["estudiar", "Aprendo"], ["practicar", "Practico"], ["comprobar", "Compruebo"],
 ];
 
-export function RutaContenido({ etapa, cambiar }: { etapa: EtapaContenido; cambiar: (etapa: EtapaContenido) => void }) {
-  const indice = Math.max(0, etapas.findIndex(([id]) => id === etapa));
-  const porcentaje = ((indice + 1) / etapas.length) * 100;
+export function RutaContenido({ etapa, logradas, cambiar }: {
+  etapa: EtapaContenido;
+  logradas: ReadonlySet<EtapaContenido>;
+  cambiar: (etapa: EtapaContenido) => void;
+}) {
+  const porcentaje = (logradas.size / etapas.length) * 100;
   return (
     <div className="space-y-2">
       <nav className="vx-aula-stepper vx-ruta-contenido" aria-label="Recorrido del contenido">
         {etapas.map(([id, titulo], i) => {
           const actual = id === etapa;
-          const previa = i < indice;
+          const lograda = logradas.has(id);
           return (
             <button key={id} type="button" aria-current={actual ? "step" : undefined}
               className={`vx-aula-step-btn ${actual ? "activo" : ""}`} onClick={() => cambiar(id)}>
-              {previa ? (
+              {lograda ? (
                 <span aria-hidden="true" className="inline-flex h-4 w-4 items-center justify-center rounded-full bg-[var(--vx-primary-soft,#E0F2FE)] text-[var(--vx-primary,#0369A1)]">
                   <Check size={11} strokeWidth={3} />
                 </span>
               ) : (
                 <span aria-hidden="true" className="text-xs font-semibold opacity-70">{i + 1}.</span>
               )}
-              <span>{titulo}</span>
+              <span>{titulo}{lograda && <span className="sr-only">, completada</span>}</span>
             </button>
           );
         })}

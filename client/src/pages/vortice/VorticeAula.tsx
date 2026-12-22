@@ -1,4 +1,5 @@
 import { BannerModulo } from "@/components/vortice/BannerModulo";
+import { etapasLogradas } from "@/components/vortice/etapasLogradas";
 import { InicioContenido, RutaContenido, TramosContenido, type EtapaContenido, type PaginasContenido, type TramoContenido } from "@/components/vortice/RutaContenido";
 // Aula Universal Limpia de Vórtice (arquitectura Khan Academy + Coursera):
 // - Índice lateral plegable con selector de asignatura y lista de capítulos por unidad.
@@ -297,6 +298,7 @@ export default function VorticeAula() {
   }, [formatoEstudio, libroMineduc]);
 
   const modoVisorMineduc = pasoSimple === "estudiar" && formatoEstudio === "libro_mineduc" && Boolean(libroMineduc);
+  const [etapasCerradas, setEtapasCerradas] = useState<ReadonlySet<EtapaContenido>>(new Set());
   const [idxPractica, setIdxPractica] = useState(0);
   const [respPractica, setRespPractica] = useState<Record<string, PracticaRespuestaEstado>>({});
   const [nivelPistaPorEj, setNivelPistaPorEj] = useState<Record<string, 1 | 2 | 3>>({});
@@ -327,6 +329,7 @@ export default function VorticeAula() {
     hidratacionRef.current = leccion.oaId;
     voz.detener();
     setFormatoEstudio("libro");
+    setEtapasCerradas(new Set());
     setIdxPractica(0);
     setRespPractica({});
     setNivelPistaPorEj({});
@@ -636,6 +639,18 @@ export default function VorticeAula() {
     setVideoActivoIdx(0);
     cambiarPaso("estudiar");
   }
+  const cerrarEtapa = (etapa: EtapaContenido) => setEtapasCerradas((previas) => new Set(previas).add(etapa));
+  function terminarEstudio() {
+    cerrarEtapa("estudiar");
+    cambiarPaso("practicar");
+  }
+  // `practicaLograda` del servidor solo se activa al lograr la comprobación.
+  const logradas = etapasLogradas({
+    cerradas: etapasCerradas,
+    ejercicios: leccion.ejerciciosPractica.map((ej) => ej.id),
+    correctos: new Set(Object.keys(respPractica).filter((id) => respPractica[id].correcta)),
+    comprobado: Boolean(progresoActual?.practicaLograda),
+  });
   const fuente = leccion.apoyos.fuenteMultimediaMineduc;
   const tramos: TramoContenido[] = ([1, 2] as const).flatMap((parte) => {
     const paginas = fuente?.paginas?.[`video${parte}`];
@@ -1117,11 +1132,11 @@ export default function VorticeAula() {
                   );
                 })()}
 
-                <RutaContenido etapa={pasoSimple} cambiar={cambiarPaso} />
+                <RutaContenido etapa={pasoSimple} logradas={logradas} cambiar={cambiarPaso} />
                 {pasoSimple === "ubicar" && (
                   <InicioContenido objetivo={leccion.objetivo} inicioEnVideo={videosLista.length > 0 && !/^[1-4]b$/i.test(asignaturaActiva?.levelId ?? "")}
-                    empezar={() => comenzarEstudio(videosLista.length && !/^[1-4]b$/i.test(asignaturaActiva?.levelId ?? "") ? "video" : "libro")}
-                    leer={() => comenzarEstudio("libro")} />
+                    empezar={() => { cerrarEtapa("ubicar"); comenzarEstudio(videosLista.length && !/^[1-4]b$/i.test(asignaturaActiva?.levelId ?? "") ? "video" : "libro"); }}
+                    leer={() => { cerrarEtapa("ubicar"); comenzarEstudio("libro"); }} />
                 )}
 
                 {errorAccion && (
@@ -1230,6 +1245,8 @@ export default function VorticeAula() {
                         onIrAlAula={(oaIdDestino, pasoDestino) => {
                           if (oaIdDestino !== leccion.oaId) {
                             navegarAOa(oaIdDestino);
+                          } else if (pasoDestino === "intentalo") {
+                            terminarEstudio();
                           } else {
                             cambiarPaso(pasoDbASimple(pasoDestino));
                           }
@@ -1453,8 +1470,8 @@ export default function VorticeAula() {
                       <span style={{ fontSize: 13, color: "var(--vx-muted, #5A6273)" }}>
                         Cuando termines de revisar el capítulo, pasa a practicar.
                       </span>
-                      <button type="button" className="vx-aula-btn-primario" onClick={() => cambiarPaso("practicar")}>
-                        Continuar a Practicar
+                      <button type="button" className="vx-aula-btn-primario" onClick={terminarEstudio}>
+                        Terminé de estudiar, ir a Practico
                         <ArrowRight size={16} />
                       </button>
                     </div>
