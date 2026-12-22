@@ -13,16 +13,24 @@ const CSS = `
   justify-content: center;
   height: 124px;
   padding-bottom: 9px;
-  overflow: hidden;
-  background: radial-gradient(ellipse 60% 120% at 50% 100%, #7A0D26 0%, #3D0311 100%);
-  box-shadow: inset 0 -1px 0 rgba(253, 230, 138, 0.45);
   color: #FFFDF7;
   font: 600 15px/1.3 'Instrument Sans', system-ui, sans-serif;
   text-align: center;
 }
+/* Sin fondo: la guirnalda cuelga sobre la portada y la barra de portales se funde con ella. */
+.bk-navidad + .bi-utility { background: transparent; }
+/* Velo que se desvanece: mantiene legibles el saludo y los portales sobre fotos claras. */
+.bk-navidad::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 -72px;
+  z-index: -1;
+  background: linear-gradient(rgba(5, 16, 36, 0.15), rgba(5, 16, 36, 0.4) 60%, rgba(5, 16, 36, 0.52) 78%, transparent);
+  pointer-events: none;
+}
 .bk-navidad canvas { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
 .bk-navidad > span, .bk-navidad button { z-index: 1; }
-.bk-navidad > span { position: relative; text-shadow: 0 1px 6px rgba(40, 2, 10, 0.9); }
+.bk-navidad > span { position: relative; text-shadow: 0 1px 3px rgba(3, 10, 24, 0.9), 0 0 16px rgba(3, 10, 24, 0.8); }
 .bk-navidad strong {
   display: block;
   font: 600 27px/1.1 'Newsreader', Georgia, serif;
@@ -38,11 +46,11 @@ const CSS = `
   place-items: center;
   border: 0;
   border-radius: 999px;
-  background: rgba(46, 2, 12, 0.82);
+  background: rgba(5, 16, 36, 0.72);
   color: inherit;
   cursor: pointer;
 }
-.bk-navidad button:hover { background: #2E020C; }
+.bk-navidad button:hover { background: #051024; }
 @media (max-width: 640px) {
   .bk-navidad { height: 98px; padding-bottom: 7px; font-size: 13px; }
   .bk-navidad strong { font-size: 22px; }

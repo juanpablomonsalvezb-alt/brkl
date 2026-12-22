@@ -175,7 +175,8 @@ export function animarGuirnalda(canvas: HTMLCanvasElement): () => void {
     if (quieta.matches) return;
     c.fillStyle = "#FFFFFF";
     for (const s of copos) {
-      c.globalAlpha = 0.3 + 0.25 * (s.r / dpr);
+      // Se desvanece al llegar abajo: la franja no tiene fondo que la corte.
+      c.globalAlpha = (0.3 + 0.25 * (s.r / dpr)) * Math.min(1, Math.max(0, (canvas.height - s.y) / (canvas.height * 0.35)));
       c.beginPath();
       c.arc(s.x, s.y, s.r, 0, 7);
       c.fill();
