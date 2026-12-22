@@ -1245,6 +1245,8 @@ export default function VorticeAula() {
                         onIrAlAula={(oaIdDestino, pasoDestino) => {
                           if (oaIdDestino !== leccion.oaId) {
                             navegarAOa(oaIdDestino);
+                          } else if (pasoDestino === "intentalo") {
+                            terminarEstudio();
                           } else {
                             cambiarPaso(pasoDbASimple(pasoDestino));
                           }
