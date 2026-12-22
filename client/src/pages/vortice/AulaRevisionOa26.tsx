@@ -19,7 +19,7 @@ function GraficoBarras({ titulo, columnas, filas, escala }: EjercicioGraficoPubl
           <div key={etiqueta} className="contents">
             <span className="text-sm">{etiqueta}</span>
             <div className="border-l border-[#5E5D59] bg-[#F4F5FA]" data-aula-barra>
-              <div className="h-6 bg-[#253D8A]" style={{ width: `${100 * valor / escala.max}%` }} />
+              <div className="h-6 bg-[#244A3F]" style={{ width: `${100 * valor / escala.max}%` }} />
             </div>
           </div>
         ))}

@@ -24,7 +24,7 @@ export function RutaContenido({ etapa, logradas, cambiar }: {
             <button key={id} type="button" aria-current={actual ? "step" : undefined}
               className={`vx-aula-step-btn ${actual ? "activo" : ""}`} onClick={() => cambiar(id)}>
               {lograda ? (
-                <span aria-hidden="true" className="inline-flex h-4 w-4 items-center justify-center rounded-full bg-[var(--vx-primary-soft,#E0F2FE)] text-[var(--vx-primary,#0369A1)]">
+                <span aria-hidden="true" className="inline-flex h-4 w-4 items-center justify-center rounded-full bg-[var(--vx-primary-soft,#DEF4EE)] text-[var(--vx-primary,#25705A)]">
                   <Check size={11} strokeWidth={3} />
                 </span>
               ) : (
@@ -35,9 +35,9 @@ export function RutaContenido({ etapa, logradas, cambiar }: {
           );
         })}
       </nav>
-      <div className="h-1 w-full overflow-hidden rounded-full bg-[var(--vx-line,#CFDCEB)]" aria-hidden="true">
+      <div className="h-1 w-full overflow-hidden rounded-full bg-[var(--vx-line,#CADFD9)]" aria-hidden="true">
         <div
-          className="h-full rounded-full bg-[var(--vx-primary-2,#0284C7)] transition-all duration-300"
+          className="h-full rounded-full bg-[var(--vx-primary-2,#2F8C71)] transition-all duration-300"
           style={{ width: `${porcentaje}%` }}
         />
       </div>
@@ -74,10 +74,10 @@ export function TramosContenido({ tramos }: { tramos: readonly TramoContenido[] 
   if (!tramos.length) return null;
   return <section aria-label="Tramos de estudio" className="mb-3 grid gap-2.5 sm:grid-cols-2">
     {tramos.map(({ titulo, paginas, recursos }, i) => (
-      <div className="rounded-xl border border-[var(--vx-line,#CFDCEB)] bg-[var(--vx-bg,#F5F8FC)] p-3" key={i}>
+      <div className="rounded-xl border border-[var(--vx-line,#CADFD9)] bg-[var(--vx-bg,#F3F9F7)] p-3" key={i}>
         <div className="mb-2 flex items-baseline justify-between gap-2">
-          <h3 className="text-base font-semibold text-[var(--vx-ink,#0A192F)]">{titulo}</h3>
-          <span className="text-sm text-[var(--vx-muted,#4A6382)]">MINEDUC · pp. {paginas.join("–")}</span>
+          <h3 className="text-base font-semibold text-[var(--vx-ink,#0C1C17)]">{titulo}</h3>
+          <span className="text-sm text-[var(--vx-muted,#4A675F)]">MINEDUC · pp. {paginas.join("–")}</span>
         </div>
         <div className="flex flex-wrap gap-1.5">
           {recursos.map(r => <button type="button" key={r.titulo} className="vx-aula-btn-suave !h-11 !px-3.5 !text-[15px]" onClick={r.abrir}>{r.titulo}</button>)}

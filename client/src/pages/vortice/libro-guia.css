@@ -110,7 +110,7 @@
   position: fixed;
   inset: 0;
   z-index: 40;
-  background: rgba(17, 24, 39, 0.28);
+  background: rgba(16, 26, 23, 0.28);
   display: flex;
   justify-content: flex-start;
 }
@@ -208,7 +208,7 @@
   box-shadow:
     -6px 0 0 -2px var(--vx-surface),
     -7px 0 0 -2px var(--vx-line),
-    0 18px 42px rgba(17, 24, 39, 0.065);
+    0 18px 42px rgba(16, 26, 23, 0.065);
   padding: clamp(28px, 5vw, 56px) clamp(24px, 5.5vw, 66px) clamp(28px, 4.5vw, 44px);
   display: flex;
   flex-direction: column;

@@ -5,21 +5,21 @@
   overflow: hidden;
   margin: 4px 0 14px;
   background: var(--vx-card, #FFFFFF);
-  border: 1px solid var(--vx-line, #CFDCEB);
+  border: 1px solid var(--vx-line, #CADFD9);
   border-radius: 16px;
-  box-shadow: var(--vx-shadow-sm, 0 1px 2px rgba(10, 25, 47, 0.04));
+  box-shadow: var(--vx-shadow-sm, 0 1px 2px rgba(12, 28, 23, 0.04));
 }
 .vx-banner-modulo-texto { align-self: center; padding: 14px 22px; }
 .vx-banner-modulo-texto p {
   margin: 0 0 4px;
-  color: var(--vx-primary, #0369A1);
+  color: var(--vx-primary, #25705A);
   font: 700 .72rem/1.3 system-ui,sans-serif;
   letter-spacing: .1em;
   text-transform: uppercase;
 }
 .vx-banner-modulo-texto h2 {
   margin: 0;
-  color: var(--vx-ink, #0A192F);
+  color: var(--vx-ink, #0C1C17);
   font: 500 clamp(1.35rem,2.3vw,1.95rem)/1.12 Newsreader,Georgia,serif;
   text-wrap: balance;
   overflow-wrap: anywhere;

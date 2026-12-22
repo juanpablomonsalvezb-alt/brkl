@@ -871,13 +871,13 @@ export default function VorticeAula() {
                     >
                       <span style={{ display: "inline-flex", alignItems: "center", gap: 5 }}>
                         {desbloqueado ? (
-                          <Unlock size={12} style={{ color: "#1A4B8C" }} />
+                          <Unlock size={12} style={{ color: "#235446" }} />
                         ) : (
                           <Lock size={12} style={{ color: "#B8531E" }} />
                         )}
                         {/^m[oó]dulo\s+\d+/i.test(nombreModulo) ? nombreModulo : `Módulo ${idxMod + 1} · ${nombreModulo}`}
                       </span>
-                      <span style={{ fontSize: 10.5, fontWeight: 700, color: desbloqueado ? "#1A4B8C" : "#6B7280" }}>
+                      <span style={{ fontSize: 10.5, fontWeight: 700, color: desbloqueado ? "#235446" : "#687471" }}>
                         {pctAprobado >= 70 ? `${pctAprobado}%` : desbloqueado ? "Abierto" : "Bloqueado"}
                       </span>
                     </div>
@@ -903,11 +903,11 @@ export default function VorticeAula() {
                           style={{ cursor: desbloqueado ? "pointer" : "not-allowed" }}
                         >
                           {!desbloqueado ? (
-                            <Lock size={14} style={{ color: "#8C95A6", flexShrink: 0, marginTop: 2 }} />
+                            <Lock size={14} style={{ color: "#879893", flexShrink: 0, marginTop: 2 }} />
                           ) : lograda ? (
-                            <CheckCircle2 size={16} style={{ color: "var(--vx-primary, #1A4B8C)", flexShrink: 0, marginTop: 2 }} />
+                            <CheckCircle2 size={16} style={{ color: "var(--vx-primary, #235446)", flexShrink: 0, marginTop: 2 }} />
                           ) : (
-                            <Circle size={15} style={{ color: "#9AA1AE", flexShrink: 0, marginTop: 2 }} />
+                            <Circle size={15} style={{ color: "#97A3A0", flexShrink: 0, marginTop: 2 }} />
                           )}
                           <span>
                             <span className="vx-aula-item-titulo">
@@ -937,9 +937,9 @@ export default function VorticeAula() {
                           marginTop: 6,
                           padding: "8px 10px",
                           borderRadius: 10,
-                          border: "1px dashed #1A4B8C",
-                          background: pruebaModuloIdx === idxMod ? "#EBF2FB" : "#FAF8F5",
-                          color: "#1A4B8C",
+                          border: "1px dashed #235446",
+                          background: pruebaModuloIdx === idxMod ? "#E6F4F0" : "#FAF8F5",
+                          color: "#235446",
                           fontSize: 12,
                           fontWeight: 700,
                           textAlign: "left",
@@ -1007,7 +1007,7 @@ export default function VorticeAula() {
                             className={`vx-aula-opcion ${respPruebaMod[ej.id] === alt.id ? "elegida" : ""}`}
                             onClick={() => setRespPruebaMod((prev) => ({ ...prev, [ej.id]: alt.id }))}
                           >
-                            <strong style={{ color: "var(--vx-primary, #1A4B8C)" }}>{alt.id.toUpperCase()}.</strong>
+                            <strong style={{ color: "var(--vx-primary, #235446)" }}>{alt.id.toUpperCase()}.</strong>
                             <span>{alt.texto}</span>
                           </button>
                         ))}
@@ -1019,8 +1019,8 @@ export default function VorticeAula() {
                         style={{
                           padding: "14px 16px",
                           borderRadius: 12,
-                          background: resPruebaMod.aprobado ? "#EBF2FB" : "#FFF3EE",
-                          border: `1px solid ${resPruebaMod.aprobado ? "#B9D4F5" : "#F3C3B2"}`,
+                          background: resPruebaMod.aprobado ? "#E6F4F0" : "#FFF3EE",
+                          border: `1px solid ${resPruebaMod.aprobado ? "#A5DDCD" : "#F3C3B2"}`,
                           marginBottom: 16,
                         }}
                       >
@@ -1107,7 +1107,7 @@ export default function VorticeAula() {
                             style={{
                               border: "none",
                               background: "transparent",
-                              color: "var(--vx-muted, #525A6B)",
+                              color: "var(--vx-muted, #4F5D59)",
                               padding: "2px 0",
                               fontSize: 12.5,
                               fontWeight: 600,
@@ -1333,7 +1333,7 @@ export default function VorticeAula() {
                           </>
                         ) : (
                           <div className="vx-aula-placeholder">
-                            <Film size={36} style={{ color: "var(--vx-primary, #1A4B8C)", margin: "0 auto" }} />
+                            <Film size={36} style={{ color: "var(--vx-primary, #235446)", margin: "0 auto" }} />
                             <h3>Videos explicativos en producción</h3>
                             <p>
                               Aquí se mostrarán los videos de <strong>{leccion.titulo}</strong>. Mientras tanto, puedes estudiar en el Libro MINEDUC o la Guía.
@@ -1413,8 +1413,8 @@ export default function VorticeAula() {
                         <div style={{ display: "grid", gap: 12, gridTemplateColumns: "repeat(auto-fit, minmax(220px, 1fr))", marginBottom: 18 }}>
                           {leccion.apoyos.mapaMental.map((m) => (
                             <div key={m.nodo} style={{ padding: 14, borderRadius: 12, background: "#FAF8F5", border: "1px solid var(--vx-line, #E6E0D6)" }}>
-                              <strong style={{ display: "block", color: "var(--vx-primary, #1A4B8C)", marginBottom: 4 }}>{m.nodo}</strong>
-                              <span style={{ fontSize: 13.5, lineHeight: 1.5, color: "#2F3644" }}>{m.detalle}</span>
+                              <strong style={{ display: "block", color: "var(--vx-primary, #235446)", marginBottom: 4 }}>{m.nodo}</strong>
+                              <span style={{ fontSize: 13.5, lineHeight: 1.5, color: "#2D3835" }}>{m.detalle}</span>
                             </div>
                           ))}
                         </div>
@@ -1446,7 +1446,7 @@ export default function VorticeAula() {
                           <audio controls src={audioUrl} style={{ width: "100%" }} />
                         ) : (
                           <div className="vx-aula-placeholder">
-                            <Headphones size={36} style={{ color: "var(--vx-primary, #1A4B8C)", margin: "0 auto" }} />
+                            <Headphones size={36} style={{ color: "var(--vx-primary, #235446)", margin: "0 auto" }} />
                             <h3>Podcast resumen del capítulo</h3>
                             <p>
                               El podcast narrado de estudio está en producción. Mientras tanto, puedes escuchar el resumen guiado en voz alta ahora mismo.
@@ -1467,7 +1467,7 @@ export default function VorticeAula() {
                     )}
 
                     <div className="vx-aula-footer-nav">
-                      <span style={{ fontSize: 13, color: "var(--vx-muted, #5A6273)" }}>
+                      <span style={{ fontSize: 13, color: "var(--vx-muted, #576561)" }}>
                         Cuando termines de revisar el capítulo, pasa a practicar.
                       </span>
                       <button type="button" className="vx-aula-btn-primario" onClick={terminarEstudio}>
@@ -1481,7 +1481,7 @@ export default function VorticeAula() {
                 {pasoSimple === "practicar" && ejercicioActual && (
                   <div className="vx-aula-card">
                     <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: 12, marginBottom: 14 }}>
-                      <span style={{ fontSize: 12.5, fontWeight: 700, color: "var(--vx-primary, #1A4B8C)" }}>
+                      <span style={{ fontSize: 12.5, fontWeight: 700, color: "var(--vx-primary, #235446)" }}>
                         Ejercicio {idxPractica + 1} de {leccion.ejerciciosPractica.length}
                       </span>
                       <button type="button" className="vx-aula-btn-suave" onClick={() => setVerBorrador((v) => !v)}>
@@ -1513,7 +1513,7 @@ export default function VorticeAula() {
                               })
                             }
                           >
-                            <strong style={{ color: "var(--vx-primary, #1A4B8C)" }}>{alt.id.toUpperCase()}.</strong>
+                            <strong style={{ color: "var(--vx-primary, #235446)" }}>{alt.id.toUpperCase()}.</strong>
                             <span>{alt.texto}</span>
                           </button>
                         );
@@ -1546,8 +1546,8 @@ export default function VorticeAula() {
                           marginTop: 14,
                           padding: "12px 16px",
                           borderRadius: 12,
-                          background: respActual.correcta ? "#EBF2FB" : "#FFF3EE",
-                          border: `1px solid ${respActual.correcta ? "#B9D4F5" : "#F3C3B2"}`,
+                          background: respActual.correcta ? "#E6F4F0" : "#FFF3EE",
+                          border: `1px solid ${respActual.correcta ? "#A5DDCD" : "#F3C3B2"}`,
                           fontSize: 14,
                         }}
                       >
@@ -1591,7 +1591,7 @@ export default function VorticeAula() {
                     <h2 style={{ fontFamily: "Newsreader, Georgia, serif", fontSize: 22, marginTop: 0 }}>
                       Comprobación · {leccion.titulo}
                     </h2>
-                    <p style={{ fontSize: 14.5, color: "var(--vx-muted, #525A6B)", marginBottom: 20 }}>
+                    <p style={{ fontSize: 14.5, color: "var(--vx-muted, #4F5D59)", marginBottom: 20 }}>
                       Responde estas 3 preguntas sin reloj para confirmar tu dominio antes de pasar al siguiente capítulo.
                     </p>
 
@@ -1609,13 +1609,13 @@ export default function VorticeAula() {
                               className={`vx-aula-opcion ${elegida ? "elegida" : ""}`}
                               onClick={() => setRespComprueba((prev) => ({ ...prev, [ej.id]: alt.id }))}
                             >
-                              <strong style={{ color: "var(--vx-primary, #1A4B8C)" }}>{alt.id.toUpperCase()}.</strong>
+                              <strong style={{ color: "var(--vx-primary, #235446)" }}>{alt.id.toUpperCase()}.</strong>
                               <span>{alt.texto}</span>
                             </button>
                           );
                         })}
                         {resComprueba && (
-                          <p style={{ fontSize: 13.5, marginTop: 6, color: resComprueba.detalle[ej.id] ? "var(--vx-primary, #1A4B8C)" : "#B8531E" }}>
+                          <p style={{ fontSize: 13.5, marginTop: 6, color: resComprueba.detalle[ej.id] ? "var(--vx-primary, #235446)" : "#B8531E" }}>
                             {resComprueba.detalle[ej.id] ? "Respuesta lograda." : "Conviene repasar esta pregunta en la Guía."}
                             {resComprueba.explicaciones?.[ej.id] ? ` ${resComprueba.explicaciones[ej.id]}` : ""}
                           </p>
@@ -1628,8 +1628,8 @@ export default function VorticeAula() {
                         style={{
                           padding: "14px 16px",
                           borderRadius: 12,
-                          background: resComprueba.estado === "logrado" ? "#EBF2FB" : "#FDF6EC",
-                          border: `1px solid ${resComprueba.estado === "logrado" ? "#B9D4F5" : "#F0D9B5"}`,
+                          background: resComprueba.estado === "logrado" ? "#E6F4F0" : "#FDF6EC",
+                          border: `1px solid ${resComprueba.estado === "logrado" ? "#A5DDCD" : "#F0D9B5"}`,
                           marginBottom: 16,
                         }}
                       >

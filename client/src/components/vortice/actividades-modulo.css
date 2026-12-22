@@ -32,14 +32,14 @@
   padding: 5px 12px;
   font-size: 12.5px;
   font-weight: 600;
-  color: #4b5563;
+  color: #4A5753;
   cursor: pointer;
   transition: background 0.15s, color 0.15s;
 }
 
 .vx-act-volver:hover {
   background: #f3f4f6;
-  color: #111827;
+  color: #101A17;
 }
 
 .vx-act-racha {
@@ -64,7 +64,7 @@
   width: 7px;
   height: 7px;
   border-radius: 50%;
-  background: #cbd5e1;
+  background: #C8D7D3;
   transition: background 0.2s;
 }
 
@@ -86,7 +86,7 @@
   font-size: clamp(20px, 2.4vw, 25px);
   font-weight: 700;
   line-height: 1.25;
-  color: #111827;
+  color: #101A17;
   letter-spacing: -0.02em;
 }
 
@@ -101,7 +101,7 @@
   gap: 4px;
   padding: 4px;
   border-radius: 12px;
-  background: #eaedf1;
+  background: #E9EEEC;
   margin-bottom: 20px;
 }
 
@@ -114,7 +114,7 @@
   border-radius: 9px;
   border: none;
   background: transparent;
-  color: #4b5563;
+  color: #4A5753;
   font-size: 13px;
   font-weight: 600;
   cursor: pointer;
@@ -122,13 +122,13 @@
 }
 
 .vx-act-tab:hover:not(.activo) {
-  color: #111827;
+  color: #101A17;
 }
 
 .vx-act-tab.activo {
   background: #ffffff;
   color: #0f766e;
-  box-shadow: 0 1px 3px rgba(17, 24, 39, 0.08);
+  box-shadow: 0 1px 3px rgba(16, 26, 23, 0.08);
 }
 
 .vx-act-tab-ok {
@@ -151,19 +151,19 @@
   gap: 12px;
   flex-wrap: wrap;
   font-size: 13px;
-  color: #6b7280;
+  color: #687471;
   margin-bottom: 18px;
   padding-bottom: 12px;
   border-bottom: 1px solid #f3f4f6;
 }
 
 .vx-act-barra strong {
-  color: #111827;
+  color: #101A17;
 }
 
 .vx-act-instruccion {
   font-size: 14px;
-  color: #4b5563;
+  color: #4A5753;
   margin: 0 0 18px;
 }
 
@@ -208,7 +208,7 @@
   border-radius: 10px;
   border: 1px solid #e5e7eb;
   background: #ffffff;
-  color: #374151;
+  color: #35433F;
   font-size: 12.5px;
   font-weight: 600;
   cursor: pointer;
@@ -232,9 +232,9 @@
   width: 38px;
   height: 38px;
   border-radius: 50%;
-  border: 1.5px solid #d1d5db;
+  border: 1.5px solid #D0D6D4;
   background: #ffffff;
-  color: #374151;
+  color: #35433F;
   font-weight: 700;
   font-size: 14px;
   cursor: pointer;
@@ -269,7 +269,7 @@
 
 .vx-rosco-pista {
   font-size: 16px;
-  color: #111827;
+  color: #101A17;
   line-height: 1.55;
   margin: 0 0 16px;
 }
@@ -284,9 +284,9 @@
   width: 100%;
   padding: 11px 14px;
   border-radius: 10px;
-  border: 1px solid #d1d5db;
+  border: 1px solid #D0D6D4;
   font-size: 15px;
-  color: #111827;
+  color: #101A17;
   background: #ffffff;
 }
 
@@ -324,7 +324,7 @@
   border-radius: 10px;
   border: 1px solid #e5e7eb;
   background: #f9fafb;
-  color: #111827;
+  color: #101A17;
   font-size: 13.5px;
   font-weight: 600;
   cursor: pointer;
@@ -334,7 +334,7 @@
 .vx-pareja-btn.def {
   background: #ffffff;
   font-weight: 400;
-  color: #374151;
+  color: #35433F;
   line-height: 1.45;
 }
 
@@ -367,7 +367,7 @@
 .vx-clasif-texto {
   font-size: 16.5px;
   font-weight: 600;
-  color: #111827;
+  color: #101A17;
   margin: 0 0 20px;
   line-height: 1.5;
   text-align: center;
@@ -382,9 +382,9 @@
 .vx-clasif-cat-btn {
   padding: 12px 14px;
   border-radius: 10px;
-  border: 1px solid #d1d5db;
+  border: 1px solid #D0D6D4;
   background: #ffffff;
-  color: #111827;
+  color: #101A17;
   font-size: 13.5px;
   font-weight: 600;
   cursor: pointer;
@@ -419,7 +419,7 @@
   border: 1px solid #e5e7eb;
   border-radius: 6px;
   background: #ffffff;
-  color: #1f2937;
+  color: #1F2B27;
   font-weight: 700;
   font-size: 13.5px;
   cursor: pointer;
@@ -478,7 +478,7 @@
 
 .vx-sopa-pistas li p {
   margin: 4px 0 0;
-  color: #4b5563;
+  color: #4A5753;
   line-height: 1.45;
 }
 
@@ -516,7 +516,7 @@
 .vx-act-aviso.paso {
   background: #f9fafb;
   border: 1px solid #e5e7eb;
-  color: #374151;
+  color: #35433F;
 }
 
 .vx-act-resumen {
@@ -552,7 +552,7 @@
 .vx-act-footer p {
   margin: 0;
   font-size: 13.5px;
-  color: #4b5563;
+  color: #4A5753;
 }
 
 .vx-act-btn-cta {
@@ -562,7 +562,7 @@
   padding: 9px 16px;
   border-radius: 10px;
   border: none;
-  background: #111827;
+  background: #101A17;
   color: #ffffff;
   font-size: 13px;
   font-weight: 600;
@@ -571,7 +571,7 @@
 }
 
 .vx-act-btn-cta:hover {
-  background: #1f2937;
+  background: #1F2B27;
 }
 
 /* Botón limpio en el menú lateral del Aula (contraste suave en verde salvia) */
