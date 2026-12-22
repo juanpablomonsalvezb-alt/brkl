@@ -853,7 +853,7 @@ export default function Home() {
             animate={{ opacity: 1, scale: 1 }}
             exit={{ opacity: 0, scale: 0.8 }}
             transition={{ duration: 0.2 }}
-            style={{ position: "fixed", right: 16, bottom: "calc(16px + 44px + 10px)", zIndex: 30, width: 42, height: 42, borderRadius: "50%", background: "rgba(15,45,86,0.88)", backdropFilter: "blur(8px)", border: `1.5px solid rgba(232,220,201,0.45)`, cursor: "pointer", display: "flex", alignItems: "center", justifyContent: "center", boxShadow: "0 4px 14px rgba(10,31,61,0.3)" }}
+            style={{ position: "fixed", right: 16, bottom: "calc(16px + 44px + 10px)", zIndex: 30, width: 42, height: 42, borderRadius: "50%", background: "rgba(15,45,86,0.88)", border: `1.5px solid rgba(232,220,201,0.45)`, cursor: "pointer", display: "flex", alignItems: "center", justifyContent: "center", boxShadow: "0 4px 14px rgba(10,31,61,0.3)" }}
           >
             <ArrowUpRight style={{ width: 18, height: 18, color: "#fff", transform: "rotate(-45deg)" }} />
           </motion.button>

@@ -115,7 +115,7 @@ export default function SalesChatbot() {
               onClick={() => setIsOpen(true)}
               aria-label="Abrir asistente de Barkley Instituto"
               className="h-12 w-12 rounded-full transition-transform hover:scale-105 active:scale-95"
-              style={{ background: "rgba(10,25,47,0.95)", backdropFilter: "blur(10px)", border: "1.5px solid rgba(56,189,248,0.55)", boxShadow: "0 10px 28px rgba(10,25,47,0.34)" }}
+              style={{ background: "rgba(10,25,47,0.95)", border: "1.5px solid rgba(56,189,248,0.55)", boxShadow: "0 10px 28px rgba(10,25,47,0.34)" }}
             >
               <MessageCircle className="w-[19px] h-[19px] text-white" />
             </Button>

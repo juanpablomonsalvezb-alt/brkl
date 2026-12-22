@@ -64,8 +64,6 @@ export function MicroUXPremium({ mostrarBarraContextual = true }: { mostrarBarra
                 padding: "6px 8px",
                 borderRadius: 999,
                 background: "rgba(10, 25, 47, 0.92)",
-                backdropFilter: "blur(12px)",
-                WebkitBackdropFilter: "blur(12px)",
                 border: "1px solid rgba(207, 220, 235, 0.22)",
                 boxShadow: "0 14px 36px rgba(10, 25, 47, 0.32)",
                 maxWidth: "calc(100vw - 88px)",
