@@ -23,23 +23,79 @@
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "EducationalOrganization",
-      "name": "Barkley Online",
-      "alternateName": ["Instituto Barkley", "Barkley Homeschool Chile"],
-      "url": "https://www.barkleyinstituto.cl/",
-      "logo": "https://www.barkleyinstituto.cl/og-image.jpg",
-      "description": "Colegio online 100% asincrónico e inclusivo en Chile, también conocido como homeschool estructurado. Preparación oficial para exámenes libres ante el MINEDUC, de 1° básico a 4° medio, con video y pódcast en cada lección.",
-      "areaServed": {
-        "@type": "Country",
-        "name": "Chile"
-      },
-      "educationalLevel": "1° básico a 4° medio",
-      "availableLanguage": "es-CL",
-      "sameAs": [
-        "https://www.instagram.com/ibarkley.cl",
-        "https://www.tiktok.com/@barkleyonline",
-        "https://www.youtube.com/@barkleyonline1",
-        "https://doi.org/10.5281/zenodo.24825549"
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://www.barkleyinstituto.cl/#website",
+          "url": "https://www.barkleyinstituto.cl/",
+          "name": "Barkley Online — Colegio Online 100% Asincrónico en Chile",
+          "inLanguage": "es-CL"
+        },
+        {
+          "@type": "EducationalOrganization",
+          "@id": "https://www.barkleyinstituto.cl/#organization",
+          "name": "Barkley Online",
+          "alternateName": ["Instituto Barkley", "Barkley Colegio Online", "Barkley Homeschool Chile"],
+          "url": "https://www.barkleyinstituto.cl/",
+          "logo": "https://www.barkleyinstituto.cl/og-image.jpg",
+          "email": "admisiones@barkleyinstituto.cl",
+          "description": "Colegio online 100% asincrónico e inclusivo en Chile (sin clases en vivo ni horarios fijos), de 1° básico a 4° medio. Preparación oficial para Exámenes Libres ante el MINEDUC con videos, pódcast, libros y Aprendizaje por Dominio.",
+          "areaServed": [
+            { "@type": "Country", "name": "Chile" },
+            { "@type": "City", "name": "Santiago" },
+            { "@type": "City", "name": "Concepción" },
+            { "@type": "City", "name": "Valparaíso" },
+            { "@type": "City", "name": "Viña del Mar" },
+            { "@type": "City", "name": "Antofagasta" },
+            { "@type": "City", "name": "La Serena" },
+            { "@type": "City", "name": "Temuco" },
+            { "@type": "City", "name": "Puerto Montt" },
+            { "@type": "City", "name": "Rancagua" },
+            { "@type": "City", "name": "Talca" },
+            { "@type": "City", "name": "Iquique" },
+            { "@type": "City", "name": "Punta Arenas" }
+          ],
+          "educationalLevel": "1° básico a 4° medio",
+          "availableLanguage": "es-CL",
+          "sameAs": [
+            "https://www.instagram.com/ibarkley.cl",
+            "https://www.tiktok.com/@barkleyonline",
+            "https://www.youtube.com/@barkleyonline1",
+            "https://doi.org/10.5281/zenodo.24825549"
+          ]
+        },
+        {
+          "@type": "Course",
+          "name": "Programa Escolar Online 100% Asincrónico (1° Básico a 4° Medio)",
+          "description": "Preparación escolar anual 100% asincrónica alineada al currículum oficial del MINEDUC para rendir Exámenes Libres en Chile. Incluye videos, pódcast, guías, Aprendizaje por Dominio (Umbral), Programa Adaptativo y preparación PAES en 4° medio.",
+          "provider": { "@id": "https://www.barkleyinstituto.cl/#organization" },
+          "educationalLevel": "1° básico a 4° medio",
+          "inLanguage": "es-CL",
+          "hasCourseInstance": {
+            "@type": "CourseInstance",
+            "courseMode": "online",
+            "courseWorkload": "Asincrónico a ritmo propio, sin clases en vivo"
+          },
+          "offers": {
+            "@type": "Offer",
+            "price": "{{precio_escolar_numero}}",
+            "priceCurrency": "CLP",
+            "availability": "https://schema.org/InStock",
+            "url": "https://www.barkleyinstituto.cl/admision#inscripcion",
+            "description": "Cuota mensual {{precio_escolar}} CLP ({{detalle_pagos_escolar}}). Pago anual {{precio_escolar_anual}} CLP. Matrícula {{matricula}} (gratis hasta el 31 de diciembre)."
+          }
+        },
+        {
+          "@type": "HowTo",
+          "name": "Cómo validar el año escolar con Exámenes Libres MINEDUC estudiando en Barkley Online",
+          "description": "Pasos oficiales para estudiar de forma 100% asincrónica desde casa y obtener tu certificado anual de estudios válido ante el Ministerio de Educación de Chile.",
+          "step": [
+            { "@type": "HowToStep", "position": 1, "name": "Reserva tu cupo en Admisión 2027", "text": "Completa la postulación en línea sin pago hoy y elige el nivel escolar de 1° básico a 4° medio." },
+            { "@type": "HowToStep", "position": 2, "name": "Estudia a tu ritmo sin clases en vivo", "text": "Accede a videos, pódcast, guías y evaluaciones por dominio (70%+) en la plataforma Vórtice con apoyo de tutor y Portal Familia." },
+            { "@type": "HowToStep", "position": 3, "name": "Inscribe los Exámenes Libres en Ayuda Mineduc", "text": "El apoderado registra al estudiante gratuitamente en el portal oficial del MINEDUC en el período habilitado (te guiamos paso a paso)." },
+            { "@type": "HowToStep", "position": 4, "name": "Rinde las pruebas y descarga tu certificado oficial", "text": "El estudiante rinde las evaluaciones en el establecimiento examinador asignado y obtiene su certificado oficial de estudios con plena validez legal en Chile." }
+          ]
+        }
       ]
     }
     </script>

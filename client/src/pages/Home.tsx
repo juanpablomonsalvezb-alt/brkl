@@ -1154,6 +1154,17 @@ export default function Home() {
             </ul>
           </div>
           <div>
+            <p style={{ fontSize: 12, fontWeight: 700, letterSpacing: "0.14em", textTransform: "uppercase", color: CELESTE, margin: "0 0 14px" }}>Para cada familia</p>
+            <ul style={{ listStyle: "none", padding: 0, margin: 0, display: "flex", flexDirection: "column", gap: 8, fontSize: 14, opacity: 0.9 }}>
+              <li><a href="/validez-legal-examenes-libres-mineduc/" style={{ color: "#fff" }}>Validez legal MINEDUC</a></li>
+              <li><a href="/colegio-online-deportistas-artistas/" style={{ color: "#fff" }}>Deportistas y artistas</a></li>
+              <li><a href="/bullying-y-colegio-online/" style={{ color: "#fff" }}>Bullying y ansiedad escolar</a></li>
+              <li><a href="/colegio-online-familias-viajeras/" style={{ color: "#fff" }}>Familias viajeras y regiones</a></li>
+              <li><a href="/barkley-vs-otros-colegios-online/" style={{ color: "#fff" }}>Barkley vs. otros colegios online</a></li>
+              <li><a href="/colegio-online-chile/" style={{ color: "#fff" }}>Cobertura en todo Chile</a></li>
+            </ul>
+          </div>
+          <div>
             <p style={{ fontSize: 12, fontWeight: 700, letterSpacing: "0.14em", textTransform: "uppercase", color: CELESTE, margin: "0 0 14px" }}>Validación oficial</p>
             <p style={{ fontSize: 13.5, lineHeight: 1.65, margin: "0 0 16px", color: "rgba(232,220,201,0.82)" }}>Preparación oficial para Exámenes Libres ante el Ministerio de Educación de Chile (MINEDUC).</p>
             <a href="/admision#inscripcion" style={{ display: "inline-flex", alignItems: "center", gap: 8, padding: "10px 18px", borderRadius: 999, background: "#0284C7", color: "#fff", fontSize: 13.5, fontWeight: 700, textDecoration: "none" }}>

@@ -145,8 +145,10 @@ export function InicioInstituto({medir}:{medir:(evento:AccionPortada)=>void}){
       </div>
       <motion.div className="bi-wrap bi-historia" style={{ y: heroCopyY, opacity: heroCopyOpacity }}>
         <div aria-live="polite" key={indice}>
-          <p className="bi-label">100 % asincrónico · Sin clases en vivo</p>
-          <h1>{h.titulo}</h1>
+          <h1>
+            <span className="bi-label">Colegio online 100 % asincrónico en Chile · Sin clases en vivo</span>
+            {h.titulo}
+          </h1>
           <p>{h.texto}</p>
           <div className="bi-hero-ctas">
             <a className="bi-cta" href="#inscripcion">Postular Admisión 2027 <ArrowRight/></a>
