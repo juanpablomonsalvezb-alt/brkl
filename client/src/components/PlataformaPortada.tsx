@@ -95,6 +95,7 @@ export function PlataformaPortada({ medir }: { medir: (evento: AccionPortada) =>
           src="/images/escena-plataforma-habitacion.webp"
           alt=""
           loading="lazy"
+          decoding="async"
           style={{ y: bgY }}
         />
       </div>

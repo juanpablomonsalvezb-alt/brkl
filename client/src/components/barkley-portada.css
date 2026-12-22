@@ -49,13 +49,6 @@
 .bk-numero{display:block;font:400 clamp(64px,7vw,112px)/.9 Newsreader,Georgia,serif;letter-spacing:-.05em;color:#0A192F;opacity:.12;margin:6px 0 -18px;font-variant-numeric:lining-nums}
 .bk-paso-cuerpo h3{position:relative}
 
-/* Escritorio: la sección queda fija y la lección avanza con el scroll */
-.bk-clase-escena[data-fija]{height:280svh;position:relative;scroll-margin-top:0}
-.bk-clase-escena[data-fija] .bk-clase{position:sticky;top:0;min-height:100svh;padding-block:clamp(32px,5vh,64px);box-sizing:border-box}
-.bk-clase-escena[data-fija] .bk-escena{position:relative;max-height:calc(100svh - 120px)}
-.bk-clase-escena[data-fija] h2{font-size:clamp(34px,3.4vw,54px);margin:14px 0}
-.bk-clase-escena[data-fija] .bk-pasos{margin:18px 0 8px}
-@media(max-height:760px){.bk-clase-escena[data-fija] .bk-numero{font-size:64px;margin-bottom:-12px}.bk-clase-escena[data-fija] .bk-tour{margin-top:12px}}
 .bk-riel{position:absolute;right:18px;top:50%;transform:translateY(-50%);display:grid;gap:8px}
 .bk-riel i{display:block;width:3px;height:42px;border-radius:2px;background:#CFDCEB;transition:background .3s ease}
 .bk-riel i[data-activo]{background:#0284C7}
