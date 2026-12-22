@@ -37,15 +37,17 @@ export const recorridoCiencias = {
 
 type Actividad = (typeof recorridoCiencias)[keyof typeof recorridoCiencias]["practicar"];
 
-export function ActividadDemo({ actividad, comprobacion, seguir, revisar }: {
-  actividad: Actividad; comprobacion: boolean; seguir: () => void; revisar: () => void;
+export function ActividadDemo({ actividad, comprobacion, lograr, seguir, revisar }: {
+  actividad: Actividad; comprobacion: boolean; lograr: () => void; seguir: () => void; revisar: () => void;
 }) {
   const [respuesta, elegir] = useState<number | null>(null);
   const [resultado, corregir] = useState<boolean | null>(null);
   return (
     <form className="vx-aula-card space-y-4" onSubmit={e => {
       e.preventDefault();
-      if (respuesta !== null) corregir(respuesta === actividad.correcta);
+      if (respuesta === null) return;
+      corregir(respuesta === actividad.correcta);
+      if (respuesta === actividad.correcta) lograr();
     }}>
       <fieldset className="space-y-2">
         <legend className="mb-3 text-lg font-semibold">{actividad.pregunta}</legend>
