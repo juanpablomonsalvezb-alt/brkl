@@ -19,7 +19,7 @@
 .bka-canvas{position:absolute;inset:0;isolation:isolate;overflow:hidden;background:#0b2036;color:#fff}
 .bka-body,.bka-body>div{position:absolute;inset:0;overflow:hidden;container-type:size}
 .bka-canvas[data-running="false"] *{animation-play-state:paused!important}
-.bka-pause{position:absolute;right:14px;bottom:14px;z-index:4;display:grid;place-items:center;width:42px;height:42px;border-radius:50%;border:1px solid #ffffff65;background:#0b1c30a6;color:#fff;cursor:pointer;backdrop-filter:blur(10px);transition:background .2s}
+.bka-pause{position:absolute;right:14px;bottom:14px;z-index:4;display:grid;place-items:center;width:42px;height:42px;border-radius:50%;border:1px solid #ffffff65;background:#0b1c30a6;color:#fff;cursor:pointer;transition:background .2s}
 .bka-pause:hover{background:#0b1c30}
 .bka-pause:focus-visible{outline:3px solid #fff;outline-offset:3px}
 

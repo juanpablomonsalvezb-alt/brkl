@@ -84,19 +84,17 @@ export function PlataformaPortada({ medir }: { medir: (evento: AccionPortada) =>
   const reducir = useReducedMotion();
   const secRef = useRef<HTMLElement>(null);
   const { scrollYProgress } = useScroll({ target: secRef, offset: ["start end", "end start"] });
-  const bgY = useTransform(scrollYProgress, [0, 1], reducir ? ["0%", "0%"] : ["-3%", "3%"]);
   const cardY = useTransform(scrollYProgress, [0, 0.55], reducir ? [0, 0] : [48, 0]);
   const recurso = RECURSOS.find((r) => r.id === recId) ?? RECURSOS[0];
 
   return (
     <section ref={secRef} className="pp-sec" aria-labelledby="pp-titulo">
       <div className="pp-fondo" aria-hidden="true">
-        <motion.img
+        <img
           src="/images/escena-plataforma-habitacion.webp"
           alt=""
           loading="lazy"
           decoding="async"
-          style={{ y: bgY }}
         />
       </div>
 
