@@ -92,7 +92,7 @@ export function CabeceraInstituto({ruta}:{ruta:string}) {
         <a href="/en" lang="en">EN</a>
       </div></div>
       <div className="bi-nav bi-wrap">
-        <a href="/" className="bi-marca" aria-label="Barkley, inicio"><img alt="" src="/logos/barkley_isotipo_B_navy.svg"/><span>Barkley<small>Colegio Online</small></span></a>
+        <a href="/" className="bi-marca" aria-label="Barkley, inicio"><img alt="" src="/logos/barkley_logo_blanco.svg" width={265} height={60}/></a>
         <button aria-controls="bi-navegacion" aria-expanded={abierto} onClick={()=>abrir(!abierto)}>{abierto?<X/>:<Menu/>} Menú</button>
         <nav id="bi-navegacion" aria-label="Principal" data-open={abierto}>
           {[...secciones.slice(0,-1),["/vortice/demo","Demo Vórtice"],...secciones.slice(-1)].map(([url,nombre])=><a key={url} href={url} aria-current={ruta===url?"page":undefined}>{nombre}{url==="/admision"&&<ArrowUpRight/>}</a>)}
