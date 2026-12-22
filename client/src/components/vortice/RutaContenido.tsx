@@ -72,11 +72,11 @@ export function TramosContenido({ tramos }: { tramos: readonly TramoContenido[] 
     {tramos.map(({ titulo, paginas, recursos }, i) => (
       <div className="rounded-xl border border-[var(--vx-line,#CFDCEB)] bg-[var(--vx-bg,#F5F8FC)] p-3" key={i}>
         <div className="mb-2 flex items-baseline justify-between gap-2">
-          <h3 className="text-sm font-semibold text-[var(--vx-ink,#0A192F)]">{titulo}</h3>
-          <span className="text-xs text-[var(--vx-muted,#4A6382)]">MINEDUC · pp. {paginas.join("–")}</span>
+          <h3 className="text-base font-semibold text-[var(--vx-ink,#0A192F)]">{titulo}</h3>
+          <span className="text-sm text-[var(--vx-muted,#4A6382)]">MINEDUC · pp. {paginas.join("–")}</span>
         </div>
         <div className="flex flex-wrap gap-1.5">
-          {recursos.map(r => <button type="button" key={r.titulo} className="vx-aula-btn-suave !h-8 !px-3 !text-xs" onClick={r.abrir}>{r.titulo}</button>)}
+          {recursos.map(r => <button type="button" key={r.titulo} className="vx-aula-btn-suave !h-11 !px-3.5 !text-[15px]" onClick={r.abrir}>{r.titulo}</button>)}
         </div>
       </div>
     ))}

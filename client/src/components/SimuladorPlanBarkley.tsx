@@ -115,7 +115,7 @@ export function SimuladorPlanBarkley() {
             <a
               href="/admision#inscripcion"
               className="shrink-0 rounded-full px-4 py-2 text-xs font-bold"
-              style={{ background: "#0284C7", color: "#FFFFFF", textDecoration: "none" }}
+              style={{ background: "#0369A1", color: "#FFFFFF", textDecoration: "none" }}
             >
               Postular →
             </a>
@@ -349,7 +349,7 @@ export function SimuladorPlanBarkley() {
               <a
                 href="/admision#inscripcion"
                 className="inline-flex w-full items-center justify-center gap-2 rounded-full px-6 py-3.5 text-[15px] font-bold transition-transform hover:-translate-y-0.5 active:scale-[0.98]"
-                style={{ background: "#0284C7", color: "#FFFFFF", textDecoration: "none", boxShadow: "0 8px 22px rgba(2,132,199,0.35)" }}
+                style={{ background: "#0369A1", color: "#FFFFFF", textDecoration: "none", boxShadow: "0 8px 22px rgba(2,132,199,0.35)" }}
               >
                 Postular Admisión 2027 <ArrowRight size={17} />
               </a>

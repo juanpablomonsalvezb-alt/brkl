@@ -182,7 +182,7 @@ export function InicioPanoramico({ datos, muestra, nombre, linkSiguiente, aEvalu
               <h2 id="ini-ruta-modulos" className="ini-seccion" style={{ margin: 0 }}>
                 Módulos y contenidos de tu curso
               </h2>
-              <span style={{ fontSize: 12.5, color: "#5A6273" }}>
+              <span style={{ fontSize: 14, color: "#4A5264" }}>
                 Módulo 1 abierto · Aprueba cada prueba final con 70 % o más para desbloquear el siguiente
               </span>
             </div>
@@ -221,7 +221,6 @@ export function InicioPanoramico({ datos, muestra, nombre, linkSiguiente, aEvalu
                     border: `1px solid ${mod.desbloqueado ? "#C7DBF5" : "#E6E0D6"}`,
                     borderRadius: 18,
                     padding: "18px 20px",
-                    opacity: mod.desbloqueado ? 1 : 0.82,
                     display: "flex",
                     flexDirection: "column",
                     justifyContent: "space-between",
@@ -230,24 +229,25 @@ export function InicioPanoramico({ datos, muestra, nombre, linkSiguiente, aEvalu
                 >
                   <div>
                     <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 8 }}>
-                      <span style={{ fontSize: 12, fontWeight: 700, color: mod.desbloqueado ? "#1A4B8C" : "#6B7280", display: "inline-flex", alignItems: "center", gap: 5 }}>
+                      <span style={{ fontSize: 14, fontWeight: 700, color: mod.desbloqueado ? "#1A4B8C" : "#4A5264", display: "inline-flex", alignItems: "center", gap: 5 }}>
                         {mod.desbloqueado ? <Unlock size={13} /> : <Lock size={13} />}
                         {/^m[oó]dulo\s+\d+/i.test(mod.nombreMod) ? mod.nombreMod : `Módulo ${mod.numero} · ${mod.nombreMod}`}
                       </span>
                       <span
                         style={{
-                          fontSize: 11,
+                          fontSize: 13,
+                          whiteSpace: "nowrap",
                           fontWeight: 700,
                           padding: "2px 8px",
                           borderRadius: 999,
                           background: mod.desbloqueado ? "#EBF2FB" : "#EBE5DA",
-                          color: mod.desbloqueado ? "#1A4B8C" : "#6B7280",
+                          color: mod.desbloqueado ? "#1A4B8C" : "#4A5264",
                         }}
                       >
                         {mod.pctPropio >= 70 ? `Aprobado (${mod.pctPropio}%)` : mod.desbloqueado ? "Abierto" : "Con candado"}
                       </span>
                     </div>
-                    <ol style={{ margin: 0, paddingLeft: 18, fontSize: 13.5, lineHeight: 1.5, color: mod.desbloqueado ? "#14171F" : "#5A6273" }}>
+                    <ol style={{ margin: 0, paddingLeft: 18, fontSize: 16, lineHeight: 1.6, color: mod.desbloqueado ? "#14171F" : "#4A5264" }}>
                       {mod.contenidos.map((c) => (
                         <li key={c.oaCodigo} style={{ marginBottom: 4 }}>{c.titulo}</li>
                       ))}
@@ -262,11 +262,12 @@ export function InicioPanoramico({ datos, muestra, nombre, linkSiguiente, aEvalu
                         alignItems: "center",
                         justifyContent: "center",
                         gap: 6,
+                        minHeight: 44,
                         padding: "9px 14px",
                         borderRadius: 999,
                         background: "#1A4B8C",
                         color: "#FFFFFF",
-                        fontSize: 13,
+                        fontSize: 15,
                         fontWeight: 600,
                         textDecoration: "none",
                       }}
@@ -275,7 +276,7 @@ export function InicioPanoramico({ datos, muestra, nombre, linkSiguiente, aEvalu
                       <ArrowRight size={14} />
                     </Link>
                   ) : (
-                    <div style={{ fontSize: 12, color: "#6B7280", display: "flex", alignItems: "center", gap: 6 }}>
+                    <div style={{ fontSize: 14, color: "#4A5264", display: "flex", alignItems: "center", gap: 6 }}>
                       <Lock size={13} />
                       Aprueba la prueba final del Módulo {mod.numero - 1} con ≥ 70 %
                     </div>

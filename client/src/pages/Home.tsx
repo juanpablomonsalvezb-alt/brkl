@@ -171,7 +171,7 @@ function IaBarkleyDemo() {
 }
 
 const NAVY = "#0A192F";
-const RED = "#0284C7";
+const RED = "#0369A1";
 const CELESTE = "#E9F0F8";
 const PURPLE = "#0A192F";
 const GREEN = "#0284C7";
@@ -265,7 +265,7 @@ function AdmisionSection({ anchorId }: { anchorId?: string }) {
             Inscríbete ahora.
           </h2>
           <p style={{ fontSize: "clamp(18px,2.4vw,23px)", fontWeight: 600, color: "rgba(255,255,255,.88)", margin: "0 0 6px", lineHeight: 1.4 }}>
-            Sin compromiso, sin costo hoy — <span style={{ color: CELESTE }}>pagas a partir de enero 2027</span>.
+            Sin compromiso, sin costo hoy: <span style={{ color: CELESTE }}>pagas a partir de enero 2027 con pago anual, o desde marzo en cuotas</span>.
           </p>
           <p style={{ fontSize: 16, color: "rgba(255,255,255,.78)", margin: 0, lineHeight: 1.6 }}>Cupos limitados para el año académico 2027. No hay matrícula disponible para el año en curso.</p>
           <a href="/neurodivergentes" style={{ display: "inline-flex", alignItems: "center", gap: 8, marginTop: 22, color: CELESTE, fontWeight: 700, fontSize: 15, textDecoration: "underline", textUnderlineOffset: 4 }}>
@@ -548,7 +548,7 @@ function InscripcionForm() {
         </button>
       </div>
       <p style={{ fontSize: 13, opacity: 0.72, margin: 0 }}>
-        {matriculaGratisVigente() ? "Sin pago hoy · Matrícula $0 hasta el 31 dic · Arancel desde enero 2027" : "Sin pago hoy · Arancel recién a partir de enero 2027"}
+        {matriculaGratisVigente() ? "Sin pago hoy · Matrícula $0 hasta el 31 dic · Pago anual desde enero o cuotas desde marzo 2027" : "Sin pago hoy · Pago anual desde enero o cuotas desde marzo 2027"}
       </p>
     </div>
   );
@@ -997,7 +997,7 @@ export default function Home() {
             <div style={{ position: "absolute", left: 21, top: 8, bottom: 8, width: 2, background: "#e3e8ef" }} className="hidden md:block" />
             {[
               { fecha: "Ahora", titulo: "Reserva tu cupo", texto: `Sin pago hoy. Solo completas tus datos y aseguras el lugar. Matrícula ${PRECIOS.matricula}${matriculaGratisVigente() ? " — gratis si te inscribes hasta el 31 de diciembre" : ""}.` },
-              { fecha: "Enero 2027", titulo: "Primer pago", texto: `Confirmas tu plan (en cuotas o anual con ${PRECIOS.descuentoAnual} dcto) y activas la cuenta. El arancel se paga a partir de enero 2027.` },
+              { fecha: "Enero 2027", titulo: "Confirmas tu plan", texto: `Eliges cómo pagar (en cuotas o anual con ${PRECIOS.descuentoAnual} dcto) y activas la cuenta. El pago anual se hace desde enero; las cuotas parten en marzo.` },
               { fecha: "Marzo 2027", titulo: "Inicio del año de preparación", texto: "Acceso completo a la plataforma: video, pódcast, tutor y asesor." },
               { fecha: "Marzo – octubre", texto: "8 meses de avance a tu ritmo con Aprendizaje por Dominio, acompañado por tu tutor y monitoreado por tu asesor.", titulo: "Año lectivo" },
               { fecha: "Octubre 2027", titulo: "Exámenes libres MINEDUC", texto: <>Rindes tus exámenes libres ante el Ministerio de Educación de Chile. <a href="https://www.ayudamineduc.cl/ficha/examenes-libres-menores-de-18-anos-11" target="_blank" rel="noopener noreferrer" style={{ color: NAVY, fontWeight: 700 }}>Ver cómo inscribirte en Ayuda Mineduc</a>.</> },
@@ -1167,7 +1167,7 @@ export default function Home() {
           <div>
             <p style={{ fontSize: 12, fontWeight: 700, letterSpacing: "0.14em", textTransform: "uppercase", color: CELESTE, margin: "0 0 14px" }}>Validación oficial</p>
             <p style={{ fontSize: 13.5, lineHeight: 1.65, margin: "0 0 16px", color: "rgba(232,220,201,0.82)" }}>Preparación oficial para Exámenes Libres ante el Ministerio de Educación de Chile (MINEDUC).</p>
-            <a href="/admision#inscripcion" style={{ display: "inline-flex", alignItems: "center", gap: 8, padding: "10px 18px", borderRadius: 999, background: "#0284C7", color: "#fff", fontSize: 13.5, fontWeight: 700, textDecoration: "none" }}>
+            <a href="/admision#inscripcion" style={{ display: "inline-flex", alignItems: "center", gap: 8, padding: "10px 18px", borderRadius: 999, background: "#0369A1", color: "#fff", fontSize: 13.5, fontWeight: 700, textDecoration: "none" }}>
               Admisión 2027 <ArrowUpRight style={{ width: 15, height: 15 }} />
             </a>
           </div>

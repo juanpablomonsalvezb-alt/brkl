@@ -10,7 +10,7 @@ import { Menu, X, User, Instagram, Youtube, ArrowUpRight } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 
 const NAVY = "#0A192F";
-const RED = "#0284C7";
+const RED = "#0369A1";
 const CELESTE = "#E9F0F8";
 const FONT = "'Instrument Sans', system-ui, sans-serif";
 

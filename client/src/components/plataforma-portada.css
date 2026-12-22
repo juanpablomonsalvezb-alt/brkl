@@ -54,7 +54,7 @@
   text-shadow: 0 4px 28px rgba(6, 16, 33, 0.45);
 }
 
-.pp-lead {
+.pp-cabeza h2 + .pp-lead {
   margin: 18px auto 28px;
   max-width: 600px;
   font-size: clamp(16.5px, 1.25vw, 19.5px);
