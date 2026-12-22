@@ -42,10 +42,10 @@
 :root[data-vx-contraste="alto"] .ve,
 :root[data-vx-contraste="alto"] .vx-editorial {
   --vx-ink: #000000;
-  --vx-ink-soft: #1E293B;
-  --vx-muted: #334155;
-  --vx-line: #64748B;
-  --vx-line-strong: #1E293B;
+  --vx-ink-soft: #1D2B27;
+  --vx-muted: #32443F;
+  --vx-line: #627771;
+  --vx-line-strong: #1D2B27;
   --vx-card: #FFFFFF;
   --vx-bg: #FFFFFF;
   --vx-surface: #FFFFFF;

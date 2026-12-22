@@ -817,7 +817,7 @@ export default function VisorLibro({
                     ))}
                   </div>
                 ) : (
-                  <p style={{ fontSize: 12.5, color: "#6B7280" }}>Cargando miniaturas...</p>
+                  <p style={{ fontSize: 12.5, color: "#687471" }}>Cargando miniaturas...</p>
                 )}
               </div>
             </aside>

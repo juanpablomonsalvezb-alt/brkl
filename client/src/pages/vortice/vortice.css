@@ -455,7 +455,7 @@
 .vx-ayuda-item-question { margin: 0; font-size: 14px; line-height: 1.45; color: var(--vx-ink); }
 .vx-ayuda-response {
   padding: 10px 12px; border-radius: 10px; background: var(--vx-acento-soft);
-  border: 1px solid #D6E6F5; display: grid; gap: 4px;
+  border: 1px solid #D1E9E2; display: grid; gap: 4px;
 }
 .vx-ayuda-response strong { font-size: 13px; color: var(--vx-ink); }
 .vx-ayuda-response p { margin: 0; font-size: 13.5px; line-height: 1.45; color: var(--vx-ink); }

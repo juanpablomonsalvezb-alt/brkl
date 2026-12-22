@@ -8,7 +8,7 @@
   border: 1px solid #E2DCD2;
   border-radius: 14px;
   overflow: hidden;
-  color: #14171F;
+  color: #131817;
 }
 
 /* Modo lector a pantalla total: ocupa el 100 % de la ventana con UNA sola barra arriba */
@@ -34,7 +34,7 @@
 .vl-btn-volver {
   border-color: #DCD5C9;
   background: #FAF8F5;
-  color: #14171F;
+  color: #131817;
   font-weight: 600;
 }
 
@@ -99,7 +99,7 @@
 
 .vl-progreso-fill {
   height: 100%;
-  background: #1A4B8C;
+  background: #235446;
   transition: width 0.2s ease;
 }
 
@@ -119,7 +119,7 @@
   align-items: center;
   border: none;
   background: transparent;
-  color: #525A6B;
+  color: #4F5D59;
   font-size: 12px;
   font-weight: 600;
   padding: 4px 10px;
@@ -130,14 +130,14 @@
 }
 
 .vl-modo-btn:focus-visible {
-  outline: 2px solid #1A4B8C;
+  outline: 2px solid #235446;
   outline-offset: 2px;
 }
 
 .vl-modo-btn.activo {
   background: #FFFFFF;
-  color: #1A4B8C;
-  box-shadow: 0 1px 3px rgba(20, 23, 31, 0.1);
+  color: #235446;
+  box-shadow: 0 1px 3px rgba(19, 24, 23, 0.1);
 }
 
 /* Botones mínimos y silenciosos */
@@ -151,7 +151,7 @@
   border-radius: 8px;
   border: 1px solid #E2DCD2;
   background: #FFFFFF;
-  color: #252B37;
+  color: #232D2A;
   font-size: 12px;
   font-weight: 600;
   cursor: pointer;
@@ -177,7 +177,7 @@
 }
 
 .vl-btn:focus-visible {
-  outline: 2px solid #1A4B8C;
+  outline: 2px solid #235446;
   outline-offset: 2px;
 }
 
@@ -187,20 +187,20 @@
 }
 
 .vl-btn.activo {
-  background: #EBF2FB;
-  border-color: #C3D8F3;
-  color: #1A4B8C;
+  background: #E6F4F0;
+  border-color: #B4DFD3;
+  color: #235446;
 }
 
 .vl-btn-primario {
-  background: #1A4B8C;
-  border-color: #1A4B8C;
+  background: #235446;
+  border-color: #235446;
   color: #FFFFFF;
 }
 
 .vl-btn-primario:hover:not(:disabled) {
-  background: #143B6F;
-  border-color: #143B6F;
+  background: #1B4237;
+  border-color: #1B4237;
 }
 
 .vl-zoom-pill {
@@ -208,7 +208,7 @@
   text-align: center;
   font-size: 11.5px;
   font-weight: 600;
-  color: #4A5262;
+  color: #475551;
   font-variant-numeric: tabular-nums;
 }
 
@@ -226,7 +226,7 @@
   text-align: center;
   font-size: 12.5px;
   font-weight: 700;
-  color: #14171F;
+  color: #131817;
   background: #FAF8F5;
   font-variant-numeric: tabular-nums;
   -moz-appearance: textfield;
@@ -240,7 +240,7 @@
 
 .vl-pag-texto {
   font-size: 12px;
-  color: #5C6475;
+  color: #596763;
   font-variant-numeric: tabular-nums;
 }
 
@@ -260,7 +260,7 @@
 .vl-banner-link {
   border: none;
   background: transparent;
-  color: #1A4B8C;
+  color: #235446;
   font-size: 12px;
   font-weight: 700;
   text-decoration: underline;
@@ -300,15 +300,15 @@
   width: 40px;
   height: 40px;
   border-radius: 999px;
-  border: 1px solid rgba(20, 23, 31, 0.12);
+  border: 1px solid rgba(19, 24, 23, 0.12);
   background: rgba(255, 255, 255, 0.88);
   backdrop-filter: blur(6px);
-  color: #1F2430;
+  color: #1D2623;
   display: inline-flex;
   align-items: center;
   justify-content: center;
   cursor: pointer;
-  box-shadow: 0 4px 14px rgba(20, 23, 31, 0.08);
+  box-shadow: 0 4px 14px rgba(19, 24, 23, 0.08);
   transition: background 0.15s ease, transform 0.15s ease, opacity 0.15s ease;
 }
 
@@ -322,7 +322,7 @@
 
 .vl-edge-arrow:hover:not(:disabled) {
   background: #FFFFFF;
-  color: #1A4B8C;
+  color: #235446;
   transform: translateY(-50%) scale(1.06);
 }
 
@@ -336,7 +336,7 @@
 .vl-drawer-backdrop {
   position: absolute;
   inset: 0;
-  background: rgba(20, 23, 31, 0.22);
+  background: rgba(19, 24, 23, 0.22);
   z-index: 20;
 }
 
@@ -352,7 +352,7 @@
   flex-direction: column;
   background: #FAF8F5;
   border-right: 1px solid #E2DCD2;
-  box-shadow: 12px 0 32px rgba(20, 23, 31, 0.14);
+  box-shadow: 12px 0 32px rgba(19, 24, 23, 0.14);
 }
 
 .vl-drawer-head {
@@ -374,7 +374,7 @@
 .vl-stab {
   border: 1px solid transparent;
   background: transparent;
-  color: #525A6B;
+  color: #4F5D59;
   font-size: 12px;
   font-weight: 700;
   padding: 5px 8px;
@@ -384,7 +384,7 @@
 
 .vl-stab.activo {
   background: #FFFFFF;
-  color: #1A4B8C;
+  color: #235446;
   border-color: #DDD7CC;
 }
 
@@ -399,8 +399,8 @@
 
 .vl-tramo-card {
   background: #FFFFFF;
-  border: 1px solid #D5E3F5;
-  border-left: 3px solid #1A4B8C;
+  border: 1px solid #CCE8E0;
+  border-left: 3px solid #235446;
   border-radius: 10px;
   padding: 9px 11px;
 }
@@ -411,7 +411,7 @@
   font-weight: 800;
   text-transform: uppercase;
   letter-spacing: 0.06em;
-  color: #1A4B8C;
+  color: #235446;
   margin-bottom: 2px;
 }
 
@@ -419,13 +419,13 @@
   margin: 0 0 2px;
   font-size: 13px;
   font-weight: 700;
-  color: #14171F;
+  color: #131817;
 }
 
 .vl-tramo-rango {
   margin: 0;
   font-size: 12px;
-  color: #525A6B;
+  color: #4F5D59;
 }
 
 .vl-sec-label {
@@ -434,7 +434,7 @@
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.05em;
-  color: #6B7280;
+  color: #687471;
 }
 
 .vl-lista-subtemas {
@@ -454,7 +454,7 @@
   border-radius: 8px;
   border: 1px solid transparent;
   background: transparent;
-  color: #1F2430;
+  color: #1D2623;
   font-size: 12.5px;
   line-height: 1.35;
   cursor: pointer;
@@ -466,22 +466,22 @@
 }
 
 .vl-subtema-btn.activo {
-  background: #EBF2FB;
-  border-color: #B6D0F2;
-  color: #1A4B8C;
+  background: #E6F4F0;
+  border-color: #A2D9C9;
+  color: #235446;
   font-weight: 700;
 }
 
 .vl-subtema-pag {
   font-size: 11px;
   font-weight: 700;
-  color: #6B7280;
+  color: #687471;
   font-variant-numeric: tabular-nums;
   flex-shrink: 0;
 }
 
 .vl-subtema-btn.activo .vl-subtema-pag {
-  color: #1A4B8C;
+  color: #235446;
 }
 
 .vl-unidad-chip {
@@ -515,8 +515,8 @@
 }
 
 .vl-thumb-btn.activo {
-  border-color: #1A4B8C;
-  box-shadow: 0 0 0 2px rgba(26, 75, 140, 0.15);
+  border-color: #235446;
+  box-shadow: 0 0 0 2px rgba(35, 84, 70, 0.15);
 }
 
 .vl-thumb-canvas {
@@ -530,7 +530,7 @@
 .vl-thumb-num {
   font-size: 11px;
   font-weight: 700;
-  color: #4A5262;
+  color: #475551;
   font-variant-numeric: tabular-nums;
 }
 
@@ -564,8 +564,8 @@
   position: relative;
   background: #FFFFFF;
   box-shadow:
-    0 10px 28px rgba(20, 23, 31, 0.12),
-    0 1px 4px rgba(20, 23, 31, 0.06);
+    0 10px 28px rgba(19, 24, 23, 0.12),
+    0 1px 4px rgba(19, 24, 23, 0.06);
   border-radius: 3px;
   overflow: hidden;
   line-height: 0;
@@ -614,7 +614,7 @@
   background: rgba(255, 255, 255, 0.94);
   border: 1px solid #E2DCD2;
   border-radius: 14px;
-  box-shadow: 0 10px 28px rgba(20, 23, 31, 0.12);
+  box-shadow: 0 10px 28px rgba(19, 24, 23, 0.12);
 }
 
 .vl-loader-book {
@@ -630,9 +630,9 @@
   top: 4px;
   width: 32px;
   height: 42px;
-  background: #1A4B8C;
+  background: #235446;
   border-radius: 3px;
-  box-shadow: 0 3px 8px rgba(26, 75, 140, 0.22);
+  box-shadow: 0 3px 8px rgba(35, 84, 70, 0.22);
 }
 
 .vl-loader-cover.izq {
@@ -688,7 +688,7 @@
   font-family: "Newsreader", Georgia, serif;
   font-size: 18px;
   font-weight: 600;
-  color: #14171F;
+  color: #131817;
 }
 
 .vl-loader.compacto .vl-loader-titulo {
@@ -699,7 +699,7 @@
   margin: -4px 0 2px;
   font-size: 13px;
   line-height: 1.45;
-  color: #525A6B;
+  color: #4F5D59;
 }
 
 .vl-loader-bar {
@@ -718,7 +718,7 @@
   bottom: 0;
   width: 42%;
   border-radius: 999px;
-  background: #1A4B8C;
+  background: #235446;
   animation: vlSlideBar 1.3s infinite ease-in-out;
 }
 
@@ -748,14 +748,14 @@
   margin: 0;
   font-family: "Newsreader", Georgia, serif;
   font-size: 20px;
-  color: #14171F;
+  color: #131817;
 }
 
 .vl-estado-desc {
   margin: 0;
   font-size: 13.5px;
   line-height: 1.5;
-  color: #4A5262;
+  color: #475551;
 }
 
 .vl-skeleton-libro {
@@ -787,30 +787,30 @@
 
 .vx-aula-shell[data-tema-lectura="noche"] .vl-shell,
 .vx-aula-shell[data-tema-lectura="noche"] .vl-stage-wrap {
-  background: #0F172A;
-  border-color: #26344C;
-  color: #E5ECF6;
+  background: #0E1A16;
+  border-color: #253732;
+  color: #E1EEEA;
 }
 
 .vx-aula-shell[data-tema-lectura="noche"] .vl-topbar {
-  background: #172235;
-  border-color: #26344C;
+  background: #172521;
+  border-color: #253732;
 }
 
 .vx-aula-shell[data-tema-lectura="noche"] .vl-sep {
-  background: #2E3D57;
+  background: #2C413B;
 }
 
 .vx-aula-shell[data-tema-lectura="noche"] .vl-btn-volver {
-  background: #22324D;
-  border-color: #34496D;
+  background: #213630;
+  border-color: #334E46;
   color: #FFFFFF;
 }
 
 .vx-aula-shell[data-tema-lectura="noche"] .vl-btn {
   background: transparent;
-  color: #DCE5F2;
-  border-color: #2E3D57;
+  color: #D7E8E3;
+  border-color: #2C413B;
 }
 
 .vx-aula-shell[data-tema-lectura="noche"] .vl-btn-ghost,
@@ -819,75 +819,75 @@
 }
 
 .vx-aula-shell[data-tema-lectura="noche"] .vl-btn:hover:not(:disabled) {
-  background: #22324D;
+  background: #213630;
 }
 
 .vx-aula-shell[data-tema-lectura="noche"] .vl-btn-primario {
-  background: #2563EB;
-  border-color: #2563EB;
+  background: #297A63;
+  border-color: #297A63;
   color: #FFFFFF;
 }
 
 .vx-aula-shell[data-tema-lectura="noche"] .vl-modo-switch {
-  background: #0F172A;
-  border-color: #2E3D57;
+  background: #0E1A16;
+  border-color: #2C413B;
 }
 
 .vx-aula-shell[data-tema-lectura="noche"] .vl-modo-btn {
-  color: #9FB0C9;
+  color: #97B5AC;
 }
 
 .vx-aula-shell[data-tema-lectura="noche"] .vl-modo-btn.activo {
-  background: #22324D;
+  background: #213630;
   color: #FFFFFF;
 }
 
 .vx-aula-shell[data-tema-lectura="noche"] .vl-pag-input {
-  background: #0F172A;
-  border-color: #2E3D57;
+  background: #0E1A16;
+  border-color: #2C413B;
   color: #FFFFFF;
 }
 
 .vx-aula-shell[data-tema-lectura="noche"] .vl-pag-texto,
 .vx-aula-shell[data-tema-lectura="noche"] .vl-zoom-pill {
-  color: #A8B7CE;
+  color: #A1BCB4;
 }
 
 .vx-aula-shell[data-tema-lectura="noche"] .vl-edge-arrow {
-  background: rgba(23, 34, 53, 0.88);
-  border-color: #2E3D57;
-  color: #E5ECF6;
+  background: rgba(23, 37, 33, 0.88);
+  border-color: #2C413B;
+  color: #E1EEEA;
 }
 
 .vx-aula-shell[data-tema-lectura="noche"] .vl-page-frame.vl-page-inicial {
-  background: #172235;
-  border-color: #26344C;
+  background: #172521;
+  border-color: #253732;
 }
 
 .vx-aula-shell[data-tema-lectura="noche"] .vl-page-overlay {
-  background: rgba(15, 23, 42, 0.82);
+  background: rgba(14, 26, 22, 0.82);
 }
 
 .vx-aula-shell[data-tema-lectura="noche"] .vl-loader.compacto {
-  background: rgba(23, 34, 53, 0.96);
-  border-color: #2E3D57;
+  background: rgba(23, 37, 33, 0.96);
+  border-color: #2C413B;
 }
 
 .vx-aula-shell[data-tema-lectura="noche"] .vl-loader-titulo {
-  color: #F1F5F9;
+  color: #F0F6F4;
 }
 
 .vx-aula-shell[data-tema-lectura="noche"] .vl-loader-detalle {
-  color: #9FB0C9;
+  color: #97B5AC;
 }
 
 .vx-aula-shell[data-tema-lectura="noche"] .vl-loader-bar {
-  background: #26344C;
+  background: #253732;
 }
 
 .vx-aula-shell[data-tema-lectura="noche"] .vl-loader-bar-indet,
 .vx-aula-shell[data-tema-lectura="noche"] .vl-loader-cover {
-  background: #3B82F6;
+  background: #329578;
 }
 
 /* Responsive móvil y tablet */

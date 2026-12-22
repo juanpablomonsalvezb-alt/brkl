@@ -16,7 +16,7 @@
 
 .vx-repaso-actividad p,
 .vx-aula-repaso-bloqueado {
-  color: var(--vx-muted, #525a6b);
+  color: var(--vx-muted, #4F5D59);
 }
 
 .vx-aula-repaso-bloqueado {
@@ -46,7 +46,7 @@
 
 .vx-repaso-rosco button {
   background: var(--vx-surface, #fff);
-  border: 1px solid var(--vx-line-strong, #bdc7d8);
+  border: 1px solid var(--vx-line-strong, #B7CBC5);
   border-radius: 50%;
   color: inherit;
   cursor: pointer;
@@ -67,7 +67,7 @@
 }
 
 .vx-repaso-rosco button[aria-pressed="true"] {
-  outline: 2px solid var(--vx-primary, #1a4b8c);
+  outline: 2px solid var(--vx-primary, #235446);
   outline-offset: 3px;
 }
 
@@ -88,7 +88,7 @@
 
 .vx-repaso-actividad form input {
   background: var(--vx-surface, #fff);
-  border: 1px solid var(--vx-line-strong, #bdc7d8);
+  border: 1px solid var(--vx-line-strong, #B7CBC5);
   border-radius: 10px;
   color: inherit;
   display: block;
@@ -138,7 +138,7 @@
 
 .vx-aula-repaso button:focus-visible,
 .vx-repaso-actividad form input:focus-visible {
-  outline: 2px solid var(--vx-primary, #1a4b8c);
+  outline: 2px solid var(--vx-primary, #235446);
   outline-offset: 3px;
 }
 

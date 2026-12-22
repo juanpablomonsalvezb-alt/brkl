@@ -39,11 +39,11 @@ export default function VisorLibroDemo() {
             <p style={{ margin: 0, fontSize: 11, fontWeight: 700, letterSpacing: "0.06em", textTransform: "uppercase", color: "#B8531E" }}>
               Prototipo local · Solo desarrollo (PDF no incluido en el repositorio)
             </p>
-            <h1 style={{ margin: "2px 0 0", fontFamily: '"Newsreader", Georgia, serif', fontSize: 20, color: "#14171F" }}>
+            <h1 style={{ margin: "2px 0 0", fontFamily: '"Newsreader", Georgia, serif', fontSize: 20, color: "#131817" }}>
               Visor de Libro Escolar · Matemática 7.º Básico (Opción C)
             </h1>
           </div>
-          <label htmlFor="vl-demo-leccion" style={{ display: "flex", alignItems: "center", gap: 8, fontSize: 13, fontWeight: 600, color: "#1F2430" }}>
+          <label htmlFor="vl-demo-leccion" style={{ display: "flex", alignItems: "center", gap: 8, fontSize: 13, fontWeight: 600, color: "#1D2623" }}>
             Lección activa:
             <select
               id="vl-demo-leccion"
@@ -55,7 +55,7 @@ export default function VisorLibroDemo() {
                 borderRadius: 10,
                 border: "1px solid #CFC8BA",
                 background: "#FAF8F5",
-                color: "#14171F",
+                color: "#131817",
                 fontSize: 13,
                 fontWeight: 600,
                 maxWidth: "100%",

@@ -25,7 +25,7 @@
 }
 /* Perfil calmo: lavanda gris, menos contraste cromático, sin urgencia visual. */
 .ve[data-calmo="1"] {
-  --ve-ink: #1D2547; --ve-bg: #EEEDF4; --ve-paper: #F9F8FC; --ve-line: #DBD9E6; --ve-orange: #6E6A92; --ve-red: #5F5B82; --ve-ok: #4A6A86;
+  --ve-ink: #192A26; --ve-bg: #EAEFED; --ve-paper: #F9F8FC; --ve-line: #D3DDDA; --ve-orange: #5F736D; --ve-red: #50635E; --ve-ok: #4D6D64;
   background: radial-gradient(980px 500px at 82% -10%, rgba(106,63,208,.06), transparent 60%), var(--ve-bg);
 }
 .ve *, .ve *::before, .ve *::after { box-sizing: border-box; }
