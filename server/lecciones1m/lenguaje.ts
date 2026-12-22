@@ -195,7 +195,7 @@ export const LECCIONES_1M_LENGUAJE: Leccion1m[] = [
         "La novela tiene doce capítulos y fue publicada en 1964.",
       ],
       correcta: "b",
-      explicacion: "La alternativa B propone un sentido simbólico y social que debe respaldarse con evidencias del texto.",
+      explicacion: "La respuesta correcta propone un sentido simbólico y social que debe respaldarse con evidencias del texto.",
     },
     practica: [
       {
