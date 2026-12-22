@@ -49,7 +49,6 @@ export function BarkleyPortada({ medir }: { medir: (accion: AccionPortada) => vo
               {paso===0 ? <><span className="bk-entero"/>1 entero</> : <><span className="bk-disco bk-cuartos"/>{paso===1 || respuesta!=="2/4" ? (paso===1 ? "2/4" : "?") : <strong><Check/> ½ = 2/4</strong>}</>}
             </div>
           </div>
-          <div className="bk-riel" aria-hidden="true">{pasos.map((_, i) => <i key={i} data-activo={i <= paso || undefined} />)}</div>
         </div>
       </div>
     </section>

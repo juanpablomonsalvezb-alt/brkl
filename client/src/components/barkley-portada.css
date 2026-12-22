@@ -49,6 +49,3 @@
 .bk-numero{display:block;font:400 clamp(64px,7vw,112px)/.9 Newsreader,Georgia,serif;letter-spacing:-.05em;color:#0A192F;opacity:.12;margin:6px 0 -18px;font-variant-numeric:lining-nums}
 .bk-paso-cuerpo h3{position:relative}
 
-.bk-riel{position:absolute;right:18px;top:50%;transform:translateY(-50%);display:grid;gap:8px}
-.bk-riel i{display:block;width:3px;height:42px;border-radius:2px;background:#CFDCEB;transition:background .3s ease}
-.bk-riel i[data-activo]{background:#0284C7}
