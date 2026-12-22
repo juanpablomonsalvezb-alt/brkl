@@ -50,6 +50,7 @@ import { obtenerLibroMineducParaOa } from "@/data/libros-mineduc/registroMineduc
 
 const VisorLibro = lazy(() => import("@/components/vortice/VisorLibro"));
 import "./vortice.css";
+import { mezclarAlternativas, preguntasPruebaModulo } from "@shared/pruebaModulo";
 import "./aula-limpia.css";
 
 interface ProgresoLeccionDTO extends GuardarProgresoLeccionInput {
@@ -309,6 +310,8 @@ export default function VorticeAula() {
   const [avisoBloqueo, setAvisoBloqueo] = useState<string | null>(null);
   const [actividadesModuloIdx, setActividadesModuloIdx] = useState<number | null>(null);
   const [pruebaModuloIdx, setPruebaModuloIdx] = useState<number | null>(null);
+  // Cambia el orden de las alternativas en cada visita y en cada intento de la prueba final.
+  const [semilla, setSemilla] = useState(() => String(Math.random()));
   const [respPruebaMod, setRespPruebaMod] = useState<Record<string, string>>({});
   const [resPruebaMod, setResPruebaMod] = useState<{ pct: number; aprobado: boolean } | null>(null);
   const modulosEstadoQuery = useQuery<{ modulosAprobados: Record<string, number> }>({
@@ -501,6 +504,7 @@ export default function VorticeAula() {
     setActividadesModuloIdx(null);
     setRespPruebaMod({});
     setResPruebaMod(null);
+    setSemilla(String(Math.random()));
     setPruebaModuloIdx(indice);
   }
 
@@ -984,9 +988,7 @@ export default function VorticeAula() {
               (() => {
                 const grupo = leccionesAgrupadas[pruebaModuloIdx];
                 const items = grupo?.[1] ?? [];
-                const preguntas = items.flatMap((it) =>
-                  it.ejerciciosComprobacion.slice(0, 2).map((ej) => ({ ...ej, tema: it.titulo })),
-                );
+                const preguntas = preguntasPruebaModulo(items);
                 return (
                   <div className="vx-aula-card">
                     <p className="vx-aula-kicker">Evaluación de cierre · Requiere 70 % o más</p>
@@ -1000,14 +1002,14 @@ export default function VorticeAula() {
                         <p style={{ fontWeight: 600, fontSize: 15, marginBottom: 10 }}>
                           {idx + 1}. {ej.enunciado}
                         </p>
-                        {ej.alternativas.map((alt) => (
+                        {mezclarAlternativas(ej.alternativas, semilla + ej.id).map((alt, i) => (
                           <button
                             key={alt.id}
                             type="button"
                             className={`vx-aula-opcion ${respPruebaMod[ej.id] === alt.id ? "elegida" : ""}`}
                             onClick={() => setRespPruebaMod((prev) => ({ ...prev, [ej.id]: alt.id }))}
                           >
-                            <strong style={{ color: "var(--vx-primary, #235446)" }}>{alt.id.toUpperCase()}.</strong>
+                            <strong style={{ color: "var(--vx-primary, #235446)" }}>{"ABCD"[i]}.</strong>
                             <span>{alt.texto}</span>
                           </button>
                         ))}
@@ -1495,7 +1497,7 @@ export default function VorticeAula() {
                     </p>
 
                     <div>
-                      {ejercicioActual.alternativas.map((alt) => {
+                      {mezclarAlternativas(ejercicioActual.alternativas, semilla + ejercicioActual.id, "pistas" in ejercicioActual ? ejercicioActual.pistas : undefined).map((alt, i) => {
                         const elegida = respActual?.opcionId === alt.id;
                         return (
                           <button
@@ -1513,7 +1515,7 @@ export default function VorticeAula() {
                               })
                             }
                           >
-                            <strong style={{ color: "var(--vx-primary, #235446)" }}>{alt.id.toUpperCase()}.</strong>
+                            <strong style={{ color: "var(--vx-primary, #235446)" }}>{"ABCD"[i]}.</strong>
                             <span>{alt.texto}</span>
                           </button>
                         );
@@ -1600,7 +1602,7 @@ export default function VorticeAula() {
                         <p style={{ fontWeight: 600, fontSize: 15, marginBottom: 10 }}>
                           {idx + 1}. {ej.enunciado}
                         </p>
-                        {ej.alternativas.map((alt) => {
+                        {mezclarAlternativas(ej.alternativas, semilla + ej.id).map((alt, i) => {
                           const elegida = respComprueba[ej.id] === alt.id;
                           return (
                             <button
@@ -1609,7 +1611,7 @@ export default function VorticeAula() {
                               className={`vx-aula-opcion ${elegida ? "elegida" : ""}`}
                               onClick={() => setRespComprueba((prev) => ({ ...prev, [ej.id]: alt.id }))}
                             >
-                              <strong style={{ color: "var(--vx-primary, #235446)" }}>{alt.id.toUpperCase()}.</strong>
+                              <strong style={{ color: "var(--vx-primary, #235446)" }}>{"ABCD"[i]}.</strong>
                               <span>{alt.texto}</span>
                             </button>
                           );

@@ -1,6 +1,7 @@
 // Persistencia real en Turso y evaluación en servidor de las Pruebas Finales de Módulo (≥ 70 %).
 // Reemplaza localStorage para que el progreso y desbloqueo de módulos se mantenga
 // entre dispositivos (computador, tablet, celular) y nunca pueda alterarse desde el navegador.
+import { preguntasPruebaModulo } from "@shared/pruebaModulo";
 import type { Client } from "@libsql/client";
 import type { LibSQLDatabase } from "drizzle-orm/libsql";
 import { z } from "zod";
@@ -66,7 +67,7 @@ export async function obtenerModulosAprobadosUsuario(
   return mapa;
 }
 
-async function resolverRespuestaCorrecta(
+export async function resolverRespuestaCorrecta(
   client: Pick<Client, "execute">,
   oaId: string,
   preguntaId: string,
@@ -74,7 +75,8 @@ async function resolverRespuestaCorrecta(
   const privada = obtenerLeccionPrivadaPorOa(oaId);
   if (privada) {
     const ej = privada.ejerciciosComprobacion.find((e) => e.id === preguntaId)
-      ?? privada.ejerciciosPractica.find((e) => e.id === preguntaId);
+      ?? privada.ejerciciosPractica.find((e) => e.id === preguntaId)
+      ?? (privada.preguntaDiagnostico.id === preguntaId ? privada.preguntaDiagnostico : undefined);
     if (ej?.respuestaCorrecta) return ej.respuestaCorrecta;
   }
 
@@ -131,24 +133,27 @@ export async function evaluarYGuardarPruebaModulo(
     return { ok: false, status: 404, reason: "Módulo no encontrado." };
   }
 
-  const preguntas = grupo[1].flatMap((it) =>
-    it.ejerciciosComprobacion.slice(0, 2).map((ej) => ({ oaId: it.oaId, ej })),
-  );
+  const preguntas = preguntasPruebaModulo(grupo[1]);
   if (preguntas.length === 0) {
     return { ok: false, status: 400, reason: "Este módulo no tiene preguntas de evaluación todavía." };
   }
 
   let aciertos = 0;
+  let total = 0;
   const detalle: Record<string, boolean> = {};
-  for (const { oaId, ej } of preguntas) {
+  for (const ej of preguntas) {
+    const { oaId } = ej;
     const elegida = params.respuestas[ej.id];
     const correcta = await resolverRespuestaCorrecta(client, oaId, ej.id);
-    const ok = Boolean(elegida && correcta && elegida === correcta);
+    if (!correcta) continue; // sin clave no se puede corregir: no cuenta contra el alumno
+    total++;
+    const ok = elegida === correcta;
     detalle[ej.id] = ok;
     if (ok) aciertos++;
   }
 
-  const pct = Math.round((aciertos / preguntas.length) * 100);
+  if (total === 0) return { ok: false, status: 400, reason: "Este módulo no tiene preguntas de evaluación todavía." };
+  const pct = Math.floor((aciertos / total) * 100);
   const aprobado = pct >= 70;
   const ahoraIso = new Date().toISOString();
 
@@ -168,7 +173,7 @@ export async function evaluarYGuardarPruebaModulo(
     pct,
     aprobado,
     aciertos,
-    total: preguntas.length,
+    total,
     detalle,
     modulosAprobados,
   };
