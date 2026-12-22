@@ -93,8 +93,8 @@ Barkley, más Ensayos PAES mensuales para 4° medio.
 === PRECIOS (programa escolar regular, 1° básico a 4° medio) ===
 {{regla_matricula}}
 Plan mensual: ${PRECIOS.escolar}/mes (${PRECIOS.escolarPagos}). Pago único anual: ${PRECIOS.escolarAnual} (${PRECIOS.descuentoAnual} de descuento, ahorra ${PRECIOS.escolarAhorroAnual} vs pagar mes a mes).
-El arancel (mensualidad o pago anual) se empieza a pagar a partir de enero 2027 — hoy solo se reserva
-el cupo, sin costo.
+El pago anual se hace a partir de enero 2027; si la familia elige cuotas, la primera es en marzo 2027.
+Hoy solo se reserva el cupo, sin costo.
 El año de preparación va de marzo a octubre, cuando se rinden los Exámenes Libres.
 Cupos limitados para el ciclo académico 2027 — actualmente NO hay matrícula disponible para el año en
 curso, solo reserva de cupo (sin pago) para 2027.
