@@ -21,7 +21,7 @@ const SERVICIOS = [
 /* Bloque comercial: precio (área A) y servicios incluidos (área B).
    El calendario mar–oct muestra que se pagan siete cuotas y que octubre va incluido. */
 const CSS = `
-.bv { --azul:#0A192F; --arena:#E9F0F8; --naranja:#0284C7; --naranja-hover:#0369A1; --papel:#F5F8FC; --linea:#CFDCEB; --tinta:#324966;
+.bv { --azul:#0A192F; --arena:#E9F0F8; --naranja:#0369A1; --naranja-hover:#075985; --papel:#F5F8FC; --linea:#CFDCEB; --tinta:#324966;
   background: var(--papel); padding: clamp(72px,9vw,112px) 24px; scroll-margin-top: 8px; }
 .bv *, .bv *::before { box-sizing: border-box; }
 .bv-marco { max-width: 1180px; margin: 0 auto; display: grid; grid-template-columns: minmax(0,460px) minmax(0,1fr); gap: 24px; align-items: stretch; }

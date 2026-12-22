@@ -162,7 +162,7 @@ export default function MallasPdfLandingSection() {
                 gap: 6,
                 padding: "11px 20px",
                 borderRadius: 999,
-                background: "#0284C7",
+                background: "#0369A1",
                 color: "#FFFFFF",
                 fontSize: 14.5,
                 fontWeight: 700,

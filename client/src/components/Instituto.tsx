@@ -95,7 +95,7 @@ export function CabeceraInstituto({ruta}:{ruta:string}) {
         <a href="/" className="bi-marca" aria-label="Barkley, inicio"><img alt="" src="/logos/barkley_isotipo_B_navy.svg"/><span>Barkley<small>Colegio Online</small></span></a>
         <button aria-controls="bi-navegacion" aria-expanded={abierto} onClick={()=>abrir(!abierto)}>{abierto?<X/>:<Menu/>} Menú</button>
         <nav id="bi-navegacion" aria-label="Principal" data-open={abierto}>
-          {secciones.map(([url,nombre])=><a key={url} href={url} aria-current={ruta===url?"page":undefined}>{nombre}{url==="/admision"&&<ArrowUpRight/>}</a>)}
+          {[...secciones.slice(0,-1),["/vortice/demo","Demo Vórtice"],...secciones.slice(-1)].map(([url,nombre])=><a key={url} href={url} aria-current={ruta===url?"page":undefined}>{nombre}{url==="/admision"&&<ArrowUpRight/>}</a>)}
         </nav>
       </div>
     </header>
@@ -108,7 +108,7 @@ export function CabeceraInstituto({ruta}:{ruta:string}) {
 }
 
 const historias=[
-  {titulo:<>El tiempo de<br/><em>aprender.</em></>,texto:"Tu hijo elige cuándo estudiar y puede repetir cada lección. Avanza cuando demuestra que comprendió, con el apoyo de un tutor desde 1.º básico hasta 4.º medio.",accion:"Conoce el colegio",href:"/colegio",img:"/images/barkley-estudio.webp?v=2",seccion:"Nuestro modelo"},
+  {titulo:<>El tiempo de<br/><em>aprender.</em></>,texto:"Tu hijo elige cuándo estudiar y puede repetir cada lección. Avanza cuando demuestra que comprendió, con el apoyo de un tutor desde 1.º básico hasta 4.º medio.",accion:"Probar la demo de Vórtice",href:"/vortice/demo",img:"/images/barkley-estudio.webp?v=2",seccion:"Nuestro modelo"},
   {titulo:<>Dentro de<br/><em>una lección.</em></>,texto:"¿Por qué dos cuartos equivalen a un medio? Explora una actividad de Matemática y descubre qué ocurre cuando necesitas otro intento.",accion:"Probar la actividad",href:"/colegio#clase-barkley",img:"/images/metodologia-asincronica.webp",seccion:"Una clase"},
   {titulo:<>Estudiar<br/><em>en familia.</em></>,texto:"Tu hijo estudia sin conectarse a una clase en vivo. Conoce qué apoyo necesita en casa y cómo seguir su avance por asignatura.",accion:"Orientación para familias",href:"/familias",img:"/images/barkley-apoyo-en-casa.webp",seccion:"Apoyo en casa"}
 ];
@@ -156,7 +156,7 @@ export function InicioInstituto({medir}:{medir:(evento:AccionPortada)=>void}){
           </div>
           <p className="bi-hero-trust">
             <CheckCircle2 size={15} aria-hidden="true" />
-            <span>{matriculaGratisVigente() ? "Sin pago hoy · Matrícula $0 hasta el 31 dic · Te responde un asesor" : "Sin pago hoy · Arancel recién en enero 2027 · Te responde un asesor"}</span>
+            <span>{matriculaGratisVigente() ? "Sin pago hoy · Matrícula $0 hasta el 31 dic · Te responde un asesor" : "Sin pago hoy · Pago anual desde enero o cuotas desde marzo 2027 · Te responde un asesor"}</span>
           </p>
         </div>
         <div className="bi-controles">

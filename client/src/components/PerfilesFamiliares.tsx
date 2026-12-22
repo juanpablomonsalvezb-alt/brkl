@@ -215,7 +215,7 @@ export function PerfilesFamiliares() {
                         width: 28,
                         height: 28,
                         borderRadius: 999,
-                        background: "#0284C7",
+                        background: "#0369A1",
                         color: "#FFFFFF",
                         fontSize: 12.5,
                         fontWeight: 700,

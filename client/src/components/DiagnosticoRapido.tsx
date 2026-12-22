@@ -100,7 +100,7 @@ export function DiagnosticoRapido() {
           >
             ¿Es Barkley para tu hijo?
           </h2>
-          <p style={{ marginTop: 10, fontSize: 15.5, color: "#324966" }}>
+          <p style={{ margin: "10px auto 0", fontSize: 15.5, color: "#324966" }}>
             Responde 3 preguntas rápidas sin dejar tus datos y recibe una recomendación realista para tu familia.
           </p>
         </div>
@@ -208,7 +208,7 @@ export function DiagnosticoRapido() {
                   <a
                     href="/admision#inscripcion"
                     className="inline-flex items-center gap-2 rounded-full px-6 py-3 text-sm font-bold"
-                    style={{ background: "#0284C7", color: "#FFFFFF", textDecoration: "none" }}
+                    style={{ background: "#0369A1", color: "#FFFFFF", textDecoration: "none" }}
                   >
                     Postular Admisión 2027 <ArrowRight size={16} />
                   </a>
