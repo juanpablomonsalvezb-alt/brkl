@@ -5,6 +5,8 @@
 .vx-flota { position: absolute; z-index: 20; top: 18px; left: 0; right: 0; display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 0 clamp(16px, 2.5vw, 32px); font-family: var(--vx-sans); }
 .vx-flota-marca, .vx-flota-yo { display: inline-flex; align-items: center; justify-content: center; min-height: 46px; border: 1px solid var(--vx-line); border-radius: 999px; background: #fff; color: var(--vx-ink); font-weight: 700; text-decoration: none; cursor: pointer; box-shadow: 0 6px 18px -12px rgb(10 25 47 / .28); }
 .vx-flota-marca { padding: 0 18px; font-family: var(--vx-serif); font-size: 22px; font-weight: 600; }
+.vx-flota-volver { gap: 8px; padding: 0 18px 0 14px; font-family: var(--vx-sans); font-size: 15px; white-space: nowrap; }
+.vx-flota-volver:hover { background: var(--vx-primary-soft); }
 .vx-flota-yo { width: 46px; flex: none; font-size: 16px; }
 .vx-cuenta.vx-editorial {
   width: min(17rem, var(--radix-popover-content-available-width, 100vw), calc(100vw - 24px));

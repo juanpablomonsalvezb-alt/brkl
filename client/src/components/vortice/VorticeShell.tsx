@@ -1,5 +1,6 @@
 import { useState, type ReactNode } from "react";
 import {
+  ArrowLeft,
   BookOpen,
   BriefcaseBusiness,
   CalendarClock,
@@ -149,7 +150,12 @@ export function VorticeShell({
       <a className="vx-saltar" href="#contenido">Saltar al contenido</a>
       {flotante && (
         <header className="vx-flota">
-          <Link className="vx-flota-marca" href={hrefMarca}>Barkley</Link>
+          {navegacion && salirHref ? (
+            <a className="vx-flota-marca vx-flota-volver" href={salirHref}>
+              <ArrowLeft aria-hidden="true" size={18} />
+              Volver al sitio web
+            </a>
+          ) : <Link className="vx-flota-marca" href={hrefMarca}>Barkley</Link>}
           <nav className="vx-flota-nav" aria-label="Secciones">
             {items.map((item) => <EnlaceNav key={item.id} item={item} activo={item.id === activo} />)}
           </nav>
