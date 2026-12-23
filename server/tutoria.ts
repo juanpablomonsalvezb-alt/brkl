@@ -10,6 +10,7 @@ import {
   enrollments, learningObjectives, weeklyResources, userProfiles, tutoringCases,
   tutoringCaseStatuses, levelSubjects, levels, subjects, users, type TutoringCase,
 } from "@shared/schema";
+import { ENTREGA } from "@shared/entregas";
 import { UMBRAL_ATENCION_DIAS } from "@shared/atencion";
 import { diasSinActividadDe, ultimaActividad } from "./atencion";
 
@@ -71,7 +72,7 @@ export async function crearCaso(db: Db, studentId: string, body: unknown, now: D
     SELECT ${caseId}, ${studentId}, ${learningObjectiveId}, ${resourceId ?? null}, ${pregunta}, 'abierto', ${createdUnix}
     WHERE (
       SELECT COUNT(*) FROM tutoring_cases
-      WHERE student_id = ${studentId} AND status <> 'cerrado'
+      WHERE student_id = ${studentId} AND status <> 'cerrado' AND id NOT LIKE ${`${ENTREGA}%`}
     ) < ${MAX_OPEN_CASES}
   `);
   const [created] = await db.select().from(tutoringCases).where(eq(tutoringCases.id, caseId));

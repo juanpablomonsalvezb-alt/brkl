@@ -69,6 +69,7 @@ import { seedBase, BASE_LEVELS, BASE_SUBJECTS } from "./seedBase";
 import { purgarPresenciaVieja } from "./retencion";
 import {
   listMyEvidences,
+  entregarEvidencia,
   createEvidence,
   updateEvidence,
   deleteEvidence,
@@ -946,6 +947,7 @@ h1{font-size:2rem;line-height:1.2}a{color:#173a83}
   app.get("/api/vortice/portafolio", portafolio((u) => listMyEvidences(db, u)));
   app.post("/api/vortice/portafolio", portafolio((u, req) => createEvidence(db, u, req.body)));
   app.put("/api/vortice/portafolio/:id", portafolio((u, req) => updateEvidence(db, u, req.params.id, req.body)));
+  app.post("/api/vortice/portafolio/:id/entregar", portafolio((u, req) => entregarEvidencia(db, u, req.params.id, new Date())));
   app.delete("/api/vortice/portafolio/:id", portafolio((u, req) => deleteEvidence(db, u, req.params.id)));
   app.get("/api/vortice/portafolio/estudiante/:studentId", portafolio((u, req) => listStudentEvidences(db, u, req.params.studentId)));
   app.get("/api/vortice/portafolio/:id/versiones", portafolio((u, req) => listEvidenceVersions(db, u, req.params.id)));

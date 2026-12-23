@@ -622,6 +622,8 @@
 }
 .vx-tutor-card-question {
   margin: 0;
+  white-space: pre-line;
+  overflow-wrap: anywhere;
   font-size: 14.5px;
   line-height: 1.5;
   color: var(--vx-ink);

@@ -17,14 +17,28 @@ interface Message {
 }
 
 const WELCOME_MESSAGE =
-  "Hola, soy el asistente de Barkley Instituto. Puedo responderte sobre Exámenes Libres MINEDUC, el aula Vórtice, NEM, Ruta PAES, aranceles y derecho a retracto. ¿Qué te gustaría saber?";
+  "Hola, soy el asistente de Barkley Instituto. Puedo responderte sobre Exámenes Libres MINEDUC, el aula Vórtice, Ruta PAES, aranceles y derecho a retracto. ¿Qué te gustaría saber?";
 
 const SUGGESTIONS_INICIALES = [
   "¿Cómo funcionan los Exámenes Libres MINEDUC?",
-  "¿Qué pasa con el NEM y la PAES?",
+  "¿El certificado sirve para la PAES y la universidad?",
   "¿Cuánto cuesta el año y cómo funciona el retracto?",
   "¿Sirve para estudiantes con TDAH o TEA?",
 ];
+
+// Las respuestas traen enlaces, correos y **negritas**: se muestran como tales, sin insertar HTML.
+function conFormato(texto: string) {
+  return texto.split(/(\*\*[^*\n]+\*\*|https?:\/\/[^\s)*]*[^\s)*.,;:!?]|[\w.+-]+@[\w-]+(?:\.[\w-]+)+)/g).map((parte, i) => {
+    if (i % 2 === 0) return parte;
+    if (parte.startsWith("**")) return <strong key={i}>{parte.slice(2, -2)}</strong>;
+    const correo = !parte.startsWith("http");
+    return (
+      <a key={i} href={correo ? `mailto:${parte}` : parte} className="font-semibold underline [overflow-wrap:anywhere]" style={{ color: CYAN_DARK }}>
+        {correo ? parte : parte.replace(/^https?:\/\/(www\.)?/, "")}
+      </a>
+    );
+  });
+}
 
 const EVENTO_ABRIR = "barkley:abrir-chat";
 
@@ -45,14 +59,12 @@ export default function SalesChatbot() {
   ]);
   const [inputValue, setInputValue] = useState("");
   const [isTyping, setIsTyping] = useState(false);
-  const scrollRef = useRef<HTMLDivElement>(null);
+  const finRef = useRef<HTMLDivElement>(null);
   const inputRef = useRef<HTMLInputElement>(null);
 
   useEffect(() => {
-    if (scrollRef.current) {
-      scrollRef.current.scrollTop = scrollRef.current.scrollHeight;
-    }
-  }, [messages]);
+    if (messages.length > 1) finRef.current?.scrollIntoView({ block: "nearest" });
+  }, [messages, isTyping]);
 
   useEffect(() => {
     if (isOpen && inputRef.current) inputRef.current.focus();
@@ -157,7 +169,7 @@ export default function SalesChatbot() {
               </Button>
             </div>
 
-            <ScrollArea className="flex-1 p-4" ref={scrollRef}>
+            <ScrollArea className="flex-1 p-4">
               <div className="space-y-3">
                 {messages.map((message) => (
                   <div
@@ -179,7 +191,7 @@ export default function SalesChatbot() {
                       )}
                       style={message.sender === "user" ? { background: NAVY } : undefined}
                     >
-                      {message.text}
+                      {message.sender === "bot" ? conFormato(message.text) : message.text}
                     </div>
                     {message.sender === "user" && (
                       <div className="w-7 h-7 rounded-full bg-slate-300 flex items-center justify-center flex-shrink-0 mt-0.5">
@@ -223,6 +235,7 @@ export default function SalesChatbot() {
                     </div>
                   </div>
                 )}
+                <div ref={finRef} />
               </div>
             </ScrollArea>
 

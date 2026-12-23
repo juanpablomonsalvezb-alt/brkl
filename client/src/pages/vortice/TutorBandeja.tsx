@@ -2,6 +2,7 @@ import { useState } from "react";
 import { Link } from "wouter";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { ArrowLeft, RefreshCw, Send, CheckCircle2 } from "lucide-react";
+import { ENTREGA } from "@shared/entregas";
 import "./vortice.css";
 
 interface CasoTutor {
@@ -71,6 +72,8 @@ function CasoCard({
   const [enviando, setEnviando] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [exito, setExito] = useState<string | null>(null);
+
+  const esEntrega = caso.id.startsWith(ENTREGA);
 
   const handleTomar = async () => {
     setEnviando(true);
@@ -152,16 +155,16 @@ function CasoCard({
         <div className="vx-tutor-form">
           <div className="vx-tutor-field">
             <label htmlFor={`respuesta-${caso.id}`} className="vx-tutor-label">
-              Tu respuesta
+              {esEntrega ? "Tu corrección" : "Tu respuesta"}
             </label>
             <textarea
               id={`respuesta-${caso.id}`}
               className="vx-tutor-textarea"
-              rows={4}
+              rows={esEntrega ? 8 : 4}
               maxLength={4000}
               value={texto}
               onChange={(e) => setTexto(e.target.value)}
-              placeholder="Escribe tu respuesta al estudiante..."
+              placeholder={esEntrega ? "Qué logró, qué debe mejorar y cuál es el siguiente paso para su segunda versión..." : "Escribe tu respuesta al estudiante..."}
             />
             <span className="vx-tutor-counter">{texto.length} / 4000</span>
           </div>

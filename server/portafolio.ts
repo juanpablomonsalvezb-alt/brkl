@@ -6,18 +6,19 @@
 //     ponytail: lectura por familia pendiente hasta que exista ese vínculo (tabla apoderado→estudiante).
 //   - ponytail: no hay asignación tutor→estudiante; cualquier tutor lee lo compartido. Restringir al crear esa tabla.
 import { randomUUID } from "node:crypto";
-import { and, desc, eq, inArray, max } from "drizzle-orm";
+import { and, desc, eq, inArray, like, max, sql } from "drizzle-orm";
 import type { LibSQLDatabase } from "drizzle-orm/libsql";
 import { z } from "zod";
 import * as schema from "@shared/schema";
 import {
   portfolioEvidences, portfolioEvidenceVersions, learningObjectives, evaluationProgress,
-  moduleEvaluations, userProfiles, guardianLinks,
+  moduleEvaluations, userProfiles, guardianLinks, tutoringCases,
 } from "@shared/schema";
+import { ENTREGA, entregaId } from "@shared/entregas";
 import { hasActiveEnrollment } from "./vortice";
 
 type Db = LibSQLDatabase<typeof schema>;
-export type PortafolioResult<T> = { ok: true; value: T } | { ok: false; status: 400 | 403 | 404; reason: string };
+export type PortafolioResult<T> = { ok: true; value: T } | { ok: false; status: 400 | 403 | 404 | 409; reason: string };
 
 const httpsUrl = z.string().trim().max(2048).refine((u) => {
   try {
@@ -42,7 +43,7 @@ export const evidenceInputSchema = z.discriminatedUnion("kind", [
 ]);
 export type EvidenceInput = z.infer<typeof evidenceInputSchema>;
 
-const fail = (status: 400 | 403 | 404, reason: string) => ({ ok: false as const, status, reason });
+const fail = (status: 400 | 403 | 404 | 409, reason: string) => ({ ok: false as const, status, reason });
 
 // Valida forma, matrícula en la asignatura del objetivo y que el resultado de evaluación sea propio y del mismo objetivo.
 async function prepare(db: Db, userId: string, raw: unknown) {
@@ -124,7 +125,70 @@ async function viewerRole(db: Db, viewerId: string) {
 const SHARED = ["tutor", "familia"] as const;
 
 export async function listMyEvidences(db: Db, userId: string) {
-  return selectEvidences(db).where(eq(portfolioEvidences.userId, userId)).orderBy(desc(portfolioEvidences.createdAt));
+  const [evidencias, versiones, casos] = await Promise.all([
+    selectEvidences(db).where(eq(portfolioEvidences.userId, userId)).orderBy(desc(portfolioEvidences.createdAt)),
+    db.select({ id: portfolioEvidenceVersions.evidenceId, version: max(portfolioEvidenceVersions.version) })
+      .from(portfolioEvidenceVersions)
+      .innerJoin(portfolioEvidences, eq(portfolioEvidences.id, portfolioEvidenceVersions.evidenceId))
+      .where(eq(portfolioEvidences.userId, userId)).groupBy(portfolioEvidenceVersions.evidenceId),
+    db.select({ id: tutoringCases.id, status: tutoringCases.status, response: tutoringCases.response })
+      .from(tutoringCases).where(and(eq(tutoringCases.studentId, userId), like(tutoringCases.id, `${ENTREGA}%`))),
+  ]);
+  const ultima = new Map(versiones.map((v) => [v.id, v.version ?? 1]));
+  return evidencias.map((e) => {
+    const prefijo = entregaId(e.id, "");
+    return {
+      ...e,
+      version: ultima.get(e.id) ?? 1,
+      entregas: casos.filter((c) => c.id.startsWith(prefijo))
+        .map((c) => ({ version: Number(c.id.slice(prefijo.length)), status: c.status, response: c.response }))
+        .sort((a, b) => b.version - a.version),
+    };
+  });
+}
+
+// Tope de entregas esperando corrección por estudiante, aparte del de consultas (MAX_OPEN_CASES).
+export const MAX_ENTREGAS_PENDIENTES = 5;
+
+/**
+ * Envía la versión actual de un texto a la bandeja del tutor. Es un caso de tutoría con id derivado de la
+ * evidencia y su versión: la clave primaria impide enviar dos veces lo mismo y no hace falta otra tabla.
+ */
+export async function entregarEvidencia(db: Db, userId: string, id: string, now: Date): Promise<PortafolioResult<{ version: number }>> {
+  if ((await viewerRole(db, userId)) !== "student") return fail(403, "Solo estudiantes envían trabajos a corrección");
+  const ev = await ownEvidence(db, userId, id);
+  if (!ev) return fail(404, "Evidencia no encontrada");
+  if (ev.kind !== "texto") return fail(400, "Solo se corrigen trabajos escritos como texto");
+  const [oa] = await db.select({ levelSubjectId: learningObjectives.levelSubjectId })
+    .from(learningObjectives).where(eq(learningObjectives.id, ev.learningObjectiveId));
+  if (!oa || !(await hasActiveEnrollment(db, userId, oa.levelSubjectId))) {
+    return fail(403, "No tienes matrícula activa en la asignatura de este objetivo");
+  }
+  const [{ last }] = await db.select({ last: max(portfolioEvidenceVersions.version) })
+    .from(portfolioEvidenceVersions).where(eq(portfolioEvidenceVersions.evidenceId, id));
+  const version = last ?? 1;
+  const casoId = entregaId(id, version);
+  const [previa] = await db.select({ id: tutoringCases.id }).from(tutoringCases).where(eq(tutoringCases.id, casoId));
+  if (previa) return fail(409, "Ya enviaste esta versión. Mejora el texto para enviar una nueva.");
+
+  const texto = [
+    `Entrega escrita, versión ${version}: ${ev.title}`,
+    ev.content ?? "",
+    ev.reflection && `Reflexión del estudiante: ${ev.reflection}`,
+  ].filter(Boolean).join("\n\n");
+  const r = await db.run(sql`
+    INSERT OR IGNORE INTO tutoring_cases (id, student_id, learning_objective_id, question, status, created_at)
+    SELECT ${casoId}, ${userId}, ${ev.learningObjectiveId}, ${texto}, 'abierto', ${Math.floor(now.getTime() / 1000)}
+    WHERE (
+      SELECT COUNT(*) FROM tutoring_cases
+      WHERE student_id = ${userId} AND id LIKE ${`${ENTREGA}%`} AND status IN ('abierto', 'asignado')
+    ) < ${MAX_ENTREGAS_PENDIENTES}
+  `);
+  if (!r.rowsAffected) return fail(409, `Ya tienes ${MAX_ENTREGAS_PENDIENTES} trabajos esperando corrección`);
+  if (ev.visibility === "privada") {
+    await db.update(portfolioEvidences).set({ visibility: "tutor" }).where(eq(portfolioEvidences.id, id));
+  }
+  return { ok: true, value: { version } };
 }
 
 export async function createEvidence(db: Db, userId: string, raw: unknown): Promise<PortafolioResult<{ id: string }>> {
@@ -158,10 +222,11 @@ export async function updateEvidence(db: Db, userId: string, id: string, raw: un
   return { ok: true, value: { id, version } };
 }
 
-// Borrado real a pedido del estudiante: evidencia e historial, en un solo lote atómico.
+// Borrado real a pedido del estudiante: evidencia, historial y copias enviadas al tutor, en un solo lote atómico.
 export async function deleteEvidence(db: Db, userId: string, id: string): Promise<PortafolioResult<{ id: string }>> {
   if (!(await ownEvidence(db, userId, id))) return fail(404, "Evidencia no encontrada");
   await db.batch([
+    db.delete(tutoringCases).where(and(eq(tutoringCases.studentId, userId), like(tutoringCases.id, `${entregaId(id, "")}%`))),
     db.delete(portfolioEvidenceVersions).where(eq(portfolioEvidenceVersions.evidenceId, id)),
     db.delete(portfolioEvidences).where(and(eq(portfolioEvidences.id, id), eq(portfolioEvidences.userId, userId))),
   ]);
