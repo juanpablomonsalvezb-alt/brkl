@@ -161,7 +161,7 @@ export default function Electivos() {
               El colegio da el piso. Los electivos, el techo.
             </h2>
             <p style={{ fontSize: 17, color: "#cfe0f5", margin: "0 0 32px" }}>
-              Reserva tu cupo sin costo hoy: pagas a partir de enero 2027 con pago anual, o desde marzo en cuotas.
+              Reserva tu cupo sin costo hoy: pagas a partir de febrero 2027 con pago anual, o desde marzo en cuotas.
             </p>
             <motion.a
               href="/admision#inscripcion"
