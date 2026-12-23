@@ -132,6 +132,8 @@ const TOOLS = [
   },
 ];
 
+const GUIA = "https://www.barkleyinstituto.cl/guia-examenes-libres/";
+
 interface ChatTurn {
   role: "user" | "assistant";
   content: string;
@@ -283,7 +285,9 @@ export function registerSalesChatRoutes(app: Express) {
         });
       }
 
-      const text = choice?.content?.trim() || respuestaSinModelo(message);
+      let text = choice?.content?.trim() || respuestaSinModelo(message);
+      // El modelo a veces promete enviar la guía: se entrega el enlace en la misma respuesta.
+      if (/\bgu[ií]a/i.test(text) && !text.includes(GUIA)) text += `\n\nAquí tienes la guía completa: ${GUIA}`;
       res.json({ response: text });
     } catch (error) {
       console.error("Error en chat de Barkley:", error);

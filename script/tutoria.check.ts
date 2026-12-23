@@ -102,7 +102,7 @@ assert.equal(asignado.value.assignedAt?.getTime(), t1.getTime());
 const delTut2 = await casosDelTutor(db, "tut2");
 assert.ok(delTut2.ok && delTut2.value.length === 0);
 fails(await responderCaso(db, "tut2", caso.id, { respuesta: "Intruso" }, t2), 404);
-fails(await responderCaso(db, "adm", caso.id, { respuesta: "Admin" }, t2), 403);
+fails(await responderCaso(db, "adm", caso.id, { respuesta: "Admin" }, t2), 404); // lo tomó otro tutor
 fails(await responderCaso(db, "est", caso.id, { respuesta: "Yo" }, t2), 403);
 fails(await cerrarCaso(db, "tut", caso.id, { notaCierre: "Antes de responder" }, t2), 409);
 fails(await responderCaso(db, "tut", caso.id, { respuesta: "x".repeat(4001) }, t2), 400);
@@ -140,9 +140,9 @@ const viejo = await crearCaso(db, "e3", { learningObjectiveId: "oa1", pregunta: 
 const nuevoCaso = await crearCaso(db, "e3", { learningObjectiveId: "oa1", pregunta: "Pregunta más reciente de Camila" }, t2);
 assert.ok(viejo.ok && nuevoCaso.ok);
 
-// Solo un tutor ve la bandeja: ni estudiantes, ni administradores, ni usuarios sin perfil.
+// La bandeja la ven tutores y administración: ni estudiantes ni usuarios sin perfil.
 fails(await bandejaTutor(db, "e3"), 403);
-fails(await bandejaTutor(db, "adm"), 403);
+assert.ok((await bandejaTutor(db, "adm")).ok);
 fails(await bandejaTutor(db, "sinperfil"), 403);
 const bandeja = await bandejaTutor(db, "t3");
 assert.ok(bandeja.ok);
@@ -160,9 +160,8 @@ assert.deepEqual(
 assert.ok(!("email" in deCamila[0]));
 assert.equal(bandeja.value.mios.length, 0);
 
-// Tomar un caso: solo tutores; el caso debe existir.
+// Tomar un caso: tutores y administración (ver entrega-corregida); el caso debe existir.
 fails(await tomarCaso(db, "e3", viejo.value.id, t3), 403);
-fails(await tomarCaso(db, "adm", viejo.value.id, t3), 403);
 fails(await tomarCaso(db, "t3", "nope", t3), 404);
 const tomado = await tomarCaso(db, "t3", viejo.value.id, t3);
 assert.ok(tomado.ok && tomado.value.status === "asignado" && tomado.value.tutorId === "t3");
@@ -235,7 +234,7 @@ await db.insert(schema.learningEvents).values([
 const ahoraAtencion = new Date("2026-04-10T15:00:00Z");
 fails(await estudiantesQueNecesitanAtencion(db, "att-7", ahoraAtencion), 403);
 fails(await estudiantesQueNecesitanAtencion(db, "att-guardian", ahoraAtencion), 403);
-fails(await estudiantesQueNecesitanAtencion(db, "att-admin", ahoraAtencion), 403);
+assert.ok((await estudiantesQueNecesitanAtencion(db, "att-admin", ahoraAtencion)).ok);
 fails(await estudiantesQueNecesitanAtencion(db, "att-sinperfil", ahoraAtencion), 403);
 const atencion = await estudiantesQueNecesitanAtencion(db, "t3", ahoraAtencion);
 assert.ok(atencion.ok);
