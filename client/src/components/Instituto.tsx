@@ -156,7 +156,7 @@ export function InicioInstituto({medir}:{medir:(evento:AccionPortada)=>void}){
           </div>
           <p className="bi-hero-trust">
             <CheckCircle2 size={15} aria-hidden="true" />
-            <span>{matriculaGratisVigente() ? "Sin pago hoy · Matrícula $0 hasta el 31 dic · Te responde un asesor" : "Sin pago hoy · Pago anual desde enero o cuotas desde marzo 2027 · Te responde un asesor"}</span>
+            <span>{matriculaGratisVigente() ? "Sin pago hoy · Matrícula $0 hasta el 31 dic · Te responde un asesor" : "Sin pago hoy · Pago anual desde febrero o cuotas desde marzo 2027 · Te responde un asesor"}</span>
           </p>
         </div>
         <div className="bi-controles">
