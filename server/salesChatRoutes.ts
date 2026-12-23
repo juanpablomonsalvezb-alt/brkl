@@ -58,7 +58,8 @@ está. Preparamos para los Exámenes Libres, la vía oficial. Barkley no emite e
 MINEDUC, a través del colegio examinador, si el estudiante aprueba. Ese certificado sirve para volver a un
 colegio, seguir online, rendir la PAES y postular a la educación superior.
 Requisito: tener aprobado el curso anterior. La inscripción ante el MINEDUC es gratuita y la hace el
-apoderado; nosotros lo orientamos con guías y asesoría.
+apoderado en el portal Ayuda Mineduc (https://www.ayudamineduc.cl); nosotros lo orientamos con guías y asesoría.
+No enumeres documentos, formularios ni pasos del trámite: no los tienes. Remite a ese portal y a la guía.
 Fechas: el calendario 2027 lo publica el MINEDUC y aún no lo tenemos. Como referencia, en 2026 de 1° básico
 a 3° medio se rindió a fines de octubre, y 4° medio y estudiantes con NEE entre fines de septiembre y
 comienzos de octubre. Nunca des una fecha exacta para 2027.
@@ -155,6 +156,21 @@ export function respuestaSinModelo(pregunta: string, ahora = Date.now()): string
     ?? "Ahora no puedo responder esa pregunta con detalle. Revisa https://www.barkleyinstituto.cl/preguntas-frecuentes o escríbenos a notificaciones@barkleyinstituto.cl.";
 }
 
+// Trámite oficial: el modelo inventaba documentos y pasos, así que esta respuesta es fija y sale de la guía publicada.
+export function respuestaTramite(pregunta: string): string | null {
+  const q = pregunta.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+  if (!/mineduc|ministerio|examen(es)? libre/.test(q) || /barkley|ustedes|cupo/.test(q)) return null;
+  if (!/inscri|tramite|paso a paso|document|papeles|requisito|postul/.test(q)) return null;
+  return [
+    "La inscripción a los Exámenes Libres es gratuita y la hace el apoderado directamente ante el MINEDUC:",
+    "1. Confirma que tu hijo tenga aprobado el curso anterior al que quiere validar.",
+    "2. Entra a la ficha oficial para menores de 18 años: https://www.ayudamineduc.cl/ficha/examenes-libres-menores-de-18-anos-11 . Ahí revisa los documentos vigentes.",
+    "3. Inscríbelo dentro del plazo oficial y guarda el comprobante.",
+    "El MINEDUC publica las fechas de cada año; en 2026 la inscripción comenzó en abril.",
+    `Nosotros te orientamos en el proceso, pero no podemos hacer el trámite por ti. Guía completa: ${GUIA}`,
+  ].join("\n\n");
+}
+
 // El modelo podría inventar un correo: solo se registra el que la persona escribió.
 export const correoEscrito = (email: unknown, textos: string[]): boolean =>
   typeof email === "string" && email.trim() !== "" && textos.join("\n").toLowerCase().includes(email.trim().toLowerCase());
@@ -232,6 +248,9 @@ export function registerSalesChatRoutes(app: Express) {
       if (message.length > 2000) {
         return res.status(400).json({ error: "Mensaje demasiado largo" });
       }
+
+      const tramite = respuestaTramite(message);
+      if (tramite) return res.json({ response: tramite });
 
       const apiKey = process.env.GROQ_API_KEY;
       if (!apiKey) {
