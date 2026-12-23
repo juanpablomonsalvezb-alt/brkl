@@ -15,7 +15,7 @@ export function RutaPaesPortada() {
   const [anual, setAnual] = useState(false);
   const [colegio, setColegio] = useState(false);
   const fecha = new Intl.DateTimeFormat("sv-SE", { timeZone: "America/Santiago" }).format(new Date());
-  const preventa = fecha <= "2027-01-31";
+  const preventa = fecha <= "2027-02-28";
   const cuotas = fecha < "2027-03-01" ? 9 : fecha > "2027-11-30" ? 0 : 12 - Number(fecha.slice(5, 7));
   const mensual = pruebas.reduce((total, [id, , , valor]) => total + (elegidas.includes(id) ? valor : 0), 0);
   const lista = mensual * cuotas;
@@ -161,7 +161,7 @@ export function RutaPaesPortada() {
 
               <p className="rp-detalle-pago">
                 {preventa
-                  ? "Hasta el 31 de enero de 2027, el pago anticipado considera 15 % en Ruta PAES."
+                  ? "Hasta el 28 de febrero de 2027, el pago anticipado considera 15 % en Ruta PAES."
                   : "El pago anticipado considera 10 % en Ruta PAES."}{" "}
                 El colegio tiene su propio descuento anual del 10 %. Matrícula de referencia {PRECIOS.matricula}, una sola vez cuando corresponda.
               </p>
