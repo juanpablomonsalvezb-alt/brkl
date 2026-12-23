@@ -19,7 +19,7 @@ interface MapaResumenInicio {
   };
   retencion?: { pendientesCount: number };
 }
-interface Evidencia {
+export interface Evidencia {
   id: string;
   kind: "texto" | "enlace" | "evaluacion";
   title: string;
@@ -30,6 +30,8 @@ interface Evidencia {
   visibility: "privada" | "tutor" | "familia";
   createdAt: string;
   evaluationTitle: string | null;
+  version: number;
+  entregas: { version: number; status: "abierto" | "asignado" | "respondido" | "cerrado"; response: string | null }[];
 }
 
 async function getJson<T>(url: string): Promise<T | null> {

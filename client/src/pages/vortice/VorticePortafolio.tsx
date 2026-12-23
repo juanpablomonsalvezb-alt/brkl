@@ -9,6 +9,7 @@ import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { ClipboardCheck, ExternalLink, FileText, Link2, Plus, Trash2 } from "lucide-react";
 import StateBlock from "@/components/vortice/StateBlock";
 import { VorticeShell } from "@/components/vortice/VorticeShell";
+import { EntregaTutor } from "@/components/vortice/EntregaTutor";
 import { SinSesion } from "./SinSesion";
 import { useInicioDatos } from "./useInicioDatos";
 import "./vortice.css";
@@ -189,7 +190,7 @@ export default function VorticePortafolio() {
                 <label className="text-sm space-y-1 block">
                   <span className="font-medium text-(--vx-ink)">Contenido</span>
                   <textarea
-                    rows={4}
+                    rows={8}
                     maxLength={5000}
                     value={contenidoNuevo}
                     onChange={(e) => setContenidoNuevo(e.target.value)}
@@ -325,6 +326,11 @@ export default function VorticePortafolio() {
                               >
                                 {texto}
                               </Badge>
+                              {evidencia.entregas[0] && (
+                                <Badge variant="outline" className="vx-portafolio-etiqueta rounded-full border-transparent bg-(--vx-primary-soft) font-medium text-(--vx-primary)">
+                                  {evidencia.entregas[0].response ? "Corregida" : "En corrección"}
+                                </Badge>
+                              )}
                             </ItemActions>
                           </Item>
                           {abierta && (
@@ -343,6 +349,7 @@ export default function VorticePortafolio() {
                               {evidencia.reflection && (
                                 <p className="text-xs text-(--vx-ink-soft)">Reflexión: {evidencia.reflection}</p>
                               )}
+                              {evidencia.kind === "texto" && <EntregaTutor evidencia={evidencia} />}
                               <div className="pt-1">
                                 <Button
                                   type="button"

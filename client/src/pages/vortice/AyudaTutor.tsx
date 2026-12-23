@@ -2,6 +2,7 @@
 // Usa la API existente: GET/POST /api/vortice/ayuda (no se modifica el servidor).
 import { useState } from "react";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
+import { ENTREGA } from "@shared/entregas";
 
 interface AyudaTutorProps {
   asignaturas: {
@@ -203,7 +204,7 @@ export function AyudaTutor({ asignaturas }: AyudaTutorProps) {
                     {ETIQUETA_ESTADO[c.status]}
                   </span>
                 </div>
-                <p className="vx-ayuda-item-question">{c.question}</p>
+                <p className="vx-ayuda-item-question">{c.id.startsWith(ENTREGA) ? c.question.split("\n")[0] : c.question}</p>
                 {c.response && (
                   <div className="vx-ayuda-response">
                     <strong>Respuesta de tu tutor</strong>

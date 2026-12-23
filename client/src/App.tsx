@@ -1,4 +1,4 @@
-import { Switch, Route } from "wouter";
+import { Switch, Route, useLocation } from "wouter";
 import { queryClient } from "./lib/queryClient";
 import { QueryClientProvider } from "@tanstack/react-query";
 import { Toaster } from "@/components/ui/toaster";
@@ -100,6 +100,7 @@ const FaqAdmin = lazy(() => import("@/pages/FaqAdmin"));
 const PaesAdmin = lazy(() => import("@/pages/PaesAdmin"));
 const ReservationsAdmin = lazy(() => import("@/pages/ReservationsAdmin"));
 const AcademicCopilot = lazy(() => import("@/pages/AcademicCopilot"));
+const SalesChatbot = lazy(() => import("@/components/SalesChatbot"));
 const PaymentResult = lazy(() => import("@/pages/PaymentResult"));
 
 function SmoothScroll() {
@@ -125,6 +126,18 @@ function SmoothScroll() {
   }, []);
 
   return null;
+}
+
+// Páginas públicas donde una familia puede tener dudas. La portada y sus secciones montan el chat en Home.
+const CON_CHAT = new Set([
+  "/prepara-tus-examenes", "/neurodivergentes", "/sin-limites", "/asi-trabajamos", "/adulto-acompanante",
+  "/asi-esta-construido", "/todo-incluido", "/herramientas-de-estudio", "/preguntas-frecuentes",
+  "/examenes-libres-y-resultados", "/por-que-barkley", "/electivos",
+]);
+
+function ChatPublico() {
+  const [ruta] = useLocation();
+  return CON_CHAT.has(ruta) ? <Suspense fallback={null}><SalesChatbot /></Suspense> : null;
 }
 
 function Router() {
@@ -210,6 +223,7 @@ function App() {
         <TooltipProvider>
           <Toaster />
           <Router />
+          <ChatPublico />
         </TooltipProvider>
       </QueryClientProvider>
     </ErrorBoundary>
