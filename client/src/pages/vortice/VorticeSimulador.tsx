@@ -279,8 +279,11 @@ export default function VorticeSimulador() {
                   <div>
                     <p className="text-xs font-mono text-(--vx-primary)">{resultado.nombre}</p>
                     <h2 className="text-xl font-semibold text-(--vx-ink)">
-                      {resultado.porcentaje} % ({resultado.correctas} de {resultado.total})
+                      Nota estimada: {resultado.nota.toLocaleString("es-CL", { minimumFractionDigits: 1 })}
                     </h2>
+                    <p className="text-sm text-(--vx-ink)">
+                      {resultado.correctas} de {resultado.total} correctas ({resultado.porcentaje} %). Escala de 1 a 7 con 60 % de exigencia; es una referencia, no la nota oficial.
+                    </p>
                     <p className="text-xs text-(--vx-ink-soft)">
                       Umbral de referencia: {resultado.umbralAprobacion} % · Estado: {ETIQUETA_PREPARACION[resultado.nivelPreparacion]}
                     </p>

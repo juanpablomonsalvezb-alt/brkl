@@ -71,6 +71,7 @@ const MallasCurriculares = lazy(() => import("@/pages/MallasCurriculares"));
 const Dashboard = lazy(() => import("@/pages/Dashboard"));
 const VorticeInicio = lazy(() => import("@/pages/vortice/VorticeInicio"));
 const VorticeAdmin = lazy(() => import("@/pages/vortice/VorticeAdmin"));
+const ContenidoAdmin = lazy(() => import("@/pages/vortice/ContenidoAdmin"));
 const VorticeSemana = lazy(() => import("@/pages/vortice/VorticeSemana"));
 const VorticeCurriculo = lazy(() => import("@/pages/vortice/VorticeCurriculo"));
 const VorticeCalendario = lazy(() => import("@/pages/vortice/VorticeCalendario"));
@@ -168,6 +169,7 @@ function Router() {
       <Route path="/dashboard" component={Dashboard} />
       <Route path="/vortice/demo/:modulo?" component={DemoPublica} />
       <Route path="/vortice/admin" component={VorticeAdmin} />
+      <Route path="/vortice/contenido" component={ContenidoAdmin} />
       <Route path="/vortice" component={VorticeInicio} />
       <Route path="/vortice/semana" component={VorticeSemana} />
       <Route path="/vortice/curriculo" component={VorticeCurriculo} />

@@ -190,6 +190,28 @@ export async function despacharNotificaciones(db: Db, transporte: Transporte, ah
   return resultado;
 }
 
+// El servidor de Render queda encendido, así que despacha solo cada hora (idempotente por notification_log).
+// Antes del año escolar 2027 no hay a quién acompañar: no se envía nada.
+export const INICIO_AVISOS = new Date("2027-03-01T00:00:00-03:00");
+export function iniciarAvisos(db: Db, transporte: Transporte, reloj = () => new Date(), cadaMs = 60 * 60 * 1000) {
+  let enCurso = false;
+  const revisar = async () => {
+    const ahora = reloj();
+    if (enCurso || ahora < INICIO_AVISOS) return null;
+    enCurso = true;
+    try {
+      return await despacharNotificaciones(db, transporte, ahora);
+    } catch (err) {
+      console.error("Avisos de Vórtice sin despachar:", err instanceof Error ? err.message : err);
+      return null;
+    } finally {
+      enCurso = false;
+    }
+  };
+  setInterval(revisar, cadaMs).unref();
+  return revisar;
+}
+
 // Compara `Authorization: Bearer <CRON_SECRET>` en tiempo constante (los hash igualan el largo).
 export function cronAutorizado(header: string | undefined, secreto: string): boolean {
   const h = (s: string) => createHash("sha256").update(s).digest();

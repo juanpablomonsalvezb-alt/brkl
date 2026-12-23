@@ -13,6 +13,7 @@ import {
 } from "../shared/ejerciciosInteractivos";
 import {
   clasificarPreparacion,
+  notaEstimada,
   type EnsayoDisponibleDTO,
   type ItemRutaRescateDTO,
   type PreguntaSimuladorPublica,
@@ -122,7 +123,7 @@ export async function iniciarSimuladorExamen(
           LEFT JOIN universal_lessons ul ON ul.knowledge_item_id = ki.id
           WHERE ki.domain_id = ? AND qv.bank = 'practica' AND qv.status = 'aprobada'
             AND NOT EXISTS (SELECT 1 FROM question_voids v WHERE v.question_version_id = qv.id)
-          ORDER BY qv.id ASC`,
+          ORDER BY random()`, // cada ensayo trae otra selección
     args: [dominioId],
   });
   if (qRes.rows.length === 0) {
@@ -315,6 +316,7 @@ export async function corregirSimuladorExamen(
       total,
       porcentaje,
       umbralAprobacion,
+      nota: notaEstimada(totalCorrectas, total),
       aprobado: porcentaje >= umbralAprobacion,
       nivelPreparacion: clasificarPreparacion(porcentaje),
       detallePreguntas,
