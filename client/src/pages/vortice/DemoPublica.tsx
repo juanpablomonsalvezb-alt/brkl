@@ -1,3 +1,4 @@
+import { medirUnaVez } from "@/lib/medir";
 import { BannerModulo } from "@/components/vortice/BannerModulo";
 import { InicioContenido, RutaContenido, TramosContenido, type EtapaContenido, type PaginasContenido, type TramoContenido } from "@/components/vortice/RutaContenido";
 import { etapasLogradas } from "@/components/vortice/etapasLogradas";
@@ -153,6 +154,8 @@ function ModuloDemo() {
 }
 
 export default function DemoPublica() {
+  useEffect(() => medirUnaVez("llega_pagina"), []);
+  useEffect(() => medirUnaVez("ve_demo"), []);
   const [enModulo] = useRoute(modulo);
   useEffect(() => {
     const anterior = document.title;
