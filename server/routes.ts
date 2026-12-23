@@ -1,4 +1,5 @@
 import type { Express, RequestHandler, Response } from "express";
+import { enviarResumenSemanal } from "./resumenEmbudo";
 import { createServer, type Server } from "http";
 import { z } from "zod";
 import { and, count, eq, gte, isNull } from "drizzle-orm";
@@ -354,8 +355,11 @@ export async function registerRoutes(
   app.post("/api/track", async (req, res) => {
     try {
       const parsed = insertFunnelEventSchema.safeParse(req.body);
-      if (!parsed.success) return res.status(204).end();
+      // Los robots y las pruebas automáticas no son familias.
+      const robot = /headless|bot|crawl|spider|lighthouse/i.test(req.get("user-agent") ?? "");
+      if (!parsed.success || robot) return res.status(204).end();
       await db.insert(funnelEvents).values({ ...parsed.data, createdAt: new Date() });
+      void enviarResumenSemanal(dbClient).catch((e) => console.error("Resumen semanal:", e));
       res.status(204).end();
     } catch {
       res.status(204).end();

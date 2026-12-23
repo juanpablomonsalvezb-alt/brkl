@@ -1,5 +1,6 @@
 import { leerSeleccionPaes } from "@/data/rutaPaes";
 import { CabeceraInstituto, InicioInstituto } from "@/components/Instituto";
+import { medir, medirUnaVez } from "@/lib/medir";
 import { BarkleyPortada, type AccionPortada } from "@/components/BarkleyPortada";
 import { PRECIOS, matriculaGratisVigente } from "@shared/precios";
 import BloqueValor from "@/components/BloqueValor";
@@ -333,34 +334,6 @@ function ConsultaSection() {
       </div>
     </section>
   );
-}
-
-/**
- * Medición del embudo. Anónima: el id vive en sessionStorage (se borra al cerrar
- * la pestaña), no hay cookies ni datos personales, así que no requiere banner de
- * consentimiento. Si la medición falla, no pasa nada — nunca debe romper el
- * formulario, que es lo único que de verdad importa acá.
- */
-function medir(step: AccionPortada | "llega_pagina" | "ve_formulario" | "empieza_formulario" | "envia_formulario" | "reaccion_like" | "reaccion_dislike") {
-  try {
-    let sid = sessionStorage.getItem("bk_sid");
-    if (!sid) {
-      sid = Math.random().toString(36).slice(2) + Date.now().toString(36);
-      sessionStorage.setItem("bk_sid", sid);
-    }
-    // Solo el dominio de origen, nunca la URL completa de donde viene.
-    let source = "directo";
-    if (document.referrer) {
-      try {
-        const h = new URL(document.referrer).hostname;
-        source = h.includes(location.hostname) ? "interno" : h;
-      } catch { /* referrer malformado: queda como directo */ }
-    }
-    const body = JSON.stringify({ step, path: location.pathname, source, sessionId: sid });
-    // sendBeacon sobrevive a que el usuario cierre la pestaña justo después.
-    if (navigator.sendBeacon) navigator.sendBeacon("/api/track", new Blob([body], { type: "application/json" }));
-    else fetch("/api/track", { method: "POST", headers: { "Content-Type": "application/json" }, body, keepalive: true });
-  } catch { /* la medición jamás debe interrumpir la página */ }
 }
 
 // Pasos del formulario tipo wizard: una pregunta a la vez, menos fricción que
@@ -783,11 +756,14 @@ export default function Home() {
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
+  const enAdmision = typeof window !== "undefined" && window.location.pathname === "/admision";
+  useEffect(() => {
+    if (enAdmision) medirUnaVez("ve_admision");
+  }, [enAdmision]);
+
   // Primer escalón del embudo. Una sola vez por sesión, no por render.
   useEffect(() => {
-    if (sessionStorage.getItem("bk_llegada")) return;
-    sessionStorage.setItem("bk_llegada", "1");
-    medir("llega_pagina");
+    medirUnaVez("llega_pagina");
   }, []);
 
   // Chrome restaura la posición de scroll de la pestaña al recargar una SPA,
