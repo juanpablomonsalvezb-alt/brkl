@@ -297,7 +297,7 @@ export default function TutorBandeja() {
             <p className="vx-tutor-unauthorized-text">
               Inicia sesión con tu cuenta de tutor para ver la bandeja.
             </p>
-            <a href="/api/login?next=/tutor" className="vx-btn-primary inline-flex items-center justify-center">
+            <a href="/api/login?returnTo=/tutor" className="vx-btn-primary inline-flex items-center justify-center">
               Iniciar sesión
             </a>
           </div>

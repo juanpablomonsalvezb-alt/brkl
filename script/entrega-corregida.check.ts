@@ -11,8 +11,8 @@ import { bandejaTutor, crearCaso, responderCaso, tomarCaso } from "../server/tut
 const client = createClient({ url: ":memory:" });
 for (const s of await generateSQLiteMigration(await generateSQLiteDrizzleJson({}), await generateSQLiteDrizzleJson(schema as any))) await client.execute(s);
 const db = drizzle(client, { schema });
-await db.insert(users).values(["est", "otro", "tutor"].map((id) => ({ id })));
-await db.insert(schema.userProfiles).values([{ userId: "est", role: "student" }, { userId: "otro", role: "student" }, { userId: "tutor", role: "tutor" }]);
+await db.insert(users).values(["est", "otro", "tutor", "adm"].map((id) => ({ id })));
+await db.insert(schema.userProfiles).values([{ userId: "est", role: "student" }, { userId: "otro", role: "student" }, { userId: "tutor", role: "tutor" }, { userId: "adm", role: "admin" }]);
 await db.insert(schema.levels).values([{ id: "1m", name: "1° Medio", programType: "menores", sortOrder: 1 }]);
 await db.insert(schema.subjects).values([{ id: "s1", name: "Lengua", slug: "lengua" }]);
 await db.insert(schema.levelSubjects).values([{ id: "ls1", levelId: "1m", subjectId: "s1" }]);
@@ -49,8 +49,14 @@ assert.equal(mia.version, 2);
 assert.deepEqual(mia.entregas.map((e) => [e.version, e.response]), [[2, null], [1, "Falta la tesis"]]);
 assert.equal((await listMyEvidences(db, "otro")).length, 0);
 
+// Quien administra también corrige; un estudiante no.
+const v2 = `entrega-${id}-v2`;
+assert.equal(status(await tomarCaso(db, "otro", v2, ahora)), 403);
+assert.ok((await tomarCaso(db, "adm", v2, ahora)).ok);
+assert.ok((await responderCaso(db, "adm", v2, { respuesta: "Mucho mejor" }, ahora)).ok);
+
 // Topes separados: las entregas no consumen el cupo de consultas.
-for (let i = 1; i < MAX_ENTREGAS_PENDIENTES; i++) assert.equal(status(await entregarEvidencia(db, "est", await crear(), ahora)), 200);
+for (let i = 0; i < MAX_ENTREGAS_PENDIENTES; i++) assert.equal(status(await entregarEvidencia(db, "est", await crear(), ahora)), 200);
 assert.equal(status(await entregarEvidencia(db, "est", await crear(), ahora)), 409);
 assert.ok((await crearCaso(db, "est", { learningObjectiveId: "oa1", pregunta: "¿Cómo parto mi ensayo?" }, ahora)).ok);
 

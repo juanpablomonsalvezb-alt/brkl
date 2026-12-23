@@ -40,6 +40,12 @@ async function roleOf(db: Db, userId: string): Promise<Role | null> {
   return p?.role ?? null;
 }
 
+// Administración también atiende la bandeja: el sostenedor será el tutor (23-dic-2026) y cada cuenta tiene un solo rol. No obtiene los casos que ya tomó otro tutor.
+async function requireTutor(db: Db, userId: string) {
+  const role = await roleOf(db, userId);
+  return role === "tutor" || role === "admin" ? null : fail(403, "Requiere rol tutor");
+}
+
 async function requireRole(db: Db, userId: string, role: Role) {
   return (await roleOf(db, userId)) === role ? null : fail(403, `Requiere rol ${role}`);
 }
@@ -87,7 +93,7 @@ export async function casosDelEstudiante(db: Db, studentId: string): Promise<Tut
 }
 
 export async function casosDelTutor(db: Db, tutorId: string): Promise<TutoriaResult<TutoringCase[]>> {
-  const denied = await requireRole(db, tutorId, "tutor");
+  const denied = await requireTutor(db, tutorId);
   if (denied) return denied;
   return { ok: true, value: await db.select().from(tutoringCases).where(eq(tutoringCases.tutorId, tutorId)).orderBy(desc(tutoringCases.createdAt)) };
 }
@@ -149,7 +155,7 @@ async function casosConContexto(db: Db, condicion: ReturnType<typeof and>, orden
 }
 
 export async function bandejaTutor(db: Db, tutorId: string): Promise<TutoriaResult<{ sinAsignar: CasoTutor[]; mios: CasoTutor[] }>> {
-  const denied = await requireRole(db, tutorId, "tutor");
+  const denied = await requireTutor(db, tutorId);
   if (denied) return denied;
   return {
     ok: true,
@@ -172,7 +178,7 @@ export type EstudianteAtencion = {
 export async function estudiantesQueNecesitanAtencion(
   db: Db, tutorId: string, ahora: Date,
 ): Promise<TutoriaResult<EstudianteAtencion[]>> {
-  const denied = await requireRole(db, tutorId, "tutor");
+  const denied = await requireTutor(db, tutorId);
   if (denied) return denied;
 
   const filas = await db.selectDistinct({
@@ -219,7 +225,7 @@ export async function estudiantesQueNecesitanAtencion(
 }
 
 export async function tomarCaso(db: Db, tutorId: string, caseId: string, now: Date): Promise<TutoriaResult<TutoringCase>> {
-  const denied = await requireRole(db, tutorId, "tutor");
+  const denied = await requireTutor(db, tutorId);
   if (denied) return denied;
   const [caso] = await db.select({ id: tutoringCases.id }).from(tutoringCases).where(eq(tutoringCases.id, caseId));
   if (!caso) return fail(404, "Caso no encontrado");
@@ -228,7 +234,7 @@ export async function tomarCaso(db: Db, tutorId: string, caseId: string, now: Da
 }
 
 async function casoDelTutor(db: Db, tutorId: string, caseId: string) {
-  const denied = await requireRole(db, tutorId, "tutor");
+  const denied = await requireTutor(db, tutorId);
   if (denied) return denied;
   const [caso] = await db.select({ tutorId: tutoringCases.tutorId }).from(tutoringCases).where(eq(tutoringCases.id, caseId));
   // Mismo 404 si no existe o es de otro tutor: no se revela la existencia de casos ajenos.

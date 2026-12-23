@@ -18,7 +18,7 @@ Actualizado 2026-11-24. Último commit de la serie: `02a77ef`.
 - La práctica del mapa (`practice_sessions`, solo en migraciones SQL) y los bloques de la Brújula no cuentan como actividad.
 - Una consulta por estudiante en `/api/tutoria/atencion`: paginar o precalcular si el colegio pasa de cientos.
 - Migración `docs/vortice-migracion-incremental-avisos-inactividad.sql` **no aplicada** a ninguna base.
-- El rol `tutor` del sostenedor no está asignado en ninguna base (hacerlo solo con la orden «PRODUCCION»).
+- Desde 2026-12-23 administración también atiende la bandeja, sin asignar rol `tutor`. Cada consulta o entrega avisa a `NOTIFY_EMAIL`, sin nombre ni texto del estudiante.
 - Nada probado con base ni login reales, solo SQLite en memoria y datos simulados.
 - Falta `/code-review` y `/security-review` formales.
 - Los vínculos de apoderado: existe una ruta de administración, no se vio pantalla.

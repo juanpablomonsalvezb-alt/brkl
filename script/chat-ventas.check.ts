@@ -35,6 +35,9 @@ globalThis.fetch = (async (_u: string, o: any) => {
 assert.equal(await preguntar("hola"), "Hola");
 assert.equal(new Set(usados).size, 2);
 
+globalThis.fetch = (async () => Response.json({ choices: [{ message: { content: "Puedo enviarte la guía" } }] })) as any;
+assert.match(await preguntar("¿cómo inscribo?"), /guia-examenes-libres/);
+
 globalThis.fetch = (async () => new Response("límite", { status: 429 })) as any;
 assert.match(await preguntar("¿tienen demo?"), /vortice\/demo/);
 

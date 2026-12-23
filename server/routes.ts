@@ -931,6 +931,10 @@ h1{font-size:2rem;line-height:1.2}a{color:#173a83}
     }
   });
 
+  // Aviso a la casilla de inscripciones (NOTIFY_EMAIL). Sin nombre ni texto del menor: eso se lee dentro de la bandeja.
+  const avisarTutor = (asunto: string, tipo: string) =>
+    void notifyByEmail(asunto, { Tipo: tipo, Responder: "https://www.barkleyinstituto.cl/tutor" });
+
   // Vórtice · Portafolio: evidencias del estudiante (permisos y validación en server/portafolio.ts).
   const portafolio = (fn: (userId: string, req: any) => Promise<any>) => async (req: any, res: any) => {
     try {
@@ -947,7 +951,11 @@ h1{font-size:2rem;line-height:1.2}a{color:#173a83}
   app.get("/api/vortice/portafolio", portafolio((u) => listMyEvidences(db, u)));
   app.post("/api/vortice/portafolio", portafolio((u, req) => createEvidence(db, u, req.body)));
   app.put("/api/vortice/portafolio/:id", portafolio((u, req) => updateEvidence(db, u, req.params.id, req.body)));
-  app.post("/api/vortice/portafolio/:id/entregar", portafolio((u, req) => entregarEvidencia(db, u, req.params.id, new Date())));
+  app.post("/api/vortice/portafolio/:id/entregar", portafolio(async (u, req) => {
+    const r = await entregarEvidencia(db, u, req.params.id, new Date());
+    if (r.ok) avisarTutor("Un estudiante envió un trabajo para corregir", `Entrega escrita, versión ${r.value.version}`);
+    return r;
+  }));
   app.delete("/api/vortice/portafolio/:id", portafolio((u, req) => deleteEvidence(db, u, req.params.id)));
   app.get("/api/vortice/portafolio/estudiante/:studentId", portafolio((u, req) => listStudentEvidences(db, u, req.params.studentId)));
   app.get("/api/vortice/portafolio/:id/versiones", portafolio((u, req) => listEvidenceVersions(db, u, req.params.id)));
@@ -1065,7 +1073,11 @@ h1{font-size:2rem;line-height:1.2}a{color:#173a83}
         res.status(500).json({ message: "Error en tutoría" });
       }
     };
-  app.post("/api/vortice/ayuda", tutoriaRoute((u, req) => crearCaso(db, u, req.body, new Date()), true));
+  app.post("/api/vortice/ayuda", tutoriaRoute(async (u, req) => {
+    const r = await crearCaso(db, u, req.body, new Date());
+    if (r.ok) avisarTutor("Un estudiante pidió ayuda a su tutor", "Consulta");
+    return r;
+  }, true));
   app.get("/api/vortice/ayuda", tutoriaRoute((u) => casosDelEstudiante(db, u)));
   app.get("/api/tutoria/casos", tutoriaRoute((u) => casosDelTutor(db, u)));
   app.get("/api/tutoria/bandeja", tutoriaRoute((u) => bandejaTutor(db, u)));
