@@ -21,6 +21,7 @@ interface ResumenFamilia {
   acompanamiento?: { leccionesIniciadas: number; leccionesLogradas: number };
   evaluationsInReview: { title: string; subjectName: string; completedAt: string | null }[];
   brujula: ResumenBrujulaApoderado;
+  notas?: { mes: string; texto: string }[];
 }
 
 async function getJson<T>(url: string): Promise<T | null> {
@@ -173,6 +174,22 @@ export default function FamiliaVista() {
             </>
           )}
         </section>
+
+        {data && (
+          <section className="vx-card" id="nota-tutor" style={{ marginBottom: 14 }}>
+            <header><h2>Nota del tutor</h2></header>
+            {!data.notas?.length ? (
+              <p className="vx-empty">El tutor escribe una nota cada mes. La primera aparecerá aquí.</p>
+            ) : (
+              data.notas.map((n) => (
+                <article key={n.mes} style={{ padding: "8px 0", borderTop: "1px solid var(--vx-line)" }}>
+                  <b>{new Date(`${n.mes}-15T12:00:00Z`).toLocaleDateString("es-CL", { month: "long", year: "numeric", timeZone: "UTC" })}</b>
+                  <p style={{ whiteSpace: "pre-wrap" }}>{n.texto}</p>
+                </article>
+              ))
+            )}
+          </section>
+        )}
 
         {b && (
           <section className="vx-card" id="asignaturas" style={{ marginBottom: 14 }}>

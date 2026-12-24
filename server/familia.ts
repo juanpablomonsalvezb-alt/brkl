@@ -18,6 +18,7 @@ import {
   resumenAcompanamientoFamilia,
   type AcompanamientoFamiliaCualitativo,
 } from "./actividadUnificada";
+import { notasDe, type NotaFamilia } from "./notasFamilia";
 
 type Db = LibSQLDatabase<typeof schema>;
 
@@ -42,6 +43,7 @@ export interface FamiliaResumen {
   brujula: ResumenBrujulaApoderado;
   // M-R07: actividad cualitativa del nuevo circuito (Aula Universal + Práctica), sin notas ni resultados E2.
   acompanamiento: AcompanamientoFamiliaCualitativo;
+  notas: NotaFamilia[];
 }
 
 const displayName = (u: { name: string | null; firstName: string | null; lastName: string | null }) =>
@@ -103,7 +105,7 @@ export async function loadFamiliaResumen(
   const student = await linkedStudent(db, guardianUserId, studentUserId);
   if (!student) return null;
 
-  const [overview, days, attempts, brujula, acompanamiento] = await Promise.all([
+  const [overview, days, attempts, brujula, acompanamiento, notas] = await Promise.all([
     loadVorticeOverview(db, studentUserId, now),
     studyDaysInMonth(db, studentUserId, now),
     // Solo columnas no sensibles: nunca answersJson, score ni totalCorrect.
@@ -119,6 +121,7 @@ export async function loadFamiliaResumen(
       .where(eq(evaluationProgress.userId, studentUserId)),
     buildBrujulaResumen(db, studentUserId, now),
     resumenAcompanamientoFamilia(db, studentUserId),
+    notasDe(db, studentUserId),
   ]);
   // Hay un registro por intento: "en revisión" = rendida al menos una vez y ningún intento aprobado.
   const byEval = new Map<string, FamiliaResumen["evaluationsInReview"][number] & { passed: boolean }>();
@@ -128,7 +131,7 @@ export async function loadFamiliaResumen(
     byEval.set(a.evaluationId, { title: a.title, subjectName: a.subjectName, completedAt: latest, passed: !!prev?.passed || !!a.passed });
   }
   const inReview = [...byEval.values()].filter((e) => !e.passed).map(({ passed: _p, ...e }) => e);
-  return { student, overview, ...days, evaluationsInReview: inReview, brujula, acompanamiento };
+  return { student, overview, ...days, evaluationsInReview: inReview, brujula, acompanamiento, notas };
 }
 
 export async function getFamiliaBrujula(
