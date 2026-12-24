@@ -187,13 +187,11 @@ export function InicioInstituto({medir}:{medir:(evento:AccionPortada)=>void}){
               transition={{ duration: 0.6, delay: i * 0.1, ease: [0.23, 1, 0.32, 1] }}
             >
               <img src={etapa.img} loading="lazy" decoding="async" alt={`${etapa.nivel} (${etapa.rango})`} />
-              <span className="bi-etapa-pill">{etapa.num} · {etapa.rango}</span>
+              <span className="bi-etapa-pill">{etapa.rango}</span>
               <div className="bi-etapa-info">
-                <div>
-                  <h3>{etapa.nivel}</h3>
-                  <p>{etapa.resumen}</p>
-                </div>
-                <span className="bi-etapa-orb" aria-hidden="true"><ArrowUpRight size={19} /></span>
+                <h3>{etapa.nivel}</h3>
+                <p>{etapa.resumen}</p>
+                <span className="bi-etapa-ver">Ver qué estudiará <span className="bi-etapa-orb" aria-hidden="true"><ArrowUpRight size={18} /></span></span>
               </div>
             </motion.a>
           ))}

@@ -167,3 +167,19 @@
 .bh-hero .bi-imagen{height:640px;mask-image:linear-gradient(#000 70%,transparent)}
 .bi-hero.bh-hero:after{background:linear-gradient(180deg,rgba(10,31,61,.8),transparent 190px,transparent 230px,rgba(15,45,86,.86) 340px,#0F2D56 640px)}
 }
+
+/* Recorrido escolar: la tarjeta señalada se abre y la información va en vidrio. */
+.bi-etapas-grid{display:flex;gap:14px;height:clamp(500px,44vw,640px)}
+.bi-etapas-grid .bi-etapa-card{flex:1 1 0;min-width:0;aspect-ratio:auto;border-radius:32px;padding:14px;transition:flex-grow .6s var(--ease),box-shadow .3s var(--ease)}
+.bi-etapas-grid .bi-etapa-card:is(:hover,:focus-visible){flex-grow:1.9;box-shadow:0 34px 70px -28px rgba(var(--ink-rgb),.6)}
+.bi-etapas-grid .bi-etapa-card::after{background:linear-gradient(180deg,rgba(var(--ink-rgb),.16),transparent 30%,transparent 62%,rgba(var(--ink-rgb),.55))}
+.bi-etapas-grid .bi-etapa-pill,.bi-etapas-grid .bi-etapa-info{background:rgba(15,32,60,.34);-webkit-backdrop-filter:blur(22px) saturate(170%);backdrop-filter:blur(22px) saturate(170%);border:1px solid rgba(255,255,255,.3);box-shadow:inset 0 1px 0 rgba(255,255,255,.34)}
+.bi-etapas-grid .bi-etapa-pill{margin:6px;color:#fff;letter-spacing:0;text-transform:none;font-size:13.5px;padding:9px 15px}
+.bi-etapas-grid .bi-etapa-info{display:block;border-radius:22px;padding:20px 22px}
+.bi-etapas-grid .bi-etapa-info p{color:rgba(255,255,255,.88)}
+.bi-etapas-grid .bi-etapa-card,.bi-etapas-grid .bi-etapa-card:hover{text-decoration:none!important}
+.bi-etapas-grid .bi-etapa-ver{color:#fff}
+.bi-etapa-ver{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:14px;padding-top:12px;border-top:1px solid rgba(255,255,255,.22);font-size:14px;font-weight:600}
+.bi-etapas-grid .bi-etapa-orb{width:38px;height:38px;background:#fff;color:var(--ink);box-shadow:none}
+@media(max-width:900px){.bi-etapas-grid{flex-direction:column;height:auto}.bi-etapas-grid .bi-etapa-card{flex:none;aspect-ratio:4/5;max-height:560px;width:100%}}
+@media(prefers-reduced-motion:reduce){.bi-etapas-grid .bi-etapa-card{transition:none}}
