@@ -22,3 +22,8 @@ Actualizado 2026-11-24. Último commit de la serie: `02a77ef`.
 - Nada probado con base ni login reales, solo SQLite en memoria y datos simulados.
 - Falta `/code-review` y `/security-review` formales.
 - Los vínculos de apoderado: existe una ruta de administración, no se vio pantalla.
+
+## Nota mensual a la familia (2026-12-23)
+- `server/notasFamilia.ts`: una nota por estudiante y mes, corregible solo en el mes en curso. Escriben tutor o administración; vincular apoderado, solo administración.
+- La familia la lee en `/familia`. El aviso por correo sale una vez y no lleva nombre ni texto del menor.
+- Tabla `notas_familia` fuera de `shared/schema.ts`, creada al primer uso (como `module_exam_unlocks`).

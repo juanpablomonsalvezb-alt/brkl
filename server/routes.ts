@@ -1,3 +1,4 @@
+import { estudiantesParaNota, guardarNota, vincularPorCorreo } from "./notasFamilia";
 import express, { type Express, type RequestHandler, type Response } from "express";
 import { enviarResumenSemanal } from "./resumenEmbudo";
 import { createServer, type Server } from "http";
@@ -1106,6 +1107,9 @@ h1{font-size:2rem;line-height:1.2}a{color:#173a83}
   app.post("/api/tutoria/casos/:id/tomar", tutoriaRoute((u, req) => tomarCaso(db, u, getStringParam(req.params.id), new Date())));
   app.post("/api/tutoria/casos/:id/responder", tutoriaRoute((u, req) => responderCaso(db, u, getStringParam(req.params.id), req.body, new Date())));
   app.post("/api/tutoria/casos/:id/cerrar", tutoriaRoute((u, req) => cerrarCaso(db, u, getStringParam(req.params.id), req.body, new Date())));
+  app.get("/api/tutoria/notas", tutoriaRoute((u) => estudiantesParaNota(db, u, new Date())));
+  app.put("/api/tutoria/notas/:studentId", tutoriaRoute((u, req) => guardarNota(db, u, getStringParam(req.params.studentId), req.body, new Date(), sendLearningEmail)));
+  app.post("/api/tutoria/apoderados", tutoriaRoute((u, req) => vincularPorCorreo(db, u, req.body)));
   app.get("/api/admin/tutoria/casos", isAdmin, tutoriaRoute((u, req) => casosParaAdmin(db, u, req.query.estado)));
   app.post("/api/admin/tutoria/casos/:id/asignar", isAdmin, tutoriaRoute((u, req) => asignarCaso(db, u, getStringParam(req.params.id), req.body, new Date())));
 
