@@ -93,6 +93,9 @@ const FRASES_VENCIDAS: ReadonlyArray<readonly [RegExp, string]> = [
   [/ — gratis si te inscribes hasta el 31 de diciembre/g, ""],
   [/Sin matrícula si postulas hasta el 31 de diciembre/g, `Matrícula ${PRECIOS.matricula}`],
   [/(?:🎁 )?Matrícula gratis si postulas hasta el 31 de diciembre/g, `Matrícula ${PRECIOS.matricula}`],
+  [/Matrícula \$0 hasta el 31 dic · /g, ""],
+  [/Matrícula \$0 postulando hasta el 31 de diciembre/g, `Matrícula ${PRECIOS.matricula}`],
+  [/Asegurar matrícula \$0/g, "Asegurar matrícula"],
 ];
 
 export function vencerMatriculaGratis(texto: string, ahora = Date.now()): string {

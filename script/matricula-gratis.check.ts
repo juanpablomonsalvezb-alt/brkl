@@ -22,7 +22,8 @@ for (const archivo of archivos) {
   const texto = aplicarPrecios(readFileSync(archivo, "utf8"));
   assert.equal(vencerMatriculaGratis(texto, antes), texto, `${archivo}: antes del corte no cambia`);
   const luego = vencerMatriculaGratis(texto, despues);
-  const sinDerecho = luego.replace(DERECHO, "");
+  // «sin matrícula» en Ruta PAES dice que el total no la incluye; no es la oferta.
+  const sinDerecho = luego.replace(DERECHO, "").replace(/Total del módulo · sin matrícula/g, "");
   assert.ok(!sinDerecho.includes("31 de diciembre"), `${archivo}: queda el plazo`);
   assert.doesNotMatch(sinDerecho, OFERTA, `${archivo}: sigue ofreciendo matrícula gratis`);
   if (luego !== texto) { cambiados++; assert.match(luego, /Matrícula(\*\*:)? \$30\.000/, archivo); }
