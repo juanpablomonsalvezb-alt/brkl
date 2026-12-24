@@ -53,6 +53,7 @@ export interface ResultadoSimuladorDTO {
   total: number;
   porcentaje: number;
   umbralAprobacion: number;
+  nota: number;
   aprobado: boolean;
   nivelPreparacion: NivelPreparacionExamen;
   detallePreguntas: Array<{
@@ -74,6 +75,14 @@ export const corregirSimuladorSchema = z.object({
   respuestas: z.record(z.string().trim().min(1).max(96), respuestaInteractivaSchema),
   preguntaIds: z.array(z.string().trim().min(1).max(96)).min(1).max(40),
 }).strict();
+
+// Escala chilena de 1,0 a 7,0 con 60 % de exigencia para el 4,0. Trunca a un decimal, sin regalar décimas.
+export function notaEstimada(correctas: number, total: number): number {
+  if (total <= 0) return 1;
+  const p = correctas / total;
+  const nota = p < 0.6 ? 1 + (3 * p) / 0.6 : 4 + (3 * (p - 0.6)) / 0.4;
+  return Math.floor(nota * 10 + 1e-9) / 10;
+}
 
 export function clasificarPreparacion(porcentaje: number): NivelPreparacionExamen {
   if (porcentaje >= 75) return "listo";

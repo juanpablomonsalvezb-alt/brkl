@@ -6,7 +6,9 @@ import { serveStatic } from "./static";
 import { createServer } from "http";
 import { startKeepAlive } from "./keepAlive";
 import { initializeDatabase } from "./initDatabase";
-import { client } from "./db";
+import { client, db } from "./db";
+import { iniciarAvisos } from "./notificaciones";
+import { sendLearningEmail } from "./notify";
 import { asegurarIntegridad } from "./migrar";
 
 const app = express();
@@ -88,6 +90,7 @@ app.use(requestLogger((line) => log(line)));
       // Start keep-alive service for Render.com (only in production)
       if (process.env.NODE_ENV === "production") {
         startKeepAlive();
+        iniciarAvisos(db, sendLearningEmail);
       }
     });
   }

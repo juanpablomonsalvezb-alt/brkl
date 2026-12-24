@@ -95,6 +95,7 @@ async function resolverContextoAutonomia(
     sql: `SELECT id, stem, options_json, correct_option_id
           FROM question_versions
           WHERE item_id = ? AND bank = 'practica' AND status = 'aprobada'
+            AND json_type(options_json) = 'array' -- solo alternativas: esta pantalla no muestra los otros formatos
           ORDER BY id ASC
           LIMIT ?`,
     args: [knowledgeItemId, TOTAL_AUTONOMIA],

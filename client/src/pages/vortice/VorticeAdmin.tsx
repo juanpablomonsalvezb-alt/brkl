@@ -453,6 +453,8 @@ function Escritorio({ data }: { data: ResumenInstitucionalVortice }) {
             <ShieldCheck size={16} aria-hidden="true" /> Acceso administrativo
           </div>
           <div className="flex flex-wrap gap-3 text-xs">
+            <Link href="/vortice/contenido" className="underline hover:no-underline">Contenido</Link>
+            <Link href="/tutor" className="underline hover:no-underline">Tutoría</Link>
             <Link href="/barkley-admin" className="underline hover:no-underline">Panel Barkley</Link>
             <a href="/api/logout" className="underline hover:no-underline">Salir</a>
           </div>

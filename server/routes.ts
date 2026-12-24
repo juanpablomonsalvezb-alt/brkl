@@ -1,4 +1,4 @@
-import type { Express, RequestHandler, Response } from "express";
+import express, { type Express, type RequestHandler, type Response } from "express";
 import { enviarResumenSemanal } from "./resumenEmbudo";
 import { createServer, type Server } from "http";
 import { z } from "zod";
@@ -78,6 +78,8 @@ import {
 } from "./portafolio";
 import { notifyByEmail, sendConfirmationEmail, sendLearningEmail } from "./notify";
 import { LIMITES, limitarPorIp, permitido } from "./limiteEnvios";
+import { cargarPreguntas, estadoContenido } from "./contenido";
+import { TIPO_ARCHIVO_PREGUNTAS } from "@shared/contenido";
 import { cronAutorizado, despacharNotificaciones, guardarPreferencias, leerPreferencias } from "./notificaciones";
 import { construirMiAno } from "./miAno";
 import { HORARIO, actualizarPreferenciasSchema } from "@shared/notificaciones";
@@ -1011,6 +1013,25 @@ h1{font-size:2rem;line-height:1.2}a{color:#173a83}
     } catch (error) {
       console.error("Error saving notification preferences:", error);
       res.status(500).json({ message: "Failed to save preferences" });
+    }
+  });
+
+  // Contenido: tablero por curso y carga de preguntas. isAdmin explícito además del guardia de /api/admin.
+  app.get("/api/admin/contenido", isAdmin, async (_req, res) => {
+    try {
+      res.set("Cache-Control", "private, no-store").json(await estadoContenido(dbClient));
+    } catch (error) {
+      console.error("Error leyendo el estado del contenido:", error);
+      res.status(500).json({ message: "No pudimos leer el contenido." });
+    }
+  });
+  app.post("/api/admin/contenido/preguntas", isAdmin, express.text({ type: TIPO_ARCHIVO_PREGUNTAS, limit: "2mb" }), async (req, res) => {
+    try {
+      const r = await cargarPreguntas(dbClient, req.body, req.query.aplicar === "1", currentUserId(req)!);
+      res.status(r.ok ? 200 : 400).json(r);
+    } catch (error) {
+      console.error("Error cargando preguntas:", error);
+      res.status(500).json({ message: "No pudimos cargar las preguntas." });
     }
   });
 
