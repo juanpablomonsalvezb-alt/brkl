@@ -14,6 +14,8 @@ export interface ItemOaMalla {
   unidad: string;
   periodo: string;
   titulo: string;
+  /** Título breve para las pantallas del alumno (el de la lección). */
+  tituloCorto?: string;
   nucleoExamen: boolean;
   estado: "listo" | "pendiente";
 }

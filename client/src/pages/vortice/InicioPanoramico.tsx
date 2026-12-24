@@ -3,7 +3,7 @@
 import { useMemo, useState } from "react";
 import { useQuery } from "@tanstack/react-query";
 import { Link } from "wouter";
-import { ArrowRight, Lock, Play, Unlock } from "lucide-react";
+import { ArrowRight, Check, Lock, Play } from "lucide-react";
 import { Skeleton } from "@/components/ui/skeleton";
 import StateBlock from "@/components/vortice/StateBlock";
 import { MALLAS_CURRICULARES } from "@/data/mallas/mallasCurriculares";
@@ -145,7 +145,7 @@ export function InicioPanoramico({ datos, muestra, nombre, linkSiguiente, aEvalu
           ) : !ov?.subjects.length ? (
             <div className="ini-panel"><p>Tus cursos aparecerán aquí apenas queden asignados a tu nivel.</p></div>
           ) : (
-            <ul className="ini-grid">
+            <ul className="ini-grid" data-una={ov.subjects.length === 1}>
               {ov.subjects.map((s, i) => {
                 const arte = miniatura(s.subjectSlug, s.subjectName, ov.track);
                 return (
@@ -212,78 +212,35 @@ export function InicioPanoramico({ datos, muestra, nombre, linkSiguiente, aEvalu
               })}
             </div>
 
-            <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(260px, 1fr))", gap: 14 }}>
-              {modulosRuta.map((mod) => (
-                <div
-                  key={mod.nombreMod}
-                  style={{
-                    background: mod.desbloqueado ? "#FFFFFF" : "#F6F3ED",
-                    border: `1px solid ${mod.desbloqueado ? "#B8E2D6" : "#E6E0D6"}`,
-                    borderRadius: 18,
-                    padding: "18px 20px",
-                    display: "flex",
-                    flexDirection: "column",
-                    justifyContent: "space-between",
-                    gap: 12,
-                  }}
-                >
-                  <div>
-                    <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 8 }}>
-                      <span style={{ fontSize: 14, fontWeight: 700, color: mod.desbloqueado ? "#235446" : "#475551", display: "inline-flex", alignItems: "center", gap: 5 }}>
-                        {mod.desbloqueado ? <Unlock size={13} /> : <Lock size={13} />}
-                        {/^m[oó]dulo\s+\d+/i.test(mod.nombreMod) ? mod.nombreMod : `Módulo ${mod.numero} · ${mod.nombreMod}`}
-                      </span>
-                      <span
-                        style={{
-                          fontSize: 13,
-                          whiteSpace: "nowrap",
-                          fontWeight: 700,
-                          padding: "2px 8px",
-                          borderRadius: 999,
-                          background: mod.desbloqueado ? "#E6F4F0" : "#EBE5DA",
-                          color: mod.desbloqueado ? "#235446" : "#475551",
-                        }}
-                      >
-                        {mod.pctPropio >= 70 ? `Aprobado (${mod.pctPropio}%)` : mod.desbloqueado ? "Abierto" : "Con candado"}
-                      </span>
+            <ol className="ini-camino">
+              {modulosRuta.map((mod) => {
+                const aprobado = mod.pctPropio >= 70;
+                const estado = aprobado ? "aprobado" : mod.desbloqueado ? "abierto" : "bloqueado";
+                return (
+                  <li key={mod.nombreMod} data-estado={estado}>
+                    <span className="ini-nodo" aria-hidden="true">
+                      {aprobado ? <Check size={20} strokeWidth={3} /> : mod.desbloqueado ? mod.numero : <Lock size={17} />}
+                    </span>
+                    <div className="ini-tramo">
+                      <div className="ini-tramo-cabeza">
+                        <h3>{/^m[oó]dulo\s+\d+/i.test(mod.nombreMod) ? mod.nombreMod : `Módulo ${mod.numero} · ${mod.nombreMod}`}</h3>
+                        <span>{aprobado ? `Aprobado (${mod.pctPropio}%)` : mod.desbloqueado ? "Abierto" : "Con candado"}</span>
+                      </div>
+                      <ul>
+                        {mod.contenidos.map((c) => <li key={c.oaCodigo}>{c.tituloCorto ?? c.titulo}</li>)}
+                      </ul>
+                      {mod.desbloqueado ? (
+                        <Link className="ini-entrar" href={hrefAsignatura(asigRutaActiva)}>
+                          Entrar al Módulo {mod.numero}<ArrowRight size={15} aria-hidden="true" />
+                        </Link>
+                      ) : (
+                        <p className="ini-candado">Aprueba la prueba final del Módulo {mod.numero - 1} con 70 % o más</p>
+                      )}
                     </div>
-                    <ol style={{ margin: 0, paddingLeft: 18, fontSize: 16, lineHeight: 1.6, color: mod.desbloqueado ? "#131817" : "#475551" }}>
-                      {mod.contenidos.map((c) => (
-                        <li key={c.oaCodigo} style={{ marginBottom: 4 }}>{c.titulo}</li>
-                      ))}
-                    </ol>
-                  </div>
-
-                  {mod.desbloqueado ? (
-                    <Link
-                      href={hrefAsignatura(asigRutaActiva)}
-                      style={{
-                        display: "inline-flex",
-                        alignItems: "center",
-                        justifyContent: "center",
-                        gap: 6,
-                        minHeight: 44,
-                        padding: "9px 14px",
-                        borderRadius: 999,
-                        background: "#235446",
-                        color: "#FFFFFF",
-                        fontSize: 15,
-                        fontWeight: 600,
-                        textDecoration: "none",
-                      }}
-                    >
-                      Entrar al Módulo {mod.numero}
-                      <ArrowRight size={14} />
-                    </Link>
-                  ) : (
-                    <div style={{ fontSize: 14, color: "#475551", display: "flex", alignItems: "center", gap: 6 }}>
-                      <Lock size={13} />
-                      Aprueba la prueba final del Módulo {mod.numero - 1} con ≥ 70 %
-                    </div>
-                  )}
-                </div>
-              ))}
-            </div>
+                  </li>
+                );
+              })}
+            </ol>
           </section>
         )}
 

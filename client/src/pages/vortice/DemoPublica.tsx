@@ -105,6 +105,8 @@ function ModuloDemo() {
       <div className="mt-3"><RutaContenido etapa={etapa} logradas={logradas} cambiar={setEtapa} /></div>
       {etapa === "ubicar" && (
         <InicioContenido objetivo={recorrido.objetivo} pregunta={recorrido.inicio} inicioEnVideo
+          portada={contenido.recursos.find(r => r.tipo === "video1")?.url}
+          viene={[...contenido.recursos.map(r => etiquetas[r.tipo]), etiquetas.guia, etiquetas.libro]}
           empezar={() => { cerrar("ubicar"); estudiar("video1"); }} leer={() => { cerrar("ubicar"); estudiar("guia"); }} />
       )}
       {(etapa === "practicar" || etapa === "comprobar") && (
