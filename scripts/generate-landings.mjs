@@ -72,7 +72,7 @@ function temarioHtml(slug, nombre) {
   <section id="temario" style="background:#fff;">
     <div class="inner">
       <h2>Temario oficial de ${nombre}</h2>
-      <p>El Ministerio de Educación evalúa <strong>${totalOA} Objetivos de Aprendizaje</strong> en los exámenes libres de ${nombre}, repartidos en ${bloques.length} asignaturas. Abajo está el detalle por asignatura, con los ejes temáticos y ejemplos concretos de lo que el estudiante debe ser capaz de hacer.</p>
+      <p>El Ministerio de Educación evalúa <strong>${totalOA} Objetivos de Aprendizaje</strong> en los exámenes libres de ${nombre}, repartidos en ${bloques.length} asignaturas.${["5-basico", "6-basico", "7-basico", "8-basico", "1-medio", "2-medio", "3-medio"].includes(slug) ? " Además se rinde Inglés; su detalle está en el temario oficial enlazado al final." : ""} Abajo está el detalle por asignatura, con los ejes temáticos y ejemplos concretos de lo que el estudiante debe ser capaz de hacer.</p>
       <p>En Barkley cada uno de esos ${totalOA} objetivos es una lección, con su video, su pódcast y su evaluación.</p>
       ${bloques
         .map(
@@ -197,7 +197,7 @@ const NIVELES = [
     titleNivel: "Exámenes Libres 5° Básico",
     intro:
       "Quinto básico abre el segundo ciclo de enseñanza básica. En Barkley tu hijo o hija prepara todo el temario oficial a su ritmo, con video y pódcast en cada lección, y un Adulto Acompañante que ya supervisa más que enseña.",
-    asignaturas: ["Lenguaje y Comunicación", "Matemática", "Ciencias Naturales", "Historia, Geografía y Cs. Sociales"],
+    asignaturas: ["Lenguaje y Comunicación", "Matemática", "Ciencias Naturales", "Historia, Geografía y Cs. Sociales", "Inglés"],
     foco: "Es el año ideal para instalar hábitos de estudio autónomo: lecciones cortas, práctica inmediata y avance solo cuando el contenido está dominado.",
   },
   {
@@ -206,7 +206,7 @@ const NIVELES = [
     titleNivel: "Exámenes Libres 6° Básico",
     intro:
       "Sexto básico cierra el primer ciclo de enseñanza básica. Con Barkley, tu hijo o hija prepara los exámenes libres del MINEDUC estudiando desde casa, sin horarios fijos ni clases en vivo, con un método donde solo se avanza al dominar cada unidad.",
-    asignaturas: ["Lenguaje y Comunicación", "Matemática", "Ciencias Naturales", "Historia, Geografía y Cs. Sociales"],
+    asignaturas: ["Lenguaje y Comunicación", "Matemática", "Ciencias Naturales", "Historia, Geografía y Cs. Sociales", "Inglés"],
     foco: "Reforzamos comprensión lectora y operatoria matemática — las dos bases que definen el éxito en los niveles siguientes.",
   },
   {

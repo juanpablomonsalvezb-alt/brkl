@@ -23,7 +23,7 @@ const BASICA_PDFS: CursoPdfItem[] = [
 const MEDIA_PDFS: CursoPdfItem[] = [
   { nombre: "1.º Medio", asignaturas: "5 asignaturas", href: "/mallas-pdf/malla-1-medio.pdf", archivo: "Malla-Barkley-2027-1-Medio.pdf", temarioHref: "/examenes-libres-1-medio/" },
   { nombre: "2.º Medio", asignaturas: "5 asignaturas", href: "/mallas-pdf/malla-2-medio.pdf", archivo: "Malla-Barkley-2027-2-Medio.pdf", temarioHref: "/examenes-libres-2-medio/" },
-  { nombre: "3.º Medio", asignaturas: "5 asignaturas", href: "/mallas-pdf/malla-3-medio.pdf", archivo: "Malla-Barkley-2027-3-Medio.pdf", temarioHref: "/examenes-libres-3-medio/" },
+  { nombre: "3.º Medio", asignaturas: "6 asignaturas", href: "/mallas-pdf/malla-3-medio.pdf", archivo: "Malla-Barkley-2027-3-Medio.pdf", temarioHref: "/examenes-libres-3-medio/" },
   { nombre: "4.º Medio", asignaturas: "6 asignaturas", href: "/mallas-pdf/malla-4-medio.pdf", archivo: "Malla-Barkley-2027-4-Medio.pdf", temarioHref: "/examenes-libres-4-medio/" },
 ];
 
