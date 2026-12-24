@@ -79,7 +79,7 @@ import {
 } from "./portafolio";
 import { notifyByEmail, sendConfirmationEmail, sendLearningEmail } from "./notify";
 import { LIMITES, limitarPorIp, permitido } from "./limiteEnvios";
-import { cargarPreguntas, estadoContenido } from "./contenido";
+import { activarMapa, cargarPreguntas, estadoContenido } from "./contenido";
 import { TIPO_ARCHIVO_PREGUNTAS } from "@shared/contenido";
 import { cronAutorizado, despacharNotificaciones, guardarPreferencias, leerPreferencias } from "./notificaciones";
 import { construirMiAno } from "./miAno";
@@ -153,6 +153,7 @@ import { verificarSaludEsquemaVortice } from "./saludEsquema";
 import {
   cargarMapaConocimiento,
   DOMINIO_PILOTO_PRACTICA_ID,
+  dominioDeLeccion,
   registrarComprobacionEnMotorSombra,
   registrarPracticaEnMotor,
 } from "./mapaConocimiento";
@@ -1036,6 +1037,18 @@ h1{font-size:2rem;line-height:1.2}a{color:#173a83}
     }
   });
 
+  app.post("/api/admin/contenido/mapa", isAdmin, async (req, res) => {
+    const { curso, asignatura } = req.body ?? {};
+    if (typeof curso !== "string" || typeof asignatura !== "string") return res.status(400).json({ ok: false, errores: ["Falta el curso o la asignatura."] });
+    try {
+      const r = await activarMapa(dbClient, curso, asignatura, currentUserId(req)!);
+      res.status(r.ok ? 200 : 400).json(r);
+    } catch (error) {
+      console.error("Error activando el mapa:", error);
+      res.status(500).json({ ok: false, errores: ["No pudimos activar el mapa."] });
+    }
+  });
+
   // Vórtice: despacho de notificaciones para un cron externo. Header `Authorization: Bearer <CRON_SECRET>`.
   // Idempotente: se puede invocar cada hora; fuera del horario (hora Chile) no envía nada.
   app.post("/api/cron/notificaciones", async (req, res) => {
@@ -1205,18 +1218,30 @@ h1{font-size:2rem;line-height:1.2}a{color:#173a83}
     res: any,
     dominioId?: string,
     levelSubjectId?: string,
+    opts?: { cualquierAsignatura?: boolean },
   ): Promise<string | null> => {
     const userId = currentUserId(req);
     if (!userId) {
       res.status(401).json({ message: "Unauthorized" });
       return null;
     }
-    const acceso = await verificarAccesoEstudiantePiloto(db, dbClient, userId, dominioId, levelSubjectId);
+    const acceso = await verificarAccesoEstudiantePiloto(db, dbClient, userId, dominioId, levelSubjectId, opts);
     if (!acceso.ok) {
       res.status(acceso.status).json({ message: acceso.reason });
       return null;
     }
     return userId;
+  };
+
+  // Mapa y retención: la asignatura pedida o, si no se indica, la primera del estudiante que ya tiene mapa.
+  const exigirAccesoMapa = async (req: any, res: any): Promise<{ userId: string; dominioId: string } | null> => {
+    const pedido = typeof req.query.dominio === "string" ? req.query.dominio.trim() : "";
+    const userId = await exigirAccesoPiloto(req, res, pedido || undefined, undefined, { cualquierAsignatura: true });
+    if (!userId) return null;
+    if (pedido) return { userId, dominioId: pedido };
+    const [primero] = await listarDominiosConocimientoParaUsuario(db, dbClient, userId);
+    // Sin mapa todavía: un id inexistente da el mapa vacío, y un fallo de la base sigue siendo un error.
+    return { userId, dominioId: primero?.dominioId ?? "sin-mapa" };
   };
 
   if (process.env.NODE_ENV === "development" && !process.env.VERCEL) {
@@ -1270,7 +1295,7 @@ h1{font-size:2rem;line-height:1.2}a{color:#173a83}
         const metaOa = await obtenerMetaLeccionAulaDesdeDb(db, requestedOa);
         if (metaOa?.levelSubjectId) requestedLs = metaOa.levelSubjectId;
       }
-      const userId = await exigirAccesoPiloto(req, res, undefined, requestedLs);
+      const userId = await exigirAccesoPiloto(req, res, undefined, requestedLs, { cualquierAsignatura: true });
       if (!userId) return;
       const asignaturasDisponibles = await listarAsignaturasAulaParaUsuario(db, dbClient, userId);
       const asignaturaActiva = requestedLs
@@ -1278,7 +1303,8 @@ h1{font-size:2rem;line-height:1.2}a{color:#173a83}
         : asignaturasDisponibles[0] ?? null;
       const lsFiltro = requestedLs ?? asignaturaActiva?.levelSubjectId;
       const [lecciones, progreso] = await Promise.all([
-        obtenerLeccionesAulaDesdeDb(db, lsFiltro ? { levelSubjectId: lsFiltro } : {}),
+        // Sin asignatura propia no hay catálogo: nunca se entregan las lecciones de otros cursos.
+        lsFiltro ? obtenerLeccionesAulaDesdeDb(db, { levelSubjectId: lsFiltro }) : [],
         getProgresoLecciones(db, userId),
       ]);
       res.json({
@@ -1298,7 +1324,7 @@ h1{font-size:2rem;line-height:1.2}a{color:#173a83}
   app.get("/api/vortice/aula/modulos-estado", async (req: any, res) => {
     res.set("Cache-Control", "private, no-store");
     try {
-      const userId = await exigirAccesoPiloto(req, res);
+      const userId = await exigirAccesoPiloto(req, res, undefined, undefined, { cualquierAsignatura: true });
       if (!userId) return;
       const modulosAprobados = await obtenerModulosAprobadosUsuario(dbClient, userId);
       res.json({ modulosAprobados });
@@ -1334,7 +1360,7 @@ h1{font-size:2rem;line-height:1.2}a{color:#173a83}
   app.get("/api/vortice/aula/retomar", async (req: any, res) => {
     res.set("Cache-Control", "private, no-store");
     try {
-      const userId = await exigirAccesoPiloto(req, res);
+      const userId = await exigirAccesoPiloto(req, res, undefined, undefined, { cualquierAsignatura: true });
       if (!userId) return;
       res.json({ oaId: await getUltimaLeccionEstudiada(db, userId) });
     } catch (error) {
@@ -1420,6 +1446,8 @@ h1{font-size:2rem;line-height:1.2}a{color:#173a83}
           if (err instanceof PracticaError && err.codigo === "conflicto_idempotencia") {
             return res.status(409).json({ message: err.message });
           }
+          // La corrección se entrega igual; el fallo del mapa queda registrado.
+          console.error("Error registrando la práctica en el mapa:", err);
         }
       }
       res.json({ correcta: evalRes.correcta, explicacion: evalRes.explicacion });
@@ -1447,6 +1475,7 @@ h1{font-size:2rem;line-height:1.2}a{color:#173a83}
         estudianteId: userId,
         oaId,
         respuestas: req.body?.respuestas ?? {},
+        preguntaIds: meta?.leccion.ejerciciosComprobacion.map((e) => e.id),
       });
       res.json(r.value);
     } catch (error) {
@@ -1741,12 +1770,10 @@ h1{font-size:2rem;line-height:1.2}a{color:#173a83}
   // Motor en sombra M2 + Mapa «Mis conocimientos» M3 + Retención M4 + Cruce M5 (nunca altera checkModuleAccess ni checkEvaluationAccess).
   app.get("/api/vortice/conocimiento/mapa", async (req: any, res) => {
     res.set("Cache-Control", "no-store");
-    const dominioId = typeof req.query.dominio === "string" && req.query.dominio.trim()
-      ? req.query.dominio.trim()
-      : DOMINIO_PILOTO_PRACTICA_ID;
     try {
-      const userId = await exigirAccesoPiloto(req, res, dominioId);
-      if (!userId) return;
+      const acceso = await exigirAccesoMapa(req, res);
+      if (!acceso) return;
+      const { userId, dominioId } = acceso;
       res.json(await cargarMapaConocimiento(dbClient, { estudianteId: userId, dominioId }));
     } catch (error) {
       console.error("Error loading knowledge map:", error);
@@ -1756,12 +1783,10 @@ h1{font-size:2rem;line-height:1.2}a{color:#173a83}
 
   app.get("/api/vortice/conocimiento/retencion", async (req: any, res) => {
     res.set("Cache-Control", "no-store");
-    const dominioId = typeof req.query.dominio === "string" && req.query.dominio.trim()
-      ? req.query.dominio.trim()
-      : DOMINIO_PILOTO_PRACTICA_ID;
     try {
-      const userId = await exigirAccesoPiloto(req, res, dominioId);
-      if (!userId) return;
+      const acceso = await exigirAccesoMapa(req, res);
+      if (!acceso) return;
+      const { userId, dominioId } = acceso;
       res.json(await cargarAgendaRetencion(dbClient, { estudianteId: userId, dominioId }));
     } catch (error) {
       console.error("Error loading retention agenda:", error);
@@ -1791,16 +1816,17 @@ h1{font-size:2rem;line-height:1.2}a{color:#173a83}
   });
 
   app.post("/api/vortice/conocimiento/practica", async (req: any, res) => {
-    const domReq = typeof req.body?.dominioId === "string" && req.body.dominioId.trim()
-      ? req.body.dominioId.trim()
-      : DOMINIO_PILOTO_PRACTICA_ID;
     try {
-      const userId = await exigirAccesoPiloto(req, res, domReq);
+      // El acceso se exige sobre la misma asignatura en la que se registrará la respuesta.
+      const dominioId = (typeof req.body?.oaId === "string" && (await dominioDeLeccion(dbClient, req.body.oaId)))
+        || DOMINIO_PILOTO_PRACTICA_ID;
+      const userId = await exigirAccesoPiloto(req, res, dominioId);
       if (!userId) return;
       const parsed = registrarPracticaInputSchema.safeParse(req.body);
       if (!parsed.success) return res.status(400).json({ message: "Práctica inválida" });
       const result = await registrarPracticaEnMotor(dbClient, {
         estudianteId: userId,
+        dominioId,
         ...parsed.data,
       });
       res.json(result);

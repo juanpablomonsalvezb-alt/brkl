@@ -4,6 +4,7 @@
 import { randomUUID } from "node:crypto";
 import type { Client } from "@libsql/client";
 import { obtenerLeccionPrivadaPorOa } from "./aulaUniversalCatalogo";
+import { extraerNumeroModulo } from "./aulaUniversalDb";
 import {
   calcularRefuerzoDesdeEvaluacionPublicada,
   type ResumenEvaluacionMapa,
@@ -78,6 +79,16 @@ function mapaVacio(dominioId: string, dominioNombre: string | null = null): Mapa
   };
 }
 
+/** Dominio al que pertenece una lección. Null si su asignatura aún no tiene mapa. */
+export async function dominioDeLeccion(c: Pick<Client, "execute">, oaId: string): Promise<string | null> {
+  const r = await c.execute({
+    sql: `SELECT i.domain_id FROM universal_lessons ul
+          JOIN knowledge_items i ON i.id = ul.knowledge_item_id WHERE ul.oa_id = ? LIMIT 1`,
+    args: [oaId.trim().toLowerCase()],
+  });
+  return r.rows[0] ? String(r.rows[0].domain_id) : null;
+}
+
 export async function cargarMapaConocimiento(
   c: Client,
   params: { estudianteId: string; dominioId?: string; ahora?: number; evaluacionId?: string },
@@ -132,6 +143,17 @@ export async function cargarMapaConocimiento(
     }
   }
 
+  const ordenPorItem = new Map(
+    (await c.execute({
+      sql: `SELECT knowledge_item_id, sort_order, json_extract(payload_json, '$.modulo') AS modulo
+            FROM universal_lessons WHERE knowledge_item_id IN (${phItems})`,
+      args: itemIdsDelDominioList,
+    })).rows.map((r) => [
+      String(r.knowledge_item_id),
+      extraerNumeroModulo(r.modulo == null ? undefined : String(r.modulo)) * 10_000 + Number(r.sort_order ?? 0),
+    ]),
+  );
+
   const nodosBase: NodoEntradaMapa[] = itemsRes.rows.map((r) => {
     const itemId = String(r.item_id);
     const code = String(r.code);
@@ -150,6 +172,7 @@ export async function cargarMapaConocimiento(
       marca: fila?.flag ?? null,
       motivo: fila?.uncertaintyReason ?? null,
       pendienteOtroDia,
+      orden: ordenPorItem.get(itemId),
     };
   });
 
@@ -159,7 +182,8 @@ export async function cargarMapaConocimiento(
     cargarResumenEvaluacionParaMapa(c, {
       estudianteId: params.estudianteId,
       ahora,
-      evaluacionId: params.evaluacionId,
+      // Solo el piloto tiene evaluación de módulo: en otra asignatura se mostraría un resultado ajeno.
+      evaluacionId: params.evaluacionId ?? (dominioId === DOMINIO_PILOTO_PRACTICA_ID ? undefined : "sin-evaluacion"),
     }),
   ]);
 
@@ -230,7 +254,7 @@ export async function registrarPracticaEnMotor(
     clientSubmissionId: string;
   },
 ): Promise<RegistrarPracticaMotorResultado> {
-  const dominioId = params.dominioId?.trim() || DOMINIO_PILOTO_PRACTICA_ID;
+  const dominioId = params.dominioId?.trim() || (await dominioDeLeccion(c, params.oaId)) || DOMINIO_PILOTO_PRACTICA_ID;
   const pub = await versionPublicada(c, dominioId);
   if (!pub) {
     return { registrado: false, motivo: "motor_no_sembrado" };
@@ -337,30 +361,33 @@ export async function registrarComprobacionEnMotorSombra(
     oaId: string;
     respuestas: Record<string, string>;
     dominioId?: string;
+    /** Preguntas de «Comprueba» de la lección. Sin ellas se usan las del catálogo del piloto. */
+    preguntaIds?: readonly string[];
   },
 ): Promise<void> {
-  const leccion = obtenerLeccionPrivadaPorOa(params.oaId);
-  if (!leccion) return;
-  for (const ej of leccion.ejerciciosComprobacion) {
-    const opcionId = params.respuestas[ej.id];
+  const piloto = obtenerLeccionPrivadaPorOa(params.oaId);
+  const oaId = piloto?.oaId ?? params.oaId.trim().toLowerCase();
+  const preguntaIds = piloto?.ejerciciosComprobacion.map((e) => e.id) ?? params.preguntaIds ?? [];
+  for (const preguntaId of preguntaIds) {
+    const opcionId = params.respuestas[preguntaId];
     if (typeof opcionId !== "string" || !opcionId.trim()) continue;
     try {
       await registrarPracticaEnMotor(c, {
         estudianteId: params.estudianteId,
         dominioId: params.dominioId,
-        oaId: leccion.oaId,
-        preguntaId: ej.id,
+        oaId,
+        preguntaId,
         opcionId: opcionId.trim(),
         usoPista: false,
-        clientSubmissionId: `aula-comp-${leccion.oaId}-${ej.id}-${randomUUID()}`,
+        clientSubmissionId: `aula-comp-${oaId}-${preguntaId}-${randomUUID()}`,
       });
     } catch (err) {
       if (esEntornoEstrictoEsquema()) {
         throw err;
       }
       console.error("[vortice:motor-sombra] Fallo sincronizando comprobación:", {
-        oaId: leccion.oaId,
-        preguntaId: ej.id,
+        oaId,
+        preguntaId,
         error: err instanceof Error ? err.message : String(err),
       });
     }

@@ -833,6 +833,11 @@ export const BANCO_PRACTICA_INDEPENDIENTE_PILOTO: readonly PreguntaBancoPractica
   },
 ] as const;
 
+// Preguntas propias de cada lección (práctica guiada y Comprueba): alimentan el mapa, pero el estudiante ya las
+// vio, así que no cuentan para la autonomía, los ensayos ni el tablero de preguntas cargadas.
+export const FAMILIA_DE_LECCION = "propia-del-aula";
+export const SIN_PREGUNTAS_DE_LECCION = `family_id NOT LIKE '%-${FAMILIA_DE_LECCION}-%'`;
+
 export function esPreguntaBancoIndependiente(questionVersionId: string): boolean {
   return questionVersionId.startsWith("qv-prac-") && questionVersionId.includes("-ind-");
 }

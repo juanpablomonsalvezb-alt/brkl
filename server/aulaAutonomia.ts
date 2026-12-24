@@ -1,3 +1,4 @@
+import { SIN_PREGUNTAS_DE_LECCION } from "./bancoPracticaPiloto";
 import { createHash } from "node:crypto";
 import type { Client } from "@libsql/client";
 import { envioAutonomiaSchema, MINIMO_AUTONOMIA, TOTAL_AUTONOMIA, type EstadoAutonomia } from "@shared/aulaAutonomia";
@@ -94,7 +95,7 @@ async function resolverContextoAutonomia(
   const qRes = await client.execute({
     sql: `SELECT id, stem, options_json, correct_option_id
           FROM question_versions
-          WHERE item_id = ? AND bank = 'practica' AND status = 'aprobada'
+          WHERE item_id = ? AND bank = 'practica' AND status = 'aprobada' AND ${SIN_PREGUNTAS_DE_LECCION}
             AND json_type(options_json) = 'array' -- solo alternativas: esta pantalla no muestra los otros formatos
           ORDER BY id ASC
           LIMIT ?`,

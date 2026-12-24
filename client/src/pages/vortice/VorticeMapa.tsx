@@ -65,6 +65,9 @@ interface MapaConocimientoResponse {
   evaluacion: ResumenEvaluacionMapa | null;
 }
 
+// «mat-8b-oa1» se muestra como «OA1»: la asignatura ya está en pantalla.
+const codigoCorto = (oaId: string) => (/oa\d+$/i.exec(oaId)?.[0] ?? oaId).toUpperCase();
+
 const truncPct = (n: number) =>
   (Math.floor(n * 100) / 100).toLocaleString("es-CL", { minimumFractionDigits: 0, maximumFractionDigits: 2 });
 
@@ -428,7 +431,7 @@ export default function VorticeMapa() {
                     Mapa aún no disponible
                   </EmptyTitle>
                   <EmptyDescription>
-                    Este curso todavía no tiene un mapa publicado en el piloto.
+                    Tu asignatura todavía no tiene mapa. Mientras tanto, sigue con tus lecciones en el Aula.
                   </EmptyDescription>
                 </EmptyHeader>
                 <EmptyContent>
@@ -452,8 +455,8 @@ export default function VorticeMapa() {
                       {data.recomendacion.motivo}
                     </p>
                     <div className="vx-recomendacion-nombre">
-                      <span>{nodoRecomendado?.nombre ?? data.recomendacion.oaId.toUpperCase()}</span>
-                      <small>{data.recomendacion.oaId.toUpperCase()}</small>
+                      <span>{nodoRecomendado?.nombre ?? codigoCorto(data.recomendacion.oaId)}</span>
+                      <small>{codigoCorto(data.recomendacion.oaId)}</small>
                     </div>
                   </div>
                   <Link href={`/vortice/aula/${encodeURIComponent(data.recomendacion.oaId)}`} className="vx-btn-primary">
@@ -538,7 +541,7 @@ export default function VorticeMapa() {
                                 }}
                               >
                                 <span>{item.nombre}</span>
-                                <small className="vx-code-meta">{item.oaId.toUpperCase()}</small>
+                                <small className="vx-code-meta">{codigoCorto(item.oaId)}</small>
                               </Button>
                             ))}
                           </div>
@@ -548,7 +551,7 @@ export default function VorticeMapa() {
                           <div className="p-4 sm:p-5 rounded-2xl bg-(--vx-bg) border border-(--vx-line) space-y-3.5">
                             <div className="flex flex-wrap items-center justify-between gap-2 text-[13px] text-(--vx-ink-soft)">
                               <span className="font-medium text-(--vx-primary)">
-                                {activoRet.nombre} <small className="vx-code-meta">{activoRet.oaId.toUpperCase()}</small>
+                                {activoRet.nombre} <small className="vx-code-meta">{codigoCorto(activoRet.oaId)}</small>
                               </span>
                               <span>Intervalo actual: cada {activoRet.intervaloDias} días</span>
                             </div>
@@ -685,7 +688,7 @@ export default function VorticeMapa() {
                                 <ItemContent>
                                   <ItemTitle className="text-(--vx-ink)">
                                     <span>{ref.nombre}</span>
-                                    <span className="vx-code-meta">{ref.oaId.toUpperCase()}</span>
+                                    <span className="vx-code-meta">{codigoCorto(ref.oaId)}</span>
                                   </ItemTitle>
                                   <ItemDescription className="text-[13px] text-(--vx-ink-soft)">{ref.motivo}</ItemDescription>
                                 </ItemContent>
@@ -725,9 +728,9 @@ export default function VorticeMapa() {
               </Card>
             )}
 
-            <div className="vx-mapa-layout">
-              {/* Constelación SVG de prerrequisitos */}
-            <div className="vx-mapa-constelacion" data-abierto={verGrafo}>
+            <div className={data.aristas.length ? "vx-mapa-layout" : "space-y-6"}>
+              {/* Constelación SVG de prerrequisitos: sin dependencias cargadas no hay nada que conectar */}
+            <div className="vx-mapa-constelacion" data-abierto={verGrafo} hidden={!data.aristas.length}>
               <button type="button" className="vx-mapa-toggle" aria-expanded={verGrafo} onClick={() => setVerGrafo(!verGrafo)}>
                 {verGrafo ? "Ocultar constelación" : "Ver como constelación"}
               </button>
@@ -795,7 +798,7 @@ export default function VorticeMapa() {
                             key={n.itemId}
                             tabIndex={0}
                             role="button"
-                            aria-label={`${n.oaId.toUpperCase()} ${n.nombre}: ${n.etiqueta}`}
+                            aria-label={`${codigoCorto(n.oaId)} ${n.nombre}: ${n.etiqueta}`}
                             onClick={() => setSeleccionadoId(n.itemId)}
                             onKeyDown={(ev) => {
                               if (ev.key === "Enter" || ev.key === " ") {
@@ -852,7 +855,7 @@ export default function VorticeMapa() {
                               fontFamily="var(--vx-sans)"
                               fill="var(--vx-ink)"
                             >
-                              {n.oaId.toUpperCase()}
+                              {codigoCorto(n.oaId)}
                             </text>
                           </g>
                         );
@@ -892,7 +895,7 @@ export default function VorticeMapa() {
                       </Badge>
                     </div>
                     <CardTitle className="vx-serif font-medium text-xl pt-2">{seleccionado.nombre}</CardTitle>
-                    <small className="vx-code-meta">{seleccionado.oaId.toUpperCase()}</small>
+                    <small className="vx-code-meta">{codigoCorto(seleccionado.oaId)}</small>
                     <CardDescription className="text-(--vx-ink-soft) leading-relaxed">
                       {seleccionado.definicion}
                     </CardDescription>
@@ -918,7 +921,7 @@ export default function VorticeMapa() {
                                 className="underline text-(--vx-primary) font-medium hover:text-(--vx-primary-hover)"
                                 onClick={() => setSeleccionadoId(f.itemId)}
                               >
-                                {f.nombre} <small className="vx-code-meta">{f.oaId.toUpperCase()}</small>
+                                {f.nombre} <small className="vx-code-meta">{codigoCorto(f.oaId)}</small>
                               </button>
                             </li>
                           ))}
@@ -935,7 +938,7 @@ export default function VorticeMapa() {
                             .filter((n): n is NodoMapa => Boolean(n))
                             .map((n) => (
                               <span key={n.itemId} className="vx-mapa-camino-item">
-                                {n.nombre} <small className="vx-code-meta">{n.oaId.toUpperCase()}</small>
+                                {n.nombre} <small className="vx-code-meta">{codigoCorto(n.oaId)}</small>
                               </span>
                             ))}
                         </span>
@@ -983,7 +986,7 @@ export default function VorticeMapa() {
                           <ItemContent>
                             <ItemTitle className="text-(--vx-ink)">
                               <span>{n.nombre}</span>
-                              <span className="vx-code-meta">{n.oaId.toUpperCase()}</span>
+                              <span className="vx-code-meta">{codigoCorto(n.oaId)}</span>
                             </ItemTitle>
                             <ItemDescription className="text-[13px] text-(--vx-ink-soft) line-clamp-1">
                               {n.definicion}

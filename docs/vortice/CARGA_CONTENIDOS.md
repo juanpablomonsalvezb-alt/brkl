@@ -13,8 +13,8 @@ Desde la semana del 11 de enero de 2027. Qué va en cada lugar y cómo entra. El
 
 ## Orden
 
-1. Todas las lecciones de la asignatura. El temario del banco queda fijo con la primera carga de preguntas;
-   una lección agregada después exige publicar otra versión del dominio (no está automatizado).
+1. Lecciones de la asignatura y botón «Activar mapas» en `/vortice/contenido`: conecta sus preguntas de práctica
+   y de Comprueba con «Lo que sé». Si después se agregan lecciones, se pulsa de nuevo; la evidencia se conserva.
 2. Preguntas. Con 10 de alternativas en un tema se activa su práctica de autonomía. Con una o más hay ensayo.
 3. Multimedia, en cualquier momento.
 
@@ -27,3 +27,12 @@ Hasta 200 por archivo. La pantalla ofrece un ejemplo. Primero revisa sin escribi
 - `familia` y `variante`: preguntas que miden lo mismo comparten familia y cambian el número de variante.
 - `tipo`: `alternativas` (por defecto), `numerica`, `respuesta_corta` u `ordenar_pasos`.
 - `fuenteMineduc`: texto y página de origen. Obligatorio.
+
+## Dependencias entre lecciones
+
+El mismo archivo acepta `prerrequisitos`, con o sin preguntas:
+`{ "leccion": "mat-8b-oa3", "requiere": ["mat-8b-oa1"], "motivo": "..." }`.
+
+- Reemplaza las dependencias de esa lección; `requiere: []` las quita. Las demás no cambian.
+- Se rechazan círculos y lecciones de otra asignatura.
+- Solo cambian lo que el mapa sugiere. No bloquean ninguna lección.

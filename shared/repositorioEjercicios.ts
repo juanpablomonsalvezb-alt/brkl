@@ -6,7 +6,7 @@ import { z } from "zod";
 import { PUERTAS_APRENDIZAJE } from "./aulaUniversal";
 
 export const alternativaRepositorioSchema = z.object({
-  id: z.enum(["A", "B", "C", "D"]),
+  id: z.enum(["A", "B", "C", "D", "a", "b", "c", "d"]), // en minúscula, las preguntas propias de cada lección
   texto: z.string().trim().min(1),
 });
 
@@ -41,7 +41,7 @@ export const ejercicioRepositorioSchema = z.object({
     if (ids.size !== ej.alternativas.length) {
       ctx.addIssue({ code: z.ZodIssueCode.custom, message: `Alternativas duplicadas en ${ej.id}` });
     }
-    if (!ids.has(ej.respuestaCorrecta as "A" | "B" | "C" | "D")) {
+    if (!ids.has(ej.respuestaCorrecta as z.infer<typeof alternativaRepositorioSchema>["id"])) {
       ctx.addIssue({ code: z.ZodIssueCode.custom, message: `respuestaCorrecta '${ej.respuestaCorrecta}' no existe en ${ej.id}` });
     }
   } else if (ej.tipo === "ordenar_pasos") {

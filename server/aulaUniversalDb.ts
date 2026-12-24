@@ -2,7 +2,7 @@
 // Migra las lecciones del piloto desde memoria (`aulaUniversalCatalogo.ts`) a la tabla
 // `universal_lessons` y marca `level_subjects.delivery_mode = 'aula_universal'` en las unidades migradas.
 // Nunca expone claves de respuesta (`respuestaCorrecta`) ni `explicacionCorrecta` al cliente.
-import { asc, eq } from "drizzle-orm";
+import { and, asc, eq } from "drizzle-orm";
 import type { LibSQLDatabase } from "drizzle-orm/libsql";
 import type { Client } from "@libsql/client";
 import * as schema from "@shared/schema";
@@ -115,7 +115,7 @@ export async function sembrarLeccionesAulaUniversalSql(
   return { sembradas, levelSubjectId: lsId };
 }
 
-function extraerNumeroModulo(modulo: string | undefined): number {
+export function extraerNumeroModulo(modulo: string | undefined): number {
   if (!modulo) return 99;
   const m = modulo.match(/(?:m[oó]dulo|unidad|unit)\s*(\d+)/i);
   return m ? Number(m[1]) : 99;
@@ -200,7 +200,7 @@ export async function listarAsignaturasAulaParaUsuario(
     const enr = await db
       .select({ levelSubjectId: enrollments.levelSubjectId })
       .from(enrollments)
-      .where(eq(enrollments.userId, userId));
+      .where(and(eq(enrollments.userId, userId), eq(enrollments.isActive, true)));
     for (const row of enr) enrolledIds.add(row.levelSubjectId);
   }
 
@@ -287,7 +287,7 @@ export async function listarDominiosConocimientoParaUsuario(
     const enr = await db
       .select({ levelSubjectId: enrollments.levelSubjectId })
       .from(enrollments)
-      .where(eq(enrollments.userId, userId));
+      .where(and(eq(enrollments.userId, userId), eq(enrollments.isActive, true)));
     for (const row of enr) enrolledIds.add(row.levelSubjectId);
   }
 
