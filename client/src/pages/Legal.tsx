@@ -100,7 +100,7 @@ export function TermsOfUse() {
 
 export function RefundPolicy() {
   return (
-    <LegalPage title="Política de reembolso y cancelación" description="Condiciones de reserva de cupo, cancelación y reembolso en Barkley Online." updated="julio 2026">
+    <LegalPage title="Política de reembolso y cancelación" description="Condiciones de reserva de cupo, cancelación y reembolso en Barkley Online." updated="diciembre 2026">
       <P>
         {matriculaGratisVigente()
           ? "Matrícula $30.000, gratis si se inscriben hasta el 31 de diciembre del 2026."
@@ -113,8 +113,8 @@ export function RefundPolicy() {
       </P>
       <H2>Plan mensual</H2>
       <P>
-        El plan mensual se cobra mes a mes. Puedes cancelar en cualquier momento desde el mes siguiente al aviso;
-        el mes ya facturado no es reembolsable, pero el estudiante conserva acceso hasta el término de ese mes.
+        El plan mensual se cobra mes a mes. Puedes retirarte en cualquier momento: pagas solo los días utilizados del
+        mes en que te retiras y no pagas el resto del año. Si ya pagaste ese mes completo, devolvemos la diferencia.
       </P>
       <H2>Plan anual (pago único con descuento)</H2>
       <Ul>

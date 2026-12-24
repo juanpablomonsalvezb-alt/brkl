@@ -2,7 +2,11 @@ import {
   Bot, ClipboardCheck, DoorOpen, Gift, LayoutDashboard, Lightbulb,
   LineChart, Route, ShieldCheck, UserRound, Users,
 } from "lucide-react";
-import { PRECIOS, matriculaGratisVigente } from "@shared/precios";
+import { ESCOLAR_NUMEROS, PRECIOS, matriculaGratisVigente } from "@shared/precios";
+import { PROMEDIO_APROBACION } from "@/components/paginas-confianza/datos-examenes";
+
+// Cuota mensual repartida en 30 días, redondeada a la centena.
+const POR_DIA = "$" + (Math.round(ESCOLAR_NUMEROS.mensual / 3000) * 100).toLocaleString("es-CL");
 
 const CUOTAS = ["Mar", "Abr", "May", "Jun", "Jul", "Ago", "Sep"];
 
@@ -53,6 +57,10 @@ const CSS = `
 .bv-matricula { margin-top: 16px; border: 1.5px dashed rgba(232,220,201,.65); border-radius: 12px; padding: 12px 16px; }
 .bv-matricula strong { display: block; font-size: 14.4px; color: var(--arena); letter-spacing: .02em; }
 .bv-matricula span { display: block; margin-top: 4px; font-size: 13.5px; line-height: 1.5; color: rgba(255,255,255,.88); }
+.bv-prueba { display: flex; align-items: center; gap: 14px; margin-top: 18px; padding-top: 16px; border-top: 1px solid rgba(232,220,201,.28); color: #fff; text-decoration: none; }
+.bv-prueba strong { font-size: 40px; line-height: 1; color: var(--arena); white-space: nowrap; }
+.bv-prueba span { font-size: 13.5px; line-height: 1.5; color: rgba(255,255,255,.88); }
+.bv-prueba:focus-visible { outline: 3px solid var(--arena); outline-offset: 3px; }
 .bv-cta { display: block; text-align: center; background: var(--naranja); color: #ffffff; font-weight: 800; font-size: 16px; text-decoration: none; border-radius: 999px; padding: 16px; box-shadow: 0 4px 14px rgba(0,0,0,.22); transition: background 140ms ease, transform 140ms ease; }
 .bv-cta:hover { background: var(--naranja-hover); transform: translateY(-1px); }
 .bv-cta-caja { margin-top: auto; padding-top: 18px; }
@@ -95,7 +103,7 @@ export default function BloqueValor() {
           <p className="bv-rotulo">Precio regular · arancel anual</p>
           <p className="bv-total bv-serif" data-testid="precio-anual-lista">{PRECIOS.escolarAnualLista}</p>
           <p className="bv-cuotas">7 cuotas de {PRECIOS.escolar}</p>
-          <p className="bv-periodo">Periodo de pago: marzo a septiembre</p>
+          <p className="bv-periodo">Periodo de pago: marzo a septiembre · cerca de {POR_DIA} al día en cada mes de pago</p>
 
           <ul className="bv-meses" aria-label="Siete cuotas de marzo a septiembre; octubre incluido sin cobro">
             {CUOTAS.map((mes, i) => (
@@ -125,12 +133,17 @@ export default function BloqueValor() {
             {matriculaGratisVigente() ? (
               <>
                 <strong>MATRÍCULA GRATIS</strong>
-                <span>Matrícula {PRECIOS.matricula}, gratis para quienes se inscriban hasta el 31 de diciembre.</span>
+                <span>Gratis si te inscribes hasta el 31 de diciembre. Desde el 1 de enero cuesta {PRECIOS.matricula}.</span>
               </>
             ) : (
               <strong>Matrícula {PRECIOS.matricula}</strong>
             )}
           </p>
+
+          <a className="bv-prueba" href="/examenes-libres-y-resultados">
+            <strong className="bv-serif">{PROMEDIO_APROBACION} %</strong>
+            <span>de los inscritos aprobó sus Exámenes Libres (promedio 2023 a 2025). Ver cifras por año.</span>
+          </a>
 
           <div className="bv-cta-caja">
             <a className="bv-cta" href="#inscripcion">
