@@ -33,7 +33,7 @@ const FAQS_EXAMENES: readonly FaqItemGeo[] = [
   },
   {
     q: "¿Cuántos estudiantes de Barkley aprueban sus Exámenes Libres?",
-    a: "El promedio histórico de aprobación entre los inscritos en Barkley es de 92 % (92,2 % exacto en el trienio 2023-2025: 90,8 % en 2023, 92,4 % en 2024 y 93,5 % en 2025).",
+    a: "El promedio histórico de aprobación entre los inscritos en Barkley es de 92 % (92,2 % exacto en el trienio 2023-2025: 91,2 % en 2023, 92,1 % en 2024 y 93,4 % en 2025).",
   },
   {
     q: "¿Qué asignaturas evalúa el MINEDUC según el curso?",
