@@ -1,4 +1,4 @@
-import { Check } from "lucide-react";
+import { Check, Play } from "lucide-react";
 import type { EtapaContenido } from "./etapasLogradas";
 
 export type { EtapaContenido };
@@ -45,7 +45,9 @@ export function RutaContenido({ etapa, logradas, cambiar }: {
   );
 }
 
-export function InicioContenido({ objetivo, pregunta, empezar, leer, inicioEnVideo }: {
+export function InicioContenido({ objetivo, pregunta, empezar, leer, inicioEnVideo, portada, viene }: {
+  portada?: string;
+  viene?: readonly string[];
   objetivo: string;
   pregunta?: string;
   empezar: () => void;
@@ -53,9 +55,20 @@ export function InicioContenido({ objetivo, pregunta, empezar, leer, inicioEnVid
   inicioEnVideo: boolean;
 }) {
   return <section className="vx-aula-card space-y-3">
+    {portada && (
+      <button type="button" onClick={empezar} aria-label="Ver el video 1" className="group relative mx-auto block w-full max-w-xl overflow-hidden rounded-xl bg-black">
+        <video src={`${portada}#t=8`} preload="metadata" muted playsInline tabIndex={-1} aria-hidden="true" className="pointer-events-none aspect-video w-full object-cover" />
+        <span aria-hidden="true" className="absolute inset-0 grid place-items-center">
+          <span className="grid h-16 w-16 place-items-center rounded-full bg-white/95 text-[#1A312C] shadow-lg transition-transform group-hover:scale-105"><Play size={28} fill="currentColor" /></span>
+        </span>
+      </button>
+    )}
     <h2 className="vx-serif text-2xl">{pregunta || "¿Qué voy a aprender?"}</h2>
     <p>{objetivo}</p>
     <p>Estudia a tu ritmo. Después practica y comprueba lo que aprendiste.</p>
+    {viene && <ul aria-label="Lo que viene en este contenido" className="flex flex-wrap gap-2 text-sm">
+      {viene.map((v) => <li key={v} className="rounded-full border border-[var(--vx-line,#CADFD9)] px-3 py-1">{v}</li>)}
+    </ul>}
     <div className="flex flex-wrap gap-2">
       <button type="button" className="vx-aula-btn-primario" onClick={empezar}>
         {inicioEnVideo ? "Empezar con el video 1" : "Empezar con la guía"}

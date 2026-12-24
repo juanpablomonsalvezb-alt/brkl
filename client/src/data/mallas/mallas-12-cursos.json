@@ -2884,7 +2884,8 @@
           "titulo": "Desarrollar modelos que expliquen la relación entre la función de una célula y sus partes, considerando",
           "nucleoExamen": true,
           "estado": "listo",
-          "oaId": "cie-8b-oa2"
+          "oaId": "cie-8b-oa2",
+          "tituloCorto": "La célula, sus organelos y especialización"
         },
         {
           "oaCodigo": "OA 4",
@@ -2894,7 +2895,8 @@
           "titulo": "Crear modelos que expliquen que las plantas tienen estructuras especializadas para responder a estímulos",
           "nucleoExamen": true,
           "estado": "listo",
-          "oaId": "cie-8b-oa4"
+          "oaId": "cie-8b-oa4",
+          "tituloCorto": "Transporte, gases y respuestas en plantas"
         },
         {
           "oaCodigo": "OA 5",
@@ -2904,7 +2906,8 @@
           "titulo": "Explicar, basándose en evidencias, la interacción de sistemas del cuerpo humano organizados por",
           "nucleoExamen": true,
           "estado": "listo",
-          "oaId": "cie-8b-oa5"
+          "oaId": "cie-8b-oa5",
+          "tituloCorto": "Interacción de sistemas del cuerpo humano"
         },
         {
           "oaCodigo": "OA 7",
@@ -2914,7 +2917,8 @@
           "titulo": "Analizar y evaluar, basados en evidencias los factores que contribuyen a mantener un cuerpo saludable",
           "nucleoExamen": true,
           "estado": "listo",
-          "oaId": "cie-8b-oa7"
+          "oaId": "cie-8b-oa7",
+          "tituloCorto": "Alimentación, ejercicio y vida saludable"
         },
         {
           "oaCodigo": "OA 10",
@@ -2924,7 +2928,8 @@
           "titulo": "Analizar un circuito eléctrico domiciliario y comparar experimentalmente los circuitos eléctricos, en",
           "nucleoExamen": true,
           "estado": "listo",
-          "oaId": "cie-8b-oa10"
+          "oaId": "cie-8b-oa10",
+          "tituloCorto": "Circuitos domiciliarios, Ohm y eficiencia"
         },
         {
           "oaCodigo": "OA 11",
@@ -2934,7 +2939,8 @@
           "titulo": "Desarrollar modelos e investigaciones experimentales que expliquen el calor como un proceso de",
           "nucleoExamen": true,
           "estado": "listo",
-          "oaId": "cie-8b-oa11"
+          "oaId": "cie-8b-oa11",
+          "tituloCorto": "Calor, temperatura y transferencia térmica"
         },
         {
           "oaCodigo": "OA 12",
@@ -2944,7 +2950,8 @@
           "titulo": "Investigar y analizar cómo ha evolucionado el conocimiento de la constitución de la materia",
           "nucleoExamen": true,
           "estado": "listo",
-          "oaId": "cie-8b-oa12"
+          "oaId": "cie-8b-oa12",
+          "tituloCorto": "Evolución de los modelos atómicos"
         },
         {
           "oaCodigo": "OA 14",
@@ -2954,7 +2961,8 @@
           "titulo": "Usar la tabla periódica como un modelo para predecir",
           "nucleoExamen": true,
           "estado": "listo",
-          "oaId": "cie-8b-oa14"
+          "oaId": "cie-8b-oa14",
+          "tituloCorto": "Tabla periódica y enlaces químicos"
         }
       ]
     },
