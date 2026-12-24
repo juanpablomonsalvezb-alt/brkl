@@ -1,7 +1,8 @@
 import { useEffect, useRef, useState } from "react";
 import { AnimatePresence, motion, useReducedMotion, useScroll, useTransform } from "framer-motion";
 import { ArrowRight, ArrowUpRight, ArrowLeft, Menu, X, ChevronDown, CheckCircle2 } from "lucide-react";
-import { matriculaGratisVigente } from "../../../shared/precios";
+import { PRECIOS, matriculaGratisVigente } from "../../../shared/precios";
+import { PROMEDIO_APROBACION } from "./paginas-confianza/datos-examenes";
 import type { AccionPortada } from "./BarkleyPortada";
 import "./instituto.css";
 import BloqueValor from "./BloqueValor";
@@ -107,32 +108,20 @@ export function CabeceraInstituto({ruta}:{ruta:string}) {
   </>;
 }
 
-const historias=[
-  {titulo:<>El tiempo de<br/><em>aprender.</em></>,texto:"Tu hijo elige cuándo estudiar y puede repetir cada lección. Avanza cuando demuestra que comprendió, con el apoyo de un tutor desde 1.º básico hasta 4.º medio.",accion:"Probar la demo de Vórtice",href:"/vortice/demo",img:"/images/barkley-estudio.webp?v=2",seccion:"Nuestro modelo"},
-  {titulo:<>Dentro de<br/><em>una lección.</em></>,texto:"¿Por qué dos cuartos equivalen a un medio? Explora una actividad de Matemática y descubre qué ocurre cuando necesitas otro intento.",accion:"Probar la actividad",href:"/colegio#clase-barkley",img:"/images/metodologia-asincronica.webp",seccion:"Una clase"},
-  {titulo:<>Estudiar<br/><em>en familia.</em></>,texto:"Tu hijo estudia sin conectarse a una clase en vivo. Conoce qué apoyo necesita en casa y cómo seguir su avance por asignatura.",accion:"Orientación para familias",href:"/familias",img:"/images/barkley-apoyo-en-casa.webp",seccion:"Apoyo en casa"}
-];
-
 export function InicioInstituto({medir}:{medir:(evento:AccionPortada)=>void}){
-  const [indice,cambiar]=useState(0);
-  const h=historias[indice];
   const reducir = useReducedMotion();
   const heroRef = useRef<HTMLElement>(null);
   const { scrollYProgress: heroScroll } = useScroll({ target: heroRef, offset: ["start start", "end start"] });
   const heroImgY = useTransform(heroScroll, [0, 1], reducir ? ["0%", "0%"] : ["0%", "14%"]);
   const heroImgScale = useTransform(heroScroll, [0, 1], reducir ? [1, 1] : [1, 1.07]);
-  const heroCopyY = useTransform(heroScroll, [0, 1], reducir ? [0, 0] : [0, 48]);
-  const heroCopyOpacity = useTransform(heroScroll, [0, 0.85], reducir ? [1, 1] : [1, 0.35]);
 
   return <main className="bi-home">
-    <section ref={heroRef} className="bi-hero" aria-label="Conoce Barkley">
+    <section ref={heroRef} className="bi-hero bh-hero" aria-label="Conoce Barkley">
       <div className="bi-hero-media" aria-hidden="true">
         <AnimatePresence mode="sync" initial={false}>
           <motion.img
-            key={h.img}
             className="bi-imagen"
-            data-historia={indice}
-            src={h.img}
+            src="/images/barkley-estudio.webp?v=2"
             fetchPriority="high"
             alt=""
             style={{ y: heroImgY, scale: heroImgScale }}
@@ -143,29 +132,34 @@ export function InicioInstituto({medir}:{medir:(evento:AccionPortada)=>void}){
           />
         </AnimatePresence>
       </div>
-      <motion.div className="bi-wrap bi-historia" style={{ y: heroCopyY, opacity: heroCopyOpacity }}>
-        <div aria-live="polite" key={indice}>
+      <div className="bi-wrap bh">
+        <div className="bh-texto">
           <h1>
-            <span className="bi-label">Colegio online 100 % asincrónico en Chile · Sin clases en vivo</span>
-            {h.titulo}
+            <span className="bi-label">Colegio online 100 % asincrónico en Chile</span>
+            El tiempo de<br/><em>aprender.</em>
           </h1>
-          <p>{h.texto}</p>
+          <p>De 1.º básico a 4.º medio. Tu hijo estudia a su hora, avanza cuando comprende y un tutor corrige su trabajo.</p>
           <div className="bi-hero-ctas">
             <a className="bi-cta" href="#inscripcion">Postular Admisión 2027 <ArrowRight/></a>
-            <a className="bi-cta-sec" href={h.href} onClick={()=>{if(indice===1)medir("explora_clase")}}>{h.accion} <ArrowUpRight size={17}/></a>
+            <a className="bi-cta-sec" href="/vortice/demo">Probar la demo <ArrowUpRight size={17}/></a>
           </div>
           <p className="bi-hero-trust">
             <CheckCircle2 size={15} aria-hidden="true" />
             <span>{matriculaGratisVigente() ? "Sin pago hoy · Matrícula $0 hasta el 31 dic · Te responde un asesor" : "Sin pago hoy · Pago anual desde febrero o cuotas desde marzo 2027 · Te responde un asesor"}</span>
           </p>
         </div>
-        <div className="bi-controles">
-          <span>0{indice+1} &nbsp; / &nbsp; 03</span>
-          <button aria-label="Historia anterior" onClick={()=>cambiar((indice+2)%3)}><ArrowLeft/></button>
-          <button aria-label="Historia siguiente" onClick={()=>cambiar((indice+1)%3)}><ArrowRight/></button>
-        </div>
-      </motion.div>
-      <div className="bi-wrap bi-tabs">{historias.map((item,i)=><button key={item.href} aria-pressed={i===indice} onClick={()=>cambiar(i)}><span>0{i+1}</span>{item.seccion}</button>)}</div>
+        <a className="bh-aula" href="/vortice/demo">
+          {reducir ? <img src="/videos/metodo/vortice.webp" alt="Aula Vórtice en una tableta" width={864} height={864} />
+            : <video src="/videos/metodo/vortice.mp4" poster="/videos/metodo/vortice.webp" autoPlay muted loop playsInline preload="metadata" width={864} height={864} aria-label="Aula Vórtice en una tableta" />}
+          <span>Así estudia en Vórtice, nuestra aula <ArrowUpRight size={17} aria-hidden="true" /></span>
+        </a>
+      </div>
+      <ul className="bi-wrap bh-cifras">
+        <li><a href="/examenes-libres-y-resultados"><b>{PROMEDIO_APROBACION} %</b>aprobó sus Exámenes Libres (2023 a 2025)</a></li>
+        <li><b>12 cursos</b>de 1.º básico a 4.º medio</li>
+        <li><b>0</b>clases en vivo: estudia cuando puede</li>
+        <li><a href="#precio"><b>{PRECIOS.escolar}</b>al mes, de marzo a septiembre</a></li>
+      </ul>
     </section>
 
     {/* Hoja arena que sube cubriendo el hero con galería fotográfica real de las 3 etapas */}
