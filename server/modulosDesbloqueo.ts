@@ -8,19 +8,7 @@ import { z } from "zod";
 import * as schema from "@shared/schema";
 import { obtenerLeccionAulaDesdeDb, obtenerLeccionesAulaDesdeDb } from "./aulaUniversalDb";
 import { obtenerLeccionPrivadaPorOa } from "./aulaUniversalCatalogo";
-import { buscarClave5bServidor } from "./claves5bServidor";
-import { buscarClave6bServidor } from "./claves6bServidor";
-import { buscarClave4bServidor } from "./claves4bServidor";
-import { buscarClave3bServidor } from "./claves3bServidor";
-import { buscarClaveInglesServidor } from "./catalogoIngles1a4";
-import { buscarClave7bServidor } from "./claves7bServidor";
-import { buscarClave8bServidor } from "./claves8bServidor";
-import { buscarClave1mServidor } from "./claves1mServidor";
-import { buscarClave2mServidor } from "./claves2mServidor";
-import { buscarClave3mServidor } from "./claves3mServidor";
-import { buscarClave4mServidor } from "./claves4mServidor";
-import { buscarClave2bServidor } from "./claves2bServidor";
-import { buscarClave1bServidor } from "./claves1bServidor";
+import { buscarClaveServidor } from "./clavesServidor";
 
 export const evaluarPruebaModuloSchema = z.object({
   levelSubjectId: z.string().min(1),
@@ -80,8 +68,8 @@ export async function resolverRespuestaCorrecta(
     if (ej?.respuestaCorrecta) return ej.respuestaCorrecta;
   }
 
-  const clave5b = buscarClave5bServidor(preguntaId) ?? buscarClave6bServidor(preguntaId) ?? buscarClave4bServidor(preguntaId) ?? buscarClave3bServidor(preguntaId) ?? buscarClave7bServidor(preguntaId) ?? buscarClave8bServidor(preguntaId) ?? buscarClave1mServidor(preguntaId) ?? buscarClave2mServidor(preguntaId) ?? buscarClave3mServidor(preguntaId) ?? buscarClave4mServidor(preguntaId) ?? buscarClave2bServidor(preguntaId) ?? buscarClave1bServidor(preguntaId) ?? buscarClaveInglesServidor(preguntaId);
-  if (clave5b) return clave5b.correcta;
+  const clave = buscarClaveServidor(preguntaId);
+  if (clave) return clave.correcta;
 
   const qRes = await client.execute({
     sql: `SELECT correct_option_id

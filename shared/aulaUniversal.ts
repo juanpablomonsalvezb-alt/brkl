@@ -42,7 +42,7 @@ export const procesoRespuestasSchema = z.object({
 }).strict();
 
 export const practicaAulaRespuestaSchema = z.object({
-  preguntaId: z.string().trim().min(1).max(64),
+  preguntaId: z.string().trim().min(1).max(96),
   opcionId: z.string().trim().min(1).max(16),
   usoPista: z.boolean().default(false),
   clientSubmissionId: z.string().trim().min(1).max(128).optional(),

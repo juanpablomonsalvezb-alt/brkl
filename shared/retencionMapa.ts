@@ -8,11 +8,11 @@ export const INTERVALOS_RETENCION_DIAS = [3, 7, 14, 30] as const;
 export const MAX_COMPROBACIONES_RETENCION = 3;
 
 export const registrarRetencionInputSchema = z.object({
-  oaId: z.string().trim().min(1).max(32),
-  preguntaId: z.string().trim().min(1).max(80),
+  oaId: z.string().trim().min(1).max(64),
+  preguntaId: z.string().trim().min(1).max(96),
   opcionId: z.string().trim().min(1).max(32),
   clientSubmissionId: z.string().trim().min(1).max(120),
-  dominioId: z.string().trim().min(1).max(80).optional(),
+  dominioId: z.string().trim().min(1).max(96).optional(),
 }).strict();
 
 export type RegistrarRetencionInput = z.infer<typeof registrarRetencionInputSchema>;

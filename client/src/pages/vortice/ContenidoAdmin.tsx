@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
 import { Link } from "wouter";
-import { TIPO_ARCHIVO_PREGUNTAS, type AsignaturaContenido, type RevisionPreguntas } from "@shared/contenido";
+import { TIPO_ARCHIVO_PREGUNTAS, type AsignaturaContenido, type ResultadoMapa, type RevisionPreguntas } from "@shared/contenido";
 import "./vortice-editorial.css";
 
 const API = "/api/admin/contenido";
@@ -16,6 +16,7 @@ const EJEMPLO = JSON.stringify({
     respuestaCorrecta: "B", explicacion: "Signos distintos dan un producto negativo.",
     fuenteMineduc: "Texto del estudiante, página de ejemplo",
   }],
+  prerrequisitos: [{ leccion: "mat-8b-oa2", requiere: ["mat-8b-oa1"], motivo: "Explica por qué la primera es base de la segunda" }],
 }, null, 2);
 
 export default function ContenidoAdmin() {
@@ -49,6 +50,29 @@ export default function ContenidoAdmin() {
     } finally {
       setOcupado(false);
     }
+  };
+
+  const [avance, setAvance] = useState<string | null>(null);
+  const [fallas, setFallas] = useState<string[]>([]);
+  const sinMapa = (estado.data ?? []).filter((f) => f.enMapa < f.lecciones);
+
+  // De a una asignatura: si una falla, las demás siguen y se puede repetir sin duplicar.
+  const activarMapas = async () => {
+    // Con todo conectado, repasar las asignaturas pone al día las preguntas de lecciones corregidas.
+    const pendientes = sinMapa.length ? sinMapa : estado.data ?? [];
+    const errores: string[] = [];
+    setFallas([]);
+    for (const [i, f] of pendientes.entries()) {
+      setAvance(`${i + 1} de ${pendientes.length}: ${f.nombreAsignatura}, ${f.nombreCurso}`);
+      const r: ResultadoMapa | null = await fetch(`${API}/mapa`, {
+        method: "POST", credentials: "include", headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ curso: f.curso, asignatura: f.asignatura }),
+      }).then((res) => res.json()).catch(() => null);
+      if (!r?.ok) errores.push(`${f.nombreAsignatura}, ${f.nombreCurso}: ${r?.errores?.join(" ") ?? "no se pudo conectar."}`);
+    }
+    setFallas(errores);
+    setAvance(null);
+    await cache.invalidateQueries({ queryKey: [API] });
   };
 
   if (estado.isError) {
@@ -102,15 +126,32 @@ export default function ContenidoAdmin() {
                 <p>
                   {revision.publicado ? "Publicado" : "Archivo correcto"}: {revision.asignatura}, {revision.curso}.{" "}
                   {revision.nuevas} preguntas nuevas en {revision.temas} temas
+                  {revision.dependencias > 0 && `; cambian las dependencias de ${revision.dependencias} ${revision.dependencias === 1 ? "lección" : "lecciones"}`}
                   {revision.repetidas > 0 && `; ${revision.repetidas} ya estaban cargadas y no cambian`}.
                 </p>
-                {!revision.publicado && revision.nuevas > 0 && (
-                  <button type="button" className="vx-btn-primary" onClick={() => enviar(texto, true)}>Publicar preguntas</button>
+                {!revision.publicado && (revision.nuevas > 0 || revision.dependencias > 0) && (
+                  <button type="button" className="vx-btn-primary" onClick={() => enviar(texto, true)}>Publicar</button>
                 )}
               </>
             )}
           </div>
         </section>
+
+        {filas.length > 0 && (
+          <section aria-labelledby="mapas" className="vx-card space-y-4">
+            <h2 id="mapas" className="text-xl">Mapa «Lo que sé»</h2>
+            <p>
+              {sinMapa.length === 0
+                ? "Todas las lecciones están conectadas. Si corriges una pregunta de una lección, actualiza los mapas."
+                : `${sinMapa.length === 1 ? "Una asignatura tiene" : `${sinMapa.length} asignaturas tienen`} lecciones fuera del mapa: sus respuestas se corrigen, pero no muestran al estudiante lo que ya domina. Se conectan con las preguntas que cada lección ya trae.`}
+            </p>
+            <button type="button" className="vx-btn-primary" disabled={!!avance} onClick={activarMapas}>{sinMapa.length ? "Activar mapas" : "Actualizar mapas"}</button>
+            <div aria-live="polite">
+              {avance && <p>Conectando {avance}. No cierres esta página.</p>}
+              {fallas.length > 0 && <ul role="alert" className="list-disc pl-5">{fallas.map((e) => <li key={e}>{e}</li>)}</ul>}
+            </div>
+          </section>
+        )}
 
         <section aria-labelledby="estado" className="space-y-3">
           <h2 id="estado" className="text-xl">Estado por curso</h2>
@@ -118,7 +159,7 @@ export default function ContenidoAdmin() {
             <div className="overflow-x-auto" tabIndex={0} role="region" aria-labelledby="estado">
               <table className="w-full text-left">
                 <thead>
-                  <tr>{["Curso", "Asignatura", "Lecciones", "Con video", "Con podcast", "Con infografía", "Preguntas", "Con 10 o más"].map((t) => <th key={t} scope="col" className="p-2 border-b border-(--vx-line)">{t}</th>)}</tr>
+                  <tr>{["Curso", "Asignatura", "Lecciones", "Con video", "Con podcast", "Con infografía", "En el mapa", "Preguntas", "Con 10 o más"].map((t) => <th key={t} scope="col" className="p-2 border-b border-(--vx-line)">{t}</th>)}</tr>
                 </thead>
                 <tbody>
                   {filas.map((f) => (
@@ -129,6 +170,7 @@ export default function ContenidoAdmin() {
                       <td className={`p-2 ${faltan(f.video, f.lecciones)}`}>{f.video}</td>
                       <td className={`p-2 ${faltan(f.podcast, f.lecciones)}`}>{f.podcast}</td>
                       <td className={`p-2 ${faltan(f.infografia, f.lecciones)}`}>{f.infografia}</td>
+                      <td className={`p-2 ${faltan(f.enMapa, f.lecciones)}`}>{f.enMapa}</td>
                       <td className="p-2">{f.preguntas}</td>
                       <td className={`p-2 ${faltan(f.conDiez, f.lecciones)}`}>{f.conDiez}</td>
                     </tr>

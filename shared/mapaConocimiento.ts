@@ -44,8 +44,8 @@ export const PRERREQUISITOS_PILOTO_MAT5_U3: ReadonlyArray<{
 ] as const;
 
 export const registrarPracticaInputSchema = z.object({
-  oaId: z.string().trim().min(1).max(32),
-  preguntaId: z.string().trim().min(1).max(64),
+  oaId: z.string().trim().min(1).max(64),
+  preguntaId: z.string().trim().min(1).max(96),
   opcionId: z.string().trim().min(1).max(32),
   usoPista: z.boolean(),
   clientSubmissionId: z.string().trim().min(4).max(120),
@@ -53,8 +53,12 @@ export const registrarPracticaInputSchema = z.object({
 
 export type RegistrarPracticaInput = z.infer<typeof registrarPracticaInputSchema>;
 
-/** Normaliza códigos como `MAT5U3-OA07` o `COD-d-piloto-oa7` al identificador de OA (`oa7`). */
+/**
+ * Identificador de la lección a partir del código del contenido. Los cursos usan el identificador completo
+ * (`mat-8b-oa1`, siempre en minúsculas); el piloto usa códigos como `MAT5U3-OA07`, que equivalen a `oa7`.
+ */
 export function oaIdDesdeCodigo(code: string): string {
+  if (/^[a-z0-9]+(-[a-z0-9]+)+$/.test(code)) return code;
   const m = /OA0?(\d+)$/i.exec(code.trim());
   return m ? `oa${Number(m[1])}` : code.trim().toLowerCase();
 }
@@ -78,6 +82,8 @@ export interface NodoEntradaMapa {
   motivo: Motivo | null;
   /** D1 (M-R04): verdadero cuando el estudiante ya tiene acierto autónomo hoy o saltó con «Ya lo sé», pendiente de confirmación en otro día calendario. */
   pendienteOtroDia?: boolean;
+  /** Posición de la lección en el curso. Sin ella, el desempate es por código. */
+  orden?: number;
 }
 
 export interface AristaMapa {
@@ -139,9 +145,11 @@ export function calcularFronteras(
   aristas: readonly AristaMapa[],
 ): MapaFronterasResultado {
   const porId = new Map(nodosEntrada.map((n) => [n.itemId, n]));
+  // `validarGrafo` desempata por código: se antepone la posición en el curso para seguir su orden.
+  const clave = (n: NodoEntradaMapa) => `${String(n.orden ?? 0).padStart(7, "0")}|${n.code}`;
   const gVal = validarGrafo(
     {
-      nodos: nodosEntrada.map((n) => ({ itemId: n.itemId, code: n.code })),
+      nodos: nodosEntrada.map((n) => ({ itemId: n.itemId, code: clave(n) })),
       aristas: aristas.map((a) => ({
         itemId: a.itemId,
         prerequisiteItemId: a.prerequisiteItemId,
@@ -154,8 +162,8 @@ export function calcularFronteras(
   );
   const ordenCodigos = gVal.ok
     ? gVal.orden
-    : [...nodosEntrada].sort(porCodigoAsc).map((n) => n.itemId);
-  const idPorCodigo = new Map(nodosEntrada.map((n) => [n.code, n.itemId]));
+    : [...nodosEntrada].sort((a, b) => (clave(a) < clave(b) ? -1 : 1)).map((n) => n.itemId);
+  const idPorCodigo = new Map(nodosEntrada.map((n) => [clave(n), n.itemId]));
   const ordenTopologico = gVal.ok
     ? ordenCodigos.map((cod) => idPorCodigo.get(cod)!).filter(Boolean)
     : ordenCodigos;
@@ -368,7 +376,9 @@ export function recomendarSiguienteContenido(
       .filter((x): x is string => Boolean(x));
     const motivo = bases.length
       ? `Te sugerimos ${listo.nombre} porque ya dominas ${bases.join(" y ")}.`
-      : `Te sugerimos empezar por ${listo.nombre}, que es la base de este módulo.`;
+      : mapa.aristas.some((a) => a.prerequisiteItemId === listo.itemId)
+        ? `Te sugerimos empezar por ${listo.nombre}, que es la base de este módulo.`
+        : `Te sugerimos ${listo.nombre}: es lo que sigue en tu curso.`;
     return {
       itemId: listo.itemId,
       code: listo.code,

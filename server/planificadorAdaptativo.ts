@@ -51,6 +51,7 @@ import {
 import { resolveCalendarConfig } from "./calendarConfig";
 import { getBrujulaBlocks, getBrujulaPreferences } from "./brujula";
 import { cargarContinuacionesPendientes, loadVorticeInput } from "./vortice";
+import { listarDominiosConocimientoParaUsuario } from "./aulaUniversalDb";
 import { cargarMapaConocimiento } from "./mapaConocimiento";
 
 type Db = LibSQLDatabase<typeof schema>;
@@ -520,10 +521,16 @@ async function construirContextoPlanificador(
   // Consultar capa de conocimiento/retención vía API pública (`cargarMapaConocimiento`, respeta AC1).
   const retencionPendiente: RetencionPendienteInput[] = [];
   const confirmacionOtroDia: OaConfirmacionOtroDia[] = [];
-  const subjectMat = input.find((s) => s.deliveryMode === "aula_universal");
-  if (subjectMat && (await tablaExiste(db, "knowledge_domain_versions"))) {
+  const conMapa = input.filter((s) => s.deliveryMode === "aula_universal");
+  const dominios = conMapa.length && (await tablaExiste(db, "knowledge_domain_versions"))
+    ? await listarDominiosConocimientoParaUsuario(db, client, userId)
+    : [];
+  for (const { dominioId, levelSubjectId } of dominios) {
+    const subjectMat = conMapa.find((s) => s.levelSubjectId === levelSubjectId);
+    if (!subjectMat) continue;
     const mapa = await cargarMapaConocimiento(client, {
       estudianteId: userId,
+      dominioId,
       ahora: Math.floor(now.getTime() / 1000),
     });
     if (mapa.disponible) {

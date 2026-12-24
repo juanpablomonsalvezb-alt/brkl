@@ -5,6 +5,7 @@ import { eq } from "drizzle-orm";
 import type { Client } from "@libsql/client";
 import type { LibSQLDatabase } from "drizzle-orm/libsql";
 import * as schema from "@shared/schema";
+import { SIN_PREGUNTAS_DE_LECCION } from "./bancoPracticaPiloto";
 import { userProfiles } from "@shared/schema";
 import {
   decodificarPreguntaDesdeBd,
@@ -68,7 +69,7 @@ export async function listarEnsayosDisponibles(
       sql: `SELECT COUNT(*) AS total
             FROM question_versions qv
             INNER JOIN knowledge_items ki ON ki.id = qv.item_id
-            WHERE ki.domain_id = ? AND qv.bank = 'practica' AND qv.status = 'aprobada'
+            WHERE ki.domain_id = ? AND qv.bank = 'practica' AND qv.status = 'aprobada' AND qv.${SIN_PREGUNTAS_DE_LECCION}
               AND NOT EXISTS (SELECT 1 FROM question_voids v WHERE v.question_version_id = qv.id)`,
       args: [dom.dominioId],
     });
@@ -121,7 +122,7 @@ export async function iniciarSimuladorExamen(
           INNER JOIN knowledge_domain_versions dv ON dv.domain_id = ki.domain_id AND dv.status = 'publicada'
           LEFT JOIN knowledge_item_versions kiv ON kiv.item_id = ki.id AND kiv.domain_version_id = dv.id
           LEFT JOIN universal_lessons ul ON ul.knowledge_item_id = ki.id
-          WHERE ki.domain_id = ? AND qv.bank = 'practica' AND qv.status = 'aprobada'
+          WHERE ki.domain_id = ? AND qv.bank = 'practica' AND qv.status = 'aprobada' AND qv.${SIN_PREGUNTAS_DE_LECCION}
             AND NOT EXISTS (SELECT 1 FROM question_voids v WHERE v.question_version_id = qv.id)
           ORDER BY random()`, // cada ensayo trae otra selección
     args: [dominioId],
@@ -210,7 +211,7 @@ export async function corregirSimuladorExamen(
           INNER JOIN knowledge_domain_versions dv ON dv.domain_id = ki.domain_id AND dv.status = 'publicada'
           LEFT JOIN knowledge_item_versions kiv ON kiv.item_id = ki.id AND kiv.domain_version_id = dv.id
           LEFT JOIN universal_lessons ul ON ul.knowledge_item_id = ki.id
-          WHERE ki.domain_id = ? AND qv.bank = 'practica' AND qv.status = 'aprobada'
+          WHERE ki.domain_id = ? AND qv.bank = 'practica' AND qv.status = 'aprobada' AND qv.${SIN_PREGUNTAS_DE_LECCION}
             AND NOT EXISTS (SELECT 1 FROM question_voids v WHERE v.question_version_id = qv.id)
             AND qv.id IN (${placeholders})`,
     args: [params.dominioId, ...params.preguntaIds],

@@ -17,6 +17,7 @@ Sirve para no releer lo que no cambió: `git diff --stat <commit> -- <rutas del 
 | interfaz | `client/src/pages/vortice/`, `client/src/components/vortice/`, `CoursePlayer.tsx`, `AcademicCopilot.tsx` | `819764b` (2026-11-26) | visto en pantalla con datos simulados; ver límites en `areas/interfaz.md` |
 
 ## Registro reciente
+- 2026-12-24: mapa «Lo que sé» en todos los cursos. Las respuestas del Aula se registran en la asignatura de su lección, el acceso usa la matrícula activa y no la de Matemática 5.º, y `/vortice/contenido` activa los mapas y recibe dependencias entre lecciones. Chequeo `mapa-todos-los-cursos`.
 - 2026-12-23: nota mensual del tutor a cada familia (bandeja `/tutor`, lectura en `/familia`), vínculo de apoderado por correo solo para administración; tabla aditiva `notas_familia` creada al primer uso. Chequeo `notas-familia`.
 - 2026-12-23: tablero y carga de contenido en `/vortice/contenido`, ensayos con nota estimada y avisos desde el 2027-03-01 (PR 184; ver `CARGA_CONTENIDOS.md`).
 - 2026-12-23: entrega escrita con corrección del tutor y segunda versión (ver [tutoría](areas/tutoria-atencion.md)). Chat de ventas: datos oficiales corregidos, segundo modelo y respuestas de respaldo, registro solo con correo escrito por la persona. Chequeos `entrega-corregida` y `chat-ventas`.

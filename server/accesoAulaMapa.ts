@@ -35,8 +35,7 @@ async function tieneMatriculaPilotoMat5(db: Db, userId: string): Promise<boolean
   return rows.length > 0;
 }
 
-async function tieneAlgunaMatriculaDemoPreview(db: Db, userId: string): Promise<boolean> {
-  if (process.env.VERCEL_ENV !== "preview" || userId !== "ficticio-estudiante") return false;
+async function tieneAlgunaMatricula(db: Db, userId: string): Promise<boolean> {
   const [alguna] = await db
     .select({ id: enrollments.id })
     .from(enrollments)
@@ -45,9 +44,16 @@ async function tieneAlgunaMatriculaDemoPreview(db: Db, userId: string): Promise<
   return Boolean(alguna);
 }
 
+async function tieneAlgunaMatriculaDemoPreview(db: Db, userId: string): Promise<boolean> {
+  if (process.env.VERCEL_ENV !== "preview" || userId !== "ficticio-estudiante") return false;
+  return tieneAlgunaMatricula(db, userId);
+}
+
 /**
  * Exige rol `student` en `user_profiles` y matrícula activa en la asignatura asociada al dominio
  * o a `levelSubjectId` (con fallback a Matemática 5.º Básico para el Aula Universal del piloto).
+ * `cualquierAsignatura`: basta una matrícula activa. Solo para rutas que devuelven datos propios del
+ * estudiante o filtran ellas mismas por sus asignaturas.
  */
 export async function verificarAccesoEstudiantePiloto(
   db: Db,
@@ -55,6 +61,7 @@ export async function verificarAccesoEstudiantePiloto(
   userId: string,
   dominioId?: string,
   levelSubjectId?: string,
+  opts: { cualquierAsignatura?: boolean } = {},
 ): Promise<AccesoEstudianteRes> {
   const [perfil] = await db
     .select({ role: userProfiles.role })
@@ -103,6 +110,8 @@ export async function verificarAccesoEstudiantePiloto(
       }
     }
   }
+
+  if (opts.cualquierAsignatura && !dominioId && (await tieneAlgunaMatricula(db, userId))) return { ok: true };
 
   if (!(await tieneMatriculaPilotoMat5(db, userId))) {
     if (await tieneAlgunaMatriculaDemoPreview(db, userId)) return { ok: true };

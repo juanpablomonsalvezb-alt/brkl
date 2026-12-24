@@ -6,3 +6,10 @@
 ## Multimedia MINEDUC
 
 El publicador actualiza los videos, el podcast y las infografías de cada contenido en una sola escritura. El Aula usa las listas de recursos y la orientación del video a partir del payload. Las páginas fuente quedan guardadas en los apoyos. [Flujo operativo](../piloto/flujo-multimedia.txt).
+
+## Mapa en todos los cursos (2026-12-24)
+- `server/contenido.ts` `activarMapa`: publica el dominio `d-<curso>-<asignatura>` con las preguntas propias de cada lección (práctica y Comprueba). El diagnóstico se excluye: la prueba final lo usa como pregunta nueva.
+- Esas preguntas (`FAMILIA_DE_LECCION`) no cuentan para autonomía, ensayos ni el tablero de preguntas cargadas.
+- El dominio se resuelve desde la lección (`dominioDeLeccion`). Lección sin mapa: la respuesta se corrige y no se registra.
+- Lecciones nuevas y dependencias publican otra versión del dominio, con continuidad `compatible`.
+- Acceso sin asignatura indicada: basta una matrícula activa, y solo en rutas que devuelven datos propios.
