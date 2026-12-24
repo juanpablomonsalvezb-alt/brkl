@@ -58,7 +58,8 @@ export default function ContenidoAdmin() {
 
   // De a una asignatura: si una falla, las demás siguen y se puede repetir sin duplicar.
   const activarMapas = async () => {
-    const pendientes = sinMapa;
+    // Con todo conectado, repasar las asignaturas pone al día las preguntas de lecciones corregidas.
+    const pendientes = sinMapa.length ? sinMapa : estado.data ?? [];
     const errores: string[] = [];
     setFallas([]);
     for (const [i, f] of pendientes.entries()) {
@@ -125,7 +126,7 @@ export default function ContenidoAdmin() {
                 <p>
                   {revision.publicado ? "Publicado" : "Archivo correcto"}: {revision.asignatura}, {revision.curso}.{" "}
                   {revision.nuevas} preguntas nuevas en {revision.temas} temas
-                  {revision.dependencias > 0 && ` y ${revision.dependencias} dependencias entre lecciones`}
+                  {revision.dependencias > 0 && `; cambian las dependencias de ${revision.dependencias} ${revision.dependencias === 1 ? "lección" : "lecciones"}`}
                   {revision.repetidas > 0 && `; ${revision.repetidas} ya estaban cargadas y no cambian`}.
                 </p>
                 {!revision.publicado && (revision.nuevas > 0 || revision.dependencias > 0) && (
@@ -136,14 +137,15 @@ export default function ContenidoAdmin() {
           </div>
         </section>
 
-        {estado.data && (sinMapa.length > 0 || avance || fallas.length > 0) && (
+        {filas.length > 0 && (
           <section aria-labelledby="mapas" className="vx-card space-y-4">
             <h2 id="mapas" className="text-xl">Mapa «Lo que sé»</h2>
             <p>
-              {sinMapa.length === 1 ? "Una asignatura tiene" : `${sinMapa.length} asignaturas tienen`} lecciones fuera del mapa: sus
-              respuestas se corrigen, pero no muestran al estudiante lo que ya domina. Se conectan con las preguntas que cada lección ya trae.
+              {sinMapa.length === 0
+                ? "Todas las lecciones están conectadas. Si corriges una pregunta de una lección, actualiza los mapas."
+                : `${sinMapa.length === 1 ? "Una asignatura tiene" : `${sinMapa.length} asignaturas tienen`} lecciones fuera del mapa: sus respuestas se corrigen, pero no muestran al estudiante lo que ya domina. Se conectan con las preguntas que cada lección ya trae.`}
             </p>
-            <button type="button" className="vx-btn-primary" disabled={!!avance || !sinMapa.length} onClick={activarMapas}>Activar mapas</button>
+            <button type="button" className="vx-btn-primary" disabled={!!avance} onClick={activarMapas}>{sinMapa.length ? "Activar mapas" : "Actualizar mapas"}</button>
             <div aria-live="polite">
               {avance && <p>Conectando {avance}. No cierres esta página.</p>}
               {fallas.length > 0 && <ul role="alert" className="list-disc pl-5">{fallas.map((e) => <li key={e}>{e}</li>)}</ul>}

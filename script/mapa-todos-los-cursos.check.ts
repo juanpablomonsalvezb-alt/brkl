@@ -50,6 +50,7 @@ async function main() {
   for (const [archivo, fn] of Object.values(SIEMBRAS)) await (await import(`../server/${archivo}`))[fn](client);
   const ingles = await import("../server/catalogoIngles1a4");
   await ingles.sembrarIngles1a4Sql(client);
+  await (await import("../server/aulaUniversalDb")).sembrarLeccionesAulaUniversalSql(client); // piloto, sin su dominio
 
   // 1. Activar conecta cada lección de cada curso con sus cinco preguntas, y repetir no duplica.
   const antes = await estadoContenido(client);
@@ -146,6 +147,19 @@ async function main() {
   await pedir("e8", `/vortice/aula/lecciones/${a}/practica`, { preguntaId: p2.id, opcionId: buscarClaveServidor(p2.id)!.correcta, usoPista: false, clientSubmissionId: "envio-2" });
   assert.equal(Number((await client.execute(`SELECT COUNT(*) AS n FROM practice_answers WHERE student_id = 'e8' AND question_version_id = '${p2.id}'`)).rows[0].n), 1);
 
+  // Corregir una pregunta de la lección y reactivar: el mapa usa la versión nueva, sin duplicar al repetir.
+  const fijar = async (f: (p: any) => void) => {
+    const r = (await client.execute({ sql: "SELECT payload_json FROM universal_lessons WHERE oa_id = ?", args: [a] })).rows[0];
+    const payload = JSON.parse(String(r.payload_json)); f(payload.ejerciciosPractica[0]);
+    await client.execute({ sql: "UPDATE universal_lessons SET payload_json = ? WHERE oa_id = ?", args: [JSON.stringify(payload), a] });
+  };
+  await fijar((p) => { p.enunciado = "Enunciado corregido de la lección"; });
+  for (let i = 0; i < 2; i++) assert.ok((await activarMapa(client, "8b", "matematica", "adm")).ok);
+  const versiones = (await client.execute(`SELECT id, status FROM question_versions WHERE id = '${p1.id}' OR id LIKE '${p1.id}~%' ORDER BY version`)).rows;
+  assert.deepEqual(versiones.map((v) => [v.id, v.status]), [[p1.id, "retirada"], [`${p1.id}~2`, "aprobada"]]);
+  await pedir("e8", `/vortice/aula/lecciones/${a}/practica`, { preguntaId: p1.id, opcionId: buscarClaveServidor(p1.id)!.correcta, usoPista: false, clientSubmissionId: "envio-3" });
+  assert.equal(Number((await client.execute(`SELECT COUNT(*) AS n FROM practice_answers WHERE student_id = 'e8' AND question_version_id = '${p1.id}~2'`)).rows[0].n), 1);
+
   // 5. Una lección agregada después entra al mapa al activarlo de nuevo, sin perder dependencias.
   const fila = (await client.execute({ sql: "SELECT payload_json FROM universal_lessons WHERE oa_id = ?", args: [a] })).rows[0];
   await client.execute({ sql: "INSERT INTO universal_lessons (id, oa_id, level_subject_id, version, sort_order, payload_json, updated_at) VALUES ('ul-nueva', 'mat-8b-oa99', '8b-matematica', 1, 99, ?, 0)", args: [String(fila.payload_json).replaceAll(a, "mat-8b-oa99")] });
@@ -155,6 +169,10 @@ async function main() {
   assert.equal(final.nodos.length, lecciones.length + 1);
   assert.equal(final.aristas.length, 1);
   assert.equal(final.nodos.find((n) => n.oaId === l2.oaId)!.etiqueta, "Lo reforzamos");
+  // Quitar una dependencia también es un cambio publicable.
+  const quitar = await cargarPreguntas(client, archivo([{ leccion: d, requiere: [], motivo: "Ya no depende" }]), true, "adm");
+  assert.ok(quitar.ok && quitar.dependencias === 1);
+  assert.equal((await pedir("e8", MAPA)).json.aristas.length, 0);
   await new Promise<void>((r) => server.close(() => r()));
   console.log(`mapa-todos-los-cursos: ok (${antes.length} asignaturas, ${total} preguntas)`);
 }

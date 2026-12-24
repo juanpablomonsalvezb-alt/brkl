@@ -15,6 +15,7 @@ Desde la semana del 11 de enero de 2027. Qué va en cada lugar y cómo entra. El
 
 1. Lecciones de la asignatura y botón «Activar mapas» en `/vortice/contenido`: conecta sus preguntas de práctica
    y de Comprueba con «Lo que sé». Si después se agregan lecciones, se pulsa de nuevo; la evidencia se conserva.
+   También se pulsa («Actualizar mapas») tras corregir una pregunta de una lección: el mapa guarda su propia copia.
 2. Preguntas. Con 10 de alternativas en un tema se activa su práctica de autonomía. Con una o más hay ensayo.
 3. Multimedia, en cualquier momento.
 

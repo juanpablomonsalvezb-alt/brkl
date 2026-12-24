@@ -8,6 +8,7 @@ import type { LeccionUniversalPublica } from "../shared/aulaUniversal";
 import type { AsignaturaContenido, ResultadoMapa, RevisionPreguntas } from "../shared/contenido";
 import { validarGrafo } from "../shared/grafo";
 import { FAMILIA_DE_LECCION, SIN_PREGUNTAS_DE_LECCION } from "./bancoPracticaPiloto";
+import { obtenerLeccionPrivadaPorOa } from "./aulaUniversalCatalogo";
 import { cambiarEstado, crearVersionDominio, versionPublicada } from "./catalogo";
 import { buscarClaveServidor } from "./clavesServidor";
 import { cargarRepositorioAsignatura } from "./cargarRepositorioEjercicios";
@@ -145,6 +146,37 @@ async function publicarVersion(c: Client, t: Temario, aristas: Dependencia[], ad
   for (const estado of ["en_revision", "validada", "publicada"] as const) await cambiarEstado(c, version, estado, adminId, ahora);
 }
 
+type EjercicioLeccion = { id: string; enunciado: string; alternativas: readonly { id: string; texto: string }[]; respuestaCorrecta: string; explicacion: string };
+
+/**
+ * Una pregunta aprobada no se edita: si la lección cambió, se retira la versión vigente y se publica otra
+ * (`<id>~<n>`). Sin esto el mapa seguiría corrigiendo con la clave antigua.
+ */
+async function renovarPreguntas(c: Client, dominioId: string, ejercicios: EjercicioLeccion[], adminId: string): Promise<void> {
+  const { rows } = await c.execute({
+    sql: `SELECT q.id, q.family_id, q.item_id, q.version, q.stem, q.options_json, q.correct_option_id, q.explanation
+          FROM question_versions q JOIN knowledge_items k ON k.id = q.item_id
+          WHERE k.domain_id = ? AND q.status = 'aprobada' AND q.family_id LIKE '%-${FAMILIA_DE_LECCION}-%'`,
+    args: [dominioId],
+  });
+  const vigentes = new Map(rows.map((r) => [String(r.id).split("~")[0], r]));
+  for (const e of ejercicios) {
+    const v = vigentes.get(e.id);
+    if (!v) continue;
+    const opciones = JSON.stringify(e.alternativas.map((a) => ({ id: a.id, texto: a.texto })));
+    const previas = JSON.stringify((JSON.parse(String(v.options_json)) as { id: string; texto: string }[]).map((a) => ({ id: a.id, texto: a.texto })));
+    if (v.stem === e.enunciado.trim() && previas === opciones && v.correct_option_id === e.respuestaCorrecta && v.explanation === e.explicacion.trim()) continue;
+    const n = Number(v.version) + 1, id = `${e.id}~${n}`;
+    await c.batch([
+      { sql: "UPDATE question_versions SET status = 'retirada', retired_kind = 'renovacion', retired_reason = 'La lección cambió', retired_by = ?, retired_at = unixepoch() WHERE id = ?", args: [adminId, String(v.id)] },
+      { sql: `INSERT INTO question_versions (id, family_id, item_id, bank, version, status, stem, options_json, correct_option_id, explanation, origin, authored_by)
+              VALUES (?, ?, ?, 'practica', ?, 'borrador', ?, ?, ?, ?, 'humano', ?)`, args: [id, String(v.family_id), String(v.item_id), n, e.enunciado.trim(), opciones, e.respuestaCorrecta, e.explicacion.trim(), AUTOR] },
+      { sql: "UPDATE question_versions SET status = 'en_revision' WHERE id = ?", args: [id] },
+      { sql: "UPDATE question_versions SET status = 'aprobada', reviewed_by = ?, reviewed_at = unixepoch() WHERE id = ?", args: [adminId, id] },
+    ], "write");
+  }
+}
+
 /** Deja el temario publicado y las preguntas dentro, y une cada lección con su contenido del mapa. */
 async function publicar(c: Client, t: Temario, ejercicios: unknown[], aristas: Dependencia[], cambianAristas: boolean, adminId: string): Promise<void> {
   if (t.versionId && (cambianAristas || t.lecciones.some((l) => !t.publicadas.has(l.oaId)))) await publicarVersion(c, t, aristas, adminId);
@@ -176,24 +208,29 @@ const armarRepositorio = (t: Temario, ejercicios: unknown[], aristas: Dependenci
 
 /**
  * Conecta una asignatura al mapa «Lo que sé» con las preguntas que sus lecciones ya tienen (práctica guiada y
- * Comprueba). El diagnóstico queda fuera: la prueba final lo usa como pregunta nueva. Repetirla no duplica.
+ * Comprueba). El diagnóstico queda fuera: la prueba final lo usa como pregunta nueva. Repetirla no duplica y pone al día las lecciones corregidas.
  */
 export async function activarMapa(c: Client, curso: string, asignatura: string, adminId: string): Promise<ResultadoMapa> {
   const t = await leerTemario(c, curso, asignatura);
   if (!t) return rechazo([`No hay lecciones de «${asignatura}» en el curso «${curso}».`]);
-  const ejercicios = t.lecciones.flatMap((l) =>
-    [...l.payload.ejerciciosPractica, ...l.payload.ejerciciosComprobacion].flatMap((p) => {
-      const clave = buscarClaveServidor(p.id);
+  const ejercicios = t.lecciones.flatMap((l) => {
+    const piloto = obtenerLeccionPrivadaPorOa(l.oaId);
+    const delPiloto = new Map([...(piloto?.ejerciciosPractica ?? []), ...(piloto?.ejerciciosComprobacion ?? [])]
+      .map((e) => [e.id, { correcta: e.respuestaCorrecta, explicacion: e.explicacionCorrecta }]));
+    return [...l.payload.ejerciciosPractica, ...l.payload.ejerciciosComprobacion].flatMap((p) => {
+      const clave = delPiloto.get(p.id) ?? buscarClaveServidor(p.id);
       return clave ? [{
         id: p.id, oaId: l.oaId, familia: `${l.oaId}-${FAMILIA_DE_LECCION}-${p.id.slice(-2)}`, dificultad: "basico",
         enunciado: p.enunciado, alternativas: p.alternativas, respuestaCorrecta: clave.correcta, explicacion: clave.explicacion,
         fuenteMineduc: "Lección del Aula",
       }] : [];
-    }));
+    });
+  });
   if (!ejercicios.length) return rechazo([`${t.asignatura}, ${t.curso}: sus lecciones no tienen preguntas con clave.`]);
   const repo = repositorioAsignaturaSchema.safeParse(armarRepositorio(t, ejercicios, t.aristas));
   if (!repo.success) return rechazo(repo.error.issues.map((i) => `${i.path.join(" › ")}: ${i.message}`));
   await publicar(c, t, ejercicios, t.aristas, false, adminId);
+  await renovarPreguntas(c, t.dominioId, ejercicios, adminId);
   return { ok: true, lecciones: t.lecciones.length, preguntas: ejercicios.length };
 }
 
@@ -267,6 +304,6 @@ export async function cargarPreguntas(c: Client, texto: unknown, aplicar: boolea
   if (aplicar) await publicar(c, t, ejercicios, aristas, cambianAristas, adminId);
   return {
     ok: true, publicado: aplicar, curso: t.curso, asignatura: t.asignatura, nuevas, repetidas: preguntas.length - nuevas,
-    temas: new Set(preguntas.map((p) => p.oaId)).size, dependencias: cambianAristas ? nuevasAristas.length : 0,
+    temas: new Set(preguntas.map((p) => p.oaId)).size, dependencias: cambianAristas ? prerrequisitos.length : 0,
   };
 }

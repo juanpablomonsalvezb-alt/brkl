@@ -266,10 +266,10 @@ export async function registrarPracticaEnMotor(
             FROM question_versions q
             JOIN knowledge_items i ON i.id = q.item_id
             JOIN knowledge_item_versions v ON v.item_id = q.item_id AND v.domain_version_id = ?
-            WHERE q.id IN (?, ?) AND q.bank = 'practica' AND q.status = 'aprobada'
+            WHERE (q.id IN (?, ?) OR substr(q.id, 1, length(?) + 1) = ? || '~') AND q.bank = 'practica' AND q.status = 'aprobada'
               AND NOT EXISTS (SELECT 1 FROM question_voids qv WHERE qv.question_version_id = q.id)
             LIMIT 1`,
-      args: [pub.id, params.preguntaId, `qv-prac-${params.preguntaId}`],
+      args: [pub.id, params.preguntaId, `qv-prac-${params.preguntaId}`, params.preguntaId, params.preguntaId],
     })
   ).rows[0];
 
