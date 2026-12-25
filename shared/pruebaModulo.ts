@@ -7,6 +7,7 @@ export const UMBRAL_PRUEBA_MODULO = { regular: 70, neurodivergente: 50 } as cons
 export interface EstadoModulo { abierto: boolean; aprobado: boolean; pct: number; rendidaHoy: boolean }
 /** Clave de `modulos`: `<asignatura>::m<número>`, según el orden actual del curso. */
 export interface EstadoModulos { umbral: number; modulos: Record<string, EstadoModulo> }
+export interface PreguntaPruebaModulo { id: string; enunciado: string; alternativas: readonly { id: string; texto: string }[]; oaId: string; tema: string }
 export interface ResultadoPruebaModulo { pct: number; umbral: number; aprobado: boolean; temasPorRepasar: string[] }
 
 /** Módulos por nombre, en orden de aparición. El Aula y el servidor deben agrupar igual. */
@@ -41,16 +42,17 @@ export function ocultarContenido(l: LeccionUniversalPublica): LeccionUniversalPu
 const RELLENO = "¿Qué aborda principalmente";
 
 /**
+ * Respaldo para los contenidos sin preguntas reservadas (ver `armarPruebaModulo` en el servidor).
  * Dos preguntas por contenido: la de diagnóstico, que el aula no muestra en ningún paso, y la tercera de
  * «Compruebo». Sin diagnóstico útil, quedan las dos primeras de «Compruebo».
  */
-export function preguntasPruebaModulo(lecciones: readonly LeccionUniversalPublica[]) {
+export function preguntasPruebaModulo(lecciones: readonly LeccionUniversalPublica[]): PreguntaPruebaModulo[] {
   return lecciones.flatMap((l) => {
     const d = l.preguntaDiagnostico;
     const elegidas = d && !d.enunciado.startsWith(RELLENO)
       ? [d, l.ejerciciosComprobacion[2] ?? l.ejerciciosComprobacion[0]]
       : l.ejerciciosComprobacion.slice(0, 2);
-    return elegidas.map((ej) => ({ ...ej, oaId: l.oaId, tema: l.titulo }));
+    return elegidas.map((ej) => ({ id: ej.id, enunciado: ej.enunciado, alternativas: ej.alternativas, oaId: l.oaId, tema: l.titulo }));
   });
 }
 

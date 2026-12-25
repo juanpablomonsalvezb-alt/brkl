@@ -55,8 +55,8 @@ import { obtenerLibroMineducParaOa } from "@/data/libros-mineduc/registroMineduc
 const VisorLibro = lazy(() => import("@/components/vortice/VisorLibro"));
 import "./vortice.css";
 import {
-  agruparPorModulo, mezclarAlternativas, preguntasPruebaModulo, UMBRAL_PRUEBA_MODULO,
-  type EstadoModulos, type ResultadoPruebaModulo,
+  agruparPorModulo, mezclarAlternativas, UMBRAL_PRUEBA_MODULO,
+  type EstadoModulos, type PreguntaPruebaModulo, type ResultadoPruebaModulo,
 } from "@shared/pruebaModulo";
 import "./aula-limpia.css";
 
@@ -547,6 +547,21 @@ export default function VorticeAula() {
     setPruebaModuloIdx(indice);
   }
 
+  const lsPrueba = asignaturaActiva?.levelSubjectId;
+  const pruebaModuloQuery = useQuery<{ preguntas: PreguntaPruebaModulo[] }>({
+    queryKey: ["/api/vortice/aula/modulos/prueba", lsPrueba, pruebaModuloIdx],
+    enabled: !!lsPrueba && pruebaModuloIdx !== null,
+    queryFn: async () => {
+      const q = new URLSearchParams({ levelSubjectId: lsPrueba!, moduleIndex: String(pruebaModuloIdx) });
+      const res = await fetch(`/api/vortice/aula/modulos/prueba?${q}`, { credentials: "include" });
+      const data = await res.json().catch(() => null);
+      if (!res.ok) throw new Error(data?.message ?? "No pudimos cargar la prueba final.");
+      return data;
+    },
+    // Las preguntas no cambian mientras se responde; al volver a entrar se piden de nuevo.
+    staleTime: Infinity,
+    gcTime: 0,
+  });
 
   const evaluarPruebaModuloMutation = useMutation({
     mutationFn: async (payload: { levelSubjectId: string; moduleIndex: number; respuestas: Record<string, string> }) => {
@@ -1026,9 +1041,7 @@ export default function VorticeAula() {
               />
             ) : pruebaModuloIdx !== null ? (
               (() => {
-                const grupo = leccionesAgrupadas[pruebaModuloIdx];
-                const items = grupo?.[1] ?? [];
-                const preguntas = preguntasPruebaModulo(items);
+                const preguntas = pruebaModuloQuery.data?.preguntas ?? [];
                 const haySiguiente = pruebaModuloIdx + 1 < leccionesAgrupadas.length;
                 const yaRendida = !resPruebaMod && !evaluarPruebaModuloMutation.isPending && !!estadoModulo(pruebaModuloIdx)?.rendidaHoy;
                 return (
@@ -1046,6 +1059,13 @@ export default function VorticeAula() {
                           ? "El módulo está aprobado."
                           : "Repasa los contenidos y vuelve a rendirla mañana."}
                       </p>
+                    )}
+                    {!yaRendida && pruebaModuloQuery.isPending && <p role="status" className="vx-aula-objetivo">Cargando preguntas…</p>}
+                    {!yaRendida && pruebaModuloQuery.isError && (
+                      <div role="alert" className="vx-aula-objetivo">
+                        <p>{pruebaModuloQuery.error.message}</p>
+                        <button type="button" className="vx-aula-btn-suave" onClick={() => void pruebaModuloQuery.refetch()}>Reintentar</button>
+                      </div>
                     )}
                     {!yaRendida && preguntas.map((ej, idx) => (
                       <div key={ej.id} style={{ marginBottom: 18, paddingBottom: 14, borderBottom: "1px solid #F1ECE3" }}>
@@ -1101,7 +1121,7 @@ export default function VorticeAula() {
                         <button
                           type="button"
                           className="vx-aula-btn-primario"
-                          disabled={Object.keys(respPruebaMod).length < preguntas.length || evaluarPruebaModuloMutation.isPending}
+                          disabled={preguntas.length === 0 || Object.keys(respPruebaMod).length < preguntas.length || evaluarPruebaModuloMutation.isPending}
                           onClick={() => evaluarPruebaModulo(pruebaModuloIdx)}
                         >
                           Enviar prueba final

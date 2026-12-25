@@ -128,6 +128,8 @@ import {
   evaluarYGuardarPruebaModulo,
   leccionesCerradas,
   obtenerEstadoModulos,
+  obtenerPruebaModulo,
+  pedirPruebaModuloSchema,
 } from "./modulosDesbloqueo";
 import { ocultarContenido } from "@shared/pruebaModulo";
 import { cargarAutonomia, registrarAutonomia } from "./aulaAutonomia";
@@ -1378,6 +1380,22 @@ h1{font-size:2rem;line-height:1.2}a{color:#173a83}
     } catch (error) {
       console.error("Error saving module game:", error);
       res.status(500).json({ message: "No pudimos guardar tu juego." });
+    }
+  });
+
+  app.get("/api/vortice/aula/modulos/prueba", async (req: any, res) => {
+    res.set("Cache-Control", "private, no-store");
+    try {
+      const parsed = pedirPruebaModuloSchema.safeParse(req.query);
+      if (!parsed.success) return res.status(400).json({ message: "Módulo inválido." });
+      const userId = await exigirAccesoPiloto(req, res, undefined, parsed.data.levelSubjectId);
+      if (!userId) return;
+      const prueba = await obtenerPruebaModulo(db, dbClient, { userId, ...parsed.data });
+      if (!prueba.ok) return res.status(prueba.status).json({ message: prueba.reason });
+      res.json({ preguntas: prueba.preguntas });
+    } catch (error) {
+      console.error("Error loading module final exam:", error);
+      res.status(500).json({ message: "No pudimos cargar la prueba final del módulo." });
     }
   });
 
