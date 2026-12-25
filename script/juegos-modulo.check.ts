@@ -35,6 +35,9 @@ assert.equal(generarActividades(modulos, 0, "8b", "Ciencias", ["Montaña"])!.par
 const z = generarActividades([{ nombre: "M", oaIds: ["z"], palabras: [p("Número atómico (Z)", "El número atómico cuenta protones."), p("Uno"), p("Dos"), p("Tres")] }], 0, "", "")!.rosco.find((r) => r.respuesta.includes("(Z)"))!;
 assert.deepEqual([z.alternativas, z.pista], [["Número atómico"], "El _____ cuenta protones."]);
 
+const masa = generarActividades([{ nombre: "M", oaIds: ["m"], palabras: [p("Masa (física)"), p("Masa (cocina)"), p("Peso"), p("Fuerza")] }], 0, "", "")!;
+assert.deepEqual(masa.sopa.pistas.map((x) => x.palabra), ["Masa", "Peso", "Fuerza"], "una palabra repetida dejaría la sopa sin terminar");
+
 // --- Datos ---
 const { generateSQLiteDrizzleJson, generateSQLiteMigration } = await import("drizzle-kit/api");
 const S = await import("../shared/schema");

@@ -57,7 +57,8 @@ export function generarActividades(
   const palabras = [...propias].sort((a, b) => Number(pendientes.has(normalizarRespuesta(b.termino))) - Number(pendientes.has(normalizarRespuesta(a.termino))));
 
   const conEjemplo = palabras.filter((p) => p.ejemplo?.trim()).slice(0, 4);
-  const sopa = palabras.filter((p) => SOLO_LETRAS.test(sinAclaracion(p.termino)) && !/ñ/i.test(p.termino)).slice(0, 7)
+  const enSopa = palabras.map((p) => normalizarRespuesta(sinAclaracion(p.termino)));
+  const sopa = palabras.filter((p, i) => SOLO_LETRAS.test(sinAclaracion(p.termino)) && !/ñ/i.test(p.termino) && enSopa.indexOf(enSopa[i]) === i).slice(0, 7)
     .map((p) => ({ palabra: sinAclaracion(p.termino), pista: sinRespuesta(p.definicion, p.termino) }));
   const nombre = modulos[indice].nombre;
   const paquete: PaqueteActividadesModulo = {
