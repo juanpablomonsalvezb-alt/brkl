@@ -17,6 +17,7 @@ Sirve para no releer lo que no cambió: `git diff --stat <commit> -- <rutas del 
 | interfaz | `client/src/pages/vortice/`, `client/src/components/vortice/`, `CoursePlayer.tsx`, `AcademicCopilot.tsx` | `819764b` (2026-11-26) | visto en pantalla con datos simulados; ver límites en `areas/interfaz.md` |
 
 ## Registro reciente
+- 2026-12-25: 3.º medio con contenido completo en sus seis asignaturas (24 lecciones: 240 preguntas de práctica, 72 reservadas y 24 guías). Con esto cierra el tramo 1 (3.º y 4.º medio). Avance por asignatura en `CARGA_CONTENIDOS.md`; siguen 1.º y 2.º medio.
 - 2026-12-25: 4.º medio con contenido completo en sus seis asignaturas (20 lecciones: 200 preguntas de práctica, 60 reservadas y guías de 5 a 9 páginas). La carga acepta «ciencias-para-la-ciudadania» aunque la base guarde «ciencias-naturales». Avance por asignatura en `CARGA_CONTENIDOS.md`; chequeo `paquetes-contenido`.
 - 2026-12-25: la prueba final del módulo usa preguntas reservadas (`bank = 'evaluacion'`) y las pide al servidor (`GET /api/vortice/aula/modulos/prueba`), solo con el módulo abierto y sin clave. El contenido sin reservadas conserva las de su lección. Chequeo `candado-modulos`, secciones 9 y 10.
 - 2026-12-25: el candado de módulos lo aplica el servidor y la prueba final admite un intento por día, con historial y umbral por perfil (`server/modulosDesbloqueo.ts`, tabla aditiva `module_exam_attempts`, creada al primer uso; importa las aprobaciones de `module_exam_unlocks`, que queda intacta). Chequeo `candado-modulos`.

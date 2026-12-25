@@ -1,0 +1,1718 @@
+{
+ "curso": "3m",
+ "asignatura": "ingles",
+ "preguntas": [
+  {
+   "id": "3m-ing-oa1-001",
+   "oaId": "ing-3m-oa1",
+   "familia": "idea-principal",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "Read: «Every Saturday, neighbours clean the river. Some collect plastic, others plant trees. Together, they are bringing the river back to life». What is the main idea?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Some people collect plastic on Saturdays."
+    },
+    {
+     "id": "B",
+     "texto": "Planting trees is easier than cleaning."
+    },
+    {
+     "id": "C",
+     "texto": "Neighbours work together to recover a river."
+    },
+    {
+     "id": "D",
+     "texto": "The river is a good place for swimming."
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "La idea principal reúne todas las oraciones: vecinos que colaboran para recuperar el río.",
+   "pistas": [
+    "¿Qué tienen en común todas las oraciones?",
+    "Un detalle solo explica una parte.",
+    "Fíjate en «together»."
+   ],
+   "fuenteMineduc": "Student's Book Inglés 3.º medio 2026 (MINEDUC), págs. 8 a 12"
+  },
+  {
+   "id": "3m-ing-oa1-002",
+   "oaId": "ing-3m-oa1",
+   "familia": "skimming",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "You have ten seconds to decide if an article is about sports or health. What should you do?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Read the title, subtitles and first lines."
+    },
+    {
+     "id": "B",
+     "texto": "Translate every word in the first paragraph."
+    },
+    {
+     "id": "C",
+     "texto": "Look for one exact number in the last page."
+    },
+    {
+     "id": "D",
+     "texto": "Read the whole text aloud two or three times."
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "Skimming es una lectura rápida para captar el tema general.",
+   "pistas": [
+    "Necesitas la idea general.",
+    "¿Dónde aparece el tema?",
+    "Piensa en título y subtítulos."
+   ],
+   "fuenteMineduc": "Student's Book Inglés 3.º medio 2026 (MINEDUC), págs. 12, 15 y 22"
+  },
+  {
+   "id": "3m-ing-oa1-003",
+   "oaId": "ing-3m-oa1",
+   "familia": "conector-contraste",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Complete: «Living far from the city was hard. ____, she felt lucky to grow up near nature».",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Therefore"
+    },
+    {
+     "id": "B",
+     "texto": "For example"
+    },
+    {
+     "id": "C",
+     "texto": "Because"
+    },
+    {
+     "id": "D",
+     "texto": "However"
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "«However» contrasta una dificultad con un sentimiento positivo.",
+   "pistas": [
+    "¿Las dos ideas van en la misma dirección?",
+    "Una es negativa y la otra, positiva.",
+    "Busca un conector de contraste."
+   ],
+   "fuenteMineduc": "Student's Book Inglés 3.º medio 2026 (MINEDUC), págs. 12 y 15"
+  },
+  {
+   "id": "3m-ing-oa1-004",
+   "oaId": "ing-3m-oa1",
+   "familia": "conector-consecuencia",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "«The park had no water, so the plants died». ¿Qué relación expresa «so»?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Contraste"
+    },
+    {
+     "id": "B",
+     "texto": "Consecuencia"
+    },
+    {
+     "id": "C",
+     "texto": "Adición"
+    },
+    {
+     "id": "D",
+     "texto": "Condición"
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "Primero aparece la causa (falta de agua) y luego su resultado (las plantas murieron).",
+   "pistas": [
+    "¿Qué ocurrió primero?",
+    "Lo segundo ocurrió debido a lo primero.",
+    "«So» puede traducirse como «así que»."
+   ],
+   "fuenteMineduc": "Student's Book Inglés 3.º medio 2026 (MINEDUC), págs. 11 y 15"
+  },
+  {
+   "id": "3m-ing-oa1-005",
+   "oaId": "ing-3m-oa1",
+   "familia": "detalle-apoyo",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Main idea: «Volunteering helps young people». Which sentence supports it?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "In a survey, 7 of 10 volunteers felt more confident."
+    },
+    {
+     "id": "B",
+     "texto": "Many cities have large parks, long rivers and old bridges."
+    },
+    {
+     "id": "C",
+     "texto": "Some young people prefer music to sports."
+    },
+    {
+     "id": "D",
+     "texto": "The word «volunteer» has nine letters."
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "El dato de la encuesta muestra un beneficio concreto del voluntariado.",
+   "pistas": [
+    "¿Cuál muestra un beneficio?",
+    "Busca evidencia relacionada.",
+    "Descarta datos de otro tema."
+   ],
+   "fuenteMineduc": "Student's Book Inglés 3.º medio 2026 (MINEDUC), págs. 10 y 14"
+  },
+  {
+   "id": "3m-ing-oa1-006",
+   "oaId": "ing-3m-oa1",
+   "familia": "pay-it-forward",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "Leo receives help from a stranger. He cannot thank her, so he helps three other people. What does «pay it forward» mean here?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "To return money to the same person"
+    },
+    {
+     "id": "B",
+     "texto": "To pay for something before buying it"
+    },
+    {
+     "id": "C",
+     "texto": "To repeat a kind act with someone else"
+    },
+    {
+     "id": "D",
+     "texto": "To refuse help from people you don't know"
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "La expresión describe pasar a otras personas la ayuda recibida.",
+   "pistas": [
+    "¿A quién ayuda Leo después?",
+    "No le devuelve el favor a la misma persona.",
+    "«Forward» significa hacia adelante."
+   ],
+   "fuenteMineduc": "Student's Book Inglés 3.º medio 2026 (MINEDUC), págs. 8 y 9"
+  },
+  {
+   "id": "3m-ing-oa1-007",
+   "oaId": "ing-3m-oa1",
+   "familia": "comparar-culturas",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "Text A: «In my town, we celebrate harvest with music in the street». Text B: «In our village, harvest is a quiet family dinner». Which comparison is correct?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Both have street music, but on different days."
+    },
+    {
+     "id": "B",
+     "texto": "Both celebrate harvest, but in different ways."
+    },
+    {
+     "id": "C",
+     "texto": "Neither of them celebrates the harvest season."
+    },
+    {
+     "id": "D",
+     "texto": "Text B describes a bigger party than Text A."
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "«Both» señala la semejanza y «but» introduce la diferencia.",
+   "pistas": [
+    "¿Qué tienen en común?",
+    "¿En qué se distinguen?",
+    "Comprueba cada parte en los textos."
+   ],
+   "fuenteMineduc": "Student's Book Inglés 3.º medio 2026 (MINEDUC), págs. 12, 36 y 37"
+  },
+  {
+   "id": "3m-ing-oa1-008",
+   "oaId": "ing-3m-oa1",
+   "familia": "proposito-email",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Read: «Dear Mayor, I am writing to inform you that the lights in our park are broken. Could you please repair them?». What is the writer's purpose?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "To thank the mayor for repairing the park"
+    },
+    {
+     "id": "B",
+     "texto": "To invite the mayor to a party in the park"
+    },
+    {
+     "id": "C",
+     "texto": "To apply for a job as a park worker"
+    },
+    {
+     "id": "D",
+     "texto": "To report a problem and ask for a solution"
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "Informa que las luces están rotas y luego pide que las reparen.",
+   "pistas": [
+    "Lee la frase después de «I am writing to…».",
+    "¿Qué pide al final?",
+    "Hay dos acciones: informar y solicitar."
+   ],
+   "fuenteMineduc": "Student's Book Inglés 3.º medio 2026 (MINEDUC), pág. 11"
+  },
+  {
+   "id": "3m-ing-oa1-009",
+   "oaId": "ing-3m-oa1",
+   "familia": "contexto-vocabulario",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Read: «The glacier is massive: it is bigger than our whole city». What does «massive» mean?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Very old"
+    },
+    {
+     "id": "B",
+     "texto": "Very large"
+    },
+    {
+     "id": "C",
+     "texto": "Very cold"
+    },
+    {
+     "id": "D",
+     "texto": "Very near"
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "La explicación después de los dos puntos compara tamaños: «bigger than our whole city».",
+   "pistas": [
+    "Lee lo que viene después de los dos puntos.",
+    "«Bigger» compara tamaño.",
+    "No te guíes solo por lo que sabes de glaciares."
+   ],
+   "fuenteMineduc": "Student's Book Inglés 3.º medio 2026 (MINEDUC), pág. 12"
+  },
+  {
+   "id": "3m-ing-oa1-010",
+   "oaId": "ing-3m-oa1",
+   "familia": "presente-pasado",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "Read: «I used to be afraid of speaking. Now I give talks every month». What has changed?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "The person stopped speaking in public last month."
+    },
+    {
+     "id": "B",
+     "texto": "The person has never been afraid of speaking."
+    },
+    {
+     "id": "C",
+     "texto": "The person is still afraid and avoids all talks."
+    },
+    {
+     "id": "D",
+     "texto": "The person speaks in public with confidence now."
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "«Used to» describe algo que ocurría antes y ya no. «Now» introduce la situación actual.",
+   "pistas": [
+    "«Used to» habla del pasado.",
+    "¿Qué hace ahora cada mes?",
+    "Compara antes y ahora."
+   ],
+   "fuenteMineduc": "Student's Book Inglés 3.º medio 2026 (MINEDUC), págs. 7, 9 y 13"
+  },
+  {
+   "id": "3m-ing-oa1-e001",
+   "oaId": "ing-3m-oa1",
+   "familia": "titulo",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "Read: «Ana learnt to code at 60. Pedro ran his first race at 72. Both say it is never too late». Choose the best title.",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "How to Win a Long Race"
+    },
+    {
+     "id": "B",
+     "texto": "The History of Computers"
+    },
+    {
+     "id": "C",
+     "texto": "New Challenges at Any Age"
+    },
+    {
+     "id": "D",
+     "texto": "Why Young People Study Computers"
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "Ambos ejemplos muestran personas mayores que asumen un desafío nuevo.",
+   "fuenteMineduc": "Student's Book Inglés 3.º medio 2026 (MINEDUC), págs. 12 a 15"
+  },
+  {
+   "id": "3m-ing-oa1-e002",
+   "oaId": "ing-3m-oa1",
+   "familia": "conector-although",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "Which sentence uses «although» correctly?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Although it was raining, we cleaned the park."
+    },
+    {
+     "id": "B",
+     "texto": "Although it was raining, so we stayed home."
+    },
+    {
+     "id": "C",
+     "texto": "We cleaned the park although, it was raining."
+    },
+    {
+     "id": "D",
+     "texto": "Although the rain, we cleaned the park."
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "«Although» va seguido de sujeto y verbo, y no se combina con «so».",
+   "fuenteMineduc": "Student's Book Inglés 3.º medio 2026 (MINEDUC), págs. 12 y 15"
+  },
+  {
+   "id": "3m-ing-oa1-e003",
+   "oaId": "ing-3m-oa1",
+   "familia": "inferencia",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "Read: «Nobody spoke. Marta looked at the empty box where we kept the donations». What can you infer?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Marta has bought a new box."
+    },
+    {
+     "id": "B",
+     "texto": "The group has collected a lot."
+    },
+    {
+     "id": "C",
+     "texto": "The money has probably disappeared."
+    },
+    {
+     "id": "D",
+     "texto": "Everyone is celebrating."
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "El silencio y la caja vacía sugieren que falta el dinero. «Probably» muestra que es una inferencia.",
+   "fuenteMineduc": "Student's Book Inglés 3.º medio 2026 (MINEDUC), págs. 8 y 9"
+  },
+  {
+   "id": "3m-ing-oa3-001",
+   "oaId": "ing-3m-oa3",
+   "familia": "fact-opinion",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "Which sentence is a fact?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "The film lasts 95 minutes."
+    },
+    {
+     "id": "B",
+     "texto": "The film is too long for children."
+    },
+    {
+     "id": "C",
+     "texto": "Everyone should watch it."
+    },
+    {
+     "id": "D",
+     "texto": "It is the best film ever."
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "La duración se puede medir y comprobar.",
+   "pistas": [
+    "¿Cuál puedes comprobar?",
+    "Busca palabras que valoran.",
+    "«Too», «should» y «best» son señales."
+   ],
+   "fuenteMineduc": "Student's Book Inglés 3.º medio 2026 (MINEDUC), págs. 22 a 25"
+  },
+  {
+   "id": "3m-ing-oa3-002",
+   "oaId": "ing-3m-oa3",
+   "familia": "pasiva-forma",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "Choose the passive voice sentence.",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Thousands of people shared the photos."
+    },
+    {
+     "id": "B",
+     "texto": "The photos were beautiful, very old and expensive."
+    },
+    {
+     "id": "C",
+     "texto": "People are sharing the photos right now."
+    },
+    {
+     "id": "D",
+     "texto": "The photos were shared by thousands of people."
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "La voz pasiva usa «be» y participio: «were shared».",
+   "pistas": [
+    "Busca «be» + participio.",
+    "¿Las fotos hacen o reciben la acción?",
+    "No basta con que aparezca «were»."
+   ],
+   "fuenteMineduc": "Student's Book Inglés 3.º medio 2026 (MINEDUC), págs. 16 y 22 a 25"
+  },
+  {
+   "id": "3m-ing-oa3-003",
+   "oaId": "ing-3m-oa3",
+   "familia": "pasiva-transformar",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Change to passive: «The company removed the advert».",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "The advert is removed by the company."
+    },
+    {
+     "id": "B",
+     "texto": "The advert was removed by the company."
+    },
+    {
+     "id": "C",
+     "texto": "The advert removed the company."
+    },
+    {
+     "id": "D",
+     "texto": "The company was removed by the advert."
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "El objeto pasa a ser sujeto y el verbo en pasado se convierte en «was removed».",
+   "pistas": [
+    "¿Quién recibe la acción?",
+    "El verbo está en pasado.",
+    "«Advert» debe ir al comienzo."
+   ],
+   "fuenteMineduc": "Student's Book Inglés 3.º medio 2026 (MINEDUC), págs. 26 a 29"
+  },
+  {
+   "id": "3m-ing-oa3-004",
+   "oaId": "ing-3m-oa3",
+   "familia": "modal-certeza",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Which sentence shows the least certainty?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "This news might be false."
+    },
+    {
+     "id": "B",
+     "texto": "This news is false."
+    },
+    {
+     "id": "C",
+     "texto": "This news must be false."
+    },
+    {
+     "id": "D",
+     "texto": "This news will be false tomorrow."
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "«Might» indica una posibilidad y deja abierta la duda.",
+   "pistas": [
+    "Ordena los verbos por seguridad.",
+    "¿Cuál deja abierta la posibilidad?",
+    "«Might» = podría."
+   ],
+   "fuenteMineduc": "Student's Book Inglés 3.º medio 2026 (MINEDUC), pág. 23"
+  },
+  {
+   "id": "3m-ing-oa3-005",
+   "oaId": "ing-3m-oa3",
+   "familia": "resumen",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "Text: «Memes are funny and quick to share. However, they can make serious problems look unimportant». Choose the best summary.",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Memes are funny, quick and popular with teenagers."
+    },
+    {
+     "id": "B",
+     "texto": "Memes are dangerous, so nobody should share them."
+    },
+    {
+     "id": "C",
+     "texto": "Memes spread easily but may trivialise serious issues."
+    },
+    {
+     "id": "D",
+     "texto": "Memes are the best way to learn about serious problems."
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "Un buen resumen conserva las dos ideas y su contraste, con otras palabras.",
+   "pistas": [
+    "El texto tiene dos ideas.",
+    "¿Qué anuncia «however»?",
+    "No agregues información."
+   ],
+   "fuenteMineduc": "Student's Book Inglés 3.º medio 2026 (MINEDUC), pág. 30"
+  },
+  {
+   "id": "3m-ing-oa3-006",
+   "oaId": "ing-3m-oa3",
+   "familia": "fake-news",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "A website has no author, no date and a title in capital letters: «SHOCKING CURE!!!». What is the best reaction?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Share it quickly, because health is very important."
+    },
+    {
+     "id": "B",
+     "texto": "Check if reliable sources report the same information."
+    },
+    {
+     "id": "C",
+     "texto": "Believe it, because the title is in capital letters."
+    },
+    {
+     "id": "D",
+     "texto": "Ask the same website if its own information is correct."
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "Sin autor ni fecha, y con tono alarmista, conviene contrastar con otras fuentes.",
+   "pistas": [
+    "¿Qué datos faltan?",
+    "¿Qué efecto busca el título?",
+    "Verifica fuera de la página."
+   ],
+   "fuenteMineduc": "Student's Book Inglés 3.º medio 2026 (MINEDUC), págs. 22 a 25"
+  },
+  {
+   "id": "3m-ing-oa3-007",
+   "oaId": "ing-3m-oa3",
+   "familia": "sesgo-palabras",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "Which headline is more biased?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Company changes the recipe of its cereal"
+    },
+    {
+     "id": "B",
+     "texto": "Parents and company discuss sugar levels"
+    },
+    {
+     "id": "C",
+     "texto": "Study measures sugar in ten cereal brands"
+    },
+    {
+     "id": "D",
+     "texto": "Greedy company attacks our children again"
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "«Greedy» y «attacks» son palabras cargadas que juzgan antes de informar.",
+   "pistas": [
+    "Busca adjetivos que juzgan.",
+    "«Greedy» significa «codiciosa».",
+    "Compara «attacks» con «changes»."
+   ],
+   "fuenteMineduc": "Student's Book Inglés 3.º medio 2026 (MINEDUC), págs. 22, 26 y 28"
+  },
+  {
+   "id": "3m-ing-oa3-008",
+   "oaId": "ing-3m-oa3",
+   "familia": "publicidad-tecnica",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "An advert shows a famous footballer drinking juice. No facts about the juice are given. What is it trying to do?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Prove that the juice improves health"
+    },
+    {
+     "id": "B",
+     "texto": "Connect the product with someone people admire"
+    },
+    {
+     "id": "C",
+     "texto": "Explain how the juice is produced"
+    },
+    {
+     "id": "D",
+     "texto": "Compare the juice with several other popular brands"
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "Usa la imagen de una persona famosa para generar confianza o deseo.",
+   "pistas": [
+    "¿Qué información falta?",
+    "¿Por qué eligieron a esa persona?",
+    "Piensa en admiración, no en evidencia."
+   ],
+   "fuenteMineduc": "Student's Book Inglés 3.º medio 2026 (MINEDUC), págs. 26 a 29"
+  },
+  {
+   "id": "3m-ing-oa3-009",
+   "oaId": "ing-3m-oa3",
+   "familia": "postura-critica",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "Which is the best critical response to «Ban all phones at school»?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "I agree because I agree, and that is all I can say."
+    },
+    {
+     "id": "B",
+     "texto": "The author is silly, so the whole idea must be silly as well."
+    },
+    {
+     "id": "C",
+     "texto": "Phones were invented many years ago in another country."
+    },
+    {
+     "id": "D",
+     "texto": "I partly agree: phones distract, but they help in research."
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "Expresa una postura, reconoce una ventaja y entrega una razón para matizar.",
+   "pistas": [
+    "¿Cuál da razones?",
+    "Puede haber acuerdo parcial.",
+    "Descarta ataques y datos irrelevantes."
+   ],
+   "fuenteMineduc": "Student's Book Inglés 3.º medio 2026 (MINEDUC), págs. 16, 26 y 30"
+  },
+  {
+   "id": "3m-ing-oa3-010",
+   "oaId": "ing-3m-oa3",
+   "familia": "sesgo-confirmacion",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "Tom only reads articles that support his ideas. What is this an example of?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Passive voice"
+    },
+    {
+     "id": "B",
+     "texto": "Media literacy"
+    },
+    {
+     "id": "C",
+     "texto": "Confirmation bias"
+    },
+    {
+     "id": "D",
+     "texto": "A topic sentence"
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "El sesgo de confirmación lleva a buscar solo lo que coincide con nuestras creencias.",
+   "pistas": [
+    "¿Qué información evita Tom?",
+    "«Bias» significa «sesgo».",
+    "Solo confirma lo que ya piensa."
+   ],
+   "fuenteMineduc": "Student's Book Inglés 3.º medio 2026 (MINEDUC), págs. 22 y 24"
+  },
+  {
+   "id": "3m-ing-oa3-e001",
+   "oaId": "ing-3m-oa3",
+   "familia": "pasiva-uso",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "Why is the passive used in «The window was broken last night»?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "The person who did it is unknown or not important."
+    },
+    {
+     "id": "B",
+     "texto": "The window will be broken tomorrow night."
+    },
+    {
+     "id": "C",
+     "texto": "The speaker is giving an order to someone."
+    },
+    {
+     "id": "D",
+     "texto": "The window broke another object."
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "La pasiva pone el foco en lo ocurrido cuando no se sabe quién lo hizo.",
+   "fuenteMineduc": "Student's Book Inglés 3.º medio 2026 (MINEDUC), págs. 16, 22 y 25"
+  },
+  {
+   "id": "3m-ing-oa3-e002",
+   "oaId": "ing-3m-oa3",
+   "familia": "parafrasis",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "Original: «Adverts influence what teenagers buy». Choose the best paraphrase.",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Teenagers influence the adverts that they buy."
+    },
+    {
+     "id": "B",
+     "texto": "Adverts influence what teenagers buy."
+    },
+    {
+     "id": "C",
+     "texto": "Young people's purchases are affected by advertising."
+    },
+    {
+     "id": "D",
+     "texto": "Teenagers never buy any of the products they see in adverts."
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "Mantiene el sentido con otras palabras. Las demás lo invierten, lo copian o lo niegan.",
+   "fuenteMineduc": "Student's Book Inglés 3.º medio 2026 (MINEDUC), págs. 26 y 27"
+  },
+  {
+   "id": "3m-ing-oa3-e003",
+   "oaId": "ing-3m-oa3",
+   "familia": "noticia-partes",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "In a news report, which part gives the most important information first?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "The lead"
+    },
+    {
+     "id": "B",
+     "texto": "The last quote"
+    },
+    {
+     "id": "C",
+     "texto": "The photo credit"
+    },
+    {
+     "id": "D",
+     "texto": "The page number"
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "El «lead» responde qué ocurrió, a quién, cuándo y dónde.",
+   "fuenteMineduc": "Student's Book Inglés 3.º medio 2026 (MINEDUC), pág. 25"
+  },
+  {
+   "id": "3m-ing-oa4-001",
+   "oaId": "ing-3m-oa4",
+   "familia": "topic-sentence",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "Choose the best topic sentence for a paragraph about a local fair.",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "For example, my aunt sells bread, honey and wool there."
+    },
+    {
+     "id": "B",
+     "texto": "In conclusion, it is a great event for all of our neighbours."
+    },
+    {
+     "id": "C",
+     "texto": "It starts at 10 a.m."
+    },
+    {
+     "id": "D",
+     "texto": "The spring fair brings our community together every year."
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "Presenta el tema y una idea que las otras oraciones pueden desarrollar.",
+   "pistas": [
+    "Debe anunciar el tema.",
+    "No es ejemplo ni cierre.",
+    "¿Cuál puedes desarrollar con detalles?"
+   ],
+   "fuenteMineduc": "Student's Book Inglés 3.º medio 2026 (MINEDUC), págs. 53 y 57"
+  },
+  {
+   "id": "3m-ing-oa4-002",
+   "oaId": "ing-3m-oa4",
+   "familia": "unidad",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "Topic: «My grandmother's language». Which sentence does NOT belong?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "She taught me songs in Mapudungun."
+    },
+    {
+     "id": "B",
+     "texto": "My phone has a very good camera."
+    },
+    {
+     "id": "C",
+     "texto": "Some words describe nature in detail."
+    },
+    {
+     "id": "D",
+     "texto": "I want to keep these words alive."
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "La cámara del teléfono no aporta a un párrafo sobre el idioma de la abuela.",
+   "pistas": [
+    "¿De qué trata el párrafo?",
+    "Tres se relacionan con el idioma.",
+    "Busca la que cambia de tema."
+   ],
+   "fuenteMineduc": "Student's Book Inglés 3.º medio 2026 (MINEDUC), págs. 36 a 39"
+  },
+  {
+   "id": "3m-ing-oa4-003",
+   "oaId": "ing-3m-oa4",
+   "familia": "formal-informal",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Which sentence is appropriate for a formal email?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "I would like to request more information."
+    },
+    {
+     "id": "B",
+     "texto": "Hey, gimme more info, please!"
+    },
+    {
+     "id": "C",
+     "texto": "Send me the info ASAP, OK?"
+    },
+    {
+     "id": "D",
+     "texto": "I wanna know more stuff about it, you know."
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "«I would like to request» es una fórmula amable, completa y formal.",
+   "pistas": [
+    "Evita contracciones coloquiales.",
+    "¿Cuál es más cortés?",
+    "«Would like to» suaviza la petición."
+   ],
+   "fuenteMineduc": "Student's Book Inglés 3.º medio 2026 (MINEDUC), págs. 11 y 52"
+  },
+  {
+   "id": "3m-ing-oa4-004",
+   "oaId": "ing-3m-oa4",
+   "familia": "modal-obligacion",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "A sign says: «Visitors must wear a helmet». What does it mean?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Wearing a helmet is only a suggestion."
+    },
+    {
+     "id": "B",
+     "texto": "Wearing a helmet is not allowed here."
+    },
+    {
+     "id": "C",
+     "texto": "Wearing a helmet is an obligation."
+    },
+    {
+     "id": "D",
+     "texto": "Wearing a helmet was common in the past."
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "«Must» expresa una obligación.",
+   "pistas": [
+    "Compara «must» y «should».",
+    "¿Puedes entrar sin casco?",
+    "El letrero expresa una regla."
+   ],
+   "fuenteMineduc": "Student's Book Inglés 3.º medio 2026 (MINEDUC), págs. 48 a 52"
+  },
+  {
+   "id": "3m-ing-oa4-005",
+   "oaId": "ing-3m-oa4",
+   "familia": "modal-consejo",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Your friend buys clothes every week and has no money. Give advice.",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "You should to repair some of your old clothes."
+    },
+    {
+     "id": "B",
+     "texto": "You should repair some of your old clothes."
+    },
+    {
+     "id": "C",
+     "texto": "You should repaired some of your old clothes."
+    },
+    {
+     "id": "D",
+     "texto": "You should repairing some of your old clothes."
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "«Should» se usa para aconsejar y va seguido del verbo en su forma base.",
+   "pistas": [
+    "Es un consejo.",
+    "¿Qué forma sigue a «should»?",
+    "Verbo base, sin «to»."
+   ],
+   "fuenteMineduc": "Student's Book Inglés 3.º medio 2026 (MINEDUC), págs. 51 a 54"
+  },
+  {
+   "id": "3m-ing-oa4-006",
+   "oaId": "ing-3m-oa4",
+   "familia": "conectores-parrafo",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Complete: «Fast fashion is cheap. ____, it creates a lot of waste».",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "For example"
+    },
+    {
+     "id": "B",
+     "texto": "In short"
+    },
+    {
+     "id": "C",
+     "texto": "Similarly"
+    },
+    {
+     "id": "D",
+     "texto": "However"
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "Contrasta una ventaja, el precio, con una desventaja, los desechos.",
+   "pistas": [
+    "¿Es positiva o negativa cada idea?",
+    "Hay una oposición.",
+    "Busca el conector de contraste."
+   ],
+   "fuenteMineduc": "Student's Book Inglés 3.º medio 2026 (MINEDUC), págs. 53 y 54"
+  },
+  {
+   "id": "3m-ing-oa4-007",
+   "oaId": "ing-3m-oa4",
+   "familia": "orden-parrafo",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "Put in order: 1) «For instance, last year we fixed 40 jackets». 2) «In short, repairing helps everyone». 3) «Our repair club reduces waste».",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "1, 3, 2"
+    },
+    {
+     "id": "B",
+     "texto": "3, 1, 2"
+    },
+    {
+     "id": "C",
+     "texto": "2, 1, 3"
+    },
+    {
+     "id": "D",
+     "texto": "3, 2, 1"
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "Primero va la idea central, luego el ejemplo y al final la conclusión.",
+   "pistas": [
+    "¿Cuál presenta el tema?",
+    "«For instance» introduce un ejemplo.",
+    "«In short» cierra."
+   ],
+   "fuenteMineduc": "Student's Book Inglés 3.º medio 2026 (MINEDUC), págs. 53 y 57"
+  },
+  {
+   "id": "3m-ing-oa4-008",
+   "oaId": "ing-3m-oa4",
+   "familia": "concordancia",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "Choose the correct sentence.",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "My friends wears second-hand clothes."
+    },
+    {
+     "id": "B",
+     "texto": "My friend wear second-hand clothes."
+    },
+    {
+     "id": "C",
+     "texto": "My friends is wearing second-hand clothes."
+    },
+    {
+     "id": "D",
+     "texto": "My friends wear second-hand clothes."
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "En presente simple, el verbo lleva «-s» solo con he, she o it.",
+   "pistas": [
+    "¿El sujeto es singular o plural?",
+    "La «-s» del verbo va con he, she, it.",
+    "«Friends» = they."
+   ],
+   "fuenteMineduc": "Student's Book Inglés 3.º medio 2026 (MINEDUC), págs. 53 a 57"
+  },
+  {
+   "id": "3m-ing-oa4-009",
+   "oaId": "ing-3m-oa4",
+   "familia": "identidad-detalle",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "Topic sentence: «Food keeps my family's history alive». Which detail develops it best?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Food is something that all people need every day."
+    },
+    {
+     "id": "B",
+     "texto": "There are many restaurants in the centre of the city."
+    },
+    {
+     "id": "C",
+     "texto": "My grandfather's soup recipe came from Chiloé in 1950."
+    },
+    {
+     "id": "D",
+     "texto": "History is a subject that we study on Mondays."
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "Entrega un ejemplo concreto que une comida, familia e historia.",
+   "pistas": [
+    "Busca un detalle específico.",
+    "Debe unir comida y familia.",
+    "Descarta las ideas generales."
+   ],
+   "fuenteMineduc": "Student's Book Inglés 3.º medio 2026 (MINEDUC), págs. 36 a 42 y 57"
+  },
+  {
+   "id": "3m-ing-oa4-010",
+   "oaId": "ing-3m-oa4",
+   "familia": "proofreading",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "Find the correct revision: «She dont like fast fashion becose it pollute».",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "She doesn't like fast fashion because it pollutes."
+    },
+    {
+     "id": "B",
+     "texto": "She don't like fast fashion because it pollutes."
+    },
+    {
+     "id": "C",
+     "texto": "She doesn't likes fast fashion because it pollutes."
+    },
+    {
+     "id": "D",
+     "texto": "She doesn't like fast fashion because it pollute."
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "Hay tres correcciones: «doesn't», «because» y «pollutes».",
+   "pistas": [
+    "Revisa cada verbo con su sujeto.",
+    "«She» usa «doesn't».",
+    "«It» lleva verbo con «-s»."
+   ],
+   "fuenteMineduc": "Student's Book Inglés 3.º medio 2026 (MINEDUC), págs. 53 a 57"
+  },
+  {
+   "id": "3m-ing-oa4-e001",
+   "oaId": "ing-3m-oa4",
+   "familia": "cierre",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "Choose the best concluding sentence for a paragraph about protecting a language.",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "For example, there are many songs on the radio."
+    },
+    {
+     "id": "B",
+     "texto": "My favourite food is bread with avocado."
+    },
+    {
+     "id": "C",
+     "texto": "For these reasons, speaking it at home keeps it alive."
+    },
+    {
+     "id": "D",
+     "texto": "First, a language is a form of communication between people."
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "«For these reasons» retoma los argumentos y cierra el tema.",
+   "fuenteMineduc": "Student's Book Inglés 3.º medio 2026 (MINEDUC), págs. 36 a 39 y 53"
+  },
+  {
+   "id": "3m-ing-oa4-e002",
+   "oaId": "ing-3m-oa4",
+   "familia": "audiencia",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "You are writing instructions for ten-year-old children. Which sentence is best?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Put the paper in the blue box."
+    },
+    {
+     "id": "B",
+     "texto": "Dispose of cellulose waste in the designated receptacle."
+    },
+    {
+     "id": "C",
+     "texto": "The aforementioned paper shall be deposited."
+    },
+    {
+     "id": "D",
+     "texto": "Stuff goes wherever, you know."
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "Es breve, claro y usa palabras conocidas para esa audiencia.",
+   "fuenteMineduc": "Student's Book Inglés 3.º medio 2026 (MINEDUC), págs. 46, 47 y 53"
+  },
+  {
+   "id": "3m-ing-oa4-e003",
+   "oaId": "ing-3m-oa4",
+   "familia": "mustnt-dont-have-to",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "Which sentence means it is NOT necessary?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "You mustn't buy new clothes."
+    },
+    {
+     "id": "B",
+     "texto": "You must buy new clothes."
+    },
+    {
+     "id": "C",
+     "texto": "You should buy some new clothes soon."
+    },
+    {
+     "id": "D",
+     "texto": "You don't have to buy new clothes."
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "«Don't have to» indica falta de obligación. «Mustn't» indica prohibición.",
+   "fuenteMineduc": "Student's Book Inglés 3.º medio 2026 (MINEDUC), págs. 48 a 52"
+  }
+ ],
+ "prerrequisitos": [
+  {
+   "leccion": "ing-3m-oa1",
+   "requiere": [
+    "ing-2m-oa9"
+   ],
+   "motivo": "Retoma estrategias de comprensión de lectura."
+  },
+  {
+   "leccion": "ing-3m-oa3",
+   "requiere": [
+    "ing-3m-oa1"
+   ],
+   "motivo": "Para resumir hay que distinguir idea principal y detalles."
+  },
+  {
+   "leccion": "ing-3m-oa4",
+   "requiere": [
+    "ing-2m-oa13"
+   ],
+   "motivo": "Retoma la escritura guiada de textos breves."
+  }
+ ],
+ "errores": [
+  {
+   "pregunta": "3m-ing-oa1-001",
+   "alternativas": {
+    "A": "Es un detalle: solo una de las tareas.",
+    "B": "El texto no compara las tareas.",
+    "D": "No se menciona nadar."
+   }
+  },
+  {
+   "pregunta": "3m-ing-oa1-002",
+   "alternativas": {
+    "B": "Toma más tiempo y no da una visión general.",
+    "C": "Eso es scanning: busca un dato puntual.",
+    "D": "No permite decidir en pocos segundos."
+   }
+  },
+  {
+   "pregunta": "3m-ing-oa1-003",
+   "alternativas": {
+    "A": "Indica consecuencia, pero aquí hay contraste.",
+    "B": "Introduce un ejemplo.",
+    "C": "Introduce una causa y no va seguido de coma así."
+   }
+  },
+  {
+   "pregunta": "3m-ing-oa1-004",
+   "alternativas": {
+    "A": "Para contrastar se usaría «but» o «however».",
+    "C": "Para sumar se usaría «also» o «and».",
+    "D": "Para una condición se usaría «if»."
+   }
+  },
+  {
+   "pregunta": "3m-ing-oa1-005",
+   "alternativas": {
+    "B": "No habla de voluntariado.",
+    "C": "No se relaciona con la idea.",
+    "D": "Es un dato irrelevante."
+   }
+  },
+  {
+   "pregunta": "3m-ing-oa1-006",
+   "alternativas": {
+    "A": "Eso sería «pay back», y no hay dinero.",
+    "B": "Eso sería «pay in advance».",
+    "D": "Leo aceptó la ayuda."
+   }
+  },
+  {
+   "pregunta": "3m-ing-oa1-007",
+   "alternativas": {
+    "A": "Solo A menciona música en la calle.",
+    "C": "Ambos la celebran.",
+    "D": "B habla de una cena familiar tranquila."
+   }
+  },
+  {
+   "pregunta": "3m-ing-oa1-008",
+   "alternativas": {
+    "A": "Las luces siguen rotas.",
+    "B": "No hay una invitación.",
+    "C": "No solicita trabajo."
+   }
+  },
+  {
+   "pregunta": "3m-ing-oa1-009",
+   "alternativas": {
+    "A": "No se habla de la edad.",
+    "C": "Un glaciar es frío, pero la pista habla de tamaño.",
+    "D": "No se menciona la distancia."
+   }
+  },
+  {
+   "pregunta": "3m-ing-oa1-010",
+   "alternativas": {
+    "A": "Hoy da charlas cada mes.",
+    "B": "«Used to be» indica que antes sentía miedo.",
+    "C": "«Now» marca un cambio."
+   }
+  },
+  {
+   "pregunta": "3m-ing-oa3-001",
+   "alternativas": {
+    "B": "«Too long» es una valoración.",
+    "C": "«Should» expresa una recomendación.",
+    "D": "«The best» es una opinión."
+   }
+  },
+  {
+   "pregunta": "3m-ing-oa3-002",
+   "alternativas": {
+    "A": "Es activa: las personas realizan la acción.",
+    "B": "«Were» va con adjetivos, no con participio.",
+    "C": "Es presente continuo en voz activa."
+   }
+  },
+  {
+   "pregunta": "3m-ing-oa3-003",
+   "alternativas": {
+    "A": "Cambia el tiempo: el original está en pasado.",
+    "C": "Invierte el sentido y sigue en voz activa.",
+    "D": "La empresa no recibe la acción."
+   }
+  },
+  {
+   "pregunta": "3m-ing-oa3-004",
+   "alternativas": {
+    "B": "Afirma sin dudas.",
+    "C": "«Must» expresa una deducción casi segura.",
+    "D": "«Will» expresa seguridad sobre el futuro."
+   }
+  },
+  {
+   "pregunta": "3m-ing-oa3-005",
+   "alternativas": {
+    "A": "Omite el problema y agrega a los adolescentes.",
+    "B": "Exagera: el texto no lo prohíbe.",
+    "D": "Contradice la segunda oración."
+   }
+  },
+  {
+   "pregunta": "3m-ing-oa3-006",
+   "alternativas": {
+    "A": "Compartir sin verificar puede causar daño.",
+    "C": "Las mayúsculas buscan impacto, no prueban nada.",
+    "D": "No es una fuente independiente."
+   }
+  },
+  {
+   "pregunta": "3m-ing-oa3-007",
+   "alternativas": {
+    "A": "Informa sin valorar.",
+    "B": "Presenta a ambas partes.",
+    "C": "Anuncia un estudio de forma neutral."
+   }
+  },
+  {
+   "pregunta": "3m-ing-oa3-008",
+   "alternativas": {
+    "A": "No entrega datos ni pruebas.",
+    "C": "No muestra el proceso.",
+    "D": "No aparece otra marca."
+   }
+  },
+  {
+   "pregunta": "3m-ing-oa3-009",
+   "alternativas": {
+    "A": "No entrega una razón.",
+    "B": "Ataca a la persona, no el argumento.",
+    "C": "No responde a la propuesta."
+   }
+  },
+  {
+   "pregunta": "3m-ing-oa3-010",
+   "alternativas": {
+    "A": "Es una estructura gramatical.",
+    "B": "Es la capacidad de analizar medios; aquí ocurre lo contrario.",
+    "D": "Es la oración que abre un párrafo."
+   }
+  },
+  {
+   "pregunta": "3m-ing-oa4-001",
+   "alternativas": {
+    "A": "«For example» apoya una idea anterior.",
+    "B": "Sirve para cerrar.",
+    "C": "Es un detalle demasiado específico."
+   }
+  },
+  {
+   "pregunta": "3m-ing-oa4-002",
+   "alternativas": {
+    "A": "Se relaciona con el idioma.",
+    "C": "Desarrolla el tema.",
+    "D": "Expresa un compromiso con el idioma."
+   }
+  },
+  {
+   "pregunta": "3m-ing-oa4-003",
+   "alternativas": {
+    "B": "«Hey» y «gimme» son informales.",
+    "C": "Suena a orden y usa abreviaturas.",
+    "D": "«Wanna» y «stuff» son coloquiales."
+   }
+  },
+  {
+   "pregunta": "3m-ing-oa4-004",
+   "alternativas": {
+    "A": "Una sugerencia usaría «should».",
+    "B": "Una prohibición usaría «must not».",
+    "D": "«Must» no indica pasado."
+   }
+  },
+  {
+   "pregunta": "3m-ing-oa4-005",
+   "alternativas": {
+    "A": "Después de «should» no va «to».",
+    "C": "Después de «should» va el verbo base.",
+    "D": "Después de «should» no va «-ing»."
+   }
+  },
+  {
+   "pregunta": "3m-ing-oa4-006",
+   "alternativas": {
+    "A": "El desecho no es un ejemplo de precio bajo.",
+    "B": "No resume la idea anterior.",
+    "C": "Indicaría que son ideas parecidas."
+   }
+  },
+  {
+   "pregunta": "3m-ing-oa4-007",
+   "alternativas": {
+    "A": "El ejemplo necesita antes una idea.",
+    "C": "«In short» debe ir al final.",
+    "D": "El ejemplo quedaría después del cierre."
+   }
+  },
+  {
+   "pregunta": "3m-ing-oa4-008",
+   "alternativas": {
+    "A": "«Friends» es plural: el verbo no lleva «-s».",
+    "B": "«Friend» es singular: falta «-s».",
+    "C": "Con plural corresponde «are»."
+   }
+  },
+  {
+   "pregunta": "3m-ing-oa4-009",
+   "alternativas": {
+    "A": "Es muy general y no habla de la familia.",
+    "B": "No se relaciona con la historia familiar.",
+    "D": "Usa «history» con otro sentido."
+   }
+  },
+  {
+   "pregunta": "3m-ing-oa4-010",
+   "alternativas": {
+    "B": "Con «she» corresponde «doesn't».",
+    "C": "Después de «doesn't» el verbo va sin «-s».",
+    "D": "Con «it» falta la «-s»."
+   }
+  },
+  {
+   "pregunta": "ing-3m-oa1-p1",
+   "alternativas": {
+    "b": "Traducir todo toma tiempo y no da una visión general.",
+    "c": "Las fechas aisladas no explican el tema."
+   }
+  },
+  {
+   "pregunta": "ing-3m-oa1-p2",
+   "alternativas": {
+    "b": "Indica consecuencia y no une así las dos ideas.",
+    "c": "«Because of» va seguido de un sustantivo, no de una oración."
+   }
+  },
+  {
+   "pregunta": "ing-3m-oa1-c1",
+   "alternativas": {
+    "b": "Un ejemplo contrario usaría «however».",
+    "c": "«Consequently» une ideas dentro del texto."
+   }
+  },
+  {
+   "pregunta": "ing-3m-oa1-c2",
+   "alternativas": {
+    "b": "El título presenta, pero no respalda.",
+    "c": "Un detalle debe relacionarse con el tema."
+   }
+  },
+  {
+   "pregunta": "ing-3m-oa1-c3",
+   "alternativas": {
+    "b": "Indica contraste, y aquí hay una consecuencia.",
+    "c": "También indica contraste."
+   }
+  },
+  {
+   "pregunta": "ing-3m-oa3-p1",
+   "alternativas": {
+    "b": "El número de participantes se puede comprobar.",
+    "c": "La fecha se puede comprobar."
+   }
+  },
+  {
+   "pregunta": "ing-3m-oa3-p2",
+   "alternativas": {
+    "b": "Los adolescentes realizan la acción: es activa.",
+    "c": "Los investigadores realizan la acción: es activa."
+   }
+  },
+  {
+   "pregunta": "ing-3m-oa3-c1",
+   "alternativas": {
+    "b": "Un resumen omite ejemplos y citas.",
+    "c": "Debe respetar el sentido original."
+   }
+  },
+  {
+   "pregunta": "ing-3m-oa3-c2",
+   "alternativas": {
+    "b": "La expresión fija es «in my view».",
+    "c": "«Under» no se usa en esta expresión."
+   }
+  },
+  {
+   "pregunta": "ing-3m-oa3-c3",
+   "alternativas": {
+    "b": "La obligación se expresa con «must».",
+    "c": "«Might» no indica una acción terminada."
+   }
+  },
+  {
+   "pregunta": "ing-3m-oa4-p1",
+   "alternativas": {
+    "b": "La despedida no presenta el tema.",
+    "c": "Una lista de palabras no es una oración temática."
+   }
+  },
+  {
+   "pregunta": "ing-3m-oa4-p2",
+   "alternativas": {
+    "b": "«Hey» y «drop the file» son informales.",
+    "c": "«Sorry folks» y «totally» son coloquiales."
+   }
+  },
+  {
+   "pregunta": "ing-3m-oa4-c1",
+   "alternativas": {
+    "b": "Introduce un ejemplo.",
+    "c": "Introduce un contraste."
+   }
+  },
+  {
+   "pregunta": "ing-3m-oa4-c2",
+   "alternativas": {
+    "b": "Habla de instrumentos: sí pertenece.",
+    "c": "Habla de música actual con raíz tradicional: sí pertenece."
+   }
+  },
+  {
+   "pregunta": "ing-3m-oa4-c3",
+   "alternativas": {
+    "b": "El tamaño de letra no corrige el contenido.",
+    "c": "No se traduce: se revisa el texto en inglés."
+   }
+  }
+ ],
+ "explicaciones": [
+  {
+   "modulo": 1,
+   "pregunta": "Explica con tus palabras, en español, cómo distingues un hecho de una opinión en un texto en inglés. Incluye un ejemplo de cada uno en inglés.",
+   "pauta": [
+    "Dice que un hecho se puede comprobar.",
+    "Dice que una opinión expresa una valoración o recomendación.",
+    "Menciona alguna señal, como «should», «best» o «I think».",
+    "Sus dos ejemplos en inglés son claros."
+   ]
+  },
+  {
+   "modulo": 2,
+   "pregunta": "Explica a un compañero cómo se arma un párrafo en inglés sobre una tradición de tu familia o comunidad. Escribe la oración inicial y un detalle en inglés.",
+   "pauta": [
+    "Nombra oración temática, detalles y cierre.",
+    "Su oración inicial presenta el tema y una idea.",
+    "El detalle se relaciona con esa idea.",
+    "Menciona la revisión final de verbos y conectores."
+   ]
+  }
+ ]
+}
