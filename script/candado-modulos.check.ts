@@ -22,6 +22,7 @@ const { buscarClaveServidor } = await import("../server/clavesServidor");
 const { obtenerLeccionesAulaDesdeDb } = await import("../server/aulaUniversalDb");
 const { calcularEstadoModulos, evaluarYGuardarPruebaModulo, obtenerEstadoModulos } = await import("../server/modulosDesbloqueo");
 const { sembrarLecciones8bSql } = await import("../server/catalogo8bBasica");
+const { cargarPreguntas } = await import("../server/contenido");
 const { registerRoutes } = await import("../server/routes");
 
 const LS = "8b-mat";
@@ -167,6 +168,30 @@ async function main() {
     assert.deepEqual(m.map((x) => x.aprobado), [false, true, false, false], u);
     assert.deepEqual(m.map((x) => x.abierto), [true, true, true, false], u);
   }
+
+  // 9. La prueba se pide al servidor: sin clave, solo con el módulo abierto.
+  const pedirPrueba = (u: string | null, i: number | string) => pedir(u, `/modulos/prueba?levelSubjectId=${LS}&moduleIndex=${i}`);
+  assert.deepEqual([(await pedirPrueba(null, 0)).status, (await pedirPrueba("ajeno", 0)).status, (await pedirPrueba("neuro", 3)).status, (await pedirPrueba("adm", 12)).status, (await pedirPrueba("est", "x")).status], [401, 403, 403, 404, 400]);
+  const propias = (await pedirPrueba("est", 1)).json.preguntas as { id: string; oaId: string }[];
+  assert.deepEqual(propias, JSON.parse(JSON.stringify(preguntas(0))), "sin reservadas, quedan las de la lección");
+
+  // 10. Con preguntas reservadas, la prueba usa esas y no las de la lección. Los demás contenidos no cambian.
+  const reservada = (n: number) => ({ id: `res-${n}`, oaId: l1.oaId, familia: `reservada-${n}`, fuenteMineduc: "Texto del Estudiante, p. 1", enunciado: `Pregunta reservada ${n}`, banco: "evaluacion",
+    alternativas: ["a", "b", "c", "d"].map((id) => ({ id, texto: `Opción ${id}${n}` })), respuestaCorrecta: "c", explicacion: "Porque la opción c es la correcta." });
+  const carga = await cargarPreguntas(client, JSON.stringify({ curso: "8b", asignatura: "matematica", preguntas: [1, 2, 3].map(reservada) }), true, "adm");
+  assert.ok(carga.ok, JSON.stringify(carga));
+  const r1 = await pedirPrueba("est", 1);
+  const nuevas = r1.json.preguntas as { id: string; oaId: string }[];
+  assert.deepEqual(nuevas.filter((p) => p.oaId === l1.oaId).map((p) => p.id), ["res-1", "res-2", "res-3"]);
+  assert.deepEqual(nuevas.filter((p) => p.oaId !== l1.oaId), propias.filter((p) => p.oaId !== l1.oaId));
+  assert.ok(!/correct|explicaci|Porque la opción/i.test(JSON.stringify(nuevas.filter((p) => p.oaId === l1.oaId))), "sin clave ni explicación");
+  assert.equal((await practicar(l1.oaId, "res-1")).status, 404, "la práctica no corrige las reservadas");
+  const todas = Object.fromEntries(nuevas.map((p) => [p.id, p.id.startsWith("res-") ? "c" : clave(p.id)]));
+  const pasado = new Date(Date.now() + 9 * DIA);
+  assert.deepEqual(await evaluar("doble", 1, respuestas(0), pasado), { ok: false, status: 400, reason: "Faltan respuestas. Recarga la página y responde todas las preguntas." });
+  const una = await evaluar("doble", 1, { ...todas, "res-1": "a" }, pasado);
+  assert.ok(una.ok && una.pct === Math.floor(((nuevas.length - 1) / nuevas.length) * 100), JSON.stringify(una));
+  assert.deepEqual(una.ok && una.temasPorRepasar, [l1.titulo]);
 
   server.close();
   console.log(`candado-modulos: ok (${grupos.length} módulos, ${total} preguntas en el primero)`);

@@ -25,5 +25,6 @@ El publicador actualiza los videos, el podcast y las infografías de cada conten
 - Repaso, mapa, ensayos, juegos y diagnóstico de bases no usan el candado: sugieren, no bloquean.
 - `module_exam_attempts` es de solo inserción: un intento por estudiante, módulo y día de Chile. La restricción única resuelve envíos simultáneos. Un envío incompleto no gasta el intento.
 - La aprobación guarda las lecciones evaluadas, no la posición: pertenece al módulo actual que reúne más de ellas. Insertar, reordenar o renombrar módulos no la corre. Cambiar los `oa_id` sí la pierde.
+- Las preguntas salen del servidor (`armarPruebaModulo`): 2 o 3 reservadas por contenido (`bank = 'evaluacion'`, que ninguna otra pantalla muestra); sin ellas, las de la lección. La evaluación de cierre no comparte contenidos con esta prueba.
 - Umbral: 70 %, o 50 % con perfil neurodivergente (`UMBRAL_PRUEBA_MODULO`). El resultado informa temas por repasar, nunca qué pregunta falló.
 - Pendiente: `module_games` y `module_explanations` siguen guardando el número del módulo.

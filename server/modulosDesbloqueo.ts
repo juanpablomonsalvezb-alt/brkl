@@ -5,7 +5,7 @@ import { randomUUID } from "node:crypto";
 import { and, eq } from "drizzle-orm";
 import {
   agruparPorModulo, preguntasPruebaModulo, UMBRAL_PRUEBA_MODULO,
-  type EstadoModulo, type EstadoModulos, type ResultadoPruebaModulo,
+  type EstadoModulo, type EstadoModulos, type PreguntaPruebaModulo, type ResultadoPruebaModulo,
 } from "@shared/pruebaModulo";
 import { enrollments, universalLessons, userProfiles } from "@shared/schema";
 import type { Client } from "@libsql/client";
@@ -21,6 +21,11 @@ export const evaluarPruebaModuloSchema = z.object({
   levelSubjectId: z.string().min(1),
   moduleIndex: z.number().int().min(0).max(12),
   respuestas: z.record(z.string().max(200), z.string().max(200)),
+});
+
+export const pedirPruebaModuloSchema = z.object({
+  levelSubjectId: z.string().min(1).max(200),
+  moduleIndex: z.coerce.number().int().min(0).max(12),
 });
 
 type Lector = Pick<Client, "execute">;
@@ -187,6 +192,45 @@ export async function resolverRespuestaCorrecta(
   return row?.correct_option_id ? String(row.correct_option_id) : null;
 }
 
+const MIN_RESERVADAS = 2;
+const MAX_RESERVADAS = 3;
+
+/**
+ * Preguntas de la prueba, sin clave. Usa las reservadas (`bank = 'evaluacion'`), que ninguna otra pantalla muestra;
+ * el contenido que aún no las tiene conserva las de su lección. Los contenidos de la evaluación de cierre (E2) quedan fuera: su banco sirve para el intento extra.
+ */
+async function armarPruebaModulo(client: Lector, grupo: Parameters<typeof preguntasPruebaModulo>[0]): Promise<PreguntaPruebaModulo[]> {
+  const { rows } = await client.execute({
+    sql: `SELECT ul.oa_id, q.id, q.stem, q.options_json
+          FROM universal_lessons ul JOIN question_versions q ON q.item_id = ul.knowledge_item_id
+          WHERE ul.oa_id IN (${grupo.map(() => "?").join(", ")}) AND q.bank = 'evaluacion' AND q.status = 'aprobada'
+            AND json_type(q.options_json) = 'array'
+            AND NOT EXISTS (SELECT 1 FROM evaluation_version_questions e WHERE e.item_id = q.item_id)
+          ORDER BY q.id`,
+    args: grupo.map((l) => l.oaId),
+  });
+  return grupo.flatMap((l) => {
+    const reservadas = rows.filter((r) => String(r.oa_id) === l.oaId).slice(0, MAX_RESERVADAS);
+    if (reservadas.length < MIN_RESERVADAS) return preguntasPruebaModulo([l]);
+    return reservadas.map((r) => ({
+      id: String(r.id), enunciado: String(r.stem), oaId: l.oaId, tema: l.titulo,
+      alternativas: (JSON.parse(String(r.options_json)) as { id: string; texto: string }[]).map((a) => ({ id: a.id, texto: a.texto })),
+    }));
+  });
+}
+
+/** Preguntas que verá el estudiante: solo si el módulo está abierto. */
+export async function obtenerPruebaModulo(
+  db: Db, client: Lector, params: { userId: string; levelSubjectId: string; moduleIndex: number },
+): Promise<{ ok: true; preguntas: PreguntaPruebaModulo[] } | { ok: false; status: 403 | 404; reason: string }> {
+  const { userId, levelSubjectId, moduleIndex } = params;
+  const grupo = agruparPorModulo(await obtenerLeccionesAulaDesdeDb(db, { levelSubjectId }))[moduleIndex]?.[1];
+  if (!grupo) return { ok: false, status: 404, reason: "Módulo no encontrado." };
+  const cerradas = await leccionesCerradas(db, client, userId, levelSubjectId);
+  if (grupo.some((l) => cerradas.has(l.oaId))) return { ok: false, status: 403, reason: `Primero aprueba la prueba final del Módulo ${moduleIndex}.` };
+  return { ok: true, preguntas: await armarPruebaModulo(client, grupo) };
+}
+
 export async function evaluarYGuardarPruebaModulo(
   db: Db,
   client: Lector,
@@ -219,7 +263,7 @@ export async function evaluarYGuardarPruebaModulo(
   const yaRendida = { ok: false, status: 429, reason: "Ya rendiste esta prueba hoy. Puedes volver a rendirla mañana, según la hora de Chile continental." } as const;
   if (!esAdmin && estado?.rendidaHoy) return yaRendida;
 
-  const claves = await Promise.all(preguntasPruebaModulo(grupo).map(async (ej) =>
+  const claves = await Promise.all((await armarPruebaModulo(client, grupo)).map(async (ej) =>
     ({ ej, correcta: await resolverRespuestaCorrecta(client, ej.oaId, ej.id) })));
   // Sin clave no se puede corregir: esa pregunta no cuenta contra el estudiante.
   const corregibles = claves.filter((c) => c.correcta !== null);

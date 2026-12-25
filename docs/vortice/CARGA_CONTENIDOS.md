@@ -74,7 +74,7 @@ la misma de «Prueba final Módulo N». El estudiante ve la pauta, y el tutor la
 Los paquetes listos viven en `docs/vortice/contenido/<curso>/<asignatura>.json`, en el mismo formato.
 
 - Pauta por lección: 10 preguntas de práctica con pistas y nota en cada alternativa incorrecta, y 3 de `banco: "evaluacion"`
-  reservadas para la prueba final (aún no se usan). Por asignatura: bases y una explicación por módulo.
+  reservadas para la prueba final. Con 2 o más, la prueba usa esas (hasta 3) y deja de repetir las de la lección. Por asignatura: bases y una explicación por módulo.
 - `npx tsx script/paquetes-contenido.check.ts` publica cada paquete en una base temporal y revisa la pauta.
 - `npx tsx script/cargar-contenido.ts <archivo>` revisa contra la base de `TURSO_DATABASE_URL`; con `--aplicar` publica. Respaldo antes.
 
