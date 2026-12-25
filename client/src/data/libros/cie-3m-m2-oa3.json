@@ -3,203 +3,487 @@
   "oaId": "cie-3m-m2-oa3",
   "curso": "3.º Medio",
   "asignatura": "Ciencias para la Ciudadanía",
-  "capituloEtiqueta": "M2 OA 3 · Módulo 2 · Seguridad, Prevención y Autocuidado",
-  "fuenteMineduc": "Referencia curricular: manual escolar oficial del módulo científico para media superior (Mineduc) y temario oficial de exámenes libres. Redacción, ejemplos y esquemas de elaboración propia.",
+  "capituloEtiqueta": "OA 3 · Módulo 2 · Seguridad, Prevención y Autocuidado",
+  "fuenteMineduc": "Referencia: Ciencias para la Ciudadanía 3.º y 4.º medio, Texto del Estudiante (MINEDUC, SM, edición especial), módulo 2, lección 1, págs. 54 a 75, y temario oficial de exámenes libres. Redacción, ejemplos y diagramas propios.",
   "paginas": [
     {
       "numero": 1,
-      "tituloCorto": "Portada de la guía",
-      "subtituloIndice": "Portada",
-      "textoVoz": "Portada de la guía. Diferenciar amenaza, vulnerabilidad y riesgo, comprender fenómenos geofísicos e hidrometeorológicos en Chile y proponer medidas de mitigación..",
+      "tituloCorto": "Vivir en un país que se mueve",
+      "subtituloIndice": "Amenazas y decisiones",
+      "textoVoz": "En esta guía aprenderás a analizar riesgos de desastre y a proponer medidas para reducirlos.",
       "bloques": [
         {
           "tipo": "apertura",
-          "numeroCapitulo": "23",
-          "etiquetaUnidad": "Módulo 2 · Seguridad, Prevención y Autocuidado · M2 OA 3",
-          "titulo": "Gestión de Riesgos Naturales y Antrópicos"
+          "numeroCapitulo": "2",
+          "etiquetaUnidad": "Módulo 2 · Seguridad, Prevención y Autocuidado · OA 3",
+          "titulo": "Gestión de riesgos naturales y antrópicos"
         },
         {
-          "tipo": "parrafo",
-          "texto": "Chile se ubica sobre el margen convergente entre las placas de Nazca y Sudamericana y presenta relieves abruptos con alta variabilidad climática. Terremotos, tsunamis, erupciones volcánicas, aluviones e incendios forestales forman parte de nuestra geografía."
+          "tipo": "bajada",
+          "texto": "Chile tiembla, tiene volcanes, sufre sequías e incendios. No podemos evitar todos esos fenómenos. Sí podemos evitar que se conviertan en tragedias."
         },
         {
-          "tipo": "parrafo",
-          "texto": "En esta guía comprenderás que los desastres no son simplemente 'naturales': el riesgo depende tanto de la amenaza física como de nuestra vulnerabilidad y capacidad de preparación."
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "La Tierra está formada por placas que se mueven",
+            "La acción humana transforma el ambiente"
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Distinguir amenaza, exposición y vulnerabilidad",
+            "Explicar el origen de los desastres más comunes",
+            "Saber cómo actuar en cada caso",
+            "Proponer medidas de prevención"
+          ]
         },
         {
           "tipo": "recuadro",
-          "titulo": "Meta de aprendizaje",
+          "titulo": "Por qué decimos «socionatural»",
           "parrafos": [
-            "Aplicarás la relación Riesgo = Amenaza x Vulnerabilidad para analizar amenazas del territorio chileno y diseñar planes familiares y escolares de respuesta."
+            "Un sismo es natural. Que derrumbe casas mal construidas depende también de **decisiones humanas**."
           ]
         }
       ]
     },
     {
       "numero": 2,
-      "tituloCorto": "Amenaza, vulnerabilidad y riesgo",
-      "subtituloIndice": "Concepto",
-      "textoVoz": "Amenaza, vulnerabilidad y riesgo. Módulo 2 · Seguridad, Prevención y Autocuidado.",
+      "tituloCorto": "El riesgo tiene partes",
+      "subtituloIndice": "Amenaza, exposición y vulnerabilidad",
+      "textoVoz": "El riesgo aparece cuando una amenaza alcanza a personas expuestas y vulnerables.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Amenaza, vulnerabilidad y riesgo"
+          "texto": "Un modelo para pensar"
         },
         {
-          "tipo": "subtitulo_h3",
-          "texto": "Tres conceptos que no son sinónimos"
-        },
-        {
-          "tipo": "parrafo",
-          "texto": "La amenaza es la probabilidad de que ocurra un fenómeno potencialmente destructivo (un sismo, una crecida de río o un incendio). La vulnerabilidad refleja cuán expuesta o frágil está una comunidad (construcción precaria, viviendas en quebradas, falta de vías de evacuación)."
-        },
-        {
-          "tipo": "parrafo",
-          "texto": "El riesgo surge de la interacción entre ambos factores: no podemos impedir que tiemble, pero sí podemos reducir drásticamente el riesgo mediante normas sísmicas, ordenamiento territorial y educación preventiva."
-        },
-        {
-          "tipo": "subtitulo_h3",
-          "texto": "Principales amenazas en Chile"
-        },
-        {
-          "tipo": "tabla",
-          "columnas": [
-            "Origen",
-            "Fenómenos característicos",
-            "Medida clave de mitigación"
-          ],
-          "filas": [
-            [
-              "Geofísico",
-              "Sismos, tsunamis, erupciones volcánicas",
-              "Norma sísmica, zonas de seguridad sobre cota 30 m"
-            ],
-            [
-              "Hidrometeorológico",
-              "Aluviones, inundaciones, sequías prolongadas",
-              "No construir en quebradas, limpieza de cauces"
-            ],
-            [
-              "Antrópico / mixto",
-              "Incendios forestales, derrames industriales",
-              "Cortafuegos, manejo de vegetación, fiscalización"
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Los componentes del riesgo",
+            "pie": "El riesgo disminuye al reducir los tres primeros o al aumentar la capacidad.",
+            "nodos": [
+              {
+                "titulo": "Amenaza",
+                "detalle": "El fenómeno que puede causar daño"
+              },
+              {
+                "titulo": "Exposición",
+                "detalle": "Personas y bienes en la zona"
+              },
+              {
+                "titulo": "Vulnerabilidad",
+                "detalle": "Condiciones que aumentan el daño"
+              },
+              {
+                "titulo": "Capacidad",
+                "detalle": "Recursos para resistir y recuperarse"
+              }
             ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Dos pueblos y un río",
+          "enunciado": "El río puede desbordarse en ambos.",
+          "pasos": [
+            "Alto Verde tiene sus casas en una loma y un plan de aviso.",
+            "Bajo Claro las tiene en la ribera y sin plan.",
+            "La amenaza es igual. Bajo Claro tiene más **exposición** y **vulnerabilidad**: su riesgo es mayor."
           ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Las amenazas también pueden ser **antrópicas**, es decir, causadas por personas: un derrame químico, una explosión o la mayoría de los incendios forestales."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿La pobreza aumenta el riesgo?",
+          "respuesta": "Suele aumentarlo: obliga a vivir en zonas peligrosas, con viviendas frágiles y menos recursos para recuperarse."
         }
       ]
     },
     {
       "numero": 3,
-      "tituloCorto": "Ciclo de gestión del riesgo",
-      "subtituloIndice": "Concepto",
-      "textoVoz": "Ciclo de gestión del riesgo. Módulo 2 · Seguridad, Prevención y Autocuidado.",
+      "tituloCorto": "Sismos",
+      "subtituloIndice": "Energía que se libera",
+      "textoVoz": "La placa de Nazca se hunde bajo la Sudamericana y acumula energía.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Ciclo de gestión del riesgo"
+          "texto": "Subducción"
         },
         {
           "tipo": "parrafo",
-          "texto": "Una gestión moderna de desastres actúa en tres fases continuas: antes (prevención, mitigación y preparación con simulacros y kit de emergencia), durante (respuesta coordinada y evacuación hacia zonas seguras) y después (rehabilitación y reconstrucción más resiliente)."
+          "texto": "Las dos placas se empujan y quedan trabadas. La tensión crece durante años, hasta que las rocas se rompen o deslizan. La energía liberada viaja como **ondas sísmicas**."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Medida",
+            "Qué informa"
+          ],
+          "filas": [
+            [
+              "Magnitud",
+              "Energía liberada: un solo valor por sismo"
+            ],
+            [
+              "Intensidad",
+              "Efectos percibidos: cambia según el lugar"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La escala de magnitud no crece de a poco: un punto más equivale a unas **32 veces más energía**. El terremoto de Valdivia de 1960, de magnitud 9,5, es el mayor registrado."
         },
         {
           "tipo": "figura",
           "figura": {
-            "tipo": "barras_comparacion",
-            "rotulo": "Componentes del enfoque preventivo frente a emergencias (escala 12)",
-            "pie": "Representación proporcional en escala de 12 unidades.",
-            "totalPartes": 12,
-            "barras": [
+            "tipo": "flujo_pasos",
+            "rotulo": "Qué hacer",
+            "pie": "Ensayarlo reduce el miedo y los errores.",
+            "pasos": [
               {
-                "etiqueta": "Prevención y planificación",
-                "pintadas": 5,
-                "color": "primario"
+                "etiqueta": "Antes",
+                "expresion": "Fijar muebles, tener un plan",
+                "detalle": "Ubicar llaves de gas y agua"
               },
               {
-                "etiqueta": "Respuesta y evacuación",
-                "pintadas": 4,
-                "color": "naranja"
+                "etiqueta": "Durante",
+                "expresion": "Protegerte de lo que cae",
+                "detalle": "Lejos de ventanas"
               },
               {
-                "etiqueta": "Recuperación resiliente",
-                "pintadas": 3,
-                "color": "primario"
+                "etiqueta": "Después",
+                "expresion": "Revisar gas y daños",
+                "detalle": "Evacuar si corresponde"
               }
             ]
           }
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Se puede predecir un terremoto?",
+          "respuesta": "No con fecha y hora. Se conocen las zonas de mayor probabilidad, y eso permite prepararse."
         }
       ]
     },
     {
       "numero": 4,
-      "tituloCorto": "Ejemplo guiado: reducir el riesgo de aluvión",
-      "subtituloIndice": "Ejemplo",
-      "textoVoz": "Ejemplo guiado: reducir el riesgo de aluvión. Módulo 2 · Seguridad, Prevención y Autocuidado.",
+      "tituloCorto": "Tsunamis",
+      "subtituloIndice": "El mar después del sismo",
+      "textoVoz": "Si un sismo te impide mantenerte en pie en la costa, evacúa de inmediato.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Ejemplo guiado: reducir el riesgo de aluvión"
+          "texto": "Una serie de olas"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un sismo submarino puede levantar o hundir el fondo marino y mover toda la columna de agua. En mar abierto la ola es baja y muy veloz. Cerca de la costa se frena y **gana altura**."
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Evacúa a pie hacia una zona segura en altura, según la señalización.",
+            "No esperes una alarma ni que el mar se recoja.",
+            "No vuelvas por objetos.",
+            "Quédate arriba hasta que la autoridad levante la alerta: la primera ola no siempre es la mayor."
+          ]
         },
         {
           "tipo": "ejemplo",
-          "kicker": "Diagnóstico territorial en zona precordillerana",
-          "enunciado": "Una localidad ubicada en la desembocadura de una quebrada seca registra lluvias intensas con isoterma cero alta (llueve donde normalmente nieva).",
+          "kicker": "Ejemplo 2 · Una sola decisión",
+          "enunciado": "Una familia siente un sismo fuerte en la playa. Las comunicaciones no funcionan.",
           "pasos": [
-            "Paso 1: Identifica la amenaza: remoción en masa o aluvión por saturación de suelos en pendiente.",
-            "Paso 2: Identifica la vulnerabilidad: viviendas emplazadas en el cauce natural y ausencia de alarmas tempranas.",
-            "Paso 3: Propone acciones de mitigación: obras de contención, zonificación que prohíba habitar el cauce y rutas de evacuación hacia terrenos altos.",
-            "Conclusión: Bajar la vulnerabilidad transforma un evento extremo en una emergencia manejable sin pérdida de vidas."
+            "No hay sirena ni mensaje.",
+            "El sismo ya es la señal.",
+            "Caminan 15 minutos hacia el cerro.",
+            "En 2010 también fallaron las comunicaciones: por eso la **autoevacuación** es clave."
           ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Siempre se recoge el mar antes de un tsunami?",
+          "respuesta": "No. A veces la primera señal es una subida del nivel del agua."
         }
       ]
     },
     {
       "numero": 5,
-      "tituloCorto": "Práctica de prevención y autocuidado",
-      "subtituloIndice": "Practica",
-      "textoVoz": "Práctica de prevención y autocuidado. Módulo 2 · Seguridad, Prevención y Autocuidado.",
+      "tituloCorto": "Volcanes",
+      "subtituloIndice": "Mucho más que lava",
+      "textoVoz": "Los lahares y la ceniza pueden afectar lugares lejanos al cráter.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Práctica de prevención y autocuidado"
+          "texto": "Peligros distintos"
         },
         {
-          "tipo": "subtitulo_h3",
-          "texto": "Evalúa escenarios reales"
+          "tipo": "tabla",
+          "columnas": [
+            "Peligro",
+            "Qué es"
+          ],
+          "filas": [
+            [
+              "Lava",
+              "Roca fundida; destruye, pero suele avanzar lento"
+            ],
+            [
+              "Lahar",
+              "Mezcla veloz de agua, ceniza y rocas por los cauces"
+            ],
+            [
+              "Ceniza",
+              "Partículas que afectan la respiración, los techos y los cultivos"
+            ],
+            [
+              "Flujo piroclástico",
+              "Nube muy caliente de gases y fragmentos"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "SERNAGEOMIN vigila los volcanes y comunica la alerta técnica con cuatro colores: **verde, amarilla, naranja y roja**. SENAPRED coordina la respuesta ante emergencias."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · ¿Por qué lejos del volcán?",
+          "enunciado": "Un pueblo está a 18 km del cráter, junto a un río que nace en el glaciar.",
+          "pasos": [
+            "Una erupción puede derretir el hielo.",
+            "El agua arrastra ceniza y rocas por el cauce.",
+            "El pueblo está expuesto a **lahares**, aunque la lava no llegue."
+          ]
         },
         {
           "tipo": "pausa_reflexiva",
-          "pregunta": "Desafío 1: Explica por qué un sismo de igual magnitud puede causar daños leves en una ciudad y catástrofes en otra.",
-          "respuesta": "Orientación: Usa los conceptos de vulnerabilidad estructural y preparación comunitaria."
-        },
-        {
-          "tipo": "pausa_reflexiva",
-          "pregunta": "Desafío 2: Indica cuatro elementos indispensables en un kit familiar de emergencia para 72 horas.",
-          "respuesta": "Orientación: Incluye agua, iluminación, comunicación y botiquín."
+          "pregunta": "¿Qué usar si cae ceniza?",
+          "respuesta": "Mascarilla, lentes y manga larga. Cierra ventanas y protege el agua almacenada."
         }
       ]
     },
     {
       "numero": 6,
-      "tituloCorto": "Cierre y vocabulario clave",
-      "subtituloIndice": "Cierre",
-      "textoVoz": "Cierre y vocabulario clave. Módulo 2 · Seguridad, Prevención y Autocuidado.",
+      "tituloCorto": "Agua: mucha o muy poca",
+      "subtituloIndice": "Sequía, inundaciones y aluviones",
+      "textoVoz": "El uso del suelo cambia el efecto de las lluvias.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Cierre y vocabulario clave"
+          "texto": "Tres problemas conectados"
         },
         {
-          "tipo": "subtitulo_h3",
-          "texto": "Conceptos clave"
+          "tipo": "tabla",
+          "columnas": [
+            "Desastre",
+            "Factor natural",
+            "Factor humano"
+          ],
+          "filas": [
+            [
+              "Sequía",
+              "Menos precipitaciones",
+              "Extracción excesiva"
+            ],
+            [
+              "Inundación",
+              "Lluvias intensas",
+              "Suelo pavimentado, viviendas en la ribera"
+            ],
+            [
+              "Aluvión",
+              "Lluvia en pendientes, isoterma alta",
+              "Construcción en quebradas"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La **isoterma 0 °C** es la altura donde el aire llega a esa temperatura. Más arriba suele nevar; más abajo, llover. Si sube, una zona mayor de la cordillera recibe lluvia y escurre más agua hacia las quebradas."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Un humedal vale por una obra",
+          "enunciado": "Una comuna quiere rellenar un humedal para construir.",
+          "pasos": [
+            "Hoy ese terreno absorbe parte de cada crecida.",
+            "Sin él, el agua llegará más rápido a las casas.",
+            "Conservarlo es una medida de **prevención**, además de proteger la biodiversidad."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Después de una sequía larga, ¿desaparece el riesgo de inundación?",
+          "respuesta": "No. El suelo seco puede absorber mal una lluvia intensa y los ríos recuperan sus cauces."
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Incendios forestales",
+      "subtituloIndice": "Un desastre casi siempre humano",
+      "textoVoz": "En Chile, casi todos los incendios forestales comienzan por acción humana.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Combustible, oxígeno y calor"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El fuego necesita los tres elementos. Temperaturas altas, baja humedad y viento facilitan que se expanda. Pero la chispa inicial suele venir de una **quema, una fogata, una colilla o una acción intencional**."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Medida",
+            "Qué elemento reduce"
+          ],
+          "filas": [
+            [
+              "Cortafuegos y limpieza de pasto seco",
+              "Combustible"
+            ],
+            [
+              "No hacer fogatas en días de calor y viento",
+              "Fuente de calor"
+            ],
+            [
+              "Avisar pronto al 130 (CONAF)",
+              "Tiempo de propagación"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Una casa en la interfaz",
+          "enunciado": "Una vivienda está junto a un bosque de pinos.",
+          "pasos": [
+            "Limpia un radio alrededor de la casa.",
+            "Retira hojas de techos y canaletas.",
+            "Guarda la leña lejos de los muros.",
+            "Tiene dos rutas de salida: **evacuar temprano** salva vidas."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué no conviene esperar a ver las llamas para evacuar?",
+          "respuesta": "El fuego puede avanzar muy rápido con viento y el humo bloquea la visión y los caminos."
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Prepararse en comunidad",
+      "subtituloIndice": "De la reacción a la prevención",
+      "textoVoz": "La gestión del riesgo comienza mucho antes de la emergencia.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Un ciclo de trabajo"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Las etapas de la gestión",
+            "pie": "Lo aprendido en una emergencia mejora la siguiente preparación.",
+            "pasos": [
+              {
+                "etiqueta": "Prevenir y preparar",
+                "expresion": "Planificar el territorio y ensayar",
+                "detalle": "Antes"
+              },
+              {
+                "etiqueta": "Responder",
+                "expresion": "Evacuar, rescatar, informar",
+                "detalle": "Durante"
+              },
+              {
+                "etiqueta": "Recuperar",
+                "expresion": "Reconstruir mejor",
+                "detalle": "Después"
+              }
+            ]
+          }
         },
         {
           "tipo": "lista_numerada",
           "items": [
-            "Amenaza: fenómeno natural o humano con potencial de causar daño.",
-            "Vulnerabilidad: grado de exposición y fragilidad de personas e infraestructura.",
-            "Resiliencia: capacidad de una comunidad para resistir, adaptarse y recuperarse tras un evento adverso.",
-            "Mitigación: medidas estructurales y educativas para disminuir impactos futuros."
+            "**Plan familiar:** punto de encuentro, rutas y un contacto fuera de la ciudad.",
+            "**Kit para 72 horas:** agua, alimentos, linterna, radio, botiquín, remedios y copia de documentos.",
+            "**Mapa de la comuna:** revisa zonas de inundación, tsunami o lahar.",
+            "**Necesidades distintas:** considera a personas mayores, con discapacidad y mascotas."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La **resiliencia** es la capacidad de resistir, adaptarse y recuperarse. No depende solo del ánimo: requiere organización, recursos e información."
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Cuidado con los rumores",
+          "parrafos": [
+            "En una emergencia, sigue a SENAPRED, SERNAGEOMIN y las autoridades locales. Reenviar un audio sin verificar puede poner a alguien en peligro."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Errores frecuentes y síntesis",
+      "subtituloIndice": "Lo esencial antes de practicar",
+      "textoVoz": "Revisa las confusiones comunes y las ideas que debes dominar.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Confusiones comunes"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Error",
+            "Corrección"
+          ],
+          "filas": [
+            [
+              "Amenaza y riesgo son iguales",
+              "El riesgo incluye exposición y vulnerabilidad"
+            ],
+            [
+              "Los desastres son solo naturales",
+              "También dependen de decisiones humanas"
+            ],
+            [
+              "Esperar la sirena de tsunami",
+              "Un sismo muy fuerte ya es la señal"
+            ],
+            [
+              "Magnitud e intensidad son iguales",
+              "Una mide energía; la otra, efectos"
+            ],
+            [
+              "Prepararse es comprar un kit",
+              "También es planificar y ensayar"
+            ]
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Cinco ideas para recordar"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Riesgo: amenaza, exposición y vulnerabilidad.",
+            "La subducción explica la sismicidad de Chile.",
+            "En la costa, sismo muy fuerte significa evacuar.",
+            "Casi todos los incendios forestales se pueden prevenir.",
+            "Planificar el territorio reduce desastres."
           ]
         }
       ]

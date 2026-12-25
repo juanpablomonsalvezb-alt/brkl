@@ -3,209 +3,464 @@
   "oaId": "cie-3m-m1-oa1",
   "curso": "3.º Medio",
   "asignatura": "Ciencias para la Ciudadanía",
-  "capituloEtiqueta": "M1 OA 1 · Módulo 1 · Bienestar y Salud",
-  "fuenteMineduc": "Referencia curricular: manual escolar oficial del módulo científico para media superior (Mineduc) y temario oficial de exámenes libres. Redacción, ejemplos y esquemas de elaboración propia.",
+  "capituloEtiqueta": "OA 1 · Módulo 1 · Bienestar y Salud",
+  "fuenteMineduc": "Referencia: Ciencias para la Ciudadanía 3.º y 4.º medio, Texto del Estudiante (MINEDUC, SM, edición especial), módulo 1, lección 1, págs. 8 a 29, y temario oficial de exámenes libres. Redacción, ejemplos y diagramas propios.",
   "paginas": [
     {
       "numero": 1,
-      "tituloCorto": "Portada de la guía",
-      "subtituloIndice": "Portada",
-      "textoVoz": "Portada de la guía. Explicar la interacción entre determinantes biológicos, hábitos cotidianos y entorno social en el bienestar físico y mental..",
+      "tituloCorto": "¿De qué depende la salud?",
+      "subtituloIndice": "Mucho más que no estar enfermo",
+      "textoVoz": "En esta guía aprenderás a reconocer qué factores influyen en la salud y cuáles pueden modificarse.",
       "bloques": [
         {
           "tipo": "apertura",
-          "numeroCapitulo": "11",
-          "etiquetaUnidad": "Módulo 1 · Bienestar y Salud · M1 OA 1",
-          "titulo": "Salud Integral y Factores de Riesgo"
+          "numeroCapitulo": "1",
+          "etiquetaUnidad": "Módulo 1 · Bienestar y Salud · OA 1",
+          "titulo": "Salud integral y factores de riesgo"
         },
         {
-          "tipo": "parrafo",
-          "texto": "La salud no es simplemente la ausencia de enfermedad: la Organización Mundial de la Salud la entiende como un equilibrio dinámico que abarca lo biológico, lo psicológico y lo social."
+          "tipo": "bajada",
+          "texto": "Dos hermanas crecieron en la misma casa. Una vive hoy junto a un parque; la otra, frente a una industria. ¿Cuánto de su salud depende de ellas y cuánto del lugar?"
         },
         {
-          "tipo": "parrafo",
-          "texto": "En esta guía examinarás cómo interactúan la genética, el ambiente que respiramos, los hábitos de descanso y alimentación, y el acceso a servicios de salud en nuestra vida cotidiana."
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "El cuerpo funciona como un conjunto de sistemas",
+            "Comer bien y moverse hace bien"
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Clasificar factores que influyen en la salud",
+            "Distinguir riesgo, causa y asociación",
+            "Leer porcentajes y tasas",
+            "Proponer medidas de prevención"
+          ]
         },
         {
           "tipo": "recuadro",
-          "titulo": "Propósito",
+          "titulo": "Salud integral",
           "parrafos": [
-            "Clasificarás determinantes de salud, distinguirás factores modificables de no modificables y evaluarás decisiones preventivas con evidencia."
+            "Incluye el bienestar **físico, mental y social**. Una persona puede no tener una enfermedad y, aun así, no estar bien."
           ]
         }
       ]
     },
     {
       "numero": 2,
-      "tituloCorto": "Determinantes de la salud humana",
-      "subtituloIndice": "Concepto",
-      "textoVoz": "Determinantes de la salud humana. Módulo 1 · Bienestar y Salud.",
+      "tituloCorto": "Un mapa de factores",
+      "subtituloIndice": "Biológicos, conductuales, ambientales y sociales",
+      "textoVoz": "La salud resulta de la interacción de varios tipos de factores.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Determinantes de la salud humana"
-        },
-        {
-          "tipo": "subtitulo_h3",
-          "texto": "Cuatro dimensiones interconectadas"
-        },
-        {
-          "tipo": "parrafo",
-          "texto": "Cada enfermedad o estado de bienestar resulta de múltiples causas combinadas. Un antecedente genético puede elevar el riesgo de hipertensión, pero la dieta, la actividad física y el manejo del estrés influyen decisivamente en si aparece o no."
-        },
-        {
-          "tipo": "subtitulo_h3",
-          "texto": "Clasificación de determinantes de salud"
+          "texto": "Cuatro grupos que se combinan"
         },
         {
           "tipo": "tabla",
           "columnas": [
-            "Dimensión",
-            "Ejemplos concretos",
-            "¿Es modificable?"
+            "Tipo",
+            "Ejemplos"
           ],
           "filas": [
             [
-              "Biológica",
-              "Carga genética, edad, sexo biológico",
-              "Principalmente no modificable"
+              "Biológico",
+              "Edad, herencia, funcionamiento hormonal"
             ],
             [
-              "Estilos de vida",
-              "Sueño, alimentación, actividad física, consumo de sustancias",
-              "Altamente modificable"
+              "Conductual",
+              "Alimentación, sueño, actividad física, consumo de drogas"
             ],
             [
-              "Entorno físico",
-              "Calidad del aire, agua potable, ruido urbano, vivienda",
-              "Modificable con políticas públicas"
+              "Ambiental",
+              "Aire, agua, ruido, radiación solar"
             ],
             [
-              "Sistema de salud",
-              "Acceso oportuno a vacunación, control preventivo y atención",
-              "Modificable colectivamente"
+              "Social",
+              "Ingresos, vivienda, educación, redes de apoyo"
             ]
           ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un **factor de riesgo** aumenta la probabilidad de un problema de salud. Un **factor protector** la reduce. Ninguno garantiza un resultado: hablamos de probabilidades."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "¿Se puede cambiar?",
+            "pie": "Modificable no quiere decir que dependa de una sola persona.",
+            "nodos": [
+              {
+                "titulo": "No modificable",
+                "detalle": "Edad y herencia biológica"
+              },
+              {
+                "titulo": "Modificable por la persona",
+                "detalle": "Algunos hábitos"
+              },
+              {
+                "titulo": "Modificable en comunidad",
+                "detalle": "Aire, plazas, precios, atención de salud"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿El acceso a un consultorio es un factor de salud?",
+          "respuesta": "Sí. Es un factor social: influye en que un problema se detecte y se trate a tiempo."
         }
       ]
     },
     {
       "numero": 3,
-      "tituloCorto": "Estrés, sueño y salud mental juvenil",
-      "subtituloIndice": "Concepto",
-      "textoVoz": "Estrés, sueño y salud mental juvenil. Módulo 1 · Bienestar y Salud.",
+      "tituloCorto": "Alimentación y energía",
+      "subtituloIndice": "Equilibrio, calidad y acceso",
+      "textoVoz": "La alimentación aporta energía y también los nutrientes que el cuerpo necesita.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Estrés, sueño y salud mental juvenil"
+          "texto": "Cantidad y calidad"
         },
         {
           "tipo": "parrafo",
-          "texto": "Durante la adolescencia, el cerebro reorganiza conexiones clave para regular emociones y consolidar aprendizajes. Dormir menos de 8 horas de manera crónica eleva el cortisol, debilita la memoria de trabajo y aumenta la irritabilidad."
+          "texto": "Si durante mucho tiempo entra más energía de la que se gasta, el cuerpo la guarda como grasa. Ese exceso se asocia con **diabetes tipo 2**, hipertensión y enfermedades cardiovasculares. Pero no basta contar calorías: también se necesitan vitaminas, minerales, fibra y proteínas."
         },
         {
-          "tipo": "parrafo",
-          "texto": "Del mismo modo, el consumo temprano de alcohol, tabaco o vapeadores afecta el desarrollo pulmonar y neurológico, generando dependencia y reduciendo el rendimiento físico."
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Dos colaciones",
+          "enunciado": "Una bebida y una manzana con frutos secos pueden aportar una energía parecida.",
+          "pasos": [
+            "La bebida entrega casi solo azúcar.",
+            "La fruta y los frutos secos aportan fibra, vitaminas y grasas saludables.",
+            "Conclusión: igual energía no significa igual **calidad nutricional**."
+          ]
         },
         {
-          "tipo": "figura",
-          "figura": {
-            "tipo": "barras_comparacion",
-            "rotulo": "Peso relativo aproximado de factores sobre la salud poblacional (modelo Lalonde, escala 10)",
-            "pie": "Representación proporcional en escala de 10 unidades.",
-            "totalPartes": 10,
-            "barras": [
-              {
-                "etiqueta": "Estilos de vida",
-                "pintadas": 4,
-                "color": "primario"
-              },
-              {
-                "etiqueta": "Biología humana",
-                "pintadas": 3,
-                "color": "naranja"
-              },
-              {
-                "etiqueta": "Entorno y sistema",
-                "pintadas": 3,
-                "color": "primario"
-              }
-            ]
-          }
+          "tipo": "alerta",
+          "titulo": "Comer bien no es solo decidir",
+          "parrafos": [
+            "El precio, el tiempo y las tiendas del barrio limitan las opciones. Por eso existen medidas colectivas, como los sellos de advertencia o los kioscos saludables."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Puede haber malnutrición en alguien con sobrepeso?",
+          "respuesta": "Sí. Puede consumir mucha energía y, a la vez, pocos nutrientes esenciales."
         }
       ]
     },
     {
       "numero": 4,
-      "tituloCorto": "Ejemplo guiado: analizar un caso de salud",
-      "subtituloIndice": "Ejemplo",
-      "textoVoz": "Ejemplo guiado: analizar un caso de salud. Módulo 1 · Bienestar y Salud.",
+      "tituloCorto": "Moverse y descansar",
+      "subtituloIndice": "Dos hábitos que se potencian",
+      "textoVoz": "La actividad física y el sueño influyen en el cuerpo y en la mente.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Ejemplo guiado: analizar un caso de salud"
+          "texto": "Qué cambia en el organismo"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Hábito",
+            "Qué favorece"
+          ],
+          "filas": [
+            [
+              "Actividad física",
+              "Corazón, músculos, huesos y ánimo"
+            ],
+            [
+              "Sueño suficiente",
+              "Memoria, defensas y reparación del cuerpo"
+            ],
+            [
+              "Pausas y apoyo social",
+              "Manejo del estrés"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El **estrés breve** puede ayudarte a reaccionar, por ejemplo, antes de una presentación. El **estrés crónico** mantiene al cuerpo en alerta y se relaciona con problemas digestivos, cardiovasculares y de ánimo."
         },
         {
           "tipo": "ejemplo",
-          "kicker": "Evaluar factores de riesgo en una comuna",
-          "enunciado": "En un barrio industrial con altos niveles de material particulado PM2,5 se observa un aumento de crisis asmáticas en escolares que además pasan muchas horas en interiores con humo de tabaco.",
+          "kicker": "Ejemplo 2 · Una cadena de efectos",
+          "enunciado": "Nicolás usa el teléfono hasta las dos de la mañana.",
           "pasos": [
-            "Paso 1: Identifica el factor ambiental externo (contaminación atmosférica por PM2,5).",
-            "Paso 2: Identifica el factor conductual modificable (exposición a humo intradomiciliario).",
-            "Paso 3: Distingue la predisposición biológica (hiperreactividad bronquial).",
-            "Paso 4: Propone medidas complementarias (espacios libres de humo en el hogar y alerta ambiental comunitaria).",
-            "Conclusión: La prevención eficaz combina hábitos saludables individuales con mejoras en el ambiente compartido."
+            "Duerme poco y despierta cansado.",
+            "Deja de entrenar porque no tiene energía.",
+            "Se siente más tenso y le cuesta dormir.",
+            "Un solo cambio, como dejar el teléfono fuera de la pieza, puede **cortar el círculo**."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Pedir ayuda también es autocuidado",
+          "parrafos": [
+            "Si la tristeza o la angustia duran semanas o afectan tu vida diaria, habla con una persona adulta de confianza o llama a **Salud Responde: 600 360 7777**."
           ]
         }
       ]
     },
     {
       "numero": 5,
-      "tituloCorto": "Práctica de análisis",
-      "subtituloIndice": "Practica",
-      "textoVoz": "Práctica de análisis. Módulo 1 · Bienestar y Salud.",
+      "tituloCorto": "Drogas y dependencia",
+      "subtituloIndice": "Lo que ocurre en el cerebro",
+      "textoVoz": "Las drogas alteran el funcionamiento del cuerpo y del cerebro.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Práctica de análisis"
+          "texto": "Legal no significa inofensivo"
         },
         {
-          "tipo": "subtitulo_h3",
-          "texto": "Aplica el enfoque multidimensional"
+          "tipo": "parrafo",
+          "texto": "El alcohol y el tabaco son legales para personas adultas, pero causan daño. La **dependencia** aparece cuando el cuerpo y el cerebro se adaptan a una sustancia: cuesta dejarla y se necesita para sentirse normal."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Idea frecuente",
+            "Qué se sabe"
+          ],
+          "filas": [
+            [
+              "«Vapear es solo vapor»",
+              "Muchos líquidos tienen nicotina, que genera dependencia"
+            ],
+            [
+              "«Lo dejo cuando quiera»",
+              "La dependencia reduce la capacidad de elegir"
+            ],
+            [
+              "«Es un tema de debilidad»",
+              "Influyen la biología, el entorno y la salud mental"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La adolescencia es una etapa sensible porque las zonas del cerebro que controlan los impulsos y planifican **siguen madurando**."
         },
         {
           "tipo": "pausa_reflexiva",
-          "pregunta": "Desafío 1: Señala dos factores modificables y uno no modificable relacionados con la salud cardiovascular.",
-          "respuesta": "Orientación: Distingue entre herencia familiar y hábitos diarios."
-        },
-        {
-          "tipo": "pausa_reflexiva",
-          "pregunta": "Desafío 2: Explica por qué la falta crónica de sueño afecta tanto la salud mental como la inmunidad.",
-          "respuesta": "Orientación: Considera el rol del descanso en la regulación hormonal y cerebral."
+          "pregunta": "¿Por qué culpar a una persona dependiente ayuda poco?",
+          "respuesta": "Porque aumenta la vergüenza y aleja de la ayuda. Un tratamiento considera las causas biológicas, psicológicas y sociales."
         }
       ]
     },
     {
       "numero": 6,
-      "tituloCorto": "Cierre y vocabulario clave",
-      "subtituloIndice": "Cierre",
-      "textoVoz": "Cierre y vocabulario clave. Módulo 1 · Bienestar y Salud.",
+      "tituloCorto": "El ambiente que respiramos",
+      "subtituloIndice": "Aire, agua y comunidades expuestas",
+      "textoVoz": "La contaminación afecta más a quienes viven cerca de sus fuentes.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Cierre y vocabulario clave"
+          "texto": "De la fuente a la persona"
         },
         {
-          "tipo": "subtitulo_h3",
-          "texto": "Conceptos clave"
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "La ruta de un contaminante",
+            "pie": "Cortar cualquiera de estos pasos reduce el daño.",
+            "pasos": [
+              {
+                "etiqueta": "Fuente",
+                "expresion": "Quién lo emite",
+                "detalle": "Leña húmeda, autos, industria"
+              },
+              {
+                "etiqueta": "Exposición",
+                "expresion": "Cómo llega",
+                "detalle": "Respirar, beber, tocar"
+              },
+              {
+                "etiqueta": "Efecto",
+                "expresion": "Qué provoca",
+                "detalle": "Irritación, asma, enfermedad crónica"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En Quintero y Puchuncaví, comunidades enteras han sufrido episodios de intoxicación por gases. Casos así muestran un problema de **justicia ambiental**: los costos de una actividad los paga sobre todo quien vive al lado."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Leña seca",
+          "enunciado": "Una familia calefacciona con leña húmeda.",
+          "pasos": [
+            "La humedad impide una buena combustión.",
+            "Se libera más humo y material particulado.",
+            "Usar leña seca reduce la emisión en la **fuente**; ventilar y aislar la casa reduce la **exposición**."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Basta con que cada familia use leña seca?",
+          "respuesta": "Ayuda, pero no alcanza. También se requieren normas, control y apoyo para cambiar la calefacción."
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Sol y piel",
+      "subtituloIndice": "Riesgo y beneficio",
+      "textoVoz": "La radiación ultravioleta puede dañar el ADN, pero una exposición breve ayuda a producir vitamina D.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Tres tipos de radiación UV"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Tipo",
+            "Qué ocurre"
+          ],
+          "filas": [
+            [
+              "UV-A",
+              "Llega a capas profundas de la piel y la envejece"
+            ],
+            [
+              "UV-B",
+              "Causa quemaduras y puede dañar el ADN"
+            ],
+            [
+              "UV-C",
+              "La capa de ozono la absorbe antes de llegar al suelo"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Ese daño se **acumula**. Con los años puede provocar que las células se multipliquen sin control: es el cáncer de piel."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Al mismo tiempo, la piel necesita algo de sol para fabricar **vitamina D**, importante para los huesos. La solución no es evitar el sol por completo, sino cuidar la hora y la duración."
         },
         {
           "tipo": "lista_numerada",
           "items": [
-            "Determinante social de salud: condición del entorno donde las personas nacen, estudian y trabajan.",
-            "Factor de riesgo: rasgo o exposición que incrementa la probabilidad de enfermar.",
-            "Factor protector: hábito o condición comunitaria que fortalece el bienestar.",
-            "Prevención primaria: acciones destinadas a evitar la aparición de enfermedades antes de que ocurran."
+            "Consulta el índice UV del día.",
+            "Busca sombra en las horas centrales.",
+            "Usa gorro, ropa y protector solar, y vuelve a aplicarlo.",
+            "Consulta si un lunar cambia de forma, color o tamaño."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Nublado no es protegido",
+          "parrafos": [
+            "Las nubes dejan pasar parte de la radiación UV. Además, la nieve, la arena y el agua la reflejan."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Interpretar datos de salud",
+      "subtituloIndice": "Proporción, asociación y causa",
+      "textoVoz": "Dos variables pueden cambiar juntas sin que una sea la causa de la otra.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Primero, compara bien"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Casos o porcentaje",
+          "enunciado": "En el liceo Norte, 24 de 120 estudiantes fuman. En el liceo Sur, 30 de 250.",
+          "pasos": [
+            "Norte: 24 / 120 = 0,20 = 20 %.",
+            "Sur: 30 / 250 = 0,12 = 12 %.",
+            "Sur tiene más casos, pero Norte tiene **mayor proporción**."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Después, pregunta por la causa"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un estudio encuentra que quienes desayunan tienen mejores notas. Puede que el desayuno ayude. También es posible que quienes desayunan duerman más o tengan más apoyo en casa. Ese tercer elemento es un **factor de confusión**."
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "¿Cuántas personas participaron?",
+            "¿Se comparó con otro grupo?",
+            "¿Qué otros factores podrían explicar el resultado?",
+            "¿Otros estudios encontraron lo mismo?"
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Asociación significa que el dato no sirve?",
+          "respuesta": "Sí sirve: orienta nuevas preguntas y puede justificar precauciones. Solo hay que evitar afirmar más de lo que muestra."
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Errores frecuentes y síntesis",
+      "subtituloIndice": "Lo esencial antes de practicar",
+      "textoVoz": "Revisa las confusiones comunes y las ideas que debes dominar.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Confusiones comunes"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Error",
+            "Corrección"
+          ],
+          "filas": [
+            [
+              "Salud es no estar enfermo",
+              "Incluye bienestar físico, mental y social"
+            ],
+            [
+              "Riesgo es certeza",
+              "Es una mayor probabilidad"
+            ],
+            [
+              "Todo depende de la voluntad",
+              "También influyen ambiente y condiciones sociales"
+            ],
+            [
+              "Más casos es más riesgo",
+              "Hay que comparar proporciones"
+            ],
+            [
+              "Asociación es causa",
+              "Se necesitan más pruebas"
+            ]
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Cinco ideas para recordar"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "La salud depende de factores que interactúan.",
+            "Hay factores modificables por la persona y por la comunidad.",
+            "La prevención primaria actúa antes de la enfermedad.",
+            "La contaminación no afecta a todos por igual.",
+            "Un buen dato se interpreta con su total y su contexto."
           ]
         }
       ]

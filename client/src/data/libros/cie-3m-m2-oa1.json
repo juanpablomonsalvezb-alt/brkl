@@ -3,207 +3,492 @@
   "oaId": "cie-3m-m2-oa1",
   "curso": "3.º Medio",
   "asignatura": "Ciencias para la Ciudadanía",
-  "capituloEtiqueta": "M2 OA 1 · Módulo 2 · Seguridad, Prevención y Autocuidado",
-  "fuenteMineduc": "Referencia curricular: manual escolar oficial del módulo científico para media superior (Mineduc) y temario oficial de exámenes libres. Redacción, ejemplos y esquemas de elaboración propia.",
+  "capituloEtiqueta": "OA 1 · Módulo 2 · Seguridad, Prevención y Autocuidado",
+  "fuenteMineduc": "Referencia: Ciencias para la Ciudadanía 3.º y 4.º medio, Texto del Estudiante (MINEDUC, SM, edición especial), módulo 2, lección 2, págs. 76 a 95, y temario oficial de exámenes libres. Redacción, ejemplos y diagramas propios.",
   "paginas": [
     {
       "numero": 1,
-      "tituloCorto": "Portada de la guía",
-      "subtituloIndice": "Portada",
-      "textoVoz": "Portada de la guía. Interpretar etiquetas y pictogramas SGA, reconocer mezclas peligrosas en el hogar y aplicar normas de manipulación segura..",
+      "tituloCorto": "Química bajo el lavaplatos",
+      "subtituloIndice": "Productos útiles que exigen cuidado",
+      "textoVoz": "En esta guía aprenderás a leer etiquetas y a usar, guardar y desechar productos químicos con seguridad.",
       "bloques": [
         {
           "tipo": "apertura",
-          "numeroCapitulo": "21",
-          "etiquetaUnidad": "Módulo 2 · Seguridad, Prevención y Autocuidado · M2 OA 1",
-          "titulo": "Química Cotidiana: Beneficios y Riesgos"
+          "numeroCapitulo": "1",
+          "etiquetaUnidad": "Módulo 2 · Seguridad, Prevención y Autocuidado · OA 1",
+          "titulo": "Química cotidiana: beneficios y riesgos"
         },
         {
-          "tipo": "parrafo",
-          "texto": "Detergentes, cloro, medicamentos, solventes de pintura y pilas forman parte de nuestra rutina diaria. Aunque resuelven tareas útiles de limpieza, salud y energía, su mal uso puede provocar intoxicaciones o quemaduras."
+          "tipo": "bajada",
+          "texto": "Champú, cloro, remedios, pinturas, pilas. Una casa común guarda decenas de productos químicos. La mayoría es segura, si sabemos cómo tratarlos."
         },
         {
-          "tipo": "parrafo",
-          "texto": "En esta guía aprenderás a leer el rotulado internacional de seguridad química (SGA), identificar incompatibilidades peligrosas y manejar residuos domésticos de manera responsable."
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Una reacción química forma sustancias nuevas",
+            "La concentración cambia el efecto de una solución"
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Interpretar los pictogramas del SGA",
+            "Evitar mezclas peligrosas",
+            "Actuar ante una intoxicación",
+            "Elegir cómo desechar cada producto"
+          ]
         },
         {
           "tipo": "recuadro",
-          "titulo": "Propósito",
+          "titulo": "Químico no significa tóxico",
           "parrafos": [
-            "Reconocerás pictogramas de peligro, explicarás por qué ciertas mezclas domésticas son tóxicas y diseñarás protocolos básicos de seguridad."
+            "El agua, la sal y el aire también están formados por sustancias químicas. Lo que importa es **cuál es, cuánto hay y cómo se usa**."
           ]
         }
       ]
     },
     {
       "numero": 2,
-      "tituloCorto": "Pictogramas SGA y lectura de etiquetas",
-      "subtituloIndice": "Concepto",
-      "textoVoz": "Pictogramas SGA y lectura de etiquetas. Módulo 2 · Seguridad, Prevención y Autocuidado.",
+      "tituloCorto": "Peligro y riesgo",
+      "subtituloIndice": "La dosis y la exposición importan",
+      "textoVoz": "El riesgo depende del peligro del producto y de la exposición a él.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Pictogramas SGA y lectura de etiquetas"
-        },
-        {
-          "tipo": "parrafo",
-          "texto": "El Sistema Globalmente Armonizado (SGA) unifica en todo el mundo los símbolos de advertencia en envases químicos mediante rombos de borde rojo. Leer la etiqueta antes de abrir un producto previene la mayoría de los accidentes domésticos."
-        },
-        {
-          "tipo": "subtitulo_h3",
-          "texto": "Peligros frecuentes en productos cotidianos"
+          "texto": "Dos palabras parecidas"
         },
         {
           "tipo": "tabla",
           "columnas": [
-            "Categoría SGA",
-            "Qué advierte",
-            "Ejemplos habituales"
+            "Concepto",
+            "Significado",
+            "Ejemplo"
           ],
           "filas": [
             [
-              "Inflamable",
-              "Puede encenderse con chispas o calor",
-              "Alcohol gel, aerosoles, diluyentes, acetona"
+              "Peligro",
+              "Capacidad de causar daño",
+              "La soda cáustica quema la piel"
             ],
             [
-              "Corrosivo",
-              "Daña tejidos vivos y corroe metales",
-              "Destapacañerías alcalinos, ácido muriático"
+              "Exposición",
+              "Contacto con el producto",
+              "Salpicadura, vapor, ingestión"
             ],
             [
-              "Toxicidad aguda",
-              "Peligroso al inhalar, ingerir o tocar",
-              "Plaguicidas, raticidas, ciertos solventes"
-            ],
-            [
-              "Peligro ambiental",
-              "Contamina cursos de agua y fauna acuática",
-              "Pilas, aceites usados, restos de pintura"
+              "Riesgo",
+              "Probabilidad de que el daño ocurra",
+              "Alto sin guantes; bajo si está bien guardada"
             ]
           ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un producto muy peligroso puede representar poco riesgo si está cerrado y bajo llave. Uno moderado puede ser riesgoso en un baño **pequeño y sin ventilación**."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · El mismo limpiador",
+          "enunciado": "Una persona usa cloro diluido con la ventana abierta. Otra lo usa puro, en un baño cerrado.",
+          "pasos": [
+            "El peligro del producto es el mismo.",
+            "La segunda recibe más vapores y durante más tiempo.",
+            "Su **riesgo** es mayor."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿«Natural» quiere decir seguro?",
+          "respuesta": "No. Hay plantas y hongos muy venenosos. El origen no indica el riesgo."
         }
       ]
     },
     {
       "numero": 3,
-      "tituloCorto": "Mezclas incompatibles en el hogar",
-      "subtituloIndice": "Concepto",
-      "textoVoz": "Mezclas incompatibles en el hogar. Módulo 2 · Seguridad, Prevención y Autocuidado.",
+      "tituloCorto": "Leer una etiqueta",
+      "subtituloIndice": "El lenguaje común de los pictogramas",
+      "textoVoz": "El Sistema Globalmente Armonizado usa los mismos símbolos en distintos países.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Mezclas incompatibles en el hogar"
+          "texto": "Rombos rojos que hablan"
         },
         {
-          "tipo": "recuadro",
-          "titulo": "Nunca mezcles cloro con ácidos o amoníaco",
-          "parrafos": [
-            "Combinar hipoclorito de sodio (cloro doméstico) con ácido muriático o vinagre libera gas cloro, altamente irritante para las vías respiratorias. Mezclarlo con amoníaco genera cloraminas tóxicas."
+          "tipo": "tabla",
+          "columnas": [
+            "Símbolo",
+            "Significa",
+            "Qué hacer"
+          ],
+          "filas": [
+            [
+              "Llama",
+              "Inflamable",
+              "Alejar del calor y las chispas"
+            ],
+            [
+              "Gotas sobre una mano",
+              "Corrosivo",
+              "Usar guantes y lentes"
+            ],
+            [
+              "Calavera",
+              "Tóxico agudo severo",
+              "Evitar todo contacto e inhalación"
+            ],
+            [
+              "Silueta con estrella",
+              "Peligro grave para la salud",
+              "Reducir la exposición"
+            ],
+            [
+              "Pez y árbol",
+              "Daña el ambiente",
+              "No verter al desagüe"
+            ],
+            [
+              "Cilindro",
+              "Gas a presión",
+              "No golpear ni calentar"
+            ]
           ]
         },
         {
-          "tipo": "parrafo",
-          "texto": "Otra regla esencial es jamás trasvasar líquidos de limpieza a botellas de bebidas: esa práctica origina con frecuencia intoxicaciones accidentales en la infancia."
+          "tipo": "subtitulo",
+          "texto": "Otras partes de la etiqueta"
         },
         {
-          "tipo": "figura",
-          "figura": {
-            "tipo": "barras_comparacion",
-            "rotulo": "Causas frecuentes de incidentes químicos domésticos prevenibles (escala 10)",
-            "pie": "Representación proporcional en escala de 10 unidades.",
-            "totalPartes": 10,
-            "barras": [
-              {
-                "etiqueta": "Mezclas incompatibles",
-                "pintadas": 4,
-                "color": "primario"
-              },
-              {
-                "etiqueta": "Envases sin rótulo",
-                "pintadas": 3,
-                "color": "naranja"
-              },
-              {
-                "etiqueta": "Almacenaje al alcance de niños",
-                "pintadas": 3,
-                "color": "primario"
-              }
-            ]
-          }
+          "tipo": "parrafo",
+          "texto": "La **palabra de advertencia** es «peligro» o «atención»; la primera indica mayor gravedad. Las **indicaciones de peligro** describen el daño y las **de precaución** dicen cómo evitarlo. También figuran el nombre del producto y los datos del fabricante."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿«Usar en un lugar ventilado» es peligro o precaución?",
+          "respuesta": "Es una indicación de precaución: dice qué hacer."
         }
       ]
     },
     {
       "numero": 4,
-      "tituloCorto": "Ejemplo guiado: protocolo seguro de limpieza",
-      "subtituloIndice": "Ejemplo",
-      "textoVoz": "Ejemplo guiado: protocolo seguro de limpieza. Módulo 2 · Seguridad, Prevención y Autocuidado.",
+      "tituloCorto": "Mezclas que nunca debes hacer",
+      "subtituloIndice": "Reacciones que liberan gases",
+      "textoVoz": "Dos productos seguros por separado pueden ser peligrosos al mezclarse.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Ejemplo guiado: protocolo seguro de limpieza"
+          "texto": "El cloro no combina"
         },
         {
-          "tipo": "ejemplo",
-          "kicker": "Evaluar una práctica de desinfección",
-          "enunciado": "Una persona planea limpiar un baño cerrado mezclando cloro con un limpiador antisarro ácido para 'potenciar el efecto'. ¿Qué riesgo existe y qué alternativa segura debe usar?",
-          "pasos": [
-            "Paso 1: Identifica los reactivos: hipoclorito de sodio (básico/oxidante) más limpiador ácido.",
-            "Paso 2: Explica la reacción peligrosa: se desprende gas cloro irritante que en un espacio cerrado puede causar daño pulmonar agudo.",
-            "Paso 3: Define la práctica segura: usar un solo producto a la vez, enjuagar con agua abundante entre aplicaciones, ventilar el baño y usar guantes.",
-            "Conclusión: Nunca se combinan desinfectantes distintos; la eficacia depende de la dosis y el tiempo de contacto, no de mezclas riesgosas."
+          "tipo": "tabla",
+          "columnas": [
+            "Nunca mezcles cloro con…",
+            "Porque puede liberar"
+          ],
+          "filas": [
+            [
+              "Amoníaco o limpiavidrios que lo contengan",
+              "Cloraminas, que dañan los pulmones"
+            ],
+            [
+              "Vinagre, ácido muriático o antisarro",
+              "Gas cloro, muy irritante"
+            ],
+            [
+              "Alcohol",
+              "Compuestos tóxicos"
+            ]
           ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Tampoco uses cloro con **agua caliente**: libera vapores y pierde parte de su capacidad para desinfectar. Se diluye en agua fría y se aplica después de limpiar."
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Si ya ocurrió",
+          "parrafos": [
+            "Si sientes un olor fuerte o ardor en los ojos, **sal del lugar**, deja abierta la puerta y no vuelvas a entrar. Pide ayuda si hay tos o dificultad para respirar."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué mezclar no limpia mejor?",
+          "respuesta": "Porque los productos reaccionan entre sí y se consumen. Se pierde eficacia y aparecen sustancias nuevas."
         }
       ]
     },
     {
       "numero": 5,
-      "tituloCorto": "Práctica de seguridad química",
-      "subtituloIndice": "Practica",
-      "textoVoz": "Práctica de seguridad química. Módulo 2 · Seguridad, Prevención y Autocuidado.",
+      "tituloCorto": "Usar y guardar",
+      "subtituloIndice": "Hábitos que evitan accidentes",
+      "textoVoz": "El envase original conserva la información que se necesita en una emergencia.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Práctica de seguridad química"
+          "texto": "Antes, durante y después"
         },
         {
-          "tipo": "subtitulo_h3",
-          "texto": "Aplica normas de autocuidado"
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Tres momentos",
+            "pie": "Los accidentes suelen ocurrir por saltarse uno.",
+            "pasos": [
+              {
+                "etiqueta": "Antes",
+                "expresion": "Leer la etiqueta y ventilar",
+                "detalle": "Preparar guantes y lentes"
+              },
+              {
+                "etiqueta": "Durante",
+                "expresion": "Usar la cantidad indicada",
+                "detalle": "No comer ni mezclar"
+              },
+              {
+                "etiqueta": "Después",
+                "expresion": "Cerrar bien y guardar",
+                "detalle": "Lavarse las manos"
+              }
+            ]
+          }
         },
         {
-          "tipo": "pausa_reflexiva",
-          "pregunta": "Desafío 1: Señala tres reglas básicas para almacenar medicamentos y productos de limpieza en una vivienda.",
-          "respuesta": "Orientación: Considera envase original, altura y ventilación."
+          "tipo": "lista_numerada",
+          "items": [
+            "Guarda los productos en altura o bajo llave, lejos de alimentos.",
+            "Consérvalos en su envase original.",
+            "Evita la luz directa, el calor y la humedad.",
+            "Separa los que pueden reaccionar entre sí.",
+            "Revisa cada cierto tiempo las fechas de vencimiento."
+          ]
         },
         {
-          "tipo": "pausa_reflexiva",
-          "pregunta": "Desafío 2: Explica por qué las pilas agotadas y medicamentos vencidos no deben botarse en la basura común ni al desagüe.",
-          "respuesta": "Orientación: Piensa en metales pesados y contaminación de aguas subterráneas."
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · La botella equivocada",
+          "enunciado": "En un taller guardan parafina en una botella de jugo.",
+          "pasos": [
+            "Pierde la etiqueta: nadie sabe qué contiene.",
+            "Parece una bebida.",
+            "Solución: devolverla a su envase o a uno apropiado, **rotulado** y fuera del alcance."
+          ]
         }
       ]
     },
     {
       "numero": 6,
-      "tituloCorto": "Cierre y vocabulario clave",
-      "subtituloIndice": "Cierre",
-      "textoVoz": "Cierre y vocabulario clave. Módulo 2 · Seguridad, Prevención y Autocuidado.",
+      "tituloCorto": "Medicamentos",
+      "subtituloIndice": "También son productos químicos",
+      "textoVoz": "Un medicamento adecuado para una persona puede dañar a otra.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Cierre y vocabulario clave"
+          "texto": "La receta mira a la persona"
         },
         {
-          "tipo": "subtitulo_h3",
-          "texto": "Términos esenciales"
+          "tipo": "parrafo",
+          "texto": "La dosis depende de la edad, el peso, otras enfermedades y otros remedios. **Automedicarse** puede ocultar un problema, causar una reacción o favorecer bacterias resistentes."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Situación",
+            "Riesgo"
+          ],
+          "filas": [
+            [
+              "Tomar más para mejorar antes",
+              "Intoxicación, incluso con remedios comunes"
+            ],
+            [
+              "Combinar dos antigripales",
+              "Repetir el mismo componente sin notarlo"
+            ],
+            [
+              "Comprar en la feria",
+              "Producto falso, vencido o mal conservado"
+            ],
+            [
+              "Guardar remedios en el baño",
+              "Se alteran por la humedad"
+            ]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "El paracetamol también tiene límite",
+          "parrafos": [
+            "Está en muchos remedios para el resfrío. En exceso puede dañar gravemente el hígado. Lee los componentes y respeta la dosis."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Qué información trae el folleto de un medicamento?",
+          "respuesta": "Para qué sirve, cómo se usa, contraindicaciones, efectos adversos y cómo conservarlo."
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Actuar ante una emergencia",
+      "subtituloIndice": "Primeros minutos",
+      "textoVoz": "Ante una intoxicación, pide ayuda y ten el envase a mano.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Qué hacer según el contacto"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Contacto",
+            "Primera acción"
+          ],
+          "filas": [
+            [
+              "Inhaló vapores",
+              "Llevar a un lugar con aire fresco, sin exponerte tú"
+            ],
+            [
+              "Cayó en la piel",
+              "Quitar la ropa mojada y enjuagar 15 a 20 minutos"
+            ],
+            [
+              "Cayó en los ojos",
+              "Enjuagar con agua por 20 minutos"
+            ],
+            [
+              "Lo tragó",
+              "Llamar de inmediato; no provocar vómitos"
+            ]
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Números que conviene guardar",
+          "parrafos": [
+            "**Emergencias toxicológicas (CITUC): 2 2635 3800**, las 24 horas. **SAMU: 131.** Bomberos: 132. Salud Responde: 600 360 7777."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Por qué no provocar vómitos",
+          "parrafos": [
+            "Si el producto es corrosivo, volverá a quemar al salir. Además, la persona puede ahogarse."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Qué datos pedirán por teléfono?",
+          "respuesta": "Qué producto fue, cuánto, a qué hora, la edad de la persona y qué síntomas tiene."
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Desechar bien",
+      "subtituloIndice": "El desagüe no es un basurero",
+      "textoVoz": "Un desecho mal eliminado vuelve al ambiente y a las personas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cada residuo tiene un destino"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Residuo",
+            "Destino"
+          ],
+          "filas": [
+            [
+              "Pilas y baterías",
+              "Punto de recolección autorizado"
+            ],
+            [
+              "Medicamentos vencidos",
+              "Farmacias o centros que los reciban"
+            ],
+            [
+              "Pintura, diluyente, aceite de motor",
+              "Punto limpio o gestor autorizado"
+            ],
+            [
+              "Envases vacíos de limpieza",
+              "Según la etiqueta; muchos se reciclan"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Una pila en el patio",
+          "enunciado": "Una pila enterrada se corroe con el tiempo.",
+          "pasos": [
+            "Sus metales pasan al suelo.",
+            "La lluvia los arrastra hacia el agua.",
+            "Pueden entrar a la cadena alimentaria y **acumularse** en los organismos."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Lo mejor es generar menos residuo: comprar solo lo necesario, elegir recargas y productos biodegradables, y no acumular remedios."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿De quién es la responsabilidad?",
+          "respuesta": "Compartida: de quien fabrica, de las autoridades que habilitan puntos de recepción y de quien consume."
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Errores frecuentes y síntesis",
+      "subtituloIndice": "Lo esencial antes de practicar",
+      "textoVoz": "Revisa las confusiones comunes y las ideas que debes dominar.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Confusiones comunes"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Error",
+            "Corrección"
+          ],
+          "filas": [
+            [
+              "Químico es sinónimo de tóxico",
+              "Depende de la sustancia, la dosis y el uso"
+            ],
+            [
+              "Peligro y riesgo son iguales",
+              "El riesgo incluye la exposición"
+            ],
+            [
+              "Mezclar limpia mejor",
+              "Puede liberar gases tóxicos"
+            ],
+            [
+              "Provocar vómitos ayuda",
+              "Puede agravar el daño"
+            ],
+            [
+              "El agua se lleva todo",
+              "Los residuos llegan al ambiente"
+            ]
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Cinco ideas para recordar"
         },
         {
           "tipo": "lista_numerada",
           "items": [
-            "Pictograma SGA: símbolo estandarizado que comunica peligros químicos de forma visual.",
-            "Hoja de Datos de Seguridad (HDS): documento técnico con riesgos, primeros auxilios y manejo de una sustancia.",
-            "Incompatibilidad química: reacción peligrosa entre dos productos que genera gases tóxicos o calor excesivo.",
-            "Disposición segura: entrega de residuos peligrosos en puntos limpios o farmacias autorizadas."
+            "Lee la etiqueta antes de usar.",
+            "Nunca mezcles cloro con otros productos.",
+            "Conserva los envases originales.",
+            "Ante una intoxicación, llama y ten el envase a mano.",
+            "Pilas, remedios y pinturas van a puntos autorizados."
           ]
         }
       ]
