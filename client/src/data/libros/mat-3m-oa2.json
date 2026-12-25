@@ -4,271 +4,484 @@
   "curso": "3.º Medio",
   "asignatura": "Matemática",
   "capituloEtiqueta": "OA 2 · Módulo 1 · Estadística y Probabilidad",
-  "fuenteMineduc": "Referencia curricular: manual escolar de Matemática 3.º y 4.º Medio (Mineduc / Santillana), guías docentes y temario oficial de exámenes libres. Redacción, ejemplos resueltos y esquemas de elaboración propia.",
+  "fuenteMineduc": "Referencia: Matemática 3.º medio, Texto del Estudiante (MINEDUC, Santillana, edición especial), Unidad 1, lecciones 1 y 2, págs. 8 a 29, y temario oficial de exámenes libres. Redacción, ejemplos resueltos y diagramas propios.",
   "paginas": [
     {
       "numero": 1,
-      "tituloCorto": "Portada de la guía",
-      "subtituloIndice": "Portada",
-      "textoVoz": "Portada de la guía. Calcular e interpretar rango, varianza, desviación estándar y probabilidad condicional mediante tablas de doble entrada y árboles..",
+      "tituloCorto": "Decidir sin certeza",
+      "subtituloIndice": "Cuánto varían los datos y qué cambia al saber algo",
+      "textoVoz": "En esta guía aprenderás a medir la variación de los datos y a actualizar una probabilidad con información nueva.",
       "bloques": [
         {
           "tipo": "apertura",
-          "numeroCapitulo": "2",
+          "numeroCapitulo": "1",
           "etiquetaUnidad": "Módulo 1 · Estadística y Probabilidad · OA 2",
-          "titulo": "Dispersión y Probabilidad Condicional"
+          "titulo": "Dispersión y probabilidad condicional"
         },
         {
-          "tipo": "parrafo",
-          "texto": "Dos cursos pueden tener exactamente el mismo promedio en un ensayo (por ejemplo, 5,8), pero historias muy distintas: en uno casi todos sacaron entre 5,5 y 6,1; en el otro hay notas desde 3,0 hasta 7,0. El promedio por sí solo no basta para decidir."
+          "tipo": "bajada",
+          "texto": "Dos buses demoran en promedio 30 minutos. Uno siempre tarda entre 28 y 32; el otro, entre 15 y 50. El promedio es igual, pero no tomarías la misma decisión con ambos."
         },
         {
-          "tipo": "parrafo",
-          "texto": "En esta guía estudiarás dos herramientas clave para analizar la incertidumbre: las medidas de dispersión (qué tan separados están los datos respecto al promedio) y la probabilidad condicional (cómo cambia la probabilidad de un evento cuando ya ocurrió otro)."
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Calcular la media de un conjunto de datos",
+            "Obtener una probabilidad con casos favorables y posibles"
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Calcular desviación media, varianza y desviación estándar",
+            "Comparar grupos con el coeficiente de variación",
+            "Leer árboles y tablas de doble entrada",
+            "Calcular probabilidades condicionales"
+          ]
         },
         {
           "tipo": "recuadro",
-          "titulo": "Propósito",
+          "titulo": "Dos preguntas para esta guía",
           "parrafos": [
-            "Compararás conjuntos de datos mediante rango, desviación estándar y coeficiente de variación, y calcularás probabilidades condicionales usando tablas de contingencia."
+            "**¿Qué tan parecidos son los datos entre sí?** y **¿qué cambia cuando ya sé algo?**"
           ]
         }
       ]
     },
     {
       "numero": 2,
-      "tituloCorto": "Medidas de dispersión: medir la variabilidad",
-      "subtituloIndice": "Concepto",
-      "textoVoz": "Medidas de dispersión: medir la variabilidad. Módulo 1 · Estadística y Probabilidad.",
+      "tituloCorto": "Alejarse de la media",
+      "subtituloIndice": "Rango y desviación media",
+      "textoVoz": "La desviación media es el promedio de las distancias de los datos a su media.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Medidas de dispersión: medir la variabilidad"
-        },
-        {
-          "tipo": "subtitulo_h3",
-          "texto": "Rango, varianza y desviación estándar"
+          "texto": "Dos medidas para empezar"
         },
         {
           "tipo": "parrafo",
-          "texto": "El rango mide la distancia total desde el dato menor hasta el mayor: R = x_max - x_min. Es simple, pero sensible a datos extremos."
+          "texto": "El **rango** es la diferencia entre el mayor y el menor dato. Es rápido, pero solo mira dos valores. La **desviación media** considera todos: promedia a qué distancia está cada uno de la media."
         },
         {
-          "tipo": "parrafo",
-          "texto": "La varianza (sigma^2) promedia los cuadrados de las distancias de cada dato respecto a la media aritmética (x_barra). Su raíz cuadrada es la desviación estándar (sigma), que queda expresada en la misma unidad que los datos originales."
-        },
-        {
-          "tipo": "subtitulo_h3",
-          "texto": "Resumen de medidas de dispersión"
-        },
-        {
-          "tipo": "tabla",
-          "columnas": [
-            "Medida",
-            "Qué indica",
-            "Interpretación clave"
-          ],
-          "filas": [
-            [
-              "Rango (R)",
-              "Amplitud total entre máximo y mínimo",
-              "Mayor rango sugiere extremos más lejanos"
-            ],
-            [
-              "Varianza (sigma^2)",
-              "Promedio de desviaciones al cuadrado",
-              "Siempre mayor o igual a cero; unidades al cuadrado"
-            ],
-            [
-              "Desviación estándar (sigma)",
-              "Raíz cuadrada de la varianza",
-              "Menor sigma indica datos más homogéneos y estables"
-            ],
-            [
-              "Coeficiente de variación (CV)",
-              "Cociente sigma / promedio (en %)",
-              "Permite comparar dispersión entre grupos con medias distintas"
-            ]
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Entregas de un repartidor",
+          "enunciado": "Tiempos en minutos: 18, 20, 22, 24 y 26.",
+          "pasos": [
+            "Media: (18 + 20 + 22 + 24 + 26) / 5 = 110 / 5 = 22.",
+            "Distancias a la media: 4, 2, 0, 2 y 4.",
+            "Desviación media: (4 + 2 + 0 + 2 + 4) / 5 = 12 / 5 = **2,4 minutos**.",
+            "Rango: 26 - 18 = 8 minutos."
           ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "recta_numerica",
+            "rotulo": "Tiempos de entrega alrededor de la media",
+            "pie": "La media es 22. Los datos se reparten a ambos lados.",
+            "min": 16,
+            "max": 28,
+            "paso": 2,
+            "puntos": [
+              {
+                "valor": 18,
+                "etiqueta": "18"
+              },
+              {
+                "valor": 20,
+                "etiqueta": "20"
+              },
+              {
+                "valor": 22,
+                "etiqueta": "media",
+                "color": "naranja"
+              },
+              {
+                "valor": 24,
+                "etiqueta": "24"
+              },
+              {
+                "valor": 26,
+                "etiqueta": "26"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué se usan distancias sin signo?",
+          "respuesta": "Porque las diferencias positivas y negativas siempre se anulan entre sí: su suma es cero."
         }
       ]
     },
     {
       "numero": 3,
-      "tituloCorto": "Ejemplo resuelto: comparar dos máquinas",
-      "subtituloIndice": "Ejemplo",
-      "textoVoz": "Ejemplo resuelto: comparar dos máquinas. Módulo 1 · Estadística y Probabilidad.",
+      "tituloCorto": "Varianza y desviación estándar",
+      "subtituloIndice": "Elevar al cuadrado y volver",
+      "textoVoz": "La desviación estándar es la raíz cuadrada de la varianza.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Ejemplo resuelto: comparar dos máquinas"
+          "texto": "Tres pasos y una raíz"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La **varianza** promedia los cuadrados de las diferencias con la media. Al elevar al cuadrado, los datos lejanos pesan más. Su unidad también queda al cuadrado, por eso se calcula la raíz: así aparece la **desviación estándar**, σ, en la unidad original."
         },
         {
           "tipo": "ejemplo",
-          "kicker": "¿Qué línea de envasado es más pareja?",
-          "enunciado": "Una cooperativa mide el contenido (en mL) de 4 botellas de jugo en dos máquinas. Máquina A: 498, 500, 500, 502. Máquina B: 490, 496, 504, 510.",
+          "kicker": "Ejemplo 2 · Los mismos tiempos",
+          "enunciado": "Datos: 18, 20, 22, 24 y 26, con media 22.",
           "pasos": [
-            "Paso 1: Calcula el promedio de ambas. En A: (498+500+500+502)/4 = 500 mL. En B: (490+496+504+510)/4 = 500 mL.",
-            "Paso 2: Calcula desviaciones al cuadrado en A: (-2)^2 + 0^2 + 0^2 + 2^2 = 8. Varianza A = 8/4 = 2; desviación estándar A = raiz(2) ≈ 1,41 mL.",
-            "Paso 3: Calcula desviaciones al cuadrado en B: (-10)^2 + (-4)^2 + 4^2 + 10^2 = 232. Varianza B = 232/4 = 58; desviación estándar B = raiz(58) ≈ 7,62 mL.",
-            "Paso 4: Decide con evidencia: ambas promedian 500 mL, pero la máquina A es mucho más homogénea y confiable.",
-            "Conclusión: La máquina A (sigma ≈ 1,41 mL) entrega envases más estables que la máquina B (sigma ≈ 7,62 mL)."
+            "Diferencias: -4, -2, 0, 2 y 4.",
+            "Cuadrados: 16, 4, 0, 4 y 16. Suman 40.",
+            "Varianza: σ² = 40 / 5 = 8 min².",
+            "Desviación estándar: σ = √8 ≈ **2,83 minutos**."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Valor de σ",
+            "Qué indica"
+          ],
+          "filas": [
+            [
+              "0",
+              "Todos los datos son iguales"
+            ],
+            [
+              "Pequeño",
+              "Datos cercanos a la media"
+            ],
+            [
+              "Grande",
+              "Datos repartidos lejos de la media"
+            ]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "No confundas varianza con desviación",
+          "parrafos": [
+            "Si te preguntan por la desviación estándar y tu unidad quedó al cuadrado, falta un paso: la raíz."
           ]
         }
       ]
     },
     {
       "numero": 4,
-      "tituloCorto": "Probabilidad condicional: nueva información",
-      "subtituloIndice": "Concepto",
-      "textoVoz": "Probabilidad condicional: nueva información. Módulo 1 · Estadística y Probabilidad.",
+      "tituloCorto": "Comparar grupos distintos",
+      "subtituloIndice": "El coeficiente de variación",
+      "textoVoz": "El coeficiente de variación compara la desviación estándar con la media.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Probabilidad condicional: nueva información"
-        },
-        {
-          "tipo": "subtitulo_h3",
-          "texto": "Reducir el espacio muestral"
+          "texto": "Una medida sin unidades"
         },
         {
           "tipo": "parrafo",
-          "texto": "La probabilidad condicional P(A|B) cuantifica qué tan probable resulta A una vez confirmado el suceso B. Su fórmula es P(A|B) = P(A y B) / P(B), siempre que P(B) > 0."
+          "texto": "Una desviación de 5 kg es mucha para un grupo de gatos y poca para uno de caballos. El **coeficiente de variación** resuelve ese problema: CV = σ / |media|. Suele escribirse como porcentaje y no tiene unidades."
         },
         {
-          "tipo": "parrafo",
-          "texto": "Conocer que ocurrió B achica el universo de casos posibles: ahora el denominador ya no es el total general, sino únicamente los casos donde se cumple B."
-        },
-        {
-          "tipo": "alerta",
-          "titulo": "Cuidado con el orden",
-          "parrafos": [
-            "En general P(A|B) no es igual a P(B|A). Por ejemplo, la probabilidad de llevar paraguas dado que llueve suele ser alta, mientras que la probabilidad de que llueva dado que alguien lleva paraguas puede ser distinta."
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Dos productos",
+          "enunciado": "Bolsas de pan: media 500 g y σ = 20 g. Sacos de harina: media 25 kg y σ = 0,5 kg. ¿Cuál se llena de manera más pareja?",
+          "pasos": [
+            "Pan: CV = 20 / 500 = 0,04 = 4 %.",
+            "Harina: CV = 0,5 / 25 = 0,02 = 2 %.",
+            "Los **sacos de harina** varían menos en relación con su peso.",
+            "La desviación de la harina equivale a 500 g, más que la del pan. Mirar solo σ habría llevado a otra respuesta."
           ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Cómo decidir",
+          "parrafos": [
+            "Con la misma unidad y medias parecidas, basta comparar σ. Si cambian las unidades o las medias son muy distintas, usa el CV."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Menor dispersión siempre es mejor?",
+          "respuesta": "No siempre. En una máquina conviene que todo salga parejo, pero al buscar ideas nuevas la variedad puede ser una ventaja."
         }
       ]
     },
     {
       "numero": 5,
-      "tituloCorto": "Tablas de doble entrada y árboles",
-      "subtituloIndice": "Ejemplo",
-      "textoVoz": "Tablas de doble entrada y árboles. Módulo 1 · Estadística y Probabilidad.",
+      "tituloCorto": "Datos agrupados",
+      "subtituloIndice": "Estimar con marcas de clase",
+      "textoVoz": "En datos agrupados, la marca de clase representa a todo el intervalo.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Tablas de doble entrada y árboles"
+          "texto": "El punto medio representa al grupo"
         },
         {
-          "tipo": "subtitulo_h3",
-          "texto": "Encuesta a 100 estudiantes sobre taller y transporte"
+          "tipo": "parrafo",
+          "texto": "Cuando los datos vienen en intervalos no conocemos cada valor. Se usa la **marca de clase**, el punto medio del intervalo, multiplicada por su frecuencia. El resultado es una **estimación**."
         },
         {
           "tipo": "tabla",
           "columnas": [
-            "Medio de transporte",
-            "Taller Robótica",
-            "Taller Teatro",
-            "Total"
+            "Minutos de lectura",
+            "Marca de clase",
+            "Frecuencia",
+            "Producto"
           ],
           "filas": [
             [
-              "Bicicleta",
-              "24",
-              "16",
-              "40"
-            ],
-            [
-              "Transporte público",
-              "36",
-              "24",
+              "[0, 20[",
+              "10",
+              "6",
               "60"
             ],
             [
+              "[20, 40[",
+              "30",
+              "10",
+              "300"
+            ],
+            [
+              "[40, 60]",
+              "50",
+              "4",
+              "200"
+            ],
+            [
               "Total",
-              "60",
-              "40",
-              "100"
+              "-",
+              "20",
+              "560"
             ]
           ]
         },
         {
           "tipo": "ejemplo",
-          "kicker": "Calcular P(Robótica | Bicicleta)",
-          "enunciado": "A partir de la tabla anterior, calcula la probabilidad de que un estudiante elegido al azar esté en Robótica, sabiendo que llega en bicicleta.",
+          "kicker": "Ejemplo 4 · Media y desviación estimadas",
+          "enunciado": "Usa la tabla anterior.",
           "pasos": [
-            "Paso 1: Restringe el universo a la fila 'Bicicleta', cuyo total es 40 estudiantes.",
-            "Paso 2: Cuenta cuántos de esos 40 pertenecen a Robótica: 24 estudiantes.",
-            "Paso 3: Divide casos favorables sobre el nuevo total: P(Robótica | Bicicleta) = 24 / 40 = 0,60 (60%).",
-            "Conclusión: La probabilidad condicional es 60%. Como P(Robótica) global también es 60/100 = 60%, ambos eventos resultan independientes en esta encuesta."
+            "Media: 560 / 20 = 28 minutos.",
+            "Cuadrados de las diferencias: (10 - 28)² = 324; (30 - 28)² = 4; (50 - 28)² = 484.",
+            "Por su frecuencia: 324 · 6 + 4 · 10 + 484 · 4 = 1.944 + 40 + 1.936 = 3.920.",
+            "Varianza: 3.920 / 20 = 196. Desviación: √196 = **14 minutos**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Dividir por la cantidad de intervalos. El divisor es la cantidad de datos: aquí 20 y no 3."
           ]
         }
       ]
     },
     {
       "numero": 6,
-      "tituloCorto": "Visualizar la partición condicional",
-      "subtituloIndice": "Concepto",
-      "textoVoz": "Visualizar la partición condicional. Módulo 1 · Estadística y Probabilidad.",
+      "tituloCorto": "Árboles de probabilidad",
+      "subtituloIndice": "Multiplicar y sumar caminos",
+      "textoVoz": "En un árbol se multiplica a lo largo de un camino y se suman los caminos que sirven.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Visualizar la partición condicional"
+          "texto": "Dos reglas para leer un árbol"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "**A lo largo de un camino se multiplica:** da la probabilidad de que ocurran ambas cosas.",
+            "**Entre caminos distintos se suma:** reúne las formas de llegar al mismo resultado.",
+            "**Las ramas que salen de un punto suman 1.**"
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Dos líneas de producción",
+          "enunciado": "La línea 1 fabrica 60 % de los lápices y falla en 2 % de ellos. La línea 2 fabrica el resto y falla en 5 %. ¿Qué probabilidad hay de que un lápiz salga fallado?",
+          "pasos": [
+            "Línea 1 y falla: 0,6 · 0,02 = 0,012.",
+            "Línea 2 y falla: 0,4 · 0,05 = 0,02.",
+            "Suma de los dos caminos: 0,012 + 0,02 = **0,032**, es decir, 3,2 %."
+          ]
         },
         {
           "tipo": "figura",
           "figura": {
-            "tipo": "barras_comparacion",
-            "rotulo": "Distribución entre los 40 estudiantes que usan bicicleta (escala de 20)",
-            "pie": "Representación proporcional en escala de 20 unidades.",
-            "totalPartes": 20,
-            "barras": [
+            "tipo": "flujo_pasos",
+            "rotulo": "Del árbol a la respuesta",
+            "pie": "Un control útil: todos los caminos juntos suman 1.",
+            "pasos": [
               {
-                "etiqueta": "Robótica (60%)",
-                "pintadas": 12,
-                "color": "primario"
+                "etiqueta": "1. Ramas",
+                "expresion": "Primero la línea, luego la falla",
+                "detalle": "0,6 y 0,4"
               },
               {
-                "etiqueta": "Teatro (40%)",
-                "pintadas": 8,
-                "color": "naranja"
+                "etiqueta": "2. Multiplicar",
+                "expresion": "Cada camino con falla",
+                "detalle": "0,012 y 0,02"
+              },
+              {
+                "etiqueta": "3. Sumar",
+                "expresion": "Los caminos pedidos",
+                "detalle": "0,032"
               }
             ]
           }
-        },
-        {
-          "tipo": "parrafo",
-          "texto": "Cuando P(A|B) = P(A), decimos que A y B son eventos independientes: saber que ocurrió B no modifica la probabilidad de A. Si cambian, los eventos son dependientes."
         }
       ]
     },
     {
       "numero": 7,
-      "tituloCorto": "Cierre y síntesis clave",
-      "subtituloIndice": "Cierre",
-      "textoVoz": "Cierre y síntesis clave. Módulo 1 · Estadística y Probabilidad.",
+      "tituloCorto": "Probabilidad condicional",
+      "subtituloIndice": "Cuando ya sabes algo",
+      "textoVoz": "La condición reduce el conjunto de casos posibles.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Cierre y síntesis clave"
+          "texto": "El denominador cambia"
         },
         {
-          "tipo": "subtitulo_h3",
-          "texto": "Ideas para recordar"
+          "tipo": "parrafo",
+          "texto": "**P(A | B)** se lee «probabilidad de A dado B». Como B ya ocurrió, los casos fuera de B dejan de contar: P(A | B) = P(A y B) / P(B), con P(B) mayor que 0."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Curso",
+            "Lleva almuerzo",
+            "Compra almuerzo",
+            "Total"
+          ],
+          "filas": [
+            [
+              "3.º A",
+              "21",
+              "9",
+              "30"
+            ],
+            [
+              "3.º B",
+              "14",
+              "16",
+              "30"
+            ],
+            [
+              "Total",
+              "35",
+              "25",
+              "60"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Dos preguntas parecidas",
+          "enunciado": "Usa la tabla. L: lleva almuerzo. A: es del 3.º A.",
+          "pasos": [
+            "P(L | A): de los 30 del 3.º A, 21 llevan. 21 / 30 = **70 %**.",
+            "P(A | L): de los 35 que llevan, 21 son del 3.º A. 21 / 35 = **60 %**.",
+            "Los casos favorables son los mismos; cambia el total."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "El orden importa",
+          "parrafos": [
+            "P(A | B) y P(B | A) suelen ser distintas. Ubica primero lo que ya se sabe: eso va en el denominador."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Decidir con información nueva",
+      "subtituloIndice": "Independencia y pruebas",
+      "textoVoz": "Dos eventos son independientes si conocer uno no cambia la probabilidad del otro.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "¿Sirve saberlo?"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Si P(A | B) = P(A), los eventos son **independientes**: conocer B no aporta información sobre A. En el ejemplo anterior, P(L) = 35 / 60 ≈ 58 % y P(L | A) = 70 %. Como son distintas, el curso y llevar almuerzo **no** son independientes en ese grupo."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 7 · De vuelta a los lápices",
+          "enunciado": "Un lápiz salió fallado. ¿Qué probabilidad hay de que venga de la línea 2?",
+          "pasos": [
+            "P(línea 2 y falla) = 0,02.",
+            "P(falla) = 0,032.",
+            "P(línea 2 | falla) = 0,02 / 0,032 = 0,625 = **62,5 %**.",
+            "La línea 2 fabrica menos lápices, pero origina la mayoría de las fallas. Conviene revisarla primero."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Relación no es causa",
+          "parrafos": [
+            "Que dos cosas estén asociadas no demuestra que una provoque la otra. Puede haber un tercer factor."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Si sale cara cinco veces seguidas, ¿es más probable que ahora salga sello?",
+          "respuesta": "No. Los lanzamientos son independientes: la probabilidad sigue siendo 1/2."
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Errores frecuentes y síntesis",
+      "subtituloIndice": "Lo esencial antes de practicar",
+      "textoVoz": "Revisa las confusiones comunes y las ideas que debes dominar.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Errores que debes detectar"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Error",
+            "Corrección"
+          ],
+          "filas": [
+            [
+              "Comparar solo promedios",
+              "Mirar también la dispersión"
+            ],
+            [
+              "Dar la varianza como desviación",
+              "Calcular la raíz cuadrada"
+            ],
+            [
+              "Comparar σ con unidades distintas",
+              "Usar el coeficiente de variación"
+            ],
+            [
+              "Dividir por el total general",
+              "Dividir por el total de la condición"
+            ],
+            [
+              "Sumar a lo largo de un camino",
+              "En un camino se multiplica"
+            ]
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Cinco ideas para recordar"
         },
         {
           "tipo": "lista_numerada",
           "items": [
-            "Menor desviación estándar implica mayor homogeneidad alrededor de la media.",
-            "El coeficiente de variación (CV = sigma / promedio) permite comparar grupos en distintas escalas.",
-            "En P(A|B), el denominador es el total del evento condicionante B, nunca el universo completo.",
-            "Dos eventos son independientes si y solo si P(A y B) = P(A) · P(B)."
-          ]
-        },
-        {
-          "tipo": "recuadro",
-          "titulo": "Para el Aula",
-          "parrafos": [
-            "En los ejercicios interactivos del Aula aplicarás desviación estándar y tablas de doble entrada para justificar decisiones."
+            "Menor desviación estándar significa datos más cercanos a la media.",
+            "CV = σ / |media| permite comparar grupos distintos.",
+            "En datos agrupados, los resultados son estimaciones.",
+            "P(A | B) = P(A y B) / P(B).",
+            "Si P(A | B) = P(A), los eventos son independientes."
           ]
         }
       ]

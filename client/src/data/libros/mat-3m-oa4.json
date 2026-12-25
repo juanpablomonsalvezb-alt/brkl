@@ -4,261 +4,465 @@
   "curso": "3.º Medio",
   "asignatura": "Matemática",
   "capituloEtiqueta": "OA 4 · Módulo 2 · Geometría Euclidiana",
-  "fuenteMineduc": "Referencia curricular: manual escolar de Matemática 3.º y 4.º Medio (Mineduc / Santillana), guías docentes y temario oficial de exámenes libres. Redacción, ejemplos resueltos y esquemas de elaboración propia.",
+  "fuenteMineduc": "Referencia: Matemática 3.º medio, Texto del Estudiante (MINEDUC, Santillana, edición especial), Unidad 3, lecciones 5 y 6, págs. 60 a 80, y temario oficial de exámenes libres. Redacción, ejemplos resueltos y diagramas propios.",
   "paginas": [
     {
       "numero": 1,
-      "tituloCorto": "Portada de la guía",
-      "subtituloIndice": "Portada",
-      "textoVoz": "Portada de la guía. Aplicar teoremas de ángulos inscritos, del centro, semiinscritos y teoremas de cuerdas, secantes y tangentes en problemas reales..",
+      "tituloCorto": "Medir lo que no se alcanza",
+      "subtituloIndice": "Ángulos y segmentos en la circunferencia",
+      "textoVoz": "En esta guía aprenderás a calcular ángulos y longitudes a partir de la posición de rectas y puntos.",
       "bloques": [
         {
           "tipo": "apertura",
-          "numeroCapitulo": "4",
+          "numeroCapitulo": "3",
           "etiquetaUnidad": "Módulo 2 · Geometría Euclidiana · OA 4",
-          "titulo": "Relaciones Métricas en la Circunferencia"
+          "titulo": "Relaciones métricas en la circunferencia"
         },
         {
-          "tipo": "parrafo",
-          "texto": "Desde el diseño de rotondas, puentes en arco y engranajes hasta la óptica de lentes y telescopios, la circunferencia concentra relaciones exactas entre ángulos y segmentos."
+          "tipo": "bajada",
+          "texto": "¿Cómo medir una distancia dentro de una laguna redonda sin entrar en ella? Con unas pocas relaciones, basta medir desde la orilla."
         },
         {
-          "tipo": "parrafo",
-          "texto": "En esta guía dominarás los teoremas de ángulos en la circunferencia y las relaciones métricas entre cuerdas, secantes y tangentes."
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Reconocer centro, radio y diámetro",
+            "Usar triángulos semejantes"
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Calcular ángulos según la posición del vértice",
+            "Relacionar ángulos y arcos",
+            "Aplicar los teoremas de cuerdas, secantes y tangentes",
+            "Calcular la longitud de un arco"
+          ]
         },
         {
           "tipo": "recuadro",
-          "titulo": "Propósito",
+          "titulo": "La pregunta que ordena todo",
           "parrafos": [
-            "Calcularás medidas angulares y longitudes desconocidas en configuraciones circulares usando teoremas fundamentales de geometría euclidiana."
+            "Antes de elegir una fórmula, mira **dónde está el vértice o el punto de corte**: en el centro, sobre la circunferencia, dentro o fuera."
           ]
         }
       ]
     },
     {
       "numero": 2,
-      "tituloCorto": "Elementos y ángulos en la circunferencia",
-      "subtituloIndice": "Concepto",
-      "textoVoz": "Elementos y ángulos en la circunferencia. Módulo 2 · Geometría Euclidiana.",
+      "tituloCorto": "El vocabulario del círculo",
+      "subtituloIndice": "Rectas, segmentos y arcos",
+      "textoVoz": "Una secante corta la circunferencia en dos puntos; una tangente la toca en uno.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Elementos y ángulos en la circunferencia"
-        },
-        {
-          "tipo": "subtitulo_h3",
-          "texto": "Del ángulo del centro al ángulo inscrito"
-        },
-        {
-          "tipo": "parrafo",
-          "texto": "Un ángulo del centro tiene su vértice en el centro O y mide exactamente lo mismo que el arco que subtiende. Un ángulo inscrito ubica su vértice en el borde circular, trazado por dos cuerdas, y equivale a la mitad del arco que abarca."
-        },
-        {
-          "tipo": "parrafo",
-          "texto": "Como consecuencia directa (Teorema de Tales en la circunferencia), todo ángulo inscrito que subtiende un diámetro (arco de 180 grados) mide exactamente 90 grados."
-        },
-        {
-          "tipo": "subtitulo_h3",
-          "texto": "Teoremas de ángulos en la circunferencia"
+          "texto": "Palabras que debes distinguir"
         },
         {
           "tipo": "tabla",
           "columnas": [
-            "Tipo de ángulo",
-            "Ubicación del vértice",
-            "Relación con los arcos"
+            "Elemento",
+            "Qué es"
           ],
           "filas": [
             [
-              "Ángulo del centro",
-              "En el centro O",
-              "Mide igual al arco subtendido: alfa = arco AB"
+              "Radio",
+              "Segmento del centro a la circunferencia"
             ],
             [
-              "Ángulo inscrito",
-              "Sobre la circunferencia",
-              "Mide la mitad del arco: beta = (arco AB) / 2"
+              "Cuerda",
+              "Segmento que une dos puntos de la circunferencia"
             ],
             [
-              "Ángulo interior",
-              "Dentro de la circunferencia (cruce de cuerdas)",
-              "Semisuma de arcos: (arco AB + arco CD) / 2"
+              "Diámetro",
+              "Cuerda que pasa por el centro: la más larga"
             ],
             [
-              "Ángulo exterior",
-              "Fuera de la circunferencia (secantes o tangentes)",
-              "Semidiferencia de arcos: (arco mayor - arco menor) / 2"
+              "Secante",
+              "Recta que corta en dos puntos"
+            ],
+            [
+              "Tangente",
+              "Recta que toca en un solo punto"
+            ],
+            [
+              "Arco",
+              "Parte de la circunferencia entre dos puntos"
             ]
           ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La **medida angular** de un arco se expresa en grados y es igual a la de su ángulo del centro. La circunferencia completa mide 360° y la mitad, 180°."
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Grados y metros",
+          "parrafos": [
+            "Dos arcos de 60° pueden tener longitudes muy distintas si sus radios son diferentes. Los grados indican qué parte del círculo es; los metros, cuánto mide."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Un radio es una cuerda?",
+          "respuesta": "No. La cuerda une dos puntos de la circunferencia, y uno de los extremos del radio es el centro."
         }
       ]
     },
     {
       "numero": 3,
-      "tituloCorto": "Ejemplo resuelto: ángulos inscritos y del centro",
-      "subtituloIndice": "Ejemplo",
-      "textoVoz": "Ejemplo resuelto: ángulos inscritos y del centro. Módulo 2 · Geometría Euclidiana.",
+      "tituloCorto": "Centro e inscrito",
+      "subtituloIndice": "Doble y mitad",
+      "textoVoz": "El ángulo inscrito mide la mitad del ángulo del centro que abarca el mismo arco.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Ejemplo resuelto: ángulos inscritos y del centro"
+          "texto": "La relación más usada"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Mismo arco, distinto vértice",
+            "pie": "El ángulo inscrito siempre es la mitad.",
+            "nodos": [
+              {
+                "titulo": "Vértice en el centro",
+                "detalle": "Mide lo mismo que el arco"
+              },
+              {
+                "titulo": "Vértice sobre la circunferencia",
+                "detalle": "Mide la mitad del arco"
+              }
+            ]
+          }
         },
         {
           "tipo": "ejemplo",
-          "kicker": "Determinar ángulos en un arco de diseño",
-          "enunciado": "En un círculo con centro O, el ángulo central AOB alcanza 110 grados. Calcula el ángulo inscrito ACB que subtiende el mismo arco AB.",
+          "kicker": "Ejemplo 1 · Un escenario circular",
+          "enunciado": "Un foco ubicado en el centro cubre un arco de 76°. ¿Qué ángulo necesita otro foco, puesto en el borde opuesto, para cubrir el mismo arco?",
           "pasos": [
-            "Paso 1: Como el ángulo del centro mide 110 grados, el arco AB también mide 110 grados.",
-            "Paso 2: El ángulo inscrito ACB subtiende ese mismo arco AB.",
-            "Paso 3: Aplica el teorema del ángulo inscrito: ACB = 110 / 2 = 55 grados.",
-            "Conclusión: El ángulo inscrito ACB mide 55 grados."
+            "El foco del centro forma un ángulo de 76°.",
+            "El del borde forma un ángulo inscrito.",
+            "Mide 76° / 2 = **38°**."
           ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Dos consecuencias"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Todos los ángulos inscritos que abarcan el mismo arco miden lo mismo.",
+            "Un ángulo inscrito que abarca un diámetro mide 180° / 2 = 90°."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Un ángulo inscrito mide 50°. ¿Cuánto mide el arco?",
+          "respuesta": "Mide 100°, porque el arco es el doble del ángulo inscrito."
         }
       ]
     },
     {
       "numero": 4,
-      "tituloCorto": "Relaciones métricas: cuerdas, secantes y tangentes",
-      "subtituloIndice": "Concepto",
-      "textoVoz": "Relaciones métricas: cuerdas, secantes y tangentes. Módulo 2 · Geometría Euclidiana.",
+      "tituloCorto": "Vértice dentro o fuera",
+      "subtituloIndice": "Semisuma y semidiferencia",
+      "textoVoz": "Con el vértice dentro se suman los arcos; con el vértice fuera se restan.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Relaciones métricas: cuerdas, secantes y tangentes"
-        },
-        {
-          "tipo": "subtitulo_h3",
-          "texto": "Productos de segmentos que se conservan"
-        },
-        {
-          "tipo": "parrafo",
-          "texto": "Además de ángulos, la semejanza de triángulos dentro de la circunferencia genera tres igualdades métricas extraordinariamente útiles para calcular longitudes."
-        },
-        {
-          "tipo": "subtitulo_h3",
-          "texto": "Teoremas métricos de segmentos"
+          "texto": "Dos arcos participan"
         },
         {
           "tipo": "tabla",
           "columnas": [
-            "Teorema",
-            "Configuración",
-            "Fórmula"
+            "Posición del vértice",
+            "Cálculo"
           ],
           "filas": [
             [
-              "De las cuerdas",
-              "Dos cuerdas se cruzan en P interior",
-              "PA · PB = PC · PD"
+              "Dentro",
+              "(arco 1 + arco 2) / 2"
             ],
             [
-              "De las secantes",
-              "Dos secantes salen de P exterior",
-              "PA · PB = PC · PD (segmento exterior por segmento total)"
-            ],
-            [
-              "Secante y tangente",
-              "Una tangente PT y una secante PAB desde P exterior",
-              "PT^2 = PA · PB"
-            ],
-            [
-              "Radio y tangente",
-              "Radio al punto de tangencia T",
-              "El radio OT es perpendicular (90 grados) a la tangente"
+              "Fuera",
+              "(arco mayor - arco menor) / 2"
             ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Vértice interior",
+          "enunciado": "Dos cuerdas se cruzan y determinan arcos opuestos de 64° y 100°.",
+          "pasos": [
+            "Suma: 64 + 100 = 164.",
+            "Mitad: 164 / 2 = **82°**.",
+            "El ángulo vecino mide 180° - 82° = 98°."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Vértice exterior",
+          "enunciado": "Dos secantes parten de un punto exterior y determinan arcos de 130° y 44°.",
+          "pasos": [
+            "Diferencia: 130 - 44 = 86.",
+            "Mitad: 86 / 2 = **43°**."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Una forma de recordarlo",
+          "parrafos": [
+            "Al alejarse del círculo, el ángulo se ve más pequeño: afuera se **resta**. Adentro se **suma**."
           ]
         }
       ]
     },
     {
       "numero": 5,
-      "tituloCorto": "Ejemplo resuelto: teorema de las cuerdas y tangente",
-      "subtituloIndice": "Ejemplo",
-      "textoVoz": "Ejemplo resuelto: teorema de las cuerdas y tangente. Módulo 2 · Geometría Euclidiana.",
+      "tituloCorto": "La tangente y sus ángulos",
+      "subtituloIndice": "Radio, cuerda y punto de contacto",
+      "textoVoz": "La tangente es perpendicular al radio en el punto de tangencia.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Ejemplo resuelto: teorema de las cuerdas y tangente"
+          "texto": "Lo que ocurre en el punto de contacto"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La tangente y el radio que llega al punto de tangencia forman **90°**. Si desde ese mismo punto se traza una cuerda, aparece un **ángulo semiinscrito**: mide la mitad del arco que queda en su interior."
         },
         {
           "tipo": "ejemplo",
-          "kicker": "Calcular un tramo faltante en un túnel circular",
-          "enunciado": "Dos vigas representadas por cuerdas se cruzan en un punto P dentro de una sección circular. En la primera viga los tramos miden 4 m y 9 m; en la segunda, un tramo mide 6 m. ¿Cuánto mide el cuarto tramo x?",
+          "kicker": "Ejemplo 4 · Ángulo semiinscrito",
+          "enunciado": "Una tangente y una cuerda forman un ángulo que abarca un arco de 148°.",
           "pasos": [
-            "Paso 1: Aplica el teorema de las cuerdas: PA · PB = PC · PD.",
-            "Paso 2: Sustituye los datos conocidos: 4 · 9 = 6 · x.",
-            "Paso 3: Resuelve la ecuación: 36 = 6x, por lo tanto x = 6 m.",
-            "Conclusión: El cuarto segmento mide 6 metros."
+            "El vértice está sobre la circunferencia.",
+            "Ángulo: 148 / 2 = **74°**.",
+            "El ángulo del otro lado abarca 360° - 148° = 212° y mide 106°. Ambos suman 180°."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Con el teorema de Pitágoras",
+          "enunciado": "Un punto P está a 17 m del centro de una pileta de radio 8 m. ¿Cuánto mide la tangente desde P?",
+          "pasos": [
+            "Radio y tangente son perpendiculares: se forma un triángulo rectángulo.",
+            "PT² = 17² - 8² = 289 - 64 = 225.",
+            "PT = √225 = **15 m**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Suponer que cualquier cuerda forma 90° con la tangente. Solo ocurre con el diámetro."
           ]
         }
       ]
     },
     {
       "numero": 6,
-      "tituloCorto": "Proporción angular en la circunferencia",
-      "subtituloIndice": "Concepto",
-      "textoVoz": "Proporción angular en la circunferencia. Módulo 2 · Geometría Euclidiana.",
+      "tituloCorto": "Cuerdas que se cruzan",
+      "subtituloIndice": "Un producto que se conserva",
+      "textoVoz": "Si dos cuerdas se cortan, el producto de los tramos de cada una es el mismo.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Proporción angular en la circunferencia"
+          "texto": "Teorema de las cuerdas"
         },
         {
-          "tipo": "figura",
-          "figura": {
-            "tipo": "barras_comparacion",
-            "rotulo": "Comparación entre arco completo (360°), diámetro (180°) y ángulo inscrito en diámetro (90°)",
-            "pie": "Representación proporcional en escala de 12 unidades.",
-            "totalPartes": 12,
-            "barras": [
-              {
-                "etiqueta": "Semicircunferencia (180°)",
-                "pintadas": 6,
-                "color": "primario"
-              },
-              {
-                "etiqueta": "Ángulo inscrito recto (90°)",
-                "pintadas": 3,
-                "color": "naranja"
-              },
-              {
-                "etiqueta": "Cuadrante restante (90°)",
-                "pintadas": 3,
-                "color": "primario"
-              }
-            ]
-          }
+          "tipo": "parrafo",
+          "texto": "Si las cuerdas AC y BD se cortan en P, entonces **PA · PC = PB · PD**. La razón está en dos triángulos semejantes que se forman al unir los extremos: sus lados son proporcionales."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Dos pasarelas en una laguna",
+          "enunciado": "Dos pasarelas rectas se cruzan. La primera queda dividida en tramos de 9 m y 16 m. En la segunda, un tramo mide 12 m.",
+          "pasos": [
+            "Producto de la primera: 9 · 16 = 144.",
+            "Segunda: 12 · x = 144.",
+            "x = 144 / 12 = **12 m**. El cruce está en la mitad de la segunda pasarela."
+          ]
         },
         {
           "tipo": "alerta",
-          "titulo": "Error frecuente",
+          "titulo": "No son sumas",
           "parrafos": [
-            "En el teorema de las secantes, recuerda multiplicar el segmento exterior por el segmento TOTAL hasta el segundo corte, no por el tramo interior."
+            "Que 9 + 16 sea 25 no obliga a que la otra cuerda mida 25. Aquí mide 24. Lo que coincide es el **producto**."
           ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Si las dos cuerdas son diámetros, ¿qué dice el teorema?",
+          "respuesta": "Que r · r = r · r: se cortan en el centro y todos los tramos son radios."
         }
       ]
     },
     {
       "numero": 7,
-      "tituloCorto": "Cierre y síntesis",
-      "subtituloIndice": "Cierre",
-      "textoVoz": "Cierre y síntesis. Módulo 2 · Geometría Euclidiana.",
+      "tituloCorto": "Secantes y tangentes desde afuera",
+      "subtituloIndice": "La parte exterior por el total",
+      "textoVoz": "Desde un punto exterior, la parte externa por la secante completa da siempre el mismo producto.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Cierre y síntesis"
+          "texto": "Una sola idea para dos teoremas"
         },
         {
-          "tipo": "subtitulo_h3",
-          "texto": "Resumen de teoremas clave"
+          "tipo": "tabla",
+          "columnas": [
+            "Desde un punto exterior P",
+            "Relación"
+          ],
+          "filas": [
+            [
+              "Dos secantes",
+              "exterior₁ · total₁ = exterior₂ · total₂"
+            ],
+            [
+              "Tangente y secante",
+              "tangente² = exterior · total"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 7 · Dos secantes",
+          "enunciado": "La primera tiene parte exterior de 6 cm y total de 14 cm. La segunda mide 12 cm en total. ¿Cuánto mide su parte exterior?",
+          "pasos": [
+            "6 · 14 = 84.",
+            "x · 12 = 84.",
+            "x = 84 / 12 = **7 cm**. Su parte interior mide 12 - 7 = 5 cm."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 8 · Tangente y secante",
+          "enunciado": "Una secante tiene parte exterior de 5 m e interior de 15 m. ¿Cuánto mide la tangente desde el mismo punto?",
+          "pasos": [
+            "Total: 5 + 15 = 20 m.",
+            "PT² = 5 · 20 = 100.",
+            "PT = **10 m**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "El error más común",
+          "parrafos": [
+            "Multiplicar la parte exterior por la **interior**. Siempre se usa la secante completa, medida desde P."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Longitud de un arco",
+      "subtituloIndice": "De los grados a los metros",
+      "textoVoz": "La longitud del arco es una fracción del perímetro.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "¿Qué parte del círculo es?"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Longitud del arco = (grados / 360) · 2 · π · r. Primero se busca qué fracción del círculo representa y luego se aplica al perímetro."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 9 · El borde de una plaza",
+          "enunciado": "En una plaza circular de radio 20 m, un ángulo inscrito de 36° abarca un sector del borde. ¿Cuánto mide ese borde? Usa π ≈ 3,14.",
+          "pasos": [
+            "Arco en grados: 2 · 36° = 72°.",
+            "Fracción: 72 / 360 = 1/5.",
+            "Perímetro: 2 · 3,14 · 20 = 125,6 m.",
+            "Borde: 125,6 / 5 = **25,12 m**."
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Orden para resolver problemas",
+            "pie": "Un dibujo con los datos evita la mayoría de los errores.",
+            "pasos": [
+              {
+                "etiqueta": "1. Dibujar",
+                "expresion": "Marcar datos y pregunta",
+                "detalle": "¿Dónde está el vértice?"
+              },
+              {
+                "etiqueta": "2. Elegir",
+                "expresion": "Ángulo o producto",
+                "detalle": "Una sola relación a la vez"
+              },
+              {
+                "etiqueta": "3. Revisar",
+                "expresion": "Comparar con el dibujo",
+                "detalle": "¿Es un tamaño posible?"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Qué error habría dado 12,56 m?",
+          "respuesta": "Usar el ángulo inscrito de 36° como si fuera el arco. Falta duplicarlo."
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Errores frecuentes y síntesis",
+      "subtituloIndice": "Lo esencial antes de practicar",
+      "textoVoz": "Revisa las confusiones comunes y las ideas que debes dominar.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Errores que debes detectar"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Error",
+            "Corrección"
+          ],
+          "filas": [
+            [
+              "El inscrito mide lo mismo que el arco",
+              "Mide la mitad"
+            ],
+            [
+              "Restar arcos con el vértice dentro",
+              "Dentro se suman"
+            ],
+            [
+              "Olvidar dividir por 2",
+              "Semisuma y semidiferencia son mitades"
+            ],
+            [
+              "Exterior por interior",
+              "Exterior por secante completa"
+            ],
+            [
+              "Dejar la tangente al cuadrado",
+              "Calcular la raíz"
+            ]
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Cinco ideas para recordar"
         },
         {
           "tipo": "lista_numerada",
           "items": [
-            "Ángulo inscrito = mitad del ángulo central sobre idéntico arco.",
-            "Todo ángulo inscrito sobre un diámetro mide 90 grados.",
-            "Cuerdas interiores: producto de tramos de una cuerda igual al de la otra.",
-            "Tangente y secante exterior: cuadrado de la tangente igual al producto del segmento exterior por la secante completa."
+            "La posición del vértice decide el cálculo del ángulo.",
+            "El ángulo inscrito es la mitad del central.",
+            "Tangente y radio forman 90°.",
+            "Dentro: tramo por tramo. Fuera: exterior por total.",
+            "La longitud del arco es una fracción del perímetro."
           ]
         }
       ]

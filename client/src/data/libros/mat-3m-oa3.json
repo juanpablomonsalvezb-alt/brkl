@@ -4,257 +4,521 @@
   "curso": "3.º Medio",
   "asignatura": "Matemática",
   "capituloEtiqueta": "OA 3 · Módulo 1 · Funciones y Modelamiento",
-  "fuenteMineduc": "Referencia curricular: manual escolar de Matemática 3.º y 4.º Medio (Mineduc / Santillana), guías docentes y temario oficial de exámenes libres. Redacción, ejemplos resueltos y esquemas de elaboración propia.",
+  "fuenteMineduc": "Referencia: Matemática 3.º medio, Texto del Estudiante (MINEDUC, Santillana, edición especial), Unidad 2, lecciones 3 y 4, págs. 32 a 57, y temario oficial de exámenes libres. Redacción, ejemplos resueltos y diagramas propios.",
   "paginas": [
     {
       "numero": 1,
-      "tituloCorto": "Portada de la guía",
-      "subtituloIndice": "Portada",
-      "textoVoz": "Portada de la guía. Interpretar parámetros de modelos exponenciales y logarítmicos, proyectar valores y evaluar el dominio pertinente al contexto..",
+      "tituloCorto": "Crecer multiplicando",
+      "subtituloIndice": "Dos funciones que se deshacen",
+      "textoVoz": "En esta guía usarás funciones exponenciales y logarítmicas para describir cambios y encontrar tiempos.",
       "bloques": [
         {
           "tipo": "apertura",
-          "numeroCapitulo": "3",
+          "numeroCapitulo": "2",
           "etiquetaUnidad": "Módulo 1 · Funciones y Modelamiento · OA 3",
-          "titulo": "Modelos Exponenciales y Logarítmicos"
+          "titulo": "Modelos exponenciales y logarítmicos"
         },
         {
-          "tipo": "parrafo",
-          "texto": "Muchos fenómenos reales no crecen sumando una cantidad fija cada hora, sino multiplicándose por un factor constante: un cultivo de bacterias que se duplica, el capital con interés compuesto o la desintegración de un isótopo radiactivo."
+          "tipo": "bajada",
+          "texto": "Un rumor que cada persona cuenta a otras dos llega a miles en pocas rondas. Cuando algo cambia multiplicándose, la intuición suele quedarse corta."
         },
         {
-          "tipo": "parrafo",
-          "texto": "En esta guía trabajarás la función exponencial f(x) = a · b^x y su función inversa, la función logarítmica g(x) = log_b(x), para hacer proyecciones y despejar tiempos."
-        },
-        {
-          "tipo": "recuadro",
-          "titulo": "Meta de aprendizaje",
-          "parrafos": [
-            "Distinguirás crecimiento y decrecimiento exponencial, usarás logaritmos para hallar exponentes desconocidos y analizarás dónde tiene sentido cada modelo."
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Calcular potencias",
+            "Aumentar o reducir una cantidad en un porcentaje"
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Reconocer un cambio exponencial",
+            "Construir un modelo con valor inicial y factor",
+            "Trasladar gráficas",
+            "Usar logaritmos para despejar un exponente"
           ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Dos preguntas opuestas",
+            "pie": "Una función deshace lo que hace la otra.",
+            "nodos": [
+              {
+                "titulo": "Exponencial",
+                "detalle": "Conozco el tiempo y busco la cantidad"
+              },
+              {
+                "titulo": "Logaritmo",
+                "detalle": "Conozco la cantidad y busco el tiempo"
+              }
+            ]
+          }
         }
       ]
     },
     {
       "numero": 2,
-      "tituloCorto": "La función exponencial f(x) = a · b^x",
-      "subtituloIndice": "Concepto",
-      "textoVoz": "La función exponencial f(x) = a · b^x. Módulo 1 · Funciones y Modelamiento.",
+      "tituloCorto": "Sumar o multiplicar",
+      "subtituloIndice": "Cambio lineal y cambio exponencial",
+      "textoVoz": "Un cambio exponencial multiplica por el mismo factor en períodos iguales.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "La función exponencial f(x) = a · b^x"
-        },
-        {
-          "tipo": "subtitulo_h3",
-          "texto": "Qué significa cada parámetro"
-        },
-        {
-          "tipo": "parrafo",
-          "texto": "En el modelo f(x) = a · b^x (siendo a > 0, b > 0 y b ≠ 1), el número a representa el valor inicial cuando x = 0, mientras que b es el factor de cambio por cada unidad que aumenta x."
-        },
-        {
-          "tipo": "parrafo",
-          "texto": "Si b > 1, el modelo describe un crecimiento exponencial (por ejemplo, b = 1,08 indica un aumento del 8% por período). Si 0 < b < 1, describe un decrecimiento exponencial (por ejemplo, b = 0,85 indica una pérdida del 15% por período)."
-        },
-        {
-          "tipo": "subtitulo_h3",
-          "texto": "Comportamiento según la base b"
+          "texto": "Mira cómo se pasa de un dato al siguiente"
         },
         {
           "tipo": "tabla",
           "columnas": [
-            "Condición en b",
-            "Tipo de proceso",
-            "Ejemplo cotidiano"
+            "Semana",
+            "Plan A: suma 50",
+            "Plan B: aumenta 50 %"
           ],
           "filas": [
             [
-              "b > 1 (ej. b = 2)",
-              "Crecimiento exponencial",
-              "Duplicación celular o interés compuesto"
+              "0",
+              "100",
+              "100"
             ],
             [
-              "0 < b < 1 (ej. b = 0,5)",
-              "Decrecimiento exponencial",
-              "Vida media de medicamentos o enfriamiento"
+              "1",
+              "150",
+              "150"
             ],
             [
-              "Asíntota horizontal",
-              "y = 0 (el valor se acerca sin tocar cero)",
-              "Concentración residual de un fármaco"
+              "2",
+              "200",
+              "225"
+            ],
+            [
+              "3",
+              "250",
+              "337,5"
             ]
           ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Al comienzo ambos planes parecen iguales. Pero el plan B calcula su aumento sobre una cantidad cada vez mayor. Para reconocerlo, divide cada dato por el anterior: si el **cociente es constante**, el cambio es exponencial. Si lo constante es la **diferencia**, es lineal."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Clasificar una tabla",
+          "enunciado": "Una cuenta registra 80, 96 y 115,2 visitas en tres días seguidos.",
+          "pasos": [
+            "Diferencias: 16 y 19,2. No son iguales.",
+            "Cocientes: 96 / 80 = 1,2 y 115,2 / 96 = 1,2.",
+            "El factor es 1,2: crecimiento exponencial de **20 % diario**."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Crecer rápido y crecer exponencialmente es lo mismo?",
+          "respuesta": "No. Una función lineal también puede crecer rápido. Lo exponencial se reconoce por el factor constante."
         }
       ]
     },
     {
       "numero": 3,
-      "tituloCorto": "Ejemplo resuelto: proyección de crecimiento",
-      "subtituloIndice": "Ejemplo",
-      "textoVoz": "Ejemplo resuelto: proyección de crecimiento. Módulo 1 · Funciones y Modelamiento.",
+      "tituloCorto": "La función exponencial",
+      "subtituloIndice": "Base, gráfica y asíntota",
+      "textoVoz": "Si la base es mayor que uno, la función crece; si está entre cero y uno, decrece.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Ejemplo resuelto: proyección de crecimiento"
+          "texto": "La variable está en el exponente"
         },
         {
-          "tipo": "ejemplo",
-          "kicker": "Población de microalgas en un biorreactor",
-          "enunciado": "Un cultivo inicia con 500 células y aumenta un 20% cada hora. Modela la población P(t) y calcula cuántas células habrá a las 3 horas.",
-          "pasos": [
-            "Paso 1: Identifica el valor inicial a = 500 y el factor de crecimiento b = 1 + 0,20 = 1,20.",
-            "Paso 2: Escribe el modelo: P(t) = 500 · (1,2)^t, para t >= 0.",
-            "Paso 3: Evalúa en t = 3: (1,2)^3 = 1,728.",
-            "Paso 4: Multiplica: P(3) = 500 · 1,728 = 864 células.",
-            "Conclusión: Al cabo de 3 horas el biorreactor contiene 864 células."
+          "tipo": "parrafo",
+          "texto": "En f(x) = aˣ la base a es positiva y distinta de 1. Su dominio son todos los reales y sus resultados siempre son **positivos**."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "x",
+            "2ˣ",
+            "(1/2)ˣ"
+          ],
+          "filas": [
+            [
+              "-2",
+              "0,25",
+              "4"
+            ],
+            [
+              "-1",
+              "0,5",
+              "2"
+            ],
+            [
+              "0",
+              "1",
+              "1"
+            ],
+            [
+              "1",
+              "2",
+              "0,5"
+            ],
+            [
+              "2",
+              "4",
+              "0,25"
+            ]
           ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "plano_cartesiano",
+            "rotulo": "Puntos de f(x) = 2ˣ",
+            "pie": "Los puntos suben cada vez más y a la izquierda se acercan al eje X.",
+            "rango": 5,
+            "puntos": [
+              {
+                "x": -1,
+                "y": 0.5,
+                "etiqueta": "(-1; 0,5)"
+              },
+              {
+                "x": 0,
+                "y": 1,
+                "etiqueta": "(0, 1)"
+              },
+              {
+                "x": 1,
+                "y": 2,
+                "etiqueta": "(1, 2)"
+              },
+              {
+                "x": 2,
+                "y": 4,
+                "etiqueta": "(2, 4)"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Ambas gráficas pasan por (0, 1), porque a⁰ = 1, y se acercan al eje X sin tocarlo. Esa recta, y = 0, es su **asíntota**."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué la base no puede ser 1?",
+          "respuesta": "Porque 1 elevado a cualquier número es 1: la función sería constante."
         }
       ]
     },
     {
       "numero": 4,
-      "tituloCorto": "La función logarítmica como inversa",
-      "subtituloIndice": "Concepto",
-      "textoVoz": "La función logarítmica como inversa. Módulo 1 · Funciones y Modelamiento.",
+      "tituloCorto": "Construir un modelo",
+      "subtituloIndice": "Valor inicial y factor",
+      "textoVoz": "Un modelo exponencial combina el valor inicial con el factor de cambio.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "La función logarítmica como inversa"
-        },
-        {
-          "tipo": "subtitulo_h3",
-          "texto": "Despejar el tiempo en un modelo exponencial"
-        },
-        {
-          "tipo": "parrafo",
-          "texto": "La relación fundamental conecta ambas funciones: y = b^x equivale a x = log_b(y), con y > 0. Por eso el logaritmo responde la pregunta: ¿a qué exponente debo elevar b para obtener y?"
-        },
-        {
-          "tipo": "parrafo",
-          "texto": "En contextos reales, las escalas logarítmicas (como la escala de Richter para sismos o el pH en química) comprimen rangos gigantescos de valores en números manejables."
-        },
-        {
-          "tipo": "subtitulo_h3",
-          "texto": "Propiedades operativas esenciales"
+          "texto": "f(t) = C · bᵗ"
         },
         {
           "tipo": "tabla",
           "columnas": [
-            "Propiedad",
-            "Expresión",
-            "Uso práctico"
+            "Situación",
+            "Factor b"
           ],
           "filas": [
             [
-              "Producto",
-              "log_b(M · N) = log_b(M) + log_b(N)",
-              "Transforma multiplicaciones en sumas"
+              "Aumenta 12 %",
+              "1 + 0,12 = 1,12"
             ],
             [
-              "Cociente",
-              "log_b(M / N) = log_b(M) - log_b(N)",
-              "Transforma divisiones en restas"
+              "Disminuye 12 %",
+              "1 - 0,12 = 0,88"
             ],
             [
-              "Potencia",
-              "log_b(M^k) = k · log_b(M)",
-              "Permite bajar un exponente incógnito"
+              "Se triplica",
+              "3"
             ],
             [
-              "Cambio de base",
-              "log_b(x) = log(x) / log(b)",
-              "Evalúa cualquier base con calculadora"
+              "Queda la mitad",
+              "0,5"
             ]
           ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Un auto que pierde valor",
+          "enunciado": "Un auto cuesta $8.000.000 y pierde 15 % de su valor cada año. ¿Cuánto vale a los 2 años?",
+          "pasos": [
+            "Valor inicial: C = 8.000.000.",
+            "Factor: b = 1 - 0,15 = 0,85.",
+            "Modelo: V(t) = 8.000.000 · 0,85ᵗ.",
+            "V(2) = 8.000.000 · 0,7225 = **$5.780.000**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Dos bajas de 15 % no suman 30 %",
+          "parrafos": [
+            "La segunda baja se calcula sobre un valor menor. En total el auto perdió 27,75 %."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Qué significa C en el modelo?",
+          "respuesta": "Es la cantidad cuando t = 0, porque b⁰ = 1."
         }
       ]
     },
     {
       "numero": 5,
-      "tituloCorto": "Ejemplo resuelto: hallar el tiempo con logaritmos",
-      "subtituloIndice": "Ejemplo",
-      "textoVoz": "Ejemplo resuelto: hallar el tiempo con logaritmos. Módulo 1 · Funciones y Modelamiento.",
+      "tituloCorto": "Períodos distintos de uno",
+      "subtituloIndice": "Ajustar el exponente",
+      "textoVoz": "El exponente cuenta cuántas veces se completó el período.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Ejemplo resuelto: hallar el tiempo con logaritmos"
+          "texto": "Contar períodos"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Si algo se multiplica por b cada k unidades de tiempo, el exponente es **t/k**. Así vale 1 cuando se cumple un período completo."
         },
         {
           "tipo": "ejemplo",
-          "kicker": "¿Cuándo se duplica una inversión?",
-          "enunciado": "Un fondo de ahorro crece según C(t) = 100 · (1,1)^t (en miles de pesos), con t en años. ¿En cuántos años alcanza 200 mil pesos?",
+          "kicker": "Ejemplo 3 · Un alga que se duplica",
+          "enunciado": "Un alga cubre 6 m² de una laguna y duplica su superficie cada 5 días. ¿Cuánto cubre a los 15 días?",
           "pasos": [
-            "Paso 1: Plantea la ecuación: 200 = 100 · (1,1)^t.",
-            "Paso 2: Divide por 100 ambos lados: 2 = (1,1)^t.",
-            "Paso 3: Aplica logaritmo en base 10: log(2) = t · log(1,1).",
-            "Paso 4: Despeja t = log(2) / log(1,1) ≈ 0,3010 / 0,0414 ≈ 7,27 años.",
-            "Conclusión: El capital se duplica aproximadamente a los 7,3 años."
+            "Modelo: S(t) = 6 · 2^(t/5).",
+            "Períodos: 15 / 5 = 3.",
+            "S(15) = 6 · 2³ = 6 · 8 = **48 m²**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Una sustancia que se elimina",
+          "enunciado": "Quedan 100 mg de una sustancia y cada 6 horas se reduce a la mitad. ¿Cuánto hay a las 3 horas?",
+          "pasos": [
+            "Modelo: M(t) = 100 · 0,5^(t/6).",
+            "Períodos: 3 / 6 = 0,5.",
+            "M(3) = 100 · 0,5^0,5 ≈ 100 · 0,707 = **70,7 mg**.",
+            "No son 75 mg: la reducción no es lineal."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Un modelo tiene límites",
+          "parrafos": [
+            "El alga no puede cubrir más que la laguna. Pregunta siempre hasta cuándo tiene sentido la función."
           ]
         }
       ]
     },
     {
       "numero": 6,
-      "tituloCorto": "Dominio pertinente y límites del modelo",
-      "subtituloIndice": "Concepto",
-      "textoVoz": "Dominio pertinente y límites del modelo. Módulo 1 · Funciones y Modelamiento.",
+      "tituloCorto": "Mover la gráfica",
+      "subtituloIndice": "Sumar dentro o fuera",
+      "textoVoz": "Un número sumado fuera del exponente traslada la gráfica en vertical.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Dominio pertinente y límites del modelo"
+          "texto": "Dos lugares, dos efectos"
         },
         {
-          "tipo": "figura",
-          "figura": {
-            "tipo": "barras_comparacion",
-            "rotulo": "Crecimiento exponencial 1 · 2^t frente a lineal 1 + 2t en t = 4 (escala de 24)",
-            "pie": "Representación proporcional en escala de 24 unidades.",
-            "totalPartes": 24,
-            "barras": [
-              {
-                "etiqueta": "Exponencial (16)",
-                "pintadas": 16,
-                "color": "primario"
-              },
-              {
-                "etiqueta": "Lineal (9)",
-                "pintadas": 8,
-                "color": "naranja"
-              }
+          "tipo": "tabla",
+          "columnas": [
+            "Función",
+            "Efecto sobre 3ˣ",
+            "Asíntota"
+          ],
+          "filas": [
+            [
+              "3ˣ + 2",
+              "Sube 2",
+              "y = 2"
+            ],
+            [
+              "3ˣ - 4",
+              "Baja 4",
+              "y = -4"
+            ],
+            [
+              "3^(x + 1)",
+              "Se mueve 1 a la izquierda",
+              "y = 0"
+            ],
+            [
+              "3^(x - 5)",
+              "Se mueve 5 a la derecha",
+              "y = 0"
             ]
-          }
+          ]
         },
         {
-          "tipo": "alerta",
-          "titulo": "Validez del modelo",
-          "parrafos": [
-            "Aunque matemáticamente f(x) = a · b^x acepta cualquier número real x, en un fenómeno real como un cultivo biológico el dominio se restringe a t >= 0 y hasta que los recursos se agotan."
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Una bebida que se enfría",
+          "enunciado": "T(t) = 60 · 0,9ᵗ + 20 describe la temperatura en °C de un té, con t en minutos.",
+          "pasos": [
+            "Al inicio: T(0) = 60 · 1 + 20 = 80 °C.",
+            "Con el tiempo, 60 · 0,9ᵗ se acerca a 0.",
+            "La temperatura se acerca a **20 °C**, la del ambiente: es la asíntota y = 20."
           ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué 3^(x + 1) se mueve a la izquierda y no a la derecha?",
+          "respuesta": "Porque alcanza cada valor una unidad antes. Por ejemplo, vale 1 cuando x = -1."
         }
       ]
     },
     {
       "numero": 7,
-      "tituloCorto": "Síntesis final",
-      "subtituloIndice": "Cierre",
-      "textoVoz": "Síntesis final. Módulo 1 · Funciones y Modelamiento.",
+      "tituloCorto": "El logaritmo",
+      "subtituloIndice": "Preguntar por el exponente",
+      "textoVoz": "El logaritmo es el exponente al que se eleva la base para obtener un número.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Síntesis final"
+          "texto": "La operación contraria"
         },
         {
-          "tipo": "subtitulo_h3",
-          "texto": "Claves de la guía"
+          "tipo": "parrafo",
+          "texto": "**logₐ(x) = y** significa lo mismo que **aʸ = x**. Si no se escribe la base, es 10. El logaritmo natural, ln, tiene como base el número e ≈ 2,718."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Forma exponencial",
+            "Forma logarítmica"
+          ],
+          "filas": [
+            [
+              "2⁶ = 64",
+              "log₂(64) = 6"
+            ],
+            [
+              "10² = 100",
+              "log(100) = 2"
+            ],
+            [
+              "7⁰ = 1",
+              "log₇(1) = 0"
+            ],
+            [
+              "2⁻³ = 1/8",
+              "log₂(1/8) = -3"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La función logarítmica es la **inversa** de la exponencial: intercambia entradas y salidas. Por eso su dominio son solo los números positivos, su asíntota es x = 0 y todas sus gráficas pasan por (1, 0)."
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Cuidado con el argumento",
+          "parrafos": [
+            "log(0) y log(-5) no existen en los reales. En log(x + 4) se necesita x + 4 > 0, es decir, x > -4."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Entre qué enteros está log(500)?",
+          "respuesta": "Entre 2 y 3, porque 10² = 100 y 10³ = 1.000."
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Encontrar el tiempo",
+      "subtituloIndice": "Logaritmos en acción",
+      "textoVoz": "Con logaritmos se puede despejar un tiempo que está en el exponente.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Bajar el exponente"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La propiedad clave es **log(bᵗ) = t · log(b)**. Convierte un exponente en un factor que se puede despejar."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · ¿Cuándo se duplica?",
+          "enunciado": "Un pueblo tiene 4.000 habitantes y crece 3 % al año. ¿En cuánto tiempo llegará a 8.000?",
+          "pasos": [
+            "4.000 · 1,03ᵗ = 8.000, entonces 1,03ᵗ = 2.",
+            "t · log(1,03) = log(2).",
+            "t = log(2) / log(1,03) ≈ 0,3010 / 0,01284 ≈ **23,4 años**."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Escalas logarítmicas"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El pH y la magnitud de los sismos usan logaritmos para resumir cantidades muy distintas. Con pH = -log C, pasar de pH 5 a pH 4 significa **10 veces más** concentración de iones de hidrógeno, no una unidad más."
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "log(a) / log(b) no es log(a / b)",
+          "parrafos": [
+            "log(2) / log(1,03) es una división de dos números. No se puede simplificar dentro de un solo logaritmo."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Errores frecuentes y síntesis",
+      "subtituloIndice": "Lo esencial antes de practicar",
+      "textoVoz": "Revisa las confusiones comunes y las ideas que debes dominar.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Errores que debes detectar"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Error",
+            "Corrección"
+          ],
+          "filas": [
+            [
+              "Aumento de 20 %: b = 0,2",
+              "b = 1,2"
+            ],
+            [
+              "C · bᵗ = (C · b)ᵗ",
+              "Primero la potencia, luego el producto"
+            ],
+            [
+              "Calcular el logaritmo de 0",
+              "El argumento debe ser positivo"
+            ],
+            [
+              "Pensar que siempre hay un período por unidad",
+              "Revisar cada cuánto ocurre el cambio"
+            ],
+            [
+              "Restar logaritmos al despejar t",
+              "Se dividen: log(M) / log(b)"
+            ]
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Cinco ideas para recordar"
         },
         {
           "tipo": "lista_numerada",
           "items": [
-            "En f(x) = a · b^x, a es el valor inicial y b determina si crece (b > 1) o decrece (0 < b < 1).",
-            "La función logarítmica g(x) = log_b(x) exige argumento estrictamente positivo (x > 0).",
-            "La propiedad log(M^k) = k · log(M) es la llave para despejar incógnitas en el exponente.",
-            "Siempre verifica si el intervalo de tiempo tiene sentido físico o económico en el problema."
+            "Factor constante significa cambio exponencial.",
+            "b mayor que 1 crece; b entre 0 y 1 decrece.",
+            "En C · bᵗ, C es el valor inicial.",
+            "El logaritmo es la inversa de la exponencial de la misma base.",
+            "log(bᵗ) = t · log(b) permite encontrar tiempos."
           ]
         }
       ]
