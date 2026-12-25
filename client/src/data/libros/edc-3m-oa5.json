@@ -4,157 +4,487 @@
   "curso": "3.º Medio",
   "asignatura": "Educación Ciudadana",
   "capituloEtiqueta": "OA 5 · Módulo 2 · Derechos Humanos, Participación y Territorio",
-  "fuenteMineduc": "Referencia curricular: manual escolar de Educación Ciudadana para enseñanza media superior (Mineduc / SM) y temario oficial de exámenes libres. Redacción, casos y actividades de elaboración propia.",
+  "fuenteMineduc": "Referencia: Educación Ciudadana 3.º medio, Texto del Estudiante (MINEDUC, 2026), unidad 2, lección 1, págs. 36 a 47, y temario oficial de exámenes libres. Redacción, ejemplos y diagramas propios.",
   "paginas": [
     {
       "numero": 1,
-      "tituloCorto": "Portada de la guía",
-      "subtituloIndice": "Portada",
-      "textoVoz": "Portada de la guía. Comprender las características de los derechos humanos, su evolución histórica y los organismos encargados de protegerlos..",
+      "tituloCorto": "Una dignidad que no se gana",
+      "subtituloIndice": "Derechos humanos",
+      "textoVoz": "En esta guía aprenderás qué son los derechos humanos y qué obligaciones tiene el Estado.",
       "bloques": [
         {
           "tipo": "apertura",
-          "numeroCapitulo": "5",
+          "numeroCapitulo": "1",
           "etiquetaUnidad": "Módulo 2 · Derechos Humanos, Participación y Territorio · OA 5",
-          "titulo": "Derechos Humanos: Reconocimiento y Exigibilidad"
+          "titulo": "Derechos humanos: reconocimiento y exigibilidad"
         },
         {
-          "tipo": "parrafo",
-          "texto": "Tras las atrocidades de la Segunda Guerra Mundial, la comunidad internacional promulgó en 1948 la carta universal de garantías fundamentales (ONU) para afirmar que toda persona posee igual dignidad y derechos inalienables."
+          "tipo": "bajada",
+          "texto": "Una persona sin documentos, una niña, alguien que cumple una condena. ¿Quién de ellos tiene derechos humanos? La respuesta es corta: todos."
         },
         {
-          "tipo": "parrafo",
-          "texto": "En esta guía revisarás los principios de los derechos humanos, las obligaciones del Estado frente a ellos y los organismos que velan por su cumplimiento."
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "La Constitución reconoce derechos",
+            "Hay instituciones que imparten justicia"
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Explicar los principios de los derechos humanos",
+            "Distinguir vulneración y delito",
+            "Reconocer obligaciones del Estado",
+            "Saber a qué instituciones acudir"
+          ]
         },
         {
           "tipo": "recuadro",
-          "titulo": "Propósito",
+          "titulo": "El punto de partida",
           "parrafos": [
-            "Reconocerás las características esenciales de los derechos humanos y analizarás mecanismos concretos para defenderlos y exigirlos."
+            "Los derechos humanos se fundan en la **dignidad**. Nadie la recibe como premio ni la pierde como castigo."
           ]
         }
       ]
     },
     {
       "numero": 2,
-      "tituloCorto": "Características y obligaciones estatales",
-      "subtituloIndice": "Concepto",
-      "textoVoz": "Características y obligaciones estatales. Módulo 2 · Derechos Humanos, Participación y Territorio.",
+      "tituloCorto": "Una conquista histórica",
+      "subtituloIndice": "Avances y retrocesos",
+      "textoVoz": "Los derechos humanos se reconocieron tras largas luchas.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Características y obligaciones estatales"
+          "texto": "Algunos momentos"
         },
         {
-          "tipo": "subtitulo_h3",
-          "texto": "Rasgos esenciales de los derechos humanos"
-        },
-        {
-          "tipo": "tabla",
-          "columnas": [
-            "Principio",
-            "Significado",
-            "Consecuencia práctica"
-          ],
-          "filas": [
-            [
-              "Universalidad",
-              "Corresponden a toda persona sin distinción",
-              "Nadie queda excluido por origen, género o creencia"
-            ],
-            [
-              "Inalienabilidad",
-              "No se pueden vender, renunciar ni arrebatar arbitrariamente",
-              "Ningún contrato puede anular la dignidad humana"
-            ],
-            [
-              "Indivisibilidad",
-              "Todos los derechos tienen igual jerarquía",
-              "Los derechos civiles y los sociales se refuerzan mutuamente"
-            ],
-            [
-              "Imprescriptibilidad",
-              "Los crímenes graves contra DD.HH. no caducan con el tiempo",
-              "La justicia puede perseguirlos sin plazo de vencimiento"
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Hacia un acuerdo mundial",
+            "pie": "El reconocimiento no fue automático ni parejo.",
+            "pasos": [
+              {
+                "etiqueta": "1789",
+                "expresion": "Declaración francesa",
+                "detalle": "Libertad e igualdad, con exclusiones"
+              },
+              {
+                "etiqueta": "1948",
+                "expresion": "Declaración Universal",
+                "detalle": "Respuesta a los horrores de la guerra"
+              },
+              {
+                "etiqueta": "1966",
+                "expresion": "Dos pactos internacionales",
+                "detalle": "Obligaciones para los Estados"
+              }
             ]
-          ]
+          }
         },
         {
           "tipo": "parrafo",
-          "texto": "Frente a los derechos humanos, el Estado tiene tres deberes jurídicos: respetar (no vulnerarlos), proteger (impedir que terceros los vulneren) y garantizar (crear condiciones reales para ejercerlos)."
+          "texto": "La declaración de 1789 hablaba de derechos del hombre, pero dejó fuera a las mujeres. Olympe de Gouges lo denunció en 1791. Su reclamo muestra que los derechos también se **amplían**."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué 1948 es una fecha clave?",
+          "respuesta": "Porque, después de la Segunda Guerra Mundial, muchos países acordaron un listado común de derechos."
         }
       ]
     },
     {
       "numero": 3,
-      "tituloCorto": "Ejemplo guiado: organismos de protección",
-      "subtituloIndice": "Ejemplo",
-      "textoVoz": "Ejemplo guiado: organismos de protección. Módulo 2 · Derechos Humanos, Participación y Territorio.",
+      "tituloCorto": "Tres dimensiones, varias generaciones",
+      "subtituloIndice": "Ordenar para comprender",
+      "textoVoz": "Los derechos tienen una base ética, una forma jurídica y una tarea política.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Ejemplo guiado: organismos de protección"
+          "texto": "Dimensiones"
         },
         {
-          "tipo": "ejemplo",
-          "kicker": "Ruta nacional e internacional de exigibilidad",
-          "enunciado": "Un grupo de personas denuncia una vulneración sistemática de derechos y agota las instancias judiciales locales sin obtener reparación.",
-          "pasos": [
-            "Paso 1: En el plano interno actúan los tribunales chilenos y organismos autónomos nacionales como el INDH o la Defensoría de la Niñez.",
-            "Paso 2: Agotados los recursos internos, puede acudirse al Sistema Interamericano (Comisión y Corte Interamericana de Derechos Humanos).",
-            "Paso 3: Las sentencias internacionales obligan al Estado a reparar y adecuar normas para evitar repetición.",
-            "Conclusión: Los tratados ratificados por Chile integran un sistema multinivel de protección."
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Una misma idea desde tres ángulos",
+            "pie": "Las tres se necesitan.",
+            "nodos": [
+              {
+                "titulo": "Ética",
+                "detalle": "Reconoce la dignidad"
+              },
+              {
+                "titulo": "Jurídica",
+                "detalle": "Permite exigir por ley"
+              },
+              {
+                "titulo": "Política",
+                "detalle": "Pide acciones concretas al Estado"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Generaciones"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Generación",
+            "Énfasis",
+            "Ejemplos"
+          ],
+          "filas": [
+            [
+              "Primera",
+              "Libertad",
+              "Voto, expresión, juicio justo"
+            ],
+            [
+              "Segunda",
+              "Igualdad",
+              "Salud, educación, trabajo"
+            ],
+            [
+              "Tercera",
+              "Solidaridad",
+              "Paz, ambiente sano"
+            ]
           ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "No es un ranking",
+          "parrafos": [
+            "El orden es histórico. Ninguna generación vale más que otra."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿A qué generación pertenece la educación?",
+          "respuesta": "A la segunda: derechos económicos, sociales y culturales."
         }
       ]
     },
     {
       "numero": 4,
-      "tituloCorto": "Práctica de derechos humanos",
-      "subtituloIndice": "Practica",
-      "textoVoz": "Práctica de derechos humanos. Módulo 2 · Derechos Humanos, Participación y Territorio.",
+      "tituloCorto": "Principios",
+      "subtituloIndice": "Reglas para interpretar",
+      "textoVoz": "Los principios indican cómo respetar y aplicar los derechos.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Práctica de derechos humanos"
+          "texto": "Palabras que debes dominar"
         },
         {
-          "tipo": "subtitulo_h3",
-          "texto": "Reflexiona con enfoque de derechos"
+          "tipo": "tabla",
+          "columnas": [
+            "Principio",
+            "Significa"
+          ],
+          "filas": [
+            [
+              "Universales",
+              "Son de todas las personas"
+            ],
+            [
+              "Irrenunciables",
+              "No se pueden ceder"
+            ],
+            [
+              "Interdependientes",
+              "Unos dependen de otros"
+            ],
+            [
+              "No discriminación",
+              "No se niegan por origen, género u otra condición"
+            ],
+            [
+              "No regresión",
+              "No se retrocede en lo reconocido"
+            ],
+            [
+              "Pro persona",
+              "Se prefiere lo que más protege"
+            ]
+          ]
         },
         {
-          "tipo": "pausa_reflexiva",
-          "pregunta": "Desafío 1: Explica la diferencia entre el deber estatal de 'respetar' y el deber de 'garantizar' un derecho como la educación.",
-          "respuesta": "Orientación: Respetar significa no impedir; garantizar implica asegurar acceso efectivo."
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Un derecho arrastra a otro",
+          "enunciado": "Una escuela rural no tiene agua.",
+          "pasos": [
+            "Los niños se enferman: se afecta la salud.",
+            "Faltan a clases: se afecta la educación.",
+            "Los derechos son **interdependientes**."
+          ]
         },
         {
-          "tipo": "pausa_reflexiva",
-          "pregunta": "Desafío 2: Señala por qué el tratado internacional sobre niñez (1989) reconoce a niñas, niños y adolescentes como sujetos de derechos y no solo objetos de protección.",
-          "respuesta": "Orientación: Considera el principio de autonomía progresiva y derecho a ser oído."
+          "tipo": "parrafo",
+          "texto": "Los crímenes de lesa humanidad son **imprescriptibles**: se pueden investigar y juzgar aunque hayan pasado muchos años."
         }
       ]
     },
     {
       "numero": 5,
-      "tituloCorto": "Cierre y vocabulario clave",
-      "subtituloIndice": "Cierre",
-      "textoVoz": "Cierre y vocabulario clave. Módulo 2 · Derechos Humanos, Participación y Territorio.",
+      "tituloCorto": "¿Vulneración o delito?",
+      "subtituloIndice": "Importa quién actúa",
+      "textoVoz": "El Estado tiene una responsabilidad especial frente a los derechos humanos.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Cierre y vocabulario clave"
+          "texto": "Una distinción clave"
         },
         {
-          "tipo": "subtitulo_h3",
-          "texto": "Conceptos clave"
+          "tipo": "tabla",
+          "columnas": [
+            "Situación",
+            "Cómo se analiza"
+          ],
+          "filas": [
+            [
+              "Un agente del Estado golpea a un detenido",
+              "Vulneración, por acción"
+            ],
+            [
+              "El Estado ignora amenazas conocidas",
+              "Posible vulneración, por omisión"
+            ],
+            [
+              "Un particular asalta a otra persona",
+              "Delito"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La distinción no resta gravedad al delito. Señala **qué responsabilidad** corresponde. Además, el Estado debe prevenir, investigar y proteger."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Dos responsables",
+          "enunciado": "Una mujer pide protección tres veces y nadie responde. Después la agreden.",
+          "pasos": [
+            "El agresor cometió un delito.",
+            "La institución conocía el riesgo.",
+            "El Estado puede responder por su **omisión**."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Un funcionario que comete un robo en su día libre vulnera derechos humanos?",
+          "respuesta": "En principio es un delito común, porque no actúa como agente del Estado."
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Obligaciones del Estado",
+      "subtituloIndice": "Respetar, proteger y garantizar",
+      "textoVoz": "No basta con no dañar: también hay que crear condiciones.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Tres verbos"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Un ejemplo con la salud",
+            "pie": "Cada verbo exige acciones distintas.",
+            "nodos": [
+              {
+                "titulo": "Respetar",
+                "detalle": "No negar atención de forma arbitraria"
+              },
+              {
+                "titulo": "Proteger",
+                "detalle": "Controlar que otros no la impidan"
+              },
+              {
+                "titulo": "Garantizar",
+                "detalle": "Tener centros, personal y medios"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Cómo debe ser un servicio"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Criterio",
+            "Pregunta"
+          ],
+          "filas": [
+            [
+              "Disponible",
+              "¿Existe?"
+            ],
+            [
+              "Accesible",
+              "¿Todos pueden usarlo?"
+            ],
+            [
+              "Aceptable",
+              "¿Respeta la cultura?"
+            ],
+            [
+              "Adaptable",
+              "¿Se ajusta a necesidades distintas?"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · El consultorio",
+          "enunciado": "Hay consultorio, pero solo se llega por una escalera.",
+          "pasos": [
+            "Está disponible.",
+            "No es **accesible** para quien usa silla de ruedas."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Grupos de especial protección",
+      "subtituloIndice": "Igualdad real",
+      "textoVoz": "Tratar a todos igual no siempre produce igualdad.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Barreras que se cruzan"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Niños, pueblos originarios, personas migrantes, mayores o con discapacidad pueden enfrentar barreras históricas. La **interseccionalidad** observa cómo varias de ellas se combinan en una misma persona."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Dos estudiantes y una prueba",
+          "enunciado": "Ambos reciben la misma hoja con letra pequeña.",
+          "pasos": [
+            "Uno tiene baja visión.",
+            "El trato es igual, pero la oportunidad no.",
+            "Una versión ampliada **iguala las condiciones**."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Dónde pedir ayuda",
+          "parrafos": [
+            "**INDH:** promueve y protege los derechos humanos. **Defensoría de la Niñez:** niños, niñas y adolescentes. También puedes acudir a tribunales, policías y a una persona adulta de confianza."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Una medida de apoyo es un privilegio?",
+          "respuesta": "No cuando corrige una barrera y permite ejercer el mismo derecho."
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Exigir y promover",
+      "subtituloIndice": "Del país al sistema internacional",
+      "textoVoz": "Primero se usan las vías nacionales; después pueden abrirse las internacionales.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Un camino por etapas"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Escalar un reclamo",
+            "pie": "Hay excepciones, por ejemplo, si no existe un recurso efectivo.",
+            "pasos": [
+              {
+                "etiqueta": "En Chile",
+                "expresion": "Instituciones y tribunales",
+                "detalle": "Denuncia, recursos, juicio"
+              },
+              {
+                "etiqueta": "Comisión Interamericana",
+                "expresion": "Revisa la petición",
+                "detalle": "Puede recomendar o llevar el caso"
+              },
+              {
+                "etiqueta": "Corte Interamericana",
+                "expresion": "Juzga al Estado",
+                "detalle": "No juzga a personas individuales"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La educación en derechos humanos también protege: ayuda a **reconocer** un abuso y a actuar. En materia ambiental, el **Acuerdo de Escazú** promueve información, participación y justicia, y protege a quienes defienden la naturaleza."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Cómo deliberar sobre un tema en que hay desacuerdo profundo?",
+          "respuesta": "Escuchando razones, distinguiendo hechos y valores, y buscando qué derechos están en juego."
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Errores frecuentes y síntesis",
+      "subtituloIndice": "Lo esencial antes de practicar",
+      "textoVoz": "Revisa las confusiones comunes y las ideas que debes dominar.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Confusiones comunes"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Error",
+            "Corrección"
+          ],
+          "filas": [
+            [
+              "Hay que merecer los derechos",
+              "Son de todas las personas"
+            ],
+            [
+              "Unos derechos valen más",
+              "Son interdependientes"
+            ],
+            [
+              "Solo se vulnera al actuar",
+              "También al omitir una protección debida"
+            ],
+            [
+              "Igualdad es trato idéntico",
+              "A veces exige apoyos distintos"
+            ],
+            [
+              "La Corte Interamericana juzga personas",
+              "Determina la responsabilidad de los Estados"
+            ]
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Cinco ideas para recordar"
         },
         {
           "tipo": "lista_numerada",
           "items": [
-            "Dignidad humana: valor inherente que posee cada ser humano desde su nacimiento.",
-            "Exigibilidad: capacidad jurídica y ciudadana de reclamar el cumplimiento de un derecho ante autoridades.",
-            "Tratado internacional: acuerdo vinculante entre Estados que, ratificado, obliga al Estado chileno.",
-            "Sistema Interamericano: red regional (CIDH y Corte IDH) que supervisa el respeto a la Convención Americana."
+            "La dignidad es la base.",
+            "El Estado respeta, protege y garantiza.",
+            "Los derechos no deben retroceder.",
+            "Las barreras pueden cruzarse.",
+            "Primero se usan las vías del país."
           ]
         }
       ]

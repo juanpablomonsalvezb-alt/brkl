@@ -4,153 +4,469 @@
   "curso": "3.º Medio",
   "asignatura": "Educación Ciudadana",
   "capituloEtiqueta": "OA 1 · Módulo 1 · Democracia, Justicia y Estado",
-  "fuenteMineduc": "Referencia curricular: manual escolar de Educación Ciudadana para enseñanza media superior (Mineduc / SM) y temario oficial de exámenes libres. Redacción, casos y actividades de elaboración propia.",
+  "fuenteMineduc": "Referencia: Educación Ciudadana 3.º medio, Texto del Estudiante (MINEDUC, 2026), unidad 1, págs. 8 a 32, y temario oficial de exámenes libres. Redacción, ejemplos y diagramas propios.",
   "paginas": [
     {
       "numero": 1,
-      "tituloCorto": "Portada de la guía",
-      "subtituloIndice": "Portada",
-      "textoVoz": "Portada de la guía. Reconocer soberanía popular, separación de poderes, pluralismo y ciudadanía activa frente a los desafíos actuales..",
+      "tituloCorto": "¿Basta con votar?",
+      "subtituloIndice": "Democracia y ciudadanía",
+      "textoVoz": "En esta guía aprenderás qué sostiene a una democracia y qué puede debilitarla.",
       "bloques": [
         {
           "tipo": "apertura",
           "numeroCapitulo": "1",
           "etiquetaUnidad": "Módulo 1 · Democracia, Justicia y Estado · OA 1",
-          "titulo": "Democracia, Estado de Derecho y Ciudadanía"
+          "titulo": "Democracia, Estado de derecho y ciudadanía"
         },
         {
-          "tipo": "parrafo",
-          "texto": "La democracia va mucho más allá de emitir un voto cada cuatro años: implica límites al poder mediante la ley, respeto por las minorías, elecciones competitivas y ciudadanos informados capaces de deliberar."
+          "tipo": "bajada",
+          "texto": "Un país celebra elecciones cada cuatro años. También cierra diarios y encarcela opositores. ¿Lo llamarías democrático?"
         },
         {
-          "tipo": "parrafo",
-          "texto": "En esta guía estudiarás los atributos esenciales del régimen democrático y los riesgos que hoy lo tensionan, como la desafección política y la desinformación."
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Las autoridades se eligen por votación",
+            "Todas las personas tienen derechos"
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Explicar los fundamentos de la democracia",
+            "Distinguir Estado y democracia",
+            "Evaluar la calidad de una democracia",
+            "Reconocer sus principales riesgos"
+          ]
         },
         {
           "tipo": "recuadro",
-          "titulo": "Propósito",
+          "titulo": "La idea central",
           "parrafos": [
-            "Distinguirás los atributos de la democracia, la separación de poderes del Estado y las dimensiones civil, política y social de la ciudadanía."
+            "La democracia une dos cosas: **decisión del pueblo** y **límites al poder**. Si falta una, se debilita."
           ]
         }
       ]
     },
     {
       "numero": 2,
-      "tituloCorto": "Atributos fundamentales de la democracia",
-      "subtituloIndice": "Concepto",
-      "textoVoz": "Atributos fundamentales de la democracia. Módulo 1 · Democracia, Justicia y Estado.",
+      "tituloCorto": "De Atenas a hoy",
+      "subtituloIndice": "Una idea que se amplió con el tiempo",
+      "textoVoz": "La democracia actual es resultado de siglos de cambios y luchas.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Atributos fundamentales de la democracia"
+          "texto": "Quiénes podían participar"
         },
         {
-          "tipo": "subtitulo_h3",
-          "texto": "Pilares del régimen democrático"
+          "tipo": "parrafo",
+          "texto": "En Atenas, los ciudadanos decidían reunidos en asamblea. Pero mujeres, extranjeros y personas esclavizadas quedaban fuera. En Roma, la ciudadanía fue sobre todo una **condición jurídica**: daba derechos y también obligaciones."
         },
         {
-          "tipo": "tabla",
-          "columnas": [
-            "Atributo",
-            "Qué garantiza",
-            "Ejemplo concreto"
-          ],
-          "filas": [
-            [
-              "Soberanía popular",
-              "El poder reside en la ciudadanía",
-              "Elecciones periódicas, libres e informadas"
-            ],
-            [
-              "Estado de derecho",
-              "Gobernantes y ciudadanos se someten a la ley",
-              "Control constitucional y tribunales independientes"
-            ],
-            [
-              "Separación de poderes",
-              "Evita la concentración abusiva de autoridad",
-              "Ejecutivo, Legislativo y Judicial con contrapesos"
-            ],
-            [
-              "Pluralismo",
-              "Convivencia pacífica de ideas y partidos diversos",
-              "Libertad de asociación y de prensa"
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Una ampliación gradual",
+            "pie": "Cada paso respondió a demandas sociales.",
+            "pasos": [
+              {
+                "etiqueta": "Antigüedad",
+                "expresion": "Participan unos pocos",
+                "detalle": "Atenas y Roma"
+              },
+              {
+                "etiqueta": "Siglos XVII a XIX",
+                "expresion": "Se limita al monarca",
+                "detalle": "Parlamentos, independencias, constituciones"
+              },
+              {
+                "etiqueta": "Siglo XX",
+                "expresion": "Se amplía el voto",
+                "detalle": "Mujeres, personas analfabetas, jóvenes"
+              }
             ]
-          ]
+          }
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Hoy también se habla de ciudadanía **digital** y **ambiental**. El concepto sigue cambiando."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué decimos que la democracia ateniense era limitada?",
+          "respuesta": "Porque la mayoría de los habitantes no podía participar en las decisiones."
         }
       ]
     },
     {
       "numero": 3,
-      "tituloCorto": "Ejemplo guiado: evaluar un conflicto institucional",
-      "subtituloIndice": "Ejemplo",
-      "textoVoz": "Ejemplo guiado: evaluar un conflicto institucional. Módulo 1 · Democracia, Justicia y Estado.",
+      "tituloCorto": "Fundamentos",
+      "subtituloIndice": "Lo que no puede faltar",
+      "textoVoz": "Los principios democráticos se apoyan entre sí.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Ejemplo guiado: evaluar un conflicto institucional"
+          "texto": "Cinco pilares"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Principio",
+            "Qué garantiza"
+          ],
+          "filas": [
+            [
+              "Soberanía popular",
+              "El poder proviene de la ciudadanía"
+            ],
+            [
+              "Estado de derecho",
+              "Nadie está por encima de la ley"
+            ],
+            [
+              "Separación de poderes",
+              "Un poder controla a otro"
+            ],
+            [
+              "Pluralismo",
+              "Conviven ideas distintas"
+            ],
+            [
+              "Derechos fundamentales",
+              "La mayoría no puede suprimirlos"
+            ]
+          ]
         },
         {
           "tipo": "ejemplo",
-          "kicker": "Contrapesos en acción",
-          "enunciado": "Un gobierno propone una medida administrativa que excede las facultades que le entrega la ley. ¿Qué principios democráticos actúan para corregirlo?",
+          "kicker": "Ejemplo 1 · Una mayoría que se equivoca",
+          "enunciado": "El 70 % del Congreso quiere quitar el voto a una minoría religiosa.",
           "pasos": [
-            "Paso 1: Actúa el principio de legalidad (Estado de derecho): ninguna autoridad puede actuar fuera de la Constitución y las leyes.",
-            "Paso 2: Opera la separación de poderes: Contraloría o tribunales independientes revisan la legalidad del acto.",
-            "Paso 3: La ciudadanía y la prensa libre ejercen control público y rendición de cuentas.",
-            "Conclusión: Los frenos y contrapesos protegen los derechos ciudadanos frente a eventuales abusos de poder."
+            "La decisión tiene mayoría.",
+            "Pero elimina un derecho fundamental.",
+            "La Constitución y los tribunales pueden frenarla.",
+            "En democracia, la mayoría decide **dentro de límites**."
           ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué la prensa libre controla al poder?",
+          "respuesta": "Porque investiga, informa y permite que la ciudadanía juzgue a sus autoridades."
         }
       ]
     },
     {
       "numero": 4,
-      "tituloCorto": "Práctica ciudadana",
-      "subtituloIndice": "Practica",
-      "textoVoz": "Práctica ciudadana. Módulo 1 · Democracia, Justicia y Estado.",
+      "tituloCorto": "Estado y Constitución",
+      "subtituloIndice": "La institución y sus reglas",
+      "textoVoz": "El Estado ejerce el poder y la Constitución lo organiza y limita.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Práctica ciudadana"
+          "texto": "No son sinónimos"
         },
         {
-          "tipo": "subtitulo_h3",
-          "texto": "Analiza la democracia actual"
+          "tipo": "parrafo",
+          "texto": "El **Estado** reúne población, territorio, poder y soberanía. La **democracia** es una forma de ejercer ese poder. Un Estado puede existir sin ser democrático."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Para qué sirve una Constitución",
+            "pie": "Obliga a la ciudadanía y también a quienes gobiernan.",
+            "nodos": [
+              {
+                "titulo": "Organiza",
+                "detalle": "Define los órganos del Estado"
+              },
+              {
+                "titulo": "Limita",
+                "detalle": "Fija qué puede hacer cada autoridad"
+              },
+              {
+                "titulo": "Reconoce",
+                "detalle": "Protege derechos y libertades"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Un decreto fuera de la ley",
+          "enunciado": "Un ministro prohíbe por decreto las reuniones de más de diez personas, sin facultades.",
+          "pasos": [
+            "Se revisa qué le permite la ley.",
+            "Se reclama ante los tribunales o la Contraloría, según el caso.",
+            "La medida puede quedar sin efecto.",
+            "Eso es el **Estado de derecho** en acción."
+          ]
         },
         {
           "tipo": "pausa_reflexiva",
-          "pregunta": "Desafío 1: Explica por qué el pluralismo exige proteger los derechos de las minorías aunque exista una mayoría electoral.",
-          "respuesta": "Orientación: Piensa en la diferencia entre democracia constitucional y tiranía de la mayoría."
-        },
-        {
-          "tipo": "pausa_reflexiva",
-          "pregunta": "Desafío 2: Señala dos causas que explican la baja participación electoral juvenil y una medida para fortalecerla.",
-          "respuesta": "Orientación: Considera educación cívica, confianza institucional y canales locales."
+          "pregunta": "¿Una Constitución escrita asegura la democracia?",
+          "respuesta": "No por sí sola. Hacen falta instituciones que la apliquen y una ciudadanía que la exija."
         }
       ]
     },
     {
       "numero": 5,
-      "tituloCorto": "Cierre y vocabulario clave",
-      "subtituloIndice": "Cierre",
-      "textoVoz": "Cierre y vocabulario clave. Módulo 1 · Democracia, Justicia y Estado.",
+      "tituloCorto": "Medir la calidad",
+      "subtituloIndice": "Más de un criterio",
+      "textoVoz": "Una democracia se evalúa mirando varios aspectos a la vez.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Cierre y vocabulario clave"
+          "texto": "Cinco preguntas"
         },
         {
-          "tipo": "subtitulo_h3",
-          "texto": "Conceptos clave"
+          "tipo": "tabla",
+          "columnas": [
+            "Criterio",
+            "Pregunta"
+          ],
+          "filas": [
+            [
+              "Elecciones y pluralismo",
+              "¿Compiten partidos distintos en condiciones justas?"
+            ],
+            [
+              "Gobierno",
+              "¿Cumple sus funciones y rinde cuentas?"
+            ],
+            [
+              "Participación",
+              "¿La ciudadanía se involucra?"
+            ],
+            [
+              "Cultura política",
+              "¿Se respetan las reglas y a los adversarios?"
+            ],
+            [
+              "Libertades civiles",
+              "¿Se puede opinar, reunirse e informar?"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Dos países",
+          "enunciado": "Aurania vota el 85 %, pero censura diarios. Belmar vota el 60 % y tiene prensa libre.",
+          "pasos": [
+            "Aurania destaca en participación y falla en libertades.",
+            "Belmar tiene menos votantes y más libertades.",
+            "Un solo dato **no basta** para ordenar a ambos países."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Lee el índice con cuidado",
+          "parrafos": [
+            "Un índice resume criterios elegidos por una institución. Sirve para comparar, pero conviene revisar qué mide y quién lo elabora."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Ciudadanía activa",
+      "subtituloIndice": "Derechos y deberes",
+      "textoVoz": "La libertad propia se sostiene cuando también se cuida la ajena.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Tres dimensiones"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Dimensión",
+            "Ejemplos"
+          ],
+          "filas": [
+            [
+              "Civil",
+              "Expresarse, tener un juicio justo"
+            ],
+            [
+              "Política",
+              "Votar, postular a un cargo, asociarse"
+            ],
+            [
+              "Social",
+              "Educación, salud, seguridad social"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los derechos fundamentales no son un premio por portarse bien. Aun así, la vida en común requiere **responsabilidad**: informarse, respetar, cuidar lo público y participar."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Una asamblea de curso",
+          "enunciado": "Un estudiante exige hablar, pero interrumpe al resto.",
+          "pasos": [
+            "Ejerce su libertad de expresión.",
+            "Impide que otros ejerzan la misma libertad.",
+            "El curso acuerda turnos.",
+            "La regla no quita el derecho: permite que **todos** lo usen."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿El cambio climático tiene relación con la democracia?",
+          "respuesta": "Sí. Exige decidir en conjunto cómo repartir costos, proteger derechos y cuidar a quienes vendrán."
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Riesgos conectados",
+      "subtituloIndice": "Lo que debilita a la democracia",
+      "textoVoz": "Desigualdad, corrupción, violencia y desafección suelen reforzarse.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Una cadena que se puede romper"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Riesgo",
+            "Cómo daña"
+          ],
+          "filas": [
+            [
+              "Desigualdad",
+              "Unos influyen más y otros quedan fuera"
+            ],
+            [
+              "Corrupción",
+              "Usa el poder público para provecho particular"
+            ],
+            [
+              "Narcotráfico",
+              "Amenaza, soborna y controla barrios"
+            ],
+            [
+              "Violencia",
+              "Reemplaza el diálogo por el miedo"
+            ],
+            [
+              "Desafección",
+              "La gente se aleja y controla menos"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Contratos entre parientes",
+          "enunciado": "Una autoridad entrega obras a la empresa de su familia.",
+          "pasos": [
+            "Se pagan precios más altos.",
+            "Quedan menos recursos para la comuna.",
+            "La gente pierde confianza y deja de participar.",
+            "Con menos control, es más fácil que se **repita**."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Qué puede cortar esa cadena?",
+          "respuesta": "Transparencia, fiscalización, justicia que actúe y ciudadanía organizada."
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Informarse y convivir",
+      "subtituloIndice": "Desinformación y polarización",
+      "textoVoz": "La democracia necesita desacuerdo, pero también hechos y respeto.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Diferencia no es polarización"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Pensar distinto es normal. Hay **polarización** cuando el otro deja de ser un adversario y pasa a verse como enemigo. Las redes pueden aumentarla: el algoritmo tiende a mostrar lo que ya nos gusta o nos enoja."
         },
         {
           "tipo": "lista_numerada",
           "items": [
-            "Estado de derecho: sujeción estricta de toda autoridad y persona al marco jurídico vigente.",
-            "Contrapesos institucionales: mecanismos de control recíproco entre los poderes públicos.",
-            "Probidad: ejercicio honesto y transparente de la función pública orientado al interés general.",
-            "Pluralismo político: reconocimiento legítimo de distintas visiones de sociedad en competencia pacífica."
+            "¿Quién publicó esto y cuándo?",
+            "¿Es un hecho o una opinión?",
+            "¿Lo confirman fuentes distintas?",
+            "¿Qué dice alguien que piensa diferente?"
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Leer la abstención",
+          "enunciado": "En una comuna hay 50 000 habilitados y votan 32 000.",
+          "pasos": [
+            "No votan 18 000.",
+            "18 000 / 50 000 = 36 %.",
+            "El dato dice **cuántos** no votaron, no **por qué**.",
+            "Para saberlo se necesitan encuestas u otros estudios."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Compartir una noticia falsa sin saberlo causa daño?",
+          "respuesta": "Puede causarlo igual. Por eso conviene verificar antes de compartir."
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Errores frecuentes y síntesis",
+      "subtituloIndice": "Lo esencial antes de practicar",
+      "textoVoz": "Revisa las confusiones comunes y las ideas que debes dominar.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Confusiones comunes"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Error",
+            "Corrección"
+          ],
+          "filas": [
+            [
+              "Democracia es solo votar",
+              "También exige derechos, límites y participación"
+            ],
+            [
+              "Estado y democracia son iguales",
+              "Uno ejerce el poder; la otra es un modo de ejercerlo"
+            ],
+            [
+              "La mayoría puede todo",
+              "Tiene límites constitucionales"
+            ],
+            [
+              "Debatir es polarizar",
+              "Se polariza al negar legitimidad al otro"
+            ],
+            [
+              "No participar no tiene efecto",
+              "Reduce la representación y el control"
+            ]
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Cinco ideas para recordar"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "El poder proviene del pueblo.",
+            "La ley obliga también a la autoridad.",
+            "Las minorías conservan sus derechos.",
+            "La calidad democrática se mide con varios criterios.",
+            "Informarse y participar protege la democracia."
           ]
         }
       ]
