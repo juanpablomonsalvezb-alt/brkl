@@ -118,7 +118,7 @@
    "alternativas": [
     {
      "id": "A",
-     "texto": "It is very expensive."
+     "texto": "It is much too expensive."
     },
     {
      "id": "B",
@@ -157,7 +157,7 @@
     },
     {
      "id": "B",
-     "texto": "Fruits are more expensive today."
+     "texto": "Fruits are more expensive than last year."
     },
     {
      "id": "C",
@@ -340,7 +340,7 @@
     },
     {
      "id": "D",
-     "texto": "Cautious: the idea is good, but something is missing."
+     "texto": "Cautious: a good idea with a gap."
     }
    ],
    "respuestaCorrecta": "D",
@@ -375,7 +375,7 @@
     },
     {
      "id": "D",
-     "texto": "Money and gloves"
+     "texto": "Money, gloves and food"
     }
    ],
    "respuestaCorrecta": "C",
@@ -405,7 +405,7 @@
     },
     {
      "id": "D",
-     "texto": "Ana forgot to apply."
+     "texto": "Ana forgot to send the form."
     }
    ],
    "respuestaCorrecta": "A",
@@ -427,7 +427,7 @@
     },
     {
      "id": "B",
-     "texto": "You might need a jacket."
+     "texto": "You might need a warm jacket."
     },
     {
      "id": "C",
@@ -897,7 +897,7 @@
     },
     {
      "id": "B",
-     "texto": "Send me the info as soon as you can!"
+     "texto": "Send me all the info as soon as you can, OK?"
     },
     {
      "id": "C",
@@ -928,7 +928,7 @@
    "alternativas": [
     {
      "id": "A",
-     "texto": "I am the best and most responsible person ever."
+     "texto": "I am the best and most responsible person you will meet."
     },
     {
      "id": "B",
@@ -967,7 +967,7 @@
     },
     {
      "id": "B",
-     "texto": "Tu agradecimiento y la despedida."
+     "texto": "Tu agradecimiento, la firma y la despedida."
     },
     {
      "id": "C",
@@ -1045,7 +1045,7 @@
     },
     {
      "id": "D",
-     "texto": "I want to join because your website looks great."
+     "texto": "I want to join because your website looks really great."
     }
    ],
    "respuestaCorrecta": "B",
@@ -1103,7 +1103,7 @@
    "alternativas": [
     {
      "id": "A",
-     "texto": "Hello everybody!"
+     "texto": "Hello everybody, how are you?"
     },
     {
      "id": "B",
@@ -1165,37 +1165,37 @@
   {
    "id": "4m-ing-oa4-009",
    "oaId": "ing-4m-oa4",
-   "familia": "mayusculas",
+   "familia": "peticion-cortes",
    "variante": 1,
    "banco": "practica",
    "dificultad": "intermedio",
-   "enunciado": "Which sentence uses capital letters correctly?",
+   "enunciado": "Which question is the most polite in a formal email?",
    "alternativas": [
     {
      "id": "A",
-     "texto": "I study english and spanish in Chile."
+     "texto": "Can you send me that form right now?"
     },
     {
      "id": "B",
-     "texto": "i study English and Spanish in Chile."
+     "texto": "Why didn't you send me the form yet?"
     },
     {
      "id": "C",
-     "texto": "I study English and Spanish in Chile."
+     "texto": "Could you send me the application form?"
     },
     {
      "id": "D",
-     "texto": "I study English and Spanish in chile."
+     "texto": "You will send me the form, right?"
     }
    ],
    "respuestaCorrecta": "C",
-   "explicacion": "En inglés llevan mayúscula los idiomas, las nacionalidades, los países y el pronombre «I».",
+   "explicacion": "«Could you…?» suaviza la petición y deja que la otra persona decida.",
    "pistas": [
-    "Compara con las reglas del español.",
-    "Revisa idiomas y países.",
-    "Mira también el pronombre."
+    "Compara cómo se sentiría quien lee.",
+    "«Could» es más cortés que «can».",
+    "Descarta reclamos y apuros."
    ],
-   "fuenteMineduc": "Get Real! English 3.º y 4.º medio, Student's Book (MINEDUC), pág. 41"
+   "fuenteMineduc": "Get Real! English 3.º y 4.º medio, Student's Book (MINEDUC), pág. 95"
   },
   {
    "id": "4m-ing-oa4-010",
@@ -1212,7 +1212,7 @@
     },
     {
      "id": "B",
-     "texto": "Add more adjectives, such as kind and smart."
+     "texto": "Add more adjectives, such as kind, smart and friendly."
     },
     {
      "id": "C",
@@ -1243,7 +1243,7 @@
    "alternativas": [
     {
      "id": "A",
-     "texto": "Answer me quickly, please. Bye!"
+     "texto": "Answer me quickly, please, I can't wait. Bye!"
     },
     {
      "id": "B",
@@ -1277,7 +1277,7 @@
     },
     {
      "id": "B",
-     "texto": "I'm writing 'cause I want the job."
+     "texto": "I'm writing to you 'cause I want the job."
     },
     {
      "id": "C",
@@ -1303,7 +1303,7 @@
    "alternativas": [
     {
      "id": "A",
-     "texto": "I am an excellent and creative leader."
+     "texto": "I am an excellent, creative and natural leader."
     },
     {
      "id": "B",
@@ -1576,9 +1576,9 @@
   {
    "pregunta": "4m-ing-oa4-009",
    "alternativas": {
-    "A": "En inglés, los idiomas van con mayúscula.",
-    "B": "El pronombre «I» siempre va con mayúscula.",
-    "D": "Los países van con mayúscula."
+    "A": "«Right now» presiona a quien lee.",
+    "B": "Suena a reclamo, no a una petición.",
+    "D": "Da por hecho que lo harán. No pide: exige."
    }
   },
   {

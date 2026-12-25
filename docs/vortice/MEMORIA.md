@@ -1,5 +1,6 @@
 # Memoria técnica viva de Vórtice
 
+- 2026-12-25: empezó la carga de contenido por tramos, de 4.º medio hacia abajo, una asignatura por PR. Orden: validar, CI en verde, fusionar, respaldar la base y cargar con `script/cargar-contenido.ts`. Estado en [Carga de contenidos](CARGA_CONTENIDOS.md). Quedan fuera los videos, podcasts e infografías.
 - 2026-12-11: paquete MINEDUC de Vórtice por módulo y contenido, con 2 videos horizontales, 1 podcast y 2 infografías. Procedimiento y reanudación en [Fábrica Multimedia](piloto/flujo-multimedia.txt).
 **Actualizar al cerrar cada tarea importante. Es la única fuente del estado actual.** (El `HANDOFF.md` del 2026-11-21 es histórico.) Última actualización: 2026-11-30.
 
