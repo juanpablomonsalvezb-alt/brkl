@@ -3,202 +3,492 @@
   "oaId": "cie-3m-m1-oa3",
   "curso": "3.º Medio",
   "asignatura": "Ciencias para la Ciudadanía",
-  "capituloEtiqueta": "M1 OA 3 · Módulo 1 · Bienestar y Salud",
-  "fuenteMineduc": "Referencia curricular: manual escolar oficial del módulo científico para media superior (Mineduc) y temario oficial de exámenes libres. Redacción, ejemplos y esquemas de elaboración propia.",
+  "capituloEtiqueta": "OA 3 · Módulo 1 · Bienestar y Salud",
+  "fuenteMineduc": "Referencia: Ciencias para la Ciudadanía 3.º y 4.º medio, Texto del Estudiante (MINEDUC, SM, edición especial), módulo 1, lección 2, págs. 30 a 51, y temario oficial de exámenes libres. Redacción, ejemplos y diagramas propios.",
   "paginas": [
     {
       "numero": 1,
-      "tituloCorto": "Portada de la guía",
-      "subtituloIndice": "Portada",
-      "textoVoz": "Portada de la guía. Comparar bacterias, virus, hongos y protozoos, interpretar curvas epidemiológicas y fundamentar la importancia de la vacunación y la higiene..",
+      "tituloCorto": "Lo que no se ve",
+      "subtituloIndice": "Agentes infecciosos y vida en común",
+      "textoVoz": "En esta guía aprenderás cómo se transmiten las infecciones y qué medidas las detienen.",
       "bloques": [
         {
           "tipo": "apertura",
-          "numeroCapitulo": "13",
-          "etiquetaUnidad": "Módulo 1 · Bienestar y Salud · M1 OA 3",
-          "titulo": "Agentes Infecciosos y Salud Pública"
+          "numeroCapitulo": "2",
+          "etiquetaUnidad": "Módulo 1 · Bienestar y Salud · OA 3",
+          "titulo": "Agentes infecciosos y salud pública"
         },
         {
-          "tipo": "parrafo",
-          "texto": "Cada año los sistemas de salud vigilan brotes de influenza, infecciones gastrointestinales y resistencia a antibióticos. Comprender cómo se transmiten los patógenos permite proteger tanto la salud personal como la comunitaria."
+          "tipo": "bajada",
+          "texto": "Un estornudo en la micro, un vaso compartido, la picadura de un insecto. Cada infección viaja por un camino, y conocerlo permite cortarlo."
         },
         {
-          "tipo": "parrafo",
-          "texto": "En esta guía diferenciarás los principales agentes infecciosos, analizarás vías de contagio y evaluarás con evidencia el impacto de las vacunas y el uso responsable de antibióticos."
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "La célula es la unidad de los seres vivos",
+            "El sistema inmune nos defiende"
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Diferenciar virus, bacterias, hongos y protozoos",
+            "Relacionar cada medida con una vía de contagio",
+            "Explicar cómo protegen las vacunas",
+            "Evaluar información sobre salud"
+          ]
         },
         {
           "tipo": "recuadro",
-          "titulo": "Meta de aprendizaje",
+          "titulo": "Infección no es siempre enfermedad",
           "parrafos": [
-            "Distinguirás tipos de patógenos, interpretarás vías de transmisión y justificarás medidas de prevención individual y colectiva."
+            "Una persona puede estar infectada **sin síntomas** y aun así contagiar. Por eso la prevención no puede esperar a que alguien se sienta mal."
           ]
         }
       ]
     },
     {
       "numero": 2,
-      "tituloCorto": "Tipos de agentes infecciosos",
-      "subtituloIndice": "Concepto",
-      "textoVoz": "Tipos de agentes infecciosos. Módulo 1 · Bienestar y Salud.",
+      "tituloCorto": "Cuatro tipos de agentes",
+      "subtituloIndice": "No todos se tratan igual",
+      "textoVoz": "Los agentes infecciosos se diferencian en su estructura y en su tratamiento.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Tipos de agentes infecciosos"
-        },
-        {
-          "tipo": "subtitulo_h3",
-          "texto": "Comparación de patógenos principales"
+          "texto": "Quién es quién"
         },
         {
           "tipo": "tabla",
           "columnas": [
             "Agente",
-            "Estructura básica",
-            "Ejemplo y tratamiento habitual"
+            "Características",
+            "Ejemplos"
           ],
           "filas": [
             [
-              "Bacterias",
-              "Células procariontes con metabolismo propio",
-              "Tuberculosis, faringitis estreptocócica; antibióticos prescritos"
+              "Bacteria",
+              "Célula sin núcleo; muchas son inofensivas",
+              "Tuberculosis, sífilis"
             ],
             [
               "Virus",
-              "Material genético envuelto en cápside; requieren célula huésped",
-              "Influenza, sarampión, VIH; prevención con vacunas y antivirales"
+              "Material genético con cubierta; necesita una célula",
+              "Influenza, sarampión, VIH"
             ],
             [
-              "Hongos",
-              "Eucariontes unicelulares o multicelulares",
-              "Candidiasis, pie de atleta; antimicóticos"
+              "Hongo",
+              "Células con núcleo; prefiere zonas húmedas",
+              "Pie de atleta, candidiasis"
             ],
             [
-              "Protozoos",
-              "Eucariontes unicelulares parásitos",
-              "Malaria, enfermedad de Chagas; antiparasitarios y control de vectores"
+              "Protozoo",
+              "Organismo de una célula con núcleo",
+              "Chagas, tricomoniasis"
             ]
           ]
         },
         {
+          "tipo": "parrafo",
+          "texto": "Esa diferencia importa. Los **antibióticos** atacan estructuras propias de las bacterias. Un virus no las tiene, así que no le afectan. Para los hongos se usan antimicóticos y para algunos virus existen antivirales."
+        },
+        {
           "tipo": "alerta",
-          "titulo": "Antibióticos y virus",
+          "titulo": "Bacteria no es sinónimo de enfermedad",
           "parrafos": [
-            "Los antibióticos actúan sobre estructuras bacterianas y no tienen efecto alguno contra los virus. Automedicarse con antibióticos favorece la aparición de bacterias resistentes."
+            "Millones de bacterias viven en tu intestino y ayudan a digerir. Tomar antibióticos sin necesidad también las daña."
           ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué es difícil crear medicamentos contra virus?",
+          "respuesta": "Porque se replican usando nuestras propias células. Hay que frenar al virus sin dañarlas."
         }
       ]
     },
     {
       "numero": 3,
-      "tituloCorto": "Cadena de transmisión e inmunidad",
-      "subtituloIndice": "Concepto",
-      "textoVoz": "Cadena de transmisión e inmunidad. Módulo 1 · Bienestar y Salud.",
+      "tituloCorto": "La cadena de transmisión",
+      "subtituloIndice": "Del reservorio a una nueva persona",
+      "textoVoz": "Una infección se propaga cuando se completan todos los eslabones de la cadena.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Cadena de transmisión e inmunidad"
-        },
-        {
-          "tipo": "parrafo",
-          "texto": "Los patógenos se propagan por contacto directo, gotículas respiratorias, agua o alimentos contaminados, y vectores biológicos como mosquitos o vinchucas. Cortar cualquier eslabón de esa cadena detiene el brote."
-        },
-        {
-          "tipo": "parrafo",
-          "texto": "Las vacunas entrenan al sistema inmune adaptativo (linfocitos B y T de memoria) mediante antígenos inactivados o fragmentos seguros, logrando inmunidad individual y protección colectiva (inmunidad de rebaño) cuando la cobertura supera umbrales altos."
+          "texto": "Tres eslabones básicos"
         },
         {
           "tipo": "figura",
           "figura": {
-            "tipo": "barras_comparacion",
-            "rotulo": "Cobertura vacunal necesaria para frenar brotes muy contagiosos (escala 10)",
-            "pie": "Representación proporcional en escala de 10 unidades.",
-            "totalPartes": 10,
-            "barras": [
+            "tipo": "flujo_pasos",
+            "rotulo": "Cómo se produce un contagio",
+            "pie": "Si se rompe un eslabón, la cadena se detiene.",
+            "pasos": [
               {
-                "etiqueta": "Población inmunizada (90%)",
-                "pintadas": 9,
-                "color": "primario"
+                "etiqueta": "Origen",
+                "expresion": "Dónde está el agente",
+                "detalle": "Persona, animal, agua, suelo"
               },
               {
-                "etiqueta": "Susceptibles protegidos (10%)",
-                "pintadas": 1,
-                "color": "naranja"
+                "etiqueta": "Vía",
+                "expresion": "Cómo se traslada",
+                "detalle": "Aire, contacto, alimentos, vector"
+              },
+              {
+                "etiqueta": "Persona susceptible",
+                "expresion": "A quién puede infectar",
+                "detalle": "Alguien sin defensas"
               }
             ]
           }
-        }
-      ]
-    },
-    {
-      "numero": 4,
-      "tituloCorto": "Ejemplo guiado: interpretar un brote estacional",
-      "subtituloIndice": "Ejemplo",
-      "textoVoz": "Ejemplo guiado: interpretar un brote estacional. Módulo 1 · Bienestar y Salud.",
-      "bloques": [
+        },
         {
-          "tipo": "subtitulo",
-          "texto": "Ejemplo guiado: interpretar un brote estacional"
+          "tipo": "tabla",
+          "columnas": [
+            "Vía",
+            "Medida que la corta"
+          ],
+          "filas": [
+            [
+              "Aire y gotitas",
+              "Ventilar, mascarilla, quedarse en casa con síntomas"
+            ],
+            [
+              "Manos y superficies",
+              "Lavado de manos con jabón"
+            ],
+            [
+              "Agua y alimentos",
+              "Agua tratada, cocción, limpieza"
+            ],
+            [
+              "Vector",
+              "Control del insecto y mejora de la vivienda"
+            ],
+            [
+              "Sexual",
+              "Preservativo, exámenes, vacunas disponibles"
+            ]
+          ]
         },
         {
           "tipo": "ejemplo",
-          "kicker": "Análisis de datos epidemiológicos",
-          "enunciado": "En una ciudad, los casos semanales de infección respiratoria viral pasaron de 120 a 680 en tres semanas de invierno, concentrándose en salas poco ventiladas.",
+          "kicker": "Ejemplo 1 · Un brote en un campamento",
+          "enunciado": "Quince personas tienen diarrea y todas bebieron del mismo estanque.",
           "pasos": [
-            "Paso 1: Reconoce la vía principal de contagio (aerosoles y gotículas en espacios cerrados).",
-            "Paso 2: Descarta antibióticos como medida de control porque el agente es viral.",
-            "Paso 3: Selecciona medidas efectivas de corte de transmisión (ventilación cruzada, lavado de manos, mascarilla en personas sintomáticas y vacunación preventiva).",
-            "Conclusión: La combinación de ventilación, higiene respiratoria y vacunación reduce drásticamente la velocidad de contagio."
+            "Origen probable: el agua del estanque.",
+            "Vía: beber.",
+            "Medida inmediata: usar agua hervida o embotellada.",
+            "Mascarillas y repelente ayudarían poco: **no corresponden a la vía**."
           ]
         }
       ]
     },
     {
-      "numero": 5,
-      "tituloCorto": "Práctica de evaluación científica",
-      "subtituloIndice": "Practica",
-      "textoVoz": "Práctica de evaluación científica. Módulo 1 · Bienestar y Salud.",
+      "numero": 4,
+      "tituloCorto": "Virus respiratorios",
+      "subtituloIndice": "Influenza, sincicial y coronavirus",
+      "textoVoz": "Los virus respiratorios circulan más cuando compartimos aire en lugares cerrados.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Práctica de evaluación científica"
+          "texto": "Parecidos, pero no iguales"
         },
         {
-          "tipo": "subtitulo_h3",
-          "texto": "Aplica criterios epidemiológicos"
+          "tipo": "parrafo",
+          "texto": "La influenza, el virus respiratorio sincicial y el SARS-CoV-2 causan síntomas similares: tos, fiebre y congestión. El **sincicial** puede ser grave en bebés y personas mayores. La **influenza** cambia con rapidez y por eso su vacuna se actualiza cada año."
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Ventila aunque haga frío: basta abrir por ratos.",
+            "Cúbrete con el antebrazo al toser.",
+            "Lávate las manos al llegar a casa.",
+            "Si tienes síntomas, evita visitar a bebés y personas mayores."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Leer una vigilancia semanal",
+          "enunciado": "Un laboratorio analiza 800 muestras: 240 son positivas y 96 de ellas corresponden a influenza.",
+          "pasos": [
+            "Positividad: 240 / 800 = 30 %.",
+            "Influenza entre los positivos: 96 / 240 = 40 %.",
+            "Influenza entre todas las muestras: 96 / 800 = 12 %.",
+            "El porcentaje cambia según **qué total** se use."
+          ]
         },
         {
           "tipo": "pausa_reflexiva",
-          "pregunta": "Desafío 1: Explica por qué suspender un tratamiento antibiótico antes de tiempo promueve la resistencia bacteriana.",
-          "respuesta": "Orientación: Piensa en qué bacterias sobreviven primero cuando la dosis baja prematuramente."
+          "pregunta": "¿Por qué hay más contagios en invierno?",
+          "respuesta": "Pasamos más tiempo en espacios cerrados y poco ventilados, y algunos virus se conservan mejor con el frío."
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Infecciones de transmisión sexual",
+      "subtituloIndice": "Información sin prejuicio",
+      "textoVoz": "Muchas infecciones de transmisión sexual no muestran síntomas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Lo que conviene saber"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Infección",
+            "Agente",
+            "¿Tiene cura?"
+          ],
+          "filas": [
+            [
+              "Sífilis, gonorrea, clamidia",
+              "Bacteria",
+              "Sí, con antibióticos indicados"
+            ],
+            [
+              "Tricomoniasis",
+              "Protozoo",
+              "Sí, con tratamiento"
+            ],
+            [
+              "VIH",
+              "Virus",
+              "No, pero el tratamiento permite una vida larga"
+            ],
+            [
+              "VPH",
+              "Virus",
+              "No hay cura del virus; existe vacuna"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El **preservativo** reduce el riesgo de contagio. Los otros anticonceptivos previenen el embarazo, pero no las infecciones. Un examen a tiempo permite tratarse y cuidar a otras personas."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Con un tratamiento efectivo y mantenido, una persona con VIH puede llegar a tener una carga viral **indetectable** y no transmitirlo por vía sexual."
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "El estigma también daña",
+          "parrafos": [
+            "La vergüenza hace que las personas no se examinen. Hablar con respeto es una medida de salud pública."
+          ]
         },
         {
           "tipo": "pausa_reflexiva",
-          "pregunta": "Desafío 2: Diferencia cómo protege la inmunidad de rebaño a bebés o personas inmunocomprometidas que no pueden vacunarse.",
-          "respuesta": "Orientación: Relaciona alta cobertura vacunal con menor circulación del patógeno."
+          "pregunta": "¿Se transmite el VIH por un abrazo o por compartir un vaso?",
+          "respuesta": "No. Se transmite por ciertos fluidos, como la sangre y el semen, y también de madre a hijo sin tratamiento."
         }
       ]
     },
     {
       "numero": 6,
-      "tituloCorto": "Cierre y vocabulario clave",
-      "subtituloIndice": "Cierre",
-      "textoVoz": "Cierre y vocabulario clave. Módulo 1 · Bienestar y Salud.",
+      "tituloCorto": "Vacunas y memoria",
+      "subtituloIndice": "Entrenar a las defensas",
+      "textoVoz": "Una vacuna prepara al sistema inmune sin producir la enfermedad grave.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Cierre y vocabulario clave"
+          "texto": "Qué ocurre después de vacunarse"
         },
         {
-          "tipo": "subtitulo_h3",
-          "texto": "Glosario esencial"
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "De la vacuna a la protección",
+            "pie": "La segunda respuesta es más rápida y fuerte.",
+            "pasos": [
+              {
+                "etiqueta": "1. Presentación",
+                "expresion": "Llega una señal del agente",
+                "detalle": "Una parte o una forma debilitada"
+              },
+              {
+                "etiqueta": "2. Respuesta",
+                "expresion": "Se forman defensas",
+                "detalle": "Anticuerpos y células"
+              },
+              {
+                "etiqueta": "3. Memoria",
+                "expresion": "Quedan células preparadas",
+                "detalle": "Reconocen al agente real"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un brazo adolorido o algo de fiebre suelen indicar que el sistema inmune está **respondiendo**. Los efectos graves son muy poco frecuentes y se vigilan de manera permanente."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Protección colectiva"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Si casi todas las personas están inmunizadas, el agente encuentra pocos caminos. Así se protege también a quienes **no pueden vacunarse**, como algunos recién nacidos o personas con defensas bajas."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Si vacunarse protege, ¿por qué alguien vacunado puede enfermar?",
+          "respuesta": "Porque ninguna vacuna es 100 % eficaz. Aun así, suele reducir la probabilidad de enfermar y, sobre todo, la gravedad."
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Bacterias resistentes",
+      "subtituloIndice": "Selección natural en acción",
+      "textoVoz": "El mal uso de antibióticos favorece a las bacterias que los resisten.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "No aprenden: sobreviven"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Una población de bacterias",
+          "enunciado": "En una infección hay muchas bacterias y unas pocas resisten un antibiótico.",
+          "pasos": [
+            "El antibiótico elimina primero a las más sensibles.",
+            "Las resistentes quedan sin competencia.",
+            "Se multiplican y heredan su resistencia.",
+            "La siguiente infección será **más difícil de tratar**."
+          ]
         },
         {
           "tipo": "lista_numerada",
           "items": [
-            "Patógeno: microorganismo o partícula capaz de causar enfermedad infecciosa.",
-            "Vector biológico: organismo (como un insecto) que transporta un patógeno entre huéspedes.",
-            "Resistencia antimicrobiana: capacidad de bacterias de sobrevivir a fármacos diseñados para eliminarlas.",
-            "Inmunidad de rebaño: protección indirecta de la comunidad cuando una alta proporción está inmunizada."
+            "No uses antibióticos para resfríos ni influenza.",
+            "Tómalos solo con receta, en la dosis y por los días indicados.",
+            "No guardes ni regales los que sobran.",
+            "Vacúnate: menos infecciones significan menos antibióticos."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Un problema compartido",
+          "parrafos": [
+            "Una bacteria resistente puede pasar a otras personas, incluso a quienes nunca abusaron de los antibióticos."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Quién se vuelve resistente: la persona o la bacteria?",
+          "respuesta": "La bacteria. Por eso el problema puede afectar a toda la comunidad."
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "¿Le creo a este mensaje?",
+      "subtituloIndice": "Evaluar información sobre salud",
+      "textoVoz": "La popularidad de un mensaje no demuestra que sea verdadero.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cuatro preguntas antes de compartir"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Pregunta",
+            "Señal de alerta"
+          ],
+          "filas": [
+            [
+              "¿Quién lo dice?",
+              "No hay autor ni institución"
+            ],
+            [
+              "¿Con qué evidencia?",
+              "Solo un testimonio"
+            ],
+            [
+              "¿Qué dicen otras fuentes?",
+              "Nadie más lo confirma"
+            ],
+            [
+              "¿Qué busca provocar?",
+              "Miedo, rabia o una compra"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · «A mi primo le pasó»",
+          "enunciado": "Un audio dice que alguien enfermó dos días después de vacunarse.",
+          "pasos": [
+            "Es un caso y no indica cuántos vacunados no enfermaron.",
+            "Que ocurra después no demuestra que ocurra **por** la vacuna.",
+            "Hay que comparar la frecuencia en personas vacunadas y no vacunadas."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La idea de que las vacunas causan autismo nació de un estudio de 1998 que resultó fraudulento y fue retirado. Investigaciones con cientos de miles de niños **no encontraron relación**."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Cambiar una recomendación significa que la ciencia se equivocó?",
+          "respuesta": "No necesariamente. Las recomendaciones se actualizan cuando aparece mejor evidencia. Esa es una fortaleza."
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Errores frecuentes y síntesis",
+      "subtituloIndice": "Lo esencial antes de practicar",
+      "textoVoz": "Revisa las confusiones comunes y las ideas que debes dominar.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Confusiones comunes"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Error",
+            "Corrección"
+          ],
+          "filas": [
+            [
+              "Antibiótico para la influenza",
+              "No actúa sobre virus"
+            ],
+            [
+              "Sin síntomas no hay contagio",
+              "Se puede transmitir sin síntomas"
+            ],
+            [
+              "El vector es el agente",
+              "El vector solo lo transporta"
+            ],
+            [
+              "Las bacterias deciden resistir",
+              "Las resistentes sobreviven y se multiplican"
+            ],
+            [
+              "La vacuna cura",
+              "La vacuna previene o reduce la gravedad"
+            ]
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Cinco ideas para recordar"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Cada agente requiere un tratamiento distinto.",
+            "La medida debe corresponder a la vía de transmisión.",
+            "Las vacunas crean memoria inmune y protección colectiva.",
+            "Los antibióticos se usan solo con receta.",
+            "Antes de compartir, verifica."
           ]
         }
       ]

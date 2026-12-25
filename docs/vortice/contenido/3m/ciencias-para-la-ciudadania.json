@@ -1,0 +1,2284 @@
+{
+ "curso": "3m",
+ "asignatura": "ciencias-para-la-ciudadania",
+ "preguntas": [
+  {
+   "id": "3m-cie-m1-oa1-001",
+   "oaId": "cie-3m-m1-oa1",
+   "familia": "tipo-de-factor",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "Javiera tiene antecedentes familiares de hipertensión, duerme 5 horas, come con mucha sal y vive junto a una avenida con humo. ¿Cuál de esos factores no puede modificar?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Sus horas de sueño"
+    },
+    {
+     "id": "B",
+     "texto": "La sal de su comida"
+    },
+    {
+     "id": "C",
+     "texto": "Sus antecedentes familiares"
+    },
+    {
+     "id": "D",
+     "texto": "El humo de la avenida cercana a su casa"
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "La herencia biológica no se elige ni se cambia. Los hábitos y muchas condiciones del entorno sí pueden modificarse, de forma personal o colectiva.",
+   "pistas": [
+    "Separa lo heredado de lo que se hace o se vive.",
+    "Modificable no significa fácil ni individual.",
+    "¿Cuál de los cuatro estaba desde el nacimiento?"
+   ],
+   "fuenteMineduc": "Texto del Estudiante Ciencias para la Ciudadanía 3.º y 4.º medio (MINEDUC, SM), págs. 10 a 28"
+  },
+  {
+   "id": "3m-cie-m1-oa1-002",
+   "oaId": "cie-3m-m1-oa1",
+   "familia": "balance-energetico",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Durante un año, una persona consume habitualmente más energía de la que gasta. ¿Qué consecuencia es la más probable?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Su cuerpo almacenará el exceso como grasa."
+    },
+    {
+     "id": "B",
+     "texto": "Su cuerpo eliminará todo el exceso por la orina."
+    },
+    {
+     "id": "C",
+     "texto": "Su necesidad de sueño desaparecerá."
+    },
+    {
+     "id": "D",
+     "texto": "Su riesgo de diabetes tipo 2 bajará."
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "Cuando la energía que entra supera por mucho tiempo a la que se usa, el organismo la almacena como tejido graso.",
+   "pistas": [
+    "Compara lo que entra con lo que se gasta.",
+    "¿Qué hace el cuerpo con la energía que sobra?",
+    "Piensa en una reserva."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Ciencias para la Ciudadanía 3.º y 4.º medio (MINEDUC, SM), pág. 11"
+  },
+  {
+   "id": "3m-cie-m1-oa1-003",
+   "oaId": "cie-3m-m1-oa1",
+   "familia": "actividad-fisica",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "¿Qué beneficio aporta la actividad física regular?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Evita cualquier enfermedad durante toda la vida."
+    },
+    {
+     "id": "B",
+     "texto": "Permite dejar de dormir y comer de forma equilibrada."
+    },
+    {
+     "id": "C",
+     "texto": "Solo sirve a quienes practican deporte de competencia."
+    },
+    {
+     "id": "D",
+     "texto": "Fortalece el corazón, los músculos y los huesos."
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "La evidencia muestra mejoras cardiovasculares, musculares, óseas y también del ánimo.",
+   "pistas": [
+    "Desconfía de palabras como «cualquier» o «solo».",
+    "Piensa en qué órganos trabajan al moverse.",
+    "El efecto es reducir riesgos."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Ciencias para la Ciudadanía 3.º y 4.º medio (MINEDUC, SM), pág. 18"
+  },
+  {
+   "id": "3m-cie-m1-oa1-004",
+   "oaId": "cie-3m-m1-oa1",
+   "familia": "barreras-sociales",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "En una comuna sin plazas ni calles iluminadas, muchos jóvenes no hacen actividad física. ¿Qué medida enfrenta mejor la causa del problema?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Enviar mensajes que los culpen por su poca voluntad."
+    },
+    {
+     "id": "B",
+     "texto": "Habilitar espacios seguros y horarios gratuitos."
+    },
+    {
+     "id": "C",
+     "texto": "Esperar a que cumplan 30 años para intervenir."
+    },
+    {
+     "id": "D",
+     "texto": "Repartir videos sobre deportistas famosos."
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "El entorno condiciona los hábitos. Una medida eficaz modifica la barrera que se identificó.",
+   "pistas": [
+    "Busca la causa que menciona el enunciado.",
+    "Compara qué opción cambia esa condición.",
+    "No basta con informar si no hay dónde practicar."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Ciencias para la Ciudadanía 3.º y 4.º medio (MINEDUC, SM), págs. 18 y 19"
+  },
+  {
+   "id": "3m-cie-m1-oa1-005",
+   "oaId": "cie-3m-m1-oa1",
+   "familia": "drogas-dependencia",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "¿Por qué el consumo de nicotina en la adolescencia preocupa especialmente?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "El cerebro aún se desarrolla y es más sensible a la dependencia."
+    },
+    {
+     "id": "B",
+     "texto": "La nicotina solo produce efectos en menores de edad."
+    },
+    {
+     "id": "C",
+     "texto": "Los adolescentes no pueden recibir ningún tipo de ayuda para dejarla."
+    },
+    {
+     "id": "D",
+     "texto": "Sus efectos desaparecen siempre al día siguiente."
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "Las drogas actúan sobre el cuerpo y el cerebro. En una etapa de desarrollo, la exposición repetida facilita la dependencia.",
+   "pistas": [
+    "Piensa en qué órgano sigue madurando en la adolescencia.",
+    "Descarta las frases absolutas.",
+    "Relaciona repetición con dependencia."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Ciencias para la Ciudadanía 3.º y 4.º medio (MINEDUC, SM), pág. 20"
+  },
+  {
+   "id": "3m-cie-m1-oa1-006",
+   "oaId": "cie-3m-m1-oa1",
+   "familia": "contaminacion-aire",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "En una ciudad, las consultas respiratorias suben los días con más humo de leña. ¿Qué conclusión es adecuada?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "El humo es la única causa de todas las consultas respiratorias."
+    },
+    {
+     "id": "B",
+     "texto": "El humo no tiene relación con la salud."
+    },
+    {
+     "id": "C",
+     "texto": "Hay una asociación que conviene investigar con más datos."
+    },
+    {
+     "id": "D",
+     "texto": "Las consultas producen el humo de los días siguientes."
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "Que dos variables cambien juntas muestra asociación. Para atribuir una causa hay que controlar otros factores, como la temperatura o los virus en circulación.",
+   "pistas": [
+    "Distingue asociación de causa.",
+    "¿Qué más cambia en invierno?",
+    "Elige la afirmación que no exagera los datos."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Ciencias para la Ciudadanía 3.º y 4.º medio (MINEDUC, SM), págs. 22 y 23"
+  },
+  {
+   "id": "3m-cie-m1-oa1-007",
+   "oaId": "cie-3m-m1-oa1",
+   "familia": "radiacion-uv",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "¿Qué relación existe entre la radiación UV y la salud de la piel?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Solo daña la piel cuando se siente mucho calor."
+    },
+    {
+     "id": "B",
+     "texto": "Puede dañar el ADN y aumentar el riesgo de cáncer."
+    },
+    {
+     "id": "C",
+     "texto": "Daña únicamente a personas de piel clara."
+    },
+    {
+     "id": "D",
+     "texto": "Es siempre dañina, incluso en exposiciones breves."
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "Los rayos UV-A y UV-B pueden lesionar las células de la piel y su material genético. Por eso se recomienda protegerse.",
+   "pistas": [
+    "¿Qué molécula de las células puede alterarse?",
+    "La radiación UV no es lo mismo que el calor.",
+    "Descarta «solo» y «únicamente»."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Ciencias para la Ciudadanía 3.º y 4.º medio (MINEDUC, SM), págs. 26 y 27"
+  },
+  {
+   "id": "3m-cie-m1-oa1-008",
+   "oaId": "cie-3m-m1-oa1",
+   "familia": "sueno-y-estres",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "Matías duerme poco hace meses y se siente tenso todos los días. ¿Qué afirmación describe mejor su situación?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "El estrés siempre es dañino, aunque dure un momento."
+    },
+    {
+     "id": "B",
+     "texto": "Dormir poco solo afecta el ánimo, no el cuerpo."
+    },
+    {
+     "id": "C",
+     "texto": "Basta dormir mucho un domingo para compensar varios meses de mal sueño."
+    },
+    {
+     "id": "D",
+     "texto": "El estrés sostenido y la falta de sueño pueden dañar su salud."
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "El estrés puntual puede ser útil; el crónico, junto con dormir mal, se relaciona con problemas físicos y mentales.",
+   "pistas": [
+    "Fíjate en cuánto tiempo lleva así.",
+    "Distingue estrés breve de estrés crónico.",
+    "Cuerpo y mente se influyen."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Ciencias para la Ciudadanía 3.º y 4.º medio (MINEDUC, SM), pág. 28"
+  },
+  {
+   "id": "3m-cie-m1-oa1-009",
+   "oaId": "cie-3m-m1-oa1",
+   "familia": "dato-relativo",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "En la escuela A, 60 de 300 estudiantes tienen sobrepeso. En la escuela B, 45 de 150. ¿Qué comparación es correcta?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "A tiene mayor proporción, porque 60 es más que 45."
+    },
+    {
+     "id": "B",
+     "texto": "B tiene mayor proporción: 30 % frente a 20 %."
+    },
+    {
+     "id": "C",
+     "texto": "Tienen igual proporción, porque son escuelas."
+    },
+    {
+     "id": "D",
+     "texto": "No se pueden comparar grupos de distinto tamaño."
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "A: 60 / 300 = 20 %. B: 45 / 150 = 30 %. La proporción es mayor en B, aunque tenga menos casos.",
+   "pistas": [
+    "Divide los casos por el total de cada escuela.",
+    "Convierte ambos resultados a porcentaje.",
+    "Compara los porcentajes, no los casos."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Ciencias para la Ciudadanía 3.º y 4.º medio (MINEDUC, SM), págs. 11 y 25"
+  },
+  {
+   "id": "3m-cie-m1-oa1-010",
+   "oaId": "cie-3m-m1-oa1",
+   "familia": "prevencion-primaria",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "¿Cuál de estas acciones busca evitar que la enfermedad aparezca?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Tratar una infección con antibióticos"
+    },
+    {
+     "id": "B",
+     "texto": "Hacer ejercicios de rehabilitación tras un infarto"
+    },
+    {
+     "id": "C",
+     "texto": "Controlar la presión de alguien con hipertensión"
+    },
+    {
+     "id": "D",
+     "texto": "Reducir la sal en los almuerzos de un colegio"
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "La prevención primaria actúa antes de que la enfermedad comience, reduciendo factores de riesgo.",
+   "pistas": [
+    "¿En qué opción nadie está enfermo todavía?",
+    "Prevenir es distinto de tratar.",
+    "Mira el momento en que se actúa."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Ciencias para la Ciudadanía 3.º y 4.º medio (MINEDUC, SM), págs. 10 y 11"
+  },
+  {
+   "id": "3m-cie-m1-oa1-e001",
+   "oaId": "cie-3m-m1-oa1",
+   "familia": "tipo-de-factor",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "¿Cuál es un factor ambiental que influye en la salud?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "El grupo sanguíneo heredado de los padres"
+    },
+    {
+     "id": "B",
+     "texto": "La edad de una persona"
+    },
+    {
+     "id": "C",
+     "texto": "La calidad del aire de una ciudad"
+    },
+    {
+     "id": "D",
+     "texto": "El color natural de los ojos"
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "La calidad del aire pertenece al entorno. Las otras opciones son características biológicas.",
+   "fuenteMineduc": "Texto del Estudiante Ciencias para la Ciudadanía 3.º y 4.º medio (MINEDUC, SM), pág. 22"
+  },
+  {
+   "id": "3m-cie-m1-oa1-e002",
+   "oaId": "cie-3m-m1-oa1",
+   "familia": "asociacion",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "Un estudio muestra que quienes duermen más tienen mejores notas. ¿Qué se puede afirmar?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Sueño y notas están asociados en ese grupo."
+    },
+    {
+     "id": "B",
+     "texto": "Dormir más asegura buenas notas a cualquiera."
+    },
+    {
+     "id": "C",
+     "texto": "Las buenas notas son la única causa del sueño."
+    },
+    {
+     "id": "D",
+     "texto": "Las horas de estudio no influyen en las notas."
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "El dato muestra asociación. No permite asegurar una causa única ni un resultado para cada persona.",
+   "fuenteMineduc": "Texto del Estudiante Ciencias para la Ciudadanía 3.º y 4.º medio (MINEDUC, SM), págs. 8, 9 y 25"
+  },
+  {
+   "id": "3m-cie-m1-oa1-e003",
+   "oaId": "cie-3m-m1-oa1",
+   "familia": "medida-colectiva",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "¿Qué medida modifica un determinante social o ambiental de la salud?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Tomar un remedio para el dolor de cabeza"
+    },
+    {
+     "id": "B",
+     "texto": "Conocer el propio grupo sanguíneo"
+    },
+    {
+     "id": "C",
+     "texto": "Mejorar el acceso al agua potable de una localidad"
+    },
+    {
+     "id": "D",
+     "texto": "Medir la estatura una vez al año"
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "El acceso al agua es una condición de vida que influye en la salud de toda la comunidad.",
+   "fuenteMineduc": "Texto del Estudiante Ciencias para la Ciudadanía 3.º y 4.º medio (MINEDUC, SM), págs. 22 y 28"
+  },
+  {
+   "id": "3m-cie-m1-oa3-001",
+   "oaId": "cie-3m-m1-oa3",
+   "familia": "agente-y-tratamiento",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "¿Contra qué agente infeccioso actúa un antibiótico?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Las bacterias"
+    },
+    {
+     "id": "B",
+     "texto": "Los virus"
+    },
+    {
+     "id": "C",
+     "texto": "Los anticuerpos"
+    },
+    {
+     "id": "D",
+     "texto": "Todos los microorganismos"
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "Los antibióticos eliminan bacterias o frenan su reproducción. No sirven contra virus.",
+   "pistas": [
+    "Recuerda por qué no se usan en un resfrío común.",
+    "Busca un organismo celular con estructuras propias.",
+    "Descarta la opción que abarca todo."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Ciencias para la Ciudadanía 3.º y 4.º medio (MINEDUC, SM), pág. 32"
+  },
+  {
+   "id": "3m-cie-m1-oa3-002",
+   "oaId": "cie-3m-m1-oa3",
+   "familia": "virus-replicacion",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "¿Por qué un virus necesita entrar en una célula?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Porque se alimenta de la célula hasta crecer y dividirse en dos."
+    },
+    {
+     "id": "B",
+     "texto": "Porque fuera de ella se transforma en bacteria."
+    },
+    {
+     "id": "C",
+     "texto": "Porque así ayuda a la célula a defenderse."
+    },
+    {
+     "id": "D",
+     "texto": "Porque usa la maquinaria celular para hacer copias de sí mismo."
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "Un virus tiene material genético, pero carece de maquinaria propia para replicarse. Depende de la célula huésped.",
+   "pistas": [
+    "¿Qué le falta a un virus que sí tiene una célula?",
+    "Piensa en quién fabrica las copias.",
+    "Replicarse no es lo mismo que alimentarse."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Ciencias para la Ciudadanía 3.º y 4.º medio (MINEDUC, SM), págs. 32 y 34"
+  },
+  {
+   "id": "3m-cie-m1-oa3-003",
+   "oaId": "cie-3m-m1-oa3",
+   "familia": "via-de-transmision",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "La enfermedad de Chagas puede transmitirse a través de la vinchuca. ¿Qué papel cumple este insecto?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Es el agente infeccioso que causa la enfermedad."
+    },
+    {
+     "id": "B",
+     "texto": "Es un vector: traslada el parásito."
+    },
+    {
+     "id": "C",
+     "texto": "Es una vacuna natural contra el parásito."
+    },
+    {
+     "id": "D",
+     "texto": "Es un síntoma de la enfermedad."
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "El vector transporta el agente de un organismo a otro. La vinchuca lleva el protozoo que causa la enfermedad.",
+   "pistas": [
+    "Distingue quién causa de quién transporta.",
+    "El agente causal es microscópico.",
+    "¿Cómo llega el protozoo a la persona?"
+   ],
+   "fuenteMineduc": "Texto del Estudiante Ciencias para la Ciudadanía 3.º y 4.º medio (MINEDUC, SM), pág. 33"
+  },
+  {
+   "id": "3m-cie-m1-oa3-004",
+   "oaId": "cie-3m-m1-oa3",
+   "familia": "medida-segun-via",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Un virus se transmite por el aire y por gotitas al hablar. ¿Qué medida corta mejor esa vía en una sala llena?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Ventilar y usar mascarilla"
+    },
+    {
+     "id": "B",
+     "texto": "Hervir el agua antes de beberla"
+    },
+    {
+     "id": "C",
+     "texto": "Usar repelente de insectos"
+    },
+    {
+     "id": "D",
+     "texto": "Lavar solo las verduras"
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "La medida debe corresponder a la vía. Ventilar renueva el aire y la mascarilla retiene parte de las gotitas.",
+   "pistas": [
+    "Identifica primero por dónde viaja el agente.",
+    "Elige la medida que actúa en ese camino.",
+    "¿Qué opción cambia el aire que se comparte?"
+   ],
+   "fuenteMineduc": "Texto del Estudiante Ciencias para la Ciudadanía 3.º y 4.º medio (MINEDUC, SM), pág. 40"
+  },
+  {
+   "id": "3m-cie-m1-oa3-005",
+   "oaId": "cie-3m-m1-oa3",
+   "familia": "memoria-inmune",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "¿Por qué una persona vacunada suele responder más rápido ante un agente infeccioso?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Porque la vacuna mata al agente cuando este entra."
+    },
+    {
+     "id": "B",
+     "texto": "Porque deja de tener contacto con personas enfermas."
+    },
+    {
+     "id": "C",
+     "texto": "Porque su cuerpo ya formó células de memoria."
+    },
+    {
+     "id": "D",
+     "texto": "Porque la vacuna funciona como un antibiótico."
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "La vacuna presenta al sistema inmune una señal del agente. Quedan células de memoria que reaccionan con rapidez más adelante.",
+   "pistas": [
+    "¿Qué recuerda el cuerpo después de vacunarse?",
+    "La respuesta la da el sistema inmune.",
+    "Prevenir y tratar son cosas distintas."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Ciencias para la Ciudadanía 3.º y 4.º medio (MINEDUC, SM), págs. 48 y 49"
+  },
+  {
+   "id": "3m-cie-m1-oa3-006",
+   "oaId": "cie-3m-m1-oa3",
+   "familia": "inmunidad-colectiva",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "En un curso hay una niña que no puede vacunarse por una enfermedad. ¿Cómo la protege que casi todos los demás estén vacunados?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Recibe la vacuna al convivir con sus compañeros."
+    },
+    {
+     "id": "B",
+     "texto": "Hay menos personas que puedan contagiarla."
+    },
+    {
+     "id": "C",
+     "texto": "El agente infeccioso desaparece del planeta."
+    },
+    {
+     "id": "D",
+     "texto": "Su enfermedad deja de existir."
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "Cuando gran parte del grupo está inmunizada, el agente encuentra pocas personas a quienes infectar y las cadenas de contagio se cortan.",
+   "pistas": [
+    "Piensa en el camino que recorre el contagio.",
+    "Ella sigue sin estar vacunada.",
+    "¿Qué pasa si el virus no encuentra a quién infectar?"
+   ],
+   "fuenteMineduc": "Texto del Estudiante Ciencias para la Ciudadanía 3.º y 4.º medio (MINEDUC, SM), pág. 48"
+  },
+  {
+   "id": "3m-cie-m1-oa3-007",
+   "oaId": "cie-3m-m1-oa3",
+   "familia": "resistencia",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "¿Por qué el mal uso de antibióticos favorece bacterias resistentes?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Cada bacteria decide cambiar para defenderse."
+    },
+    {
+     "id": "B",
+     "texto": "El cuerpo de la persona se vuelve resistente al remedio."
+    },
+    {
+     "id": "C",
+     "texto": "El antibiótico convierte los virus en bacterias."
+    },
+    {
+     "id": "D",
+     "texto": "Sobreviven las que resisten y luego se multiplican."
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "En una población hay bacterias con distinta sensibilidad. El antibiótico elimina a las sensibles y las resistentes dejan descendencia: es selección natural.",
+   "pistas": [
+    "Recuerda la selección natural.",
+    "No todas las bacterias son iguales.",
+    "¿Cuáles quedan vivas y se reproducen?"
+   ],
+   "fuenteMineduc": "Texto del Estudiante Ciencias para la Ciudadanía 3.º y 4.º medio (MINEDUC, SM), págs. 32 y 48"
+  },
+  {
+   "id": "3m-cie-m1-oa3-008",
+   "oaId": "cie-3m-m1-oa3",
+   "familia": "its-prevencion",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "¿Qué afirmación sobre las infecciones de transmisión sexual es correcta?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Todas se curan solas al cabo de una semana."
+    },
+    {
+     "id": "B",
+     "texto": "Una persona puede tenerla y contagiar sin mostrar síntomas."
+    },
+    {
+     "id": "C",
+     "texto": "Se transmiten al compartir una mesa o un lápiz."
+    },
+    {
+     "id": "D",
+     "texto": "Las pastillas anticonceptivas evitan el contagio de todas ellas."
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "Varias ITS no presentan síntomas visibles. Por eso son importantes el preservativo, las vacunas disponibles y los exámenes.",
+   "pistas": [
+    "Que no se note no significa que no esté.",
+    "Distingue anticoncepción de prevención de ITS.",
+    "Piensa por qué se recomiendan exámenes."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Ciencias para la Ciudadanía 3.º y 4.º medio (MINEDUC, SM), págs. 44 y 45"
+  },
+  {
+   "id": "3m-cie-m1-oa3-009",
+   "oaId": "cie-3m-m1-oa3",
+   "familia": "leer-positividad",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "Una semana se analizaron 2.000 muestras respiratorias y 500 fueron positivas. De esas, 200 correspondían a un mismo virus. ¿Qué porcentaje de los positivos representa ese virus?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "10 %"
+    },
+    {
+     "id": "B",
+     "texto": "25 %"
+    },
+    {
+     "id": "C",
+     "texto": "60 %"
+    },
+    {
+     "id": "D",
+     "texto": "40 %"
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "200 / 500 = 0,4 = 40 % de los positivos.",
+   "pistas": [
+    "¿Cuál es el total que pide la pregunta?",
+    "El total no son todas las muestras.",
+    "Divide 200 por 500."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Ciencias para la Ciudadanía 3.º y 4.º medio (MINEDUC, SM), pág. 41"
+  },
+  {
+   "id": "3m-cie-m1-oa3-010",
+   "oaId": "cie-3m-m1-oa3",
+   "familia": "evaluar-fuente",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Un video dice que una vacuna es peligrosa y no cita estudios. ¿Qué conviene hacer antes de compartirlo?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Compartirlo pronto para que otras personas decidan si es cierto."
+    },
+    {
+     "id": "B",
+     "texto": "Creerle si tiene muchas reproducciones."
+    },
+    {
+     "id": "C",
+     "texto": "Contrastarlo con fuentes de salud y con estudios revisados."
+    },
+    {
+     "id": "D",
+     "texto": "Descartar cualquier información sobre vacunas."
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "Evaluar información implica revisar autoría, evidencia y coincidencia con otras fuentes confiables.",
+   "pistas": [
+    "¿Quién lo dice y con qué evidencia?",
+    "Muchas vistas no son una prueba.",
+    "Busca la opción que verifica antes de actuar."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Ciencias para la Ciudadanía 3.º y 4.º medio (MINEDUC, SM), págs. 37 y 50"
+  },
+  {
+   "id": "3m-cie-m1-oa3-e001",
+   "oaId": "cie-3m-m1-oa3",
+   "familia": "agente-y-tratamiento",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "Una persona tiene influenza. ¿Por qué un antibiótico no elimina la causa?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Porque la influenza la produce un virus."
+    },
+    {
+     "id": "B",
+     "texto": "Porque la influenza la produce un hongo."
+    },
+    {
+     "id": "C",
+     "texto": "Porque los antibióticos solo son para niños."
+    },
+    {
+     "id": "D",
+     "texto": "Porque la influenza no es contagiosa."
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "Los antibióticos actúan sobre bacterias. La influenza es una enfermedad viral.",
+   "fuenteMineduc": "Texto del Estudiante Ciencias para la Ciudadanía 3.º y 4.º medio (MINEDUC, SM), págs. 32 y 42"
+  },
+  {
+   "id": "3m-cie-m1-oa3-e002",
+   "oaId": "cie-3m-m1-oa3",
+   "familia": "medida-segun-via",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "Un brote de diarrea se relaciona con agua contaminada. ¿Qué medida actúa sobre la vía de transmisión?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Usar repelente de insectos"
+    },
+    {
+     "id": "B",
+     "texto": "Usar lentes de sol"
+    },
+    {
+     "id": "C",
+     "texto": "Beber agua hervida o tratada"
+    },
+    {
+     "id": "D",
+     "texto": "Tomar antibióticos sin receta"
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "Si el agente llega por el agua, hay que hacerla segura.",
+   "fuenteMineduc": "Texto del Estudiante Ciencias para la Ciudadanía 3.º y 4.º medio (MINEDUC, SM), págs. 33 y 48"
+  },
+  {
+   "id": "3m-cie-m1-oa3-e003",
+   "oaId": "cie-3m-m1-oa3",
+   "familia": "inmunidad-colectiva",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "¿Qué puede ocurrir si baja mucho la cobertura de una vacuna?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Pueden reaparecer brotes de la enfermedad."
+    },
+    {
+     "id": "B",
+     "texto": "Las personas vacunadas pierden la memoria."
+    },
+    {
+     "id": "C",
+     "texto": "Los antibióticos reemplazan a la vacuna."
+    },
+    {
+     "id": "D",
+     "texto": "El agente infeccioso se debilita solo."
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "Con más personas susceptibles, el agente encuentra a quién infectar y vuelve a circular.",
+   "fuenteMineduc": "Texto del Estudiante Ciencias para la Ciudadanía 3.º y 4.º medio (MINEDUC, SM), págs. 48 y 49"
+  },
+  {
+   "id": "3m-cie-m2-oa1-001",
+   "oaId": "cie-3m-m2-oa1",
+   "familia": "mezcla-peligrosa",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "¿Qué se debe hacer con el cloro y un limpiador con amoníaco?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Mezclarlos para desinfectar mejor"
+    },
+    {
+     "id": "B",
+     "texto": "Mezclarlos solo con bastante agua caliente"
+    },
+    {
+     "id": "C",
+     "texto": "Guardarlos en una misma botella"
+    },
+    {
+     "id": "D",
+     "texto": "Usarlos por separado y nunca mezclarlos"
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "Al combinarse producen cloramina, un gas muy tóxico para las vías respiratorias.",
+   "pistas": [
+    "Dos productos seguros por separado pueden reaccionar.",
+    "Piensa en los vapores que se liberan.",
+    "Más productos no significa más limpieza."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Ciencias para la Ciudadanía 3.º y 4.º medio (MINEDUC, SM), pág. 82"
+  },
+  {
+   "id": "3m-cie-m2-oa1-002",
+   "oaId": "cie-3m-m2-oa1",
+   "familia": "pictograma",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "Un aerosol muestra una llama dentro de un rombo rojo. ¿Qué precaución corresponde?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Usarlo cerca de la cocina para que se seque"
+    },
+    {
+     "id": "B",
+     "texto": "Alejarlo del calor, las chispas y el fuego"
+    },
+    {
+     "id": "C",
+     "texto": "Diluirlo en agua antes de guardarlo"
+    },
+    {
+     "id": "D",
+     "texto": "Perforar el envase cuando se termine"
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "La llama identifica productos inflamables: se deben mantener lejos de fuentes de calor y en lugares ventilados.",
+   "pistas": [
+    "El dibujo indica el tipo de peligro.",
+    "¿Qué puede encender el producto?",
+    "Elige la opción que evita el fuego."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Ciencias para la Ciudadanía 3.º y 4.º medio (MINEDUC, SM), pág. 90"
+  },
+  {
+   "id": "3m-cie-m2-oa1-003",
+   "oaId": "cie-3m-m2-oa1",
+   "familia": "partes-etiqueta",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "En una etiqueta aparece «Provoca quemaduras graves en la piel». ¿Qué tipo de información es?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Una indicación de peligro"
+    },
+    {
+     "id": "B",
+     "texto": "Una indicación de precaución"
+    },
+    {
+     "id": "C",
+     "texto": "La identificación del fabricante"
+    },
+    {
+     "id": "D",
+     "texto": "La fecha de vencimiento"
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "La indicación de peligro describe el daño posible. La de precaución indica cómo evitarlo.",
+   "pistas": [
+    "¿La frase describe un daño o da una instrucción?",
+    "Peligro: qué puede pasar.",
+    "Precaución: qué debo hacer."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Ciencias para la Ciudadanía 3.º y 4.º medio (MINEDUC, SM), pág. 90"
+  },
+  {
+   "id": "3m-cie-m2-oa1-004",
+   "oaId": "cie-3m-m2-oa1",
+   "familia": "trasvasijar",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Un tío guarda diluyente en una botella de bebida y la rotula «no tomar». ¿Cuál es el principal problema?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "El diluyente se evapora por completo y la botella queda vacía."
+    },
+    {
+     "id": "B",
+     "texto": "La botella de bebida es demasiado grande."
+    },
+    {
+     "id": "C",
+     "texto": "Alguien puede confundirla y se pierde la etiqueta original."
+    },
+    {
+     "id": "D",
+     "texto": "No hay problema, porque tiene un aviso escrito."
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "El envase original informa peligros, precauciones y qué hacer en una emergencia. Una botella de bebida invita a beber.",
+   "pistas": [
+    "Piensa en quién podría encontrar la botella.",
+    "¿Qué información tenía el envase original?",
+    "Un aviso no reemplaza la etiqueta."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Ciencias para la Ciudadanía 3.º y 4.º medio (MINEDUC, SM), págs. 84 y 90"
+  },
+  {
+   "id": "3m-cie-m2-oa1-005",
+   "oaId": "cie-3m-m2-oa1",
+   "familia": "corrosivo",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "¿Qué elementos de protección corresponden al usar un destapador de cañerías con soda cáustica?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Repelente y gorro"
+    },
+    {
+     "id": "B",
+     "texto": "Guantes y lentes de seguridad"
+    },
+    {
+     "id": "C",
+     "texto": "Bloqueador solar"
+    },
+    {
+     "id": "D",
+     "texto": "Ninguno, si se usa poca cantidad"
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "La soda cáustica es corrosiva: puede quemar la piel y los ojos. Se requiere protegerlos y ventilar.",
+   "pistas": [
+    "¿Qué partes del cuerpo pueden recibir una salpicadura?",
+    "Corrosivo significa que daña tejidos.",
+    "Lee siempre qué protección pide la etiqueta."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Ciencias para la Ciudadanía 3.º y 4.º medio (MINEDUC, SM), págs. 80 y 84"
+  },
+  {
+   "id": "3m-cie-m2-oa1-006",
+   "oaId": "cie-3m-m2-oa1",
+   "familia": "dosis",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "«Si un producto se vende en el supermercado, no puede hacer daño». ¿Cuál es la mejor respuesta?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Es cierto: solo se venden productos inofensivos."
+    },
+    {
+     "id": "B",
+     "texto": "Es falso: todos los productos químicos son siempre venenosos."
+    },
+    {
+     "id": "C",
+     "texto": "Es cierto, si el producto es de una marca conocida."
+    },
+    {
+     "id": "D",
+     "texto": "El riesgo depende de la cantidad, la exposición y el uso."
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "La mayoría de las sustancias son seguras en condiciones adecuadas. La dosis y la manipulación determinan el daño posible.",
+   "pistas": [
+    "Evita los dos extremos.",
+    "¿Qué cambia si se usa mucho o en un baño cerrado?",
+    "Piensa en cantidad y exposición."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Ciencias para la Ciudadanía 3.º y 4.º medio (MINEDUC, SM), pág. 78"
+  },
+  {
+   "id": "3m-cie-m2-oa1-007",
+   "oaId": "cie-3m-m2-oa1",
+   "familia": "intoxicacion",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "Un niño bebió un poco de limpiador y está consciente. ¿Qué conviene hacer?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Provocarle vómitos cuanto antes"
+    },
+    {
+     "id": "B",
+     "texto": "Pedir ayuda médica de inmediato y tener el envase a mano"
+    },
+    {
+     "id": "C",
+     "texto": "Darle leche y esperar hasta el día siguiente para ver si mejora"
+    },
+    {
+     "id": "D",
+     "texto": "Darle otro producto para neutralizarlo"
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "Un centro toxicológico o un servicio de urgencia indicará qué hacer. El envase permite identificar la sustancia.",
+   "pistas": [
+    "¿Quién puede decir qué hacer según el producto?",
+    "No agregues sustancias por tu cuenta.",
+    "La etiqueta entrega datos útiles."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Ciencias para la Ciudadanía 3.º y 4.º medio (MINEDUC, SM), págs. 85 y 87"
+  },
+  {
+   "id": "3m-cie-m2-oa1-008",
+   "oaId": "cie-3m-m2-oa1",
+   "familia": "eliminacion",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "¿Dónde se deben dejar las pilas agotadas?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "En el jardín, enterradas lejos de las plantas"
+    },
+    {
+     "id": "B",
+     "texto": "En el inodoro"
+    },
+    {
+     "id": "C",
+     "texto": "En una fogata"
+    },
+    {
+     "id": "D",
+     "texto": "En un punto de recolección autorizado"
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "Las pilas contienen metales que requieren un manejo especial. Los puntos de recolección evitan que lleguen al ambiente.",
+   "pistas": [
+    "Piensa adónde irían sus metales.",
+    "No es basura común.",
+    "Busca un lugar preparado para recibirlas."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Ciencias para la Ciudadanía 3.º y 4.º medio (MINEDUC, SM), págs. 76 y 94"
+  },
+  {
+   "id": "3m-cie-m2-oa1-009",
+   "oaId": "cie-3m-m2-oa1",
+   "familia": "automedicacion",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Sofía tiene fiebre y su vecina le ofrece un antibiótico que le sobró. ¿Qué debería hacer?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Tomarlo, porque a su vecina le hizo bien"
+    },
+    {
+     "id": "B",
+     "texto": "Tomar la mitad de la dosis para reducir cualquier riesgo"
+    },
+    {
+     "id": "C",
+     "texto": "No tomarlo y consultar a un profesional de la salud"
+    },
+    {
+     "id": "D",
+     "texto": "Tomarlo solo si no está vencido"
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "Los antibióticos requieren receta. El mismo síntoma puede tener causas distintas.",
+   "pistas": [
+    "¿Se sabe qué causa la fiebre?",
+    "Recuerda para qué agentes sirven los antibióticos.",
+    "La receta considera a cada persona."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Ciencias para la Ciudadanía 3.º y 4.º medio (MINEDUC, SM), pág. 88"
+  },
+  {
+   "id": "3m-cie-m2-oa1-010",
+   "oaId": "cie-3m-m2-oa1",
+   "familia": "almacenaje",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "¿Cuál es el mejor lugar para guardar medicamentos en casa?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Un mueble alto, seco y cerrado"
+    },
+    {
+     "id": "B",
+     "texto": "El botiquín junto a la ducha"
+    },
+    {
+     "id": "C",
+     "texto": "El borde de una ventana soleada"
+    },
+    {
+     "id": "D",
+     "texto": "El cajón donde se guardan los dulces"
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "La humedad, la luz y el calor alteran los medicamentos. Además deben quedar fuera del alcance de niños.",
+   "pistas": [
+    "¿Qué condiciones pueden alterar un remedio?",
+    "Piensa en quién podría alcanzarlo.",
+    "Descarta lugares húmedos o con sol."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Ciencias para la Ciudadanía 3.º y 4.º medio (MINEDUC, SM), págs. 84 y 92"
+  },
+  {
+   "id": "3m-cie-m2-oa1-e001",
+   "oaId": "cie-3m-m2-oa1",
+   "familia": "pictograma",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "¿Qué permite el Sistema Globalmente Armonizado?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Fijar un precio único para los productos"
+    },
+    {
+     "id": "B",
+     "texto": "Eliminar todos los productos químicos"
+    },
+    {
+     "id": "C",
+     "texto": "Reconocer los mismos símbolos de peligro en distintos países"
+    },
+    {
+     "id": "D",
+     "texto": "Reemplazar las instrucciones escritas por el color del envase"
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "El SGA unifica la clasificación y el etiquetado de los peligros químicos.",
+   "fuenteMineduc": "Texto del Estudiante Ciencias para la Ciudadanía 3.º y 4.º medio (MINEDUC, SM), pág. 90"
+  },
+  {
+   "id": "3m-cie-m2-oa1-e002",
+   "oaId": "cie-3m-m2-oa1",
+   "familia": "mezcla-peligrosa",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "¿Por qué no se deben mezclar productos de limpieza?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Pueden reaccionar y liberar gases tóxicos."
+    },
+    {
+     "id": "B",
+     "texto": "Siempre se transforman en agua pura."
+    },
+    {
+     "id": "C",
+     "texto": "Cambian de color y manchan la ropa."
+    },
+    {
+     "id": "D",
+     "texto": "Se vuelven más caros de comprar."
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "Algunos productos son seguros por separado, pero reaccionan entre sí y liberan vapores peligrosos.",
+   "fuenteMineduc": "Texto del Estudiante Ciencias para la Ciudadanía 3.º y 4.º medio (MINEDUC, SM), pág. 82"
+  },
+  {
+   "id": "3m-cie-m2-oa1-e003",
+   "oaId": "cie-3m-m2-oa1",
+   "familia": "eliminacion",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "¿Qué efecto puede tener verter restos de pintura al desagüe?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Limpiar las cañerías y los ríos de la ciudad"
+    },
+    {
+     "id": "B",
+     "texto": "Aumentar el oxígeno del río"
+    },
+    {
+     "id": "C",
+     "texto": "Ninguno, porque el agua los elimina"
+    },
+    {
+     "id": "D",
+     "texto": "Contaminar el agua y dañar a los seres vivos"
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "Los restos llegan a cursos de agua y pueden afectar ecosistemas completos.",
+   "fuenteMineduc": "Texto del Estudiante Ciencias para la Ciudadanía 3.º y 4.º medio (MINEDUC, SM), págs. 94 y 95"
+  },
+  {
+   "id": "3m-cie-m2-oa3-001",
+   "oaId": "cie-3m-m2-oa3",
+   "familia": "riesgo-componentes",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "Un volcán activo está en una zona sin habitantes ni construcciones. ¿Cómo se describe la situación?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "No hay amenaza, porque nadie vive allí."
+    },
+    {
+     "id": "B",
+     "texto": "Hay amenaza, pero el riesgo para las personas es bajo."
+    },
+    {
+     "id": "C",
+     "texto": "El riesgo es máximo, porque el volcán se encuentra activo."
+    },
+    {
+     "id": "D",
+     "texto": "Hay vulnerabilidad, pero no hay amenaza."
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "El riesgo surge cuando una amenaza coincide con personas o bienes expuestos y vulnerables.",
+   "pistas": [
+    "Separa el fenómeno de quienes podrían ser afectados.",
+    "¿Existe el volcán aunque nadie viva cerca?",
+    "Sin exposición, el riesgo baja."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Ciencias para la Ciudadanía 3.º y 4.º medio (MINEDUC, SM), págs. 54, 60 y 74"
+  },
+  {
+   "id": "3m-cie-m2-oa3-002",
+   "oaId": "cie-3m-m2-oa3",
+   "familia": "origen-sismos",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "¿Cuál es la causa principal de los grandes sismos en Chile?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "El contacto entre las placas de Nazca y Sudamericana"
+    },
+    {
+     "id": "B",
+     "texto": "Los cambios bruscos de temperatura entre el día y la noche"
+    },
+    {
+     "id": "C",
+     "texto": "El oleaje del océano Pacífico"
+    },
+    {
+     "id": "D",
+     "texto": "La explosión de volcanes en la cordillera"
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "La placa de Nazca se hunde bajo la Sudamericana. La energía acumulada se libera de golpe y produce el sismo.",
+   "pistas": [
+    "Piensa en lo que ocurre bajo la superficie.",
+    "Chile está sobre el borde de una placa.",
+    "¿Dónde se acumula la energía?"
+   ],
+   "fuenteMineduc": "Texto del Estudiante Ciencias para la Ciudadanía 3.º y 4.º medio (MINEDUC, SM), pág. 62"
+  },
+  {
+   "id": "3m-cie-m2-oa3-003",
+   "oaId": "cie-3m-m2-oa3",
+   "familia": "evacuar-tsunami",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Estás en la playa y un sismo muy fuerte te impide mantenerte en pie. Cuando termina, ¿qué haces?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Espero a que suene la sirena antes de comenzar a moverme."
+    },
+    {
+     "id": "B",
+     "texto": "Me acerco a mirar si el mar se recoge."
+    },
+    {
+     "id": "C",
+     "texto": "Camino de inmediato hacia una zona alta y segura."
+    },
+    {
+     "id": "D",
+     "texto": "Busco el auto y sigo por la costanera."
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "Si cuesta mantenerse en pie, hay que evacuar a pie hacia la altura, sin esperar un aviso.",
+   "pistas": [
+    "El propio sismo es una señal.",
+    "¿Cuánto puede tardar la primera ola?",
+    "Aléjate del mar y gana altura."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Ciencias para la Ciudadanía 3.º y 4.º medio (MINEDUC, SM), págs. 63, 66 y 67"
+  },
+  {
+   "id": "3m-cie-m2-oa3-004",
+   "oaId": "cie-3m-m2-oa3",
+   "familia": "sismo-durante",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "Estás en la sala y comienza a temblar fuerte. ¿Qué haces durante el movimiento?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Corro por la escalera hacia la calle."
+    },
+    {
+     "id": "B",
+     "texto": "Me protejo de los objetos que puedan caer."
+    },
+    {
+     "id": "C",
+     "texto": "Enciendo una vela por si se corta la luz."
+    },
+    {
+     "id": "D",
+     "texto": "Me quedo junto a la ventana para mirar."
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "Durante el sismo hay que protegerse en un lugar seguro. Se evacúa cuando termina, si corresponde.",
+   "pistas": [
+    "Distingue qué hacer durante y qué hacer después.",
+    "¿Qué puede caer o romperse?",
+    "Moverse con el temblor aumenta las caídas."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Ciencias para la Ciudadanía 3.º y 4.º medio (MINEDUC, SM), pág. 63"
+  },
+  {
+   "id": "3m-cie-m2-oa3-005",
+   "oaId": "cie-3m-m2-oa3",
+   "familia": "incendio-prevencion",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "En una zona rural, ¿qué acción reduce la posibilidad de que un incendio forestal alcance las casas?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Regar una vez al final del verano"
+    },
+    {
+     "id": "B",
+     "texto": "Juntar ramas secas contra las paredes"
+    },
+    {
+     "id": "C",
+     "texto": "Quemar la basura los días de viento"
+    },
+    {
+     "id": "D",
+     "texto": "Retirar pasto seco y mantener cortafuegos"
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "Sin vegetación seca continua, el fuego tiene menos combustible y avanza con más dificultad.",
+   "pistas": [
+    "Un incendio necesita combustible.",
+    "¿Qué opción lo aleja de las casas?",
+    "Considera el viento y la época del año."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Ciencias para la Ciudadanía 3.º y 4.º medio (MINEDUC, SM), págs. 58 y 59"
+  },
+  {
+   "id": "3m-cie-m2-oa3-006",
+   "oaId": "cie-3m-m2-oa3",
+   "familia": "aluvion-causas",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "Llueve con intensidad y la isoterma 0 °C está mucho más alta que lo habitual. ¿Por qué aumenta el riesgo de aluvión?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "El agua se congela y queda detenida en la altura."
+    },
+    {
+     "id": "B",
+     "texto": "Cae lluvia, en vez de nieve, sobre una zona mayor."
+    },
+    {
+     "id": "C",
+     "texto": "Las quebradas se cierran con el calor y acumulan el agua."
+    },
+    {
+     "id": "D",
+     "texto": "La lluvia se evapora antes de llegar al suelo."
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "Sobre esa altitud suele nevar y bajo ella, llover. Si sube, más superficie recibe lluvia y además puede derretirse nieve: escurre más agua con barro y rocas.",
+   "pistas": [
+    "La isoterma 0 °C separa, a grandes rasgos, nieve de lluvia.",
+    "Si sube, ¿qué cae en las zonas altas?",
+    "Más agua líquida en pendiente significa más arrastre."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Ciencias para la Ciudadanía 3.º y 4.º medio (MINEDUC, SM), págs. 70 y 71"
+  },
+  {
+   "id": "3m-cie-m2-oa3-007",
+   "oaId": "cie-3m-m2-oa3",
+   "familia": "reducir-vulnerabilidad",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "Una comuna no puede evitar los terremotos. ¿Qué medida reduce el riesgo?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Predecir el día exacto del próximo terremoto"
+    },
+    {
+     "id": "B",
+     "texto": "Prohibir que las placas acumulen energía"
+    },
+    {
+     "id": "C",
+     "texto": "Esperar la emergencia para organizarse"
+    },
+    {
+     "id": "D",
+     "texto": "Exigir construcciones sismorresistentes"
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "Cuando la amenaza no se puede evitar, se actúa sobre la vulnerabilidad: construcción, planes, educación y ordenamiento del territorio.",
+   "pistas": [
+    "¿Qué parte del riesgo sí se puede cambiar?",
+    "Amenaza y vulnerabilidad son distintas.",
+    "Piensa en acciones anteriores al sismo."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Ciencias para la Ciudadanía 3.º y 4.º medio (MINEDUC, SM), págs. 64 y 74"
+  },
+  {
+   "id": "3m-cie-m2-oa3-008",
+   "oaId": "cie-3m-m2-oa3",
+   "familia": "sequia",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "¿Por qué se dice que la sequía es un desastre socionatural?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Solo depende de la voluntad de las personas."
+    },
+    {
+     "id": "B",
+     "texto": "Es un fenómeno natural sin ninguna intervención humana."
+    },
+    {
+     "id": "C",
+     "texto": "Combina falta de lluvias con el uso humano del agua."
+    },
+    {
+     "id": "D",
+     "texto": "Ocurre únicamente en ciudades muy pobladas."
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "La disminución de lluvias se suma a decisiones sobre consumo, extracción y distribución del agua.",
+   "pistas": [
+    "Divide la palabra: socio y natural.",
+    "¿Qué parte depende del clima y cuál de las personas?",
+    "Descarta las opciones que nombran una sola causa."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Ciencias para la Ciudadanía 3.º y 4.º medio (MINEDUC, SM), págs. 56 y 57"
+  },
+  {
+   "id": "3m-cie-m2-oa3-009",
+   "oaId": "cie-3m-m2-oa3",
+   "familia": "alerta-volcanica",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "SERNAGEOMIN cambia la alerta técnica de un volcán de verde a amarilla. ¿Qué conviene hacer?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Informarse por canales oficiales y revisar el plan familiar"
+    },
+    {
+     "id": "B",
+     "texto": "Subir al volcán para comprobar si hay cambios"
+    },
+    {
+     "id": "C",
+     "texto": "Ignorarla, porque solo importa la alerta roja"
+    },
+    {
+     "id": "D",
+     "texto": "Compartir audios de desconocidos sobre la erupción"
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "Los niveles son verde, amarillo, naranja y rojo. Un cambio a amarillo señala variaciones en la actividad y es momento de prepararse.",
+   "pistas": [
+    "Ordena los colores desde el menor al mayor nivel.",
+    "Amarillo no es normalidad ni erupción inminente.",
+    "¿Quién entrega información confiable?"
+   ],
+   "fuenteMineduc": "Texto del Estudiante Ciencias para la Ciudadanía 3.º y 4.º medio (MINEDUC, SM), pág. 61"
+  },
+  {
+   "id": "3m-cie-m2-oa3-010",
+   "oaId": "cie-3m-m2-oa3",
+   "familia": "humedales",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "¿Por qué conservar un humedal puede reducir las inundaciones?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Impide que llueva sobre la ciudad."
+    },
+    {
+     "id": "B",
+     "texto": "Aumenta la velocidad del río."
+    },
+    {
+     "id": "C",
+     "texto": "Retiene agua y la libera lentamente."
+    },
+    {
+     "id": "D",
+     "texto": "Convierte el agua en suelo firme."
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "Un humedal actúa como una esponja: guarda parte del agua y disminuye la crecida.",
+   "pistas": [
+    "Piensa en una esponja.",
+    "¿Qué pasa con la velocidad del agua?",
+    "La lluvia será la misma: cambia cómo escurre."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Ciencias para la Ciudadanía 3.º y 4.º medio (MINEDUC, SM), págs. 72 a 74"
+  },
+  {
+   "id": "3m-cie-m2-oa3-e001",
+   "oaId": "cie-3m-m2-oa3",
+   "familia": "riesgo-componentes",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "Dos casas reciben el mismo sismo y solo una se derrumba porque estaba mal construida. ¿Qué diferencia explica el resultado?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Su vulnerabilidad"
+    },
+    {
+     "id": "B",
+     "texto": "La amenaza que enfrentaron"
+    },
+    {
+     "id": "C",
+     "texto": "La magnitud del sismo"
+    },
+    {
+     "id": "D",
+     "texto": "La placa tectónica en que están"
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "La amenaza fue la misma. La calidad de la construcción cambió la vulnerabilidad.",
+   "fuenteMineduc": "Texto del Estudiante Ciencias para la Ciudadanía 3.º y 4.º medio (MINEDUC, SM), págs. 62 y 64"
+  },
+  {
+   "id": "3m-cie-m2-oa3-e002",
+   "oaId": "cie-3m-m2-oa3",
+   "familia": "evacuar-tsunami",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "¿Qué señal indica que se debe evacuar la costa sin esperar un aviso?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Una lluvia suave y continua durante la tarde"
+    },
+    {
+     "id": "B",
+     "texto": "Una marea baja habitual"
+    },
+    {
+     "id": "C",
+     "texto": "Un viento frío desde la cordillera"
+    },
+    {
+     "id": "D",
+     "texto": "Un sismo que impide mantenerse en pie"
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "Un sismo de esa intensidad puede generar un tsunami que llegue en pocos minutos.",
+   "fuenteMineduc": "Texto del Estudiante Ciencias para la Ciudadanía 3.º y 4.º medio (MINEDUC, SM), págs. 63 y 66"
+  },
+  {
+   "id": "3m-cie-m2-oa3-e003",
+   "oaId": "cie-3m-m2-oa3",
+   "familia": "prevencion",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "¿Cuál es una acción de prevención ante una emergencia?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Reconstruir una casa dañada"
+    },
+    {
+     "id": "B",
+     "texto": "Ensayar el plan de evacuación con la familia"
+    },
+    {
+     "id": "C",
+     "texto": "Rescatar personas atrapadas"
+    },
+    {
+     "id": "D",
+     "texto": "Contar los daños de la inundación"
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "Prevenir y prepararse ocurre antes. Rescatar responde a la emergencia y reconstruir pertenece a la recuperación.",
+   "fuenteMineduc": "Texto del Estudiante Ciencias para la Ciudadanía 3.º y 4.º medio (MINEDUC, SM), págs. 63 y 72"
+  }
+ ],
+ "prerrequisitos": [
+  {
+   "leccion": "cie-3m-m1-oa1",
+   "requiere": [
+    "cie-8b-oa7",
+    "cie-8b-oa5"
+   ],
+   "motivo": "Retoma alimentación, ejercicio y trabajo de los sistemas del cuerpo."
+  },
+  {
+   "leccion": "cie-3m-m1-oa3",
+   "requiere": [
+    "cie-8b-oa2",
+    "cie-2m-oa3",
+    "cie-1m-oa2"
+   ],
+   "motivo": "Usa la célula, el autocuidado sexual y la selección natural."
+  },
+  {
+   "leccion": "cie-3m-m2-oa1",
+   "requiere": [
+    "cie-1m-oa17",
+    "cie-2m-oa15"
+   ],
+   "motivo": "Necesitas reacciones químicas y concentración de soluciones."
+  },
+  {
+   "leccion": "cie-3m-m2-oa3",
+   "requiere": [
+    "cie-1m-oa8"
+   ],
+   "motivo": "Retoma fenómenos naturales e impacto humano."
+  }
+ ],
+ "errores": [
+  {
+   "pregunta": "3m-cie-m1-oa1-001",
+   "alternativas": {
+    "A": "El descanso puede cambiar con hábitos y horarios distintos.",
+    "B": "La alimentación es un hábito y se puede ajustar.",
+    "D": "No depende solo de ella, pero una comunidad sí puede reducirlo con normas y acuerdos."
+   }
+  },
+  {
+   "pregunta": "3m-cie-m1-oa1-002",
+   "alternativas": {
+    "B": "El cuerpo guarda la mayor parte de la energía sobrante.",
+    "C": "El sueño repara el organismo y no se reemplaza con alimento.",
+    "D": "El exceso de grasa sostenido se asocia con un riesgo mayor."
+   }
+  },
+  {
+   "pregunta": "3m-cie-m1-oa1-003",
+   "alternativas": {
+    "A": "Reduce riesgos, pero no los elimina por completo.",
+    "B": "Los hábitos se complementan: uno no reemplaza a los otros.",
+    "C": "Caminar o andar en bicicleta también ayuda."
+   }
+  },
+  {
+   "pregunta": "3m-cie-m1-oa1-004",
+   "alternativas": {
+    "A": "El dato principal es la falta de lugares seguros, no la voluntad.",
+    "C": "Los hábitos y los riesgos se construyen desde antes.",
+    "D": "Puede motivar, pero no resuelve dónde ni cuándo moverse."
+   }
+  },
+  {
+   "pregunta": "3m-cie-m1-oa1-005",
+   "alternativas": {
+    "B": "También causa dependencia y daño en personas adultas.",
+    "C": "Existen apoyos, y pedir ayuda pronto mejora las posibilidades.",
+    "D": "La dependencia puede mantenerse mucho tiempo."
+   }
+  },
+  {
+   "pregunta": "3m-cie-m1-oa1-006",
+   "alternativas": {
+    "A": "También pueden influir los virus, el frío y otros factores.",
+    "B": "Los datos muestran que ambos aumentan juntos.",
+    "D": "Invierte la relación sin ningún mecanismo que la explique."
+   }
+  },
+  {
+   "pregunta": "3m-cie-m1-oa1-007",
+   "alternativas": {
+    "A": "La radiación UV no se siente: puede dañar incluso en días frescos.",
+    "C": "El riesgo varía, pero toda piel puede dañarse.",
+    "D": "Una exposición breve y con baja radiación permite producir vitamina D."
+   }
+  },
+  {
+   "pregunta": "3m-cie-m1-oa1-008",
+   "alternativas": {
+    "A": "Un estrés breve puede ayudar a reaccionar ante un desafío.",
+    "B": "También se asocia con problemas cardiovasculares y metabólicos.",
+    "C": "Una noche larga no repara un déficit mantenido."
+   }
+  },
+  {
+   "pregunta": "3m-cie-m1-oa1-009",
+   "alternativas": {
+    "A": "Comparaste cantidades. Las escuelas tienen tamaños distintos.",
+    "C": "Hay que dividir los casos por el total en cada una.",
+    "D": "Se pueden comparar con porcentajes."
+   }
+  },
+  {
+   "pregunta": "3m-cie-m1-oa1-010",
+   "alternativas": {
+    "A": "La enfermedad ya está presente: es un tratamiento.",
+    "B": "Busca recuperar funciones después del daño.",
+    "C": "Evita complicaciones, pero la enfermedad ya existe."
+   }
+  },
+  {
+   "pregunta": "3m-cie-m1-oa3-001",
+   "alternativas": {
+    "B": "Los virus usan la maquinaria de nuestras células y no tienen las estructuras que ataca un antibiótico.",
+    "C": "No son agentes infecciosos: forman parte de nuestra defensa.",
+    "D": "Cada tipo de agente requiere un tratamiento distinto."
+   }
+  },
+  {
+   "pregunta": "3m-cie-m1-oa3-002",
+   "alternativas": {
+    "A": "Los virus no se alimentan ni se dividen como una célula.",
+    "B": "Un virus no se convierte en bacteria.",
+    "C": "La infección altera la célula y puede destruirla."
+   }
+  },
+  {
+   "pregunta": "3m-cie-m1-oa3-003",
+   "alternativas": {
+    "A": "El agente es el protozoo Trypanosoma cruzi.",
+    "C": "No genera protección: facilita el contagio.",
+    "D": "Un síntoma es algo que siente la persona enferma."
+   }
+  },
+  {
+   "pregunta": "3m-cie-m1-oa3-004",
+   "alternativas": {
+    "B": "Sirve para agentes que se transmiten por el agua.",
+    "C": "Sirve cuando existe un vector.",
+    "D": "Previene infecciones transmitidas por alimentos."
+   }
+  },
+  {
+   "pregunta": "3m-cie-m1-oa3-005",
+   "alternativas": {
+    "A": "La vacuna prepara al sistema inmune, que es quien responde.",
+    "B": "La vacuna no cambia los contactos de una persona.",
+    "D": "Un antibiótico trata infecciones bacterianas; una vacuna previene."
+   }
+  },
+  {
+   "pregunta": "3m-cie-m1-oa3-006",
+   "alternativas": {
+    "A": "La protección es indirecta: ella no queda inmunizada.",
+    "C": "Puede seguir circulando en otros lugares.",
+    "D": "La inmunidad colectiva no cambia su condición de salud."
+   }
+  },
+  {
+   "pregunta": "3m-cie-m1-oa3-007",
+   "alternativas": {
+    "A": "No hay decisión: las que ya resisten sobreviven más.",
+    "B": "La resistencia está en las bacterias, no en la persona.",
+    "C": "Son agentes diferentes y no se transforman entre sí."
+   }
+  },
+  {
+   "pregunta": "3m-cie-m1-oa3-008",
+   "alternativas": {
+    "A": "Varias necesitan tratamiento y otras permanecen en el cuerpo.",
+    "C": "El contagio ocurre sobre todo por contacto con fluidos y relaciones sexuales.",
+    "D": "Previenen un embarazo, no una infección."
+   }
+  },
+  {
+   "pregunta": "3m-cie-m1-oa3-009",
+   "alternativas": {
+    "A": "Dividiste 200 por las 2.000 muestras. Se pregunta por los positivos.",
+    "B": "Ese es el porcentaje de muestras positivas: 500 de 2.000.",
+    "C": "Es la parte de los positivos que corresponde a otros virus."
+   }
+  },
+  {
+   "pregunta": "3m-cie-m1-oa3-010",
+   "alternativas": {
+    "A": "Así se difunde un dato que aún no se comprueba.",
+    "B": "La popularidad no demuestra que algo sea cierto.",
+    "D": "Sí existe información confiable. Hay que saber buscarla."
+   }
+  },
+  {
+   "pregunta": "3m-cie-m2-oa1-001",
+   "alternativas": {
+    "A": "La mezcla libera un gas tóxico y no mejora la limpieza.",
+    "B": "El calor favorece que el cloro libere gases irritantes.",
+    "C": "Reaccionarían dentro del envase y podrían liberar gases."
+   }
+  },
+  {
+   "pregunta": "3m-cie-m2-oa1-002",
+   "alternativas": {
+    "A": "La llama advierte justamente que puede encenderse.",
+    "C": "No es lo que indica el pictograma y puede ser inseguro.",
+    "D": "Puede quedar gas inflamable a presión."
+   }
+  },
+  {
+   "pregunta": "3m-cie-m2-oa1-003",
+   "alternativas": {
+    "B": "La precaución dice qué hacer, por ejemplo, usar guantes.",
+    "C": "Esa parte entrega nombre, dirección y teléfono.",
+    "D": "No informa hasta cuándo se puede usar."
+   }
+  },
+  {
+   "pregunta": "3m-cie-m2-oa1-004",
+   "alternativas": {
+    "A": "En una botella cerrada el producto se conserva, y el riesgo también.",
+    "B": "El tamaño no es lo importante.",
+    "D": "Un niño pequeño no lee el aviso y falta la información de emergencia."
+   }
+  },
+  {
+   "pregunta": "3m-cie-m2-oa1-005",
+   "alternativas": {
+    "A": "No protegen de una salpicadura corrosiva.",
+    "C": "Protege de la radiación UV, no de una sustancia química.",
+    "D": "Una sola gota puede dañar los ojos."
+   }
+  },
+  {
+   "pregunta": "3m-cie-m2-oa1-006",
+   "alternativas": {
+    "A": "Muchos productos de limpieza se venden con advertencias de peligro.",
+    "B": "También exagera. El agua es una sustancia química.",
+    "C": "La marca no elimina el riesgo de un mal uso."
+   }
+  },
+  {
+   "pregunta": "3m-cie-m2-oa1-007",
+   "alternativas": {
+    "A": "Un producto corrosivo puede quemar otra vez al salir.",
+    "C": "Esperar puede agravar el daño.",
+    "D": "Podría reaccionar y causar más daño."
+   }
+  },
+  {
+   "pregunta": "3m-cie-m2-oa1-008",
+   "alternativas": {
+    "A": "Sus metales pueden contaminar el suelo y el agua.",
+    "B": "Llegarían al agua sin un tratamiento adecuado.",
+    "C": "Pueden reventar y liberar sustancias tóxicas."
+   }
+  },
+  {
+   "pregunta": "3m-cie-m2-oa1-009",
+   "alternativas": {
+    "A": "Puede tener otra enfermedad, otra dosis o una alergia.",
+    "B": "Media dosis sigue siendo un uso sin indicación y favorece la resistencia.",
+    "D": "La fecha no indica si es adecuado para ella."
+   }
+  },
+  {
+   "pregunta": "3m-cie-m2-oa1-010",
+   "alternativas": {
+    "B": "La humedad del baño puede alterarlos.",
+    "C": "La luz y el calor pueden deteriorarlos.",
+    "D": "Un niño podría confundirlos."
+   }
+  },
+  {
+   "pregunta": "3m-cie-m2-oa3-001",
+   "alternativas": {
+    "A": "La amenaza es el fenómeno y existe aunque no haya población.",
+    "C": "El riesgo también depende de quién y qué está expuesto.",
+    "D": "Es al revés: el volcán es la amenaza."
+   }
+  },
+  {
+   "pregunta": "3m-cie-m2-oa3-002",
+   "alternativas": {
+    "B": "El clima no produce el movimiento de las placas.",
+    "C": "Las olas no liberan la energía acumulada en las rocas.",
+    "D": "Pueden causar temblores locales, pero no los grandes terremotos."
+   }
+  },
+  {
+   "pregunta": "3m-cie-m2-oa3-003",
+   "alternativas": {
+    "A": "Un sismo así ya es la alerta. La primera ola puede llegar en minutos.",
+    "B": "Es la zona de mayor peligro.",
+    "D": "Los autos generan atochamientos y la costanera es zona de inundación."
+   }
+  },
+  {
+   "pregunta": "3m-cie-m2-oa3-004",
+   "alternativas": {
+    "A": "Durante el movimiento es fácil caer o recibir un golpe.",
+    "C": "Puede haber una fuga de gas y causar un incendio.",
+    "D": "Los vidrios pueden romperse."
+   }
+  },
+  {
+   "pregunta": "3m-cie-m2-oa3-005",
+   "alternativas": {
+    "A": "Llega tarde: el pasto seco se acumula durante toda la temporada.",
+    "B": "Acerca el combustible a la vivienda.",
+    "C": "El viento puede llevar brasas y comenzar el incendio."
+   }
+  },
+  {
+   "pregunta": "3m-cie-m2-oa3-006",
+   "alternativas": {
+    "A": "Con la isoterma alta ocurre lo contrario: hay menos nieve.",
+    "C": "El calor no cierra las quebradas.",
+    "D": "Una lluvia intensa sí llega al suelo y escurre."
+   }
+  },
+  {
+   "pregunta": "3m-cie-m2-oa3-007",
+   "alternativas": {
+    "A": "Hoy no es posible anunciar fecha y hora de un sismo.",
+    "B": "La amenaza natural no se controla con una norma.",
+    "C": "Así se pierde la etapa de prevención."
+   }
+  },
+  {
+   "pregunta": "3m-cie-m2-oa3-008",
+   "alternativas": {
+    "A": "También influyen las precipitaciones y el clima.",
+    "B": "La sobreexplotación y el cambio climático la agravan.",
+    "D": "Afecta también a zonas rurales y ecosistemas."
+   }
+  },
+  {
+   "pregunta": "3m-cie-m2-oa3-009",
+   "alternativas": {
+    "B": "Aumenta la exposición al peligro.",
+    "C": "La alerta amarilla indica cambios y permite prepararse.",
+    "D": "Los rumores confunden y pueden causar pánico."
+   }
+  },
+  {
+   "pregunta": "3m-cie-m2-oa3-010",
+   "alternativas": {
+    "A": "El humedal no controla la lluvia.",
+    "B": "Ocurre lo contrario: frena el flujo.",
+    "D": "La absorbe y almacena, pero no la transforma en suelo."
+   }
+  },
+  {
+   "pregunta": "cie-3m-m1-oa1-p1",
+   "alternativas": {
+    "b": "La herencia genética no cambia con ciclovías ni con leña seca.",
+    "c": "La medida previene antes de que alguien necesite atención de urgencia."
+   }
+  },
+  {
+   "pregunta": "cie-3m-m1-oa1-p2",
+   "alternativas": {
+    "b": "Dormir poco no mejora los pulmones: afecta la recuperación del cuerpo.",
+    "c": "El sueño y la alimentación cumplen funciones distintas."
+   }
+  },
+  {
+   "pregunta": "cie-3m-m1-oa1-c1",
+   "alternativas": {
+    "b": "La rehabilitación ocurre después de la enfermedad.",
+    "c": "La operación trata un daño que ya existe."
+   }
+  },
+  {
+   "pregunta": "cie-3m-m1-oa1-c2",
+   "alternativas": {
+    "b": "La genética sí influye, pero no actúa sola.",
+    "c": "El azar no explica todo: hay hábitos y condiciones que modifican el riesgo."
+   }
+  },
+  {
+   "pregunta": "cie-3m-m1-oa1-c3",
+   "alternativas": {
+    "b": "La nicotina exige más al corazón, no lo fortalece.",
+    "c": "El cerebro adolescente es especialmente sensible a la nicotina."
+   }
+  },
+  {
+   "pregunta": "cie-3m-m1-oa3-p1",
+   "alternativas": {
+    "b": "Las vacunas entrenan defensas. No eliminan la flora intestinal.",
+    "c": "La vacuna actúa sobre el sistema inmune, no reemplaza la circulación."
+   }
+  },
+  {
+   "pregunta": "cie-3m-m1-oa3-p2",
+   "alternativas": {
+    "b": "Con menos vacunados el virus circula con más facilidad.",
+    "c": "El sarampión es viral: los antibióticos no lo tratan."
+   }
+  },
+  {
+   "pregunta": "cie-3m-m1-oa3-c1",
+   "alternativas": {
+    "b": "La tuberculosis la causa una bacteria.",
+    "c": "El sarampión lo causa un virus."
+   }
+  },
+  {
+   "pregunta": "cie-3m-m1-oa3-c2",
+   "alternativas": {
+    "b": "El sobrante puede no servir para otra enfermedad y favorece la resistencia.",
+    "c": "Suspenderlo sin indicación puede dejar bacterias vivas."
+   }
+  },
+  {
+   "pregunta": "cie-3m-m1-oa3-c3",
+   "alternativas": {
+    "b": "El ruido no influye en la transmisión de infecciones.",
+    "c": "Las vitaminas no eliminan los agentes que están en los alimentos."
+   }
+  },
+  {
+   "pregunta": "cie-3m-m2-oa1-p1",
+   "alternativas": {
+    "b": "La sustancia corroe la piel: tocarla puede causar una quemadura.",
+    "c": "Sin etiqueta, alguien podría beberlo por error."
+   }
+  },
+  {
+   "pregunta": "cie-3m-m2-oa1-p2",
+   "alternativas": {
+    "b": "El agua caliente no los vuelve inofensivos: llegan igual al ambiente.",
+    "c": "Enterrarlos contamina el suelo y el agua subterránea."
+   }
+  },
+  {
+   "pregunta": "cie-3m-m2-oa1-c1",
+   "alternativas": {
+    "b": "El sistema entrega información de seguridad, no regula precios.",
+    "c": "No busca cambiar cómo se limpia, sino avisar los peligros."
+   }
+  },
+  {
+   "pregunta": "cie-3m-m2-oa1-c2",
+   "alternativas": {
+    "b": "Guardarlos en altura y con llave es una medida que protege.",
+    "c": "Leer las instrucciones reduce los accidentes."
+   }
+  },
+  {
+   "pregunta": "cie-3m-m2-oa1-c3",
+   "alternativas": {
+    "b": "El calor puede encenderlo.",
+    "c": "La llama de la cocina es una fuente de ignición."
+   }
+  },
+  {
+   "pregunta": "cie-3m-m2-oa3-p1",
+   "alternativas": {
+    "b": "La playa es la zona más peligrosa si viene un tsunami.",
+    "c": "La avenida costera puede inundarse o llenarse de autos."
+   }
+  },
+  {
+   "pregunta": "cie-3m-m2-oa3-p2",
+   "alternativas": {
+    "b": "Planificar durante la emergencia es demasiado tarde.",
+    "c": "Las ramas secas son combustible junto a la casa."
+   }
+  },
+  {
+   "pregunta": "cie-3m-m2-oa3-c1",
+   "alternativas": {
+    "b": "En Chile las placas convergen: una se hunde bajo la otra.",
+    "c": "Las mareas no producen la actividad de los volcanes."
+   }
+  },
+  {
+   "pregunta": "cie-3m-m2-oa3-c2",
+   "alternativas": {
+    "b": "Un viento no arrastra barro y rocas por una quebrada.",
+    "c": "Es un flujo de materiales, no una onda sísmica."
+   }
+  },
+  {
+   "pregunta": "cie-3m-m2-oa3-c3",
+   "alternativas": {
+    "b": "El kit no hace segura una zona de peligro: igual hay que evacuar.",
+    "c": "Es para emergencias que interrumpen servicios por varios días."
+   }
+  }
+ ],
+ "explicaciones": [
+  {
+   "modulo": 1,
+   "pregunta": "Una persona dice: «Mi salud depende solo de mi fuerza de voluntad». Explícale con tus palabras qué otros factores influyen y por qué una vacuna también protege a los demás.",
+   "pauta": [
+    "Nombra factores biológicos, conductuales, ambientales y sociales.",
+    "Da un ejemplo de una condición que una persona no puede cambiar sola.",
+    "Explica cómo la vacunación reduce las cadenas de contagio.",
+    "Distingue asociación de causa cuando uses un dato."
+   ]
+  },
+  {
+   "modulo": 2,
+   "pregunta": "Elige un riesgo de tu casa o de tu comuna. Explica con tus palabras cuál es la amenaza, qué te hace vulnerable y qué harías para reducir el riesgo.",
+   "pauta": [
+    "Identifica la amenaza, sea natural, química o provocada por personas.",
+    "Describe al menos una condición de vulnerabilidad o exposición.",
+    "Propone una medida que se tome antes de la emergencia.",
+    "Indica dónde buscar información o ayuda confiable."
+   ]
+  }
+ ]
+}
