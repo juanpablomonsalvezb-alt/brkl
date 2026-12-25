@@ -1,0 +1,1721 @@
+{
+ "curso": "4m",
+ "asignatura": "lengua-y-literatura",
+ "preguntas": [
+  {
+   "id": "4m-len-oa1-001",
+   "oaId": "len-4m-oa1",
+   "familia": "criterio-comun",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "Quieres comparar dos novelas sobre migración. ¿Cuál criterio permite analizarlas juntas?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "La cantidad de páginas que tiene cada edición."
+    },
+    {
+     "id": "B",
+     "texto": "La biografía completa de quien escribió la primera."
+    },
+    {
+     "id": "C",
+     "texto": "La causa que obliga a cada personaje a partir."
+    },
+    {
+     "id": "D",
+     "texto": "El argumento de la segunda contado con detalle."
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "Un criterio común se aplica a las dos obras y dice algo sobre el tema. La causa del viaje permite encontrar semejanzas y diferencias.",
+   "pistas": [
+    "Debe servir para ambas novelas.",
+    "Debe relacionarse con la migración.",
+    "Descarta lo que habla de una sola obra."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Lengua y Literatura 3.º y 4.º medio 2026 (MINEDUC), pág. 88"
+  },
+  {
+   "id": "4m-len-oa1-002",
+   "oaId": "len-4m-oa1",
+   "familia": "tesis-comparativa",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "¿Cuál es una tesis comparativa?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Ambas critican el poder, pero una usa el humor y la otra, el miedo."
+    },
+    {
+     "id": "B",
+     "texto": "La primera novela critica el poder con un humor muy marcado y constante."
+    },
+    {
+     "id": "C",
+     "texto": "Las dos novelas fueron publicadas en el siglo XX y tienen un narrador."
+    },
+    {
+     "id": "D",
+     "texto": "La segunda novela es mucho mejor, porque asusta más a quien la lee."
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "Una tesis comparativa reúne las dos obras, señala qué comparten y en qué se distinguen, y puede defenderse con citas.",
+   "pistas": [
+    "¿Cuál opción habla de las dos obras?",
+    "Un dato no es una tesis.",
+    "Busca semejanza y diferencia en la misma frase."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Lengua y Literatura 3.º y 4.º medio 2026 (MINEDUC), pág. 88"
+  },
+  {
+   "id": "4m-len-oa1-003",
+   "oaId": "len-4m-oa1",
+   "familia": "punto-vista",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Lee los fragmentos. 1: «Crucé la frontera de noche y dejé allá hasta mi nombre». 2: «Llegaron cien esa mañana; en el puerto nadie preguntó sus nombres». ¿Qué diferencia de perspectiva hay?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "El primero trata de la migración; el segundo, de los viajes de turismo."
+    },
+    {
+     "id": "B",
+     "texto": "El primero está en tercera persona; el segundo, en primera persona."
+    },
+    {
+     "id": "C",
+     "texto": "El primero defiende la migración; el segundo la condena abiertamente."
+    },
+    {
+     "id": "D",
+     "texto": "El primero lo cuenta quien migra; el segundo, alguien que observa."
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "«Crucé» muestra la experiencia desde dentro. «Llegaron» la muestra desde fuera, como un número. Los dos coinciden en la pérdida del nombre.",
+   "pistas": [
+    "Observa los verbos y su persona gramatical.",
+    "¿Quién vive el hecho y quién lo mira?",
+    "Los dos mencionan los nombres."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Lengua y Literatura 3.º y 4.º medio 2026 (MINEDUC), págs. 76 y 88"
+  },
+  {
+   "id": "4m-len-oa1-004",
+   "oaId": "len-4m-oa1",
+   "familia": "contexto-anacronismo",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Un estudiante escribe sobre una obra de 1850: «El personaje es absurdo, porque podría haber llamado por teléfono». ¿Qué error comete?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Confunde al narrador con el autor de la obra."
+    },
+    {
+     "id": "B",
+     "texto": "Juzga la obra con condiciones de otra época."
+    },
+    {
+     "id": "C",
+     "texto": "Usa una cita textual sin indicar la página."
+    },
+    {
+     "id": "D",
+     "texto": "Compara dos obras que no comparten un tema."
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "Es un anacronismo: exige al personaje algo que no existía. El contexto de producción ayuda a entender qué opciones tenía.",
+   "pistas": [
+    "¿Existía el teléfono en 1850?",
+    "El problema está en la época.",
+    "Piensa en el contexto de producción."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Lengua y Literatura 3.º y 4.º medio 2026 (MINEDUC), págs. 13 y 98"
+  },
+  {
+   "id": "4m-len-oa1-005",
+   "oaId": "len-4m-oa1",
+   "familia": "contexto-recepcion",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "Una novela de 1949 imagina un gobierno que vigila a todos con pantallas. Hoy muchos la leen pensando en los celulares. ¿Qué explica esa lectura?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "El contexto de recepción"
+    },
+    {
+     "id": "B",
+     "texto": "El contexto de producción"
+    },
+    {
+     "id": "C",
+     "texto": "El argumento de la novela"
+    },
+    {
+     "id": "D",
+     "texto": "El género de la novela"
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "La recepción es la situación de quien lee. Una obra puede adquirir sentidos nuevos cuando la leen personas de otra época.",
+   "pistas": [
+    "¿Quién aporta la idea de los celulares: la obra o el lector?",
+    "Hay un contexto de escritura y otro de lectura.",
+    "Piensa en quien recibe el texto."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Lengua y Literatura 3.º y 4.º medio 2026 (MINEDUC), págs. 34, 48 y 90"
+  },
+  {
+   "id": "4m-len-oa1-006",
+   "oaId": "len-4m-oa1",
+   "familia": "evidencia-textual",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "Afirmas que en dos cuentos la casa representa encierro. ¿Qué respaldo es mejor?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Decir que al leerlos sentiste mucho encierro."
+    },
+    {
+     "id": "B",
+     "texto": "Citar tres descripciones de la casa del primer cuento."
+    },
+    {
+     "id": "C",
+     "texto": "Citar una descripción de la casa en cada cuento."
+    },
+    {
+     "id": "D",
+     "texto": "Explicar que muchas personas opinan lo mismo."
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "Una interpretación comparada necesita evidencia de las dos obras. Las descripciones concretas permiten comprobar el sentido propuesto.",
+   "pistas": [
+    "La afirmación es sobre dos cuentos.",
+    "¿Qué opción deja revisar el texto?",
+    "Busca evidencia equilibrada."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Lengua y Literatura 3.º y 4.º medio 2026 (MINEDUC), pág. 88"
+  },
+  {
+   "id": "4m-len-oa1-007",
+   "oaId": "len-4m-oa1",
+   "familia": "efecto-estetico",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Dos obras narran una despedida. Una usa frases largas y detalladas; la otra dice solo: «Se fue. Cerré la puerta». ¿Qué efecto produce la segunda?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Alegría, porque la escena es muy breve."
+    },
+    {
+     "id": "B",
+     "texto": "Contención, porque calla la emoción."
+    },
+    {
+     "id": "C",
+     "texto": "Confusión, porque no se sabe qué ocurrió."
+    },
+    {
+     "id": "D",
+     "texto": "Humor, porque exagera la acción de cerrar."
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "Las frases cortas dejan el dolor sin nombrar. El lector debe completarlo, y eso produce una sensación de contención.",
+   "pistas": [
+    "Fíjate en lo que no se dice.",
+    "¿Se nombra algún sentimiento?",
+    "Las frases son secas y breves."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Lengua y Literatura 3.º y 4.º medio 2026 (MINEDUC), pág. 88"
+  },
+  {
+   "id": "4m-len-oa1-008",
+   "oaId": "len-4m-oa1",
+   "familia": "dos-resumenes",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "Un texto dedica tres párrafos a la obra A, tres a la obra B y termina diciendo «ambas son interesantes». ¿Cómo mejorarlo?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Agregar un cuarto párrafo a cada una de las obras."
+    },
+    {
+     "id": "B",
+     "texto": "Cambiar «interesantes» por un adjetivo más preciso."
+    },
+    {
+     "id": "C",
+     "texto": "Quitar la obra B para profundizar en la obra A."
+    },
+    {
+     "id": "D",
+     "texto": "Organizar los párrafos por criterios de comparación."
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "Si cada párrafo trata un criterio, como el conflicto o el narrador, las dos obras dialogan en todo el texto.",
+   "pistas": [
+    "El problema es la estructura.",
+    "¿Dónde se relacionan las obras?",
+    "Imagina un párrafo sobre los dos narradores."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Lengua y Literatura 3.º y 4.º medio 2026 (MINEDUC), pág. 88"
+  },
+  {
+   "id": "4m-len-oa1-009",
+   "oaId": "len-4m-oa1",
+   "familia": "motivacion-comparada",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "En una obra, un joven roba pan para su hermana. En otra, un joven roba para demostrar que está por encima de la ley. ¿Qué comparación es más profunda?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Los dos roban, así que las obras transmiten el mismo mensaje."
+    },
+    {
+     "id": "B",
+     "texto": "El acto es igual, pero uno nace del cuidado y otro del orgullo."
+    },
+    {
+     "id": "C",
+     "texto": "El primero roba pan y el segundo roba algo que no se menciona."
+    },
+    {
+     "id": "D",
+     "texto": "Uno de ellos es bueno y el otro es malo en todo sentido."
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "Comparar motivaciones muestra qué pregunta plantea cada obra: la necesidad frente a la norma, o el orgullo frente a la norma.",
+   "pistas": [
+    "No te quedes en la acción.",
+    "¿Por qué lo hace cada uno?",
+    "Busca una semejanza y una diferencia de fondo."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Lengua y Literatura 3.º y 4.º medio 2026 (MINEDUC), págs. 9, 14 y 88"
+  },
+  {
+   "id": "4m-len-oa1-010",
+   "oaId": "len-4m-oa1",
+   "familia": "intertextualidad",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "En una novela actual, la protagonista llama «Ítaca» a la casa de su infancia, como la isla a la que Ulises quiere volver. ¿Qué aporta esa referencia?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Indica que la novela ocurre en la antigua Grecia."
+    },
+    {
+     "id": "B",
+     "texto": "Demuestra que la autora copió la obra antigua."
+    },
+    {
+     "id": "C",
+     "texto": "Entrega la dirección real de la casa de la infancia."
+    },
+    {
+     "id": "D",
+     "texto": "Sugiere que su vida también es un viaje de regreso."
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "Es una relación intertextual: el lector que conoce a Ulises entiende la casa como un destino añorado y difícil de alcanzar.",
+   "pistas": [
+    "¿Qué quiere hacer Ulises en su historia?",
+    "Traslada esa idea a la protagonista.",
+    "El nombre es un símbolo."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Lengua y Literatura 3.º y 4.º medio 2026 (MINEDUC), pág. 82"
+  },
+  {
+   "id": "4m-len-oa1-e001",
+   "oaId": "len-4m-oa1",
+   "familia": "ev-tesis",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "¿Cuál afirmación compara dos obras e interpreta su tema?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Las dos obras tratan del exilio y tienen once capítulos."
+    },
+    {
+     "id": "B",
+     "texto": "La primera obra presenta un exilio doloroso y sin esperanza."
+    },
+    {
+     "id": "C",
+     "texto": "En ambas el exilio duele, pero solo en una hay esperanza."
+    },
+    {
+     "id": "D",
+     "texto": "El exilio es un tema frecuente en la literatura universal."
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "Reúne las dos obras, reconoce una semejanza y propone una diferencia de sentido que se puede respaldar.",
+   "fuenteMineduc": "Texto del Estudiante Lengua y Literatura 3.º y 4.º medio 2026 (MINEDUC), pág. 88"
+  },
+  {
+   "id": "4m-len-oa1-e002",
+   "oaId": "len-4m-oa1",
+   "familia": "ev-perspectiva",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "Fragmento 1: «Mi abuela guardaba la llave de una casa que ya no existe». Fragmento 2: «En la maleta llevaba tierra de su patio». ¿Qué comparten?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Un objeto que representa el hogar perdido."
+    },
+    {
+     "id": "B",
+     "texto": "Un narrador que cuenta su propio viaje."
+    },
+    {
+     "id": "C",
+     "texto": "Un regreso feliz a la casa de la infancia."
+    },
+    {
+     "id": "D",
+     "texto": "Un conflicto entre dos familias vecinas."
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "La llave y la tierra son objetos pequeños que guardan la memoria de un lugar al que no se puede volver.",
+   "fuenteMineduc": "Texto del Estudiante Lengua y Literatura 3.º y 4.º medio 2026 (MINEDUC), págs. 76 y 88"
+  },
+  {
+   "id": "4m-len-oa1-e003",
+   "oaId": "len-4m-oa1",
+   "familia": "ev-contexto",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "¿Para qué sirve conocer el contexto de producción de una obra?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Para saber cuál es la única interpretación correcta."
+    },
+    {
+     "id": "B",
+     "texto": "Para reemplazar la lectura de la obra completa."
+    },
+    {
+     "id": "C",
+     "texto": "Para entender las ideas y los límites de su época."
+    },
+    {
+     "id": "D",
+     "texto": "Para decidir si la obra es buena o mala."
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "El contexto ilumina las decisiones de los personajes y del autor. No reemplaza la lectura ni fija un único sentido.",
+   "fuenteMineduc": "Texto del Estudiante Lengua y Literatura 3.º y 4.º medio 2026 (MINEDUC), págs. 13, 90 y 98"
+  },
+  {
+   "id": "4m-len-oa3-001",
+   "oaId": "len-4m-oa3",
+   "familia": "suficiencia",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "«Mi primo dejó el azúcar y se mejoró de la espalda. El azúcar causa dolor de espalda». ¿Qué falla?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Suficiencia: un caso no permite generalizar."
+    },
+    {
+     "id": "B",
+     "texto": "Relevancia: el azúcar no se menciona en la conclusión."
+    },
+    {
+     "id": "C",
+     "texto": "Aceptabilidad: es imposible que el primo se haya mejorado."
+    },
+    {
+     "id": "D",
+     "texto": "Ninguna: el ejemplo es real y eso lo demuestra."
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "La suficiencia pregunta si la evidencia alcanza. Un caso puede deberse al azar o a otra causa.",
+   "pistas": [
+    "¿Cuántos casos se presentan?",
+    "La conclusión habla de todas las personas.",
+    "Pregúntate si la evidencia alcanza."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Lengua y Literatura 3.º y 4.º medio, edición anterior (MINEDUC), pág. 170"
+  },
+  {
+   "id": "4m-len-oa3-002",
+   "oaId": "len-4m-oa3",
+   "familia": "relevancia",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "«No apoyemos la ciclovía: la concejala que la propone tiene un auto muy caro». ¿Qué criterio incumple?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Suficiencia"
+    },
+    {
+     "id": "B",
+     "texto": "Aceptabilidad"
+    },
+    {
+     "id": "C",
+     "texto": "Ortografía"
+    },
+    {
+     "id": "D",
+     "texto": "Relevancia"
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "El auto de la concejala no permite saber si la ciclovía conviene. Es un ataque a la persona que desvía el tema.",
+   "pistas": [
+    "¿El auto dice algo sobre la ciclovía?",
+    "Imagina que el dato es verdadero: ¿ayuda?",
+    "Se cambió de tema."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Lengua y Literatura 3.º y 4.º medio, edición anterior (MINEDUC), págs. 48 y 170"
+  },
+  {
+   "id": "4m-len-oa3-003",
+   "oaId": "len-4m-oa3",
+   "familia": "aceptabilidad",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Un artículo afirma: «Según expertos, el 90 % de los jóvenes no lee». No dice qué expertos ni dónde se midió. ¿Qué criterio está más débil?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Relevancia, porque la lectura no es un tema juvenil."
+    },
+    {
+     "id": "B",
+     "texto": "Aceptabilidad, porque no se puede verificar la cifra."
+    },
+    {
+     "id": "C",
+     "texto": "Suficiencia, porque un 90 % es un porcentaje muy bajo."
+    },
+    {
+     "id": "D",
+     "texto": "Ninguno, porque una cifra siempre es objetiva."
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "Una premisa es aceptable cuando es creíble y se puede comprobar. «Según expertos» no permite hacerlo.",
+   "pistas": [
+    "¿Podrías revisar el estudio?",
+    "Los números también necesitan fuente.",
+    "Pregúntate si la premisa es creíble."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Lengua y Literatura 3.º y 4.º medio, edición anterior (MINEDUC), pág. 170"
+  },
+  {
+   "id": "4m-len-oa3-004",
+   "oaId": "len-4m-oa3",
+   "familia": "hecho-opinion",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "¿Cuál de estas frases es una opinión?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "La nueva plaza arruinó el barrio."
+    },
+    {
+     "id": "B",
+     "texto": "La plaza se inauguró en marzo."
+    },
+    {
+     "id": "C",
+     "texto": "La plaza tiene doce bancas."
+    },
+    {
+     "id": "D",
+     "texto": "La plaza costó más de lo previsto."
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "«Arruinó» expresa una valoración. Otra persona podría pensar lo contrario con los mismos datos.",
+   "pistas": [
+    "¿Cuáles se pueden comprobar?",
+    "Busca una palabra que valore.",
+    "Una de ellas depende de quién mira."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Lengua y Literatura 3.º y 4.º medio 2026 (MINEDUC), pág. 57"
+  },
+  {
+   "id": "4m-len-oa3-005",
+   "oaId": "len-4m-oa3",
+   "familia": "connotacion",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Dos titulares sobre el mismo hecho: 1) «Vecinos se reúnen por el alza del agua». 2) «Turba exige agua barata». ¿Qué cambia?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "El hecho que se informa en cada titular."
+    },
+    {
+     "id": "B",
+     "texto": "La cantidad de datos comprobables que entregan."
+    },
+    {
+     "id": "C",
+     "texto": "La carga valorativa de las palabras elegidas."
+    },
+    {
+     "id": "D",
+     "texto": "La fuente de información que cita cada diario."
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "«Vecinos» es neutral. «Turba» sugiere desorden y peligro. La connotación orienta al lector sin declarar una opinión.",
+   "pistas": [
+    "Compara cómo se nombra a las personas.",
+    "¿Qué imagen te produce cada palabra?",
+    "El hecho no cambia."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Lengua y Literatura 3.º y 4.º medio 2026 (MINEDUC), pág. 57"
+  },
+  {
+   "id": "4m-len-oa3-006",
+   "oaId": "len-4m-oa3",
+   "familia": "sesgo-omision",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "Un reportaje sobre una mina entrevista a cuatro ejecutivos y a ningún vecino. Todos los datos son correctos. ¿Puede tener sesgo?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "No, porque todos los datos son correctos."
+    },
+    {
+     "id": "B",
+     "texto": "Sí, porque omite una perspectiva importante."
+    },
+    {
+     "id": "C",
+     "texto": "No, porque entrevistó a varias personas."
+    },
+    {
+     "id": "D",
+     "texto": "Sí, porque los ejecutivos siempre mienten."
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "El sesgo también aparece en lo que se deja fuera. Faltan quienes viven los efectos de la mina.",
+   "pistas": [
+    "¿Quién no habla en el reportaje?",
+    "Los datos correctos pueden estar incompletos.",
+    "Piensa en la selección de fuentes."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Lengua y Literatura 3.º y 4.º medio 2026 (MINEDUC), pág. 57"
+  },
+  {
+   "id": "4m-len-oa3-007",
+   "oaId": "len-4m-oa3",
+   "familia": "contrastar-fuentes",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Dos medios cubren una marcha. Uno dice que asistieron 5.000 personas y otro, 40.000. ¿Qué conviene hacer?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Creer la cifra más alta, porque es más llamativa."
+    },
+    {
+     "id": "B",
+     "texto": "Promediar ambas cifras y usar 22.500."
+    },
+    {
+     "id": "C",
+     "texto": "Descartar los dos medios y no informarse más."
+    },
+    {
+     "id": "D",
+     "texto": "Averiguar cómo calculó la cifra cada uno."
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "El método y la fuente permiten valorar cada dato: quién contó, dónde y a qué hora.",
+   "pistas": [
+    "¿Qué necesitas saber para confiar en un número?",
+    "Promediar no corrige un error.",
+    "Piensa en la fuente y el método."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Lengua y Literatura 3.º y 4.º medio 2026 (MINEDUC), pág. 57"
+  },
+  {
+   "id": "4m-len-oa3-008",
+   "oaId": "len-4m-oa3",
+   "familia": "enunciador-nosotros",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "En una columna, el gerente de una empresa escribe: «Todos sabemos que nosotros, los chilenos, necesitamos este proyecto». ¿Qué efecto busca?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Reconocer que habla solo en nombre propio."
+    },
+    {
+     "id": "B",
+     "texto": "Presentar su opinión como un acuerdo de todos."
+    },
+    {
+     "id": "C",
+     "texto": "Mostrar los datos que respaldan el proyecto."
+    },
+    {
+     "id": "D",
+     "texto": "Invitar a los lectores a dudar del proyecto."
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "El «nosotros» incluye al lector sin preguntarle y diluye la responsabilidad del emisor. Falta demostrar ese acuerdo.",
+   "pistas": [
+    "¿Quiénes son ese «nosotros»?",
+    "¿Se demuestra que todos lo saben?",
+    "El plural hace parecer compartida una idea."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Lengua y Literatura 3.º y 4.º medio, edición anterior (MINEDUC), pág. 220"
+  },
+  {
+   "id": "4m-len-oa3-009",
+   "oaId": "len-4m-oa3",
+   "familia": "ars-completo",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "Un informe apoya un horario de entrada más tarde. ¿Cuál premisa cumple mejor los tres criterios?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Un estudiante contó que ahora duerme mucho mejor que antes."
+    },
+    {
+     "id": "B",
+     "texto": "Un estudio publicado con 2.000 escolares midió cuánto desayunan."
+    },
+    {
+     "id": "C",
+     "texto": "Se dice en internet que miles de escolares ahora duermen más."
+    },
+    {
+     "id": "D",
+     "texto": "Un estudio publicado con 2.000 escolares halló que dormían más."
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "Es aceptable, porque la fuente se puede revisar; relevante, porque trata del sueño; y más suficiente, porque incluye a muchos escolares.",
+   "pistas": [
+    "Revisa los tres criterios uno por uno.",
+    "Dos opciones hablan del sueño sin buena evidencia.",
+    "Una tiene buena evidencia sobre otro tema."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Lengua y Literatura 3.º y 4.º medio, edición anterior (MINEDUC), pág. 170"
+  },
+  {
+   "id": "4m-len-oa3-010",
+   "oaId": "len-4m-oa3",
+   "familia": "proposito-publicidad",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Una nota titulada «Cinco razones para dormir mejor» recomienda en cada punto el mismo colchón. Al final dice «contenido patrocinado». ¿Cuál es su propósito principal?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Informar sobre las causas del insomnio."
+    },
+    {
+     "id": "B",
+     "texto": "Narrar la experiencia de un vendedor."
+    },
+    {
+     "id": "C",
+     "texto": "Persuadir para que compren el colchón."
+    },
+    {
+     "id": "D",
+     "texto": "Criticar la publicidad de los colchones."
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "El patrocinio y la repetición del producto revelan un propósito comercial, aunque el formato imite una nota informativa.",
+   "pistas": [
+    "¿Quién pagó la nota?",
+    "¿Qué se repite en cada punto?",
+    "El formato puede ocultar la intención."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Lengua y Literatura 3.º y 4.º medio 2026 (MINEDUC), pág. 57"
+  },
+  {
+   "id": "4m-len-oa3-e001",
+   "oaId": "len-4m-oa3",
+   "familia": "ev-criterio",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "«Dos turistas se enfermaron, así que toda la comida de la ciudad es peligrosa». ¿Qué criterio falla principalmente?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Suficiencia"
+    },
+    {
+     "id": "B",
+     "texto": "Relevancia"
+    },
+    {
+     "id": "C",
+     "texto": "Aceptabilidad"
+    },
+    {
+     "id": "D",
+     "texto": "Coherencia"
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "Los casos se relacionan con el tema y pueden ser ciertos, pero dos personas no bastan para concluir algo sobre toda la comida.",
+   "fuenteMineduc": "Texto del Estudiante Lengua y Literatura 3.º y 4.º medio, edición anterior (MINEDUC), pág. 170"
+  },
+  {
+   "id": "4m-len-oa3-e002",
+   "oaId": "len-4m-oa3",
+   "familia": "ev-palabra",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "¿Cuál titular usa el lenguaje más neutral?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "El municipio aplastó la feria por tres días."
+    },
+    {
+     "id": "B",
+     "texto": "El municipio por fin puso orden en la feria."
+    },
+    {
+     "id": "C",
+     "texto": "El municipio cerró la feria por tres días."
+    },
+    {
+     "id": "D",
+     "texto": "El municipio castigó sin piedad a la feria."
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "«Cerró» describe la acción. «Aplastó», «por fin puso orden» y «castigó sin piedad» agregan una valoración.",
+   "fuenteMineduc": "Texto del Estudiante Lengua y Literatura 3.º y 4.º medio 2026 (MINEDUC), pág. 57"
+  },
+  {
+   "id": "4m-len-oa3-e003",
+   "oaId": "len-4m-oa3",
+   "familia": "ev-relevancia",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "En un debate sobre el uso de celulares en clases, ¿cuál argumento es relevante?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Las notificaciones interrumpen la atención."
+    },
+    {
+     "id": "B",
+     "texto": "Los celulares vienen en muchos colores."
+    },
+    {
+     "id": "C",
+     "texto": "Quien propone la norma viste mal."
+    },
+    {
+     "id": "D",
+     "texto": "El primer celular pesaba casi un kilo."
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "Es el único que se relaciona con lo que ocurre en clases. Los demás datos pueden ser ciertos, pero no apoyan ninguna postura.",
+   "fuenteMineduc": "Texto del Estudiante Lengua y Literatura 3.º y 4.º medio, edición anterior (MINEDUC), pág. 170"
+  },
+  {
+   "id": "4m-len-oa5-001",
+   "oaId": "len-4m-oa5",
+   "familia": "tesis-delimitada",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "¿Cuál tesis está mejor delimitada para un ensayo de dos páginas?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "La convivencia es importante para todos los seres humanos."
+    },
+    {
+     "id": "B",
+     "texto": "En este ensayo hablaré sobre los recreos y la convivencia."
+    },
+    {
+     "id": "C",
+     "texto": "¿Los recreos influyen en la convivencia de un colegio?"
+    },
+    {
+     "id": "D",
+     "texto": "Los recreos más largos mejoran la convivencia escolar."
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "Una buena tesis afirma algo concreto y discutible. Aquí se sabe qué se defenderá y qué evidencia buscar.",
+   "pistas": [
+    "Una tesis no es un tema ni una pregunta.",
+    "¿Alguien podría estar en desacuerdo?",
+    "Debe caber en dos páginas."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Lengua y Literatura 3.º y 4.º medio 2026 (MINEDUC), págs. 15 y 107"
+  },
+  {
+   "id": "4m-len-oa5-002",
+   "oaId": "len-4m-oa5",
+   "familia": "funcion-parrafo",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Lee: «Es cierto que un recreo más largo reduce el tiempo de clases. Sin embargo, si los estudiantes vuelven más atentos, ese tiempo se aprovecha mejor». ¿Qué función cumple?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Presenta la tesis y define sus conceptos."
+    },
+    {
+     "id": "B",
+     "texto": "Presenta una objeción y responde a ella."
+    },
+    {
+     "id": "C",
+     "texto": "Resume los argumentos y cierra el texto."
+    },
+    {
+     "id": "D",
+     "texto": "Cita una fuente y explica su origen."
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "«Es cierto que» concede un punto. «Sin embargo» inicia la respuesta. Eso es un contraargumento con su refutación.",
+   "pistas": [
+    "Fíjate en «es cierto que» y «sin embargo».",
+    "Hay dos voces: una contraria y otra a favor.",
+    "Primero concede y luego responde."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Lengua y Literatura 3.º y 4.º medio 2026 (MINEDUC), pág. 107"
+  },
+  {
+   "id": "4m-len-oa5-003",
+   "oaId": "len-4m-oa5",
+   "familia": "parafrasis",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Fuente: Rojas (2023) señala: «La lectura diaria amplía el vocabulario infantil». ¿Cuál es una paráfrasis correcta?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Según Rojas (2023), leer cada día enriquece el léxico de los niños."
+    },
+    {
+     "id": "B",
+     "texto": "Leer cada día enriquece el léxico de los niños, algo muy importante."
+    },
+    {
+     "id": "C",
+     "texto": "Según Rojas (2023), la lectura diaria amplía el vocabulario infantil."
+    },
+    {
+     "id": "D",
+     "texto": "Según Rojas (2023), los niños que no leen nunca aprenden a hablar."
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "Una paráfrasis conserva la idea, cambia la forma y reconoce al autor. Faltar a una de las tres cosas es un error.",
+   "pistas": [
+    "Revisa tres cosas: idea, palabras y autor.",
+    "Una opción copia sin comillas.",
+    "Otra exagera lo que dice la fuente."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Lengua y Literatura 3.º y 4.º medio, edición anterior (MINEDUC), pág. 220"
+  },
+  {
+   "id": "4m-len-oa5-004",
+   "oaId": "len-4m-oa5",
+   "familia": "hombre-paja",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "Alguien propone limitar el uso de plásticos desechables. ¿Cuál respuesta es un «hombre de paja»?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "«El límite podría encarecer algunos envases»."
+    },
+    {
+     "id": "B",
+     "texto": "«Habría que exceptuar el uso en hospitales»."
+    },
+    {
+     "id": "C",
+     "texto": "«Quiere que volvamos a vivir en las cavernas»."
+    },
+    {
+     "id": "D",
+     "texto": "«Falta saber cuánto plástico se reduciría»."
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "La respuesta exagera la propuesta hasta volverla ridícula y ataca esa versión falsa, no la idea original.",
+   "pistas": [
+    "Busca la respuesta que deforma la propuesta.",
+    "¿Alguien pidió vivir en cavernas?",
+    "Las otras opciones debaten la idea real."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Lengua y Literatura 3.º y 4.º medio 2026 (MINEDUC), pág. 107"
+  },
+  {
+   "id": "4m-len-oa5-005",
+   "oaId": "len-4m-oa5",
+   "familia": "integrar-cita",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "¿Qué falta en este párrafo? «El ruido afecta el aprendizaje. “Las salas ruidosas reducen la comprensión” (Soto, 2022). Por otra parte, los patios son pequeños».",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Poner entre comillas la cita de Soto."
+    },
+    {
+     "id": "B",
+     "texto": "Explicar cómo la cita apoya la idea."
+    },
+    {
+     "id": "C",
+     "texto": "Indicar quién escribió la frase citada."
+    },
+    {
+     "id": "D",
+     "texto": "Agregar otra cita antes de la de Soto."
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "La cita queda suelta y el texto cambia de tema. Falta una oración propia que la relacione con el argumento.",
+   "pistas": [
+    "La cita tiene comillas, autor y año.",
+    "¿Qué viene justo después?",
+    "Falta la voz de quien escribe."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Lengua y Literatura 3.º y 4.º medio, edición anterior (MINEDUC), pág. 220"
+  },
+  {
+   "id": "4m-len-oa5-006",
+   "oaId": "len-4m-oa5",
+   "familia": "orden-ensayo",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "¿En qué orden conviene presentar un ensayo breve?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Argumentos, conclusión, tema y tesis, objeción y respuesta."
+    },
+    {
+     "id": "B",
+     "texto": "Objeción y respuesta, conclusión, argumentos, tema y tesis."
+    },
+    {
+     "id": "C",
+     "texto": "Conclusión, tema y tesis, objeción y respuesta, argumentos."
+    },
+    {
+     "id": "D",
+     "texto": "Tema y tesis, argumentos, objeción y respuesta, conclusión."
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "La introducción orienta, el desarrollo respalda, la objeción muestra honestidad y la conclusión cierra.",
+   "pistas": [
+    "¿Qué necesita saber primero el lector?",
+    "La conclusión va al final.",
+    "Se responde una objeción cuando la postura ya está clara."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Lengua y Literatura 3.º y 4.º medio 2026 (MINEDUC), pág. 107"
+  },
+  {
+   "id": "4m-len-oa5-007",
+   "oaId": "len-4m-oa5",
+   "familia": "conclusion-error",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Un ensayo defiende el huerto escolar y termina así: «En resumen, el huerto enseña y une. Además, el colegio debería cambiar el uniforme». ¿Qué corregirías?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Quitar la frase «el huerto enseña y une»."
+    },
+    {
+     "id": "B",
+     "texto": "Quitar la idea del uniforme."
+    },
+    {
+     "id": "C",
+     "texto": "Agregar más razones para cambiar el uniforme."
+    },
+    {
+     "id": "D",
+     "texto": "Mover la conclusión al comienzo del ensayo."
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "La conclusión retoma y proyecta lo ya defendido. Un tema nuevo rompe la unidad del texto.",
+   "pistas": [
+    "¿Qué parte no se había tratado?",
+    "La conclusión no abre otro tema.",
+    "Compara cada frase con la tesis."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Lengua y Literatura 3.º y 4.º medio 2026 (MINEDUC), págs. 15 y 107"
+  },
+  {
+   "id": "4m-len-oa5-008",
+   "oaId": "len-4m-oa5",
+   "familia": "argumento-razon",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "Tesis: «La biblioteca del colegio debería abrir los sábados». ¿Cuál es el argumento más sólido?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "La biblioteca debería abrir más, porque hace falta que esté abierta."
+    },
+    {
+     "id": "B",
+     "texto": "Los sábados son días muy agradables para casi todas las personas."
+    },
+    {
+     "id": "C",
+     "texto": "Todos los colegios buenos del mundo abren su biblioteca el sábado."
+    },
+    {
+     "id": "D",
+     "texto": "El 40 % de los estudiantes dice no tener dónde estudiar en casa."
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "Entrega una necesidad concreta y medible que la medida ayudaría a resolver. Convendría indicar la fuente de la encuesta.",
+   "pistas": [
+    "Descarta el que repite la tesis.",
+    "¿Cuál muestra una necesidad real?",
+    "Busca un dato que se conecte con abrir el sábado."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Lengua y Literatura 3.º y 4.º medio 2026 (MINEDUC), pág. 107"
+  },
+  {
+   "id": "4m-len-oa5-009",
+   "oaId": "len-4m-oa5",
+   "familia": "revision-coherencia",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "¿Qué conector completa mejor la idea? «La encuesta fue respondida por solo diez personas; ____, sus resultados deben tomarse con cautela».",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "sin embargo"
+    },
+    {
+     "id": "B",
+     "texto": "por ejemplo"
+    },
+    {
+     "id": "C",
+     "texto": "por lo tanto"
+    },
+    {
+     "id": "D",
+     "texto": "a pesar de ello"
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "Que respondieran pocas personas es la razón de la cautela. «Por lo tanto» señala esa consecuencia.",
+   "pistas": [
+    "¿La segunda parte se opone o se deriva?",
+    "Prueba con «por eso».",
+    "Busca un conector de consecuencia."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Lengua y Literatura 3.º y 4.º medio 2026 (MINEDUC), pág. 107"
+  },
+  {
+   "id": "4m-len-oa5-010",
+   "oaId": "len-4m-oa5",
+   "familia": "fuente-confiable",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "Escribes un ensayo sobre migración en Chile. ¿Qué fuente conviene citar para una cifra?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Un informe del Instituto Nacional de Estadísticas."
+    },
+    {
+     "id": "B",
+     "texto": "Un comentario muy compartido en una red social."
+    },
+    {
+     "id": "C",
+     "texto": "Un blog sin autor ni fecha de publicación."
+    },
+    {
+     "id": "D",
+     "texto": "La respuesta de un chat que no indica su fuente."
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "Una institución reconocida publica sus métodos y fechas. Eso permite comprobar el dato y citarlo bien.",
+   "pistas": [
+    "¿Quién responde por la cifra?",
+    "Debe tener autor, fecha y método.",
+    "Piensa en una institución reconocida."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Lengua y Literatura 3.º y 4.º medio 2026 (MINEDUC), págs. 15 y 107"
+  },
+  {
+   "id": "4m-len-oa5-e001",
+   "oaId": "len-4m-oa5",
+   "familia": "ev-tesis",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "¿Cuál oración sirve como tesis de un ensayo?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Las noticias falsas en los colegios de Chile."
+    },
+    {
+     "id": "B",
+     "texto": "¿Qué es una noticia falsa y quién la crea?"
+    },
+    {
+     "id": "C",
+     "texto": "El colegio debe enseñar a verificar noticias."
+    },
+    {
+     "id": "D",
+     "texto": "Las noticias se publican todos los días."
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "Toma una posición que se puede discutir y respaldar. Las otras son un tema, una pregunta y un hecho evidente.",
+   "fuenteMineduc": "Texto del Estudiante Lengua y Literatura 3.º y 4.º medio 2026 (MINEDUC), págs. 15 y 107"
+  },
+  {
+   "id": "4m-len-oa5-e002",
+   "oaId": "len-4m-oa5",
+   "familia": "ev-plagio",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "Usas la idea de una investigadora, pero la escribes con tus palabras. ¿Qué corresponde hacer?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Nombrar a la investigadora y el año."
+    },
+    {
+     "id": "B",
+     "texto": "Nada, porque cambiaste las palabras."
+    },
+    {
+     "id": "C",
+     "texto": "Poner comillas en todo el párrafo."
+    },
+    {
+     "id": "D",
+     "texto": "Decir solo «según un estudio»."
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "La idea sigue siendo suya. Las comillas se usan para palabras textuales, y «un estudio» no permite encontrar la fuente.",
+   "fuenteMineduc": "Texto del Estudiante Lengua y Literatura 3.º y 4.º medio, edición anterior (MINEDUC), pág. 220"
+  },
+  {
+   "id": "4m-len-oa5-e003",
+   "oaId": "len-4m-oa5",
+   "familia": "ev-contraargumento",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "Tesis: «Conviene usar uniforme». ¿Cuál es la forma más honesta de tratar una objeción?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Decir que quienes se oponen solo quieren desordenar el colegio."
+    },
+    {
+     "id": "B",
+     "texto": "Omitir las objeciones para que la tesis se vea más fuerte."
+    },
+    {
+     "id": "C",
+     "texto": "Mencionar que hay objeciones, sin explicar cuáles son ellas."
+    },
+    {
+     "id": "D",
+     "texto": "Reconocer que limita la expresión personal y responder a eso."
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "Un buen ensayo toma la objeción real, la expone con justicia y da razones para mantener la postura.",
+   "fuenteMineduc": "Texto del Estudiante Lengua y Literatura 3.º y 4.º medio 2026 (MINEDUC), pág. 107"
+  }
+ ],
+ "prerrequisitos": [
+  {
+   "leccion": "len-4m-oa1",
+   "requiere": [
+    "len-3m-oa1",
+    "len-2m-oa8"
+   ],
+   "motivo": "Compara dos obras a partir de interpretaciones ya fundamentadas."
+  },
+  {
+   "leccion": "len-4m-oa3",
+   "requiere": [
+    "len-3m-oa3",
+    "len-2m-oa9"
+   ],
+   "motivo": "Aplica los criterios de evaluación sobre la lectura crítica y las falacias."
+  },
+  {
+   "leccion": "len-4m-oa5",
+   "requiere": [
+    "len-3m-oa6",
+    "len-2m-oa14"
+   ],
+   "motivo": "Escribe ensayos a partir de textos cohesionados y argumentos con respaldo."
+  }
+ ],
+ "errores": [
+  {
+   "pregunta": "4m-len-oa1-001",
+   "alternativas": {
+    "A": "Se puede contar, pero no ayuda a interpretar el tema.",
+    "B": "Se refiere a una sola obra y no conecta los textos.",
+    "D": "Es un resumen de una obra, no un criterio de comparación."
+   }
+  },
+  {
+   "pregunta": "4m-len-oa1-002",
+   "alternativas": {
+    "B": "Interpreta una sola obra. Falta relacionarla con la otra.",
+    "C": "Son datos comprobables, no una interpretación que haya que defender.",
+    "D": "Es un juicio de gusto y no explica cómo se trata el tema."
+   }
+  },
+  {
+   "pregunta": "4m-len-oa1-003",
+   "alternativas": {
+    "A": "Ambos hablan de migrantes. Nada en el segundo sugiere turismo.",
+    "B": "Es al revés: «crucé» y «dejé» son primera persona.",
+    "C": "Ninguno declara una posición. El segundo muestra indiferencia sin comentarla."
+   }
+  },
+  {
+   "pregunta": "4m-len-oa1-004",
+   "alternativas": {
+    "A": "No menciona ni al narrador ni al autor.",
+    "C": "No cita la obra: hace un comentario propio.",
+    "D": "Solo habla de una obra."
+   }
+  },
+  {
+   "pregunta": "4m-len-oa1-005",
+   "alternativas": {
+    "B": "Es la época en que se escribió. Entonces no había celulares.",
+    "C": "Los hechos narrados no cambian. Cambia desde dónde se leen.",
+    "D": "Que sea distópica influye, pero no explica la relación con los celulares."
+   }
+  },
+  {
+   "pregunta": "4m-len-oa1-006",
+   "alternativas": {
+    "A": "Tu reacción es válida, pero hay que mostrar qué parte del texto la provoca.",
+    "B": "Falta evidencia del segundo. La comparación queda coja.",
+    "D": "Que sea una opinión común no la demuestra."
+   }
+  },
+  {
+   "pregunta": "4m-len-oa1-007",
+   "alternativas": {
+    "A": "La brevedad no indica alegría. El hecho narrado es una despedida.",
+    "C": "Los hechos están claros: alguien se fue y otra persona cerró la puerta.",
+    "D": "No hay exageración: hay lo mínimo."
+   }
+  },
+  {
+   "pregunta": "4m-len-oa1-008",
+   "alternativas": {
+    "A": "Tendría más resumen, pero las obras seguirían separadas.",
+    "B": "Mejora una palabra, no la falta de comparación.",
+    "C": "Dejaría de ser una comparación."
+   }
+  },
+  {
+   "pregunta": "4m-len-oa1-009",
+   "alternativas": {
+    "A": "Se queda en la acción. El motivo cambia el sentido.",
+    "C": "Es una diferencia menor que no ayuda a interpretar.",
+    "D": "Reduce a los personajes a una etiqueta y no examina el conflicto."
+   }
+  },
+  {
+   "pregunta": "4m-len-oa1-010",
+   "alternativas": {
+    "A": "La novela es actual. La referencia es simbólica.",
+    "B": "Aludir a una obra no es copiarla: crea un nuevo sentido.",
+    "C": "El nombre no funciona como dato geográfico."
+   }
+  },
+  {
+   "pregunta": "4m-len-oa3-001",
+   "alternativas": {
+    "B": "Sí se menciona. El problema es que hay un solo caso.",
+    "C": "Puede ser cierto que mejoró. Lo que no se prueba es la causa.",
+    "D": "Aunque sea real, un ejemplo no demuestra una regla general."
+   }
+  },
+  {
+   "pregunta": "4m-len-oa3-002",
+   "alternativas": {
+    "A": "Aunque hubiera más datos sobre el auto, seguirían sin decir nada de la ciclovía.",
+    "B": "El dato del auto podría ser verdadero. Aun así, no se relaciona con la propuesta.",
+    "C": "No hay un problema ortográfico, y no es un criterio para evaluar argumentos."
+   }
+  },
+  {
+   "pregunta": "4m-len-oa3-003",
+   "alternativas": {
+    "A": "La cifra se relaciona con el tema. El problema es su origen.",
+    "C": "Es un porcentaje alto. Lo que falta es saber de dónde sale.",
+    "D": "Un número sin fuente puede ser inventado o estar mal medido."
+   }
+  },
+  {
+   "pregunta": "4m-len-oa3-004",
+   "alternativas": {
+    "B": "Se puede comprobar en un registro: es un hecho.",
+    "C": "Se comprueba contando: es un hecho.",
+    "D": "Se comprueba con el presupuesto: es un hecho."
+   }
+  },
+  {
+   "pregunta": "4m-len-oa3-005",
+   "alternativas": {
+    "A": "El hecho es el mismo: personas reunidas por el precio del agua.",
+    "B": "Ninguno agrega cifras. Cambia la forma de nombrar.",
+    "D": "Ningún titular menciona una fuente."
+   }
+  },
+  {
+   "pregunta": "4m-len-oa3-006",
+   "alternativas": {
+    "A": "Se puede orientar al lector con datos verdaderos pero incompletos.",
+    "C": "Son varias, pero todas comparten la misma posición.",
+    "D": "Eso es un prejuicio. El problema es la selección de voces."
+   }
+  },
+  {
+   "pregunta": "4m-len-oa3-007",
+   "alternativas": {
+    "A": "Que llame la atención no la hace más confiable.",
+    "B": "Un promedio de datos dudosos no es más verdadero.",
+    "C": "La diferencia es una oportunidad para investigar."
+   }
+  },
+  {
+   "pregunta": "4m-len-oa3-008",
+   "alternativas": {
+    "A": "Para eso usaría «yo». Aquí se incluye en un grupo mayor.",
+    "C": "No entrega ningún dato: afirma que «todos» lo saben.",
+    "D": "«Todos sabemos» busca cerrar la discusión."
+   }
+  },
+  {
+   "pregunta": "4m-len-oa3-009",
+   "alternativas": {
+    "A": "Es relevante, pero un solo caso no es suficiente.",
+    "B": "La fuente es confiable, pero el tema no apoya la tesis.",
+    "C": "Se relaciona con el tema, pero no se puede verificar."
+   }
+  },
+  {
+   "pregunta": "4m-len-oa3-010",
+   "alternativas": {
+    "A": "Parece informar, pero todo conduce a un producto.",
+    "B": "No cuenta una historia.",
+    "D": "Al contrario: es publicidad con forma de nota."
+   }
+  },
+  {
+   "pregunta": "4m-len-oa5-001",
+   "alternativas": {
+    "A": "Es demasiado amplia y casi nadie la discutiría.",
+    "B": "Anuncia un tema, pero no toma posición.",
+    "C": "Es una pregunta. La tesis debe ser la respuesta."
+   }
+  },
+  {
+   "pregunta": "4m-len-oa5-002",
+   "alternativas": {
+    "A": "No define conceptos: reconoce un punto contrario y lo discute.",
+    "C": "No recoge lo anterior: desarrolla una idea nueva.",
+    "D": "No aparece ninguna fuente."
+   }
+  },
+  {
+   "pregunta": "4m-len-oa5-003",
+   "alternativas": {
+    "B": "Usa palabras propias, pero no atribuye la idea a Rojas.",
+    "C": "Copia las palabras exactas sin comillas.",
+    "D": "Cambia el sentido: la fuente no dice eso."
+   }
+  },
+  {
+   "pregunta": "4m-len-oa5-004",
+   "alternativas": {
+    "A": "Es una objeción real que se puede debatir.",
+    "B": "Propone un matiz sin deformar la idea.",
+    "D": "Pide evidencia, algo legítimo en un debate."
+   }
+  },
+  {
+   "pregunta": "4m-len-oa5-005",
+   "alternativas": {
+    "A": "Las comillas ya están.",
+    "C": "El autor y el año aparecen entre paréntesis.",
+    "D": "Más citas sin comentario repetirían el problema."
+   }
+  },
+  {
+   "pregunta": "4m-len-oa5-006",
+   "alternativas": {
+    "A": "El lector no sabría qué se defiende hasta muy tarde.",
+    "B": "Responde a una objeción antes de presentar la postura.",
+    "C": "Cierra antes de haber argumentado."
+   }
+  },
+  {
+   "pregunta": "4m-len-oa5-007",
+   "alternativas": {
+    "A": "Es justo la síntesis que la conclusión necesita.",
+    "C": "Alejaría aún más el cierre del tema.",
+    "D": "El lugar está bien. El problema es el tema nuevo."
+   }
+  },
+  {
+   "pregunta": "4m-len-oa5-008",
+   "alternativas": {
+    "A": "Repite la tesis con otras palabras: es circular.",
+    "B": "No explica por qué debería abrir la biblioteca.",
+    "C": "Generaliza sin prueba, y lo que hagan otros no basta."
+   }
+  },
+  {
+   "pregunta": "4m-len-oa5-009",
+   "alternativas": {
+    "A": "Indica oposición. Aquí la segunda parte es consecuencia de la primera.",
+    "B": "Anuncia un caso, no una consecuencia.",
+    "D": "Indica que algo ocurre contra lo esperado."
+   }
+  },
+  {
+   "pregunta": "4m-len-oa5-010",
+   "alternativas": {
+    "B": "Que se comparta mucho no garantiza que sea verdadero.",
+    "C": "No se puede saber quién lo escribió ni si está vigente.",
+    "D": "Sin una fuente original, no puedes comprobar la cifra."
+   }
+  },
+  {
+   "pregunta": "len-4m-oa1-p1",
+   "alternativas": {
+    "b": "Reconocer diferencias de época no impide hallar conflictos humanos comunes.",
+    "c": "El contexto no define la extensión de los capítulos."
+   }
+  },
+  {
+   "pregunta": "len-4m-oa1-p2",
+   "alternativas": {
+    "b": "«Por consiguiente» indica consecuencia, no contraste.",
+    "c": "«Del mismo modo» une semejanzas, y aquí los tonos se oponen."
+   }
+  },
+  {
+   "pregunta": "len-4m-oa1-c1",
+   "alternativas": {
+    "b": "La sintaxis estudia cómo se ordenan las palabras en la oración.",
+    "c": "La métrica estudia la medida de los versos."
+   }
+  },
+  {
+   "pregunta": "len-4m-oa1-c2",
+   "alternativas": {
+    "b": "Es una impresión general, sin evidencia del texto.",
+    "c": "Contar versos no explica cómo se trata el exilio."
+   }
+  },
+  {
+   "pregunta": "len-4m-oa1-c3",
+   "alternativas": {
+    "b": "Es un dato sobre una sola obra.",
+    "c": "Habla del autor, no de la relación entre las obras."
+   }
+  },
+  {
+   "pregunta": "len-4m-oa3-p1",
+   "alternativas": {
+    "b": "El problema no es la cantidad de datos: la vestimenta no se relaciona con el tema.",
+    "c": "No se discute una referencia bibliográfica."
+   }
+  },
+  {
+   "pregunta": "len-4m-oa3-p2",
+   "alternativas": {
+    "b": "Una cifra con su fuente ayuda a comprobar, no delata un sesgo.",
+    "c": "Una definición neutral evita la carga valorativa."
+   }
+  },
+  {
+   "pregunta": "len-4m-oa3-c1",
+   "alternativas": {
+    "b": "Los estudios revisados por especialistas aumentan la confianza.",
+    "c": "Una metodología pública permite verificar."
+   }
+  },
+  {
+   "pregunta": "len-4m-oa3-c2",
+   "alternativas": {
+    "b": "El titular más llamativo no es el más confiable.",
+    "c": "Contrastar ayuda a formar una opinión con fundamento."
+   }
+  },
+  {
+   "pregunta": "len-4m-oa3-c3",
+   "alternativas": {
+    "b": "La calidad de la evidencia no depende de la portada.",
+    "c": "Datos claros y pertinentes reducen la ambigüedad."
+   }
+  },
+  {
+   "pregunta": "len-4m-oa5-p1",
+   "alternativas": {
+    "b": "También se cita la paráfrasis: la idea sigue siendo ajena.",
+    "c": "La fama del autor no cambia la obligación de citar."
+   }
+  },
+  {
+   "pregunta": "len-4m-oa5-p2",
+   "alternativas": {
+    "b": "Retomar la tesis es justo lo que se espera en el cierre.",
+    "c": "Una proyección coherente es un buen final."
+   }
+  },
+  {
+   "pregunta": "len-4m-oa5-c1",
+   "alternativas": {
+    "b": "Eso es lo contrario: tomar en serio la mejor objeción.",
+    "c": "Usar datos oficiales no deforma la postura ajena."
+   }
+  },
+  {
+   "pregunta": "len-4m-oa5-c2",
+   "alternativas": {
+    "b": "Una cita sin explicar no muestra qué demuestra.",
+    "c": "Lo que va entre comillas debe ser exacto."
+   }
+  },
+  {
+   "pregunta": "len-4m-oa5-c3",
+   "alternativas": {
+    "b": "Una pregunta precisa orienta al lector.",
+    "c": "Definir un concepto central ayuda a delimitar."
+   }
+  }
+ ],
+ "explicaciones": [
+  {
+   "modulo": 1,
+   "pregunta": "Elige dos historias que conozcas, de libros, series o películas, que traten un mismo tema. Explica con tus palabras qué comparten, en qué se diferencian y qué escena de cada una lo demuestra.",
+   "pauta": [
+    "Nombra un tema común y no solo un parecido superficial.",
+    "Compara con un mismo criterio, como el conflicto o quién cuenta la historia.",
+    "Da una evidencia concreta de cada historia.",
+    "Cierra con una idea que reúna semejanza y diferencia."
+   ]
+  },
+  {
+   "modulo": 2,
+   "pregunta": "Alguien dice: «En un ensayo basta con dar tu opinión y agregar muchas citas». Explica con tus palabras por qué no basta y qué debería tener un buen ensayo.",
+   "pauta": [
+    "Distingue una opinión suelta de una tesis respaldada con argumentos.",
+    "Explica que las citas deben comentarse y atribuirse.",
+    "Menciona una objeción tratada con honestidad.",
+    "Describe un cierre que sintetice sin abrir otro tema."
+   ]
+  }
+ ]
+}
