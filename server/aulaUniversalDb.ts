@@ -127,6 +127,13 @@ function extraerNumeroOa(codigo: string | undefined): number {
   return m ? Number(m[1]) : 999;
 }
 
+type OrdenLeccion = { modulo?: string; codigo?: string; sortOrder: number };
+/** Orden de las lecciones en el Aula: módulo, orden cargado y número de OA. */
+export const compararLecciones = (a: OrdenLeccion, b: OrdenLeccion): number =>
+  extraerNumeroModulo(a.modulo) - extraerNumeroModulo(b.modulo)
+  || a.sortOrder - b.sortOrder
+  || extraerNumeroOa(a.codigo) - extraerNumeroOa(b.codigo);
+
 export async function obtenerLeccionesAulaDesdeDb(
   db: LibSQLDatabase<typeof schema>,
   opts: { levelSubjectId?: string } = {},
@@ -139,12 +146,7 @@ export async function obtenerLeccionesAulaDesdeDb(
     sortOrder: r.sortOrder ?? 0,
     leccion: normalizarPuertasPublicas(JSON.parse(r.payloadJson) as LeccionUniversalPublica),
   }));
-  items.sort((a, b) => {
-    const modDiff = extraerNumeroModulo(a.leccion.modulo) - extraerNumeroModulo(b.leccion.modulo);
-    if (modDiff !== 0) return modDiff;
-    if (a.sortOrder !== b.sortOrder) return a.sortOrder - b.sortOrder;
-    return extraerNumeroOa(a.leccion.codigo) - extraerNumeroOa(b.leccion.codigo);
-  });
+  items.sort((a, b) => compararLecciones({ ...a.leccion, sortOrder: a.sortOrder }, { ...b.leccion, sortOrder: b.sortOrder }));
   return items.map((x) => x.leccion);
 }
 

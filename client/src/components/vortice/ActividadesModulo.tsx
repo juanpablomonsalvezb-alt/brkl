@@ -572,7 +572,7 @@ export default function ActividadesModulo({ paquete: paqueteInicial, terminados,
         <div className="vx-act-footer">
           <p>¿Listo para evaluar este módulo?</p>
           <button type="button" className="vx-act-btn-cta" onClick={abrirPrueba}>
-            Ir a Prueba final Módulo {paquete.modulo} (≥ 70 %)
+            Ir a Prueba final Módulo {paquete.modulo}
           </button>
         </div>
       </div>

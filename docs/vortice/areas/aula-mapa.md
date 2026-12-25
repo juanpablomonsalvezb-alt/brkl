@@ -18,3 +18,12 @@ El publicador actualiza los videos, el podcast y las infografías de cada conten
 - Repaso de hoy: cinco respuestas al día, marcadas por `client_submission_id` `repaso-hoy-<día>-<pregunta>`. Máximo tres errores si hay otros temas; lo estudiado hoy espera a mañana. Lo dominado y vencido se registra como `retencion`.
 - Diagnóstico que retrocede: sin sesión; el servidor rehace el camino con las respuestas recibidas. No se guarda ni cambia el mapa.
 - Las notas de error solo se devuelven junto a una respuesta ya corregida como incorrecta, y nunca en la prueba final.
+
+## Candado de módulos y prueba final (2026-12-25)
+- Un módulo está abierto si es el primero, si está aprobado o si el anterior lo está. Lo decide `server/modulosDesbloqueo.ts`; la pantalla solo lo muestra.
+- En un módulo cerrado, leer, practicar, comprobar, guardar progreso y autonomía responden 403. El catálogo lo lista sin contenido (`ocultarContenido`). Administración no tiene módulos cerrados ni límite diario.
+- Repaso, mapa, ensayos, juegos y diagnóstico de bases no usan el candado: sugieren, no bloquean.
+- `module_exam_attempts` es de solo inserción: un intento por estudiante, módulo y día de Chile. La restricción única resuelve envíos simultáneos. Un envío incompleto no gasta el intento.
+- La aprobación guarda las lecciones evaluadas, no la posición: pertenece al módulo actual que reúne más de ellas. Insertar, reordenar o renombrar módulos no la corre. Cambiar los `oa_id` sí la pierde.
+- Umbral: 70 %, o 50 % con perfil neurodivergente (`UMBRAL_PRUEBA_MODULO`). El resultado informa temas por repasar, nunca qué pregunta falló.
+- Pendiente: `module_games` y `module_explanations` siguen guardando el número del módulo.
