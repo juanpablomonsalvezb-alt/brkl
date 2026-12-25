@@ -114,6 +114,8 @@ async function leerTemario(c: Lector, curso: string, asignatura: string): Promis
           WHERE ls.level_id = ? AND s.slug = ? ORDER BY ul.sort_order`,
     args: [curso, asignatura],
   });
+  // En producción, Ciencias para la Ciudadanía de 3.º y 4.º medio está guardada como «ciencias-naturales».
+  if (!rows.length && asignatura === "ciencias-para-la-ciudadania") return leerTemario(c, curso, "ciencias-naturales");
   if (!rows.length) return null;
   const esAjena = (r: (typeof rows)[number]) => r.domain_id != null && String(r.domain_id) !== dominioId;
   const pub = await versionPublicada(c as Client, dominioId);

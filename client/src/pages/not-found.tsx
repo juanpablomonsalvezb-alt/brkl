@@ -23,7 +23,7 @@ export default function NotFound() {
           Esta página no existe
         </h1>
         <p className="text-gray-600 mb-8">
-          El enlace puede estar roto o la página se movió. Volvé al inicio para
+          El enlace puede estar roto o la página se movió. Vuelve al inicio para
           encontrar lo que buscabas.
         </p>
         <Link

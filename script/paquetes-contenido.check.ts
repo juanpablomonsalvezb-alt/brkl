@@ -16,6 +16,8 @@ const { db, client } = await import("../server/db");
 const { aplicarMigracionesUnificadas } = await import("../server/migrarTodo");
 const { cargarPreguntas, activarMapa, estadoContenido } = await import("../server/contenido");
 
+// Ciencias para la Ciudadanía se guarda en producción con el identificador de Ciencias Naturales.
+const enBase = (slug: string) => slug === "ciencias-para-la-ciudadania" ? "ciencias-naturales" : slug;
 type Asignaturas = readonly { slug: string; nombre: string; lecciones: unknown[] }[];
 const CURSOS: [string, Asignaturas, (c: typeof client) => Promise<unknown>][] = [];
 {
@@ -40,11 +42,11 @@ try {
   await aplicarMigracionesUnificadas(client);
   await db.insert(S.users).values({ id: "adm", email: "adm@test.cl" });
   await db.insert(S.userProfiles).values({ userId: "adm", role: "admin" });
-  const slugs = new Map(CURSOS.flatMap(([, asignaturas]) => asignaturas.map((a) => [a.slug, a.nombre] as const)));
+  const slugs = new Map(CURSOS.flatMap(([, asignaturas]) => asignaturas.map((a) => [enBase(a.slug), a.nombre] as const)));
   await db.insert(S.subjects).values([...slugs].map(([slug, name]) => ({ id: slug, slug, name })));
   for (const [i, [curso, asignaturas, sembrar]] of CURSOS.entries()) {
     await db.insert(S.levels).values({ id: curso, name: curso, programType: "menores", sortOrder: i + 1 });
-    await db.insert(S.levelSubjects).values(asignaturas.map((a) => ({ id: `${curso}-${a.slug}`, levelId: curso, subjectId: a.slug })));
+    await db.insert(S.levelSubjects).values(asignaturas.map((a) => ({ id: `${curso}-${a.slug}`, levelId: curso, subjectId: enBase(a.slug) })));
     await sembrar(client);
   }
 
@@ -84,7 +86,7 @@ try {
       const parte = claves.filter((c) => c === letra).length / claves.length;
       assert.ok(parte >= 0.1 && parte <= 0.4, `${archivo}: la clave ${letra} aparece en ${Math.trunc(parte * 100)} %`);
     }
-    const fila = (await estadoContenido(client)).find((a) => a.curso === p.curso && a.asignatura === p.asignatura);
+    const fila = (await estadoContenido(client)).find((a) => a.curso === p.curso && a.asignatura === enBase(p.asignatura));
     assert.ok(fila && fila.conDiez === fila.lecciones, `${archivo}: ${fila?.conDiez} de ${fila?.lecciones} lecciones con 10 preguntas`);
     paquetes++; preguntas += p.preguntas.length;
   }
