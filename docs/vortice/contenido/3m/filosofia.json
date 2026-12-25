@@ -1,0 +1,2275 @@
+{
+ "curso": "3m",
+ "asignatura": "filosofia",
+ "preguntas": [
+  {
+   "id": "3m-fil-oa1-001",
+   "oaId": "fil-3m-oa1",
+   "familia": "asombro",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "Una niña mira el cielo y pregunta: «¿Por qué hay algo y no nada?». ¿Qué actitud muestra?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Dogmatismo: repite una respuesta que no discute."
+    },
+    {
+     "id": "B",
+     "texto": "Indiferencia: el tema le resulta poco importante."
+    },
+    {
+     "id": "C",
+     "texto": "Asombro: ve lo cotidiano como un problema."
+    },
+    {
+     "id": "D",
+     "texto": "Memorización: recuerda un dato aprendido en clases."
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "El asombro interrumpe la costumbre y convierte lo habitual en pregunta. Platón y Aristóteles lo sitúan al inicio del filosofar.",
+   "pistas": [
+    "¿Está dando una respuesta o abriendo una pregunta?",
+    "Piensa en qué ocurre cuando algo común nos sorprende.",
+    "Aristóteles lo llamaba admiración."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Filosofía 3.º medio (MINEDUC, 2026), pág. 12"
+  },
+  {
+   "id": "3m-fil-oa1-002",
+   "oaId": "fil-3m-oa1",
+   "familia": "pregunta-filosofica",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "¿Cuál de estas preguntas es filosófica?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "¿Es justo desobedecer una ley injusta?"
+    },
+    {
+     "id": "B",
+     "texto": "¿Cuántos artículos tiene esa ley?"
+    },
+    {
+     "id": "C",
+     "texto": "¿Quién firmó la ley y en qué fecha?"
+    },
+    {
+     "id": "D",
+     "texto": "¿Cuánto cuesta la multa por no cumplirla?"
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "Una pregunta filosófica examina conceptos y razones, como la justicia. No se cierra con un solo dato.",
+   "pistas": [
+    "Descarta las que se responden buscando un dato.",
+    "¿Cuál obliga a discutir un concepto?",
+    "Fíjate en la palabra «justo»."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Filosofía 3.º medio (MINEDUC, 2026), págs. 10 y 11"
+  },
+  {
+   "id": "3m-fil-oa1-003",
+   "oaId": "fil-3m-oa1",
+   "familia": "docta-ignorancia",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "¿Qué enseña la actitud socrática de reconocer la propia ignorancia?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Que es inútil estudiar, porque nada se puede saber."
+    },
+    {
+     "id": "B",
+     "texto": "Que las personas expertas nunca se equivocan."
+    },
+    {
+     "id": "C",
+     "texto": "Que conviene ocultar las dudas ante los demás."
+    },
+    {
+     "id": "D",
+     "texto": "Que admitir lo que no sé me permite buscar."
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "Quien cree saberlo todo no pregunta. La conciencia de los propios límites abre el camino del conocimiento.",
+   "pistas": [
+    "¿Quién aprende más: quien pregunta o quien cree saber?",
+    "No confundas límite con renuncia.",
+    "Busca la opción que lleva a investigar."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Filosofía 3.º medio (MINEDUC, 2026), pág. 10"
+  },
+  {
+   "id": "3m-fil-oa1-004",
+   "oaId": "fil-3m-oa1",
+   "familia": "mito-logos",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "¿Qué caracteriza el paso del mito al logos?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "La desaparición inmediata de todos los relatos míticos"
+    },
+    {
+     "id": "B",
+     "texto": "La búsqueda de explicaciones racionales sobre el mundo"
+    },
+    {
+     "id": "C",
+     "texto": "La prohibición de preguntarse por el origen del universo"
+    },
+    {
+     "id": "D",
+     "texto": "El reemplazo de la razón por historias de dioses"
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "Los primeros filósofos griegos buscaron principios en la naturaleza y dieron razones que podían discutirse.",
+   "pistas": [
+    "«Logos» se relaciona con razón.",
+    "Fue una transformación gradual.",
+    "¿Qué tipo de explicación aparece?"
+   ],
+   "fuenteMineduc": "Texto del Estudiante Filosofía 3.º medio (MINEDUC, 2026), pág. 16"
+  },
+  {
+   "id": "3m-fil-oa1-005",
+   "oaId": "fil-3m-oa1",
+   "familia": "arje",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "¿Qué buscaban Tales y Anaxímenes al preguntar por el arjé?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "El principio del que proviene todo"
+    },
+    {
+     "id": "B",
+     "texto": "La mejor forma de gobierno para Atenas"
+    },
+    {
+     "id": "C",
+     "texto": "Las reglas para ganar un debate público"
+    },
+    {
+     "id": "D",
+     "texto": "La fecha exacta en que nació la escritura"
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "El arjé es el principio u origen de todas las cosas. Tales propuso el agua; Anaxímenes, el aire.",
+   "pistas": [
+    "Eran filósofos de la naturaleza.",
+    "Piensa en un origen común.",
+    "Uno propuso el agua y otro, el aire."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Filosofía 3.º medio (MINEDUC, 2026), pág. 18"
+  },
+  {
+   "id": "3m-fil-oa1-006",
+   "oaId": "fil-3m-oa1",
+   "familia": "doxa-episteme",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "«Creo que este remedio sirve porque lo dijo mi vecino». Según Platón, ¿qué tipo de saber expresa?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Episteme, porque proviene de una persona cercana"
+    },
+    {
+     "id": "B",
+     "texto": "Arjé, porque explica el origen de la enfermedad"
+    },
+    {
+     "id": "C",
+     "texto": "Doxa, porque es una opinión sin fundamento"
+    },
+    {
+     "id": "D",
+     "texto": "Mayéutica, porque surge de una conversación"
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "La doxa se apoya en apariencias u opiniones. La episteme exige conocimiento fundamentado.",
+   "pistas": [
+    "¿Qué razón entrega la persona?",
+    "Distingue opinar de saber.",
+    "Una palabra nombra la opinión y otra, el conocimiento."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Filosofía 3.º medio (MINEDUC, 2026), pág. 19"
+  },
+  {
+   "id": "3m-fil-oa1-007",
+   "oaId": "fil-3m-oa1",
+   "familia": "mayeutica",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "En lugar de dar la respuesta, una profesora hace preguntas que ayudan al curso a descubrir contradicciones. ¿Qué método usa?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Silogismo"
+    },
+    {
+     "id": "B",
+     "texto": "Mayéutica"
+    },
+    {
+     "id": "C",
+     "texto": "Fenomenología"
+    },
+    {
+     "id": "D",
+     "texto": "Experimentación"
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "Sócrates usaba preguntas para que la otra persona examinara sus ideas y llegara a nuevas respuestas.",
+   "pistas": [
+    "Es un método asociado a Sócrates.",
+    "Su nombre se relaciona con ayudar a nacer.",
+    "No entrega la respuesta: la hace surgir."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Filosofía 3.º medio (MINEDUC, 2026), pág. 27"
+  },
+  {
+   "id": "3m-fil-oa1-008",
+   "oaId": "fil-3m-oa1",
+   "familia": "ramas",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Un hospital debate si puede usar datos de pacientes sin permiso para salvar vidas. ¿Qué rama de la filosofía estudia mejor este problema?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Estética"
+    },
+    {
+     "id": "B",
+     "texto": "Ontología"
+    },
+    {
+     "id": "C",
+     "texto": "Lógica"
+    },
+    {
+     "id": "D",
+     "texto": "Ética"
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "La pregunta central es qué acción es correcta y qué valores deben guiar la decisión.",
+   "pistas": [
+    "¿Pregunta por lo bello, lo real o lo correcto?",
+    "Hay un conflicto entre bienes.",
+    "Busca la rama que estudia la acción humana."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Filosofía 3.º medio (MINEDUC, 2026), págs. 22 y 23"
+  },
+  {
+   "id": "3m-fil-oa1-009",
+   "oaId": "fil-3m-oa1",
+   "familia": "ruptura-epistemologica",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "Vemos que el Sol «sale» y «se pone». Al aprender que la Tierra gira, cambiamos la explicación. ¿Qué idea de Bachelard ilustra?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "La confianza total en lo que muestran los sentidos"
+    },
+    {
+     "id": "B",
+     "texto": "La ruptura con el conocimiento inmediato"
+    },
+    {
+     "id": "C",
+     "texto": "El rechazo de toda explicación científica"
+    },
+    {
+     "id": "D",
+     "texto": "La repetición de una tradición sin examinarla"
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "El conocimiento científico exige a veces abandonar una idea que parecía evidente.",
+   "pistas": [
+    "Compara lo que ves con lo que ocurre.",
+    "¿Qué pasó con la primera explicación?",
+    "La clave es superar lo evidente."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Filosofía 3.º medio (MINEDUC, 2026), pág. 20"
+  },
+  {
+   "id": "3m-fil-oa1-010",
+   "oaId": "fil-3m-oa1",
+   "familia": "elevar-pregunta",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "¿Cómo se transforma «¿Cuántas horas usas el celular?» en una pregunta filosófica?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "«¿Qué marca de celular se vende más en Chile?»"
+    },
+    {
+     "id": "B",
+     "texto": "«¿Cuánta batería gasta cada aplicación?»"
+    },
+    {
+     "id": "C",
+     "texto": "«¿En qué año apareció el primer celular?»"
+    },
+    {
+     "id": "D",
+     "texto": "«¿Soy libre si una aplicación orienta lo que deseo?»"
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "La nueva pregunta examina un concepto fundamental, la libertad, a partir de una experiencia cotidiana.",
+   "pistas": [
+    "Tres opciones se responden con datos.",
+    "¿Cuál examina un concepto?",
+    "Busca libertad, justicia, verdad o realidad."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Filosofía 3.º medio (MINEDUC, 2026), págs. 10, 11 y 53"
+  },
+  {
+   "id": "3m-fil-oa1-e001",
+   "oaId": "fil-3m-oa1",
+   "familia": "filosofia-cotidiana",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "¿Cuál es el mejor argumento para sostener que la filosofía es útil hoy?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Entrega respuestas definitivas a todo problema personal."
+    },
+    {
+     "id": "B",
+     "texto": "Permite evitar cualquier desacuerdo con otras personas."
+    },
+    {
+     "id": "C",
+     "texto": "Ayuda a examinar ideas que guían nuestras decisiones."
+    },
+    {
+     "id": "D",
+     "texto": "Reemplaza los datos que aportan las ciencias."
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "La filosofía aclara conceptos, examina supuestos y evalúa razones. No elimina el desacuerdo ni sustituye a la ciencia.",
+   "fuenteMineduc": "Texto del Estudiante Filosofía 3.º medio (MINEDUC, 2026), págs. 8 a 13"
+  },
+  {
+   "id": "3m-fil-oa1-e002",
+   "oaId": "fil-3m-oa1",
+   "familia": "critica-autoridad",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "Un estudiante dice: «Es verdad porque lo dijo una persona famosa». ¿Qué respuesta es más filosófica?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "«¿Qué razones apoyan esa afirmación?»"
+    },
+    {
+     "id": "B",
+     "texto": "«Entonces no hace falta seguir pensando»."
+    },
+    {
+     "id": "C",
+     "texto": "«Es falso, porque la dijo alguien famoso»."
+    },
+    {
+     "id": "D",
+     "texto": "«Cada cual cree lo que quiere y listo»."
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "Examinar razones evita aceptar o rechazar una idea solo por quien la dice.",
+   "fuenteMineduc": "Texto del Estudiante Filosofía 3.º medio (MINEDUC, 2026), págs. 19 y 21"
+  },
+  {
+   "id": "3m-fil-oa1-e003",
+   "oaId": "fil-3m-oa1",
+   "familia": "relato-cosmogonico",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "¿Cómo conviene leer un relato de creación de un pueblo originario desde la filosofía?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Como un error sin ningún significado para el presente"
+    },
+    {
+     "id": "B",
+     "texto": "Como un informe científico con mediciones exactas"
+    },
+    {
+     "id": "C",
+     "texto": "Como una forma de pensar el origen y la vida en común"
+    },
+    {
+     "id": "D",
+     "texto": "Como una copia de los relatos de los filósofos griegos"
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "Los relatos cosmogónicos expresan preguntas por el origen y orientan la relación con la naturaleza y los demás.",
+   "fuenteMineduc": "Texto del Estudiante Filosofía 3.º medio (MINEDUC, 2026), pág. 17"
+  },
+  {
+   "id": "3m-fil-oa3-001",
+   "oaId": "fil-3m-oa3",
+   "familia": "ontologia",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "¿Cuál es una pregunta ontológica?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "¿Existen los números de la misma forma que las piedras?"
+    },
+    {
+     "id": "B",
+     "texto": "¿Cuál es la manera más rápida de sumar estos números?"
+    },
+    {
+     "id": "C",
+     "texto": "¿Es correcto mentir para proteger a un amigo?"
+    },
+    {
+     "id": "D",
+     "texto": "¿Es bella esta escultura hecha de piedra?"
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "La ontología indaga qué existe y de qué modo. Los números y las piedras parecen existir de maneras distintas.",
+   "pistas": [
+    "Busca una pregunta sobre la existencia.",
+    "Descarta la moral y la del arte.",
+    "Fíjate en el verbo «existir»."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Filosofía 3.º medio (MINEDUC, 2026), págs. 22 y 36"
+  },
+  {
+   "id": "3m-fil-oa3-002",
+   "oaId": "fil-3m-oa3",
+   "familia": "heraclito-parmenides",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "«Nada permanece: todo fluye». ¿A quién se opone principalmente esta idea?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "A Heráclito, que compara la realidad con un río"
+    },
+    {
+     "id": "B",
+     "texto": "A Sócrates, que hace preguntas para examinar ideas"
+    },
+    {
+     "id": "C",
+     "texto": "A Tales, que propone el agua como principio"
+    },
+    {
+     "id": "D",
+     "texto": "A Parménides, que afirma que el ser no cambia"
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "Heráclito destaca el devenir. Para Parménides, el ser es uno e inmutable, y el cambio es apariencia.",
+   "pistas": [
+    "¿Quién afirma que todo cambia?",
+    "Busca al que defiende lo contrario.",
+    "El opositor sostiene la permanencia."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Filosofía 3.º medio (MINEDUC, 2026), págs. 44 y 56"
+  },
+  {
+   "id": "3m-fil-oa3-003",
+   "oaId": "fil-3m-oa3",
+   "familia": "caverna-sombras",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "En la alegoría de la caverna, ¿qué representan las sombras?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Las ideas perfectas del mundo inteligible"
+    },
+    {
+     "id": "B",
+     "texto": "Apariencias que se confunden con la realidad"
+    },
+    {
+     "id": "C",
+     "texto": "El Sol que ilumina todo lo que existe"
+    },
+    {
+     "id": "D",
+     "texto": "Las cadenas que atan a los prisioneros"
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "Los prisioneros solo han visto sombras y las toman por lo real. Salir exige esfuerzo y cambio de mirada.",
+   "pistas": [
+    "¿Qué ven los prisioneros durante toda su vida?",
+    "No han visto los objetos que las producen.",
+    "Relaciona sombra con copia."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Filosofía 3.º medio (MINEDUC, 2026), págs. 37 y 38"
+  },
+  {
+   "id": "3m-fil-oa3-004",
+   "oaId": "fil-3m-oa3",
+   "familia": "caverna-hoy",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Una joven conoce un país solo por videos de fiestas y cree que allí todos son felices. ¿Qué relación tiene con la caverna?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Toma una imagen parcial por la realidad completa."
+    },
+    {
+     "id": "B",
+     "texto": "Ya salió de la caverna, porque vio muchos videos."
+    },
+    {
+     "id": "C",
+     "texto": "Demuestra que los videos no tienen relación con lo real."
+    },
+    {
+     "id": "D",
+     "texto": "Conoce la esencia del país mejor que sus habitantes."
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "Las pantallas pueden funcionar como sombras: muestran algo, pero filtrado. Examinarlo permite ampliar la mirada.",
+   "pistas": [
+    "¿Qué parte del país no aparece?",
+    "No todo lo que muestra es falso.",
+    "Compara imagen y totalidad."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Filosofía 3.º medio (MINEDUC, 2026), págs. 37 a 39"
+  },
+  {
+   "id": "3m-fil-oa3-005",
+   "oaId": "fil-3m-oa3",
+   "familia": "acto-potencia",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Una semilla puede llegar a ser un árbol. En términos de Aristóteles, la semilla es árbol:",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "en acto"
+    },
+    {
+     "id": "B",
+     "texto": "en apariencia"
+    },
+    {
+     "id": "C",
+     "texto": "en potencia"
+    },
+    {
+     "id": "D",
+     "texto": "por accidente"
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "Potencia es la capacidad de llegar a ser. Acto es lo que algo ya es. El cambio es el paso de una al otro.",
+   "pistas": [
+    "¿Ya es un árbol?",
+    "Tiene la capacidad de llegar a serlo.",
+    "Piensa en lo posible y lo actual."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Filosofía 3.º medio (MINEDUC, 2026), págs. 44 y 45"
+  },
+  {
+   "id": "3m-fil-oa3-006",
+   "oaId": "fil-3m-oa3",
+   "familia": "platon-aristoteles",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "Dos amigos miran un caballo. Uno dice que su forma perfecta existe aparte; el otro, que está en este caballo. ¿A quiénes se acercan?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "El primero a Aristóteles; el segundo a Platón"
+    },
+    {
+     "id": "B",
+     "texto": "El primero a Platón; el segundo a Aristóteles"
+    },
+    {
+     "id": "C",
+     "texto": "El primero a Sartre; el segundo a Beauvoir"
+    },
+    {
+     "id": "D",
+     "texto": "El primero a Hume; el segundo a Locke"
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "Platón distingue un mundo inteligible. Aristóteles sostiene que la forma se une a la materia en cada cosa.",
+   "pistas": [
+    "¿Quién habla de un mundo de ideas?",
+    "¿Quién une materia y forma?",
+    "Ordena las posturas según el enunciado."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Filosofía 3.º medio (MINEDUC, 2026), págs. 36 a 38 y 45"
+  },
+  {
+   "id": "3m-fil-oa3-007",
+   "oaId": "fil-3m-oa3",
+   "familia": "teseo",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "A una bicicleta le cambian todas las piezas en diez años. ¿Qué postura permite decir que sigue siendo la misma?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Tiene exactamente la misma materia que al comienzo."
+    },
+    {
+     "id": "B",
+     "texto": "Fue comprada en una tienda conocida."
+    },
+    {
+     "id": "C",
+     "texto": "Nadie recuerda cuándo cambió cada pieza."
+    },
+    {
+     "id": "D",
+     "texto": "Conserva su forma y su historia de uso."
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "Si la identidad depende de la materia, ya no es la misma. Si depende de la forma o la continuidad, sí puede serlo.",
+   "pistas": [
+    "Es un caso como el barco de Teseo.",
+    "La materia cambió: ¿qué permaneció?",
+    "Busca un criterio de identidad distinto."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Filosofía 3.º medio (MINEDUC, 2026), pág. 44"
+  },
+  {
+   "id": "3m-fil-oa3-008",
+   "oaId": "fil-3m-oa3",
+   "familia": "existencia-esencia",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "¿Qué quiere decir Sartre con que «la existencia precede a la esencia»?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Nacemos con un propósito fijo que debemos descubrir."
+    },
+    {
+     "id": "B",
+     "texto": "Primero existimos y luego nos definimos al actuar."
+    },
+    {
+     "id": "C",
+     "texto": "Los objetos tienen más libertad que las personas."
+    },
+    {
+     "id": "D",
+     "texto": "Nuestras decisiones no cambian quiénes somos."
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "No hay una naturaleza humana ya escrita. Por eso somos libres y responsables de lo que hacemos de nosotros.",
+   "pistas": [
+    "Ordena: ¿qué viene primero?",
+    "Compara a una persona con una tijera.",
+    "Si nada está fijado, ¿quién decide?"
+   ],
+   "fuenteMineduc": "Texto del Estudiante Filosofía 3.º medio (MINEDUC, 2026), págs. 41 y 51"
+  },
+  {
+   "id": "3m-fil-oa3-009",
+   "oaId": "fil-3m-oa3",
+   "familia": "beauvoir",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "¿Qué cuestiona Simone de Beauvoir al decir que «no se nace mujer: se llega a serlo»?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Que las mujeres tengan derecho a elegir su propia vida"
+    },
+    {
+     "id": "B",
+     "texto": "Que la sociedad influya en cómo se entiende ser mujer"
+    },
+    {
+     "id": "C",
+     "texto": "Que existan diferencias entre unas personas y otras"
+    },
+    {
+     "id": "D",
+     "texto": "Que un destino biológico defina lo que una mujer puede ser"
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "Los roles se construyen en la sociedad. Reconocerlo permite cuestionarlos y elegir.",
+   "pistas": [
+    "Distingue nacer de llegar a ser.",
+    "¿Qué papel tiene la sociedad?",
+    "Busca aquello que ella critica."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Filosofía 3.º medio (MINEDUC, 2026), pág. 35"
+  },
+  {
+   "id": "3m-fil-oa3-010",
+   "oaId": "fil-3m-oa3",
+   "familia": "realidad-virtual",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "Dos personas construyen una amistad en un juego en línea y se acompañan en momentos difíciles. ¿Qué afirmación ontológica es más cuidadosa?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Nada de lo ocurrido existe, porque no hay contacto físico."
+    },
+    {
+     "id": "B",
+     "texto": "El juego y una plaza existen exactamente del mismo modo."
+    },
+    {
+     "id": "C",
+     "texto": "El entorno es virtual, pero el vínculo tiene efectos reales."
+    },
+    {
+     "id": "D",
+     "texto": "Es real solo si el juego costó dinero."
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "Preguntar cómo existe algo permite evitar respuestas simples de sí o no. Hay distintos modos de realidad.",
+   "pistas": [
+    "Separa el entorno y la relación.",
+    "¿Hubo consecuencias en sus vidas?",
+    "Evita los extremos."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Filosofía 3.º medio (MINEDUC, 2026), págs. 36 a 39 y 54"
+  },
+  {
+   "id": "3m-fil-oa3-e001",
+   "oaId": "fil-3m-oa3",
+   "familia": "identidad-personal",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "A los 16 años, Diego tiene otras células, gustos e ideas que a los 4. ¿Qué problema filosófico plantea decir que es «el mismo»?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "La identidad a través del cambio"
+    },
+    {
+     "id": "B",
+     "texto": "El origen de los impuestos"
+    },
+    {
+     "id": "C",
+     "texto": "La validez de un silogismo"
+    },
+    {
+     "id": "D",
+     "texto": "La belleza de una obra de arte"
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "Se busca qué permanece cuando casi todo cambia: el cuerpo, la memoria, la conciencia o la historia.",
+   "fuenteMineduc": "Texto del Estudiante Filosofía 3.º medio (MINEDUC, 2026), pág. 44"
+  },
+  {
+   "id": "3m-fil-oa3-e002",
+   "oaId": "fil-3m-oa3",
+   "familia": "nada-heidegger",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "¿Qué pregunta de Heidegger expresa el asombro ante la existencia?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "¿Cuánto mide el universo observable?"
+    },
+    {
+     "id": "B",
+     "texto": "¿Quién gobernaba Grecia en el siglo V?"
+    },
+    {
+     "id": "C",
+     "texto": "¿Por qué hay ser y no más bien nada?"
+    },
+    {
+     "id": "D",
+     "texto": "¿Qué material resiste más al calor?"
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "La pregunta no busca una medida ni un dato, sino el sentido de que algo exista.",
+   "fuenteMineduc": "Texto del Estudiante Filosofía 3.º medio (MINEDUC, 2026), pág. 43"
+  },
+  {
+   "id": "3m-fil-oa3-e003",
+   "oaId": "fil-3m-oa3",
+   "familia": "libertad-responsabilidad",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "Según el existencialismo de Sartre, ¿qué acompaña siempre a la libertad?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "La responsabilidad por lo que elegimos"
+    },
+    {
+     "id": "B",
+     "texto": "La seguridad de no equivocarnos nunca"
+    },
+    {
+     "id": "C",
+     "texto": "Un destino que decide por nosotros"
+    },
+    {
+     "id": "D",
+     "texto": "La aprobación de las demás personas"
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "Si no hay un destino escrito, cada elección es nuestra y debemos responder por ella.",
+   "fuenteMineduc": "Texto del Estudiante Filosofía 3.º medio (MINEDUC, 2026), págs. 41, 49 y 51"
+  },
+  {
+   "id": "3m-fil-oa4-001",
+   "oaId": "fil-3m-oa4",
+   "familia": "grados-conocimiento",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "¿Qué necesita una creencia verdadera para considerarse conocimiento en sentido tradicional?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Muchos seguidores"
+    },
+    {
+     "id": "B",
+     "texto": "Mucha antigüedad"
+    },
+    {
+     "id": "C",
+     "texto": "Un tono seguro"
+    },
+    {
+     "id": "D",
+     "texto": "Una justificación"
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "La concepción tradicional une creencia, verdad y justificación. Acertar por suerte no basta.",
+   "pistas": [
+    "Piensa en adivinar una respuesta.",
+    "Acertaste: ¿lo sabías?",
+    "Falta una razón que la respalde."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Filosofía 3.º medio (MINEDUC, 2026), pág. 60"
+  },
+  {
+   "id": "3m-fil-oa4-002",
+   "oaId": "fil-3m-oa4",
+   "familia": "tipos-conocimiento",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "Ignacia sabe andar en bicicleta, pero no puede explicar la física del equilibrio. ¿Qué tipo de conocimiento tiene?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Teórico"
+    },
+    {
+     "id": "B",
+     "texto": "Práctico"
+    },
+    {
+     "id": "C",
+     "texto": "Falso"
+    },
+    {
+     "id": "D",
+     "texto": "Innato"
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "Saber hacer es distinto de saber explicar. El conocimiento práctico se muestra en la acción.",
+   "pistas": [
+    "¿Sabe hacer o sabe explicar?",
+    "No necesita una teoría para lograrlo.",
+    "Se aprende con la práctica."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Filosofía 3.º medio (MINEDUC, 2026), pág. 61"
+  },
+  {
+   "id": "3m-fil-oa4-003",
+   "oaId": "fil-3m-oa4",
+   "familia": "empirismo",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "«Sin haber probado una piña, no puedes saber cómo es su sabor». ¿Qué postura refleja?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Empirismo"
+    },
+    {
+     "id": "B",
+     "texto": "Racionalismo"
+    },
+    {
+     "id": "C",
+     "texto": "Dogmatismo"
+    },
+    {
+     "id": "D",
+     "texto": "Existencialismo"
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "Para el empirismo, las ideas sobre el mundo provienen de la experiencia. Locke comparó la mente con un papel en blanco.",
+   "pistas": [
+    "¿De dónde viene ese saber?",
+    "Se necesita probarla.",
+    "Relaciona la palabra con experiencia."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Filosofía 3.º medio (MINEDUC, 2026), pág. 63"
+  },
+  {
+   "id": "3m-fil-oa4-004",
+   "oaId": "fil-3m-oa4",
+   "familia": "racionalismo",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Una persona concluye, sin medir nada, que un triángulo no puede tener dos ángulos rectos. ¿Qué fuente de conocimiento destaca este ejemplo?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "El olfato"
+    },
+    {
+     "id": "B",
+     "texto": "La costumbre"
+    },
+    {
+     "id": "C",
+     "texto": "La razón"
+    },
+    {
+     "id": "D",
+     "texto": "La autoridad"
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "El racionalismo destaca verdades que se alcanzan al pensar, como las de la matemática.",
+   "pistas": [
+    "No midió ni observó triángulos.",
+    "¿Cómo llegó a la conclusión?",
+    "Es la fuente que destaca Descartes."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Filosofía 3.º medio (MINEDUC, 2026), págs. 63 y 69"
+  },
+  {
+   "id": "3m-fil-oa4-005",
+   "oaId": "fil-3m-oa4",
+   "familia": "kant-sintesis",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "¿Cómo se relacionan sentidos y entendimiento según Kant?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Los sentidos engañan siempre y no aportan nada."
+    },
+    {
+     "id": "B",
+     "texto": "Los sentidos aportan datos y el entendimiento los organiza."
+    },
+    {
+     "id": "C",
+     "texto": "El entendimiento copia la realidad sin intervenir."
+    },
+    {
+     "id": "D",
+     "texto": "Ambos producen dos mundos sin ninguna relación."
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "Sin datos no hay contenido; sin conceptos, los datos no se comprenden. Kant une aportes de ambas corrientes.",
+   "pistas": [
+    "Busca una síntesis.",
+    "¿Qué hace cada parte?",
+    "Descarta las opciones que eliminan una de las dos."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Filosofía 3.º medio (MINEDUC, 2026), pág. 64"
+  },
+  {
+   "id": "3m-fil-oa4-006",
+   "oaId": "fil-3m-oa4",
+   "familia": "induccion",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "Un pavo recibe comida cada mañana durante 300 días y concluye que siempre será así. El día 301 no ocurre. ¿Qué límite muestra?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Las observaciones nunca sirven para conocer algo."
+    },
+    {
+     "id": "B",
+     "texto": "La deducción parte siempre de premisas falsas."
+    },
+    {
+     "id": "C",
+     "texto": "El pavo necesitaba contar solo 299 días."
+    },
+    {
+     "id": "D",
+     "texto": "Los casos pasados no garantizan el siguiente."
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "La inducción generaliza desde casos. Puede ser razonable y, aun así, su conclusión es provisional.",
+   "pistas": [
+    "¿Cómo llegó a su conclusión?",
+    "Agrega más días: ¿habría certeza?",
+    "Es el problema que planteó Hume."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Filosofía 3.º medio (MINEDUC, 2026), págs. 69 y 70"
+  },
+  {
+   "id": "3m-fil-oa4-007",
+   "oaId": "fil-3m-oa4",
+   "familia": "falsabilidad",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "¿Cuál afirmación es falsable según el criterio de Popper?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "«Mañana podría ocurrir algo bueno o malo»."
+    },
+    {
+     "id": "B",
+     "texto": "«Este metal se dilata si se calienta a 100 °C»."
+    },
+    {
+     "id": "C",
+     "texto": "«Una energía indetectable causa todo lo que pasa»."
+    },
+    {
+     "id": "D",
+     "texto": "«Tu destino se cumplirá cuando deba cumplirse»."
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "Una hipótesis científica debe arriesgarse: tiene que haber un resultado posible que la refute.",
+   "pistas": [
+    "Pregunta: ¿qué la haría falsa?",
+    "Busca una que se pueda probar.",
+    "Descarta las que siempre aciertan."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Filosofía 3.º medio (MINEDUC, 2026), pág. 71"
+  },
+  {
+   "id": "3m-fil-oa4-008",
+   "oaId": "fil-3m-oa4",
+   "familia": "hipotetico-deductivo",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "Una estudiante cree que las plantas crecen menos con ruido. ¿Qué debe hacer después de plantear la hipótesis?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Declararla verdadera, porque tiene sentido"
+    },
+    {
+     "id": "B",
+     "texto": "Buscar solo casos que le den la razón"
+    },
+    {
+     "id": "C",
+     "texto": "Cambiarla antes de obtener algún dato"
+    },
+    {
+     "id": "D",
+     "texto": "Deducir qué debería observar y diseñar una prueba"
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "El método formula una hipótesis, deduce consecuencias y las contrasta. El resultado la apoya o la refuta.",
+   "pistas": [
+    "¿Qué tendría que pasar si fuera cierta?",
+    "Luego hay que comprobarlo.",
+    "Repasa el orden del método."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Filosofía 3.º medio (MINEDUC, 2026), págs. 70 y 73"
+  },
+  {
+   "id": "3m-fil-oa4-009",
+   "oaId": "fil-3m-oa4",
+   "familia": "confirmacion-provisoria",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "Cien experimentos coinciden con una teoría. ¿Qué conclusión es adecuada?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Quedó demostrada para siempre y no puede cambiar."
+    },
+    {
+     "id": "B",
+     "texto": "No vale nada, porque la ciencia siempre se equivoca."
+    },
+    {
+     "id": "C",
+     "texto": "Está bien respaldada, pero sigue abierta a revisión."
+    },
+    {
+     "id": "D",
+     "texto": "Es una simple opinión, igual a cualquier otra."
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "El respaldo científico es fuerte y provisional a la vez. Estar abierto a corrección es una virtud.",
+   "pistas": [
+    "Evita los extremos.",
+    "¿Podría aparecer un caso contrario?",
+    "Provisional no significa falso."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Filosofía 3.º medio (MINEDUC, 2026), págs. 71 y 72"
+  },
+  {
+   "id": "3m-fil-oa4-010",
+   "oaId": "fil-3m-oa4",
+   "familia": "racionalidad-instrumental",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "Una empresa calcula cómo producir más barato, sin preguntar si daña a sus trabajadores. ¿Qué crítica le haría la Escuela de Fráncfort?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Se ocupa de los medios y olvida evaluar los fines."
+    },
+    {
+     "id": "B",
+     "texto": "Usa muy poca tecnología para alcanzar sus metas."
+    },
+    {
+     "id": "C",
+     "texto": "Debería calcular con más decimales sus costos."
+    },
+    {
+     "id": "D",
+     "texto": "Dedica demasiado tiempo a reflexionar sobre valores."
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "La racionalidad instrumental busca eficacia. El problema surge cuando no se pregunta si el fin es justo.",
+   "pistas": [
+    "¿Qué pregunta no se hizo?",
+    "Distingue «cómo» de «para qué».",
+    "Piensa en la dignidad de las personas."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Filosofía 3.º medio (MINEDUC, 2026), págs. 76 y 77"
+  },
+  {
+   "id": "3m-fil-oa4-e001",
+   "oaId": "fil-3m-oa4",
+   "familia": "correspondencia",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "Alguien dice «Está lloviendo» y, al mirar afuera, efectivamente llueve. ¿Por qué el enunciado es verdadero según la correspondencia?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Porque lo dijo con mucha seguridad"
+    },
+    {
+     "id": "B",
+     "texto": "Porque resulta útil llevar paraguas"
+    },
+    {
+     "id": "C",
+     "texto": "Porque coincide con los hechos"
+    },
+    {
+     "id": "D",
+     "texto": "Porque la mayoría está de acuerdo"
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "La verdad como correspondencia compara lo que se dice con lo que ocurre.",
+   "fuenteMineduc": "Texto del Estudiante Filosofía 3.º medio (MINEDUC, 2026), págs. 84 y 85"
+  },
+  {
+   "id": "3m-fil-oa4-e002",
+   "oaId": "fil-3m-oa4",
+   "familia": "ciencia-etica",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "Un avance permite curar una enfermedad, pero se probó sin consentimiento de los pacientes. ¿Qué muestra el caso?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Que un conocimiento útil también debe evaluarse éticamente"
+    },
+    {
+     "id": "B",
+     "texto": "Que la ciencia no puede producir conocimientos útiles"
+    },
+    {
+     "id": "C",
+     "texto": "Que el consentimiento importa solo si el resultado falla"
+    },
+    {
+     "id": "D",
+     "texto": "Que la ética reemplaza a los experimentos"
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "La validez de un resultado no justifica cualquier medio. La dignidad humana pone límites.",
+   "fuenteMineduc": "Texto del Estudiante Filosofía 3.º medio (MINEDUC, 2026), págs. 76 a 79"
+  },
+  {
+   "id": "3m-fil-oa4-e003",
+   "oaId": "fil-3m-oa4",
+   "familia": "saberes-diversos",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "¿Qué proponen las epistemologías del Sur?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Aceptar toda afirmación sin examinarla"
+    },
+    {
+     "id": "B",
+     "texto": "Eliminar las ciencias de las escuelas"
+    },
+    {
+     "id": "C",
+     "texto": "Demostrar que solo Europa produce conocimiento"
+    },
+    {
+     "id": "D",
+     "texto": "Reconocer saberes desvalorizados por la colonización"
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "Buscan un diálogo entre saberes y cuestionan que una sola tradición se presente como universal.",
+   "fuenteMineduc": "Texto del Estudiante Filosofía 3.º medio (MINEDUC, 2026), pág. 78"
+  },
+  {
+   "id": "3m-fil-oa6-001",
+   "oaId": "fil-3m-oa6",
+   "familia": "premisas-conclusion",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "«Debemos cuidar el humedal, porque retiene agua y alberga especies». ¿Cuál es la conclusión?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "El humedal retiene agua."
+    },
+    {
+     "id": "B",
+     "texto": "Debemos cuidar el humedal."
+    },
+    {
+     "id": "C",
+     "texto": "El humedal alberga especies."
+    },
+    {
+     "id": "D",
+     "texto": "El agua es una especie del humedal."
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "La conclusión es lo que se defiende. «Porque» introduce las premisas.",
+   "pistas": [
+    "¿De qué quieren convencerte?",
+    "«Porque» anuncia razones.",
+    "Lo que queda sin esas razones es la conclusión."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Filosofía 3.º medio (MINEDUC, 2026), pág. 28"
+  },
+  {
+   "id": "3m-fil-oa6-002",
+   "oaId": "fil-3m-oa6",
+   "familia": "silogismo",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "«Todos los mamíferos respiran. Los delfines son mamíferos». ¿Qué se concluye necesariamente?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Los delfines respiran."
+    },
+    {
+     "id": "B",
+     "texto": "Todo lo que respira es delfín."
+    },
+    {
+     "id": "C",
+     "texto": "Los delfines son los únicos mamíferos."
+    },
+    {
+     "id": "D",
+     "texto": "Algunos mamíferos no respiran."
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "Si todo el grupo tiene una propiedad y los delfines pertenecen a él, también la tienen.",
+   "pistas": [
+    "Dibuja un círculo dentro de otro.",
+    "¿Qué comparte todo el grupo?",
+    "No agregues información nueva."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Filosofía 3.º medio (MINEDUC, 2026), pág. 26"
+  },
+  {
+   "id": "3m-fil-oa6-003",
+   "oaId": "fil-3m-oa6",
+   "familia": "validez-verdad",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "«Todas las aves nadan. El cóndor es un ave. Luego, el cóndor nada». ¿Cómo se evalúa?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Es inválido, porque su conclusión es falsa."
+    },
+    {
+     "id": "B",
+     "texto": "Es sólido, porque su estructura es correcta."
+    },
+    {
+     "id": "C",
+     "texto": "Es válido, pero tiene una premisa falsa."
+    },
+    {
+     "id": "D",
+     "texto": "No es un argumento, porque habla de aves."
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "La conclusión se sigue de las premisas, pero la primera es falsa. Es válido y no sólido.",
+   "pistas": [
+    "Evalúa primero la estructura.",
+    "Luego revisa si las premisas son verdaderas.",
+    "Sólido = válido + premisas verdaderas."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Filosofía 3.º medio (MINEDUC, 2026), págs. 26 y 90"
+  },
+  {
+   "id": "3m-fil-oa6-004",
+   "oaId": "fil-3m-oa6",
+   "familia": "modus-ponens",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "«Si hay corte de luz, se apaga el router. Hay corte de luz». ¿Qué se concluye por Modus Ponens?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "No hay corte de luz."
+    },
+    {
+     "id": "B",
+     "texto": "Se apaga el router."
+    },
+    {
+     "id": "C",
+     "texto": "El router está encendido."
+    },
+    {
+     "id": "D",
+     "texto": "Si se apaga el router, hay corte de luz."
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "Si P entonces Q; ocurre P; por lo tanto, ocurre Q.",
+   "pistas": [
+    "Identifica P y Q.",
+    "¿Cuál de las dos ocurrió?",
+    "Si se cumple P, se sigue Q."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Filosofía 3.º medio (MINEDUC, 2026), pág. 25"
+  },
+  {
+   "id": "3m-fil-oa6-005",
+   "oaId": "fil-3m-oa6",
+   "familia": "afirmar-consecuente",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "«Si llueve, la calle se moja. La calle está mojada. Por lo tanto, llovió». ¿Cuál es el error?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Niega que la lluvia pueda mojar una calle."
+    },
+    {
+     "id": "B",
+     "texto": "Usa una premisa imposible de comprobar."
+    },
+    {
+     "id": "C",
+     "texto": "Es un Modus Ponens escrito con otras palabras."
+    },
+    {
+     "id": "D",
+     "texto": "Ignora que la calle pudo mojarse por otra causa."
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "Es la falacia de afirmar el consecuente. Un camión aljibe también pudo mojar la calle.",
+   "pistas": [
+    "Busca un contraejemplo.",
+    "¿Qué más moja una calle?",
+    "Se afirmó Q, no P."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Filosofía 3.º medio (MINEDUC, 2026), págs. 25, 26 y 90"
+  },
+  {
+   "id": "3m-fil-oa6-006",
+   "oaId": "fil-3m-oa6",
+   "familia": "ad-hominem",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "«No escuchen su propuesta sobre reciclaje: se viste mal». ¿Qué falacia comete?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Círculo vicioso"
+    },
+    {
+     "id": "B",
+     "texto": "Ataque a la persona"
+    },
+    {
+     "id": "C",
+     "texto": "Generalización apresurada"
+    },
+    {
+     "id": "D",
+     "texto": "Falsa dicotomía"
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "La vestimenta no tiene relación con la calidad de la propuesta. Se ataca a quien habla y no su argumento.",
+   "pistas": [
+    "¿Se responde a la propuesta?",
+    "¿De qué se habla en su lugar?",
+    "El blanco es la persona."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Filosofía 3.º medio (MINEDUC, 2026), págs. 28 y 94"
+  },
+  {
+   "id": "3m-fil-oa6-007",
+   "oaId": "fil-3m-oa6",
+   "familia": "generalizacion",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "«Dos turistas fueron groseros conmigo. Los turistas son groseros». ¿Qué problema tiene?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Es una deducción con premisas universales."
+    },
+    {
+     "id": "B",
+     "texto": "Repite la conclusión dentro de sus premisas."
+    },
+    {
+     "id": "C",
+     "texto": "Ataca a quien presentó un argumento contrario."
+    },
+    {
+     "id": "D",
+     "texto": "Generaliza a partir de muy pocos casos."
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "Una muestra pequeña no permite afirmar algo de todo el grupo. Así se alimentan los estereotipos.",
+   "pistas": [
+    "¿Cuántos casos observó?",
+    "¿De cuántas personas habla la conclusión?",
+    "Relaciónalo con los estereotipos."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Filosofía 3.º medio (MINEDUC, 2026), págs. 69 y 95"
+  },
+  {
+   "id": "3m-fil-oa6-008",
+   "oaId": "fil-3m-oa6",
+   "familia": "dialogo-filosofico",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "¿Qué distingue un diálogo filosófico de una conversación cualquiera?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Termina siempre con todas las personas de acuerdo."
+    },
+    {
+     "id": "B",
+     "texto": "Permite hablar solo a quien sabe más del tema."
+    },
+    {
+     "id": "C",
+     "texto": "Sigue una pregunta y examina las razones en común."
+    },
+    {
+     "id": "D",
+     "texto": "Cambia de tema cada vez que surge una duda."
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "Tiene un hilo conductor, posturas con fundamento y construcción comunitaria.",
+   "pistas": [
+    "Piensa en el objetivo del diálogo.",
+    "¿Qué se hace con las opiniones?",
+    "No depende de llegar a un acuerdo total."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Filosofía 3.º medio (MINEDUC, 2026), págs. 93 y 97"
+  },
+  {
+   "id": "3m-fil-oa6-009",
+   "oaId": "fil-3m-oa6",
+   "familia": "posverdad",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "Un mensaje sin fuente te indigna y coincide con lo que piensas. ¿Qué paso es más prudente antes de compartirlo?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Buscar la fuente y contrastarla con otras"
+    },
+    {
+     "id": "B",
+     "texto": "Compartirlo pronto, porque la emoción indica que es cierto"
+    },
+    {
+     "id": "C",
+     "texto": "Eliminar toda información que contradiga tu opinión"
+    },
+    {
+     "id": "D",
+     "texto": "Preguntar solo a quienes piensan igual que tú"
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "Tendemos a creer lo que confirma nuestras ideas. Por eso conviene verificar justo lo que más nos convence.",
+   "pistas": [
+    "Reconoce tu propia inclinación.",
+    "¿Quién lo dijo y con qué pruebas?",
+    "Contrastar exige fuentes distintas."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Filosofía 3.º medio (MINEDUC, 2026), pág. 87"
+  },
+  {
+   "id": "3m-fil-oa6-010",
+   "oaId": "fil-3m-oa6",
+   "familia": "objecion",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "Defiendes que se prohíba el celular en clases. ¿Qué respuesta trata mejor la objeción «sirve para investigar»?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "«Quien dice eso solo quiere jugar en clases»."
+    },
+    {
+     "id": "B",
+     "texto": "«Ya expliqué mi postura, así que no importa»."
+    },
+    {
+     "id": "C",
+     "texto": "«Es cierto; por eso propongo permitirlo en actividades guiadas»."
+    },
+    {
+     "id": "D",
+     "texto": "«Los celulares existen desde hace muchos años»."
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "Una buena respuesta reconoce lo valioso de la objeción y ajusta o defiende la tesis con razones.",
+   "pistas": [
+    "¿Cuál toma en serio la objeción?",
+    "Descarta los ataques y los desvíos.",
+    "Puedes mejorar tu tesis al responder."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Filosofía 3.º medio (MINEDUC, 2026), págs. 94 y 101"
+  },
+  {
+   "id": "3m-fil-oa6-e001",
+   "oaId": "fil-3m-oa6",
+   "familia": "modus-tollens",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "«Si el sensor funciona, la luz verde se enciende. La luz verde no se enciende». ¿Qué se sigue?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "El sensor no funciona."
+    },
+    {
+     "id": "B",
+     "texto": "El sensor funciona."
+    },
+    {
+     "id": "C",
+     "texto": "La luz verde se enciende."
+    },
+    {
+     "id": "D",
+     "texto": "No se puede concluir nada."
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "Si P entonces Q; no ocurre Q; luego, no ocurre P. Es un Modus Tollens.",
+   "fuenteMineduc": "Texto del Estudiante Filosofía 3.º medio (MINEDUC, 2026), págs. 25 y 26"
+  },
+  {
+   "id": "3m-fil-oa6-e002",
+   "oaId": "fil-3m-oa6",
+   "familia": "induccion-deduccion",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "De 40 frascos revisados, 39 están bien sellados. Se concluye que «probablemente casi todo el lote está bien». ¿Qué razonamiento es?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Deductivo"
+    },
+    {
+     "id": "B",
+     "texto": "Circular"
+    },
+    {
+     "id": "C",
+     "texto": "Contradictorio"
+    },
+    {
+     "id": "D",
+     "texto": "Inductivo"
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "Parte de casos observados y llega a una conclusión probable sobre el conjunto.",
+   "fuenteMineduc": "Texto del Estudiante Filosofía 3.º medio (MINEDUC, 2026), pág. 69"
+  },
+  {
+   "id": "3m-fil-oa6-e003",
+   "oaId": "fil-3m-oa6",
+   "familia": "argumento-ia",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "«La IA escribe textos. Escribir textos requiere comprenderlos. Luego, la IA comprende». ¿Cuál es la mejor forma de cuestionarlo?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Decir que quien lo escribió no sabe de computadores"
+    },
+    {
+     "id": "B",
+     "texto": "Examinar si la segunda premisa es verdadera"
+    },
+    {
+     "id": "C",
+     "texto": "Afirmar que la IA es una moda pasajera"
+    },
+    {
+     "id": "D",
+     "texto": "Repetir la conclusión con otras palabras"
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "La estructura permite concluir, pero todo depende de si producir un texto exige realmente comprenderlo.",
+   "fuenteMineduc": "Texto del Estudiante Filosofía 3.º medio (MINEDUC, 2026), págs. 101 y 102"
+  }
+ ],
+ "prerrequisitos": [
+  {
+   "leccion": "fil-3m-oa3",
+   "requiere": [
+    "fil-3m-oa1"
+   ],
+   "motivo": "Preguntar por el ser requiere reconocer una pregunta filosófica."
+  },
+  {
+   "leccion": "fil-3m-oa4",
+   "requiere": [
+    "fil-3m-oa1",
+    "fil-3m-oa3"
+   ],
+   "motivo": "Distinguir apariencia y realidad ayuda a preguntarse qué podemos conocer."
+  },
+  {
+   "leccion": "fil-3m-oa6",
+   "requiere": [
+    "fil-3m-oa1",
+    "fil-3m-oa4"
+   ],
+   "motivo": "Evaluar argumentos usa la diferencia entre opinión y conocimiento."
+  }
+ ],
+ "errores": [
+  {
+   "pregunta": "3m-fil-oa1-001",
+   "alternativas": {
+    "A": "Está preguntando, no repitiendo una respuesta cerrada.",
+    "B": "Su pregunta muestra interés por algo que otros dan por obvio.",
+    "D": "No busca recordar un dato, sino comprender la existencia."
+   }
+  },
+  {
+   "pregunta": "3m-fil-oa1-002",
+   "alternativas": {
+    "B": "Se responde contando: es una pregunta de información.",
+    "C": "Se responde revisando un documento.",
+    "D": "Se responde con un dato específico."
+   }
+  },
+  {
+   "pregunta": "3m-fil-oa1-003",
+   "alternativas": {
+    "A": "Reconocer límites motiva la búsqueda, no la cancela.",
+    "B": "La actitud socrática interroga también a quienes parecen saber.",
+    "C": "Sócrates hacía públicas sus dudas y dialogaba."
+   }
+  },
+  {
+   "pregunta": "3m-fil-oa1-004",
+   "alternativas": {
+    "A": "Fue gradual, y los mitos siguieron existiendo.",
+    "C": "Los primeros filósofos hicieron justamente esa pregunta.",
+    "D": "Invierte el sentido del cambio."
+   }
+  },
+  {
+   "pregunta": "3m-fil-oa1-005",
+   "alternativas": {
+    "B": "Ese es un problema de filosofía política.",
+    "C": "Eso se relaciona con la retórica.",
+    "D": "Es un dato histórico, no un principio de la realidad."
+   }
+  },
+  {
+   "pregunta": "3m-fil-oa1-006",
+   "alternativas": {
+    "A": "La cercanía no entrega una justificación racional.",
+    "B": "El arjé es el principio de la realidad.",
+    "D": "La mayéutica examina ideas mediante preguntas."
+   }
+  },
+  {
+   "pregunta": "3m-fil-oa1-007",
+   "alternativas": {
+    "A": "Es un argumento de dos premisas y una conclusión.",
+    "C": "Describe cómo se presentan las cosas en la experiencia.",
+    "D": "Contrasta hipótesis mediante pruebas controladas."
+   }
+  },
+  {
+   "pregunta": "3m-fil-oa1-008",
+   "alternativas": {
+    "A": "Se ocupa del arte, la belleza y el gusto.",
+    "B": "Se pregunta por el ser y lo que existe.",
+    "C": "Estudia la estructura de los razonamientos."
+   }
+  },
+  {
+   "pregunta": "3m-fil-oa1-009",
+   "alternativas": {
+    "A": "El ejemplo muestra que la apariencia puede engañar.",
+    "C": "Es la ciencia la que corrige la primera impresión.",
+    "D": "Aquí se examina y se corrige una creencia común."
+   }
+  },
+  {
+   "pregunta": "3m-fil-oa1-010",
+   "alternativas": {
+    "A": "Sigue pidiendo un dato, ahora sobre ventas.",
+    "B": "Es una pregunta técnica que se mide.",
+    "C": "Se responde con una fecha."
+   }
+  },
+  {
+   "pregunta": "3m-fil-oa3-001",
+   "alternativas": {
+    "B": "Es una pregunta de cálculo.",
+    "C": "Es una pregunta ética.",
+    "D": "Es una pregunta estética."
+   }
+  },
+  {
+   "pregunta": "3m-fil-oa3-002",
+   "alternativas": {
+    "A": "La frase coincide con Heráclito.",
+    "B": "Ese es su método, no una tesis sobre el cambio.",
+    "C": "Se refiere al origen, no a la inmovilidad del ser."
+   }
+  },
+  {
+   "pregunta": "3m-fil-oa3-003",
+   "alternativas": {
+    "A": "Esas ideas se simbolizan fuera de la caverna.",
+    "C": "El Sol representa la idea del Bien.",
+    "D": "Las cadenas simbolizan aquello que les impide mirar más allá."
+   }
+  },
+  {
+   "pregunta": "3m-fil-oa3-004",
+   "alternativas": {
+    "B": "La cantidad de imágenes no asegura una visión completa.",
+    "C": "Pueden mostrar algo real, pero parcial.",
+    "D": "Solo accedió a una selección de imágenes."
+   }
+  },
+  {
+   "pregunta": "3m-fil-oa3-005",
+   "alternativas": {
+    "A": "En acto es semilla: aún no es árbol.",
+    "B": "No finge ser árbol, sino que puede llegar a serlo.",
+    "D": "Llegar a ser árbol responde a su naturaleza."
+   }
+  },
+  {
+   "pregunta": "3m-fil-oa3-006",
+   "alternativas": {
+    "A": "Invierte las posturas.",
+    "C": "Ambos reflexionan sobre la existencia y la libertad humanas.",
+    "D": "Los dos destacan la experiencia como origen del conocimiento."
+   }
+  },
+  {
+   "pregunta": "3m-fil-oa3-007",
+   "alternativas": {
+    "A": "Todas sus piezas fueron cambiadas.",
+    "B": "El lugar de compra no explica su identidad en el tiempo.",
+    "C": "Olvidar el cambio no demuestra que siga siendo la misma."
+   }
+  },
+  {
+   "pregunta": "3m-fil-oa3-008",
+   "alternativas": {
+    "A": "Es la idea que Sartre rechaza.",
+    "C": "Los objetos se fabrican con una función previa.",
+    "D": "Para Sartre, nos hacemos a través de ellas."
+   }
+  },
+  {
+   "pregunta": "3m-fil-oa3-009",
+   "alternativas": {
+    "A": "Defiende precisamente esa autodeterminación.",
+    "B": "Afirma que la civilización tiene un papel central.",
+    "C": "No niega diferencias: critica que se vuelvan destino."
+   }
+  },
+  {
+   "pregunta": "3m-fil-oa3-010",
+   "alternativas": {
+    "A": "Los afectos y las acciones sí ocurrieron.",
+    "B": "Su soporte y su forma de existir son distintos.",
+    "D": "El precio no decide si algo existe."
+   }
+  },
+  {
+   "pregunta": "3m-fil-oa4-001",
+   "alternativas": {
+    "A": "La cantidad de personas que creen algo no lo prueba.",
+    "B": "Una creencia antigua puede ser falsa.",
+    "C": "La seguridad al hablar no reemplaza las razones."
+   }
+  },
+  {
+   "pregunta": "3m-fil-oa4-002",
+   "alternativas": {
+    "A": "El conocimiento teórico explicaría por qué se mantiene el equilibrio.",
+    "C": "Lo demuestra al andar: su saber es efectivo.",
+    "D": "Lo adquirió practicando."
+   }
+  },
+  {
+   "pregunta": "3m-fil-oa4-003",
+   "alternativas": {
+    "B": "Destaca la razón como fuente principal del conocimiento.",
+    "C": "Afirma ideas sin someterlas a examen.",
+    "D": "Reflexiona sobre la existencia y la libertad humanas."
+   }
+  },
+  {
+   "pregunta": "3m-fil-oa4-004",
+   "alternativas": {
+    "A": "No interviene ese sentido.",
+    "B": "La conclusión se demuestra, no depende del hábito.",
+    "D": "No se apoya en lo que dijo otra persona."
+   }
+  },
+  {
+   "pregunta": "3m-fil-oa4-005",
+   "alternativas": {
+    "A": "Para Kant son necesarios para conocer el mundo.",
+    "C": "La mente ordena activamente lo que recibe.",
+    "D": "Se necesitan mutuamente en el conocimiento."
+   }
+  },
+  {
+   "pregunta": "3m-fil-oa4-006",
+   "alternativas": {
+    "A": "Sirven, pero no dan certeza absoluta.",
+    "B": "El caso es de inducción, no de deducción.",
+    "C": "El problema no es el número de casos."
+   }
+  },
+  {
+   "pregunta": "3m-fil-oa4-007",
+   "alternativas": {
+    "A": "Ningún resultado podría contradecirla.",
+    "C": "Si no se puede detectar, no hay prueba que la refute.",
+    "D": "No indica cuándo ni qué contaría como error."
+   }
+  },
+  {
+   "pregunta": "3m-fil-oa4-008",
+   "alternativas": {
+    "A": "Falta contrastarla con la experiencia.",
+    "B": "También debe buscar resultados que puedan refutarla.",
+    "C": "Primero se contrasta; luego se revisa."
+   }
+  },
+  {
+   "pregunta": "3m-fil-oa4-009",
+   "alternativas": {
+    "A": "Una observación futura podría obligar a corregirla.",
+    "B": "La evidencia acumulada sí le da respaldo.",
+    "D": "Una opinión sin pruebas no tiene el mismo apoyo."
+   }
+  },
+  {
+   "pregunta": "3m-fil-oa4-010",
+   "alternativas": {
+    "B": "La crítica no es por falta de técnica.",
+    "C": "Un cálculo más exacto no resuelve el problema ético.",
+    "D": "Hace lo contrario: no reflexiona sobre ellos."
+   }
+  },
+  {
+   "pregunta": "3m-fil-oa6-001",
+   "alternativas": {
+    "A": "Es una premisa: una razón que apoya la idea principal.",
+    "C": "También es una razón, no lo que se defiende.",
+    "D": "No aparece en el argumento."
+   }
+  },
+  {
+   "pregunta": "3m-fil-oa6-002",
+   "alternativas": {
+    "B": "Invierte la relación: hay otros seres que respiran.",
+    "C": "Las premisas no dicen que sean los únicos.",
+    "D": "Contradice la primera premisa."
+   }
+  },
+  {
+   "pregunta": "3m-fil-oa6-003",
+   "alternativas": {
+    "A": "La validez depende de la estructura, no de la verdad de la conclusión.",
+    "B": "Para ser sólido necesita además premisas verdaderas.",
+    "D": "Tiene premisas y conclusión."
+   }
+  },
+  {
+   "pregunta": "3m-fil-oa6-004",
+   "alternativas": {
+    "A": "Contradice la segunda premisa.",
+    "C": "Contradice lo que se sigue de la condición.",
+    "D": "Invierte el condicional: el router puede apagarse por otra causa."
+   }
+  },
+  {
+   "pregunta": "3m-fil-oa6-005",
+   "alternativas": {
+    "A": "La primera premisa afirma que la moja.",
+    "B": "Se puede observar si la calle está mojada.",
+    "C": "En ese caso se afirmaría que llueve, no que está mojada."
+   }
+  },
+  {
+   "pregunta": "3m-fil-oa6-006",
+   "alternativas": {
+    "A": "Ocurre cuando la conclusión ya está entre las premisas.",
+    "C": "Sería concluir algo de todos a partir de pocos casos.",
+    "D": "Sería presentar solo dos opciones cuando hay más."
+   }
+  },
+  {
+   "pregunta": "3m-fil-oa6-007",
+   "alternativas": {
+    "A": "Las premisas describen solo dos casos.",
+    "B": "Una cosa son dos turistas y otra, todos.",
+    "C": "No hay otra persona argumentando."
+   }
+  },
+  {
+   "pregunta": "3m-fil-oa6-008",
+   "alternativas": {
+    "A": "Puede haber desacuerdo y, aun así, avanzar.",
+    "B": "Requiere participación y escucha.",
+    "D": "Las dudas se investigan, no se evitan."
+   }
+  },
+  {
+   "pregunta": "3m-fil-oa6-009",
+   "alternativas": {
+    "B": "La emoción no comprueba un hecho.",
+    "C": "Refuerza el sesgo en vez de examinarlo.",
+    "D": "Es probable que repitan la misma creencia."
+   }
+  },
+  {
+   "pregunta": "3m-fil-oa6-010",
+   "alternativas": {
+    "A": "Ataca la intención de la persona y no responde.",
+    "B": "Rechaza la objeción sin examinarla.",
+    "D": "Es un dato que no responde a la objeción."
+   }
+  },
+  {
+   "pregunta": "fil-3m-oa1-p1",
+   "alternativas": {
+    "b": "Se responde con un dato del censo.",
+    "c": "Se responde midiendo."
+   }
+  },
+  {
+   "pregunta": "fil-3m-oa1-p2",
+   "alternativas": {
+    "b": "Memorizar respuestas cerradas no abre preguntas.",
+    "c": "Sin preguntas no hay filosofía."
+   }
+  },
+  {
+   "pregunta": "fil-3m-oa1-c1",
+   "alternativas": {
+    "b": "El diálogo es una herramienta de la filosofía.",
+    "c": "Una encuesta muestra opiniones, no fundamentos."
+   }
+  },
+  {
+   "pregunta": "fil-3m-oa1-c2",
+   "alternativas": {
+    "b": "La costumbre y la autoridad también se examinan.",
+    "c": "La duda es parte de la búsqueda."
+   }
+  },
+  {
+   "pregunta": "fil-3m-oa1-c3",
+   "alternativas": {
+    "b": "Dudar no impide dialogar: ayuda a hacerlo mejor.",
+    "c": "La duda pide razones, no las reemplaza."
+   }
+  },
+  {
+   "pregunta": "fil-3m-oa3-p1",
+   "alternativas": {
+    "b": "La ortografía es una convención del idioma.",
+    "c": "Es un cálculo financiero, no una pregunta por el ser."
+   }
+  },
+  {
+   "pregunta": "fil-3m-oa3-p2",
+   "alternativas": {
+    "b": "Parménides defiende la permanencia del ser.",
+    "c": "Descartes es moderno y se centra en la duda y la razón."
+   }
+  },
+  {
+   "pregunta": "fil-3m-oa3-c1",
+   "alternativas": {
+    "b": "Aristóteles parte de las cosas concretas: no las niega.",
+    "c": "Platón desconfía de los sentidos como fuente de verdad."
+   }
+  },
+  {
+   "pregunta": "fil-3m-oa3-c2",
+   "alternativas": {
+    "b": "La verdad está fuera de la caverna, no en las sombras.",
+    "c": "Es una alegoría filosófica, no un experimento."
+   }
+  },
+  {
+   "pregunta": "fil-3m-oa3-c3",
+   "alternativas": {
+    "b": "La velocidad del barco no influye en el problema.",
+    "c": "No importa el precio, sino si sigue siendo el mismo barco."
+   }
+  },
+  {
+   "pregunta": "fil-3m-oa4-p1",
+   "alternativas": {
+    "b": "El empirismo rechaza que nazcamos con esas ideas.",
+    "c": "Los sentidos son su punto de partida."
+   }
+  },
+  {
+   "pregunta": "fil-3m-oa4-p2",
+   "alternativas": {
+    "b": "Ser popular no hace científica a una teoría.",
+    "c": "Una tradición antigua también puede estar equivocada."
+   }
+  },
+  {
+   "pregunta": "fil-3m-oa4-c1",
+   "alternativas": {
+    "b": "Kant reconoce el papel de ambos.",
+    "c": "La experiencia sigue siendo necesaria."
+   }
+  },
+  {
+   "pregunta": "fil-3m-oa4-c2",
+   "alternativas": {
+    "b": "La elegancia no vuelve verdadero un enunciado.",
+    "c": "Repetir algo no lo demuestra."
+   }
+  },
+  {
+   "pregunta": "fil-3m-oa4-c3",
+   "alternativas": {
+    "b": "Sí hay creencias verdaderas: falta justificarlas.",
+    "c": "El conocimiento no depende de la antigüedad de un libro."
+   }
+  },
+  {
+   "pregunta": "fil-3m-oa6-p1",
+   "alternativas": {
+    "b": "Eso describe mejor a la inducción.",
+    "c": "La conclusión debe seguirse de las premisas."
+   }
+  },
+  {
+   "pregunta": "fil-3m-oa6-p2",
+   "alternativas": {
+    "b": "No se ataca a ninguna persona.",
+    "c": "No generaliza desde casos: usa un condicional."
+   }
+  },
+  {
+   "pregunta": "fil-3m-oa6-c1",
+   "alternativas": {
+    "b": "La cantidad de palabras no decide la validez.",
+    "c": "El Modus Tollens niega el consecuente; aquí se afirma."
+   }
+  },
+  {
+   "pregunta": "fil-3m-oa6-c2",
+   "alternativas": {
+    "b": "Convencer no basta si las premisas son falsas.",
+    "c": "Repetir la conclusión no aporta razones."
+   }
+  },
+  {
+   "pregunta": "fil-3m-oa6-c3",
+   "alternativas": {
+    "b": "La conclusión es probable, no necesaria.",
+    "c": "La conclusión no está repetida entre las premisas."
+   }
+  }
+ ],
+ "explicaciones": [
+  {
+   "modulo": 1,
+   "pregunta": "Elige un objeto o una persona que haya cambiado mucho con los años. Explica con tus palabras si sigue siendo lo mismo y por qué esa pregunta es filosófica.",
+   "pauta": [
+    "Describe al menos un cambio importante.",
+    "Indica qué permanece, si crees que algo lo hace.",
+    "Usa la idea de un filósofo, como Heráclito, Parménides o Aristóteles.",
+    "Explica por qué no basta un dato para responder."
+   ]
+  },
+  {
+   "modulo": 2,
+   "pregunta": "Una publicación asegura que dormir con música mejora las notas. Explica con tus palabras cómo sabrías si es verdad y qué revisarías en su argumento.",
+   "pauta": [
+    "Distingue una opinión de una afirmación justificada.",
+    "Propone una prueba que podría mostrar que es falsa.",
+    "Identifica la conclusión y al menos una premisa.",
+    "Señala un posible error, como generalizar desde pocos casos."
+   ]
+  }
+ ]
+}

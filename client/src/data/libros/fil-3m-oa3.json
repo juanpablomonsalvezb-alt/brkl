@@ -4,176 +4,478 @@
   "curso": "3.º Medio",
   "asignatura": "Filosofía",
   "capituloEtiqueta": "OA 3 · Módulo 1 · Origen y Sentido de la Filosofía",
-  "fuenteMineduc": "Referencia curricular: manual escolar de Filosofía para enseñanza media superior (Mineduc / SM y Santillana), guías docentes y temario oficial de exámenes libres. Redacción, diálogos y actividades de elaboración propia.",
+  "fuenteMineduc": "Referencia: Filosofía 3.º medio, Texto del Estudiante (MINEDUC, 2026), unidad 2, págs. 34 a 56, y temario oficial de exámenes libres. Redacción, ejemplos y diagramas propios.",
   "paginas": [
     {
       "numero": 1,
-      "tituloCorto": "Portada de la guía",
-      "subtituloIndice": "Portada",
-      "textoVoz": "Portada de la guía. Analizar los problemas centrales de la ontología comparando posturas clásicas y contemporáneas sobre qué es lo real..",
+      "tituloCorto": "¿Qué es lo real?",
+      "subtituloIndice": "La pregunta por el ser",
+      "textoVoz": "En esta guía aprenderás a pensar qué existe, qué cambia y qué permanece.",
       "bloques": [
         {
           "tipo": "apertura",
-          "numeroCapitulo": "3",
+          "numeroCapitulo": "2",
           "etiquetaUnidad": "Módulo 1 · Origen y Sentido de la Filosofía · OA 3",
-          "titulo": "Ontología: El Ser y Qué Existe"
+          "titulo": "Ontología: el ser y qué existe"
         },
         {
-          "tipo": "parrafo",
-          "texto": "¿Todo lo que percibimos existe tal como se muestra? ¿Somos la misma persona pese a cambiar cada año? Estas preguntas pertenecen a la ontología, la rama de la filosofía que estudia el ser y la estructura de la realidad."
+          "tipo": "bajada",
+          "texto": "Sueñas que caes y despiertas con el corazón acelerado. La caída no ocurrió. El miedo, sí. ¿Fue real?"
         },
         {
-          "tipo": "parrafo",
-          "texto": "En esta guía recorrerás debates clásicos desde Heráclito, Parménides y Platón hasta la pregunta actual por lo real en la era de los entornos virtuales."
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Hay preguntas que examinan conceptos",
+            "Las apariencias pueden engañar"
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Explicar qué estudia la ontología",
+            "Comparar a Heráclito y Parménides",
+            "Interpretar la caverna",
+            "Analizar problemas de identidad"
+          ]
         },
         {
           "tipo": "recuadro",
-          "titulo": "Meta de aprendizaje",
+          "titulo": "Ontología",
           "parrafos": [
-            "Distinguirás apariencia y realidad, permanencia y cambio, y analizarás problemas ontológicos aplicados al presente."
+            "Es la rama que pregunta **qué es el ser** y de qué modos existen las cosas."
           ]
         }
       ]
     },
     {
       "numero": 2,
-      "tituloCorto": "Permanencia frente a cambio",
-      "subtituloIndice": "Concepto",
-      "textoVoz": "Permanencia frente a cambio. Módulo 1 · Origen y Sentido de la Filosofía.",
+      "tituloCorto": "Modos de existir",
+      "subtituloIndice": "No todo existe igual",
+      "textoVoz": "Una piedra, un número y una promesa parecen existir de maneras distintas.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Permanencia frente a cambio"
-        },
-        {
-          "tipo": "subtitulo_h3",
-          "texto": "Grandes posiciones ontológicas clásicas"
+          "texto": "Ordenar lo que hay"
         },
         {
           "tipo": "tabla",
           "columnas": [
-            "Filósofo",
-            "Tesis sobre la realidad",
-            "Imagen o concepto clave"
+            "Tipo",
+            "Ejemplo",
+            "Pregunta"
           ],
           "filas": [
             [
-              "Heráclito",
-              "La realidad está en devenir y cambio constante",
-              "Nadie se baña dos veces en el mismo río"
+              "Material",
+              "Una piedra",
+              "¿Qué la compone?"
             ],
             [
-              "Parménides",
-              "El ser verdadero es uno, eterno e inmutable",
-              "Los sentidos engañan al mostrar cambio"
+              "Abstracto",
+              "El número 7",
+              "¿Dónde está?"
             ],
             [
-              "Platón",
-              "Distingue mundo sensible (cambiante) y mundo inteligible (Ideas)",
-              "Alegoría de la caverna"
+              "Social",
+              "El dinero",
+              "¿Existiría sin acuerdos?"
             ],
             [
-              "Aristóteles",
-              "Lo real es la sustancia concreta (materia y forma unidas)",
-              "Hilemorfismo y cambio de potencia a acto"
+              "Mental",
+              "Un recuerdo",
+              "¿Quién más lo percibe?"
+            ],
+            [
+              "Ficticio",
+              "Un personaje",
+              "¿Cómo hablamos de él?"
             ]
           ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Un billete",
+          "enunciado": "Materialmente es un trozo de papel o plástico.",
+          "pasos": [
+            "Con él puedes comprar pan.",
+            "Su valor depende de reglas compartidas.",
+            "El objeto es material; el **valor es social**."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Los personajes de una novela existen?",
+          "respuesta": "No como personas físicas. Pero existen como creaciones de las que podemos hablar."
         }
       ]
     },
     {
       "numero": 3,
-      "tituloCorto": "Ejemplo guiado: analizar un dilema ontológico",
-      "subtituloIndice": "Ejemplo",
-      "textoVoz": "Ejemplo guiado: analizar un dilema ontológico. Módulo 1 · Origen y Sentido de la Filosofía.",
+      "tituloCorto": "Cambio y permanencia",
+      "subtituloIndice": "Heráclito y Parménides",
+      "textoVoz": "Dos filósofos abrieron un debate que sigue vigente.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Ejemplo guiado: analizar un dilema ontológico"
+          "texto": "Dos respuestas opuestas"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Filósofo",
+            "Tesis",
+            "Imagen o razón"
+          ],
+          "filas": [
+            [
+              "Heráclito",
+              "Todo cambia",
+              "No se entra dos veces al mismo río"
+            ],
+            [
+              "Parménides",
+              "El ser permanece",
+              "De la nada no puede surgir algo"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Para Heráclito, los sentidos muestran un **devenir** constante. Para Parménides, la razón revela que el ser es uno y no cambia: el cambio es solo apariencia."
         },
         {
           "tipo": "ejemplo",
-          "kicker": "La paradoja del barco de Teseo",
-          "enunciado": "Si a un barco antiguo se le reemplazan gradualmente todas sus tablas hasta que no queda ninguna original, ¿sigue siendo el mismo barco?",
+          "kicker": "Ejemplo 2 · Una foto de infancia",
+          "enunciado": "Miras una foto tuya a los tres años.",
           "pasos": [
-            "Paso 1: Identifica el problema ontológico: la identidad a través del cambio.",
-            "Paso 2: Aplica la mirada de Heráclito: todo fluye; la identidad es una forma en transformación.",
-            "Paso 3: Aplica el criterio aristotélico de forma y función: la continuidad de su estructura y propósito sostiene su identidad pese al recambio material.",
-            "Conclusión: La ontología clarifica qué criterios usamos para decir que algo 'es' o 'permanece siendo lo mismo'."
+            "Cambiaron tu cuerpo, tu voz y tus ideas.",
+            "Aun así dices «ese soy yo».",
+            "Heráclito miraría el cambio; Parménides buscaría **lo que permanece**."
           ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Puede haber cambio si nada permanece?",
+          "respuesta": "Es difícil afirmarlo. Para decir que algo cambió, necesitamos reconocer algo que siga siendo «eso»."
         }
       ]
     },
     {
       "numero": 4,
-      "tituloCorto": "Realidad física y realidad virtual hoy",
-      "subtituloIndice": "Concepto",
-      "textoVoz": "Realidad física y realidad virtual hoy. Módulo 1 · Origen y Sentido de la Filosofía.",
+      "tituloCorto": "La caverna",
+      "subtituloIndice": "Platón y las apariencias",
+      "textoVoz": "La alegoría invita a examinar lo que tomamos por real.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Realidad física y realidad virtual hoy"
+          "texto": "Los elementos del relato"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Elemento",
+            "Interpretación"
+          ],
+          "filas": [
+            [
+              "Sombras",
+              "Apariencias"
+            ],
+            [
+              "Cadenas",
+              "Lo que impide examinar"
+            ],
+            [
+              "Salida",
+              "Educación y esfuerzo"
+            ],
+            [
+              "Mundo exterior",
+              "Lo que se conoce con la razón"
+            ],
+            [
+              "Sol",
+              "La idea del Bien"
+            ]
+          ]
         },
         {
           "tipo": "parrafo",
-          "texto": "Hoy convivimos con avatares, monedas digitales y relaciones mediadas por pantallas. Aunque no tengan peso físico, producen efectos reales en emociones, leyes y economía, renovando la vieja pregunta sobre qué grados de realidad existen."
+          "texto": "Para Platón, los sentidos muestran cosas cambiantes. La razón alcanza las **Ideas**, que son permanentes. Una flor se marchita; la idea de belleza, no."
         },
         {
-          "tipo": "alerta",
-          "titulo": "Ontología y vida cotidiana",
-          "parrafos": [
-            "Distinguir entre lo ilusorio y lo real no es un juego abstracto: define cómo valoramos experiencias, vínculos y verdad."
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Una caverna de bolsillo",
+          "enunciado": "Un algoritmo te muestra solo cuerpos perfectos.",
+          "pasos": [
+            "Empiezas a creer que todos son así.",
+            "Conversas con más personas y ves las fotos sin editar.",
+            "Comprendes que mirabas una **selección**, no el mundo."
           ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué el liberado siente dolor al salir?",
+          "respuesta": "Porque cambiar de mirada exige abandonar certezas. Aprender también puede incomodar."
         }
       ]
     },
     {
       "numero": 5,
-      "tituloCorto": "Práctica ontológica",
-      "subtituloIndice": "Practica",
-      "textoVoz": "Práctica ontológica. Módulo 1 · Origen y Sentido de la Filosofía.",
+      "tituloCorto": "Aristóteles",
+      "subtituloIndice": "Materia, forma, acto y potencia",
+      "textoVoz": "Aristóteles busca lo permanente en las cosas concretas.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Práctica ontológica"
+          "texto": "Una respuesta intermedia"
         },
         {
-          "tipo": "subtitulo_h3",
-          "texto": "Interroga lo real"
+          "tipo": "parrafo",
+          "texto": "Cada cosa une **materia**, aquello de que está hecha, y **forma**, lo que la hace ser lo que es. La forma no vive en otro mundo: está en la cosa."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Así explica el cambio",
+            "pie": "Cambiar es pasar de poder ser a ser.",
+            "pasos": [
+              {
+                "etiqueta": "Potencia",
+                "expresion": "Lo que puede llegar a ser",
+                "detalle": "Bloque de madera"
+              },
+              {
+                "etiqueta": "Movimiento",
+                "expresion": "El proceso",
+                "detalle": "Tallar"
+              },
+              {
+                "etiqueta": "Acto",
+                "expresion": "Lo que ya es",
+                "detalle": "Guitarra"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Una estudiante de música",
+          "enunciado": "Amanda no toca guitarra, pero puede aprender.",
+          "pasos": [
+            "Hoy es guitarrista en potencia.",
+            "Practica durante un año.",
+            "Ahora lo es **en acto**."
+          ]
         },
         {
           "tipo": "pausa_reflexiva",
-          "pregunta": "Desafío 1: Compara cómo explicarían Platón y Aristóteles qué hace que un árbol sea un árbol.",
-          "respuesta": "Orientación: Contrasta Ideas separadas frente a forma presente en la materia."
-        },
-        {
-          "tipo": "pausa_reflexiva",
-          "pregunta": "Desafío 2: Argumenta si una amistad desarrollada exclusivamente por internet es 'menos real' o simplemente 'otra forma de realidad'.",
-          "respuesta": "Orientación: Define primero qué criterios usas para llamar real a un vínculo."
+          "pregunta": "¿Una piedra es guitarrista en potencia?",
+          "respuesta": "No. No todo puede llegar a ser cualquier cosa: la potencia depende de lo que algo es."
         }
       ]
     },
     {
       "numero": 6,
-      "tituloCorto": "Cierre y vocabulario clave",
-      "subtituloIndice": "Cierre",
-      "textoVoz": "Cierre y vocabulario clave. Módulo 1 · Origen y Sentido de la Filosofía.",
+      "tituloCorto": "El barco de Teseo",
+      "subtituloIndice": "¿Sigue siendo el mismo?",
+      "textoVoz": "La identidad depende del criterio que elijamos y defendamos.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Cierre y vocabulario clave"
+          "texto": "La paradoja"
         },
         {
-          "tipo": "subtitulo_h3",
-          "texto": "Glosario ontológico"
+          "tipo": "parrafo",
+          "texto": "Un barco se repara tabla por tabla hasta que no queda ninguna original. ¿Es el mismo? Y si alguien arma otro barco con las tablas viejas, ¿cuál sería el verdadero?"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Criterio",
+            "Respuesta probable"
+          ],
+          "filas": [
+            [
+              "Materia",
+              "El hecho con las tablas originales"
+            ],
+            [
+              "Forma",
+              "El reparado conserva el diseño"
+            ],
+            [
+              "Continuidad",
+              "El reparado, porque nunca dejó de usarse"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Tu curso",
+          "enunciado": "Durante seis años cambian estudiantes, profesores y sala.",
+          "pasos": [
+            "No queda nadie del primer año.",
+            "Conserva su nombre y su historia.",
+            "Si dices que es el mismo, usas la **continuidad** como criterio."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Hay una respuesta correcta única?",
+          "respuesta": "Se discute. Pero una respuesta es mejor si aclara su criterio y lo aplica de forma coherente."
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Existir y elegir",
+      "subtituloIndice": "El existencialismo",
+      "textoVoz": "Para el existencialismo, nos hacemos a través de nuestras decisiones.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Sartre y Beauvoir"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Una tijera se fabrica para cortar: su función existe antes que ella. Según **Sartre**, con las personas ocurre al revés. Primero existimos y después nos definimos. Por eso somos libres y **responsables**."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "**Simone de Beauvoir** mostró que ser mujer no es un destino biológico. La sociedad asigna roles, y esos roles se pueden cuestionar."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "**Heidegger** preguntó por qué hay algo y no nada. El ser humano es el que puede hacerse esa pregunta, pues sabe que su vida es finita."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · «Así soy yo»",
+          "enunciado": "Bruno grita y dice: «No puedo cambiar, soy así».",
+          "pasos": [
+            "Habla como si su carácter fuera una esencia fija.",
+            "Sartre respondería que también elige cómo actuar.",
+            "La frase puede ser una **excusa**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Libertad no es ausencia de límites",
+          "parrafos": [
+            "No elegimos dónde nacemos ni todas nuestras condiciones. La pregunta es qué hacemos con ellas."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Lo virtual y lo humano",
+      "subtituloIndice": "Preguntas de hoy",
+      "textoVoz": "La tecnología renueva las preguntas ontológicas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "¿Real o virtual?"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Lo **virtual** no es lo mismo que lo falso. Una clase en línea no ocurre en una sala física, pero lo aprendido es real."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Tres preguntas para analizar un caso",
+            "pie": "No respondas solo sí o no.",
+            "nodos": [
+              {
+                "titulo": "Soporte",
+                "detalle": "¿En qué existe?"
+              },
+              {
+                "titulo": "Efectos",
+                "detalle": "¿Qué produce?"
+              },
+              {
+                "titulo": "Dependencia",
+                "detalle": "¿Qué necesita para seguir existiendo?"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 7 · Una mascota digital",
+          "enunciado": "Un niño cuida una mascota en una aplicación.",
+          "pasos": [
+            "No es un ser vivo.",
+            "Existe como programa e imágenes.",
+            "La tristeza del niño, si se borra, es **real**."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Byung-Chul Han advierte que podemos creernos libres mientras nos exigimos rendir sin pausa. ¿Quién decide lo que deseas: tú, la publicidad o ambos?"
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Un perfil de red social eres tú?",
+          "respuesta": "Es una representación elegida. Puede expresar algo tuyo, pero no contiene todo lo que eres."
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Errores frecuentes y síntesis",
+      "subtituloIndice": "Lo esencial antes de practicar",
+      "textoVoz": "Revisa las confusiones comunes y las ideas que debes dominar.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Confusiones comunes"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Error",
+            "Corrección"
+          ],
+          "filas": [
+            [
+              "Solo existe lo que se toca",
+              "Hay modos de existencia distintos"
+            ],
+            [
+              "Heráclito niega el cambio",
+              "Lo pone en el centro"
+            ],
+            [
+              "Las sombras son las Ideas",
+              "Son apariencias"
+            ],
+            [
+              "Potencia es fuerza física",
+              "Es capacidad de llegar a ser"
+            ],
+            [
+              "Virtual es sinónimo de falso",
+              "Puede tener efectos reales"
+            ]
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Cinco ideas para recordar"
         },
         {
           "tipo": "lista_numerada",
           "items": [
-            "Ontología: disciplina filosófica que estudia el ser y los modos de existencia.",
-            "Devenir: proceso continuo de cambio y transformación de las cosas.",
-            "Sustancia: en Aristóteles, ser concreto compuesto de materia y forma.",
-            "Alegoría de la caverna: relato platónico sobre el tránsito de la apariencia a la comprensión racional."
+            "La ontología pregunta por el ser.",
+            "Heráclito y Parménides discuten cambio y permanencia.",
+            "Platón distingue apariencia e Idea.",
+            "Aristóteles une materia y forma.",
+            "La identidad exige un criterio."
           ]
         }
       ]

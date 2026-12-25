@@ -4,194 +4,455 @@
   "curso": "3.º Medio",
   "asignatura": "Filosofía",
   "capituloEtiqueta": "OA 1 · Módulo 1 · Origen y Sentido de la Filosofía",
-  "fuenteMineduc": "Referencia curricular: manual escolar de Filosofía para enseñanza media superior (Mineduc / SM y Santillana), guías docentes y temario oficial de exámenes libres. Redacción, diálogos y actividades de elaboración propia.",
+  "fuenteMineduc": "Referencia: Filosofía 3.º medio, Texto del Estudiante (MINEDUC, 2026), unidad 1, págs. 8 a 30, y temario oficial de exámenes libres. Redacción, ejemplos y diagramas propios.",
   "paginas": [
     {
       "numero": 1,
-      "tituloCorto": "Portada de la guía",
-      "subtituloIndice": "Portada",
-      "textoVoz": "Portada de la guía. Distinguir preguntas filosóficas de preguntas empíricas o cotidianas, reconociendo el asombro y la actitud crítica como motores del pensar..",
+      "tituloCorto": "¿Por qué preguntar tanto?",
+      "subtituloIndice": "El comienzo de la filosofía",
+      "textoVoz": "En esta guía aprenderás qué hace filosófica a una pregunta y con qué herramientas se trabaja.",
       "bloques": [
         {
           "tipo": "apertura",
           "numeroCapitulo": "1",
           "etiquetaUnidad": "Módulo 1 · Origen y Sentido de la Filosofía · OA 1",
-          "titulo": "El Asombro y el Quehacer Filosófico"
+          "titulo": "El asombro y el quehacer filosófico"
         },
         {
-          "tipo": "parrafo",
-          "texto": "Filosofar comienza cuando dejamos de dar por obvio lo que nos rodea. Ya en la Grecia antigua, Platón y Aristóteles observaron que el asombro ante el mundo y nuestra propia existencia impulsa las preguntas más profundas."
+          "tipo": "bajada",
+          "texto": "Es de noche y se corta la luz. Miras el cielo y ves miles de estrellas que siempre estuvieron ahí. De pronto, lo de siempre parece extraño."
         },
         {
-          "tipo": "parrafo",
-          "texto": "En esta guía comprenderás qué distingue a una pregunta filosófica, por qué la filosofía dialoga con las ciencias y la vida cotidiana, y cómo se cultiva una actitud crítica y rigurosa."
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Haces preguntas todos los días",
+            "Algunas no se resuelven con un dato"
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Reconocer una pregunta filosófica",
+            "Explicar el paso del mito al logos",
+            "Distinguir opinión y conocimiento",
+            "Identificar ramas y métodos"
+          ]
         },
         {
           "tipo": "recuadro",
-          "titulo": "Propósito",
+          "titulo": "Amor por la sabiduría",
           "parrafos": [
-            "Reconocerás los rasgos del quehacer filosófico (asombro, duda, universalidad y argumentación) y diferenciarás preguntas filosóficas de consultas meramente fácticas."
+            "Eso significa **filosofía** en griego. No es tener la sabiduría, sino buscarla."
           ]
         }
       ]
     },
     {
       "numero": 2,
-      "tituloCorto": "Qué caracteriza a una pregunta filosófica",
-      "subtituloIndice": "Concepto",
-      "textoVoz": "Qué caracteriza a una pregunta filosófica. Módulo 1 · Origen y Sentido de la Filosofía.",
+      "tituloCorto": "El asombro",
+      "subtituloIndice": "Cuando lo obvio deja de serlo",
+      "textoVoz": "El asombro convierte lo cotidiano en un problema.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Qué caracteriza a una pregunta filosófica"
-        },
-        {
-          "tipo": "subtitulo_h3",
-          "texto": "Comparación de tipos de preguntas"
-        },
-        {
-          "tipo": "tabla",
-          "columnas": [
-            "Tipo de pregunta",
-            "Cómo se responde",
-            "Ejemplo"
-          ],
-          "filas": [
-            [
-              "Cotidiana / práctica",
-              "Con un dato inmediato o decisión puntual",
-              "¿A qué hora pasa el próximo bus?"
-            ],
-            [
-              "Científica / empírica",
-              "Con medición, experimento y observación",
-              "¿A qué temperatura hierve el agua en altura?"
-            ],
-            [
-              "Filosófica",
-              "Con análisis conceptual, crítica y argumentos",
-              "¿Qué hace justa a una ley o valiosa a una vida?"
-            ]
-          ]
+          "texto": "Mirar otra vez"
         },
         {
           "tipo": "parrafo",
-          "texto": "Las preguntas filosóficas son abiertas (no se cierran con una sola medición), radicales (indagan los fundamentos últimos) y universales (involucran la experiencia humana más allá de un caso aislado)."
+          "texto": "Platón y Aristóteles ubicaron el inicio de la filosofía en la admiración. Quien se asombra nota que **no comprende** algo que creía conocido."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "También hay otros caminos. La **duda** pone a prueba lo que creemos. Las **situaciones límite**, como la muerte o la culpa, nos obligan a pensar en lo importante, según Karl Jaspers."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Un reloj detenido",
+          "enunciado": "Sofía ve que su reloj se detuvo.",
+          "pasos": [
+            "Primera pregunta: ¿se acabó la pila?",
+            "Segunda: ¿se detuvo el tiempo o solo el reloj?",
+            "Tercera: ¿qué es el tiempo?",
+            "La última ya no se resuelve cambiando una pila."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Basta con asombrarse para hacer filosofía?",
+          "respuesta": "No. Es el comienzo. Después hay que formular la pregunta, dar razones y examinarlas."
         }
       ]
     },
     {
       "numero": 3,
-      "tituloCorto": "Orígenes del filosofar: asombro, duda y situaciones límite",
-      "subtituloIndice": "Concepto",
-      "textoVoz": "Orígenes del filosofar: asombro, duda y situaciones límite. Módulo 1 · Origen y Sentido de la Filosofía.",
+      "tituloCorto": "Preguntas que abren",
+      "subtituloIndice": "Datos y conceptos",
+      "textoVoz": "Una pregunta filosófica examina conceptos y fundamentos.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Orígenes del filosofar: asombro, duda y situaciones límite"
+          "texto": "Comparar preguntas"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Responde con un dato",
+            "Exige examinar un concepto"
+          ],
+          "filas": [
+            [
+              "¿Cuántos votos obtuvo?",
+              "¿Qué hace legítimo a un gobierno?"
+            ],
+            [
+              "¿Cuánto mide el cuadro?",
+              "¿Qué convierte algo en arte?"
+            ],
+            [
+              "¿Qué edad tienes?",
+              "¿Qué te hace ser tú?"
+            ]
+          ]
         },
         {
           "tipo": "parrafo",
-          "texto": "Karl Jaspers identificó tres fuentes permanentes de la filosofía: el asombro frente a la realidad (como destacaron Platón y Aristóteles), la duda metódica que examina nuestras certezas (como impulsó Descartes) y las situaciones límite como el dolor, la libertad o la finitud humana."
-        },
-        {
-          "tipo": "figura",
-          "figura": {
-            "tipo": "barras_comparacion",
-            "rotulo": "Pilares del ejercicio filosófico (escala 12)",
-            "pie": "Representación proporcional en escala de 12 unidades.",
-            "totalPartes": 12,
-            "barras": [
-              {
-                "etiqueta": "Asombro y pregunta",
-                "pintadas": 4,
-                "color": "primario"
-              },
-              {
-                "etiqueta": "Duda y examen crítico",
-                "pintadas": 4,
-                "color": "naranja"
-              },
-              {
-                "etiqueta": "Diálogo argumentado",
-                "pintadas": 4,
-                "color": "primario"
-              }
-            ]
-          }
-        }
-      ]
-    },
-    {
-      "numero": 4,
-      "tituloCorto": "Ejemplo guiado: transformar un tema en pregunta filosófica",
-      "subtituloIndice": "Ejemplo",
-      "textoVoz": "Ejemplo guiado: transformar un tema en pregunta filosófica. Módulo 1 · Origen y Sentido de la Filosofía.",
-      "bloques": [
-        {
-          "tipo": "subtitulo",
-          "texto": "Ejemplo guiado: transformar un tema en pregunta filosófica"
+          "texto": "Las preguntas filosóficas son **radicales**: van a la raíz. También son abiertas, pero eso no significa que cualquier respuesta sea igual de buena. Unas tienen mejores razones que otras."
         },
         {
           "tipo": "ejemplo",
-          "kicker": "De dato tecnológico a problema filosófico",
-          "enunciado": "Tema: uso de algoritmos que recomiendan qué música escuchar y qué noticias leer.",
+          "kicker": "Ejemplo 2 · Elevar una pregunta",
+          "enunciado": "Tema: los filtros de las fotos.",
           "pasos": [
-            "Paso 1: Pregunta fáctica (no filosófica): '¿Cuántas horas al día usan redes los jóvenes?'",
-            "Paso 2: Eleva el foco hacia el fundamento humano (libertad y autonomía).",
-            "Paso 3: Formula la pregunta filosófica: '¿Seguimos eligiendo libremente cuando un algoritmo moldea de antemano nuestros deseos?'",
-            "Conclusión: La pregunta filosófica interroga el sentido de la libertad y exige argumentos conceptuales."
+            "Dato: ¿cuántas personas los usan?",
+            "Opinión: ¿te gustan?",
+            "Filosófica: ¿puedo mostrarme como soy si elijo cómo aparecer?",
+            "Aparece un concepto: la **autenticidad**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "«Todo es relativo» no es un final",
+          "parrafos": [
+            "Que haya desacuerdo no impide comparar razones. A veces, ahí recién empieza el trabajo."
           ]
         }
       ]
     },
     {
-      "numero": 5,
-      "tituloCorto": "Práctica reflexiva",
-      "subtituloIndice": "Practica",
-      "textoVoz": "Práctica reflexiva. Módulo 1 · Origen y Sentido de la Filosofía.",
+      "numero": 4,
+      "tituloCorto": "Del mito al logos",
+      "subtituloIndice": "Un cambio gradual",
+      "textoVoz": "Los primeros filósofos buscaron explicaciones que se pudieran discutir.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Práctica reflexiva"
+          "texto": "Dos formas de explicar"
         },
         {
-          "tipo": "subtitulo_h3",
-          "texto": "Ejercita el asombro crítico"
+          "tipo": "tabla",
+          "columnas": [
+            "Aspecto",
+            "Mito",
+            "Logos"
+          ],
+          "filas": [
+            [
+              "Recurso",
+              "Relato simbólico",
+              "Razones y observación"
+            ],
+            [
+              "Origen",
+              "Fuerzas o seres extraordinarios",
+              "Principios de la naturaleza"
+            ],
+            [
+              "Se transmite",
+              "Como tradición",
+              "Como tesis que se puede criticar"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Hace unos 2600 años, en Grecia, surgió la pregunta por el **arjé**: ¿de dónde proviene todo?. Tales propuso el agua. Anaxímenes, el aire. Lo importante es que uno podía corregir al otro."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El mito no es una simple mentira. Los relatos de los pueblos originarios expresan preguntas por el origen y enseñan formas de convivir con la naturaleza."
         },
         {
           "tipo": "pausa_reflexiva",
-          "pregunta": "Desafío 1: Explica por qué la filosofía no busca 'ganar una pelea' sino examinar razones junto a otros.",
-          "respuesta": "Orientación: Recuerda el sentido del diálogo socrático y la búsqueda de verdad."
+          "pregunta": "¿Se terminó el mito cuando apareció el logos?",
+          "respuesta": "No. El cambio fue gradual y ambos han convivido en muchas culturas."
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Opinar y saber",
+      "subtituloIndice": "Doxa y episteme",
+      "textoVoz": "Creer algo no es lo mismo que poder fundamentarlo.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Subir un escalón"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "De la opinión al conocimiento",
+            "pie": "El punto de partida puede ser una opinión, si estamos dispuestos a examinarla.",
+            "pasos": [
+              {
+                "etiqueta": "Doxa",
+                "expresion": "Creo que es así",
+                "detalle": "«Todos lo dicen»"
+              },
+              {
+                "etiqueta": "Examen",
+                "expresion": "¿Por qué lo creo?",
+                "detalle": "Buscar razones y objeciones"
+              },
+              {
+                "etiqueta": "Episteme",
+                "expresion": "Puedo fundamentarlo",
+                "detalle": "Conocimiento justificado"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Gaston Bachelard habló de **ruptura epistemológica**: para conocer, a veces hay que abandonar lo que parecía evidente. Vemos moverse al Sol, pero es la Tierra la que gira."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Una costumbre",
+          "enunciado": "«Salir con el pelo mojado resfría».",
+          "pasos": [
+            "¿Quién lo dice? Casi toda la familia.",
+            "¿Qué causa un resfrío? Un virus.",
+            "La creencia era muy común, pero **no estaba fundamentada**."
+          ]
         },
         {
           "tipo": "pausa_reflexiva",
-          "pregunta": "Desafío 2: Formula una pregunta filosófica a partir de la existencia de la inteligencia artificial.",
-          "respuesta": "Orientación: Puedes indagar sobre conciencia, creatividad o responsabilidad moral."
+          "pregunta": "¿Es malo tener opiniones?",
+          "respuesta": "No. El problema es confundirlas con conocimiento o negarse a revisarlas."
         }
       ]
     },
     {
       "numero": 6,
-      "tituloCorto": "Cierre y vocabulario clave",
-      "subtituloIndice": "Cierre",
-      "textoVoz": "Cierre y vocabulario clave. Módulo 1 · Origen y Sentido de la Filosofía.",
+      "tituloCorto": "Las ramas",
+      "subtituloIndice": "Un mapa de preguntas",
+      "textoVoz": "Cada rama de la filosofía estudia un tipo de problema.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Cierre y vocabulario clave"
+          "texto": "Seis preguntas, seis ramas"
         },
         {
-          "tipo": "subtitulo_h3",
-          "texto": "Conceptos clave"
+          "tipo": "tabla",
+          "columnas": [
+            "Rama",
+            "Pregunta"
+          ],
+          "filas": [
+            [
+              "Ontología y metafísica",
+              "¿Qué existe?"
+            ],
+            [
+              "Epistemología",
+              "¿Qué podemos conocer?"
+            ],
+            [
+              "Ética",
+              "¿Qué debo hacer?"
+            ],
+            [
+              "Estética",
+              "¿Qué es lo bello?"
+            ],
+            [
+              "Filosofía política",
+              "¿Qué es un poder justo?"
+            ],
+            [
+              "Lógica",
+              "¿Es correcto este razonamiento?"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Un solo caso, varias ramas",
+          "enunciado": "Una inteligencia artificial pinta un cuadro.",
+          "pasos": [
+            "Estética: ¿es arte?",
+            "Ética: ¿es justo usar obras de otros para entrenarla?",
+            "Ontología: ¿quién es el autor?",
+            "El mismo hecho abre **problemas distintos**."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿A qué rama pertenece «¿puedo confiar en mis sentidos?»?",
+          "respuesta": "A la epistemología, porque pregunta por el conocimiento y sus límites."
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Los métodos",
+      "subtituloIndice": "Caminos para pensar",
+      "textoVoz": "No todos los filósofos investigan del mismo modo.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cuatro caminos"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Método",
+            "Qué hace",
+            "Se asocia con"
+          ],
+          "filas": [
+            [
+              "Mayéutica",
+              "Pregunta hasta revelar contradicciones",
+              "Sócrates"
+            ],
+            [
+              "Duda metódica",
+              "Suspende lo que no es seguro",
+              "Descartes"
+            ],
+            [
+              "Fenomenología",
+              "Describe cómo algo aparece en la experiencia",
+              "Husserl"
+            ],
+            [
+              "Análisis lógico",
+              "Examina lenguaje y razonamientos",
+              "Frege"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Mayéutica en acción",
+          "enunciado": "Ana: «Ser valiente es no tener miedo».",
+          "pasos": [
+            "Luis: «¿Y quien no conoce el peligro?».",
+            "Ana: «No sería valiente, sino imprudente».",
+            "Luis: «Entonces, ¿qué falta en tu definición?».",
+            "La pregunta no entrega la respuesta: **la mejora**."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Dudar de todo impide actuar?",
+          "respuesta": "Descartes usó la duda como método, no como forma de vida. Buscaba una base más firme."
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Filosofar en comunidad",
+      "subtituloIndice": "Leer, dialogar y escribir",
+      "textoVoz": "Pensar por cuenta propia no significa pensar en soledad.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Una rutina posible"
         },
         {
           "tipo": "lista_numerada",
           "items": [
-            "Asombro: capacidad de admirarse y cuestionar lo que parece habitual.",
-            "Duda metódica: suspensión provisional de creencias para examinar su fundamento.",
-            "Mayéutica: método socrático que ayuda a descubrir ideas mediante preguntas guiadas.",
-            "Situación límite: experiencia inevitable de la existencia que despierta reflexión profunda."
+            "**Problema:** ¿qué concepto está en juego?",
+            "**Tesis:** ¿qué sostienes?",
+            "**Razones:** ¿por qué?",
+            "**Objeción:** ¿qué diría alguien que no está de acuerdo?",
+            "**Revisión:** ¿mantienes, ajustas o cambias tu tesis?"
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Un párrafo filosófico",
+          "enunciado": "Problema: ¿mentir es siempre incorrecto?",
+          "pasos": [
+            "Tesis: no siempre.",
+            "Razón: a veces una mentira evita un daño grave.",
+            "Objeción: si todos mienten cuando creen que conviene, nadie confiaría.",
+            "Revisión: solo en casos extremos y sin otra salida."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Un oficio con riesgos",
+          "parrafos": [
+            "Sócrates fue condenado a muerte e Hipatia fue asesinada. Preguntar puede incomodar al poder. Por eso la libertad de pensar **también se defiende**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Errores frecuentes y síntesis",
+      "subtituloIndice": "Lo esencial antes de practicar",
+      "textoVoz": "Revisa las confusiones comunes y las ideas que debes dominar.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Confusiones comunes"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Error",
+            "Corrección"
+          ],
+          "filas": [
+            [
+              "Toda pregunta difícil es filosófica",
+              "Puede ser difícil y resolverse con un dato"
+            ],
+            [
+              "Todas las respuestas valen igual",
+              "Se comparan por sus razones"
+            ],
+            [
+              "El mito es solo una mentira",
+              "Expresa sentidos y preguntas"
+            ],
+            [
+              "Duda es rechazo",
+              "Es un examen"
+            ],
+            [
+              "La filosofía es solo del pasado",
+              "Piensa problemas actuales"
+            ]
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Cinco ideas para recordar"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "El asombro inicia la búsqueda.",
+            "La pregunta filosófica examina conceptos.",
+            "El logos ofrece razones discutibles.",
+            "Doxa y episteme no son lo mismo.",
+            "Cada rama tiene sus preguntas."
           ]
         }
       ]

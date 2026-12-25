@@ -4,176 +4,478 @@
   "curso": "3.º Medio",
   "asignatura": "Filosofía",
   "capituloEtiqueta": "OA 6 · Módulo 2 · Conocimiento y Argumentación",
-  "fuenteMineduc": "Referencia curricular: manual escolar de Filosofía para enseñanza media superior (Mineduc / SM y Santillana), guías docentes y temario oficial de exámenes libres. Redacción, diálogos y actividades de elaboración propia.",
+  "fuenteMineduc": "Referencia: Filosofía 3.º medio, Texto del Estudiante (MINEDUC, 2026), unidad 1, págs. 14 a 29, y unidad 4, págs. 84 a 104, y temario oficial de exámenes libres. Redacción, ejemplos y diagramas propios.",
   "paginas": [
     {
       "numero": 1,
-      "tituloCorto": "Portada de la guía",
-      "subtituloIndice": "Portada",
-      "textoVoz": "Portada de la guía. Construir argumentos válidos y sólidos, diferenciar deducción de inducción y evaluar errores lógicos en textos escritos..",
+      "tituloCorto": "Tener razones",
+      "subtituloIndice": "Pensar con orden",
+      "textoVoz": "En esta guía aprenderás a reconocer, evaluar y construir argumentos.",
       "bloques": [
         {
           "tipo": "apertura",
-          "numeroCapitulo": "6",
+          "numeroCapitulo": "2",
           "etiquetaUnidad": "Módulo 2 · Conocimiento y Argumentación · OA 6",
-          "titulo": "Lógica y Argumentación Filosófica"
+          "titulo": "Lógica y argumentación filosófica"
         },
         {
-          "tipo": "parrafo",
-          "texto": "Argumentar bien es la herramienta central de la filosofía y de la vida democrática. Un buen argumento ofrece premisas claras de las que se desprende legítimamente una conclusión."
+          "tipo": "bajada",
+          "texto": "«Tienes que hacerme caso». «¿Por qué?». «Porque sí». La conversación terminó, pero nadie argumentó."
         },
         {
-          "tipo": "parrafo",
-          "texto": "En esta guía distinguirás razonamientos deductivos e inductivos, diferenciarás validez de verdad, y aprenderás a detectar falacias formales e informales."
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Una opinión puede examinarse",
+            "La inducción llega a conclusiones probables"
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Identificar premisas y conclusión",
+            "Distinguir validez, verdad y solidez",
+            "Reconocer formas válidas y falacias",
+            "Dialogar y responder objeciones"
+          ]
         },
         {
           "tipo": "recuadro",
-          "titulo": "Meta de aprendizaje",
+          "titulo": "Argumento",
           "parrafos": [
-            "Reconocerás premisas y conclusiones, aplicarás reglas deductivas básicas (como modus ponens) y redactarás argumentos sólidos."
+            "Es un conjunto de afirmaciones en que unas, las **premisas**, apoyan a otra, la **conclusión**."
           ]
         }
       ]
     },
     {
       "numero": 2,
-      "tituloCorto": "Deducción frente a inducción",
-      "subtituloIndice": "Concepto",
-      "textoVoz": "Deducción frente a inducción. Módulo 2 · Conocimiento y Argumentación.",
+      "tituloCorto": "Partes de un argumento",
+      "subtituloIndice": "Encontrar lo que se defiende",
+      "textoVoz": "Los conectores ayudan a separar razones y conclusión.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Deducción frente a inducción"
-        },
-        {
-          "tipo": "subtitulo_h3",
-          "texto": "Dos caminos del razonamiento"
+          "texto": "Señales útiles"
         },
         {
           "tipo": "tabla",
           "columnas": [
-            "Tipo",
-            "Dirección lógica",
-            "Garantía de la conclusión"
+            "Anuncian premisas",
+            "Anuncian conclusión"
           ],
           "filas": [
             [
-              "Deductivo",
-              "De premisas generales a una conclusión necesaria",
-              "Si es válido y las premisas son verdaderas, la conclusión es necesariamente verdadera"
+              "porque",
+              "por lo tanto"
             ],
             [
-              "Inductivo",
-              "De casos particulares observados a una generalización",
-              "Conclusión probable, fortalecida por muestra amplia y diversa"
+              "ya que",
+              "entonces"
             ],
             [
-              "Analógico",
-              "Compara dos situaciones semejantes en aspectos relevantes",
-              "Depende de cuán pertinentes sean las similitudes"
+              "puesto que",
+              "en consecuencia"
             ]
           ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Desarmar un argumento",
+          "enunciado": "«Deberíamos plantar árboles en el patio, ya que da mucho sol y no hay sombra».",
+          "pasos": [
+            "Conclusión: deberíamos plantar árboles.",
+            "Premisa 1: da mucho sol.",
+            "Premisa 2: no hay sombra.",
+            "Supuesto: los árboles darán sombra y **queremos tenerla**."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un **supuesto** es una idea que no se dice, pero que el argumento necesita. Muchas discusiones se resuelven cuando se hace visible."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿«Me encanta la lluvia» es un argumento?",
+          "respuesta": "No. Expresa un gusto. No ofrece razones para aceptar una conclusión."
         }
       ]
     },
     {
       "numero": 3,
-      "tituloCorto": "Validez y solidez en lógica",
-      "subtituloIndice": "Concepto",
-      "textoVoz": "Validez y solidez en lógica. Módulo 2 · Conocimiento y Argumentación.",
+      "tituloCorto": "Validez, verdad y solidez",
+      "subtituloIndice": "Tres evaluaciones distintas",
+      "textoVoz": "Primero se mira la estructura; después, el contenido.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Validez y solidez en lógica"
+          "texto": "No las confundas"
         },
         {
-          "tipo": "parrafo",
-          "texto": "La validez depende únicamente de la estructura lógica: un argumento es válido cuando resulta imposible que sus premisas sean verdaderas y su conclusión falsa. Un argumento es sólido cuando además de ser válido, sus premisas son efectivamente verdaderas."
+          "tipo": "tabla",
+          "columnas": [
+            "Concepto",
+            "Se aplica a",
+            "Pregunta"
+          ],
+          "filas": [
+            [
+              "Verdad",
+              "Una afirmación",
+              "¿Es así?"
+            ],
+            [
+              "Validez",
+              "La estructura",
+              "¿Se sigue la conclusión?"
+            ],
+            [
+              "Solidez",
+              "El argumento completo",
+              "¿Es válido y tiene premisas verdaderas?"
+            ]
+          ]
         },
         {
-          "tipo": "parrafo",
-          "texto": "Dos esquemas deductivos válidos clásicos son el Modus Ponens (Si P entonces Q; ocurre P; luego Q) y el Modus Tollens (Si P entonces Q; no ocurre Q; luego no ocurre P)."
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Válido, pero no sólido",
+          "enunciado": "Todos los peces vuelan. El salmón es un pez. Luego, el salmón vuela.",
+          "pasos": [
+            "Si las premisas fueran verdaderas, la conclusión también lo sería: es válido.",
+            "La primera premisa es falsa.",
+            "No es **sólido**."
+          ]
         },
         {
-          "tipo": "alerta",
-          "titulo": "Cuidado con afirmar el consecuente",
-          "parrafos": [
-            "'Si llueve, la calle se moja; la calle está mojada; luego llovió' es una falacia formal: la calle pudo mojarse por un riego o una cañería rota."
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Verdadero, pero mal razonado",
+          "enunciado": "Algunos poetas son chilenos. Gabriela Mistral es poeta. Luego, es chilena.",
+          "pasos": [
+            "La conclusión es verdadera.",
+            "Pero «algunos» no incluye a todos: no se sigue de las premisas.",
+            "Una conclusión verdadera **no asegura** un buen argumento."
           ]
         }
       ]
     },
     {
       "numero": 4,
-      "tituloCorto": "Ejemplo guiado: reconstruir y evaluar un argumento",
-      "subtituloIndice": "Ejemplo",
-      "textoVoz": "Ejemplo guiado: reconstruir y evaluar un argumento. Módulo 2 · Conocimiento y Argumentación.",
+      "tituloCorto": "Formas válidas",
+      "subtituloIndice": "Silogismo y condicionales",
+      "textoVoz": "Una forma válida conserva la verdad de las premisas.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Ejemplo guiado: reconstruir y evaluar un argumento"
+          "texto": "Tres estructuras"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Forma",
+            "Estructura"
+          ],
+          "filas": [
+            [
+              "Silogismo",
+              "Todo A es B. Todo C es A. Luego, todo C es B."
+            ],
+            [
+              "Modus Ponens",
+              "Si P, entonces Q. P. Luego, Q."
+            ],
+            [
+              "Modus Tollens",
+              "Si P, entonces Q. No Q. Luego, no P."
+            ]
+          ]
         },
         {
           "tipo": "ejemplo",
-          "kicker": "Analizar premisas y forma lógica",
-          "enunciado": "Texto: 'Si una norma vulnera derechos fundamentales, debe ser corregida. Esta ordenanza restringe la libertad de expresión sin justificación. Por lo tanto, debe ser corregida.'",
+          "kicker": "Ejemplo 4 · Modus Ponens",
+          "enunciado": "Si el semáforo está en rojo, debo detenerme.",
           "pasos": [
-            "Paso 1: Identifica Premisa 1 (condicional): Si vulnera derechos (P), debe corregirse (Q).",
-            "Paso 2: Identifica Premisa 2: La ordenanza vulnera derechos (P).",
-            "Paso 3: Identifica Conclusión: Debe ser corregida (Q).",
-            "Paso 4: Verifica la forma: corresponde a Modus Ponens, estructura deductivamente válida.",
-            "Conclusión: El argumento es formalmente válido; su solidez final dependerá de comprobar que la premisa 2 sea verdadera."
+            "Está en rojo.",
+            "Luego, debo **detenerme**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Modus Tollens",
+          "enunciado": "Si el horno funciona, calienta.",
+          "pasos": [
+            "No calienta.",
+            "Luego, **no funciona**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Lee la dirección",
+          "parrafos": [
+            "«Si es perro, es mamífero» no significa «si es mamífero, es perro». El condicional no se puede invertir sin más."
           ]
         }
       ]
     },
     {
       "numero": 5,
-      "tituloCorto": "Práctica de argumentación",
-      "subtituloIndice": "Practica",
-      "textoVoz": "Práctica de argumentación. Módulo 2 · Conocimiento y Argumentación.",
+      "tituloCorto": "Falacias formales",
+      "subtituloIndice": "Cuando falla la estructura",
+      "textoVoz": "Dos errores se parecen mucho a las formas válidas.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Práctica de argumentación"
+          "texto": "Los impostores"
         },
         {
-          "tipo": "subtitulo_h3",
-          "texto": "Evalúa razonamientos"
+          "tipo": "tabla",
+          "columnas": [
+            "Falacia",
+            "Estructura",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              "Afirmar el consecuente",
+              "Si P, Q. Q. Luego, P.",
+              "Tiene fiebre; luego, tiene gripe"
+            ],
+            [
+              "Negar el antecedente",
+              "Si P, Q. No P. Luego, no Q.",
+              "No tiene gripe; luego, no tiene fiebre"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Ambas parten de «si tiene gripe, tiene fiebre». Ambas olvidan que la fiebre puede tener **otras causas**."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Probar con un contraejemplo",
+          "enunciado": "«Si es domingo, no hay clases. No hay clases. Luego, es domingo».",
+          "pasos": [
+            "Imagina un feriado que cae martes.",
+            "No hay clases y no es domingo.",
+            "Las premisas se cumplen y la conclusión falla: es **inválido**."
+          ]
         },
         {
           "tipo": "pausa_reflexiva",
-          "pregunta": "Desafío 1: Señala si este razonamiento es deductivo o inductivo: 'Todos los cisnes observados en esta laguna son blancos; probablemente el próximo también lo sea'.",
-          "respuesta": "Orientación: Fíjate si la conclusión es necesaria o probable."
-        },
-        {
-          "tipo": "pausa_reflexiva",
-          "pregunta": "Desafío 2: Construye un argumento válido en forma de Modus Tollens sobre la entrega de un trabajo escolar.",
-          "respuesta": "Orientación: Usa: Si P entonces Q; no Q; por lo tanto, no P."
+          "pregunta": "¿Cómo distingo Modus Ponens de afirmar el consecuente?",
+          "respuesta": "Mira qué afirma la segunda premisa. Si afirma el «si», es válido. Si afirma el «entonces», es falaz."
         }
       ]
     },
     {
       "numero": 6,
-      "tituloCorto": "Cierre y vocabulario clave",
-      "subtituloIndice": "Cierre",
-      "textoVoz": "Cierre y vocabulario clave. Módulo 2 · Conocimiento y Argumentación.",
+      "tituloCorto": "Falacias informales",
+      "subtituloIndice": "Cuando se desvía la discusión",
+      "textoVoz": "Muchos errores no están en la forma, sino en el contenido.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Cierre y vocabulario clave"
+          "texto": "Las más frecuentes"
         },
         {
-          "tipo": "subtitulo_h3",
-          "texto": "Glosario lógico"
+          "tipo": "tabla",
+          "columnas": [
+            "Falacia",
+            "Qué hace"
+          ],
+          "filas": [
+            [
+              "Ad hominem",
+              "Ataca a quien habla"
+            ],
+            [
+              "Generalización apresurada",
+              "Concluye desde pocos casos"
+            ],
+            [
+              "Falsa dicotomía",
+              "Presenta solo dos opciones"
+            ],
+            [
+              "Hombre de paja",
+              "Deforma la postura contraria"
+            ],
+            [
+              "Apelación a la popularidad",
+              "«Todos lo hacen»"
+            ],
+            [
+              "Petición de principio",
+              "La conclusión ya está en las premisas"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 7 · Hombre de paja",
+          "enunciado": "Eva: «Propongo una hora menos de celular al día».",
+          "pasos": [
+            "Raúl: «¡Quieres que vivamos sin tecnología!».",
+            "No fue lo que propuso.",
+            "Se responde a una versión **más fácil de atacar**."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Citar a una experta es falaz?",
+          "respuesta": "No, si es experta en ese tema y su opinión tiene respaldo. Sí es débil si se usa para impedir preguntas."
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Dialogar de verdad",
+      "subtituloIndice": "Escuchar también es argumentar",
+      "textoVoz": "El diálogo filosófico investiga una pregunta en común.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "De conversar a investigar"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Conversación",
+            "Diálogo filosófico"
+          ],
+          "filas": [
+            [
+              "Salta de un tema a otro",
+              "Sigue una pregunta"
+            ],
+            [
+              "Se intercambian opiniones",
+              "Se examinan razones"
+            ],
+            [
+              "Cada uno conserva su idea",
+              "La idea puede cambiar"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los **prejuicios** juzgan antes de conocer. Los **estereotipos** reducen a un grupo a una imagen simple. Ambos impiden escuchar."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Verdad y posverdad"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La **posverdad** aparece cuando pesan más la emoción o la identidad que los hechos. Pregúntate: si este mensaje dijera lo contrario de lo que pienso, ¿lo revisaría con más cuidado?"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 8 · Reformular antes de responder",
+          "enunciado": "Inés: «Prohibir las tareas sería un error».",
+          "pasos": [
+            "Teo: «¿Quieres decir que algunas ayudan a practicar?».",
+            "Inés: «Sí, si son breves».",
+            "Reformular permite discutir la **mejor versión** de la idea."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Construir tu argumento",
+      "subtituloIndice": "De la tesis a la revisión",
+      "textoVoz": "Un buen ensayo muestra cómo piensa quien lo escribe.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cinco movimientos"
         },
         {
           "tipo": "lista_numerada",
           "items": [
-            "Premisa: enunciado que sirve de fundamento o razón dentro de un argumento.",
-            "Conclusión: afirmación que se deriva de las premisas.",
-            "Validez: propiedad estructural donde premisas verdaderas garantizan conclusión verdadera.",
-            "Solidez: argumento que combina estructura válida con premisas verdaderas."
+            "Formula una **tesis** clara.",
+            "Entrega dos **razones** independientes.",
+            "Incluye un **ejemplo**.",
+            "Presenta la **objeción** más fuerte.",
+            "**Responde** y ajusta tu tesis si hace falta."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 9 · ¿Usar IA en las tareas?",
+          "enunciado": "Tesis: se puede usar para revisar, pero no para reemplazar el trabajo propio.",
+          "pasos": [
+            "Razón: aprender exige practicar.",
+            "Objeción: en el trabajo real todos la usarán.",
+            "Respuesta: usarla bien requiere saber **evaluar** lo que entrega.",
+            "Ajuste: indicar siempre cómo se utilizó."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Antes de entregar",
+          "parrafos": [
+            "¿Se entiende tu tesis? ¿Las razones la apoyan? ¿Definiste las palabras clave? ¿Fuiste justo con la postura contraria?"
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Reconocer una buena objeción debilita tu texto?",
+          "respuesta": "No. Muestra honestidad y te permite defender una tesis más precisa."
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Errores frecuentes y síntesis",
+      "subtituloIndice": "Lo esencial antes de practicar",
+      "textoVoz": "Revisa las confusiones comunes y las ideas que debes dominar.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Confusiones comunes"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Error",
+            "Corrección"
+          ],
+          "filas": [
+            [
+              "Válido es verdadero",
+              "La validez se refiere a la estructura"
+            ],
+            [
+              "Conclusión verdadera, buen argumento",
+              "Debe seguirse de las premisas"
+            ],
+            [
+              "Si P, Q equivale a si Q, P",
+              "No se puede invertir sin más"
+            ],
+            [
+              "Debatir es atacar",
+              "Es examinar razones"
+            ],
+            [
+              "Muchos lo creen, luego es cierto",
+              "La popularidad no prueba"
+            ]
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Cinco ideas para recordar"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Distingue premisas y conclusión.",
+            "Sólido es válido con premisas verdaderas.",
+            "Modus Ponens y Modus Tollens son válidos.",
+            "Un contraejemplo muestra que algo es inválido.",
+            "Dialogar exige escuchar y revisar."
           ]
         }
       ]
