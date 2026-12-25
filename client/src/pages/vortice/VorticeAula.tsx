@@ -45,7 +45,9 @@ import { VorticeNavegacionMovil } from "@/components/vortice/VorticeShell";
 import GuiaEstudioModulo from "@/components/vortice/GuiaEstudioModulo";
 import BorradorDigital from "@/components/vortice/BorradorDigital";
 import ActividadesModulo from "@/components/vortice/ActividadesModulo";
-import { obtenerActividadesModulo } from "@/data/actividades-modulo/registro";
+import { esAsignaturaExcluidaActividades, obtenerActividadesModulo } from "@/data/actividades-modulo/registro";
+import { generarActividades, juegosDisponibles } from "@/data/actividades-modulo/generar";
+import type { EstadoJuegos, JuegoId } from "@shared/juegos";
 import { obtenerLibroMineducParaOa } from "@/data/libros-mineduc/registroMineduc";
 
 const VisorLibro = lazy(() => import("@/components/vortice/VisorLibro"));
@@ -472,16 +474,41 @@ export default function VorticeAula() {
 
   const leccionActualBloqueada = !estaModuloDesbloqueado(indiceModuloDeLeccion);
   const nombreAsignaturaActual = asignaturaActiva?.asignatura ?? leccion?.asignatura ?? "";
-  const paquetesActividadesPorModulo = useMemo(
-    () =>
-      leccionesAgrupadas.map(([, items]) =>
-        obtenerActividadesModulo(
-          nombreAsignaturaActual,
-          items.map((item) => item.oaId),
-        ),
-      ),
-    [leccionesAgrupadas, nombreAsignaturaActual],
-  );
+  const juegosLs = esAsignaturaExcluidaActividades(nombreAsignaturaActual) ? null : asignaturaActiva?.levelSubjectId ?? null;
+  const juegosQuery = useQuery<EstadoJuegos>({
+    queryKey: ["/api/vortice/aula/juegos", juegosLs],
+    enabled: juegosLs !== null,
+    queryFn: async () => {
+      const res = await fetch(`/api/vortice/aula/juegos/${encodeURIComponent(juegosLs!)}`, { credentials: "include" });
+      if (!res.ok) throw new Error("No pudimos cargar tus juegos.");
+      return res.json();
+    },
+  });
+  // Si el estado no carga, los juegos se arman igual con las palabras de las lecciones.
+  const juegos = juegosQuery.data;
+  const palabrasPorRepasar = (idxMod: number) =>
+    [...new Set((juegos?.terminados ?? []).filter((t) => t.moduleIndex === idxMod).flatMap((t) => t.falladas))];
+  const paquetesActividadesPorModulo = useMemo(() => {
+    if (!juegosLs) return leccionesAgrupadas.map(() => null);
+    const modulos = leccionesAgrupadas.map(([nombre, items]) => ({
+      nombre, oaIds: items.map((l) => l.oaId),
+      palabras: items.flatMap((l) => [...(juegos?.palabras[l.oaId] ?? []), ...l.vocabulario]),
+    }));
+    return modulos.map((m, i) => {
+      // Un módulo con juegos escritos a mano los conserva hasta que se carguen palabras propias.
+      const escrito = m.oaIds.some((id) => juegos?.palabras[id]) ? null : obtenerActividadesModulo(nombreAsignaturaActual, m.oaIds);
+      return escrito ?? generarActividades(modulos, i, asignaturaActiva?.nivel ?? "", nombreAsignaturaActual, palabrasPorRepasar(i));
+    });
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [leccionesAgrupadas, nombreAsignaturaActual, juegosLs, juegos]);
+  const guardarJuego = async (moduleIndex: number, juego: JuegoId, falladas: string[]) => {
+    const res = await fetch("/api/vortice/aula/juegos", {
+      method: "POST", credentials: "include", headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ levelSubjectId: juegosLs, moduleIndex, juego, falladas }),
+    });
+    if (!res.ok) throw new Error();
+    await queryClient.invalidateQueries({ queryKey: ["/api/vortice/aula/juegos", juegosLs] });
+  };
   const paqueteActividadesActivo =
     actividadesModuloIdx !== null && estaModuloDesbloqueado(actividadesModuloIdx)
       ? (paquetesActividadesPorModulo[actividadesModuloIdx] ?? null)
@@ -929,7 +956,7 @@ export default function VorticeAula() {
                         onClick={() => abrirActividadesModulo(idxMod)}
                       >
                         <span>Actividades didácticas</span>
-                        <span className="vx-aula-repaso-chip">4 juegos</span>
+                        <span className="vx-aula-repaso-chip">{((n) => `${n} ${n === 1 ? "juego" : "juegos"}`)(juegosDisponibles(paquetesActividadesPorModulo[idxMod]!).length)}</span>
                       </button>
                     )}
                     {desbloqueado && (
@@ -980,7 +1007,11 @@ export default function VorticeAula() {
 
             {paqueteActividadesActivo && actividadesModuloIdx !== null ? (
               <ActividadesModulo
+                key={paqueteActividadesActivo.id}
                 paquete={paqueteActividadesActivo}
+                terminados={(juegos?.terminados ?? []).filter((t) => t.moduleIndex === actividadesModuloIdx).map((t) => t.juego)}
+                porRepasar={palabrasPorRepasar(actividadesModuloIdx)}
+                guardar={(juego, falladas) => guardarJuego(actividadesModuloIdx, juego, falladas)}
                 volver={() => setActividadesModuloIdx(null)}
                 abrirPrueba={() => abrirPruebaModulo(actividadesModuloIdx)}
               />

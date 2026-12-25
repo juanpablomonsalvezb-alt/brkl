@@ -90,6 +90,12 @@
   letter-spacing: -0.02em;
 }
 
+.vx-act-repasar {
+  margin: 8px 0 0;
+  font-size: 15px;
+  color: #101A17;
+}
+
 .vx-act-cuerpo {
   padding: 20px 26px 26px;
 }
@@ -97,7 +103,7 @@
 /* Segmented control minimalista */
 .vx-act-tabs {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
   gap: 4px;
   padding: 4px;
   border-radius: 12px;

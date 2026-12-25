@@ -12,11 +12,13 @@ export interface AsignaturaContenido {
   conDiez: number;
   /** Lecciones cuyas respuestas ya actualizan el mapa «Lo que sé». */
   enMapa: number;
+  /** Palabras con definición: las de las lecciones más las cargadas. Con ellas se arman los juegos. */
+  palabras: number;
 }
 
 export type RevisionPreguntas =
   | { ok: false; errores: string[] }
-  | { ok: true; publicado: boolean; curso: string; asignatura: string; nuevas: number; repetidas: number; temas: number; dependencias: number };
+  | { ok: true; publicado: boolean; curso: string; asignatura: string; nuevas: number; repetidas: number; temas: number; dependencias: number; palabras: number };
 
 export type ResultadoMapa = { ok: false; errores: string[] } | { ok: true; lecciones: number; preguntas: number };
 

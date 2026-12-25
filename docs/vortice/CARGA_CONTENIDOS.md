@@ -10,6 +10,7 @@ Desde la semana del 11 de enero de 2027. Qué va en cada lugar y cómo entra. El
 | Videos, podcast e infografías | Aula, Aprendo | Fábrica Multimedia: `piloto/flujo-multimedia.txt` |
 | Diagnóstico, práctica guiada y comprobación | Aula y prueba final | Dentro de cada lección: 1, 2 y 3 preguntas |
 | Banco de preguntas | Autonomía (10 por tema) y ensayos | `/vortice/contenido`, archivo JSON |
+| Palabras para juegos | Aula, Actividades didácticas | Automático con el vocabulario de cada lección; se suman más en `/vortice/contenido` |
 
 ## Orden
 
@@ -37,3 +38,15 @@ El mismo archivo acepta `prerrequisitos`, con o sin preguntas:
 - Reemplaza las dependencias de esa lección; `requiere: []` las quita. Las demás no cambian.
 - Se rechazan círculos y lecciones de otra asignatura.
 - Solo cambian lo que el mapa sugiere. No bloquean ninguna lección.
+
+## Palabras para juegos
+
+Rosco, conecta parejas, clasificador y sopa de letras se arman solos con el vocabulario de las lecciones. Un módulo con
+menos de 6 palabras suma las de módulos anteriores. Matemática no usa estos juegos. Para agregar palabras, el mismo
+archivo acepta `palabras`, con o sin preguntas:
+`{ "leccion": "cie-8b-oa1", "fuenteMineduc": "...", "lista": [{ "termino": "Célula", "definicion": "...", "ejemplo": "..." }] }`.
+
+- La lista reemplaza las palabras cargadas antes en esa lección; `lista: []` las quita. El vocabulario de la lección no cambia.
+- `ejemplo` es opcional: con tres ejemplos en el módulo aparece el clasificador.
+- La sopa usa solo términos de una palabra, sin ñ y de 3 a 12 letras.
+- Los juegos no ponen nota ni bloquean. Se guarda lo que el estudiante falló para que vuelva a aparecer primero.
