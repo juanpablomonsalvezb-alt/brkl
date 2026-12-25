@@ -4,199 +4,449 @@
   "curso": "3.º Medio",
   "asignatura": "Lengua y Literatura",
   "capituloEtiqueta": "OA 1 · Módulo 1 · Interpretación Literaria y Crítica",
-  "fuenteMineduc": "Referencia curricular: manual escolar oficial para enseñanza media superior (Mineduc / SM), guías docentes y temario oficial de exámenes libres. Redacción, análisis y actividades de elaboración propia.",
+  "fuenteMineduc": "Referencia: Lengua y Literatura 3.º medio, Texto del Estudiante (MINEDUC, 2026), unidad 1, págs. 8 a 27, y unidad 4, págs. 111 a 122, y temario oficial de exámenes libres. Redacción, fragmentos y esquemas propios.",
   "paginas": [
     {
       "numero": 1,
-      "tituloCorto": "Portada de la guía",
-      "subtituloIndice": "Portada",
-      "textoVoz": "Portada de la guía. Interpretar obras narrativas, líricas y dramáticas vinculando narrador, tiempo, símbolos y contexto histórico-cultural..",
+      "tituloCorto": "Leer entre líneas",
+      "subtituloIndice": "Interpretar una obra",
+      "textoVoz": "En esta guía aprenderás a proponer un sentido para una obra y a defenderlo con el texto.",
       "bloques": [
         {
           "tipo": "apertura",
           "numeroCapitulo": "1",
           "etiquetaUnidad": "Módulo 1 · Interpretación Literaria y Crítica · OA 1",
-          "titulo": "Interpretación Literaria Fundamentada"
+          "titulo": "Interpretación literaria fundamentada"
         },
         {
-          "tipo": "parrafo",
-          "texto": "Interpretar una obra literaria no equivale a resumir qué ocurrió ni a emitir una impresión sin pruebas: consiste en proponer un sentido profundo y sostenerlo con marcas concretas del texto."
+          "tipo": "bajada",
+          "texto": "«Dejó la taza de su padre en la mesa, como todas las mañanas. Después la guardó limpia». La frase no dice que el padre murió. Pero algo te hace sospecharlo."
         },
         {
-          "tipo": "parrafo",
-          "texto": "En esta guía aprenderás a relacionar decisiones estéticas (tipo de narrador, saltos temporales, figuras retóricas y símbolos) con los conflictos humanos y el contexto cultural de la obra."
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Una historia tiene narrador, personajes y ambiente",
+            "Un mismo texto puede sugerir varias ideas"
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Distinguir resumen e interpretación",
+            "Analizar narrador, tiempo y símbolos",
+            "Reconocer diálogos entre obras",
+            "Fundamentar con evidencia"
+          ]
         },
         {
           "tipo": "recuadro",
-          "titulo": "Propósito",
+          "titulo": "Interpretar",
           "parrafos": [
-            "Formularás hipótesis interpretativas sólidas respaldadas por citas breves y análisis de recursos literarios."
+            "Es proponer un **sentido posible** y mostrar qué elementos del texto lo permiten."
           ]
         }
       ]
     },
     {
       "numero": 2,
-      "tituloCorto": "Recursos literarios que construyen sentido",
-      "subtituloIndice": "Concepto",
-      "textoVoz": "Recursos literarios que construyen sentido. Módulo 1 · Interpretación Literaria y Crítica.",
+      "tituloCorto": "Del resumen a la interpretación",
+      "subtituloIndice": "Tres niveles de lectura",
+      "textoVoz": "Comprender lo que ocurre es el primer paso, no el último.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Recursos literarios que construyen sentido"
-        },
-        {
-          "tipo": "subtitulo_h3",
-          "texto": "Claves para leer más allá de la trama"
+          "texto": "Subir de nivel"
         },
         {
           "tipo": "tabla",
           "columnas": [
-            "Recurso",
-            "Qué observar",
-            "Efecto interpretativo"
+            "Nivel",
+            "Pregunta",
+            "Respuesta sobre la taza"
           ],
           "filas": [
             [
-              "Focalización y narrador",
-              "Quién percibe y desde qué distancia",
-              "Limita o amplía la empatía y la sospecha del lector"
+              "Literal",
+              "¿Qué dice?",
+              "Pone la taza y luego la guarda limpia"
             ],
             [
-              "Anacronías temporales",
-              "Analepsis (recuerdo) y prolepsis (anticipo)",
-              "Revela traumas, culpas o destinos inevitables"
+              "Inferencial",
+              "¿Qué se deduce?",
+              "Nadie la usó"
             ],
             [
-              "Símbolos y motivos",
-              "Objetos, espacios o climas recurrentes",
-              "Condensa conflictos psicológicos o sociales"
-            ],
-            [
-              "Intertextualidad",
-              "Diálogo con mitos u otras obras previas",
-              "Reinterpreta tradiciones desde un presente crítico"
+              "Interpretativo",
+              "¿Qué sentido tiene?",
+              "El hábito mantiene presente a quien falta"
             ]
           ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El resumen queda en el primer nivel. Una interpretación usa los tres: parte de lo que dice el texto, deduce y propone un sentido."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Caso 1 · ¿Resumen o interpretación?",
+          "enunciado": "«Vendió el piano, pero conservó el banquillo».",
+          "pasos": [
+            "Resumen: vendió una cosa y guardó otra.",
+            "Inferencia: el piano le importaba.",
+            "Interpretación: conservar el banquillo muestra que **no puede despedirse** del todo."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Decir «me gustó» es interpretar?",
+          "respuesta": "No. Es una opinión personal. Puede ser un buen comienzo si luego explicas qué recurso produjo ese efecto."
         }
       ]
     },
     {
       "numero": 3,
-      "tituloCorto": "Ejemplo guiado: construir una interpretación",
-      "subtituloIndice": "Ejemplo",
-      "textoVoz": "Ejemplo guiado: construir una interpretación. Módulo 1 · Interpretación Literaria y Crítica.",
+      "tituloCorto": "¿Quién cuenta la historia?",
+      "subtituloIndice": "Narrador y focalización",
+      "textoVoz": "Quien narra decide qué sabemos y desde dónde miramos.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Ejemplo guiado: construir una interpretación"
+          "texto": "Voces y miradas"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Narrador",
+            "Qué sabe",
+            "Efecto"
+          ],
+          "filas": [
+            [
+              "Protagonista",
+              "Lo que vivió",
+              "Cercanía y duda"
+            ],
+            [
+              "Testigo",
+              "Lo que observó",
+              "Mirada parcial"
+            ],
+            [
+              "Omnisciente",
+              "Todo",
+              "Visión amplia"
+            ],
+            [
+              "Objetivo",
+              "Solo lo visible",
+              "Distancia"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La **focalización** es el punto desde el que se percibe la historia. Un narrador en tercera persona también puede mostrarnos solo lo que ve un personaje."
         },
         {
           "tipo": "ejemplo",
-          "kicker": "De la observación textual a la tesis interpretativa",
-          "enunciado": "En un relato breve, un personaje anciano repara relojes detenidos mientras la ciudad se moderniza aceleradamente y el narrador en primera persona repite tres veces la imagen del polvo acumulado.",
+          "kicker": "Caso 2 · La misma visita",
+          "enunciado": "Niña: «Vino un señor muy amable y se llevó el refrigerador».",
           "pasos": [
-            "Paso 1: Identifica el motivo central: relojes detenidos y polvo persistente.",
-            "Paso 2: Relaciona el recurso con el conflicto: el reloj simboliza el deseo de detener un tiempo que lo margina.",
-            "Paso 3: Formula la tesis: 'La obsesión por arreglar relojes refleja la resistencia del protagonista frente al olvido social.'",
-            "Paso 4: Respalda con evidencia del texto (la repetición del polvo y la mirada íntima en primera persona).",
-            "Conclusión: Una interpretación clara une tesis, recurso literario y evidencia verificable."
+            "Madre: «Hoy embargaron la casa».",
+            "La niña no comprende lo que ve.",
+            "El lector sí. Esa distancia hace la escena **más dolorosa**."
           ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Se puede confiar siempre en quien narra?",
+          "respuesta": "No. Puede ignorar datos, mentir o engañarse. Compara lo que afirma con lo que muestran los hechos."
         }
       ]
     },
     {
       "numero": 4,
-      "tituloCorto": "Estructura de una respuesta interpretativa",
-      "subtituloIndice": "Concepto",
-      "textoVoz": "Estructura de una respuesta interpretativa. Módulo 1 · Interpretación Literaria y Crítica.",
+      "tituloCorto": "El tiempo del relato",
+      "subtituloIndice": "Ordenar para provocar",
+      "textoVoz": "Un relato puede alterar el orden de los hechos para dirigir nuestra atención.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Estructura de una respuesta interpretativa"
+          "texto": "Tres movimientos"
         },
         {
-          "tipo": "figura",
-          "figura": {
-            "tipo": "barras_comparacion",
-            "rotulo": "Componentes de un comentario literario sólido (escala 10)",
-            "pie": "Representación proporcional en escala de 10 unidades.",
-            "totalPartes": 10,
-            "barras": [
-              {
-                "etiqueta": "Tesis interpretativa clara",
-                "pintadas": 3,
-                "color": "primario"
-              },
-              {
-                "etiqueta": "Análisis de recursos y citas",
-                "pintadas": 4,
-                "color": "naranja"
-              },
-              {
-                "etiqueta": "Vínculo con contexto humano",
-                "pintadas": 3,
-                "color": "primario"
-              }
+          "tipo": "tabla",
+          "columnas": [
+            "Recurso",
+            "Qué hace",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              "Analepsis",
+              "Vuelve al pasado",
+              "«Años antes, en esa misma calle…»"
+            ],
+            [
+              "Prolepsis",
+              "Adelanta el futuro",
+              "«Nunca más vería esa casa»"
+            ],
+            [
+              "Elipsis",
+              "Omite un período",
+              "«Tres inviernos después…»"
             ]
-          }
+          ]
         },
         {
-          "tipo": "alerta",
-          "titulo": "Evita el simple resumen",
-          "parrafos": [
-            "Contar qué hizo cada personaje solo describe la superficie. Pregúntate siempre por qué el autor eligió esa voz, ese orden o esa metáfora."
+          "tipo": "ejemplo",
+          "kicker": "Caso 3 · Un final anticipado",
+          "enunciado": "«Sonrió para la foto. Sería la última en que estarían los cuatro».",
+          "pasos": [
+            "El presente es alegre.",
+            "La segunda oración adelanta una pérdida.",
+            "Desde ahora, la sonrisa se lee con **tristeza**."
           ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "No basta con nombrar el recurso. Pregunta **por qué** el autor lo ubicó justo ahí: quizás explica un miedo, crea suspenso o cambia el sentido de una escena."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Qué puede significar una elipsis?",
+          "respuesta": "A veces, que nada importante ocurrió. Otras, que ocurrió algo tan doloroso que el narrador prefiere callarlo."
         }
       ]
     },
     {
       "numero": 5,
-      "tituloCorto": "Práctica guiada",
-      "subtituloIndice": "Practica",
-      "textoVoz": "Práctica guiada. Módulo 1 · Interpretación Literaria y Crítica.",
+      "tituloCorto": "Los símbolos",
+      "subtituloIndice": "Cosas que dicen más",
+      "textoVoz": "Un objeto se vuelve símbolo cuando la obra lo carga de significado.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Práctica guiada"
+          "texto": "Cómo reconocerlos"
         },
         {
-          "tipo": "subtitulo_h3",
-          "texto": "Ejercita tu análisis"
+          "tipo": "lista_numerada",
+          "items": [
+            "**Se repite** en momentos importantes.",
+            "**Se relaciona** con un conflicto o una emoción.",
+            "**Cambia** junto con los personajes.",
+            "**Se destaca** por la forma en que es descrito."
+          ]
         },
         {
-          "tipo": "pausa_reflexiva",
-          "pregunta": "Desafío 1: Explica qué efecto distinto produce narrar una injusticia desde un testigo lejano frente a un narrador protagonista.",
-          "respuesta": "Orientación: Compara distancia emocional y acceso a pensamientos internos."
+          "tipo": "parrafo",
+          "texto": "En «Casa tomada», de Julio Cortázar, dos hermanos viven en una casa heredada y van cediendo sus habitaciones ante una presencia que no se explica. La casa puede leerse como la memoria familiar, un refugio o un mundo que se termina."
         },
         {
-          "tipo": "pausa_reflexiva",
-          "pregunta": "Desafío 2: Señala cómo una analepsis (salto al pasado) puede resignificar una decisión que parecía fría en el presente.",
-          "respuesta": "Orientación: Piensa en qué información oculta revela el recuerdo."
+          "tipo": "ejemplo",
+          "kicker": "Caso 4 · Una llave",
+          "enunciado": "Al inicio, Rosa cuelga la llave de su antigua casa en el cuello.",
+          "pasos": [
+            "A mitad del relato, la aprieta cada vez que tiene miedo.",
+            "Al final, la entierra bajo un árbol.",
+            "La llave puede representar el pasado: enterrarla es **empezar de nuevo**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Un símbolo no es una traducción",
+          "parrafos": [
+            "«Rojo = pasión» no funciona siempre. El sentido depende de la obra."
+          ]
         }
       ]
     },
     {
       "numero": 6,
-      "tituloCorto": "Cierre y vocabulario clave",
-      "subtituloIndice": "Cierre",
-      "textoVoz": "Cierre y vocabulario clave. Módulo 1 · Interpretación Literaria y Crítica.",
+      "tituloCorto": "Obras que conversan",
+      "subtituloIndice": "Intertextualidad y contexto",
+      "textoVoz": "Una obra puede recordar otras y también expresar una forma de ver el mundo.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Cierre y vocabulario clave"
+          "texto": "Diálogo entre textos"
         },
         {
-          "tipo": "subtitulo_h3",
-          "texto": "Glosario literario"
+          "tipo": "parrafo",
+          "texto": "La **intertextualidad** aparece cuando un texto alude, transforma o discute otro. Reconocerla exige explicar qué se conserva, qué cambia y para qué."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Caso 5 · Un Ícaro de oficina",
+          "enunciado": "Un joven invierte todo en criptomonedas. Su padre le advierte. Él «sigue subiendo».",
+          "pasos": [
+            "Conserva: advertencia, ambición y caída.",
+            "Cambia: las alas son ahora inversiones.",
+            "Sentido: el mito critica la **confianza sin límites** de hoy."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Leer desde una cultura"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Elicura Chihuailaf escribe desde la cultura mapuche. En su obra importan la oralidad, los sueños, los antepasados y una naturaleza viva. Conocer ese contexto evita leer sus imágenes como simples adornos."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Hay que saber la vida del autor para interpretar?",
+          "respuesta": "Puede ayudar, pero no reemplaza al texto. La obra no es solo un reflejo de su biografía."
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Fundamentar",
+      "subtituloIndice": "De la idea a la evidencia",
+      "textoVoz": "Una interpretación convence cuando muestra el camino entre el texto y la idea.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Tres piezas"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Así se sostiene una interpretación",
+            "pie": "Si falta el análisis, el lector no sabe por qué elegiste esa cita.",
+            "pasos": [
+              {
+                "etiqueta": "Tesis",
+                "expresion": "Qué propones",
+                "detalle": "El padre se siente derrotado"
+              },
+              {
+                "etiqueta": "Evidencia",
+                "expresion": "Dónde se ve",
+                "detalle": "«Bajó la vista ante sus hijas»"
+              },
+              {
+                "etiqueta": "Análisis",
+                "expresion": "Cómo se relaciona",
+                "detalle": "No puede sostener su mirada"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Caso 6 · Mejorar una respuesta",
+          "enunciado": "Primera versión: «El personaje está triste porque sí».",
+          "pasos": [
+            "Agrega evidencia: «Contestó sin levantar la cabeza».",
+            "Agrega análisis: evita mirar para que no noten su pena.",
+            "Ahora hay una **idea, una prueba y una relación**."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Cuántas citas se necesitan?",
+          "respuesta": "No hay un número fijo. Una cita breve y bien analizada vale más que cinco sin explicación."
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Varias lecturas, no cualquiera",
+      "subtituloIndice": "Discutir una interpretación",
+      "textoVoz": "Una obra puede admitir varias lecturas, pero no todas están igual de fundadas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Preguntas de control"
         },
         {
           "tipo": "lista_numerada",
           "items": [
-            "Focalización: ángulo de percepción desde el cual se filtra lo narrado.",
-            "Analepsis: interrupción del orden cronológico para evocar un hecho pasado.",
-            "Intertextualidad: relación explícita o implícita entre dos o más textos.",
-            "Tesis interpretativa: afirmación discutible y fundamentada sobre el sentido de una obra."
+            "¿Qué elementos la apoyan?",
+            "¿Hay alguno que la contradiga?",
+            "¿Explica una parte importante de la obra?",
+            "¿Estoy agregando algo que el texto no permite?"
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Caso 7 · Dos lecturas de un ruido",
+          "enunciado": "Un cuento nunca explica los golpes que se oyen tras la pared.",
+          "pasos": [
+            "Lectura A: es la culpa del protagonista; se oyen cuando miente.",
+            "Lectura B: son extraterrestres, porque me gustan.",
+            "A usa un patrón del texto. B solo expresa **un deseo del lector**."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Un párrafo completo"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "«La taza simboliza una ausencia que la familia no acepta. Cada mañana la hija la pone en la mesa y luego la guarda limpia. Esa repetición muestra que el hábito sigue, aunque nadie la use.»"
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Qué parte es el análisis?",
+          "respuesta": "La última oración: explica cómo la repetición se relaciona con la ausencia."
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Errores frecuentes y síntesis",
+      "subtituloIndice": "Lo esencial antes de practicar",
+      "textoVoz": "Revisa las confusiones comunes y las ideas que debes dominar.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Confusiones comunes"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Error",
+            "Corrección"
+          ],
+          "filas": [
+            [
+              "Contar la historia es interpretarla",
+              "Falta proponer un sentido"
+            ],
+            [
+              "El autor y el narrador son lo mismo",
+              "El narrador es una voz creada"
+            ],
+            [
+              "Todo objeto es un símbolo",
+              "Debe tener relevancia en la obra"
+            ],
+            [
+              "Hay una sola lectura correcta",
+              "Puede haber varias bien fundadas"
+            ],
+            [
+              "Cualquier lectura vale",
+              "Necesita evidencia"
+            ]
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Cinco ideas para recordar"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Interpretar es proponer un sentido.",
+            "El narrador limita lo que sabemos.",
+            "El orden temporal produce efectos.",
+            "Los símbolos se construyen en la obra.",
+            "Tesis, evidencia y análisis van juntos."
           ]
         }
       ]

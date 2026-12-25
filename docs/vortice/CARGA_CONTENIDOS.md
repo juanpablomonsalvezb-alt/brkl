@@ -90,3 +90,4 @@ Los paquetes listos viven en `docs/vortice/contenido/<curso>/<asignatura>.json`,
 | 3.º medio | Ciencias para la Ciudadanía | 40 de práctica y 12 de prueba | 4, de 9 páginas |
 | 3.º medio | Educación Ciudadana | 60 de práctica y 18 de prueba | 6, de 9 páginas |
 | 3.º medio | Filosofía | 40 de práctica y 12 de prueba | 4, de 9 páginas |
+| 3.º medio | Lengua y Literatura | 40 de práctica y 12 de prueba | 4, de 9 páginas |

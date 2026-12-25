@@ -4,204 +4,470 @@
   "curso": "3.º Medio",
   "asignatura": "Lengua y Literatura",
   "capituloEtiqueta": "OA 3 · Módulo 1 · Interpretación Literaria y Crítica",
-  "fuenteMineduc": "Referencia curricular: manual escolar oficial para enseñanza media superior (Mineduc / SM), guías docentes y temario oficial de exámenes libres. Redacción, análisis y actividades de elaboración propia.",
+  "fuenteMineduc": "Referencia: Lengua y Literatura 3.º medio, Texto del Estudiante (MINEDUC, 2026), unidad 2, págs. 50 a 60, y unidad 3, págs. 83 a 91, y temario oficial de exámenes libres. Redacción, fragmentos y esquemas propios.",
   "paginas": [
     {
       "numero": 1,
-      "tituloCorto": "Portada de la guía",
-      "subtituloIndice": "Portada",
-      "textoVoz": "Portada de la guía. Distinguir tesis, argumentos, recursos persuasivos, calidad de fuentes y posibles falacias en textos no literarios..",
+      "tituloCorto": "¿Por qué debería creerte?",
+      "subtituloIndice": "Leer con criterio",
+      "textoVoz": "En esta guía aprenderás a examinar columnas, reportajes y publicaciones antes de aceptar lo que dicen.",
       "bloques": [
         {
           "tipo": "apertura",
-          "numeroCapitulo": "3",
+          "numeroCapitulo": "2",
           "etiquetaUnidad": "Módulo 1 · Interpretación Literaria y Crítica · OA 3",
-          "titulo": "Lectura Crítica de Géneros No Literarios"
+          "titulo": "Lectura crítica de géneros no literarios"
         },
         {
-          "tipo": "parrafo",
-          "texto": "Cada día leemos columnas de opinión, editoriales, informes científicos y reportajes que buscan informarnos o convencernos. Leer críticamente exige revisar qué sostiene el emisor, qué pruebas ofrece y qué deja fuera."
+          "tipo": "bajada",
+          "texto": "Un titular dice: «Expertos confirman que dormir menos te hace exitoso». Suena serio. ¿Qué expertos? ¿Exitoso en qué?"
         },
         {
-          "tipo": "parrafo",
-          "texto": "En esta guía aprenderás a desarmar la estructura argumentativa de un texto no literario y a detectar sesgos, recursos retóricos y falacias frecuentes."
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Una opinión se diferencia de un hecho",
+            "Un argumento necesita razones"
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Reconocer propósito y punto de vista",
+            "Separar tesis, argumentos y respaldos",
+            "Detectar falacias y sesgos",
+            "Comparar fuentes sobre un tema"
+          ]
         },
         {
           "tipo": "recuadro",
-          "titulo": "Meta de aprendizaje",
+          "titulo": "Leer críticamente",
           "parrafos": [
-            "Evaluarás la solidez de los argumentos, la confiabilidad de las fuentes y la intención comunicativa en textos públicos."
+            "No es desconfiar de todo. Es **pedir razones** y evaluar si son suficientes."
           ]
         }
       ]
     },
     {
       "numero": 2,
-      "tituloCorto": "Anatomía del texto argumentativo",
-      "subtituloIndice": "Concepto",
-      "textoVoz": "Anatomía del texto argumentativo. Módulo 1 · Interpretación Literaria y Crítica.",
+      "tituloCorto": "¿Quién habla y para qué?",
+      "subtituloIndice": "La situación comunicativa",
+      "textoVoz": "Todo texto tiene un emisor, un propósito y una audiencia.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Anatomía del texto argumentativo"
-        },
-        {
-          "tipo": "subtitulo_h3",
-          "texto": "Piezas clave para evaluar un discurso"
+          "texto": "Cuatro preguntas iniciales"
         },
         {
           "tipo": "tabla",
           "columnas": [
-            "Elemento",
-            "Pregunta guía",
-            "Ejemplo"
+            "Pregunta",
+            "Ayuda a descubrir"
           ],
           "filas": [
             [
-              "Tesis",
-              "¿Qué postura defiende el autor?",
-              "El transporte público nocturno debe ampliarse."
+              "¿Quién escribe?",
+              "Su experiencia e intereses"
             ],
             [
-              "Base y garantía",
-              "¿Qué razones y principios la sostienen?",
-              "Reduce accidentes y favorece a trabajadores por turnos."
+              "¿Para qué?",
+              "Informar, convencer o movilizar"
             ],
             [
-              "Respaldo",
-              "¿Qué datos, estudios o cifras la prueban?",
-              "Estadísticas municipales de movilidad nocturna."
+              "¿A quién?",
+              "La audiencia y el tono"
             ],
             [
-              "Contraargumento",
-              "¿Qué objeción anticipa y refuta?",
-              "El costo operativo se compensa con menor congestión."
+              "¿Cuándo y dónde?",
+              "El contexto"
             ]
           ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Caso 1 · Una columna sobre bebidas",
+          "enunciado": "Un texto afirma que las bebidas azucaradas no son dañinas.",
+          "pasos": [
+            "Lo firma el gerente de una fábrica de bebidas.",
+            "Su interés no prueba que mienta.",
+            "Pero obliga a **buscar otras fuentes** y a revisar sus datos."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Un autor con intereses siempre está equivocado?",
+          "respuesta": "No. Hay que considerar su interés y, además, evaluar sus razones."
         }
       ]
     },
     {
       "numero": 3,
-      "tituloCorto": "Detectar falacias y sesgos persuasivos",
-      "subtituloIndice": "Concepto",
-      "textoVoz": "Detectar falacias y sesgos persuasivos. Módulo 1 · Interpretación Literaria y Crítica.",
+      "tituloCorto": "Hechos, opiniones e inferencias",
+      "subtituloIndice": "Separar para evaluar",
+      "textoVoz": "Cada tipo de afirmación se examina de manera distinta.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Detectar falacias y sesgos persuasivos"
-        },
-        {
-          "tipo": "parrafo",
-          "texto": "Una falacia es un razonamiento aparentemente convincente pero lógicamente inválido. Reconocerlas te protege frente a manipulaciones en debates públicos y medios."
-        },
-        {
-          "tipo": "subtitulo_h3",
-          "texto": "Falacias comunes en el debate público"
+          "texto": "Tres afirmaciones sobre una plaza"
         },
         {
           "tipo": "tabla",
           "columnas": [
-            "Falacia",
-            "En qué consiste",
-            "Cómo identificarla"
+            "Tipo",
+            "Ejemplo",
+            "Cómo se evalúa"
           ],
           "filas": [
             [
-              "Ad hominem",
-              "Ataca a la persona en vez de refutar su idea",
-              "'Su propuesta no sirve porque es muy joven.'"
+              "Hecho",
+              "Tiene 12 árboles",
+              "Se comprueba"
             ],
             [
-              "Falso dilema",
-              "Reduce un problema complejo a dos extremos",
-              "'O prohíbes toda tecnología o pierdes la educación.'"
+              "Opinión",
+              "Es una plaza triste",
+              "Se piden razones"
             ],
             [
-              "Generalización apresurada",
-              "Concluye una regla general desde pocos casos",
-              "'Conocí dos buses atrasados; todo el sistema falla.'"
-            ],
-            [
-              "Apelación a la autoridad",
-              "Cita una figura famosa fuera de su especialidad",
-              "'Un actor famoso dice que esa dieta cura todo.'"
+              "Inferencia",
+              "Debe haber poca sombra",
+              "Se revisa si se deduce"
             ]
           ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un texto puede mezclarlos en una sola frase: «La **lamentable** plaza tiene 12 árboles». El número es un hecho; el adjetivo valora."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Caso 2 · Limpiar una frase",
+          "enunciado": "«El desastroso plan costó 40 millones».",
+          "pasos": [
+            "Hecho: costó 40 millones.",
+            "Valoración: «desastroso».",
+            "Pregunta: ¿qué resultados tuvo para llamarlo así?",
+            "Separar permite **discutir cada parte**."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Una opinión puede ser falsa?",
+          "respuesta": "Más que falsa, puede estar mal fundamentada o apoyarse en datos falsos."
         }
       ]
     },
     {
       "numero": 4,
-      "tituloCorto": "Ejemplo guiado: auditar una columna",
-      "subtituloIndice": "Ejemplo",
-      "textoVoz": "Ejemplo guiado: auditar una columna. Módulo 1 · Interpretación Literaria y Crítica.",
+      "tituloCorto": "La estructura del argumento",
+      "subtituloIndice": "Tesis, razón y respaldo",
+      "textoVoz": "Un argumento muestra por qué aceptar una idea.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Ejemplo guiado: auditar una columna"
+          "texto": "Las piezas"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Tesis: el colegio debería tener un huerto",
+            "pie": "Cada parte responde a una pregunta diferente.",
+            "nodos": [
+              {
+                "titulo": "Argumento",
+                "detalle": "¿Por qué? Permite aprender ciencias"
+              },
+              {
+                "titulo": "Respaldo",
+                "detalle": "¿Con qué pruebas? Resultados de un curso piloto"
+              },
+              {
+                "titulo": "Contraargumento",
+                "detalle": "¿Qué se objeta? Requiere tiempo de cuidado"
+              },
+              {
+                "titulo": "Refutación",
+                "detalle": "¿Qué se responde? Se organizan turnos"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El respaldo puede ser un dato, un estudio, un ejemplo o un testimonio. Debe ser **pertinente**: hablar de lo mismo que la tesis."
         },
         {
           "tipo": "ejemplo",
-          "kicker": "Evaluar respaldo y sesgo en un texto de opinión",
-          "enunciado": "Una columna afirma: 'Las bibliotecas físicas están muertas porque nadie menor de veinte años lee papel; los datos sobran cuando basta mirar el metro'.",
+          "kicker": "Caso 3 · Un respaldo que no respalda",
+          "enunciado": "Tesis: las clases deberían comenzar más tarde.",
           "pasos": [
-            "Paso 1: Identifica la tesis: las bibliotecas físicas serían obsoletas.",
-            "Paso 2: Evalúa el respaldo: no cita cifras ni encuestas, solo una observación casual.",
-            "Paso 3: Detecta la falacia: generalización apresurada y desprecio por evidencia verificable.",
-            "Paso 4: Formula una crítica fundamentada exigiendo estadísticas reales de préstamos y uso comunitario.",
-            "Conclusión: La postura carece de respaldo verificable y confunde impresión personal con evidencia."
+            "Respaldo: el edificio del colegio tiene cuarenta años.",
+            "El dato puede ser verdadero.",
+            "Pero **no se relaciona** con la tesis."
           ]
         }
       ]
     },
     {
       "numero": 5,
-      "tituloCorto": "Práctica de lectura crítica",
-      "subtituloIndice": "Practica",
-      "textoVoz": "Práctica de lectura crítica. Módulo 1 · Interpretación Literaria y Crítica.",
+      "tituloCorto": "¿Son confiables los datos?",
+      "subtituloIndice": "Encuestas, cifras y gráficos",
+      "textoVoz": "Un número impresiona, pero hay que saber de dónde viene.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Práctica de lectura crítica"
+          "texto": "Revisión rápida"
         },
         {
-          "tipo": "subtitulo_h3",
-          "texto": "Aplica criterios críticos"
+          "tipo": "lista_numerada",
+          "items": [
+            "**Fuente:** ¿quién lo produjo?",
+            "**Fecha:** ¿sigue vigente?",
+            "**Muestra:** ¿cuántas personas y cómo se eligieron?",
+            "**Pregunta:** ¿orientaba la respuesta?",
+            "**Comparación:** ¿respecto de qué?"
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Caso 4 · «El 80 % prefiere uniforme»",
+          "enunciado": "Se consultó a 10 apoderados en una reunión.",
+          "pasos": [
+            "Ocho dijeron que sí.",
+            "La comunidad tiene 600 familias.",
+            "El porcentaje está bien calculado, pero la muestra **no permite generalizar**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Caso 5 · Una pregunta inclinada",
+          "enunciado": "«¿Apoya la absurda idea de eliminar los recreos?»",
+          "pasos": [
+            "La palabra «absurda» sugiere la respuesta.",
+            "Versión neutral: «¿Está de acuerdo con eliminar los recreos?»."
+          ]
         },
         {
           "tipo": "pausa_reflexiva",
-          "pregunta": "Desafío 1: Identifica qué falacia aparece en: 'Si no apruebas esta reforma tal como está, demuestras que no te importa el país'.",
-          "respuesta": "Orientación: Observa si reduce el debate a solo dos opciones extremas."
-        },
-        {
-          "tipo": "pausa_reflexiva",
-          "pregunta": "Desafío 2: Propón dos criterios concretos para verificar si una cifra citada en un reportaje es confiable.",
-          "respuesta": "Orientación: Considera origen del estudio, fecha y metodología."
+          "pregunta": "Dos cosas ocurren al mismo tiempo. ¿Una causó la otra?",
+          "respuesta": "No necesariamente. Puede ser coincidencia o haber una tercera causa."
         }
       ]
     },
     {
       "numero": 6,
-      "tituloCorto": "Cierre y vocabulario clave",
-      "subtituloIndice": "Cierre",
-      "textoVoz": "Cierre y vocabulario clave. Módulo 1 · Interpretación Literaria y Crítica.",
+      "tituloCorto": "Falacias",
+      "subtituloIndice": "Argumentos que engañan",
+      "textoVoz": "Una falacia parece un buen argumento, pero no apoya de verdad su conclusión.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Cierre y vocabulario clave"
+          "texto": "Cinco para reconocer"
         },
         {
-          "tipo": "subtitulo_h3",
-          "texto": "Conceptos clave"
+          "tipo": "tabla",
+          "columnas": [
+            "Falacia",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              "Ad hominem",
+              "«No opines, eres muy joven»"
+            ],
+            [
+              "Falso dilema",
+              "«O estás conmigo o contra mí»"
+            ],
+            [
+              "Generalización apresurada",
+              "«Me asaltaron allí: todos son delincuentes»"
+            ],
+            [
+              "Apelación a la tradición",
+              "«Siempre se hizo así»"
+            ],
+            [
+              "Apelación a la mayoría",
+              "«Todos lo compran, debe ser bueno»"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Caso 6 · Reparar un argumento",
+          "enunciado": "«Es tradición, así que hay que mantener la fiesta».",
+          "pasos": [
+            "La antigüedad no basta.",
+            "Nueva razón: reúne a los vecinos y financia el centro comunitario.",
+            "Ahora hay **un beneficio que se puede evaluar**."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Si un argumento es falaz, ¿la conclusión es falsa?",
+          "respuesta": "No necesariamente. Puede ser verdadera por otras razones. Lo que falla es ese argumento."
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Sesgo y silencios",
+      "subtituloIndice": "Lo que las palabras orientan",
+      "textoVoz": "Un texto también toma posición por lo que elige y por lo que omite.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Un hecho, tres titulares"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Titular",
+            "Efecto"
+          ],
+          "filas": [
+            [
+              "«Vecinos protestan por la obra»",
+              "Relativamente neutro"
+            ],
+            [
+              "«Vecinos valientes enfrentan la obra»",
+              "Favorece a los vecinos"
+            ],
+            [
+              "«Grupo entorpece el progreso»",
+              "Favorece la obra"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Mira adjetivos, verbos, fotografías y voces citadas. Si un reportaje sobre una obra no entrevista a quienes viven al lado, falta una perspectiva importante."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Caso 7 · Verbos que juzgan",
+          "enunciado": "«El alcalde **explicó** los gastos».",
+          "pasos": [
+            "«El alcalde **se excusó** por los gastos».",
+            "El hecho puede ser el mismo.",
+            "El segundo verbo sugiere **culpa**."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Existe un texto totalmente neutral?",
+          "respuesta": "Es difícil: siempre se selecciona. Pero hay textos más transparentes, equilibrados y verificables que otros."
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Comparar textos",
+      "subtituloIndice": "Dos visiones, un tema",
+      "textoVoz": "Leer más de una fuente permite distinguir acuerdos, desacuerdos y vacíos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Una tabla para pensar"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Criterio",
+            "Columna A",
+            "Columna B"
+          ],
+          "filas": [
+            [
+              "Tesis",
+              "Cerrar el centro a los autos",
+              "Mantener el tránsito"
+            ],
+            [
+              "Argumento",
+              "Menos ruido",
+              "Más clientes"
+            ],
+            [
+              "Respaldo",
+              "Mediciones de sonido",
+              "Opinión de 3 locatarios"
+            ],
+            [
+              "Falta",
+              "Efecto en el comercio",
+              "Efecto en la salud"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Tradiciones, ciudad y medioambiente son temas con valores en disputa. Comparar no obliga a quedarse en el medio: permite tomar una posición **mejor informada**."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Caso 8 · Una conclusión crítica",
+          "enunciado": "«La columna A tiene un respaldo más sólido, pues presenta mediciones.»",
+          "pasos": [
+            "«Sin embargo, no considera a los comerciantes.»",
+            "«Haría falta conocer sus ventas antes y después.»",
+            "Reconoce una fortaleza, un límite y **lo que falta averiguar**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Errores frecuentes y síntesis",
+      "subtituloIndice": "Lo esencial antes de practicar",
+      "textoVoz": "Revisa las confusiones comunes y las ideas que debes dominar.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Confusiones comunes"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Error",
+            "Corrección"
+          ],
+          "filas": [
+            [
+              "Criticar es encontrar todo malo",
+              "También reconoce fortalezas"
+            ],
+            [
+              "Un número siempre prueba",
+              "Depende de cómo se obtuvo"
+            ],
+            [
+              "Quien tiene interés miente",
+              "Hay que revisar sus razones"
+            ],
+            [
+              "Una falacia prueba que la tesis es falsa",
+              "Solo invalida ese apoyo"
+            ],
+            [
+              "Lo tradicional es correcto",
+              "Necesita otras razones"
+            ]
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Cinco ideas para recordar"
         },
         {
           "tipo": "lista_numerada",
           "items": [
-            "Respaldo: evidencia empírica, cifra o estudio que valida una razón.",
-            "Sesgo: inclinación sistemática que selecciona solo datos favorables a una postura.",
-            "Falacia: error de razonamiento con apariencia de argumento válido.",
-            "Contraargumentación: examen honesto de objeciones contrarias para fortalecer la tesis."
+            "Identifica emisor, propósito y audiencia.",
+            "Separa hechos y valoraciones.",
+            "Evalúa la muestra y la fuente.",
+            "Reconoce falacias.",
+            "Compara voces y busca lo que falta."
           ]
         }
       ]
