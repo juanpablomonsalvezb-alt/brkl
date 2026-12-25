@@ -4,148 +4,487 @@
   "curso": "4.º Medio",
   "asignatura": "Educación Ciudadana",
   "capituloEtiqueta": "OA 6 · Módulo 2 · Valores Democráticos y Medios",
-  "fuenteMineduc": "Referencia curricular: manual escolar oficial del área ciudadana para media superior (Mineduc / SM) y temario oficial de exámenes libres. Redacción, casos y actividades de elaboración propia.",
+  "fuenteMineduc": "Referencia: Textos del Estudiante de Educación Ciudadana 3.º y 4.º medio (MINEDUC), edición anterior, págs. 156 a 175, y edición 2026, págs. 30 y 31, y temario oficial de exámenes libres. Redacción, casos y esquemas propios.",
   "paginas": [
     {
       "numero": 1,
-      "tituloCorto": "Portada de la guía",
-      "subtituloIndice": "Portada",
-      "textoVoz": "Portada de la guía. Analizar libertad de prensa, pluralismo informativo, desinformación, privacidad de datos y responsabilidad ciudadana en medios digitales..",
+      "tituloCorto": "Informarse es participar",
+      "subtituloIndice": "Medios, redes y democracia",
+      "textoVoz": "En esta guía aprenderás a evaluar mensajes, proteger tus datos y participar con responsabilidad.",
       "bloques": [
         {
           "tipo": "apertura",
-          "numeroCapitulo": "6",
+          "numeroCapitulo": "5",
           "etiquetaUnidad": "Módulo 2 · Valores Democráticos y Medios · OA 6",
-          "titulo": "Medios de Comunicación, Redes y Opinión Pública"
+          "titulo": "Medios de comunicación, redes y opinión pública"
         },
         {
-          "tipo": "parrafo",
-          "texto": "Los medios de comunicación y las plataformas digitales forman el ágora pública donde hoy se discuten leyes, elecciones y crisis. Bien usados amplían voces y fiscalizan al poder; mal usados propagan noticias falsas, polarización y acoso."
+          "tipo": "bajada",
+          "texto": "Lo que sabes del país llega casi siempre por una pantalla. Entender quién habla, qué muestra y qué omite es parte de ser ciudadano."
         },
         {
-          "tipo": "parrafo",
-          "texto": "En esta guía evaluarás las oportunidades y riesgos del ecosistema mediático actual y tus derechos y deberes como ciudadano digital."
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "La libertad de expresión es un derecho",
+            "Las redes seleccionan lo que ves"
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Explicar cómo influyen los medios en la opinión pública",
+            "Reconocer los límites de la libertad de expresión",
+            "Clasificar distintos tipos de desinformación",
+            "Verificar un mensaje y cuidar tu privacidad"
+          ]
         },
         {
           "tipo": "recuadro",
-          "titulo": "Propósito",
+          "titulo": "Tres preguntas ante cualquier mensaje",
           "parrafos": [
-            "Distinguirás libertad de expresión de desinformación o discurso de odio, y aplicarás criterios de alfabetización mediática y resguardo de datos."
+            "¿Quién lo dice? ¿Con qué pruebas? ¿Para qué lo difunde?"
           ]
         }
       ]
     },
     {
       "numero": 2,
-      "tituloCorto": "Oportunidades y riesgos del ecosistema digital",
-      "subtituloIndice": "Concepto",
-      "textoVoz": "Oportunidades y riesgos del ecosistema digital. Módulo 2 · Valores Democráticos y Medios.",
+      "tituloCorto": "Para qué sirven los medios",
+      "subtituloIndice": "Funciones y responsabilidades",
+      "textoVoz": "Los medios informan, educan, entretienen y vigilan a quienes tienen poder.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Oportunidades y riesgos del ecosistema digital"
-        },
-        {
-          "tipo": "subtitulo_h3",
-          "texto": "Balance democrático de medios y redes"
+          "texto": "Más que noticias"
         },
         {
           "tipo": "tabla",
           "columnas": [
-            "Dimensión",
-            "Oportunidad democrática",
-            "Riesgo a vigilar"
+            "Función",
+            "Ejemplo"
           ],
           "filas": [
             [
-              "Acceso a información",
-              "Pluralidad de fuentes, periodismo investigativo y datos abiertos",
-              "Desinformación viral, deepfakes y noticias falsas"
+              "Informar",
+              "Avisar sobre una alerta de tsunami"
             ],
             [
-              "Participación",
-              "Movilización cívica, visibilización de causas locales y debate",
-              "Polarización extrema, bots y discursos de odio"
+              "Educar",
+              "Explicar cómo se vota"
             ],
             [
-              "Datos personales",
-              "Servicios públicos digitales ágiles y personalizados",
-              "Perfilamiento opaco, robo de identidad y vigilancia abusiva"
+              "Entretener",
+              "Transmitir un partido o una serie"
+            ],
+            [
+              "Fiscalizar",
+              "Investigar un contrato público dudoso"
+            ],
+            [
+              "Dar espacio al debate",
+              "Reunir posturas distintas sobre una ley"
             ]
           ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Muchos medios se financian con publicidad y pertenecen a empresas o grupos. Eso no los vuelve falsos, pero puede influir en qué temas cubren. Cada uno tiene además una **línea editorial**, es decir, valores y prioridades propios."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El **pluralismo** exige que existan voces variadas. Si pocos dueños controlan casi todos los medios, ciertos temas y regiones desaparecen del debate."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Tener línea editorial es mentir?",
+          "respuesta": "No. Un medio puede tener una postura y ser riguroso. Mentir es presentar como cierto algo que sabe falso."
         }
       ]
     },
     {
       "numero": 3,
-      "tituloCorto": "Ejemplo guiado: libertad de expresión y sus límites",
-      "subtituloIndice": "Ejemplo",
-      "textoVoz": "Ejemplo guiado: libertad de expresión y sus límites. Módulo 2 · Valores Democráticos y Medios.",
+      "tituloCorto": "Cómo se forma la opinión pública",
+      "subtituloIndice": "Agenda y líderes de opinión",
+      "textoVoz": "Los medios influyen en los temas que discutimos y en quiénes los interpretan.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Ejemplo guiado: libertad de expresión y sus límites"
+          "texto": "Dos teorías"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Teoría",
+            "Idea central",
+            "Señal para reconocerla"
+          ],
+          "filas": [
+            [
+              "Agenda setting",
+              "Los medios influyen en **qué** temas nos importan",
+              "Un asunto se repite en todas las portadas"
+            ],
+            [
+              "Dos pasos",
+              "El mensaje pasa por líderes de opinión",
+              "Muchos repiten la interpretación de una figura"
+            ]
+          ]
         },
         {
           "tipo": "ejemplo",
-          "kicker": "Evaluar un conflicto entre expresión y derechos de terceros",
-          "enunciado": "Una cuenta viral publica datos privados falsos acusando sin pruebas de un delito a un vecino para incitar agresiones en su contra.",
+          "kicker": "Caso 1 · Una semana de portadas",
+          "enunciado": "Todos los noticiarios abren cinco días con asaltos. La preocupación sube, pero las denuncias son las mismas del mes anterior.",
           "pasos": [
-            "Paso 1: Reconoce el valor de la libertad de expresión: protege la crítica política, la opinión diversa y el periodismo libre.",
-            "Paso 2: Identifica sus límites democráticos legítimos: no ampara la calumnia, la violación de privacidad ni la incitación a la violencia.",
-            "Paso 3: Define la respuesta responsable: rectificación, denuncia por vías legales y rechazo ciudadano al acoso digital.",
-            "Conclusión: Una esfera pública sana defiende vigorosamente la prensa libre y la crítica, pero frena el engaño deliberado y el odio."
+            "Qué cambió: la cobertura.",
+            "Qué no cambió: el número de denuncias.",
+            "Explicación: la repetición instaló el tema como prioridad.",
+            "Cuidado: el problema puede ser real. Lo que se analiza es por qué ahora importa más."
           ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Un influencer es lo mismo que un líder de opinión?",
+          "respuesta": "No siempre. El líder suele tener reconocimiento por su experiencia. El influencer construye su alcance en redes, y puede o no saber del tema."
         }
       ]
     },
     {
       "numero": 4,
-      "tituloCorto": "Práctica de alfabetización mediática",
-      "subtituloIndice": "Practica",
-      "textoVoz": "Práctica de alfabetización mediática. Módulo 2 · Valores Democráticos y Medios.",
+      "tituloCorto": "Libertad de expresión",
+      "subtituloIndice": "Un derecho amplio, con responsabilidad",
+      "textoVoz": "Puedes opinar sin censura previa, pero respondes por los abusos.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Práctica de alfabetización mediática"
+          "texto": "Dónde está el límite"
         },
         {
-          "tipo": "subtitulo_h3",
-          "texto": "Ejerce ciudadanía mediática"
+          "tipo": "parrafo",
+          "texto": "En Chile se puede emitir opinión e informar **sin censura previa**: nadie debe autorizar un mensaje antes de publicarlo. Quien abusa de ese derecho responde después ante la ley."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Mensaje",
+            "¿Protegido?",
+            "Razón"
+          ],
+          "filas": [
+            [
+              "«Esta ministra hace un pésimo trabajo»",
+              "Sí",
+              "Es una crítica a la gestión"
+            ],
+            [
+              "Una caricatura del alcalde",
+              "Sí",
+              "La sátira es una forma de opinión"
+            ],
+            [
+              "«Mi vecino robó», sabiendo que es falso",
+              "No",
+              "Es **calumnia**: atribuye un delito falso"
+            ],
+            [
+              "Insultos para humillar a una persona",
+              "No",
+              "Puede ser **injuria**: daña su honra"
+            ],
+            [
+              "Llamar a agredir a un grupo",
+              "No",
+              "Incita a la violencia"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El periodismo tiene además deberes éticos: comprobar los hechos, separar información de opinión, corregir errores, respetar la vida privada y proteger a las fuentes que hablaron en reserva."
         },
         {
           "tipo": "pausa_reflexiva",
-          "pregunta": "Desafío 1: Explica por qué la concentración excesiva de medios en muy pocos dueños puede debilitar el pluralismo informativo.",
-          "respuesta": "Orientación: Piensa en diversidad de agendas, enfoques y fiscalización del poder."
-        },
-        {
-          "tipo": "pausa_reflexiva",
-          "pregunta": "Desafío 2: Señala tres buenas prácticas concretas para proteger tu privacidad y datos personales en plataformas digitales.",
-          "respuesta": "Orientación: Considera permisos de aplicaciones, contraseñas robustas y evitar compartir datos sensibles."
+          "pregunta": "¿Por qué proteger a una fuente ayuda a la democracia?",
+          "respuesta": "Porque alguien que conoce un abuso puede denunciarlo sin temor. El medio igual debe comprobar lo que esa persona afirma."
         }
       ]
     },
     {
       "numero": 5,
-      "tituloCorto": "Cierre y vocabulario clave",
-      "subtituloIndice": "Cierre",
-      "textoVoz": "Cierre y vocabulario clave. Módulo 2 · Valores Democráticos y Medios.",
+      "tituloCorto": "Desorden informativo",
+      "subtituloIndice": "Falso, verdadero e intencionado",
+      "textoVoz": "Para clasificar un mensaje pregunta si es falso y si busca causar daño.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Cierre y vocabulario clave"
+          "texto": "Dos preguntas para clasificar"
         },
         {
-          "tipo": "subtitulo_h3",
-          "texto": "Glosario mediático"
+          "tipo": "tabla",
+          "columnas": [
+            "Tipo",
+            "¿Es falso?",
+            "¿Busca dañar?"
+          ],
+          "filas": [
+            [
+              "Información errónea",
+              "Sí",
+              "No"
+            ],
+            [
+              "Desinformación",
+              "Sí",
+              "Sí"
+            ],
+            [
+              "Mala información",
+              "No",
+              "Sí"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La expresión «noticia falsa» queda corta, porque a veces el contenido es verdadero y se usa para perjudicar. También varía la técnica."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Técnicas frecuentes",
+            "pie": "Un mismo mensaje puede combinar varias.",
+            "nodos": [
+              {
+                "titulo": "Contexto falso",
+                "detalle": "Foto real con fecha o lugar cambiados"
+              },
+              {
+                "titulo": "Contenido manipulado",
+                "detalle": "Imagen o video alterado"
+              },
+              {
+                "titulo": "Contenido impostor",
+                "detalle": "Se hace pasar por una fuente conocida"
+              },
+              {
+                "titulo": "Conexión falsa",
+                "detalle": "El titular no coincide con el texto"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Caso 2 · Tres mensajes",
+          "enunciado": "Clasifica: (a) un abuelo comparte un remedio falso para ayudar; (b) una cuenta inventa que un local de votación cerró; (c) alguien difunde la ficha médica real de una candidata.",
+          "pasos": [
+            "(a) Falso y sin mala intención: información errónea.",
+            "(b) Falso y con intención de afectar el voto: desinformación.",
+            "(c) Verdadero, pero difundido para dañar: mala información."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Verificar antes de compartir",
+      "subtituloIndice": "Un método breve",
+      "textoVoz": "Detenerse un minuto evita difundir mensajes falsos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cuatro pasos"
         },
         {
           "tipo": "lista_numerada",
           "items": [
-            "Pluralismo informativo: existencia de medios diversos e independientes que reflejan distintas visiones.",
-            "Alfabetización mediática: capacidad crítica de analizar, verificar y producir mensajes en medios y redes.",
-            "Deepfake: audio o video sintético manipulado con inteligencia artificial para suplantar personas o hechos.",
-            "Huella digital: rastro de datos y publicaciones que dejamos al navegar e interactuar en internet."
+            "**Detente.** Si te da rabia o miedo, sospecha: las emociones fuertes aceleran los clics.",
+            "**Mira la fuente.** Revisa quién publica, la dirección del sitio y la fecha.",
+            "**Contrasta.** Busca el hecho en el sitio oficial y en medios de distintas posturas.",
+            "**Rastrea la imagen.** Averigua cuándo y dónde apareció por primera vez."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Caso 3 · «Mañana no hay clases»",
+          "enunciado": "Llega un video en que una autoridad suspende las clases. La voz no calza bien con los labios.",
+          "pasos": [
+            "Señal: el sonido y la imagen no coinciden.",
+            "Fuente: un reenvío sin origen conocido.",
+            "Contraste: el sitio oficial no publica ningún aviso.",
+            "Decisión: no compartir y advertir en el grupo que no está confirmado."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Muchos compartidos no son una prueba",
+          "parrafos": [
+            "La popularidad muestra alcance, no veracidad. Ver un rostro tampoco basta: hoy se pueden crear videos y voces falsos con inteligencia artificial."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Algoritmos y burbujas",
+      "subtituloIndice": "Por qué ves lo que ves",
+      "textoVoz": "Las plataformas ordenan los contenidos para mantener tu atención.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "El encierro invisible"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un **algoritmo** elige qué mostrarte según lo que miras, buscas y compartes. Así puede formarse un **filtro burbuja**: recibes sobre todo ideas parecidas a las tuyas, y las demás parecen raras o minoritarias."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Cómo se cierra la burbuja",
+            "pie": "El ciclo se repite cada vez que interactúas.",
+            "pasos": [
+              {
+                "etiqueta": "1. Reaccionas",
+                "expresion": "«me gusta»",
+                "detalle": "La plataforma lo registra"
+              },
+              {
+                "etiqueta": "2. Selecciona",
+                "expresion": "contenido similar",
+                "detalle": "Busca retenerte"
+              },
+              {
+                "etiqueta": "3. Refuerza",
+                "expresion": "menos diversidad",
+                "detalle": "Tu idea parece la única"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Cuando cada grupo vive en su burbuja aumenta la **polarización**: cuesta reconocer hechos comunes y dialogar. Seguir medios diversos y leer a quien piensa distinto ayuda a romper el ciclo."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿El algoritmo tiene toda la culpa?",
+          "respuesta": "No. También elegimos lo cómodo. Podemos buscar otras fuentes, y además exigir a las plataformas mayor transparencia."
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Privacidad y participación",
+      "subtituloIndice": "Riesgos y oportunidades",
+      "textoVoz": "Tus datos tienen valor y la red también abre nuevas formas de participar.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Tu huella digital"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Búsquedas, compras, ubicación y reacciones forman tu **huella digital**. Reunidos, esos datos permiten deducir gustos, miedos o ideas políticas. Una campaña podría enviar a cada persona el mensaje que más la afecta sin que lo note. Por eso la privacidad también protege la libertad de votar."
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Entrega solo los datos necesarios y revisa los permisos de cada aplicación.",
+            "Usa contraseñas distintas y verificación en dos pasos.",
+            "No publiques documentos ni datos de otras personas."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Ciudadanía en línea"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Forma de participar",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              "Informada",
+              "Comparar fuentes antes de opinar"
+            ],
+            [
+              "Creadora",
+              "Producir un pódcast sobre el barrio"
+            ],
+            [
+              "Comprometida",
+              "Apoyar una campaña ambiental"
+            ],
+            [
+              "Fiscalizadora",
+              "Pedir los gastos del municipio y difundirlos"
+            ]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Brecha digital",
+          "parrafos": [
+            "No todas las personas tienen conexión, equipos o habilidades. Si un trámite existe solo en línea, puede dejar fuera a quienes más lo necesitan."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Errores frecuentes y síntesis",
+      "subtituloIndice": "Lo esencial antes de practicar",
+      "textoVoz": "Repasa los errores más comunes y las ideas centrales.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Errores al informarse"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Error",
+            "Corrección"
+          ],
+          "filas": [
+            [
+              "Si es verdad, siempre se puede publicar",
+              "Puede violar la vida privada de alguien"
+            ],
+            [
+              "Injuria y calumnia son lo mismo",
+              "La calumnia atribuye un delito falso"
+            ],
+            [
+              "Toda información falsa es desinformación",
+              "Sin intención de dañar, es información errónea"
+            ],
+            [
+              "Una foto real prueba el hecho",
+              "Puede tener fecha o lugar cambiados"
+            ],
+            [
+              "Mi red muestra lo que piensa el país",
+              "Muestra lo que el algoritmo eligió para ti"
+            ]
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Cinco ideas para recordar"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Los medios informan y también influyen en los temas que importan.",
+            "La libertad de expresión es amplia y exige responsabilidad.",
+            "Para clasificar un mensaje, mira su veracidad y su intención.",
+            "Antes de compartir: detente, mira la fuente y contrasta.",
+            "Cuidar los datos personales protege la libertad y la democracia."
           ]
         }
       ]

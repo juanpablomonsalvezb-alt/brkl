@@ -4,148 +4,443 @@
   "curso": "4.º Medio",
   "asignatura": "Educación Ciudadana",
   "capituloEtiqueta": "OA 5 · Módulo 2 · Valores Democráticos y Medios",
-  "fuenteMineduc": "Referencia curricular: manual escolar oficial del área ciudadana para media superior (Mineduc / SM) y temario oficial de exámenes libres. Redacción, casos y actividades de elaboración propia.",
+  "fuenteMineduc": "Referencia: Textos del Estudiante de Educación Ciudadana 3.º y 4.º medio (MINEDUC), edición 2026, págs. 10, 11 y 36 a 47, y edición anterior, págs. 184 y 185, y temario oficial de exámenes libres. Redacción, casos y esquemas propios.",
   "paginas": [
     {
       "numero": 1,
-      "tituloCorto": "Portada de la guía",
-      "subtituloIndice": "Portada",
-      "textoVoz": "Portada de la guía. Analizar tensiones y complementariedades entre libertades individuales, igualdad de oportunidades y cohesión solidaria..",
+      "tituloCorto": "Tres valores en tensión",
+      "subtituloIndice": "Libertad, igualdad y solidaridad",
+      "textoVoz": "En esta guía relacionarás libertad, igualdad y solidaridad para analizar problemas reales.",
       "bloques": [
         {
           "tipo": "apertura",
-          "numeroCapitulo": "5",
+          "numeroCapitulo": "4",
           "etiquetaUnidad": "Módulo 2 · Valores Democráticos y Medios · OA 5",
-          "titulo": "Libertad, Igualdad y Solidaridad en Democracia"
+          "titulo": "Libertad, igualdad y solidaridad en democracia"
         },
         {
-          "tipo": "parrafo",
-          "texto": "Desde las revoluciones modernas hasta las constituciones democráticas actuales, tres valores sostienen la vida en común: libertad, igualdad y solidaridad. Sin embargo, equilibrarlos en decisiones reales plantea debates profundos."
+          "tipo": "bajada",
+          "texto": "Casi nadie está en contra de estos valores. Las diferencias aparecen al decidir qué hacer cuando parecen chocar."
         },
         {
-          "tipo": "parrafo",
-          "texto": "En esta guía comprenderás cómo se complementan y tensionan estos tres principios en políticas de educación, salud y convivencia."
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Los derechos humanos pertenecen a todas las personas",
+            "La democracia protege también a las minorías"
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Distinguir libertad negativa y positiva",
+            "Diferenciar igualdad formal y equidad",
+            "Explicar la solidaridad como compromiso",
+            "Analizar una política con los tres principios"
+          ]
         },
         {
           "tipo": "recuadro",
-          "titulo": "Meta de aprendizaje",
+          "titulo": "Punto de partida: la dignidad",
           "parrafos": [
-            "Articularás libertad, igualdad y solidaridad al argumentar sobre dilemas públicos contemporáneos."
+            "Cada persona tiene un valor que no depende de su dinero, origen ni conducta. Para el filósofo Immanuel Kant, nadie debe ser usado como simple **medio** para los fines de otro."
           ]
         }
       ]
     },
     {
       "numero": 2,
-      "tituloCorto": "Tres valores que se necesitan mutuamente",
-      "subtituloIndice": "Concepto",
-      "textoVoz": "Tres valores que se necesitan mutuamente. Módulo 2 · Valores Democráticos y Medios.",
+      "tituloCorto": "Dos caras de la libertad",
+      "subtituloIndice": "Que no te impidan y que puedas",
+      "textoVoz": "La libertad negativa es ausencia de impedimentos; la positiva, posibilidad real de actuar.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Tres valores que se necesitan mutuamente"
-        },
-        {
-          "tipo": "subtitulo_h3",
-          "texto": "Dimensiones complementarias"
+          "texto": "Sin obstáculos y con posibilidades"
         },
         {
           "tipo": "tabla",
           "columnas": [
-            "Principio",
-            "Significado democrático",
-            "Riesgo si se aísla de los demás"
+            "Libertad",
+            "Pregunta",
+            "Ejemplo"
           ],
           "filas": [
             [
-              "Libertad",
-              "Autonomía para elegir proyectos de vida, expresarse y asociarse",
-              "Sin igualdad ni solidaridad puede profundizar exclusión"
+              "Negativa",
+              "¿Alguien me lo impide?",
+              "Nadie me prohíbe publicar mi opinión"
             ],
             [
-              "Igualdad",
-              "Igual dignidad ante la ley y acceso equitativo a oportunidades",
-              "Sin libertad puede derivar en uniformidad impuesta"
-            ],
-            [
-              "Solidaridad",
-              "Compromiso mutuo y apoyo colectivo frente a la vulnerabilidad",
-              "Sin derechos claros puede quedar solo en caridad ocasional"
+              "Positiva",
+              "¿Tengo lo necesario para hacerlo?",
+              "Sé leer, tengo acceso a internet y tiempo"
             ]
           ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Hay quienes ponen el acento en la primera: el pensador Friedrich Hayek define la libertad como ausencia de coacción. Otras corrientes responden que una puerta abierta sirve de poco a quien no puede llegar hasta ella."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Caso 1 · Estudiar en otra ciudad",
+          "enunciado": "Rosa fue aceptada en una carrera, pero no puede pagar arriendo ni transporte. ¿Es libre de estudiarla?",
+          "pasos": [
+            "Libertad negativa: sí, nadie se lo prohíbe.",
+            "Libertad positiva: no por ahora, le faltan medios.",
+            "Una beca de residencia ampliaría su libertad real.",
+            "Ella seguiría decidiendo: la beca abre la opción, no la obliga."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Mi libertad tiene límites?",
+          "respuesta": "Sí. Termina donde daña los derechos de otra persona. Puedes escuchar música, pero no impedir que tu vecino duerma cada noche."
         }
       ]
     },
     {
       "numero": 3,
-      "tituloCorto": "Ejemplo guiado: equilibrar principios en una política pública",
-      "subtituloIndice": "Ejemplo",
-      "textoVoz": "Ejemplo guiado: equilibrar principios en una política pública. Módulo 2 · Valores Democráticos y Medios.",
+      "tituloCorto": "Igualdad y equidad",
+      "subtituloIndice": "Tratar igual y tratar con justicia",
+      "textoVoz": "La igualdad ante la ley es la base; la equidad considera los puntos de partida.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Ejemplo guiado: equilibrar principios en una política pública"
+          "texto": "No siempre lo idéntico es lo justo"
         },
         {
-          "tipo": "ejemplo",
-          "kicker": "Becas de educación superior y libertad de elección",
-          "enunciado": "Un programa estatal financia estudios técnicos y universitarios para jóvenes de menores ingresos permitiéndoles elegir institución acreditada.",
-          "pasos": [
-            "Paso 1 (Igualdad): Reduce barreras socioeconómicas para acceder a estudios superiores.",
-            "Paso 2 (Libertad): Amplía la autonomía real del estudiante para escoger vocación y carrera.",
-            "Paso 3 (Solidaridad): Se financia mediante aportes tributarios colectivos pensando en el bien común.",
-            "Conclusión: Lejos de ser opuestos, libertad, igualdad y solidaridad se potencian cuando se diseñan políticas integrales."
+          "tipo": "parrafo",
+          "texto": "**Igualdad ante la ley** significa que las mismas normas rigen para todas las personas, sin privilegios ni discriminación. **Equidad** significa entregar apoyos según las necesidades para que todas puedan ejercer sus derechos."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Una prueba, dos formas de aplicarla",
+            "pie": "Cambia el apoyo, no la exigencia.",
+            "nodos": [
+              {
+                "titulo": "Mismo formato para todos",
+                "detalle": "Quien tiene baja visión no alcanza a leer"
+              },
+              {
+                "titulo": "Formato adaptado",
+                "detalle": "Letra ampliada, iguales preguntas y criterios"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Diferencia no es privilegio",
+          "parrafos": [
+            "Un apoyo es justo si corrige una desventaja real y permite participar. Sería un privilegio si diera una ventaja sin motivo."
           ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Una rampa beneficia solo a quien usa silla de ruedas?",
+          "respuesta": "No. También sirve a personas mayores, coches de bebé o alguien lesionado. Muchas medidas de equidad mejoran la vida de todos."
         }
       ]
     },
     {
       "numero": 4,
-      "tituloCorto": "Práctica de deliberación ética y cívica",
-      "subtituloIndice": "Practica",
-      "textoVoz": "Práctica de deliberación ética y cívica. Módulo 2 · Valores Democráticos y Medios.",
+      "tituloCorto": "Solidaridad",
+      "subtituloIndice": "Más que buenos sentimientos",
+      "textoVoz": "La solidaridad es un compromiso con el bien común, porque dependemos unos de otros.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Práctica de deliberación ética y cívica"
+          "texto": "Hacerse cargo de lo común"
         },
         {
-          "tipo": "subtitulo_h3",
-          "texto": "Relaciona valores democráticos"
+          "tipo": "parrafo",
+          "texto": "Sentir pena no es todavía solidaridad. La **solidaridad** aparece cuando nos comprometemos con causas que no nos benefician de forma directa, porque reconocemos que compartimos una misma sociedad."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Conducta",
+            "¿Es solidaridad?",
+            "Razón"
+          ],
+          "filas": [
+            [
+              "Ayudar esperando un favor",
+              "No",
+              "Es un intercambio"
+            ],
+            [
+              "Donar una vez para una foto",
+              "Dudoso",
+              "Busca reconocimiento"
+            ],
+            [
+              "Organizar turnos para reconstruir casas ajenas",
+              "Sí",
+              "Hay compromiso con otros"
+            ],
+            [
+              "Aportar a un sistema de salud para todos",
+              "Sí",
+              "Se comparten los riesgos"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "También puede ser **institucional**. Los impuestos y seguros sociales reparten costos entre muchos para que nadie enfrente solo una enfermedad o una catástrofe."
         },
         {
           "tipo": "pausa_reflexiva",
-          "pregunta": "Desafío 1: Explica la diferencia entre 'equidad jurídica frente a la norma' y 'acceso equitativo a oportunidades'.",
-          "respuesta": "Orientación: La primera exige trato jurídico sin privilegios; la segunda busca pisos dignos reales."
-        },
-        {
-          "tipo": "pausa_reflexiva",
-          "pregunta": "Desafío 2: Da un ejemplo concreto donde la solidaridad comunitaria hace posible el ejercicio efectivo de la libertad.",
-          "respuesta": "Orientación: Piensa en sistemas de cuidado, salud pública o apoyo frente a catástrofes."
+          "pregunta": "Si pagar impuestos es obligatorio, ¿puede expresar solidaridad?",
+          "respuesta": "Sí, a nivel social. La sociedad acuerda democráticamente reunir recursos para proteger a todos, aunque cada persona no elija el monto."
         }
       ]
     },
     {
       "numero": 5,
-      "tituloCorto": "Cierre y vocabulario clave",
-      "subtituloIndice": "Cierre",
-      "textoVoz": "Cierre y vocabulario clave. Módulo 2 · Valores Democráticos y Medios.",
+      "tituloCorto": "Se necesitan entre sí",
+      "subtituloIndice": "Qué ocurre si falta uno",
+      "textoVoz": "Cuando falta uno de los tres valores, los otros dos se debilitan.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Cierre y vocabulario clave"
+          "texto": "El equilibrio"
         },
         {
-          "tipo": "subtitulo_h3",
-          "texto": "Conceptos clave"
+          "tipo": "tabla",
+          "columnas": [
+            "Si falta...",
+            "Puede ocurrir"
+          ],
+          "filas": [
+            [
+              "Libertad",
+              "Todos iguales por imposición, sin poder disentir"
+            ],
+            [
+              "Igualdad",
+              "Solo algunos pueden aprovechar sus libertades"
+            ],
+            [
+              "Solidaridad",
+              "Cada quien enfrenta solo sus dificultades"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Caso 2 · Una biblioteca de barrio",
+          "enunciado": "Se propone una biblioteca con ingreso gratuito, libros en braille y préstamo libre, financiada por el municipio.",
+          "pasos": [
+            "Libertad: cada persona elige si va y qué lee.",
+            "Igualdad: el ingreso gratuito y el braille reducen barreras.",
+            "Solidaridad: se paga con aportes de toda la comuna.",
+            "Los tres principios se refuerzan en una misma medida."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Falso dilema",
+          "parrafos": [
+            "«O libertad o igualdad» suele ser una trampa. La pregunta útil es **qué medida** permite avanzar en una sin destruir la otra."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Derechos: la garantía",
+      "subtituloIndice": "De los valores a las obligaciones",
+      "textoVoz": "Los derechos humanos convierten estos valores en obligaciones para el Estado.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Características principales"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Principio",
+            "Qué significa"
+          ],
+          "filas": [
+            [
+              "Universales",
+              "Pertenecen a todas las personas"
+            ],
+            [
+              "Inalienables",
+              "No se venden, ceden ni renuncian"
+            ],
+            [
+              "Imprescriptibles",
+              "No vencen con el tiempo"
+            ],
+            [
+              "Indivisibles e interdependientes",
+              "Vulnerar uno afecta a los demás"
+            ],
+            [
+              "No regresivos",
+              "No se debe retroceder en la protección lograda"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Se suelen ordenar en tres **generaciones**. La primera reúne derechos civiles y políticos, como votar. La segunda, los económicos, sociales y culturales, como la salud. La tercera, los de los pueblos, como la paz y un ambiente sano. El orden es histórico: ninguna vale más que otra."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Cómo se relaciona cada generación con los tres valores?",
+          "respuesta": "La primera se asocia sobre todo a la libertad; la segunda, a la igualdad; la tercera, a la solidaridad entre pueblos."
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "El deber del Estado",
+      "subtituloIndice": "Respetar, proteger y garantizar",
+      "textoVoz": "Si un agente del Estado daña a una persona, existe una vulneración de derechos humanos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Quién responde"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Cualquier persona puede cometer un delito. Se habla de **vulneración de derechos humanos** cuando actúa el Estado a través de sus agentes, o cuando no protege a alguien pudiendo hacerlo. La razón es que el Estado tiene la obligación de resguardarlos."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Cuatro preguntas para un servicio público",
+            "pie": "Un consultorio sirve para ver si el derecho se cumple de verdad.",
+            "nodos": [
+              {
+                "titulo": "Disponibilidad",
+                "detalle": "¿Existe y tiene personal?"
+              },
+              {
+                "titulo": "Accesibilidad",
+                "detalle": "¿Se puede llegar y pagar?"
+              },
+              {
+                "titulo": "Aceptabilidad",
+                "detalle": "¿Respeta la cultura de quienes lo usan?"
+              },
+              {
+                "titulo": "Calidad",
+                "detalle": "¿La atención es segura y adecuada?"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Caso 3 · Un consultorio que no basta",
+          "enunciado": "Una comunidad mapuche tiene un consultorio cercano y gratuito. Nadie habla mapuzungun, y varias personas mayores dejan de ir.",
+          "pasos": [
+            "Disponibilidad: existe.",
+            "Accesibilidad: está cerca y no cobra.",
+            "Aceptabilidad: falla, porque no considera su lengua ni su cultura.",
+            "Mejora posible: facilitadores interculturales y acuerdos con la comunidad."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Analizar una política",
+      "subtituloIndice": "Un método en cuatro pasos",
+      "textoVoz": "Para evaluar una política, identifica el problema, revisa cada principio y propone mejoras.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "El método"
         },
         {
           "tipo": "lista_numerada",
           "items": [
-            "Libertad positiva: contar con capacidades y condiciones reales para llevar adelante un proyecto de vida.",
-            "Equidad: ajustar apoyos según las distintas necesidades para alcanzar justicia real.",
-            "Cohesión social: sentido de pertenencia, confianza mutua y solidaridad entre los miembros de una sociedad.",
-            "Dignidad republicana: trato respetuoso entre ciudadanos libres e iguales."
+            "Define el problema y a quién afecta.",
+            "Revisa cada principio: ¿amplía opciones?, ¿reduce barreras?, ¿reparte la carga?",
+            "Busca a quién deja fuera. Considera si se cruzan varias desventajas, como edad, discapacidad y origen: eso es **interseccionalidad**.",
+            "Propone un cambio y explica qué principio mejora."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Caso 4 · Transporte gratuito solo de día",
+          "enunciado": "Una comuna ofrece buses gratis de 9 a 18 horas para personas mayores.",
+          "pasos": [
+            "Problema: muchas no pueden pagar el transporte.",
+            "Aportes: reduce barreras y se financia entre todos.",
+            "Quién queda fuera: quienes usan silla de ruedas y quienes se atienden temprano.",
+            "Mejora: buses accesibles e inicio a las 7. Con eso avanza la igualdad y aumenta la libertad real."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Existe una única respuesta correcta en estos casos?",
+          "respuesta": "No siempre. Hay respuestas mejor fundadas: usan evidencia, consideran a quienes afecta y respetan los derechos."
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Errores frecuentes y síntesis",
+      "subtituloIndice": "Lo esencial antes de practicar",
+      "textoVoz": "Repasa las confusiones más comunes y las ideas principales.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Confusiones comunes"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Error",
+            "Corrección"
+          ],
+          "filas": [
+            [
+              "Libertad es hacer cualquier cosa",
+              "Tiene como límite los derechos de los demás"
+            ],
+            [
+              "Igualdad es dar siempre lo mismo",
+              "Puede exigir apoyos distintos"
+            ],
+            [
+              "Solidaridad es sentir lástima",
+              "Es un compromiso con el bien común"
+            ],
+            [
+              "Los derechos se pierden al cometer un delito",
+              "La dignidad se conserva, aunque haya una sanción"
+            ],
+            [
+              "Todo delito es violación de derechos humanos",
+              "Se considera la responsabilidad del Estado"
+            ]
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Cinco ideas para recordar"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "La dignidad es el fundamento de los tres valores.",
+            "Ser libre requiere ausencia de coacción y condiciones reales.",
+            "La equidad ajusta los apoyos para lograr una igualdad efectiva.",
+            "La solidaridad puede ser personal e institucional.",
+            "Una buena política busca el equilibrio y revisa a quién deja fuera."
           ]
         }
       ]

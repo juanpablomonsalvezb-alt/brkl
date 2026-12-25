@@ -1,0 +1,2843 @@
+{
+ "curso": "4m",
+ "asignatura": "educacion-ciudadana",
+ "preguntas": [
+  {
+   "id": "4m-edc-oa1-001",
+   "oaId": "edc-4m-oa1",
+   "familia": "estado-de-derecho",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "Una alcaldesa quiere aplicar una medida que la ley prohíbe. Su argumento es que ganó la elección con amplia mayoría. ¿Qué principio impide que lo haga?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "La soberanía popular"
+    },
+    {
+     "id": "B",
+     "texto": "La igualdad política"
+    },
+    {
+     "id": "C",
+     "texto": "La alternancia en el poder"
+    },
+    {
+     "id": "D",
+     "texto": "El Estado de derecho"
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "En un Estado de derecho todos se someten a la ley, también quienes gobiernan. Ganar una elección no entrega poder ilimitado.",
+   "pistas": [
+    "¿Qué está por encima de la voluntad de una autoridad?",
+    "Piensa en quiénes deben obedecer las normas.",
+    "Es el principio que pone a la ley sobre las personas."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º y 4.º medio 2026 (MINEDUC, SM), págs. 8 y 17"
+  },
+  {
+   "id": "4m-edc-oa1-002",
+   "oaId": "edc-4m-oa1",
+   "familia": "constitucion-funcion",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "¿Cuál es la función principal de una Constitución en una democracia?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Reunir todas las leyes y reglamentos del país en un solo texto."
+    },
+    {
+     "id": "B",
+     "texto": "Definir el programa de trabajo del gobierno elegido."
+    },
+    {
+     "id": "C",
+     "texto": "Resolver los conflictos que surgen entre las personas."
+    },
+    {
+     "id": "D",
+     "texto": "Organizar el Estado, reconocer derechos y limitar el poder."
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "La Constitución establece las reglas básicas: cómo se organiza y elige el poder, qué derechos existen y qué límites tienen las autoridades.",
+   "pistas": [
+    "Piensa en una norma que rige a todos los gobiernos.",
+    "Incluye derechos de las personas.",
+    "También indica hasta dónde llega el poder."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º y 4.º medio 2026 (MINEDUC, SM), pág. 17"
+  },
+  {
+   "id": "4m-edc-oa1-003",
+   "oaId": "edc-4m-oa1",
+   "familia": "rendicion-cuentas",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Una ministra publica en qué gastó su presupuesto y responde las preguntas de la ciudadanía y del Congreso. ¿Qué dimensión de la democracia ejemplifica?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Competencia entre partidos"
+    },
+    {
+     "id": "B",
+     "texto": "Rendición de cuentas"
+    },
+    {
+     "id": "C",
+     "texto": "Libertad de asociación"
+    },
+    {
+     "id": "D",
+     "texto": "Soberanía popular"
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "Rendir cuentas es la obligación de las autoridades de responder por sus decisiones ante la ciudadanía y ante otros órganos.",
+   "pistas": [
+    "Fíjate en quién tiene la obligación en este caso.",
+    "La autoridad explica y responde.",
+    "En inglés se conoce como accountability."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º y 4.º medio 2026 (MINEDUC, SM), pág. 12"
+  },
+  {
+   "id": "4m-edc-oa1-004",
+   "oaId": "edc-4m-oa1",
+   "familia": "corrupcion-indices",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "El Índice de Percepción de la Corrupción va de 0 a 100, y 100 es el mejor resultado. Chile pasó de 73 puntos en 2014 a 67 en 2019. ¿Qué afirmación es correcta?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Empeoró la percepción sobre la corrupción en el sector público."
+    },
+    {
+     "id": "B",
+     "texto": "La corrupción bajó 6 puntos en esos años."
+    },
+    {
+     "id": "C",
+     "texto": "Se comprobaron 6 % más de delitos de corrupción."
+    },
+    {
+     "id": "D",
+     "texto": "El 67 % de los funcionarios públicos es corrupto."
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "Como 100 es el mejor valor, bajar de 73 a 67 es un retroceso. Además, el índice mide percepciones y no la cantidad de delitos.",
+   "pistas": [
+    "Revisa qué extremo de la escala es el mejor.",
+    "Pasar de 73 a 67 es alejarse de 100.",
+    "Lee el nombre del índice: ¿mide delitos o percepciones?"
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º y 4.º medio 2026 (MINEDUC, SM), pág. 26"
+  },
+  {
+   "id": "4m-edc-oa1-e001",
+   "oaId": "edc-4m-oa1",
+   "familia": "ev-narcotrafico",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "Una organización criminal soborna a policías, amenaza a dirigentes y controla quién puede circular en un barrio. ¿Por qué esto daña la democracia?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Porque reduce el comercio legal y con ello la recaudación de impuestos."
+    },
+    {
+     "id": "B",
+     "texto": "Porque aumenta la competencia entre partidos políticos del barrio."
+    },
+    {
+     "id": "C",
+     "texto": "Porque impone un poder paralelo y limita derechos."
+    },
+    {
+     "id": "D",
+     "texto": "Porque obliga al Estado a dictar una nueva Constitución."
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "Los sobornos corrompen instituciones y las amenazas impiden participar con libertad. El grupo actúa como si reemplazara al Estado.",
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º y 4.º medio 2026 (MINEDUC, SM), págs. 20 y 27"
+  },
+  {
+   "id": "4m-edc-oa1-005",
+   "oaId": "edc-4m-oa1",
+   "familia": "probidad-abstencion",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Un concejal debe votar la compra de computadores a una empresa de su hermana. ¿Qué exige la probidad?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Que no participe en la decisión, por conflicto de interés."
+    },
+    {
+     "id": "B",
+     "texto": "Que vote a favor si el precio de su hermana es el más bajo."
+    },
+    {
+     "id": "C",
+     "texto": "Que vote en contra para demostrar que es imparcial."
+    },
+    {
+     "id": "D",
+     "texto": "Que vote y después informe el parentesco."
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "Cuando un interés familiar o económico puede influir, la autoridad tiene el deber de abstenerse.",
+   "pistas": [
+    "¿Puede ser imparcial con una empresa de su familia?",
+    "El problema existe sin importar cómo vote.",
+    "Ese deber se llama abstención."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º y 4.º medio 2026 (MINEDUC, SM), pág. 70"
+  },
+  {
+   "id": "4m-edc-oa1-006",
+   "oaId": "edc-4m-oa1",
+   "familia": "contraloria",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Un informe revela que cientos de funcionarios viajaron al extranjero mientras tenían licencia médica pagada por el Estado. ¿Qué organismo puede hacer esta fiscalización en las instituciones públicas?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "El Servicio Electoral"
+    },
+    {
+     "id": "B",
+     "texto": "La Contraloría General de la República"
+    },
+    {
+     "id": "C",
+     "texto": "El Banco Central"
+    },
+    {
+     "id": "D",
+     "texto": "La Dirección del Trabajo"
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "La Contraloría revisa que los organismos públicos actúen dentro de la ley y usen bien los recursos del Estado.",
+   "pistas": [
+    "Se trata de dinero y funcionarios públicos.",
+    "Busca el órgano que controla al propio Estado.",
+    "Su nombre se relaciona con la palabra control."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º y 4.º medio 2026 (MINEDUC, SM), pág. 71"
+  },
+  {
+   "id": "4m-edc-oa1-007",
+   "oaId": "edc-4m-oa1",
+   "familia": "servel",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "¿Cuál de estas tareas corresponde al Servicio Electoral?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Redactar los programas de gobierno de los candidatos"
+    },
+    {
+     "id": "B",
+     "texto": "Fiscalizar el financiamiento de los partidos políticos"
+    },
+    {
+     "id": "C",
+     "texto": "Aprobar las leyes que presenta el Presidente"
+    },
+    {
+     "id": "D",
+     "texto": "Fijar la tasa de interés de referencia del país"
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "El Servel organiza y supervisa las elecciones, y también controla que los partidos cumplan las normas, incluidas las de financiamiento.",
+   "pistas": [
+    "Piensa en elecciones y partidos.",
+    "Debe ser una tarea imparcial.",
+    "Se relaciona con el dinero de la política."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º y 4.º medio (MINEDUC, USS), págs. 17 y 128"
+  },
+  {
+   "id": "4m-edc-oa1-008",
+   "oaId": "edc-4m-oa1",
+   "familia": "banco-central-autonomia",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "A tres meses de una elección, un gobierno pide al Banco Central bajar la tasa de interés para que la gente gaste más, aunque la inflación está subiendo. ¿Por qué el Banco puede negarse?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Porque solo recibe órdenes del Congreso Nacional."
+    },
+    {
+     "id": "B",
+     "texto": "Porque es autónomo y su meta es controlar la inflación."
+    },
+    {
+     "id": "C",
+     "texto": "Porque las tasas de interés se fijan por votación popular."
+    },
+    {
+     "id": "D",
+     "texto": "Porque en año electoral no se pueden cambiar las tasas."
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "Con la inflación en alza, bajar la tasa podría empeorarla. La autonomía protege la decisión de intereses electorales de corto plazo.",
+   "pistas": [
+    "¿Qué gana el gobierno y qué arriesga el país?",
+    "Recuerda la principal meta del Banco Central.",
+    "La independencia evita presiones."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º y 4.º medio (MINEDUC, USS), págs. 109 y 121"
+  },
+  {
+   "id": "4m-edc-oa1-009",
+   "oaId": "edc-4m-oa1",
+   "familia": "transparencia-activa",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Un municipio publica cada mes en su sitio los sueldos de sus funcionarios, sin que nadie lo pida. Además, responde la solicitud de un vecino que pidió el contrato de una obra. ¿Qué tipos de transparencia aparecen, en ese orden?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Pasiva y activa"
+    },
+    {
+     "id": "B",
+     "texto": "Activa en ambos casos"
+    },
+    {
+     "id": "C",
+     "texto": "Activa y pasiva"
+    },
+    {
+     "id": "D",
+     "texto": "Pasiva en ambos casos"
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "En la transparencia activa el organismo informa por su cuenta. En la pasiva entrega lo que una persona solicita.",
+   "pistas": [
+    "¿Alguien pidió la primera información?",
+    "¿Alguien pidió la segunda?",
+    "Activa: el organismo toma la iniciativa."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º y 4.º medio 2026 (MINEDUC, SM), pág. 70"
+  },
+  {
+   "id": "4m-edc-oa1-010",
+   "oaId": "edc-4m-oa1",
+   "familia": "incompatibilidad",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "La ley impide que una persona ejerza a la vez dos cargos públicos cuando uno debe controlar al otro. ¿Cómo se llama esa regla y qué busca?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Incompatibilidad: evitar conflictos de interés"
+    },
+    {
+     "id": "B",
+     "texto": "Transparencia pasiva: responder solicitudes ciudadanas"
+    },
+    {
+     "id": "C",
+     "texto": "Lobby: representar intereses ante la autoridad"
+    },
+    {
+     "id": "D",
+     "texto": "Declaración de intereses: publicar los bienes propios"
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "La incompatibilidad impide reunir funciones que podrían influirse entre sí. Nadie puede fiscalizarse a sí mismo con imparcialidad.",
+   "pistas": [
+    "¿Puede alguien controlarse a sí mismo?",
+    "La regla prohíbe tener ambos cargos.",
+    "Dos cosas que no pueden ir juntas son..."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º y 4.º medio 2026 (MINEDUC, SM), pág. 70"
+  },
+  {
+   "id": "4m-edc-oa1-e002",
+   "oaId": "edc-4m-oa1",
+   "familia": "ev-transparencia-lobby",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "Una ciudadana quiere saber con qué empresas se reunió un ministro antes de decidir sobre una licitación. ¿Qué norma ayuda más a obtener ese dato?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "El Código del Trabajo"
+    },
+    {
+     "id": "B",
+     "texto": "La ley de salario mínimo"
+    },
+    {
+     "id": "C",
+     "texto": "La ley que regula el lobby"
+    },
+    {
+     "id": "D",
+     "texto": "El Convenio 87 de la OIT"
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "La ley del lobby busca que se conozca cómo y con quiénes se gestionan intereses particulares ante las autoridades.",
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º y 4.º medio 2026 (MINEDUC, SM), págs. 70 y 71"
+  },
+  {
+   "id": "4m-edc-oa1-e003",
+   "oaId": "edc-4m-oa1",
+   "familia": "ev-autonomia-sentido",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "¿Para qué sirve que el Servel no dependa del gobierno de turno?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Para que el gobierno pueda elegir a los vocales de mesa."
+    },
+    {
+     "id": "B",
+     "texto": "Para que los partidos no tengan que cumplir normas."
+    },
+    {
+     "id": "C",
+     "texto": "Para que las autoridades no deban rendir cuentas."
+    },
+    {
+     "id": "D",
+     "texto": "Para que las elecciones se organicen con imparcialidad."
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "Si el gobierno controlara el órgano electoral, sería parte interesada. La autonomía da garantías a todas las candidaturas.",
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º y 4.º medio (MINEDUC, USS), pág. 17"
+  },
+  {
+   "id": "4m-edc-oa3-001",
+   "oaId": "edc-4m-oa3",
+   "familia": "gini-tendencia",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "El coeficiente de Gini de Chile pasó de 0,57 en 1990 a 0,44 en 2017. ¿Qué indica ese cambio?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "La pobreza bajó 13 puntos porcentuales."
+    },
+    {
+     "id": "B",
+     "texto": "El ingreso promedio disminuyó en ese período."
+    },
+    {
+     "id": "C",
+     "texto": "La riqueza se concentró en menos personas."
+    },
+    {
+     "id": "D",
+     "texto": "La distribución de los ingresos se volvió menos desigual."
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "En el Gini, 0 es igualdad total y 1 es desigualdad total. Bajar de 0,57 a 0,44 es acercarse a la igualdad.",
+   "pistas": [
+    "Recuerda qué significan 0 y 1 en esta escala.",
+    "¿Hacia qué extremo se movió el valor?",
+    "El índice habla de reparto, no de cantidad."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º y 4.º medio (MINEDUC, USS), pág. 113"
+  },
+  {
+   "id": "4m-edc-oa3-002",
+   "oaId": "edc-4m-oa3",
+   "familia": "idh-componentes",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "¿Qué información entrega el Índice de Desarrollo Humano que el PIB por sí solo no muestra?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Los años de escolaridad y la esperanza de vida de la población"
+    },
+    {
+     "id": "B",
+     "texto": "El valor de los bienes y servicios producidos en un año"
+    },
+    {
+     "id": "C",
+     "texto": "La cantidad de dólares que ingresan por exportaciones"
+    },
+    {
+     "id": "D",
+     "texto": "El porcentaje de impuestos que recauda el Estado"
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "El IDH suma educación y salud al ingreso. Por eso describe mejor cómo viven las personas.",
+   "pistas": [
+    "El IDH no trata solo de dinero.",
+    "Piensa en educación y salud.",
+    "Una de sus medidas es cuánto vive en promedio la población."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º y 4.º medio (MINEDUC, USS), pág. 117"
+  },
+  {
+   "id": "4m-edc-oa3-003",
+   "oaId": "edc-4m-oa3",
+   "familia": "desarrollo-sustentable",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "Una caleta acuerda pescar menos durante la reproducción de una especie, para que haya peces también en los próximos años. ¿Por qué es un ejemplo de desarrollo sustentable?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Porque cuida el recurso para hoy y para el futuro."
+    },
+    {
+     "id": "B",
+     "texto": "Porque detiene toda actividad económica para proteger el mar."
+    },
+    {
+     "id": "C",
+     "texto": "Porque busca la mayor ganancia posible en el menor plazo."
+    },
+    {
+     "id": "D",
+     "texto": "Porque el Estado se hace cargo de vender la producción."
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "El desarrollo sustentable equilibra el presente y el futuro: se usa el recurso, pero a un ritmo que permite que se recupere.",
+   "pistas": [
+    "Fíjate en los dos momentos: ahora y después.",
+    "¿Dejan de pescar o pescan de otra forma?",
+    "Piensa en quienes vivirán allí más adelante."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º y 4.º medio 2026 (MINEDUC, SM), pág. 72"
+  },
+  {
+   "id": "4m-edc-oa3-004",
+   "oaId": "edc-4m-oa3",
+   "familia": "comercio-justo",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "¿Cuál de estas prácticas corresponde al comercio justo?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Una tienda baja los precios al máximo exigiendo descuentos a pequeños productores."
+    },
+    {
+     "id": "B",
+     "texto": "Una marca traslada su fábrica al país con los salarios más bajos."
+    },
+    {
+     "id": "C",
+     "texto": "Una empresa regala productos a una comunidad una vez al año."
+    },
+    {
+     "id": "D",
+     "texto": "Una importadora acuerda el precio con la cooperativa y paga por adelantado."
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "En el comercio justo, importadoras y productores acuerdan los precios y existe apoyo como el pago anticipado.",
+   "pistas": [
+    "Busca una relación equilibrada entre las partes.",
+    "¿Quién participa al fijar el precio?",
+    "El pago por adelantado ayuda a producir."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º y 4.º medio 2026 (MINEDUC, SM), pág. 72"
+  },
+  {
+   "id": "4m-edc-oa3-005",
+   "oaId": "edc-4m-oa3",
+   "familia": "desarrollo-economico-humano",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Un país duplica su producción en diez años, pero su escolaridad, su salud y su participación social casi no cambian. ¿Cómo se describe mejor la situación?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Hubo desarrollo humano, con poco avance económico."
+    },
+    {
+     "id": "B",
+     "texto": "Hubo desarrollo económico, con poco avance humano."
+    },
+    {
+     "id": "C",
+     "texto": "Hubo desarrollo sustentable, porque aumentó la producción."
+    },
+    {
+     "id": "D",
+     "texto": "No hubo desarrollo de ningún tipo."
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "El desarrollo económico se mide por producción, ingreso y empleo. El desarrollo humano, por las oportunidades reales de las personas.",
+   "pistas": [
+    "Separa lo económico de lo social.",
+    "¿Qué indicadores subieron?",
+    "¿Mejoraron la educación y la salud?"
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º y 4.º medio 2026 (MINEDUC, SM), pág. 74"
+  },
+  {
+   "id": "4m-edc-oa3-006",
+   "oaId": "edc-4m-oa3",
+   "familia": "bienes-comunes",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "Un bosque está abierto a toda una comunidad, pero la leña que saca una familia ya no puede usarla otra. ¿Qué tipo de bien es?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Un bien público, porque nadie queda excluido de usarlo."
+    },
+    {
+     "id": "B",
+     "texto": "Un bien común global, porque beneficia a toda la humanidad."
+    },
+    {
+     "id": "C",
+     "texto": "Un bien privado, porque cada familia se lleva una parte."
+    },
+    {
+     "id": "D",
+     "texto": "Un bien común, porque es abierto y se agota."
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "Los bienes comunes son de acceso abierto, pero rivales: lo que usa una persona deja de estar disponible para otra. Por eso necesitan reglas de uso.",
+   "pistas": [
+    "Hazte dos preguntas: ¿alguien queda fuera? ¿El uso de uno afecta a otros?",
+    "Aquí el acceso es abierto y la leña se agota.",
+    "Los recursos pesqueros tienen las mismas características."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º y 4.º medio 2026 (MINEDUC, SM), pág. 77"
+  },
+  {
+   "id": "4m-edc-oa3-007",
+   "oaId": "edc-4m-oa3",
+   "familia": "pueblos-originarios-desarrollo",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Se proyecta una central hidroeléctrica en territorio de una comunidad indígena. ¿Qué medida respeta mejor la idea de un desarrollo inclusivo?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Informar a la comunidad cuando las obras ya comenzaron."
+    },
+    {
+     "id": "B",
+     "texto": "Pagar una compensación y seguir con el plan original."
+    },
+    {
+     "id": "C",
+     "texto": "Incluir a la comunidad en la decisión antes de aprobar el proyecto."
+    },
+    {
+     "id": "D",
+     "texto": "Aprobarlo si el beneficio económico para el país es alto."
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "Un desarrollo inclusivo considera la participación de los pueblos originarios en decisiones que afectan sus tierras y su cultura.",
+   "pistas": [
+    "¿En qué momento sirve más escuchar a la comunidad?",
+    "Participar es más que ser informado.",
+    "Busca la opción en que la comunidad puede influir."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º y 4.º medio 2026 (MINEDUC, SM), págs. 74 y 75"
+  },
+  {
+   "id": "4m-edc-oa3-008",
+   "oaId": "edc-4m-oa3",
+   "familia": "bienestar-dimensiones",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Dos ciudades tienen el mismo ingreso promedio. En la primera hay aire limpio, redes de apoyo y tiempo libre; en la segunda, no. ¿Qué muestra el ejemplo?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "El bienestar incluye dimensiones que el ingreso no mide."
+    },
+    {
+     "id": "B",
+     "texto": "El ingreso no influye en la calidad de vida."
+    },
+    {
+     "id": "C",
+     "texto": "La segunda ciudad tiene menor producción por habitante."
+    },
+    {
+     "id": "D",
+     "texto": "El bienestar es una opinión y no se puede medir."
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "Con igual ingreso, la calidad de vida es distinta. Medir bienestar exige considerar ambiente, comunidad, salud y uso del tiempo, entre otros.",
+   "pistas": [
+    "¿Qué tienen igual las dos ciudades?",
+    "¿Qué tienen distinto?",
+    "Si el ingreso es igual, algo más explica la diferencia."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º y 4.º medio 2026 (MINEDUC, SM), pág. 76"
+  },
+  {
+   "id": "4m-edc-oa3-e001",
+   "oaId": "edc-4m-oa3",
+   "familia": "ev-moda-lenta",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "Una marca de ropa produce pocas prendas durables, paga lo acordado a sus artesanas y publica quién hizo cada una. ¿Qué dos ideas combina?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Comercio justo y desarrollo sustentable"
+    },
+    {
+     "id": "B",
+     "texto": "Libre mercado y consumo masivo"
+    },
+    {
+     "id": "C",
+     "texto": "Bienes públicos y redistribución"
+    },
+    {
+     "id": "D",
+     "texto": "Productividad y política monetaria"
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "El pago acordado y la transparencia son propios del comercio justo. Producir menos y con mayor duración cuida el ambiente.",
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º y 4.º medio 2026 (MINEDUC, SM), págs. 72 y 73"
+  },
+  {
+   "id": "4m-edc-oa3-e002",
+   "oaId": "edc-4m-oa3",
+   "familia": "ev-pib-gini",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "El país A tiene mayor PIB por habitante que el país B. El Gini de A es 0,55 y el de B es 0,30. ¿Qué conclusión es válida?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "B es más pobre y también más desigual que A."
+    },
+    {
+     "id": "B",
+     "texto": "En A todas las personas tienen mayores ingresos que en B."
+    },
+    {
+     "id": "C",
+     "texto": "A y B tienen el mismo nivel de desarrollo humano."
+    },
+    {
+     "id": "D",
+     "texto": "A produce más, pero reparte de forma más desigual."
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "El PIB por habitante es un promedio. Un Gini más alto indica más desigualdad, así que en A hay mayor distancia entre ingresos.",
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º y 4.º medio (MINEDUC, USS), págs. 113 y 117"
+  },
+  {
+   "id": "4m-edc-oa3-e003",
+   "oaId": "edc-4m-oa3",
+   "familia": "ev-bien-publico",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "¿Cuál de estos ejemplos es un bien público según la clasificación de la ONU?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Los peces de una bahía"
+    },
+    {
+     "id": "B",
+     "texto": "El alumbrado de una plaza"
+    },
+    {
+     "id": "C",
+     "texto": "La capa de ozono"
+    },
+    {
+     "id": "D",
+     "texto": "Un automóvil particular"
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "El alumbrado sirve a todos y que una persona lo use no quita luz a otra. Los peces son un bien común y la capa de ozono, un bien común global.",
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º y 4.º medio 2026 (MINEDUC, SM), pág. 77"
+  },
+  {
+   "id": "4m-edc-oa3-009",
+   "oaId": "edc-4m-oa3",
+   "familia": "modelos-desarrollo",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "Tras la crisis de 1929, varios países crearon fábricas propias para dejar de depender de productos importados. ¿A qué modelo de desarrollo corresponde?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Modelo exportador o de desarrollo hacia afuera"
+    },
+    {
+     "id": "B",
+     "texto": "Neoliberalismo, con poca intervención del Estado"
+    },
+    {
+     "id": "C",
+     "texto": "Modelo de bienestar, con amplias políticas sociales"
+    },
+    {
+     "id": "D",
+     "texto": "Industrialización por sustitución de importaciones"
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "Este modelo reemplaza lo que se compraba afuera por producción nacional. En Chile se impulsó durante el siglo XX.",
+   "pistas": [
+    "¿Qué querían dejar de comprar afuera?",
+    "Lo reemplazaron por fábricas propias.",
+    "Sustituir significa reemplazar."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º y 4.º medio (MINEDUC, USS), pág. 224"
+  },
+  {
+   "id": "4m-edc-oa3-010",
+   "oaId": "edc-4m-oa3",
+   "familia": "idh-ajuste-planetario",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "Al ajustar el IDH por emisiones de carbono y huella material, un país con IDH muy alto baja muchos lugares. ¿Qué revela ese resultado?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Su población tiene menos años de escolaridad que antes."
+    },
+    {
+     "id": "B",
+     "texto": "Su bienestar se apoya en un consumo que daña el planeta."
+    },
+    {
+     "id": "C",
+     "texto": "Su producción económica es menor de lo que se creía."
+    },
+    {
+     "id": "D",
+     "texto": "Su desigualdad de ingresos es mayor que la de otros países."
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "El ajuste muestra el costo ambiental del desarrollo. Los países con IDH muy alto suelen caer porque consumen y emiten más.",
+   "pistas": [
+    "¿Qué dato nuevo se agregó al índice?",
+    "Son dos datos ambientales.",
+    "Vivir bien puede tener un costo para el planeta."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º y 4.º medio (MINEDUC, USS), pág. 229"
+  },
+  {
+   "id": "4m-edc-oa4-001",
+   "oaId": "edc-4m-oa4",
+   "familia": "contrato-minimo",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "Una persona firma un contrato que indica su nombre, el del empleador, el lugar, la función, la jornada y el plazo. ¿Qué dato esencial falta?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "La antigüedad que tendrá al cumplir un año"
+    },
+    {
+     "id": "B",
+     "texto": "El nombre del sindicato al que debe afiliarse"
+    },
+    {
+     "id": "C",
+     "texto": "El monto, la forma y el período de pago de la remuneración"
+    },
+    {
+     "id": "D",
+     "texto": "El motivo por el cual podría ser despedida"
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "El contrato debe indicar cuánto, cómo y cada cuánto se paga, además de las partes, la función, el lugar, la jornada y el plazo.",
+   "pistas": [
+    "Compara la lista con lo que te importaría saber antes de aceptar.",
+    "¿Qué recibe la persona a cambio de su trabajo?",
+    "Falta todo lo relacionado con el pago."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º y 4.º medio (MINEDUC, USS), pág. 218"
+  },
+  {
+   "id": "4m-edc-oa4-002",
+   "oaId": "edc-4m-oa4",
+   "familia": "direccion-trabajo",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "Una empresa no paga las horas extraordinarias. ¿Qué institución puede fiscalizarla?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "La Dirección del Trabajo"
+    },
+    {
+     "id": "B",
+     "texto": "El Banco Central"
+    },
+    {
+     "id": "C",
+     "texto": "La Contraloría General"
+    },
+    {
+     "id": "D",
+     "texto": "El Servicio Electoral"
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "La Dirección del Trabajo vela por el cumplimiento del Código del Trabajo y puede inspeccionar a las empresas.",
+   "pistas": [
+    "Busca la institución especializada en leyes laborales.",
+    "No es la que controla al Estado ni la que emite dinero.",
+    "Su nombre incluye el tema del problema."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º y 4.º medio (MINEDUC, USS), págs. 66 y 218"
+  },
+  {
+   "id": "4m-edc-oa4-003",
+   "oaId": "edc-4m-oa4",
+   "familia": "termino-contrato",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "A un trabajador lo despiden invocando «necesidades de la empresa». A otra, por haber falsificado documentos, hecho que se comprobó. ¿Qué diferencia hay?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Solo en el primer caso puede haber indemnización."
+    },
+    {
+     "id": "B",
+     "texto": "En ambos casos corresponde la misma indemnización."
+    },
+    {
+     "id": "C",
+     "texto": "En ninguno corresponde indemnización, porque ambos fueron despedidos."
+    },
+    {
+     "id": "D",
+     "texto": "Solo el segundo recibe indemnización, porque el despido fue por un hecho grave."
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "El Código del Trabajo distingue las causales. Una falta grave y comprobada permite despedir sin indemnización; las necesidades de la empresa no son culpa del trabajador.",
+   "pistas": [
+    "¿En cuál caso hubo una falta del trabajador?",
+    "Las necesidades de la empresa son ajenas a la persona.",
+    "Quien no cometió falta está más protegido."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º y 4.º medio (MINEDUC, USS), pág. 218"
+  },
+  {
+   "id": "4m-edc-oa4-004",
+   "oaId": "edc-4m-oa4",
+   "familia": "igual-remuneracion",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Un hombre y una mujer realizan el mismo trabajo, con igual experiencia y responsabilidad. A ella le pagan menos. ¿Qué derecho se vulnera?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Igualdad de remuneración"
+    },
+    {
+     "id": "B",
+     "texto": "Libertad sindical"
+    },
+    {
+     "id": "C",
+     "texto": "Derecho al descanso"
+    },
+    {
+     "id": "D",
+     "texto": "Libre elección del trabajo"
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "La Declaración Universal y el Convenio 100 de la OIT protegen la igualdad de remuneración, sin discriminación por sexo.",
+   "pistas": [
+    "¿Qué recibe cada persona por lo mismo?",
+    "Descarta los derechos que no tratan del pago.",
+    "La OIT tiene un convenio sobre este tema."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º y 4.º medio (MINEDUC, USS), págs. 212 y 213"
+  },
+  {
+   "id": "4m-edc-oa4-005",
+   "oaId": "edc-4m-oa4",
+   "familia": "libertad-sindical",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Una jefatura le dice a su equipo: «Pueden formar un sindicato, pero primero yo debo autorizarlo». ¿Qué es incorrecto?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Los sindicatos solo existen en empresas del Estado."
+    },
+    {
+     "id": "B",
+     "texto": "El sindicato debe ser autorizado por el Congreso."
+    },
+    {
+     "id": "C",
+     "texto": "Primero deben renunciar para poder organizarse."
+    },
+    {
+     "id": "D",
+     "texto": "Organizarse no requiere permiso del empleador."
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "El Convenio 87 de la OIT reconoce el derecho a constituir organizaciones sin autorización previa y a afiliarse a ellas.",
+   "pistas": [
+    "¿Un derecho depende del permiso de la otra parte?",
+    "Revisa la palabra «autorizar».",
+    "El Convenio 87 trata este punto."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º y 4.º medio (MINEDUC, USS), pág. 213"
+  },
+  {
+   "id": "4m-edc-oa4-006",
+   "oaId": "edc-4m-oa4",
+   "familia": "salario-real",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "El sueldo de Ana subió 4 % en un año y los precios subieron 6 %. ¿Qué pasó con su salario real?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Bajó, porque ahora puede comprar menos que antes."
+    },
+    {
+     "id": "B",
+     "texto": "Subió 4 %, porque recibe más dinero."
+    },
+    {
+     "id": "C",
+     "texto": "Subió 10 %, porque se suman ambos aumentos."
+    },
+    {
+     "id": "D",
+     "texto": "Se mantuvo, porque tanto el sueldo como los precios subieron."
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "El salario real mide lo que se puede comprar. Si los precios suben más que el sueldo, el poder adquisitivo cae.",
+   "pistas": [
+    "Distingue pesos recibidos de cosas que puedes comprar.",
+    "Compara 4 % con 6 %.",
+    "Los precios avanzaron más rápido."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º y 4.º medio 2026 (MINEDUC, SM), pág. 67"
+  },
+  {
+   "id": "4m-edc-oa4-007",
+   "oaId": "edc-4m-oa4",
+   "familia": "productividad-laboral",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Un taller fabricaba 80 sillas en 40 horas. Con una nueva herramienta fabrica 90 sillas en 36 horas. ¿Qué ocurrió con la productividad por hora?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Bajó, porque se trabajan 4 horas menos."
+    },
+    {
+     "id": "B",
+     "texto": "Subió de 80 a 90 sillas por hora."
+    },
+    {
+     "id": "C",
+     "texto": "Se mantuvo, porque el equipo es el mismo."
+    },
+    {
+     "id": "D",
+     "texto": "Subió de 2 a 2,5 sillas por hora."
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "Antes: 80 ÷ 40 = 2 sillas por hora. Ahora: 90 ÷ 36 = 2,5 sillas por hora.",
+   "pistas": [
+    "Divide la producción por las horas trabajadas.",
+    "Hazlo para antes y para después.",
+    "80 ÷ 40 y 90 ÷ 36."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º y 4.º medio 2026 (MINEDUC, SM), pág. 66"
+  },
+  {
+   "id": "4m-edc-oa4-e001",
+   "oaId": "edc-4m-oa4",
+   "familia": "ev-empleo-informal",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "Pedro vende en la calle sin contrato ni cotizaciones. ¿Cuál es la principal consecuencia para él?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Queda sin protección ante accidentes, enfermedad o vejez."
+    },
+    {
+     "id": "B",
+     "texto": "Pierde su derecho a votar en las elecciones."
+    },
+    {
+     "id": "C",
+     "texto": "Debe pagar el doble de impuestos por sus ventas."
+    },
+    {
+     "id": "D",
+     "texto": "No puede afiliarse a ninguna organización social."
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "El empleo informal es precario: sin contrato ni cotizaciones no hay seguro laboral, licencia pagada ni ahorro para la pensión.",
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º y 4.º medio (MINEDUC, USS), págs. 218 y 219"
+  },
+  {
+   "id": "4m-edc-oa4-e002",
+   "oaId": "edc-4m-oa4",
+   "familia": "ev-derechos-historia",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "¿Qué muestra la historia de las leyes laborales chilenas entre 1917 y 1931?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Los derechos nacieron todos juntos en una sola ley de 1917."
+    },
+    {
+     "id": "B",
+     "texto": "Los derechos avanzaron junto con la organización obrera."
+    },
+    {
+     "id": "C",
+     "texto": "Las leyes laborales surgieron antes que las organizaciones obreras."
+    },
+    {
+     "id": "D",
+     "texto": "El Código del Trabajo eliminó el derecho a formar sindicatos."
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "Primero hubo huelgas y organizaciones. Luego llegaron leyes sobre descanso, accidentes y contrato, hasta el Código del Trabajo de 1931.",
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º y 4.º medio (MINEDUC, USS), págs. 214 y 215"
+  },
+  {
+   "id": "4m-edc-oa4-008",
+   "oaId": "edc-4m-oa4",
+   "familia": "negociacion-colectiva",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Un sindicato y una empresa acuerdan un reajuste de sueldos y un bono de turno para todas las personas representadas. ¿Qué derecho ejercen?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Finiquito"
+    },
+    {
+     "id": "B",
+     "texto": "Fiscalización laboral"
+    },
+    {
+     "id": "C",
+     "texto": "Seguro de cesantía"
+    },
+    {
+     "id": "D",
+     "texto": "Negociación colectiva"
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "Al negociar en grupo, las personas equilibran su posición frente a la empresa y acuerdan condiciones comunes.",
+   "pistas": [
+    "¿Negocia una persona o un grupo?",
+    "El acuerdo beneficia a todas las personas representadas.",
+    "Una de las palabras significa «en grupo»."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º y 4.º medio 2026 (MINEDUC, SM), pág. 67"
+  },
+  {
+   "id": "4m-edc-oa4-009",
+   "oaId": "edc-4m-oa4",
+   "familia": "trabajo-empleo",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "Marta cuida a su padre enfermo todos los días sin recibir pago. Según la distinción de la OIT, ¿qué realiza?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Trabajo, pero no empleo"
+    },
+    {
+     "id": "B",
+     "texto": "Empleo, pero no trabajo"
+    },
+    {
+     "id": "C",
+     "texto": "Trabajo y empleo a la vez"
+    },
+    {
+     "id": "D",
+     "texto": "Ni trabajo ni empleo"
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "Trabajo es toda actividad que satisface necesidades, con o sin pago. Empleo es el trabajo que se hace a cambio de un pago.",
+   "pistas": [
+    "¿Su actividad satisface una necesidad?",
+    "¿Recibe un pago?",
+    "El pago es lo que distingue al empleo."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º y 4.º medio (MINEDUC, USS), pág. 223"
+  },
+  {
+   "id": "4m-edc-oa4-010",
+   "oaId": "edc-4m-oa4",
+   "familia": "trabajo-digno",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Una plataforma ofrece horarios flexibles y buen pago por hora, pero quien se accidenta queda sin atención ni ingresos. ¿Qué condición del trabajo digno falta?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Salario justo"
+    },
+    {
+     "id": "B",
+     "texto": "Protección social"
+    },
+    {
+     "id": "C",
+     "texto": "Flexibilidad de horario"
+    },
+    {
+     "id": "D",
+     "texto": "Libre elección del trabajo"
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "Un trabajo digno respeta derechos, paga un salario justo y asegura protección ante accidentes, enfermedad o vejez.",
+   "pistas": [
+    "¿Qué pasa cuando algo sale mal?",
+    "Descarta lo que la plataforma sí entrega.",
+    "Falta la cobertura ante un accidente."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º y 4.º medio (MINEDUC, USS), pág. 222"
+  },
+  {
+   "id": "4m-edc-oa4-e003",
+   "oaId": "edc-4m-oa4",
+   "familia": "ev-descanso",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "Una empresa exige responder mensajes todas las noches y niega las vacaciones pagadas. Según la Declaración Universal, ¿qué derecho desconoce?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "La libertad de fundar un sindicato propio"
+    },
+    {
+     "id": "B",
+     "texto": "La igualdad de pago por un trabajo igual"
+    },
+    {
+     "id": "C",
+     "texto": "La protección frente al desempleo involuntario"
+    },
+    {
+     "id": "D",
+     "texto": "El descanso y el límite razonable de la jornada"
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "El artículo 24 reconoce el descanso, el tiempo libre, una jornada con límite razonable y vacaciones periódicas pagadas.",
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º y 4.º medio (MINEDUC, USS), pág. 212"
+  },
+  {
+   "id": "4m-edc-oa5-001",
+   "oaId": "edc-4m-oa5",
+   "familia": "libertad-negativa",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Nadie le prohíbe a Rosa estudiar en la universidad, pero no tiene dinero ni transporte para hacerlo. ¿Cómo se describe su situación?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Tiene libertad positiva, pero le falta libertad negativa."
+    },
+    {
+     "id": "B",
+     "texto": "Tiene libertad negativa, pero le falta libertad positiva."
+    },
+    {
+     "id": "C",
+     "texto": "Tiene ambas, porque la ley no se lo prohíbe."
+    },
+    {
+     "id": "D",
+     "texto": "No tiene ninguna de las dos libertades."
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "La libertad negativa es la ausencia de coacción. La positiva es contar con condiciones reales para elegir y actuar.",
+   "pistas": [
+    "¿Alguien se lo impide por la fuerza o por ley?",
+    "¿Tiene los medios para lograrlo?",
+    "Negativa: sin impedimentos. Positiva: con posibilidades reales."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º y 4.º medio (MINEDUC, USS), pág. 184"
+  },
+  {
+   "id": "4m-edc-oa5-002",
+   "oaId": "edc-4m-oa5",
+   "familia": "libertades-y-derechos",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "Martha Nussbaum distingue entre libertades y derechos. ¿Cuál es esa diferencia?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Las libertades son deberes personales; los derechos, favores del Estado."
+    },
+    {
+     "id": "B",
+     "texto": "Las libertades cambian según la época; los derechos nunca se amplían."
+    },
+    {
+     "id": "C",
+     "texto": "Las libertades son colectivas; los derechos pertenecen solo a individuos."
+    },
+    {
+     "id": "D",
+     "texto": "Las libertades son posibilidades de actuar; los derechos, garantías exigibles."
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "Una libertad existe de verdad cuando la persona puede ejercerla. El derecho es la garantía jurídica que la protege y que el Estado debe cumplir.",
+   "pistas": [
+    "Una idea habla de poder hacer; la otra, de estar protegido.",
+    "¿Cuál de las dos obliga al Estado?",
+    "Los derechos son garantías jurídicas."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º y 4.º medio 2026 (MINEDUC, SM), pág. 10"
+  },
+  {
+   "id": "4m-edc-oa5-003",
+   "oaId": "edc-4m-oa5",
+   "familia": "solidaridad-definicion",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "Tras un incendio forestal, personas de otra ciudad organizan turnos durante meses para reconstruir viviendas de desconocidos. ¿Por qué es solidaridad?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Porque sienten pena por lo que les ocurrió a otras personas."
+    },
+    {
+     "id": "B",
+     "texto": "Porque se comprometen con una causa ajena en busca del bien común."
+    },
+    {
+     "id": "C",
+     "texto": "Porque esperan que les devuelvan la ayuda más adelante."
+    },
+    {
+     "id": "D",
+     "texto": "Porque una ley los obliga a participar en la reconstrucción."
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "La solidaridad es un compromiso firme con intereses que no son propios, porque todos dependemos de los demás.",
+   "pistas": [
+    "¿Las viviendas son suyas?",
+    "Fíjate en que participan durante meses.",
+    "Es más que un sentimiento pasajero."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º y 4.º medio (MINEDUC, USS), pág. 185"
+  },
+  {
+   "id": "4m-edc-oa5-004",
+   "oaId": "edc-4m-oa5",
+   "familia": "principios-ddhh",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Un trabajador firma un papel en que «renuncia para siempre a su libertad de expresión» a cambio de un bono. ¿Por qué esa renuncia no tiene valor?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Porque los derechos humanos son imprescriptibles."
+    },
+    {
+     "id": "B",
+     "texto": "Porque el bono ofrecido fue demasiado bajo."
+    },
+    {
+     "id": "C",
+     "texto": "Porque solo el Estado puede quitarle ese derecho."
+    },
+    {
+     "id": "D",
+     "texto": "Porque los derechos humanos son inalienables."
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "Los derechos humanos no se venden, no se ceden ni se renuncian, porque nacen de la dignidad de cada persona.",
+   "pistas": [
+    "¿Se puede vender un derecho humano?",
+    "Distingue «no vence» de «no se puede ceder».",
+    "Busca el principio que impide renunciar."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º y 4.º medio 2026 (MINEDUC, SM), págs. 36 y 40"
+  },
+  {
+   "id": "4m-edc-oa5-005",
+   "oaId": "edc-4m-oa5",
+   "familia": "generaciones-ddhh",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Ordena estos derechos según su generación: derecho a la salud, derecho a votar, derecho a un medioambiente sin contaminación.",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Primera, segunda y tercera"
+    },
+    {
+     "id": "B",
+     "texto": "Tercera, primera y segunda"
+    },
+    {
+     "id": "C",
+     "texto": "Segunda, primera y tercera"
+    },
+    {
+     "id": "D",
+     "texto": "Segunda, tercera y primera"
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "Primera: civiles y políticos, como votar. Segunda: económicos, sociales y culturales, como la salud. Tercera: de los pueblos, como un ambiente sano.",
+   "pistas": [
+    "Los derechos civiles y políticos son los de primera.",
+    "Salud, educación y trabajo buscan igualdad.",
+    "Los de tercera dependen de la cooperación entre países."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º y 4.º medio 2026 (MINEDUC, SM), pág. 38"
+  },
+  {
+   "id": "4m-edc-oa5-006",
+   "oaId": "edc-4m-oa5",
+   "familia": "vulneracion-delito",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "Caso 1: un guardia de cárcel golpea a un detenido. Caso 2: un vecino golpea a otro. Según el enfoque de derechos humanos, ¿cuál es la diferencia?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "El 1 es más leve, porque el guardia cumplía su función."
+    },
+    {
+     "id": "B",
+     "texto": "El 1 vulnera derechos humanos, por actuar un agente del Estado."
+    },
+    {
+     "id": "C",
+     "texto": "Ambos son vulneraciones de derechos humanos, porque hay violencia."
+    },
+    {
+     "id": "D",
+     "texto": "Ninguno es una vulneración, porque no hubo víctimas fatales."
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "El Estado es el sujeto de obligación. Si uno de sus agentes daña a una persona, o no la protege, hay vulneración de derechos humanos.",
+   "pistas": [
+    "Compara quién comete la acción en cada caso.",
+    "¿Cuál de los dos representa al Estado?",
+    "El Estado tiene el deber de respetar y proteger."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º y 4.º medio 2026 (MINEDUC, SM), pág. 44"
+  },
+  {
+   "id": "4m-edc-oa5-007",
+   "oaId": "edc-4m-oa5",
+   "familia": "exigibilidad",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "Un consultorio existe, atiende a todos y queda cerca, pero no ofrece intérprete a una comunidad que habla mapuzungun ni respeta sus prácticas de cuidado. ¿Qué obligación del Estado falla?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Disponibilidad"
+    },
+    {
+     "id": "B",
+     "texto": "Accesibilidad"
+    },
+    {
+     "id": "C",
+     "texto": "Aceptabilidad"
+    },
+    {
+     "id": "D",
+     "texto": "Imprescriptibilidad"
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "La aceptabilidad pide que el servicio sea adecuado a la cultura del grupo que lo usa.",
+   "pistas": [
+    "Descarta lo que sí se cumple: existe y se puede llegar.",
+    "El problema es cultural.",
+    "Piensa si el servicio resulta adecuado para esa comunidad."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º y 4.º medio 2026 (MINEDUC, SM), pág. 44"
+  },
+  {
+   "id": "4m-edc-oa5-008",
+   "oaId": "edc-4m-oa5",
+   "familia": "pro-persona",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "Un juez encuentra dos normas aplicables a un mismo caso. Una protege más la dignidad de la persona que la otra. ¿Qué indica el principio pro-persona?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Aplicar la norma más antigua."
+    },
+    {
+     "id": "B",
+     "texto": "Aplicar la norma que cueste menos al Estado."
+    },
+    {
+     "id": "C",
+     "texto": "No aplicar ninguna y esperar una nueva ley."
+    },
+    {
+     "id": "D",
+     "texto": "Aplicar la norma que protege mejor a la persona."
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "Cuando dos normas chocan, este principio orienta a preferir la que mejor resguarda los derechos de la persona.",
+   "pistas": [
+    "Lee el nombre del principio.",
+    "¿A favor de quién se decide?",
+    "Compara cuánto protege cada norma."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º y 4.º medio 2026 (MINEDUC, SM), págs. 40 y 41"
+  },
+  {
+   "id": "4m-edc-oa5-009",
+   "oaId": "edc-4m-oa5",
+   "familia": "interseccionalidad",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Una niña migrante con discapacidad enfrenta barreras distintas de las que vive un niño chileno con la misma discapacidad. ¿Qué concepto ayuda a comprenderlo?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Progresividad"
+    },
+    {
+     "id": "B",
+     "texto": "No regresión"
+    },
+    {
+     "id": "C",
+     "texto": "Interseccionalidad"
+    },
+    {
+     "id": "D",
+     "texto": "Neutralidad del Estado"
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "La interseccionalidad observa cómo se cruzan varias condiciones en una misma persona y cómo eso afecta el ejercicio de sus derechos.",
+   "pistas": [
+    "¿Cuántas condiciones se cruzan en la niña?",
+    "Imagina dos calles que se cruzan.",
+    "El concepto habla de una intersección."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º y 4.º medio 2026 (MINEDUC, SM), pág. 42"
+  },
+  {
+   "id": "4m-edc-oa5-010",
+   "oaId": "edc-4m-oa5",
+   "familia": "organismos-ddhh",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "¿Qué institución autónoma del Estado se dedica a los derechos de niños, niñas y adolescentes en Chile?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "La Comisión Chilena de Derechos Humanos"
+    },
+    {
+     "id": "B",
+     "texto": "El Banco Central"
+    },
+    {
+     "id": "C",
+     "texto": "La Defensoría de la Niñez"
+    },
+    {
+     "id": "D",
+     "texto": "La Dirección del Trabajo"
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "La Defensoría de la Niñez fue creada por ley y observa y defiende los derechos de quienes tienen menos de 18 años.",
+   "pistas": [
+    "Debe ser un organismo del Estado.",
+    "Su nombre indica a quiénes protege.",
+    "No es la institución general de derechos humanos."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º y 4.º medio 2026 (MINEDUC, SM), pág. 46"
+  },
+  {
+   "id": "4m-edc-oa5-e001",
+   "oaId": "edc-4m-oa5",
+   "familia": "ev-tres-principios",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "Un municipio abre una piscina: la entrada es gratuita, hay acceso para sillas de ruedas y cada persona elige si va y qué actividad hace. Se financia con aportes de toda la comunidad. ¿Qué relación muestra?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Igualdad y solidaridad amplían la libertad."
+    },
+    {
+     "id": "B",
+     "texto": "La igualdad obliga a todos a usar la piscina por igual."
+    },
+    {
+     "id": "C",
+     "texto": "La solidaridad reemplaza la libertad de elegir."
+    },
+    {
+     "id": "D",
+     "texto": "La libertad solo existe para quienes pueden pagar."
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "El aporte común es solidaridad, el acceso para todos es igualdad y elegir si ir o no es libertad. Los tres principios se refuerzan.",
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º y 4.º medio (MINEDUC, USS), págs. 184 y 185"
+  },
+  {
+   "id": "4m-edc-oa5-e002",
+   "oaId": "edc-4m-oa5",
+   "familia": "ev-no-regresion",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "Un país que garantizaba educación media gratuita dicta una norma que la elimina sin entregar alternativa. ¿Qué principio contradice?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Interdependencia"
+    },
+    {
+     "id": "B",
+     "texto": "Imprescriptibilidad"
+    },
+    {
+     "id": "C",
+     "texto": "No regresión"
+    },
+    {
+     "id": "D",
+     "texto": "Pro-persona"
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "La no regresión prohíbe medidas que empeoren el nivel de protección ya alcanzado.",
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º y 4.º medio 2026 (MINEDUC, SM), págs. 40 y 41"
+  },
+  {
+   "id": "4m-edc-oa5-e003",
+   "oaId": "edc-4m-oa5",
+   "familia": "ev-dignidad",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "Según la idea de dignidad de Kant, ¿por qué es inaceptable la esclavitud?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Porque resulta menos productiva que el trabajo asalariado."
+    },
+    {
+     "id": "B",
+     "texto": "Porque las leyes actuales establecen multas para quien la practica."
+    },
+    {
+     "id": "C",
+     "texto": "Porque trata a la persona como un medio."
+    },
+    {
+     "id": "D",
+     "texto": "Porque la persona esclavizada no ha firmado un contrato."
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "Para Kant, cada persona tiene un valor que no se calcula ni se intercambia. Instrumentalizarla niega su dignidad.",
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º y 4.º medio 2026 (MINEDUC, SM), pág. 39"
+  },
+  {
+   "id": "4m-edc-oa6-001",
+   "oaId": "edc-4m-oa6",
+   "familia": "funciones-medios",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "Un programa de radio investiga y revela que un municipio pagó por obras que nunca se hicieron. ¿Qué función de los medios cumple?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Entretener"
+    },
+    {
+     "id": "B",
+     "texto": "Fiscalizar al poder"
+    },
+    {
+     "id": "C",
+     "texto": "Vender publicidad"
+    },
+    {
+     "id": "D",
+     "texto": "Reemplazar a los tribunales"
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "Al investigar el uso de recursos públicos, los medios ayudan a controlar a quienes ejercen poder.",
+   "pistas": [
+    "¿A quién investiga la radio?",
+    "Hay dinero público involucrado.",
+    "La función consiste en vigilar a las autoridades."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º y 4.º medio (MINEDUC, USS), pág. 157"
+  },
+  {
+   "id": "4m-edc-oa6-002",
+   "oaId": "edc-4m-oa6",
+   "familia": "agenda-setting",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Durante una semana todos los noticiarios abren con el mismo robo. Al preguntar en la calle, la mayoría dice que la delincuencia es el principal problema, aunque las cifras no cambiaron. ¿Qué teoría lo explica?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Agenda setting: los medios instalan los temas."
+    },
+    {
+     "id": "B",
+     "texto": "Dos pasos: los mensajes llegan a través de líderes de opinión."
+    },
+    {
+     "id": "C",
+     "texto": "Filtro burbuja: cada persona recibe solo lo que le gusta."
+    },
+    {
+     "id": "D",
+     "texto": "Big data: se analizan grandes cantidades de datos personales."
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "La frecuencia y el espacio que recibe un tema influyen en cuánto le importa a la gente, aunque la realidad no haya cambiado.",
+   "pistas": [
+    "¿Cambió la realidad o cambió la cobertura?",
+    "Los medios eligieron el tema de la semana.",
+    "«Agenda» es la lista de temas por tratar."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º y 4.º medio (MINEDUC, USS), pág. 158"
+  },
+  {
+   "id": "4m-edc-oa6-003",
+   "oaId": "edc-4m-oa6",
+   "familia": "limites-expresion",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "¿Cuál de estas publicaciones queda fuera de lo que protege la libertad de expresión?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Criticar con dureza el trabajo de una ministra."
+    },
+    {
+     "id": "B",
+     "texto": "Escribir una reseña negativa de una película."
+    },
+    {
+     "id": "C",
+     "texto": "Acusar a un vecino de un robo, sabiendo que no lo cometió."
+    },
+    {
+     "id": "D",
+     "texto": "Difundir una convocatoria a una marcha pacífica."
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "Atribuir a alguien un delito falso es calumnia. La libertad de expresión es amplia, pero se responde por los abusos.",
+   "pistas": [
+    "Opinar y criticar está permitido.",
+    "Busca el caso que daña con una falsedad.",
+    "Ese delito se llama calumnia."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º y 4.º medio (MINEDUC, USS), págs. 160 y 161"
+  },
+  {
+   "id": "4m-edc-oa6-004",
+   "oaId": "edc-4m-oa6",
+   "familia": "injuria-calumnia",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "¿Cuál es la diferencia entre injuria y calumnia?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "La injuria imputa un delito falso; la calumnia deshonra o menosprecia."
+    },
+    {
+     "id": "B",
+     "texto": "La calumnia imputa un delito falso; la injuria deshonra o menosprecia."
+    },
+    {
+     "id": "C",
+     "texto": "La calumnia es escrita; la injuria es hablada."
+    },
+    {
+     "id": "D",
+     "texto": "La injuria afecta a autoridades; la calumnia, a particulares."
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "Decir «robó dinero» sabiendo que es falso es calumnia. Insultar para humillar es injuria.",
+   "pistas": [
+    "Una de las dos habla de un delito.",
+    "Piensa en «lo acusaron de robar y era mentira».",
+    "La otra se relaciona con el insulto."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º y 4.º medio (MINEDUC, USS), pág. 161"
+  },
+  {
+   "id": "4m-edc-oa6-005",
+   "oaId": "edc-4m-oa6",
+   "familia": "tipos-desinformacion",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Una tía comparte una receta falsa contra el resfrío porque cree que funciona y quiere ayudar. ¿Cómo se clasifica?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Desinformación"
+    },
+    {
+     "id": "B",
+     "texto": "Información errónea"
+    },
+    {
+     "id": "C",
+     "texto": "Mala información"
+    },
+    {
+     "id": "D",
+     "texto": "Contenido impostor"
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "El contenido es falso, pero no hay intención de dañar: es información errónea. Lo que cambia entre las categorías es la intención.",
+   "pistas": [
+    "Pregunta 1: ¿es verdadero o falso?",
+    "Pregunta 2: ¿quiere hacer daño?",
+    "Falso y sin mala intención."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º y 4.º medio (MINEDUC, USS), pág. 169"
+  },
+  {
+   "id": "4m-edc-oa6-006",
+   "oaId": "edc-4m-oa6",
+   "familia": "mala-informacion",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "Alguien publica los exámenes médicos reales de una candidata para perjudicarla. ¿Cómo se clasifica?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Desinformación, porque se busca dañar."
+    },
+    {
+     "id": "B",
+     "texto": "Información errónea, porque no debió publicarse."
+    },
+    {
+     "id": "C",
+     "texto": "Mala información, porque usa datos reales."
+    },
+    {
+     "id": "D",
+     "texto": "Libertad de prensa, porque los datos son verdaderos."
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "La mala información es verdadera, pero se difunde para hacer daño, muchas veces exponiendo la vida privada.",
+   "pistas": [
+    "¿Los exámenes son reales o inventados?",
+    "¿Con qué intención se publicaron?",
+    "Verdadero y con intención de dañar."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º y 4.º medio (MINEDUC, USS), pág. 169"
+  },
+  {
+   "id": "4m-edc-oa6-007",
+   "oaId": "edc-4m-oa6",
+   "familia": "contexto-falso",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Circula una foto real de una inundación de 2015 con el texto «Así está la ciudad hoy». ¿Qué tipo de desinformación es?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Contexto falso"
+    },
+    {
+     "id": "B",
+     "texto": "Contenido fabricado"
+    },
+    {
+     "id": "C",
+     "texto": "Contenido manipulado"
+    },
+    {
+     "id": "D",
+     "texto": "Sátira o parodia"
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "El material es auténtico, pero se presenta con información falsa sobre cuándo ocurrió. Buscar el origen de la imagen permite detectarlo.",
+   "pistas": [
+    "¿La foto fue alterada?",
+    "¿Qué parte del mensaje es falsa?",
+    "Cambia el contexto, no la imagen."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º y 4.º medio (MINEDUC, USS), pág. 169"
+  },
+  {
+   "id": "4m-edc-oa6-008",
+   "oaId": "edc-4m-oa6",
+   "familia": "filtro-burbuja",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "¿Qué acción ayuda más a salir del «filtro burbuja»?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Leer el mismo hecho en medios con posturas distintas."
+    },
+    {
+     "id": "B",
+     "texto": "Dar «me gusta» solo a las noticias que compartes."
+    },
+    {
+     "id": "C",
+     "texto": "Informarte siempre en la misma cuenta de confianza."
+    },
+    {
+     "id": "D",
+     "texto": "Compartir titulares antes de que pierdan actualidad."
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "El filtro burbuja muestra contenido parecido a lo que ya te gusta. Buscar fuentes variadas rompe ese encierro.",
+   "pistas": [
+    "¿Qué hace que una burbuja se cierre más?",
+    "Necesitas ver lo que el algoritmo no te muestra.",
+    "Compara más de una fuente."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º y 4.º medio (MINEDUC, USS), págs. 167 y 174"
+  },
+  {
+   "id": "4m-edc-oa6-009",
+   "oaId": "edc-4m-oa6",
+   "familia": "privacidad-democracia",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "Una campaña electoral compra datos de redes sociales y envía a cada persona un mensaje distinto, según sus miedos. ¿Por qué es un riesgo para la democracia?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Porque puede manipular el voto usando información privada."
+    },
+    {
+     "id": "B",
+     "texto": "Porque las campañas no pueden usar internet."
+    },
+    {
+     "id": "C",
+     "texto": "Porque obliga a las personas a votar por un candidato."
+    },
+    {
+     "id": "D",
+     "texto": "Porque hace más lento el conteo de los votos."
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "Con datos personales se diseñan mensajes a la medida que apelan a debilidades. Eso afecta la libertad de decidir.",
+   "pistas": [
+    "¿Las personas saben por qué reciben ese mensaje?",
+    "Piensa en la libertad para decidir.",
+    "El mensaje se arma con datos privados."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º y 4.º medio (MINEDUC, USS), pág. 172"
+  },
+  {
+   "id": "4m-edc-oa6-010",
+   "oaId": "edc-4m-oa6",
+   "familia": "ciudadania-fiscalizadora",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Victoria pide por internet los gastos en salud de su municipio y después los publica explicados. ¿Qué derecho usa primero?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "El secreto de la fuente periodística"
+    },
+    {
+     "id": "B",
+     "texto": "El acceso a la información pública"
+    },
+    {
+     "id": "C",
+     "texto": "La protección de datos personales"
+    },
+    {
+     "id": "D",
+     "texto": "El derecho a réplica"
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "Los organismos públicos deben entregar esta información. Pedirla y difundirla es una forma de ciudadanía fiscalizadora.",
+   "pistas": [
+    "¿De quién son los datos que pide?",
+    "El dinero del municipio es público.",
+    "La Ley de Transparencia reconoce ese derecho."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º y 4.º medio (MINEDUC, USS), págs. 174 y 175"
+  },
+  {
+   "id": "4m-edc-oa6-e001",
+   "oaId": "edc-4m-oa6",
+   "familia": "ev-verificar-video",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "Recibes un video en que una autoridad anuncia la suspensión de las clases. ¿Cuál es el mejor primer paso?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Compartirlo de inmediato para avisar a tu curso."
+    },
+    {
+     "id": "B",
+     "texto": "Revisar cuántas personas ya lo compartieron."
+    },
+    {
+     "id": "C",
+     "texto": "Confiar, porque se ve el rostro de la autoridad."
+    },
+    {
+     "id": "D",
+     "texto": "Buscarlo en el sitio oficial."
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "Un video puede estar manipulado o fuera de contexto. Contrastar con la fuente oficial permite confirmarlo antes de difundirlo.",
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º y 4.º medio (MINEDUC, USS), págs. 169 y 174"
+  },
+  {
+   "id": "4m-edc-oa6-e002",
+   "oaId": "edc-4m-oa6",
+   "familia": "ev-dos-pasos",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "Muchas personas no ven noticiarios, pero siguen a un divulgador que comenta las noticias y adoptan su interpretación. ¿Qué teoría lo explica mejor?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "La teoría de los dos pasos"
+    },
+    {
+     "id": "B",
+     "texto": "La agenda setting"
+    },
+    {
+     "id": "C",
+     "texto": "El filtro burbuja"
+    },
+    {
+     "id": "D",
+     "texto": "El gobierno electrónico"
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "Según Lazarsfeld y Katz, el mensaje pasa primero por líderes de opinión y desde ellos llega al resto de las personas.",
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º y 4.º medio (MINEDUC, USS), pág. 164"
+  },
+  {
+   "id": "4m-edc-oa6-e003",
+   "oaId": "edc-4m-oa6",
+   "familia": "ev-etica-periodistica",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "Un periodista publica un reportaje y se niega a revelar quién le entregó los documentos de forma confidencial. ¿Cómo se evalúa su conducta?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Es incorrecta: toda fuente debe aparecer con su nombre."
+    },
+    {
+     "id": "B",
+     "texto": "Es incorrecta: solo puede publicar documentos oficiales."
+    },
+    {
+     "id": "C",
+     "texto": "Es correcta: así evita comprobar si los datos son ciertos."
+    },
+    {
+     "id": "D",
+     "texto": "Es correcta: debe proteger a esa fuente."
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "La ética periodística protege a la fuente confidencial. Eso no libera de comprobar la información antes de publicarla.",
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º y 4.º medio (MINEDUC, USS), pág. 161"
+  }
+ ],
+ "prerrequisitos": [
+  {
+   "leccion": "edc-4m-oa1",
+   "requiere": [
+    "edc-3m-oa1"
+   ],
+   "motivo": "Parte de los fundamentos de la democracia y las dimensiones de la ciudadanía."
+  },
+  {
+   "leccion": "edc-4m-oa3",
+   "requiere": [
+    "edc-3m-oa4"
+   ],
+   "motivo": "Usa la relación entre Estado y mercado para comparar formas de desarrollo."
+  },
+  {
+   "leccion": "edc-4m-oa4",
+   "requiere": [
+    "edc-3m-oa4"
+   ],
+   "motivo": "Usa las funciones del Estado en la economía, los impuestos y el empleo."
+  },
+  {
+   "leccion": "edc-4m-oa5",
+   "requiere": [
+    "edc-3m-oa5"
+   ],
+   "motivo": "Parte de cómo se reconocen y se exigen los derechos humanos."
+  },
+  {
+   "leccion": "edc-4m-oa6",
+   "requiere": [
+    "edc-3m-oa1",
+    "edc-3m-oa6"
+   ],
+   "motivo": "Relaciona los medios con las libertades y la participación ciudadana."
+  }
+ ],
+ "errores": [
+  {
+   "pregunta": "4m-edc-oa1-001",
+   "alternativas": {
+    "A": "La soberanía popular explica por qué fue elegida, pero no la autoriza a saltarse la ley.",
+    "B": "La igualdad política se refiere a que cada voto vale lo mismo, no al límite de las autoridades.",
+    "C": "La alternancia permite cambiar de autoridades. Aquí el problema es que una autoridad en ejercicio no cumple la ley."
+   }
+  },
+  {
+   "pregunta": "4m-edc-oa1-002",
+   "alternativas": {
+    "A": "Las leyes son miles y se dictan aparte. La Constitución fija las bases que todas deben respetar.",
+    "B": "Cada gobierno tiene su programa y cambia. La Constitución rige para todos los gobiernos.",
+    "C": "De eso se ocupan los tribunales, aplicando las leyes."
+   }
+  },
+  {
+   "pregunta": "4m-edc-oa1-003",
+   "alternativas": {
+    "A": "La competencia se da en las elecciones, no al explicar el uso de recursos.",
+    "C": "Asociarse es un derecho de las personas. Aquí es la autoridad quien responde por sus actos.",
+    "D": "La soberanía da origen al poder. El ejemplo muestra cómo responde quien ya lo ejerce."
+   }
+  },
+  {
+   "pregunta": "4m-edc-oa1-004",
+   "alternativas": {
+    "B": "Al revés: en esta escala, un puntaje más bajo indica peor resultado.",
+    "C": "El índice mide percepción mediante encuestas a expertos e instituciones. No cuenta delitos.",
+    "D": "El puntaje no es un porcentaje de personas: es una nota de 0 a 100."
+   }
+  },
+  {
+   "pregunta": "4m-edc-oa1-005",
+   "alternativas": {
+    "B": "Aunque el precio sea bueno, su imparcialidad queda en duda.",
+    "C": "Votar en cualquier sentido es participar. Debe abstenerse.",
+    "D": "Avisar después no evita que su interés haya influido."
+   }
+  },
+  {
+   "pregunta": "4m-edc-oa1-006",
+   "alternativas": {
+    "A": "El Servel supervisa elecciones y partidos, no el trabajo de los funcionarios.",
+    "C": "El Banco Central cuida la estabilidad de los precios.",
+    "D": "Fiscaliza las leyes laborales. El uso de recursos públicos corresponde a otro órgano."
+   }
+  },
+  {
+   "pregunta": "4m-edc-oa1-007",
+   "alternativas": {
+    "A": "Cada candidatura escribe su programa. El Servel es imparcial.",
+    "C": "Las leyes las aprueba el Congreso.",
+    "D": "Esa tarea es del Banco Central."
+   }
+  },
+  {
+   "pregunta": "4m-edc-oa1-008",
+   "alternativas": {
+    "A": "Autónomo significa que decide con criterio técnico, sin recibir órdenes del gobierno ni del Congreso.",
+    "C": "La ciudadanía no vota las tasas: las decide el Banco.",
+    "D": "Sí puede cambiarlas. Lo que importa es el motivo de la decisión."
+   }
+  },
+  {
+   "pregunta": "4m-edc-oa1-009",
+   "alternativas": {
+    "A": "Está invertido: publicar sin que lo pidan es activa.",
+    "B": "El contrato se entregó porque un vecino lo solicitó: eso es pasiva.",
+    "D": "Los sueldos se publicaron por iniciativa del organismo: eso es activa."
+   }
+  },
+  {
+   "pregunta": "4m-edc-oa1-010",
+   "alternativas": {
+    "B": "La transparencia pasiva entrega información. Aquí se prohíbe acumular cargos.",
+    "C": "El lobby es una gestión para influir, no una prohibición.",
+    "D": "La declaración informa actividades y patrimonio, pero no prohíbe por sí sola un segundo cargo."
+   }
+  },
+  {
+   "pregunta": "4m-edc-oa3-001",
+   "alternativas": {
+    "A": "El Gini mide distribución, no pobreza. Ambas pueden cambiar de forma distinta.",
+    "B": "El Gini no informa cuánto se gana, sino cómo se reparte.",
+    "C": "Sería así si el valor se acercara a 1, pero se acercó a 0."
+   }
+  },
+  {
+   "pregunta": "4m-edc-oa3-002",
+   "alternativas": {
+    "B": "Eso es justamente lo que mide el PIB.",
+    "C": "Las exportaciones son parte de la economía y no del índice.",
+    "D": "Ese dato es la carga tributaria, no el desarrollo humano."
+   }
+  },
+  {
+   "pregunta": "4m-edc-oa3-003",
+   "alternativas": {
+    "B": "La pesca continúa: cambia la forma de hacerla.",
+    "C": "Renuncian a ganar más hoy para asegurar el recurso mañana.",
+    "D": "El caso no menciona al Estado. Lo central es cuidar el recurso en el tiempo."
+   }
+  },
+  {
+   "pregunta": "4m-edc-oa3-004",
+   "alternativas": {
+    "A": "El precio bajo se logra a costa de quienes producen: es lo opuesto al comercio justo.",
+    "B": "Busca reducir costos, no mejorar las condiciones de trabajo.",
+    "C": "Eso es caridad. El comercio justo cambia las condiciones del intercambio."
+   }
+  },
+  {
+   "pregunta": "4m-edc-oa3-005",
+   "alternativas": {
+    "A": "Está al revés: lo que creció fue la producción.",
+    "C": "Para ser sustentable debe considerar también lo social y lo ambiental.",
+    "D": "La producción se duplicó: ese es un avance económico."
+   }
+  },
+  {
+   "pregunta": "4m-edc-oa3-006",
+   "alternativas": {
+    "A": "Falta mirar la segunda condición: en un bien público el uso de uno no quita a los demás.",
+    "B": "Los bienes globales trascienden fronteras, como los océanos. Aquí se trata de una comunidad.",
+    "C": "El acceso es abierto, así que no pertenece a una sola persona."
+   }
+  },
+  {
+   "pregunta": "4m-edc-oa3-007",
+   "alternativas": {
+    "A": "Informar tarde no permite influir en la decisión.",
+    "B": "Una compensación no reemplaza el derecho a participar.",
+    "D": "El beneficio económico no autoriza a pasar por alto derechos y formas de vida."
+   }
+  },
+  {
+   "pregunta": "4m-edc-oa3-008",
+   "alternativas": {
+    "B": "Sí influye, pero no basta para explicar el bienestar.",
+    "C": "El enunciado dice que el ingreso promedio es igual.",
+    "D": "Existen indicadores para medirlo, como la calidad del aire o los vínculos sociales."
+   }
+  },
+  {
+   "pregunta": "4m-edc-oa3-009",
+   "alternativas": {
+    "A": "Ese modelo se basa en vender materias primas al exterior.",
+    "B": "En la sustitución de importaciones el Estado tuvo un papel activo.",
+    "C": "El bienestar combina mercado y políticas sociales. Aquí lo central es crear industria."
+   }
+  },
+  {
+   "pregunta": "4m-edc-oa3-010",
+   "alternativas": {
+    "A": "La escolaridad no cambió: se agregó la dimensión ambiental.",
+    "C": "El ajuste no corrige el PIB. Mide presión sobre el planeta.",
+    "D": "Para la desigualdad existe otro ajuste del IDH. Este considera carbono y materiales."
+   }
+  },
+  {
+   "pregunta": "4m-edc-oa4-001",
+   "alternativas": {
+    "A": "La antigüedad se calcula con el tiempo, no se escribe al inicio.",
+    "B": "Afiliarse a un sindicato es voluntario.",
+    "D": "Las causales de término están en el Código del Trabajo, no se definen en cada contrato."
+   }
+  },
+  {
+   "pregunta": "4m-edc-oa4-002",
+   "alternativas": {
+    "B": "El Banco Central se ocupa de la moneda y la inflación.",
+    "C": "La Contraloría controla a los organismos públicos, no los sueldos de una empresa.",
+    "D": "El SERVEL organiza y supervisa las elecciones."
+   }
+  },
+  {
+   "pregunta": "4m-edc-oa4-003",
+   "alternativas": {
+    "B": "La causa importa: una falta grave comprobada no da derecho a indemnización.",
+    "C": "El despido por necesidades de la empresa sí puede dar derecho a ella.",
+    "D": "Está invertido: la falta grave es la que hace perder ese derecho."
+   }
+  },
+  {
+   "pregunta": "4m-edc-oa4-004",
+   "alternativas": {
+    "B": "La libertad sindical permite organizarse. Aquí el problema es el pago distinto.",
+    "C": "El caso no trata de jornada ni de vacaciones.",
+    "D": "Ella eligió su trabajo. Lo que falla es la igualdad en el pago."
+   }
+  },
+  {
+   "pregunta": "4m-edc-oa4-005",
+   "alternativas": {
+    "A": "Las personas de empresas privadas también tienen derecho a organizarse.",
+    "B": "No se necesita permiso previo de una autoridad política.",
+    "C": "Los sindicatos se forman justamente entre quienes trabajan."
+   }
+  },
+  {
+   "pregunta": "4m-edc-oa4-006",
+   "alternativas": {
+    "B": "Ese es el cambio en pesos. El salario real depende también de los precios.",
+    "C": "El alza de precios no se suma al sueldo: le quita poder de compra.",
+    "D": "Los precios subieron más que el sueldo, así que no se compensan."
+   }
+  },
+  {
+   "pregunta": "4m-edc-oa4-007",
+   "alternativas": {
+    "A": "Menos horas no significa menor productividad: hay que dividir sillas por horas.",
+    "B": "Esos son los totales de sillas. Falta dividir por las horas.",
+    "C": "El equipo es el mismo, pero produce más en cada hora."
+   }
+  },
+  {
+   "pregunta": "4m-edc-oa4-008",
+   "alternativas": {
+    "A": "El finiquito cierra una relación laboral. Aquí las personas siguen trabajando.",
+    "B": "Fiscalizar es tarea de la Dirección del Trabajo.",
+    "C": "Protege a quien pierde su empleo, no fija sueldos."
+   }
+  },
+  {
+   "pregunta": "4m-edc-oa4-009",
+   "alternativas": {
+    "B": "Para que sea empleo debe haber un pago.",
+    "C": "Hay trabajo, pero falta el pago que define al empleo.",
+    "D": "Cuidar satisface una necesidad: es trabajo, aunque no se pague."
+   }
+  },
+  {
+   "pregunta": "4m-edc-oa4-010",
+   "alternativas": {
+    "A": "El enunciado dice que el pago es bueno.",
+    "C": "Los horarios son flexibles, y eso no asegura un trabajo digno.",
+    "D": "Nada indica que alguien sea obligado a trabajar allí."
+   }
+  },
+  {
+   "pregunta": "4m-edc-oa5-001",
+   "alternativas": {
+    "A": "Está al revés: nadie se lo impide, eso es libertad negativa.",
+    "C": "Que no esté prohibido no significa que tenga condiciones para hacerlo.",
+    "D": "Sí tiene una: no existe prohibición ni coacción."
+   }
+  },
+  {
+   "pregunta": "4m-edc-oa5-002",
+   "alternativas": {
+    "A": "Ni las libertades son deberes ni los derechos son favores: son exigibles.",
+    "B": "Los derechos también se amplían con el tiempo. La diferencia está en la garantía.",
+    "C": "La distinción no es entre grupo e individuo, sino entre poder hacer y estar protegido."
+   }
+  },
+  {
+   "pregunta": "4m-edc-oa5-003",
+   "alternativas": {
+    "A": "La solidaridad va más allá de un sentimiento: es un compromiso que se sostiene.",
+    "C": "Si se espera algo a cambio, es un intercambio.",
+    "D": "El caso muestra una decisión voluntaria."
+   }
+  },
+  {
+   "pregunta": "4m-edc-oa5-004",
+   "alternativas": {
+    "A": "Eso significa que no vencen con el tiempo. Aquí el problema es que quiso renunciar.",
+    "B": "Ningún monto permite renunciar a un derecho humano.",
+    "C": "Nadie puede privar a una persona de ellos, tampoco el Estado."
+   }
+  },
+  {
+   "pregunta": "4m-edc-oa5-005",
+   "alternativas": {
+    "A": "La salud es un derecho social, de segunda generación. Votar es de primera.",
+    "B": "El medioambiente es el de tercera generación, no la salud.",
+    "D": "Votar es un derecho político, de primera generación."
+   }
+  },
+  {
+   "pregunta": "4m-edc-oa5-006",
+   "alternativas": {
+    "A": "Cumplir una función pública no autoriza a golpear. El Estado debe proteger a la persona.",
+    "C": "En este enfoque importa quién actúa: entre particulares se habla de delito.",
+    "D": "La gravedad no depende solo de que alguien muera. Se afectó la integridad."
+   }
+  },
+  {
+   "pregunta": "4m-edc-oa5-007",
+   "alternativas": {
+    "A": "El consultorio existe, así que el servicio está disponible.",
+    "B": "Queda cerca y atiende a todos: el acceso está resuelto.",
+    "D": "Es una característica de los derechos, no una de estas obligaciones."
+   }
+  },
+  {
+   "pregunta": "4m-edc-oa5-008",
+   "alternativas": {
+    "A": "La antigüedad no es el criterio: importa cuál protege más.",
+    "B": "El costo no define la protección de la dignidad.",
+    "C": "El principio existe para poder resolver ahora."
+   }
+  },
+  {
+   "pregunta": "4m-edc-oa5-009",
+   "alternativas": {
+    "A": "Es el avance de los derechos con el tiempo.",
+    "B": "Impide retroceder en derechos ya reconocidos.",
+    "D": "Tratar todos los casos igual haría invisible la diferencia."
+   }
+  },
+  {
+   "pregunta": "4m-edc-oa5-010",
+   "alternativas": {
+    "A": "Es una organización de la sociedad civil, no un organismo del Estado.",
+    "B": "Es autónomo, pero se dedica a la moneda y la inflación.",
+    "D": "Se ocupa de las leyes laborales."
+   }
+  },
+  {
+   "pregunta": "4m-edc-oa6-001",
+   "alternativas": {
+    "A": "El objetivo no fue divertir a la audiencia.",
+    "C": "Es una forma de financiamiento, no una función social.",
+    "D": "El medio informa e investiga, pero no juzga ni sanciona."
+   }
+  },
+  {
+   "pregunta": "4m-edc-oa6-002",
+   "alternativas": {
+    "B": "Esa teoría destaca a los intermediarios. En el caso no aparecen líderes.",
+    "C": "Aquí todos vieron lo mismo, no contenidos personalizados.",
+    "D": "El caso no trata de recolección de datos."
+   }
+  },
+  {
+   "pregunta": "4m-edc-oa6-003",
+   "alternativas": {
+    "A": "Criticar a una autoridad está protegido, aunque la crítica sea dura.",
+    "B": "Es una apreciación personal en una crítica artística.",
+    "D": "Informar y reunirse pacíficamente son derechos."
+   }
+  },
+  {
+   "pregunta": "4m-edc-oa6-004",
+   "alternativas": {
+    "A": "Las definiciones están intercambiadas.",
+    "C": "Ambas pueden ser escritas o habladas. Importa el contenido.",
+    "D": "Cualquier persona puede ser víctima de una u otra."
+   }
+  },
+  {
+   "pregunta": "4m-edc-oa6-005",
+   "alternativas": {
+    "A": "En la desinformación se sabe que es falso y se busca dañar. Ella cree que es verdad.",
+    "C": "La mala información usa datos verdaderos para causar daño.",
+    "D": "Ocurre cuando alguien se hace pasar por una fuente real."
+   }
+  },
+  {
+   "pregunta": "4m-edc-oa6-006",
+   "alternativas": {
+    "A": "Hay intención de dañar, pero los datos son verdaderos. La desinformación usa datos falsos.",
+    "B": "La información errónea es falsa y sin mala intención.",
+    "D": "Que algo sea cierto no autoriza a violar la vida privada."
+   }
+  },
+  {
+   "pregunta": "4m-edc-oa6-007",
+   "alternativas": {
+    "B": "La foto existe y es real. No fue creada para engañar.",
+    "C": "La imagen no fue editada: se cambió la fecha que la acompaña.",
+    "D": "No busca hacer humor."
+   }
+  },
+  {
+   "pregunta": "4m-edc-oa6-008",
+   "alternativas": {
+    "B": "Así el algoritmo te mostrará todavía más de lo mismo.",
+    "C": "Aunque sea confiable, es una sola mirada.",
+    "D": "La rapidez no amplía lo que ves y puede difundir errores."
+   }
+  },
+  {
+   "pregunta": "4m-edc-oa6-009",
+   "alternativas": {
+    "B": "Usar internet está permitido. El problema es cómo se obtienen y usan los datos.",
+    "C": "No las obliga: influye en ellas sin que lo noten.",
+    "D": "El conteo no tiene relación con los mensajes enviados."
+   }
+  },
+  {
+   "pregunta": "4m-edc-oa6-010",
+   "alternativas": {
+    "A": "Protege a quien entrega información reservada a un periodista.",
+    "C": "Los gastos municipales son públicos, no datos privados de alguien.",
+    "D": "Permite responder cuando un medio se refiere a uno. No es el caso."
+   }
+  },
+  {
+   "pregunta": "edc-4m-oa1-p1",
+   "alternativas": {
+    "b": "La Ley de Transparencia obliga a los órganos del Estado, no a las empresas privadas.",
+    "c": "Es lo contrario: la pasiva permite pedir documentos y recibirlos."
+   }
+  },
+  {
+   "pregunta": "edc-4m-oa1-p2",
+   "alternativas": {
+    "b": "Las leyes de impuestos las aprueba el Congreso, y existen con o sin un Banco Central autónomo.",
+    "c": "El Banco Central no administra establecimientos: se ocupa de la moneda."
+   }
+  },
+  {
+   "pregunta": "edc-4m-oa1-c1",
+   "alternativas": {
+    "b": "Hacienda administra las finanzas del gobierno y no califica elecciones.",
+    "c": "La Dirección del Trabajo fiscaliza leyes laborales."
+   }
+  },
+  {
+   "pregunta": "edc-4m-oa1-c2",
+   "alternativas": {
+    "b": "El Banco Central se ocupa de la inflación y la moneda, no de solicitudes de información.",
+    "c": "El SAG protege los recursos agrícolas y ganaderos."
+   }
+  },
+  {
+   "pregunta": "edc-4m-oa1-c3",
+   "alternativas": {
+    "b": "Una licitación abierta y con reglas claras previene la corrupción.",
+    "c": "Rendir cuentas es un deber y ayuda a controlar el poder."
+   }
+  },
+  {
+   "pregunta": "edc-4m-oa3-p1",
+   "alternativas": {
+    "b": "Las exportaciones y el dólar son datos económicos. El IDH suma salud y educación.",
+    "c": "Los autos y las autopistas no forman parte del índice."
+   }
+  },
+  {
+   "pregunta": "edc-4m-oa3-p2",
+   "alternativas": {
+    "b": "Si la riqueza se concentrara más, el Gini subiría hacia 1.",
+    "c": "El Gini mide cómo se reparten los ingresos, no qué se produce."
+   }
+  },
+  {
+   "pregunta": "edc-4m-oa3-c1",
+   "alternativas": {
+    "b": "Eso es exportar materia prima, justo lo que el valor agregado busca superar.",
+    "c": "Para agregar valor se necesita más formación, no menos."
+   }
+  },
+  {
+   "pregunta": "edc-4m-oa3-c2",
+   "alternativas": {
+    "b": "Las fronteras no tienen relación: la huella mide consumo y recursos.",
+    "c": "Las patentes miden innovación, no impacto ambiental."
+   }
+  },
+  {
+   "pregunta": "edc-4m-oa3-c3",
+   "alternativas": {
+    "b": "Agotar los recursos es lo contrario de la sustentabilidad.",
+    "c": "Son problemas, no pilares del desarrollo."
+   }
+  },
+  {
+   "pregunta": "edc-4m-oa4-p1",
+   "alternativas": {
+    "b": "La irrenunciabilidad protege derechos mínimos y no impide ascender.",
+    "c": "El contrato escrito está permitido y además protege al trabajador."
+   }
+  },
+  {
+   "pregunta": "edc-4m-oa4-p2",
+   "alternativas": {
+    "b": "Este seguro es obligatorio y no se descuenta del sueldo.",
+    "c": "La cobertura no depende de pagar un seguro privado."
+   }
+  },
+  {
+   "pregunta": "edc-4m-oa4-c1",
+   "alternativas": {
+    "b": "Un descuento comercial es un beneficio voluntario, no seguridad social.",
+    "c": "Los pasajes no forman parte de la seguridad social."
+   }
+  },
+  {
+   "pregunta": "edc-4m-oa4-c2",
+   "alternativas": {
+    "b": "Los impuestos municipales los administra el municipio.",
+    "c": "El sindicato representa y negocia. Los juicios los resuelven los tribunales."
+   }
+  },
+  {
+   "pregunta": "edc-4m-oa4-c3",
+   "alternativas": {
+    "b": "La informalidad deja sin protección: no es un principio del derecho laboral.",
+    "c": "No se trata de guardar secreto, sino de mirar lo que ocurre en la práctica."
+   }
+  },
+  {
+   "pregunta": "edc-4m-oa5-p1",
+   "alternativas": {
+    "b": "Las leyes pueden ser iguales para todos y aun así existir puntos de partida muy distintos.",
+    "c": "Dar oportunidades no prohíbe esforzarse: permite que el esfuerzo rinda."
+   }
+  },
+  {
+   "pregunta": "edc-4m-oa5-p2",
+   "alternativas": {
+    "b": "El aislamiento debilita los vínculos. La solidaridad los fortalece.",
+    "c": "La solidaridad no exige quitar libertades."
+   }
+  },
+  {
+   "pregunta": "edc-4m-oa5-c1",
+   "alternativas": {
+    "b": "La arbitrariedad es decidir sin razones. Aquí los apoyos responden a necesidades.",
+    "c": "La indiferencia es no hacer nada ante la diferencia."
+   }
+  },
+  {
+   "pregunta": "edc-4m-oa5-c2",
+   "alternativas": {
+    "b": "Sin igualdad ni solidaridad, el acceso depende de lo que cada uno pueda pagar.",
+    "c": "Los conflictos no desaparecen: suelen aumentar con la exclusión."
+   }
+  },
+  {
+   "pregunta": "edc-4m-oa5-c3",
+   "alternativas": {
+    "b": "Así quedan fuera quienes no pueden comprar: no hay igualdad ni solidaridad.",
+    "c": "Una lectura única elimina la libertad de elegir."
+   }
+  },
+  {
+   "pregunta": "edc-4m-oa6-p1",
+   "alternativas": {
+    "b": "La velocidad de internet no tiene relación con los videos falsos.",
+    "c": "Un video falso no hace más transparente una votación: la confunde."
+   }
+  },
+  {
+   "pregunta": "edc-4m-oa6-p2",
+   "alternativas": {
+    "b": "Publicar documentos de identidad facilita fraudes y suplantaciones.",
+    "c": "Reenviar sin comprobar puede difundir desinformación."
+   }
+  },
+  {
+   "pregunta": "edc-4m-oa6-c1",
+   "alternativas": {
+    "b": "Con pocos dueños, la independencia editorial tiende a disminuir.",
+    "c": "Los temas locales suelen perder espacio cuando los medios se concentran."
+   }
+  },
+  {
+   "pregunta": "edc-4m-oa6-c2",
+   "alternativas": {
+    "b": "Criticar una política pública es un uso legítimo de la libertad de expresión.",
+    "c": "La sátira sobre autoridades está protegida."
+   }
+  },
+  {
+   "pregunta": "edc-4m-oa6-c3",
+   "alternativas": {
+    "b": "Reconocer marcas no ayuda a evaluar si un mensaje es confiable.",
+    "c": "Compartir sin leer es justo lo que se busca evitar."
+   }
+  }
+ ],
+ "explicaciones": [
+  {
+   "modulo": 1,
+   "pregunta": "Un familiar te dice: «Si el país produce más, estamos bien, y lo demás se arregla solo». Explícale con tus palabras por qué también importan los controles al poder, la distribución y los derechos en el trabajo.",
+   "pauta": [
+    "Explica que el PIB no muestra cómo se reparten los ingresos ni el daño ambiental.",
+    "Menciona un control al poder, como la rendición de cuentas o la transparencia.",
+    "Da un ejemplo de derecho laboral y de la institución que lo protege.",
+    "Conecta las tres ideas con la vida cotidiana de una persona."
+   ]
+  },
+  {
+   "modulo": 2,
+   "pregunta": "En un grupo de mensajes circula un video que acusa a un vecino de un delito. Explica con tus palabras qué harías antes de compartirlo y qué derechos están en juego.",
+   "pauta": [
+    "Propone comprobar el origen y contrastar con otras fuentes.",
+    "Distingue la información errónea de la desinformación según la intención.",
+    "Reconoce que la libertad de expresión tiene límites, como la calumnia o la vida privada.",
+    "Relaciona el caso con la dignidad o la solidaridad."
+   ]
+  }
+ ]
+}
