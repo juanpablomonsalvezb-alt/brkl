@@ -4,148 +4,460 @@
   "curso": "4.º Medio",
   "asignatura": "Lengua y Literatura",
   "capituloEtiqueta": "OA 1 · Módulo 1 · Interpretación Comparada y Crítica",
-  "fuenteMineduc": "Referencia curricular: manual escolar oficial del área literaria para media superior (Mineduc / SM) y temario oficial de exámenes libres. Redacción, análisis y actividades de elaboración propia.",
+  "fuenteMineduc": "Referencia: Texto del Estudiante de Lengua y Literatura 3.º y 4.º medio 2026 (MINEDUC), págs. 4 a 15, 34 a 48, 76, 82, 88, 90 y 98, y temario oficial de exámenes libres. Redacción, fragmentos y esquemas propios.",
   "paginas": [
     {
       "numero": 1,
-      "tituloCorto": "Portada de la guía",
-      "subtituloIndice": "Portada",
-      "textoVoz": "Portada de la guía. Contrastar cosmovisiones, contextos de producción y recursos estéticos entre dos o más obras literarias..",
+      "tituloCorto": "Dos obras en diálogo",
+      "subtituloIndice": "Leer una obra a la luz de otra",
+      "textoVoz": "En esta guía aprenderás a comparar obras y a defender una interpretación.",
       "bloques": [
         {
           "tipo": "apertura",
           "numeroCapitulo": "1",
           "etiquetaUnidad": "Módulo 1 · Interpretación Comparada y Crítica · OA 1",
-          "titulo": "Interpretación Comparada de Obras Literarias"
+          "titulo": "Interpretación comparada de obras literarias"
         },
         {
-          "tipo": "parrafo",
-          "texto": "Un mismo dilema humano, como la justicia frente a la ley injusta, el exilio o la memoria, atraviesa obras escritas en siglos distintos. Comparar textos revela tanto lo que permanece en la condición humana como lo que cambia con cada época."
+          "tipo": "bajada",
+          "texto": "Una historia muestra algo cuando la lees sola. Al ponerla junto a otra, aparecen preguntas que no se veían."
         },
         {
-          "tipo": "parrafo",
-          "texto": "En esta guía aprenderás a construir interpretaciones comparadas articulando contexto de producción, cosmovisión y elecciones estilísticas."
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Una interpretación se respalda con el texto",
+            "El narrador y el ambiente aportan sentido"
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Elegir criterios comunes",
+            "Usar el contexto sin caer en anacronismos",
+            "Escribir una tesis comparativa",
+            "Organizar un texto por criterios"
+          ]
         },
         {
           "tipo": "recuadro",
-          "titulo": "Propósito",
+          "titulo": "Pregunta guía",
           "parrafos": [
-            "Elaborarás análisis comparativos rigurosos que dialoguen entre dos obras literarias mediante criterios explícitos y evidencia textual."
+            "Mientras lees, pregúntate: **¿qué dice esta obra sobre el tema que la otra no dice?**"
           ]
         }
       ]
     },
     {
       "numero": 2,
-      "tituloCorto": "Criterios para comparar dos obras literarias",
-      "subtituloIndice": "Concepto",
-      "textoVoz": "Criterios para comparar dos obras literarias. Módulo 1 · Interpretación Comparada y Crítica.",
+      "tituloCorto": "Encontrar el tema común",
+      "subtituloIndice": "Del asunto al conflicto",
+      "textoVoz": "El tema común debe ser un problema humano y no una coincidencia superficial.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Criterios para comparar dos obras literarias"
+          "texto": "Asunto, tema y conflicto"
         },
         {
-          "tipo": "subtitulo_h3",
-          "texto": "Matriz de comparación literaria"
+          "tipo": "parrafo",
+          "texto": "Dos obras pueden hablar de un viaje y no tener mucho en común. El **asunto** es lo que pasa. El **tema** es la idea que se explora. El **conflicto** es la tensión que mueve a los personajes."
         },
         {
           "tipo": "tabla",
           "columnas": [
-            "Eje de análisis",
-            "Qué contrastar",
-            "Ejemplo de pregunta guía"
+            "Nivel",
+            "Obra A",
+            "Obra B"
           ],
           "filas": [
             [
-              "Tema y conflicto",
-              "Cómo se plantea el problema central",
-              "¿Qué distingue el conflicto moral en cada obra?"
+              "Asunto",
+              "Una familia deja su pueblo",
+              "Un joven se va a estudiar lejos"
             ],
             [
-              "Contexto y cosmovisión",
-              "Valores y tensiones históricas de cada época",
-              "¿Cómo influye la época en el desenlace?"
+              "Tema",
+              "El desarraigo",
+              "El desarraigo"
             ],
             [
-              "Recursos estéticos",
-              "Género, voz, tono, símbolos y estructura",
-              "¿Por qué una usa tragedia clásica y otra crónica moderna?"
+              "Conflicto",
+              "Partir obligados o arriesgar la vida",
+              "Crecer o seguir perteneciendo"
             ]
           ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Las historias son distintas, pero comparten el **desarraigo**: la sensación de perder el lugar propio. Ahora sí hay algo que comparar."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Basta con que las dos obras tengan un protagonista joven?",
+          "respuesta": "No. Es una coincidencia. Haría falta que la juventud genere un problema parecido en ambas."
         }
       ]
     },
     {
       "numero": 3,
-      "tituloCorto": "Ejemplo guiado: dialogar entre épocas",
-      "subtituloIndice": "Ejemplo",
-      "textoVoz": "Ejemplo guiado: dialogar entre épocas. Módulo 1 · Interpretación Comparada y Crítica.",
+      "tituloCorto": "Elegir criterios",
+      "subtituloIndice": "Las mismas preguntas para ambas",
+      "textoVoz": "Un criterio es una pregunta que se hace por igual a las dos obras.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Ejemplo guiado: dialogar entre épocas"
+          "texto": "Cinco preguntas útiles"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Criterio",
+            "Pregunta"
+          ],
+          "filas": [
+            [
+              "Conflicto",
+              "¿Qué fuerzas se enfrentan?"
+            ],
+            [
+              "Perspectiva",
+              "¿Quién cuenta y qué sabe?"
+            ],
+            [
+              "Personajes",
+              "¿Qué los mueve a actuar?"
+            ],
+            [
+              "Ambiente",
+              "¿Cómo influye el lugar?"
+            ],
+            [
+              "Efecto",
+              "¿Qué provoca en quien lee?"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Con dos o tres criterios bien trabajados basta. Elige los que muestren algo interesante sobre el tema."
         },
         {
           "tipo": "ejemplo",
-          "kicker": "Comparar la desobediencia ética en dos obras",
-          "enunciado": "Contrasta el dilema de Antígona (tragedia griega clásica) con un cuento latinoamericano contemporáneo sobre una periodista que filtra pruebas de corrupción.",
+          "kicker": "Caso 1 · Dos despedidas",
+          "enunciado": "A: «Me abrazó tan fuerte que todavía siento sus manos». B: «El bus partió a las seis. Nadie lloró». Compáralas.",
           "pasos": [
-            "Paso 1: Define el hilo común: el choque entre conciencia ética y mandato de autoridad.",
-            "Paso 2: Contrasta contextos: en Sófocles la tensión opone leyes sagradas familiares frente al decreto del rey; en el cuento actual opone ética pública frente a censura corporativa.",
-            "Paso 3: Formula una tesis comparada que sintetice continuidad del conflicto y transformación histórica de sus formas.",
-            "Conclusión: Comparar no es listar resúmenes separados, sino tejer similitudes y contrastes con una tesis unificadora."
+            "Perspectiva: A la cuenta quien la vive; B, una voz distante.",
+            "Efecto: A nombra la emoción; B la calla.",
+            "Semejanza: ambas muestran que la partida deja huella.",
+            "Interpretación: en B, decir que nadie lloró hace notar el dolor contenido."
           ]
         }
       ]
     },
     {
       "numero": 4,
-      "tituloCorto": "Práctica de comparación",
-      "subtituloIndice": "Practica",
-      "textoVoz": "Práctica de comparación. Módulo 1 · Interpretación Comparada y Crítica.",
+      "tituloCorto": "Leer con la época en mente",
+      "subtituloIndice": "Contextos y cosmovisión",
+      "textoVoz": "El contexto explica las opciones de los personajes, pero no reemplaza la lectura.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Práctica de comparación"
+          "texto": "Dos contextos"
         },
         {
-          "tipo": "subtitulo_h3",
-          "texto": "Aplica la lectura comparada"
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Una obra entre dos épocas",
+            "pie": "La misma obra puede leerse de formas nuevas.",
+            "nodos": [
+              {
+                "titulo": "Producción",
+                "detalle": "La época en que se escribió: ideas, leyes y conflictos"
+              },
+              {
+                "titulo": "Recepción",
+                "detalle": "La época de quien lee: sus preguntas y experiencias"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La **cosmovisión** es la forma en que una sociedad entiende el mundo. En una tragedia griega pesan los dioses y el destino. En muchas novelas modernas pesa la decisión individual."
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "El **anacronismo**: juzgar a un personaje antiguo con reglas o recursos que no existían. Pregunta primero qué podía hacer en su mundo."
+          ]
         },
         {
           "tipo": "pausa_reflexiva",
-          "pregunta": "Desafío 1: Explica por qué conocer el contexto de producción evita juzgar una obra antigua con criterios anacrónicos.",
-          "respuesta": "Orientación: Distingue entre comprender los valores de una época y aprobarlos acríticamente."
-        },
-        {
-          "tipo": "pausa_reflexiva",
-          "pregunta": "Desafío 2: Señala tres conectores útiles para redactar una comparación literaria equilibrada.",
-          "respuesta": "Orientación: Combina conectores de semejanza ('del mismo modo') y contraste ('en cambio', 'a diferencia de')."
+          "pregunta": "¿Comprender una época significa estar de acuerdo con ella?",
+          "respuesta": "No. Puedes explicar por qué un personaje actuaba así y, después, criticar esas ideas con argumentos."
         }
       ]
     },
     {
       "numero": 5,
-      "tituloCorto": "Cierre y vocabulario clave",
-      "subtituloIndice": "Cierre",
-      "textoVoz": "Cierre y vocabulario clave. Módulo 1 · Interpretación Comparada y Crítica.",
+      "tituloCorto": "Cómo se cuenta",
+      "subtituloIndice": "La forma también dice algo",
+      "textoVoz": "Comparar recursos permite ver cómo cada obra trata el mismo tema.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Cierre y vocabulario clave"
+          "texto": "De la forma al sentido"
         },
         {
-          "tipo": "subtitulo_h3",
-          "texto": "Glosario clave"
+          "tipo": "parrafo",
+          "texto": "No alcanza con nombrar un recurso. Hay que explicar **qué produce**. «Usa primera persona» es una observación. «La primera persona nos encierra en su miedo» es una interpretación."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Observación",
+            "Interpretación"
+          ],
+          "filas": [
+            [
+              "Frases muy cortas",
+              "Transmiten urgencia o contención"
+            ],
+            [
+              "Un objeto que se repite",
+              "Guarda la memoria de lo perdido"
+            ],
+            [
+              "Un narrador que duda",
+              "Hace desconfiar de los hechos"
+            ]
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Cuando una obra recuerda a otra"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Hay **intertextualidad** cuando un texto dialoga con otro. Si un personaje moderno llama «mi Ulises» a quien no vuelve, trae a la novela toda una historia de espera y regreso."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Qué pasa si no conoces la obra aludida?",
+          "respuesta": "Igual puedes entender la historia, pero pierdes una capa de sentido. Investigar la referencia enriquece la lectura."
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "La tesis comparativa",
+      "subtituloIndice": "Una idea que reúne las obras",
+      "textoVoz": "La tesis dice qué comparten, en qué se distinguen y qué significa.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Una fórmula para comenzar"
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Modelo de tesis",
+          "parrafos": [
+            "**Ambas obras** muestran ____; **sin embargo**, la primera ____, **mientras que** la segunda ____. Esto sugiere que ____."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Versión",
+            "Problema o acierto"
+          ],
+          "filas": [
+            [
+              "Las dos obras tratan de la libertad",
+              "Solo nombra el tema"
+            ],
+            [
+              "La primera es más entretenida",
+              "Es una preferencia"
+            ],
+            [
+              "Ambas defienden la libertad, pero una la busca en la huida y la otra en la palabra",
+              "Compara e interpreta"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La última versión se puede **discutir**. Alguien podría leer las obras de otra forma, y por eso necesitas evidencia."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿La tesis se escribe al principio o al final del trabajo?",
+          "respuesta": "Primero haces una versión provisoria. Al reunir evidencia, la ajustas. En el texto final aparece en la introducción."
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Reunir evidencia",
+      "subtituloIndice": "Una cita de cada obra",
+      "textoVoz": "La evidencia debe venir de las dos obras y tratar el mismo criterio.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Una tabla antes de escribir"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Imagina dos relatos sobre la vigilancia. En uno, un hombre escribe su diario a escondidas. En otro, una joven publica cada momento de su vida."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Criterio",
+            "Relato A",
+            "Relato B"
+          ],
+          "filas": [
+            [
+              "Conflicto",
+              "Quiere un espacio privado",
+              "Teme que nadie la mire"
+            ],
+            [
+              "Evidencia",
+              "«Tapé la ventana antes de abrir el cuaderno»",
+              "«Sin fotos, el día no existía»"
+            ],
+            [
+              "Lectura",
+              "La mirada ajena oprime",
+              "La mirada ajena se vuelve necesidad"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Caso 2 · De la tabla a la idea",
+          "enunciado": "¿Qué relación hay entre los dos relatos?",
+          "pasos": [
+            "Semejanza: en ambos la mirada ajena controla la conducta.",
+            "Diferencia: en A viene de fuera; en B, el personaje la busca.",
+            "Tesis: ambos muestran una vida vigilada, pero en el segundo la vigilancia ya no necesita obligar."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Citar tres veces una obra y ninguna la otra. Si falta evidencia, la comparación no se sostiene."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Escribir la comparación",
+      "subtituloIndice": "Párrafos por criterio",
+      "textoVoz": "Cada párrafo debe hacer dialogar a las dos obras.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Dos formas de organizar"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Estructura recomendada",
+            "pie": "Cada párrafo del desarrollo incluye las dos obras.",
+            "pasos": [
+              {
+                "etiqueta": "1. Introducción",
+                "expresion": "obras y tesis",
+                "detalle": "Presenta el tema común"
+              },
+              {
+                "etiqueta": "2. Desarrollo",
+                "expresion": "un criterio por párrafo",
+                "detalle": "A, B y su relación"
+              },
+              {
+                "etiqueta": "3. Cierre",
+                "expresion": "qué revela la comparación",
+                "detalle": "Retoma la tesis"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los **conectores** muestran la relación. Para semejanza: «del mismo modo», «también». Para contraste: «en cambio», «mientras que», «a diferencia de»."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Caso 3 · Un párrafo modelo",
+          "enunciado": "Observa cómo se unen idea, evidencia y relación.",
+          "pasos": [
+            "Idea: en ambos relatos, la vigilancia cambia los gestos cotidianos.",
+            "Obra A: el hombre tapa la ventana antes de escribir.",
+            "Obra B: en cambio, la joven siente que un día sin fotos no existe.",
+            "Relación: uno se esconde y la otra se exhibe, pero ninguno actúa libremente."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Errores frecuentes y síntesis",
+      "subtituloIndice": "Lo esencial antes de practicar",
+      "textoVoz": "Revisa las confusiones comunes y las ideas que debes dominar.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Confusiones comunes"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Error",
+            "Corrección"
+          ],
+          "filas": [
+            [
+              "Hacer dos resúmenes seguidos",
+              "Organizar por criterios"
+            ],
+            [
+              "Comparar coincidencias menores",
+              "Comparar conflictos y sentidos"
+            ],
+            [
+              "Juzgar el pasado como si fuera hoy",
+              "Considerar el contexto de producción"
+            ],
+            [
+              "Nombrar un recurso y seguir",
+              "Explicar qué efecto produce"
+            ],
+            [
+              "Decir cuál obra es mejor",
+              "Explicar qué muestra cada una"
+            ]
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Cinco ideas para recordar"
         },
         {
           "tipo": "lista_numerada",
           "items": [
-            "Cosmovisión: manera colectiva de comprender el mundo, los valores y el destino en una época.",
-            "Contexto de producción: circunstancias históricas, sociales y culturales en que surge una obra.",
-            "Intertextualidad comparada: diálogo temático o estructural entre obras de distintos periodos.",
-            "Tesis comparativa: afirmación integradora que explica semejanzas y diferencias entre textos."
+            "El tema común debe ser un problema humano.",
+            "Los mismos criterios se aplican a las dos obras.",
+            "El contexto orienta, pero la prueba está en el texto.",
+            "La tesis reúne semejanza, diferencia y sentido.",
+            "Cada párrafo hace dialogar a las obras."
           ]
         }
       ]
