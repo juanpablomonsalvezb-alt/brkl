@@ -1,16 +1,16 @@
 import { useEffect, useRef, useState } from "react";
 import { Volume2, VolumeX, Play } from "lucide-react";
 
-const NAVY = "#003366";
-const GOLD = "#FFC548";
+const NAVY = "#14294B";
+const GOLD = "#F6CE86";
 
 const FORMATOS = {
-  horizontal: { base: "/videos/intro-barkley-v3", poster: "/videos/intro-barkley-v3-poster.webp", ratio: "16 / 9" },
-  vertical: { base: "/videos/intro-barkley-v3-vertical", poster: "/videos/intro-barkley-v3-vertical-poster.webp", ratio: "9 / 16" },
+  horizontal: { base: "/videos/institucional-2027", poster: "/videos/institucional-2027-poster.webp", ratio: "16 / 9" },
+  vertical: { base: "/videos/institucional-2027-vertical", poster: "/videos/institucional-2027-vertical-poster.webp", ratio: "9 / 16" },
 };
 
 /**
- * Intro de 45 s. Se descarga recién cuando el módulo se acerca a la pantalla,
+ * Video institucional de 90 s. Se descarga recién cuando el módulo se acerca a la pantalla,
  * corre sin sonido mientras está visible y se pausa al salir. En celular usa
  * el corte 9:16. Con "reducir movimiento" activo no arranca sola.
  */
@@ -66,26 +66,26 @@ export function IntroVideo() {
   const reproducir = () => { setCargado(true); ref.current?.play().catch(() => {}); };
 
   return (
-    <section id="intro-video" aria-label="Barkley en 45 segundos" style={{ background: "#000b1c", padding: movil ? "28px 16px 36px" : "56px 24px 64px" }}>
+    <section id="intro-video" aria-label="Conoce Barkley en 90 segundos" style={{ background: "#1A312C", padding: movil ? "28px 16px 36px" : "56px 24px 64px" }}>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
           __html: JSON.stringify({
             "@context": "https://schema.org",
             "@type": "VideoObject",
-            name: "Barkley en 45 segundos: Vórtice, Umbral, Brújula y Together",
-            description: "Colegio online de preparación para Exámenes Libres MINEDUC, de 1° básico a 4° medio. Cómo funcionan Vórtice, Umbral, Brújula y Together, diseñados para cada alumno. Admisión 2027.",
-            thumbnailUrl: "https://www.barkleyinstituto.cl/videos/intro-barkley-v3-poster.webp",
-            uploadDate: "2026-09-26T12:00:00-04:00",
-            duration: "PT45S",
-            contentUrl: "https://www.barkleyinstituto.cl/videos/intro-barkley-v3.mp4",
+            name: "Conoce Barkley en 90 segundos: colegio online de 1.º básico a 4.º medio",
+            description: "Colegio online de preparación para Exámenes Libres MINEDUC, de 1° básico a 4° medio. Recorrido por Vórtice, Umbral, Brújula, Together, tutor, tutor de IA, ensayos, Ruta PAES y Portal Familia. Admisión 2027.",
+            thumbnailUrl: "https://www.barkleyinstituto.cl/videos/institucional-2027-poster.webp",
+            uploadDate: "2026-12-25T12:00:00-03:00",
+            duration: "PT1M31S",
+            contentUrl: "https://www.barkleyinstituto.cl/videos/institucional-2027.mp4",
             embedUrl: "https://www.barkleyinstituto.cl/#intro-video",
           }),
         }}
       />
       <div style={{ maxWidth: movil ? 420 : 1180, margin: "0 auto" }}>
         <p style={{ margin: "0 0 16px", textAlign: "center", color: GOLD, fontSize: 13, fontWeight: 700, letterSpacing: "0.18em", textTransform: "uppercase" }}>
-          Barkley en 45 segundos
+          Conoce Barkley en 90 segundos
         </p>
         <div style={{ position: "relative", aspectRatio: f.ratio, maxHeight: movil ? "80vh" : undefined, margin: "0 auto", borderRadius: movil ? 18 : 24, overflow: "hidden", boxShadow: "0 30px 80px rgba(0,0,0,.45)", background: NAVY }}>
           <video
@@ -102,7 +102,6 @@ export function IntroVideo() {
             aria-label="Video de presentación de Barkley"
             style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }}
           >
-            {cargado && <source src={`${f.base}.webm`} type="video/webm" />}
             {cargado && <source src={`${f.base}.mp4`} type="video/mp4" />}
           </video>
           {enPausa && reducirMovimiento && (
