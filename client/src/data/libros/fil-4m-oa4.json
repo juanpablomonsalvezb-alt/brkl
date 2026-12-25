@@ -4,153 +4,443 @@
   "curso": "4.º Medio",
   "asignatura": "Filosofía",
   "capituloEtiqueta": "OA 4 · Módulo 2 · Argumentación y Proyección Filosófica",
-  "fuenteMineduc": "Referencia curricular: manual escolar oficial del área filosófica para media superior (Mineduc / SM y Santillana) y temario oficial de exámenes libres. Redacción, casos y actividades de elaboración propia.",
+  "fuenteMineduc": "Referencia: Textos del Estudiante de Filosofía 3.º y 4.º medio (MINEDUC), edición 2026, págs. 36, 62 y 63, y edición 2021, págs. 20 a 31 y 179, y temario oficial de exámenes libres. Redacción, casos y esquemas propios.",
   "paginas": [
     {
       "numero": 1,
-      "tituloCorto": "Portada de la guía",
-      "subtituloIndice": "Portada",
-      "textoVoz": "Portada de la guía. Analizar argumentos deductivos, inductivos, por analogía y por reducción al absurdo en textos filosóficos clásicos y contemporáneos..",
+      "tituloCorto": "Poner a prueba una idea",
+      "subtituloIndice": "Evaluar argumentos filosóficos",
+      "textoVoz": "En esta guía aprenderás a reconstruir un argumento y a probar si resiste las críticas.",
       "bloques": [
         {
           "tipo": "apertura",
-          "numeroCapitulo": "4",
+          "numeroCapitulo": "1",
           "etiquetaUnidad": "Módulo 2 · Argumentación y Proyección Filosófica · OA 4",
-          "titulo": "Evaluación de Argumentos Filosóficos"
+          "titulo": "Evaluación de argumentos filosóficos"
         },
         {
-          "tipo": "parrafo",
-          "texto": "Leer un texto filosófico exige reconstruir su esqueleto lógico: qué tesis defiende el autor, qué premisas implícitas asume y qué estrategia argumentativa utiliza para convencer."
+          "tipo": "bajada",
+          "texto": "Decir «no estoy de acuerdo» es fácil. Mostrar en qué punto falla un argumento es una habilidad, y se puede aprender paso a paso."
         },
         {
-          "tipo": "parrafo",
-          "texto": "En esta guía conocerás estrategias clásicas como la analogía, el contraejemplo y la reducción al absurdo para evaluar y construir argumentos filosóficos."
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Un argumento une premisas con una conclusión",
+            "Una falacia parece un buen argumento, pero no lo es"
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Descubrir premisas que nadie dijo en voz alta",
+            "Refutar una afirmación universal con un contraejemplo",
+            "Evaluar una analogía",
+            "Usar la reducción al absurdo sin caricaturizar"
+          ]
         },
         {
           "tipo": "recuadro",
-          "titulo": "Propósito",
+          "titulo": "Pregunta guía",
           "parrafos": [
-            "Reconstruirás argumentos filosóficos, detectarás premisas ocultas y usarás contraejemplos para probar o refutar tesis."
+            "Ante cada argumento, pregúntate: **¿qué tendría que ser cierto para que la conclusión se siga?**"
           ]
         }
       ]
     },
     {
       "numero": 2,
-      "tituloCorto": "Estrategias argumentativas en filosofía",
-      "subtituloIndice": "Concepto",
-      "textoVoz": "Estrategias argumentativas en filosofía. Módulo 2 · Argumentación y Proyección Filosófica.",
+      "tituloCorto": "Dos preguntas distintas",
+      "subtituloIndice": "Validez y verdad",
+      "textoVoz": "Un argumento puede estar bien armado y partir de una premisa falsa.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Estrategias argumentativas en filosofía"
+          "texto": "La forma y el contenido"
         },
         {
-          "tipo": "subtitulo_h3",
-          "texto": "Herramientas del debate filosófico"
+          "tipo": "parrafo",
+          "texto": "Un argumento es **válido** cuando las premisas obligan a aceptar la conclusión: si ellas fueran verdaderas, la conclusión también tendría que serlo. La **verdad**, en cambio, se refiere a si cada oración describe bien la realidad."
         },
         {
           "tipo": "tabla",
           "columnas": [
-            "Estrategia",
-            "Cómo opera",
-            "Ejemplo breve"
+            "Argumento",
+            "¿Válido?",
+            "¿Premisas verdaderas?"
           ],
           "filas": [
             [
-              "Contraejemplo",
-              "Muestra un caso que cumple las premisas pero contradice la tesis general",
-              "Refutar 'toda mentira es siempre mala' con un caso de protección vital"
+              "Todo pez vuela. El salmón es pez. Luego, el salmón vuela.",
+              "Sí",
+              "No"
             ],
             [
-              "Reducción al absurdo",
-              "Supone verdadera la tesis contraria y deriva una contradicción lógica",
-              "Mostrar que 'nada es verdadero' se refuta a sí mismo"
+              "Algunos músicos son zurdos. Ana es música. Luego, Ana es zurda.",
+              "No",
+              "Pueden serlo"
             ],
             [
-              "Analogía filosófica",
-              "Transfiere conclusiones entre dos casos semejantes en lo esencial",
-              "Comparar la mente con un archivo o un ecosistema"
-            ],
-            [
-              "Distinción conceptual",
-              "Aclara ambigüedades separando dos sentidos de una misma palabra",
-              "Diferenciar libertad negativa (sin trabas) de libertad positiva (capacidad real)"
+              "Todo cuadrado tiene cuatro lados. Esta figura es un cuadrado. Luego, tiene cuatro lados.",
+              "Sí",
+              "Sí, si la figura lo es"
             ]
           ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un argumento **sólido** cumple las dos condiciones: es válido y sus premisas son verdaderas. Para criticarlo, decide primero cuál de las dos falla."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Si la conclusión es verdadera, ¿el argumento es válido?",
+          "respuesta": "No necesariamente. Ana puede ser zurda de casualidad. Lo que falla es que las premisas no obligan a concluirlo."
         }
       ]
     },
     {
       "numero": 3,
-      "tituloCorto": "Ejemplo guiado: detectar una premisa implícita",
-      "subtituloIndice": "Ejemplo",
-      "textoVoz": "Ejemplo guiado: detectar una premisa implícita. Módulo 2 · Argumentación y Proyección Filosófica.",
+      "tituloCorto": "Lo que no se dijo",
+      "subtituloIndice": "Premisas implícitas",
+      "textoVoz": "Muchos argumentos esconden el supuesto más discutible.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Ejemplo guiado: detectar una premisa implícita"
+          "texto": "Buscar el eslabón que falta"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En la vida diaria omitimos pasos que nos parecen obvios. Una **premisa implícita** es un supuesto que no se dice, pero que la conclusión necesita. Hacerla visible permite discutirla."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Cómo encontrarla",
+            "pie": "La premisa oculta une dos palabras clave.",
+            "pasos": [
+              {
+                "etiqueta": "1. Premisa",
+                "expresion": "«es natural»",
+                "detalle": "Palabra clave: natural"
+              },
+              {
+                "etiqueta": "2. Conclusión",
+                "expresion": "«es saludable»",
+                "detalle": "Palabra clave: saludable"
+              },
+              {
+                "etiqueta": "3. Puente",
+                "expresion": "«todo lo natural es saludable»",
+                "detalle": "Este es el supuesto"
+              }
+            ]
+          }
         },
         {
           "tipo": "ejemplo",
-          "kicker": "Sacar a la luz supuestos ocultos",
-          "enunciado": "Argumento: 'Esta tradición tiene trescientos años de historia; por lo tanto, debemos mantenerla intacta.'",
+          "kicker": "Caso 1 · Un remedio natural",
+          "enunciado": "«Esta planta es natural, así que no puede hacerte mal». Reconstruye y evalúa.",
           "pasos": [
-            "Paso 1: Identifica la premisa explícita (la tradición tiene 300 años) y la conclusión (debe mantenerse intacta).",
-            "Paso 2: Descubre la premisa oculta necesaria: 'Todo lo antiguo es automáticamente bueno y justo'.",
-            "Paso 3: Refuta con contraejemplo: la esclavitud también duró siglos y era profundamente injusta (falacia de apelación a la tradición).",
-            "Conclusión: Hacer explícitas las premisas ocultas permite evaluar la verdadera fuerza de cualquier discurso."
+            "Premisa dicha: la planta es natural.",
+            "Conclusión: no puede hacer mal.",
+            "Premisa implícita: nada natural hace mal.",
+            "Evaluación: es falsa. Hay hongos y plantas venenosas."
           ]
         }
       ]
     },
     {
       "numero": 4,
-      "tituloCorto": "Práctica de evaluación argumentativa",
-      "subtituloIndice": "Practica",
-      "textoVoz": "Práctica de evaluación argumentativa. Módulo 2 · Argumentación y Proyección Filosófica.",
+      "tituloCorto": "Ser justo con el otro",
+      "subtituloIndice": "El principio de caridad",
+      "textoVoz": "Antes de criticar una idea, reconstruye su mejor versión.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Práctica de evaluación argumentativa"
+          "texto": "Primero comprender"
         },
         {
-          "tipo": "subtitulo_h3",
-          "texto": "Pon a prueba argumentos"
+          "tipo": "parrafo",
+          "texto": "El **principio de caridad** pide interpretar un argumento en su forma más razonable. No significa aceptarlo. Significa criticar lo que el autor quiso decir y no una versión débil."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Lo contrario es el **hombre de paja**: exagerar o torcer la idea ajena para derribarla con facilidad. Se gana la discusión, pero no se aprende nada sobre el problema."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Idea original",
+            "Hombre de paja",
+            "Versión caritativa"
+          ],
+          "filas": [
+            [
+              "«Habría que regular las redes»",
+              "«Quieres censurar todo»",
+              "Propone reglas para casos de daño"
+            ],
+            [
+              "«No todo se aprende en clases»",
+              "«Dices que el colegio no sirve»",
+              "Valora también otras experiencias"
+            ]
+          ]
         },
         {
           "tipo": "pausa_reflexiva",
-          "pregunta": "Desafío 1: Propón un contraejemplo claro para cuestionar la tesis: 'Todo lo legal es automáticamente moralmente correcto'.",
-          "respuesta": "Orientación: Piensa en leyes históricas injustas como la segregación racial."
-        },
-        {
-          "tipo": "pausa_reflexiva",
-          "pregunta": "Desafío 2: Explica por qué la frase 'No existe ninguna verdad absoluta' puede cuestionarse mediante reducción al absurdo.",
-          "respuesta": "Orientación: Pregúntate si esa misma frase pretende ser una verdad absoluta."
+          "pregunta": "¿Por qué conviene criticar la versión más fuerte?",
+          "respuesta": "Porque si la crítica resiste ahí, será convincente. Si solo derriba la versión débil, el autor puede responder que nunca dijo eso."
         }
       ]
     },
     {
       "numero": 5,
-      "tituloCorto": "Cierre y vocabulario clave",
-      "subtituloIndice": "Cierre",
-      "textoVoz": "Cierre y vocabulario clave. Módulo 2 · Argumentación y Proyección Filosófica.",
+      "tituloCorto": "Un caso basta",
+      "subtituloIndice": "El contraejemplo",
+      "textoVoz": "Un solo caso bien elegido refuta una afirmación universal.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Cierre y vocabulario clave"
+          "texto": "Dos condiciones"
         },
         {
-          "tipo": "subtitulo_h3",
-          "texto": "Glosario argumentativo"
+          "tipo": "parrafo",
+          "texto": "Una tesis universal dice «todos», «siempre» o «nunca». Para refutarla basta **un caso** que cumpla la condición y no cumpla lo afirmado."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Caso 2 · ¿Todo lo legal es justo?",
+          "enunciado": "Tesis: «Toda acción permitida por la ley es justa».",
+          "pasos": [
+            "Condición: que la acción esté permitida por la ley.",
+            "Lo afirmado: que sea justa.",
+            "Contraejemplo: donde fue legal, tener personas esclavizadas estaba permitido y era injusto.",
+            "Conclusión: la tesis es falsa. Habría que decir «algunas» o buscar otra."
+          ]
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Tesis",
+            "¿La refuta un solo caso?"
+          ],
+          "filas": [
+            [
+              "Todos los avances mejoran la vida",
+              "Sí"
+            ],
+            [
+              "La mayoría de los avances mejora la vida",
+              "No"
+            ],
+            [
+              "Algunos avances mejoran la vida",
+              "No"
+            ]
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Usar un caso que no cumple la condición. Una **costumbre** injusta no refuta una tesis sobre las **leyes**."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Pensar por semejanza",
+      "subtituloIndice": "Cuándo vale una analogía",
+      "textoVoz": "Una analogía es fuerte si las semejanzas importan para la conclusión.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Comparar relaciones"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Una **analogía** compara dos relaciones: así como el timón guía al barco, las metas guían a una persona. Sirve para explicar algo difícil con algo conocido, y también para argumentar. Nunca es perfecta: siempre hay diferencias. La pregunta es si alguna de ellas **afecta la conclusión**."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Caso 3 · El cerebro como computador",
+          "enunciado": "«Un computador se puede apagar y desechar. La mente es como un computador. Luego, se puede hacer lo mismo con una persona».",
+          "pasos": [
+            "Semejanza: ambos procesan información.",
+            "Diferencia decisiva: una persona siente, sufre y tiene proyectos.",
+            "¿Afecta la conclusión? Sí, porque se trata de cómo es correcto tratarla.",
+            "Evaluación: la analogía puede ayudar a explicar la memoria, pero no justifica esa conclusión."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Una analogía débil demuestra que la conclusión es falsa?",
+          "respuesta": "No. Solo muestra que ese argumento no la apoya. Podría haber otras razones."
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Llevar una idea al extremo",
+      "subtituloIndice": "Reducción al absurdo",
+      "textoVoz": "Se acepta una tesis por un momento para mostrar que se contradice.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Aceptar para refutar"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En la **reducción al absurdo** supones que la tesis es verdadera y sacas sus consecuencias. Si llegas a una contradicción, la tesis debe rechazarse."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Aplicarla a «no existe ninguna verdad»",
+            "pie": "La tesis se derrumba al aplicarla a sí misma.",
+            "pasos": [
+              {
+                "etiqueta": "1. Supón",
+                "expresion": "«no hay verdades»",
+                "detalle": "Acéptala por un momento"
+              },
+              {
+                "etiqueta": "2. Deduce",
+                "expresion": "esa frase sería verdadera",
+                "detalle": "Entonces hay una verdad"
+              },
+              {
+                "etiqueta": "3. Contradicción",
+                "expresion": "hay y no hay verdades",
+                "detalle": "La tesis se rechaza"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "No es exagerar",
+          "parrafos": [
+            "Decir «si permites un recreo más largo, nadie estudiará nunca más» no es reducción al absurdo. Esa consecuencia no se deduce de la propuesta: es una exageración."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Otra herramienta cercana es el **experimento mental**: un caso imaginario que enfrenta una teoría con lo que pensamos al mirarlo de cerca. El velo de ignorancia de Rawls es un ejemplo."
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Reconocer errores",
+      "subtituloIndice": "Falacias que conviene detectar",
+      "textoVoz": "Una falacia persuade sin entregar una buena razón.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Las más frecuentes"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Falacia",
+            "Qué hace",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              "Ataque personal",
+              "Critica a quien habla",
+              "«¿Qué va a saber, si es tan joven?»"
+            ],
+            [
+              "Apelación a la mayoría",
+              "Usa el número como prueba",
+              "«Todos lo hacen, así que está bien»"
+            ],
+            [
+              "Apelación a la ignorancia",
+              "Convierte la falta de pruebas en prueba",
+              "«Nadie probó que sea falso, luego es cierto»"
+            ],
+            [
+              "Falsa causa",
+              "Confunde después con por causa de",
+              "«Usé estos calcetines y ganamos»"
+            ],
+            [
+              "Argumento circular",
+              "Repite la conclusión como razón",
+              "«Es verdad porque es cierto»"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Citar a una autoridad no siempre es falaz. Si una especialista habla de su área y hay acuerdo entre expertos, su opinión es una razón. Falla cuando reemplaza las pruebas o cuando opina de algo que no conoce."
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Orden para evaluar",
+          "parrafos": [
+            "**1.** Reconstruye con caridad. **2.** Haz visible lo implícito. **3.** Revisa si la conclusión se sigue. **4.** Prueba las premisas con contraejemplos. **5.** Concluye qué queda en pie."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Errores frecuentes y síntesis",
+      "subtituloIndice": "Lo esencial antes de practicar",
+      "textoVoz": "Revisa las confusiones comunes y las ideas que debes dominar.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Confusiones comunes"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Error",
+            "Corrección"
+          ],
+          "filas": [
+            [
+              "Válido significa verdadero",
+              "Significa que las premisas obligan a la conclusión"
+            ],
+            [
+              "Caridad es estar de acuerdo",
+              "Es reconstruir bien antes de criticar"
+            ],
+            [
+              "Un contraejemplo refuta «la mayoría»",
+              "Refuta «todos», «siempre» y «nunca»"
+            ],
+            [
+              "Toda analogía es engañosa",
+              "Depende de si las semejanzas importan"
+            ],
+            [
+              "Un argumento malo tiene conclusión falsa",
+              "La conclusión puede ser verdadera por otras razones"
+            ]
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Cinco ideas para recordar"
         },
         {
           "tipo": "lista_numerada",
           "items": [
-            "Premisa implícita: supuesto no escrito pero indispensable para que la conclusión se sostenga.",
-            "Contraejemplo: caso concreto que falsifica una afirmación universal.",
-            "Reducción al absurdo: refutación indirecta al derivar una contradicción desde la tesis rival.",
-            "Principio de caridad: interpretar el argumento del interlocutor en su versión más sólida antes de criticarlo."
+            "La validez mira la forma; la verdad, el contenido.",
+            "La premisa implícita une las palabras clave.",
+            "Basta un contraejemplo para refutar una tesis universal.",
+            "Una analogía falla si ignora una diferencia decisiva.",
+            "La reducción al absurdo llega a una contradicción, no a una exageración."
           ]
         }
       ]

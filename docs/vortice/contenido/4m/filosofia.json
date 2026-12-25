@@ -1,0 +1,2281 @@
+{
+ "curso": "4m",
+ "asignatura": "filosofia",
+ "preguntas": [
+  {
+   "id": "4m-fil-oa1-001",
+   "oaId": "fil-4m-oa1",
+   "familia": "asombro-origen",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "Una niña pregunta por qué existe algo en vez de nada. Según Aristóteles y Jaspers, ¿qué actitud está en el origen de su pregunta?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "La utilidad"
+    },
+    {
+     "id": "B",
+     "texto": "El asombro"
+    },
+    {
+     "id": "C",
+     "texto": "La obediencia"
+    },
+    {
+     "id": "D",
+     "texto": "La costumbre"
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "Para ambos autores, filosofar comienza al sorprenderse ante lo que parecía normal. De ese asombro nacen las preguntas.",
+   "pistas": [
+    "Piensa en lo que siente quien pregunta algo así.",
+    "Es lo contrario de dar las cosas por obvias.",
+    "Suele ser muy intenso en la infancia."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Filosofía 3.º y 4.º medio 2026 (MINEDUC), págs. 4 y 5"
+  },
+  {
+   "id": "4m-fil-oa1-002",
+   "oaId": "fil-4m-oa1",
+   "familia": "comienzo-origen",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Jaspers separa el comienzo de la filosofía de su origen. ¿Cuál ejemplo corresponde al origen?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "La duda que hoy lleva a alguien a examinar lo que creía saber."
+    },
+    {
+     "id": "B",
+     "texto": "Los primeros filósofos griegos, hace unos 2.500 años."
+    },
+    {
+     "id": "C",
+     "texto": "La fecha en que se fundó la primera escuela de filosofía."
+    },
+    {
+     "id": "D",
+     "texto": "El primer libro de filosofía que se conserva completo."
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "El comienzo es histórico y ocurrió una vez. El origen es el impulso que mueve a filosofar en cualquier época, como el asombro o la duda.",
+   "pistas": [
+    "Uno de los dos conceptos tiene fecha.",
+    "El otro puede ocurrirte hoy.",
+    "Busca la opción que describe un impulso."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Filosofía 3.º y 4.º medio 2026 (MINEDUC), pág. 4"
+  },
+  {
+   "id": "4m-fil-oa1-003",
+   "oaId": "fil-4m-oa1",
+   "familia": "limite-empirico",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "¿Cuál de estas preguntas NO puede resolver la filosofía solo con reflexión?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "¿Qué hace que una ley sea justa?"
+    },
+    {
+     "id": "B",
+     "texto": "¿A qué temperatura hierve el agua en Putre?"
+    },
+    {
+     "id": "C",
+     "texto": "¿Es lo mismo ser libre que hacer lo que quiero?"
+    },
+    {
+     "id": "D",
+     "texto": "¿Tenemos deberes con quienes aún no nacen?"
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "La temperatura se conoce midiendo. Las otras preguntas exigen aclarar conceptos y evaluar razones.",
+   "pistas": [
+    "Busca la pregunta que se responde con un instrumento.",
+    "Las preguntas filosóficas no se cierran con una medición.",
+    "Una de las opciones menciona un dato físico."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Filosofía 3.º y 4.º medio 2026 (MINEDUC), págs. 14 y 15"
+  },
+  {
+   "id": "4m-fil-oa1-004",
+   "oaId": "fil-4m-oa1",
+   "familia": "racionalidad-instrumental",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Una plataforma mejora su algoritmo para que los usuarios pasen más horas conectados. Nadie en el equipo pregunta si eso les hace bien. ¿Qué falta?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Racionalidad instrumental"
+    },
+    {
+     "id": "B",
+     "texto": "Conocimiento técnico"
+    },
+    {
+     "id": "C",
+     "texto": "Evidencia empírica"
+    },
+    {
+     "id": "D",
+     "texto": "Racionalidad crítica"
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "La racionalidad instrumental busca medios eficaces. La crítica examina los fines: si la meta es justa o buena para las personas.",
+   "pistas": [
+    "Distingue entre medios y fines.",
+    "El medio funciona muy bien.",
+    "Nadie examinó si la meta vale la pena."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Filosofía 3.º y 4.º medio 2026 (MINEDUC), págs. 12 y 13"
+  },
+  {
+   "id": "4m-fil-oa1-005",
+   "oaId": "fil-4m-oa1",
+   "familia": "utilidad-valor",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "«La filosofía no sirve, porque no produce nada que se pueda vender». ¿Qué supuesto oculto tiene esa crítica?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Que solo vale lo que da un resultado útil."
+    },
+    {
+     "id": "B",
+     "texto": "Que la filosofía es más difícil que otras materias."
+    },
+    {
+     "id": "C",
+     "texto": "Que vender productos es moralmente incorrecto."
+    },
+    {
+     "id": "D",
+     "texto": "Que la filosofía cambia nuestra forma de vivir."
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "La frase mide todo con el criterio de utilidad. La filosofía pregunta justamente si ese criterio basta para decidir qué es valioso.",
+   "pistas": [
+    "¿Con qué medida juzga la frase?",
+    "Completa: «solo vale lo que…».",
+    "Fíjate en la expresión «no sirve»."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Filosofía 3.º y 4.º medio 2026 (MINEDUC), págs. 12 a 14"
+  },
+  {
+   "id": "4m-fil-oa1-006",
+   "oaId": "fil-4m-oa1",
+   "familia": "heidegger-algo-con-nosotros",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "Heidegger acepta que no podemos hacer nada con la filosofía, pero sugiere que ella podría hacer algo con nosotros. ¿Qué ejemplo ilustra esa idea?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Alguien revisa cómo vive tras preguntarse qué es la felicidad."
+    },
+    {
+     "id": "B",
+     "texto": "Alguien usa una cita filosófica para ganar una discusión."
+    },
+    {
+     "id": "C",
+     "texto": "Alguien enseña filosofía y recibe un sueldo por hacerlo."
+    },
+    {
+     "id": "D",
+     "texto": "Alguien memoriza las fechas de los principales filósofos."
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "La idea invierte la relación: la filosofía no es una herramienta que usamos, sino una actividad que puede transformar a quien piensa.",
+   "pistas": [
+    "La frase invierte quién actúa sobre quién.",
+    "Descarta los casos en que se usa la filosofía como herramienta.",
+    "Busca a alguien que cambia al pensar."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Filosofía 3.º y 4.º medio 2026 (MINEDUC), pág. 13"
+  },
+  {
+   "id": "4m-fil-oa1-007",
+   "oaId": "fil-4m-oa1",
+   "familia": "ciencia-sentido",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Un laboratorio logra editar genes de embriones con gran precisión. Según el planteamiento de Hannah Arendt, ¿qué no entrega la ciencia por sí sola?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "La explicación de cómo funciona la técnica."
+    },
+    {
+     "id": "B",
+     "texto": "El significado humano de esa acción."
+    },
+    {
+     "id": "C",
+     "texto": "La medición de cuántos casos resultan bien."
+    },
+    {
+     "id": "D",
+     "texto": "La posibilidad de repetir el procedimiento."
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "Arendt sostiene que la actividad científica, como tal, no da significado a la acción. Eso se discute entre personas, dentro de la vida en común.",
+   "pistas": [
+    "Tres opciones son tareas normales de un laboratorio.",
+    "Pregúntate qué queda por discutir cuando la técnica funciona.",
+    "Arendt habla de la trama de relaciones humanas."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Filosofía 3.º y 4.º medio 2026 (MINEDUC), pág. 8"
+  },
+  {
+   "id": "4m-fil-oa1-008",
+   "oaId": "fil-4m-oa1",
+   "familia": "antropoceno",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "¿Por qué el Antropoceno necesita el diálogo entre ciencia y filosofía?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "La filosofía corrige las mediciones equivocadas de la geología."
+    },
+    {
+     "id": "B",
+     "texto": "La ciencia decide quién es culpable y la filosofía lo comunica."
+    },
+    {
+     "id": "C",
+     "texto": "Ambas usan el mismo método y llegan a los mismos resultados."
+    },
+    {
+     "id": "D",
+     "texto": "Una mide los cambios del planeta y la otra examina la responsabilidad."
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "La geología y la ecología muestran cómo la actividad humana altera la Tierra. La filosofía pregunta quiénes son responsables y cómo deberíamos vivir.",
+   "pistas": [
+    "Piensa qué aporta cada disciplina.",
+    "Una trabaja con datos; la otra, con conceptos y valores.",
+    "Descarta las opciones donde una reemplaza a la otra."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Filosofía 3.º y 4.º medio 2026 (MINEDUC), pág. 16"
+  },
+  {
+   "id": "4m-fil-oa1-009",
+   "oaId": "fil-4m-oa1",
+   "familia": "critica-antropoceno",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "Algunos autores prefieren hablar de «Capitaloceno» en vez de «Antropoceno». ¿Qué objeción filosófica expresan?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Que las actividades humanas no alteran el planeta."
+    },
+    {
+     "id": "B",
+     "texto": "Que la palabra «Antropoceno» viene del griego."
+    },
+    {
+     "id": "C",
+     "texto": "Que el nombre culpa a toda la humanidad por igual."
+    },
+    {
+     "id": "D",
+     "texto": "Que la geología no debería estudiar el presente."
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "«Anthropos» alude al ser humano en general. La objeción es que un sistema económico y ciertos grupos tienen mayor responsabilidad que otros.",
+   "pistas": [
+    "Fíjate en qué cambia entre los dos nombres.",
+    "Uno señala a la especie; el otro, a un sistema económico.",
+    "La discusión es sobre responsabilidad."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Filosofía 3.º y 4.º medio 2026 (MINEDUC), pág. 16"
+  },
+  {
+   "id": "4m-fil-oa1-010",
+   "oaId": "fil-4m-oa1",
+   "familia": "filosofia-situada",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "Para Humberto Giannini, filosofar es una experiencia ligada al trato con el mundo cercano: la calle, la plaza, el domicilio. ¿Qué postura rechaza con esa idea?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Leer a los filósofos griegos y modernos."
+    },
+    {
+     "id": "B",
+     "texto": "Reflexionar sobre la vida cotidiana."
+    },
+    {
+     "id": "C",
+     "texto": "Reducir la filosofía a repetir la tradición europea."
+    },
+    {
+     "id": "D",
+     "texto": "Buscar la verdad por medio del diálogo."
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "Giannini discutió con quienes veían la filosofía en Chile solo como traspaso de ideas ajenas. Para él, también se piensa desde la propia experiencia.",
+   "pistas": [
+    "¿Qué tienen en común la calle, la plaza y el domicilio?",
+    "Son lugares de la vida propia, no de un libro.",
+    "Busca la postura que deja fuera esa experiencia."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Filosofía 3.º y 4.º medio 2026 (MINEDUC), pág. 20"
+  },
+  {
+   "id": "4m-fil-oa1-e001",
+   "oaId": "fil-4m-oa1",
+   "familia": "ev-alcance",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "Un hospital sabe que una terapia funciona en el 80 % de los casos, pero no alcanza para todos. ¿Qué pregunta le corresponde a la filosofía?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "¿Cuántos pacientes mejoraron con la terapia?"
+    },
+    {
+     "id": "B",
+     "texto": "¿Con qué criterio es justo repartirla?"
+    },
+    {
+     "id": "C",
+     "texto": "¿Qué dosis produce menos efectos adversos?"
+    },
+    {
+     "id": "D",
+     "texto": "¿Cuánto demora fabricar más unidades?"
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "Las otras preguntas se responden con datos médicos o técnicos. Decidir qué reparto es justo exige examinar valores y razones.",
+   "fuenteMineduc": "Texto del Estudiante Filosofía 3.º y 4.º medio 2026 (MINEDUC), págs. 14 a 16"
+  },
+  {
+   "id": "4m-fil-oa1-e002",
+   "oaId": "fil-4m-oa1",
+   "familia": "ev-limite",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "¿Cuál afirmación describe bien un límite de la filosofía?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "No puede ocuparse de problemas actuales."
+    },
+    {
+     "id": "B",
+     "texto": "No puede criticar los fines de la tecnología."
+    },
+    {
+     "id": "C",
+     "texto": "No reemplaza la observación para establecer hechos."
+    },
+    {
+     "id": "D",
+     "texto": "No puede dialogar con las ciencias naturales."
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "La filosofía sí aborda problemas actuales, critica fines y dialoga con las ciencias. Lo que no hace es establecer hechos sin observarlos.",
+   "fuenteMineduc": "Texto del Estudiante Filosofía 3.º y 4.º medio 2026 (MINEDUC), págs. 14 a 16"
+  },
+  {
+   "id": "4m-fil-oa1-e003",
+   "oaId": "fil-4m-oa1",
+   "familia": "ev-fines",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "Una empresa celebra que su sistema de vigilancia identifica rostros en un segundo. ¿Cuál comentario usa racionalidad crítica?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "«¿Podríamos bajar el tiempo a medio segundo?»"
+    },
+    {
+     "id": "B",
+     "texto": "«¿Es legítimo vigilar a todos sin que lo sepan?»"
+    },
+    {
+     "id": "C",
+     "texto": "«¿Cuántas cámaras más se necesitan para cubrir todo?»"
+    },
+    {
+     "id": "D",
+     "texto": "«¿Qué proveedor ofrece el mismo sistema más barato?»"
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "Los otros comentarios buscan mejores medios. Preguntar por la legitimidad es examinar el fin y sus efectos en las personas.",
+   "fuenteMineduc": "Texto del Estudiante Filosofía 3.º y 4.º medio 2026 (MINEDUC), págs. 12 y 13"
+  },
+  {
+   "id": "4m-fil-oa2-001",
+   "oaId": "fil-4m-oa2",
+   "familia": "etica-moral",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "En una familia se enseña que siempre hay que saludar y decir la verdad. Una hija pregunta qué razones justifican esas normas. ¿Qué está haciendo ella?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Una norma moral"
+    },
+    {
+     "id": "B",
+     "texto": "Reflexión ética"
+    },
+    {
+     "id": "C",
+     "texto": "Un acto ilegal"
+    },
+    {
+     "id": "D",
+     "texto": "Una costumbre social"
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "La moral es el conjunto de normas y valores con que vivimos. La ética es la reflexión filosófica que pide razones para ellos.",
+   "pistas": [
+    "Distingue entre vivir una norma y examinarla.",
+    "Ella pide fundamentos.",
+    "Es la disciplina que analiza la moral."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Filosofía 3.º y 4.º medio 2021 (Santillana), pág. 150"
+  },
+  {
+   "id": "4m-fil-oa2-002",
+   "oaId": "fil-4m-oa2",
+   "familia": "justo-medio",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "Para Aristóteles, la valentía es un justo medio. ¿Entre qué extremos se ubica?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Entre la cobardía y la temeridad."
+    },
+    {
+     "id": "B",
+     "texto": "Entre la mentira y la sinceridad."
+    },
+    {
+     "id": "C",
+     "texto": "Entre la avaricia y el despilfarro."
+    },
+    {
+     "id": "D",
+     "texto": "Entre la ley y la costumbre."
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "A la cobardía le falta valor y a la temeridad le sobra. La persona prudente encuentra la medida adecuada en cada caso.",
+   "pistas": [
+    "Busca un defecto y un exceso.",
+    "Ambos deben relacionarse con enfrentar el peligro.",
+    "Uno huye siempre; el otro se arriesga sin pensar."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Filosofía 3.º y 4.º medio 2021 (Santillana), pág. 150"
+  },
+  {
+   "id": "4m-fil-oa2-003",
+   "oaId": "fil-4m-oa2",
+   "familia": "identificar-utilitarismo",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "Un alcalde elige la plaza que beneficia a más vecinos, aunque unos pocos queden descontentos. ¿Qué enfoque ético usa?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Deontología"
+    },
+    {
+     "id": "B",
+     "texto": "Ética de la virtud"
+    },
+    {
+     "id": "C",
+     "texto": "Utilitarismo"
+    },
+    {
+     "id": "D",
+     "texto": "Relativismo moral"
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "El utilitarismo juzga las acciones por sus consecuencias y prefiere la que produce más bienestar para el conjunto de los afectados.",
+   "pistas": [
+    "¿En qué se fija el alcalde: intención, carácter o resultados?",
+    "Suma los beneficios de los vecinos.",
+    "Es la teoría de Bentham y Mill."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Filosofía 3.º y 4.º medio 2021 (Santillana), págs. 150 y 185"
+  },
+  {
+   "id": "4m-fil-oa2-004",
+   "oaId": "fil-4m-oa2",
+   "familia": "universalizar",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Diego pide dinero y promete devolverlo, aunque sabe que no podrá. Según Kant, ¿por qué actúa mal?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Porque podría perder la confianza de sus amigos."
+    },
+    {
+     "id": "B",
+     "texto": "Porque no puede querer que todos prometan en falso."
+    },
+    {
+     "id": "C",
+     "texto": "Porque el dinero no le dará la felicidad."
+    },
+    {
+     "id": "D",
+     "texto": "Porque prometer es una costumbre de su comunidad."
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "Si todos prometieran en falso, nadie creería en las promesas y prometer perdería sentido. La regla de Diego no puede ser ley universal.",
+   "pistas": [
+    "Imagina que todos hicieran lo mismo.",
+    "¿Seguiría existiendo la confianza en las promesas?",
+    "Descarta las opciones que hablan de conveniencia."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Filosofía 3.º y 4.º medio 2021 (Santillana), pág. 151"
+  },
+  {
+   "id": "4m-fil-oa2-005",
+   "oaId": "fil-4m-oa2",
+   "familia": "hipotetico-categorico",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "¿Cuál de estas frases expresa un imperativo categórico y no uno hipotético?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "«Si quieres aprobar, estudia todas las semanas»."
+    },
+    {
+     "id": "B",
+     "texto": "«Para que confíen en ti, cumple tus promesas»."
+    },
+    {
+     "id": "C",
+     "texto": "«No uses a los demás como simples instrumentos»."
+    },
+    {
+     "id": "D",
+     "texto": "«Sé amable si deseas tener muchos amigos»."
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "El imperativo hipotético ordena algo como medio para una meta. El categórico obliga siempre, sin depender de lo que cada uno desee.",
+   "pistas": [
+    "Busca condiciones escondidas: «si quieres», «para que».",
+    "Tres frases dependen de una meta.",
+    "La correcta vale para todos, siempre."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Filosofía 3.º y 4.º medio 2021 (Santillana), pág. 151"
+  },
+  {
+   "id": "4m-fil-oa2-006",
+   "oaId": "fil-4m-oa2",
+   "familia": "objecion-utilitarismo",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Un grupo propone culpar a un inocente para calmar a una ciudad furiosa. Dice que así se evitan más daños. ¿Qué objeción haría una ética del deber?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "La dignidad del inocente no se negocia por un beneficio."
+    },
+    {
+     "id": "B",
+     "texto": "Habría que calcular mejor cuántas personas se calman."
+    },
+    {
+     "id": "C",
+     "texto": "La ciudad podría descubrir el engaño y enfurecerse más."
+    },
+    {
+     "id": "D",
+     "texto": "El inocente debería aceptar por ser una persona generosa."
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "Para la deontología, cada persona es un fin en sí misma. Usarla como medio es incorrecto, aunque el resultado agrade a la mayoría.",
+   "pistas": [
+    "Descarta las opciones que siguen calculando resultados.",
+    "Piensa en el valor de una sola persona.",
+    "Kant habla de dignidad."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Filosofía 3.º y 4.º medio 2021 (Santillana), págs. 150 y 151"
+  },
+  {
+   "id": "4m-fil-oa2-007",
+   "oaId": "fil-4m-oa2",
+   "familia": "rawls-equidad",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Un curso debe repartir las tareas de una feria. Escriben las reglas antes de sortear quién hará cada una. ¿Por qué Rawls consideraría justo ese procedimiento?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Porque el sorteo entrega a todos la misma tarea."
+    },
+    {
+     "id": "B",
+     "texto": "Porque la mayoría siempre decide lo correcto."
+    },
+    {
+     "id": "C",
+     "texto": "Porque así se termina antes la organización."
+    },
+    {
+     "id": "D",
+     "texto": "Porque nadie puede acomodar las reglas a su favor."
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "Al ignorar qué lugar tocará a cada uno, conviene acordar reglas aceptables desde cualquier posición. Es la idea del velo de ignorancia.",
+   "pistas": [
+    "¿Qué ignoran al escribir las reglas?",
+    "Si no sabes tu lugar, ¿qué reglas elegirías?",
+    "Piensa en la imparcialidad."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Filosofía 3.º y 4.º medio 2021 (Santillana), pág. 177"
+  },
+  {
+   "id": "4m-fil-oa2-008",
+   "oaId": "fil-4m-oa2",
+   "familia": "rawls-desigualdad",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "Según Rawls, ¿cuándo puede aceptarse una desigualdad?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Cuando la aprueba una mayoría en una votación."
+    },
+    {
+     "id": "B",
+     "texto": "Cuando mejora la situación de todos y los cargos están abiertos."
+    },
+    {
+     "id": "C",
+     "texto": "Cuando premia a quienes nacieron con más talento."
+    },
+    {
+     "id": "D",
+     "texto": "Nunca, porque todos deben recibir exactamente lo mismo."
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "Rawls admite diferencias solo si es razonable esperar que beneficien a todos y si cualquiera puede acceder a los cargos que las otorgan.",
+   "pistas": [
+    "Rawls no pide igualdad absoluta.",
+    "Pone dos condiciones.",
+    "Una habla de beneficio; la otra, de acceso."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Filosofía 3.º y 4.º medio 2021 (Santillana), pág. 177"
+  },
+  {
+   "id": "4m-fil-oa2-009",
+   "oaId": "fil-4m-oa2",
+   "familia": "legal-legitimo",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "En un país, una ley prohíbe votar a las mujeres. Fue aprobada siguiendo todos los trámites. ¿Cómo se describe mejor?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Es legítima, porque cumplió los trámites."
+    },
+    {
+     "id": "B",
+     "texto": "Es ilegal, porque es injusta."
+    },
+    {
+     "id": "C",
+     "texto": "Es moral, porque todos deben obedecerla."
+    },
+    {
+     "id": "D",
+     "texto": "Es legal, pero no es legítima."
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "Legal es lo que establece la norma vigente. Legítimo es lo que además se justifica por su contenido y su origen, como respetar derechos.",
+   "pistas": [
+    "Separa dos preguntas: ¿está vigente? y ¿está justificada?",
+    "La ley cumplió los trámites.",
+    "Su contenido niega un derecho básico."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Filosofía 3.º y 4.º medio 2026 (MINEDUC), pág. 33"
+  },
+  {
+   "id": "4m-fil-oa2-010",
+   "oaId": "fil-4m-oa2",
+   "familia": "dilema-enfoques",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "En el dilema del tranvía, desviar el tren salva a cinco personas, pero mata a una. ¿Qué razón daría alguien que se opone a desviarlo desde la ética del deber?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Matar a alguien como medio es incorrecto, aunque salve a otros."
+    },
+    {
+     "id": "B",
+     "texto": "Cinco vidas suman más bienestar que una."
+    },
+    {
+     "id": "C",
+     "texto": "Una persona valiente siempre debe actuar."
+    },
+    {
+     "id": "D",
+     "texto": "Da lo mismo, porque nadie sabrá quién lo hizo."
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "Quien razona desde el deber pone límites a lo que se puede hacer a una persona, aun con buenos resultados. El utilitarismo compara cuántas vidas se salvan.",
+   "pistas": [
+    "Primero descarta la razón que suma vidas.",
+    "La ética del deber pone límites a las acciones.",
+    "Busca una regla que valga sin importar el resultado."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Filosofía 3.º y 4.º medio 2026 (MINEDUC), pág. 48"
+  },
+  {
+   "id": "4m-fil-oa2-e001",
+   "oaId": "fil-4m-oa2",
+   "familia": "ev-tres-enfoques",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "Una estudiante encuentra una billetera. ¿Cuál razón para devolverla corresponde a la ética de la virtud?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "«Devolverla produce más bienestar que quedármela»."
+    },
+    {
+     "id": "B",
+     "texto": "«Quiero ser una persona honrada»."
+    },
+    {
+     "id": "C",
+     "texto": "«Todos deberían poder confiar en que se devuelve»."
+    },
+    {
+     "id": "D",
+     "texto": "«Si no lo hago, me pueden sancionar en el colegio»."
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "La ética de la virtud mira el carácter que se forma al actuar. Las otras razones apelan al bienestar, a una regla universal y al miedo al castigo.",
+   "fuenteMineduc": "Texto del Estudiante Filosofía 3.º y 4.º medio 2021 (Santillana), págs. 150 y 151"
+  },
+  {
+   "id": "4m-fil-oa2-e002",
+   "oaId": "fil-4m-oa2",
+   "familia": "ev-kant",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "¿Qué pregunta permite aplicar el imperativo categórico de Kant?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "¿Cuántas personas quedarán contentas con esto?"
+    },
+    {
+     "id": "B",
+     "texto": "¿Qué haría la mayoría de mis compañeros aquí?"
+    },
+    {
+     "id": "C",
+     "texto": "¿Qué resultado me conviene más a largo plazo?"
+    },
+    {
+     "id": "D",
+     "texto": "¿Podría querer que todos actuaran con esta regla?"
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "Kant pide revisar si la regla de la acción puede valer como ley para todos. No depende de la mayoría ni de la conveniencia.",
+   "fuenteMineduc": "Texto del Estudiante Filosofía 3.º y 4.º medio 2021 (Santillana), pág. 151"
+  },
+  {
+   "id": "4m-fil-oa2-e003",
+   "oaId": "fil-4m-oa2",
+   "familia": "ev-critica-utilitarismo",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "Una comuna instala un vertedero junto a una población pequeña, porque beneficia al resto de la ciudad. ¿Qué problema del utilitarismo muestra el caso?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "No considera las consecuencias de las decisiones."
+    },
+    {
+     "id": "B",
+     "texto": "Puede sacrificar los derechos de unos pocos."
+    },
+    {
+     "id": "C",
+     "texto": "Exige cumplir deberes sin mirar el contexto."
+    },
+    {
+     "id": "D",
+     "texto": "Impide comparar los beneficios de dos proyectos."
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "Si solo importa la suma total de bienestar, el daño concentrado en una minoría puede parecer aceptable. Por eso se discute su relación con los derechos.",
+   "fuenteMineduc": "Texto del Estudiante Filosofía 3.º y 4.º medio 2021 (Santillana), págs. 150, 177 y 185"
+  },
+  {
+   "id": "4m-fil-oa4-001",
+   "oaId": "fil-4m-oa4",
+   "familia": "premisa-implicita",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "«Es un libro antiguo; por lo tanto, es valioso». ¿Qué premisa implícita necesita este argumento?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Algunos libros antiguos se han perdido."
+    },
+    {
+     "id": "B",
+     "texto": "Los libros nuevos se venden más."
+    },
+    {
+     "id": "C",
+     "texto": "Todo libro antiguo es valioso."
+    },
+    {
+     "id": "D",
+     "texto": "El libro tiene más de cien años."
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "La premisa habla de antigüedad y la conclusión, de valor. El supuesto que une ambas ideas es que todo lo antiguo vale.",
+   "pistas": [
+    "Anota la palabra clave de la premisa y la de la conclusión.",
+    "Falta una frase que una las dos.",
+    "Completa: «Todo lo antiguo…»."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Filosofía 3.º y 4.º medio 2021 (Santillana), págs. 21 y 22"
+  },
+  {
+   "id": "4m-fil-oa4-002",
+   "oaId": "fil-4m-oa4",
+   "familia": "contraejemplo",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "Alguien afirma: «Todas las leyes son justas». ¿Cuál opción es un contraejemplo?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Las leyes que permitían la esclavitud."
+    },
+    {
+     "id": "B",
+     "texto": "Las leyes que protegen a la infancia."
+    },
+    {
+     "id": "C",
+     "texto": "Las costumbres injustas de una familia."
+    },
+    {
+     "id": "D",
+     "texto": "La opinión de que faltan más leyes."
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "Un contraejemplo cumple la condición, ser una ley, y no cumple lo afirmado, ser justa. Uno solo refuta la palabra «todas».",
+   "pistas": [
+    "Debe ser una ley.",
+    "Además, debe ser injusta.",
+    "Basta un caso para refutar «todas»."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Filosofía 3.º y 4.º medio 2021 (Santillana), pág. 27"
+  },
+  {
+   "id": "4m-fil-oa4-003",
+   "oaId": "fil-4m-oa4",
+   "familia": "alcance-contraejemplo",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "Tesis: «La mayoría de los avances técnicos mejora la vida». Alguien responde: «Falso, las armas químicas causan sufrimiento». ¿Por qué esa respuesta no refuta la tesis?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Porque «la mayoría» admite excepciones."
+    },
+    {
+     "id": "B",
+     "texto": "Porque las armas químicas no son un avance técnico."
+    },
+    {
+     "id": "C",
+     "texto": "Porque un ejemplo histórico nunca sirve para argumentar."
+    },
+    {
+     "id": "D",
+     "texto": "Porque la respuesta ataca a la persona que habla."
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "Un caso en contra refuta «todos», pero no «la mayoría». Para discutir esta tesis habría que comparar muchos casos.",
+   "pistas": [
+    "Compara «todos» con «la mayoría».",
+    "¿Cuántas excepciones admite cada expresión?",
+    "Revisa qué afirma exactamente la tesis."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Filosofía 3.º y 4.º medio 2021 (Santillana), pág. 27"
+  },
+  {
+   "id": "4m-fil-oa4-004",
+   "oaId": "fil-4m-oa4",
+   "familia": "valido-verdadero",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "«Todos los filósofos son griegos. Kant es filósofo. Luego, Kant es griego». ¿Cómo se evalúa?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Es inválido, porque la conclusión es falsa."
+    },
+    {
+     "id": "B",
+     "texto": "Es válido y sus premisas son verdaderas."
+    },
+    {
+     "id": "C",
+     "texto": "Es inválido, porque habla de una sola persona."
+    },
+    {
+     "id": "D",
+     "texto": "Es válido, pero tiene una premisa falsa."
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "Si las premisas fueran verdaderas, la conclusión lo sería: por eso es válido. Falla la primera premisa, y por eso no prueba nada sobre Kant.",
+   "pistas": [
+    "Son dos preguntas: ¿se sigue? y ¿es verdad?",
+    "Supón que las premisas son ciertas y mira la conclusión.",
+    "Revisa después si todos los filósofos son griegos."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Filosofía 3.º y 4.º medio 2021 (Santillana), pág. 21"
+  },
+  {
+   "id": "4m-fil-oa4-005",
+   "oaId": "fil-4m-oa4",
+   "familia": "reduccion-absurdo",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Tomás dice: «Nada de lo que se afirma es verdadero». Ana responde: «Entonces tu frase tampoco lo es». ¿Qué estrategia usa Ana?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Reducción al absurdo"
+    },
+    {
+     "id": "B",
+     "texto": "Argumento por analogía"
+    },
+    {
+     "id": "C",
+     "texto": "Apelación a la autoridad"
+    },
+    {
+     "id": "D",
+     "texto": "Generalización apresurada"
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "Ana acepta por un momento la tesis y muestra que se contradice a sí misma. Si aceptarla lleva a una contradicción, hay que rechazarla.",
+   "pistas": [
+    "Ana parte aceptando la frase de Tomás.",
+    "Después la aplica a la misma frase.",
+    "El resultado es una contradicción."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Filosofía 3.º y 4.º medio 2021 (Santillana), pág. 31"
+  },
+  {
+   "id": "4m-fil-oa4-006",
+   "oaId": "fil-4m-oa4",
+   "familia": "analogia-evaluar",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "«Un país es como una familia: quien manda en casa no pide permiso, así que un gobierno tampoco debería hacerlo». ¿Cuál es la mejor crítica a esta analogía?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Las autoridades son elegidas y rinden cuentas; los padres, no."
+    },
+    {
+     "id": "B",
+     "texto": "Las analogías nunca sirven para argumentar."
+    },
+    {
+     "id": "C",
+     "texto": "Un país tiene muchos más habitantes que una familia."
+    },
+    {
+     "id": "D",
+     "texto": "Hay familias que toman sus decisiones conversando."
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "Una analogía es débil cuando ignora una diferencia decisiva. Aquí se pasa por alto de dónde viene el poder y qué límites tiene.",
+   "pistas": [
+    "¿Qué se quiere concluir? Algo sobre el poder del gobierno.",
+    "Busca la diferencia que afecta esa conclusión.",
+    "Piensa en cómo llega cada uno a tener autoridad."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Filosofía 3.º y 4.º medio 2026 (MINEDUC), pág. 36"
+  },
+  {
+   "id": "4m-fil-oa4-007",
+   "oaId": "fil-4m-oa4",
+   "familia": "hombre-de-paja",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Paula dice: «Deberíamos usar menos el celular en clases». Raúl contesta: «O sea, quieres que volvamos a la prehistoria». ¿Qué error comete Raúl?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Hombre de paja"
+    },
+    {
+     "id": "B",
+     "texto": "Argumento circular"
+    },
+    {
+     "id": "C",
+     "texto": "Apelación a la ignorancia"
+    },
+    {
+     "id": "D",
+     "texto": "Apelación a la mayoría"
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "Raúl exagera la propuesta para rechazarla con facilidad. Paula pidió usar menos el celular, no eliminar la tecnología.",
+   "pistas": [
+    "Compara lo que dijo Paula con lo que entendió Raúl.",
+    "La versión de Raúl es exagerada.",
+    "Se conoce también como «espantapájaros»."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Filosofía 3.º y 4.º medio 2026 (MINEDUC), pág. 62"
+  },
+  {
+   "id": "4m-fil-oa4-008",
+   "oaId": "fil-4m-oa4",
+   "familia": "caridad-reformular",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "Un compañero escribe: «Las redes destruyen a los jóvenes». ¿Qué reformulación respeta el principio de caridad?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "«Todos los jóvenes que usan redes están arruinados»."
+    },
+    {
+     "id": "B",
+     "texto": "«El uso excesivo de redes puede dañar la salud de los jóvenes»."
+    },
+    {
+     "id": "C",
+     "texto": "«A mi compañero no le gusta la tecnología»."
+    },
+    {
+     "id": "D",
+     "texto": "«Las redes son positivas si se usan con moderación»."
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "El principio de caridad pide interpretar la idea ajena en su versión más razonable y luego evaluarla. No obliga a estar de acuerdo.",
+   "pistas": [
+    "Busca la versión más razonable de la misma idea.",
+    "Descarta la que exagera y la que cambia el tema.",
+    "Debe seguir siendo una crítica a las redes."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Filosofía 3.º y 4.º medio 2026 (MINEDUC), pág. 62"
+  },
+  {
+   "id": "4m-fil-oa4-009",
+   "oaId": "fil-4m-oa4",
+   "familia": "falsa-causa",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "«Desde que cambiaron al rector, llueve más. Seguro es por él». ¿Qué falla en este razonamiento?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Se apoya en la opinión de un experto."
+    },
+    {
+     "id": "B",
+     "texto": "Confunde que algo ocurra después con que sea su efecto."
+    },
+    {
+     "id": "C",
+     "texto": "Repite la conclusión como si fuera una razón."
+    },
+    {
+     "id": "D",
+     "texto": "Ataca al rector en vez de su argumento."
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "Que un hecho siga a otro no prueba que lo cause. Es la falacia de la falsa causa.",
+   "pistas": [
+    "Fíjate en la palabra «desde».",
+    "¿Hay alguna prueba de la relación?",
+    "Primero pasó una cosa y después otra."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Filosofía 3.º y 4.º medio 2021 (Santillana), pág. 27"
+  },
+  {
+   "id": "4m-fil-oa4-010",
+   "oaId": "fil-4m-oa4",
+   "familia": "experimento-mental",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "Un filósofo imagina una máquina que da placer sin límites y pregunta si te conectarías para siempre. ¿Para qué sirve ese caso imaginario?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Para demostrar que esa máquina podría construirse."
+    },
+    {
+     "id": "B",
+     "texto": "Para medir cuánto placer siente cada persona."
+    },
+    {
+     "id": "C",
+     "texto": "Para probar la tesis de que solo importa el placer."
+    },
+    {
+     "id": "D",
+     "texto": "Para evitar dar razones en una discusión."
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "Un experimento mental enfrenta una teoría con un caso imaginario. Si rechazas conectarte, tal vez valoras algo más que el placer.",
+   "pistas": [
+    "No se realiza en un laboratorio.",
+    "Pregúntate qué teoría pone en duda.",
+    "Si dices que no, ¿qué más te importa?"
+   ],
+   "fuenteMineduc": "Texto del Estudiante Filosofía 3.º y 4.º medio 2021 (Santillana), pág. 29"
+  },
+  {
+   "id": "4m-fil-oa4-e001",
+   "oaId": "fil-4m-oa4",
+   "familia": "ev-implicita",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "«Lo hace todo el mundo; así que está bien». ¿Qué supuesto permite pasar de la premisa a la conclusión?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Todo el mundo sabe lo que está bien."
+    },
+    {
+     "id": "B",
+     "texto": "Nadie hace cosas distintas al resto."
+    },
+    {
+     "id": "C",
+     "texto": "Lo que hace la mayoría es correcto."
+    },
+    {
+     "id": "D",
+     "texto": "Hacer lo correcto suele ser difícil."
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "La premisa habla de lo que se hace y la conclusión, de lo correcto. El supuesto que las une es falso: una mayoría puede equivocarse.",
+   "fuenteMineduc": "Texto del Estudiante Filosofía 3.º y 4.º medio 2021 (Santillana), págs. 21 y 27"
+  },
+  {
+   "id": "4m-fil-oa4-e002",
+   "oaId": "fil-4m-oa4",
+   "familia": "ev-contraejemplo",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "¿Cuál caso refuta la tesis «Mentir siempre es incorrecto»?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Mentir para obtener una nota más alta en una prueba."
+    },
+    {
+     "id": "B",
+     "texto": "Mentir a un agresor para proteger a su víctima."
+    },
+    {
+     "id": "C",
+     "texto": "Decir la verdad aunque resulte incómoda."
+    },
+    {
+     "id": "D",
+     "texto": "Equivocarse al dar una dirección en la calle."
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "El contraejemplo debe ser una mentira que parezca correcta. Decir la verdad o equivocarse no son mentiras.",
+   "fuenteMineduc": "Texto del Estudiante Filosofía 3.º y 4.º medio 2021 (Santillana), págs. 27 y 151"
+  },
+  {
+   "id": "4m-fil-oa4-e003",
+   "oaId": "fil-4m-oa4",
+   "familia": "ev-absurdo",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "Para refutar «Toda norma debe ser rechazada», ¿qué respuesta usa la reducción al absurdo?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "«Muchas personas respetadas están de acuerdo con las normas»."
+    },
+    {
+     "id": "B",
+     "texto": "«Quien dice eso solo quiere hacer lo que se le antoja»."
+    },
+    {
+     "id": "C",
+     "texto": "«Hay normas útiles, como las del tránsito en la ciudad»."
+    },
+    {
+     "id": "D",
+     "texto": "«Esa frase es una norma, así que también habría que rechazarla»."
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "La primera respuesta aplica la tesis a sí misma y obtiene una contradicción. Las otras apelan a la autoridad, a la persona o a un ejemplo en contra.",
+   "fuenteMineduc": "Texto del Estudiante Filosofía 3.º y 4.º medio 2021 (Santillana), págs. 27 y 31"
+  },
+  {
+   "id": "4m-fil-oa5-001",
+   "oaId": "fil-4m-oa5",
+   "familia": "consentimiento",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "Antes de una operación, la médica explica los riesgos y pide la autorización de la paciente. ¿Qué idea filosófica se aplica?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "La mano invisible del mercado"
+    },
+    {
+     "id": "B",
+     "texto": "La autonomía de la persona"
+    },
+    {
+     "id": "C",
+     "texto": "La división de poderes"
+    },
+    {
+     "id": "D",
+     "texto": "El justo medio"
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "El consentimiento informado reconoce que la paciente es capaz de decidir sobre su vida. Traduce en una regla médica el respeto por la persona.",
+   "pistas": [
+    "¿Quién toma la decisión final?",
+    "La médica informa, no impone.",
+    "Es la capacidad de decidir por uno mismo."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Filosofía 3.º y 4.º medio 2026 (MINEDUC), pág. 48"
+  },
+  {
+   "id": "4m-fil-oa5-002",
+   "oaId": "fil-4m-oa5",
+   "familia": "jonas-aplicar",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "Una industria puede ahorrar dinero enterrando residuos que serán tóxicos por mil años. ¿Qué objetaría Hans Jonas?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Que el ahorro debería ser todavía mayor."
+    },
+    {
+     "id": "B",
+     "texto": "Que pone en riesgo la vida de quienes vendrán."
+    },
+    {
+     "id": "C",
+     "texto": "Que la naturaleza se recupera siempre sola."
+    },
+    {
+     "id": "D",
+     "texto": "Que solo importan los vecinos actuales."
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "El principio de responsabilidad pide que los efectos de nuestras acciones permitan una vida humana auténtica en el futuro.",
+   "pistas": [
+    "Piensa en cuánto dura el daño.",
+    "¿Quién vivirá allí en mil años?",
+    "Jonas amplió la ética hacia el futuro."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Filosofía 3.º y 4.º medio 2021 (Santillana), pág. 186"
+  },
+  {
+   "id": "4m-fil-oa5-003",
+   "oaId": "fil-4m-oa5",
+   "familia": "falsacion",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "¿Cuál afirmación puede ponerse a prueba según el criterio de Popper?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "«Tarde o temprano te ocurrirá algo importante»."
+    },
+    {
+     "id": "B",
+     "texto": "«Si el remedio no te hizo efecto, es porque no creíste»."
+    },
+    {
+     "id": "C",
+     "texto": "«Las personas de tu signo son sensibles a veces»."
+    },
+    {
+     "id": "D",
+     "texto": "«Esta vacuna reduce los contagios a la mitad en un año»."
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "Una afirmación científica debe arriesgarse: decir qué resultado mostraría que es falsa. La de la vacuna da una cifra y un plazo.",
+   "pistas": [
+    "¿Qué resultado mostraría que es falsa?",
+    "Desconfía de «a veces» y «tarde o temprano».",
+    "Busca una cifra y un plazo."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Filosofía 3.º y 4.º medio 2021 (Santillana), pág. 85"
+  },
+  {
+   "id": "4m-fil-oa5-004",
+   "oaId": "fil-4m-oa5",
+   "familia": "ciencia-provisional",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Una guía médica cambia una recomendación tras nuevos estudios. Alguien dice: «¿Ven? La ciencia no sirve». ¿Qué respuesta es mejor?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Corregirse ante nueva evidencia es parte del método científico."
+    },
+    {
+     "id": "B",
+     "texto": "La guía antigua era verdadera y no debió cambiar."
+    },
+    {
+     "id": "C",
+     "texto": "Si cambia, todas las opiniones valen lo mismo."
+    },
+    {
+     "id": "D",
+     "texto": "La ciencia alcanza certezas definitivas con el tiempo."
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "La ciencia pone a prueba sus conjeturas y descarta las que fallan. Cambiar por buenas razones es una fortaleza.",
+   "pistas": [
+    "¿Por qué motivo cambió la guía?",
+    "Provisional no significa arbitrario.",
+    "Piensa en conjeturas y refutaciones."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Filosofía 3.º y 4.º medio 2021 (Santillana), pág. 85"
+  },
+  {
+   "id": "4m-fil-oa5-005",
+   "oaId": "fil-4m-oa5",
+   "familia": "locke-estado",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Una constitución afirma que el gobierno existe para proteger derechos que las personas ya tienen. ¿A qué pensador se acerca más esa idea?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Thomas Hobbes"
+    },
+    {
+     "id": "B",
+     "texto": "Karl Popper"
+    },
+    {
+     "id": "C",
+     "texto": "John Locke"
+    },
+    {
+     "id": "D",
+     "texto": "Donna Haraway"
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "Para Locke, las personas acuerdan formar un gobierno que resguarde derechos como la libertad. El poder tiene límites, porque nace de ese acuerdo.",
+   "pistas": [
+    "Busca al padre del liberalismo clásico.",
+    "Su idea de gobierno nace de un acuerdo.",
+    "Vivió en Inglaterra en el siglo XVII."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Filosofía 3.º y 4.º medio 2021 (Santillana), págs. 55 y 176"
+  },
+  {
+   "id": "4m-fil-oa5-006",
+   "oaId": "fil-4m-oa5",
+   "familia": "division-poderes",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "¿Qué problema busca evitar la idea filosófica de dividir el poder del Estado?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Que los ciudadanos participen en las elecciones."
+    },
+    {
+     "id": "B",
+     "texto": "Que una sola persona concentre el poder y abuse de él."
+    },
+    {
+     "id": "C",
+     "texto": "Que existan opiniones distintas en la sociedad."
+    },
+    {
+     "id": "D",
+     "texto": "Que las leyes puedan modificarse con el tiempo."
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "Pensadores como Locke y Montesquieu propusieron repartir funciones para que un poder limite a otro. Hoy lo recogen muchas constituciones.",
+   "pistas": [
+    "Piensa en qué pasa si alguien hace la ley y también juzga.",
+    "La clave es poner límites.",
+    "Un poder controla a otro."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Filosofía 3.º y 4.º medio 2021 (Santillana), pág. 176"
+  },
+  {
+   "id": "4m-fil-oa5-007",
+   "oaId": "fil-4m-oa5",
+   "familia": "precautorio",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Se quiere usar un pesticida nuevo. Hay indicios serios de que daña las aguas de forma irreversible, pero no certeza. ¿Qué recomienda el principio precautorio?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Autorizarlo hasta que el daño esté demostrado."
+    },
+    {
+     "id": "B",
+     "texto": "Proteger las aguas mientras se investiga."
+    },
+    {
+     "id": "C",
+     "texto": "Prohibir toda sustancia química en la agricultura."
+    },
+    {
+     "id": "D",
+     "texto": "Dejar la decisión a la empresa que lo fabrica."
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "Cuando el daño posible es grave o irreversible, la falta de certeza no justifica la inacción. Se actúa con prudencia y se sigue investigando.",
+   "pistas": [
+    "¿Se puede deshacer el daño?",
+    "Falta certeza, pero hay indicios serios.",
+    "Evita los extremos: ni permitir todo ni prohibir todo."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Filosofía 3.º y 4.º medio 2021 (Santillana), págs. 186 y 217"
+  },
+  {
+   "id": "4m-fil-oa5-008",
+   "oaId": "fil-4m-oa5",
+   "familia": "ontologia-digital",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "Una red social mantiene activo el perfil de una persona fallecida y un programa responde como si fuera ella. ¿Cuál de estas preguntas es ontológica?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "¿Cómo sabemos que las respuestas son automáticas?"
+    },
+    {
+     "id": "B",
+     "texto": "¿Es correcto hacerlo sin permiso de la familia?"
+    },
+    {
+     "id": "C",
+     "texto": "¿Ese perfil es de algún modo la persona?"
+    },
+    {
+     "id": "D",
+     "texto": "¿Cuántas personas visitan el perfil cada mes?"
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "La ontología pregunta qué es algo y qué significa existir. Aquí examina si una identidad digital es la persona o solo una representación.",
+   "pistas": [
+    "Ontología: ¿qué es?",
+    "Epistemología: ¿cómo lo sabemos? Ética: ¿es correcto?",
+    "Busca la pregunta por el ser."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Filosofía 3.º y 4.º medio 2026 (MINEDUC), págs. 91 y 92"
+  },
+  {
+   "id": "4m-fil-oa5-009",
+   "oaId": "fil-4m-oa5",
+   "familia": "datos-libertad",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "Una aplicación predice lo que te gusta y te muestra solo eso. Tú sientes que eliges libremente. ¿Qué problema filosófico plantea?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Si la aplicación funciona con suficiente rapidez."
+    },
+    {
+     "id": "B",
+     "texto": "Si conviene pagar por la versión sin anuncios."
+    },
+    {
+     "id": "C",
+     "texto": "Si es libre una elección moldeada sin que lo notemos."
+    },
+    {
+     "id": "D",
+     "texto": "Si todas las personas tienen los mismos gustos."
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "Elegir entre opciones ya filtradas pone en duda cuánta autonomía tenemos. Autores como Byung-Chul Han examinan esa influencia de los datos.",
+   "pistas": [
+    "La clave está en «sientes que eliges».",
+    "¿Quién seleccionó las opciones?",
+    "Piensa en la autonomía."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Filosofía 3.º y 4.º medio 2026 (MINEDUC), pág. 92"
+  },
+  {
+   "id": "4m-fil-oa5-010",
+   "oaId": "fil-4m-oa5",
+   "familia": "ramas-en-un-caso",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "Un tribunal usa un programa que estima si un acusado volverá a delinquir. ¿Qué pareja une bien la pregunta con su rama filosófica?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "«¿Es confiable la predicción?»: ontología."
+    },
+    {
+     "id": "B",
+     "texto": "«¿Qué es una persona responsable?»: lógica."
+    },
+    {
+     "id": "C",
+     "texto": "«¿Es justo decidir así?»: ética."
+    },
+    {
+     "id": "D",
+     "texto": "«¿Con qué datos se entrenó?»: estética."
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "Un mismo caso reúne preguntas distintas: si es justo (ética), si la predicción es confiable (epistemología) y qué entendemos por persona (ontología).",
+   "pistas": [
+    "Recuerda qué estudia cada rama.",
+    "Ética se relaciona con lo justo y lo bueno.",
+    "Revisa cada pareja por separado."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Filosofía 3.º y 4.º medio 2021 (Santillana), pág. 208"
+  },
+  {
+   "id": "4m-fil-oa5-e001",
+   "oaId": "fil-4m-oa5",
+   "familia": "ev-jonas",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "¿Qué novedad aporta Hans Jonas a la ética tradicional?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Reemplaza los deberes por la búsqueda del placer."
+    },
+    {
+     "id": "B",
+     "texto": "Incluye deberes hacia las generaciones futuras."
+    },
+    {
+     "id": "C",
+     "texto": "Rechaza todo uso de la técnica por ser dañino."
+    },
+    {
+     "id": "D",
+     "texto": "Limita la ética a las relaciones entre vecinos."
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "El poder de la técnica puede afectar a toda la biósfera y por mucho tiempo. Por eso Jonas extiende la responsabilidad hacia el futuro.",
+   "fuenteMineduc": "Texto del Estudiante Filosofía 3.º y 4.º medio 2021 (Santillana), pág. 186"
+  },
+  {
+   "id": "4m-fil-oa5-e002",
+   "oaId": "fil-4m-oa5",
+   "familia": "ev-falsable",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "Un vendedor dice que su pulsera «equilibra energías que ningún aparato detecta». Según Popper, ¿cuál es el problema?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Todavía no la usan suficientes personas."
+    },
+    {
+     "id": "B",
+     "texto": "El vendedor no es un científico reconocido."
+    },
+    {
+     "id": "C",
+     "texto": "No hay forma de mostrar que sea falso."
+    },
+    {
+     "id": "D",
+     "texto": "La pulsera es más cara que un remedio."
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "Si ningún resultado posible puede contradecirla, la afirmación no es científica. No depende de quién la diga ni de su precio.",
+   "fuenteMineduc": "Texto del Estudiante Filosofía 3.º y 4.º medio 2021 (Santillana), pág. 85"
+  },
+  {
+   "id": "4m-fil-oa5-e003",
+   "oaId": "fil-4m-oa5",
+   "familia": "ev-impacto",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "¿Cuál ejemplo muestra una idea filosófica convertida en institución?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Un libro de filosofía olvidado en una biblioteca."
+    },
+    {
+     "id": "B",
+     "texto": "Tribunales independientes que limitan al gobierno."
+    },
+    {
+     "id": "C",
+     "texto": "Una persona que cambia de opinión sobre una película."
+    },
+    {
+     "id": "D",
+     "texto": "Un aparato que mide la temperatura del mar."
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "La idea de repartir el poder para evitar abusos se volvió parte de la organización del Estado. Así influye en la vida de todas las personas.",
+   "fuenteMineduc": "Texto del Estudiante Filosofía 3.º y 4.º medio 2026 (MINEDUC), págs. 25 y 33"
+  }
+ ],
+ "prerrequisitos": [
+  {
+   "leccion": "fil-4m-oa1",
+   "requiere": [
+    "fil-3m-oa1"
+   ],
+   "motivo": "Parte del asombro y de las preguntas radicales para examinar qué puede y qué no puede hacer la filosofía."
+  },
+  {
+   "leccion": "fil-4m-oa2",
+   "requiere": [
+    "fil-3m-oa6"
+   ],
+   "motivo": "Usa las herramientas de argumentación para comparar razones éticas."
+  },
+  {
+   "leccion": "fil-4m-oa4",
+   "requiere": [
+    "fil-3m-oa6"
+   ],
+   "motivo": "Parte de validez, solidez y falacias para evaluar argumentos completos."
+  },
+  {
+   "leccion": "fil-4m-oa5",
+   "requiere": [
+    "fil-3m-oa3",
+    "fil-3m-oa4"
+   ],
+   "motivo": "Aplica preguntas de ontología y epistemología a problemas actuales."
+  }
+ ],
+ "errores": [
+  {
+   "pregunta": "4m-fil-oa1-001",
+   "alternativas": {
+    "A": "La pregunta no busca un beneficio práctico. Nace de la extrañeza ante lo que existe.",
+    "C": "Obedecer es aceptar una respuesta dada. Ella abre una pregunta.",
+    "D": "La costumbre hace que algo parezca obvio. La niña hace lo contrario: lo vuelve extraño."
+   }
+  },
+  {
+   "pregunta": "4m-fil-oa1-002",
+   "alternativas": {
+    "B": "Eso es el comienzo: un momento de la historia.",
+    "C": "Una fecha indica cuándo empezó algo, no qué impulsa a filosofar.",
+    "D": "Un libro antiguo es parte de la historia. El origen es un impulso que sigue vivo."
+   }
+  },
+  {
+   "pregunta": "4m-fil-oa1-003",
+   "alternativas": {
+    "A": "Es una pregunta sobre valores y conceptos, propia de la filosofía.",
+    "C": "Pide distinguir conceptos, una tarea filosófica.",
+    "D": "Es un problema ético, que se examina con argumentos."
+   }
+  },
+  {
+   "pregunta": "4m-fil-oa1-004",
+   "alternativas": {
+    "A": "Esa sí está presente: encontraron un medio eficaz para su meta.",
+    "B": "El equipo lo tiene, porque logró mejorar el algoritmo.",
+    "C": "Pueden medir las horas de uso. Lo que no examinan es si la meta es buena."
+   }
+  },
+  {
+   "pregunta": "4m-fil-oa1-005",
+   "alternativas": {
+    "B": "La crítica no habla de dificultad, sino de utilidad.",
+    "C": "Al contrario: usa la venta como medida de valor.",
+    "D": "Esa idea serviría para responder la crítica. No la sostiene."
+   }
+  },
+  {
+   "pregunta": "4m-fil-oa1-006",
+   "alternativas": {
+    "B": "Ahí la filosofía es una herramienta: la persona hace algo con ella.",
+    "C": "Es un beneficio externo. No muestra un cambio en la persona al pensar.",
+    "D": "Memorizar datos no implica dejarse transformar por una pregunta."
+   }
+  },
+  {
+   "pregunta": "4m-fil-oa1-007",
+   "alternativas": {
+    "A": "Explicar mecanismos es justamente lo que hace la ciencia.",
+    "C": "Medir resultados es parte del trabajo científico.",
+    "D": "La ciencia busca procedimientos que se puedan repetir."
+   }
+  },
+  {
+   "pregunta": "4m-fil-oa1-008",
+   "alternativas": {
+    "A": "La filosofía no reemplaza ni corrige mediciones: trabaja con conceptos y valores.",
+    "B": "La culpa y la responsabilidad no se miden: se argumentan.",
+    "C": "Tienen métodos distintos. Por eso se complementan."
+   }
+  },
+  {
+   "pregunta": "4m-fil-oa1-009",
+   "alternativas": {
+    "A": "No niegan el daño. Discuten a quién se atribuye.",
+    "B": "El origen griego no es el problema: importa a quién incluye «anthropos».",
+    "D": "La crítica no apunta a la geología, sino al reparto de responsabilidades."
+   }
+  },
+  {
+   "pregunta": "4m-fil-oa1-010",
+   "alternativas": {
+    "A": "No rechaza leerlos. Rechaza que filosofar sea solo transmitirlos.",
+    "B": "Eso es lo que propone, no lo que rechaza.",
+    "D": "Giannini entiende la verdad como una relación viva, no la abandona."
+   }
+  },
+  {
+   "pregunta": "4m-fil-oa2-001",
+   "alternativas": {
+    "A": "Las normas son lo que la familia enseña. Ella las examina.",
+    "C": "Preguntar por las razones de una norma no infringe ninguna ley.",
+    "D": "Saludar puede ser costumbre. Pedir razones va más allá de seguirla."
+   }
+  },
+  {
+   "pregunta": "4m-fil-oa2-002",
+   "alternativas": {
+    "B": "Esos extremos se refieren a la verdad, no al miedo.",
+    "C": "Entre ellos está la generosidad, que regula el uso del dinero.",
+    "D": "No son un defecto y un exceso de la misma conducta."
+   }
+  },
+  {
+   "pregunta": "4m-fil-oa2-003",
+   "alternativas": {
+    "A": "La deontología preguntaría si la acción cumple un deber, no a cuántos beneficia.",
+    "B": "La virtud se fija en el carácter de quien actúa, no en la suma de beneficios.",
+    "D": "El alcalde usa un criterio definido: el mayor bienestar."
+   }
+  },
+  {
+   "pregunta": "4m-fil-oa2-004",
+   "alternativas": {
+    "A": "Eso es una consecuencia. Kant la considera un consejo de prudencia, no un deber.",
+    "C": "La felicidad no es el criterio moral de Kant.",
+    "D": "Kant no apela a costumbres, sino a una ley válida para todos."
+   }
+  },
+  {
+   "pregunta": "4m-fil-oa2-005",
+   "alternativas": {
+    "A": "Depende de una meta. Quien no quiera aprobar no queda obligado.",
+    "B": "Cumple por un beneficio: es un consejo de prudencia.",
+    "D": "La condición «si deseas» la vuelve hipotética."
+   }
+  },
+  {
+   "pregunta": "4m-fil-oa2-006",
+   "alternativas": {
+    "B": "Eso sigue siendo un cálculo de consecuencias, propio del utilitarismo.",
+    "C": "Es una objeción por los resultados, no por el deber.",
+    "D": "No se puede exigir a alguien que renuncie a sus derechos."
+   }
+  },
+  {
+   "pregunta": "4m-fil-oa2-007",
+   "alternativas": {
+    "A": "Las tareas serán distintas. Lo imparcial es cómo se eligieron las reglas.",
+    "B": "Rawls busca reglas justas para todos, incluso para quien queda en minoría.",
+    "C": "La rapidez es una ventaja práctica, no un criterio de justicia."
+   }
+  },
+  {
+   "pregunta": "4m-fil-oa2-008",
+   "alternativas": {
+    "A": "Una mayoría puede aprobar algo injusto. Rawls exige condiciones de equidad.",
+    "C": "Nadie elige sus talentos de nacimiento: por sí solos no justifican ventajas.",
+    "D": "Rawls no exige igualdad total. Pone condiciones a las diferencias."
+   }
+  },
+  {
+   "pregunta": "4m-fil-oa2-009",
+   "alternativas": {
+    "A": "Cumplir trámites la hace legal. La legitimidad también mira su contenido.",
+    "B": "Una ley puede ser injusta y seguir vigente.",
+    "C": "Que obligue legalmente no la vuelve moralmente correcta."
+   }
+  },
+  {
+   "pregunta": "4m-fil-oa2-010",
+   "alternativas": {
+    "B": "Es la razón utilitarista para desviarlo, no para oponerse.",
+    "C": "Apela al carácter, propio de la ética de la virtud, y empuja a actuar.",
+    "D": "Que nadie se entere no cambia el valor moral del acto."
+   }
+  },
+  {
+   "pregunta": "4m-fil-oa4-001",
+   "alternativas": {
+    "A": "Es posible, pero no conecta la antigüedad con el valor.",
+    "B": "Habla de ventas y de libros nuevos. No une la premisa con la conclusión.",
+    "D": "Precisa la antigüedad, pero sigue faltando el paso hacia «valioso»."
+   }
+  },
+  {
+   "pregunta": "4m-fil-oa4-002",
+   "alternativas": {
+    "B": "Es un caso a favor de la afirmación, no en contra.",
+    "C": "No son leyes. El caso debe cumplir la condición de la tesis.",
+    "D": "Es una opinión, no un caso de ley injusta."
+   }
+  },
+  {
+   "pregunta": "4m-fil-oa4-003",
+   "alternativas": {
+    "B": "Sí son producto de la técnica. El problema está en el alcance de la tesis.",
+    "C": "Los ejemplos sirven, y uno basta contra una afirmación universal.",
+    "D": "La respuesta se dirige a la idea, no a la persona."
+   }
+  },
+  {
+   "pregunta": "4m-fil-oa4-004",
+   "alternativas": {
+    "A": "La validez no depende de que la conclusión sea verdadera, sino de que se siga de las premisas.",
+    "B": "Kant fue alemán: hay filósofos que no son griegos.",
+    "C": "Un argumento puede ser válido y referirse a una sola persona."
+   }
+  },
+  {
+   "pregunta": "4m-fil-oa4-005",
+   "alternativas": {
+    "B": "Ana no compara dos casos parecidos.",
+    "C": "No menciona a ningún experto.",
+    "D": "No pasa de unos pocos casos a todos."
+   }
+  },
+  {
+   "pregunta": "4m-fil-oa4-006",
+   "alternativas": {
+    "B": "Pueden servir si las semejanzas importan para la conclusión.",
+    "C": "Es una diferencia real, pero no toca el punto central, que es el poder de mandar.",
+    "D": "Matiza el ejemplo, pero no muestra por qué falla la comparación con un gobierno."
+   }
+  },
+  {
+   "pregunta": "4m-fil-oa4-007",
+   "alternativas": {
+    "B": "Raúl no repite una idea con otras palabras: cambia la de Paula.",
+    "C": "No dice que algo sea cierto por falta de pruebas.",
+    "D": "No menciona lo que piensa el resto."
+   }
+  },
+  {
+   "pregunta": "4m-fil-oa4-008",
+   "alternativas": {
+    "A": "Exagera la idea y la hace más fácil de atacar.",
+    "C": "Habla de la persona y no de su argumento.",
+    "D": "Cambia la tesis por otra. Reconstruir no es reemplazar."
+   }
+  },
+  {
+   "pregunta": "4m-fil-oa4-009",
+   "alternativas": {
+    "A": "No cita a ningún experto.",
+    "C": "La razón dada es distinta: la sucesión en el tiempo.",
+    "D": "El rector no ha dado un argumento. Se le atribuye un efecto."
+   }
+  },
+  {
+   "pregunta": "4m-fil-oa4-010",
+   "alternativas": {
+    "A": "No importa si es posible fabricarla, sino qué revela tu respuesta.",
+    "B": "No es un experimento de laboratorio: no toma mediciones.",
+    "D": "El caso provoca razones: obliga a explicar por qué aceptarías o no."
+   }
+  },
+  {
+   "pregunta": "4m-fil-oa5-001",
+   "alternativas": {
+    "A": "Se refiere a la economía, no a decisiones sobre el propio cuerpo.",
+    "C": "Organiza el Estado. No regula la relación entre médica y paciente.",
+    "D": "Describe la virtud entre dos extremos. Aquí importa quién decide."
+   }
+  },
+  {
+   "pregunta": "4m-fil-oa5-002",
+   "alternativas": {
+    "A": "Jonas no evalúa por ganancias, sino por los efectos sobre la vida futura.",
+    "C": "Jonas advierte lo contrario: la naturaleza es vulnerable a la técnica.",
+    "D": "Su aporte es incluir a las generaciones futuras."
+   }
+  },
+  {
+   "pregunta": "4m-fil-oa5-003",
+   "alternativas": {
+    "A": "Es tan vaga que ningún hecho podría mostrar que es falsa.",
+    "B": "Tiene una excusa para cada fracaso: nunca podría fallar.",
+    "C": "«A veces» calza con cualquier persona y no permite refutarla."
+   }
+  },
+  {
+   "pregunta": "4m-fil-oa5-004",
+   "alternativas": {
+    "B": "Mantenerla contra la evidencia iría contra el método científico.",
+    "C": "Que un saber sea provisional no lo iguala a una opinión sin pruebas.",
+    "D": "Para Popper, las teorías se aceptan de manera provisional."
+   }
+  },
+  {
+   "pregunta": "4m-fil-oa5-005",
+   "alternativas": {
+    "A": "Hobbes acentúa la necesidad de un poder fuerte que evite la guerra de todos contra todos.",
+    "B": "Popper se estudia aquí por su criterio para reconocer teorías científicas.",
+    "D": "Haraway reflexiona sobre la relación entre seres humanos y máquinas."
+   }
+  },
+  {
+   "pregunta": "4m-fil-oa5-006",
+   "alternativas": {
+    "A": "La división de poderes busca proteger sus libertades, no impedir que voten.",
+    "C": "Las diferencias de opinión son parte de la democracia.",
+    "D": "Las leyes cambian mediante el poder que las elabora."
+   }
+  },
+  {
+   "pregunta": "4m-fil-oa5-007",
+   "alternativas": {
+    "A": "Si el daño es irreversible, esperar a probarlo puede ser demasiado tarde.",
+    "C": "El principio se aplica a riesgos graves con indicios serios, no a todo.",
+    "D": "La empresa tiene interés en venderlo. La decisión debe cuidar a la comunidad."
+   }
+  },
+  {
+   "pregunta": "4m-fil-oa5-008",
+   "alternativas": {
+    "A": "Pregunta por el conocimiento: es epistemológica.",
+    "B": "Pregunta por lo correcto: es ética.",
+    "D": "Es un dato que se puede contar, no una pregunta filosófica."
+   }
+  },
+  {
+   "pregunta": "4m-fil-oa5-009",
+   "alternativas": {
+    "A": "Es un asunto técnico, no filosófico.",
+    "B": "Es una decisión de consumo. No examina qué es ser libre.",
+    "D": "La aplicación aprovecha justamente que los gustos son distintos."
+   }
+  },
+  {
+   "pregunta": "4m-fil-oa5-010",
+   "alternativas": {
+    "A": "Pregunta por la validez de un conocimiento: es epistemología.",
+    "B": "Pregunta qué es algo: corresponde a la ontología o a la ética.",
+    "D": "Es una pregunta técnica. La estética reflexiona sobre el arte y lo bello."
+   }
+  },
+  {
+   "pregunta": "fil-4m-oa1-p1",
+   "alternativas": {
+    "b": "Si hubiera predominado la mirada ética, habrían evaluado el efecto en la privacidad.",
+    "c": "No hubo diálogo con otras miradas: solo se buscó rapidez."
+   }
+  },
+  {
+   "pregunta": "fil-4m-oa1-p2",
+   "alternativas": {
+    "b": "La filosofía sí aborda problemas actuales, como la inteligencia artificial.",
+    "c": "Formular argumentos es una de sus tareas centrales."
+   }
+  },
+  {
+   "pregunta": "fil-4m-oa1-c1",
+   "alternativas": {
+    "b": "La filosofía no prohíbe herramientas: examina cómo y para qué se usan.",
+    "c": "Programar y filosofar son tareas distintas. Una no reemplaza a la otra."
+   }
+  },
+  {
+   "pregunta": "fil-4m-oa1-c2",
+   "alternativas": {
+    "b": "El diálogo ayuda a revisar las propias ideas. Rechazarlo empobrece el criterio.",
+    "c": "Repetir sin comprender es lo contrario de pensar por cuenta propia."
+   }
+  },
+  {
+   "pregunta": "fil-4m-oa1-c3",
+   "alternativas": {
+    "b": "Tienen métodos distintos, pero colaboran en muchos problemas.",
+    "c": "Ninguna puede hacer el trabajo de la otra."
+   }
+  },
+  {
+   "pregunta": "fil-4m-oa2-p1",
+   "alternativas": {
+    "b": "El utilitarismo se basa precisamente en las consecuencias.",
+    "c": "No prohíbe estas políticas: las apoyaría si aumentan el bienestar."
+   }
+  },
+  {
+   "pregunta": "fil-4m-oa2-p2",
+   "alternativas": {
+    "b": "El velo no impide aprender. Es un ejercicio para elegir reglas imparciales.",
+    "c": "Quien no sabe dónde nacerá no elegiría proteger privilegios de nacimiento."
+   }
+  },
+  {
+   "pregunta": "fil-4m-oa2-c1",
+   "alternativas": {
+    "b": "Aristóteles no la considera algo de nacimiento, sino un hábito que se cultiva.",
+    "c": "Conocer la regla no basta: hay que practicarla."
+   }
+  },
+  {
+   "pregunta": "fil-4m-oa2-c2",
+   "alternativas": {
+    "b": "Hacer excepciones para uno mismo es lo que Kant rechaza.",
+    "c": "Actuar por miedo es actuar por conveniencia, no por deber."
+   }
+  },
+  {
+   "pregunta": "fil-4m-oa2-c3",
+   "alternativas": {
+    "b": "La praxis es acción consciente, no un proceso automático.",
+    "c": "La praxis se refiere a la acción, no a definiciones sueltas."
+   }
+  },
+  {
+   "pregunta": "fil-4m-oa4-p1",
+   "alternativas": {
+    "b": "La respuesta no dice que algo sea bueno por ser antiguo.",
+    "c": "Una tautología es siempre verdadera. Aquí se presenta un caso real en contra."
+   }
+  },
+  {
+   "pregunta": "fil-4m-oa4-p2",
+   "alternativas": {
+    "b": "Comprender bien una idea no obliga a aceptarla.",
+    "c": "Ridiculizar deforma la idea, justo lo que este principio evita."
+   }
+  },
+  {
+   "pregunta": "fil-4m-oa4-c1",
+   "alternativas": {
+    "b": "Repetir más fuerte no agrega ninguna razón.",
+    "c": "Cambiar de tema evita el argumento, no lo refuta."
+   }
+  },
+  {
+   "pregunta": "fil-4m-oa4-c2",
+   "alternativas": {
+    "b": "Su fin es aclarar, no confundir.",
+    "c": "Distinguir sentidos mejora la conclusión. No la elimina."
+   }
+  },
+  {
+   "pregunta": "fil-4m-oa4-c3",
+   "alternativas": {
+    "b": "Un parecido superficial no sostiene la conclusión.",
+    "c": "Omitir diferencias decisivas hace débil la analogía."
+   }
+  },
+  {
+   "pregunta": "fil-4m-oa5-p1",
+   "alternativas": {
+    "b": "Jonas pide mirar los efectos a largo plazo.",
+    "c": "Su aporte es justamente considerar a las generaciones futuras."
+   }
+  },
+  {
+   "pregunta": "fil-4m-oa5-p2",
+   "alternativas": {
+    "b": "La revisión por pares mejora las publicaciones, no las impide.",
+    "c": "Exigir pruebas sirve para no depender de rumores."
+   }
+  },
+  {
+   "pregunta": "fil-4m-oa5-c1",
+   "alternativas": {
+    "b": "El absolutismo concentra el poder en vez de dividirlo.",
+    "c": "La Constitución es la que establece los poderes y sus límites."
+   }
+  },
+  {
+   "pregunta": "fil-4m-oa5-c2",
+   "alternativas": {
+    "b": "Si el daño es irreversible, esperar deja sin solución.",
+    "c": "El principio pide evaluar antes de aprobar."
+   }
+  },
+  {
+   "pregunta": "fil-4m-oa5-c3",
+   "alternativas": {
+    "b": "Los derechos humanos y la ciencia muestran que esas ideas siguen presentes.",
+    "c": "Nacieron en parte en Grecia, pero siguen discutiéndose hoy."
+   }
+  }
+ ],
+ "explicaciones": [
+  {
+   "modulo": 1,
+   "pregunta": "Una ciudad puede instalar cámaras que reconocen rostros para bajar los robos. Explica con tus palabras qué aporta la técnica, qué pregunta agrega la filosofía y cómo lo evaluarían dos enfoques éticos.",
+   "pauta": [
+    "Distingue entre lograr que el sistema funcione y decidir si debe usarse.",
+    "Plantea una pregunta filosófica sobre privacidad, justicia o fines.",
+    "Aplica el utilitarismo comparando beneficios y daños.",
+    "Aplica otro enfoque, como el deber o la virtud, y muestra en qué se diferencia."
+   ]
+  },
+  {
+   "modulo": 2,
+   "pregunta": "Alguien afirma: «Todo avance tecnológico es progreso, así que no hay que ponerle límites». Explica con tus palabras cómo evaluarías ese argumento y qué idea filosófica usarías para responder.",
+   "pauta": [
+    "Reconstruye el argumento e identifica una premisa implícita.",
+    "Da un contraejemplo que cumpla la condición de ser un avance.",
+    "Usa una idea como el principio de responsabilidad o la autonomía.",
+    "Cierra con una conclusión propia y moderada."
+   ]
+  }
+ ]
+}
