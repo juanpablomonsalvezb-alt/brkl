@@ -4,202 +4,469 @@
   "curso": "3.º Medio",
   "asignatura": "Lengua y Literatura",
   "capituloEtiqueta": "OA 6 · Módulo 2 · Comunidades Digitales y Escritura",
-  "fuenteMineduc": "Referencia curricular: manual escolar oficial para enseñanza media superior (Mineduc / SM), guías docentes y temario oficial de exámenes libres. Redacción, análisis y actividades de elaboración propia.",
+  "fuenteMineduc": "Referencia: Lengua y Literatura 3.º medio, Texto del Estudiante (MINEDUC, 2026), unidad 1, págs. 26 y 27; unidad 3, págs. 90 y 91, y unidad 4, págs. 98 a 124, y temario oficial de exámenes libres. Redacción, fragmentos y esquemas propios.",
   "paginas": [
     {
       "numero": 1,
-      "tituloCorto": "Portada de la guía",
-      "subtituloIndice": "Portada",
-      "textoVoz": "Portada de la guía. Planificar, redactar y revisar ensayos breves o comentarios críticos con progresión temática, conectores precisos y registro apropiado..",
+      "tituloCorto": "Que se entienda",
+      "subtituloIndice": "Escribir para alguien",
+      "textoVoz": "En esta guía aprenderás a planificar, redactar y revisar textos claros y bien conectados.",
       "bloques": [
         {
           "tipo": "apertura",
-          "numeroCapitulo": "6",
+          "numeroCapitulo": "2",
           "etiquetaUnidad": "Módulo 2 · Comunidades Digitales y Escritura · OA 6",
-          "titulo": "Producción de Textos Coherentes y Cohesionados"
+          "titulo": "Producción de textos coherentes y cohesionados"
         },
         {
-          "tipo": "parrafo",
-          "texto": "Comunicar con claridad una interpretación literaria o una postura frente a un dilema social requiere dominar la escritura como proceso: planificar antes de escribir, organizar párrafos con cohesión y revisar con ojo crítico."
+          "tipo": "bajada",
+          "texto": "Escribes un mensaje, lo lees al día siguiente y ni tú lo entiendes. Las ideas estaban en tu cabeza, pero no llegaron al papel."
         },
         {
-          "tipo": "parrafo",
-          "texto": "En esta guía trabajarás herramientas concretas para pasar de ideas sueltas a un texto claro, convincente y bien editado."
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Un texto tiene propósito y destinatario",
+            "Las ideas necesitan razones"
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Planificar un texto",
+            "Construir párrafos con unidad",
+            "Conectar ideas con precisión",
+            "Revisar y citar"
+          ]
         },
         {
           "tipo": "recuadro",
-          "titulo": "Meta de aprendizaje",
+          "titulo": "Escribir es un proceso",
           "parrafos": [
-            "Estructurarás textos analíticos con introducción, desarrollo argumentado y conclusión, empleando mecanismos de cohesión y citas adecuadas."
+            "**Planificar, redactar y revisar.** Puedes volver a una etapa cuantas veces lo necesites."
           ]
         }
       ]
     },
     {
       "numero": 2,
-      "tituloCorto": "Coherencia y cohesión textual",
-      "subtituloIndice": "Concepto",
-      "textoVoz": "Coherencia y cohesión textual. Módulo 2 · Comunidades Digitales y Escritura.",
+      "tituloCorto": "Planificar",
+      "subtituloIndice": "Decidir antes de redactar",
+      "textoVoz": "Un plan breve evita que el texto se pierda.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Coherencia y cohesión textual"
-        },
-        {
-          "tipo": "parrafo",
-          "texto": "La coherencia asegura que todas las ideas respondan a un propósito común sin contradecirse y avancen lógicamente (progresión temática). La cohesión entrega las piezas lingüísticas que enlazan oraciones y párrafos: conectores, pronombres y sinónimos que evitan repeticiones torpes."
-        },
-        {
-          "tipo": "subtitulo_h3",
-          "texto": "Mecanismos esenciales de cohesión"
+          "texto": "Cinco decisiones"
         },
         {
           "tipo": "tabla",
           "columnas": [
-            "Mecanismo",
-            "Función",
+            "Decisión",
             "Ejemplo"
           ],
           "filas": [
             [
-              "Correferencia",
-              "Retoma un referente sin repetir la misma palabra",
-              "La autora plantea... Ella sostiene... Su ensayo demuestra..."
+              "Propósito",
+              "Convencer"
             ],
             [
-              "Conectores causales",
-              "Explican motivos o causas",
-              "Debido a que, puesto que, dado que"
+              "Destinatario",
+              "Directora del colegio"
             ],
             [
-              "Conectores concesivos",
-              "Reconocen una objeción sin perder la tesis",
-              "Aunque, si bien, a pesar de que"
+              "Tesis",
+              "Necesitamos bicicleteros"
             ],
             [
-              "Conectores conclusivos",
-              "Sintetizan el cierre argumentativo",
-              "Por consiguiente, en síntesis, en definitiva"
+              "Razones",
+              "Seguridad y espacio"
+            ],
+            [
+              "Género",
+              "Carta formal"
             ]
           ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Caso 1 · Cambia el lector, cambia el texto",
+          "enunciado": "A un amigo: «Ya no hay dónde dejar la bici».",
+          "pasos": [
+            "A la directora: «Solicitamos instalar bicicleteros, pues 60 estudiantes no tienen dónde dejar sus bicicletas».",
+            "La idea se conserva.",
+            "El segundo texto agrega **petición, razón y dato**."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Hay que seguir el plan sin cambios?",
+          "respuesta": "No. Al escribir puedes descubrir una mejor idea. Ajusta el plan y revisa que todo siga conectado."
         }
       ]
     },
     {
       "numero": 3,
-      "tituloCorto": "Ejemplo guiado: planificar y mejorar un párrafo",
-      "subtituloIndice": "Ejemplo",
-      "textoVoz": "Ejemplo guiado: planificar y mejorar un párrafo. Módulo 2 · Comunidades Digitales y Escritura.",
+      "tituloCorto": "Coherencia",
+      "subtituloIndice": "Un tema que avanza",
+      "textoVoz": "Un texto es coherente cuando sus partes trabajan para un mismo propósito.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Ejemplo guiado: planificar y mejorar un párrafo"
+          "texto": "Probar la unidad"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Después de cada párrafo, pregúntate: **¿qué aporta a mi tesis?** Si no puedes responder, quizás sobra o necesita otro lugar."
         },
         {
           "tipo": "ejemplo",
-          "kicker": "De borrador desordenado a párrafo cohesionado",
-          "enunciado": "Borrador inicial: 'Las áreas verdes son buenas. Hacen bajar el calor. También la gente camina más. Las ciudades deben poner árboles.'",
+          "kicker": "Caso 2 · La oración intrusa",
+          "enunciado": "«Leer en familia crea momentos compartidos.»",
           "pasos": [
-            "Paso 1: Define la oración guía con tesis clara (Las áreas verdes urbanas cumplen un rol climático y sanitario clave).",
-            "Paso 2: Conecta causas y beneficios con marcadores precisos ('Por una parte, reducen las islas de calor; por otra, incentivan la caminata cotidiana').",
-            "Paso 3: Agrega cierre propositivo ('En consecuencia, invertir en arbolado público constituye una prioridad de salud urbana').",
-            "Conclusión: El texto gana fluidez, precisión léxica y fuerza persuasiva sin perder claridad."
+            "«También amplía el vocabulario de los niños.»",
+            "«Las bibliotecas tienen ventanas grandes.»",
+            "La tercera es posible, pero **no desarrolla** los beneficios de leer en familia."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Progresión"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Mantener el tema no significa repetir. Cada oración retoma algo conocido y agrega algo nuevo."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Caso 3 · Avanzar",
+          "enunciado": "«El curso creó un **huerto**. **Allí** cultivó lechugas. **Las verduras** se donaron a una olla común.»",
+          "pasos": [
+            "«Allí» retoma el huerto; «las verduras», las lechugas.",
+            "Cada oración se apoya en la anterior y **suma información**."
           ]
         }
       ]
     },
     {
       "numero": 4,
-      "tituloCorto": "Ciclo de escritura y revisión",
-      "subtituloIndice": "Concepto",
-      "textoVoz": "Ciclo de escritura y revisión. Módulo 2 · Comunidades Digitales y Escritura.",
+      "tituloCorto": "Cohesión y correferencia",
+      "subtituloIndice": "Hilos que unen",
+      "textoVoz": "La cohesión se ve en las palabras que conectan las oraciones.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Ciclo de escritura y revisión"
+          "texto": "Formas de retomar"
         },
         {
-          "tipo": "figura",
-          "figura": {
-            "tipo": "barras_comparacion",
-            "rotulo": "Distribución recomendada del tiempo al escribir un ensayo breve (escala 10)",
-            "pie": "Representación proporcional en escala de 10 unidades.",
-            "totalPartes": 10,
-            "barras": [
-              {
-                "etiqueta": "Planificación y esquema",
-                "pintadas": 3,
-                "color": "primario"
-              },
-              {
-                "etiqueta": "Redacción del borrador",
-                "pintadas": 4,
-                "color": "naranja"
-              },
-              {
-                "etiqueta": "Revisión y edición final",
-                "pintadas": 3,
-                "color": "primario"
-              }
+          "tipo": "tabla",
+          "columnas": [
+            "Recurso",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              "Pronombre",
+              "Llamé a Inés y **la** invité"
+            ],
+            [
+              "Sinónimo",
+              "El perro ladró. **El animal** tenía frío"
+            ],
+            [
+              "Expresión resumen",
+              "Llovió y se cortó la luz. **Estos problemas**…"
+            ],
+            [
+              "Elipsis",
+              "Marta llegó y (ella) se sentó"
             ]
-          }
+          ]
         },
         {
-          "tipo": "alerta",
-          "titulo": "Regla de oro al revisar",
-          "parrafos": [
-            "Lee tu texto en voz alta: donde te falta aire suele faltar un punto seguido; donde tropieza el sentido suele faltar un conector preciso."
+          "tipo": "ejemplo",
+          "kicker": "Caso 4 · Quitar repeticiones",
+          "enunciado": "«La escritora publicó un libro. La escritora presentó el libro en la feria.»",
+          "pasos": [
+            "«La escritora publicó un libro y **lo** presentó en la feria.»",
+            "El pronombre evita repetir."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Caso 5 · Una referencia dudosa",
+          "enunciado": "«Pedro le contó a Juan que había ganado.»",
+          "pasos": [
+            "¿Quién ganó?",
+            "«Pedro le contó a Juan: “Ganaste”.»",
+            "A veces, **repetir o aclarar** es mejor que usar un pronombre."
           ]
         }
       ]
     },
     {
       "numero": 5,
-      "tituloCorto": "Práctica de producción textual",
-      "subtituloIndice": "Practica",
-      "textoVoz": "Práctica de producción textual. Módulo 2 · Comunidades Digitales y Escritura.",
+      "tituloCorto": "Conectores precisos",
+      "subtituloIndice": "Mostrar la relación",
+      "textoVoz": "El conector indica al lector cómo se relacionan dos ideas.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Práctica de producción textual"
+          "texto": "Elegir según la relación"
         },
         {
-          "tipo": "subtitulo_h3",
-          "texto": "Edita y fortalece textos"
+          "tipo": "tabla",
+          "columnas": [
+            "Relación",
+            "Conectores"
+          ],
+          "filas": [
+            [
+              "Agregar",
+              "además, también"
+            ],
+            [
+              "Oponer",
+              "sin embargo, en cambio"
+            ],
+            [
+              "Conceder",
+              "aunque, si bien"
+            ],
+            [
+              "Causa",
+              "porque, ya que"
+            ],
+            [
+              "Consecuencia",
+              "por lo tanto, así que"
+            ],
+            [
+              "Ejemplo",
+              "por ejemplo"
+            ],
+            [
+              "Cierre",
+              "en síntesis, en definitiva"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Caso 6 · Un conector cambia todo",
+          "enunciado": "«Es joven, **por lo tanto**, sabe mucho.»",
+          "pasos": [
+            "«Es joven; **sin embargo**, sabe mucho.»",
+            "El primero afirma que sabe debido a su edad.",
+            "El segundo indica que **contradice lo esperado**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "No llenes el texto de conectores",
+          "parrafos": [
+            "Úsalos cuando ayudan. Dos ideas claras pueden conectarse con un punto."
+          ]
         },
         {
           "tipo": "pausa_reflexiva",
-          "pregunta": "Desafío 1: Une estas dos ideas con un conector concesivo adecuado: 'La inteligencia artificial agiliza búsquedas' / 'No reemplaza el criterio humano para verificar fuentes'.",
-          "respuesta": "Orientación: Prueba iniciar con 'Si bien...' o 'Aunque...'."
-        },
-        {
-          "tipo": "pausa_reflexiva",
-          "pregunta": "Desafío 2: Propón un esquema de tres párrafos (introducción, desarrollo y cierre) para defender la importancia de los clubes de lectura juveniles.",
-          "respuesta": "Orientación: Anota una sola idea central por párrafo."
+          "pregunta": "¿Cuál es la diferencia entre «porque» y «por lo tanto»?",
+          "respuesta": "«Porque» presenta la causa. «Por lo tanto» presenta la consecuencia."
         }
       ]
     },
     {
       "numero": 6,
-      "tituloCorto": "Cierre y vocabulario clave",
-      "subtituloIndice": "Cierre",
-      "textoVoz": "Cierre y vocabulario clave. Módulo 2 · Comunidades Digitales y Escritura.",
+      "tituloCorto": "El párrafo",
+      "subtituloIndice": "Una idea bien desarrollada",
+      "textoVoz": "Un párrafo argumentativo presenta una idea, la explica y la respalda.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Cierre y vocabulario clave"
+          "texto": "Una estructura posible"
         },
         {
-          "tipo": "subtitulo_h3",
-          "texto": "Conceptos clave"
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Párrafo argumentativo",
+            "pie": "El orden puede variar, siempre que el lector pueda seguirlo.",
+            "nodos": [
+              {
+                "titulo": "Idea",
+                "detalle": "Reparar reduce la basura"
+              },
+              {
+                "titulo": "Explicación",
+                "detalle": "Los objetos se usan por más tiempo"
+              },
+              {
+                "titulo": "Respaldo",
+                "detalle": "El taller arregló 34 aparatos en un mes"
+              },
+              {
+                "titulo": "Cierre",
+                "detalle": "Por eso conviene mantenerlo"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "El párrafo completo"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "*Reparar objetos reduce la basura, porque permite usarlos por más tiempo. En un mes, el taller del barrio arregló 34 aparatos que iban a desecharse. Por eso, conviene mantenerlo abierto.*"
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Qué pasa si quitas el respaldo?",
+          "respuesta": "El párrafo sigue siendo comprensible, pero pierde fuerza: solo quedaría una afirmación."
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Voces y citas",
+      "subtituloIndice": "Registro, personajes y fuentes",
+      "textoVoz": "Un escritor elige qué voz usar y reconoce las ideas ajenas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "El habla también caracteriza"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Juan Radrigán usa un habla popular en *Cuestión de ubicación*. No es descuido: muestra el mundo de una familia pobre que prioriza un televisor mientras faltan cosas esenciales. En tu ensayo, en cambio, conviene un registro formal."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Citar"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Forma",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              "Textual",
+              "Según Rojas (2023), «reparar es cuidar»"
+            ],
+            [
+              "Paráfrasis",
+              "Rojas (2023) relaciona la reparación con el cuidado"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Caso 7 · ¿Es plagio?",
+          "enunciado": "Tomas una idea de un artículo y cambias tres palabras.",
+          "pasos": [
+            "No indicas quién la escribió.",
+            "Sigue siendo una idea ajena.",
+            "Debes **reelaborarla y citar** al autor."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Una cita se explica sola?",
+          "respuesta": "No. Después de incluirla, explica cómo apoya tu idea."
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Revisar",
+      "subtituloIndice": "Leer como otra persona",
+      "textoVoz": "Revisar es mejorar las ideas y, después, corregir los detalles.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "De lo grande a lo pequeño"
         },
         {
           "tipo": "lista_numerada",
           "items": [
-            "Progresión temática: avance ordenado que combina información conocida con aportes nuevos.",
-            "Correferencia: sustitución léxica o pronominal que evita repeticiones innecesarias.",
-            "Registro formal: selección vocabular precisa y sintaxis cuidada acorde a contextos académicos.",
-            "Reescritura: mejora profunda de estructura y claridad tras revisar el borrador."
+            "**Propósito:** ¿se entiende qué quiero lograr?",
+            "**Orden:** ¿cada párrafo cumple una función?",
+            "**Conexión:** ¿los conectores son precisos?",
+            "**Claridad:** ¿hay frases largas o ambiguas?",
+            "**Normas:** ¿revisé puntuación y ortografía?"
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Caso 8 · Dos versiones",
+          "enunciado": "Borrador: «Se hicieron cosas para que mejorara lo del patio».",
+          "pasos": [
+            "Pregunta: ¿quién?, ¿qué cosas?",
+            "Revisión: «El centro de estudiantes instaló tres bancas y pintó el patio».",
+            "Los **verbos y datos concretos** aclaran."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Lee en voz alta. Si te falta el aire, quizás la oración es muy larga. Si te confundes, el lector también se confundirá."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué no comenzar por las tildes?",
+          "respuesta": "Porque puedes eliminar o cambiar ese párrafo. Primero conviene asegurar las ideas y su orden."
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Errores frecuentes y síntesis",
+      "subtituloIndice": "Lo esencial antes de practicar",
+      "textoVoz": "Revisa las confusiones comunes y las ideas que debes dominar.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Confusiones comunes"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Error",
+            "Corrección"
+          ],
+          "filas": [
+            [
+              "Coherencia y cohesión son lo mismo",
+              "Una mira las ideas; la otra, sus conexiones"
+            ],
+            [
+              "Más conectores, mejor texto",
+              "Deben ser necesarios y precisos"
+            ],
+            [
+              "Escribir difícil es escribir bien",
+              "La claridad ayuda al lector"
+            ],
+            [
+              "Revisar es solo corregir tildes",
+              "También se ordenan ideas"
+            ],
+            [
+              "Cambiar palabras evita el plagio",
+              "Hay que citar la fuente"
+            ]
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Cinco ideas para recordar"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Planifica propósito, lector y tesis.",
+            "Cada párrafo desarrolla una idea.",
+            "Retoma referentes sin ambigüedad.",
+            "Elige conectores según la relación.",
+            "Revisa primero el sentido y luego la forma."
           ]
         }
       ]
