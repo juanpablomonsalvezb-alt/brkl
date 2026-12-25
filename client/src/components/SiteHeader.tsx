@@ -43,6 +43,7 @@ const NAV_GROUPS_ES: NavGroup[] = [
     titulo: "Admisión y Ayuda",
     items: [
       { label: "Valores y Admisión 2027", href: "/admision#inscripcion" },
+      { label: "El plan de tu hijo", href: "/plan" },
       { label: "Preguntas Frecuentes", href: "/preguntas-frecuentes" },
       { label: "Consultas", href: "/#consultas" },
     ],
