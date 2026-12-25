@@ -205,6 +205,7 @@ async function armarPruebaModulo(client: Lector, grupo: Parameters<typeof pregun
           FROM universal_lessons ul JOIN question_versions q ON q.item_id = ul.knowledge_item_id
           WHERE ul.oa_id IN (${grupo.map(() => "?").join(", ")}) AND q.bank = 'evaluacion' AND q.status = 'aprobada'
             AND json_type(q.options_json) = 'array'
+            AND NOT EXISTS (SELECT 1 FROM question_voids v WHERE v.question_version_id = q.id)
             AND NOT EXISTS (SELECT 1 FROM evaluation_version_questions e WHERE e.item_id = q.item_id)
           ORDER BY q.id`,
     args: grupo.map((l) => l.oaId),

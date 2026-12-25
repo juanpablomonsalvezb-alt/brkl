@@ -193,6 +193,11 @@ async function main() {
   assert.ok(una.ok && una.pct === Math.floor(((nuevas.length - 1) / nuevas.length) * 100), JSON.stringify(una));
   assert.deepEqual(una.ok && una.temasPorRepasar, [l1.titulo]);
 
+  // 11. Una pregunta anulada sale de la prueba aunque su estado siga en «aprobada».
+  await client.execute("INSERT INTO question_voids (id, question_version_id, reason, requested_by, approved_by, at) VALUES ('v-res', 'res-1', 'clave errada', 'adm', 'est', 1)");
+  const sinAnulada = (await pedirPrueba("est", 1)).json.preguntas as { id: string; oaId: string }[];
+  assert.deepEqual(sinAnulada.filter((p) => p.oaId === l1.oaId).map((p) => p.id), ["res-2", "res-3"]);
+
   server.close();
   console.log(`candado-modulos: ok (${grupos.length} módulos, ${total} preguntas en el primero)`);
 }
