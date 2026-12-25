@@ -54,7 +54,10 @@ import { obtenerLibroMineducParaOa } from "@/data/libros-mineduc/registroMineduc
 
 const VisorLibro = lazy(() => import("@/components/vortice/VisorLibro"));
 import "./vortice.css";
-import { mezclarAlternativas, preguntasPruebaModulo } from "@shared/pruebaModulo";
+import {
+  agruparPorModulo, mezclarAlternativas, preguntasPruebaModulo, UMBRAL_PRUEBA_MODULO,
+  type EstadoModulos, type ResultadoPruebaModulo,
+} from "@shared/pruebaModulo";
 import "./aula-limpia.css";
 
 interface ProgresoLeccionDTO extends GuardarProgresoLeccionInput {
@@ -242,6 +245,8 @@ export default function VorticeAula() {
       if (!res.ok) throw new Error("Error cargando Aula Universal");
       return res.json();
     },
+    // Igual que el estado de los módulos: un módulo recién abierto necesita su contenido.
+    staleTime: 30_000,
     retry: false,
   });
 
@@ -319,17 +324,17 @@ export default function VorticeAula() {
   // Cambia el orden de las alternativas en cada visita y en cada intento de la prueba final.
   const [semilla, setSemilla] = useState(() => String(Math.random()));
   const [respPruebaMod, setRespPruebaMod] = useState<Record<string, string>>({});
-  const [resPruebaMod, setResPruebaMod] = useState<{ pct: number; aprobado: boolean } | null>(null);
-  const modulosEstadoQuery = useQuery<{ modulosAprobados: Record<string, number> }>({
+  const [resPruebaMod, setResPruebaMod] = useState<ResultadoPruebaModulo | null>(null);
+  const modulosEstadoQuery = useQuery<EstadoModulos>({
     queryKey: ["/api/vortice/aula/modulos-estado"],
     queryFn: async () => {
       const res = await fetch("/api/vortice/aula/modulos-estado", { credentials: "include" });
-      if (!res.ok) return { modulosAprobados: {} };
+      if (!res.ok) throw new Error("No pudimos cargar el estado de tus módulos.");
       return res.json();
     },
     staleTime: 30_000,
   });
-  const modulosAprobados = modulosEstadoQuery.data?.modulosAprobados ?? {};
+  const umbralPrueba = modulosEstadoQuery.data?.umbral ?? UMBRAL_PRUEBA_MODULO.regular;
   const hidratacionRef = useRef<string | null>(null);
 
   useEffect(() => {
@@ -454,22 +459,11 @@ export default function VorticeAula() {
   };
 
   const claveModulo = (idxMod: number) => `${asignaturaActiva?.levelSubjectId ?? "default"}::m${idxMod + 1}`;
-  const estaModuloDesbloqueado = (idxMod: number): boolean => {
-    if (idxMod === 0) return true; // Módulo 1 siempre abierto
-    const pctAnterior = modulosAprobados[claveModulo(idxMod - 1)] ?? 0;
-    return pctAnterior >= 70;
-  };
+  const estadoModulo = (idxMod: number) => modulosEstadoQuery.data?.modulos[claveModulo(idxMod)];
+  // El servidor decide; el Módulo 1 siempre está abierto.
+  const estaModuloDesbloqueado = (idxMod: number): boolean => idxMod === 0 || !!estadoModulo(idxMod)?.abierto;
 
-  const leccionesAgrupadas = useMemo(() => {
-    const mapa = new Map<string, LeccionUniversalPiloto[]>();
-    for (const l of lecciones) {
-      const clave = l.modulo || "Módulo 1";
-      const arr = mapa.get(clave) ?? [];
-      arr.push(l);
-      mapa.set(clave, arr);
-    }
-    return Array.from(mapa.entries());
-  }, [lecciones]);
+  const leccionesAgrupadas = useMemo(() => agruparPorModulo(lecciones), [lecciones]);
 
   const indiceModuloDeLeccion = useMemo(() => {
     if (!leccion) return 0;
@@ -546,6 +540,7 @@ export default function VorticeAula() {
   function abrirPruebaModulo(indice: number) {
     setAvisoBloqueo(null);
     setActividadesModuloIdx(null);
+    setErrorAccion(null);
     setRespPruebaMod({});
     setResPruebaMod(null);
     setSemilla(String(Math.random()));
@@ -561,21 +556,18 @@ export default function VorticeAula() {
         credentials: "include",
         body: JSON.stringify(payload),
       });
-      if (!res.ok) throw new Error("No pudimos evaluar la prueba final del módulo.");
-      return res.json() as Promise<{
-        pct: number;
-        aprobado: boolean;
-        modulosAprobados: Record<string, number>;
-      }>;
+      if (!res.ok) throw new Error((await res.json().catch(() => null))?.message ?? "No pudimos evaluar la prueba final del módulo.");
+      return res.json() as Promise<ResultadoPruebaModulo>;
     },
-    onSuccess: (data) => {
+    onSuccess: async (data) => {
       setErrorAccion(null);
-      setResPruebaMod({ pct: data.pct, aprobado: data.aprobado });
-      queryClient.setQueryData(["/api/vortice/aula/modulos-estado"], {
-        modulosAprobados: data.modulosAprobados,
-      });
+      setResPruebaMod(data);
+      // Primero llega el contenido del módulo que se abre y después (onSettled) se quita su candado.
+      if (data.aprobado) await queryClient.invalidateQueries({ queryKey: ["/api/vortice/aula/piloto"] });
     },
     onError: (err) => setErrorAccion((err as Error).message),
+    // También tras un error: si la respuesta se perdió, el intento igual quedó registrado.
+    onSettled: () => queryClient.invalidateQueries({ queryKey: ["/api/vortice/aula/modulos-estado"] }),
   });
 
   const evaluarPruebaModulo = (idxMod: number) => {
@@ -910,7 +902,7 @@ export default function VorticeAula() {
               <p className="vx-aula-sidebar-label">Módulos y contenidos</p>
               {leccionesAgrupadas.map(([nombreModulo, items], idxMod) => {
                 const desbloqueado = estaModuloDesbloqueado(idxMod);
-                const pctAprobado = modulosAprobados[claveModulo(idxMod)] ?? 0;
+                const estadoMod = estadoModulo(idxMod);
                 return (
                   <div key={nombreModulo} className="vx-aula-grupo" style={{ opacity: desbloqueado ? 1 : 0.72 }}>
                     <div
@@ -926,7 +918,7 @@ export default function VorticeAula() {
                         {/^m[oó]dulo\s+\d+/i.test(nombreModulo) ? nombreModulo : `Módulo ${idxMod + 1} · ${nombreModulo}`}
                       </span>
                       <span style={{ fontSize: 10.5, fontWeight: 700, color: desbloqueado ? "#235446" : "#687471" }}>
-                        {pctAprobado >= 70 ? `${pctAprobado}%` : desbloqueado ? "Abierto" : "Bloqueado"}
+                        {estadoMod?.aprobado ? `${estadoMod.pct}%` : desbloqueado ? "Abierto" : "Bloqueado"}
                       </span>
                     </div>
                     {items.map((item, idxItem) => {
@@ -940,7 +932,7 @@ export default function VorticeAula() {
                           onClick={() => {
                             if (!desbloqueado) {
                               setAvisoBloqueo(
-                                `El Módulo ${idxMod + 1} está bloqueado. Aprueba la prueba final del Módulo ${idxMod} con 70 % o más para desbloquearlo.`,
+                                `El Módulo ${idxMod + 1} está bloqueado. Aprueba la prueba final del Módulo ${idxMod} con ${umbralPrueba} % o más para desbloquearlo.`,
                               );
                               return;
                             }
@@ -994,7 +986,7 @@ export default function VorticeAula() {
                           cursor: "pointer",
                         }}
                       >
-                        Prueba final Módulo {idxMod + 1} (≥ 70 %)
+                        Prueba final Módulo {idxMod + 1} (≥ {umbralPrueba} %)
                       </button>
                     )}
                   </div>
@@ -1037,15 +1029,25 @@ export default function VorticeAula() {
                 const grupo = leccionesAgrupadas[pruebaModuloIdx];
                 const items = grupo?.[1] ?? [];
                 const preguntas = preguntasPruebaModulo(items);
+                const haySiguiente = pruebaModuloIdx + 1 < leccionesAgrupadas.length;
+                const yaRendida = !resPruebaMod && !evaluarPruebaModuloMutation.isPending && !!estadoModulo(pruebaModuloIdx)?.rendidaHoy;
                 return (
                   <div className="vx-aula-card">
-                    <p className="vx-aula-kicker">Evaluación de cierre · Requiere 70 % o más</p>
+                    <p className="vx-aula-kicker">Evaluación de cierre · Requiere {umbralPrueba} % o más · Un intento por día</p>
                     <h1 className="vx-aula-h1">Prueba final · Módulo {pruebaModuloIdx + 1}</h1>
                     <p className="vx-aula-objetivo" style={{ marginBottom: 20 }}>
-                      Aprueba esta evaluación integradora con un <strong>70 % o más</strong> para desbloquear el Módulo {pruebaModuloIdx + 2}.
+                      Aprueba esta evaluación integradora con un <strong>{umbralPrueba} % o más</strong>
+                      {haySiguiente ? ` para desbloquear el Módulo ${pruebaModuloIdx + 2}.` : " para cerrar la asignatura."}
                     </p>
                     {asignaturaActiva && <ExplicaModulo key={pruebaModuloIdx} levelSubjectId={asignaturaActiva.levelSubjectId} modulo={pruebaModuloIdx + 1} />}
-                    {preguntas.map((ej, idx) => (
+                    {yaRendida && (
+                      <p role="status" className="vx-aula-objetivo">
+                        Ya rendiste esta prueba hoy. {estadoModulo(pruebaModuloIdx)?.aprobado
+                          ? "El módulo está aprobado."
+                          : "Repasa los contenidos y vuelve a rendirla mañana."}
+                      </p>
+                    )}
+                    {!yaRendida && preguntas.map((ej, idx) => (
                       <div key={ej.id} style={{ marginBottom: 18, paddingBottom: 14, borderBottom: "1px solid #F1ECE3" }}>
                         <p style={{ fontSize: 12, fontWeight: 700, color: "#B8531E", marginBottom: 4 }}>{ej.tema}</p>
                         <p style={{ fontWeight: 600, fontSize: 15, marginBottom: 10 }}>
@@ -1056,6 +1058,7 @@ export default function VorticeAula() {
                             key={alt.id}
                             type="button"
                             className={`vx-aula-opcion ${respPruebaMod[ej.id] === alt.id ? "elegida" : ""}`}
+                            disabled={!!resPruebaMod}
                             onClick={() => setRespPruebaMod((prev) => ({ ...prev, [ej.id]: alt.id }))}
                           >
                             <strong style={{ color: "var(--vx-primary, #235446)" }}>{"ABCD"[i]}.</strong>
@@ -1078,25 +1081,32 @@ export default function VorticeAula() {
                         <strong>
                           Resultado: {resPruebaMod.pct} % ·{" "}
                           {resPruebaMod.aprobado
-                            ? `Módulo ${pruebaModuloIdx + 1} aprobado. Ya desbloqueaste el Módulo ${pruebaModuloIdx + 2}.`
-                            : "Aún no alcanzas el 70 %. Repasa los contenidos del módulo e inténtalo nuevamente."}
+                            ? `Módulo ${pruebaModuloIdx + 1} aprobado.${haySiguiente ? ` Ya desbloqueaste el Módulo ${pruebaModuloIdx + 2}.` : ""}`
+                            : `Aún no alcanzas el ${resPruebaMod.umbral} %. Repasa y vuelve a rendirla mañana.`}
                         </strong>
+                        {resPruebaMod.temasPorRepasar.length > 0 && (
+                          <p style={{ margin: "8px 0 0" }}>Para repasar: {resPruebaMod.temasPorRepasar.join(" · ")}</p>
+                        )}
                       </div>
                     )}
+
+                    {errorAccion && <p role="alert" className="vx-aula-objetivo" style={{ color: "#B8531E" }}>{errorAccion}</p>}
 
                     <div className="vx-aula-footer-nav">
                       <button type="button" className="vx-aula-btn-suave" onClick={() => setPruebaModuloIdx(null)}>
                         <ArrowLeft size={15} />
                         Volver al contenido
                       </button>
-                      <button
-                        type="button"
-                        className="vx-aula-btn-primario"
-                        disabled={Object.keys(respPruebaMod).length < preguntas.length}
-                        onClick={() => evaluarPruebaModulo(pruebaModuloIdx)}
-                      >
-                        Enviar prueba final
-                      </button>
+                      {!yaRendida && !resPruebaMod && (
+                        <button
+                          type="button"
+                          className="vx-aula-btn-primario"
+                          disabled={Object.keys(respPruebaMod).length < preguntas.length || evaluarPruebaModuloMutation.isPending}
+                          onClick={() => evaluarPruebaModulo(pruebaModuloIdx)}
+                        >
+                          Enviar prueba final
+                        </button>
+                      )}
                     </div>
                   </div>
                 );
@@ -1106,7 +1116,7 @@ export default function VorticeAula() {
                 <Lock size={40} style={{ color: "#B8531E", margin: "0 auto" }} />
                 <h3>Módulo {indiceModuloDeLeccion + 1} bloqueado</h3>
                 <p>
-                  Para abrir <strong>{leccion.titulo}</strong>, primero debes aprobar con un <strong>70 % o más</strong> la prueba final del Módulo {indiceModuloDeLeccion}.
+                  Para abrir <strong>{leccion.titulo}</strong>, primero debes aprobar con un <strong>{umbralPrueba} % o más</strong> la prueba final del Módulo {indiceModuloDeLeccion}.
                 </p>
                 <button
                   type="button"

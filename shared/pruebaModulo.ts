@@ -1,6 +1,42 @@
 // Prueba final de módulo y orden de alternativas. Lo usan el aula (qué se muestra) y el servidor (qué se corrige).
 import type { LeccionUniversalPublica } from "./aulaUniversal";
 
+/** Porcentaje de aprobación según el perfil de evaluación. */
+export const UMBRAL_PRUEBA_MODULO = { regular: 70, neurodivergente: 50 } as const;
+
+export interface EstadoModulo { abierto: boolean; aprobado: boolean; pct: number; rendidaHoy: boolean }
+/** Clave de `modulos`: `<asignatura>::m<número>`, según el orden actual del curso. */
+export interface EstadoModulos { umbral: number; modulos: Record<string, EstadoModulo> }
+export interface ResultadoPruebaModulo { pct: number; umbral: number; aprobado: boolean; temasPorRepasar: string[] }
+
+/** Módulos por nombre, en orden de aparición. El Aula y el servidor deben agrupar igual. */
+export function agruparPorModulo<T extends { modulo: string }>(lecciones: readonly T[]): [string, T[]][] {
+  const grupos = new Map<string, T[]>();
+  for (const l of lecciones) {
+    const clave = l.modulo || "Módulo 1";
+    grupos.set(clave, [...(grupos.get(clave) ?? []), l]);
+  }
+  return [...grupos];
+}
+
+/**
+ * Lección de un módulo cerrado: conserva lo que muestra el índice (y el vocabulario, que usan los juegos
+ * de otros módulos) y vacía el contenido, las preguntas y los enlaces.
+ */
+export function ocultarContenido(l: LeccionUniversalPublica): LeccionUniversalPublica {
+  const vacia = { id: "", enunciado: "", alternativas: [] };
+  return {
+    ...l,
+    microTramos: [],
+    ejemploResuelto: { titulo: "", pasos: [], errorFrecuente: "" },
+    puertas: Object.fromEntries(Object.entries(l.puertas).map(([k, p]) => [k, { ...p, transcripcion: "", mediaUrl: null, videos: undefined }])) as LeccionUniversalPublica["puertas"],
+    apoyos: { mapaMental: [], infografiaResumen: [], tarjetas: [] },
+    preguntaDiagnostico: vacia,
+    ejerciciosPractica: [{ ...vacia, pistas: ["", "", ""] }, { ...vacia, pistas: ["", "", ""] }],
+    ejerciciosComprobacion: [vacia, vacia, vacia],
+  };
+}
+
 /** Diagnósticos de relleno de 5.º Básico: no sirven para evaluar. */
 const RELLENO = "¿Qué aborda principalmente";
 

@@ -126,8 +126,10 @@ import {
 import {
   evaluarPruebaModuloSchema,
   evaluarYGuardarPruebaModulo,
-  obtenerModulosAprobadosUsuario,
+  leccionesCerradas,
+  obtenerEstadoModulos,
 } from "./modulosDesbloqueo";
+import { ocultarContenido } from "@shared/pruebaModulo";
 import { cargarAutonomia, registrarAutonomia } from "./aulaAutonomia";
 import {
   diagnosticoRespuestasSchema,
@@ -1240,6 +1242,17 @@ h1{font-size:2rem;line-height:1.2}a{color:#173a83}
     return userId;
   };
 
+  // Acceso a una lección: matrícula en su asignatura y módulo abierto. Sin esto, el candado sería solo visual.
+  const exigirLeccionAbierta = async (req: any, res: any, oaId: string, levelSubjectId?: string): Promise<string | null> => {
+    const userId = await exigirAccesoPiloto(req, res, undefined, levelSubjectId);
+    if (!userId || !levelSubjectId) return userId;
+    if ((await leccionesCerradas(db, dbClient, userId, levelSubjectId)).has(oaId.trim().toLowerCase())) {
+      res.status(403).json({ message: "Este módulo está cerrado. Aprueba la prueba final del módulo anterior para abrirlo." });
+      return null;
+    }
+    return userId;
+  };
+
   // Mapa y retención: la asignatura pedida o, si no se indica, la primera del estudiante que ya tiene mapa.
   const exigirAccesoMapa = async (req: any, res: any): Promise<{ userId: string; dominioId: string } | null> => {
     const pedido = typeof req.query.dominio === "string" ? req.query.dominio.trim() : "";
@@ -1309,13 +1322,14 @@ h1{font-size:2rem;line-height:1.2}a{color:#173a83}
         ? asignaturasDisponibles.find((a) => a.levelSubjectId === requestedLs) ?? null
         : asignaturasDisponibles[0] ?? null;
       const lsFiltro = requestedLs ?? asignaturaActiva?.levelSubjectId;
-      const [lecciones, progreso] = await Promise.all([
+      const [lecciones, progreso, cerradas] = await Promise.all([
         // Sin asignatura propia no hay catálogo: nunca se entregan las lecciones de otros cursos.
         lsFiltro ? obtenerLeccionesAulaDesdeDb(db, { levelSubjectId: lsFiltro }) : [],
         getProgresoLecciones(db, userId),
+        lsFiltro ? leccionesCerradas(db, dbClient, userId, lsFiltro) : new Set<string>(),
       ]);
       res.json({
-        lecciones,
+        lecciones: lecciones.map((l) => (cerradas.has(l.oaId) ? ocultarContenido(l) : l)),
         progreso,
         asignatura: asignaturaActiva,
         asignaturasDisponibles,
@@ -1333,8 +1347,7 @@ h1{font-size:2rem;line-height:1.2}a{color:#173a83}
     try {
       const userId = await exigirAccesoPiloto(req, res, undefined, undefined, { cualquierAsignatura: true });
       if (!userId) return;
-      const modulosAprobados = await obtenerModulosAprobadosUsuario(dbClient, userId);
-      res.json({ modulosAprobados });
+      res.json(await obtenerEstadoModulos(db, dbClient, userId, new Date()));
     } catch (error) {
       console.error("Error loading module unlocks:", error);
       res.status(500).json({ message: "No se pudo cargar el estado de los módulos." });
@@ -1382,6 +1395,7 @@ h1{font-size:2rem;line-height:1.2}a{color:#173a83}
         levelSubjectId: parsed.data.levelSubjectId,
         moduleIndex: parsed.data.moduleIndex,
         respuestas: parsed.data.respuestas,
+        ahora: new Date(),
       });
       if (!result.ok) return res.status(result.status).json({ message: result.reason });
       res.json(result);
@@ -1407,7 +1421,7 @@ h1{font-size:2rem;line-height:1.2}a{color:#173a83}
     try {
       const oaId = getStringParam(req.params.oaId);
       const meta = await obtenerMetaLeccionAulaDesdeDb(db, oaId);
-      const userId = await exigirAccesoPiloto(req, res, undefined, meta?.levelSubjectId);
+      const userId = await exigirLeccionAbierta(req, res, oaId, meta?.levelSubjectId);
       if (!userId) return;
       if (!meta) return res.status(404).json({ message: "Lección no encontrada" });
       const progreso = await getProgresoLeccion(db, userId, oaId);
@@ -1422,7 +1436,7 @@ h1{font-size:2rem;line-height:1.2}a{color:#173a83}
     try {
       const oaId = getStringParam(req.params.oaId);
       const meta = await obtenerMetaLeccionAulaDesdeDb(db, oaId);
-      const userId = await exigirAccesoPiloto(req, res, undefined, meta?.levelSubjectId);
+      const userId = await exigirLeccionAbierta(req, res, oaId, meta?.levelSubjectId);
       if (!userId) return;
       const r = await saveProgresoLeccion(db, {
         userId,
@@ -1455,10 +1469,14 @@ h1{font-size:2rem;line-height:1.2}a{color:#173a83}
     try {
       const oaId = getStringParam(req.params.oaId);
       const meta = await obtenerMetaLeccionAulaDesdeDb(db, oaId);
-      const userId = await exigirAccesoPiloto(req, res, undefined, meta?.levelSubjectId);
+      const userId = await exigirLeccionAbierta(req, res, oaId, meta?.levelSubjectId);
       if (!userId) return;
       const parsed = practicaAulaRespuestaSchema.safeParse(req.body);
       if (!parsed.success) return res.status(400).json({ message: "Práctica inválida" });
+      // Solo la práctica de esta lección: las claves de otras preguntas, como las de la prueba final, no se consultan aquí.
+      if (!meta?.leccion.ejerciciosPractica.some((e) => e.id === parsed.data.preguntaId)) {
+        return res.status(404).json({ message: "Ejercicio no encontrado" });
+      }
       const evalRes = await evaluarEjercicioPracticaMultiCurso(
         dbClient,
         oaId,
@@ -1496,7 +1514,7 @@ h1{font-size:2rem;line-height:1.2}a{color:#173a83}
     try {
       const oaId = getStringParam(req.params.oaId);
       const meta = await obtenerMetaLeccionAulaDesdeDb(db, oaId);
-      const userId = await exigirAccesoPiloto(req, res, undefined, meta?.levelSubjectId);
+      const userId = await exigirLeccionAbierta(req, res, oaId, meta?.levelSubjectId);
       if (!userId) return;
       const r = await registrarComprobacionProceso(db, {
         userId,
@@ -1525,7 +1543,7 @@ h1{font-size:2rem;line-height:1.2}a{color:#173a83}
     try {
       const oaId = getStringParam(req.params.oaId);
       const meta = await obtenerMetaLeccionAulaDesdeDb(db, oaId);
-      const userId = await exigirAccesoPiloto(req, res, undefined, meta?.levelSubjectId);
+      const userId = await exigirLeccionAbierta(req, res, oaId, meta?.levelSubjectId);
       if (!userId) return;
       const [perfil] = await db.select({ rol: userProfiles.role, evaluacion: userProfiles.evaluationProfile })
         .from(userProfiles).where(eq(userProfiles.userId, userId)).limit(1);

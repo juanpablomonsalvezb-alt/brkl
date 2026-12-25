@@ -9,6 +9,7 @@ import StateBlock from "@/components/vortice/StateBlock";
 import RepasoHoy from "@/components/vortice/RepasoHoy";
 import { MALLAS_CURRICULARES } from "@/data/mallas/mallasCurriculares";
 import type { VorticeOverview } from "@shared/vortice";
+import { UMBRAL_PRUEBA_MODULO, type EstadoModulos } from "@shared/pruebaModulo";
 import type { useInicioDatos } from "./useInicioDatos";
 import { saludoEstudiante } from "./saludo";
 import "./inicio.css";
@@ -39,17 +40,18 @@ export function InicioPanoramico({ datos, muestra, nombre, linkSiguiente, aEvalu
   const ov = muestra ?? datos?.overview.data;
   const siguiente = ov?.nextStep;
   const [asigRutaId, setAsigRutaId] = useState<string | null>(null);
-  const modulosEstadoQuery = useQuery<{ modulosAprobados: Record<string, number> }>({
+  const modulosEstadoQuery = useQuery<EstadoModulos>({
     queryKey: ["/api/vortice/aula/modulos-estado"],
     queryFn: async () => {
       const res = await fetch("/api/vortice/aula/modulos-estado", { credentials: "include" });
-      if (!res.ok) return { modulosAprobados: {} };
+      if (!res.ok) throw new Error("No pudimos cargar el estado de tus módulos.");
       return res.json();
     },
     enabled: !muestra,
     staleTime: 30_000,
   });
-  const modulosAprobados = (!muestra && modulosEstadoQuery.data?.modulosAprobados) || {};
+  const umbralPrueba = modulosEstadoQuery.data?.umbral ?? UMBRAL_PRUEBA_MODULO.regular;
+  const estadoModulos = muestra ? undefined : modulosEstadoQuery.data?.modulos;
 
   const asigRutaActiva = useMemo(() => {
     const lista = ov?.subjects ?? [];
@@ -73,12 +75,10 @@ export function InicioPanoramico({ datos, muestra, nombre, linkSiguiente, aEvalu
       mapa.set(oa.unidad, arr);
     }
     return Array.from(mapa.entries()).map(([nombreMod, contenidos], idx) => {
-      const pctAnterior = idx === 0 ? 100 : (modulosAprobados[`${asigRutaActiva.levelSubjectId}::m${idx}`] ?? 0);
-      const desbloqueado = idx === 0 || pctAnterior >= 70;
-      const pctPropio = modulosAprobados[`${asigRutaActiva.levelSubjectId}::m${idx + 1}`] ?? 0;
-      return { numero: idx + 1, nombreMod, contenidos, desbloqueado, pctPropio };
+      const estado = estadoModulos?.[`${asigRutaActiva.levelSubjectId}::m${idx + 1}`];
+      return { numero: idx + 1, nombreMod, contenidos, desbloqueado: idx === 0 || !!estado?.abierto, aprobado: !!estado?.aprobado, pctPropio: estado?.pct ?? 0 };
     });
-  }, [ov?.level, asigRutaActiva, modulosAprobados]);
+  }, [ov?.level, asigRutaActiva, estadoModulos]);
   const asignaturaAula = ov?.subjects.find((s) =>
     s.deliveryMode === "aula_universal" && (s.aulaProgreso?.total ?? 0) > 0,
   );
@@ -185,7 +185,7 @@ export function InicioPanoramico({ datos, muestra, nombre, linkSiguiente, aEvalu
                 Módulos y contenidos de tu curso
               </h2>
               <span style={{ fontSize: 14, color: "#475551" }}>
-                Módulo 1 abierto · Aprueba cada prueba final con 70 % o más para desbloquear el siguiente
+                Módulo 1 abierto · Aprueba cada prueba final con {umbralPrueba} % o más para desbloquear el siguiente
               </span>
             </div>
 
@@ -216,7 +216,7 @@ export function InicioPanoramico({ datos, muestra, nombre, linkSiguiente, aEvalu
 
             <ol className="ini-camino">
               {modulosRuta.map((mod) => {
-                const aprobado = mod.pctPropio >= 70;
+                const { aprobado } = mod;
                 const estado = aprobado ? "aprobado" : mod.desbloqueado ? "abierto" : "bloqueado";
                 return (
                   <li key={mod.nombreMod} data-estado={estado}>
@@ -236,7 +236,7 @@ export function InicioPanoramico({ datos, muestra, nombre, linkSiguiente, aEvalu
                           Entrar al Módulo {mod.numero}<ArrowRight size={15} aria-hidden="true" />
                         </Link>
                       ) : (
-                        <p className="ini-candado">Aprueba la prueba final del Módulo {mod.numero - 1} con 70 % o más</p>
+                        <p className="ini-candado">Aprueba la prueba final del Módulo {mod.numero - 1} con {umbralPrueba} % o más</p>
                       )}
                     </div>
                   </li>
