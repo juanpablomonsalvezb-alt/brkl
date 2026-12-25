@@ -4,153 +4,446 @@
   "curso": "4.º Medio",
   "asignatura": "Educación Ciudadana",
   "capituloEtiqueta": "OA 4 · Módulo 1 · Institucionalidad, Desarrollo y Trabajo",
-  "fuenteMineduc": "Referencia curricular: manual escolar oficial del área ciudadana para media superior (Mineduc / SM) y temario oficial de exámenes libres. Redacción, casos y actividades de elaboración propia.",
+  "fuenteMineduc": "Referencia: Textos del Estudiante de Educación Ciudadana 3.º y 4.º medio (MINEDUC), edición 2026, págs. 62 a 69, y edición anterior, págs. 210 a 223; Código del Trabajo y Ley 21.561, y temario oficial de exámenes libres. Redacción, casos y esquemas propios.",
   "paginas": [
     {
       "numero": 1,
-      "tituloCorto": "Portada de la guía",
-      "subtituloIndice": "Portada",
-      "textoVoz": "Portada de la guía. Reconocer deberes y garantías del Código del Trabajo chileno, prevención de riesgos, negociación colectiva y rol de la Dirección del Trabajo..",
+      "tituloCorto": "Antes de firmar",
+      "subtituloIndice": "Conocer tus derechos en el trabajo",
+      "textoVoz": "En esta guía aprenderás qué derechos protegen a quien trabaja y cómo hacerlos valer.",
       "bloques": [
         {
           "tipo": "apertura",
-          "numeroCapitulo": "4",
+          "numeroCapitulo": "3",
           "etiquetaUnidad": "Módulo 1 · Institucionalidad, Desarrollo y Trabajo · OA 4",
-          "titulo": "Derechos Laborales y Mundo del Trabajo en Chile"
+          "titulo": "Derechos laborales y mundo del trabajo en Chile"
         },
         {
-          "tipo": "parrafo",
-          "texto": "Muchos estudiantes de 4.º Medio tendrán pronto su primer empleo o práctica laboral. Conocer tus derechos laborales, leer bien un contrato y saber qué son las cotizaciones previsionales te protege frente a abusos e informalidad."
+          "tipo": "bajada",
+          "texto": "Un primer trabajo trae dudas: qué debe decir el contrato, cuánto dura la jornada, a quién acudir si algo sale mal. Conocer las reglas evita abusos."
         },
         {
-          "tipo": "parrafo",
-          "texto": "En esta guía revisarás los pilares del derecho laboral en Chile y los organismos que fiscalizan su cumplimiento."
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Los derechos humanos incluyen el trabajo",
+            "El Estado fiscaliza el cumplimiento de las leyes"
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Reconocer cuándo corresponde un contrato",
+            "Revisar los elementos de un contrato de trabajo",
+            "Explicar la protección social y los derechos colectivos",
+            "Decidir a qué institución acudir"
+          ]
         },
         {
           "tipo": "recuadro",
-          "titulo": "Propósito",
+          "titulo": "Idea central",
           "parrafos": [
-            "Identificarás cláusulas esenciales del contrato de trabajo, garantías de jornada y seguridad social, y vías de reclamo ante la Inspección del Trabajo."
+            "Quien necesita el sueldo suele tener menos poder para negociar que quien lo paga. Las leyes laborales existen para **equilibrar** esa relación."
           ]
         }
       ]
     },
     {
       "numero": 2,
-      "tituloCorto": "Garantías laborales esenciales en Chile",
-      "subtituloIndice": "Concepto",
-      "textoVoz": "Garantías laborales esenciales en Chile. Módulo 1 · Institucionalidad, Desarrollo y Trabajo.",
+      "tituloCorto": "Trabajo y empleo",
+      "subtituloIndice": "No todo trabajo se paga",
+      "textoVoz": "Todo empleo es trabajo, pero no todo trabajo es empleo.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Garantías laborales esenciales en Chile"
+          "texto": "Una distinción útil"
         },
         {
-          "tipo": "subtitulo_h3",
-          "texto": "Derechos básicos del trabajador dependiente"
+          "tipo": "parrafo",
+          "texto": "**Trabajo** es cualquier actividad que produce algo o satisface una necesidad. **Empleo** es el que se realiza a cambio de un pago. Cuidar a un familiar es trabajo aunque nadie lo remunere, y en Chile recae sobre todo en las mujeres."
         },
         {
           "tipo": "tabla",
           "columnas": [
-            "Derecho / garantía",
-            "En qué consiste",
-            "Resguardo clave"
+            "Situación",
+            "Qué es",
+            "Protección habitual"
           ],
           "filas": [
             [
-              "Contrato escrito",
-              "Establece funciones, lugar, jornada y remuneración",
-              "Debe escriturarse dentro de plazo legal (15 días; 5 si es por obra o <30 días)"
+              "Vendedora con contrato",
+              "Empleo formal",
+              "Cotizaciones, vacaciones y seguro"
             ],
             [
-              "Remuneración y jornada",
-              "Sueldo nunca inferior al ingreso mínimo y límites de jornada semanal",
-              "Pago puntual y horas extras con recargo legal"
+              "Vendedor ambulante sin cotizar",
+              "Empleo informal",
+              "Muy poca o ninguna"
             ],
             [
-              "Seguridad social",
-              "Cotizaciones de salud, pensión, seguro de cesantía y accidentes laborales",
-              "Protege ante enfermedad, vejez, desempleo y accidentes"
-            ],
-            [
-              "Derechos colectivos",
-              "Libertad sindical y negociación colectiva reglada",
-              "Equilibra la relación entre trabajadores y empleadores"
+              "Cuidar a un familiar en casa",
+              "Trabajo sin pago",
+              "No genera sueldo ni cotizaciones"
             ]
           ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un **trabajo digno** paga un salario justo, respeta derechos, ofrece protección social y permite dialogar sobre las condiciones."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Un repartidor elige sus horas y gana bien, pero no tiene cobertura si choca. ¿Es un trabajo digno?",
+          "respuesta": "Le falta una condición esencial: la protección ante accidentes. La flexibilidad no la reemplaza."
         }
       ]
     },
     {
       "numero": 3,
-      "tituloCorto": "Ejemplo guiado: detectar informalidad laboral",
-      "subtituloIndice": "Ejemplo",
-      "textoVoz": "Ejemplo guiado: detectar informalidad laboral. Módulo 1 · Institucionalidad, Desarrollo y Trabajo.",
+      "tituloCorto": "Derechos que se conquistaron",
+      "subtituloIndice": "De las primeras leyes al Código del Trabajo",
+      "textoVoz": "Los derechos laborales avanzaron junto con la organización de quienes trabajaban.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Ejemplo guiado: detectar informalidad laboral"
+          "texto": "Una historia de avances"
         },
         {
-          "tipo": "ejemplo",
-          "kicker": "Qué hacer ante un trabajo con horario fijo sin contrato",
-          "enunciado": "A una joven recién egresada le exigen cumplir horario de 9 a 18 horas bajo jefatura directa, pero le piden emitir boleta de honorarios sin cotizaciones ni vacaciones.",
-          "pasos": [
-            "Paso 1: Reconoce el principio de primacía de la realidad: si existe subordinación, dependencia y horario fijo, corresponde relación laboral con contrato.",
-            "Paso 2: Identifica qué derechos pierde con informalidad encubierta (vacaciones, seguro de accidentes laborales, fuero, indemnización y cotizaciones).",
-            "Paso 3: Conoce la vía institucional: orientación o denuncia ante la Dirección del Trabajo (Inspección del Trabajo).",
-            "Conclusión: La formalidad laboral protege el presente y el futuro previsional de cada trabajador."
-          ]
+          "tipo": "parrafo",
+          "texto": "A comienzos del siglo XX, las jornadas eran extensas y casi no había protección. Obreros del salitre, los puertos y las ciudades formaron mutuales, federaciones y sindicatos. Varias de sus huelgas fueron reprimidas, como la de Iquique en 1907."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Tres momentos en Chile",
+            "pie": "Las leyes llegaron de a poco y luego se reunieron en un código.",
+            "pasos": [
+              {
+                "etiqueta": "1917",
+                "expresion": "descanso dominical",
+                "detalle": "Un día libre a la semana"
+              },
+              {
+                "etiqueta": "1924",
+                "expresion": "contrato, accidentes, sindicatos",
+                "detalle": "Primeras leyes sociales"
+              },
+              {
+                "etiqueta": "1931",
+                "expresion": "Código del Trabajo",
+                "detalle": "Reúne y ordena las normas"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En el plano internacional, la Organización Internacional del Trabajo (**OIT**), creada en 1919, elabora convenios sobre trabajo infantil, trabajo forzoso, igualdad de pago y libertad sindical. Los países que los ratifican se comprometen a cumplirlos."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué sirve conocer esta historia?",
+          "respuesta": "Porque muestra que los derechos no aparecieron solos. Se pueden ampliar y también debilitar si nadie los defiende."
         }
       ]
     },
     {
       "numero": 4,
-      "tituloCorto": "Práctica laboral",
-      "subtituloIndice": "Practica",
-      "textoVoz": "Práctica laboral. Módulo 1 · Institucionalidad, Desarrollo y Trabajo.",
+      "tituloCorto": "¿Corresponde contrato?",
+      "subtituloIndice": "Subordinación y dependencia",
+      "textoVoz": "Si hay jefatura, horario e instrucciones, existe una relación laboral.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Práctica laboral"
+          "texto": "Mirar los hechos, no el nombre"
         },
         {
-          "tipo": "subtitulo_h3",
-          "texto": "Prepárate para tu primer empleo"
+          "tipo": "parrafo",
+          "texto": "Existe **subordinación y dependencia** cuando una persona cumple instrucciones, horario y tareas fijadas por otra, a cambio de un pago. En ese caso corresponde contrato de trabajo, aunque le pidan boleta de honorarios."
         },
         {
-          "tipo": "pausa_reflexiva",
-          "pregunta": "Desafío 1: Señala tres elementos obligatorios que siempre debes revisar antes de firmar un contrato de trabajo.",
-          "respuesta": "Orientación: Revisa remuneración, jornada y descripción de funciones."
+          "tipo": "parrafo",
+          "texto": "Este criterio se llama **primacía de la realidad**: si el papel dice una cosa y la práctica muestra otra, pesa lo que ocurre de verdad."
         },
         {
-          "tipo": "pausa_reflexiva",
-          "pregunta": "Desafío 2: Explica por qué los derechos laborales son irrenunciables mientras dura el contrato.",
-          "respuesta": "Orientación: Piensa en la asimetría de poder negociador entre un trabajador individual y una empresa."
+          "tipo": "ejemplo",
+          "kicker": "Caso 1 · Boletas todos los meses",
+          "enunciado": "Camila atiende una óptica de lunes a viernes, de 10 a 18 horas. La jefa aprueba sus permisos y le paga con boleta.",
+          "pasos": [
+            "Horario fijo: sí.",
+            "Instrucciones y control: sí, la jefa decide y autoriza.",
+            "Pago periódico por ese trabajo: sí.",
+            "Conclusión: es una relación laboral. Le corresponden contrato y cotizaciones."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Caso 2 · Un encargo puntual",
+          "enunciado": "Diego diseña el logo de la óptica en su casa, con sus horarios, y lo entrega terminado.",
+          "pasos": [
+            "No cumple horario ni tiene jefatura diaria.",
+            "Se le paga por un resultado.",
+            "Conclusión: es un servicio independiente y la boleta es adecuada."
+          ]
         }
       ]
     },
     {
       "numero": 5,
-      "tituloCorto": "Cierre y vocabulario clave",
-      "subtituloIndice": "Cierre",
-      "textoVoz": "Cierre y vocabulario clave. Módulo 1 · Institucionalidad, Desarrollo y Trabajo.",
+      "tituloCorto": "Leer un contrato",
+      "subtituloIndice": "Lo que no puede faltar",
+      "textoVoz": "El contrato escrito deja claras las condiciones y sirve como prueba.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Cierre y vocabulario clave"
+          "texto": "Lista de revisión"
         },
         {
-          "tipo": "subtitulo_h3",
-          "texto": "Glosario laboral"
+          "tipo": "tabla",
+          "columnas": [
+            "Elemento",
+            "Qué revisar"
+          ],
+          "filas": [
+            [
+              "Partes y fecha",
+              "Nombres, identificación e inicio"
+            ],
+            [
+              "Función y lugar",
+              "Qué harás y dónde"
+            ],
+            [
+              "Remuneración",
+              "Monto, forma y fecha de pago"
+            ],
+            [
+              "Jornada",
+              "Días, horas y descansos"
+            ],
+            [
+              "Duración",
+              "Plazo fijo, indefinido o por obra"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La jornada máxima en Chile está bajando por etapas. La Ley 21.561 la redujo de 45 a 44 horas semanales en 2024 y a 42 en 2026, y la llevará a 40 en 2028. Los libros de años anteriores todavía mencionan 45."
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Derechos irrenunciables",
+          "parrafos": [
+            "Mientras dura el contrato, nadie puede renunciar a los derechos mínimos de la ley. Una cláusula como «acepto no tener vacaciones» no vale, aunque esté firmada."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Protección social",
+      "subtituloIndice": "Estar cubierto cuando algo falla",
+      "textoVoz": "Las cotizaciones y seguros protegen ante la enfermedad, la vejez, el accidente y la cesantía.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cuatro riesgos, cuatro protecciones"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Qué cubre cada una",
+            "pie": "La protección actúa cuando la persona no puede trabajar o pierde su ingreso.",
+            "nodos": [
+              {
+                "titulo": "Pensión",
+                "detalle": "Ingreso en la vejez o por invalidez"
+              },
+              {
+                "titulo": "Salud",
+                "detalle": "Atención médica y licencias"
+              },
+              {
+                "titulo": "Accidentes laborales",
+                "detalle": "Atención y subsidio; lo paga el empleador"
+              },
+              {
+                "titulo": "Cesantía",
+                "detalle": "Apoyo temporal al perder el empleo"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El seguro de accidentes también cubre el **trayecto** directo entre la casa y el trabajo. Es obligatorio y no se descuenta del sueldo."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Caso 3 · El costo de no cotizar",
+          "enunciado": "A Pedro le ofrecen $40.000 más al mes si acepta trabajar sin contrato. A las tres semanas se fractura una mano en el taller.",
+          "pasos": [
+            "Ganó: menos de un mes del pago extra.",
+            "Perdió: el pago regular durante la recuperación y la cobertura inmediata del seguro.",
+            "Además, no acumula ahorro para su pensión.",
+            "Aun así puede reclamar: la relación laboral existió en los hechos."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Derechos colectivos",
+      "subtituloIndice": "Organizarse y negociar",
+      "textoVoz": "El sindicato y la negociación colectiva permiten conversar en condiciones más parejas.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "De una voz a muchas"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La **libertad sindical** permite crear sindicatos, afiliarse o no hacerlo, sin pedir permiso al empleador. La **negociación colectiva** busca acuerdos sobre sueldos, turnos o seguridad. La **huelga** es una herramienta de presión que la ley regula dentro de esa negociación."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Caso 4 · Turnos de noche",
+          "enunciado": "Una trabajadora pide sola un bono nocturno y se lo niegan. Luego, 60 personas lo piden mediante su sindicato.",
+          "pasos": [
+            "Sola: la empresa puede responder que nadie más lo solicita.",
+            "En grupo: muestran que es un problema compartido y presentan datos.",
+            "La empresa propone un bono menor y un bus de acercamiento.",
+            "Resultado: ambas partes ceden y queda un acuerdo escrito."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Negociar en grupo asegura obtener todo lo que se pide?",
+          "respuesta": "No. Aumenta la capacidad de diálogo, pero el acuerdo depende de lo que ambas partes acepten."
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Hacer valer un derecho",
+      "subtituloIndice": "A quién acudir y con qué",
+      "textoVoz": "La Dirección del Trabajo orienta, recibe denuncias y fiscaliza.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Ruta ante un problema"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Tres pasos",
+            "pie": "Guardar pruebas desde el comienzo facilita los siguientes.",
+            "pasos": [
+              {
+                "etiqueta": "1. Reunir",
+                "expresion": "contrato, mensajes, liquidaciones",
+                "detalle": "Pruebas de lo ocurrido"
+              },
+              {
+                "etiqueta": "2. Consultar o denunciar",
+                "expresion": "Dirección del Trabajo",
+                "detalle": "Orienta y puede fiscalizar"
+              },
+              {
+                "etiqueta": "3. Demandar",
+                "expresion": "tribunales laborales",
+                "detalle": "Si no hay solución"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Término del contrato",
+            "¿Puede haber indemnización por años de servicio?"
+          ],
+          "filas": [
+            [
+              "Necesidades de la empresa",
+              "Sí, si se cumplen los requisitos de la ley"
+            ],
+            [
+              "Renuncia",
+              "Por regla general, no"
+            ],
+            [
+              "Falta grave comprobada",
+              "No"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Al terminar, se firma un **finiquito** con los pagos pendientes. Conviene leerlo con calma: firmarlo indica que aceptas lo que dice. Si algo falta, puedes escribir una reserva de derechos."
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Discriminación y acoso",
+          "parrafos": [
+            "Pagar menos por ser mujer, despedir por el origen o tolerar el acoso vulnera derechos fundamentales. También se puede denunciar."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Errores frecuentes y síntesis",
+      "subtituloIndice": "Lo esencial antes de practicar",
+      "textoVoz": "Repasa los errores comunes y las ideas que debes dominar.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Errores que dejan sin protección"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Error",
+            "Corrección"
+          ],
+          "filas": [
+            [
+              "Con boleta nunca hay relación laboral",
+              "Se analizan los hechos: horario, jefatura e instrucciones"
+            ],
+            [
+              "Puedo renunciar a las vacaciones por contrato",
+              "Los derechos mínimos son irrenunciables"
+            ],
+            [
+              "El seguro de accidentes se descuenta del sueldo",
+              "Lo financia el empleador"
+            ],
+            [
+              "El sindicato necesita permiso de la empresa",
+              "Es un derecho de quienes trabajan"
+            ],
+            [
+              "La Contraloría recibe denuncias contra una tienda",
+              "Corresponde a la Dirección del Trabajo"
+            ]
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Cinco ideas para recordar"
         },
         {
           "tipo": "lista_numerada",
           "items": [
-            "Subordinación y dependencia: rasgo distintivo del empleo asalariado (órdenes, horario y supervisión).",
-            "Dirección del Trabajo: servicio público encargado de fiscalizar el cumplimiento de leyes laborales.",
-            "Seguro de accidentes laborales: cobertura obligatoria pagada por el empleador ante accidentes de trabajo o trayecto.",
-            "Sindicato: organización autónoma de trabajadores para representar sus intereses y negociar colectivamente."
+            "Las leyes laborales equilibran una relación desigual.",
+            "Donde hay subordinación y dependencia, corresponde contrato.",
+            "La protección social cubre vejez, enfermedad, accidentes y cesantía.",
+            "Organizarse y negociar en grupo es un derecho.",
+            "La Dirección del Trabajo orienta y fiscaliza."
           ]
         }
       ]

@@ -81,3 +81,4 @@ Los paquetes listos viven en `docs/vortice/contenido/<curso>/<asignatura>.json`,
 | Curso | Asignatura | Preguntas | Guías |
 |---|---|---|---|
 | 4.º medio | Matemática | 30 de práctica y 9 de prueba | 3, de 9 páginas |
+| 4.º medio | Educación Ciudadana | 50 de práctica y 15 de prueba | 5, de 9 páginas |
